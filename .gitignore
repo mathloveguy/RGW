@@ -1,0 +1,12 @@
+# Working drafts and per-agent scratch space stay local.
+/plan/
+/workspace/
+
+# Local settings, credentials and generated files.
+.DS_Store
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
