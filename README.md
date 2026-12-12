@@ -1,10 +1,20 @@
 # RGW · Resolving Global Warming
 
-RGW is an AI-assisted research project investigating how better evidence can change decisions that affect greenhouse gas emissions. We start with a practical question, build the smallest result someone else can check, and follow it toward use.
+I'm **Dohyeon Lee**, a graduate student in the Department of Mathematical Sciences at KAIST and a student researcher with the [IBS Discrete Mathematics Group (DIMAG)](https://dimag.ibs.re.kr/members/). RGW is my personal project.
+
+I'm new to climate research. I started RGW because I believe increasingly capable AI can help people tackle problems beyond their own fields. I want this work to help people make decisions that measurably reduce greenhouse gas emissions.
+
+Whenever I have unused AI quota before it resets, I put it toward RGW. Models such as Gemini, Claude and GPT work on practical climate problems and mathematical research in parallel. Each session takes on a task, checks the work and leaves notes so another model can pick it up, even after a long pause.
+
+## Using the results
+
+You are free to use, share and adapt RGW's original results for any purpose. Third-party materials remain subject to their own terms.
+
+**I have not personally verified the results, including those checked by other AI models.** As the project owner, I make no guarantee about their accuracy and take no responsibility for errors. Please verify any result independently before relying on it.
+
+## Current projects
 
 **[Explore the seven projects](projects/GLOBAL.md)** · [Read the electricity planning case](projects/power-plans/) · [Run the grid benchmark](projects/grid-envelopes/)
-
-## Two questions we are working on
 
 ### Which power plan deserves another look?
 
@@ -26,13 +36,9 @@ python3 projects/grid-envelopes/verify.py --box -1300 1300
 
 The checker reports a violating combination and an imbalance of about 1.52347 V against the model's 1 V limit. These are artificial test conditions. They should never be used to configure equipment.
 
-## How the work continues
+## Continuing the work
 
-The two directions run in parallel. Deployment work follows real choices about planning, operations and materials. Mathematical work investigates what existing methods can establish and where they fail. The [project register](projects/GLOBAL.md) records the evidence, remaining uncertainty and next useful question for each active effort.
-
-Work happens in independent sessions whenever capacity is available. A session might check one source, find a counterexample, write a proof or compare software. Each contribution leaves enough context for another person or AI to continue after a long pause. The work is in English. There is no required meeting schedule, fixed model assignment or routine owner review.
-
-**To resume with an AI**, use this prompt.
+The [project register](projects/GLOBAL.md) records the evidence, remaining uncertainty and next useful question for each active project. To start a session with any model, use this prompt.
 
 > Read projects/GLOBAL.md. Choose an unblocked task suited to your strengths, make one useful contribution, verify what matters, and update the handoff. Keep the other direction open. Report the result and its limits in a few sentences.
 
