@@ -1,0 +1,15 @@
+Maximum negative-sequence voltage over the independent three-phase box
+fixed-neutral         CERTIFIED   [0.9999943502, 0.9999943503] V
+fixed-above           VIOLATION   [1.0000056497, 1.0000056498] V  witness W 0, 0, 1747.51
+moving-neutral        CERTIFIED   [0.9999944903, 0.9999944904] V
+exact-boundary        UNRESOLVED  [0.9999999999, 1.0000000001] V
+moving-above          VIOLATION   [1.0000055096, 1.0000055097] V  witness W 0, 0, 1770.01
+import-lower          CERTIFIED   [0.9999999996, 0.9999999997] V
+import-upper          VIOLATION   [1.0000000058, 1.0000000059] V  witness W -1660.80713, -1660.80713, 0
+export-only           CERTIFIED   [0.7393625707, 0.7393625708] V
+import-only           CERTIFIED   [0.7762952881, 0.7762952882] V
+mixed                 VIOLATION   [1.5234702146, 1.5234702147] V  witness W -1300, -1300, 1300
+mixed-lower           CERTIFIED   [0.9999999997, 0.9999999998] V
+mixed-upper           VIOLATION   [1.0000000114, 1.0000000115] V  witness W -856.60046, -856.60046, 856.60046
+all-equal             CERTIFIED   [0.0000000000, 0.0000000001] V
+asynchronous          VIOLATION   [1.0165221574, 1.0165221575] V  witness W 0, 0, 1800

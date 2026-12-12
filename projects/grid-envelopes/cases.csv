@@ -1,0 +1,15 @@
+case,low_W,high_W,source_V,phase_ohm,rho,limit_V,expected
+fixed-neutral,0,1747.49,230,0.4,0,1,CERTIFIED
+fixed-above,0,1747.51,230,0.4,0,1,VIOLATION
+moving-neutral,0,1769.99,230,0.4,1,1,CERTIFIED
+exact-boundary,0,1770,230,0.4,1,1,UNRESOLVED
+moving-above,0,1770.01,230,0.4,1,1,VIOLATION
+import-lower,-1660.80712,0,230,0.4,1,1,CERTIFIED
+import-upper,-1660.80713,0,230,0.4,1,1,VIOLATION
+export-only,0,1300,230,0.4,1,1,CERTIFIED
+import-only,-1300,0,230,0.4,1,1,CERTIFIED
+mixed,-1300,1300,230,0.4,1,1,VIOLATION
+mixed-lower,-856.60045,856.60045,230,0.4,1,1,CERTIFIED
+mixed-upper,-856.60046,856.60046,230,0.4,1,1,VIOLATION
+all-equal,1800,1800,230,0.4,1,1,CERTIFIED
+asynchronous,0,1800,230,0.4,1,1,VIOLATION
