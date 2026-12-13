@@ -56,15 +56,15 @@ PT, PST = ZoneInfo("America/Los_Angeles"), timezone(timedelta(hours=-8))
 START = datetime(2025, 1, 1, tzinfo=PST)
 
 
-def curtailment(path):
-    """Yield (date, hour ending, interval, wind MW, solar MW, reason) from the workbook."""
+def rows(path, prefix):
+    """Yield each data row of the first sheet whose name starts with prefix, keyed by header."""
     z = zipfile.ZipFile(path)
     rels = {r.get("Id"): r.get("Target")
             for r in ET.fromstring(z.read("xl/_rels/workbook.xml.rels"))}
     strings = ["".join(t.text or "" for t in si.iter(NS + "t"))
                for si in ET.fromstring(z.read("xl/sharedStrings.xml")).iter(NS + "si")]
     sheet = next(s for s in ET.fromstring(z.read("xl/workbook.xml")).iter(NS + "sheet")
-                 if s.get("name").startswith("Curtailment"))
+                 if s.get("name").startswith(prefix))
     target = rels[sheet.get(REL)].lstrip("/")
     header = None
     for _, el in ET.iterparse(z.open(target if target.startswith("xl/") else "xl/" + target)):
@@ -82,18 +82,44 @@ def curtailment(path):
             header = cells
             continue
         r = {header[k]: v for k, v in cells.items() if k in header}
-        if r.get("Date") is None:
-            continue
+        if r.get("Date") is not None:
+            yield r
+
+
+def curtailment(path):
+    """Yield (date, hour ending, interval, wind MW, solar MW, reason) from the workbook."""
+    for r in rows(path, "Curtailment"):
         yield (date(1899, 12, 30) + timedelta(days=int(float(r["Date"]))), int(float(r["Hour"])),
                int(float(r["Interval"])), float(r.get("Wind Curtailment") or 0),
                float(r.get("Solar Curtailment") or 0), (r.get("Reason") or "").strip())
 
 
-def shares(path, rt=None, hub=None):
+def pst_hour(d, he, k):
+    """PST hour index in 2025 and minute of a workbook interval (Pacific prevailing time)."""
+    local = datetime(d.year, d.month, d.day) + timedelta(hours=he - 1, minutes=5 * (k - 1))
+    t = local.replace(tzinfo=PT).astimezone(PST)
+    return int((t - START).total_seconds() // 3600), t
+
+
+def production(path):
+    """Hourly (PST) mean CAISO load and net load in MW from the Production sheet."""
+    acc = {"Load": defaultdict(list), "Net Load": defaultdict(list)}
+    for r in rows(path, "Production"):
+        d = date(1899, 12, 30) + timedelta(days=int(float(r["Date"])))
+        i, _ = pst_hour(d, int(float(r["Hour"])), int(float(r["Interval"])))
+        if 0 <= i < 8760:
+            for key in acc:
+                acc[key][i].append(float(r[key]))
+    return {key: np.array([np.mean(v[i]) if v[i] else np.nan for i in range(8760)])
+            for key, v in acc.items()}
+
+
+def shares(path, rt=None, hub=None, minimum=0.0):
     """Share of 5-minute intervals in each 2025 PST hour with System, or any, curtailment.
 
     With rt (15-minute prices keyed by (hub, UTC start)), also the share with
     System curtailment in an interval priced at or below $0 at hub ("strict").
+    System intervals count only when at least minimum MW was curtailed.
     """
     seen = {"System": defaultdict(set), "any": defaultdict(set), "strict": defaultdict(set)}
     energy, keys = 0.0, set()
@@ -102,13 +128,11 @@ def shares(path, rt=None, hub=None):
         keys.add((d, he, k, reason))
         if wind + solar <= 0:
             continue
-        local = datetime(d.year, d.month, d.day) + timedelta(hours=he - 1, minutes=5 * (k - 1))
-        t = local.replace(tzinfo=PT).astimezone(PST)
-        i = int((t - START).total_seconds() // 3600)
+        i, t = pst_hour(d, he, k)
         if 0 <= i < 8760:
             energy += (wind + solar) / 12
             seen["any"][i].add(t.minute // 5)
-            if reason == "System":
+            if reason == "System" and wind + solar >= minimum:
                 seen["System"][i].add(t.minute // 5)
                 if rt is not None:
                     utc = t.astimezone(timezone.utc).replace(tzinfo=None)

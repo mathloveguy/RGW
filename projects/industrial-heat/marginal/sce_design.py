@@ -13,11 +13,19 @@ SCE's tariff. Scoring is as in sce_rtp.py, with system curtailment counted as
 zero-emission in all intervals or only where the 15-minute hub price was at
 or below $0.
 
+Two further checks follow the sweep. First, System curtailment is counted
+only in intervals with at least 10 or 100 MW curtailed, since most System
+intervals are small and many plants together would exhaust them. Second,
+with --production, the demand charges are replaced by a revenue-neutral
+scarcity adder on the 200 PST hours of 2025 with the highest CAISO load or
+net load, in the manner of California's agricultural dynamic rate pilot but
+with system rather than circuit load.
+
 Run from the repository root:
     python3 projects/industrial-heat/marginal/sce_design.py --cache CAMBIUM_DIR \
         --campd emissions-hourly-2025-ca.csv --tmax la_tmax.csv \
         --curtail production-and-curtailments-data-june-december-2025.xlsx \
-        --rtpd caiso_rtpd_2025.csv
+        --rtpd caiso_rtpd_2025.csv --production production-and-curtailments-data-2025.xlsx
 """
 import argparse
 import sys
@@ -28,6 +36,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import sce_rtp as s  # noqa: E402
+from caiso_curtail import production  # noqa: E402
 from caiso_rtpd import fetch  # noqa: E402
 from storage import replace  # noqa: E402
 
@@ -41,6 +50,7 @@ def main():
     ap.add_argument("--tmax", required=True)
     ap.add_argument("--curtail", required=True)
     ap.add_argument("--rtpd", required=True)
+    ap.add_argument("--production", help="CAISO workbook with the 2025 Production sheet")
     a = ap.parse_args()
     cal = s.calendar(s.tmax(a.tmax))
     share, _ = s.shares(a.curtail)
@@ -83,6 +93,69 @@ def main():
                   f"extra {(on['e'].sum() / off['e'].sum() - 1) * 100:+.2f}%, peak {on['e'].max():.3f} MW, "
                   f"hours 7-15 PST {day[7:16].sum() / day.sum() * 100:.0f}%, sys-curtailed {in_sys:.0f}% | "
                   + "; ".join(out), flush=True)
+    sizes(a, cal, cems, levels, per, month, base)
+    if a.production:
+        scarcity(a, cal, rates, share, per, month, base)
+
+
+def changes(off, on, rates):
+    out = []
+    for k in rates:
+        ref = sum(off["ranges"][k]) / 2
+        lo, hi = on["ranges"][k]
+        out.append(f"{k} {(lo - ref) / ref * 100:+.2f}..{(hi - ref) / ref * 100:+.2f}")
+    return "; ".join(out)
+
+
+def sizes(a, cal, cems, levels, per, month, base):
+    """System curtailment counted only in intervals of at least 10 or 100 MW."""
+    rates = {}
+    for m in (0, 10, 100):
+        sh = s.shares(a.curtail, minimum=m)[0]["System"]
+        rates[f">={m} MW chg"], rates[f">={m} MW lvl"] = cems * (1 - sh), levels * (1 - sh)
+        print(f"System curtailment of at least {m} MW: {sh.sum():.0f} hour-equivalents", flush=True)
+    for label, demand, exempt, cap in (("all charges, 0.8 MW", True, False, 0.8),
+                                       ("energy only, 0.8 MW", False, False, 0.8),
+                                       ("exempt 9-14 local, 1.6 MW", True, True, 1.6)):
+        for c in cal:
+            c["midday"] = exempt and 9 <= c["he"] - 1 < 14
+        s.install(cal, 1.0, exempt)
+        plant = replace(base, import_cap=cap, charge=cap * base.cop - base.demand)
+        off = ft.run(replace(plant, store=0.0), per, month, rates, True, demand)
+        on = ft.run(plant, per, month, rates, True, demand)
+        print(f"{label}: " + changes(off, on, rates), flush=True)
+
+
+def scarcity(a, cal, rates, share, per, month, base):
+    """Hourly energy prices plus a revenue-neutral adder on the top 200 load hours."""
+    load = production(a.production)
+    _, price = s.install(cal, 1.0, False)
+    demand_total = 0.4 * (12 * s.FACILITIES + 4 * s.SUMMER_ON + 8 * s.WINTER_MID)
+    adder = demand_total / (0.4 * 200)
+    print(f"scarcity adder ${adder:,.2f}/MWh on 200 hours replaces demand charges of "
+          f"${demand_total:,.2f} for a constant 0.4 MW", flush=True)
+    for key in ("Load", "Net Load"):
+        top = np.argsort(-np.nan_to_num(load[key], nan=-np.inf))[:200]
+        flag = np.zeros(8760, bool)
+        flag[top] = True
+        hrs = np.bincount(top % 24, minlength=24)
+        print(f"top 200 {key} hours: PST hours {dict((h, int(n)) for h, n in enumerate(hrs) if n)}, "
+              f"months {dict(sorted((int(m), int((month[top] == m).sum())) for m in set(month[top])))}",
+              flush=True)
+        p2 = price + adder * flag
+        ft.build = lambda pl, per_, month_, energy, demand, p2=p2: (
+            lambda m: (m, m.cost_vector(p2), 0))(ft.Model(pl, len(per_)))
+        ft.bill = lambda e, per_, month_, energy=True, demand=True, p2=p2: ft.fsum(e * p2)
+        for cap in (0.8, 1.6):
+            plant = replace(base, import_cap=cap, charge=cap * base.cop - base.demand)
+            off = ft.run(replace(plant, store=0.0), per, month, rates, True, False)
+            on = ft.run(plant, per, month, rates, True, False)
+            assert abs(off["cost"] - (ft.fsum(0.4 * price) + demand_total)) < 1e-6 * off["cost"]
+            for case in (off, on):
+                assert abs(ft.bill(case["e"], per, month) - case["cost"]) < 1e-6 * case["cost"]
+            print(f"  {key} adder, cap {cap} MW: saves {(1 - on['cost'] / off['cost']) * 100:.1f}%, "
+                  f"load in adder hours {off['e'][flag].sum():.1f} -> {on['e'][flag].sum():.1f} MWh | "
+                  + changes(off, on, rates), flush=True)
 
 
 if __name__ == "__main__":
