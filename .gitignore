@@ -1,6 +1,7 @@
 # Working drafts and per-agent scratch space stay local.
 /plan/
 /workspace/
+/human_action_request.md
 
 # Local settings, credentials and generated files.
 .DS_Store

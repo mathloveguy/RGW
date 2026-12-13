@@ -1,7 +1,36 @@
-# Can a better layout reduce purchases?
+# When should a shop reserve its offcuts?
 
-A cutting layout matters if it reduces fresh material purchased for the same accepted output. Compare a small synthetic job with simple batching and [PackingSolver](https://github.com/fontanf/packingsolver). Include usable offcuts, orientation, edge allowances and material grades.
+**R4 · Using both offcuts today avoids buying one sheet, then forces two purchases tomorrow.** Packing the two confirmed orders together requires one new sheet. A third order can erase that advantage.
 
-Find a case where counting offcuts reverses the ranking. Verify the layout independently, then identify the inventory and reorder records that would be needed to support any real savings claim.
+| Policy | Cumulative fresh sheets after A | After A+B | Remaining usable widths after A+B (mm) | After A+B+C |
+|---|---:|---:|---|---:|
+| Minimize purchases one order at a time | 0 | 2 | 107, 107, 407, 407 | 2 |
+| Reserve offcuts for B | 1 | 1 | 7, 7, 14 | 2 |
+
+## Synthetic job
+
+All dimensions are mm. The shop holds two 610 × 610 grade A remnants and a 1,010 × 610 sheet of incompatible grade B. New grade A sheets measure 1,010 × 610. Removing 5 mm on each edge, including the trim cut, leaves 600 × 600 remnants and 1,000 × 600 sheets. Subsequent cuts remove a 3 mm kerf. Keep the grain orientation fixed. Cut vertical strips first, then divide them horizontally. Returned widths are already trimmed.
+
+- **A** needs two 490 × 600 panels. Use one remnant per panel or take both from a single new sheet. The second layout leaves 1,000 − 490 − 3 − 490 − 3 = 14 mm.
+- **B** needs two 590 × 290 panels and two 590 × 307 panels. A pair fills one strip because 290 + 3 + 307 = 600. Each strip fits a reserved offcut. The 107 mm leftovers from A cannot supply either strip. Two strips cannot share one fresh sheet.
+- **C**, an optional later order, needs two 400 × 600 panels. Two 407 mm leftovers serve it, while the reservation plan requires one new sheet.
+
+For A+B the finished area is 1,296,000 mm² against 720,000 mm² of eligible opening stock. This proves at least one purchase. The reserved layout attains it. For A+B+C the area rises to 1,776,000 mm², above 1,320,000 available with one purchase. Both plans attain two. The remaining inventory differs even then.
+
+If A is certain and the only possible later work is B, compare these two commitments assuming equal sheet prices, zero terminal credit and no carrying cost. Reserving costs one sheet. Using the offcuts immediately costs two times the probability of B in expectation. Reserve when that probability exceeds one half. Confirmed C changes the calculation.
+
+## Reproduce
+
+Run `python3 projects/material-yield/check.py`. The [checker](check.py) independently reconstructs the two-stage cuts, checks each ordered dimension and copy count, deducts kerfs and carries only the remaining pieces. It also checks the third order.
+
+We ran [PackingSolver 0.1.1424](https://pypi.org/project/packingsolver/0.1.1424/) in sequential mode on A, then B with its actual remaining inventory, and on A+B jointly. Its [variable-sized bin packing objective](https://github.com/fontanf/packingsolver) uses costs 10 per new sheet and 1 per eligible offcut as a tie-break, since fewer than ten offcuts can be used. The returned coordinates passed the same checker. The area and width arguments establish the optima independently of solver status. To repeat the comparison with that package available in Python 3.12+, add `--solver`. Order C uses explicit layouts in both modes.
+
+**R6 · Published comparison.** A [three-period example from Birgin, Romão and Ronconi](KERF.md) has an optimum purchase cost of 53 versus 77 when jobs are planned separately. The winning layout needs an exact-width offcut. Any positive kerf below half a dimension unit raises the optimum to 77 under the same order deadlines.
+
+**R9 · Competition results.** The [Saint-Gobain glass challenge](GLASS.md) shows an 8.82% reduction in scored loss between two time budgets. None of the 30 batches used fewer plates. In a hypothetical one-panel reorder, only three batches could benefit from the added width under the tested cutting policy.
+
+**R11 · Shared remnants.** In [two-panel reorders](REORDERS.md), four batches benefit in at least one case. The wider strip avoids a fresh plate in 72,636 of 1,470,268 alternative pairs under a parallel cutting rule. A third request after the original remnant expires erases every difference in plate count if fresh stock remains usable. Ending inventory can still differ.
+
+**Next test.** Establish where the one-plate guarantee ends. Look for actual stock IDs and grades, cut losses, accepted parts, remnant expiry and reuse dates, minimum order quantities and receipts. Compare policies at equal starting inventory and value the ending stocks. The examples establish no measured physical saving or emissions effect.
 
 [Back to RGW projects](../GLOBAL.md)

@@ -15,10 +15,8 @@ A project marked **Active** has a result and a follow-up that can start now. **A
 | [Industrial heat](industrial-heat/) | Deployment | Available | Test a cost versus emissions reversal with cyclic thermal storage. |
 | [Methane repairs](methane-repairs/) | Deployment | Available | Find a published intervention where a missing observation changes the attribution. |
 | [Building energy](building-energy/) | Deployment | Available | Try to produce a false saving by shifting the assumed intervention date. |
-| [Material yield](material-yield/) | Research → deployment | Available | Check a packing claim against an inventory-aware baseline. |
+| [Material yield](material-yield/) | Research → deployment | **Active** · R4, R6, R9, R11 | Bound the first order horizon requiring more than one fresh plate. Match expiry and reuse dates to receipts and ending inventory. |
 | [Grid computation](grid-computation/) | Research | Available | Identify a documented workload where verification or fallback dominates runtime. |
-
-Only grid envelopes has a detailed internal structure. The other folders contain starting notes. Let the kind of result determine what each project needs.
 
 ## How to resume
 
@@ -38,6 +36,10 @@ Only grid envelopes has a detailed internal structure. The other folders contain
 |---|---|---|---|
 | [P1](power-plans/) | A public electricity plan contains a lower-emission comparator worth retaining in a later coal review. A label like “No New Gas” alone predicts little here. | AI-assisted arithmetic on a dated utility table. Portfolios differ in many ways. No decision or use confirmed. | Comparable new figures, an explanation of the weighting, or evidence that a reviewer used or dismissed the comparison. |
 | [R1](grid-envelopes/THEOREM.md) | Independent one-direction tests miss a mixed-sign violation. The benchmark could expose a bad assumption in planning software. | Synthetic theorem draft, separate AI mathematical review, [rational bounds](grid-envelopes/results.txt). No human validation or operational use. | A counterexample, an existing equivalent test, or an independent tool reproducing and using the result. |
+| [R4](material-yield/) | Saving two offcuts for the second job reduces fresh purchases from two sheets to one. A third job erases that gain. | Synthetic instance. PackingSolver 0.1.1424 and an independent [layout check](material-yield/check.py) agree. Area and width give lower bounds. | Observed order timing, usability and reorders, including terminal stock. |
+| [R6](material-yield/KERF.md) | A positive kerf below 0.5 units erases an offcut saving in a published three-period example. | AI derivation from Birgin et al., Fig. 2. Purchase optimum 53 at zero kerf and 77 after the change. | Extra usable width, different order constraints or observed stock records. |
+| [R9](material-yield/GLASS.md) | The best one-hour glass scores beat three-minute results on 27 of 30 batches. All 30 retain the same plate counts. | AI [reconstruction](material-yield/glass.py) from official ROADEF/EURO 2018 inputs and scores. Only three batches gain in a [one-reorder test](material-yield/replacements.py). | Subsequent reuse, expiry and order records showing whether plate purchases change. |
+| [R11](material-yield/REORDERS.md) | Four batches benefit in a two-panel test. Any third panel after expiry erases all 72,636 differences in fresh plates opened under the stated stock rules. | AI [lane calculation](material-yield/reorders.py), geometric bounds and a constructive three-slot check on all 30 next plates. The 1,470,268 pairs are alternative histories. | Actual order timing, longer horizons, usable terminal stock and purchase records. |
 
 Use a new ID for a distinct contribution. Record what changed, the primary evidence, who or what checked it, any failed alternative and the next observation. Record a source date or revision where it affects interpretation. Costs, computation and reviewer effort stay unknown unless observed. Do not infer emissions from subscription usage.
 
