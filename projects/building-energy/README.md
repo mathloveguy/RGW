@@ -1,7 +1,50 @@
 # Did a change in building operations save energy?
 
-A facility manager needs to distinguish a persistent reduction in wasted electricity from a holiday, a change in occupancy or an already planned repair.
+**P4 · A false date produces 30.8% apparent savings after weather and weekday matching.** Only seven days of effective overlap remain on each side. A regression on the same windows estimates a 24.1% increase. Both estimates come from before the simulated project. A short comparison like this is inconclusive.
 
-Use an open or synthetic time series and a known intervention date. Compare matched service periods and repeat the calculation with a false date in the baseline. Show when the result is inconclusive. Follow [measurement and verification guidance](https://www.energy.gov/sites/default/files/2024-10/mv_guide_5_0.pdf) when defining the load boundary. Keep private schedules and equipment controls outside the project.
+## What changed when we moved the date?
+
+The two [EEmeter simulated electricity samples](https://eemeter.readthedocs.io/basics.html) have the same nominal annual change from 10,000 to 9,000 kWh. We excluded the metadata's project window of 26 December 2016 through 4 January 2017 inclusive. The annual target is approximate. It need not hold in a particular season or weather year.
+
+| Meter and start of excluded window | Days each side | Simple change | Matched weight per side | Matched saving | Weather regression |
+|---|---:|---:|---:|---:|---:|
+| Cooling only, 17 Oct placebo | 56 | +78.9% | 7 | +30.8% | −24.1% |
+| Cooling only, 26 Dec project | 56 | +13.5% | 22 | +7.0% | +4.4% |
+| Cooling only, 26 Dec project | 364 | +11.0% | 272 | +4.0% | +6.2% |
+| Heating and cooling, 19 Sep placebo | 56 | +45.9% | 9 | +1.9% | +42.4% |
+| Heating and cooling, 26 Dec project | 56 | +10.0% | 22 | +17.9% | +11.0% |
+| Heating and cooling, 26 Dec project | 364 | +12.8% | 272 | +10.0% | +9.9% |
+
+Positive means less electricity. Each placebo shown is the largest false saving for one of the two adjusted methods across the ten dates per sample. The script prints every date, including negative and unidentifiable estimates. Adjacent windows overlap. These are stress tests, so the counts cannot estimate a false-positive rate.
+
+- **Boundary.** Treat each series as one whole-facility electricity meter. [FEMP M&V Guidelines 5.0, §§4.4.1–2](https://www.energy.gov/sites/default/files/2024-10/mv_guide_5_0.pdf#page=37) explain why weather, occupancy and unrelated changes matter. Weekday and hours per local day proxy for service here. No occupancy, comfort or other fuel measurements are available.
+- **Dates.** Compare complete windows immediately before and after each ten-day exclusion. The first placebo is 70 days before the project. Step back four weeks at a time while both windows fit inside the pre-project data.
+- **Matching.** Group by weekday, 23/24/25-hour day and mean temperature in 5 °F bands starting at multiples of five. Weight each side's group mean kWh by the smaller group count. Savings equal one minus the ratio of weighted post to pre totals. The October placebo still has 84.2 versus 65.0 cooling degree-hours per matched day. Equal daily temperature bands can hide different cooling loads.
+- **Regression.** Fit daily kWh on an intercept, hourly degrees above 65 °F summed by day and, for the mixed meter, degrees below 60 °F. Balance points come from sample metadata. Use all pre-window days, then compare actual post use with its prediction. Missing rank or nonpositive predictions give no estimate. The script flags days exceeding either pre-window degree-hour maximum. In the September placebo, 39 of 56 post days exceed the previous heating maximum. The 42.4% estimate relies heavily on extrapolation.
+
+## Reproduce
+
+Download the [EEmeter 3.1.1 wheel](https://pypi.org/project/eemeter/3.1.1/#files) and run [`python3 projects/building-energy/placebo.py PATH_TO_WHEEL`](placebo.py). The script validates the published SHA-256 and reads the daily meters, hourly temperatures and metadata as data files. No package installation is needed. These estimators are local implementations. This exercise does not evaluate EEmeter's own savings algorithm.
+
+## Can a weather coverage rule catch a false saving?
+
+**A false 11.1% gas saving survived even 100% coverage.** Before reading the two daily gas series we chose a minimum of 90% of post days and 90% of post heating degree-hours within the pre-period daily range. A zero heat total passes the second condition. Fit daily therms on an intercept and degree-hours below 60 °F for the heating meter, or an intercept alone for the weather-independent control. Keep all days in the estimate. Require full rank and positive predictions.
+
+| Simulated gas meter | Placebos passing out of 10 | Largest absolute error among passes | Project, 56 days | Project, 364 days |
+|---|---:|---:|---:|---:|
+| Heating plus base load | 3 | 11.1% | +11.5% | +9.2% |
+| Base load alone | 10 | 5.3% | +14.6% | +10.4% |
+
+Both have nominal annual savings of 10%. At the 30 May 2016 heating placebo, days with zero heating degree-hours rose from 8 of 56 to 52 of 56. The fitted intercept dominated the 41.99 therm prediction. Actual use was 37.31 therm. All post-period degree-hour values were inside the training range but clustered at one end. Raising the coverage threshold to 100% would still accept this estimate.
+
+Run [`python3 projects/building-energy/gas.py PATH_TO_WHEEL`](gas.py) with the same wheel and dates. The two gas series were held out. They share the electricity samples’ weather. The screen uses an analyst-selected threshold and the simulated control needs no weather screen. These tests cannot establish service levels in a real building.
+
+## Can a measured change be traced to equipment?
+
+**P6 · [NIST solar water heating](SOLAR.md).** On a monitored test house, pump power alone missed a valve closure on all 14 assessable days inside the incident. Adding exchanger temperatures flagged all 14 and all eight assessable days during a separate pump failure. No persistent warning occurred outside those incidents. The readings come from one site with simulated occupants.
+
+Electricity per gallon fell 38.4% across restoration. Adjusting for measured draw temperatures gives about 35.4%. A strict distribution screen rejected the restoration and all 20 sham dates. The repair's causal savings remain unknown.
+
+**Next test.** Evaluate the unchanged warning rule on a second site with labeled faults, measured flow and normal pump cycling. Report unassessed days, delay and warnings outside incidents. Compare delivered heat and storage state before attributing an energy change.
 
 [Back to RGW projects](../GLOBAL.md)
