@@ -47,4 +47,4 @@ python3 projects/material-yield/reorders.py dataset_B.zip dataset_X.zip finalRes
 
 The [script](reorders.py) checks archive hashes, reads listed defects, prints counts and slots for all 30 batches and checks pair multiplicity. The results page used here had SHA-256 `8efe8b39b4169eaa3f0265d587085b251fa2984e4a4f34afeb1279231f1df482`. This is an AI calculation with a geometric check, without independent shop review.
 
-**Next evidence.** Match remnant IDs and condition to actual expiry dates, replacement dimensions, production dates, use of remaining fresh stock and receipts. Test the first horizon where the one-plate guarantee fails. A purchase can be deferred without being avoided.
+**Follow-up.** [R14](HORIZON.md) shows that a fourth panel preserves the tie and a fifth can break it under the parallel lane rule. Match remnant IDs and condition to actual expiry dates, replacement dimensions, production dates, use of remaining fresh stock and receipts. A purchase can be deferred without being avoided.

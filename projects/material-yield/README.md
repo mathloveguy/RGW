@@ -31,6 +31,8 @@ We ran [PackingSolver 0.1.1424](https://pypi.org/project/packingsolver/0.1.1424/
 
 **R11 · Shared remnants.** In [two-panel reorders](REORDERS.md), four batches benefit in at least one case. The wider strip avoids a fresh plate in 72,636 of 1,470,268 alternative pairs under a parallel cutting rule. A third request after the original remnant expires erases every difference in plate count if fresh stock remains usable. Ending inventory can still differ.
 
-**Next test.** Establish where the one-plate guarantee ends. Look for actual stock IDs and grades, cut losses, accepted parts, remnant expiry and reuse dates, minimum order quantities and receipts. Compare policies at equal starting inventory and value the ending stocks. The examples establish no measured physical saving or emissions effect.
+**R14 · Five orders.** A [fourth order](HORIZON.md) still leaves every R11 gain tied after expiry. With three specified late orders in B15, the fifth panel restores a one-plate advantage in 6,749 histories. A separate block for the early work removes all those differences.
+
+**Next test.** Establish which blocks a shop retains and can cut across. Look for actual stock IDs and grades, cut losses, accepted parts, remnant expiry and reuse dates, minimum order quantities and receipts. Compare policies at equal starting inventory and value the ending stocks. The examples establish no measured physical saving or emissions effect.
 
 [Back to RGW projects](../GLOBAL.md)
