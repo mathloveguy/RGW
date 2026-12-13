@@ -73,34 +73,45 @@ def proof_constants():
         raise ArithmeticError("Recheck the derivative and existence bounds.")
 
 
+def image(z, t, rho):
+    # t/conjugate(z) = t*z/|z|^2 for real t.
+    h = tuple(v*(p/v.norm2()) for p, v in zip(t, z))
+    common = sum(h, ZERO)*rho
+    return tuple(a+i+common for a, i in zip(U, h))
+
+
 def enclosure(t, s, rho):
     """Enclose Vneg at one corner. Rounding affects precision, never acceptance."""
-    def apply(z):
-        # t/conjugate(z) = t*z/|z|^2 for real t.
-        h = tuple(v*(p/v.norm2()) for p, v in zip(t, z))
-        common = sum(h, ZERO)*rho
-        return tuple(a+i+common for a, i in zip(U, h))
-
     z = U
     for _ in range(14):
-        z = tuple(v.rounded() for v in apply(z))
-    if any((v-u).norm2() > D**2 for v, u in zip(z, U)):
+        z = tuple(v.rounded() for v in image(z, t, rho))
+    return bound_candidate(z, t, s, rho)
+
+
+def bound_candidate(z, t, s, rho):
+    """Verify a rational trial point for an in-domain three-phase case."""
+    if len(z) != 3 or any((v-u).norm2() > D**2 for v, u in zip(z, U)):
         raise ArithmeticError("Candidate outside the certified region")
-    residual2 = max((v-c).norm2() for v, c in zip(apply(z), z))
+    residual2 = max((v-c).norm2() for v, c in zip(image(z, t, rho), z))
     error = sqrt_bounds(residual2)[1] / (1-ALPHA)
     seq = sum((a*v for a, v in zip(U, z)), ZERO)
     lo, hi = sqrt_bounds(seq.norm2())
     return max(F(0), s*lo/3 - s*error), s*hi/3 + s*error
 
 
-def certify(low, high, s=F(230), r=F("0.4"), rho=F(1), limit=F(1)):
-    """Uniform bounds per phase in W, source in V, r in ohms, rho neutral/phase."""
+def check_inputs(low, high, s, r, rho, limit):
     proof_constants()
     low, high, s, r, rho, limit = map(F, (low, high, s, r, rho, limit))
     if not (220 <= s <= 240 and r > 0 and 0 <= rho <= 1 and 0 < limit <= 1):
         raise ValueError("Require 220 <= s <= 240, r > 0, 0 <= rho <= 1, 0 < limit <= 1.")
     if low > high or max(abs(low), abs(high))*r > Q*s*s:
         raise ValueError("Outside proof domain. Check ordering and normalized powers.")
+    return low, high, s, r, rho, limit
+
+
+def certify(low, high, s=F(230), r=F("0.4"), rho=F(1), limit=F(1)):
+    """Uniform bounds per phase in W, source in V, r in ohms, rho neutral/phase."""
+    low, high, s, r, rho, limit = check_inputs(low, high, s, r, rho, limit)
     rows = []
     for point in product(sorted({low, high}), repeat=3):
         lo, hi = enclosure(tuple(p*r/s**2 for p in point), s, rho)

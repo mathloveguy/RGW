@@ -1,0 +1,52 @@
+# Exact signed cap for R1
+
+**13 December 2026 · AI derivation, conditional on [R1 §§1–3](THEOREM.md).** Set $k=3B/s$. For $0<p=rL/s^2\le q$, the worst point of $[-L,L]^3$ is a permutation of $(+L,-L,-L)$. The opposite pattern ties only when $\rho=0$.
+
+Run [`python3 projects/grid-envelopes/signed.py`](signed.py) from the root to bracket the algebraic threshold and check both endpoints with the contraction method.
+
+## Comparing the corners
+
+By separate convexity it suffices to check corners. The two uniform corners give zero since all currents are the same real multiple of their respective source phasors. Cycling phases and rotating the reference back preserves the measurement magnitude. It suffices to consider normalized injections $(t,-t,-t)$ with $t=\pm p$. Conjugation and exchanging the last two phases preserve this problem. By uniqueness, $x=\rho\sum_i h_i$ and $a=h_1$ are real. Since $h_j\overline{u_j+x}=t_j-|h_j|^2$ is real, write $h_j=-v(u_j+x)$ for $j=2,3$, with the same real $v$. Define $d=1-x+x^2$. Then
+
+$$
+ a(1+x+a)=t=dv(1-v),\qquad
+ w=a+(1+x)v,\qquad
+ x=\rho[a+(1-2x)v]=\rho(w-3xv).
+$$
+
+We have $|x|\le3q/0.93<0.05$ and $|a|,|v|<0.02$ from $|h_j|\le q/0.93$ and $|u_j+x|\ge0.95$. For any trial $x\in[-0.05,0.05]$, each scalar equation has a unique root in $(-0.02,0.02)$ by monotonicity and endpoint substitution. Both roots and $w$ have the sign of $t$. At an actual solution $x$ also has that sign if $\rho>0$.
+
+Regard $x$ as independent and hold $t$ fixed. Implicit differentiation gives
+
+$$
+ \frac{1}{t}\frac{\partial w}{\partial x}
+ =-\frac{1}{(1+x+a)(1+x+2a)}+
+ \frac{1}{d(1-v)}+\frac{(1+x)(1-2x)}{d^2(1-2v)}
+ \ge -\frac{1}{0.93\cdot0.91}+\frac{1}{1.06\cdot1.02}+
+ \frac{0.95\cdot0.90}{1.06^2\cdot1.04}>0 .
+$$
+
+Thus $|w|$ increases with $x$ for either sign. At $x=0$ both magnitudes equal $(\sqrt{1+4p}-\sqrt{1-4p})/2>2p$, by rationalizing and strict concavity of the square root. A moving neutral therefore increases the magnitude for $t=p$ and decreases it for $t=-p$. In particular, the maximum $W(p)$ exceeds $k$ already at $p=k/2<q$.
+
+## Algebraic threshold
+
+The maximum is continuous and strictly increasing from zero. Indeed, every point of a smaller cube is interior to a larger cube, and separate strict convexity in §3 rules out an interior maximizer of $|w|^2$. At the unique crossing $W(p)=k$, $t=p$ and $0<v<k$ since $a>0$, $x\ge0$. Put $y=\rho k$, $D=1+3\rho v$. Substituting $x=y/D$ and $a=k-(1+x)v$ gives the quartic
+
+$$
+ Q(v)=k[(1-2v)D(D+y)+kD^2]-v(1-v)(2D^2+yD+2y^2)=0 .
+$$
+
+Conversely, any root in $(0,k)$ reconstructs $0\le x\le k$, $|a|\le k$, $0<p=dv(1-v)<k<q$, and $|z_j-u_j|\le2k<0.07$. Hence it gives the physical branch at the crossing. Uniqueness of that branch and the crossing imply uniqueness of this root. The endpoint signs follow from $Q/D^2=a(1+x+a)-dv(1-v)$, which is positive at $v=0$ and negative at $v=k$.
+
+The exact cap is $L_\pm=(s^2/r)dv(1-v)$. Any larger cube contains a violation still inside the proof domain. For bisection, $dv(1-v)$ increases on $[0,k]$ because $x=y/D$ is nonincreasing and below $1/2$. At $s=230$, $r=0.4$, $\rho=B=1$, rational bisection gives $856.600450240132$–$856.600450240133$ W. The R1 contraction checker independently certifies the lower endpoint and rejects the upper endpoint, using these exact decimals in `verify.py --box -L L`. Its displayed bounds round outwards to ten decimal places.
+
+## Parameter dependence
+
+At fixed $p>0$ on the winning branch, $x(\rho)$ is continuous and injective since $a,v$ at given $x$ determine $\rho=x/[a+(1-2x)v]$. As $x(0)=0$ and $x(\rho)>0$ otherwise, $x$ and $W$ strictly increase with $\rho$. The cap therefore decreases with $\rho$.
+
+For $\sigma=(1,-1,-1)$, differentiating in $p$ as in §3 gives
+$\|h'\|_\infty\le 1/[0.93(1-\alpha)]<1.16$ and
+$\max_i|h_i'-\sigma_i u_i|\le0.07/0.93+0.066(1.16)<0.16$.
+Since $\sum_i\sigma_i u_i^2=2$ and $W=w$ here, $1.5<W'<2.5$. Thus $2pW'>3p>2.5p\ge W$. At fixed $B$ the derivative of $L_\pm$ in $s$ is $s(2p-W/W')/r>0$. The cap decreases in $r$ directly.
+
+For $s\in[220,240]$ V, $r\in[0.38,0.42]$ Ω, $\rho\in[0,1]$ and fixed $B=1$ V, the tight common signed cap occurs at $s=220$, $r=0.42$, $\rho=1$, $B=1$. It is between $780.084606125543$ and $780.084606125544$ W. These digits distinguish algorithms on synthetic inputs. They do not represent measurement precision.

@@ -1,6 +1,6 @@
 # How much power can three homes exchange independently?
 
-[Portfolio](../GLOBAL.md) · [Derivation](THEOREM.md) · [Reproduction](verify.py) · [Next research task](NEXT.md)
+[Portfolio](../GLOBAL.md) · [Derivation](THEOREM.md) · [Signed cap](SIGNED.md) · [Asymmetric limits](FRONTIER.md) · [Tool comparison](COMPARISON.md) · [IEEE feeder](EUROPEAN.md) · [Next research task](NEXT.md)
 
 **The practical question.** Suppose three households on different phases can each send electricity from rooftop solar or draw electricity to charge a battery. A study checks them all exporting. Another checks them all consuming. Is the whole range covered?
 
@@ -22,9 +22,11 @@ We derived a condition under which the largest imbalance across every combinatio
 |---|---:|---|
 | Export only | 1,770 W exactly | One exports, two idle |
 | Import only | Between 1,660.80712 and 1,660.80713 W | Two import, one idle |
-| Either direction | Between 856.60045 and 856.60046 W | Two import and one exports at the upper test point |
+| Either direction | Between 856.600450240132 and 856.600450240133 W | Two import and one exports |
 
-The first two have [closed-form answers](THEOREM.md). The third is bracketed by certified enclosures. The extra digits let another implementation detect small discrepancies. **These are artificial test inputs. No operating limits or emissions savings are claimed for a real network.**
+The first two have [closed-form answers](THEOREM.md). A [quartic equation](SIGNED.md) now gives the exact signed threshold. For equal resistances and a moving neutral, two imports and one export always give the largest imbalance on the symmetric cube in the proof domain. With a fixed neutral the opposite pattern ties. The extra digits let another implementation detect small discrepancies. **These are artificial test inputs. No operating limits or emissions savings are claimed for a real network.**
+
+**R10 · Unequal import and export limits.** The [general rule](FRONTIER.md) covers any common interval in the proof domain. Test one household at the high endpoint and two at the low endpoint. For example, if every household can import 1,300 W, each can independently export up to about 384.21 W. The assumptions on equal resistances and source symmetry matter.
 
 ## Reproduce the comparison
 
@@ -33,6 +35,9 @@ From the repository root, use Python 3.10 or newer. No external packages, data, 
 ~~~sh
 python3 projects/grid-envelopes/verify.py
 python3 projects/grid-envelopes/verify.py --box -1300 1300
+python3 projects/grid-envelopes/signed.py
+python3 projects/grid-envelopes/frontier.py
+python3 projects/grid-envelopes/neutral.py
 ~~~
 
 [Inputs](cases.csv) · [Recorded output](results.txt). The default command checks the scalar inequalities and computes conservative bounds for all supplied cases. It exits with an error on a changed expected verdict. Choose a common range with `--box LOW HIGH`. Use `--help` for the source, resistance, neutral ratio and voltage imbalance limit. Values outside the proof domain are rejected.
@@ -41,12 +46,28 @@ python3 projects/grid-envelopes/verify.py --box -1300 1300
 - **VIOLATION** gives a particular combination that violates the limit. A uniqueness argument in the proof excludes a second acceptable solution at that point.
 - **UNRESOLVED** means the enclosure straddles the limit. At exactly 1,770 W the analytical proof settles equality while finite precision in the checker leaves it undecided. This is an intentional test of how the tool reports uncertainty.
 
+The signed-cap script bisects the polynomial with rational numbers and checks the printed endpoints using the original verifier. For an independent numerical check, [neutral.py](neutral.py) fixes the source ground and solves for the receiving neutral voltage $n$. For each phase with source $E$, set $D=E-n$. The high-voltage phase-to-neutral solution is $V=D(1+\sqrt{1+4rP/|D|^2})/2$. A two-real-variable Newton solve balances the neutral current, then conductor drops give a separate power and current check.
+
+At (−1,300, −1,300, +1,300) W the neutral is $2.21786-3.84144i$ V. The script prints all phasors. Maximum complex power error was below $10^{-8}$ VA and neutral current mismatch below $10^{-10}$ A. The resulting 1.5234702146654 V falls inside the rational interval. This floating-point calculation tests the witness only.
+
 ## Where this fits
 
 [SA Power Networks](https://control.sapowernetworks.com.au/industry/flexible-exports/) describes an actual use of flexible solar exports. [Research on robust envelopes](https://arxiv.org/abs/2404.03355) addresses the wider problem. [PowerOptLab.jl](https://github.com/frederikgeth/PowerOptLab.jl/blob/4dc76ca9eb72edafc4afdbf51f582837c34097bd/docs/src/problems/doe_quantification_review.md#L125-L132) explicitly identifies the gap between sampling and a guarantee covering every combination.
 
 The starting point was its [fixed-neutral analytical example](https://github.com/frederikgeth/PowerOptLab.jl/blob/4dc76ca9eb72edafc4afdbf51f582837c34097bd/docs/src/tutorials/doe_analytic_reference.md). We used exact 120° source angles and added a variable shared return path. We examined public documentation and wrote our own model and checker. We did not run the upstream Julia solver or obtain a request from its authors.
 
+**R2 · Comparing implementations.** The [source review and angle check](COMPARISON.md) found that the upstream decimal angles can reverse a verdict within a billionth of a volt. For a more stable test use ±860 W. Holding all other assumptions fixed, grounding the receiving neutral passes and letting it move fails. A [DSS-Extensions replay](DSS.md) confirmed the grounding change. Its degree conversion also broke rotation symmetry in a near-limit test. The reviewed scenario checks alone leave the continuous signed range undecided.
+
+**R5 · Unequal phases.** At ±850 W, replacing three 0.40 Ω phase resistances with 0.38, 0.40 and 0.42 Ω keeps their mean but changes a pass into a failure. The [continuous resistance analysis](UNEQUAL.md) gives a cap of about 846.89 W when that mean is fixed and 816.07 W when each phase can vary independently across the same range. The neutral stays at 0.40 Ω in both tests.
+
+**R7 · Two customers on one phase.** A [two-section feeder](GROUPS.md) passes even if each phase uses any common fraction of its import allowance. Two customers on the same phase can still violate the voltage floor by choosing different fractions. Their locations give them opposite effects on the critical voltage.
+
+**R12 · A 55-customer benchmark.** On the [IEEE European LV feeder](EUROPEAN.md), seven on/off phase patterns decide both tested voltage bands for independent imports up to 2.20 times the peak profile. A reactive-power difference in the packaged loads raises the feasible multiplier about 6.6% for one band and lowers it about 10.3% for the other. All-on tests miss both reversals.
+
+**R13 · One changed power factor.** Set LOAD29 alone to 0.80 lagging. At 1.515 times the peak profile, every common fraction per phase passes. Full use by B and LOAD29 alone fails. A [derivative bound](EU_PROOF.md) shows that this dispatch decides the 0.95–1.10 pu test through a multiplier of 1.527.
+
+**R8 · Allocating 10 kW.** With three published forecasts and a [synthetic local constraint](ALLOCATION.md), shifting 80 W of allowance between customers keeps the total while covering every independent export. The worked example comes from Project Symphony. Its actual feeder was not modeled here.
+
 A useful outcome would be a developer discovering an incorrect guarantee before a planning tool is used, or an engineer identifying a less restrictive option worth studying. Either would still require engineering review. To establish an emissions effect we would have to trace a changed decision to actual energy delivered, the generation it displaced and any offsetting effects.
 
-**Review status.** AI-assisted derivation and implementation, separate AI review of the mathematics, and reproducible arithmetic checks. Expert review, novelty, applicability to realistic networks and external use remain open.
+**Review status.** The individual notes distinguish author checks from separate AI review. R12 and R13 have an AI derivation, arithmetic checks and solver comparisons. They await independent review. Expert validation, novelty, applicability to operating networks and external use remain open.

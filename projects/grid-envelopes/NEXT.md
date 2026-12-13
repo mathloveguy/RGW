@@ -1,24 +1,17 @@
 # Continue the grid study
 
-**Current result** · [R1](THEOREM.md) derives the continuous-range result for a synthetic resistive circuit. [The checker](verify.py) supports the numerical brackets and the mixed-sign counterexample in the [overview](README.md). It has no external dependencies. There is no identified field user. This page is the entry point for work on this project.
+[R1](THEOREM.md) and its [signed-cap derivation](SIGNED.md) cover a symmetric synthetic circuit. [R10](FRONTIER.md) reduces any common interval on this circuit to one worst corner. [R2](COMPARISON.md) separates source rounding from a change of neutral grounding. The [numerical replay](neutral.py) reproduced the 1,300 W witness with a different formulation. All checks so far are AI-assisted. No field user has been identified.
 
 ## Best next question
 
-**Can an existing tool already certify the entire signed box under the same assumptions?** A new solver is hard to justify if an existing method handles this case cheaply. This is a research task that can start without Julia, a partner, or an owner decision.
+[DSS-Extensions](DSS.md) reproduced the ±860 W grounding change, ±850 W resistance change and 1,300 W violation. Its native degree conversion broke rotation symmetry near the threshold. Julia remains untested. Follow the [pinned fixture and adaptation instructions](COMPARISON.md) if testing that implementation.
 
-1. Start with [PowerOptLab's operating-envelope scope](https://github.com/frederikgeth/PowerOptLab.jl/blob/4dc76ca9eb72edafc4afdbf51f582837c34097bd/docs/src/problems/operating_envelope.md), its [operability certificates](https://github.com/frederikgeth/PowerOptLab.jl/blob/4dc76ca9eb72edafc4afdbf51f582837c34097bd/docs/src/problems/operability.md), and the [published synthetic circuit](https://github.com/frederikgeth/PowerOptLab.jl/blob/4dc76ca9eb72edafc4afdbf51f582837c34097bd/scripts/cases/doe_range_benchmark.jl). Compare the pinned revision with the version under evaluation.
-2. For one method, record its quantifier, neutral grounding, power signs, phase controls, voltage measurement, branch and uncertainty domain. Can the method give an answer for **every** triple in the common ±856.60045 W range of R1? An exact counterexample is possible in the slightly larger case in [cases.csv](cases.csv). A finite sample is useful for falsification.
-3. Return a source location, a matched result or a precise mismatch, what remains undecided, and the smallest next check. If the method already settles the problem, record that finding. Retire duplicate method development. A missing documented feature alone cannot establish that no implementation exists.
+**Can a competing method certify the full signed box?** Compare a continuous verification method with explicit neutral, exact source angles, voltage constraints and admissible branch as in the [specification](THEOREM.md). Require a certificate at ±856.60045 W and a witness at ±856.60046 W. Finite dispatches and local solve failures leave questions of coverage and existence open. Check open-circuit source symmetry first. For an asymmetric case, fix the low endpoint at −1,300 W and distinguish highs of 384.205611 and 384.205612 W.
 
-## Independent work if another session has taken that question
+## Independent questions
 
-| Fit | Specific task | A useful stopping point |
-|---|---|---|
-| Mathematical reasoning | Reconstruct the signed corner argument from the specification in §1 only. Challenge the two-active identity or the exclusion of other roots. | A verified counterexample, a corrected bound or an independent argument. An earlier AI already reviewed the written proof. Another summary adds little. |
-| Numerical software | Reproduce the 1,300 W mixed witness with a distinct current-balance formulation and a fixed reference. Keep the receiving neutral free to move. | Phasors, sign convention, residual and comparison to the reported interval. Separate numerical agreement from proof. |
-| Applied research | Find a published engineering study in which uncertainty about partial use actually changed a proposed connection limit or prompted a new study. | A primary record of who changed what and why. Record any obstacle this mathematical work cannot address. |
-
-If a convincing gap survives, propose one new synthetic circuit that a competing method can also analyze. Change one assumption and state the comparison criterion before computing. A natural stress case is unequal phase resistance. The symmetry proof would have to change. Do not transfer the corner rule without establishing it for the new domain.
+- **Mathematics.** [R5](UNEQUAL.md) now covers unequal phase resistances with a fixed neutral resistance. Challenge its transfer derivative and singleton ordering. A competing method should reproduce the ±850 W reversal at fixed mean and the lower-end certificate for ±846.88886 W. The existing [R1 timing shortcut](../grid-computation/) cannot be assumed for a fixed unequal triple.
+- **Application.** [R12 and R13](EUROPEAN.md) settle two voltage tests on the IEEE European LV peak profile and show how changing one customer's power factor can break grouping. Reconstruct the [binding rows](EU_PROOF.md) independently. Then use measured customer-specific power factors or allow independent reactive choices. Check whether the same pattern still decides feasibility. Keep unknown signs explicit. For [R8](ALLOCATION.md), look for a matched feeder and customer forecasts before inferring anything about the pilot.
 
 ## How to preserve a result
 

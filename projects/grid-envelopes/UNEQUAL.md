@@ -1,0 +1,93 @@
+# R5 · Is the mean phase resistance enough?
+
+**No.** At 850 W per phase the equal-resistance model passes. Two imports of 850 W on 0.38 and 0.40 Ω phases together with one export of 850 W on the 0.42 Ω phase breach 1 V, despite the same mean resistance. Keep the neutral at 0.40 Ω throughout.
+
+| Allowed phase resistances (Ω) | Worst negative sequence at ±850 W | Largest common symmetric cap per phase |
+|---|---:|---:|
+| All 0.40 | 0.99223928 V | [856.60045, 856.60046] W |
+| Each 0.38–0.42 with mean 0.40 | 1.00369573 V | [846.88886, 846.88887] W |
+| Each 0.38–0.42 independently | 1.04187267 V | [816.07323, 816.07324] W |
+
+From the root, run [`python3 projects/grid-envelopes/unequal.py`](unequal.py) for outward rational enclosures and [`python3 projects/grid-envelopes/neutral.py`](neutral.py) for a separate floating-point current-balance replay. The latter gives 1.0036957316817 V for the failing triple. This AI-derived extension and its AI review concern a synthetic resistive circuit. No field calibration or operational recommendation is implied.
+
+## Why finitely many tests cover both continuous ranges
+
+Use the [R1 specification and notation](THEOREM.md#1-model-and-scope) with $s=230$ V, $B=1$ V and resistance unit $r_0=0.4$ Ω. The only change is the phase resistances $r_i=r_0d_i$, with $0.95\le d_i\le1.05$. Set $D=\operatorname{diag}(d)$, $A=D+\mathbf1\mathbf1^T$, $t_i=r_0 P_i/s^2$ and $p=r_0 L/s^2\le q=0.0141$. Then
+
+$$
+h_i=t_i/\overline{z_i},\qquad z=u+Ah,\qquad w=u^Tz=u^TDh,\qquad N=s|w|/3 .
+$$
+
+The zero cube is trivial. Take $p>0$. Row and column sums of $A$ are at most 4.05. With $m=0.93$, the image radius $4.05q/m<0.07$ and contraction factor $4.05q/m^2<\alpha=0.067$ give the same unique high-voltage branch as in R1. Every solution above the 200 V floor is within $4.05q(230/200)<0.07$ of $u$ in maximum norm, and this whole ball satisfies the voltage limits. The contraction also gives smooth dependence by the implicit function theorem.
+
+### Power vertices
+
+Fix $D$ and differentiate in one $t_j$. Write $T=\operatorname{diag}(t_i/\overline{z_i}^2)$. As in [R1 §3](THEOREM.md#3-why-corners-suffice-here), $h'=e_j/\overline{z_j}-T\overline{z'}$ and $z'=Ah'$. Hence
+
+$$
+\|h'\|_1\le\frac1{m(1-\alpha)}<1.16,\quad
+\|z'\|_\infty<2.05(1.16)<2.38,\quad
+|w'|\ge\frac{0.95}{1.07}-1.05\alpha(1.16)>0.80.
+$$
+
+Differentiating once more gives
+$|w''|\le 1.05\|h''\|_1\le 1.05[2(2.38)/m^2+6q(2.38)^2/m^3]/(1-\alpha)<6.9$.
+Since $|w|\le3(1.05)p/m<3.39p<0.048$, half the second derivative of $|w|^2$ exceeds $0.8^2-0.048(6.9)>0$. Move each power to an endpoint without decreasing the maximum.
+
+### Resistance vertices
+
+Now $t_i=\sigma_i p$ with $\sigma_i\in\{-1,1\}$. Vary $d$ along a single coordinate or a transfer between two coordinates. Write $E=D'$ with diagonal $\delta=e_i$ or $e_i-e_j$ respectively. Primes now refer to this variation. We have
+
+$$
+z'=Eh+Ah',\quad h'=-T\overline{z'},\qquad
+z''=2Eh'+Ah'',\quad h''_i=2t_i(\overline{z'_i})^2/\overline{z_i}^3-(T\overline{z''})_i.
+$$
+
+In the maximum norm these imply
+
+$$
+\|z'\|_\infty\le\frac{p}{m(1-\alpha)}<1.16p,\quad
+\|h'\|_\infty<1.35p^2,\quad
+\|h''\|_\infty\le\frac{2(1.16)^2/m^3+2(1.35)/m^2}{1-\alpha}p^3<7p^3 .
+$$
+
+Write $H=w/p$ and $H_0=\sum_i d_i\sigma_i u_i^2$. Each $h_i/p$ differs from $\sigma_i u_i$ by at most $0.07/m$. Thus
+
+$$
+|H'-H_0'|\le 2(0.07)/m+3(1.05)(1.35)q<0.211,\quad
+|H''|\le[4(1.35)+3(1.05)(7)q]p<5.72p .
+$$
+
+The leading derivative $H_0'$ has magnitude 1 for a single coordinate and either 1 or $\sqrt3$ for a transfer by the 120° spacing. So $|H'|>0.78$ and $|H'|^2+\operatorname{Re}(\overline H H'')>0.78^2-3.39(5.72)q>0$.
+
+With independent resistances, move each to an endpoint. With fixed sum 3, transfer between any two interior coordinates until one reaches its bound, choosing the better endpoint. Repetition leaves at most one interior coordinate, forcing a permutation of $(0.95,1,1.05)$. The checker evaluates all 8 or 6 resistance vertices against all eight power corners. It uses $u^Tz$ in the residual enclosure. Nested power cubes then give the cap brackets.
+
+### Which phase should carry the largest resistance?
+
+A further reduction is possible. Since $|H-H_0|<0.238$, comparison with $d=(1,1,1)$ gives $|H|<0.388$ at uniform signs and $1.612<|H|<2.388$ at mixed signs. Call the phase with the single opposite sign $i$, the others $j,k$. For a single coordinate increase or a transfer $e_i-e_j$, $|H_0'|=1$. The error in $\operatorname{Re}(\overline H H')$ relative to its leading value is below $0.238+2.388(0.211)<0.743$. The leading values for increasing $i$, increasing $j$ and transferring from $j$ to $i$ are
+
+$$
+ d_i+(d_j+d_k)/2,\qquad d_j+(d_i-d_k)/2,\qquad d_k+(d_i-d_j)/2 .
+$$
+
+Each is at least 0.90. Thus unconstrained resistances are worst at all three maxima. With the fixed mean, increase the singleton resistance to its maximum first, then use transfer convexity on the other two. This conclusion uses the symmetric power bounds and exact source angles. The checker does not assume this ordering.
+
+### Why the single opposite sign is export
+
+By cyclic rotation place the singleton on phase 1. Set $\sigma=(1,-1,-1)$, $b=\sigma\odot u$ and use componentwise multiplication and division below. For $\tau=\pm p$, put $f_\tau=h(\tau\sigma)/\tau$. Then
+
+$$
+ f_\tau=b/(1+g_\tau),\qquad g_\tau=\tau u\odot\overline{Af_\tau}.
+$$
+
+Use the maximum norm. We have $\|g_\tau\|\le0.07$ and $\|f_\tau-b\|\le0.07/0.93$. Consequently $\|g_++g_-\|\le 2p(4.05)(0.07)/0.93<0.009$. The product $J=(1+g_+)(1+g_-)$ has $\|J-1\|<0.014$ and each component has magnitude at least $0.93^2$.
+
+Let $M=(f_++f_-)/2$ and $K=(f_+-f_-)/(2p)$. Adding the fractions gives $\|M-b\|\le (0.009/2+0.07^2)/0.93^2<0.011$. Subtraction yields $K=-b\odot u\odot\overline{AM}/J$. Since $\sum b_i=2$, $\|Ab\|\le3.05$. Therefore $K_0=-b\odot u\odot\overline{Ab}$ satisfies
+
+$$
+\|K-K_0\|\le [4.05(0.011)+3.05(0.014)]/0.93^2<0.102 .
+$$
+
+Write $E_0=u^TDM$, $E_1=u^TDK$. Then $|E_0-2|<0.15+3.15(0.011)<0.185$. Also $u^TDK_0=-\sum d_i^2u_i^2-2\sum d_i\sigma_i$, so $|E_1-2|<3(0.1025)+6(0.05)+3.15(0.102)<0.93$. Thus $\operatorname{Re}(\overline{E_0}E_1)>4-2(0.185)-2.185(0.93)>0$, giving $|E_0+pE_1|>|E_0-pE_1|$.
+
+Hence one export on the highest resistance and two imports attain the maximum for each uncertainty set. The two orders of the remaining phases agree by conjugation. The full vertex check above remains independent of this last reduction.

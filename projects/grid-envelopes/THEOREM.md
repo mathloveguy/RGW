@@ -144,6 +144,8 @@ If $\rho=0$ the one- and two-phase values tie for either direction. For $s=230$,
 
 ## 5. Mixed signs and machine-checkable enclosures
 
+**13 December 2026 extension.** [The exact signed threshold](SIGNED.md) uses §§1–3 to order the two mixed corners, derive the cap as a root of a polynomial of degree at most four and prove parameter monotonicity. The [one-corner result](FRONTIER.md) extends the ordering to every common interval and gives the largest upper endpoint for a fixed lower endpoint. The independent enclosure method below still checks all corners.
+
 The checker uses Section 3 directly. It does not plug in the closed-form capacities. At each corner it computes a rounded candidate in the field of rational combinations $a+b\omega$, then recomputes the exact residual. In this field $|a+b\omega|^2=a^2-ab+b^2$ and $\omega^2=-1-\omega$. All square-root enclosures use integer square roots with outward rounding.
 
 If the candidate $\hat z$ lies in the polydisc, the true solution is within $\|F(\hat z)-\hat z\|_\infty/(1-\alpha)$ in maximum norm. Multiplying that radius by $s$ bounds the error in the voltage imbalance, since the three weights have unit magnitude and the measurement divides by three. If the enclosure satisfies $\mathrm{lo}\le B<\mathrm{hi}$, the checker returns `UNRESOLVED`. This does not imply nonexistence.
