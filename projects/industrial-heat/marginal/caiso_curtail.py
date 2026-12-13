@@ -148,8 +148,10 @@ def main():
     ap.add_argument("--curtail", required=True)
     ap.add_argument("--prices", help="observed hub prices from caiso_prices.py")
     ap.add_argument("--rtpd", help="15-minute price cache from caiso_rtpd.py")
+    ap.add_argument("--minimum", type=float, default=0.0,
+                    help="count System curtailment only in intervals of at least this many MW")
     a = ap.parse_args()
-    share, energy = shares(a.curtail)
+    share, energy = shares(a.curtail, minimum=a.minimum)
     month = np.array([(START + timedelta(hours=i)).month for i in range(8760)])
     hod = np.arange(8760) % 24
     warm = (month >= 5) & (month <= 9)
@@ -181,7 +183,7 @@ def main():
         from caiso_rtpd import fetch
         rt = fetch(a.rtpd)
         for hub in ("TH_NP15_GEN-APND", "TH_SP15_GEN-APND"):
-            strict = shares(a.curtail, rt, hub)[0]["strict"]
+            strict = shares(a.curtail, rt, hub, minimum=a.minimum)[0]["strict"]
             print(f"System curtailment priced at or below $0 at {hub}: "
                   f"{strict.sum():.0f} of {share['System'].sum():.0f} hour-equivalents")
             name = hub.split("_")[1]
