@@ -16,12 +16,12 @@ Each scenario may have a different fixed policy. These are static existence and 
 
 ### Evidence and replay
 
-The [role audit](INDEPENDENT_LOAD_PANEL_ROLE_REVIEW_v3.md) and [complete-panel review](INDEPENDENT_LOAD_PANEL_178_REVIEW_v2.md) describe the checks. The full v3 replay package and its delivery note remain local.
+The [role audit](INDEPENDENT_LOAD_PANEL_ROLE_REVIEW_v3.md) and [complete-panel review](INDEPENDENT_LOAD_PANEL_178_REVIEW_v2.md) describe the checks. Download the [full v3 replay](rgw_independent_load_panel_v3.zip) and follow the [delivery note](INDEPENDENT_LOAD_PANEL_178_PORTABLE_v3.md).
 
 - [08:03 execution report](EXECUTION_RESULTS_0803KST.md): the development, exact contract and historical review states.
 - [Complete-panel independent review](INDEPENDENT_LOAD_PANEL_178_REVIEW_v2.md), [input-role successor review](INDEPENDENT_LOAD_PANEL_ROLE_REVIEW_v3.md) and [preserved correction](INDEPENDENT_LOAD_PANEL_v2_ROLE_CORRECTION.md).
-- Single-case full-domain portable proof (local file `rgw_independent_load_feasibility_v2.zip`): run python run_feasibility.py. SHA256 ca084d57f27e2f2e4a83b8af580763d23c2b76e86da3bbe49cee5830c6231190. Actual fresh extraction passed with source-workspace reads, optimizer imports, network and subprocess use guarded.
-- Exact adverse-point portable proof (local file `rgw_adverse_independent_demand_point_v1.zip`): run python run_point.py. SHA256 5a96df9237bec4864f6110319ac5bb4cf8b9740b721cd25a87f40b570f270ad6.
+- Single-case full-domain portable proof ([ZIP](rgw_independent_load_feasibility_v2.zip)): run python run_feasibility.py. SHA256 ca084d57f27e2f2e4a83b8af580763d23c2b76e86da3bbe49cee5830c6231190. Actual fresh extraction passed with source-workspace reads, optimizer imports, network and subprocess use guarded.
+- Exact adverse-point portable proof ([ZIP](rgw_adverse_independent_demand_point_v1.zip)): run python run_point.py. SHA256 5a96df9237bec4864f6110319ac5bb4cf8b9740b721cd25a87f40b570f270ad6.
 - [Affine-kernel review](INDEPENDENT_LOAD_AFFINE_KERNEL_REVIEW_v1.md) and [signed-output review](INDEPENDENT_LOAD_SIGNED_OUTPUT_REVIEW_v2.md).
 
 Independent review here means a separate AI process with independently written checks. It is distinct from outside power-engineering endorsement. The source is an ideal historical benchmark, and the uncertainty set is a declared stress geometry, not a calibrated forecast.
@@ -37,7 +37,7 @@ Independent review here means a separate AI process with independently written c
 
 The necessary/constructive bounds are on summed increments to ideal RATE_A values. They are not investment costs, equipment sizes, renewable capacity or a proved optimum. The independent-demand result uses the simple 60.2-MVA design; it does not silently extend the tighter design to the larger uncertainty set.
 
-Original classification portable package (local file `rgw_complete_classification_v2.zip`), both common-demand constructions (local file `rgw_conditional_designs_v1.zip`), [reviewed 41.19-MVA theorem](RATING_LOWER_BOUND_41MVA_v7.md), [lower-bound review](RATING_LOWER_BOUND_REVIEW_v7.md), and portable exact lower-bound replay (local file `rgw_exact_rating_lower_bound_v7.zip`).
+Original classification portable package ([ZIP](rgw_complete_classification_v2.zip)), both common-demand constructions ([ZIP](rgw_conditional_designs_v1.zip)), [reviewed 41.19-MVA theorem](RATING_LOWER_BOUND_41MVA_v7.md), [lower-bound review](RATING_LOWER_BOUND_REVIEW_v7.md), and portable exact lower-bound replay ([ZIP](rgw_exact_rating_lower_bound_v7.zip)).
 
 The last package runs python run_lower_bound.py; SHA256 0c173319463238aa1188afc9d88b54db5ce2684722191c8356c2d755e9bd3bca. It uses exact rational arithmetic and a complete three-case voltage partition. The global bound is the minimum across those cases. A separate reviewed parent-tube argument connects the four common-demand outage-7 cells to one continuous static solution branch.
 
@@ -63,9 +63,11 @@ The RustPower correction packet (held locally) and [PowerFlowCVXRS covariance co
 
 The [outside-use experiment](EXTERNAL_USE_EXPERIMENT_v1.md) proposes maintainer reproduction first, then a source-bound certificate used in an actual engineering decision. A benchmark calculation, accepted patch, changed decision and measured physical effect are different stages. No tonnes are attributed to this session.
 
+Earlier packages include the [four-task replay](rgw_portable_certificates_v1.zip) and [v6 rating bound](rgw_exact_rating_lower_bound_v6.zip).
+
 ## Reading the historical reports
 
-The [case9 comparison](case9_matched_comparison.zip) and [covariance review](covariance_review_v2.zip) include the original source notices. The eight RGW replay archives remain local pending release approval. Historical reports refer to these by filename and record commands and hashes for their original review environments. Files identified as working files and local checkpoints are outside this repository.
+The [case9 comparison](case9_matched_comparison.zip) and [covariance review](covariance_review_v2.zip) include the original source notices. The owner authorized public release of all eight archives and the v3 delivery note on 13 December 2026. Release statements inside the original files reflect their earlier review status. Third-party notices remain in effect. Historical reports refer to these by filename and record commands and hashes for their original review environments. Files identified as working files and local checkpoints are outside this repository.
 
 ## Durable handoff
 
