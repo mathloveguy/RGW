@@ -1,0 +1,13 @@
+# Final conditional-panel logic review
+
+The final wrapper's coverage and monotone-transfer argument pass review. It is `grid_baseline/capability_rating_v4/verify_conditional_panel.py`, SHA256 `64b99c69436abad99b9876f2812683d6dbe2b97057cb4ec257a388e8a14ba765`. Its frozen integration manifest is `50d7010f569dca07d947c621f9666a40faeb5bc2b92ee833105f07a746d70a6d`; the final report hash is `29c6a41699836fa4d0c174451e032f031ae47d8c25a6b898a5e33c6f5e6b68fc`.
+
+The accepted report contains all178 source-derived scenarios: the base case and177 connected single-branch outages. It fresh-replays175 preserved positives and six new proof regions covering the remaining three contingencies. All700 consumed old source/control/NPZ/box hashes are bound to the outer manifest, while the old panel checker also validates every declared source token and missing-scenario identity. The new cases use exact source-token equivalence, a common rating vector and one fixed Qmax increase. Exact closed-cell coverage supplies the full parameter rectangle for outage7;50/184 use whole rectangles.
+
+The separate frozen `CELL_REVIEW.md` supplies the independent source-table, union and fixed-PV monotonicity argument plus fresh256-bit replay of all six new regions. This final review does not repeat the validator's separate implementation/negative-input audit or claim an independent second implementation of the interval kernel.
+
+The theorem has the correct quantifiers: one declared common physical modification, a separately fixed PG/VG policy for each contingency, and at least one static root for every point of the full parameter rectangle in every included contingency. Original feasible roots remain feasible because the modifications change only positive finite rating bounds and one Q-upper bound; the fixed PV/slack equation and policy models are unchanged. The nine islanding outages remain excluded.
+
+Both preliminary comments are resolved in scope. The final preflight now captures the frozen cell-packet manifest and validates every member's hash and length. The source `THEOREM.md` explicitly identifies `original_full_panel_feasible=False` as context from the separate negative classification, not a fresh infeasibility theorem produced by this positive wrapper. Missing certificates alone are not used as an infeasibility argument.
+
+The wrapper retains its original union-only root scope and failed optimizer qualification. A later separate packet, `grid_theory/conditional_root_identity`, strengthens outage7 root identity by an enlarged contraction tube; it does not alter this frozen report. No physical transition, dynamic security, global optimum, equipment feasibility or emissions claim follows from the static panel.

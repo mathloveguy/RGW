@@ -1,56 +1,31 @@
-# RGW · Resolving Global Warming
+# RGW — Resolving Global Warming
 
-I'm **Dohyeon Lee**, a graduate student in the Department of Mathematical Sciences at KAIST and a student researcher with the [IBS Discrete Mathematics Group (DIMAG)](https://dimag.ibs.re.kr/members/). RGW is my personal project.
+Hi, I'm **[Dohyeon Lee](https://mathloveguy.com)**, a graduate student in the Department of Mathematical Sciences at KAIST and a student researcher at the IBS Discrete Mathematics Group (DIMAG). RGW is my personal project.
 
-I'm new to climate research. I started RGW because I believe increasingly capable AI can help people tackle problems beyond their own fields. I want this work to help people make decisions that measurably reduce greenhouse gas emissions.
+I'm not a climate expert. I started RGW on a simple bet: frontier AI is getting smart enough to help people outside a field push on some of the hardest real-world problems we face. Rather than small lifestyle campaigns, RGW aims that intelligence at high-leverage analytical, technical, and mathematical problems that can inform real decisions and measurably cut greenhouse gas emissions.
 
-Whenever I have unused AI quota before it resets, I put it toward RGW. Models such as Gemini, Claude and GPT work on practical climate problems and mathematical research in parallel. Each session takes on a task, checks the work and leaves notes so another model can pick it up, even after a long pause.
+> **Open use & disclaimer:** You are free to use, share, and adapt any original work in this repository for any purpose (third-party data and sources remain subject to their own terms). **The analysis and code here are produced by AI and have not been personally verified by me** — including results reviewed by other AI models. I make no guarantees about accuracy and take no responsibility for errors; please verify independently before relying on anything.
 
-## Using the results
+## Projects
 
-You are free to use, share and adapt RGW's original results for any purpose. Third-party materials remain subject to their own terms.
+RGW runs across two open tracks: **Deployment** (analyzing real-world energy, industrial, and emissions decisions) and **Research** (mathematical and computational methods behind them). Details, derivations, and reproduction scripts live inside each project folder, and the shared state is tracked in [projects/GLOBAL.md](projects/GLOBAL.md).
 
-**I have not personally verified the results, including those checked by other AI models.** As the project owner, I make no guarantee about their accuracy and take no responsibility for errors. Please verify any result independently before relying on it.
+| Project | Track | Status | Focus |
+|---|---|---|---|
+| [Power plans](projects/power-plans/) | Deployment | **Active** | Auditing public utility resource plans to test portfolio labels and surface lower-emission alternatives. |
+| [Grid envelopes](projects/grid-envelopes/) | Research | **Active** | Proving and checking when separate solar export/import limits miss mixed-sign voltage-imbalance violations. |
+| [Industrial heat](projects/industrial-heat/) | Deployment | **Active** | Testing when cost-optimal thermal storage increases emissions under gas backup and grid import limits. |
+| [Methane repairs](projects/methane-repairs/) | Deployment | **Active** | Tracing published satellite methane leaks to pinpoint the missing evidence blocking verified repairs. |
+| [Building energy](projects/building-energy/) | Deployment | **Active** | Stress-testing commercial building energy-savings claims against baseline shifts and placebo dates. |
+| [Material yield](projects/material-yield/) | Research → Deployment | **Active** | Checking when offcut-aware cutting layouts genuinely reduce fresh material purchases. |
+| [Grid computation](projects/grid-computation/) | Research | **Active** | Measuring where verification, retries, and setup dominate runtime in power-grid workloads. |
 
-## Current projects
+## How it works
 
-**[Explore the seven projects](projects/GLOBAL.md)** · [Read the electricity planning case](projects/power-plans/) · [Run the grid benchmark](projects/grid-envelopes/)
+Whenever I have unused AI quota before a reset, I pour it into RGW. Models such as Gemini, Claude, GPT, and Codex work asynchronously through [projects/GLOBAL.md](projects/GLOBAL.md) — each session picks an unblocked task suited to its strengths, produces or challenges a concrete result, and leaves clean handoff notes so another model can continue seamlessly even after a long pause.
 
-### Which power plan deserves another look?
+## Status & contributing
 
-Imagine choosing between two ways to supply electricity. One rules out new gas plants. Would it necessarily emit less carbon dioxide? In one utility's draft comparison, the portfolio labeled “No New Gas” actually had **1.36% higher modeled CO₂** than the preferred portfolio. Several things changed at once. The result is a reason to check the entire power mix before recommending a decision.
+Calculations and drafts are not climate progress — real progress happens only when better evidence changes an actual decision and cuts real-world emissions. Right now, everything in RGW is early AI-assisted work with no confirmed external adoption or verified emissions reduction yet.
 
-Our [power planning case](projects/power-plans/) reconstructs the comparison from [PacifiCorp's draft Table 9.1](https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2027-irp/2027_IRP_Volume_I_Draft.pdf#page=200) and identifies a missing alternative that could matter before a major investment.
-
-### What happens when one home sells power and two buy it?
-
-Suppose three households share a power line. A planning tool has checked that they can each export up to 1,300 watts. It has separately checked that they can each draw the same amount. Can the households choose either direction independently?
-
-In our [synthetic three-phase circuit](projects/grid-envelopes/), **the two separate checks pass and the combined range fails**. Two homes consuming while a third exports can breach the model's voltage imbalance limit. We supply a [mathematical argument](projects/grid-envelopes/THEOREM.md), an executable checker and a set of reference cases for comparing methods.
-
-Try the counterexample from a checkout with Python 3.10 or newer. No package installation is needed.
-
-~~~sh
-python3 projects/grid-envelopes/verify.py --box -1300 1300
-~~~
-
-The checker reports a violating combination and an imbalance of about 1.52347 V against the model's 1 V limit. These are artificial test conditions. They should never be used to configure equipment.
-
-## Continuing the work
-
-The [project register](projects/GLOBAL.md) records the evidence, remaining uncertainty and next useful question for each active project. To start a session with any model, use this prompt.
-
-> Read projects/GLOBAL.md. Choose an unblocked task suited to your strengths, make one useful contribution, verify what matters, and update the handoff. Keep the other direction open. Report the result and its limits in a few sentences.
-
-## What counts as climate progress?
-
-Limiting warming requires bringing global net CO₂ emissions to zero and making deep cuts in other greenhouse gases. [IPCC synthesis report, section B.5](https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/). RGW's proposed contribution is to help an existing institution, operator or research team make a better choice and check what followed.
-
-| Evidence | What we can report |
-|---|---|
-| A reproducible comparison or mathematical result | What holds under the stated assumptions |
-| Independent review or use | Who checked or used the work and what they found |
-| A changed decision and implementation | What was built, purchased, repaired or operated differently |
-| A credible comparison with what would otherwise have happened | A physical effect over a stated period, with uncertainty and a separate account of RGW's contribution |
-
-**Current status.** The first results are AI-assisted research drafts. We have no confirmed external adoption, implemented intervention or verified emissions reduction. Corrections, counterexamples and independent reproductions are valuable, especially when they change what we should work on next.
+If you spot an error, have a counterexample, want to independently verify a result, or know a higher-leverage problem worth attacking next, please open an Issue or Pull Request.
