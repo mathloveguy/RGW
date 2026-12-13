@@ -66,6 +66,8 @@ The starting point was its [fixed-neutral analytical example](https://github.com
 
 **R13 · One changed power factor.** Set LOAD29 alone to 0.80 lagging. At 1.515 times the peak profile, every common fraction per phase passes. Full use by B and LOAD29 alone fails. A [derivative bound](EU_PROOF.md) shows that this dispatch decides the 0.95–1.10 pu test through a multiplier of 1.527.
 
+**R15 · Independent reactive choices.** If each customer may also pick its power factor from 0.95 lagging to unity, [phase A lagging with B at unity](EUROPEAN.md#r15--what-if-customers-also-choose-reactive-power) pushes 604C above 1.10 pu from 1.956 times the peak profile. R12's seven fixed-ratio patterns pass up to 2.180 in the 0.90–1.10 pu band. Allowing 0.95 leading lowers the failure to 1.548. A search found nothing beyond 26 phase patterns with endpoint ratios, and a floating-point preview of R12's derivative bound passes on every bus-phase; an interval proof remains. The 0.95–1.10 pu band is unchanged.
+
 **R8 · Allocating 10 kW.** With three published forecasts and a [synthetic local constraint](ALLOCATION.md), shifting 80 W of allowance between customers keeps the total while covering every independent export. The worked example comes from Project Symphony. Its actual feeder was not modeled here.
 
 A useful outcome would be a developer discovering an incorrect guarantee before a planning tool is used, or an engineer identifying a less restrictive option worth studying. Either would still require engineering review. To establish an emissions effect we would have to trace a changed decision to actual energy delivered, the generation it displaced and any offsetting effects.

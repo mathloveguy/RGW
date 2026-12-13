@@ -91,3 +91,13 @@ $$
 Write $E_0=u^TDM$, $E_1=u^TDK$. Then $|E_0-2|<0.15+3.15(0.011)<0.185$. Also $u^TDK_0=-\sum d_i^2u_i^2-2\sum d_i\sigma_i$, so $|E_1-2|<3(0.1025)+6(0.05)+3.15(0.102)<0.93$. Thus $\operatorname{Re}(\overline{E_0}E_1)>4-2(0.185)-2.185(0.93)>0$, giving $|E_0+pE_1|>|E_0-pE_1|$.
 
 Hence one export on the highest resistance and two imports attain the maximum for each uncertainty set. The two orders of the remaining phases agree by conjugation. The full vertex check above remains independent of this last reduction.
+
+## Independent replay, 14 December 2026
+
+[`unequal_replay.py`](unequal_replay.py) shares no code with `unequal.py` or `verify.py`. It works in volts and amperes, solves each vertex by Newton's method at 40 significant digits and searches the continuous sets from random starts. Run `python3 projects/grid-envelopes/unequal_replay.py` from the root. It takes under two minutes.
+
+- **Vertices and caps.** The three ±850 W maxima agree with the table to all printed digits, with residuals below 2 × 10⁻³⁹ V. The worst fixed-mean vertex puts the export on 0.42 Ω and the imports on 0.38 and 0.40 Ω. Bisection on the vertex maximum gives caps of 856.60045024, 846.88886515 and 816.07323758 W, each inside its bracket.
+- **Continuous search.** For each set, 400 SLSQP runs over powers and resistances, the fixed mean imposed as an equality, found nothing above the vertex maximum at 850 W or at the upper cap bracket. The best points were vertices, agreeing to within 6 × 10⁻¹⁴ V of floating-point noise.
+- **Derivative bounds.** At 300 random resistances, power corners and loads between 0.2q and q, central differences gave at most 0.105 for $|H'-H_0'|$ (bound 0.211) and 2.43 for $|H''|/p$ (bound 5.72). These were taken along single-coordinate and transfer directions. Along the singleton-ordering moves the smallest $\operatorname{Re}(\overline H H')$ was 0.767, against the guaranteed 0.157. Along single powers, half the second derivative of $|w|^2$ was at least 0.784, against 0.31.
+
+This is a separate AI check of the same model with ordinary floating-point and high-precision arithmetic, not an interval certificate. Sampling cannot prove the derivative bounds. No independent human review has been made.

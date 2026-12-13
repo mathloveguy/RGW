@@ -131,13 +131,27 @@ def main():
 
     with ThreadPoolExecutor(args.threads) as pool:
         list(pool.map(get, jobs))
-    rows = [(*job, digest(load(cache, *job, args.scenario))) for job in jobs]
+    # Merge into the existing manifest so a partial fetch keeps the other rows.
     out = manifest(args.scenario)
+    known = {}
+    if out.exists():
+        with out.open(newline="") as f:
+            for r in csv.DictReader(f):
+                known[(r["region"], r["year"], r["metric"])] = r["sha256_of_json_values"]
+    changed = 0
+    for job in jobs:
+        k = (job[0], str(job[1]), job[2])
+        new = digest(load(cache, *job, args.scenario))
+        if k in known and known[k] != new:
+            print(f"digest differs from the manifest: {k}")
+            changed += 1
+        known[k] = new
     with out.open("w", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
         w.writerow(("region", "year", "metric", "sha256_of_json_values"))
-        w.writerows(rows)
-    print(f"{len(rows)} series in {cache}; digests in {out.name}")
+        w.writerows((*k, v) for k, v in known.items())
+    print(f"{len(jobs)} series in {cache}; {changed} digests changed; "
+          f"{len(known)} rows in {out.name}")
 
 
 if __name__ == "__main__":

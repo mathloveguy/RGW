@@ -6,14 +6,15 @@ balancing authority, free and without license restrictions
 margin is a long-run rate, so it challenges Cambium's LRMER column, not SRMER.
 Each Cambium region is paired with one balancing authority. The UTC series
 is moved cyclically to the clock the CEMS runs use for that region: Central
-Standard Time (UTC - 6) for MISO South and Eastern Standard Time (UTC - 5)
-elsewhere, so the last hours of the year take the first UTC hours. Each run
+Standard Time (UTC - 6) for MISO South and ERCOT, Pacific Standard Time
+(UTC - 8) for CAISO and Eastern Standard Time (UTC - 5) elsewhere, so the last hours of the year take the first UTC hours. Each run
 is repeated with the clock an hour either side, because build margins change
 steeply at sunrise and sunset. Plant E is dispatched on Cambium's 2025 prices,
 as in cambium_test.py.
 
 Run from the repository root:
     python3 projects/industrial-heat/marginal/mbers.py --cache DIR/cambium --mbers DIR
+Add --only ERCOT to score one region.
 """
 import argparse
 import csv
@@ -29,7 +30,8 @@ from fetch_cambium import load  # noqa: E402
 
 PAIRS = [("SERTP", "SOCO", 5), ("MISO South", "MISO", 6), ("MISO Central", "MISO", 5),
          ("PJM East", "PJM", 5), ("PJM West", "PJM", 5), ("NYISO", "NYISO", 5),
-         ("ISONE", "ISONE", 5), ("FRCC", "FPL", 5)]
+         ("ISONE", "ISONE", 5), ("FRCC", "FPL", 5), ("ERCOT", "ERCOT", 6),
+         ("CAISO", "CAISO", 8)]
 
 
 def mber(path, year=2025, offset=5):
@@ -49,9 +51,12 @@ def main():
     ap.add_argument("--cache", required=True)
     ap.add_argument("--mbers", required=True, help="directory of USA_*.csv")
     ap.add_argument("--mber-year", type=int, default=2025)
+    ap.add_argument("--only", nargs="*", help="Cambium regions to score")
     a = ap.parse_args()
     base = plants(2025, 5.0)["E"]
     for region, ba, offset in PAIRS:
+        if a.only and region not in a.only:
+            continue
         rate = mber(Path(a.mbers) / f"USA_{ba}.csv", a.mber_year, offset)
         price = np.asarray(load(a.cache, region, 2025, "energy_cost_enduse"), float)
         rates = {"mber": rate,

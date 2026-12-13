@@ -50,3 +50,15 @@ USA_ISONE.csv,https://mbers-open-data.s3.us-west-2.amazonaws.com/hourly_mbers/US
 USA_FPL.csv,https://mbers-open-data.s3.us-west-2.amazonaws.com/hourly_mbers/USA_FPL.csv,1943338,4dd1cc9d57b086520cc5f622161928092c92e856e2abefa21f5c38c515f6b126,2026-12-13
 bus-eff-feb-2025.pdf,https://www.fpl.com/content/dam/fplgp/us/en/rates/pdf/bus-eff-feb-2025.pdf,99678,da9987314b5506cea4aa79d23c1e1243f75c5e8c333ece7ddb2535cae4f53515,2026-12-13
 electric-tariff-section8.pdf,https://www.fpl.com/rates/pdf/electric-tariff-section8.pdf,1271113,aca4fa294de14821667667e0961f3da9391ae34e3802cd9791d605023dd2b717,2026-12-13
+btal.pdf,https://www.alabamapower.com/content/dam/alabama-power/pdfs-docs/Rates/btal.pdf,163446,b0282012cda163c3ee4299ce75388fdaf7644bda57a6237f90f8f627f2477809,2026-12-13
+bill-calculation-factors-2025.pdf,https://www.alabamapower.com/content/dam/alabama-power/pdfs-docs/bill-calculation-factors/bill-calculation-factors-2025.pdf,14416,ca2b89c0be7fdfcdfcf0886c421a943237ecd12bb2126d944aad7ef8fd36fe9d,2026-12-13
+eal_pst.pdf,https://www.entergyarkansas.com/wp-content/uploads/2024/11/eal_pst.pdf,85046,55d0903e9b1b727493bee4599521574bfd46669b4f993c787e35f4145a3376db,2026-12-14
+ecr_factor.pdf,https://www.entergyarkansas.com/wp-content/uploads/2025/06/ecr_factor.pdf,92623,dbef3fd13870c1095fa27348532688239d4997fb161900464fd8ca5be5790b20,2026-12-14
+emissions-hourly-2025-ca.csv,https://api.epa.gov/easey/bulk-files/emissions/hourly/state/emissions-hourly-2025-ca.csv,430393670,5d003b00538192e127ce02773ba5a78e92d378ac11fef6cb31394a714dcb300f,2026-12-14
+emissions-hourly-2025-tx.csv,https://api.epa.gov/easey/bulk-files/emissions/hourly/state/emissions-hourly-2025-tx.csv,874492152,e36f03343d8006fb1b80efb5f09d9be3ba1e839ac91335888961f67b1efaa591,2026-12-14
+USA_ERCOT.csv,https://mbers-open-data.s3.us-west-2.amazonaws.com/hourly_mbers/USA_ERCOT.csv,2010087,950222239be2d906d99626e66b27849c559162710764422c03eee84526674a2a,2026-12-14
+production-and-curtailments-data-june-december-2025.xlsx,https://www.caiso.com/documents/production-and-curtailments-data-june-december-2025.xlsx,2543639,732bb63d0d75e29db6a9cfb9fa915025be027b9463c2486545a71a3f863448a3,2026-12-14
+ELEC_SCHEDS_B-20.pdf,https://www.pge.com/tariffs/assets/pdf/tariffbook/ELEC_SCHEDS_B-20.pdf,1957263,99507054d39db7d21b7f8abde73f6e7c1a97558cb9feb0a960b115c90db272db,2026-12-14
+USA_CAISO.csv,https://mbers-open-data.s3.us-west-2.amazonaws.com/hourly_mbers/USA_CAISO.csv,2022529,08ab2698f44d3f467efcc6ad4e8b14fe38ba9bff5c793e4cca661bb8499f73c1,2026-12-14
+ELECTRIC_SCHEDULES_TOU-8-RTP.pdf,https://www.sce.com/sites/default/files/custom-files/PDF_Files/ELECTRIC_SCHEDULES_TOU-8-RTP.pdf,466516,bf9718f38d7d32435945dc1d98321b78c5c7c782735ab4bfcd38d6fd80cadeeb,2026-12-14
+la_tmax.csv,https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00093134&startDate=2024-12-31&endDate=2025-12-31&dataTypes=TMAX&units=standard&format=csv&includeStationName=true,24187,8d2a9b747b545a81bf9f31e7402be0f064c9cfb41f96b07f17dc9434a590ab0d,2026-12-14

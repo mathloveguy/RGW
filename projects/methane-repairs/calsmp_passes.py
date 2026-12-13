@@ -1,8 +1,8 @@
 """Pair CARB satellite plume events with public Tanager passes over each source.
 
 Usage:
-  python3 projects/methane-repairs/calsmp_passes.py --stac DIR [--write]
-      [--plumes DIR --coords FILE [--radius 150]]
+  python3 projects/methane-repairs/calsmp_passes.py --stac DIR --versions FILE...
+      [--write] [--plumes DIR --coords FILE [--radius 150]]
 
 DIR holds one file per source label (S01.json ... S42.json), each
 {"features": [...]} with every feature returned by POSTing
@@ -19,6 +19,12 @@ within --radius metres of the source. Each file in that DIR holds the features
 of l4a-ch4-mfa-v3 and v3a to v3g intersecting a box 0.003 degrees of latitude
 (about 330 m) either side of the source. FILE lists label,lat,lon. Without
 --plumes, a detection is a CARB event.
+
+A scene can appear in several collections, and later versions carry refined
+footprints. --versions takes scene dumps from bounding-box searches of all
+l2b-ch4-mfa-v3* collections that cover every source (REFLIGHT.md gives them). A
+scene then counts only through its latest version, so an older, coarser
+footprint cannot add a pass.
 
 A pass is a UTC day with at least one Tanager scene covering the source. Its
 cloud cover (cm:scene:cloud_cover_pct) and the rate detected with 50%
@@ -44,8 +50,21 @@ NO_REPAIR = {"no_exceedance", "no_exceedance_temporary", "below_threshold",
 OPEN = {"met_requirements_further_investigation"}
 
 
-def load_passes(stac):
+ORDER = ["l2b-ch4-mfa-v3" + v for v in ["", "a", "b", "c", "d", "e", "f", "g"]]
+
+
+def latest_versions(files):
+    latest = {}
+    for path in files:
+        for f in json.load(open(path))["features"]:
+            c = ORDER.index(f["collection"])
+            latest[f["id"]] = max(c, latest.get(f["id"], -1))
+    return latest
+
+
+def load_passes(stac, latest):
     passes = {}
+    dropped = 0
     for name in sorted(os.listdir(stac)):
         if not name.endswith(".json"):
             continue
@@ -54,6 +73,9 @@ def load_passes(stac):
         for f in json.load(open(os.path.join(stac, name)))["features"]:
             p = f["properties"]
             if not p["platform"].startswith("tan"):
+                continue
+            if ORDER.index(f["collection"]) < latest.get(f["id"], -1):
+                dropped += 1
                 continue
             d = date.fromisoformat(p["datetime"][:10])
             if d > END:
@@ -65,6 +87,7 @@ def load_passes(stac):
             if d not in best or cand < best[d]:
                 best[d] = cand
         passes[label] = best
+    print(f"scene records superseded by a later version that misses the source: {dropped}")
     return passes
 
 
@@ -90,6 +113,7 @@ def rate(hits, n):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--stac", required=True)
+    ap.add_argument("--versions", nargs="+", required=True)
     ap.add_argument("--write", action="store_true")
     ap.add_argument("--cloud-below", type=float, default=25)
     ap.add_argument("--plumes")
@@ -100,7 +124,7 @@ def main():
     ev = defaultdict(dict)
     for r in rows:
         ev[r["source"]][date.fromisoformat(r["plume_date"])] = r["outcome"]
-    passes = load_passes(a.stac)
+    passes = load_passes(a.stac, latest_versions(a.versions))
     assert set(passes) == set(ev), set(ev) ^ set(passes)
     seen = {s: set(e) for s, e in ev.items()}
     if a.plumes:
