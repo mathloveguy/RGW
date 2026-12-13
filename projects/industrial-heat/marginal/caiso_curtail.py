@@ -114,14 +114,20 @@ def production(path):
             for key, v in acc.items()}
 
 
-def shares(path, rt=None, hub=None, minimum=0.0):
+def shares(path, rt=None, hub=None, minimum=0.0, scale=None):
     """Share of 5-minute intervals in each 2025 PST hour with System, or any, curtailment.
 
     With rt (15-minute prices keyed by (hub, UTC start)), also the share with
     System curtailment in an interval priced at or below $0 at hub ("strict").
-    System intervals count only when at least minimum MW was curtailed.
+    System intervals count only when at least minimum MW was curtailed. With
+    scale (MW of added load from many plants together), a System interval
+    counts for min(1, curtailed MW / scale) instead of 1.
     """
-    seen = {"System": defaultdict(set), "any": defaultdict(set), "strict": defaultdict(set)}
+    seen = {"System": defaultdict(dict), "any": defaultdict(dict), "strict": defaultdict(dict)}
+
+    def mark(kind, i, slot, w=1.0):
+        seen[kind][i][slot] = max(w, seen[kind][i].get(slot, 0.0))
+
     energy, keys = 0.0, set()
     for d, he, k, wind, solar, reason in curtailment(path):
         assert (d, he, k, reason) not in keys, "repeated interval"
@@ -131,14 +137,15 @@ def shares(path, rt=None, hub=None, minimum=0.0):
         i, t = pst_hour(d, he, k)
         if 0 <= i < 8760:
             energy += (wind + solar) / 12
-            seen["any"][i].add(t.minute // 5)
+            mark("any", i, t.minute // 5)
             if reason == "System" and wind + solar >= minimum:
-                seen["System"][i].add(t.minute // 5)
+                w = 1.0 if scale is None else min(1.0, (wind + solar) / scale)
+                mark("System", i, t.minute // 5, w)
                 if rt is not None:
                     utc = t.astimezone(timezone.utc).replace(tzinfo=None)
                     if rt.get((hub, utc - timedelta(minutes=utc.minute % 15)), 1.0) <= 0:
-                        seen["strict"][i].add(t.minute // 5)
-    return {k: np.array([len(s[i]) / 12 for i in range(8760)]) for k, s in seen.items()}, energy
+                        mark("strict", i, t.minute // 5, w)
+    return {k: np.array([sum(s[i].values()) / 12 for i in range(8760)]) for k, s in seen.items()}, energy
 
 
 def main():
@@ -150,8 +157,10 @@ def main():
     ap.add_argument("--rtpd", help="15-minute price cache from caiso_rtpd.py")
     ap.add_argument("--minimum", type=float, default=0.0,
                     help="count System curtailment only in intervals of at least this many MW")
+    ap.add_argument("--scale", type=float,
+                    help="weight System curtailment by min(1, MW / scale), for this many MW of added load")
     a = ap.parse_args()
-    share, energy = shares(a.curtail, minimum=a.minimum)
+    share, energy = shares(a.curtail, minimum=a.minimum, scale=a.scale)
     month = np.array([(START + timedelta(hours=i)).month for i in range(8760)])
     hod = np.arange(8760) % 24
     warm = (month >= 5) & (month <= 9)
@@ -183,7 +192,7 @@ def main():
         from caiso_rtpd import fetch
         rt = fetch(a.rtpd)
         for hub in ("TH_NP15_GEN-APND", "TH_SP15_GEN-APND"):
-            strict = shares(a.curtail, rt, hub, minimum=a.minimum)[0]["strict"]
+            strict = shares(a.curtail, rt, hub, minimum=a.minimum, scale=a.scale)[0]["strict"]
             print(f"System curtailment priced at or below $0 at {hub}: "
                   f"{strict.sum():.0f} of {share['System'].sum():.0f} hour-equivalents")
             name = hub.split("_")[1]
