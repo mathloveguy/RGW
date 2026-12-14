@@ -11,6 +11,9 @@ endpoints. The six corners with both letters are "mixed".
    (seed 1), reports which corner wins, checks the linear bound
    |w - sum u_j^2 t_j| <= (sum t_j^2 + rho (sum |t_j|)^2) / 0.93^2,
    counts the mixed corners that survive it and checks dw/dt_j against u_j^2.
+   Repeats this with fixed unequal phase resistances 0.95-1.05 times the neutral's (R5's model,
+   seed 2), where |dw/dt_j - d_j u_j^2| <= 0.150 < 0.475 and
+   |w - sum d_j u_j^2 t_j| <= sum_j d_j |t_j| (d_j |t_j| + sum_i |t_i|) / 0.93^2.
 3. Solves six boxes at 50 digits for each neutral ratio. Each has a different mixed corner
    as its unique maximizer, and at 230 V with a 1 V limit only that corner fails.
 
@@ -77,6 +80,44 @@ def random_boxes(rng, n=50000):
               + ", ".join(f"{k} {np.mean(surv == k):.1%}" for k in range(1, 7)))
 
 
+def resistances(rng, n=50000):
+    """R5's model with fixed unequal phase resistances r0 d_j, d_j in [0.95, 1.05], neutral r0:
+    A = D + 11^T, w = u^T D h. Same tests as random_boxes, with d drawn per box."""
+    m = 0.93
+    alpha = 4.05 * Q / m ** 2
+    hnorm = 1 / (m * (1 - alpha))
+    print(f"\nFixed unequal resistances: alpha = {alpha:.6f}, |h'|_1 <= {hnorm:.6f}, "
+          f"|dw/dt_j - d_j u_j^2| <= 1.05 (alpha + alpha |h'|_1) = {1.05 * (alpha + alpha * hnorm):.6f} < 0.95/2")
+    x = rng.uniform(-Q, Q, size=(n, 3, 2))
+    d = rng.uniform(0.95, 1.05, size=(n, 1, 3))
+    lo, hi = x.min(-1), x.max(-1)
+    T = np.where(np.array(CORNERS, bool), hi[:, None, :], lo[:, None, :])
+    z = np.broadcast_to(U, T.shape).astype(complex)
+    for _ in range(200):
+        h = T / np.conj(z)
+        nz = U + d * h + h.sum(axis=-1, keepdims=True)
+        if np.max(np.abs(nz - z)) < 1e-15:
+            break
+        z = nz
+    else:
+        raise RuntimeError("no convergence")
+    w = (U * d * (T / np.conj(nz))).sum(-1)
+    a = np.abs(w)
+    best = a.argmax(-1)
+    lin = (d * C * T).sum(-1)
+    aT = np.abs(T)
+    E = (d * aT * (d * aT + aT.sum(-1, keepdims=True))).sum(-1) / m ** 2
+    floor = (np.abs(lin) - E)[:, MIXED].max(-1)
+    surv = ((np.abs(lin) + E)[:, MIXED] >= floor[:, None]).sum(-1)
+    assert np.all(np.abs(w - lin) <= E) and np.all((np.abs(lin) + E)[np.arange(n), best] >= floor)
+    counts = np.bincount(best, minlength=8)
+    print(f"  {n:,} random boxes and resistances: maximizing corner " + ", ".join(f"{NAMES[i]} {counts[i]:,}" for i in range(8)))
+    print(f"  best mixed minus best uniform corner, smallest: {np.min(a[:, MIXED].max(-1) - a[:, [0, 7]].max(-1)):+.2e}; "
+          f"largest |w - linear| / bound {np.max(np.abs(w - lin) / E):.3f}")
+    print(f"  mixed corners left by the linear bound: mean {surv.mean():.2f}; "
+          + ", ".join(f"{k} {np.mean(surv == k):.1%}" for k in range(1, 7)))
+
+
 def mp_w(t, rho, q):
     om = mp.expjpi(mp.mpf(2) / 3)
     u = [mp.mpc(1), om ** 2, om]
@@ -118,6 +159,7 @@ def unique_winners():
 
 def main():
     random_boxes(np.random.default_rng(1))
+    resistances(np.random.default_rng(2))
     unique_winners()
 
 
