@@ -49,7 +49,7 @@ $\|h'\|_\infty\le 1/[0.93(1-\alpha)]<1.16$ and
 $\max_i|h_i'-\sigma_i u_i|\le0.07/0.93+0.066(1.16)<0.16$.
 Since $\sum_i\sigma_i u_i^2=2$ and $W=w$ here, $1.5<W'<2.5$. Thus $2pW'>3p>2.5p\ge W$. At fixed $B$ the derivative of $L_\pm$ in $s$ is $s(2p-W/W')/r>0$. The cap decreases in $r$ directly.
 
-For $s\in[220,240]$ V, $r\in[0.38,0.42]$ Ω, $\rho\in[0,1]$ and fixed $B=1$ V, the tight common signed cap occurs at $s=220$, $r=0.42$, $\rho=1$, $B=1$. It is between $780.084606125543$ and $780.084606125544$ W. These digits distinguish algorithms on synthetic inputs. They do not represent measurement precision.
+For $s\in[220,240]$ V, $r\in[0.38,0.42]$ Ω, $\rho\in[0,1]$ and fixed $B=1$ V, the tight common signed cap occurs at $s=220$, $r=0.42$, $\rho=1$, $B=1$. It is between $780.084606125543$ and $780.084606125544$ W. These digits distinguish algorithms on synthetic inputs. They do not represent measurement precision. A [branch-and-bound check](#continuous-check-by-branch-and-bound) over the whole parameter box confirms 780.0846 W and the corner of the first violation.
 
 ## Continuous check by branch and bound
 
@@ -61,5 +61,6 @@ For $s\in[220,240]$ V, $r\in[0.38,0.42]$ Ω, $\rho\in[0,1]$ and fixed $B=1$ V, t
 | [R10](FRONTIER.md), imports to 1,300 W | $[-1300, 384.205611]^3$ | 125 | two imports of 1,300 and one export of 384.205612 |
 | [R5](UNEQUAL.md), mean 0.40 Ω | $[-846.88886, 846.88886]^3$ with every admissible resistance triple | 1,966 | export on 0.42 Ω, imports on 0.38 and 0.40 Ω, all of 846.88887 |
 | R5, each 0.38–0.42 Ω | $[-816.07323, 816.07323]^3$ with every resistance triple | 1,229 | two imports and one export of 816.07324, all phases 0.42 Ω |
+| R1 over $s$ 220–240 V, $r$ 0.38–0.42 Ω, $\rho$ 0–1 | $[-780.0846, 780.0846]^3$ with every $(s, r, \rho)$ | 1,996 | one export and two imports of 780.0847 at 220 V, 0.42 Ω, $\rho=1$ |
 
-Each failing point is a thin enclosure above $k^2$, and the same search over the slightly larger box also fails. The four rows reproduce the brackets of the corner proofs, which answers the [open question](NEXT.md#best-next-question) of a continuous certificate for these boxes. The two methods share the model statement and the authoring AI, so this is not independent review. An established external verifier has still not been tried.
+Each failing point is a thin enclosure above $k^2$, and the same search over the slightly larger box also fails. The last row works in physical units, with $t=rP/s^2$ and $N^2=s^2|w|^2/9$, and treats $s$, $r$ and $\rho$ as coordinates like the powers. Double precision resolves that cap only to $10^{-4}$ W, within the exact bracket [above](#parameter-dependence). The rows reproduce the brackets of the corner proofs and the monotonicity in $s$, $r$ and $\rho$, which answers the [open question](NEXT.md#best-next-question) of a continuous certificate for these boxes. The two methods share the model statement and the authoring AI, so this is not independent review. An established external verifier has still not been tried.

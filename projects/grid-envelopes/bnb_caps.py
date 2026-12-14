@@ -17,7 +17,7 @@ Inputs are exact decimals enclosed outward. Resistances with mean 0.40 ohm form
 a regular hexagon in the plane sum(d) = 3, covered exactly by three rhombi
 c + a (v_i - c) + b (v_{i+2} - c) with (a, b) in [0, 1]^2.
 
-Run from the repository root (about 30 seconds):
+Run from the repository root (about 50 seconds):
     python3 projects/grid-envelopes/bnb_caps.py
 """
 import itertools
@@ -272,6 +272,69 @@ def domain(prob, box, s_volts, floor=200.0):
     return lip, reach
 
 
+class Physical:
+    """R1 in physical units over continuous parameters (SIGNED.md, Parameter dependence).
+
+    Coordinates P1, P2, P3 (W), s (V), r (ohm) and rho. Then t = r P / s^2,
+    A = Id + rho 11^T, and the objective is N^2 = s^2 |u^T h|^2 / 9 in V^2.
+    """
+
+    def __init__(self, k2):
+        self.k2 = k2
+
+    @staticmethod
+    def parts(x):
+        P, s, r, rho = x[:3], x[3], x[4], x[5]
+        inv_s2 = s.sq().recip()
+        A = [[(I(1.0) if i == j else ZERO) + rho for j in range(3)] for i in range(3)]
+        return P, s, r, inv_s2, [r * p * inv_s2 for p in P], A
+
+    def evaluate(self, x, grads=True):
+        P, s, r, inv_s2, t, A = self.parts(x)
+        z, h = state(A, t)
+        w = C(ZERO, ZERO)
+        for i in range(3):
+            w = w + U[i] * h[i]
+        w2, s2 = w.abs2(), s.sq() * (1.0 / 9.0)
+        if not grads:
+            return s2 * w2, None
+        g = []
+        for j in range(6):
+            dA = None
+            if j < 3:                                   # d/dP_j
+                dt = [r * inv_s2 if i == j else ZERO for i in range(3)]
+            elif j == 3:                                # d/ds through t
+                dt = [r * P[i] * inv_s2 * s.recip() * (-2.0) for i in range(3)]
+            elif j == 4:                                # d/dr
+                dt = [P[i] * inv_s2 for i in range(3)]
+            else:                                       # d/drho
+                dt, dA = [ZERO] * 3, [[I(1.0)] * 3 for _ in range(3)]
+            zp, hp = derivative(A, dA, t, dt, z, h, bound=derivative_bound(A, dA, t, dt, z, h))
+            wp = C(ZERO, ZERO)
+            for i in range(3):
+                wp = wp + U[i] * hp[i]
+            gj = s2 * (w.conj() * wp).re * 2.0
+            g.append(gj + s * w2 * (2.0 / 9.0) if j == 3 else gj)
+        return s2 * w2, g
+
+
+def physical_domain(box, floor=200.0):
+    """domain() for Physical: t and A are enclosed over the whole parameter box."""
+    _, s, _, _, t, A = Physical.parts(box)
+    norm = max(sum(max(abs(A[i][j].lo), abs(A[i][j].hi)) for j in range(3)) for i in range(3))
+    tmax = max(max(abs(c.lo), abs(c.hi)) for c in t)
+    rect = [C(u.re + I(-0.07, 0.07), u.im + I(-0.07, 0.07)) for u in U]
+    h = [rect[i].inv_conj() * t[i] for i in range(3)]
+    img = [U[i] + v for i, v in enumerate(matvec(A, h))]
+    inside = all(rect[i].re.lo < img[i].re.lo and img[i].re.hi < rect[i].re.hi and
+                 rect[i].im.lo < img[i].im.lo and img[i].im.hi < rect[i].im.hi for i in range(3))
+    zmin = min(math.sqrt(max(c.abs2().lo, 0)) for c in rect) * (1 - 2**-40)
+    lip = norm * tmax / zmin**2 * (1 + 2**-40)
+    reach = norm * tmax / (floor / s.hi) * (1 + 2**-40)
+    assert inside and lip < 1 and reach < 0.07, (inside, lip, reach)
+    return lip, reach
+
+
 S_V, R0 = 230, F(2, 5)                   # volts, ohms (unit resistance and the neutral)
 K2 = F(9, S_V**2)                         # k^2 with k = 3B/s and B = 1 V
 
@@ -350,6 +413,28 @@ def witness(label, L, pieces, nparams, corners, low=None):
     print(f"{label}: {L} W fails at ({tag}){res}; N^2 >= {best[0]*S_V**2/9:.12f} V^2")
 
 
+def parameters(ok, bad):
+    """The signed cap over s in [220, 240] V, r in [0.38, 0.42] ohm and rho in [0, 1]."""
+    label = "R1, source 220-240 V, phases 0.38-0.42 ohm, neutral ratio 0-1"
+    pars = [I(lo(F(220)), hi(F(240))), I(lo(F("0.38")), hi(F("0.42"))), I(0.0, 1.0)]
+    t0 = time.time()
+    box = [I(-hi(F(ok)), hi(F(ok)))] * 3 + pars
+    lip, reach = physical_domain(box)
+    status, st = bnb(Physical(1.0), box)
+    require(status == "certified", f"{label} at {ok}: {status}")
+    print(f"{label}: every point of [-{ok}, {ok}] W passes for every source, resistance and ratio "
+          f"({st['boxes']} boxes, {time.time() - t0:.1f} s; contraction <= {lip:.4f}, "
+          f"any 200 V solution within {reach:.4f} of u)")
+    box = [I(-hi(F(bad)), hi(F(bad)))] * 3 + pars
+    physical_domain(box)
+    require(bnb(Physical(1.0), box)[0] != "certified", "negative control certified")
+    x = [enc(F(bad)), enc(-F(bad)), enc(-F(bad)), enc(F(220)), enc(F("0.42")), I(1.0)]
+    obj, _ = Physical(1.0).evaluate(x, grads=False)
+    require(obj.lo > 1.0, f"no violation at {bad}")
+    print(f"{label}: {bad} W fails at (export import import), 220 V, 0.42 ohm, ratio 1; "
+          f"N^2 >= {obj.lo:.12f} V^2")
+
+
 def require(ok, message):
     if not ok:
         raise SystemExit(message)
@@ -374,3 +459,5 @@ if __name__ == "__main__":
     # R10: imports up to 1,300 W on every phase, exports up to the stated high endpoint.
     certify("R10, imports to 1,300 W, all phases 0.40 ohm", "384.205611", [None], 0, [], low="1300")
     witness("R10, imports to 1,300 W, all phases 0.40 ohm", "384.205612", [None], 0, [()], low="1300")
+    # SIGNED.md's parameter range; double precision resolves the cap to 1e-4 W here.
+    parameters("780.0846", "780.0847")
