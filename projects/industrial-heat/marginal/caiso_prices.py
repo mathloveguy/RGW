@@ -1,16 +1,16 @@
-"""Fetch CAISO's 2025 day-ahead LMPs at the NP15 and SP15 trading hubs from OASIS.
+"""Fetch CAISO's day-ahead LMPs (2025 unless --year) at the NP15 and SP15 trading hubs from OASIS.
 
 OASIS (oasis.caiso.com/oasisapi, query PRC_LMP, market DAM) is public and
 needs no account. Each request covers half a month, since OASIS refuses
 spans over 31 days as it counts them; it returns every price component per
 hour with GMT interval starts, and only LMP rows are kept.
 Hours are moved to Pacific Standard Time (GMT - 8), so each hub must have
-exactly 8,760 hours. The output uses the layout of miso_prices.py (date, hub,
+exactly 8,760 hours (8,784 in a leap year). The output uses the layout of miso_prices.py (date, hub,
 HE1-HE24), here on the PST clock, so it pairs with California's CEMS data at
 --shift 0. It stays outside the repository; its SHA-256 is printed. Requests
 are spaced six seconds apart, as OASIS limits request rates.
 
-Usage: python3 caiso_prices.py --out DIR/caiso_hubs_2025.csv
+Usage: python3 caiso_prices.py --out DIR/caiso_hubs_2025.csv [--year 2023]
 """
 import argparse
 import csv
@@ -37,7 +37,8 @@ def main():
     a = ap.parse_args()
     ctx = ssl.create_default_context(cafile=certifi.where())
     start = datetime(a.year, 1, 1)                        # PST
-    series = {h: [None] * 8760 for h in HUBS}
+    days = (datetime(a.year + 1, 1, 1) - start).days      # 366 in leap years
+    series = {h: [None] * (24 * days) for h in HUBS}
     bounds = [datetime(a.year, m, d) for m in range(1, 13) for d in (1, 16)] + [datetime(a.year + 1, 1, 1)]
     for m, (lo, hi) in enumerate(zip(bounds, bounds[1:])):
         lo, hi = lo + timedelta(hours=8), hi + timedelta(hours=8)   # PST midnight in GMT
@@ -64,7 +65,7 @@ def main():
         missing = sum(x is None for x in v)
         assert missing == 0, f"{hub}: {missing} hours missing"
     out = [["date", "hub"] + [f"HE{h}" for h in range(1, 25)]]
-    for d in range(365):
+    for d in range(days):
         day = (start + timedelta(days=d)).date()
         for hub, v in series.items():
             out.append([day.isoformat(), hub] + v[24 * d:24 * d + 24])
