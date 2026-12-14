@@ -59,7 +59,20 @@ Run [`python3 projects/building-energy/gas.py PATH_TO_WHEEL`](gas.py) with the s
 - **A year of baseline helps most, and still leaves one in four.** Fitting the regression on 360 days before an 8-week report lowers the share beyond 10% from 42% to 31%. Comparing with the ten meters, at any site, whose baseline daily use correlates best with the meter's own lowers it to 27%. A weekend term changes little. An hourly model with 168 hour-of-week terms and a piecewise-linear temperature response, run with `--hourly`, gives 39% on 56-day baselines and 31% on 360-day ones. None of these brings it below one in four.
 - **The regression's own uncertainty misses most of this.** A nominal 90% prediction interval for the 8-week report total, from least squares with an inflation for the baseline residuals' day-to-day autocorrelation, contains the actual use in 73% of windows with 56-day baselines and 64.5% with 360-day ones. A saving falls outside it in 12% and 20% of windows, against 5% nominal. Without the inflation, coverage is 52% and 34.5%. A year of baseline narrows the interval faster than it reduces the drift. On data simulated from each window's fitted model, the same code covers 89–91% with the matching error model, so the shortfall comes from the buildings.
 - **A close baseline fit does not make the interval honest.** Windows whose baseline CV(RMSE) is under 5% have the fewest 10% changes, 20% and 3%, but the lowest coverage, 57% and 51%.
+- **Portfolios shrink the noise but keep the shared drift.** Programs often claim savings for many buildings at once. Summing actual and predicted use over random meters reported at the same dates, with one-year baselines, the change across all valid meters ranged from −0.8% to +6.0% between the 11 report dates. A random comparison portfolio of the same size removes most of that shared drift but adds its own noise, so it helps only from about 100 meters. Real comparison groups are not random, so the right-hand columns are a best case.
 - **Weather screens cannot catch metering faults.** At the Lamb site, the median meter used under 2% of its typical 2016 daily electricity in eight months of 2017. All 76 of its one-year windows pass the screen, and 97% show a "saving" above 20%. The results above exclude its 135 meters; the script reports them separately.
+
+The portfolio test in detail:
+
+| Meters per portfolio | Alone: change of 2% or more | Alone: 5% or more | Minus a random comparison portfolio: 2% or more | 5% or more |
+|---:|---:|---:|---:|---:|
+| 1 | 80.2% | 55.0% | 87.2% | 70.3% |
+| 10 | 65.7% | 32.9% | 77.5% | 49.1% |
+| 30 | 61.9% | 25.2% | 70.2% | 32.9% |
+| 100 | 52.5% | 15.9% | 50.8% | 10.1% |
+| 300 | 41.1% | 13.8% | 27.0% | 1.1% |
+
+Each row has 500 draws at each of the 11 dates, weighted by kWh. Short baselines are unsafe for portfolio sums. A summer-only 56-day baseline sees little heating weather, and its heating slope can explode in autumn: one office was predicted at 7.6 million kWh for eight weeks and used 0.8 million. A few such meters dominate kWh-weighted totals, so at two dates every valid meter together showed 27% and 35% apparent savings.
 
 Placebo here means no known project, not no change. These buildings may have had retrofits, vacancies or schedule changes that any single-building claim would also need to rule out. The comparison assumes the meter and weather files share a local clock. The shares describe this sample, in which education buildings are the largest group, not the error rate of any commercial method. The intervals are textbook least-squares prediction intervals with an effective-sample-size correction, not the exact formula of any protocol. Download `electricity_cleaned.csv`, `weather.csv` and `metadata.csv` from the project's `data` folders (Git LFS) and run `python3 projects/building-energy/bdg2.py DIR`, adding `--hourly` for the hourly model. The script checks each file's SHA-256.
 

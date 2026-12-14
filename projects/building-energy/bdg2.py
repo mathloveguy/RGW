@@ -30,6 +30,8 @@ most of 2017, an apparent data fault, so that site is reported separately.
 The regression's own 90% prediction interval for each 56-day report total is
 then scored, with independent errors and with a lag-1 autocorrelation inflation,
 and checked on data simulated from each window's fitted model.
+Portfolios of N random meters, kWh-weighted with 360-day baselines, are scored
+alone and minus a random comparison portfolio of N other meters.
 With --hourly, an hourly model with 168 hour-of-week terms and a piecewise-linear
 temperature response is scored the same way (about five minutes more).
 
@@ -308,6 +310,43 @@ def uncertainty(D, msite, sites):
                   f"independent covers {np.mean(miss <= wn):.1%}, inflated {np.mean(miss <= wa):.1%}")
 
 
+def portfolios(D, msite, sites):
+    """kWh-weighted placebo change of N random meters reported at the same dates, with a
+    360-day baseline, alone and minus a second random portfolio of N other meters."""
+    kwh = D[0]
+    n = kwh.shape[0]
+    ms = [m for m in range(len(msite)) if sites[msite[m]] not in FAULTY]
+    starts = list(range(360, n - GAP - 56 + 1, 28))
+    A = np.full((len(ms), len(starts)), np.nan)
+    P = np.full_like(A, np.nan)
+    for i, m in enumerate(ms):
+        for k, s in enumerate(starts):
+            d = design(D, m, msite[m], s, 360)
+            if d is not None:
+                r = interval(d[0], d[1], kwh[d[4][d[2]], m], kwh[d[5][d[3]], m], d[2])
+                if r[2]:
+                    A[i, k], P[i, k] = r[0], r[1]
+    valid = np.isfinite(A)
+    whole = 1 - np.where(valid, A, 0).sum(0) / np.where(valid, P, 0).sum(0)
+    print(f"\nPortfolios, 360-day baselines and 56-day reports at {len(starts)} dates, {valid.sum(0).min()}-"
+          f"{valid.sum(0).max()} valid meters per date, all sites except Lamb")
+    print("  all valid meters by report date: " + ", ".join(f"{v:+.1%}" for v in whole))
+    print("  meters   alone: median |change|  >= 2%   >= 5%   minus a random portfolio of as many: median  >= 2%   >= 5%")
+    rng = np.random.default_rng(11)
+    for N in (1, 10, 30, 100, 300):
+        alone, net = [], []
+        for k in range(len(starts)):
+            ok = np.where(valid[:, k])[0]
+            for _ in range(500):
+                pick = rng.choice(ok, 2 * N, replace=False)
+                xa = 1 - A[pick[:N], k].sum() / P[pick[:N], k].sum()
+                alone.append(xa)
+                net.append(xa - (1 - A[pick[N:], k].sum() / P[pick[N:], k].sum()))
+        x, y = np.abs(alone), np.abs(net)
+        print(f"  {N:6d} {np.median(x):21.1%} {np.mean(x >= .02):7.1%} {np.mean(x >= .05):7.1%}"
+              f" {np.median(y):41.1%} {np.mean(y >= .02):6.1%} {np.mean(y >= .05):7.1%}")
+
+
 KNOTS = (30.0, 45.0, 55.0, 65.0, 75.0, 90.0)
 
 
@@ -390,6 +429,7 @@ def main():
         report("Lamb only", rows[True])
     baselines(D, msite, sites)
     uncertainty(D, msite, sites)
+    portfolios(D, msite, sites)
     if args[1:] == ["--hourly"]:
         hourly(E, T, msite, sites)
 
