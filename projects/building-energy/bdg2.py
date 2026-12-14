@@ -32,6 +32,8 @@ then scored, with independent errors and with a lag-1 autocorrelation inflation,
 and checked on data simulated from each window's fitted model.
 Portfolios of N random meters, kWh-weighted with 360-day baselines, are scored
 alone and minus a random comparison portfolio of N other meters.
+Screens that look only at the baseline, for a level shift between its halves, a
+shifted last four weeks or near-zero days, are scored last.
 With --hourly, an hourly model with 168 hour-of-week terms and a piecewise-linear
 temperature response is scored the same way (about five minutes more).
 
@@ -347,6 +349,43 @@ def portfolios(D, msite, sites):
               f" {np.median(y):41.1%} {np.mean(y >= .02):6.1%} {np.mean(y >= .05):7.1%}")
 
 
+def stability(D, msite, sites):
+    """Baseline-only screens: the shift in mean residual between the baseline's two halves,
+    the mean residual of its last 28 valid days, and any baseline day below 10% of the
+    baseline median, each relative to mean baseline use."""
+    kwh = D[0]
+    n = kwh.shape[0]
+    ms = [m for m in range(len(msite)) if sites[msite[m]] not in FAULTY]
+    print("\nBaseline-only screens on the daily regression, 56-day reports, all sites except Lamb")
+    for pre_days in (56, 360):
+        rows = []
+        for m in ms:
+            for s in range(pre_days, n - GAP - 56 + 1, 28):
+                d = design(D, m, msite[m], s, pre_days)
+                if d is None:
+                    continue
+                A0, A1, v0, v1, pre, post = d
+                y0 = kwh[pre[v0], m]
+                r = interval(A0, A1, y0, kwh[post[v1], m], v0)
+                if not r[2]:
+                    continue
+                e = y0 - A0 @ np.linalg.lstsq(A0, y0, rcond=None)[0]
+                half = len(e) // 2
+                rows.append((1 - r[0] / r[1], (e[half:].mean() - e[:half].mean()) / y0.mean(),
+                             e[-min(28, half):].mean() / y0.mean(), np.mean(y0 < 0.1 * np.median(y0))))
+        x, shift, last, low = np.array(rows).T
+        big, save = np.abs(x) >= 0.10, x >= 0.10
+        print(f"  {pre_days}-day baseline: {len(x):,} windows, |change| >= 10% {big.mean():.1%}, saving >= 10% {save.mean():.1%}")
+        for label, flag in (("half-to-half shift above 5%", np.abs(shift) > 0.05),
+                            ("half-to-half shift above 2%", np.abs(shift) > 0.02),
+                            ("last 28 days' residual above 5%", np.abs(last) > 0.05),
+                            ("a day below 10% of the median", low > 0),
+                            ("first, third or fourth", (np.abs(shift) > 0.05) | (np.abs(last) > 0.05) | (low > 0))):
+            keep = ~flag
+            print(f"    drop {label:32s}: drops {flag.mean():5.1%}; kept |change| >= 10% {big[keep].mean():5.1%},"
+                  f" saving >= 10% {save[keep].mean():5.1%}; dropped |change| >= 10% {big[flag].mean():5.1%}")
+
+
 KNOTS = (30.0, 45.0, 55.0, 65.0, 75.0, 90.0)
 
 
@@ -430,6 +469,7 @@ def main():
     baselines(D, msite, sites)
     uncertainty(D, msite, sites)
     portfolios(D, msite, sites)
+    stability(D, msite, sites)
     if args[1:] == ["--hourly"]:
         hourly(E, T, msite, sites)
 
