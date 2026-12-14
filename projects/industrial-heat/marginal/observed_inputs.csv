@@ -62,3 +62,10 @@ ELEC_SCHEDS_B-20.pdf,https://www.pge.com/tariffs/assets/pdf/tariffbook/ELEC_SCHE
 USA_CAISO.csv,https://mbers-open-data.s3.us-west-2.amazonaws.com/hourly_mbers/USA_CAISO.csv,2022529,08ab2698f44d3f467efcc6ad4e8b14fe38ba9bff5c793e4cca661bb8499f73c1,2026-12-14
 ELECTRIC_SCHEDULES_TOU-8-RTP.pdf,https://www.sce.com/sites/default/files/custom-files/PDF_Files/ELECTRIC_SCHEDULES_TOU-8-RTP.pdf,466516,bf9718f38d7d32435945dc1d98321b78c5c7c782735ab4bfcd38d6fd80cadeeb,2026-12-14
 la_tmax.csv,https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00093134&startDate=2024-12-31&endDate=2025-12-31&dataTypes=TMAX&units=standard&format=csv&includeStationName=true,24187,8d2a9b747b545a81bf9f31e7402be0f064c9cfb41f96b07f17dc9434a590ab0d,2026-12-14
+productionandcurtailmentsdata_2019.xlsx,https://www.caiso.com/documents/productionandcurtailmentsdata_2019.xlsx,20885023,9a242264a2817fca94992f116cc9ac0967794f6cb918f7067eac12bd21f2dd6f,2026-12-14
+productionandcurtailmentsdata_2020.xlsx,https://www.caiso.com/documents/productionandcurtailmentsdata_2020.xlsx,21870007,daefb9ea0a3ce5b03d4d403cd2f83c6e497bfd579785bda334252ce1b37c0706,2026-12-14
+productionandcurtailmentsdata_2021.xlsx,https://www.caiso.com/documents/productionandcurtailmentsdata_2021.xlsx,22054294,3a0616e0882ebea1b33ef02c6c756d7048c5088685ceb23a53a3a9b278291a84,2026-12-14
+productionandcurtailmentsdata_2022.xlsx,https://www.caiso.com/documents/productionandcurtailmentsdata_2022.xlsx,22550645,0a2420fe7fa73bafae6450ad982fd90a795f89a07694ca73ad76eeaeb97626b8,2026-12-14
+productionandcurtailmentsdata_2023.xlsx,https://www.caiso.com/documents/productionandcurtailmentsdata_2023.xlsx,22909462,5fb479a724157e0889787065d45f1f3de262c5347600b132151a6515397ee65f,2026-12-14
+production-and-curtailments-data-2024.xlsx,https://www.caiso.com/documents/production-and-curtailments-data-2024.xlsx,22596818,82ee1deb136bbd63e36a0771db377e8ba298d676dcf301ea8a7b032af17578a4,2026-12-14
+department-of-market-monitoring-update-jul-2025.pdf,https://www.caiso.com/documents/department-of-market-monitoring-update-jul-2025.pdf,347066,f8242f3405c8bad89b398987bcaa4b61facb8b5c29efb50c821572fab80c5118,2026-12-14

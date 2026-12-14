@@ -114,8 +114,13 @@ def production(path):
             for key, v in acc.items()}
 
 
-def shares(path, rt=None, hub=None, minimum=0.0, scale=None):
+def shares(path, rt=None, hub=None, minimum=0.0, scale=None, remap=False):
     """Share of 5-minute intervals in each 2025 PST hour with System, or any, curtailment.
+
+    With remap, records of another year are moved to standard time with that
+    year's daylight-saving dates, then placed on the same month, day and hour of
+    2025 (29 February is dropped), to score 2025's schedules against that year's
+    curtailment pattern.
 
     With rt (15-minute prices keyed by (hub, UTC start)), also the share with
     System curtailment in an interval priced at or below $0 at hub ("strict").
@@ -135,6 +140,11 @@ def shares(path, rt=None, hub=None, minimum=0.0, scale=None):
         if wind + solar <= 0:
             continue
         i, t = pst_hour(d, he, k)
+        if remap:
+            if (t.month, t.day) == (2, 29):
+                continue
+            t = t.replace(year=2025)
+            i = int((t - START).total_seconds() // 3600)
         if 0 <= i < 8760:
             energy += (wind + solar) / 12
             mark("any", i, t.minute // 5)
@@ -159,8 +169,11 @@ def main():
                     help="count System curtailment only in intervals of at least this many MW")
     ap.add_argument("--scale", type=float,
                     help="weight System curtailment by min(1, MW / scale), for this many MW of added load")
+    ap.add_argument("--remap", action="store_true",
+                    help="place another year's curtailment records on 2025's calendar (binned shares only)")
     a = ap.parse_args()
-    share, energy = shares(a.curtail, minimum=a.minimum, scale=a.scale)
+    assert not (a.remap and (a.prices or a.rtpd)), "actual-hour variants need 2025 records"
+    share, energy = shares(a.curtail, minimum=a.minimum, scale=a.scale, remap=a.remap)
     month = np.array([(START + timedelta(hours=i)).month for i in range(8760)])
     hod = np.arange(8760) % 24
     warm = (month >= 5) & (month <= 9)
@@ -173,7 +186,7 @@ def main():
                 out[m] = x[m].mean()
         return out
 
-    print(f"curtailed {energy / 1e6:.3f} TWh in 2025; hours with System curtailment "
+    print(f"curtailed {energy / 1e6:.3f} TWh in {'the workbook, placed on ' if a.remap else ''}2025; hours with System curtailment "
           f"{int((share['System'] > 0).sum())}, with any {int((share['any'] > 0).sum())}")
     spring = (month >= 3) & (month <= 5)
     print("March-May share of intervals with System curtailment, hours 0-23 PST: "
