@@ -154,7 +154,13 @@ This is a floating-point search at grid points, not an interval proof, and the r
 - **Nothing new decides.** The same patterns decide each band as with single exponents, and constant power remains the lowest threshold in every band.
 - **Checks.** All 144 thresholds passed the 20,000-start search, with margins from +6.8 × 10⁻¹⁴ to +4.5 × 10⁻¹¹ pu, and the 40-digit bracket. Rerun after the change, the default mode reproduced every threshold, margin and bracket.
 
-This is again a floating-point search at grid points. Measured ZIP coefficients can be negative or exceed one, outside this grid of convex mixes.
+**Non-convex mixes.** Measured ZIP coefficients can be negative or exceed one. With `--nonconvex`, four mixes with a negative share apply to both powers: P/I/Z 1.5/−1/0.5 and 0.5/−1/1.5, whose slopes $w_I+2w_Z$ at 1 pu are 0 and 2, −0.5/1/0.5 with slope 2, and −1/1/1 with slope 3, outside the convex range.
+
+- **The same patterns decide.** Each mix is decided by the same pattern in every band as the pure type with its slope, constant impedance for slope 3. All 16 thresholds passed the 20,000-start search, with margins from +3.3 × 10⁻¹² to +1.5 × 10⁻¹¹ pu, and the 40-digit bracket.
+- **The slope sets the threshold.** The three mixes with slope 0 or 2 lie within 0.11% of the pure type with that slope. The slope-3 mix lies 0.1–0.6% above a linear extrapolation from constant current and impedance.
+- **Constant power is no longer the lowest.** The mix 1.5/−1/0.5 draws $1+(m-1)^2/2\ge1$ times its rating at any voltage. Its thresholds are 0.02–0.09% below constant power's, 1.525 against 1.527 in the 0.95–1.10 pu band.
+
+This is again a floating-point search at grid points, with four non-convex mixes chosen to bracket slopes rather than measured.
 
 ## Reproduce
 
@@ -175,6 +181,7 @@ python3 "$d/eu_reactive_proof.py" "$z"
 python3 "$d/eu_zip.py" "$z"
 python3 "$d/eu_zip.py" "$z" --pairs
 python3 "$d/eu_zip.py" "$z" --mix
+python3 "$d/eu_zip.py" "$z" --nonconvex
 ~~~
 
 The audit checks SHA-256 before reading the inputs. The archive digest is `47fcb8188d958426cdeae225e3b82591c55a97e70e0e65dc6b7ce8e560446ddc`. The wheel digest is `b6d15d0d506136fd0b8d58a18c2e05ad4947fe1c8d5db2b74c9615cbb473c877`. For the optional replays use separate environments with DSS-Python 0.15.7 (DSS C-API 0.14.5) and pandapower 3.5.6 respectively.

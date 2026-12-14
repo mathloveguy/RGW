@@ -7,7 +7,9 @@ applies to both: alpha = 0 is constant power (the published case), 1 constant
 current and 2 constant impedance. The multiplier scales the ratings. With
 --pairs real power uses alpha and reactive power a separate beta. With --mix each
 follows a polynomial (w_P + w_I m + w_Z m^2) in m = |V| / V_base, with shares of 0,
-1/2 or 1 summing to one, chosen separately for real and reactive power.
+1/2 or 1 summing to one, chosen separately for real and reactive power. With
+--nonconvex four mixes with a negative share (P/I/Z 1.5/-1/0.5, 0.5/-1/1.5,
+-0.5/1/0.5 and -1/1/1) apply to both powers.
 
 For each exponent and band (0.95-1.10 and 0.90-1.10 pu) it reports
   * the multiplier at which R12's seven fixed-ratio patterns first fail;
@@ -22,7 +24,8 @@ is evidence, not proof.
 
 Run from the repository root with the original ZIP (about 80 seconds; needs mpmath):
     python3 projects/grid-envelopes/eu_zip.py European_LV_Test_Feeder_v2.zip
-Add --pairs or --mix for the separate-exponent or polynomial grids (roughly 10 and 25 minutes).
+Add --pairs, --mix or --nonconvex for the separate-exponent, polynomial or non-convex grids
+(roughly 10, 25 and 3 minutes).
 """
 import argparse
 import sys
@@ -135,9 +138,25 @@ def main():
                     help="instead, separate real and reactive exponents: 0-2 for real, 0-4 for reactive")
     ap.add_argument("--mix", action="store_true",
                     help="instead, polynomial loads: constant power, current and impedance shares of 0, 1/2 or 1")
+    ap.add_argument("--nonconvex", action="store_true",
+                    help="instead, four polynomial mixes with a negative share, the same for both powers")
     a = ap.parse_args()
     fd = feeder(a.zip)
     rng = np.random.default_rng(a.seed)
+    if a.nonconvex:
+        print("P/I/Z shares (both powers), slope w_I + 2 w_Z at 1 pu | thresholds: 0.95 to unity; 0.95 to leading; "
+              "0.90 to unity; 0.90 to leading | smallest search margin")
+        for w in ((3, -2, 1), (1, -2, 3), (-1, 2, 1), (-2, 2, 2)):
+            g = LoadGrid(fd, 0, mix=(w, w))
+            m = np.linspace(0.85, 1.15, 61)
+            f = (w[0] + w[1] * m + w[2] * m * m) / 2
+            out = [threshold(fd, g, lo, rr, rng, a.n) for lo in (0.95, 0.90) for rr in ((0, 1), (-1, 1))]
+            print(f"{'/'.join(f'{x / 2:g}' for x in w)}, slope {(w[1] + 2 * w[2]) / 2:g}, factor range "
+                  f"{f.min():.3f}-{f.max():.3f} on 0.85-1.15 pu | " + "; ".join(f"{x[0]:.6f} ({x[1]})" for x in out)
+                  + f" | {min(x[2] for x in out):+.1e}", flush=True)
+            for x in out:
+                print("   ", x[3], flush=True)
+        return
     if a.mix:
         shares = ((2, 0, 0), (0, 2, 0), (0, 0, 2), (1, 1, 0), (1, 0, 1), (0, 1, 1))
         name = lambda w: "/".join(f"{x / 2:g}" for x in w)
