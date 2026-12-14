@@ -460,7 +460,9 @@ def hourly(E, T, msite, sites):
     piecewise-linear temperature response with knots at KNOTS degF, fitted on a 56- or
     360-day baseline and scored on 56-day reports. An hour needs a nonnegative reading and
     a temperature, each side needs 90% of its hours, and the report is scored on hours of
-    the week seen in the baseline, which must be 90% of its valid hours."""
+    the week seen in the baseline, which must be 90% of its valid hours. The three
+    baseline stability screens are then applied to daily sums of the hourly residuals on
+    baseline days with all 24 hours valid."""
     how = ((np.arange(E.shape[0]) // 24 + 4) % 7) * 24 + np.arange(E.shape[0]) % 24  # 1 Jan 2016: Friday
     n = E.shape[0] // 24
 
@@ -475,28 +477,47 @@ def hourly(E, T, msite, sites):
         h1 = np.arange((s + GAP) * 24, (s + GAP + 56) * 24)
         v0, v1 = (np.isfinite(y[h]) & np.isfinite(t[h]) & (y[h] >= 0) for h in (h0, h1))
         if v0.mean() < MIN_VALID or v1.mean() < MIN_VALID:
-            return np.nan
+            return np.nan, np.nan
+        full = v0.reshape(-1, 24).all(1)
+        base = h0[0]
         h0, h1 = h0[v0], h1[v1]
         seen = np.unique(how[h0])
         ok = np.isin(how[h1], seen)
         if ok.mean() < MIN_VALID:
-            return np.nan
+            return np.nan, np.nan
         h1 = h1[ok]
         S0, S1 = segments(t[h0]), segments(t[h1])
         live = np.ptp(S0, axis=0) > 0
         X0 = np.hstack([how[h0][:, None] == seen, S0[:, live]])
         X1 = np.hstack([how[h1][:, None] == seen, S1[:, live]])
-        pred = X1 @ np.linalg.lstsq(X0.astype(float), y[h0], rcond=None)[0]
-        return 1 - y[h1].sum() / pred.sum() if pred.sum() > 0 else np.nan
+        beta = np.linalg.lstsq(X0.astype(float), y[h0], rcond=None)[0]
+        pred = X1 @ beta
+        if pred.sum() <= 0:
+            return np.nan, np.nan
+        e, u = np.full(pre_days * 24, np.nan), np.full(pre_days * 24, np.nan)
+        e[h0 - base], u[h0 - base] = y[h0] - X0 @ beta, y[h0]
+        de, du = e.reshape(-1, 24)[full].sum(1), u.reshape(-1, 24)[full].sum(1)
+        flagged = np.nan
+        if len(de) >= 20:
+            half = len(de) // 2
+            flagged = float(abs(de[half:].mean() - de[:half].mean()) > 0.05 * du.mean()
+                            or abs(de[-min(28, half):].mean()) > 0.05 * du.mean() or np.any(du < 0.1 * np.median(du)))
+        return 1 - y[h1].sum() / pred.sum(), flagged
 
     ms = [m for m in range(E.shape[1]) if sites[msite[m]] not in FAULTY]
     print("\nHourly time-of-week-and-temperature model scored on 56-day reports, all sites except Lamb")
     print("  baseline        n   median |change|  saving >= 10%  |change| >= 10%  >= 20%")
+    kept = []
     for pre_days in (56, 360):
-        x = np.array([change(m, pre_days, s) for m in ms for s in range(pre_days, n - GAP - 56 + 1, 28)])
-        x = x[np.isfinite(x)]
+        r = np.array([change(m, pre_days, s) for m in ms for s in range(pre_days, n - GAP - 56 + 1, 28)])
+        x, flagged = r[np.isfinite(r[:, 0])].T
         print(f"  {pre_days:3d} days {len(x):9,d} {np.median(np.abs(x)):10.1%} {np.mean(x >= 0.10):14.1%}"
               f" {np.mean(np.abs(x) >= 0.10):15.1%} {np.mean(np.abs(x) >= 0.20):8.1%}")
+        kept.append((pre_days, x[flagged == 0], np.mean(flagged == 1), np.mean(np.isnan(flagged))))
+    for pre_days, k, dropped, short in kept:
+        print(f"  {pre_days}-day baseline, passing the three stability screens: {len(k):,} windows (drops {dropped:.1%}, "
+              f"{short:.1%} too few full days), |change| >= 10% {np.mean(np.abs(k) >= .1):.1%}, saving >= 10% "
+              f"{np.mean(k >= .1):.1%}, |change| >= 20% {np.mean(np.abs(k) >= .2):.1%}")
 
 
 def main():
