@@ -92,6 +92,10 @@ Write $E_0=u^TDM$, $E_1=u^TDK$. Then $|E_0-2|<0.15+3.15(0.011)<0.185$. Also $u^T
 
 Hence one export on the highest resistance and two imports attain the maximum for each uncertainty set. The two orders of the remaining phases agree by conjugation. The full vertex check above remains independent of this last reduction.
 
+## Continuous branch and bound, 14 December 2026
+
+[`bnb_caps.py`](bnb_caps.py) checks both R5 caps without the vertex arguments above. It encloses the fixed point over sub-boxes of powers and resistances, moves coordinates whose interval partial derivative has one sign, and bisects the rest. The hexagon of resistance triples with mean 0.40 Ω is covered exactly by three rhombi. It certifies ±846.88886 W in 1,966 boxes and ±816.07323 W in 1,229, and finds the failing vertices above at 846.88887 and 816.07324 W. See [the method](SIGNED.md#continuous-check-by-branch-and-bound).
+
 ## Independent replay, 14 December 2026
 
 [`unequal_replay.py`](unequal_replay.py) shares no code with `unequal.py` or `verify.py`. It works in volts and amperes, solves each vertex by Newton's method at 40 significant digits and searches the continuous sets from random starts. Run `python3 projects/grid-envelopes/unequal_replay.py` from the root. It takes under two minutes.

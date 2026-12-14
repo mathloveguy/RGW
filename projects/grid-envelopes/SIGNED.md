@@ -50,3 +50,16 @@ $\max_i|h_i'-\sigma_i u_i|\le0.07/0.93+0.066(1.16)<0.16$.
 Since $\sum_i\sigma_i u_i^2=2$ and $W=w$ here, $1.5<W'<2.5$. Thus $2pW'>3p>2.5p\ge W$. At fixed $B$ the derivative of $L_\pm$ in $s$ is $s(2p-W/W')/r>0$. The cap decreases in $r$ directly.
 
 For $s\in[220,240]$ V, $r\in[0.38,0.42]$ Ω, $\rho\in[0,1]$ and fixed $B=1$ V, the tight common signed cap occurs at $s=220$, $r=0.42$, $\rho=1$, $B=1$. It is between $780.084606125543$ and $780.084606125544$ W. These digits distinguish algorithms on synthetic inputs. They do not represent measurement precision.
+
+## Continuous check by branch and bound
+
+**14 December 2026 · AI implementation of a second argument.** [`bnb_caps.py`](bnb_caps.py) certifies the cap without §3's separate convexity or the corner comparison above. Over the whole box it first checks §2's domain numerically. The map sends the radius-0.07 rectangle about $u$ into itself, contracts there with factor at most 0.032 (0.048 for the R10 box), and every solution above 200 V lies within 0.030 (0.046) of $u$. It then encloses the fixed point over sub-boxes of powers by interval iteration from that rectangle. A box is accepted when the interval bound on $|w|^2$ is at most $k^2$. Otherwise any power whose interval partial derivative of $|w|^2$ has one sign moves to the endpoint that increases it, and a box with no such power is bisected. Arithmetic is IEEE double with every result widened by one unit in the last place, and inputs are exact decimals enclosed outward.
+
+| Case | Certified box (W) | Boxes | Failing point (W) |
+|---|---|---:|---|
+| R1, equal phases | $[-856.60045, 856.60045]^3$ | 124 | two imports and one export of 856.60046 |
+| [R10](FRONTIER.md), imports to 1,300 W | $[-1300, 384.205611]^3$ | 125 | two imports of 1,300 and one export of 384.205612 |
+| [R5](UNEQUAL.md), mean 0.40 Ω | $[-846.88886, 846.88886]^3$ with every admissible resistance triple | 1,966 | export on 0.42 Ω, imports on 0.38 and 0.40 Ω, all of 846.88887 |
+| R5, each 0.38–0.42 Ω | $[-816.07323, 816.07323]^3$ with every resistance triple | 1,229 | two imports and one export of 816.07324, all phases 0.42 Ω |
+
+Each failing point is a thin enclosure above $k^2$, and the same search over the slightly larger box also fails. The four rows reproduce the brackets of the corner proofs, which answers the [open question](NEXT.md#best-next-question) of a continuous certificate for these boxes. The two methods share the model statement and the authoring AI, so this is not independent review. An established external verifier has still not been tried.
