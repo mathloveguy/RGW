@@ -95,6 +95,21 @@ A corner whose linear value plus its bound lies below another corner's linear va
 
 In every box the maximizing corner survived. Each mixed corner won about one box in six and neither uniform corner won any. The largest sampled $|\partial w/\partial t_j-u_j^2|$ was 0.072, against the proved 0.141.
 
-Run `python3 projects/grid-computation/unequal_corners.py`. This is an AI proof with numerical checks on equal phase resistances and a balanced source, not reviewed. A rigorous checker would evaluate the linear bound with outward rounding. No checker using it has been timed. Unequal resistances, as in [R5](../grid-envelopes/UNEQUAL.md), and source asymmetry, as in the [DSS replay](../grid-envelopes/DSS.md), are not covered.
+**An exact checker that skips corners.** [`unequal_check.py`](unequal_check.py) encloses each corner as the ten-step method above does, with the rational reference as fallback. The methods differ only in which corners they enclose. It evaluates the linear bound in exact rationals with outward square roots. *Pruned* encloses only the mixed corners the bound leaves and reports the same largest bounds. *Verdict* reports only the status and a proved violating corner. It encloses nothing when the bound alone decides, and otherwise only the mixed corners whose linear interval contains the limit. The two workloads use 230 V, 0.4 Ω, $\rho=1$ and a 1 V limit. *Random* has 500 boxes with integer endpoints uniform in ±1,864 W. *Near* rescales the 434 shapes that can reach the limit so the largest imbalance lies within 1% of 1 V.
 
-**Next test.** Compare the analytical threshold formulas with the numerical fallback when a decision at exact equality is required. Time an exact checker that solves only the mixed corners left by the linear bound, with outward rounding, on unequal customer ranges. Extend the six-corner argument to unequal phase resistances.
+| Workload | Method | Corners enclosed per box | Median time (ms) | Speed-up |
+|---|---|---:|---:|---:|
+| Random: 437 violations, 63 certified | All corners | 7.99 | 426.9 | 1.00 |
+| | Six mixed | 6.00 | 320.2 | 1.33 |
+| | Pruned | 2.40 | 192.1 | 2.22 |
+| | Verdict | 0.06 | 63.1 | 6.77 |
+| Near: 236 violations, 198 certified | All corners | 7.99 | 378.3 | 1.00 |
+| | Six mixed | 6.00 | 283.9 | 1.33 |
+| | Pruned | 2.03 | 153.9 | 2.46 |
+| | Verdict | 1.21 | 114.2 | 3.31 |
+
+Every method returned the same verdict for every box. Six mixed and pruned gave the same ten-place bounds as all corners. Every violating corner reported by the verdict method was proved by the linear bound or an enclosure. No box needed the rational fallback, so exact equality is not exercised. Each time is the median of nine passes in rotating method order, on Python 3.14.3, macOS arm64, 14 December 2026. A five-pass run agreed within 1%. The time includes the rational linear bounds.
+
+Run `python3 projects/grid-computation/unequal_corners.py` and `python3 projects/grid-computation/unequal_check.py --repeat 9`. This is an AI proof with numerical checks on equal phase resistances and a balanced source, not reviewed. Unequal resistances, as in [R5](../grid-envelopes/UNEQUAL.md), and source asymmetry, as in the [DSS replay](../grid-envelopes/DSS.md), are not covered.
+
+**Next test.** Compare the analytical threshold formulas with the numerical fallback when a decision at exact equality is required. Have someone independent review the six-corner argument and the linear bound before relying on the pruned checker. Extend both to unequal phase resistances and test boxes at exact equality.
