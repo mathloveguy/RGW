@@ -27,8 +27,11 @@ alone and against the ten meters whose baseline daily kWh correlates best. Posit
 electricity. Lamb's meters fall to near zero for
 most of 2017, an apparent data fault, so that site is reported separately.
 
+With --hourly, an hourly model with 168 hour-of-week terms and a piecewise-linear
+temperature response is scored the same way (about five minutes more).
+
 Run from the repository root with the three files listed in DIGESTS:
-    python3 projects/building-energy/bdg2.py DIR
+    python3 projects/building-energy/bdg2.py DIR [--hourly]
 """
 import csv
 import hashlib
@@ -209,10 +212,58 @@ def baselines(D, msite, sites):
             line(tag + ", against 10 correlated meters", rel)
 
 
+KNOTS = (30.0, 45.0, 55.0, 65.0, 75.0, 90.0)
+
+
+def hourly(E, T, msite, sites):
+    """A time-of-week-and-temperature model on hourly data: 168 hour-of-week terms and a
+    piecewise-linear temperature response with knots at KNOTS degF, fitted on a 56- or
+    360-day baseline and scored on 56-day reports. An hour needs a nonnegative reading and
+    a temperature, each side needs 90% of its hours, and the report is scored on hours of
+    the week seen in the baseline, which must be 90% of its valid hours."""
+    how = ((np.arange(E.shape[0]) // 24 + 4) % 7) * 24 + np.arange(E.shape[0]) % 24  # 1 Jan 2016: Friday
+    n = E.shape[0] // 24
+
+    def segments(t):
+        cols = [np.minimum(t, KNOTS[0])]
+        cols += [np.clip(t, lo, hi) - lo for lo, hi in zip(KNOTS[:-1], KNOTS[1:])]
+        return np.column_stack(cols + [np.maximum(t, KNOTS[-1]) - KNOTS[-1]])
+
+    def change(m, pre_days, s):
+        y, t = E[:, m], T[:, msite[m]]
+        h0 = np.arange((s - pre_days) * 24, s * 24)
+        h1 = np.arange((s + GAP) * 24, (s + GAP + 56) * 24)
+        v0, v1 = (np.isfinite(y[h]) & np.isfinite(t[h]) & (y[h] >= 0) for h in (h0, h1))
+        if v0.mean() < MIN_VALID or v1.mean() < MIN_VALID:
+            return np.nan
+        h0, h1 = h0[v0], h1[v1]
+        seen = np.unique(how[h0])
+        ok = np.isin(how[h1], seen)
+        if ok.mean() < MIN_VALID:
+            return np.nan
+        h1 = h1[ok]
+        S0, S1 = segments(t[h0]), segments(t[h1])
+        live = np.ptp(S0, axis=0) > 0
+        X0 = np.hstack([how[h0][:, None] == seen, S0[:, live]])
+        X1 = np.hstack([how[h1][:, None] == seen, S1[:, live]])
+        pred = X1 @ np.linalg.lstsq(X0.astype(float), y[h0], rcond=None)[0]
+        return 1 - y[h1].sum() / pred.sum() if pred.sum() > 0 else np.nan
+
+    ms = [m for m in range(E.shape[1]) if sites[msite[m]] not in FAULTY]
+    print("\nHourly time-of-week-and-temperature model scored on 56-day reports, all sites except Lamb")
+    print("  baseline        n   median |change|  saving >= 10%  |change| >= 10%  >= 20%")
+    for pre_days in (56, 360):
+        x = np.array([change(m, pre_days, s) for m in ms for s in range(pre_days, n - GAP - 56 + 1, 28)])
+        x = x[np.isfinite(x)]
+        print(f"  {pre_days:3d} days {len(x):9,d} {np.median(np.abs(x)):10.1%} {np.mean(x >= 0.10):14.1%}"
+              f" {np.mean(np.abs(x) >= 0.10):15.1%} {np.mean(np.abs(x) >= 0.20):8.1%}")
+
+
 def main():
-    if len(sys.argv) != 2:
-        sys.exit("Usage: python3 bdg2.py DIRECTORY_WITH_BDG2_FILES")
-    E, T, msite, sites = load(Path(sys.argv[1]))
+    args = sys.argv[1:]
+    if len(args) not in (1, 2) or args[1:] not in ([], ["--hourly"]):
+        sys.exit("Usage: python3 bdg2.py DIRECTORY_WITH_BDG2_FILES [--hourly]")
+    E, T, msite, sites = load(Path(args[0]))
     D = daily(E, T)
     n = D[0].shape[0]
     for days, starts in ((56, range(56, n - GAP - 56 + 1, 28)), (360, [360])):
@@ -242,6 +293,8 @@ def main():
         peers(rows[False], msite)
         report("Lamb only", rows[True])
     baselines(D, msite, sites)
+    if args[1:] == ["--hourly"]:
+        hourly(E, T, msite, sites)
 
 
 if __name__ == "__main__":
