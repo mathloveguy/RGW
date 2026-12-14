@@ -39,7 +39,7 @@ The necessary/constructive bounds are on summed increments to ideal RATE_A value
 
 Original classification portable package ([ZIP](rgw_complete_classification_v2.zip)), both common-demand constructions ([ZIP](rgw_conditional_designs_v1.zip)), [reviewed 41.19-MVA theorem](RATING_LOWER_BOUND_41MVA_v7.md), [lower-bound review](RATING_LOWER_BOUND_REVIEW_v7.md), and portable exact lower-bound replay ([ZIP](rgw_exact_rating_lower_bound_v7.zip)).
 
-The last package runs python run_lower_bound.py; SHA256 0c173319463238aa1188afc9d88b54db5ce2684722191c8356c2d755e9bd3bca. It uses exact rational arithmetic and a complete three-case voltage partition. The global bound is the minimum across those cases. A separate reviewed parent-tube argument connects the four common-demand outage-7 cells to one continuous static solution branch.
+The last package runs python run_lower_bound.py; SHA256 0c173319463238aa1188afc9d88b54db5ce2684722191c8356c2d755e9bd3bca. It uses exact rational arithmetic and a complete three-case voltage partition. On 14 December 2026 a Claude session replayed it on Python 3.14.3 with numpy 2.4.4, reporting the version as the pinned 2.3.5 through a wrapper. It reproduced the three case proofs, the aggregate and 41.19294172755583 MVA in 1.0 seconds. The pinned version is therefore not needed for this result. The adverse-point package was not replayed, because python-flint is not installed. The global bound is the minimum across those cases. A separate reviewed parent-tube argument connects the four common-demand outage-7 cells to one continuous static solution branch.
 
 ## What the literature changes about the project
 
