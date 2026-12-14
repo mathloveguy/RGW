@@ -13,8 +13,10 @@ curtailment in CAISO's 5-minute workbook, the script reports
     PST hour (8 a.m. to 3 p.m.);
   * for each day with all 24 hours of battery data, the energy charged as a share of
     the month's largest daily charge, and the System curtailed energy on days near it;
-  * with --dayahead (caiso_prices.py output, 2025), the System curtailed energy in hours
-    whose day-ahead hub price was at or below $0, and midday charging by that price.
+  * with --dayahead (caiso_prices.py output), the System curtailed energy in hours whose
+    day-ahead hub price was at or below $0, and midday charging by that price;
+  * with --production (a workbook with CAISO's Production sheet), charging summed over
+    8 a.m. to 3 p.m. PST as a share of load, to compare with the market monitor's figure.
 
 Run from the repository root with the inputs listed in observed_inputs.csv:
     python3 projects/industrial-heat/marginal/caiso_batteries.py DIR/production-and-curtailments-data-june-december-2025.xlsx DIR/EIA930_BALANCE_2025_Jan_Jun.csv DIR/EIA930_BALANCE_2025_Jul_Dec.csv
@@ -30,7 +32,7 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from caiso_curtail import PST, curtailment, pst_hour  # noqa: E402
+from caiso_curtail import PST, curtailment, pst_hour, rows  # noqa: E402
 
 COL = "Net Generation (MW) from Other Fuel Sources"
 
@@ -58,6 +60,7 @@ def main():
     ap.add_argument("eia", nargs="+")
     ap.add_argument("--year", type=int, default=2025)
     ap.add_argument("--dayahead", help="day-ahead hub prices from caiso_prices.py, PST HE1-HE24")
+    ap.add_argument("--production", help="CAISO workbook with a Production sheet for the same year")
     args = ap.parse_args()
     start = datetime(args.year, 1, 1, tzinfo=PST)
     days = (datetime(args.year + 1, 1, 1, tzinfo=PST) - start).days
@@ -146,6 +149,16 @@ def main():
                 sel = sel & mid
                 print(f"  PST 8 a.m.-3 p.m. with day-ahead {label}: {sel.sum()} hours, median charging {np.median(charge[sel]):,.0f} MW")
 
+    if args.production:
+        load = {}
+        for r in rows(args.production, "Production"):
+            d = date(1899, 12, 30) + timedelta(days=int(float(r["Date"])))
+            _, t = pst_hour(d, int(float(r["Hour"])), int(float(r["Interval"])))
+            load.setdefault(int((t - start).total_seconds() // 3600), []).append(float(r["Load"]))
+        mw = np.array([np.mean(load[i]) if i in load else np.nan for i in range(hours)])
+        mid = (hod >= 8) & (hod <= 15) & np.isfinite(bat) & np.isfinite(mw)
+        print(f"\nPST 8 a.m.-3 p.m.: net battery charging summed is {charge[mid].sum() / mw[mid].sum():.1%} of load summed "
+              f"({mid.sum()} hours)")
 
 if __name__ == "__main__":
     main()
