@@ -146,7 +146,15 @@ Each entry is the multiplier, rounded to six decimals, at which the patterns fir
 - **Where the 0.95–1.10 pu band switches.** With leading allowed, the low-voltage pattern at 639B decides this band whenever $\alpha$ = 0 and at $\alpha$ = 1, $\beta$ = 4. In the other nine pairs A lagging with B leading decides it at 604C.
 - **Checks.** The three pairs with $\alpha = \beta$ reproduce the table above. Every one of the 60 thresholds passed the 20,000-start search, with margins from +5.5 × 10⁻¹³ to +4.2 × 10⁻¹¹ pu, and the 40-digit bracket.
 
-This is a floating-point search at grid points, not an interval proof, and the rise between grid points is not checked. Real loads also mix the three types in one polynomial, which is not tested.
+This is a floating-point search at grid points, not an interval proof, and the rise between grid points is not checked.
+
+**Polynomial loads.** Real loads mix the three types. With `--mix`, real and reactive power each follow $w_P + w_I m + w_Z m^2$ in $m = |V|/V_\text{base}$, with shares of 0, ½ or 1 summing to one, chosen separately for the two powers. That gives 36 combinations, again rated at 1.0 pu. The nine pure combinations reproduce the exponent pairs above.
+
+- **A mix behaves like its share-weighted exponent.** Every mixed threshold lies between those of its pure components. Half constant power and half constant impedance gives the constant-current thresholds to within 0.1%, as expected near 1 pu, where $w_P + w_I m + w_Z m^2 \approx 1 + (w_I + 2w_Z)(m-1)$. Weighting the nine pure thresholds by the shares predicts each mixed one to within 0.2% in three of the four columns. In the 0.95–1.10 pu band with leading allowed, where the deciding pattern switches, the error reaches 1.1%.
+- **Nothing new decides.** The same patterns decide each band as with single exponents, and constant power remains the lowest threshold in every band.
+- **Checks.** All 144 thresholds passed the 20,000-start search, with margins from +6.8 × 10⁻¹⁴ to +4.5 × 10⁻¹¹ pu, and the 40-digit bracket. Rerun after the change, the default mode reproduced every threshold, margin and bracket.
+
+This is again a floating-point search at grid points. Measured ZIP coefficients can be negative or exceed one, outside this grid of convex mixes.
 
 ## Reproduce
 
@@ -166,6 +174,7 @@ python3 "$d/eu_reactive_box.py" "$z"
 python3 "$d/eu_reactive_proof.py" "$z"
 python3 "$d/eu_zip.py" "$z"
 python3 "$d/eu_zip.py" "$z" --pairs
+python3 "$d/eu_zip.py" "$z" --mix
 ~~~
 
 The audit checks SHA-256 before reading the inputs. The archive digest is `47fcb8188d958426cdeae225e3b82591c55a97e70e0e65dc6b7ce8e560446ddc`. The wheel digest is `b6d15d0d506136fd0b8d58a18c2e05ad4947fe1c8d5db2b74c9615cbb473c877`. For the optional replays use separate environments with DSS-Python 0.15.7 (DSS C-API 0.14.5) and pandapower 3.5.6 respectively.
