@@ -132,7 +132,21 @@ Each entry is the multiplier, rounded to six decimals, at which the patterns fir
 - **Whether constant power is conservative depends on the rating voltage.** With ratings at 1.0 pu, current and impedance loads raise the 26-pattern thresholds by 1.8–8.8% and the fixed-ratio ones by up to 20%. Rated at 0.95 pu instead, the current and impedance thresholds are multiplied by 0.95 and 0.9025, and every 26-pattern threshold then falls below constant power's. The deciding pattern and the ratios between thresholds do not depend on this choice.
 - **Checks.** With exponent 0 the script reproduces the four constant-power thresholds above. A separate 40-digit fixed-point solve of each deciding pattern passes at the six-decimal multiplier just below each threshold and fails 10⁻⁶ above it. Constant-impedance loads make the network linear. A direct linear solve agrees with the iteration to 4 × 10⁻¹⁶ pu and confirms the same brackets.
 
-This is a floating-point search, not an interval proof. Real loads mix the three types, often with different exponents for real and reactive power, and neither is tested.
+**Separate real and reactive exponents.** With `--pairs`, real power follows $(|V|/V_\text{base})^\alpha$ and reactive power $(|V|/V_\text{base})^\beta$, for $\alpha$ = 0, 1 and 2 and $\beta$ from 0 to 4, again rated at 1.0 pu. All 15 pairs keep the same two deciding patterns as the table above.
+
+| Band and ratio range | Constant power, $\alpha = \beta = 0$ | $\beta$ = 4 only | $\alpha$ = 2 only | $\alpha$ = 2, $\beta$ = 4 |
+|---|---:|---:|---:|---:|
+| 0.95–1.10, to unity | 1.526758 | 1.541682 | 1.652438 | 1.670096 |
+| 0.95–1.10, to 0.95 leading | 1.526758 | 1.541682 | 1.580758 | 1.627875 |
+| 0.90–1.10, to unity | 1.956064 | 1.974960 | 2.069000 | 2.100263 |
+| 0.90–1.10, to 0.95 leading | 1.547579 | 1.591583 | 1.580758 | 1.627875 |
+
+- **Every threshold rises with either exponent.** Across the grid, each of the four thresholds increases with every step in $\alpha$ and every step in $\beta$. At 1.0 pu ratings, constant power is therefore the lowest threshold of the 15 pairs in every band, by up to 9.4%.
+- **The reactive exponent matters most where leading power decides.** Raising $\beta$ from 0 to 4 adds 1.0% to the three thresholds decided by B lagging or by B at unity, but 2.8% to the 0.90–1.10 pu threshold decided by B leading, more than raising $\alpha$ to 2 adds there (2.1%).
+- **Where the 0.95–1.10 pu band switches.** With leading allowed, the low-voltage pattern at 639B decides this band whenever $\alpha$ = 0 and at $\alpha$ = 1, $\beta$ = 4. In the other nine pairs A lagging with B leading decides it at 604C.
+- **Checks.** The three pairs with $\alpha = \beta$ reproduce the table above. Every one of the 60 thresholds passed the 20,000-start search, with margins from +5.5 × 10⁻¹³ to +4.2 × 10⁻¹¹ pu, and the 40-digit bracket.
+
+This is a floating-point search at grid points, not an interval proof, and the rise between grid points is not checked. Real loads also mix the three types in one polynomial, which is not tested.
 
 ## Reproduce
 
@@ -151,6 +165,7 @@ python3 "$d/eu_reactive_scope.py" "$z"
 python3 "$d/eu_reactive_box.py" "$z"
 python3 "$d/eu_reactive_proof.py" "$z"
 python3 "$d/eu_zip.py" "$z"
+python3 "$d/eu_zip.py" "$z" --pairs
 ~~~
 
 The audit checks SHA-256 before reading the inputs. The archive digest is `47fcb8188d958426cdeae225e3b82591c55a97e70e0e65dc6b7ce8e560446ddc`. The wheel digest is `b6d15d0d506136fd0b8d58a18c2e05ad4947fe1c8d5db2b74c9615cbb473c877`. For the optional replays use separate environments with DSS-Python 0.15.7 (DSS C-API 0.14.5) and pandapower 3.5.6 respectively.
