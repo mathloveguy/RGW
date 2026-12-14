@@ -1,6 +1,6 @@
 # R12 and R13 · Why a finite dispatch test can decide an entire range
 
-[Decision tables, inputs and replay](EUROPEAN.md) · [Main checker](eu_box.py) · [Mixed case](eu_mixed.py)
+[Decision tables, inputs and replay](EUROPEAN.md) · [Main checker](eu_box.py) · [Mixed case](eu_mixed.py) · [Reactive ratios](eu_reactive_proof.py)
 
 The question is whether **every** independent choice admits bus voltages in the specified band. The argument first isolates one solution for each choice and excludes any other acceptable solution. Next it bounds the effects of individual customers. Finally it identifies which effects actually need a definite sign near a voltage limit.
 
@@ -103,3 +103,31 @@ from the squared left-end voltage. This gives a lower bound of **0.950180374** p
 - **Intervals.** Use integer endpoints scaled by $10^9$, rounding down and up at each division. Matrix multiplication splits each midpoint into positive and negative parts, then adds the coefficient radius times the largest input magnitude as an error on each side. Row bounds protect the signed 64-bit dot products. The reciprocal uses $x/\lvert x\rvert^2$. In the starting rectangle the real part of the reciprocal decreases with the real part of $x$ at fixed imaginary part. Bound the imaginary numerator with the appropriate denominator endpoint for its sign.
 - **Fixed dispatch.** Floating iteration proposes a center $y$ on the loaded rows. Round it to the integer grid and verify ball membership. Recompute the image at this center with rational reciprocals and outward products. If the loaded residual is bounded by $r$, the true state differs from $y$ by at most $r/(1-q)$ with $q=3/7$. Each output differs from its image at $y$ by at most $qr/(1-q)=3r/4$. Include the width of the image enclosure itself and finish with integer square roots.
 - **Scope.** These inequalities and implementations were checked by the authoring AI. The [DSS comparisons](EUROPEAN.md#solver-comparisons) are numerical checks of chosen points. Independent review should prioritize the source model, phase rotation, interval operations, derivative signs and transfer of the boundary argument to the continuous ranges.
+
+## 5. R15 · Independent reactive ratios
+
+Now each customer also chooses its ratio $q_j=Q_j/P_j\in[q_-,q_+]$, independently of its power. Here $q_+=\sqrt{39}/19$ is 0.95 lagging, enclosed as in section 1, and $q_-$ is $0$ or $-q_+$. Let $K^0$ be the coefficients of section 1 at unity power factor. Then
+
+$$
+x_i=1-\sum_j K^0_{ij}(1-\mathrm{i}q_j)\,p_jC_j .
+$$
+
+Take $M=2.00$ for lagging ratios only and $M=1.60$ with leading allowed. With every ratio left as an interval the row-sum bounds are 0.197361989 and 0.193309327, and every $|K|$ is below 0.0052. Section 2 therefore holds unchanged, for any ratios.
+
+**Sensitivities.** For a scalar $\rho$ let $G^{(\rho)}$ solve the recursion of section 2 with direct term $-K^0_{ij}(1-\mathrm{i}\rho)C_j$. In the sum, $A$ carries each customer's own ratio. Then $\partial x/\partial p_j=G^{(q_j)}$. At a fixed input $G^{(\rho)}$ is affine in $\rho$, so $h^{(q_j)}$ lies between $h^{(q_-)}$ and $h^{(q_+)}$. Enclose these two with thin direct terms and the ratio interval only in $A$. Similarly $\partial x/\partial q_j=p_jG^{Q}$, where $G^Q$ has direct term $\mathrm{i}K^0_{ij}C_j$. Folding the ratio interval into the direct term instead would blur the angle of $K_{ij}$ by up to 36°. Keeping it thin narrows the unresolved power signs over the whole box from 27% to 22% with lagging ratios and from 56% to 42% with leading allowed. The faces below resolve the rest.
+
+**Paths.** Start from a phase-pattern vertex. Move each customer's ratio first and then its power. A ratio move changes nothing while the customer is off. While it is on, the move costs at most $2(1.05)^2c_j(q_+-q_-)$ times the adverse part of $h^Q$. Power moves cost what section 3 states, using the hull of the two endpoint enclosures when the ratio is free.
+
+**Faces.** Suppose some coordinate's derivative on row $i$ has a definite favourable sign throughout the current face. Then every point of the face maps to one with that coordinate at its favourable endpoint, without hurting the row. The row's extremum therefore lies on the smaller face. Re-enclose the derivatives on that face and repeat. Fixed ratios now use their own endpoint, and fixed powers are thin intervals. After at most ten rounds, apply the allowance of section 3 to the coordinates still free. Only rows that fail the whole-box allowance need this.
+
+**Brackets.** For each row that fails at $U$, reduce over the union of faces for all multipliers in $[L,U]$, with active fractions in $[L/M,U/M]$. Every coordinate must become fixed at a single phase pattern. The pattern's active power derivatives must also keep their sign for fractions in $[U/M,1]$, so the violation persists up to $M$.
+
+| Ratios, cap | Band (pu) | $[L,U]$ | Rows needing a face | Decisive pattern | Rows decided |
+|---|---|---|---:|---|---|
+| 0.95 lagging to unity, 2.00 | 0.95–1.10 | [1.5266, 1.5269] | 1 | B at 0.95 lagging | 639B |
+| | 0.90–1.10 | [1.9560, 1.9561] | 91 | A at 0.95 lagging, B at unity | 604C, 616C, 617C, 618C, 626C, 633C, 639C |
+| 0.95 lagging to 0.95 leading, 1.60 | 0.95–1.10 | [1.5266, 1.5269] | 160 | B at 0.95 lagging | 639B |
+| | 0.90–1.10 | [1.5475, 1.5476] | 110 | A at 0.95 lagging, B at 0.95 leading | the same seven |
+
+At $L$ every row passes both limits. At $U$ every other row passes, and the listed rows fail at the pattern by enclosure. Nesting and the bracket step then give the result. For every multiplier up to $M$, all independent choices of powers and ratios satisfy the band exactly when the decisive pattern does. The checker stops on any unresolved row, free coordinate or sign change. Section 4's scope applies, and the endpoint hull and face reduction are new steps for review.
+
