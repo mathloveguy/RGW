@@ -10,16 +10,21 @@ curtailment in CAISO's 5-minute workbook, the script reports
   * energy charged since midnight PST as a share of the month's largest daily charge,
     a rough state-of-charge proxy that assumes the fleet is near empty at midnight;
   * charging relative to the median of uncurtailed hours with the same month and
-    PST hour (8 a.m. to 3 p.m.).
+    PST hour (8 a.m. to 3 p.m.);
+  * for each day with all 24 hours of battery data, the energy charged as a share of
+    the month's largest daily charge, and the System curtailed energy on days near it;
+  * with --dayahead (caiso_prices.py output, 2025), the System curtailed energy in hours
+    whose day-ahead hub price was at or below $0, and midday charging by that price.
 
 Run from the repository root with the inputs listed in observed_inputs.csv:
     python3 projects/industrial-heat/marginal/caiso_batteries.py DIR/production-and-curtailments-data-june-december-2025.xlsx DIR/EIA930_BALANCE_2025_Jan_Jun.csv DIR/EIA930_BALANCE_2025_Jul_Dec.csv
-For 2024, add --year 2024 with that year's workbook and EIA-930 files.
+For 2024, add --year 2024 with that year's workbook and EIA-930 files. Add
+--dayahead DIR/caiso_hubs_2025.csv for the day-ahead price check.
 """
 import argparse
 import csv
 import sys
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import numpy as np
@@ -52,13 +57,14 @@ def main():
     ap.add_argument("curtail")
     ap.add_argument("eia", nargs="+")
     ap.add_argument("--year", type=int, default=2025)
-    a = ap.parse_args()
-    start = datetime(a.year, 1, 1, tzinfo=PST)
-    days = (datetime(a.year + 1, 1, 1, tzinfo=PST) - start).days
+    ap.add_argument("--dayahead", help="day-ahead hub prices from caiso_prices.py, PST HE1-HE24")
+    args = ap.parse_args()
+    start = datetime(args.year, 1, 1, tzinfo=PST)
+    days = (datetime(args.year + 1, 1, 1, tzinfo=PST) - start).days
     hours = 24 * days
-    bat = battery_output(a.eia, start, hours)
+    bat = battery_output(args.eia, start, hours)
     system = np.zeros(hours)
-    for d, he, k, wind, solar, reason in curtailment(a.curtail):
+    for d, he, k, wind, solar, reason in curtailment(args.curtail):
         _, t = pst_hour(d, he, k)
         i = int((t - start).total_seconds() // 3600)
         if 0 <= i < hours and reason == "System" and wind + solar > 0:
@@ -77,7 +83,7 @@ def main():
     w = system[ok]
     share = charge[ok] / np.array([peak[m] for m in month[ok]])
     soc = done[ok] / np.array([fullest[m] for m in month[ok]])
-    print(f"\n{a.year} hours with System curtailment: {(system > 0).sum()}, {ok.sum()} with battery data, {system.sum() / 1e6:.3f} TWh")
+    print(f"\n{args.year} hours with System curtailment: {(system > 0).sum()}, {ok.sum()} with battery data, {system.sum() / 1e6:.3f} TWh")
     print(f"  charging as a share of the month's largest: median hour {np.median(share):.0%}, "
           f"curtailment-weighted mean {np.average(share, weights=w):.0%}")
     for lo, hi in ((-np.inf, 0.5), (0.5, 0.8), (0.8, np.inf)):
@@ -109,6 +115,36 @@ def main():
     print(f"\nPST 8 a.m.-3 p.m., against uncurtailed hours of the same month and hour ({len(diffs)} hours): "
           f"median {np.median(diffs):+,.0f} MW, curtailment-weighted mean {np.average(diffs, weights=wts):+,.0f} MW; "
           f"{np.mean(diffs > 0):.0%} charge more")
+
+    complete = np.isfinite(bat).reshape(days, 24).all(1)
+    dch, dsys, dmonth = daily.sum(1), system.reshape(days, 24).sum(1), month[::24]
+    frac = dch / np.array([dch[complete & (dmonth == m)].max() for m in dmonth])
+    w, f = dsys[complete], frac[complete]
+    print(f"\nDays with all 24 hours of battery data: {complete.sum()}, {np.sum(complete & (dsys > 0))} with System curtailment")
+    print(f"  System curtailed energy on days charging at least 90% of the month's largest daily charge: "
+          f"{w[f >= 0.9].sum() / w.sum():.1%}; at least 80%: {w[f >= 0.8].sum() / w.sum():.1%}")
+    for label, sel in (("without System curtailment", dsys == 0), ("with under 1 GWh", (dsys > 0) & (dsys < 1000)),
+                       ("with 1 GWh or more", dsys >= 1000)):
+        sel = sel & complete
+        print(f"  days {label}: {sel.sum()}, median charging {np.median(dch[sel]) / 1e3:.1f} GWh, "
+              f"{np.median(frac[sel]):.0%} of the month's largest")
+
+    if args.dayahead:
+        da = {}
+        with open(args.dayahead, newline="", encoding="utf-8") as fh:
+            for r in csv.DictReader(fh):
+                d0 = (date.fromisoformat(r["date"]) - start.date()).days
+                arr = da.setdefault(r["hub"], np.full(hours, np.nan))
+                for he in range(1, 25):
+                    arr[d0 * 24 + he - 1] = float(r[f"HE{he}"])
+        print()
+        for hub, p in sorted(da.items()):
+            print(f"{hub}: System curtailed energy in hours with a day-ahead price at or below $0: "
+                  f"{system[p <= 0].sum() / system.sum():.1%}")
+            mid = (hod >= 8) & (hod <= 15) & np.isfinite(bat)
+            for label, sel in (("<= $0", p <= 0), ("$0-20", (p > 0) & (p <= 20)), ("> $20", p > 20)):
+                sel = sel & mid
+                print(f"  PST 8 a.m.-3 p.m. with day-ahead {label}: {sel.sum()} hours, median charging {np.median(charge[sel]):,.0f} MW")
 
 
 if __name__ == "__main__":
