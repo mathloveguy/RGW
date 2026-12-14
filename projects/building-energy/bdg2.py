@@ -21,7 +21,9 @@ needs at least 90% valid days on each side. Estimators, as in placebo.py:
               post days, and of post degree-hours, inside the pre window's
               daily ranges.
 A peer check divides each meter's regression ratio by the median ratio of the
-other meters at its site over the same windows. Positive values mean less
+other meters at its site over the same windows. A last table scores 56-day
+reports against 56- or 360-day baselines, with or without a weekend term,
+alone and against the ten meters whose baseline daily kWh correlates best. Positive values mean less
 electricity. Lamb's meters fall to near zero for
 most of 2017, an apparent data fault, so that site is reported separately.
 
@@ -156,6 +158,57 @@ def peers(rows, msite):
           f"|change| >= 10% {np.mean(np.abs(x) >= 0.10):.1%}, >= 20% {np.mean(np.abs(x) >= 0.20):.1%}")
 
 
+def baselines(D, msite, sites):
+    """Regression on a 56- or 360-day baseline, optionally with a weekend term, scored on
+    56-day reports; then relative to the ten meters (any site) whose baseline daily kWh
+    correlates best with the meter's own."""
+    kwh, tvalid, tmean, cdh, hdh, weekday = D
+    n = kwh.shape[0]
+    ms = np.array([m for m in range(len(msite)) if sites[msite[m]] not in FAULTY])
+    weekend = (weekday >= 5).astype(float)
+
+    def ratio(m, pre_days, s, wk):
+        st = msite[m]
+        pre, post = np.arange(s - pre_days, s), np.arange(s + GAP, s + GAP + 56)
+        v0, v1 = (np.isfinite(kwh[d, m]) & tvalid[d, st] for d in (pre, post))
+        if v0.mean() < MIN_VALID or v1.mean() < MIN_VALID:
+            return np.nan
+        pre, post = pre[v0], post[v1]
+        cols = lambda d: [np.ones(len(d)), cdh[d, st], hdh[d, st]] + ([weekend[d]] if wk else [])
+        X0, X1 = np.column_stack(cols(pre)), np.column_stack(cols(post))
+        keep = [0] + [j for j in range(1, X0.shape[1]) if np.ptp(X0[:, j]) > 0]
+        pred = X1[:, keep] @ np.linalg.lstsq(X0[:, keep], kwh[pre, m], rcond=None)[0]
+        return kwh[post, m].sum() / pred.sum() if np.all(pred > 0) else np.nan
+
+    def line(label, x):
+        x = np.asarray(x)
+        x = x[np.isfinite(x)]
+        print(f"  {label:52s} {len(x):6,d} {np.median(np.abs(x)):10.1%} {np.mean(x >= 0.10):14.1%}"
+              f" {np.mean(np.abs(x) >= 0.10):15.1%} {np.mean(np.abs(x) >= 0.20):8.1%}")
+
+    print("\nRegression scored on 56-day reports, all sites except Lamb")
+    print("  baseline                                                  n   median |change|  saving >= 10%  |change| >= 10%  >= 20%")
+    for pre_days in (56, 360):
+        starts = range(pre_days, n - GAP - 56 + 1, 28)
+        for wk in (False, True):
+            R = np.array([[ratio(m, pre_days, s, wk) for s in starts] for m in ms])
+            tag = f"{pre_days} days" + (", weekend term" if wk else "")
+            line(tag, 1 - R.ravel())
+            rel = []
+            for k, s in enumerate(starts):
+                Y = kwh[s - pre_days:s][:, ms]
+                ok = np.isfinite(R[:, k]) & (np.isfinite(Y).mean(axis=0) >= 0.9)
+                with warnings.catch_warnings():
+                    warnings.simplefilter("ignore", RuntimeWarning)
+                    Z = np.nan_to_num((Y - np.nanmean(Y, axis=0)) / np.nanstd(Y, axis=0))
+                C = Z.T @ Z
+                for i in np.where(ok)[0]:
+                    c = np.where(ok, C[i], -np.inf)
+                    c[i] = -np.inf
+                    rel.append(1 - R[i, k] / np.median(R[np.argsort(c)[-10:], k]))
+            line(tag + ", against 10 correlated meters", rel)
+
+
 def main():
     if len(sys.argv) != 2:
         sys.exit("Usage: python3 bdg2.py DIRECTORY_WITH_BDG2_FILES")
@@ -188,6 +241,7 @@ def main():
               f"median {np.median(shares):.0%}, range {shares[0]:.0%}-{shares[-1]:.0%}")
         peers(rows[False], msite)
         report("Lamb only", rows[True])
+    baselines(D, msite, sites)
 
 
 if __name__ == "__main__":
