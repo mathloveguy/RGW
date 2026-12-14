@@ -386,6 +386,47 @@ def stability(D, msite, sites):
                   f" saving >= 10% {save[keep].mean():5.1%}; dropped |change| >= 10% {big[flag].mean():5.1%}")
 
 
+def screened_peers(D, msite, sites):
+    """One-year baselines that pass all three stability screens, scored against the ten
+    meters (any site, screened or not) whose baseline daily kWh correlates best."""
+    kwh = D[0]
+    n = kwh.shape[0]
+    ms = np.array([m for m in range(len(msite)) if sites[msite[m]] not in FAULTY])
+    starts = list(range(360, n - GAP - 56 + 1, 28))
+    R = np.full((len(ms), len(starts)), np.nan)
+    flag = np.zeros_like(R, bool)
+    for i, m in enumerate(ms):
+        for k, s in enumerate(starts):
+            d = design(D, m, msite[m], s, 360)
+            if d is None:
+                continue
+            A0, A1, v0, v1, pre, post = d
+            y0 = kwh[pre[v0], m]
+            r = interval(A0, A1, y0, kwh[post[v1], m], v0)
+            if not r[2]:
+                continue
+            R[i, k] = r[0] / r[1]
+            e = y0 - A0 @ np.linalg.lstsq(A0, y0, rcond=None)[0]
+            half = len(e) // 2
+            flag[i, k] = (abs((e[half:].mean() - e[:half].mean()) / y0.mean()) > 0.05
+                          or abs(e[-min(28, half):].mean() / y0.mean()) > 0.05 or np.mean(y0 < 0.1 * np.median(y0)) > 0)
+    rel = []
+    for k, s in enumerate(starts):
+        Y = kwh[s - 360:s][:, ms]
+        ok = np.isfinite(R[:, k]) & (np.isfinite(Y).mean(axis=0) >= 0.9)
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore", RuntimeWarning)
+            Z = np.nan_to_num((Y - np.nanmean(Y, axis=0)) / np.nanstd(Y, axis=0))
+        C = Z.T @ Z
+        for i in np.where(ok & ~flag[:, k])[0]:
+            c = np.where(ok, C[i], -np.inf)
+            c[i] = -np.inf
+            rel.append(1 - R[i, k] / np.median(R[np.argsort(c)[-10:], k]))
+    x = np.array(rel)
+    print(f"  360-day baseline, screened and against 10 correlated meters: {len(x):,} windows, |change| >= 10% "
+          f"{np.mean(np.abs(x) >= .1):.1%}, saving >= 10% {np.mean(x >= .1):.1%}, |change| >= 20% {np.mean(np.abs(x) >= .2):.1%}")
+
+
 KNOTS = (30.0, 45.0, 55.0, 65.0, 75.0, 90.0)
 
 
@@ -470,6 +511,7 @@ def main():
     uncertainty(D, msite, sites)
     portfolios(D, msite, sites)
     stability(D, msite, sites)
+    screened_peers(D, msite, sites)
     if args[1:] == ["--hourly"]:
         hourly(E, T, msite, sites)
 
