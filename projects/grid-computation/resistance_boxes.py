@@ -1,6 +1,7 @@
 """R5's model with phase resistances varying in a box: is |w|^2 convex in each d_j?
 
 z = u + D h + 1 1^T h, h_j = t_j / conj(z_j), w = u^T D h, |t_j| <= q, d_j in [0.95, 1.05].
+0. The proof's constants in exact rationals (see README, "Resistances that vary within a box").
 1. Random points (t, d) with |t_j| >= 0.1 q: second derivative of |w|^2 in each d_j by central differences,
    and the ratio |w| |w''| / |w'|^2 (convexity holds where Re(conj(w) w'') + |w'|^2 >= 0).
 2. Random power and resistance boxes: max |w| over a 5x5x5 resistance grid at each of the
@@ -11,15 +12,35 @@ vertex, so the six mixed power corners at the eight resistance vertices decide t
 3. The same derivatives at 300 points with |t_j| < 0.1 q in 40-digit arithmetic, since
    double-precision finite differences there are dominated by the solver's tolerance
    (d_j has no effect at t_j = 0).
-This is a sampled check, not a proof.
+Parts 1-3 are sampled checks of the bounds in part 0.
 
 Run from the repository root: python3 projects/grid-computation/resistance_boxes.py
 Requires numpy and mpmath.
 """
 import itertools
+from fractions import Fraction as F
 
 import mpmath as mp
 import numpy as np
+
+# Part 0: exact constants. eps_i = |h_i| <= q/m; p = dz/dd_j, r = d2z/dd_j^2.
+qf, m, zmax = F(141, 10000), F(93, 100), F(107, 100)
+alpha = F(405, 100) * qf / m ** 2                       # contraction factor, < R5's 0.067
+P = 1 / (1 - alpha)                                     # ||p|| <= P eps_j
+R = (2 * P / m + 2 * alpha * P ** 2 / m) / (1 - alpha)  # ||r|| <= R eps_j^2
+c = F(315, 100) * qf / m                                 # 1.05 sum_i eps_i <= c
+beta = c * P / m                                        # |w' - u_j h_j| <= beta eps_j
+W1 = 1 - beta                                           # |w'| >= W1 eps_j
+W2 = 2 * P / m + c * (2 * P ** 2 / m ** 2 + R / m)      # |w''| <= W2 eps_j^2
+wmax = c                                                # |w| <= 1.05 sum eps_i <= c
+half = W1 ** 2 - wmax * W2                              # (1/2) d2|w|^2 >= half eps_j^2
+for name, v in (("alpha", alpha), ("P", P), ("R", R), ("beta", beta), ("|w'| / eps_j >=", W1),
+                ("|w''| / eps_j^2 <=", W2), ("|w| <=", wmax), ("half second derivative / eps_j^2 >=", half),
+                ("|w||w''| / |w'|^2 <=", wmax * W2 / W1 ** 2),
+                ("|w'| / |t_j| >=", W1 / zmax), ("|w''| / t_j^2 <=", W2 / m ** 2),
+                ("second derivative / t_j^2 >=", 2 * half / zmax ** 2)):
+    print(f"{name:40s} {float(v):.6f}")
+assert alpha < F(67, 1000) and half > 0
 
 Q = 0.0141
 OMEGA = np.exp(2j * np.pi / 3)
