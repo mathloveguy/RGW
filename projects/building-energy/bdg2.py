@@ -27,6 +27,9 @@ alone and against the ten meters whose baseline daily kWh correlates best. Posit
 electricity. Lamb's meters fall to near zero for
 most of 2017, an apparent data fault, so that site is reported separately.
 
+The regression's own 90% prediction interval for each 56-day report total is
+then scored, with independent errors and with a lag-1 autocorrelation inflation,
+and checked on data simulated from each window's fitted model.
 With --hourly, an hourly model with 168 hour-of-week terms and a piecewise-linear
 temperature response is scored the same way (about five minutes more).
 
@@ -212,6 +215,99 @@ def baselines(D, msite, sites):
             line(tag + ", against 10 correlated meters", rel)
 
 
+Z90 = 1.6448536269514722  # two-sided 90% normal quantile
+
+
+def design(D, m, st, s, pre_days):
+    """Daily regression design for a baseline of pre_days and a 56-day report, or None."""
+    kwh, tvalid, tmean, cdh, hdh, weekday = D
+    pre, post = np.arange(s - pre_days, s), np.arange(s + GAP, s + GAP + 56)
+    v0 = np.isfinite(kwh[pre, m]) & tvalid[pre, st]
+    v1 = np.isfinite(kwh[post, m]) & tvalid[post, st]
+    if v0.mean() < MIN_VALID or v1.mean() < MIN_VALID:
+        return None
+    X0 = np.column_stack([np.ones(pre_days), cdh[pre, st], hdh[pre, st]])
+    X1 = np.column_stack([np.ones(56), cdh[post, st], hdh[post, st]])
+    keep = [0] + [j for j in (1, 2) if np.ptp(X0[v0, j]) > 0]
+    return X0[v0][:, keep], X1[v1][:, keep], v0, v1, pre, post
+
+
+def interval(A0, A1, y0, y1, v0):
+    """Actual and predicted report totals, whether every daily prediction is positive, and two
+    90% half-widths for their difference: least squares with independent errors, and the same
+    variance times (1 + rho) / (1 - rho) for the baseline residuals' lag-1 autocorrelation rho,
+    clipped to [0, 0.95]. Also returns rho and the baseline CV(RMSE)."""
+    beta = np.linalg.lstsq(A0, y0, rcond=None)[0]
+    pred = A1 @ beta
+    e = np.full(len(v0), np.nan)
+    e[v0] = y0 - A0 @ beta
+    s2 = np.nansum(e ** 2) / (len(y0) - A0.shape[1])
+    pair = np.isfinite(e[:-1]) & np.isfinite(e[1:])
+    rho = min(max(np.sum(e[:-1][pair] * e[1:][pair]) / np.sum(e[:-1][pair] ** 2), 0.0), 0.95)
+    g = A1.sum(axis=0)
+    width = Z90 * np.sqrt(s2 * (len(y1) + g @ np.linalg.solve(A0.T @ A0, g)))
+    return (y1.sum(), pred.sum(), bool(np.all(pred > 0)), width, width * np.sqrt((1 + rho) / (1 - rho)),
+            rho, np.sqrt(s2) / y0.mean())
+
+
+def uncertainty(D, msite, sites):
+    """Coverage of the daily regression's 90% prediction interval on placebo windows, and the
+    same intervals on simulated data from each window's fitted model."""
+    kwh = D[0]
+    n = kwh.shape[0]
+    ms = [m for m in range(len(msite)) if sites[msite[m]] not in FAULTY]
+    print("\nDaily regression's own 90% interval for the 56-day report total, all sites except Lamb")
+    for pre_days in (56, 360):
+        rows = []
+        for m in ms:
+            for s in range(pre_days, n - GAP - 56 + 1, 28):
+                d = design(D, m, msite[m], s, pre_days)
+                if d is not None:
+                    r = interval(d[0], d[1], kwh[d[4][d[2]], m], kwh[d[5][d[3]], m], d[2])
+                    if r[2]:
+                        rows.append(r)
+        act, pred, _, wn, wa, rho, cv = np.array(rows, float).T
+        miss = np.abs(act - pred)
+        print(f"  {pre_days}-day baseline: {len(rows):,} windows, median residual autocorrelation {np.median(rho):.2f}, "
+              f"median CV(RMSE) {np.median(cv):.1%}")
+        for label, w in (("independent errors", wn), ("autocorrelation-inflated", wa)):
+            sig = act < pred - w
+            narrow = w / pred < 0.10
+            print(f"    {label:25s} covers {np.mean(miss <= w):5.1%}; saving outside the interval {sig.mean():5.1%}"
+                  f" (nominal 5%); median half-width {np.median(w / pred):5.1%}; half-width under 10% in"
+                  f" {narrow.mean():5.1%}, of which saving outside {sig[narrow].mean():5.1%}")
+        for lo, hi in ((0, .05), (.05, .10), (.10, .20), (.20, np.inf)):
+            sel = (cv >= lo) & (cv < hi)
+            band = f"{lo:.0%} to {hi:.0%}" if hi < np.inf else f"{lo:.0%} or more"
+            print(f"    CV(RMSE) {band:10s}: {sel.sum():6,d} windows, |change| >= 10% "
+                  f"{np.mean(miss[sel] / pred[sel] >= 0.10):5.1%}, inflated interval covers {np.mean(miss[sel] <= wa[sel]):5.1%}")
+    rng = np.random.default_rng(7)
+    for pre_days in (56, 360):
+        out = {0.0: [], 0.5: []}
+        for m in ms[::3]:
+            for s in range(pre_days, n - GAP - 56 + 1, 56):
+                d = design(D, m, msite[m], s, pre_days)
+                if d is None:
+                    continue
+                A0, A1, v0, v1 = d[:4]
+                beta = np.linalg.lstsq(A0, kwh[d[4][v0], m], rcond=None)[0]
+                sd = np.std(kwh[d[4][v0], m] - A0 @ beta)
+                for r in out:
+                    z = rng.standard_normal(pre_days + GAP + 56)
+                    noise = np.empty_like(z)
+                    noise[0] = z[0]
+                    for i in range(1, len(z)):
+                        noise[i] = r * noise[i - 1] + np.sqrt(1 - r * r) * z[i]
+                    noise *= sd
+                    res = interval(A0, A1, A0 @ beta + noise[:pre_days][v0],
+                                   A1 @ beta + noise[pre_days + GAP:][v1], v0)
+                    out[r].append((abs(res[0] - res[1]), res[3], res[4]))
+        for r, v in out.items():
+            miss, wn, wa = np.array(v).T
+            print(f"  simulated, {pre_days}-day baseline, error autocorrelation {r}: {len(v):,} windows; "
+                  f"independent covers {np.mean(miss <= wn):.1%}, inflated {np.mean(miss <= wa):.1%}")
+
+
 KNOTS = (30.0, 45.0, 55.0, 65.0, 75.0, 90.0)
 
 
@@ -293,6 +389,7 @@ def main():
         peers(rows[False], msite)
         report("Lamb only", rows[True])
     baselines(D, msite, sites)
+    uncertainty(D, msite, sites)
     if args[1:] == ["--hourly"]:
         hourly(E, T, msite, sites)
 
