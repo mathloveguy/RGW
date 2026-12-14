@@ -19,7 +19,8 @@ intervals are small and many plants together would exhaust them. Second,
 with --production, the demand charges are replaced by a revenue-neutral
 scarcity adder on the 200 PST hours of 2025 with the highest CAISO load or
 net load, in the manner of California's agricultural dynamic rate pilot but
-with system rather than circuit load.
+with system rather than circuit load, or in proportion to net load above
+28 GW or above zero, or its square, as the pilots' capacity allocations did.
 
 Run from the repository root:
     python3 projects/industrial-heat/marginal/sce_design.py --cache CAMBIUM_DIR \
@@ -41,6 +42,7 @@ from caiso_rtpd import fetch  # noqa: E402
 from storage import replace  # noqa: E402
 
 ft = s.ft
+THRESHOLD = 28000  # MW of CAISO net load, AgFIT 2.1's approximate threshold
 
 
 def main():
@@ -127,22 +129,51 @@ def sizes(a, cal, cems, levels, per, month, base):
 
 
 def scarcity(a, cal, rates, share, per, month, base):
-    """Hourly energy prices plus a revenue-neutral adder on the top 200 load hours."""
+    """Hourly energy prices plus a revenue-neutral adder on high-load hours.
+
+    The adder is flat on the top 200 load or net-load hours, or proportional to
+    net load above THRESHOLD or above zero, or to its square. The final
+    evaluation of the VCE pilot (CA Energy Consulting, 17 April 2025) says AgFIT
+    2.1 allocated capacity costs by a sigmoid with zero below a CAISO net load
+    of about 28 GW, and AgFIT 1.0 and 2.0 quadratically; the sigmoid's
+    parameters are not given. SCE's own dynamic rate pilot used a quadratic
+    curve over the whole load curve, allocating capacity costs to hours by
+    system net load.
+    """
     load = production(a.production)
     _, price = s.install(cal, 1.0, False)
     demand_total = 0.4 * (12 * s.FACILITIES + 4 * s.SUMMER_ON + 8 * s.WINTER_MID)
     adder = demand_total / (0.4 * 200)
     print(f"scarcity adder ${adder:,.2f}/MWh on 200 hours replaces demand charges of "
           f"${demand_total:,.2f} for a constant 0.4 MW", flush=True)
+    cases = []
     for key in ("Load", "Net Load"):
         top = np.argsort(-np.nan_to_num(load[key], nan=-np.inf))[:200]
         flag = np.zeros(8760, bool)
         flag[top] = True
+        cases.append((f"top 200 {key} hours", f"{key} adder", flag, adder * flag))
+    nl = load["Net Load"]
+    print(f"net load: {np.isfinite(nl).sum()} hours, min {np.nanmin(nl):,.0f} MW, max {np.nanmax(nl):,.0f} MW, "
+          f"{int((nl <= 0).sum())} hours at or below 0", flush=True)
+    for thr in (THRESHOLD, 0):
+        excess = np.where(np.isfinite(nl) & (nl > thr), nl - thr, 0.0)
+        for k in (1, 2):
+            w = excess ** k
+            cases.append((f"net load above {thr:,} MW, weight (excess)^{k}",
+                          f"Net load above {thr:,} MW, excess^{k} adder", w > 0, demand_total * w / (0.4 * w.sum())))
+    midday = (np.arange(8760) % 24 >= 8) & (np.arange(8760) % 24 <= 15)
+    for title, label, flag, add in cases:
+        top = np.flatnonzero(flag)
         hrs = np.bincount(top % 24, minlength=24)
-        print(f"top 200 {key} hours: PST hours {dict((h, int(n)) for h, n in enumerate(hrs) if n)}, "
-              f"months {dict(sorted((int(m), int((month[top] == m).sum())) for m in set(month[top])))}",
-              flush=True)
-        p2 = price + adder * flag
+        if flag.sum() > 1000:
+            print(f"{title}: {flag.sum()} hours, adder share in PST 8 a.m.-3 p.m. {add[midday].sum() / add.sum():.1%}, "
+                  f"median adder there ${np.median(add[midday]):,.2f}/MWh against ${np.median(add[~midday]):,.2f} "
+                  f"in other hours", flush=True)
+        else:
+            print(f"{title}: {flag.sum()} hours, PST hours {dict((h, int(n)) for h, n in enumerate(hrs) if n)}, "
+                  f"months {dict(sorted((int(m), int((month[top] == m).sum())) for m in set(month[top])))}",
+                  flush=True)
+        p2 = price + add
         ft.build = lambda pl, per_, month_, energy, demand, p2=p2: (
             lambda m: (m, m.cost_vector(p2), 0))(ft.Model(pl, len(per_)))
         ft.bill = lambda e, per_, month_, energy=True, demand=True, p2=p2: ft.fsum(e * p2)
@@ -153,8 +184,9 @@ def scarcity(a, cal, rates, share, per, month, base):
             assert abs(off["cost"] - (ft.fsum(0.4 * price) + demand_total)) < 1e-6 * off["cost"]
             for case in (off, on):
                 assert abs(ft.bill(case["e"], per, month) - case["cost"]) < 1e-6 * case["cost"]
-            print(f"  {key} adder, cap {cap} MW: saves {(1 - on['cost'] / off['cost']) * 100:.1f}%, "
-                  f"load in adder hours {off['e'][flag].sum():.1f} -> {on['e'][flag].sum():.1f} MWh | "
+            print(f"  {label}, cap {cap} MW: saves {(1 - on['cost'] / off['cost']) * 100:.1f}%, "
+                  f"load in adder hours {off['e'][flag].sum():.1f} -> {on['e'][flag].sum():.1f} MWh, "
+                  f"adder paid ${ft.fsum(off['e'] * add):,.0f} -> ${ft.fsum(on['e'] * add):,.0f} | "
                   + changes(off, on, rates), flush=True)
 
 
