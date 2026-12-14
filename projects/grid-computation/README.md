@@ -57,6 +57,20 @@ Each comparison ran in all 24 orders on 13 December 2026 KST. The middle half us
 
 The local test used Python 3.14.0 on macOS arm64. Each order ran in a fresh process. To spread the load, the first experiment ran every 450 seconds and the second every 150 seconds at a different offset. We shuffled the order indices with Python's `random.Random` using seeds 20261213 and 20261214 respectively. The replay runs the two studies sequentially. A second run with a 12-second pause reproduced all verdicts and retry counts. The single-point method again beat the rotation method with full output in all 24 orders. Each ratio compares timings within a single order. The rotation code includes component timers that the single-point code omits. Timing overhead and background activity can affect these short runs.
 
+## Deciding exact equality
+
+**An algebraic fallback settles the one case the enclosures cannot.** At exactly 1,770 W the [checker](../grid-envelopes/verify.py) correctly reports UNRESOLVED, because any finite enclosure of a value equal to the limit straddles it. [`exact_equality.py`](exact_equality.py) runs only when that happens. For each mixed corner $(t,p,p)$ it takes [FRONTIER's reduction](../grid-envelopes/FRONTIER.md#why-the-high-singleton-wins),
+
+$$
+a(1+x+a)=t,\quad b(1+b)(1-x+x^2)=p,\quad w=a-(1+x)b,\quad x=\rho(w+3xb),
+$$
+
+and eliminates $a$, $b$ and $x$ with a SymPy Gröbner basis. Putting the single phase first makes $w$ real. A rational candidate, its exact residual and the contraction bound enclose $w$, and Sturm counting must find exactly one root of the eliminated polynomial in that interval. The test is $P(\pm k)=0$ at a point of the interval. Otherwise the root is refined in rationals until its interval excludes the limit.
+
+On the 14 [cases](../grid-envelopes/cases.csv), the fallback turns "exact-boundary" into CERTIFIED with equality at one 1,770 W export and two zero phases. That matches the closed-form export limit $3B(s+3B(1+\rho))/r=1{,}770$ W. It took 26–41 ms on top of the numerical 4.4 ms. Run on all 14 cases with `--all`, it reproduced the 13 decided verdicts in 0.06–92 ms each, against 0.6–5.7 ms numerically. The roots need the enclosure: with only the magnitude known, a fixed neutral has a mirror root of opposite sign from an unphysical branch, which the signed interval excludes.
+
+Run `python3 projects/grid-computation/exact_equality.py`, adding `--all` for the comparison. The fallback relies on FRONTIER's AI-proved reduction and covers common intervals only.
+
 ## Which corners decide unequal customer ranges?
 
 **Six of the eight corners always suffice, and each of the six can be the only one that fails.** R10's single corner needs a common interval. Here each phase $j$ has its own range $[l_j,h_j]\subset[-q,q]$ in the [R1 model](../grid-envelopes/THEOREM.md#1-model-and-scope). Name a corner by each phase's endpoint, so HLL puts phase 1 high and phases 2 and 3 low. The six with both letters are the mixed corners; HHH and LLL are uniform.
@@ -114,4 +128,4 @@ Every method returned the same verdict for every box. Six mixed and pruned gave 
 
 Run `python3 projects/grid-computation/unequal_corners.py` and `python3 projects/grid-computation/unequal_check.py --repeat 9`. This is an AI proof with numerical checks, not reviewed. The timed checker uses equal resistances. Resistances that vary within a box, R5's harder case, and source asymmetry, as in the [DSS replay](../grid-envelopes/DSS.md), are not covered.
 
-**Next test.** Compare the analytical threshold formulas with the numerical fallback when a decision at exact equality is required. Have someone independent review the six-corner argument and the linear bound before relying on the pruned checker. Extend both to resistances that vary within a box and to source asymmetry, and test boxes at exact equality.
+**Next test.** Have someone independent review the six-corner argument and the linear bound before relying on the pruned checker. Extend both to resistances that vary within a box and to source asymmetry. Extend the algebraic equality fallback to unequal ranges, whose mixed corners lack FRONTIER's symmetry.

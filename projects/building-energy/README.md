@@ -77,7 +77,7 @@ Each row has 500 draws at each of the 11 dates, weighted by kWh. Short baselines
 
 Placebo here means no known project, not no change. These buildings may have had retrofits, vacancies or schedule changes that any single-building claim would also need to rule out. The comparison assumes the meter and weather files share a local clock. The shares describe this sample, in which education buildings are the largest group, not the error rate of any commercial method. The intervals are textbook least-squares prediction intervals with an effective-sample-size correction, not the exact formula of any protocol. Download `electricity_cleaned.csv`, `weather.csv` and `metadata.csv` from the project's `data` folders (Git LFS) and run `python3 projects/building-energy/bdg2.py DIR`, adding `--hourly` for the hourly model. The script checks each file's SHA-256.
 
-**Next test.** Test the stability screens and correlated peers on buildings with known project dates and documented changes, where a real saving must still pass and the screens must not reject the project itself. The combination already used here leaves 12.2% of one-year placebo windows beyond 10% and keeps only 36% of them.
+**Next test.** Test the stability screens and correlated peers on buildings with known project dates and documented changes, where a real saving must still pass and the screens must not reject the project itself. The combination already used here leaves 12.2% of one-year placebo windows beyond 10% and keeps only 36% of them. A web search on 14 December 2026 found no open interval-meter dataset with documented project dates; the candidates found were restricted research collections or project plans.
 
 ## Can a measured change be traced to equipment?
 
