@@ -1,0 +1,194 @@
+"""P4 placebo comparisons on real buildings: BDG2 electricity meters, 2016-2017.
+
+The Building Data Genome 2 project (Miller et al. 2020, CC BY-SA 4.0) publishes
+hourly electricity for 1,578 meters at 19 sites with site weather. No project
+dates are known, so every before/after comparison here is a placebo: whatever
+it shows comes from weather, operations, occupancy, metering or other changes
+that a single-building savings claim would have to rule out.
+
+For each meter, compare windows of 56 days before and after a 10-day exclusion
+starting every 28 days, and one pair of 360-day windows around 27 December
+2016. A day is valid when all 24 hourly readings are present and nonnegative
+with a positive total, and at least 22 hourly temperatures are present. A window
+needs at least 90% valid days on each side. Estimators, as in placebo.py:
+  simple      1 - mean post kWh / mean pre kWh;
+  matched     weekday x 5 degF band of mean temperature, each group weighted by
+              the smaller of its two day counts;
+  regression  daily kWh on intercept, degree-hours above 65 degF and below
+              60 degF from the pre window (a constant term is dropped),
+              1 - actual / predicted post use, only when every prediction > 0;
+  screen      gas.py's coverage rule for both degree-hour terms: at least 90% of
+              post days, and of post degree-hours, inside the pre window's
+              daily ranges.
+A peer check divides each meter's regression ratio by the median ratio of the
+other meters at its site over the same windows. Positive values mean less
+electricity. Lamb's meters fall to near zero for
+most of 2017, an apparent data fault, so that site is reported separately.
+
+Run from the repository root with the three files listed in DIGESTS:
+    python3 projects/building-energy/bdg2.py DIR
+"""
+import csv
+import hashlib
+import sys
+import warnings
+from datetime import date, timedelta
+from pathlib import Path
+
+import numpy as np
+
+DIGESTS = {
+    "electricity_cleaned.csv": "b6ffc9b4dfcefe5c753594730a08ae822b0d50fec6815abb8f185591e6c630a3",
+    "weather.csv": "a8189f1c6acdf3b9933a9e6354b8e7c1278cd56a7075929623a17565d44f04bd",
+    "metadata.csv": "992d0b29f24f96ad4332bc4dbb534b7bdd7dd2689aad093f94e93068ecddca02",
+}
+COOL, HEAT, GAP, MIN_VALID = 65.0, 60.0, 10, 0.9
+FAULTY = {"Lamb"}
+
+
+def load(d):
+    for name, digest in DIGESTS.items():
+        if hashlib.sha256((d / name).read_bytes()).hexdigest() != digest:
+            sys.exit(f"{name}: expected the BDG2 file with SHA-256 {digest}")
+    with open(d / "electricity_cleaned.csv", newline="") as f:
+        r = csv.reader(f)
+        names = next(r)[1:]
+        stamps, rows = [], []
+        for row in r:
+            stamps.append(row[0])
+            rows.append([float(x) if x else np.nan for x in row[1:]])
+    E = np.array(rows)
+    assert E.shape == (17544, len(names)) and stamps[0] == "2016-01-01 00:00:00"
+    with open(d / "metadata.csv", newline="") as f:
+        site = {m["building_id"]: m["site_id"] for m in csv.DictReader(f)}
+    sites = sorted({site[n] for n in names})
+    index = {s: i for i, s in enumerate(stamps)}
+    T = np.full((17544, len(sites)), np.nan)
+    with open(d / "weather.csv", newline="") as f:
+        for w in csv.DictReader(f):
+            i = index.get(w["timestamp"])
+            if i is not None and w["site_id"] in sites and w["airTemperature"]:
+                T[i, sites.index(w["site_id"])] = float(w["airTemperature"]) * 9 / 5 + 32
+    return E, T, np.array([sites.index(site[n]) for n in names]), sites
+
+
+def daily(E, T):
+    n = E.shape[0] // 24
+    Eh, Th = E.reshape(n, 24, -1), T.reshape(n, 24, -1)
+    ok = np.all(np.isfinite(Eh), axis=1) & np.all(Eh >= 0, axis=1)
+    kwh = np.where(ok, Eh.sum(axis=1), np.nan)
+    kwh[~(kwh > 0)] = np.nan
+    cnt = np.isfinite(Th).sum(axis=1)
+    tvalid = cnt >= 22
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore", RuntimeWarning)
+        tmean = np.where(tvalid, np.nanmean(Th, axis=1), np.nan)
+    scale = 24 / np.maximum(cnt, 1)
+    cdh = np.where(tvalid, np.nansum(np.maximum(0, Th - COOL), axis=1) * scale, np.nan)
+    hdh = np.where(tvalid, np.nansum(np.maximum(0, HEAT - Th), axis=1) * scale, np.nan)
+    weekday = np.array([(date(2016, 1, 1) + timedelta(days=i)).weekday() for i in range(n)])
+    return kwh, tvalid, tmean, cdh, hdh, weekday
+
+
+def estimate(D, m, st, s, days):
+    kwh, tvalid, tmean, cdh, hdh, weekday = D
+    pre, post = np.arange(s - days, s), np.arange(s + GAP, s + GAP + days)
+    v0 = np.isfinite(kwh[pre, m]) & tvalid[pre, st]
+    v1 = np.isfinite(kwh[post, m]) & tvalid[post, st]
+    if v0.mean() < MIN_VALID or v1.mean() < MIN_VALID:
+        return None
+    pre, post = pre[v0], post[v1]
+    y0, y1 = kwh[pre, m], kwh[post, m]
+    simple = 1 - y1.mean() / y0.mean()
+    k0 = weekday[pre] * 1000 + np.floor(tmean[pre, st] / 5)
+    k1 = weekday[post] * 1000 + np.floor(tmean[post, st] / 5)
+    num = den = 0.0
+    for key in np.intersect1d(k0, k1):
+        a, b = y0[k0 == key], y1[k1 == key]
+        w = min(len(a), len(b))
+        num, den = num + w * b.mean(), den + w * a.mean()
+    matched = 1 - num / den if den else np.nan
+    X0 = np.column_stack([np.ones(len(pre)), cdh[pre, st], hdh[pre, st]])
+    X1 = np.column_stack([np.ones(len(post)), cdh[post, st], hdh[post, st]])
+    keep = [0] + [j for j in (1, 2) if np.ptp(X0[:, j]) > 0]
+    beta = np.linalg.lstsq(X0[:, keep], y0, rcond=None)[0]
+    pred = X1[:, keep] @ beta
+    fitted = 1 - y1.sum() / pred.sum() if np.all(pred > 0) else np.nan
+    c1, h1 = cdh[post, st], hdh[post, st]
+    inside = ((c1 >= cdh[pre, st].min()) & (c1 <= cdh[pre, st].max())
+              & (h1 >= hdh[pre, st].min()) & (h1 <= hdh[pre, st].max()))
+    total = (c1 + h1).sum()
+    screened = inside.mean() >= 0.9 and ((c1 + h1)[inside].sum() / total if total else 1.0) >= 0.9
+    return simple, matched, fitted, screened
+
+
+def report(label, rows):
+    R = np.array([r[:3] for r in rows], float)
+    passed = np.array([r[3] for r in rows])
+    print(f"{label}: {len(rows):,} windows on {len({r[4] for r in rows}):,} meters; "
+          f"the coverage screen passes {passed.mean():.0%}")
+    print("  estimator             n   median |change|  saving >= 10%  |change| >= 10%  >= 20%")
+    for j, name in enumerate(("simple", "matched", "regression")):
+        for sel, tag in ((np.ones(len(rows), bool), ""), (passed, ", screened")):
+            x = R[sel, j]
+            x = x[np.isfinite(x)]
+            print(f"  {name + tag:20s} {len(x):6,d} {np.median(np.abs(x)):10.1%} {np.mean(x >= 0.10):14.1%}"
+                  f" {np.mean(np.abs(x) >= 0.10):15.1%} {np.mean(np.abs(x) >= 0.20):8.1%}")
+
+
+def peers(rows, msite):
+    """Divide each regression ratio (actual / predicted) by the median ratio of the
+    other meters at the same site over the same windows, with at least five of them."""
+    group = {}
+    for r in rows:
+        if np.isfinite(r[2]):
+            group.setdefault((msite[r[4]], r[5]), []).append((r[4], 1 - r[2]))
+    out = []
+    for members in group.values():
+        if len(members) < 6:
+            continue
+        ratios = np.array([x for _, x in members])
+        for k, (_, x) in enumerate(members):
+            out.append(1 - x / np.median(np.delete(ratios, k)))
+    x = np.array(out)
+    print(f"  regression against the same site's other meters ({len(x):,} windows): median |change| "
+          f"{np.median(np.abs(x)):.1%}, saving >= 10% {np.mean(x >= 0.10):.1%}, "
+          f"|change| >= 10% {np.mean(np.abs(x) >= 0.10):.1%}, >= 20% {np.mean(np.abs(x) >= 0.20):.1%}")
+
+
+def main():
+    if len(sys.argv) != 2:
+        sys.exit("Usage: python3 bdg2.py DIRECTORY_WITH_BDG2_FILES")
+    E, T, msite, sites = load(Path(sys.argv[1]))
+    D = daily(E, T)
+    n = D[0].shape[0]
+    for days, starts in ((56, range(56, n - GAP - 56 + 1, 28)), (360, [360])):
+        rows = {False: [], True: []}
+        skipped = 0
+        for m in range(E.shape[1]):
+            for s in starts:
+                r = estimate(D, m, msite[m], s, days)
+                if r is None:
+                    skipped += 1
+                else:
+                    rows[sites[msite[m]] in FAULTY].append(r + (m, s))
+        print(f"\n{days}-day windows, {len(starts)} start date(s), {skipped:,} meter-windows with too few valid days")
+        report("All sites except Lamb", rows[False])
+        if days == 360:
+            reg = np.array([r[2] for r in rows[False]])
+            reg = reg[np.isfinite(reg)]
+            print(f"  regression: {np.mean(reg >= 0.10):.1%} at +10% or more, {np.mean(reg <= -0.10):.1%} "
+                  f"at -10% or less, median {np.median(reg):+.1%}")
+        per = {}
+        for r in rows[False]:
+            if np.isfinite(r[2]):
+                per.setdefault(sites[msite[r[4]]], []).append(abs(r[2]) >= 0.10)
+        shares = sorted(np.mean(v) for v in per.values() if len(v) >= 20)
+        print(f"  regression |change| >= 10% by site, {len(shares)} sites with 20+ windows: "
+              f"median {np.median(shares):.0%}, range {shares[0]:.0%}-{shares[-1]:.0%}")
+        peers(rows[False], msite)
+        report("Lamb only", rows[True])
+
+
+if __name__ == "__main__":
+    main()

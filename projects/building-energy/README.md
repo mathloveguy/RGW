@@ -39,6 +39,29 @@ Both have nominal annual savings of 10%. At the 30 May 2016 heating placebo, day
 
 Run [`python3 projects/building-energy/gas.py PATH_TO_WHEEL`](gas.py) with the same wheel and dates. The two gas series were held out. They share the electricity samples’ weather. The screen uses an analyst-selected threshold and the simulated control needs no weather screen. These tests cannot establish service levels in a real building.
 
+## How large are placebo changes in real buildings?
+
+**Across 1,395 real electricity meters, a 10% change is common with no known project.** The [Building Data Genome 2](https://github.com/buds-lab/building-data-genome-project-2) set ([Miller et al. 2020](https://doi.org/10.1038/s41597-020-00712-x), CC BY-SA 4.0) has hourly electricity for 1,578 meters at 19 sites in North America and Europe for 2016–2017, with site weather. Education is the commonest primary use (604 meters), then offices (296). No project dates are known, so every comparison is a placebo. [`bdg2.py`](bdg2.py) applies this page's estimators to 56-day windows before and after a 10-day exclusion, starting every 28 days, and to 360-day windows around 27 December 2016. Each side needs 90% valid days. The regression uses degree-hours above 65 °F and below 60 °F for every meter. The screen is the gas test's 90% coverage rule applied to both terms. A peer check compares each meter with the other meters at its site.
+
+| Windows | Estimator | Median absolute change | Saving of 10% or more | Change of 10% or more either way |
+|---|---|---:|---:|---:|
+| 56 days, 23,174 on 1,395 meters | Simple | 8.8% | 22.7% | 46.1% |
+| | Weather and weekday matched | 5.8% | 14.5% | 32.4% |
+| | Regression | 7.9% | 20.7% | 42.4% |
+| | Regression, passing the screen (13%) | 5.3% | 8.6% | 29.3% |
+| | Regression relative to same-site peers | 6.9% | 17.8% | 37.4% |
+| 360 days, 893 meters | Regression | 5.1% | 15.6% | 24.9% |
+| | Regression relative to same-site peers | 5.1% | 13.7% | 26.4% |
+
+- **A short window rarely settles a 10% claim.** With eight weeks each side, four in ten weather-adjusted comparisons move by 10% or more. The screen rejects 87% of windows and still leaves three in ten of the rest beyond 10%. Across the 18 sites with 20 or more windows the regression share ranges from 26% to 58%.
+- **A full year narrows it, but not to zero.** One in four meters changes by 10% or more between 2016 and 2017. The changes lean toward savings, 15.6% at +10% or more against 9.3% at −10% or less, with a median of +1.9%. Efficiency work, occupancy and metering cannot be separated here. Across ten sites the share ranges from 9% to 52%.
+- **Same-site peers barely help.** Dividing each meter's ratio of actual to predicted use by the median ratio of at least five other meters at its site, over the same windows, lowers the short-window share only from 42% to 37% and leaves the one-year share at 26%. Most of the variation belongs to individual buildings, not to weather or calendars shared across a site.
+- **Weather screens cannot catch metering faults.** At the Lamb site, the median meter used under 2% of its typical 2016 daily electricity in eight months of 2017. All 76 of its one-year windows pass the screen, and 97% show a "saving" above 20%. The results above exclude its 135 meters; the script reports them separately.
+
+Placebo here means no known project, not no change. These buildings may have had retrofits, vacancies or schedule changes that any single-building claim would also need to rule out. The comparison assumes the meter and weather files share a local clock. The shares describe this sample, in which education buildings are the largest group, not the error rate of any commercial method. Download `electricity_cleaned.csv`, `weather.csv` and `metadata.csv` from the project's `data` folders (Git LFS) and run `python3 projects/building-energy/bdg2.py DIR`. The script checks each file's SHA-256.
+
+**Next test.** Find a comparison that shrinks this spread: peers matched on use and schedule rather than site, longer baselines with explicit non-routine adjustments, or interval models. Then check whether any brings a short window's 10% band below one in ten.
+
 ## Can a measured change be traced to equipment?
 
 **P6 · [NIST solar water heating](SOLAR.md).** On a monitored test house, pump power alone missed a valve closure on all 14 assessable days inside the incident. Adding exchanger temperatures flagged all 14 and all eight assessable days during a separate pump failure. No persistent warning occurred outside those incidents. The readings come from one site with simulated occupants.
