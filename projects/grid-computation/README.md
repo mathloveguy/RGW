@@ -57,4 +57,44 @@ Each comparison ran in all 24 orders on 13 December 2026 KST. The middle half us
 
 The local test used Python 3.14.0 on macOS arm64. Each order ran in a fresh process. To spread the load, the first experiment ran every 450 seconds and the second every 150 seconds at a different offset. We shuffled the order indices with Python's `random.Random` using seeds 20261213 and 20261214 respectively. The replay runs the two studies sequentially. A second run with a 12-second pause reproduced all verdicts and retry counts. The single-point method again beat the rotation method with full output in all 24 orders. Each ratio compares timings within a single order. The rotation code includes component timers that the single-point code omits. Timing overhead and background activity can affect these short runs.
 
-**Next test.** Compare the analytical threshold formulas with the numerical fallback when a decision at exact equality is required. Before using a single corner for different customer ranges, establish which corners are needed.
+## Which corners decide unequal customer ranges?
+
+**Six of the eight corners always suffice, and each of the six can be the only one that fails.** R10's single corner needs a common interval. Here each phase $j$ has its own range $[l_j,h_j]\subset[-q,q]$ in the [R1 model](../grid-envelopes/THEOREM.md#1-model-and-scope). Name a corner by each phase's endpoint, so HLL puts phase 1 high and phases 2 and 3 low. The six with both letters are the mixed corners; HHH and LLL are uniform.
+
+**Why the uniform corners are never needed.** By [R1 §3](../grid-envelopes/THEOREM.md#3-why-corners-suffice-here) a corner maximizes $|w|$, and $|w|^2$ is strictly convex in each $t_j$. At no load $\partial w/\partial t_j=u_j^2$, the three cube roots of unity. On the R1 branch
+
+$$
+\frac{\partial w}{\partial t_j}-u_j^2=u_j\left(\frac1{\overline{z_j}}-\frac1{\overline{u_j}}\right)-\sum_i u_iD_{ii}\overline{z_i'} .
+$$
+
+The first term is at most $|z_j-u_j|/|z_j|\le\alpha$ and the second at most $\alpha\|h'\|_1$, with R1's $\alpha<0.0653$ and $\|h'\|_1<1.151$. So each derivative lies within $0.141$ of $u_j^2$. At HHH with $w\ne0$, put $e=w/|w|$. The projections $\mathrm{Re}(\bar e u_j^2)$ sum to zero and the smallest is at most $-1/2$. For that phase $\partial|w|^2/\partial t_j<2|w|(-1/2+0.141)<0$. If $l_j<h_j$, convexity gives $|w|^2$ at the corner with only phase $j$ low at least $|w|^2(\mathrm{HHH})-(h_j-l_j)\,\partial|w|^2/\partial t_j$, which is larger. If $l_j=h_j$ the two corners coincide, and if $w=0$ every corner does as well. LLL follows from the largest projection, at least $1/2$. Voltage magnitudes cannot bind on the R1 branch, so the six mixed corners decide every box.
+
+**Why all six are needed.** At 230 V, 0.4 Ω and a 1 V limit, these boxes fail at exactly one corner. A 50-digit solve with a contraction error bound below $10^{-46}$ separates every value. Relabeling the phases cyclically gives the other four corners.
+
+| Allowed powers (W) | Only failing corner | Its imbalance, $\rho=0$ / $\rho=1$ (V) | Next corner (V) |
+|---|---|---:|---:|
+| [0, 1,864.72], [0, 932.36], [0, 932.36] | HLL | 1.06617 / 1.05212 | 0.92334 / 0.90441 |
+| [−1,864.72, 0], [−932.36, 0], [−932.36, 0] | LHH | 1.09669 / 1.11334 | 0.94977 / 0.97057 |
+
+The same holds at $\rho=1/3$ and $2/3$. A checker that skips any mixed corner would pass one of these failing boxes.
+
+**A linear bound usually leaves one to three corners.** Write $w-\sum_j u_j^2t_j=\sum_j u_jt_j(1/\overline{z_j}-1/\overline{u_j})$. Using $|z_j|\ge0.93$ and $|z_j-u_j|\le(|t_j|+\rho\sum_i|t_i|)/0.93$,
+
+$$
+\Bigl|w-\sum_j u_j^2t_j\Bigr|\le\frac{\sum_j t_j^2+\rho\bigl(\sum_j|t_j|\bigr)^2}{0.93^2}.
+$$
+
+A corner whose linear value plus its bound lies below another corner's linear value minus that corner's bound cannot be the maximum. Each row below has 50,000 random boxes with endpoints uniform in $[-q,q]$.
+
+| Neutral ratio $\rho$ | Mixed corners left, mean | One | Two | Three or more | Largest error / bound |
+|---|---:|---:|---:|---:|---:|
+| 0 | 1.53 | 52.2% | 43.5% | 4.3% | 0.890 |
+| 1/3 | 1.87 | 27.3% | 60.0% | 12.7% | 0.894 |
+| 2/3 | 2.17 | 11.9% | 64.3% | 23.8% | 0.901 |
+| 1 | 2.44 | 4.3% | 58.0% | 37.7% | 0.913 |
+
+In every box the maximizing corner survived. Each mixed corner won about one box in six and neither uniform corner won any. The largest sampled $|\partial w/\partial t_j-u_j^2|$ was 0.072, against the proved 0.141.
+
+Run `python3 projects/grid-computation/unequal_corners.py`. This is an AI proof with numerical checks on equal phase resistances and a balanced source, not reviewed. A rigorous checker would evaluate the linear bound with outward rounding. No checker using it has been timed. Unequal resistances, as in [R5](../grid-envelopes/UNEQUAL.md), and source asymmetry, as in the [DSS replay](../grid-envelopes/DSS.md), are not covered.
+
+**Next test.** Compare the analytical threshold formulas with the numerical fallback when a decision at exact equality is required. Time an exact checker that solves only the mixed corners left by the linear bound, with outward rounding, on unequal customer ranges. Extend the six-corner argument to unequal phase resistances.

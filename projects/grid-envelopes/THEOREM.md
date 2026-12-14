@@ -77,7 +77,7 @@ $$
  >0.85^2-0.046(6.4)>0.
 $$
 
-So squared imbalance is **strictly convex in each coordinate separately**. Holding the other coordinates fixed, one endpoint does at least as well as any interior point when maximizing. Repeat for all three coordinates to obtain a maximizing vertex. This proves the corner reduction even when the three intervals differ. Neither joint convexity nor monotonicity is assumed. The included command-line checker uses a common interval on all three phases.
+So squared imbalance is **strictly convex in each coordinate separately**. Holding the other coordinates fixed, one endpoint does at least as well as any interior point when maximizing. Repeat for all three coordinates to obtain a maximizing vertex. This proves the corner reduction even when the three intervals differ. Neither joint convexity nor monotonicity is assumed. The included command-line checker uses a common interval on all three phases. For differing intervals the [six mixed corners suffice and each can be needed](../grid-computation/README.md#which-corners-decide-unequal-customer-ranges).
 
 ## 4. Exact common one-direction limits
 
