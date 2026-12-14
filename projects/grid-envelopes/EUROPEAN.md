@@ -110,7 +110,29 @@ Each entry is the multiplier at which the patterns first fail.
 - **Faces did what a wider interval could not.** Widening the ratio inside [`eu_box.py`](eu_box.py) leaves 27% and 56% of the power-derivative signs unresolved on every row ([`eu_reactive_box.py`](eu_reactive_box.py)). The proof keeps the ratio interval only in the coupling between customers. Each customer's own direct term stays at a ratio endpoint, because its power sensitivity is affine in its own ratio. That alone still leaves 22% and 42% unresolved. The 1–160 rows per bracket end that then fail the allowance are re-enclosed one at a time. Any coordinate with a definite sign moves to its favourable endpoint, and the rest are bounded again on the smaller face. Every such row then passes or is one of the listed failures.
 - **Checks.** Floating-point derivatives from the [replay solver](eu_replay.py), for all 55 customers on all 2,718 rows at 20 random choices per ratio range, lie inside the whole-box enclosures. So do 40 points on each decisive face. Deliberately wrong enclosures fail the same test, using one ratio endpoint only or the reactive derivative with its sign reversed. The replay's pattern voltages fall inside every bracket enclosure, for example 1.099998333 pu at 604C at 1.9560, inside [1.099997951, 1.099998762]. A [floating-point preview](eu_reactive_scope.py) had anticipated the result.
 
-The witnesses are definite failures of this model. Up to the stated caps the equivalence with one pattern per band is now an AI-checked interval proof; above them it rests on the search. Customers' actual reactive behaviour, inverter limits and voltage-dependent loads are not modeled.
+The witnesses are definite failures of this model. Up to the stated caps the equivalence with one pattern per band is now an AI-checked interval proof; above them it rests on the search. Customers' actual reactive behaviour and inverter limits are not modeled. Voltage-dependent loads are tested next.
+
+### Voltage-dependent loads
+
+[`eu_zip.py`](eu_zip.py) lets each customer draw its chosen real and reactive power times $(|V|/V_\text{base})^\alpha$, rated at 1.0 pu. The exponent is 0 for constant power, as above, 1 for constant current and 2 for constant impedance, and applies to both powers.
+
+| Band and ratio range | Constant power | Constant current | Constant impedance | Deciding pattern |
+|---|---:|---:|---:|---|
+| 0.95–1.10, to unity | 1.526758 | 1.592734 | 1.661671 | B alone at 0.95 lagging, low at 639B |
+| 0.95–1.10, to 0.95 leading | 1.526758 | **1.575459** | **1.603540** | As above for constant power. Otherwise A 0.95 lagging with B 0.95 leading, high at 604C |
+| 0.90–1.10, seven fixed-ratio patterns | 2.180290 | 2.388495 | 2.617018 | B alone, low at 639B |
+| 0.90–1.10, to unity | 1.956064 | 2.019787 | 2.084659 | A 0.95 lagging with B at unity, high at 604C |
+| 0.90–1.10, to 0.95 leading | 1.547579 | 1.575459 | 1.603540 | A 0.95 lagging with B 0.95 leading, high at 604C |
+
+Each entry is the multiplier, rounded to six decimals, at which the patterns first fail. In the 0.95–1.10 pu band the seven fixed-ratio patterns give the first row.
+
+- **One pattern per band still decides.** At every threshold the search above, with 20,000 random on/off starts and coordinate descent, found nothing beyond the 26 patterns. Its smallest margin stayed between +4 × 10⁻¹² and +8 × 10⁻¹¹ pu.
+- **Which pattern decides depends on the load model.** With leading allowed, B alone at full lag decides the 0.95–1.10 pu band for constant-power loads. With current or impedance loads that low-voltage threshold rises faster than the high-voltage one, so A lagging with B leading decides it at 604C. The seven fixed-ratio patterns then overstate even this band, by 1.1% and 3.5%.
+- **The fixed-ratio error grows.** In the 0.90–1.10 pu band the 26-pattern threshold lies 10.3%, 15.4% and 20.3% below the fixed-ratio one with ratios to unity, and 29.0%, 34.0% and 38.7% with leading allowed, for constant power, current and impedance.
+- **Whether constant power is conservative depends on the rating voltage.** With ratings at 1.0 pu, current and impedance loads raise the 26-pattern thresholds by 1.8–8.8% and the fixed-ratio ones by up to 20%. Rated at 0.95 pu instead, the current and impedance thresholds are multiplied by 0.95 and 0.9025, and every 26-pattern threshold then falls below constant power's. The deciding pattern and the ratios between thresholds do not depend on this choice.
+- **Checks.** With exponent 0 the script reproduces the four constant-power thresholds above. A separate 40-digit fixed-point solve of each deciding pattern passes at the six-decimal multiplier just below each threshold and fails 10⁻⁶ above it. Constant-impedance loads make the network linear. A direct linear solve agrees with the iteration to 4 × 10⁻¹⁶ pu and confirms the same brackets.
+
+This is a floating-point search, not an interval proof. Real loads mix the three types, often with different exponents for real and reactive power, and neither is tested.
 
 ## Reproduce
 
@@ -128,6 +150,7 @@ python3 "$d/eu_reactive.py" "$z"
 python3 "$d/eu_reactive_scope.py" "$z"
 python3 "$d/eu_reactive_box.py" "$z"
 python3 "$d/eu_reactive_proof.py" "$z"
+python3 "$d/eu_zip.py" "$z"
 ~~~
 
 The audit checks SHA-256 before reading the inputs. The archive digest is `47fcb8188d958426cdeae225e3b82591c55a97e70e0e65dc6b7ce8e560446ddc`. The wheel digest is `b6d15d0d506136fd0b8d58a18c2e05ad4947fe1c8d5db2b74c9615cbb473c877`. For the optional replays use separate environments with DSS-Python 0.15.7 (DSS C-API 0.14.5) and pandapower 3.5.6 respectively.
