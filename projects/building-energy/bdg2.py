@@ -447,6 +447,9 @@ def screened_peers(D, msite, sites):
     x = np.array(rel)
     print(f"  360-day baseline, screened and against 10 correlated meters: {len(x):,} windows, |change| >= 10% "
           f"{np.mean(np.abs(x) >= .1):.1%}, saving >= 10% {np.mean(x >= .1):.1%}, |change| >= 20% {np.mean(np.abs(x) >= .2):.1%}")
+    y = 0.10 + 0.90 * x          # a real 10% cut in report-period use: 1 - 0.9 * actual / predicted, relative to peers
+    print(f"    a real 10% saving that scaled report use uniformly would read below 5% in {np.mean(y < .05):.1%} "
+          f"and above 15% in {np.mean(y > .15):.1%} of these windows")
 
 
 KNOTS = (30.0, 45.0, 55.0, 65.0, 75.0, 90.0)
