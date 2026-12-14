@@ -330,7 +330,24 @@ def portfolios(D, msite, sites):
                     A[i, k], P[i, k] = r[0], r[1]
     valid = np.isfinite(A)
     whole = 1 - np.where(valid, A, 0).sum(0) / np.where(valid, P, 0).sum(0)
-    print(f"\nPortfolios, 360-day baselines and 56-day reports at {len(starts)} dates, {valid.sum(0).min()}-"
+    short = []
+    for s in range(56, n - GAP - 56 + 1, 28):
+        tot_a = tot_p = 0.0
+        top = (0.0, 0.0, None)
+        for m in ms:
+            d = design(D, m, msite[m], s, 56)
+            if d is not None:
+                r = interval(d[0], d[1], kwh[d[4][d[2]], m], kwh[d[5][d[3]], m], d[2])
+                if r[2]:
+                    tot_a, tot_p = tot_a + r[0], tot_p + r[1]
+                    top = max(top, (r[1], r[0], m), key=lambda z: z[0])
+        short.append((1 - tot_a / tot_p, top))
+    print("\nPortfolio of all valid meters with 56-day baselines, by report date: "
+          + ", ".join(f"{x:+.1%}" for x, _ in short))
+    worst = max(short, key=lambda z: z[0])[1]
+    print(f"  at the date with the largest apparent saving, the largest prediction is {worst[0]:,.0f} kWh "
+          f"against {worst[1]:,.0f} kWh used")
+    print(f"Portfolios, 360-day baselines and 56-day reports at {len(starts)} dates, {valid.sum(0).min()}-"
           f"{valid.sum(0).max()} valid meters per date, all sites except Lamb")
     print("  all valid meters by report date: " + ", ".join(f"{v:+.1%}" for v in whole))
     print("  meters   alone: median |change|  >= 2%   >= 5%   minus a random portfolio of as many: median  >= 2%   >= 5%")
@@ -371,11 +388,16 @@ def stability(D, msite, sites):
                     continue
                 e = y0 - A0 @ np.linalg.lstsq(A0, y0, rcond=None)[0]
                 half = len(e) // 2
-                rows.append((1 - r[0] / r[1], (e[half:].mean() - e[:half].mean()) / y0.mean(),
-                             e[-min(28, half):].mean() / y0.mean(), np.mean(y0 < 0.1 * np.median(y0))))
-        x, shift, last, low = np.array(rows).T
+                level = e[-min(28, half):].mean()
+                shifted = r[1] + level * v1.sum()
+                rows.append((1 - r[0] / r[1], (e[half:].mean() - e[:half].mean()) / y0.mean(), level / y0.mean(),
+                             np.mean(y0 < 0.1 * np.median(y0)), 1 - r[0] / shifted if shifted > 0 else np.nan))
+        x, shift, last, low, corrected = np.array(rows).T
         big, save = np.abs(x) >= 0.10, x >= 0.10
         print(f"  {pre_days}-day baseline: {len(x):,} windows, |change| >= 10% {big.mean():.1%}, saving >= 10% {save.mean():.1%}")
+        c = corrected[np.isfinite(corrected)]
+        print(f"    instead shift the prediction by the last 28 days' mean residual: {len(c):,} windows, "
+              f"|change| >= 10% {np.mean(np.abs(c) >= 0.10):.1%}")
         for label, flag in (("half-to-half shift above 5%", np.abs(shift) > 0.05),
                             ("half-to-half shift above 2%", np.abs(shift) > 0.02),
                             ("last 28 days' residual above 5%", np.abs(last) > 0.05),
