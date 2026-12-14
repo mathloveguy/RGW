@@ -36,6 +36,7 @@ From the repository root, use Python 3.10 or newer. No external packages, data, 
 python3 projects/grid-envelopes/verify.py
 python3 projects/grid-envelopes/verify.py --box -1300 1300
 python3 projects/grid-envelopes/signed.py
+python3 projects/grid-envelopes/signed_cas.py
 python3 projects/grid-envelopes/frontier.py
 python3 projects/grid-envelopes/neutral.py
 python3 projects/grid-envelopes/bnb_caps.py
@@ -47,7 +48,7 @@ python3 projects/grid-envelopes/bnb_caps.py
 - **VIOLATION** gives a particular combination that violates the limit. A uniqueness argument in the proof excludes a second acceptable solution at that point.
 - **UNRESOLVED** means the enclosure straddles the limit. At exactly 1,770 W the analytical proof settles equality while finite precision in the checker leaves it undecided. This is an intentional test of how the tool reports uncertainty.
 
-The signed-cap script bisects the polynomial with rational numbers and checks the printed endpoints using the original verifier. For an independent numerical check, [neutral.py](neutral.py) fixes the source ground and solves for the receiving neutral voltage $n$. For each phase with source $E$, set $D=E-n$. The high-voltage phase-to-neutral solution is $V=D(1+\sqrt{1+4rP/|D|^2})/2$. A two-real-variable Newton solve balances the neutral current, then conductor drops give a separate power and current check. [bnb_caps.py](bnb_caps.py) takes a third route, without the corner arguments: interval branch and bound over continuous powers, and resistances for R5. It certifies the R1, R5 and R10 caps, and R1's cap across source voltage, resistance and neutral ratio, and finds a violation just above each in about 50 seconds ([method](SIGNED.md#continuous-check-by-branch-and-bound)).
+The signed-cap script bisects the polynomial with rational numbers and checks the printed endpoints using the original verifier. [`signed_cas.py`](signed_cas.py) re-derives that polynomial with SymPy's Gröbner bases and isolates the same root exactly. For an independent numerical check, [neutral.py](neutral.py) fixes the source ground and solves for the receiving neutral voltage $n$. For each phase with source $E$, set $D=E-n$. The high-voltage phase-to-neutral solution is $V=D(1+\sqrt{1+4rP/|D|^2})/2$. A two-real-variable Newton solve balances the neutral current, then conductor drops give a separate power and current check. [bnb_caps.py](bnb_caps.py) takes a third route, without the corner arguments: interval branch and bound over continuous powers, and resistances for R5. It certifies the R1, R5 and R10 caps, and R1's cap across source voltage, resistance and neutral ratio, and finds a violation just above each in about 50 seconds ([method](SIGNED.md#continuous-check-by-branch-and-bound)).
 
 At (−1,300, −1,300, +1,300) W the neutral is $2.21786-3.84144i$ V. The script prints all phasors. Maximum complex power error was below $10^{-8}$ VA and neutral current mismatch below $10^{-10}$ A. The resulting 1.5234702146654 V falls inside the rational interval. This floating-point calculation tests the witness only.
 

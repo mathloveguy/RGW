@@ -51,6 +51,18 @@ Since $\sum_i\sigma_i u_i^2=2$ and $W=w$ here, $1.5<W'<2.5$. Thus $2pW'>3p>2.5p\
 
 For $s\in[220,240]$ V, $r\in[0.38,0.42]$ Ω, $\rho\in[0,1]$ and fixed $B=1$ V, the tight common signed cap occurs at $s=220$, $r=0.42$, $\rho=1$, $B=1$. It is between $780.084606125543$ and $780.084606125544$ W. These digits distinguish algorithms on synthetic inputs. They do not represent measurement precision. A [branch-and-bound check](#continuous-check-by-branch-and-bound) over the whole parameter box confirms 780.0846 W and the corner of the first violation.
 
+## Computer algebra check
+
+**14 December 2026 · AI script using SymPy 1.14.** [`signed_cas.py`](signed_cas.py) hands the algebra above to an established computer algebra system. SymPy first confirms that the form $h_1=a$, $h_j=-v(u_j+x)$ satisfies the full complex corner equations and $w=k$ exactly, modulo the four real equations. A lexicographic Gröbner basis then eliminates $a$ and $x$. Its polynomial in $v$ is a constant multiple of $Q(v)$, and its polynomial in $t$ has degree four, or two when $\rho=0$. Sturm counting finds exactly one root in $(0,q]$, and exact rational refinement isolates it to $10^{-30}$.
+
+| Case | Cap from the isolated root (W) | `signed.py` bracket (W) |
+|---|---|---|
+| 230 V, 0.4 Ω, $\rho=1$ | 856.600450240132251 | 856.600450240132–856.600450240133 |
+| 230 V, 0.4 Ω, $\rho=0$ | 862.426627313883439 | matches $3B\sqrt{s^2-9B^2}/(2r)$ |
+| 220 V, 0.42 Ω, $\rho=1$ | 780.084606125543618 | 780.084606125543–780.084606125544 |
+
+At each root the rebuilt branch has $0<v<k$, $|a|,|v|<0.02$ and $|x|<0.05$, as the converse argument above requires. Deliberately altering the ansatz or the quartic makes the script fail. This confirms the reduction, the elimination and the digits with tools outside this repository. It does not check §3's corner reduction or the comparison of the two mixed corners, which rest on the AI proof and the [branch-and-bound check](#continuous-check-by-branch-and-bound).
+
 ## Continuous check by branch and bound
 
 **14 December 2026 · AI implementation of a second argument.** [`bnb_caps.py`](bnb_caps.py) certifies the cap without §3's separate convexity or the corner comparison above. Over the whole box it first checks §2's domain numerically. The map sends the radius-0.07 rectangle about $u$ into itself, contracts there with factor at most 0.032 (0.048 for the R10 box), and every solution above 200 V lies within 0.030 (0.046) of $u$. It then encloses the fixed point over sub-boxes of powers by interval iteration from that rectangle. A box is accepted when the interval bound on $|w|^2$ is at most $k^2$. Otherwise any power whose interval partial derivative of $|w|^2$ has one sign moves to the endpoint that increases it, and a box with no such power is bisected. Arithmetic is IEEE double with every result widened by one unit in the last place, and inputs are exact decimals enclosed outward.
