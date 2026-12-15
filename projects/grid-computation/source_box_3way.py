@@ -287,7 +287,7 @@ def solve_lin288(plo, phi, dlo, dhi, alo, ahi):
     cands.sort(key=lambda x: x[0], reverse=True)
     best_lo, best_hi = F(0), F(0)
     for l_hi, _, pt, dv, av in cands:
-        if l_hi <= best_lo:
+        if l_hi < best_lo:
             break
         lo, hi = enclose_3way(pt, dv, av, stats)
         if lo > best_lo:
@@ -314,7 +314,7 @@ def solve_pruned_3way(plo, phi, dlo, dhi, alo, ahi, stop_on_violation=False):
     # Stage 2: coupled iterative (a, d) derivative-sign fixing on surviving power corners
     cands = []
     for bh, _, pt, t in p_info:
-        if bh <= best_box_lo:
+        if bh < best_box_lo:
             break
         stats["corners_kept"] += 1
         da_pairs = fix_3way_box(t, dlo, dhi, alo, ahi)
@@ -329,7 +329,7 @@ def solve_pruned_3way(plo, phi, dlo, dhi, alo, ahi, stop_on_violation=False):
     cands.sort(key=lambda x: x[0], reverse=True)
     best_lo, best_hi = F(0), F(0)
     for l_hi, _, pt, dv, av in cands:
-        if l_hi <= best_lo:
+        if l_hi < best_lo:
             break
         lo, hi = enclose_3way(pt, dv, av, stats)
         if lo > best_lo:
@@ -443,9 +443,34 @@ def audit_3way_pruner():
         if not (float(pb_lo) - 1e-12 <= v_all <= float(pb_hi) + 1e-12):
             raise AssertionError(f"power_box_3way_bound violated: {v_all} not in [{float(pb_lo)}, {float(pb_hi)}]")
 
+    # Degenerate & fixed-source zero-power tie regression cases (bl == bh == best_box_lo)
+    reg_3way = [
+        ((F(-100), F(0), F(0)), (F(0), F(1500), F(1500)),
+         (F("0.95"), F("0.95"), F("0.95")), (F("1.05"), F("1.05"), F("1.05")),
+         (F("1.01305"), F(1), F(1)), (F("1.01305"), F(1), F(1))),
+        ((F(0), F(0), F(0)), (F(0), F(1475), F(0)),
+         (F("0.95"), F("0.95"), F("0.95")), (F("1.05"), F("1.05"), F("1.05")),
+         (F("1.01305"), F(1), F(1)), (F("1.01305"), F(1), F(1))),
+        ((F(0), F(0), F(0)), (F(0), F(0), F(0)),
+         (F("0.95"), F("0.95"), F("0.95")), (F("1.05"), F("1.05"), F("1.05")),
+         (F("1.02"), F("0.98"), F("0.98")), (F("1.02"), F("0.98"), F("0.98"))),
+        ((F(0), F(0), F(0)), (F(0), F(0), F(0)),
+         (F("0.95"), F("0.95"), F("0.95")), (F("1.05"), F("1.05"), F("1.05")),
+         (F("1.01"), F(1), F(1)), (F("1.01"), F(1), F(1))),
+    ]
+    for rb in reg_3way:
+        check_3way_inputs(*rb)
+        r_st, r_lo, r_hi, _ = solve_all512(*rb)
+        for stop_v in (False, True):
+            p_st, p_lo, p_hi, _ = solve_pruned_3way(*rb, stop_on_violation=stop_v)
+            if p_st != r_st:
+                raise AssertionError(f"3-way tie regression verdict mismatch: {p_st} vs {r_st}")
+            if not stop_v and (ref.decimal(p_lo) != ref.decimal(r_lo) or ref.decimal(p_hi, up=True) != ref.decimal(r_hi, up=True)):
+                raise AssertionError("3-way tie regression 10-decimal mismatch")
+
     print(f"  [OK] 0 violations across 25,000 3-way boxes (75,000 da, max |exact-S|/err={max_ratio_a:.4f}; "
           f"75,000 dd, max |exact-L|/err={max_ratio_d:.4f})")
-    print("  [OK] 0 dropped optima and 0 power_box_3way_bound violations across 200 rational edge-case boxes")
+    print("  [OK] 0 dropped optima and 0 power_box_3way_bound violations across 200 edge-case + 4 tie-regression boxes")
 
 
 # =============================================================================
@@ -550,8 +575,12 @@ def benchmark_3way(repeat):
                 if st != r_st:
                     raise AssertionError(f"{wname} box {idx}: {mname} verdict {st} != {r_st}")
                 if mname != "verdict":
-                    if lo > r_hi or r_lo > hi or abs(float(lo) - float(r_lo)) > 1e-10:
-                        raise AssertionError(f"{wname} box {idx}: {mname} bound mismatch [{float(lo)},{float(hi)}] vs [{float(r_lo)},{float(r_hi)}]")
+                    if ref.decimal(lo) != ref.decimal(r_lo) or ref.decimal(hi, up=True) != ref.decimal(r_hi, up=True):
+                        raise AssertionError(
+                            f"{wname} box {idx}: {mname} 10-decimal mismatch "
+                            f"[{ref.decimal(lo)},{ref.decimal(hi, up=True)}] vs "
+                            f"[{ref.decimal(r_lo)},{ref.decimal(r_hi, up=True)}]"
+                        )
 
             # Measure repeat passes (for all512 & mixed288, use min(repeat, 2) if very large, else full repeat!)
             reps = repeat if mname in ("lin288", "pruned", "verdict") else min(repeat, 3)

@@ -19,16 +19,16 @@ Extends eu_box.py and eu_screen.py in three parts:
   3. Global continuous [0, 1]^55 Clarke-Krawczyk certificate for EN 50160 (240.18 V) autonomous
      EN 50549 / IEEE 1547 Cat B Volt-VAR export:
      - Uses preconditioned Picard + gap-free bus-wise 2-D subdivision + fused Clarke sensitivity
-       (Go = -M_eff_g (dI_df + dJ G) - (M_all J_mid E_g) G, audited to 50 digits across kink-
-       straddling boxes in Part 1) to globally certify the 0.1 W bracket [2.0022, 2.0023] kW/cust
-       across ALL f in [0, 1]^55 and ALL 2,718 bus-phases (unres=0, 30 faces, 0 splits, x*(0) in
+       (Go = -M_eff_g (dI_df + dJ G) - (M_all J_mid E_g) G, audited in Part 1 across kink-
+       straddling boxes) to globally certify the 0.1 W bracket [2.0022, 2.0023] kW/cust
+       across ALL f in [0, 1]^55 and ALL 2,718 bus-phases (unres=0, 31 faces, 0 splits, x*(0) in
        X_root and every X_sub subset X_root).
      - Collapses [0, 1]^55 purely via 8 Lebourg Clarke face reductions (55 -> 0 free coordinates,
        zero branching) to prove `A + 11 B homes` (LOAD 2,6,7,10,11,13,15,23,35,36,37) is the
        EXACT UNIQUE GLOBAL MAXIMIZER of 906A over all 2^55 corners and all continuous f in [0,1]^55.
-     - Pairs E_ok = 2.0022 kW/cust (cert <= 252.999527 V) with a 40-digit mpmath verified FAIL
-       witness at E_fail = 2.0023 kW/cust (906A = 253.000148 V, residual < 1e-36 V), and verifies
-       1-step closed-loop screen recovery from A-only at 2.0300 kW/cust.
+     - Pairs E_ok = 2.0022 kW/cust (outward cert <= 252.999528 V) with a 40-digit mpmath verified
+       FAIL witness at E_fail = 2.0023 kW/cust (906A = 253.000148 V, residual < 1e-36 V), and
+       verifies 1-step closed-loop screen recovery from A-only at 2.0300 kW/cust.
 
 Run from the repository root (takes ~45 seconds; requires numpy and mpmath):
     python3 projects/grid-envelopes/eu_nonlinear_cert.py European_LV_Test_Feeder_v2.zip
@@ -226,7 +226,7 @@ def verifylss(A, B):
         v /= np.max(v)
     Kv_hi = (Kabs @ v) * (1.0 + (n + 6) * EPS64) + (n + 6) * ETA64
     theta = float(np.max(Kv_hi / v)) * (1.0 + 4 * EPS64)
-    if theta >= 1.0:
+    if not (theta < 1.0):
         return None, None, theta
 
     G0 = C @ (0.5 * (B[0] + B[1]))
@@ -237,7 +237,7 @@ def verifylss(A, B):
     for _ in range(15):
         Krad = (Kabs @ rad) * (1.0 + (n + 6) * EPS64) + (n + 6) * ETA64
         rad = np.minimum(rad, (Rabs + Krad) * (1.0 + 4 * EPS64) + ETA64)
-    pad_g = 2.0 * EPS64 * np.abs(G0) + ETA64
+    pad_g = 2.0 * EPS64 * (np.abs(G0) + rad) + ETA64
     return G0 - rad - pad_g, G0 + rad + pad_g, theta
 
 
@@ -263,7 +263,7 @@ def verifylss_fused(M_bus_r, J_iv, dI_df_iv):
         v /= np.max(v)
     Kv_hi = (Kabs @ v) * (1.0 + (n + 6) * EPS64) + (n + 6) * ETA64
     theta = float(np.max(Kv_hi / v)) * (1.0 + 4.0 * EPS64)
-    if theta >= 1.0:
+    if not (theta < 1.0):
         return None, None, theta
 
     G0 = -(C @ (M_bus_r @ dI_mid))
@@ -277,7 +277,7 @@ def verifylss_fused(M_bus_r, J_iv, dI_df_iv):
     for _ in range(15):
         Krad = (Kabs @ rad) * (1.0 + (n + 6) * EPS64) + (n + 6) * ETA64
         rad = np.minimum(rad, (Rabs + Krad) * (1.0 + 4.0 * EPS64) + ETA64)
-    pad_g = 2.0 * EPS64 * np.abs(G0) + ETA64
+    pad_g = 2.0 * EPS64 * (np.abs(G0) + rad) + ETA64
     return G0 - rad - pad_g, G0 + rad + pad_g, theta
 
 
@@ -292,7 +292,7 @@ def eval_zip_unit(x_iv, p0, q0, zp, zq, c0=1.05):
         a, b, c = co[:, 0], co[:, 1], co[:, 2]
         y1, y2 = a * m[0] ** 2 + b * m[0] + c, a * m[1] ** 2 + b * m[1] + c
         lo, hi = np.minimum(y1, y2), np.maximum(y1, y2)
-        vv = np.abs(a) > 1e-12
+        vv = a != 0.0
         mv = np.where(vv, -b / np.where(vv, 2.0 * a, 1.0), -1.0)
         inv = vv & (mv >= m[0]) & (mv <= m[1])
         yv = a * mv ** 2 + b * mv + c
@@ -379,8 +379,9 @@ def eval_subdiv_all(X, fl, fh, J0_blocks, p0, q0, zp, zq, nu=8, nw=2, c0=1.05):
 
 
 def precond_picard_box(fl, fh, x_mid_c, M_bus_r, one_bus, p0, q0, zp, zq, c0=1.05):
-    """Certify a strictly self-mapping trapping box X of T(x,f) = C*1 - (CM)h(x,f) + E*x
-    with fused Perron-Frobenius contraction theta < 1 (Banach fixed point & uniqueness on X).
+    """Certify a Brouwer trapping box X_trap of T(x,f) = C*1 - (CM)h(x,f) + E*x, intersect to
+    convex X <= X_trap (preserving every fixed point of X_trap by invariance), and prove fused
+    Perron-Frobenius contraction th_T < 1 on X (existence & uniqueness in X and X_trap).
     """
     I110 = np.eye(110)
     fm = 0.5 * (fl + fh)
@@ -418,6 +419,7 @@ def precond_picard_box(fl, fh, x_mid_c, M_bus_r, one_bus, p0, q0, zp, zq, c0=1.0
                 break
         elif verified:
             X = (np.maximum(X[0], Xn[0]), np.minimum(X[1], Xn[1]))
+            eu_case.require(bool(np.all(X[0] <= X[1])), "empty trapping intersection")
             break
         else:
             lo_new = np.minimum(X[0], Xn[0] - 0.02 * (Xn[1] - Xn[0]) - 1e-4)
@@ -443,42 +445,17 @@ def precond_picard_box(fl, fh, x_mid_c, M_bus_r, one_bus, p0, q0, zp, zq, c0=1.0
         v /= np.max(v)
     Kv_hi = (Kabs_T @ v) * (1.0 + 116 * EPS64) + 116 * ETA64
     th_T = float(np.max(Kv_hi / v)) * (1.0 + 4.0 * EPS64)
-    if th_T >= 1.0:
+    if not (th_T < 1.0):
         return None
     return X, h_iv, I1_t, J_iv, J0_mat, C1_iv, CM_iv, E_iv, th_T
 
 
-def krawczyk_tighten_X(X, eval_fn, M_bus_r, one_bus_iv, n_iter=15):
-    """Certify a strictly self-mapping trapping box X of x = 1 - M I(x), then tighten via Krawczyk."""
-    verified = False
-    for _ in range(n_iter):
-        I_iv, _, _ = eval_fn(X)
-        Xn = iv_sub(one_bus_iv, iv_matmul_exact_left(M_bus_r, I_iv))
-        if np.all(Xn[0] > X[0]) and np.all(Xn[1] < X[1]):
-            verified = True
-            X = Xn
-        elif verified:
-            X = (np.maximum(X[0], Xn[0]), np.minimum(X[1], Xn[1]))
-        else:
-            rad = 0.5 * (Xn[1] - Xn[0]) * 1.05 + 1e-4
-            mid = 0.5 * (Xn[0] + Xn[1])
-            X = (mid - rad, mid + rad)
-    if not verified:
-        return None, None
-    for _ in range(4):
-        xm = 0.5 * (X[0] + X[1])
-        Im, _, _ = eval_fn((xm, xm))
-        Fm = iv_add((xm, xm), iv_sub(iv_matmul_exact_left(M_bus_r, Im), one_bus_iv))
-        _, Jt, _ = eval_fn(X)
-        A = iv_add((np.eye(110), np.eye(110)), iv_matmul_exact_left(M_bus_r, block_diag_J(*Jt)))
-        C = np.linalg.inv(0.5 * (A[0] + A[1]))
-        Kmat = iv_sub((np.eye(110), np.eye(110)), iv_matmul_exact_left(C, A))
-        Xk = iv_add(iv_sub((xm, xm), iv_matmul_exact_left(C, Fm)), iv_matmul(Kmat, iv_sub(X, (xm, xm))))
-        if np.all(Xk[0] <= X[1]) and np.all(Xk[1] >= X[0]):
-            X = (np.maximum(X[0], Xk[0]), np.minimum(X[1], Xk[1]))
-        else:
-            break
-    return X, eval_fn(X)
+def _fmt_out_lo(v):
+    return f"{math.floor(v * 1e6) / 1e6:.6f}"
+
+
+def _fmt_out_hi(v):
+    return f"{math.ceil(v * 1e6) / 1e6:.6f}"
 
 
 # =============================================================================
@@ -501,12 +478,14 @@ def audit_primitives(zpath_arg):
     (rl, rh), (il, ih) = eu_screen.reciprocal_r(((a, b), (c, d)), rad_num=33)
     viol_r = 0
     for idx in range(n_boxes):
-        # Test all 4 corners + midpoint at 50 digits (extremes of Re/Im of 1/conj(z) lie on corners when u > |w|)
+        # Test all 4 corners, midpoint, and w=0 interior points (when c < 0 < d, Re(1/conj(z)) peaks at w=0)
         pts = [
             (int(a[idx]), int(c[idx])), (int(a[idx]), int(d[idx])),
             (int(b[idx]), int(c[idx])), (int(b[idx]), int(d[idx])),
             ((int(a[idx]) + int(b[idx])) // 2, (int(c[idx]) + int(d[idx])) // 2),
         ]
+        if int(c[idx]) < 0 < int(d[idx]):
+            pts.extend([(int(a[idx]), 0), (int(b[idx]), 0)])
         for ui, wi in pts:
             u_m, w_m = mp.mpf(ui) / S, mp.mpf(wi) / S
             den = u_m * u_m + w_m * w_m
@@ -603,12 +582,12 @@ def audit_primitives(zpath_arg):
         for _ in range(3):
             As = A0 + rng.uniform(-1.0, 1.0, size=(10, 10)) * Ar
             Bs = B0 + rng.uniform(-1.0, 1.0, size=(10, 3)) * Br
-            Am = mp.matrix([[mp.mpf(repr(float(As[r, c]))) for c in range(10)] for r in range(10)])
+            Am = mp.matrix([[mp.mpf(float(As[r, c])) for c in range(10)] for r in range(10)])
             for col in range(3):
-                bv = mp.matrix([mp.mpf(repr(float(Bs[r, col]))) for r in range(10)])
+                bv = mp.matrix([mp.mpf(float(Bs[r, col])) for r in range(10)])
                 xv = mp.lu_solve(Am, bv)
                 for r in range(10):
-                    if xv[r] < mp.mpf(repr(float(Gl[r, col]))) or xv[r] > mp.mpf(repr(float(Gh[r, col]))):
+                    if xv[r] < mp.mpf(float(Gl[r, col])) or xv[r] > mp.mpf(float(Gh[r, col])):
                         viol_lss += 1
     eu_case.require(viol_lss == 0, f"verifylss violations: {viol_lss}")
 
@@ -625,15 +604,15 @@ def audit_primitives(zpath_arg):
         for _ in range(3):
             Js = J0_t + rng.uniform(-1.0, 1.0, size=(10, 10)) * Jr_t
             Ds = D0_t + rng.uniform(-1.0, 1.0, size=(10, 3)) * Dr_t
-            Mm = mp.matrix([[mp.mpf(repr(float(M_t[r, c]))) for c in range(10)] for r in range(10)])
-            Jm = mp.matrix([[mp.mpf(repr(float(Js[r, c]))) for c in range(10)] for r in range(10)])
+            Mm = mp.matrix([[mp.mpf(float(M_t[r, c])) for c in range(10)] for r in range(10)])
+            Jm = mp.matrix([[mp.mpf(float(Js[r, c])) for c in range(10)] for r in range(10)])
             Am = mp.eye(10) + Mm * Jm
-            Bm = -(Mm * mp.matrix([[mp.mpf(repr(float(Ds[r, c]))) for c in range(3)] for r in range(10)]))
+            Bm = -(Mm * mp.matrix([[mp.mpf(float(Ds[r, c])) for c in range(3)] for r in range(10)]))
             for col in range(3):
                 bv = mp.matrix([Bm[r, col] for r in range(10)])
                 xv = mp.lu_solve(Am, bv)
                 for r in range(10):
-                    if xv[r] < mp.mpf(repr(float(Gl[r, col]))) or xv[r] > mp.mpf(repr(float(Gh[r, col]))):
+                    if xv[r] < mp.mpf(float(Gl[r, col])) or xv[r] > mp.mpf(float(Gh[r, col])):
                         viol_flss += 1
     eu_case.require(viol_flss == 0, f"verifylss_fused violations: {viol_flss}")
 
@@ -655,19 +634,19 @@ def audit_primitives(zpath_arg):
             ws = wl + rng.uniform(0.0, 1.0, size=55) * (wh - wl)
             fs = fl + rng.uniform(0.0, 1.0, size=55) * (fh - fl)
             for j in range(55):
-                u_m = mp.mpf(repr(float(us[j]))); w_m = mp.mpf(repr(float(ws[j])))
-                f_m = mp.mpf(repr(float(fs[j]))); c0_m = mp.mpf("1.05")
+                u_m = mp.mpf(float(us[j])); w_m = mp.mpf(float(ws[j]))
+                f_m = mp.mpf(float(fs[j])); c0_m = mp.mpf("1.05")
                 r2 = u_m * u_m + w_m * w_m; r = mp.sqrt(r2); m = c0_m * r
-                fp = mp.mpf(repr(float(zp_a[j, 0]))) * m * m + mp.mpf(repr(float(zp_a[j, 1]))) * m + mp.mpf(repr(float(zp_a[j, 2])))
-                fq = mp.mpf(repr(float(zq_a[j, 0]))) * m * m + mp.mpf(repr(float(zq_a[j, 1]))) * m + mp.mpf(repr(float(zq_a[j, 2])))
-                P = mp.mpf(repr(float(p0_a[j]))) * fp; Q = mp.mpf(repr(float(q0_a[j]))) * fq
+                fp = mp.mpf(float(zp_a[j, 0])) * m * m + mp.mpf(float(zp_a[j, 1])) * m + mp.mpf(float(zp_a[j, 2]))
+                fq = mp.mpf(float(zq_a[j, 0])) * m * m + mp.mpf(float(zq_a[j, 1])) * m + mp.mpf(float(zq_a[j, 2]))
+                P = mp.mpf(float(p0_a[j])) * fp; Q = mp.mpf(float(q0_a[j])) * fq
                 ir1 = (P * u_m + Q * w_m) / r2; ii1 = (P * w_m - Q * u_m) / r2
-                hr = f_m * ir1 - mp.mpf(repr(float(j0b[0][j]))) * u_m - mp.mpf(repr(float(j0b[1][j]))) * w_m
-                hi = f_m * ii1 - mp.mpf(repr(float(j0b[2][j]))) * u_m - mp.mpf(repr(float(j0b[3][j]))) * w_m
-                if (ir1 < mp.mpf(repr(float(I1_t[0][0][j]))) or ir1 > mp.mpf(repr(float(I1_t[0][1][j])))
-                        or ii1 < mp.mpf(repr(float(I1_t[1][0][j]))) or ii1 > mp.mpf(repr(float(I1_t[1][1][j])))
-                        or hr < mp.mpf(repr(float(h_iv[0][2 * j]))) or hr > mp.mpf(repr(float(h_iv[1][2 * j])))
-                        or hi < mp.mpf(repr(float(h_iv[0][2 * j + 1]))) or hi > mp.mpf(repr(float(h_iv[1][2 * j + 1])))):
+                hr = f_m * ir1 - mp.mpf(float(j0b[0][j])) * u_m - mp.mpf(float(j0b[1][j])) * w_m
+                hi = f_m * ii1 - mp.mpf(float(j0b[2][j])) * u_m - mp.mpf(float(j0b[3][j])) * w_m
+                if (ir1 < mp.mpf(float(I1_t[0][0][j])) or ir1 > mp.mpf(float(I1_t[0][1][j]))
+                        or ii1 < mp.mpf(float(I1_t[1][0][j])) or ii1 > mp.mpf(float(I1_t[1][1][j]))
+                        or hr < mp.mpf(float(h_iv[0][2 * j])) or hr > mp.mpf(float(h_iv[1][2 * j]))
+                        or hi < mp.mpf(float(h_iv[0][2 * j + 1])) or hi > mp.mpf(float(h_iv[1][2 * j + 1]))):
                     viol_sub += 1
     eu_case.require(viol_sub == 0, f"eval_subdiv_all violations: {viol_sub}")
 
@@ -677,7 +656,9 @@ def audit_primitives(zpath_arg):
     Q_vv = 0.44 * (E_vv / 0.9)
     r1_vv, r2_vv = 234.6 / v_src_vv, 248.4 / v_src_vv
     r0l_vv, r0s_vv = 225.4 / v_src_vv, 211.6 / v_src_vv
-    kq_vv = Q_vv / (r2_vv - r1_vv)
+    kq_hi_vv = Q_vv / (r2_vv - r1_vv)
+    kq_lo_vv = Q_vv / (r0l_vv - r0s_vv)
+    eps_bp = 8.0 * EPS64
     u3_a = np.array([1.0, np.exp(-2j * np.pi / 3), np.exp(2j * np.pi / 3)])
     rot_a = np.conj(u3_a[np.arange(2718) % 3])[:, None] * u3_a[g_a.ph][None, :] / (v_src_vv ** 2)
     M_all_vv = build_real_mat(fd_a["Z"] * rot_a)
@@ -689,21 +670,28 @@ def audit_primitives(zpath_arg):
         def q_of_r(rv):
             return np.where(rv > r1_vv, Q_vv * np.minimum(1.0, (rv - r1_vv) / (r2_vv - r1_vv)),
                             np.where(rv < r0l_vv, -Q_vv * np.minimum(1.0, (r0l_vv - rv) / (r0l_vv - r0s_vv)), 0.0))
-        ql = q_of_r(r[0]) - 4 * EPS64 * Q_vv
-        qh = q_of_r(r[1]) + 4 * EPS64 * Q_vv
-        in_hi, out_hi = (r[0] > r1_vv) & (r[1] < r2_vv), (r[1] < r1_vv) | (r[0] > r2_vv)
-        in_lo, out_lo = (r[0] > r0s_vv) & (r[1] < r0l_vv), (r[1] < r0s_vv) | (r[0] > r0l_vv)
-        dql = np.where(in_hi | in_lo, kq_vv * (1.0 - 4 * EPS64), 0.0)
-        dqh = np.where(out_hi & out_lo, 0.0, kq_vv * (1.0 + 4 * EPS64))
+        ql = q_of_r(r[0]) - 16 * EPS64 * Q_vv
+        qh = q_of_r(r[1]) + 16 * EPS64 * Q_vv
+        in_hi = (r[0] > r1_vv * (1.0 + eps_bp)) & (r[1] < r2_vv * (1.0 - eps_bp))
+        out_hi = (r[1] < r1_vv * (1.0 - eps_bp)) | (r[0] > r2_vv * (1.0 + eps_bp))
+        in_lo = (r[0] > r0s_vv * (1.0 + eps_bp)) & (r[1] < r0l_vv * (1.0 - eps_bp))
+        out_lo = (r[1] < r0s_vv * (1.0 - eps_bp)) | (r[0] > r0l_vv * (1.0 + eps_bp))
+        dql = np.where(in_hi, kq_hi_vv * (1.0 - 16 * EPS64), np.where(in_lo, kq_lo_vv * (1.0 - 16 * EPS64), 0.0))
+        dqh = np.maximum(np.where(out_hi, 0.0, kq_hi_vv * (1.0 + 16 * EPS64)),
+                         np.where(out_lo, 0.0, kq_lo_vv * (1.0 + 16 * EPS64)))
         P = (-E_vv * fh_v - 2 * EPS64 * E_vv, -E_vv * fl_v + 2 * EPS64 * E_vv)
         z0 = (np.zeros(55), np.zeros(55))
         return current_and_jac_from_PQ(x_iv, P, (ql, qh), z0, (dql, dqh), (np.full(55, -E_vv), np.full(55, -E_vv)), z0)
 
     viol_vv_h = 0
     viol_vv_g = 0
+    viol_vv_g50 = 0
     for b_idx in range(30):
-        # Deliberately straddle both kinks (234.6 V ~ 0.977 pu and 248.4 V ~ 1.034 pu)
-        ul = rng.uniform(0.95, 1.02, size=55); uh = ul + rng.uniform(0.02, 0.06, size=55)
+        # Straddle both upper (234.6/248.4 V) and lower (211.6/225.4 V) kinks across the 30 boxes
+        if b_idx < 20:
+            ul = rng.uniform(0.95, 1.02, size=55); uh = ul + rng.uniform(0.02, 0.06, size=55)
+        else:
+            ul = rng.uniform(0.86, 0.93, size=55); uh = ul + rng.uniform(0.01, 0.04, size=55)
         wl = rng.uniform(-0.03, 0.00, size=55); wh = wl + rng.uniform(0.01, 0.04, size=55)
         xl, xh = np.empty(110), np.empty(110)
         xl[0::2], xh[0::2] = ul, uh; xl[1::2], xh[1::2] = wl, wh
@@ -750,24 +738,25 @@ def audit_primitives(zpath_arg):
             ws = wl + rng.uniform(0.0, 1.0, size=55) * (wh - wl)
             fs = fl + rng.uniform(0.0, 1.0, size=55) * (fh - fl)
             for j in range(55):
-                u_m = mp.mpf(repr(float(us[j]))); w_m = mp.mpf(repr(float(ws[j])))
-                f_m = mp.mpf(repr(float(fs[j])))
+                u_m = mp.mpf(float(us[j])); w_m = mp.mpf(float(ws[j]))
+                f_m = mp.mpf(float(fs[j]))
                 r2 = u_m * u_m + w_m * w_m; r = mp.sqrt(r2)
-                r1m, r2m = mp.mpf(repr(float(r1_vv))), mp.mpf(repr(float(r2_vv)))
-                r0lm, r0sm = mp.mpf(repr(float(r0l_vv))), mp.mpf(repr(float(r0s_vv)))
-                Qm = mp.mpf(repr(float(Q_vv)))
+                vsrc_ex = mp.mpf(416) / mp.sqrt(3)
+                r1m, r2m = mp.mpf("234.6") / vsrc_ex, mp.mpf("248.4") / vsrc_ex
+                r0lm, r0sm = mp.mpf("225.4") / vsrc_ex, mp.mpf("211.6") / vsrc_ex
+                Qm = mp.mpf("0.44") * (mp.mpf("2002.2") / mp.mpf("0.9"))
                 if r > r1m:
                     q_m = Qm * min(mp.mpf(1), (r - r1m) / (r2m - r1m))
                 elif r < r0lm:
                     q_m = -Qm * min(mp.mpf(1), (r0lm - r) / (r0lm - r0sm))
                 else:
                     q_m = mp.mpf(0)
-                p_m = -mp.mpf(repr(float(E_vv))) * f_m
+                p_m = -mp.mpf("2002.2") * f_m
                 ir = (p_m * u_m + q_m * w_m) / r2; ii = (p_m * w_m - q_m * u_m) / r2
-                hr = ir - mp.mpf(repr(float(j00[j]))) * u_m - mp.mpf(repr(float(j01[j]))) * w_m
-                hi = ii - mp.mpf(repr(float(j10[j]))) * u_m - mp.mpf(repr(float(j11[j]))) * w_m
-                if (hr < mp.mpf(repr(float(hl_r[j]))) or hr > mp.mpf(repr(float(hh_r[j])))
-                        or hi < mp.mpf(repr(float(hl_i[j]))) or hi > mp.mpf(repr(float(hh_i[j])))):
+                hr = ir - mp.mpf(float(j00[j])) * u_m - mp.mpf(float(j01[j])) * w_m
+                hi = ii - mp.mpf(float(j10[j])) * u_m - mp.mpf(float(j11[j])) * w_m
+                if (hr < mp.mpf(float(hl_r[j])) or hr > mp.mpf(float(hh_r[j]))
+                        or hi < mp.mpf(float(hl_i[j])) or hi > mp.mpf(float(hh_i[j]))):
                     viol_vv_h += 1
         # Audit fused Go formula on 906A (2x55 matrix) on first 10 boxes!
         if b_idx < 10:
@@ -787,20 +776,33 @@ def audit_primitives(zpath_arg):
             M_eff_g = iv_sub((Mo, Mo), iv_matmul(MJm_iv, CM_g))
             Go = iv_sub(iv_matmul((-M_eff_g[1], -M_eff_g[0]), iv_add(dI_df_iv, iv_matmul(dJ, (Gl, Gh)))),
                         iv_matmul(iv_matmul(MJm_iv, E_g), (Gl, Gh)))
-            # Sample 3 random Clarke realizations (J in J_iv, D in dI_df_iv) and solve exact float64 Go
-            for _ in range(3):
+            # Sample 3 random Clarke realizations (J in J_iv, D in dI_df_iv): float64 + true 50-digit check on box 0
+            for s_idx in range(3):
                 Js = J_iv[0] + rng.uniform(0.0, 1.0, size=(110, 110)) * (J_iv[1] - J_iv[0])
                 Ds = dI_df_iv[0] + rng.uniform(0.0, 1.0, size=(110, 55)) * (dI_df_iv[1] - dI_df_iv[0])
                 Gs = np.linalg.solve(I110 + M_bus_vv @ Js, -M_bus_vv @ Ds)
                 Gos = -Mo @ (Ds + Js @ Gs)
                 viol_vv_g += int(np.sum((Gos < Go[0]) | (Gos > Go[1])))
-    eu_case.require(viol_vv_h == 0 and viol_vv_g == 0, f"Volt-VAR audit violations: h={viol_vv_h}, g={viol_vv_g}")
+                if b_idx == 0 and s_idx == 0:
+                    Mb_m = mp.matrix([[mp.mpf(float(M_bus_vv[r, c])) for c in range(110)] for r in range(110)])
+                    Mo_m = mp.matrix([[mp.mpf(float(Mo[r, c])) for c in range(110)] for r in range(2)])
+                    Js_m = mp.matrix([[mp.mpf(float(Js[r, c])) for c in range(110)] for r in range(110)])
+                    Am_m = mp.eye(110) + Mb_m * Js_m
+                    for col in (0, 17, 54):
+                        dc = mp.matrix([mp.mpf(float(Ds[r, col])) for r in range(110)])
+                        gc = mp.lu_solve(Am_m, -(Mb_m * dc))
+                        goc = -(Mo_m * (dc + Js_m * gc))
+                        for rr in range(2):
+                            if goc[rr] < mp.mpf(float(Go[0][rr, col])) or goc[rr] > mp.mpf(float(Go[1][rr, col])):
+                                viol_vv_g50 += 1
+    eu_case.require(viol_vv_h == 0 and viol_vv_g == 0 and viol_vv_g50 == 0,
+                    f"Volt-VAR audit violations: h={viol_vv_h}, g64={viol_vv_g}, g50={viol_vv_g50}")
 
-    print(f"  eu_screen.reciprocal_r (rad=0.33): 5,000 boxes (25,000 50-digit checks) -> 0 violations")
+    print(f"  eu_screen.reciprocal_r (rad=0.33): 5,000 boxes (25,000+ 50-digit checks incl. w=0) -> 0 violations")
     print(f"  eu_screen.derivatives_r (Bokhari const-P): 20 random points (2,989,800 analytic Jacobian entries) -> 0 violations")
     print(f"  verifylss & verifylss_fused: 200 systems (18,000 50-digit entries) -> 0 violations")
     print(f"  eval_subdiv_all (OCHRE 102 ZIP): 50 random boxes (11,000 50-digit h_j/I1 checks) -> 0 violations")
-    print(f"  Volt-VAR Lebourg MVT & fused Go (kink-straddling): 30 boxes (6,600 50-digit h_j + 3,300 fused Go entries) -> 0 violations ({time.time() - t0:.2f}s)")
+    print(f"  Volt-VAR Lebourg MVT & fused Go (upper+lower kinks): 30 boxes (6,600 50-digit h_j + 3,300 float64 & 6 50-digit Go entries) -> 0 violations ({time.time() - t0:.2f}s)")
 
 
 # =============================================================================
@@ -887,12 +889,13 @@ def run_zip_certificates(fd, g0, het_all):
             box_cache, pt_cache = {}, {}
 
             def eval_face(fl, fh):
-                key = (tuple(np.round(fl, 8)), tuple(np.round(fh, 8)))
+                key = (tuple(fl.tolist()), tuple(fh.tolist()))
                 if key in box_cache:
                     return box_cache[key]
                 pk = precond_picard_box(fl, fh, solve_mid(fl, fh), M_bus_r, one_bus, p0, q0, zp, zq, c0)
                 eu_case.require(pk is not None, f"preconditioned Picard failed on {name} ({lo_pu})")
                 X, h_iv, I1_t, J_iv, J0_mat, C1_iv, CM_iv, E_iv, th_T = pk
+                eu_case.require(th_T < 1.0, f"preconditioned Picard did not contract on {name} ({lo_pu}): th_T={th_T}")
                 dI_df_iv = df_mat(*I1_t)
                 Gl, Gh, th_lss = verifylss_fused(M_bus_r, J_iv, dI_df_iv)
                 eu_case.require(th_lss < 1.0, f"verifylss_fused failed on {name} ({lo_pu}): th={th_lss}")
@@ -923,7 +926,7 @@ def run_zip_certificates(fd, g0, het_all):
             )
 
             def cert_pt(anc):
-                key = tuple(np.round(anc, 8))
+                key = tuple(anc.tolist())
                 if key in pt_cache:
                     return pt_cache[key]
                 x = solve_mid(anc, anc)
@@ -937,30 +940,31 @@ def run_zip_certificates(fd, g0, het_all):
                 J_iv = block_diag_J(*(iv_mul((anc, anc), Jc) for Jc in J1t))
                 A = iv_add((I110, I110), iv_matmul_exact_left(M_bus_r, J_iv))
                 dxl, dxh, th = verifylss(A, (-F0[1][:, None], -F0[0][:, None]))
+                eu_case.require(th < 0.5, f"point cert contraction failed: th={th}")
                 rad = float(np.max(np.maximum(np.abs(dxl), np.abs(dxh))))
-                eu_case.require(th < 0.5 and rad < 1e-6, f"point cert failed: th={th}, rad={rad}")
+                eu_case.require(rad < 1e-6, f"point cert radius too large: rad={rad}")
+                x_anc_lo, x_anc_hi = iv_add((xr, xr), (np.full(110, -rad), np.full(110, rad)))
                 eu_case.require(
-                    bool(np.all(xr - rad >= X_root[0]) and np.all(xr + rad <= X_root[1])),
+                    bool(np.all(x_anc_lo >= X_root[0]) and np.all(x_anc_hi <= X_root[1])),
                     f"anchor box outside X_root on {name} ({lo_pu})",
                 )
-                I1_c, _, _ = eval_zip_unit((xr - rad, xr + rad), p0, q0, zp, zq, c0)
+                I1_c, _, _ = eval_zip_unit((x_anc_lo, x_anc_hi), p0, q0, zp, zq, c0)
                 Ic_lo, Ic_hi = np.empty(110), np.empty(110)
                 Ic_lo[0::2], Ic_hi[0::2] = iv_mul((anc, anc), (I1_c[0][0::2], I1_c[1][0::2]))
                 Ic_lo[1::2], Ic_hi[1::2] = iv_mul((anc, anc), (I1_c[0][1::2], I1_c[1][1::2]))
                 Xa = iv_sub((one_all, one_all), iv_matmul_exact_left(M_all_r, (Ic_lo, Ic_hi)))
                 ua, wa = (Xa[0][0::2], Xa[1][0::2]), (Xa[0][1::2], Xa[1][1::2])
-                xm = iv_sqrt_pos(iv_add(iv_sq(ua), iv_sq(wa)))
-                res = (xm[0] * c0 * (1 - 2 * EPS64), xm[1] * c0 * (1 + 2 * EPS64))
-                pt_cache[key] = res
-                return res
+                v2a = iv_add(iv_sq(ua), iv_sq(wa))
+                pt_cache[key] = v2a
+                return v2a
 
             def cert_row(i, up, fl, fh, depth=0):
                 flc, fhc = fl.copy(), fh.copy()
                 for _ in range(10):
                     vlo, vhi, dl, dh, _, X_sub = eval_face(flc, fhc)
                     eu_case.require(
-                        bool(np.all(X_sub[0] <= X_root[1]) and np.all(X_sub[1] >= X_root[0])),
-                        f"sub-face disjoint from X_root on {name} ({lo_pu})",
+                        bool(np.all(X_sub[0] >= X_root[0]) and np.all(X_sub[1] <= X_root[1])),
+                        f"sub-face not contained in X_root on {name} ({lo_pu})",
                     )
                     if (up and vhi[i] <= 1.10) or ((not up) and vlo[i] >= lo_pu):
                         return True, (float(vhi[i]) if up else float(vlo[i]))
@@ -984,19 +988,26 @@ def run_zip_certificates(fd, g0, het_all):
                 dli, dhi = dl[i], dh[i]
                 free = np.flatnonzero(flc < fhc)
                 anc = flc.copy()
-                adv = 0.0
+                adv_iv = (np.array([0.0]), np.array([0.0]))
                 for j in free:
-                    sp = fhc[j] - flc[j]
+                    sp_iv = iv_sub((np.array([fhc[j]]), np.array([fhc[j]])), (np.array([flc[j]]), np.array([flc[j]])))
                     uh = (dli[j] + dhi[j] > 0) if up else (dli[j] + dhi[j] < 0)
                     if uh:
                         anc[j] = fhc[j]
-                        adv += (max(0.0, -float(dli[j])) if up else max(0.0, float(dhi[j]))) * sp
+                        sl = max(0.0, -float(dli[j])) if up else max(0.0, float(dhi[j]))
                     else:
                         anc[j] = flc[j]
-                        adv += (max(0.0, float(dhi[j])) if up else max(0.0, -float(dli[j]))) * sp
-                vl, vh = cert_pt(anc)
-                bd = (math.sqrt((float(vh[i]) / c0) ** 2 + adv * (1 + 1e-12)) * c0 if up
-                      else math.sqrt(max(0.0, (float(vl[i]) / c0) ** 2 - adv * (1 + 1e-12))) * c0)
+                        sl = max(0.0, float(dhi[j])) if up else max(0.0, -float(dli[j]))
+                    if sl > 0.0:
+                        adv_iv = iv_add(adv_iv, iv_mul((np.array([sl]), np.array([sl])), sp_iv))
+                v2l, v2h = cert_pt(anc)
+                adv_hi = float(adv_iv[1][0])
+                if up:
+                    v2_hi = iv_add((np.array([v2h[i]]), np.array([v2h[i]])), (np.array([0.0]), np.array([adv_hi])))[1]
+                    bd = float(iv_sqrt_pos((v2_hi, v2_hi))[1][0]) * c0 * (1.0 + 2.0 * EPS64)
+                else:
+                    v2_lo = iv_sub((np.array([v2l[i]]), np.array([v2l[i]])), (np.array([0.0]), np.array([adv_hi])))[0]
+                    bd = 0.0 if float(v2_lo[0]) <= 0.0 else float(iv_sqrt_pos((v2_lo, v2_lo))[0][0]) * c0 * (1.0 - 2.0 * EPS64)
                 if (up and bd <= 1.10) or ((not up) and bd >= lo_pu):
                     return True, bd
                 if len(free) == 0 or depth >= 4:
@@ -1038,7 +1049,7 @@ def run_zip_certificates(fd, g0, het_all):
             proved += 1
             print(
                 f"  [PROVED] {name:28s} {lo_pu:.2f} | [{lam_ok:.4f}, {lam_fail:.4f}] | th0={th_root:.3f} | "
-                f"faces={len(box_cache):2d} pts={len(pt_cache):2d} | cert=[{cert_lo:.6f}, {cert_hi:.6f}] | "
+                f"faces={len(box_cache):2d} pts={len(pt_cache):2d} | cert=[{_fmt_out_lo(cert_lo)}, {_fmt_out_hi(cert_hi)}] | "
                 f"40d fail=[{mp.nstr(w_lo, 8)}, {mp.nstr(w_hi, 8)}] (res={mp.nstr(w_res, 2)}) ({time.time() - t0:.2f}s)"
             )
     eu_case.require(proved == 10, f"expected 10/10 ZIP certificates, got {proved}")
@@ -1112,7 +1123,9 @@ def run_volt_var_analysis(fd, g0):
 
     def build_vv_certifier(E_w):
         Q_max = 0.44 * (E_w / 0.9)
-        kq_r = Q_max / (r2_vv - r1)
+        kq_hi = Q_max / (r2_vv - r1)
+        kq_lo = Q_max / (r0_lo - r0_sat)
+        eps_bp = 8.0 * EPS64
 
         def eval_vv(x_iv, fl, fh):
             u, w = (x_iv[0][0::2], x_iv[1][0::2]), (x_iv[0][1::2], x_iv[1][1::2])
@@ -1120,12 +1133,15 @@ def run_volt_var_analysis(fd, g0):
             def q_of_r(rv):
                 return np.where(rv > r1, Q_max * np.minimum(1.0, (rv - r1) / (r2_vv - r1)),
                                 np.where(rv < r0_lo, -Q_max * np.minimum(1.0, (r0_lo - rv) / (r0_lo - r0_sat)), 0.0))
-            ql = q_of_r(r[0]) - 4 * EPS64 * Q_max
-            qh = q_of_r(r[1]) + 4 * EPS64 * Q_max
-            in_hi, out_hi = (r[0] > r1) & (r[1] < r2_vv), (r[1] < r1) | (r[0] > r2_vv)
-            in_lo, out_lo = (r[0] > r0_sat) & (r[1] < r0_lo), (r[1] < r0_sat) | (r[0] > r0_lo)
-            dql = np.where(in_hi | in_lo, kq_r * (1.0 - 4 * EPS64), 0.0)
-            dqh = np.where(out_hi & out_lo, 0.0, kq_r * (1.0 + 4 * EPS64))
+            ql = q_of_r(r[0]) - 16 * EPS64 * Q_max
+            qh = q_of_r(r[1]) + 16 * EPS64 * Q_max
+            in_hi = (r[0] > r1 * (1.0 + eps_bp)) & (r[1] < r2_vv * (1.0 - eps_bp))
+            out_hi = (r[1] < r1 * (1.0 - eps_bp)) | (r[0] > r2_vv * (1.0 + eps_bp))
+            in_lo = (r[0] > r0_sat * (1.0 + eps_bp)) & (r[1] < r0_lo * (1.0 - eps_bp))
+            out_lo = (r[1] < r0_sat * (1.0 - eps_bp)) | (r[0] > r0_lo * (1.0 + eps_bp))
+            dql = np.where(in_hi, kq_hi * (1.0 - 16 * EPS64), np.where(in_lo, kq_lo * (1.0 - 16 * EPS64), 0.0))
+            dqh = np.maximum(np.where(out_hi, 0.0, kq_hi * (1.0 + 16 * EPS64)),
+                             np.where(out_lo, 0.0, kq_lo * (1.0 + 16 * EPS64)))
             P = (-E_w * fh - 2 * EPS64 * E_w, -E_w * fl + 2 * EPS64 * E_w)
             z0 = (np.zeros(55), np.zeros(55))
             dPdf = (np.full(55, -E_w), np.full(55, -E_w))
@@ -1147,7 +1163,7 @@ def run_volt_var_analysis(fd, g0):
         box_cache = {}
 
         def eval_vv_face(fl, fh):
-            key = (tuple(np.round(fl, 8)), tuple(np.round(fh, 8)))
+            key = (tuple(fl.tolist()), tuple(fh.tolist()))
             if key in box_cache:
                 return box_cache[key]
             fm = 0.5 * (fl + fh)
@@ -1222,6 +1238,7 @@ def run_volt_var_analysis(fd, g0):
                         break
                 elif verified:
                     X = (np.maximum(X[0], Xn[0]), np.minimum(X[1], Xn[1]))
+                    eu_case.require(bool(np.all(X[0] <= X[1])), "empty VV trapping intersection")
                     break
                 else:
                     X = (np.minimum(X[0], Xn[0] - 5e-4), np.maximum(X[1], Xn[1] + 5e-4))
@@ -1343,7 +1360,7 @@ def run_volt_var_analysis(fd, g0):
     eu_case.require(w_906 > mp.mpf("253") and w_res < mp.mpf("1e-36"), "40-digit Volt-VAR fail witness failed")
     print(
         f"  [PROVED] Global [0,1]^55 EN 50160 (240.18 V) Autonomous Volt-VAR | [2.0022, 2.0023] kW/cust | "
-        f"th0={th0:.4f} | faces={len(cache_ok)} (0 splits) | cert=[{cert_lo:.6f}, {cert_hi:.6f}] V"
+        f"th0={th0:.4f} | faces={len(cache_ok)} (0 splits) | cert=[{_fmt_out_lo(cert_lo)}, {_fmt_out_hi(cert_hi)}] V"
     )
     print(
         f"  Unique global maximizer of 906A (collapsed 55->0 free in {max_906_steps} pure Lebourg face steps): "
@@ -1353,7 +1370,7 @@ def run_volt_var_analysis(fd, g0):
         f"  40-digit fail witness at 2.0023 kW/cust: 906A = {mp.nstr(w_906, 9)} V > 253 V (res={mp.nstr(w_res, 2)})"
     )
 
-    # 3C. Confirm 1-step closed-loop screen from A-only AND unique global maximizer at 2.0300 kW/cust (where 7-pat passes)
+    # 3C. Confirm 1-step closed-loop screen from A-only at 2.0300 kW/cust recovers f_star (where 7-pat passes)
     eval_203, _ = build_vv_certifier(2030.0)
     f_A = (ph_bus == 0).astype(float)
     _, _, dlA, dhA, thA, _ = eval_203(f_A, f_A)

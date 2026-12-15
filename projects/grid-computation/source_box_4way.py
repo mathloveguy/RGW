@@ -25,9 +25,8 @@ inside a 3-stage exact rational pruner before exact Q(omega) enclosure.
 Two parts:
   1. Independent adversarial audit:
        - 25,000 random 4-way boxes (75,000 da + 75,000 dphi/a + 75,000 dd = 225,000 derivatives);
-       - 2,000 random 4-way stress boxes checked against 100 interior points + all 4,096 vertices
-         for uniform/interior winners;
-       - 100 rational edge-case boxes verifying fix_4way_box & power_box_4way_bound vs all 4,096.
+       - 100 rational edge-case boxes (vs all 4,096 vertices + 5,000 interior points) plus
+         degenerate/fixed-source tie regression cases.
   2. Direct wall-time exact rational Q(omega) 5-method benchmark:
        all4096    all distinct (p, d, a, s) vertices (up to 4,096/box);
        mixed1728  6 mixed power x 8 resistance x 6 mixed mag x 6 mixed angle (up to 1,728/box);
@@ -356,7 +355,7 @@ def solve_lin1728(plo, phi, dlo, dhi, alo, ahi, slo, shi, limit):
     cands.sort(key=lambda x: x[0], reverse=True)
     best_lo, best_hi = F(0), F(0)
     for l_hi, _, pt, dv, av, r_tup in cands:
-        if l_hi <= best_lo:
+        if l_hi < best_lo:
             break
         lo, hi = enclose_4way(pt, dv, av, r_tup, stats, limit)
         if lo > best_lo:
@@ -391,7 +390,7 @@ def solve_pruned_4way(plo, phi, dlo, dhi, alo, ahi, slo, shi, limit, stop_on_vio
 
     cands = []
     for bh, _, pt, t in p_info:
-        if bh <= best_box_lo:
+        if bh < best_box_lo:
             break
         stats["corners_kept"] += 1
         das_triples = fix_4way_box(t, dlo, dhi, alo, ahi, slo, shi)
@@ -407,7 +406,7 @@ def solve_pruned_4way(plo, phi, dlo, dhi, alo, ahi, slo, shi, limit, stop_on_vio
     cands.sort(key=lambda x: x[0], reverse=True)
     best_lo, best_hi = F(0), F(0)
     for l_hi, _, pt, dv, av, rt in cands:
-        if l_hi <= best_lo:
+        if l_hi < best_lo:
             break
         lo, hi = enclose_4way(pt, dv, av, rt, stats, limit)
         if lo > best_lo:
@@ -584,7 +583,34 @@ def audit_4way_pruner():
         if not (float(lo_p) - 1e-10 <= max_all <= float(hi_p) + 1e-10):
             edge_viol += 1
     assert edge_viol == 0
-    print("  100 rational edge-case 4-way boxes (vs all 4,096 vertices + 5,000 interior points): 0 violations")
+    # 1C: Degenerate & fixed-source zero-power tie regression tests (exact bl == bh == best_box_lo cases)
+    reg_boxes = [
+        ((F(-100), F(0), F(0)), (F(0), F(1500), F(1500)),
+         (F("0.95"), F("0.95"), F("0.95")), (F("1.05"), F("1.05"), F("1.05")),
+         (F("1.01305"), F(1), F(1)), (F("1.01305"), F(1), F(1)),
+         (F("0.001"), F("0.001"), F("0.001")), (F("0.001"), F("0.001"), F("0.001"))),
+        ((F(0), F(0), F(0)), (F(0), F(1475), F(0)),
+         (F("0.95"), F("0.95"), F("0.95")), (F("1.05"), F("1.05"), F("1.05")),
+         (F("1.01305"), F(1), F(1)), (F("1.01305"), F(1), F(1)),
+         (F(0), F(0), F(0)), (F(0), F(0), F(0))),
+        ((F(0), F(0), F(0)), (F(0), F(0), F(0)),
+         (F("0.95"), F("0.95"), F("0.95")), (F("1.05"), F("1.05"), F("1.05")),
+         (F("1.02"), F("0.98"), F("0.98")), (F("1.02"), F("0.98"), F("0.98")),
+         (F(0), F(0), F(0)), (F(0), F(0), F(0))),
+        ((F(0), F(0), F(0)), (F(0), F(0), F(0)),
+         (F("0.95"), F("0.95"), F("0.95")), (F("1.05"), F("1.05"), F("1.05")),
+         (F("1.01"), F(1), F(1)), (F("1.01"), F(1), F(1)),
+         (F(0), F(0), F(0)), (F(0), F(0), F(0))),
+    ]
+    for rb in reg_boxes:
+        check_4way_inputs(*rb)
+        r_st, r_lo, r_hi, _ = solve_bruteforce(*rb, F(1), drop_uniform=False)
+        for stop_v in (False, True):
+            p_st, p_lo, p_hi, _ = solve_pruned_4way(*rb, F(1), stop_on_violation=stop_v)
+            assert p_st == r_st, f"regression verdict mismatch: {p_st} vs {r_st}"
+            if not stop_v:
+                assert ref.decimal(p_lo) == ref.decimal(r_lo) and ref.decimal(p_hi, up=True) == ref.decimal(r_hi, up=True)
+    print("  100 rational edge-case 4-way boxes (vs all 4,096 vertices + 5,000 interior points) + 4 tie regressions: 0 violations")
 
 
 # =============================================================================
@@ -694,8 +720,9 @@ def benchmark_4way(repeats):
                             for idx, (ro, mo) in enumerate(zip(ref_out, outs)):
                                 assert ro[0] == mo[0], f"{wname}[{idx}] {mname} verdict mismatch: {mo[0]} vs {ro[0]}"
                                 if mname != "verdict":
-                                    assert fmt10(ro[1]) == fmt10(mo[1]) and fmt10(ro[2]) == fmt10(mo[2]), (
-                                        f"{wname}[{idx}] {mname} bound mismatch: {fmt10(mo[1])}-{fmt10(mo[2])} vs {fmt10(ro[1])}-{fmt10(ro[2])}"
+                                    assert ref.decimal(ro[1]) == ref.decimal(mo[1]) and ref.decimal(ro[2], up=True) == ref.decimal(mo[2], up=True), (
+                                        f"{wname}[{idx}] {mname} outward 10-decimal mismatch: "
+                                        f"{ref.decimal(mo[1])}-{ref.decimal(mo[2], up=True)} vs {ref.decimal(ro[1])}-{ref.decimal(ro[2], up=True)}"
                                     )
                                 elif mo[0] == "VIOLATION":
                                     assert mo[1] > limit

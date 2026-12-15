@@ -404,13 +404,87 @@ def part_d_4way_eisenstein():
     S1_f = m1 + m2 * (-c12 / 2 + (s3 / 2) * s12) + m3 * (-c13 / 2 - (s3 / 2) * s13)
     T1_f = m2 * ((s3 / 2) * c12 + s12 / 2) + m3 * (-(s3 / 2) * c13 + s13 / 2)
     total += prove(
-        "D5: Exact radial S_j & tangential T_j expansion of w0 = sum mu_k r(s_k) u_k^2",
+        "D5: Exact radial S_1 & tangential T_1 expansion of w0 = sum mu_k r(s_k) u_k^2",
         z3.And(unit_r, z3.Or(S1_dir != S1_f, T1_dir != T1_f)),
     )
 
-    # D6 (negative control): 4-way uniform-magnitude elimination fails if |r(s)-1| reaches 0.45 (SAT)
+    # D5b: Exact radial S_j & tangential T_j expansion for phases 2 and 3 (cyclic symmetry check)
+    r2u2_r, r2u2_i = -c2 / 2 - s2 * s3 / 2, c2 * s3 / 2 - s2 / 2
+    S2_dir, T2_dir = w0r * r2u2_r + w0i * r2u2_i, -w0r * r2u2_i + w0i * r2u2_r
+    c23, s23 = c2 * c3 + s2 * s3v, s2 * c3 - c2 * s3v
+    c21, s21 = c2 * c1 + s2 * s1, s2 * c1 - c2 * s1
+    S2_f = m2 + m3 * (-c23 / 2 + (s3 / 2) * s23) + m1 * (-c21 / 2 - (s3 / 2) * s21)
+    T2_f = m3 * ((s3 / 2) * c23 + s23 / 2) + m1 * (-(s3 / 2) * c21 + s21 / 2)
+    r3u3_r, r3u3_i = -c3 / 2 + s3v * s3 / 2, -c3 * s3 / 2 - s3v / 2
+    S3_dir, T3_dir = w0r * r3u3_r + w0i * r3u3_i, -w0r * r3u3_i + w0i * r3u3_r
+    c31, s31 = c3 * c1 + s3v * s1, s3v * c1 - c3 * s1
+    c32, s32 = c3 * c2 + s3v * s2, s3v * c2 - c3 * s2
+    S3_f = m3 + m1 * (-c31 / 2 + (s3 / 2) * s31) + m2 * (-c32 / 2 - (s3 / 2) * s32)
+    T3_f = m1 * ((s3 / 2) * c31 + s31 / 2) + m2 * (-(s3 / 2) * c32 + s32 / 2)
     total += prove(
-        "D6: 4-way dev_s_4way fails if |r(s)-1| = 0.45 (SAT)",
+        "D5b: Exact radial S_j & tangential T_j for phases 2 and 3",
+        z3.And(unit_r, z3.Or(S2_dir != S2_f, T2_dir != T2_f, S3_dir != S3_f, T3_dir != T3_f)),
+    )
+
+    # D6: |sj|, |sk| <= 0.0057 => cos(Delta) > 0 and sin(Delta)^2 <= 1/400 (links Eisenstein box to D4)
+    sj, sk = z3.Reals("sj sk")
+    smax = Q(F("0.0057"))
+    denj, denk = 1 + 3 * sj * sj, 1 + 3 * sk * sk
+    cj_e, sj_e = (1 - 3 * sj * sj) / denj, (2 * s3 * sj) / denj
+    ck_e, sk_e = (1 - 3 * sk * sk) / denk, (2 * s3 * sk) / denk
+    c_del, s_del = cj_e * ck_e + sj_e * sk_e, sj_e * ck_e - cj_e * sk_e
+    total += prove(
+        "D6: |sj|,|sk|<=0.0057 => cos(Delta)>0 and sin(Delta)^2 <= 1/400",
+        z3.And(s3 * s3 == 3, s3 > 0, -smax <= sj, sj <= smax, -smax <= sk, sk <= smax,
+               z3.Or(c_del <= 0, s_del * s_del > Q(F(1, 400)))),
+    )
+
+    # D7: D4 domain implies q.a > 0 and q.a - q.b > 0 (outward sqrt(3) sign validity for g1, g2)
+    total += prove(
+        "D7: D4 domain => q.a > 0 and q.a - q.b > 0 (g1, g2 outward rounding signs)",
+        z3.And(s3 * s3 == 3, s3 > 0, cd * cd + sd * sd == 1, cd > 0, sd * sd <= Q(F(1, 400)),
+               z3.Or(x <= 0, x - y <= 0)),
+    )
+
+    # D8: arc_radius |r(s) - r(smid)|^2 <= max(endpoints) on [-0.0057, 0.0057]
+    slo, shi, sv = z3.Reals("slo shi sv")
+    smid = (slo + shi) / 2
+    def _norm2_diff(sA, sB):
+        dA, dB = 1 + 3 * sA * sA, 1 + 3 * sB * sB
+        cA, cB = (1 - 3 * sA * sA) / dA, (1 - 3 * sB * sB) / dB
+        return 2 - 2 * (cA * cB + 12 * sA * sB / (dA * dB))
+    total += prove(
+        "D8: arc_radius |r(s)-r(smid)|^2 <= max(endpoints) on [-0.0057, 0.0057]",
+        z3.And(-smax <= slo, slo <= sv, sv <= shi, shi <= smax,
+               _norm2_diff(sv, smid) > _norm2_diff(slo, smid),
+               _norm2_diff(sv, smid) > _norm2_diff(shi, smid)),
+    )
+
+    # D9: 4-corner dist2 <= 0.02^2 implies full interior box dist2 <= 0.02^2 and 0.98 <= a <= 1.02
+    alo, ahi, av = z3.Reals("alo ahi av")
+    def _dist2_as(aa, ss):
+        return (aa - 1) ** 2 + 12 * aa * ss * ss / (1 + 3 * ss * ss)
+    e2 = Q(F(1, 2500))
+    total += prove(
+        "D9: 4-corner |a*r(s)-1|^2<=0.02^2 => full interior box & 0.98<=a<=1.02",
+        z3.And(alo > 0, alo <= av, av <= ahi, slo <= sv, sv <= shi,
+               _dist2_as(alo, slo) <= e2, _dist2_as(alo, shi) <= e2,
+               _dist2_as(ahi, slo) <= e2, _dist2_as(ahi, shi) <= e2,
+               z3.Or(_dist2_as(av, sv) > e2, av < Q("0.98"), av > Q("1.02"))),
+    )
+
+    # D10: dmu/da = 1 - d*t/a^2 > 0 and mu = a + d*t/a > 0 across full domain
+    dk, tk = z3.Reals("dk tk")
+    total += prove(
+        "D10: dmu/da > 0 and mu > 0 on full 4-way domain",
+        z3.And(Q("0.98") <= av, av <= Q("1.02"), Q("0.95") <= dk, dk <= Q("1.05"),
+               Q("-0.0141") <= tk, tk <= Q("0.0141"),
+               z3.Or(1 - dk * tk / (av * av) <= 0, av + dk * tk / av <= 0)),
+    )
+
+    # D11 (negative control): 4-way uniform-magnitude elimination fails if |r(s)-1| reaches 0.45 (SAT)
+    total += prove(
+        "D11: 4-way dev_s_4way fails if |r(s)-1| = 0.45 (SAT)",
         Q(F(45, 100) + c * P / m) >= Q("1/2"),
         expect="sat",
     )
@@ -419,7 +493,7 @@ def part_d_4way_eisenstein():
 
 def main():
     t = part_a_pruner_audit() + part_b_source_asymmetry() + part_c_negative_controls() + part_d_4way_eisenstein()
-    print(f"\nAll 26 QF_NRA lemmas PROVED (UNSAT) and 4 negative controls SAT in {t:.1f} ms (Z3 {z3.get_version_string()}).")
+    print(f"\nAll 32 QF_NRA lemmas PROVED (UNSAT) and 4 negative controls SAT in {t:.1f} ms (Z3 {z3.get_version_string()}).")
 
 
 if __name__ == "__main__":
