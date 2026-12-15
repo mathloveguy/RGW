@@ -211,6 +211,22 @@ All five methods agree on every verdict, all four full-bound methods match to te
 
 Run `python3 projects/grid-computation/source_box_3way.py --repeat 5`.
 
+**Exact 4-way simultaneous `(power × resistance × source-magnitude × source-angle)` pruner (`source_box_4way.py` & `r3_z3.py` Part D).** Parameterizing each phase's source angle via the exact Eisenstein unit-circle rotation $r(s) = \frac{(1+2s-3s^2)+4s\omega}{1+3s^2} \in \mathbb Q(\omega)$ ($|r(s)| = 1$ identically, $\phi(s) = 2\arctan(\sqrt3\,s) \approx 198.48^\circ\,s$) keeps every complex source phasor $v_j = a_j r(s_j) u_j$ strictly inside $\mathbb Q(\omega)$ with zero trigonometric approximation and checks $|a_j r(s_j) - 1|^2 = (a_j-1)^2 + 12 a_j s_j^2/(1+3s_j^2) \le 0.02^2$ in exact rationals. Part D of [`r3_z3.py`](r3_z3.py) proves in exact Z3 5.5.0 `QF_NRA` algebra (26 lemmas UNSAT + 4 negative controls SAT in 61.5 ms total) that simultaneous magnitude-and-angle uncertainty still eliminates all three uniform vertex families ($|r(s)-1|\le 0.0201 \implies \text{dev}_{s,\text{4way}} = 0.0777 < 1/2$, reducing $8^4 = 4{,}096$ vertices to $6\times 8\times 6\times 6 = 1{,}728$ mixed vertices) and establishes the exact $\mathbb Q(\omega)$ radial ($S_j$) and tangential ($T_j$) leading derivatives for $w_0 = \sum_k \mu_k r(s_k) u_k^2$ (with zero $\sqrt3$ in $f_1, f_2$ and monotone sign-strict $f_1, f_2, g_1, g_2$ on $|\sin\Delta|\le 0.05$). Across 25,000 adversarial 4-way boxes (225,000 derivatives: $\partial/\partial a_j$, $a_j^{-1}\partial/\partial\phi_j$, $\partial/\partial d_j$) and 100 rational edge-case boxes against all 4,096 vertices + 5,000 interior points, **0 violations** occurred ($\max|\text{err}|/\text{bd} = 0.6699, 0.3774, 0.6497$). Direct wall-time 3-pass exact $\mathbb Q(\omega)$ benchmarking across 75 4-way boxes (100% verdict and 10-decimal agreement across all 5 methods, 0 retries):
+
+| Workload | Method | Vertices enclosed per box | Median time (ms) | Speed-up vs all 4,096 / mixed 1,728 |
+|---|---|---:|---:|---:|
+| `random_4way` (25 boxes, ±0.5% mag / ±0.40° angle, 1.5 V: 23 viol / 2 cert) | All 4,096 / Mixed 1,728 / Lin 1,728 | 3,358.7 / 1,520.6 / 24.8 | 11,523 / 5,231 / 1,497 | 1.00× / 2.20× / 7.70× |
+| | Pruned (coupled 4-way) | 5.52 | 282.7 | **40.77× / 18.51×** |
+| | Verdict | 3.08 | 274.2 | **42.02× / 19.08×** |
+| `near_1v_4way` (25 boxes within ±3% of 1 V, 11 viol / 14 cert) | All 4,096 / Mixed 1,728 / Lin 1,728 | 2,795.5 / 1,336.3 / 18.3 | 9,860 / 4,714 / 1,367 | 1.00× / 2.09× / 7.21× |
+| | Pruned (coupled 4-way) | 2.24 | 89.6 | **109.99× / 52.58×** |
+| | Verdict | 1.88 | 88.2 | **111.78× / 53.44×** |
+| `en50160_4way` (25 boxes, ±1.0% mag / ±0.97° angle, 3.0 V: 19 viol / 6 cert) | All 4,096 / Mixed 1,728 / Lin 1,728 | 3,850.2 / 1,658.9 / 20.7 | 13,224 / 5,707 / 1,616 | 1.00× / 2.32× / 8.18× |
+| | Pruned (coupled 4-way) | 13.08 | 869.8 | **15.20× / 6.56×** |
+| | Verdict | 4.48 | 839.7 | **15.75× / 6.80×** |
+
+Run `python3 projects/grid-computation/source_box_4way.py --repeat 3`.
+
 **Algebraic equality on unequal corners (exploratory check).** Parameterizing by neutral shift $n=x+i\sqrt3\,y$ and real multipliers $m_j=(z_j/D_j-1)/d_j$ with $D_j=u_j+n$ gives five polynomial equations over $\mathbb Q$ without $\sqrt3$, plus $|w|^2=k^2$. For fixed neutral ($\rho=0$), phases decouple into quadratics and SymPy's `minimal_polynomial(|w|^2)` decides unequal-resistance equality in ~18 ms. For $\rho=1$, an overdetermined `grevlex` Gröbner basis decides simple exact rational witnesses (1,770 W in 0.70 s; a three-distinct-power rational witness in 1.70 s), but stalls in pure-Python SymPy on generic unequal triples with distinct resistances.
 
-**Next test.** Independently review `source_asymmetry_check.py`, `r3_z3.py`, and `source_box_3way.py`, or extend coupled 3-way pruning to simultaneous source-angle boxes (`±1.1°`) and 4-way `(power × resistance × magnitude × angle)` boxes. For exact algebraic equality at moving-neutral unequal corners, test a compiled Gröbner/resultant backend or keep high-precision rational refinement for non-equality cases.
+**Next test.** Independently review `source_asymmetry_check.py`, `r3_z3.py`, `source_box_3way.py`, and `source_box_4way.py`. For exact algebraic equality at moving-neutral unequal corners, test a compiled Gröbner/resultant backend or keep high-precision rational refinement for non-equality cases.

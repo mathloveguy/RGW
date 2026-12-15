@@ -34,6 +34,19 @@ cylindrical algebraic decomposition (QF_NRA, zero floating point):
     C2. HHH elimination fails if derivative error reaches 0.48 > d_min/2 = 0.475.
     C3. Wrong cross-term sign (+1/2 instead of -1/2) in Re(conj(x) y) fails.
 
+  Part D — 4-way simultaneous (power x resistance x source-magnitude x source-angle) lemmas:
+    D1. Eisenstein unit-circle identity |r(s)|^2 == 1 in Q(omega), exact real/imag parts,
+        and exact domain distance |a*r(s) - 1|^2 == (a-1)^2 + 12*a*s^2/(1 + 3*s^2).
+    D2. Exact 4-way simultaneous uniform-magnitude elimination: for |a*r(s) - 1| <= 0.02,
+        |r(s) - 1|^2 <= (201/10000)^2 and dev_s_4way = 201/10000 + c*P/m < 1/2.
+    D3. Exact radial & tangential leading-derivative identities in Q(omega):
+        for q = x + y*w = r(s_j)*conj(r(s_k)), Re(q*w^2) == -x/2 + y, Re(q*w) == -x/2 - y/2,
+        -Im(q*w^2) == (sqrt(3)/2)*x, -Im(q*w) == -(sqrt(3)/2)*(x - y).
+    D4. Strict signs and monotonicities of f1, f2, g1, g2 over |sin(Delta)| <= 1/20, cos(Delta) > 0:
+        f1 < 0 (increasing), f2 < 0 (decreasing), g1 > 0 (increasing), g2 < 0 (increasing).
+    D5. Coupled 4-way radial/tangential S_j, T_j exact decomposition for w0 = sum_k mu_k r(s_k) u_k^2.
+    D6. 4-way negative control: dropping the |r(s) - 1| term fails if |r(s) - 1| reaches 0.45 (SAT).
+
 Run from the repository root:
     uv run --with z3-solver python3 projects/grid-computation/r3_z3.py
 """
@@ -299,9 +312,114 @@ def part_c_negative_controls():
     return total
 
 
+def part_d_4way_eisenstein():
+    print("\n=== Part D: Z3 QF_NRA Proofs for 4-Way Simultaneous (Power x Resistance x Mag x Angle) ===")
+    total = 0.0
+    q_p = F(141, 10000)
+    dmax = F(105, 100)
+    eps, rz = F(2, 100), F(7, 100)
+    m = 1 - eps - rz
+    alpha = (dmax + 3) * q_p / (m * m)
+    P = 1 / (1 - alpha)
+    c = 3 * dmax * q_p / m
+
+    # D1: Eisenstein unit-circle identity |r(s)|^2 == 1 and |a*r(s) - 1|^2 == (a-1)^2 + 12*a*s^2/(1+3*s^2)
+    s, a, s3 = z3.Reals("s a s3")
+    den = 1 + 3 * s * s
+    xa = (1 + 2 * s - 3 * s * s) / den
+    xb = (4 * s) / den
+    re_r = xa - xb / 2
+    im_r = xb * s3 / 2
+    norm2_r = re_r * re_r + im_r * im_r
+    dist2_r = (a * re_r - 1) ** 2 + (a * im_r) ** 2
+    dist2_formula = (a - 1) ** 2 + 12 * a * s * s / den
+    total += prove(
+        "D1: Eisenstein r(s) exact unit norm & |a*r(s)-1|^2 formula in Q(omega)",
+        z3.And(s3 * s3 == 3, z3.Or(norm2_r != 1, dist2_r != dist2_formula)),
+    )
+
+    # D2: Simultaneous 4-way uniform-magnitude elimination (|a*r(s)-1| <= 0.02 => |r(s)-1| <= 0.0201 & dev < 1/2)
+    # Using exact polynomial clearing of denominators (den = 1 + 3*s^2 > 0, a > 0):
+    # |a*r(s) - 1|^2 <= eps^2 and a >= 1 - eps => |r(s) - 1|^2 = 12*s^2/(1+3*s^2) <= (201/10000)^2
+    eps_phi = F(201, 10000)
+    dev_s_4way = eps_phi + c * P / m
+    total += prove(
+        "D2: 4-way simultaneous |r(s)-1| <= 0.0201 & dev_s_4way < 1/2 (kills uniform mag)",
+        z3.Or(
+            z3.And(
+                a > 0,
+                (a - 1) ** 2 * den + 12 * a * s * s <= Q(eps * eps) * den,
+                12 * s * s > Q(eps_phi * eps_phi) * den,
+            ),
+            Q(dev_s_4way) >= Q("1/2"),
+        ),
+    )
+
+    # D3: Exact Q(omega) formulas for f1, f2, g1, g2 on q = x + y*w = cos(dlt) + i*sin(dlt)
+    x, y = z3.Reals("x y")
+    cd = x - y / 2
+    sd = y * s3 / 2
+    f1 = -cd / 2 + (s3 / 2) * sd
+    f2 = -cd / 2 - (s3 / 2) * sd
+    g1 = (s3 / 2) * cd + sd / 2
+    g2 = -(s3 / 2) * cd + sd / 2
+    total += prove(
+        "D3: Exact Q(omega) identities for f1, f2, g1, g2 (zero sqrt(3) in f1, f2)",
+        z3.And(
+            s3 * s3 == 3,
+            z3.Or(
+                f1 != -x / 2 + y,
+                f2 != -x / 2 - y / 2,
+                g1 != (s3 / 2) * x,
+                g2 != -(s3 / 2) * (x - y),
+            ),
+        ),
+    )
+
+    # D4: Strict signs & derivative signs of f1, f2, g1, g2 on |sin(dlt)| <= 1/20, cos(dlt) > 0
+    c_d, s_d = z3.Reals("c_d s_d")
+    dom_d = z3.And(s3 * s3 == 3, s3 > 0, c_d * c_d + s_d * s_d == 1, c_d > 0, s_d * s_d <= Q(F(1, 400)))
+    f1_v = -c_d / 2 + (s3 / 2) * s_d
+    f2_v = -c_d / 2 - (s3 / 2) * s_d
+    g1_v = (s3 / 2) * c_d + s_d / 2
+    g2_v = -(s3 / 2) * c_d + s_d / 2
+    # Exact derivatives wrt Delta: f1'=g1 > 0, f2'=g2 < 0, g1'=-f1 > 0, g2'=-f2 > 0!
+    total += prove(
+        "D4: Strict signs & monotonicities of f1, f2, g1, g2 on |sin(Delta)| <= 0.05",
+        z3.And(dom_d, z3.Or(f1_v >= 0, f2_v >= 0, g1_v <= 0, g2_v >= 0)),
+    )
+
+    # D5: Exact algebraic decomposition of S_1 = Re(conj(w0)*r1*u1^2) and T_1 = Re(conj(w0)*i*r1*u1^2)
+    m1, m2, m3 = z3.Reals("m1 m2 m3")
+    c1, s1, c2, s2, c3, s3v = z3.Reals("c1 s1 c2 s2 c3 s3v")
+    unit_r = z3.And(s3 * s3 == 3, c1*c1 + s1*s1 == 1, c2*c2 + s2*s2 == 1, c3*c3 + s3v*s3v == 1)
+    # u1^2 = 1, u2^2 = -1/2 + i*s3/2, u3^2 = -1/2 - i*s3/2
+    w0r = m1 * c1 + m2 * (-c2 / 2 - s2 * s3 / 2) + m3 * (-c3 / 2 + s3v * s3 / 2)
+    w0i = m1 * s1 + m2 * (c2 * s3 / 2 - s2 / 2) + m3 * (-c3 * s3 / 2 - s3v / 2)
+    S1_dir = w0r * c1 + w0i * s1
+    T1_dir = -w0r * s1 + w0i * c1
+    # Delta_12 = phi1 - phi2 => cos = c1*c2 + s1*s2, sin = s1*c2 - c1*s2
+    c12, s12 = c1 * c2 + s1 * s2, s1 * c2 - c1 * s2
+    c13, s13 = c1 * c3 + s1 * s3v, s1 * c3 - c1 * s3v
+    S1_f = m1 + m2 * (-c12 / 2 + (s3 / 2) * s12) + m3 * (-c13 / 2 - (s3 / 2) * s13)
+    T1_f = m2 * ((s3 / 2) * c12 + s12 / 2) + m3 * (-(s3 / 2) * c13 + s13 / 2)
+    total += prove(
+        "D5: Exact radial S_j & tangential T_j expansion of w0 = sum mu_k r(s_k) u_k^2",
+        z3.And(unit_r, z3.Or(S1_dir != S1_f, T1_dir != T1_f)),
+    )
+
+    # D6 (negative control): 4-way uniform-magnitude elimination fails if |r(s)-1| reaches 0.45 (SAT)
+    total += prove(
+        "D6: 4-way dev_s_4way fails if |r(s)-1| = 0.45 (SAT)",
+        Q(F(45, 100) + c * P / m) >= Q("1/2"),
+        expect="sat",
+    )
+    return total
+
+
 def main():
-    t = part_a_pruner_audit() + part_b_source_asymmetry() + part_c_negative_controls()
-    print(f"\nAll 21 QF_NRA lemmas PROVED (UNSAT) and 3 negative controls SAT in {t:.1f} ms (Z3 {z3.get_version_string()}).")
+    t = part_a_pruner_audit() + part_b_source_asymmetry() + part_c_negative_controls() + part_d_4way_eisenstein()
+    print(f"\nAll 26 QF_NRA lemmas PROVED (UNSAT) and 4 negative controls SAT in {t:.1f} ms (Z3 {z3.get_version_string()}).")
 
 
 if __name__ == "__main__":
