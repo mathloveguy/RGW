@@ -50,8 +50,32 @@ In fact the left block can take **any three** later B15 requests, including repe
 - Otherwise the short sides sum to at most 1,481 + 1,481 + 1,405 = 4,367. Only item 143 is high enough to hit the defect. Put any copies first. Up to two copies fit entirely to its left. For three copies use x = 0, 1,015 and 2,303.
 - For the remaining cases start the three lanes contiguously at zero. If a vertical edge intersects the defect's x interval, shift the entire group right by 20 when slack is at least 40, or by the whole slack when it is 24–39. The movement clears that edge. The shortest side in the batch is 195, so no other edge enters the defect. All gaps are zero or at least 20 and the first two copies of item 143 still clear the defect.
 
+## Online cutting, positive kerf, and closing inventory across all 30 batches
+
+The constructions above assume zero kerf, known future orders (clairvoyant slot reservation), and raw integer plate counts with no closing inventory credit. [`online_horizon.py`](online_horizon.py) relaxes all three across the 30 official ROADEF/EURO 2018 batches:
+
+- **Positive kerf (`k = 0, 1, 2, 3, 5 mm`).** Unlike the exact-fit synthetic example in [R6](KERF.md), R11's 72,636 gaining two-panel reorder pairs (`B11, B15, X2, X9`) and R14's 6,749 five-order B15 returns are robust to 1–3 mm kerfs (`72,636 / 72,606 / 72,791` pairs; `6,755 / 6,792 / 6,908` B15 returns) and drop only 2.1% at 5 mm (`71,086` pairs, `6,821` B15 returns). However, the **three-vertical-lane left-block layout** on B15 plate 24 (`4,391 − 4,367 = 24 mm` slack) **fails the 20 mm minimum trim rule from `k = 2 mm` onward** (`waste = 24 − 4k = 16 mm`; flush slack `24 − 3k = 18 mm`). Vertically stacking the two `1,481 × 1,586` late panels inside the left block rescues all 6,749 cases through `k = 9 mm` (`top_waste = 38 − 2k = 20 mm`), failing only at `k = 10 mm`.
+- **Closing inventory removes the K = 3–5 expiry illusion on B15.** Over 400 paired non-clairvoyant random order sequences drawn from B15's own parts (`1,021 mm = 0.170` plate-equivalents gained on plate 23) with expiry after `E = 2` orders, raw plates saved reproduces the R11/R14 sawtooth (`+0.438` at `K=1`, `+0.460` at `K=2`, `0.000` at `K=3–5`, returning to `+0.220 / +0.135 / +0.117` at `K=10/20/50` under single-axis lanes; `+0.522` at `K=2`, `0.000` at `K=3–5`, `+0.090 / +0.062 / +0.077` at `K=10/20/50` under 2-stage shelves). Crediting closing usable strip area (`net glass = fresh plates − closing usable area / (W·H)`) eliminates the oscillation: net glass drops once at expiry (`0.161 → 0.112` lanes; `0.160 → 0.070` shelves) by the unused strip discarded from plate 23, then stays conserved through `K = 50` (`0.106` lanes; `0.074` shelves; `0.130 / 0.166` without expiry), proving the `K = 3–5` tie is an integer boundary artifact while early-banked space on plate 24 persists permanently.
+- **How much of ROADEF's 2.400-plate 1-hour gain (`14,401 mm` across 27 batches) converts into fewer fresh plates?** Over 200 common-random-number trials per batch through `K = 50` online orders:
+
+| Cutting rule & kerf | Remnant shelf-life `E` | K = 50 fresh plates saved (± SE) | Net glass saved (± SE) | Share of 2.400 plate-eq |
+|---|---|---:|---:|---:|
+| Single-axis lanes (`0 mm`) | `E = 0` | `0.000 ± 0.000` | `0.000 ± 0.000` | 0.0% |
+| | `E = 1` | `+0.160 ± 0.026` | `+0.182 ± 0.011` | 7.6% |
+| | `E = 2` | `+0.320 ± 0.035` | `+0.341 ± 0.014` | 14.2% |
+| | `E = 5` | `+0.925 ± 0.066` | `+0.795 ± 0.024` | 33.1% |
+| | `E = 10` | `+1.840 ± 0.096` | `+1.883 ± 0.029` | 78.5% |
+| | `E = ∞` (no expiry) | `+1.985 ± 0.100` | `+1.823 ± 0.025` | 76.0% |
+| 2-stage guillotine shelves (`0 mm`) | `E = 2` | `+0.305 ± 0.045` | `+0.189 ± 0.011` | 7.9% |
+| | `E = 5` | `+0.695 ± 0.059` | `+0.460 ± 0.016` | 19.2% |
+| | `E = 10` | `+1.425 ± 0.082` | `+1.097 ± 0.021` | 45.7% |
+| | `E = ∞` (no expiry) | `+2.665 ± 0.111` | `+2.277 ± 0.022` | 94.9% |
+| 2-stage guillotine shelves (`3 mm`) | `E = 2` / `E = ∞` | `+0.280` / `+2.655` | `+0.188` / `+2.295` | 7.8% / 95.6% |
+
+Two-stage shelf packing creates an operational trade-off: because it packs more panels per unit width into the narrower 3-minute strip, more of the 1-hour extra width expires unused under short remnant shelf-lives (`E = 1–10`, converting 4–46% vs 8–79% for single-axis lanes), whereas without expiry it captures **95%** (`2.28–2.30` of `2.400` plate-equivalents, even at 3 mm kerf) while single-axis lanes lose 24% to unretained offcuts above shorter panels. (The raw `+2.67` plates at `E = ∞` includes `+0.39` plate-equivalents of higher closing stock sitting on the extra fresh plates opened by the 3-minute plan; subtracting closing stock restores the physical `≤ 2.400` conservation bound.)
+
 ## Reproduce and challenge
 
-With the [official archives and score page](GLASS.md#reproduce), run `python3 projects/material-yield/horizon.py dataset_B.zip dataset_X.zip finalResults.php` after [R11](REORDERS.md). The script reuses its placement test, checks the four-slot constructions, partitions the B15 pairs and verifies the dimensions needed in the block argument. These are AI calculations and geometric arguments. No actual order, shop procedure or change in purchasing has been observed.
+With the [official archives and score page](GLASS.md#reproduce), run `python3 projects/material-yield/horizon.py dataset_B.zip dataset_X.zip finalResults.php` after [R11](REORDERS.md), and `python3 projects/material-yield/online_horizon.py dataset_B.zip dataset_X.zip finalResults.php` for the kerf, online trajectory, and 30-batch conversion checks. These are AI calculations, Monte Carlo simulations on batch item distributions, and geometric arguments. No actual order, shop procedure or change in purchasing has been observed.
 
-**Next evidence.** Determine which residual blocks a shop retains and can rotate or cut across, whether the next plate remains usable and when new orders become known. Test the first remaining obstruction under that policy and compare the same closing inventory value.
+**Next evidence.** Measure actual shop remnant shelf-life (`E` orders or days before expiry), glass grade compatibility across batches, and whether real shop cutting software retains 2-stage shelf offcuts or only full-height strips.
