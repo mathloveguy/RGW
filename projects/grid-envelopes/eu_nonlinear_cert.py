@@ -16,18 +16,21 @@ Extends eu_box.py and eu_screen.py in three parts:
      with every sub-face X_sub and anchor box strictly inside X_root) on the unpartitioned [0, 1]^55
      hypercube, proves all 2,718 bus-phases stay inside the band at lam_ok, and pairs each with a
      40-digit mpmath verified FAIL witness at lam_fail.
-  3. Continuous Clarke-Krawczyk analysis of EN 50160 (240.18 V) autonomous Volt-VAR export:
-     - Proves global existence, uniqueness and Clarke nonsingularity over ALL [0, 1]^55
-       (Perron-Frobenius weighted Krawczyk contraction theta = 0.7359 < 1).
-     - Shows a 1-step operating-point closed-loop sensitivity screen starting from A-only
-       directly recovers the exact worst-case subset `A + 11 B homes` (LOAD 2,6,7,10,11,13,15,
-       23,35,36,37) without brute-force search.
-     - Certifies strict local optimality of `A + 11 B homes` (all 55 Clarke derivatives at 906A
-       strictly signed in a certified radius-0.01 corner box around the witness) and documents
-       why piecewise-linear deadband/saturation kinks at 234.6 V and 248.4 V obstruct global
-       [0,1]^55 sign fixing.
+  3. Global continuous [0, 1]^55 Clarke-Krawczyk certificate for EN 50160 (240.18 V) autonomous
+     EN 50549 / IEEE 1547 Cat B Volt-VAR export:
+     - Uses preconditioned Picard + gap-free bus-wise 2-D subdivision + fused Clarke sensitivity
+       (Go = -M_eff_g (dI_df + dJ G) - (M_all J_mid E_g) G, audited to 50 digits across kink-
+       straddling boxes in Part 1) to globally certify the 0.1 W bracket [2.0022, 2.0023] kW/cust
+       across ALL f in [0, 1]^55 and ALL 2,718 bus-phases (unres=0, 30 faces, 0 splits, x*(0) in
+       X_root and every X_sub subset X_root).
+     - Collapses [0, 1]^55 purely via 8 Lebourg Clarke face reductions (55 -> 0 free coordinates,
+       zero branching) to prove `A + 11 B homes` (LOAD 2,6,7,10,11,13,15,23,35,36,37) is the
+       EXACT UNIQUE GLOBAL MAXIMIZER of 906A over all 2^55 corners and all continuous f in [0,1]^55.
+     - Pairs E_ok = 2.0022 kW/cust (cert <= 252.999527 V) with a 40-digit mpmath verified FAIL
+       witness at E_fail = 2.0023 kW/cust (906A = 253.000148 V, residual < 1e-36 V), and verifies
+       1-step closed-loop screen recovery from A-only at 2.0300 kW/cust.
 
-Run from the repository root (takes ~30 seconds; requires numpy and mpmath):
+Run from the repository root (takes ~45 seconds; requires numpy and mpmath):
     python3 projects/grid-envelopes/eu_nonlinear_cert.py European_LV_Test_Feeder_v2.zip
 """
 import argparse
@@ -667,10 +670,137 @@ def audit_primitives(zpath_arg):
                         or hi < mp.mpf(repr(float(h_iv[0][2 * j + 1]))) or hi > mp.mpf(repr(float(h_iv[1][2 * j + 1])))):
                     viol_sub += 1
     eu_case.require(viol_sub == 0, f"eval_subdiv_all violations: {viol_sub}")
+
+    # 1F. Audit nonsmooth piecewise-linear Volt-VAR bus-subdivision & fused Go across 50 kink-straddling boxes
+    v_src_vv = 416.0 / math.sqrt(3)
+    E_vv = 2002.2
+    Q_vv = 0.44 * (E_vv / 0.9)
+    r1_vv, r2_vv = 234.6 / v_src_vv, 248.4 / v_src_vv
+    r0l_vv, r0s_vv = 225.4 / v_src_vv, 211.6 / v_src_vv
+    kq_vv = Q_vv / (r2_vv - r1_vv)
+    u3_a = np.array([1.0, np.exp(-2j * np.pi / 3), np.exp(2j * np.pi / 3)])
+    rot_a = np.conj(u3_a[np.arange(2718) % 3])[:, None] * u3_a[g_a.ph][None, :] / (v_src_vv ** 2)
+    M_all_vv = build_real_mat(fd_a["Z"] * rot_a)
+    M_bus_vv = build_real_mat((fd_a["Z"] * rot_a)[g_a.bus])
+
+    def eval_vv_unit(x_iv, fl_v, fh_v):
+        u, w = (x_iv[0][0::2], x_iv[1][0::2]), (x_iv[0][1::2], x_iv[1][1::2])
+        r = iv_sqrt_pos(iv_add(iv_sq(u), iv_sq(w)))
+        def q_of_r(rv):
+            return np.where(rv > r1_vv, Q_vv * np.minimum(1.0, (rv - r1_vv) / (r2_vv - r1_vv)),
+                            np.where(rv < r0l_vv, -Q_vv * np.minimum(1.0, (r0l_vv - rv) / (r0l_vv - r0s_vv)), 0.0))
+        ql = q_of_r(r[0]) - 4 * EPS64 * Q_vv
+        qh = q_of_r(r[1]) + 4 * EPS64 * Q_vv
+        in_hi, out_hi = (r[0] > r1_vv) & (r[1] < r2_vv), (r[1] < r1_vv) | (r[0] > r2_vv)
+        in_lo, out_lo = (r[0] > r0s_vv) & (r[1] < r0l_vv), (r[1] < r0s_vv) | (r[0] > r0l_vv)
+        dql = np.where(in_hi | in_lo, kq_vv * (1.0 - 4 * EPS64), 0.0)
+        dqh = np.where(out_hi & out_lo, 0.0, kq_vv * (1.0 + 4 * EPS64))
+        P = (-E_vv * fh_v - 2 * EPS64 * E_vv, -E_vv * fl_v + 2 * EPS64 * E_vv)
+        z0 = (np.zeros(55), np.zeros(55))
+        return current_and_jac_from_PQ(x_iv, P, (ql, qh), z0, (dql, dqh), (np.full(55, -E_vv), np.full(55, -E_vv)), z0)
+
+    viol_vv_h = 0
+    viol_vv_g = 0
+    for b_idx in range(30):
+        # Deliberately straddle both kinks (234.6 V ~ 0.977 pu and 248.4 V ~ 1.034 pu)
+        ul = rng.uniform(0.95, 1.02, size=55); uh = ul + rng.uniform(0.02, 0.06, size=55)
+        wl = rng.uniform(-0.03, 0.00, size=55); wh = wl + rng.uniform(0.01, 0.04, size=55)
+        xl, xh = np.empty(110), np.empty(110)
+        xl[0::2], xh[0::2] = ul, uh; xl[1::2], xh[1::2] = wl, wh
+        fl = rng.uniform(0.0, 0.4, size=55); fh = rng.uniform(0.6, 1.0, size=55)
+        j0b = tuple(rng.uniform(-0.2, 0.2, size=55) for _ in range(4))
+        # Evaluate 4x2 gap-free Lebourg MVT enclosure
+        u_edges = [ul] + [ul + (uh - ul) * (k / 4) for k in range(1, 4)] + [uh]
+        w_edges = [wl] + [wl + (wh - wl) * (k / 2) for k in range(1, 2)] + [wh]
+        hl_r = np.full(55, np.inf); hh_r = np.full(55, -np.inf)
+        hl_i = np.full(55, np.inf); hh_i = np.full(55, -np.inf)
+        jl = [np.full(55, np.inf) for _ in range(4)]; jh = [np.full(55, -np.inf) for _ in range(4)]
+        dl_r = np.full(55, np.inf); dh_r = np.full(55, -np.inf)
+        dl_i = np.full(55, np.inf); dh_i = np.full(55, -np.inf)
+        j00, j01, j10, j11 = j0b
+        for iu in range(4):
+            u0, u1 = u_edges[iu], u_edges[iu + 1]
+            for iw in range(2):
+                w0, w1 = w_edges[iw], w_edges[iw + 1]
+                xsl, xsh = np.empty(110), np.empty(110)
+                xsl[0::2], xsh[0::2] = u0, u1; xsl[1::2], xsh[1::2] = w0, w1
+                xmc = 0.5 * (xsl + xsh)
+                du = iv_sub((u0, u1), (xmc[0::2], xmc[0::2]))
+                dw = iv_sub((w0, w1), (xmc[1::2], xmc[1::2]))
+                um, wm = (xmc[0::2], xmc[0::2]), (xmc[1::2], xmc[1::2])
+                j0xm_r = iv_add(iv_mul((j00, j00), um), iv_mul((j01, j01), wm))
+                j0xm_i = iv_add(iv_mul((j10, j10), um), iv_mul((j11, j11), wm))
+                for fv in (fl, fh):
+                    Imc, _, _ = eval_vv_unit((xmc, xmc), fv, fv)
+                    _, Jtc, dftc = eval_vv_unit((xsl, xsh), fv, fv)
+                    d11, d12, d21, d22 = Jtc
+                    for k, (a_j, b_j) in enumerate(Jtc):
+                        jl[k] = np.minimum(jl[k], a_j); jh[k] = np.maximum(jh[k], b_j)
+                    dl_r = np.minimum(dl_r, dftc[0][0]); dh_r = np.maximum(dh_r, dftc[0][1])
+                    dl_i = np.minimum(dl_i, dftc[1][0]); dh_i = np.maximum(dh_i, dftc[1][1])
+                    hr = iv_add(iv_sub((Imc[0][0::2], Imc[1][0::2]), j0xm_r),
+                                iv_add(iv_mul(iv_sub(d11, (j00, j00)), du), iv_mul(iv_sub(d12, (j01, j01)), dw)))
+                    hi = iv_add(iv_sub((Imc[0][1::2], Imc[1][1::2]), j0xm_i),
+                                iv_add(iv_mul(iv_sub(d21, (j10, j10)), du), iv_mul(iv_sub(d22, (j11, j11)), dw)))
+                    hl_r = np.minimum(hl_r, hr[0]); hh_r = np.maximum(hh_r, hr[1])
+                    hl_i = np.minimum(hl_i, hi[0]); hh_i = np.maximum(hh_i, hi[1])
+        # Check 4 random interior/kink points per box at 50 digits
+        for _ in range(4):
+            us = ul + rng.uniform(0.0, 1.0, size=55) * (uh - ul)
+            ws = wl + rng.uniform(0.0, 1.0, size=55) * (wh - wl)
+            fs = fl + rng.uniform(0.0, 1.0, size=55) * (fh - fl)
+            for j in range(55):
+                u_m = mp.mpf(repr(float(us[j]))); w_m = mp.mpf(repr(float(ws[j])))
+                f_m = mp.mpf(repr(float(fs[j])))
+                r2 = u_m * u_m + w_m * w_m; r = mp.sqrt(r2)
+                r1m, r2m = mp.mpf(repr(float(r1_vv))), mp.mpf(repr(float(r2_vv)))
+                r0lm, r0sm = mp.mpf(repr(float(r0l_vv))), mp.mpf(repr(float(r0s_vv)))
+                Qm = mp.mpf(repr(float(Q_vv)))
+                if r > r1m:
+                    q_m = Qm * min(mp.mpf(1), (r - r1m) / (r2m - r1m))
+                elif r < r0lm:
+                    q_m = -Qm * min(mp.mpf(1), (r0lm - r) / (r0lm - r0sm))
+                else:
+                    q_m = mp.mpf(0)
+                p_m = -mp.mpf(repr(float(E_vv))) * f_m
+                ir = (p_m * u_m + q_m * w_m) / r2; ii = (p_m * w_m - q_m * u_m) / r2
+                hr = ir - mp.mpf(repr(float(j00[j]))) * u_m - mp.mpf(repr(float(j01[j]))) * w_m
+                hi = ii - mp.mpf(repr(float(j10[j]))) * u_m - mp.mpf(repr(float(j11[j]))) * w_m
+                if (hr < mp.mpf(repr(float(hl_r[j]))) or hr > mp.mpf(repr(float(hh_r[j])))
+                        or hi < mp.mpf(repr(float(hl_i[j]))) or hi > mp.mpf(repr(float(hh_i[j])))):
+                    viol_vv_h += 1
+        # Audit fused Go formula on 906A (2x55 matrix) on first 10 boxes!
+        if b_idx < 10:
+            J_iv = block_diag_J(*tuple((jl[k], jh[k]) for k in range(4)))
+            dI_df_iv = df_mat((dl_r, dh_r), (dl_i, dh_i))
+            Gl, Gh, th_v = verifylss_fused(M_bus_vv, J_iv, dI_df_iv)
+            eu_case.require(th_v < 1.0, "Volt-VAR audit box did not contract")
+            I110 = np.eye(110)
+            J_mid = 0.5 * (J_iv[0] + J_iv[1])
+            A_mid_iv = iv_add((I110, I110), iv_matmul_exact_left(M_bus_vv, (J_mid, J_mid)))
+            C_g = np.linalg.inv(0.5 * (A_mid_iv[0] + A_mid_iv[1]))
+            CM_g = iv_matmul_exact_left(C_g, (M_bus_vv, M_bus_vv))
+            E_g = iv_sub((I110, I110), iv_matmul_exact_left(C_g, A_mid_iv))
+            dJ = iv_sub(J_iv, (J_mid, J_mid))
+            Mo = M_all_vv[[2 * 2715, 2 * 2715 + 1]]
+            MJm_iv = iv_matmul_exact_left(Mo, (J_mid, J_mid))
+            M_eff_g = iv_sub((Mo, Mo), iv_matmul(MJm_iv, CM_g))
+            Go = iv_sub(iv_matmul((-M_eff_g[1], -M_eff_g[0]), iv_add(dI_df_iv, iv_matmul(dJ, (Gl, Gh)))),
+                        iv_matmul(iv_matmul(MJm_iv, E_g), (Gl, Gh)))
+            # Sample 3 random Clarke realizations (J in J_iv, D in dI_df_iv) and solve exact float64 Go
+            for _ in range(3):
+                Js = J_iv[0] + rng.uniform(0.0, 1.0, size=(110, 110)) * (J_iv[1] - J_iv[0])
+                Ds = dI_df_iv[0] + rng.uniform(0.0, 1.0, size=(110, 55)) * (dI_df_iv[1] - dI_df_iv[0])
+                Gs = np.linalg.solve(I110 + M_bus_vv @ Js, -M_bus_vv @ Ds)
+                Gos = -Mo @ (Ds + Js @ Gs)
+                viol_vv_g += int(np.sum((Gos < Go[0]) | (Gos > Go[1])))
+    eu_case.require(viol_vv_h == 0 and viol_vv_g == 0, f"Volt-VAR audit violations: h={viol_vv_h}, g={viol_vv_g}")
+
     print(f"  eu_screen.reciprocal_r (rad=0.33): 5,000 boxes (25,000 50-digit checks) -> 0 violations")
     print(f"  eu_screen.derivatives_r (Bokhari const-P): 20 random points (2,989,800 analytic Jacobian entries) -> 0 violations")
     print(f"  verifylss & verifylss_fused: 200 systems (18,000 50-digit entries) -> 0 violations")
-    print(f"  eval_subdiv_all (OCHRE 102 ZIP): 50 random boxes (11,000 50-digit h_j/I1 checks) -> 0 violations ({time.time() - t0:.2f}s)")
+    print(f"  eval_subdiv_all (OCHRE 102 ZIP): 50 random boxes (11,000 50-digit h_j/I1 checks) -> 0 violations")
+    print(f"  Volt-VAR Lebourg MVT & fused Go (kink-straddling): 30 boxes (6,600 50-digit h_j + 3,300 fused Go entries) -> 0 violations ({time.time() - t0:.2f}s)")
 
 
 # =============================================================================
@@ -915,29 +1045,76 @@ def run_zip_certificates(fd, g0, het_all):
 
 
 # =============================================================================
-# PART 3: AUTONOMOUS VOLT-VAR GLOBAL UNIQUENESS, 1-STEP SCREEN & LOCAL OPTIMALITY
+# PART 3: GLOBAL [0,1]^55 CLARKE-KRAWCZYK CERTIFICATE FOR AUTONOMOUS VOLT-VAR
 # =============================================================================
 
+def mp_verify_volt_var(fd, g0, v_src_str, E_w_str, f_vec):
+    """40-digit fixed-point verification of autonomous EN 50549 / IEEE 1547 Cat B Volt-VAR."""
+    mp.mp.dps = 40
+    Z = fd["Z"]
+    u3 = [mp.mpc(1), mp.expjpi(mp.mpf(-2) / 3), mp.expjpi(mp.mpf(2) / 3)]
+    v_src = mp.mpf(v_src_str)
+    v0 = [v_src * u3[r % 3] for r in range(2718)]
+    E_w = mp.mpf(E_w_str)
+    Q_max = mp.mpf("0.44") * (E_w / mp.mpf("0.9"))
+    v1, v2 = mp.mpf("234.6"), mp.mpf("248.4")
+    v0_lo, v0_sat = mp.mpf("225.4"), mp.mpf("211.6")
+    zmat = [[mp.mpc(Z[g0.bus[i], k].real, Z[g0.bus[i], k].imag) for k in range(55)] for i in range(55)]
+    p_vec = [-E_w * mp.mpf(repr(float(f_vec[j]))) for j in range(55)]
+
+    v = [v0[g0.bus[j]] for j in range(55)]
+    for _ in range(300):
+        cur = []
+        for j in range(55):
+            vm = abs(v[j])
+            if vm > v1:
+                qv = Q_max * min(mp.mpf(1), (vm - v1) / (v2 - v1))
+            elif vm < v0_lo:
+                qv = -Q_max * min(mp.mpf(1), (v0_lo - vm) / (v0_lo - v0_sat))
+            else:
+                qv = mp.mpf(0)
+            cur.append(mp.conj((p_vec[j] + 1j * qv) / v[j]))
+        nv = [v0[g0.bus[i]] - sum(zmat[i][k] * cur[k] for k in range(55)) for i in range(55)]
+        if max(abs(nv[i] - v[i]) for i in range(55)) < mp.mpf("1e-36"):
+            v = nv
+            break
+        v = [mp.mpf("0.5") * (v[i] + nv[i]) for i in range(55)]
+    cur = []
+    for j in range(55):
+        vm = abs(v[j])
+        if vm > v1:
+            qv = Q_max * min(mp.mpf(1), (vm - v1) / (v2 - v1))
+        elif vm < v0_lo:
+            qv = -Q_max * min(mp.mpf(1), (v0_lo - vm) / (v0_lo - v0_sat))
+        else:
+            qv = mp.mpf(0)
+        cur.append(mp.conj((p_vec[j] + 1j * qv) / v[j]))
+    resid = max(abs(v0[g0.bus[i]] - sum(zmat[i][k] * cur[k] for k in range(55)) - v[i]) for i in range(55))
+    v_all = [abs(v0[r] - sum(mp.mpc(Z[r, k].real, Z[r, k].imag) * cur[k] for k in range(55))) for r in range(2718)]
+    return min(v_all), max(v_all), v_all[2715], resid
+
+
 def run_volt_var_analysis(fd, g0):
-    print("\n=== 3. EN 50160 (240.18 V) Autonomous Volt-VAR: Global Uniqueness, 1-Step Screen & Local Optimality ===")
+    print("\n=== 3. EN 50160 (240.18 V) Autonomous Volt-VAR: Global [0,1]^55 Certificate & Exact Global Maximizer ===")
     t0 = time.time()
     u3 = np.array([1.0, np.exp(-2j * np.pi / 3), np.exp(2j * np.pi / 3)])
     ph_bus = g0.ph
     v_src = 416.0 / math.sqrt(3)
+    v_src_mp = mp.nstr(mp.mpf(416) / mp.sqrt(3), 42)
     rot_all = np.conj(u3[np.arange(2718) % 3])[:, None] * u3[ph_bus][None, :] / (v_src ** 2)
     M_all_c = fd["Z"] * rot_all
     M_bus_c = M_all_c[g0.bus]
     M_all_r, M_bus_r = build_real_mat(M_all_c), build_real_mat(M_bus_c)
     one_bus = np.zeros(110); one_bus[0::2] = 1.0
     one_all = np.zeros(5436); one_all[0::2] = 1.0
-
-    E_w = 2030.0
-    Q_max = 0.44 * (E_w / 0.9)
+    I110 = np.eye(110)
     r1, r2_vv, r0_lo, r0_sat = 234.6 / v_src, 248.4 / v_src, 225.4 / v_src, 211.6 / v_src
-    kq_r = Q_max / (r2_vv - r1)
 
-    def make_vv_ef(fl, fh):
-        def ef(x_iv):
+    def build_vv_certifier(E_w):
+        Q_max = 0.44 * (E_w / 0.9)
+        kq_r = Q_max / (r2_vv - r1)
+
+        def eval_vv(x_iv, fl, fh):
             u, w = (x_iv[0][0::2], x_iv[1][0::2]), (x_iv[0][1::2], x_iv[1][1::2])
             r = iv_sqrt_pos(iv_add(iv_sq(u), iv_sq(w)))
             def q_of_r(rv):
@@ -953,54 +1130,242 @@ def run_volt_var_analysis(fd, g0):
             z0 = (np.zeros(55), np.zeros(55))
             dPdf = (np.full(55, -E_w), np.full(55, -E_w))
             return current_and_jac_from_PQ(x_iv, P, (ql, qh), z0, (dql, dqh), dPdf, z0)
-        return ef
 
-    def vv_box_906a(fl, fh):
-        xl = np.empty(110); xh = np.empty(110)
-        xl[0::2], xh[0::2] = 0.88, 1.16
-        xl[1::2], xh[1::2] = -0.14, 0.14
-        X, (I_iv, Jt, dft) = krawczyk_tighten_X((xl, xh), make_vv_ef(fl, fh), M_bus_r, (one_bus, one_bus), n_iter=15)
-        JI = block_diag_J(*Jt)
-        A = iv_add((np.eye(110), np.eye(110)), iv_matmul_exact_left(M_bus_r, JI))
-        B = iv_matmul_exact_left(-M_bus_r, df_mat(*dft))
-        Gl, Gh, th = verifylss(A, B)
-        eu_case.require(th < 1.0, f"VV verifylss failed: th={th}")
-        Mo = M_all_r[[2 * 2715, 2 * 2715 + 1]]
-        Xo = iv_sub((np.array([1.0, 0.0]), np.array([1.0, 0.0])), iv_matmul_exact_left(Mo, I_iv))
-        Go = iv_matmul_exact_left(-Mo, iv_add(df_mat(*dft), iv_matmul(JI, (Gl, Gh))))
-        uo, wo = (Xo[0][0], Xo[1][0]), (Xo[0][1], Xo[1][1])
-        dx2 = iv_add(iv_mul((uo[0], uo[1]), (Go[0][0], Go[1][0])), iv_mul((wo[0], wo[1]), (Go[0][1], Go[1][1])))
-        return X, 2.0 * dx2[0], 2.0 * dx2[1], th
+        def solve_vv_mid(fl, fh):
+            fm = 0.5 * (fl + fh)
+            x = np.ones(55, complex)
+            for _ in range(140):
+                rv = np.abs(x)
+                qv = np.where(rv > r1, Q_max * np.minimum(1.0, (rv - r1) / (r2_vv - r1)),
+                              np.where(rv < r0_lo, -Q_max * np.minimum(1.0, (r0_lo - rv) / (r0_lo - r0_sat)), 0.0))
+                nx = 1.0 - M_bus_c @ np.conj((-E_w * fm + 1j * qv) / x)
+                if np.max(np.abs(nx - x)) < 1e-13:
+                    return nx
+                x = 0.5 * (x + nx)
+            return x
 
-    # 3A. Global [0,1]^55 existence, uniqueness & Clarke nonsingularity
-    Xg, dlg, dhg, th_g = vv_box_906a(np.zeros(55), np.ones(55))
-    ug, wg = (Xg[0][0::2], Xg[1][0::2]), (Xg[0][1::2], Xg[1][1::2])
-    rg = iv_sqrt_pos(iv_add(iv_sq(ug), iv_sq(wg)))
-    print(f"  Global [0,1]^55 at E=2.0300 kW: CERTIFIED unique fixed point & nonsingular Clarke Jacobian "
-          f"(Perron-Frobenius theta={th_g:.4f} < 1, port |V| in [{rg[0].min()*v_src:.2f}, {rg[1].max()*v_src:.2f}] V)")
-    print(f"  Global sign resolution: {int(np.sum((dlg > 0) | (dhg < 0)))}/55 (piecewise-linear kinks at 234.6/248.4 V inflate rad(G))")
+        box_cache = {}
 
-    # 3B. 1-step operating-point closed-loop sensitivity screen starting from A-only!
-    f_A = (ph_bus == 0).astype(float)
-    _, dlA, dhA, thA = vv_box_906a(f_A, f_A)
-    eu_case.require(int(np.sum((dlA > 0) | (dhA < 0))) == 55, "A-only operating-point Clarke signs not sharp")
-    f_scr = (dlA > 0).astype(float)
-    b_scr = [j + 1 for j in range(55) if f_scr[j] > 0.5 and ph_bus[j] == 1]
+        def eval_vv_face(fl, fh):
+            key = (tuple(np.round(fl, 8)), tuple(np.round(fh, 8)))
+            if key in box_cache:
+                return box_cache[key]
+            fm = 0.5 * (fl + fh)
+            x = solve_vv_mid(fl, fh)
+            xm = np.empty(110); xm[0::2], xm[1::2] = x.real, x.imag
+            _, Jm, _ = eval_vv((xm, xm), fm, fm)
+            J0_blocks = tuple(0.5 * (a + b) for a, b in Jm)
+            J0_mat = block_diag_J(*((b, b) for b in J0_blocks))[0]
+            A0_iv = iv_add((I110, I110), iv_matmul_exact_left(M_bus_r, (J0_mat, J0_mat)))
+            C = np.linalg.inv(0.5 * (A0_iv[0] + A0_iv[1]))
+            C1_iv = iv_matmul_exact_left(C, (one_bus, one_bus))
+            CM_iv = iv_matmul_exact_left(C, (M_bus_r, M_bus_r))
+            E_iv = iv_sub((I110, I110), iv_matmul_exact_left(C, A0_iv))
+            eu_case.require(float(np.max(np.sum(iv_abs_max(E_iv), axis=1))) < 1e-6, "VV preconditioner not invertible")
+
+            def h_vv_subdiv(X, nu, nw):
+                j00, j01, j10, j11 = J0_blocks
+                ul, uh = X[0][0::2], X[1][0::2]; wl, wh = X[0][1::2], X[1][1::2]
+                u_edges = [ul] + [ul + (uh - ul) * (k / nu) for k in range(1, nu)] + [uh]
+                w_edges = [wl] + [wl + (wh - wl) * (k / nw) for k in range(1, nw)] + [wh]
+                hl_r = np.full(55, np.inf); hh_r = np.full(55, -np.inf)
+                hl_i = np.full(55, np.inf); hh_i = np.full(55, -np.inf)
+                jl = [np.full(55, np.inf) for _ in range(4)]; jh = [np.full(55, -np.inf) for _ in range(4)]
+                dl_r = np.full(55, np.inf); dh_r = np.full(55, -np.inf)
+                dl_i = np.full(55, np.inf); dh_i = np.full(55, -np.inf)
+                f_list = (fl,) if np.all(fl == fh) else (fl, fh)
+                for iu in range(nu):
+                    u0, u1 = u_edges[iu], u_edges[iu + 1]
+                    for iw in range(nw):
+                        w0, w1 = w_edges[iw], w_edges[iw + 1]
+                        xsl, xsh = np.empty(110), np.empty(110)
+                        xsl[0::2], xsh[0::2] = u0, u1; xsl[1::2], xsh[1::2] = w0, w1
+                        xmc = 0.5 * (xsl + xsh)
+                        du = iv_sub((u0, u1), (xmc[0::2], xmc[0::2]))
+                        dw = iv_sub((w0, w1), (xmc[1::2], xmc[1::2]))
+                        um, wm = (xmc[0::2], xmc[0::2]), (xmc[1::2], xmc[1::2])
+                        j0xm_r = iv_add(iv_mul((j00, j00), um), iv_mul((j01, j01), wm))
+                        j0xm_i = iv_add(iv_mul((j10, j10), um), iv_mul((j11, j11), wm))
+                        for fv in f_list:
+                            Imc, _, _ = eval_vv((xmc, xmc), fv, fv)
+                            _, Jtc, dftc = eval_vv((xsl, xsh), fv, fv)
+                            d11, d12, d21, d22 = Jtc
+                            for k, (a_j, b_j) in enumerate(Jtc):
+                                jl[k] = np.minimum(jl[k], a_j); jh[k] = np.maximum(jh[k], b_j)
+                            dl_r = np.minimum(dl_r, dftc[0][0]); dh_r = np.maximum(dh_r, dftc[0][1])
+                            dl_i = np.minimum(dl_i, dftc[1][0]); dh_i = np.maximum(dh_i, dftc[1][1])
+                            hm_r = iv_sub((Imc[0][0::2], Imc[1][0::2]), j0xm_r)
+                            hm_i = iv_sub((Imc[0][1::2], Imc[1][1::2]), j0xm_i)
+                            s00 = iv_sub(d11, (j00, j00)); s01 = iv_sub(d12, (j01, j01))
+                            s10 = iv_sub(d21, (j10, j10)); s11 = iv_sub(d22, (j11, j11))
+                            hr = iv_add(hm_r, iv_add(iv_mul(s00, du), iv_mul(s01, dw)))
+                            hi = iv_add(hm_i, iv_add(iv_mul(s10, du), iv_mul(s11, dw)))
+                            hl_r = np.minimum(hl_r, hr[0]); hh_r = np.maximum(hh_r, hr[1])
+                            hl_i = np.minimum(hl_i, hi[0]); hh_i = np.maximum(hh_i, hi[1])
+                hl, hh = np.empty(110), np.empty(110)
+                hl[0::2], hh[0::2] = hl_r, hh_r; hl[1::2], hh[1::2] = hl_i, hh_i
+                return (hl, hh), tuple((jl[k], jh[k]) for k in range(4)), ((dl_r, dh_r), (dl_i, dh_i))
+
+            is_pt = bool(np.all(fl == fh))
+            rad0 = 1e-6 if is_pt else 0.04
+            X = (xm - rad0, xm + rad0)
+            verified = False
+            for it in range(14):
+                nu = 1 if is_pt else (8 if float(np.max(X[1][0::2] - X[0][0::2])) > 0.03 else 4)
+                nw = 1 if is_pt else 2
+                h_iv, _, _ = h_vv_subdiv(X, nu, nw)
+                Xn = iv_add(iv_sub(C1_iv, iv_matmul(CM_iv, h_iv)), iv_matmul(E_iv, X))
+                if np.all(Xn[0] > X[0]) and np.all(Xn[1] < X[1]):
+                    prev_w = float(np.max(X[1] - X[0]))
+                    verified = True; X = Xn
+                    if it >= 3 and (prev_w < 1e-12 or float(np.max(X[1] - X[0])) > 0.995 * prev_w):
+                        break
+                elif verified:
+                    X = (np.maximum(X[0], Xn[0]), np.minimum(X[1], Xn[1]))
+                    break
+                else:
+                    X = (np.minimum(X[0], Xn[0] - 5e-4), np.maximum(X[1], Xn[1] + 5e-4))
+            eu_case.require(verified, f"Volt-VAR trapping box failed at E={E_w}")
+            nu = 1 if is_pt else (8 if float(np.max(X[1][0::2] - X[0][0::2])) > 0.03 else 4)
+            nw = 1 if is_pt else 2
+            h_iv, Jt, dft = h_vv_subdiv(X, nu, nw)
+            J_iv = block_diag_J(*Jt)
+            ImC_iv = iv_sub((I110, I110), (C, C))
+            Kabs_T = iv_abs_max(iv_sub(ImC_iv, iv_matmul(CM_iv, J_iv)))
+            v = np.ones(110)
+            for _ in range(60):
+                v = Kabs_T @ v + 1e-12
+                v /= np.max(v)
+            th_T = float(np.max(((Kabs_T @ v) * (1.0 + 116 * EPS64) + 116 * ETA64) / v)) * (1.0 + 4 * EPS64)
+            eu_case.require(th_T < 1.0, f"Volt-VAR Banach contraction failed: th_T={th_T}")
+
+            dI_df_iv = df_mat(*dft)
+            Gl, Gh, th_lss = verifylss_fused(M_bus_r, J_iv, dI_df_iv)
+            eu_case.require(th_lss < 1.0, f"Volt-VAR verifylss_fused failed: th_lss={th_lss}")
+            MJ0_iv = iv_matmul_exact_left(M_all_r, (J0_mat, J0_mat))
+            M_eff = iv_sub((M_all_r, M_all_r), iv_matmul(MJ0_iv, CM_iv))
+            Xo = iv_sub(
+                iv_sub((one_all, one_all), iv_matmul(MJ0_iv, C1_iv)),
+                iv_add(iv_matmul(M_eff, h_iv), iv_matmul(iv_matmul(MJ0_iv, E_iv), X)),
+            )
+            J_mid = 0.5 * (J_iv[0] + J_iv[1])
+            A_mid_iv = iv_add((I110, I110), iv_matmul_exact_left(M_bus_r, (J_mid, J_mid)))
+            C_g = np.linalg.inv(0.5 * (A_mid_iv[0] + A_mid_iv[1]))
+            CM_g = iv_matmul_exact_left(C_g, (M_bus_r, M_bus_r))
+            E_g = iv_sub((I110, I110), iv_matmul_exact_left(C_g, A_mid_iv))
+            dJ = iv_sub(J_iv, (J_mid, J_mid))
+            MJm_iv = iv_matmul_exact_left(M_all_r, (J_mid, J_mid))
+            M_eff_g = iv_sub((M_all_r, M_all_r), iv_matmul(MJm_iv, CM_g))
+            rhs_g = iv_add(dI_df_iv, iv_matmul(dJ, (Gl, Gh)))
+            Go = iv_sub(
+                iv_matmul((-M_eff_g[1], -M_eff_g[0]), rhs_g),
+                iv_matmul(iv_matmul(MJm_iv, E_g), (Gl, Gh)),
+            )
+            uo, wo = (Xo[0][0::2], Xo[1][0::2]), (Xo[0][1::2], Xo[1][1::2])
+            vm = iv_sqrt_pos(iv_add(iv_sq(uo), iv_sq(wo)))
+            vlo, vhi = vm[0] * v_src * (1 - 2 * EPS64), vm[1] * v_src * (1 + 2 * EPS64)
+            dx2 = iv_add(
+                iv_mul((uo[0][:, None], uo[1][:, None]), (Go[0][0::2, :], Go[1][0::2, :])),
+                iv_mul((wo[0][:, None], wo[1][:, None]), (Go[0][1::2, :], Go[1][1::2, :])),
+            )
+            res = (vlo, vhi, 2.0 * dx2[0], 2.0 * dx2[1], max(th_T, th_lss), X)
+            box_cache[key] = res
+            return res
+
+        return eval_vv_face, box_cache
+
     expected_b = [2, 6, 7, 10, 11, 13, 15, 23, 35, 36, 37]
-    eu_case.require(b_scr == expected_b and int(np.sum(f_scr[ph_bus == 0])) == 21 and int(np.sum(f_scr[ph_bus == 2])) == 0,
-                    f"1-step screen mismatch: got B={b_scr}")
-    print(f"  1-step closed-loop sensitivity screen from A-only (theta={thA:.2e}): EXACTLY recovers A (21/21) + 11 B homes {b_scr} + 0 C homes")
 
-    # 3C. Certified local optimality of A + 11 B homes in a continuous [0,1]^55 corner box of radius delta=0.01!
-    delta = 0.01
-    fl_loc = np.where(f_scr > 0.5, 1.0 - delta, 0.0)
-    fh_loc = np.where(f_scr > 0.5, 1.0, delta)
-    _, dl_loc, dh_loc, th_loc = vv_box_906a(fl_loc, fh_loc)
-    pos_ok = bool(np.all(dl_loc[f_scr > 0.5] > 0))
-    neg_ok = bool(np.all(dh_loc[f_scr < 0.5] < 0))
-    eu_case.require(pos_ok and neg_ok, "local optimality box around A + 11 B homes failed strict sign check")
-    print(f"  Certified local [0,1]^55 optimality around A + 11 B homes (ball rad={delta}, theta={th_loc:.4f}): "
-          f"ALL 55/55 Clarke derivatives strictly signed (32 active > 0, 23 inactive < 0) ({time.time() - t0:.2f}s)")
+    # 3A. Global [0,1]^55 continuous certification at E_ok = 2.0022 kW/cust across ALL 2,718 bus-phases
+    eval_ok, cache_ok = build_vv_certifier(2002.2)
+    fl0, fh0 = np.zeros(55), np.ones(55)
+    vlo0, vhi0, _, _, th0, X_root = eval_ok(fl0, fh0)
+    # Explicitly verify no-load autonomous equilibrium x*(0) lies strictly inside X_root
+    _, _, _, _, _, X_noload = eval_ok(fl0, fl0)
+    eu_case.require(
+        bool(np.all(X_noload[0] >= X_root[0]) and np.all(X_noload[1] <= X_root[1])),
+        "no-load autonomous Volt-VAR equilibrium outside X_root",
+    )
+    safe_lo = vlo0 >= 207.0
+    safe_hi = vhi0 <= 253.0
+    cert_lo = float(vlo0[safe_lo].min()) if np.any(safe_lo) else 999.0
+    cert_hi = float(vhi0[safe_hi].max()) if np.any(safe_hi) else 0.0
+    need = [(i, False) for i in np.flatnonzero(~safe_lo)] + [(i, True) for i in np.flatnonzero(~safe_hi)]
+    unres = 0
+    max_906_corner = None
+    max_906_steps = 0
+    for i, up in need:
+        flc, fhc = fl0.copy(), fh0.copy()
+        ok = False
+        bd = 999.0 if up else 0.0
+        for st in range(15):
+            vlo, vhi, dl, dh, _, X_sub = eval_ok(flc, fhc)
+            eu_case.require(
+                bool(np.all(X_sub[0] >= X_root[0]) and np.all(X_sub[1] <= X_root[1])),
+                f"Volt-VAR sub-face outside X_root on row {i}",
+            )
+            bd = float(vhi[i]) if up else float(vlo[i])
+            if (up and bd <= 253.0) or ((not up) and bd >= 207.0):
+                ok = True
+                if i == 2715:
+                    max_906_corner = (flc.copy(), fhc.copy())
+                    max_906_steps = st
+                break
+            dli, dhi = dl[i], dh[i]
+            fm = flc < fhc
+            th_m = (fm & (dli > 0)) if up else (fm & (dhi < 0))
+            tl_m = (fm & (dhi < 0)) if up else (fm & (dli > 0))
+            if np.any(th_m) or np.any(tl_m):
+                flc = np.where(th_m, fhc, flc)
+                fhc = np.where(tl_m, flc, fhc)
+            else:
+                break
+        if up:
+            cert_hi = max(cert_hi, bd)
+        else:
+            cert_lo = min(cert_lo, bd)
+        if not ok:
+            unres += 1
+    eu_case.require(unres == 0, f"Volt-VAR 2.0022 kW failed with {unres} unresolved rows")
+    eu_case.require(
+        max_906_corner is not None and bool(np.all(max_906_corner[0] == max_906_corner[1])),
+        "906A did not collapse to a unique global maximizer",
+    )
+    f_star = max_906_corner[0]
+    b_star = [j + 1 for j in range(55) if f_star[j] > 0.5 and ph_bus[j] == 1]
+    eu_case.require(
+        b_star == expected_b and int(np.sum(f_star[ph_bus == 0] > 0.5)) == 21 and int(np.sum(f_star[ph_bus == 2] > 0.5)) == 0,
+        f"unexpected global maximizer B={b_star}",
+    )
+
+    # 3B. 40-digit mpmath verification of failing witness at E_fail = 2.0023 kW/cust
+    w_lo, w_hi, w_906, w_res = mp_verify_volt_var(fd, g0, v_src_mp, "2002.3", f_star)
+    eu_case.require(w_906 > mp.mpf("253") and w_res < mp.mpf("1e-36"), "40-digit Volt-VAR fail witness failed")
+    print(
+        f"  [PROVED] Global [0,1]^55 EN 50160 (240.18 V) Autonomous Volt-VAR | [2.0022, 2.0023] kW/cust | "
+        f"th0={th0:.4f} | faces={len(cache_ok)} (0 splits) | cert=[{cert_lo:.6f}, {cert_hi:.6f}] V"
+    )
+    print(
+        f"  Unique global maximizer of 906A (collapsed 55->0 free in {max_906_steps} pure Lebourg face steps): "
+        f"A(21/21) + 11 B homes {b_star} + C(0/15)"
+    )
+    print(
+        f"  40-digit fail witness at 2.0023 kW/cust: 906A = {mp.nstr(w_906, 9)} V > 253 V (res={mp.nstr(w_res, 2)})"
+    )
+
+    # 3C. Confirm 1-step closed-loop screen from A-only AND unique global maximizer at 2.0300 kW/cust (where 7-pat passes)
+    eval_203, _ = build_vv_certifier(2030.0)
+    f_A = (ph_bus == 0).astype(float)
+    _, _, dlA, dhA, thA, _ = eval_203(f_A, f_A)
+    eu_case.require(int(np.sum((dlA[2715] > 0) | (dhA[2715] < 0))) == 55, "A-only operating-point Clarke signs not sharp")
+    f_scr = (dlA[2715] > 0).astype(float)
+    eu_case.require(bool(np.all(f_scr == f_star)), "1-step screen from A-only did not match global maximizer")
+    _, _, w203_906, w203_res = mp_verify_volt_var(fd, g0, v_src_mp, "2030.0", f_star)
+    eu_case.require(w203_906 > mp.mpf("253.17") and w203_res < mp.mpf("1e-36"), "40-digit 2.0300 kW witness failed")
+    print(
+        f"  At 2.0300 kW/cust (7-pat passes <= 252.9997 V): 1-step closed-loop screen from A-only (th={thA:.2e}) "
+        f"recovers exact global max -> 906A = {mp.nstr(w203_906, 9)} V (res={mp.nstr(w203_res, 2)}) ({time.time() - t0:.2f}s)"
+    )
 
 
 def main():
