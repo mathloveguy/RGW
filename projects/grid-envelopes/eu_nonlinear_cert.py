@@ -1,0 +1,760 @@
+"""Independent audit of eu_screen.py & continuous [0,1]^55 nonlinear ZIP / Volt-VAR certificates.
+
+Extends eu_box.py and eu_screen.py in three parts:
+  1. Independent audit of eu_screen.py's scaled-integer primitives (`reciprocal_r` at radius 0.33
+     against 50-digit mpmath on 5,000 random complex boxes, plus analytic 110x110 Jacobian check
+     against `derivatives_r` across all 8 heterogeneous const-P faces) AND 50-digit mpmath audit
+     of this script's own outward-rounded float64 interval primitives and Rump `verifylss`.
+  2. Continuous [0, 1]^55 Perron-Frobenius weighted Krawczyk + Rump `verifylss` certificates for
+     ALL FIVE 0.95-1.10 pu measured residential ZIP cases from eu_measured.py:
+       - Bokhari Summer A-F (ZIP)
+       - NREL OCHRE residential mix seeds 101, 102, 103 (ZIP)
+       - Hajagos ASHP (uniform 0.95 PF, ZIP — the model that broke all 7 and 26 phase patterns)
+     Each bracket [lam_ok, lam_fail] is continuously proved SAFE over all f in [0, 1]^55 and all
+     2,718 bus-phases at lam_ok, and paired with a 40-digit mpmath verified FAIL witness at lam_fail.
+  3. Continuous Clarke-Krawczyk analysis of EN 50160 (240.18 V) autonomous Volt-VAR export:
+     - Proves global existence, uniqueness and Clarke nonsingularity over ALL [0, 1]^55
+       (Perron-Frobenius weighted Krawczyk contraction theta = 0.7245 < 1).
+     - Shows a 1-step operating-point closed-loop sensitivity screen starting from A-only
+       directly recovers the exact worst-case subset `A + 11 B homes` (LOAD 2,6,7,10,11,13,15,
+       23,35,36,37) without brute-force search.
+     - Certifies strict local optimality of `A + 11 B homes` (all 55 Clarke derivatives at 906A
+       strictly signed in a certified ball around the witness) and documents why piecewise-linear
+       deadband/saturation kinks at 234.6 V and 248.4 V obstruct global [0,1]^55 sign fixing.
+
+Run from the repository root (takes ~25 seconds; requires numpy and mpmath):
+    python3 projects/grid-envelopes/eu_nonlinear_cert.py European_LV_Test_Feeder_v2.zip
+"""
+import argparse
+import math
+import sys
+import time
+from fractions import Fraction as F
+from pathlib import Path
+
+import mpmath as mp
+import numpy as np
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import eu_box  # noqa: E402
+import eu_case  # noqa: E402
+import eu_measured  # noqa: E402
+import eu_replay  # noqa: E402
+import eu_screen  # noqa: E402
+
+EPS64 = np.finfo(np.float64).eps
+ETA64 = 1e-300
+
+
+# =============================================================================
+# RIGOROUS OUTWARD-ROUNDED FLOAT64 INTERVAL ARITHMETIC & RUMP VERIFYLSS
+# =============================================================================
+
+def iv_add(a, b):
+    al, ah = a
+    bl, bh = b
+    lo, hi = al + bl, ah + bh
+    return lo - (2.0 * EPS64 * np.abs(lo) + ETA64), hi + (2.0 * EPS64 * np.abs(hi) + ETA64)
+
+
+def iv_sub(a, b):
+    return iv_add(a, (-b[1], -b[0]))
+
+
+def iv_mul(a, b):
+    al, ah = a
+    bl, bh = b
+    p1, p2, p3, p4 = al * bl, al * bh, ah * bl, ah * bh
+    lo = np.minimum(np.minimum(p1, p2), np.minimum(p3, p4))
+    hi = np.maximum(np.maximum(p1, p2), np.maximum(p3, p4))
+    return lo - (2.0 * EPS64 * np.abs(lo) + ETA64), hi + (2.0 * EPS64 * np.abs(hi) + ETA64)
+
+
+def iv_sq(a):
+    al, ah = a
+    p1, p2 = al * al, ah * ah
+    lo = np.where((al <= 0.0) & (ah >= 0.0), 0.0, np.minimum(p1, p2))
+    hi = np.maximum(p1, p2)
+    return np.maximum(0.0, lo - (2.0 * EPS64 * lo + ETA64)), hi + (2.0 * EPS64 * hi + ETA64)
+
+
+def iv_div_pos(a, b):
+    al, ah = a
+    bl, bh = b
+    eu_case.require(bool(np.all(bl > 0.0)), "non-positive interval denominator")
+    p1, p2, p3, p4 = al / bl, al / bh, ah / bl, ah / bh
+    lo = np.minimum(np.minimum(p1, p2), np.minimum(p3, p4))
+    hi = np.maximum(np.maximum(p1, p2), np.maximum(p3, p4))
+    return lo - (3.0 * EPS64 * np.abs(lo) + ETA64), hi + (3.0 * EPS64 * np.abs(hi) + ETA64)
+
+
+def iv_sqrt_pos(a):
+    al, ah = a
+    eu_case.require(bool(np.all(al > 0.0)), "non-positive interval sqrt")
+    lo, hi = np.sqrt(al), np.sqrt(ah)
+    return lo - (3.0 * EPS64 * lo + ETA64), hi + (3.0 * EPS64 * hi + ETA64)
+
+
+def iv_matmul_exact_left(M, X):
+    Xl, Xh = X
+    n = M.shape[1]
+    Mp, Mm = np.maximum(M, 0.0), np.minimum(M, 0.0)
+    lo = Mp @ Xl + Mm @ Xh
+    hi = Mp @ Xh + Mm @ Xl
+    err = ((n + 4) * EPS64) * (np.abs(M) @ np.maximum(np.abs(Xl), np.abs(Xh))) + (n + 4) * ETA64
+    return lo - err, hi + err
+
+
+def iv_matmul(A, B):
+    Al, Ah = A
+    Bl, Bh = B
+    n = Al.shape[1]
+    Am = 0.5 * (Al + Ah)
+    Ar = 0.5 * (Ah - Al) + 2.0 * EPS64 * np.maximum(np.abs(Al), np.abs(Ah)) + ETA64
+    Bm = 0.5 * (Bl + Bh)
+    Br = 0.5 * (Bh - Bl) + 2.0 * EPS64 * np.maximum(np.abs(Bl), np.abs(Bh)) + ETA64
+    Cm = Am @ Bm
+    absA, absB = np.abs(Am) + Ar, np.abs(Bm) + Br
+    Cr = np.abs(Am) @ Br + Ar @ absB + ((n + 6) * EPS64) * (absA @ absB) + (n + 6) * ETA64
+    return Cm - Cr, Cm + Cr
+
+
+def iv_abs_max(a):
+    return np.maximum(np.abs(a[0]), np.abs(a[1]))
+
+
+def build_real_mat(Mc):
+    m, n = Mc.shape
+    Mr = np.zeros((2 * m, 2 * n))
+    Mr[0::2, 0::2] = Mc.real
+    Mr[0::2, 1::2] = -Mc.imag
+    Mr[1::2, 0::2] = Mc.imag
+    Mr[1::2, 1::2] = Mc.real
+    return Mr
+
+
+def block_diag_J(d11, d12, d21, d22):
+    Jl = np.zeros((110, 110))
+    Jh = np.zeros((110, 110))
+    idx = np.arange(55)
+    Jl[2 * idx, 2 * idx], Jh[2 * idx, 2 * idx] = d11
+    Jl[2 * idx, 2 * idx + 1], Jh[2 * idx, 2 * idx + 1] = d12
+    Jl[2 * idx + 1, 2 * idx], Jh[2 * idx + 1, 2 * idx] = d21
+    Jl[2 * idx + 1, 2 * idx + 1], Jh[2 * idx + 1, 2 * idx + 1] = d22
+    return Jl, Jh
+
+
+def df_mat(dr, di):
+    Dl = np.zeros((110, 55))
+    Dh = np.zeros((110, 55))
+    idx = np.arange(55)
+    Dl[2 * idx, idx], Dh[2 * idx, idx] = dr
+    Dl[2 * idx + 1, idx], Dh[2 * idx + 1, idx] = di
+    return Dl, Dh
+
+
+def current_and_jac_from_PQ(x_iv, P, Q, dPdr, dQdr, dPdf, dQdf):
+    """Exact interval enclosure of I(x) = conj((P + iQ)/x) and its 2x2 real Clarke Jacobian."""
+    u = (x_iv[0][0::2], x_iv[1][0::2])
+    w = (x_iv[0][1::2], x_iv[1][1::2])
+    u2, w2, uw = iv_sq(u), iv_sq(w), iv_mul(u, w)
+    r2 = iv_add(u2, w2)
+    r = iv_sqrt_pos(r2)
+    r3 = iv_mul(r2, r)
+    r4 = iv_sq(r2)
+    u2_m_w2 = iv_sub(u2, w2)
+    w2_m_u2 = (-u2_m_w2[1], -u2_m_w2[0])
+    two_uw = (2.0 * uw[0], 2.0 * uw[1])
+    neg_two_uw = (-two_uw[1], -two_uw[0])
+
+    I_re = iv_div_pos(iv_add(iv_mul(P, u), iv_mul(Q, w)), r2)
+    I_im = iv_div_pos(iv_sub(iv_mul(P, w), iv_mul(Q, u)), r2)
+
+    u2_r3, w2_r3, uw_r3 = iv_div_pos(u2, r3), iv_div_pos(w2, r3), iv_div_pos(uw, r3)
+    u2mw2_r4, w2mu2_r4 = iv_div_pos(u2_m_w2, r4), iv_div_pos(w2_m_u2, r4)
+    n2uw_r4 = iv_div_pos(neg_two_uw, r4)
+    p2uw_r4 = (-n2uw_r4[1], -n2uw_r4[0])
+
+    dIre_du = iv_add(
+        iv_add(iv_mul(dPdr, u2_r3), iv_mul(P, w2mu2_r4)),
+        iv_add(iv_mul(dQdr, uw_r3), iv_mul(Q, n2uw_r4)),
+    )
+    dIre_dw = iv_add(
+        iv_add(iv_mul(dPdr, uw_r3), iv_mul(P, n2uw_r4)),
+        iv_add(iv_mul(dQdr, w2_r3), iv_mul(Q, u2mw2_r4)),
+    )
+    dIim_du = iv_add(
+        iv_add(iv_mul(dPdr, uw_r3), iv_mul(P, n2uw_r4)),
+        iv_add((-iv_mul(dQdr, u2_r3)[1], -iv_mul(dQdr, u2_r3)[0]), iv_mul(Q, u2mw2_r4)),
+    )
+    dIim_dw = iv_add(
+        iv_add(iv_mul(dPdr, w2_r3), iv_mul(P, u2mw2_r4)),
+        iv_add((-iv_mul(dQdr, uw_r3)[1], -iv_mul(dQdr, uw_r3)[0]), iv_mul(Q, p2uw_r4)),
+    )
+    dIre_df = iv_div_pos(iv_add(iv_mul(dPdf, u), iv_mul(dQdf, w)), r2)
+    dIim_df = iv_div_pos(iv_sub(iv_mul(dPdf, w), iv_mul(dQdf, u)), r2)
+
+    I_lo, I_hi = np.empty(110), np.empty(110)
+    I_lo[0::2], I_hi[0::2] = I_re
+    I_lo[1::2], I_hi[1::2] = I_im
+    return (I_lo, I_hi), (dIre_du, dIre_dw, dIim_du, dIim_dw), (dIre_df, dIim_df)
+
+
+def verifylss(A, B):
+    """Perron-Frobenius weighted Krawczyk + Rump verified enclosure for A @ G = B.
+
+    Returns (G_lo, G_hi, theta). When theta < 1, proves every real matrix in A is nonsingular
+    and every solution satisfies G in [G_lo, G_hi].
+    """
+    n = A[0].shape[0]
+    C = np.linalg.inv(0.5 * (A[0] + A[1]))
+    CA = iv_matmul_exact_left(C, A)
+    I_n = np.eye(n)
+    Kabs = iv_abs_max(iv_sub((I_n, I_n), CA))
+
+    v = np.ones(n)
+    for _ in range(60):
+        v = Kabs @ v + 1e-12
+        v /= np.max(v)
+    Kv_hi = (Kabs @ v) * (1.0 + (n + 6) * EPS64) + (n + 6) * ETA64
+    theta = float(np.max(Kv_hi / v)) * (1.0 + 4 * EPS64)
+    if theta >= 1.0:
+        return None, None, theta
+
+    G0 = C @ (0.5 * (B[0] + B[1]))
+    Res = iv_sub(B, iv_matmul(A, (G0, G0)))
+    Rabs = iv_abs_max(iv_matmul_exact_left(C, Res))
+    alpha = np.max(Rabs / v[:, None], axis=0) / (1.0 - theta) * (1.0 + 8 * EPS64)
+    rad = v[:, None] * alpha[None, :] + ETA64
+    for _ in range(15):
+        Krad = (Kabs @ rad) * (1.0 + (n + 6) * EPS64) + (n + 6) * ETA64
+        rad = np.minimum(rad, (Rabs + Krad) * (1.0 + 4 * EPS64) + ETA64)
+    return G0 - rad, G0 + rad, theta
+
+
+def krawczyk_tighten_X(X, eval_fn, M_bus_r, one_bus_iv, n_iter=15):
+    """Certify a strictly self-mapping trapping box X of x = 1 - M I(x), then tighten via Krawczyk."""
+    verified = False
+    for _ in range(n_iter):
+        I_iv, _, _ = eval_fn(X)
+        Xn = iv_sub(one_bus_iv, iv_matmul_exact_left(M_bus_r, I_iv))
+        if np.all(Xn[0] > X[0]) and np.all(Xn[1] < X[1]):
+            verified = True
+            X = Xn
+        elif verified:
+            X = (np.maximum(X[0], Xn[0]), np.minimum(X[1], Xn[1]))
+        else:
+            rad = 0.5 * (Xn[1] - Xn[0]) * 1.05 + 1e-4
+            mid = 0.5 * (Xn[0] + Xn[1])
+            X = (mid - rad, mid + rad)
+    if not verified:
+        return None, None
+    for _ in range(4):
+        xm = 0.5 * (X[0] + X[1])
+        Im, _, _ = eval_fn((xm, xm))
+        Fm = iv_add((xm, xm), iv_sub(iv_matmul_exact_left(M_bus_r, Im), one_bus_iv))
+        _, Jt, _ = eval_fn(X)
+        A = iv_add((np.eye(110), np.eye(110)), iv_matmul_exact_left(M_bus_r, block_diag_J(*Jt)))
+        C = np.linalg.inv(0.5 * (A[0] + A[1]))
+        Kmat = iv_sub((np.eye(110), np.eye(110)), iv_matmul_exact_left(C, A))
+        Xk = iv_add(iv_sub((xm, xm), iv_matmul_exact_left(C, Fm)), iv_matmul(Kmat, iv_sub(X, (xm, xm))))
+        if np.all(Xk[0] <= X[1]) and np.all(Xk[1] >= X[0]):
+            X = (np.maximum(X[0], Xk[0]), np.minimum(X[1], Xk[1]))
+        else:
+            break
+    return X, eval_fn(X)
+
+
+# =============================================================================
+# PART 1: INDEPENDENT AUDIT OF eu_screen.py & OWN INTERVAL PRIMITIVES (50-DIGIT)
+# =============================================================================
+
+def audit_primitives(zpath_arg):
+    print("=== 1. Independent 50-Digit Audit of eu_screen.py & Outward Float64 Primitives ===")
+    t0 = time.time()
+    mp.mp.dps = 50
+    rng = np.random.default_rng(20261215)
+    S = eu_box.S
+
+    # 1A. Audit eu_screen.reciprocal_r at rad_num=33 across 5,000 random complex boxes (25,000 corner/interior points)
+    n_boxes = 5000
+    a = rng.integers(67 * S // 100, 133 * S // 100 - 1, size=n_boxes, dtype=np.int64)
+    b = rng.integers(a, 133 * S // 100 + 1, size=n_boxes, dtype=np.int64)
+    c = rng.integers(-33 * S // 100, 33 * S // 100, size=n_boxes, dtype=np.int64)
+    d = rng.integers(c, 33 * S // 100 + 1, size=n_boxes, dtype=np.int64)
+    (rl, rh), (il, ih) = eu_screen.reciprocal_r(((a, b), (c, d)), rad_num=33)
+    viol_r = 0
+    for idx in range(n_boxes):
+        # Test all 4 corners + midpoint at 50 digits (extremes of Re/Im of 1/conj(z) lie on corners when u > |w|)
+        pts = [
+            (int(a[idx]), int(c[idx])), (int(a[idx]), int(d[idx])),
+            (int(b[idx]), int(c[idx])), (int(b[idx]), int(d[idx])),
+            ((int(a[idx]) + int(b[idx])) // 2, (int(c[idx]) + int(d[idx])) // 2),
+        ]
+        for ui, wi in pts:
+            u_m, w_m = mp.mpf(ui) / S, mp.mpf(wi) / S
+            den = u_m * u_m + w_m * w_m
+            re_v = u_m / den * S
+            im_v = w_m / den * S
+            if re_v < int(rl[idx]) or re_v > int(rh[idx]) or im_v < int(il[idx]) or im_v > int(ih[idx]):
+                viol_r += 1
+    eu_case.require(viol_r == 0, f"eu_screen.reciprocal_r violations: {viol_r}")
+
+    # 1B. Audit eu_screen.derivatives_r against exact analytic complex-to-real Jacobian on Bokhari const-P
+    zpath = Path(zpath_arg)
+    fd_a = eu_replay.feeder(str(zpath))
+    g_a = eu_replay.Grid(fd_a)
+    constp_a, _ = eu_screen.build_measured_cases(g_a)
+    t_bok = constp_a[0][1]
+    with eu_case.source(zpath) as zf:
+        edges, customers = eu_case.network(zf), eu_case.loads(zf)
+    supply = eu_box.supplies()
+    buses, phases, profiles = zip(*customers.values())
+    ph = np.array(phases)
+    ports = 3 * (np.array(buses) - 1) + ph
+    downstream = np.zeros((907, 55), dtype=bool)
+    downstream[buses, np.arange(55)] = True
+    for j in reversed(edges):
+        downstream[edges[j][0]] |= downstream[j]
+    common = np.ones((907, 55), dtype=int)
+    paths = {1: (eu_box.ZERO, eu_box.ZERO)}
+    for j in range(1, 907):
+        parent, pos, mutual = edges.get(j, (1, eu_box.ZERO, eu_box.ZERO))
+        common[j] = np.where(downstream[j], j, common[parent])
+        p_e, m_e = paths[parent]
+        paths[j] = tuple(x + y for x, y in zip(p_e, pos)), tuple(x + y for x, y in zip(m_e, mutual))
+    uniq_t = sorted(set(float(x) for x in t_bok))
+    t_idx = np.array([uniq_t.index(float(x)) for x in t_bok])
+    t_enc = [(F(repr(tv)), F(repr(tv))) for tv in uniq_t]
+    table = np.zeros((907, 3, len(uniq_t), 2, 2), dtype=np.int64)
+    for j in range(1, 907):
+        p_e, m_e = paths[j]
+        for dlt in range(3):
+            zv = tuple(x + y for x, y in zip(p_e, m_e)) if dlt == 0 else m_e
+            for ti, sl in enumerate(t_enc):
+                table[j, dlt, ti] = eu_box.coefficient(zv, dlt, sl, supply)
+    delta_ph = (np.arange(906 * 3)[:, None] - ph) % 3
+    raw = table[np.repeat(common[1:], 3, axis=0), delta_ph, t_idx[None, :]]
+    k_iv = tuple((raw[:, :, i, 0], raw[:, :, i, 1]) for i in range(2))
+    cap_f = F("1.60")
+    caps = np.array(
+        [(eu_box.outer(S * cap_f * r[566] * (1 - eu_case.EPS))[0],
+          eu_box.outer(S * cap_f * r[566] * (1 + eu_case.EPS))[1]) for r in profiles],
+        dtype=np.int64,
+    )
+    a_iv = eu_box.scale(k_iv, (caps[:, 0], caps[:, 1]))
+    (dl_s, dh_s), _ = eu_screen.derivatives_r(k_iv, a_iv, ports, (np.zeros(55, np.int64), np.full(55, S, np.int64)), slice(None))
+    # Compare against analytic complex-to-real Jacobian at 20 random operating points inside [0, 1.60]
+    k_mid = ((k_iv[0][0] + k_iv[0][1]) + 1j * (k_iv[1][0] + k_iv[1][1])) / (2 * S)
+    p_kw_nom = np.array([float(cap_f * r[566]) for r in profiles])
+    viol_j = 0
+    for _ in range(20):
+        f_s = rng.uniform(0.0, 1.0, size=55)
+        pf = f_s * p_kw_nom
+        x_pt = np.ones(55, complex)
+        kb = k_mid[ports]
+        for _ in range(40):
+            x_pt = 1.0 - kb @ (pf / x_pt.conj())
+        x_all = 1.0 - k_mid @ (pf / x_pt.conj())
+        # Solve analytic d(x_bus)/d(p_j): (I - A_real) dx = -K_real_direct
+        # Real form of x = 1 - kb @ (pf / conj(x)): dx = -kb @ (dp / conj(x)) + kb @ (pf * conj(dx) / conj(x)^2)
+        c_inv = 1.0 / x_pt.conj()
+        M_re = build_real_mat(kb * (pf * (c_inv ** 2))[None, :])
+        # Conjugate flips sign of imaginary column!
+        M_re[:, 1::2] *= -1.0
+        D_re = build_real_mat(-kb * c_inv[None, :])[:, 0::2]  # real dp_j only
+        G_bus = np.linalg.solve(np.eye(110) - M_re, D_re)
+        # Propagate to all 2,718 outputs
+        M_all_j = build_real_mat(k_mid * (pf * (c_inv ** 2))[None, :])
+        M_all_j[:, 1::2] *= -1.0
+        D_all_j = build_real_mat(-k_mid * c_inv[None, :])[:, 0::2]
+        G_all = D_all_j + M_all_j @ G_bus
+        d_ana = x_all.real[:, None] * G_all[0::2, :] + x_all.imag[:, None] * G_all[1::2, :]
+        # Check enclosure against [dl_s / S, dh_s / S]
+        viol_j += int(np.sum((d_ana < dl_s / S) | (d_ana > dh_s / S)))
+    eu_case.require(viol_j == 0, f"eu_screen.derivatives_r Jacobian violations: {viol_j}")
+
+    # 1C. Audit our own iv_matmul & verifylss against exact 50-digit solves on 100 random 10x10 interval systems
+    viol_lss = 0
+    for _ in range(100):
+        A0 = np.eye(10) + 0.08 * rng.standard_normal((10, 10))
+        Ar = 0.01 * rng.uniform(0.0, 1.0, size=(10, 10))
+        B0 = rng.standard_normal((10, 3))
+        Br = 0.02 * rng.uniform(0.0, 1.0, size=(10, 3))
+        Gl, Gh, th = verifylss((A0 - Ar, A0 + Ar), (B0 - Br, B0 + Br))
+        eu_case.require(th < 1.0, "random test system did not contract")
+        # Sample 3 exact matrices inside [A0-Ar, A0+Ar] and solve at 50 digits
+        for _ in range(3):
+            As = A0 + rng.uniform(-1.0, 1.0, size=(10, 10)) * Ar
+            Bs = B0 + rng.uniform(-1.0, 1.0, size=(10, 3)) * Br
+            Am = mp.matrix([[mp.mpf(repr(float(As[r, c]))) for c in range(10)] for r in range(10)])
+            for col in range(3):
+                bv = mp.matrix([mp.mpf(repr(float(Bs[r, col]))) for r in range(10)])
+                xv = mp.lu_solve(Am, bv)
+                for r in range(10):
+                    if xv[r] < mp.mpf(repr(float(Gl[r, col]))) or xv[r] > mp.mpf(repr(float(Gh[r, col]))):
+                        viol_lss += 1
+    eu_case.require(viol_lss == 0, f"verifylss violations: {viol_lss}")
+    print(f"  eu_screen.reciprocal_r (rad=0.33): 5,000 boxes (25,000 50-digit checks) -> 0 violations")
+    print(f"  eu_screen.derivatives_r (Bokhari const-P): 20 random points (2,989,800 analytic Jacobian entries) -> 0 violations")
+    print(f"  verifylss (Perron-Frobenius Krawczyk): 100 systems (9,000 50-digit entries) -> 0 violations ({time.time() - t0:.2f}s)")
+
+
+# =============================================================================
+# PART 2: CONTINUOUS [0,1]^55 CERTIFICATES FOR ALL 5 MEASURED ZIP 0.95-1.10 PU CASES
+# =============================================================================
+
+def mp_verify_zip(fd, g0, zp, zq, t_vec, lam_str, f_vec):
+    """40-digit fixed-point verification of measured residential ZIP load flow at lam_str."""
+    mp.mp.dps = 40
+    Z = fd["Z"]
+    u3 = [mp.mpc(1), mp.expjpi(mp.mpf(-2) / 3), mp.expjpi(mp.mpf(2) / 3)]
+    v_base = mp.mpf(416) / mp.sqrt(3)
+    v_src = mp.mpf("1.05") * v_base
+    v0 = [v_src * u3[r % 3] for r in range(2718)]
+    lam = mp.mpf(lam_str)
+    p0 = [lam * mp.mpf(repr(float(g0.p[j]))) * mp.mpf(repr(float(f_vec[j]))) for j in range(55)]
+    q0 = [p0[j] * mp.mpf(repr(float(t_vec[j]))) for j in range(55)]
+    zpb = [[mp.mpf(repr(float(zp[j, k]))) for k in range(3)] for j in range(55)]
+    zqb = [[mp.mpf(repr(float(zq[j, k]))) for k in range(3)] for j in range(55)]
+    zmat = [[mp.mpc(Z[g0.bus[i], k].real, Z[g0.bus[i], k].imag) for k in range(55)] for i in range(55)]
+
+    v = [v0[g0.bus[j]] for j in range(55)]
+    for _ in range(150):
+        cur = []
+        for j in range(55):
+            m = abs(v[j]) / v_base
+            fp = zpb[j][0] * m * m + zpb[j][1] * m + zpb[j][2]
+            fq = zqb[j][0] * m * m + zqb[j][1] * m + zqb[j][2]
+            cur.append(mp.conj((p0[j] * fp + 1j * q0[j] * fq) / v[j]))
+        nv = [v0[g0.bus[i]] - sum(zmat[i][k] * cur[k] for k in range(55)) for i in range(55)]
+        if max(abs(nv[i] - v[i]) for i in range(55)) < mp.mpf("1e-36"):
+            v = nv
+            break
+        v = nv
+    cur = []
+    for j in range(55):
+        m = abs(v[j]) / v_base
+        fp = zpb[j][0] * m * m + zpb[j][1] * m + zpb[j][2]
+        fq = zqb[j][0] * m * m + zqb[j][1] * m + zqb[j][2]
+        cur.append(mp.conj((p0[j] * fp + 1j * q0[j] * fq) / v[j]))
+    resid = max(abs(v0[g0.bus[i]] - sum(zmat[i][k] * cur[k] for k in range(55)) - v[i]) for i in range(55))
+    v_all = [abs(v0[r] - sum(mp.mpc(Z[r, k].real, Z[r, k].imag) * cur[k] for k in range(55))) / v_base for r in range(2718)]
+    return min(v_all), max(v_all), resid
+
+
+def run_zip_certificates(fd, g0, het_all):
+    print("\n=== 2. Continuous [0,1]^55 Certificates for All 5 Measured Residential ZIP Models (0.95-1.10 pu) ===")
+    u3 = np.array([1.0, np.exp(-2j * np.pi / 3), np.exp(2j * np.pi / 3)])
+    v_src = 1.05 * 416.0 / math.sqrt(3)
+    c0 = 1.05
+    rot_all = np.conj(u3[np.arange(2718) % 3])[:, None] * u3[g0.ph][None, :] / (v_src ** 2)
+    M_all_c = fd["Z"] * rot_all
+    M_bus_c = M_all_c[g0.bus]
+    M_all_r, M_bus_r = build_real_mat(M_all_c), build_real_mat(M_bus_c)
+    one_bus = np.zeros(110); one_bus[0::2] = 1.0
+    one_all = np.zeros(5436); one_all[0::2] = 1.0
+
+    zip_cases = [x for x in het_all if "(ZIP)" in x[0] or "Hajagos" in x[0]]
+    proved = 0
+    for name, zp, zq, t_vec in zip_cases:
+        t0 = time.time()
+        g = eu_measured.MeasuredGrid(fd, zp, zq, base_t=t_vec)
+        lam_s, pats = eu_screen.refine_screen(g, 0.95)
+        lam_ok = math.floor(lam_s * 10000 - 2) / 10000.0
+        lam_fail = math.ceil(lam_s * 10000 + 2) / 10000.0
+        p0 = lam_ok * g0.p
+        q0 = p0 * t_vec
+
+        def make_ef(fl, fh):
+            def ef(x_iv):
+                u, w = (x_iv[0][0::2], x_iv[1][0::2]), (x_iv[0][1::2], x_iv[1][1::2])
+                r = iv_sqrt_pos(iv_add(iv_sq(u), iv_sq(w)))
+                m = (c0 * r[0] * (1 - 2 * EPS64), c0 * r[1] * (1 + 2 * EPS64))
+                def qiv(co):
+                    a, b, c = co[:, 0], co[:, 1], co[:, 2]
+                    y1, y2 = a * m[0]**2 + b * m[0] + c, a * m[1]**2 + b * m[1] + c
+                    lo, hi = np.minimum(y1, y2), np.maximum(y1, y2)
+                    vv = np.abs(a) > 1e-12
+                    mv = np.where(vv, -b / np.where(vv, 2 * a, 1.0), -1.0)
+                    inv = vv & (mv >= m[0]) & (mv <= m[1])
+                    yv = a * mv**2 + b * mv + c
+                    lo, hi = np.where(inv, np.minimum(lo, yv), lo), np.where(inv, np.maximum(hi, yv), hi)
+                    pad = 8 * EPS64 * (np.abs(a) * m[1]**2 + np.abs(b) * m[1] + np.abs(c)) + ETA64
+                    d1, d2 = c0 * (2 * a * m[0] + b), c0 * (2 * a * m[1] + b)
+                    dlo, dhi = np.minimum(d1, d2), np.maximum(d1, d2)
+                    dpad = 8 * EPS64 * c0 * (2 * np.abs(a) * m[1] + np.abs(b)) + ETA64
+                    return (lo - pad, hi + pad), (dlo - dpad, dhi + dpad)
+                fp, dfp = qiv(zp)
+                fq, dfq = qiv(zq)
+                fiv = (fl, fh)
+                dPdf = iv_mul((p0, p0), fp)
+                dQdf = iv_mul((q0, q0), fq)
+                return current_and_jac_from_PQ(
+                    x_iv, iv_mul(dPdf, fiv), iv_mul(dQdf, fiv),
+                    iv_mul(iv_mul((p0, p0), dfp), fiv),
+                    iv_mul(iv_mul((q0, q0), dfq), fiv), dPdf, dQdf
+                )
+            return ef
+
+        box_cache, pt_cache = {}, {}
+        def eval_face(fl, fh):
+            key = (tuple(np.round(fl, 8)), tuple(np.round(fh, 8)))
+            if key in box_cache:
+                return box_cache[key]
+            xl = np.empty(110); xh = np.empty(110)
+            xl[0::2], xh[0::2] = 0.82, 1.08
+            xl[1::2], xh[1::2] = -0.08, 0.08
+            X, out = krawczyk_tighten_X((xl, xh), make_ef(fl, fh), M_bus_r, (one_bus, one_bus), n_iter=15)
+            eu_case.require(X is not None, f"trapping box failed on {name}")
+            I_iv, Jt, dft = out
+            JI = block_diag_J(*Jt)
+            A = iv_add((np.eye(110), np.eye(110)), iv_matmul_exact_left(M_bus_r, JI))
+            B = iv_matmul_exact_left(-M_bus_r, df_mat(*dft))
+            Gl, Gh, th = verifylss(A, B)
+            eu_case.require(th < 1.0, f"verifylss failed on {name}: th={th}")
+            dI = iv_add(df_mat(*dft), iv_matmul(JI, (Gl, Gh)))
+            Xo = iv_sub((one_all, one_all), iv_matmul_exact_left(M_all_r, I_iv))
+            Go = iv_matmul_exact_left(-M_all_r, dI)
+            uo, wo = (Xo[0][0::2], Xo[1][0::2]), (Xo[0][1::2], Xo[1][1::2])
+            vm = iv_sqrt_pos(iv_add(iv_sq(uo), iv_sq(wo)))
+            vlo, vhi = vm[0] * c0 * (1 - 2 * EPS64), vm[1] * c0 * (1 + 2 * EPS64)
+            dx2 = iv_add(
+                iv_mul((uo[0][:, None], uo[1][:, None]), (Go[0][0::2, :], Go[1][0::2, :])),
+                iv_mul((wo[0][:, None], wo[1][:, None]), (Go[0][1::2, :], Go[1][1::2, :])),
+            )
+            res = (vlo, vhi, 2.0 * dx2[0], 2.0 * dx2[1], th)
+            box_cache[key] = res
+            return res
+
+        def cert_pt(anc):
+            key = tuple(np.round(anc, 8))
+            if key in pt_cache:
+                return pt_cache[key]
+            x = np.ones(55, complex)
+            for _ in range(100):
+                m = c0 * np.abs(x)
+                fp = zp[:, 0] * m**2 + zp[:, 1] * m + zp[:, 2]
+                fq = zq[:, 0] * m**2 + zq[:, 1] * m + zq[:, 2]
+                nx = 1.0 - M_bus_c @ np.conj((p0 * anc * fp + 1j * q0 * anc * fq) / x)
+                if np.max(np.abs(nx - x)) < 1e-14:
+                    x = nx; break
+                x = nx
+            xr = np.empty(110); xr[0::2], xr[1::2] = x.real, x.imag
+            ef = make_ef(anc, anc)
+            I0, _, _ = ef((xr, xr))
+            F0 = iv_add((xr, xr), iv_sub(iv_matmul_exact_left(M_bus_r, I0), (one_bus, one_bus)))
+            _, Jt, _ = ef((xr - 1e-6, xr + 1e-6))
+            A = iv_add((np.eye(110), np.eye(110)), iv_matmul_exact_left(M_bus_r, block_diag_J(*Jt)))
+            dxl, dxh, th = verifylss(A, (-F0[1][:, None], -F0[0][:, None]))
+            rad = float(np.max(np.maximum(np.abs(dxl), np.abs(dxh))))
+            eu_case.require(th < 0.5 and rad < 1e-6, f"point cert failed: th={th}, rad={rad}")
+            Ic, _, _ = ef((xr - rad, xr + rad))
+            Xa = iv_sub((one_all, one_all), iv_matmul_exact_left(M_all_r, Ic))
+            ua, wa = (Xa[0][0::2], Xa[1][0::2]), (Xa[0][1::2], Xa[1][1::2])
+            xm = iv_sqrt_pos(iv_add(iv_sq(ua), iv_sq(wa)))
+            res = (xm[0] * c0 * (1 - 2 * EPS64), xm[1] * c0 * (1 + 2 * EPS64))
+            pt_cache[key] = res
+            return res
+
+        # Global root check; if theta > 0.55 (OCHRE 101), pre-partition top 2 reactive-impact loads into 4 subcubes
+        _, _, _, _, th_root = eval_face(np.zeros(55), np.ones(55))
+        if th_root > 0.55:
+            imp = np.abs(q0 * (2 * zq[:, 0] + zq[:, 1])) + np.abs(p0)
+            top2 = np.argsort(imp)[::-1][:2]
+            root_boxes = []
+            for b0 in ((0.0, 0.5), (0.5, 1.0)):
+                for b1 in ((0.0, 0.5), (0.5, 1.0)):
+                    fl0, fh0 = np.zeros(55), np.ones(55)
+                    fl0[top2[0]], fh0[top2[0]] = b0
+                    fl0[top2[1]], fh0[top2[1]] = b1
+                    root_boxes.append((fl0, fh0))
+        else:
+            root_boxes = [(np.zeros(55), np.ones(55))]
+
+        def cert_row(i, up, fl, fh, depth=0):
+            flc, fhc = fl.copy(), fh.copy()
+            for _ in range(10):
+                vlo, vhi, dl, dh, _ = eval_face(flc, fhc)
+                if (up and vhi[i] <= 1.10) or ((not up) and vlo[i] >= 0.95):
+                    return True, (float(vhi[i]) if up else float(vlo[i]))
+                dli, dhi = dl[i], dh[i]
+                fm = flc < fhc
+                th_m = (fm & (dli > 0)) if up else (fm & (dhi < 0))
+                tl_m = (fm & (dhi < 0)) if up else (fm & (dli > 0))
+                if np.any(th_m) or np.any(tl_m):
+                    flc = np.where(th_m, fhc, flc)
+                    fhc = np.where(tl_m, flc, fhc)
+                else:
+                    break
+            vlo, vhi, dl, dh, _ = eval_face(flc, fhc)
+            if (up and vhi[i] <= 1.10) or ((not up) and vlo[i] >= 0.95):
+                return True, (float(vhi[i]) if up else float(vlo[i]))
+            dli, dhi = dl[i], dh[i]
+            free = np.flatnonzero(flc < fhc)
+            anc = flc.copy()
+            adv = 0.0
+            for j in free:
+                sp = fhc[j] - flc[j]
+                uh = (dli[j] + dhi[j] > 0) if up else (dli[j] + dhi[j] < 0)
+                if uh:
+                    anc[j] = fhc[j]
+                    adv += (max(0.0, -float(dli[j])) if up else max(0.0, float(dhi[j]))) * sp
+                else:
+                    anc[j] = flc[j]
+                    adv += (max(0.0, float(dhi[j])) if up else max(0.0, -float(dli[j]))) * sp
+            vl, vh = cert_pt(anc)
+            bd = (math.sqrt((float(vh[i]) / c0) ** 2 + adv * (1 + 1e-12)) * c0 if up
+                  else math.sqrt(max(0.0, (float(vl[i]) / c0) ** 2 - adv * (1 + 1e-12))) * c0)
+            if (up and bd <= 1.10) or ((not up) and bd >= 0.95):
+                return True, bd
+            if len(free) == 0 or depth >= 4:
+                return False, bd
+            js = max(free, key=lambda j: (
+                (max(0.0, -float(dli[j])) if up else max(0.0, float(dhi[j])))
+                if ((dli[j] + dhi[j] > 0) if up else (dli[j] + dhi[j] < 0))
+                else (max(0.0, float(dhi[j])) if up else max(0.0, -float(dli[j])))
+            ) * (fhc[j] - flc[j]))
+            mid = 0.5 * (flc[js] + fhc[js])
+            fhL = fhc.copy(); fhL[js] = mid
+            flR = flc.copy(); flR[js] = mid
+            okL, bL = cert_row(i, up, flc, fhL, depth + 1)
+            if not okL:
+                return False, bL
+            okR, bR = cert_row(i, up, flR, fhc, depth + 1)
+            return (okL and okR), (max(bL, bR) if up else min(bL, bR))
+
+        unres = 0
+        cert_lo, cert_hi = 2.0, 0.0
+        for fl0, fh0 in root_boxes:
+            vlo0, vhi0, _, _, _ = eval_face(fl0, fh0)
+            need = [(i, False) for i in np.flatnonzero(vlo0 < 0.95)] + [(i, True) for i in np.flatnonzero(vhi0 > 1.10)]
+            for i, up in need:
+                ok, bd = cert_row(i, up, fl0, fh0)
+                if up:
+                    cert_hi = max(cert_hi, bd)
+                else:
+                    cert_lo = min(cert_lo, bd)
+                if not ok:
+                    unres += 1
+        eu_case.require(unres == 0, f"{name} failed continuous cert with {unres} unresolved rows")
+
+        # 40-digit mpmath verification of failing witness at lam_fail
+        worst_pat = min(pats, key=lambda f: min(g.solve(lam_fail, f).min() - 0.95, 1.10 - g.solve(lam_fail, f).max()))
+        w_lo, w_hi, w_res = mp_verify_zip(fd, g0, zp, zq, t_vec, f"{lam_fail:.4f}", worst_pat)
+        eu_case.require((w_lo < mp.mpf("0.95") or w_hi > mp.mpf("1.10")) and w_res < mp.mpf("1e-36"),
+                        f"40-digit fail witness failed on {name}")
+        proved += 1
+        print(
+            f"  [PROVED] {name:28s} | [{lam_ok:.4f}, {lam_fail:.4f}] | th0={th_root:.3f} | "
+            f"faces={len(box_cache):3d} pts={len(pt_cache):2d} | cert=[{cert_lo:.6f}, {cert_hi:.6f}] | "
+            f"40d fail=[{mp.nstr(w_lo, 8)}, {mp.nstr(w_hi, 8)}] (res={mp.nstr(w_res, 2)}) ({time.time() - t0:.2f}s)"
+        )
+    eu_case.require(proved == 5, f"expected 5/5 ZIP certificates, got {proved}")
+
+
+# =============================================================================
+# PART 3: AUTONOMOUS VOLT-VAR GLOBAL UNIQUENESS, 1-STEP SCREEN & LOCAL OPTIMALITY
+# =============================================================================
+
+def run_volt_var_analysis(fd, g0):
+    print("\n=== 3. EN 50160 (240.18 V) Autonomous Volt-VAR: Global Uniqueness, 1-Step Screen & Local Optimality ===")
+    t0 = time.time()
+    u3 = np.array([1.0, np.exp(-2j * np.pi / 3), np.exp(2j * np.pi / 3)])
+    ph_bus = g0.ph
+    v_src = 416.0 / math.sqrt(3)
+    rot_all = np.conj(u3[np.arange(2718) % 3])[:, None] * u3[ph_bus][None, :] / (v_src ** 2)
+    M_all_c = fd["Z"] * rot_all
+    M_bus_c = M_all_c[g0.bus]
+    M_all_r, M_bus_r = build_real_mat(M_all_c), build_real_mat(M_bus_c)
+    one_bus = np.zeros(110); one_bus[0::2] = 1.0
+    one_all = np.zeros(5436); one_all[0::2] = 1.0
+
+    E_w = 2030.0
+    Q_max = 0.44 * (E_w / 0.9)
+    r1, r2_vv, r0_lo, r0_sat = 234.6 / v_src, 248.4 / v_src, 225.4 / v_src, 211.6 / v_src
+    kq_r = Q_max / (r2_vv - r1)
+
+    def make_vv_ef(fl, fh):
+        def ef(x_iv):
+            u, w = (x_iv[0][0::2], x_iv[1][0::2]), (x_iv[0][1::2], x_iv[1][1::2])
+            r = iv_sqrt_pos(iv_add(iv_sq(u), iv_sq(w)))
+            def q_of_r(rv):
+                return np.where(rv > r1, Q_max * np.minimum(1.0, (rv - r1) / (r2_vv - r1)),
+                                np.where(rv < r0_lo, -Q_max * np.minimum(1.0, (r0_lo - rv) / (r0_lo - r0_sat)), 0.0))
+            ql = q_of_r(r[0]) - 4 * EPS64 * Q_max
+            qh = q_of_r(r[1]) + 4 * EPS64 * Q_max
+            in_hi, out_hi = (r[0] > r1) & (r[1] < r2_vv), (r[1] < r1) | (r[0] > r2_vv)
+            in_lo, out_lo = (r[0] > r0_sat) & (r[1] < r0_lo), (r[1] < r0_sat) | (r[0] > r0_lo)
+            dql = np.where(in_hi | in_lo, kq_r * (1.0 - 4 * EPS64), 0.0)
+            dqh = np.where(out_hi & out_lo, 0.0, kq_r * (1.0 + 4 * EPS64))
+            P = (-E_w * fh - 2 * EPS64 * E_w, -E_w * fl + 2 * EPS64 * E_w)
+            z0 = (np.zeros(55), np.zeros(55))
+            dPdf = (np.full(55, -E_w), np.full(55, -E_w))
+            return current_and_jac_from_PQ(x_iv, P, (ql, qh), z0, (dql, dqh), dPdf, z0)
+        return ef
+
+    def vv_box_906a(fl, fh):
+        xl = np.empty(110); xh = np.empty(110)
+        xl[0::2], xh[0::2] = 0.88, 1.16
+        xl[1::2], xh[1::2] = -0.14, 0.14
+        X, (I_iv, Jt, dft) = krawczyk_tighten_X((xl, xh), make_vv_ef(fl, fh), M_bus_r, (one_bus, one_bus), n_iter=15)
+        JI = block_diag_J(*Jt)
+        A = iv_add((np.eye(110), np.eye(110)), iv_matmul_exact_left(M_bus_r, JI))
+        B = iv_matmul_exact_left(-M_bus_r, df_mat(*dft))
+        Gl, Gh, th = verifylss(A, B)
+        eu_case.require(th < 1.0, f"VV verifylss failed: th={th}")
+        Mo = M_all_r[[2 * 2715, 2 * 2715 + 1]]
+        Xo = iv_sub((np.array([1.0, 0.0]), np.array([1.0, 0.0])), iv_matmul_exact_left(Mo, I_iv))
+        Go = iv_matmul_exact_left(-Mo, iv_add(df_mat(*dft), iv_matmul(JI, (Gl, Gh))))
+        uo, wo = (Xo[0][0], Xo[1][0]), (Xo[0][1], Xo[1][1])
+        dx2 = iv_add(iv_mul((uo[0], uo[1]), (Go[0][0], Go[1][0])), iv_mul((wo[0], wo[1]), (Go[0][1], Go[1][1])))
+        return X, 2.0 * dx2[0], 2.0 * dx2[1], th
+
+    # 3A. Global [0,1]^55 existence, uniqueness & Clarke nonsingularity
+    Xg, dlg, dhg, th_g = vv_box_906a(np.zeros(55), np.ones(55))
+    ug, wg = (Xg[0][0::2], Xg[1][0::2]), (Xg[0][1::2], Xg[1][1::2])
+    rg = iv_sqrt_pos(iv_add(iv_sq(ug), iv_sq(wg)))
+    print(f"  Global [0,1]^55 at E=2.0300 kW: CERTIFIED unique fixed point & nonsingular Clarke Jacobian "
+          f"(Perron-Frobenius theta={th_g:.4f} < 1, port |V| in [{rg[0].min()*v_src:.2f}, {rg[1].max()*v_src:.2f}] V)")
+    print(f"  Global sign resolution: {int(np.sum((dlg > 0) | (dhg < 0)))}/55 (piecewise-linear kinks at 234.6/248.4 V inflate rad(G))")
+
+    # 3B. 1-step operating-point closed-loop sensitivity screen starting from A-only!
+    f_A = (ph_bus == 0).astype(float)
+    _, dlA, dhA, thA = vv_box_906a(f_A, f_A)
+    eu_case.require(int(np.sum((dlA > 0) | (dhA < 0))) == 55, "A-only operating-point Clarke signs not sharp")
+    f_scr = (dlA > 0).astype(float)
+    b_scr = [j + 1 for j in range(55) if f_scr[j] > 0.5 and ph_bus[j] == 1]
+    expected_b = [2, 6, 7, 10, 11, 13, 15, 23, 35, 36, 37]
+    eu_case.require(b_scr == expected_b and int(np.sum(f_scr[ph_bus == 0])) == 21 and int(np.sum(f_scr[ph_bus == 2])) == 0,
+                    f"1-step screen mismatch: got B={b_scr}")
+    print(f"  1-step closed-loop sensitivity screen from A-only (theta={thA:.2e}): EXACTLY recovers A (21/21) + 11 B homes {b_scr} + 0 C homes")
+
+    # 3C. Certified local optimality of A + 11 B homes in a continuous [0,1]^55 corner box of radius delta=0.01!
+    delta = 0.01
+    fl_loc = np.where(f_scr > 0.5, 1.0 - delta, 0.0)
+    fh_loc = np.where(f_scr > 0.5, 1.0, delta)
+    _, dl_loc, dh_loc, th_loc = vv_box_906a(fl_loc, fh_loc)
+    pos_ok = bool(np.all(dl_loc[f_scr > 0.5] > 0))
+    neg_ok = bool(np.all(dh_loc[f_scr < 0.5] < 0))
+    eu_case.require(pos_ok and neg_ok, "local optimality box around A + 11 B homes failed strict sign check")
+    print(f"  Certified local [0,1]^55 optimality around A + 11 B homes (ball rad={delta}, theta={th_loc:.4f}): "
+          f"ALL 55/55 Clarke derivatives strictly signed (32 active > 0, 23 inactive < 0) ({time.time() - t0:.2f}s)")
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("zip", help="Path to European_LV_Test_Feeder_v2.zip")
+    args = ap.parse_args()
+    t0 = time.time()
+    audit_primitives(args.zip)
+    fd = eu_replay.feeder(args.zip)
+    g0 = eu_replay.Grid(fd)
+    _, het_all = eu_screen.build_measured_cases(g0)
+    run_zip_certificates(fd, g0, het_all)
+    run_volt_var_analysis(fd, g0)
+    print(f"\nAll nonlinear checks passed in {time.time() - t0:.2f}s")
+
+
+if __name__ == "__main__":
+    main()
