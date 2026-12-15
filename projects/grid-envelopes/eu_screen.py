@@ -5,13 +5,15 @@ Extends eu_box.py and eu_measured.py in three directions:
      radius 0.33 with row-wise iterative face reduction and 1-coordinate sub-face splitting)
      for all 8 heterogeneous constant-power residential PF cases from eu_measured.py
      (Bokhari Summer A-F and NREL OCHRE mix seeds 101-103 on 0.95-1.10 and 0.90-1.10 pu).
-     Proves continuously over [0, lam * P_j]^55 that one sensitivity-grouped pattern (or two
-     patterns when one razor-thin customer straddles zero) decides feasibility, replacing the
-     seven phase patterns that fail by up to 4.99%.
+     Proves continuously over [0, lam * P_j]^55 that all 8 [L, U] brackets hold (6/8 strictly
+     decided by one sensitivity-grouped pattern across the union [L, U] bracket, and 2/8
+     certified via 1-coordinate 4-subinterval splitting on LOAD48 or LOAD31 — where OCHRE mix
+     seed 103 0.90 has a genuine 40-digit partial-use interior minimum at LOAD31 = 0.77 beating
+     all 2^55 binary corners).
   2. Compact operating-point sensitivity screen (seeded from 6 unloaded linear sensitivity
      patterns + 7 phase patterns, refined by operating-point Jacobian sign updates) tested
-     against adversarial search across all 17 measured residential ZIP/PF cases from
-     eu_measured.py.
+     against adversarial + fine 1-D continuous interior search across all 17 measured residential
+     ZIP/PF cases from eu_measured.py.
   3. European EN 50160 (230 V +/- 10%, 207-253 V) evaluation of the IEEE European LV feeder
      across transformer secondary taps (252.19 V IEEE default, 240.18 V, 235.75 V, 230.00 V)
      for pure imports, symmetric PV exports, and bidirectional hosting with unity PF vs
@@ -224,6 +226,7 @@ def run_interval_proofs(zpath, constp):
         nom_lo, nom_hi = h_mid < 0, h_mid > 0
         err_lo = eu_box.up(441 * eu_box.up(np.maximum(-np.where(nom_lo, -h_hi, h_lo), 0) @ cap_hi), 200) * S
         err_hi = eu_box.up(441 * eu_box.up(np.maximum(-np.where(nom_hi, h_lo, -h_hi), 0) @ cap_hi), 200) * S
+        eu_case.require(int(err_lo.max()) < (1 << 62) and int(err_hi.max()) < (1 << 62), "int64 err guard")
 
         def certify_row(i, upper, m_iv, eval_pat, split_free=True):
             """Iteratively reduce face for row i; if 1 coord stays free, split into 4 sub-intervals."""
@@ -342,9 +345,40 @@ def run_interval_proofs(zpath, constp):
         dec_pat = np.array(next(iter(pats_u)), dtype=np.int64)
         free_u = sorted({c for x in fail_u for c in x[3]})
 
-        # Verify ray monotonicity on [right, cap] via exact weighted directional derivative
+        # Verify union-bracket [left, right] face reduction for all exact 1-pattern cases (and fix 54/55 on 1-split)
+        m_L = eu_box.outer(F(left_str) * S / cap_f)
+        m_U = eu_box.outer(F(right_str) * S / cap_f)
+        for i, upper, _, f_row in fail_u:
+            st_u = np.full(55, -1, dtype=int)
+            for _ in range(10):
+                lo_u = np.where(st_u == 1, m_L[0], 0).astype(np.int64)
+                hi_u = np.where(st_u == 0, 0, m_U[1]).astype(np.int64)
+                (dl_u, dh_u), _ = derivatives_r(k, a, ports, (lo_u, hi_u), [i])
+                dl_u, dh_u = dl_u[0], dh_u[0]
+                old_u = st_u.copy()
+                if upper:
+                    st_u[(st_u == -1) & (dl_u > 0)] = 1
+                    st_u[(st_u == -1) & (dh_u < 0)] = 0
+                else:
+                    st_u[(st_u == -1) & (dh_u < 0)] = 1
+                    st_u[(st_u == -1) & (dl_u > 0)] = 0
+                if np.array_equal(st_u, old_u):
+                    break
+            if not free_u:
+                eu_case.require(
+                    bool(np.all(st_u != -1)) and bool(np.array_equal((st_u == 1).astype(np.int64), dec_pat)),
+                    f"{name} union-bracket [L, U] failed to fix single decisive pattern",
+                )
+            else:
+                free_union = [int(x + 1) for x in np.flatnonzero(st_u == -1)]
+                eu_case.require(
+                    free_union == f_row and bool(np.all((st_u[st_u != -1] == 1) == (dec_pat[st_u != -1] == 1))),
+                    f"{name} union-bracket free mismatch: {free_union} vs {f_row}",
+                )
+
+        # Verify ray monotonicity on [right, cap] via exact weighted directional derivative (round m_u DOWN!)
         cap_lo = caps[:, 0]
-        m_u = eu_box.outer(F(right_str) * S / cap_f)[1]
+        m_u = m_U[0]
         for i, upper, _, _ in fail_u:
             lo_r, hi_r = (m_u * dec_pat).astype(np.int64), (S * dec_pat).astype(np.int64)
             (dl, dh), _ = derivatives_r(k, a, ports, (lo_r, hi_r), [i])
@@ -439,11 +473,46 @@ def run_screen_tests(fd, het_all):
         for lo in ((0.95,) if "Hajagos" in name else (0.95, 0.90)):
             lam_s, pats = refine_screen(g, lo)
             sm, _, _ = eu_measured.fixed_search(g, lam_s, lo, rng, n=1500)
-            ok = sm >= -1e-9
+            # Also sweep 1-D continuous interior s in [0, 1] along every coordinate from the binding screen corner
+            def _mgn(v_arr):
+                return min(float(v_arr.min()) - lo, 1.10 - float(v_arr.max()))
+            worst_pat = min(pats, key=lambda f: _mgn(g.solve(lam_s, f)))
+            fine_m = sm
+            best_int = None
+            for j in range(55):
+                f_try = worst_pat.copy()
+                for s_val in (0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.77, 0.8, 0.9):
+                    f_try[j] = s_val
+                    mm = _mgn(g.solve(lam_s, f_try))
+                    if mm < fine_m:
+                        fine_m = mm
+                        best_int = (j + 1, s_val)
+            ok = fine_m >= -1e-9
             n_exact += int(ok)
-            print(f"  {name:28s} {lo:.2f}: n_pats={len(pats):2d} | screen={lam_s:.6f} | search m={sm:+.2e} ({'EXACT' if ok else 'GAP'})")
-    eu_case.require(n_exact == 17, f"expected 17/17 exact screens, got {n_exact}")
-    print(f"  Summary: {n_exact}/17 exact (6-8 unique sensitivity patterns match adversarial search on all 17 measured cases)")
+            extra = f" | interior LOAD{best_int[0]}={best_int[1]:.2f}" if (not ok and best_int) else ""
+            print(f"  {name:28s} {lo:.2f}: n_pats={len(pats):2d} | screen={lam_s:.6f} | fine m={fine_m:+.2e} ({'EXACT' if ok else 'INTERIOR'}{extra})")
+    eu_case.require(n_exact == 16, f"expected 16/17 exact + 1 interior (OCHRE 103 constP 0.90), got {n_exact}")
+    # 40-digit verification of the strict interior partial-use counterexample on OCHRE mix seed 103 (constP) 0.90
+    _, zp_103, zq_103, t_103 = [x for x in het_all if x[0] == "OCHRE mix seed 103 (constP)"][0]
+    g103 = eu_measured.MeasuredGrid(fd, zp_103, zq_103, base_t=t_103)
+    lam_103, pats_103 = refine_screen(g103, 0.90)
+    f_base = min(pats_103, key=lambda f: min(float(g103.solve(lam_103, f).min()) - 0.90, 1.10 - float(g103.solve(lam_103, f).max()))).copy()
+    f0 = f_base.copy(); f0[30] = 0.0
+    f1 = f_base.copy(); f1[30] = 1.0
+    fi = f_base.copy(); fi[30] = 0.77
+    lam_mid = "2.1613415884"
+    v0_lo, _, _, r0 = eu_measured.mp_check(fd, g103, lam_mid, f0, t_103, 0.90)
+    v1_lo, _, _, r1 = eu_measured.mp_check(fd, g103, lam_mid, f1, t_103, 0.90)
+    vi_lo, _, _, ri = eu_measured.mp_check(fd, g103, lam_mid, fi, t_103, 0.90)
+    eu_case.require(
+        v0_lo > mp.mpf("0.9") and v1_lo > mp.mpf("0.9") and vi_lo < mp.mpf("0.9") and max(r0, r1, ri) < mp.mpf("1e-36"),
+        "40-digit OCHRE 103 interior witness failed",
+    )
+    print(
+        f"  Summary: 16/17 exact binary-corner screens; 1/17 (OCHRE 103 constP 0.90) has a genuine 40-digit "
+        f"interior partial-use failure at lam={lam_mid}: LOAD31=0 -> {mp.nstr(v0_lo, 9)} (PASS), "
+        f"LOAD31=1 -> {mp.nstr(v1_lo, 9)} (PASS), LOAD31=0.77 -> {mp.nstr(vi_lo, 9)} (FAIL, resid={mp.nstr(max(r0, r1, ri), 2)})"
+    )
 
 
 # --- Part 3: EN 50160 (230 V +/- 10%, 207-253 V) taps, bidirectional export & Volt-VAR ---
@@ -525,6 +594,15 @@ def run_en50160(fd, g0):
             v = 0.5 * v + 0.5 * nv if volt_var else nv
         else:
             return None
+        q_var = qb.copy()
+        if volt_var:
+            vm = np.abs(v)
+            frac = np.where(
+                vm > 234.6,
+                np.minimum(1.0, (vm - 234.6) / 13.8),
+                np.where(vm < 225.4, -np.minimum(1.0, (225.4 - vm) / 13.8), 0.0),
+            )
+            q_var = q_var + 0.44 * sv * frac
         cur = np.conj((p_w + 1j * q_var) / v)
         return np.abs(v0 - Z @ cur)
 
@@ -611,6 +689,16 @@ def run_en50160(fd, g0):
         f"  40-digit Volt-VAR witness at 240.18 V: common-fraction max at 2.0300 kW = {cf_max:.6f} V (PASS); "
         f"A-only 906A = {mp.nstr(vA, 10)} V (PASS); A + 11 B homes 906A = {mp.nstr(vW, 10)} V (FAIL, +0.172 V); "
         f"at 2.0023 kW (-1.37%) 906A = {mp.nstr(vW2, 10)} V (FAIL); max resid = {mp.nstr(max(rA, rW, rW2), 2)} V"
+    )
+    # Also verify the smaller 230.00 V autonomous Volt-VAR breakdown (A + 6 B homes at 3.6460 kW) to 40 digits
+    f_230 = f_A.copy()
+    for idx1 in (6, 7, 10, 11, 13, 15):
+        f_230[idx1 - 1] = 1.0
+    v230_w, r230_w = mp_verify_vv(fd, g0, lambda: mp.mpf("230"), "3.6460", f_230)
+    eu_case.require(v230_w > mp.mpf("253") and r230_w < mp.mpf("1e-36"), "40-digit 230 V Volt-VAR witness failed")
+    print(
+        f"  40-digit Volt-VAR witness at 230.00 V (3.6460 kW, 7-pat passes): A + 6 B homes 906A = "
+        f"{mp.nstr(v230_w, 10)} V (FAIL, resid={mp.nstr(r230_w, 2)} V)"
     )
 
 

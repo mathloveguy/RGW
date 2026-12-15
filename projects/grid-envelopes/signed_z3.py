@@ -6,10 +6,10 @@ for the negation of every real-algebraic lemma in:
     convexity |w'|^2 - |w||w''| > 0 for the corner reduction, §4 one-direction key identity);
   * SIGNED.md (existence/range/signs of (a, v, x, w), strict monotonicity (1/t) dw/dx > 0 over
     the entire continuous box [-0.05, 0.05] x [-0.02, 0.02]^2, exact rho=0 tie w(0,+p)=-w(0,-p)>2p,
-    quartic endpoint signs & converse physical-branch reconstruction, parameter monotonicity);
+    quartic endpoint signs & converse physical-branch reconstruction);
   * FRONTIER.md (R10 separated-shift bounds, fraction comparison |w+|-|w-| > rho(h-l)^2/3,
     and upper-endpoint monotonicity dl/db > 0, dh*/db > 0, h* > l);
-  * UNEQUAL.md (R5 power-vertex and resistance-vertex convexity inequalities).
+  * UNEQUAL.md / resistance_boxes.py (R5 singleton ordering and resistance-box convexity).
 
 Also runs negative controls (relaxed hypotheses that Z3 must refute as SAT) to guard against
 vacuous constraints. Standard analysis theorems (Banach contraction, real implicit function
@@ -99,7 +99,7 @@ def main():
                  1 + 14 * rho * x4 + 6 * x4 + 4 * rho ** 2 * x4 ** 2 <= 0,
                  1 - 4 * rho * x4 - 8 * rho ** 2 * x4 ** 2 <= 0)])
 
-    print("\n2. SIGNED.md (corner comparison, quartic threshold, parameter monotonicity)")
+    print("\n2. SIGNED.md (corner comparison & quartic threshold)")
     p, x, a, v, w = z3.Reals("p x a v w")
     d = 1 - x + x ** 2
     box_x = [x >= z3.Q(-5, 100), x <= z3.Q(5, 100)]
@@ -205,7 +205,7 @@ def main():
           [k > 0, k <= z3.Q(3, 220), rho >= 0, rho <= 1, b_v >= z3.Q(-2, 100), b_v <= z3.Q(2, 100),
            z3.Or(dl_db <= 0, dh_db <= 0, a_f * (1 + x_f + a_f) <= (1 - x_f + x_f ** 2) * b_v * (1 + b_v))])
 
-    print("\n4. UNEQUAL.md (R5 power-vertex & resistance-vertex convexity)")
+    print("\n4. UNEQUAL.md / resistance_boxes.py (R5 singleton ordering & resistance-box convexity)")
     ALPHA5 = z3.Q(405, 100) * Q / (M * M)
     d1, d2, d3 = z3.Reals("d1 d2 d3")
     dbox = [d1 >= z3.Q(95, 100), d1 <= z3.Q(105, 100),
