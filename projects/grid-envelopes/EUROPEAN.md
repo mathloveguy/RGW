@@ -181,6 +181,41 @@ This is again a floating-point search at grid points, with four non-convex mixes
 
 The high-voltage failure in `OCHRE mix seed 101 (const P)` at 0.90–1.10 pu (−4.99%) arises from a distinct mechanism from R13: turning on all 21 phase-A loads plus only the 13 high-PF loads on phase B (leaving B's 6 low-PF loads idle) raises `604C` above 1.10 pu while both the seven patterns and common phase fractions pass. These runs are floating-point searches with 40-digit verified failure witnesses, not lower-bound proofs; the true worst individual thresholds may lie slightly lower still.
 
+### Sensitivity-grouped screens and continuous certificates
+
+[`eu_screen.py`](eu_screen.py) tests whether sensitivity-grouped customer subsets recover a compact, exact screen when phase patterns fail, and extends the [scaled-integer continuous proof](EU_PROOF.md#7-sensitivity-grouped-certificates-for-heterogeneous-power-factors) to all eight heterogeneous constant-power cases above.
+
+- **Continuous certificates settle all eight heterogeneous constant-power cases.** Generalizing `eu_box.py`'s contraction ball to radius 0.33 (with row-wise iterative face reduction, 4-segment sub-face splitting when one razor-thin customer straddles zero, and weighted ray monotonicity up to each cap) proves continuously over $[0,\lambda P_j]^{55}$ that **one sensitivity-grouped customer pattern** decides six of eight cases — including the −4.99% `OCHRE mix seed 101` high-voltage failure at `604C` (`[21, 13, 0]` active loads on A/B/C, `[1.8045, 1.8049]`, 89/89 reduced faces) — and **two patterns** (splitting a single near-zero customer, `LOAD48` or `LOAD31`) decide the remaining two:
+
+| Heterogeneous case (const P) | Band (pu) | Proof cap ($R$) | Certified bracket $[L,U]$ | Active loads (A, B, C) | Binding row(s) | Reduction |
+|---|---:|---:|---|---:|---|---|
+| Bokhari Summer A–F | 0.95–1.10 | 1.60 (0.1466) | [1.5108, 1.5110] | (1, 19, 0) | 639B | exact 1-pattern |
+| Bokhari Summer A–F | 0.90–1.10 | 2.18 (0.1997) | [2.1569, 2.1572] | (1, 19, 0) | 639B | exact 1-pattern |
+| OCHRE mix seed 101 | 0.95–1.10 | 1.50 (0.1768) | [1.3751, 1.3754] | (7, 19, 0) | 639B | 1-split (`LOAD48`) |
+| OCHRE mix seed 101 | 0.90–1.10 | 1.82 (0.2146) | [1.8045, 1.8049] | (21, 13, 0) | 604C–639C (7 rows) | exact 1-pattern |
+| OCHRE mix seed 102 | 0.95–1.10 | 1.60 (0.1443) | [1.5400, 1.5403] | (10, 19, 0) | 639B | exact 1-pattern |
+| OCHRE mix seed 102 | 0.90–1.10 | 2.22 (0.2002) | [2.2013, 2.2018] | (10, 19, 0) | 639B | exact 1-pattern |
+| OCHRE mix seed 103 | 0.95–1.10 | 1.60 (0.1539) | [1.5124, 1.5127] | (9, 19, 0) | 639B | exact 1-pattern |
+| OCHRE mix seed 103 | 0.90–1.10 | 2.18 (0.2097) | [2.1612, 2.1616] | (9, 19, 0) | 639B | 1-split (`LOAD31`) |
+
+- **A 6–8 pattern operating-point screen matches adversarial search on all 17 measured cases.** Seeding from six unloaded linear-sensitivity patterns (one low-voltage and one high-voltage critical bus per phase) plus the seven phase patterns, then iterating operating-point Jacobian sign updates to convergence, yields **6 to 8 unique patterns** that match adversarial search on **17 of 17** measured cases (all 16 heterogeneous ZIP and constant-power cases plus Hajagos ASHP at uniform 0.95 rated PF, with every search margin between $+4.4\times 10^{-16}$ and $+8.5\times 10^{-13}$ pu). This shows that grouping customers by operating-point voltage sensitivity — rather than by phase — restores a compact exact screen under diverse residential ZIP and power-factor mixes.
+
+### European EN 50160 (230 V ± 10%) tap settings and Volt-VAR controls
+
+[`eu_screen.py`](eu_screen.py) also re-evaluates the IEEE European LV feeder on the explicit European **EN 50160** voltage band (**207–253 V**, 230 V ± 10%) across transformer secondary taps, pure imports, symmetric PV exports, bidirectional (1× peak import + symmetric export) hosting, and EN 50549 / IEEE 1547 Cat B Volt-VAR droop ($Q/S_{\max} = \pm 0.44$ linearly over 234.6–248.4 V and 211.6–225.4 V, $S_{\max} = E/0.9$).
+
+| Secondary tap (unloaded) | Unscaled peak range (V) | 7-pat import $\lambda$ | Export unity PF (kW/cust) | Export auto Volt-VAR (kW/cust) | Bidir 1× imp + exp unity / Volt-VAR (kW/cust) |
+|---|---:|---:|---:|---:|---:|
+| 252.19 V (IEEE default 1.05×416/√3) | 238.37–254.73 | 0.1730 | — | — | — |
+| 240.18 V (+4.4% above 230 V) | 225.59–242.86 | 1.9218 | 1.7113 | 2.0301* | 1.0320 / 1.2720 |
+| 235.75 V (+2.5% above 230 V) | 220.85–238.48 | 1.6625 | 2.2985 | 2.6261 | 1.6067 / 2.0999 |
+| 230.00 V (nominal) | 214.68–232.81 | 1.3270 | 3.0581 | 3.6460 | 1.8484 / 2.2322 |
+
+\*Phase-pattern export threshold; autonomous Volt-VAR fails below it under individual exports (see below).
+
+- **Tap setting dominates the import-export trade-off.** At the IEEE benchmark's default 1.05 pu secondary tap (252.19 V unloaded), the unscaled peak already reaches 254.73 V (above 253 V) and the 7-pattern import allowance collapses to $\lambda = 0.1730$. Lowering the tap from 240.18 V to 230.00 V trades 31% of import headroom (1.92 to 1.33× peak) for 79% more unity-PF export capacity (1.71 to 3.06 kW/customer, or 1.03 to 1.85 kW/customer bidirectionally alongside 1× peak imports).
+- **Autonomous Volt-VAR breaks phase patterns and common phase fractions even on 55 identical symmetric PV inverters.** At the 240.18 V (+4.4%) tap under continuous autonomous Volt-VAR (where idle inverters stay connected and regulate $Q(V)$), all seven on/off phase patterns and all common phase fractions pass at **2.0300 kW/customer** (maximum 252.999660 V at `906A`, 40-digit residual $3.6\times 10^{-38}$ V). Yet exporting at 2.0300 kW on all 21 phase-A homes plus **11 specific phase-B homes** (`LOAD2, 6, 7, 10, 11, 13, 15, 23, 35, 36, 37`) pushes those phase-B buses further above the 234.6 V deadband into steeper lagging reactive absorption, which via cross-phase mutual coupling lifts `906A` to **253.171911 V** (+0.172 V, 40-digit residual $2.5\times 10^{-38}$ V). That witness remains above 253 V down to **2.0023 kW/customer** (**−1.37%** below the phase-pattern limit; `906A` = 253.000148 V, residual $2.3\times 10^{-38}$ V). A smaller breakdown (−0.04%, A plus 6 B homes) also occurs at 230.00 V. Voltage-dependent inverter droop thus turns identical customers at different lateral locations into effectively heterogeneous reactive loads, breaking phase-level screening without any customer diversity.
+
 ## Reproduce
 
 From the repository root, with the original [IEEE ZIP](https://cmte.ieee.org/pes-testfeeders/wp-content/uploads/sites/167/2017/08/European_LV_Test_Feeder_v2.zip) and [wheel](https://pypi.org/project/pandapower/3.5.6/#files) in the current directory, use Python 3.10 or newer. The audit uses the standard library. The proofs require NumPy (tested with 2.4.4) and only the ZIP. `eu_measured.py` also requires `mpmath`. They verify a proposed bracket and stop on an unresolved decisive inequality. The inputs remain external.
@@ -202,6 +237,7 @@ python3 "$d/eu_zip.py" "$z" --pairs
 python3 "$d/eu_zip.py" "$z" --mix
 python3 "$d/eu_zip.py" "$z" --nonconvex
 python3 "$d/eu_measured.py" "$z"
+python3 "$d/eu_screen.py" "$z"
 ~~~
 
 The audit checks SHA-256 before reading the inputs. The archive digest is `47fcb8188d958426cdeae225e3b82591c55a97e70e0e65dc6b7ce8e560446ddc`. The wheel digest is `b6d15d0d506136fd0b8d58a18c2e05ad4947fe1c8d5db2b74c9615cbb473c877`. For the optional replays use separate environments with DSS-Python 0.15.7 (DSS C-API 0.14.5) and pandapower 3.5.6 respectively.
@@ -211,4 +247,4 @@ python3 "$d/eu_dss.py" "$z" "$w"
 python3 "$d/eu_pandapower.py" "$z"
 ~~~
 
-**Limits and next evidence.** AI derivation, implementation, solver comparisons and a [separate AI proof and model audit](EU_PROOF.md#6-independent-ai-review-15-december-2026) (which also checks the circuit against IEEE's GridLAB-D peak snapshot to 0.000034 V). Human mathematical and distribution-engineering review remain open. The benchmark has fixed controls, series impedances, a $416/\sqrt{3}$ V per-unit base (whereas 1.05 pu unloaded is already 252.19 V on a 230 V European base) and static paired demands. It omits thermal limits, time dependence, inverter volt-var/volt-watt controls and operator policies. No feeder setting, physical capacity gain or emissions effect follows. A useful next test would adopt an independently specified European 230 V base with realistic tap settings and test whether sensitivity-grouped subsets (rather than phase-level patterns) can recover a compact exact screen under diverse customer power factors.
+**Limits and next evidence.** AI derivation, implementation, solver comparisons, a [separate AI proof and model audit](EU_PROOF.md#6-independent-ai-review-15-december-2026) (which also checks the circuit against IEEE's GridLAB-D peak snapshot to 0.000034 V), continuous sensitivity-grouped certificates for heterogeneous constant-power mixes, and EN 50160 / Volt-VAR tests (`eu_screen.py`, awaiting independent review). Human mathematical and distribution-engineering review remain open. Thermal limits, time-series state (storage/thermal inertia), volt-watt curtailment and operator policies remain unmodeled. No feeder setting, physical capacity gain or emissions effect follows. Useful next tests are an independent review of `eu_screen.py` (especially the generalized radius-0.33 interval proofs and autonomous Volt-VAR breakdown), extending continuous certificates to voltage-dependent ZIP and Volt-VAR models, or testing whether an external continuous solver reproduces the same limits.
