@@ -195,6 +195,22 @@ All five methods returned identical verdicts on all 566 boxes, all four full-bou
 
 All five methods agree on every verdict, all four full-bound methods match to ten decimal places, zero retries occur, and every *Verdict* witness is independently re-verified. Run `uv run --with z3-solver python3 projects/grid-computation/r3_z3.py` and `python3 projects/grid-computation/source_asymmetry_check.py --repeat 9`. The source-asymmetry proofs and checker are new AI work (with exact Z3 `QF_NRA` verification of the algebraic steps) and await independent review.
 
+**Exact 3-way simultaneous `(power × resistance × source-magnitude)` pruner (`source_box_3way.py`).** When per-phase source magnitudes $a_j \in [\underline a_j, \overline a_j] \subseteq [0.98, 1.02]$ also vary simultaneously with power and resistance ($v_j = a_j u_j$), the linearized sequence voltage collapses to $w_0(t,d,a) = \sum_j c_j u_j^2$ with $c_j = a_j + d_j t_j/a_j$ strictly increasing in $a_j$ and monotone in $d_j$. Both partial derivatives $\partial(\tfrac12|w|^2)/\partial a_j$ and $\partial(\tfrac12|w|^2)/\partial d_j$ share the same leading functional $S_j = c_j - \tfrac12\sum_{k\ne j} c_k$, enabling coupled iterative $(a_j, d_j)$ derivative-sign fixing inside a 3-stage exact $\mathbb Q(\omega)$ pruner (box-level power-corner drop + coupled $(a,d)$ fixing + vertex-level linear bound). Across 25,000 adversarial 3-way boxes (75,000 $\partial/\partial a_j$ and 75,000 $\partial/\partial d_j$ finite-difference checks) and 200 rational edge cases, **0 violations** occurred ($\max|\text{exact}-S|/\text{err} = 0.7357$, $\max|\text{exact}-L|/\text{err} = 0.7348$). Five-pass exact $\mathbb Q(\omega)$ timing across 260 3-way boxes (100% verdict and 10-decimal agreement, 0 retries):
+
+| Workload | Method | Vertices enclosed per box | Median time (ms) | Speed-up vs all 512 / mixed 288 |
+|---|---|---:|---:|---:|
+| `random_3way` (100 boxes, ±0.5% src, 99 viol / 1 cert) | All 512 / Mixed 288 / Lin 288 | 446.7 / 262.6 / 18.8 | 5,747 / 3,360 / 950 | 1.00× / 1.71× / 6.05× |
+| | Pruned (coupled 3-way) | 2.76 | 148.9 | **38.59× / 22.56×** |
+| | Verdict | 1.03 | 126.4 | **45.47× / 26.58×** |
+| `near_1v_3way` (80 boxes within ±2% of 1 V, 37 viol / 43 cert) | All 512 / Mixed 288 / Lin 288 | 378.4 / 232.2 / 11.0 | 3,929 / 2,409 / 644 | 1.00× / 1.63× / 6.10× |
+| | Pruned (coupled 3-way) | 2.38 | 112.5 | **34.94× / 21.42×** |
+| | Verdict | 1.55 | 105.2 | **37.34× / 22.90×** |
+| `en50160_wide` (80 boxes, full ±2% src, 80 viol / 0 cert) | All 512 / Mixed 288 / Lin 288 | 476.8 / 273.0 / 13.2 | 4,946 / 2,807 / 721 | 1.00× / 1.76× / 6.86× |
+| | Pruned (coupled 3-way) | 5.20 | 289.3 | **17.10× / 9.71×** |
+| | Verdict | 1.00 | 236.0 | **20.96× / 11.90×** |
+
+Run `python3 projects/grid-computation/source_box_3way.py --repeat 5`.
+
 **Algebraic equality on unequal corners (exploratory check).** Parameterizing by neutral shift $n=x+i\sqrt3\,y$ and real multipliers $m_j=(z_j/D_j-1)/d_j$ with $D_j=u_j+n$ gives five polynomial equations over $\mathbb Q$ without $\sqrt3$, plus $|w|^2=k^2$. For fixed neutral ($\rho=0$), phases decouple into quadratics and SymPy's `minimal_polynomial(|w|^2)` decides unequal-resistance equality in ~18 ms. For $\rho=1$, an overdetermined `grevlex` Gröbner basis decides simple exact rational witnesses (1,770 W in 0.70 s; a three-distinct-power rational witness in 1.70 s), but stalls in pure-Python SymPy on generic unequal triples with distinct resistances.
 
-**Next test.** Independently review `source_asymmetry_check.py` and `r3_z3.py`, or extend the exact rational pruner to simultaneous 3-way `(power x resistance x source-magnitude)` boxes (pruning the 288 mixed vertices with derivative-sign fixing on both $d_j$ and $s_j$). For exact algebraic equality at moving-neutral unequal corners, test a compiled Gröbner/resultant backend or keep high-precision rational refinement for non-equality cases.
+**Next test.** Independently review `source_asymmetry_check.py`, `r3_z3.py`, and `source_box_3way.py`, or extend coupled 3-way pruning to simultaneous source-angle boxes (`±1.1°`) and 4-way `(power × resistance × magnitude × angle)` boxes. For exact algebraic equality at moving-neutral unequal corners, test a compiled Gröbner/resultant backend or keep high-precision rational refinement for non-equality cases.
