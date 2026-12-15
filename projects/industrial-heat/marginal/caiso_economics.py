@@ -286,12 +286,14 @@ def sim_endo_competitive(d25, res25, d_sol_gw, d_ebat_gwh, xs, ys, p_base, curt_
     sol_a2 = sol_add.reshape(days, 24)
     sys0 = d25["Sys"].reshape(days, 24)
     sys1 = sim_sys.reshape(days, 24)
+    sys_nobat = sim_nobat.reshape(days, 24)
     bat_curt = np.maximum(0.0, sim_nobat - sim_sys).reshape(days, 24)
     p_obs2 = p_base.reshape(days, 24)
     p_hat0 = np.interp(res25, xs, ys).reshape(days, 24)
     p_cap = (d_ebat_gwh * 1000.0) / 4.0
 
-    res_new -= (sol_a2 - np.maximum(0.0, sys1 - sys0))
+    # Subtract net non-curtailed added solar BEFORE new-battery curtailment absorption (avoids double-counting bat_curt)
+    res_new -= (sol_a2 - np.maximum(0.0, sys_nobat - sys0))
     if d_ebat_gwh > 0:
         for day in range(days):
             chg_h = bat_curt[day].copy()
@@ -324,7 +326,7 @@ def sim_endo_competitive(d25, res25, d_sol_gw, d_ebat_gwh, xs, ys, p_base, curt_
                     break
                 h_lo = int(np.argmin(np.where(c_mask, pv, 1e9)))
                 h_hi = int(np.argmax(np.where(d_mask, pv, -1e9)))
-                if pv[h_lo] >= 0.85 * pv[h_hi] - 0.5:
+                if h_lo == h_hi or pv[h_hi] <= 0.0 or pv[h_lo] >= 0.85 * pv[h_hi] - 0.5:
                     break
                 step = min(rem_e, 250.0, p_cap - chg_h[h_lo], (p_cap - dis_h[h_hi]) / 0.85)
                 if step <= 1.0:
@@ -377,18 +379,18 @@ def run_endogenous_section(obs, cache, d25, cems, base):
     ):
         sim_sys, p_np = sim_endo_competitive(d25, res25, ds, db, xs_np, ys_np, np15, 0.0)
         _, p_sp = sim_endo_competitive(d25, res25, ds, db, xs_sp, ys_sp, sp15, -10.0)
-        ef1 = cems * (1.0 - (sim_sys > 0).astype(float))
+        ef100 = cems * (1.0 - np.minimum(sim_sys, 100.0) / 100.0)
         ef1k = cems * (1.0 - np.minimum(sim_sys, 1000.0) / 1000.0)
         print(f"  {lbl:34s} (Sys={sim_sys.sum()/1e6:5.2f} TWh):")
         for plbl, pr in (("Fixed-2025 NP15", np15), ("Endog NP15", p_np), ("Endog SP15", p_sp)):
-            off = dispatch(replace(base, store=0.0), pr, {"e1": ef1, "e1k": ef1k})
-            on = dispatch(base, pr, {"e1": ef1, "e1k": ef1k})
+            off = dispatch(replace(base, store=0.0), pr, {"e100": ef100, "e1k": ef1k})
+            on = dispatch(base, pr, {"e100": ef100, "e1k": ef1k})
             save = off["cost"] - on["cost"]
             spr = pr.reshape(365, 24)[:, 17:21].mean() - pr.reshape(365, 24)[:, 9:15].mean()
-            r1 = sum(off["ranges"]["e1"]) / 2
+            r100 = sum(off["ranges"]["e100"]) / 2
             r1k = sum(off["ranges"]["e1k"]) / 2
             print(f"    {plbl:16s} | eve-mid=${spr:5.2f}/MWh | save=${save:7,.0f}/yr | "
-                  f"1-plant={fmt_range_pct(*on['ranges']['e1'], r1)} | 1000MW={fmt_range_pct(*on['ranges']['e1k'], r1k)}")
+                  f"100MW={fmt_range_pct(*on['ranges']['e100'], r100)} | 1000MW={fmt_range_pct(*on['ranges']['e1k'], r1k)}")
 
 
 def main():
@@ -411,15 +413,17 @@ def main():
     tot, _, _ = read_campd([str(obs / "emissions-hourly-2025-ca.csv")], {})
     series = {t + timedelta(hours=1): (v[0], None, v[1]) for t, v in tot.items()}
     cems = hourly(marginal_table(series, 0, 0))
-    share, _ = sr.shares(str(obs / "production-and-curtailments-data-june-december-2025.xlsx"))
+    xlsx_25 = str(obs / "production-and-curtailments-data-june-december-2025.xlsx")
+    share, _ = sr.shares(xlsx_25)
     sh_sys = share["System"]
-    # Volume-weighted 100 MW and 1,000 MW fleet zero-emission shares from 2025 5-min System curtailment
-    sys_mw = d25["Sys"]
+    # Exact 5-minute volume-weighted 100 MW and 1,000 MW fleet zero-emission shares (avoids hourly Jensen bias)
+    sh_100 = sr.shares(xlsx_25, scale=100.0)[0]["System"]
+    sh_1000 = sr.shares(xlsx_25, scale=1000.0)[0]["System"]
     rates = {
         "cems": cems,
         "sys1": cems * (1.0 - sh_sys),
-        "sys100": cems * (1.0 - np.minimum(sys_mw, 100.0) / 100.0),
-        "sys1000": cems * (1.0 - np.minimum(sys_mw, 1000.0) / 1000.0),
+        "sys100": cems * (1.0 - sh_100),
+        "sys1000": cems * (1.0 - sh_1000),
     }
 
     _, cop_la = load_era5_cop(obs / "temp2025_la.json")

@@ -17,12 +17,13 @@ Tests three revenue-neutral allocations of PG&E B-20's annual demand-charge reve
 Key finding across all 2,179 PG&E feeders:
   * Dedicated Commercial/Industrial feeders (63 feeders, <50% residential, >=20 C&I customers)
     peak predominantly at midday (58.7% peak in hours 09-15; 59.0% of top-7 MonthHours in
-    09-15), whereas 94.8% of Residential, 94.8% of Agricultural (86.7% with reverse solar
-    flow) and 97.4% of Yolo County (VCE pilot area) feeders peak in the evening or night.
+    09-15), whereas 96.4% of Residential (94.8% evening + 1.6% overnight), 94.8% of Agricultural
+    (86.7% with reverse solar flow) and 97.4% of Yolo County (VCE pilot area) feeders peak in
+    the evening or night.
   * The Top-200 scarcity adder preserves the curtailment-aware CO2 decrease on EVERY tested
-    Yolo/VCE (38/38), Agricultural (173/173) and C&I (63/63) feeder (0 reversals; -3.3% to
-    -5.4% on CEMS changes), because ~210 scarcity hours leave 97.5% of the year governed by
-    NP15 midday wholesale prices.
+    Yolo/VCE (38/38), Agricultural (173/173) and C&I (63/63) feeder (0/265 unique feeders;
+    -3.3% to -5.4% on CEMS changes), because ~211-271 scarcity hours leave ~97% of the year
+    governed by NP15 midday wholesale prices.
   * By contrast, whole-curve or broad-threshold (>80% peak) circuit-load pricing flips
     daytime-peaking C&I feeders to CO2 increases (up to +7.1% under Quad>80% and +11.1%
     under FullQuad on C&I feeders, and +12.5% on a spring-midday-peaking Ag feeder), while
@@ -266,7 +267,7 @@ def main():
         return add
 
     plant_e = plants(2025, 5.0)["E"]
-    plant_16 = replace(plant_e, import_cap=1.6, charge=2.0)
+    plant_16 = replace(plant_e, import_cap=1.6, charge=3.0)
     base_p = replace(plant_e, store=0.0)
     off = dispatch(base_p, np15, rates)
     ref_c = sum(off["ranges"]["chg"]) / 2.0
@@ -333,10 +334,12 @@ def main():
             ct = np.array([v[0] for v in res_list])
             lt = np.array([v[1] for v in res_list])
             print(
-                f"    {mlbl}: CEMS chg med={np.median(ct):+6.2f}% [p10={np.percentile(ct,10):+6.2f}%, "
+                f"    {mlbl}: CEMS chg med={np.median(ct):+6.2f}% [min={ct.min():+6.2f}%, p10={np.percentile(ct,10):+6.2f}%, "
                 f"p90={np.percentile(ct,90):+6.2f}%, max={ct.max():+6.2f}%] | >0%: {int((ct>0).sum()):2d}/{len(ct)} "
                 f"(lvl >0%: {int((lt>0).sum()):2d}/{len(lt)})"
             )
+    uniq_fids = sorted({fid for _, fids in groups for fid in fids})
+    print(f"  Unique tested feeders across Yolo + C&I + Ag: {len(uniq_fids)}")
 
 
 if __name__ == "__main__":

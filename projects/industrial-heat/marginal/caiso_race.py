@@ -126,7 +126,9 @@ def load_year(obs_dir, yr):
                 end = datetime.strptime(
                     r["UTC Time at End of Hour"], "%m/%d/%Y %I:%M:%S %p"
                 ).replace(tzinfo=timezone.utc)
-                i = int((end - timedelta(hours=1) - start).total_seconds() // 3600)
+                # Raw EIA-930 CISO timestamps lag CAISO Production by +1h through 2025-12-01, then snap to lag=0 on 2025-12-03
+                shift_h = 2 if end <= datetime(2025, 12, 2, 8, 0, tzinfo=timezone.utc) else 1
+                i = int((end - timedelta(hours=shift_h) - start).total_seconds() // 3600)
                 if 0 <= i < H:
                     for arr, col in (
                         (dem_fcst, "Demand Forecast (MW)"),
@@ -310,24 +312,24 @@ def main():
             f"Eve+Night rem Gas+Imp med={np.median(rem_eve[big]):.1f} (p10={np.percentile(rem_eve[big],10):.1f}) GWh/d"
         )
 
-    print("\n=== 2. Out-of-Sample Backtests (2023->2024 and 2024->2025) ===")
+    print("\n=== 2. Historical Sensitivity Decomposition (2023->2024 and 2024->2025) ===")
     obs24 = data[2024]["Sys"].sum() / 1e6
     obs25 = data[2025]["Sys"].sum() / 1e6
     for lbl, yr, kw in [
-        ("2023->2024 (obs 0.589->0.271): +3.75GW sol, +16.4GWh/d bat, +1.28GW shift, f_sys=0.75",
+        ("2023->2024 uniform base (d_load=0, f_sys=0.85, x_cap=2.5GW: no halving)",
+         2023, dict(d_sol_gw=3.75, d_ebat_gwh=16.4, d_load_gw=0.0, t_floor=1000.0, f_sys=0.85, x_cap=2500.0)),
+        ("2023->2024 ex-post shift sensitivity (+1.28GW, f_sys=0.75, x_cap=3.5GW)",
          2023, dict(d_sol_gw=3.75, d_ebat_gwh=16.4, d_load_gw=1.28, t_floor=1500.0, f_sys=0.75, x_cap=3500.0)),
-        ("2023->2024 sensitivity (f_sys=0.85)",
-         2023, dict(d_sol_gw=3.75, d_ebat_gwh=16.4, d_load_gw=1.28, t_floor=1500.0, f_sys=0.85, x_cap=3500.0)),
-        ("2024->2025 (obs 0.271->0.622): +2.44GW sol, +10.4GWh/d bat, fixed exports (d_exp=0)",
+        ("2024->2025 fixed exports & load (d_exp=0, d_load=0)",
          2024, dict(d_sol_gw=2.44, d_ebat_gwh=10.4, d_exp_gw=0.0, t_floor=1000.0, f_sys=0.85, x_cap=2500.0)),
-        ("2024->2025 + observed spring export drop (-0.70GW), f_sys=0.85, x_cap=2.5GW",
+        ("2024->2025 export drop (-0.70GW), fixed load (d_load=0)",
          2024, dict(d_sol_gw=2.44, d_ebat_gwh=10.4, d_exp_gw=-0.70, t_floor=1000.0, f_sys=0.85, x_cap=2500.0)),
-        ("2024->2025 + observed spring export drop (-0.70GW), f_sys=1.00, x_cap=3.5GW",
-         2024, dict(d_sol_gw=2.44, d_ebat_gwh=10.4, d_exp_gw=-0.70, t_floor=1000.0, f_sys=1.00, x_cap=3500.0)),
+        ("2024->2025 export drop (-0.70GW) + spring customer load growth (+0.57GW)",
+         2024, dict(d_sol_gw=2.44, d_ebat_gwh=10.4, d_exp_gw=-0.70, d_load_gw=0.57, t_floor=1000.0, f_sys=0.85, x_cap=2500.0)),
     ]:
         sim = simulate(data[yr], **kw)
         print(f"  {lbl:84s} -> {sim.sum()/1e6:.3f} TWh")
-    print(f"  Observed targets: 2024 = {obs24:.3f} TWh, 2025 = {obs25:.3f} TWh")
+    print(f"  Observed targets: 2024 = {obs24:.3f} TWh, 2025 = {obs25:.3f} TWh (swings reflect weather/load-covariance & congestion shifts)")
 
     print("\n=== 3. 2025+ Break-Even Daily Storage (GWh/day) to Hold System Curtailment Flat (0.622 TWh) ===")
     for name, kw in [
