@@ -418,7 +418,7 @@ def run_synthetic_and_conformal(D, msite, sites):
     # -------------------------------------------------------------------------
     # Part 2: Honest 90% Interval Calibration (AR(1) vs Within-Bldg LBO vs LOSO Conformal)
     # -------------------------------------------------------------------------
-    print("\n=== PART 2: HONEST 90% INTERVAL CALIBRATION (360d -> 56d, 18 HELD-OUT SITES) ===")
+    print("\n=== PART 2: HONEST 90% INTERVAL CALIBRATION (360d -> 56d, LEAVE-ONE-SITE-OUT) ===")
     valid = np.isfinite(err_reg) & np.isfinite(INT_P90)
     site_mat = np.broadcast_to(ms_site[:, None], (M, K))
     for label_set, mask_set in [("All valid windows", valid), ("Stability-screened", valid & STABLE)]:
@@ -428,7 +428,7 @@ def run_synthetic_and_conformal(D, msite, sites):
         cv_v = CV[mask_set]
         st_v = site_mat[mask_set]
         uniq_sites = np.unique(st_v)
-        print(f"\n  [{label_set}, n={len(e_abs):,}]")
+        print(f"\n  [{label_set}, n={len(e_abs):,}, sites={len(uniq_sites)}]")
         print(f"    AR(1) textbook 90%       : cov={np.mean(e_abs <= hw_ar1):5.1%}  med_hw={np.median(hw_ar1):5.1%}  "
               f"CV<5% cov={np.mean((e_abs <= hw_ar1)[cv_v < 0.05]):5.1%}")
         print(f"    Within-bldg LBO p90      : cov={np.mean(e_abs <= hw_int):5.1%}  med_hw={np.median(hw_int):5.1%}  "
@@ -442,16 +442,18 @@ def run_synthetic_and_conformal(D, msite, sites):
             covs = np.zeros(len(e_abs), bool)
             hws = np.zeros(len(e_abs))
             site_covs = []
+            all_site_covs = []
             for us in uniq_sites:
                 te = st_v == us
                 q90 = np.quantile(e_abs[~te] / scale[~te], 0.90)
                 hw = q90 * scale[te]
                 hws[te] = hw
                 covs[te] = e_abs[te] <= hw
+                all_site_covs.append(float(np.mean(covs[te])))
                 if te.sum() >= 20:
                     site_covs.append(float(np.mean(covs[te])))
             print(f"    {cname:25s}: cov={np.mean(covs):5.1%}  med_hw={np.median(hws):5.1%}  p90_hw={np.quantile(hws, 0.90):5.1%}  "
-                  f"CV<5% cov={np.mean(covs[cv_v < 0.05]):5.1%}  site_range={min(site_covs):.0%}-{max(site_covs):.0%}")
+                  f"CV<5% cov={np.mean(covs[cv_v < 0.05]):5.1%}  site>=20({len(site_covs)}/{len(uniq_sites)})={min(site_covs):.0%}-{max(site_covs):.0%}  all={min(all_site_covs):.0%}-{max(all_site_covs):.0%}")
 
     # Screened CV-Ridge SC raw LOSO conformal
     mask_sc = valid & STABLE & np.isfinite(err_ridge25)
@@ -506,8 +508,8 @@ def run_synthetic_and_conformal(D, msite, sites):
               f"56d est med={np.median(y_cool[msel]):+5.1%}, bias(est-ann)={np.median(y_cool[msel] - true_ann[msel]):+5.1%}, "
               f"reads<=0% in {np.mean(y_cool[msel] <= 0):5.1%}")
 
-    # Ramp-in contamination
-    print(f"\n  [Early commissioning ramp-in on stable windows (n={len(ramp_records[(0.10, 14)]):,})]")
+    # Early step-cut commissioning contamination (full step cut starting 14d or 28d before project date)
+    print(f"\n  [Early step-cut commissioning on stable windows (n={len(ramp_records[(0.10, 14)]):,})]")
     for cut in (0.10, 0.15):
         for rdays in (14, 28):
             arr = ramp_records[(cut, rdays)]
@@ -515,9 +517,12 @@ def run_synthetic_and_conformal(D, msite, sites):
             ests = np.array([r[1] for r in arr], float)
             clean = np.array([r[2] for r in arr], float)
             kept = ~rejs
-            print(f"    {cut:4.0%} cut starting {rdays:2d}d early: screen REJECTS {rejs.mean():5.1%} "
-                  f"(kept n={kept.sum():4d}); kept med est={np.nanmedian(ests[kept]):5.1%} vs clean {np.median(clean):5.1%} "
-                  f"(atten={np.nanmedian(ests[kept]) - np.median(clean):+4.1%})")
+            med_est = float(np.nanmedian(ests[kept]))
+            med_cln_kept = float(np.nanmedian(clean[kept]))
+            med_paired = float(np.nanmedian(ests[kept] - clean[kept]))
+            print(f"    {cut:4.0%} step-cut starting {rdays:2d}d early: screen REJECTS {rejs.mean():5.1%} "
+                  f"(kept n={kept.sum():4d}); kept med={med_est:5.1%} vs matched clean={med_cln_kept:5.1%} "
+                  f"(paired atten={med_paired:+4.1%})")
 
     # -------------------------------------------------------------------------
     # Part 4: Honest 90% Portfolio MDS (Unscreened vs Stability-Screened)

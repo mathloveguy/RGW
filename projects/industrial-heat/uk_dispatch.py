@@ -30,7 +30,7 @@ import time
 from pathlib import Path
 
 import numpy as np
-from scipy.optimize import linprog
+from scipy.optimize import Bounds, LinearConstraint, linprog, milp
 from scipy.sparse import csc_matrix, lil_matrix
 
 HEAT_NIGHT = 1.00   # MW_th (18:00-06:00 UTC)
@@ -159,8 +159,69 @@ def carnot_cop(t_air_c, t_sink_c=75.0, eta_lorenz=0.50):
     return np.clip(eta_lorenz * t_hot / np.maximum(t_hot - t_cold, 15.0), 1.3, 6.0)
 
 
+def _solve_milp_block(pe, cp, cap, hd, price_gas, tes_cap, eta_tes, cyclic=False):
+    """Exact HiGHS MILP forbidding simultaneous TES charge/discharge (c[t] * d[t] == 0).
+
+    Binary exclusivity variables u[t] in {0, 1} are placed on slots with pe[t] <= 0
+    (where eta_tes < 1 would otherwise allow unphysical negative-price heat dissipation).
+    """
+    n = len(pe)
+    # Enforce mutual exclusion on every slot of the block (for cyclic 17,520-slot runs, only on low-price slots)
+    exc_idx = np.arange(n) if not cyclic else np.flatnonzero(pe < 50.0)
+    k = len(exc_idx)
+    nvar = 5 * n + k
+    c_obj = np.zeros(nvar)
+    c_obj[:n] = DT * pe
+    c_obj[n:2 * n] = DT * price_gas
+    c_obj[2 * n:3 * n] = 1e-7
+
+    idx = np.arange(n)
+    eq_rows = np.concatenate([idx, idx, idx, idx, n + idx, n + idx, n + idx])
+    eq_cols = np.concatenate([idx, n + idx, 2 * n + idx, 3 * n + idx,
+                              4 * n + idx, 2 * n + idx, 3 * n + idx])
+    eq_vals = np.concatenate([cp, np.full(n, BOILER_EFF), np.full(n, -1.0), np.full(n, 1.0),
+                              np.ones(n), np.full(n, -DT), np.full(n, DT / eta_tes)])
+    if cyclic:
+        p_rows = n + idx
+        p_cols = 4 * n + ((idx - 1) % n)
+        p_vals = np.full(n, -1.0)
+    else:
+        p_rows = n + idx[1:]
+        p_cols = 4 * n + idx[:-1]
+        p_vals = np.full(n - 1, -1.0)
+
+    mc = cap[exc_idx] * cp[exc_idx]
+    md = hd[exc_idx]
+    k_idx = np.arange(k)
+    r_c = 2 * n + k_idx
+    r_d = 2 * n + k + k_idx
+    ineq_rows = np.concatenate([r_c, r_c, r_d, r_d])
+    ineq_cols = np.concatenate([2 * n + exc_idx, 5 * n + k_idx, 3 * n + exc_idx, 5 * n + k_idx])
+    ineq_vals = np.concatenate([np.ones(k), -mc, np.ones(k), md])
+
+    A = csc_matrix(
+        (np.concatenate([eq_vals, p_vals, ineq_vals]),
+         (np.concatenate([eq_rows, p_rows, ineq_rows]),
+          np.concatenate([eq_cols, p_cols, ineq_cols]))),
+        shape=(2 * n + 2 * k, nvar),
+    )
+    lb_c = np.concatenate([hd, np.zeros(n), np.full(2 * k, -np.inf)])
+    ub_c = np.concatenate([hd, np.zeros(n), np.zeros(k), md])
+    ub_v = np.concatenate([cap, np.full(3 * n, np.inf), np.full(n, tes_cap), np.ones(k)])
+    if not cyclic:
+        ub_v[5 * n - 1] = 0.0
+    integrality = np.zeros(nvar)
+    integrality[5 * n:] = 1
+    res = milp(c=c_obj, integrality=integrality,
+               bounds=Bounds(np.zeros(nvar), ub_v),
+               constraints=LinearConstraint(A, lb_c, ub_c))
+    assert res.success, f"HiGHS MILP failed: {res.message}"
+    x = res.x
+    return x[:n], x[n:2 * n], x[2 * n:3 * n], x[3 * n:4 * n]
+
+
 def solve_dispatch(price_e, price_gas, cop, cap_e, heat_dem, *, tes_cap=12.0, eta_tes=ETA_TES, daily_reset=True):
-    """Exact HiGHS LP for half-hourly HP + gas boiler + TES dispatch (keyword-only storage args)."""
+    """Exact HiGHS LP/MILP for half-hourly HP + gas boiler + TES dispatch (no simultaneous charge/discharge)."""
     T = len(price_e)
     if tes_cap == 0.0:
         e_max_heat = heat_dem / cop
@@ -203,8 +264,11 @@ def solve_dispatch(price_e, price_gas, cop, cap_e, heat_dem, *, tes_cap=12.0, et
             res = linprog(c_obj, A_eq=A.tocsc(), b_eq=b, bounds=bounds, method="highs")
             assert res.success, f"Day {day} LP failed: {res.message}"
             x = res.x
-            e_all[sl], g_all[sl], c_all[sl], d_all[sl] = x[:n], x[n:2 * n], x[2 * n:3 * n], x[3 * n:4 * n]
-            tot_cost += float(DT * np.sum(pe * e_all[sl] + price_gas * g_all[sl]))
+            ed, gd, cd, dd = x[:n], x[n:2 * n], x[2 * n:3 * n], x[3 * n:4 * n]
+            if float(np.max(np.minimum(cd, dd))) > 1e-6:
+                ed, gd, cd, dd = _solve_milp_block(pe, cp, cap, hd, price_gas, tes_cap, eta_tes, cyclic=False)
+            e_all[sl], g_all[sl], c_all[sl], d_all[sl] = ed, gd, cd, dd
+            tot_cost += float(DT * np.sum(pe * ed + price_gas * gd))
         e, g, c, d, cost = e_all, g_all, c_all, d_all, tot_cost
     else:
         c_obj = np.zeros(5 * T)
@@ -224,11 +288,14 @@ def solve_dispatch(price_e, price_gas, cop, cap_e, heat_dem, *, tes_cap=12.0, et
         assert res.success, f"Full-year LP failed: {res.message}"
         x = res.x
         e, g, c, d = x[:T], x[T:2 * T], x[2 * T:3 * T], x[3 * T:4 * T]
+        if float(np.max(np.minimum(c, d))) > 1e-6:
+            e, g, c, d = _solve_milp_block(price_e, cop, cap_e, heat_dem, price_gas, tes_cap, eta_tes, cyclic=True)
         cost = float(DT * np.sum(price_e * e + price_gas * g))
 
-    # Strict physical conservation checks
+    # Strict physical conservation & mutual-exclusion checks
     assert abs(DT * float(np.sum(d)) - eta_tes * DT * float(np.sum(c))) < 1e-5, "TES yield conservation violated"
     assert float(np.max(np.abs(cop * e + BOILER_EFF * g + d - c - heat_dem))) < 1e-6, "Heat balance violated"
+    assert float(np.max(np.minimum(c, d))) < 1e-6, "Unphysical simultaneous TES charge/discharge detected"
     return e, g, c, d, cost
 
 

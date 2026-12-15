@@ -19,9 +19,9 @@ Five tests answering open questions in REFLIGHT.md:
   4. Empirical multi-pass nondetection check: measures directly how often a source still
      emits on a later clear pass after 1, 2 or 3 consecutive quiet clear passes (testing
      the independence caveat in REFLIGHT.md without assuming geometric compounding).
-  5. Two-component survival curve fit r(dt) = p_pers + (1 - p_pers) * exp(-dt / tau) by
+  5. Two-component survival curve fit r(dt) = p_pers + p_trans * exp(-dt / tau) by
      exact binomial MLE across inter-pass gaps (1-3, 4-7, 8-14, 15-30, 31-60, >60 d),
-     with profile-likelihood 95% intervals and radius/cloud/end-date sensitivities.
+     with LRT against a constant rate and radius/cloud/end-date sensitivities.
 
 Run from the repository root with downloaded STAC JSONs (see REFLIGHT.md):
     python3 projects/methane-repairs/triage.py /tmp/obs/carbonmapper
@@ -243,16 +243,27 @@ def main():
         bf = 1.0 / (1.0 - r) if r < 1.0 else float("inf")
         print(f"  After {lbl:14s}: next clear pass={hits:3d}/{n:3d} ({100*r:4.1f}%) | "
               f"max 1-pass BF={bf:4.2f}x | med q={np.median(qs):.0f} kg/h")
+    # Also check strictly clear-pass 2nd detections (excluding cloudy-pass 2nd detections)
+    c2_hits = c2_n = 0
+    for s in og_all:
+        cdets = [d for d in s["det"] if d in set(s["clear"])]
+        if len(cdets) >= 2 and cdets[1] <= date(2026, 8, 31):
+            nxt = [x for x in s["clear"] if x > cdets[1]]
+            if nxt:
+                c2_n += 1
+                c2_hits += int(nxt[0] in s["det_set"])
+    print(f"  After 2nd CLEAR det   : next clear pass={c2_hits:3d}/{c2_n:3d} ({100*c2_hits/max(1,c2_n):4.1f}%)")
 
     # Consistent flux-weighted breakdown on sources with >=3 later clear passes (n=423)
-    # Count ONLY flux on d0 plus clear later passes (so every source is measured on the exact clear-pass basis!)
+    # Separate discovery-pass-included flux from unbiased post-d0 clear-pass flux!
     sub3 = [s for s in og_wp if len(s["later"]) >= 3]
     def clear_flux(s):
         return s["em"][s["d0"]] + sum(s["em"][d] for d in s["later"] if d in s["det_set"])
+    def post_d0_flux(s):
+        return sum(s["em"][d] for d in s["later"] if d in s["det_set"])
     tot_q0_3 = sum(s["em"][s["d0"]] for s in sub3)
     tot_cf_3 = sum(clear_flux(s) for s in sub3)
-    # Also rate-weighted average persistence across sub3 (weighting each source by its mean detected flux!)
-    tot_mean_q = sum(np.mean([s["em"][d] for d in [s["d0"]] + [x for x in s["later"] if x in s["det_set"]]]) for s in sub3)
+    tot_pf_3 = sum(post_d0_flux(s) for s in sub3)
     print(f"  Flux breakdown across n={len(sub3)} Oil & Gas sources with >=3 later clear passes (clear-pass basis):")
     for lbl, pred in (
         ("0 later clear plumes (0%)", lambda s: sum(d in s["det_set"] for d in s["later"]) == 0),
@@ -263,9 +274,9 @@ def main():
         g = [s for s in sub3 if pred(s)]
         q0_sh = 100.0 * sum(s["em"][s["d0"]] for s in g) / tot_q0_3
         cf_sh = 100.0 * sum(clear_flux(s) for s in g) / tot_cf_3
-        # Flux-weighted recurrence rate on later clear passes within group
+        pf_sh = 100.0 * sum(post_d0_flux(s) for s in g) / tot_pf_3
         print(f"    {lbl:28s}: {len(g):3d}/{len(sub3)} ({100*len(g)/len(sub3):4.1f}%) | "
-              f"q0 flux={q0_sh:4.1f}% | clear-pass cumulative flux={cf_sh:4.1f}%")
+              f"q0={q0_sh:4.1f}% | d0+later={cf_sh:4.1f}% | post-d0 only={pf_sh:5.1f}%")
 
     print("\n=== 4. Empirical Multi-Pass Nondetection Check (Testing Independence After k Quiet Clear Passes) ===")
     # For sources with >= k+1 later clear passes: conditioned on seeing NO plume on the first k consecutive
@@ -291,23 +302,29 @@ def main():
             print(f"    After {k_quiet} consecutive quiet clear passes: n={elig:3d} | "
                   f"plume on pass {k_quiet+1}: {hit_next:3d}/{elig:3d} ({100*hit_next/max(1,elig):4.1f}%) | "
                   f"plume on ANY later pass: {hit_any:3d}/{elig:3d} ({100*hit_any/max(1,elig):4.1f}%)")
-    # Also compute exact empirical multi-pass Bayes factor P(k consecutive quiet | stopped) / P(k consecutive quiet | repeat)
-    # Using repeat sources (seen >= 2 times) as the empirical benchmark for an ongoing emitter!
-    rep_srcs = [s for s in og_all if len(s["det"]) >= 2]
-    print("  Empirical quiet-streak probability for confirmed repeat emitters (sources seen >=2 times, post-2nd det):")
+    # Compute empirical multi-pass Bayes factors on BOTH:
+    # (a) Unbiased still-active repeat cohort (post-d2 sources with >=4 later clear passes that emit on pass 4+,
+    #     so passes 1-3 are completely unconditioned and stopped 2-pass events are excluded), and
+    # (b) Fixed uncensored all-repeat cohort (>=3 later clear passes post-d2, incl. sources that stopped after d2).
+    rep_srcs = [s for s in og_all if len(s["det"]) >= 2 and s["det"][1] <= date(2026, 8, 31)]
+    active_4p = [s for s in rep_srcs
+                 if len([x for x in s["clear"] if x > s["det"][1]]) >= 4
+                 and any(x in s["det_set"] for x in [x for x in s["clear"] if x > s["det"][1]][3:])]
+    print(f"  Unbiased still-active repeat cohort (emit again on pass 4+ post-d2, n={len(active_4p)}):")
     for k_q in (1, 2, 3):
-        n_e = n_q = 0
-        for s in rep_srcs:
-            d2 = s["det"][1]
-            if d2 > date(2026, 8, 31):
-                continue
-            lp = [x for x in s["clear"] if x > d2]
-            if len(lp) >= k_q:
-                n_e += 1
-                n_q += int(all(x not in s["det_set"] for x in lp[:k_q]))
-        pq = n_q / max(1, n_e)
-        bf_emp = 1.0 / max(pq, 1e-9)
-        print(f"    {k_q} consecutive quiet clear passes: {n_q:3d}/{n_e:3d} ({100*pq:4.1f}%) -> empirical max BF = {bf_emp:4.2f}x")
+        n_q = sum(all(x not in s["det_set"] for x in [x for x in s["clear"] if x > s["det"][1]][:k_q]) for s in active_4p)
+        pq = n_q / max(1, len(active_4p))
+        print(f"    {k_q} consecutive quiet clear passes: {n_q:3d}/{len(active_4p):3d} ({100*pq:4.1f}%) -> empirical max BF = {1.0/max(pq,1e-9):4.2f}x")
+    uncens_3 = [s for s in rep_srcs if len([x for x in s["clear"] if x > s["det"][1]]) >= 3]
+    q3_4th = [s for s in uncens_3 if all(x not in s["det_set"] for x in [x for x in s["clear"] if x > s["det"][1]][:3])
+              and len([x for x in s["clear"] if x > s["det"][1]]) >= 4]
+    reemit_u = sum(any(x in s["det_set"] for x in [x for x in s["clear"] if x > s["det"][1]][3:]) for s in q3_4th)
+    print(f"  All 2+-det sources fixed uncensored cohort (>=3 clear passes post-d2, incl. stopped events, n={len(uncens_3)}):")
+    for k_q in (1, 2, 3):
+        n_q = sum(all(x not in s["det_set"] for x in [x for x in s["clear"] if x > s["det"][1]][:k_q]) for s in uncens_3)
+        pq = n_q / max(1, len(uncens_3))
+        print(f"    {k_q} consecutive quiet clear passes: {n_q:3d}/{len(uncens_3):3d} ({100*pq:4.1f}%) -> upper-bound quiet rate (BF <= {1.0/max(pq,1e-9):4.2f}x)")
+    print(f"    Unique post-d2 sources quiet x3 that re-emit on pass 4+: {reemit_u}/{len(q3_4th)} ({100*reemit_u/max(1,len(q3_4th)):.1f}%)")
 
     print("\n=== 5. Inter-Pass Survival Curve & Two-Component Binomial MLE (All 7 Basins 1B2) ===")
     bins = ((1, 3), (4, 7), (8, 14), (15, 30), (31, 60), (61, 9999))

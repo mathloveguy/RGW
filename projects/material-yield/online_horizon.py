@@ -244,18 +244,18 @@ def lane_step(width, depth, defects, part, x_cur, kerf=0):
                    for a, _, c, _ in defects):
                 continue
             y_cands = [0, tk, slack_y] + [d + 1 + kerf for a, _, c, d in defects if x_end >= a and c >= x]
-            y_ok = False
-            for y in y_cands:
+            y_placed = None
+            for y in sorted(set(y_cands)):
                 if y < 0 or y > slack_y or (0 < y < tk) or (0 < slack_y - y < tk):
                     continue
                 y_lo = y - kerf if y > 0 else y
                 y_hi = y + h + kerf if y + h < depth else y + h
                 if all(x_end < a or c < x or y_hi < b or d < y_lo for a, b, c, d in defects):
-                    y_ok = True
+                    y_placed = y
                     break
-            if y_ok:
+            if y_placed is not None:
                 if best is None or x_end < best[0]:
-                    best = (x_end, w, h)
+                    best = (x_end, w, h, y_placed)
                 break
     return best
 
@@ -349,22 +349,24 @@ def simulate_online(init_width, last_defects, fresh_defects_list, part_seq, expi
                         cand.append((-(H - res_h[0]) * init_width, "h", res_h))
                     if cand:
                         cand.sort()
-                        _, ax, (x_end, uw, uh) = cand[0]
+                        _, ax, (x_end, uw, uh, y0) = cand[0]
                         pl["axis"] = ax
                         pl["width"], pl["depth"] = (init_width, H) if ax == "v" else (H, init_width)
                         pl["x_cur"] = x_end
                         if mode == "shelf":
-                            pl["shelves"].append((x_end - uw, uw, uh))
+                            assert y0 + uh <= pl["depth"]
+                            pl["shelves"].append((x_end - uw, uw, y0 + uh))
                         placed = True
                         break
                 else:
                     defs = pl["defects_h"] if pl["axis"] == "h" else pl["defects_v"]
                     res = lane_step(pl["width"], pl["depth"], defs, part, pl["x_cur"], kerf)
                     if res is not None:
-                        x_end, uw, uh = res
+                        x_end, uw, uh, y0 = res
                         pl["x_cur"] = x_end
                         if mode == "shelf":
-                            pl["shelves"].append((x_end - uw, uw, uh))
+                            assert y0 + uh <= pl["depth"]
+                            pl["shelves"].append((x_end - uw, uw, y0 + uh))
                         placed = True
                         break
 
@@ -373,11 +375,12 @@ def simulate_online(init_width, last_defects, fresh_defects_list, part_seq, expi
             fresh_opened += 1
             res = lane_step(W, H, defs, part, 0, kerf)
             assert res is not None, f"Fresh plate placement failed for {part}"
-            x_end, uw, uh = res
+            x_end, uw, uh, y0 = res
+            assert y0 + uh <= H
             plates.append({
                 "is_init": False, "axis": "v", "width": W, "depth": H,
                 "defects_v": defs, "defects_h": [], "x_cur": x_end,
-                "shelves": [(x_end - uw, uw, uh)] if mode == "shelf" else [],
+                "shelves": [(x_end - uw, uw, y0 + uh)] if mode == "shelf" else [],
             })
 
         rem_area = 0.0
