@@ -75,3 +75,7 @@ EIA930_BALANCE_2023_Jan_Jun.csv,https://www.eia.gov/electricity/gridmonitor/sixM
 EIA930_BALANCE_2023_Jul_Dec.csv,https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2023_Jul_Dec.csv,42574041,c719fc1b513eec8982ce209b6e3173fc64b2d0d243f83d3bf0d8d1adf6222de2,2026-12-14
 production-and-curtailments-data-2025.xlsx,https://www.caiso.com/documents/production-and-curtailments-data-2025.xlsx,21271763,dbaaf8a3ca69bd56c64f91c421febd57ace6ec0897780730e207730c02a96c46,2026-12-14
 596142963.pdf,https://docs.cpuc.ca.gov/PublishedDocs/SupDoc/A2406014;A2412008/8881/596142963.pdf,3916380,0b670d1aac1f6abf63a37e804c6029b296edbf741e3473edc9328f4f539a31b4,2026-12-14
+project_level_2025.xlsx,https://data.openei.org/files/8783/Project-level_Solar_Value_2025.xlsx,2487624,ccb3ce133ab4d3e00d963674b769d63839f460fc052b4d74c971809ea6a4374a,2026-12-15
+user_guide_2026.pdf,https://data.openei.org/files/8783/User_Guide_Solar_Data_File_2026.pdf,265629,43a1b896a65b3d4df36c61e336b31aa68d827b4581766acf969a8596138994ba,2026-12-15
+feeder_detail.json,https://services2.arcgis.com/mJaJSax0KPHoCNB6/arcgis/rest/services/DRPComplianceRelProd/FeatureServer/35,922028,0d51549ea55b7eb1e6705f0c82326f42c6377769610cc348615b051572c96ccf,2026-12-15
+feeder_profiles.csv,https://services2.arcgis.com/mJaJSax0KPHoCNB6/arcgis/rest/services/DRPComplianceRelProd/FeatureServer/23,16360570,4b45695b2c8cc50e12b097d04ed91ea5be8340e911bc24a265599cbe0e037797,2026-12-15
