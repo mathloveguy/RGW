@@ -59,7 +59,12 @@ These retained results are audit fixtures and research evidence. Expanding their
 
 ## Route to outside use
 
-The RustPower correction packet (held locally) and [PowerFlowCVXRS covariance correction packet](covariance_review_v2.zip) are complete and unsent. Tested upstream heads still matched at 05:51 KST. Neither correction has been submitted to its upstream project.
+Both upstream corrections were submitted as pull requests on 15 December 2026 KST against the unchanged upstream HEADs (`1abc0ba4177159491777776c28200a7eab54834b` and `7f5bb658d6d648ec88e6d7fac1467c20fd86eb75`):
+
+- **RustPower PV-leaf condensation fallback** (9-line fallback in `src/kron_ecs/extract.rs` + `scripts/test_qlim_empty_host.py`): [chengts95/rustpower#18](https://github.com/chengts95/rustpower/pull/18).
+- **PowerFlowCVXRS Cholesky factor orientation** (2-line `.U` → `.L` fix in `src/main.jl`, backed by [covariance_review_v2.zip](covariance_review_v2.zip)): [dclee131/PowerFlowCVXRS#4](https://github.com/dclee131/PowerFlowCVXRS/pull/4).
+
+Both PRs are open and await upstream maintainer reproduction and review. Neither has been merged or adopted yet.
 
 The [outside-use experiment](EXTERNAL_USE_EXPERIMENT_v1.md) proposes maintainer reproduction first, then a source-bound certificate used in an actual engineering decision. A benchmark calculation, accepted patch, changed decision and measured physical effect are different stages. No tonnes are attributed to this session.
 
