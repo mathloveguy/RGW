@@ -162,9 +162,28 @@ This is a floating-point search at grid points, not an interval proof, and the r
 
 This is again a floating-point search at grid points, with four non-convex mixes chosen to bracket slopes rather than measured.
 
+### Measured residential ZIP and customer power factors
+
+[`eu_measured.py`](eu_measured.py) tests R12 and R15 using published measured residential ZIP models and power factors from [NREL OCHRE](https://github.com/NatLabRockies/OCHRE) (`ochre/defaults/ZIP Parameters.csv`) and [Bokhari et al. (2014)](https://doi.org/10.1109/TPWRD.2013.2285096) — covering appliances from Bokhari et al. (2014), [Hajagos & Danai (1998)](https://doi.org/10.1109/59.667386) (ASHP Heater, NREL OCHRE's default residential heat pump, with steep reactive ZIP $Q(m)=14.78m^2-23.71m+9.93$ and PF 0.84) and [Arif et al. (2018)](https://doi.org/10.1109/TSG.2017.2700436) (Clothes Washer, PF 0.65), plus Bokhari's six Summer residential load strata A–F (PF 0.868–0.960). All loads remain rated at 1.0 pu ($416/\sqrt{3}$ V), and every violating witness is re-verified with a 40-digit fixed-point solve.
+
+- **Measured ZIP breaks R15's 26 patterns even at uniform 0.95 rated PF.** Applying eight uniform measured residential ZIP models across all 55 customers under R15's reactive ranges (0.95 lagging to unity or 0.95 leading) keeps the 26 patterns intact on seven models, but **fails on Hajagos & Danai's ASHP Heater**. At the 26-pattern threshold $\lambda=1.573928$ on 0.95–1.10 pu, both all 26 phase patterns and all common phase fractions pass (B alone gives `639B = 0.950000026 pu`), yet turning on only `LOAD1` (bus 34) and `LOAD3` (bus 70) on phase A alongside phase B drops `639B` to **0.949999551 pu** (40-digit residual 0.0 V). Those two loads sit near 1.055 pu, where the ASHP's reactive ZIP raises $Q/P$ by $1.337\times$ (effective PF 0.915), flipping their sensitivity sign on `639B` while the other 19 phase-A loads still help it.
+- **Uniform measured residential PF breaks R12's seven phase patterns without customer heterogeneity.** Holding all 55 customers identical at published residential power factors breaks the seven on/off patterns whenever phase A's aggregate reactive drop makes a partial phase-A load worse for `639B` than either B alone or A+B. On 0.95–1.10 pu, individual witnesses undercut the seven-pattern threshold by **0.24%** for Bokhari Summer Stratum A (PF 0.868, ZIP: 1.491508 vs 1.495162), **0.70%** for Bokhari Refrigerator (PF 0.80, ZIP: 1.467646 vs 1.478062), **1.46%** for Hajagos ASHP (PF 0.84, ZIP: 1.459975 vs 1.481542; **1.64%** on 0.90–1.10 pu, 2.180039 vs 2.216310), and **0.26%** even for constant-power loads at uniform PF 0.84 (1.425281 vs 1.428941). Common phase fractions still catch these uniform-PF failures (negative common-fraction margin at each midpoint), because a uniform partial fraction of phase A already fails.
+- **Heterogeneous customer-specific PFs and ZIPs break both seven patterns and common phase fractions.** Assigning Bokhari Summer strata A–F by customer peak load, and drawing three deterministic customer mixes from NREL OCHRE's residential equipment pool (PF 0.65–1.00, tested with both measured ZIP and constant power), breaks the seven patterns in all **16 of 16** tested cases — and passes common phase fractions at the midpoint while failing individual choices in **15 of 16** cases (only `Bokhari Summer A-F (constP)` at 0.95–1.10 pu also shows a $-9.2\times 10^{-8}$ pu common-fraction dip).
+
+| Heterogeneous assignment (55 customers) | Band (pu) | 7-pattern threshold | Individual witness | Gap vs 7-pat | Binding bus & active loads (A, B, C) | Common-fraction margin at midpoint |
+|---|---:|---:|---:|---:|---|---:|
+| Bokhari Summer A–F (ZIP) | 0.95–1.10 | 1.554917 | 1.554781 | −0.01% | low at 639B (5, 19, 0) | +4.5 × 10⁻⁶ |
+| OCHRE mix seed 101 (ZIP) | 0.95–1.10 | 1.463829 | 1.436966 | **−1.84%** | low at 639B (10, 19, 0) | +8.7 × 10⁻⁴ |
+| OCHRE mix seed 101 (const P) | 0.90–1.10 | 1.899467 | 1.804714 | **−4.99%** | high at 604C (21, 13, 0) | +1.3 × 10⁻³ |
+| OCHRE mix seed 102 (ZIP) | 0.95–1.10 | 1.645235 | 1.621637 | **−1.43%** | low at 899B (10, 19, 0) | +6.9 × 10⁻⁴ |
+| OCHRE mix seed 103 (ZIP) | 0.95–1.10 | 1.580001 | 1.558171 | **−1.38%** | low at 639B (9, 19, 0) | +7.0 × 10⁻⁴ |
+| OCHRE mix seed 103 (ZIP) | 0.90–1.10 | 2.340970 | 2.309994 | **−1.32%** | low at 639B (9, 19, 0) | +1.1 × 10⁻³ |
+
+The high-voltage failure in `OCHRE mix seed 101 (const P)` at 0.90–1.10 pu (−4.99%) arises from a distinct mechanism from R13: turning on all 21 phase-A loads plus only the 13 high-PF loads on phase B (leaving B's 6 low-PF loads idle) raises `604C` above 1.10 pu while both the seven patterns and common phase fractions pass. These runs are floating-point searches with 40-digit verified failure witnesses, not lower-bound proofs; the true worst individual thresholds may lie slightly lower still.
+
 ## Reproduce
 
-From the repository root, with the original [IEEE ZIP](https://cmte.ieee.org/pes-testfeeders/wp-content/uploads/sites/167/2017/08/European_LV_Test_Feeder_v2.zip) and [wheel](https://pypi.org/project/pandapower/3.5.6/#files) in the current directory, use Python 3.10 or newer. The audit uses the standard library. The proofs require NumPy (tested with 2.4.4) and only the ZIP. They verify a proposed bracket and stop on an unresolved decisive inequality. The inputs remain external.
+From the repository root, with the original [IEEE ZIP](https://cmte.ieee.org/pes-testfeeders/wp-content/uploads/sites/167/2017/08/European_LV_Test_Feeder_v2.zip) and [wheel](https://pypi.org/project/pandapower/3.5.6/#files) in the current directory, use Python 3.10 or newer. The audit uses the standard library. The proofs require NumPy (tested with 2.4.4) and only the ZIP. `eu_measured.py` also requires `mpmath`. They verify a proposed bracket and stop on an unresolved decisive inequality. The inputs remain external.
 
 ~~~sh
 d=projects/grid-envelopes
@@ -182,6 +201,7 @@ python3 "$d/eu_zip.py" "$z"
 python3 "$d/eu_zip.py" "$z" --pairs
 python3 "$d/eu_zip.py" "$z" --mix
 python3 "$d/eu_zip.py" "$z" --nonconvex
+python3 "$d/eu_measured.py" "$z"
 ~~~
 
 The audit checks SHA-256 before reading the inputs. The archive digest is `47fcb8188d958426cdeae225e3b82591c55a97e70e0e65dc6b7ce8e560446ddc`. The wheel digest is `b6d15d0d506136fd0b8d58a18c2e05ad4947fe1c8d5db2b74c9615cbb473c877`. For the optional replays use separate environments with DSS-Python 0.15.7 (DSS C-API 0.14.5) and pandapower 3.5.6 respectively.
@@ -191,4 +211,4 @@ python3 "$d/eu_dss.py" "$z" "$w"
 python3 "$d/eu_pandapower.py" "$z"
 ~~~
 
-**Limits and next evidence.** AI derivation, implementation and solver comparisons. Independent mathematical and engineering review remain open. The benchmark has fixed controls, series impedances and static paired demands. It omits thermal limits, time dependence, flexible reactive controls and operator policies. No feeder setting, physical capacity gain or emissions effect follows. A useful next test would supply measured customer-specific power factors and an independently specified voltage base, then check whether a small set of patterns still suffices.
+**Limits and next evidence.** AI derivation, implementation, solver comparisons and a [separate AI proof and model audit](EU_PROOF.md#6-independent-ai-review-15-december-2026) (which also checks the circuit against IEEE's GridLAB-D peak snapshot to 0.000034 V). Human mathematical and distribution-engineering review remain open. The benchmark has fixed controls, series impedances, a $416/\sqrt{3}$ V per-unit base (whereas 1.05 pu unloaded is already 252.19 V on a 230 V European base) and static paired demands. It omits thermal limits, time dependence, inverter volt-var/volt-watt controls and operator policies. No feeder setting, physical capacity gain or emissions effect follows. A useful next test would adopt an independently specified European 230 V base with realistic tap settings and test whether sensitivity-grouped subsets (rather than phase-level patterns) can recover a compact exact screen under diverse customer power factors.
