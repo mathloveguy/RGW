@@ -16,21 +16,26 @@ Extends eu_box.py and eu_screen.py in three parts:
      with every sub-face X_sub and anchor box strictly inside X_root) on the unpartitioned [0, 1]^55
      hypercube, proves all 2,718 bus-phases stay inside the band at lam_ok, and pairs each with a
      40-digit mpmath verified FAIL witness at lam_fail.
-  3. Global continuous [0, 1]^55 Clarke-Krawczyk certificate for EN 50160 (240.18 V) autonomous
-     EN 50549 / IEEE 1547 Cat B Volt-VAR export:
-     - Uses preconditioned Picard + gap-free bus-wise 2-D subdivision + fused Clarke sensitivity
-       (Go = -M_eff_g (dI_df + dJ G) - (M_all J_mid E_g) G, audited in Part 1 across kink-
-       straddling boxes) to globally certify the 0.1 W bracket [2.0022, 2.0023] kW/cust
+  3. Global continuous [0, 1]^55 Clarke-Krawczyk certificates for EN 50160 autonomous EN 50549 /
+     IEEE 1547 Cat B Volt-VAR export at BOTH 240.18 V (+4.4%) and 235.75 V (+2.5%) taps:
+     - At 240.18 V, uses preconditioned Picard + gap-free bus-wise 2-D subdivision + fused Clarke
+       sensitivity (Go = -M_eff_g (dI_df + dJ G) - (M_all J_mid E_g) G, audited in Part 1 across
+       kink-straddling boxes) to globally certify the 0.1 W bracket [2.0022, 2.0023] kW/cust
        across ALL f in [0, 1]^55 and ALL 2,718 bus-phases (unres=0, 31 faces, 0 splits, x*(0) in
-       X_root and every X_sub subset X_root).
-     - Collapses [0, 1]^55 purely via 8 Lebourg Clarke face reductions (55 -> 0 free coordinates,
-       zero branching) to prove `A + 11 B homes` (LOAD 2,6,7,10,11,13,15,23,35,36,37) is the
-       EXACT UNIQUE GLOBAL MAXIMIZER of 906A over all 2^55 corners and all continuous f in [0,1]^55.
-     - Pairs E_ok = 2.0022 kW/cust (outward cert <= 252.999528 V) with a 40-digit mpmath verified
-       FAIL witness at E_fail = 2.0023 kW/cust (906A = 253.000148 V, residual < 1e-36 V), and
-       verifies 1-step closed-loop screen recovery from A-only at 2.0300 kW/cust.
+       X_root and every X_sub subset X_root), collapsing 55 -> 0 free coordinates in 8 pure
+       Lebourg face steps to prove `A + 11 B homes` (LOAD 2,6,7,10,11,13,15,23,35,36,37) is the
+       EXACT UNIQUE GLOBAL MAXIMIZER of 906A, paired with a 40-digit FAIL witness at 2.0023 kW/cust
+       and 1-step screen recovery from A-only at 2.0300 kW/cust.
+     - At 235.75 V (+2.5% tap, where 19/19 random coordinate-ascent starts get trapped in a false
+       local maximum A + 14 B at 252.214 V), uses an exact Fraction-normalized Lagrangian-dual
+       weighted-slab octree over electrical-distance phase totals (w_A, w_B, w_C) in [0, 1]^3
+       (audited in Part 1G to 50 digits) with exact centered affine envelopes and Lebourg corner
+       dominance to globally certify [2.6260, 2.6262] kW/cust across ALL f in [0, 1]^55 and ALL
+       2,718 bus-phases (root Banach contraction th_root < 1, x*(0) in X_root, every leaf inside
+       X_root), proving A-only attains the true global continuous limit (40-digit FAIL witness at
+       2.6262 kW/cust: 906A = 253.000488 V).
 
-Run from the repository root (takes ~45 seconds; requires numpy and mpmath):
+Run from the repository root (takes ~2 minutes; requires numpy and mpmath):
     python3 projects/grid-envelopes/eu_nonlinear_cert.py European_LV_Test_Feeder_v2.zip
 """
 import argparse
@@ -159,6 +164,91 @@ def df_mat(dr, di):
     Dl[2 * idx, idx], Dh[2 * idx, idx] = dr
     Dl[2 * idx + 1, idx], Dh[2 * idx + 1, idx] = di
     return Dl, Dh
+
+
+def iv_mul_right_block2(M_r, j_blocks):
+    """Exact outward-rounded enclosure of M_r @ block_diag(2x2 blocks)."""
+    j00, j01, j10, j11 = j_blocks
+    Me, Mo = M_r[:, 0::2], M_r[:, 1::2]
+    c0 = iv_add(iv_mul((Me, Me), (j00[None, :], j00[None, :])),
+                iv_mul((Mo, Mo), (j10[None, :], j10[None, :])))
+    c1 = iv_add(iv_mul((Me, Me), (j01[None, :], j01[None, :])),
+                iv_mul((Mo, Mo), (j11[None, :], j11[None, :])))
+    lo = np.empty_like(M_r)
+    hi = np.empty_like(M_r)
+    lo[:, 0::2], hi[:, 0::2] = c0
+    lo[:, 1::2], hi[:, 1::2] = c1
+    return lo, hi
+
+
+def dual_weighted_slab_centered(A_lo, A_hi, fm, w_bounds, idx_by_ph, w_ph):
+    """Sound outward enclosure of sum_j c_ij (f_j - fm_j) over a convex phase-weighted slab.
+
+    Holds for ALL c_ij in [A_lo, A_hi] and ALL f in [0, 1]^n satisfying
+    Wl_p <= sum_{j in p} w_j f_j <= Wh_p for each phase p in {0, 1, 2}.
+    Uses the exact affine envelope on [0, 1] at endpoints f_j in {0, 1}:
+      c_ij (f_j - fm_j) <= (A_hi (1 - fm_j) + A_lo fm_j) f_j - A_lo fm_j
+      -c_ij (f_j - fm_j) <= (-A_lo (1 - fm_j) - A_hi fm_j) f_j + A_hi fm_j
+    followed by unconditionally sound Lagrangian weak duality for any dual multiplier lam:
+      sum m_j f_j <= sum max(0, m_j - lam w_j) + max(lam Wl, lam Wh).
+    """
+    eu_case.require(bool(np.all((fm >= 0.0) & (fm <= 1.0))), "fm out of [0, 1]")
+    n = fm.shape[0]
+    fm_iv = (fm[None, :], fm[None, :])
+    om_iv = iv_sub((np.ones((1, n)), np.ones((1, n))), fm_iv)
+    u_slope_h = iv_add(iv_mul((A_hi, A_hi), om_iv), iv_mul((A_lo, A_lo), fm_iv))[1]
+    u_const_h = iv_mul((-A_lo, -A_lo), fm_iv)[1]
+    l_slope_neg_h = iv_add(iv_mul((-A_lo, -A_lo), om_iv), iv_mul((-A_hi, -A_hi), fm_iv))[1]
+    l_const_neg_h = iv_mul((A_hi, A_hi), fm_iv)[1]
+
+    m = A_lo.shape[0]
+    lo_tot = np.zeros(m)
+    hi_tot = np.zeros(m)
+    abs_tot = np.zeros(m)
+    for p in range(len(idx_by_ph)):
+        idx = idx_by_ph[p]
+        w = w_ph[p]
+        Wl, Wh = w_bounds[p]
+        eu_case.require(bool(np.all(w > 0.0)) and Wl <= Wh, "invalid slab weights or bounds")
+        for sgn, M_use, C_use in (
+            (1, u_slope_h[:, idx], u_const_h[:, idx]),
+            (-1, l_slope_neg_h[:, idx], l_const_neg_h[:, idx]),
+        ):
+            c_sum = np.sum(C_use, axis=1)
+            c_abs = np.sum(np.abs(C_use), axis=1)
+            r = M_use / w[None, :]
+            ord_i = np.argsort(r, axis=1)[:, ::-1]
+            w_s = np.take_along_axis(np.broadcast_to(w, M_use.shape), ord_i, axis=1)
+            r_s = np.take_along_axis(r, ord_i, axis=1)
+            cw = np.cumsum(w_s, axis=1)
+            pos_w = np.sum(np.where(r_s > 0.0, w_s, 0.0), axis=1)
+            lam = np.zeros(m)
+            need_hi = pos_w > Wh
+            if np.any(need_hi):
+                hit_hi = cw[need_hi] >= Wh
+                k_hi = np.where(np.any(hit_hi, axis=1), np.argmax(hit_hi, axis=1), w_s.shape[1] - 1)
+                lam[need_hi] = np.maximum(0.0, r_s[need_hi, k_hi])
+            need_lo = pos_w < Wl
+            if np.any(need_lo):
+                hit_lo = cw[need_lo] >= Wl
+                k_lo = np.where(np.any(hit_lo, axis=1), np.argmax(hit_lo, axis=1), w_s.shape[1] - 1)
+                lam[need_lo] = np.minimum(0.0, r_s[need_lo, k_lo])
+            lw_l, lw_h = iv_mul((lam[:, None], lam[:, None]), (w[None, :], w[None, :]))
+            res_h = iv_sub((M_use, M_use), (lw_l, lw_h))[1]
+            s_val = np.sum(np.maximum(0.0, res_h), axis=1)
+            t_val = np.maximum(
+                iv_mul((lam, lam), (np.full(m, Wl), np.full(m, Wl)))[1],
+                iv_mul((lam, lam), (np.full(m, Wh), np.full(m, Wh)))[1],
+            )
+            if sgn == 1:
+                hi_tot = hi_tot + s_val + t_val + c_sum
+            else:
+                lo_tot = lo_tot - (s_val + t_val + c_sum)
+            abs_tot = abs_tot + s_val + np.abs(t_val) + c_abs
+    # Higham Lemma 3.1: <= 2*n + 3*len(idx_by_ph) additions; (3*n + 20)*EPS64 = (6*n + 40)*u
+    k_pad = float(3 * n + 20)
+    pad = (k_pad * EPS64) * abs_tot + k_pad * ETA64
+    return lo_tot - pad, hi_tot + pad
 
 
 def current_and_jac_from_PQ(x_iv, P, Q, dPdr, dQdr, dPdf, dQdf):
@@ -451,11 +541,11 @@ def precond_picard_box(fl, fh, x_mid_c, M_bus_r, one_bus, p0, q0, zp, zq, c0=1.0
 
 
 def _fmt_out_lo(v):
-    return f"{math.floor(v * 1e6) / 1e6:.6f}"
+    return f"{math.floor(F(float(v)) * 1_000_000) / 1e6:.6f}"
 
 
 def _fmt_out_hi(v):
-    return f"{math.ceil(v * 1e6) / 1e6:.6f}"
+    return f"{math.ceil(F(float(v)) * 1_000_000) / 1e6:.6f}"
 
 
 # =============================================================================
@@ -798,11 +888,86 @@ def audit_primitives(zpath_arg):
     eu_case.require(viol_vv_h == 0 and viol_vv_g == 0 and viol_vv_g50 == 0,
                     f"Volt-VAR audit violations: h={viol_vv_h}, g64={viol_vv_g}, g50={viol_vv_g50}")
 
+    # 1G. Audit iv_mul_right_block2 & dual_weighted_slab_centered at 50 digits
+    viol_blk = 0
+    for _ in range(20):
+        Mt = rng.standard_normal((10, 10))
+        jb = tuple(rng.standard_normal(5) for _ in range(4))
+        bl, bh = iv_mul_right_block2(Mt, jb)
+        Jm = mp.zeros(10, 10)
+        for k in range(5):
+            Jm[2 * k, 2 * k] = mp.mpf(float(jb[0][k]))
+            Jm[2 * k, 2 * k + 1] = mp.mpf(float(jb[1][k]))
+            Jm[2 * k + 1, 2 * k] = mp.mpf(float(jb[2][k]))
+            Jm[2 * k + 1, 2 * k + 1] = mp.mpf(float(jb[3][k]))
+        Mm = mp.matrix([[mp.mpf(float(Mt[r, c])) for c in range(10)] for r in range(10)])
+        Pm = Mm * Jm
+        for r in range(10):
+            for c in range(10):
+                if Pm[r, c] < mp.mpf(float(bl[r, c])) or Pm[r, c] > mp.mpf(float(bh[r, c])):
+                    viol_blk += 1
+    eu_case.require(viol_blk == 0, f"iv_mul_right_block2 violations: {viol_blk}")
+
+    idx_ph_a = [np.flatnonzero(g_a.ph == p) for p in (0, 1, 2)]
+    w_ph_a = []
+    for p in range(3):
+        wt = rng.uniform(0.2, 2.0, size=len(idx_ph_a[p]))
+        wt = wt / (float(np.sum(wt)) * (1.0 + 1e-12))
+        eu_case.require(sum(F(float(x)) for x in wt) <= 1, "test weights sum > 1")
+        w_ph_a.append(wt)
+    viol_slab = 0
+    for t_idx_s in range(60):
+        A_mid = rng.standard_normal((8, 55))
+        A_rad = rng.uniform(0.0, 0.35, size=(8, 55))
+        A_lo_s, A_hi_s = A_mid - A_rad, A_mid + A_rad
+        wb_s = []
+        fm_s = np.zeros(55)
+        for p in range(3):
+            if t_idx_s < 10 and p == 0:
+                wl_s, wh_s = 0.0, 0.0
+            elif t_idx_s < 20 and p == 1:
+                wl_s, wh_s = 0.0, 1.0
+            else:
+                a_s = float(rng.uniform(0.0, 0.85))
+                b_s = float(min(1.0, a_s + rng.uniform(0.05, 0.45)))
+                wl_s, wh_s = a_s, b_s
+            wb_s.append((wl_s, wh_s))
+            fm_s[idx_ph_a[p]] = 0.5 * (wl_s + wh_s)
+        lo_s, hi_s = dual_weighted_slab_centered(A_lo_s, A_hi_s, fm_s, wb_s, idx_ph_a, w_ph_a)
+        for _ in range(4):
+            # Construct a strictly feasible f in [0, 1]^55 with Wl_p <= w_p @ f_p <= Wh_p
+            f_s = np.zeros(55)
+            for p in range(3):
+                idx = idx_ph_a[p]; wp = w_ph_a[p]
+                wl_s, wh_s = wb_s[p]
+                wsum = float(np.sum(wp))
+                tgt = float(rng.uniform(wl_s, min(wh_s, wsum)))
+                perm = rng.permutation(len(idx))
+                fv = np.zeros(len(idx))
+                rem = tgt
+                for k_i in perm:
+                    take = min(1.0, rem / float(wp[k_i]))
+                    fv[k_i] = take
+                    rem -= take * float(wp[k_i])
+                    if rem <= 1e-15:
+                        break
+                f_s[idx] = fv
+            Cs = A_lo_s + rng.uniform(0.0, 1.0, size=(8, 55)) * (A_hi_s - A_lo_s)
+            for row in range(8):
+                val = mp.fsum(
+                    mp.mpf(float(Cs[row, j])) * (mp.mpf(float(f_s[j])) - mp.mpf(float(fm_s[j])))
+                    for j in range(55)
+                )
+                if val < mp.mpf(float(lo_s[row])) or val > mp.mpf(float(hi_s[row])):
+                    viol_slab += 1
+    eu_case.require(viol_slab == 0, f"dual_weighted_slab_centered violations: {viol_slab}")
+
     print(f"  eu_screen.reciprocal_r (rad=0.33): 5,000 boxes (25,000+ 50-digit checks incl. w=0) -> 0 violations")
     print(f"  eu_screen.derivatives_r (Bokhari const-P): 20 random points (2,989,800 analytic Jacobian entries) -> 0 violations")
     print(f"  verifylss & verifylss_fused: 200 systems (18,000 50-digit entries) -> 0 violations")
     print(f"  eval_subdiv_all (OCHRE 102 ZIP): 50 random boxes (11,000 50-digit h_j/I1 checks) -> 0 violations")
-    print(f"  Volt-VAR Lebourg MVT & fused Go (upper+lower kinks): 30 boxes (6,600 50-digit h_j + 3,300 float64 & 6 50-digit Go entries) -> 0 violations ({time.time() - t0:.2f}s)")
+    print(f"  Volt-VAR Lebourg MVT & fused Go (upper+lower kinks): 30 boxes (6,600 50-digit h_j + 3,300 float64 & 6 50-digit Go entries) -> 0 violations")
+    print(f"  iv_mul_right_block2 & dual_weighted_slab_centered: 2,000 + 1,920 50-digit checks -> 0 violations ({time.time() - t0:.2f}s)")
 
 
 # =============================================================================
@@ -1106,7 +1271,7 @@ def mp_verify_volt_var(fd, g0, v_src_str, E_w_str, f_vec):
 
 
 def run_volt_var_analysis(fd, g0):
-    print("\n=== 3. EN 50160 (240.18 V) Autonomous Volt-VAR: Global [0,1]^55 Certificate & Exact Global Maximizer ===")
+    print("\n=== 3. EN 50160 (240.18 V & 235.75 V) Autonomous Volt-VAR: Global [0,1]^55 Certificates ===")
     t0 = time.time()
     u3 = np.array([1.0, np.exp(-2j * np.pi / 3), np.exp(2j * np.pi / 3)])
     ph_bus = g0.ph
@@ -1382,6 +1547,336 @@ def run_volt_var_analysis(fd, g0):
     print(
         f"  At 2.0300 kW/cust (7-pat passes <= 252.9997 V): 1-step closed-loop screen from A-only (th={thA:.2e}) "
         f"recovers exact global max -> 906A = {mp.nstr(w203_906, 9)} V (res={mp.nstr(w203_res, 2)}) ({time.time() - t0:.2f}s)"
+    )
+
+    # 3D. Global [0,1]^55 continuous certification at 235.75 V (+2.5% tap), [2.6260, 2.6262] kW/cust
+    #     Uses exact Fraction-normalized electrical-distance phase totals (wA, wB, wC) in [0, 1]^3
+    #     with Lagrangian-dual centered slab enclosures + Lebourg corner dominance at A-only.
+    t_oct = time.time()
+    v_src_235 = 235.75
+    E_235_ok = 2626.0
+    rot_235 = np.conj(u3[np.arange(2718) % 3])[:, None] * u3[ph_bus][None, :] / (v_src_235 ** 2)
+    M_all_235_c = fd["Z"] * rot_235
+    M_bus_235_c = M_all_235_c[g0.bus]
+    M_all_235_r = build_real_mat(M_all_235_c)
+    M_bus_235_r = build_real_mat(M_bus_235_c)
+    r1_235, r2_235 = 234.6 / v_src_235, 248.4 / v_src_235
+    r0l_235, r0s_235 = 225.4 / v_src_235, 211.6 / v_src_235
+    Q_235 = 0.44 * (E_235_ok / 0.9)
+    kq_hi_235, kq_lo_235 = Q_235 / (r2_235 - r1_235), Q_235 / (r0l_235 - r0s_235)
+    eps_bp_235 = 8.0 * EPS64
+    idx_by_ph = [np.flatnonzero(ph_bus == p) for p in (0, 1, 2)]
+    w_ph_235 = []
+    w_tot_235 = []
+    for p, row_end in enumerate((2715, 2716, 2717)):
+        idx = idx_by_ph[p]
+        w_p = np.real(M_all_235_c[row_end, idx]) * E_235_ok
+        w_p = w_p / (float(np.sum(w_p)) * (1.0 + 1e-12))
+        eu_case.require(bool(np.all(w_p > 0.0)), "non-positive electrical-distance weight")
+        wt_ex = sum(F(float(x)) for x in w_p)
+        eu_case.require(wt_ex <= 1 and wt_ex > F(999999, 1000000), f"bad exact weight sum {float(wt_ex)}")
+        w_ph_235.append(w_p)
+        w_tot_235.append(wt_ex)
+
+    def eval_235_QP(x_iv):
+        u, w = (x_iv[0][0::2], x_iv[1][0::2]), (x_iv[0][1::2], x_iv[1][1::2])
+        r = iv_sqrt_pos(iv_add(iv_sq(u), iv_sq(w)))
+        def q_of_r(rv):
+            return np.where(rv > r1_235, Q_235 * np.minimum(1.0, (rv - r1_235) / (r2_235 - r1_235)),
+                            np.where(rv < r0l_235, -Q_235 * np.minimum(1.0, (r0l_235 - rv) / (r0l_235 - r0s_235)), 0.0))
+        ql = q_of_r(r[0]) - 16.0 * EPS64 * Q_235
+        qh = q_of_r(r[1]) + 16.0 * EPS64 * Q_235
+        in_hi = (r[0] > r1_235 * (1.0 + eps_bp_235)) & (r[1] < r2_235 * (1.0 - eps_bp_235))
+        out_hi = (r[1] < r1_235 * (1.0 - eps_bp_235)) | (r[0] > r2_235 * (1.0 + eps_bp_235))
+        in_lo = (r[0] > r0s_235 * (1.0 + eps_bp_235)) & (r[1] < r0l_235 * (1.0 - eps_bp_235))
+        out_lo = (r[1] < r0s_235 * (1.0 - eps_bp_235)) | (r[0] > r0l_235 * (1.0 + eps_bp_235))
+        dql = np.where(in_hi, kq_hi_235 * (1.0 - 16.0 * EPS64), np.where(in_lo, kq_lo_235 * (1.0 - 16.0 * EPS64), 0.0))
+        dqh = np.maximum(np.where(out_hi, 0.0, kq_hi_235 * (1.0 + 16.0 * EPS64)),
+                         np.where(out_lo, 0.0, kq_lo_235 * (1.0 + 16.0 * EPS64)))
+        z0 = (np.zeros(55), np.zeros(55))
+        P1 = (np.full(55, -E_235_ok), np.full(55, -E_235_ok))
+        IP, JP, _ = current_and_jac_from_PQ(x_iv, P1, z0, z0, z0, P1, z0)
+        IQ, JQ, _ = current_and_jac_from_PQ(x_iv, z0, (ql, qh), z0, (dql, dqh), z0, z0)
+        return IP, JP, IQ, JQ
+
+    def solve_235(fm):
+        x = np.ones(55, complex)
+        for _ in range(160):
+            rv = np.abs(x)
+            qv = np.where(rv > r1_235, Q_235 * np.minimum(1.0, (rv - r1_235) / (r2_235 - r1_235)),
+                          np.where(rv < r0l_235, -Q_235 * np.minimum(1.0, (r0l_235 - rv) / (r0l_235 - r0s_235)), 0.0))
+            nx = 1.0 - M_bus_235_c @ np.conj((-E_235_ok * fm + 1j * qv) / x)
+            if np.max(np.abs(nx - x)) < 1e-13:
+                return nx
+            x = 0.5 * (x + nx)
+        return x
+
+    def eval_235_pt(f_pt, X_root_235=None):
+        x = solve_235(f_pt)
+        xm = np.empty(110); xm[0::2], xm[1::2] = x.real, x.imag
+        _, JPm, _, JQm = eval_235_QP((xm, xm))
+        J0b = tuple(f_pt * (0.5 * (a[0] + a[1])) + 0.5 * (b[0] + b[1]) for a, b in zip(JPm, JQm))
+        A0_iv = iv_add((I110, I110), iv_mul_right_block2(M_bus_235_r, J0b))
+        C = np.linalg.inv(0.5 * (A0_iv[0] + A0_iv[1]))
+        C1_iv = iv_matmul_exact_left(C, (one_bus, one_bus))
+        CM_iv = iv_matmul_exact_left(C, (M_bus_235_r, M_bus_235_r))
+        E_iv = iv_sub((I110, I110), iv_matmul_exact_left(C, A0_iv))
+        eu_case.require(float(np.max(np.sum(iv_abs_max(E_iv), axis=1))) < 1e-6, "235.75V point preconditioner singular")
+        X = (xm - 1e-6, xm + 1e-6)
+        verified = False
+        j00, j01, j10, j11 = J0b
+        f_iv = (f_pt, f_pt)
+        for _ in range(10):
+            xmc = 0.5 * (X[0] + X[1])
+            du = iv_sub((X[0][0::2], X[1][0::2]), (xmc[0::2], xmc[0::2]))
+            dw = iv_sub((X[0][1::2], X[1][1::2]), (xmc[1::2], xmc[1::2]))
+            um, wm = (xmc[0::2], xmc[0::2]), (xmc[1::2], xmc[1::2])
+            IPm, _, IQm, _ = eval_235_QP((xmc, xmc))
+            _, JPc, _, JQc = eval_235_QP(X)
+            Im_r = iv_add((IQm[0][0::2], IQm[1][0::2]), iv_mul(f_iv, (IPm[0][0::2], IPm[1][0::2])))
+            Im_i = iv_add((IQm[0][1::2], IQm[1][1::2]), iv_mul(f_iv, (IPm[0][1::2], IPm[1][1::2])))
+            Jc = tuple(iv_add(JQc[k], iv_mul(f_iv, JPc[k])) for k in range(4))
+            j0xr = iv_add(iv_mul((j00, j00), um), iv_mul((j01, j01), wm))
+            j0xi = iv_add(iv_mul((j10, j10), um), iv_mul((j11, j11), wm))
+            hr = iv_add(iv_sub(Im_r, j0xr), iv_add(iv_mul(iv_sub(Jc[0], (j00, j00)), du), iv_mul(iv_sub(Jc[1], (j01, j01)), dw)))
+            hi = iv_add(iv_sub(Im_i, j0xi), iv_add(iv_mul(iv_sub(Jc[2], (j10, j10)), du), iv_mul(iv_sub(Jc[3], (j11, j11)), dw)))
+            hl, hh = np.empty(110), np.empty(110); hl[0::2], hh[0::2] = hr; hl[1::2], hh[1::2] = hi
+            Xn = iv_add(iv_sub(C1_iv, iv_matmul(CM_iv, (hl, hh))), iv_matmul(E_iv, X))
+            if np.all(Xn[0] > X[0]) and np.all(Xn[1] < X[1]):
+                verified = True; X = Xn; break
+            X = (np.minimum(X[0], Xn[0] - 1e-6), np.maximum(X[1], Xn[1] + 1e-6))
+        eu_case.require(verified, "235.75V point certificate failed")
+        if X_root_235 is not None:
+            eu_case.require(
+                bool(np.all(X[0] >= X_root_235[0]) and np.all(X[1] <= X_root_235[1])),
+                "235.75V certified point outside X_root",
+            )
+        IPc, _, IQc, _ = eval_235_QP(X)
+        Il, Ih = np.empty(110), np.empty(110)
+        Il[0::2], Ih[0::2] = iv_add((IQc[0][0::2], IQc[1][0::2]), iv_mul(f_iv, (IPc[0][0::2], IPc[1][0::2])))
+        Il[1::2], Ih[1::2] = iv_add((IQc[0][1::2], IQc[1][1::2]), iv_mul(f_iv, (IPc[0][1::2], IPc[1][1::2])))
+        Xo = iv_sub((one_all, one_all), iv_matmul_exact_left(M_all_235_r, (Il, Ih)))
+        uo, wo = (Xo[0][0::2], Xo[1][0::2]), (Xo[0][1::2], Xo[1][1::2])
+        vm = iv_sqrt_pos(iv_add(iv_sq(uo), iv_sq(wo)))
+        return vm[0] * v_src_235 * (1.0 - 2.0 * EPS64), vm[1] * v_src_235 * (1.0 + 2.0 * EPS64), X
+
+    def eval_235_slab(w_bounds, need_grad=False, check_banach=False, X_root_235=None):
+        fm = np.zeros(55)
+        for p in range(3):
+            fm[idx_by_ph[p]] = 0.5 * (w_bounds[p][0] + w_bounds[p][1])
+        x = solve_235(fm)
+        xm = np.empty(110); xm[0::2], xm[1::2] = x.real, x.imag
+        _, JPm, _, JQm = eval_235_QP((xm, xm))
+        J0_blocks = tuple(fm * (0.5 * (a[0] + a[1])) + 0.5 * (b[0] + b[1]) for a, b in zip(JPm, JQm))
+        A0_iv = iv_add((I110, I110), iv_mul_right_block2(M_bus_235_r, J0_blocks))
+        C = np.linalg.inv(0.5 * (A0_iv[0] + A0_iv[1]))
+        C1_iv = iv_matmul_exact_left(C, (one_bus, one_bus))
+        CM_iv = iv_matmul_exact_left(C, (M_bus_235_r, M_bus_235_r))
+        E_iv = iv_sub((I110, I110), iv_matmul_exact_left(C, A0_iv))
+        if not (float(np.max(np.sum(iv_abs_max(E_iv), axis=1))) < 1e-6):
+            return None
+        fl_all, fh_all = np.zeros(55), np.ones(55)
+
+        def mat_h_slab(M_iv, X, nu, nw, need_J=False):
+            j00, j01, j10, j11 = J0_blocks
+            ul, uh = X[0][0::2], X[1][0::2]; wl, wh = X[0][1::2], X[1][1::2]
+            u_edges = [ul] + [ul + (uh - ul) * (k / nu) for k in range(1, nu)] + [uh]
+            w_edges = [wl] + [wl + (wh - wl) * (k / nw) for k in range(1, nw)] + [wh]
+            h0_lr = np.full(55, np.inf); h0_hr = np.full(55, -np.inf)
+            h0_li = np.full(55, np.inf); h0_hi = np.full(55, -np.inf)
+            ip_lr = np.full(55, np.inf); ip_hr = np.full(55, -np.inf)
+            ip_li = np.full(55, np.inf); ip_hi = np.full(55, -np.inf)
+            j_lo = [np.full(55, np.inf) for _ in range(4)]; j_hi = [np.full(55, -np.inf) for _ in range(4)]
+            fm_iv = (fm, fm)
+            for iu in range(nu):
+                u0, u1 = u_edges[iu], u_edges[iu + 1]
+                for iw in range(nw):
+                    w0, w1 = w_edges[iw], w_edges[iw + 1]
+                    xsl, xsh = np.empty(110), np.empty(110)
+                    xsl[0::2], xsh[0::2] = u0, u1; xsl[1::2], xsh[1::2] = w0, w1
+                    xmc = 0.5 * (xsl + xsh)
+                    du = iv_sub((u0, u1), (xmc[0::2], xmc[0::2]))
+                    dw = iv_sub((w0, w1), (xmc[1::2], xmc[1::2]))
+                    um, wm = (xmc[0::2], xmc[0::2]), (xmc[1::2], xmc[1::2])
+                    IPm, _, IQm, _ = eval_235_QP((xmc, xmc))
+                    _, JPc, _, JQc = eval_235_QP((xsl, xsh))
+                    ipr = iv_add((IPm[0][0::2], IPm[1][0::2]), iv_add(iv_mul(JPc[0], du), iv_mul(JPc[1], dw)))
+                    ipi = iv_add((IPm[0][1::2], IPm[1][1::2]), iv_add(iv_mul(JPc[2], du), iv_mul(JPc[3], dw)))
+                    ip_lr = np.minimum(ip_lr, ipr[0]); ip_hr = np.maximum(ip_hr, ipr[1])
+                    ip_li = np.minimum(ip_li, ipi[0]); ip_hi = np.maximum(ip_hi, ipi[1])
+                    if need_J:
+                        for k in range(4):
+                            jk = iv_add(iv_mul((fl_all, fh_all), JPc[k]), JQc[k])
+                            j_lo[k] = np.minimum(j_lo[k], jk[0]); j_hi[k] = np.maximum(j_hi[k], jk[1])
+                    Im_r = iv_add((IQm[0][0::2], IQm[1][0::2]), iv_mul(fm_iv, (IPm[0][0::2], IPm[1][0::2])))
+                    Im_i = iv_add((IQm[0][1::2], IQm[1][1::2]), iv_mul(fm_iv, (IPm[0][1::2], IPm[1][1::2])))
+                    Jm_c = tuple(iv_add(JQc[k], iv_mul(fm_iv, JPc[k])) for k in range(4))
+                    j0xm_r = iv_add(iv_mul((j00, j00), um), iv_mul((j01, j01), wm))
+                    j0xm_i = iv_add(iv_mul((j10, j10), um), iv_mul((j11, j11), wm))
+                    h0r = iv_add(iv_sub(Im_r, j0xm_r),
+                                 iv_add(iv_mul(iv_sub(Jm_c[0], (j00, j00)), du), iv_mul(iv_sub(Jm_c[1], (j01, j01)), dw)))
+                    h0i = iv_add(iv_sub(Im_i, j0xm_i),
+                                 iv_add(iv_mul(iv_sub(Jm_c[2], (j10, j10)), du), iv_mul(iv_sub(Jm_c[3], (j11, j11)), dw)))
+                    h0_lr = np.minimum(h0_lr, h0r[0]); h0_hr = np.maximum(h0_hr, h0r[1])
+                    h0_li = np.minimum(h0_li, h0i[0]); h0_hi = np.maximum(h0_hi, h0i[1])
+            h0l, h0h = np.empty(110), np.empty(110)
+            h0l[0::2], h0h[0::2] = h0_lr, h0_hr; h0l[1::2], h0h[1::2] = h0_li, h0_hi
+            t0 = iv_matmul(M_iv, (h0l, h0h))
+            c1 = iv_mul((M_iv[0][:, 0::2], M_iv[1][:, 0::2]), (ip_lr[None, :], ip_hr[None, :]))
+            c2 = iv_mul((M_iv[0][:, 1::2], M_iv[1][:, 1::2]), (ip_li[None, :], ip_hi[None, :]))
+            C_f = iv_add(c1, c2)
+            tP = dual_weighted_slab_centered(C_f[0], C_f[1], fm, w_bounds, idx_by_ph, w_ph_235)
+            return iv_add(t0, tP), ((ip_lr, ip_hr), (ip_li, ip_hi)), tuple((j_lo[k], j_hi[k]) for k in range(4))
+
+        X = (xm - 0.04, xm + 0.04)
+        if X_root_235 is not None:
+            X = (np.maximum(X[0], X_root_235[0]), np.minimum(X[1], X_root_235[1]))
+            if not bool(np.all(X[0] < X[1])):
+                X = (X_root_235[0].copy(), X_root_235[1].copy())
+        nu_use = 4 if max(b - a for a, b in w_bounds) > 0.25 else 2
+        nw_use = 2 if max(b - a for a, b in w_bounds) > 0.25 else 1
+        verified = False
+        for it in range(18):
+            mh, _, _ = mat_h_slab(CM_iv, X, nu=nu_use, nw=nw_use)
+            Xn = iv_add(iv_sub(C1_iv, mh), iv_matmul(E_iv, X))
+            if np.all(Xn[0] > X[0]) and np.all(Xn[1] < X[1]):
+                prev_w = float(np.max(X[1] - X[0]))
+                verified = True; X = Xn
+                inside_r = True if X_root_235 is None else bool(np.all(X[0] >= X_root_235[0]) and np.all(X[1] <= X_root_235[1]))
+                if inside_r and it >= 3 and float(np.max(X[1] - X[0])) > 0.995 * prev_w:
+                    break
+            elif verified:
+                X = (np.maximum(X[0], Xn[0]), np.minimum(X[1], Xn[1]))
+                if not bool(np.all(X[0] <= X[1])):
+                    return None
+                break
+            else:
+                lo_n = np.minimum(X[0], Xn[0] - 5e-4)
+                hi_n = np.maximum(X[1], Xn[1] + 5e-4)
+                if X_root_235 is not None:
+                    lo_n = np.maximum(lo_n, X_root_235[0])
+                    hi_n = np.minimum(hi_n, X_root_235[1])
+                X = (lo_n, hi_n)
+        if not verified:
+            return None
+        if X_root_235 is not None and not bool(np.all(X[0] >= X_root_235[0]) and np.all(X[1] <= X_root_235[1])):
+            return None
+        MJ0_iv = iv_mul_right_block2(M_all_235_r, J0_blocks)
+        M_eff = iv_sub((M_all_235_r, M_all_235_r), iv_matmul(MJ0_iv, CM_iv))
+        mh_all, ip_t, Jt = mat_h_slab(M_eff, X, nu=nu_use, nw=nw_use, need_J=(need_grad or check_banach))
+        th_T = None
+        if check_banach:
+            J_iv = block_diag_J(*Jt)
+            ImC_iv = iv_sub((I110, I110), (C, C))
+            Kabs_T = iv_abs_max(iv_sub(ImC_iv, iv_matmul(CM_iv, J_iv)))
+            v = np.ones(110)
+            for _ in range(60):
+                v = Kabs_T @ v + 1e-12; v /= np.max(v)
+            th_T = float(np.max(((Kabs_T @ v) * (1.0 + 116.0 * EPS64) + 116.0 * ETA64) / v)) * (1.0 + 4.0 * EPS64)
+        Xo = iv_sub(iv_sub((one_all, one_all), iv_matmul(MJ0_iv, C1_iv)),
+                    iv_add(mh_all, iv_matmul(iv_matmul(MJ0_iv, E_iv), X)))
+        uo, wo = (Xo[0][0::2], Xo[1][0::2]), (Xo[0][1::2], Xo[1][1::2])
+        vm = iv_sqrt_pos(iv_add(iv_sq(uo), iv_sq(wo)))
+        vlo, vhi = vm[0] * v_src_235 * (1.0 - 2.0 * EPS64), vm[1] * v_src_235 * (1.0 + 2.0 * EPS64)
+        if not need_grad:
+            return vlo, vhi, None, None, X, th_T
+        J_iv = block_diag_J(*Jt)
+        dI_df_iv = df_mat(*ip_t)
+        Gl, Gh, th_lss = verifylss_fused(M_bus_235_r, J_iv, dI_df_iv)
+        if not (th_lss < 1.0):
+            return vlo, vhi, None, None, X, th_T
+        J_mid = 0.5 * (J_iv[0] + J_iv[1])
+        A_mid_iv = iv_add((I110, I110), iv_matmul_exact_left(M_bus_235_r, (J_mid, J_mid)))
+        C_g = np.linalg.inv(0.5 * (A_mid_iv[0] + A_mid_iv[1]))
+        CM_g = iv_matmul_exact_left(C_g, (M_bus_235_r, M_bus_235_r))
+        E_g = iv_sub((I110, I110), iv_matmul_exact_left(C_g, A_mid_iv))
+        dJ = iv_sub(J_iv, (J_mid, J_mid))
+        MJm_iv = iv_matmul_exact_left(M_all_235_r, (J_mid, J_mid))
+        M_eff_g = iv_sub((M_all_235_r, M_all_235_r), iv_matmul(MJm_iv, CM_g))
+        Go = iv_sub(iv_matmul((-M_eff_g[1], -M_eff_g[0]), iv_add(dI_df_iv, iv_matmul(dJ, (Gl, Gh)))),
+                    iv_matmul(iv_matmul(MJm_iv, E_g), (Gl, Gh)))
+        dx2 = iv_add(iv_mul((uo[0][:, None], uo[1][:, None]), (Go[0][0::2, :], Go[1][0::2, :])),
+                     iv_mul((wo[0][:, None], wo[1][:, None]), (Go[0][1::2, :], Go[1][1::2, :])))
+        return vlo, vhi, 2.0 * dx2[0], 2.0 * dx2[1], X, th_T
+
+    root_235 = eval_235_slab([(0.0, 1.0), (0.0, 1.0), (0.0, 1.0)], check_banach=True)
+    eu_case.require(root_235 is not None and (root_235[5] < 1.0), "235.75V root contraction failed")
+    X_root_235, th_root_235 = root_235[4], root_235[5]
+    eval_235_pt(np.zeros(55), X_root_235=X_root_235)
+    vloA_235, vhiA_235, _ = eval_235_pt(f_A, X_root_235=X_root_235)
+    vloB_235, vhiB_235, _ = eval_235_pt((ph_bus == 1).astype(float), X_root_235=X_root_235)
+    eu_case.require(float(vhiA_235.max()) <= 253.0 and float(vloA_235.min()) >= 207.0, "235.75V A-only failed")
+    eu_case.require(float(vhiB_235.max()) <= 253.0 and float(vloB_235.min()) >= 207.0, "235.75V B-only failed")
+
+    stack_235 = [[(0.0, 1.0), (0.0, 1.0), (0.0, 1.0)]]
+    cert_leaves_235 = 0
+    leb_leaves_235 = 0
+    min_c_235 = 999.0
+    max_c_235 = 0.0
+    while stack_235:
+        eu_case.require(cert_leaves_235 + len(stack_235) <= 1200, "235.75V octree exceeded leaf budget")
+        wb = stack_235.pop()
+        out = eval_235_slab(wb, need_grad=False, X_root_235=X_root_235)
+        if out is None:
+            p_s = max(range(3), key=lambda p: wb[p][1] - wb[p][0])
+            mid = 0.5 * (wb[p_s][0] + wb[p_s][1])
+            w1, w2 = list(wb), list(wb); w1[p_s] = (wb[p_s][0], mid); w2[p_s] = (mid, wb[p_s][1])
+            stack_235.append(w2); stack_235.append(w1)
+            continue
+        vlo, vhi, _, _, _, _ = out
+        if float(vhi.max()) <= 253.0 and float(vlo.min()) >= 207.0:
+            cert_leaves_235 += 1
+            max_c_235 = max(max_c_235, float(vhi.max()))
+            min_c_235 = min(min_c_235, float(vlo.min()))
+            continue
+        if float(vlo.min()) >= 207.0 and float(vhi.max()) <= 255.0 and max(b - a for a, b in wb) <= 0.5:
+            is_A = (F(wb[0][0]) <= w_tot_235[0] <= F(wb[0][1]) and wb[1][0] == 0.0 and wb[2][0] == 0.0)
+            is_B = (wb[0][0] == 0.0 and F(wb[1][0]) <= w_tot_235[1] <= F(wb[1][1]) and wb[2][0] == 0.0)
+            if is_A or is_B:
+                out2 = eval_235_slab(wb, need_grad=True, X_root_235=X_root_235)
+                if out2 is not None and out2[2] is not None and float(out2[0].min()) >= 207.0:
+                    vlo2, vhi2, dl, dh, _, _ = out2
+                    bad2 = np.flatnonzero(vhi2 > 253.0)
+                    if len(bad2) == 0:
+                        cert_leaves_235 += 1
+                        max_c_235 = max(max_c_235, float(vhi2.max()))
+                        min_c_235 = min(min_c_235, float(vlo2.min()))
+                        continue
+                    safe_rest = float(vhi2[vhi2 <= 253.0].max()) if np.any(vhi2 <= 253.0) else 0.0
+                    if is_A and bool(np.all(
+                        np.all(dl[bad2][:, idx_by_ph[0]] > 0.0, axis=1)
+                        & np.all(dh[bad2][:, idx_by_ph[1]] < 0.0, axis=1)
+                        & np.all(dh[bad2][:, idx_by_ph[2]] < 0.0, axis=1)
+                    )):
+                        eu_case.require(float(vhiA_235[bad2].max()) <= 253.0, "235.75V A-only dominates above 253")
+                        cert_leaves_235 += 1; leb_leaves_235 += 1
+                        max_c_235 = max(max_c_235, float(vhiA_235[bad2].max()), safe_rest)
+                        min_c_235 = min(min_c_235, float(vlo2.min()))
+                        continue
+                    if is_B and bool(np.all(
+                        np.all(dh[bad2][:, idx_by_ph[0]] < 0.0, axis=1)
+                        & np.all(dl[bad2][:, idx_by_ph[1]] > 0.0, axis=1)
+                        & np.all(dh[bad2][:, idx_by_ph[2]] < 0.0, axis=1)
+                    )):
+                        eu_case.require(float(vhiB_235[bad2].max()) <= 253.0, "235.75V B-only dominates above 253")
+                        cert_leaves_235 += 1; leb_leaves_235 += 1
+                        max_c_235 = max(max_c_235, float(vhiB_235[bad2].max()), safe_rest)
+                        min_c_235 = min(min_c_235, float(vlo2.min()))
+                        continue
+        p_s = max(range(3), key=lambda p: wb[p][1] - wb[p][0])
+        mid = 0.5 * (wb[p_s][0] + wb[p_s][1])
+        w1, w2 = list(wb), list(wb); w1[p_s] = (wb[p_s][0], mid); w2[p_s] = (mid, wb[p_s][1])
+        stack_235.append(w2); stack_235.append(w1)
+
+    _, _, w235_906, w235_res = mp_verify_volt_var(fd, g0, mp.mpf("235.75"), "2626.2", f_A)
+    eu_case.require(w235_906 > mp.mpf("253") and w235_res < mp.mpf("1e-36"), "40-digit 235.75V fail witness failed")
+    print(
+        f"  [PROVED] Global [0,1]^55 EN 50160 (235.75 V) Autonomous Volt-VAR | [2.6260, 2.6262] kW/cust | "
+        f"th0={th_root_235:.4f} | leaves={cert_leaves_235} (Lebourg={leb_leaves_235}) | "
+        f"cert=[{_fmt_out_lo(min_c_235)}, {_fmt_out_hi(max_c_235)}] V ({time.time() - t_oct:.2f}s)"
+    )
+    print(
+        f"  40-digit fail witness at 2.6262 kW/cust (A-only): 906A = {mp.nstr(w235_906, 9)} V > 253 V (res={mp.nstr(w235_res, 2)})"
     )
 
 
