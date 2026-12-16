@@ -1,0 +1,185 @@
+"""Cap the no-notice duration of detected oil and gas methane emissions.
+
+Usage: python3 projects/methane-repairs/duration.py
+
+Standard library only. No data is downloaded: every input below is a count
+published in REFLIGHT.md (Permian, San Joaquin Valley and five other basins,
+Carbon Mapper Tanager scenes and plumes, 150 m grouping, cloud below 25%), or a
+published avoided-emission figure quoted there. DURATION.md states the lemma
+this script applies and its assumptions.
+
+Lemma (DURATION.md, section 1). If a clear pass at gap t after a detection is
+scheduled independently of the source's emission, and detects any emission at
+or above the scene's 50% detection rate (POD50) with probability at least d,
+then P(the source emits at or above POD50 at t) <= R(t) / d, where R(t) is the
+probability that the pass shows a plume within the grouping radius. Averaged
+over a window of mean length H after a repair, the expected number of days at
+or above POD50 is at most R* H / d when R <= R* on the window.
+
+Rates given in REFLIGHT.md only as rounded percentages are expanded to every
+count consistent with the rounding, and the largest is used for upper bounds.
+"""
+import math
+
+ALPHA = 0.05  # two-sided Clopper-Pearson intervals
+
+
+def log_pmf(k, n, p):
+    if p <= 0.0:
+        return 0.0 if k == 0 else -math.inf
+    if p >= 1.0:
+        return 0.0 if k == n else -math.inf
+    return (math.lgamma(n + 1) - math.lgamma(k + 1) - math.lgamma(n - k + 1)
+            + k * math.log(p) + (n - k) * math.log1p(-p))
+
+
+def cdf(k, n, p):
+    """P(X <= k) for X ~ Binomial(n, p)."""
+    if k < 0:
+        return 0.0
+    if k >= n:
+        return 1.0
+    terms = [log_pmf(i, n, p) for i in range(k + 1)]
+    m = max(terms)
+    return min(1.0, math.exp(m) * sum(math.exp(t - m) for t in terms))
+
+
+def bisect(f, lo=0.0, hi=1.0, it=200):
+    """Root of a function that is decreasing in p, f(lo) > 0 > f(hi)."""
+    for _ in range(it):
+        mid = (lo + hi) / 2
+        if f(mid) > 0:
+            lo = mid
+        else:
+            hi = mid
+    return (lo + hi) / 2
+
+
+def cp_upper(k, n, alpha=ALPHA):
+    if k >= n:
+        return 1.0
+    return bisect(lambda p: cdf(k, n, p) - alpha / 2)
+
+
+def cp_lower(k, n, alpha=ALPHA):
+    if k <= 0:
+        return 0.0
+    return 1.0 - cp_upper(n - k, n, alpha)
+
+
+def counts(pct, n):
+    """Every count k with k/n rounding to pct percent (half up)."""
+    ks = [k for k in range(n + 1) if math.floor(100 * k / n + 0.5) == pct]
+    assert ks, (pct, n)
+    return ks
+
+
+# Published counts (REFLIGHT.md, "A basin without notices" and the triage section).
+# Each entry: label, k (largest count consistent with rounding), n, note.
+def rates():
+    out = []
+
+    def add(label, k, n, how="exact"):
+        out.append((label, k, n, how))
+
+    add("Permian, all detection days, next clear pass within 7 d", 29, 84)
+    ks = counts(17, 103)
+    add("Permian, all detection days, 8-21 d", max(ks), 103, f"17% of 103: k in {ks}")
+    ks = counts(19, 157)
+    add("Permian, all detection days, 22-60 d", max(ks), 157, f"19% of 157: k in {ks}")
+    ks = counts(15, 634)
+    add("Permian, all detection days, after 60 d", max(ks), 634,
+        f"15% of 634: k in {ks[0]}..{ks[-1]}")
+    add("Permian, first detections, within 7 d", 13, 56)
+    add("Permian, first detections, after 7 d", 68, 644)
+    add("Seven basins, first detections, within 7 d", 16, 77)
+    add("Seven basins, first detections, after 7 d", 95, 845)
+    add("Seven basins, all detection days, within 7 d", 38, 123)
+    add("Seven basins, all detection days, after 7 d", 199, 1185)
+    add("Seven basins, first plume >= 1,000 kg/h, next clear pass", 27, 197)
+    add("Seven basins, first plume >= 4 x next POD50, next clear pass", 30, 182)
+    return out
+
+
+COAL = (15, 19)  # coal mine vents, next clear pass, same scenes and rules
+
+CLAIMS = [  # (who, cars for a year, sum of detected rates of the repaired events, kg/h)
+    ("CARB, Nov 2025, 10 repaired events", 18000, 3266),
+    ("Carbon Mapper, Dec 2026, 24 repaired events", 42000, 8407),
+]
+CAR_T_CO2E = (4.29, 4.6)  # EPA equivalencies; the often-quoted older value
+GWP = {"100-year": (25, 28, 29.8), "20-year": (72, 81, 82.5)}  # AR4, AR5/AR6 values
+
+
+def implied_days(cars, kg_h, car_t, gwp):
+    tonnes_ch4 = cars * car_t / gwp
+    return tonnes_ch4 / (kg_h * 24 / 1000)
+
+
+def main():
+    print("1. Published next-clear-pass recurrence rates (95% Clopper-Pearson)")
+    table = {}
+    for label, k, n, how in rates():
+        lo, hi = cp_lower(k, n), cp_upper(k, n)
+        table[label] = (k / n, hi)
+        extra = "" if how == "exact" else f"   [{how}]"
+        print(f"   {label:62s} {k:4d}/{n:<5d} {100*k/n:5.1f}%  [{100*lo:4.1f}, {100*hi:4.1f}]{extra}")
+    kc, nc = COAL
+    print(f"   {'Coal mine vents (positive control), next clear pass':62s} {kc:4d}/{nc:<5d}"
+          f" {100*kc/nc:5.1f}%  [{100*cp_lower(kc, nc):4.1f}, {100*cp_upper(kc, nc):4.1f}]")
+
+    beyond = ["Permian, all detection days, 8-21 d", "Permian, all detection days, 22-60 d",
+              "Permian, all detection days, after 60 d"]
+    r_point = max(table[b][0] for b in beyond)
+    r_upper = max(table[b][1] for b in beyond)
+    r_first = table["Permian, first detections, after 7 d"]
+    print(f"\n   Largest gap-resolved rate beyond a week: {100*r_point:.1f}%"
+          f" (95% upper bound {100*r_upper:.1f}%)")
+
+    print("\n2. Days the published figures need at the detected rate (implied duration D)")
+    need = {}
+    for who, cars, kg_h in CLAIMS:
+        for horizon, gwps in GWP.items():
+            ds = [implied_days(cars, kg_h, c, g) for c in CAR_T_CO2E for g in gwps]
+            need[(who, horizon)] = (min(ds), max(ds))
+            print(f"   {who:46s} {horizon}: {min(ds):5.1f}-{max(ds):5.1f} days")
+
+    d_values = [("0.5, the definition of POD50", 0.5),
+                (f"{cp_lower(kc, nc):.3f}, coal control 95% lower bound", cp_lower(kc, nc)),
+                (f"{kc/nc:.3f}, coal control point estimate", kc / nc),
+                ("0.375, POD50 with a quarter of clear scenes clouded over the source", 0.375)]
+    print("\n3. Cap on days at or above POD50 over a window of mean length H after repair")
+    for H in (45, 90):
+        print(f"   H = {H} days")
+        for name, d in d_values:
+            caps = [r * H / d for r in (r_first[0], r_point, r_upper)]
+            print(f"     d = {name:66s}"
+                  f" first-detection rate {caps[0]:5.1f}, largest bin {caps[1]:5.1f},"
+                  f" its 95% upper {caps[2]:5.1f} days")
+
+    print("\n4. Mean window H the figures need (H >= d D / R), d = 0.5")
+    for (who, horizon), (dlo, dhi) in need.items():
+        hs = [0.5 * dlo / r for r in (r_upper, r_point, r_first[0])]
+        print(f"   {who:46s} {horizon}: H >= {hs[0]:5.1f} (95% upper rate),"
+              f" {hs[1]:5.1f} (largest bin), {hs[2]:5.1f} days (first detections)")
+
+    print("\n5. Share of detections still at or above POD50 when a 7-11 day notice arrives")
+    r821 = table["Permian, all detection days, 8-21 d"]
+    for name, d in d_values[:2]:
+        print(f"   d = {name:52s} at most {100*r821[0]/d:4.1f}%"
+              f" (95% upper {100*r821[1]/d:4.1f}%); first detections after 7 d at most"
+              f" {100*r_first[0]/d:4.1f}%")
+    lo50 = cp_lower(1, 7)
+    print(f"   EPA's seven notices: 1 of 7 emissions still going at the notice"
+          f" (95% interval {100*lo50:.1f}-{100*cp_upper(1, 7):.1f}%)")
+
+    # Decisive comparison checked by DURATION.md's claim.
+    worst_cap = r_upper * 45 / 0.5
+    least_100 = min(need[(w, "100-year")][0] for w, _, _ in CLAIMS)
+    print(f"\nCheck: largest 45-day cap at d = 0.5 and the 95% upper rate = {worst_cap:.1f} days;"
+          f" least 100-year need = {least_100:.1f} days ->",
+          "PASS" if worst_cap < least_100 else "FAIL")
+
+
+if __name__ == "__main__":
+    main()
