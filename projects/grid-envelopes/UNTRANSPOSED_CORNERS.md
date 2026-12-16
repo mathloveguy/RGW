@@ -8,6 +8,8 @@ Status: Theorem A and Proposition B are proved in §2 and §3 for any complex 3 
 
 This is a model result about one line segment with one single-phase prosumer per phase, as in R16 and [UNTRANSPOSED](UNTRANSPOSED.md). It says nothing about deployed feeders, adoption or emissions.
 
+**Update, 16 December 2026:** [RETURN_SPLIT](RETURN_SPLIT.md) splits the return coupling off $\hat Z$ and proves the corner reduction under conditions that also hold on the 264 heavy-return cables excluded below. It certifies Theorem A′ and two-sided limits exactly at 230 V on all 28,320 lines and their transposed equivalents, so the grid figures of §5 now have certificates at 230 V: the untransposed limit is below the transposed one on every line-direction (ratio 0.6217–0.9895). [BINDING_SETS](BINDING_SETS.md) certifies which phases bind on every line-direction at 230 V: exports and imports bind different sets on 1,263 lines, not only on the three near-ties of §5, because the others were among §5's undecided line-directions.
+
 ## Claim
 
 [UNTRANSPOSED](UNTRANSPOSED.md) showed that real four-wire lines are not transposed, that the transposed equivalent (what sequence line data describe) never understates the limit to first order, and that it overstated the limit on every sampled line. Its limits were one-sided: the corner reduction (the worst point of a box of powers is a vertex) was proved only for symmetric lines, so for untransposed lines only upper bounds were certified. This note closes that gap for every line whose return coupling is below about 3.4 times the phase impedance.
@@ -167,13 +169,13 @@ The 294 line-directions whose upper bound reaches 1 are all source-earthed and h
 ## 7. Limitations
 
 * A model evaluation, not measurements, with UNTRANSPOSED's model limitations: modified Carson equations with uniform earth, round touching cores for sector-shaped cores, no sheaths, armour or capacitance, DC resistances at 20 °C.
-* Theorem A's hypotheses are sufficient conditions with crude entrywise norms. They fail on the grid's 264 source-earthed cables with return coupling 3.45–4.57 times the phase impedance, which are not covered here ([HEAVY_RETURN](HEAVY_RETURN.md) covers that range only for symmetric lines).
-* Only the six lines of §4 are certified. The grid figures are floating-point evaluations of the proved criteria.
-* Proposition B leaves first-order near-ties undecided, where the second-order terms that R16 analyses for symmetric lines decide. The binding set is not determined on 5,058 of 56,112 line-directions.
+* Theorem A's hypotheses are sufficient conditions with crude entrywise norms. They fail on the grid's 264 source-earthed cables with return coupling 3.45–4.57 times the phase impedance, which are not covered here ([HEAVY_RETURN](HEAVY_RETURN.md) covers that range only for symmetric lines; [RETURN_SPLIT](RETURN_SPLIT.md) covers them).
+* Only the six lines of §4 are certified here. The grid figures are floating-point evaluations of the proved criteria ([RETURN_SPLIT](RETURN_SPLIT.md) certifies the whole grid at 230 V).
+* Proposition B leaves first-order near-ties undecided, where the second-order terms that R16 analyses for symmetric lines decide. The binding set is not determined on 5,058 of 56,112 line-directions here ([BINDING_SETS](BINDING_SETS.md) certifies it on all of them at 230 V).
 * One segment, one customer per phase, unity power factor, $N\le B\le1$ V, $s\in[220,240]$ V, as in R16. Feeders whose sections place the phases differently would partly average the asymmetry; that is not modelled.
 
 ## Handoff
 
 * **Project folder:** `projects/grid-envelopes/` (this note and `untransposed_corners.py`).
 * **GLOBAL.md:** the R16 evidence row and the Grid envelopes row updated in the same commit; UNTRANSPOSED's open item on corner reduction is closed for return couplings below 3.45 times the phase impedance.
-* **Next:** (1) extend Theorem A to return couplings of 3.45–4.57 times the phase impedance, for example with HEAVY_RETURN's vertex neutral test or a weighted norm that separates the return term; (2) a closed-form gap condition on the two largest $|c_S|$ (relative gap of order $k$) under which the largest one provably binds, which would make UNTRANSPOSED's first-order rule a theorem without per-line brackets; (3) certify the whole grid exactly with a resumable run; (4) measured phase impedance matrices of low-voltage cables, especially sector-shaped four-core cables, and feeders with several sections.
+* **Next:** (1) done in [RETURN_SPLIT](RETURN_SPLIT.md) (Theorem A′ separates the return term); (2) a closed-form gap condition on the two largest $|c_S|$ (relative gap of order $k$) under which the largest one provably binds, which would make UNTRANSPOSED's first-order rule a theorem without per-line brackets; (3) certify the whole grid exactly with a resumable run (done at 230 V in RETURN_SPLIT); (4) measured phase impedance matrices of low-voltage cables, especially sector-shaped four-core cables, and feeders with several sections.
