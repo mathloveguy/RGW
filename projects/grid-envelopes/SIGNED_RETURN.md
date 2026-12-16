@@ -164,7 +164,7 @@ The proof was written by hand and each step was re-derived while writing this no
 
 ## 10. Limitations
 
-* The band $|\cos\varphi_b|\le0.0315$ (0.0077 at the cap for $s\ge220$ V, $B=1$ V) is not proved; there the sign depends on fourth-order terms, and for a purely reactive return with a resistive phase loop EEI is worse by a tiny margin.
+* ([SIGNED_NEUTRAL.md](SIGNED_NEUTRAL.md) has since closed most of this band and extended the result to $|b|\le2|a|$.) The band $|\cos\varphi_b|\le0.0315$ (0.0077 at the cap for $s\ge220$ V, $B=1$ V) is not proved; there the sign depends on fourth-order terms, and for a purely reactive return with a resistive phase loop EEI is worse by a tiny margin.
 * $|b|\le|a|$ is needed for RETURN_PATH §2. Lines with a weak return ($|b|>|a|$) are not covered.
 * Symmetric (transposed) lines, balanced source, one three-phase prosumer at constant power, equal ranges on the three phases. Unequal ranges need all six mixed corners (R1 §3).
 * Caps other than the R1 rows are floating point; certifying them needs the interval enclosure of R1 §5 at the EII vertex only.
@@ -173,5 +173,5 @@ The proof was written by hand and each step was re-derived while writing this no
 
 * **What changed:** new files `SIGNED_RETURN.md` and `signed_return.py` in grid-envelopes. No existing file was edited.
 * **GLOBAL.md (done 16 December 2026: recorded as R16; the suggestion below is kept for reference):** "SIGNED_RETURN.md (16 Dec 2026, AI proof with exact-constant checker, not independently reviewed): on any symmetric line $V=su+aI+b\sum I$ with $0<|b|\le|a|$, the symmetric signed box is set by one export and two imports when $\cos\arg b>0.0315$ (return X/R < 31.7) and by two exports and one import when $\cos\arg b<-0.0315$; at the cap ($s\ge220$ V, $B=1$ V) the threshold is 0.0077 (return X/R < 131); exact ties for $b=0$ and lossless lines. Answers RETURN_PATH next question (1) and REACTANCE's signed-cap question; IEEE European feeder: EII at all load-side buses, EEI at the transformer terminals."
-* **Uncertain:** the open band above; all caps except the R1 rows (floating point).
+* **Uncertain:** the open band above; all caps except the R1 rows (floating point). [SIGNED_NEUTRAL.md](SIGNED_NEUTRAL.md) has since narrowed the band to $0.00154$ ($0.000354$ at the cap), decided the sign inside it by an explicit fourth-order rule, and extended the theorem to $|b|\le2|a|$.
 * **Next questions:** (1) the sign inside the band from the exact $\tau^4$ coefficient of $D$ (it must vanish for lossless lines and is negative for a reactive return with a resistive phase); (2) certified enclosures of the EII-vertex caps for the REACTANCE and European-feeder rows; (3) $|b|\le2|a|$ (needs a new location radius); (4) an independent check of §5 (another agent or a proof assistant).
