@@ -178,14 +178,17 @@ def pwidth(P, e):
     return e * (2 * (x1 - x0) + 2 * g1 * (y1 - y0) + (g1 - g0))
 
 
-def leaf(job, P, T):
+def leaf(job, P, T, e=None):
     """returns ('ok', margin_up, margin_lo) or ('P', None, None) or ('T', j, None).
     If d|z_i|/dt_j has one sign on the whole box, the extreme of |z_i| over T is on the face where t_j is at the
-    corresponding end, so that coordinate is fixed (faces are evaluated with the other coordinates free)."""
+    corresponding end, so that coordinate is fixed (faces are evaluated with the other coordinates free).
+    e is the scale of the power box (default: the one-phase bound ebar; SIGNED_THRESHOLD passes a cap bound and
+    tau in [-1, 1]^3)."""
     x0, x1, y0, y1, g0, g1 = P
     ze = angle_disc(x0, x1)
     gam = dmul(dreal(g0, g1), angle_disc(y0, y1))
-    e = ebar(P, job.k, job.sgn)
+    if e is None:
+        e = ebar(P, job.k, job.sgn)
     if e > job.qmax:
         raise ValueError("box exceeds the location bound q")
     td = tdiscs(job, e, T)

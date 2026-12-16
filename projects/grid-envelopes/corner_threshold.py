@@ -109,13 +109,15 @@ def wsum(z):
     return dadd(dadd(dmul(UD[0], z[0]), dmul(UD[1], z[1])), dmul(UD[2], z[2]))
 
 
-def leaf(job, P, T, cmin=CMIN):
+def leaf(job, P, T, cmin=CMIN, e=None):
     """('ok', min lower bound) if d^2|w|^2/dt_j^2 > cmin for j = 0, 1, 2 at every point of the node (parameter box
-    P, power box e*T), else ('T', None) when an enclosure could not be formed, or ('split', None)"""
+    P, power box e*T), else ('T', None) when an enclosure could not be formed, or ('split', None). e defaults to
+    the one-phase bound ebar (SIGNED_THRESHOLD passes a cap bound and T inside [-1, 1]^3)."""
     x0, x1, y0, y1, g0, g1 = P
     ze = BT.angle_disc(x0, x1)
     gam = dmul(BT.dreal(g0, g1), BT.angle_disc(y0, y1))
-    e = BT.ebar(P, job.k, job.sgn)
+    if e is None:
+        e = BT.ebar(P, job.k, job.sgn)
     if e > job.qmax:
         raise ValueError("box exceeds the location bound q")
     td = BT.tdiscs(job, e, T)

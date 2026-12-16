@@ -105,7 +105,7 @@ While writing this, two rounding details in band_threshold.py were tightened: th
 
 * Same model limits as R16: a fully transposed symmetric line, one segment, no shunt elements, no reactive power, no other loads, one customer per phase.
 * Theorem 1 is computer-assisted. Its correctness rests on the disc arithmetic, the enclosures of $z$, $\partial z$ and $\partial^2z$, and the branch-and-bound driver, none of which has been independently reviewed.
-* Corollary 2 covers boxes inside R16's export and import boxes, which is where R16's limits are taken. Same-sign boxes that reach past $e_{\rm one}$ in some power, and the signed cube above $4.57|a|$, are not covered.
+* Corollary 2 covers boxes inside R16's export and import boxes, which is where R16's limits are taken. Same-sign boxes that reach past $e_{\rm one}$ in some power are not covered; the signed cube above $4.57|a|$ is covered by [SIGNED_THRESHOLD](SIGNED_THRESHOLD.md).
 * Between $5.294|a|$ and $5.295|a|$ nothing is proved; the floating-point crossing is 5.29485.
 
 ## Handoff
@@ -113,4 +113,4 @@ While writing this, two rounding details in band_threshold.py were tightened: th
 * **What changed:** new files CORNER_THRESHOLD.md (this note) and corner_threshold.py in projects/grid-envelopes/; band_threshold.py's slab ends and one rounding step (§7); R16's row and the Grid envelopes row in GLOBAL.md, the R16 paragraph of README.md, NEXT.md and the handoffs of BAND_THRESHOLD and HEAVY_PHASE_ORDER point here (16 December 2026).
 * **How it was checked:** §7. Part A uses exact rational arithmetic; Theorem 1 uses outward-rounded floating-point interval arithmetic.
 * **What remains uncertain:** an independent review of the certificate code (shared with BAND_THRESHOLD, HEAVY_PHASE_ORDER and SIGNED_HEAVY).
-* **Next questions:** (1) the signed cube above $4.57|a|$: a cube that provably contains the signed cap there, then BAND_THRESHOLD's and this note's certificates on it (in floating point the band binds there between $5.3|a|$ and $6|a|$); (2) the threshold for single operating points with $N\le B$ in HEAVY_RETURN's domain, between $4|a|$ and $5|a|$; (3) whether above $5.295|a|$ the largest phase voltage over a same-sign box is at a vertex, so that a vertex test that also checks the voltages stays exact.
+* **Next questions:** (1) the signed cube above $4.57|a|$ (answered by [SIGNED_THRESHOLD](SIGNED_THRESHOLD.md): a certified cube for the signed cap, then both certificates on it; the signed corner rule holds up to $5.912|a|$ and fails at $5.9122|a|$); (2) the threshold for single operating points with $N\le B$ in HEAVY_RETURN's domain, between $4|a|$ and $5|a|$; (3) whether above $5.295|a|$ the largest phase voltage over a same-sign box is at a vertex, so that a vertex test that also checks the voltages stays exact.
