@@ -28,6 +28,8 @@ The first two have [closed-form answers](THEOREM.md). A [quartic equation](SIGNE
 
 **R10 · Unequal import and export limits.** The [general rule](FRONTIER.md) covers any common interval in the proof domain. Test one household at the high endpoint and two at the low endpoint. For example, if every household can import 1,300 W, each can independently export up to about 384.21 W. The assumptions on equal resistances and source symmetry matter.
 
+**R16 · Line reactance and the return path.** Real lines have reactance, and the shared return path can differ from the phases. On any symmetric line whose return coupling is no larger than the phase impedance, the corner argument still holds. [One export](PHASE_ORDER.md) sets the export limit for every return angle. Two imports set the import limit while the return path's X/R stays at or below 20.77 at 230 V, and one export with two imports sets the [signed cap](SIGNED_RETURN.md) while it stays below 31.7. A highly reactive return path reverses the import pattern: with X/R = 30 on phases and return, [one import is worst](REACTANCE.md), and R1's export formula with $r$ replaced by $|Z|$ is too generous. The [general derivation](RETURN_PATH.md) has the details. On the IEEE European LV feeder every return path is close to resistive (X/R ≤ 0.0146), so R1's patterns hold at [all 905 buses](EU_RETURN.md). These are AI proofs with exact-constant checkers and no separate review yet.
+
 ## Reproduce the comparison
 
 From the repository root, use Python 3.10 or newer. No external packages, data, solver or network connection are required.
@@ -41,6 +43,11 @@ uv run --with z3-solver python3 projects/grid-envelopes/signed_z3.py
 python3 projects/grid-envelopes/frontier.py
 python3 projects/grid-envelopes/neutral.py
 python3 projects/grid-envelopes/bnb_caps.py
+python3 projects/grid-envelopes/reactance.py
+python3 projects/grid-envelopes/return_path.py
+python3 projects/grid-envelopes/signed_return.py
+python3 projects/grid-envelopes/phase_order.py
+python3 projects/grid-envelopes/eu_return.py European_LV_Test_Feeder_v2.zip
 ~~~
 
 [Inputs](cases.csv) · [Recorded output](results.txt). The default command checks the scalar inequalities and computes conservative bounds for all supplied cases. It exits with an error on a changed expected verdict. Choose a common range with `--box LOW HIGH`. Use `--help` for the source, resistance, neutral ratio and voltage imbalance limit. Values outside the proof domain are rejected.
