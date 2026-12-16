@@ -147,11 +147,11 @@ At $g=4.57$ and 220 V it is 10.56 for resistive phases ($\theta=0$) and 10.02 at
 * Only same-sign boxes (the common export box and the common import box) are covered. HEAVY_RETURN's vertex test also covers mixed-sign boxes up to $4|a|$, under its vertex hypothesis; the signed pattern ([SIGNED_NEUTRAL](SIGNED_NEUTRAL.md)) is redone for $g>2$ in [SIGNED_HEAVY](SIGNED_HEAVY.md).
 * Theorems 2 and 3 are computer-assisted: their correctness rests on the disc arithmetic, the centered forms and the bisection driver in the checker. The arithmetic rounds every operation outward, and check D4 tests the enclosures, but the code has not been independently reviewed.
 * The certified import bounds are piecewise constant in $g$ and up to about 9% below the floating-point critical values at the low end of each slab. They do not prove that the ordering changes only once.
-* Between $4.57|a|$ and $5|a|$ nothing is proved; the voltage threshold there is still open.
+* Between $4.57|a|$ and $5|a|$ nothing is proved here. [BAND_THRESHOLD](BAND_THRESHOLD.md) has since shown that on the export and import boxes the voltage band never binds up to $5.294|a|$ and binds at $5.295|a|$; the corner reduction above $4.57|a|$ is still open.
 
 ## Handoff
 
 * **What changed:** new files HEAVY_PHASE_ORDER.md (this note) and heavy_phase_order.py in projects/grid-envelopes/; R16's row and the Grid envelopes row in GLOBAL.md, the R16 paragraph of README.md, NEXT.md and the next-question lists of RETURN_XR and HEAVY_RETURN point here (16 December 2026).
 * **How it was checked:** §6. Theorem 1 uses exact rational arithmetic only; Theorems 2 and 3 use outward-rounded floating-point interval arithmetic.
 * **What remains uncertain:** an independent review of the certificate code (§3.3) and of Lemma 2's use inside Theorem A′.
-* **Next questions:** (1) the signed pattern for $2<g\le4.57$ (done for return X/R up to 1000 in [SIGNED_HEAVY](SIGNED_HEAVY.md), 16 December 2026); (2) the voltage threshold between $4.57|a|$ and $5|a|$; (3) a proof that the import ordering changes only once in the return angle.
+* **Next questions:** (1) the signed pattern for $2<g\le4.57$ (done for return X/R up to 1000 in [SIGNED_HEAVY](SIGNED_HEAVY.md), 16 December 2026); (2) the voltage threshold between $4.57|a|$ and $5|a|$ (answered on the export and import boxes by [BAND_THRESHOLD](BAND_THRESHOLD.md): between $5.294|a|$ and $5.295|a|$); (3) a proof that the import ordering changes only once in the return angle.

@@ -133,11 +133,11 @@ The certificate reuses [heavy_phase_order.py](heavy_phase_order.py)'s disc arith
 * Theorem 5 needs the return X/R to be at most 1000. The highly reactive band is not decided for $g>2$, and the purely reactive case (EEI in floating point) is not proved here; for $g\le2$ SIGNED_NEUTRAL's fourth-order rule proves EEI there for most phase angles (its Corollary 3).
 * Theorem 5 is computer-assisted: its correctness rests on the disc arithmetic, the centered forms and the bisection driver. The arithmetic rounds every operation outward, and check D3 tests the enclosures, but the code has not been independently reviewed.
 * The caps themselves are floating point. Certifying one needs an interval enclosure at its EII vertex only.
-* Between $4.57|a|$ and $5|a|$ nothing is proved, and the corner reduction there may fail on the voltage band.
+* Above $4.57|a|$ nothing is proved for the signed cube. On the same-sign boxes the voltage band never binds up to $5.294|a|$ ([BAND_THRESHOLD](BAND_THRESHOLD.md)); on the signed cube it binds between $5.3|a|$ and $6|a|$ in floating point.
 
 ## Handoff
 
 * **What changed:** new files SIGNED_HEAVY.md (this note) and signed_heavy.py in projects/grid-envelopes/; heavy_phase_order.py (three roundings made directed, same output); R16's row and the Grid envelopes row in GLOBAL.md, the R16 paragraph of README.md, NEXT.md and the next-question lists of HEAVY_PHASE_ORDER and SIGNED_NEUTRAL point here (16 December 2026).
 * **How it was checked:** §7. Theorem 1 and Lemma 2 use exact rational arithmetic only; Theorem 5 uses outward-rounded floating-point interval arithmetic.
 * **What remains uncertain:** an independent review of the certificate code, shared with HEAVY_PHASE_ORDER.
-* **Next questions:** (1) the voltage threshold between $4.57|a|$ and $5|a|$; (2) EEI for a purely reactive return at $g>2$ (a certificate for $D/\tau^5<0$ at $\varphi=90°$ away from the lossless tie at $\theta=90°$); (3) certified enclosures of the reference caps; (4) a proof that the import ordering changes only once in the return angle.
+* **Next questions:** (1) the voltage threshold between $4.57|a|$ and $5|a|$ (answered on the same-sign boxes by [BAND_THRESHOLD](BAND_THRESHOLD.md); open on the signed cube); (2) EEI for a purely reactive return at $g>2$ (a certificate for $D/\tau^5<0$ at $\varphi=90°$ away from the lossless tie at $\theta=90°$); (3) certified enclosures of the reference caps; (4) a proof that the import ordering changes only once in the return angle.

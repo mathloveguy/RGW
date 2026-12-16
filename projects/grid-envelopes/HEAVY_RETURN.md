@@ -120,7 +120,7 @@ Take $\zeta=1$ (resistive phases), $\gamma=b/|a|=3+4i$, $s=240$ V, $B=1$ V ($k=1
 
 * Same model limits as R16: a fully transposed symmetric line, one segment, no shunt elements, no reactive power, no other loads, one customer per phase. No cable or field data on return paths were used.
 * The derivative bounds of Proposition 3 extend REDUCED_NEUTRAL Proposition 2 and have not been reviewed independently. The floating-point check confirms them with room, but that is not a proof.
-* The exact threshold between $4|a|$ and $5|a|$ where the voltage band first binds is not determined.
+* The exact threshold between $4|a|$ and $5|a|$ where the voltage band first binds is not determined. (On the boxes R16's limits are taken over, [BAND_THRESHOLD](BAND_THRESHOLD.md) has since shown that it never binds up to $5.294|a|$ and binds at $5.295|a|$; this note's point at $5|a|$ lies outside those boxes. For single operating points of this domain the threshold is still open.)
 * Convexity on the whole cube for $2|a|<|b|\le4|a|$ is observed, not proved.
 
 ## Handoff
@@ -128,4 +128,4 @@ Take $\zeta=1$ (resistive phases), $\gamma=b/|a|=3+4i$, $s=240$ V, $B=1$ V ($k=1
 * **What changed:** new files HEAVY_RETURN.md (this note) and heavy_return.py in projects/grid-envelopes/; R16's row and evidence entry in GLOBAL.md, the R16 paragraph of README.md, the R16 question in NEXT.md and REDUCED_NEUTRAL's limitations now point here (16 December 2026).
 * **How it was checked:** §7. Nothing in the proofs depends on floating point.
 * **What remains uncertain:** an independent review of Proposition 3's derivative bounds.
-* **Next questions:** (1) the export and import orderings for $2|a|<|b|\le4|a|$ (since proved up to $4.57|a|$ in [HEAVY_PHASE_ORDER](HEAVY_PHASE_ORDER.md), together with the corner reduction on same-sign boxes without the vertex hypothesis); (2) the threshold between $4|a|$ and $5|a|$; (3) a cited typical $X/R$ and $|b|/|a|$ for low-voltage return paths (since answered in model form by [RETURN_XR](RETURN_XR.md): standard source-earthed cables with quarter-section neutrals reach $|b|=4.57|a|$ at return angles of 3.7° to 13.5°, where floating point finds the voltage band does not bind first).
+* **Next questions:** (1) the export and import orderings for $2|a|<|b|\le4|a|$ (since proved up to $4.57|a|$ in [HEAVY_PHASE_ORDER](HEAVY_PHASE_ORDER.md), together with the corner reduction on same-sign boxes without the vertex hypothesis); (2) the threshold between $4|a|$ and $5|a|$ (on R16's boxes, since located between $5.294|a|$ and $5.295|a|$ by [BAND_THRESHOLD](BAND_THRESHOLD.md); for single points of the domain still open); (3) a cited typical $X/R$ and $|b|/|a|$ for low-voltage return paths (since answered in model form by [RETURN_XR](RETURN_XR.md): standard source-earthed cables with quarter-section neutrals reach $|b|=4.57|a|$ at return angles of 3.7° to 13.5°, where floating point finds the voltage band does not bind first).
