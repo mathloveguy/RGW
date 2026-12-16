@@ -5,7 +5,7 @@ Usage: python3 projects/methane-repairs/duration.py
 Standard library only. No data is downloaded: every input below is a count
 published in REFLIGHT.md (Permian, San Joaquin Valley and five other basins,
 Carbon Mapper Tanager scenes and plumes, 150 m grouping, cloud below 25%), or a
-published avoided-emission figure quoted there. DURATION.md states the lemma
+published avoided-emission figure quoted there or in DURATION.md. DURATION.md states the lemma
 this script applies and its assumptions.
 
 Lemma (DURATION.md, section 1). If a clear pass at gap t after a detection is
@@ -104,11 +104,18 @@ def rates():
 COAL = (15, 19)  # coal mine vents, next clear pass, same scenes and rules
 
 CLAIMS = [  # (who, cars for a year, sum of detected rates of the repaired events, kg/h)
-    ("CARB, Nov 2025, 10 repaired events", 18000, 3266),
-    ("Carbon Mapper, Dec 2026, 24 repaired events", 42000, 8407),
+    # CARB's board presentation of 23 October 2025 (slide 19) footnotes ~18,000 cars as
+    # "Estimated using 20-year global warming potential values".
+    ("CARB, Oct-Nov 2025, 10 repaired events", 18000, 3266),
+    # The Governor's release of 27 October 2026 gives 42,000 vehicles for 20 oil and gas
+    # leaks and states no method. If those 20 are among the 24 repaired events to
+    # October 2026 (8,407 kg/h), their summed rate is lower and the days needed higher.
+    ("42,000 vehicles, Oct 2026, 24 repaired events", 42000, 8407),
 ]
+STATED_BASIS = {"CARB, Oct-Nov 2025, 10 repaired events": "20-year"}
 CAR_T_CO2E = (4.29, 4.6)  # EPA equivalencies; the often-quoted older value
 GWP = {"100-year": (25, 28, 29.8), "20-year": (72, 81, 82.5)}  # AR4, AR5/AR6 values
+CARB_AR4_GWP20 = 72  # the 20-year AR4 value in CARB's SLCP inventory
 
 
 def implied_days(cars, kg_h, car_t, gwp):
@@ -173,12 +180,36 @@ def main():
     print(f"   EPA's seven notices: 1 of 7 emissions still going at the notice"
           f" (95% interval {100*lo50:.1f}-{100*cp_upper(1, 7):.1f}%)")
 
-    # Decisive comparison checked by DURATION.md's claim.
+    print("\n6. CARB's stated basis (20-year values) against the 45-day caps")
+    who = CLAIMS[0][0]
+    dlo, dhi = need[(who, STATED_BASIS[who])]
+    ar4 = [implied_days(CLAIMS[0][1], CLAIMS[0][2], c, CARB_AR4_GWP20) for c in CAR_T_CO2E]
+    r_first_hi = cp_upper(68, 644)
+    print(f"   {who}: needs {dlo:.1f}-{dhi:.1f} days ({min(ar4):.1f}-{max(ar4):.1f} with AR4's 72)")
+    rows = [("first-detection rate, d = 0.5", r_first[0], 0.5),
+            ("first-detection rate 95% upper, d = 0.5", r_first_hi, 0.5),
+            ("largest bin, d = 0.5", r_point, 0.5),
+            ("largest bin 95% upper, d = 0.5", r_upper, 0.5),
+            ("largest bin, d = coal point estimate", r_point, kc / nc),
+            ("largest bin 95% upper, d = coal point estimate", r_upper, kc / nc)]
+    for name, r, d in rows:
+        cap = r * 45 / d
+        verdict = ("allows all" if cap >= dhi else "allows none" if cap < dlo
+                   else "allows some")
+        print(f"   cap with {name:48s} {cap:5.1f} days: {verdict}")
+    w_need = [0.5 * x / r_first[0] for x in (dlo, dhi)]
+    print(f"   window needed at the first-detection rate, d = 0.5: {w_need[0]:.0f}-{w_need[1]:.0f} days")
+
+    # Decisive comparisons checked by DURATION.md's claims.
     worst_cap = r_upper * 45 / 0.5
     least_100 = min(need[(w, "100-year")][0] for w, _, _ in CLAIMS)
-    print(f"\nCheck: largest 45-day cap at d = 0.5 and the 95% upper rate = {worst_cap:.1f} days;"
+    print(f"\nCheck 1: largest 45-day cap at d = 0.5 and the 95% upper rate = {worst_cap:.1f} days;"
           f" least 100-year need = {least_100:.1f} days ->",
           "PASS" if worst_cap < least_100 else "FAIL")
+    bin_cap, first_cap = r_point * 45 / 0.5, r_first[0] * 45 / 0.5
+    ok = first_cap < dlo <= dhi <= bin_cap
+    print(f"Check 2: CARB's 20-year need {dlo:.1f}-{dhi:.1f} days lies above the first-detection cap"
+          f" {first_cap:.1f} and within the largest-bin cap {bin_cap:.1f} ->", "PASS" if ok else "FAIL")
 
 
 if __name__ == "__main__":
