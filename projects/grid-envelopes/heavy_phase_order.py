@@ -337,7 +337,7 @@ def centered(s, r, g):
     for e in Eb:
         v = 0.0
         for k, ((dc, dr), h) in enumerate(zip(e[1], hw)):
-            x = up(up(abs(dc) + dr) * h)
+            x = up(up(mag(dc) + dr) * h)
             vk[k].append(x)
             v = up(v + x)
         var.append(v)
@@ -372,11 +372,11 @@ def cos_lo(r):
 def Hrange(cen, var, ta, tb, sign):
     """interval Horner for sum_{n=4}^{NS} E_n (sign t)^{n-4}, t in [ta, tb]"""
     lo_t, hi_t = (ta, tb) if sign > 0 else (-tb, -ta)
-    e = var[NS] + cen[NS][1]
+    e = up(var[NS] + cen[NS][1])
     v = (dn(cen[NS][0] - e), up(cen[NS][0] + e))
     for n in range(NS - 1, 3, -1):
         p = (v[0] * lo_t, v[0] * hi_t, v[1] * lo_t, v[1] * hi_t)
-        e = var[n] + cen[n][1]
+        e = up(var[n] + cen[n][1])
         v = (dn(dn(min(p)) + dn(cen[n][0] - e)), up(up(max(p)) + up(cen[n][0] + e)))
     return v
 
@@ -394,10 +394,10 @@ def check_box(box, mode, nt=8):
         tl = tailH(g[1], tb)
         if mode == 'exp':
             Hlo = dn(Hrange(cen, var, ta, tb, 1)[0] - tl)
-            m = Hlo if Hlo > 0 else dn(E3lo + tb * Hlo)
+            m = Hlo if Hlo > 0 else dn(E3lo + dn(tb * Hlo))
         else:
             Hhi = up(Hrange(cen, var, ta, tb, -1)[1] + tl)
-            m = dn(E3lo - (tb * Hhi if Hhi > 0 else ta * Hhi))
+            m = dn(E3lo - up(tb * Hhi if Hhi > 0 else ta * Hhi))
         if not m > 0:
             c = [sum(v[n] * tb ** (n - 4) for n in range(4, NS + 1)) for v in vk]
             return False, max(range(3), key=lambda k: c[k])

@@ -114,7 +114,7 @@ The proof was written by hand and checked line by line against the exact computa
 
 ## 7. Limitations
 
-* A thin set inside the band (where the two-term expression is within $\varepsilon_7$ of zero) is still open, and so are lines with $|b|>2|a|$, which need a corner reduction beyond REDUCED_NEUTRAL's.
+* A thin set inside the band (where the two-term expression is within $\varepsilon_7$ of zero) is still open, and so are lines with $|b|>2|a|$, which need a corner reduction beyond REDUCED_NEUTRAL's ([SIGNED_HEAVY](SIGNED_HEAVY.md) now gives one up to $4.57|a|$ and the angle rule there for return X/R up to 1000).
 * Symmetric (transposed) lines, balanced source, one three-phase prosumer at constant power, equal ranges on the three phases.
 * The caps are floating point; certifying one needs an interval enclosure at its binding vertex only.
 * The constants $C_n$ bound each coefficient by the sum of its terms' sizes; they are uniform in the angles, which keeps $\varepsilon_7$ simple but is not optimal for any one line.
@@ -123,4 +123,4 @@ The proof was written by hand and checked line by line against the exact computa
 
 * **What changed:** new files `SIGNED_NEUTRAL.md` and `signed_neutral.py`; pointer sentences in SIGNED_RETURN.md; the R16 rows of GLOBAL.md, the grid-envelopes README and NEXT.md updated.
 * **Uncertain:** the thin set above and all caps (floating point).
-* **Next questions:** (1) $|b|>2|a|$: a convexity proof for the corner reduction beyond twice the phase impedance; (2) certified enclosures of the binding vertex for the reference caps; (3) an independent check of the series and tail argument (another agent or a proof assistant); (4) unequal ranges, where all six mixed corners compete.
+* **Next questions:** (1) $|b|>2|a|$: a convexity proof for the corner reduction beyond twice the phase impedance (done up to $4.57|a|$ in [SIGNED_HEAVY](SIGNED_HEAVY.md), which also carries the angle rule there for return X/R up to 1000); (2) certified enclosures of the binding vertex for the reference caps; (3) an independent check of the series and tail argument (another agent or a proof assistant); (4) unequal ranges, where all six mixed corners compete.

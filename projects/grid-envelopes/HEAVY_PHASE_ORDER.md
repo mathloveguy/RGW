@@ -138,13 +138,13 @@ At $g=4.57$ and 220 V it is 10.56 for resistive phases ($\theta=0$) and 10.02 at
 
 * **Part A, exact (3 checks):** A1 Theorem 1's conditions for exports and imports on all eight $s$-intervals; A2 the same bounds fail at $g=5$ for exports between 235 and 240 V (the upper voltage bound).
 * **Part B, exact (2 checks):** B1 Lemma 4's self-map, contraction, domain ($0.451T$) and the physical root inside the polydisc (location radius $0.0937<0.42$); B2 the Cauchy tail beyond order 20 is below 0.05 at the largest $|t|$ (it is 0.0205).
-* **Part C, interval certificate (3 checks):** C1 exports and C2 imports as in §3.3, on all cores; C3 the certificate fails just past the critical value.
+* **Part C, interval certificate (3 checks):** C1 exports and C2 imports as in §3.3, on all cores; C3 the certificate fails just past the critical value. Three roundings in Part C (a sum of radii, two products in the margin and a complex modulus in the centered form) were made directed later on 16 December 2026; the output did not change.
 * **Part D, floating point (5 checks):** D1 the order-30 series against direct solves (relative error $2.7\cdot10^{-10}$); D2 $E_0=E_1=E_2=0$, $E_3=2\mathrm{Re}\gamma$ and the $E_4$ formula at 40 random lines; D3 Lemma 1's closed forms against bisection (0 mismatches); D4 the centered enclosures contain floating-point coefficients at random points (at most 0.298 of the allowed width used); D5 the critical X/R of §4 above the certified bounds.
 
 ## 7. Limitations
 
 * Same model limits as R16: a fully transposed symmetric line, one segment, no shunt elements, no reactive power, no other loads, one customer per phase. No cable or field data were used here; the real-line statement relies on RETURN_XR's Carson model.
-* Only same-sign boxes (the common export box and the common import box) are covered. HEAVY_RETURN's vertex test also covers mixed-sign boxes up to $4|a|$, under its vertex hypothesis; the signed pattern ([SIGNED_NEUTRAL](SIGNED_NEUTRAL.md)) was not redone for $g>2$.
+* Only same-sign boxes (the common export box and the common import box) are covered. HEAVY_RETURN's vertex test also covers mixed-sign boxes up to $4|a|$, under its vertex hypothesis; the signed pattern ([SIGNED_NEUTRAL](SIGNED_NEUTRAL.md)) is redone for $g>2$ in [SIGNED_HEAVY](SIGNED_HEAVY.md).
 * Theorems 2 and 3 are computer-assisted: their correctness rests on the disc arithmetic, the centered forms and the bisection driver in the checker. The arithmetic rounds every operation outward, and check D4 tests the enclosures, but the code has not been independently reviewed.
 * The certified import bounds are piecewise constant in $g$ and up to about 9% below the floating-point critical values at the low end of each slab. They do not prove that the ordering changes only once.
 * Between $4.57|a|$ and $5|a|$ nothing is proved; the voltage threshold there is still open.
@@ -154,4 +154,4 @@ At $g=4.57$ and 220 V it is 10.56 for resistive phases ($\theta=0$) and 10.02 at
 * **What changed:** new files HEAVY_PHASE_ORDER.md (this note) and heavy_phase_order.py in projects/grid-envelopes/; R16's row and the Grid envelopes row in GLOBAL.md, the R16 paragraph of README.md, NEXT.md and the next-question lists of RETURN_XR and HEAVY_RETURN point here (16 December 2026).
 * **How it was checked:** §6. Theorem 1 uses exact rational arithmetic only; Theorems 2 and 3 use outward-rounded floating-point interval arithmetic.
 * **What remains uncertain:** an independent review of the certificate code (§3.3) and of Lemma 2's use inside Theorem A′.
-* **Next questions:** (1) the signed pattern for $2<g\le4.57$ (SIGNED_NEUTRAL's fourth-order rule with Lemma 4's polydisc); (2) the voltage threshold between $4.57|a|$ and $5|a|$; (3) a proof that the import ordering changes only once in the return angle.
+* **Next questions:** (1) the signed pattern for $2<g\le4.57$ (done for return X/R up to 1000 in [SIGNED_HEAVY](SIGNED_HEAVY.md), 16 December 2026); (2) the voltage threshold between $4.57|a|$ and $5|a|$; (3) a proof that the import ordering changes only once in the return angle.
