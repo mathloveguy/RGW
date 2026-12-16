@@ -147,7 +147,7 @@ At $g=4.57$ and 220 V it is 10.56 for resistive phases ($\theta=0$) and 10.02 at
 * Only same-sign boxes (the common export box and the common import box) are covered. HEAVY_RETURN's vertex test also covers mixed-sign boxes up to $4|a|$, under its vertex hypothesis; the signed pattern ([SIGNED_NEUTRAL](SIGNED_NEUTRAL.md)) is redone for $g>2$ in [SIGNED_HEAVY](SIGNED_HEAVY.md).
 * Theorems 2 and 3 are computer-assisted: their correctness rests on the disc arithmetic, the centered forms and the bisection driver in the checker. The arithmetic rounds every operation outward, and check D4 tests the enclosures, but the code has not been independently reviewed.
 * The certified import bounds are piecewise constant in $g$ and up to about 9% below the floating-point critical values at the low end of each slab. They do not prove that the ordering changes only once.
-* Between $4.57|a|$ and $5|a|$ nothing is proved here. [BAND_THRESHOLD](BAND_THRESHOLD.md) has since shown that on the export and import boxes the voltage band never binds up to $5.294|a|$ and binds at $5.295|a|$; the corner reduction above $4.57|a|$ is still open.
+* Between $4.57|a|$ and $5|a|$ nothing is proved here. [BAND_THRESHOLD](BAND_THRESHOLD.md) has since shown that on the export and import boxes the voltage band never binds up to $5.294|a|$ and binds at $5.295|a|$; [CORNER_THRESHOLD](CORNER_THRESHOLD.md) then certified convexity on those boxes up to $5.294|a|$, so Theorem 1's corner reduction holds on R16's boxes up to $5.294|a|$ and fails at $5.295|a|$ (16 December 2026).
 
 ## Handoff
 

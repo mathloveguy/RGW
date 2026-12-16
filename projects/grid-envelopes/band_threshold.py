@@ -134,7 +134,7 @@ def derivs(ze, gam, td, z, g1, qmax, it=60):
     if min(lows) <= 0:
         return None
     d = max(up(1 / x) for x in lows)
-    M = up(1 + 3 * g1)
+    M = up(1 + up(3 * g1))
     den = dn(1 - up(up(M * qmax) * up(d * d)))
     if den <= 0:
         return None
@@ -326,7 +326,8 @@ def tasks(gmax):
                 r0, qmax = fup(lu['r']), fup(lu['q'])
                 pieces = 4 if F(g0) >= 5 else 1
                 for m in range(pieces):
-                    P = (0.0, 1.0, m / pieces, (m + 1) / pieces, float(g0), float(g1))
+                    # slab ends rounded outward: 5.294 is not a float
+                    P = (0.0, 1.0, m / pieces, (m + 1) / pieces, fdn(F(g0)), fup(F(g1)))
                     out.append(((s1, s2, kind, r0, qmax, P), (kind, s1, s2, g0, g1)))
     return out
 
