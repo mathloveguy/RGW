@@ -185,7 +185,7 @@ The algebra of §§3, 5 and 7 was done by hand and then confirmed numerically as
 
 ## 11. Limitations
 
-* $|b|\le|a|$ is assumed. A neutral thinner than the phase conductors gives $|b|>|a|$; the R1 constants then need to be redone (row sums $1+3|\beta|$ exceed 4).
+* $|b|\le|a|$ is assumed. A neutral thinner than the phase conductors gives $|b|>|a|$; the R1 constants then need to be redone (row sums $1+3|\beta|$ exceed 4). [REDUCED_NEUTRAL.md](REDUCED_NEUTRAL.md) has since done this for $|b|\le2|a|$.
 * Full transposition is assumed, so the line is symmetric. Untransposed geometry (for example four cores in a square) breaks the symmetry used in §§2–3 and in the reduction to one- and two-phase vertices.
 * The expansions of §7 have unbounded remainders; only §6 is a theorem.
 * No real feeder or cable data were used, so nothing here says whether real return paths reach $X/R\approx20$.

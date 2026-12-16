@@ -109,7 +109,7 @@ Critical return $X/R$ at $k=3/230$: full-model floating point (as in RETURN_PATH
 
 * The model is RETURN_PATH's: a fully transposed symmetric line, equal per-phase boxes, $|b|\le|a|$, and the hat-unit domain $|t|\le q$. Untransposed geometry is not covered.
 * The certified table brackets the critical value. It does not prove that the ordering changes only once between the two certified points; Corollary 2 covers everything below 20.77 at 230 V, and floating point shows a single change.
-* $|b|>|a|$ remains open. The method extends directly: only $\rho$ and the polydisc change, and the exact series are already computed for general $\beta$.
+* $|b|>|a|$ remains open here. The method extends directly: only $\rho$ and the polydisc change, and the exact series are already computed for general $\beta$. [REDUCED_NEUTRAL.md](REDUCED_NEUTRAL.md) has since done this for $|b|\le2|a|$.
 * No field data: whether real low-voltage return paths reach $X/R\approx20$ is RETURN_PATH's next question (3).
 
 ## Handoff
