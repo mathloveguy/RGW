@@ -70,6 +70,7 @@ These are imbalance limits only. They are not hosting capacities: the model has 
 * One prosumer at a time. With several prosumers on different buses the shared upstream impedance couples them, and the single-bus reduction no longer applies.
 * The theorem's model is R1's: real power only, $N=|u^TV|/3\le B\le1$ V, voltages in [200, 260] V, no thermal limits.
 * The data are the benchmark's published Kron-reduced codes. Whether field cables or overhead lines elsewhere have strongly reactive or larger-than-phase return paths ($|b|>|a|$) was not checked; for $|b|>|a|$ the constants would need to be redone (RETURN_PATH §11).
+* The line codes are sequence impedances, so they describe transposed lines. [UNTRANSPOSED](UNTRANSPOSED.md) finds that the asymmetry of real four-core cables lowers these imbalance limits by 2–34% and changes which phases bind, which the benchmark data cannot represent.
 * The transformer model follows eu_dss.py; the 11 kV source's $X/R=4$ is an assumption there, not a value in the benchmark files.
 
 ## Handoff

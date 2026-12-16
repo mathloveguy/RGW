@@ -95,7 +95,7 @@ The idealisations move the numbers a little and the conclusion not at all (check
 ## 8. Limitations
 
 * A model evaluation, not measurements. The modified Carson equations keep only the first correction terms and assume a uniform earth.
-* R16 needs a transposed line; real low-voltage lines and cables are mostly untransposed, so their phases see different mutual impedances. The geometric-mean spacings used here describe the transposed equivalent only.
+* R16 needs a transposed line; real low-voltage lines and cables are mostly untransposed, so their phases see different mutual impedances. The geometric-mean spacings used here describe the transposed equivalent only. [UNTRANSPOSED](UNTRANSPOSED.md) shows that the asymmetry acts at first order on these same geometries: it, not the return X/R, decides which phases bind, and the transposed equivalent overstates the limit by 2–52%.
 * Round conductors at the corners of a square stand in for sector-shaped cable cores; metallic sheaths, armour and screens bonded to the neutral are not modelled. They lower the return resistance and could raise the X/R of a multi-earthed return toward the regime in §5.
 * Electrodes are lumped at the two ends. A neutral earthed at many customer installations is closer to the multi-earthed case.
 * The full-model ordering for $|b|>2|a|$ and the voltage search for $|b|>4|a|$ are floating point and not certified.
@@ -105,4 +105,4 @@ The idealisations move the numbers a little and the conclusion not at all (check
 
 * **Project folder:** `projects/grid-envelopes/` (this note and `return_xr.py`).
 * **GLOBAL.md:** R16 evidence row and the Grid envelopes row updated in the same commit.
-* **Next:** (1) measured zero-sequence or loop impedances of low-voltage feeders, especially cables with bonded sheaths or PEN conductors earthed at many customers, to test the model values here; (2) R16 for untransposed lines (unequal mutual impedances), which would decide whether real asymmetry changes the binding corner; (3) a proof of the ordering for $2|a|<|b|\le4.57|a|$ at small return angles, where every standard source-earthed cable with a reduced neutral lies.
+* **Next:** (1) measured zero-sequence or loop impedances of low-voltage feeders, especially cables with bonded sheaths or PEN conductors earthed at many customers, to test the model values here; (2) R16 for untransposed lines is now [UNTRANSPOSED](UNTRANSPOSED.md): real asymmetry does change the binding corner; (3) a proof of the ordering for $2|a|<|b|\le4.57|a|$ at small return angles, where every standard source-earthed cable with a reduced neutral lies.
