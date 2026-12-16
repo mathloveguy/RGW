@@ -127,7 +127,7 @@ These fit RETURN_PATH's leading-order criterion: near $\varphi_b=\pi/2$ two phas
 
 ## 10. Limitations
 
-* $|b|>2|a|$ is open. The convexity chain of §3 fails at $|\beta|=2.5$ for this domain; a sharper bound on $|w''|$ might extend it. A smaller domain does not help at the same $k$, because the one-phase export limit $k+|1+\beta|k^2$ grows with $|\beta|$.
+* $|b|>2|a|$ is open. The convexity chain of §3 fails at $|\beta|=2.5$ for this domain; a sharper bound on $|w''|$ might extend it. [HEAVY_RETURN.md](HEAVY_RETURN.md) (16 December 2026) extends the corner reduction to $|b|\le4|a|$ for boxes whose vertices pass the neutral test, and shows that the voltage band can bind at $|b|=5|a|$. A smaller domain does not help at the same $k$, because the one-phase export limit $k+|1+\beta|k^2$ grows with $|\beta|$.
 * The signed pattern of [SIGNED_RETURN.md](SIGNED_RETURN.md) ("one export and two imports" against the reverse) was not redone for $|b|>|a|$.
 * The brackets are wider than PHASE_ORDER's (about ±5% instead of ±1.3%) because the coefficient sums are weighted by powers of 2. They do not prove that the ordering changes only once between the certified points.
 * Same model limits as R16: a fully transposed symmetric line, one segment, no shunt elements, no reactive power, no other loads. No cable data were used, so the claim that a half-section neutral gives $|b|\approx2|a|$ is a rough estimate.
