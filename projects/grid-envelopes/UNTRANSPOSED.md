@@ -1,10 +1,12 @@
 # UNTRANSPOSED: R16 on lines whose phases are not transposed
 
-[Return path](RETURN_PATH.md) · [Reduced neutrals](REDUCED_NEUTRAL.md) · [Real return paths](RETURN_XR.md) · [Checker](untransposed.py)
+[Return path](RETURN_PATH.md) · [Reduced neutrals](REDUCED_NEUTRAL.md) · [Real return paths](RETURN_XR.md) · [Corner reduction](UNTRANSPOSED_CORNERS.md) · [Checker](untransposed.py)
 
 16 December 2026 · AI-authored proof and model evaluation (Claude, Anthropic) with a standard-library checker. Not independently reviewed. No field measurements were used.
 
 Status: Lemma 1 is exact algebra, proved in §2 and checked to $10^{-14}$. The three cable results in §4 are **certified** in rational interval arithmetic, using R16's proved corner reduction for the transposed side. The survey in §3 is floating point and is labelled as such. Checker: [untransposed.py](untransposed.py) (standard library only, about 35 s, 19/19 checks).
+
+**Update, 16 December 2026:** [UNTRANSPOSED_CORNERS](UNTRANSPOSED_CORNERS.md) proves the corner reduction for any phase impedance matrix under explicit conditions, which hold on 28,056 of the 28,320 lines below (all with return coupling under 3.45 times the phase impedance). It turns the one-sided bounds of §4 into two-sided limits, certifies which phases bind on six lines, and its binding-set criterion, evaluated in floating point, decides 91% of the grid's line-directions, always for the set with the largest $|c_S|$ apart from three first-order near-ties.
 
 This is a model result about one line segment with one single-phase prosumer per phase, as in R16. It says nothing about deployed feeders, adoption or emissions.
 
@@ -41,7 +43,7 @@ Hence $\max_j|c_j|\ge1$ and $\max_{|S|=2}|c_S|\ge1$, where $c_S=\sum_{j\in S}c_j
 
 *Proof.* Differentiating $z=u+\hat Z\hat h$ at $t=0$, where $z=u$ and $1/\overline{u_j}=u_j$, gives $\partial z/\partial t_j=u_j\hat Ze_j$, so $\partial w/\partial t_j=u_j(u^T\hat Z)_j$. Then $\sum_j\overline{u_j^2}c_j=\sum_j\overline{u_j}(u^T\hat Z)_j=u^T\hat Z\bar u=\sum_i\hat Z_{ii}+\sum_{i\ne j}u_i\overline{u_j}\hat Z_{ij}$. For $i\ne j$, $u_i\overline{u_j}+u_j\overline{u_i}=2\cos(\pm120^\circ)=-1$, and $\hat Z$ is symmetric, so the sum is $3\hat d-3\hat o=3(d-o)/|a_{eq}|=3\zeta$. Multiplying by $\bar\zeta$ gives the first identity. For the second, $\sum_m\overline{u_m^2}=0$ removes $\sum_jc_j$ and leaves the first identity with the sign absorbed. By the triangle inequality the mean of the three moduli is at least 1, so the largest is at least 1, with equality only if every term $\overline{\zeta u_j^2}c_j$ equals 1. Finally $c_j=\zeta u_j^2$ for all $j$ means $(u^T\hat Z)_j=\zeta u_j$, i.e. $\hat Z^Tu=\hat Zu=\zeta u$. $\square$
 
-**Consequence.** Along the vertex ray $t=\pm\lambda\mathbf 1_S$, $|w|=\lambda|c_S|+O(\lambda^2)$, so that ray reaches $N=B$ at $\lambda=k/|c_S|+O(k^2)$, the same set for exports and imports. If a vertex binds (corner reduction, proved by R16 for the transposed case, tested numerically here), then $E^*=k/\max_S|c_S|+O(k^2)$ on an untransposed line against $k+O(k^2)$ on its transposed equivalent. Lemma 1 says the first is never larger. The $O(k^2)$ terms, about 1% at $k=3/230$ (EU_RETURN finds 0.4–1.2% between the two patterns' limits on the IEEE feeder), are what R16's ordering theorems resolve. So once the asymmetry raises $\max_S|c_S|$ clearly above 1.01 it, not the return angle, decides which phases bind. On the grid the smallest value of $\max_S|c_S|$ is 1.018.
+**Consequence.** Along the vertex ray $t=\pm\lambda\mathbf 1_S$, $|w|=\lambda|c_S|+O(\lambda^2)$, so that ray reaches $N=B$ at $\lambda=k/|c_S|+O(k^2)$, the same set for exports and imports. If a vertex binds (corner reduction, proved by R16 for the transposed case and by [UNTRANSPOSED_CORNERS](UNTRANSPOSED_CORNERS.md) for untransposed lines with return coupling below 3.45 times the phase impedance), then $E^*=k/\max_S|c_S|+O(k^2)$ on an untransposed line against $k+O(k^2)$ on its transposed equivalent. Lemma 1 says the first is never larger. The $O(k^2)$ terms, about 1% at $k=3/230$ (EU_RETURN finds 0.4–1.2% between the two patterns' limits on the IEEE feeder), are what R16's ordering theorems resolve. So once the asymmetry raises $\max_S|c_S|$ clearly above 1.01 it, not the return angle, decides which phases bind. On the grid the smallest value of $\max_S|c_S|$ is 1.018.
 
 **Size on real lines (floating point, Part A of the checker).** Over the 28,320 untransposed lines:
 
@@ -69,7 +71,7 @@ Part B of the checker solves the full model on 25 lines from each line type and 
 | square open wire | source only | 0.834–0.968 | 0.839–0.984 | 6 of 25 |
 | square open wire | along the line | 0.854–0.973 | 0.857–0.976 | 0 of 25 |
 
-Corner reduction is not proved for untransposed lines. On 25 of the lines, 15,000 random points inside the box at the vertex limit never exceed the worst vertex (largest excess $-9.4\cdot10^{-4}$), so the vertex limits above are very likely the box limits.
+Corner reduction was not proved for untransposed lines when this note was written (it now is, in [UNTRANSPOSED_CORNERS](UNTRANSPOSED_CORNERS.md)). On 25 of the lines, 15,000 random points inside the box at the vertex limit never exceed the worst vertex (largest excess $-9.4\cdot10^{-4}$), so the vertex limits above are very likely the box limits.
 
 ## 4. Three cables, certified
 
@@ -113,11 +115,11 @@ Values are in hat units at $s=230$ V; the checker repeats the six point certific
 * A model evaluation, not measurements. The modified Carson equations keep only the first correction terms and assume a uniform earth. Round touching cores stand in for sector-shaped cores; sheaths, armour, screens and capacitance are not modelled; resistances are DC values at 20 °C.
 * Only layouts with the neutral as one of four conductors are covered (RETURN_XR's cable, bundle, rack and square layouts in every phase placement). Concentric-neutral cables with phases in trefoil, and bundles around a central messenger, are symmetric and are not.
 * One segment, one customer per phase, no other loads, unity power factor and $N\le B\le1$ V, as in R16. A feeder whose sections place the phases differently would partly average the asymmetry; that is not modelled.
-* For untransposed lines only the upper bounds on the limit are proved. Corner reduction is not proved for them, so the floating-point limits of §3 rest on vertex rays (supported by B3).
+* For untransposed lines only the upper bounds on the limit are proved here; the floating-point limits of §3 rest on vertex rays (supported by B3). [UNTRANSPOSED_CORNERS](UNTRANSPOSED_CORNERS.md) has since proved the corner reduction for return couplings below 3.45 times the phase impedance and gives two-sided limits.
 * The certificates are for the matrices rounded to six decimals.
 
 ## Handoff
 
 * **Project folder:** `projects/grid-envelopes/` (this note and `untransposed.py`).
 * **GLOBAL.md:** the R16 evidence row and the Grid envelopes row updated in the same commit.
-* **Next:** (1) prove corner reduction for complex symmetric $\hat Z$ near a transposed one (R16's convexity bound has room), which together with Lemma 1 and a gap condition would make "the largest $|c_S|$ binds" a theorem; (2) measured phase impedance matrices, not sequence data, of low-voltage cables, especially sector-shaped four-core cables, to test the size of the asymmetry; (3) feeders with several sections and customers.
+* **Next:** (1) done in [UNTRANSPOSED_CORNERS](UNTRANSPOSED_CORNERS.md) (corner reduction and two-sided limits; a closed-form gap condition for the largest $|c_S|$ remains open there); (2) measured phase impedance matrices, not sequence data, of low-voltage cables, especially sector-shaped four-core cables, to test the size of the asymmetry; (3) feeders with several sections and customers.
