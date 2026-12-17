@@ -1,0 +1,131 @@
+diff --git a/pypsa/optimization/optimize.py b/pypsa/optimization/optimize.py
+index 114ea32..18457bb 100644
+--- a/pypsa/optimization/optimize.py
++++ b/pypsa/optimization/optimize.py
+@@ -1368,11 +1368,24 @@ class OptimizationAccessor(OptimizationAbstractMixin):
+                 n, "Load", "p", n.get_switchable_as_dense("Load", "p_set", sns)
+             )
+ 
+-        # line losses
+-        if "Line-loss" in n.model.variables:
+-            losses = _from_xarray(n.model["Line-loss"].solution, n.c["Line"])
+-            n.c.lines.dynamic.p0 += losses / 2
+-            n.c.lines.dynamic.p1 += losses / 2
++        # passive branch transmission losses (Line, Transformer)
++        for c_name in n.passive_branch_components:
++            var_name = f"{c_name}-loss"
++            if var_name in n.model.variables:
++                c = n.c[c_name]
++                losses = _from_xarray(n.model[var_name].solution, c)
++                _set_dynamic_data(
++                    n,
++                    c_name,
++                    "p0",
++                    c.dynamic.p0.loc[sns].add(losses / 2, fill_value=0.0),
++                )
++                _set_dynamic_data(
++                    n,
++                    c_name,
++                    "p1",
++                    c.dynamic.p1.loc[sns].add(losses / 2, fill_value=0.0),
++                )
+ 
+         # recalculate injection
+         ca = [
+diff --git a/test/test_transmission_losses.py b/test/test_transmission_losses.py
+index af0bea9..ab0ce17 100644
+--- a/test/test_transmission_losses.py
++++ b/test/test_transmission_losses.py
+@@ -101,3 +101,92 @@ def test_invalid_params_raise():
+     n.c.lines.static["s_nom_max"] = np.inf
+     with pytest.raises(ValueError, match="s_nom_max"):
+         n.optimize(transmission_losses={"mode": "secants"})
++
++
++def test_transmission_losses_transformer_and_inactive_branch():
++    n = pypsa.Network(snapshots=range(4))
++    n.add("Bus", ["b0", "b1", "b2"], v_nom=[380.0, 380.0, 110.0])
++    n.add("Generator", "gen", bus="b0", p_nom=500.0, marginal_cost=10.0)
++    n.add("Load", "load", bus="b2", p_set=200.0)
++    n.add(
++        "Line",
++        "l_active",
++        bus0="b0",
++        bus1="b1",
++        r=3.0,
++        x=15.0,
++        s_nom=400.0,
++        s_nom_max=400.0,
++    )
++    n.add(
++        "Line",
++        "l_inactive",
++        bus0="b0",
++        bus1="b1",
++        r=3.0,
++        x=15.0,
++        s_nom=400.0,
++        s_nom_max=400.0,
++        active=False,
++    )
++    n.add(
++        "Transformer",
++        "t0",
++        bus0="b1",
++        bus1="b2",
++        r=0.02,
++        x=0.10,
++        s_nom=300.0,
++        s_nom_max=300.0,
++    )
++
++    status, cond = n.optimize(transmission_losses=True)
++    assert status == "ok" and cond == "optimal"
++
++    # Transformer losses must be reflected in p0 + p1 and match Transformer-loss
++    trafo_loss_var = n.model.solution["Transformer-loss"].sel(name="t0").to_series()
++    trafo_loss_reported = n.transformers_t.p0["t0"] + n.transformers_t.p1["t0"]
++    assert trafo_loss_var.sum() > 0.0
++    np.testing.assert_allclose(trafo_loss_reported.values, trafo_loss_var.values, rtol=1e-5, atol=1e-5)
++
++    # Active and inactive lines must not contain NaNs
++    assert not n.lines_t.p0.isna().any().any()
++    assert not n.lines_t.p1.isna().any().any()
++    np.testing.assert_allclose(n.lines_t.p0["l_inactive"].values, 0.0, atol=1e-8)
++    np.testing.assert_allclose(n.lines_t.p1["l_inactive"].values, 0.0, atol=1e-8)
++
++    # Energy balance must close across the full network (generation == load + all branch losses)
++    total_gen = n.generators_t.p.sum().sum()
++    total_load = n.loads_t.p.sum().sum()
++    total_branch_loss = (
++        (n.lines_t.p0 + n.lines_t.p1).sum().sum()
++        + (n.transformers_t.p0 + n.transformers_t.p1).sum().sum()
++    )
++    np.testing.assert_allclose(total_gen - total_load, total_branch_loss, rtol=1e-5, atol=1e-5)
++
++
++def test_transmission_losses_rolling_horizon():
++    n = pypsa.Network(snapshots=range(12))
++    n.add("Bus", ["b0", "b1", "b2"], v_nom=[380.0, 380.0, 110.0])
++    n.add("Generator", "gen", bus="b0", p_nom=500.0, marginal_cost=10.0)
++    n.add("Load", "load", bus="b2", p_set=200.0)
++    n.add("Line", "l0", bus0="b0", bus1="b1", r=3.0, x=15.0, s_nom=400.0, s_nom_max=400.0)
++    n.add("Transformer", "t0", bus0="b1", bus1="b2", r=0.02, x=0.10, s_nom=300.0, s_nom_max=300.0)
++
++    n.optimize.optimize_with_rolling_horizon(
++        horizon=6, overlap=2, transmission_losses=True
++    )
++
++    assert not n.lines_t.p0.isna().any().any()
++    assert not n.lines_t.p1.isna().any().any()
++    assert not n.transformers_t.p0.isna().any().any()
++    assert not n.transformers_t.p1.isna().any().any()
++
++    total_gen = n.generators_t.p.sum().sum()
++    total_load = n.loads_t.p.sum().sum()
++    total_branch_loss = (
++        (n.lines_t.p0 + n.lines_t.p1).sum().sum()
++        + (n.transformers_t.p0 + n.transformers_t.p1).sum().sum()
++    )
++    assert total_branch_loss > 0.0
++    np.testing.assert_allclose(total_gen - total_load, total_branch_loss, rtol=1e-5, atol=1e-5)

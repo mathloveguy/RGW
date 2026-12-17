@@ -1,0 +1,211 @@
+diff --git a/ochre/Equipment/HVAC.py b/ochre/Equipment/HVAC.py
+index 192dc34..62d8a56 100644
+--- a/ochre/Equipment/HVAC.py
++++ b/ochre/Equipment/HVAC.py
+@@ -1190,6 +1190,9 @@ class ASHPHeater(HeatPumpHeater):
+         return duty_cycles
+ 
+     def update_internal_control(self):
++        t_ext_db = self.current_schedule['Ambient Dry Bulb (C)']
++        hp_locked_out = self.hp_lockout_temp is not None and t_ext_db < self.hp_lockout_temp
++
+         if self.use_ideal_capacity:
+             # Note: not calling super().update_internal_control
+             # Update setpoint from schedule
+@@ -1197,6 +1200,8 @@ class ASHPHeater(HeatPumpHeater):
+ 
+             # Update HP capacity (and HP max capacity)
+             hp_capacity = HeatPumpHeater.update_capacity(self)
++            if hp_locked_out:
++                hp_capacity = 0
+             hp_on = hp_capacity > 0
+ 
+             er_capacity = self.update_er_capacity(hp_capacity)
+@@ -1208,10 +1213,9 @@ class ASHPHeater(HeatPumpHeater):
+             er_mode = self.run_er_thermostat_control()
+             er_on = er_mode == 'On' if er_mode is not None else 'ER' in self.mode
+ 
+-        # Force HP off if outdoor temp is very cold
+-        t_ext_db = self.current_schedule['Ambient Dry Bulb (C)']
+-        if self.hp_lockout_temp is not None and t_ext_db < self.hp_lockout_temp:
+-            hp_on = False
++            # Force HP off if outdoor temp is very cold
++            if hp_locked_out:
++                hp_on = False
+ 
+         # combine HP and ER modes
+         if er_on:
+diff --git a/test/test_equipment/test_ashp_lockout.py b/test/test_equipment/test_ashp_lockout.py
+new file mode 100644
+index 0000000..3a13670
+--- /dev/null
++++ b/test/test_equipment/test_ashp_lockout.py
+@@ -0,0 +1,168 @@
++import datetime as dt
++import os
++import pandas as pd
++import pytest
++
++from ochre import Dwelling
++from ochre.Equipment.HVAC import ASHPHeater
++from ochre.Models.Envelope import Envelope
++from ochre.utils import default_input_path
++
++
++def _make_standalone_ashp(
++    ambient_temp=-10.0,
++    setpoint=20.0,
++    initial_temp=20.0,
++    hp_lockout_temp=-5.0,
++    hp_capacity=12000.0,
++    er_capacity=15000.0,
++    time_res=dt.timedelta(minutes=10),
++    n_speeds=1,
++    rated_efficiency="9.2 HSPF",
++    **extra_kwargs,
++):
++    start_time = dt.datetime(2018, 1, 1, 0, 0)
++    duration = dt.timedelta(hours=2)
++    times = pd.date_range(start_time, start_time + duration, freq=time_res, inclusive="left")
++    schedule = pd.DataFrame(
++        {
++            "Ambient Dry Bulb (C)": ambient_temp,
++            "Ambient Humidity Ratio (-)": 0.001,
++            "Ambient Pressure (kPa)": 101.325,
++            "HVAC Heating Setpoint (C)": setpoint,
++            "HVAC Heating Deadband (C)": 1.0,
++        },
++        index=times,
++    )
++    envelope = Envelope(
++        capacitances={"LIV": 4e6},
++        resistances={("EXT", "LIV"): 0.006},  # ~5 kW loss at dT=30 C
++        zones={"Indoor": {"Volume (m^3)": 400, "enable_humidity": False}},
++        ext_zone_labels=["EXT"],
++        schedule=schedule,
++        initial_schedule=schedule.iloc[0].to_dict(),
++        initial_temp_setpoint=initial_temp,
++        external_radiation_method=None,
++        internal_radiation_method=None,
++        main_sim_name="ASHP",
++        start_time=start_time,
++        time_res=time_res,
++        duration=duration,
++        verbosity=3,
++        save_results=False,
++    )
++    hvac_kwargs = {
++        "start_time": start_time,
++        "time_res": time_res,
++        "duration": duration,
++        "schedule": schedule,
++        "initial_schedule": schedule.iloc[0].to_dict(),
++        "envelope_model": envelope,
++        "Capacity (W)": hp_capacity,
++        "EIR (-)": 0.35,
++        "Rated Efficiency": rated_efficiency,
++        "Number of Speeds (-)": n_speeds,
++        "Rated Auxiliary Power (W)": 200.0,
++        "Backup Capacity (W)": er_capacity,
++        "Backup EIR (-)": 1.0,
++        "Heat Pump Lockout Temperature (C)": hp_lockout_temp,
++        "Disable HVAC Biquadratics": True,
++        "verbosity": 7,
++        "save_results": False,
++    }
++    hvac_kwargs.update(extra_kwargs)
++    return ASHPHeater(**hvac_kwargs)
++
++
++def test_ashp_ideal_capacity_uses_er_backup_below_hp_lockout():
++    # Load (~5 kW) is well below phantom HP capacity (12 kW), and OAT (-10 C) < lockout (-5 C).
++    # Unpatched code subtracted phantom HP capacity -> er_capacity=0 -> mode='Off'.
++    ashp = _make_standalone_ashp(ambient_temp=-10.0, hp_lockout_temp=-5.0)
++    assert ashp.use_ideal_capacity
++
++    df = ashp.simulate()
++    assert (df["HVAC Heating Mode"] == "ER On").all()
++    assert (df["HVAC Heating ER Power (kW)"] > 4.0).all()
++    assert (df["HVAC Heating Main Power (kW)"].abs() < 1e-9).all()
++    assert df["Temperature - Indoor (C)"].min() >= 19.95
++
++
++def test_ashp_ideal_capacity_stays_off_when_no_heating_needed_below_lockout():
++    # Indoor temp starts above setpoint with tiny heat loss: capacity_ideal <= 0 -> Off
++    ashp = _make_standalone_ashp(
++        ambient_temp=-10.0,
++        setpoint=15.0,
++        initial_temp=22.0,
++        hp_lockout_temp=-5.0,
++    )
++    res = ashp.update()
++    assert res["HVAC Heating Mode"] == "Off"
++    assert res["HVAC Heating ER Power (kW)"] == 0.0
++
++
++def test_ashp_ideal_capacity_allows_hp_at_exact_lockout_boundary():
++    ashp = _make_standalone_ashp(ambient_temp=-5.0, hp_lockout_temp=-5.0)
++    res = ashp.update()
++    assert res["HVAC Heating Mode"] == "HP On"
++    assert res["HVAC Heating ER Power (kW)"] == 0.0
++
++
++def test_ashp_ideal_capacity_lockout_with_zero_backup_capacity_stays_off():
++    ashp = _make_standalone_ashp(
++        ambient_temp=-10.0,
++        hp_lockout_temp=-5.0,
++        er_capacity=0.0,
++    )
++    res = ashp.update()
++    assert res["HVAC Heating Mode"] == "Off"
++    assert res["HVAC Heating ER Power (kW)"] == 0.0
++
++
++def test_ashp_ideal_capacity_no_lockout_when_lockout_temp_is_none():
++    ashp = _make_standalone_ashp(ambient_temp=-20.0, hp_lockout_temp=None)
++    res = ashp.update()
++    assert res["HVAC Heating Mode"] == "HP On"
++
++
++def test_ashp_4speed_variable_speed_at_1min_uses_er_below_lockout():
++    # 4-speed variable-speed ASHP always uses ideal capacity even at 1-minute resolution
++    ashp = _make_standalone_ashp(
++        ambient_temp=-10.0,
++        hp_lockout_temp=-5.0,
++        time_res=dt.timedelta(minutes=1),
++        n_speeds=4,
++        rated_efficiency="10.0 HSPF",
++    )
++    assert ashp.use_ideal_capacity
++    res = ashp.update()
++    assert res["HVAC Heating Mode"] == "ER On"
++    assert res["HVAC Heating ER Power (kW)"] > 4.0
++
++
++def test_dwelling_ashp_lockout_no_spurious_off_or_unmet_load():
++    hpxml = os.path.join(default_input_path, "Input Files", "bldg0112631-up11.xml")
++    sched = os.path.join(default_input_path, "Input Files", "bldg0112631_schedule.csv")
++    weather = os.path.join(default_input_path, "Weather", "USA_CO_Denver.Intl.AP.725650_TMY3.epw")
++
++    lockout_c = -1.1111111111111112  # 30 F standard OS-HPXML switchover temperature
++    dw = Dwelling(
++        start_time=dt.datetime(2018, 1, 1, 0, 0),
++        time_res=dt.timedelta(minutes=10),
++        duration=dt.timedelta(days=7),
++        hpxml_file=hpxml,
++        hpxml_schedule_file=sched,
++        weather_file=weather,
++        verbosity=7,
++        metrics_verbosity=7,
++        save_results=False,
++        seed=0,
++        Equipment={"HVAC Heating": {"Heat Pump Lockout Temperature (C)": lockout_c}},
++    )
++    df, metrics, _ = dw.simulate()
++    oat = dw.envelope.schedule.loc[df.index, "Ambient Dry Bulb (C)"]
++    lockout_steps = oat < lockout_c
++    assert lockout_steps.sum() > 100
++
++    # Every lockout step where indoor temperature is at or below setpoint must engage ER (never Off)
++    assert (df.loc[lockout_steps, "HVAC Heating Mode"] == "ER On").all()
++    assert metrics["Unmet Heating Load (C-hours)"] == pytest.approx(0.0, abs=1e-6)

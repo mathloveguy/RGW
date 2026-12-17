@@ -1,0 +1,205 @@
+diff --git a/ochre/Equipment/Equipment.py b/ochre/Equipment/Equipment.py
+index 89c94fa..26f1e2e 100644
+--- a/ochre/Equipment/Equipment.py
++++ b/ochre/Equipment/Equipment.py
+@@ -200,6 +200,11 @@ class Equipment(Simulator):
+         self.zone.internal_sens_gain += self.sensible_gain
+         self.zone.internal_latent_gain += self.latent_gain
+ 
++    def update_inputs(self, schedule_inputs=None):
++        super().update_inputs(schedule_inputs)
++        if self.is_electric and isinstance(schedule_inputs, dict) and "Voltage (-)" in schedule_inputs:
++            self.current_schedule["Voltage (-)"] = schedule_inputs["Voltage (-)"]
++
+     def run_zip(self, v, v0=1):
+         if v == 0:
+             self.electric_kw = 0
+@@ -217,8 +222,8 @@ class Equipment(Simulator):
+             zip_p, zip_q, pf_mult = self.zip_data
+             v_quadratic = np.array([(v / v0) ** 2, v / v0, 1])
+ 
+-            self.reactive_kvar = self.electric_kw * pf_mult * zip_p.dot(v_quadratic)
+-            self.electric_kw = self.electric_kw * zip_q.dot(v_quadratic)
++            self.reactive_kvar = self.electric_kw * pf_mult * zip_q.dot(v_quadratic)
++            self.electric_kw = self.electric_kw * zip_p.dot(v_quadratic)
+ 
+     def update_model(self, control_signal=None):
+         # run equipment controller to determine mode
+diff --git a/test/test_equipment/test_zip_voltage.py b/test/test_equipment/test_zip_voltage.py
+new file mode 100644
+index 0000000..d2adf63
+--- /dev/null
++++ b/test/test_equipment/test_zip_voltage.py
+@@ -0,0 +1,172 @@
++import datetime as dt
++import os
++import numpy as np
++import pandas as pd
++import pytest
++
++from ochre import Dwelling
++from ochre.Equipment import Equipment, ScheduledLoad
++from ochre.utils import default_input_path
++
++
++class _DummyElectricEquipment(Equipment):
++    name = "Dummy Electric"
++    end_use = "Other"
++    zone_name = None
++
++    def __init__(self, nominal_kw=2.0, **kwargs):
++        super().__init__(**kwargs)
++        self.nominal_kw = nominal_kw
++
++    def update_internal_control(self):
++        return "On"
++
++    def calculate_power_and_heat(self):
++        self.electric_kw = self.nominal_kw if self.mode == "On" else 0.0
++        super().calculate_power_and_heat()
++
++
++def _make_dummy_equipment(**extra_kwargs):
++    start_time = dt.datetime(2018, 1, 1, 0, 0)
++    time_res = dt.timedelta(minutes=10)
++    duration = dt.timedelta(hours=1)
++    kwargs = {
++        "start_time": start_time,
++        "time_res": time_res,
++        "duration": duration,
++        "verbosity": 0,
++        "save_results": False,
++        # Real ASHP Heater ZIP parameters from ochre/defaults/ZIP Parameters.csv
++        "Zp": 0.72,
++        "Ip": -0.98,
++        "Pp": 1.26,
++        "Zq": 14.78,
++        "Iq": -23.71,
++        "Pq": 9.93,
++        "pf": 0.84,
++    }
++    kwargs.update(extra_kwargs)
++    return _DummyElectricEquipment(**kwargs)
++
++
++@pytest.mark.parametrize("v", [0.95, 1.0, 1.05])
++def test_run_zip_uses_real_coeffs_for_p_and_reactive_coeffs_for_q(v):
++    eq = _make_dummy_equipment(nominal_kw=3.0)
++    p0 = 3.0
++    pf_mult = np.tan(np.arccos(0.84))
++    v_vec = np.array([v**2, v, 1.0])
++    expected_p = p0 * np.dot([0.72, -0.98, 1.26], v_vec)
++    expected_q = p0 * pf_mult * np.dot([14.78, -23.71, 9.93], v_vec)
++
++    eq.electric_kw = p0
++    eq.run_zip(v)
++
++    assert eq.electric_kw == pytest.approx(expected_p, rel=1e-9)
++    assert eq.reactive_kvar == pytest.approx(expected_q, rel=1e-9)
++
++
++def test_run_zip_distinct_orthogonal_zip_vectors():
++    # Pure constant-impedance real power (Zp=1), pure constant-power reactive (Pq=1)
++    eq = _make_dummy_equipment(Zp=1.0, Ip=0.0, Pp=0.0, Zq=0.0, Iq=0.0, Pq=1.0, pf=0.8)
++    p0 = 2.0
++    pf_mult = np.tan(np.arccos(0.8))
++
++    eq.electric_kw = p0
++    eq.run_zip(1.1)
++
++    assert eq.electric_kw == pytest.approx(p0 * 1.1**2, rel=1e-9)
++    assert eq.reactive_kvar == pytest.approx(p0 * pf_mult * 1.0, rel=1e-9)
++
++
++def test_run_zip_zero_voltage():
++    eq = _make_dummy_equipment(nominal_kw=3.0)
++    eq.electric_kw = 3.0
++    eq.run_zip(0.0)
++    assert eq.electric_kw == 0.0
++    assert eq.reactive_kvar == 0.0
++
++
++def test_equipment_update_propagates_voltage_and_resets_to_nominal():
++    eq = _make_dummy_equipment(nominal_kw=2.5)
++    pf_mult = np.tan(np.arccos(0.84))
++
++    # Step 1: external voltage 0.95 p.u.
++    eq.update(schedule_inputs={"Voltage (-)": 0.95})
++    v_vec = np.array([0.95**2, 0.95, 1.0])
++    assert eq.electric_kw == pytest.approx(2.5 * np.dot([0.72, -0.98, 1.26], v_vec), rel=1e-9)
++    assert eq.reactive_kvar == pytest.approx(
++        2.5 * pf_mult * np.dot([14.78, -23.71, 9.93], v_vec), rel=1e-9
++    )
++
++    # Step 2: no schedule_inputs -> reverts to 1.0 p.u.
++    eq.update()
++    assert eq.electric_kw == pytest.approx(2.5, rel=1e-9)
++    assert eq.reactive_kvar == pytest.approx(2.5 * pf_mult, rel=1e-9)
++
++    # Step 3: external voltage 0.0 -> forces Off and zero power
++    eq.update(schedule_inputs={"Voltage (-)": 0.0})
++    assert eq.mode == "Off"
++    assert eq.electric_kw == 0.0
++    assert eq.reactive_kvar == 0.0
++
++
++def test_non_electric_equipment_ignores_voltage():
++    start_time = dt.datetime(2018, 1, 1, 0, 0)
++    time_res = dt.timedelta(minutes=10)
++    duration = dt.timedelta(hours=1)
++    times = pd.date_range(start_time, start_time + duration, freq=time_res, inclusive="left")
++    sched = pd.DataFrame({"Gas Range (therms/hour)": 0.1}, index=times)
++    eq = ScheduledLoad(
++        name="Gas Range",
++        start_time=start_time,
++        time_res=time_res,
++        duration=duration,
++        schedule=sched,
++        zone_name=None,
++        verbosity=0,
++        save_results=False,
++    )
++    assert not eq.is_electric
++    eq.update(schedule_inputs={"Voltage (-)": 0.0})
++    assert eq.mode == "On"
++    assert eq.gas_therms_per_hour == pytest.approx(0.1)
++
++
++def test_dwelling_voltage_schedule_input_applies_zip_model():
++    hpxml = os.path.join(default_input_path, "Input Files", "bldg0112631-up11.xml")
++    sched = os.path.join(default_input_path, "Input Files", "bldg0112631_schedule.csv")
++    weather = os.path.join(default_input_path, "Weather", "USA_CO_Denver.Intl.AP.725650_TMY3.epw")
++
++    def run_for_voltage(v):
++        dw = Dwelling(
++            start_time=dt.datetime(2018, 1, 15, 0, 0),
++            time_res=dt.timedelta(minutes=10),
++            duration=dt.timedelta(hours=6),
++            hpxml_file=hpxml,
++            hpxml_schedule_file=sched,
++            weather_file=weather,
++            verbosity=8,
++            metrics_verbosity=8,
++            save_results=False,
++            seed=0,
++        )
++        for _ in dw.sim_times:
++            dw.update(schedule_inputs={"Voltage (-)": v})
++        _, metrics, _ = dw.finalize()
++        return metrics
++
++    m_nom = run_for_voltage(1.0)
++    m_low = run_for_voltage(0.95)
++    m_high = run_for_voltage(1.05)
++
++    # Real power should decrease modestly (~1-5%) at 0.95 p.u. and increase modestly at 1.05 p.u.
++    dp_low = (m_low["Total Electric Energy (kWh)"] - m_nom["Total Electric Energy (kWh)"]) / m_nom["Total Electric Energy (kWh)"]
++    dp_high = (m_high["Total Electric Energy (kWh)"] - m_nom["Total Electric Energy (kWh)"]) / m_nom["Total Electric Energy (kWh)"]
++    assert -0.05 < dp_low < -0.01
++    assert 0.01 < dp_high < 0.05
++
++    # Reactive power (dominated by heat pump motor Zq/Iq/Pq) should vary strongly (>15%)
++    dq_low = (m_low["Total Reactive Energy (kVARh)"] - m_nom["Total Reactive Energy (kVARh)"]) / m_nom["Total Reactive Energy (kVARh)"]
++    dq_high = (m_high["Total Reactive Energy (kVARh)"] - m_nom["Total Reactive Energy (kVARh)"]) / m_nom["Total Reactive Energy (kVARh)"]
++    assert dq_low < -0.15
++    assert dq_high > 0.15

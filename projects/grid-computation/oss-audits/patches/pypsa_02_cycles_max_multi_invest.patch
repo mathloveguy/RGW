@@ -1,0 +1,120 @@
+diff --git a/pypsa/optimization/abstract.py b/pypsa/optimization/abstract.py
+index 315ae62..50c6467 100644
+--- a/pypsa/optimization/abstract.py
++++ b/pypsa/optimization/abstract.py
+@@ -202,9 +202,11 @@ def _add_security_constraints(
+             )
+ 
+ 
+-def _energy_weightings(n: Network, multi_invest: bool) -> pd.Series:
++def _energy_weightings(
++    n: Network, multi_invest: bool, col: str = ENERGY_WEIGHTING
++) -> pd.Series:
+     """Get the snapshot weightings of volume limits, weighted by period years."""
+-    weights = n.snapshot_weightings[ENERGY_WEIGHTING]
++    weights = n.snapshot_weightings[col]
+     if not multi_invest:
+         return weights
+     period_of = weights.index.get_level_values("period")
+@@ -730,7 +732,9 @@ class OptimizationAbstractMixin(OptimizationAbstractMGAMixin):
+         track_cycles = (cycles_max < np.inf).any()
+ 
+         starting_points = range(0, len(snapshots), horizon - overlap)
+-        weights = _energy_weightings(n, kwargs.get("multi_investment_periods", False))
++        multi_invest = kwargs.get("multi_investment_periods", False)
++        weights = _energy_weightings(n, multi_invest)
++        store_weights = _energy_weightings(n, multi_invest, "stores")
+         tracked = (
+             []
+             if len(starting_points) == 1
+@@ -771,7 +775,7 @@ class OptimizationAbstractMixin(OptimizationAbstractMGAMixin):
+                     c.static[attr] = original - used - later.loc[rest].sum()
+ 
+                 # count the cycles of previous windows against `cycles_max`
+-                eh = n.snapshot_weightings.stores.loc[done]
++                eh = store_weights.loc[done]
+                 discharge = stores.dynamic.p_dispatch.loc[done]
+                 used = discharge.mul(eh, axis=0).sum() / stores.static.e_nom_opt
+                 remaining = cycles_max.sub(used.fillna(0), fill_value=0)
+diff --git a/pypsa/optimization/constraints.py b/pypsa/optimization/constraints.py
+index 9ec7ec3..78560fa 100644
+--- a/pypsa/optimization/constraints.py
++++ b/pypsa/optimization/constraints.py
+@@ -2759,6 +2759,8 @@ def define_store_cycle_constraints(n: Network, sns: pd.Index) -> None:
+ 
+     ext_i = c.extendables.unique("name").intersection(names)
+     eh = n.optimize._window.subset(sns).snapshot_weightings("stores")
++    if n._multi_invest:
++        eh = apply_period_weighting(eh, n.investment_period_weightings.years)
+     lhs = (discharge * eh).sum("snapshot")
+     rhs = cycles_max * c.da.e_nom.sel(name=names)
+     if not ext_i.empty:
+diff --git a/test/test_lopf_storage.py b/test/test_lopf_storage.py
+index f08d42f..b9ff78d 100644
+--- a/test/test_lopf_storage.py
++++ b/test/test_lopf_storage.py
+@@ -407,3 +407,64 @@ def test_cycles_max_finite_in_one_scenario():
+     status, _ = n.optimize()
+     assert status == "ok"
+     assert n.c.stores.static.e_nom_opt.gt(0).all()
++
++
++@pytest.mark.parametrize("extendable", [False, True])
++def test_cycles_max_multi_investment_periods(extendable):
++    n = pypsa.Network()
++    n.snapshots = pd.MultiIndex.from_product(
++        [[2020, 2030], range(8)], names=["period", "timestep"]
++    )
++    n.investment_periods = [2020, 2030]
++    n.investment_period_weightings["years"] = [5, 10]
++    n.investment_period_weightings["objective"] = [5, 10]
++    n.add("Bus", "bus")
++    n.add("Load", "load", bus="bus", p_set=20)
++    price = [10, 100] * 8
++    n.add("Generator", "gen", bus="bus", p_nom=100, marginal_cost=price)
++    n.add(
++        "Store",
++        "s",
++        bus="bus",
++        e_nom=20,
++        e_nom_extendable=extendable,
++        capital_cost=1,
++        e_cyclic_per_period=True,
++        cycles_max=25,
++    )
++    status, _ = n.optimize(multi_investment_periods=True)
++    assert status == "ok"
++    eh = n.snapshot_weightings.stores.mul(
++        n.investment_period_weightings.years, level=0
++    )
++    cycles = (n.c.stores.dynamic.p_dispatch.s * eh).sum() / n.c.stores.static.e_nom_opt.s
++    assert cycles == pytest.approx(25)
++
++
++def test_cycles_max_rolling_horizon_multi_investment_periods():
++    n = pypsa.Network()
++    n.snapshots = pd.MultiIndex.from_product(
++        [[2020, 2030], range(8)], names=["period", "timestep"]
++    )
++    n.investment_periods = [2020, 2030]
++    n.investment_period_weightings["years"] = [5, 10]
++    n.investment_period_weightings["objective"] = [5, 10]
++    n.add("Bus", "bus")
++    n.add("Load", "load", bus="bus", p_set=20)
++    price = [10, 100] * 8
++    n.add("Generator", "gen", bus="bus", p_nom=100, marginal_cost=price)
++    n.add(
++        "Store",
++        "s",
++        bus="bus",
++        e_nom=20,
++        e_cyclic_per_period=True,
++        cycles_max=25,
++    )
++    n.optimize.optimize_with_rolling_horizon(horizon=8, multi_investment_periods=True)
++    eh = n.snapshot_weightings.stores.mul(
++        n.investment_period_weightings.years, level=0
++    )
++    cycles = (n.c.stores.dynamic.p_dispatch.s * eh).sum() / n.c.stores.static.e_nom_opt.s
++    assert cycles == pytest.approx(25)
++    assert n.c.stores.static.cycles_max.s == 25

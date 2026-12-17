@@ -1,0 +1,214 @@
+diff --git a/src/pandapipes/pf/derivative_toolbox.py b/src/pandapipes/pf/derivative_toolbox.py
+index bc366c0..d40f250 100644
+--- a/src/pandapipes/pf/derivative_toolbox.py
++++ b/src/pandapipes/pf/derivative_toolbox.py
+@@ -5,7 +5,7 @@
+ import logging
+ import numpy as np
+ from scipy.optimize import newton
+-from pandapipes.pf.internals_toolbox import _sum_by_group, stagnant_branch_area
++from pandapipes.pf.internals_toolbox import _sum_by_group, stagnant_branch_area, get_from_nodes_corrected
+ from pandapipes.pf.pipeflow_setup import branches_not_zero_flow
+ from pandapipes.constants import P_CONVERSION, GRAVITATION_CONSTANT, NORMAL_PRESSURE, \
+     NORMAL_TEMPERATURE
+@@ -74,7 +74,7 @@ def derivatives_hydraulic_comp_np(node_pit, branch_pit, lambda_, der_lambda, p_i
+     p_diff = p_init_i_abs - p_init_i1_abs
+     p_sum = p_init_i_abs + p_init_i1_abs
+     p_sum_div = np.divide(1, p_sum)
+-    from_nodes = branch_pit[:, IdxBranch.FROM_NODE].astype(np.int32)
++    from_nodes = get_from_nodes_corrected(branch_pit)
+     tm = (node_pit[from_nodes, IdxNode.TINIT] + branch_pit[:, IdxBranch.TOUTINIT]) / 2
+     const_height = rho * GRAVITATION_CONSTANT * height_difference / P_CONVERSION
+     friction_term = np.divide(lambda_ * branch_pit[:, IdxBranch.LENGTH], branch_pit[:, IdxBranch.D]) + branch_pit[:, IdxBranch.LOSS_COEFFICIENT]
+diff --git a/src/pandapipes/pf/derivative_toolbox_numba.py b/src/pandapipes/pf/derivative_toolbox_numba.py
+index 76297b0..10c730a 100644
+--- a/src/pandapipes/pf/derivative_toolbox_numba.py
++++ b/src/pandapipes/pf/derivative_toolbox_numba.py
+@@ -33,7 +33,9 @@ BRANCH_QEXT = IdxBranch.QEXT
+ BRANCH_TEXT = IdxBranch.TEXT
+ BRANCH_U = IdxBranch.U
+ BRANCH_FROM_NODE = IdxBranch.FROM_NODE
++BRANCH_TO_NODE = IdxBranch.TO_NODE
+ BRANCH_TOUTINIT = IdxBranch.TOUTINIT
++BRANCH_FROM_NODE_T_SWITCHED = IdxBranch.FROM_NODE_T_SWITCHED
+ BRANCH_RE = IdxBranch.RE
+ 
+ NODE_TINIT = IdxNode.TINIT
+@@ -98,6 +100,7 @@ def derivatives_hydraulic_comp_numba(node_pit, branch_pit, lambda_, der_lambda,
+     residual_vec_nodes_to = np.zeros_like(der_lambda)
+     df_dm_nodes = np.ones_like(der_lambda)
+     from_nodes = branch_pit[:, BRANCH_FROM_NODE].astype(np.int32)
++    to_nodes = branch_pit[:, BRANCH_TO_NODE].astype(np.int32)
+     dp_frict_loss = np.zeros_like(der_lambda)
+ 
+     # Formulas for gas pressure loss according to laminar version
+@@ -109,7 +112,7 @@ def derivatives_hydraulic_comp_numba(node_pit, branch_pit, lambda_, der_lambda,
+         p_diff = p_init_i_abs[i] - p_init_i1_abs[i]
+         p_sum = p_init_i_abs[i] + p_init_i1_abs[i]
+         p_sum_div = np.divide(1, p_sum)
+-        fn = from_nodes[i]
++        fn = to_nodes[i] if branch_pit[i][BRANCH_FROM_NODE_T_SWITCHED] != 0 else from_nodes[i]
+         tm = (node_pit[fn, NODE_TINIT] + branch_pit[i][BRANCH_TOUTINIT]) / 2
+ 
+         const_height =  rho[i] * GRAVITATION_CONSTANT * height_difference[i] / P_CONVERSION
+diff --git a/src/pandapipes/pf/result_extraction.py b/src/pandapipes/pf/result_extraction.py
+index aa074e8..bb29ba6 100644
+--- a/src/pandapipes/pf/result_extraction.py
++++ b/src/pandapipes/pf/result_extraction.py
+@@ -20,7 +20,9 @@ except ImportError:
+ # @jit(nopython=True) functions instead of the class attribute. Every other (non-jitted) function
+ # in this module keeps using IdxBranch.X/IdxNode.X normally.
+ BRANCH_FROM_NODE = IdxBranch.FROM_NODE
++BRANCH_TO_NODE = IdxBranch.TO_NODE
+ BRANCH_TOUTINIT = IdxBranch.TOUTINIT
++BRANCH_FROM_NODE_T_SWITCHED = IdxBranch.FROM_NODE_T_SWITCHED
+ NODE_TINIT = IdxNode.TINIT
+ NODE_PAMB = IdxNode.PAMB
+ 
+@@ -94,9 +96,10 @@ def get_branch_results_gas(net, branch_pit, node_pit, from_nodes, to_nodes, v_mp
+ 
+     fluid = get_fluid(net)
+     switched_t = branch_pit[:, IdxBranch.FROM_NODE_T_SWITCHED].astype(np.bool_)
+-    t_from = node_pit[from_nodes, IdxNode.TINIT]
+-    t_from[switched_t] = node_pit[to_nodes[switched_t], IdxNode.TINIT]
+-    t_to = branch_pit[:, IdxBranch.TOUTINIT]
++    t_from = node_pit[from_nodes, IdxNode.TINIT].copy()
++    t_to = branch_pit[:, IdxBranch.TOUTINIT].copy()
++    t_from[switched_t] = branch_pit[switched_t, IdxBranch.TOUTINIT]
++    t_to[switched_t] = node_pit[to_nodes[switched_t], IdxNode.TINIT]
+     tm = (t_from + t_to) / 2
+     numerator_from = NORMAL_PRESSURE * t_from / NORMAL_TEMPERATURE
+     numerator_to = NORMAL_PRESSURE * t_to / NORMAL_TEMPERATURE
+@@ -122,11 +125,12 @@ def get_branch_results_gas_numba(net, branch_pit, node_pit, from_nodes, to_nodes
+ 
+     fluid = get_fluid(net)
+     args_from, args_to, args_mean = [p_abs_from], [p_abs_to], [p_abs_mean]
+-    if hasattr(fluid.all_properties["compressibility"], "allow_2d"):
++    if getattr(fluid.all_properties["compressibility"], "allow_2d", False):
+         switched_t = branch_pit[:, IdxBranch.FROM_NODE_T_SWITCHED].astype(np.bool_)
+-        t_from = node_pit[from_nodes, IdxNode.TINIT]
+-        t_from[switched_t] = node_pit[to_nodes[switched_t], IdxNode.TINIT]
+-        t_to = branch_pit[:, IdxBranch.TOUTINIT]
++        t_from = node_pit[from_nodes, IdxNode.TINIT].copy()
++        t_to = branch_pit[:, IdxBranch.TOUTINIT].copy()
++        t_from[switched_t] = branch_pit[switched_t, IdxBranch.TOUTINIT]
++        t_to[switched_t] = node_pit[to_nodes[switched_t], IdxNode.TINIT]
+         args_from.append(t_from)
+         args_to.append(t_to)
+         args_mean.append((t_from + t_to) / 2)
+@@ -166,9 +170,14 @@ def get_gas_vel_numba(node_pit, branch_pit, comp_from, comp_to, comp_mean, p_abs
+     v_gas_from, v_gas_to, v_gas_mean, normfactor_from, normfactor_to, normfactor_mean = \
+         [np.empty_like(v_mps) for _ in range(6)]
+     from_nodes = branch_pit[:, BRANCH_FROM_NODE].astype(np.int32)
++    to_nodes = branch_pit[:, BRANCH_TO_NODE].astype(np.int32)
+     for i in range(len(v_mps)):
+-        t_from = node_pit[from_nodes[i], NODE_TINIT]
+-        t_to = branch_pit[i, BRANCH_TOUTINIT]
++        if branch_pit[i, BRANCH_FROM_NODE_T_SWITCHED] != 0:
++            t_from = branch_pit[i, BRANCH_TOUTINIT]
++            t_to = node_pit[to_nodes[i], NODE_TINIT]
++        else:
++            t_from = node_pit[from_nodes[i], NODE_TINIT]
++            t_to = branch_pit[i, BRANCH_TOUTINIT]
+         tm = (t_from + t_to) / 2
+         numerator_from = np.divide(NORMAL_PRESSURE * t_from, NORMAL_TEMPERATURE)
+         numerator_to = np.divide(NORMAL_PRESSURE * t_to, NORMAL_TEMPERATURE)
+diff --git a/src/pandapipes/test/pipeflow_internals/test_pipeflow_modes.py b/src/pandapipes/test/pipeflow_internals/test_pipeflow_modes.py
+index d492dfb..414d56e 100644
+--- a/src/pandapipes/test/pipeflow_internals/test_pipeflow_modes.py
++++ b/src/pandapipes/test/pipeflow_internals/test_pipeflow_modes.py
+@@ -164,4 +164,92 @@ def test_water_boiling_warning(pressure_bar, should_warn, recwarn):
+         "exceeds the boiling point" in str(warning.message)
+         for warning in recwarn
+     )
+-    assert got_warning == should_warn
+\ No newline at end of file
++    assert got_warning == should_warn
++
++
++@pytest.mark.parametrize("sections", [1, 5])
++def test_gas_bidirectional_reverse_flow_orientation_invariance(use_numba, sections):
++    """Non-isothermal compressible gas pipeflow must be invariant to topological pipe orientation.
++
++    Regression test: derivatives_hydraulic_comp_np/numba used the uncorrected FROM_NODE when
++    computing branch mean temperature tm, averaging the outlet temperature with itself under
++    reversed flow (mdot < 0); get_branch_results_gas swapped endpoint temperatures on numpy while
++    get_gas_vel_numba ignored FROM_NODE_T_SWITCHED altogether.
++    """
++    from pandapipes.constants import NORMAL_PRESSURE
++
++    def _run(from_j, to_j, mode="bidirectional"):
++        net = pandapipes.create_empty_network(fluid="hydrogen")
++        pandapipes.create_junction(net, pn_bar=50.0, tfluid_k=353.15)
++        pandapipes.create_junction(net, pn_bar=50.0, tfluid_k=283.15)
++        pandapipes.create_ext_grid(net, 0, p_bar=50.0, t_k=353.15, type="pt")
++        pandapipes.create_sink(net, 1, mdot_kg_per_s=2.0)
++        pandapipes.create_pipe_from_parameters(
++            net, from_j, to_j, length_km=20.0, inner_diameter_mm=300.0,
++            k_mm=0.05, sections=sections, u_w_per_m2k=5.0, text_k=283.15,
++        )
++        pandapipes.pipeflow(
++            net, mode=mode, use_numba=use_numba,
++            tol_p=1e-8, tol_m=1e-8, tol_T=1e-8, tol_res=1e-8, max_iter_bidirect=30,
++        )
++        return net
++
++    def _assert_endpoint_continuity(net):
++        fl = net.fluid
++        rho_n = fl.get_density(NORMAL_TEMPERATURE)
++        z_n = fl.get_normal_compressibility()
++        area = np.pi * (0.3 / 2) ** 2
++        r = net.res_pipe.iloc[0]
++        p_f_abs = r.p_from_bar + NORMAL_PRESSURE
++        p_t_abs = r.p_to_bar + NORMAL_PRESSURE
++        rho_f = (rho_n * NORMAL_TEMPERATURE * p_f_abs * z_n
++                 / (r.t_from_k * NORMAL_PRESSURE * fl.get_compressibility(p_f_abs, r.t_from_k)))
++        rho_t = (rho_n * NORMAL_TEMPERATURE * p_t_abs * z_n
++                 / (r.t_to_k * NORMAL_PRESSURE * fl.get_compressibility(p_t_abs, r.t_to_k)))
++        assert np.isclose(rho_f * area * r.v_from_m_per_s, r.mdot_from_kg_per_s, rtol=1e-7)
++        assert np.isclose(rho_t * area * r.v_to_m_per_s, r.mdot_from_kg_per_s, rtol=1e-7)
++
++    net_fwd = _run(0, 1, mode="bidirectional")
++    net_rev = _run(1, 0, mode="bidirectional")
++
++    assert np.isclose(net_fwd.res_junction.p_bar.at[1], net_rev.res_junction.p_bar.at[1], rtol=1e-7)
++    assert np.isclose(net_fwd.res_junction.t_k.at[1], net_rev.res_junction.t_k.at[1], rtol=1e-7)
++
++    rf = net_fwd.res_pipe.iloc[0]
++    rr = net_rev.res_pipe.iloc[0]
++    assert np.isclose(rf.v_from_m_per_s, -rr.v_to_m_per_s, rtol=1e-7)
++    assert np.isclose(rf.v_to_m_per_s, -rr.v_from_m_per_s, rtol=1e-7)
++    assert np.isclose(rf.v_mean_m_per_s, -rr.v_mean_m_per_s, rtol=1e-7)
++    assert np.isclose(rf.normfactor_from, rr.normfactor_to, rtol=1e-7)
++    assert np.isclose(rf.normfactor_to, rr.normfactor_from, rtol=1e-7)
++    _assert_endpoint_continuity(net_fwd)
++    _assert_endpoint_continuity(net_rev)
++
++    # Sequential mode gas result extraction must satisfy mass continuity at both pipe ends
++    seq_rev = _run(1, 0, mode="sequential")
++    _assert_endpoint_continuity(seq_rev)
++
++
++@pytest.mark.parametrize("mode", ["bidirectional", "sequential"])
++def test_gas_reverse_flow_numba_numpy_parity(mode):
++    """Numba and NumPy backends must yield identical gas results under reversed non-isothermal flow."""
++    results = {}
++    for flag in (False, True):
++        net = pandapipes.create_empty_network(fluid="hydrogen")
++        pandapipes.create_junction(net, pn_bar=50.0, tfluid_k=353.15)
++        pandapipes.create_junction(net, pn_bar=50.0, tfluid_k=283.15)
++        pandapipes.create_ext_grid(net, 0, p_bar=50.0, t_k=353.15, type="pt")
++        pandapipes.create_sink(net, 1, mdot_kg_per_s=2.0)
++        pandapipes.create_pipe_from_parameters(
++            net, 1, 0, length_km=20.0, inner_diameter_mm=300.0,
++            k_mm=0.05, sections=1, u_w_per_m2k=5.0, text_k=283.15,
++        )
++        pandapipes.pipeflow(
++            net, mode=mode, use_numba=flag,
++            tol_p=1e-8, tol_m=1e-8, tol_T=1e-8, tol_res=1e-8, max_iter_bidirect=30,
++        )
++        results[flag] = net.res_pipe.iloc[0]
++
++    for col in ("v_from_m_per_s", "v_to_m_per_s", "v_mean_m_per_s",
++                "normfactor_from", "normfactor_to", "p_from_bar", "p_to_bar"):
++        assert np.isclose(results[False][col], results[True][col], rtol=1e-9), col

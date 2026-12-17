@@ -1,0 +1,178 @@
+diff --git a/atlite/pv/orientation.py b/atlite/pv/orientation.py
+index 6e14fdf..469f4a7 100644
+--- a/atlite/pv/orientation.py
++++ b/atlite/pv/orientation.py
+@@ -11,7 +11,7 @@ from typing import TYPE_CHECKING, Any
+ 
+ import numpy as np
+ import xarray as xr
+-from dask.array import arccos, arcsin, arctan, cos, logical_and, radians, sin
++from dask.array import arccos, arctan, cos, logical_and, radians, sin
+ from numpy import pi
+ 
+ if TYPE_CHECKING:
+@@ -277,8 +277,10 @@ def SurfaceOrientation(
+             (cos(sun_altitude) / sin(sun_altitude)) * sin(sun_azimuth - axis_azimuth)
+         )
+         surface_slope = abs(rotation)
+-        # the 2nd part yields +/-1 and determines if the panel is facing east or west
+-        surface_azimuth = axis_azimuth + arcsin(sin(rotation) / sin(surface_slope))
++        # +/-pi/2 determines whether the panel faces east or west without 0/0 at rotation == 0
++        surface_azimuth = xr.where(
++            rotation < 0, axis_azimuth - pi / 2, axis_azimuth + pi / 2
++        )
+         cosincidence = cos(surface_slope) * sin(sun_altitude) + sin(
+             surface_slope
+         ) * cos(sun_altitude) * cos(sun_azimuth - surface_azimuth)
+@@ -295,8 +297,6 @@ def SurfaceOrientation(
+             )
+         )
+ 
+-        surface_slope = arccos(cos(rotation) * cos(axis_tilt))
+-
+         azimuth_difference = sun_azimuth - surface_azimuth
+         azimuth_difference = xr.where(
+             azimuth_difference > pi, azimuth_difference - 2 * pi, azimuth_difference
+@@ -315,6 +315,8 @@ def SurfaceOrientation(
+             rotation,
+         )
+ 
++        surface_slope = arccos((cos(rotation) * cos(axis_tilt)).clip(min=-1.0, max=1.0))
++
+         cosincidence = cos(rotation) * (
+             sin(axis_tilt) * cos(sun_altitude) * cos(sun_azimuth - surface_azimuth)
+             + cos(axis_tilt) * sin(sun_altitude)
+@@ -325,7 +327,9 @@ def SurfaceOrientation(
+             surface_slope
+         ) * sin(sun_altitude)
+     elif tracking == "dual":
+-        cosincidence = np.float64(1.0)
++        surface_slope = (pi / 2 - sun_altitude).clip(min=0, max=pi / 2)
++        surface_azimuth = sun_azimuth
++        cosincidence = xr.where(sun_altitude.notnull(), 1.0, np.nan)
+     else:
+         msg = (
+             "Values describing tracking system must be None for no tracking,"
+diff --git a/test/test_orientation.py b/test/test_orientation.py
+index 85e4433..212d05f 100644
+--- a/test/test_orientation.py
++++ b/test/test_orientation.py
+@@ -4,11 +4,13 @@
+ 
+ """Tests for solar panel orientation utilities."""
+ 
++import dask
+ import numpy as np
++import pandas as pd
+ import pytest
+ import xarray as xr
+ 
+-from atlite.pv.orientation import make_latitude_optimal
++from atlite.pv.orientation import SurfaceOrientation, make_latitude_optimal
+ 
+ 
+ @pytest.mark.parametrize(
+@@ -37,3 +39,103 @@ def test_latitude_optimal_tilt_and_azimuth(
+     np.testing.assert_allclose(
+         np.degrees(res["azimuth"].values), [expected_azimuth_deg]
+     )
++
++
++def _forbid_compute(*args, **kwargs):
++    raise RuntimeError("Unexpected eager computation.")
++
++
++@pytest.mark.parametrize("axis_azimuth", [0.0, 180.0])
++def test_horizontal_tracking_no_nan_at_zero_rotation(axis_azimuth):
++    """Horizontal 1-axis tracking must not yield NaN when sun_azimuth aligns with axis."""
++    time = pd.date_range("2023-06-21 11:00", periods=3, freq="h")
++    coords = {"time": time, "y": [40.0], "x": [0.0]}
++    alt = np.radians(60.0)
++    az = np.radians([(axis_azimuth - 1.0) % 360.0, axis_azimuth, (axis_azimuth + 1.0) % 360.0])
++    sp = xr.Dataset(
++        {
++            "altitude": (("time", "y", "x"), np.full((3, 1, 1), alt)),
++            "azimuth": (("time", "y", "x"), az[:, None, None]),
++        },
++        coords=coords,
++    ).chunk({"time": 3})
++    ds = xr.Dataset(coords=coords).assign_coords(lon=("x", [0.0]), lat=("y", [40.0]))
++
++    with dask.config.set(scheduler=_forbid_compute):
++        so = SurfaceOrientation(
++            ds, sp, {"slope": 0.0, "azimuth": axis_azimuth}, tracking="horizontal"
++        )
++    so = so.compute()
++
++    assert so["cosincidence"].notnull().all()
++    assert so["azimuth"].notnull().all()
++    np.testing.assert_allclose(so["cosincidence"].values[1, 0, 0], np.sin(alt))
++    np.testing.assert_allclose(so["slope"].values[1, 0, 0], 0.0, atol=1e-12)
++
++
++def test_tilted_horizontal_surface_slope_uses_quadrant_adjusted_rotation():
++    """Tilted 1-axis tracking slope must use the quadrant-adjusted rotation (Marion & Dobos)."""
++    time = pd.date_range("2023-06-21 04:00", periods=2, freq="h")
++    coords = {"time": time, "y": [55.0], "x": [0.0]}
++    # Sun behind south-tilted (30 deg, az=180) axis plane: az=0 (due north) and az=60 (NE)
++    alt = np.radians([5.0, 10.0])
++    az = np.radians([0.0, 60.0])
++    beta_a = np.radians(30.0)
++    az_a = np.radians(180.0)
++
++    sp = xr.Dataset(
++        {
++            "altitude": (("time", "y", "x"), alt[:, None, None]),
++            "azimuth": (("time", "y", "x"), az[:, None, None]),
++        },
++        coords=coords,
++    ).chunk({"time": 2})
++    ds = xr.Dataset(coords=coords).assign_coords(lon=("x", [0.0]), lat=("y", [55.0]))
++
++    with dask.config.set(scheduler=_forbid_compute):
++        so = SurfaceOrientation(
++            ds, sp, {"slope": 30.0, "azimuth": 180.0}, tracking="tilted_horizontal"
++        )
++    so = so.compute()
++
++    s_n0 = np.sin(beta_a) * np.cos(alt) * np.cos(az - az_a) + np.cos(beta_a) * np.sin(
++        alt
++    )
++    s_ep = np.cos(alt) * np.sin(az - az_a)
++    expected_rot = np.arctan2(s_ep, s_n0)
++    expected_slope = np.arccos(np.clip(np.cos(expected_rot) * np.cos(beta_a), -1.0, 1.0))
++    expected_cos = np.sqrt(s_n0**2 + s_ep**2)
++
++    np.testing.assert_allclose(so["slope"].values[:, 0, 0], expected_slope, rtol=1e-12)
++    np.testing.assert_allclose(
++        so["cosincidence"].values[:, 0, 0], expected_cos, rtol=1e-12
++    )
++
++
++def test_dual_tracking_updates_slope_azimuth_and_preserves_nan():
++    """Dual-axis tracking must set slope = pi/2 - altitude, azimuth = sun_azimuth, and preserve NaN."""
++    time = pd.date_range("2023-06-21 10:00", periods=3, freq="h")
++    coords = {"time": time, "y": [40.0], "x": [0.0]}
++    alt = np.array([np.radians(20.0), np.radians(60.0), np.nan])
++    az = np.array([np.radians(120.0), np.radians(180.0), np.nan])
++    sp = xr.Dataset(
++        {
++            "altitude": (("time", "y", "x"), alt[:, None, None]),
++            "azimuth": (("time", "y", "x"), az[:, None, None]),
++        },
++        coords=coords,
++    ).chunk({"time": 3})
++    ds = xr.Dataset(coords=coords).assign_coords(lon=("x", [0.0]), lat=("y", [40.0]))
++
++    with dask.config.set(scheduler=_forbid_compute):
++        so = SurfaceOrientation(
++            ds, sp, {"slope": 0.0, "azimuth": 180.0}, tracking="dual"
++        )
++    so = so.compute()
++
++    np.testing.assert_allclose(
++        so["slope"].values[:2, 0, 0], [np.radians(70.0), np.radians(30.0)]
++    )
++    np.testing.assert_allclose(so["azimuth"].values[:2, 0, 0], az[:2])
++    np.testing.assert_allclose(so["cosincidence"].values[:2, 0, 0], [1.0, 1.0])
++    assert np.isnan(so["cosincidence"].values[2, 0, 0])

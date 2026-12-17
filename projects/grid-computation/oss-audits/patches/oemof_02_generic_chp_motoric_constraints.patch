@@ -1,0 +1,142 @@
+diff --git a/src/oemof/solph/components/_generic_chp.py b/src/oemof/solph/components/_generic_chp.py
+index d95ed04..5d4eee3 100644
+--- a/src/oemof/solph/components/_generic_chp.py
++++ b/src/oemof/solph/components/_generic_chp.py
+@@ -500,16 +500,13 @@ class GenericCHPBlock(ScalarBlock):
+         def _H_L_FG_min_rule(block, n, t):
+             """Set min. flue gas loss as fuel flow share."""
+             # minimum flue gas losses e.g. for motoric CHPs
+-            if getattr(
+-                list(n.fuel_input.values())[0], "H_L_FG_share_min", None
+-            ):
++            fuel_flow = list(n.fuel_input.values())[0]
++            if fuel_flow.custom_properties.get("H_L_FG_share_min") is not None:
+                 expr = 0
+                 expr += -self.H_L_FG_min[n, t]
+                 expr += (
+                     self.H_F[n, t]
+-                    * list(n.fuel_input.values())[0].custom_properties[
+-                        "H_L_FG_share_min"
+-                    ][t]
++                    * fuel_flow.custom_properties["H_L_FG_share_min"][t]
+                 )
+                 return expr == 0
+             else:
+@@ -522,13 +519,15 @@ class GenericCHPBlock(ScalarBlock):
+         def _Q_min_res_rule(block, n, t):
+             """Set minimum Q depending on fuel and eletrical flow."""
+             # minimum restriction for heat flows e.g. for motoric CHPs
+-            if getattr(
+-                list(n.fuel_input.values())[0], "H_L_FG_share_min", None
+-            ):
++            fuel_flow = list(n.fuel_input.values())[0]
++            if fuel_flow.custom_properties.get("H_L_FG_share_min") is not None:
+                 expr = 0
+                 expr += self.P[n, t] + self.Q[n, t] + self.H_L_FG_min[n, t]
+                 expr += (
+-                    list(n.heat_output.values())[0].Q_CW_min[t] * self.Y[n, t]
++                    list(n.heat_output.values())[0].custom_properties[
++                        "Q_CW_min"
++                    ][t]
++                    * self.Y[n, t]
+                 )
+                 expr += -self.H_F[n, t]
+                 return expr >= 0
+diff --git a/tests/test_scripts/test_solph/test_generic_chp/test_generic_chp.py b/tests/test_scripts/test_solph/test_generic_chp/test_generic_chp.py
+index ff29be1..a2b62c4 100644
+--- a/tests/test_scripts/test_solph/test_generic_chp/test_generic_chp.py
++++ b/tests/test_scripts/test_solph/test_generic_chp/test_generic_chp.py
+@@ -130,3 +130,93 @@ def test_gen_chp():
+ 
+     for key in test_dict.keys():
+         assert data[key] == pytest.approx(test_dict[key])
++
++
++def test_gen_chp_motoric_custom_properties():
++    """Verify H_L_FG_min_def (Eq. 9) and Q_min_res (Eq. 11) are enforced for
++    motoric CHPs configured via `custom_properties` (including pandas.Series
++    inputs and non-zero `Q_CW_min`).
++    """
++    periods = 4
++    idx = pd.date_range("2025-01-01", periods=periods, freq="h")
++    es = solph.EnergySystem(timeindex=idx, infer_last_interval=True)
++
++    bgas = solph.buses.Bus(label="bgas")
++    bel = solph.buses.Bus(label="bel")
++    bth = solph.buses.Bus(label="bth")
++    es.add(bgas, bel, bth)
++
++    es.add(
++        solph.components.Source(
++            label="gas_src",
++            outputs={bgas: solph.flows.Flow(variable_costs=30)},
++        ),
++        solph.components.Sink(
++            label="el_market",
++            inputs={bel: solph.flows.Flow(variable_costs=-120)},
++        ),
++        solph.components.Source(
++            label="heat_backup",
++            outputs={bth: solph.flows.Flow(variable_costs=80)},
++        ),
++        # Hour 0 has heat demand 4 MW (below min heat output -> OFF);
++        # Hour 1 has 5 MW (active on Eq. 11 boundary, proving Q_CW_min works);
++        # Hours 2-3 have 15 MW (full load limited by Eq. 10).
++        solph.components.Sink(
++            label="heat_demand",
++            inputs={
++                bth: solph.flows.Flow(
++                    nominal_capacity=1, fix=[4.0, 5.0, 15.0, 15.0]
++                )
++            },
++        ),
++    )
++
++    # Motoric CHP: P in [5, 10] MW, eta_el in [0.35, 0.40], beta=0,
++    # Q_CW_min=1.0 MW, H_L_FG_share_max=0.15, H_L_FG_share_min=0.25.
++    # At min load (P=5, H_F=100/7):
++    #   Q_min = 0.75*(100/7) - 5 - 1 = 33/7 (~4.714 MW) > 4.0 -> OFF in h0.
++    # At Q=5.0 (h1): Eq. 11 binds at P = 93/17 MW, H_F = 260/17 MW.
++    # At full load (P=10, H_F=25): Q_max = 0.85*25 - 10 - 1 = 10.25 MW.
++    chp = solph.components.GenericCHP(
++        label="motoric_chp",
++        fuel_input={
++            bgas: solph.flows.Flow(
++                custom_properties={
++                    "H_L_FG_share_max": pd.Series([0.15] * periods),
++                    "H_L_FG_share_min": pd.Series([0.25] * periods),
++                }
++            )
++        },
++        electrical_output={
++            bel: solph.flows.Flow(
++                custom_properties={
++                    "P_max_woDH": pd.Series([10.0] * periods),
++                    "P_min_woDH": pd.Series([5.0] * periods),
++                    "Eta_el_max_woDH": pd.Series([0.40] * periods),
++                    "Eta_el_min_woDH": pd.Series([0.35] * periods),
++                }
++            )
++        },
++        heat_output={
++            bth: solph.flows.Flow(
++                custom_properties={"Q_CW_min": pd.Series([1.0] * periods)}
++            )
++        },
++        beta=pd.Series([0.0] * periods),
++        back_pressure=False,
++    )
++    es.add(chp)
++
++    om = solph.Model(es)
++    assert len(om.GenericCHPBlock.H_L_FG_min_def) == periods
++    assert len(om.GenericCHPBlock.Q_min_res) == periods
++
++    res = om.solve(solver="cbc")
++    p_el = list(res["flow"][(chp, bel)])
++    q_th = list(res["flow"][(chp, bth)])
++    h_f = list(res["flow"][(bgas, chp)])
++
++    assert p_el == pytest.approx([0.0, 93.0 / 17.0, 10.0, 10.0], abs=1e-6)
++    assert q_th == pytest.approx([0.0, 5.0, 10.25, 10.25], abs=1e-6)
++    assert h_f == pytest.approx([0.0, 260.0 / 17.0, 25.0, 25.0], abs=1e-6)

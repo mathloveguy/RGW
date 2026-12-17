@@ -1,0 +1,88 @@
+diff --git a/atlite/pv/irradiation.py b/atlite/pv/irradiation.py
+index b6333bb..c6adf71 100644
+--- a/atlite/pv/irradiation.py
++++ b/atlite/pv/irradiation.py
+@@ -82,7 +82,8 @@ def DiffuseHorizontalIrrad(
+             + (k >= 0.78) * fmax(0.1, 0.486 * k - 0.182 * sinaltitude)
+         )
+     elif clearsky_model == "enhanced":
+-        T = ds["temperature"]
++        # Reindl et al. (1990) Eq. (2) expects ambient temperature in degrees Celsius.
++        T = ds["temperature"] - 273.15
+         rh = ds["humidity"]
+ 
+         fraction = (
+@@ -100,7 +101,10 @@ def DiffuseHorizontalIrrad(
+                 ),
+             )
+             + (k >= 0.78)
+-            * fmax(0.1, 0.426 * k - 0.256 * sinaltitude + 0.00349 * T + 0.0734 * rh)
++            * fmin(
++                1.0,
++                fmax(0.1, 0.426 * k - 0.256 * sinaltitude + 0.00349 * T + 0.0734 * rh),
++            )
+         )
+     else:
+         raise KeyError("`clearsky model` must be chosen from 'simple' and 'enhanced'")
+diff --git a/test/test_irradiation.py b/test/test_irradiation.py
+index 6d895bc..4a284b1 100644
+--- a/test/test_irradiation.py
++++ b/test/test_irradiation.py
+@@ -10,6 +10,7 @@ import pytest
+ import xarray as xr
+ 
+ from atlite.convert import convert_irradiation
++from atlite.pv.irradiation import DiffuseHorizontalIrrad
+ from atlite.pv.orientation import get_orientation
+ 
+ 
+@@ -40,3 +41,49 @@ def test_total_irradiation_is_zero_where_data_is_missing(trigon_model):
+ 
+     assert (res.sel(y=50.0) > 0).all()
+     assert (res.sel(y=70.0) == 0).all()
++
++
++def test_diffuse_horizontal_irrad_enhanced_converts_kelvin_to_celsius():
++    """Reindl (1990) enhanced model must convert ds['temperature'] from K to degC."""
++    time = pd.date_range("2023-06-21 09:00", periods=3, freq="h")
++    coords = {"time": time, "y": [40.0], "x": [0.0]}
++    k_vals = np.array([0.20, 0.50, 0.80])
++    toa = np.full((3, 1, 1), 1000.0)
++    ghi = k_vals[:, None, None] * toa
++    temp_c = 20.0
++    rh = 0.50
++    alt = np.radians(50.0)
++
++    ds = xr.Dataset(
++        {
++            "influx_toa": (("time", "y", "x"), toa),
++            "influx": (("time", "y", "x"), ghi),
++            "temperature": (("time", "y", "x"), np.full((3, 1, 1), temp_c + 273.15)),
++            "humidity": (("time", "y", "x"), np.full((3, 1, 1), rh)),
++        },
++        coords=coords,
++    ).chunk({"time": 3})
++    sp = xr.Dataset(
++        {"altitude": (("time", "y", "x"), np.full((3, 1, 1), alt))},
++        coords=coords,
++    ).chunk({"time": 3})
++
++    diffuse = DiffuseHorizontalIrrad(ds, sp, "enhanced", ds["influx"]).compute()
++    sin_a = np.sin(alt)
++    expected_frac = np.array([
++        min(1.0, 1.000 - 0.232 * 0.20 + 0.0239 * sin_a - 0.000682 * temp_c + 0.0195 * rh),
++        min(
++            0.97,
++            max(0.1, 1.329 - 1.716 * 0.50 + 0.267 * sin_a - 0.00357 * temp_c + 0.106 * rh),
++        ),
++        min(
++            1.0,
++            max(0.1, 0.426 * 0.80 - 0.256 * sin_a + 0.00349 * temp_c + 0.0734 * rh),
++        ),
++    ])
++    expected_diffuse = expected_frac * ghi[:, 0, 0]
++
++    np.testing.assert_allclose(diffuse.values[:, 0, 0], expected_diffuse, rtol=1e-12)
++    # Direct irradiance must remain non-negative (diffuse <= total horizontal influx)
++    assert (diffuse <= ds["influx"]).all()
++    assert (diffuse >= 0.0).all()

@@ -1,0 +1,227 @@
+diff --git a/src/oemof/solph/flows/_invest_non_convex_flow_block.py b/src/oemof/solph/flows/_invest_non_convex_flow_block.py
+index fc56783..4fead81 100644
+--- a/src/oemof/solph/flows/_invest_non_convex_flow_block.py
++++ b/src/oemof/solph/flows/_invest_non_convex_flow_block.py
+@@ -222,18 +222,43 @@ class InvestNonConvexFlowBlock(ScalarBlock):
+         self.invest_nc_two = self._linearised_investment_constraint_2()
+         self.invest_nc_three = self._linearised_investment_constraint_3()
+ 
++    def _total_capacity(self, i, o, p):
++        """Return total installed capacity in period `p`, combining
++        `existing` capacity and active investments from relevant periods."""
++        m = self.parent_block()
++        investment = m.flows[i, o].investment
++        return (
++            sum(
++                self.invest[i, o, rp]
++                for rp in investment.relevant_periods(p)
++            )
++            + investment.existing[p]
++        )
++
++    def _max_total_capacity(self, i, o, p):
++        """Return upper bound on total installed capacity in period `p`."""
++        m = self.parent_block()
++        investment = m.flows[i, o].investment
++        return (
++            sum(
++                investment.maximum[rp]
++                for rp in investment.relevant_periods(p)
++            )
++            + investment.existing[p]
++        )
++
+     def _linearised_investment_constraint_1(self):
+         r"""
+         .. math::
+             status\_nominal(i,o,t)
+-            \leq Y_{status}(t) \cdot P_{invest, max}\quad (1)
++            \leq Y_{status}(t) \cdot P_{total, max}(p)\quad (1)
+         """
+         m = self.parent_block()
+ 
+         def _linearization_rule_invest_non_convex_one(_, i, o, t):
+             p = m.es.capacity_period_of_timestep(t)
+             expr = (
+-                self.status[i, o, t] * m.flows[i, o].investment.maximum[p]
++                self.status[i, o, t] * self._max_total_capacity(i, o, p)
+                 >= self.status_nominal[i, o, t]
+             )
+             return expr
+@@ -247,14 +272,16 @@ class InvestNonConvexFlowBlock(ScalarBlock):
+     def _linearised_investment_constraint_2(self):
+         r"""
+         .. math::
+-            status\_nominal(i,o,t) \leq P_{invest}\quad (2)
++            status\_nominal(i,o,t) \leq P_{total}(p)\quad (2)
+         """
+ 
+         m = self.parent_block()
+ 
+         def _linearization_rule_invest_non_convex_two(_, i, o, t):
+             p = m.es.capacity_period_of_timestep(t)
+-            expr = self.invest[i, o, p] >= self.status_nominal[i, o, t]
++            expr = (
++                self._total_capacity(i, o, p) >= self.status_nominal[i, o, t]
++            )
+             return expr
+ 
+         return Constraint(
+@@ -267,7 +294,7 @@ class InvestNonConvexFlowBlock(ScalarBlock):
+         r"""
+         .. math::
+             status\_nominal(i,o,t) \geq
+-            P_{invest} - (1 - Y_{status}(t)) \cdot P_{invest, max}\quad (3)
++            P_{total}(p) - (1 - Y_{status}(t)) \cdot P_{total, max}(p)\quad (3)
+         """
+ 
+         m = self.parent_block()
+@@ -275,9 +302,9 @@ class InvestNonConvexFlowBlock(ScalarBlock):
+         def _linearization_rule_invest_non_convex_three(_, i, o, t):
+             p = m.es.capacity_period_of_timestep(t)
+             expr = (
+-                self.invest[i, o, p]
++                self._total_capacity(i, o, p)
+                 - (1 - self.status[i, o, t])
+-                * m.flows[i, o].investment.maximum[p]
++                * self._max_total_capacity(i, o, p)
+                 <= self.status_nominal[i, o, t]
+             )
+             return expr
+diff --git a/src/oemof/solph/flows/_shared.py b/src/oemof/solph/flows/_shared.py
+index ec94790..985a5d8 100644
+--- a/src/oemof/solph/flows/_shared.py
++++ b/src/oemof/solph/flows/_shared.py
+@@ -365,7 +365,7 @@ def _factors_for_gradient_terms(block, i, o, t):
+         if period_of_step != period_of_previous_step:
+             return None
+         return (
+-            block.invest[i, o, period_of_step],
++            block._total_capacity(i, o, period_of_step),
+             block.status_nominal[i, o, t - 1],
+             block.status_nominal[i, o, t],
+             1,
+diff --git a/tests/test_flows/test_non_convex_flow.py b/tests/test_flows/test_non_convex_flow.py
+index c1d628a..b766ee7 100644
+--- a/tests/test_flows/test_non_convex_flow.py
++++ b/tests/test_flows/test_non_convex_flow.py
+@@ -11,6 +11,7 @@ SPDX-License-Identifier: MIT
+ """
+ 
+ import pytest
++from oemof.tools.debugging import ExperimentalFeatureWarning
+ 
+ from oemof import solph
+ 
+@@ -247,3 +248,111 @@ def test_minimum_uptime_still_enforced():
+     flow_result = [round(f, 10) for f in _run_flow_model(flow)]
+ 
+     assert flow_result == 10 * [0]
++
++
++def test_invest_non_convex_existing_capacity():
++    date_time_index = solph.create_time_index(2025, number=4)
++    es = solph.EnergySystem(
++        timeindex=date_time_index,
++        infer_last_interval=False,
++    )
++    bus = solph.buses.Bus(label="bus")
++    demand = solph.components.Sink(
++        label="demand",
++        inputs={
++            bus: solph.flows.Flow(
++                nominal_capacity=1, fix=[60, 80, 100, 70]
++            )
++        },
++    )
++    gen = solph.components.Source(
++        label="gen",
++        outputs={
++            bus: solph.flows.Flow(
++                nominal_capacity=solph.Investment(
++                    existing=60, maximum=100, ep_costs=500, nonconvex=False
++                ),
++                minimum=0.4,
++                variable_costs=40,
++                nonconvex=solph.NonConvex(startup_costs=200),
++            )
++        },
++    )
++    es.add(bus, demand, gen)
++
++    model = solph.Model(es)
++    results = model.solve()
++
++    assert results["invest"][(gen, bus)].iloc[0] == pytest.approx(40.0)
++    assert list(results["flow"][(gen, bus)]) == pytest.approx(
++        [60.0, 80.0, 100.0, 70.0]
++    )
++    assert list(results["status_nominal"][(gen, bus)]) == pytest.approx(
++        [100.0, 100.0, 100.0, 100.0]
++    )
++
++
++def test_invest_non_convex_existing_gradient_limit():
++    # Existing 10 MW with zero additional investment allowed must match a
++    # fixed-capacity NonConvex flow of 10 MW under positive gradient limits.
++    flow = solph.flows.Flow(
++        nominal_capacity=solph.Investment(
++            existing=10, maximum=0, ep_costs=100, nonconvex=False
++        ),
++        minimum=0.5,
++        nonconvex=solph.NonConvex(positive_gradient_limit=0.1),
++        variable_costs=[4] + 9 * [-1],
++    )
++    flow_result = _run_flow_model(flow)
++
++    assert flow_result == pytest.approx([0, 5, 6, 7, 8, 9, 10, 10, 10, 10])
++
++
++def test_invest_non_convex_multi_period_relevant_periods():
++    # Capacity invested in period 0 remains available in period 1 when
++    # lifetime is None, and is decommissioned when lifetime=1.
++    for lifetime, expected_p1_invest in [(None, 0.0), (1, 10.0)]:
++        date_time_index = solph.create_time_index(2025, number=4)
++        with pytest.warns(
++            ExperimentalFeatureWarning,
++            match="investment_times",
++        ):
++            es = solph.EnergySystem(
++                timeindex=date_time_index,
++                investment_times=[
++                    date_time_index[0],
++                    date_time_index[2],
++                    date_time_index[-1],
++                ],
++                infer_last_interval=False,
++            )
++        bus = solph.buses.Bus(label="bus")
++        demand = solph.components.Sink(
++            label="demand",
++            inputs={
++                bus: solph.flows.Flow(
++                    nominal_capacity=1, fix=[10, 10, 10, 10]
++                )
++            },
++        )
++        gen = solph.components.Source(
++            label="gen",
++            outputs={
++                bus: solph.flows.Flow(
++                    nominal_capacity=solph.Investment(
++                        maximum=20, ep_costs=100, lifetime=lifetime
++                    ),
++                    minimum=0.5,
++                    nonconvex=solph.NonConvex(),
++                )
++            },
++        )
++        es.add(bus, demand, gen)
++
++        model = solph.Model(es)
++        results = model.solve()
++
++        assert results["invest"][(gen, bus)].iloc[0] == pytest.approx(10.0)
++        assert results["invest"][(gen, bus)].iloc[1] == pytest.approx(
++            expected_p1_invest
++        )

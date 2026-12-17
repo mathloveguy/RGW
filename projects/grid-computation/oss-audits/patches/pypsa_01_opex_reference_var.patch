@@ -1,0 +1,102 @@
+diff --git a/pypsa/statistics/expressions.py b/pypsa/statistics/expressions.py
+index 7d9c15e..0b7226f 100644
+--- a/pypsa/statistics/expressions.py
++++ b/pypsa/statistics/expressions.py
+@@ -1729,13 +1729,20 @@ class StatisticsAccessor(AbstractStatisticsAccessor):
+             ]:
+                 if cost_type in cost_types_ and cost_type in n.c[c].static:
+                     attrs = cost_variables(c, cost_type)
++                    if attrs.empty:
++                        continue
+                     cost = n.get_switchable_as_dense(c, cost_type)
+                     cost_piecewise_opt = n.c[c].dynamic.get(
+                         f"{cost_type}_piecewise_opt"
+                     )
+                     if cost_piecewise_opt is None or cost_piecewise_opt.empty:
+                         cost_piecewise_opt = 0
+-                    p = sum(n.c[c].dynamic[attr + port] for attr in attrs)
++                    p = sum(
++                        n.c[c].dynamic.p0
++                        if n.c[c].dynamic[attr].empty and attr == "p" and c == "Link"
++                        else n.c[c].dynamic[attr]
++                        for attr in attrs
++                    )
+                     if p.empty:
+                         continue
+                     var = p * p if cost_type == "marginal_cost_quadratic" else p
+diff --git a/test/test_statistics.py b/test/test_statistics.py
+index de6b28f..4d9ba7b 100644
+--- a/test/test_statistics.py
++++ b/test/test_statistics.py
+@@ -1174,3 +1174,71 @@ def test_installed_capex_honours_cost_attribute():
+     fom = n.statistics.installed_capex(cost_attribute="fom_cost", drop_zero=False)
+     assert default.sum() == 1000.0
+     assert fom.sum() == 300.0
++
++
++def test_opex_uses_reference_variable_for_link_and_process():
++    # Link (heat pump with COP=3) filtered by output bus_carrier / at_port
++    n_link = pypsa.Network(snapshots=[0, 1])
++    n_link.add("Carrier", ["elec", "heat", "hp"])
++    n_link.add("Bus", "b_el", carrier="elec")
++    n_link.add("Bus", "b_heat", carrier="heat")
++    n_link.add("Generator", "g", bus="b_el", carrier="elec", p_nom=200, marginal_cost=30)
++    n_link.add(
++        "Link",
++        "hp",
++        bus0="b_el",
++        bus1="b_heat",
++        carrier="hp",
++        p_nom=100,
++        efficiency=3.0,
++        marginal_cost=5,
++    )
++    n_link.add("Load", "l", bus="b_heat", p_set=150)
++    n_link.optimize(include_objective_constant=False)
++
++    expected_hp_opex = 2 * 50.0 * 5.0
++    assert n_link.statistics.opex(bus_carrier="heat").loc["Link", "hp"] == pytest.approx(
++        expected_hp_opex
++    )
++    assert n_link.statistics.opex(at_port=1).loc["Link", "hp"] == pytest.approx(
++        expected_hp_opex
++    )
++    assert n_link.statistics.opex(bus_carrier="heat").loc["Link", "hp"] == pytest.approx(
++        float(n_link.optimize.expressions.opex(bus_carrier="heat").solution.sum())
++    )
++
++    # Legacy Link network where only dynamic.p0 (and not dynamic.p) is populated
++    n_link.c.links.dynamic["p"] = pd.DataFrame(index=n_link.snapshots)
++    assert n_link.statistics.opex(bus_carrier="heat").loc["Link", "hp"] == pytest.approx(
++        expected_hp_opex
++    )
++
++    # Process with non-unit rate0=-2.0, rate1=1.0 (both default and bus_carrier)
++    n_proc = pypsa.Network(snapshots=[0, 1])
++    n_proc.add("Carrier", ["gas", "elec", "ccgt"])
++    n_proc.add("Bus", "b_gas", carrier="gas")
++    n_proc.add("Bus", "b_el", carrier="elec")
++    n_proc.add("Generator", "gas", bus="b_gas", carrier="gas", p_nom=200, marginal_cost=20)
++    n_proc.add(
++        "Process",
++        "ccgt",
++        bus0="b_gas",
++        bus1="b_el",
++        rate0=-2.0,
++        rate1=1.0,
++        carrier="ccgt",
++        p_nom=200,
++        marginal_cost=5,
++        marginal_cost_quadratic=0.1,
++    )
++    n_proc.add("Load", "l", bus="b_el", p_set=50)
++    n_proc.optimize(include_objective_constant=False)
++
++    expected_proc_opex = 2 * (50.0 * 5.0 + 0.1 * 50.0**2)
++    assert n_proc.statistics.opex().loc["Process", "ccgt"] == pytest.approx(
++        expected_proc_opex
++    )
++    assert n_proc.statistics.opex(bus_carrier="elec").loc[
++        "Process", "ccgt"
++    ] == pytest.approx(expected_proc_opex)
++    assert n_proc.statistics.system_cost().sum() == pytest.approx(n_proc.objective)

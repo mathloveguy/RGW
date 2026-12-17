@@ -1,0 +1,85 @@
+diff --git a/pandapower/build_gen.py b/pandapower/build_gen.py
+index efbd28d..fb47cb9 100644
+--- a/pandapower/build_gen.py
++++ b/pandapower/build_gen.py
+@@ -155,26 +155,24 @@ def _check_gen_vm_limits(net: pandapowerNet, ppc, gen_buses, gen_is):
+ 
+     # check max_vm_pu / min_vm_pu limit violation
+     if "max_vm_pu" in net["gen"].columns:
+-        v_max_bound = ppc["bus"][gen_buses, VMAX] < net["gen"]["max_vm_pu"].values[gen_is]
++        gen_max_vm = net["gen"]["max_vm_pu"].to_numpy(dtype=float, na_value=np.nan)[gen_is]
++        v_max_bound = ppc["bus"][gen_buses, VMAX] < gen_max_vm
+         if np.any(v_max_bound):
+             bound_gens = net["gen"].index.values[gen_is][v_max_bound]
+             logger.warning(f"gen max_vm_pu > bus max_vm_pu for gens {bound_gens}. Setting bus limit for these gens.")
+-            # set only vm of gens which do not violate the limits
+-            ppc["bus"][gen_buses[~v_max_bound], VMAX] = net["gen"]["max_vm_pu"].values[gen_is][~v_max_bound]
+-        else:
+-            # set vm of all gens
+-            ppc["bus"][gen_buses, VMAX] = net["gen"]["max_vm_pu"].values[gen_is]
++        valid_max = ~np.isnan(gen_max_vm) & ~v_max_bound
++        if np.any(valid_max):
++            np.fmin.at(ppc["bus"][:, VMAX], gen_buses[valid_max], gen_max_vm[valid_max])
+ 
+     if "min_vm_pu" in net["gen"].columns:
+-        v_min_bound = net["gen"]["min_vm_pu"].values[gen_is] < ppc["bus"][gen_buses, VMIN]
++        gen_min_vm = net["gen"]["min_vm_pu"].to_numpy(dtype=float, na_value=np.nan)[gen_is]
++        v_min_bound = gen_min_vm < ppc["bus"][gen_buses, VMIN]
+         if np.any(v_min_bound):
+             bound_gens = net["gen"].index.values[gen_is][v_min_bound]
+             logger.warning(f"gen min_vm_pu < bus min_vm_pu for gens {bound_gens}. Setting bus limit for these gens.")
+-            # set only vm of gens which do not violate the limits
+-            ppc["bus"][gen_buses[~v_max_bound], VMIN] = net["gen"]["min_vm_pu"].values[gen_is][~v_min_bound]
+-        else:
+-            # set vm of all gens
+-            ppc["bus"][gen_buses, VMIN] = net["gen"]["min_vm_pu"].values[gen_is]
++        valid_min = ~np.isnan(gen_min_vm) & ~v_min_bound
++        if np.any(valid_min):
++            np.fmax.at(ppc["bus"][:, VMIN], gen_buses[valid_min], gen_min_vm[valid_min])
+     return ppc
+ 
+ 
+diff --git a/test/opf/test_basic.py b/test/opf/test_basic.py
+index a502bfc..edc3a6a 100644
+--- a/test/opf/test_basic.py
++++ b/test/opf/test_basic.py
+@@ -1206,5 +1206,39 @@ def test_gen_violated_p_vm_limits(four_bus_net):
+     assert min_vm_pu < net.res_bus.at[bus, "vm_pu"] < max_vm_pu
+ 
+ 
++def test_gen_vm_limits_nan_and_mixed_violations():
++    from pandapower.networks import case14, case30
++    from pandapower.pypower.idx_bus import VMAX, VMIN
++
++    # 1. NaN in gen.max_vm_pu must preserve net.bus.max_vm_pu on other generator buses
++    net14 = case14()
++    net14.gen.loc[0, "max_vm_pu"] = 1.04
++    runopp(net14)
++    assert net14.OPF_converged
++    gb = net14._pd2ppc_lookups["bus"][net14.gen.bus.values]
++    np.testing.assert_allclose(net14._ppc_opf["bus"][gb, VMAX], [1.04, 1.06, 1.06, 1.06])
++    assert (net14.res_bus.loc[net14.gen.bus, "vm_pu"].values <= np.array([1.04, 1.06, 1.06, 1.06]) + 1e-4).all()
++
++    # 2. Independent min/max violation masks must not swap VMIN across buses
++    net14_swap = case14()
++    net14_swap.gen["min_vm_pu"] = [0.90, 1.05, 0.96, 0.96]
++    net14_swap.gen["max_vm_pu"] = [1.06, 1.10, 1.06, 1.06]
++    runopp(net14_swap)
++    assert net14_swap.OPF_converged
++    gb_swap = net14_swap._pd2ppc_lookups["bus"][net14_swap.gen.bus.values]
++    np.testing.assert_allclose(net14_swap._ppc_opf["bus"][gb_swap, VMIN], [0.94, 1.05, 0.96, 0.96])
++    np.testing.assert_allclose(net14_swap._ppc_opf["bus"][gb_swap, VMAX], [1.06, 1.06, 1.06, 1.06])
++    assert net14_swap.res_bus.loc[net14_swap.gen.bus.iloc[1], "vm_pu"] >= 1.05 - 1e-4
++
++    # 3. Different counts of min vs max bound violations must not raise ValueError
++    net30 = case30()
++    net30.gen["min_vm_pu"] = [0.90, 0.98, 0.98, 0.98, 0.98]
++    net30.gen["max_vm_pu"] = [1.05, 1.05, 1.10, 1.10, 1.05]
++    runopp(net30)
++    assert net30.OPF_converged
++    gb30 = net30._pd2ppc_lookups["bus"][net30.gen.bus.values]
++    np.testing.assert_allclose(net30._ppc_opf["bus"][gb30, VMIN], [0.95, 0.98, 0.98, 0.98, 0.98])
++
++
+ if __name__ == "__main__":
+     pytest.main([__file__, "-xs"])

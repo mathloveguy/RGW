@@ -1,0 +1,92 @@
+diff --git a/pvlib/singlediode.py b/pvlib/singlediode.py
+index 24865be..522e713 100644
+--- a/pvlib/singlediode.py
++++ b/pvlib/singlediode.py
+@@ -180,14 +180,18 @@ def bishop88(diode_voltage, photocurrent, saturation_current,
+         grad_i_recomb = np.where(is_recomb, i_recomb / v_recomb, 0)
+         grad_2i_recomb = np.where(is_recomb, 2 * grad_i_recomb / v_recomb, 0)
+         g_diode = saturation_current * np.exp(v_star) / nNsVth  # conductance
++        brk_dterm = -1.0 / breakdown_voltage
+         brk_pwr_1 = np.power(brk_term, -breakdown_exp - 1)
+         brk_pwr_2 = np.power(brk_term, -breakdown_exp - 2)
+         brk_fctr = breakdown_factor * g_sh
+-        grad_i_brk = brk_fctr * (brk_pwr + diode_voltage *
+-                                 -breakdown_exp * brk_pwr_1)
+-        grad2i_brk = (brk_fctr * -breakdown_exp        # noqa: W503
+-                      * (2 * brk_pwr_1 + diode_voltage   # noqa: W503
+-                         * (-breakdown_exp - 1) * brk_pwr_2))  # noqa: W503
++        grad_i_brk = brk_fctr * (
++            brk_pwr - breakdown_exp * diode_voltage * brk_dterm * brk_pwr_1
++        )
++        grad2i_brk = (
++            brk_fctr * -breakdown_exp * brk_dterm
++            * (2 * brk_pwr_1 + diode_voltage * (-breakdown_exp - 1)
++               * brk_dterm * brk_pwr_2)
++        )
+         grad_i = -g_diode - g_sh - grad_i_recomb - grad_i_brk  # di/dvd
+         grad_v = 1.0 - grad_i * resistance_series  # dv/dvd
+         # dp/dv = d(iv)/dv = v * di/dv + i
+diff --git a/tests/test_singlediode.py b/tests/test_singlediode.py
+index d4ed50f..af73bc2 100644
+--- a/tests/test_singlediode.py
++++ b/tests/test_singlediode.py
+@@ -810,3 +810,59 @@ def test_batzelis_night():
+                    nNsVth=1.7)
+     for k, v in out.items():
+         assert v > 0, k  # ensure all outputs >0 (not nan, etc)
++
++
++@pytest.mark.parametrize('v_br, vd', [(-15.0, -10.0), (-5.5, -3.5), (-900.0, 20.0)])
++def test_bishop88_breakdown_gradients_match_finite_diff(v_br, vd):
++    params = dict(
++        photocurrent=8.0,
++        saturation_current=1e-9,
++        resistance_series=0.05,
++        resistance_shunt=50.0,
++        nNsVth=0.03 if abs(v_br) < 100 else 1.8,
++        breakdown_factor=0.05,
++        breakdown_voltage=v_br,
++        breakdown_exp=3.28,
++    )
++    _, _, _, grad_i, grad_v, grad, grad_p, grad2p = bishop88(
++        vd, **params, gradients=True
++    )
++    eps = 1e-6 * max(1.0, abs(vd))
++    ip, vp, pp = bishop88(vd + eps, **params)
++    im, vm, pm = bishop88(vd - eps, **params)
++    grad_i_fd = (ip - im) / (2 * eps)
++    grad_v_fd = (vp - vm) / (2 * eps)
++    grad_fd = grad_i_fd / grad_v_fd
++    grad_p_fd = (pp - pm) / (vp - vm)
++
++    _, _, _, _, _, _, gp_p, _ = bishop88(vd + eps, **params, gradients=True)
++    _, _, _, _, _, _, gp_m, _ = bishop88(vd - eps, **params, gradients=True)
++    grad2p_fd = (gp_p - gp_m) / (2 * eps)
++
++    np.testing.assert_allclose(grad_i, grad_i_fd, rtol=1e-5, atol=1e-7)
++    np.testing.assert_allclose(grad_v, grad_v_fd, rtol=1e-5, atol=1e-7)
++    np.testing.assert_allclose(grad, grad_fd, rtol=1e-5, atol=1e-7)
++    np.testing.assert_allclose(grad_p, grad_p_fd, rtol=1e-5, atol=1e-7)
++    np.testing.assert_allclose(grad2p, grad2p_fd, rtol=1e-4, atol=1e-6)
++
++
++@pytest.mark.parametrize('method', ['newton', 'brentq', chandrupatla])
++def test_bishop88_mpp_with_module_breakdown(method):
++    params = dict(
++        photocurrent=1.0,
++        saturation_current=1e-9,
++        resistance_series=0.3,
++        resistance_shunt=200.0,
++        nNsVth=1.8,
++        breakdown_factor=0.1,
++        breakdown_voltage=-900.0,
++        breakdown_exp=3.28,
++    )
++    voc = estimate_voc(params['photocurrent'], params['saturation_current'],
++                       params['nNsVth'])
++    vd_grid = np.linspace(0.0, voc, 100001)
++    _, v_grid, p_grid = bishop88(vd_grid, **params)
++    idx = np.argmax(p_grid)
++    _, v_mp, p_mp = bishop88_mpp(**params, method=method)
++    np.testing.assert_allclose(p_mp, p_grid[idx], rtol=1e-5)
++    np.testing.assert_allclose(v_mp, v_grid[idx], rtol=1e-3)

@@ -1,0 +1,88 @@
+diff --git a/pvlib/modelchain.py b/pvlib/modelchain.py
+index 47628c5..3c02eaa 100644
+--- a/pvlib/modelchain.py
++++ b/pvlib/modelchain.py
+@@ -744,7 +744,16 @@ class ModelChain:
+         return self
+ 
+     def pvwatts_inverter(self):
+-        ac = self.system.get_ac('pvwatts', self.results.dc)
++        if isinstance(self.results.dc, tuple):
++            p_dc = tuple(
++                df['p_mp'] if isinstance(df, pd.DataFrame) else df
++                for df in self.results.dc
++            )
++        elif isinstance(self.results.dc, pd.DataFrame):
++            p_dc = self.results.dc['p_mp']
++        else:
++            p_dc = self.results.dc
++        ac = self.system.get_ac('pvwatts', p_dc)
+         self.results.ac = ac.fillna(0)
+         return self
+ 
+diff --git a/tests/test_modelchain.py b/tests/test_modelchain.py
+index c6d009d..9943119 100644
+--- a/tests/test_modelchain.py
++++ b/tests/test_modelchain.py
+@@ -2096,3 +2096,61 @@ def test_ModelChainResult___repr__(sapm_dc_snl_ac_system, location, weather):
+     mc_attrs = dir(mc.results)
+     mc_attrs = [a for a in mc_attrs if not a.startswith('_')]
+     assert all(a in mcres for a in mc_attrs)
++
++
++@pytest.mark.parametrize('dc_model', ['cec', 'desoto', 'sapm'])
++def test_pvwatts_inverter_with_dataframe_dc_models(
++    dc_model, cec_dc_snl_ac_system, sapm_dc_snl_ac_system, location, weather
++):
++    base_sys = (
++        sapm_dc_snl_ac_system if dc_model == 'sapm' else cec_dc_snl_ac_system
++    )
++    arr = base_sys.arrays[0]
++    system = pvsystem.PVSystem(
++        arrays=[arr],
++        inverter_parameters={'pdc0': 300.0},
++    )
++    mc = ModelChain(
++        system, location, dc_model=dc_model, ac_model='pvwatts',
++        aoi_model='no_loss', spectral_model='no_loss'
++    )
++    mc.run_model(weather)
++    assert isinstance(mc.results.ac, pd.Series)
++    expected = inverter.pvwatts(mc.results.dc['p_mp'], 300.0).fillna(0)
++    assert_series_equal(mc.results.ac, expected)
++
++
++def test_pvwatts_inverter_with_dataframe_dc_multi_array(
++    cec_dc_snl_ac_system, location, weather
++):
++    arr1 = pvsystem.Array(
++        mount=pvsystem.FixedMount(surface_tilt=30, surface_azimuth=90),
++        module_parameters=cec_dc_snl_ac_system.arrays[0].module_parameters,
++        temperature_model_parameters=(
++            cec_dc_snl_ac_system.arrays[0].temperature_model_parameters
++        ),
++        modules_per_string=5,
++        strings=1,
++    )
++    arr2 = pvsystem.Array(
++        mount=pvsystem.FixedMount(surface_tilt=30, surface_azimuth=270),
++        module_parameters=cec_dc_snl_ac_system.arrays[0].module_parameters,
++        temperature_model_parameters=(
++            cec_dc_snl_ac_system.arrays[0].temperature_model_parameters
++        ),
++        modules_per_string=5,
++        strings=1,
++    )
++    system = pvsystem.PVSystem(
++        arrays=[arr1, arr2],
++        inverter_parameters={'pdc0': 2000.0},
++    )
++    mc = ModelChain(
++        system, location, dc_model='cec', ac_model='pvwatts',
++        aoi_model='no_loss', spectral_model='no_loss'
++    )
++    mc.run_model(weather)
++    assert isinstance(mc.results.ac, pd.Series)
++    p_dc = tuple(df['p_mp'] for df in mc.results.dc)
++    expected = inverter.pvwatts_multi(p_dc, 2000.0).fillna(0)
++    assert_series_equal(mc.results.ac, expected)

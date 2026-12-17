@@ -1,0 +1,54 @@
+diff --git a/src/pandapipes/create.py b/src/pandapipes/create.py
+index 6a5d667..e215076 100644
+--- a/src/pandapipes/create.py
++++ b/src/pandapipes/create.py
+@@ -466,7 +466,7 @@ def create_heat_exchanger(net, from_junction, to_junction, qext_w, inner_diamete
+ 
+ 
+ def create_pipe(net, from_junction, to_junction, std_type, length_km, loss_coefficient=0,
+-                sections=1, text_k=0, name=None, index=None,
++                sections=1, text_k=None, name=None, index=None,
+                 geodata=None, in_service=True, type="pipe", **kwargs):
+     """Creates a pipe element in net["pipe"] from pipe parameters.
+ 
+diff --git a/src/pandapipes/test/api/test_create.py b/src/pandapipes/test/api/test_create.py
+index d859b2f..4f097b6 100644
+--- a/src/pandapipes/test/api/test_create.py
++++ b/src/pandapipes/test/api/test_create.py
+@@ -125,6 +125,7 @@ def test_create_pipe(create_empty_net):
+     assert net.pipe.at[2, "inner_diameter_mm"] == 86
+     assert net.pipe.at[2, "loss_coefficient"] == 0
+     assert net.pipe.at[2, "std_type"] == "80_GGG"
++    assert np.isnan(net.pipe.at[2, "text_k"])
+ 
+     with pytest.raises(UserWarning):
+         pandapipes.create_pipe(net, 8, 9, "80_GGG", 0.3, index=2)
+@@ -140,6 +141,28 @@ def test_create_pipe(create_empty_net):
+         pandapipes.create_pipe(net2, 8, 9, "80_GGG", 0.3)
+ 
+ 
++def test_create_pipe_default_text_k_uses_ambient_temperature():
++    """create_pipe() must default text_k to None so pipeflow uses ambient_temperature, matching create_pipes()."""
++    def _build(use_plural):
++        net = pandapipes.create_empty_network(fluid="water")
++        j0 = pandapipes.create_junction(net, pn_bar=6.0, tfluid_k=353.15)
++        j1 = pandapipes.create_junction(net, pn_bar=6.0, tfluid_k=353.15)
++        pandapipes.create_ext_grid(net, j0, p_bar=6.0, t_k=353.15, type="pt")
++        pandapipes.create_sink(net, j1, mdot_kg_per_s=2.0)
++        if use_plural:
++            pandapipes.create_pipes(net, [j0], [j1], std_type="ISOPLUS_DRE150_STD", length_km=2.0)
++        else:
++            pandapipes.create_pipe(net, j0, j1, std_type="ISOPLUS_DRE150_STD", length_km=2.0)
++        assert np.isnan(net.pipe.at[0, "text_k"])
++        pandapipes.pipeflow(net, mode="sequential", ambient_temperature=283.15)
++        return net
++
++    net_single = _build(use_plural=False)
++    net_plural = _build(use_plural=True)
++    assert np.isclose(net_single.res_pipe.at[0, "t_outlet_k"], net_plural.res_pipe.at[0, "t_outlet_k"], rtol=1e-10)
++    assert np.isclose(net_single.res_junction.at[1, "t_k"], net_plural.res_junction.at[1, "t_k"], rtol=1e-10)
++
++
+ def test_create_pipe_from_parameters(create_empty_net):
+     net = copy.deepcopy(create_empty_net)
+     pandapipes.create_junction(net, 1, 293, index=8, geodata=(0, 1))
