@@ -5,8 +5,9 @@ Usage: python3 projects/methane-repairs/duration.py
 Standard library only. No data is downloaded: every input below is a count
 published in REFLIGHT.md (Permian, San Joaquin Valley and five other basins,
 Carbon Mapper Tanager scenes and plumes, 150 m grouping, cloud below 25%), or a
-published avoided-emission figure quoted there or in DURATION.md. DURATION.md states the lemma
-this script applies and its assumptions.
+published avoided-emission figure quoted there or in DURATION.md. Section 7 also
+uses three recurrence percentages quoted from RECORDS.md at 150 m and 2,000 m
+grouping. DURATION.md states the lemma this script applies and its assumptions.
 
 Lemma (DURATION.md, section 1). If a clear pass at gap t after a detection is
 scheduled independently of the source's emission, and detects any emission at
@@ -200,6 +201,22 @@ def main():
     w_need = [0.5 * x / r_first[0] for x in (dlo, dhi)]
     print(f"   window needed at the first-detection rate, d = 0.5: {w_need[0]:.0f}-{w_need[1]:.0f} days")
 
+    print("\n7. Grouping radius: first-detection rate at 2,000 m (quoted from RECORDS.md, not re-derived)")
+    # RECORDS.md, Permian 1B2 spatial control row: grouping first detections within
+    # 2,000 m instead of 150 m merges 700 sources into 489 and raises their recurrence
+    # on all later clear passes from 10.8% to 19.4% (next clear pass 11.6% -> 18.2%).
+    # Only percentages are published, so the largest value rounding to each is used.
+    # Wider grouping counts neighbouring pads as one source, so this cap is looser.
+    radius_rows = [("all later clear passes, 150 m", 0.1085),
+                   ("all later clear passes, 2,000 m", 0.1945),
+                   ("next clear pass, 2,000 m", 0.1825)]
+    for name, r in radius_rows:
+        cap = r * 45 / 0.5
+        verdict = ("allows all" if cap >= dhi else "allows none" if cap < dlo
+                   else "allows some")
+        print(f"   cap with {name:48s} {cap:5.1f} days: {verdict}")
+    cap_2km = radius_rows[1][1] * 45 / 0.5
+
     # Decisive comparisons checked by DURATION.md's claims.
     worst_cap = r_upper * 45 / 0.5
     least_100 = min(need[(w, "100-year")][0] for w, _, _ in CLAIMS)
@@ -210,6 +227,9 @@ def main():
     ok = first_cap < dlo <= dhi <= bin_cap
     print(f"Check 2: CARB's 20-year need {dlo:.1f}-{dhi:.1f} days lies above the first-detection cap"
           f" {first_cap:.1f} and within the largest-bin cap {bin_cap:.1f} ->", "PASS" if ok else "FAIL")
+    ok3 = first_cap < dlo and dhi <= cap_2km
+    print(f"Check 3: the first-detection verdict turns on grouping: 150 m cap {first_cap:.1f} < {dlo:.1f}"
+          f" and 2,000 m cap {cap_2km:.1f} >= {dhi:.1f} ->", "PASS" if ok3 else "FAIL")
 
 
 if __name__ == "__main__":
