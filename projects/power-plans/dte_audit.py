@@ -10,9 +10,16 @@ Primary sources (MPSC Case No. U-22168, consolidated with U-22057):
     - dte_pca.pdf           : MEIUC Joint Petition to Intervene (14 pp., filed 16 Oct 2026)
     - hajj_manning_supp.pdf : Supplemental Direct Testimony of C.J. Hajj & S.D. Manning + Ex. IRP A-1.9(S) (22 pp., filed 22 Oct 2026)
 
+  Cached Wave 3 U-22168 docket & outreach PDFs in workspace/agy/swarm_power_plans/dte_u22168/:
+    - irp_application_public.pdf : Redacted U-22168 Application, Att. A-C & POS (49 pp., 24 Sep 2026)
+    - exhibit_list.pdf           : Consolidated U-22168/U-22057 Exhibit List (7 pp., 22 Oct 2026)
+    - notice_of_hearing.pdf      : MPSC Notice of Hearing & Service List (9 pp., 25 Sep 2026)
+    - irp_handout.pdf            : DTE 2026 IRP 2-page Public Handout (2 pp., 2026)
+
 Usage:
   python3 -B projects/power-plans/dte_audit.py
   python3 -B projects/power-plans/dte_audit.py --verify-pdf-dir workspace/agy/power-plans/dte_2026
+  python3 -B projects/power-plans/dte_audit.py --verify-pdf-dir workspace/agy/power-plans/dte_2026 --verify-u22168-dir workspace/agy/swarm_power_plans/dte_u22168
 """
 
 import argparse
@@ -35,12 +42,44 @@ EXPECTED_PAGES = {
     "hajj_manning_supp.pdf": 22,
 }
 
-# Executive Summary p. 22 requested capital approvals ($M) and nameplate MW
+EXPECTED_U22168_SHA256 = {
+    "irp_application_public.pdf": "7a7441a39606f0d2385bb97f6938cf84c73545579e42ab56b9acf3fd411ebe10",
+    "exhibit_list.pdf": "161b741fbe64a3bb10896ec243bbe1da6e23c11cb8b8d9f9998cf00bc76870e2",
+    "notice_of_hearing.pdf": "6bee287f753b9589cbf0f17150fa9f9e8418702eff0f1af9b799620586cd2b0a",
+    "irp_handout.pdf": "f0d677188027b7de7e5955bbe6668149522d54a74b6b6cb606784ba0329f0841",
+}
+
+EXPECTED_U22168_PAGES = {
+    "irp_application_public.pdf": 49,
+    "exhibit_list.pdf": 7,
+    "notice_of_hearing.pdf": 9,
+    "irp_handout.pdf": 2,
+}
+
+EXPECTED_NDA_IRP_EXHIBITS = [
+    "IRP A-1.7",
+    "IRP A-4",
+    "IRP A-4.13",
+    "IRP A-4.14",
+    "IRP A-4.15",
+    "IRP A-4.16",
+    "IRP A-4.17",
+    "IRP A-4.20",
+    "IRP A-5 (a)-(d)",
+    "IRP A-16",
+    "IRP A-16.1",
+    "IRP A-16.2",
+    "IRP A-16.3",
+    "IRP A-17.2",
+    "IRP A-17.6",
+]
+
+# Executive Summary p. 22 (rounds CoolCurrents to $21M) & Application ¶42 / Prayer ¶M.a ($21.3M exact)
 REQUESTED_CAPEX = [
     ("Livingston County CCGT (2x1x1 7HA.03, 2031)", 1400, 3900.0),
     ("Monroe County CCGT (1x1 7HA.03, 2032)", 700, 2500.0),
     ("Michigan Power Cogeneration acq. (2030)", 138, 130.0),
-    ("CoolCurrents DR program (2028-2030)", None, 21.0),
+    ("CoolCurrents DR program (2028-2030)", None, 21.3),
 ]
 
 # Executive Summary p. 29 annual fleet CO2 (million tons, native unspecified short/metric)
@@ -110,8 +149,8 @@ def run_audit() -> None:
     assert d360 == datetime.date(2027, 9, 19)
     print(f"\n[1] Statutory Timeline (filed {filed}): 150-day update={d150} | 360-day final order={d360}")
 
-    # 2. Itemized capital pre-approvals (Exec Summary p. 22 & CON Deck p. 9)
-    print("\n[2] Itemized Capital Pre-Approvals (Exec Summary p. 22; CCS-ready only, excl. 2035 CCS retrofit):")
+    # 2. Itemized capital pre-approvals (Exec Summary p. 22, CON Deck p. 9 & Application ¶42-43)
+    print("\n[2] Itemized Capital Pre-Approvals (Application ¶42-43 exact; CCS-ready only, excl. 2035 CCS retrofit):")
     tot_capex = sum(c for _, _, c in REQUESTED_CAPEX)
     gas_capex = sum(c for name, _, c in REQUESTED_CAPEX if "CCGT" in name or "Cogen" in name)
     for name, mw, capex in REQUESTED_CAPEX:
@@ -120,10 +159,10 @@ def run_audit() -> None:
     liv_kw = 3900.0 * 1000.0 / 1400.0
     mon_kw = 2500.0 * 1000.0 / 700.0
     blend_kw = 6400.0 * 1000.0 / 2100.0
-    print(f"  Gas subtotal = ${gas_capex:,.1f}M / ${tot_capex:,.1f}M = {gas_capex / tot_capex * 100:.1f}% of itemized capex requests")
+    print(f"  Gas subtotal = ${gas_capex:,.1f}M / ${tot_capex:,.1f}M = {gas_capex / tot_capex * 100:.2f}% (~{gas_capex / tot_capex * 100:.1f}%) of itemized capex requests")
     print(f"  Blended new CCGT capex = ${blend_kw:,.0f}/kW | Monroe vs Livingston = +{(mon_kw / liv_kw - 1) * 100:.1f}% per kW (both 7HA.03, 1 vs 2 trains)")
     assert abs(gas_capex - 6530.0) < 1e-9
-    assert abs(tot_capex - 6551.0) < 1e-9
+    assert abs(tot_capex - 6551.3) < 1e-9
 
     # 3. Executive Summary internal inconsistencies & CO2 baseline reconstruction
     print("\n[3] Exec Summary Internal Consistency & '698M tons avoided' Check (pp. 2, 5, 18-25, 29, 31):")
@@ -172,6 +211,16 @@ def run_audit() -> None:
         print(f"    {res:18s}: {a:>5,d} -> {b:>5,d} MW ({b-a:+,d} MW, {pct})")
     h2_a, h2_b = SUPP_TABLE_2["H2 fueled CT"]
     assert abs((h2_b / h2_a - 1.0) * 100 - (-83.3333)) < 0.05
+
+    # 5. Wave 3 U-22168 Application, Notice of Hearing, Exhibit List & Handout cross-checks
+    vpp_app_sum = 23 + 15 + 36
+    assert vpp_app_sum == 74
+    print("\n[5] Wave 3 U-22168 Application & Exhibit List Cross-Checks:")
+    print(f"  Application ¶23-24: 2027-31 = 1.2 GW (matches Fig 10) vs 2032-36 = '6.4 GW incremental' (+{6400 - 5150:,d} MW above Fig 11's 5,150 MW)")
+    print(f"  VPP cumulative: Application ¶23-25 = 23 + ~15 + ~36 = {vpp_app_sum} MW vs Exec Summary Fig 7/12 (73 MW) vs Fig 1/Handout (75 MW)")
+    print("  Application ¶N (p. 25): cross-references 'paragraph L' (CWIP/financing) instead of ¶M (MCL 460.6t(11) preapprovals)")
+    print("  Application ¶54 / Prayer ¶Q: asserts no material 5-yr PURPA capacity need (2027-31) alongside 2030/2031 gas additions (138 + ~1,400 MW)")
+    print(f"  Exhibit List (10/22/26): 87 IRP rows (72 public, {len(EXPECTED_NDA_IRP_EXHIBITS)} NDA incl. A-16.2/16.3 CCS) + 43 REP rows (0 NDA)")
 
 
 def verify_pdfs(pdf_dir: Path) -> None:
@@ -242,13 +291,107 @@ def verify_pdfs(pdf_dir: Path) -> None:
         print(f"  TEXT OK           : {fn} ({len(needles)} needles)")
 
 
+def verify_u22168_pdfs(u_dir: Path) -> None:
+    print(f"\n=== VERIFYING WAVE 3 U-22168 PDFS IN {u_dir} ===")
+    for fn, exp_sha in EXPECTED_U22168_SHA256.items():
+        path = u_dir / fn
+        if not path.exists():
+            raise FileNotFoundError(f"Missing {path}")
+        got = sha256_file(path)
+        assert got == exp_sha, f"SHA-256 mismatch for {fn}: got {got}, expected {exp_sha}"
+        info = subprocess.check_output(["pdfinfo", str(path)], text=True, errors="replace")
+        pages = int([l for l in info.splitlines() if l.startswith("Pages:")][0].split(":")[1].strip())
+        assert pages == EXPECTED_U22168_PAGES[fn], f"Page count mismatch for {fn}: {pages} != {EXPECTED_U22168_PAGES[fn]}"
+        print(f"  SHA-256 & PAGES OK: {fn} ({pages} pp.)")
+
+    checks = {
+        "irp_application_public.pdf": [
+            "September 24, 2026",
+            "approximately 2.4 GW of contracted large load demand",
+            "Oracle America Cloud Services LLC",
+            "approximately 1.2 GW of incremental renewable energy",
+            "approximately 6.4 GW of incremental renewable energy",
+            "The Company does not request approval in this proceeding of the future CCS systems",
+            "MCL 460.1003(i)(iii)",
+            "functional equivalence",
+            "Case No. U-18419",
+            "without an allowance for funds used during construction",
+            "$21.3 million",
+            "from DTE Sustainable Generation",
+            "MCL 460.6t(15)",
+            "Case No. U-21990",
+            "Case No. U-22058",
+            "does not have a material long-term capacity need in the next five years",
+            "identified in paragraph L",
+            "Angela P. Wojtowicz",
+        ],
+        "exhibit_list.pdf": [
+            "October 22, 2026",
+            "October 1, 2026 order in Case No. U-22058",
+            "PCA Projected Revenue Requirement",
+            "Large Load Projected Revenue Requirement",
+            "Model Data Assumptions",
+            "Henry Hub Price Forecast Accuracy",
+            "Emission Projections Summary Data",
+            "CCGT Cost Comparison Table",
+            "OACS and Google Benefit Comparison",
+            "NDA Carbon Capture pre-FEED Study",
+            "NDA Carbon Capture Balance of Plant Cost Estimate",
+            "NDA DTESG",
+        ],
+        "notice_of_hearing.pdf": [
+            "September 25, 2026",
+            "Friday, October 23, 2026 at 10:00 AM",
+            "$21.3 million in projected capital costs",
+            "investments and resources identified, as proposed",
+            "does not have a material long-term need for generation capacity during the five-year planning period of 2027 through 2031",
+        ],
+        "irp_handout.pdf": [
+            "Total nameplate capacity",
+            "200 MW",
+            "75 MW",
+            "1,136 MW",
+            "Retire Belle River peaking resource",
+            "CO2 emissions fall 90% by 2035 compared with 2005 levels",
+        ],
+    }
+    raw_texts = {}
+    for fn, needles in checks.items():
+        txt = subprocess.check_output(["pdftotext", "-layout", str(u_dir / fn), "-"], stderr=subprocess.DEVNULL, text=True, errors="replace")
+        raw_texts[fn] = txt
+        norm = " ".join(txt.split())
+        for needle in needles:
+            assert needle in norm, f"Missing '{needle}' in {fn}"
+        print(f"  TEXT OK           : {fn} ({len(needles)} needles)")
+
+    # Exact programmatic exhibit count check (split on '\n' so '\f' does not distort lines)
+    ex_lines = raw_texts["exhibit_list.pdf"].split("\n")
+    irp_rows = [ln for ln in ex_lines if ln.startswith("IRP A-")]
+    nda_rows = [ln for ln in irp_rows if "  NDA " in ln]
+    nda_ids = [" ".join(ln.split("  NDA ")[0].split()) for ln in nda_rows]
+    rep_tails = [ln.split("REP A-")[1] for ln in ex_lines if "REP A-" in ln]
+    rep_nda = sum("NDA" in s for s in rep_tails)
+    assert len(irp_rows) == 87, f"Expected 87 IRP rows, got {len(irp_rows)}"
+    assert len(nda_rows) == 15, f"Expected 15 NDA IRP rows, got {len(nda_rows)}"
+    assert nda_ids == EXPECTED_NDA_IRP_EXHIBITS, f"NDA IRP list mismatch: {nda_ids}"
+    assert len(rep_tails) == 43, f"Expected 43 REP rows, got {len(rep_tails)}"
+    assert rep_nda == 0, f"Expected 0 NDA REP rows, got {rep_nda}"
+    print(f"  EXHIBITS OK       : {len(irp_rows)} IRP ({len(irp_rows) - len(nda_rows)} public, {len(nda_rows)} NDA) | {len(rep_tails)} REP ({rep_nda} NDA)")
+
+    # Handout 2005 nameplate capacity coal bar check: 62% coal, 19% gas/oil, 8% nuclear, 10% other, 1% renewables
+    assert "62%" in raw_texts["irp_handout.pdf"] and "11" in raw_texts["irp_handout.pdf"]
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--verify-pdf-dir", type=Path, help="Verify SHA-256, page counts, and text needles against local PDFs")
+    ap.add_argument("--verify-u22168-dir", type=Path, help="Verify Wave 3 U-22168 Application/Exhibit List/Notice/Handout PDFs")
     args = ap.parse_args()
     run_audit()
     if args.verify_pdf_dir:
         verify_pdfs(args.verify_pdf_dir)
+    if args.verify_u22168_dir:
+        verify_u22168_pdfs(args.verify_u22168_dir)
 
 
 if __name__ == "__main__":

@@ -11,3 +11,87 @@ index 326e82c..a42e3da 100644
      order: -1
      equations:
        - where: base_tech==transmission
+diff --git a/tests/math/cost_purchase_per_distance_test.py b/tests/math/cost_purchase_per_distance_test.py
+new file mode 100644
+index 0000000..5e06718
+--- /dev/null
++++ b/tests/math/cost_purchase_per_distance_test.py
+@@ -0,0 +1,78 @@
++"""Regression test for CALLIOPE-03: distance-only transmission purchase cost."""
++
++import pytest
++
++import calliope
++
++pytest.importorskip("highspy")
++
++
++def test_cost_purchase_per_distance_without_cost_purchase():
++    """Omitting cost_purchase must not drop cost_purchase_per_distance."""
++    data = {
++        "config": {
++            "init": {
++                "name": "test_tx_purchase_per_distance",
++                "extra_math": ["milp"],
++                "subset": {"timesteps": ["2005-01-01", "2005-01-01"]},
++            },
++            "build": {"backend": "highs"},
++            "solve": {"solver": "highs"},
++        },
++        "data_definitions": {
++            "objective_cost_weights": {
++                "data": 1,
++                "index": ["monetary"],
++                "dims": ["costs"],
++            },
++        },
++        "techs": {
++            "demand_elec": {
++                "base_tech": "demand",
++                "carrier_in": "power",
++                "sink_use_equals": {
++                    "data": [10, 10],
++                    "index": ["2005-01-01 00:00", "2005-01-01 01:00"],
++                    "dims": ["timesteps"],
++                },
++            },
++            "gen_a": {
++                "base_tech": "supply",
++                "carrier_out": "power",
++                "cost_source_use": {
++                    "data": 1,
++                    "index": ["monetary"],
++                    "dims": ["costs"],
++                },
++            },
++            "line_ab": {
++                "base_tech": "transmission",
++                "link_from": "n1",
++                "link_to": "n2",
++                "carrier_in": "power",
++                "carrier_out": "power",
++                "cap_method": "integer",
++                "flow_cap_per_unit": 20,
++                "distance": 100.0,
++                "cost_purchase_per_distance": {
++                    "data": 50.0,
++                    "index": ["monetary"],
++                    "dims": ["costs"],
++                },
++                "lifetime": 25,
++            },
++        },
++        "nodes": {
++            "n1": {"techs": {"gen_a": {}}},
++            "n2": {"techs": {"demand_elec": {}}},
++        },
++    }
++    m = calliope.read_dict(data)
++    m.build()
++    m.solve()
++    inv_purchase = (
++        float(m.results.cost_investment_purchase.sum())
++        if "cost_investment_purchase" in m.results
++        else 0.0
++    )
++    assert inv_purchase == pytest.approx(5000.0, abs=1e-6)

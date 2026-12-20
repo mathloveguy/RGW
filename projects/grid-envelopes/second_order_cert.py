@@ -20,6 +20,7 @@ Certifies:
 Usage:
   python3 second_order_cert.py            # Parts A (exact self-checks) + B (showcases) + C (200 random lines)
   python3 second_order_cert.py --grid [out.pkl] [--procs N]
+  python3 second_order_cert.py --tight-unif [out.pkl] [--procs N] [--target-hi-bps 5] [--target-lo-bps 172] [--max-dep 8]
 """
 import math
 import multiprocessing
@@ -317,6 +318,93 @@ def uniform_zero_bound_set(data, co, sgn, kb_s, Lam_s):
     return dict(C_hi=C_hi, u_lo=u_lo, u_hi=u_hi)
 
 
+def uniform_zero_bound_order3(data, co, sgn, kb_s, Lam_s):
+    """Prove exact O(k^3) bound |e_S(k)/k - u_hat3(k)| <= C3_S * k^3 for ALL k in (0, kb_s/SCALE],
+    and signed bounds d_lo <= e_S(k)/k - u_hat2(k) <= d_hi on (0, kb_s/SCALE].
+
+    Exact decomposition of f(lam) = |a1 + a2*tau + a3*tau^2 + tau^3*R3(tau)|^2
+      = A + sgn*p*lam + q*lam^2 + lam^3*T(lam),  tau = sgn*lam,
+    with s = (sgn*p*k*u + q*k^2*u^2 + T*k^3*u^3) / A = s1*k + s2*k^2 + s_ge3,
+    where s1 = sgn*p*u0/A, s2 = (p*alpha + q*u0^2)/A, and
+      u - u_hat3(k) = u0 * (-s_ge3/2 + 3*(s^2 - (s1*k)^2)/8 + r3(s)),
+      |r3(s)| <= 5 / (16 * (1 - s_max)^(7/2)) * |s|^3.
+    No higher-order k powers are dropped:
+      |s_ge3| <= (|p|*C2 + |q|*U1*(u_hi + u0_hi) + T_max*u_hi^3) / A_lo * k^3,
+      |s^2 - (s1*k)^2| <= S2 * (S1 + |s1|) * k^3,
+      S2 = (|p|*U1 + |q|*u_hi^2 + T_max*u_hi^3*kb) / A_lo.
+    """
+    z2 = uniform_zero_bound_set(data, co, sgn, kb_s, Lam_s)
+    if z2 is None:
+        return None
+    A_lo, c_lo = co['A_lo'], co['c_lo']
+    p_lo, p_hi = (co['p_lo'], co['p_hi']) if sgn > 0 else (-co['p_hi'], -co['p_lo'])
+    p_abs = max(abs(p_lo), abs(p_hi))
+    u0_hi = co['u0_hi']
+    L_s = min(Lam_s, H.div_up(kb_s * u0_hi * 13, 10 * SCALE))
+    if L_s >= data['T_lo'] or L_s <= 0:
+        return None
+    G2_s = H.rem_tail_hi(data, 2, L_s)
+    a1, a2, a3 = data['ws'][0], data['ws'][1], data['ws'][2]
+    a1_hi, a2_hi, a3_hi = data['m_hi'][0], data['m_hi'][1], data['m_hi'][2]
+    a2sq_lo = H.div_dn(H.d_mag_lo(a2) ** 2, SCALE)
+    a2sq_hi = H.div_up(a2_hi * a2_hi, SCALE)
+    cross2_hi = 2 * H.div_up((a1_hi + H.div_up(L_s * a2_hi, SCALE)) * G2_s, SCALE)
+    L2_hi = H.div_up(L_s * L_s, SCALE)
+    L2G2_hi = H.div_up(L2_hi * H.div_up(G2_s * G2_s, SCALE), SCALE)
+    Q_lo, Q_hi = a2sq_lo - cross2_hi, a2sq_hi + cross2_hi + L2G2_hi
+    pL_lo = H.div_dn(p_lo * L_s, SCALE) if p_lo < 0 else 0
+    pL_hi = H.div_up(p_hi * L_s, SCALE) if p_hi > 0 else 0
+    QL2_lo = H.div_dn(Q_lo * L2_hi, SCALE) if Q_lo < 0 else 0
+    QL2_hi = H.div_up(Q_hi * L2_hi, SCALE) if Q_hi > 0 else 0
+    f_lo, f_hi = A_lo + pL_lo + QL2_lo, co['A_hi'] + pL_hi + QL2_hi
+    if f_lo <= 0:
+        return None
+    sf_lo, sf_hi = math.isqrt(f_lo * SCALE), H.isqrt_up(f_hi * SCALE)
+    if H.div_dn(L_s * sf_lo, SCALE) <= kb_s:
+        return None
+    u_lo, u_hi = H.div_dn(SCALE * SCALE, sf_hi), H.div_up(SCALE * SCALE, sf_lo)
+    Q_abs = max(abs(Q_lo), abs(Q_hi))
+    S1_hi = H.div_up((H.div_up(p_abs * u_hi, SCALE) + H.div_up(kb_s * H.div_up(H.div_up(u_hi * u_hi, SCALE) * Q_abs, SCALE), SCALE)) * SCALE, A_lo)
+    s_max = H.div_up(S1_hi * kb_s, SCALE)
+    if s_max >= (SCALE >> 1):
+        return None
+    s1m_lo = math.isqrt((SCALE - s_max) * SCALE)
+    U1_hi = H.div_up(S1_hi * (SCALE ** 3), 2 * c_lo * s1m_lo * (SCALE - s_max))
+    C2_hi = z2['C_hi']
+    # Order-3 polynomial coefficients q and tail bound T_max on [0, L_s]
+    r13_lo, r13_hi = H.d_re_conj_dot(a1, a3)
+    q_lo, q_hi = a2sq_lo + 2 * r13_lo, a2sq_hi + 2 * r13_hi
+    q_abs = max(abs(q_lo), abs(q_hi))
+    r23_lo, r23_hi = H.d_re_conj_dot(a2, a3)
+    r23_abs = max(abs(r23_lo), abs(r23_hi))
+    G3_s = H.rem_tail_hi(data, 3, L_s)
+    L3_hi = H.div_up(L2_hi * L_s, SCALE)
+    poly_mag = a1_hi + H.div_up(L_s * a2_hi, SCALE) + H.div_up(L2_hi * a3_hi, SCALE)
+    a3sqL_hi = H.div_up(L_s * H.div_up(a3_hi * a3_hi, SCALE), SCALE)
+    T_max = 2 * r23_abs + a3sqL_hi + 2 * H.div_up(poly_mag * G3_s, SCALE) + H.div_up(L3_hi * H.div_up(G3_s * G3_s, SCALE), SCALE)
+    s1_abs = H.div_up(p_abs * u0_hi, A_lo)
+    u2_hi = H.div_up(u_hi * u_hi, SCALE)
+    u3_hi = H.div_up(u2_hi * u_hi, SCALE)
+    s3_num = H.div_up(p_abs * C2_hi, SCALE) + H.div_up(q_abs * H.div_up(U1_hi * (u_hi + u0_hi), SCALE), SCALE) + H.div_up(T_max * u3_hi, SCALE)
+    S3_hi = H.div_up(s3_num * SCALE, A_lo)
+    s2_num = H.div_up(p_abs * U1_hi, SCALE) + H.div_up(q_abs * u2_hi, SCALE) + H.div_up(T_max * H.div_up(u3_hi * kb_s, SCALE), SCALE)
+    S2_hi = H.div_up(s2_num * SCALE, A_lo)
+    one_m_s = SCALE - s_max
+    one_m_s3 = H.div_dn(H.div_dn(one_m_s * one_m_s, SCALE) * one_m_s, SCALE)
+    R3_hi = H.div_up(5 * (SCALE ** 2), 16 * H.div_dn(one_m_s3 * s1m_lo, SCALE))
+    t1 = H.div_up(S3_hi, 2)
+    t2 = H.div_up(3 * S2_hi * (S1_hi + s1_abs), 8 * SCALE)
+    S1_3 = H.div_up(H.div_up(S1_hi * S1_hi, SCALE) * S1_hi, SCALE)
+    t3 = H.div_up(R3_hi * S1_3, SCALE)
+    C3_hi = H.div_up((t1 + t2 + t3) * SCALE, c_lo)
+    kb2_s = H.div_up(kb_s * kb_s, SCALE)
+    kb3_s = H.div_up(kb2_s * kb_s, SCALE)
+    c3k3 = H.div_up(C3_hi * kb3_s, SCALE)
+    d_lo = min(0, H.div_dn(co['be_lo'] * kb2_s, SCALE)) - c3k3
+    d_hi = max(0, H.div_up(co['be_hi'] * kb2_s, SCALE)) + c3k3
+    return dict(C3_hi=C3_hi, C2_hi=C2_hi, u_lo=u_lo, u_hi=u_hi, d_lo=d_lo, d_hi=d_hi)
+
+
 def uhat2_guard_interval(co, sgn, ka_s, kb_s):
     """Scaled (lo, hi) for the guarded 2nd-order formula:
       u_hat2^guard(k) = u0 + sgn*k*alpha  if |k*alpha| < u0/2,  else u0.
@@ -550,8 +638,247 @@ def cert_line_dir(idx, sgn, do_uniform=True):
     return out
 
 
+def delta_mvt_rel_bound(data, co, sgn, ka_s, kb_s, e_lo, e_hi, Lam_s, it_bis=18):
+    """Exact MVT slope-cancellation bound on u_hat2(S, k) / u_S(k) - 1 over ALL k in [ka_s, kb_s].
+    Cancels the linear slope sgn*alpha identically using delta_S(k) = u_S(k) - u_hat2(S, k):
+      u_S'(k) = -f'(e_S) / (f(e_S) * (2 f(e_S) + e_S f'(e_S))),  where f(lam) = |w_S(sgn*lam)/lam|^2.
+    Requires 2 f(lam) + lam f'(lam) > 0 on [e_lo, e_hi] (guarantees F(lam)=lam*sqrt(f(lam)) strictly
+    increasing and differentiable on [e_lo, e_hi]). Returns (r_lo, r_hi) scaled, or None.
+    """
+    ws, Bw_hi, T_lo, m_hi = data['ws'], data['Bw_hi'], data['T_lo'], data['m_hi']
+    if e_hi >= T_lo or e_lo < 0 or e_lo > e_hi:
+        return None
+    # Bound f(lam) and f'(lam) on [e_lo, e_hi]
+    gd = H.poly_eval_interval(ws, Bw_hi, T_lo, m_hi, sgn, e_lo, e_hi)
+    glo, ghi = H.d_mag_lo(gd), H.d_mag_hi(gd)
+    if glo <= 0:
+        return None
+    f_lo = H.div_dn(glo * glo, SCALE)
+    f_hi = H.div_up(ghi * ghi, SCALE)
+    fp_lo, fp_hi = H.deriv_abs2_div_lam2_interval(data, sgn, e_lo, e_hi)
+    # 2 f + lam f' > 0 on [e_lo, e_hi]
+    efp_lo = H.div_dn(e_hi * fp_lo, SCALE) if fp_lo < 0 else H.div_dn(e_lo * fp_lo, SCALE)
+    den_in_lo = 2 * f_lo + efp_lo
+    if den_in_lo <= 0:
+        return None
+    efp_hi = H.div_up(e_hi * fp_hi, SCALE) if fp_hi >= 0 else H.div_up(e_lo * fp_hi, SCALE)
+    den_in_hi = 2 * f_hi + efp_hi
+    den_lo = H.div_dn(f_lo * den_in_lo, SCALE)
+    den_hi = H.div_up(f_hi * den_in_hi, SCALE)
+    if den_lo <= 0:
+        return None
+    # u_S'(k) = -f' / (f * (2f + e f')) in [up_lo, up_hi]
+    n_lo, n_hi = -fp_hi, -fp_lo
+    up_lo = H.div_dn(n_lo * SCALE, den_hi if n_lo >= 0 else den_lo)
+    up_hi = H.div_up(n_hi * SCALE, den_lo if n_hi >= 0 else den_hi)
+    al_lo, al_hi = (co['al_lo'], co['al_hi']) if sgn > 0 else (-co['al_hi'], -co['al_lo'])
+    dp_lo = up_lo - al_hi
+    dp_hi = up_hi - al_lo
+    dp_abs = max(abs(dp_lo), abs(dp_hi))
+    # Evaluate delta_S(km) at midpoint km
+    km_s = (ka_s + kb_s) >> 1
+    h_s = max(km_s - ka_s, kb_s - km_s)
+    bm = certify_first_root_bracket(data, sgn, km_s, Lam_s, it_bis=it_bis)
+    if bm is None or not (e_lo <= bm[0] and bm[1] <= e_hi):
+        return None
+    um = u_from_e_bracket(data, sgn, bm[0], bm[1])
+    if um is None:
+        return None
+    h2m_lo, h2m_hi = uhat2_interval(co, sgn, km_s, km_s)
+    dm_lo = um[0] - h2m_hi
+    dm_hi = um[1] - h2m_lo
+    mvt_err = H.div_up(dp_abs * h_s, SCALE)
+    d_lo = dm_lo - mvt_err
+    d_hi = dm_hi + mvt_err
+    # u_S(k) in [1/ghi, 1/glo] on [ka_s, kb_s]
+    u_lo = H.div_dn(SCALE * SCALE, ghi)
+    u_hi = H.div_up(SCALE * SCALE, glo)
+    num_lo, num_hi = -d_hi, -d_lo
+    r_lo = H.div_dn(num_lo * SCALE, u_hi if num_lo >= 0 else u_lo)
+    r_hi = H.div_up(num_hi * SCALE, u_lo if num_hi >= 0 else u_hi)
+    return (r_lo, r_hi)
+
+
+def cert_line_dir_tight_unif(idx, sgn, target_hi_bps=5, target_lo_bps=172, max_dep=6):
+    """Tightened uniform-in-k certification of E_so^guard/E* - 1 over ALL k in (0, K1].
+    Uses exact order-3 remainder cancellation (uniform_zero_bound_order3) near k = 0
+    and exact MVT slope-cancellation (delta_mvt_rel_bound) on [kb, K1].
+    """
+    Rm = R.rational_matrix(R.rows[idx]['Zh'])
+    D = R.Data(Rm)
+    Zf = R.as_float(D.R)
+    Zd = H.zh_to_idisc(Rm)
+    data = {S: H.ray_taylor_data(Zd, S, N=N_SERIES, Rp_num=RP_NUM, Rp_den=RP_DEN) for S in SETS}
+    co = {S: set_coeffs(data[S]) for S in SETS}
+    if any(c is None for c in co.values()):
+        return dict(ok=False, why='c_S=0')
+    Sst = max(SETS, key=lambda S: co[S]['c_lo'])
+    Lam_f = R.ray_limit(Zf, Sst, sgn, float(K1), hi=0.06) * 1.003
+    if sgn < 0:
+        Lam_f = max(Lam_f, float(K1) / (co[Sst]['c_lo'] / SCALE) * 1.003)
+    Lam = F(math.ceil(Lam_f * 1e8), 10 ** 8)
+    th = R.theorem_split(D, Lam, sgn, 240)
+    if th is None or th['rmax'] > RCAP:
+        return dict(ok=False, why="Theorem A'")
+    Lam_s = H.q_dn(Lam)
+    if any(Lam_s >= data[S]['T_lo'] for S in SETS):
+        return dict(ok=False, why='Lam>=T')
+    K1_s = H.q_up(K1)
+    tgt_hi = H.div_up(target_hi_bps * SCALE, 10000)
+    tgt_lo = H.div_up(target_lo_bps * SCALE, 10000)
+
+    # (a) Choose smallest power-of-two fraction kb = K1 / 2^m in {4, 8, 16, 32} where order-3 bound meets target
+    chosen = None
+    kb_used = None
+    for div in (4, 8, 16, 32):
+        kb_s = H.div_up(K1_s, div)
+        z_st = uniform_zero_bound_order3(data[Sst], co[Sst], sgn, kb_s, Lam_s)
+        if z_st is None:
+            continue
+        u2g_z = {S: uhat2_guard_interval(co[S], sgn, 0, kb_s) for S in SETS}
+        if u2g_z[Sst][2]:
+            continue
+        zinfo = {Sst: z_st}
+        u_st_hi_z = min(z_st['u_hi'], u2g_z[Sst][1] + z_st['d_hi'])
+        E_ub_z = min(Lam_s, H.div_up(kb_s * u_st_hi_z, SCALE))
+        w_min_st = H.div_dn(SCALE * SCALE, u_st_hi_z)
+        comp_z = [Sst]
+        ok_z = True
+        for S in SETS:
+            if S == Sst:
+                continue
+            wd = H.poly_eval_interval(data[S]['ws'], data[S]['Bw_hi'], data[S]['T_lo'], data[S]['m_hi'], sgn, 0, E_ub_z)
+            if H.d_mag_hi(wd) < w_min_st and u2g_z[S][0] > u2g_z[Sst][1]:
+                continue
+            zi = uniform_zero_bound_order3(data[S], co[S], sgn, kb_s, Lam_s)
+            if zi is None or u2g_z[S][2]:
+                ok_z = False
+                break
+            zinfo[S] = zi
+            comp_z.append(S)
+        if not ok_z:
+            continue
+        zlo, zhi = SCALE, -SCALE
+        for S in comp_z:
+            zi = zinfo[S]
+            # u_hat2 / u - 1 = -(u - u_hat2) / u in [-d_hi / u_lo, -d_lo / u_lo] (since d_lo <= 0 <= d_hi)
+            rlo_s = -H.div_up(zi['d_hi'] * SCALE, zi['u_lo'])
+            rhi_s = -H.div_dn(zi['d_lo'] * SCALE, zi['u_lo'])
+            zlo = min(zlo, rlo_s)
+            zhi = max(zhi, rhi_s)
+        chosen = (zlo, zhi)
+        kb_used = kb_s
+        if (zhi <= tgt_hi and zlo >= -tgt_lo) or div == 32:
+            break
+    if chosen is None:
+        return dict(ok=False, why='uniform order-3 zero bound failed')
+    unif_lo, unif_hi = chosen
+
+    # (b) Adaptive cover of [kb_used, K1]
+    cuts = [kb_used]
+    for m in (4, 2, 1):
+        c_pt = K1_s if m == 1 else H.div_up(K1_s, m)
+        if c_pt > cuts[-1]:
+            cuts.append(c_pt)
+    if cuts[-1] < K1_s:
+        cuts.append(K1_s)
+    stack = [(cuts[m], cuts[m + 1], 0) for m in range(len(cuts) - 1)]
+    splits = 0
+    while stack:
+        ka_s, kb_s, dep = stack.pop()
+        it_bis = 10 if dep < 3 else 14
+        u2g = {S: uhat2_guard_interval(co[S], sgn, ka_s, kb_s) for S in SETS}
+        Eso_lo = min(u2g[S][0] for S in SETS)
+        Eso_hi = min(u2g[S][1] for S in SETS)
+        b_st_a = certify_first_root_bracket(data[Sst], sgn, ka_s, Lam_s, it_bis=it_bis)
+        b_st_b = certify_first_root_bracket(data[Sst], sgn, kb_s, Lam_s, it_bis=it_bis)
+        if b_st_a is None or b_st_b is None:
+            return dict(ok=False, why='unif bracket Sst')
+        u_st = u_from_e_bracket(data[Sst], sgn, b_st_a[0], b_st_b[1])
+        if u_st is None:
+            return dict(ok=False, why='unif u_st')
+        u_lo_map, u_hi_map = {Sst: u_st[0]}, {Sst: u_st[1]}
+        e_map = {Sst: (b_st_a[0], b_st_b[1])}
+        comp = [Sst]
+        need_split = False
+        for S in SETS:
+            if S == Sst:
+                continue
+            if clear_up_to(data[S], sgn, ka_s, min(Lam_s, b_st_b[1])):
+                continue
+            ba = certify_first_root_bracket(data[S], sgn, ka_s, Lam_s, it_bis=it_bis)
+            if ba is None:
+                if dep < max_dep:
+                    need_split = True
+                    break
+                return dict(ok=False, why='unif bracket ' + str(S))
+            e_hi_eff = b_st_b[1]
+            if ba[0] > e_hi_eff:
+                continue
+            uS = u_from_e_bracket(data[S], sgn, ba[0], e_hi_eff)
+            if uS is None:
+                return dict(ok=False, why='unif uS')
+            u_lo_map[S] = uS[0]
+            e_map[S] = (ba[0], e_hi_eff)
+            bb = certify_first_root_bracket(data[S], sgn, kb_s, Lam_s, it_bis=it_bis)
+            if bb is not None:
+                uS2 = u_from_e_bracket(data[S], sgn, ba[0], bb[1])
+                if uS2 is not None:
+                    u_lo_map[S], u_hi_map[S] = uS2
+                    e_map[S] = (ba[0], bb[1])
+            comp.append(S)
+        if need_split:
+            km = (ka_s + kb_s) >> 1
+            if km <= ka_s or km >= kb_s:
+                return dict(ok=False, why='unif split exhausted')
+            splits += 1
+            stack.append((ka_s, km, dep + 1))
+            stack.append((km, kb_s, dep + 1))
+            continue
+        if any(u2g[S][2] for S in comp):
+            return dict(ok=False, why='unif comp guard hit')
+        Estar_lo = min(u_lo_map[S] for S in comp)
+        Estar_hi = min(u_hi_map.values())
+        win_so = [S for S in SETS if u2g[S][0] <= Eso_hi]
+        win_st = [S for S in comp if u_lo_map[S] <= Estar_hi]
+        if any(u2g[S][2] for S in win_so):
+            return dict(ok=False, why='unif win_so guard hit')
+        r_lo, r_hi = ratio_bracket(Eso_lo, Eso_hi, Estar_lo, Estar_hi)
+        delta_rel = {}
+        for S in set(win_so) | set(win_st):
+            if S in e_map and S in u_hi_map:
+                dr = delta_mvt_rel_bound(data[S], co[S], sgn, ka_s, kb_s, e_map[S][0], e_map[S][1], Lam_s, it_bis=max(it_bis, 18))
+                if dr is not None:
+                    delta_rel[S] = dr
+        if all(S in u_hi_map for S in win_so):
+            r_lo = max(r_lo, min(H.div_dn(u2g[S][0] * SCALE, u_hi_map[S]) - SCALE for S in win_so))
+        if all(S in delta_rel for S in win_so):
+            r_lo = max(r_lo, min(delta_rel[S][0] for S in win_so))
+        if all(S in u2g for S in win_st):
+            r_hi = min(r_hi, max(H.div_up(u2g[S][1] * SCALE, u_lo_map[S]) - SCALE for S in win_st))
+        if all(S in delta_rel for S in win_st):
+            r_hi = min(r_hi, max(delta_rel[S][1] for S in win_st))
+        if r_lo > r_hi:
+            return dict(ok=False, why='unif empty ratio')
+        if dep < max_dep and ((r_hi > tgt_hi and r_hi > unif_hi) or (r_lo < -tgt_lo and r_lo < unif_lo)):
+            km = (ka_s + kb_s) >> 1
+            if km > ka_s and km < kb_s:
+                splits += 1
+                stack.append((ka_s, km, dep + 1))
+                stack.append((km, kb_s, dep + 1))
+                continue
+        unif_lo = min(unif_lo, r_lo)
+        unif_hi = max(unif_hi, r_hi)
+    return dict(ok=True, Sst=Sst, n=th['n'], unif=(unif_lo, unif_hi), kb_used=kb_used, splits=splits)
+
+
 def grid_worker(idx):
     return idx, {sgn: cert_line_dir(idx, sgn, do_uniform=True) for sgn in (1, -1)}
+
+
+def tight_unif_worker(task):
+    idx, hi_bps, lo_bps, max_dep = task
+    return idx, {sgn: cert_line_dir_tight_unif(idx, sgn, hi_bps, lo_bps, max_dep) for sgn in (1, -1)}
 
 
 def float_check_line(idx):
@@ -694,6 +1021,58 @@ def parts():
 
 
 def main():
+    if '--tight-unif' in sys.argv:
+        ai = sys.argv.index('--tight-unif')
+        out_path = sys.argv[ai + 1] if ai + 1 < len(sys.argv) and not sys.argv[ai + 1].startswith('--') else None
+        nproc = int(sys.argv[sys.argv.index('--procs') + 1]) if '--procs' in sys.argv else 4
+        hi_bps = int(sys.argv[sys.argv.index('--target-hi-bps') + 1]) if '--target-hi-bps' in sys.argv else 5
+        lo_bps = int(sys.argv[sys.argv.index('--target-lo-bps') + 1]) if '--target-lo-bps' in sys.argv else 172
+        max_dep = int(sys.argv[sys.argv.index('--max-dep') + 1]) if '--max-dep' in sys.argv else 8
+        t1 = time.time()
+        print("Running tightened uniform-in-k grid (%d lines, %d dirs; target=[-%dbps, +%dbps], max_dep=%d) on %d procs..." % (
+            len(R.rows), 2 * len(R.rows), lo_bps, hi_bps, max_dep, nproc), flush=True)
+        tasks = [(i, hi_bps, lo_bps, max_dep) for i in range(len(R.rows))]
+        res = {}
+        with multiprocessing.Pool(nproc) as pool:
+            for k, (idx, val) in enumerate(pool.imap_unordered(tight_unif_worker, tasks, chunksize=25), 1):
+                res[idx] = val
+                if k % 5000 == 0 or k == len(R.rows):
+                    print("  progress: %d / %d (%.1f s)" % (k, len(R.rows), time.time() - t1), flush=True)
+        idxs = list(range(len(R.rows)))
+        nd = 2 * len(idxs)
+        ok_n = sum(1 for i in idxs for sgn in (1, -1) if res[i][sgn]['ok'])
+        fails = [(i, sgn, res[i][sgn].get('why')) for i in idxs for sgn in (1, -1) if not res[i][sgn]['ok']]
+        check("U1 all %d line-directions certified (order-3 tightened uniform B<=1 V, 220-240 V)" % nd,
+              ok_n == nd, "%d/%d; fails=%s" % (ok_n, nd, fails[:10]))
+        if ok_n == nd:
+            print("\n--- Certified TIGHTENED UNIFORM E_so^guard / E* - 1 over ALL B <= 1 V and s in [220, 240] V ---")
+            for sgn in (1, -1):
+                dn = "exports" if sgn > 0 else "imports"
+                ulo, iulo = min((res[i][sgn]['unif'][0], i) for i in idxs)
+                uhi, iuhi = max((res[i][sgn]['unif'][1], i) for i in idxs)
+                print("  %s: [%s%% (L%d), %s%% (L%d)]" % (
+                    dn, H.dec_dn(ulo * 100, 4), iulo, H.dec_up(uhi * 100, 4), iuhi))
+            max_over = max(res[i][sgn]['unif'][1] for i in idxs for sgn in (1, -1))
+            max_under = min(res[i][sgn]['unif'][0] for i in idxs for sgn in (1, -1))
+            tot_splits = sum(res[i][sgn]['splits'] for i in idxs for sgn in (1, -1))
+            kb_dist = {}
+            for i in idxs:
+                for sgn in (1, -1):
+                    d_lbl = "K1/%d" % round(H.q_up(K1) / res[i][sgn]['kb_used'])
+                    kb_dist[d_lbl] = kb_dist.get(d_lbl, 0) + 1
+            print("  Worst bounds: [%s%%, +%s%%]; total splits=%d; kb_used=%s" % (
+                H.dec_dn(max_under * 100, 5), H.dec_up(max_over * 100, 5), tot_splits, sorted(kb_dist.items())))
+            ns = {}
+            for i in idxs:
+                for sgn in (1, -1):
+                    ns[res[i][sgn]['n']] = ns.get(res[i][sgn]['n'], 0) + 1
+            print("  Theorem A' partitions:", sorted(ns.items()))
+        if out_path:
+            with open(out_path, 'wb') as f:
+                pickle.dump(res, f)
+            print("Saved results to %s" % out_path, flush=True)
+        print("Total elapsed: %.1f s" % (time.time() - T0), flush=True)
+        sys.exit(0 if all(RESULTS) else 1)
     if '--grid' in sys.argv:
         ai = sys.argv.index('--grid')
         out_path = sys.argv[ai + 1] if ai + 1 < len(sys.argv) and not sys.argv[ai + 1].startswith('--') else None

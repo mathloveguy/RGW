@@ -658,6 +658,59 @@ def main():
                 f"net@$3=${xn['g100_net']:6.2f}"
             )
 
+    # 4B. IEA Regional Gas-Price & Discount-Rate Sensitivity (using cached regionGasPricesFactors.csv)
+    rgp_csv = d / "iea" / "regionGasPricesFactors.csv"
+    if rgp_csv.exists():
+        print("\n=== 4B. IEA O&G Gas-Price ($1-$6/MMBtu wellhead) & Discount-Rate (3/7/12%) Sensitivity (AR6 Fossil 29.8) ===")
+        print("  -- Regional wellhead deductions from cached regionGasPricesFactors.csv (eff_price = max(0, (1+factor)*hub + fixed_red)) --")
+        tiers = defaultdict(list)
+        with open(rgp_csv, encoding="utf-8") as f:
+            for row in csv.DictReader(f, delimiter=";"):
+                fac = float(row["factor"])
+                fred = float(row["fixed_red"])
+                tiers[(fac, fred)].append(row["regions_name"])
+        for (fac, fred), regs in sorted(tiers.items(), key=lambda x: -x[0][1]):
+            ex_hub = (3.0 - fred) / (1.0 + fac) if (1.0 + fac) > 0 else 0.0
+            print(f"    factor={fac:+.2f}, fixed_red={fred:+.1f} $/MMBtu (hub needed for $3 wellhead: ${ex_hub:.2f}) | {len(regs):2d} regions e.g. {', '.join(regs[:4])}")
+
+        print("  -- Net $/tCO2e100 at 8% DR across wellhead gas prices $0/$1/$2/$3/$4/$6/MMBtu (+ break-even & 3/7/12% gross) --")
+        sel_rt = [
+            "Improve flaring-Portable",
+            "Replace Pneumatic Chemical Injection Pumps with Electric Pumps",
+            "Blowdown Capture (per Compressor)",
+            "Install Vapor Recovery Units",
+            "Replace with Instrument Air Systems",
+            "Wet Seal Retrofit to Dry Seal Compressor",
+            "Install flare monitoring device",
+            "Install Vapor Recovery Units - challenging settings",
+        ]
+        sel_ld = [
+            "Quarterly LDAR (Conventional)",
+            "Quarterly LDAR (Downstream)",
+            "Continuous LDAR (Conventional)",
+            "Continuous LDAR (Downstream)",
+        ]
+        prices = (0.0, 1.0, 2.0, 3.0, 4.0, 6.0)
+        by_p = {}
+        for gp in prices:
+            rg, lg, _ = iea_og_unit_costs(d / "iea", r=0.08, gas_price_mmbtu=gp)
+            by_p[gp] = {x["name"]: x for x in rg + lg}
+        by_r = {}
+        for dr in (0.03, 0.07, 0.12):
+            rg, lg, _ = iea_og_unit_costs(d / "iea", r=dr, gas_price_mmbtu=0.0)
+            by_r[dr] = {x["name"]: x for x in rg + lg}
+        for nm in sel_rt + sel_ld:
+            vals = [by_p[gp][nm]["g100_net"] for gp in prices]
+            g3, g7, g12 = (by_r[dr][nm]["g100_gross"] for dr in (0.03, 0.07, 0.12))
+            sal = by_p[0.0][nm]["sal"]
+            if sal:
+                slope = (by_p[1.0][nm]["g100_net"] - by_p[0.0][nm]["g100_net"])
+                be_str = f"${-by_p[0.0][nm]['g100_net']/slope:.2f}" if slope < 0 else "n/a"
+            else:
+                be_str = "not salable"
+            v_str = " / ".join(f"{v:6.2f}" for v in vals)
+            print(f"    {nm[:42]:42s} | net($0..$6): {v_str} | BE={be_str:>11s} | gross(3/7/12%): {g3:5.2f}/{g7:5.2f}/{g12:5.2f}")
+
     # 5. EPA NSPS OOOOb / EG OOOOc Final Rule RIA (EPA-452/R-23-013, Tables 2-9 & 2-11)
     print("\n=== 5. EPA NSPS OOOOb / EG OOOOc Final Rule RIA Portfolio Benchmark (2019 USD, 7% DR, AR5=28 -> AR6 Fossil) ===")
     m19_25 = cpi_mult(2019, 2025)

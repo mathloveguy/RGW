@@ -100,7 +100,7 @@ IRPS = [
         "native_co2": "mixed (short/metric)",
         "gas_skew_b": (12.124, 8.808),
         "gas_skew_ratio": 1.38,
-        "co2_price": "Non-internalized ECON-7; IWG 3% Avg $71.16->$52.12/metric t PV",
+        "co2_price": "IWG 3% Avg $71.16->$52.12/metric t PV; ECON-7",
         "co2_price_2046_metric": 55.49,  # 2046 IWG 3% Avg 2027$ discounted (Table G-1)
         "ll_delta": "Base Minus: -$39.90B (20-yr) / -$48.79B (24-yr); 64% of 2046 sales",
         "abate_label": "Low Carbon vs Obsidian (2027-50; 3% SCC = 91.1%)",
@@ -114,12 +114,12 @@ IRPS = [
         "docket": "MPSC U-22168 (w/ U-22057)",
         "key_date": "2027-02-04 (testimony)",
         "native_co2": "tons (unspec.)",
-        "gas_skew_b": None,  # Not in cached public summary/CON/supplemental PDFs
+        "gas_skew_b": None,  # A-2.3/A-2.4/A-3/A-10/A-15 public on MPSC SPA, not retrieved; A-16.2/16.3 CCS NDA
         "gas_skew_ratio": None,
-        "co2_price": "Not disclosed in cached summary/CON PDFs (MI 2035/2040 CES)",
+        "co2_price": "Not in retrieved filings (A-3/A-15 SPA-unindexed; MI 2035/2040 CES)",
         "co2_price_2046_metric": None,
-        "ll_delta": "2.4 GW new load; Google ZRC/R12 ext cuts H2 CT -83.3% (-1,165 MW)",
-        "abate_label": "n/a (no NPVRR in cached PDFs)",
+        "ll_delta": "2.4 GW OACS+Google; Google ZRC/R12 ext cuts H2 CT -83.3% (-1,165 MW)",
+        "abate_label": "n/a (A-2.3/A-2.4 SPA-unindexed; $6,530M/$6,551.3M=99.7% gas)",
         "abate_raw_short": None,
         "abate_raw_metric": None,
         "abate_pv_metric": None,

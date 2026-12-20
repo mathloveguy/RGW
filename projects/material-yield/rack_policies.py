@@ -374,6 +374,7 @@ def verify_plate(
                 strips.append((cur, pos))
                 cur = pos + kerf
             strips.append((cur, hi_b))
+            by_strip: dict[tuple[int, int], list[tuple[int, int, PlacedPanel]]] = {}
             for p in pl.panels:
                 pu0, pu1 = (p.x0, p.x1) if ax == "v" else (p.y0, p.y1)
                 pv0, pv1 = (p.y0, p.y1) if ax == "v" else (p.x0, p.x1)
@@ -384,6 +385,19 @@ def verify_plate(
                 for gap in (pu0 - su0, su1 - pu1, pv0 - d_lo, d_hi - pv1):
                     assert gap == 0 or gap >= tk, (
                         f"Min-trim violation on plate {pl.plate_id}: gap={gap} < {tk} for {p} in strip {(su0, su1)}"
+                    )
+                by_strip.setdefault((su0, su1), []).append((pv0, pv1, p))
+            # Enforce intra-shelf consecutive-panel minimum positive trim (or exact shared kerf)
+            sep_min = min_trim + 2 * kerf
+            for st_key, items in by_strip.items():
+                if len(items) < 2:
+                    continue
+                items.sort(key=lambda t: (t[0], t[1]))
+                for (a0, a1, pa), (b0, b1, pb) in zip(items, items[1:]):
+                    gap = b0 - a1
+                    assert gap == kerf or gap >= sep_min, (
+                        f"Intra-shelf min-trim violation on plate {pl.plate_id} strip {st_key}: "
+                        f"gap={gap} (expected {kerf} or >={sep_min}) between {pa} and {pb}"
                     )
 
 

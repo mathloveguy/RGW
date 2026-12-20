@@ -10,3 +10,37 @@ index 9d62664..729aade 100644
          tilt_angle,
          ref_tilt,
          cosine_loss_exponent_tilt,
+diff --git a/tests/rotor_velocity_unit_test.py b/tests/rotor_velocity_unit_test.py
+index ab6250e..46a8d2c 100644
+--- a/tests/rotor_velocity_unit_test.py
++++ b/tests/rotor_velocity_unit_test.py
+@@ -6,6 +6,7 @@ from floris.core.rotor_velocity import (
+     compute_tilt_angles_for_floating_turbines,
+     compute_tilt_angles_for_floating_turbines_map,
+     cubic_cubature,
++    rotor_effective_velocity,
+     rotor_velocity_air_density_correction,
+     rotor_velocity_tilt_cosine_correction,
+     rotor_velocity_yaw_cosine_correction,
+@@ -278,3 +279,21 @@ def test_cubic_cubature():
+ 
+     # Check if the result matches the expected output
+     np.testing.assert_allclose(result, expected_output)
++
++
++def test_rotor_effective_velocity():
++    vel = np.array([[[[4.0, 6.0, 8.0], [4.0, 6.0, 8.0], [4.0, 6.0, 8.0]]]])
++    out = rotor_effective_velocity(
++        1.225,
++        1.225,
++        vel,
++        np.zeros((1, 1)),
++        np.full((1, 1), 5.0),
++        np.full((1, 1), 5.0),
++        np.full((1, 1), 1.88),
++        np.full((1, 1), 1.88),
++        None,
++        np.zeros((1, 1), dtype=bool),
++        np.array([["nrel_5MW"]]),
++    )
++    np.testing.assert_allclose(out, [[np.cbrt(np.mean(vel**3))]], rtol=1e-6)

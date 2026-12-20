@@ -15,3 +15,24 @@ index e666eed..5214ae3 100644
  
          lost_production = rdtools.energy_from_power(self.loss_total)
          df = pd.DataFrame({
+diff --git a/rdtools/test/availability_test.py b/rdtools/test/availability_test.py
+index d022752..3e28209 100644
+--- a/rdtools/test/availability_test.py
++++ b/rdtools/test/availability_test.py
+@@ -373,3 +373,16 @@ def test_availability_analysis_doublecount_loss(availability_analysis_object):
+     match = 'Loss detected simultaneously at both system and subsystem levels.'
+     with pytest.warns(UserWarning, match=match):
+         availability_analysis_object._combine_losses()
++
++
++def test__combine_losses_rollup_keeps_first_interval():
++    # Right-labeled cumulative meter must diff from prior period's last reading.
++    times = pd.date_range('2019-01-01 00:00', '2019-03-31 23:00', freq='D')
++    p = pd.Series(100.0, index=times)
++    e = p.cumsum() * 24.0
++    inv = pd.DataFrame({'inv1': p})
++
++    aa = AvailabilityAnalysis(p, inv, e, p)
++    aa.run(rollup_period='ME')
++    actual = aa.results['actual_production'].values
++    np.testing.assert_allclose(actual, [72000.0, 67200.0, 74400.0], atol=1e-6)

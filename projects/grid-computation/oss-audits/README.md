@@ -8,12 +8,12 @@ Targeted code audits, self-contained reproductions, minimal fixes, and upstream 
 
 ## 1. Live Status of Existing Open Upstream PRs
 
-Checked read-only via `gh pr view` on `2026-12-17`:
+Checked read-only via `gh pr view` on `2026-12-17` (updated `2026-12-20T02:19Z` / `11:19 KST`; no comments posted):
 
 | Repository & PR | Status | Maintainer Response / Action Needed |
 | --- | --- | --- |
-| [`chengts95/rustpower#18`](https://github.com/chengts95/rustpower/pull/18) — *Fix prepare_qlim rejection when plant condensation empties host active set* | **OPEN** (no changes requested) | Maintainer `chengts95` commented (`2026-12-16`): considers it a corner case outside intended Kron-reduction use as PV/PQ node types are being removed in an unreleased new solver; will leave open and decide after Christmas. No immediate code change requested. |
-| [`dclee131/PowerFlowCVXRS#4`](https://github.com/dclee131/PowerFlowCVXRS/pull/4) — *Use lower Cholesky factor (.L) in zeta and xi ellipsoid support terms* | **OPEN** (no changes requested) | Zero maintainer comments or review requests to date. |
+| [`chengts95/rustpower#18`](https://github.com/chengts95/rustpower/pull/18) — *Fix prepare_qlim rejection when plant condensation empties host active set* | **MERGED** (`mergedAt: 2026-12-19T17:08:48Z` / `2026-12-20 02:08 KST`, merge commit `662024ff`) | Maintainer `chengts95` had commented (`2026-12-16T03:19:56Z`) calling it a corner case outside intended Kron-reduction use as PV/PQ node types are being removed in an unreleased solver, then merged the PR on `2026-12-19T17:08:48Z`. Complete; no further action needed. |
+| [`dclee131/PowerFlowCVXRS#4`](https://github.com/dclee131/PowerFlowCVXRS/pull/4) — *Use lower Cholesky factor (.L) in zeta and xi ellipsoid support terms* | **OPEN** (`MERGEABLE`, no review decision, `updatedAt: 2026-12-15T07:04:15Z`) | Zero maintainer comments or review requests to date. |
 
 ---
 
@@ -360,4 +360,15 @@ rmdir /tmp/rgw_oss/OCHRE/test/test_equipment 2>/dev/null || true
   - **PANDAPIPES-01**: If `e2nIEE/pandapipes#886` (backend refactor) merges before PANDAPIPES-01 is submitted, the `result_extraction.py` / `derivative_toolbox.py` hunks may need a minor rebase onto the centralized backend helpers.
   - **OCHRE-01 / OCHRE-02**: Upstream `NatLabRockies/OCHRE` PRs target `dev` (where `ochre_01` applies cleanly and `ochre_02` differs only by ruff double quotes) and follow `.github/pull_request_template.md` (reference an issue, assign ≥1 reviewer, update docs/changelog).
 - **Out-of-scope secondary findings noted**: During the `pandapipes` audit, secondary multi-section pipe issues were observed (e.g., `loss_coefficient` repeated across sections in `BranchWInternalsComponent.register_pit_branch_entries`, `dp_friction_loss_bar` averaged instead of summed in `Pipe.extract_results`, and `extract_branch_results_with_internals` reading `t_outlet_k` from the last section on reverse flow). During the `OCHRE` audit, `DynamicHVAC.run_two_speed_control` (`ochre/Equipment/HVAC.py:773-830`) was observed calling `super().run_thermostat_control()` (which mutates `self.speed_idx = 2`) before reading `prev_speed_idx`, making Stage 1 unreachable at 1-min resolution. All were left out of scope to keep patches minimal and focused.
-- **Upstream submission policies & owner authorization**: Submitting issues or PRs upstream requires explicit owner authorization (no external submissions have been made). Specifically, `pvlib/pvlib-python` (`AGENTS.md` at `dc8ff6c4`) requires opening a concise **GitHub issue first** and awaiting a maintainer invitation before opening any pull request (uninvited PRs are closed without review; invited PRs must use `.github/PULL_REQUEST_TEMPLATE.md` and keep descriptions to ≤5 bullets).
+- **Upstream submission policies & owner authorization**: Submitting issues or PRs upstream requires explicit owner authorization (no external submissions have been made). Specifically:
+  - `pvlib/pvlib-python` (`AGENTS.md` at `dc8ff6c4`) requires opening a concise **GitHub issue first** and awaiting a maintainer invitation before opening any pull request (uninvited PRs are closed without review; invited PRs must use `.github/PULL_REQUEST_TEMPLATE.md` and keep descriptions to ≤5 bullets).
+  - `PyPSA/atlite` (**PR `#567`, merged `2026-12-18`**, `docs/contributing/ai.md`): mandates that PR and issue descriptions be **human-written** (no unedited/verbose AI-generated content), reviewed, understood, and tested by the human submitter; warns that fully automated end-to-end agentic submissions will be closed without review and AI-generated comments marked as spam.
+  - `PyPSA/PyPSA` (**open PR `#2287`, `2026-12-18`**): proposes adopting the same stricter AI contribution rules alongside a vouching system (`#2186`).
+- **Live freshness & duplicate re-check (`2026-12-20T02:19Z` / `11:19 KST`, read-only via `gh`)**: Checked all 7 default branches via `compare/<pinned_sha>...<branch>` plus recent issues/PRs (`updatedAt >= 2026-12-15`) and keyword searches (`state=all, limit=25`). **All 16 Batch 1 bugs remain unreported and untouched in upstream code** (note: repro scripts were *not* re-run against the 3 moved HEADs below; checked via file-level `compare` diff only):
+  - `PyPSA/PyPSA` `master`: unchanged (`fe3ff3d7`).
+  - `e2nIEE/pandapower` `develop`: unchanged (`9860f086`). Open PR `#3409` (`build_branch.py:1307-1312`, `net.impedance` 3ph shunt admittances) is distinct from `PP-02` (`ext_grid` `gs_eg0`).
+  - `pvlib/pvlib-python` `main`: moved 3 commits (`dc8ff6c4` → `ebdc82bd`; `docs/sphinx/source/whatsnew*`, `pvlib/iotools/epw.py`, `pvlib/spa.py`, `pvlib/tracking.py`, `0` audited files touched); open PR `#3024` (`resistance_shunt=np.inf`) remains unrelated.
+  - `oemof/oemof-solph` `dev`: unchanged (`cb22cd57`); open `#1376`/`#1379` (TSAM start-up costs) remain unrelated.
+  - `e2nIEE/pandapipes` `develop`: moved 8 commits (`8f845229` → `d0804a3f`, PR `#893` `from_to_node_col_tuples`, `0` audited files touched).
+  - `PyPSA/atlite` `master`: moved 3 commits (`def60c45` → `f9b9e181`, PRs `#567/#568/#569`, `0` audited files touched).
+  - `NatLabRockies/OCHRE`: `main` unchanged (`0bf05035`) and `dev` unchanged (`92a78e41`, `0` commits ahead).

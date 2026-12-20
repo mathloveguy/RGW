@@ -99,7 +99,41 @@ Random shifted-coordinate controls (`20` trials, uniform azimuth: `50 km` shift 
 
 ---
 
-## 4. Sources, Reproduction & Limitations
+## 4. Non-U.S. O&G vs. U.S. Permian Persistence Parity Test (`international_ogs.py`)
+
+To test whether the **`2.2–2.3×`** higher raw recurrence of non-U.S. O&G (`26.3%` `tkm_west`, `27.4%` ex-TKM vs. `10.9%` U.S. Permian CSV-basis) reflects genuine single-source longevity rather than dense-pad merging, longer inter-pass gaps (`168–182 d`), or higher `POD50` thresholds (`519–674 kg/h`), [`international_ogs.py`](international_ogs.py) evaluates all six O&G boxes on the **identical `cm_tan_global_plumes.csv` `emission_auto` schema** (`end ≤ 2026-11-11`, `d0 ≤ 2026-08-31`, `cloud < 25%`; U.S. Permian `permian_scenes.json` fetched 20 Dec 2026, `755` scored `1B2` sources, `14.8%` blank `q₀` vs. `22.9%` `tkm_west` and `5.1%` ex-TKM):
+
+### Table 3a. Simultaneous Gap, `POD50`, and Flux-Weighted Controls (`150 m` Next Clear Pass)
+
+| Controlled Subset (`150 m`, CSV-basis) | U.S. Permian | Turkmenistan (`tkm_west`) | Non-U.S. ex-TKM (4 boxes) | Fisher `p` vs. Permian (`TKM` / `ex`) |
+|---|---:|---:|---:|---:|
+| **All scored** (all `q₀`, all gaps) | `82/755` (`10.9%`) | `84/319` (`26.3%`) | `59/215` (`27.4%`) | `9.79×10⁻¹⁰` / `1.08×10⁻⁸` |
+| **Flux ratio `Σq_next/Σq₀`** (`q₀ ≥ 1×POD50_next`, all gaps) | **`7.6%`** (`[4.9, 10.6]%`; imp `8.2%`) | **`26.3%`** (`[13.4, 43.8]%`; imp `27.7%`) | **`19.8%`** (`[11.6, 29.6]%`; imp `22.0%`) | `3.5×` / `2.6×` Permian |
+| **`POD50 ≤ 400 kg/h`** (high-sensitivity) | `67/594` (`11.3%`) | `8/31` (`25.8%`) | `40/144` (`27.8%`) | `0.0234` / `2.44×10⁻⁶` |
+| **`POD50 > 400 kg/h`** | `15/161` (`9.3%`) | `76/288` (`26.4%`) | `19/71` (`26.8%`) | `8.72×10⁻⁶` / `1.03×10⁻³` |
+| **`gap > 180 d`** | `19/241` (`7.9%`) | `39/160` (`24.4%`) | `17/91` (`18.7%`) | — |
+| **`gap > 60 d` & `q₀ ≥ 1×POD50_next`** | `33/295` (`11.2%`; **`Σq` `7.0%`**) | `38/156` (`24.4%`; **`Σq` `27.3%`**) | `20/92` (`21.7%`; **`Σq` `16.8%`**) | `3.80×10⁻⁴` / `0.0145` |
+| **`gap 15–180 d` & `q₀ ≥ 1×POD50_next`** | `28/269` (`10.4%`) | `20/75` (`26.7%`) | `26/72` (`36.1%`) | `1.02×10⁻³` / `9.36×10⁻⁷` |
+
+### Table 3b. Re-Clustered `50–2,000 m` Excess Over Per-Radius `5 km` Shifted Controls (`20` Trials)
+
+| Radius `r` | Permian raw (`c5k` → **exc**) | `tkm_west` raw (`c5k` → **exc**, `Σq_next/Σq₀`) | Non-U.S. ex-TKM raw (`c5k` → **exc**, `Σq_next/Σq₀`) |
+|---:|---:|---:|---:|
+| **`50 m`** | `5.6%` (`0.0%` → **`5.6%`**) | `13.8%` (`0.0%` → **`13.8%`**, `12.8%`) | `17.7%` (`0.0%` → **`17.7%`**, `14.3%`) |
+| **`150 m`** | `10.9%` (`0.0%` → **`10.8%`**) | `26.3%` (`0.3%` → **`26.0%`**, `30.2%`) | `27.4%` (`0.1%` → **`27.4%`**, `24.5%`) |
+| **`500 m`** | `12.6%` (`0.6%` → **`12.0%`**) | `38.0%` (`3.8%` → **`34.3%`**, `52.8%`) | `31.1%` (`0.7%` → **`30.4%`**, `28.6%`) |
+| **`1,000 m`** | `13.4%` (`2.0%` → `11.3%`) | `49.3%` (`8.6%` → `40.6%`, `71.4%`) | `32.8%` (`3.4%` → `29.3%`, `29.8%`) |
+| **`2,000 m`** | `17.2%` (`8.3%` → `9.0%`) | `59.2%` (`18.6%` → `40.7%`, `90.6%`) | `40.1%` (`10.6%` → `29.5%`, `36.1%`) |
+
+**Verdict:** The `2.2–2.3×` non-U.S. O&G gap **is genuine single-source longevity, NOT a gap, `POD50`, or pad-density artifact.** Even at `50 m` (`c5k = 0.0%`), `tkm_west` (`13.8%`) and ex-TKM (`17.7%`) recur **`2.5–3.2×`** as often as Permian (`5.6%`); holding `gap > 60 d` and `q₀ ≥ POD50_next` fixed still leaves **`24.4%` / `21.7%`** vs. **`11.2%`** (`Σq_next/Σq₀` **`27.3%` / `16.8%`** vs. **`7.0%`**). At `2,000 m`, however, Turkmenistan's background density (`2–5 km`: `0.05433 plumes/pass·km²`, **`6.0×`** Permian's `0.00904`, vs. `0.01345` ex-TKM) strongly inflates raw recurrence (`59.2%`, `c5k = 18.6%`) and summed flux (`90.6%`), so facility-scale comparisons should stay at `50–500 m`. *Per-box caveats:* `kaz_mangystau` alone is `8/39` (`20.5%`, `p = 0.0712` vs. Permian, median gap `371 d`, `q₀/POD50 = 0.53`), and `tkm_west` `gap > 60 d & POD50 ≤ 400` (`4/26 = 15.4%`, `p = 0.506`) is underpowered.
+
+```bash
+python3 -B projects/methane-repairs/international_ogs.py --data-dir <CACHE_DIR> --us-stac-dir <US_STAC_DIR>
+```
+
+---
+
+## 5. Sources, Reproduction & Limitations
 
 - **Carbon Mapper Tanager-1 Public Catalog** (non-commercial terms): [`/api/v1/catalog/plume-csv`](https://api.carbonmapper.org/api/v1/catalog/plume-csv?plume_gas=CH4&instrument=tan&limit=50000) (SHA-256 prefix `b32c273ae77c266d`, `20,166` plumes) and exact STAC v3 swath polygons via `/api/v1/stac/search` (`l2b-ch4-mfa-v3..v3g`).
 - **Climate TRACE v6 Asset API** (`CC BY 4.0`, incorporating select third-party inventories noted in [Climate TRACE Terms of Use](https://climatetrace.org/terms-of-use)): `https://api.climatetrace.org/v6/assets` (`coal-mining` & `solid-waste-disposal`; note `oil-and-gas-production` returns only country-level aggregates and is omitted).

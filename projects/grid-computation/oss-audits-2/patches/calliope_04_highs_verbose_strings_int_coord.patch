@@ -11,3 +11,21 @@ index 5d15332..e25d4f4 100644
                      name=da.name,
                  )
                  da.attrs["coords_in_name"] = True
+diff --git a/tests/backend/highs_backend_model_test.py b/tests/backend/highs_backend_model_test.py
+index a8b2783..3666c12 100644
+--- a/tests/backend/highs_backend_model_test.py
++++ b/tests/backend/highs_backend_model_test.py
+@@ -706,3 +706,13 @@ class TestHighsImportHandling:
+         m = build_model({}, "simple_supply,two_hours")
+         with pytest.raises(ImportError, match="Install the `highspy` package"):
+             m.build(backend="highs")
++
++
++def test_verbose_strings_with_integer_coords():
++    """verbose_strings() handles integer coordinates such as clusters."""
++    m = build_model(
++        {"config.init.extra_math": ["storage_inter_cluster"]},
++        "simple_storage,inter_cluster_storage",
++    )
++    m.build(backend="highs")
++    m.backend.verbose_strings()

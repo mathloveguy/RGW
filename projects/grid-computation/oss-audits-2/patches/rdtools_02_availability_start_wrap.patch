@@ -16,3 +16,35 @@ index e666eed..1cdb10d 100644
  
              data = {
                  'start': start,
+diff --git a/rdtools/test/availability_test.py b/rdtools/test/availability_test.py
+index d022752..2f1a66c 100644
+--- a/rdtools/test/availability_test.py
++++ b/rdtools/test/availability_test.py
+@@ -297,6 +297,27 @@ def test__calc_loss_system_startend(side, energy_data_outage_single):
+     assert actual_end == expected_end
+ 
+ 
++def test__calc_loss_system_starts_in_outage():
++    # Dataset starting inside a full outage must not wrap start_loc - 1 to -1.
++    times = pd.date_range(
++        '2019-01-01', '2019-01-10 23:45', freq='15min', tz='US/Eastern'
++    )
++    loc = pvlib.location.Location(40, -80, altitude=0)
++    base = loc.get_clearsky(times, model='haurwitz')['ghi']
++    inv = pd.DataFrame({'inv1': base})
++    meter_p = base.copy()
++    meter_p.loc['2019-01-01'] = 0.0
++    inv.loc['2019-01-01', 'inv1'] = 0.0
++    meter_e = meter_p.cumsum() / 4.0
++
++    aa = AvailabilityAnalysis(meter_p, inv, meter_e, base)
++    aa.run()
++    row = aa.outage_info.iloc[0]
++    assert row['energy_start'] == pytest.approx(0.0, abs=1e-6)
++    assert row['type'] == 'real'
++    assert row['loss'] == pytest.approx(row['energy_expected'], rel=1e-4)
++
++
+ def test__calc_loss_system_quantiles(energy_data_comms_single):
+     # exercise the quantiles parameter
+     (meter_power,

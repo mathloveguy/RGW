@@ -116,6 +116,27 @@ IEA unit costs are reproduced directly from the public **IEA Methane Abatement M
 
 **Midstream ownership wedge:** Because midstream operators often provide fee-for-service transport rather than owning the gas (`EPA-452/R-23-013` p. 2-61), their private decision sees the **gross** column (`$0.44–$13.71/tCO₂e₁₀₀`), not the negative **net** societal column (`-$5.57` to `+$8.57`). And the gap between EPA's fleet-wide OOOOb/c RIA (`$24–$29/tCO₂e₁₀₀` net in 2025$) and targeted fixed-equipment retrofits (`$0–$10`) reflects the cost of inspecting hundreds of thousands of low-emitting upstream pads (`IMPP = $105.24/tCO₂e₁₀₀`).
 
+### Table 3b. IEA O&G Gas-Price (`$0–$6/MMBtu` Wellhead) & Discount-Rate (`3/7/12%`) Sensitivity (`costs.py` §4B)
+
+Cached `regionGasPricesFactors.csv` applies `factor = −0.35` across all `26` regions (`eff_wellhead = max(0, 0.65 × hub + fixed_red)`). Without assuming proprietary regional hub prices, the hub price needed to yield a `$3.00/MMBtu` wellhead credit is **`$4.62`** (`fixed_red = $0`: `13` regions, incl. U.S., Mexico, China, India, EU, South Africa, Japan, Korea), **`$5.38`** (`−$0.5`: Brazil, Other Europe C), **`$6.92`** (`−$1.5`: `10` regions, incl. Caspian, North Africa, Middle East, Australia/NZ), and **`$9.23/MMBtu`** (`−$3.0`: Russia).
+
+| Measure (`8%` DR, AR6 Fossil `29.8`) | Net `$/tCO₂e₁₀₀` at `$0 / $1 / $2 / $3 / $4 / $6` wellhead | Break-even `$/MMBtu` | Gross `3% / 7% / 12%` DR |
+|---|---:|---:|---:|
+| Improve flaring (portable) | `0.44` (flat) | *not salable* | `0.41 / 0.44 / 0.47` |
+| Electric chem-injection pump | `0.50 / −1.52 / −3.54 / −5.57 / −7.59 / −11.64` | **`$0.25`** | `0.45 / 0.49 / 0.55` |
+| Blowdown capture (per compressor) | `1.23 / −0.79 / −2.81 / −4.84 / −6.86 / −10.91` | **`$0.61`** | `0.88 / 1.16 / 1.55` |
+| VRU (standard) | `2.53 / 0.50 / −1.52 / −3.55 / −5.57 / −9.62` | **`$1.25`** | `2.31 / 2.48 / 2.71` |
+| Instrument air system | `2.82 / 0.80 / −1.23 / −3.25 / −5.28 / −9.32` | **`$1.39`** | `2.59 / 2.77 / 3.03` |
+| Wet-to-dry centrifugal seal | `4.25 / 2.22 / 0.20 / −1.83 / −3.85 / −7.90` | **`$2.10`** | `3.04 / 3.99 / 5.34` |
+| Flare monitoring device | `7.29` (flat) | *not salable* | `5.23 / 6.85 / 9.16` |
+| VRU (challenging settings) | `12.82 / 10.79 / 8.77 / 6.75 / 4.72 / 0.67` | **`$6.33`** | `11.00 / 12.44 / 14.41` |
+| Quarterly LDAR (Conv.) | `4.82 / 2.80 / 0.77 / −1.25 / −3.28 / −7.32` | **`$2.38`** | `4.69 / 4.79 / 4.92` |
+| Quarterly LDAR (Downstream) | `7.98 / 6.26 / 4.55 / 2.83 / 1.12 / −2.31` | **`$4.65`** | `7.77 / 7.93 / 8.15` |
+| Continuous LDAR (Conv.) | `5.67 / 3.65 / 1.63 / −0.40 / −2.42 / −6.47` | **`$2.80`** | `5.65 / 5.67 / 5.70` |
+| Continuous LDAR (Downstream) | `13.71 / 11.99 / 10.28 / 8.57 / 6.85 / 3.42` | **`$8.00`** | `13.33 / 13.63 / 14.04` |
+
+Even at `$1/MMBtu` wellhead gas (stranded/low-price domestic markets), **seven of the twelve measures** (six salable plus portable flaring) stay `≤ $2.80/tCO₂e₁₀₀` net (`≤ $2.22` excluding quarterly conventional LDAR), and moving the discount rate from `3%` to `12%` adds `+$0.05` to `+$3.93/tCO₂e₁₀₀` to gross cost.
+
 ---
 
 ## 5. Why Satellite Snapshots Cannot Assign Per-Facility Cost or Avoided Mass

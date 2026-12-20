@@ -1,6 +1,6 @@
 # Finite remnant racks, eviction policies, multi-grade crowding, and kerf bounds
 
-[`rack_policies.py`](rack_policies.py) extends [R14](HORIZON.md) and [`online_horizon.py`](online_horizon.py) across all 30 official ROADEF/EURO 2018 Saint-Gobain glass batches, Birgin, Romão & Ronconi's published [three-period example (R6)](KERF.md), and the official `bromro`/`bromro2` multi-period benchmark archive. These are **AI simulations, exact rational/integer checks, and self-audited Python code** (pending separate verification; no shop observations, physical savings, or emissions reductions are inferred).
+[`rack_policies.py`](rack_policies.py) extends [R14](HORIZON.md) and [`online_horizon.py`](online_horizon.py) across all 30 official ROADEF/EURO 2018 Saint-Gobain glass batches, Birgin, Romão & Ronconi's published [three-period example (R6)](KERF.md), and the official `bromro`/`bromro2` multi-period benchmark archive. These are **AI simulations, exact rational/integer checks, and AI-verified Python code** (not human-reviewed; no shop observations, physical savings, or emissions reductions are inferred). *(Wave 3 update: `verify_plate()` now also enforces intra-shelf consecutive-panel `min_trim`, and [`rack_robustness.py`](rack_robustness.py) / [RACK_ROBUSTNESS.md](RACK_ROBUSTNESS.md) test stochastic expiry, breakage, regime shifts, cross-batch pooling, and short lookahead.)*
 
 ## Model rules and verification
 

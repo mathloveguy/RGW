@@ -29,3 +29,74 @@ index 1fc91b6..e40ae21 100644
          - where: (datesteps==get_val_at_index(datesteps=0) AND cyclic_storage==True) OR NOT datesteps==get_val_at_index(datesteps=0)
            expression: ((1 - storage_loss) ** 24) * roll(storage_inter_cluster, datesteps=1)
        storage_intra:
+diff --git a/tests/math/storage_inter_cluster_init_test.py b/tests/math/storage_inter_cluster_init_test.py
+new file mode 100644
+index 0000000..e5f22b0
+--- /dev/null
++++ b/tests/math/storage_inter_cluster_init_test.py
+@@ -0,0 +1,65 @@
++"""Regression test for CALLIOPE-02: storage_initial in storage_inter_cluster."""
++
++import numpy as np
++import pytest
++
++from ..common.util import build_test_model
++
++pytest.importorskip("highspy")
++
++
++def test_storage_inter_cluster_initial_not_duplicated():
++    """Non-cyclic initial storage scales by storage_cap and is applied only once."""
++    m = build_test_model(
++        scenario="simple_storage,inter_cluster_storage",
++        override_dict={
++            "config.init.extra_math": ["storage_inter_cluster"],
++            "config.build.backend": "highs",
++            "config.solve.solver": "highs",
++            "nodes.a.techs.test_storage.storage_initial": 0.5,
++            "nodes.a.techs.test_storage.cyclic_storage": False,
++            "nodes.a.techs.test_storage.storage_loss": 0.0,
++            "nodes.a.techs.test_storage.storage_cap_min": 100,
++            "nodes.a.techs.test_storage.storage_cap_max": 100,
++            "nodes.a.techs.test_storage.flow_out_eff": 1.0,
++            "nodes.a.techs.test_storage.flow_cap_max": 200,
++            "nodes.a.techs.test_storage.flow_cap_per_storage_cap_max": 2.0,
++            "nodes.b.techs.test_storage.storage_initial": 0.0,
++            "nodes.b.techs.test_storage.cyclic_storage": False,
++            "nodes.b.techs.test_storage.storage_loss": 0.0,
++            "nodes.b.techs.test_storage.storage_cap_min": 0,
++            "nodes.b.techs.test_storage.storage_cap_max": 0,
++            "nodes.a.techs.test_supply_elec.flow_out_eff": 1.0,
++            "nodes.a.techs.test_supply_elec.cost_source_use": {
++                "data": 10,
++                "index": ["monetary"],
++                "dims": ["costs"],
++            },
++            "nodes.b.techs.test_supply_elec.cost_source_use": {
++                "data": 10,
++                "index": ["monetary"],
++                "dims": ["costs"],
++            },
++            "techs.test_link_a_b_elec.active": False,
++            "techs.test_link_a_b_heat.active": False,
++        },
++    )
++    m.inputs["sink_use_equals"].loc[{"nodes": "a", "techs": "test_demand_elec"}] = [
++        0.0,
++        50.0,
++    ]
++    m.inputs["sink_use_equals"].loc[{"nodes": "b", "techs": "test_demand_elec"}] = [
++        0.0,
++        0.0,
++    ]
++    m.build()
++    m.solve()
++
++    sic = m.results.storage_inter_cluster.sel(nodes="a", techs="test_storage").values
++    s = m.results.storage.sel(nodes="a", techs="test_storage").values
++    gen_a = m.results.source_use.sel(nodes="a", techs="test_supply_elec").values
++    weighted_gen = float(3.0 * gen_a[0] + 2.0 * gen_a[1])
++
++    np.testing.assert_allclose(sic, [50.0, 50.0, 25.0, 0.0, 0.0], atol=1e-6)
++    np.testing.assert_allclose(s, [0.0, -25.0], atol=1e-6)
++    assert weighted_gen == pytest.approx(50.0, abs=1e-6)

@@ -11,3 +11,80 @@ index 326e82c..12d7a71 100644
      equations:
        - expression: sum(purchased_units, over=nodes) >= purchased_units_min_systemwide
  
+diff --git a/tests/math/unit_cap_min_systemwide_test.py b/tests/math/unit_cap_min_systemwide_test.py
+new file mode 100644
+index 0000000..57831f1
+--- /dev/null
++++ b/tests/math/unit_cap_min_systemwide_test.py
+@@ -0,0 +1,71 @@
++"""Regression test for CALLIOPE-01: unit_capacity_min_systemwide_milp where-guard."""
++
++import pytest
++
++import calliope
++
++pytest.importorskip("highspy")
++
++
++def test_unit_capacity_min_systemwide_without_max():
++    """Setting purchased_units_min_systemwide alone must still build the constraint."""
++    data = {
++        "config": {
++            "init": {
++                "name": "test_milp_min_systemwide",
++                "extra_math": ["milp"],
++                "subset": {"timesteps": ["2005-01-01", "2005-01-01"]},
++            },
++            "build": {"backend": "highs"},
++            "solve": {"solver": "highs"},
++        },
++        "data_definitions": {
++            "objective_cost_weights": {
++                "data": 1,
++                "index": ["monetary"],
++                "dims": ["costs"],
++            },
++        },
++        "techs": {
++            "demand_elec": {
++                "base_tech": "demand",
++                "carrier_in": "power",
++                "sink_use_equals": {
++                    "data": [10, 10],
++                    "index": ["2005-01-01 00:00", "2005-01-01 01:00"],
++                    "dims": ["timesteps"],
++                },
++            },
++            "gen_a": {
++                "base_tech": "supply",
++                "carrier_out": "power",
++                "cap_method": "integer",
++                "flow_cap_per_unit": 10,
++                "purchased_units_min_systemwide": 3,
++                "cost_purchase": {
++                    "data": 1000,
++                    "index": ["monetary"],
++                    "dims": ["costs"],
++                },
++                "cost_source_use": {
++                    "data": 1,
++                    "index": ["monetary"],
++                    "dims": ["costs"],
++                },
++                "lifetime": 25,
++            },
++        },
++        "nodes": {
++            "n1": {"techs": {"demand_elec": {}, "gen_a": {}}},
++            "n2": {"techs": {"gen_a": {}}},
++        },
++    }
++    m = calliope.read_dict(data)
++    m.build()
++    m.solve()
++    n_rows = int(
++        m.backend.constraints["unit_capacity_min_systemwide_milp"].notnull().sum()
++    )
++    units = float(m.results.purchased_units.sel(techs="gen_a").sum())
++    assert n_rows == 1
++    assert units == pytest.approx(3.0)

@@ -65,6 +65,31 @@ Using the same `427` strict `Implemented` (`400` pure-package), `74` `Planned-on
   - Matching **reverses** the interpretation of borderline `MF E+G Impl` (`+3.0%` pool-adjusted → `+1.0%`, `p = 0.369` matched) while **strengthening** `ALL Elec Plan` (`+6.0%` → **`+11.2%`**, `p = 0.00557`), confirming that `Plan`'s `Elec` gap is not explained by borough, property type, building size, age, or baseline load — though unobserved renovations/capital self-selection remain unmeasured (and `21→25` `Plan` `E+G` weakens from `+11.3%` to `+5.7%`, `p = 0.562`).
 - **Real-cohort unit-flip fragility (`[4D]`, unadjusted raw saving `1 − y₁/ŷ₁`):** **5 of 6** `2021→2025` cohorts contain `1–43` extreme (`>3×` or `<1/3×`) buildings (`0.7–5.2%`; `max 23.1–49.0×` in the 4 `n ≥ 115` cohorts, `3.2×` in `E+G Plan`, `0` extremes / `max 1.4×` in `Elec Plan`), inverting every raw equal-weighted ratio mean in those 5 cohorts (`ALL Elec Impl`: `−14.2%` raw vs `+1.9%` `QA3x` / `+2.3%` `trim5%` / `+3.6%` median; `ALL E+G Impl`: `−28.1%` raw vs `+2.5%` / `+3.6%` / `+5.8%`; `ALL E+G Plan`: `−7.0%` raw vs `+3.4%` / `+1.2%` / `+13.4%`; `ALL Elec Ctrl`: `−7.1%` raw vs `+0.8%` / `+2.7%` / `+4.3%`; `ALL E+G Ctrl`: `−16.6%` raw vs `−1.3%` / `+0.1%` / `+3.8%`; whereas `ALL Elec Plan` with `ext = 0` is `+11.9%` raw `==` `+11.9%` `QA3x` / `+12.3%` `trim5%` / `+11.1%` median).
 
+### 1D. Wave 3: Regression-to-mean check & out-of-sample `Sub 2019–2021` replication
+
+Reproduced offline (`~8 s`, deterministic, byte-identical on repeat) by [`retrofit_replication.py`](retrofit_replication.py) on the same `nyc_cache_v2/` cache:
+
+- **Elevated `2021` baseline / RTM does *not* explain `Sub 2022–2024` `Planned-only`:**
+  - Pre-2021 peer-adjusted electricity drops for `Plan Sub 22–24` are flat across every pre-period window (`18→19`: `+1.7%`, `19→20`: `−2.2%`, `20→21`: `+0.5%`, `19→21`: `+1.0%`, `18→21`: `+1.1%`; all `p(2s) = 0.486–0.912`). On balanced buildings (`n = 15` `Plan`, `71` `Impl`, `554` `Ctrl`), median electricity indexed to `2018 = 100.0` shows `Plan` was *lower* in `2021` (`89.6` vs `Ctrl 94.2`, `Impl 93.1`), rebounded in `2023` (`93.8`), and dropped in `2025` (`82.2`).
+  - Controls exhibit strong genuine RTM (`QA 3×`-cleaned `Elec 18→21` vs `21→25`: `n = 778`, `ρ = −0.264, p = 6.76e−14`, OLS slope `−0.276`; `20→21`: `−0.139`; `19→21`: `−0.375`; `E+G 18→21`: `−0.204`). Subtracting the Control RTM slope keeps `Plan` positive on **`Elec 20→21` (`+10.4%, p(2s) = 0.00753`)**, **`Elec 19→21` (`+6.4%, p(2s) = 0.0242`)**, and **`E+G 18→21` (`+17.7%, p(2s) = 0.0078`)** (`Elec 18→21`: `+3.7%, p(2s) = 0.164`). Replacing the `2021` baseline with pre-COVID `2019` keeps pool-adjusted `Plan` at `+5.8%` (`Elec 19→25, p(2s) = 0.0271`) and `+8.3%` (`E+G 19→25, p(2s) = 0.0255`; `18→25`: `+8.5%, p(2s) = 0.0436`), though `1:1` matched `Plan` softens on `Elec` (`18→25`: `+1.0%, p = 0.92`; `19→25`: `+2.5%, p = 0.289`; `E+G`: `+15.0% / +10.3%, p = 0.156 / 0.176`).
+- **Out-of-sample replication on disjoint `Sub 2019–2021` (`242` strict `Impl`, `33` `Plan`) — `Impl` null replicates, `Plan` surge does *not*:**
+
+| Disjoint cohort (`21→25` unless noted) | `Impl` (`n`, med `[95% CI]`, `p(2s)`) | `Plan` (`n`, med `[95% CI]`, `p(2s)`) | `Plan − Impl` (`MWU 2s p`) |
+|---|---|---|---|
+| `Sub 19–21 ALL Elec 21→25` (pool-adj) | `200`, `+1.1% [−1.5%, +2.7%]`, `0.485` | `26`, `+0.5% [−5.3%, +8.0%]`, `0.692` | `−0.0%` (`0.725`, `Plan n = 27`*) |
+| `Sub 19–21 ALL Elec 21→25` (`1:1` match) | `200 (194)`, `−1.7% [−5.6%, +0.6%]`, `0.127` | `27 (24)`, `−0.4% [−9.2%, +11.2%]`, `0.915` | — |
+| `Sub 19–21 ALL E+G 21→25` (pool-adj) | `154`, `+1.2% [−2.8%, +4.1%]`, `0.53` | `19`, `+2.1% [−23.7%, +15.3%]`, `0.804` | `+0.9%` (`0.971`) |
+| `Sub 19–21 ALL E+G 21→25` (`1:1` match) | `154 (148)`, `+1.2% [−4.1%, +6.4%]`, `0.54` | `19 (17)`, `−0.5% [−30.4%, +37.0%]`, `0.829` | — |
+| `Sub 19–21 MF E+G 21→25` (pool-adj) | `69`, `+1.4% [−3.5%, +4.8%]`, `0.317` | `11`, `+10.2% [−23.7%, +19.3%]`, `0.316` | — |
+| `Sub 19–21 ALL Elec 18→25` (`1:1` match) | `158 (153)`, `−1.5% [−4.9%, +1.0%]`, `0.661` | `21 (20)`, `+1.6% [−11.7%, +8.8%]`, `0.733` | `−0.1%` (`0.574`, pool) |
+| `Sub 19–21 ALL Elec 18→21` (pool-adj) | `158`, `+0.8% [−1.9%, +2.7%]`, `0.535` | `21`, `−0.5% [−4.2%, +3.9%]`, `0.79` | `−1.3%` (`0.695`) |
+| `Sub 19–24 ALL Elec 21→25` (pooled, `1:1`) | `338 (319)`, `−0.4% [−3.2%, +1.4%]`, `0.623` | `56 (52)`, `+5.7% [−0.5%, +13.1%]`, **`0.039`** | `+2.9%` (`0.0744`, pool) |
+| `Sub 19–24 ALL E+G 21→25` (pooled, `1:1`) | `269 (256)`, `+1.1% [−2.9%, +4.5%]`, `0.403` | `40 (37)`, `+1.1% [−9.3%, +10.6%]`, `0.91` | `+8.2%` (`0.17`, pool) |
+
+*(\*`1` `Sub 19–21` `Plan` property in `Elec 21→25` has `clm > 1000%`, explaining `n = 26` in the `clm ≤ 10.0` filter vs `n = 27` unfiltered in the direct comparison and `1:1` matching. `Sub 19–21` `clm 5–50%` `Impl` is also negative/null: `−3.3%`, `p = 0.487` elec [`n = 32`]; `−3.4%`, `p = 0.353` E+G [`n = 37`].)*
+
+  - **Bottom line:** across **both** disjoint filing eras (`Sub 2019–2021` and `Sub 2022–2024`, pooled `n = 269–338`), strict `Implemented` LL87 filings yield **null whole-building savings** (`−1.7%` to `+1.4%`, `p(2s) = 0.127–0.661`) and **zero positive claim calibration** (`Sub 19–21` `Impl` `Spearman ρ = −0.165` to `+0.068`, all n.s.). The `Sub 2022–2024` `Planned-only` surge (`+11.2%` matched `Elec`) fails to replicate in `Sub 2019–2021` (`−0.4%`, `p = 0.915`; `Plan Sub=2020`, `n = 7`, went `−11.0%`), confirming it is cohort-specific / small-sample variance (possibly `2022–2024` LL97-era capital projects bundled with planned filings) rather than a stable program-wide `Planned` effect. *(One isolated secondary hit in `Sub 19–21`: `Elec 21→25 Plan` `n = 14` had `Spearman ρ = +0.723, p = 0.00348` despite `medObs = −1.2%`; 1 of 10 correlated claim tests, treat as exploratory.)*
+
 ---
 
 ## 2. Practitioner Portfolio M&V Specification (Grounded in P4 Empirical Checks)
@@ -97,6 +122,8 @@ This compact specification packages P4's verified rules from [`bdg2.py`](bdg2.py
 ```bash
 python3 -B projects/building-energy/retrofit_mechanisms.py \
     --data-dir workspace/agy/swarm_building_energy/nyc_cache_v2
+python3 -B projects/building-energy/retrofit_replication.py \
+    --data-dir workspace/agy/swarm_building_energy/nyc_cache_v2
 ```
 
-Runs offline in `~20 s` (deterministic seed `20261220`; verified byte-identical across repeat runs excluding elapsed time).
+Both run offline (deterministic seed `20261220`; verified byte-identical across repeat runs excluding elapsed time): `retrofit_mechanisms.py` in `~20 s`, `retrofit_replication.py` in `~8 s`.

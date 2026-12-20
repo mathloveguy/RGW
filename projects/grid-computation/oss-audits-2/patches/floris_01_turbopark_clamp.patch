@@ -11,3 +11,45 @@ index 63ad6e0..786c4ef 100644
          )
          sigma = rotor_diameters * (epsilon + dw)
  
+diff --git a/tests/wake_unit_tests.py b/tests/wake_unit_tests.py
+index 90f6605..ae2648d 100644
+--- a/tests/wake_unit_tests.py
++++ b/tests/wake_unit_tests.py
+@@ -12,3 +12,37 @@ def test_asdict(sample_inputs_fixture: SampleInputs):
+     dict2 = new_wake.as_dict()
+ 
+     assert dict1 == dict2
++
++
++def test_turbopark_clamps_epsilon_at_high_ct():
++    import numpy as np
++
++    from floris.core.wake_velocity.turbopark import TurbOParkVelocityDeficit
++
++    tp = TurbOParkVelocityDeficit()
++    cts = np.array([[[[0.99]], [[0.00001]]]])
++    x = np.array([[[[0.0]], [[500.0]]]])
++    y = np.zeros_like(x)
++    z = np.full_like(x, 90.0)
++    u_init = np.full_like(x, 8.0)
++    ti = np.full_like(x, 0.06)
++    diam = np.full_like(x, 100.0)
++    defl = np.zeros_like(x)
++
++    delta = tp.function(
++        x_i=x[:, 1:2],
++        y_i=y[:, 1:2],
++        z_i=z[:, 1:2],
++        ambient_turbulence_intensities=ti,
++        Cts=cts.copy(),
++        rotor_diameter_i=diam[:, 1:2],
++        rotor_diameters=diam,
++        i=1,
++        deflection_field=defl,
++        x=x,
++        y=y,
++        z=z,
++        u_initial=u_init,
++    )
++    # With epsilon clamped at 0.25 * sqrt(3.0), delta at x=5D, Ct=0.99 is 0.228537.
++    np.testing.assert_allclose(delta[0, 1, 0, 0], 0.228537, atol=1e-5)
