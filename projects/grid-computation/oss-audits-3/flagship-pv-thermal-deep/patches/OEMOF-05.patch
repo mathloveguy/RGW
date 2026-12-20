@@ -1,0 +1,145 @@
+diff --git a/src/oemof/solph/components/_generic_storage.py b/src/oemof/solph/components/_generic_storage.py
+index eb22ffe..0051741 100644
+--- a/src/oemof/solph/components/_generic_storage.py
++++ b/src/oemof/solph/components/_generic_storage.py
+@@ -998,11 +998,31 @@ class GenericStorageBlock(ScalarBlock):
+                             self.storage_content[n, t + 1] * n.storage_costs[t]
+                         )
+                 else:
+-                    for t in m.TIMESTEPS_ORIGINAL:
+-                        storage_costs += (
+-                            self.storage_content[n, t + 1]
+-                            * n.storage_costs[t + 1]
++                    for p, i, g in m.TIMEINDEX_CLUSTER:
++                        k = m.es.tsa_parameters[p]["order"][i]
++                        t0 = m.get_timestep_from_tsam_timestep(p, k, 0)
++                        tk = m.get_timestep_from_tsam_timestep(p, k, g)
++                        inter_i = (
++                            sum(
++                                len(m.es.tsa_parameters[ip]["order"])
++                                for ip in range(p)
++                            )
++                            + i
+                         )
++                        loss = math.prod(
++                            (
++                                (1 - n.loss_rate[t0 + s])
++                                ** m.es.tsa_parameters[p]["segments"][(k, s)]
++                                if "segments" in m.es.tsa_parameters[p]
++                                else (1 - n.loss_rate[t0 + s])
++                                ** m.timeincrement[t0 + s]
++                            )
++                            for s in range(g + 1)
++                        )
++                        storage_costs += (
++                            self.inter_storage_content[n, inter_i] * loss
++                            + self.intra_storage_delta[n, p, k, g + 1]
++                        ) * n.storage_costs[tk]
+ 
+         self.storage_costs = Expression(expr=storage_costs)
+         self.costs = Expression(expr=storage_costs)
+@@ -1948,11 +1968,31 @@ class GenericInvestmentStorageBlock(ScalarBlock):
+                             self.storage_content[n, t + 1] * n.storage_costs[t]
+                         )
+                 else:
+-                    for t in m.TIMESTEPS_ORIGINAL:
+-                        storage_costs += (
+-                            self.storage_content[n, t + 1]
+-                            * n.storage_costs[t + 1]
++                    for p, i, g in m.TIMEINDEX_CLUSTER:
++                        k = m.es.tsa_parameters[p]["order"][i]
++                        t0 = m.get_timestep_from_tsam_timestep(p, k, 0)
++                        tk = m.get_timestep_from_tsam_timestep(p, k, g)
++                        inter_i = (
++                            sum(
++                                len(m.es.tsa_parameters[ip]["order"])
++                                for ip in range(p)
++                            )
++                            + i
+                         )
++                        loss = math.prod(
++                            (
++                                (1 - n.loss_rate[t0 + s])
++                                ** m.es.tsa_parameters[p]["segments"][(k, s)]
++                                if "segments" in m.es.tsa_parameters[p]
++                                else (1 - n.loss_rate[t0 + s])
++                                ** m.timeincrement[t0 + s]
++                            )
++                            for s in range(g + 1)
++                        )
++                        storage_costs += (
++                            self.inter_storage_content[n, inter_i] * loss
++                            + self.intra_storage_delta[n, p, k, g + 1]
++                        ) * n.storage_costs[tk]
+ 
+         self.storage_costs = Expression(expr=storage_costs)
+ 
+diff --git a/tests/test_scripts/test_solph/test_tsam/test_storage_costs_tsam.py b/tests/test_scripts/test_solph/test_tsam/test_storage_costs_tsam.py
+new file mode 100644
+index 0000000..c76f814
+--- /dev/null
++++ b/tests/test_scripts/test_solph/test_tsam/test_storage_costs_tsam.py
+@@ -0,0 +1,63 @@
++# SPDX-FileCopyrightText: oemof e.V. and contributors
++#
++# SPDX-License-Identifier: MIT
++
++import math
++
++import pandas as pd
++import pytest
++from oemof.tools.debugging import ExperimentalFeatureWarning
++
++from oemof import solph
++
++
++@pytest.mark.parametrize("investment", [False, True])
++def test_storage_costs_tsam_matches_reconstructed_soc(investment):
++    ti = pd.date_range("2022-01-01", periods=4, freq="h")
++    with pytest.warns(ExperimentalFeatureWarning, match="tsa_parameters"):
++        es = solph.EnergySystem(
++            timeindex=ti,
++            tsa_parameters={"timesteps_per_period": 2, "order": [0, 1, 1, 0]},
++            infer_last_interval=True,
++        )
++    b = solph.Bus(label="el")
++    es.add(b)
++    es.add(
++        solph.components.Source(
++            label="wind",
++            outputs={b: solph.Flow(fix=[1000, 0, 0, 50], nominal_capacity=1)},
++        )
++    )
++    es.add(
++        solph.components.Sink(
++            label="demand",
++            inputs={b: solph.Flow(fix=[100] * 4, nominal_capacity=1)},
++        )
++    )
++    es.add(solph.components.Sink(label="excess", inputs={b: solph.Flow()}))
++    nom = solph.Investment(ep_costs=0.0, maximum=2000) if investment else 2000
++    cost = 0.5
++    st = solph.components.GenericStorage(
++        label="st",
++        nominal_capacity=nom,
++        inputs={b: solph.Flow()},
++        outputs={b: solph.Flow()},
++        loss_rate=0.01,
++        inflow_conversion_factor=0.9,
++        outflow_conversion_factor=0.8,
++        storage_costs=cost,
++    )
++    es.add(st)
++    m = solph.Model(es)
++    m.solve(solver="highs")
++
++    blk = m.GenericInvestmentStorageBlock if investment else m.GenericStorageBlock
++    expected = 0.0
++    for p, i, g in m.TIMEINDEX_CLUSTER:
++        k = es.tsa_parameters[p]["order"][i]
++        soc_end = (
++            float(blk.inter_storage_content[st, i].value) * (0.99 ** (g + 1))
++            + float(blk.intra_storage_delta[st, p, k, g + 1].value)
++        )
++        expected += soc_end * cost
++    assert math.isclose(float(m.objective()), expected, rel_tol=1e-6, abs_tol=1e-6)

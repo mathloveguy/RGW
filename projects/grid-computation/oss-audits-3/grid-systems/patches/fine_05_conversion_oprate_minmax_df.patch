@@ -1,0 +1,30 @@
+diff --git a/fine/conversion.py b/fine/conversion.py
+index e7164cf..bc06627 100644
+--- a/fine/conversion.py
++++ b/fine/conversion.py
+@@ -346,7 +346,7 @@ class Conversion(Component):
+                 )
+         # if both operationRateMin and operationRateMax are given, check if operationRateMin <= operationRateMax
+         if operationRateMin is not None and operationRateMax is not None:
+-            if not (operationRateMax >= operationRateMin).all():
++            if not (operationRateMax >= operationRateMin).all(axis=None):
+                 # raise error
+                 raise ValueError(
+                     "The operationRateMin time series has to be smaller or equal to the operationRateMax time series."
+diff --git a/test/test_conversion_oprate_minmax_df.py b/test/test_conversion_oprate_minmax_df.py
+new file mode 100644
+index 0000000..74ab5d3
+--- /dev/null
++++ b/test/test_conversion_oprate_minmax_df.py
+@@ -0,0 +1,11 @@
++import pandas as pd
++import pytest
++import fine as fn
++
++
++def test_conversion_accepts_valid_dataframe_oprate_min_max():
++    esM = fn.EnergySystemModel(locations={"A"}, commodities={"gas", "el"}, numberOfTimeSteps=4, hoursPerTimeStep=1, commodityUnitsDict={"gas": "MW", "el": "MW"}, costUnit="EUR", lengthUnit="km", verboseLogLevel=2)
++    comp = fn.Conversion(esM=esM, name="gt", physicalUnit="MW", commodityConversionFactors={"gas": -2, "el": 1}, hasCapacityVariable=True, capacityFix=pd.Series({"A": 100.0}), operationRateMin=pd.DataFrame({"A": [0.1, 0.2, 0.2, 0.1]}), operationRateMax=pd.DataFrame({"A": [1.0, 0.8, 0.9, 1.0]}))
++    assert comp.name == "gt"
++    with pytest.raises(ValueError, match="smaller or equal"):
++        fn.Conversion(esM=esM, name="gt_bad", physicalUnit="MW", commodityConversionFactors={"gas": -2, "el": 1}, hasCapacityVariable=True, capacityFix=pd.Series({"A": 100.0}), operationRateMin=pd.DataFrame({"A": [0.1, 0.9, 0.2, 0.1]}), operationRateMax=pd.DataFrame({"A": [1.0, 0.8, 0.9, 1.0]}))

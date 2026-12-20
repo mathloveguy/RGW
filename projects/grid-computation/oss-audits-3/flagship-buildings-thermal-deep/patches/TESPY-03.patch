@@ -1,0 +1,80 @@
+diff --git a/src/tespy/components/combustion/engine.py b/src/tespy/components/combustion/engine.py
+index 2d40ef0..03e3fde 100644
+--- a/src/tespy/components/combustion/engine.py
++++ b/src/tespy/components/combustion/engine.py
+@@ -1046,7 +1046,7 @@ class CombustionEngine(CombustionChamber):
+             inl = self.inl[i]
+             out = self.outl[i]
+             p_star = inl.p.val_SI * (
+-                self.get_attr(f"pr{i + 1}").val) ** 0.5
++                self.get_attr(f"pr{i + 1}").val_SI) ** 0.5
+             s_i_star = s_mix_ph(
+                 p_star, inl.h.val_SI, inl.fluid_data, inl.mixing_rule,
+                 T0=inl.T.val_SI
+@@ -1071,7 +1071,7 @@ class CombustionEngine(CombustionChamber):
+         )
+ 
+         # internal irreversibilty
+-        self.P_irr_i = (1 / self.eta_mech.val - 1) * self.P.val_SI
++        self.P_irr_i = (1 - 1 / self.eta_mech.val) * self.P.val_SI
+ 
+         # internal entropy flow and production
+         self.S_Q11 = self.Q1.val_SI / T_v_inner
+@@ -1080,8 +1080,8 @@ class CombustionEngine(CombustionChamber):
+         self.S_irr_i = self.P_irr_i / T_v_inner
+ 
+         # entropy production of heaters due to heat transfer
+-        self.S_Q1irr = self.S_Q12 - self.S_Q11
+-        self.S_Q2irr = self.S_Q22 - self.S_Q21
++        self.S_Q1irr = self.S_Q12 + self.S_Q11
++        self.S_Q2irr = self.S_Q22 + self.S_Q21
+ 
+         # calculate entropy production of combustion
+         self.S_comb = (
+diff --git a/tests/test_components/test_combustion_entropy.py b/tests/test_components/test_combustion_entropy.py
+index 2a2975c..c6d6555 100644
+--- a/tests/test_components/test_combustion_entropy.py
++++ b/tests/test_components/test_combustion_entropy.py
+@@ -190,3 +190,42 @@ def test_entropy_balance_of_engine():
+     assert engine.T_mcomb == approx(engine.ti.val_SI / engine.S_comb)
+     assert T_REF < engine.T_mcomb < 3000
+     assert engine.S_irr > 0
++
++
++def test_entropy_balance_of_engine_signs_and_ratio_units():
++    """CombustionEngine.entropy_balance must satisfy Second Law and SI pr invariance."""
++    results = {}
++    for ratio_unit, pr_val, lamb_val in [("-", 0.90, 2.0), ("%", 90.0, 200.0)]:
++        nw = Network(iterinfo=False)
++        nw.units.set_defaults(temperature="degC", pressure="bar", ratio=ratio_unit)
++        engine = CombustionEngine("engine")
++        c1 = Connection(Source("air"), "out1", engine, "in3")
++        c2 = Connection(Source("fuel"), "out1", engine, "in4")
++        c3 = Connection(engine, "out3", Sink("flue"), "in1")
++        c4 = Connection(Source("w1"), "out1", engine, "in1")
++        c5 = Connection(Source("w2"), "out1", engine, "in2")
++        c6 = Connection(engine, "out1", Sink("w3"), "in1")
++        c7 = Connection(engine, "out2", Sink("w4"), "in1")
++        e1 = PowerConnection(engine, "power", PowerSink("grid"), "power")
++        nw.add_conns(c1, c2, c3, c4, c5, c6, c7, e1)
++        engine.set_attr(pr1=pr_val, pr2=pr_val, lamb=lamb_val, ti=1e6)
++        c1.set_attr(p=5, T=25, fluid=AIR)
++        c2.set_attr(T=25, fluid={"CH4": 1})
++        c4.set_attr(p=3, T=60, m=50, fluid={"H2O": 1})
++        c5.set_attr(p=3, T=80, m=50, fluid={"H2O": 1})
++        nw.solve("design")
++        nw.assert_convergence()
++        engine.entropy_balance()
++        s_gen_exact = (
++            engine.S_Qcomb
++            - engine.S_Qloss
++            + c4.m.val_SI * (c6.s.val_SI - c4.s.val_SI)
++            + c5.m.val_SI * (c7.s.val_SI - c5.s.val_SI)
++        )
++        assert engine.P_irr_i == approx((1 - 1 / engine.eta_mech.val) * engine.P.val_SI)
++        assert engine.S_irr_i > 0
++        assert engine.S_comb + engine.S_irr == approx(s_gen_exact)
++        results[ratio_unit] = (engine.S_irr1, engine.S_irr2)
++
++    assert results["%"][0] == approx(results["-"][0], rel=1e-4)
++    assert results["%"][1] == approx(results["-"][1], rel=1e-4)

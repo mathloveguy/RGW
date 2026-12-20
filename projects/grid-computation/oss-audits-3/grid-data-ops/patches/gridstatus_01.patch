@@ -1,0 +1,36 @@
+diff --git a/gridstatus/ercot.py b/gridstatus/ercot.py
+index f49d498..c1dd0d1 100644
+--- a/gridstatus/ercot.py
++++ b/gridstatus/ercot.py
+@@ -1179,8 +1179,6 @@ class Ercot(ISOBase):
+             if df["Interval End"].dt.tz is not None:
+                 df["Interval End"] = df["Interval End"].dt.tz_convert(
+                     self.default_timezone,
+-                    ambiguous=True,
+-                    nonexistent="shift_forward",
+                 )
+             else:
+                 df["Interval End"] = df["Interval End"].dt.round("h")
+diff --git a/gridstatus/tests/test_ercot_post_settlements_tz_convert.py b/gridstatus/tests/test_ercot_post_settlements_tz_convert.py
+new file mode 100644
+index 0000000..79a04f2
+--- /dev/null
++++ b/gridstatus/tests/test_ercot_post_settlements_tz_convert.py
+@@ -0,0 +1,17 @@
++import pandas as pd
++
++from gridstatus.ercot import Ercot
++
++
++def test_process_post_settlements_load_data_tz_aware_interval_end():
++    cols = ["COAST", "EAST", "FWEST", "NORTH", "NCENT", "SOUTH", "SCENT", "WEST", "ERCOT"]
++    df = pd.DataFrame(
++        [
++            [ts] + [100.0] * 8 + [800.0]
++            for ts in pd.date_range("2026-07-01 01:00", periods=3, freq="h", tz="UTC")
++        ],
++        columns=["Hour Ending"] + cols,
++    )
++    out = Ercot()._process_post_settlements_load_data(df)
++    assert str(out["Interval End"].dt.tz) == "US/Central"
++    assert (out["Interval End"] - out["Interval Start"] == pd.Timedelta(hours=1)).all()

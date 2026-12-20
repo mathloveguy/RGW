@@ -1,0 +1,94 @@
+diff --git a/fine/storage.py b/fine/storage.py
+index cb5356c..0213b51 100644
+--- a/fine/storage.py
++++ b/fine/storage.py
+@@ -1005,11 +1005,13 @@ class StorageModel(ComponentModel):
+ 
+             def cyclicState(pyM, loc, compName, ip, p):
+                 offsetUp_ = (
+-                    offsetUp[loc, compName, 0] if (loc, compName, 0) in offsetUp else 0
++                    offsetUp[loc, compName, ip, 0]
++                    if (loc, compName, ip, 0) in offsetUp
++                    else 0
+                 )
+                 offsetDown_ = (
+-                    offsetDown[loc, compName, 0]
+-                    if (loc, compName, 0) in offsetDown
++                    offsetDown[loc, compName, ip, 0]
++                    if (loc, compName, ip, 0) in offsetDown
+                     else 0
+                 )
+                 return SOC[loc, compName, ip, 0, 0] == SOC[
+@@ -1023,13 +1025,13 @@ class StorageModel(ComponentModel):
+             def cyclicState(pyM, loc, compName, ip, p):
+                 tLast = esM.numberOfInterPeriodTimeSteps
+                 offsetUp_ = (
+-                    offsetUp[loc, compName, tLast]
+-                    if (loc, compName, tLast) in offsetUp
++                    offsetUp[loc, compName, ip, tLast]
++                    if (loc, compName, ip, tLast) in offsetUp
+                     else 0
+                 )
+                 offsetDown_ = (
+-                    offsetDown[loc, compName, tLast]
+-                    if (loc, compName, tLast) in offsetDown
++                    offsetDown[loc, compName, ip, tLast]
++                    if (loc, compName, ip, tLast) in offsetDown
+                     else 0
+                 )
+                 return SOCInter[loc, compName, ip, 0] == SOCInter[
+@@ -1173,13 +1175,13 @@ class StorageModel(ComponentModel):
+ 
+         def connectInterSOC(pyM, loc, compName, ip, pInter):
+             offsetUp_ = (
+-                offsetUp[loc, compName, pInter]
+-                if (loc, compName, pInter) in offsetUp
++                offsetUp[loc, compName, ip, pInter]
++                if (loc, compName, ip, pInter) in offsetUp
+                 else 0
+             )
+             offsetDown_ = (
+-                offsetDown[loc, compName, pInter]
+-                if (loc, compName, pInter) in offsetDown
++                offsetDown[loc, compName, ip, pInter]
++                if (loc, compName, ip, pInter) in offsetDown
+                 else 0
+             )
+             if not esM.pyM.hasSegmentation:
+diff --git a/test/test_storage_soc_offset_keys.py b/test/test_storage_soc_offset_keys.py
+new file mode 100644
+index 0000000..948c3ba
+--- /dev/null
++++ b/test/test_storage_soc_offset_keys.py
+@@ -0,0 +1,31 @@
++import pandas as pd
++import pytest
++import fine as fn
++
++
++@pytest.mark.parametrize("use_tsa", [False, True])
++def test_soc_offset_variables_included_in_constraints(use_tsa):
++    n_steps = 8 if use_tsa else 4
++    esM = fn.EnergySystemModel(
++        locations={"A"},
++        commodities={"el"},
++        numberOfTimeSteps=n_steps,
++        hoursPerTimeStep=1,
++        commodityUnitsDict={"el": "MW"},
++        costUnit="EUR",
++        lengthUnit="km",
++        verboseLogLevel=2,
++    )
++    esM.add(fn.Source(esM=esM, name="src", commodity="el", hasCapacityVariable=False, opexPerOperation=1.0))
++    esM.add(fn.Sink(esM=esM, name="load", commodity="el", hasCapacityVariable=False, operationRateFix=pd.DataFrame({"A": [10.0] * n_steps})))
++    esM.add(fn.Storage(esM=esM, name="bat", commodity="el", hasCapacityVariable=True, capacityFix=pd.Series({"A": 50.0}), socOffsetUp=0.1, socOffsetDown=0.1))
++    if use_tsa:
++        esM.aggregateTemporally(n_clusters=1, period_duration=4, segments=None)
++    esM.declareOptimizationProblem(timeSeriesAggregation=use_tsa)
++    cyclic_expr = str(esM.pyM.ConstrCyclicState_stor[("A", "bat", 0, 0)].expr)
++    assert "stateOfChargeOffsetUp_stor" in cyclic_expr
++    assert "stateOfChargeOffsetDown_stor" in cyclic_expr
++    if use_tsa:
++        inter_expr = str(esM.pyM.ConstrInterSOC_stor[("A", "bat", 0, 0)].expr)
++        assert "stateOfChargeOffsetUp_stor" in inter_expr
++        assert "stateOfChargeOffsetDown_stor" in inter_expr

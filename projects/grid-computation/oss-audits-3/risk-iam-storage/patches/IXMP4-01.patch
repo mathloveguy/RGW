@@ -1,0 +1,44 @@
+diff --git a/ixmp4/core/meta.py b/ixmp4/core/meta.py
+index 6317f77..394178b 100644
+--- a/ixmp4/core/meta.py
++++ b/ixmp4/core/meta.py
+@@ -155,7 +155,7 @@ def numpy_to_pytype(
+     value: MetaValueType | np.generic | None,
+ ) -> MetaValueType | None:
+     """Cast numpy-types to basic Python types"""
+-    if value is np.nan:  # np.nan is cast to 'float', not None
++    if isinstance(value, (float, np.floating)) and np.isnan(value):
+         return None
+     elif isinstance(value, np.generic):
+         return cast(MetaValueType, value.item())
+diff --git a/tests/core/test_meta.py b/tests/core/test_meta.py
+index 23b5fde..5a88a17 100644
+--- a/tests/core/test_meta.py
++++ b/tests/core/test_meta.py
+@@ -32,6 +32,8 @@ class TestMetaData(MetaTest):
+                 "mstr": "foo",
+                 "mnone": None,  # <- should be ignored
+                 "mnan": np.nan,  # <-'
++                "mfloatnan": float("nan"),  # <-'
++                "mnpfloatnan": np.float64("nan"),  # <-'
+             }
+             run.meta["mfloat"] = -1.9
+ 
+@@ -85,6 +87,17 @@ class TestMetaData(MetaTest):
+ 
+         assert dict(run.meta) == {"mstr": "foo", "mfloat": -1.9}
+ 
++        with run.transact("Delete meta data with `float('nan')`"):
++            run.meta["mstr"] = float("nan")
++        assert dict(run.meta) == {"mfloat": -1.9}
++
++        with run.transact("Delete meta data with `np.float64('nan')`"):
++            run.meta["mfloat"] = np.float64("nan")
++        assert dict(run.meta) == {}
++
++        with run.transact("Restore meta data for `None` deletion"):
++            run.meta = {"mstr": "foo", "mfloat": -1.9}
++
+         with run.transact("Delete meta data with `None`"):
+             run.meta["mfloat"] = None
+ 

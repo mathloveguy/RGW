@@ -1,0 +1,48 @@
+diff --git a/egret/model_library/transmission/tests/test_ptdf_factorization_interfaces.py b/egret/model_library/transmission/tests/test_ptdf_factorization_interfaces.py
+new file mode 100644
+index 0000000..56877b8
+--- /dev/null
++++ b/egret/model_library/transmission/tests/test_ptdf_factorization_interfaces.py
+@@ -0,0 +1,29 @@
++import unittest
++from egret.model_library.transmission.tx_calc import calculate_ptdf_factorization
++
++
++class TestPtdfFactorizationInterfaces(unittest.TestCase):
++    def test_interfaces_without_mapping_branch_to_idx(self):
++        buses = {"b1": {"vm": 1.0, "va": 0.0}, "b2": {"vm": 1.0, "va": 0.0}}
++        branches = {
++            "l1": {
++                "branch_type": "line",
++                "from_bus": "b1",
++                "to_bus": "b2",
++                "resistance": 0.01,
++                "reactance": 0.1,
++                "charging_susceptance": 0.0,
++            }
++        }
++        interfaces = {"if1": {"lines": ["l1"], "line_orientation": [1]}}
++        res = calculate_ptdf_factorization(
++            branches,
++            buses,
++            ["l1"],
++            ["b1", "b2"],
++            "b1",
++            interfaces=interfaces,
++            index_set_interface=["if1"],
++        )
++        self.assertEqual(len(res), 6)
++        self.assertEqual(res[-1].shape, (1, 1))
+diff --git a/egret/model_library/transmission/tx_calc.py b/egret/model_library/transmission/tx_calc.py
+index f87308d..8e86f26 100644
+--- a/egret/model_library/transmission/tx_calc.py
++++ b/egret/model_library/transmission/tx_calc.py
+@@ -704,7 +704,7 @@ def calculate_ptdf_factorization(branches,buses,index_set_branch,index_set_bus,r
+     if interfaces is None:
+         return MLU_MP, B_dA, ref_bus_mask, contingency_compensators
+     else:
+-        if mapping_bus_to_idx is None:
++        if mapping_branch_to_idx is None:
+             mapping_branch_to_idx = {branch_n: i for i, branch_n in enumerate(index_set_branch)}
+         I = _calculate_interface_matrix(interfaces, index_set_interface, mapping_branch_to_idx)
+         B_dA_I = I@B_dA

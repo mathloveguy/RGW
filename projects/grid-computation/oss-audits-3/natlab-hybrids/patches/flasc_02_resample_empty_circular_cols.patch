@@ -1,0 +1,30 @@
+diff --git a/flasc/data_processing/time_operations.py b/flasc/data_processing/time_operations.py
+index 4bf4cf2..7ebd29a 100644
+--- a/flasc/data_processing/time_operations.py
++++ b/flasc/data_processing/time_operations.py
+@@ -389,6 +389,8 @@ def df_resample_by_interpolation(
+     for ii, c in enumerate(cols_to_interp):
+         if isinstance(circular_cols, bool):
+             wrap_around_360 = circular_cols
++        elif len(circular_cols) == 0:
++            wrap_around_360 = False
+         elif isinstance(circular_cols[0], bool):
+             wrap_around_360 = circular_cols[ii]
+         elif isinstance(circular_cols[0], str):
+diff --git a/tests/test_resample_empty_circular_cols.py b/tests/test_resample_empty_circular_cols.py
+new file mode 100644
+index 0000000..61fb8f3
+--- /dev/null
++++ b/tests/test_resample_empty_circular_cols.py
+@@ -0,0 +1,11 @@
++import numpy as np
++import pandas as pd
++
++from flasc.data_processing.time_operations import df_resample_by_interpolation
++
++
++def test_df_resample_by_interpolation_empty_circular_cols():
++    t = pd.date_range("2024-01-01 00:00", periods=5, freq="1min")
++    df = pd.DataFrame({"time": t, "ws": [5.0, 6.0, 7.0, 8.0, 9.0]})
++    out = df_resample_by_interpolation(df, t, circular_cols=[], verbose=False)
++    assert np.allclose(out["ws"].to_numpy(), [5.0, 6.0, 7.0, 8.0, 9.0])

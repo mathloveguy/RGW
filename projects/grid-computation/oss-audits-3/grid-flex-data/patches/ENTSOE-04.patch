@@ -1,0 +1,36 @@
+diff --git a/entsoe/series_parsers.py b/entsoe/series_parsers.py
+index 3d33e47..d0008cb 100644
+--- a/entsoe/series_parsers.py
++++ b/entsoe/series_parsers.py
+@@ -76,7 +76,7 @@ def _parse_datetimeindex(soup, tz=None):
+             # because that week contains 169 hours instead of 168.
+             index = index[:-1]
+         index = index.tz_convert("UTC")
+-    elif index.to_series().diff().min() >= pd.Timedelta('1D') and end.hour == start.hour + 1:
++    elif index.to_series().diff().min() >= pd.Timedelta('1D') and (end.hour - start.hour) % 24 == 1:
+         # For a daily or larger granularity, if we jump over the DST date in October,
+         # date_range erronously returns an additional index element
+         # because the period contains one extra hour.
+diff --git a/tests/test_datetimeindex_dst_offline.py b/tests/test_datetimeindex_dst_offline.py
+new file mode 100644
+index 0000000..afcb8b7
+--- /dev/null
++++ b/tests/test_datetimeindex_dst_offline.py
+@@ -0,0 +1,17 @@
++from bs4 import BeautifulSoup
++import pandas as pd
++
++from entsoe.series_parsers import _parse_datetimeindex
++
++
++def test_parse_datetimeindex_handles_london_autumn_dst_wraparound():
++    xml = (
++        "<Period>"
++        "<timeInterval><start>2025-10-25T23:00Z</start><end>2025-10-27T00:00Z</end></timeInterval>"
++        "<resolution>P1D</resolution>"
++        "</Period>"
++    )
++    soup = BeautifulSoup(xml, "html.parser")
++    idx = _parse_datetimeindex(soup)
++    assert len(idx) == 1
++    assert idx[0] == pd.Timestamp("2025-10-25T23:00Z")

@@ -1,0 +1,30 @@
+diff --git a/src/dhnx/gistools/geometry_operations.py b/src/dhnx/gistools/geometry_operations.py
+index 6f306fa..a693e62 100644
+--- a/src/dhnx/gistools/geometry_operations.py
++++ b/src/dhnx/gistools/geometry_operations.py
+@@ -14,6 +14,8 @@ SPDX-License-Identifier: MIT
+ """
+ 
+ 
++from __future__ import annotations
++
+ import logging
+ import math
+ 
+diff --git a/tests/test_import_without_geopandas.py b/tests/test_import_without_geopandas.py
+new file mode 100644
+index 0000000..647e0b7
+--- /dev/null
++++ b/tests/test_import_without_geopandas.py
+@@ -0,0 +1,11 @@
++import subprocess
++import sys
++
++
++def test_import_dhnx_without_geopandas():
++    proc = subprocess.run(
++        [sys.executable, "-c", "import sys; sys.modules['geopandas'] = None; import dhnx"],
++        capture_output=True,
++        text=True,
++    )
++    assert proc.returncode == 0, proc.stderr

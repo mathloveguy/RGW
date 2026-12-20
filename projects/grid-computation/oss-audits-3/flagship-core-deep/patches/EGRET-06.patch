@@ -1,0 +1,31 @@
+diff --git a/egret/model_library/transmission/branch.py b/egret/model_library/transmission/branch.py
+index 0d8fbdb..5eed910 100644
+--- a/egret/model_library/transmission/branch.py
++++ b/egret/model_library/transmission/branch.py
+@@ -1038,7 +1038,7 @@ def declare_ineq_p_contingency_branch_thermal_bounds(model, index_set,
+ 
+     if approximation_type == ApproximationType.BTHETA or \
+             approximation_type == ApproximationType.PTDF:
+-        for (contingency_name, branch_name) in con_set:
++        for (contingency_name, branch_name) in index_set:
+             limit = pc_thermal_limits[branch_name]
+             if limit is None:
+                 continue
+diff --git a/egret/model_library/transmission/tests/test_contingency_thermal_bounds.py b/egret/model_library/transmission/tests/test_contingency_thermal_bounds.py
+new file mode 100644
+index 0000000..ab03d64
+--- /dev/null
++++ b/egret/model_library/transmission/tests/test_contingency_thermal_bounds.py
+@@ -0,0 +1,12 @@
++import unittest
++import pyomo.environ as pe
++from egret.model_library.transmission.branch import declare_ineq_p_contingency_branch_thermal_bounds
++
++
++class TestContingencyThermalBounds(unittest.TestCase):
++    def test_builds_constraint_over_index_set(self):
++        con_set = [("c1", "l1")]
++        m = pe.ConcreteModel()
++        m.pfc = pe.Var(con_set)
++        declare_ineq_p_contingency_branch_thermal_bounds(m, con_set, {"l1": 100.0})
++        self.assertIn(("c1", "l1"), m.ineq_pf_contingency_branch_thermal_bounds)

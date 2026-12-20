@@ -1,0 +1,61 @@
+diff --git a/foxes/models/wake_models/wind/turbopark.py b/foxes/models/wake_models/wind/turbopark.py
+index 2215f71..af38b29 100644
+--- a/foxes/models/wake_models/wind/turbopark.py
++++ b/foxes/models/wake_models/wind/turbopark.py
+@@ -528,7 +528,7 @@ class TurbOParkWakeIX(GaussianWakeModel):
+             # calculate sigma:
+             # beta = np.sqrt(0.5 * (1 + np.sqrt(1.0 - ct)) / np.sqrt(1.0 - ct))
+             a = self.induction.ct2a(ct)
+-            beta = (1 - a) / (1 - 2 * a)
++            beta = np.clip((1 - a) / (1 - 2 * a), 0, 3)
+             epsilon = self.sbeta_factor * np.sqrt(beta)
+             del a, beta
+ 
+diff --git a/tests/2_models/model_smoke/test_wake_models.py b/tests/2_models/model_smoke/test_wake_models.py
+index 09c5cea..038a126 100644
+--- a/tests/2_models/model_smoke/test_wake_models.py
++++ b/tests/2_models/model_smoke/test_wake_models.py
+@@ -28,3 +28,43 @@ MODEL_PATHS = [
+ )
+ def test_wake_models_smoke(model_path, tmp_path):
+     run_model_smoke(model_path, tmp_path)
++
++
++def test_turbopark_ix_high_ct_beta_clipped():
++    """TurbOParkWakeIX must clip beta to [0, 3] like TurbOParkWake for Ct > 1.178."""
++    import numpy as np
++    import pandas as pd
++    import foxes
++    import foxes.variables as FV
++
++    mbook = foxes.ModelBook()
++    mbook.wake_models["ti_ch"] = foxes.models.wake_models.ti.CrespoHernandezTIWake(
++        superposition="ti_quadratic", k=0.04
++    )
++    mbook.wake_models["tpix_madsen"] = foxes.models.wake_models.wind.TurbOParkWakeIX(
++        superposition="ws_linear", dx=10.0, k=0.04, induction="Madsen"
++    )
++    pc = pd.DataFrame(
++        {
++            "ws": [0.0, 3.0, 10.0, 25.0],
++            "P": [0.0, 0.0, 5000.0, 5000.0],
++            "ct": [0.0, 1.25, 1.25, 0.0],
++        }
++    )
++    mbook.turbine_types["high_ct"] = foxes.models.turbine_types.PCtFromTwo(
++        pc, pc, D=126.0, H=90.0
++    )
++    farm = foxes.WindFarm()
++    farm.add_turbine(foxes.Turbine(xy=[0.0, 0.0], turbine_models=["high_ct"]))
++    farm.add_turbine(foxes.Turbine(xy=[5 * 126.0, 0.0], turbine_models=["high_ct"]))
++    states = foxes.input.states.SingleStateStates(ws=8.0, wd=270.0, ti=0.06, rho=1.225)
++    res = foxes.algorithms.Downwind(
++        farm,
++        states,
++        rotor_model="centre",
++        wake_models=["ti_ch", "tpix_madsen"],
++        mbook=mbook,
++        max_wake_length_km=10.0,
++        verbosity=0,
++    ).calc_farm()
++    assert np.all(np.isfinite(res[FV.REWS].values))

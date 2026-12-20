@@ -1,0 +1,43 @@
+diff --git a/pvfactors/tests/test_viewfactors/test_calculator.py b/pvfactors/tests/test_viewfactors/test_calculator.py
+index 564dec0..bfaae10 100644
+--- a/pvfactors/tests/test_viewfactors/test_calculator.py
++++ b/pvfactors/tests/test_viewfactors/test_calculator.py
+@@ -171,3 +171,25 @@ def test_ts_view_factors():
+                                    decimal=6)
+     np.testing.assert_almost_equal(expected_vf_to_sky, view_factors['to_sky'],
+                                    decimal=6)
++
++
++def test_vfcalculator_build_ts_vf_aoi_matrix_does_not_mutate_vf_matrix():
++    """build_ts_vf_aoi_matrix must copy self.vf_matrix instead of mutating it."""
++    pvarray = OrderedPVArray.init_from_dict({
++        "n_pvrows": 2, "pvrow_height": 1.5, "pvrow_width": 2.0,
++        "axis_azimuth": 0., "gcr": 0.4, "cut": {},
++    })
++    pvarray.fit(
++        solar_zenith=np.array([30.]),
++        solar_azimuth=np.array([90.]),
++        surface_tilt=np.array([20.]),
++        surface_azimuth=np.array([90.]),
++    )
++    faoi = lambda aoi: np.where(aoi < 90, 0.9, 0.8)
++    vfc = VFCalculator(faoi_fn_front=faoi, faoi_fn_back=faoi)
++    vfc.fit(1)
++    vf_mat = vfc.build_ts_vf_matrix(pvarray)
++    before = vf_mat.copy()
++    vf_aoi = vfc.build_ts_vf_aoi_matrix(pvarray, None)
++    assert vf_aoi is not vf_mat
++    np.testing.assert_allclose(vf_mat, before)
+diff --git a/pvfactors/viewfactors/calculator.py b/pvfactors/viewfactors/calculator.py
+index aa8e844..59e5048 100644
+--- a/pvfactors/viewfactors/calculator.py
++++ b/pvfactors/viewfactors/calculator.py
+@@ -153,7 +153,7 @@ class VFCalculator(object):
+         n_ts_surfaces = pvarray.n_ts_surfaces
+         vf_aoi_matrix = np.zeros(
+             (n_ts_surfaces + 1, n_ts_surfaces + 1, n_steps),
+-            dtype=float) if self.vf_matrix is None else self.vf_matrix
++            dtype=float) if self.vf_matrix is None else self.vf_matrix.copy()
+ 
+         # Get timeseries objects
+         ts_ground = pvarray.ts_ground

@@ -1,0 +1,40 @@
+diff --git a/ochre/Equipment/HVAC.py b/ochre/Equipment/HVAC.py
+index 5a238d6..5449e02 100644
+--- a/ochre/Equipment/HVAC.py
++++ b/ochre/Equipment/HVAC.py
+@@ -595,7 +595,9 @@ class HVAC(Equipment):
+             f"{self.end_use} EBM Max Energy (kWh)": total_capacitance * (max_temp - ref_temp) * self.hvac_mult,
+             f"{self.end_use} EBM Max Power (kW)": self.capacity_max * self.eir / 1000,
+             f"{self.end_use} EBM Efficiency (-)": 1 / self.eir,
+-            f"{self.end_use} EBM Baseline Power (kW)": self.capacity_ideal if self.use_ideal_capacity else None,
++            f"{self.end_use} EBM Baseline Power (kW)": (
++                self.capacity_ideal * self.eir / 1000 if self.use_ideal_capacity else None
++            ),
+         }
+ 
+ 
+diff --git a/test/test_equipment/test_hvac_ebm_baseline.py b/test/test_equipment/test_hvac_ebm_baseline.py
+new file mode 100644
+index 0000000..7fd236f
+--- /dev/null
++++ b/test/test_equipment/test_hvac_ebm_baseline.py
+@@ -0,0 +1,19 @@
++import pytest
++
++from ochre.Equipment.HVAC import HeatPumpHeater
++from test.test_equipment.test_hvac import create_heater_args, create_minimal_envelope
++
++
++def test_ebm_baseline_power_units_kw():
++    """EBM Baseline Power (kW) must convert thermal capacity (W) to electric kW."""
++    envelope = create_minimal_envelope()
++    args = create_heater_args(envelope, use_ideal_capacity=True)
++    args["EIR (-)"] = 0.3
++    hp = HeatPumpHeater(**args)
++    hp.capacity_ideal = 3000.0
++    hp.capacity_max = 5000.0
++    hp.eir = 0.3
++
++    ebm = hp.make_equivalent_battery_model()
++    assert ebm["HVAC Heating EBM Baseline Power (kW)"] == pytest.approx(0.9)
++    assert ebm["HVAC Heating EBM Max Power (kW)"] == pytest.approx(1.5)

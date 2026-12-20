@@ -1,0 +1,49 @@
+diff --git a/pvdeg/degradation.py b/pvdeg/degradation.py
+index caa617f..a80d402 100644
+--- a/pvdeg/degradation.py
++++ b/pvdeg/degradation.py
+@@ -892,7 +892,7 @@ def degradation_spectral(
+     data["G_integral"] = irr.sum(axis=1)
+ 
+     EApR = -Ea / R_GAS
+-    C4 = np.exp(EApR / temp)
++    C4 = np.exp(EApR / (temp + 273.15))
+ 
+     RHn = rh**n
+     data["Arr_integrand"] = C4 * RHn
+diff --git a/tests/test_degradation.py b/tests/test_degradation.py
+index eca9163..565a1a4 100644
+--- a/tests/test_degradation.py
++++ b/tests/test_degradation.py
+@@ -330,3 +330,31 @@ def test_arrhenius_action_spectra_uneven_time_one_DataFrame():
+     df = pd.concat([df, times, spectra], axis=1)
+     result = pvdeg.degradation.arrhenius(weather_df=df, p=0.5, n=1, Ea=40, C2=0.07)
+     assert result == pytest.approx(2.928567627e-9, abs=1e-13)
++
++
++def test_degradation_spectral_uses_kelvin():
++    idx = pd.RangeIndex(3)
++    spectra = pd.Series([[0.5, 1.0, 0.8]] * 3, index=idx)
++    rh = pd.Series([50.0, 50.0, 50.0], index=idx)
++    wavelengths = np.array([300, 325, 350])
++    Ea = 50.0
++    temp_c = pd.Series([25.0, 25.0, 25.0], index=idx)
++
++    baseline = pvdeg.degradation.degradation_spectral(
++        spectra=spectra, rh=rh, temp=temp_c, wavelengths=wavelengths, time=None, Ea=0.0
++    )
++    actual = pvdeg.degradation.degradation_spectral(
++        spectra=spectra, rh=rh, temp=temp_c, wavelengths=wavelengths, time=None, Ea=Ea
++    )
++    expected = baseline * np.exp(-Ea / (pvdeg.degradation.R_GAS * (25.0 + 273.15)))
++    assert actual == pytest.approx(expected, rel=1e-9, abs=0)
++
++    actual_zero = pvdeg.degradation.degradation_spectral(
++        spectra=spectra,
++        rh=rh,
++        temp=pd.Series([0.0] * 3, index=idx),
++        wavelengths=wavelengths,
++        time=None,
++        Ea=Ea,
++    )
++    assert np.isfinite(actual_zero) and actual_zero > 0.0

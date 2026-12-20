@@ -1,0 +1,44 @@
+diff --git a/src/otoole/results/result_package.py b/src/otoole/results/result_package.py
+index d884c5f..4d4dcab 100644
+--- a/src/otoole/results/result_package.py
++++ b/src/otoole/results/result_package.py
+@@ -1124,9 +1124,8 @@ def capital_recovery_factor(
+     else:
+         values = discount_rate_idv["VALUE"].copy()
+         crf = discount_rate_idv.reindex(index)
+-        # This is a hack to get around the fact that the discount rate is
+-        # indexed by REGION and not REGION, TECHNOLOGY
+-        crf[:] = values
++        # Broadcast REGION-indexed discount rates across (REGION, TECHNOLOGY)
++        crf["VALUE"] = values.reindex(crf.index.get_level_values("REGION")).to_numpy()
+         crf["VALUE"] = calc_crf(crf, operational_life["VALUE"])
+ 
+     return crf.reset_index()[["REGION", "TECHNOLOGY", "VALUE"]].set_index(
+diff --git a/tests/results/test_crf_region_fallback.py b/tests/results/test_crf_region_fallback.py
+new file mode 100644
+index 0000000..2c5efc9
+--- /dev/null
++++ b/tests/results/test_crf_region_fallback.py
+@@ -0,0 +1,22 @@
++import pandas as pd
++
++from otoole.results.result_package import capital_recovery_factor
++
++
++def test_crf_multi_region_multi_tech_region_only_discount_rate():
++    dr = pd.DataFrame(
++        {"REGION": ["R1", "R2"], "VALUE": [0.05, 0.10]}
++    ).set_index("REGION")
++    op_life = pd.DataFrame(
++        {
++            "REGION": ["R1", "R1", "R2", "R2"],
++            "TECHNOLOGY": ["T1", "T2", "T1", "T2"],
++            "VALUE": [10.0, 20.0, 10.0, 20.0],
++        }
++    ).set_index(["REGION", "TECHNOLOGY"])
++    actual = capital_recovery_factor(["R1", "R2"], ["T1", "T2"], dr, op_life)
++    for (r, t), row in actual.iterrows():
++        rate = 1.0 + dr.loc[r, "VALUE"]
++        life = op_life.loc[(r, t), "VALUE"]
++        expected = (1.0 - rate ** (-1.0)) / (1.0 - rate ** (-life))
++        assert abs(row["VALUE"] - expected) < 1e-12

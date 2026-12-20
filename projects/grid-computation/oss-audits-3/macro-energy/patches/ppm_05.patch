@@ -1,0 +1,88 @@
+diff --git a/powerplantmatching/cleaning.py b/powerplantmatching/cleaning.py
+index 6c805ca..80621fc 100644
+--- a/powerplantmatching/cleaning.py
++++ b/powerplantmatching/cleaning.py
+@@ -480,12 +480,19 @@ def aggregate_units(
+     cols = config["target_columns"]
+     weighted_cols = list({"Efficiency", "Duration"} & set(cols))
+     str_cols = list({"Name", "Country", "Fueltype", "Technology", "Set"} & set(cols))
+-    props_for_groups = {k: v for k, v in AGGREGATION_FUNCTIONS.items() if k in cols}
++    weighted_cap_cols = {
++        f"_{c}_cap": df["Capacity"].where(df[c].notna()) for c in weighted_cols
++    }
++    props_for_groups = {
++        **{k: v for k, v in AGGREGATION_FUNCTIONS.items() if k in cols},
++        **{k: "sum" for k in weighted_cap_cols},
++    }
+ 
+     df = df.assign(
+         lat=df.lat.astype(float),
+         lon=df.lon.astype(float),
+         **df[weighted_cols].mul(df.Capacity, axis=0),
++        **weighted_cap_cols,
+         **df[str_cols].fillna("").astype(str),
+     )
+     if pre_clean_name:
+@@ -527,7 +534,10 @@ def aggregate_units(
+ 
+     df = (
+         df.assign(
+-            **df[weighted_cols].div(df["Capacity"], axis=0).where(lambda df: df != 0)
++            **{
++                c: df[c].div(df[f"_{c}_cap"].where(df[f"_{c}_cap"] > 0))
++                for c in weighted_cols
++            }
+         )
+         .reset_index(drop=True)
+         .pipe(clean_name)
+diff --git a/test/test_aggregate_units_nan_weights.py b/test/test_aggregate_units_nan_weights.py
+new file mode 100644
+index 0000000..9f36a0e
+--- /dev/null
++++ b/test/test_aggregate_units_nan_weights.py
+@@ -0,0 +1,45 @@
++# SPDX-FileCopyrightText: Contributors to powerplantmatching <https://github.com/pypsa/powerplantmatching>
++#
++# SPDX-License-Identifier: MIT
++
++from unittest.mock import patch
++
++import numpy as np
++import pandas as pd
++import pytest
++
++from powerplantmatching.cleaning import aggregate_units
++
++
++def test_aggregate_units_excludes_nan_rows_from_weight_denominator():
++    df = pd.DataFrame(
++        {
++            "Name": ["Plant Alpha", "Plant Alpha"],
++            "Fueltype": ["Hydro", "Hydro"],
++            "Technology": ["Pumped Storage", "Pumped Storage"],
++            "Set": ["Store", "Store"],
++            "Country": ["Germany", "Germany"],
++            "Capacity": [100.0, 100.0],
++            "Efficiency": [0.8, np.nan],
++            "Duration": [10.0, np.nan],
++            "Volume_Mm3": [np.nan, np.nan],
++            "DamHeight_m": [np.nan, np.nan],
++            "StorageCapacity_MWh": [np.nan, np.nan],
++            "DateIn": [2000.0, 2005.0],
++            "DateRetrofit": [np.nan, np.nan],
++            "DateMothball": [np.nan, np.nan],
++            "DateOut": [np.nan, np.nan],
++            "lat": [50.0, 50.0],
++            "lon": [8.0, 8.0],
++            "EIC": [np.nan, np.nan],
++            "projectID": ["p1", "p2"],
++        }
++    )
++    dups = pd.DataFrame({"one": [0, 1], "two": [1, 0]})
++    with patch("powerplantmatching.cleaning.duke", return_value=dups):
++        agg = aggregate_units(df, dataset_name="TEST", country_wise=False)
++
++    assert len(agg) == 1
++    assert agg.loc[0, "Capacity"] == pytest.approx(200.0)
++    assert agg.loc[0, "Efficiency"] == pytest.approx(0.8)
++    assert agg.loc[0, "Duration"] == pytest.approx(10.0)

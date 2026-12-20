@@ -1,0 +1,34 @@
+diff --git a/rdtools/aggregation.py b/rdtools/aggregation.py
+index 4116c91..a2d5eda 100644
+--- a/rdtools/aggregation.py
++++ b/rdtools/aggregation.py
+@@ -22,7 +22,9 @@ def aggregation_insol(energy_normalized, insolation, frequency='D'):
+     aggregated : pandas.Series
+         Insolation weighted average, aggregated at frequency
+     '''
+-    aggregated = (insolation * energy_normalized).resample(frequency, origin='start_day').sum() / \
+-        insolation.resample(frequency, origin='start_day').sum()
++    valid = energy_normalized.notna() & insolation.notna()
++    aggregated = (insolation * energy_normalized).where(valid).resample(
++        frequency, origin='start_day'
++    ).sum() / insolation.where(valid).resample(frequency, origin='start_day').sum()
+ 
+     return aggregated
+diff --git a/rdtools/test/aggregation_test.py b/rdtools/test/aggregation_test.py
+index aad1be3..8f2cb69 100644
+--- a/rdtools/test/aggregation_test.py
++++ b/rdtools/test/aggregation_test.py
+@@ -23,6 +23,13 @@ class AggregationTestCase(unittest.TestCase):
+     def test_aggregation_freq(self):
+         self.assertEqual(str(self.aggregated.index.freq), '<Day>')
+ 
++    def test_aggregation_insol_ignores_nan_energy_in_denominator(self):
++        ind = pd.date_range('2015-01-01', periods=4, freq='6h')
++        insol = pd.Series([500.0, 500.0, 500.0, 500.0], index=ind)
++        energy = pd.Series([1.0, float('nan'), 1.0, 1.0], index=ind)
++        agg = aggregation_insol(energy, insol, frequency='D')
++        self.assertAlmostEqual(agg.iloc[0], 1.0)
++
+ 
+ if __name__ == '__main__':
+     unittest.main()

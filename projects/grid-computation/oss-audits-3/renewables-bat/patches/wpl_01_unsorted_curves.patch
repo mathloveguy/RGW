@@ -1,0 +1,68 @@
+diff --git a/tests/test_wind_turbine.py b/tests/test_wind_turbine.py
+index 9719102..0f94b26 100644
+--- a/tests/test_wind_turbine.py
++++ b/tests/test_wind_turbine.py
+@@ -103,3 +103,35 @@ class TestWindTurbine:
+         }
+         with pytest.raises(ValueError, match=err_msg):
+             WindTurbine(**char)
++
++    def test_unsorted_power_and_cp_curves_are_sorted(self):
++        """User-supplied curves must be sorted by wind_speed on init."""
++        import numpy as np
++        import pandas as pd
++
++        pc = pd.DataFrame(
++            {
++                "wind_speed": [25.0, 10.0, 3.0, 0.0, 14.0, 25.1],
++                "value": [3e6, 1.5e6, 0.0, 0.0, 3e6, 0.0],
++            }
++        )
++        cp = pd.DataFrame(
++            {
++                "wind_speed": [15.0, 8.0, 3.0, 0.0],
++                "value": [0.2, 0.45, 0.0, 0.0],
++            }
++        )
++        wt = WindTurbine(
++            hub_height=100,
++            nominal_power=3e6,
++            rotor_diameter=100,
++            power_curve=pc,
++            power_coefficient_curve=cp,
++            path=None,
++        )
++        assert wt.power_curve["wind_speed"].is_monotonic_increasing
++        assert wt.power_coefficient_curve["wind_speed"].is_monotonic_increasing
++        assert np.array_equal(wt.power_curve.index.to_numpy(), np.arange(len(pc)))
++        assert np.array_equal(
++            wt.power_coefficient_curve.index.to_numpy(), np.arange(len(cp))
++        )
+diff --git a/windpowerlib/wind_turbine.py b/windpowerlib/wind_turbine.py
+index fd068fa..aad854f 100644
+--- a/windpowerlib/wind_turbine.py
++++ b/windpowerlib/wind_turbine.py
+@@ -198,7 +198,9 @@ class WindTurbine(object):
+                 )
+             # sort power (coefficient) curve by wind speed
+             if isinstance(self.power_curve, pd.DataFrame):
+-                self.power_curve.sort_values(by="wind_speed")
++                self.power_curve = self.power_curve.sort_values(
++                    by="wind_speed"
++                ).reset_index(drop=True)
+             elif self.power_curve is not None:
+                 msg = (
+                     "Type of power curve of {} is {} but should be "
+@@ -208,7 +210,11 @@ class WindTurbine(object):
+                     msg.format(self.__repr__(), type(self.power_curve))
+                 )
+             if isinstance(self.power_coefficient_curve, pd.DataFrame):
+-                self.power_coefficient_curve.sort_values(by="wind_speed")
++                self.power_coefficient_curve = (
++                    self.power_coefficient_curve.sort_values(
++                        by="wind_speed"
++                    ).reset_index(drop=True)
++                )
+             elif self.power_coefficient_curve is not None:
+                 msg = (
+                     "Type of power coefficient curve of {} is {} but "

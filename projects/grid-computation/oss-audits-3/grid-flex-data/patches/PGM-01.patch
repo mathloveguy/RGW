@@ -1,0 +1,77 @@
+diff --git a/src/power_grid_model/validation/_rules.py b/src/power_grid_model/validation/_rules.py
+index c8c9fbd..c55af25 100644
+--- a/src/power_grid_model/validation/_rules.py
++++ b/src/power_grid_model/validation/_rules.py
+@@ -1001,23 +1001,17 @@ def all_same_current_angle_measurement_type_on_terminal(
+         A list containing zero or more MixedCurrentAngleMeasurementTypeErrors; listing all the ids of
+         components where the current angle measurement type was not the same for the same terminal.
+     """
+-    sorted_indices = np.argsort(data[component][[measured_object_field, measured_terminal_type_field]])
+-    sorted_values = data[component][sorted_indices]
+-
+-    unique_current_measurements, measurement_sorted_indices = np.unique(
+-        sorted_values[[measured_object_field, measured_terminal_type_field, angle_measurement_type_field]],
+-        return_inverse=True,
+-    )
+-    _, terminal_sorted_indices = np.unique(
+-        unique_current_measurements[[measured_object_field, measured_terminal_type_field]], return_inverse=True
++    terminals = data[component][[measured_object_field, measured_terminal_type_field]]
++    unique_current_measurements = np.unique(
++        data[component][[measured_object_field, measured_terminal_type_field, angle_measurement_type_field]]
+     )
+-
+-    mixed_sorted_indices = np.setdiff1d(measurement_sorted_indices, terminal_sorted_indices)
+-    mixed_terminals = np.unique(
+-        sorted_values[mixed_sorted_indices][[measured_object_field, measured_terminal_type_field]]
++    unique_terminals, counts = np.unique(
++        unique_current_measurements[[measured_object_field, measured_terminal_type_field]],
++        return_counts=True,
+     )
++    mixed_terminals = unique_terminals[counts > 1]
+ 
+-    err = np.isin(data[component][[measured_object_field, measured_terminal_type_field]], mixed_terminals)
++    err = np.isin(terminals, mixed_terminals)
+     if err.any():
+         return [
+             MixedCurrentAngleMeasurementTypeError(
+diff --git a/tests/unit/validation/test_rules.py b/tests/unit/validation/test_rules.py
+index 5da78d8..c3e52ce 100644
+--- a/tests/unit/validation/test_rules.py
++++ b/tests/unit/validation/test_rules.py
+@@ -884,6 +884,36 @@ def test_all_same_current_angle_measurement_type_on_terminal(
+         )
+ 
+ 
++def test_all_same_current_angle_measurement_type_on_terminal_multi_terminal():
++    current_sensor = initialize_array(DatasetType.input, CT.sym_current_sensor, 4)
++    current_sensor[AT.id] = [10, 11, 12, 13]
++    current_sensor[AT.measured_object] = [1, 2, 2, 3]
++    current_sensor[AT.measured_terminal_type] = [MeasuredTerminalType.branch_from] * 4
++    current_sensor[AT.angle_measurement_type] = [
++        AngleMeasurementType.local_angle,
++        AngleMeasurementType.local_angle,
++        AngleMeasurementType.global_angle,
++        AngleMeasurementType.local_angle,
++    ]
++    data = {CT.sym_current_sensor.value: current_sensor}
++
++    errors = all_same_current_angle_measurement_type_on_terminal(
++        data=data,
++        component=CT.sym_current_sensor,
++        measured_object_field=AT.measured_object,
++        measured_terminal_type_field=AT.measured_terminal_type,
++        angle_measurement_type_field=AT.angle_measurement_type,
++    )
++
++    assert errors == [
++        MixedCurrentAngleMeasurementTypeError(
++            component=CT.sym_current_sensor,
++            fields=[AT.measured_object, AT.measured_terminal_type, AT.angle_measurement_type],
++            ids=[11, 12],
++        )
++    ]
++
++
+ def test_any_voltage_angle_measurement_if_global_current_measurement():
+     foo_dtype = [("id", "i4"), ("foofoo", "f8")]
+     bar_dtype = [("id", "i4"), ("foobar", "f8")]

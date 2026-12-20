@@ -1,0 +1,53 @@
+diff --git a/src/oemof/solph/processing.py b/src/oemof/solph/processing.py
+index 822e821..b1319b8 100644
+--- a/src/oemof/solph/processing.py
++++ b/src/oemof/solph/processing.py
+@@ -658,7 +658,7 @@ def _calculate_soc_from_inter_and_intra_soc(soc, storage, tsa_parameters):
+ 
+             soc_frames.append(soc_frame)
+         i_offset += len(tsa_period["order"])
+-        t_offset += i_offset * tsa_period["timesteps"]
++        t_offset += len(tsa_period["order"]) * tsa_period["timesteps"]
+     soc_ts = pd.concat(soc_frames)
+ 
+     soc_ts["timestep"] = range(len(soc_ts))
+diff --git a/tests/test_tsam_processing.py b/tests/test_tsam_processing.py
+index 52e8b88..55a0e52 100644
+--- a/tests/test_tsam_processing.py
++++ b/tests/test_tsam_processing.py
+@@ -166,3 +166,35 @@ def test_disaggregate_tsa_result_invest_status_is_periodic():
+ 
+     flow_rows = disaggregated[disaggregated["variable_name"] == "flow"]
+     assert flow_rows["value"].tolist() == [10.0, 11.0, 12.0, 10.0, 11.0, 12.0]
++
++
++def test_calculate_soc_from_inter_and_intra_soc_three_periods():
++    from oemof import solph
++
++    tsa_parameters = [
++        {"timesteps_per_period": 2, "order": [0, 1], "occurrences": {0: 1, 1: 1}, "timesteps": 2},
++        {"timesteps_per_period": 2, "order": [0, 1], "occurrences": {0: 1, 1: 1}, "timesteps": 2},
++        {"timesteps_per_period": 2, "order": [0, 1], "occurrences": {0: 1, 1: 1}, "timesteps": 2},
++    ]
++    loss_rate = [0.01 * (idx + 1) for idx in range(12)]
++    bus = solph.Bus(label="b")
++    storage = solph.components.GenericStorage(
++        label="st",
++        nominal_capacity=10,
++        loss_rate=loss_rate,
++        inputs={bus: solph.Flow()},
++        outputs={bus: solph.Flow()},
++    )
++    soc = {
++        "inter": pd.DataFrame({"value": [1.0] * 7}),
++        "intra": {
++            (p, k): pd.DataFrame({"value": [0.0, 0.0, 0.0]})
++            for p in range(3)
++            for k in range(2)
++        },
++    }
++    out = processing._calculate_soc_from_inter_and_intra_soc(
++        soc, storage, tsa_parameters
++    )
++    got_t9 = float(out.loc[out["timestep"] == 9, "value"].iloc[0])
++    assert got_t9 == 1.0 * (1.0 - loss_rate[8])

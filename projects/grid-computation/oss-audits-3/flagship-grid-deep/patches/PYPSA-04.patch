@@ -1,0 +1,361 @@
+diff --git a/pypsa/optimization/constraints.py b/pypsa/optimization/constraints.py
+index 9ec7ec3..50ae339 100644
+--- a/pypsa/optimization/constraints.py
++++ b/pypsa/optimization/constraints.py
+@@ -1252,37 +1252,151 @@ def define_ramp_limit_constraints(
+     p_prev = _previous(p.sel(name=idx), p_init, sns)
+     status_prev = _previous(status, s_init, sns)
+ 
++    is_com_bin = is_com_fix & ~is_com_mod
++    is_mod_net = DataArray(False, coords=[idx], dims=["name"])
++    if is_com_mod.any() and not n._linearized_uc:
++        needs_net = (limit_start > limit_up) | (limit_shut > limit_down)
++        other_dims = [d for d in needs_net.dims if d != "name"]
++        if other_dims:
++            needs_net = needs_net.any(dim=other_dims)
++        is_mod_net = is_com_mod & needs_net
++    is_mod_std = is_com_mod & ~is_mod_net
++
++    m_dn = xr.zeros_like(limit_up)
++    m_dn_prev = m_dn
++    if is_com_bin.any() or is_mod_net.any():
++        min_pu, _ = c.get_bounds_pu(attr=var_attr)
++        m_dn = (-min_pu.sel(snapshot=sns, name=idx)).clip(min=0)
++        p_nom_safe = p_nom.where(p_nom > 0, 1.0)
++        m_dn_init = np.maximum(
++            m_dn.isel(snapshot=0), (-p_init.fillna(0) / p_nom_safe).clip(min=0)
++        )
++        m_dn_prev = _previous(m_dn, m_dn_init, sns)
++
+     non_com_ext = ~is_com_ext
++    std_mask = non_com_ext & ~is_com_bin & ~is_mod_net
++    scaling = c._scaling(idx)
++
++    rhs_up = LinearExpression.from_constant(m, (limit_up * p_nom * 0.0))
++    rhs_down = LinearExpression.from_constant(m, (limit_down * p_nom * 0.0))
++
++    if std_mask.any():
++        std_up = (limit_up * p_nom * status_prev).where(std_mask, 0)
++        std_down = (-limit_down * p_nom * status).where(std_mask, 0)
++        if is_mod_std.any():
++            mod_std_names = idx[is_mod_std.values]
++            s_ms = status.sel(name=mod_std_names)
++            sp_ms = status_prev.sel(name=mod_std_names)
++            std_up = std_up.add(
++                limit_start.sel(name=mod_std_names)
++                * p_nom.sel(name=mod_std_names)
++                * (s_ms - sp_ms),
++                join="left",
++            )
++            std_down = std_down.add(
++                -limit_shut.sel(name=mod_std_names)
++                * p_nom.sel(name=mod_std_names)
++                * (sp_ms - s_ms),
++                join="left",
++            )
++        rhs_up = rhs_up.add(std_up, join="left")
++        rhs_down = rhs_down.add(std_down, join="left")
++
++    if is_com_bin.any():
++        bin_names = idx[is_com_bin.values]
++        u_b = m[f"{c.name}-status"].sel(name=bin_names)
++        u_b_prev = _previous(u_b, s_init.sel(name=bin_names), sns)
++        pn_b = p_nom.sel(name=bin_names)
++        lu_b = limit_up.sel(name=bin_names) * pn_b
++        ld_b = limit_down.sel(name=bin_names) * pn_b
++        ls_b = limit_start.sel(name=bin_names) * pn_b
++        lsh_b = limit_shut.sel(name=bin_names) * pn_b
++        mdn_b = m_dn.sel(name=bin_names) * pn_b
++        mdnp_b = m_dn_prev.sel(name=bin_names) * pn_b
++        bin_up = lu_b * u_b_prev + ls_b * (1 - u_b_prev) + mdnp_b * (1 - u_b)
++        bin_down = -ld_b * u_b - lsh_b * (1 - u_b) - mdn_b * (1 - u_b_prev)
++        rhs_up = rhs_up.add(bin_up, join="left")
++        rhs_down = rhs_down.add(bin_down, join="left")
++
++    if is_mod_net.any():
++        mod_net_names = idx[is_mod_net.values]
++        u_m = m[f"{c.name}-status"].sel(name=mod_net_names)
++        u_m_prev = _previous(u_m, s_init.sel(name=mod_net_names), sns)
++        mask_m = mask.sel(name=mod_net_names) & (
++            ~no_up_limit.sel(name=mod_net_names)
++            | ~no_down_limit.sel(name=mod_net_names)
++        )
++        max_mod = _max_modules(c, mod_net_names)
++        fix_mod_mask = ~is_ext.sel(name=mod_net_names)
++        if fix_mod_mask.any():
++            fix_mod_names = mod_net_names[fix_mod_mask.values]
++            fix_count = c.da[nom_attr].sel(name=fix_mod_names) / c.da[
++                nom_mod_attr
++            ].sel(name=fix_mod_names)
++            max_mod = max_mod.where(~fix_mod_mask, fix_count.reindex(name=mod_net_names, fill_value=0))
++        s_up = m.add_variables(
++            lower=0,
++            coords=mask_m.coords,
++            name=f"{c.name}-ramp_start_up_net",
++            mask=mask_m,
++        )
++        s_dn = m.add_variables(
++            lower=0,
++            coords=mask_m.coords,
++            name=f"{c.name}-ramp_shut_down_net",
++            mask=mask_m,
++        )
++        s_dir = m.add_variables(
++            binary=True,
++            coords=mask_m.coords,
++            name=f"{c.name}-ramp_transition_dir",
++            mask=mask_m,
++        )
++        m.add_constraints(
++            s_up - s_dn - u_m + u_m_prev == 0,
++            name=f"{c.name}-{attr}-ramp_net_transition",
++            mask=mask_m,
++        )
++        m.add_constraints(
++            s_up - max_mod * s_dir <= 0,
++            name=f"{c.name}-{attr}-ramp_net_start_up_bound",
++            mask=mask_m,
++        )
++        m.add_constraints(
++            s_dn + max_mod * s_dir <= max_mod,
++            name=f"{c.name}-{attr}-ramp_net_shut_down_bound",
++            mask=mask_m,
++        )
++        pn_m = p_nom.sel(name=mod_net_names)
++        lu_m = limit_up.sel(name=mod_net_names) * pn_m
++        ld_m = limit_down.sel(name=mod_net_names) * pn_m
++        ls_m = limit_start.sel(name=mod_net_names) * pn_m
++        lsh_m = limit_shut.sel(name=mod_net_names) * pn_m
++        mdn_m = m_dn.sel(name=mod_net_names) * pn_m
++        mdnp_m = m_dn_prev.sel(name=mod_net_names) * pn_m
++        mod_up = lu_m * (u_m_prev - s_dn) + ls_m * s_up + mdnp_m * s_dn
++        mod_down = -ld_m * (u_m - s_up) - lsh_m * s_dn - mdn_m * s_up
++        rhs_up = rhs_up.add(mod_up, join="left")
++        rhs_down = rhs_down.add(mod_down, join="left")
++
+     lhs = p - p_prev
+-    rhs = limit_up * p_nom * status_prev
+-    if is_com_fix.any():
+-        rhs = rhs + limit_start * p_nom * (status - status_prev)
+     if p_nom_ext_var is not None:
+-        if not isinstance(rhs, LinearExpression):
+-            rhs = LinearExpression.from_constant(m, rhs)
+-        rhs = rhs.add(limit_up.sel(name=ext_main_names) * p_nom_ext_var, join="left")
+-        rhs = rhs.sel(name=idx)
++        rhs_up = rhs_up.add(limit_up.sel(name=ext_main_names) * p_nom_ext_var, join="left")
++        rhs_down = rhs_down.add(-limit_down.sel(name=ext_main_names) * p_nom_ext_var, join="left")
++    rhs_up = rhs_up.sel(name=idx)
++    rhs_down = rhs_down.sel(name=idx)
++
+     mask_up = mask & ~no_up_limit & non_com_ext
+-    scaling = c._scaling(idx)
+     m.add_constraints(
+-        lhs <= rhs,
++        lhs <= rhs_up,
+         name=f"{c.name}-{attr}-ramp_limit_up",
+         mask=mask_up,
+         scaling=scaling,
+     )
+ 
+-    lhs = p - p_prev
+-    rhs = -limit_down * p_nom * status
+-    if is_com_fix.any():
+-        rhs = rhs - limit_shut * p_nom * (status_prev - status)
+-    if p_nom_ext_var is not None:
+-        if not isinstance(rhs, LinearExpression):
+-            rhs = LinearExpression.from_constant(m, rhs)
+-        rhs = rhs.add(-limit_down.sel(name=ext_main_names) * p_nom_ext_var, join="left")
+-        rhs = rhs.sel(name=idx)
+     mask_down = mask & ~no_down_limit & non_com_ext
+     m.add_constraints(
+-        lhs >= rhs,
++        lhs >= rhs_down,
+         name=f"{c.name}-{attr}-ramp_limit_down",
+         mask=mask_down,
+         scaling=scaling,
+diff --git a/test/test_lopf_modularity.py b/test/test_lopf_modularity.py
+index d3761d5..cbfe4d3 100644
+--- a/test/test_lopf_modularity.py
++++ b/test/test_lopf_modularity.py
+@@ -3,6 +3,7 @@
+ # SPDX-License-Identifier: MIT
+ 
+ import numpy as np
++import pytest
+ from numpy.testing import assert_array_almost_equal as equal
+ 
+ import pypsa
+@@ -215,3 +216,57 @@ def test_modular_fixed_committable_start_up_ramp_limits():
+     # 5 modules of 10 MW may ramp by 0.2 * 10 * 5 = 10 MW in total
+     equal(dispatch[False], [0, 10, 20])
+     equal(dispatch[True], [0, 10, 20])
++
++
++def test_modular_committable_ramp_limits_start_up_exceeds_running_ramp():
++    """Modular units with SU > RU or SD > RD must not incur spurious output floors."""
++    n = pypsa.Network(snapshots=range(3))
++    n.add("Bus", "bus")
++    n.add("Load", "load", bus="bus", p_set=[0, 50, 0])
++    n.add("Generator", "peaker", bus="bus", p_nom=1000, marginal_cost=1000)
++    n.add(
++        "Generator",
++        "modgen",
++        bus="bus",
++        committable=True,
++        p_nom=200,
++        p_nom_mod=100,
++        build_mode="modular",
++        p_min_pu=0.1,
++        ramp_limit_up=0.2,
++        ramp_limit_down=0.2,
++        ramp_limit_start_up=0.8,
++        ramp_limit_shut_down=0.8,
++        marginal_cost=10,
++    )
++    status, _ = n.optimize(solver_name="highs")
++    assert status == "ok"
++    assert n.objective == pytest.approx(500.0)
++    equal(n.c.generators.dynamic.p["modgen"], [0.0, 50.0, 0.0])
++
++    # Running module must still respect ramp_limit_up even with zero transition costs.
++    n_run = pypsa.Network(snapshots=range(3))
++    n_run.add("Bus", "bus")
++    n_run.add("Load", "load", bus="bus", p_set=[40, 100, 100])
++    n_run.add("Generator", "peaker", bus="bus", p_nom=1000, marginal_cost=1000)
++    n_run.add(
++        "Generator",
++        "modgen",
++        bus="bus",
++        committable=True,
++        p_nom=100,
++        p_nom_mod=100,
++        build_mode="modular",
++        p_min_pu=0.1,
++        p_init=20,
++        up_time_before=1,
++        min_up_time=3,
++        ramp_limit_up=0.2,
++        ramp_limit_down=0.2,
++        ramp_limit_start_up=0.8,
++        ramp_limit_shut_down=0.8,
++        marginal_cost=10,
++    )
++    status, _ = n_run.optimize(solver_name="highs")
++    assert status == "ok"
++    equal(n_run.c.generators.dynamic.p["modgen"], [40.0, 60.0, 80.0])
+diff --git a/test/test_lopf_rolling_horizon.py b/test/test_lopf_rolling_horizon.py
+index 0fce945..d00e0ac 100644
+--- a/test/test_lopf_rolling_horizon.py
++++ b/test/test_lopf_rolling_horizon.py
+@@ -58,7 +58,7 @@ def test_rolling_horizon(committable):
+         status, condition = n.optimize(snapshots=sns)
+         assert status == "ok"
+ 
+-    assert_ramp_limits_respected(n)
++    assert_ramp_limits_respected(n, tol=1e-6)
+ 
+ 
+ @pytest.mark.parametrize("committable", [True, False])
+@@ -74,7 +74,7 @@ def test_rolling_horizon_integrated(committable):
+     )
+ 
+     n.optimize.optimize_with_rolling_horizon(horizon=3)
+-    assert_ramp_limits_respected(n)
++    assert_ramp_limits_respected(n, tol=1e-6)
+ 
+ 
+ def test_rolling_horizon_integrated_overlap():
+@@ -92,7 +92,7 @@ def test_rolling_horizon_integrated_overlap():
+         n.optimize.optimize_with_rolling_horizon(horizon=1, overlap=2)
+ 
+     n.optimize.optimize_with_rolling_horizon(horizon=3, overlap=1)
+-    assert_ramp_limits_respected(n)
++    assert_ramp_limits_respected(n, tol=1e-6)
+ 
+ 
+ def test_rolling_horizon_committable_ramp_limits():
+diff --git a/test/test_lopf_unit_commitment.py b/test/test_lopf_unit_commitment.py
+index 06e3bfe..cc87ce8 100644
+--- a/test/test_lopf_unit_commitment.py
++++ b/test/test_lopf_unit_commitment.py
+@@ -1881,3 +1881,80 @@ def test_noncommittable_first_snapshot_ramp(flex_kwargs, with_committable):
+ 
+     assert status == "ok"
+     assert n.c.generators.dynamic.p.loc[0, "flex"] == pytest.approx(5)
++
++
++def test_committable_ramp_limits_start_up_exceeds_running_ramp():
++    """Start-up and shut-down limits must not impose spurious output floors."""
++    n_start = pypsa.Network(snapshots=range(3))
++    n_start.add("Bus", "bus")
++    n_start.add("Load", "load", bus="bus", p_set=[0, 50, 0])
++    n_start.add("Generator", "peaker", bus="bus", p_nom=1000, marginal_cost=1000)
++    n_start.add(
++        "Generator",
++        "unit",
++        bus="bus",
++        p_nom=100,
++        p_min_pu=0.1,
++        committable=True,
++        marginal_cost=10,
++        ramp_limit_up=0.2,
++        ramp_limit_down=0.2,
++        ramp_limit_start_up=0.8,
++        ramp_limit_shut_down=0.8,
++    )
++    status, _ = n_start.optimize(solver_name="highs")
++    assert status == "ok"
++    assert n_start.objective == pytest.approx(500.0)
++    assert n_start.c.generators.dynamic.p.loc[1, "unit"] == pytest.approx(50.0)
++
++    n_shut = pypsa.Network(snapshots=range(3))
++    n_shut.add("Bus", "bus")
++    n_shut.add("Load", "load", bus="bus", p_set=[20, 10, 0])
++    n_shut.add("Generator", "peaker", bus="bus", p_nom=1000, marginal_cost=1000)
++    n_shut.add(
++        "Generator",
++        "unit",
++        bus="bus",
++        p_nom=100,
++        p_min_pu=0.1,
++        committable=True,
++        marginal_cost=10,
++        ramp_limit_up=0.2,
++        ramp_limit_down=0.2,
++        ramp_limit_start_up=0.9,
++        ramp_limit_shut_down=0.8,
++    )
++    status, _ = n_shut.optimize(solver_name="highs")
++    assert status == "ok"
++    assert n_shut.objective == pytest.approx(300.0)
++    assert n_shut.c.generators.dynamic.p["unit"].tolist() == pytest.approx(
++        [20.0, 10.0, 0.0]
++    )
++
++
++def test_committable_bidirectional_link_ramp_limits():
++    """Shutting down a bidirectional committable link from negative flow stays feasible."""
++    n = pypsa.Network(snapshots=range(3))
++    n.add("Bus", ["a", "b"])
++    n.add("Generator", "gen_a", bus="a", p_nom=200, marginal_cost=10)
++    n.add("Generator", "gen_b", bus="b", p_nom=200, marginal_cost=1)
++    n.add("Load", "load_a", bus="a", p_set=[0, 80, 0])
++    n.add("Load", "load_b", bus="b", p_set=[0, 0, 0])
++    n.add(
++        "Link",
++        "bi",
++        bus0="a",
++        bus1="b",
++        p_nom=100,
++        p_min_pu=-1.0,
++        p_max_pu=1.0,
++        committable=True,
++        ramp_limit_up=0.2,
++        ramp_limit_down=0.2,
++        ramp_limit_start_up=0.8,
++        ramp_limit_shut_down=0.8,
++    )
++    status, _ = n.optimize(solver_name="highs")
++    assert status == "ok"
++    assert n.c.links.dynamic.p0.loc[1, "bi"] == pytest.approx(-80.0)
++    assert n.c.links.dynamic.p0.loc[2, "bi"] == pytest.approx(0.0)

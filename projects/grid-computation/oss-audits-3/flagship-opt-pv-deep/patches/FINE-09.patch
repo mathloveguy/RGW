@@ -1,0 +1,115 @@
+diff --git a/fine/expansionModules/piecewiseLinearCostFunction.py b/fine/expansionModules/piecewiseLinearCostFunction.py
+index f3fd621..b47a8f7 100644
+--- a/fine/expansionModules/piecewiseLinearCostFunction.py
++++ b/fine/expansionModules/piecewiseLinearCostFunction.py
+@@ -559,6 +559,7 @@ class PiecewiseLinearCostFunctionModel:
+             }
+             for moduleName, module in self.modulesDict.items()
+         }
++        annuities = {}
+ 
+         loc = list(esM.locations)[0]
+ 
+@@ -606,6 +607,7 @@ class PiecewiseLinearCostFunctionModel:
+                         commisYear=commisYear,
+                         getOptValue=getOptValue,
+                     )
++                annuities[(moduleName, commisYear)] = annuity
+ 
+                 for i in range(commisYear, commisYear + fullCostIntervals):
+                     costContribution[moduleName][(commisYear, i)] = (
+@@ -698,7 +700,7 @@ class PiecewiseLinearCostFunctionModel:
+                             if commis[ip].sum() != 0:
+                                 cost_results[ip].loc[moduleName, _loc] = (
+                                     (
+-                                        annuity
++                                        annuities[(moduleName, ip)]
+                                         * self.modulesDict[moduleName]
+                                         .comp.CCF[0]
+                                         .mean()
+diff --git a/test/test_endogenousTechnologicalLearning.py b/test/test_endogenousTechnologicalLearning.py
+index 2b486a4..d6812ba 100644
+--- a/test/test_endogenousTechnologicalLearning.py
++++ b/test/test_endogenousTechnologicalLearning.py
+@@ -135,7 +135,7 @@ def test_etl_NPV():
+         esM.getOptimizationSummary("SourceSinkModel", ip=2030).loc[
+             "PV", "invest", "[1 Euro]"
+         ]["loc1"],
+-        0.902734,
++        0.971516,
+         5,
+     )
+ 
+diff --git a/test/test_pwlcf_invest.py b/test/test_pwlcf_invest.py
+new file mode 100644
+index 0000000..4c27f96
+--- /dev/null
++++ b/test/test_pwlcf_invest.py
+@@ -0,0 +1,67 @@
++import numpy as np
++import pandas as pd
++import fine as fn
++from fine.utils import ImplementedSolvers
++
++
++def test_pwlcf_invest_uses_per_period_annuity():
++    """Ensure invest_ETL uses each (module, ip) annuity instead of stale loop scalar."""
++    esM = fn.EnergySystemModel(
++        locations={"locA", "locB"},
++        commodities={"fuel", "elec"},
++        commodityUnitsDict={"fuel": "GW", "elec": "GW"},
++        numberOfTimeSteps=2,
++        hoursPerTimeStep=1,
++        numberOfInvestmentPeriods=2,
++        investmentPeriodInterval=1,
++        startYear=2025,
++        costUnit="EUR",
++        lengthUnit="km",
++        verboseLogLevel=2,
++    )
++    esM.add(
++        fn.Source(esM=esM, name="FuelSrc", commodity="fuel", hasCapacityVariable=False)
++    )
++    esM.add(
++        fn.Conversion(
++            esM=esM,
++            name="Electrolyzer",
++            physicalUnit="GW",
++            commodityConversionFactors={"fuel": -1, "elec": 1},
++            investPerCapacity=0.0,
++            economicLifetime=10,
++            technicalLifetime=10,
++            interestRate=0.0,
++            capacityMax=pd.Series({"locA": 10.0, "locB": 10.0}),
++            pwlcfParameters={
++                "etlParameters": {
++                    "initCost": 100.0,
++                    "learningRate": 0.1,
++                    "initCapacity": 1.0,
++                    "maxCapacity": 10.0,
++                    "noSegments": 2,
++                }
++            },
++        )
++    )
++    dem = {
++        2025: pd.DataFrame({"locA": [2.0, 2.0], "locB": [0.0, 0.0]}),
++        2026: pd.DataFrame({"locA": [2.0, 2.0], "locB": [3.0, 3.0]}),
++    }
++    esM.add(
++        fn.Sink(
++            esM=esM,
++            name="Dem",
++            commodity="elec",
++            hasCapacityVariable=False,
++            operationRateFix=dem,
++        )
++    )
++    esM.optimize(
++        timeSeriesAggregation=False, solver=ImplementedSolvers.STANDARD_SOLVER.value
++    )
++    summ0 = esM.getOptimizationSummary("ConversionModel", ip=2025)
++    tac0_total = float(summ0.loc["Electrolyzer", "TAC_ETL"].iloc[0].sum())
++    inv0_total = float(summ0.loc["Electrolyzer", "invest_ETL"].iloc[0].sum())
++    expected_inv0 = tac0_total * 10.0  # interestRate=0, economicLifetime=10
++    np.testing.assert_allclose(inv0_total, expected_inv0, rtol=1e-5)

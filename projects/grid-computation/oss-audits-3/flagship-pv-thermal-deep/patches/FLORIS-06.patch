@@ -1,0 +1,42 @@
+diff --git a/floris/optimization/load_optimization/load_optimization.py b/floris/optimization/load_optimization/load_optimization.py
+index e4979ae..515ce06 100644
+--- a/floris/optimization/load_optimization/load_optimization.py
++++ b/floris/optimization/load_optimization/load_optimization.py
+@@ -481,8 +481,8 @@ def optimize_power_setpoints(
+ 
+     # If initial set point not provided, set to rated (assumed max) power
+     if power_setpoint_initial is None:
+-        max_power = fmodel.core.farm.turbine_map[0].power_thrust_table["power"].max() * 1000.0
+-        power_setpoint_initial = np.tile(max_power, (fmodel.n_findex, 1))
++        max_power = np.max(fmodel.core.farm.turbine_map[0].power_thrust_table["power"]) * 1000.0
++        power_setpoint_initial = np.tile(max_power, (fmodel.n_findex, fmodel.n_turbines))
+ 
+     # Initialize the test power setpoints
+     power_setpoint_test = power_setpoint_initial.copy()
+diff --git a/tests/load_optimization_default_init_test.py b/tests/load_optimization_default_init_test.py
+new file mode 100644
+index 0000000..942ab90
+--- /dev/null
++++ b/tests/load_optimization_default_init_test.py
+@@ -0,0 +1,21 @@
++import numpy as np
++
++from floris import FlorisModel, TimeSeries
++from floris.optimization.load_optimization.load_optimization import optimize_power_setpoints
++
++
++def test_optimize_power_setpoints_default_initial_power():
++    ts = TimeSeries(
++        wind_directions=np.array([270.0]),
++        wind_speeds=np.array([8.0]),
++        turbulence_intensities=np.array([0.06]),
++        values=np.array([50.0e-6]),
++    )
++    fmodel = FlorisModel(configuration="defaults")
++    fmodel.set_operation_model("simple-derating")
++    fmodel.set(layout_x=[0.0, 500.0], layout_y=[0.0, 0.0], wind_data=ts)
++    fmodel.run()
++
++    p_opt, nr_opt = optimize_power_setpoints(fmodel, A=1e-6, ambient_lti=np.array([0.08]))
++    assert p_opt.shape == (1, 2)
++    assert nr_opt.shape == (1,)

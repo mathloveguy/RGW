@@ -1,0 +1,40 @@
+diff --git a/pypower/makePTDF.py b/pypower/makePTDF.py
+index 6d0cf45..ebd850b 100644
+--- a/pypower/makePTDF.py
++++ b/pypower/makePTDF.py
+@@ -62,8 +62,8 @@ def makePTDF(baseMVA, bus, branch, slack=None):
+ 
+     ## distribute slack, if requested
+     if not isscalar(slack):
+-        if len(slack.shape) == 1:  ## slack is a vector of weights
+-            slack = slack / sum(slack)   ## normalize weights
++        if len(slack.shape) == 1 or (len(slack.shape) == 2 and slack.shape[1] == 1):  ## slack is a vector of weights
++            slack = slack.ravel() / sum(slack)   ## normalize weights
+ 
+             ## conceptually, we want to do ...
+             ##    H = H * (eye(nb, nb) - slack * ones((1, nb)))
+diff --git a/pypower/t/test_make_ptdf_slack_col.py b/pypower/t/test_make_ptdf_slack_col.py
+new file mode 100644
+index 0000000..ba0a5fd
+--- /dev/null
++++ b/pypower/t/test_make_ptdf_slack_col.py
+@@ -0,0 +1,19 @@
++import numpy as np
++
++from pypower.api import case9, loadcase
++from pypower.ext2int import ext2int
++from pypower.makePTDF import makePTDF
++
++
++def test_make_ptdf_accepts_column_vector_slack_weights():
++    ppc = ext2int(loadcase(case9()))
++    nb = ppc["bus"].shape[0]
++    nbr = ppc["branch"].shape[0]
++    w1d = np.ones(nb)
++    w2d = w1d.reshape(nb, 1)
++
++    h1 = makePTDF(ppc["baseMVA"], ppc["bus"], ppc["branch"], slack=w1d)
++    h2 = makePTDF(ppc["baseMVA"], ppc["bus"], ppc["branch"], slack=w2d)
++
++    assert h2.shape == (nbr, nb)
++    assert np.allclose(h2, h1)

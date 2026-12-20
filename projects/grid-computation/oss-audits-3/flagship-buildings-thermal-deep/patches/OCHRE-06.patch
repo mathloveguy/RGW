@@ -1,0 +1,44 @@
+diff --git a/ochre/Equipment/HVAC.py b/ochre/Equipment/HVAC.py
+index 5a238d6..592f007 100644
+--- a/ochre/Equipment/HVAC.py
++++ b/ochre/Equipment/HVAC.py
+@@ -1211,8 +1211,8 @@ class ASHPHeater(HeatPumpHeater):
+                 raise IOError(
+                     f'Cannot set {self.name} ER Capacity. Set `use_ideal_capacity` to True or control "ER Duty Cycle".'
+                 )
+-            if f"{self.end_use} Capacity (W)" in self.current_schedule:
+-                self.current_schedule[f"{self.end_use} Capacity (W)"] = capacity
++            if f"{self.end_use} ER Capacity (W)" in self.current_schedule:
++                self.current_schedule[f"{self.end_use} ER Capacity (W)"] = capacity
+             else:
+                 self.er_ext_capacity = capacity
+ 
+diff --git a/test/test_equipment/test_hvac_er_capacity_control.py b/test/test_equipment/test_hvac_er_capacity_control.py
+new file mode 100644
+index 0000000..22de242
+--- /dev/null
++++ b/test/test_equipment/test_hvac_er_capacity_control.py
+@@ -0,0 +1,23 @@
++from ochre.Equipment.HVAC import ASHPHeater
++from test.test_equipment.test_hvac import create_heater_args, create_hvac_schedule, create_minimal_envelope, sim_params
++
++
++def test_ashp_er_capacity_control_updates_er_key():
++    """'ER Capacity' external control must update ER capacity without overwriting HP capacity."""
++    sched = create_hvac_schedule(sim_params["start_time"], sim_params["duration"], sim_params["time_res"], ambient_temp=0.0)
++    sched["HVAC Heating Capacity (W)"] = 4000.0
++    sched["HVAC Heating ER Capacity (W)"] = 10000.0
++    env = create_minimal_envelope(schedule=sched)
++    args = create_heater_args(
++        env,
++        use_ideal_capacity=True,
++        schedule=sched,
++        initial_schedule=sched.iloc[0].to_dict(),
++        **{"Backup Capacity (W)": 10000.0, "Backup EIR (-)": 1.0, "EIR (-)": 0.35},
++    )
++    ashp = ASHPHeater(**args)
++    ashp.current_schedule = sched.iloc[0].to_dict()
++    ashp.update_external_control({"ER Capacity": 2500.0})
++
++    assert ashp.current_schedule["HVAC Heating Capacity (W)"] == 4000.0
++    assert ashp.current_schedule["HVAC Heating ER Capacity (W)"] == 2500.0

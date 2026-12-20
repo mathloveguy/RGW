@@ -1,0 +1,40 @@
+diff --git a/rdtools/soiling.py b/rdtools/soiling.py
+index 9a49ed9..c42092d 100644
+--- a/rdtools/soiling.py
++++ b/rdtools/soiling.py
+@@ -2224,8 +2224,8 @@ class CODSAnalysis():
+             if np.abs(u[0]) > np.sqrt(f.R)/2:
+                 index_dummy = [n+3 for n in range(window_size-HW-1)
+                                if n+3 != HW]
+-                cleaning_events = [ce for ce in cleaning_events
+-                                   if ce-index+HW not in index_dummy]
++                cleaning_events[:] = [ce for ce in cleaning_events
++                                      if ce-index+HW not in index_dummy]
+             else:  # If the cleaning event is insignificant
+                 u[0] = 0
+                 if index in cleaning_events:
+diff --git a/rdtools/test/soiling_cods_test.py b/rdtools/test/soiling_cods_test.py
+index 62046fd..c3bfb52 100644
+--- a/rdtools/test/soiling_cods_test.py
++++ b/rdtools/test/soiling_cods_test.py
+@@ -163,3 +163,20 @@ def test_make_seasonal_samples(cods_normalized_daily):
+         "The seasonal samples dataframe has an unexpected index"
+     assert samples.shape[1] == sample_nr, \
+         "The seasonal samples dataframe has an unexpected number of columns"
++
++
++def test_set_control_input_removes_neighboring_events():
++    '''Ensure _set_control_input mutates cleaning_events in place when pruning neighbors.'''
++    class _DummyKF:
++        x = np.array([0.9, 0.0])
++        H = np.array([[1.0, 0.0]])
++        F = np.array([[1.0, 1.0], [0.0, 1.0]])
++        R = 0.001
++
++    cods = soiling.CODSAnalysis.__new__(soiling.CODSAnalysis)
++    rm_local = np.array(
++        [0.90, 0.90, 0.90, 0.90, 0.90, 0.99, 0.99, 0.99, 0.99, 0.99, 0.99]
++    )
++    cleaning_events = [10, 11, 12]
++    cods._set_control_input(_DummyKF(), rm_local, 10, cleaning_events)
++    assert cleaning_events == [10]

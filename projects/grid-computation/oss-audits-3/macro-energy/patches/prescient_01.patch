@@ -1,0 +1,103 @@
+diff --git a/prescient/stats/daily_stats.py b/prescient/stats/daily_stats.py
+index 3f74b0c..f1ab093 100644
+--- a/prescient/stats/daily_stats.py
++++ b/prescient/stats/daily_stats.py
+@@ -149,7 +149,12 @@ class DailyStats:
+                     revenue = sum(stat.thermal_gen_revenue[g] + stat.get_per_gen_reserve_revenue(g)
+                                   for stat in self.hourly_stats)
+                     costs = sum(stat.observed_costs[g] for stat in self.hourly_stats)
+-                    final_ops.thermal_uplift[g] = max(costs - revenue, 0.0)
++                    uplift = max(costs - revenue, 0.0)
++                    prev_uplift = final_ops.thermal_uplift.get(g, 0.0)
++                    final_ops.thermal_uplift[g] = uplift
++                    hourly_stats.thermal_uplift[g] = (
++                        hourly_stats.thermal_uplift.get(g, 0.0) + (uplift - prev_uplift)
++                    )
+ 
+             self.thermal_uplift += hourly_stats.thermal_uplift_payments
+             self.renewable_uplift += hourly_stats.renewable_uplift_payments
+diff --git a/prescient/stats/tests/test_daily_thermal_uplift.py b/prescient/stats/tests/test_daily_thermal_uplift.py
+new file mode 100644
+index 0000000..8ccd80e
+--- /dev/null
++++ b/prescient/stats/tests/test_daily_thermal_uplift.py
+@@ -0,0 +1,79 @@
++import datetime
++import importlib.util
++import sys
++import types
++from pathlib import Path
++
++import pytest
++
++
++def _load_stats():
++    root = Path(__file__).resolve().parents[3]
++    for name in ["prescient", "prescient.stats"]:
++        if name not in sys.modules:
++            m = types.ModuleType(name)
++            m.__path__ = []
++            sys.modules[name] = m
++    out = {}
++    for mod_name, rel in [
++        ("prescient.stats.operations_stats", "prescient/stats/operations_stats.py"),
++        ("prescient.stats.hourly_stats", "prescient/stats/hourly_stats.py"),
++        ("prescient.stats.daily_stats", "prescient/stats/daily_stats.py"),
++        ("prescient.stats.overall_stats", "prescient/stats/overall_stats.py"),
++    ]:
++        spec = importlib.util.spec_from_file_location(mod_name, root / rel)
++        m = importlib.util.module_from_spec(spec)
++        sys.modules[mod_name] = m
++        spec.loader.exec_module(m)
++        out[mod_name] = m
++    return out
++
++
++def test_daily_and_overall_stats_include_thermal_uplift():
++    mods = _load_stats()
++    opts = types.SimpleNamespace(compute_market_settlements=True)
++    day = datetime.date(2020, 7, 10)
++    ds = mods["prescient.stats.daily_stats"].DailyStats(opts, day)
++    for hr in range(24):
++        hs = mods["prescient.stats.hourly_stats"].HourlyStats(opts, day, hr)
++        ops = mods["prescient.stats.operations_stats"].OperationsStats(
++            opts, datetime.datetime(2020, 7, 10, hr)
++        )
++        ops.sced_runtime = 0.0
++        ops.fixed_costs = 100.0 if hr == 0 else 0.0
++        ops.variable_costs = 20.0
++        ops.on_offs = 0
++        ops.sum_on_off_ramps = 0.0
++        ops.sum_nominal_ramps = 0.0
++        ops.quick_start_additional_costs = 0.0
++        ops.total_demand = 10.0
++        ops.power_generated = 10.0
++        ops.load_shedding = 0.0
++        ops.over_generation = 0.0
++        ops.total_thermal_headroom = 0.0
++        ops.available_quickstart = 0.0
++        ops.renewables_available = 0.0
++        ops.renewables_used = 0.0
++        ops.renewables_curtailment = 0.0
++        ops.quick_start_additional_power_generated = 0.0
++        ops.price = 10.0
++        ops.thermal_fleet_capacity = 100.0
++        ops.reserve_shortfalls = {}
++        ops.observed_costs = {"g1": (100.0 if hr == 0 else 0.0) + 20.0}
++        ops.thermal_gen_revenue = {"g1": 10.0}
++        ops.thermal_per_reserve_revenue = {}
++        ops.thermal_uplift = {"g1": 0.0}
++        ops.renewable_gen_revenue = {}
++        ops.renewable_uplift = {}
++        ops.virtual_gen_revenue = {}
++        ops.virtual_uplift = {}
++        ops.used_as_quickstart = {}
++        hs.incorporate_operations_stats(ops)
++        ds.incorporate_hour_stats(hs)
++
++    ov = mods["prescient.stats.overall_stats"].OverallStats(opts)
++    ov.incorporate_day_stats(ds)
++
++    assert ds.thermal_uplift == pytest.approx(340.0)
++    assert ds.uplift_payments == pytest.approx(340.0)
++    assert ov.total_thermal_uplift_payments == pytest.approx(340.0)

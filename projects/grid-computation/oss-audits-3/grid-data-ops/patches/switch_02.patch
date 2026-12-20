@@ -1,0 +1,57 @@
+diff --git a/switch_model/generators/extensions/hydro_system.py b/switch_model/generators/extensions/hydro_system.py
+index 3a81c72..7cb0e96 100644
+--- a/switch_model/generators/extensions/hydro_system.py
++++ b/switch_model/generators/extensions/hydro_system.py
+@@ -315,9 +315,10 @@ def define_components(mod):
+     # a starting volume, because then Switch would just set the starting
+     # volume as high as it wants, then run down to the final volume.
+     mod.Set_res_initial_vol_If_Setting_res_final_vol = BuildCheck(
++        mod.RESERVOIRS,
+         mod.TIMESERIES,
+-        rule=lambda m, ts: m.res_final_vol == float("inf")
+-        or m.res_initial_vol != float("inf"),
++        rule=lambda m, r, ts: m.res_final_vol[r, ts] == float("inf")
++        or m.res_initial_vol[r, ts] != float("inf"),
+     )
+ 
+     mod.ReservoirVol = Var(
+diff --git a/tests/test_hydro_res_initial_final_check.py b/tests/test_hydro_res_initial_final_check.py
+new file mode 100644
+index 0000000..ea59849
+--- /dev/null
++++ b/tests/test_hydro_res_initial_final_check.py
+@@ -0,0 +1,34 @@
++import os
++import shutil
++import tempfile
++
++import pytest
++
++import switch_model
++from switch_model.utilities import create_model
++
++
++def test_res_final_vol_requires_res_initial_vol():
++    example_inputs = os.path.join(
++        os.path.dirname(os.path.dirname(switch_model.__file__)),
++        "examples",
++        "hydro_system",
++        "basic",
++        "inputs",
++    )
++    with tempfile.TemporaryDirectory() as tmp:
++        inp = os.path.join(tmp, "inputs")
++        shutil.copytree(example_inputs, inp)
++        with open(os.path.join(inp, "reservoir_ts_data.csv"), "w") as fh:
++            fh.write("RESERVOIRS,TIMESERIES,res_initial_vol,res_final_vol\n")
++            fh.write("Dam_1,2020_Summer_Sample,.,0.072\n")
++        with open(os.path.join(inp, "modules.txt")) as fh:
++            modules = [
++                line.strip()
++                for line in fh
++                if line.strip() and not line.strip().startswith("#")
++            ]
++        model = create_model(modules, args=[])
++        model.options.input_aliases = []
++        with pytest.raises(ValueError, match="Set_res_initial_vol_If_Setting_res_final_vol"):
++            model.load_inputs(inputs_dir=inp)

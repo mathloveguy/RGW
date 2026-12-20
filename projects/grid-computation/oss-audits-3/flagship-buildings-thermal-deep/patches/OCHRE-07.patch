@@ -1,0 +1,45 @@
+diff --git a/ochre/Equipment/HVAC.py b/ochre/Equipment/HVAC.py
+index 5a238d6..7db3f80 100644
+--- a/ochre/Equipment/HVAC.py
++++ b/ochre/Equipment/HVAC.py
+@@ -1223,13 +1223,13 @@ class ASHPHeater(HeatPumpHeater):
+         er_duty_cycle = control_signal.get("ER Duty Cycle", 0)
+         hp_duty_cycle = control_signal.get("Duty Cycle", 0)
+         if er_duty_cycle + hp_duty_cycle > 1:
+-            combo_duty_cycle = 1 - er_duty_cycle - hp_duty_cycle
++            combo_duty_cycle = er_duty_cycle + hp_duty_cycle - 1
+             er_duty_cycle -= combo_duty_cycle
+             hp_duty_cycle -= combo_duty_cycle
+             duty_cycles = [hp_duty_cycle, combo_duty_cycle, er_duty_cycle, 0]
+         else:
+             duty_cycles = [hp_duty_cycle, 0, er_duty_cycle, 1 - er_duty_cycle - hp_duty_cycle]
+-        assert sum(duty_cycles) == 1
++        assert np.isclose(sum(duty_cycles), 1)
+         return duty_cycles
+ 
+     def update_internal_control(self):
+diff --git a/test/test_equipment/test_hvac_parse_duty_cycles.py b/test/test_equipment/test_hvac_parse_duty_cycles.py
+new file mode 100644
+index 0000000..76d0df4
+--- /dev/null
++++ b/test/test_equipment/test_hvac_parse_duty_cycles.py
+@@ -0,0 +1,19 @@
++import numpy as np
++import pytest
++
++from ochre.Equipment.HVAC import ASHPHeater
++from test.test_equipment.test_hvac import create_heater_args, create_minimal_envelope
++
++
++@pytest.mark.parametrize("hp_dc,er_dc,expected", [
++    (0.6, 0.7, [0.3, 0.3, 0.4, 0.0]),
++    (0.8, 0.3, [0.7, 0.1, 0.2, 0.0]),
++])
++def test_ashp_parse_overlapping_duty_cycles(hp_dc, er_dc, expected):
++    """Overlapping HP and ER duty cycles (sum > 1) must yield positive combo share summing to 1."""
++    env = create_minimal_envelope()
++    args = create_heater_args(env, **{"Backup Capacity (W)": 10000.0, "Backup EIR (-)": 1.0, "EIR (-)": 0.35})
++    ashp = ASHPHeater(**args)
++    dc = ashp.parse_duty_cycles({"Duty Cycle": hp_dc, "ER Duty Cycle": er_dc})
++    assert np.allclose(dc, expected)
++    assert all(v >= 0 for v in dc)

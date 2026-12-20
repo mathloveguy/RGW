@@ -1,0 +1,56 @@
+diff --git a/powerplantmatching/heuristics.py b/powerplantmatching/heuristics.py
+index 1901641..eaf9960 100644
+--- a/powerplantmatching/heuristics.py
++++ b/powerplantmatching/heuristics.py
+@@ -514,7 +514,7 @@ def remove_oversea_areas(df, lat=[36, 72], lon=[-10.6, 31]):
+ def gross_to_net_factors(reference="opsd", aggfunc="median", return_entire_data=False):
+     """ """
+ 
+-    if reference == "opsd":
++    if isinstance(reference, str) and reference == "opsd":
+         from .data import OPSD
+ 
+         reference = OPSD(raw=True)["DE"]
+@@ -551,7 +551,9 @@ def gross_to_net_factors(reference="opsd", aggfunc="median", return_entire_data=
+         df = df.assign(
+             energy_source_level_2=lambda df: df.energy_source_level_2.str.title()
+         )
+-        ratios = df.groupby(["energy_source_level_2", "Technology"]).ratio.mean()
++        ratios = df.groupby(["energy_source_level_2", "Technology"]).ratio.agg(
++            aggfunc
++        )
+         return ratios
+ 
+ 
+diff --git a/test/test_gross_to_net_factors.py b/test/test_gross_to_net_factors.py
+new file mode 100644
+index 0000000..2aeea49
+--- /dev/null
++++ b/test/test_gross_to_net_factors.py
+@@ -0,0 +1,26 @@
++# SPDX-FileCopyrightText: Contributors to powerplantmatching <https://github.com/pypsa/powerplantmatching>
++#
++# SPDX-License-Identifier: MIT
++
++import pandas as pd
++import pytest
++
++from powerplantmatching.heuristics import gross_to_net_factors
++
++
++def test_gross_to_net_factors_accepts_df_and_respects_aggfunc():
++    ref = pd.DataFrame(
++        {
++            "capacity_gross_uba": [100.0, 100.0, 100.0],
++            "capacity_net_bnetza": [90.0, 90.0, 30.0],
++            "energy_source_level_2": ["Hard Coal", "Hard Coal", "Hard Coal"],
++            "energy_source": ["Hard Coal", "Hard Coal", "Hard Coal"],
++            "technology": ["Steam Turbine", "Steam Turbine", "Steam Turbine"],
++        }
++    )
++    med = gross_to_net_factors(reference=ref, aggfunc="median")
++    avg = gross_to_net_factors(reference=ref, aggfunc="mean")
++
++    key = ("Hard Coal", "Steam Turbine")
++    assert med.loc[key] == pytest.approx(0.9)
++    assert avg.loc[key] == pytest.approx(0.7)

@@ -1,0 +1,169 @@
+diff --git a/temoa/extensions/unit_commitment/core/data_puller.py b/temoa/extensions/unit_commitment/core/data_puller.py
+index 4c92127..296e075 100644
+--- a/temoa/extensions/unit_commitment/core/data_puller.py
++++ b/temoa/extensions/unit_commitment/core/data_puller.py
+@@ -203,59 +203,3 @@ def poll_startup_cost_results(
+             entry = entries[r, p, t, v]
+             entry[CostType.D_VARIABLE] = entry.get(CostType.D_VARIABLE, 0.0) + d_variable
+             entry[CostType.VARIABLE] = entry.get(CostType.VARIABLE, 0.0) + ud_variable
+-
+-    # Emission
+-    valid_rpetv = {
+-        (r, p, e, t, v)
+-        for r, e, t in model.uc_startup_emissions.sparse_keys()
+-        for p in model.time_optimize
+-        if (r, p, e) in model.cost_emission
+-        for v in model.process_vintages.get((r, p, t), [])
+-    }
+-    for r, p, e, t, v in valid_rpetv:
+-        startups = sum(
+-            value(model.v_uc_started[r, p, s, d, t, v])
+-            for s in model.time_season
+-            for d in model.time_of_day
+-        )
+-        cost = (
+-            startups
+-            * value(model.uc_unit_capacity[r, t])
+-            * value(model.uc_startup_emissions[r, e, t])
+-            * value(model.cost_emission[r, p, e])
+-        )
+-        if abs(cost) < epsilon:
+-            continue
+-
+-        ud_emission = float(cost * value(model.period_length[p]))
+-        d_emission = costs.fixed_or_variable_cost(
+-            cap_or_flow=1.0,
+-            cost_factor=cost,
+-            cost_years=value(model.period_length[p]),
+-            global_discount_rate=global_discount_rate,
+-            p_0=float(p_0),
+-            p=p,
+-        )
+-        d_emission = float(value(d_emission))
+-
+-        if '-' in r:
+-            exchange_costs.add_cost_record(
+-                r,
+-                period=p,
+-                tech=t,
+-                vintage=v,
+-                cost=d_emission,
+-                cost_type=CostType.D_EMISS,
+-            )
+-            exchange_costs.add_cost_record(
+-                r,
+-                period=p,
+-                tech=t,
+-                vintage=v,
+-                cost=ud_emission,
+-                cost_type=CostType.EMISS,
+-            )
+-        else:
+-            entry = entries[r, p, t, v]
+-            entry[CostType.D_EMISS] = entry.get(CostType.D_EMISS, 0.0) + d_emission
+-            entry[CostType.EMISS] = entry.get(CostType.EMISS, 0.0) + ud_emission
+diff --git a/tests/test_unit_commitment_exchange_emissions.py b/tests/test_unit_commitment_exchange_emissions.py
+new file mode 100644
+index 0000000..4784004
+--- /dev/null
++++ b/tests/test_unit_commitment_exchange_emissions.py
+@@ -0,0 +1,99 @@
++"""Regression test ensuring UC startup emission costs are not double-counted for exchange techs."""
++
++import sqlite3
++from pathlib import Path
++from types import SimpleNamespace
++
++import pyomo.environ as pyo
++import pytest
++
++from temoa._internal.exchange_tech_cost_ledger import CostType
++from temoa._internal.table_data_puller import poll_cost_results, poll_emissions
++from temoa._internal.table_writer import TableWriter
++
++SCHEMA_PATH = Path(__file__).resolve().parent.parent / 'temoa' / 'db_schema' / 'temoa_schema_v4.sql'
++
++
++def _build_exchange_uc_model() -> pyo.ConcreteModel:
++    m = pyo.ConcreteModel()
++    m.enabled_extensions = {'unit_commitment'}
++    m.time_optimize = pyo.Set(initialize=[2020])
++    m.time_future = pyo.Set(initialize=[2020])
++    m.time_season = pyo.Set(initialize=['S1'])
++    m.time_of_day = pyo.Set(initialize=['D1'])
++    m.global_discount_rate = pyo.Param(initialize=0.0)
++    m.period_length = pyo.Param(m.time_optimize, initialize={2020: 1})
++    m.process_vintages = {('R1-R2', 2020, 'tx'): [2020]}
++    m.uc_unit_capacity = pyo.Param([('R1-R2', 'tx')], initialize={('R1-R2', 'tx'): 10.0})
++    m.uc_startup_cost = pyo.Param([], initialize={})
++    m.uc_startup_emissions = pyo.Param(
++        [('R1-R2', 'co2', 'tx')], initialize={('R1-R2', 'co2', 'tx'): 2.0}
++    )
++    m.cost_emission = pyo.Param([('R1-R2', 2020, 'co2')], initialize={('R1-R2', 2020, 'co2'): 5.0})
++    m.v_uc_started = pyo.Var([('R1-R2', 2020, 'S1', 'D1', 'tx', 2020)], initialize=3.0)
++    m.lifetime_process = pyo.Param([('R1-R2', 'tx', 2020), ('R2-R1', 'tx', 2020)], initialize=10)
++    m.tech_annual = set()
++    m.process_inputs = {
++        ('R1-R2', 2020, 'tx', 2020): ('el',),
++        ('R2-R1', 2020, 'tx', 2020): ('el',),
++    }
++    m.process_outputs_by_input = {
++        ('R1-R2', 2020, 'tx', 2020, 'el'): ('el',),
++        ('R2-R1', 2020, 'tx', 2020, 'el'): ('el',),
++    }
++    m.v_flow_out = pyo.Var(
++        [
++            ('R1-R2', 2020, 'S1', 'D1', 'el', 'tx', 2020, 'el'),
++            ('R2-R1', 2020, 'S1', 'D1', 'el', 'tx', 2020, 'el'),
++        ],
++        initialize=1.0,
++    )
++    m.v_flow_out_annual = pyo.Var([], initialize=0.0)
++    m.v_new_capacity = pyo.Var([], initialize=0.0)
++    m.v_annual_retirement = pyo.Var([], initialize=0.0)
++    m.cost_invest = pyo.Param([], initialize={})
++    m.cost_fixed = pyo.Param([], initialize={})
++    m.cost_variable = pyo.Param([], initialize={})
++    m.emission_activity = pyo.Param([], initialize={})
++    m.emission_embodied = pyo.Param([], initialize={})
++    m.emission_end_of_life = pyo.Param([], initialize={})
++    m.retirement_periods = {}
++    m.active_capacity_rptv = []
++    m.active_activity_rptv = []
++    m.loan_lifetime_process = pyo.Param([], initialize={})
++    m.loan_annualize = pyo.Param([], initialize={})
++    m.is_survival_curve_process = {}
++    m.myopic_discounting_year = pyo.Param(initialize=0)
++    return m
++
++
++def test_uc_exchange_startup_emission_cost_not_double_counted() -> None:
++    """Startup emission cost must be written once to output_cost, not in both ledgers."""
++    model = _build_exchange_uc_model()
++    regular_entries, exchange_entries = poll_cost_results(model, p_0=2020, epsilon=1e-5)  # type: ignore[arg-type]
++    emission_entries, _ = poll_emissions(model, p_0=2020, epsilon=1e-5)  # type: ignore[arg-type]
++
++    assert all(CostType.EMISS not in row for row in exchange_entries.values())
++    assert all(CostType.D_EMISS not in row for row in exchange_entries.values())
++
++    con = sqlite3.connect(':memory:')
++    con.execute('PRAGMA foreign_keys = OFF')
++    con.executescript(SCHEMA_PATH.read_text(encoding='utf-8'))
++    con.execute('PRAGMA foreign_keys = OFF')
++    writer = object.__new__(TableWriter)
++    writer.con = con
++    writer.tech_sectors = {'tx': 'electric'}
++    writer._unit_propagator = None
++    writer._table_columns_cache = {}
++    writer.output_threshold_cost = 1e-5
++    writer.config = SimpleNamespace(scenario='uc_exch', scenario_mode=None)  # type: ignore[assignment]
++    writer._insert_cost_results(regular_entries, exchange_entries, emission_entries, iteration=None)
++
++    total_emiss, total_d_emiss = con.execute(
++        'SELECT SUM(emiss), SUM(d_emiss) FROM output_cost'
++    ).fetchone()
++    writer.close()
++
++    expected = 3.0 * 10.0 * 2.0 * 5.0 * 1.0
++    assert total_emiss == pytest.approx(expected)
++    assert total_d_emiss == pytest.approx(expected)

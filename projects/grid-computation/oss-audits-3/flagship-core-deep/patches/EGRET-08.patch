@@ -1,0 +1,50 @@
+diff --git a/egret/model_library/transmission/tests/test_calculate_bd_solution.py b/egret/model_library/transmission/tests/test_calculate_bd_solution.py
+new file mode 100644
+index 0000000..bb39471
+--- /dev/null
++++ b/egret/model_library/transmission/tests/test_calculate_bd_solution.py
+@@ -0,0 +1,22 @@
++import math
++import unittest
++from egret.model_library.defn import BasePointType
++from egret.model_library.transmission.tx_calc import _calculate_Bd
++
++
++class TestCalculateBdSolution(unittest.TestCase):
++    def test_solution_base_point_accepts_buses(self):
++        buses = {"b1": {"vm": 1.02, "va": 5.0}, "b2": {"vm": 0.98, "va": 0.0}}
++        branches = {
++            "l1": {
++                "branch_type": "line",
++                "from_bus": "b1",
++                "to_bus": "b2",
++                "resistance": 0.01,
++                "reactance": 0.1,
++                "charging_susceptance": 0.0,
++            }
++        }
++        Bd = _calculate_Bd(branches, ["l1"], base_point=BasePointType.SOLUTION, buses=buses)
++        expected = (-1.0 / 0.1) * 1.02 * 0.98 * math.cos(math.radians(5.0))
++        self.assertAlmostEqual(Bd[0, 0], expected, places=9)
+diff --git a/egret/model_library/transmission/tx_calc.py b/egret/model_library/transmission/tx_calc.py
+index f87308d..bd05d65 100644
+--- a/egret/model_library/transmission/tx_calc.py
++++ b/egret/model_library/transmission/tx_calc.py
+@@ -334,7 +334,7 @@ def _calculate_J11(branches,buses,index_set_branch,index_set_bus,mapping_bus_to_
+     J11 = sp.coo_matrix( (data, (row,col)), shape=(_len_branch, _len_bus))
+     return J11.tocsc()
+ 
+-def _calculate_Bd(branches,index_set_branch,base_point=BasePointType.FLATSTART,approximation_type=ApproximationType.PTDF):
++def _calculate_Bd(branches,index_set_branch,base_point=BasePointType.FLATSTART,approximation_type=ApproximationType.PTDF,buses=None):
+     """
+     Compute the power flow Jacobian for partial derivative of real power flow to voltage angle
+     """
+@@ -355,6 +355,8 @@ def _calculate_Bd(branches,index_set_branch,base_point=BasePointType.FLATSTART,a
+             val = b
+ 
+         elif base_point == BasePointType.SOLUTION: # TODO: check that we are loading the correct values (or results)
++            if buses is None:
++                raise ValueError("buses must be provided when base_point is BasePointType.SOLUTION")
+             vn = buses[from_bus]['vm']
+             vm = buses[to_bus]['vm']
+             tn = math.radians(buses[from_bus]['va'])

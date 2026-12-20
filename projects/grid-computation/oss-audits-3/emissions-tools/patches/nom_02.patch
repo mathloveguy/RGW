@@ -1,0 +1,58 @@
+diff --git a/nomenclature/processor/data_validator.py b/nomenclature/processor/data_validator.py
+index bf28554..9f23282 100644
+--- a/nomenclature/processor/data_validator.py
++++ b/nomenclature/processor/data_validator.py
+@@ -349,7 +349,7 @@ class DataValidator(Processor):
+             for item in self.criteria_items:
+                 error, fail_list, output_list = item.apply(df, fail_list, output_list)
+                 error_list.append(error)
+-            if self.output_path:
++            if self.output_path and output_list:
+                 pd.concat(output_list).to_excel(self.output_path, index=False)
+             fail_msg = f"(file {get_relative_path(self.file)}):\n"
+             if any(error_list):
+diff --git a/tests/test_validate_data.py b/tests/test_validate_data.py
+index 263be29..215b5ed 100644
+--- a/tests/test_validate_data.py
++++ b/tests/test_validate_data.py
+@@ -319,3 +319,40 @@ def test_DataValidator_xlsx_output(tmp_path, simple_df):
+         }
+     )
+     pdt.assert_frame_equal(obs, exp, check_dtype=False)
++
++
++def test_DataValidator_xlsx_output_no_failures(tmp_path):
++    """Passing validation with output_path must not raise ValueError."""
++    import pyam
++
++    from nomenclature.processor.data_validator import (
++        DataValidationBounds,
++        DataValidationItem,
++    )
++
++    filepath = tmp_path / "empty_failures.xlsx"
++    df = pyam.IamDataFrame(
++        pd.DataFrame(
++            {
++                "model": ["model_a"],
++                "scenario": ["scen_a"],
++                "region": ["World"],
++                "variable": ["Primary Energy"],
++                "unit": ["EJ/yr"],
++                "2020": [10.0],
++            }
++        )
++    )
++    dv = DataValidator(
++        file="inline",
++        output_path=filepath,
++        criteria_items=[
++            DataValidationItem(
++                variable=["Primary Energy"],
++                validation=[DataValidationBounds(lower_bound=0.0, upper_bound=20.0)],
++            )
++        ],
++    )
++    res = dv.apply(df)
++    assert res is df
++    assert not filepath.exists()

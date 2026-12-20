@@ -1,0 +1,53 @@
+diff --git a/switch_model/energy_sources/fuel_costs/markets.py b/switch_model/energy_sources/fuel_costs/markets.py
+index 972f08a..f152af9 100644
+--- a/switch_model/energy_sources/fuel_costs/markets.py
++++ b/switch_model/energy_sources/fuel_costs/markets.py
+@@ -504,8 +504,8 @@ def _load_simple_cost_data(mod, switch_data, path):
+                 )
+             # Make sure they aren't overriding a supply curve or
+             # regional fuel market defined in previous files.
+-            for z, rfm in switch_data.data(name="ZONE_RFMS"):
+-                if z == z and switch_data.data(name="rfm_fuel")[rfm] == f:
++            for z_rfm, rfm in switch_data.data(name="ZONE_RFMS"):
++                if z_rfm == z and switch_data.data(name="rfm_fuel")[rfm] == f:
+                     raise ValueError(
+                         f"The supply for fuel '{f}' for load_zone '{z}' was "
+                         f"already registered with the regional fuel market "
+diff --git a/tests/test_fuel_markets_simple_cost.py b/tests/test_fuel_markets_simple_cost.py
+new file mode 100644
+index 0000000..0b4e2b7
+--- /dev/null
++++ b/tests/test_fuel_markets_simple_cost.py
+@@ -0,0 +1,32 @@
++import os
++import tempfile
++
++from switch_model.energy_sources.fuel_costs.markets import _load_simple_cost_data
++
++
++class _StubData:
++    def __init__(self):
++        self._data = {
++            "LOAD_ZONES": ["ZoneA", "ZoneB"],
++            "FUELS": ["NG"],
++            "PERIODS": [2025],
++            "REGIONAL_FUEL_MARKETS": ["RFM_A"],
++            "rfm_fuel": {"RFM_A": "NG"},
++            "ZONE_RFMS": [("ZoneA", "RFM_A")],
++            "RFM_SUPPLY_TIERS": [],
++            "rfm_supply_tier_cost": {},
++        }
++
++    def data(self, name=None):
++        return self._data if name is None else self._data[name]
++
++
++def test_simple_fuel_cost_allows_other_zone_with_rfm():
++    stub = _StubData()
++    with tempfile.TemporaryDirectory() as tmp:
++        path = os.path.join(tmp, "fuel_cost.csv")
++        with open(path, "w") as fh:
++            fh.write("load_zone,fuel,period,fuel_cost\nZoneB,NG,2025,4.5\n")
++        _load_simple_cost_data(None, stub, path)
++    assert ("ZoneB", "ZoneB_NG") in stub.data("ZONE_RFMS")
++    assert stub.data("rfm_supply_tier_cost")[("ZoneB_NG", 2025, 0)] == 4.5

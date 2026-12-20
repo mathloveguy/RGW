@@ -1,0 +1,40 @@
+diff --git a/tests/test_dcpf_tra_block_tuples.py b/tests/test_dcpf_tra_block_tuples.py
+new file mode 100644
+index 0000000..58d7054
+--- /dev/null
++++ b/tests/test_dcpf_tra_block_tuples.py
+@@ -0,0 +1,18 @@
++import os
++import sys
++
++REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
++sys.path.insert(0, REPO)
++import urbs
++
++
++def test_add_transmission_dc_declares_tra_block_tuples():
++    data = urbs.read_input(os.path.join(REPO, "Input/single_year_example.xlsx"), year=2019)
++    data = {k: v.copy() for k, v in data.items()}
++    data["transmission"] = data["transmission"].copy()
++    data["transmission"]["reactance"] = 0.1
++    data["transmission"]["base_voltage"] = 380.0
++    data["transmission"]["difflimit"] = 30.0
++    m = urbs.create_model(data, dt=1, timesteps=range(0, 5))
++    assert hasattr(m, "tra_block_tuples")
++    assert m.mode["dpf"] is True
+diff --git a/urbs/features/transmission.py b/urbs/features/transmission.py
+index 494c029..64e6fcf 100644
+--- a/urbs/features/transmission.py
++++ b/urbs/features/transmission.py
+@@ -171,6 +171,11 @@ def add_transmission_dc(m):
+         initialize=tuple(tra_tuples_tp),
+         doc='Combinations of possible transport transmissions,'
+             'e.g. (2020,South,Mid,hvac,Elec)')
++    m.tra_block_tuples = pyomo.Set(
++        within=m.stf * m.sit * m.sit * m.tra * m.com,
++        initialize=[(stf, sit, sit_, tra, com)
++                    for (stf, sit, sit_, tra, com) in tuple(m.tra_block_dict.keys())],
++        doc='Transmission with new block capacities')
+ 
+     if m.mode['int']:
+         m.operational_tra_tuples = pyomo.Set(

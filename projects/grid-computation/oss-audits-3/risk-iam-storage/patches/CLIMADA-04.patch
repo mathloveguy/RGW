@@ -1,0 +1,31 @@
+diff --git a/climada/engine/impact.py b/climada/engine/impact.py
+index 53ed12a..98c82ca 100644
+--- a/climada/engine/impact.py
++++ b/climada/engine/impact.py
+@@ -2171,6 +2171,8 @@ class Impact:
+           could also be implemented here in the future.
+         """
+ 
++        imp_list = list(imp_list)
++
+         def check_unique_attr(attr_name: str):
+             """Check if an attribute is unique among all impacts"""
+             if len({getattr(imp, attr_name) for imp in imp_list}) > 1:
+diff --git a/climada/engine/test/test_impact.py b/climada/engine/test/test_impact.py
+index 1ee6288..10903ec 100644
+--- a/climada/engine/test/test_impact.py
++++ b/climada/engine/test/test_impact.py
+@@ -246,6 +246,13 @@ class TestImpactConcat(unittest.TestCase):
+         self.assertEqual(impact.crs, self.imp1.crs)
+ 
+ 
++    def test_concat_generator(self):
++        """Impact.concat must accept single-pass iterables such as generators."""
++        impact = Impact.concat(imp for imp in (self.imp1, self.imp2))
++        np.testing.assert_array_equal(impact.event_id, [2, 3, 4])
++        self.assertAlmostEqual(impact.aai_agg, 0.3)
++
++
+ class TestFreqCurve(unittest.TestCase):
+     """Test exceedence frequency curve computation"""
+ 

@@ -1,0 +1,82 @@
+diff --git a/solardatatools/model_soiling.py b/solardatatools/model_soiling.py
+index 96b0161..1c6c432 100644
+--- a/solardatatools/model_soiling.py
++++ b/solardatatools/model_soiling.py
+@@ -28,8 +28,8 @@ def simulate_PV_time_series(
+     smooth_rates=False,
+     random_seed=False,
+ ):
+-    if random_seed:  # Have seed for repeatability
+-        if isinstance(np.random.seed, int):
++    if random_seed is not False and random_seed is not None:  # Have seed for repeatability
++        if isinstance(random_seed, (int, np.integer)) and not isinstance(random_seed, bool):
+             np.random.seed(int(random_seed))
+ 
+     # Initialize time series and data frame
+@@ -54,7 +54,7 @@ def simulate_PV_time_series(
+ 
+     # simulate soiling
+     cleaning_events = np.random.choice(
+-        df["day"], nr_of_cleaning_events, replace="False"
++        df["day"], nr_of_cleaning_events, replace=False
+     )
+     cleaning_events = np.sort(cleaning_events)
+ 
+@@ -102,8 +102,8 @@ def simulate_PV_time_series_seasonal_soiling(
+ ):
+     """As the name implies, this function models soiling rates that vary from day to day according
+     to a Gaussian distribution"""
+-    if random_seed:  # Have seed for repeatability
+-        if not isinstance(np.random.seed, int):
++    if random_seed is not False and random_seed is not None:  # Have seed for repeatability
++        if isinstance(random_seed, (int, np.integer)) and not isinstance(random_seed, bool):
+             np.random.seed(int(random_seed))
+ 
+     # Initialize time series and data frame
+@@ -130,7 +130,7 @@ def simulate_PV_time_series_seasonal_soiling(
+     cleaning_events = np.random.choice(
+         df["day"].values,
+         nr_of_cleaning_events,
+-        replace="False",
++        replace=False,
+         p=cleaning_probability.values,
+     )
+     cleaning_events = np.sort(cleaning_events)
+diff --git a/tests/solardatatools/test_model_soiling.py b/tests/solardatatools/test_model_soiling.py
+new file mode 100644
+index 0000000..53d1713
+--- /dev/null
++++ b/tests/solardatatools/test_model_soiling.py
+@@ -0,0 +1,32 @@
++from unittest.mock import patch
++
++import numpy as np
++
++from solardatatools import model_soiling
++
++
++def test_simulate_pv_time_series_seed_and_unique_cleanings():
++    df1 = model_soiling.simulate_PV_time_series(
++        "2020-01-01", "2020-04-10", nr_of_cleaning_events=50, random_seed=42
++    )
++    df2 = model_soiling.simulate_PV_time_series(
++        "2020-01-01", "2020-04-10", nr_of_cleaning_events=50, random_seed=42
++    )
++    np.testing.assert_allclose(df1["daily_norm"], df2["daily_norm"])
++
++    real_choice = np.random.choice
++    replaces = []
++
++    def _spy_choice(*args, **kwargs):
++        replaces.append(kwargs.get("replace"))
++        return real_choice(*args, **kwargs)
++
++    with patch("solardatatools.model_soiling.np.random.choice", side_effect=_spy_choice):
++        model_soiling.simulate_PV_time_series(
++            "2020-01-01", "2020-04-10", nr_of_cleaning_events=50, random_seed=42
++        )
++        dfs = model_soiling.simulate_PV_time_series_seasonal_soiling(
++            "2020-01-01", "2020-12-31", nr_of_cleaning_events=100, random_seed=42
++        )
++    assert replaces == [False, False]
++    assert int(dfs["cleaning_events"].sum()) == 100

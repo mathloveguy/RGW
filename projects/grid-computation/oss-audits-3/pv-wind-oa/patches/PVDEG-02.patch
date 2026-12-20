@@ -1,0 +1,46 @@
+diff --git a/pvdeg/humidity.py b/pvdeg/humidity.py
+index 765589b..1f24f0e 100644
+--- a/pvdeg/humidity.py
++++ b/pvdeg/humidity.py
+@@ -99,7 +99,7 @@ def dew_yield(
+             1
+             + (0.204323 * elevation)
+             - (0.0238893 * elevation**2)
+-            - (18.0132 - (1.04963 * elevation**2) + (0.21891 * elevation**2))
++            - (18.0132 - (1.04963 * elevation) + (0.21891 * elevation**2))
+             * (10 ** (-3) * dew_point)
+         )
+         * ((((dew_point + 273.15) / 285) ** 4) * (1 - (n / 8)))
+diff --git a/tests/test_humidity.py b/tests/test_humidity.py
+index 9cc6545..501f5b7 100644
+--- a/tests/test_humidity.py
++++ b/tests/test_humidity.py
+@@ -323,3 +323,28 @@ def test_back_encapsulant_water_concentration_missing_back_encap_thickness():
+             backsheet="W017",
+             backsheet_thickness=0.3,
+         )
++
++
++def test_dew_yield_linear_elevation_term():
++    # Beysens (2016) Eq. (5): linear H term is -1.04963 * H, not H**2.
++    elev = 2.0
++    dew_point = 10.0
++    dry_bulb = 12.0
++    wind_speed = 2.0
++    n = 0.0
++    expected = (1 / 12) * (
++        0.37
++        * (
++            1
++            + 0.204323 * elev
++            - 0.0238893 * elev**2
++            - (18.0132 - 1.04963 * elev + 0.21891 * elev**2) * (1e-3 * dew_point)
++        )
++        * (((dew_point + 273.15) / 285) ** 4)
++        * (1 - n / 8)
++        + 0.06 * (dew_point - dry_bulb) * (1 + 100 * (1 - np.exp(-((wind_speed / 4.4) ** 20))))
++    )
++    actual = pvdeg.humidity.dew_yield(
++        elevation=elev, dew_point=dew_point, dry_bulb=dry_bulb, wind_speed=wind_speed, n=n
++    )
++    assert actual == pytest.approx(expected, abs=1e-10)

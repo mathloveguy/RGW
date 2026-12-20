@@ -1,0 +1,84 @@
+diff --git a/entsoe/parsers.py b/entsoe/parsers.py
+index c03b1a1..e82fd6a 100644
+--- a/entsoe/parsers.py
++++ b/entsoe/parsers.py
+@@ -321,7 +321,14 @@ def parse_imbalance_volumes(xml_text, include_resolution=False):
+     frames = (_parse_imbalance_volumes_timeseries(soup, include_resolution)
+               for soup in timeseries_blocks)
+     df = pd.concat(frames, axis=1)
+-    df = df.bfill(axis=1).iloc[:,0] # prevent column splitting by NaNs
++    if include_resolution:
++        cols = {}
++        for col in dict.fromkeys(df.columns):
++            selected = df.loc[:, col]
++            cols[col] = selected.bfill(axis=1).iloc[:, 0] if isinstance(selected, pd.DataFrame) else selected
++        df = pd.DataFrame(cols)
++    else:
++        df = df.bfill(axis=1).iloc[:, 0]  # prevent column splitting by NaNs
+     df.sort_index(inplace=True)
+     return df
+ 
+diff --git a/tests/test_imbalance_volumes_resolution_offline.py b/tests/test_imbalance_volumes_resolution_offline.py
+new file mode 100644
+index 0000000..373ebcb
+--- /dev/null
++++ b/tests/test_imbalance_volumes_resolution_offline.py
+@@ -0,0 +1,58 @@
++import pandas as pd
++
++from entsoe.parsers import parse_imbalance_volumes
++
++XML_IMB_VOL = """
++<Doc>
++  <TimeSeries>
++    <curveType>A01</curveType>
++    <flowDirection.direction>A01</flowDirection.direction>
++    <Period>
++      <timeInterval><start>2025-01-01T00:00Z</start><end>2025-01-01T02:00Z</end></timeInterval>
++      <resolution>PT60M</resolution>
++      <Point><position>1</position><quantity>10</quantity></Point>
++      <Point><position>2</position><quantity>20</quantity></Point>
++    </Period>
++  </TimeSeries>
++  <TimeSeries>
++    <curveType>A01</curveType>
++    <flowDirection.direction>A02</flowDirection.direction>
++    <Period>
++      <timeInterval><start>2025-01-01T01:00Z</start><end>2025-01-01T03:00Z</end></timeInterval>
++      <resolution>PT60M</resolution>
++      <Point><position>1</position><quantity>50</quantity></Point>
++      <Point><position>2</position><quantity>60</quantity></Point>
++    </Period>
++  </TimeSeries>
++</Doc>
++"""
++
++XML_IMB_SINGLE = """
++<Doc>
++  <TimeSeries>
++    <curveType>A01</curveType>
++    <flowDirection.direction>A01</flowDirection.direction>
++    <Period>
++      <timeInterval><start>2025-01-01T00:00Z</start><end>2025-01-01T02:00Z</end></timeInterval>
++      <resolution>PT60M</resolution>
++      <Point><position>1</position><quantity>10</quantity></Point>
++    </Period>
++  </TimeSeries>
++</Doc>
++"""
++
++
++def test_parse_imbalance_volumes_preserves_resolution_multi_series():
++    df = parse_imbalance_volumes(XML_IMB_VOL, include_resolution=True)
++    assert isinstance(df, pd.DataFrame)
++    assert list(df.columns) == ["Imbalance Volume", "Resolution"]
++    assert df.loc[pd.Timestamp("2025-01-01T02:00Z"), "Imbalance Volume"] == -60.0
++    assert df.loc[pd.Timestamp("2025-01-01T02:00Z"), "Resolution"] == "60min"
++
++
++def test_parse_imbalance_volumes_preserves_resolution_single_series():
++    df = parse_imbalance_volumes(XML_IMB_SINGLE, include_resolution=True)
++    assert isinstance(df, pd.DataFrame)
++    assert list(df.columns) == ["Imbalance Volume", "Resolution"]
++    assert df.loc[pd.Timestamp("2025-01-01T00:00Z"), "Imbalance Volume"] == 10.0
++    assert df.loc[pd.Timestamp("2025-01-01T00:00Z"), "Resolution"] == "60min"

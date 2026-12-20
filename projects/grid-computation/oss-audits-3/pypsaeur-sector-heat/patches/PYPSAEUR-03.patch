@@ -1,0 +1,82 @@
+diff --git a/scripts/build_solar_thermal_profiles.py b/scripts/build_solar_thermal_profiles.py
+index 8930d47..1afb98e 100644
+--- a/scripts/build_solar_thermal_profiles.py
++++ b/scripts/build_solar_thermal_profiles.py
+@@ -17,6 +17,7 @@ import logging
+ import geopandas as gpd
+ import numpy as np
+ import xarray as xr
++from scipy import sparse
+ 
+ from scripts._helpers import (
+     configure_logging,
+@@ -28,6 +29,21 @@ from scripts._helpers import (
+ 
+ logger = logging.getLogger(__name__)
+ 
++
++def build_population_weighted_matrix(
++    indicator: sparse.spmatrix | np.ndarray, pop_layout: xr.DataArray
++) -> np.ndarray:
++    """Build cell-to-region aggregation weights normalized by cell population."""
++    stacked_pop = np.asarray(pop_layout.stack(spatial=("y", "x")), dtype=float)
++    M = sparse.diags(stacked_pop).dot(indicator.T)
++    if sparse.issparse(M):
++        M = M.toarray()
++
++    nonzero_sum = M.sum(axis=0, keepdims=True)
++    nonzero_sum[nonzero_sum == 0.0] = 1.0
++    return M / nonzero_sum
++
++
+ if __name__ == "__main__":
+     if "snakemake" not in globals():
+         from scripts._helpers import mock_snakemake
+@@ -54,12 +70,7 @@ if __name__ == "__main__":
+ 
+     pop_layout = xr.open_dataarray(snakemake.input.pop_layout)
+ 
+-    stacked_pop = pop_layout.stack(spatial=("y", "x"))
+-    M = indicator.T.dot(np.diag(indicator.dot(stacked_pop)))
+-
+-    nonzero_sum = M.sum(axis=0, keepdims=True)
+-    nonzero_sum[nonzero_sum == 0.0] = 1.0
+-    M_tilde = M / nonzero_sum
++    M_tilde = build_population_weighted_matrix(indicator, pop_layout)
+ 
+     solar_thermal = cutout.solar_thermal(
+         **config,
+diff --git a/test/test_build_solar_thermal_profiles.py b/test/test_build_solar_thermal_profiles.py
+new file mode 100644
+index 0000000..fb923f5
+--- /dev/null
++++ b/test/test_build_solar_thermal_profiles.py
+@@ -0,0 +1,28 @@
++# SPDX-FileCopyrightText: Contributors to PyPSA-Eur <https://github.com/pypsa/pypsa-eur>
++#
++# SPDX-License-Identifier: MIT
++"""Tests for population-weighted solar thermal profile aggregation."""
++
++import numpy as np
++import scipy.sparse as sp
++import xarray as xr
++
++from scripts.build_solar_thermal_profiles import build_population_weighted_matrix
++
++
++def test_population_weighted_matrix_respects_cell_populations():
++    # Region A overlaps cells 0 and 1; region B overlaps cell 1; region C overlaps cell 2 (pop 0).
++    indicator = sp.csr_matrix([[1.0, 1.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]])
++    pop_layout = xr.DataArray(
++        [[1_000_000.0, 1.0, 0.0]],
++        dims=("y", "x"),
++        coords={"y": [0], "x": [0, 1, 2]},
++    )
++
++    weights = build_population_weighted_matrix(indicator, pop_layout)
++
++    assert np.allclose(
++        weights[:, 0], [1_000_000.0 / 1_000_001.0, 1.0 / 1_000_001.0, 0.0]
++    )
++    assert np.allclose(weights[:, 1], [0.0, 1.0, 0.0])
++    assert np.allclose(weights[:, 2], [0.0, 0.0, 0.0])

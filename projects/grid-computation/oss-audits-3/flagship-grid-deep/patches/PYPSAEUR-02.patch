@@ -1,0 +1,85 @@
+diff --git a/scripts/build_co2_sequestration_potentials.py b/scripts/build_co2_sequestration_potentials.py
+index a7bee26..ceeac78 100644
+--- a/scripts/build_co2_sequestration_potentials.py
++++ b/scripts/build_co2_sequestration_potentials.py
+@@ -105,7 +105,7 @@ def create_capacity_map_storage(table_fn: str, map_fn: str) -> gpd.GeoDataFrame:
+         df["EST_STORECAP_MIN"]
+         .replace(0, np.nan)
+         .fillna(df["STORE_CAP_MIN"])
+-        .add(df["STORE_CAP_HCDAUGHTER"])
++        .add(df["STORE_CAP_HCDAUGHTER"], fill_value=0)
+         .fillna(0)
+     )
+ 
+@@ -114,7 +114,7 @@ def create_capacity_map_storage(table_fn: str, map_fn: str) -> gpd.GeoDataFrame:
+         df["EST_STORECAP_MEAN"]
+         .replace(0, np.nan)
+         .fillna(df["STORE_CAP_MEAN"])
+-        .add(df["STORE_CAP_HCDAUGHTER"])
++        .add(df["STORE_CAP_HCDAUGHTER"], fill_value=0)
+         .replace(0, np.nan)
+         .fillna(df["conservative estimate Mt"])
+     )
+@@ -124,7 +124,7 @@ def create_capacity_map_storage(table_fn: str, map_fn: str) -> gpd.GeoDataFrame:
+         df["EST_STORECAP_MAX"]
+         .replace(0, np.nan)
+         .fillna(df["STORE_CAP_MAX"])
+-        .add(df["STORE_CAP_HCDAUGHTER"])
++        .add(df["STORE_CAP_HCDAUGHTER"], fill_value=0)
+         .replace(0, np.nan)
+         .fillna(df["neutral estimate Mt"])
+     )
+diff --git a/test/test_build_co2_sequestration_potentials.py b/test/test_build_co2_sequestration_potentials.py
+new file mode 100644
+index 0000000..1903830
+--- /dev/null
++++ b/test/test_build_co2_sequestration_potentials.py
+@@ -0,0 +1,48 @@
++# SPDX-FileCopyrightText: Contributors to PyPSA-Eur <https://github.com/pypsa/pypsa-eur>
++#
++# SPDX-License-Identifier: MIT
++"""Tests for build_co2_sequestration_potentials.py."""
++
++import geopandas as gpd
++import numpy as np
++import pandas as pd
++from shapely.geometry import box
++
++from scripts.build_co2_sequestration_potentials import create_capacity_map_storage
++
++
++def test_create_capacity_map_storage_preserves_capacity_when_hcdaughter_is_nan(tmp_path):
++    df = pd.DataFrame(
++        {
++            "STORAGE_UNIT_ID": ["U1", "U2", "U3", "U4"],
++            "STORAGE_UNIT_NAME": ["est_only", "calc_only", "with_hc", "empty"],
++            "ASSESS_UNIT_TYPE": ["aquifer"] * 4,
++            "EST_STORECAP_MIN": [100.0, 0.0, 50.0, np.nan],
++            "STORE_CAP_MIN": [0.0, 120.0, 0.0, np.nan],
++            "EST_STORECAP_MEAN": [150.0, 0.0, 75.0, np.nan],
++            "STORE_CAP_MEAN": [0.0, 160.0, 0.0, np.nan],
++            "EST_STORECAP_MAX": [200.0, 0.0, 100.0, np.nan],
++            "STORE_CAP_MAX": [0.0, 220.0, 0.0, np.nan],
++            "STORE_CAP_HCDAUGHTER": [np.nan, np.nan, 10.0, np.nan],
++        }
++    )
++    gdf = gpd.GeoDataFrame(
++        {
++            "COUNTRYCOD": ["DE", "DE", "DE", "DE"],
++            "ID": ["U1", "U2", "U3", "U4"],
++            "geometry": [box(i, 0, i + 1, 1) for i in range(4)],
++        },
++        crs="EPSG:4326",
++    )
++
++    csv_path = tmp_path / "storage.csv"
++    geojson_path = tmp_path / "storage.geojson"
++    df.to_csv(csv_path, index=False)
++    gdf.to_file(geojson_path, driver="GeoJSON")
++
++    res = create_capacity_map_storage(str(csv_path), str(geojson_path))
++    res = res.sort_values("ID").reset_index(drop=True)
++
++    np.testing.assert_allclose(res["conservative estimate Mt"], [100.0, 120.0, 60.0, 0.0])
++    np.testing.assert_allclose(res["neutral estimate Mt"], [150.0, 160.0, 85.0, 0.0])
++    np.testing.assert_allclose(res["optimistic estimate Mt"], [200.0, 220.0, 110.0, 0.0])

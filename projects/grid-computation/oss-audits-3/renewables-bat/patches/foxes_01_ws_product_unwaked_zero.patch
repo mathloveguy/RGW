@@ -1,0 +1,89 @@
+diff --git a/foxes/models/wake_superpositions/ws_product.py b/foxes/models/wake_superpositions/ws_product.py
+index 635f3fd..433a1d1 100644
+--- a/foxes/models/wake_superpositions/ws_product.py
++++ b/foxes/models/wake_superpositions/ws_product.py
+@@ -121,11 +121,10 @@ class WSProduct(WakeSuperposition):
+                 f"Superposition '{self.name}': Expecting wind speed variable, got {variable}"
+             )
+ 
+-        if np.max(np.abs(wake_delta)) < 1e-14:
+-            wake_delta[:] = 1
+-
+         if np.any(st_sel):
+-            wake_delta[st_sel] *= 1 + wake_model_result
++            wake_delta[st_sel] = (1 + wake_delta[st_sel]) * (
++                1 + wake_model_result
++            ) - 1
+ 
+         return wake_delta
+ 
+@@ -167,7 +166,7 @@ class WSProduct(WakeSuperposition):
+ 
+         """
+         amb_results = tdata[FV.var2amb[variable]]
+-        w = amb_results * (wake_delta - 1)
++        w = amb_results * wake_delta
+         if self.lim_low is not None:
+             w = np.maximum(w, self.lim_low - amb_results)
+         if self.lim_high is not None:
+diff --git a/tests/2_models/model_smoke/test_wake_superpositions.py b/tests/2_models/model_smoke/test_wake_superpositions.py
+index cdd58db..3080a24 100644
+--- a/tests/2_models/model_smoke/test_wake_superpositions.py
++++ b/tests/2_models/model_smoke/test_wake_superpositions.py
+@@ -24,3 +24,56 @@ MODEL_PATHS = [
+ )
+ def test_wake_superpositions_smoke(model_path, tmp_path):
+     run_model_smoke(model_path, tmp_path)
++
++
++def test_ws_product_unwaked_and_full_deficit():
++    """WSProduct must leave unwaked turbines at ambient and preserve -1 deficit."""
++    import numpy as np
++    import foxes
++    import foxes.variables as FV
++
++    states = foxes.input.states.SingleStateStates(ws=10.0, wd=270.0, ti=0.06, rho=1.225)
++    mbook = foxes.ModelBook()
++    mbook.wake_models["b14_prod"] = foxes.models.wake_models.wind.Bastankhah2014(
++        superposition="ws_product", k=0.04
++    )
++
++    farm_cross = foxes.WindFarm()
++    farm_cross.add_turbine(foxes.Turbine(xy=np.array([0.0, 0.0]), turbine_models=["NREL5MW"]))
++    farm_cross.add_turbine(foxes.Turbine(xy=np.array([0.0, 1000.0]), turbine_models=["NREL5MW"]))
++    res_cross = foxes.algorithms.Downwind(
++        farm_cross,
++        states,
++        mbook=mbook,
++        rotor_model="centre",
++        wake_models=["b14_prod"],
++        wake_frame="rotor_wd",
++        partial_wakes="centre",
++        verbosity=0,
++    ).calc_farm()
++    assert np.allclose(res_cross[FV.REWS].values, [[10.0, 10.0]])
++
++    farm_far = foxes.WindFarm()
++    farm_far.add_turbine(foxes.Turbine(xy=np.array([0.0, 0.0]), turbine_models=["NREL5MW"]))
++    farm_far.add_turbine(foxes.Turbine(xy=np.array([5000.0, 0.0]), turbine_models=["NREL5MW"]))
++    res_far = foxes.algorithms.Downwind(
++        farm_far,
++        states,
++        mbook=mbook,
++        rotor_model="centre",
++        wake_models=["b14_prod"],
++        wake_frame="rotor_wd",
++        partial_wakes="centre",
++        max_wake_length_km=2.0,
++        verbosity=0,
++    ).calc_farm()
++    assert np.allclose(res_far[FV.REWS].values, [[10.0, 10.0]])
++
++    ws_prod = foxes.models.wake_superpositions.WSProduct()
++    st_sel = np.array([[True]])
++    wd = np.zeros((1, 1, 1))
++    wd = ws_prod.add_wake(None, None, None, None, 0, st_sel, FV.REWS, wd, np.array([[-1.0]]))
++    wd = ws_prod.add_wake(None, None, None, None, 1, st_sel, FV.REWS, wd, np.array([[-0.2]]))
++    tdata = {FV.var2amb[FV.REWS]: np.array([[[10.0]]])}
++    final_delta = ws_prod.calc_final_wake_delta(None, None, None, tdata, FV.REWS, wd)
++    assert np.allclose(10.0 + final_delta, 0.0)

@@ -1,0 +1,130 @@
+diff --git a/src/oemof/thermal/facades.py b/src/oemof/thermal/facades.py
+index 60653bd..b61ad4f 100644
+--- a/src/oemof/thermal/facades.py
++++ b/src/oemof/thermal/facades.py
+@@ -26,6 +26,7 @@ attributes.
+ 
+ SPDX-License-Identifier: MIT
+ """
++import inspect
+ import warnings
+ from collections import deque
+ 
+@@ -74,10 +75,11 @@ class Facade(Node):
+ 
+         super().__init__(label=label)
+ 
+-        self.subnodes = []
+-        EnergySystem.signals[EnergySystem.add].connect(
+-            add_subnodes, sender=self
+-        )
++        if not hasattr(self, "_subnodes"):
++            self.subnodes = []
++            EnergySystem.signals[EnergySystem.add].connect(
++                add_subnodes, sender=self
++            )
+ 
+         for r in required:
+             if r in kwargs:
+@@ -272,7 +274,12 @@ class StratifiedThermalStorage(GenericStorage, Facade):
+                 fixed_losses_absolute=fixed_losses_absolute,
+                 inflow_conversion_factor=inflow_conversion_factor,
+                 outflow_conversion_factor=outflow_conversion_factor,
+-                custom_attributes=custom_attributes,
++                **(
++                    {"custom_properties": custom_attributes}
++                    if "custom_properties"
++                    in inspect.signature(GenericStorage.__init__).parameters
++                    else {"custom_attributes": custom_attributes}
++                ),
+             )
+ 
+         self.height = kwargs.get("height")
+@@ -406,7 +413,8 @@ class StratifiedThermalStorage(GenericStorage, Facade):
+ 
+         self.outputs.update({self.bus: fo})
+ 
+-        self._set_flows()
++        if hasattr(self, "_set_flows"):
++            self._set_flows()
+ 
+ 
+ class ParabolicTroughCollector(Converter, Facade):
+@@ -603,7 +611,10 @@ class ParabolicTroughCollector(Converter, Facade):
+         self.inputs.update({self.electrical_bus: Flow()})
+         self.outputs.update({self.heat_bus: Flow()})
+ 
+-        self.subnodes = (inflow,)
++        if hasattr(self, "_subnodes"):
++            self.add(inflow)
++        else:
++            self.subnodes = (inflow,)
+ 
+ 
+ class SolarThermalCollector(Converter, Facade):
+@@ -750,4 +761,7 @@ class SolarThermalCollector(Converter, Facade):
+         self.inputs.update({self.electricity_in_bus: Flow()})
+         self.outputs.update({self.heat_out_bus: Flow()})
+ 
+-        self.subnodes = (inflow,)
++        if hasattr(self, "_subnodes"):
++            self.add(inflow)
++        else:
++            self.subnodes = (inflow,)
+diff --git a/tests/test_constraints.py b/tests/test_constraints.py
+index 861a8e9..3e2d0a7 100644
+--- a/tests/test_constraints.py
++++ b/tests/test_constraints.py
+@@ -308,3 +308,52 @@ class TestConstraints:
+         )
+ 
+         self.compare_to_reference_lp("solar_thermal_collector.lp")
++
++
++def test_facades_solph06_basic_and_subnodes_once():
++    """Facades must work with oemof-network read-only subnodes and solph 0.6."""
++    idx = pd.date_range("2020-01-01", periods=3, freq="h", tz="UTC")
++    es = solph.EnergySystem(timeindex=idx)
++    bth = solph.Bus(label="heat")
++    bel = solph.Bus(label="elec")
++    storage = facades.StratifiedThermalStorage(
++        label="tes",
++        bus=bth,
++        diameter=10,
++        height=30,
++        temp_h=95,
++        temp_c=60,
++        temp_env=10,
++        u_value=0.5,
++        min_storage_level=0.025,
++        max_storage_level=0.975,
++        capacity=2,
++        efficiency=1,
++        marginal_cost=0.0001,
++    )
++    stc = facades.SolarThermalCollector(
++        label="stc",
++        heat_out_bus=bth,
++        electricity_in_bus=bel,
++        electrical_consumption=0.02,
++        peripheral_losses=0.05,
++        aperture_area=100,
++        latitude=52.2443,
++        longitude=10.5594,
++        collector_tilt=30,
++        collector_azimuth=180,
++        eta_0=0.73,
++        a_1=1.7,
++        a_2=0.016,
++        temp_collector_inlet=20,
++        delta_temp_n=10,
++        irradiance_global=pd.Series([100.0, 200.0, 0.0], index=idx),
++        irradiance_diffuse=pd.Series([50.0, 80.0, 0.0], index=idx),
++        temp_amb=pd.Series([15.0, 18.0, 12.0], index=idx),
++    )
++    es.add(bth, bel, storage, stc)
++    assert len(stc.subnodes) == 1
++    assert stc.subnodes[0] in es.nodes
++    assert sum(n.label == "stc-inflow" for n in es.nodes) == 1
++    om = solph.Model(es)
++    assert om is not None

@@ -1,0 +1,79 @@
+diff --git a/fine/storage.py b/fine/storage.py
+index cb5356c..99597ec 100644
+--- a/fine/storage.py
++++ b/fine/storage.py
+@@ -1468,7 +1468,7 @@ class StorageModel(ComponentModel):
+                         <= capVar[loc, compName, ip]
+                         * compDict[compName]
+                         .processedStateOfChargeMax[ip][loc]
+-                        .loc[pInter, t]
++                        .loc[esM.periodsOrder[ip][pInter], t]
+                     )
+                 return (
+                     SOCinter[loc, compName, ip, pInter]
+@@ -1485,7 +1485,7 @@ class StorageModel(ComponentModel):
+                     <= capVar[loc, compName, ip]
+                     * compDict[compName]
+                     .processedStateOfChargeMax[ip][loc]
+-                    .loc[pInter, t]
++                    .loc[esM.periodsOrder[ip][pInter], t]
+                 )
+             return pyomo.Constraint.Skip
+ 
+@@ -1534,7 +1534,7 @@ class StorageModel(ComponentModel):
+                         >= capVar[loc, compName, ip]
+                         * compDict[compName]
+                         .processedStateOfChargeMin[ip][loc]
+-                        .loc[pInter, t]
++                        .loc[esM.periodsOrder[ip][pInter], t]
+                     )
+                 return (
+                     SOCinter[loc, compName, ip, pInter]
+@@ -1551,7 +1551,7 @@ class StorageModel(ComponentModel):
+                     >= capVar[loc, compName, ip]
+                     * compDict[compName]
+                     .processedStateOfChargeMin[ip][loc]
+-                    .loc[pInter, t]
++                    .loc[esM.periodsOrder[ip][pInter], t]
+                 )
+             if not pyM.hasSegmentation:
+                 return (
+@@ -1563,7 +1563,7 @@ class StorageModel(ComponentModel):
+                     + SOC[loc, compName, ip, esM.periodsOrder[ip][pInter], t]
+                     >= compDict[compName]
+                     .processedStateOfChargeMin[ip][loc]
+-                    .loc[pInter, t]
++                    .loc[esM.periodsOrder[ip][pInter], t]
+                 )
+             return (
+                 SOCinter[loc, compName, ip, pInter]
+@@ -1577,7 +1577,9 @@ class StorageModel(ComponentModel):
+                     )
+                 )
+                 + SOC[loc, compName, ip, esM.periodsOrder[ip][pInter], t]
+-                >= compDict[compName].processedStateOfChargeMin[ip][loc].loc[pInter, t]
++                >= compDict[compName].processedStateOfChargeMin[ip][loc].loc[
++                    esM.periodsOrder[ip][pInter], t
++                ]
+             )
+ 
+         setattr(
+diff --git a/test/test_storage_tsa_soc_period_order.py b/test/test_storage_tsa_soc_period_order.py
+new file mode 100644
+index 0000000..e48f376
+--- /dev/null
++++ b/test/test_storage_tsa_soc_period_order.py
+@@ -0,0 +1,13 @@
++import numpy as np
++import pandas as pd
++import fine as fn
++
++
++def test_precise_tsa_soc_bounds_use_periods_order():
++    esM = fn.EnergySystemModel(locations={"A"}, commodities={"el"}, numberOfTimeSteps=48, hoursPerTimeStep=1, commodityUnitsDict={"el": "MW"}, costUnit="EUR", lengthUnit="km", verboseLogLevel=2)
++    esM.add(fn.Source(esM=esM, name="src", commodity="el", hasCapacityVariable=True, opexPerOperation=1.0))
++    esM.add(fn.Sink(esM=esM, name="load", commodity="el", hasCapacityVariable=False, operationRateFix=pd.DataFrame({"A": [10.0 + (i % 24) for i in range(48)]})))
++    esM.add(fn.Storage(esM=esM, name="bat", commodity="el", hasCapacityVariable=True, capacityFix=pd.Series({"A": 100.0}), doPreciseTsaModeling=True, stateOfChargeMin=pd.DataFrame({"A": np.full(48, 0.2)}), stateOfChargeMax=pd.DataFrame({"A": np.full(48, 0.9)})))
++    esM.aggregateTemporally(n_clusters=1, period_duration=24, segments=None)
++    esM.declareOptimizationProblem(timeSeriesAggregation=True)
++    assert ("A", "bat", 0, 1, 0) in esM.pyM.ConstrSOCMinPrecise_stor

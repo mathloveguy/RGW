@@ -1,0 +1,100 @@
+diff --git a/electricitymap/contrib/config/emission_factors_lookup.py b/electricitymap/contrib/config/emission_factors_lookup.py
+index 87f4d6c..c6cf238 100644
+--- a/electricitymap/contrib/config/emission_factors_lookup.py
++++ b/electricitymap/contrib/config/emission_factors_lookup.py
+@@ -86,7 +86,7 @@ def _get_zone_specific_co2eq_parameter_no_metadata(
+                 f"Error in given co2eq_parameters. List is empty for [{zone_key}, {key}, {sub_key}]"
+             )
+ 
+-        res.sort(key=itemgetter("datetime"))
++        res = sorted(res, key=itemgetter("datetime"))
+         dt = dt.replace(tzinfo=UTC)
+         for co2eq in reversed(res):
+             co2eq_dt = datetime.fromisoformat(co2eq["datetime"]).replace(tzinfo=UTC)
+@@ -143,12 +143,12 @@ def _get_zone_specific_co2eq_parameter_with_metadata(
+                 f"Error in given co2eq_parameters. List is empty for [{zone_key}, {key}, {sub_key}]"
+             )
+ 
+-        res.sort(key=itemgetter("datetime"))
++        res = sorted(res, key=itemgetter("datetime"))
+         dt = dt.replace(tzinfo=UTC)
+         for i, co2eq in enumerate(reversed(res)):
+             co2eq_dt = datetime.fromisoformat(co2eq["datetime"]).replace(tzinfo=UTC)
+             if co2eq_dt <= dt:
+-                ret = co2eq
++                ret = dict(co2eq)
+ 
+                 ef_year = co2eq_dt.year
+                 dt_year = dt.year
+@@ -174,7 +174,7 @@ def _get_zone_specific_co2eq_parameter_with_metadata(
+ 
+         # res is sorted in ascending order, if we get here
+         # it means dt < res[0]["datetime"]
+-        ret = res[0]
++        ret = dict(res[0])
+         if zone_override:
+             variant = EmissionFactorVariant.ZONE_FALLBACK_OLDEST
+         else:
+@@ -187,7 +187,7 @@ def _get_zone_specific_co2eq_parameter_with_metadata(
+         # there are two kinds of dicts
+         # if it has "datetime" then it's timely
+         # else it's timeless
+-        ret = res
++        ret = dict(res)
+         ret_dt = res.get("datetime")
+         if ret_dt is None:
+             if zone_override:
+diff --git a/tests/config/test_emission_factors_mutation.py b/tests/config/test_emission_factors_mutation.py
+new file mode 100644
+index 0000000..47ec1d5
+--- /dev/null
++++ b/tests/config/test_emission_factors_mutation.py
+@@ -0,0 +1,48 @@
++from datetime import UTC, datetime
++
++from electricitymap.contrib.config.emission_factors_lookup import (
++    get_zone_specific_co2eq_parameter,
++)
++
++
++def test_lookup_with_metadata_does_not_mutate_parameters():
++    params = {
++        "emissionFactors": {
++            "defaults": {
++                "coal": [
++                    {"datetime": "2022-01-01T00:00:00Z", "value": 700, "source": "s2"},
++                    {"datetime": "2020-01-01T00:00:00Z", "value": 800, "source": "s1"},
++                ]
++            },
++            "zoneOverrides": {},
++        }
++    }
++    orig_order = [e["datetime"] for e in params["emissionFactors"]["defaults"]["coal"]]
++    r_2024 = get_zone_specific_co2eq_parameter(
++        params,
++        "DE",
++        "emissionFactors",
++        "coal",
++        datetime(2024, 1, 1, tzinfo=UTC),
++        metadata=True,
++    )
++    r_2022 = get_zone_specific_co2eq_parameter(
++        params,
++        "DE",
++        "emissionFactors",
++        "coal",
++        datetime(2022, 1, 1, tzinfo=UTC),
++        metadata=True,
++    )
++    r_no_meta = get_zone_specific_co2eq_parameter(
++        params,
++        "DE",
++        "emissionFactors",
++        "coal",
++        datetime(2022, 1, 1, tzinfo=UTC),
++        metadata=False,
++    )
++    assert [e["datetime"] for e in params["emissionFactors"]["defaults"]["coal"]] == orig_order
++    assert r_2024["variant"] == "global_fallback_latest"
++    assert r_2022["variant"] == "global_exact_timely"
++    assert "variant" not in r_no_meta

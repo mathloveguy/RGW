@@ -1,0 +1,53 @@
+diff --git a/src/tespy/components/heat_exchangers/base.py b/src/tespy/components/heat_exchangers/base.py
+index 010d57d..8a9ef28 100644
+--- a/src/tespy/components/heat_exchangers/base.py
++++ b/src/tespy/components/heat_exchangers/base.py
+@@ -1237,7 +1237,7 @@ class HeatExchanger(Component):
+             inl = self.inl[i]
+             out = self.outl[i]
+             p_star = inl.p.val_SI * (
+-                self.get_attr(f"pr{i + 1}").val) ** 0.5
++                self.get_attr(f"pr{i + 1}").val_SI) ** 0.5
+             s_i_star = s_mix_ph(
+                 p_star, inl.h.val_SI, inl.fluid_data, inl.mixing_rule,
+                 T0=inl.T.val_SI
+diff --git a/tests/test_analyses/test_entropy_analysis.py b/tests/test_analyses/test_entropy_analysis.py
+index 6f254c8..ec8d7cd 100644
+--- a/tests/test_analyses/test_entropy_analysis.py
++++ b/tests/test_analyses/test_entropy_analysis.py
+@@ -99,3 +99,35 @@ class TestClausiusRankine:
+             f'entropy reduction in condenser (S_Q={round(cd.S_Q, 4)}).'
+         )
+         assert round(sg.S_Q, 4) == -round(cd.S_Q, 4), msg
++
++
++def test_heat_exchanger_entropy_balance_ratio_unit_invariance():
++    """HeatExchanger.entropy_balance must use SI pressure ratios regardless of display unit."""
++    from pytest import approx
++    from tespy.components import HeatExchanger, Sink, Source
++    from tespy.connections import Connection
++    from tespy.networks import Network
++
++    results = {}
++    for ratio_unit, pr_val in [("-", 0.90), ("%", 90.0)]:
++        nw = Network(iterinfo=False)
++        nw.units.set_defaults(temperature="degC", pressure="bar", ratio=ratio_unit)
++        hx = HeatExchanger("hx")
++        c1 = Connection(Source("h_in"), "out1", hx, "in1")
++        c2 = Connection(hx, "out1", Sink("h_out"), "in1")
++        c3 = Connection(Source("c_in"), "out1", hx, "in2")
++        c4 = Connection(hx, "out2", Sink("c_out"), "in1")
++        nw.add_conns(c1, c2, c3, c4)
++        c1.set_attr(m=1, p=5, T=120, fluid={"water": 1})
++        c2.set_attr(T=80)
++        c3.set_attr(m=1.2, p=3, T=20, fluid={"water": 1})
++        hx.set_attr(pr1=pr_val, pr2=pr_val)
++        nw.solve("design")
++        nw.assert_convergence()
++        hx.entropy_balance()
++        results[ratio_unit] = (hx.S_irr1, hx.S_irr2, hx.T_mQ1, hx.T_mQ2)
++
++    assert results["%"][0] == approx(results["-"][0])
++    assert results["%"][1] == approx(results["-"][1])
++    assert results["%"][2] == approx(results["-"][2])
++    assert results["%"][3] == approx(results["-"][3])

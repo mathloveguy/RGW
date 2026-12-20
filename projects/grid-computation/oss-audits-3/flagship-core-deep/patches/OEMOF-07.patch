@@ -1,0 +1,55 @@
+diff --git a/src/oemof/solph/constraints/integral_limit.py b/src/oemof/solph/constraints/integral_limit.py
+index 6f1351e..01ef745 100644
+--- a/src/oemof/solph/constraints/integral_limit.py
++++ b/src/oemof/solph/constraints/integral_limit.py
+@@ -149,6 +149,7 @@ def generic_integral_limit(
+             expr=sum(
+                 om.flow[i, o, t]
+                 * om.timeincrement[t]
++                * om.tsam_weighting[t]
+                 * sequence(flows[i, o].custom_properties[keyword])[t]
+                 for (i, o) in flows
+                 for t in om.TIMESTEPS
+diff --git a/tests/test_constraints/test_constraints_module.py b/tests/test_constraints/test_constraints_module.py
+index d265b92..a044d47 100644
+--- a/tests/test_constraints/test_constraints_module.py
++++ b/tests/test_constraints/test_constraints_module.py
+@@ -112,3 +112,38 @@ def test_integral_limit():
+     ) == pytest.approx(
+         emission_limit
+     )
++
++
++def test_integral_limit_tsam_weighting():
++    from oemof.tools.debugging import ExperimentalFeatureWarning
++
++    tindex = pd.date_range("2022-01-01", periods=4, freq="h")
++    with pytest.warns(ExperimentalFeatureWarning):
++        es = solph.EnergySystem(
++            timeindex=tindex,
++            tsa_parameters={"timesteps_per_period": 2, "order": [1, 1, 1, 0]},
++            infer_last_interval=True,
++        )
++    bel = solph.buses.Bus(label="electricity")
++    src = solph.components.Source(
++        label="gas",
++        outputs={
++            bel: solph.flows.Flow(
++                nominal_capacity=100,
++                variable_costs=-1.0,
++                custom_properties={"emission_factor": 1.0},
++            )
++        },
++    )
++    snk = solph.components.Sink(label="demand", inputs={bel: solph.flows.Flow()})
++    es.add(bel, src, snk)
++    om = solph.Model(es)
++    cap = 40.0
++    solph.constraints.emission_limit(om, limit=cap)
++    om.solve(solver="highs")
++
++    weighted = sum(
++        om.flow[src, bel, t].value * om.timeincrement[t] * om.tsam_weighting[t]
++        for t in om.TIMESTEPS
++    )
++    assert weighted == pytest.approx(cap)

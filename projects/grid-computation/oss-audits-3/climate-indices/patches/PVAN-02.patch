@@ -1,0 +1,53 @@
+diff --git a/pvanalytics/quality/data_shifts.py b/pvanalytics/quality/data_shifts.py
+index 2236223..2bae0d7 100644
+--- a/pvanalytics/quality/data_shifts.py
++++ b/pvanalytics/quality/data_shifts.py
+@@ -172,6 +172,8 @@ def detect_data_shifts(series,
+     # Run the filtering sequence, if marked as True
+     if filtering:
+         series_filtered = _erroneous_filter(series)
++    else:
++        series_filtered = series
+     # Drop any duplicated data from the time series
+     series_filtered = series_filtered.drop_duplicates()
+     # Check if the time series is more than 2 years long. If so, remove
+diff --git a/pvanalytics/tests/quality/test_data_shifts.py b/pvanalytics/tests/quality/test_data_shifts.py
+index d71b398..f8c683c 100644
+--- a/pvanalytics/tests/quality/test_data_shifts.py
++++ b/pvanalytics/tests/quality/test_data_shifts.py
+@@ -82,3 +82,35 @@ def test_get_longest_shift_segment_dates(generate_series):
+             signal_datetime_index.index.min()+pd.DateOffset(days=7)) & \
+         (end_date_short ==
+          signal_datetime_index[:100].index.max()-pd.DateOffset(days=7))
++
++
++def test_detect_data_shifts_filtering_false(generate_series, monkeypatch):
++    import sys
++    import types
++
++    # Avoid requiring optional ruptures package to exercise the filtering=False branch.
++    if "ruptures" not in sys.modules:
++        try:
++            import ruptures  # noqa: F401
++        except ImportError:
++            stub = types.ModuleType("ruptures")
++
++            class _DummyAlgo:
++                def __init__(self, *args, **kwargs):
++                    self._n = 0
++
++                def fit(self, arr):
++                    self._n = len(arr)
++                    return self
++
++                def predict(self, **kwargs):
++                    return [self._n]
++
++            stub.Window = _DummyAlgo
++            stub.BottomUp = _DummyAlgo
++            monkeypatch.setitem(sys.modules, "ruptures", stub)
++
++    _, signal_datetime_index, _, _ = generate_series
++    res = dt.detect_data_shifts(series=signal_datetime_index.iloc[:100], filtering=False)
++    assert len(res) == 100
++    assert not res.any()

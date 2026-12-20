@@ -1,0 +1,47 @@
+diff --git a/ochre/Equipment/HVAC.py b/ochre/Equipment/HVAC.py
+index 5a238d6..a6aa35d 100644
+--- a/ochre/Equipment/HVAC.py
++++ b/ochre/Equipment/HVAC.py
+@@ -1020,7 +1020,7 @@ class AirConditioner(DynamicHVAC, Cooler):
+         # Update PLF parameters for low efficiency equipment
+         seer = convert(1 / self.eir, "W", "Btu/hour")
+         if self.n_speeds == 1 and seer < 13 and self.biquad_params is not None:
+-            self.biquad_params[1]["eir_plf"] = np.array([0.8, 0.2, 0])
++            self.biquad_params[1]["eir_plr"] = np.array([0.8, 0.2, 0])
+ 
+     def calculate_power_and_heat(self):
+         super().calculate_power_and_heat()
+@@ -1078,7 +1078,7 @@ class HeatPumpHeater(DynamicHVAC, Heater):
+         # Update PLF parameters for low efficiency equipment
+         hspf = convert(1 / self.eir, "W", "Btu/hour")
+         if self.biquad_params is not None and self.n_speeds == 1 and hspf >= 7:
+-            self.biquad_params[1]["eir_plf"] = np.array([0.89, 0.11, 0])
++            self.biquad_params[1]["eir_plr"] = np.array([0.89, 0.11, 0])
+ 
+     def update_capacity(self):
+         # Update capacity if defrost is required
+diff --git a/test/test_equipment/test_hvac_eir_plf.py b/test/test_equipment/test_hvac_eir_plf.py
+new file mode 100644
+index 0000000..f9295f2
+--- /dev/null
++++ b/test/test_equipment/test_hvac_eir_plf.py
+@@ -0,0 +1,19 @@
++import numpy as np
++
++from ochre.Equipment.HVAC import AirConditioner, HeatPumpHeater
++from test.test_equipment.test_hvac import create_cooler_args, create_heater_args, create_minimal_envelope
++
++
++def test_single_speed_plf_updates_eir_plr():
++    """Single-speed AC (SEER < 13) and HP (HSPF >= 7) must update 'eir_plr', not dead 'eir_plf'."""
++    envelope = create_minimal_envelope()
++    ac_args = create_cooler_args(envelope, **{"Disable HVAC Biquadratics": False, "EIR (-)": 0.35})
++    hp_args = create_heater_args(envelope, **{"Disable HVAC Biquadratics": False, "EIR (-)": 0.35})
++
++    ac = AirConditioner(**ac_args)
++    hp = HeatPumpHeater(**hp_args)
++
++    assert np.allclose(ac.biquad_params[1]["eir_plr"], [0.8, 0.2, 0.0])
++    assert "eir_plf" not in ac.biquad_params[1]
++    assert np.allclose(hp.biquad_params[1]["eir_plr"], [0.89, 0.11, 0.0])
++    assert "eir_plf" not in hp.biquad_params[1]

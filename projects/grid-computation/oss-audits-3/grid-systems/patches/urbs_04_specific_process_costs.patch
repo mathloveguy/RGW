@@ -1,0 +1,55 @@
+diff --git a/tests/test_specific_process_costs.py b/tests/test_specific_process_costs.py
+new file mode 100644
+index 0000000..52324b0
+--- /dev/null
++++ b/tests/test_specific_process_costs.py
+@@ -0,0 +1,23 @@
++import os
++import sys
++
++REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
++sys.path.insert(0, REPO)
++import pyomo.environ as pyo
++import urbs
++
++
++def test_specific_process_costs_no_rev_pur_duplication_and_startup_index():
++    base = urbs.read_input(os.path.join(REPO, "Input/single_year_example.xlsx"), year=2019)
++    m_base = urbs.create_model(base, dt=1, timesteps=range(0, 5))
++    pyo.SolverFactory("appsi_highs").solve(m_base)
++    assert sum(pyo.value(m_base.process_costs[k]) for k in m_base.process_costs if k[3] == "Purchase") == 0.0
++    assert sum(pyo.value(m_base.process_costs[k]) for k in m_base.process_costs if k[3] == "Revenue") == 0.0
++
++    d_su = {k: v.copy() for k, v in base.items()}
++    d_su["process"] = d_su["process"].copy()
++    d_su["process"]["min-fraction"] = 0.2
++    d_su["process"]["start-up-cost"] = 100.0
++    d_su["process"]["on-off"] = 1
++    m_su = urbs.create_model(d_su, dt=1, timesteps=range(0, 5))
++    assert m_su.mode["onoff"] is True
+diff --git a/urbs/model.py b/urbs/model.py
+index 1475e6d..881e64b 100644
+--- a/urbs/model.py
++++ b/urbs/model.py
+@@ -934,16 +934,16 @@ def def_specific_process_costs_rule(m, stf, sit, pro, cost_type):
+                    if ((stf, sit, pro, co) in m.pro_output_tuples) and co_type == "Env")
+ 
+ 
+-    # Revenue and Purchase costs defined in BuySellPrice.py
++    # Revenue and Purchase costs are commodity-site totals defined in BuySellPrice.py
+     elif cost_type == 'Revenue':
+-        return m.process_costs[stf, sit, pro, cost_type] == revenue_costs(m)
++        return m.process_costs[stf, sit, pro, cost_type] == 0
+ 
+     elif cost_type == 'Purchase':
+-        return m.process_costs[stf, sit, pro, cost_type] == purchase_costs(m)
++        return m.process_costs[stf, sit, pro, cost_type] == 0
+ 
+     elif cost_type == 'Start-up':
+-        if m.mode['onoff']:
+-            cost = sum(m.start_up[(tm,) + stf, sit, pro] * m.weight *
++        if m.mode['onoff'] and (stf, sit, pro) in m.pro_start_up_tuples:
++            cost = sum(m.start_up[tm, stf, sit, pro] * m.weight *
+                        m.start_price_dict[stf, sit, pro] * m.cap_pro[stf, sit, pro] *
+                        m.process_dict['cost_factor'][stf, sit, pro]
+                        for tm in m.tm)

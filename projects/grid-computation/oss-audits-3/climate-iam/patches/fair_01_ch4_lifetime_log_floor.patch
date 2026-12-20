@@ -1,0 +1,48 @@
+diff --git a/src/fair/gas_cycle/ch4_lifetime.py b/src/fair/gas_cycle/ch4_lifetime.py
+index 8f4e429..a322f92 100644
+--- a/src/fair/gas_cycle/ch4_lifetime.py
++++ b/src/fair/gas_cycle/ch4_lifetime.py
+@@ -84,7 +84,7 @@ def calculate_alpha_ch4(
+             keepdims=True,
+         )
+         + np.log(
+-            np.fmax(1 + temperature * ch4_lifetime_temperature_sensitivity, log_floor)
++            np.fmax(1 + temperature * ch4_lifetime_temperature_sensitivity, floor)
+         )
+     )
+ 
+diff --git a/tests/unit_tests/gas_cycle_ch4_lifetime_test.py b/tests/unit_tests/gas_cycle_ch4_lifetime_test.py
+new file mode 100644
+index 0000000..f4d1419
+--- /dev/null
++++ b/tests/unit_tests/gas_cycle_ch4_lifetime_test.py
+@@ -0,0 +1,29 @@
++"""Unit tests for methane lifetime scaling factor."""
++
++import numpy as np
++
++from fair.gas_cycle.ch4_lifetime import calculate_alpha_ch4
++
++
++def test_calculate_alpha_ch4_temperature_floor():
++    zeros = np.zeros((1, 1, 1, 1))
++    chem_sens = np.zeros((1, 1, 1, 1))
++    temp_sens = np.array([[[[-0.0408]]]])
++    idx = np.array([False])
++    floor = 0.01
++
++    for temperature in (24.4, 25.0, 200.0):
++        alpha = calculate_alpha_ch4(
++            emissions=zeros,
++            concentration=zeros,
++            temperature=np.array([[[[temperature]]]]),
++            baseline_emissions=zeros,
++            baseline_concentration=zeros,
++            ch4_lifetime_chemical_sensitivity=chem_sens,
++            ch4_lifetime_temperature_sensitivity=temp_sens,
++            emissions_indices=idx,
++            concentration_indices=idx,
++            floor=floor,
++        )
++        assert np.isfinite(alpha).all()
++        np.testing.assert_allclose(alpha, floor)

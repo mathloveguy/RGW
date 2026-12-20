@@ -1,0 +1,104 @@
+diff --git a/powersimdata/design/transmission/mwmiles.py b/powersimdata/design/transmission/mwmiles.py
+index 2066226..66a356c 100644
+--- a/powersimdata/design/transmission/mwmiles.py
++++ b/powersimdata/design/transmission/mwmiles.py
+@@ -38,7 +38,9 @@ def _calculate_mw_miles(original_grid, ct, exclude_branches=None):
+     upgrade_categories = ("mw_miles", "transformer_mw", "num_lines", "num_transformers")
+     upgrades = {u: 0 for u in upgrade_categories}
+ 
+-    if "branch" not in ct or "branch_id" not in ct["branch"]:
++    has_scaled_branches = "branch" in ct and "branch_id" in ct["branch"]
++    has_new_branches = "new_branch" in ct and len(ct["new_branch"]) > 0
++    if not has_scaled_branches and not has_new_branches:
+         return upgrades
+ 
+     if exclude_branches is None:
+@@ -52,9 +54,11 @@ def _calculate_mw_miles(original_grid, ct, exclude_branches=None):
+         raise TypeError("exclude_branches must be None, list, tuple, or set")
+ 
+     base_branch_ids = set(original_grid.branch.index)
+-    upgraded_branch_ids = set(ct["branch"]["branch_id"].keys())
++    upgraded_branch_ids = (
++        set(ct["branch"]["branch_id"].keys()) if has_scaled_branches else set()
++    )
+     transformed_branch = TransformGrid(original_grid, ct).get_grid().branch
+-    if "new_branch" in ct:
++    if has_new_branches:
+         upgraded_branch_ids |= set(transformed_branch.index) - base_branch_ids
+     for b in upgraded_branch_ids:
+         if b in exclude_branches:
+@@ -62,7 +66,7 @@ def _calculate_mw_miles(original_grid, ct, exclude_branches=None):
+         if b in base_branch_ids:
+             # 'upgraded' capacity is (scale - 1) because a scale of 1 = an upgrade of 0
+             scale = ct["branch"]["branch_id"][b]
+-            upgraded_capacity = transformed_branch.loc[b, "rateA"] / scale * (scale - 1)
++            upgraded_capacity = original_grid.branch.loc[b, "rateA"] * (scale - 1)
+         else:
+             upgraded_capacity = transformed_branch.loc[b, "rateA"]
+         device_type = transformed_branch.loc[b, "branch_device_type"]
+diff --git a/powersimdata/design/transmission/tests/test_mwmiles_new_branch.py b/powersimdata/design/transmission/tests/test_mwmiles_new_branch.py
+new file mode 100644
+index 0000000..97cdbba
+--- /dev/null
++++ b/powersimdata/design/transmission/tests/test_mwmiles_new_branch.py
+@@ -0,0 +1,60 @@
++import math
++
++import pytest
++
++from powersimdata.design.transmission.mwmiles import _calculate_mw_miles
++from powersimdata.tests.mock_grid import MockGrid
++
++
++def _make_grid():
++    grid = MockGrid(
++        grid_attrs={
++            "bus": {
++                "bus_id": [1, 2],
++                "lat": [47.61, 37.78],
++                "lon": [-122.33, -122.42],
++                "baseKV": [230, 230],
++                "zone_id": [1, 1],
++                "interconnect": ["Western", "Western"],
++            },
++            "branch": {
++                "branch_id": [11],
++                "from_bus_id": [1],
++                "to_bus_id": [2],
++                "rateA": [10],
++                "from_lat": [47.61],
++                "from_lon": [-122.33],
++                "to_lat": [37.78],
++                "to_lon": [-122.42],
++                "branch_device_type": ["Line"],
++                "x": [1.0],
++                "from_zone_id": [1],
++                "to_zone_id": [1],
++                "from_zone_name": ["WA"],
++                "to_zone_name": ["CA"],
++                "interconnect": ["Western"],
++                "status": [1],
++                "ratio": [0],
++            },
++        }
++    )
++    grid.id2zone = {1: "WA"}
++    return grid
++
++
++def test_calculate_mw_miles_counts_new_branch_without_scaled_branches():
++    grid = _make_grid()
++    ct = {"new_branch": [{"from_bus_id": 1, "to_bus_id": 2, "Pmax": 100.0}]}
++    res = _calculate_mw_miles(grid, ct)
++
++    assert res["num_lines"] == 1
++    assert res["mw_miles"] == pytest.approx(67920.3551523, rel=1e-6)
++
++
++def test_calculate_mw_miles_handles_zero_scale_without_nan():
++    grid = _make_grid()
++    ct = {"branch": {"branch_id": {11: 0}}}
++    res = _calculate_mw_miles(grid, ct)
++
++    assert not math.isnan(res["mw_miles"])
++    assert res["mw_miles"] == pytest.approx(-6792.03551523, rel=1e-6)

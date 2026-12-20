@@ -1,0 +1,45 @@
+diff --git a/src/fair/gas_cycle/__init__.py b/src/fair/gas_cycle/__init__.py
+index 37f2cb8..7761164 100644
+--- a/src/fair/gas_cycle/__init__.py
++++ b/src/fair/gas_cycle/__init__.py
+@@ -64,7 +64,7 @@ def calculate_alpha(
+         + iirf_temperature * temperature
+         + iirf_airborne * airborne_emissions
+     )
+-    iirf = (iirf > iirf_max) * iirf_max + iirf * (iirf < iirf_max)
++    iirf = np.minimum(iirf, iirf_max)
+     # overflow and invalid value errors occur with very large and small values
+     # in the exponential. This happens with very long lifetime GHGs, in practice
+     # only CF4. Usually these GHGs don't have a temperature dependence on IIRF
+diff --git a/tests/unit_tests/gas_cycle_alpha_test.py b/tests/unit_tests/gas_cycle_alpha_test.py
+new file mode 100644
+index 0000000..332fe75
+--- /dev/null
++++ b/tests/unit_tests/gas_cycle_alpha_test.py
+@@ -0,0 +1,26 @@
++"""Unit tests for GHG lifetime scaling factor."""
++
++import numpy as np
++
++from fair.gas_cycle import calculate_alpha
++
++
++def test_calculate_alpha_iirf_exact_max_boundary():
++    g0 = np.array([0.010178288])
++    g1 = np.array([11.41262243])
++    iirf_max = 100.0
++    expected = g0 * np.exp(iirf_max / g1)
++
++    alpha = calculate_alpha(
++        airborne_emissions=np.array([0.0]),
++        cumulative_emissions=np.array([0.0]),
++        g0=g0,
++        g1=g1,
++        iirf_0=np.array([iirf_max]),
++        iirf_airborne=np.array([0.0]),
++        iirf_temperature=np.array([0.0]),
++        iirf_uptake=np.array([0.0]),
++        temperature=np.array([0.0]),
++        iirf_max=iirf_max,
++    )
++    np.testing.assert_allclose(alpha, expected, rtol=1e-12)

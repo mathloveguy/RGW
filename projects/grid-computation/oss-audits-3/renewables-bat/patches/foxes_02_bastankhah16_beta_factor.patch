@@ -1,0 +1,92 @@
+diff --git a/foxes/models/wake_deflections/bastankhah2016.py b/foxes/models/wake_deflections/bastankhah2016.py
+index 9bfb3cb..cc5cf58 100644
+--- a/foxes/models/wake_deflections/bastankhah2016.py
++++ b/foxes/models/wake_deflections/bastankhah2016.py
+@@ -36,7 +36,7 @@ class Bastankhah2016Deflection(WakeDeflection):
+     def __init__(
+         self,
+         alpha: float = 0.58,
+-        beta: float = 0.07,
++        beta: float = 0.077,
+         induction: str = "Madsen",
+         **wake_k: Any,
+     ) -> None:
+diff --git a/foxes/models/wake_models/wind/bastankhah16.py b/foxes/models/wake_models/wind/bastankhah16.py
+index 21b5343..5e13301 100644
+--- a/foxes/models/wake_models/wind/bastankhah16.py
++++ b/foxes/models/wake_models/wind/bastankhah16.py
+@@ -261,7 +261,7 @@ class Bastankhah2016Model(Model):
+ 
+             # calculate x0, Eq. (7.3):
+             twoa = 2 * self.induction.ct2a(ct)
+-            x0 = D * cosg * (2 - twoa) / (np.sqrt(2) * (4 * alpha * ti + beta * twoa))
++            x0 = D * cosg * (2 - twoa) / (np.sqrt(2) * (4 * alpha * ti + 2 * beta * twoa))
+             out[self.X0] = x0
+ 
+             # calcuate sigma, Eq. (7.2):
+diff --git a/tests/2_models/model_smoke/test_wake_deflections.py b/tests/2_models/model_smoke/test_wake_deflections.py
+index 5dbc4d4..4ccb88c 100644
+--- a/tests/2_models/model_smoke/test_wake_deflections.py
++++ b/tests/2_models/model_smoke/test_wake_deflections.py
+@@ -17,3 +17,61 @@ MODEL_PATHS = [
+ )
+ def test_wake_deflections_smoke(model_path, tmp_path):
+     run_model_smoke(model_path, tmp_path)
++
++
++def test_bastankhah2016_x0_eq73_and_deflection_beta(monkeypatch):
++    """Bastankhah2016 X0 must match B&P (2016) Eq. (7.3) and deflection beta=0.077."""
++    import numpy as np
++    import foxes
++    import foxes.variables as FV
++
++    defl = foxes.models.wake_deflections.Bastankhah2016Deflection()
++    assert defl.beta == pytest.approx(0.077)
++
++    D, ct, ti, alpha, beta = 126.0, 0.80, 0.05, 0.58, 0.077
++    ind = foxes.models.axial_induction.MadsenAxialInduction()
++    twoa = 2.0 * ind.ct2a(ct)
++    x0_expected = D * (2.0 - twoa) / (np.sqrt(2.0) * (2.32 * ti + 0.154 * twoa))
++
++    class _DummyAlgo:
++        class mbook:
++            axial_induction = {"Madsen": ind}
++
++    class _FakeMData(dict):
++        n_states = 1
++
++        def states_i0(self, counter=True):
++            return 0
++
++        def add(self, name, data, dims):
++            self[name] = data
++
++    model = foxes.models.wake_models.wind.Bastankhah2016Model(
++        alpha=alpha, beta=beta, induction="Madsen"
++    )
++    model.initialize(_DummyAlgo())
++    vals = {
++        FV.D: np.array([[D]]),
++        FV.CT: np.array([[ct]]),
++        FV.REWS: np.array([8.0]),
++        FV.TI: np.array([ti]),
++        FV.PA_ALPHA: np.array([alpha]),
++        FV.PA_BETA: np.array([beta]),
++    }
++    monkeypatch.setattr(
++        foxes.core.Model, "get_data", lambda self, v, *a, **kw: vals[v]
++    )
++    mdata = _FakeMData()
++    model.calc_data(
++        _DummyAlgo(),
++        mdata,
++        None,
++        None,
++        0,
++        np.array([[5.0 * D]]),
++        np.array([[0.0]]),
++        np.array([[0.04]]),
++    )
++    assert float(mdata[model.MDATA_KEY][model.X0][0]) == pytest.approx(
++        x0_expected, rel=1e-12
++    )

@@ -1,0 +1,31 @@
+diff --git a/powersimdata/design/compare/helpers.py b/powersimdata/design/compare/helpers.py
+index 0db6544..438a7fe 100644
+--- a/powersimdata/design/compare/helpers.py
++++ b/powersimdata/design/compare/helpers.py
+@@ -10,7 +10,7 @@ def _reindex_as_necessary(df1, df2, check_columns):
+     """
+     # Coerce to list for safety, since pandas interprets lists and tuples differently
+     check_columns_list = list(check_columns)
+-    shared_indices = set(df1.index) & set(df2.index)
++    shared_indices = df1.index.intersection(df2.index)
+     check1 = df1.loc[shared_indices, check_columns_list]
+     check2 = df2.loc[shared_indices, check_columns_list]
+     if not check1.equals(check2):
+diff --git a/powersimdata/design/compare/tests/test_compare_helpers.py b/powersimdata/design/compare/tests/test_compare_helpers.py
+new file mode 100644
+index 0000000..d86b03c
+--- /dev/null
++++ b/powersimdata/design/compare/tests/test_compare_helpers.py
+@@ -0,0 +1,12 @@
++import pandas as pd
++
++from powersimdata.design.compare.helpers import _reindex_as_necessary
++
++
++def test_reindex_as_necessary_pandas2_compatible():
++    df1 = pd.DataFrame({"a": [1, 2]}, index=[10, 20])
++    df2 = pd.DataFrame({"a": [1, 3]}, index=[10, 20])
++    out1, out2 = _reindex_as_necessary(df1, df2, ["a"])
++
++    assert out1.index.names == [None, "a"]
++    assert out2.index.names == [None, "a"]

@@ -1,0 +1,57 @@
+diff --git a/pyam/compute.py b/pyam/compute.py
+index 53050a1..b2d61aa 100644
+--- a/pyam/compute.py
++++ b/pyam/compute.py
+@@ -138,13 +138,14 @@ class IamComputeAccessor:
+ 
+         # prep data for processing
+         df = df.reset_index(level=level).drop(columns=level)
++        w = w.set_axis(df.index)
+ 
+         dfs = []
+         # indexed over region, variable, and unit
+         idxs = df.index.drop_duplicates()
+         for idx, q in itertools.product(idxs, quantiles):
+             data = pd.Series(
+-                wquantiles.quantile(df.loc[idx].values.T, w.values, q),
++                wquantiles.quantile(df.loc[[idx]].values.T, w.loc[[idx]].values, q),
+                 index=pd.Series(df.columns, name="year"),
+                 name="value",
+             )
+diff --git a/tests/test_feature_quantiles.py b/tests/test_feature_quantiles.py
+index c8c8391..87a5f41 100644
+--- a/tests/test_feature_quantiles.py
++++ b/tests/test_feature_quantiles.py
+@@ -34,3 +34,32 @@ def test_quantile_missing_variable(test_pd_df):
+     df = IamDataFrame(test_pd_df)
+     with pytest.raises(ValueError):
+         df.compute.quantiles((0.25, 0.5))
++
++
++def test_quantile_weighted_multiple_groups():
++    df = IamDataFrame(
++        pd.DataFrame(
++            [
++                ["m1", "s1", "R1", "Emissions|CO2", "Mt CO2/yr", 10.0],
++                ["m2", "s1", "R1", "Emissions|CO2", "Mt CO2/yr", 20.0],
++                ["m1", "s1", "R2", "Emissions|CO2", "Mt CO2/yr", 100.0],
++                ["m2", "s1", "R2", "Emissions|CO2", "Mt CO2/yr", 200.0],
++            ],
++            columns=["model", "scenario", "region", "variable", "unit", 2020],
++        )
++    )
++    weights = pd.Series(
++        [1.0, 9.0],
++        index=pd.MultiIndex.from_tuples(
++            [("m1", "s1"), ("m2", "s1")], names=["model", "scenario"]
++        ),
++        name="weight",
++    )
++    obs = df.compute.quantiles([0.5], weights=weights)
++    assert obs.filter(region="R1").data["value"].iloc[0] > 15.0
++    assert obs.filter(region="R2").data["value"].iloc[0] > 150.0
++
++    # Also handle unequal model coverage per region (single row in R2)
++    df_uneq = IamDataFrame(df.data.iloc[:3].copy())
++    obs_uneq = df_uneq.compute.quantiles([0.5], weights=weights)
++    assert obs_uneq.filter(region="R2").data["value"].iloc[0] == pytest.approx(100.0)

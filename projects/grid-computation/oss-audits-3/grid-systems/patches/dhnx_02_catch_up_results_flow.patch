@@ -1,0 +1,51 @@
+diff --git a/src/dhnx/optimization/optimization_models.py b/src/dhnx/optimization/optimization_models.py
+index 0849a76..ac75d4e 100644
+--- a/src/dhnx/optimization/optimization_models.py
++++ b/src/dhnx/optimization/optimization_models.py
+@@ -727,10 +727,11 @@ class OemofInvestOptimizationModel(InvestOptimizationModel):
+                 # p = df_hp[df_hp['label_3'] == ahp].squeeze()
+                 for r, c in df.iterrows():
+                     if c[ahp + ".size"] > 0:
+-                        check_invest_label(c["hp_type"], id)
++                        check_invest_label(c["hp_type"], r)
+                         df.at[r, "hp_type"] = ahp
+                         df.at[r, "capacity"] = c[ahp + ".size"]
+                         df.at[r, "direction"] = c[ahp + ".direction"]
++                        df.at[r, "flow"] = c[ahp + ".flow"]
+                         if ahp + ".status" in c.index:
+                             df.at[r, "status"] = c[ahp + ".status"]
+ 
+@@ -739,9 +740,7 @@ class OemofInvestOptimizationModel(InvestOptimizationModel):
+                         df.at[r, "hp_type"] = ahp
+                         df.at[r, "capacity"] = c[ahp + ".status_nominal"]
+                         df.at[r, "direction"] = c[ahp + ".direction"]
+-
+-                    # Always set flow
+-                    df.at[r, "flow"] = c[ahp + ".flow"]
++                        df.at[r, "flow"] = c[ahp + ".flow"]
+ 
+         def recalc_costs_losses():
+             """
+diff --git a/tests/test_catch_up_results_flow.py b/tests/test_catch_up_results_flow.py
+new file mode 100644
+index 0000000..158d48d
+--- /dev/null
++++ b/tests/test_catch_up_results_flow.py
+@@ -0,0 +1,17 @@
++import pathlib
++import warnings
++import dhnx
++
++
++def test_discrete_dn_preserves_nonzero_flows_for_all_invested_pipes():
++    ex = pathlib.Path(__file__).resolve().parents[1] / "examples/optimisation/discrete_DN_numbers"
++    with warnings.catch_warnings():
++        warnings.simplefilter("ignore")
++        network = dhnx.network.ThermalNetwork().from_csv_folder(str(ex / "twn_data"))
++        invest_opt = dhnx.input_output.load_invest_options(str(ex / "invest_data"))
++        network.optimize_investment(invest_options=invest_opt, solver="highs")
++
++    res = network.results.optimization["components"]["pipes"]
++    invested = res[res["capacity"] > 1e-3]
++    assert len(invested) > 0
++    assert (invested["flow"].abs() > 1e-6).all()

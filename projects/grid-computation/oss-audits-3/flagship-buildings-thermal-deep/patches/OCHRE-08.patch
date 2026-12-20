@@ -1,0 +1,47 @@
+diff --git a/ochre/Equipment/WaterHeater.py b/ochre/Equipment/WaterHeater.py
+index 45e242a..9ff7198 100644
+--- a/ochre/Equipment/WaterHeater.py
++++ b/ochre/Equipment/WaterHeater.py
+@@ -345,11 +345,10 @@ class ElectricResistanceWaterHeater(WaterHeater):
+                 # determine optimal allocation of upper/lower elements
+                 self.solve_ideal_capacity()
+ 
+-                # keep upper duty cycle as is, update lower based on external control
+-                d_upper = self.duty_cycle_by_mode["Upper On"]
++                # clamp upper duty cycle to requested total and forward all 3 modes to super()
++                d_upper = min(self.duty_cycle_by_mode["Upper On"], d_er_total)
+                 d_lower = d_er_total - d_upper
+-                self.duty_cycle_by_mode["Lower On"] = d_lower
+-                self.duty_cycle_by_mode["Off"] = 1 - d_er_total
++                duty_cycles = [d_upper, d_lower, 1 - d_er_total]
+             else:
+                 # copy duty cycle for Upper On and Lower On, and calculate Off duty cycle
+                 duty_cycles.append(d_er_total)
+diff --git a/test/test_equipment/test_waterheater_er_duty_cycle.py b/test/test_equipment/test_waterheater_er_duty_cycle.py
+new file mode 100644
+index 0000000..37d33f0
+--- /dev/null
++++ b/test/test_equipment/test_waterheater_er_duty_cycle.py
+@@ -0,0 +1,22 @@
++import numpy as np
++import pytest
++
++from ochre.Equipment.WaterHeater import ElectricResistanceWaterHeater
++from test.test_equipment.test_waterheater import current_schedule_no_draw, init_args, make_schedule_df
++
++
++def test_er_water_heater_ideal_single_duty_cycle_clamps_and_runs():
++    """Ideal-capacity ERWH must clamp d_upper <= d_er_total and pass 3 modes to super()."""
++    args = init_args.copy()
++    args["use_ideal_capacity"] = True
++    args["schedule"] = make_schedule_df(water_draw=0)
++    args["initial_schedule"] = current_schedule_no_draw.copy()
++    erwh = ElectricResistanceWaterHeater(**args)
++    erwh.current_schedule = current_schedule_no_draw.copy()
++    erwh.model.states = np.array([40.0, 50.0])
++
++    erwh.run_duty_cycle_control([0.1])
++    dc = erwh.duty_cycle_by_mode
++    assert all(v >= 0.0 for v in dc.values())
++    assert sum(dc.values()) == pytest.approx(1.0)
++    assert dc["Upper On"] + dc["Lower On"] == pytest.approx(0.1)

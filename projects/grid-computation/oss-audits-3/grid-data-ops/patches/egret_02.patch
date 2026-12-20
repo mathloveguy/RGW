@@ -1,0 +1,74 @@
+diff --git a/egret/model_library/unit_commitment/ramping_limits.py b/egret/model_library/unit_commitment/ramping_limits.py
+index 240a419..96b594b 100644
+--- a/egret/model_library/unit_commitment/ramping_limits.py
++++ b/egret/model_library/unit_commitment/ramping_limits.py
+@@ -208,7 +208,7 @@ def damcikurt_ramping_2period(model):
+         if j > 1: ## j == 1 is handled above
+             return m.MaximumPowerAvailableAboveMinimum[g,t+j] - m.PowerGeneratedAboveMinimum[g,t] <= j*m.ScaledNominalRampUpLimit[g,t]*m.UnitOn[g,t+j] \
+                     + sum( min(value(m.ScaledStartupRampLimit[g,t] - m.MinimumPowerOutput[g,t] - i*m.ScaledNominalRampUpLimit[g,t]), \
+-                                value(m.MaximumPowerOutput[g,t] - m.MinimumPowerOutput[g,t] - j*m.ScaledNominalRampUpLimit[g,t]))*m.UnitStart[g,i] for i in range(1, j+1) ) 
++                                value(m.MaximumPowerOutput[g,t] - m.MinimumPowerOutput[g,t] - j*m.ScaledNominalRampUpLimit[g,t]))*m.UnitStart[g,t+i] for i in range(1, j+1) ) 
+         return Constraint.Skip
+     model.EnforceTwoPeriodRampUpRule = Constraint(model.ThermalGenerators, model.TimePeriods, rule=two_period_ramp_up_rule)
+ 
+diff --git a/egret/models/tests/test_damcikurt_2period_ramp.py b/egret/models/tests/test_damcikurt_2period_ramp.py
+new file mode 100644
+index 0000000..ca6c753
+--- /dev/null
++++ b/egret/models/tests/test_damcikurt_2period_ramp.py
+@@ -0,0 +1,55 @@
++import copy
++import json
++import os
++
++from pyomo.core.expr.visitor import identify_variables
++
++from egret.data.model_data import ModelData
++from egret.models.unit_commitment import _get_uc_model
++
++
++def test_damcikurt_two_period_ramp_up_indices():
++    inst = os.path.join(
++        os.path.dirname(__file__), "uc_test_instances", "tiny_uc_1.json"
++    )
++    md = copy.deepcopy(json.load(open(inst, "r")))
++    md["system"]["time_keys"] = ["1", "2", "3", "4", "5", "6"]
++    for load in md["elements"]["load"].values():
++        load["p_load"]["values"] = load["p_load"]["values"][:6]
++    for gd in md["elements"]["generator"].values():
++        if gd.get("generator_type") == "thermal":
++            gd["must_run"] = False
++            gd["ramp_up_60min"] = 60.0
++            gd["ramp_down_60min"] = 60.0
++            if gd["p_max"] >= 320.0:
++                gd["startup_capacity"] = 320.0
++                gd["shutdown_capacity"] = 320.0
++            else:
++                gd["startup_capacity"] = gd["p_min"]
++                gd["shutdown_capacity"] = gd["p_min"]
++        elif gd.get("generator_type") == "renewable":
++            gd["p_max"] = {"data_type": "time_series", "values": [0.0] * 6}
++            gd["p_min"] = {"data_type": "time_series", "values": [0.0] * 6}
++
++    m = _get_uc_model(
++        ModelData(md),
++        [
++            "garver_3bin_vars",
++            "garver_power_vars",
++            "garver_power_avail_vars",
++            "MLR_generation_limits",
++            "damcikurt_ramping_2period",
++            "KOW_production_costs",
++            "rajan_takriti_UT_DT",
++            "KOW_startup_costs",
++            "copperplate_power_flow",
++        ],
++        relax_binaries=False,
++    )
++    c = m.EnforceTwoPeriodRampUpRule["GEN1_0_t", 3]
++    start_vars = sorted(
++        v.index()[1]
++        for v in identify_variables(c.expr)
++        if v.parent_component().name == "UnitStart"
++    )
++    assert start_vars == [4, 5]

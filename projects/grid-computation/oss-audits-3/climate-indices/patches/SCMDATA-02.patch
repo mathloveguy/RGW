@@ -1,0 +1,63 @@
+diff --git a/src/scmdata/groupby.py b/src/scmdata/groupby.py
+index 8335820..cfa5ffc 100644
+--- a/src/scmdata/groupby.py
++++ b/src/scmdata/groupby.py
+@@ -354,4 +354,29 @@ def get_joblib_parallel_processor(
+     return joblib_parallel_processor
+ 
+ 
+-ops.inject_reduce_methods(RunGroupBy)
++if hasattr(ops, "inject_reduce_methods"):
++    ops.inject_reduce_methods(RunGroupBy)
++else:
++    # xarray >= 2026 removed the private ops.inject_reduce_methods helper
++    from xarray.core import duck_array_ops
++
++    for _name, _func, _include_skipna, _numeric_only in (
++        ("all", duck_array_ops.array_all, False, False),
++        ("any", duck_array_ops.array_any, False, False),
++        ("max", duck_array_ops.max, True, False),
++        ("min", duck_array_ops.min, True, False),
++        ("mean", duck_array_ops._mean, True, True),
++        ("std", duck_array_ops.std, True, True),
++        ("var", duck_array_ops.var, True, True),
++        ("median", duck_array_ops.median, True, True),
++        ("prod", duck_array_ops.prod, True, True),
++        ("sum", duck_array_ops.sum, True, True),
++        ("argmax", duck_array_ops.argmax, True, False),
++        ("argmin", duck_array_ops.argmin, True, False),
++    ):
++        if not hasattr(RunGroupBy, _name):
++            setattr(
++                RunGroupBy,
++                _name,
++                RunGroupBy._reduce_method(_func, _include_skipna, _numeric_only),
++            )
+diff --git a/tests/unit/test_groupby.py b/tests/unit/test_groupby.py
+index 2fdc688..0545506 100644
+--- a/tests/unit/test_groupby.py
++++ b/tests/unit/test_groupby.py
+@@ -159,3 +159,23 @@ def test_groupby_nan_metadata():
+     exp["has_nan"] = [False, True]
+ 
+     assert_scmdf_almost_equal(res, exp, allow_unordered=True, check_ts_names=False)
++
++
++def test_groupby_reduce_methods_xarray_compat():
++    start = ScmRun(
++        data=[[1.0, 2.0], [3.0, 4.0]],
++        index=[2000, 2001],
++        columns={
++            "model": ["m", "m"],
++            "scenario": ["s1", "s2"],
++            "region": ["World", "World"],
++            "variable": ["Temperature", "Temperature"],
++            "unit": ["K", "K"],
++        },
++    )
++
++    summed = start.groupby("scenario").sum(axis=0)
++    assert_scmdf_almost_equal(summed, start, allow_unordered=True, check_ts_names=False)
++
++    meaned = start.groupby("scenario").mean(axis=0)
++    assert_scmdf_almost_equal(meaned, start, allow_unordered=True, check_ts_names=False)

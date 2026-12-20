@@ -1,0 +1,72 @@
+diff --git a/powerplantmatching/export.py b/powerplantmatching/export.py
+index 8f53646..7a9da98 100644
+--- a/powerplantmatching/export.py
++++ b/powerplantmatching/export.py
+@@ -107,11 +107,19 @@ def to_pypsa_network(df, network, buslist=None):
+     df["Set"] = df.Set.replace("CHP", "PP")
+     if "Duration" in df:
+         df["weighted_duration"] = df["Duration"] * df["Capacity"]
++        df["duration_capacity"] = df["Capacity"].where(df["Duration"].notna())
+         df = df.groupby(["bus", "Fueltype", "Set"]).aggregate(
+-            {"Capacity": "sum", "weighted_duration": "sum"}
++            {
++                "Capacity": "sum",
++                "weighted_duration": "sum",
++                "duration_capacity": "sum",
++            }
+         )
+-        df = df.assign(Duration=df["weighted_duration"] / df["Capacity"])
+-        df = df.drop(columns="weighted_duration")
++        df = df.assign(
++            Duration=df["weighted_duration"]
++            / df["duration_capacity"].where(df["duration_capacity"] > 0)
++        )
++        df = df.drop(columns=["weighted_duration", "duration_capacity"])
+     else:
+         df = df.groupby(["bus", "Fueltype", "Set"]).aggregate({"Capacity": "sum"})
+     df = df.reset_index()
+diff --git a/test/test_export_pypsa_duration.py b/test/test_export_pypsa_duration.py
+new file mode 100644
+index 0000000..b342b1e
+--- /dev/null
++++ b/test/test_export_pypsa_duration.py
+@@ -0,0 +1,39 @@
++# SPDX-FileCopyrightText: Contributors to powerplantmatching <https://github.com/pypsa/powerplantmatching>
++#
++# SPDX-License-Identifier: MIT
++
++import numpy as np
++import pandas as pd
++import pytest
++
++from powerplantmatching.export import to_pypsa_network
++
++
++class _DummyNetwork:
++    def __init__(self):
++        self.buses = pd.DataFrame({"x": [10.0], "y": [50.0]}, index=["b1"])
++        self.imported = {}
++
++    def import_components_from_dataframe(self, df, component):
++        self.imported[component] = df
++
++
++def test_to_pypsa_network_excludes_nan_duration_from_denominator():
++    df = pd.DataFrame(
++        {
++            "Name": ["S1", "S2", "S3", "S4"],
++            "Set": ["Store", "Store", "Store", "Store"],
++            "Fueltype": ["Hydro", "Hydro", "Battery", "Battery"],
++            "Capacity": [100.0, 100.0, 50.0, 50.0],
++            "Duration": [10.0, np.nan, np.nan, np.nan],
++            "lon": [10.0, 10.0, 10.0, 10.0],
++            "lat": [50.0, 50.0, 50.0, 50.0],
++        }
++    )
++    net = _DummyNetwork()
++    to_pypsa_network(df, net)
++    su = net.imported["StorageUnit"]
++
++    assert su.loc["b1 hydro", "p_nom"] == pytest.approx(200.0)
++    assert su.loc["b1 hydro", "max_hours"] == pytest.approx(10.0)
++    assert np.isnan(su.loc["b1 battery", "max_hours"])

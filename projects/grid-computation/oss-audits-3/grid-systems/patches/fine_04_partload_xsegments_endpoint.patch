@@ -1,0 +1,30 @@
+diff --git a/fine/subclasses/conversionPartLoad.py b/fine/subclasses/conversionPartLoad.py
+index b114330..7add0c1 100644
+--- a/fine/subclasses/conversionPartLoad.py
++++ b/fine/subclasses/conversionPartLoad.py
+@@ -218,8 +218,8 @@ def checkAndCorrectDiscretizedPartloads(discretizedPartLoad):
+                     conversionFactor["ySegments"][-2:],
+                     1,
+                 )
+-                discretizedPartLoad[commod]["xSegments"][0] = 1
+-                discretizedPartLoad[commod]["ySegments"][0] = (
++                discretizedPartLoad[commod]["xSegments"][-1] = 1
++                discretizedPartLoad[commod]["ySegments"][-1] = (
+                     coefficients[0] + coefficients[1]
+                 )
+             else:
+diff --git a/test/test_partload_xsegments_endpoint.py b/test/test_partload_xsegments_endpoint.py
+new file mode 100644
+index 0000000..e8475ad
+--- /dev/null
++++ b/test/test_partload_xsegments_endpoint.py
+@@ -0,0 +1,9 @@
++import numpy as np
++from fine.subclasses.conversionPartLoad import checkAndCorrectDiscretizedPartloads
++
++
++def test_correct_discretized_partloads_updates_last_element():
++    data = {"gas": {"xSegments": np.array([0.0, 0.5, 1.05]), "ySegments": np.array([0.5, 0.55, 0.61])}}
++    out = checkAndCorrectDiscretizedPartloads(data)
++    np.testing.assert_allclose(out["gas"]["xSegments"], [0.0, 0.5, 1.0])
++    np.testing.assert_allclose(out["gas"]["ySegments"], [0.5, 0.55, 0.6045454545])

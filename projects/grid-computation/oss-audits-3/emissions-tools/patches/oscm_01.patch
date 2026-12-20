@@ -1,0 +1,37 @@
+diff --git a/src/openscm_units/_unit_registry.py b/src/openscm_units/_unit_registry.py
+index f8de489..c31f915 100644
+--- a/src/openscm_units/_unit_registry.py
++++ b/src/openscm_units/_unit_registry.py
+@@ -401,6 +401,8 @@ class ScmUnitRegistry(pint.UnitRegistry):
+             metric_conversion: pd.Series[float] = metric_conversions[col]
+             transform_context = pint.Context(str(col))
+             for label, val in metric_conversion.items():
++                if math.isnan(val):
++                    continue
+                 transform_context = self._add_gwp_to_context(
+                     transform_context, str(label), val
+                 )
+diff --git a/tests/unit/test_units.py b/tests/unit/test_units.py
+index 3724e7c..2b5d961 100644
+--- a/tests/unit/test_units.py
++++ b/tests/unit/test_units.py
+@@ -449,3 +449,19 @@ def test_redefinition_warnings(caplog, on_redefinition):
+ 
+         # Check for log messages
+         assert caplog.records == []
++
++
++@pytest.mark.parametrize(
++    "metric, species",
++    (
++        ("SARGWP100", "CFC13"),
++        ("AR6GWP100", "CH2Br2"),
++    ),
++)
++def test_nan_gwp_not_registered(metric, species):
++    """Species with NaN metric values must not register NaN conversions."""
++    import pint
++
++    with unit_registry.context(metric):
++        with pytest.raises(pint.DimensionalityError):
++            unit_registry.Quantity(1, f"Mt {species} / yr").to("Mt CO2 / yr")

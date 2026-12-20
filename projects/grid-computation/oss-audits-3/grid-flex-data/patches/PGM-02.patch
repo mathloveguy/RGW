@@ -1,0 +1,58 @@
+diff --git a/src/power_grid_model/validation/_rules.py b/src/power_grid_model/validation/_rules.py
+index c8c9fbd..84a62e3 100644
+--- a/src/power_grid_model/validation/_rules.py
++++ b/src/power_grid_model/validation/_rules.py
+@@ -1169,13 +1169,16 @@ def any_voltage_angle_measurement_if_global_current_measurement(
+     if np.all(current_sensors[angle_measurement_type_field] != angle_measurement_type):
+         return []
+ 
+-    for voltage_sensor_type, voltage_angle_field in voltage_sensor_u_angle_measured.items():
++    present_voltage_sensors = {
++        voltage_sensor_type: voltage_angle_field
++        for voltage_sensor_type, voltage_angle_field in voltage_sensor_u_angle_measured.items()
++        if voltage_sensor_type in data
++    }
++    for voltage_sensor_type, voltage_angle_field in present_voltage_sensors.items():
+         if (np.isfinite(data[voltage_sensor_type][voltage_angle_field])).any():
+             return []
+ 
+-    voltage_and_current_sensor_ids = {
+-        sensor: data[sensor][AttributeType.id] for sensor in voltage_sensor_u_angle_measured
+-    }
++    voltage_and_current_sensor_ids = {sensor: data[sensor][AttributeType.id] for sensor in present_voltage_sensors}
+     voltage_and_current_sensor_ids[component] = current_sensors[
+         current_sensors[angle_measurement_type_field] == angle_measurement_type
+     ][AttributeType.id]
+diff --git a/tests/unit/validation/test_rules.py b/tests/unit/validation/test_rules.py
+index 5da78d8..4b79905 100644
+--- a/tests/unit/validation/test_rules.py
++++ b/tests/unit/validation/test_rules.py
+@@ -966,3 +966,28 @@ def test_any_voltage_angle_measurement_if_global_current_measurement():
+         {"bar": "foobar", "baz": "foobaz"},
+     )
+     assert not errors
++
++
++def test_any_voltage_angle_measurement_if_global_current_measurement_missing_sensor_keys():
++    foo_dtype = [("id", "i4"), ("foofoo", "f8")]
++    baz_dtype = [("id", "i4"), ("foobaz", "f8")]
++
++    errors = any_voltage_angle_measurement_if_global_current_measurement(
++        {"foo": np.array([(1, 1)], dtype=foo_dtype)},
++        "foo",
++        ("foofoo", 1),
++        {"bar": "foobar", "baz": "foobaz"},
++    )
++    assert errors == [
++        MissingVoltageAngleMeasurementError(
++            fields=[("foo", "foofoo"), ("bar", "foobar"), ("baz", "foobaz")], ids=[("foo", 1)]
++        )
++    ]
++
++    errors = any_voltage_angle_measurement_if_global_current_measurement(
++        {"foo": np.array([(1, 1)], dtype=foo_dtype), "baz": np.array([(3, 0.5)], dtype=baz_dtype)},
++        "foo",
++        ("foofoo", 1),
++        {"bar": "foobar", "baz": "foobaz"},
++    )
++    assert not errors

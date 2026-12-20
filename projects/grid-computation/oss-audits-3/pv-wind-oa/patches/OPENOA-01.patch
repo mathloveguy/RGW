@@ -1,0 +1,122 @@
+diff --git a/openoa/analysis/electrical_losses.py b/openoa/analysis/electrical_losses.py
+index bc22235..01d121c 100644
+--- a/openoa/analysis/electrical_losses.py
++++ b/openoa/analysis/electrical_losses.py
+@@ -130,6 +130,8 @@ class ElectricalLosses(FromDictMixin, ResetValuesMixin):
+         if self.plant.metadata.meter.frequency not in ("MS", "ME", "1MS"):
+             self.process_meter()
+             self.monthly_meter = False
++        else:
++            self.monthly_meter = True
+ 
+     @logged_method_call
+     def run(
+@@ -265,7 +267,7 @@ class ElectricalLosses(FromDictMixin, ResetValuesMixin):
+         expected_count = (
+             HOURS_PER_DAY
+             * MINUTES_PER_HOUR
+-            / (ts.offset_to_seconds(self.plant.metadata.scada.frequency) / 60)
++            / (ts.offset_to_seconds(self.plant.metadata.meter.frequency) / 60)
+         )
+ 
+         # Keep only data with all turbines reporting for every time step during the day
+@@ -300,7 +302,7 @@ class ElectricalLosses(FromDictMixin, ResetValuesMixin):
+                     scada_monthly.index.days_in_month
+                     * HOURS_PER_DAY
+                     * MINUTES_PER_HOUR
+-                    / (pd.to_timedelta(self.plant.scada.frequency).total_seconds() / 60)
++                    / (ts.offset_to_seconds(self.plant.metadata.scada.frequency) / 60)
+                     * self.plant.n_turbines
+                 )
+                 scada_monthly["percent"] = (
+diff --git a/test/unit/test_electrical_losses_regression.py b/test/unit/test_electrical_losses_regression.py
+new file mode 100644
+index 0000000..13617e6
+--- /dev/null
++++ b/test/unit/test_electrical_losses_regression.py
+@@ -0,0 +1,85 @@
++import numpy as np
++import pandas as pd
++
++from openoa.analysis.electrical_losses import ElectricalLosses
++from openoa.plant import PlantData
++
++
++def _build_plant(meter_freq: str, meter_time: pd.DatetimeIndex, meter_wh, n_days: int) -> PlantData:
++    idx_10m = pd.date_range("2020-01-01", periods=144 * n_days, freq="10min")
++    scada = pd.concat(
++        [
++            pd.DataFrame(
++                {
++                    "time": idx_10m,
++                    "asset_id": tid,
++                    "WTUR_W": 1000.0,
++                    "WTUR_SupWh": 1000.0 / 6.0,
++                    "WMET_HorWdSpd": 8.0,
++                }
++            )
++            for tid in ("T1", "T2")
++        ],
++        ignore_index=True,
++    )
++    meter = pd.DataFrame({"time": meter_time, "MMTR_SupWh": meter_wh})
++    asset = pd.DataFrame(
++        {
++            "asset_id": ["T1", "T2"],
++            "latitude": [40.0, 40.005],
++            "longitude": [-105.0, -105.005],
++            "elevation": [100.0, 100.0],
++            "rated_power": [2000.0, 2000.0],
++            "hub_height": [80.0, 80.0],
++            "rotor_diameter": [90.0, 90.0],
++            "type": ["turbine", "turbine"],
++        }
++    )
++    metadata = {
++        "latitude": 40.0,
++        "longitude": -105.0,
++        "capacity": 4.0,
++        "scada": {
++            "frequency": "10min",
++            "WTUR_W": "WTUR_W",
++            "WTUR_SupWh": "WTUR_SupWh",
++            "WMET_HorWdSpd": "WMET_HorWdSpd",
++        },
++        "meter": {"frequency": meter_freq, "MMTR_SupWh": "MMTR_SupWh"},
++        "asset": {
++            "asset_id": "asset_id",
++            "latitude": "latitude",
++            "longitude": "longitude",
++            "elevation": "elevation",
++            "rated_power": "rated_power",
++            "hub_height": "hub_height",
++            "rotor_diameter": "rotor_diameter",
++            "type": "type",
++        },
++    }
++    return PlantData(
++        analysis_type="ElectricalLosses",
++        metadata=metadata,
++        scada=scada,
++        meter=meter,
++        asset=asset,
++    )
++
++
++def test_electrical_losses_hourly_meter_uses_meter_frequency():
++    idx_1h = pd.date_range("2020-01-01", periods=24 * 5, freq="1h")
++    plant = _build_plant("1h", idx_1h, 2 * 980.0, n_days=5)
++    el = ElectricalLosses(plant, UQ=False)
++    el.run()
++    assert len(el.meter_daily) == 5
++    assert np.isclose(el.electrical_losses[0, 0], 0.02)
++
++
++def test_electrical_losses_monthly_meter_runs():
++    idx_m = pd.date_range("2020-01-01", periods=3, freq="MS")
++    meter_wh = [2 * 980.0 * 24 * d for d in (31, 29, 31)]
++    plant = _build_plant("MS", idx_m, meter_wh, n_days=91)
++    el = ElectricalLosses(plant, UQ=False)
++    assert el.monthly_meter is True
++    el.run()
++    assert np.isclose(el.electrical_losses[0, 0], 0.02)

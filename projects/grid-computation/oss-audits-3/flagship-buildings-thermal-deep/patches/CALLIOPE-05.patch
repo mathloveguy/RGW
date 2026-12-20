@@ -1,0 +1,77 @@
+diff --git a/src/calliope/math/base.yaml b/src/calliope/math/base.yaml
+index 1d173e8..7c76ec6 100644
+--- a/src/calliope/math/base.yaml
++++ b/src/calliope/math/base.yaml
+@@ -1428,7 +1428,7 @@ postprocessed:
+     where: base_tech==supply AND source_use_max AND source_cap>0
+     default: 0
+     equations:
+-      - expression: 1 - (sum(source_use, over=timesteps) / sum(source_use_max * $source_scaler, over=timesteps))
++      - expression: 1 - (sum(source_use * timestep_weights, over=timesteps) / sum(source_use_max * $source_scaler * timestep_weights, over=timesteps))
+     sub_expressions:
+       source_scaler: *source_scaler
+ 
+diff --git a/tests/test_total_curtailment_weights.py b/tests/test_total_curtailment_weights.py
+new file mode 100644
+index 0000000..519da0f
+--- /dev/null
++++ b/tests/test_total_curtailment_weights.py
+@@ -0,0 +1,58 @@
++import pandas as pd
++import pytest
++
++import calliope
++
++
++def test_total_curtailment_applies_timestep_weights():
++    """total_curtailment must weight numerator and denominator by timestep_weights."""
++    ts = pd.date_range("2020-01-01", periods=4, freq="h")
++    data_table_dfs = {
++        "source_max": pd.DataFrame({"pv": [10.0, 10.0, 2.0, 2.0]}, index=ts),
++        "demand": pd.DataFrame({"dem": [5.0, 5.0, 2.0, 2.0]}, index=ts),
++    }
++    model_dict = {
++        "config": {
++            "init": {"name": "curtailment_weight_test"},
++            "build": {"backend": "highs"},
++            "solve": {"solver": "highs"},
++        },
++        "techs": {
++            "pv": {
++                "base_tech": "supply",
++                "carrier_out": "power",
++                "source_cap_max": 100.0,
++                "flow_cap_max": 100.0,
++            },
++            "dem": {"base_tech": "demand", "carrier_in": "power"},
++        },
++        "nodes": {"n1": {"techs": {"pv": {}, "dem": {}}}},
++        "data_tables": {
++            "source_max": {
++                "table": "source_max",
++                "rows": "timesteps",
++                "columns": "techs",
++                "add_dims": {"inputs": "source_use_max", "nodes": "n1"},
++            },
++            "demand": {
++                "table": "demand",
++                "rows": "timesteps",
++                "columns": "techs",
++                "add_dims": {"inputs": "sink_use_equals", "nodes": "n1"},
++            },
++        },
++    }
++    model = calliope.read_dict(model_dict, data_table_dfs=data_table_dfs)
++    model.inputs["source_use_max"].loc[{"nodes": "n1", "techs": "pv"}] = [
++        10.0,
++        10.0,
++        2.0,
++        2.0,
++    ]
++    model.inputs["timestep_weights"] = ("timesteps", [10.0, 10.0, 1.0, 1.0])
++    model.build()
++    model.solve()
++
++    got = float(model.results.total_curtailment.sel(nodes="n1", techs="pv").item())
++    # Weighted: 1 - (5*10 + 5*10 + 2*1 + 2*1) / (10*10 + 10*10 + 2*1 + 2*1) = 1 - 104/204
++    assert got == pytest.approx(1.0 - 104.0 / 204.0, abs=1e-6)

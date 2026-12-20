@@ -1,0 +1,81 @@
+diff --git a/scripts/time_aggregation.py b/scripts/time_aggregation.py
+index 7c5cba8..af74e6b 100644
+--- a/scripts/time_aggregation.py
++++ b/scripts/time_aggregation.py
+@@ -84,7 +84,7 @@ if __name__ == "__main__":
+                 year_leap_days = leap_days[leap_days.year == year]
+                 leap_weights = snapshot_weightings.loc[year_leap_days].sum()
+                 march_first = pd.Timestamp(year, 3, 1, 0, 0, 0)
+-                snapshot_weightings.loc[march_first] = leap_weights
++                snapshot_weightings.loc[march_first] += leap_weights
+             snapshot_weightings = snapshot_weightings.drop(leap_days).sort_index()
+ 
+         sns = snapshot_weightings.index
+diff --git a/test/test_time_aggregation.py b/test/test_time_aggregation.py
+new file mode 100644
+index 0000000..46e014c
+--- /dev/null
++++ b/test/test_time_aggregation.py
+@@ -0,0 +1,62 @@
++# SPDX-FileCopyrightText: Contributors to PyPSA-Eur <https://github.com/pypsa/pypsa-eur>
++#
++# SPDX-License-Identifier: MIT
++"""Tests for time_aggregation.py."""
++
++import ast
++import types
++from pathlib import Path
++
++import pandas as pd
++import pytest
++
++SCRIPT_PATH = Path(__file__).resolve().parents[1] / "scripts" / "time_aggregation.py"
++
++
++def _run_averaging_block(offset: str, year: int, tmp_path: Path) -> pd.DataFrame:
++    tree = ast.parse(SCRIPT_PATH.read_text(encoding="utf-8"), filename=str(SCRIPT_PATH))
++    avg_body = None
++    for node in ast.walk(tree):
++        if isinstance(node, ast.If):
++            test = ast.unparse(node.test)
++            if "resolution[0] == 'averaging'" in test or 'resolution[0] == "averaging"' in test:
++                avg_body = node.body
++                break
++    assert avg_body is not None
++
++    mod = ast.Module(body=avg_body, type_ignores=[])
++    ast.fix_missing_locations(mod)
++    code = compile(mod, str(SCRIPT_PATH), "exec")
++
++    snapshots = pd.date_range(f"{year}-01-01", f"{year}-12-31 23:00", freq="h")
++    sws = pd.DataFrame(
++        {"objective": 1.0, "stores": 1.0, "generators": 1.0}, index=snapshots
++    )
++    n = types.SimpleNamespace(snapshots=snapshots, snapshot_weightings=sws)
++    out_csv = tmp_path / f"snapshot_weightings_{offset}.csv"
++    snakemake = types.SimpleNamespace(
++        params=types.SimpleNamespace(drop_leap_day=True),
++        output=types.SimpleNamespace(snapshot_weightings=str(out_csv)),
++    )
++    ns = {
++        "pd": pd,
++        "n": n,
++        "resolution": ("averaging", offset),
++        "logger": types.SimpleNamespace(info=lambda *a, **k: None),
++        "snakemake": snakemake,
++    }
++    exec(code, ns)
++    return pd.read_csv(out_csv, index_col=0, parse_dates=True)
++
++
++@pytest.mark.parametrize("offset, step_hours", [("1h", 1.0), ("3h", 3.0), ("6h", 6.0), ("24h", 24.0)])
++def test_averaging_drop_leap_day_preserves_march_first_weightings(
++    offset, step_hours, tmp_path
++):
++    sws = _run_averaging_block(offset, year=2020, tmp_path=tmp_path)
++    march_first = pd.Timestamp("2020-03-01 00:00:00")
++
++    assert not ((sws.index.month == 2) & (sws.index.day == 29)).any()
++    for col in ("objective", "stores", "generators"):
++        assert sws[col].sum() == pytest.approx(8784.0)
++        assert sws.loc[march_first, col] == pytest.approx(step_hours + 24.0)

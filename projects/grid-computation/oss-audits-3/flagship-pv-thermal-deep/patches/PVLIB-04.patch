@@ -1,0 +1,50 @@
+diff --git a/pvlib/ivtools/sdm/_fit_desoto_pvsyst_sandia.py b/pvlib/ivtools/sdm/_fit_desoto_pvsyst_sandia.py
+index b0b7c6f..b229c4a 100644
+--- a/pvlib/ivtools/sdm/_fit_desoto_pvsyst_sandia.py
++++ b/pvlib/ivtools/sdm/_fit_desoto_pvsyst_sandia.py
+@@ -48,7 +48,7 @@ def _initial_iv_params(ivcurves, ee, voc, isc, rsh, nnsvth):
+ 
+             # Initial estimate of Iph, evaluate the single diode model at
+             # Isc [5] Step 3a; [6] Step 3d
+-            iph[j] = isc[j] + io[j] * np.expm1(isc[j] / nnsvth[j]) \
++            iph[j] = isc[j] + io[j] * np.expm1(rs[j] * isc[j] / nnsvth[j]) \
+                 + isc[j] * rs[j] / rsh[j]
+ 
+         else:
+diff --git a/tests/ivtools/sdm/test__fit_desoto_pvsyst_sandia_init.py b/tests/ivtools/sdm/test__fit_desoto_pvsyst_sandia_init.py
+new file mode 100644
+index 0000000..bf93b1a
+--- /dev/null
++++ b/tests/ivtools/sdm/test__fit_desoto_pvsyst_sandia_init.py
+@@ -0,0 +1,31 @@
++import numpy as np
++
++from pvlib.ivtools.sdm._fit_desoto_pvsyst_sandia import _initial_iv_params
++from pvlib.pvsystem import i_from_v
++
++
++def test__initial_iv_params_single_cell_no_overflow():
++    iph_t, io_t, rs_t, rsh_t, nns_t = 9.5, 1e-10, 0.015, 20.0, 0.035
++    v = np.linspace(0.0, 0.85, 80)
++    i_raw = i_from_v(v, iph_t, io_t, rs_t, rsh_t, nns_t)
++    mask = i_raw >= 0.0
++    v, i = v[mask], i_raw[mask]
++    i[-1] = 0.0
++    ivcurves = {
++        'v_oc': np.array([v[-1]]),
++        'i_sc': np.array([i[0]]),
++        'v': [v],
++        'i': [i],
++    }
++    iph, io, rs, u = _initial_iv_params(
++        ivcurves,
++        np.array([1000.0]),
++        np.array([v[-1]]),
++        np.array([i[0]]),
++        np.array([rsh_t]),
++        np.array([nns_t]),
++    )
++    assert np.all(u)
++    assert np.all(np.isfinite(iph))
++    assert np.all(np.isfinite(io))
++    assert np.allclose(iph, iph_t, rtol=1e-2)

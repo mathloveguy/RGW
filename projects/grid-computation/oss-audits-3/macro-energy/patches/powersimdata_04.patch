@@ -1,0 +1,71 @@
+diff --git a/powersimdata/output/output_data.py b/powersimdata/output/output_data.py
+index bc5e6c7..78ee30e 100644
+--- a/powersimdata/output/output_data.py
++++ b/powersimdata/output/output_data.py
+@@ -84,7 +84,7 @@ def construct_load_shed(scenario_info, grid, ct, infeasibilities=None):
+         load_shed = pd.DataFrame.sparse.from_spmatrix(load_shed_data)
+     else:
+         print("Infeasibilities, constructing DataFrame")
+-        zone_demand = TransformProfile(scenario_info, grid, ct)
++        zone_demand = TransformProfile(scenario_info, grid, ct).get_profile("demand")
+         bus_demand = distribute_demand_from_zones_to_buses(zone_demand, grid.bus)
+         load_shed = np.zeros((len(hours), len(buses)))
+         # Convert '24H' to 24
+diff --git a/powersimdata/scenario/analyze.py b/powersimdata/scenario/analyze.py
+index c0a2993..dc11bd4 100644
+--- a/powersimdata/scenario/analyze.py
++++ b/powersimdata/scenario/analyze.py
+@@ -185,7 +185,9 @@ class Analyze(Ready):
+             # The scenario was run without load_shed, and we must construct it
+             grid = self.get_grid()
+             infeasibilities = self._parse_infeasibilities()
+-            load_shed = construct_load_shed(self._scenario_info, grid, infeasibilities)
++            load_shed = construct_load_shed(
++                self._scenario_info, grid, self.get_ct(), infeasibilities
++            )
+ 
+             scenario_id = self._scenario_info["id"]
+             filename = scenario_id + "_LOAD_SHED.pkl"
+diff --git a/powersimdata/output/tests/test_construct_load_shed.py b/powersimdata/output/tests/test_construct_load_shed.py
+new file mode 100644
+index 0000000..5be4039
+--- /dev/null
++++ b/powersimdata/output/tests/test_construct_load_shed.py
+@@ -0,0 +1,37 @@
++from unittest.mock import patch
++
++import pandas as pd
++import pytest
++
++from powersimdata.output.output_data import construct_load_shed
++from powersimdata.tests.mock_grid import MockGrid
++
++
++def test_construct_load_shed_calls_get_profile_demand():
++    grid = MockGrid(
++        grid_attrs={
++            "bus": {
++                "bus_id": [1, 2],
++                "zone_id": [1, 1],
++                "Pd": [60.0, 40.0],
++            }
++        }
++    )
++    info = {
++        "start_date": "2016-01-01 00:00:00",
++        "end_date": "2016-01-01 01:00:00",
++        "interval": "2H",
++    }
++    demand = pd.DataFrame(
++        {1: [100.0, 200.0]},
++        index=pd.date_range("2016-01-01 00:00:00", periods=2, freq="1h"),
++    )
++    with patch("powersimdata.output.output_data.TransformProfile") as mock_tp:
++        mock_tp.return_value.get_profile.return_value = demand
++        shed = construct_load_shed(info, grid, ct={}, infeasibilities={0: 10})
++
++    mock_tp.return_value.get_profile.assert_called_once_with("demand")
++    assert shed.iloc[0, 0] == pytest.approx(6.0)
++    assert shed.iloc[0, 1] == pytest.approx(4.0)
++    assert shed.iloc[1, 0] == pytest.approx(12.0)
++    assert shed.iloc[1, 1] == pytest.approx(8.0)

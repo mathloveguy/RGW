@@ -1,0 +1,42 @@
+diff --git a/ochre/Models/Envelope.py b/ochre/Models/Envelope.py
+index 498d36c..beb7dd0 100644
+--- a/ochre/Models/Envelope.py
++++ b/ochre/Models/Envelope.py
+@@ -488,7 +488,12 @@ class Zone:
+         if sensible_flow != 0:
+             self.inf_heat = sensible_gain * self.inf_flow / sensible_flow
+             self.nat_vent_heat = sensible_gain * self.nat_vent_flow / sensible_flow
+-            self.forced_vent_heat = sensible_gain * self.forced_vent_flow / sensible_flow
++            eff_forced_flow = (
++                self.forced_vent_flow * (1 - self.sens_recovery_eff)
++                if self.balanced_ventilation
++                else self.forced_vent_flow
++            )
++            self.forced_vent_heat = sensible_gain * eff_forced_flow / sensible_flow
+         else:
+             self.inf_heat = 0
+             self.nat_vent_heat = 0
+diff --git a/test/test_models/test_envelope_hrv_heat_partition.py b/test/test_models/test_envelope_hrv_heat_partition.py
+new file mode 100644
+index 0000000..e668571
+--- /dev/null
++++ b/test/test_models/test_envelope_hrv_heat_partition.py
+@@ -0,0 +1,18 @@
++import pytest
++
++from test.test_models.test_envelope import create_minimal_envelope
++
++
++def test_balanced_ventilation_heat_recovery_partition_conserved():
++    """Component infiltration and ventilation heat gains must sum to sensible_gain with HRV/ERV."""
++    env = create_minimal_envelope()
++    z = env.indoor_zone
++    z.temperature = 20.0
++    z.infiltration_method = "ACH"
++    z.infiltration_parameters = {"Air Changes (1/hour)": 0.35}
++    z.balanced_ventilation = True
++    z.sens_recovery_eff = 0.8
++    z.lat_recovery_eff = 0.7
++
++    sens_gain = z.update_infiltration(t_ext=0.0, t_zone=20.0, wind_speed=2.0, density=1.2, vent_cfm=200.0)
++    assert z.inf_heat + z.nat_vent_heat + z.forced_vent_heat == pytest.approx(sens_gain)

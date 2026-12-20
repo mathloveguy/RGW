@@ -1,0 +1,60 @@
+diff --git a/prescient/engine/data_extractors.py b/prescient/engine/data_extractors.py
+index 8ecddb2..2d845da 100644
+--- a/prescient/engine/data_extractors.py
++++ b/prescient/engine/data_extractors.py
+@@ -486,8 +486,8 @@ class ScedDataExtractor(ABC):
+         return {s: self.get_storage_soc_dispatch_level(sced, s)
+                 for s in self.get_all_storage(sced)}
+ 
+-    def get_all_storage_types(self, sced: OperationsModel) -> Dict[S, float]:
+-        return {s: self.get_storage_soc_dispatch_level(sced, s)
++    def get_all_storage_types(self, sced: OperationsModel) -> Dict[S, str]:
++        return {s: self.get_storage_type(sced, s)
+                 for s in self.get_all_storage(sced)}
+ 
+ 
+diff --git a/prescient/stats/tests/test_storage_types_extractor.py b/prescient/stats/tests/test_storage_types_extractor.py
+new file mode 100644
+index 0000000..fcea6c9
+--- /dev/null
++++ b/prescient/stats/tests/test_storage_types_extractor.py
+@@ -0,0 +1,39 @@
++import importlib.util
++import sys
++import types
++from pathlib import Path
++
++
++def _load_base_extractor():
++    root = Path(__file__).resolve().parents[3]
++    for name in ["prescient", "prescient.engine"]:
++        if name not in sys.modules:
++            m = types.ModuleType(name)
++            m.__path__ = []
++            sys.modules[name] = m
++    spec = importlib.util.spec_from_file_location(
++        "prescient.engine.data_extractors", root / "prescient/engine/data_extractors.py"
++    )
++    m = importlib.util.module_from_spec(spec)
++    sys.modules["prescient.engine.data_extractors"] = m
++    spec.loader.exec_module(m)
++    return m.ScedDataExtractor
++
++
++def test_get_all_storage_types_calls_get_storage_type():
++    Base = _load_base_extractor()
++
++    class _DummyExtractor:
++        @staticmethod
++        def get_all_storage(sced):
++            return ["bat1"]
++
++        @staticmethod
++        def get_storage_soc_dispatch_level(sced, storage):
++            return 12.5
++
++        @staticmethod
++        def get_storage_type(sced, storage):
++            return "battery"
++
++    assert Base.get_all_storage_types(_DummyExtractor(), None) == {"bat1": "battery"}

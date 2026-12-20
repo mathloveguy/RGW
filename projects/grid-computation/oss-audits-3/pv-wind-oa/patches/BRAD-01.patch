@@ -1,0 +1,108 @@
+diff --git a/bifacial_radiance/spectral_utils.py b/bifacial_radiance/spectral_utils.py
+index de6c748..0ba74be 100644
+--- a/bifacial_radiance/spectral_utils.py
++++ b/bifacial_radiance/spectral_utils.py
+@@ -336,21 +336,24 @@ def generate_spectra(metdata, simulation_path, ground_material='Gravel', spectra
+         # Determine Seasonal ground cover, if necessary
+         north = [1,2,3,4,10,11,12]
+         south = [5,6,7,8,9,10]
+-        if lat < 0: winter = north
+-        if lat > 0: winter = south
++        if lat < 0:
++            winter = south
++        else:
++            winter = north
+ 
+-        if ground_material == 'Seasonal':
++        gmat = ground_material
++        if gmat == 'Seasonal':
+             MONTH = metdata.datetime[idx].month
+             if MONTH in winter :
+                 if alb >= 0.6:
+-                    ground_material = 'Snow'
++                    gmat = 'Snow'
+                 else:
+-                    ground_material = 'DryGrass'
++                    gmat = 'DryGrass'
+             else:
+-                ground_material = 'Grass'
++                gmat = 'Grass'
+ 
+         # Generate base spectral albedo
+-        spectral_alb = spectral_albedo_smarts(zen, azm, ground_material, min_wavelength=280)
++        spectral_alb = spectral_albedo_smarts(zen, azm, gmat, min_wavelength=280)
+         
+         # Limit albedo by upper bound wavelength
+         talb = spectral_alb.data[spectral_alb.data.index <= scale_upper_bound]
+diff --git a/tests/test_spectra.py b/tests/test_spectra.py
+index 99c1b98..a8bcdf0 100644
+--- a/tests/test_spectra.py
++++ b/tests/test_spectra.py
+@@ -273,3 +273,67 @@ def _other_cruft():
+     res_name = f'CenterRow_Center_{idx:04}'
+     frontdict, backdict = analysis.analysis(octfile, res_name, frontscan, backscan)
+ 
++
++def test_generate_spectra_seasonal_hemisphere_and_loop(tmp_path, monkeypatch):
++    from unittest.mock import patch
++    from bifacial_radiance import spectral_utils
++
++    monkeypatch.chdir(tmp_path)
++
++    def _fake_spec(*args, **kwargs):
++        idx = np.linspace(280, 4000, 100)
++        sp = spectral_property(np.ones(100), idx, index_units='nm')
++        return sp, sp, sp
++
++    seen = []
++
++    def _fake_alb(zen, azm, gmat, min_wavelength=280):
++        seen.append(gmat)
++        idx = np.linspace(280, 4000, 100)
++        return spectral_property(np.full(100, 0.25), idx, index_units='nm')
++
++    spectra_dir = tmp_path / 'Spectra'
++    spectra_dir.mkdir()
++    rad = br.RadianceObj('_test_seasonal', str(tmp_path))
++
++    for lat, date_str, expected in [
++        (40.0, '2001-06-16', 'Grass'),
++        (40.0, '2001-01-15', 'DryGrass'),
++        (-35.0, '2001-06-16', 'DryGrass'),
++        (-35.0, '2001-01-15', 'Grass'),
++        (0.0, '2001-06-16', 'Grass'),
++    ]:
++        met = rad.readWeatherFile(MET_FILENAME, starttime=date_str, endtime=date_str, coerce_year=2001)
++        met.latitude = lat
++        met.datetime = met.datetime[:1]
++        met.dni = met.dni[:1]
++        met.dhi = met.dhi[:1]
++        met.ghi = met.ghi[:1]
++        met.albedo = np.array([0.25])
++        met.solpos = met.solpos.iloc[:1]
++        seen.clear()
++        with patch.object(spectral_utils, 'spectral_irradiance_smarts', side_effect=_fake_spec), \
++             patch.object(spectral_utils, 'spectral_albedo_smarts', side_effect=_fake_alb):
++            spectral_utils.generate_spectra(
++                met, str(tmp_path), ground_material='Seasonal', spectra_folder='Spectra',
++                scale_spectra=False, scale_albedo=False, scale_albedo_nonspectral_sim=True,
++            )
++        assert seen == [expected]
++
++    met_jan = rad.readWeatherFile(MET_FILENAME, starttime='2001-01-15', endtime='2001-01-15', coerce_year=2001)
++    met_jul = rad.readWeatherFile(MET_FILENAME, starttime='2001-07-15', endtime='2001-07-15', coerce_year=2001)
++    met_jan.latitude = 40.0
++    met_jan.datetime = [met_jan.datetime[0], met_jul.datetime[0]]
++    met_jan.dni = np.array([met_jan.dni[0], met_jul.dni[0]])
++    met_jan.dhi = np.array([met_jan.dhi[0], met_jul.dhi[0]])
++    met_jan.ghi = np.array([met_jan.ghi[0], met_jul.ghi[0]])
++    met_jan.albedo = np.array([0.25, 0.25])
++    met_jan.solpos = pd.concat([met_jan.solpos.iloc[:1], met_jul.solpos.iloc[:1]])
++    seen.clear()
++    with patch.object(spectral_utils, 'spectral_irradiance_smarts', side_effect=_fake_spec), \
++         patch.object(spectral_utils, 'spectral_albedo_smarts', side_effect=_fake_alb):
++        spectral_utils.generate_spectra(
++            met_jan, str(tmp_path), ground_material='Seasonal', spectra_folder='Spectra',
++            scale_spectra=False, scale_albedo=False, scale_albedo_nonspectral_sim=True,
++        )
++    assert seen == ['DryGrass', 'Grass']

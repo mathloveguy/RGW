@@ -1,0 +1,78 @@
+diff --git a/switch_model/balancing/operating_reserves/spinning_reserves.py b/switch_model/balancing/operating_reserves/spinning_reserves.py
+index d5f199c..bfb5546 100644
+--- a/switch_model/balancing/operating_reserves/spinning_reserves.py
++++ b/switch_model/balancing/operating_reserves/spinning_reserves.py
+@@ -346,7 +346,7 @@ def hawaii_spinning_reserve_requirements(m):
+         try:
+             load = m.WithdrawFromCentralGrid
+         except AttributeError:
+-            load = m.lz_demand_mw
++            load = m.zone_demand_mw
+         return 0.10 * sum(
+             load[z, t] for z in m.LOAD_ZONES if b == m.zone_balancing_area[z]
+         )
+@@ -375,7 +375,7 @@ def nrel_3_5_spinning_reserve_requirements(m):
+         try:
+             load = m.WithdrawFromCentralGrid
+         except AttributeError:
+-            load = m.lz_demand_mw
++            load = m.zone_demand_mw
+         return 0.03 * sum(
+             load[z, t] for z in m.LOAD_ZONES if b == m.zone_balancing_area[z]
+         ) + 0.05 * sum(
+diff --git a/tests/test_spinning_reserves_zone_demand.py b/tests/test_spinning_reserves_zone_demand.py
+new file mode 100644
+index 0000000..0685c66
+--- /dev/null
++++ b/tests/test_spinning_reserves_zone_demand.py
+@@ -0,0 +1,50 @@
++import os
++import shutil
++import tempfile
++
++import switch_model
++from switch_model.utilities import create_model
++
++
++def test_spinning_reserves_3_5_without_local_td():
++    example_inputs = os.path.join(
++        os.path.dirname(os.path.dirname(switch_model.__file__)),
++        "examples",
++        "3zone_toy",
++        "inputs",
++    )
++    with tempfile.TemporaryDirectory() as tmp:
++        inp = os.path.join(tmp, "inputs")
++        shutil.copytree(example_inputs, inp)
++        with open(os.path.join(inp, "modules.txt")) as fh:
++            modules = [
++                line.strip()
++                for line in fh
++                if line.strip() and not line.strip().startswith("#")
++            ]
++        modules = [
++            "switch_model.generators.core.commit.operate"
++            if m == "switch_model.generators.core.no_commit"
++            else m
++            for m in modules
++            if m != "switch_model.transmission.local_td"
++        ]
++        modules.extend(
++            [
++                "switch_model.balancing.operating_reserves.areas",
++                "switch_model.balancing.operating_reserves.spinning_reserves",
++            ]
++        )
++        model = create_model(modules, args=["--spinning-requirement-rule", "3+5"])
++        model.options.input_aliases = []
++        inst = model.load_inputs(inputs_dir=inp)
++        key = next(iter(inst.NREL35VarGenSpinningReserveRequirement))
++        b, t = key
++        for v in inst.DispatchGen.values():
++            v.set_value(0.0)
++        expected = 0.03 * sum(
++            inst.zone_demand_mw[z, t]
++            for z in inst.LOAD_ZONES
++            if b == inst.zone_balancing_area[z]
++        )
++        assert abs(inst.NREL35VarGenSpinningReserveRequirement[key]() - expected) < 1e-9

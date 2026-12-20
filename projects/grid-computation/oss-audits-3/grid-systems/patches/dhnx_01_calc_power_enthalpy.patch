@@ -1,0 +1,58 @@
+diff --git a/src/dhnx/optimization/precalc_hydraulic.py b/src/dhnx/optimization/precalc_hydraulic.py
+index 743a487..e281f88 100644
+--- a/src/dhnx/optimization/precalc_hydraulic.py
++++ b/src/dhnx/optimization/precalc_hydraulic.py
+@@ -883,7 +883,7 @@ def calc_power(T_vl=80, T_rl=50, mf=3, p=101325):
+ 
+     .. calc_power_equation:
+ 
+-    :math:`P_{th} = \dot{m} \cdot (c_{p_{VL}} T_{VL} - c_{p_{RL}} T_{RL})`
++    :math:`P_{th} = \dot{m} \cdot (h_{VL} - h_{RL})`
+ 
+     Parameters
+     ----------
+@@ -904,11 +904,11 @@ def calc_power(T_vl=80, T_rl=50, mf=3, p=101325):
+     thermal power [W] : numeric
+ 
+     """
+-    cp_vl = CoolProp.PropsSI("C", "T", T_vl + 273.15, "P", p, "IF97::Water")
++    h_vl = CoolProp.PropsSI("H", "T", T_vl + 273.15, "P", p, "IF97::Water")
+ 
+-    cp_rl = CoolProp.PropsSI("C", "T", T_rl + 273.15, "P", p, "IF97::Water")
++    h_rl = CoolProp.PropsSI("H", "T", T_rl + 273.15, "P", p, "IF97::Water")
+ 
+-    return mf * (cp_vl * (T_vl + 273.15) - cp_rl * (T_rl + 273.15))
++    return mf * (h_vl - h_rl)
+ 
+ 
+ def calc_mass_flow(v, di, T_av, p=101325):
+diff --git a/tests/test_precalc_hydraulic.py b/tests/test_precalc_hydraulic.py
+index 5847510..4c66d1b 100644
+--- a/tests/test_precalc_hydraulic.py
++++ b/tests/test_precalc_hydraulic.py
+@@ -27,7 +27,24 @@ def test_calc_v():
+ 
+ def test_calc_power():
+     P_th = calc_power(80, 50, 3)
+-    assert round(P_th, 5) == 393070.3261
++    assert round(P_th, 5) == 376735.97271
++
++
++@pytest.mark.parametrize(
++    "t_vl,t_rl,mf,p",
++    [
++        (80.0, 50.0, 3.0, 101325.0),
++        (90.0, 50.0, 3.0, 500000.0),
++        (40.0, 10.0, 3.0, 101325.0),
++        (120.0, 70.0, 3.0, 500000.0),
++    ],
++)
++def test_calc_power_matches_enthalpy(t_vl, t_rl, mf, p):
++    import CoolProp.CoolProp as CoolProp
++
++    h_vl = CoolProp.PropsSI("H", "T", t_vl + 273.15, "P", p, "IF97::Water")
++    h_rl = CoolProp.PropsSI("H", "T", t_rl + 273.15, "P", p, "IF97::Water")
++    assert calc_power(t_vl, t_rl, mf, p=p) == pytest.approx(mf * (h_vl - h_rl), rel=1e-9)
+ 
+ 
+ def test_calc_mass_flow():

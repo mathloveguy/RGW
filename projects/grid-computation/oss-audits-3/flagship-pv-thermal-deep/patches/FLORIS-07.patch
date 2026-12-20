@@ -1,0 +1,41 @@
+diff --git a/floris/optimization/yaw_optimization/yaw_optimizer_sr.py b/floris/optimization/yaw_optimization/yaw_optimizer_sr.py
+index bdb53dc..3cedae0 100644
+--- a/floris/optimization/yaw_optimization/yaw_optimizer_sr.py
++++ b/floris/optimization/yaw_optimization/yaw_optimizer_sr.py
+@@ -137,6 +137,8 @@ class YawOptimizationSR(YawOptimization, LoggingManager):
+             ti_array_subset = np.tile(ti_array_subset, Ny)
+             power_setpoints_subset = np.tile(power_setpoints_subset, (Ny, 1))
+             turbine_weights_subset = np.tile(turbine_weights_subset, (Ny, 1))
++        else:
++            Ny = 1
+ 
+         # Initialize empty matrix for floris farm power outputs
+         farm_powers = np.zeros((yaw_angles_subset.shape[0]))
+diff --git a/tests/yaw_optimization_integration_test.py b/tests/yaw_optimization_integration_test.py
+index 7bbcc23..81604fe 100644
+--- a/tests/yaw_optimization_integration_test.py
++++ b/tests/yaw_optimization_integration_test.py
+@@ -63,3 +63,23 @@ def test_yaw_optimization_limits(sample_inputs_fixture):
+             minimum_yaw_angle=20.0,
+             maximum_yaw_angle=5.0,
+         )
++
++
++def test_yaw_optimization_sr_2d_heterogeneous_inflow():
++    fmodel = FlorisModel(configuration="defaults")
++    fmodel.set(
++        layout_x=[0.0, 500.0],
++        layout_y=[0.0, 0.0],
++        wind_directions=[270.0],
++        wind_speeds=[8.0],
++        turbulence_intensities=[0.06],
++        heterogeneous_inflow_config={
++            "speed_multipliers": [[1.0, 1.0, 1.0, 1.0]],
++            "x": [-100.0, -100.0, 600.0, 600.0],
++            "y": [-100.0, 100.0, -100.0, 100.0],
++        },
++    )
++    yaw_opt = YawOptimizationSR(fmodel)
++    powers = yaw_opt._calc_powers_with_memory(np.array([[10.0, 0.0]]), use_memory=False)
++    assert powers.shape == (1,)
++    assert np.isfinite(powers[0])

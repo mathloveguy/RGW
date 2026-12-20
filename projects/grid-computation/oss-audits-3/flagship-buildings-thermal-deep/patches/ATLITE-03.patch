@@ -1,0 +1,65 @@
+diff --git a/atlite/convert.py b/atlite/convert.py
+index 1d74a59..d40e60c 100644
+--- a/atlite/convert.py
++++ b/atlite/convert.py
+@@ -1874,7 +1874,7 @@ def convert_line_rating(
+     # 2. Radiated Loss
+     qr = 17.8 * D * epsilon * ((Ts / 100) ** 4 - (Ta / 100) ** 4)
+ 
+-    # 3. Solar Radiance Heat Gain
++    # 3. Solar Radiance Heat Gain (convert horizontal direct irradiance to DNI)
+     Q = ds["influx_direct"]  # assumption, this is short wave and not heat influx
+     A = D * 1  # projected area of conductor in square meters
+ 
+@@ -1885,9 +1885,16 @@ def convert_line_rating(
+         sp = SolarPosition(ds)
+         altitude = sp["altitude"]
+         azimuth = sp["azimuth"]
++    sin_altitude = sin(altitude)
++    min_sin_alt = np.sin(np.radians(1.0))
++    safe_sin_alt = maximum(sin_altitude, min_sin_alt)
++    if isinstance(Q, xr.DataArray):
++        Q_normal = xr.where(sin_altitude > min_sin_alt, Q / safe_sin_alt, 0.0)
++    else:
++        Q_normal = np.where(sin_altitude > min_sin_alt, Q / safe_sin_alt, 0.0)
+     Phi_s = arccos(cos(altitude) * cos(azimuth - radians(psi)))
+ 
+-    qs = alpha * Q * A * sin(Phi_s)
++    qs = alpha * Q_normal * A * sin(Phi_s)
+ 
+     Imax = sqrt((qc + qr - qs) / R)
+     if isinstance(Imax, xr.DataArray) and "spatial" in Imax.dims:
+diff --git a/test/test_dynamic_line_rating.py b/test/test_dynamic_line_rating.py
+index f59484e..c7e7e3d 100644
+--- a/test/test_dynamic_line_rating.py
++++ b/test/test_dynamic_line_rating.py
+@@ -251,6 +251,29 @@ def test_line_rating_is_minimum_over_intersected_cells(cutout):
+         np.testing.assert_allclose(res[i], expected)
+ 
+ 
++@pytest.mark.parametrize("alt_deg", [60, 45, 30, 15])
++def test_solar_irradiance_converted_from_horizontal_to_dni(alt_deg):
++    """Equal DNI produces equal solar heating on an E-W line at south sun azimuth."""
++    dni = 1027.0
++    alt = np.deg2rad(alt_deg)
++    base = {
++        "temperature": 313,
++        "wnd100m": 0.61,
++        "height": 0,
++        "wnd_azimuth": 0,
++        "solar_azimuth": np.pi,
++    }
++    i_zenith = convert_line_rating(
++        {**base, "influx_direct": dni, "solar_altitude": np.pi / 2},
++        90, 9.39e-5, 0.02814, 373, 0.8, 0.8,
++    )
++    i_slant = convert_line_rating(
++        {**base, "influx_direct": dni * np.sin(alt), "solar_altitude": alt},
++        90, 9.39e-5, 0.02814, 373, 0.8, 0.8,
++    )
++    assert np.isclose(i_slant, i_zenith, rtol=1e-10)
++
++
+ def test_line_rating_without_intersections_is_nan(cutout):
+     shapes = gpd.GeoSeries([LineString([(9.0, 40.0), (9.5, 40.0)])])
+     res = cutout.line_rating(shapes, 3e-5)

@@ -1,0 +1,98 @@
+diff --git a/src/tsam/pipeline/orchestrator.py b/src/tsam/pipeline/orchestrator.py
+index aab0a54..52861e6 100644
+--- a/src/tsam/pipeline/orchestrator.py
++++ b/src/tsam/pipeline/orchestrator.py
+@@ -655,8 +655,15 @@ def refine_representatives(
+         inv_tile = np.repeat(1.0 / prepared.weight_vector, cfg.n_timesteps_per_period)
+         cluster_periods_list = [center * inv_tile for center in cluster_periods_list]
+ 
+-    # Compute cluster counts
++    # Compute cluster counts (and adjust for partial trailing period before rescaling)
+     cluster_counts = _count_occurrences(cluster_order, len(cluster_periods_list))
++    if data_length % cfg.n_timesteps_per_period != 0:
++        last_cluster = int(cluster_order[-1])
++        cluster_counts[last_cluster] -= (
++            1
++            - float(data_length % cfg.n_timesteps_per_period)
++            / cfg.n_timesteps_per_period
++        )
+ 
+     # Rescale if requested
+     rescale_deviations: dict[str, dict] = {}
+@@ -674,15 +681,6 @@ def refine_representatives(
+         )
+         cluster_periods_list = list(cluster_periods_list)
+ 
+-    # Adjust for partial periods
+-    if data_length % cfg.n_timesteps_per_period != 0:
+-        last_cluster = int(cluster_order[-1])
+-        cluster_counts[last_cluster] -= (
+-            1
+-            - float(data_length % cfg.n_timesteps_per_period)
+-            / cfg.n_timesteps_per_period
+-        )
+-
+     # Format representatives to MultiIndex DataFrame
+     normalized_typical_periods = _representatives_to_dataframe(
+         cluster_periods_list, period_profiles.column_index
+diff --git a/src/tsam/pipeline/rescale.py b/src/tsam/pipeline/rescale.py
+index 50475b3..1b5b71a 100644
+--- a/src/tsam/pipeline/rescale.py
++++ b/src/tsam/pipeline/rescale.py
+@@ -93,8 +93,15 @@ def rescale_representatives(
+ 
+         col_data = arr[:, ci, :]  # (n_clusters, n_timesteps)
+         # A top-level key of the period MultiIndex selects the column's whole
+-        # timestep block as a DataFrame; the stubs only model the Series case.
+-        sum_raw = cast("pd.DataFrame", profiles_df[column]).sum().sum()
++        # timestep block as a DataFrame; exclude any head rows padded onto a
++        # partial final period so the target matches original_data.
++        col_profiles = cast("pd.DataFrame", profiles_df[column])
++        n_orig = len(original_data)
++        n_padded = len(col_profiles) * n_timesteps - n_orig
++        if n_padded > 0:
++            sum_raw = float(col_profiles.to_numpy().ravel()[:n_orig].sum())
++        else:
++            sum_raw = float(col_profiles.sum().sum())
+ 
+         # Sum of extreme periods (weighted)
+         if len(extreme_cluster_idx_arr) > 0:
+diff --git a/test/test_partial_period_rescale.py b/test/test_partial_period_rescale.py
+new file mode 100644
+index 0000000..3545e1b
+--- /dev/null
++++ b/test/test_partial_period_rescale.py
+@@ -0,0 +1,33 @@
++import warnings
++
++import numpy as np
++import pandas as pd
++
++import tsam
++from tsam.config import ClusterConfig
++
++
++def test_partial_period_rescale_uses_unpadded_weights_and_target():
++    idx = pd.date_range("2025-01-01", periods=24 * 3 + 6, freq="h")
++    vals = np.concatenate(
++        [
++            np.array([100.0] * 18 + [10.0] * 6),
++            np.array([10.0] * 12 + [30.0] * 12),
++            np.array([10.0] * 12 + [20.0] * 12),
++            np.full(6, 10.0),
++        ]
++    )
++    df = pd.DataFrame({"load": vals}, index=idx)
++    with warnings.catch_warnings():
++        warnings.simplefilter("ignore")
++        res = tsam.aggregate(
++            df,
++            n_clusters=2,
++            period_duration="24h",
++            cluster=ClusterConfig(method="hierarchical", representation="medoid"),
++            preserve_column_means=True,
++        )
++    rep_means = res.cluster_representatives["load"].groupby(level=0).mean()
++    weights = pd.Series(res.cluster_counts)
++    weighted_mean = float((rep_means * weights).sum() / weights.sum())
++    np.testing.assert_allclose(weighted_mean, df["load"].mean(), rtol=1e-4)

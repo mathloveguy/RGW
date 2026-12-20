@@ -1,0 +1,53 @@
+diff --git a/floris/optimization/load_optimization/load_optimization.py b/floris/optimization/load_optimization/load_optimization.py
+index e4979ae..4974dba 100644
+--- a/floris/optimization/load_optimization/load_optimization.py
++++ b/floris/optimization/load_optimization/load_optimization.py
+@@ -524,6 +524,8 @@ def optimize_power_setpoints(
+                 ambient_lti=ambient_lti,
+                 wake_slope=wake_slope,
+                 max_dist_D=max_dist_D,
++                exp_ws_std=exp_ws_std,
++                exp_thrust=exp_thrust,
+             )
+ 
+             # Get a map of where test_net_revenue is greater than net_revenue
+diff --git a/tests/load_optimization_test.py b/tests/load_optimization_test.py
+index 268de45..8a6436f 100644
+--- a/tests/load_optimization_test.py
++++ b/tests/load_optimization_test.py
+@@ -148,3 +148,35 @@ def test_find_A_to_satisfy_target_VOC_per_MW():
+     farm_voc = compute_farm_voc(fmodel, A, ambient_lti)
+ 
+     assert np.allclose(1e6 * farm_voc.sum() / farm_power.sum(), target_VOC_per_MW_findex, atol=1e-4)
++
++
++def test_optimize_power_setpoints_forwards_exponents():
++    ts = TimeSeries(
++        wind_directions=np.array([270.0]),
++        wind_speeds=np.array([8.0]),
++        turbulence_intensities=np.array([0.06]),
++        values=np.array([50.0e-6]),
++    )
++    fmodel = FlorisModel(configuration="defaults")
++    fmodel.set_operation_model("simple-derating")
++    fmodel.set(layout_x=[0.0, 500.0], layout_y=[0.0, 0.0], wind_data=ts)
++    fmodel.run()
++
++    p_opt, nr_reported = optimize_power_setpoints(
++        fmodel,
++        A=1e-6,
++        ambient_lti=np.array([0.08]),
++        exp_ws_std=2.0,
++        exp_thrust=2.0,
++        power_setpoint_initial=np.array([[5e6, 5e6]]),
++    )
++    fmodel.set(power_setpoints=p_opt)
++    fmodel.run()
++    nr_true = compute_net_revenue(
++        fmodel,
++        A=1e-6,
++        ambient_lti=np.array([0.08]),
++        exp_ws_std=2.0,
++        exp_thrust=2.0,
++    )
++    np.testing.assert_allclose(nr_reported, nr_true, rtol=1e-9, atol=1e-9)

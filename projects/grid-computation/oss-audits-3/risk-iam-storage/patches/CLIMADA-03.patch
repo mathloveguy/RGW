@@ -1,0 +1,76 @@
+diff --git a/climada/engine/impact.py b/climada/engine/impact.py
+index 53ed12a..fb85689 100644
+--- a/climada/engine/impact.py
++++ b/climada/engine/impact.py
+@@ -2392,7 +2392,7 @@ class ImpactFreqCurve:
+ 
+         # sort return periods of ImpactFreqCurve
+         sorted_idxs = np.argsort(self.return_per)
+-        impacts = np.squeeze(np.array(self.impact)[sorted_idxs])
++        impacts = np.atleast_1d(np.squeeze(np.array(self.impact)[sorted_idxs]))
+         rps = np.asarray(self.return_per)[sorted_idxs]
+         frequency = np.diff(1 / np.array(rps)[::-1], prepend=0)[::-1]
+         impact_interpolated = u_interp.preprocess_and_interpolate_ev(
+diff --git a/climada/engine/test/test_impact.py b/climada/engine/test/test_impact.py
+index 1ee6288..fc13c6f 100644
+--- a/climada/engine/test/test_impact.py
++++ b/climada/engine/test/test_impact.py
+@@ -381,6 +381,20 @@ class TestFreqCurve(unittest.TestCase):
+         )
+ 
+ 
++    def test_interpolate_freq_curve_single_element(self):
++        """Single-point ImpactFreqCurve must not collapse to a 0-D scalar."""
++        imp = Impact()
++        imp.frequency = np.array([0.05])
++        imp.at_event = np.array([100.0])
++        imp.unit = "USD"
++        imp.frequency_unit = "1/year"
++        ifc = imp.calc_freq_curve()
++        npt.assert_array_almost_equal(
++            ifc.interpolate([10.0, 20.0, 50.0], method="stepfunction").impact,
++            [0.0, 100.0, 100.0],
++        )
++
++
+ class TestImpactPerYear(unittest.TestCase):
+     """Test calc_impact_year_set method"""
+ 
+diff --git a/climada/util/interpolation.py b/climada/util/interpolation.py
+index 87b9fc0..c6c8280 100644
+--- a/climada/util/interpolation.py
++++ b/climada/util/interpolation.py
+@@ -126,7 +126,7 @@ def preprocess_and_interpolate_ev(
+ 
+     # sort values and frequencies
+     sorted_idxs = np.argsort(values)
+-    values = np.squeeze(values[sorted_idxs])
++    values = np.atleast_1d(np.squeeze(values[sorted_idxs]))
+     frequency = frequency[sorted_idxs]
+ 
+     # group similar values together
+diff --git a/climada/util/test/test_interpolation.py b/climada/util/test/test_interpolation.py
+index 033ce05..cab60bc 100644
+--- a/climada/util/test/test_interpolation.py
++++ b/climada/util/test/test_interpolation.py
+@@ -283,6 +283,20 @@ class TestFitMethods(unittest.TestCase):
+             u_interp.preprocess_and_interpolate_ev(None, None, frequency, values)
+ 
+ 
++    def test_preprocess_and_interpolate_ev_single_element(self):
++        """Single-element value arrays must remain 1-D rather than collapsing to 0-D."""
++        np.testing.assert_allclose(
++            u_interp.preprocess_and_interpolate_ev(
++                np.array([0.02, 0.05, 0.1]),
++                None,
++                np.array([0.05]),
++                np.array([100.0]),
++                method="stepfunction",
++            ),
++            np.array([100.0, 100.0, np.nan]),
++        )
++
++
+ # Execute Tests
+ if __name__ == "__main__":
+     TESTS = unittest.TestLoader().loadTestsFromTestCase(TestFitMethods)

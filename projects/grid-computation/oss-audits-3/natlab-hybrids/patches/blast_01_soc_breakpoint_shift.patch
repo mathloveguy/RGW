@@ -1,0 +1,47 @@
+diff --git a/blast/models/degradation_model.py b/blast/models/degradation_model.py
+index 00a0bc2..47e8b9a 100644
+--- a/blast/models/degradation_model.py
++++ b/blast/models/degradation_model.py
+@@ -321,10 +321,11 @@ class BatteryDegradationModel:
+                         # If this isn't true, the '_extract_stressors' function will automatically decrease dEFC
+                         # by the health of the battery to reflect lower charge throughput from a cycle as the battery ages.
+                         soc_ = soc[prior_breakpoint:breakpoint + 1]
++                        orig_soc_end = soc[breakpoint]
+                         soc_ = rescale_soc(soc_, 1/self.outputs["q"][-1])
+                         soc[prior_breakpoint:breakpoint + 1] = soc_
+                         if breakpoint < len(soc) - 1:
+-                            soc[breakpoint + 1:] += (soc_[-1] - soc[breakpoint])
++                            soc[breakpoint + 1:] += (soc_[-1] - orig_soc_end)
+                         # plt.plot(t_secs, soc)
+                     # Update battery state between breakpoints
+                     self.update_battery_state(
+diff --git a/tests/test_extract_stressors.py b/tests/test_extract_stressors.py
+index ec787bc..f604287 100644
+--- a/tests/test_extract_stressors.py
++++ b/tests/test_extract_stressors.py
+@@ -266,3 +266,25 @@ class TestInputTypeCasting:
+             model.update_battery_state(
+                 np.array([0, 1, 2]), np.array([0, 1]), np.array([25, 25])
+             )
++
++
++def test_simulate_battery_life_preserves_breakpoint_soc_shift():
++    """Subsequent segment must be shifted relative to original soc[breakpoint]."""
++    from blast.models import Lfp_Gr_250AhPrismatic
++    from blast.utils.functions import rescale_soc
++
++    orig_soc = np.array([0.5, 0.8, 0.6, 0.7, 0.5])
++    bp, q = 2, 0.80
++    expected_next_start = float(orig_soc[bp + 1] + (rescale_soc(orig_soc[: bp + 1], 1.0 / q)[-1] - orig_soc[bp]))
++
++    seen = []
++    cell = Lfp_Gr_250AhPrismatic()
++    cell.outputs["q"] = np.array([q])
++    orig_update = cell.update_battery_state
++    cell.update_battery_state = lambda t_s, s, T: (seen.append(s.copy()), orig_update(t_s, s, T))[1]
++    cell._find_breakpoints = lambda *a, **kw: [bp, len(orig_soc) - 1]
++    cell.simulate_battery_life(
++        {"Time_s": np.arange(len(orig_soc), dtype=float) * 3600.0, "SOC": orig_soc, "Temperature_C": np.full(len(orig_soc), 25.0)},
++        is_conserve_energy_throughput=True,
++    )
++    assert seen[1][0] == pytest.approx(expected_next_start, abs=1e-6)

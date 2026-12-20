@@ -1,0 +1,31 @@
+diff --git a/climada/util/test/test_yearsets.py b/climada/util/test/test_yearsets.py
+index 79e469e..ec83473 100755
+--- a/climada/util/test/test_yearsets.py
++++ b/climada/util/test/test_yearsets.py
+@@ -60,6 +60,13 @@ class TestYearSets(unittest.TestCase):
+ 
+         self.assertAlmostEqual(len(sampling_vect), len(YEAR_LIST))
+ 
++    def test_impact_yearset_zero_lam(self):
++        """Explicit lam=0 must sample zero events per year."""
++        _, sampling_vect = yearsets.impact_yearset(
++            IMP, YEAR_LIST, lam=0, correction_fac=False, seed=0
++        )
++        self.assertEqual([len(events) for events in sampling_vect], [0] * len(YEAR_LIST))
++
+     def test_impact_yearset_sampling_vect(self):
+         """Test computing a yearly impact (yimp) for a given list of years (YEAR_LIST)
+         from an impact (IMP) and a sampling vector (SAMPLING_VECT)"""
+diff --git a/climada/util/yearsets.py b/climada/util/yearsets.py
+index 6f7e319..6503706 100755
+--- a/climada/util/yearsets.py
++++ b/climada/util/yearsets.py
+@@ -70,7 +70,7 @@ def impact_yearset(
+     n_sampled_years = len(sampled_years)
+ 
+     # create sampling vector
+-    if not lam:
++    if lam is None:
+         lam = np.sum(imp.frequency)
+     events_per_year = sample_from_poisson(n_sampled_years, lam, seed=seed)
+     sampling_vect = sample_events(

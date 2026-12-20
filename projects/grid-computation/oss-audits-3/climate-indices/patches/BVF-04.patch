@@ -1,0 +1,26 @@
+diff --git a/bifacialvf/analysis.py b/bifacialvf/analysis.py
+index d74a3cd..da70fd3 100644
+--- a/bifacialvf/analysis.py
++++ b/bifacialvf/analysis.py
+@@ -371,7 +371,7 @@ def analyseVFResultsPVMismatch(filename, portraitorlandscape='portrait', bififac
+             G=np.array([cellCenterValues_FrontOnly]).transpose()
+             H = np.ones([1,cellsx]) 
+             array_det = np.dot(G,H) 
+-            array_avg = np.ones([cellsy,cellsx])*(np.mean(cellCenterValues_FrontPlusBack))        
++            array_avg = np.ones([cellsy,cellsx])*(np.mean(cellCenterValues_FrontOnly))        
+ 
+             # Actually do calculations
+             pvsys.setSuns({0: {0: [array_avg, stdpl]}})
+diff --git a/bifacialvf/tests/test_bifacialvf.py b/bifacialvf/tests/test_bifacialvf.py
+index f9fba10..87c4265 100644
+--- a/bifacialvf/tests/test_bifacialvf.py
++++ b/bifacialvf/tests/test_bifacialvf.py
+@@ -201,6 +201,8 @@ def test_pvmismatch():
+         pytest.approx(195.309, abs = 0.001)
+     assert results['PVMismatch FRONT + BACK (Detailed) PmaxUnmatched [W]'].sum() == \
+         pytest.approx(194.879, abs = 0.001)    
++    assert results['PVMismatch FRONT ONLY (Averaged) PmaxIdeal [W]'].sum() < \
++        results['PVMismatch FRONT + BACK (Averaged) PmaxIdeal [W]'].sum()
+     
+ 
+ '''  FROM test_vf with nice test fixtures n stuff

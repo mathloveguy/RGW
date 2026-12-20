@@ -1,0 +1,35 @@
+diff --git a/blast/utils/functions.py b/blast/utils/functions.py
+index 4e95f75..8039b7a 100644
+--- a/blast/utils/functions.py
++++ b/blast/utils/functions.py
+@@ -165,8 +165,8 @@ def assemble_one_year_input(
+     combined_df = combined_df.sort_values("Time_s")
+     # Interpolate to fill missing values
+     combined_df = combined_df.interpolate(method="linear")
+-    # Resample to at the input interval (default 1 hour) from 0 to 31104000 (one year)
+-    index = pd.Index(np.arange(0, 31104000, time_interval), name="Time_s")
++    # Resample at the input interval (default 1 hour) from 0 to 31536000 (365 days)
++    index = pd.Index(np.arange(0, 365 * 24 * 3600, time_interval), name="Time_s")
+     combined_df = combined_df.set_index("Time_s").reindex(index)
+ 
+     return combined_df.reset_index()
+diff --git a/tests/test_assemble_one_year.py b/tests/test_assemble_one_year.py
+new file mode 100644
+index 0000000..e928372
+--- /dev/null
++++ b/tests/test_assemble_one_year.py
+@@ -0,0 +1,14 @@
++import numpy as np
++import pandas as pd
++
++from blast.utils.functions import assemble_one_year_input
++
++
++def test_assemble_one_year_input_has_365_days():
++    """Hourly annual input must have 8760 rows (365 days), not 8640 (360 days)."""
++    t_yr = np.arange(0, 365 * 24, dtype=float) * 3600.0
++    soc_df = pd.DataFrame({"Time_s": t_yr, "SOC": np.full(len(t_yr), 0.5)})
++    clim_df = pd.DataFrame({"Time_s": t_yr, "Temperature_C": np.full(len(t_yr), 25.0)})
++    out = assemble_one_year_input(soc_df, clim_df, time_interval=3600)
++    assert len(out) == 8760
++    assert not out.isna().any().any()

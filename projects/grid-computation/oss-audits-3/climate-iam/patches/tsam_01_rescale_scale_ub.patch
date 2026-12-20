@@ -1,0 +1,97 @@
+diff --git a/src/tsam/pipeline/rescale.py b/src/tsam/pipeline/rescale.py
+index 50475b3..d1f0c48 100644
+--- a/src/tsam/pipeline/rescale.py
++++ b/src/tsam/pipeline/rescale.py
+@@ -112,9 +112,13 @@ def rescale_representatives(
+         # Define the upper scale dependent on the weighting of the series
+         scale_ub = 1.0
+         if normalize_column_means:
+-            scale_ub = (
+-                scale_ub * original_data[column].max() / original_data[column].mean()
+-            )
++            col_vals = original_data[column].astype(float)
++            col_min = float(col_vals.min())
++            col_span = float(col_vals.max()) - col_min
++            if col_span > 0:
++                norm_mean = float((col_vals - col_min).mean()) / col_span
++                if norm_mean > 0:
++                    scale_ub = 1.0 / norm_mean
+ 
+         # Shape-preserving warm start, then water-fill the residual within
+         # [0, scale_ub] (see bounded_water_fill).
+diff --git a/test/test_rescale_scale_ub.py b/test/test_rescale_scale_ub.py
+new file mode 100644
+index 0000000..2d97831
+--- /dev/null
++++ b/test/test_rescale_scale_ub.py
+@@ -0,0 +1,70 @@
++import numpy as np
++import pandas as pd
++
++import tsam
++from tsam.config import ClusterConfig
++
++
++def test_rescale_scale_ub_uses_minmax_normalized_space():
++    idx = pd.date_range("2025-01-01", periods=24 * 10, freq="h")
++    load = np.concatenate(
++        [
++            np.full(24 * 8, 50.0) + np.tile(np.linspace(0, 10, 24), 8),
++            np.full(24, 100.0),
++            np.full(24, 50.0),
++        ]
++    )
++    # Case A: positive-offset baseload (unclipped peak = 50 + 50 * 43.2 / 45.6)
++    df_base = pd.DataFrame({"load": load}, index=idx)
++    res_base = tsam.aggregate(
++        df_base,
++        n_clusters=2,
++        period_duration="24h",
++        cluster=ClusterConfig(
++            method="hierarchical", representation="medoid", scale_by_column_means=True
++        ),
++        preserve_column_means=True,
++    )
++    expected_peak = 50.0 + 50.0 * (43.2 / 45.6)
++    np.testing.assert_allclose(res_base.reconstructed["load"].max(), expected_peak, atol=1e-4)
++    np.testing.assert_allclose(
++        res_base.reconstructed["load"].mean(), df_base["load"].mean(), rtol=1e-6
++    )
++
++    # Case B: negative-mean series
++    df_neg = pd.DataFrame({"price": load - 70.0}, index=idx)
++    res_neg = tsam.aggregate(
++        df_neg,
++        n_clusters=2,
++        period_duration="24h",
++        cluster=ClusterConfig(
++            method="hierarchical", representation="medoid", scale_by_column_means=True
++        ),
++        preserve_column_means=True,
++    )
++    np.testing.assert_allclose(
++        res_neg.reconstructed["price"].mean(), df_neg["price"].mean(), rtol=1e-5
++    )
++    assert res_neg.reconstructed["price"].min() >= -20.0 - 1e-6
++    assert res_neg.reconstructed["price"].max() <= 30.0 + 1e-6
++
++    # Case C: IEEE-754 near-zero negative mean
++    demand_c = np.full(24 * 10, 50.0)
++    demand_c[: 24 * 5] += np.tile(np.linspace(0, 15, 24), 5)
++    demand_c[24 * 5 : 24 * 8] += np.tile(np.linspace(0, 20, 24), 3)
++    demand_c[24 * 8 : 24 * 9] += 50.0
++    demand_c[24 * 9 :] += np.array([0.0] * 20 + [50.0] * 4)
++    df_zero = pd.DataFrame({"net": demand_c - demand_c.mean()}, index=idx)
++    res_zero = tsam.aggregate(
++        df_zero,
++        n_clusters=2,
++        period_duration="24h",
++        cluster=ClusterConfig(
++            method="hierarchical", representation="medoid", scale_by_column_means=True
++        ),
++        preserve_column_means=True,
++    )
++    np.testing.assert_allclose(
++        res_zero.reconstructed["net"].mean(), df_zero["net"].mean(), atol=1e-4
++    )
++    assert res_zero.reconstructed["net"].min() >= df_zero["net"].min() - 1e-6

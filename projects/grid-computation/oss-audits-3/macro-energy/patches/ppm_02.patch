@@ -1,0 +1,63 @@
+diff --git a/powerplantmatching/heuristics.py b/powerplantmatching/heuristics.py
+index 1901641..2f5af65 100644
+--- a/powerplantmatching/heuristics.py
++++ b/powerplantmatching/heuristics.py
+@@ -292,14 +292,18 @@ def aggregate_VRE_by_commissioning_year(df, target_fueltypes=None, agg_geo_by=No
+     elif agg_geo_by == "mean":
+         f = {"Capacity": ["sum"], "lat": ["mean"], "lon": ["mean"]}
+     elif agg_geo_by == "wm":
+-        # TODO: This does not work yet, when NaNs are in lat/lon columns.
++
+         def wm(x):
+-            return np.average(x, weights=df.loc[x.index, "Capacity"])
++            valid = x.notna() & df.loc[x.index, "Capacity"].notna()
++            weights = df.loc[x.index[valid], "Capacity"]
++            if valid.any() and weights.sum() > 0:
++                return np.average(x[valid], weights=weights)
++            return np.nan
+ 
+         f = {
+             "Capacity": ["sum"],
+-            "lat": {"weighted mean": wm},
+-            "lon": {"weighted mean": wm},
++            "lat": [("weighted mean", wm)],
++            "lon": [("weighted mean", wm)],
+         }
+     else:
+         raise TypeError(
+diff --git a/test/test_aggregate_vre_weighted_mean.py b/test/test_aggregate_vre_weighted_mean.py
+new file mode 100644
+index 0000000..e41a1bf
+--- /dev/null
++++ b/test/test_aggregate_vre_weighted_mean.py
+@@ -0,0 +1,30 @@
++# SPDX-FileCopyrightText: Contributors to powerplantmatching <https://github.com/pypsa/powerplantmatching>
++#
++# SPDX-License-Identifier: MIT
++
++import numpy as np
++import pandas as pd
++import pytest
++
++from powerplantmatching.heuristics import aggregate_VRE_by_commissioning_year
++
++
++def test_aggregate_vre_by_commissioning_year_weighted_mean():
++    df = pd.DataFrame(
++        {
++            "Country": ["DE", "DE", "DE"],
++            "DateIn": [2020.0, 2020.0, 2020.0],
++            "DateRetrofit": [2020.0, 2020.0, 2020.0],
++            "Fueltype": ["Wind", "Wind", "Wind"],
++            "Technology": ["Onshore", "Onshore", "Onshore"],
++            "Capacity": [10.0, 30.0, 50.0],
++            "lat": [50.0, 54.0, np.nan],
++            "lon": [8.0, 12.0, np.nan],
++        }
++    )
++    out = aggregate_VRE_by_commissioning_year(df, agg_geo_by="wm")
++
++    assert len(out) == 1
++    assert out.loc[0, "Capacity"] == pytest.approx(90.0)
++    assert out.loc[0, "lat"] == pytest.approx(53.0)
++    assert out.loc[0, "lon"] == pytest.approx(11.0)

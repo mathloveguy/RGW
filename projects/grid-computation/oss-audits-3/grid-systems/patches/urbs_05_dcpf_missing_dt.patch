@@ -1,0 +1,41 @@
+diff --git a/tests/test_dcpf_dt_scaling.py b/tests/test_dcpf_dt_scaling.py
+new file mode 100644
+index 0000000..e76c725
+--- /dev/null
++++ b/tests/test_dcpf_dt_scaling.py
+@@ -0,0 +1,22 @@
++import os
++import sys
++
++REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
++sys.path.insert(0, REPO)
++import pyomo.environ as pyo
++import urbs
++
++
++def test_dc_power_flow_scales_with_dt():
++    data = urbs.read_input(os.path.join(REPO, "Input/single_year_example.xlsx"), year=2019)
++    data = {k: v.copy() for k, v in data.items()}
++    data["transmission"] = data["transmission"].copy()
++    data["transmission"]["reactance"] = 0.1
++    data["transmission"]["base_voltage"] = 380.0
++    data["transmission"]["difflimit"] = 30.0
++    m = urbs.create_model(data, dt=0.5, timesteps=range(0, 5))
++    k0 = next(iter(m.def_dc_power_flow.keys()))
++    m.voltage_angle[k0[0], k0[1], k0[2]].set_value(1.0)
++    m.voltage_angle[k0[0], k0[1], k0[3]].set_value(0.0)
++    expected = 0.5 * (1.0 / 57.2958) * (1.0 / 0.1) * (380.0 ** 2)
++    assert abs(pyo.value(m.def_dc_power_flow[k0].expr.args[1]) - expected) < 1e-2
+diff --git a/urbs/features/transmission.py b/urbs/features/transmission.py
+index 494c029..650a258 100644
+--- a/urbs/features/transmission.py
++++ b/urbs/features/transmission.py
+@@ -331,7 +331,7 @@ def def_transmission_output_rule(m, tm, stf, sin, sout, tra, com):
+ # power flow rule for DCPF transmissions
+ def def_dc_power_flow_rule(m, tm, stf, sin, sout, tra, com):
+     return (m.e_tra_in[tm, stf, sin, sout, tra, com] ==
+-            (m.voltage_angle[tm, stf, sin] - m.voltage_angle[tm, stf, sout]) / 57.2958 * -1 *
++            m.dt * (m.voltage_angle[tm, stf, sin] - m.voltage_angle[tm, stf, sout]) / 57.2958 * -1 *
+             (-1 / m.transmission_dict['reactance'][(stf, sin, sout, tra, com)])
+             * m.transmission_dict['base_voltage'][(stf, sin, sout, tra, com)]
+             * m.transmission_dict['base_voltage'][(stf, sin, sout, tra, com)])

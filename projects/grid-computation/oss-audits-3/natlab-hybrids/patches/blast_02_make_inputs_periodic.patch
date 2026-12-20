@@ -1,0 +1,46 @@
+diff --git a/blast/utils/functions.py b/blast/utils/functions.py
+index 4e95f75..9a9d940 100644
+--- a/blast/utils/functions.py
++++ b/blast/utils/functions.py
+@@ -120,10 +120,15 @@ def make_inputs_periodic(
+     idx = np.argmin(np.abs(t_secs - start_time))
+ 
+     # Interpolate SOC and Temperature_C
+-    soc_interp = interp(t_secs[idx:], t_secs[idx:], [soc[idx], soc[0]])
+-    temperature_interp = interp(
+-        t_secs[idx:], t_secs[idx:], [temperature[idx], temperature[0]]
+-    )
++    if len(t_secs[idx:]) > 1:
++        xp = [t_secs[idx], t_secs[-1]]
++        soc_interp = interp(t_secs[idx:], xp, [soc[idx], soc[0]])
++        temperature_interp = interp(
++            t_secs[idx:], xp, [temperature[idx], temperature[0]]
++        )
++    else:
++        soc_interp = soc[0]
++        temperature_interp = temperature[0]
+     # Replace the last part of soc and temperature arrays with interpolated values
+     soc[idx:] = soc_interp
+     temperature[idx:] = temperature_interp
+diff --git a/tests/test_utils_periodic.py b/tests/test_utils_periodic.py
+new file mode 100644
+index 0000000..1e0cc91
+--- /dev/null
++++ b/tests/test_utils_periodic.py
+@@ -0,0 +1,16 @@
++import numpy as np
++
++from blast.utils.functions import make_inputs_periodic
++
++
++def test_make_inputs_periodic_multi_step_window():
++    """Interpolating a multi-sample tail window must match start and end values."""
++    t_hr = np.arange(0, 48 * 3600, 3600.0)
++    soc = np.linspace(0.2, 0.8, 48)
++    temp = np.linspace(15.0, 30.0, 48)
++    out = make_inputs_periodic(
++        {"Time_s": t_hr, "SOC": soc.copy(), "Temperature_C": temp.copy()},
++        interp_time_window_hours=6.0,
++    )
++    assert np.isclose(out["SOC"][-1], out["SOC"][0])
++    assert np.isclose(out["Temperature_C"][-1], out["Temperature_C"][0])

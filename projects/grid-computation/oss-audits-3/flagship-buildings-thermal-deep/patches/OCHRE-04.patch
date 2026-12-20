@@ -1,0 +1,77 @@
+diff --git a/ochre/Equipment/HVAC.py b/ochre/Equipment/HVAC.py
+index 5a238d6..d7a8c0e 100644
+--- a/ochre/Equipment/HVAC.py
++++ b/ochre/Equipment/HVAC.py
+@@ -813,14 +813,12 @@ class DynamicHVAC(HVAC):
+         return super().update_external_control(control_signal)
+ 
+     def run_two_speed_control(self):
++        prev_speed_idx = self.speed_idx
+         mode = super().run_thermostat_control()  # Can be On, Off, or None
+         if self.speed_idx == 0:
+             # equipment is off
+             self.time_in_speed = dt.timedelta(0)
+             return mode
+-
+-        # mode = mode if mode is not None else self.mode
+-        prev_speed_idx = self.speed_idx
+         if self.control_type == "Time":
+             # Time-based 2-speed HVAC control: High speed turns on if temp continues to drop (for heating)
+             if self.mode == "Off":
+@@ -845,7 +843,7 @@ class DynamicHVAC(HVAC):
+             elif high_mode == "Off":
+                 speed = 1
+             else:
+-                speed = self.speed_idx
++                speed = 1 if self.mode == "Off" else self.speed_idx
+         elif self.control_type == "Time2":
+             # Old time-based 2-speed HVAC control
+             if self.mode == "Off":
+@@ -855,8 +853,8 @@ class DynamicHVAC(HVAC):
+         else:
+             raise OCHREException("Unknown control type for {}: {}".format(self.name, self.control_type))
+ 
+-        # Enforce minimum on times for speed
+-        if self.time_in_speed < self.min_time_in_speed[prev_speed_idx - 1]:
++        # Enforce minimum on times for speed (only when already running)
++        if prev_speed_idx > 0 and self.time_in_speed < self.min_time_in_speed[prev_speed_idx - 1]:
+             speed = prev_speed_idx
+ 
+         # enforce speed disabling from external control
+diff --git a/test/test_equipment/test_hvac_two_speed_startup.py b/test/test_equipment/test_hvac_two_speed_startup.py
+new file mode 100644
+index 0000000..283db08
+--- /dev/null
++++ b/test/test_equipment/test_hvac_two_speed_startup.py
+@@ -0,0 +1,31 @@
++import datetime as dt
++import pytest
++
++from ochre.Equipment.HVAC import ASHPCooler
++from test.test_equipment.test_hvac import create_cooler_args, create_minimal_envelope
++
++
++@pytest.mark.parametrize("control_type,t_indoor", [("Time", 26.0), ("Time2", 26.0), ("Setpoint", 24.6)])
++def test_two_speed_starts_on_stage_1_from_off(control_type, t_indoor):
++    """Turning on from Off must start at speed 1, not be forced to speed 2 by min-on-time."""
++    envelope = create_minimal_envelope()
++    envelope.indoor_zone.temperature = t_indoor
++    args = create_cooler_args(
++        envelope,
++        **{
++            "Number of Speeds (-)": 2,
++            "Rated Efficiency": "16.0 SEER",
++            "Disable HVAC Biquadratics": False,
++            "control_type": control_type,
++        },
++    )
++    ac = ASHPCooler(**args)
++    ac.mode = "Off"
++    ac.speed_idx = 0
++    ac.time_in_speed = dt.timedelta(0)
++    ac.temp_setpoint = 24.0
++    ac.temp_deadband = 1.0
++    ac.deadband_offset = 0.5
++
++    ac.run_two_speed_control()
++    assert ac.speed_idx == 1

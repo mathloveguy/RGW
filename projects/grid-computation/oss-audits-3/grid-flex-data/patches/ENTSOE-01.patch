@@ -1,0 +1,127 @@
+diff --git a/entsoe/parsers.py b/entsoe/parsers.py
+index c03b1a1..e3d5cf3 100644
+--- a/entsoe/parsers.py
++++ b/entsoe/parsers.py
+@@ -190,18 +190,31 @@ def _calc_nett_and_drop_redundant_columns(
+         return _new
+ 
+     if hasattr(df.columns, 'levels'):
+-        if drop_redundant and len(df.columns.levels[-1]) == 1:
++        if nett and len(df.columns) > 0:
++            metric_names = {'Actual Aggregated', 'Actual Consumption'}
++            metric_level = next(
++                (i for i in range(df.columns.nlevels - 1, -1, -1)
++                 if set(df.columns.get_level_values(i)).issubset(metric_names)),
++                df.columns.nlevels - 1,
++            )
++            grouped = {}
++            for col in df.columns:
++                key = tuple(v for i, v in enumerate(col) if i != metric_level)
++                grouped.setdefault(key, []).append(col)
++            frames = []
++            for key, cols in grouped.items():
++                sub_df = pd.DataFrame({col[metric_level]: df[col] for col in cols})
++                new = _calc_nett(sub_df)
++                new.name = key[0] if len(key) == 1 else key
++                frames.append(new)
++            df = pd.concat(frames, axis=1)
++            if df.columns.nlevels == 1 and any(isinstance(c, tuple) for c in df.columns):
++                df.columns = pd.MultiIndex.from_tuples(list(df.columns))
++        elif drop_redundant and len(df.columns.levels[-1]) == 1:
+             # Drop the extra header, if it is redundant. Skipped when the innermost
+             # level is the include_eic level: a single-unit window has one eic, which
+             # would otherwise be discarded even though the eic is the join key.
+             df = df.droplevel(axis=1, level=-1)
+-        elif nett:
+-            frames = []
+-            for column in df.columns.levels[-2]:
+-                new = _calc_nett(df[column])
+-                new.name = column
+-                frames.append(new)
+-            df = pd.concat(frames, axis=1)
+     else:
+         if nett:
+             df = _calc_nett(df)
+diff --git a/tests/test_generation_nett_offline.py b/tests/test_generation_nett_offline.py
+new file mode 100644
+index 0000000..e402a74
+--- /dev/null
++++ b/tests/test_generation_nett_offline.py
+@@ -0,0 +1,77 @@
++from entsoe.parsers import parse_generation
++
++XML_CONS_ONLY = """
++<GL_MarketDocument>
++  <TimeSeries>
++    <MktPSRType><psrType>B10</psrType></MktPSRType>
++    <outBiddingZone_Domain.mRID>10YDE-VE-------2</outBiddingZone_Domain.mRID>
++    <curveType>A01</curveType>
++    <Period>
++      <timeInterval><start>2025-01-01T00:00Z</start><end>2025-01-01T02:00Z</end></timeInterval>
++      <resolution>PT60M</resolution>
++      <Point><position>1</position><quantity>500</quantity></Point>
++      <Point><position>2</position><quantity>600</quantity></Point>
++    </Period>
++  </TimeSeries>
++</GL_MarketDocument>
++"""
++
++XML_PER_PLANT = """
++<GL_MarketDocument>
++  <TimeSeries>
++    <MktPSRType>
++      <psrType>B10</psrType>
++      <PowerSystemResources>
++        <mRID codingScheme="A01">11W0-0000-0001-X</mRID>
++        <name>PlantA</name>
++      </PowerSystemResources>
++    </MktPSRType>
++    <inBiddingZone_Domain.mRID>10YDE-VE-------2</inBiddingZone_Domain.mRID>
++    <curveType>A01</curveType>
++    <Period>
++      <timeInterval><start>2025-01-01T00:00Z</start><end>2025-01-01T02:00Z</end></timeInterval>
++      <resolution>PT60M</resolution>
++      <Point><position>1</position><quantity>100</quantity></Point>
++      <Point><position>2</position><quantity>120</quantity></Point>
++    </Period>
++  </TimeSeries>
++  <TimeSeries>
++    <MktPSRType>
++      <psrType>B10</psrType>
++      <PowerSystemResources>
++        <mRID codingScheme="A01">11W0-0000-0001-X</mRID>
++        <name>PlantA</name>
++      </PowerSystemResources>
++    </MktPSRType>
++    <outBiddingZone_Domain.mRID>10YDE-VE-------2</outBiddingZone_Domain.mRID>
++    <curveType>A01</curveType>
++    <Period>
++      <timeInterval><start>2025-01-01T00:00Z</start><end>2025-01-01T02:00Z</end></timeInterval>
++      <resolution>PT60M</resolution>
++      <Point><position>1</position><quantity>40</quantity></Point>
++      <Point><position>2</position><quantity>20</quantity></Point>
++    </Period>
++  </TimeSeries>
++</GL_MarketDocument>
++"""
++
++
++def test_parse_generation_nett_consumption_only_is_negative():
++    df = parse_generation(XML_CONS_ONLY, nett=True)
++    assert df["Hydro Pumped Storage"].tolist() == [-500.0, -600.0]
++
++
++def test_parse_generation_nett_per_plant():
++    df = parse_generation(XML_PER_PLANT, per_plant=True, nett=True)
++    assert df[("PlantA", "Hydro Pumped Storage")].tolist() == [60.0, 100.0]
++
++
++def test_parse_generation_nett_per_plant_include_eic():
++    df = parse_generation(XML_PER_PLANT, per_plant=True, include_eic=True, nett=True)
++    assert df[("PlantA", "Hydro Pumped Storage", "11W0-0000-0001-X")].tolist() == [60.0, 100.0]
++
++
++def test_parse_generation_single_eic_preserved_when_not_nett():
++    df = parse_generation(XML_PER_PLANT, per_plant=True, include_eic=True, nett=False)
++    assert ("PlantA", "Hydro Pumped Storage", "Actual Aggregated", "11W0-0000-0001-X") in df.columns
++    assert ("PlantA", "Hydro Pumped Storage", "Actual Consumption", "11W0-0000-0001-X") in df.columns

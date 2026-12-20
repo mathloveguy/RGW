@@ -1,0 +1,37 @@
+diff --git a/climada/util/test/test_yearsets.py b/climada/util/test/test_yearsets.py
+index 79e469e..ac76216 100755
+--- a/climada/util/test/test_yearsets.py
++++ b/climada/util/test/test_yearsets.py
+@@ -124,6 +124,16 @@ class TestYearSets(unittest.TestCase):
+ 
+         self.assertAlmostEqual(correction_factor, 1.42857143)
+ 
++    def test_correction_fac_zero_sampled_impact(self):
++        """Zero mean sampled annual impact must not yield inf/nan correction factors."""
++        empty_sv = [np.array([], dtype=int) for _ in YEAR_LIST]
++        fac = yearsets.calculate_correction_fac(np.zeros(len(YEAR_LIST)), IMP)
++        self.assertEqual(fac, 1.0)
++        yimp = yearsets.impact_yearset_from_sampling_vect(
++            IMP, YEAR_LIST, empty_sv, correction_fac=True
++        )
++        np.testing.assert_array_equal(yimp.at_event, np.zeros(len(YEAR_LIST)))
++
+ 
+ # Execute Tests
+ if __name__ == "__main__":
+diff --git a/climada/util/yearsets.py b/climada/util/yearsets.py
+index 6f7e319..e52cd72 100755
+--- a/climada/util/yearsets.py
++++ b/climada/util/yearsets.py
+@@ -313,6 +313,11 @@ def calculate_correction_fac(imp_per_year, imp):
+     """
+ 
+     yimp_eai = np.mean(imp_per_year)
++    if yimp_eai == 0:
++        LOGGER.warning(
++            "Mean sampled annual impact is zero; cannot compute correction factor. Returning 1.0."
++        )
++        return 1.0
+     imp_eai = np.sum(imp.frequency * imp.at_event)
+     correction_factor = imp_eai / yimp_eai
+ 

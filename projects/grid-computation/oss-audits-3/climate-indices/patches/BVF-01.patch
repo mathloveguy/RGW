@@ -1,0 +1,36 @@
+diff --git a/bifacialvf/sun.py b/bifacialvf/sun.py
+index 9f19543..7888342 100644
+--- a/bifacialvf/sun.py
++++ b/bifacialvf/sun.py
+@@ -726,7 +726,7 @@ def sunrisecorrectedsunposition(myTMY3, metdata, deltastyle = 'exact'):
+                 sunup['minutedelta'] = sunup['minutedelta'].mask(sunrisemask,np.floor((60-(sunup['sunrise'].dt.minute))/2))
+                 # vector update of minutedelta at sunset
+                 sunsetmask = sunup.index.hour-1==sunup['sunset'].dt.hour
+-                sunup['minutedelta'] = sunup['minutedelta'].mask(sunsetmask,np.floor(((sunup['sunset'].dt.minute)/2-60)))
++                sunup['minutedelta'] = sunup['minutedelta'].mask(sunsetmask,np.floor(60-(sunup['sunset'].dt.minute)/2))
+                 # save corrected timestamp
+                 sunup['corrected_timestamp'] = sunup.index-pd.to_timedelta(sunup['minutedelta'], unit='m')
+         
+diff --git a/bifacialvf/tests/test_sun.py b/bifacialvf/tests/test_sun.py
+new file mode 100644
+index 0000000..1c31813
+--- /dev/null
++++ b/bifacialvf/tests/test_sun.py
+@@ -0,0 +1,17 @@
++"""Regression tests for bifacialvf.sun."""
++
++import pandas as pd
++
++from bifacialvf import sun
++
++
++def test_sunrisecorrectedsunposition_tmy3_sunset_before_sunset():
++    idx = pd.date_range("2025-06-21 00:00", periods=24, freq="h", tz="Etc/GMT+7")
++    tmy = pd.DataFrame({"GHI": 0.0}, index=idx)
++    meta = {"latitude": 40.0, "longitude": -105.0, "TZ": -7, "altitude": 1600.0}
++
++    solpos, sunup = sun.sunrisecorrectedsunposition(tmy, meta, deltastyle="TMY3")
++    ts = "2025-06-21 20:00"
++    assert sunup.loc[ts, "minutedelta"] > 0
++    assert sunup.loc[ts, "corrected_timestamp"] < sunup.loc[ts, "sunset"]
++    assert solpos.loc[ts, "apparent_elevation"] > 0.0

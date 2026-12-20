@@ -1,0 +1,36 @@
+diff --git a/openoa/utils/met_data_processing.py b/openoa/utils/met_data_processing.py
+index 310dc9d..764df4b 100644
+--- a/openoa/utils/met_data_processing.py
++++ b/openoa/utils/met_data_processing.py
+@@ -347,8 +347,9 @@ def compute_shear(
+         # compute reference height
+         z_ref: float = np.exp(np.mean(np.log(np.array(list(ws_heights.values())))))
+ 
+-        # replace zeros in u (if any) with NaN
+-        u[u == 0] = np.nan
++        # restore original NaN / -inf entries (without dropping valid 1.0 m/s where log(1.0) == 0.0)
++        if np.any(nan_or_ninf):
++            u[nan_or_ninf] = np.nan
+ 
+         # compute reference wind speed
+         u_ref = np.exp(np.nanmean(u, axis=1))
+diff --git a/test/unit/test_met_data_processing_toolkit.py b/test/unit/test_met_data_processing_toolkit.py
+index e216d27..291cea9 100644
+--- a/test/unit/test_met_data_processing_toolkit.py
++++ b/test/unit/test_met_data_processing_toolkit.py
+@@ -204,3 +204,15 @@ def test_compute_veer():
+     computed_veer = mt.compute_veer(wind_low, height_low, wind_high, height_high)
+     expected_veer = np.array([0.12, 0.14, 0.16, 0.18, 0.2, 0.22, 0.24, 0.26, 0.28, 0.3])
+     npt.assert_allclose(computed_veer, expected_veer, err_msg="Veer computed incorrectly.")
++
++
++def test_compute_shear_preserves_unit_windspeed():
++    df = pd.DataFrame(
++        {
++            "w1": [1.0, 1.0, 4.0, np.nan],
++            "w2": [2.0, 1.0, 8.0, 9.0],
++        }
++    )
++    _, _, u_ref = mt.compute_shear(df, {"w1": 50.0, "w2": 100.0}, return_reference_values=True)
++    expected_u_ref = np.array([np.sqrt(2.0), 1.0, np.sqrt(32.0), 9.0])
++    npt.assert_allclose(u_ref, expected_u_ref)

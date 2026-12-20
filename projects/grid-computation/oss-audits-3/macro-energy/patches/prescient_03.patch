@@ -1,0 +1,93 @@
+diff --git a/prescient/engine/egret/data_extractors.py b/prescient/engine/egret/data_extractors.py
+index 92a80aa..fedef75 100644
+--- a/prescient/engine/egret/data_extractors.py
++++ b/prescient/engine/egret/data_extractors.py
+@@ -179,10 +179,10 @@ class ScedDataExtractor(BaseScedExtractor):
+     @staticmethod
+     def get_thermal_reserve_provided(sced: OperationsModel,
+                                      res: ReserveIdentifier, g: G) -> float:
+-        if not ScedDataExtractor.generator_is_in_scope(g, res.region_type, res.region_name):
++        gdata = sced.data['elements']['generator'][g]
++        if not ScedDataExtractor.generator_is_in_scope(gdata, res.region_type, res.region_name):
+             return 0.0
+         attname = f'{res.reserve_name}_provided'
+-        gdata = sced.data['elements']['generator'][g]
+         return gdata.get(attname, 0.0)
+ 
+     @staticmethod
+@@ -203,7 +203,7 @@ class ScedDataExtractor(BaseScedExtractor):
+         '''
+         if region_type == 'system':
+             return True
+-        return hasattr(g_dict, region_type) and g_dict[region_type] == region_name
++        return region_type in g_dict and g_dict[region_type] == region_name
+ 
+     @staticmethod
+     def get_reserve_products(sced: OperationsModel) -> Iterable[ReserveIdentifier]:
+diff --git a/prescient/stats/tests/test_reserve_scope.py b/prescient/stats/tests/test_reserve_scope.py
+new file mode 100644
+index 0000000..ddca8bb
+--- /dev/null
++++ b/prescient/stats/tests/test_reserve_scope.py
+@@ -0,0 +1,61 @@
++import importlib.util
++import sys
++import types
++from pathlib import Path
++
++import pytest
++
++
++def _load_extractors():
++    root = Path(__file__).resolve().parents[3]
++    for name in [
++        "egret", "egret.model_library", "egret.model_library.transmission",
++        "egret.model_library.transmission.tx_utils",
++        "prescient", "prescient.engine", "prescient.engine.egret", "prescient.util",
++    ]:
++        if name not in sys.modules:
++            m = types.ModuleType(name)
++            m.__path__ = []
++            sys.modules[name] = m
++    sys.modules["egret.model_library.transmission.tx_utils"].ancillary_services = [
++        "spinning_reserve"
++    ]
++    out = {}
++    for mod_name, rel in [
++        ("prescient.util.math_utils", "prescient/util/math_utils.py"),
++        ("prescient.engine.data_extractors", "prescient/engine/data_extractors.py"),
++        ("prescient.engine.egret.data_extractors", "prescient/engine/egret/data_extractors.py"),
++    ]:
++        spec = importlib.util.spec_from_file_location(mod_name, root / rel)
++        m = importlib.util.module_from_spec(spec)
++        sys.modules[mod_name] = m
++        spec.loader.exec_module(m)
++        out[mod_name] = m
++    return out
++
++
++def test_get_thermal_reserve_provided_checks_zone_and_area_dict_keys():
++    mods = _load_extractors()
++    ReserveIdentifier = mods["prescient.engine.data_extractors"].ReserveIdentifier
++    Extractor = mods["prescient.engine.egret.data_extractors"].ScedDataExtractor
++
++    class _FakeSced:
++        data = {
++            "elements": {
++                "generator": {
++                    "g1": {"zone": "Z1", "area": "A1", "spinning_reserve_provided": 50.0},
++                    "g2": {"zone": "Z2", "area": "A2", "spinning_reserve_provided": 30.0},
++                }
++            }
++        }
++
++    sced = _FakeSced()
++    assert Extractor.get_thermal_reserve_provided(
++        sced, ReserveIdentifier("zone", "Z1", "spinning_reserve"), "g1"
++    ) == pytest.approx(50.0)
++    assert Extractor.get_thermal_reserve_provided(
++        sced, ReserveIdentifier("zone", "Z1", "spinning_reserve"), "g2"
++    ) == pytest.approx(0.0)
++    assert Extractor.get_thermal_reserve_provided(
++        sced, ReserveIdentifier("area", "A1", "spinning_reserve"), "g1"
++    ) == pytest.approx(50.0)

@@ -1,0 +1,221 @@
+diff --git a/electricitymap/contrib/config/emission_factors_lookup.py b/electricitymap/contrib/config/emission_factors_lookup.py
+index 87f4d6c..9a4a633 100644
+--- a/electricitymap/contrib/config/emission_factors_lookup.py
++++ b/electricitymap/contrib/config/emission_factors_lookup.py
+@@ -1,5 +1,4 @@
+ from datetime import UTC, datetime
+-from operator import itemgetter
+ from typing import Any
+ 
+ from pydantic import ValidationError
+@@ -18,6 +17,10 @@ from electricitymap.contrib.config.model import (
+ from electricitymap.contrib.types import ZoneKey
+ 
+ 
++def _to_utc(dt: datetime) -> datetime:
++    return dt.replace(tzinfo=UTC) if dt.tzinfo is None else dt.astimezone(UTC)
++
++
+ def get_zone_specific_co2eq_parameter(
+     co2eq_parameters: dict,
+     zone_key: str,
+@@ -86,10 +89,10 @@ def _get_zone_specific_co2eq_parameter_no_metadata(
+                 f"Error in given co2eq_parameters. List is empty for [{zone_key}, {key}, {sub_key}]"
+             )
+ 
+-        res.sort(key=itemgetter("datetime"))
+-        dt = dt.replace(tzinfo=UTC)
++        res.sort(key=lambda x: _to_utc(datetime.fromisoformat(x["datetime"])))
++        dt = _to_utc(dt)
+         for co2eq in reversed(res):
+-            co2eq_dt = datetime.fromisoformat(co2eq["datetime"]).replace(tzinfo=UTC)
++            co2eq_dt = _to_utc(datetime.fromisoformat(co2eq["datetime"]))
+             if co2eq_dt <= dt:
+                 return co2eq  # type: ignore[no-any-return]
+         return res[0]  # type: ignore[no-any-return]
+@@ -143,10 +146,10 @@ def _get_zone_specific_co2eq_parameter_with_metadata(
+                 f"Error in given co2eq_parameters. List is empty for [{zone_key}, {key}, {sub_key}]"
+             )
+ 
+-        res.sort(key=itemgetter("datetime"))
+-        dt = dt.replace(tzinfo=UTC)
++        res.sort(key=lambda x: _to_utc(datetime.fromisoformat(x["datetime"])))
++        dt = _to_utc(dt)
+         for i, co2eq in enumerate(reversed(res)):
+-            co2eq_dt = datetime.fromisoformat(co2eq["datetime"]).replace(tzinfo=UTC)
++            co2eq_dt = _to_utc(datetime.fromisoformat(co2eq["datetime"]))
+             if co2eq_dt <= dt:
+                 ret = co2eq
+ 
+@@ -195,7 +198,7 @@ def _get_zone_specific_co2eq_parameter_with_metadata(
+             else:
+                 variant = EmissionFactorVariant.GLOBAL_EXACT_TIMELESS
+         else:
+-            ret_dt_year = datetime.fromisoformat(ret_dt).replace(tzinfo=UTC).year
++            ret_dt_year = _to_utc(datetime.fromisoformat(ret_dt)).year
+             dt_year = dt.year
+             if ret_dt_year == dt_year:
+                 if zone_override:
+diff --git a/electricitymap/contrib/config/model.py b/electricitymap/contrib/config/model.py
+index 62066f4..856fdf9 100644
+--- a/electricitymap/contrib/config/model.py
++++ b/electricitymap/contrib/config/model.py
+@@ -426,11 +426,15 @@ class YearZoneModeEmissionFactor(StrictBaseModelWithAlias):
+             return v
+ 
+         if isinstance(v, str):
+-            v = datetime.fromisoformat(v).replace(tzinfo=UTC)
++            v = datetime.fromisoformat(v)
++            if v.tzinfo is None or v.tzinfo.utcoffset(v) is None:
++                v = v.replace(tzinfo=UTC)
+ 
+         if v.tzinfo is None or v.tzinfo.utcoffset(v) is None:
+             raise ValueError("Datetime must be timezone-aware")
+ 
++        v = v.astimezone(UTC)
++
+         truncated_to_year = v.replace(
+             month=1,
+             day=1,
+diff --git a/tests/config/test_emission_factors_tz.py b/tests/config/test_emission_factors_tz.py
+new file mode 100644
+index 0000000..d6d6574
+--- /dev/null
++++ b/tests/config/test_emission_factors_tz.py
+@@ -0,0 +1,136 @@
++from datetime import UTC, datetime, timedelta, timezone
++
++import pytest
++
++from electricitymap.contrib.config.emission_factors_lookup import (
++    get_zone_specific_co2eq_parameter,
++)
++from electricitymap.contrib.config.model import (
++    EmissionFactorMode,
++    EmissionFactorVariant,
++    YearZoneModeEmissionFactor,
++)
++
++
++def test_lookup_converts_aware_non_utc_datetimes():
++    params = {
++        "emissionFactors": {
++            "defaults": {
++                "coal": [
++                    {"datetime": "2020-01-01T00:00:00Z", "value": 800, "source": "s1"},
++                    {"datetime": "2022-01-01T00:00:00Z", "value": 700, "source": "s2"},
++                ]
++            },
++            "zoneOverrides": {},
++        }
++    }
++    dt_plus5 = datetime(2022, 1, 1, 0, 0, tzinfo=timezone(timedelta(hours=5)))
++    res_no_meta = get_zone_specific_co2eq_parameter(
++        params, "DE", "emissionFactors", "coal", dt_plus5, metadata=False
++    )
++    res_meta = get_zone_specific_co2eq_parameter(
++        params, "DE", "emissionFactors", "coal", dt_plus5, metadata=True
++    )
++    assert res_no_meta["value"] == 800
++    assert res_meta["value"] == 800
++    assert res_meta["variant"] == EmissionFactorVariant.GLOBAL_FALLBACK_OLDER.value
++
++
++def test_lookup_converts_aware_non_utc_entry_datetime():
++    params = {
++        "emissionFactors": {
++            "defaults": {
++                "coal": [
++                    {"datetime": "2020-01-01T00:00:00Z", "value": 800, "source": "s1"},
++                    {
++                        "datetime": "2022-01-01T00:00:00+05:00",
++                        "value": 700,
++                        "source": "s2",
++                    },
++                ]
++            },
++            "zoneOverrides": {},
++        }
++    }
++    dt_utc = datetime(2021, 12, 31, 20, 0, tzinfo=UTC)
++    res = get_zone_specific_co2eq_parameter(
++        params, "DE", "emissionFactors", "coal", dt_utc, metadata=False
++    )
++    assert res["value"] == 700
++
++
++def test_lookup_sorts_mixed_offset_entries_by_utc_instant():
++    def _make_params():
++        return {
++            "emissionFactors": {
++                "defaults": {
++                    "coal": [
++                        {
++                            "datetime": "2022-01-01T00:00:00+05:00",
++                            "value": 700,
++                            "source": "earlier_19Z",
++                        },
++                        {
++                            "datetime": "2021-12-31T22:00:00Z",
++                            "value": 900,
++                            "source": "later_22Z",
++                        },
++                    ]
++                },
++                "zoneOverrides": {},
++            }
++        }
++
++    dt_late = datetime(2021, 12, 31, 23, 0, tzinfo=UTC)
++    dt_early = datetime(2021, 12, 31, 18, 0, tzinfo=UTC)
++
++    assert (
++        get_zone_specific_co2eq_parameter(
++            _make_params(), "DE", "emissionFactors", "coal", dt_late, metadata=False
++        )["value"]
++        == 900
++    )
++    assert (
++        get_zone_specific_co2eq_parameter(
++            _make_params(), "DE", "emissionFactors", "coal", dt_early, metadata=False
++        )["value"]
++        == 700
++    )
++    res_late_meta = get_zone_specific_co2eq_parameter(
++        _make_params(), "DE", "emissionFactors", "coal", dt_late, metadata=True
++    )
++    res_early_meta = get_zone_specific_co2eq_parameter(
++        _make_params(), "DE", "emissionFactors", "coal", dt_early, metadata=True
++    )
++    assert res_late_meta["value"] == 900
++    assert (
++        res_late_meta["variant"] == EmissionFactorVariant.GLOBAL_EXACT_TIMELY.value
++    )
++    assert res_early_meta["value"] == 700
++    assert (
++        res_early_meta["variant"] == EmissionFactorVariant.GLOBAL_FALLBACK_OLDEST.value
++    )
++
++
++@pytest.mark.parametrize(
++    "dt_val",
++    [
++        "2022-01-01T00:00:00+05:00",
++        datetime(2022, 1, 1, 0, 0, tzinfo=timezone(timedelta(hours=5))),
++    ],
++)
++def test_year_zone_mode_ef_converts_non_utc_to_utc(dt_val):
++    with pytest.raises(ValueError, match="truncated to year"):
++        YearZoneModeEmissionFactor(
++            datetime=dt_val,
++            zone_key="DE",
++            mode=EmissionFactorMode.COAL,
++            lifecycle_value=820,
++            lifecycle_source="s",
++            lifecycle_variant=EmissionFactorVariant.GLOBAL_EXACT_TIMELY,
++            lifecycle_datetime="2022-01-01T00:00:00Z",
++            direct_value=760,
++            direct_source="s",
++            direct_variant=EmissionFactorVariant.GLOBAL_EXACT_TIMELY,
++            direct_datetime="2022-01-01T00:00:00Z",
++        )

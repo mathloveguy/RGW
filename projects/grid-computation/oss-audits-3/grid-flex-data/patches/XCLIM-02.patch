@@ -1,0 +1,35 @@
+diff --git a/src/xclim/compute/converters.py b/src/xclim/compute/converters.py
+index f20fe7c..ae7824d 100644
+--- a/src/xclim/compute/converters.py
++++ b/src/xclim/compute/converters.py
+@@ -3039,7 +3039,7 @@ def wind_profile(
+ 
+ @declare_units(
+     wind_speed="[speed]",
+-    air_density="[air_density]",
++    air_density="[density]",
+     cut_in="[speed]",
+     rated="[speed]",
+     cut_out="[speed]",
+diff --git a/tests/test_converters.py b/tests/test_converters.py
+index 98b2e4b..94a042a 100644
+--- a/tests/test_converters.py
++++ b/tests/test_converters.py
+@@ -313,6 +313,17 @@ def test_wind_power_potential(atmosds):
+     assert (out.wind_power_potential <= 1).all()
+ 
+ 
++def test_wind_power_potential_with_air_density():
++    from xclim.testing.helpers import test_timeseries
++
++    w = test_timeseries(np.array([0.0, 8.0, 15.0]), variable="sfcWind", start="2000-01-01", units="m s-1")
++    rho = xr.full_like(w, 1.225)
++    rho.attrs = {"units": "kg m-3"}
++    out_default = convert.wind_power_potential(wind_speed=w).wind_power_potential
++    out_rho = convert.wind_power_potential(wind_speed=w, air_density=rho).wind_power_potential
++    np.testing.assert_allclose(out_rho, out_default, equal_nan=True)
++
++
+ def test_wind_power_potential_from_3h_series():
+     """Test a typical computation workflow from 3-hourly time series to daily power production in MWh."""
+     from xclim.compute.generic import statistics

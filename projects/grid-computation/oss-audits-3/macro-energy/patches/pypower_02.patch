@@ -1,0 +1,32 @@
+diff --git a/pypower/scale_load.py b/pypower/scale_load.py
+index c533c92..2798a0a 100644
+--- a/pypower/scale_load.py
++++ b/pypower/scale_load.py
+@@ -118,7 +118,7 @@ def scale_load(load, bus, gen=None, load_zone=None, opt=None):
+     if len(load_zone) == 0:
+         if len(load) == 1:        ## make a single zone of all load buses
+             load_zone = zeros(nb, int)             ## initialize
+-            load_zone[bus[:, PD] != 0 or bus[:, QD] != 0] = 1  ## FIXED loads
++            load_zone[(bus[:, PD] != 0) | (bus[:, QD] != 0)] = 1  ## FIXED loads
+             if len(gen) > 0:
+                 gbus = gen[ld, GEN_BUS].astype(int)
+                 load_zone[e2i[gbus]] = 1    ## DISPATCHABLE loads
+diff --git a/pypower/t/test_scale_load_single_zone.py b/pypower/t/test_scale_load_single_zone.py
+new file mode 100644
+index 0000000..b9f22e5
+--- /dev/null
++++ b/pypower/t/test_scale_load_single_zone.py
+@@ -0,0 +1,13 @@
++import numpy as np
++
++from pypower.api import case9, loadcase
++from pypower.idx_bus import PD, QD
++from pypower.scale_load import scale_load
++
++
++def test_scale_load_single_element_load_vector():
++    ppc = loadcase(case9())
++    bus_out, _ = scale_load(np.array([1.5]), ppc["bus"])
++
++    assert np.allclose(bus_out[:, PD], 1.5 * ppc["bus"][:, PD])
++    assert np.allclose(bus_out[:, QD], 1.5 * ppc["bus"][:, QD])

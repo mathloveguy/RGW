@@ -1,0 +1,77 @@
+diff --git a/pandapower/estimation/state_estimation.py b/pandapower/estimation/state_estimation.py
+index 23f9249..e004554 100644
+--- a/pandapower/estimation/state_estimation.py
++++ b/pandapower/estimation/state_estimation.py
+@@ -224,6 +224,7 @@ class StateEstimation:
+         zero_injection=None,
+         fuse_buses_with_bb_switch="all",
+         algorithm="wls",
++        calculate_voltage_angles: bool = True,
+         **opt_vars,
+     ):
+         """
+@@ -297,7 +298,7 @@ class StateEstimation:
+             self.net,
+             v_start=v_start,
+             delta_start=delta_start,
+-            calculate_voltage_angles=True,
++            calculate_voltage_angles=calculate_voltage_angles,
+             zero_injection=zero_injection,
+             algorithm=algorithm,
+             ppc=self.ppc,
+@@ -364,7 +365,7 @@ class StateEstimation:
+             perform_chi2_test(np.array([1.0, 1.0, 1.0]), np.array([0.0, 0.0, 0.0]), 0.97)
+         """
+         # perform SE
+-        self.estimate(v_in_out, delta_in_out, calculate_voltage_angles)
++        self.estimate(v_in_out, delta_in_out, calculate_voltage_angles=calculate_voltage_angles)
+ 
+         # Performance index J(hx)
+         J = np.dot(self.solver.r.T, np.dot(self.solver.R_inv, self.solver.r))
+@@ -428,7 +429,7 @@ class StateEstimation:
+         while num_iterations <= 10:
+             # Estimate the state with bad data identified in previous iteration
+             # removed from set of measurements:
+-            self.estimate(v_in_out, delta_in_out, calculate_voltage_angles)
++            self.estimate(v_in_out, delta_in_out, calculate_voltage_angles=calculate_voltage_angles)
+ 
+             # Try to remove the bad data
+             try:
+diff --git a/test/estimation/test_wls_estimation.py b/test/estimation/test_wls_estimation.py
+index f5d2ded..e517707 100644
+--- a/test/estimation/test_wls_estimation.py
++++ b/test/estimation/test_wls_estimation.py
+@@ -1075,3 +1075,33 @@ def _compare_pf_and_se_results(net: pandapowerNet):
+ 
+ if __name__ == "__main__":
+     pytest.main([__file__, "-xs"])
++
++
++def test_chi2_and_rn_max_do_not_leak_calculate_voltage_angles_into_zero_injection():
++    from pandapower.estimation.state_estimation import StateEstimation
++
++    net = pandapowerNet(name="test_pp07_aux")
++    b0, b1, b2 = create_buses(net, 3, [110.0, 20.0, 10.0])
++    create_ext_grid(net, b0, vm_pu=1.0)
++    create_transformer3w(net, b0, b1, b2, std_type="63/25/38 MVA 110/20/10 kV")
++    create_load(net, b1, p_mw=10.0, q_mvar=2.0)
++    create_load(net, b2, p_mw=8.0, q_mvar=1.5)
++    runpp(net)
++    for b in (b0, b1, b2):
++        create_measurement(net, "v", "bus", float(net.res_bus.at[b, "vm_pu"]), 0.005, int(b))
++        create_measurement(net, "p", "bus", float(net.res_bus.at[b, "p_mw"]), 0.1, int(b))
++        create_measurement(net, "q", "bus", float(net.res_bus.at[b, "q_mvar"]), 0.1, int(b))
++    create_measurement(net, "p", "trafo3w", float(net.res_trafo3w.at[0, "p_hv_mw"]), 0.1, 0, side="hv")
++    create_measurement(net, "q", "trafo3w", float(net.res_trafo3w.at[0, "q_hv_mvar"]), 0.1, 0, side="hv")
++
++    se_base = StateEstimation(net)
++    se_base.estimate(zero_injection=None)
++    n_base = len(se_base.solver.r)
++
++    se_chi2 = StateEstimation(net)
++    se_chi2.perform_chi2_test(calculate_voltage_angles=False)
++    assert len(se_chi2.solver.r) == n_base
++
++    se_rn = StateEstimation(net)
++    assert se_rn.perform_rn_max_test(calculate_voltage_angles=False) is True
++    assert len(se_rn.solver.r) == n_base

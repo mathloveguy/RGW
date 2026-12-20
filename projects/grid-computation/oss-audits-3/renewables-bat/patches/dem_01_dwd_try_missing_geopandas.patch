@@ -1,0 +1,55 @@
+diff --git a/src/oemof/demand/vdi/dwd_try.py b/src/oemof/demand/vdi/dwd_try.py
+index ddbffce..0584085 100644
+--- a/src/oemof/demand/vdi/dwd_try.py
++++ b/src/oemof/demand/vdi/dwd_try.py
+@@ -16,7 +16,8 @@ try:
+     import geopandas as gpd
+     from shapely import Point
+ except ModuleNotFoundError:
+-    pass
++    gpd = None
++    Point = None
+ 
+ 
+ def find_try_region(longitude, latitude):
+@@ -47,14 +48,14 @@ def find_try_region(longitude, latitude):
+     fn_try_map = os.path.join(
+         os.path.dirname(__file__), "resources_weather", "TRY_polygons.geojson"
+     )
+-    try:
+-        try_map = gpd.read_file(fn_try_map)
+-        my_point = Point(longitude, latitude)
+-    except ModuleNotFoundError as e:
++    if gpd is None or Point is None:
+         raise ImportError(
+             "geopandas and shapely are required for find_try_region(). "
+             "Please install them with e.g.: pip install geopandas shapely"
+-        ) from e
++        )
++
++    try_map = gpd.read_file(fn_try_map)
++    my_point = Point(longitude, latitude)
+ 
+     try_region = try_map.loc[try_map.contains(my_point), "TRY_code"].iloc[0]
+     return try_region
+diff --git a/tests/test_vdi4655.py b/tests/test_vdi4655.py
+index 25fef96..a6f6d34 100644
+--- a/tests/test_vdi4655.py
++++ b/tests/test_vdi4655.py
+@@ -271,6 +271,16 @@ class TestVDI4655Profiles:
+         with pytest.raises(ImportError, match="geopandas.* required.*"):
+             demand.vdi.dwd_try.find_try_region(13.42, 52.82)
+ 
++    def test_dwd_try_missing_shapely(self, monkeypatch):
++        """Test error handling when shapely is not available."""
++        monkeypatch.setitem(sys.modules, "shapely", None)
++        import importlib
++
++        importlib.reload(demand.vdi.dwd_try)
++
++        with pytest.raises(ImportError, match="geopandas.*shapely.*required"):
++            demand.vdi.dwd_try.find_try_region(13.42, 52.82)
++
+     def test_custom_weather_data(self, example_houses):
+         test_path = Path(Path(__file__).parent, "test_data")
+ 

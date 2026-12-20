@@ -1,0 +1,49 @@
+diff --git a/powerplantmatching/heuristics.py b/powerplantmatching/heuristics.py
+index 1901641..b589474 100644
+--- a/powerplantmatching/heuristics.py
++++ b/powerplantmatching/heuristics.py
+@@ -178,11 +178,11 @@ def rescale_capacities_to_country_totals(df, fueltypes=None):
+ 
+ 
+ def fill_missing_duration(df):
+-    df = get_obj_if_Acc(df)
++    df = get_obj_if_Acc(df).copy()
+     mean_duration = df[df.Set == "Store"].groupby("Fueltype").Duration.mean()
+-    df = get_obj_if_Acc(df)
+     for store in mean_duration.index:
+-        df.loc[(df["Set"] == "Store") & (df["Fueltype"] == store), "Duration"] = (
++        mask = (df["Set"] == "Store") & (df["Fueltype"] == store)
++        df.loc[mask, "Duration"] = df.loc[mask, "Duration"].fillna(
+             mean_duration.at[store]
+         )
+     return df
+diff --git a/test/test_fill_missing_duration.py b/test/test_fill_missing_duration.py
+new file mode 100644
+index 0000000..99ab6e3
+--- /dev/null
++++ b/test/test_fill_missing_duration.py
+@@ -0,0 +1,24 @@
++# SPDX-FileCopyrightText: Contributors to powerplantmatching <https://github.com/pypsa/powerplantmatching>
++#
++# SPDX-License-Identifier: MIT
++
++import numpy as np
++import pandas as pd
++
++from powerplantmatching.heuristics import fill_missing_duration
++
++
++def test_fill_missing_duration_preserves_existing_values():
++    df = pd.DataFrame(
++        {
++            "Name": ["A", "B", "C"],
++            "Set": ["Store", "Store", "Store"],
++            "Fueltype": ["Hydro", "Hydro", "Hydro"],
++            "Duration": [2.0, 10.0, np.nan],
++            "Capacity": [100.0, 100.0, 100.0],
++        }
++    )
++    out = fill_missing_duration(df)
++
++    assert out["Duration"].tolist() == [2.0, 10.0, 6.0]
++    assert np.isnan(df.loc[2, "Duration"])

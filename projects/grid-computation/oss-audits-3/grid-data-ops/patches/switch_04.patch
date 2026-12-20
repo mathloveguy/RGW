@@ -1,0 +1,58 @@
+diff --git a/switch_model/policies/rps_simple.py b/switch_model/policies/rps_simple.py
+index 3fe9b64..6c398bf 100644
+--- a/switch_model/policies/rps_simple.py
++++ b/switch_model/policies/rps_simple.py
+@@ -167,7 +167,7 @@ def post_solve(instance, outdir):
+             (m.RPSFuelEnergy[p] + m.RPSNonFuelEnergy[p])
+             / total_generation_in_period(m, p),
+         )
+-        row += (total_demand_in_period(m, p),)
++        row += (total_demand_in_period(m, p) / 1000,)
+         row += (
+             (m.RPSFuelEnergy[p] + m.RPSNonFuelEnergy[p]) / total_demand_in_period(m, p),
+         )
+diff --git a/tests/test_rps_simple_gwh_units.py b/tests/test_rps_simple_gwh_units.py
+new file mode 100644
+index 0000000..76d782f
+--- /dev/null
++++ b/tests/test_rps_simple_gwh_units.py
+@@ -0,0 +1,39 @@
++import csv
++import os
++import tempfile
++
++from pyomo.environ import ConcreteModel, Param, Set
++
++import switch_model.policies.rps_simple as rps_simple
++
++
++def test_rps_simple_total_sales_in_gwh():
++    m = ConcreteModel()
++    m.PERIODS = Set(initialize=[2025])
++    m.RPS_PERIODS = Set(initialize=[2025])
++    m.LOAD_ZONES = Set(initialize=["Z1"])
++    m.GENERATION_PROJECTS = Set(initialize=["G1"])
++    m.TIMEPOINTS = Set(initialize=[1])
++    m.TPS_FOR_GEN_IN_PERIOD = Set(
++        m.GENERATION_PROJECTS, m.PERIODS, initialize=lambda m, g, p: [1]
++    )
++    m.tp_weight = Param(m.TIMEPOINTS, initialize={1: 1000.0})
++    m.DispatchGen = Param(
++        m.GENERATION_PROJECTS, m.TIMEPOINTS, initialize={("G1", 1): 2.0}
++    )
++    m.RPSFuelEnergy = Param(m.RPS_PERIODS, initialize={2025: 500.0})
++    m.RPSNonFuelEnergy = Param(m.RPS_PERIODS, initialize={2025: 1500.0})
++    m.zone_total_demand_in_period_mwh = Param(
++        m.LOAD_ZONES, m.PERIODS, initialize={("Z1", 2025): 2000.0}
++    )
++
++    class _Opts:
++        sorted_output = False
++
++    m.options = _Opts()
++    with tempfile.TemporaryDirectory() as tmp:
++        rps_simple.post_solve(m, tmp)
++        with open(os.path.join(tmp, "rps_energy.csv")) as fh:
++            row = next(csv.DictReader(fh))
++    assert float(row["TotalGenerationInPeriodGWh"]) == 2.0
++    assert float(row["TotalSalesInPeriodGWh"]) == 2.0

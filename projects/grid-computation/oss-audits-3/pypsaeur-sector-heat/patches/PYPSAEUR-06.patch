@@ -1,0 +1,57 @@
+diff --git a/scripts/build_surface_water_heat_potentials/approximators/river_water_heat_approximator.py b/scripts/build_surface_water_heat_potentials/approximators/river_water_heat_approximator.py
+index c6e7ae3..35d10bc 100644
+--- a/scripts/build_surface_water_heat_potentials/approximators/river_water_heat_approximator.py
++++ b/scripts/build_surface_water_heat_potentials/approximators/river_water_heat_approximator.py
+@@ -109,7 +109,14 @@ class RiverWaterHeatApproximator(SurfaceWaterHeatApproximator):
+             Approximated river temperature
+         """
+         # Time steps per day
+-        time_steps_per_day = int(24 / float(ambient_temperature.time.dt.hour.frequency))
++        if len(ambient_temperature.time) < 2:
++            raise ValueError(
++                "ambient_temperature must contain at least two time steps to infer frequency."
++            )
++        step_hours = float(
++            ambient_temperature.time.diff("time").median() / np.timedelta64(1, "h")
++        )
++        time_steps_per_day = max(1, int(round(24 / step_hours)))
+         # Window for moving average
+         window = time_steps_per_day * moving_average_num_days
+         if window > len(ambient_temperature.time):
+diff --git a/test/test_river_water_heat_approximator.py b/test/test_river_water_heat_approximator.py
+new file mode 100644
+index 0000000..575eaf4
+--- /dev/null
++++ b/test/test_river_water_heat_approximator.py
+@@ -0,0 +1,31 @@
++# SPDX-FileCopyrightText: Contributors to PyPSA-Eur <https://github.com/pypsa/pypsa-eur>
++#
++# SPDX-License-Identifier: MIT
++"""Tests for river water temperature approximation time-step inference."""
++
++import numpy as np
++import pandas as pd
++import pytest
++import xarray as xr
++
++from scripts.build_surface_water_heat_potentials.approximators.river_water_heat_approximator import (
++    RiverWaterHeatApproximator,
++)
++
++
++@pytest.mark.parametrize("freq,expected_window", [("h", 48), ("3h", 48), ("D", 13)])
++def test_approximate_river_temperature_infers_frequency(freq, expected_window):
++    t = pd.date_range("2020-01-01", periods=48, freq=freq)
++    vals = np.r_[np.zeros(24), np.full(24, 10.0)]
++    ambient = xr.DataArray(vals, coords={"time": t}, dims=["time"])
++    res = RiverWaterHeatApproximator._approximate_river_temperature(ambient)
++    ma_last = vals[-expected_window:].mean()
++    expected = -0.957 + 28.212 / (1.0 + np.exp(0.137 * (12.434 - ma_last)))
++    assert float(res.isel(time=-1)) == pytest.approx(expected)
++
++
++def test_approximate_river_temperature_rejects_single_timestep():
++    t = pd.date_range("2020-01-01", periods=1, freq="h")
++    ambient = xr.DataArray([10.0], coords={"time": t}, dims=["time"])
++    with pytest.raises(ValueError, match="at least two time steps"):
++        RiverWaterHeatApproximator._approximate_river_temperature(ambient)

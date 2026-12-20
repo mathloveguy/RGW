@@ -1,0 +1,40 @@
+diff --git a/pyam/units.py b/pyam/units.py
+index 6372a27..11890c7 100644
+--- a/pyam/units.py
++++ b/pyam/units.py
+@@ -34,9 +34,7 @@ def convert_unit(
+ 
+     # Make versions without -equiv, special handling for different notations of HFC4310
+     _current, _to = (
+-        i.replace("-equiv", "")
+-        .replace("HFC43-10", "HFC4310")
+-        .replace("HFC4310", "HFC4310mee")
++        re.sub(r"HFC43-?10(?:mee)?", "HFC4310mee", i.replace("-equiv", ""))
+         for i in [current, to]
+     )
+     # Pair of (magnitude, unit)
+diff --git a/tests/test_units.py b/tests/test_units.py
+index 173120b..bdcc1e7 100644
+--- a/tests/test_units.py
++++ b/tests/test_units.py
+@@ -161,3 +161,20 @@ def test_convert_unit_with_custom_factor(test_df):
+     df = get_units_test_df(test_df)
+     exp = pd.Series([1.0, 6.0, 1.0, 6.0, 4.0, 14.0], name="value")
+     assert_converted_units(df, "EJ/yr", "foo", exp, factor=2)
++
++
++@pytest.mark.parametrize(
++    "notation",
++    ["HFC43-10", "HFC4310", "HFC4310mee", "HFC43-10mee"],
++)
++def test_convert_unit_hfc4310mee_no_double_suffix(notation):
++    unit = f"kt {notation}/yr"
++    df = IamDataFrame(
++        pd.DataFrame(
++            [["m", "s", "World", "Emissions|HFC|HFC4310mee", unit, 1.0]],
++            columns=["model", "scenario", "region", "variable", "unit", 2020],
++        )
++    )
++    obs = df.convert_unit(unit, "Mt CO2e/yr", context="AR6GWP100")
++    assert obs.data["value"].iloc[0] == pytest.approx(1.6)
++    assert obs.unit == ["Mt CO2e/yr"]

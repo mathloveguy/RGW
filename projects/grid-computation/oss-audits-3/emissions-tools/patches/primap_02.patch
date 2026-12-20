@@ -1,0 +1,45 @@
+diff --git a/primap2/_convert.py b/primap2/_convert.py
+index d20c1e2..2ff10a0 100644
+--- a/primap2/_convert.py
++++ b/primap2/_convert.py
+@@ -188,8 +188,8 @@ class DataArrayConversionAccessor(_accessor_base.BaseDataArrayAccessor):
+             # if there is more than one category on the target side
+             if len(output_selection[new_dim]) > 1:
+                 new_category = create_category_name(rule)
+-                new_categories = [*da.indexes["category (IPCC2006)"], new_category]
+-                da = da.reindex({"category (IPCC2006)": new_categories}, fill_value=np.nan)
++                new_categories = [*da.indexes[new_dim], new_category]
++                da = da.reindex({new_dim: new_categories}, fill_value=np.nan)
+                 new_output_selection = output_selection.copy()
+                 new_output_selection[new_dim] = new_category
+                 da.loc[new_output_selection] = rhs.sum(dim=new_dim, min_count=1, skipna=True)
+diff --git a/primap2/tests/test_convert.py b/primap2/tests/test_convert.py
+index d964e8f..9bfd492 100644
+--- a/primap2/tests/test_convert.py
++++ b/primap2/tests/test_convert.py
+@@ -312,3 +312,25 @@ def test_create_category_name():
+ 
+     autocat = primap2._convert.create_category_name(conv.rules[2])
+     assert autocat == "A_(5-1)"
++
++
++def test_convert_multiple_outputs_non_ipcc2006_dim():
++    """Multi-output conversion rules must reindex new_dim, not hardcoded category (IPCC2006)."""
++    categorisation_a = cc.from_yaml(get_test_data_filepath("simple_categorisation_a.yaml"))
++    categorisation_b = cc.from_yaml(get_test_data_filepath("simple_categorisation_b.yaml"))
++    cats = {"A": categorisation_a, "B": categorisation_b}
++    conv = cc.Conversion.from_csv(
++        get_test_data_filepath("test_create_category_name_conversion.csv"), cats=cats
++    )
++    da = xr.DataArray(
++        [[1.0, 2.0, 3.0, 4.0]],
++        dims=["time", "category (A)"],
++        coords={
++            "time": np.array(["2000"], dtype="datetime64[ns]"),
++            "category (A)": list(categorisation_a.keys()),
++        },
++        name="CO2",
++    ).pint.quantify("Gg / yr")
++    out = da.pr.convert(dim="category (A)", conversion=conv)
++    assert "category (B)" in out.dims
++    assert "A_(1+2)" in out.indexes["category (B)"]

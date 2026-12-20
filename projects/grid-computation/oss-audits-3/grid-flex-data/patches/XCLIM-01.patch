@@ -1,0 +1,30 @@
+diff --git a/src/xclim/compute/converters.py b/src/xclim/compute/converters.py
+index f20fe7c..646bc3a 100644
+--- a/src/xclim/compute/converters.py
++++ b/src/xclim/compute/converters.py
+@@ -3137,6 +3137,8 @@ def wind_power_potential(
+ @vectorize
+ def _wind_power_factor(v, cut_in, rated, cut_out):
+     """Wind power factor function"""
++    if np.isnan(v):
++        return np.nan
+     if v < cut_in:
+         return 0.0
+     if v < rated:
+diff --git a/tests/test_indices.py b/tests/test_indices.py
+index 3335a99..26bebb5 100644
+--- a/tests/test_indices.py
++++ b/tests/test_indices.py
+@@ -2538,6 +2538,12 @@ class TestWindPowerPotential:
+ 
+         np.testing.assert_array_almost_equal(pa, pb, decimal=6)
+ 
++    def test_nan_preserved(self, sfcWind_series):
++        v = [0.0, 8.0, np.nan, 15.0]
++        p = xcc.wind_power_potential(sfcWind_series(v, units="m/s"))
++        expected = [0.0, (8.0**3 - 3.5**3) / (13.0**3 - 3.5**3), np.nan, 1.0]
++        np.testing.assert_allclose(p, expected, equal_nan=True)
++
+ 
+ class TestWaterCycleIntensity:
+     def test_simple(self, pr_series, evspsbl_series):

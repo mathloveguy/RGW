@@ -1,0 +1,64 @@
+diff --git a/egret/model_library/transmission/tests/test_pf_constant_phase_shift.py b/egret/model_library/transmission/tests/test_pf_constant_phase_shift.py
+new file mode 100644
+index 0000000..16718e1
+--- /dev/null
++++ b/egret/model_library/transmission/tests/test_pf_constant_phase_shift.py
+@@ -0,0 +1,36 @@
++import math
++import unittest
++from egret.model_library.defn import BasePointType
++from egret.model_library.transmission import tx_calc
++
++
++class TestPfConstantPhaseShift(unittest.TestCase):
++    def test_pf_and_pfl_constant_phase_shift_sign(self):
++        r, x, tau, shift_deg = 0.02, 0.1, 1.05, 10.0
++        shift = math.radians(shift_deg)
++        vf, vt = 1.02, 0.98
++        va_f, va_t = 5.0, 0.0
++        d0 = math.radians(va_f) - math.radians(va_t)
++        branch = {
++            "branch_type": "transformer",
++            "from_bus": "b1",
++            "to_bus": "b2",
++            "resistance": r,
++            "reactance": x,
++            "charging_susceptance": 0.0,
++            "transformer_tap_ratio": tau,
++            "transformer_phase_shift": shift_deg,
++        }
++        buses = {"b1": {"vm": vf, "va": va_f}, "b2": {"vm": vt, "va": va_t}}
++        g = tx_calc.calculate_conductance(branch)
++        b = tx_calc.calculate_susceptance(branch) / tau
++        expected_pf = 0.5 * g * ((vf / tau) ** 2 - vt ** 2) - b * vf * vt * (
++            math.sin(d0 - shift) - math.cos(d0 - shift) * d0
++        )
++        expected_pfl = (g / tau ** 2) * vf ** 2 + g * vt ** 2 - 2 * (g / tau) * vf * vt * (
++            math.sin(d0 - shift) * d0 + math.cos(d0 - shift)
++        )
++        got_pf = tx_calc._calculate_pf_constant({"t1": branch}, buses, ["t1"], BasePointType.SOLUTION)[0]
++        got_pfl = tx_calc._calculate_pfl_constant({"t1": branch}, buses, ["t1"], BasePointType.SOLUTION)[0]
++        self.assertAlmostEqual(got_pf, expected_pf, places=9)
++        self.assertAlmostEqual(got_pfl, expected_pfl, places=9)
+diff --git a/egret/model_library/transmission/tx_calc.py b/egret/model_library/transmission/tx_calc.py
+index f87308d..04bf61c 100644
+--- a/egret/model_library/transmission/tx_calc.py
++++ b/egret/model_library/transmission/tx_calc.py
+@@ -597,7 +597,7 @@ def _calculate_pf_constant(branches,buses,index_set_branch,base_point=BasePointT
+             tm = math.radians(buses[to_bus]['va'])
+ 
+         pf_constant[idx_row] = 0.5 * g * ((vn/tau) ** 2 - vm ** 2) \
+-                               - b * vn * vm * (sin(tn - tm + shift) - cos(tn - tm + shift)*(tn - tm))
++                               - b * vn * vm * (sin(tn - tm - shift) - cos(tn - tm - shift)*(tn - tm))
+ 
+     return pf_constant
+ 
+@@ -640,7 +640,7 @@ def _calculate_pfl_constant(branches,buses,index_set_branch,base_point=BasePoint
+             tm = math.radians(buses[to_bus]['va'])
+ 
+         pfl_constant[idx_row] = g2 * (vn ** 2) + _g * (vm ** 2) \
+-                              - 2 * g * vn * vm * (sin(tn - tm + shift) * (tn - tm) + cos(tn - tm + shift))
++                              - 2 * g * vn * vm * (sin(tn - tm - shift) * (tn - tm) + cos(tn - tm - shift))
+ 
+     return pfl_constant
+ 

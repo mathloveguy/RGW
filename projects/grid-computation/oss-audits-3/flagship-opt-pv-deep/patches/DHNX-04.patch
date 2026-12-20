@@ -1,0 +1,103 @@
+diff --git a/src/dhnx/optimization/add_components.py b/src/dhnx/optimization/add_components.py
+index f028ac2..9c81749 100644
+--- a/src/dhnx/optimization/add_components.py
++++ b/src/dhnx/optimization/add_components.py
+@@ -12,7 +12,7 @@ SPDX-License-Identifier: MIT
+ """
+ 
+ import oemof.solph as solph
+-from oemof.network import Transformer
++from oemof.solph.components import Converter
+ 
+ import dhnx.optimization.oemof_heatpipe as oh
+ 
+@@ -259,7 +259,7 @@ def add_demand(it, labels, series, nodes, busd):
+ 
+ 
+ def add_transformer(it, labels, nodes, busd):
+-    """Adds oemof.network.Transformer objects to the list of components.
++    """Adds oemof.solph.components.Converter objects to the list of components.
+ 
+     If attribute `invest` is *True*, an `Investment` attribute is added to
+     the outflow of the Transformer.
+@@ -299,7 +299,7 @@ def add_transformer(it, labels, nodes, busd):
+ 
+                 # create
+                 nodes.append(
+-                    Transformer(
++                    Converter(
+                         label=oh.Label(
+                             labels["l_1"],
+                             labels["l_2"],
+@@ -310,7 +310,7 @@ def add_transformer(it, labels, nodes, busd):
+                         outputs={
+                             b_out_1: solph.Flow(
+                                 variable_costs=t["variable_costs"],
+-                                summed_max=t["in_1_sum_max"],
++                                full_load_time_max=t["in_1_sum_max"],
+                                 nominal_capacity=solph.Investment(
+                                     ep_costs=epc_t + t["service"],
+                                     maximum=t["max_invest"],
+@@ -332,7 +332,7 @@ def add_transformer(it, labels, nodes, busd):
+                     #             col]
+ 
+                 nodes.append(
+-                    Transformer(
++                    Converter(
+                         label=oh.Label(
+                             labels["l_1"],
+                             labels["l_2"],
+@@ -343,7 +343,7 @@ def add_transformer(it, labels, nodes, busd):
+                         outputs={
+                             b_out_1: solph.Flow(
+                                 nominal_capacity=t["installed"],
+-                                summed_max=t["in_1_sum_max"],
++                                full_load_time_max=t["in_1_sum_max"],
+                                 variable_costs=t["variable_costs"],
+                             )
+                         },
+diff --git a/tests/test_optimization.py b/tests/test_optimization.py
+index 12d6adc..ec28e5a 100644
+--- a/tests/test_optimization.py
++++ b/tests/test_optimization.py
+@@ -257,3 +257,40 @@ def test_optimization_example_02():
+         check_column_type=False,  # dtype changes after reading file
+         check_less_precise=True,  # Required due to floating point precision
+     )
++
++
++def test_add_transformer_uses_converter_and_full_load_time_max():
++    """Ensure add_transformer works with oemof.solph >= 0.6.2."""
++    import oemof.solph as solph
++    from dhnx.optimization.add_components import add_transformer
++
++    b_gas = solph.Bus(label=("producers", "gas", "bus", "producers-0"))
++    b_heat = solph.Bus(label=("producers", "heat", "bus", "producers-0"))
++    busd = {b_gas.label: b_gas, b_heat.label: b_heat}
++    for invest in (False, True):
++        df = pd.DataFrame(
++            [
++                {
++                    "label_3": "boiler",
++                    "type": "1-in_1-out",
++                    "in_1": "gas",
++                    "out_1": "heat",
++                    "invest": invest,
++                    "installed": 100.0,
++                    "capex": 10.0,
++                    "service": 1.0,
++                    "min_invest": 0.0,
++                    "max_invest": 100.0,
++                    "eff_out_1": 0.8,
++                    "in_1_sum_max": 2.0,
++                    "variable_costs": 0.0,
++                }
++            ]
++        )
++        labels = {"l_1": "producers", "l_4": "producers-0"}
++        nodes = add_transformer(df, labels, [], busd)
++        assert len(nodes) == 1
++        assert isinstance(nodes[0], solph.components.Converter)
++        assert nodes[0].conversion_factors[b_heat][0] == 0.8
++        out_flow = next(iter(nodes[0].outputs.values()))
++        assert out_flow.full_load_time_max == 2.0

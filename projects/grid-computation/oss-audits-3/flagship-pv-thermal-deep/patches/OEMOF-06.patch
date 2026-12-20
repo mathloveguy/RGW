@@ -1,0 +1,149 @@
+diff --git a/src/oemof/solph/constraints/storage_level.py b/src/oemof/solph/constraints/storage_level.py
+index b148b54..4dfb45d 100644
+--- a/src/oemof/solph/constraints/storage_level.py
++++ b/src/oemof/solph/constraints/storage_level.py
+@@ -133,6 +133,13 @@ def storage_level_constraint(
+                 k = m.es.tsa_parameters[p]["order"][i]
+                 t = m.get_timestep_from_tsam_timestep(p, k, g)
+                 tk = m.get_timestep_from_tsam_timestep(p, k, g)
++                inter_i = (
++                    sum(
++                        len(m.es.tsa_parameters[ip]["order"])
++                        for ip in range(p)
++                    )
++                    + i
++                )
+                 for o in output_levels:
+                     getattr(m, constraint_name).add(
+                         (o, p, i, g),
+@@ -141,10 +148,10 @@ def storage_level_constraint(
+                                 storage_component, p, k, g + 1
+                             ]
+                             + m.GenericStorageBlock.inter_storage_content[
+-                                storage_component, i
++                                storage_component, inter_i
+                             ]
+                             * (1 - storage_component.loss_rate[t])
+-                            ** (g * m.timeincrement[tk])
++                            ** ((g + 1) * m.timeincrement[tk])
+                         )
+                         / storage_component.nominal_storage_capacity
+                         >= active_output[o, p, k, g] * output_levels[o],
+@@ -169,7 +176,7 @@ def storage_level_constraint(
+         def _constraint_output_rule(m, o, p, k, g):
+             t = m.get_timestep_from_tsam_timestep(p, k, g)
+             return (
+-                m.flow[multiplexer_bus, o, p, t]
++                m.flow[multiplexer_bus, o, t]
+                 / m.flows[multiplexer_bus, o].nominal_capacity[
+                     m.es.capacity_period_of_timestep(t)
+                 ]
+@@ -282,15 +289,22 @@ def storage_level_constraint(
+                 k = m.es.tsa_parameters[p]["order"][i]
+                 t = m.get_timestep_from_tsam_timestep(p, k, g)
+                 tk = m.get_timestep_from_tsam_timestep(p, k, g)
++                inter_i = (
++                    sum(
++                        len(m.es.tsa_parameters[ip]["order"])
++                        for ip in range(p)
++                    )
++                    + i
++                )
+                 for inp in input_levels:
+                     getattr(m, constraint_name).add(
+                         (inp, p, i, g),
+                         (
+                             m.GenericStorageBlock.intra_storage_delta[
+-                                storage_component, p, k, g + 1
++                                storage_component, p, k, g
+                             ]
+                             + m.GenericStorageBlock.inter_storage_content[
+-                                storage_component, i
++                                storage_component, inter_i
+                             ]
+                             * (1 - storage_component.loss_rate[t])
+                             ** (g * m.timeincrement[tk])
+@@ -319,7 +333,7 @@ def storage_level_constraint(
+         def _constraint_input_rule(m, i, p, k, g):
+             t = m.get_timestep_from_tsam_timestep(p, k, g)
+             return (
+-                m.flow[i, multiplexer_bus, p, t]
++                m.flow[i, multiplexer_bus, t]
+                 / m.flows[i, multiplexer_bus].nominal_capacity[
+                     m.es.capacity_period_of_timestep(t)
+                 ]
+diff --git a/tests/test_constraints/test_storage_level.py b/tests/test_constraints/test_storage_level.py
+index e74700f..b5ba11e 100644
+--- a/tests/test_constraints/test_storage_level.py
++++ b/tests/test_constraints/test_storage_level.py
+@@ -116,3 +116,70 @@ def test_storage_level_constraint():
+         ]
+     ) == n_time_steps * [1]
+     assert (in_000, None) not in my_results.keys()
++
++
++def test_storage_level_constraint_tsam():
++    import pandas as pd
++    import pytest
++    from oemof.tools.debugging import ExperimentalFeatureWarning
++    from pyomo.repn import generate_standard_repn
++
++    ti = pd.date_range("2022-01-01", periods=4, freq="h")
++    with pytest.warns(ExperimentalFeatureWarning, match="tsa_parameters"):
++        es = solph.EnergySystem(
++            timeindex=ti,
++            tsa_parameters={"timesteps_per_period": 2, "order": [0, 1, 1, 0]},
++            infer_last_interval=True,
++        )
++    b_in = solph.Bus(label="b_in")
++    b_mux = solph.Bus(label="b_mux")
++    b_out = solph.Bus(label="b_out")
++    es.add(b_in, b_mux, b_out)
++    st = solph.components.GenericStorage(
++        label="st",
++        nominal_capacity=10,
++        loss_rate=0.1,
++        initial_storage_level=0.5,
++        inputs={b_mux: solph.Flow(nominal_capacity=5)},
++        outputs={b_mux: solph.Flow(nominal_capacity=5)},
++    )
++    es.add(st)
++    es.add(
++        solph.components.Source(
++            label="s_in", outputs={b_in: solph.Flow(nominal_capacity=5)}
++        )
++    )
++    es.add(
++        solph.components.Sink(
++            label="s_out", inputs={b_out: solph.Flow(nominal_capacity=5)}
++        )
++    )
++    b_in.outputs[b_mux] = solph.Flow(nominal_capacity=5)
++    b_mux.outputs[b_out] = solph.Flow(nominal_capacity=5)
++
++    m = solph.Model(es)
++    solph.constraints.storage_level_constraint(
++        m,
++        "mux",
++        st,
++        b_mux,
++        input_levels={b_in: 0.5},
++        output_levels={b_out: 0.5},
++    )
++    out_repn = generate_standard_repn(
++        m.mux_output_active_constraint[b_out, 0, 1, 0].body
++    )
++    inter_coeff_out = next(
++        c
++        for v, c in zip(out_repn.linear_vars, out_repn.linear_coefs)
++        if v is m.GenericStorageBlock.inter_storage_content[st, 1]
++    )
++    assert np.isclose(inter_coeff_out, -0.9 / 10.0)
++    in_repn = generate_standard_repn(
++        m.mux_input_active_constraint[b_in, 0, 1, 0].body
++    )
++    assert not any(
++        v is m.GenericStorageBlock.intra_storage_delta[st, 0, 1, 1]
++        for v in in_repn.linear_vars
++    )
++    m.solve(solver="highs")

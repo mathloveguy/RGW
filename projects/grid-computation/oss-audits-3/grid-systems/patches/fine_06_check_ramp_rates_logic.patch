@@ -1,0 +1,48 @@
+diff --git a/fine/utils.py b/fine/utils.py
+index ff4c156..5c7485b 100644
+--- a/fine/utils.py
++++ b/fine/utils.py
+@@ -977,16 +977,16 @@ def checkRampRates(
+     """Check if ramprates are positive floats or ints."""
+     if rampUpMax is not None:
+         # Check if values are postive floats or ints
+-        if not isinstance(rampUpMax, (float, int)) and rampUpMax <= 0:
++        if not isinstance(rampUpMax, (float, int)) or rampUpMax <= 0:
+             raise TypeError(
+                 "rampUpMax for " + name + " needs to be a positive float or int."
+             )
+ 
+     if rampDownMax is not None:
+         # Check if values are postive floats or ints
+-        if not isinstance(rampDownMax, (float, int)) and rampDownMax <= 0:
++        if not isinstance(rampDownMax, (float, int)) or rampDownMax <= 0:
+             raise TypeError(
+-                "rampUpMax for " + name + " needs to be a positive float or int."
++                "rampDownMax for " + name + " needs to be a positive float or int."
+             )
+ 
+ 
+diff --git a/test/test_check_ramp_rates_validation.py b/test/test_check_ramp_rates_validation.py
+new file mode 100644
+index 0000000..6ac0b77
+--- /dev/null
++++ b/test/test_check_ramp_rates_validation.py
+@@ -0,0 +1,18 @@
++import pytest
++from fine.utils import checkRampRates
++
++
++@pytest.mark.parametrize(
++    "ramp_up,ramp_down,match",
++    [
++        (-0.5, None, "rampUpMax for gt needs to be a positive float or int"),
++        (0.0, None, "rampUpMax for gt needs to be a positive float or int"),
++        ("bad", None, "rampUpMax for gt needs to be a positive float or int"),
++        (None, -0.5, "rampDownMax for gt needs to be a positive float or int"),
++        (None, 0.0, "rampDownMax for gt needs to be a positive float or int"),
++        (None, "bad", "rampDownMax for gt needs to be a positive float or int"),
++    ],
++)
++def test_check_ramp_rates_rejects_invalid_values(ramp_up, ramp_down, match):
++    with pytest.raises(TypeError, match=match):
++        checkRampRates(None, "gt", ramp_up, ramp_down)

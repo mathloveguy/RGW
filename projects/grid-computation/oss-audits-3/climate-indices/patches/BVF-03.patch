@@ -1,0 +1,28 @@
+diff --git a/bifacialvf/analysis.py b/bifacialvf/analysis.py
+index d74a3cd..ee9cea9 100644
+--- a/bifacialvf/analysis.py
++++ b/bifacialvf/analysis.py
+@@ -251,7 +251,7 @@ def analyseVFResultsBilInterpol(filename, portraitorlandscape='landscape', bifif
+         [PmaxIdeal, PmaxUnmatched, PmaxAvg] = bifacialvf.LandscapeSingleHour(cellCenterValFront, cellCenterValBack, data['Tamb'][i], data['VWind'][i], 6, interpolA,IVArray,beta_voc_all,m_all,bee_all)
+         PowerAveraged_all.append(PmaxIdeal)
+         PowerDetailed_all.append(PmaxUnmatched)
+-        [PmaxIdeal, PmaxUnmatched, PmaxAvg] = bifacialvf.LandscapeSingleHour(cellCenterValFront, cellCenterValBack, data['Tamb'][i], data['VWind'][i], 6, interpolA,IVArray,beta_voc_all,m_all,bee_all)
++        [PmaxIdeal, PmaxUnmatched, PmaxAvg] = bifacialvf.LandscapeSingleHour(cellCenterValFront, [0.0] * len(cellCenterValBack), data['Tamb'][i], data['VWind'][i], 6, interpolA,IVArray,beta_voc_all,m_all,bee_all)
+         PowerAveraged_FrontOnly_all.append(PmaxIdeal)
+         PowerDetailed_FrontOnly_all.append(PmaxUnmatched)
+    
+diff --git a/bifacialvf/tests/test_bifacialvf.py b/bifacialvf/tests/test_bifacialvf.py
+index f9fba10..b6d5e0c 100644
+--- a/bifacialvf/tests/test_bifacialvf.py
++++ b/bifacialvf/tests/test_bifacialvf.py
+@@ -185,6 +185,10 @@ def test_bilininterpol():
+         pytest.approx(247.595, abs = 0.001)
+     assert results['BilInterpol FRONT + BACK (Detailed) PmaxUnmatched [W]'].sum() == \
+         pytest.approx(247.165, abs = 0.001)
++    assert results['BilInterpol FRONT ONLY (Averaged) PmaxIdeal [W]'].sum() < \
++        results['BilInterpol FRONT + BACK (Averaged) PmaxIdeal [W]'].sum()
++    assert results['BilInterpol FRONT ONLY (Detailed) PmaxUnmatched [W]'].sum() < \
++        results['BilInterpol FRONT + BACK (Detailed) PmaxUnmatched [W]'].sum()
+ 
+ 
+ def test_pvmismatch():

@@ -1,0 +1,317 @@
+diff --git a/linopy/persistent/diff.py b/linopy/persistent/diff.py
+index 000c4db..d877430 100644
+--- a/linopy/persistent/diff.py
++++ b/linopy/persistent/diff.py
+@@ -19,8 +19,10 @@ from linopy.persistent.snapshot import (
+     _coord_snapshot,
+     _extract_con_buffers,
+     _extract_var_buffers,
++    _non_unit,
+     _objective_linear_vector,
+ )
++from linopy.scaling import constraint_scaling_lookup, variable_scaling_lookup
+ 
+ if TYPE_CHECKING:
+     import scipy.sparse
+@@ -80,6 +82,14 @@ def _same(a: np.ndarray, b: np.ndarray) -> bool:
+     return a is b or np.array_equal(a, b)
+ 
+ 
++def _same_optional(a: np.ndarray | None, b: np.ndarray | None) -> bool:
++    if a is None and b is None:
++        return True
++    if a is None or b is None:
++        return False
++    return _same(a, b)
++
++
+ def _coords_equal(
+     a: dict[str, tuple[str | None, np.ndarray]],
+     b: dict[str, tuple[str | None, np.ndarray]],
+@@ -306,11 +316,25 @@ class ModelDiff:
+         if reason is not None:
+             return reason
+ 
++        var_scaling = _non_unit(variable_scaling_lookup(model))
++        con_scaling = _non_unit(constraint_scaling_lookup(model))
++        col_scaling = (
++            None
++            if var_scaling is None
++            else var_scaling[model.variables.label_index.vlabels]
++        )
++        scaling_changed = not _same_optional(
++            var_scaling, snapshot.var_scaling
++        ) or not _same_optional(con_scaling, snapshot.con_scaling)
++
+         builder = _DiffBuilder(
+             model.variables.label_index,
+             model.constraints.label_index,
+             frozenset(ignore_dims),
+             structural_key=snapshot.structural_key,
++            var_scaling=var_scaling,
++            con_scaling=con_scaling,
++            col_scaling=col_scaling,
+         )
+ 
+         for name, var in model.variables.items():
+@@ -321,7 +345,7 @@ class ModelDiff:
+                 return reason
+ 
+         for name, con in model.constraints.items():
+-            skip = same_model and not con._coef_dirty
++            skip = same_model and not con._coef_dirty and not scaling_changed
+             reason = builder.diff_con(
+                 name,
+                 con,
+@@ -454,12 +478,18 @@ class _DiffBuilder:
+         con_label_index: ConstraintLabelIndex,
+         ignored: frozenset[str],
+         structural_key: StructuralKey,
++        var_scaling: np.ndarray | None = None,
++        con_scaling: np.ndarray | None = None,
++        col_scaling: np.ndarray | None = None,
+     ) -> None:
+         self.var_label_index = var_label_index
+         self.var_l2p = var_label_index.label_to_pos
+         self.con_l2p = con_label_index.label_to_pos
+         self.ignored = ignored
+         self.structural_key = structural_key
++        self.var_scaling = var_scaling
++        self.con_scaling = con_scaling
++        self.col_scaling = col_scaling
+ 
+         # Target-state material for the snapshot assembled in finalize().
+         self.var_buffers: dict[str, ContainerVarBuffers] = {}
+@@ -550,7 +580,9 @@ class _DiffBuilder:
+         base_coords: dict[str, tuple[str | None, np.ndarray]],
+         skip_coef_compare: bool,
+     ) -> RebuildReason | None:
+-        new_buf = _extract_con_buffers(con, self.var_label_index)
++        new_buf = _extract_con_buffers(
++            con, self.var_label_index, self.col_scaling, self.con_scaling
++        )
+         new_coords = _coord_snapshot(con)
+         self.con_buffers[name] = new_buf
+         self.con_coords[name] = new_coords
+@@ -627,7 +659,7 @@ class _DiffBuilder:
+         if model.objective.is_quadratic or base_obj_quad:
+             return RebuildReason.QUAD_OBJ
+ 
+-        obj_c = _objective_linear_vector(model)
++        obj_c = _objective_linear_vector(model, self.var_scaling)
+         self._snap_obj_c = obj_c
+         self._snap_obj_sense = model.objective.sense
+         obj_diff_mask = obj_c != base_obj_c
+@@ -651,6 +683,8 @@ class _DiffBuilder:
+             obj_c=self._snap_obj_c,
+             obj_quad_present=False,
+             obj_sense=self._snap_obj_sense,
++            var_scaling=self.var_scaling,
++            con_scaling=self.con_scaling,
+         )
+         return ModelDiff(
+             snapshot=snapshot,
+diff --git a/linopy/persistent/snapshot.py b/linopy/persistent/snapshot.py
+index 91b5761..91c37bc 100644
+--- a/linopy/persistent/snapshot.py
++++ b/linopy/persistent/snapshot.py
+@@ -7,6 +7,9 @@ from typing import TYPE_CHECKING
+ import numpy as np
+ import pandas as pd
+ 
++from linopy.csr import repeat_per_row
++from linopy.scaling import constraint_scaling_lookup, variable_scaling_lookup
++
+ if TYPE_CHECKING:
+     from linopy.constraints import Constraint
+     from linopy.model import Model
+@@ -31,12 +34,25 @@ def _variable_type(var: Variable) -> VarKind:
+     return VarKind.CONTINUOUS
+ 
+ 
+-def _objective_linear_vector(model: Model) -> np.ndarray:
++def _non_unit(scaling: np.ndarray | None) -> np.ndarray | None:
++    if scaling is None or not bool((scaling != 1.0).any()):
++        return None
++    return scaling
++
++
++def _objective_linear_vector(
++    model: Model, var_scaling: np.ndarray | None = None
++) -> np.ndarray:
+     vlabels = model.variables.label_index.vlabels
+     label_to_pos = model.variables.label_index.label_to_pos
+     result = np.zeros(len(vlabels), dtype=np.float64)
+     var_labels, coeffs = model.objective.linear_terms()
+-    np.add.at(result, label_to_pos[var_labels], coeffs)
++    scaled_coeffs = np.asarray(coeffs, dtype=np.float64)
++    if var_scaling is not None:
++        scaled_coeffs = scaled_coeffs / var_scaling[var_labels]
++    if model.objective.scaling != 1.0:
++        scaled_coeffs = scaled_coeffs * model.objective.scaling
++    np.add.at(result, label_to_pos[var_labels], scaled_coeffs)
+     return result
+ 
+ 
+@@ -46,19 +62,28 @@ def _extract_var_buffers(var: Variable) -> ContainerVarBuffers:
+     # ``.values[...]`` mutations.
+     labels_flat = var.labels.values.ravel()
+     mask = labels_flat != -1
++    lower = var.lower.values.ravel()[mask].astype(np.float64, copy=False)
++    upper = var.upper.values.ravel()[mask].astype(np.float64, copy=False)
++    scaling = var.solver_scaling.values.ravel()[mask].astype(np.float64, copy=False)
++    if bool((scaling != 1.0).any()):
++        lower = lower * scaling
++        upper = upper * scaling
+     return ContainerVarBuffers(
+-        lower=var.lower.values.ravel()[mask].astype(np.float64, copy=False),
+-        upper=var.upper.values.ravel()[mask].astype(np.float64, copy=False),
++        lower=lower,
++        upper=upper,
+         type=_variable_type(var),
+         active_labels=labels_flat[mask].astype(np.int64, copy=False),
+     )
+ 
+ 
+ def _extract_con_buffers(
+-    con: Constraint, var_label_index: VariableLabelIndex
++    con: Constraint,
++    var_label_index: VariableLabelIndex,
++    col_scaling: np.ndarray | None = None,
++    con_scaling: np.ndarray | None = None,
+ ) -> ContainerConBuffers:
+     """
+-    Extract flat constraint buffers without copying.
++    Extract flat constraint buffers without copying when unscaled.
+ 
+     A dense lhs builds fresh arrays in ``to_matrix_with_rhs``, so the
+     buffers are exclusively owned. A sparse (CSR) lhs returns its stored
+@@ -67,16 +92,32 @@ def _extract_con_buffers(
+     store nor the variable label index changed, the same array is returned.
+     The buffers share memory with the store, which is immutable, so every
+     mutation replaces it, and the diff uses object identity to skip
+-    comparisons on untouched containers.
++    comparisons on untouched containers. When variable or constraint scaling
++    is non-unit, scaled copies are returned so the immutable store is never
++    mutated and in-place diffs stay in solver-scaled units.
+     """
+     csr, con_labels, b, sense = con.to_matrix_with_rhs(var_label_index)
++    active_labels = np.asarray(con_labels, dtype=np.int64)
++    data = np.asarray(csr.data, dtype=np.float64)
++    rhs = np.asarray(b, dtype=np.float64)
++    row_scaling = con_scaling[active_labels] if con_scaling is not None else None
++    has_row = row_scaling is not None and bool((row_scaling != 1.0).any())
++    if has_row or col_scaling is not None:
++        data = data.copy()
++        if has_row:
++            assert row_scaling is not None
++            rhs = rhs * row_scaling
++            if data.size:
++                data *= repeat_per_row(row_scaling, csr.indptr)
++        if col_scaling is not None and data.size:
++            data /= col_scaling[csr.indices]
+     return ContainerConBuffers(
+         indptr=csr.indptr,
+         indices=csr.indices,
+-        data=np.asarray(csr.data, dtype=np.float64),
+-        rhs=np.asarray(b, dtype=np.float64),
++        data=data,
++        rhs=rhs,
+         sign=np.asarray(sense, dtype="U1"),
+-        active_labels=np.asarray(con_labels, dtype=np.int64),
++        active_labels=active_labels,
+     )
+ 
+ 
+@@ -167,6 +208,8 @@ class ModelSnapshot:
+     obj_c: np.ndarray = field(default_factory=lambda: np.zeros(0, dtype=np.float64))
+     obj_quad_present: bool = False
+     obj_sense: str = "min"
++    var_scaling: np.ndarray | None = None
++    con_scaling: np.ndarray | None = None
+ 
+     @classmethod
+     def capture(cls, model: Model) -> ModelSnapshot:
+@@ -180,11 +223,17 @@ class ModelSnapshot:
+             clabels=con_label_index.clabels,
+         )
+ 
++        var_scaling = _non_unit(variable_scaling_lookup(model))
++        con_scaling = _non_unit(constraint_scaling_lookup(model))
++        col_scaling = (
++            None if var_scaling is None else var_scaling[var_label_index.vlabels]
++        )
++
+         var_buffers = {
+             name: _extract_var_buffers(var) for name, var in model.variables.items()
+         }
+         con_buffers = {
+-            name: _extract_con_buffers(con, var_label_index)
++            name: _extract_con_buffers(con, var_label_index, col_scaling, con_scaling)
+             for name, con in model.constraints.items()
+         }
+         var_coords = {
+@@ -200,7 +249,9 @@ class ModelSnapshot:
+             con_buffers=con_buffers,
+             var_coords=var_coords,
+             con_coords=con_coords,
+-            obj_c=_objective_linear_vector(model),
++            obj_c=_objective_linear_vector(model, var_scaling),
+             obj_quad_present=model.objective.is_quadratic,
+             obj_sense=model.objective.sense,
++            var_scaling=var_scaling,
++            con_scaling=con_scaling,
+         )
+diff --git a/test/test_persistent_apply_update.py b/test/test_persistent_apply_update.py
+index 61142b6..5181403 100644
+--- a/test/test_persistent_apply_update.py
++++ b/test/test_persistent_apply_update.py
+@@ -262,3 +262,48 @@ def test_sign_flip(solver_name: str) -> None:
+     else:
+         assert s._rebuilds == 1
+         assert s._last_rebuild_reason is RebuildReason.BACKEND_REJECTED
++
++
++@pytest.mark.parametrize("solver_name", SOLVER_PARAMS)
++def test_scaling_preserved_across_in_place_updates(solver_name: str) -> None:
++    m = Model()
++    x = m.add_variables(lower=0.0, upper=10.0, name="x")
++    x.solver_scaling.values = 100.0
++    m.add_constraints(2.0 * x >= 10.0, name="c1", scaling=10.0)
++    m.add_objective(3.0 * x)
++    m.objective.scaling = 50.0
++    s = _built(solver_name, m)
++    s.solve(assign=True)
++
++    # Bound update on scaled variable
++    m.variables["x"].lower.values = 6.0
++    r = s.solve(m, assign=True)
++    assert s._in_place_updates == 1
++    assert s._rebuilds == 0
++    assert r.status.is_ok
++    assert np.isclose(m.variables["x"].solution.item(), 6.0)
++    assert np.isclose(m.objective.value, 18.0)
++
++    # Coefficient and RHS update with both variable and constraint scaling
++    m.constraints["c1"].update(lhs=4.0 * x, rhs=28.0)
++    r = s.solve(m, assign=True)
++    assert s._in_place_updates == 2
++    assert r.status.is_ok
++    assert np.isclose(m.variables["x"].solution.item(), 7.0)
++    assert np.isclose(m.objective.value, 21.0)
++
++    # Objective expression update with objective and variable scaling
++    m.objective.expression = 5.0 * x
++    r = s.solve(m, assign=True)
++    assert s._in_place_updates == 3
++    assert r.status.is_ok
++    assert np.isclose(r.solution.objective, 1750.0)
++    assert np.isclose(m.objective.value, 35.0)
++
++    # Scaling-factor mutation itself (without changing coefficients)
++    m.variables["x"].solver_scaling.values = 10.0
++    r = s.solve(m, assign=True)
++    assert s._in_place_updates == 4
++    assert r.status.is_ok
++    assert np.isclose(m.variables["x"].solution.item(), 7.0)
++    assert np.isclose(m.objective.value, 35.0)

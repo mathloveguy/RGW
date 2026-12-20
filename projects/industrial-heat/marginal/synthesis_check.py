@@ -201,6 +201,46 @@ def main():
         assert all(tok not in txt for tok in banned), f"Unexpected token in {fn}"
     print("  PASS: zero PJM Data Miner references in new scripts")
 
+    print("\n=== [6] Wave 1-9 expansion report traceability (25 reports + SYNTHESIS.md links) ===")
+    wave_needles = {
+        "FRANCE_TURPE.md": ["67.2%", "−28.6% to −30.5%", "−30.5% to −32.7%", "513 → 39", "€23.71/MWh"],
+        "JAPAN_JEPX.md": ["0.979 TWh", "5.61%", "4.8×–9.2×", "6.1×–37.6×", "Foss −8.6%", "84.5%"],
+        "PL_DK.md": ["581.9", "1,377.5 GWh", "521", "94.4%", "+1,588 MW", "−83%"],
+        "NL_IT.md": ["ATR85", "91-hr", "2.08–2.28", "1.77", "€0/yr"],
+        "US_SPP_NYISO.md": ["MISO", "NYISO", "Ameren Illinois DS-3 Rider TS", "12CP"],
+        "NORDIC_CL.md": ["1.0–3.4 yr", "1.6–4.7 yr", "15.7 GWh", "0.01%", "Fluvius"],
+        "CA_ISONE.md": ["5CP", "63.0", "FCA 16"],
+        "GB_IE_AT.md": ["IE(SEM)", "CCL £7.75", "£49.70", "£50.00", "+5.4%", "77.7%", "6.3×"],
+        "MED_CEE.md": ["PT", "GR", "941.3", "4.20", "+17.1%", "20.1%", "+13.5%", "67%–82%", "AGEN_5blk"],
+        "CAUSAL_DISPATCH.md": ["99.8%–100.0%", "17–35%"],
+        "MULTI_YEAR_ROBUSTNESS.md": ["9.6%", "18.2%", "42.8%", "70.8%", "0/4", "100.0%"],
+        "SMOOTH_SCARCITY_2022_2025.md": ["93.6%", "113.5%", "100.1%", "0.00%", "€80,580", "€336", "1,764%"],
+        "SMOOTH_SCARCITY_GLOBAL.md": ["171.97×", "350.83×", "82.0%", "106.7%–142.8%", "94%–113%", "24/24"],
+        "AGEN_5BLK_EU.md": ["2.9%", "32.1%", "1.3%", "−24.2%", "281.9%–297.9%", "11.54×", "38.7×–44.4×", "101–300"],
+        "EBOILER_STEAM.md": ["€94,960/MW_th", "0.99", "IT-N"],
+        "TARIFF_REVENUE_NEUTRAL.md": ["+€955 to +€1,208/kW_e", "€400/kW_e", "Basis A"],
+        "GLOBAL_EBOILER_REVNEUT.md": ["22/22", "10/10", "250.0%", "+286.4%", "+155.8%"],
+        "CASCADE_HP_EB.md": ["€45.56", "−79.4%", "€45.83", "−68.1%", "€64.42", "5/5"],
+        "BTM_PV_FLEX.md": ["4 of 5", "IT-North", "9.8%–21.5%", "29.8%–42.4%"],
+        "PROCESS_SHIFT_VS_TES.md": ["64/64", "24/24", "100%", "95%", "88%"],
+        "REAL_LOAD_VFD.md": ["0.233–0.654", "63 K", "0.367–0.424"],
+        "SECTOR_DECARB_MACC.md": ["299.64 TWh/yr", "73.10 MtCO₂/yr", "271.80 TWh/yr", "65.19 MtCO₂/yr", "88.77 TWh/yr", "22.9%", "4.4%", "6.62 Mt", "93.7%", "+5.54", "+9.30 Mt", "67.9%", "52.10 GW_e"],
+        "NA_APAC_SECTOR_MACC.md": ["408.06 TWh_th/yr", "171.63", "30.25", "206.18", "−0.34 Mt", "+16.58 Mt", "48.8×", "−0.02 Mt", "+4.58 Mt", "229.0×", "−3.86 Mt", "+1.20 Mt", "12/12"],
+        "COAL_PHASEOUT_FLIP.md": ["5/5", "50–100 pp", "56.7%", "96.5%", "+50.5%", "+30.4%"],
+        "EU_ETS2_2027.md": ["+5.19 → +1.13 Mt/yr", "−78.2%", "6.62 → 10.54 Mt/yr", "+59.2%", "+52.4% → +89.0%", "total_MILP_cuts = 0", "€287/t"],
+    }
+    for fn, nds in wave_needles.items():
+        p = os.path.join(HERE, fn)
+        assert os.path.isfile(p), f"Missing {p}"
+        assert_needles(p, nds)
+    # Check every markdown link in SYNTHESIS.md resolves on disk
+    import re
+    syn_txt = open(os.path.join(HERE, "SYNTHESIS.md"), encoding="utf-8").read()
+    links = re.findall(r"\]\(([^)#]+)\)", syn_txt)
+    for lk in links:
+        assert os.path.isfile(os.path.normpath(os.path.join(HERE, lk))), f"Broken link in SYNTHESIS.md: {lk}"
+    print(f"  PASS: {len(wave_needles)}/{len(wave_needles)} Wave 1-9 reports verified + {len(links)}/{len(links)} SYNTHESIS.md links valid")
+
     print("\nALL SYNTHESIS CHECKS PASSED")
 
 

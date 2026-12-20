@@ -1,0 +1,81 @@
+diff --git a/linopy/piecewise.py b/linopy/piecewise.py
+index ca12157..9953a8f 100644
+--- a/linopy/piecewise.py
++++ b/linopy/piecewise.py
+@@ -536,29 +536,36 @@ def _breakpoints_from_slopes(
+ 
+     # Resolve y0 per entity
+     if isinstance(y0, Real):
+-        y0_map: dict[str, float] = {str(k): float(y0) for k in entity_keys}
++        y0_map: dict[object, float] = {k: float(y0) for k in entity_keys}
+     elif isinstance(y0, dict):
+-        y0_map = {str(k): float(y0[k]) for k in entity_keys}
++        y0_map = {k: float(y0[k]) for k in entity_keys}
+     elif isinstance(y0, pd.Series):
+-        y0_map = {str(k): float(y0[k]) for k in entity_keys}
++        y0_map = {k: float(y0[k]) for k in entity_keys}
+     elif isinstance(y0, DataArray):
+-        y0_map = {str(k): float(y0.sel({entity_dim: k}).item()) for k in entity_keys}
++        y0_map = {k: float(y0.sel({entity_dim: k}).item()) for k in entity_keys}
+     else:
+         raise TypeError(
+             f"'y0' must be a float, Series, DataArray, or dict, got {type(y0)}"
+         )
+ 
+-    computed: dict[str, Sequence[float]] = {}
++    rows: list[Sequence[float]] = []
+     for key in entity_keys:
+-        sk = str(key)
+         sl = _strip_nan(slopes_arr.sel({entity_dim: key}).values)
+         if entity_dim in xp_arr.dims:
+             xp = _strip_nan(xp_arr.sel({entity_dim: key}).values)
+         else:
+             xp = _strip_nan(xp_arr.values)
+-        computed[sk] = _slopes_to_points(xp, sl, y0_map[sk])
++        rows.append(_slopes_to_points(xp, sl, y0_map[key]))
+ 
+-    return _dict_to_array(computed, entity_dim)
++    data = _pad_ragged(rows)
++    return DataArray(
++        data,
++        dims=[entity_dim, BREAKPOINT_DIM],
++        coords={
++            entity_dim: slopes_arr.coords[entity_dim].values,
++            BREAKPOINT_DIM: np.arange(data.shape[1]),
++        },
++    )
+ 
+ 
+ # ---------------------------------------------------------------------------
+diff --git a/test/test_piecewise_constraints.py b/test/test_piecewise_constraints.py
+index 6d02d8e..c7eef87 100644
+--- a/test/test_piecewise_constraints.py
++++ b/test/test_piecewise_constraints.py
+@@ -3250,3 +3250,27 @@ class TestFullyMaskedEntity:
+         m.add_objective(-x.sum())
+         m.solve("highs", reformulate_sos=True)
+         np.testing.assert_allclose(m.solution["x"].values, [10, 10])
++
++
++class TestSlopesEntityCoords:
++    """Slopes preserves non-string entity coordinate dtypes (e.g. integers)."""
++
++    @pytest.mark.skipif("highs" not in licensed_solvers, reason="HiGHS not installed")
++    def test_slopes_with_integer_entity_coords(self) -> None:
++        from linopy import Slopes
++
++        m = Model()
++        idx = pd.Index([1, 2], name="unit")
++        x = m.add_variables(lower=0, upper=10, coords=[idx], name="x")
++        y = m.add_variables(lower=0, upper=100, coords=[idx], name="y")
++        xp = breakpoints(pd.DataFrame([[0, 5, 10], [0, 4, 10]], index=idx), dim="unit")
++        sl = Slopes(
++            pd.DataFrame([[1, 2], [2, 3]], index=idx),
++            y0={1: 0.0, 2: 1.0},
++            dim="unit",
++        )
++        m.add_piecewise_formulation((x, xp), (y, sl))
++        m.add_constraints(x == pd.Series([5.0, 4.0], index=idx), name="pin_x")
++        m.add_objective(y.sum())
++        m.solve("highs", output_flag=False)
++        np.testing.assert_allclose(y.solution.values, [5.0, 9.0])

@@ -1,0 +1,88 @@
+diff --git a/powersimdata/design/generation/curtailment.py b/powersimdata/design/generation/curtailment.py
+index 871d34d..d8e815a 100644
+--- a/powersimdata/design/generation/curtailment.py
++++ b/powersimdata/design/generation/curtailment.py
+@@ -124,6 +124,8 @@ def temporal_curtailment(
+     # Finally, compare this summed firm generation against summed curtailable generation
+     total_curtailable = summed_profiles[list(curtailable)].sum(axis=1)
+     net_demand = summed_demand - firm_generation
+-    curtailable_max_gen = pd.concat([net_demand, total_curtailable], axis=1).min(axis=1)
++    curtailable_max_gen = (
++        pd.concat([net_demand, total_curtailable], axis=1).min(axis=1).clip(lower=0)
++    )
+     curtailment_fraction = 1 - curtailable_max_gen.sum() / total_curtailable.sum()
+     return curtailment_fraction
+diff --git a/powersimdata/design/generation/tests/test_curtailment.py b/powersimdata/design/generation/tests/test_curtailment.py
+index 2e21fbd..74c85af 100644
+--- a/powersimdata/design/generation/tests/test_curtailment.py
++++ b/powersimdata/design/generation/tests/test_curtailment.py
+@@ -55,32 +55,32 @@ def test_temporal_curtailment(mock_scenario):
+     curtailment = temporal_curtailment(
+         mock_scenario, pmin_by_type={"hydro": None, "ng": None}
+     )
+-    assert curtailment == pytest.approx(0.4)
++    assert curtailment == pytest.approx(0.38723404)
+     curtailment = temporal_curtailment(mock_scenario, pmin_by_id={10: None})
+-    assert curtailment == pytest.approx(0.4)
++    assert curtailment == pytest.approx(0.38723404)
+ 
+     # Testing that we can change replace the Pmin with relative-to-Pmax values
+     curtailment = temporal_curtailment(mock_scenario, pmin_by_id={5: 1})
+     assert curtailment == pytest.approx(0.35531915)
+     curtailment = temporal_curtailment(mock_scenario, pmin_by_id={11: 1})
+-    assert curtailment == pytest.approx(0.37446809)
++    assert curtailment == pytest.approx(0.37021277)
+     curtailment = temporal_curtailment(mock_scenario, pmin_by_id={5: 1, 11: 1})
+-    assert curtailment == pytest.approx(0.39361702)
++    assert curtailment == pytest.approx(0.38297872)
+     curtailment = temporal_curtailment(
+         mock_scenario, pmin_by_type={"hydro": None, "nuclear": 1}
+     )
+-    assert curtailment == pytest.approx(0.39361702)
++    assert curtailment == pytest.approx(0.38297872)
+     curtailment = temporal_curtailment(mock_scenario, pmin_by_id={5: 1, 11: 0.99})
+-    assert curtailment == pytest.approx(0.38595744)
++    assert curtailment == pytest.approx(0.37787234)
+     curtailment = temporal_curtailment(
+         mock_scenario, pmin_by_type={"hydro": None, "nuclear": 0.98}
+     )
+-    assert curtailment == pytest.approx(0.37063830)
++    assert curtailment == pytest.approx(0.36765957)
+     # Testing that we can override by-type with by-id
+     curtailment = temporal_curtailment(
+         mock_scenario, pmin_by_type={"hydro": None, "nuclear": 1}, pmin_by_id={11: 0.99}
+     )
+-    assert curtailment == pytest.approx(0.38595744)
++    assert curtailment == pytest.approx(0.37787234)
+ 
+     # Testing that we can relax the Pmin of a profile resource by type
+     assert temporal_curtailment(mock_scenario, pmin_by_type={"hydro": 0}) == 0
+diff --git a/powersimdata/design/generation/tests/test_curtailment_clip.py b/powersimdata/design/generation/tests/test_curtailment_clip.py
+new file mode 100644
+index 0000000..f0c5c64
+--- /dev/null
++++ b/powersimdata/design/generation/tests/test_curtailment_clip.py
+@@ -0,0 +1,23 @@
++import pandas as pd
++import pytest
++
++from powersimdata.design.generation.curtailment import temporal_curtailment
++from powersimdata.tests.mock_scenario import MockScenario
++
++
++def test_temporal_curtailment_capped_at_one_when_firm_exceeds_demand():
++    mock_plant = {
++        "plant_id": [0, 1, 2],
++        "type": ["nuclear", "wind", "solar"],
++        "Pmax": [100, 50, 50],
++        "Pmin": [100, 0, 0],
++    }
++    scenario = MockScenario(
++        grid_attrs={"plant": mock_plant},
++        demand=pd.DataFrame({1: [50.0, 120.0]}),
++        wind=pd.DataFrame({1: [20.0, 20.0]}),
++        solar=pd.DataFrame({2: [10.0, 10.0]}),
++    )
++    assert temporal_curtailment(scenario, pmin_by_type={"nuclear": 1.0}) == pytest.approx(
++        2.0 / 3.0
++    )

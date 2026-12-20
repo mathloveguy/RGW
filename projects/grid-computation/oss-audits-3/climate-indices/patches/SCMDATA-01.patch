@@ -1,0 +1,32 @@
+diff --git a/src/scmdata/ops.py b/src/scmdata/ops.py
+index 5263eea..a9f9513 100644
+--- a/src/scmdata/ops.py
++++ b/src/scmdata/ops.py
+@@ -939,7 +939,7 @@ def _convert_linear_regression_raw_to_pdf(raw, key_to_keep, unit):
+         }
+         if unit is None:
+             transformed[key_to_keep] = r[key_to_keep].magnitude
+-            transformed["unit"] = str(r["gradient"].units)
++            transformed["unit"] = str(r[key_to_keep].units)
+         else:
+             transformed[key_to_keep] = r[key_to_keep].to(unit).magnitude
+             transformed["unit"] = unit
+diff --git a/tests/unit/test_ops.py b/tests/unit/test_ops.py
+index 855010d..877f841 100644
+--- a/tests/unit/test_ops.py
++++ b/tests/unit/test_ops.py
+@@ -1016,10 +1016,10 @@ def test_linear_regression_intercept(unit, exp_values):
+         unit
+         if unit is not None
+         else [
+-            "CO2 * megametric_ton / second",
+-            "CO2 * megametric_ton / second",
+-            "CO2 * megametric_ton / second",
+-            "gigatC / second",
++            "CO2 * megametric_ton",
++            "CO2 * megametric_ton",
++            "CO2 * megametric_ton",
++            "gigatC",
+         ]
+     )
+ 

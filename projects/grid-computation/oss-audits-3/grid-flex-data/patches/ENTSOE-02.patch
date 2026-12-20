@@ -1,0 +1,47 @@
+diff --git a/entsoe/parsers.py b/entsoe/parsers.py
+index c03b1a1..165c1f6 100644
+--- a/entsoe/parsers.py
++++ b/entsoe/parsers.py
+@@ -421,7 +421,9 @@ def _parse_aggregated_bids_timeseries(soup):
+     
+     points = period.find_all('point')
+     
+-    for dt, point in zip(tx, points):
++    for point in points:
++        position = int(point.find('position').text.replace(',', ''))
++        dt = tx[position - 1]
+         df.loc[dt, 'Offered'] = float(point.find('quantity').text)
+         activated = point.find('secondaryquantity')
+         if activated is not None:
+diff --git a/tests/test_aggregated_bids_offline.py b/tests/test_aggregated_bids_offline.py
+new file mode 100644
+index 0000000..176a98c
+--- /dev/null
++++ b/tests/test_aggregated_bids_offline.py
+@@ -0,0 +1,26 @@
++import pandas as pd
++
++from entsoe.parsers import parse_aggregated_bids
++
++XML_SPARSE_BIDS = """
++<ReserveBid_MarketDocument>
++  <TimeSeries>
++    <mRID>1</mRID>
++    <flowDirection.direction>A01</flowDirection.direction>
++    <Period>
++      <timeInterval><start>2025-01-01T00:00Z</start><end>2025-01-01T03:00Z</end></timeInterval>
++      <resolution>PT60M</resolution>
++      <Point><position>1</position><quantity>100</quantity></Point>
++      <Point><position>3</position><quantity>300</quantity></Point>
++    </Period>
++  </TimeSeries>
++</ReserveBid_MarketDocument>
++"""
++
++
++def test_parse_aggregated_bids_uses_point_position():
++    df = parse_aggregated_bids(XML_SPARSE_BIDS)
++    offered = df[("Up", 1, "Offered")]
++    assert offered.loc[pd.Timestamp("2025-01-01T00:00Z")] == 100.0
++    assert pd.isna(offered.loc[pd.Timestamp("2025-01-01T01:00Z")])
++    assert offered.loc[pd.Timestamp("2025-01-01T02:00Z")] == 300.0

@@ -1,0 +1,33 @@
+diff --git a/nomenclature/codelist.py b/nomenclature/codelist.py
+index 09407fb..4facb4e 100644
+--- a/nomenclature/codelist.py
++++ b/nomenclature/codelist.py
+@@ -637,6 +637,8 @@ class CodeList(BaseModel):
+                     return code_value == filter_value
+                 # If str, escape all special characters except "*" and use a regex
+                 if isinstance(filter_value, str):
++                    if code_value is None:
++                        return False
+                     pattern = re.compile(escape_regexp(filter_value) + "$")
+                     return re.match(pattern, code_value) is not None
+                 # If list, recursive
+diff --git a/tests/test_codelist.py b/tests/test_codelist.py
+index 0287c0f..0457441 100644
+--- a/tests/test_codelist.py
++++ b/tests/test_codelist.py
+@@ -832,3 +832,15 @@ def test_codelist_sort_invalid_order():
+ 
+     with raises(ValueError, match="Invalid sort order: descending"):
+         codelist.to_pandas(sort="descending")
++
++
++def test_filter_codes_string_filter_skips_none_values():
++    """String filters must return False instead of raising TypeError when an attribute is None."""
++    from nomenclature.code import VariableCode
++
++    codes = [
++        VariableCode(name="A", unit="EJ/yr", description="hello"),
++        VariableCode(name="B", unit="EJ/yr"),
++    ]
++    matched = CodeList.filter_codes(codes, include={"description": "hello"})
++    assert [c.name for c in matched] == ["A"]

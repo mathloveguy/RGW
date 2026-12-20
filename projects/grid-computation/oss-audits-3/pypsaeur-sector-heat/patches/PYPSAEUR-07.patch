@@ -1,0 +1,111 @@
+diff --git a/scripts/build_surface_water_heat_potentials/build_sea_water_heat_potential.py b/scripts/build_surface_water_heat_potentials/build_sea_water_heat_potential.py
+index 45aae27..e6f49a3 100644
+--- a/scripts/build_surface_water_heat_potentials/build_sea_water_heat_potential.py
++++ b/scripts/build_surface_water_heat_potentials/build_sea_water_heat_potential.py
+@@ -211,7 +211,10 @@ if __name__ == "__main__":
+     # Load onshore regions (countries/NUTS regions) for sea water analysis
+     onshore_regions = gpd.read_file(snakemake.input["onshore_regions"])
+     onshore_regions.set_index("name", inplace=True)  # Use region name as index
+-    onshore_regions.set_crs("EPSG:4326", inplace=True)  # Ensure WGS84 CRS
++    if onshore_regions.crs is None:
++        onshore_regions = onshore_regions.set_crs("EPSG:4326")
++    else:
++        onshore_regions = onshore_regions.to_crs("EPSG:4326")
+ 
+     # Load and preprocess district heating areas
+     # These define where sea water heat pumps could be connected
+diff --git a/test/test_build_sea_water_heat_potential.py b/test/test_build_sea_water_heat_potential.py
+new file mode 100644
+index 0000000..e13f6a3
+--- /dev/null
++++ b/test/test_build_sea_water_heat_potential.py
+@@ -0,0 +1,89 @@
++# SPDX-FileCopyrightText: Contributors to PyPSA-Eur <https://github.com/pypsa/pypsa-eur>
++#
++# SPDX-License-Identifier: MIT
++"""Tests for onshore region CRS handling in build_sea_water_heat_potential."""
++
++import runpy
++import sys
++import types
++from pathlib import Path
++
++import geopandas as gpd
++import pandas as pd
++import pytest
++from shapely.geometry import box
++
++
++@pytest.mark.parametrize("input_crs", ["EPSG:3035", None])
++def test_onshore_regions_normalized_to_epsg4326(monkeypatch, input_crs):
++    helpers = types.ModuleType("_helpers")
++    helpers.configure_logging = lambda *_a, **_kw: None
++    helpers.get_snapshots = lambda *_a, **_kw: pd.date_range(
++        "2020-01-01", periods=2, freq="h"
++    )
++    helpers.set_scenario_config = lambda *_a, **_kw: None
++    monkeypatch.setitem(sys.modules, "_helpers", helpers)
++
++    approx = types.ModuleType("approximators.sea_water_heat_approximator")
++    approx.SeaWaterHeatApproximator = object
++    monkeypatch.setitem(sys.modules, "approximators.sea_water_heat_approximator", approx)
++
++    regions = gpd.GeoDataFrame(
++        {"name": ["DE0 0"]},
++        geometry=[box(4_000_000, 3_000_000, 4_100_000, 3_100_000)],
++        crs=input_crs,
++    )
++    seen = {"calls": 0, "crs": None}
++
++    class _StopAfterRegions(RuntimeError):
++        pass
++
++    def _fake_read_file(_path, *_a, **_kw):
++        seen["calls"] += 1
++        if seen["calls"] == 1:
++            return regions.copy()
++        raise _StopAfterRegions()
++
++    orig_to_crs = gpd.GeoDataFrame.to_crs
++    orig_set_crs = gpd.GeoDataFrame.set_crs
++
++    def _spy_to_crs(self, crs=None, epsg=None, inplace=False):
++        out = orig_to_crs(self, crs=crs, epsg=epsg, inplace=inplace)
++        if seen["calls"] == 1:
++            seen["crs"] = str((self if inplace else out).crs)
++        return out
++
++    def _spy_set_crs(self, crs=None, epsg=None, inplace=False, allow_override=False):
++        out = orig_set_crs(
++            self, crs=crs, epsg=epsg, inplace=inplace, allow_override=allow_override
++        )
++        if seen["calls"] == 1:
++            seen["crs"] = str((self if inplace else out).crs)
++        return out
++
++    monkeypatch.setattr(gpd, "read_file", _fake_read_file)
++    monkeypatch.setattr(gpd.GeoDataFrame, "to_crs", _spy_to_crs)
++    monkeypatch.setattr(gpd.GeoDataFrame, "set_crs", _spy_set_crs)
++
++    snakemake = types.SimpleNamespace(
++        params=types.SimpleNamespace(
++            snapshots=None, drop_leap_day=False, dh_area_buffer=1000
++        ),
++        input={"onshore_regions": "regions.geojson", "dh_areas": "dh.geojson"},
++        output={
++            "sea_water_heat_temperatures": "out.nc",
++            "sea_water_heat_temporal_aggregate": "agg.nc",
++        },
++    )
++    script = (
++        Path(__file__).resolve().parents[1]
++        / "scripts"
++        / "build_surface_water_heat_potentials"
++        / "build_sea_water_heat_potential.py"
++    )
++    with pytest.raises(_StopAfterRegions):
++        runpy.run_path(
++            str(script), init_globals={"snakemake": snakemake}, run_name="__main__"
++        )
++
++    assert seen["crs"] == "EPSG:4326"

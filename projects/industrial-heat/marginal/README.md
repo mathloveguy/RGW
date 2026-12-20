@@ -434,6 +434,38 @@ ln -s /tmp/cambium /tmp/obs/cambium && (cd /tmp/obs && python3 "$OLDPWD/projects
 
 The fetch script uses the endpoint and parameters that [REopt.jl](https://github.com/NatLabRockies/REopt.jl/blob/master/src/core/electric_utility.jl) uses for Cambium, without smoothing. Each region is selected by one representative city coordinate.
 
+## Wave 1–9 Expansion Index (2025 / Multi-Year, 13 Native Currencies)
+
+Extending the 6-grid foundation above (`README.md`, [`ERCOT.md`](ERCOT.md), [`DE_STROMNEV.md`](DE_STROMNEV.md), [`SPAIN_61TD.md`](SPAIN_61TD.md), [`AU_NEM.md`](AU_NEM.md), [`PROCESS_REALISM.md`](PROCESS_REALISM.md), and [`SYNTHESIS.md`](SYNTHESIS.md)) to **24 unique market groups** (`+ SWPP` `EIA-930` context only; zero PJM Data Miner data) across **13 strictly native currencies** (`USD, CAD, EUR, GBP, DKK, PLN, SEK, NOK, CHF, CZK, HUF, AUD, JPY` — zero FX pooling). All 25 expansion reports below are AI-check modeled LP/MILP simulations verified independently via `heat-verifier` (no metered site bills, vendor quotes, human expert review, adoption forecasts, or realized emissions). Run `python3 -B projects/industrial-heat/marginal/p5_inventory_check.py` to check `py_compile`, links, epistemic caveats, PJM exclusions, stale strings, and needles across all 32 reports.
+
+| Report | Script | Cur | Focus & verified headline | Status |
+|---|---|---|---|---|
+| [`FRANCE_TURPE.md`](FRANCE_TURPE.md) | [`fr_dispatch.py`](fr_dispatch.py) | `EUR` | `FR`: `CurtNL −28.6% to −30.5%`; `accise €23.71/MWh` wipes `92%` of `≤ €0` visibility | Verified |
+| [`JAPAN_JEPX.md`](JAPAN_JEPX.md) | [`jp_dispatch.py`](jp_dispatch.py) | `JPY` | `JP` ×6: `Kyushu` `0.979 TWh` curt (`+2.20%` `dNL`); `100%` 12-mo ratchet; `Shikoku` all-metric trap | Verified |
+| [`PL_DK.md`](PL_DK.md) | [`pl_dk_dispatch.py`](pl_dk_dispatch.py) | `PLN`, `DKK` | `PL` (`VIC1`-analog trap, `1,377.5 GWh` curt) & `DK1` (`94.4%` `≤ 0` imports DE `+1,588 MW`) | Verified |
+| [`NL_IT.md`](NL_IT.md) | [`nl_it_dispatch.py`](nl_it_dispatch.py) | `EUR` | `NL` (`ATR85` hybrid; `zakelijk €3.21/MWh`) & `IT-North` (`MTA3` deadlock, `€0` saved) | Verified |
+| [`US_SPP_NYISO.md`](US_SPP_NYISO.md) | [`us_spp_nyiso.py`](us_spp_nyiso.py) | `USD` | `MISO` (`MDU 10.21% ≤$0`, `Xcel −82.1%`), `NYISO` (`ConEd −92.4%`), `Ameren DS-3` `12CP`, `SWPP` ctx | Verified |
+| [`NORDIC_CL.md`](NORDIC_CL.md) | [`nordic_cl_dispatch.py`](nordic_cl_dispatch.py) | `SEK`, `NOK`, `EUR` | `SE3` (`1.0–3.4 yr` PB), `NO2` (`1.6–4.7 yr` PB), `BE` (`AvgCI 110.5`, all-metric cut) | Verified |
+| [`CA_ISONE.md`](CA_ISONE.md) | [`ca_isone_dispatch.py`](ca_isone_dispatch.py) | `CAD`, `USD` | `ON IESO` (`5CP` `25.1×–29.6×` cliff; `15.25 → 0.00 ¢/m³` repeal) & `ISO-NE` (`3.2–7.3 yr` PB) | Verified |
+| [`GB_IE_AT.md`](GB_IE_AT.md) | [`gb_ie_at_dispatch.py`](gb_ie_at_dispatch.py) | `GBP`, `EUR`, `CHF` | `GB` (`CCGT 326.2`), `AT` (`NE5→NE3` chasm), `CH` (`CHF 120/t`, domestic `EmpMEF 0`) | Verified |
+| [`MED_CEE.md`](MED_CEE.md) | [`med_cee_dispatch.py`](med_cee_dispatch.py) | `CZK`, `HUF`, `EUR` | `CZ` (`PhysMEF 941.3` traps `WH40`), `HU` (`20.1%` solar), `SI` `AGEN_5blk` (`67%–82% R_ref`) | Verified |
+| [`REAL_LOAD_VFD.md`](REAL_LOAD_VFD.md) | [`real_load_vfd.py`](real_load_vfd.py) | `EUR` | Metered `VEA 2016` (`LF 0.233–0.654`) + `R290`/`R717` VFD curves (`η_L 0.367–0.424`) | Verified |
+| [`EBOILER_STEAM.md`](EBOILER_STEAM.md) | [`eboiler_steam.py`](eboiler_steam.py) | `EUR` | `100–180 °C` steam: `FR` `E-b 2.0/8` beats `HP120w`; `CI_be = 221.8`; `DEA 141` `€3.82/kWh_th` | Verified |
+| [`TARIFF_REVENUE_NEUTRAL.md`](TARIFF_REVENUE_NEUTRAL.md) | [`tariff_revenue_neutral.py`](tariff_revenue_neutral.py) | `EUR` | Naive `top200_nl` collects `0%` (`−100%`) on dual-fuel hybrids; `Basis A Fix50+t200` fixes free-riding | Verified |
+| [`CAUSAL_DISPATCH.md`](CAUSAL_DISPATCH.md) | [`causal_dispatch.py`](causal_dispatch.py) | `EUR`, `USD`, `AUD`, `JPY` | `48 h` MPC rolling loss `≤ 0.2%`; DA/RT forecast error costs `17–35%` of arbitrage | Verified |
+| [`BTM_PV_FLEX.md`](BTM_PV_FLEX.md) | [`btm_pv_flex.py`](btm_pv_flex.py) | `EUR` | BTM rooftop PV (`€80,981/MW_dc-yr`) raises `LCOH` on `4/5` grids; `Fix50+t200` holds `50.0%` | Verified |
+| [`CASCADE_HP_EB.md`](CASCADE_HP_EB.md) | [`cascade_hp_eb.py`](cascade_hp_eb.py) | `EUR` | Split-`T` (`75+130 °C`) `Stack` beats single-tech legacy; `WH40` (`COP_LT=3.80`) `5/5` baseload | Verified |
+| [`GLOBAL_EBOILER_REVNEUT.md`](GLOBAL_EBOILER_REVNEUT.md) | [`global_eboiler_revneut.py`](global_eboiler_revneut.py) | `USD`, `AUD`, `JPY`, `CAD` | `10` non-EU grids: `α=0` `0.0%` on `22/22` hybrids; `E-b` beats `HP120a` `10/10` (`1×`), `9/10` (`1.5×`) | Verified |
+| [`MULTI_YEAR_ROBUSTNESS.md`](MULTI_YEAR_ROBUSTNESS.md) | [`multi_year_2022_2025.py`](multi_year_2022_2025.py) | `EUR` | `2022–2025` (`FR/DE-LU/ES/NL`): static `t−1` `top200` drifts; `32/32` `HP90` `<` gas (`0.9–6.8 yr`) | Verified |
+| [`SMOOTH_SCARCITY_2022_2025.md`](SMOOTH_SCARCITY_2022_2025.md) | [`smooth_scarcity_2022_2025.py`](smooth_scarcity_2022_2025.py) | `EUR` | `Basis A Fix50 + pwl_90` eliminates `€80.6k` rolling cliff & `1,764%` `exp_nl` blow-up | Verified |
+| [`SMOOTH_SCARCITY_GLOBAL.md`](SMOOTH_SCARCITY_GLOBAL.md) | [`smooth_scarcity_global.py`](smooth_scarcity_global.py) | `JPY`, `USD`, `AUD`, `CAD`, `EUR` | `pwl_90` cuts `1hSpk` `172×–351×`; catches `VEA` `24/24` dissipative LP cycling | Verified |
+| [`PROCESS_SHIFT_VS_TES.md`](PROCESS_SHIFT_VS_TES.md) | [`process_shift_vs_tes.py`](process_shift_vs_tes.py) | `EUR`, `USD`, `AUD`, `JPY` | Universal triad (`24/24`): `±4 h` shift (`100%` RTE) `>` `TES` (`95%`) `>` `Li-ion` (`88%`); `64/64` wins | Verified |
+| [`SECTOR_DECARB_MACC.md`](SECTOR_DECARB_MACC.md) | [`sector_decarb_macc.py`](sector_decarb_macc.py) | `EUR`, `DKK`, `PLN`, `SEK` | `9` EU MS × `7` sectors (`299.64 TWh/yr` fossil): `EUR +5.54 Mt` net vs `6.62 Mt` `TRAP` (`DE-LU 93.7%`) | Verified |
+| [`COAL_PHASEOUT_FLIP.md`](COAL_PHASEOUT_FLIP.md) | [`coal_phaseout_flip.py`](coal_phaseout_flip.py) | `EUR`, `USD`, `AUD`, `JPY`, `PLN` | `5` coal-trapped grids: `WH40` `x*=0%` now `5/5`; `AvgCI` mis-times exit `50–100 pp` | Verified |
+| [`NA_APAC_SECTOR_MACC.md`](NA_APAC_SECTOR_MACC.md) | [`na_apac_sector_macc.py`](na_apac_sector_macc.py) | `USD`, `AUD`, `JPY` | `12` grids (`408.06 TWh_th/yr`): `USD −0.34/+16.58`, `AUD −0.02/+4.58`, `JPY −3.86/+1.20`; `8/9` `El>Curt` | Verified |
+| [`EU_ETS2_2027.md`](EU_ETS2_2027.md) | [`eu_ets2_2027.py`](eu_ets2_2027.py) | `EUR` | `6-EUR` `ETS2 €0→€120/t` (fixed `EUA`): `PhysM −78.2%` (`+5.19→+1.13 Mt`), `TRAP +59.2%` | Verified |
+| [`AGEN_5BLK_EU.md`](AGEN_5BLK_EU.md) | [`agen_5blk_eu_test.py`](agen_5blk_eu_test.py) | `EUR`, `PLN`, `DKK` | Enacted `SI AGEN_5blk` vs `Fix50+pwl_90`: `Stat%R 100.0%`, `2022–25 SavRet` collapses (`FR 2.9%`, `NL −24.2%`), `VEA_62 401.4%` | Verified |
+
 ## What would change the answer
 
 - **Observed prices and marginal rates.** The CEMS checks above cover all eight regions with a 2025 increase, and the MISO and NYISO checks cover three of them with observed prices. Still missing are observed PJM prices, which PJM's terms keep out of a public result (below), and a marginal series that includes storage, renewables and flows from beyond the pooled Eastern-time footprint. The Southeast has no organized wholesale market, so a customer there faces a utility tariff such as the Georgia Power one above. Other sources do not qualify as they stand:

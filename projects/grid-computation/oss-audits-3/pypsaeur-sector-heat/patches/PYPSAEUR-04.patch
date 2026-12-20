@@ -1,0 +1,119 @@
+diff --git a/scripts/build_industry_sector_ratios.py b/scripts/build_industry_sector_ratios.py
+index d5203ef..b2d9141 100644
+--- a/scripts/build_industry_sector_ratios.py
++++ b/scripts/build_industry_sector_ratios.py
+@@ -1106,7 +1106,7 @@ def non_ferrous_metals(idees_dir: str, year: int) -> pd.DataFrame:
+ 
+     eff_met = s_ued["Natural gas and biogas"] / s_fec["Natural gas and biogas"]
+     df.loc["methane", sector] += (
+-        s_fec["Alumina production: High-enthalpy heat"] / eff_met
++        s_ued["Alumina production: High-enthalpy heat"] / eff_met
+     )
+ 
+     # Efficiency changes due to electrification
+diff --git a/test/test_build_industry_sector_ratios.py b/test/test_build_industry_sector_ratios.py
+new file mode 100644
+index 0000000..6b23808
+--- /dev/null
++++ b/test/test_build_industry_sector_ratios.py
+@@ -0,0 +1,100 @@
++# SPDX-FileCopyrightText: Contributors to PyPSA-Eur <https://github.com/pypsa/pypsa-eur>
++#
++# SPDX-License-Identifier: MIT
++"""Tests for Alumina high-enthalpy heat conversion in build_industry_sector_ratios."""
++
++import pandas as pd
++import pytest
++
++from scripts import build_industry_sector_ratios as bisr
++
++
++def _synthetic_non_ferrous_idees() -> dict[str, pd.Series]:
++    fec_idx = [f"_pad_fec_{i}" for i in range(160)]
++    ued_idx = [f"_pad_ued_{i}" for i in range(160)]
++    emi_idx = [f"_pad_emi_{i}" for i in range(160)]
++    out_idx = [f"_pad_out_{i}" for i in range(20)]
++
++    fec_idx[3] = ued_idx[3] = "Alumina production"
++    fec_idx[4:9] = ued_idx[4:9] = [
++        "Lighting",
++        "Air compressors",
++        "Motor drives",
++        "Fans and pumps",
++        "Low-enthalpy heat",
++    ]
++    fec_idx[14] = ued_idx[14] = "Alumina production: High-enthalpy heat"
++    fec_idx[15] = ued_idx[15] = "Natural gas and biogas"
++    fec_idx[25] = ued_idx[25] = "Alumina production: Refining"
++    fec_idx[26] = ued_idx[26] = "Electricity"
++
++    fec_idx[32] = ued_idx[32] = emi_idx[32] = "Aluminium - primary production"
++    fec_idx[33:43] = ued_idx[33:43] = [
++        "Lighting",
++        "Air compressors",
++        "Motor drives",
++        "Fans and pumps",
++        "Low-enthalpy heat",
++        "Aluminium electrolysis (smelting)",
++        "Aluminium processing - Electric",
++        "Aluminium processing  (metallurgy e.g. cast house, reheating)",
++        "Aluminium finishing - Electric",
++        "Aluminium finishing",
++    ]
++    emi_idx[33] = "Process emissions"
++
++    fec_idx[70] = ued_idx[70] = "Aluminium - secondary production"
++    fec_idx[71:82] = ued_idx[71:82] = [
++        "Lighting",
++        "Air compressors",
++        "Motor drives",
++        "Fans and pumps",
++        "Low-enthalpy heat",
++        "Secondary aluminium - Electric",
++        "Secondary aluminium (incl. pre-treatment, remelting)",
++        "Aluminium processing - Electric",
++        "Aluminium processing  (metallurgy e.g. cast house, reheating)",
++        "Aluminium finishing - Electric",
++        "Aluminium finishing",
++    ]
++
++    fec_idx[113] = ued_idx[113] = emi_idx[113] = "Other non-ferrous metals"
++    fec_idx[114:125] = ued_idx[114:125] = [
++        "Lighting",
++        "Air compressors",
++        "Motor drives",
++        "Fans and pumps",
++        "Low-enthalpy heat",
++        "Metal production - Electric",
++        "Other Metals: production",
++        "Metal processing - Electric",
++        "Metal processing  (metallurgy e.g. cast house, reheating)",
++        "Metal finishing - Electric",
++        "Metal finishing",
++    ]
++    emi_idx[114] = "Process emissions"
++
++    out_idx[9] = "Alumina production (kt)"
++    out_idx[11] = "Aluminium - primary production"
++    out_idx[12] = "Aluminium - secondary production"
++    out_idx[13] = "Other non-ferrous metals (kt lead eq.)"
++
++    fec = pd.Series(1.0, index=fec_idx)
++    ued = pd.Series(0.8, index=ued_idx)
++    emi = pd.Series(0.0, index=emi_idx)
++    out = pd.Series(1.0, index=out_idx)
++
++    # Final energy 100 toe, useful energy 70 toe -> efficiency 0.70.
++    fec.iloc[14] = fec.iloc[15] = 100.0
++    ued.iloc[14] = ued.iloc[15] = 70.0
++    out.iloc[9] = bisr.toe_to_MWh
++
++    return {"fec": fec, "ued": ued, "emi": emi, "out": out}
++
++
++def test_alumina_high_enthalpy_uses_useful_energy(monkeypatch):
++    monkeypatch.setattr(
++        bisr, "load_idees_data", lambda *_a, **_kw: _synthetic_non_ferrous_idees()
++    )
++    df = bisr.non_ferrous_metals("unused", 2021)
++    assert df.loc["methane", "Alumina production"] == pytest.approx(100.0)

@@ -1,0 +1,103 @@
+diff --git a/src/oemof/solph/components/_generic_storage.py b/src/oemof/solph/components/_generic_storage.py
+index eb22ffe..6a4e04d 100644
+--- a/src/oemof/solph/components/_generic_storage.py
++++ b/src/oemof/solph/components/_generic_storage.py
+@@ -1673,14 +1673,23 @@ class GenericInvestmentStorageBlock(ScalarBlock):
+                         break
+ 
+                 k = m.es.tsa_parameters[p]["order"][ii]
+-                t = m.get_timestep_from_tsam_timestep(
+-                    p, k, m.es.tsa_parameters[p]["timesteps"] - 1
++
++                # Calculate inter losses over whole typical period
++                t0 = m.get_timestep_from_tsam_timestep(p, k, 0)
++                losses = math.prod(
++                    (
++                        (1 - n.loss_rate[t0 + s])
++                        ** m.es.tsa_parameters[p]["segments"][(k, s)]
++                        if "segments" in m.es.tsa_parameters[p]
++                        else (1 - n.loss_rate[t0 + s])
++                        ** m.timeincrement[t0 + s]
++                    )
++                    for s in range(m.es.tsa_parameters[p]["timesteps"])
+                 )
++
+                 expr = 0
+                 expr += block.inter_storage_content[n, i + 1]
+-                expr += -block.inter_storage_content[n, i] * (
+-                    1 - n.loss_rate[t]
+-                ) ** (m.timeincrement[t] * m.es.tsa_parameters[p]["timesteps"])
++                expr += -block.inter_storage_content[n, i] * losses
+                 expr += -self.intra_storage_delta[
+                     n, p, k, m.es.tsa_parameters[p]["timesteps"]
+                 ]
+diff --git a/tests/test_scripts/test_solph/test_tsam/test_storage_invest_tsam_segments.py b/tests/test_scripts/test_solph/test_tsam/test_storage_invest_tsam_segments.py
+new file mode 100644
+index 0000000..798d96c
+--- /dev/null
++++ b/tests/test_scripts/test_solph/test_tsam/test_storage_invest_tsam_segments.py
+@@ -0,0 +1,64 @@
++# SPDX-FileCopyrightText: oemof e.V. and contributors
++#
++# SPDX-License-Identifier: MIT
++
++import math
++
++import pandas as pd
++import pytest
++from oemof.tools.debugging import ExperimentalFeatureWarning
++from pyomo.repn import generate_standard_repn
++
++from oemof import solph
++
++
++def test_investment_storage_inter_balance_respects_segments():
++    tindex = pd.date_range("2022-01-01", periods=4, freq="h")
++    with pytest.warns(ExperimentalFeatureWarning, match="tsa_parameters"):
++        es = solph.EnergySystem(
++            timeindex=tindex,
++            tsa_parameters={
++                "timesteps_per_period": 4,
++                "order": [0, 1],
++                "segments": {(0, 0): 1, (0, 1): 3, (1, 0): 2, (1, 1): 2},
++            },
++            infer_last_interval=True,
++        )
++    bus = solph.Bus(label="el")
++    es.add(bus)
++    es.add(solph.components.Source(label="src", outputs={bus: solph.Flow()}))
++    es.add(
++        solph.components.Sink(
++            label="sink",
++            inputs={bus: solph.Flow(nominal_capacity=1, fix=[1, 0, 1, 0])},
++        )
++    )
++    loss_rates = [0.1, 0.2, 0.05, 0.3]
++    st_inv = solph.components.GenericStorage(
++        label="st_inv",
++        nominal_capacity=solph.Investment(ep_costs=10, maximum=20),
++        loss_rate=loss_rates,
++        inputs={bus: solph.Flow()},
++        outputs={bus: solph.Flow()},
++    )
++    es.add(st_inv)
++    model = solph.Model(es)
++
++    repn0 = generate_standard_repn(
++        model.GenericInvestmentStorageBlock.inter_balance[st_inv, 0].body
++    )
++    coeff0 = -next(
++        c
++        for v, c in zip(repn0.linear_vars, repn0.linear_coefs)
++        if v is model.GenericInvestmentStorageBlock.inter_storage_content[st_inv, 0]
++    )
++    repn1 = generate_standard_repn(
++        model.GenericInvestmentStorageBlock.inter_balance[st_inv, 1].body
++    )
++    coeff1 = -next(
++        c
++        for v, c in zip(repn1.linear_vars, repn1.linear_coefs)
++        if v is model.GenericInvestmentStorageBlock.inter_storage_content[st_inv, 1]
++    )
++    assert math.isclose(coeff0, (1 - 0.1) ** 1 * (1 - 0.2) ** 3, rel_tol=1e-9)
++    assert math.isclose(coeff1, (1 - 0.05) ** 2 * (1 - 0.3) ** 2, rel_tol=1e-9)

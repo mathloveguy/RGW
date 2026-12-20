@@ -1,0 +1,46 @@
+diff --git a/rdtools/soiling.py b/rdtools/soiling.py
+index 9a49ed9..bf46f81 100644
+--- a/rdtools/soiling.py
++++ b/rdtools/soiling.py
+@@ -1770,7 +1770,7 @@ class CODSAnalysis():
+             self.residual_shift = results[np.argmax(weights)]['residual_shift']
+             YOY = RdToolsDeg.degradation_year_on_year(pi)
+             self.degradation = [YOY[0], YOY[1][0], YOY[1][1]]
+-            self.soiling_loss = [0, 0, (1 - result_df.soiling_ratio).mean()]
++            self.soiling_loss = [0, 0, (1 - result_df.soiling_ratio).mean() * 100]
+             self.small_soiling_signal = True
+             self.errors = (
+                 'Soiling signal is small relative to the noise. '
+diff --git a/rdtools/test/soiling_cods_test.py b/rdtools/test/soiling_cods_test.py
+index 62046fd..88fe815 100644
+--- a/rdtools/test/soiling_cods_test.py
++++ b/rdtools/test/soiling_cods_test.py
+@@ -133,6 +133,28 @@ def test_soiling_cods_small_signal(cods_normalized_daily_small_soiling):
+         soiling.soiling_cods(cods_normalized_daily_small_soiling, reps=reps)
+ 
+ 
++def test_soiling_cods_small_signal_percent_units(cods_normalized_daily_small_soiling):
++    '''Verify small-signal upper soiling-loss bound is reported in percent.'''
++    reps = 16
++    np.random.seed(1977)
++    warn_small_signal = (
++        'Soiling signal is small relative to the noise. '
++        'Iterative decomposition not possible. '
++        'Degradation found by RdTools YoY.')
++
++    with pytest.warns(UserWarning, match=warn_small_signal):
++        _, sr_ci, _, _, res_df = soiling.soiling_cods(
++            cods_normalized_daily_small_soiling, reps=reps
++        )
++    cods = soiling.CODSAnalysis(cods_normalized_daily_small_soiling)
++    np.random.seed(1977)
++    with pytest.warns(UserWarning, match=warn_small_signal):
++        result_df, _, soiling_loss = cods.run_bootstrap(reps=reps)
++    expected_pct = (1 - result_df.soiling_ratio).mean() * 100
++    assert np.isclose(soiling_loss[2], expected_pct)
++    assert np.isclose(sr_ci[1], 1 - (1 - res_df.soiling_ratio).mean())
++
++
+ def test_Kalman_filter_for_SR(cods_normalized_daily):
+     '''Test the Kalman Filter method in CODS'''
+     cods = soiling.CODSAnalysis(cods_normalized_daily)

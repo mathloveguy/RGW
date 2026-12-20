@@ -1,0 +1,59 @@
+diff --git a/src/fair/io/fill_from.py b/src/fair/io/fill_from.py
+index 3a66816..df5326e 100644
+--- a/src/fair/io/fill_from.py
++++ b/src/fair/io/fill_from.py
+@@ -251,9 +251,9 @@ def fill_from_rcmip(self):
+     species_to_rcmip["CO2 AFOLU"] = "CO2|MAGICC AFOLU"
+     species_to_rcmip["NOx aviation"] = "NOx|MAGICC Fossil and Industrial|Aircraft"
+     species_to_rcmip["Aerosol-radiation interactions"] = (
+-        "Aerosols-radiation interactions"
++        "Aerosols-radiation Interactions"
+     )
+-    species_to_rcmip["Aerosol-cloud interactions"] = "Aerosols-radiation interactions"
++    species_to_rcmip["Aerosol-cloud interactions"] = "Aerosols-cloud Interactions"
+     species_to_rcmip["Contrails"] = "Contrails and Contrail-induced Cirrus"
+     species_to_rcmip["Light absorbing particles on snow and ice"] = "BC on Snow"
+     species_to_rcmip["Stratospheric water vapour"] = "CH4 Oxidation Stratospheric H2O"
+diff --git a/tests/unit_tests/io/fill_from_test.py b/tests/unit_tests/io/fill_from_test.py
+index 955b09c..c0d63c6 100644
+--- a/tests/unit_tests/io/fill_from_test.py
++++ b/tests/unit_tests/io/fill_from_test.py
+@@ -258,3 +258,38 @@ def test_fill_from_rcmip_missing_forcing_data():
+     fair_obj.allocate()
+     with pytest.raises(MissingDataError):
+         fair_obj.fill_from_rcmip()
++
++
++def test_fill_from_rcmip_aerosol_forcing():
++    fair_obj = FAIR()
++    fair_obj.define_time(1750, 2020, 1)
++    fair_obj.define_scenarios(["ssp245"])
++    fair_obj.define_configs(["high"])
++    species = ["Aerosol-radiation interactions", "Aerosol-cloud interactions"]
++    properties = {
++        "Aerosol-radiation interactions": {
++            "type": "ari",
++            "input_mode": "forcing",
++            "greenhouse_gas": False,
++            "aerosol_chemistry_from_emissions": False,
++            "aerosol_chemistry_from_concentration": False,
++        },
++        "Aerosol-cloud interactions": {
++            "type": "aci",
++            "input_mode": "forcing",
++            "greenhouse_gas": False,
++            "aerosol_chemistry_from_emissions": False,
++            "aerosol_chemistry_from_concentration": False,
++        },
++    }
++    fair_obj.define_species(species, properties)
++    fair_obj.allocate()
++    fair_obj.fill_from_rcmip()
++    ari_2020 = float(
++        fair_obj.forcing.sel(timebounds=2020, specie="Aerosol-radiation interactions").item()
++    )
++    aci_2020 = float(
++        fair_obj.forcing.sel(timebounds=2020, specie="Aerosol-cloud interactions").item()
++    )
++    assert np.isfinite(ari_2020) and np.isfinite(aci_2020)
++    assert ari_2020 != aci_2020

@@ -1,0 +1,46 @@
+diff --git a/src/otoole/write_strategies.py b/src/otoole/write_strategies.py
+index 921497a..cc9ab11 100644
+--- a/src/otoole/write_strategies.py
++++ b/src/otoole/write_strategies.py
+@@ -72,7 +72,7 @@ class WriteExcel(WriteStrategy):
+         pd.DataFrame
+         """
+ 
+-        indices = self.user_config[parameter_name]["indices"]
++        indices = self.user_config[parameter_name]["indices"].copy()
+ 
+         if "input_data" not in kwargs:
+             logger.debug(f"Can not pivot excel template for {parameter_name}")
+diff --git a/tests/test_write_excel_no_config_mutate.py b/tests/test_write_excel_no_config_mutate.py
+new file mode 100644
+index 0000000..e9be1e6
+--- /dev/null
++++ b/tests/test_write_excel_no_config_mutate.py
+@@ -0,0 +1,27 @@
++import pandas as pd
++
++from otoole.write_strategies import WriteExcel
++
++
++def test_form_parameter_template_does_not_mutate_user_config():
++    cfg = {
++        "REGION": {"type": "set", "dtype": "str"},
++        "TECHNOLOGY": {"type": "set", "dtype": "str"},
++        "YEAR": {"type": "set", "dtype": "int"},
++        "CapitalCost": {
++            "type": "param",
++            "indices": ["REGION", "TECHNOLOGY", "YEAR"],
++            "dtype": "float",
++        },
++        "OperationalLife": {
++            "type": "param",
++            "indices": ["REGION", "TECHNOLOGY"],
++            "dtype": "float",
++        },
++    }
++    writer = WriteExcel(user_config=cfg)
++    inp = {"YEAR": pd.DataFrame({"VALUE": [2020, 2021]})}
++    writer._form_parameter_template("CapitalCost", input_data=inp)
++    writer._form_parameter_template("OperationalLife", input_data=inp)
++    assert cfg["CapitalCost"]["indices"] == ["REGION", "TECHNOLOGY", "YEAR"]
++    assert cfg["OperationalLife"]["indices"] == ["REGION", "TECHNOLOGY"]

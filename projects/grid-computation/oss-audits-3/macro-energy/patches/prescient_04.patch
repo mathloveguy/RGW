@@ -1,0 +1,92 @@
+diff --git a/prescient/engine/egret/data_extractors.py b/prescient/engine/egret/data_extractors.py
+index 92a80aa..02e3545 100644
+--- a/prescient/engine/egret/data_extractors.py
++++ b/prescient/engine/egret/data_extractors.py
+@@ -340,20 +340,20 @@ class ScedDataExtractor(BaseScedExtractor):
+ 
+     @staticmethod
+     def get_storage_input_dispatch_level(sced: OperationsModel, storage: S) -> float:
+-        return sced.data['elements']['storage'][s]['p_charge']['values'][0]
++        return sced.data['elements']['storage'][storage]['p_charge']['values'][0]
+ 
+     @staticmethod
+     def get_storage_output_dispatch_level(sced: OperationsModel, storage: S) -> float:
+-        return sced.data['elements']['storage'][s]['p_discharge']['values'][0]
++        return sced.data['elements']['storage'][storage]['p_discharge']['values'][0]
+ 
+     @staticmethod
+     def get_storage_soc_dispatch_level(sced: OperationsModel, storage: S) -> float:
+-        return sced.data['elements']['storage'][s]['state_of_charge']['values'][0]
++        return sced.data['elements']['storage'][storage]['state_of_charge']['values'][0]
+ 
+     @staticmethod
+     def get_storage_type(sced: OperationsModel, storage: S) -> str:
+-        if 'fuel' in sced.data['elements']['storage'][s]:
+-            return sced.data['elements']['storage'][s]['fuel']
++        if 'fuel' in sced.data['elements']['storage'][storage]:
++            return sced.data['elements']['storage'][storage]['fuel']
+         return 'Other'
+ 
+     @staticmethod
+diff --git a/prescient/stats/tests/test_storage_extractors.py b/prescient/stats/tests/test_storage_extractors.py
+new file mode 100644
+index 0000000..59ac556
+--- /dev/null
++++ b/prescient/stats/tests/test_storage_extractors.py
+@@ -0,0 +1,56 @@
++import importlib.util
++import sys
++import types
++from pathlib import Path
++
++import pytest
++
++
++def _load_extractor():
++    root = Path(__file__).resolve().parents[3]
++    for name in [
++        "egret", "egret.model_library", "egret.model_library.transmission",
++        "egret.model_library.transmission.tx_utils",
++        "prescient", "prescient.engine", "prescient.engine.egret", "prescient.util",
++    ]:
++        if name not in sys.modules:
++            m = types.ModuleType(name)
++            m.__path__ = []
++            sys.modules[name] = m
++    sys.modules["egret.model_library.transmission.tx_utils"].ancillary_services = [
++        "spinning_reserve"
++    ]
++    for mod_name, rel in [
++        ("prescient.util.math_utils", "prescient/util/math_utils.py"),
++        ("prescient.engine.data_extractors", "prescient/engine/data_extractors.py"),
++        ("prescient.engine.egret.data_extractors", "prescient/engine/egret/data_extractors.py"),
++    ]:
++        spec = importlib.util.spec_from_file_location(mod_name, root / rel)
++        m = importlib.util.module_from_spec(spec)
++        sys.modules[mod_name] = m
++        spec.loader.exec_module(m)
++    return sys.modules["prescient.engine.egret.data_extractors"].ScedDataExtractor
++
++
++def test_storage_extractors_use_storage_parameter():
++    Extractor = _load_extractor()
++
++    class _FakeSced:
++        data = {
++            "elements": {
++                "storage": {
++                    "bat1": {
++                        "p_charge": {"values": [5.0]},
++                        "p_discharge": {"values": [2.0]},
++                        "state_of_charge": {"values": [12.5]},
++                        "fuel": "battery",
++                    }
++                }
++            }
++        }
++
++    sced = _FakeSced()
++    assert Extractor.get_storage_input_dispatch_level(sced, "bat1") == pytest.approx(5.0)
++    assert Extractor.get_storage_output_dispatch_level(sced, "bat1") == pytest.approx(2.0)
++    assert Extractor.get_storage_soc_dispatch_level(sced, "bat1") == pytest.approx(12.5)
++    assert Extractor.get_storage_type(sced, "bat1") == "battery"

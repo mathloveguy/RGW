@@ -1,0 +1,157 @@
+diff --git a/temoa/extensions/modeling_to_generate_alternatives/mga_sequencer.py b/temoa/extensions/modeling_to_generate_alternatives/mga_sequencer.py
+index ebdfae2..30d0553 100644
+--- a/temoa/extensions/modeling_to_generate_alternatives/mga_sequencer.py
++++ b/temoa/extensions/modeling_to_generate_alternatives/mga_sequencer.py
+@@ -32,7 +32,6 @@ from pyomo.opt import check_optimal_termination
+ 
+ from temoa._internal.run_actions import build_instance
+ from temoa._internal.table_writer import TableWriter
+-from temoa.components.costs import total_cost_rule
+ from temoa.core.solver_spec import redact_solver_options, resolve_solver_options
+ from temoa.data_io.hybrid_loader import HybridLoader
+ from temoa.extensions.modeling_to_generate_alternatives.manager_factory import get_manager
+@@ -205,8 +204,8 @@ class MgaSequencer:
+         tot_cost = pyo.value(instance.total_cost)
+         logger.info('Completed initial solve with total cost:  %0.2f', tot_cost)
+         logger.info('Relaxing cost by fraction:  %0.3f', self.cost_epsilon)
+-        # get hook on the expression generator for total cost...
+-        cost_expression = total_cost_rule(instance)
++        # Capture the built objective expression so BuildAction-appended extension costs stay capped.
++        cost_expression = instance.total_cost.expr
+         instance.cost_cap = pyo.Constraint(
+             expr=cost_expression <= (1 + self.cost_epsilon) * tot_cost
+         )
+diff --git a/temoa/extensions/single_vector_mga/sv_mga_sequencer.py b/temoa/extensions/single_vector_mga/sv_mga_sequencer.py
+index d0266c3..d3ba520 100644
+--- a/temoa/extensions/single_vector_mga/sv_mga_sequencer.py
++++ b/temoa/extensions/single_vector_mga/sv_mga_sequencer.py
+@@ -16,7 +16,6 @@ from pyomo.opt import check_optimal_termination
+ 
+ from temoa._internal.run_actions import build_instance, handle_results, save_lp, solve_instance
+ from temoa._internal.table_writer import TableWriter
+-from temoa.components.costs import total_cost_rule
+ from temoa.core.config import TemoaConfig
+ from temoa.core.model import TemoaModel
+ from temoa.core.solver_spec import resolve_solver_options
+@@ -116,8 +115,8 @@ class SvMgaSequencer:
+         tot_cost = value(instance.total_cost)
+         logger.info('Completed initial solve with total cost:  %0.2f', tot_cost)
+         logger.info('Relaxing cost by fraction:  %0.3f', self.cost_epsilon)
+-        # get hook on the expression generator for total cost...
+-        cost_expression = total_cost_rule(instance)
++        # Capture the built objective expression so BuildAction-appended extension costs stay capped.
++        cost_expression = instance.total_cost.expr
+         instance.cost_cap = Constraint(expr=cost_expression <= (1 + self.cost_epsilon) * tot_cost)
+ 
+         # 3b. remove the old objective
+@@ -173,14 +172,14 @@ class SvMgaSequencer:
+             logger.error('The baseline SVMGA solve failed.  Terminating run.')
+             raise RuntimeError('Baseline SVMGA solve failed.  Terminating run.')
+         logger.info(
+-            'Completed secondary solve with total cost:  %0.2f', value(total_cost_rule(instance))
++            'Completed secondary solve with total cost:  %0.2f', value(cost_expression)
+         )
+ 
+         # record the 1-solve in all tables
+         handle_results(instance, results=res, config=self.config, append=True, iteration=1)
+ 
+         if not self.config.silent:
+-            summarize(self.config, tot_cost, value(total_cost_rule(instance)))
++            summarize(self.config, tot_cost, value(cost_expression))
+ 
+     @staticmethod
+     def flow_idxs_from_eac_idx(
+diff --git a/tests/test_mga_cost_cap.py b/tests/test_mga_cost_cap.py
+new file mode 100644
+index 0000000..872d2fb
+--- /dev/null
++++ b/tests/test_mga_cost_cap.py
+@@ -0,0 +1,88 @@
++"""Regression test ensuring MGA and SVMGA cost caps retain extension costs."""
++
++import sqlite3
++from pathlib import Path
++from unittest.mock import patch
++
++import pyomo.environ as pyo
++import pytest
++
++from temoa.core.config import TemoaConfig
++from temoa.extensions.framework import get_known_extension_specs
++from temoa.extensions.modeling_to_generate_alternatives import mga_sequencer
++from temoa.extensions.single_vector_mga import sv_mga_sequencer
++
++SCHEMA_PATH = Path(__file__).resolve().parent.parent / 'temoa' / 'db_schema' / 'temoa_schema_v4.sql'
++TEST_WEEK_SQL = Path(__file__).resolve().parent / 'testing_data' / 'test_week.sql'
++
++
++def test_svmga_and_mga_cost_cap_retain_uc_extension_costs(tmp_path: Path) -> None:
++    """cost_cap must preserve BuildAction-appended costs instead of calling total_cost_rule."""
++    db_path = tmp_path / 'test_week.sqlite'
++    con = sqlite3.connect(db_path)
++    con.execute('PRAGMA foreign_keys = OFF')
++    con.executescript(SCHEMA_PATH.read_text(encoding='utf-8'))
++    con.execute('PRAGMA foreign_keys = OFF')
++    for spec in get_known_extension_specs().values():
++        if spec.schema_sql_path:
++            con.executescript(Path(spec.schema_sql_path).read_text(encoding='utf-8'))
++    con.executescript(TEST_WEEK_SQL.read_text(encoding='utf-8'))
++    con.execute('UPDATE unit_commitment SET linearized = 1')
++    con.commit()
++    con.close()
++
++    toml = tmp_path / 'cfg.toml'
++    toml.write_text(
++        f"""
++scenario = "test_uc_svmga"
++scenario_mode = "perfect_foresight"
++solver = "appsi_highs"
++input_database = "{db_path}"
++output_database = "{db_path}"
++extensions = ["unit_commitment"]
++time_sequencing = "representative_periods"
++days_per_period = 7
++reserve_margin = "static"
++
++[SVMGA]
++cost_epsilon = 0.0
++activity_labels = ["uc_cheap"]
++""",
++        encoding='utf-8',
++    )
++    cfg = TemoaConfig.build_config(config_file=toml, output_path=tmp_path, silent=True)
++    captured: dict[str, object] = {}
++    orig_solve = sv_mga_sequencer.solve_instance
++    orig_handle = sv_mga_sequencer.handle_results
++
++    def spy_solve(instance, **kwargs):
++        if 'true_expr' not in captured:
++            captured['true_expr'] = instance.total_cost.expr
++        return orig_solve(instance, **kwargs)
++
++    def spy_handle(instance, **kwargs):
++        if kwargs.get('iteration') == 0:
++            captured['base_cost'] = pyo.value(captured['true_expr'])
++        else:
++            captured['sec_true_cost'] = pyo.value(captured['true_expr'])
++            captured['cap_body_at_sec'] = pyo.value(instance.cost_cap.body)
++            captured['cap_upper'] = pyo.value(instance.cost_cap.upper)
++        return orig_handle(instance, **kwargs)
++
++    def max_starts_obj(model, *_args, **_kwargs):
++        return -sum(model.v_uc_started[idx] for idx in model.uc_indices_rpsdtv)
++
++    with (
++        patch.object(sv_mga_sequencer, 'solve_instance', spy_solve),
++        patch.object(sv_mga_sequencer, 'handle_results', spy_handle),
++        patch.object(
++            sv_mga_sequencer.SvMgaSequencer, 'construct_obj', staticmethod(max_starts_obj)
++        ),
++    ):
++        sv_mga_sequencer.SvMgaSequencer(cfg).start()
++
++    assert float(captured['sec_true_cost']) == pytest.approx(
++        float(captured['cap_body_at_sec']), rel=1e-6
++    )
++    assert float(captured['sec_true_cost']) <= float(captured['cap_upper']) + 1e-4
++    assert 'total_cost_rule(' not in Path(mga_sequencer.__file__).read_text(encoding='utf-8')

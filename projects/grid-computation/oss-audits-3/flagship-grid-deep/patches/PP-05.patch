@@ -1,0 +1,87 @@
+diff --git a/pandapower/control/controller/station_control.py b/pandapower/control/controller/station_control.py
+index 5423934..d79ce40 100644
+--- a/pandapower/control/controller/station_control.py
++++ b/pandapower/control/controller/station_control.py
+@@ -1097,7 +1097,7 @@ class DroopControl(Controller):
+                 if self.vm_pu > self.ub_voltage:
+                     self.q_set_old_mvar, self.q_set_mvar = (
+                         self.q_set_mvar,
+-                        self.q_set_mvar_bsc - (self.ub_voltage - self.vm_pu) * self.q_droop_mvar,
++                        self.q_set_mvar_bsc + (self.ub_voltage - self.vm_pu) * self.q_droop_mvar,
+                     )
+                 elif self.vm_pu < self.lb_voltage:
+                     self.q_set_old_mvar, self.q_set_mvar = (
+@@ -1109,7 +1109,7 @@ class DroopControl(Controller):
+             else:
+                 self.q_set_old_mvar, self.q_set_mvar = (
+                     self.q_set_mvar,
+-                    self.q_set_mvar + (self.q_set_mvar_bsc - self.vm_pu) * self.q_droop_mvar,
++                    self.q_set_mvar_bsc + (self.vm_set_pu_bsc - self.vm_pu) * self.q_droop_mvar,
+                 )
+ 
+             if self.q_set_old_mvar is not None:
+diff --git a/test/control/test_stactrl.py b/test/control/test_stactrl.py
+index b471556..e077ee1 100644
+--- a/test/control/test_stactrl.py
++++ b/test/control/test_stactrl.py
+@@ -889,5 +889,60 @@ def test_station_ctrl_pf_import_new():
+     )  # test correct control_modus
+ 
+ 
++def test_droop_control_q_v_overvoltage_and_no_deadband(simple_test_net):
++    net = simple_test_net
++    runpp(net, run_control=False)
++    bsc = BinarySearchControl(
++        net,
++        ctrl_in_service=True,
++        output_element="sgen",
++        output_variable="q_mvar",
++        output_element_index=0,
++        output_values_distribution=1,
++        output_element_in_service=True,
++        input_element="res_line",
++        input_variable="q_from_mvar",
++        input_element_index=0,
++        set_point=0.0,
++        control_modus="Q_ctrl_V_droop",
++    )
++    dc_db = DroopControl(
++        net,
++        q_droop_mvar=100.0,
++        bus_idx=1,
++        vm_set_pu=1.0,
++        vm_set_lb=0.98,
++        vm_set_ub=1.02,
++        controller_idx=bsc.index,
++        control_modus="Q_ctrl_V_droop",
++    )
++    net.res_bus.at[1, "vm_pu"] = 0.96
++    dc_db._droop_control_step(net)
++    assert np.isclose(dc_db.q_set_mvar, 2.0)
++
++    net.res_bus.at[1, "vm_pu"] = 1.00
++    dc_db._droop_control_step(net)
++    assert np.isclose(dc_db.q_set_mvar, 0.0)
++
++    net.res_bus.at[1, "vm_pu"] = 1.04
++    dc_db._droop_control_step(net)
++    assert np.isclose(dc_db.q_set_mvar, -2.0)
++
++    bsc.set_point = 0.0
++    dc_ndb = DroopControl(
++        net,
++        q_droop_mvar=100.0,
++        bus_idx=1,
++        vm_set_pu=1.0,
++        vm_set_lb=None,
++        vm_set_ub=None,
++        controller_idx=bsc.index,
++        control_modus="Q_ctrl_V_droop",
++    )
++    net.res_bus.at[1, "vm_pu"] = 1.04
++    dc_ndb._droop_control_step(net)
++    assert np.isclose(dc_ndb.q_set_mvar, -4.0)
++
++
+ if __name__ == "__main__":
+     pytest.main(["-s", __file__])

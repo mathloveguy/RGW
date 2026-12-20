@@ -1,0 +1,42 @@
+diff --git a/tests/test_intertemporal_cap_pro.py b/tests/test_intertemporal_cap_pro.py
+new file mode 100644
+index 0000000..f6f5186
+--- /dev/null
++++ b/tests/test_intertemporal_cap_pro.py
+@@ -0,0 +1,21 @@
++import os
++import sys
++
++REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
++sys.path.insert(0, REPO)
++import urbs
++
++
++def test_intertemporal_create_model_constructs_cap_pro():
++    data = urbs.read_input(os.path.join(REPO, "Input/Intertemporal_example"), year=2019)
++    data = {k: v.copy() for k, v in data.items()}
++    gp = data["global_prop"].copy()
++    gp.loc[(2019, "CO2 budget"), "value"] = float("inf")
++    gp.loc[(2019, "Cost budget"), "value"] = float("inf")
++    for y in (2019, 2024, 2029):
++        gp.loc[(y, "mode"), "value"] = "intertemporal"
++        gp.loc[(y, "Weight"), "value"] = 5
++        gp.loc[(y, "Cost limit"), "value"] = float("inf")
++    data["global_prop"] = gp.sort_index()
++    m = urbs.create_model(data, dt=1, timesteps=range(0, 5))
++    assert len(m.cap_pro) > 0
+diff --git a/urbs/model.py b/urbs/model.py
+index 1475e6d..33442f9 100644
+--- a/urbs/model.py
++++ b/urbs/model.py
+@@ -625,9 +625,8 @@ def def_process_capacity_rule(m, stf, sit, pro):
+             cap_pro = sum(
+                 m.cap_pro_new[stf_built, sit, pro]
+                 for stf_built in m.stf
+-
+                 if (sit, pro, stf_built, stf) in m.operational_pro_tuples
+-            - sum(m.cap_decommissioned[stf_dec, sit, pro] for stf_dec in m.stf if stf_dec <= stf if stf_dec > min(m.stf) if (stf_dec, sit, pro) in m.pro_decom_cap_dict))
++            ) - sum(m.cap_decommissioned[stf_dec, sit, pro] for stf_dec in m.stf if stf_dec <= stf if stf_dec > min(m.stf) if (stf_dec, sit, pro) in m.pro_decom_cap_dict)
+ 
+     else:
+         if (sit, pro, stf) in m.pro_const_cap_dict:

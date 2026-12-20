@@ -1,0 +1,99 @@
+diff --git a/src/VeraGridEngine/Simulations/OPF/Formulations/Linear/linear_opf_generation.py b/src/VeraGridEngine/Simulations/OPF/Formulations/Linear/linear_opf_generation.py
+index 903e2841..f49588e1 100644
+--- a/src/VeraGridEngine/Simulations/OPF/Formulations/Linear/linear_opf_generation.py
++++ b/src/VeraGridEngine/Simulations/OPF/Formulations/Linear/linear_opf_generation.py
+@@ -173,15 +173,15 @@ def get_generator_cost_expression(local_t: int,
+             cost_expression += gen_data_t.cost_1[k] * gen_vars.p[local_t, k]
+ 
+         if producing_var is None:
+-            cost_expression += gen_data_t.cost_0[k]
++            cost_expression += gen_data_t.cost_0[k] / Sbase
+         else:
+-            cost_expression += gen_data_t.cost_0[k] * producing_var
++            cost_expression += (gen_data_t.cost_0[k] / Sbase) * producing_var
+ 
+         if starting_up_var is not None and gen_data_t.startup_cost[k] != 0.0:
+-            cost_expression += gen_data_t.startup_cost[k] * starting_up_var
++            cost_expression += (gen_data_t.startup_cost[k] / Sbase) * starting_up_var
+ 
+         if shutting_down_var is not None and gen_data_t.shut_down_cost[k] != 0.0:
+-            cost_expression += gen_data_t.shut_down_cost[k] * shutting_down_var
++            cost_expression += (gen_data_t.shut_down_cost[k] / Sbase) * shutting_down_var
+ 
+     return cost_expression
+ 
+diff --git a/src/VeraGridEngine/Simulations/OPF/Formulations/Linear/linear_opf_storage_and_loads.py b/src/VeraGridEngine/Simulations/OPF/Formulations/Linear/linear_opf_storage_and_loads.py
+index 87f2d57d..24e57afe 100644
+--- a/src/VeraGridEngine/Simulations/OPF/Formulations/Linear/linear_opf_storage_and_loads.py
++++ b/src/VeraGridEngine/Simulations/OPF/Formulations/Linear/linear_opf_storage_and_loads.py
+@@ -89,10 +89,10 @@ def add_linear_battery_formulation(t: Union[int, None],
+ 
+                     # operational cost (linear...)
+                     f_obj += (batt_data_t.cost_1[k] * p_pos
+-                              + batt_data_t.cost_0[k] * batt_vars.producing[t, k])
++                              + (batt_data_t.cost_0[k] / Sbase) * batt_vars.producing[t, k])
+ 
+                     # start-up cost
+-                    f_obj += batt_data_t.startup_cost[k] * batt_vars.starting_up[t, k]
++                    f_obj += (batt_data_t.startup_cost[k] / Sbase) * batt_vars.starting_up[t, k]
+ 
+                     # power boundaries of the generator
+                     if not skip_generation_limits:
+@@ -127,7 +127,7 @@ def add_linear_battery_formulation(t: Union[int, None],
+                     # No unit commitment
+ 
+                     # Operational cost (linear...)
+-                    f_obj += (batt_data_t.cost_1[k] * p_pos) + batt_data_t.cost_0[k]
++                    f_obj += (batt_data_t.cost_1[k] * p_pos) + batt_data_t.cost_0[k] / Sbase
+ 
+                     # power boundaries of the generator
+                     if not skip_generation_limits:
+@@ -172,7 +172,7 @@ def add_linear_battery_formulation(t: Union[int, None],
+                 # it is NOT dispatchable
+ 
+                 # Operational cost (linear...)
+-                f_obj += (batt_data_t.cost_1[k] * p_pos) + batt_data_t.cost_0[k]
++                f_obj += (batt_data_t.cost_1[k] * p_pos) + batt_data_t.cost_0[k] / Sbase
+ 
+                 p: float = batt_data_t.p[k] / Sbase
+ 
+diff --git a/src/tests/LinearOPF/test_uc_cost_sbase_scaling.py b/src/tests/LinearOPF/test_uc_cost_sbase_scaling.py
+new file mode 100644
+index 00000000..c6416150
+--- /dev/null
++++ b/src/tests/LinearOPF/test_uc_cost_sbase_scaling.py
+@@ -0,0 +1,34 @@
++import numpy as np
++import pandas as pd
++import VeraGridEngine.api as gce
++from VeraGridEngine.enumerations import OpfDispatchMode, MIPSolvers
++from VeraGridEngine.Simulations.OPF.Formulations.Linear.linear_opf_ts import run_linear_opf_ts
++
++
++def test_linear_opf_uc_cost0_invariant_to_sbase():
++    for sbase in (1.0, 100.0):
++        grid = gce.MultiCircuit(Sbase=sbase)
++        bus = gce.Bus("B1", is_slack=True)
++        grid.add_bus(bus)
++        grid.add_generator(bus, gce.Generator("G1_cheap", Pmax=100.0, Cost0=100.0, Cost=10.0))
++        grid.add_generator(bus, gce.Generator("G2_expensive", Pmax=100.0, Cost0=0.0, Cost=25.0))
++        grid.add_load(bus, gce.Load("L1", P=50.0))
++        grid.format_profiles(pd.date_range("2025-01-01", periods=1, freq="1h"))
++        vars_v, _ = run_linear_opf_ts(
++            grid,
++            time_indices=np.array([0]),
++            dispatch_mode=OpfDispatchMode.UnitCommitment,
++            solver_type=MIPSolvers.HIGHS,
++        )
++        np.testing.assert_allclose(vars_v.gen_vars.p[0], [50.0, 0.0], atol=1e-4)
++        np.testing.assert_allclose(vars_v.gen_vars.cost[0], [600.0, 0.0], atol=1e-4)
++
++
++def test_linear_opf_snapshot_cost0_matches_currency_units():
++    grid = gce.MultiCircuit(Sbase=100.0)
++    bus = gce.Bus("B1", is_slack=True)
++    grid.add_bus(bus)
++    grid.add_generator(bus, gce.Generator("G1", Pmax=100.0, Cost0=5.0, Cost=10.0))
++    grid.add_load(bus, gce.Load("L1", P=50.0))
++    vars_v, _ = run_linear_opf_ts(grid, time_indices=None, solver_type=MIPSolvers.HIGHS)
++    np.testing.assert_allclose(vars_v.gen_vars.cost[0, 0], 505.0, atol=1e-4)

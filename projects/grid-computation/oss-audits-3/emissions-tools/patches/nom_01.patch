@@ -1,0 +1,63 @@
+diff --git a/nomenclature/processor/data_validator.py b/nomenclature/processor/data_validator.py
+index bf28554..0e8b34c 100644
+--- a/nomenclature/processor/data_validator.py
++++ b/nomenclature/processor/data_validator.py
+@@ -66,7 +66,7 @@ class DataValidationValue(DataValidationCriteria):
+ 
+     @property
+     def tolerance(self) -> float:
+-        return self.value * self.rtol + self.atol
++        return abs(self.value) * self.rtol + self.atol
+ 
+     @computed_field
+     def upper_bound(self) -> float:
+diff --git a/tests/test_validate_data.py b/tests/test_validate_data.py
+index 263be29..586c840 100644
+--- a/tests/test_validate_data.py
++++ b/tests/test_validate_data.py
+@@ -294,6 +294,45 @@ def test_DataValidator_warning_order_fail():
+         )
+ 
+ 
++def test_DataValidator_negative_value_tolerance():
++    """Relative tolerance uses abs(value) so negative targets have valid bounds."""
++    import pyam
++
++    from nomenclature.processor.data_validator import (
++        DataValidationItem,
++        DataValidationValue,
++    )
++
++    crit = DataValidationValue(value=-100.0, rtol=0.1, atol=5.0)
++    assert crit.tolerance == pytest.approx(15.0)
++    assert crit.lower_bound == pytest.approx(-115.0)
++    assert crit.upper_bound == pytest.approx(-85.0)
++
++    df = pyam.IamDataFrame(
++        pd.DataFrame(
++            {
++                "model": ["model_a"],
++                "scenario": ["scen_a"],
++                "region": ["World"],
++                "variable": ["Emissions|CO2|AFOLU"],
++                "unit": ["Mt CO2/yr"],
++                "2050": [-100.0],
++            }
++        )
++    )
++    dv = DataValidator(
++        file="inline",
++        criteria_items=[
++            DataValidationItem(
++                variable=["Emissions|CO2|AFOLU"],
++                year=[2050],
++                validation=[crit],
++            )
++        ],
++    )
++    dv.apply(df)
++
++
+ def test_DataValidator_xlsx_output(tmp_path, simple_df):
+     """Outputs xlsx file of failed validation data."""
+     filepath = tmp_path / "test.xlsx"

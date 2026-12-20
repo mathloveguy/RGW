@@ -1,0 +1,44 @@
+diff --git a/bifacialvf/tests/test_row_spacing.py b/bifacialvf/tests/test_row_spacing.py
+new file mode 100644
+index 0000000..8bbb6e4
+--- /dev/null
++++ b/bifacialvf/tests/test_row_spacing.py
+@@ -0,0 +1,26 @@
++"""Regression tests for bifacialvf.vf.rowSpacing."""
++
++import math
++
++import pytest
++
++from bifacialvf import sun, vf
++
++
++@pytest.mark.parametrize("hour", [8, 9, 10, 11])
++def test_rowSpacing_uses_computed_true_solar_time(hour):
++    beta_deg, sazm_deg, lat, lng, tz, minute = 30.0, 180.0, 40.0, -105.0, -7, 0.0
++    _, _, _, _, _, _, _, tst_true = sun.solarPos(
++        2014, 12, 21, hour, minute, lat, lng, tz
++    )
++    minute_corr = minute - 60.0 * (tst_true - hour)
++    azm2, _, elv2, *_ = sun.solarPos(
++        2014, 12, 21, hour, minute_corr, lat, lng, tz
++    )
++    expected = (
++        math.cos(math.radians(sazm_deg) - azm2)
++        * math.sin(math.radians(beta_deg))
++        / math.tan(elv2)
++    )
++    got = vf.rowSpacing(beta_deg, sazm_deg, lat, lng, tz, hour, minute)
++    assert got == pytest.approx(expected, rel=1e-6)
+diff --git a/bifacialvf/vf.py b/bifacialvf/vf.py
+index f662acd..d78f9ac 100644
+--- a/bifacialvf/vf.py
++++ b/bifacialvf/vf.py
+@@ -1518,7 +1518,6 @@ def rowSpacing(beta, sazm, lat, lng, tz, hour, minute):
+         [azm, zen, elv, dec, sunrise, sunset, Eo, tst] = solarPos (2014, 12, 21, hour, minute, lat, lng, tz)
+     else:
+         [azm, zen, elv, dec, sunrise, sunset, Eo, tst] = solarPos (2014, 6, 21, hour, minute, lat, lng, tz)
+-    tst = 8.877  ##DLL Forced value
+     minute -= 60.0 * (tst - hour);      # Adjust minute so sun position is calculated for a tst equal to the
+       # time passed to the function
+ 

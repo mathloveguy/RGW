@@ -1,0 +1,29 @@
+diff --git a/egret/model_library/transmission/tests/test_calculate_va_degrees.py b/egret/model_library/transmission/tests/test_calculate_va_degrees.py
+new file mode 100644
+index 0000000..1bbe76f
+--- /dev/null
++++ b/egret/model_library/transmission/tests/test_calculate_va_degrees.py
+@@ -0,0 +1,10 @@
++import unittest
++from egret.model_library.transmission.tx_calc import calculate_va_degrees_from_vj_vr
++
++
++class TestCalculateVaDegrees(unittest.TestCase):
++    def test_all_quadrants_and_zero_real(self):
++        self.assertAlmostEqual(calculate_va_degrees_from_vj_vr(1.0, 0.0), 90.0, places=9)
++        self.assertAlmostEqual(calculate_va_degrees_from_vj_vr(-1.0, 0.0), -90.0, places=9)
++        self.assertAlmostEqual(calculate_va_degrees_from_vj_vr(1.0, -1.0), 135.0, places=9)
++        self.assertAlmostEqual(calculate_va_degrees_from_vj_vr(-1.0, -1.0), -135.0, places=9)
+diff --git a/egret/model_library/transmission/tx_calc.py b/egret/model_library/transmission/tx_calc.py
+index f87308d..93f6847 100644
+--- a/egret/model_library/transmission/tx_calc.py
++++ b/egret/model_library/transmission/tx_calc.py
+@@ -273,7 +273,7 @@ def calculate_va_degrees_from_vj_vr(vj, vr):
+            either vj or vr (or both) is None
+     """
+     if vj is not None and vr is not None:
+-        va = math.degrees(math.atan(vj/vr))
++        va = math.degrees(math.atan2(vj, vr))
+         return va
+     return None
+ 

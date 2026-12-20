@@ -1,0 +1,60 @@
+diff --git a/pypower/opf_costfcn.py b/pypower/opf_costfcn.py
+index ab58406..31c846e 100644
+--- a/pypower/opf_costfcn.py
++++ b/pypower/opf_costfcn.py
+@@ -142,7 +142,7 @@ def opf_costfcn(x, om, return_hessian=False):
+     ## ---- evaluate cost Hessian -----
+     pcost = gencost[range(ng), :]
+     if gencost.shape[0] > ng:
+-        qcost = gencost[ng + 1:2 * ng, :]
++        qcost = gencost[ng:2 * ng, :]
+     else:
+         qcost = array([])
+ 
+@@ -152,7 +152,7 @@ def opf_costfcn(x, om, return_hessian=False):
+     ipolp = find(pcost[:, MODEL] == POLYNOMIAL)
+     d2f_dPg2[ipolp] = \
+             baseMVA**2 * polycost(pcost[ipolp, :], Pg[ipolp]*baseMVA, 2)
+-    if any(qcost):          ## Qg is not free
++    if qcost.any():         ## Qg is not free
+         ipolq = find(qcost[:, MODEL] == POLYNOMIAL)
+         d2f_dQg2[ipolq] = \
+                 baseMVA**2 * polycost(qcost[ipolq, :], Qg[ipolq] * baseMVA, 2)
+@@ -160,7 +160,7 @@ def opf_costfcn(x, om, return_hessian=False):
+     d2f = sparse((r_[d2f_dPg2, d2f_dQg2], (i, i)), (nxyz, nxyz))
+ 
+     ## generalized cost
+-    if N is not None and issparse(N):
++    if N is not None and issparse(N) and N.nnz > 0:
+         d2f = d2f + AA * H * AA.T + 2 * N.T * M * QQ * \
+                 sparse((HwC, (range(nw), range(nw))), (nw, nw)) * N
+ 
+diff --git a/pypower/t/test_opf_costfcn_hessian.py b/pypower/t/test_opf_costfcn_hessian.py
+new file mode 100644
+index 0000000..4c28b38
+--- /dev/null
++++ b/pypower/t/test_opf_costfcn_hessian.py
+@@ -0,0 +1,23 @@
++import numpy as np
++
++from pypower.api import case9, loadcase, opf_costfcn, opf_setup, ppoption
++from pypower.ext2int import ext2int
++
++
++def test_opf_costfcn_return_hessian_includes_first_gen_qcost():
++    ppc = loadcase(case9())
++    ng = ppc["gen"].shape[0]
++    qcost = ppc["gencost"].copy()
++    qcost[:, 4:] = [0.02, 3.0, 0.0]
++    qcost[0, 4:] = [0.05, 1.0, 0.0]
++    ppc["gencost"] = np.vstack([ppc["gencost"], qcost])
++
++    ppci = ext2int(ppc)
++    om = opf_setup(ppci, ppoption(OUT_ALL=0))
++    om.build_cost_params()
++    x0 = np.zeros(om.getN("var"))
++    _, _, d2f = opf_costfcn(x0, om, return_hessian=True)
++
++    qg_diag = d2f.diagonal()[-ng:]
++    expected = 2.0 * ppci["gencost"][ng:, 4] * ppci["baseMVA"] ** 2
++    assert np.allclose(qg_diag, expected)

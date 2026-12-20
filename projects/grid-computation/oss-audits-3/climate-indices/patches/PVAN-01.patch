@@ -1,0 +1,47 @@
+diff --git a/pvanalytics/features/daytime.py b/pvanalytics/features/daytime.py
+index 880e6c0..52f64c1 100644
+--- a/pvanalytics/features/daytime.py
++++ b/pvanalytics/features/daytime.py
+@@ -221,8 +221,8 @@ def power_or_irradiance(series, outliers=None,
+     night_corrected_midday = _correct_midday_errors(
+         night, minutes_per_value, hours_min, correction_window
+     )
+-    night_corrected_clipping = ~((clipping or False)
+-                                 | (~night_corrected_midday))
++    clipping_mask = False if clipping is None else clipping
++    night_corrected_clipping = ~(clipping_mask | (~night_corrected_midday))
+     night_corrected_edges = _correct_edge_of_day_errors(
+         night_corrected_clipping,
+         minutes_per_value,
+diff --git a/pvanalytics/tests/features/test_daytime.py b/pvanalytics/tests/features/test_daytime.py
+index 7f1c4ed..c200c66 100644
+--- a/pvanalytics/tests/features/test_daytime.py
++++ b/pvanalytics/tests/features/test_daytime.py
+@@ -389,3 +389,27 @@ def test_consistent_modeled_midday_series(daytime_mask_right_aligned,
+     # than 10 minutes/600 seconds (this threshold was generally considered
+     # noise in the time shift detection paper).
+     assert all(midday_diff_center.dt.total_seconds().abs() <= 600)
++
++
++def test_daytime_clipping_series(clearsky_january, monkeypatch):
++    # Isolate the `clipping or False` Series truth-value bug from pandas 3.1's
++    # RollingGroupby removal (tracked upstream in #240 / PR #241).
++    if not hasattr(pd.core.window, "RollingGroupby"):
++        import pandas.api.typing
++
++        monkeypatch.setattr(
++            pd.core.window, "RollingGroupby", pandas.api.typing.RollingGroupBy, raising=False
++        )
++
++    ghi = clearsky_january["ghi"]
++    clipping = pd.Series(False, index=ghi.index)
++    res = daytime.power_or_irradiance(ghi, clipping=clipping)
++    _assert_daytime_no_shoulder(ghi, res)
++
++    # A midday timestamp flagged as clipping must be classified as daytime (True)
++    # even when power is flat/zeroed during the clipped period.
++    clipping_midday = pd.Series(False, index=ghi.index)
++    midday = ghi.index[(ghi.index.date == date(2020, 1, 5)) & (ghi.index.hour == 12)]
++    clipping_midday.loc[midday] = True
++    res_clipped = daytime.power_or_irradiance(ghi, clipping=clipping_midday)
++    assert res_clipped.loc[midday].all()

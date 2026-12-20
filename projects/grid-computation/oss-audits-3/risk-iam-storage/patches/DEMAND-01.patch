@@ -1,0 +1,49 @@
+diff --git a/src/oemof/demand/vdi/dwd_try.py b/src/oemof/demand/vdi/dwd_try.py
+index ddbffce..6b0ed00 100644
+--- a/src/oemof/demand/vdi/dwd_try.py
++++ b/src/oemof/demand/vdi/dwd_try.py
+@@ -12,12 +12,6 @@ import os
+ 
+ import pandas as pd
+ 
+-try:
+-    import geopandas as gpd
+-    from shapely import Point
+-except ModuleNotFoundError:
+-    pass
+-
+ 
+ def find_try_region(longitude, latitude):
+     """
+@@ -48,6 +42,9 @@ def find_try_region(longitude, latitude):
+         os.path.dirname(__file__), "resources_weather", "TRY_polygons.geojson"
+     )
+     try:
++        import geopandas as gpd
++        from shapely import Point
++
+         try_map = gpd.read_file(fn_try_map)
+         my_point = Point(longitude, latitude)
+     except ModuleNotFoundError as e:
+diff --git a/tests/test_vdi4655.py b/tests/test_vdi4655.py
+index 25fef96..f65a87b 100644
+--- a/tests/test_vdi4655.py
++++ b/tests/test_vdi4655.py
+@@ -256,6 +256,17 @@ class TestVDI4655Profiles:
+                 houses=example_houses,
+             )
+ 
++    def test_dwd_try_missing_shapely(self, monkeypatch):
++        """Test error handling when shapely is not available."""
++        monkeypatch.setitem(sys.modules, "shapely", None)
++
++        import importlib
++
++        importlib.reload(demand.vdi.dwd_try)
++
++        with pytest.raises(ImportError, match="geopandas.* required.*"):
++            demand.vdi.dwd_try.find_try_region(13.42, 52.82)
++
+     def test_dwd_try_missing_geopandas(self, monkeypatch):
+         """Test error handling when geopandas is not available."""
+         # Mock the imports to raise ImportError

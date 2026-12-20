@@ -1,0 +1,65 @@
+diff --git a/bifacial_radiance/main.py b/bifacial_radiance/main.py
+index 5049284..2e7acf6 100644
+--- a/bifacial_radiance/main.py
++++ b/bifacial_radiance/main.py
+@@ -4293,16 +4293,21 @@ class MetObj(SuperClass):
+                                          'surface_azimuth':azimuth,
+                                          'surface_tilt':fixed_tilt_angle})
+         elif useMeasuredTrackerAngle:           
+-            # tracked system
+-            surface_tilt=self.meastracker_angle
+-            surface_azimuth=azimuth
++            # tracked system (horizontal axis convention matching pvlib.tracking.singleaxis)
++            theta = np.asarray(self.meastracker_angle, dtype=float)
++            surface_tilt = np.abs(theta)
++            surface_azimuth = np.where(
++                theta < 0,
++                (azimuth - 90) % 360,
++                np.where(theta > 0, (azimuth + 90) % 360, azimuth),
++            )
+ 
+             trackingdata = pd.DataFrame({'tracker_theta':self.meastracker_angle,
+                                          'aoi':aoi(surface_tilt, surface_azimuth,
+                                                    solpos['zenith'], 
+                                                    solpos['azimuth']),
+-                                         'surface_azimuth':azimuth,
+-                                         'surface_tilt':abs(self.meastracker_angle)})
++                                         'surface_azimuth':surface_azimuth,
++                                         'surface_tilt':surface_tilt})
+ 
+ 
+         else:
+diff --git a/tests/test_bifacial_radiance.py b/tests/test_bifacial_radiance.py
+index de7fc4c..e84008e 100644
+--- a/tests/test_bifacial_radiance.py
++++ b/tests/test_bifacial_radiance.py
+@@ -758,6 +758,28 @@ def test_GH256_nomodule_error():
+     with pytest.raises(Exception):
+         foodict = demo.makeScene1axis(trackerdict=foodict, module=moduletype, 
+                                       sceneDict=sceneDict, cumulativesky=False)
++
++
++def test_measured_tracker_angle_aoi_and_azimuth(tmp_path, monkeypatch):
++    import pvlib
++
++    monkeypatch.chdir(tmp_path)
++    demo = bifacial_radiance.RadianceObj('_test_measured_aoi', str(tmp_path))
++    met_path = os.path.join(os.path.dirname(__file__), MET_FILENAME)
++    met = demo.readWeatherFile(
++        met_path, starttime='2001-06-16', endtime='2001-06-16', coerce_year=2001
++    )
++    met.meastracker_angle = np.full(len(met.solpos), -45.0)
++    td_m = met._getTrackingAngles(azimuth=180, useMeasuredTrackerAngle=True)
++    aoi_m_exp = pvlib.irradiance.aoi(45.0, 90.0, met.solpos['zenith'], met.solpos['azimuth'])
++    np.testing.assert_allclose(td_m['surface_azimuth'].to_numpy(), 90.0)
++    np.testing.assert_allclose(td_m['aoi'].to_numpy(), aoi_m_exp.to_numpy(), atol=1e-9)
++
++    met.meastracker_angle = np.full(len(met.solpos), 45.0)
++    td_a = met._getTrackingAngles(azimuth=180, useMeasuredTrackerAngle=True)
++    aoi_a_exp = pvlib.irradiance.aoi(45.0, 270.0, met.solpos['zenith'], met.solpos['azimuth'])
++    np.testing.assert_allclose(td_a['surface_azimuth'].to_numpy(), 270.0)
++    np.testing.assert_allclose(td_a['aoi'].to_numpy(), aoi_a_exp.to_numpy(), atol=1e-9)
+     
+ 
+     
+\ No newline at end of file

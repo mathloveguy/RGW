@@ -1,0 +1,46 @@
+diff --git a/pypower/scale_load.py b/pypower/scale_load.py
+index c533c92..4fdc940 100644
+--- a/pypower/scale_load.py
++++ b/pypower/scale_load.py
+@@ -110,7 +110,7 @@ def scale_load(load, bus, gen=None, load_zone=None, opt=None):
+         e2i[i2e] = arange(nb)
+ 
+         gbus = gen[:, GEN_BUS].astype(int)
+-        Cld = sparse((is_ld, (e2i[gbus], arange(ng))), (nb, ng))
++        Cld = sparse((is_ld.astype(float), (e2i[gbus], arange(ng))), (nb, ng))
+     else:
+         ng = 0
+         ld = array([], int)
+diff --git a/pypower/total_load.py b/pypower/total_load.py
+index 7eb85a3..b074e75 100644
+--- a/pypower/total_load.py
++++ b/pypower/total_load.py
+@@ -104,7 +104,7 @@ def total_load(bus, gen=None, load_zone=None, which_type=None):
+         e2i[i2e] = arange(nb)
+ 
+         gbus = gen[:, GEN_BUS].astype(int)
+-        Cld = sparse((is_ld, (e2i[gbus], arange(ng))), (nb, ng))
++        Cld = sparse((is_ld.astype(float), (e2i[gbus], arange(ng))), (nb, ng))
+         Pdd = -Cld * gen[:, PMIN]      ## real power
+         if want_Q:
+             Q = zeros(ng)
+diff --git a/pypower/t/test_total_load_scipy.py b/pypower/t/test_total_load_scipy.py
+new file mode 100644
+index 0000000..479ba96
+--- /dev/null
++++ b/pypower/t/test_total_load_scipy.py
+@@ -0,0 +1,14 @@
++import numpy as np
++
++from pypower.api import case9, loadcase
++from pypower.idx_gen import PMIN, PMAX, QMIN, QMAX
++from pypower.total_load import total_load
++
++
++def test_total_load_with_dispatchable_load():
++    ppc = loadcase(case9())
++    ppc["gen"][1, [PMIN, PMAX, QMIN, QMAX]] = [-50.0, 0.0, -10.0, 0.0]
++    pd_tot, qd_tot = total_load(ppc["bus"], ppc["gen"], load_zone="all")
++
++    assert np.isclose(pd_tot[0], ppc["bus"][:, 2].sum() + 50.0)
++    assert np.isclose(qd_tot[0], ppc["bus"][:, 3].sum() + 10.0)

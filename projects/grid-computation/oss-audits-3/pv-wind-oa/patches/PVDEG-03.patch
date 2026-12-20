@@ -1,0 +1,69 @@
+diff --git a/pvdeg/letid.py b/pvdeg/letid.py
+index 335e018..109ad31 100644
+--- a/pvdeg/letid.py
++++ b/pvdeg/letid.py
+@@ -159,7 +159,7 @@ def carrier_factor(
+             if meas_structure == "wafer":
+                 # unit conversions on jsc, tau, and wafer thickness:
+                 dn_lit = (
+-                    ((jsc * 0.001 * 10000 * meas_suns) * (meas_tau * 1e-6))
++                    ((meas_jsc * 0.001 * 10000 * meas_suns) * (meas_tau * 1e-6))
+                     / (meas_wafer_thickness * 1e-6)
+                     / q
+                 )
+@@ -191,7 +191,7 @@ def carrier_factor(
+             if meas_structure == "wafer":
+                 # unit conversions on jsc, tau, and wafer thickness:
+                 dn_lit = (
+-                    ((jsc * 0.001 * 10000 * meas_suns) * (meas_tau * 1e-6))
++                    ((meas_jsc * 0.001 * 10000 * meas_suns) * (meas_tau * 1e-6))
+                     / (meas_wafer_thickness * 1e-6)
+                     / q
+                 )
+@@ -299,7 +299,7 @@ def carrier_factor_wafer(
+             if meas_structure == "wafer":
+                 # unit conversions on jsc, tau, and wafer thickness:
+                 dn_lit = (
+-                    ((jsc * 0.001 * 10000 * meas_suns) * (meas_tau * 1e-6))
++                    ((meas_jsc * 0.001 * 10000 * meas_suns) * (meas_tau * 1e-6))
+                     / (meas_wafer_thickness * 1e-6)
+                     / q
+                 )
+@@ -331,7 +331,7 @@ def carrier_factor_wafer(
+             if meas_structure == "wafer":
+                 # unit conversions on jsc, tau, and wafer thickness:
+                 dn_lit = (
+-                    ((jsc * 0.001 * 10000 * meas_suns) * (meas_tau * 1e-6))
++                    ((meas_jsc * 0.001 * 10000 * meas_suns) * (meas_tau * 1e-6))
+                     / (meas_wafer_thickness * 1e-6)
+                     / q
+                 )
+diff --git a/tests/test_letid.py b/tests/test_letid.py
+index 252e98c..4ad2a28 100644
+--- a/tests/test_letid.py
++++ b/tests/test_letid.py
+@@ -368,3 +368,24 @@ def test_calc_letid_lab():
+         check_index_type=False,
+         check_dtype=False,
+     )
++
++
++def test_carrier_factor_wafer_uses_meas_jsc():
++    mp_ab = utilities.get_kinetics("D040")  # structure_ab == "wafer"
++    mp_bc = utilities.get_kinetics("D041")  # structure_bc == "wafer"
++
++    w_ab_40 = letid.carrier_factor_wafer(350, "ab", 0.5, 40.0, 180, mp_ab)
++    w_ab_20 = letid.carrier_factor_wafer(350, "ab", 0.5, 20.0, 180, mp_ab)
++    assert w_ab_20 / w_ab_40 == pytest.approx(0.5 ** mp_ab["x_ab"], rel=1e-9)
++
++    w_bc_40 = letid.carrier_factor_wafer(350, "bc", 0.5, 40.0, 180, mp_bc)
++    w_bc_20 = letid.carrier_factor_wafer(350, "bc", 0.5, 20.0, 180, mp_bc)
++    assert w_bc_20 / w_bc_40 == pytest.approx(0.5 ** mp_bc["x_bc"], rel=1e-9)
++
++    cf_ab_40 = letid.carrier_factor(350, "ab", 20, 0.5, 40.0, 180, 90, mp_ab)
++    cf_ab_20 = letid.carrier_factor(350, "ab", 20, 0.5, 20.0, 180, 90, mp_ab)
++    assert cf_ab_20 < cf_ab_40
++
++    cf_bc_40 = letid.carrier_factor(350, "bc", 20, 0.5, 40.0, 180, 90, mp_bc)
++    cf_bc_20 = letid.carrier_factor(350, "bc", 20, 0.5, 20.0, 180, 90, mp_bc)
++    assert cf_bc_20 < cf_bc_40

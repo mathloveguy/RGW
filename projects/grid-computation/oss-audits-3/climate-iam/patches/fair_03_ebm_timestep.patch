@@ -1,0 +1,135 @@
+diff --git a/src/fair/energy_balance_model.py b/src/fair/energy_balance_model.py
+index f5990cb..7587cbe 100644
+--- a/src/fair/energy_balance_model.py
++++ b/src/fair/energy_balance_model.py
+@@ -167,7 +167,7 @@ class EnergyBalanceModel:
+         # Cummins et al. (2020) eqs. 13 and 14
+         eb_matrix = np.insert(eb_matrix, 0, np.zeros(n_box), axis=0)
+         prepend_col = np.zeros(n_box + 1)
+-        prepend_col[0] = -self.gamma_autocorrelation
++        prepend_col[0] = -self.gamma_autocorrelation * self.timestep
+         prepend_col[1] = 1 / self.ocean_heat_capacity[0]
+         eb_matrix = np.insert(eb_matrix, 0, prepend_col, axis=1)
+         return eb_matrix
+@@ -180,7 +180,7 @@ class EnergyBalanceModel:
+ 
+     def _forcing_vector(self):
+         forcing_vector = np.zeros(self.n_temperature_boxes + 1)
+-        forcing_vector[0] = self.gamma_autocorrelation
++        forcing_vector[0] = self.gamma_autocorrelation * self.timestep
+         return forcing_vector
+ 
+     @property
+@@ -202,8 +202,10 @@ class EnergyBalanceModel:
+         if self.stochastic_run:
+             eb_matrix = self._eb_matrix()
+             q_mat = np.zeros((self.n_matrix, self.n_matrix))
+-            q_mat[0, 0] = self.sigma_eta**2
+-            q_mat[1, 1] = (self.sigma_xi / self.ocean_heat_capacity[0]) ** 2
++            q_mat[0, 0] = self.sigma_eta**2 * self.timestep
++            q_mat[1, 1] = (
++                self.sigma_xi / self.ocean_heat_capacity[0]
++            ) ** 2 / self.timestep
+             # use Van Loan (1978) to compute the matrix exponential
+             h_mat = np.zeros((self.n_matrix * 2, self.n_matrix * 2))
+             h_mat[: self.n_matrix, : self.n_matrix] = -eb_matrix
+@@ -284,6 +286,10 @@ class EnergyBalanceModel:
+         timestep : float
+             Model timestep, in years
+         """
++        if timestep != self.timestep:
++            self.ocean_heat_capacity = self.ocean_heat_capacity * (
++                self.timestep / timestep
++            )
+         self.forcing = forcing
+         self.timestep = timestep
+         self.n_timesteps = len(forcing)
+diff --git a/tests/unit_tests/energy_balance_model_test.py b/tests/unit_tests/energy_balance_model_test.py
+index daa28e9..8585012 100644
+--- a/tests/unit_tests/energy_balance_model_test.py
++++ b/tests/unit_tests/energy_balance_model_test.py
+@@ -103,3 +103,71 @@ def test_ebm_run():
+     # because the scipy linalg routines seem to change with each version, and if they
+     # are out by less than one microkelvin I am sure we can accept this.
+     np.testing.assert_allclose(EBM_CAMS_STOCHASTIC.temperature, temperature, atol=1e-6)
++
++
++def test_ebm_non_unit_timestep_invariance():
++    gamma = 2.0
++    analytical_f = 1.0 - np.exp(-gamma * 0.5)
++    for dt, idx in ((0.5, 1), (0.1, 5)):
++        n = int(round(10.0 / dt)) + 1
++        ebm = EnergyBalanceModel(
++            ocean_heat_capacity=[8.0, 100.0],
++            ocean_heat_transfer=[1.2, 0.7],
++            deep_ocean_efficacy=1.2,
++            gamma_autocorrelation=gamma,
++            stochastic_run=False,
++            timestep=dt,
++            n_timesteps=n,
++        )
++        ebm.add_forcing(np.ones(n), timestep=dt)
++        ebm.run()
++        np.testing.assert_allclose(ebm.stochastic_forcing[idx], analytical_f, rtol=1e-10)
++
++    ebm_init_1 = EnergyBalanceModel(
++        ocean_heat_capacity=[8.0, 100.0],
++        ocean_heat_transfer=[1.2, 0.7],
++        deep_ocean_efficacy=1.2,
++        gamma_autocorrelation=gamma,
++        stochastic_run=False,
++        timestep=1.0,
++        n_timesteps=21,
++    )
++    ebm_init_1.add_forcing(np.ones(21), timestep=0.5)
++    ebm_init_1.run()
++    ebm_init_05 = EnergyBalanceModel(
++        ocean_heat_capacity=[8.0, 100.0],
++        ocean_heat_transfer=[1.2, 0.7],
++        deep_ocean_efficacy=1.2,
++        gamma_autocorrelation=gamma,
++        stochastic_run=False,
++        timestep=0.5,
++        n_timesteps=21,
++    )
++    ebm_init_05.add_forcing(np.ones(21), timestep=0.5)
++    ebm_init_05.run()
++    np.testing.assert_allclose(ebm_init_1.temperature, ebm_init_05.temperature, rtol=1e-12)
++
++
++@pytest.mark.filterwarnings("ignore:covariance")
++def test_ebm_stochastic_variance_timestep_invariance():
++    def one_year_var(dt):
++        ebm = EnergyBalanceModel(
++            ocean_heat_capacity=[8.0, 100.0],
++            ocean_heat_transfer=[1.2, 0.7],
++            deep_ocean_efficacy=1.2,
++            gamma_autocorrelation=2.0,
++            sigma_eta=0.5,
++            sigma_xi=0.5,
++            stochastic_run=True,
++            seed=42,
++            timestep=dt,
++            n_timesteps=40000,
++        )
++        q_d = np.cov(ebm.stochastic_d, rowvar=False)
++        a_d = ebm.eb_matrix_d
++        cov = np.zeros((3, 3))
++        for _ in range(int(round(1.0 / dt))):
++            cov = a_d @ cov @ a_d.T + q_d
++        return np.diag(cov)
++
++    np.testing.assert_allclose(one_year_var(0.25), one_year_var(1.0), rtol=0.05)
+diff --git a/tests/unit_tests/fair_test.py b/tests/unit_tests/fair_test.py
+index bc3a1ec..283975a 100644
+--- a/tests/unit_tests/fair_test.py
++++ b/tests/unit_tests/fair_test.py
+@@ -223,7 +223,7 @@ def test_run_runtime_warning():
+     # need to run stochastic (to trigger the problem in the first place) and at a
+     # big enough time step to trigger the warning but not too big, else the matrix
+     # really is wrong. Doesn't seem the most robust test to future scipy whims.
+-    ftest = minimal_fair_run(stochastic_run=True, timestep=27)
++    ftest = minimal_fair_run(stochastic_run=True, timestep=10)
+     # I want a warning (Idlewild; 2005)
+     with pytest.warns(RuntimeWarning):
+         ftest.run(suppress_warnings=False)

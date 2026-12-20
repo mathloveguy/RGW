@@ -1,0 +1,47 @@
+diff --git a/pandapower/control/controller/pq_control.py b/pandapower/control/controller/pq_control.py
+index 3e246c6..d30e3d2 100644
+--- a/pandapower/control/controller/pq_control.py
++++ b/pandapower/control/controller/pq_control.py
+@@ -224,7 +224,7 @@ class PQController(ConstControl):
+             # q_mvar = sign(q_mvar) * math.sqrt((self.converter_sizing_pu * self.sn_mva) ** 2 - p_mw ** 2)
+             sn_mva = self.converter_sizing_pu * self.sn_mva
+             max_q_mvar = np.sqrt(sn_mva**2 - p_mw**2)
+-            q_mvar = np.min((q_mvar * self.sign, max_q_mvar * self.sign))
++            q_mvar = np.clip(q_mvar, -max_q_mvar, max_q_mvar)
+ 
+             logger.debug("Note: Q_mvar has been limitedrespect to the inverter sizing.")
+             if np.isnan(max_q_mvar).any():  # limit P if it already exceeds Sn
+diff --git a/test/control/test_pq_control.py b/test/control/test_pq_control.py
+new file mode 100644
+index 0000000..e1a59de
+--- /dev/null
++++ b/test/control/test_pq_control.py
+@@ -0,0 +1,28 @@
++# Copyright (c) 2016-2026 by University of Kassel and Fraunhofer Institute for Energy Economics
++# and Energy System Technology (IEE), Kassel. All rights reserved.
++
++import numpy as np
++
++from pandapower.control.controller.pq_control import PQController
++from pandapower.create import create_buses, create_load, create_sgen
++from pandapower.network import pandapowerNet
++
++
++def test_limit_to_inverter_sizing_elementwise_and_signed():
++    net_sgen = pandapowerNet(name="test_pq_sgen")
++    (bus_s,) = create_buses(net_sgen, 1, vn_kv=20.0)
++    s0 = create_sgen(net_sgen, bus_s, p_mw=8.0, q_mvar=8.0, sn_mva=10.0)
++    s1 = create_sgen(net_sgen, bus_s, p_mw=6.0, q_mvar=9.0, sn_mva=10.0)
++    ctrl_s = PQController(net_sgen, element_index=[s0, s1], element="sgen")
++    _, q_s = ctrl_s.limit_to_inverter_sizing(ctrl_s.p_mw.copy(), ctrl_s.q_mvar.copy())
++    assert np.ndim(q_s) == 1
++    np.testing.assert_allclose(q_s, [6.0, 8.0])
++
++    net_load = pandapowerNet(name="test_pq_load")
++    (bus_l,) = create_buses(net_load, 1, vn_kv=20.0)
++    l0 = create_load(net_load, bus_l, p_mw=8.0, q_mvar=8.0, sn_mva=10.0)
++    l1 = create_load(net_load, bus_l, p_mw=6.0, q_mvar=-9.0, sn_mva=10.0)
++    ctrl_l = PQController(net_load, element_index=[l0, l1], element="load")
++    _, q_l = ctrl_l.limit_to_inverter_sizing(ctrl_l.p_mw.copy(), ctrl_l.q_mvar.copy())
++    assert np.ndim(q_l) == 1
++    np.testing.assert_allclose(q_l, [6.0, -8.0])

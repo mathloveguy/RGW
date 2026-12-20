@@ -1,0 +1,84 @@
+diff --git a/egret/model_library/unit_commitment/production_costs.py b/egret/model_library/unit_commitment/production_costs.py
+index 1098fcd..a6c7ccc 100644
+--- a/egret/model_library/unit_commitment/production_costs.py
++++ b/egret/model_library/unit_commitment/production_costs.py
+@@ -210,7 +210,7 @@ def KOW_production_costs_super_tight(model):
+         RD = m.ScaledNominalRampDownLimit
+         if value(RU[g,t]) == 0. or value(RD[g,t]) == 0.:
+             ## again, if we can't ramp, there will be no power above minimum
+-            return m.PowerGenerationPiecewisePoints[g,t][i] <= 0.
++            return m.PiecewiseProduction[g,t,i] <= 0.
+         SU = m.ScaledStartupRampLimit
+         SD = m.ScaledShutdownRampLimit
+ 
+@@ -249,7 +249,7 @@ def KOW_production_costs_super_tight(model):
+         RD = m.ScaledNominalRampDownLimit
+         if value(RU[g,t]) == 0. or value(RD[g,t]) == 0.:
+             ## again, if we can't ramp, there will be no power above minimum
+-            return m.PowerGenerationPiecewisePoints[g,t][i] <= 0.
++            return m.PiecewiseProduction[g,t,i] <= 0.
+         SU = m.ScaledStartupRampLimit
+         SD = m.ScaledShutdownRampLimit
+ 
+diff --git a/egret/models/tests/test_kow_super_tight_zero_ramp.py b/egret/models/tests/test_kow_super_tight_zero_ramp.py
+new file mode 100644
+index 0000000..e98c640
+--- /dev/null
++++ b/egret/models/tests/test_kow_super_tight_zero_ramp.py
+@@ -0,0 +1,56 @@
++import copy
++import json
++import os
++
++from egret.data.model_data import ModelData
++from egret.models.unit_commitment import _get_uc_model
++
++
++def test_kow_production_costs_super_tight_zero_ramp():
++    inst = os.path.join(
++        os.path.dirname(__file__), "uc_test_instances", "tiny_uc_1.json"
++    )
++    md = copy.deepcopy(json.load(open(inst, "r")))
++    md["system"]["time_keys"] = ["1", "2", "3", "4"]
++    for load in md["elements"]["load"].values():
++        load["p_load"]["values"] = load["p_load"]["values"][:4]
++    for g, gd in md["elements"]["generator"].items():
++        if gd.get("generator_type") == "thermal":
++            gd["must_run"] = False
++            gd["min_up_time"] = 1
++            gd["min_down_time"] = 1
++            gd["startup_cost"] = [[1, 100.0], [2, 200.0]]
++            gd["initial_status"] = -1
++            gd["initial_p_output"] = 0.0
++            if g == "GEN1_0_t":
++                gd["ramp_up_60min"] = 0.0
++                gd["p_cost"] = {
++                    "data_type": "cost_curve",
++                    "cost_curve_type": "piecewise",
++                    "values": [(150, 100), (300, 500), (455, 1200)],
++                }
++        elif gd.get("generator_type") == "renewable":
++            gd["p_max"] = {"data_type": "time_series", "values": [0.0] * 4}
++            gd["p_min"] = {"data_type": "time_series", "values": [0.0] * 4}
++
++    m = _get_uc_model(
++        ModelData(md),
++        [
++            "garver_3bin_vars",
++            "garver_power_vars",
++            "garver_power_avail_vars",
++            "MLR_generation_limits",
++            "damcikurt_ramping",
++            "KOW_production_costs_super_tight",
++            "rajan_takriti_UT_DT",
++            "KOW_startup_costs",
++            "copperplate_power_flow",
++        ],
++        relax_binaries=False,
++    )
++    assert "PiecewiseProduction[GEN1_0_t,1,0]" in str(
++        m.PiecewiseProductionLimits["GEN1_0_t", 1, 0].expr
++    )
++    assert "PiecewiseProduction[GEN1_0_t,1,1]" in str(
++        m.PiecewiseProductionLimits["GEN1_0_t", 1, 1].expr
++    )

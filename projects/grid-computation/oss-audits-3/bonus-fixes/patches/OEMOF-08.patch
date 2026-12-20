@@ -1,0 +1,162 @@
+diff --git a/src/oemof/solph/components/_generic_storage.py b/src/oemof/solph/components/_generic_storage.py
+index eb22ffe..4a59e62 100644
+--- a/src/oemof/solph/components/_generic_storage.py
++++ b/src/oemof/solph/components/_generic_storage.py
+@@ -715,10 +715,10 @@ class GenericStorageBlock(ScalarBlock):
+             # 57ec32561fb95e746c505760bd0d61c97d2fd2fb/FINE/storage.py#L1329
+             for n in self.STORAGES:
+                 for p, i, g in m.TIMEINDEX_CLUSTER:
+-                    t = m.get_timestep_from_tsam_timestep(p, i, g)
+-                    lhs = n.nominal_storage_capacity * n.min_storage_level[t]
+                     k = m.es.tsa_parameters[p]["order"][i]
+-                    tk = m.get_timestep_from_tsam_timestep(p, k, g)
++                    t = m.get_timestep_from_tsam_timestep(p, k, g)
++                    lhs = n.nominal_storage_capacity * n.min_storage_level[t]
++                    tk = t
+                     inter_i = (
+                         sum(
+                             len(m.es.tsa_parameters[ip]["order"])
+@@ -747,9 +747,9 @@ class GenericStorageBlock(ScalarBlock):
+         def _storage_inter_maximum_level_rule(block):
+             for n in self.STORAGES:
+                 for p, i, g in m.TIMEINDEX_CLUSTER:
+-                    t = m.get_timestep_from_tsam_timestep(p, i, g)
+                     k = m.es.tsa_parameters[p]["order"][i]
+-                    tk = m.get_timestep_from_tsam_timestep(p, k, g)
++                    t = m.get_timestep_from_tsam_timestep(p, k, g)
++                    tk = t
+                     inter_i = (
+                         sum(
+                             len(m.es.tsa_parameters[ip]["order"])
+@@ -1849,9 +1849,9 @@ class GenericInvestmentStorageBlock(ScalarBlock):
+             def _storage_inter_maximum_level_rule(block):
+                 for n in self.INVESTSTORAGES:
+                     for p, i, g in m.TIMEINDEX_CLUSTER:
+-                        t = m.get_timestep_from_tsam_timestep(p, i, g)
+                         k = m.es.tsa_parameters[p]["order"][i]
+-                        tk = m.get_timestep_from_tsam_timestep(p, k, g)
++                        t = m.get_timestep_from_tsam_timestep(p, k, g)
++                        tk = t
+                         inter_i = (
+                             sum(
+                                 len(m.es.tsa_parameters[ip]["order"])
+@@ -1886,13 +1886,13 @@ class GenericInvestmentStorageBlock(ScalarBlock):
+                 # 57ec32561fb95e746c505760bd0d61c97d2fd2fb/FINE/storage.py#L1329
+                 for n in self.INVESTSTORAGES:
+                     for p, i, g in m.TIMEINDEX_CLUSTER:
+-                        t = m.get_timestep_from_tsam_timestep(p, i, g)
++                        k = m.es.tsa_parameters[p]["order"][i]
++                        t = m.get_timestep_from_tsam_timestep(p, k, g)
+                         lhs = (
+                             self.storage_capacity[n, p]
+                             * n.min_storage_level[t]
+                         )
+-                        k = m.es.tsa_parameters[p]["order"][i]
+-                        tk = m.get_timestep_from_tsam_timestep(p, k, g)
++                        tk = t
+                         inter_i = (
+                             sum(
+                                 len(m.es.tsa_parameters[ip]["order"])
+diff --git a/tests/test_scripts/test_solph/test_tsam/test_storage_inter_level_tsam_index.py b/tests/test_scripts/test_solph/test_tsam/test_storage_inter_level_tsam_index.py
+new file mode 100644
+index 0000000..0ce42f4
+--- /dev/null
++++ b/tests/test_scripts/test_solph/test_tsam/test_storage_inter_level_tsam_index.py
+@@ -0,0 +1,97 @@
++# SPDX-FileCopyrightText: oemof e.V. and contributors
++#
++# SPDX-License-Identifier: MIT
++
++import math
++
++import pandas as pd
++import pytest
++from oemof.tools.debugging import ExperimentalFeatureWarning
++from pyomo.repn import generate_standard_repn
++
++from oemof import solph
++
++
++def _build_tsam_storage_model(order, invest):
++    tindex = pd.date_range("2022-01-01", periods=4, freq="h")
++    with pytest.warns(ExperimentalFeatureWarning, match="tsa_parameters"):
++        es = solph.EnergySystem(
++            timeindex=tindex,
++            tsa_parameters={"timesteps_per_period": 2, "order": order},
++            infer_last_interval=True,
++        )
++    bus = solph.Bus(label="el")
++    es.add(bus)
++    es.add(solph.components.Source(label="src", outputs={bus: solph.Flow()}))
++    es.add(solph.components.Sink(label="sink", inputs={bus: solph.Flow()}))
++    kwargs = dict(
++        label="st",
++        loss_rate=[0.01, 0.02, 0.10, 0.20],
++        min_storage_level=[0.1, 0.1, 0.3, 0.3],
++        max_storage_level=[0.6, 0.6, 0.9, 0.9],
++        inputs={bus: solph.Flow()},
++        outputs={bus: solph.Flow()},
++    )
++    if invest:
++        st = solph.components.GenericStorage(
++            nominal_capacity=solph.Investment(ep_costs=10, maximum=100),
++            **kwargs,
++        )
++    else:
++        st = solph.components.GenericStorage(nominal_capacity=100, **kwargs)
++    es.add(st)
++    return solph.Model(es), st
++
++
++@pytest.mark.parametrize("invest", [False, True])
++def test_storage_inter_limits_use_cluster_index(invest):
++    # Longer order than number of typical periods must not raise IndexError.
++    _build_tsam_storage_model(order=[0, 1, 0], invest=invest)
++
++    # Reordered clusters must read cluster k's loss_rate and level bounds.
++    model, st = _build_tsam_storage_model(order=[1, 0], invest=invest)
++    blk = (
++        model.GenericInvestmentStorageBlock
++        if invest
++        else model.GenericStorageBlock
++    )
++    inter_var = blk.inter_storage_content[st, 0]
++
++    c_max = blk.storage_inter_maximum_level[st, 0, 0, 1]
++    r_max = generate_standard_repn(c_max.body)
++    loss_max = next(
++        float(c)
++        for v, c in zip(r_max.linear_vars, r_max.linear_coefs)
++        if v is inter_var
++    )
++    max_lvl = (
++        -next(
++            float(c)
++            for v, c in zip(r_max.linear_vars, r_max.linear_coefs)
++            if v is blk.storage_capacity[st, 0]
++        )
++        if invest
++        else float(c_max.upper()) / 100.0
++    )
++
++    c_min = blk.storage_inter_minimum_level[st, 0, 0, 1]
++    r_min = generate_standard_repn(c_min.body)
++    loss_min = (-1.0 if invest else 1.0) * next(
++        float(c)
++        for v, c in zip(r_min.linear_vars, r_min.linear_coefs)
++        if v is inter_var
++    )
++    min_lvl = (
++        next(
++            float(c)
++            for v, c in zip(r_min.linear_vars, r_min.linear_coefs)
++            if v is blk.storage_capacity[st, 0]
++        )
++        if invest
++        else float(c_min.lower()) / 100.0
++    )
++
++    assert math.isclose(loss_max, 0.80, rel_tol=1e-9)
++    assert math.isclose(loss_min, 0.80, rel_tol=1e-9)
++    assert math.isclose(max_lvl, 0.90, rel_tol=1e-9)
++    assert math.isclose(min_lvl, 0.30, rel_tol=1e-9)

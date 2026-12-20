@@ -1,0 +1,51 @@
+diff --git a/citylearn/internal/kpi.py b/citylearn/internal/kpi.py
+index d99850e..d29ab6e 100644
+--- a/citylearn/internal/kpi.py
++++ b/citylearn/internal/kpi.py
+@@ -1464,6 +1464,8 @@ class CityLearnKPIService:
+ 
+         down_ramp = False if down_ramp is None else down_ramp
+         net_export = True if net_export is None else net_export
++        if not net_export:
++            series = np.where(series < 0.0, 0.0, series)
+         ramp = np.empty_like(series, dtype='float64')
+         ramp[0] = np.nan
+         if series.size > 1:
+@@ -1474,9 +1476,6 @@ class CityLearnKPIService:
+         else:
+             ramp = np.clip(ramp, 0.0, None)
+ 
+-        if not net_export:
+-            ramp = np.where(series < 0.0, 0.0, ramp)
+-
+         return cls._sum_finite(ramp)
+ 
+     @staticmethod
+diff --git a/tests/unit/test_ramping_kpi.py b/tests/unit/test_ramping_kpi.py
+new file mode 100644
+index 0000000..c03c6fd
+--- /dev/null
++++ b/tests/unit/test_ramping_kpi.py
+@@ -0,0 +1,22 @@
++# SPDX-License-Identifier: MIT
++# Copyright Contributors to the CityLearn Project
++
++import pytest
++
++from citylearn.cost_function import CostFunction
++from citylearn.internal.kpi import CityLearnKPIService
++
++
++@pytest.mark.parametrize(
++    "values, down_ramp",
++    [
++        ([-10.0, 5.0, 8.0], False),
++        ([5.0, -10.0, 5.0], False),
++        ([5.0, -10.0, 5.0], True),
++        ([-10.0, 5.0, 8.0], True),
++    ],
++)
++def test_ramping_final_matches_cost_function_without_net_export(values, down_ramp):
++    expected = CostFunction.ramping(values, down_ramp=down_ramp, net_export=False)[-1]
++    actual = CityLearnKPIService._ramping_final(values, down_ramp=down_ramp, net_export=False)
++    assert actual == pytest.approx(expected)

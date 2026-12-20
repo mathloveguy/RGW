@@ -1,0 +1,39 @@
+diff --git a/flasc/data_processing/time_operations.py b/flasc/data_processing/time_operations.py
+index 4bf4cf2..5334ee4 100644
+--- a/flasc/data_processing/time_operations.py
++++ b/flasc/data_processing/time_operations.py
+@@ -195,7 +195,10 @@ def df_downsample(
+     # Check if we have enough samples for every measurement
+     if min_periods > 1:
+         N_counts = df_resample[cols_N].sum()
+-        df_mean[N_counts < min_periods] = None  # Remove data relying on too few samples
++        for c in cols_regular:
++            df_mean.loc[N_counts[f"{c}_N"] < min_periods, c] = np.nan
++        for c in cols_angular:
++            df_mean.loc[N_counts[f"{c}_sin_N"] < min_periods, c] = np.nan
+ 
+     # Calculate median, min, max, std if necessary
+     if calc_median_min_max_std:
+diff --git a/tests/df_time_operations_test.py b/tests/df_time_operations_test.py
+index c3366c0..a81322e 100644
+--- a/tests/df_time_operations_test.py
++++ b/tests/df_time_operations_test.py
+@@ -171,3 +171,18 @@ class TestDataFrameResampling(unittest.TestCase):
+ 
+         # Assert df_res is a FlascDataFrame
+         self.assertTrue(isinstance(df_res, FlascDataFrame))
++
++
++def test_df_downsample_min_periods_masks_sparse_bins():
++    from flasc.data_processing.time_operations import df_downsample
++
++    df = pd.DataFrame({
++        "time": pd.date_range("2024-01-01 00:00", periods=10, freq="1min"),
++        "ws": [5.0, np.nan, np.nan, np.nan, np.nan, 6.0, 6.0, 6.0, 6.0, 6.0],
++        "wd": [30.0, np.nan, np.nan, np.nan, np.nan, 40.0, 40.0, 40.0, 40.0, 40.0],
++    })
++    ds = df_downsample(df, cols_angular=["wd"], window_width=td(minutes=5), min_periods=4)
++    assert pd.isna(ds.loc[0, "ws"])
++    assert pd.isna(ds.loc[0, "wd"])
++    assert np.isclose(ds.loc[1, "ws"], 6.0)
++    assert np.isclose(ds.loc[1, "wd"], 40.0)

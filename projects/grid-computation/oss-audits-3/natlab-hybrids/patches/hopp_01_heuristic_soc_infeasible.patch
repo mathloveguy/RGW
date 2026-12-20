@@ -1,0 +1,197 @@
+diff --git a/hopp/simulation/technologies/dispatch/power_storage/simple_battery_dispatch_heuristic.py b/hopp/simulation/technologies/dispatch/power_storage/simple_battery_dispatch_heuristic.py
+index 243d4b7..27d30dc 100644
+--- a/hopp/simulation/technologies/dispatch/power_storage/simple_battery_dispatch_heuristic.py
++++ b/hopp/simulation/technologies/dispatch/power_storage/simple_battery_dispatch_heuristic.py
+@@ -130,23 +130,26 @@ class SimpleBatteryDispatchHeuristic(SimpleBatteryDispatch):
+             power_fraction = 0.0
+         return power_fraction
+ 
+-    def update_soc(self, power_fraction: float, soc0: float) -> float:
++    def update_soc(self, power_fraction: float, soc0: float, time_duration: Optional[float] = None) -> float:
+         """Updates SOC based on power fraction threshold (0.1).
+ 
+         Args:
+             power_fraction (float): Power fraction from heuristic method. Below threshold
+                 is charging, above is discharging.
+             soc0 (float): Initial SOC.
++            time_duration (float, optional): Timestep duration [hr]. Defaults to
++                ``self.time_duration[0]``.
+ 
+         Returns:
+             soc (float): Updated SOC.
+             
+         """
++        dt = self.time_duration[0] if time_duration is None else time_duration
+         if power_fraction > 0.0:
+             discharge_power = power_fraction * self.maximum_power
+             soc = (
+                 soc0
+-                - self.time_duration[0]
++                - dt
+                 * (1 / (self.discharge_efficiency / 100.0) * discharge_power)
+                 / self.capacity
+             )
+@@ -154,7 +157,7 @@ class SimpleBatteryDispatchHeuristic(SimpleBatteryDispatch):
+             charge_power = -power_fraction * self.maximum_power
+             soc = (
+                 soc0
+-                + self.time_duration[0]
++                + dt
+                 * (self.charge_efficiency / 100.0 * charge_power)
+                 / self.capacity
+             )
+@@ -188,22 +191,38 @@ class SimpleBatteryDispatchHeuristic(SimpleBatteryDispatch):
+         """Fixes dispatch model variables based on the fixed dispatch values."""
+         soc0 = self.model.initial_soc.value
+         for t in self.blocks.index_set():
++            dt = self.time_duration[t]
+             dispatch_factor = self._fixed_dispatch[t]
+-            self.blocks[t].soc.fix(self.update_soc(dispatch_factor, soc0))
+-            soc0 = self.blocks[t].soc.value
++            soc_next = self.update_soc(dispatch_factor, soc0, time_duration=dt)
++            self.blocks[t].soc.fix(soc_next)
+ 
+             if dispatch_factor == 0.0:
+                 # Do nothing
+                 self.blocks[t].charge_power.fix(0.0)
+                 self.blocks[t].discharge_power.fix(0.0)
+             elif dispatch_factor > 0.0:
+-                # Discharging
++                # Discharging: keep power consistent with any SOC clamping
++                actual_discharge = max(
++                    0.0,
++                    (soc0 - soc_next)
++                    * self.capacity
++                    * (self.discharge_efficiency / 100.0)
++                    / dt,
++                )
+                 self.blocks[t].charge_power.fix(0.0)
+-                self.blocks[t].discharge_power.fix(dispatch_factor * self.maximum_power)
++                self.blocks[t].discharge_power.fix(actual_discharge)
+             elif dispatch_factor < 0.0:
+-                # Charging
++                # Charging: keep power consistent with any SOC clamping
++                actual_charge = max(
++                    0.0,
++                    (soc_next - soc0)
++                    * self.capacity
++                    / (dt * (self.charge_efficiency / 100.0)),
++                )
+                 self.blocks[t].discharge_power.fix(0.0)
+-                self.blocks[t].charge_power.fix(-dispatch_factor * self.maximum_power)
++                self.blocks[t].charge_power.fix(actual_charge)
++
++            soc0 = soc_next
+ 
+     @property
+     def fixed_dispatch(self) -> list:
+diff --git a/tests/hopp/test_simple_battery_heuristic.py b/tests/hopp/test_simple_battery_heuristic.py
+new file mode 100644
+index 0000000..2e847a6
+--- /dev/null
++++ b/tests/hopp/test_simple_battery_heuristic.py
+@@ -0,0 +1,104 @@
++import pathlib
++import sys
++import types
++import numpy as np
++import pyomo.environ as pyo
++import pytest
++
++
++def _load_heuristic_cls():
++    try:
++        from hopp.simulation.technologies.dispatch.power_storage.simple_battery_dispatch_heuristic import (
++            SimpleBatteryDispatchHeuristic,
++        )
++        return SimpleBatteryDispatchHeuristic
++    except ModuleNotFoundError:
++        pass
++    root = pathlib.Path(__file__).resolve().parents[2] / "hopp"
++    saved = {}
++    mods = {}
++    for pkg in [
++        "hopp", "hopp.simulation", "hopp.simulation.technologies",
++        "hopp.simulation.technologies.dispatch",
++        "hopp.simulation.technologies.dispatch.power_storage",
++        "hopp.simulation.technologies.ldes",
++        "hopp.simulation.technologies.financial",
++    ]:
++        m = types.ModuleType(pkg)
++        m.__path__ = [str(root / pkg.replace(".", "/").removeprefix("hopp/"))]
++        mods[pkg] = m
++    pysam = types.ModuleType("PySAM")
++    for sub, cls in [("BatteryStateful", "BatteryStateful"), ("Singleowner", "Singleowner")]:
++        sm = types.ModuleType(f"PySAM.{sub}")
++        setattr(sm, cls, object)
++        setattr(pysam, sub, sm)
++        mods[f"PySAM.{sub}"] = sm
++    mods["PySAM"] = pysam
++    ldes_mod = types.ModuleType("hopp.simulation.technologies.ldes.ldes_system_model")
++    ldes_mod.LDES = type("LDES", (), {})
++    mods["hopp.simulation.technologies.ldes.ldes_system_model"] = ldes_mod
++    mods["hopp.simulation.technologies.financial"].FinancialModelType = object
++    for k, v in mods.items():
++        saved[k] = sys.modules.get(k)
++        sys.modules[k] = v
++    from hopp.simulation.technologies.dispatch.power_storage.simple_battery_dispatch_heuristic import (
++        SimpleBatteryDispatchHeuristic,
++    )
++    return SimpleBatteryDispatchHeuristic
++
++
++def test_simple_battery_heuristic_variable_dt_and_soc_clamping():
++    """Heuristic fixed power must respect timestep duration and SOC clamping."""
++    Cls = _load_heuristic_cls()
++
++    class _FakeBatt:
++        def __init__(self):
++            self.vals = {
++                "nominal_energy": 10000.0,
++                "minimum_SOC": 10.0,
++                "maximum_SOC": 90.0,
++                "initial_SOC": 85.0,
++                "SOC": 85.0,
++                "control_mode": 1.0,
++                "input_power": 0.0,
++            }
++        def value(self, k, v=None):
++            if v is not None:
++                self.vals[k] = v
++            return self.vals[k]
++        def setup(self):
++            pass
++
++    class _FakeFin:
++        def value(self, k):
++            return [0.0] if k == "om_batt_variable_cost" else 5000.0
++
++    class _Opts:
++        include_lifecycle_count = False
++
++    m = pyo.ConcreteModel()
++    idx = pyo.RangeSet(0, 3)
++    m.idx = idx
++    d = Cls(m, idx, _FakeBatt(), _FakeFin(), fixed_dispatch=[-0.8, -0.8, 0.0, 0.0], dispatch_options=_Opts())
++    d.initialize_parameters()
++    d.update_time_series_parameters(0)
++
++    d.time_duration = [0.5, 2.0, 1.0, 1.0]
++    d.initial_soc = 50.0
++    d.user_fixed_dispatch = [0.0, -0.5, 0.0, 0.0]
++    d.set_fixed_dispatch(gen=[10.0] * 4, grid_limit=[10.0] * 4)
++    expected_soc1 = min(0.9, 0.5 + 2.0 * (d.charge_efficiency / 100.0) * 2.5 / 10.0)
++    assert d.blocks[1].soc.value == pytest.approx(expected_soc1, abs=1e-6)
++
++    d.time_duration = [1.0] * 4
++    d.initial_soc = 85.0
++    d.user_fixed_dispatch = [-0.8, -0.8, 0.0, 0.0]
++    d.set_fixed_dispatch(gen=[10.0] * 4, grid_limit=[10.0] * 4)
++    for t in range(4):
++        b = d.blocks[t]
++        prev = d.model.initial_soc.value if t == 0 else d.blocks[t - 1].soc.value
++        rhs = prev + b.time_duration.value * (
++            b.charge_efficiency.value * b.charge_power.value
++            - b.discharge_power.value / b.discharge_efficiency.value
++        ) / b.capacity.value
++        assert b.soc.value == pytest.approx(rhs, abs=1e-6)

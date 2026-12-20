@@ -1,0 +1,56 @@
+diff --git a/gridstatus/ercot.py b/gridstatus/ercot.py
+index f49d498..e073682 100644
+--- a/gridstatus/ercot.py
++++ b/gridstatus/ercot.py
+@@ -1230,17 +1230,17 @@ class Ercot(ISOBase):
+                     df["Interval Start"].dt.hour == 1
+                 )
+                 duplicate_indices = df[date_mask].index
+-                second_idx = duplicate_indices[1]
++                first_idx = duplicate_indices[0]
+                 logger.debug(
+-                    f"Changing timezone for DST duplicate at {df.loc[second_idx, 'Interval Start']}",
++                    f"Changing timezone for DST duplicate at {df.loc[first_idx, 'Interval Start']}",
+                 )
+-                # Change from -06:00 to -05:00 by subtracting 1 hour
+-                df.loc[second_idx, "Interval Start"] = df.loc[
+-                    second_idx,
++                # Change first repeated hour from -06:00 to -05:00 by subtracting 1 hour
++                df.loc[first_idx, "Interval Start"] = df.loc[
++                    first_idx,
+                     "Interval Start",
+                 ] - pd.Timedelta(hours=1)
+-                df.loc[second_idx, "Interval End"] = df.loc[
+-                    second_idx,
++                df.loc[first_idx, "Interval End"] = df.loc[
++                    first_idx,
+                     "Interval End",
+                 ] - pd.Timedelta(hours=1)
+ 
+diff --git a/gridstatus/tests/test_ercot_post_settlements_dst_order.py b/gridstatus/tests/test_ercot_post_settlements_dst_order.py
+new file mode 100644
+index 0000000..6139b03
+--- /dev/null
++++ b/gridstatus/tests/test_ercot_post_settlements_dst_order.py
+@@ -0,0 +1,21 @@
++import pandas as pd
++
++from gridstatus.ercot import Ercot
++
++
++def test_process_post_settlements_load_data_preserves_dst_fallback_order():
++    cols = ["COAST", "EAST", "FWEST", "NORTH", "NCENT", "SOUTH", "SCENT", "WEST", "ERCOT"]
++    rows = [
++        ("11/01/2026 01:00", 100.0),
++        ("11/01/2026 02:00", 200.0),
++        ("11/01/2026 02:00 DST", 300.0),
++        ("11/01/2026 03:00", 400.0),
++    ]
++    df = pd.DataFrame(
++        [[ts] + [v] * 8 + [v * 8] for ts, v in rows],
++        columns=["Hour Ending"] + cols,
++    )
++    out = Ercot()._process_post_settlements_load_data(df)
++    assert out["ERCOT"].tolist() == [800.0, 1600.0, 2400.0, 3200.0]
++    assert out.loc[1, "Interval Start"] == pd.Timestamp("2026-11-01 01:00-05:00")
++    assert out.loc[2, "Interval Start"] == pd.Timestamp("2026-11-01 01:00-06:00")

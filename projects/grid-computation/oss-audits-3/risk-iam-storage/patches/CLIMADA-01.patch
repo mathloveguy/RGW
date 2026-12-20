@@ -1,0 +1,47 @@
+diff --git a/climada/entity/disc_rates/base.py b/climada/entity/disc_rates/base.py
+index fa3d247..ccd4bfb 100755
+--- a/climada/entity/disc_rates/base.py
++++ b/climada/entity/disc_rates/base.py
+@@ -112,13 +112,16 @@ class DiscRates:
+         Returns: climada.entity.DiscRates
+             The selected discrates in the year_range
+         """
++        year_range = np.asarray(year_range)
+         pos_year = np.isin(year_range, self.years)
+         if not np.all(pos_year):
+             LOGGER.info("No discount rates for given years.")
+             return None
+-        pos_year = np.isin(self.years, year_range)
++        idx = np.array(
++            [np.flatnonzero(self.years == year)[0] for year in year_range], dtype=int
++        )
+ 
+-        return DiscRates(years=self.years[pos_year], rates=self.rates[pos_year])
++        return DiscRates(years=self.years[idx], rates=self.rates[idx])
+ 
+     def append(self, disc_rates):
+         """
+diff --git a/climada/entity/disc_rates/test/test_base.py b/climada/entity/disc_rates/test/test_base.py
+index 7815a63..9710e8b 100644
+--- a/climada/entity/disc_rates/test/test_base.py
++++ b/climada/entity/disc_rates/test/test_base.py
+@@ -124,6 +124,19 @@ class TestSelect(unittest.TestCase):
+         self.assertTrue(np.array_equal(sel_disc.years, year_range))
+         self.assertTrue(np.array_equal(sel_disc.rates, disc_rate.rates[10:20]))
+ 
++    def test_select_preserves_order_and_deduplicates(self):
++        """Select returns years in year_range order and keeps the first duplicate."""
++        disc_rate = DiscRates(
++            years=np.array([2022, 2020, 2021, 2021]),
++            rates=np.array([0.20, 0.00, 0.05, 0.10]),
++        )
++        sel = disc_rate.select(np.array([2020, 2021, 2022]))
++        self.assertTrue(np.array_equal(sel.years, np.array([2020, 2021, 2022])))
++        self.assertTrue(np.allclose(sel.rates, np.array([0.00, 0.05, 0.20])))
++        npv = disc_rate.net_present_value(2020, 2022, np.array([100.0, 100.0, 100.0]))
++        expected = 100.0 + (100.0 + 100.0 / 1.05) / 1.00
++        self.assertAlmostEqual(npv, expected)
++
+     def test_select_wrong_pass(self):
+         """Test select wrong time range."""
+         disc_rate = DiscRates(years=np.arange(2000, 2050), rates=np.arange(50))

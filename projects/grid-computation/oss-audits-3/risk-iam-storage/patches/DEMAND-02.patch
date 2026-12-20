@@ -1,0 +1,68 @@
+diff --git a/src/oemof/demand/bdew/heat_building.py b/src/oemof/demand/bdew/heat_building.py
+index 03a9f9a..7e89774 100644
+--- a/src/oemof/demand/bdew/heat_building.py
++++ b/src/oemof/demand/bdew/heat_building.py
+@@ -113,28 +113,21 @@ class HeatBuilding:
+         """
+ 
+         # calculate daily mean temperature
+-        temperature = (
+-            self.df["temperature"]
+-            .resample("D")
+-            .mean()
+-            .reindex(self.df.index)
+-            .ffill()
+-            .bfill()
+-        )
++        daily_temperature = self.df["temperature"].resample("D").mean()
+ 
+         if how == "geometric_series":
+-            temperature_mean = (
+-                temperature
+-                + 0.5 * np.roll(temperature, 24)
+-                + 0.25 * np.roll(temperature, 48)
+-                + 0.125 * np.roll(temperature, 72)
++            daily_temperature = (
++                daily_temperature
++                + 0.5 * np.roll(daily_temperature, 1)
++                + 0.25 * np.roll(daily_temperature, 2)
++                + 0.125 * np.roll(daily_temperature, 3)
+             ) / 1.875
+         elif how == "mean":
+-            temperature_mean = temperature
++            pass
+         else:
+-            temperature_mean = None
++            return None
+ 
+-        return temperature_mean
++        return daily_temperature.reindex(self.df.index).ffill().bfill()
+ 
+     def get_temperature_interval(self):
+         """Appoints the corresponding temperature interval to each temperature
+diff --git a/tests/test_particular_profiles.py b/tests/test_particular_profiles.py
+index a2e0393..f61656a 100644
+--- a/tests/test_particular_profiles.py
++++ b/tests/test_particular_profiles.py
+@@ -298,3 +298,21 @@ def test_ww_only_sigmoid_parameters():
+     assert (
+         d != 0
+     )  # Ensure d is not zero as it should be the only parameter used
++
++
++def test_weighted_temperature_subhourly_uses_daily_lags():
++    """Geometric daily-mean thermal inertia lags by days, not rows."""
++    idx = pd.date_range("2025-01-01", periods=10 * 96, freq="15min")
++    temp = pd.Series(np.where(idx < "2025-01-06", 0.0, 10.0), index=idx)
++    hb = HeatBuilding(
++        df_index=idx,
++        temperature=temp,
++        annual_heat_demand=10000,
++        shlp_type="EFH",
++        wind_class=0,
++        building_class=1,
++        holidays=[],
++    )
++    hb.df["temperature"] = temp.values
++    wt_day6 = hb.weighted_temperature(how="geometric_series").loc["2025-01-06"]
++    assert np.allclose(wt_day6.to_numpy(), 10.0 / 1.875)

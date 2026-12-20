@@ -1,0 +1,160 @@
+diff --git a/fine/conversion.py b/fine/conversion.py
+index e7164cf..efc9fa9 100644
+--- a/fine/conversion.py
++++ b/fine/conversion.py
+@@ -1069,7 +1069,7 @@ class ConversionModel(ComponentModel):
+ 
+     def interPeriodRamping(self, esM, pyM, rampingType):
+         """Add inter-period ramping constraints for operation variables.
+-        This enforces a maximum allowed change in the dispatch between the last time step of period p–1 and the first time step of period p.
++        This enforces a maximum allowed change in the dispatch between the last time step of each typical period and the first time step of the following typical period according to ``esM.periodsOrder``.
+         """
+         compDict, abbrvName = self.componentsDict, self.abbrvName
+ 
+@@ -1087,29 +1087,47 @@ class ConversionModel(ComponentModel):
+         else:
+             numberOfTimeSteps = len(esM.segmentsPerPeriod)
+ 
+-        def ramping_inter_period(pyM, loc, compName, ip, p, t):
++        transitions_by_ip = {
++            ip: sorted(
++                {
++                    (int(order[i - 1]), int(order[i]))
++                    for i in range(1, len(order))
++                }
++            )
++            for ip, order in esM.periodsOrder.items()
++        }
++        inter_period_index = [
++            (loc, compName, ip, p_prev, p_curr)
++            for (loc, compName, ip) in constrSetRamp
++            for (p_prev, p_curr) in transitions_by_ip.get(ip, [])
++        ]
++        if not inter_period_index:
++            return
++
++        set_name = f"interPeriodRampSet_{rampingType}_{abbrvName}"
++        setattr(pyM, set_name, pyomo.Set(dimen=5, initialize=inter_period_index))
++
++        def ramping_inter_period(pyM, loc, compName, ip, p_prev, p_curr):
+             rampRateMax = getattr(compDict[compName], rampingType)
+             timeStepLength = (
+-                esM.hoursPerSegment[ip][p, t]
++                esM.hoursPerSegment[ip][p_curr, 0]
+                 if pyM.hasSegmentation
+                 else esM.hoursPerTimeStep
+             )
+-            if p != 0 and t == 0:
+-                return (
+-                    factor
+-                    * (
+-                        opVar[loc, compName, ip, p - 1, numberOfTimeSteps - 1]
+-                        - opVar[loc, compName, ip, p, t]
+-                    )
+-                    <= rampRateMax * timeStepLength * capVar[loc, compName, ip]
++            return (
++                factor
++                * (
++                    opVar[loc, compName, ip, p_prev, numberOfTimeSteps - 1]
++                    - opVar[loc, compName, ip, p_curr, 0]
+                 )
+-            return pyomo.Constraint.Skip
++                <= rampRateMax * timeStepLength * capVar[loc, compName, ip]
++            )
+ 
+         setattr(
+             pyM,
+             f"ConstrInterPeriod_{rampingType}_{abbrvName}",
+             pyomo.Constraint(
+-                constrSetRamp, pyM.intraYearTimeSet, rule=ramping_inter_period
++                getattr(pyM, set_name), rule=ramping_inter_period
+             ),
+         )
+ 
+diff --git a/test/test_ramping_constraints.py b/test/test_ramping_constraints.py
+index 5dc3e13..4726840 100644
+--- a/test/test_ramping_constraints.py
++++ b/test/test_ramping_constraints.py
+@@ -68,9 +68,10 @@ def maximize_period_boundary_jump_up(esM):
+     )
+ 
+     pyM = esM.pyM
+-    last_timestep_p0 = max(t for (p, t) in pyM.intraYearTimeSet if p == 0)
+-    key_before = ("test", "Electrolyzer", 0, 0, last_timestep_p0)
+-    key_after = ("test", "Electrolyzer", 0, 1, 0)
++    p_prev, p_curr = [int(p) for p in esM.periodsOrder[0][:2]]
++    last_timestep_prev = max(t for (p, t) in pyM.intraYearTimeSet if p == p_prev)
++    key_before = ("test", "Electrolyzer", 0, p_prev, last_timestep_prev)
++    key_after = ("test", "Electrolyzer", 0, p_curr, 0)
+ 
+     for obj in pyM.component_objects(pyo.Objective, active=True):
+         obj.deactivate()
+@@ -92,10 +93,11 @@ def maximize_period_boundary_jump_down(esM):
+     )
+     pyM = esM.pyM
+ 
+-    # Last timestep of period 0, first timestep of period 1
+-    last_timestep_p0 = max(t for (p, t) in pyM.intraYearTimeSet if p == 0)
+-    key_before = ("test", "Electrolyzer", 0, 0, last_timestep_p0)
+-    key_after = ("test", "Electrolyzer", 0, 1, 0)
++    # Last timestep of first chronological period, first timestep of next period
++    p_prev, p_curr = [int(p) for p in esM.periodsOrder[0][:2]]
++    last_timestep_prev = max(t for (p, t) in pyM.intraYearTimeSet if p == p_prev)
++    key_before = ("test", "Electrolyzer", 0, p_prev, last_timestep_prev)
++    key_after = ("test", "Electrolyzer", 0, p_curr, 0)
+ 
+     # Replace existing objectives
+     for obj in pyM.component_objects(pyo.Objective, active=True):
+@@ -131,8 +133,9 @@ def test_real_esm_tsa_interperiod_rampup_enforcement():
+     op_after_B = pyo.value(model_B.op_conv[key_after])
+     jump_constrained = op_after_B - op_before_B
+ 
+-    # Inter-period ramp-up constraint
+-    constraint_key = ("test", "Electrolyzer", 0, 1, 0)
++    # Inter-period ramp-up constraint following chronological periodsOrder
++    p_prev, p_curr = key_before[3], key_after[3]
++    constraint_key = ("test", "Electrolyzer", 0, p_prev, p_curr)
+ 
+     assert hasattr(model_B, "ConstrInterPeriod_rampUpMax_conv")
+     assert not hasattr(model_A, "ConstrInterPeriod_rampUpMax_conv")
+@@ -191,8 +194,9 @@ def test_real_esm_tsa_interperiod_rampdown_enforcement():
+     op_after_B = pyo.value(model_B.op_conv[key_after])
+     drop_constrained = op_before_B - op_after_B
+ 
+-    # Active inter-period ramp-down constraint at (ip=0, p=1, t=0)
+-    constraint_key = ("test", "Electrolyzer", 0, 1, 0)
++    # Active inter-period ramp-down constraint following chronological periodsOrder
++    p_prev, p_curr = key_before[3], key_after[3]
++    constraint_key = ("test", "Electrolyzer", 0, p_prev, p_curr)
+     constraint = model_B.ConstrInterPeriod_rampDownMax_conv[constraint_key]
+ 
+     # Read coefficient in front of capacity from linear repn
+@@ -210,7 +214,7 @@ def test_real_esm_tsa_interperiod_rampdown_enforcement():
+     timestep = abs(cap_coefficient) / ramp_down
+     expected_limit = ramp_down * timestep * cap_B
+     timeStepLengthESM = (
+-        system_B.hoursPerSegment[0][1, 0]
++        system_B.hoursPerSegment[0][p_curr, 0]
+         if system_B.pyM.hasSegmentation
+         else system_B.hoursPerTimeStep
+     )
+@@ -245,3 +249,19 @@ def test_no_interperiod_constraint_if_no_ramp_limits():
+ 
+     assert not hasattr(pyM, "ConstrInterPeriod_rampUpMax_conv")
+     assert not hasattr(pyM, "ConstrInterPeriod_rampDownMax_conv")
++
++
++def test_interperiod_ramping_follows_periods_order():
++    """Ensure inter-period ramping links consecutive entries of periodsOrder."""
++    esM = build_test_system(rampUp=0.2, rampDown=0.2)
++    esM.aggregateTemporally(numberOfTypicalPeriods=3, numberOfTimeStepsPerPeriod=16)
++    esM.periodsOrder = {0: [0, 2, 1]}
++    esM.declareOptimizationProblem(timeSeriesAggregation=True)
++
++    for con_name in (
++        "ConstrInterPeriod_rampUpMax_conv",
++        "ConstrInterPeriod_rampDownMax_conv",
++    ):
++        con = getattr(esM.pyM, con_name)
++        pairs = {(k[3], k[4]) for k in con}
++        assert pairs == {(0, 2), (2, 1)}

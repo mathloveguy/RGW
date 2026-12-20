@@ -1,0 +1,56 @@
+diff --git a/scripts/build_ptes_operations/ptes_temperature_approximator.py b/scripts/build_ptes_operations/ptes_temperature_approximator.py
+index 4488ed8..c3cd26d 100644
+--- a/scripts/build_ptes_operations/ptes_temperature_approximator.py
++++ b/scripts/build_ptes_operations/ptes_temperature_approximator.py
+@@ -101,8 +101,13 @@ class PtesTemperatureApproximator:
+             Normalized delta T values between 0 and 1, representing the
+             available storage capacity as a percentage of maximum capacity.
+         """
+-        delta_t = self.top_temperature - self.return_temperature
++        return_temperature = xr.where(
++            self.return_temperature >= self.bottom_temperature,
++            self.return_temperature,
++            self.bottom_temperature,
++        )
++        delta_t = self.top_temperature - return_temperature
+         normalized_delta_t = delta_t / (
+             self.max_ptes_top_temperature - self.bottom_temperature
+         )
+-        return normalized_delta_t.clip(min=0)  # Ensure non-negative values
++        return normalized_delta_t.clip(min=0, max=1)
+diff --git a/test/test_ptes_temperature_approximator.py b/test/test_ptes_temperature_approximator.py
+new file mode 100644
+index 0000000..09ca3e2
+--- /dev/null
++++ b/test/test_ptes_temperature_approximator.py
+@@ -0,0 +1,30 @@
++# SPDX-FileCopyrightText: Contributors to PyPSA-Eur <https://github.com/pypsa/pypsa-eur>
++#
++# SPDX-License-Identifier: MIT
++"""Tests for PTES dynamic capacity bounds in PtesTemperatureApproximator."""
++
++import numpy as np
++import pandas as pd
++import xarray as xr
++
++from scripts.build_ptes_operations.ptes_temperature_approximator import (
++    PtesTemperatureApproximator,
++)
++
++
++def test_e_max_pu_bounded_by_min_bottom_temperature():
++    t = pd.date_range("2050-01-01", periods=4, freq="h")
++    fwd = xr.DataArray([90.0, 70.0, 80.0, 40.0], coords={"time": t}, dims=["time"])
++    ret = xr.DataArray([25.0, 25.0, 50.0, 50.0], coords={"time": t}, dims=["time"])
++
++    ptes = PtesTemperatureApproximator(
++        forward_temperature=fwd,
++        return_temperature=ret,
++        max_ptes_top_temperature=90.0,
++        min_ptes_bottom_temperature=35.0,
++    )
++
++    expected = np.array([1.0, 35.0 / 55.0, 30.0 / 55.0, 0.0])
++    assert np.allclose(ptes.e_max_pu.values, expected)
++    assert (ptes.e_max_pu.values >= 0.0).all()
++    assert (ptes.e_max_pu.values <= 1.0).all()

@@ -1,0 +1,59 @@
+diff --git a/tests/test_specific_transmission_cost_dpf.py b/tests/test_specific_transmission_cost_dpf.py
+new file mode 100644
+index 0000000..53d5d91
+--- /dev/null
++++ b/tests/test_specific_transmission_cost_dpf.py
+@@ -0,0 +1,24 @@
++import os
++import sys
++
++REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
++sys.path.insert(0, REPO)
++import urbs
++
++
++def test_specific_transmission_cost_handles_mixed_tp_and_dc():
++    base = urbs.read_input(os.path.join(REPO, "Input/single_year_example.xlsx"), year=2019)
++    data = {k: v.copy() for k, v in base.items()}
++    data["transmission"] = data["transmission"].copy()
++    data["transmission"]["reactance"] = float("nan")
++    data["transmission"]["base_voltage"] = float("nan")
++    data["transmission"]["difflimit"] = float("nan")
++    data["transmission"].loc[data["transmission"].index[0], ["reactance", "base_voltage", "difflimit"]] = [0.1, 380.0, 30.0]
++    data["transmission"]["var-cost"] = 10.0
++    m = urbs.create_model(data, dt=1, timesteps=range(0, 5))
++    k_dc = next(iter(m.tra_tuples_dc))
++    expr_dc = str(m.def_specific_transmission_cost[k_dc + ("Variable",)].expr)
++    assert "e_tra_abs[" in expr_dc and "e_tra_in[" not in expr_dc
++    k_tp = next(iter(m.tra_tuples_tp))
++    expr_tp = str(m.def_specific_transmission_cost[k_tp + ("Variable",)].expr)
++    assert "e_tra_in[" in expr_tp and "e_tra_abs[" not in expr_tp
+diff --git a/urbs/features/transmission.py b/urbs/features/transmission.py
+index 494c029..521a94b 100644
+--- a/urbs/features/transmission.py
++++ b/urbs/features/transmission.py
+@@ -458,14 +458,16 @@ def specific_transmission_cost(m, stf, sit, sit_, tra, com, cost_type):
+ 
+     elif cost_type == 'Variable':
+         if m.mode['dpf']:
+-            cost_spec_transmission = sum(m.e_tra_in[tm, stf, sit, sit_, tra, com] * m.weight *
+-                                         m.transmission_dict['var-cost'][stf, sit, sit_, tra, com] *
+-                                         m.transmission_dict['cost_factor'][stf, sit, sit_, tra, com]
+-                                         for tm in m.tm) + \
+-                                     sum(m.e_tra_abs[tm, stf, sit, sit_, tra, com] * m.weight *
+-                                         m.transmission_dict['var-cost'][stf, sit, sit_, tra, com] *
+-                                         m.transmission_dict['cost_factor'][stf, sit, sit_, tra, com]
+-                                         for tm in m.tm)
++            if (stf, sit, sit_, tra, com) in m.tra_tuples_dc:
++                cost_spec_transmission = sum(m.e_tra_abs[tm, stf, sit, sit_, tra, com] * m.weight *
++                                             m.transmission_dict['var-cost'][stf, sit, sit_, tra, com] *
++                                             m.transmission_dict['cost_factor'][stf, sit, sit_, tra, com]
++                                             for tm in m.tm)
++            else:
++                cost_spec_transmission = sum(m.e_tra_in[tm, stf, sit, sit_, tra, com] * m.weight *
++                                             m.transmission_dict['var-cost'][stf, sit, sit_, tra, com] *
++                                             m.transmission_dict['cost_factor'][stf, sit, sit_, tra, com]
++                                             for tm in m.tm)
+             return m.transmission_costs[stf, sit, sit_, tra, com, cost_type] == cost_spec_transmission
+         else:
+             cost_spec_transmission = sum(m.e_tra_in[tm, stf, sit, sit_, tra, com] * m.weight *

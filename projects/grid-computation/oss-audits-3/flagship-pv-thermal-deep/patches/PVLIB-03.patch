@@ -1,0 +1,64 @@
+diff --git a/pvlib/ivtools/sdm/_fit_desoto_pvsyst_sandia.py b/pvlib/ivtools/sdm/_fit_desoto_pvsyst_sandia.py
+index b0b7c6f..cd4b448 100644
+--- a/pvlib/ivtools/sdm/_fit_desoto_pvsyst_sandia.py
++++ b/pvlib/ivtools/sdm/_fit_desoto_pvsyst_sandia.py
+@@ -192,8 +192,9 @@ def _extract_sdm_params(ee, tc, iph, io, rs, rsh, n, u, specs, const,
+ 
+         # Estimate R_sh_ref
+         nans = np.isnan(rsh)
+-        x = const['E0'] / ee[np.logical_and(u, ee > 400, ~nans)]
+-        y = rsh[np.logical_and(u, ee > 400, ~nans)]
++        mask = np.logical_and.reduce([u, ee > 400, ~nans])
++        x = const['E0'] / ee[mask]
++        y = rsh[mask]
+         new_x = sm.add_constant(x)
+         beta = sm.RLM(y, new_x).fit()
+         R_sh_ref = beta.params[1]
+@@ -217,7 +218,7 @@ def _extract_sdm_params(ee, tc, iph, io, rs, rsh, n, u, specs, const,
+ 
+     # Estimate R_s
+     nans = np.isnan(rs)
+-    R_s = np.mean(rs[np.logical_and(u, ee > 400, ~nans)])
++    R_s = np.mean(rs[np.logical_and.reduce([u, ee > 400, ~nans])])
+ 
+     params['I_L_ref'] = I_L_ref
+     params['I_o_ref'] = I_o_ref
+diff --git a/tests/ivtools/sdm/test__fit_desoto_pvsyst_sandia.py b/tests/ivtools/sdm/test__fit_desoto_pvsyst_sandia.py
+index d186800..ae32215 100644
+--- a/tests/ivtools/sdm/test__fit_desoto_pvsyst_sandia.py
++++ b/tests/ivtools/sdm/test__fit_desoto_pvsyst_sandia.py
+@@ -102,3 +102,34 @@ def test__calc_theta_phi_exact_vector():
+     assert np.isnan(theta[1])
+     assert np.isnan(phi[0])
+     assert_allclose(phi[1], 2.2079, atol=.0001)
++
++
++def test__extract_sdm_params_filters_nans():
++    from scipy import constants
++    from pvlib.ivtools.sdm._fit_desoto_pvsyst_sandia import _extract_sdm_params
++
++    pytest.importorskip('statsmodels')
++    ee = np.array([1000.0, 800.0, 600.0, 500.0, 900.0])
++    tc = np.array([25.0, 25.0, 25.0, 25.0, 25.0])
++    iph = np.array([9.0, 7.2, 5.4, 4.5, 8.1])
++    io = np.array([1e-9] * 5)
++    n = np.array([1.2] * 5)
++    u = np.array([True] * 5)
++    specs = {'alpha_sc': 0.004}
++    const = {'E0': 1000.0, 'T0': 25.0, 'k': constants.k, 'q': constants.e}
++
++    rs1 = np.array([0.3] * 5)
++    rsh1 = np.array([300.0, np.nan, 350.0, 400.0, 320.0])
++    res1 = _extract_sdm_params(
++        ee, tc, iph, io, rs1, rsh1, n, u, specs, const, model='desoto'
++    )
++    assert np.isfinite(res1['R_sh_ref'])
++    assert_allclose(res1['R_s'], 0.3)
++
++    rs2 = np.array([0.3, 0.3, np.nan, 0.3, 0.3])
++    rsh2 = np.array([300.0, 320.0, 350.0, 400.0, 310.0])
++    res2 = _extract_sdm_params(
++        ee, tc, iph, io, rs2, rsh2, n, u, specs, const, model='desoto'
++    )
++    assert np.isfinite(res2['R_s'])
++    assert_allclose(res2['R_s'], 0.3)

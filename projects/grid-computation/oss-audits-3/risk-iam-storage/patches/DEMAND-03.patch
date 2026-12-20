@@ -1,0 +1,44 @@
+diff --git a/src/oemof/demand/bdew/heat_building.py b/src/oemof/demand/bdew/heat_building.py
+index 03a9f9a..33aa887 100644
+--- a/src/oemof/demand/bdew/heat_building.py
++++ b/src/oemof/demand/bdew/heat_building.py
+@@ -206,7 +206,9 @@ class HeatBuilding:
+ 
+         temperature_rounded = [ceil(i) for i in self.df["temperature_geo"]]
+ 
+-        temperature_interval = [intervals[i] for i in temperature_rounded]
++        temperature_interval = [
++            intervals[min(max(i, -20), 40)] for i in temperature_rounded
++        ]
+ 
+         return np.transpose(np.array(temperature_interval))
+ 
+diff --git a/tests/test_particular_profiles.py b/tests/test_particular_profiles.py
+index a2e0393..88e318c 100644
+--- a/tests/test_particular_profiles.py
++++ b/tests/test_particular_profiles.py
+@@ -274,6 +274,24 @@ class TestIndustrialLoadProfile:
+         assert np.isclose(df.sum(), 1.0)
+ 
+ 
++def test_get_temperature_interval_clamps_out_of_range():
++    """Temperatures outside [-20, 40] C clamp to boundary intervals 1 and 10."""
++    idx = pd.date_range("2025-01-01", periods=24, freq="h")
++    hb = HeatBuilding(
++        df_index=idx,
++        temperature=pd.Series(-25.0, index=idx),
++        annual_heat_demand=10000,
++        shlp_type="EFH",
++        wind_class=0,
++        building_class=1,
++        holidays=[],
++    )
++    hb.df["temperature_geo"] = [-25.0, -21.0, 40.5, 45.0] * 6
++    got = hb.get_temperature_interval()
++    expected = np.array([1, 1, 10, 10] * 6)
++    assert np.array_equal(got, expected)
++
++
+ def test_ww_only_sigmoid_parameters():
+     """
+     Test HeatBuilding sigmoid parameters with ww_only flag set to True

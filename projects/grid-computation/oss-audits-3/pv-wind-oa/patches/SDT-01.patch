@@ -1,0 +1,72 @@
+diff --git a/solardatatools/algorithms/clear_sky_detection.py b/solardatatools/algorithms/clear_sky_detection.py
+index 2c16f81..f8b4cea 100644
+--- a/solardatatools/algorithms/clear_sky_detection.py
++++ b/solardatatools/algorithms/clear_sky_detection.py
+@@ -90,17 +90,22 @@ class ClearSkyDetection:
+             cum_loss[1, t] += min(
+                 cum_loss[0, t - 1] + self.stickiness_low, cum_loss[1, t - 1]
+             )
+-        Z = np.argmin(cum_loss, axis=0)
+-        # Z = np.zeros(self.T, dtype=int)
+-        # Z[-1] = np.argmin(cum_loss[:, -1])
+-        # for t in range(self.T - 2, -1, -1):
+-        #     prev = Z[t + 1]
+-        #     if prev == 0:
+-        #         Z[t] = prev if (cum_loss[prev, t]
+-        #                         <= cum_loss[1 - prev, t] + self.stickiness_high) else 1 - prev
+-        #     if prev == 1:
+-        #         Z[t] = prev if (cum_loss[prev, t]
+-        #                         <= cum_loss[1 - prev, t] + self.stickiness_low) else 1 - prev
++        Z = np.zeros(self.T, dtype=int)
++        Z[-1] = np.argmin(cum_loss[:, -1])
++        for t in range(self.T - 2, -1, -1):
++            prev = Z[t + 1]
++            if prev == 0:
++                Z[t] = (
++                    prev
++                    if (cum_loss[prev, t] <= cum_loss[1 - prev, t] + self.stickiness_high)
++                    else 1 - prev
++                )
++            if prev == 1:
++                Z[t] = (
++                    prev
++                    if (cum_loss[prev, t] <= cum_loss[1 - prev, t] + self.stickiness_low)
++                    else 1 - prev
++                )
+         return Z
+ 
+     def run(self):
+diff --git a/tests/solardatatools/test_clear_sky_detection.py b/tests/solardatatools/test_clear_sky_detection.py
+new file mode 100644
+index 0000000..44810b0
+--- /dev/null
++++ b/tests/solardatatools/test_clear_sky_detection.py
+@@ -0,0 +1,28 @@
++import numpy as np
++
++from solardatatools.algorithms.clear_sky_detection import ClearSkyDetection
++
++
++def _path_cost(path, L, stickiness_high, stickiness_low):
++    cost = sum(float(L[path[t], t]) for t in range(L.shape[1]))
++    for t in range(L.shape[1] - 1):
++        if path[t] == 1 and path[t + 1] == 0:
++            cost += stickiness_high
++        elif path[t] == 0 and path[t + 1] == 1:
++            cost += stickiness_low
++    return cost
++
++
++def test_find_optimal_path_backtracks_global_optimum():
++    csd = ClearSkyDetection.__new__(ClearSkyDetection)
++    csd.T = 3
++    csd.stickiness_high = 5.0
++    csd.stickiness_low = 5.0
++    L = np.array([[0.0, 2.0, 10.0], [1.0, 2.1, 0.0]])
++    actual = csd.find_optimal_path(L)
++    best_cost = min(
++        _path_cost(p, L, csd.stickiness_high, csd.stickiness_low)
++        for p in [(a, b, c) for a in (0, 1) for b in (0, 1) for c in (0, 1)]
++    )
++    assert np.isclose(_path_cost(actual, L, csd.stickiness_high, csd.stickiness_low), best_cost)
++    assert list(actual) == [1, 1, 1]

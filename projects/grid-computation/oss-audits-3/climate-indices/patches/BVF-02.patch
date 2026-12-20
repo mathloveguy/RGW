@@ -1,0 +1,56 @@
+diff --git a/bifacialvf/tests/test_vf.py b/bifacialvf/tests/test_vf.py
+index 24e31ed..d8f9fd9 100644
+--- a/bifacialvf/tests/test_vf.py
++++ b/bifacialvf/tests/test_vf.py
+@@ -33,4 +33,36 @@ def test_getSkyConfigurationsRowtype(rowtype, expected):
+     Benchmark against to the master branch on 2018-08-20 at 91e785d.
+     """
+     assert np.allclose(
+-        getSkyConfigurationFactors(rowtype, beta=20, C=1, D=1), expected)
+\ No newline at end of file
++        getSkyConfigurationFactors(rowtype, beta=20, C=1, D=1), expected)
++
++
++def test_getFrontSurfaceIrradiances_single_respects_shaded_ground():
++    import math
++    from bifacialvf import vf
++
++    base = dict(
++        rowType="single",
++        maxShadow=0.5,
++        PVfrontSurface="glass",
++        beta=30.0,
++        sazm=180.0,
++        dni=800.0,
++        dhi=100.0,
++        C=0.5,
++        D=2.0,
++        albedo=0.25,
++        zen=math.radians(40.0),
++        azm=math.radians(180.0),
++        cellRows=4,
++        pvFrontSH=0.0,
++    )
++    ghi_h, *_ = vf.perezComp(
++        800.0, 100.0, 0.25, math.radians(40.0), 0.0, math.radians(40.0)
++    )
++    _, single_shaded, _ = vf.getFrontSurfaceIrradiances(
++        **base, frontGroundGHI=[0.0] * 100
++    )
++    _, single_unshaded, _ = vf.getFrontSurfaceIrradiances(
++        **base, frontGroundGHI=[ghi_h] * 100
++    )
++    assert single_unshaded[0] - single_shaded[0] > 1.0
+diff --git a/bifacialvf/vf.py b/bifacialvf/vf.py
+index f662acd..952510b 100644
+--- a/bifacialvf/vf.py
++++ b/bifacialvf/vf.py
+@@ -655,7 +655,7 @@ def getFrontSurfaceIrradiances(rowType, maxShadow, PVfrontSurface, beta, sazm,
+             
+                 projectedX1 = 100.0 * projectedX1 / rtr;                        # Normalize projections and multiply by 100
+                 projectedX2 = 100.0 * projectedX2 / rtr;
+-                if ((rowType == "first" or rowType == "single") and (abs(projectedX1) > rtr or abs(projectedX2) > rtr)):    #4/19/2016
++                if ((rowType == "first" or rowType == "single") and (abs(projectedX1) > 99.0 or abs(projectedX2) > 99.0)):    #4/19/2016
+                 
+                     actualGroundGHI = ghi;                                      # Use total value if projection > rtr for "first" or "single"
+                 

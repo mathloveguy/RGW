@@ -1,0 +1,29 @@
+diff --git a/src/otoole/results/result_package.py b/src/otoole/results/result_package.py
+index d884c5f..cd11b85 100644
+--- a/src/otoole/results/result_package.py
++++ b/src/otoole/results/result_package.py
+@@ -1216,6 +1216,7 @@ def discount_factor(
+         )
+ 
+     if regions and years:
++        discount_rate = discount_rate.copy()
+         discount_rate["YEAR"] = [years] * len(discount_rate)
+         discount_factor = discount_rate.explode("YEAR").reset_index(level="REGION")
+         discount_factor["YEAR"] = discount_factor["YEAR"].astype("int64")
+diff --git a/tests/results/test_discount_factor_no_mutate.py b/tests/results/test_discount_factor_no_mutate.py
+new file mode 100644
+index 0000000..5212bdd
+--- /dev/null
++++ b/tests/results/test_discount_factor_no_mutate.py
+@@ -0,0 +1,11 @@
++import pandas as pd
++
++from otoole.results.result_package import discount_factor
++
++
++def test_discount_factor_does_not_mutate_input():
++    dr = pd.DataFrame(
++        {"REGION": ["R1", "R2"], "VALUE": [0.05, 0.10]}
++    ).set_index("REGION")
++    discount_factor(["R1", "R2"], [2020, 2021], dr, 0.0)
++    assert list(dr.columns) == ["VALUE"]

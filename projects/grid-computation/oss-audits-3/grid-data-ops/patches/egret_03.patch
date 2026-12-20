@@ -1,0 +1,90 @@
+diff --git a/egret/model_library/unit_commitment/startup_costs.py b/egret/model_library/unit_commitment/startup_costs.py
+index b4ad5a4..9b8be0b 100644
+--- a/egret/model_library/unit_commitment/startup_costs.py
++++ b/egret/model_library/unit_commitment/startup_costs.py
+@@ -739,7 +739,7 @@ def pochet_wolsey_startup_costs(model, add_startup_cost_var=True):
+ 
+     def ShutdownTimePeriods_generator(m,g):
+         ## adds the necessary index for starting-up after a shutdown before the time horizon began
+-        T0State = value(m.UnitOnT0State[g])
++        T0State = int(round(value(m.UnitOnT0State[g])/value(m.TimePeriodLengthHours)))
+         UT = value(m.ScaledMinimumUpTime[g])
+         DT = value(m.ScaledMinimumDownTime[g])
+         if T0State > 0:
+@@ -754,7 +754,7 @@ def pochet_wolsey_startup_costs(model, add_startup_cost_var=True):
+ 
+     def StartupTimePeriods_generator(m,g):
+         ## adds the necessary index for shutting-down after a startup before the time horizon began
+-        T0State = value(m.UnitOnT0State[g])
++        T0State = int(round(value(m.UnitOnT0State[g])/value(m.TimePeriodLengthHours)))
+         UT = value(m.ScaledMinimumUpTime[g])
+         DT = value(m.ScaledMinimumDownTime[g])
+         if T0State > 0:
+@@ -828,6 +828,6 @@ def pochet_wolsey_startup_costs(model, add_startup_cost_var=True):
+         return m.StartupCost[g,t] == m.StartupCosts[g].last()*m.UnitStart[g,t] + \
+                                       sum( (m.StartupCosts[g].at(s) - m.StartupCosts[g].last()) * \
+                                          sum( m.ShutdownStartupIndicator[g,tp,t] for tp in m.ShutdownTimePeriods[g] \
+-                                           if (m.StartupLags[g].at(s) <= t - tp < (m.StartupLags[g].at(s+1))) ) \
++                                           if (m.ScaledStartupLags[g].at(s) <= t - tp < (m.ScaledStartupLags[g].at(s+1))) ) \
+                                          for s in m.StartupCostIndices[g] if s < len(m.StartupCostIndices[g]))
+     model.ComputeStartupCost=Constraint(model.ThermalGenerators, model.TimePeriods, rule=ComputeStartupCost_rule)
+diff --git a/egret/models/tests/test_pochet_wolsey_subhourly.py b/egret/models/tests/test_pochet_wolsey_subhourly.py
+new file mode 100644
+index 0000000..0e7e372
+--- /dev/null
++++ b/egret/models/tests/test_pochet_wolsey_subhourly.py
+@@ -0,0 +1,54 @@
++import copy
++import json
++import os
++
++from pyomo.core.expr.visitor import identify_variables
++
++from egret.data.model_data import ModelData
++from egret.models.unit_commitment import _get_uc_model
++
++
++def test_pochet_wolsey_startup_costs_subhourly_scaling():
++    inst = os.path.join(
++        os.path.dirname(__file__), "uc_test_instances", "tiny_uc_1.json"
++    )
++    md = copy.deepcopy(json.load(open(inst, "r")))
++    md["system"]["time_period_length_minutes"] = 30
++    md["system"]["time_keys"] = [str(i) for i in range(1, 9)]
++    for load in md["elements"]["load"].values():
++        load["p_load"]["values"] = load["p_load"]["values"][:8]
++    for gd in md["elements"]["generator"].values():
++        if gd.get("generator_type") == "thermal":
++            gd["must_run"] = False
++            gd["startup_cost"] = [[0.5, 100.0], [1.5, 500.0]]
++            gd["initial_status"] = -1
++            gd["initial_p_output"] = 0.0
++            gd["min_up_time"] = 0.5
++            gd["min_down_time"] = 0.5
++        elif gd.get("generator_type") == "renewable":
++            gd["p_max"] = {"data_type": "time_series", "values": [0.0] * 8}
++            gd["p_min"] = {"data_type": "time_series", "values": [0.0] * 8}
++
++    m = _get_uc_model(
++        ModelData(md),
++        [
++            "garver_3bin_vars",
++            "garver_power_vars",
++            "garver_power_avail_vars",
++            "MLR_generation_limits",
++            "damcikurt_ramping",
++            "KOW_production_costs",
++            "rajan_takriti_UT_DT",
++            "pochet_wolsey_startup_costs",
++            "copperplate_power_flow",
++        ],
++        relax_binaries=False,
++    )
++    assert sorted(m.ShutdownTimePeriods["GEN1_0_t"])[0] == -1
++    hot_arcs = {
++        (v.index()[1], v.index()[2])
++        for v in identify_variables(m.ComputeStartupCost["GEN1_0_t", 4].expr)
++        if v.parent_component().name == "ShutdownStartupIndicator"
++    }
++    assert (2, 4) in hot_arcs
++    assert (3, 4) in hot_arcs

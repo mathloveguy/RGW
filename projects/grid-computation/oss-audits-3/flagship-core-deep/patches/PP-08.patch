@@ -1,0 +1,63 @@
+diff --git a/pandapower/grid_equivalents/ward_generation.py b/pandapower/grid_equivalents/ward_generation.py
+index afcd889..09588c9 100644
+--- a/pandapower/grid_equivalents/ward_generation.py
++++ b/pandapower/grid_equivalents/ward_generation.py
+@@ -181,8 +181,8 @@ def _replace_external_area_by_wards(
+             target_bus,
+             0.0,  # np.nan_to_num(-ward_parameter.power_eq[i].real),
+             0.0,  # np.nan_to_num(-ward_parameter.power_eq[i].imag),
+-            ward_parameter_no_power.shunt[i].real * sn / (net_external.res_bus.vm_pu[target_bus] ** 2),
+-            -ward_parameter_no_power.shunt[i].imag * sn / (net_external.res_bus.vm_pu[target_bus] ** 2),
++            ward_parameter_no_power.shunt[i].real * sn,
++            -ward_parameter_no_power.shunt[i].imag * sn,
+             name="network_equivalent",
+         )
+ 
+@@ -290,7 +290,7 @@ def _replace_external_area_by_xwards(
+             target_bus,
+             0.0,  # np.nan_to_num(-xward_parameter.power_eq[i].real),
+             0.0,  # np.nan_to_num(-xward_parameter.power_eq[i].imag),
+-            xward_parameter_no_power.shunt[i].real * sn / xward_parameter_no_power.vm_pu[i] ** 2,
++            xward_parameter_no_power.shunt[i].real * sn,
+             0.0,
+             xward_parameter_no_power.r_ohm[i],
+             np.nan_to_num(xward_parameter_no_power.x_ohm[i]),
+diff --git a/test/grid_equivalents/test_get_equivalent.py b/test/grid_equivalents/test_get_equivalent.py
+index 2112a95..57753c1 100644
+--- a/test/grid_equivalents/test_get_equivalent.py
++++ b/test/grid_equivalents/test_get_equivalent.py
+@@ -749,5 +749,34 @@ def test_ward_admittance():
+     assert np.allclose(net.res_bus.vm_pu.values, res_bus.vm_pu.values)
+ 
+ 
++def test_ward_equivalent_shunt_admittance_off_nominal_voltage():
++    from pandapower.create import create_shunt
++
++    net = pandapowerNet(name="test_ward_off_nominal")
++    create_buses(net, 4, 110.0)
++    create_ext_grid(net, 0, vm_pu=0.90)
++    params = {"r_ohm_per_km": 0.1, "x_ohm_per_km": 0.4, "c_nf_per_km": 0, "max_i_ka": 1}
++    create_lines(net, 0, 1, 10.0, line_params=params)
++    create_lines(net, 0, 3, 10.0, line_params=params)
++    create_lines(net, 1, 2, 10.0, line_params=params)
++    create_lines(net, 3, 2, 10.0, line_params=params)
++    create_shunt(net, 2, q_mvar=-40.0, p_mw=10.0)
++    runpp(net)
++
++    eq_w = get_equivalent(net, eq_type="ward", boundary_buses=[1, 3], internal_buses=[0], adapt_va_degree=True)
++    assert np.allclose(eq_w.ward["ps_mw"].values, 0.0, atol=1e-6)
++    assert np.allclose(eq_w.ward["qs_mvar"].values, 0.0, atol=1e-6)
++
++    eq_x = get_equivalent(net, eq_type="xward", boundary_buses=[1, 3], internal_buses=[0], adapt_va_degree=True)
++    assert np.allclose(eq_x.xward["ps_mw"].values, 0.0, atol=1e-6)
++
++    net.ext_grid.loc[0, "vm_pu"] = 1.10
++    eq_w.ext_grid.loc[0, "vm_pu"] = 1.10
++    runpp(net)
++    runpp(eq_w)
++    assert np.isclose(eq_w.res_ext_grid.at[0, "p_mw"], net.res_ext_grid.at[0, "p_mw"], atol=1e-6)
++    assert np.isclose(eq_w.res_ext_grid.at[0, "q_mvar"], net.res_ext_grid.at[0, "q_mvar"], atol=1e-6)
++
++
+ if __name__ == "__main__":
+     pytest.main(["-x", __file__])

@@ -1,0 +1,62 @@
+diff --git a/egret/model_library/transmission/branch.py b/egret/model_library/transmission/branch.py
+index 0d8fbdb..114439a 100644
+--- a/egret/model_library/transmission/branch.py
++++ b/egret/model_library/transmission/branch.py
+@@ -784,18 +784,18 @@ def declare_eq_contingency_branch_power_ptdf_approx(model, index_set, PTDF, rel_
+     if pfc_is_var:
+         m.eq_pfc_branch = pe.Constraint(con_set)
+     else:
+-        if not isinstance(m.pf, pe.Expression):
+-            raise Exception("Unrecognized type for m.pf", m.pf.pprint())
++        if not isinstance(m.pfc, pe.Expression):
++            raise Exception("Unrecognized type for m.pfc", m.pfc.pprint())
+ 
+     for contingency_name, branch_name in con_set:
+         expr = \
+             get_contingency_power_flow_expr_ptdf_approx(m, contingency_name, branch_name, PTDF, rel_ptdf_tol=rel_ptdf_tol, abs_ptdf_tol=abs_ptdf_tol)
+ 
+         if pfc_is_var:
+-            m.eq_pfc_branch[branch_name] = \
+-                m.pfc[branch_name] == expr
++            m.eq_pfc_branch[contingency_name, branch_name] = \
++                m.pfc[contingency_name, branch_name] == expr
+         else:
+-            m.pfc[branch_name] = expr
++            m.pfc[contingency_name, branch_name] = expr
+ 
+ 
+ def get_power_flow_interface_expr_ptdf(model, interface_name, PTDF, rel_ptdf_tol=None, abs_ptdf_tol=None):
+diff --git a/egret/model_library/transmission/tests/test_contingency_ptdf_approx.py b/egret/model_library/transmission/tests/test_contingency_ptdf_approx.py
+new file mode 100644
+index 0000000..39f712c
+--- /dev/null
++++ b/egret/model_library/transmission/tests/test_contingency_ptdf_approx.py
+@@ -0,0 +1,28 @@
++import unittest
++import pyomo.environ as pe
++from egret.model_library.transmission.branch import declare_eq_contingency_branch_power_ptdf_approx
++
++
++class _DummyPTDF:
++    def get_contingency_branch_const(self, c, b):
++        return 0.0
++
++    def get_contingency_branch_ptdf_abs_max(self, c, b):
++        return 1.0
++
++    def get_contingency_branch_ptdf_iterator(self, c, b):
++        return iter([("b1", 0.5), ("b2", -0.5)])
++
++
++class TestContingencyBranchPowerPtdfApprox(unittest.TestCase):
++    def test_var_and_expression_pfc(self):
++        con_set = [("c1", "l1")]
++        for is_var in (True, False):
++            m = pe.ConcreteModel()
++            m.p_nw = pe.Var(["b1", "b2"], initialize=0.0)
++            m.pfc = pe.Var(con_set) if is_var else pe.Expression(con_set)
++            declare_eq_contingency_branch_power_ptdf_approx(m, con_set, _DummyPTDF())
++            if is_var:
++                self.assertIn(("c1", "l1"), m.eq_pfc_branch)
++            else:
++                self.assertIsNotNone(m.pfc[("c1", "l1")].expr)
