@@ -1,0 +1,12 @@
+diff --git a/floris/core/rotor_velocity.py b/floris/core/rotor_velocity.py
+index 9d62664..729aade 100644
+--- a/floris/core/rotor_velocity.py
++++ b/floris/core/rotor_velocity.py
+@@ -217,7 +217,6 @@ def rotor_effective_velocity(
+ 
+     # Compute the tilt, if using floating turbines
+     rotor_effective_velocities = rotor_velocity_tilt_cosine_correction(
+-        turbine_type_map,
+         tilt_angle,
+         ref_tilt,
+         cosine_loss_exponent_tilt,

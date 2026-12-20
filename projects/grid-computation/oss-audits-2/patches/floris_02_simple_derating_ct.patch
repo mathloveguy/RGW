@@ -1,0 +1,23 @@
+diff --git a/floris/core/turbine/operation_models.py b/floris/core/turbine/operation_models.py
+index 6c093bf..c6fd174 100644
+--- a/floris/core/turbine/operation_models.py
++++ b/floris/core/turbine/operation_models.py
+@@ -353,9 +353,16 @@ class SimpleDeratingTurbine(BaseOperationModel):
+             base_powers = SimpleTurbine.power(
+                 power_thrust_table=power_thrust_table,
+                 velocities=velocities,
+-                air_density=air_density
++                air_density=air_density,
++                average_method=average_method,
++                cubature_weights=cubature_weights,
++            )
++            power_fractions = np.divide(
++                power_setpoints,
++                base_powers,
++                out=np.zeros_like(base_powers, dtype=float),
++                where=base_powers > 0,
+             )
+-            power_fractions = power_setpoints / base_powers
+             thrust_coefficients = power_fractions * base_thrust_coefficients
+             return np.minimum(base_thrust_coefficients, thrust_coefficients)
+ 

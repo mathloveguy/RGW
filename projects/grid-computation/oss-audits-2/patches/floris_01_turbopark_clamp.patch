@@ -1,0 +1,13 @@
+diff --git a/floris/core/wake_velocity/turbopark.py b/floris/core/wake_velocity/turbopark.py
+index 63ad6e0..786c4ef 100644
+--- a/floris/core/wake_velocity/turbopark.py
++++ b/floris/core/wake_velocity/turbopark.py
+@@ -104,7 +104,7 @@ class TurbOParkVelocityDeficit(BaseModel):
+         # Characteristic wake widths from all turbines relative to turbine i
+         dw = characteristic_wake_width(x_dist, ambient_turbulence_intensities, Cts, self.A)
+         epsilon = 0.25 * np.sqrt(
+-            np.min( 0.5 * (1 + np.sqrt(1 - Cts)) / np.sqrt(1 - Cts), 3, keepdims=True )
++            np.minimum(0.5 * (1 + np.sqrt(1 - Cts)) / np.sqrt(1 - Cts), 3.0)
+         )
+         sigma = rotor_diameters * (epsilon + dw)
+ 

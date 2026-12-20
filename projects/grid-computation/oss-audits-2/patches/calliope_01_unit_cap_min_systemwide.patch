@@ -1,0 +1,13 @@
+diff --git a/src/calliope/math/milp.yaml b/src/calliope/math/milp.yaml
+index 326e82c..12d7a71 100644
+--- a/src/calliope/math/milp.yaml
++++ b/src/calliope/math/milp.yaml
+@@ -304,7 +304,7 @@ constraints:
+       across all nodes where the technology can exist,
+       for any technology using integer units to define its capacity.
+     foreach: [techs]
+-    where: "purchased_units AND purchased_units_max_systemwide"
++    where: "purchased_units AND purchased_units_min_systemwide"
+     equations:
+       - expression: sum(purchased_units, over=nodes) >= purchased_units_min_systemwide
+ 

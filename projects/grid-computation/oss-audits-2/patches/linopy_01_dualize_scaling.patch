@@ -1,0 +1,62 @@
+diff --git a/linopy/dualization.py b/linopy/dualization.py
+index 673ab13..0e7621d 100644
+--- a/linopy/dualization.py
++++ b/linopy/dualization.py
+@@ -542,6 +542,11 @@ def dualize(
+     from linopy.model import Model
+ 
+     m1 = m.copy()
++    m1.objective.scaling = 1.0
++    for var in m1.variables.data.values():
++        var.scaling = 1.0
++    for con in m1.constraints.data.values():
++        con.scaling = 1.0
+     m_dual = Model(sparse=m.sparse)
+ 
+     if not m1.variables:
+diff --git a/test/test_dualization.py b/test/test_dualization.py
+index 83877c5..ac897dc 100644
+--- a/test/test_dualization.py
++++ b/test/test_dualization.py
+@@ -642,3 +642,41 @@ def test_dualize_mixed_signs_and_mixed_variable_bounds() -> None:
+         m_dual.variables["mixed"].solution.values,
+         atol=1e-6,
+     )
++
++
++@needs_solver
++@pytest.mark.parametrize("sparse", [False, True])
++@pytest.mark.parametrize("sense", ["min", "max"])
++def test_dualize_with_scaling(sparse: bool, sense: str) -> None:
++    """Dualization ignores primal solver scaling so strong duality and duals match."""
++    m = Model(sparse=sparse)
++    idx = pd.Index(["a", "b"], name="i")
++    var_scale = xr.DataArray([2.0, 5.0], dims=["i"], coords={"i": idx})
++    con_scale = xr.DataArray([10.0, 4.0], dims=["i"], coords={"i": idx})
++    x = m.add_variables(
++        lower=2.0, upper=10.0, coords=[idx], name="x", scaling=var_scale
++    )
++    cost = xr.DataArray([7.0, 3.0], dims=["i"], coords={"i": idx})
++    if sense == "min":
++        m.add_constraints(x >= xr.DataArray([3.0, 1.0], coords=[idx]), name="c")
++        m.add_objective((cost * x).sum(), sense="min")
++    else:
++        m.add_constraints(x <= xr.DataArray([6.0, 12.0], coords=[idx]), name="c")
++        m.add_objective((cost * x).sum(), sense="max")
++    m.constraints["c"].scaling = con_scale
++    m.objective.scaling = 0.01
++
++    primal_obj = _solve(m)
++    m_dual = dualize(m)
++    dual_obj = _solve(m_dual)
++
++    assert np.isclose(primal_obj, dual_obj, rtol=1e-5, atol=1e-5)
++    np.testing.assert_allclose(
++        m.constraints["c"].dual.values,
++        m_dual.variables["c"].solution.values,
++        atol=1e-5,
++    )
++    # Verify caller's primal model scaling was not mutated.
++    assert m.objective.scaling == pytest.approx(0.01)
++    np.testing.assert_allclose(m.variables["x"].scaling.values, var_scale.values)
++    np.testing.assert_allclose(m.constraints["c"].scaling.values, con_scale.values)

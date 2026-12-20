@@ -1,0 +1,37 @@
+diff --git a/rdtools/filtering.py b/rdtools/filtering.py
+index 3b2569b..6d09aad 100644
+--- a/rdtools/filtering.py
++++ b/rdtools/filtering.py
+@@ -1032,7 +1032,7 @@ def _tukey_fence(series, k=1.5):
+     p75 = series.quantile(0.75)
+     iqr = p75 - p25
+     upper_fence = k * iqr + p75
+-    lower_fence = p25 - 1.5 * iqr
++    lower_fence = p25 - k * iqr
+     return lower_fence, upper_fence
+ 
+ 
+diff --git a/rdtools/test/filtering_test.py b/rdtools/test/filtering_test.py
+index 8a99357..eb0626b 100644
+--- a/rdtools/test/filtering_test.py
++++ b/rdtools/test/filtering_test.py
+@@ -503,6 +503,19 @@ def test_directional_tukey_filter():
+     pd.testing.assert_series_equal(result, expected_result)
+ 
+ 
++def test_directional_tukey_filter_symmetric_k():
++    index = pd.date_range(start="2020-01-01", periods=60, freq="D")
++    base = pd.Series(np.full(60, 1.0), index=index)
++    base.iloc[::2] = 0.99
++    base.iloc[1::2] = 1.01
++    low = base.copy()
++    high = base.copy()
++    low.iloc[30] = 0.94
++    high.iloc[30] = 1.06
++    assert bool(directional_tukey_filter(low, k=4.0).iloc[30]) is True
++    assert bool(directional_tukey_filter(high, k=4.0).iloc[30]) is True
++
++
+ def test_hour_angle_filter():
+     # Create a pandas Series with 5 entries and 15 min index
+     index = pd.date_range(start="29/04/2022 15:00", periods=5, freq="h", tz="UTC")

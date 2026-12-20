@@ -115,7 +115,7 @@ CLAIMS = [  # (who, cars for a year, sum of detected rates of the repaired event
 ]
 STATED_BASIS = {"CARB, Oct-Nov 2025, 10 repaired events": "20-year"}
 CAR_T_CO2E = (4.29, 4.6)  # EPA equivalencies; the often-quoted older value
-GWP = {"100-year": (25, 28, 29.8), "20-year": (72, 81, 82.5)}  # AR4, AR5/AR6 values
+GWP = {"100-year": (25, 28, 29.8), "20-year": (72, 82.5, 84)}  # AR4, AR6 fossil, AR5 (no-cc)
 CARB_AR4_GWP20 = 72  # the 20-year AR4 value in CARB's SLCP inventory
 
 
@@ -201,21 +201,39 @@ def main():
     w_need = [0.5 * x / r_first[0] for x in (dlo, dhi)]
     print(f"   window needed at the first-detection rate, d = 0.5: {w_need[0]:.0f}-{w_need[1]:.0f} days")
 
-    print("\n7. Grouping radius: first-detection rate at 2,000 m (quoted from RECORDS.md, not re-derived)")
-    # RECORDS.md, Permian 1B2 spatial control row: grouping first detections within
-    # 2,000 m instead of 150 m merges 700 sources into 489 and raises their recurrence
-    # on all later clear passes from 10.8% to 19.4% (next clear pass 11.6% -> 18.2%).
-    # Only percentages are published, so the largest value rounding to each is used.
-    # Wider grouping counts neighbouring pads as one source, so this cap is looser.
-    radius_rows = [("all later clear passes, 150 m", 0.1085),
-                   ("all later clear passes, 2,000 m", 0.1945),
-                   ("next clear pass, 2,000 m", 0.1825)]
-    for name, r in radius_rows:
+    print("\n7. Grouping radius: apples-to-apples 150 m vs 2,000 m (quoted from RECORDS.md, not re-derived)")
+    # RECORDS.md, Permian 1B2 spatial control row (all gaps, including <=7 d):
+    # grouping within 2,000 m instead of 150 m merges 700 sources into 489 and raises
+    # next-clear-pass recurrence from 11.6% (81/700) to 18.2% (89/489), and all-later-
+    # clear-pass recurrence from 10.8% to 19.4%. Wider grouping merges neighbouring pads
+    # into one source, so its cap is looser. Report exact 95% Clopper-Pearson intervals
+    # on both next-clear-pass counts and keep >7 d vs all-gaps separated explicitly.
+    n150, k150 = 700, 81  # exact count rounding to 11.6%
+    n2k, k2k = 489, 89    # exact count rounding to 18.2%
+    assert round(100 * k150 / n150, 1) == 11.6
+    assert round(100 * k2k / n2k, 1) == 18.2
+    radius_rows = [
+        ("next clear pass, 150 m (>7 d only, 68/644)", r_first[0], cp_lower(68, 644), cp_upper(68, 644)),
+        ("next clear pass, 150 m (all gaps, 81/700)", k150 / n150, cp_lower(k150, n150), cp_upper(k150, n150)),
+        ("next clear pass, 2,000 m (all gaps, 89/489)", k2k / n2k, cp_lower(k2k, n2k), cp_upper(k2k, n2k)),
+        ("all later clear passes, 150 m (all gaps, 10.8%)", 0.1085, None, None),
+        ("all later clear passes, 2,000 m (all gaps, 19.4%)", 0.1945, None, None),
+    ]
+    for name, r, rlo, rhi in radius_rows:
         cap = r * 45 / 0.5
         verdict = ("allows all" if cap >= dhi else "allows none" if cap < dlo
                    else "allows some")
-        print(f"   cap with {name:48s} {cap:5.1f} days: {verdict}")
-    cap_2km = radius_rows[1][1] * 45 / 0.5
+        if rlo is not None:
+            print(f"   cap with {name:50s} {cap:5.1f} d (95% CP [{100*rlo:4.1f}%, {100*rhi:4.1f}%] -> [{rlo*45/0.5:4.1f}, {rhi*45/0.5:4.1f}] d): {verdict}")
+        else:
+            print(f"   cap with {name:50s} {cap:5.1f} d (n_passes not quoted in RECORDS.md): {verdict}")
+    # Apples-to-apples next-clear-pass all-gaps comparison (150 m 81/700 vs 2,000 m 89/489):
+    cap_150_all = radius_rows[1][1] * 45 / 0.5
+    cap_2km_next = radius_rows[2][1] * 45 / 0.5
+    cap_2km_all = radius_rows[4][1] * 45 / 0.5
+    ar5_lo = implied_days(CLAIMS[0][1], CLAIMS[0][2], CAR_T_CO2E[0], 84)
+    print(f"   note: at AR5 GWP20=84 and 4.29 tCO2e/car, CARB 10-event need = {ar5_lo:.2f} d "
+          f"(just below 150 m >7 d 95% upper cap {r_first_hi*45/0.5:.2f} d)")
 
     # Decisive comparisons checked by DURATION.md's claims.
     worst_cap = r_upper * 45 / 0.5
@@ -227,9 +245,10 @@ def main():
     ok = first_cap < dlo <= dhi <= bin_cap
     print(f"Check 2: CARB's 20-year need {dlo:.1f}-{dhi:.1f} days lies above the first-detection cap"
           f" {first_cap:.1f} and within the largest-bin cap {bin_cap:.1f} ->", "PASS" if ok else "FAIL")
-    ok3 = first_cap < dlo and dhi <= cap_2km
-    print(f"Check 3: the first-detection verdict turns on grouping: 150 m cap {first_cap:.1f} < {dlo:.1f}"
-          f" and 2,000 m cap {cap_2km:.1f} >= {dhi:.1f} ->", "PASS" if ok3 else "FAIL")
+    ok3 = cap_150_all < dlo and dhi <= cap_2km_next and dhi <= cap_2km_all
+    print(f"Check 3 (apples-to-apples all-gaps next pass): 150 m cap {cap_150_all:.1f} < {dlo:.1f}"
+          f" and 2,000 m next-pass cap {cap_2km_next:.1f} >= {dhi:.1f} (all-later {cap_2km_all:.1f}) ->",
+          "PASS" if ok3 else "FAIL")
 
 
 if __name__ == "__main__":

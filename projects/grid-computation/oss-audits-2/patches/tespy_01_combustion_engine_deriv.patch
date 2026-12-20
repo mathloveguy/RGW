@@ -1,0 +1,130 @@
+diff --git a/src/tespy/components/combustion/engine.py b/src/tespy/components/combustion/engine.py
+index 2d40ef0..63bf453 100644
+--- a/src/tespy/components/combustion/engine.py
++++ b/src/tespy/components/combustion/engine.py
+@@ -585,15 +585,15 @@ class CombustionEngine(CombustionChamber):
+         i1 = self.inl[1]
+         o0 = self.outl[0]
+         o1 = self.outl[1]
+-        if i0.m.is_var:
+-            if i0.m._reference_container != i1.m._reference_container:
+-                self.jacobian[k, i0.m.J_col] = -(o0.h.val_SI - i0.h.val_SI)
+-                self.jacobian[k, i1.m.J_col] = -(o1.h.val_SI - i1.h.val_SI)
+-            else:
+-                self.jacobian[k, i0.m.J_col] = (
+-                    -(o0.h.val_SI - i0.h.val_SI)
+-                    -(o1.h.val_SI - i1.h.val_SI)
+-                )
++        d_m0 = -(o0.h.val_SI - i0.h.val_SI) * i0.m._factor
++        d_m1 = -(o1.h.val_SI - i1.h.val_SI) * i1.m._factor
++        if i0.m.is_var and i1.m.is_var and i0.m.J_col == i1.m.J_col:
++            self.jacobian[k, i0.m.J_col] = d_m0 + d_m1
++        else:
++            if i0.m.is_var:
++                self.jacobian[k, i0.m.J_col] = d_m0
++            if i1.m.is_var:
++                self.jacobian[k, i1.m.J_col] = d_m1
+ 
+         # mass flow and pressure for combustion reaction
+         inl, outl = self._get_combustion_connections()
+diff --git a/tests/test_components/test_combustion_balances.py b/tests/test_components/test_combustion_balances.py
+index c599b32..9c066c1 100644
+--- a/tests/test_components/test_combustion_balances.py
++++ b/tests/test_components/test_combustion_balances.py
+@@ -26,6 +26,7 @@ from tespy.components import Sink
+ from tespy.components import Source
+ from tespy.connections import Connection
+ from tespy.connections import PowerConnection
++from tespy.connections import Ref
+ from tespy.networks import Network
+ from tespy.tools.fluid_properties import h_mix_pT
+ from tespy.tools.global_vars import COMBUSTION_FLUIDS
+@@ -304,3 +305,88 @@ def test_nitric_oxide_formation_enthalpy_in_engine():
+         + engine.P.val_SI + engine.Qloss.val_SI
+     )
+     assert balance == approx(0, abs=1e-6 * engine.ti.val_SI)
++
++
++@mark.parametrize(
++    "case", ["i0_var_i1_fixed", "i0_fixed_i1_var", "ref_factor_2"]
++)
++def test_engine_cooling_mass_flow_energy_balance_deriv(case):
++    """Cooling mass-flow Jacobian handles fixed inlets and scaled Ref links."""
++    nw = Network(iterinfo=False)
++    nw.units.set_defaults(
++        pressure="bar", temperature="degC", heat="kW", power="kW"
++    )
++    amb = Source("ambient")
++    fuel = Source("fuel")
++    fg = Sink("flue gas")
++    cw1_in = Source("cw1 in")
++    cw1_out = Sink("cw1 out")
++    cw2_in = Source("cw2 in")
++    cw2_out = Sink("cw2 out")
++    chp = CombustionEngine("engine")
++
++    c_air = Connection(amb, "out1", chp, "in3")
++    c_fuel = Connection(fuel, "out1", chp, "in4")
++    c_fg = Connection(chp, "out3", fg, "in1")
++    c1_in = Connection(cw1_in, "out1", chp, "in1")
++    c1_out = Connection(chp, "out1", cw1_out, "in1")
++    c2_in = Connection(cw2_in, "out1", chp, "in2")
++    c2_out = Connection(chp, "out2", cw2_out, "in1")
++    nw.add_conns(c_air, c_fuel, c_fg, c1_in, c1_out, c2_in, c2_out)
++
++    chp.set_attr(pr1=0.98, pr2=0.98, P=-500, lamb=1.5)
++    c_air.set_attr(
++        fluid={"N2": 0.76, "O2": 0.23, "CO2": 0.0004, "H2O": 0.0096}, T=25, p=1
++    )
++    c_fuel.set_attr(fluid={"CH4": 1}, T=25)
++    c1_in.set_attr(fluid={"water": 1}, T=60, p=2)
++    c2_in.set_attr(fluid={"water": 1}, T=70, p=2)
++
++    if case == "i0_var_i1_fixed":
++        c1_out.set_attr(T=80)
++        c2_in.set_attr(m=10)
++    elif case == "i0_fixed_i1_var":
++        c1_in.set_attr(m=10)
++        c2_out.set_attr(T=90)
++    else:
++        c1_out.set_attr(T=80)
++        c2_in.set_attr(m=Ref(c1_in, 2.0, 0.0))
++
++    orig_deriv = CombustionEngine.energy_balance_deriv
++    captured = []
++
++    def spy_deriv(self, increment_filter, k, dependents=None):
++        orig_deriv(self, increment_filter, k, dependents)
++        i0, i1 = self.inl[0], self.inl[1]
++        entry = {}
++        seen = set()
++        for label, var in (("i0.m", i0.m), ("i1.m", i1.m)):
++            if var.is_var and var.J_col not in seen:
++                seen.add(var.J_col)
++                j_ana = float(self.jacobian.get((k, var.J_col), 0.0))
++                ref = (
++                    var._reference_container
++                    if var._reference_container is not None
++                    else var
++                )
++                eps = 1e-4
++                old = ref.val_SI
++                ref.val_SI = old + eps
++                fp = self.energy_balance_func()
++                ref.val_SI = old - eps
++                fm = self.energy_balance_func()
++                ref.val_SI = old
++                entry[label] = (j_ana, (fp - fm) / (2.0 * eps))
++        if entry:
++            captured.append(entry)
++
++    CombustionEngine.energy_balance_deriv = spy_deriv
++    try:
++        nw.solve("design", max_iter=30)
++        nw.assert_convergence()
++    finally:
++        CombustionEngine.energy_balance_deriv = orig_deriv
++
++    assert captured
++    for j_ana, j_fd in captured[-1].values():
++        assert j_ana == approx(j_fd, rel=1e-5, abs=1e-2)

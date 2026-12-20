@@ -1,0 +1,106 @@
+diff --git a/linopy/expressions.py b/linopy/expressions.py
+index c5524b7..5d0d14b 100644
+--- a/linopy/expressions.py
++++ b/linopy/expressions.py
+@@ -934,12 +934,23 @@ class LinearExpressionRolling:
+     rolling: DatasetRolling
+     model: Any
+     store: CSRStore | None = None
++    min_periods: int | None = None
+ 
+     def sum(self, **kwargs: Any) -> LinearExpression:
+         if self.store is not None:
+             windows = self.rolling.construct("_rolling_term", fill_value=-1)
+             rows = self.store._take_positions(windows["rows"])
+             summed = rows.sum(["_rolling_term"])
++            if self.min_periods is not None:
++                row_idx = windows["rows"]
++                valid = (
++                    (row_idx.values.ravel() >= 0)
++                    & (rows.has_terms() | ~np.isnan(rows.const))
++                ).reshape(row_idx.shape)
++                axis = row_idx.get_axis_num("_rolling_term")
++                enough = valid.sum(axis=axis) >= self.min_periods
++                keep = np.where(enough.ravel(), np.arange(summed.n_cells), -1)
++                summed = summed.take(keep, summed.grid)
+             return LinearExpression._from_store(summed, self.model)
+         data = self.rolling.construct("_rolling_term", keep_attrs=True)
+         ds = (
+@@ -948,7 +959,12 @@ class LinearExpressionRolling:
+             .stack({TERM_DIM: [STACKED_TERM_DIM, "_rolling_term"]}, create_index=False)
+         )
+         ds = assign_fields(ds, const=data.const.sum("_rolling_term"))
+-        return LinearExpression(ds, self.model)
++        expr = LinearExpression(ds, self.model)
++        if self.min_periods is not None:
++            valid = (data["vars"] >= 0).any(TERM_DIM) | data["const"].notnull()
++            enough = valid.sum("_rolling_term") >= self.min_periods
++            expr = expr.where(enough)
++        return expr
+ 
+ 
+ def _constant_polars(const: DataArray, columns: list[str]) -> pl.DataFrame:
+@@ -2189,7 +2205,9 @@ class BaseExpression(ABC):
+         rolling = ds.rolling(
+             dim=dim, min_periods=min_periods, center=center, **window_kwargs
+         )
+-        return LinearExpressionRolling(rolling, model=self.model)
++        return LinearExpressionRolling(
++            rolling, model=self.model, min_periods=min_periods
++        )
+ 
+     @property
+     def nterm(self) -> int:
+@@ -2739,7 +2757,9 @@ class LinearExpression(BaseExpression):
+             return super().rolling(dim, min_periods, center, **window_kwargs)
+         rows = Dataset({"rows": store.grid.dataarray(np.arange(store.n_cells))})
+         rolling = rows.rolling(dim, min_periods, center, **window_kwargs)
+-        return LinearExpressionRolling(rolling, self.model, store)
++        return LinearExpressionRolling(
++            rolling, self.model, store, min_periods=min_periods
++        )
+ 
+     def _variable_labels(self) -> np.ndarray:
+         return self._store.variable_labels()
+diff --git a/test/test_linear_expression.py b/test/test_linear_expression.py
+index 2d134f4..9afd67e 100644
+--- a/test/test_linear_expression.py
++++ b/test/test_linear_expression.py
+@@ -2233,6 +2233,37 @@ def test_linear_expression_rolling_from_variable(v: Variable) -> None:
+     assert rolled.nterm == 2
+ 
+ 
++@pytest.mark.parametrize("sparse", [False, True])
++def test_linear_expression_rolling_min_periods(sparse: bool) -> None:
++    m = Model(sparse=sparse)
++    t = pd.RangeIndex(4, name="t")
++    x = m.add_variables(lower=0, upper=10, coords=[t], name="x")
++    expr = 1 * x + 15
++
++    rolled_mp3 = expr.rolling(t=3, min_periods=3).sum()
++    assert np.isnan(rolled_mp3.const.values[:2]).all()
++    np.testing.assert_allclose(rolled_mp3.const.values[2:], [45.0, 45.0])
++    assert not rolled_mp3.has_terms.values[:2].any()
++    assert rolled_mp3.has_terms.values[2:].all()
++
++    rolled_mp2 = expr.rolling(t=3, min_periods=2).sum()
++    assert np.isnan(rolled_mp2.const.values[0])
++    np.testing.assert_allclose(rolled_mp2.const.values[1:], [30.0, 45.0, 45.0])
++    assert not rolled_mp2.has_terms.values[0]
++    assert rolled_mp2.has_terms.values[1:].all()
++
++    # Interior masked slot should reduce valid window count.
++    gap = expr.where(xr.DataArray([True, False, True, True], dims=["t"], coords={"t": t}))
++    rolled_gap = gap.rolling(t=3, min_periods=3).sum()
++    assert np.isnan(rolled_gap.const.values).all()
++    assert not rolled_gap.has_terms.values.any()
++
++    # Rolling constraint with min_periods=3 must skip incomplete startup windows.
++    c = m.add_constraints(x.rolling(t=3, min_periods=3).sum() >= 25, name="roll_lb")
++    assert (c.labels.values[:2] == -1).all()
++    assert (c.labels.values[2:] != -1).all()
++
++
+ def test_linear_expression_from_tuples(x: Variable, y: Variable) -> None:
+     expr = LinearExpression.from_tuples((10, x), (1, y))
+     assert isinstance(expr, LinearExpression)

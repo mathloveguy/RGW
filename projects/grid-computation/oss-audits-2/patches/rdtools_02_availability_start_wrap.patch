@@ -1,0 +1,18 @@
+diff --git a/rdtools/availability.py b/rdtools/availability.py
+index e666eed..1cdb10d 100644
+--- a/rdtools/availability.py
++++ b/rdtools/availability.py
+@@ -438,8 +438,11 @@ class AvailabilityAnalysis:
+             outage_expected_energy = self.energy_expected_rescaled[start:end]
+ 
+             # self.cumulative_energy[start] is the first value in the outage.
+-            # so to get the starting energy, need to get previous value:
+-            start_minus_one = all_times[all_times.get_loc(start)-1]
++            # so to get the starting energy, need to get previous value; if the
++            # dataset itself begins in an outage, fall back to the first sample
++            # instead of wrapping around to all_times[-1].
++            start_loc = all_times.get_loc(start)
++            start_minus_one = all_times[start_loc - 1] if start_loc > 0 else start
+ 
+             data = {
+                 'start': start,

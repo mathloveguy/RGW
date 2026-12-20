@@ -1,0 +1,37 @@
+diff --git a/floris/core/turbine/operation_models.py b/floris/core/turbine/operation_models.py
+index 6c093bf..0bd28da 100644
+--- a/floris/core/turbine/operation_models.py
++++ b/floris/core/turbine/operation_models.py
+@@ -1,4 +1,5 @@
+ import copy
++import warnings
+ from abc import abstractmethod
+ from typing import (
+     Any,
+@@ -542,9 +543,10 @@ class AWCTurbine(BaseOperationModel):
+ 
+         valid_entries = ['helix', 'baseline']
+         if not np.all(np.isin(awc_modes, valid_entries)):
+-            raise UserWarning(
++            warnings.warn(
+                 'Active wake mixing strategies other than the `helix` strategy '
+-                'have not yet been implemented in FLORIS. Returning baseline power.'
++                'have not yet been implemented in FLORIS. Returning baseline power.',
++                UserWarning,
+             )
+ 
+         # Create a copy of the base power to modify according to different AWC modes
+@@ -552,10 +554,11 @@ class AWCTurbine(BaseOperationModel):
+ 
+         helix_mask = (awc_modes == 'helix')
+         if np.any(np.isclose(base_powers[helix_mask]/1000,np.max(power_thrust_table['power']))):
+-            raise UserWarning(
++            warnings.warn(
+                 'The selected wind speed is above or near rated wind speed. '
+                 '`AWCTurbine` operation model is not designed '
+-                'or verified for above-rated conditions.'
++                'or verified for above-rated conditions.',
++                UserWarning,
+             )
+ 
+         awc_powers = AWCTurbine.AWC_model(

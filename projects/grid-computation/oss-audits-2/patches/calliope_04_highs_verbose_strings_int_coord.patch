@@ -1,0 +1,13 @@
+diff --git a/src/calliope/backend/highs_backend_model.py b/src/calliope/backend/highs_backend_model.py
+index 5d15332..e25d4f4 100644
+--- a/src/calliope/backend/highs_backend_model.py
++++ b/src/calliope/backend/highs_backend_model.py
+@@ -384,7 +384,7 @@ class HighsBackendModel(backend_model.BackendModel):
+                     da.notnull(),
+                     1,
+                     da,
+-                    *[da.coords[i].str.replace(" ", "_") for i in da.dims],
++                    *[da.coords[i].astype(str).str.replace(" ", "_") for i in da.dims],
+                     name=da.name,
+                 )
+                 da.attrs["coords_in_name"] = True

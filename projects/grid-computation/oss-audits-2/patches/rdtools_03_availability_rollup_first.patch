@@ -1,0 +1,17 @@
+diff --git a/rdtools/availability.py b/rdtools/availability.py
+index e666eed..5214ae3 100644
+--- a/rdtools/availability.py
++++ b/rdtools/availability.py
+@@ -550,9 +550,9 @@ class AvailabilityAnalysis:
+         # calculate actual production based on corrected cumulative meter
+         cumulative_energy = self.energy_cumulative_corrected
+         resampled_cumulative = cumulative_energy.resample(rollup_period)
+-        actual_production = (
+-            resampled_cumulative.last() - resampled_cumulative.first()
+-        )
++        last = resampled_cumulative.last()
++        period_start = last.shift(1).fillna(resampled_cumulative.first())
++        actual_production = last - period_start
+ 
+         lost_production = rdtools.energy_from_power(self.loss_total)
+         df = pd.DataFrame({

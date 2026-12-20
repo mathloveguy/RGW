@@ -1,0 +1,47 @@
+diff --git a/linopy/dualization.py b/linopy/dualization.py
+index 673ab13..f020cb5 100644
+--- a/linopy/dualization.py
++++ b/linopy/dualization.py
+@@ -457,7 +457,11 @@ def _add_dual_objective(
+ 
+         mask = con.labels != -1
+         rhs_masked = con.rhs.where(mask, 0)
+-        dual_obj += (rhs_masked * dual_vars[name]).sum()
++        term = (rhs_masked * dual_vars[name]).sum()
++        aux_coords = [c for c in term.coords if c not in term.dims]
++        if aux_coords:
++            term = term.drop_vars(aux_coords)
++        dual_obj += term
+ 
+     logger.debug(f"Constructed dual objective with {dual_obj.nterm} terms.")
+     logger.debug("Adding dual objective to model.")
+diff --git a/test/test_dualization.py b/test/test_dualization.py
+index 83877c5..e45f90b 100644
+--- a/test/test_dualization.py
++++ b/test/test_dualization.py
+@@ -642,3 +642,25 @@ def test_dualize_mixed_signs_and_mixed_variable_bounds() -> None:
+         m_dual.variables["mixed"].solution.values,
+         atol=1e-6,
+     )
++
++
++@needs_solver
++@pytest.mark.parametrize("sparse", [False, True])
++def test_dualize_scalar_constraints_with_conflicting_aux_coords(sparse: bool) -> None:
++    """Scalar constraints created via .sel() with distinct aux coords can be dualized."""
++    m = Model(sparse=sparse)
++    idx = pd.Index(["a", "b"], name="i")
++    x = m.add_variables(lower=0, coords=[idx], name="x")
++    m.add_constraints(x.sel(i="a") >= 2, name="c1")
++    m.add_constraints(x.sel(i="b") >= 3, name="c2")
++    m.add_objective(
++        4 * x.sel(i="a").drop_vars("i") + 5 * x.sel(i="b").drop_vars("i")
++    )
++
++    primal_obj = _solve(m)
++    m_dual = dualize(m)
++    dual_obj = _solve(m_dual)
++
++    assert np.isclose(primal_obj, dual_obj, rtol=1e-5, atol=1e-5)
++    assert np.isclose(m_dual.variables["c1"].solution.item(), 4.0, atol=1e-5)
++    assert np.isclose(m_dual.variables["c2"].solution.item(), 5.0, atol=1e-5)
