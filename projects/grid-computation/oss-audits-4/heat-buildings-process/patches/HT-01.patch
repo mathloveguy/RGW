@@ -1,0 +1,53 @@
+diff --git a/ht/conv_jacket.py b/ht/conv_jacket.py
+index 658fac0..aad9ced 100644
+--- a/ht/conv_jacket.py
++++ b/ht/conv_jacket.py
+@@ -330,17 +330,17 @@ def Stein_Schmidt(m: float, Dtank: float, Djacket: float, H: float, Dinlet: floa
+             ReJ = vch*dch*rho/mu
+             f = friction_factor(ReJ, roughness/dch)
+     if inletlocation and rhow:
+-        GrJ = g*rho*(rho-rhow)*dch**3/mu**2
++        GrJ = abs(g*rho*(rho-rhow)*dch**3/mu**2)
+         if rhow < rho: # Heating jacket fluid
+             if inletlocation in ("auto", "bottom"):
+                 ReJeq = (ReJ**2 + GrJ*H/dch/50.)**0.5
+             else:
+-                ReJeq = (ReJ**2 - GrJ*H/dch/50.)**0.5
++                ReJeq = max(0.0, ReJ**2 - GrJ*H/dch/50.)**0.5
+         else: # Cooling jacket fluid
+             if inletlocation in ("auto", "top"):
+                 ReJeq = (ReJ**2 + GrJ*H/dch/50.)**0.5
+             else:
+-                ReJeq = (ReJ**2 - GrJ*H/dch/50.)**0.5
++                ReJeq = max(0.0, ReJ**2 - GrJ*H/dch/50.)**0.5
+     else:
+         ReJeq = (ReJ**2)**0.5
+     NuA = 3.66
+diff --git a/tests/test_conv_jacket.py b/tests/test_conv_jacket.py
+index 4a9cc31..216adf8 100644
+--- a/tests/test_conv_jacket.py
++++ b/tests/test_conv_jacket.py
+@@ -61,11 +61,18 @@ def test_conv_jacket():
+     h = Stein_Schmidt(2.5, 0.6, 0.65, 0.6, 0.025, 995.7, 4178.1, 0.615, 798E-6, 355E-6, 971.8, inletlocation="bottom")
+     assert_close(h, 5695.2041698088633)
+ 
+-    h = Stein_Schmidt(2.5, 0.6, 0.65, 0.6, 0.025, 971.8, 4178.1, 0.615, 798E-6, 355E-6, 995.7, inletlocation="bottom")
+-    assert_close(h, 5694.9722658952096)
+-
+-    h = Stein_Schmidt(2.5, 0.6, 0.65, 0.6, 0.025, 971.8, 4178.1, 0.615, 798E-6, 355E-6, 995.7, inletlocation="top")
+-    assert_close(h, 5676.0744960391157)
++    h_cool_bot = Stein_Schmidt(2.5, 0.6, 0.65, 0.6, 0.025, 971.8, 4178.1, 0.615, 798E-6, 355E-6, 995.7, inletlocation="bottom")
++    assert_close(h_cool_bot, 5676.0744960391157)
++
++    h_cool_top = Stein_Schmidt(2.5, 0.6, 0.65, 0.6, 0.025, 971.8, 4178.1, 0.615, 798E-6, 355E-6, 995.7, inletlocation="top")
++    assert_close(h_cool_top, 5694.9722658952096)
++    assert h_cool_top > h_cool_bot
++
++    # Low-flow opposing buoyancy must stay real-valued rather than raising TypeError on complex < int
++    h_low_top = Stein_Schmidt(0.05, 0.6, 0.65, 1.5, 0.025, 971.8, 4178.1, 0.615, 355E-6, 798E-6, 995.7, inletlocation="top")
++    h_low_bot = Stein_Schmidt(0.05, 0.6, 0.65, 1.5, 0.025, 971.8, 4178.1, 0.615, 355E-6, 798E-6, 995.7, inletlocation="bottom")
++    assert isinstance(h_low_top, float) and isinstance(h_low_bot, float)
++    assert h_low_top > h_low_bot
+ 
+     h = Stein_Schmidt(2.5, 0.6, 0.65, 0.6, 0.025, 971.8, 4178.1, 0.615, 798E-6, 355E-6)
+     assert_close(h, 5685.532991556428)

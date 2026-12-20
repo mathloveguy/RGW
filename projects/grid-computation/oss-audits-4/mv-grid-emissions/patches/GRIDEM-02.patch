@@ -1,0 +1,35 @@
+diff --git a/src/gridemissions/load.py b/src/gridemissions/load.py
+index 4c44d43..2b1b574 100644
+--- a/src/gridemissions/load.py
++++ b/src/gridemissions/load.py
+@@ -344,7 +344,7 @@ class GraphData(object):
+         src_cols = [
+             col for col in eia_api_v2.FUELS if self.has_field(col, region=region)
+         ]
+-        if not (self.has_field(["NG"]) and len(src_cols) > 0):
++        if not (self.has_field(["NG"], region=region) and len(src_cols) > 0):
+             return out
+         left = self.get_data(region=region, field="NG")
+         right = self.get_data(region=region, field=src_cols, squeeze=False).sum(axis=1)
+diff --git a/test/test_check_gen_by_source.py b/test/test_check_gen_by_source.py
+new file mode 100644
+index 0000000..98eeac1
+--- /dev/null
++++ b/test/test_check_gen_by_source.py
+@@ -0,0 +1,16 @@
++import pandas as pd
++
++from gridemissions.load import GraphData
++
++
++def test_check_generation_by_source_skips_region_without_ng():
++    df = pd.DataFrame(
++        {
++            "E_A_COL": [50.0, 60.0],
++            "E_B_NG": [100.0, 110.0],
++        },
++        index=pd.to_datetime(["2023-01-01 00:00", "2023-01-01 01:00"]),
++    )
++    gd = GraphData(df)
++
++    assert gd.check_generation_by_source("A") is True

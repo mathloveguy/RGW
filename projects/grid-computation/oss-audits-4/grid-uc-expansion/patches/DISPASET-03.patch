@@ -1,0 +1,72 @@
+diff --git a/dispaset/preprocessing/utils.py b/dispaset/preprocessing/utils.py
+index 1928161..89c5469 100644
+--- a/dispaset/preprocessing/utils.py
++++ b/dispaset/preprocessing/utils.py
+@@ -410,12 +410,12 @@ def group_plants(plants, method, df_grouped=False, group_list=None):
+     # Definition of the merged power plants dataframe:
+     # if (group_list is None) and ((plants['Zone_th'] != np.nan).all()) and ((plants['Zone_h2'] != np.nan).all()):
+     #     group_list = ['Zone', 'Zone_th', 'Zone_h2', 'Technology', 'Fuel', 'CHPType']
+-    if (group_list is None) and ('FuelPricebyUnit' in plants.columns) and ((plants['Sector1'] != np.nan).all()):
++    if (group_list is None) and ('FuelPricebyUnit' in plants.columns) and plants['Sector1'].notna().all():
+         group_list = ['Zone','FuelPricebyUnit', 'Sector1', 'Technology', 'Fuel', 'CHPType']
+-    elif (group_list is None) and ((plants['Sector1'] != np.nan).all()):
+-        group_list = ['Zone', 'Sector1', 'Technology', 'Fuel', 'CHPType']
+-    elif (group_list is None) and ((plants['Sector1'] != np.nan).all()) and ((plants['Sector2'] != np.nan).all()):
++    elif (group_list is None) and plants['Sector1'].notna().all() and plants['Sector2'].notna().all():
+         group_list = ['Zone', 'Sector1', 'Technology', 'Fuel', 'CHPType', 'Sector2']
++    elif (group_list is None) and plants['Sector1'].notna().all():
++        group_list = ['Zone', 'Sector1', 'Technology', 'Fuel', 'CHPType']
+     else:
+         group_list = ['Zone', 'Technology', 'Fuel', 'CHPType']
+     plants_merged = pd.DataFrame(columns=plants.columns)
+diff --git a/tests/unit/test_group_plants.py b/tests/unit/test_group_plants.py
+new file mode 100644
+index 0000000..e280831
+--- /dev/null
++++ b/tests/unit/test_group_plants.py
+@@ -0,0 +1,45 @@
++# -*- coding: utf-8 -*-
++"""Regression tests for Sector1/Sector2 NaN handling in group_plants."""
++from __future__ import annotations
++
++import numpy as np
++import pandas as pd
++import pytest
++
++from dispaset.preprocessing.utils import group_plants
++
++
++def _make_plants(sector1, sector2):
++    return pd.DataFrame(
++        {
++            "index": [0, 1],
++            "Unit": ["U1", "U2"],
++            "Zone": ["Z1", "Z1"],
++            "Technology": ["GTUR", "GTUR"],
++            "Fuel": ["GAS", "GAS"],
++            "CHPType": ["", ""],
++            "Sector1": sector1,
++            "Sector2": sector2,
++            "PowerCapacity": [100.0, 200.0],
++            "Nunits": [1.0, 1.0],
++            "PartLoadMin": [0.2, 0.2],
++            "StartUpCost": [0.0, 0.0],
++            "NoLoadCost": [0.0, 0.0],
++        },
++        index=[0, 1],
++    )
++
++
++def test_group_plants_keeps_nan_sector1_units():
++    merged = group_plants(_make_plants([np.nan, np.nan], [np.nan, np.nan]), method="Standard")
++    assert merged["PowerCapacity"].sum() == pytest.approx(300.0)
++    assert len(merged) == 1
++
++
++def test_group_plants_separates_distinct_sector2_units():
++    merged = group_plants(
++        _make_plants(["Z1_h2", "Z1_h2"], ["Z1_th_a", "Z1_th_b"]),
++        method="Standard",
++    )
++    assert len(merged) == 2
++    assert sorted(merged["Sector2"].tolist()) == ["Z1_th_a", "Z1_th_b"]

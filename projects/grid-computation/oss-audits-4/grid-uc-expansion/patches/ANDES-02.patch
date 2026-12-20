@@ -1,0 +1,35 @@
+diff --git a/andes/models/line/line.py b/andes/models/line/line.py
+index df0afa0..afcaf50 100644
+--- a/andes/models/line/line.py
++++ b/andes/models/line/line.py
+@@ -330,7 +330,7 @@ class Line(LineData, Model):
+         mconj = np.conj(m)
+         m2 = np.ones(self.n)
+ 
+-        if method in ('fdxb', 'dcpf'):
++        if method in ('fdbx', 'dcpf'):
+             # neglect line resistance in Bp in XB method
+             y12 = self.u.v / (self.x.v * 1j)
+         else:
+diff --git a/tests/unit/test_line_build_bp_fdbx.py b/tests/unit/test_line_build_bp_fdbx.py
+new file mode 100644
+index 0000000..4ece973
+--- /dev/null
++++ b/tests/unit/test_line_build_bp_fdbx.py
+@@ -0,0 +1,16 @@
++"""Regression test: Line.build_Bp(method='fdbx') must neglect line resistance."""
++import numpy as np
++
++import andes
++
++
++def test_build_bp_fdbx_neglects_resistance():
++    ss = andes.System(default_config=True)
++    ss.add("Bus", idx=1, name="B1", Vn=110.0, v0=1.0, a0=0.0)
++    ss.add("Bus", idx=2, name="B2", Vn=110.0, v0=1.0, a0=0.0)
++    ss.add("Slack", idx=1, bus=1, v0=1.0, a0=0.0)
++    ss.add("Line", idx=1, bus1=1, bus2=2, r=0.1, x=0.1, b=0.0)
++    ss.setup()
++
++    Bp = ss.Line.build_Bp(method="fdbx")
++    assert np.isclose(float(Bp[0, 0]), -10.0, atol=1e-9)

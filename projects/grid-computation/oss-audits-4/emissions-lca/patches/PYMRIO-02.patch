@@ -1,0 +1,57 @@
+diff --git a/pymrio/tools/iomath.py b/pymrio/tools/iomath.py
+index 5cb5a0f..7fc456e 100644
+--- a/pymrio/tools/iomath.py
++++ b/pymrio/tools/iomath.py
+@@ -168,7 +168,7 @@ def calc_A(Z, x):
+             # we deal wit that by setting to 0 afterwards
+             warnings.simplefilter("ignore")
+             recix = 1 / x
+-        recix[recix == np.inf] = 0
++        recix[np.isinf(recix)] = 0
+         recix = recix.reshape((1, -1))
+     # use numpy broadcasting - factor ten faster
+     # Mathematical form - slow
+@@ -209,7 +209,7 @@ def calc_B(Z, x):
+             # we deal wit that by setting to 0 afterwards
+             warnings.simplefilter("ignore")
+             recix = 1 / x
+-        recix[recix == np.inf] = 0
++        recix[np.isinf(recix)] = 0
+         recix = recix.reshape((1, -1))
+     # use numpy broadcasting - factor ten faster
+     # Mathematical form - slow
+@@ -295,7 +295,7 @@ def calc_G(B, L=None, x=None):
+         x_columns = np.asarray(_align_vector(x, L.columns if isinstance(L, pd.DataFrame) else None)).reshape((1, -1))
+         with np.errstate(divide="ignore"):
+             recix = 1 / x_rows
+-        recix[recix == np.inf] = 0
++        recix[np.isinf(recix)] = 0
+         if type(L) is pd.DataFrame:
+             return pd.DataFrame(
+                 recix * L.to_numpy() * x_columns,
+diff --git a/tests/test_math.py b/tests/test_math.py
+index 1a02d90..04c2db8 100644
+--- a/tests/test_math.py
++++ b/tests/test_math.py
+@@ -1028,3 +1028,21 @@ def test_calc_gross_trade_extra_region_in_Y():
+         gt.totals["exports"].to_numpy(),
+         base.totals["exports"].to_numpy() + disc.iloc[:, 0].to_numpy(),
+     )
++
++
++def test_negative_zero_output_does_not_produce_inf_or_nan():
++    """Signed negative zero (-0.0) in industry output must be treated like +0.0."""
++    Z = np.array([[10.0, 0.0], [5.0, 0.0]])
++    x = np.array([[20.0], [-0.0]])
++    L = np.eye(2)
++
++    A = calc_A(Z, x)
++    B = calc_B(Z, x)
++    G = calc_G(B=None, L=L, x=x)
++
++    assert np.isfinite(A).all()
++    assert np.isfinite(B).all()
++    assert np.isfinite(G).all()
++    npt.assert_allclose(A[:, 1], 0.0)
++    npt.assert_allclose(B[1, :], 0.0)
++    npt.assert_allclose(G[1, :], 0.0)

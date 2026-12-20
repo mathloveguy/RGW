@@ -1,0 +1,66 @@
+diff --git a/src/pudl/output/eia923.py b/src/pudl/output/eia923.py
+index b476d0d..935e55e 100644
+--- a/src/pudl/output/eia923.py
++++ b/src/pudl/output/eia923.py
+@@ -547,7 +547,7 @@ def time_aggregated_eia923_asset_factory(
+ 
+         gf["fuel_mmbtu_per_unit"] = gf.fuel_consumed_mmbtu / gf.fuel_consumed_units
+ 
+-        gfn.assign(
++        gfn = gfn.assign(
+             fuel_mmbtu_per_unit=np.where(
+                 gfn.fuel_consumed_units != 0,
+                 gfn.fuel_consumed_mmbtu / gfn.fuel_consumed_units,
+diff --git a/tests/unit/output/eia923_test.py b/tests/unit/output/eia923_test.py
+new file mode 100644
+index 0000000..fd877b3
+--- /dev/null
++++ b/tests/unit/output/eia923_test.py
+@@ -0,0 +1,47 @@
++"""Regression tests for pudl.output.eia923."""
++
++import numpy as np
++import pandas as pd
++
++from pudl.output.eia923 import time_aggregated_eia923_asset_factory
++
++
++def test_generation_fuel_combined_agg_keeps_nuclear_heat_content():
++    """Nuclear fuel_mmbtu_per_unit must be computed when fuel_consumed_units != 0."""
++    assets = time_aggregated_eia923_asset_factory(freq="YS")
++    gf_combined_agg = next(
++        a for a in assets if a.__name__ == "generation_fuel_combined_agg_eia923"
++    )
++    gf_combined = pd.DataFrame(
++        {
++            "report_date": pd.to_datetime(["2023-01-01", "2023-01-01", "2023-01-01"]),
++            "plant_id_eia": [1, 2, 3],
++            "fuel_type_code_pudl": ["gas", "nuclear", "nuclear"],
++            "energy_source_code": ["NG", "NUC", "NUC"],
++            "prime_mover_code": ["CT", "ST", "ST"],
++            "fuel_consumed_units": [100.0, 10.0, 0.0],
++            "fuel_consumed_for_electricity_units": [100.0, 10.0, 0.0],
++            "fuel_consumed_mmbtu": [1030.0, 250.0, 5000.0],
++            "fuel_consumed_for_electricity_mmbtu": [1030.0, 250.0, 5000.0],
++            "net_generation_mwh": [120.0, 20.0, 500.0],
++            "data_maturity": ["final", "final", "final"],
++            "reporting_frequency_code_prime_mover_energy_source": ["M", "M", "M"],
++        }
++    )
++    pu = pd.DataFrame(
++        {
++            "report_date": pd.to_datetime(["2023-01-01", "2023-01-01", "2023-01-01"]),
++            "plant_id_eia": [1, 2, 3],
++            "plant_id_pudl": [1, 2, 3],
++            "plant_name_eia": ["P1", "P2", "P3"],
++            "utility_id_eia": [10, 20, 30],
++            "utility_id_pudl": [10, 20, 30],
++            "utility_name_eia": ["U1", "U2", "U3"],
++            "data_maturity": ["final", "final", "final"],
++        }
++    )
++
++    out = gf_combined_agg(gf_combined, pu).set_index("plant_id_eia")
++    assert np.isclose(out.loc[1, "fuel_mmbtu_per_unit"], 10.3)
++    assert np.isclose(out.loc[2, "fuel_mmbtu_per_unit"], 25.0)
++    assert pd.isna(out.loc[3, "fuel_mmbtu_per_unit"])

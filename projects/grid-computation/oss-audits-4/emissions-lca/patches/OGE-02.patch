@@ -1,0 +1,57 @@
+diff --git a/src/oge/emissions.py b/src/oge/emissions.py
+index e2b5eb5..b41edd9 100644
+--- a/src/oge/emissions.py
++++ b/src/oge/emissions.py
+@@ -134,10 +134,14 @@ def add_geothermal_emission_factors(
+             geothermal_efs[f"{e}_lb_per_mmbtu_geo"] = (
+                 geothermal_efs["plant_frac"] * geothermal_efs[f"{e}_lb_per_mmbtu_geo"]
+             )
+-        # groupby plant to get the weighted emission factor
++        # groupby plant to get the weighted emission factor, keeping all-blank
++        # plants blank rather than converting missing factors to zero
++        geo_ef_cols = [f"{e}_lb_per_mmbtu_geo" for e in emissions_to_calc]
+         geothermal_efs = (
+-            geothermal_efs.groupby("plant_id_eia", dropna=False).sum().reset_index()
+-        ).drop(columns=["plant_frac"])
++            geothermal_efs.groupby("plant_id_eia", dropna=False)[geo_ef_cols]
++            .sum(min_count=1)
++            .reset_index()
++        )
+         # add geothermal emission factor to df
+         df = df.merge(geothermal_efs, how="left", on=["plant_id_eia"], validate="m:1")
+ 
+diff --git a/test/test_emissions.py b/test/test_emissions.py
+index 8a62a56..141087f 100644
+--- a/test/test_emissions.py
++++ b/test/test_emissions.py
+@@ -533,3 +533,30 @@ def test_load_generator_boiler_firing_type_fills_gaps_with_campd(monkeypatch):
+     assert "8" not in firing_type.index
+     assert "9" not in firing_type.index
+     assert len(firing_type) == 7
++
++
++def test_add_geothermal_emission_factors_preserves_all_missing_plant_efs(monkeypatch):
++    """Aggregating geothermal emission factors to the plant level should leave
++    missing factors blank instead of turning them into zeros."""
++    monkeypatch.setattr(
++        emissions,
++        "calculate_geothermal_emission_factors",
++        lambda year: pd.DataFrame(
++            {
++                "plant_id_eia": [999, 999],
++                "generator_id": ["G1", "G2"],
++                "plant_frac": [0.6, 0.4],
++                "co2_lb_per_mmbtu": [np.nan, np.nan],
++                "nox_lb_per_mmbtu": [np.nan, np.nan],
++                "so2_lb_per_mmbtu": [np.nan, np.nan],
++            }
++        ),
++    )
++    df = pd.DataFrame({"plant_id_eia": [999], "energy_source_code": ["GEO"]})
++
++    result = emissions.add_geothermal_emission_factors(
++        df, 2025, include_co2=True, include_nox=True, include_so2=True
++    )
++
++    for col in ["co2_lb_per_mmbtu", "nox_lb_per_mmbtu", "so2_lb_per_mmbtu"]:
++        assert pd.isna(result.loc[0, col])

@@ -1,0 +1,64 @@
+diff --git a/ht/insulation.py b/ht/insulation.py
+index 77f3fb9..3624c09 100644
+--- a/ht/insulation.py
++++ b/ht/insulation.py
+@@ -60,7 +60,7 @@ building_materials = {"Asphalt": (2100.0, 0.7, 1000.0),
+ "Floor covering, underlay, felt": (120.0, 0.05, 1300.0),
+ "Floor covering, underlay, wool": (200.0, 0.06, 1300.0),
+ "Floor covering, underlay, cork": (200.0, 0.05, 1500.0),
+-"Floor covering, tiles, cork": (400.0, 65.0, 1500.0),
++"Floor covering, tiles, cork": (400.0, 0.065, 1500.0),
+ "Floor covering, carpet / textile flooring": (200.0, 0.06, 1300.0),
+ "Floor covering, Linoleum": (1200.0, 0.17, 1400.0),
+ "Gases, air": (1.23, 0.025, 1008.0),
+@@ -203,7 +203,7 @@ ASHRAE_board_siding = {"Board, Asbestos/cement": [1900.0, 1000.0, 0.57, None, No
+ "Hardboard, high density, standard-tempered grade": [1010.0, 1340.0, 0.144, None, None],
+ "Particleboard, low density": [590.0, 1300.0, 0.102, None, None],
+ "Particleboard, medium density": [800.0, 1300.0, 0.135, None, None],
+-"Particleboard, high density": [1000.0, 1300.0, 1.18, None, None],
++"Particleboard, high density": [1000.0, 1300.0, 0.170, None, None],
+ "Particleboard, underlayment": [640.0, 1210.0, None, 1.22, 15.9],
+ "Waferboard": [700.0, 1880.0, 0.072, None, None],
+ "Shingles, Asbestos/cement": [1900.0, 1000.0, None, 0.037, 6.4],
+diff --git a/tests/test_conduction.py b/tests/test_conduction.py
+index 6642f7e..a05f619 100644
+--- a/tests/test_conduction.py
++++ b/tests/test_conduction.py
+@@ -100,7 +100,7 @@ def test_insulation():
+     rho_tot = sum([i[0] for i in building_materials.values()])
+     k_tot = sum([i[1] for i in building_materials.values()])
+     Cp_tot = sum([i[2] for i in building_materials.values()])
+-    ans = [213240.48, 1132.7733999999994, 164486]
++    ans = [213240.48, 1067.8384, 164486]
+     assert_close1d([rho_tot, k_tot, Cp_tot], ans)
+ 
+     assert_close(0.036, ASHRAE_k(ID="Mineral fiber"))
+@@ -141,10 +141,10 @@ def test_insulation():
+ 
+ @pytest.mark.slow
+ def test_insulation_fuzz():
+-    assert_close(sum([ASHRAE_k(ID) for ID in ASHRAE]), 102.33813464784427)
++    assert_close(sum([ASHRAE_k(ID) for ID in ASHRAE]), 101.32813464784422)
+ 
+     k_tot = sum([k_material(ID) for ID in materials_dict])
+-    assert_close(k_tot, 1436.251534647845)
++    assert_close(k_tot, 1370.3065346478443)
+ 
+     rho = sum([rho_material(mat) for mat in materials_dict if (materials_dict[mat] == 1 or materials_dict[mat]==3 or ASHRAE[mat][0])])
+     assert_close(rho, 473135.98)
+diff --git a/tests/test_insulation.py b/tests/test_insulation.py
+new file mode 100644
+index 0000000..6ac7a6a
+--- /dev/null
++++ b/tests/test_insulation.py
+@@ -0,0 +1,10 @@
++from fluids.numerics import assert_close
++
++from ht.insulation import k_material
++
++
++def test_corrected_material_conductivities():
++    # EN 12524 cork floor tiles: 0.065 W/(m*K), not 65.0
++    assert_close(k_material("Floor covering, tiles, cork"), 0.065)
++    # ASHRAE high-density particleboard: 0.170 W/(m*K) SI, not 1.18 Btu*in/(h*ft^2*F)
++    assert_close(k_material("Particleboard, high density"), 0.170)

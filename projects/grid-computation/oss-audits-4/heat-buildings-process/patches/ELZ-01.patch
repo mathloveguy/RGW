@@ -1,0 +1,40 @@
+diff --git a/electrolyzer/simulation/cell_models/alkaline.py b/electrolyzer/simulation/cell_models/alkaline.py
+index 1825446..741e9f8 100644
+--- a/electrolyzer/simulation/cell_models/alkaline.py
++++ b/electrolyzer/simulation/cell_models/alkaline.py
+@@ -137,7 +137,7 @@ class AlkalineCell(FromDictMixin):
+ 
+         T_k = convert_temperature([T_C], "C", "K")[0]
+         J_lim = 30  # [A/cm^2] [Vogt,Balzer 2005]
+-        T_amb = T_k = convert_temperature([25], "C", "K")[0]
++        T_amb = convert_temperature([25], "C", "K")[0]
+         j = I / self.cell_area  # [A/cm^2] "nominal current density"
+ 
+         # Eqn 19 of [Gambou, Guilbert,et al 2022]
+diff --git a/tests/test_alkaline_cell.py b/tests/test_alkaline_cell.py
+index 3e9f1ff..2a32141 100644
+--- a/tests/test_alkaline_cell.py
++++ b/tests/test_alkaline_cell.py
+@@ -1 +1,22 @@
+ """This module provides unit tests for `alkaline_cell`"""
++
++import math
++from electrolyzer.simulation.cell_models.alkaline import AlkalineCell
++
++
++def test_bubble_coverage_depends_on_operating_temperature():
++    alk = AlkalineCell(
++        model="test",
++        electrode={"A_electrode": 300.0, "e_e": 0.2, "d_em": 0.05, "d_ac": 0.1},
++        electrolyte={"w_koh": 30.0},
++        membrane={"e_m": 0.05},
++        pressure_operating=1.0,
++        turndown_ratio=0.2,
++        max_current_density=0.5,
++        f_1=250.0,
++        f_2=0.96,
++    )
++    th_25, ep_25 = alk.calculate_bubble_rate_coverage(25.0, 60.0)
++    th_80, ep_80 = alk.calculate_bubble_rate_coverage(80.0, 60.0)
++    assert not math.isclose(th_80, th_25, rel_tol=1e-4)
++    assert not math.isclose(ep_80, ep_25, rel_tol=1e-4)

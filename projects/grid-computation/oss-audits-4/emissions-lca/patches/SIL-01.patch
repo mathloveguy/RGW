@@ -1,0 +1,89 @@
+diff --git a/src/silicone/database_crunchers/time_dep_ratio.py b/src/silicone/database_crunchers/time_dep_ratio.py
+index 2566eb3..deb3b0e 100644
+--- a/src/silicone/database_crunchers/time_dep_ratio.py
++++ b/src/silicone/database_crunchers/time_dep_ratio.py
+@@ -206,25 +206,26 @@ class TimeDepRatio(_DatabaseCruncher):
+             output_ts = lead_var.timeseries()
+ 
+             for year in times_needed:
+-                if (
+-                    scaling.loc[year][
+-                        output_ts[year].map(lambda x: "neg" if x < 0 else "pos")
+-                    ]
+-                    .isnull()
+-                    .values.any()
+-                ):
+-                    raise ValueError(
+-                        "Attempt to infill {} data using the time_dep_ratio cruncher "
+-                        "where the infillee data has a sign not seen in the infiller "
+-                        "database for year "
+-                        "{}.".format(variable_leaders, year)
++                vals = output_ts[year]
++                nonzero = vals != 0
++                if nonzero.any():
++                    signs = vals[nonzero].map(lambda x: "neg" if x < 0 else "pos")
++                    if scaling.loc[year][signs].isnull().values.any():
++                        raise ValueError(
++                            "Attempt to infill {} data using the time_dep_ratio cruncher "
++                            "where the infillee data has a sign not seen in the infiller "
++                            "database for year "
++                            "{}.".format(variable_leaders, year)
++                        )
++                out_vals = np.zeros(len(vals), dtype=float)
++                if nonzero.any():
++                    out_vals[nonzero.to_numpy()] = (
++                        vals[nonzero].values
++                        * scaling.loc[year][
++                            vals[nonzero].map(lambda x: "pos" if x > 0 else "neg")
++                        ].values
+                     )
+-                output_ts[year] = (
+-                    output_ts[year].values
+-                    * scaling.loc[year][
+-                        output_ts[year].map(lambda x: "pos" if x > 0 else "neg")
+-                    ].values
+-                )
++                output_ts[year] = out_vals
+             output_ts.reset_index(inplace=True)
+             output_ts["variable"] = variable_follower
+             output_ts["unit"] = data_follower_unit
+diff --git a/tests/integration/crunchers/test_cruncher_time_dep_ratio.py b/tests/integration/crunchers/test_cruncher_time_dep_ratio.py
+index 1fc813c..f42d80e 100644
+--- a/tests/integration/crunchers/test_cruncher_time_dep_ratio.py
++++ b/tests/integration/crunchers/test_cruncher_time_dep_ratio.py
+@@ -449,3 +449,35 @@ class TestDatabaseCruncherTimeDepRatio(_DataBaseCruncherTester):
+                 ["Emissions|HFC|C2F6"],
+                 only_consistent_cases=consistent_cases,
+             )
++
++
++    @pytest.mark.parametrize("leader_sign", [1.0, -1.0])
++    def test_zero_leader_value_returns_zero_without_requiring_both_signs(
++        self, leader_sign
++    ):
++        # A zero leader (e.g. net-zero CO2 in 2050) should infill to 0.0 instead of
++        # multiplying 0 * NaN (dropped row) or raising a sign-mismatch error.
++        infiller = IamDataFrame(
++            pd.DataFrame(
++                [
++                    ["M", "S1", "World", "Emissions|CO2", "Mt CO2/yr", 10.0 * leader_sign, 10.0 * leader_sign],
++                    ["M", "S1", "World", "Emissions|CH4", "Mt CH4/yr", 2.0, 2.0],
++                ],
++                columns=["model", "scenario", "region", "variable", "unit", 2020, 2050],
++            )
++        )
++        target = IamDataFrame(
++            pd.DataFrame(
++                [
++                    ["M2", "NZ", "World", "Emissions|CO2", "Mt CO2/yr", 5.0 * leader_sign, 0.0],
++                ],
++                columns=["model", "scenario", "region", "variable", "unit", 2020, 2050],
++            )
++        )
++        res = self.tclass(infiller).derive_relationship(
++            "Emissions|CH4", ["Emissions|CO2"]
++        )(target)
++        ts = res.timeseries()
++        assert 2050 in ts.columns
++        assert np.isclose(ts[2050].iloc[0], 0.0)
++        assert np.isclose(ts[2020].iloc[0], 1.0)

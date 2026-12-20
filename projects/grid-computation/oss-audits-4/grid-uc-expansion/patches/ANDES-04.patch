@@ -1,0 +1,72 @@
+diff --git a/andes/routines/pflow.py b/andes/routines/pflow.py
+index 83dc889..f1c572b 100644
+--- a/andes/routines/pflow.py
++++ b/andes/routines/pflow.py
+@@ -317,8 +317,8 @@ class PFlow(BaseRoutine):
+         self.exec_time = t1 - t0
+ 
+         if not self.converged:
+-            if abs(self.mis[-1] - self.mis[-2]) < self.config.tol:
+-                max_idx = np.argmax(np.abs(system.dae.xy))
++            if len(self.mis) >= 2 and abs(self.mis[-1] - self.mis[-2]) < self.config.tol:
++                max_idx = np.argmax(np.abs(system.dae.fg))
+                 name = system.dae.xy_name[max_idx]
+                 logger.error('Mismatch is not correctable possibly due to large load-generation imbalance.')
+                 logger.error('Largest mismatch on equation associated with <%s>', name)
+diff --git a/tests/unit/test_pflow_nonconvergence_log.py b/tests/unit/test_pflow_nonconvergence_log.py
+new file mode 100644
+index 0000000..a6208d2
+--- /dev/null
++++ b/tests/unit/test_pflow_nonconvergence_log.py
+@@ -0,0 +1,51 @@
++"""Regression test: PFlow.run guards len(self.mis) and logs argmax(dae.fg)."""
++import logging
++
++import andes
++
++
++def test_pflow_run_handles_single_mis_and_logs_fg_argmax():
++    ss = andes.System(default_config=True)
++    ss.add("Bus", idx=1, name="B1", Vn=110.0, v0=1.0, a0=0.0)
++    ss.add("Bus", idx=2, name="B2", Vn=110.0, v0=1.0, a0=0.0)
++    ss.add("Slack", idx=1, bus=1, v0=1.0, a0=0.0)
++    ss.add("Line", idx=1, bus1=1, bus2=2, r=0.01, x=0.1)
++    ss.add("PQ", idx=1, bus=2, p0=0.5, q0=0.2)
++    ss.setup()
++    ss.PFlow.config.report = 0
++
++    orig = ss.PFlow.nr_solve
++    try:
++        def nan_nr():
++            ss.PFlow.converged = False
++            ss.PFlow.mis = [float("nan")]
++            return False
++
++        ss.PFlow.nr_solve = nan_nr
++        assert ss.PFlow.run() is False
++
++        records = []
++        handler = logging.Handler()
++        handler.emit = lambda r: records.append(r.getMessage())
++        pf_logger = logging.getLogger("andes.routines.pflow")
++        pf_logger.addHandler(handler)
++        try:
++            def stagnant_nr():
++                ss.PFlow.converged = False
++                ss.PFlow.mis = [1.0, 1.0]
++                ss.dae.y[:] = 0.0
++                ss.dae.y[0] = 100.0
++                ss.dae.g[:] = 0.0
++                ss.dae.g[3] = 5.0
++                return False
++
++            ss.PFlow.nr_solve = stagnant_nr
++            assert ss.PFlow.run() is False
++        finally:
++            pf_logger.removeHandler(handler)
++    finally:
++        ss.PFlow.nr_solve = orig
++
++    expected = ss.dae.xy_name[ss.dae.n + 3]
++    mismatch_msgs = [m for m in records if "Largest mismatch" in m]
++    assert mismatch_msgs and f"<{expected}>" in mismatch_msgs[-1]

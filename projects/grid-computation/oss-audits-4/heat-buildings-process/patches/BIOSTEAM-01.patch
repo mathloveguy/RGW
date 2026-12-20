@@ -1,0 +1,39 @@
+diff --git a/biosteam/units/compressor.py b/biosteam/units/compressor.py
+index bae137c..d18a307 100644
+--- a/biosteam/units/compressor.py
++++ b/biosteam/units/compressor.py
+@@ -209,7 +209,7 @@ class Compressor(Unit, isabstract=True):
+                 # Assume that the recondenser cost is negligible and that 
+                 # heat integration is used (which are commonly the case).
+                 hps = bst.settings.get_heating_agent('high_pressure_steam')
+-                self.add_heat_utility(self.power_utility.consumption, T_in=298.15, agent=hps)
++                self.add_heat_utility(self.power_utility.consumption * 3600., T_in=298.15, agent=hps)
+             elif driver == 'Gas turbine':
+                 # TODO: Possibly have an optional inlet stream that can work
+                 # as either steam or gas feed to the turbine.
+diff --git a/tests/test_compressor_steam_duty.py b/tests/test_compressor_steam_duty.py
+new file mode 100644
+index 0000000..e520a24
+--- /dev/null
++++ b/tests/test_compressor_steam_duty.py
+@@ -0,0 +1,20 @@
++# -*- coding: utf-8 -*-
++"""Regression test for steam-turbine compressor driver heat-utility units."""
++import biosteam as bst
++from numpy.testing import assert_allclose
++
++
++def test_steam_turbine_compressor_heat_utility_units():
++    bst.F.set_flowsheet('test_steam_turbine_compressor_units')
++    bst.settings.set_thermo(['H2'], cache=True)
++    feed = bst.Stream('feed', H2=100, T=298.15, P=101325, phase='g')
++    comp = bst.units.IsentropicCompressor('K1', ins=feed, outs='out1', P=50e5, eta=0.7)
++    comp.simulate()
++    hu = comp.heat_utilities[0]
++    expected_unit_duty = comp.power_utility.consumption * 3600.
++    assert_allclose(hu.unit_duty, expected_unit_duty, rtol=1e-6)
++    assert_allclose(hu.duty, expected_unit_duty / hu.agent.heat_transfer_efficiency, rtol=1e-6)
++
++
++if __name__ == '__main__':
++    test_steam_turbine_compressor_heat_utility_units()

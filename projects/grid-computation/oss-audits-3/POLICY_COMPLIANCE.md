@@ -4,16 +4,16 @@
 
 ---
 
-## 1. Executive Summary (`163` Drafts / `55` Unique Repos / `17` Wave Dirs)
+## 1. Executive Summary (`175` Drafts / `55` Unique Repos / `18` Wave Dirs)
 
-- **Scanned**: **`163` local `.md` drafts** across **`16` completed wave directories** under `workspace/agy/oss_3/*/pr_drafts/` (`0` unmapped drafts; **`1` pending/empty wave**: `flagship-core-deep`).
-- **Unique bugs in Batch 3 drafts**: **`162` unique** (`163` minus `1` known cross-subdir duplicate: `renewables-bat/dem_01_dwd_try_missing_geopandas.md == risk-iam-storage/DEMAND-01.md` — submit `DEMAND-01` only). *(Batch 1 [`16`] and Batch 2 [`15`] live outside `workspace/agy/oss_3/`.)*
-- **Unique repositories**: **`55`** (`54` from [`FRESHNESS_AND_DEDUP.md`](FRESHNESS_AND_DEDUP.md) plus `PyPSA/pypsa-eur`, audited in Waves 4 and 7).
-- **Automated hygiene checks (`check_pr_drafts.py`)**:
-  - `COAUTHOR_AI_TAG`: **`0 / 163`** (passes `CLIMADA` zero-LLM-co-author gate).
-  - `CONTAINS_LOCAL_PATH` (`/Users/`, `/tmp/`, `GoogleDrive`, `human_action_request.md`, `workspace/agy/`): **`0 / 163`**.
-  - `CONTAINS_REPO_RELATIVE_REF` (`projects/grid-computation/` staging links, checked separately via `grep -rl`): **`126 / 163`** drafts link to local patch/repro paths inside this repo — strip or replace with PR-relative context before external submission (`CL-01.md`, `PGM-01/02.md`, `XCLIM-01/02.md`, `ENTSOE-01.md`, `temoa_01/02.md`, and `FINE-09.md` already have `repo_rel=False`).
-  - `MISSING_TARGET_BRANCH`: **`0 / 163`** across all `16` non-default target-branch repos.
+- **Scanned**: **`175` local `.md` drafts** across **`18` completed wave directories** under `workspace/agy/oss_3/*/pr_drafts/` (`0` unmapped drafts, `0` pending dirs; `flagship-core-deep` [`9`] and `bonus-fixes` [`3`] added and re-scanned in Milestone 2).
+- **Unique bugs in Batch 3 drafts**: **`174` unique** (`175` minus `1` known cross-subdir duplicate: `renewables-bat/dem_01_dwd_try_missing_geopandas.md == risk-iam-storage/DEMAND-01.md` — submit `DEMAND-01` only). *(Batch 1 [`16`] and Batch 2 [`15`] live outside `workspace/agy/oss_3/`, giving `205` unique bugs total across Batches 1–3.)*
+- **Unique repositories**: **`55`** (`54` from earlier `FRESHNESS_AND_DEDUP.md` snapshot plus `PyPSA/pypsa-eur`, audited in Waves 4 and 7).
+- **Automated hygiene checks (`check_pr_drafts.py`, re-run live over all `175` drafts after adding `EGRET-` to `REPO_MAP`)**:
+  - `COAUTHOR_AI_TAG`: **`0 / 175`** (passes `CLIMADA` zero-LLM-co-author gate).
+  - `CONTAINS_LOCAL_PATH` (`/Users/`, `/tmp/`, `GoogleDrive`, `human_action_request.md`, `workspace/agy/`): **`0 / 175`**.
+  - `CONTAINS_REPO_RELATIVE_REF` (`projects/grid-computation/` staging links): **`135 / 175`** drafts link to local patch/repro paths inside this repo — strip or replace with PR-relative context before external submission (`bonus-fixes` `3/3` drafts plus `CL-01.md`, `PGM-01/02.md`, `XCLIM-01/02.md`, `ENTSOE-01.md`, `temoa_01/02.md`, and `FINE-09.md` already have `repo_rel=False`).
+  - `MISSING_TARGET_BRANCH`: **`0 / 175`** across all `16` non-default target-branch repos.
   - `MISSING_DCO_REMINDER`: **`0 / 3`** (`CityLearn`, `power-grid-model`).
   - `MISSING_LINOPY_AI_BANNER` / `MISSING_LINOPY_DETAILS_TAG`: **`0 / 2`** (`LINOPY-04.md`, `LINOPY-05.md`).
   - `MISSING_VERBATIM_POLICY_WARNING`: **`0 / 8`** (`PYPSAEUR-01..07`, `ATLITE-03`).
@@ -26,12 +26,12 @@
 
 | Wave Dir (`workspace/agy/oss_3/`) | Drafts | Status | Policy Class | Repos | Drafts |
 | --- | ---: | --- | --- | ---: | ---: |
-| `climate-iam` | 10 | Complete | `permissive` (13 explicit + 21 default) | 34 | 107 |
-| `climate-indices` | 9 | Complete | `strict_ai` (human-rewrite / strict gates) | 10 | 31 |
-| `emissions-tools` | 8 | Complete | `t3_inactive` (last push > 1 yr / low cadence) | 6 | 16 |
-| `flagship-bt-deep` *(maps to `flagship-buildings-thermal-deep/`)* | 11 | Complete | `conditional` (issue-first / `#628` / DCO) | 4 | 8 |
-| `flagship-core-deep` | 0 | **Pending** | `t3_latent` (DCO + 0 current callers) | 1 | 1 |
-| `flagship-grid-deep` | 6 | Complete | **Total** | **55** | **163** |
+| `bonus-fixes` | 3 | Complete | `permissive` (13 explicit + 21 default) | 34 | 118 |
+| `climate-iam` | 10 | Complete | `strict_ai` (human-rewrite / strict gates) | 10 | 32 |
+| `climate-indices` | 9 | Complete | `t3_inactive` (last push > 1 yr / low cadence) | 6 | 16 |
+| `emissions-tools` | 8 | Complete | `conditional` (issue-first / `#628` / DCO) | 4 | 8 |
+| `flagship-bt-deep` *(maps to `flagship-buildings-thermal-deep/`)* | 11 | Complete | `t3_latent` (DCO + 0 current callers) | 1 | 1 |
+| `flagship-core-deep` | 9 | Complete | **Total** | **55** | **175** |
 | `flagship-opt-pv-deep` | 9 | Complete | | | |
 | `flagship-pv-thermal-deep` | 11 | Complete | | | |
 | `grid-data-ops` | 14 | Complete | | | |
@@ -48,7 +48,7 @@
 
 ## 2. Per-Repo Compliance Gate Matrix (Non-Trivial Rules)
 
-### A. Strict AI / Human-First Repositories (`10` repos, `31` drafts)
+### A. Strict AI / Human-First Repositories (`10` repos, `32` drafts)
 
 | Repository | Drafts | Target Branch | Required Upstream Gate | Checker Result |
 | --- | ---: | --- | --- | --- |
@@ -59,7 +59,7 @@
 | `PyPSA/linopy` | 2 (`LINOPY-04..05`) | `master` | `AGENTS.md`: start with `> [!NOTE]` AI banner, collapse verbose logs in `<details>`, human-written replies. | `flags=[]` (both pass banner + `<details>`) |
 | `FZJ-IEK3-VSA/tsam` | 2 (`tsam_01..02`) | `develop` | `AGENTS.md`: AI banner + human writes intent/motivation + no agent review replies. **Tooling gate**: 7 golden CSV diffs (`--update-golden` sign-off). | `flags=[]` (both pass banner, `<details>`, human-intent reminder, `develop`) |
 | `Ouranosinc/xclim` | 2 (`XCLIM-01..02`) | `main` | `AI_POLICY.md`/`AGENTS.md`: human-drafted PR text, `Assisted-by:` trailer, disclosure section, `CHANGELOG.rst`, no AI edits to CI/docs/dotfiles, no training. | `flags=[]` (both include `Assisted-by:`, `repo_rel=False`) |
-| `CLIMADA-project/climada_python` | 5 (`CLIMADA-01..05`) | **`develop`** | `AI_POLICY.md` (`#1342`): **zero LLM co-author tags** (auto-closed otherwise); human owns every line. **Tooling gate**: full GIS CI suite pending. | `flags=[]` (`0` co-author tags, `develop` noted) |
+| `CLIMADA-project/climada_python` | 6 (`CLIMADA-01..06`) | **`develop`** | `AI_POLICY.md` (`#1342`): **zero LLM co-author tags** (auto-closed otherwise); human owns every line. **Tooling gate**: full GIS CI suite pending. | `flags=[]` (`0` co-author tags, `develop` noted) |
 | `fboerman/entsoe-py` | 4 (`ENTSOE-01..04`) | `master` | `CONTRIBUTING.md`: no AI walls of text; **prohibits offline tests** (fold into live `tests/test_pandas.py` with API key before PR). | **`ENTSOE_REFERENCES_OFFLINE_TEST` (4/4)** — drop offline test files prior to submission |
 | `pvlib/pvlib-python` | 2 (`PVLIB-03..04`) | `main` | `AGENTS.md`: **strict issue-first** (≤5 lines, zero headings; do **not** open uninvited PR; human posts). *(B1 `PVLIB-01/02` outside `oss_3` also follow issue-first.)* | `flags=[]` (`4` lines, `0` headings each) |
 
@@ -77,9 +77,10 @@
 | `NatLabRockies/bifacialvf` | 5 (`BVF-01..05`) | `main` | **`BVF-02` golden fixture** (`TRACKED_ENDTOEND_GTIFRONT`) intentionally untouched pending maintainer sign-off. |
 | `FZJ-IEK3-VSA/FINE` | 9 (`fine_01..06`, `FINE-07..09`) | **`develop`** | **`FINE-07`** updates `test_ramping_constraints.py`; **`FINE-09`** updates `test_etl_NPV` hardcoded `2060` annuity (`0.902734 -> 0.971516`). |
 | `oemof/oemof-demand` | 4 (**3 unique**) | **`dev`** | **Duplicate skip**: submit **`DEMAND-01`** only (skip `renewables-bat/dem_01_dwd_try_missing_geopandas.md`); run `tox` before PR. |
-| `e2nIEE/pandapower` | 3 (`PP-04..06`) | **`develop`** | Target `develop`; `[upcoming release]` changelog entry; Google docstrings. *(Note `PP-04` is reporting-only per `IMPACT_BENCHMARKS.md`.)* |
+| `e2nIEE/pandapower` | 6 (`PP-04..09`) | **`develop`** | Target `develop`; `[upcoming release]` changelog entry; Google docstrings. *(Note `PP-04` is reporting-only per `IMPACT_BENCHMARKS.md`; `PP-09` restores merged PR `#3175` regression.)* |
 | `e2nIEE/pandapipes` | 2 (`PANDAPIPES-03..04`) | **`develop`** | Target `develop`. |
-| `oemof/oemof-solph` / `tespy` / `dhnx` | 4 / 2 / 1 | **`dev`** | Target `dev` (`tespy`: `docs/whats_new/*`; `dhnx`: note `in_1_sum_max` semantics & pre-existing `example_01`/`_02` failures). |
+| `oemof/oemof-solph` / `tespy` / `dhnx` | 6 / 2 / 1 | **`dev`** | Target `dev` (`OEMOF-03..08` incl. `flagship-core-deep` `OEMOF-07` & `bonus-fixes` `OEMOF-08`; `tespy`: `docs/whats_new/*`; `dhnx`: note `in_1_sum_max` semantics & pre-existing `example_01`/`_02` failures). |
+| `grid-parity-exchange/Egret` | 10 (`egret_01..04`, `EGRET-05..10`) | `main` | BSD license agreement checkbox in `.github/PULL_REQUEST_TEMPLATE.md`. |
 | `NatLabRockies/OCHRE` | 7 (`OCHRE-03..09`) | **`dev`** | Default `HEAD` is `main`, active PRs target **`dev`**; link issue. |
 | `NatLabRockies/OpenOA` | 3 (`OPENOA-01..03`) | **`develop`** | Target `develop`. |
 | `electricitymaps/electricitymaps-contrib` | 2 (`emaps_01..02`) | `master` | `AGENTS.md` public-visibility hygiene; **AGPL-3.0**. Overlapping hunk lines (`86-95`/`143-154`) — rebase second PR after first. |
@@ -141,4 +142,4 @@ python3 projects/grid-computation/oss-audits-3/check_pr_drafts.py
 python3 projects/grid-computation/oss-audits-3/check_pr_drafts.py --json
 ```
 
-*(Note: scanning all 163 drafts over Google Drive takes ~3–4 min; the script is strictly read-only and never modifies files or contacts GitHub.)*
+*(Note: scanning all 175 drafts is strictly read-only and never modifies files or contacts GitHub.)*

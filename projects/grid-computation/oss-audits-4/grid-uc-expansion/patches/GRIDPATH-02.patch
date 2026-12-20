@@ -1,0 +1,59 @@
+diff --git a/gridpath/project/operations/operational_types/gen_hydro_water.py b/gridpath/project/operations/operational_types/gen_hydro_water.py
+index 81ee860..33f0076 100644
+--- a/gridpath/project/operations/operational_types/gen_hydro_water.py
++++ b/gridpath/project/operations/operational_types/gen_hydro_water.py
+@@ -661,7 +661,7 @@ def ramp_down_variable_constraint_rule(mod, g, tmp):
+ def total_ramp_up_constraint_rule(mod, g, bt, hrz):
+     return (
+         sum(
+-            mod.GenHydroWater_Ramp_Up_MW[g, tmp] * mod.hrs_in_tmp[tmp]
++            mod.GenHydroWater_Ramp_Up_MW[g, tmp]
+             for tmp in mod.TMPS_BY_BLN_TYPE_HRZ[bt, hrz]
+         )
+         <= mod.gen_hydro_water_total_ramp_up_limit_mw[g, bt, hrz]
+@@ -671,7 +671,7 @@ def total_ramp_up_constraint_rule(mod, g, bt, hrz):
+ def total_ramp_down_constraint_rule(mod, g, bt, hrz):
+     return (
+         sum(
+-            mod.GenHydroWater_Ramp_Down_MW[g, tmp] * mod.hrs_in_tmp[tmp]
++            mod.GenHydroWater_Ramp_Down_MW[g, tmp]
+             for tmp in mod.TMPS_BY_BLN_TYPE_HRZ[bt, hrz]
+         )
+         <= mod.gen_hydro_water_total_ramp_down_limit_mw[g, bt, hrz]
+diff --git a/tests/project/operations/operational_types/test_gen_hydro_water_total_ramp_units.py b/tests/project/operations/operational_types/test_gen_hydro_water_total_ramp_units.py
+new file mode 100644
+index 0000000..156c562
+--- /dev/null
++++ b/tests/project/operations/operational_types/test_gen_hydro_water_total_ramp_units.py
+@@ -0,0 +1,31 @@
++# Copyright 2026 Sylvan Energy Analytics LLC.
++# Licensed under the Apache License, Version 2.0.
++"""Regression test: total ramp constraints must sum MW deltas without hrs_in_tmp."""
++
++import pyomo.environ as pyo
++import pytest
++
++from gridpath.project.operations.operational_types.gen_hydro_water import (
++    total_ramp_down_constraint_rule,
++    total_ramp_up_constraint_rule,
++)
++
++
++def test_total_ramp_constraints_do_not_multiply_mw_by_hrs_in_tmp():
++    m = pyo.ConcreteModel()
++    m.G = pyo.Set(initialize=["H1"])
++    m.T = pyo.Set(initialize=[1, 2])
++    m.TMPS_BY_BLN_TYPE_HRZ = {("day", 1): [1, 2]}
++    m.hrs_in_tmp = {1: 4.0, 2: 0.25}
++    m.gen_hydro_water_total_ramp_up_limit_mw = {("H1", "day", 1): 100.0}
++    m.gen_hydro_water_total_ramp_down_limit_mw = {("H1", "day", 1): 100.0}
++    m.GenHydroWater_Ramp_Up_MW = pyo.Var(m.G, m.T, initialize={("H1", 1): 30.0, ("H1", 2): 40.0})
++    m.GenHydroWater_Ramp_Down_MW = pyo.Var(m.G, m.T, initialize={("H1", 1): 30.0, ("H1", 2): 40.0})
++
++    up_expr = total_ramp_up_constraint_rule(m, "H1", "day", 1)
++    dn_expr = total_ramp_down_constraint_rule(m, "H1", "day", 1)
++
++    assert pyo.value(up_expr.args[0]) == pytest.approx(70.0)
++    assert pyo.value(dn_expr.args[0]) == pytest.approx(70.0)
++    assert bool(pyo.value(up_expr)) is True
++    assert bool(pyo.value(dn_expr)) is True

@@ -1,0 +1,66 @@
+diff --git a/src/bw2calc/caching_lca.py b/src/bw2calc/caching_lca.py
+index 013b26b..fdf38b0 100644
+--- a/src/bw2calc/caching_lca.py
++++ b/src/bw2calc/caching_lca.py
+@@ -16,7 +16,7 @@ class CachingLCA(LCA):
+ 
+     def __next__(self) -> None:
+         self.cache.reset()
+-        super().__next__(self)
++        super().__next__()
+ 
+     def lci_calculation(self) -> None:
+         """The actual LCI calculation.
+@@ -31,7 +31,8 @@ class CachingLCA(LCA):
+                 self.supply_array = self.cache[key] * value
+             except KeyError:
+                 self.supply_array = self.solve_linear_system()
+-                self.cache.add(key, self.supply_array.reshape((-1, 1)) / value)
++                if value != 0:
++                    self.cache.add([key], self.supply_array.reshape((-1, 1)) / value)
+         else:
+             self.supply_array = self.solve_linear_system()
+         # Turn 1-d array into diagonal matrix
+diff --git a/tests/test_result_cache.py b/tests/test_result_cache.py
+index a456e5a..a0e0922 100644
+--- a/tests/test_result_cache.py
++++ b/tests/test_result_cache.py
+@@ -101,3 +101,38 @@ def test_reset():
+     assert not hasattr(rc, "array")
+     assert rc.indices == {}
+     assert rc.next_index == 0
++
++
++def test_caching_lca_lci_next_and_zero_demand():
++    import bw_processing as bwp
++
++    from bw2calc.caching_lca import CachingLCA
++
++    dp = bwp.create_datapackage(name="test_cache", sequential=True)
++    dp.add_persistent_array(
++        matrix="technosphere_matrix",
++        indices_array=np.array([(0, 0)], dtype=bwp.INDICES_DTYPE),
++        data_array=np.array([[2.0, 4.0]]),
++    )
++    dp.add_persistent_vector(
++        matrix="biosphere_matrix",
++        indices_array=np.array([(0, 0)], dtype=bwp.INDICES_DTYPE),
++        data_array=np.array([4.0]),
++    )
++
++    lca = CachingLCA({0: 0.0}, data_objs=[dp], use_arrays=True)
++    lca.lci()
++    assert np.allclose(lca.supply_array, [0.0])
++    assert 0 not in lca.cache
++
++    lca.lci(demand={0: 2.0})
++    assert np.allclose(lca.supply_array, [1.0])
++    assert 0 in lca.cache
++    assert np.allclose(lca.cache[0], [0.5])
++
++    lca.lci(demand={0: 4.0})
++    assert np.allclose(lca.supply_array, [2.0])
++
++    next(lca)
++    assert np.allclose(lca.supply_array, [1.0])
++    assert np.allclose(lca.cache[0], [0.25])

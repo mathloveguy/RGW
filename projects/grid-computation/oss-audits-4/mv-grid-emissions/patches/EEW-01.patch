@@ -1,0 +1,62 @@
+diff --git a/eeweather/sources/pipeline.py b/eeweather/sources/pipeline.py
+index 5c077a8..6108af1 100644
+--- a/eeweather/sources/pipeline.py
++++ b/eeweather/sources/pipeline.py
+@@ -269,10 +269,19 @@ def _upsample(df, offset):
+     slots = int(pd.Timedelta(1, unit="h") / step)
+ 
+     up = df.resample(offset).asfreq()
++    has_sum = any(aggregation_for(column) == "sum" for column in df.columns)
++    if has_sum and len(df) > 0:
++        sum_index = pd.date_range(
++            df.index.min(),
++            df.index.max() + (slots - 1) * step,
++            freq=offset,
++        )
++    else:
++        sum_index = up.index
+     columns = {}
+     for column in df.columns:
+         if aggregation_for(column) == "sum":
+-            spread = df[column].reindex(up.index, method="ffill", limit=slots - 1)
++            spread = df[column].reindex(sum_index, method="ffill", limit=slots - 1)
+             columns[column] = spread / slots
+         else:
+             filled = up[column].interpolate(method="linear", limit_area="inside")
+diff --git a/tests/sources/test_upsample_accumulation.py b/tests/sources/test_upsample_accumulation.py
+new file mode 100644
+index 0000000..417e0e6
+--- /dev/null
++++ b/tests/sources/test_upsample_accumulation.py
+@@ -0,0 +1,31 @@
++import pandas as pd
++import pytest
++
++from eeweather.sources.pipeline import resample_by_vocabulary
++
++
++@pytest.mark.parametrize("freq,expected_rows", [("30min", 6), ("15min", 12)])
++def test_upsample_conserves_final_hour_accumulation(freq, expected_rows):
++    idx = pd.date_range("2023-01-01 00:00", "2023-01-01 02:00", freq="h", tz="UTC")
++    df = pd.DataFrame({"precipitation": [4.0, 8.0, 12.0]}, index=idx)
++
++    offset = pd.tseries.frequencies.to_offset(freq)
++    up = resample_by_vocabulary(df, offset)
++
++    assert len(up) == expected_rows
++    assert up["precipitation"].sum() == pytest.approx(24.0)
++
++
++def test_upsample_mixed_columns_preserves_sum_and_leaves_tail_temp_nan():
++    idx = pd.date_range("2023-01-01 00:00", "2023-01-01 01:00", freq="h", tz="UTC")
++    df = pd.DataFrame(
++        {"temperature": [10.0, 12.0], "precipitation": [4.0, 6.0]},
++        index=idx,
++    )
++
++    offset = pd.tseries.frequencies.to_offset("30min")
++    up = resample_by_vocabulary(df, offset)
++
++    assert up["precipitation"].sum() == pytest.approx(10.0)
++    assert up.loc["2023-01-01 00:30:00+00:00", "temperature"] == pytest.approx(11.0)
++    assert pd.isna(up.loc["2023-01-01 01:30:00+00:00", "temperature"])

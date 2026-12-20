@@ -1,0 +1,53 @@
+diff --git a/src/gridemissions/workflows.py b/src/gridemissions/workflows.py
+index 12bd02c..c3360ee 100644
+--- a/src/gridemissions/workflows.py
++++ b/src/gridemissions/workflows.py
+@@ -180,10 +180,10 @@ def _update_dataset(
+     try:
+         df_hist = load_file(file_hist)
+         df_new = load_file(file_new)
+-        old_rows = df_hist.index.difference(df_new.index)
+-        df_hist = pd.concat([df_new, df_hist.loc[old_rows, :]])
+         n_new = len(df_new.index.difference(df_hist.index))
+         n_updated = len(df_new) - n_new
++        old_rows = df_hist.index.difference(df_new.index)
++        df_hist = pd.concat([df_new, df_hist.loc[old_rows, :]])
+     except FileNotFoundError:
+         logger.debug("file_hist: %s" % file_hist)
+         logger.debug("file_new: %s" % file_new)
+diff --git a/test/test_update_dataset_counts.py b/test/test_update_dataset_counts.py
+new file mode 100644
+index 0000000..99ebb1b
+--- /dev/null
++++ b/test/test_update_dataset_counts.py
+@@ -0,0 +1,30 @@
++import logging
++
++import pandas as pd
++
++from gridemissions.workflows import _update_dataset
++
++
++def test_update_dataset_logs_added_and_updated_counts(tmp_path, caplog):
++    hist_dir = tmp_path / "hist"
++    new_dir = tmp_path / "new"
++    hist_dir.mkdir()
++    new_dir.mkdir()
++
++    pd.DataFrame(
++        {"E_A_D": [10.0]},
++        index=pd.to_datetime(["2023-01-01 00:00"]),
++    ).to_csv(hist_dir / "data_elec.csv")
++    pd.DataFrame(
++        {"E_A_D": [11.0, 20.0, 30.0]},
++        index=pd.to_datetime(
++            ["2023-01-01 00:00", "2023-01-01 01:00", "2023-01-01 02:00"]
++        ),
++    ).to_csv(new_dir / "data_elec.csv")
++
++    with caplog.at_level(logging.DEBUG, logger="gridemissions.workflows"):
++        _update_dataset(
++            "data_elec.csv", hist_dir, new_dir, pd.Timestamp("2023-01-01 00:00")
++        )
++
++    assert "Added: 2 / Updated: 1" in caplog.messages

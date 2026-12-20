@@ -1,0 +1,60 @@
+diff --git a/dispaset/preprocessing/data_check.py b/dispaset/preprocessing/data_check.py
+index 0425385..f40b7ef 100644
+--- a/dispaset/preprocessing/data_check.py
++++ b/dispaset/preprocessing/data_check.py
+@@ -334,12 +334,12 @@ def check_chp(config, plants):
+                    'The type of unit ' + str(unitname) + ' is "' + str(plants.loc[u, 'CHPType']) + '"')
+             logging.critical(msg)
+             raise DispaSETValidationError(msg)
+-        if 0 > plant_powertoheat > 10:
++        if plant_powertoheat < 0 or plant_powertoheat > 10:
+             msg = ('The value of CHPPowerToHeat should be higher or equal to zero and lower than 10. '
+                    'Unit ' + str(unitname) + ' has a value of ' + str(plant_powertoheat))
+             logging.critical(msg)
+             raise DispaSETValidationError(msg)
+-        if 0 > plant_powerlossfactor > 1 and plants.loc[u, 'CHPType'].lower() != 'p2h':
++        if (plant_powerlossfactor < 0 or plant_powerlossfactor > 1) and plants.loc[u, 'CHPType'].lower() != 'p2h':
+             msg = ('The value of CHPPowerLossFactor should be higher or equal to zero and lower than 1. '
+                    'Unit ' + str(unitname) + ' has a value of ' + str(plant_powerlossfactor))
+             logging.critical(msg)
+diff --git a/tests/unit/test_check_chp.py b/tests/unit/test_check_chp.py
+new file mode 100644
+index 0000000..af28d4b
+--- /dev/null
++++ b/tests/unit/test_check_chp.py
+@@ -0,0 +1,35 @@
++# -*- coding: utf-8 -*-
++"""Regression tests for CHPPowerToHeat and CHPPowerLossFactor bounds in check_chp."""
++from __future__ import annotations
++
++import pandas as pd
++import pytest
++
++from dispaset.common import DispaSETValidationError
++from dispaset.preprocessing.data_check import check_chp
++
++
++@pytest.mark.parametrize(
++    ("chp_type", "p2h", "plf"),
++    [
++        ("p2h", -0.5, 0.15),
++        ("extraction", 15.0, 0.15),
++        ("extraction", 0.8, -0.2),
++        ("extraction", 0.8, 1.5),
++    ],
++)
++def test_check_chp_rejects_out_of_range_ratios(chp_type, p2h, plf):
++    plants = pd.DataFrame(
++        {
++            "Unit": ["CHP1"],
++            "PowerCapacity": [100.0],
++            "CHPType": [chp_type],
++            "CHPMaxHeat": [50.0],
++            "CHPPowerToHeat": [p2h],
++            "CHPPowerLossFactor": [plf],
++            "Efficiency": [0.5],
++        },
++        index=["CHP1"],
++    )
++    with pytest.raises(DispaSETValidationError):
++        check_chp({}, plants)

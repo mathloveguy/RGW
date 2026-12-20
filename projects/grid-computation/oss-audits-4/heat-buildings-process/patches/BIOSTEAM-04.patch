@@ -1,0 +1,45 @@
+diff --git a/biosteam/_heat_utility.py b/biosteam/_heat_utility.py
+index fc069b3..6e8f5a6 100644
+--- a/biosteam/_heat_utility.py
++++ b/biosteam/_heat_utility.py
+@@ -162,11 +162,11 @@ class UtilityAgent(Stream):
+         if key in property_cache: return property_cache[key]
+         calculate = getattr(self.mixture, name)
+         if nophase:
+-            property_cache[name] = value = calculate(
++            property_cache[key] = value = calculate(
+                 composition, T, P
+             )
+         else:
+-            property_cache[name] = value = calculate(
++            property_cache[key] = value = calculate(
+                 phase, composition, T, P
+             )
+         if len(property_cache) > 100: property_cache.pop(property_cache.__iter__().__next__())
+diff --git a/tests/test_utility_agent_cache.py b/tests/test_utility_agent_cache.py
+new file mode 100644
+index 0000000..5cdbeda
+--- /dev/null
++++ b/tests/test_utility_agent_cache.py
+@@ -0,0 +1,21 @@
++# -*- coding: utf-8 -*-
++"""Regression test for UtilityAgent._get_property cache key consistency."""
++import biosteam as bst
++
++
++def test_utility_agent_property_cache_key_matches_lookup():
++    bst.F.set_flowsheet('test_utility_agent_cache')
++    bst.settings.set_thermo(['Water'], cache=True)
++    lps = bst.settings.get_heating_agent('low_pressure_steam')
++
++    lps.reset_cache()
++    _ = lps._get_property('H', T=lps.T, P=lps.P)
++    assert ('H', (lps.phase, lps.T, lps.P)) in lps._property_cache
++
++    lps.reset_cache()
++    _ = lps._get_property('Hvap', nophase=True, T=lps.T, P=lps.P)
++    assert ('Hvap', (lps.T, lps.P)) in lps._property_cache
++
++
++if __name__ == '__main__':
++    test_utility_agent_property_cache_key_matches_lookup()

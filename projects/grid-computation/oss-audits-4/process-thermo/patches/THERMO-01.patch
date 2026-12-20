@@ -1,0 +1,68 @@
+diff --git a/tests/test_heat_capacity.py b/tests/test_heat_capacity.py
+index 2b04010..a776caf 100644
+--- a/tests/test_heat_capacity.py
++++ b/tests/test_heat_capacity.py
+@@ -1168,12 +1168,12 @@ def test_HeatCapacityGas_UNARY_calphad():
+     assert 'int_T_coeffs' in obj.correlations['UNARY'][3]
+     assert 'int_T_log_coeff' in  obj.correlations['UNARY'][3]
+ 
+-    assert_close(obj.calculate_integral_over_T(Tmin, Tmax, 'UNARY'), 25.966064453125)
++    assert_close(obj.calculate_integral_over_T(Tmin, Tmax, 'UNARY'), 25.966069811638512)
+     assert_close(obj.calculate_integral(Tmin, Tmax, 'UNARY'), 13348.922120498239)
+ 
+     obj = HeatCapacityLiquid(CASRN='7440-22-4')
+     obj.method = 'UNARY'
+-    assert_close(obj.calculate_integral_over_T(Tmin, Tmax, 'UNARY'), 25.92645263671875)
++    assert_close(obj.calculate_integral_over_T(Tmin, Tmax, 'UNARY'), 25.926445715110987)
+     assert_close(obj.calculate_integral(Tmin, Tmax, 'UNARY'), 13343.854184041487)
+     assert_close(obj(500), 26.323860726469874)
+ 
+@@ -1199,7 +1199,7 @@ def test_HeatCapacity_stable_polynomial_water():
+     assert 'int_T_log_coeff' in  obj.correlations['HEOS_FIT'][3]
+ 
+     Tmin, Tmax = 300, 550
+-    assert_close(obj.calculate_integral_over_T(Tmin, Tmax, 'HEOS_FIT'), 47.9072265625)
++    assert_close(obj.calculate_integral_over_T(Tmin, Tmax, 'HEOS_FIT'), 47.906978386771044)
+     assert_close(obj.calculate_integral(Tmin, Tmax, 'HEOS_FIT'), 19944.787214230466)
+ 
+ @pytest.mark.meta_T_dept
+@@ -1261,3 +1261,22 @@ def test_as_method_kwargs_tabular():
+     obj.method = 'stuff'
+ 
+     assert_close(2*obj(321), obj2(321))
++
++
++@pytest.mark.meta_T_dept
++def test_HeatCapacityLiquid_HEOS_FIT_integral_over_T_conditioning():
++    for cas, t1, t2 in [
++        ("7440-37-1", 89.0, 109.7),   # argon (max|c| ~ 6.76e17)
++        ("7440-37-1", 90.0, 105.0),   # argon narrow step
++        ("630-08-0", 73.3, 93.9),     # carbon monoxide
++        ("71-43-2", 300.0, 380.0),    # benzene
++        ("71-43-2", 300.0, 301.0),    # benzene 1 K step
++        ("74-82-8", 98.8, 131.1),     # methane
++        ("7727-37-9", 68.2, 88.4),    # nitrogen
++        ("7664-41-7", 212.4, 280.2),  # ammonia
++    ]:
++        obj = HeatCapacityLiquid(CASRN=cas)
++        obj.method = "HEOS_FIT"
++        got = obj.calculate_integral_over_T(t1, t2, "HEOS_FIT")
++        ref = float(quad(lambda t: obj.calculate(t, "HEOS_FIT") / t, t1, t2)[0])
++        assert_close(got, ref, rtol=1e-9)
+diff --git a/thermo/utils/t_dependent_property.py b/thermo/utils/t_dependent_property.py
+index 3e80810..637b0d8 100644
+--- a/thermo/utils/t_dependent_property.py
++++ b/thermo/utils/t_dependent_property.py
+@@ -4351,8 +4351,10 @@ class TDependentProperty:
+             elif model == "stable_polynomial":
+                 if "int_T_coeffs" in extra:
+                     int_T_coeffs, int_T_log_coeff = extra["int_T_coeffs"], extra["int_T_log_coeff"]
+-                    offset, scale = extra["offset"], extra["scale"]
+-                    return horner_stable_log(T2, int_T_coeffs, offset, scale, int_T_log_coeff) - horner_stable_log(T1, int_T_coeffs, offset, scale, int_T_log_coeff)
++                    max_coeff = max(abs(int_T_log_coeff), max((abs(c) for c in int_T_coeffs), default=0.0))
++                    if max_coeff <= 1e7:
++                        offset, scale = extra["offset"], extra["scale"]
++                        return horner_stable_log(T2, int_T_coeffs, offset, scale, int_T_log_coeff) - horner_stable_log(T1, int_T_coeffs, offset, scale, int_T_log_coeff)
+ 
+             calls = self.correlation_models[model][2]
+             if "f_int_over_T" in calls:

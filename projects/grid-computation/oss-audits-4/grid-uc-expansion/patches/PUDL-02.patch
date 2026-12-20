@@ -1,0 +1,47 @@
+diff --git a/src/pudl/helpers.py b/src/pudl/helpers.py
+index d13ac86..6a54b53 100644
+--- a/src/pudl/helpers.py
++++ b/src/pudl/helpers.py
+@@ -1534,11 +1534,11 @@ def groupby_agg_label_unique_source_or_mixed(x: pd.Series) -> str | NAType:
+     Custom function for groupby.agg. Written specifically for
+     aggregating records with fuel_cost_per_mmbtu_source.
+     """
+-    sources = [source for source in x.tolist() if isinstance(source, str)]
++    sources = {source for source in x.tolist() if isinstance(source, str)}
+     if len(sources) > 1:
+         source = "mixed"
+     elif len(sources) == 1:
+-        source = sources[0]
++        source = next(iter(sources))
+     else:
+         source = pd.NA
+     return source
+diff --git a/tests/unit/helpers_unique_source_test.py b/tests/unit/helpers_unique_source_test.py
+new file mode 100644
+index 0000000..0c1c1f7
+--- /dev/null
++++ b/tests/unit/helpers_unique_source_test.py
+@@ -0,0 +1,23 @@
++"""Regression test for groupby_agg_label_unique_source_or_mixed."""
++
++import pandas as pd
++
++from pudl.helpers import groupby_agg_label_unique_source_or_mixed
++
++
++def test_groupby_agg_label_unique_source_or_mixed_deduplicates():
++    """Repeated identical sources must return that source rather than 'mixed'."""
++    assert (
++        groupby_agg_label_unique_source_or_mixed(pd.Series(["original", "original"]))
++        == "original"
++    )
++    assert (
++        groupby_agg_label_unique_source_or_mixed(pd.Series(["eiaapi", pd.NA, "eiaapi"]))
++        == "eiaapi"
++    )
++    assert (
++        groupby_agg_label_unique_source_or_mixed(pd.Series(["original", "rolling_avg"]))
++        == "mixed"
++    )
++    assert groupby_agg_label_unique_source_or_mixed(pd.Series(["original"])) == "original"
++    assert pd.isna(groupby_agg_label_unique_source_or_mixed(pd.Series([pd.NA, None])))

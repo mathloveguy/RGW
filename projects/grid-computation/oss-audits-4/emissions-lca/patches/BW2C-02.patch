@@ -1,0 +1,46 @@
+diff --git a/src/bw2calc/partitioned_lca.py b/src/bw2calc/partitioned_lca.py
+index fcfaac1..e05aedd 100644
+--- a/src/bw2calc/partitioned_lca.py
++++ b/src/bw2calc/partitioned_lca.py
+@@ -261,7 +261,7 @@ class PartitionedMonteCarloLCA(Iterator):
+                     # so a static group name starts with clean_datapackage_name(db) + "_".
+                     # Fall back to the package-level name for the one-package-per-database case.
+                     is_static = any(
+-                        group_name == sn or group_name.startswith(sn + "_") for sn in static_names
++                        group_name in (sn, f"{sn}_{matrix}") for sn in static_names
+                     )
+                     if not is_static:
+                         is_static = dp.metadata.get("name", "") in static_names
+diff --git a/tests/test_partitioned_lca.py b/tests/test_partitioned_lca.py
+index d4121fc..1cda77f 100644
+--- a/tests/test_partitioned_lca.py
++++ b/tests/test_partitioned_lca.py
+@@ -665,3 +665,28 @@ def test_cancellation_tolerance_none_static():
+     )
+     pmc.lci()
+     assert pmc.cancelled_products == []
++
++
++def test_classify_packages_does_not_match_prefix_colliding_stochastic_db():
++    """A stochastic DB named '<static_db>_extra' must stay stochastic."""
++    dp_bg = bwp.create_datapackage(name="bg")
++    dp_bg.metadata["database_dependencies"] = []
++    dp_bg.add_persistent_vector(
++        matrix="technosphere_matrix",
++        name=bwp.clean_datapackage_name("bg technosphere_matrix"),
++        indices_array=np.array([(0, 0)], dtype=bwp.INDICES_DTYPE),
++        data_array=np.array([1.0]),
++    )
++    dp_fg = bwp.create_datapackage(name="bg_extra")
++    dp_fg.metadata["database_dependencies"] = ["bg"]
++    dp_fg.add_persistent_vector(
++        matrix="technosphere_matrix",
++        name=bwp.clean_datapackage_name("bg_extra technosphere_matrix"),
++        indices_array=np.array([(1, 1), (0, 1)], dtype=bwp.INDICES_DTYPE),
++        data_array=np.array([1.0, -1.0]),
++    )
++    pmc = PartitionedMonteCarloLCA(
++        demand={1: 1.0}, static_databases=["bg"], data_objs=[dp_bg, dp_fg]
++    )
++    assert [p.metadata["name"] for p in pmc.static_packages] == ["bg"]
++    assert [p.metadata["name"] for p in pmc.stochastic_packages] == ["bg_extra"]

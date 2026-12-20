@@ -1,0 +1,110 @@
+diff --git a/src/oge/consumed.py b/src/oge/consumed.py
+index 2bf6150..7bee5ca 100644
+--- a/src/oge/consumed.py
++++ b/src/oge/consumed.py
+@@ -466,35 +466,39 @@ class HourlyConsumed:
+                         )
+                 elif time_resolution == "monthly":
+                     time_dat["month"] = time_dat["datetime_local"].dt.month
+-                    # Aggregate to appropriate resolution
+-                    time_dat = (
+-                        time_dat.groupby("month")[EMISSION_COLS + ["net_consumed_mwh"]]
+-                        .sum()
+-                        .reset_index()  # move "month" to column
+-                    )
+                     time_cols = ["month"]
+                 elif time_resolution == "annual":
+                     time_dat["year"] = time_dat["datetime_local"].dt.year
+-                    # Aggregate to appropriate resolution
+-                    time_dat = (
+-                        time_dat.groupby("year")[EMISSION_COLS + ["net_consumed_mwh"]]
+-                        .sum()
+-                        .reset_index()  # move "year" to column
+-                    )
+                     time_cols = ["year"]
+ 
+                 # Calculate rates from summed mass emissions and consumed electricity
+-                # for aggregated time resolutions.
++                # for aggregated time resolutions, pairing each pollutant's mass only
++                # with hours where that pollutant has a solved value so unsolved hours
++                # do not bias the denominator downward or turn all-blank periods into 0.
+                 if time_resolution != "hourly":
++                    grouped_rates = {}
++                    group_keys = time_dat[time_cols[0]]
+                     for pol in POLLUTANTS:
+                         for adj in ADJUSTMENTS:
+                             rate_col = get_pollutant_rate_column_name(
+                                 pol, adj, generated=False
+                             )
+                             emission_col = get_pollutant_mass_column_name(pol, adj)
+-                            time_dat[rate_col] = (
+-                                time_dat[emission_col] / time_dat["net_consumed_mwh"]
++                            valid = time_dat[emission_col].notna()
++                            matched_emissions = (
++                                time_dat[emission_col]
++                                .where(valid)
++                                .groupby(group_keys, dropna=False)
++                                .sum(min_count=1)
++                            )
++                            matched_demand = (
++                                time_dat["net_consumed_mwh"]
++                                .where(valid)
++                                .groupby(group_keys, dropna=False)
++                                .sum(min_count=1)
+                             )
++                            grouped_rates[rate_col] = matched_emissions / matched_demand
++                    time_dat = pd.DataFrame(grouped_rates).reset_index()
+ 
+                 # Output
+                 output_to_results(
+diff --git a/test/test_consumed.py b/test/test_consumed.py
+index e3d4cbf..f20b08b 100644
+--- a/test/test_consumed.py
++++ b/test/test_consumed.py
+@@ -247,3 +247,46 @@ def test_build_matrices_drops_trade_of_net_consumers_that_export(hourly_consumed
+     assert generation[4, c] < 0
+     assert interchange[4, c, :].sum() < 0
+     assert (interchange[4, c, :] > 0).any()
++
++
++def test_output_results_excludes_unsolved_hours_from_rate_denominator(monkeypatch):
++    """Monthly and annual consumed rates should only sum demand over hours with a
++    solved rate, and stay blank when every hour in the period is unsolved."""
++    hours = pd.date_range("2025-01-01", periods=4, freq="h", tz="UTC", name="datetime_utc")
++    hc = object.__new__(consumed.HourlyConsumed)
++    hc.year = 2025
++    hc.prefix = "2025/"
++    hc.skip_outputs = True
++    hc.regions = ["A"]
++    hc.import_regions = []
++    hc.generation_regions = []
++    hc.generation = pd.DataFrame({"A": [100.0] * 4}, index=hours)
++    hc.demand = pd.DataFrame({"A": [100.0] * 4}, index=hours)
++    hc.ba_ref = pd.DataFrame({"timezone_local": ["UTC"]}, index=["A"])
++    hc.results = {"A": pd.DataFrame(index=hours, dtype=np.float64)}
++    for pol in consumed.POLLUTANTS:
++        for adj in consumed.ADJUSTMENTS:
++            rcol = consumed.get_pollutant_rate_column_name(pol, adj, generated=False)
++            mcol = consumed.get_pollutant_mass_column_name(pol, adj)
++            hc.results["A"][rcol] = [1000.0, 1000.0, 1000.0, np.nan]
++            hc.results["A"][mcol] = np.nan
++    hc.results["A"]["net_consumed_mwh"] = np.nan
++    hc.results["A"]["consumed_nox_rate_lb_per_mwh_for_electricity"] = np.nan
++
++    captured = {}
++    monkeypatch.setattr(
++        consumed,
++        "output_to_results",
++        lambda df, year, ba, path, prefix, skip_outputs=False: captured.__setitem__(
++            path, df.copy()
++        ),
++    )
++
++    hc.output_results()
++
++    for path in ["/carbon_accounting/monthly/", "/carbon_accounting/annual/"]:
++        out = captured[path]
++        assert np.isclose(
++            out["consumed_co2_rate_lb_per_mwh_for_electricity"].iloc[0], 1000.0
++        )
++        assert pd.isna(out["consumed_nox_rate_lb_per_mwh_for_electricity"].iloc[0])

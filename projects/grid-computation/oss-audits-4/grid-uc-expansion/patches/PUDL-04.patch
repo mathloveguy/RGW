@@ -1,0 +1,45 @@
+diff --git a/src/pudl/transform/eia923.py b/src/pudl/transform/eia923.py
+index 23854d0..b4ece22 100644
+--- a/src/pudl/transform/eia923.py
++++ b/src/pudl/transform/eia923.py
+@@ -1842,7 +1842,7 @@ def _core_eia923__energy_storage(
+     es_df = (
+         pudl.helpers.standardize_na_values(raw_eia923__energy_storage)
+         .pipe(pudl.helpers.fix_boolean_columns, ["associated_combined_heat_power"])
+-        .pipe(pudl.helpers.simplify_strings, ["fuel_unit"])
++        .pipe(pudl.helpers.simplify_strings, ["fuel_units"])
+         .assign(
+             fuel_units=lambda x: x.fuel_units.map(
+                 {
+diff --git a/tests/unit/transform/eia923_energy_storage_test.py b/tests/unit/transform/eia923_energy_storage_test.py
+new file mode 100644
+index 0000000..dd3af76
+--- /dev/null
++++ b/tests/unit/transform/eia923_energy_storage_test.py
+@@ -0,0 +1,26 @@
++"""Regression test for EIA-923 energy storage fuel_units normalization."""
++
++from typing import cast
++
++import pandas as pd
++
++import pudl.transform.eia923 as eia923
++
++
++def test_energy_storage_simplifies_fuel_units_before_mapping():
++    """Mixed-case and whitespace-padded fuel_units must be simplified before mapping."""
++    raw = pd.DataFrame(
++        {
++            "plant_id_eia": [1, 2, 3, 4],
++            "report_year": [2023, 2023, 2023, 2023],
++            "associated_combined_heat_power": ["N", "N", "N", "N"],
++            "energy_source_code": ["MWH", "NG", "DFO", "SUB"],
++            "fuel_units": ["Megawatthours", "  MCF ", "Barrels", "Short Tons"],
++            "net_generation_mwh_january": [10.0, 20.0, 30.0, 40.0],
++        }
++    )
++
++    out = cast(pd.DataFrame, eia923._core_eia923__energy_storage(raw)).sort_values(
++        "plant_id_eia"
++    )
++    assert out["fuel_units"].tolist() == ["mwh", "mcf", "barrels", "short_tons"]

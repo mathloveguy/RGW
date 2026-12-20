@@ -1,0 +1,45 @@
+diff --git a/fluids/open_flow.py b/fluids/open_flow.py
+index d6cfd07..a0c68c4 100644
+--- a/fluids/open_flow.py
++++ b/fluids/open_flow.py
+@@ -359,11 +359,8 @@ def Q_weir_rectangular_full_SIA(h1: float, h2: float, b: float) -> float:
+ 
+     Examples
+     --------
+-    Example compares terribly with the Ackers expression - probable error
+-    in [2]_. DO NOT USE.
+-
+     >>> Q_weir_rectangular_full_SIA(h1=0.3, h2=0.4, b=2)
+-    1.1875825055400384
++    0.6536817475991513
+ 
+     References
+     ----------
+@@ -372,8 +369,8 @@ def Q_weir_rectangular_full_SIA(h1: float, h2: float, b: float) -> float:
+     .. [2] Blevins, Robert D. Applied Fluid Dynamics Handbook. New York, N.Y.:
+        Van Nostrand Reinhold Co., 1984.
+     """
+-    Q = 2/3.*sqrt(2)*(0.615 + 0.000615/(h1 + 0.0016))*b*sqrt(g)*h1 \
+-    + 0.5*(h1/(h1+h2))**2*b*sqrt(g)*h1**1.5
++    Q = (2/3.*sqrt(2)*(0.615 + 0.000615/(h1 + 0.0016))
++         *(1.0 + 0.5*(h1/(h1 + h2))**2)*b*sqrt(g)*h1**1.5)
+     return Q
+ 
+ 
+diff --git a/tests/test_open_flow.py b/tests/test_open_flow.py
+index b0f9653..a682633 100644
+--- a/tests/test_open_flow.py
++++ b/tests/test_open_flow.py
+@@ -55,7 +55,11 @@ def test_open_flow():
+     assert_close1d([Q1, Q2], [9.251938159899948, 0.6489618999846898])
+ 
+     Q1 = Q_weir_rectangular_full_SIA(h1=0.3, h2=0.4, b=2.0)
+-    assert_close(Q1, 1.1875825055400384)
++    assert_close(Q1, 0.6536817475991513)
++    Q2 = Q_weir_rectangular_full_SIA(h1=0.2, h2=1.0, b=2.0)
++    assert_close(Q2, 0.33095843819466547, rtol=1e-7)
++    # Within 1% of Ackers/Rehbock full-width rectangular weir correlations
++    assert_close(Q2, Q_weir_rectangular_full_Rehbock(h1=0.2, h2=1.0, b=2.0), rtol=0.01)
+ 
+     Q1 = Q_weir_rectangular_full_Rehbock(h1=0.3, h2=0.4, b=2.0)
+     assert_close(Q1, 0.6486856330601333)

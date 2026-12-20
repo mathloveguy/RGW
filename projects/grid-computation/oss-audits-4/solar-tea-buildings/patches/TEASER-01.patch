@@ -1,0 +1,42 @@
+diff --git a/teaser/logic/buildingobjects/building.py b/teaser/logic/buildingobjects/building.py
+index f6895d9..0817a96 100644
+--- a/teaser/logic/buildingobjects/building.py
++++ b/teaser/logic/buildingobjects/building.py
+@@ -424,6 +424,7 @@ class Building(object):
+         self.merge_windows_calc = merge_windows
+         self.used_library_calc = used_library
+ 
++        self.sum_heat_load = 0
+         self.area_rt = 0
+         self.area_gf = 0
+         for zone in self.thermal_zones:
+diff --git a/tests/test_data.py b/tests/test_data.py
+index a58059b..106a8c5 100644
+--- a/tests/test_data.py
++++ b/tests/test_data.py
+@@ -4263,3 +4263,24 @@ class Test_teaser(object):
+         assert tz1.name == "living"
+         assert tz2.name == "kitchen"
+         assert tz3.name == "living_1"
++
++
++def test_calc_building_parameter_resets_sum_heat_load():
++    import pytest
++    from teaser.project import Project
++
++    prj = Project()
++    prj.add_residential(
++        construction_data="iwu_heavy",
++        geometry_data="iwu_single_family_dwelling",
++        name="HeatLoadResetTest",
++        year_of_construction=1990,
++        number_of_floors=2,
++        height_of_floors=2.5,
++        net_leased_area=150,
++    )
++    bldg = prj.buildings[0]
++    expected = sum(z.model_attr.heat_load for z in bldg.thermal_zones)
++    bldg.calc_building_parameter()
++    assert bldg.sum_heat_load == pytest.approx(expected)
++    bldg.calc_building_parameter()
++    assert bldg.sum_heat_load == pytest.approx(expected)

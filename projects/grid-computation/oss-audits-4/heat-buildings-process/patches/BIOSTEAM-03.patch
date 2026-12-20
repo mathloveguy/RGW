@@ -1,0 +1,48 @@
+diff --git a/biosteam/units/turbine.py b/biosteam/units/turbine.py
+index 551e44b..98ce310 100644
+--- a/biosteam/units/turbine.py
++++ b/biosteam/units/turbine.py
+@@ -131,7 +131,7 @@ class Turbine(Unit, isabstract=True):
+         self.power_utility(power * efficiency)
+     
+     def _design(self):
+-        if self.P > self.feed.P:
++        if self.P >= self.feed.P:
+             self.power_utility(0.)
+             return
+         design_results = self.design_results
+@@ -144,7 +144,7 @@ class Turbine(Unit, isabstract=True):
+         design_results['Turbines in parallel'] = ceil(acfm / acfm_ub) if acfm > acfm_ub else 1
+     
+     def _cost(self):
+-        if self.P > self.feed.P: return
++        if self.P >= self.feed.P: return
+         # Note: Must run `_set_power` before running parent cost algorithm
+         design_results = self.design_results
+         alg = self.baseline_cost_algorithms[design_results['Type']]
+diff --git a/tests/test_turbine.py b/tests/test_turbine.py
+index 48f4fe6..704e5ce 100644
+--- a/tests/test_turbine.py
++++ b/tests/test_turbine.py
+@@ -66,6 +66,15 @@ def test_isentropic_nitrogen_liquefaction():
+         rtol=5e-3,
+     )
+ 
++def test_turbine_equal_pressure_no_keyerror():
++    bst.settings.set_thermo(["H2O"], cache=True)
++    feed = bst.Stream("feed_eq", H2O=10, T=500.0, P=10e5, phase='g')
++    K = bst.units.IsentropicTurbine(ins=feed, P=10e5, eta=0.7)
++    with pytest.warns(RuntimeWarning):
++        K.simulate()
++    assert K.power_utility.production == 0.0
++    assert 'Turbine(s)' not in K.baseline_purchase_costs
++
+ def test_turbine_invalid_pressure_warning():
+     bst.settings.set_thermo(["N2"], cache=True)
+     feed = bst.Stream(N2=1, T=298, P=1e5, phase='g')
+@@ -77,4 +86,5 @@ def test_turbine_invalid_pressure_warning():
+ if __name__ == '__main__':
+     test_isentropic_helium_turbine()
+     test_isentropic_nitrogen_liquefaction()
++    test_turbine_equal_pressure_no_keyerror()
+     test_turbine_invalid_pressure_warning()

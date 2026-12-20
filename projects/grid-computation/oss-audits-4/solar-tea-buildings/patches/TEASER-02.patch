@@ -1,0 +1,45 @@
+diff --git a/teaser/logic/buildingobjects/buildingphysics/window.py b/teaser/logic/buildingobjects/buildingphysics/window.py
+index 468d1fd..155cc29 100644
+--- a/teaser/logic/buildingobjects/buildingphysics/window.py
++++ b/teaser/logic/buildingobjects/buildingphysics/window.py
+@@ -185,13 +185,13 @@ class Window(BuildingElement):
+             self.gather_element_properties()
+ 
+         r_layer = thickness / thermal_conduc
+-        c_layer = heat_capac * density * thickness  # *1000
++        c_layer = heat_capac * density * thickness * 1000
+ 
+         for layer_count in r_layer:
+             self.r1 += layer_count / self.area
+ 
+         for layer_count in c_layer:
+-            self.c1 += layer_count
++            self.c1 += layer_count * self.area
+ 
+     def replace_window(self, year_of_retrofit, window_type=None):
+         """Replace a window, with a newer one.
+diff --git a/tests/test_window_eq_res.py b/tests/test_window_eq_res.py
+new file mode 100644
+index 0000000..2c251a5
+--- /dev/null
++++ b/tests/test_window_eq_res.py
+@@ -0,0 +1,19 @@
++import pytest
++
++
++def test_window_calc_equivalent_res_heat_capacity_units_and_area():
++    from teaser.logic.buildingobjects.buildingphysics.layer import Layer
++    from teaser.logic.buildingobjects.buildingphysics.material import Material
++    from teaser.logic.buildingobjects.buildingphysics.window import Window
++
++    win = Window()
++    win.area = 4.0
++    layer = Layer(parent=win)
++    layer.thickness = 0.01
++    mat = Material(parent=layer)
++    mat.density = 2500.0
++    mat.heat_capac = 0.84  # kJ/(kg*K), matching Wall.calc_equivalent_res
++    mat.thermal_conduc = 1.0
++    win.calc_equivalent_res()
++    # 0.84 kJ/(kg*K) * 1000 J/kJ * 2500 kg/m3 * 0.01 m * 4.0 m2 = 84000.0 J/K
++    assert win.c1 == pytest.approx(84000.0)

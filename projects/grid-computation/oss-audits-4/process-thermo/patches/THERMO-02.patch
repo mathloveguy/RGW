@@ -1,0 +1,62 @@
+diff --git a/tests/test_flash_utils_bounds.py b/tests/test_flash_utils_bounds.py
+new file mode 100644
+index 0000000..a549a1d
+--- /dev/null
++++ b/tests/test_flash_utils_bounds.py
+@@ -0,0 +1,43 @@
++import pytest
++from fluids.numerics import assert_close
++from thermo.flash.flash_utils import TPV_solve_HSGUA_1P
++
++
++class _MockSinglePhase:
++    def __init__(self, T=300.0, P=1.0, V=1.0):
++        self.T = T
++        self.P = P
++        self._V = V
++
++    def to(self, T=None, P=None, V=None, zs=None):
++        if V is not None:
++            return _MockSinglePhase(T=T if T is not None else self.T, P=1.0 / V, V=V)
++        p_val = P if P is not None else self.P
++        return _MockSinglePhase(T=T if T is not None else self.T, P=p_val, V=1.0 / p_val)
++
++    def P_transitions(self):
++        return [1.0]
++
++    def V(self):
++        return self._V
++
++    def S(self):
++        return -self._V
++
++
++def test_TPV_solve_HSGUA_1P_one_sided_max_bound():
++    phase = _MockSinglePhase(T=300.0, P=1.0, V=1.0)
++    sol_v, _, _, _ = TPV_solve_HSGUA_1P(
++        zs=[1.0],
++        phase=phase,
++        guess=0.5,
++        fixed_var_val=300.0,
++        spec_val=-0.25,
++        iter_var="V",
++        fixed_var="T",
++        spec="S",
++        bounded=True,
++        min_bound=None,
++        max_bound=2.0,
++    )
++    assert_close(sol_v, 0.25, rtol=1e-7)
+diff --git a/thermo/flash/flash_utils.py b/thermo/flash/flash_utils.py
+index 6765589..6d9808e 100644
+--- a/thermo/flash/flash_utils.py
++++ b/thermo/flash/flash_utils.py
+@@ -2809,7 +2809,7 @@ def TPV_solve_HSGUA_1P(zs, phase, guess, fixed_var_val, spec_val,
+                     bracketed_high = True
+                     bounding_pair = (min(max_bound, above_trans), max(max_bound, above_trans))
+ 
+-            if max_bound is not None and max_bound is not None and not bracketed_low and not bracketed_high:
++            if min_bound is not None and max_bound is not None and not bracketed_low and not bracketed_high:
+                 if not ignore_bound_fail:
+                     raise NotBoundedError("Between phases")
+ 

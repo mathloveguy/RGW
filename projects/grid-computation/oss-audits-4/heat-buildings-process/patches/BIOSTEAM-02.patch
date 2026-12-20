@@ -1,0 +1,45 @@
+diff --git a/biosteam/units/compressor.py b/biosteam/units/compressor.py
+index bae137c..76d00d6 100644
+--- a/biosteam/units/compressor.py
++++ b/biosteam/units/compressor.py
+@@ -742,7 +742,7 @@ class PolytropicCompressor(Compressor, new_graphics=False):
+         k = log(out.P / feed.P) / log(feed.V / out.V)
+         n_1_n = (k - 1) / k # n: polytropic exponent
+         W_poly = feed.P * feed.V / n_1_n * ((out.P/feed.P)**n_1_n - 1) # kJ/kmol
+-        W_isen = (out.H - feed.H) # kJ/kmol
++        W_isen = (out.H - feed.H) / out.F_mol # kJ/kmol
+         f = W_isen/W_poly # f: correction factor for real gases
+ 
+         # calculate non-reversible polytropic work (accounting for eta)
+diff --git a/tests/test_compressor_schultz_scaling.py b/tests/test_compressor_schultz_scaling.py
+new file mode 100644
+index 0000000..bf80419
+--- /dev/null
++++ b/tests/test_compressor_schultz_scaling.py
+@@ -0,0 +1,26 @@
++# -*- coding: utf-8 -*-
++"""Regression test for PolytropicCompressor Schultz method molar scaling."""
++import biosteam as bst
++from numpy.testing import assert_allclose
++
++
++def test_polytropic_schultz_scales_linearly_with_molar_flow():
++    bst.F.set_flowsheet('test_polytropic_schultz_scaling')
++    thermo = bst.Thermo([bst.Chemical('H2')])
++    thermo.mixture.include_excess_energies = True
++    bst.settings.set_thermo(thermo, cache=True)
++
++    f1 = bst.Stream('f1', H2=1.0, T=298.15, P=20e5, phase='g')
++    k1 = bst.units.PolytropicCompressor('K1', ins=f1, outs='o1', P=350e5, eta=0.7, method='schultz')
++    k1.simulate()
++
++    f10 = bst.Stream('f10', H2=10.0, T=298.15, P=20e5, phase='g')
++    k10 = bst.units.PolytropicCompressor('K10', ins=f10, outs='o10', P=350e5, eta=0.7, method='schultz')
++    k10.simulate()
++
++    assert_allclose(k10.design_results['Polytropic work'], 10.0 * k1.design_results['Polytropic work'], rtol=1e-4)
++    assert_allclose(k10.outs[0].T, k1.outs[0].T, atol=0.1)
++
++
++if __name__ == '__main__':
++    test_polytropic_schultz_scales_linearly_with_molar_flow()

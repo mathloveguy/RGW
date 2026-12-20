@@ -1,0 +1,50 @@
+diff --git a/electrolyzer/tools/analysis/lcoh.py b/electrolyzer/tools/analysis/lcoh.py
+index 2b308f8..ba391e3 100644
+--- a/electrolyzer/tools/analysis/lcoh.py
++++ b/electrolyzer/tools/analysis/lcoh.py
+@@ -247,9 +247,9 @@ class LCOH(FromDictMixin):
+ 
+         time_until_replaced[0] = t_eod
+         for y in range(1, self.plant_life_yrs):
+-            hrs_left = time_until_replaced[y - 1] - 8760 * y
+-            time_until_replaced[y] = np.where(hrs_left < 0, t_eod - hrs_left, hrs_left)
+-            n_stacks_replaced[y] = np.where(hrs_left < 0, 1, 0)
++            hrs_left = time_until_replaced[y - 1] - 8760
++            time_until_replaced[y] = np.where(hrs_left <= 0, t_eod + hrs_left, hrs_left)
++            n_stacks_replaced[y] = np.where(hrs_left <= 0, 1, 0)
+ 
+         annual_stack_rep = np.sum(n_stacks_replaced, axis=1)
+         self.stack_replacement_schedule = {
+diff --git a/tests/test_analysis.py b/tests/test_analysis.py
+index e69de29..d65dab5 100644
+--- a/tests/test_analysis.py
++++ b/tests/test_analysis.py
+@@ -0,0 +1,28 @@
++"""This module provides unit tests for `analysis`"""
++
++import numpy as np
++from electrolyzer.tools.analysis.lcoh import LCOH
++
++
++def test_stack_replacement_schedule_linear_countdown():
++    lcoh = LCOH(
++        plant_params={"plant_life": 25, "pem_location": "onshore", "grid_connected": True},
++        feedstock={"water_per_kgH2": 10, "water_feedstock_cost": 0.001},
++        opex={"var_OM": 0.001, "fixed_OM": 10},
++        stack_replacement={"d_eol": 0.2, "stack_replacement_percent": 0.5},
++        capex={"capex_learning_rate": 0.0, "ref_size_pem": 1000, "ref_cost_pem": 500, "ref_size_bop": 1000, "ref_cost_bop": 500},
++        finances={"install_factor": 0.33, "discount_rate": 0.04},
++        dt=3600,
++        sim_length_hrs=8760,
++        plant_rating_kW=1000,
++        n_stacks=1,
++        stack_rating_kW=1000,
++        deg_state=np.array([0.2 / 10.0]),
++        electrical_feedstock_cost=0.05,
++        power_kW_avail=np.full(8760, 1000.0),
++        power_kW_curtailed=np.zeros(8760),
++        kg_produced=np.full(8760, 18.0),
++    )
++    sched = lcoh.calc_stack_replacement_schedule()
++    assert int(sched.sum()) == 2
++    assert sched[10] == 1 and sched[20] == 1

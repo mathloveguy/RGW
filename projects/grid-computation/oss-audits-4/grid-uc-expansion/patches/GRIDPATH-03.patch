@@ -1,0 +1,41 @@
+diff --git a/gridpath/project/operations/operational_types/fuel_prod.py b/gridpath/project/operations/operational_types/fuel_prod.py
+index 690e4f6..2976bc7 100644
+--- a/gridpath/project/operations/operational_types/fuel_prod.py
++++ b/gridpath/project/operations/operational_types/fuel_prod.py
+@@ -303,7 +303,7 @@ def fuel_in_storage_tracking_rule(mod, prj, tmp):
+             # )
+             # prev_tmp_discharge = mod.stor_linked_discharge[prj, 0]
+             # prev_tmp_charge = mod.stor_linked_charge[prj, 0]
+-            raise (
++            raise NotImplementedError(
+                 "Linked horizons are not implemented yet for fuel production "
+                 "facilities."
+             )
+diff --git a/tests/project/operations/operational_types/test_fuel_prod_linked_horizon.py b/tests/project/operations/operational_types/test_fuel_prod_linked_horizon.py
+new file mode 100644
+index 0000000..7cafd84
+--- /dev/null
++++ b/tests/project/operations/operational_types/test_fuel_prod_linked_horizon.py
+@@ -0,0 +1,22 @@
++# Copyright 2026 Sylvan Energy Analytics LLC.
++# Licensed under the Apache License, Version 2.0.
++"""Regression test: fuel_prod raises NotImplementedError (not str) on linked horizons."""
++
++from types import SimpleNamespace
++
++import pytest
++
++from gridpath.project.operations.operational_types.fuel_prod import (
++    fuel_in_storage_tracking_rule,
++)
++
++
++def test_fuel_prod_linked_horizon_raises_not_implemented():
++    mod = SimpleNamespace(
++        balancing_type_project={"FP1": "day"},
++        horizon={(1, "day"): 1},
++        first_hrz_tmp={("day", 1): 1},
++        boundary={("day", 1): "linked"},
++    )
++    with pytest.raises(NotImplementedError):
++        fuel_in_storage_tracking_rule(mod, "FP1", 1)

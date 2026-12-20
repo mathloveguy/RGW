@@ -1,0 +1,51 @@
+diff --git a/andes/io/matpower.py b/andes/io/matpower.py
+index ea9be60..df6d5d4 100644
+--- a/andes/io/matpower.py
++++ b/andes/io/matpower.py
+@@ -352,14 +352,14 @@ def system2mpc(system) -> dict:
+     # --- PQ ---
+     if system.PQ.n > 0:
+         pq_pos = system.Bus.idx2uid(system.PQ.bus.v)
+-        bus[pq_pos, 2] = system.PQ.p0.v * base_mva
+-        bus[pq_pos, 3] = system.PQ.q0.v * base_mva
++        np.add.at(bus[:, 2], pq_pos, system.PQ.p0.v * base_mva)
++        np.add.at(bus[:, 3], pq_pos, system.PQ.q0.v * base_mva)
+ 
+     # --- Shunt ---
+     if system.Shunt.n > 0:
+         shunt_pos = system.Bus.idx2uid(system.Shunt.bus.v)
+-        bus[shunt_pos, 4] = system.Shunt.g.v * base_mva
+-        bus[shunt_pos, 5] = system.Shunt.b.v * base_mva
++        np.add.at(bus[:, 4], shunt_pos, system.Shunt.g.v * base_mva)
++        np.add.at(bus[:, 5], shunt_pos, system.Shunt.b.v * base_mva)
+ 
+     # --- PV ---
+     if system.PV.n > 0:
+diff --git a/tests/unit/test_matpower_colocated_devices.py b/tests/unit/test_matpower_colocated_devices.py
+new file mode 100644
+index 0000000..b8f2069
+--- /dev/null
++++ b/tests/unit/test_matpower_colocated_devices.py
+@@ -0,0 +1,22 @@
++"""Regression test: system2mpc must sum co-located PQ and Shunt devices."""
++import numpy as np
++
++import andes
++from andes.io.matpower import system2mpc
++
++
++def test_system2mpc_accumulates_colocated_pq_and_shunt():
++    ss = andes.System(default_config=True)
++    ss.config.mva = 100.0
++    ss.add("Bus", idx=1, name="B1", Vn=110.0)
++    ss.add("Bus", idx=2, name="B2", Vn=110.0)
++    ss.add("Slack", idx=1, bus=1)
++    ss.add("Line", idx=1, bus1=1, bus2=2, r=0.01, x=0.1)
++    ss.add("PQ", idx=1, bus=2, p0=0.4, q0=0.1)
++    ss.add("PQ", idx=2, bus=2, p0=0.6, q0=0.2)
++    ss.add("Shunt", idx=1, bus=2, g=0.02, b=0.05)
++    ss.add("Shunt", idx=2, bus=2, g=0.03, b=0.10)
++    ss.setup()
++
++    mpc = system2mpc(ss)
++    assert np.allclose(mpc["bus"][1, 2:6], [100.0, 30.0, 5.0, 15.0])

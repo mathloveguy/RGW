@@ -1,0 +1,55 @@
+diff --git a/pymrio/core/mriosystem.py b/pymrio/core/mriosystem.py
+index 3e2edb1..af9d1ad 100644
+--- a/pymrio/core/mriosystem.py
++++ b/pymrio/core/mriosystem.py
+@@ -3234,6 +3234,26 @@ class IOSystem(_BaseSystem):
+                     except AttributeError:
+                         # could fail if no unit available
+                         extension.unit = None
++        regions_merged = (np.asarray(region_conc).sum(axis=1) > 1).any()
++        if regions_merged:
++            # Intra-regional trade becomes domestic after merging regions, so summed
++            # D_imp/D_exp would count former trade within merged regions as imports/exports.
++            exts_with_trade = [
++                ext for ext in self.get_extensions(data=True)
++                if ext.D_imp is not None or ext.D_exp is not None
++            ]
++            if exts_with_trade:
++                recomputable = [ext for ext in exts_with_trade if ext.S is not None or ext.F is not None]
++                for ext in exts_with_trade:
++                    ext.D_imp = None
++                    ext.D_exp = None
++                if recomputable:
++                    L_agg = calc_L(calc_A(self.Z, self.x))
++                    Y_agg = _aggregate_Y(self.Y)
++                    x_diag = calc_x_diag(L_agg, Y_agg)
++                    for ext in recomputable:
++                        S_ext = ext.S if ext.S is not None else calc_S(ext.F, self.x)
++                        _, _, ext.D_imp, ext.D_exp = calc_accounts(S_ext, L_agg, Y_agg, x_diag=x_diag)
+         self.calc_extensions()
+         return self
+ 
+diff --git a/tests/test_aggregation.py b/tests/test_aggregation.py
+index 273ee45..bfb1282 100644
+--- a/tests/test_aggregation.py
++++ b/tests/test_aggregation.py
+@@ -213,3 +213,19 @@ def test_underdefined_agg():
+     io.reset_all_to_coefficients()
+     with pytest.raises(pymrio.core.mriosystem.AggregationError):
+         io.aggregate(region_agg="global", sector_agg="total")
++
++
++def test_region_aggregation_recomputes_trade_accounts():
++    """Merging regions must exclude former intra-regional trade from D_imp and D_exp."""
++    io = pymrio.load_test().calc_all()
++
++    io_global = io.aggregate(region_agg="global", inplace=False)
++    np.testing.assert_allclose(io_global.emissions.D_imp_reg.to_numpy(), 0.0)
++    np.testing.assert_allclose(io_global.emissions.D_exp_reg.to_numpy(), 0.0)
++
++    io_ab = io.aggregate(region_agg=["A", "A", "A", "B", "B", "B"], inplace=False)
++    io_ab_fresh = io_ab.copy()
++    io_ab_fresh.reset_extensions()
++    io_ab_fresh.calc_all()
++    pdt.assert_frame_equal(io_ab.emissions.D_imp_reg, io_ab_fresh.emissions.D_imp_reg)
++    pdt.assert_frame_equal(io_ab.emissions.D_exp_reg, io_ab_fresh.emissions.D_exp_reg)

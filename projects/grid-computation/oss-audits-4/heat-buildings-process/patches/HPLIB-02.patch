@@ -1,0 +1,61 @@
+diff --git a/hplib/hplib.py b/hplib/hplib.py
+index a320d42..555528c 100644
+--- a/hplib/hplib.py
++++ b/hplib/hplib.py
+@@ -266,6 +266,15 @@ def simulate(t_in_primary: Union[float,np.ndarray], t_in_secondary: Union[float,
+     if mode==2 and group_id > 1:
+         raise ValueError('Cooling is only possible with heat pumps of group id = 1.')
+     
++    if isinstance(t_in_primary, pd.Series):
++        t_in_primary = t_in_primary.to_numpy(dtype=float)
++    if isinstance(t_in_secondary, pd.Series):
++        t_in_secondary = t_in_secondary.to_numpy(dtype=float)
++    if isinstance(t_amb, pd.Series):
++        t_amb = t_amb.to_numpy(dtype=float)
++    if isinstance(p_th_min, pd.Series):
++        p_th_min = p_th_min.to_numpy(dtype=float)
++
+     t_in = t_in_primary  # info value for dataframe
+     if mode==1:
+         t_out = t_in_secondary + delta_t #Inlet temperature is supposed to be heated up by 5 K
+@@ -483,6 +492,15 @@ class HeatPump:
+         if mode==2 and self.group_id > 1:
+             raise ValueError('Cooling is only possible with heat pumps of group id = 1.')
+         
++        if isinstance(t_in_primary, pd.Series):
++            t_in_primary = t_in_primary.to_numpy(dtype=float)
++        if isinstance(t_in_secondary, pd.Series):
++            t_in_secondary = t_in_secondary.to_numpy(dtype=float)
++        if isinstance(t_amb, pd.Series):
++            t_amb = t_amb.to_numpy(dtype=float)
++        if isinstance(p_th_min, pd.Series):
++            p_th_min = p_th_min.to_numpy(dtype=float)
++
+         t_in = t_in_primary  # info value for dataframe
+         if mode==1:
+             t_out = t_in_secondary + self.delta_t #Inlet temperature is supposed to be heated up by 5 K
+diff --git a/tests/test_series_input.py b/tests/test_series_input.py
+new file mode 100644
+index 0000000..9904bb1
+--- /dev/null
++++ b/tests/test_series_input.py
+@@ -0,0 +1,19 @@
++import numpy as np
++import pandas as pd
++import hplib.hplib as hpl
++
++
++def test_simulate_accepts_pandas_series():
++    params = hpl.get_parameters('Generic_average', group_id=1, t_in=-7, t_out=52, p_th=10000)
++    t_in = pd.Series([-7.0, 2.0, 7.0])
++    t_sec = pd.Series([30.0, 30.0, 30.0])
++    t_amb = pd.Series([-7.0, 2.0, 7.0])
++
++    ref = hpl.simulate(t_in.to_numpy(), t_sec.to_numpy(), params, t_amb.to_numpy())
++    res_fn = hpl.simulate(t_in, t_sec, params, t_amb)
++    res_cls = hpl.HeatPump(params).simulate(t_in, t_sec, t_amb)
++
++    np.testing.assert_allclose(res_fn['COP'].iloc[0], ref['COP'].iloc[0])
++    np.testing.assert_allclose(res_fn['P_th'].iloc[0], ref['P_th'].iloc[0])
++    np.testing.assert_allclose(res_cls['COP'], ref['COP'].iloc[0])
++    np.testing.assert_allclose(res_cls['P_th'], ref['P_th'].iloc[0])

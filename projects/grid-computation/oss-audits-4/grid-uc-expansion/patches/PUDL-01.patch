@@ -1,0 +1,71 @@
+diff --git a/src/pudl/transform/eia923.py b/src/pudl/transform/eia923.py
+index 23854d0..cfb3822 100644
+--- a/src/pudl/transform/eia923.py
++++ b/src/pudl/transform/eia923.py
+@@ -1414,9 +1414,6 @@ def _core_eia923__monthly_cooling_system_information(
+     ]
+     cfs_years_mask = csi_df["report_date"].dt.year.isin(range(2008, 2013))
+     csi_df.loc[cfs_years_mask, cooling_water_rate_cols] *= cfs_in_gpm
+-    csi_df.loc[
+-        cfs_years_mask, csi_df.columns.str.endswith("_cubic_feet_per_second")
+-    ] *= cfs_in_gpm
+     csi_df.columns = csi_df.columns.str.replace(
+         "_cubic_feet_per_second", "_gallons_per_minute"
+     )
+diff --git a/tests/unit/transform/eia923_cooling_test.py b/tests/unit/transform/eia923_cooling_test.py
+new file mode 100644
+index 0000000..88ad141
+--- /dev/null
++++ b/tests/unit/transform/eia923_cooling_test.py
+@@ -0,0 +1,51 @@
++"""Regression test for EIA-923 cooling system CFS-to-GPM unit conversion."""
++
++from typing import cast
++
++import numpy as np
++import pandas as pd
++
++import pudl.transform.eia923 as eia923
++
++
++def test_cooling_system_annual_cfs_rates_converted_once():
++    """Annual CFS rate columns must be multiplied by cfs_in_gpm exactly once."""
++    cfs_in_gpm = 448.8311688
++    raw = pd.DataFrame(
++        {
++            "plant_id_eia": [1],
++            "report_year": [2008],
++            "report_month": [1],
++            "cooling_id_eia": ["C1"],
++            "cooling_type": ["rc"],
++            "monthly_average_consumption_rate_gallons_per_minute": [10.0],
++            "monthly_average_discharge_rate_gallons_per_minute": [20.0],
++            "monthly_average_diversion_rate_gallons_per_minute": [30.0],
++            "monthly_average_withdrawal_rate_gallons_per_minute": [40.0],
++            "annual_average_consumption_rate_cubic_feet_per_second": [1.0],
++            "annual_average_discharge_rate_cubic_feet_per_second": [2.0],
++            "annual_average_withdrawal_rate_cubic_feet_per_second": [3.0],
++        }
++    )
++
++    out = cast(
++        pd.DataFrame,
++        eia923._core_eia923__monthly_cooling_system_information(raw),
++    )
++
++    assert np.isclose(
++        out["monthly_average_consumption_rate_gallons_per_minute"].iloc[0],
++        10.0 * cfs_in_gpm,
++    )
++    assert np.isclose(
++        out["annual_average_consumption_rate_gallons_per_minute"].iloc[0],
++        1.0 * cfs_in_gpm,
++    )
++    assert np.isclose(
++        out["annual_average_discharge_rate_gallons_per_minute"].iloc[0],
++        2.0 * cfs_in_gpm,
++    )
++    assert np.isclose(
++        out["annual_average_withdrawal_rate_gallons_per_minute"].iloc[0],
++        3.0 * cfs_in_gpm,
++    )

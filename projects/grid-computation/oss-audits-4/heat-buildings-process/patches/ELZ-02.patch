@@ -1,0 +1,101 @@
+diff --git a/electrolyzer/simulation/stack.py b/electrolyzer/simulation/stack.py
+index 1283756..25a9ea2 100644
+--- a/electrolyzer/simulation/stack.py
++++ b/electrolyzer/simulation/stack.py
+@@ -619,14 +619,20 @@ class Stack(FromDictMixin):
+         )
+ 
+         H2_mfr_eol = H2_mfr_bol / eol_eff_mult
+-        i_eol_no_faradaic_loss = (H2_mfr_eol * 1e3 * self.cell.n * F) / (
+-            1 * self.n_cells * self.cell.M * self.dt
++        if hasattr(self.cell, "n"):
++            n_electrons = self.cell.n
++            molar_mass_h2 = self.cell.M
++        else:
++            n_electrons = self.cell.z
++            molar_mass_h2 = self.cell.M_H * self.cell.z
++        i_eol_no_faradaic_loss = (H2_mfr_eol * 1e3 * n_electrons * F) / (
++            1 * self.n_cells * molar_mass_h2
+         )
+         n_f = self.cell.calc_faradaic_efficiency(
+             self.temperature, i_eol_no_faradaic_loss
+         )
+-        i_eol = (H2_mfr_eol * 1e3 * self.cell.n * F) / (
+-            n_f * self.n_cells * self.cell.M * self.dt
++        i_eol = (H2_mfr_eol * 1e3 * n_electrons * F) / (
++            n_f * self.n_cells * molar_mass_h2
+         )
+ 
+         d_eol = ((self.max_current * V_cell_bol) / i_eol) - V_cell_bol
+diff --git a/tests/test_stack.py b/tests/test_stack.py
+index a45a809..55d4ade 100644
+--- a/tests/test_stack.py
++++ b/tests/test_stack.py
+@@ -557,3 +557,67 @@ def test_dt_behavior():
+     assert next_state1 != stack_state
+     assert next_state60 == stack_state
+     assert next_state3600 == stack_state
++
++
++
++def test_eol_voltage_invariant_to_dt_and_supports_alkaline():
++    import math
++
++    base_pem = {
++        "dt": 1,
++        "cell_type": "PEM",
++        "max_current": 2000,
++        "temperature": 60,
++        "n_cells": 100,
++        "degradation": {
++            "eol_eff_percent_loss": 10,
++            "PEM_params": {
++                "rate_steady": 1.41737929e-10,
++                "rate_fatigue": 3.33330244e-07,
++                "rate_onoff": 1.47821515e-04,
++            },
++        },
++        "cell_params": {
++            "cell_type": "PEM",
++            "PEM_params": {
++                "cell_area": 1000,
++                "turndown_ratio": 0.1,
++                "max_current_density": 2,
++                "p_anode": 1.01325,
++                "p_cathode": 30,
++                "alpha_a": 2,
++                "alpha_c": 0.5,
++                "i_0_a": 2.0e-7,
++                "i_0_c": 2.0e-3,
++                "e_m": 0.02,
++                "R_ohmic_elec": 50.0e-3,
++                "f_1": 250,
++                "f_2": 0.996,
++            },
++        },
++    }
++    s1 = Stack.from_dict(dict(base_pem, dt=1))
++    s60 = Stack.from_dict(dict(base_pem, dt=60))
++    s3600 = Stack.from_dict(dict(base_pem, dt=3600))
++    assert math.isclose(s60.d_eol, s1.d_eol, rel_tol=1e-9)
++    assert math.isclose(s3600.d_eol, s1.d_eol, rel_tol=1e-9)
++
++    s_alk = Stack(
++        dt=3600,
++        cell_type="alkaline",
++        temperature=80.0,
++        n_cells=10,
++        degradation={"eol_eff_percent_loss": 10, "ALK_params": {"rate_steady": 1e-9, "rate_fatigue": 1e-9, "rate_onoff": 1e-5}},
++        cell_params={"ALK_params": {
++            "model": "test",
++            "electrode": {"A_electrode": 300.0, "e_e": 0.2, "d_em": 0.05, "d_ac": 0.1},
++            "electrolyte": {"w_koh": 30.0},
++            "membrane": {"e_m": 0.05},
++            "pressure_operating": 1.0,
++            "turndown_ratio": 0.2,
++            "max_current_density": 0.5,
++            "f_1": 250.0,
++            "f_2": 0.96,
++        }},
++    )
++    assert math.isfinite(s_alk.d_eol) and s_alk.d_eol > 0.0

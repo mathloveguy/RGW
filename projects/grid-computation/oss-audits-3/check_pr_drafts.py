@@ -91,6 +91,8 @@ REPO_MAP: dict[str, str] = {
     "ATLITE-": "PyPSA/atlite",
     "TESPY-": "oemof/tespy",
     "CALLIOPE-": "calliope-project/calliope",
+    # flagship-core-deep & bonus-fixes
+    "EGRET-": "grid-parity-exchange/Egret",
     # flagship-opt-pv-deep
     "LINOPY-": "PyPSA/linopy",
     "RDTOOLS-": "NatLabRockies/rdtools",

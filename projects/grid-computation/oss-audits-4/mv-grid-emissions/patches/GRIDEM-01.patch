@@ -1,0 +1,39 @@
+diff --git a/src/gridemissions/load.py b/src/gridemissions/load.py
+index 4c44d43..d086a08 100644
+--- a/src/gridemissions/load.py
++++ b/src/gridemissions/load.py
+@@ -258,7 +258,7 @@ class GraphData(object):
+         else:
+             for f in field:
+                 if (f not in self.fields) or (
+-                    len(self.get_cols(region=region, field=field)) == 0
++                    len(self.get_cols(region=region, field=f)) == 0
+                 ):
+                     return False
+             return True
+diff --git a/test/test_has_field.py b/test/test_has_field.py
+new file mode 100644
+index 0000000..8aac9d7
+--- /dev/null
++++ b/test/test_has_field.py
+@@ -0,0 +1,20 @@
++import pandas as pd
++
++from gridemissions.load import GraphData
++
++
++def test_has_field_checks_each_field_for_region():
++    df = pd.DataFrame(
++        {
++            "E_A_D": [100.0, 110.0],
++            "E_B_D": [100.0, 110.0],
++            "E_B_NG": [100.0, 110.0],
++            "E_B_TI": [0.0, 0.0],
++        },
++        index=pd.to_datetime(["2023-01-01 00:00", "2023-01-01 01:00"]),
++    )
++    gd = GraphData(df)
++
++    assert gd.has_field(["TI", "D", "NG"], region="A") is False
++    assert gd.has_field(["TI", "D", "NG"], region="B") is True
++    assert gd.check_balance("A") is True

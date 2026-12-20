@@ -1,0 +1,74 @@
+diff --git a/src/silicone/database_crunchers/rms_closest.py b/src/silicone/database_crunchers/rms_closest.py
+index 3c3b165..acc0b0d 100644
+--- a/src/silicone/database_crunchers/rms_closest.py
++++ b/src/silicone/database_crunchers/rms_closest.py
+@@ -269,7 +269,14 @@ def _select_closest(to_search_df, target_df, weighting, variable_leaders):
+             * weighting[var],
+             fill_value=0,
+         )
++    present_vars = (
++        to_search_df.index.get_level_values("variable")
++        .to_series(index=to_search_df.index)
++        .groupby(level=["model", "scenario"], sort=False)
++        .nunique()
++    )
+     rmssums = rms.groupby(level=["model", "scenario"], sort=False).sum()
++    rmssums = rmssums[present_vars == len(variable_leaders)]
+     return rmssums.idxmin()
+ 
+ 
+@@ -299,10 +306,11 @@ def _filter_for_overlap(df1, df2, cols, leaders):
+     follow_data = df2.data.set_index(cols)
+     # We only want to select model/scenario cases where we have data for all leaders
+ 
+-    shared_indices = lead_data.index[
+-        lead_data.index.isin(follow_data.index)
+-    ].value_counts()
+-    shared_indices = shared_indices[shared_indices == len(leaders)].index.tolist()
++    matched = lead_data.loc[lead_data.index.isin(follow_data.index)]
++    shared_var_counts = matched.groupby(level=cols)["variable"].nunique()
++    shared_indices = shared_var_counts[
++        shared_var_counts == len(leaders)
++    ].index.tolist()
+ 
+     if not shared_indices:
+         raise ValueError("No model/scenario overlap between leader and follower data")
+diff --git a/tests/integration/crunchers/test_cruncher_rms_closest.py b/tests/integration/crunchers/test_cruncher_rms_closest.py
+index 70f99aa..e0e4e57 100644
+--- a/tests/integration/crunchers/test_cruncher_rms_closest.py
++++ b/tests/integration/crunchers/test_cruncher_rms_closest.py
+@@ -593,3 +593,34 @@ def test_select_closest():
+ 
+     assert closest_meta[0] == "red"
+     assert closest_meta[1] == 1.6
++
++
++def test_rms_closest_rejects_scenario_missing_leader_variable_with_duplicate_regions():
++    # A scenario with two regions of CO2 and zero rows of CH4 must not bypass overlap
++    # filtering or win with zero imputed error on the missing CH4 leader.
++    db = IamDataFrame(
++        pd.DataFrame(
++            [
++                ["M", "CompleteGood", "R1", "Emissions|CO2", "Mt CO2/yr", 10.0],
++                ["M", "CompleteGood", "R1", "Emissions|CH4", "Mt CH4/yr", 90.0],
++                ["M", "CompleteGood", "R1", "Emissions|N2O", "kt N2O/yr", 1.0],
++                ["M", "MissingCH4", "R1", "Emissions|CO2", "Mt CO2/yr", 10.0],
++                ["M", "MissingCH4", "R2", "Emissions|CO2", "Mt CO2/yr", 10.0],
++                ["M", "MissingCH4", "R1", "Emissions|N2O", "kt N2O/yr", 999.0],
++            ],
++            columns=["model", "scenario", "region", "variable", "unit", 2020],
++        )
++    )
++    target = IamDataFrame(
++        pd.DataFrame(
++            [
++                ["T", "S", "R1", "Emissions|CO2", "Mt CO2/yr", 10.0],
++                ["T", "S", "R1", "Emissions|CH4", "Mt CH4/yr", 100.0],
++            ],
++            columns=["model", "scenario", "region", "variable", "unit", 2020],
++        )
++    )
++    res = RMSClosest(db).derive_relationship(
++        "Emissions|N2O", ["Emissions|CO2", "Emissions|CH4"]
++    )(target)
++    assert np.isclose(res.timeseries()[2020].iloc[0], 1.0)

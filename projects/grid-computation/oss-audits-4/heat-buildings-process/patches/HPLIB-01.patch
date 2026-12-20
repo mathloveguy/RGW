@@ -1,0 +1,33 @@
+diff --git a/hplib/hplib.py b/hplib/hplib.py
+index a320d42..962c15d 100644
+--- a/hplib/hplib.py
++++ b/hplib/hplib.py
+@@ -61,7 +61,8 @@ def get_parameters(model: str, group_id: int = 0,
+         p2_cop = df['p2_COP [-]'].array[0]
+         p3_cop = df['p3_COP [-]'].array[0]
+         p4_cop = df['p4_COP [-]'].array[0]
+-        if (p1_cop * t_in + p2_cop * t_out + p3_cop + p4_cop * t_amb_fix)<=1.0:
++        t_amb_check = t_in if group_id in (1, 4) else t_amb_fix
++        if (p1_cop * t_in + p2_cop * t_out + p3_cop + p4_cop * t_amb_check)<=1.0:
+             raise ValueError('COP too low! Increase t_in or decrease t_out.')
+         if group_id == 1 or group_id == 4:
+             t_in_fix = t_in_hp[0]
+diff --git a/tests/test_generic_cop_guard.py b/tests/test_generic_cop_guard.py
+new file mode 100644
+index 0000000..4fe4be5
+--- /dev/null
++++ b/tests/test_generic_cop_guard.py
+@@ -0,0 +1,13 @@
++import pytest
++import hplib.hplib as hpl
++
++
++def test_get_parameters_generic_air_water_uses_t_in_for_cop_guard():
++    params_1 = hpl.get_parameters('Generic_average', group_id=1, t_in=-8, t_out=35, p_th=10000)
++    assert float(hpl.simulate(-8, 30, params_1, -8)['COP'].iloc[0]) > 1.0
++
++    params_4 = hpl.get_parameters('Generic_bottom', group_id=4, t_in=2, t_out=35, p_th=10000)
++    assert float(hpl.simulate(2, 30, params_4, 2)['COP'].iloc[0]) > 1.0
++
++    with pytest.raises(ValueError, match='COP too low'):
++        hpl.get_parameters('Generic_average', group_id=1, t_in=2, t_out=500, p_th=10000)

@@ -1,0 +1,87 @@
+diff --git a/dispaset/postprocessing/postprocessing.py b/dispaset/postprocessing/postprocessing.py
+index c0d1dab..9e05341 100644
+--- a/dispaset/postprocessing/postprocessing.py
++++ b/dispaset/postprocessing/postprocessing.py
+@@ -409,8 +409,8 @@ def get_result_analysis(inputs, results, units='MWh'):
+     TotalLoad = demand_total.sum().sum()
+     PeakLoad = demand_total.max()
+     LoadShedding = results['OutputShedLoad'].sum().sum() / 1e6
+-    Curtailment = results['OutputCurtailedPower'].sum().sum()
+-    MaxCurtailemnt = results['OutputCurtailedPower'].sum(axis=1).max() / 1e6
++    Curtailment = results['OutputCurtailedPower'].sum().sum() / 1e6
++    MaxCurtailemnt = results['OutputCurtailedPower'].sum(axis=1).max()
+     MaxLoadShedding = results['OutputShedLoad'].sum(axis=1).max()
+ 
+     if 'OutputDemandModulation' in results:
+diff --git a/tests/unit/test_result_analysis_units.py b/tests/unit/test_result_analysis_units.py
+new file mode 100644
+index 0000000..3efd5bc
+--- /dev/null
++++ b/tests/unit/test_result_analysis_units.py
+@@ -0,0 +1,66 @@
++# -*- coding: utf-8 -*-
++"""Regression tests for curtailment unit scaling in get_result_analysis."""
++from __future__ import annotations
++
++import pandas as pd
++import pytest
++
++from dispaset.postprocessing.postprocessing import get_result_analysis
++
++
++def test_get_result_analysis_curtailment_units():
++    idx = pd.date_range("2020-01-01 00:00", periods=2, freq="h")
++    zero_zone = pd.DataFrame({"Z1": [0.0, 0.0]}, index=idx)
++    inputs = {
++        "sets": {"n": ["Z1"], "u": ["U1"], "f": ["WND"], "t": ["WTON"]},
++        "units": pd.DataFrame(
++            {
++                "Zone": ["Z1"],
++                "Fuel": ["WND"],
++                "Technology": ["WTON"],
++                "CHPType": [""],
++                "Nunits": [1],
++                "PowerCapacity": [1000.0],
++                "StorageCapacity": [0.0],
++                "WaterWithdrawal": [0.0],
++                "WaterConsumption": [0.0],
++            },
++            index=["U1"],
++        ),
++        "param_df": {
++            "Demand": pd.DataFrame({("DA", "Z1"): [1000.0, 1000.0]}, index=idx),
++            "EmissionRate": pd.DataFrame({"U1": [0.0]}, index=["CO2"]),
++            "CostVariable": pd.DataFrame({"U1": [0.0, 0.0]}, index=idx),
++        },
++        "parameters": {
++            "CostFixed": {"val": [0.0]},
++            "CostStartUp": {"val": [0.0]},
++            "CostShutDown": {"val": [0.0]},
++            "CostRampUp": {"val": [0.0]},
++            "CostRampDown": {"val": [0.0]},
++        },
++    }
++    results = {
++        "OutputPower": pd.DataFrame({"U1": [800.0, 700.0]}, index=idx),
++        "OutputCommitted": pd.DataFrame({"U1": [1.0, 1.0]}, index=idx),
++        "OutputPowerConsumption": pd.DataFrame(index=idx),
++        "OutputShedLoad": zero_zone,
++        "OutputCurtailedPower": pd.DataFrame({"Z1": [200.0, 300.0]}, index=idx),
++        "OutputFlow": pd.DataFrame(index=idx),
++        "ShadowPrice": pd.DataFrame({"Z1": [50.0, 50.0]}, index=idx),
++        "LostLoad_RampUp": zero_zone,
++        "LostLoad_2D": zero_zone,
++        "LostLoad_MinPower": zero_zone,
++        "LostLoad_RampDown": zero_zone,
++        "LostLoad_2U": zero_zone,
++        "LostLoad_3U": zero_zone,
++        "LostLoad_MaxPower": zero_zone,
++        "LostLoad_StorageLevelViolation": 0.0,
++    }
++
++    out = get_result_analysis(inputs, results, units="MWh")
++
++    assert out["Curtailment"] == pytest.approx(0.0005)
++    assert out["MaxCurtailment"] == pytest.approx(300.0)
++    assert out["Curtailment"] == pytest.approx(out["ZoneData"]["Curtailment"].sum())
++    assert out["MaxCurtailment"] == pytest.approx(out["ZoneData"].loc["Z1", "MaxCurtailment"])

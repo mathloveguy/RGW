@@ -1,0 +1,89 @@
+diff --git a/dispaset/postprocessing/postprocessing.py b/dispaset/postprocessing/postprocessing.py
+index c0d1dab..57f4698 100644
+--- a/dispaset/postprocessing/postprocessing.py
++++ b/dispaset/postprocessing/postprocessing.py
+@@ -644,7 +644,7 @@ def CostExPost(inputs, results):
+     costs['FixedCosts'] = 0
+     for u in results['OutputCommitted']:
+         if u in dfin['CostFixed'].index:
+-            costs['FixedCosts'] = + dfin['CostFixed'].loc[u, 'CostFixed'] * results['OutputCommitted'][u]
++            costs['FixedCosts'] += dfin['CostFixed'].loc[u, 'CostFixed'] * results['OutputCommitted'][u]
+ 
+     # %% Ramping and startup costs:
+     indexinitial = timeindex[0] - datetime.timedelta(hours=1)
+@@ -679,7 +679,7 @@ def CostExPost(inputs, results):
+     CostShutDown = pd.DataFrame(index=startups.index, columns=startups.columns)
+     for u in CostShutDown:
+         if u in dfin['CostShutDown'].index:
+-            CostShutDown[u] = startups[startups < 0][u].fillna(0) * dfin['CostShutDown'].loc[u, 'CostShutDown']
++            CostShutDown[u] = -startups[startups < 0][u].fillna(0) * dfin['CostShutDown'].loc[u, 'CostShutDown']
+         else:
+             print('Unit ' + u + ' not found in input table CostShutDown!')
+ 
+@@ -693,7 +693,7 @@ def CostExPost(inputs, results):
+     CostRampDown = pd.DataFrame(index=ramping.index, columns=ramping.columns)
+     for u in CostRampDown:
+         if u in dfin['CostRampDown'].index:
+-            CostRampDown[u] = ramping[ramping < 0][u].fillna(0) * dfin['CostRampDown'].loc[u, 'CostRampDown']
++            CostRampDown[u] = -ramping[ramping < 0][u].fillna(0) * dfin['CostRampDown'].loc[u, 'CostRampDown']
+         else:
+             print('Unit ' + u + ' not found in input table CostRampDown!')
+ 
+diff --git a/tests/unit/test_cost_ex_post.py b/tests/unit/test_cost_ex_post.py
+new file mode 100644
+index 0000000..726442d
+--- /dev/null
++++ b/tests/unit/test_cost_ex_post.py
+@@ -0,0 +1,52 @@
++# -*- coding: utf-8 -*-
++"""Regression tests for CostExPost fixed, shut-down, and ramp-down cost signs."""
++from __future__ import annotations
++
++import matplotlib
++
++matplotlib.use("Agg")
++import pandas as pd
++
++from dispaset.postprocessing.postprocessing import CostExPost
++
++
++def test_cost_ex_post_sums_fixed_and_uses_positive_shutdown_and_rampdown():
++    idx = pd.date_range("2020-01-01 00:00", periods=3, freq="h")
++    units = ["U1", "U2"]
++    inputs = {
++        "param_df": {
++            "CostFixed": pd.DataFrame({"CostFixed": [100.0, 20.0]}, index=units),
++            "PowerInitial": pd.DataFrame({"PowerInitial": [50.0, 0.0]}, index=units),
++            "CostStartUp": pd.DataFrame({"CostStartUp": [500.0, 200.0]}, index=units),
++            "CostShutDown": pd.DataFrame({"CostShutDown": [300.0, 50.0]}, index=units),
++            "CostRampUp": pd.DataFrame({"CostRampUp": [10.0, 5.0]}, index=units),
++            "CostRampDown": pd.DataFrame({"CostRampDown": [8.0, 4.0]}, index=units),
++            "CostVariable": pd.DataFrame(0.0, index=idx, columns=units),
++            "PriceTransmission": pd.DataFrame(columns=["L1"]),
++            "CostLoadShedding": pd.DataFrame(columns=["Z1"]),
++            "CHPPowerLossFactor": pd.DataFrame(columns=["CHPPowerLossFactor"]),
++        }
++    }
++    results = {
++        "OutputPower": pd.DataFrame({"U1": [40.0, 0.0, 0.0], "U2": [0.0, 20.0, 20.0]}, index=idx),
++        "OutputCommitted": pd.DataFrame({"U1": [1, 0, 0], "U2": [0, 1, 1]}, index=idx, dtype=object),
++        "OutputFlow": pd.DataFrame(index=idx),
++        "OutputShedLoad": pd.DataFrame(index=idx),
++        "OutputHeat": pd.DataFrame(index=idx),
++        "LostLoad_2D": pd.DataFrame(index=idx),
++        "LostLoad_2U": pd.DataFrame(index=idx),
++        "LostLoad_3U": pd.DataFrame(index=idx),
++        "LostLoad_MaxPower": pd.DataFrame(index=idx),
++        "LostLoad_MinPower": pd.DataFrame(index=idx),
++        "LostLoad_RampDown": pd.DataFrame(index=idx),
++        "LostLoad_RampUp": pd.DataFrame(index=idx),
++        "OutputSpillage": pd.DataFrame(index=idx),
++        "OutputSystemCost": pd.Series([180.0, 940.0, 20.0], index=idx),
++    }
++
++    costs, _ = CostExPost(inputs, results)
++
++    assert costs["FixedCosts"].tolist() == [100.0, 20.0, 20.0]
++    assert costs["CostShutDown"].tolist() == [0.0, 300.0, 0.0]
++    assert costs["CostRampDown"].tolist() == [80.0, 320.0, 0.0]
++    assert costs.sum(axis=1).tolist() == [180.0, 940.0, 20.0]

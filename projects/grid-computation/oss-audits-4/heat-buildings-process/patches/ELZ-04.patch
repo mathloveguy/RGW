@@ -1,0 +1,33 @@
+diff --git a/electrolyzer/simulation/supervisor.py b/electrolyzer/simulation/supervisor.py
+index cd95668..4d2a02e 100644
+--- a/electrolyzer/simulation/supervisor.py
++++ b/electrolyzer/simulation/supervisor.py
+@@ -139,7 +139,7 @@ class Supervisor(FromDictMixin):
+         if "system_rating_MW" in self.supervisor:
+             self.system_rating_MW = self.supervisor["system_rating_MW"]
+         else:
+-            self.n_stacks * self.stack_rating_kW / 1e3
++            self.system_rating_MW = self.n_stacks * self.stack_rating_kW / 1e3
+ 
+     def create_electrolyzer_stacks(self):
+         # initialize electrolyzer objects
+diff --git a/tests/test_supervisor.py b/tests/test_supervisor.py
+index e69de29..5c62664 100644
+--- a/tests/test_supervisor.py
++++ b/tests/test_supervisor.py
+@@ -0,0 +1,15 @@
++"""This module provides unit tests for `supervisor`"""
++
++import math
++from pathlib import Path
++import electrolyzer.tools.validation as val
++from electrolyzer.simulation.supervisor import Supervisor
++
++
++def test_supervisor_sets_default_system_rating_mw():
++    yaml_path = Path(__file__).resolve().parent / "inputs" / "test_modeling_options.yaml"
++    el = val.load_modeling_yaml(str(yaml_path))["electrolyzer"]
++    el["supervisor"] = dict(el["supervisor"])
++    el["supervisor"].pop("system_rating_MW", None)
++    sup = Supervisor.from_dict(el)
++    assert math.isclose(sup.system_rating_MW, sup.n_stacks * sup.stack_rating_kW / 1e3, rel_tol=1e-9)

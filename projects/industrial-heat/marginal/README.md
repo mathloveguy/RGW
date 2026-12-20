@@ -466,6 +466,17 @@ Extending the 6-grid foundation above (`README.md`, [`ERCOT.md`](ERCOT.md), [`DE
 | [`EU_ETS2_2027.md`](EU_ETS2_2027.md) | [`eu_ets2_2027.py`](eu_ets2_2027.py) | `EUR` | `6-EUR` `ETS2 €0→€120/t` (fixed `EUA`): `PhysM −78.2%` (`+5.19→+1.13 Mt`), `TRAP +59.2%` | Verified |
 | [`AGEN_5BLK_EU.md`](AGEN_5BLK_EU.md) | [`agen_5blk_eu_test.py`](agen_5blk_eu_test.py) | `EUR`, `PLN`, `DKK` | Enacted `SI AGEN_5blk` vs `Fix50+pwl_90`: `Stat%R 100.0%`, `2022–25 SavRet` collapses (`FR 2.9%`, `NL −24.2%`), `VEA_62 401.4%` | Verified |
 
+### Milestone 2 Addendum (2026-12-21, 6 verified deliverables; cumulative 26 markets / 27 regional rows, 14 native currencies incl. `BRL`)
+
+| Report | Script | Cur | Focus & verified headline | Status |
+|---|---|---|---|---|
+| [`EMERGING_MARKETS_BR_NZ_AB.md`](EMERGING_MARKETS_BR_NZ_AB.md) | [`br_nz_ab_dispatch.py`](br_nz_ab_dispatch.py) | `CAD`, `BRL` | `BR ONS COFF 34.519 TWh (19.5%)` / `37.216 TWh (20.7%)`, `BR-NE Hyb_EB20/8 3.3 yr −62.0%/−64.5%` (`82.9 pp` swing); `AB TIER CAD 95/t +59.5%..+78.7%` trap, `r365 102.7% R_ref`; `NZ` cleanly excluded | Verified |
+| [`MULTI_YEAR_GLOBAL_2022_2025.md`](MULTI_YEAR_GLOBAL_2022_2025.md) | [`multi_year_global.py`](multi_year_global.py) | `AUD`, `JPY`, `USD`, `CAD` | `15` non-EU grids, `35` rolling transitions: `pwl_90_tu+r365` `SavRet 81.2%–184.4%` (`0` collapses vs `10/35 <50%` `top200_cliff_c`), `1hSpk` cut `157×–397×`, `32/35` at `0.00%` floor leakage | Verified |
+| [`MODEL_TARIFF_CLAUSE.md`](MODEL_TARIFF_CLAUSE.md) | — (spec) | Multi (native) | AI-draft statutory-style model clause for `Basis A Fix50 + pwl_90_tu + r365` across `26` markets (`27` regional rows); non-legal/non-regulatory draft pending expert/owner review | Verified |
+| [`MVR_HIGH_TEMP_120_250C.md`](MVR_HIGH_TEMP_120_250C.md) | [`mvr_high_temp.py`](mvr_high_temp.py) | `EUR`, `GBP`, `AUD`, `USD`, `JPY` | `120–250 °C` `MVR` (`COP 2.57–10.41`) flips `VIC1`/`DE-LU`/`ES`/`SA1`/`Kyushu`/`ERCOT` traps negative; `Casc_Air_180` loses `8/8`; `MVR_150` immune to `NCP_mo` (`0.0%–1.0%` gas) | Verified |
+| [`DUNKELFLAUTE_TURNDOWN.md`](DUNKELFLAUTE_TURNDOWN.md) | [`dunkelflaute_turndown.py`](dunkelflaute_turndown.py) | `EUR`, `DKK`, `PLN`, `GBP`, `CAD` | Worst `168 h` week (`8` grids, MILP): `TES_8 ≤ LiIon_8` `4/16` (all cycling `pwl90_wk`), `Shift4h > TES_8` `15/16`, `AllEl_168` `1.33×–5.68×` cost & spikes `DE-LU +84%`, `PL +69%/+31%` | Verified |
+| [`FLEET_MERIT_ORDER_FEEDBACK.md`](FLEET_MERIT_ORDER_FEEDBACK.md) | [`fleet_merit_order.py`](fleet_merit_order.py) | `EUR`, `PLN`, `DKK` | Endogenous `PAVA` equilibrium (`0%–40%` peak, `8` EU grids): `7/8` `OOS_R²=0.62–0.70`, `FR` `521/732` shallow `≤€0` hrs, `PL` flips `+24.5%/+37.4%` at `φ=1%`; `pwl90_tu` `AE%R 67%–106%` vs frozen `141%–457%` | Verified |
+
 ## What would change the answer
 
 - **Observed prices and marginal rates.** The CEMS checks above cover all eight regions with a 2025 increase, and the MISO and NYISO checks cover three of them with observed prices. Still missing are observed PJM prices, which PJM's terms keep out of a public result (below), and a marginal series that includes storage, renewables and flows from beyond the pooled Eastern-time footprint. The Southeast has no organized wholesale market, so a customer there faces a utility tariff such as the Georgia Power one above. Other sources do not qualify as they stand:
