@@ -15,7 +15,7 @@ apply to the release (OCHRE-03, PP-05, PANDAPIPES-03) get the same edit as
 exact string replacements, listed in PORTS, as do batch 2's LINOPY-01 and
 LINOPY-02 (see ../oss-audits-2/REVIEW.md) and batch 1's PP-01, PP-02,
 PP-03 and PYPSA-01 (see ../oss-audits/REVIEW.md), and the
-sampled PP-08 (see RELEASE_SAMPLE.md). A port may edit several files. Then run the case's repro (see
+sampled PP-08 and OCHRE-04 (see RELEASE_SAMPLE.md). Port targets are converted to LF too. A port may edit several files. Then run the case's repro (see
 top25_release_check.py for adapted copies) with PYTHONPATH=OUTDIR/CASE and
 expect exit 0.
 """
@@ -86,6 +86,19 @@ PORTS = {
          "-ward_parameter_no_power.shunt[i].imag * sn,"),
         ("xward_parameter_no_power.shunt[i].real * sn / xward_parameter_no_power.vm_pu[i] ** 2,",
          "xward_parameter_no_power.shunt[i].real * sn,")]),
+    # OCHRE-04, ochre-nrel 0.9.2: the same three edits; the release uses single quotes.
+    "OCHRE-04": ("ochre/Equipment/HVAC.py", [
+        ("    def run_two_speed_control(self):\n        mode = super().run_thermostat_control()",
+         "    def run_two_speed_control(self):\n        prev_speed_idx = self.speed_idx\n"
+         "        mode = super().run_thermostat_control()"),
+        ("\n\n        # mode = mode if mode is not None else self.mode\n        prev_speed_idx = self.speed_idx\n", "\n"),
+        ("            elif high_mode == 'Off':\n                speed = 1\n            else:\n                speed = self.speed_idx\n",
+         "            elif high_mode == 'Off':\n                speed = 1\n            else:\n"
+         "                speed = 1 if self.mode == 'Off' else self.speed_idx\n"),
+        ("        # Enforce minimum on times for speed\n"
+         "        if self.time_in_speed < self.min_time_in_speed[prev_speed_idx - 1]:",
+         "        # Enforce minimum on times for speed (only when already running)\n"
+         "        if prev_speed_idx > 0 and self.time_in_speed < self.min_time_in_speed[prev_speed_idx - 1]:")]),
     # Batch 1 (oss-audits/patches), pandapower 3.5.6: the same edits; the release differs only in formatting.
     "pandapower_01_opf_gen_vm_limits": ("pandapower/build_gen.py", [
         ('        v_max_bound = ppc["bus"][gen_buses, VMAX] < net["gen"]["max_vm_pu"].values[gen_is]\n',
@@ -201,6 +214,10 @@ def main(case, site_packages, outdir):
         ports = PORTS[case] if isinstance(PORTS[case], list) else [PORTS[case]]
         for rel, reps in ports:
             f = work / rel
+            raw = f.read_bytes()
+            if b"\r\n" in raw:
+                f.write_bytes(raw.replace(b"\r\n", b"\n"))
+                print(f"{case}: converted {rel} from CRLF to LF")
             text = f.read_text()
             for old, new in reps:
                 assert text.count(old) == 1, (case, old[:60])
