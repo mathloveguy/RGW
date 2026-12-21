@@ -4,9 +4,9 @@ A public power plan can reveal which comparison is missing before a utility comm
 
 ## Near-term decisions
 
-[January decision brief and draft index](JANUARY.md) · **Priority as of December 20, 2026**
+[January decision brief and draft index](JANUARY.md) · **Priority as of December 21, 2026**
 
-Ask both owners to publish the next binding fuel decision and a physical closure case for Jim Bridger 3–4. The current gas conversions give a [daily fuel benchmark](BRIDGER_FUEL.md). In a [four-year hourly test](BRIDGER_BID.md) the proposed seven-month conversion misses the winter that sets the firm requirement.
+Check for commitments before the [2028 operating budget review](JANUARY.md). Ask both owners to publish the next binding fuel decision and a physical closure case for Jim Bridger 3–4. The current gas conversions give a [daily fuel benchmark](BRIDGER_FUEL.md). In a [four-year hourly test](BRIDGER_BID.md) the proposed seven-month conversion misses the winter that sets the firm requirement.
 
 * **PacifiCorp, January 6–7.** [Ask for a common 2031 coal exit date](PACIFICORP_FEEDBACK.md). In MN dispatch 4.41 of the 4.81 Mt difference between retirement and gas conversion falls in the two years when the coal dates differ. [Timing](BRIDGER.md) · [Charges and outages](BRIDGER_COST.md) · [Hourly delivery](BRIDGER_HOURLY.md).
 * **Michigan, January 7.** Ask for [Karn alone versus both turbines](CONSUMERS_COMMENT.md) before January 12 testimony and [DTE evening alternatives](DTE_COMMENT.md) before February 4 testimony. [Thetford cost and capacity](CONSUMERS.md) · [Joint summer reliability](MICHIGAN_OVERLAP.md) · [Actual market credits](MICHIGAN_SALES.md).

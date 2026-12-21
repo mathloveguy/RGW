@@ -1,10 +1,12 @@
 # January 2027 power decisions
 
-**Decision brief · 20 December 2026 · Unsent drafts**
+**Decision brief · 21 December 2026 · Unsent drafts**
 
 **Start with Jim Bridger 3 and 4 in Wyoming.** [PacifiCorp operates the plant and owns two-thirds. Idaho Power owns the rest.](IDAHO_BRIDGER.md) Both companies are reviewing their plans. The [coal supply term runs through December 2027](https://www.pacificpower.net/content/dam/pcorp/documents/en/pacificpower/rates-regulation/oregon/filings/docket-ue-469-advice-26-010/200_Direct_Testimony_and_Exhibits_of_Jayson_D_Branch.pdf#page=5). Here is the question for either owner.
 
 > Before the next coal commitment, will both owners publish the last coal-burning date for each unit? Compare retirement and conversion on January 1, 2031, with the same reliability target. Show how winter demand would be met and whether the boilers would keep burning coal after a sale.
+
+**Ask what happens before October 1, 2027.** Idaho Power’s [2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/49648/000105787726000028/ida-20251231.htm) incorporates the [operating agreement](https://www.sec.gov/Archives/edgar/data/49648/000105787715000043/ida123114ex104.htm). Part I §§5.1(d) and 5.4–5.5 include coal costs in the operating budget. On those terms PacifiCorp would send the 2028 budget to Idaho Power for approval by that date. If unapproved by November 1, the parties must agree on a revision by December 1. Confirm any amendments and earlier fuel or capital commitments. The budget schedule alone does not establish when an owner could still change course.
 
 ## Which document goes where?
 
@@ -18,7 +20,7 @@
 
 Only January 29 is a confirmed comment deadline in this table. Use the public text below each draft’s separator. Recheck live submission instructions and assume contact details may become public.
 
-* Michigan accepts separate docket comments at `mpscedockets@michigan.gov`. [January 12](CONSUMERS_COMMENT.md) and [February 4](DTE_COMMENT.md) are testimony dates for parties.
+* Michigan accepts separate docket comments at `mpscedockets@michigan.gov`. The [joint notice, p. 3](https://openmpsc.com/files/c2/a00cs00002g6gD4AAI.pdf#page=3) requests a U-22127 reference. Lead the DTE comment with U-22168 and cite U-22127 as the companion case. Written comments are public. [January 12](CONSUMERS_COMMENT.md) and [February 4](DTE_COMMENT.md) are testimony dates for parties.
 * TVA accepts comments at `nepa@tva.gov`. Its [project page](https://www.tva.com/environment/environmental-stewardship/environmental-reviews/nepa-detail/new-build-capacity-2032) lists a January 12 information session in Guthrie, Kentucky.
 * The form linked from [PacifiCorp’s instructions](https://www.pacificorp.com/energy/integrated-resource-plan/comments.html) returned a 404 in one check. The draft header gives the planning email. Idaho Power accepts [questions online](https://www.idahopower.com/about-us/energy/planning-and-electrical-projects/our-twenty-year-plan/irp-questions-and-responses/).
 
@@ -46,4 +48,4 @@ For written questions, use the two separate docket drafts above. The supporting 
 
 ## What to check next
 
-If the owners publish a binding last coal date, [shift the review to replacement bids](IDAHO_BRIDGER.md#what-would-change-the-priority). Otherwise identify the next avoidable fuel commitment. Check [Indiana’s February 2 meeting](NIPSCO.md) for separate coal dates. Record a reply, a revised model, a binding decision, delivered power and measured emissions as different outcomes. The [EPA data note](EGRID_NOTE.md) is lower urgency. Match output and emissions periods before using a plant rate in any filing.
+If the owners publish a binding last coal date, [shift the review to replacement bids](IDAHO_BRIDGER.md#what-would-change-the-priority). Otherwise check whether the next avoidable fuel commitment comes before the operating budget review. Check [Indiana’s February 2 meeting](NIPSCO.md) for separate coal dates. Record a reply, a revised model, a binding decision, delivered power and measured emissions as different outcomes. The [EPA data note](EGRID_NOTE.md) is lower urgency. Match output and emissions periods before using a plant rate in any filing.
