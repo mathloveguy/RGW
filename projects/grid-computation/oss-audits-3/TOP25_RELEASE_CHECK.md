@@ -14,7 +14,7 @@ Each package was installed from PyPI into a clean Python 3.12 environment. On 21
 |---|---|---|---|
 | OSCM-01 | openscm-units 0.6.3 (17 Oct 2024) | Unchanged | 236 conversions silently give NaN CO₂e; the GWP tables hold 268 NaN cells. |
 | PVDEG-01 | pvdeg 0.7.6 (17 Nov 2026) | Unchanged | Degradation at 25 °C is 1.961e-96 times the kelvin Arrhenius value. It is 0 at 0 °C and inf at −5 °C. |
-| HOPP-01 | hopp 3.4.2 (9 Feb 2026) | Unchanged | A clamped state of charge breaks `soc_inventory` by 0.3752. With a 2 h step after a 0.5 h step, `soc[1]` is 0.617263 against 0.9. See the repro note. |
+| HOPP-01 | hopp 3.4.2 (9 Feb 2026) | Unchanged | A clamped state of charge breaks `soc_inventory` by 0.3752. With a 2 h step after a 0.5 h step, `soc[1]` is 0.617263 against 0.9. See the repro note below. |
 | DEMAND-02 | oemof.demand 0.2.3a3 (20 Oct 2026; only pre-releases exist) | Path argument pointing nowhere, so the installed package loads | At 15-minute resolution the day-6 weighted temperature ranges from 5.33 to 10.0 °C, against a constant 5.33 °C. Day-6 heat demand is 709.93 kWh against 970.37 kWh at 1 h (−26.8%). |
 | OEMOF-03 | oemof.solph 0.6.7 (20 Nov 2026) | Unchanged | Same storage, same data: `GenericStorage` gives 0.460800, `GenericInvestmentStorage` 0.262144 (−43.11%). |
 | OEMOF-07 | oemof.solph 0.6.7 | Unchanged | The TSAM-weighted emission total is 120.00 against a limit of 40.00 (3.00×). |
@@ -48,7 +48,7 @@ Every one of the 21 gives a wrong value without an error on at least one input. 
 ## What changes for reporting
 
 - **PP-09.** Report it as a regression on `develop` to fix before the next release, not as a release bug. The release ships the fix, so the "100×" figures describe development code only. Release 3.3.3, from before the fix, shows the original bug: NaN from `rundcpp` and 100.1× from `runpp`.
-- **HOPP-01 repro script.** The first assertion runs only after the second scenario has replaced the state it tests, so it passes even when the bug is present. Both behaviours still show in the printed output. 0.617263 is 0.5 + 0.5 h × 93.81% × 2.5 MW / 10 MWh, so the first step's 0.5 h was used for the 2 h step; the release's `update_soc` reads `time_duration[0]`. With 2 h the state of charge would reach the 0.9 cap. The assertion should be moved before the second scenario before the script is shared.
+- **HOPP-01 repro script (fixed 21 December 2026).** Its first assertion ran only after the second scenario had replaced the state it tests, so it passed even with the bug present. 0.617263 is 0.5 + 0.5 h × 93.81% × 2.5 MW / 10 MWh, so the first step's 0.5 h was used for the 2 h step; the release's `update_soc` reads `time_duration[0]`. With 2 h the state of charge would reach the 0.9 cap. The script now stores `soc[1]` before the second scenario and asserts on it. It fails on the release at that check and passes on the fixed copy below. The results table above was produced before this change.
 - **FOXES-02** holds two claims: the missing factor of 2 on β in x0 and the deflection default β. FLORIS 4.7 implements the same Bastankhah–Porté-Agel model with `2 * beta` and β = 0.077 in both its velocity and deflection models. This independent implementation agrees with the audit.
 
 **Premise checks.** Where the release can judge itself, it agrees with the audit:
@@ -69,7 +69,7 @@ Each audit patch was also tried on a copy of the installed release. [`top25_patc
   - OCHRE-03: the release uses different quotes.
   - PP-05: the release formats the tuple on fewer lines.
   - PANDAPIPES-03: the release has no normal compressibility, so its port keeps `NORMAL_TEMPERATURE` alone. With the fix, case 1 matches to 0.0000% and case 2 runs without `IndexError`.
-- **HOPP-01's first scenario is fixed as well.** Its assertion cannot show this (see above), but the printed `soc[1]` becomes 0.900000.
+- **HOPP-01's first scenario is fixed as well.** `soc[1]` becomes 0.900000, and the corrected script passes.
 
 This shows each fix removes the behaviour its own repro tests on released code. It is not a regression test of the rest of each package.
 

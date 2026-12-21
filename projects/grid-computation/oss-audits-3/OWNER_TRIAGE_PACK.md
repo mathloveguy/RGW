@@ -11,7 +11,7 @@
 
 ## Quick Index (25 Permissive Bugs, 19 Repositories)
 
-> **Release check, 21 December 2026.** 21 of the 22 cases not already checked reproduce on the current PyPI release; PP-08, FLORIS-01 and FLORIS-02 were checked earlier. PP-09 does not reproduce: pandapower 3.5.6 already ships the fix, so report it as a `develop` regression. The HOPP-01 script's first assertion runs on the wrong state and should be moved before it is shared. Applied to the releases (three by hand-ported equivalent edits), all 21 fixes make their repros pass. See [`TOP25_RELEASE_CHECK.md`](TOP25_RELEASE_CHECK.md).
+> **Release check, 21 December 2026.** 21 of the 22 cases not already checked reproduce on the current PyPI release; PP-08, FLORIS-01 and FLORIS-02 were checked earlier. PP-09 does not reproduce: pandapower 3.5.6 already ships the fix, so report it as a `develop` regression. The HOPP-01 script's first assertion ran on the wrong state; it was corrected on 21 December 2026. Applied to the releases (three by hand-ported equivalent edits), all 21 fixes make their repros pass. See [`TOP25_RELEASE_CHECK.md`](TOP25_RELEASE_CHECK.md).
 
 | # | ID | Repo | Target Branch (Pinned SHA) | License | Policy / Template Gate | Benchmarked Impact Headline |
 | ---: | --- | --- | --- | --- | --- | --- |
