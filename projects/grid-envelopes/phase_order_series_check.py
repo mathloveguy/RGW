@@ -6,7 +6,10 @@ and Lemma 2, and the weighted sums of REDUCED_NEUTRAL.md Theorem 1' and
 Lemma 2'. It was written from the equations in PHASE_ORDER.md sections 1-3,
 not from phase_order.py or reduced_neutral.py. Part 2 rechecks, in exact
 rationals, the root-location bounds that let Theorem 1 identify the physical
-root with the holomorphic fixed point. Standard library only, under 1 s.
+root with the holomorphic fixed point. Part 3 recomputes SIGNED_NEUTRAL.md
+section 2 (signed vertex t = tau (1, -1, -1), through tau^15): c_3, c_5, the
+C_n table, and section 3's polydisc and epsilon_7(q). Standard library only,
+about 2 s.
 
 Complexified model, real hat power t:
     y_i  = 1 + c ubar_i + zeta e_i t / y*_i,   c  = zeta beta S,   S  = sum_j e_j t u_j / y*_j
@@ -120,16 +123,16 @@ def solve_vertex(e, czeta=True):
         Sk, Ssk = {}, {}
         for j in range(n):
             if e[j]:
-                Sk = padd(Sk, pscale(v[j][k - 1], U[j]))
-                Ssk = padd(Ssk, pscale(vs[j][k - 1], UBAR[j]))
+                Sk = padd(Sk, pscale(v[j][k - 1], zmul((e[j], 0), U[j])))
+                Ssk = padd(Ssk, pscale(vs[j][k - 1], zmul((e[j], 0), UBAR[j])))
         ck = pscale(Sk, ONE, (1, 1, 0) if czeta else (0, 1, 0))
         csk = pscale(Ssk, ONE, (-1, 0, 1) if czeta else (0, 0, 1))
         for i in range(n):
             yk = pscale(ck, UBAR[i])
             ysk = pscale(csk, U[i])
             if e[i]:
-                yk = padd(yk, pscale(v[i][k - 1], ONE, ZETA))
-                ysk = padd(ysk, pscale(vs[i][k - 1], ONE, ZINV))
+                yk = padd(yk, pscale(v[i][k - 1], (e[i], 0), ZETA))
+                ysk = padd(ysk, pscale(vs[i][k - 1], (e[i], 0), ZINV))
             y[i][k] = yk
             ys[i][k] = ysk
         for i in range(n):
@@ -185,6 +188,7 @@ def evaluate(Pk, zeta, beta):
     return tot
 
 def main():
+    global ORDER
     t0 = time.time()
     checks = []
     def check(name, ok, detail=""):
@@ -322,6 +326,59 @@ def main():
     check("REDUCED_NEUTRAL Prop. 1: acceptable roots within 0.1218; one root there",
           accR <= F(1218, 10000) and p2 <= accR and l2 < 1,
           f"radius {float(accR):.5f}, phi {float(p2):.5f}, Lipschitz {float(l2):.4f}")
+
+    # Part 3: SIGNED_NEUTRAL section 2. D_2(tau) = Phi(tau) - Phi(-tau), Phi = w w*.
+    ORDER = 15
+    Phi, _, _ = solve_vertex((1, -1, -1))
+    c = [padd(Phi[k], {m: ((-1) ** k * p, (-1) ** k * qq) for m, (p, qq) in Phi[k].items()}, -1)
+         for k in range(ORDER + 1)]
+    check("SN: c_n rational, zero for even n, degree >= 1 in (beta, beta~) through tau^15",
+          all(qq == 0 for Pk in c for (p, qq) in Pk.values()) and all(not c[k] for k in range(0, 16, 2))
+          and all(b + cc >= 1 for Pk in c for (a, b, cc) in Pk))
+    G, Gb, Z, Zb, g2 = (1, 1, 0), (-1, 0, 1), (1, 0, 0), (-1, 0, 0), (0, 1, 1)
+    def mono(*ks):
+        return tuple(sum(k[i] for k in ks) for i in range(3))
+    def poly(*terms):
+        R = {}
+        for coef, key in terms:
+            R = padd(R, {key: (coef, 0)})
+        return R
+    check("SN: c_3 = 8 (gamma + conj gamma)", c[3] == poly((8, G), (8, Gb)))
+    c5 = poly((8, G), (8, Gb), (-24, mono(Zb, G, G)), (-24, mono(Z, Gb, Gb)),
+              (-16, mono(Zb, Zb, G)), (-16, mono(Z, Z, Gb)), (24, mono(Z, Z, G)), (24, mono(Zb, Zb, Gb)),
+              (-48, mono(g2, Z)), (-48, mono(g2, Zb)), (-96, mono(g2, G)), (-96, mono(g2, Gb)),
+              (-64, mono(G, G, G)), (-64, mono(Gb, Gb, Gb)))
+    check("SN: c_5 equals the stated closed form (polynomial identity)", c[5] == c5)
+    def Cn(Pk, rho):
+        return sum((abs(p) + abs(qq)) * rho ** (b + cc - 1) for (a, b, cc), (p, qq) in Pk.items())
+    table = {F(1): [16, 560, 35744, 2560016, 193144640, 15207519488, 1237820834432],
+             F(3, 2): [16, 1032, 95312, 11448480, 1441232322, 192673390340, 26614397817469],
+             F(2): [16, 1664, 205664, 38402912, 7209001376, 1470480830816, 307982551515680]}
+    ok, worst = True, ""
+    exact = {}
+    for rho, row in table.items():
+        vals = [Cn(c[n], rho) for n in (3, 5, 7, 9, 11, 13, 15)]
+        exact[rho] = vals
+        for n, v, stated in zip((3, 5, 7, 9, 11, 13, 15), vals, row):
+            # stated values are exact or rounded up (rho = 3/2)
+            if not (stated >= v and stated - v < 1):
+                ok, worst = False, f"rho={rho} C_{n}: computed {v}, stated {stated}"
+    check("SN: C_3..C_15 table (exact, or rounded up within 1)", ok, worst)
+    R, qS = F(46, 100), F(145, 10000)
+    Tv = {F(1): F(62, 1000), F(3, 2): F(45, 1000), F(2): F(353, 10000)}
+    stated_eps = {F(1): F(1003, 10 ** 7), F(3, 2): F(2757, 10 ** 7), F(2): F(7635, 10 ** 7)}
+    for rho in table:
+        T = Tv[rho]
+        img, lip = (1 + 3 * rho) * T / (1 - R), (1 + 3 * rho) * T / (1 - R) ** 2
+        Mw = T * (2 + 3 * R / (1 - R))
+        x = qS / T
+        tail = (2 * Mw ** 2 / rho) * x ** 17 / (1 - x ** 2) / (16 * qS ** 3)
+        eps = sum(cn * qS ** n for cn, n in zip(exact[rho][2:], (7, 9, 11, 13, 15))) / (16 * qS ** 3) + tail
+        check(f"SN rho={rho}: polydisc image < R, Lipschitz < 0.86, epsilon_7(q) rounds to stated",
+              img < R and lip < F(86, 100) and abs(eps - stated_eps[rho]) <= F(5, 10 ** 8),
+              f"image {float(img):.5f}, Lipschitz {float(lip):.5f}, eps7 {float(eps):.6e}"
+              f" (stated {float(stated_eps[rho]):.4e}, {'below' if stated_eps[rho] < eps else 'above'} exact),"
+              f" tail {float(tail):.3e}")
 
     print(f"{sum(checks)}/{len(checks)} checks pass in {time.time() - t0:.1f} s")
     return 0 if all(checks) else 1
