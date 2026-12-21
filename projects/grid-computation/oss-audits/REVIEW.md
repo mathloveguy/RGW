@@ -44,7 +44,7 @@
 
 21 December 2026 · The 16 stored patches were applied to copies of the installed releases with [`../oss-audits-3/top25_patch_check.py`](../oss-audits-3/top25_patch_check.py). The helper skips test hunks and converts CRLF files to LF first. Each release-check script was then run twice, on the release and with `PYTHONPATH` set to the copy. The scripts exit 0 when the release behaves as recorded, so a fix shows as exit 1 with the expected values.
 
-**Eleven reviewed fixes remove the recorded behaviour on the releases:**
+**Twelve reviewed fixes remove the recorded behaviour on the releases:**
 
 | Case | How the patch applied | Release → patched copy |
 |---|---|---|
@@ -59,13 +59,14 @@
 | PYPSA-03 | Offset | Transformer `sum(p0 + p1)`: 0 → 2.292947, equal to the solved loss |
 | PP-01 | Hand-ported to 3.5.6: the hunk's context differs only in the warning's formatting | IEEE 14 internal VMIN at generator buses: [1.05, 0.94, 0.96, 0.96] → [0.94, 1.05, 0.96, 0.96]; generator 1 solves at 1.05 pu instead of 1.02877 |
 | PP-03 | Hand-ported to 3.5.6: `3.` and `100.` in place of `3.0` and `100.0` | Three transformers solved together: 322.00%, 79.72% and 241.28% → 117.86%, 105.47% and 120.64%, matching separate runs (120.63% for the last); CIGRE MV `ValueError` → no error |
+| PP-02 | Hand-ported to 3.5.6 in `pd2ppc_zero.py` and `pf/runpp_3ph.py`: the release lacks type hints and uses %-formatting | Rebuilt feeder with unequal sequences: per-phase grid power at 10 MVA [143.639, 33.014, −62.479] kW → [94.469, 9.679, 9.681] kW, equal to the line's from-end power (largest gap 72.160 → 0.000 kW); likewise at 1,000 and 10,000 MVA |
 
 **Not tested.**
-- **Patches that fail on the releases.** PP-02 refactors the zero-sequence external-grid code and two of its three hunks fail in pandapower 3.5.6. PYPSA-01's target code differs in pypsa 1.4.0, which has no `cost_variables`. Neither was ported.
+- **PYPSA-01.** Its patch does not apply: pypsa 1.4.0 has no `cost_variables`, and its target code differs. It was not ported.
 - **PYPSA-02.** It targets `Store.cycles_max`, which the release lacks.
 - **ATLITE-01 and ATLITE-02.** Both patches apply, but no release check exercises either fix. ATLITE-01's check concerns dataset inputs only.
 
-The PP-01 and PP-03 ports are kept in the helper's `PORTS`. They were tested on pandapower 3.5.6 only, not on 3.3.3. A fix that makes its check pass is not shown to be complete or free of side effects. The bundled test suites were not run.
+The PP-01, PP-02 and PP-03 ports are kept in the helper's `PORTS`. They were tested on pandapower 3.5.6 only, not on 3.3.3. A fix that makes its check pass is not shown to be complete or free of side effects. The bundled test suites were not run.
 
 ## Original small checks
 

@@ -13,8 +13,8 @@ Hunks for test files are skipped, because the wheels ship no test suites.
 CRLF target files are converted to LF first. Three cases whose patches do not
 apply to the release (OCHRE-03, PP-05, PANDAPIPES-03) get the same edit as
 exact string replacements, listed in PORTS, as do batch 2's LINOPY-01 and
-LINOPY-02 (see ../oss-audits-2/REVIEW.md) and batch 1's PP-01 and PP-03
-(see ../oss-audits/REVIEW.md). Then run the case's repro (see
+LINOPY-02 (see ../oss-audits-2/REVIEW.md) and batch 1's PP-01, PP-02 and
+PP-03 (see ../oss-audits/REVIEW.md). A port may edit several files. Then run the case's repro (see
 top25_release_check.py for adapted copies) with PYTHONPATH=OUTDIR/CASE and
 expect exit 0.
 """
@@ -100,6 +100,39 @@ PORTS = {
     "pandapower_03_3ph_trafo_loading_power": ("pandapower/results_branch.py", [
         ('        ld_trafo = ld_trafo / net["trafo"]["sn_mva"].values[:, np.newaxis] * 3. * 100.\n',
          '        ld_trafo = ld_trafo / net["trafo"]["sn_mva"].values * 3. * 100.\n')]),
+    # PP-02 changes two files; the release lacks type hints and uses %-formatting.
+    "pandapower_02_3ph_zero_seq_ext_grid": [
+        ("pandapower/pd2ppc_zero.py", [
+            ('def _add_ext_grid_sc_impedance_zero(net, ppc):\n    mode = net["_options"]["mode"]\n',
+             'def _get_ext_grid_sc_admittance_zero(net, ppc):\n    mode = net["_options"]["mode"]\n'),
+            ("    eg = net[\"ext_grid\"][is_egs]\n    if len(eg) == 0:\n        return\n",
+             "    eg = net[\"ext_grid\"][is_egs]\n    if len(eg) == 0:\n"
+             "        return np.array([], dtype=np.int64), np.array([], dtype=float), np.array([], dtype=float)\n"),
+            ('    r_grid = rx * x_grid\n    eg["r"] = r_grid\n    eg["x"] = x_grid\n\n    # ext_grid zero sequence impedance\n',
+             "\n    # ext_grid zero sequence impedance\n"),
+            ("    buses, gs, bs = _sum_by_group(eg_buses_ppc, y0_grid.real, y0_grid.imag)\n"
+             '    ppc["bus"][buses, GS] = gs\n',
+             "    return _sum_by_group(eg_buses_ppc, y0_grid.real, y0_grid.imag)\n\n\n"
+             "def _add_ext_grid_sc_impedance_zero(net, ppc):\n"
+             "    buses, gs, bs = _get_ext_grid_sc_admittance_zero(net, ppc)\n"
+             "    if len(buses) == 0:\n        return\n"
+             '    ppc["bus"][buses, GS] = gs\n')]),
+        ("pandapower/pf/runpp_3ph.py", [
+            ("from pandapower.pd2ppc import _pd2ppc_recycle\n",
+             "from pandapower.pd2ppc import _pd2ppc_recycle\n"
+             "from pandapower.pd2ppc_zero import _get_ext_grid_sc_admittance_zero\n"),
+            ("    _, ppci0 = _pd2ppc_recycle(net, 0, recycle=recycle)\n",
+             "    _, ppci0 = _pd2ppc_recycle(net, 0, recycle=recycle)\n"
+             "    eg_buses_0, gs_eg0, bs_eg0 = _get_ext_grid_sc_admittance_zero(net, ppci0)\n"),
+            ('    ppci0["bus"][ref, GS] -= gs_eg\n    ppci0["bus"][ref, BS] -= bs_eg\n'
+             '    ppci2["bus"][ref, GS] -= gs_eg\n    ppci2["bus"][ref, BS] -= bs_eg\n',
+             '    ppci0["bus"][eg_buses_0, GS] -= gs_eg0\n    ppci0["bus"][eg_buses_0, BS] -= bs_eg0\n'
+             '    ppci2["bus"][eg_buses_0, GS] -= gs_eg\n    ppci2["bus"][eg_buses_0, BS] -= bs_eg\n'),
+            ('    ppci0["bus"][ref, GS] += gs_eg\n    ppci0["bus"][ref, BS] += bs_eg\n'
+             '    ppci2["bus"][ref, GS] += gs_eg\n    ppci2["bus"][ref, BS] += bs_eg\n',
+             '    ppci0["bus"][eg_buses_0, GS] += gs_eg0\n    ppci0["bus"][eg_buses_0, BS] += bs_eg0\n'
+             '    ppci2["bus"][eg_buses_0, GS] += gs_eg\n    ppci2["bus"][eg_buses_0, BS] += bs_eg\n')]),
+    ],
     # Batch 2 (oss-audits-2/patches). linopy 0.10.1 has no sparse CSRStore, so LINOPY-02
     # gets only the dense-mode edits.
     "linopy_01_dualize_scaling": ("linopy/dualization.py", [
@@ -146,14 +179,15 @@ def main(case, site_packages, outdir):
     for root in sorted({rel.split("/")[0] for rel, _, _ in blocks}):
         shutil.copytree(sp / INSTALLED.get(root, root), work / root)
     if case in PORTS:
-        rel, reps = PORTS[case]
-        f = work / rel
-        text = f.read_text()
-        for old, new in reps:
-            assert text.count(old) == 1, (case, old[:60])
-            text = text.replace(old, new)
-        f.write_text(text)
-        print(f"{case}: ported {len(reps)} replacement(s) into {rel}")
+        ports = PORTS[case] if isinstance(PORTS[case], list) else [PORTS[case]]
+        for rel, reps in ports:
+            f = work / rel
+            text = f.read_text()
+            for old, new in reps:
+                assert text.count(old) == 1, (case, old[:60])
+                text = text.replace(old, new)
+            f.write_text(text)
+            print(f"{case}: ported {len(reps)} replacement(s) into {rel}")
     else:
         for rel, block, strip in blocks:
             target = work / rel
