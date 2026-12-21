@@ -1,0 +1,13 @@
+observation_filter,prior_ids,days_after_2025,ids,ids_pending,source_days,source_days_pending,records,records_pending
+all,1036,0,265,14,1712,246,1877,271
+all,1036,30,270,9,1881,77,2067,81
+all,1036,60,274,5,1908,50,2096,52
+all,1036,90,274,5,1914,44,2103,45
+all,1036,180,276,3,1931,27,2121,27
+all,1036,snapshot,279,0,1958,0,2148,0
+now_flagged_notified,1036,0,246,5,1462,125,1603,144
+now_flagged_notified,1036,30,250,1,1583,4,1742,5
+now_flagged_notified,1036,60,251,0,1587,0,1747,0
+now_flagged_notified,1036,90,251,0,1587,0,1747,0
+now_flagged_notified,1036,180,251,0,1587,0,1747,0
+now_flagged_notified,1036,snapshot,251,0,1587,0,1747,0

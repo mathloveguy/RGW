@@ -1,0 +1,12 @@
+source_id,case_month,match,distance_m,before_clear_images,before_clear_days,before_positive_images,after_clear_images,after_clear_days,after_positive_images
+ARG_S_055,2023-03,no location,,,,,,,
+AZE_S_006,2024-10,unique,23,33,31,0,6,5,0
+AZE_S_007,2024-10,no location,,,,,,,
+DZA_S_012,2024-10,unique,8,99,90,99,28,24,0
+IRQ_S_033,2024-08,unique,3,7,7,0,0,0,0
+KAZ_S_007,2024-10,unique,59,31,28,8,10,9,0
+NGA_S_006,2024-07,no location,,,,,,,
+OMN_S_002,2024-01,unique,379,0,0,0,76,66,0
+TKM_S_080,2024-11,several sources,98,,,,,,
+TKM_S_081,2024-11,unique,25,94,86,6,6,5,0
+USA_S_202,2024-07,unique,59,2,2,0,13,12,0
