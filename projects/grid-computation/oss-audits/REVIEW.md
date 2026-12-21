@@ -64,7 +64,8 @@
 
 **Not tested.**
 - **PYPSA-02.** It targets `Store.cycles_max`, which the release lacks.
-- **ATLITE-01 and ATLITE-02.** Both patches apply, but no release check exercises either fix. ATLITE-01's check concerns dataset inputs only.
+
+**Atlite.** Both atlite patches apply unchanged to atlite 0.8.0. The earlier repro scripts import the installed package. With `--verify-fix` they exit 1 on the release and 0 on the patched copies: the enhanced Reindl model converts kelvin to °C, and all three tracking modes match the 3D solar geometry. ATLITE-01 stays on hold, because no registered dataset reaches the path.
 
 The four hand-ports (PP-01, PP-02, PP-03, PYPSA-01) are kept in the helper's `PORTS`. The pandapower ports were tested on 3.5.6 only, not on 3.3.3. A fix that makes its check pass is not shown to be complete or free of side effects. The bundled test suites were not run.
 
