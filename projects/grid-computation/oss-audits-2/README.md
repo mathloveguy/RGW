@@ -2,6 +2,8 @@
 
 Targeted code audits, self-contained reproductions, and minimal local fix patches for correctness bugs across five previously unexamined open-source energy optimization, thermal-system, solar-degradation, and wind-farm Python libraries.
 
+> **21 December 2026 update.** Read the [release check](REVIEW.md) before using these results. All 15 reproduce on the current PyPI releases, LINOPY-03 only under linopy's opt-in v1 semantics. Nine cases can silently change results; six are crashes or have narrow reach, including FLORIS-01. The severity labels below predate that check.
+
 > **Epistemic status & upstream policy**: These are **AI-authored local code audits** verified against pinned upstream commits and standalone reproducers in local virtualenvs. They are **not** independent maintainer reproductions, merged upstream fixes, or realized emissions reductions. No GitHub issues, comments, forks, or pull requests have been opened on any external repository. All `.patch` files and PR drafts (15 local drafts in gitignored `workspace/agy/energy-oss/pr_drafts/`) are strictly local proposals pending explicit owner authorization.
 
 ---
