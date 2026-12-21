@@ -11,6 +11,8 @@
 
 ## Quick Index (25 Permissive Bugs, 19 Repositories)
 
+> **Release check, 21 December 2026.** 21 of the 22 cases not already checked reproduce on the current PyPI release; PP-08, FLORIS-01 and FLORIS-02 were checked earlier. PP-09 does not reproduce: pandapower 3.5.6 already ships the fix, so report it as a `develop` regression. The HOPP-01 script's first assertion runs on the wrong state and should be moved before it is shared. See [`TOP25_RELEASE_CHECK.md`](TOP25_RELEASE_CHECK.md).
+
 | # | ID | Repo | Target Branch (Pinned SHA) | License | Policy / Template Gate | Benchmarked Impact Headline |
 | ---: | --- | --- | --- | --- | --- | --- |
 | 1 | `OSCM-01` | `openscm/openscm-units` | `main` (`c183647b`) | BSD-3-Clause | Changelog + `ruff`/`mypy` + 90% cov | `236 / 1,144` (`20.63%`) IPCC GWP cells silently convert to `NaN` CO₂e |
@@ -216,6 +218,7 @@
 - **Patch `sha256sum`**: `bf3fe123d682eb258f9fdef6ad2f47d19c479fc48d2fd9527ff8d959b131a7aa`
 - **Benchmarked impact**: `run_dc_pf.py:108,156-157` and `newtonpf.py:286,861` omit `baseMVA` scaling — `rundcpp` reports `100.0×` power / `10,000.0×` current; `runpp` reports `100.1×` power / `10,000×` loss.
 - **One-line repro**: `python3 projects/grid-computation/oss-audits-3/bonus-fixes/repros/PP-09_repro.py`
+- **Release check (21 Dec 2026)**: pandapower 3.5.6 (7 Oct 2026) contains all five conversions and passes the adapted repro; 3.3.3 fails. The regression is on `develop` only ([`TOP25_RELEASE_CHECK.md`](TOP25_RELEASE_CHECK.md)).
 - **Clean PR title**: `Restore missing baseMVA scaling in DC and AC power-flow routines`
 - **Clean PR summary**: Missing `baseMVA` scaling factors in `run_dc_pf.py` and `newtonpf.py` (a regression affecting behavior from PR `#3175`) inflate reported power flows by ~`100×` and losses/currents by `10,000×` at `sn_mva = 100`. This patch restores the `baseMVA` scaling in both solvers and adds regression tests verifying physical-unit agreement.
 
