@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""PP-01 (mask case), PP-02 and PP-03 against the released package (pandapower 3.3.3 from PyPI).
+"""PP-01 (mask case), PP-02 and PP-03 against the released package (pandapower 3.5.6 from PyPI; also 3.3.3).
 
 PP-01. IEEE 14-bus OPF with individual generator bounds: min_vm_pu
 [0.90, 1.05, 0.96, 0.96] and max_vm_pu [1.06, 1.10, 1.06, 1.06]. The upper
@@ -21,7 +21,8 @@ which has two transformers.
 
 Setup used on 21 December 2026 (Python 3.12):
     python3.12 -m venv venv && . venv/bin/activate && pip install pandapipes==0.18.0 numba
-(pandapipes 0.18.0 installs pandapower 3.3.3.) Run from this folder so the
+(pandapipes 0.18.0 installs pandapower 3.3.3.) The current release was checked
+the same way: pip install pandapower==3.5.6 numba. Run from this folder so the
 repro module imports.
 
 Exit status 0 when all three observations match the recorded release behaviour.
@@ -35,6 +36,10 @@ import pandapower as pp
 import pandapower.networks as pn
 from pandapower.pf.runpp_3ph import runpp_3ph
 from pandapower.pypower.idx_bus import VMIN
+try:
+    from pandapower import drop_trafos
+except ImportError:  # moved to the toolbox in later releases
+    from pandapower.toolbox import drop_trafos
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from repro_pandapower_03_3ph_trafo_loading_power import prepare_cigre_lv, prepare_cigre_mv  # noqa: E402
@@ -72,7 +77,7 @@ def loading_case():
     alone = []
     for keep in net.trafo.index:
         n1 = prepare_cigre_lv()
-        pp.drop_trafos(n1, [t for t in n1.trafo.index if t != keep])
+        drop_trafos(n1, [t for t in n1.trafo.index if t != keep])
         runpp_3ph(n1, trafo_loading="power")
         alone.append(float(n1.res_trafo_3ph.loading_percent.values[0]))
     try:
