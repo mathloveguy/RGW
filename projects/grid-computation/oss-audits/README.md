@@ -2,7 +2,7 @@
 
 Targeted code audits, self-contained reproductions, minimal fixes, and upstream regression tests for high-impact correctness bugs in widely used open-source power-system, solar, renewable-weather, district-heating, hydrogen-network, residential-electrification, and decarbonization planning tools.
 
-> **21 December 2026 update.** Read the [case review](REVIEW.md) before using these results. Twelve proposals warrant human review, three need more evidence and one combined proposal has been withdrawn. All twelve [persist in the current PyPI releases](REVIEW.md#checks-on-released-packages) (`release_check_*.py`). The PANDAPIPES-01 script below fails on pandapipes 0.18.0, which lacks `Fluid.get_normal_compressibility`; use the release check instead. The patches document local experiments. No external issue, comment or PR has been submitted for this batch.
+> **21 December 2026 update.** Read the [case review](REVIEW.md) before using these results. Thirteen proposals warrant human review, two need more evidence and one combined proposal has been withdrawn. All thirteen [persist in the current PyPI releases](REVIEW.md#checks-on-released-packages) (`release_check_*.py`). The PANDAPIPES-01 and PP-02 scripts below fail on the releases (pandapipes 0.18.0, pandapower 3.3.3), which lack development-branch APIs they call; use the release checks instead. The patches document local experiments. No external issue, comment or PR has been submitted for this batch.
 
 ---
 
