@@ -13,7 +13,8 @@ Hunks for test files are skipped, because the wheels ship no test suites.
 CRLF target files are converted to LF first. Three cases whose patches do not
 apply to the release (OCHRE-03, PP-05, PANDAPIPES-03) get the same edit as
 exact string replacements, listed in PORTS, as do batch 2's LINOPY-01 and
-LINOPY-02 (see ../oss-audits-2/REVIEW.md). Then run the case's repro (see
+LINOPY-02 (see ../oss-audits-2/REVIEW.md) and batch 1's PP-01 and PP-03
+(see ../oss-audits/REVIEW.md). Then run the case's repro (see
 top25_release_check.py for adapted copies) with PYTHONPATH=OUTDIR/CASE and
 expect exit 0.
 """
@@ -76,6 +77,29 @@ PORTS = {
          "normfactor_from = base_factor * t_from * fluid.get_compressibility(*args_from) / p_from"),
         ("normfactor_to = factor * fluid.get_compressibility(*args_to) / p_to",
          "normfactor_to = base_factor * t_to * fluid.get_compressibility(*args_to) / p_to")]),
+    # Batch 1 (oss-audits/patches), pandapower 3.5.6: the same edits; the release differs only in formatting.
+    "pandapower_01_opf_gen_vm_limits": ("pandapower/build_gen.py", [
+        ('        v_max_bound = ppc["bus"][gen_buses, VMAX] < net["gen"]["max_vm_pu"].values[gen_is]\n',
+         '        gen_max_vm = net["gen"]["max_vm_pu"].to_numpy(dtype=float, na_value=np.nan)[gen_is]\n'
+         '        v_max_bound = ppc["bus"][gen_buses, VMAX] < gen_max_vm\n'),
+        ('            # set only vm of gens which do not violate the limits\n'
+         '            ppc["bus"][gen_buses[~v_max_bound], VMAX] = net["gen"]["max_vm_pu"].values[gen_is][~v_max_bound]\n'
+         '        else:\n            # set vm of all gens\n'
+         '            ppc["bus"][gen_buses, VMAX] = net["gen"]["max_vm_pu"].values[gen_is]\n',
+         '        valid_max = ~np.isnan(gen_max_vm) & ~v_max_bound\n        if np.any(valid_max):\n'
+         '            np.fmin.at(ppc["bus"][:, VMAX], gen_buses[valid_max], gen_max_vm[valid_max])\n'),
+        ('        v_min_bound = net["gen"]["min_vm_pu"].values[gen_is] < ppc["bus"][gen_buses, VMIN]\n',
+         '        gen_min_vm = net["gen"]["min_vm_pu"].to_numpy(dtype=float, na_value=np.nan)[gen_is]\n'
+         '        v_min_bound = gen_min_vm < ppc["bus"][gen_buses, VMIN]\n'),
+        ('            # set only vm of gens which do not violate the limits\n'
+         '            ppc["bus"][gen_buses[~v_max_bound], VMIN] = net["gen"]["min_vm_pu"].values[gen_is][~v_min_bound]\n'
+         '        else:\n            # set vm of all gens\n'
+         '            ppc["bus"][gen_buses, VMIN] = net["gen"]["min_vm_pu"].values[gen_is]\n',
+         '        valid_min = ~np.isnan(gen_min_vm) & ~v_min_bound\n        if np.any(valid_min):\n'
+         '            np.fmax.at(ppc["bus"][:, VMIN], gen_buses[valid_min], gen_min_vm[valid_min])\n')]),
+    "pandapower_03_3ph_trafo_loading_power": ("pandapower/results_branch.py", [
+        ('        ld_trafo = ld_trafo / net["trafo"]["sn_mva"].values[:, np.newaxis] * 3. * 100.\n',
+         '        ld_trafo = ld_trafo / net["trafo"]["sn_mva"].values * 3. * 100.\n')]),
     # Batch 2 (oss-audits-2/patches). linopy 0.10.1 has no sparse CSRStore, so LINOPY-02
     # gets only the dense-mode edits.
     "linopy_01_dualize_scaling": ("linopy/dualization.py", [
