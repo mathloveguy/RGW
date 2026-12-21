@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
-"""Reproducible quantitative audit of the Tennessee Valley Authority (TVA) Final 2026 IRP
+"""Archived 17 December audit of preliminary and superseded TVA files.
+
+Use tva_final.py for current evidence. Revised battery and gas data and the
+unrounded metrics invalidate parts of the old comparison, including P95 ranks.
+This module retains the reader, older inputs and checks for reproducibility.
+
+Original scope: quantitative audit of the Tennessee Valley Authority (TVA) Final 2026 IRP
 and its linkage to the New Build Capacity 2032 EIS (FR Doc. 2026-25259).
 
 Primary public sources (all HTTP 200 direct downloads, verified 17 December 2026):
@@ -16,7 +22,7 @@ Primary public sources (all HTTP 200 direct downloads, verified 17 December 2026
   https://www.federalregister.gov/documents/full_text/xml/2026/12/11/2026-25259.xml
 
 Usage:
-  python3 -B projects/power-plans/tva_audit.py
+  python3 -B projects/power-plans/tva_audit.py --historical
   python3 -B projects/power-plans/tva_audit.py --verify-data /path/to/tva_downloads
 """
 
@@ -612,10 +618,16 @@ def verify_against_primary_data(data_dir: str) -> None:
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Audit TVA Final 2026 IRP & Todd County 2032 EIS linkage.")
+    ap = argparse.ArgumentParser(description="Reproduce the archived TVA audit. For current data use tva_final.py.")
+    ap.add_argument("--historical", action="store_true", help="Replay the superseded December 17 snapshot.")
     ap.add_argument("--verify-data", metavar="DIR", help="Directory containing downloaded TVA XLSX/PDF/XML primary files.")
     args = ap.parse_args()
 
+    if not (args.historical or args.verify_data):
+        from tva_final import main as current
+        current()
+        return 0
+    print("ARCHIVE ONLY. Superseded battery/gas data and invalid P95 inferences. See TVA_2026_IRP.md.")
     run_standalone_checks()
     if args.verify_data:
         verify_against_primary_data(args.verify_data)

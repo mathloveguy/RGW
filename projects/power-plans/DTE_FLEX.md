@@ -1,0 +1,47 @@
+# DTE U-22168 | What additional demand response could cover in 2033
+
+**Decision.** Before committing to the accelerated 1×1 combined-cycle unit, rerun the preliminary portfolio with verifiable evening flexibility and competitively priced firm service for the remaining requirement. Retain Monroe’s coal exit. The reviewed materials establish **no assured incremental firm MW** from extending expiring agreements or enrolling new customers.
+
+## Which MW enter a new test
+
+- [Google’s supply agreement with DTE](https://www.sec.gov/Archives/edgar/data/936340/000093634026000081/a20260331ex101.htm) §§1 and 5.6 defers interruption rights to the demand-response agreement, which takes precedence over ordinary rate-book terms subject to §1. The [October 1 MPSC order in U-22058](https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002YBPpnAAH#page=37), pp. 37–38, summarizes DTE’s evidence. The Rider 12 agreement runs June 1, 2027 through May 31, 2033. The firm service level is 65% of the committed ramp, or 650 MW at 1,000 MW. DTE estimates **about 250 MW** of response. An event baseline of 900 MW would give 250 MW, while 1,000 MW is a contract level, with no guarantee of that hourly draw. The order describes Rider 12 as a separate agreement outside the special-contract approval. Seek a voluntary extension, verified baselines, seasons, notice, duration, calls, tests and performance.
+- The [Clean Capacity Accelerator Agreement](https://www.sec.gov/Archives/edgar/data/28385/000093634026000081/a20260331ex102.htm) §7.1 and Exhibit A separately require electronic transfer of **300 MW of Zone 7 credits each MISO season** from June 1, 2028 through May 31, 2033. Identify whether the backing physical resource already runs in the regional simulation. A transfer alone provides no proof of incremental generation. The October 22 supplemental Manning testimony, PDF pp. 14–17, Tables 1–2, locks the plan through May 2033. Its joint extension to 2046 adds **566 MW summer accredited** in 2033 as printed, including credits. It leaves the near-term plant decisions in place by construction.
+- [A-2.2 p. 120](https://openmpsc.com/files/86/a00cs00002JuLXIAA3.pdf#page=120), lines 14 and 20, shows demand resources changing from 926/697/521/641 MW to 661/448/250/356 MW across planning years 2032–33 and 2033–34, in summer/fall/winter/spring order. Credit purchases separately drop from 300 to zero in all seasons. [Leuker pp. 575–581](https://openmpsc.com/files/e3/a00cs00002Jut14AAB.pdf#page=575) describes ordinary Rider 12 as June–August, with registration reforms ahead. Ask for a seasonal bridge separating Google, other programs and accreditation changes. The table alone cannot isolate Google’s physical availability.
+- [A-8 and A-8.1 pp. 236–237](https://openmpsc.com/files/af/a00cs00002JvQppAAF.pdf#page=236) already include **638 MW** of 2033 summer installed response. The components are 103 MW each of CoolCurrents and Smart Savers, 312 MW legacy and Rider 12, 20 MW new programs and a **100 MW procurement placeholder**. [Leuker Q78–79 p. 602](https://openmpsc.com/files/e3/a00cs00002Jut14AAB.pdf#page=602) reports zero bids in both prior solicitations. A-8.1 prints 114 MW of options. The rounded rows total 113 MW. Residential and business battery programs, 27 + 1 MW in 2033 and about 73 MW by 2046, are already in both portfolios per [Manning p. 270](https://openmpsc.com/files/e3/a00cs00002Jut14AAB.pdf#page=270) and [Leuker Q86 p. 606](https://openmpsc.com/files/e3/a00cs00002Jut14AAB.pdf#page=606). The remaining rows suggest **71 MW residential control and 14 MW commercial and industrial automatic response** worth testing. Count only new sites or incremental verified response beyond the baseline, including the placeholder. These 85 MW are potential before delivery risk and accreditation.
+
+## Why annual averages cannot size a replacement
+
+[PowerGEM A-6.1 pp. 213–221](https://openmpsc.com/files/af/a00cs00002JvQppAAF.pdf#page=213) uses hourly simulations, 44 weather years, five load errors and 120 outage draws. Tables 2-1 and 2-2 give these 2033 results.
+
+| Case | Loss-of-load days/year | Expected unserved MWh/year | Loss-of-load hours/year |
+|---|---:|---:|---:|
+| Preliminary | 0.20 | 141 | 0.34 |
+| Preliminary with 600 MW perfect capacity | 0.10 target | 60 | 0.16 |
+| Revised with accelerated unit | 0.09 | 53 | 0.14 |
+
+Figures 2-2 and 2-3 give 43.2 + 70.4 + 10.5 + 5.0 = 129.1 MWh and 17.7 + 27.4 + 2.8 + 1.3 = 49.2 MWh for hours ending 20–23 across all months. Those hours account for roughly **79.9 of 88 MWh** of expected improvement. July alone in hours ending 20 and 21 contributes 65% of preliminary annual risk by energy. The exhibits give no chronology of calls or rebound.
+
+For fixed hourly shortfalls, subtract a constant P MW whenever possible, stopping at zero. Then
+
+    P × remaining shortage hours ≤ reduction in unserved MWh ≤ P × initial shortage hours.
+
+Each still-short hour gets the full block. Every other initially short hour gets between zero and the full block. Take weighted expectations over the same draws. At exactly 250 MW, even universal delivery under fixed dispatch could save at most 85 MWh against the 88 MWh gap. Nearest rounding still gives 86.25 < 87. This bounds only a static intervention against the revised energy metric. It cannot decide the event-day criterion. In fact, using the reported 600 MW calibration gives 600 × 0.16 = 96 MWh as the static minimum, exceeding 141 − 60 = 81 MWh. Even nearest rounding yields 93 > 82. **The calibration cannot be reproduced by simple subtraction.** Request matched draws, dispatch, import allocation, storage state and any changes to event definitions.
+
+Two checks matter for any reproduction. [Brooks Q18 pp. 484–485](https://openmpsc.com/files/e3/a00cs00002Jut14AAB.pdf#page=484) requires at least one shortage hour per event-day. Table 2-1’s 2033 non-dispatch case gives 0.69 days and 0.17 hours, an impossible pairing under those definitions. Separately, [Manning Q135 p. 267](https://openmpsc.com/files/e3/a00cs00002Jut14AAB.pdf#page=267) describes 141 and 53 as hours. Brooks pp. 489 and 493 and PowerGEM report MWh. Seek a correction and raw event summaries. If using [Table 2-7 p. 224](https://openmpsc.com/files/af/a00cs00002JvQppAAF.pdf#page=224), clarify the six weather weights. The 0.305 summer subset result equals the sum of the displayed rows and exceeds their maximum 0.247, suggesting the rows may already be weighted contributions.
+
+**Requested comparison.** Hold load, coal exit, reliability draws and import limits fixed. Separate credit renewal with no new physical capacity, verified Google response, incremental customer programs, and procurement delivery at 0 versus 100 MW. Use real event limits, consecutive hot days, charging and rebound, attrition and off-site workload or backup-generation emissions. Price residual firm service against the accelerated unit and report all-year days, hours, MWh, customer costs and regional emissions. The filed scenario assumes no extension as of summer 2033. No new contract, replacement quantity or avoided emissions are demonstrated here.
+
+## A second comparison for the same reliability test
+
+[Manning Tables 5 and 11, pp. 219–220, 270–271](https://openmpsc.com/files/e3/a00cs00002Jut14AAB.pdf#page=219) distinguish three decisions. The REF26 starting mix is the baseline for the storage sensitivity. The preliminary proposed course of action is the baseline for the accelerated gas unit. The updated 2022 portfolio is the baseline for A-2.3. Keep the three comparisons separate.
+
+Removing the 1,700 MW storage constraint accelerated batteries and deferred the 2032 combined cycles to 2043 ([pp. 227–228](https://openmpsc.com/files/e3/a00cs00002Jut14AAB.pdf#page=227)). DTE prints a $2,324m present cost advantage against REF26_BASE and identifies more market reliance and unserved energy.
+
+| 2033 case | Loss-of-load days/year | Unserved MWh/year | Perfect MW to reach 0.1 days | MWh/year after calibration |
+|---|---:|---:|---:|---:|
+| REF26_BASE | 0.21 | 155 | 700 | 59 |
+| REF26_NO_BAT_CONST | 0.45 | 461 | 1,250 | 70 |
+
+Both starting cases fail. The difference in calibration is **550 MW**. Even after matching the event-day criterion, the storage sensitivity has 11 more expected unserved MWh per year. Source [PowerGEM Tables 2-1/2-2](https://openmpsc.com/files/af/a00cs00002JvQppAAF.pdf#page=218). For this pair the ordering would reverse if the net additional present cost of restoring comparable service in the storage case exceeded $2,324m relative to restoring the base. Include fuel, losses, transfers, response, differences in dispatch, revenue from surplus and any shortage costs already embedded in the model. The one-year calibration cannot price service over 20 years.
+
+For the accelerated-unit comparison, [Manning Q129 and Q135](https://openmpsc.com/files/e3/a00cs00002Jut14AAB.pdf#page=263) describes moving a unit forward from 2044 to 2033. Table 11 also changes the total combined-cycle additions from 2,694 to 2,061 MW, hydrogen turbines from 466 to 1,398 MW, and storage after 2033. Ask for a schedule by plant reconciling the 2,694 MW to the revised 687 MW building blocks, 2031 and 2032 commercial dates to January 2032 and 2033 model entries, and the service cost and emissions of changing only the earlier start. For the connection to the neighbor see [Michigan coordination](MICHIGAN_OVERLAP.md).

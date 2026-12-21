@@ -1,0 +1,60 @@
+# Idaho Power and PacifiCorp need a common coal schedule
+
+**20 December 2026 · [Idaho Power question](IDAHO_FEEDBACK.md) · [PacifiCorp question](PACIFICORP_FEEDBACK.md) · [Load flexibility](IDAHO_SHIFT.md)**
+
+Ask both owners to identify the first fuel or capital commitment that limits physical retirement of Jim Bridger 3 and 4. Include a retirement case that adds no gas beyond existing commitments. The old Idaho model puts a large CO₂ difference next to a small cost difference when the alternative is continued coal. That finding makes an updated comparison worth doing. It does not establish that converting the plant is the best climate investment.
+
+## One station, different operating assumptions
+
+[Idaho Power’s 2025 annual report](https://www.sec.gov/Archives/edgar/data/49648/000105787726000028/ida-20251231.htm) identifies its one-third share, PacifiCorp’s two-thirds share and operating role and the Bridger Coal Company supply term through 2027. Fuel beyond that date is possible. [PacifiCorp’s fuel testimony, p. 5](https://www.pacificpower.net/content/dam/pcorp/documents/en/pacificpower/rates-regulation/oregon/filings/docket-ue-469-advice-26-010/200_Direct_Testimony_and_Exhibits_of_Jayson_D_Branch.pdf#page=5) also lists December 2027. The [Idaho action plan](https://s26.q4cdn.com/720254477/files/doc_downloads/sustainability/2025-IRP-Final.pdf#page=155) calls for coordination.
+
+* [Idaho Power, 2025 plan pp. 49–50](https://s26.q4cdn.com/720254477/files/doc_downloads/sustainability/2025-IRP-Final.pdf#page=63) includes exit after 2029, conversion in 2030 with operation through 2045, or continued coal. Conversion replaces the 350 MW Idaho share of units 3–4.
+* [PacifiCorp, 2027 draft](BRIDGER.md) has continued coal through 2046 in Base MN. BDG Retire runs on coal through 2032. BDG GCV converts in 2031. [Base SC](BRIDGER_COST.md) gives PacifiCorp's 349 MW share of unit 3 at most seven months of gas operation in 2031.
+* [Idaho’s December 2026 draft, slide 6](https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/irp/2027/2027IRP_ModelingScenarios.pdf#page=6) lists coal, conversion and exit. Its exit language concerns ownership. A transfer could leave a boiler operating. Request plant-level generation, emissions and fuel obligations after any transfer, separately from the seller’s ledger.
+
+[A transfer test](BRIDGER_TRANSFER.md) gives the scale of possible omissions. Depending on the policy case, 230–318 GWh per year of additional coal outside the comparison, displacing supply at the first converted units’ observed rate, would erase the modeled CO₂ benefit of exit versus conversion. Count only incremental dispatch after removing overlaps.
+
+The owners can have different contract end dates and allocations. Reconcile the physical fuel, outages and closure for each unit before combining any results. Never add Idaho and PacifiCorp emissions differences or multiply Idaho’s by three.
+
+## What changed between the published 2025 portfolios?
+
+[Tables 10.1–2](https://s26.q4cdn.com/720254477/files/doc_downloads/sustainability/2025-IRP-Final.pdf#page=126) give portfolio net present cost. [Appendix C, pp. 85–86](https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Appendix%20C.pdf#page=93) gives metric tonnes. Compare only within the same load and policy assumptions. “With” and “without 111(d)” are study labels. PRB denotes Powder River Basin coal.
+
+| First case compared with second, 2026–45 | Added present cost | Lower portfolio CO₂ | Added new gas MW over 20 years, excluding conversions | $ per raw t | $ per discounted t |
+|---|---:|---:|---:|---:|---:|
+| Conversion vs PRB, without 111(d) | $98m | 19.250 Mt | 100 | 5.09 | 11.31 |
+| Same, +300 MW | $18m | 18.944 Mt | 100 | 0.95 | 2.08 |
+| Same, +500 MW | $84m | 20.107 Mt | 50 | 4.18 | 9.32 |
+| Exit vs conversion, with 111(d) | $472m | 1.970 Mt | 250 | 239.63 | 661.63 |
+| Exit vs conversion, without 111(d) | $527m | 2.726 Mt | 150 | 193.30 | 607.47 |
+
+For example, in the +300 MW pair, $12,035m − $12,017m buys a modeled difference of 75,547,428 − 56,603,521 = **18,943,907 tonnes**. Across the three PRB rows the premiums are 0.92%, 0.15% and 0.66%. Conversion has lower reported CO₂ every year from 2030 to 2045. These are alternative outcomes from reoptimizing the entire portfolio. New gas additions, batteries, efficiency, solar and other resources change too.
+
+Dividing cost by the undiscounted total describes a ratio. For an illustrative constant nominal value of avoided CO₂, discount each annual difference at 6.62% using year-end timing from 2026. Rounding of both cost totals to the nearest million alone gives $1.96–2.19 per discounted tonne for the +300 MW case. Model uncertainty is much larger. [Appendix C, PDF p. 111](https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Appendix%20C.pdf#page=111) ranks PRB first 36 times and gas 24 times in 60 stochastic runs without 111(d) at base load. Those counts do not give probabilities for the +300 MW case.
+
+**Hold the coal date fixed.** In the exit and conversion portfolios both Idaho coal entitlements end after 2029. Without 111(d), exit produces **0.246 Mt more through 2035**, then 2.972 Mt less in 2036–45. The CO₂ reduction is much smaller than for displacing continued coal. Even the [No New Gas case, PDF p. 76](https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Appendix%20C.pdf#page=76) retains the 350 MW conversion. Versus the preferred plan it removes 550 MW of new gas with a $1,097m premium and 12.774 Mt less CO₂, 11.925 Mt of that after 2035. It cannot answer the combined question of physical retirement and no additional gas.
+
+**Other effects matter.** In the three conversion versus PRB pairs reported SO₂ falls by 20,698–23,107 tonnes and NOₓ by 3,253–9,948 tonnes. For the two coal capture cases versus conversion, modeled CO₂ falls by 4.745–5.470 Mt but SO₂ rises by 28,130–28,280 tonnes and NOₓ by 8,857–9,195 tonnes. Check assumed controls and actual dispatch. These are portfolio totals. Request imports and exports, upstream methane, coal supply, captured and permanently stored mass and any sales to successors before claiming system-wide climate or health effects.
+
+## Rebuild the comparison for 2027
+
+1. **Replace the old load curves.** The 2025 sensitivities [ramped additional demand over several years](https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Appendix%20A.pdf#page=12). The [December forecast, slides 7–9 and 16–17](https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/irp/2027/2027IRP_LoadForecast.pdf#page=8) already reflects changing contract loads. At common years the 2030 median summer peak moves from 4,772 to about 5,210 MW, winter from 3,324 to about 3,830 MW. In 2032 the respective changes are about +500 and +510 MW. Do not stack the old additions onto the revised base or equate a peak with a sustained increment. Test a delayed large-customer ramp.
+2. **Use actual procurement status.** The 2025 PRB and conversion pairs include 450 MW of new gas by 2030. The [new procurement list, slide 4](https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/irp/2027/2027IRP_RFPupdate.pdf#page=4) and [September 2026 quarterly filing](https://www.sec.gov/Archives/edgar/data/1057877/000105787726000137/ida-20260930.htm) list 167 MW at Bennett Mountain, 222 MW at South Hills and 430 MW at Peregrine in 2028–30. Idaho Power reports December 18 Idaho commission approvals at [South Hills](https://idahopower.com/about-us/energy/energy-sources/natural-gas/south-hills-gas-plant/) and [Peregrine](https://www.idahopower.com/about-us/energy/energy-sources/natural-gas/peregrine-energy-center/). [IPC-E-26-04](https://puc.idaho.gov/case/Details/7719) lists Order 37259. The full order could not be retrieved. Confirm amounts, conditions, costs, other approvals, cancellations and service dates. The difference of 819 − 450 = 369 MW cannot establish a 350 MW dependable replacement.
+3. **Reprice the clean option.** The two [Jackalope contracts totaling 600 MW were terminated](https://s26.q4cdn.com/720254477/files/doc_financials/2025/q3/IDA-9-30-25-10Q-FINAL-FILED.pdf#page=28). The old cases included that wind in 2027. For Bluebird's 200 MW solar and 100 MW battery, the [commission order, p. 4](https://puc.idaho.gov/Fileroom/PublicFiles/ELEC/IPC/IPCE2620/OrdNotc/20261123Final_Order_No_37238.pdf#page=4) describes estimated deficit relief of 27 MW in 2028, 45 in 2029 and 70 in 2030. The [2032 solicitation](https://www.idahopower.com/about-us/working-with-us/request-for-resources/#rfps-2032-rfp) seeks at least 200 MW of equivalent perfect capacity in total across 2031–32. Show which bids can actually deliver before summer 2031, include any interim service and test [two groups of flexible loads](IDAHO_CLOCK.md) without duplicating demand response.
+4. **Match reliability.** Compare continuing coal, conversion, physical retirement and ownership transfer on January 1 of 2030, 2031 and 2033. Protect the same winter and summer reliability and ramping needs. Include the [conversion outage, reservation and fuel tests](BRIDGER_BID.md). Reconcile both owners’ costs, treatment of retirements and remaining assets after the modeled period.
+
+## What would change the priority?
+
+Start with the next released unit schedule. Match by physical unit, date and hour across both owners. Keep separate columns for plant output, each entitlement and third-party sales. Count plant output once. Check that the two owners agree on the fuel, outage months, remaining mine commitments and who controls dispatch. If both show a binding termination of coal use, shift the investigation to replacement bids and any risk of delay.
+
+Compare three offers on the same high-risk hours. Price the least-cost remedy for any shortfall in each. If a retirement package can cover those hours, compare its total customer cost and cumulative regional emissions with conversion, including purchases. If it cannot, identify the exact dates, locations, MW and MWh still missing and check the public offers for the cost of that service. Do not credit an ownership transfer with reductions until physical dispatch and the successor’s supply are accounted for.
+
+For the original +300 MW comparison, an $18 million relative revision alone would erase the present cost difference. If updated costs change the ordering, replace the old ratio. If reported emissions exclude significant trades or transfers, withhold a climate ranking until the omitted terms are bounded.
+
+## Reproduction
+
+Run `python3 -B idaho_bridger.py` with [the extracted table](idaho_bridger.csv). For the 13 main cases, eight validation cases and Load Shift, the script matches costs, annual selections and emissions to the 2025 report and Appendix C. It uses separate column maps for the main and large-load tables, including the different positions of Exit and PRB. It checks repeated columns and rounded totals. To regenerate, download the linked plan as `IPC25.pdf` and Appendix C as `IPC25AppC.pdf` and supply `--source /path/to/files --save /tmp/idaho`. Use Python 3 and Poppler. File hashes are pinned.
+
+For the revised load forecast run `python3 idaho_forecast.py LoadForecast.pdf` with Pillow and Poppler on the linked December file (SHA-256 `f57619c0cfa113be652249f32506414d4d2365a98ed1c7dd0830690c1770210b`). The old curve read from the same charts matches 14 earlier values within 11 MW. Allow tens of MW for reading uncertainty alone. Compare with [Table 8.2](https://s26.q4cdn.com/720254477/files/doc_downloads/sustainability/2025-IRP-Final.pdf#page=103) and [monthly peaks in Appendix C](https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Appendix%20C.pdf#page=17). The chart endpoint labels refer to different years, 2045 and 2047.
+
+These are AI checks of published model outputs and planning inputs. No independent expert review, utility decision change or measured emissions benefit is established.

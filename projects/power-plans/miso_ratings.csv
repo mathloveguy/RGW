@@ -1,0 +1,8 @@
+plant_id,plant,county,unit,node,eqr,nameplate_mw,summer_mw,winter_mw
+997,Michigan City,LaPorte,12,NIPS.MICHCP12,NIPS.MICHCP12,540,455,455
+1012,F B Culley,Warrick,2,SIGE.CULGN2,SIGE.CULGN2,103.7,90,90
+1710,J H Campbell,Ottawa,1,,,265.2,260,260
+1710,J H Campbell,Ottawa,2,,,378.8,279.8,280
+1710,J H Campbell,Ottawa,3,,,916.8,790.7,789.3
+6085,R M Schahfer,Jasper,17,NIPS.SCHAHP17,NIPS.SCHAHP17,423.5,361,361
+6085,R M Schahfer,Jasper,18,NIPS.SCHAHP18,NIPS.SCHAHP18,423.5,361,361

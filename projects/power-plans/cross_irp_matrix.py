@@ -50,14 +50,14 @@ IRPS = [
         "docket": "FR Doc. 2026-25259 (EIS scoping)",
         "key_date": "2027-01-29 (scoping)",
         "native_co2": "short t",
-        "gas_skew_b": (44.9, 23.6),
+        "gas_skew_b": (44.898155, 23.594163),
         "gas_skew_ratio": 1.90,
         "co2_price": "Scen 3 only $50.60->$96.18/short t (2032+)",
-        "co2_price_2046_metric": 96.18 / SHORT_TO_METRIC,  # Scen 3 Carbon Legislation
+        "co2_price_2046_metric": 89.86 / SHORT_TO_METRIC,  # W1 Scenario 3, V15 (2046)
         "ll_delta": "-2.30 GW net 2040 gas (-$8.1B Low Growth); 26.23 GW w/ Supercharged",
-        "abate_label": "1C vs 1A P95 tail (2026-50)",
-        "abate_raw_short": 21.8,
-        "abate_raw_metric": 24.0,
+        "abate_label": "1C vs 1A PVRR (2026-50), higher tail unserved ratio",
+        "abate_raw_short": 57.80,
+        "abate_raw_metric": 63.71,
         "abate_pv_metric": None,
         "discount": "7.00%",
     },
@@ -114,16 +114,16 @@ IRPS = [
         "docket": "MPSC U-22168 (w/ U-22057)",
         "key_date": "2027-02-04 (testimony)",
         "native_co2": "tons (unspec.)",
-        "gas_skew_b": None,  # A-2.3/A-2.4/A-3/A-10/A-15 public on MPSC SPA, not retrieved; A-16.2/16.3 CCS NDA
+        "gas_skew_b": None,  # No matched high/low fuel pair in this audit
         "gas_skew_ratio": None,
-        "co2_price": "Not in retrieved filings (A-3/A-15 SPA-unindexed; MI 2035/2040 CES)",
+        "co2_price": "No CO2 adder (Manning A73). Capture assumed from 2035",
         "co2_price_2046_metric": None,
-        "ll_delta": "2.4 GW OACS+Google; Google ZRC/R12 ext cuts H2 CT -83.3% (-1,165 MW)",
-        "abate_label": "n/a (A-2.3/A-2.4 SPA-unindexed; $6,530M/$6,551.3M=99.7% gas)",
+        "ll_delta": "-$10.190bn PV without OACS+Google and linked resources. Extension cuts H2 CTs 83.3%",
+        "abate_label": "No common dispatch shown for A-2.3 and MIRPP A-15",
         "abate_raw_short": None,
         "abate_raw_metric": None,
         "abate_pv_metric": None,
-        "discount": "n/a",
+        "discount": "7.00% pre-tax, t=0 in 2027",
     },
 ]
 
@@ -176,7 +176,7 @@ def verify_and_print() -> None:
     # Summary checks
     ratios = [r["gas_skew_ratio"] for r in IRPS if r["gas_skew_ratio"] is not None]
     raw_sel = [r["abate_raw_metric"] for r in IRPS if r["utility"] in ("PacifiCorp", "TVA", "APS", "Ameren Missouri")]
-    print(f"\nChecks PASS ({len(IRPS)} IRPs): gas-skew range {min(ratios):.2f}:1 to {max(ratios):.2f}:1 (n={len(ratios)}); selected coal-exit/tail raw abatement ${min(raw_sel):.2f}-${max(raw_sel):.2f}/metric tCO2 (n={len(raw_sel)}; mixes Total PVRR, P95 tail, and int-rounded CO2).")
+    print(f"\nChecks PASS ({len(IRPS)} IRPs). Gas-skew range {min(ratios):.2f}:1 to {max(ratios):.2f}:1 (n={len(ratios)}). Selected modeled portfolio ratios ${min(raw_sel):.2f}-${max(raw_sel):.2f}/metric tCO2 (n={len(raw_sel)}, different cost bases, reliability and rounding).")
 
 
 if __name__ == "__main__":

@@ -9,7 +9,7 @@ Primary sources:
   85fc630b0d6ac66a917e5c426bc559846425f888aebdcec8ca7327120e3348de
   https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2027-irp/2027_IRP_Volume_III_Draft.pdf
 - 2027 IRP Draft Workpapers.zip (uploaded 15 Dec 2026; 585,999,876 bytes,
-  286 XLSB files; 60 official Phase III ST Cost Summaries across 12 portfolios
+  286 entries including three directories, 283 XLSB files; 60 official Phase III ST Cost Summaries across 12 portfolios
   x 5 price-policy dispatches, plus Phase I P0-P4 runs; Last-Modified varies
   by CDN origin mirror on 15 Dec 2026, e.g. 00:05:48 / 05:43:11 GMT):
   https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2027-irp/studies-support/2027%20IRP%20Draft%20Workpapers.zip
@@ -278,24 +278,26 @@ def parse_xlsb(path):
         return out
 
 
+ST_PATTERNS = {
+    "Base MN":          "PhaseIII.PRM.2606MN.{S}.341163",
+    "Base MM-CA":       ("PhaseIII.PRM.2606MM.MN.348921", "PhaseIII.PRM.2606MM.{S}.348291"),
+    "Base LN":          "PhaseIII.PRM.2606LN.{S}.343509",
+    "No New Gas":       "PhaseIII.NNG.2606MN.{S}.343413",
+    "BDG Retire":       "PhaseIII-BDGRetire.PRM.2606MN.{S}.342792",
+    "BDG GCV":          "PhaseIII.BDGGCV.2606MN.{S}.343417",
+    "Base SC":          "PhaseIII.PRM.2606SC.{S}.342767",
+    "No Future Tech":   "PhaseIII.NFT.2606MN.{S}.343414",
+    "Base HH":          "PhaseIII.PRM.2606HH.{S}.342345",
+    "No KU1":           "PhaseIII.NoKU1.2606MN.{S}.345582",
+    "MN Hunter Retire": "PhaseIII-HTRRetire.PRM.2606MN.{S}.343510",
+    "No WA Sale":       "PhaseIII.NoSale.2606MN.{S}.341843",
+}
+
+
 def verify_against_xlsb(st_dir, phase1_dir=None):
     """Verify every embedded Phase III (and optional Phase I) value against raw XLSB files."""
-    patterns = {
-        "Base MN":          "PhaseIII.PRM.2606MN.{S}.341163",
-        "Base MM-CA":       ("PhaseIII.PRM.2606MM.MN.348921", "PhaseIII.PRM.2606MM.{S}.348291"),
-        "Base LN":          "PhaseIII.PRM.2606LN.{S}.343509",
-        "No New Gas":       "PhaseIII.NNG.2606MN.{S}.343413",
-        "BDG Retire":       "PhaseIII-BDGRetire.PRM.2606MN.{S}.342792",
-        "BDG GCV":          "PhaseIII.BDGGCV.2606MN.{S}.343417",
-        "Base SC":          "PhaseIII.PRM.2606SC.{S}.342767",
-        "No Future Tech":   "PhaseIII.NFT.2606MN.{S}.343414",
-        "Base HH":          "PhaseIII.PRM.2606HH.{S}.342345",
-        "No KU1":           "PhaseIII.NoKU1.2606MN.{S}.345582",
-        "MN Hunter Retire": "PhaseIII-HTRRetire.PRM.2606MN.{S}.343510",
-        "No WA Sale":       "PhaseIII.NoSale.2606MN.{S}.341843",
-    }
     checked = 0
-    for port, pat in patterns.items():
+    for port, pat in ST_PATTERNS.items():
         for sc in SCENARIOS:
             pstr = (pat[0] if sc == "MN" else pat[1].format(S=sc)) if isinstance(pat, tuple) else pat.format(S=sc)
             hits = glob.glob(os.path.join(st_dir, f"*{pstr}*.xlsb"))

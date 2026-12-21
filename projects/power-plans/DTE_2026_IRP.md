@@ -1,5 +1,7 @@
 # DTE Electric 2026 IRP, Clean Energy Plan & CON Filing — Quantitative Audit
 
+**20 December 2026 update.** [January 7 hearing draft](DTE_COMMENT.md) · [Revised public exhibits and capture economics](DTE_CAPTURE.md) · [2033 reliability](DTE_FLEX.md) · [Customer rate reconciliation](DTE_RATES.md). The original application checks below cover eight PDFs. The new calculations also use U-22168 filings 0008, 0013, 0015 and 0096 and U-22057 filing 0001.
+
 *All figures below are AI checks of DTE Electric's public Michigan Public Service Commission (MPSC) filings; they do not represent independent expert engineering review, regulatory rulings, utility commitments, or avoided emissions.*
 
 ## Primary Sources & Active 2027 Regulatory Window
@@ -31,7 +33,7 @@
 
   *(Also inspected `session3_deck.pdf`, 19 pp., `998,294 B`, `505e061e6acf0cfbc80622492ac2f2e778b005b9018a547ca1f7265af14eee97` — [DTE Session 3 Deck](https://www.dteenergy.com/content/dam/dteenergy/deg/website/common/about-us/company-information/integrated-resource-plan/Final-Session-3-Presenta-1.pdf), `3 Nov 2025`: outreach background & technical workshop dates only; no NPVRR/fuel/carbon data.)*
 
-- **Disclosure / Data Scope:** None of the eight retrieved public PDFs prints DTE's total 20-year NPVRR dollar amount, discount rate, natural-gas price deck, carbon-price assumptions, or numeric PVRR/MW deltas for removing Google and OACS loads. Per `exhibit_list.pdf` (`22 Oct 2026`), those exhibits (`IRP A-2.3, A-2.4, A-3, A-10..10.2, A-15, A-18.1, REP A-26`) are **publicly listed** but not indexed by public web search engines, and MPSC E-Dockets (`https://mi-psc.my.site.com/s/`) is a dynamic Salesforce LWC single-page app without static HTML filing links (undocumented RPC endpoints were **not** queried or bypassed); a browser session on MPSC E-Dockets is required to retrieve them. Separately, **15 `IRP` exhibit rows** (incl. `A-16.2/A-16.3` Carbon Capture pre-FEED & BoP costs and `A-4.14..4.17/A-4.20`) are filed **under seal (`NDA`)**. All `U-22168` emissions figures below retain DTE's printed label (`tons`, unspecified short vs. metric).
+- **Scope of the eight originals.** [Later retrieval](DTE_CAPTURE.md#reproduction-and-scope) resolves the cost differences, discount rate, CO₂ price assumption and revised fleet totals. Components in sealed exhibits remain unresolved. All U-22168 emissions figures retain DTE's label of tons.
 - **Reproduce:** Run `python3 -B projects/power-plans/dte_audit.py` (stdlib only), or add `--verify-pdf-dir workspace/agy/power-plans/dte_2026 --verify-u22168-dir workspace/agy/swarm_power_plans/dte_u22168` to verify SHA-256 hashes, page counts, exact exhibit counts, and source strings across all eight cited PDFs.
 
 ---
@@ -48,7 +50,7 @@ DTE completes its **coal exit in 2032** by retiring Monroe Power Plant Units 3 &
 | **CoolCurrents DR program** (`2028–2030`, `Application ¶42` exact; Exec Summary rounds `$21M`) | *n/a* | $21.3 | 0.3% | *n/a* |
 | **Total itemized capital requests** *(excl. confidential 20-yr Solar PPA — price & counterparty redacted)* | **2,238** | **$6,551.3** | **100.0%** | *gas = `99.7%`* |
 
-- **Gas-heavy pre-approval & unpriced 2035 CCS:** Natural-gas assets represent **`$6,530.0M` (`99.67%`, rounded `99.7%`)** of itemized near-term capital pre-approvals. `Monroe County` (`1`-train) is **`+28.2%` costlier per kW** than `Livingston County` (`2`-train) for the same GE Vernova `7HA.03` turbine. Crucially, both CONs are **`CCS-ready` only** (Glossary p. 34: *"subject to future development and regulatory review"*); **`$6.4B` excludes the 2035 CCS capture, pipeline, and sequestration capital costs** needed to qualify for Michigan's `2035 80% / 2040 100%` Clean Energy Standard (`PA 235 of 2023`).
+- **Gas-heavy pre-approval & separate CCS proceeding:** Natural-gas assets represent **`$6,530.0M` (`99.67%`, rounded `99.7%`)** of itemized near-term capital pre-approvals. `Monroe County` (`1`-train) is **`+28.2%` costlier per kW** than `Livingston County` (`2`-train) for the same GE Vernova `7HA.03` turbine. The initial $6.4bn for the two new facilities excludes the [preliminary $7.085bn CCS systems](DTE_CAPTURE.md#two-investment-decisions).
 - **2025 All-Source RFP scope (`CON Deck`, p. 6):** Solicited `1,500–3,000 MW` firm accredited capacity (COD `2030–2032`), **excluded batteries `<4 hr`**, scored `50%` pricing / `50%` non-pricing (Independent Monitor: Charles River Associates; MPSC audit `25 Mar 2026`).
 
 ---
@@ -88,8 +90,8 @@ Reading the sworn redacted Application (`irp_application_public.pdf`, printed pp
 
 | Category | Exhibit Nos. (Witness) | Contents | Public / Access Status |
 |---|---|---|---|
-| **Core NPVRR & load deltas** | `IRP A-2.3`, `A-2.4` (Manning); `REP A-26` (Bilyeu) | PCA & Large-Load Projected Revenue Requirement; OACS/Google Benefit Comparison | **Public** — MPSC Salesforce SPA (not retrieved without browser) |
-| **Inputs, gas, emissions & CCGT comps** | `IRP A-3` (Busse); `A-10..10.2` (Swiech); `A-15` (Marietta); `A-18.1` (Lind) | Model Data Assumptions; Henry Hub forecast accuracy (2009–24); Emissions summary; CCGT cost comparison | **Public** — MPSC Salesforce SPA (not retrieved without browser) |
+| **Core NPVRR & load deltas** | `IRP A-2.3`, `A-2.4` (Manning); `REP A-26` (Bilyeu) | PCA & Large-Load Projected Revenue Requirement; OACS/Google Benefit Comparison | [A-2.3/4](DTE_CAPTURE.md) and [REP A-26](DTE_RATES.md) retrieved |
+| **Inputs, gas, emissions & CCGT comps** | `IRP A-3` (Busse); `A-10..10.2` (Swiech); `A-15` (Marietta); `A-18.1` (Lind) | Model Data Assumptions; Henry Hub forecast accuracy (2009–24); Emissions summary; CCGT cost comparison | [Public filings 0015 and 0096](DTE_CAPTURE.md#reproduction-and-scope) retrieved |
 | **CCS & CCGT capital costs** | `IRP A-16`, `A-16.1`, **`A-16.2`**, **`A-16.3`** (Stansell) | Livingston/Monroe EPC capex; **Carbon Capture pre-FEED Study & BoP Cost Estimate** | **`NDA` under seal** (Proposed Protective Order, Att. C) |
 | **Pre-approvals, RFP, affiliate PSA & risks** | `IRP A-1.7` (Hajj); `A-4`, `A-4.13..4.17`, `A-4.20` (Pratt); `A-5(a)-(d)` (Burgdorf); `A-17.2`, `A-17.6` (Banks) | Cost pre-approvals; Monroe gas study; RFP/Solar PPA/DTESG PSA/CCGT proposals; seasonal capacity; risk registers | **`NDA` under seal** (Proposed Protective Order, Att. C) |
 
@@ -118,6 +120,6 @@ Reading the sworn redacted Application (`irp_application_public.pdf`, printed pp
 
 ## 5. Priority Discovery Targets (`U-22168`, Testimony Due 4 Feb 2027)
 
-- **Retrieve publicly listed SPA exhibits before `4 Feb 2027`:** Use a browser session on MPSC E-Dockets (`U-22168`) to fetch `IRP A-2.3` / `A-2.4` (NPVRR & OACS/Google load-removal deltas), `A-3` (discount rate, gas/carbon decks), `A-10..10.2` (Swiech Henry Hub accuracy), `A-15` (emissions summary), `A-18.1` (CCGT cost comps), and `REP A-26`.
-- **Unpriced 2035 CCS capital, `CWIP` & affiliate terms:** Scrutinize `NDA` exhibits `A-16.2/A-16.3` (CCS pre-FEED & BoP costs) and `A-4.16/A-4.17` (`DTESG` affiliate PSA) under protective order; test non-CCS clean-firm alternatives alongside `$6.4B` CCGT CONs (`Monroe` `$3,571/kW` vs `Livingston` `$2,786/kW`) and `CWIP`-in-rate-base (`¶39`).
+- Request the [site-level gas schedule, matched physical reliability reruns](DTE_FLEX.md), [residential allocation bridge](DTE_RATES.md) and net-short emissions alongside delivered gas prices.
+- Ask for a [delayed or unavailable capture comparison](DTE_CAPTURE.md) preserving coal exits, with the next cancellation dates and a public reconciliation of the two investment stages.
 - **RFP `<4 hr` battery exclusion, `PURPA` tension & errata:** Test removing the `<4 hr` storage exclusion and retaining contested review vs. ex parte approvals (`¶52`); reconcile `¶54`/`Prayer ¶Q` (no `2027–2031` PURPA capacity need) against `2030/2031` gas additions; issue errata for `Prayer ¶N` (`¶L` → `¶M`), `Application ¶24` (`6.4 GW` vs `5,150 MW`), `exec_summary.pdf` `p. 29` fn. 1 (`698M tons`), `p. 2` (`62%` capacity vs `77%` electricity), `Fig 7/9/14/15` units/axes, and `Fig 1`/Handout `200 MW` / `75 MW` / `2039` mismatches.
