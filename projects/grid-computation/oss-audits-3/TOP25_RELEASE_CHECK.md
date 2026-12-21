@@ -59,10 +59,24 @@ Every one of the 21 gives a wrong value without an error on at least one input. 
 
 The other cases rest on the earlier audit's reading of the intended behaviour.
 
+## Fixes on the releases
+
+Each audit patch was also tried on a copy of the installed release. [`top25_patch_check.py`](top25_patch_check.py) copies the package, applies the patch's non-test hunks and prints the `PYTHONPATH` to use. The wheels ship no test suites, so test hunks are skipped. **For all 21 reproducing cases, the fixed copy makes the repro exit 0 where the release exits 1.**
+
+- **17 patches apply unchanged.** Four of them (CALLIOPE-05, DEMAND-02, OSCM-01, gridstatus_02) apply at a line offset, without fuzz.
+- **FINE-03** applies once the release file, which has CRLF line endings, is converted to LF.
+- **Three patches do not apply to the release text,** so the same edit was made as exact string replacements, listed in the helper:
+  - OCHRE-03: the release uses different quotes.
+  - PP-05: the release formats the tuple on fewer lines.
+  - PANDAPIPES-03: the release has no normal compressibility, so its port keeps `NORMAL_TEMPERATURE` alone. With the fix, case 1 matches to 0.0000% and case 2 runs without `IndexError`.
+- **HOPP-01's first scenario is fixed as well.** Its assertion cannot show this (see above), but the printed `soc[1]` becomes 0.900000.
+
+This shows each fix removes the behaviour its own repro tests on released code. It is not a regression test of the rest of each package.
+
 ## Limits
 
 - **Scope.** These are 22 scripts in 18 repositories, a ranked selection, not a random sample. Upstream issues, development branches and contribution rules were not readable from this session, so neither duplicates nor the current development state was checked.
 - **Benchmark figures.** The triage pack's headline figures come from separate benchmark scripts, which were not rerun. Where a repro prints the same quantity, it matches the headline. This holds for OEMOF-07, OEMOF-08, PP-05, PANDAPIPES-03, OCHRE-03, egret_03 and OSCM-01.
-- **Patches.** No proposed patch or bundled test suite was run against the releases, except the egret_03 two-line change described above.
+- **Patches.** Each fix was tested only against its own repro on the release, as described above. No bundled test suite and none of the patches' new regression tests were run, and the patches still target the development branches named in the triage pack.
 
-Reproduce: `python top25_release_check.py DIR` writes the adapted files. Install each package version listed above in its own environment. Run each script from an empty directory with `python -I`; for FINE-03 put the `fine` link on `PYTHONPATH`, and for OCHRE-03 put `DIR/stubs`.
+Reproduce: `python top25_release_check.py DIR` writes the adapted files, and `python top25_patch_check.py CASE SITE_PACKAGES OUTDIR` builds a fixed copy of one release. Install each package version listed above in its own environment. Run each script from an empty directory with `python -I`; for FINE-03 put the `fine` link on `PYTHONPATH`, and for OCHRE-03 put `DIR/stubs`.
