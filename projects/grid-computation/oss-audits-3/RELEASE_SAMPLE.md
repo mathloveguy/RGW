@@ -31,8 +31,24 @@ Eleven of the 14 silently change a result. PVAN-01, FLORIS-07 and DEMAND-03 rais
 
 **Incidental finding.** The fine 2.7.1 wheel installs its package as `FINE`, while its own modules import `fine`. On a case-sensitive file system, such as Linux, `import FINE` and `import fine` both fail. A symbolic link named `fine` was used to run FINE-09.
 
+## Fixes on the releases
+
+21 December 2026 · Each sampled case's patch was applied to a copy of the installed release with [`top25_patch_check.py`](top25_patch_check.py) (test hunks skipped, CRLF files converted to LF), and the repro was rerun with `PYTHONPATH` set to the copy. Each package was confirmed to load from the copy. DEMAND-03 again received a path pointing nowhere. IXMP4-01 received the copy's path.
+
+**11 of the 14 patches apply, and all 11 repros then exit 0:**
+- **Applied unchanged:** TSAM-02, BVF-01, BVF-05, PVAN-01, FLORIS-07, POWERSIMDATA-01, OPENOA-02, WPL-02 and IXMP4-01.
+- **Applied after conversion or at an offset:** FINE-09 after CRLF → LF and at an offset; DEMAND-03 at an offset.
+
+Results:
+- **TSAM-02.** The rescaled representative mean equals the unpadded original mean.
+- **FINE-09.** Invest ETL for 2025 is 177.686918, as expected.
+- **WPL-02.** The power curve no longer depends on turbine order: the difference is 0.00 W.
+- **DEMAND-03.** −25, −21, 40.5 and 45 °C fall cleanly into the boundary intervals.
+
+**Not applied.** OCHRE-04, PP-08 and LINOPY-04 fail on context in the releases (ochre-nrel 0.9.2, pandapower 3.5.6, linopy 0.10.1).
+
 ## Limits
 
-The sample covers 14 of 175 scripts in 13 repositories. Upstream issues, development branches and contribution rules were not readable from this session. No bundled test suite was run against any patch. The interval treats the sample as random draws from the batch and says nothing about cases outside the sampled behaviour.
+The sample covers 14 of 175 scripts in 13 repositories. Upstream issues, development branches and contribution rules were not readable from this session. No bundled test suite was run against any patch; fixes were checked only with the cases' own repros. The interval treats the sample as random draws from the batch and says nothing about cases outside the sampled behaviour.
 
 Reproduce: `python release_sample.py --adapt DIR` prints the sample and writes the adapted PP-08 script; each package's setup is listed above.
