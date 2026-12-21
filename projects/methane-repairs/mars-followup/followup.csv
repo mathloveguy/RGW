@@ -1,0 +1,46 @@
+source_id,case_month,total_rows,later_rows,later_days,first_later,last_later,later_notified_rows,status,operator_feedback,days_m1_6,days_m1_12,rows_m1_12,notified_m1_12,same_label_m1_12,insert_date_m1_12
+LBY_S_143,2026-01,1,0,0,,,0,Potentially ceased,Yes,,,,,,
+LBY_S_138,2025-12,1,0,0,,,0,Potentially ceased,Yes,,,,,,
+LBY_S_101,2025-06,16,13,13,2025-07-18,2026-09-14,12,Potentially ceased,Yes,2,3,3,1,1,1
+LBY_S_106,2025-06,1,0,0,,,0,Undetermined,Yes,0,0,0,0,0,0
+DZA_S_012,2024-10,468,0,0,,,0,Potentially ceased,Yes,0,0,0,0,0,0
+NGA_S_006,2024-07,3,2,2,2025-02-20,2026-11-19,1,Ongoing,No,0,1,1,0,1,1
+KAZ_S_176,2026-07,2,0,0,,,0,Potentially ceased,Yes,,,,,,
+TKM_S_406,2026-03,47,0,0,,,0,Potentially ceased,Yes,,,,,,
+TKM_S_451,2026-02,1,0,0,,,0,Potentially ceased,Yes,,,,,,
+TKM_S_452,2026-02,1,0,0,,,0,Potentially ceased,Yes,,,,,,
+KAZ_S_136,2025-11,4,1,1,2026-05-21,2026-05-21,1,Potentially ceased,No,,,,,,
+KAZ_S_127,2025-09,9,3,3,2026-08-05,2026-08-17,2,Potentially ceased,No,0,3,3,1,1,1
+TKM_S_118,2025-08,4,0,0,,,0,Potentially ceased,Yes,0,0,0,0,0,0
+TKM_S_053,2025-07,18,9,8,2026-04-11,2026-06-18,9,Potentially ceased,Yes,0,8,9,1,1,1
+TKM_S_071,2025-06,6,0,0,,,0,Potentially ceased,Yes,0,0,0,0,0,0
+KAZ_S_070,2025-06,1,0,0,,,0,Potentially ceased,Yes,0,0,0,0,0,0
+KAZ_S_069,2025-06,1,0,0,,,0,Potentially ceased,Yes,0,0,0,0,0,0
+KAZ_S_067,2025-06,1,0,0,,,0,Potentially ceased,Yes,0,0,0,0,0,0
+KAZ_S_071,2025-05,1,0,0,,,0,Potentially ceased,Yes,0,0,0,0,0,0
+KAZ_S_026,2025-02,3,0,0,,,0,Potentially ceased,Yes,0,0,0,0,0,0
+TKM_S_080,2024-11,3,0,0,,,0,Potentially ceased,Yes,0,0,0,0,0,0
+TKM_S_081,2024-11,8,0,0,,,0,Potentially ceased,Yes,0,0,0,0,0,0
+KAZ_S_007,2024-10,16,0,0,,,0,Potentially ceased,Yes,0,0,0,0,0,0
+AZE_S_006,2024-10,3,0,0,,,0,Potentially ceased,Yes,0,0,0,0,0,0
+AZE_S_007,2024-10,3,0,0,,,0,Potentially ceased,Yes,0,0,0,0,0,0
+MEX_S_115,2026-08,6,0,0,,,0,Ongoing,Yes,,,,,,
+ARG_S_036,2025-06,1,0,0,,,0,Potentially ceased,Yes,0,0,0,0,0,0
+ARG_S_014,2025-04,7,2,2,2026-03-13,2026-06-02,1,Potentially ceased,No,0,1,1,0,1,0
+ARG_S_018,2025-04,2,0,0,,,0,Potentially ceased,Yes,0,0,0,0,0,0
+ARG_S_019,2025-04,1,0,0,,,0,Potentially ceased,Yes,0,0,0,0,0,0
+ARG_S_007,2024-12,4,0,0,,,0,Potentially ceased,Yes,0,0,0,0,0,0
+ARG_S_055,2023-03,2,0,0,,,0,Potentially ceased,Yes,0,0,0,0,0,0
+CAN_S_002,2026-06,1,0,0,,,0,Potentially ceased,Yes,,,,,,
+USA_S_202,2024-07,2,1,1,2025-03-23,2025-03-23,1,Potentially ceased,No,0,1,1,1,1,1
+IRQ_S_083,2026-05,13,0,0,,,0,Potentially ceased,Yes,,,,,,
+IRQ_S_050,2026-02,6,0,0,,,0,Potentially ceased,Yes,,,,,,
+OMN_S_016,2025-09,3,0,0,,,0,Potentially ceased,Yes,0,0,0,0,0,0
+YEM_S_018,2025-07,1,0,0,,,0,Potentially ceased,Yes,0,0,0,0,0,0
+IRQ_S_060,2025-05,1,0,0,,,0,Potentially ceased,No,0,0,0,0,0,0
+YEM_S_003,2025-05,5,2,2,2026-04-20,2026-05-02,2,Potentially ceased,Yes,0,2,2,1,0,0
+YEM_S_004,2025-04,149,0,0,,,0,Potentially ceased,Yes,0,0,0,0,0,0
+OMN_S_004,2025-02,1,0,0,,,0,Potentially ceased,Yes,0,0,0,0,0,0
+OMN_S_006,2025-02,1,0,0,,,0,Potentially ceased,Yes,0,0,0,0,0,0
+IRQ_S_033,2024-08,9,0,0,,,0,Potentially ceased,No,0,0,0,0,0,0
+OMN_S_002,2024-01,6,0,0,,,0,Undetermined,Yes,0,0,0,0,0,0

@@ -1,0 +1,9 @@
+series,sources,near,near_first_dates,same_day,next_clear_repeat_near,next_clear_repeat_other
+all,202,24,13,20,1,24
+gas,202,24,13,20,1,24
+flared,202,18,11,14,0,25
+natural,202,6,3,6,1,24
+co2,202,0,0,0,0,25
+gas_c129,202,22,13,19,1,24
+gas_maintenance,202,6,5,5,0,25
+all_500m,202,33,16,22,4,21

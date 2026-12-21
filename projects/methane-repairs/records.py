@@ -4,7 +4,7 @@ Answers two empirical questions for P2 (methane-repairs) using only public, perm
   (A) Do public facility, equipment, and operating-state records (EPA GHGRP Subparts FF/HH/W,
       EPA LMOP landfill LFG capture & open/closed status, MSHA coal mine type/status/103(i)
       gassy tier/production, EPA CMOP VAM & CMM projects, EPA ECHO Clean Air Act O&G permits,
-      NACEI/HIFLD gas processing & compressor layers, and NM EMNRD OCD C-129/C-141 gaseous
+      NACEI/HIFLD gas processing & compressor layers, and NM EMNRD OCD mixed-source gaseous
       releases) explain satellite persistence/recurrence differences and clarify when a clear-pass
       nondetection is weak vs strong evidence of repair?
   (B) Across Carbon Mapper's public U.S. (7-basin exact-STAC, nationwide exact-STAC, and full
@@ -158,7 +158,7 @@ def fetch_all(data_dir: Path):
         data_dir / "ft_ng_proc.geojson", 2000,
     )
 
-    # NM Permian C-129 / C-141 gaseous releases (>=2024-08-01)
+    # NM Permian OCD mixed-source gaseous releases (>=2024-08-01)
     p_nm = data_dir / "nm_permian_releases.json"
     if not p_nm.exists():
         url = "https://services.arcgis.com/jDGuO8tYggdCCnUJ/arcgis/rest/services/New_Mexico_Gaseous_Oil_and_Gas_Releases/FeatureServer/0/query"
@@ -952,9 +952,9 @@ def main():
         print(f"    Permian 1B2 r={rad:6.0f} m: {fmt_rec(wp)}")
 
     # =========================================================================
-    # SECTION 4: QUESTION A - OIL & GAS (1B2, n=922) SUBTYPES & NM C-129 RECORDS
+    # SECTION 4: QUESTION A - OIL & GAS (1B2, n=922) SUBTYPES & NM releases RECORDS
     # =========================================================================
-    print("\n=== 4. Question A (Oil & Gas 1B2, n=922): GHGRP Point, NACEI/HIFLD, EPA ECHO Air & NM C-129 ===")
+    print("\n=== 4. Question A (Oil & Gas 1B2, n=922): GHGRP Point, NACEI/HIFLD, EPA ECHO Air & NM releases ===")
     ghg_og_by_cat = defaultdict(list)
     for r in ghg_direct:
         subs = set(x.strip() for x in r.get("Industry Type (subparts)", "").split(","))
@@ -1093,7 +1093,7 @@ def main():
         if rad == 250:
             print("      ECHO Operating Status (<=250m): " + ", ".join(f"{k}={len(v)}" for k, v in sorted(by_stat.items(), key=lambda x: -len(x[1]))))
 
-    # NM Permian C-129 / C-141 gaseous releases (strictly restricted to d0 <= 2026-06-29!)
+    # NM Permian OCD mixed-source gaseous releases (strictly restricted to d0 <= 2026-06-29!)
     w0, s0, e0, n0 = NM_PERMIAN_BOX
     nm_og = [s for s in og_sc if s["basin"] == "permian" and w0 <= s["lon"] <= e0 and s0 <= s["lat"] <= n0 and s["d0"] <= NM_C129_MAX_DATE]
     nm_rels_raw = json.loads((data_dir / "nm_permian_releases.json").read_text())
@@ -1112,7 +1112,7 @@ def main():
             except Exception:
                 pass
     nm_flare_n = sum(x[3] == "Flare" for x in nm_rels)
-    print(f"  NM Permian EMNRD OCD C-129/C-141 (n={len(nm_og)} scored sources with d0<={NM_C129_MAX_DATE}; "
+    print(f"  NM Permian EMNRD OCD incident mirror (n={len(nm_og)} scored sources with d0<={NM_C129_MAX_DATE}; "
           f"{len(nm_rels):,} deduped of {len(nm_rels_raw):,} raw releases; Flare={nm_flare_n:,}/{len(nm_rels):,} [{100*nm_flare_n/len(nm_rels):.1f}%]):")
     for rad in (250, 500, 1000):
         ever_m, conc3_m, noconc3_m = [], [], []
@@ -1134,7 +1134,7 @@ def main():
                         up_s.append(s)
                     elif "Tank" in top:
                         tank_s.append(s)
-                # Strictly pre-d0 sensitivity (only Spill_Source filed on or before d0)
+                # Incident date through d0, including d0. Filing time is unavailable.
                 scnt_pre = Counter(x[4] for x in near if x[2] <= s["d0"] and x[4] and x[4] != "Other (Specify)")
                 if scnt_pre:
                     top_p = scnt_pre.most_common(1)[0][0]
@@ -1160,7 +1160,7 @@ def main():
               f"Conc+-3d={len(conc3_m)}/{len(nm_og)} ({100*len(conc3_m)/len(nm_og):.1f}% vs ctrl {100*c_conc3/len(nm_og):.1f}%)")
         print(f"      NM Midstream (static 2024-26)       : {fmt_rec(mid_s)}")
         print(f"      NM Upstream  (static 2024-26)       : {fmt_rec(up_s)} (Fisher Mid vs Up p={pmu:.4f})")
-        print(f"      NM Strictly <=d0 sensitivity        : Mid {hmp}/{len(mid_pre)} ({100*hmp/max(1,len(mid_pre)):.1f}%) vs Up {hup}/{len(up_pre)} ({100*hup/max(1,len(up_pre)):.1f}%), p={pmu_pre:.4f}")
+        print(f"      NM Incident date <=d0               : Mid {hmp}/{len(mid_pre)} ({100*hmp/max(1,len(mid_pre)):.1f}%) vs Up {hup}/{len(up_pre)} ({100*hup/max(1,len(up_pre)):.1f}%), p={pmu_pre:.4f}")
         print(f"      NM Concurrent +-3d vs No +-3d       : {hc}/{len(conc3_m)} ({100*hc/max(1,len(conc3_m)):.1f}%) vs {hnc}/{len(noconc3_m)} ({100*hnc/max(1,len(noconc3_m)):.1f}%), p={pc:.4f}")
 
     # =========================================================================
