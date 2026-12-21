@@ -4,6 +4,8 @@ Master index for Batch 4 of local, AI-authored correctness audits across **18 pr
 
 > **Epistemic status & external-action boundary**: Every entry below is an **AI-authored local code audit** verified by a separate AI verifier (`oss-verifier`) against pinned live upstream commits (`git ls-remote` verified `2026-12-21`). These results are **not** independent human/maintainer reviews, merged upstream fixes, operational deployments, or realized emissions reductions. **Zero** external GitHub issues, PRs, comments, forks, or reactions were opened. All patches and local PR/issue drafts remain pending explicit owner review and authorization.
 
+> **21 December 2026 release check.** [11 of the 12 triage candidates](RELEASE_CHECK.md) reproduce on the current PyPI releases; OGE-01 has no release. FLUIDS-02's code matches its own docstring, doctests and tests, so its patch is a breaking convention change. TEASER-01 affects the reported building total but not the exported Modelica models. Treat the counts below as AI audit results.
+
 ---
 
 ## 1. Cumulative Totals (Batches 1–4)

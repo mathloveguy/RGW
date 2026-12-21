@@ -343,6 +343,8 @@ Per [`POLICY_COMPLIANCE.md`](POLICY_COMPLIANCE.md), these **10** repositories (`
 
 All `6` Batch 4 sub-audits (`48` verified unreported bugs across `18` repos) passed independent verification (`0` rejected/downgraded). Below are the **Top 12 highest-impact permissive-license winners** (all links relative to `oss-audits-3/`; zero external GitHub mutations, zero AI co-author tags, zero machine-local paths; AI-authored local audit results only, pending owner review):
 
+> **Release check, 21 December 2026.** Eleven of these twelve reproduce on current PyPI releases; OGE-01 has no release. FLUIDS-02's formula matches its own docstring, doctests and tests, so raise it as a question about the convention rather than submit the swap. TEASER-01 changes `sum_heat_load` and the model report, not the exported Modelica models. See [`../oss-audits-4/RELEASE_CHECK.md`](../oss-audits-4/RELEASE_CHECK.md).
+
 | # | ID | Repo | Target Branch (Pinned SHA) | License | Policy / Template Gate | Benchmarked Impact Headline |
 | ---: | --- | --- | --- | --- | --- | --- |
 | B4-1 | `BIOSTEAM-01` | `BioSTEAMDevelopmentGroup/biosteam` | `master` (`435f506e`) | UIUC/NCSA (`setup.py`: MIT) | `AGENTS.md` present, no AI ban; `if __name__ == '__main__':` in tests | `Compressor._set_power()` passes kW to `add_heat_utility()` (kJ/hr): exact `3,600.00×` undercount (`$0.012544` vs `$45.158109/hr`) |
