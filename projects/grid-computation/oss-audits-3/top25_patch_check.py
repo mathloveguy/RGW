@@ -13,8 +13,8 @@ Hunks for test files are skipped, because the wheels ship no test suites.
 CRLF target files are converted to LF first. Three cases whose patches do not
 apply to the release (OCHRE-03, PP-05, PANDAPIPES-03) get the same edit as
 exact string replacements, listed in PORTS, as do batch 2's LINOPY-01 and
-LINOPY-02 (see ../oss-audits-2/REVIEW.md) and batch 1's PP-01, PP-02 and
-PP-03 (see ../oss-audits/REVIEW.md). A port may edit several files. Then run the case's repro (see
+LINOPY-02 (see ../oss-audits-2/REVIEW.md) and batch 1's PP-01, PP-02,
+PP-03 and PYPSA-01 (see ../oss-audits/REVIEW.md). A port may edit several files. Then run the case's repro (see
 top25_release_check.py for adapted copies) with PYTHONPATH=OUTDIR/CASE and
 expect exit 0.
 """
@@ -133,6 +133,16 @@ PORTS = {
              '    ppci0["bus"][eg_buses_0, GS] += gs_eg0\n    ppci0["bus"][eg_buses_0, BS] += bs_eg0\n'
              '    ppci2["bus"][eg_buses_0, GS] += gs_eg\n    ppci2["bus"][eg_buses_0, BS] += bs_eg\n')]),
     ],
+    # PYPSA-01, pypsa 1.4.0: the release takes one cost variable from `lookup` instead of
+    # `cost_variables`; the same edit drops the port suffix and keeps the Link p0 fallback.
+    "pypsa_01_opex_reference_var": ("pypsa/statistics/expressions.py", [
+        ("                    attr = lookup.query(cost_type).loc[c].index.item() + port\n",
+         "                    attr = lookup.query(cost_type).loc[c].index.item()\n"),
+        ("                    p = n.c[c].dynamic[attr]\n                    var = p * p if",
+         "                    p = (\n                        n.c[c].dynamic.p0\n"
+         "                        if n.c[c].dynamic[attr].empty and attr == \"p\" and c == \"Link\"\n"
+         "                        else n.c[c].dynamic[attr]\n                    )\n"
+         "                    var = p * p if")]),
     # Batch 2 (oss-audits-2/patches). linopy 0.10.1 has no sparse CSRStore, so LINOPY-02
     # gets only the dense-mode edits.
     "linopy_01_dualize_scaling": ("linopy/dualization.py", [
