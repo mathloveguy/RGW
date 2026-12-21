@@ -18,6 +18,23 @@ def read(folder, kind):
         yield from DictReader(f)
 
 
+def summarize_entry(at_location):
+    for label, groups in (("all", list(at_location.values())),
+                          ("any current notification flag", [v for v in at_location.values()
+                                                            if any(flag for d, e, flag in v)])):
+        print(label, "locations", len(groups))
+        print("earliest observation has later stamp than a subsequent one",
+              sum(min(v)[1] > min(e for d, e, f in v) for v in groups))
+        for mode in ("first observed", "first entered"):
+            def stamp(v):
+                return min(v)[1] if mode == "first observed" else min(e for d, e, f in v)
+            repeats = [v for v in groups if len({d for d, e, f in v}) > 1]
+            print(mode, "beyond year", sum(stamp(v) > "2024-12-31" for v in groups),
+                  "repeat locations", len(repeats), "entirely before stamp",
+                  sum(max(d for d, e, f in v) < stamp(v) for v in repeats),
+                  "same day", sum(max(d for d, e, f in v) == stamp(v) for v in repeats))
+
+
 def main(archive, folder):
     check(archive, ZIP_SHA)
     with ZipFile(archive) as z:
@@ -33,6 +50,7 @@ def main(archive, folder):
               if i["id_loc_image"] in ids or day(i)[:4] == "2024"}
     results = Counter()
     matched = set()
+    at_location = defaultdict(list)
     unnotified_rt = []
     for r in plumes:
         if day(r)[:4] != "2024":
@@ -66,9 +84,12 @@ def main(archive, folder):
         j, = candidates
         assert j["id_plume"] not in matched
         matched.add(j["id_plume"])
+        at_location[item["id_location"]].append((day(r), j["insert_date"][:10], j["notified"] == "True"))
         results["unique"] += 1
     print("2024 plume rows", results)
     print("unnotified Landsat 8 RT matches", Counter(unnotified_rt))
+    # Use only matched labels. An earlier trigger from another sensor can exist outside this subset.
+    summarize_entry(at_location)
     event, = [r for r in plumes if r["id_loc_image"] == IMAGE]
     item = images[IMAGE]
     assert item["tile"].startswith("LC08_L1TP_159044_20240131_") and item["tile"] not in tiles

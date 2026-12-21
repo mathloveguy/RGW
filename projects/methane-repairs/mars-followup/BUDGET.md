@@ -18,9 +18,21 @@ Use all 2024 oil and gas images marked clear in the [MARS-S2L](LABELS.md#reprodu
 
 Randomized policies show exact expectations rounded for display. The same location can contribute to both outcomes. Among 18 locations with late positives but none in the first ten, the split finds an expected 7.1. The change from 118 to 116.3 is a net difference. Individual locations move in both directions.
 
+**Which locations change?** An exact [paired calculation](allocation.py) shows that the split loses about **10.0** of the locations found by the first ten and gains **8.3** others. For positives beyond 90 days it loses **2.3** and gains **36.4**. Using independent shifts at different locations, the 5th, 50th and 95th percentiles are 112, 116 and 121 for any repeat and 41, 47 and 53 for a late repeat. Only **32.77%** of draws find at least as many locations with any repeat as the first ten while also improving the late count. Do not assume a reallocation will preserve every early finding.
+
+For each location count the shifts giving neither outcome, an early-only hit or a late hit. Multiply their bivariate count polynomials across locations and divide by the product of their total counts. The coefficient of x^a y^b gives the probability of finding a locations with any repeat, including b with a late repeat. An early-only hit contributes x, a late hit contributes xy even if an earlier date was also positive. This distribution captures only random choice among fixed labelled dates. It gives no sampling uncertainty for a new year or estimates of actual emissions.
+
 **Earlier-year check.** Apply the same split to the 2023 training partition, using only 2023 dates. Of 140 locations with follow-up, 94 have repeats and 54 have late positives. The split gives 86.1 and 36.5 versus 85 and 11 for first ten, at 1,245.3 versus 1,245 images. The two years share 572 clear-image locations, so this is a historical check with overlapping sites. These are curated records. Enrollment, missing days and intensity of review can concentrate positives near a starting date.
 
 **How much is learned without a trigger?** The [complete comparison](budget.csv) uses 38,437 images at 1,253 locations, including sites with no positive labels. These cover 35,206 distinct location-days. Using up to ten dates each, first ten, last ten, uniform and spaced find 147, 88, 133.74 and 137.37 respectively of 228 positive locations. Simple random and spaced sampling each review 11,883.45 images in expectation. At 88 locations with just one positive date the two randomized methods tie at 33.15. A separate AI calculation using bit rotations reproduced the ten-date results. We chose the follow-up comparison after seeing the early/late difference. The five and five split and 90-day endpoint are exploratory.
+
+## Would these dates be available for a new follow-up?
+
+**Do not describe the replay as a live alert program.** Use the 1,823 test plume rows [matched to public products](OMAN.md) at 219 image locations. Of the 132 locations with at least two matched 2024 dates, **48** have their *last* matched observation strictly before the *earliest* database entry date for any of those rows. Even among the 110 repeat locations with at least one current notification flag, this occurs at 29. No ties at the cutoff affect these counts.
+
+For 16 of the 219 locations a later observation has an earlier entry stamp than the first observed day. Starting at the stamp attached to the first observation would put all repeats before the start at 53 locations. At 32 locations the earliest entry falls after the calendar year. These comparisons use only the matched subset and [database stamps](TIMING.md). Operators, analysts or other sensors may have provided earlier evidence. The full image label replay and the matched plume subset have different denominators.
+
+In a pilot, record when reviewers actually learned about a source. Distinguish re-reading prior images from acquiring new ones. Compare the first ten and the split using a locked inventory available to both, then have analysts who do not know the selection method adjudicate component matches and record elapsed review time. Keep emergency work outside the comparison.
 
 ## Why the spacing works, and when it fails
 
@@ -52,6 +64,8 @@ To reproduce the historical comparisons, use [the pinned inputs](LABELS.md#repro
 python3 budget.py /path/to/mars.zip "$meta" > "$meta/budget.csv"
 diff -u budget.csv "$meta/budget.csv"
 python3 reserve.py /path/to/mars.zip "$meta"
+python3 allocation.py /path/to/mars.zip "$meta"
+python3 reconcile.py /path/to/mars.zip "$meta"
 ```
 
-[Full panel](budget.py) · [After a trigger](reserve.py). The latter also prints 2023. Location days count each image location once per UTC date. Neither elapsed review hours nor emissions are estimated. The annotated data come from [UNEP IMEO and Mateo-García et al.](https://doi.org/10.57967/hf/5879). The derived aggregates are shared under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+[Full panel](budget.py) · [After a trigger](reserve.py) · [Paired distributions](allocation.py). Both follow-up scripts report the 2023 sensitivity. The last command checks the timing of the matched subset. Location days count each image location once per UTC date. Neither elapsed review hours nor emissions are estimated. The annotated data come from [UNEP IMEO and Mateo-García et al.](https://doi.org/10.57967/hf/5879). The derived aggregates are shared under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
