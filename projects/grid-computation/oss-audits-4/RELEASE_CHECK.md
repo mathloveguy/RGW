@@ -53,11 +53,22 @@ Each package was installed from PyPI into a clean environment (Python 3.12; 3.13
   - This is consistent with copy-on-write: the release assigns ratios with chained indexing (`scaling["pos"][year] = …`), which pandas 3 never writes back.
   - Whether the development branch still does this was not checked.
 
+## Fixes on the releases
+
+The source hunks of each case's patch were applied to a copy of the installed release with [`../oss-audits-3/top25_patch_check.py`](../oss-audits-3/top25_patch_check.py), passing the patch file as the case. Its test hunks were skipped. **All 11 fixes make their repro exit 0 on the release copy.** For PUDL-01, the patched release file went through the same `release_check.py pudl01` harness.
+
+- No case needed hand-porting.
+- BIOSTEAM-01 and BIOSTEAM-02 apply once `compressor.py`, which has CRLF line endings, is converted to LF.
+- SIL-01 and PUDL-01 apply at a line offset.
+- ELZ-02's fix also removes the alkaline `AttributeError`.
+
+FLUIDS-02's patch passes too, but that only shows the swap does what it says. Whether the convention should change is still the maintainers' call. These runs test each fix against its own repro, not the rest of the package.
+
 ## Limits
 
 Twelve cases in nine repositories were selected and eleven were run. They are a ranked selection, not a random sample, so nothing here estimates the share of the other 36 that persist.
 
-Upstream issues, development branches and contribution rules could not be read from this session, so a fix made after the pinned commits would not have been seen. No patch was applied to a release, and no bundled test suite was run.
+Upstream issues, development branches and contribution rules could not be read from this session, so a fix made after the pinned commits would not have been seen. Patches were tested only against their own repros on release copies (see above); no bundled test suite was run.
 
 PUDL's PyPI release is a year older than the audited commit. PUDL is mainly distributed as data products, which were not examined.
 

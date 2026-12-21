@@ -6,6 +6,8 @@ See TOP25_RELEASE_CHECK.md, "Fixes on the releases". Usage:
     python top25_patch_check.py CASE SITE_PACKAGES OUTDIR
 
 copies the case's package from SITE_PACKAGES into OUTDIR/CASE and changes it.
+CASE is a Top 25 ID below or a path to any audit .patch file (the output
+directory is then named after the file, e.g. for batch 4's patches).
 The case's .patch hunks for non-test files are applied with `patch -p1/-p2`.
 Hunks for test files are skipped, because the wheels ship no test suites.
 CRLF target files are converted to LF first. Three cases whose patches do not
@@ -91,10 +93,12 @@ def source_blocks(patch_text):
 
 def main(case, site_packages, outdir):
     sp = Path(site_packages)
+    patch_file = HERE / PATCHES[case] if case in PATCHES else Path(case)
+    case = case if case in PATCHES else patch_file.stem
     work = Path(outdir).resolve() / case
     if work.exists():
         sys.exit(f"{work} exists; remove it first")
-    blocks = list(source_blocks((HERE / PATCHES[case]).read_text()))
+    blocks = list(source_blocks(patch_file.read_text()))
     work.mkdir(parents=True)
     for root in sorted({rel.split("/")[0] for rel, _, _ in blocks}):
         shutil.copytree(sp / INSTALLED.get(root, root), work / root)
@@ -123,6 +127,6 @@ def main(case, site_packages, outdir):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 4 or sys.argv[1] not in PATCHES:
+    if len(sys.argv) != 4 or not (sys.argv[1] in PATCHES or sys.argv[1].endswith(".patch")):
         sys.exit(__doc__ + "\nCases: " + ", ".join(PATCHES))
     main(*sys.argv[1:])
