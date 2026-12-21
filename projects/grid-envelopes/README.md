@@ -48,6 +48,7 @@ python3 projects/grid-envelopes/return_path.py
 python3 projects/grid-envelopes/signed_return.py
 python3 projects/grid-envelopes/phase_order.py
 python3 projects/grid-envelopes/reduced_neutral.py
+uv run --with numpy python3 projects/grid-envelopes/schwarz_cauchy_check.py
 python3 projects/grid-envelopes/signed_neutral.py
 python3 projects/grid-envelopes/eu_return.py European_LV_Test_Feeder_v2.zip
 python3 projects/grid-envelopes/holo_ray.py

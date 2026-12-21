@@ -136,5 +136,5 @@ These fit RETURN_PATH's leading-order criterion: near $\varphi_b=\pi/2$ two phas
 
 * **What changed:** new files REDUCED_NEUTRAL.md (this note) and reduced_neutral.py in projects/grid-envelopes/; R16's row and evidence entry in GLOBAL.md, the R16 paragraph of README.md and the question in NEXT.md were updated on 16 December 2026.
 * **How it was checked:** §9. Nothing in the proofs depends on floating point.
-* **What remains uncertain:** independent review of Proposition 2's derivative bounds and of step (c) of Theorem 1′ (shared with PHASE_ORDER) would be valuable.
+* **What remains uncertain:** independent review of Proposition 2's derivative bounds and of step (c) of Theorem 1′ (shared with PHASE_ORDER) would be valuable. A [separate AI check](SCHWARZ_CAUCHY.md) (21 December 2026) found both valid; the printed $M_N=0.04438$, $|w''|\le10.876$ and $|w|\le0.03286$ round slightly below their exact bounds (0.04438461, 10.87618, 0.03286498), which the checker uses. Expert review is still open.
 * **Next questions:** (1) $|b|>2|a|$; (2) the signed pattern for $|b|>|a|$; (3) a cited typical $X/R$ for low-voltage return paths, including reduced neutrals; (4) unequal phase impedances (untransposed lines).
