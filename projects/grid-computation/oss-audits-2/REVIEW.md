@@ -31,7 +31,22 @@ Each library was installed from PyPI into a clean Python 3.12 environment with `
 
 **CALLIOPE-04.** Standard solves are unaffected; only the optional readable-name export fails.
 
-**Limits.** Upstream issues, pull requests and contribution rules were not readable from this session, so the earlier duplicate searches of 20 December were not repeated. The bundled tests were not run against any patch. A release reproduction shows that installed versions behave this way, not that maintainers regard it as a defect.
+**Limits.** Upstream issues, pull requests and contribution rules were not readable from this session, so the earlier duplicate searches of 20 December were not repeated. The bundled tests were not run against any patch; fixes were checked only with the cases' own scripts (see [Fixes on the releases](#fixes-on-the-releases)). A release reproduction shows that installed versions behave this way, not that maintainers regard it as a defect.
+
+## Fixes on the releases
+
+21 December 2026 · Each of the 15 patches was applied to a copy of the installed release with [`../oss-audits-3/top25_patch_check.py`](../oss-audits-3/top25_patch_check.py), skipping test hunks, and the case was rerun with `PYTHONPATH` set to the copy. **All 15 fixes remove the recorded behaviour on the releases.**
+
+| Cases | How applied | Check | Result |
+|---|---|---|---|
+| CALLIOPE-01, -03; FLORIS-01 to -04; RDTOOLS-01 to -03; TESPY-01 | Patch applies unchanged | Earlier script with `--verify-fix` | All ten print `RESULT: FIX VERIFIED` and exit 0. As a control, `--verify-fix` against the unpatched releases exits 1 for all ten. |
+| CALLIOPE-04 | Patch applies at an offset | `release_check_adapted.py calliope` | `verbose_strings()` no longer raises. |
+| CALLIOPE-02 | Patch applies unchanged | Same | The non-cyclic battery's first-day inter-cluster storage is 2,734.7205 kWh, half of its 5,469.441 kWh capacity. No representative day starts at half capacity. The fix changes the optimal capacity from 3,025.739 kWh. |
+| LINOPY-03 | Patch applies with offset and fuzz 2 | `release_check_adapted.py linopy` | Under v1 semantics `dualize()` works, and the dual objective equals the primal objective of 23. |
+| LINOPY-01 | Hand-ported: the hunk's context differs. The same five lines are inserted after `m1 = m.copy()` in `dualize`. | Same | The dual objective is 10, equal to the primal objective. |
+| LINOPY-02 | Hand-ported: the patch targets the development branch's sparse `CSRStore`, which 0.10.1 lacks. Only the dense-mode edits are made: the `min_periods` field, the masking in `sum()`, and passing `min_periods` from `rolling()`. | Same, plus a solve | The window constants are [NaN, NaN, 45, 45]. The model is optimal at 30. Without the third edit the copy still gives [15, 30, 45, 45] and infeasible. |
+
+`top25_patch_check.py` holds the two hand-ports in `PORTS`. A fix that makes its repro pass is not shown to be complete or free of side effects. Under the adapted script, LINOPY-01 and -02 cover only linopy's dense mode, and the sparse-mode part of the LINOPY-02 patch was not tested on any release.
 
 ## Decisions by case
 

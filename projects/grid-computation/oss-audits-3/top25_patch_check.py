@@ -12,7 +12,8 @@ The case's .patch hunks for non-test files are applied with `patch -p1/-p2`.
 Hunks for test files are skipped, because the wheels ship no test suites.
 CRLF target files are converted to LF first. Three cases whose patches do not
 apply to the release (OCHRE-03, PP-05, PANDAPIPES-03) get the same edit as
-exact string replacements, listed in PORTS. Then run the case's repro (see
+exact string replacements, listed in PORTS, as do batch 2's LINOPY-01 and
+LINOPY-02 (see ../oss-audits-2/REVIEW.md). Then run the case's repro (see
 top25_release_check.py for adapted copies) with PYTHONPATH=OUTDIR/CASE and
 expect exit 0.
 """
@@ -75,6 +76,24 @@ PORTS = {
          "normfactor_from = base_factor * t_from * fluid.get_compressibility(*args_from) / p_from"),
         ("normfactor_to = factor * fluid.get_compressibility(*args_to) / p_to",
          "normfactor_to = base_factor * t_to * fluid.get_compressibility(*args_to) / p_to")]),
+    # Batch 2 (oss-audits-2/patches). linopy 0.10.1 has no sparse CSRStore, so LINOPY-02
+    # gets only the dense-mode edits.
+    "linopy_01_dualize_scaling": ("linopy/dualization.py", [
+        ("    m1 = m.copy()\n",
+         "    m1 = m.copy()\n    m1.objective.scaling = 1.0\n    for var in m1.variables.data.values():\n"
+         "        var.scaling = 1.0\n    for con in m1.constraints.data.values():\n        con.scaling = 1.0\n")]),
+    "linopy_02_rolling_min_periods": ("linopy/expressions.py", [
+        ("    rolling: DatasetRolling\n    model: Any\n\n",
+         "    rolling: DatasetRolling\n    model: Any\n    min_periods: int | None = None\n\n"),
+        ('        ds = assign_multiindex_safe(ds, const=data.const.sum("_rolling_term"))\n'
+         "        return LinearExpression(ds, self.model)\n",
+         '        ds = assign_multiindex_safe(ds, const=data.const.sum("_rolling_term"))\n'
+         "        expr = LinearExpression(ds, self.model)\n        if self.min_periods is not None:\n"
+         '            valid = (data["vars"] >= 0).any(TERM_DIM) | data["const"].notnull()\n'
+         '            enough = valid.sum("_rolling_term") >= self.min_periods\n'
+         "            expr = expr.where(enough)\n        return expr\n"),
+        ("        return LinearExpressionRolling(rolling, model=self.model)\n",
+         "        return LinearExpressionRolling(\n            rolling, model=self.model, min_periods=min_periods\n        )\n")]),
 }
 
 
