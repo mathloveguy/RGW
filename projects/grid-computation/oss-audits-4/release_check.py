@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Helpers for the batch 4 release check of the twelve triage candidates.
+"""Helpers for the batch 4 release checks: the twelve triage candidates and a sample.
 
 See RELEASE_CHECK.md for the packages, the run commands and the results. Nine
 repro scripts run unchanged against the installed release. Three need help:
@@ -21,6 +21,18 @@ repro scripts run unchanged against the installed release. Three need help:
         With silicone installed, derive a TimeDepRatio from a positive-only
         database for a target with no zero values. Under pandas 2 this works;
         under pandas 3 the release raises the "sign not seen" ValueError.
+
+    python release_check.py sample
+        Print the random sample of RELEASE_SAMPLE.md: 8 of the 36 repro
+        scripts outside the twelve triage candidates, seed 20261221.
+
+    python release_check.py eew02
+        With eeweather 0.3.30 installed, run the EEW-02 check against the
+        release's eeweather.ranking.select_station. The audit's script
+        imports eeweather.sources.matching, which no release contains. The
+        station loader and ISDStation are replaced by stubs; exit 1 if a
+        station with 9/10 coverage at min_fraction_coverage=0.9, or 10/10 at
+        1.0, is rejected.
 """
 import ast
 import sys
@@ -111,6 +123,55 @@ def silicone_pandas():
     return 0
 
 
+TOP12 = {"BIOSTEAM-01", "BIOSTEAM-02", "ELZ-02", "ELZ-03", "THERMO-01",
+         "FLUIDS-01", "FLUIDS-02", "OGE-01", "SIL-01", "PUDL-01",
+         "GRIDPATH-02", "TEASER-01"}
+
+
+def sample():
+    import random
+    scripts = sorted(str(p.relative_to(HERE)) for p in HERE.glob("*/repros/*.py"))
+    rest = [s for s in scripts if Path(s).stem.removesuffix("_repro") not in TOP12]
+    print(f"{len(scripts)} scripts, {len(rest)} outside the triage candidates")
+    for s in random.Random(20261221).sample(rest, 8):
+        print(s)
+    return 0
+
+
+def eew02():
+    from datetime import datetime, timezone
+    import pandas as pd
+    import eeweather.mockable
+    import eeweather.ranking as ranking
+
+    start = datetime(2023, 1, 1, 0, tzinfo=timezone.utc)
+    end = datetime(2023, 1, 1, 9, tzinfo=timezone.utc)
+    idx = pd.date_range(start, end, freq="h", tz="UTC")
+    candidates = pd.DataFrame({"distance_meters": [1000.0]}, index=["722880"])
+
+    class _FakeStation:
+        def __init__(self, usaf_id):
+            self.usaf_id = usaf_id
+
+    orig = (eeweather.mockable.load_isd_hourly_temp_data, ranking.ISDStation)
+    cases = ((pd.Series([20.0] * 9 + [float("nan")], index=idx), 0.9),
+             (pd.Series([20.0] * 10, index=idx), 1.0))
+    selected = []
+    try:
+        ranking.ISDStation = _FakeStation
+        for series, minfc in cases:
+            eeweather.mockable.load_isd_hourly_temp_data = (
+                lambda st, s, e, f, _x=series: (_x, []))
+            station, _ = ranking.select_station(
+                candidates, coverage_range=(start, end), min_fraction_coverage=minfc)
+            selected.append(station is not None)
+    finally:
+        eeweather.mockable.load_isd_hourly_temp_data, ranking.ISDStation = orig
+    print(f"90% coverage vs min=0.9: selected={selected[0]} (expected True)")
+    print(f"100% coverage vs min=1.0: selected={selected[1]} (expected True)")
+    return 0 if all(selected) else 1
+
+
 def main():
     if len(sys.argv) == 3 and sys.argv[1] == "adapt-elz02":
         return adapt_elz02(sys.argv[2]) or 0
@@ -118,6 +179,10 @@ def main():
         return pudl01(sys.argv[2])
     if len(sys.argv) == 2 and sys.argv[1] == "silicone-pandas":
         return silicone_pandas()
+    if len(sys.argv) == 2 and sys.argv[1] == "sample":
+        return sample()
+    if len(sys.argv) == 2 and sys.argv[1] == "eew02":
+        return eew02()
     print(__doc__)
     return 2
 
