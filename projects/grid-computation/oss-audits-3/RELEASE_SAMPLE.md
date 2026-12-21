@@ -45,7 +45,11 @@ Results:
 - **WPL-02.** The power curve no longer depends on turbine order: the difference is 0.00 W.
 - **DEMAND-03.** −25, −21, 40.5 and 45 °C fall cleanly into the boundary intervals.
 
-**Not applied.** OCHRE-04, PP-08 and LINOPY-04 fail on context in the releases (ochre-nrel 0.9.2, pandapower 3.5.6, linopy 0.10.1).
+**Hand-ported.** PP-08's patch fails on context in pandapower 3.5.6, which has the same three expressions at a different indentation. The port is kept in `top25_patch_check.py`'s `PORTS`. The adapted repro then exits 0. The Ward and extended-Ward injections on the passive external network are 0, and the full and equivalent networks agree at 1.10 pu.
+
+**Not tested.**
+- **LINOPY-04.** Three of its four hunks apply to linopy 0.10.1. The patch imports `_non_unit` from `linopy.persistent.snapshot`, which exists only on the development branch, so the copy fails to import.
+- **OCHRE-04.** Two of its three hunks fail in ochre-nrel 0.9.2. Its two-speed control code differs, and a port was not attempted.
 
 ## Limits
 

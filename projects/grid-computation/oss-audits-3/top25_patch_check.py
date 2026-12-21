@@ -14,7 +14,8 @@ CRLF target files are converted to LF first. Three cases whose patches do not
 apply to the release (OCHRE-03, PP-05, PANDAPIPES-03) get the same edit as
 exact string replacements, listed in PORTS, as do batch 2's LINOPY-01 and
 LINOPY-02 (see ../oss-audits-2/REVIEW.md) and batch 1's PP-01, PP-02,
-PP-03 and PYPSA-01 (see ../oss-audits/REVIEW.md). A port may edit several files. Then run the case's repro (see
+PP-03 and PYPSA-01 (see ../oss-audits/REVIEW.md), and the
+sampled PP-08 (see RELEASE_SAMPLE.md). A port may edit several files. Then run the case's repro (see
 top25_release_check.py for adapted copies) with PYTHONPATH=OUTDIR/CASE and
 expect exit 0.
 """
@@ -77,6 +78,14 @@ PORTS = {
          "normfactor_from = base_factor * t_from * fluid.get_compressibility(*args_from) / p_from"),
         ("normfactor_to = factor * fluid.get_compressibility(*args_to) / p_to",
          "normfactor_to = base_factor * t_to * fluid.get_compressibility(*args_to) / p_to")]),
+    # Batch 3 sample (RELEASE_SAMPLE.md), pandapower 3.5.6: the same three expressions, other indentation.
+    "PP-08": ("pandapower/grid_equivalents/ward_generation.py", [
+        ("ward_parameter_no_power.shunt[i].real * sn / (net_external.res_bus.vm_pu[target_bus] ** 2),",
+         "ward_parameter_no_power.shunt[i].real * sn,"),
+        ("-ward_parameter_no_power.shunt[i].imag * sn / (net_external.res_bus.vm_pu[target_bus] ** 2),",
+         "-ward_parameter_no_power.shunt[i].imag * sn,"),
+        ("xward_parameter_no_power.shunt[i].real * sn / xward_parameter_no_power.vm_pu[i] ** 2,",
+         "xward_parameter_no_power.shunt[i].real * sn,")]),
     # Batch 1 (oss-audits/patches), pandapower 3.5.6: the same edits; the release differs only in formatting.
     "pandapower_01_opf_gen_vm_limits": ("pandapower/build_gen.py", [
         ('        v_max_bound = ppc["bus"][gen_buses, VMAX] < net["gen"]["max_vm_pu"].values[gen_is]\n',
