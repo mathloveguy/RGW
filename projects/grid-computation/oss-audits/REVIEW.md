@@ -28,7 +28,7 @@
 
 **What the OCHRE check adds.** The dropped voltage hides the reversed scaling. A released dwelling in co-simulation therefore responds to no voltage at all. Restoring the voltage path alone would expose the reversal. With the package's default ZIP parameters, real power at 0.95 pu would be 0.744 of nominal rather than 0.979 for heat pump heaters and pool, spa and well pumps, and 0.731 rather than 0.934 for refrigerators and freezers. Across the 32 rows used by OCHRE the error is −23.9% to +10.8% at 0.95 pu and −9.3% to +29.7% at 1.05 pu. A fix should change both together. The shipped `test_run_zip` encodes the intended scaling, but all seven tests in that module fail during setup under the current API, so none guards it.
 
-**What the OCHRE lockout check adds.** A counterfactual in the harness changes one line: a locked-out heat pump counts as zero capacity when the backup is sized. It is not the stored patch, which does not apply to the 0.9.2 wheel. In the 14-day case, unmet heating falls from 3.034 to 0.000 °C-h and the lowest indoor margin from −0.76 to −0.04 °C. The heating peak falls from 10.645 to 8.508 kW, the whole-home peak from 12.716 to 8.894 kW and heating electricity rises from 788.15 to 800.24 kWh. These are outputs for one simulated house in Denver weather. The −1.11 °C lockout is the user setting from the earlier case, not the package default.
+**What the OCHRE lockout check adds.** A counterfactual in the harness changes one line: a locked-out heat pump counts as zero capacity when the backup is sized. The stored patch also applies to the 0.9.2 wheel once `HVAC.py` is converted from CRLF to LF line endings. It gives the same results ([below](#fixes-on-the-releases)). In the 14-day case, unmet heating falls from 3.034 to 0.000 °C-h and the lowest indoor margin from −0.76 to −0.04 °C. The heating peak falls from 10.645 to 8.508 kW, the whole-home peak from 12.716 to 8.894 kW and heating electricity rises from 788.15 to 800.24 kWh. These are outputs for one simulated house in Denver weather. The −1.11 °C lockout is the user setting from the earlier case, not the package default.
 
 **What the pandapipes reverse-flow check adds.** The [earlier script](repro_pandapipes_01_gas_reverse_flow_temperature.py) calls `Fluid.get_normal_compressibility`, which 0.18.0 lacks, so this check compares the two drawings directly. The pressure-drop ratio, 0.8937, is close to the ratio of the outlet temperature to the mean of the end temperatures, 0.8945. That is the expected result if the solver takes the outlet temperature as the mean. The effect vanishes for an isothermal pipe and grows with the temperature change: −1.7%, −4.9% and −10.6% at 20, 40 and 80 °C supply. The source changes of the [stored patch](patches/pandapipes_01_gas_reverse_flow_temperature.patch) apply to the release; its test change does not. With them, both drawings agree to the printed precision on both backends. The 479 bundled tests in `pipeflow_internals`, `openmodelica_comparison` and `api` pass as they do on the unpatched release, with the same three expected failures. Whether [PR 886](https://github.com/e2nIEE/pandapipes/pull/886) changed this code on the development branch was not checked.
 
@@ -39,6 +39,31 @@
 **What the pandapipes default check adds.** In this release, 62 of the 66 `ISOPLUS_DRE` types have a heat transfer coefficient. The four `DRE700–1000_2x` types have none and are unaffected. The [earlier record](README.md) said all 66.
 
 **Limits.** Only PyPI releases were checked. This session could not read the upstream repositories, so development branches and issues opened since the earlier audit remain unchecked. A release check shows that installed versions behave this way, not that maintainers regard it as a defect. Search existing issues before any report.
+
+## Fixes on the releases
+
+21 December 2026 · The 16 stored patches were applied to copies of the installed releases with [`../oss-audits-3/top25_patch_check.py`](../oss-audits-3/top25_patch_check.py). The helper skips test hunks and converts CRLF files to LF first. Each release-check script was then run twice, on the release and with `PYTHONPATH` set to the copy. The scripts exit 0 when the release behaves as recorded, so a fix shows as exit 1 with the expected values.
+
+**Nine reviewed fixes remove the recorded behaviour on the releases:**
+
+| Case | How the patch applied | Release → patched copy |
+|---|---|---|
+| OCHRE-01 | After CRLF → LF | (P, Q) at 0.95 pu: (2.0000, 0.9025) → (1.8050, 1.0000), the expected values; also at 1.05 pu |
+| OCHRE-02 | After CRLF → LF | 14-day case: 258 missed steps below lockout → 0; unmet heating 3.034 → 0.000 °C-h; heating peak 10.645 → 8.508 kW. These match the harness counterfactual exactly. |
+| OEMOF-01 | Unchanged | New capacity under `NonConvex` operation: 100 → 40 MW, as under convex operation |
+| OEMOF-02 | Unchanged | `H_L_FG_min_def` and `Q_min_res` constraints built: 0 → 24 each |
+| PANDAPIPES-01 | Fuzz 2 in `derivative_toolbox_numba.py`, offset in `result_extraction.py` | Reversed single pipe: pressure drop 0.863759 → 0.966540 bar, equal to forward; ring flow difference +2.88% → 0 |
+| PANDAPIPES-02 | Unchanged | Stored `text_k` with it omitted: 0 → 283.15 K; outlet 63.93 → 80.59 °C; loss ratio 4.781 → 1.000 |
+| PVLIB-01 | Unchanged | Returned gradient −0.830086 → −0.155528 A/V against a centered difference of −0.155407 |
+| PVLIB-02 | Unchanged | `results.ac`: DataFrame of single-diode columns → Series |
+| PYPSA-03 | Offset | Transformer `sum(p0 + p1)`: 0 → 2.292947, equal to the solved loss |
+
+**Not tested.**
+- **Patches that fail on the releases.** PP-01, PP-02 and PP-03 fail on context in pandapower 3.5.6. PYPSA-01 fails in pypsa 1.4.0. No hand ports were attempted.
+- **PYPSA-02.** It targets `Store.cycles_max`, which the release lacks.
+- **ATLITE-01 and ATLITE-02.** Both patches apply, but no release check exercises either fix. ATLITE-01's check concerns dataset inputs only.
+
+A fix that makes its check pass is not shown to be complete or free of side effects. The bundled test suites were not run.
 
 ## Original small checks
 
