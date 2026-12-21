@@ -1,6 +1,6 @@
-# Independent check of the Schwarz-plus-Cauchy step
+# Independent check of the Schwarz-plus-Cauchy step and the convexity bounds
 
-21 December 2026 · AI check in a separate session, not an expert review · Checker: [schwarz_cauchy_check.py](schwarz_cauchy_check.py) (numpy, about 25 s, 54 checks)
+21 December 2026 · AI check in a separate session, not an expert review · Checkers: [schwarz_cauchy_check.py](schwarz_cauchy_check.py) (numpy, about 25 s, 54 checks) and [heavy_return_p3_check.py](heavy_return_p3_check.py) (numpy, about 20 s, 11 checks)
 
 **The step is valid as written in all three places it is used:**
 
@@ -10,7 +10,9 @@
 
 The derivative chain of REDUCED_NEUTRAL Proposition 2 closes, with a lower bound of 0.488224 on $(|w|^2)''$. No proof or conclusion changes.
 
-Eight decimals printed in those documents fall slightly on the wrong side of the exact bound. The checkers use the exact rationals, so these are display roundings only. HEAVY_RETURN Proposition 3 was not checked.
+[HEAVY_RETURN](HEAVY_RETURN.md) Propositions 2 and 3 also hold: the proof steps check, and every entry of the four-piece table reproduces from the stated formulas.
+
+Eight decimals printed in those documents fall slightly on the wrong side of the exact bound. The checkers use the exact rationals, so these are display roundings only.
 
 ## The argument
 
@@ -85,9 +87,48 @@ The polydisc bound $M_N$ is about 200 times the sampled maximum of $|N|$. In RED
 
 A rigorous sharper bound on $|F|$ could narrow $\eta_5$, $\eta_6$ and the import-flip brackets for $|b|\le2|a|$. One route is interval evaluation on the polydisc, or the $\sum u_i$ cancellation of Lemma A carried to complex $t$. The sampled maximum is not a proof, and this was not attempted.
 
+## HEAVY_RETURN Propositions 2 and 3
+
+**The derivative equations.** With $\kappa_i=\bar\zeta t_ip_i^2$, the first-derivative equation $g_i=\delta_{ij}p_i-\kappa_i(\overline{g_i}+\bar\beta\bar S)$ follows from $\partial p_i=-p_i^2\overline{\partial z_i}$.
+
+- The second derivative is $g_i'=F_i-\kappa_i(\overline{g_i'}+\bar\beta\bar S')$, with $F_i=-2\delta_{ij}p_i^2\overline{\partial z_i}+2t_ip_i^3\overline{\partial z_i}^2$.
+- That gives the stated bounds $|F_j|\le2d^2m_j+2qd^3m_j^2$ and $|F_l|\le2qd^3m_l^2$.
+
+**The cancellation sums.** The bounds on $|\sigma|$ and $|\sigma_u|$ follow from $p_i^2=u_i^2(1-\overline{e_i}p_i)^2$, $u_i^3=1$, $\overline{e_i}=\bar\zeta t_i\overline{p_i}+\bar c$, (I3) and Lemma 1.
+
+**Summing the $g$ equation.** This gives $|S|(1-\rho|\sigma|-3\rho\epsilon^2/(1-\epsilon))\le d/(1-\epsilon)$, and the same steps give $|S'|$ and $|w''|$.
+
+**Replaying the bounds.** The checker replays Proposition 2's iteration from the a-priori ball $R_0=0.22776$ in floating point, without reusing `heavy_return.py`. It settles at $\lambda=0.015933$, $|S_h|\le0.017464$, $|w|\le0.018273$ and $r=0.085828$.
+
+The four pieces give the following. Every value matches the table to its printed digits.
+
+| Piece | $r$ | $\lvert w\rvert$ | $\lvert w'\rvert$ | $\lvert w''\rvert$ | Margin |
+|---|---|---|---|---|---|
+| 1 | 0.0322672 | 0.00490785 | 0.753878 | 16.6677 | 0.486529 |
+| 2 | 0.0494588 | 0.0094582 | 0.744198 | 17.9636 | 0.383928 |
+| 3 | 0.0673061 | 0.0139121 | 0.733345 | 19.4561 | 0.267119 |
+| 4 | 0.0858277 | 0.0182732 | 0.72093 | 21.1913 | 0.132509 |
+
+Without the split, one piece over $[0,\lambda]$ still closes, with margin 0.0282. The split raises the constant from 0.0282 to 0.1325; convexity holds either way.
+
+**Sampled operating points.** 1,200 points were sampled with $|w|\le k=3/220$ and $|\beta|\le4$, about half of them at $|\beta|=4$. A point is a box whose single vertex passes the test. Derivatives come from Cauchy integrals in each $t_j$.
+
+- **Location.** Sampled $|\ell|\le0.014456$, $|w|\le0.013630$ and $|z-u|\le0.074231$, all inside Proposition 2's bounds.
+- **Derivative bounds by piece.** Every sample meets its own piece's bounds.
+
+| Piece | $\lvert w'\rvert$ at least | $\lvert w''\rvert$ at most | Margin at least |
+|---|---|---|---|
+| 1 | 0.835 | 12.53 | 0.687 |
+| 2 | 0.831 | 13.53 | 0.649 |
+| 3 | 0.839 | 14.37 | 0.652 |
+| 4 | 0.864 | 14.44 | 0.653 |
+
+The smallest sampled margin is 0.649, against the bound 0.1325.
+
+Points of boxes with good vertices satisfy $|w|\le k$ by the Theorem. This sampling therefore covers the right set, but it presupposes the result for interior points. It is a consistency check, not an independent proof.
+
 ## Not covered
 
-- HEAVY_RETURN Proposition 3.
 - The exact series code that produces $A_n$. The FFT coefficients are consistent with it but do not verify it.
 - PHASE_ORDER's claim that the physical root lies within 0.07 of $u$. B1 confirms numerically that the complexified fixed point is the physical root.
 - An expert's review, and formalisation in a proof assistant.
