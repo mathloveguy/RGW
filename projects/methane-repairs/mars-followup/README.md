@@ -33,6 +33,10 @@ Multiple satellites can observe one event. We count distinct UTC days at each gr
 
 Seven carry the six-month status `Potentially ceased`, including LBY_S_101 despite September detections. Five have `feedback_operator=No`. For comparison, [TKM_S_406](https://wedocs.unep.org/server/api/core/bitstreams/c844f45e-7bcb-4efc-a636-800724751ba5/content) reports a 7 March 2026 flowline repair and [YEM_S_004](../README.md) an indefinite shutdown. Neither has a later-month row. Silence cannot prove sustained performance.
 
+## Coverage beyond the case label
+
+[Catalogue polygon checks](overlap/) find another plume in an overlapping image at least once in 33 of the 34 cases on days with no reported case plume. Only 25 have such images in both half-years. Counting different IDs within 150 m changes the one-year total from seven to nine, including another published case. The MARS coordinates repeat assigned source points, so label changes and separate equipment cannot be distinguished by distance alone.
+
 ## Limits and next check
 
 Check dated component work and restart records against repeat surveys and later archive revisions. The export lacks a complete record of clear passes, detection limits for quiet observations, operating state and dated notices. [Publication lags notification by at least 30 days](https://methanedata.unep.org/dict-mars-response-rates). The [online dictionary](https://methanedata.unep.org/dict-mars-plumes) defines `insert_date` as database entry, while the bundled dictionary p. 5 repeats the modification definition. Neither dates a notice. See pp. 10–11 for status definitions.

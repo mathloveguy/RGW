@@ -2,6 +2,8 @@
 
 **Priority on 21 December 2026.** [California's landfill notification forms](landfill-response/FORMS.md) have a December 29 feedback date. One label starts a reporting clock at physical repair, although the rule uses the first successful recheck of each finding. [A dated landfill case](landfill-response/) illustrates the risk of attributing nearby emissions to repaired equipment. The first later public scene shows two other origins more than 300 m away, one within 10 m of a different pre-existing origin. The match to the reported intervention is conditional.
 
+**Preventing releases.** [Two proposed holes at Maules Creek and a federal review](open-cut-coal/) give a chance to preserve gas predictions before results arrive. Check whether later measurements change mitigation before extraction. At [Hunter Valley](open-cut-coal/HVO.md), test the coverage of pre-drainage before crediting it across the mine. Ask for annual gas balances and the net methane destroyed in each zone. About 35% of the indicated target pool falls in the first three years of the assessment.
+
 ## What to retain when a site reports a repair
 
 | Evidence to retain | Why it changes the interpretation |
@@ -10,7 +12,7 @@
 | First report and amendments | In [California utility filings](california-utilities/), six of 587 apparent repairs within a week were later dated 73–343 days from discovery. |
 | A repair record independent of a quiet reading | In the [Alberta trial](controlled-trial/), all 132 follow-up zeros among 442 initially positive pairs carry repair labels. The classification uses the observed result. The difference by assignment is imprecise. |
 | Local operating state and a dated comparison | In [New Mexico](new-mexico/), 20 of 185 locations have gas reports on first detection dates versus 7.125 on average after shifting dates at the same locations. Incident dates alone do not identify what was operating at overpass. |
-| Later observations and coverage | [UNEP cases](mars-followup/) show one of 34 IDs with another plume by six months and seven by twelve. A [Kazakhstan coverage check](mars-followup/coverage/) shows how few footprints can separate action and redetection. |
+| Later observations and coverage | [UNEP cases](mars-followup/) show one of 34 IDs with another plume by six months and seven by twelve. [Other detections in overlapping images](mars-followup/overlap/) give evidence of coverage in both half-years for 25 cases. A [Kazakhstan coverage check](mars-followup/coverage/) shows how few footprints can separate action and redetection. |
 
 **Next check.** Compare the final California forms with the drafts and look for operating logs, initial concentrations and later measurements tied to the same event. For international cases, separate calendar time from observation opportunities and component identity. No external adoption or avoided emissions are established.
 

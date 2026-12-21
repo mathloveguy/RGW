@@ -1,0 +1,17 @@
+selection,fold_basis,assignment,folds,repeats,model,mean_bias,mean_mae,mean_rmse,mean_same_well_weight,min_rmse,max_rmse
+no_comments,well,rows,16,20,depth,-0.1741,1.739,2.1507,0.875,2.1358,2.1693
+no_comments,well,grouped,16,1,depth,-0.0733,1.9193,2.319,0,2.319,2.319
+no_comments,well,rows,16,20,depth_idw,0.1171,0.9286,1.4418,0.875,1.3424,1.6561
+no_comments,well,grouped,16,1,depth_idw,0.6236,1.3966,1.7536,0,1.7536,1.7536
+no_comments,longitude,rows,4,20,depth,-0.1822,1.7388,2.1548,0.85,2.126,2.2444
+no_comments,longitude,grouped,4,1,depth,0.2289,1.9246,2.3613,0,2.3613,2.3613
+no_comments,longitude,rows,4,20,depth_idw,0.05,0.9585,1.4997,0.85,1.3265,1.7031
+no_comments,longitude,grouped,4,1,depth_idw,0.9094,1.8549,2.2518,0,2.2518,2.2518
+all_located_intervals,well,rows,25,20,depth,0.1856,1.5453,1.9745,0.96,1.9632,1.9878
+all_located_intervals,well,grouped,25,1,depth,0.2362,1.6568,2.1079,0,2.1079,2.1079
+all_located_intervals,well,rows,25,20,depth_idw,0.0993,0.7101,1.1534,0.96,1.1259,1.1907
+all_located_intervals,well,grouped,25,1,depth_idw,0.4643,1.2264,1.5473,0,1.5473,1.5473
+all_located_intervals,longitude,rows,4,20,depth,0.19,1.5502,1.9812,0.942,1.958,2.003
+all_located_intervals,longitude,grouped,4,1,depth,0.4332,1.7738,2.2407,0,2.2407,2.2407
+all_located_intervals,longitude,rows,4,20,depth_idw,0.091,0.7305,1.1735,0.942,1.1053,1.2186
+all_located_intervals,longitude,grouped,4,1,depth_idw,0.6654,1.6417,2.0739,0,2.0739,2.0739
