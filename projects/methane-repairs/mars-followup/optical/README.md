@@ -4,7 +4,7 @@
 
 We reprocessed small optical windows from **1,146** public Sentinel-2 granules. These are many of the same satellite passes used by UNEP. This is a check on coverage and a simple triage rule. No new plume, emission rate, operating state or avoided release is inferred. It does not evaluate the operational MARS model.
 
-A [separate 74-image Oman comparison](../SEPARATION.md) examines two locations in the same scene. It is outside the five cases here.
+A [separate Oman comparison](../SEPARATION.md) examines two locations in 74 images around the intervention and 35 from the earlier season. It is outside the five cases here.
 
 ## Two cases where later observations are known
 

@@ -18,6 +18,7 @@ from window import BANDS, Remote, cut, location
 SID = "OMN_S_002"
 DATE = date(2024, 1, 16)
 WINDOW = DATE-timedelta(days=183), DATE+timedelta(days=183)
+PRIOR = date(2023, 1, 17), date(2023, 7, 16)
 GRID = "T40QCL"
 LANDSAT = "9190ecc359d543cbebd21789bd3a729984711eac513ad03525a85ac87dd410a8"
 
@@ -38,7 +39,8 @@ def fetch(root, source, features):
         print(index, len(features), f["id"], remote.calls, remote.size, flush=True)
 
 
-def inputs(path, root, download):
+def inputs(path, root, download, prior=False):
+    window = PRIOR if prior else WINDOW
     if sha256(path.read_bytes()).hexdigest() != ARCHIVE:
         raise ValueError("Review changed archive before updating")
     with ZipFile(path) as z:
@@ -49,10 +51,11 @@ def inputs(path, root, download):
         known = [r["plume_date_utc"][:10] for r in table("plumes") if r["tile"].startswith("S2")]
     if download:
         root.mkdir(parents=True, exist_ok=True)
-        inventory(root, SID, source, WINDOW)
+        inventory(root, SID, source, window)
     features = choose(root, SID, GRID)
     days = [date.fromisoformat(f["properties"]["datetime"][:10]) for f in features]
-    assert len(set(days)) == len(days) and min(days) >= WINDOW[0] and max(days) <= WINDOW[1]
+    assert len(set(days)) == len(days) and min(days) >= window[0] and max(days) <= window[1]
+    known = [t for t in known if window[0] <= date.fromisoformat(t) <= window[1]]
     assert set(known) <= set(map(str, days))
     if download:
         fetch(root, source, features)
@@ -79,6 +82,8 @@ def comparison_points(path, source):
 def measure(root, feature, source, points, known):
     day = feature["properties"]["datetime"][:10]
     period = "before" if day < str(DATE) else "after" if day > str(DATE) else "action"
+    if day < str(WINDOW[0]):
+        period = "prior"
     assert feature["properties"]["proj:epsg"] == 32640
     r, c = location(feature, source)
     dx, _, x0, _, dy, y0 = feature["assets"]["scl"]["proj:transform"]
@@ -102,8 +107,10 @@ def measure(root, feature, source, points, known):
 
 
 def summarize(table):
-    for period in ("before", "action", "after"):
+    for period in ("prior", "before", "action", "after"):
         sample = [r for r in table if r["period"] == period]
+        if not sample:
+            continue
         usable = [r for r in sample if r["source_complete"] and r["peak_complete"]]
         print(period, "total", len(sample), "complete", len(usable))
         for code in (7000, 9000, 11000):
@@ -127,8 +134,9 @@ if __name__ == "__main__":
     parser.add_argument("cache", type=Path)
     parser.add_argument("output", type=Path)
     parser.add_argument("--fetch", action="store_true")
+    parser.add_argument("--prior", action="store_true", help="Earlier Jan–Jul comparison in a separate cache")
     args = parser.parse_args()
-    source, known, fs = inputs(args.archive, args.cache, args.fetch)
+    source, known, fs = inputs(args.archive, args.cache, args.fetch, args.prior)
     points = comparison_points(args.s2_chip, source)
     table = sorted((measure(args.cache, f, source, points, known) for f in fs),
                    key=lambda item: item["day"])

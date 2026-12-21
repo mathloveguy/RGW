@@ -14,6 +14,8 @@ On the **8 January** image, the portal reports a Sentinel-2 methane plume. The s
 
 The two location signals are not unique in this scene. Other pixels in the 2.02 km window also exceed 0.8 on 24 earlier and 27 later dates. Both discs contain valid nonzero band inputs on every acquisition. Requiring at least 80% of a disc to carry scene class 4 or 5 gives 1/35 earlier and 1/25 later at the source, 2/36 and 20/22 at the second point. We retain the broader screen because brightness can itself affect scene classification.
 
+**Prior-year comparison.** To check a seasonal explanation, we added [35 acquisitions](optical/prior.csv) from 17 January through 16 July 2023 after seeing the preceding result. All have complete inputs. At the same 0.8 cut, the source exceeds on 0/35 dates and the second point on 1/35, compared with 1/37 and 26/37 in the 2024 follow-up. Elsewhere in the window at least one pixel exceeds on 29/35 prior dates. The second point's frequent bright signal is unusual even for that season in this limited comparison. One earlier season cannot control for other changes.
+
 ## Interpretation
 
 Daytime shortwave infrared measurements can be sensitive to [high-temperature sources and reflected sunlight](https://www.mdpi.com/2072-4292/15/19/4760). The cutoffs are descriptive. The second point was selected for brightness during the follow-up period. Jointly bright pixels do not identify a flare, establish its operating status or measure methane. Registration, saturation, bright surfaces, atmospheric correction, season and multiple pieces of equipment can affect the result. The working question is whether the operational review associated the [31 January label](OMAN.md) with the component addressed on the 16th. The image comparison alone cannot answer it.
@@ -26,6 +28,8 @@ Use the [Landsat chip](OMAN.md#resolve-and-reproduce) and [optical environment](
 out=$(mktemp -d)
 python3 optical/separation.py /path/to/mars.zip "$meta/oman/s2.tif" "$out" "$out/separation.csv" --fetch
 diff -u optical/separation.csv "$out/separation.csv"
+python3 optical/separation.py /path/to/mars.zip "$meta/oman/s2.tif" "$out/prior" "$out/prior.csv" --fetch --prior
+diff -u optical/prior.csv "$out/prior.csv"
 ```
 
 The [reader](optical/separation.py) checks the two file digests and the projected grid, then samples the 20 m T40QCL data for 183 days on each side. The 0.8 cutoff is a strict comparison with raw digital number 9,000. The catalog may change. For offline replay reuse the cache, omit `--fetch` and provide a new output path.
