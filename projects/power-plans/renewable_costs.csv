@@ -1,0 +1,142 @@
+utility_name_ferc1,plant_name_ferc1,plant_type,year,capacity_mw,capex_total,cost_per_kw,capacity_factor
+Florida Power & Light Company,Bluefield Preserve,photovoltaic,2023,74.5,78950157.0,1060.0,0.222
+Florida Power & Light Company,Anhinga,photovoltaic,2023,74.5,80316242.0,1078.0,0.197
+"Duke Energy Florida, Inc.",Bay Ranch,photovoltaic,2023,97.0,105300477.0,1086.0,0.0
+Florida Power & Light Company,Flowers Creek,photovoltaic,2023,74.5,81985298.0,1100.0,0.211
+Florida Power & Light Company,Blackwater River,photovoltaic,2023,74.5,82441463.0,1107.0,0.216
+Florida Power & Light Company,Pink Trail,photovoltaic,2023,74.5,84135519.0,1129.0,0.226
+Florida Power & Light Company,First City,photovoltaic,2023,74.5,85628916.0,1149.0,0.196
+Florida Power & Light Company,Cavendish,photovoltaic,2023,74.5,86266566.0,1158.0,0.178
+Florida Power & Light Company,Chipola River,photovoltaic,2023,74.5,86732016.0,1164.0,0.237
+Florida Power & Light Company,Etonia Creek,photovoltaic,2023,74.5,87929927.0,1180.0,0.237
+Florida Power & Light Company,Shirer Branch,photovoltaic,2023,74.5,88669552.0,1190.0,0.284
+Florida Power & Light Company,Apalachee,photovoltaic,2023,74.5,89193120.0,1197.0,0.22
+Florida Power & Light Company,Saw Palmetto,photovoltaic,2023,74.5,90421848.0,1214.0,0.273
+Florida Power & Light Company,Wild Azalea,photovoltaic,2023,74.5,91261658.0,1225.0,0.266
+Florida Power & Light Company,Everglades,photovoltaic,2023,74.5,93587311.0,1256.0,0.223
+Otter Tail Power Company,Hoot Lake Solar,photovoltaic,2023,50.0,62917299.0,1258.0,0.167
+Florida Power & Light Company,Cypress Pond,photovoltaic,2023,74.5,93750440.0,1258.0,0.262
+Florida Power & Light Company,Chautauqua,photovoltaic,2023,74.5,96109664.0,1290.0,0.259
+Tampa Electric Company,Lake Mabel Solar,photovoltaic,2023,74.5,98595484.0,1323.0,0.203
+Tampa Electric Company,Alafia Solar,photovoltaic,2023,60.0,84245975.0,1404.0,0.224
+Tampa Electric Company,Juniper Solar,photovoltaic,2023,70.0,102301651.0,1461.0,0.24
+Wisconsin Power and Light Company,Onion River,photovoltaic,2023,150.0,226913674.0,1513.0,0.195
+VIRGINIA ELECTRIC AND POWER COMPANY,Solidago Solar,photovoltaic,2023,22.0,33579345.0,1526.0,0.179
+Arizona Public Service Company,Agave,photovoltaic,2023,150.0,233862534.0,1559.0,0.285
+Tampa Electric Company,Dover Solar,photovoltaic,2023,25.0,39260456.0,1570.0,0.221
+Wisconsin Power and Light Company,Crawfish River,photovoltaic,2023,75.0,120994458.0,1613.0,0.199
+Wisconsin Power and Light Company,Wautoma,photovoltaic,2023,99.0,165122863.0,1668.0,0.216
+VIRGINIA ELECTRIC AND POWER COMPANY,Piney Creek Solar,photovoltaic,2023,86.0,150248919.0,1747.0,0.204
+Madison Gas and Electric Company,Badger Hollow 2,photovoltaic,2023,50.0,88633122.0,1773.0,0.235
+Wisconsin Electric Power Company,Badger Hollow II,photovoltaic,2023,100.0,178316245.0,1783.0,0.235
+Wisconsin Power and Light Company,Albany,photovoltaic,2023,50.0,89253322.0,1785.0,0.224
+VIRGINIA ELECTRIC AND POWER COMPANY,Winterberry Solar,photovoltaic,2023,22.0,40229033.0,1829.0,0.187
+Wisconsin Power and Light Company,Paddock,photovoltaic,2023,65.0,120896510.0,1860.0,0.237
+Interstate Power and Light Company,Pleasant Creek 1,photovoltaic,2023,50.0,93363624.0,1867.0,0.224
+Wisconsin Power and Light Company,Cassville,photovoltaic,2023,50.0,97765865.0,1955.0,0.223
+VIRGINIA ELECTRIC AND POWER COMPANY,Norge Solar,photovoltaic,2023,22.0,43868859.0,1994.0,0.183
+"Nevada Power Company, d/b/a NV Energy",Dry Lake,photovoltaic,2023,150.0,314693070.0,2098.0,0.295
+Wisconsin Power and Light Company,Beaver Dam,photovoltaic,2023,50.0,106842896.0,2137.0,0.228
+VIRGINIA ELECTRIC AND POWER COMPANY,Sycamore Solar,photovoltaic,2023,42.0,94888828.0,2259.0,0.233
+Wisconsin Power and Light Company,Springfield,photovoltaic,2023,100.0,233927259.0,2339.0,0.232
+"Entergy Arkansas, Inc.",West Memphis,photovoltaic,2024,252.0,240698552.0,955.0,0.164
+Northern States Power Company (Minnesota),Sherco Solar 1,photovoltaic,2024,264.6,353808163.0,1337.0,0.179
+Florida Power & Light Company,Monarch,photovoltaic,2024,74.5,101319033.0,1360.0,0.22
+Florida Power & Light Company,Pineapple,photovoltaic,2024,74.5,102472022.0,1375.0,0.23
+Florida Power & Light Company,Caloosahatchee,photovoltaic,2024,74.5,102632746.0,1378.0,0.236
+Florida Power & Light Company,Fourmile Creek,photovoltaic,2024,74.5,104440808.0,1402.0,0.289
+Florida Power & Light Company,Prairie Creek,photovoltaic,2024,74.5,104973078.0,1409.0,0.254
+Wisconsin Power and Light Company,Grant County,photovoltaic,2024,200.0,282787804.0,1414.0,0.215
+Florida Power & Light Company,Pecan Tree,photovoltaic,2024,74.5,107190321.0,1439.0,0.247
+Florida Power & Light Company,Turnpike,photovoltaic,2024,74.5,107306917.0,1440.0,0.262
+Florida Power & Light Company,Cedar Trail,photovoltaic,2024,74.5,108030727.0,1450.0,0.273
+Florida Power & Light Company,Canoe,photovoltaic,2024,74.5,108315024.0,1454.0,0.222
+Florida Power & Light Company,Sparkleberry,photovoltaic,2024,74.5,108598643.0,1458.0,0.254
+Florida Power & Light Company,Hendry Isles,photovoltaic,2024,74.5,108599843.0,1458.0,0.265
+Florida Power & Light Company,Big Juniper Creek,photovoltaic,2024,74.5,109022738.0,1463.0,0.255
+Tampa Electric Company,Bullfrog Creek Solar,photovoltaic,2024,74.5,109202573.0,1466.0,0.251
+Florida Power & Light Company,Three Creeks,photovoltaic,2024,74.5,109323729.0,1467.0,0.268
+Florida Power & Light Company,Sambucus,photovoltaic,2024,74.5,109397814.0,1468.0,0.258
+Florida Power & Light Company,Kayak,photovoltaic,2024,74.5,109468992.0,1469.0,0.278
+Florida Power & Light Company,Ibis,photovoltaic,2024,74.5,109678896.0,1472.0,0.204
+Florida Power & Light Company,Hawthorne Creek,photovoltaic,2024,74.5,109896007.0,1475.0,0.254
+Florida Power & Light Company,Norton Creek,photovoltaic,2024,74.5,110165733.0,1479.0,0.287
+Florida Power & Light Company,Orchard,photovoltaic,2024,74.5,110210586.0,1479.0,0.242
+Florida Power & Light Company,Georges Lake,photovoltaic,2024,74.5,110757496.0,1487.0,0.284
+Florida Power & Light Company,Buttonwood,photovoltaic,2024,74.5,110945056.0,1489.0,0.298
+VIRGINIA ELECTRIC AND POWER COMPANY,Booker's Mill Solar,photovoltaic,2024,151.0,228020138.0,1510.0,0.13
+VIRGINIA ELECTRIC AND POWER COMPANY,Fountain Creek,photovoltaic,2024,94.0,141997196.0,1511.0,0.189
+Florida Power & Light Company,Honeybell,photovoltaic,2024,74.5,113237118.0,1520.0,0.299
+Florida Power & Light Company,White Tail,photovoltaic,2024,74.5,113409187.0,1522.0,0.239
+Florida Power & Light Company,Terrill Creek,photovoltaic,2024,74.5,113670362.0,1526.0,0.249
+Florida Power & Light Company,Silver Palm,photovoltaic,2024,74.5,113956185.0,1530.0,0.238
+Florida Power & Light Company,Woodyard,photovoltaic,2024,74.5,114069471.0,1531.0,0.272
+Florida Power & Light Company,Mitchell Creek,photovoltaic,2024,74.5,114262471.0,1534.0,0.274
+Florida Power & Light Company,Nature Trail,photovoltaic,2024,74.5,116164347.0,1559.0,0.29
+Florida Power & Light Company,Beautyberry,photovoltaic,2024,74.5,119678081.0,1606.0,0.28
+Florida Power & Light Company,Wild Quail,photovoltaic,2024,74.5,121285869.0,1628.0,0.255
+MONONGAHELA POWER COMPANY,Ft. Martin,photovoltaic,2024,21.84,35793159.0,1639.0,0.132
+Interstate Power and Light Company,Pleasant Creek 2,photovoltaic,2024,150.0,264543495.0,1764.0,0.208
+UNION ELECTRIC COMPANY,Huck Finn,photovoltaic,2024,200.0,352955444.0,1765.0,0.238
+Interstate Power and Light Company,Wever Solar,photovoltaic,2024,150.0,269757558.0,1798.0,0.198
+DTE Electric Company,Sauk Solar Park,photovoltaic,2024,150.0,271041987.0,1807.0,0.204
+Tampa Electric Company,English Creek Solar,photovoltaic,2024,23.0,42442676.0,1845.0,0.227
+VIRGINIA ELECTRIC AND POWER COMPANY,Otter Creek,photovoltaic,2024,68.0,129216835.0,1900.0,0.309
+VIRGINIA ELECTRIC AND POWER COMPANY,Camellia Solar,photovoltaic,2024,22.0,42233956.0,1920.0,0.14
+"Entergy Arkansas, Inc.",Walnut Bend,photovoltaic,2024,100.0,200703873.0,2007.0,0.25
+Wisconsin Electric Power Company,Paris,photovoltaic,2024,150.0,301212975.0,2008.0,0.227
+Wisconsin Public Service Corporation,Paris,photovoltaic,2024,30.0,61051171.0,2035.0,0.227
+Interstate Power and Light Company,Creston Solar,photovoltaic,2024,50.0,101832454.0,2037.0,0.221
+Madison Gas and Electric Company,Paris Solar,photovoltaic,2024,20.0,40845249.0,2042.0,0.227
+UNION ELECTRIC COMPANY,Cass County,photovoltaic,2024,150.0,316382129.0,2109.0,0.252
+UNION ELECTRIC COMPANY,Boomtown,photovoltaic,2024,150.0,318873707.0,2126.0,0.218
+Georgia Power Company,MCINTOSH SOLAR,photovoltaic,2024,10.0,24320275.0,2432.0,0.237
+"Entergy Arkansas, Inc.",Driver,photovoltaic,2024,150.0,405565756.0,2704.0,0.38
+Public Service Company of Colorado,Rocky Mountain Solar,photovoltaic,2025,382.8,465891868.0,1217.0,0.026
+Northern States Power Company (Minnesota),Sherco Solar 2,photovoltaic,2025,281.4,344811796.0,1225.0,0.081
+Florida Power & Light Company,Green Pasture,photovoltaic,2025,74.5,104688312.0,1405.0,0.278
+Florida Power & Light Company,Thomas Creek,photovoltaic,2025,74.5,104996664.0,1409.0,0.235
+Florida Power & Light Company,Tenmile Creek,photovoltaic,2025,74.5,105214206.0,1412.0,0.271
+Florida Power & Light Company,Swallowtail,photovoltaic,2025,74.5,105826930.0,1420.0,0.254
+Tampa Electric Company,Cottonmouth Solar,photovoltaic,2025,74.5,106883174.0,1435.0,0.008
+Florida Power & Light Company,Speckled Perch,photovoltaic,2025,74.5,107127689.0,1438.0,0.283
+Florida Power & Light Company,Redlands,photovoltaic,2025,74.5,107403335.0,1442.0,0.235
+Florida Power & Light Company,Big Water,photovoltaic,2025,74.5,107477102.0,1443.0,0.272
+Florida Power & Light Company,Long Creek,photovoltaic,2025,74.5,107613316.0,1444.0,0.26
+Florida Power & Light Company,Hog Bay,photovoltaic,2025,74.5,109730954.0,1473.0,0.28
+Florida Power & Light Company,Holopaw,photovoltaic,2025,74.5,109785174.0,1474.0,0.273
+Florida Power & Light Company,Fox Trail,photovoltaic,2025,74.5,109902625.0,1475.0,0.27
+tri-state generation and transmission association (pudl determined),Dolores Canyon,photovoltaic,2025,110.0,162331527.0,1476.0,0.0
+Florida Power & Light Company,Fawn,photovoltaic,2025,74.5,113217102.0,1520.0,0.273
+El Paso Electric Company,FELINA SOLAR 100MW,photovoltaic,2025,100.0,154019215.0,1540.0,0.088
+tri-state generation and transmission association (pudl determined),Axial Basin,photovoltaic,2025,145.0,225999990.0,1559.0,0.0
+"Duke Energy Progress, Inc.",Red Bud,photovoltaic,2025,80.0,126310461.0,1579.0,0.028
+VIRGINIA ELECTRIC AND POWER COMPANY,North Ridge Solar-CE-3,photovoltaic,2025,20.0,31586995.0,1579.0,0.011
+El Paso Electric Company,FELINA SOLAR 50MW,photovoltaic,2025,50.0,80044529.0,1601.0,0.037
+DTE Electric Company,Polaris Solar Park,photovoltaic,2025,100.0,170650599.0,1707.0,0.198
+VIRGINIA ELECTRIC AND POWER COMPANY,Sebera Solar,photovoltaic,2025,18.0,36254936.0,2014.0,0.145
+Public Service Company of Oklahoma,Pixley,photovoltaic,2025,189.0,381681249.0,2019.0,0.218
+Madison Gas and Electric Company,Darien,photovoltaic,2025,25.0,50833580.0,2033.0,0.192
+Wisconsin Electric Power Company,Darien,photovoltaic,2025,187.5,390041272.0,2080.0,0.192
+Wisconsin Public Service Corporation,Darien,photovoltaic,2025,37.5,78370479.0,2090.0,0.192
+DTE Electric Company,Pine River Solar Park,photovoltaic,2025,80.0,167917271.0,2099.0,0.179
+VIRGINIA ELECTRIC AND POWER COMPANY,Quillwort Powhatan 1 Solar-CE-2,photovoltaic,2025,18.0,39587648.0,2199.0,0.221
+UNION ELECTRIC COMPANY,Vandalia,photovoltaic,2025,50.0,114021689.0,2280.0,0.005
+DTE Electric Company,Meridian Wind Park,wind,2023,224.9,269317226.0,1197.0,0.253
+PacifiCorp,Foote Creek III,wind,2023,25.2,41152764.0,1633.0,0.472
+PacifiCorp,Foote Creek IV,wind,2023,21.0,34314125.0,1634.0,0.444
+Consumers Energy Company,Heartland,wind,2023,201.0,349310044.0,1738.0,0.267
+Wisconsin Public Service Corporation,Red Barn,wind,2023,82.44,152849376.0,1854.0,0.351
+DTE Electric Company,Big Turtle Wind Park 2,wind,2023,29.4,55280124.0,1880.0,0.403
+Northern States Power Company (Minnesota),Northern Wind CV,wind,2023,100.2,198366104.0,1980.0,0.408
+PacifiCorp,Rock River I,wind,2024,53.58,95833688.0,1789.0,0.501
+Portland General Electric Company,Clearwater,wind,2024,208.2,419090666.0,2013.0,0.451
+Southwestern Electric Power Company,Diversion,wind,2024,201.0,445616809.0,2217.0,0.413
+PacifiCorp,Rock Creek II,wind,2025,402.6,771802445.0,1917.0,0.068
+PacifiCorp,Rock Creek I,wind,2025,195.2,381143976.0,1953.0,0.238
+Southwestern Electric Power Company,Wagon Wheel,wind,2025,598.0,1272067450.0,2127.0,0.044
+Public Service Company of Oklahoma,Flat Ridge 5,wind,2025,153.0,338021507.0,2209.0,0.152
+"MDU Resources Group, Inc.",Badger Wind,wind,2025,127.1,299822823.0,2359.0,0.001
+Public Service Company of Oklahoma,Flat Ridge 4,wind,2025,134.0,316863665.0,2365.0,0.252
+"Puget Sound Energy, Inc.",Beaver Creek,wind,2025,248.0,595573649.0,2402.0,0.085
+Appalachian Power Company,Top Hat,wind,2025,205.0,561659029.0,2740.0,

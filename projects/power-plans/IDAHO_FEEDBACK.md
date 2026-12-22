@@ -2,7 +2,7 @@
 
 **Unsent · 20 December 2026 · [Co-owner comparison](IDAHO_BRIDGER.md) · [Hourly evidence](IDAHO_CLOCK.md)**
 
-The [IRP calendar](https://www.idahopower.com/about-us/energy/planning-and-electrical-projects/our-twenty-year-plan/) lists February 11, 2027 at 9 a.m. Mountain for an analysis check-in. Send early enough to inform modeling. The meeting is a planning milestone. No question deadline was confirmed. The utility accepts questions through [its IRP form](https://www.idahopower.com/about-us/energy/planning-and-electrical-projects/our-twenty-year-plan/irp-questions-and-responses/) or irp@idahopower.com. Use only authorized contact information and assume questions may be public. The following text stands alone.
+The [IRP calendar](https://www.idahopower.com/about-us/energy/planning-and-electrical-projects/our-twenty-year-plan/) lists February 11, 2027 at 9 a.m. Mountain for an analysis check-in. Send early enough to inform modeling. The meeting is a planning milestone. No question deadline was confirmed. The utility accepts questions through [its IRP form](https://www.idahopower.com/about-us/energy/planning-and-electrical-projects/our-twenty-year-plan/irp-questions-and-responses/) or irp@idahopower.com. Use only authorized contact information and assume questions may be public. **Before sending,** confirm the $2,690 wind cost in Appendix C, because it was read only from a search result ([details](RENEWABLE_COSTS.md#limits)). The following text stands alone.
 
 ---
 
@@ -15,5 +15,7 @@ Before either owner commits to coal supply beyond 2027, will Idaho Power and Pac
 Please repeat the comparison using the revised hourly forecast and a delayed large-load case. Test retirement and conversion on January 1, 2031 with the same reliability target. Test physical closure with no new gas beyond committed projects. Update the canceled Jackalope wind supply and identify which gas contracts are still avoidable. Report costs, winter and summer reliability, annual plant and replacement energy, upstream methane and emissions associated with purchases and ownership changes.
 
 **Related question on flexible load.** The 2025 Load Shift case modeled $27 million lower present cost before program and additional reserve costs, while also changing solar and batteries. Test each change separately. Compare the 6–10 p.m. block with two groups moving 3–7 and 5–9 p.m. consumption into 10 a.m.–2 p.m. Include limited calls, forecast misses, rebound and existing program overlap. Please confirm the time zone. Form 1 and Form 714 agree on all three 2025 summer monthly peak dates and MW, with Form 1 reporting one hour later in each month.
+
+**Related question on wind cost.** The 2025 IRP input table lists a plant cost of $2,690 per kW for new wind, in 2026 dollars. Four wind farms finished by PacifiCorp, Portland General Electric and Puget Sound Energy in 2024 and 2025 cost $1,917 to $2,402 per kW in their owners' 2025 FERC Form 1 filings, an average of $2,057. What is the source of the $2,690 figure, and will the 2027 IRP use recent bids or completed projects?
 
 The calculations above use public records and AI assistance. They have not received independent expert review.
