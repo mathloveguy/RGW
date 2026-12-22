@@ -4,6 +4,8 @@
 
 **Nine large US utilities reported no demand response at their yearly peak hour in any year from 2019 to 2025.** Together they had 4,869 MW enrolled and spent $394 million on it in 2025. That is 15% of the national total and 22% of its cost. Demand response pays customers to cut electricity use when the grid is short.
 
+**Calling these programs more often would save little fuel.** They are worth their cost mainly if they replace new power plants or batteries. That is what regulators should ask the utilities to show.
+
 | Utility | Enrolled, 2025 | Used at peak, every year since 2019 | Cost, 2025 | Cost per kW enrolled |
 |---|---:|---:|---:|---:|
 | Florida Power & Light | 1,748 MW | none | $121 million | $69 |
@@ -24,7 +26,20 @@
 
 Enrolled customers also serve as emergency backup, and cheap backup has value even when idle. The federal survey only asks about one hour a year. Duke shows the difference. A [published account](https://www.canarymedia.com/articles/enn/commentary-demand-response-could-have-prevented-blackouts-in-north-carolina) says Duke Energy Carolinas called about 200 MW during the December 2022 storm, when it also cut power to some customers. Its 2022 survey entry leaves peak use blank. Its yearly peak that year was in summer.
 
-Most of these programs also cost less per kW than building new capacity. A new four-hour battery at [$1,820 per kW](../power-plans/battery_costs.csv) costs roughly $160–200 per kW a year, assuming a 9–11% annual charge. Baltimore's program costs about as much as that, and Tampa Electric's comes close.
+## Its value rests on avoiding new plants, not saving fuel
+
+We used each utility's own hourly marginal cost to test a simple change: call every enrolled MW in the 50 costliest hours of the year.
+
+| Utility | Cost, 2025 | Fuel saved by 50 hours of use, 2025 | Range, 2021–2025 |
+|---|---:|---:|---:|
+| Florida Power & Light | $121 million | $5.2 million | $2.4–7.9 million |
+| Duke Energy Florida | $97 million | $7.4 million | $4.1–11.0 million |
+| Tampa Electric | $34 million | $0.7 million | $0.5–1.5 million |
+| Duke Energy Carolinas | $68 million | $10.6 million | $2.6–25.0 million |
+
+These are high estimates. They assume everyone responds and nobody uses the energy later. If customers shift the use to other hours of the same day, FPL saves $0.9 million. At FPL's 2025 peak hour, extra power cost only $21 per MWh, about the same as in a typical hour. That is a likely reason the program was not called.
+
+**Avoided construction is worth far more.** A new four-hour battery at [$1,820 per kW](../power-plans/battery_costs.csv) costs roughly $160–200 per kW a year, assuming a 9–11% annual charge. If FPL's 1,748 MW replaced batteries one for one, it would avoid about $290–350 million a year for $121 million. If it replaces nothing, customers get emergency backup and little else.
 
 ## Florida is the clearest case to pursue
 
@@ -33,19 +48,21 @@ The three Florida utilities spent $252 million in 2025. State regulators have al
 - FPL told commission staff in May 2026 that it [interrupted no customers for excess load](https://www.floridapsc.com/pscfiles/library/filings/2026/02858-2026/02858-2026.pdf) in 2025 in its residential or business On Call programs.
 - The commission's [November 2026 review](https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Review.pdf) says demand response was only partly activated because enough generation was available at the yearly peak. It also says the state would keep a reserve margin of at least 22.1% through 2035 without it.
 
-So customers appear to be paying for both the backup and the plants that make it unnecessary. Either the program should be used to avoid some fuel or new capacity, or its cost needs another reason.
+So customers may be paying for both the backup and the plants that make it unnecessary. That is a statewide figure, and one utility's margin could be tighter. FPL [plans about 7,450 MW of batteries](https://www.psc.state.fl.us/library/FILINGS/2026/02640-2026/02640-2026.pdf) by 2035. The question for regulators is how much larger that plan would be without demand response.
 
 ## Questions a regulator or consumer advocate can ask
 
 1. On which dates since 2019 was each program called, for how many MW and hours?
 2. What was the measured response in the latest test or event, compared with the enrolled amount?
 3. How much new generation or storage does the resource plan avoid because of this program?
-4. What would customers save if it were also called in the 50 most expensive hours of the year?
+4. If it avoids nothing, what else justifies the cost?
 
 Michigan is another place to ask. Consumers Energy had 694 MW enrolled and used 80 MW at its 2025 peak, while [federal orders](../power-plans/FEDERAL_ORDERS.md) kept its Campbell coal plant open to meet demand.
 
 ## Limits
 
+- The fuel estimate uses the cost of one more MWh. It leaves out start-up costs, which would raise savings, and the price drop from a large cut, which would lower them.
+- The battery comparison assumes equal reliability per kW. Programs with limits on hours or customer opt-outs may count for less.
 - Utilities report these figures themselves. Some of the nine wrote zero and others left the field blank. FPL's was blank in six of the seven years. The [table](demand_response.csv) counts blank years.
 - Some reports are not measurements. Three FirstEnergy utilities in Ohio gave the same figure for seven years. FPL reported 539 MWh of residential savings for 2025 despite telling the commission that it interrupted no On Call homes for excess load.
 - Costs include administration and, in some cases, price-based programs. They are not all payments for standby.
@@ -54,6 +71,6 @@ Michigan is another place to ask. Consumers Energy had 694 MW enrolled and used 
 
 ## Reproduce
 
-[demand_response.py](demand_response.py) reads PUDL's copy of EIA's annual survey (Form 861) and writes [demand_response.csv](demand_response.csv), covering the 70 utilities with 100 MW or more. We compared the nine utilities' 2022, 2024 and 2025 entries with EIA's original files.
+[demand_response.py](demand_response.py) reads PUDL's copy of EIA's annual survey (Form 861) and writes [demand_response.csv](demand_response.csv), covering the 70 utilities with 100 MW or more. [demand_response_value.py](demand_response_value.py) prints the fuel estimates from FERC Form 714. We compared the nine utilities' 2022, 2024 and 2025 entries with EIA's original files.
 
-**Next:** get call dates and measured response for the three Florida utilities, then estimate what 50 more hours of use would save.
+**Next:** get call dates, measured response and the capacity each Florida plan credits to demand response.
