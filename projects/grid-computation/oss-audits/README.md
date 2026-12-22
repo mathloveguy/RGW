@@ -2,7 +2,7 @@
 
 Targeted code audits, self-contained reproductions, minimal fixes, and upstream regression tests for high-impact correctness bugs in widely used open-source power-system, solar, renewable-weather, district-heating, hydrogen-network, residential-electrification, and decarbonization planning tools.
 
-> **21 December 2026 update.** Read the [case review](REVIEW.md) before using these results. Ten proposals warrant human review, five need more evidence and one combined proposal has been withdrawn. The patches document local experiments. No external issue, comment or PR has been submitted for this batch.
+> **22 December 2026 update.** Read the [case review](REVIEW.md) before using these results. Thirteen proposals warrant human review, two need more evidence and one combined proposal has been withdrawn. The patches document local experiments. No external issue, comment or PR has been submitted for this batch.
 
 ---
 
