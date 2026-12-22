@@ -1,0 +1,89 @@
+diff --git a/src/pudl/transform/eia860.py b/src/pudl/transform/eia860.py
+index 489bad3..df64296 100644
+--- a/src/pudl/transform/eia860.py
++++ b/src/pudl/transform/eia860.py
+@@ -666,7 +666,10 @@ def _core_eia860__generators_multifuel(
+         & (multifuel_df["plant_id_eia"] == 56032)
+     ]
+     multifuel_df = multifuel_df.drop(dupe_pk_rows_to_drop.index)
+-    multifuel_df["max_oil_heat_input"] = multifuel_df["max_oil_heat_input"] / 100
++    # Prior to 2012 this was reported as a percentage rather than a fraction.
++    multifuel_df.loc[multifuel_df.report_date.dt.year < 2012, "max_oil_heat_input"] /= (
++        100
++    )
+     return multifuel_df
+ 
+ 
+@@ -1414,7 +1417,8 @@ def _core_eia860__cooling_equipment(
+     ce_df.loc[:, ce_df.columns.str.endswith("_thousand_dollars")] *= 1000
+     ce_df.columns = ce_df.columns.str.replace("_thousand_dollars", "")
+ 
+-    ce_df["dry_cooling_pct"] = ce_df["dry_cooling_pct"] / 100
++    # Prior to 2012 this was reported as a percentage rather than a fraction.
++    ce_df.loc[ce_df.report_date.dt.year < 2012, "dry_cooling_pct"] /= 100
+     ce_df = ce_df.rename(columns={"dry_cooling_pct": "dry_cooling_fraction"})
+ 
+     # Encoding is required here because this table is not yet getting harvested.
+diff --git a/src/pudl/transform/ferc1.py b/src/pudl/transform/ferc1.py
+index e8f80a1..4fcc46e 100644
+--- a/src/pudl/transform/ferc1.py
++++ b/src/pudl/transform/ferc1.py
+@@ -6132,11 +6132,19 @@ class DepreciationFactorsTransformer(Ferc1AbstractTableTransformer):
+     has_unique_record_ids: bool = False
+ 
+     def transform_main(self, df):
+-        """Convert $1000s to $s & standardize life cols after standard transform_main."""
++        """Convert $1000s to $s & standardize life cols after standard transform_main.
++
++        The form asks for thousands of dollars, and through 2020 most filers complied.
++        Since 2021 (XBRL) many report dollars, so those years are left as filed.
++        """
+         df = (
+             super()
+             .transform_main(df)
+-            .assign(depreciable_plant_base=lambda x: x.depreciable_plant_base / 1000)
++            .assign(
++                depreciable_plant_base=lambda x: x.depreciable_plant_base.where(
++                    x.report_year >= 2021, x.depreciable_plant_base * 1000
++                )
++            )
+             .pipe(convert_pnynmndtnhnmns_to_years, "service_life_avg")
+             .pipe(convert_pnynmndtnhnmns_to_years, "remaining_life_avg")
+         )
+diff --git a/src/pudl/transform/rus7.py b/src/pudl/transform/rus7.py
+index be9ac64..f6d753f 100644
+--- a/src/pudl/transform/rus7.py
++++ b/src/pudl/transform/rus7.py
+@@ -410,6 +410,8 @@ def _core_rus7__yearly_service_interruptions(
+         match_names=["service_interruption_cause", "observation_period", "data_cols"],
+         unstack_level=["service_interruption_cause", "observation_period"],
+     )
++    # The form asked for hours per consumer until 2007 and for minutes since 2008.
++    df.loc[df.report_date.dt.year < 2008, "saidi_minutes"] *= 60
+     df["is_total"] = df.service_interruption_cause == "total"
+     return df
+ 
+@@ -575,17 +577,17 @@ def _core_rus7__yearly_energy_purchased(
+         raw_df=raw_rus7__energy_purchased,
+         boolean_columns_to_fix=["is_supplier_eia_respondent"],
+     )
+-    # Convert units
++    # Convert units. The unit price has to go first because its name also ends in kwh.
+     df = rus.convert_units(
+         df,
++        old_unit="cents_per_kwh",
++        new_unit="dollars_per_mwh",
++        converter=10,
++    ).pipe(
++        rus.convert_units,
+         old_unit="kwh",
+         new_unit="mwh",
+         converter=0.001,
+-    ).pipe(
+-        rus.convert_units,
+-        old_unit="cents_per_mwh",
+-        new_unit="dollars_per_mwh",
+-        converter=0.01,
+     )
+     # Spot fix fuel_types
+     df["fuel_type"] = df.fuel_type.replace(

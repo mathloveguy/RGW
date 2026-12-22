@@ -2,40 +2,50 @@
 
 22 December 2026
 
-**Not everywhere. A scan of 220 tables found four columns with unit errors that we could not find reported. The original government files confirm all four.** [PUDL](https://catalyst.coop/pudl/) turns US federal energy filings into tables that analysts use directly. The errors are in both the nightly tables of 21 December and the stable release of 9 December. Two related PUDL errors are in the [triage review](../oss-audits-3/TRIAGE_REVIEW.md#report-first). Nothing has been reported to the maintainers yet.
+**Not everywhere. Five columns have wrong units and a sixth contradicts its own definition.** We found no earlier report of any of them. [PUDL](https://catalyst.coop/pudl/) turns US federal energy filings into tables that analysts use directly. The errors are in both the nightly tables of 21 December and the stable release of 9 December. A [tested patch](units.patch) fixes the five. Nothing has been reported to the maintainers yet.
+
+These join two PUDL errors already in the [triage review](../oss-audits-3/TRIAGE_REVIEW.md#report-first).
 
 ## Findings
 
 | ID | Column | Error | Evidence |
 |---|---|---|---|
-| PUDL-05 | `saidi_minutes` in the rural-cooperative [service interruption table](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/src/pudl/transform/rus7.py#L397) | 2006 and 2007 are in hours, so they are 60 times too low as minutes. Affects 11,422 rows. | The RUS form for 2006–2007 asks for "average hours per consumer". The form from 2008 asks for "average minutes". The five-year average each cooperative reports rises by a median factor of **60.98** from 2007 to 2008 (572 cooperatives) and by 1.00 in the years before and after. |
-| PUDL-06 | `depreciable_plant_base` in the FERC Form 1 [depreciation table](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/src/pudl/transform/ferc1.py#L6134-L6139) | Labelled US dollars, but a million times too low for 1994 to 2020. The function says it converts thousands of dollars to dollars, then divides by 1,000 where it should multiply. | Electric plant in service divided by the largest entry for the same utility and year has a median of **1,070,569** (3,673 pairs). The [form](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/docs/data_sources/ferc1/ferc1_blank_2025-07-31.html) asks for thousands. The original 2020 file has a median entry of 13,577, published as 13.56. |
-| PUDL-07 | `dry_cooling_fraction` in the internal EIA-860 [cooling equipment table](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/src/pudl/transform/eia860.py#L1417) | 100 times too low from 2012 on. | EIA's file has 100 for a fully dry system in 2011 and 1, formatted as a percentage, in 2012. PUDL publishes 1.0 and then 0.01. No later value exceeds 0.01 (348 rows). |
-| PUDL-08 | `max_oil_heat_input` in the EIA-860 [multi-fuel generator table](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/src/pudl/transform/eia860.py#L669) | 100 times too low in 2012, the last year with data. | EIA's file has a median of 77 in 2011 and 0.75 in 2012. PUDL publishes 0.77 and then 0.0075. |
+| PUDL-05 | `saidi_minutes`, [outages at rural cooperatives](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/src/pudl/transform/rus7.py#L397) | 2006 and 2007 are in hours, so they are 60 times too low. Affects 11,422 rows. | The RUS form for 2006–2007 asks for "average hours per consumer". The form from 2008 asks for "average minutes". Each cooperative's five-year average rises by a median factor of **60.98** from 2007 to 2008 and by 1.00 in the years before and after. |
+| PUDL-06 | `depreciable_plant_base`, [FERC Form 1 depreciation](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/src/pudl/transform/ferc1.py#L6134-L6139) | Labelled US dollars, but a million times too low for most utilities from 1994 to 2020. The code divides thousands of dollars by 1,000 instead of multiplying. | Electric plant in service divided by the largest entry for the same utility and year has a median of **1,070,569** (3,673 pairs). The original 2020 file has a median entry of 13,577, published as 13.56. |
+| PUDL-07 | `dry_cooling_fraction`, [EIA-860 cooling equipment](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/src/pudl/transform/eia860.py#L1417) (internal table) | 100 times too low from 2012 on. | EIA's file has 100 for a fully dry system in 2011 and 1 in 2012. The code divides every year by 100. No published value after 2011 exceeds 0.01 (348 rows). |
+| PUDL-08 | `max_oil_heat_input`, [EIA-860 multi-fuel generators](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/src/pudl/transform/eia860.py#L669) | 100 times too low in 2012, the last year with data. | Same cause. EIA's median is 77 in 2011 and 0.75 in 2012. PUDL publishes 0.77 and then 0.0075. |
+| PUDL-09 | `average_energy_cost_dollars_per_mwh`, [power bought by rural cooperatives](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/src/pudl/transform/rus7.py#L568-L589) | A million times too low in every year. The median is $0.00006 per MWh. | Total cost divided by energy in the same row is **1,000,003** times the published value (15,107 rows, 2006–2020). The original column is in cents per kWh. The code treats it as an energy quantity and multiplies by 0.001 instead of 1,000. |
+| PUDL-10 | `capacity_factor`, [renewable plants of rural cooperatives](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/src/pudl/transform/rus12.py#L136) | A percentage, although PUDL [defines the column](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/src/pudl/metadata/fields.py#L939) as a fraction. | Generation divided by capacity gives 0.01 of the published value in all 495 rows. PUDL's data test allows values up to 100, so the maintainers must choose whether to convert or relabel. |
 
-PUDL-07 and PUDL-08 share a cause: EIA switched from percentages to fractions in 2012, while the code divides every year by 100.
+PUDL already handles the 2012 switch from percentages to fractions [for plant ownership](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/src/pudl/transform/eia860.py#L54-L58) and boiler efficiency. It missed the two columns in PUDL-07 and PUDL-08.
 
-## Suggested fixes
+## The patch
 
-These are untested proposals. We did not run PUDL's pipeline.
+We ran PUDL's own extraction and transform code on the original RUS files for 2006–2009 and EIA files for 2011–2012, with and without the patch. [check_patch.py](check_patch.py) repeats this.
 
-- PUDL-05: multiply 2006 and 2007 by 60.
-- PUDL-06: multiply by 1,000 for years up to 2020, which leaves about 5% of utility-years wrong because they look reported in dollars. From 2021 there is no single factor. The form still asks for thousands, but about a third of utility-years look reported in dollars and a fifth in thousands of dollars.
-- PUDL-07 and PUDL-08: divide by 100 only for years before 2012.
+| | Before | After |
+|---|---|---|
+| PUDL-05, median five-year average, 2006 to 2009 | 4.4, 4.9, 294, 299 | 266, 292, 294, 299 minutes |
+| PUDL-07, fully dry system, 2011 and 2012 | 1, 0.01 | 1, 1 |
+| PUDL-08, median, 2011 and 2012 | 0.77, 0.0075 | 0.77, 0.75 |
+| PUDL-09, median price | $0.00005 per MWh | $49.90 per MWh |
 
-PUDL asks for a [human-written summary and disclosure of AI use](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/CONTRIBUTING.rst). One issue covering all four, with the evidence above, would be easier to review than four patches.
+PUDL-06 was tested on two made-up rows only. Its patch multiplies by 1,000 through 2020 and leaves later years as filed. No single factor works after 2020: the form still asks for thousands, but about a third of utility-years look reported in dollars and a fifth in thousands. About 5% of earlier utility-years also look reported in dollars and would become too high.
 
-## What the scan does
+The 96 related PUDL unit tests pass with and without the patch. We did not run the full pipeline or its data tests. A direct check shows that the two PUDL data tests on outage minutes would still pass.
 
-[scan.py](scan.py) compares each numeric column between consecutive years for the same plant, utility or other key, and lists columns whose median changes by more than a factor of two. It covers tables under 30 MB that have a date and a usable key. It takes about half a minute once the 570 MB are downloaded. [check.py](check.py) tests the four findings on five published tables. [check_sources.py](check_sources.py) reads the units from the original RUS and EIA files, using the copies PUDL stores publicly. The FERC file was checked separately because it is 98 MB.
+PUDL asks for a [human-written summary and disclosure of AI use](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/CONTRIBUTING.rst). One issue covering all six is the simplest first step.
 
-The scan also found problems PUDL already knows about, which supports the method:
+## How the errors were found
 
-- 1995 pumped-storage costs sit one column to the right ([issue 1666](https://github.com/catalyst-cooperative/pudl/issues/1666), open since 2022).
-- `net_salvage_pct` and `revenue_per_kwh` mix percentages with fractions and cents with dollars. PUDL's own descriptions warn about both.
+- [scan.py](scan.py) compares each numeric column between consecutive years for the same plant, utility or other key. It lists columns whose median changes by more than a factor of two. It covered 220 tables under 30 MB, takes about half a minute after a 570 MB download, and found PUDL-05 to PUDL-08.
+- Comparing unit values with the totals beside them found PUDL-09 and PUDL-10, which affect every year equally.
+- [check.py](check.py) tests all six on the published tables. [check_sources.py](check_sources.py) reads the units from the original RUS and EIA files, which PUDL stores publicly.
 
-Most other jumps look like accounting changes or volatile items. One deserves a question to EIA or PUDL: green-pricing revenue is about $115 per MWh for homes in 2008 to 2010, against $33 in 2007 and $20 in 2011. The form may have asked for total revenue in those three years and only the premium in others.
+The scan also found problems PUDL already knows about. Pumped-storage costs for 1995 sit one column to the right ([issue 1666](https://github.com/catalyst-cooperative/pudl/issues/1666), open since 2022). PUDL's descriptions already warn that `net_salvage_pct` and `revenue_per_kwh` mix units.
+
+Most other jumps look like accounting changes or volatile items. One is worth a question to EIA or PUDL: green-pricing revenue is about $115 per MWh for homes in 2008 to 2010, against $33 in 2007 and $20 in 2011. The form may have asked for total revenue in those three years and only the premium in others.
 
 ## Limits
 
-This is AI work without independent review. The original files were checked for 2007 and 2008 (RUS), 2011 and 2012 (EIA) and 2020 (FERC). Other years rest on the published values. The scan misses errors that affect all years equally and errors confined to a few records. It caught PUDL-06 only because the scaling changed in 2021. We searched PUDL's issues and pull requests by column and table name, which can miss a report worded differently. We have not measured any effect on published studies.
+This is AI work without independent review. Original files were checked for 2006 to 2009 (RUS Form 7), 2011 and 2012 (EIA) and 2020 (FERC). Other years rest on published values. We searched PUDL's issues and pull requests by column and table name, which can miss a report worded differently. Errors confined to a few records, and 24 tables over 30 MB, were not covered. We have not measured any effect on published studies.
