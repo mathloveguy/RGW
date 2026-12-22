@@ -39,7 +39,7 @@ The nine include two other cases:
 - **Duke Energy Carolinas (three plants).** These units burn both fuels, and all their output is labeled coal. The area reported 16.2 TWh of coal for January–August 2026. Fuel reports show 7.5 TWh from coal and 8.6 TWh from gas. Electricity Maps already uses a blended rate there (747 kg/MWh).
 - **Petersburg 3 in Indiana.** It switched to gas in June 2026 and still counts as coal. It is about 0.5% of the Midwest grid's coal figure.
 
-EIA [asks operators](https://docs.catalyst.coop/pudl/en/latest/data_sources/eia930.html.md) to report the fuel actually used when known, and the unit's primary fuel otherwise. For the four areas above, both answers are gas.
+EIA [asks operators](https://www.eia.gov/electricity/930-content/about.html) to report the fuel actually used when known, and the unit's primary fuel otherwise. For the four areas above, both answers are gas.
 
 ## Who can use this
 
@@ -60,7 +60,7 @@ EIA [asks operators](https://docs.catalyst.coop/pudl/en/latest/data_sources/eia9
 - From April 2026 the Xcel Colorado coal figure also moves with about a fifth of the output of Laramie River, a Wyoming coal plant. We assume the area's boundary changed.
 - JEA's coal figure also includes petroleum coke.
 - EPA data end on 30 September 2026, so later months are untested. We read PUDL's copies of the EIA data and rules because EIA's site is blocked here.
-- We found no earlier report in GitHub issues for Electricity Maps, PUDL or Open Grid Emissions.
+- We found no earlier report in GitHub issues for Electricity Maps, PUDL or Open Grid Emissions, or in a web search for EIA's known issues. We could not open EIA's known-issues pages.
 
 ## Reproduce
 

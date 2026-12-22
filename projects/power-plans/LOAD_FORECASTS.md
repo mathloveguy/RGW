@@ -58,7 +58,7 @@ Two chances to ask are close. Comments on [Arizona Public Service's plan](APS_20
 
 ## Limits
 
-- **Past misses do not prove today's forecasts wrong.** Many current ones rest on data center contracts, which earlier ones did not.
+- **Past misses do not prove today's forecasts wrong.** Many current ones rest on data center contracts, which earlier ones mostly did not. Arizona Public Service may be such a case. A [secondary account](https://pacificsoftwareventures.com/newsroom/aps-arizona-data-center-power-commitment-commercial-real-estate) of its rate case says that customers without commitments are left out of its base forecast. We did not check the docket. Ask the company to confirm it and list the commitments.
 - The 51 forecasts came from 21 areas and overlap in time, so they are not independent. Counting each area once, 3 of 21 met their average forecast.
 - Growth runs from the first forecast year to four years later, and is compared with actual demand in the same years. Single years include weather.
 - We excluded forecasts whose first year was more than about 20% away from current demand, because the forecast and the meter seemed to cover different areas. We also dropped 13 results with changes of 60% or more. Every excluded fast-growth forecast that has a result also fell short.

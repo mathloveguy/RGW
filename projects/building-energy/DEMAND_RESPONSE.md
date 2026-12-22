@@ -73,4 +73,4 @@ Michigan is another place to ask. Consumers Energy had 694 MW enrolled and used 
 
 [demand_response.py](demand_response.py) reads PUDL's copy of EIA's annual survey (Form 861) and writes [demand_response.csv](demand_response.csv), covering the 70 utilities with 100 MW or more. [demand_response_value.py](demand_response_value.py) prints the fuel estimates from FERC Form 714. We compared the nine utilities' 2022, 2024 and 2025 entries with EIA's original files.
 
-**Next:** get call dates, measured response and the capacity each Florida plan credits to demand response.
+**Next:** open Duke Energy Florida's [May 2026 answers to commission staff](https://www.floridapsc.com/library/FILINGS/2026/02863-2026/02863-2026.pdf). Staff asked whether it interrupted any residential load management customers in 2025, but the search result cut off before the answer. Then get Tampa Electric's record, measured response, and the capacity each Florida plan credits to demand response.
