@@ -28,7 +28,7 @@ We compared each area's hourly "coal" figure with the hourly output EPA measured
 | Naughton 1–2 | 0.88 ± 0.04 |
 | North Valmy 1–2, April–July | 0.86 ± 0.02 |
 | North Valmy 1–2, August–September | 0.00 ± 0.00 |
-| Ordinary gas plants in the same areas | 0.00 to 0.05 |
+| Ordinary gas plants in the same areas (none tested in JEA) | 0.00 to 0.05 |
 
 EPA measures output before the plant's own use, so real coal units also score below 1. EPA's CO₂ readings confirm the fuel. Pawnee fell from about 1.0 to 0.55 tonnes per MWh when it returned in January 2026.
 
@@ -43,13 +43,13 @@ EIA [asks operators](https://www.eia.gov/electricity/930-content/about.html) to 
 
 ## Who can use this
 
-- **Trackers such as Electricity Maps.** Its [public settings](https://github.com/electricitymaps/electricitymaps-contrib/tree/0ccf408929f20b76dda78978b095b16c28262586/config/zones) use coal rates of 1,019–1,124 kg/MWh in the four areas, based on 2023 plant data. Moving these units to gas would correct the total.
+- **Trackers such as Electricity Maps.** Its [public settings](https://github.com/electricitymaps/electricitymaps-contrib/tree/0ccf408929f20b76dda78978b095b16c28262586/config/zones) use coal rates of 1,019–1,124 kg/MWh in the four areas, based on 2023 plant data. Moving these units to gas would correct the total. Its Colorado capacity figures already moved exactly Pawnee's 552.3 MW from coal to gas in January 2026, but its generation still comes from EIA's coal column.
 - **EIA and the grid operators.** Relabel the units, as Nevada did, and restate past months.
 - **Researchers.** Correct the coal column before estimating emissions or the effect of coal closures. In this repository, only an unused Duke table in the [heat study](../../industrial-heat/marginal/README.md) is affected, and it now carries a warning.
 
-## Draft report, not sent
+## Reports
 
-> EIA-930 hourly net generation still reports these units as coal although they burn natural gas: Jim Bridger 1–2 and Naughton 1–3 (PACE), Pawnee 1 and Cherokee 4 (PSCO), and Northside 3 (JEA). Hourly coal generation tracks their EPA-measured output nearly one for one in 2026. NEVP stopped counting North Valmy as coal on 31 July 2026, but January–July is unchanged. Could the balancing authorities update the energy source for these units and resubmit past data?
+The owner approved reports to EIA and Electricity Maps on 22 December 2026. [Both texts are ready](REPORTS.md). Neither has been submitted yet.
 
 ## Limits
 
@@ -60,10 +60,11 @@ EIA [asks operators](https://www.eia.gov/electricity/930-content/about.html) to 
 - From April 2026 the Xcel Colorado coal figure also moves with about a fifth of the output of Laramie River, a Wyoming coal plant. We assume the area's boundary changed.
 - JEA's coal figure also includes petroleum coke.
 - EPA data end on 30 September 2026, so later months are untested. We read PUDL's copies of the EIA data and rules because EIA's site is blocked here.
-- We found no earlier report in GitHub issues for Electricity Maps, PUDL or Open Grid Emissions, or in a web search for EIA's known issues. We could not open EIA's known-issues pages.
+- One [2024 Electricity Maps issue](https://github.com/electricitymaps/electricitymaps-contrib/issues/6370) reports Colorado coal output above installed capacity. The likely cause is different: EIA lists the Comanche coal plant under another grid area.
+- We found no earlier report of this error in GitHub issues for Electricity Maps, PUDL or Open Grid Emissions, or in a web search for EIA's known issues. We could not open EIA's known-issues pages.
 
 ## Reproduce
 
 [fuel_labels.py](fuel_labels.py) downloads the public files from PUDL in about a minute. Its `scan`, `units` and `size` commands print the results above.
 
-**Next:** with approval, send the draft to EIA and open an issue with Electricity Maps. Retest when October–December EPA data appear.
+**Next:** submit the [two approved reports](REPORTS.md), then record any reply. Retest when October–December EPA data appear.
