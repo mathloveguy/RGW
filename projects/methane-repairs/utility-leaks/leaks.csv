@@ -1,0 +1,503 @@
+operator_id_phmsa,state,year,utility,waiting,repaired,hazardous_repaired,equipment_leaks_repaired,mains_miles
+603,AR,2010,"Reliant Energy Arkla, Div Of Reliant Energy Resourc",3419,6446,1269,107,13462
+603,AR,2011,"Reliant Energy Arkla, Div Of Reliant Energy Resourc",3516,6276,2569,75,13534
+603,AR,2012,Centerpoint Energy Resources Corp.,3476,6076,2644,112,13545
+603,AR,2013,Centerpoint Energy Resources Corp.,2956,6139,2480,498,13592
+603,AR,2014,Centerpoint Energy Resources Corp.,2379,5611,2352,1756,13626
+603,AR,2015,Centerpoint Energy Resources Corp.,3474,5702,2334,2322,13652
+603,AR,2016,Centerpoint Energy Resources Corp.,5319,7448,2471,3724,13688
+603,AR,2017,Centerpoint Energy Resources Corp.,5073,8110,2474,4362,13696
+603,AR,2018,Centerpoint Energy Resources Corp.,6414,7234,2514,3801,13726
+603,AR,2019,Centerpoint Energy Resources Corp.,7180,7771,2425,4155,13773
+603,AR,2020,Centerpoint Energy Resources Corp.,7063,7313,2200,3698,13785
+603,AR,2021,Centerpoint Energy Resources Corp.,7609,7508,2736,3614,13856
+603,AR,2022,Summit Utilities Inc.,7409,7379,2707,3243,13895
+603,AR,2023,Summit Utilities Inc.,9028,6110,2487,2267,13909
+603,AR,2024,Summit Utilities Inc.,9154,5048,2759,1119,13926
+603,AR,2025,Summit Utilities Inc.,10793,5133,3010,1213,13940
+18484,CA,2010,Southern California Gas Co,3424,10359,7072,0,48868
+18484,CA,2011,Southern California Gas Co,1178,10224,6903,15,49008
+18484,CA,2012,Southern California Gas Co,8581,11028,6634,24,49715
+18484,CA,2013,Southern California Gas Co,9427,17863,7214,2436,49953
+18484,CA,2014,Southern California Gas Co,9530,34350,9098,9353,50156
+18484,CA,2015,Southern California Gas Co,10666,41625,9490,14597,50181
+18484,CA,2016,Southern California Gas Co,11044,41316,9254,16093,50356
+18484,CA,2017,Southern California Gas Co,10463,42119,9463,14835,50665
+18484,CA,2018,Southern California Gas Co,14151,43419,9531,16307,50957
+18484,CA,2019,Southern California Gas Co,9801,46076,9097,17616,51249
+18484,CA,2020,Southern California Gas Co,9899,45929,9074,16397,51424
+18484,CA,2021,Southern California Gas Co,8113,42551,8187,15758,51670
+18484,CA,2022,Southern California Gas Co,6400,46251,8741,17567,51883
+18484,CA,2023,Southern California Gas Co,4633,51686,9221,21602,52193
+18484,CA,2024,Southern California Gas Co,5212,47871,9186,21238,52362
+18484,CA,2025,Southern California Gas Co,5509,46562,8509,21417,52479
+6720,CO,2010,Atmos Energy Corporation - Colorado/Kansas,192,389,91,11,3158
+6720,CO,2011,Atmos Energy Corporation - Colorado/Kansas,170,317,74,30,3145
+6720,CO,2012,Atmos Energy Corporation - Colorado/Kansas,161,351,101,24,3150
+6720,CO,2013,Atmos Energy Corporation - Colorado/Kansas,174,252,91,5,3151
+6720,CO,2014,Atmos Energy Corporation - Colorado/Kansas,232,295,89,16,3170
+6720,CO,2015,Atmos Energy Corporation - Colorado/Kansas,205,286,118,10,3178
+6720,CO,2016,Atmos Energy Corporation - Colorado/Kansas,241,364,154,33,3190
+6720,CO,2017,Atmos Energy Corporation - Colorado/Kansas,377,472,201,88,3201
+6720,CO,2018,Atmos Energy Corporation - Colorado/Kansas,294,545,222,130,3206
+6720,CO,2019,Atmos Energy Corporation - Colorado/Kansas,454,504,213,152,3213
+6720,CO,2020,Atmos Energy Corporation - Colorado/Kansas,425,510,182,225,3228
+6720,CO,2021,Atmos Energy Corporation - Colorado/Kansas,544,609,203,305,3236
+6720,CO,2022,Atmos Energy Corporation - Colorado/Kansas,1132,841,269,369,3243
+6720,CO,2023,Atmos Energy Corporation - Colorado/Kansas,565,1703,258,1101,3195
+6720,CO,2024,Atmos Energy Corporation - Colorado/Kansas,426,1520,192,956,3224
+6720,CO,2025,Atmos Energy Corporation - Colorado/Kansas,1291,1728,229,1053,3205
+13730,IN,2010,Northern Indiana Public Service Co,385,4172,2550,728,14606
+13730,IN,2011,Northern Indiana Public Service Co,566,3611,2492,676,17307
+13730,IN,2012,Northern Indiana Public Service Co,735,5270,3564,828,16837
+13730,IN,2013,Northern Indiana Public Service Co,978,5174,3018,356,16749
+13730,IN,2014,Northern Indiana Public Service Co,1277,4020,2204,168,16879
+13730,IN,2015,Northern Indiana Public Service Co,462,3851,2402,62,17124
+13730,IN,2016,Northern Indiana Public Service Co,1071,4524,2601,90,17228
+13730,IN,2017,Northern Indiana Public Service Co,1218,3306,2383,60,17511
+13730,IN,2018,Northern Indiana Public Service Co,1282,3142,2292,114,17572
+13730,IN,2019,Northern Indiana Public Service Co,949,3185,1539,131,17659
+13730,IN,2020,Northern Indiana Public Service Co,1261,2470,1632,93,17697
+13730,IN,2021,Northern Indiana Public Service Co,1065,3399,2074,87,17748
+13730,IN,2022,Northern Indiana Public Service Co,1742,3055,2078,92,17847
+13730,IN,2023,Northern Indiana Public Service Co,3737,2758,1919,76,17968
+13730,IN,2024,Northern Indiana Public Service Co,2360,4424,1855,162,18072
+13730,IN,2025,Northern Indiana Public Service Co,2981,6015,1678,778,18136
+1640,MA,2010,Boston Gas Co,197,8773,4925,944,6282
+1640,MA,2011,Boston Gas Co,205,8747,5040,1158,6292
+1640,MA,2012,Boston Gas Co,157,6609,3668,803,6309
+1640,MA,2013,Boston Gas Co,170,6658,3675,904,6324
+1640,MA,2014,Boston Gas Co,212,7567,4217,762,6342
+1640,MA,2015,Boston Gas Co,226,8074,4805,943,6349
+1640,MA,2016,Boston Gas Co,181,7077,3759,905,6360
+1640,MA,2017,Boston Gas Co,197,9760,5069,1146,6367
+1640,MA,2018,Boston Gas Co,1380,6379,4556,392,6370
+1640,MA,2019,Boston Gas Co,932,8767,4213,629,6384
+1640,MA,2020,Boston Gas Co,608,9136,4284,669,11168
+1640,MA,2021,Boston Gas Co,481,8915,4339,717,11160
+1640,MA,2022,Boston Gas Co,542,7422,4213,378,11193
+1640,MA,2023,Boston Gas Co,522,7568,4112,820,11222
+1640,MA,2024,Boston Gas Co,486,7297,3802,768,11230
+1640,MA,2025,Boston Gas Co,584,6430,3976,632,11230
+2652,MA,2010,Nstar Gas Company,106,2720,1087,90,3141
+2652,MA,2011,Nstar Gas Company,124,2517,1118,127,3154
+2652,MA,2012,Nstar Gas Company,74,1946,727,44,3184
+2652,MA,2013,Nstar Gas Company,81,2052,852,85,3213
+2652,MA,2014,Nstar Gas Company,89,2059,892,45,3231
+2652,MA,2015,Nstar Gas Company,65,2029,840,52,3250
+2652,MA,2016,Nstar Gas Company,24,1748,737,26,3265
+2652,MA,2017,Nstar Gas Company,33,1455,696,29,3280
+2652,MA,2018,Nstar Gas Company,54,1236,681,57,3292
+2652,MA,2019,Nstar Gas Company,63,1136,641,39,3300
+2652,MA,2020,Nstar Gas Company,35,1176,599,52,3307
+2652,MA,2021,Nstar Gas Company,26,1317,637,128,3310
+2652,MA,2022,Nstar Gas Company,81,1029,534,81,3315
+2652,MA,2023,Nstar Gas Company,41,1190,666,75,3323
+2652,MA,2024,Nstar Gas Company,44,1080,605,87,3327
+2652,MA,2025,Nstar Gas Company,41,1068,595,97,3331
+40196,MA,2020,Eversource Gas Of Massachusetts,492,2340,907,275,5004
+40196,MA,2021,Eversource Gas Of Massachusetts,54,1959,649,90,5002
+40196,MA,2022,Eversource Gas Of Massachusetts,102,1183,460,216,5020
+40196,MA,2023,Eversource Gas Of Massachusetts,42,1124,484,243,5029
+40196,MA,2024,Eversource Gas Of Massachusetts,57,1062,455,224,5032
+40196,MA,2025,Eversource Gas Of Massachusetts,78,1010,460,235,5035
+12408,MI,2010,Michigan Consolidated Gas Co (Michcon),7606,11275,789,52,18645
+12408,MI,2011,Michigan Consolidated Gas Co (Michcon),9507,11209,1156,72,18711
+12408,MI,2012,Michigan Consolidated Gas Co (Michcon),4396,16553,1269,767,18791
+12408,MI,2013,Dte Gas Company,2698,15572,1213,316,18971
+12408,MI,2014,Dte Gas Company,4106,13521,886,219,19029
+12408,MI,2015,Dte Gas Company,1822,13210,1698,327,19127
+12408,MI,2016,Dte Gas Company,965,10968,2319,218,19368
+12408,MI,2017,Dte Gas Company,837,11026,2444,236,19522
+12408,MI,2018,Dte Gas Company,586,8224,2692,221,19786
+12408,MI,2019,Dte Gas Company,546,7491,2577,206,20078
+12408,MI,2020,Dte Gas Company,2066,5888,2490,142,20351
+12408,MI,2021,Dte Gas Company,992,6914,2367,155,20620
+12408,MI,2022,Dte Gas Company,856,5325,2273,174,20910
+12408,MI,2023,Dte Gas Company,1751,5038,2632,362,21251
+12408,MI,2024,Dte Gas Company,1262,4771,2584,216,21533
+12408,MI,2025,Dte Gas Company,1274,4383,2887,194,21796
+12350,MN,2010,"Centerpoint Energy Resources Corp., Dba Centerpoint Energy Minnesota Gas",520,8542,3651,6392,13213
+12350,MN,2011,"Centerpoint Energy Resources Corp., Dba Centerpoint Energy Minnesota Gas",586,8733,4697,6004,13263
+12350,MN,2012,"Centerpoint Energy Resources Corp., Dba Centerpoint Energy Minnesota Gas",678,7381,4053,5253,13323
+12350,MN,2013,"Centerpoint Energy Resources Corp., Dba Centerpoint Energy Minnesota Gas",479,7087,3905,5531,13425
+12350,MN,2014,"Centerpoint Energy Resources Corp., Dba Centerpoint Energy Minnesota Gas",394,7379,4013,5751,13556
+12350,MN,2015,"Centerpoint Energy Resources Corp., Dba Centerpoint Energy Minnesota Gas",245,6972,3944,5171,13678
+12350,MN,2016,"Centerpoint Energy Resources Corp., Dba Centerpoint Energy Minnesota Gas",166,6648,3601,4701,13771
+12350,MN,2017,"Centerpoint Energy Resources Corp., Dba Centerpoint Energy Minnesota Gas",552,6807,2960,5032,13870
+12350,MN,2018,"Centerpoint Energy Resources Corp., Dba Centerpoint Energy Minnesota Gas",1387,6572,3056,4707,13968
+12350,MN,2019,"Centerpoint Energy Resources Corp., Dba Centerpoint Energy Minnesota Gas",1973,7502,3194,5529,14113
+12350,MN,2020,"Centerpoint Energy Resources Corp., Dba Centerpoint Energy Minnesota Gas",1796,6124,2450,4347,14219
+12350,MN,2021,"Centerpoint Energy Resources Corp., Dba Centerpoint Energy Minnesota Gas",1431,6134,2263,4275,14356
+12350,MN,2022,"Centerpoint Energy Resources Corp., Dba Centerpoint Energy Minnesota Gas",937,6559,2629,4849,14608
+12350,MN,2023,"Centerpoint Energy Resources Corp., Dba Centerpoint Energy Minnesota Gas",1377,7301,3106,5729,14711
+12350,MN,2024,"Centerpoint Energy Resources Corp., Dba Centerpoint Energy Minnesota Gas",1863,7506,3670,5751,14796
+12350,MN,2025,"Centerpoint Energy Resources Corp., Dba Centerpoint Energy Minnesota Gas",2456,8881,3739,6464,14890
+11032,MO,2010,Laclede Gas Co,5781,4496,1491,1325,8462
+11032,MO,2011,Laclede Gas Co,4908,4568,1415,1289,8469
+11032,MO,2012,Laclede Gas Co,4202,4594,1286,1238,8498
+11032,MO,2013,Laclede Gas Co,5326,3786,957,646,8522
+11032,MO,2014,Laclede Gas Co,4578,4698,1548,601,8608
+11032,MO,2015,Laclede Gas Co,3643,4794,1568,811,8589
+11032,MO,2016,Laclede Gas Co,2919,4348,1363,454,8650
+11032,MO,2017,Spire Missouri Inc. East,2233,4179,1389,608,8684
+11032,MO,2018,Spire Missouri Inc. East,1959,4491,1460,751,8725
+11032,MO,2019,Spire Missouri Inc. East,1714,4982,1380,763,8765
+11032,MO,2020,Spire Missouri Inc. East,903,4020,1231,522,8818
+11032,MO,2021,Spire Missouri Inc. East,538,3585,1320,319,8829
+11032,MO,2022,Spire Missouri Inc. East,656,3654,1518,178,8823
+11032,MO,2023,Spire Missouri Inc. East,928,3092,1430,225,8835
+11032,MO,2024,Spire Missouri Inc. East,1007,5295,2337,652,8843
+11032,MO,2025,Spire Missouri Inc. East,1699,5732,2509,857,8865
+15518,NC,2010,Piedmont Natural Gas Co Inc,147,2147,1422,55,14984
+15518,NC,2011,Piedmont Natural Gas Co Inc,364,1755,1126,157,15105
+15518,NC,2012,Piedmont Natural Gas Co Inc,609,3416,1483,1232,15277
+15518,NC,2013,Piedmont Natural Gas Co Inc,959,4349,1873,2279,15474
+15518,NC,2014,Piedmont Natural Gas Co Inc,1508,4373,2105,2280,15642
+15518,NC,2015,Piedmont Natural Gas Co Inc,1365,4747,2044,2280,15731
+15518,NC,2016,Piedmont Natural Gas Co Inc,984,5990,2997,2350,15883
+15518,NC,2017,Piedmont Natural Gas Co Inc,2868,6101,3053,2616,16082
+15518,NC,2018,Piedmont Natural Gas Co Inc,4057,6160,2781,2681,16302
+15518,NC,2019,Piedmont Natural Gas Co Inc,4956,6318,3422,2783,16534
+15518,NC,2020,Piedmont Natural Gas Co Inc,6820,6206,2957,2919,17021
+15518,NC,2021,Piedmont Natural Gas Co Inc,3771,5391,3055,2376,17390
+15518,NC,2022,Piedmont Natural Gas Co Inc,1849,6536,3159,3356,17805
+15518,NC,2023,Piedmont Natural Gas Co Inc,2977,6898,3045,3893,18363
+15518,NC,2024,Piedmont Natural Gas Co Inc,1174,5899,2635,3149,18435
+15518,NC,2025,Piedmont Natural Gas Co Inc,1375,5532,2723,2823,18862
+15938,NC,2010,Public Service Co Of North Carolina,49,3375,858,391,10128
+15938,NC,2011,Public Service Co Of North Carolina,24,2789,876,353,10270
+15938,NC,2012,Public Service Co Of North Carolina,70,2555,761,321,10447
+15938,NC,2013,Public Service Co Of North Carolina,1602,4509,1196,2292,10611
+15938,NC,2014,Public Service Co Of North Carolina,581,3699,1091,2276,10836
+15938,NC,2015,Public Service Co Of North Carolina,3005,4616,1556,2703,11077
+15938,NC,2016,Public Service Co Of North Carolina,2646,6214,2013,3542,11322
+15938,NC,2017,Public Service Co Of North Carolina,5471,5898,1639,3964,11594
+15938,NC,2018,Public Service Co Of North Carolina,4988,4703,1583,2883,11853
+15938,NC,2019,Public Service Co Of North Carolina,1310,6574,1667,4506,12041
+15938,NC,2020,Public Service Co Of North Carolina,2544,5344,1397,3752,12262
+15938,NC,2021,Public Service Co Of North Carolina,2278,5013,1551,3304,12459
+15938,NC,2022,Public Service Co Of North Carolina,8408,4846,1396,3217,12687
+15938,NC,2023,Public Service Co Of North Carolina,3506,6478,1997,4686,12894
+15938,NC,2024,Enbridge Gas North Carolina,6600,5830,2020,4256,13122
+15938,NC,2025,Enbridge Gas North Carolina,1634,5307,2036,3714,13349
+1800,NY,2010,Keyspan Energy Delivery - Ny City,17,2733,2005,356,4095
+1800,NY,2011,Keyspan Energy Delivery - Ny City,6,3470,2695,451,4109
+1800,NY,2012,Keyspan Energy Delivery - Ny City,25,2543,1965,314,4128
+1800,NY,2013,Keyspan Energy Delivery - Ny City,7,3224,2479,623,4135
+1800,NY,2014,Keyspan Energy Delivery - Ny City,24,4923,3915,1029,4134
+1800,NY,2015,Keyspan Energy Delivery - Ny City,21,4713,3916,1152,4143
+1800,NY,2016,Keyspan Energy Delivery - Ny City,23,4456,3243,859,4118
+1800,NY,2017,Keyspan Energy Delivery - Ny City,7,4650,3670,914,4141
+1800,NY,2018,Keyspan Energy Delivery - Ny City,10,4810,4052,860,4156
+1800,NY,2019,Keyspan Energy Delivery - Ny City,9,4628,3534,496,4160
+1800,NY,2020,Keyspan Energy Delivery - Ny City,13,2605,2190,265,4183
+1800,NY,2021,Keyspan Energy Delivery - Ny City,20,2714,2310,285,4190
+1800,NY,2022,Keyspan Energy Delivery - Ny City,10,3023,2612,266,4286
+1800,NY,2023,Keyspan Energy Delivery - Ny City,14,3135,2771,128,4330
+1800,NY,2024,Keyspan Energy Delivery - Ny City,14,3295,2794,186,4207
+1800,NY,2025,Keyspan Energy Delivery - Ny City,2,2601,2010,91,4207
+2196,NY,2010,Central Hudson Gas & Electric Corp,12,358,109,0,1177
+2196,NY,2011,Central Hudson Gas & Electric Corp,14,387,149,0,1185
+2196,NY,2012,Central Hudson Gas & Electric Corp,16,415,141,6,1193
+2196,NY,2013,Central Hudson Gas & Electric Corp,4,479,142,4,1208
+2196,NY,2014,Central Hudson Gas & Electric Corp,6,576,181,199,1229
+2196,NY,2015,Central Hudson Gas & Electric Corp,3,674,212,226,1248
+2196,NY,2016,Central Hudson Gas & Electric Corp,3,565,157,154,1275
+2196,NY,2017,Central Hudson Gas & Electric Corp,1,735,182,230,1287
+2196,NY,2018,Central Hudson Gas & Electric Corp,6,625,177,258,1297
+2196,NY,2019,Central Hudson Gas & Electric Corp,5,510,149,155,1300
+2196,NY,2020,Central Hudson Gas & Electric Corp,5,361,107,109,1305
+2196,NY,2021,Central Hudson Gas & Electric Corp,1,407,115,150,1313
+2196,NY,2022,Central Hudson Gas & Electric Corp,3,336,120,107,1319
+2196,NY,2023,Central Hudson Gas & Electric Corp,0,316,101,102,1328
+2196,NY,2024,Central Hudson Gas & Electric Corp,1,334,125,118,1333
+2196,NY,2025,Central Hudson Gas & Electric Corp,0,318,94,170,1335
+2704,NY,2010,Consolidated Edison Co Of New York,25,8249,4194,904,4290
+2704,NY,2011,Consolidated Edison Co Of New York,11,7990,4403,1355,4310
+2704,NY,2012,Consolidated Edison Co Of New York,10,7328,3814,1106,4275
+2704,NY,2013,Consolidated Edison Co Of New York,13,7019,3764,1314,4262
+2704,NY,2014,Consolidated Edison Co Of New York,36,10961,5996,1678,4283
+2704,NY,2015,Consolidated Edison Co Of New York,7,13726,6858,2230,4300
+2704,NY,2016,Consolidated Edison Co Of New York,1,12473,4876,2179,4329
+2704,NY,2017,Consolidated Edison Co Of New York,30,11415,4422,2412,4348
+2704,NY,2018,Consolidated Edison Co Of New York,3,12351,4949,2541,4371
+2704,NY,2019,Consolidated Edison Co Of New York,5,10557,4335,2416,4372
+2704,NY,2020,Consolidated Edison Co Of New York,5,8936,3211,1825,4398
+2704,NY,2021,Consolidated Edison Co Of New York,16,9854,4454,2119,4408
+2704,NY,2022,Consolidated Edison Co Of New York,10,8662,3314,1638,4417
+2704,NY,2023,Consolidated Edison Co Of New York,6,7957,2942,1305,4422
+2704,NY,2024,Consolidated Edison Co Of New York,5,7364,2766,1478,4444
+2704,NY,2025,Consolidated Edison Co Of New York,10,7141,2972,1648,4436
+11713,NY,2010,Keyspan Energy Delivery - Long Island,29,2995,1350,583,7807
+11713,NY,2011,Keyspan Energy Delivery - Long Island,21,3311,1570,702,7822
+11713,NY,2012,Keyspan Energy Delivery - Long Island,25,3105,1609,589,7843
+11713,NY,2013,Keyspan Energy Delivery - Long Island,13,2851,1488,562,7892
+11713,NY,2014,Keyspan Energy Delivery - Long Island,8,3073,1455,530,7931
+11713,NY,2015,Keyspan Energy Delivery - Long Island,5,3095,1502,717,7981
+11713,NY,2016,Keyspan Energy Delivery - Long Island,1,3249,1296,925,8113
+11713,NY,2017,Keyspan Energy Delivery - Long Island,0,2925,1193,783,8184
+11713,NY,2018,Keyspan Energy Delivery - Long Island,0,3214,1268,912,8253
+11713,NY,2019,Keyspan Energy Delivery - Long Island,0,3258,1231,1066,8309
+11713,NY,2020,Keyspan Energy Delivery - Long Island,0,1877,937,395,8325
+11713,NY,2021,Keyspan Energy Delivery - Long Island,3,1730,968,322,8399
+11713,NY,2022,Keyspan Energy Delivery - Long Island,8,1539,792,115,8413
+11713,NY,2023,Keyspan Energy Delivery - Long Island,4,1571,710,102,8501
+11713,NY,2024,Keyspan Energy Delivery - Long Island,3,2146,767,157,8587
+11713,NY,2025,Keyspan Energy Delivery - Long Island,2,1602,685,159,8622
+13062,NY,2010,National Fuel Gas Distribution Corp - New York,73,3400,880,38,9561
+13062,NY,2011,National Fuel Gas Distribution Corp - New York,59,3314,970,80,9567
+13062,NY,2012,National Fuel Gas Distribution Corp - New York,55,4474,1080,189,9608
+13062,NY,2013,National Fuel Gas Distribution Corp - New York,64,3803,1056,266,9617
+13062,NY,2014,National Fuel Gas Distribution Corp - New York,1,3779,1309,312,9636
+13062,NY,2015,National Fuel Gas Distribution Corp - New York,0,4488,1228,315,9669
+13062,NY,2016,National Fuel Gas Distribution Corp - New York,3,3246,761,214,9699
+13062,NY,2017,National Fuel Gas Distribution Corp - New York,0,2857,711,197,9724
+13062,NY,2018,National Fuel Gas Distribution Corp - New York,2,2489,850,237,9726
+13062,NY,2019,National Fuel Gas Distribution Corp - New York,2,2598,762,227,9738
+13062,NY,2020,National Fuel Gas Distribution Corp - New York,1,2018,632,170,9758
+13062,NY,2021,National Fuel Gas Distribution Corp - New York,2,2228,667,223,9785
+13062,NY,2022,National Fuel Gas Distribution Corp - New York,0,1904,644,203,9802
+13062,NY,2023,National Fuel Gas Distribution Corp - New York,1,1661,533,193,9820
+13062,NY,2024,National Fuel Gas Distribution Corp - New York,0,1592,575,227,9834
+13062,NY,2025,National Fuel Gas Distribution Corp - New York,0,1390,604,202,9843
+13420,NY,2010,New York State Electric & Gas Corp,42,395,115,11,4710
+13420,NY,2011,New York State Electric & Gas Corp,46,796,220,17,4723
+13420,NY,2012,New York State Electric & Gas Corp,20,557,110,48,4733
+13420,NY,2013,New York State Electric & Gas Corp,18,378,96,35,4743
+13420,NY,2014,New York State Electric & Gas Corp,4,474,125,34,4752
+13420,NY,2015,New York State Electric & Gas Corp,4,542,138,24,4772
+13420,NY,2016,New York State Electric & Gas Corp,13,386,138,19,4796
+13420,NY,2017,New York State Electric & Gas Corp,8,449,167,23,4808
+13420,NY,2018,New York State Electric & Gas Corp,10,369,164,19,4824
+13420,NY,2019,New York State Electric & Gas Corp,14,201,115,10,4826
+13420,NY,2020,New York State Electric & Gas Corp,13,270,141,4,4841
+13420,NY,2021,New York State Electric & Gas Corp,3,181,104,15,4852
+13420,NY,2022,New York State Electric & Gas Corp,3,156,103,9,4866
+13420,NY,2023,New York State Electric & Gas Corp,3,245,129,14,4875
+13420,NY,2024,New York State Electric & Gas Corp,4,185,61,15,4878
+13420,NY,2025,New York State Electric & Gas Corp,1,269,134,7,4877
+13480,NY,2010,Niagara Mohawk Power Corp,1,1964,877,33,8523
+13480,NY,2011,Niagara Mohawk Power Corp,3,1799,759,23,8528
+13480,NY,2012,Niagara Mohawk Power Corp,4,1501,661,206,8552
+13480,NY,2013,Niagara Mohawk Power Corp,0,1514,673,294,8594
+13480,NY,2014,Niagara Mohawk Power Corp,5,1881,915,446,8643
+13480,NY,2015,Niagara Mohawk Power Corp,17,2917,1258,701,8690
+13480,NY,2016,Niagara Mohawk Power Corp,21,1790,841,372,8745
+13480,NY,2017,Niagara Mohawk Power Corp,8,1454,705,247,8783
+13480,NY,2018,Niagara Mohawk Power Corp,0,1355,715,307,8820
+13480,NY,2019,Niagara Mohawk Power Corp,4,1120,634,164,8868
+13480,NY,2020,Niagara Mohawk Power Corp,16,1222,606,255,8881
+13480,NY,2021,Niagara Mohawk Power Corp,16,758,461,153,8902
+13480,NY,2022,Niagara Mohawk Power Corp,9,826,525,144,8920
+13480,NY,2023,Niagara Mohawk Power Corp,4,793,408,117,8948
+13480,NY,2024,Niagara Mohawk Power Corp,3,698,358,77,8982
+13480,NY,2025,Niagara Mohawk Power Corp,6,686,512,54,8982
+14330,NY,2010,Orange & Rockland Utility Inc,0,896,366,42,1818
+14330,NY,2011,Orange & Rockland Utility Inc,0,861,327,53,1834
+14330,NY,2012,Orange & Rockland Utility Inc,5,970,303,49,1834
+14330,NY,2013,Orange & Rockland Utility Inc,0,917,351,51,1841
+14330,NY,2014,Orange & Rockland Utility Inc,0,909,345,95,1849
+14330,NY,2015,Orange & Rockland Utility Inc,2,1023,407,148,1857
+14330,NY,2016,Orange & Rockland Utility Inc,2,767,248,109,1868
+14330,NY,2017,Orange & Rockland Utility Inc,1,659,246,153,1873
+14330,NY,2018,Orange & Rockland Utility Inc,2,638,253,93,1875
+14330,NY,2019,Orange & Rockland Utility Inc,2,558,221,126,1870
+14330,NY,2020,Orange & Rockland Utility Inc,0,482,194,60,1876
+14330,NY,2021,Orange & Rockland Utility Inc,0,518,209,41,1880
+14330,NY,2022,Orange & Rockland Utility Inc,0,504,215,47,1886
+14330,NY,2023,Orange & Rockland Utility Inc,0,439,183,37,1895
+14330,NY,2024,Orange & Rockland Utility Inc,0,431,195,21,1897
+14330,NY,2025,Orange & Rockland Utility Inc,2,376,177,43,1900
+17570,NY,2010,Rochester Gas & Electric Corp,7,717,0,186,4730
+17570,NY,2011,Rochester Gas & Electric Corp,6,670,107,188,4740
+17570,NY,2012,Rochester Gas & Electric Corp,122,389,67,128,4822
+17570,NY,2013,Rochester Gas & Electric Corp,40,598,121,212,4788
+17570,NY,2014,Rochester Gas & Electric Corp,18,525,137,207,4918
+17570,NY,2015,Rochester Gas & Electric Corp,60,464,129,180,4920
+17570,NY,2016,Rochester Gas & Electric Corp,11,621,175,20,4849
+17570,NY,2017,Rochester Gas & Electric Corp,11,720,202,212,4868
+17570,NY,2018,Rochester Gas & Electric Corp,19,564,177,196,4868
+17570,NY,2019,Rochester Gas & Electric Corp,23,95,41,43,4890
+17570,NY,2020,Rochester Gas & Electric Corp,10,396,118,124,4914
+17570,NY,2021,Rochester Gas & Electric Corp,6,444,144,165,4925
+17570,NY,2022,Rochester Gas & Electric Corp,8,441,163,130,4947
+17570,NY,2023,Rochester Gas & Electric Corp,5,447,157,122,4961
+17570,NY,2024,Rochester Gas & Electric Corp,6,261,81,95,4977
+17570,NY,2025,Rochester Gas & Electric Corp,3,440,189,272,4992
+2596,OH,2010,Columbia Gas Of Ohio Inc,6639,20064,7874,230,19763
+2596,OH,2011,Columbia Gas Of Ohio Inc,6561,18282,6800,253,20002
+2596,OH,2012,Columbia Gas Of Ohio Inc,5179,17214,6865,858,19779
+2596,OH,2013,Columbia Gas Of Ohio Inc,4774,15641,6341,652,19829
+2596,OH,2014,Columbia Gas Of Ohio Inc,6524,14501,6618,275,19880
+2596,OH,2015,Columbia Gas Of Ohio Inc,4848,15600,6000,183,19901
+2596,OH,2016,Columbia Gas Of Ohio Inc,2101,15168,4913,209,20000
+2596,OH,2017,Columbia Gas Of Ohio Inc,2193,13184,4963,196,20061
+2596,OH,2018,Columbia Gas Of Ohio Inc,4160,11337,5092,111,20148
+2596,OH,2019,Columbia Gas Of Ohio Inc,5191,11915,4983,115,20246
+2596,OH,2020,Columbia Gas Of Ohio Inc,4371,11548,4352,141,20306
+2596,OH,2021,Columbia Gas Of Ohio Inc,3697,10321,4200,98,20372
+2596,OH,2022,Columbia Gas Of Ohio Inc,4176,9385,3864,102,20435
+2596,OH,2023,Columbia Gas Of Ohio Inc,6002,10018,3968,150,20504
+2596,OH,2024,Columbia Gas Of Ohio Inc,6369,10810,4201,151,20553
+2596,OH,2025,Columbia Gas Of Ohio Inc,7670,8647,3271,135,20620
+4060,OH,2010,Dominion East Ohio,3624,22930,5907,473,19669
+4060,OH,2011,Dominion East Ohio,3167,15891,4047,281,19679
+4060,OH,2012,Dominion East Ohio,2798,13686,4738,308,19665
+4060,OH,2013,Dominion East Ohio,2163,9787,4149,226,19621
+4060,OH,2014,Dominion East Ohio,3235,8664,4052,133,19632
+4060,OH,2015,Dominion East Ohio,3642,9627,4186,161,19698
+4060,OH,2016,Dominion East Ohio,2393,11311,4705,404,19720
+4060,OH,2017,Dominion Energy Ohio,2961,11384,4688,365,19736
+4060,OH,2018,Dominion Energy Ohio,2890,9395,4295,271,19767
+4060,OH,2019,Dominion Energy Ohio,2304,9311,4156,477,19797
+4060,OH,2020,Dominion Energy Ohio,3178,7809,3176,401,19805
+4060,OH,2021,Dominion Energy Ohio,3367,8595,4062,403,19839
+4060,OH,2022,Enbridge Gas Ohio,2042,8798,3762,534,19875
+4060,OH,2023,Enbridge Gas Ohio,3365,8214,3574,241,19891
+4060,OH,2024,Enbridge Gas Ohio,3697,9211,3943,291,19898
+4060,OH,2025,Enbridge Gas Ohio,3506,8339,4023,243,19922
+31470,OH,2010,Vectren Energy Delivery Of Ohio,397,2020,405,101,5276
+31470,OH,2011,Vectren Energy Delivery Of Ohio,163,2075,791,98,5256
+31470,OH,2012,Vectren Energy Delivery Of Ohio,138,2171,746,113,5269
+31470,OH,2013,Vectren Energy Delivery Of Ohio,162,2348,1012,81,5284
+31470,OH,2014,Vectren Energy Delivery Of Ohio,307,3159,1118,50,5393
+31470,OH,2015,Vectren Energy Delivery Of Ohio,668,3952,981,94,5415
+31470,OH,2016,Vectren Energy Delivery Of Ohio,813,4864,1291,95,5430
+31470,OH,2017,Vectren Energy Delivery Of Ohio,552,4847,1332,223,5453
+31470,OH,2018,Vectren Energy Delivery Of Ohio,320,3971,1033,188,5475
+31470,OH,2019,Vectren Energy Delivery Of Ohio,458,2972,844,200,5524
+31470,OH,2020,Vectren Energy Delivery Of Ohio,199,2192,635,137,5563
+31470,OH,2021,Vectren Energy Delivery Of Ohio,2730,1747,755,198,5560
+31470,OH,2022,Vectren Energy Delivery Of Ohio,3539,1969,1158,583,5598
+31470,OH,2023,Vectren Energy Delivery Of Ohio,2327,3249,1253,1099,5631
+31470,OH,2024,Vectren Energy Delivery Of Ohio,1646,2408,1012,966,5679
+31470,OH,2025,Vectren Energy Delivery Of Ohio,1832,2558,1103,1060,5678
+603,OK,2010,"Reliant Energy Arkla, Div Of Reliant Energy Resourc",696,1946,632,27,2686
+603,OK,2011,"Reliant Energy Arkla, Div Of Reliant Energy Resourc",284,1586,493,10,2703
+603,OK,2012,Centerpoint Energy Resources Corp.,216,1262,551,105,2709
+603,OK,2013,Centerpoint Energy Resources Corp.,202,1006,523,74,2721
+603,OK,2014,Centerpoint Energy Resources Corp.,220,872,436,266,2735
+603,OK,2015,Centerpoint Energy Resources Corp.,225,960,488,327,2745
+603,OK,2016,Centerpoint Energy Resources Corp.,196,1086,528,387,2741
+603,OK,2017,Centerpoint Energy Resources Corp.,137,1049,467,414,2750
+603,OK,2018,Centerpoint Energy Resources Corp.,333,1035,439,439,2759
+603,OK,2019,Centerpoint Energy Resources Corp.,602,1238,488,498,2761
+603,OK,2020,Centerpoint Energy Resources Corp.,836,3228,493,2289,2766
+603,OK,2021,Centerpoint Energy Resources Corp.,646,1540,529,796,2779
+603,OK,2022,Summit Utilities Inc.,525,1377,475,699,2792
+603,OK,2023,Summit Utilities Inc.,1282,746,448,154,2793
+603,OK,2024,Summit Utilities Inc.,1422,1003,561,236,2795
+603,OK,2025,Summit Utilities Inc.,1337,1121,598,229,2808
+14210,OK,2010,Oklahoma Natural Gas Co,6457,4309,2733,52,16957
+14210,OK,2011,Oklahoma Natural Gas Co,6956,4906,2972,93,17163
+14210,OK,2012,Oklahoma Natural Gas Co,4614,8598,3323,550,17370
+14210,OK,2013,"Oklahoma Natural Gas Company, A Division Of One Gas, Inc.",4182,7573,3310,641,17465
+14210,OK,2014,"Oklahoma Natural Gas Company, A Division Of One Gas, Inc.",2023,6624,3049,627,17538
+14210,OK,2015,"Oklahoma Natural Gas Company, A Division Of One Gas, Inc.",1665,4761,2622,611,17664
+14210,OK,2016,"Oklahoma Natural Gas Company, A Division Of One Gas, Inc.",3977,6150,3161,1899,17776
+14210,OK,2017,"Oklahoma Natural Gas Company, A Division Of One Gas, Inc.",2630,7643,3108,3130,17887
+14210,OK,2018,"Oklahoma Natural Gas Company, A Division Of One Gas, Inc.",1556,4983,2831,1346,18039
+14210,OK,2019,"Oklahoma Natural Gas Company, A Division Of One Gas, Inc.",1356,5034,3283,1433,18215
+14210,OK,2020,"Oklahoma Natural Gas Company, A Division Of One Gas, Inc.",1410,4990,3283,1334,18367
+14210,OK,2021,"Oklahoma Natural Gas Company, A Division Of One Gas, Inc.",2137,5265,3536,1326,18544
+14210,OK,2022,"Oklahoma Natural Gas Company, A Division Of One Gas, Inc.",3129,7325,4453,2777,18751
+14210,OK,2023,"Oklahoma Natural Gas Company, A Division Of One Gas, Inc.",3531,7970,4011,3590,18917
+14210,OK,2024,"Oklahoma Natural Gas Company, A Division Of One Gas, Inc.",2435,7944,3608,3358,19138
+14210,OK,2025,"Oklahoma Natural Gas Company, A Division Of One Gas, Inc.",3346,7433,3756,3101,19257
+12342,TN,2010,Memphis Light Gas & Water Division,510,4405,2343,2085,4831
+12342,TN,2011,Memphis Light Gas & Water Division,229,3265,1996,1918,4836
+12342,TN,2012,Memphis Light Gas & Water Division,626,5501,2821,4827,4838
+12342,TN,2013,Memphis Light Gas & Water Division,2839,7668,3659,7038,4846
+12342,TN,2014,Memphis Light Gas & Water Division,2307,8578,3724,7876,4856
+12342,TN,2015,Memphis Light Gas & Water Division,1071,5780,2871,5158,4474
+12342,TN,2016,Memphis Light Gas & Water Division,1543,5733,2892,5173,4488
+12342,TN,2017,Memphis Light Gas & Water Division,452,2588,1146,2181,4531
+12342,TN,2018,Memphis Light Gas & Water Division,5247,6028,3359,5533,4518
+12342,TN,2019,Memphis Light Gas & Water Division,6652,4905,2353,4396,4508
+12342,TN,2020,Memphis Light Gas & Water Division,3511,4870,1839,4342,4515
+12342,TN,2021,Memphis Light Gas & Water Division,2421,3835,1824,3299,4553
+12342,TN,2022,Memphis Light Gas & Water Division,1200,1909,1154,1366,4551
+12342,TN,2023,Memphis Light Gas & Water Division,3857,1098,718,622,4565
+12342,TN,2024,Memphis Light Gas & Water Division,5681,1359,858,731,4575
+12342,TN,2025,Memphis Light Gas & Water Division,4751,1236,766,605,4585
+4499,TX,2010,"Entex, A Noram Energy Company (Form. Div Of Arkla",2500,20682,7984,2967,30200
+4499,TX,2011,"Entex, A Noram Energy Company (Form. Div Of Arkla",2646,35265,10097,2266,30466
+4499,TX,2012,Centerpoint Energy Resources Corporation,1047,24071,8452,1424,30676
+4499,TX,2013,Centerpoint Energy Resources Corporation,4671,19375,7304,2273,30986
+4499,TX,2014,Centerpoint Energy Resources Corporation,8420,20295,8049,3244,31258
+4499,TX,2015,Centerpoint Energy Resources Corporation,11564,25167,9708,8658,31662
+4499,TX,2016,Centerpoint Energy Resources Corporation,11152,27531,9311,13320,32027
+4499,TX,2017,Centerpoint Energy Resources Corporation,13797,32602,9919,19421,32647
+4499,TX,2018,Centerpoint Energy Resources Corporation,11057,30828,10956,17373,33104
+4499,TX,2019,Centerpoint Energy Resources Corporation,8779,32904,13752,19242,33308
+4499,TX,2020,Centerpoint Energy Resources Corporation,7853,31270,14359,17693,33639
+4499,TX,2021,Centerpoint Energy Resources Corporation,6520,32861,16314,18924,34166
+4499,TX,2022,Centerpoint Energy Resources Corporation,5861,34509,18846,19373,34837
+4499,TX,2023,Centerpoint Energy Resources Corporation,4032,31682,16299,18166,35201
+4499,TX,2024,Centerpoint Energy Resources Corporation,3465,29859,13321,16338,36013
+4499,TX,2025,Centerpoint Energy Resources Corporation,3431,31452,12317,18749,36643
+18532,TX,2010,Texas Gas Service Company,641,5000,1942,920,9368
+18532,TX,2011,Texas Gas Service Company,1105,5080,1667,1821,9407
+18532,TX,2012,Texas Gas Service Company,1825,7218,2354,3432,9509
+18532,TX,2013,"Texas Gas Service Company, A Division Of One Gas, Inc.",2641,6656,2561,3123,9619
+18532,TX,2014,"Texas Gas Service Company, A Division Of One Gas, Inc.",2544,5789,2741,2194,9710
+18532,TX,2015,"Texas Gas Service Company, A Division Of One Gas, Inc.",2421,5573,2593,1984,9818
+18532,TX,2016,"Texas Gas Service Company, A Division Of One Gas, Inc.",1711,5128,2455,2040,10175
+18532,TX,2017,"Texas Gas Service Company, A Division Of One Gas, Inc.",2383,4621,2434,1701,10128
+18532,TX,2018,"Texas Gas Service Company, A Division Of One Gas, Inc.",2593,5207,2761,2185,10225
+18532,TX,2019,"Texas Gas Service Company, A Division Of One Gas, Inc.",1735,5184,3039,2329,10292
+18532,TX,2020,"Texas Gas Service Company, A Division Of One Gas, Inc.",1699,5112,3023,2209,10612
+18532,TX,2021,"Texas Gas Service Company, A Division Of One Gas, Inc.",1841,4769,2871,2107,10720
+18532,TX,2022,"Texas Gas Service Company, A Division Of One Gas, Inc.",1989,5153,3340,2291,11011
+18532,TX,2023,"Texas Gas Service Company, A Division Of One Gas, Inc.",2592,5634,3555,2409,11121
+18532,TX,2024,"Texas Gas Service Company, A Division Of One Gas, Inc.",2580,6055,3174,2773,11285
+18532,TX,2025,"Texas Gas Service Company, A Division Of One Gas, Inc.",2245,5466,2804,2420,11425
+31348,TX,2010,Atmos Energy Corporation - Mid-Tex,4003,16741,5989,6305,28976
+31348,TX,2011,Atmos Energy Corporation - Mid-Tex,3389,14576,5806,5258,29108
+31348,TX,2012,Atmos Energy Corporation - Mid-Tex,2213,12238,4977,4356,29334
+31348,TX,2013,Atmos Energy Corporation - Mid-Tex,2828,11108,5215,3890,29527
+31348,TX,2014,Atmos Energy Corporation - Mid-Tex,1418,10995,4949,4137,31862
+31348,TX,2015,Atmos Energy Corporation - Mid-Tex,1836,12038,6119,4743,30484
+31348,TX,2016,Atmos Energy Corporation - Mid-Tex,1829,11416,5552,4301,30774
+31348,TX,2017,Atmos Energy Corporation - Mid-Tex,1691,9902,5099,3485,30711
+31348,TX,2018,Atmos Energy Corporation - Mid-Tex,5675,13801,6499,6090,31058
+31348,TX,2019,Atmos Energy Corporation - Mid-Tex,11293,15889,6310,7680,31367
+31348,TX,2020,Atmos Energy Corporation - Mid-Tex,15556,15625,5927,7318,31702
+31348,TX,2021,Atmos Energy Corporation - Mid-Tex,20404,19227,6114,10581,32036
+31348,TX,2022,Atmos Energy Corporation - Mid-Tex,21069,24386,6661,14682,32228
+31348,TX,2023,Atmos Energy Corporation - Mid-Tex,12449,22543,6892,13773,32448
+31348,TX,2024,Atmos Energy Corporation - Mid-Tex,16365,25233,7150,16379,33359
+31348,TX,2025,Atmos Energy Corporation - Mid-Tex,22996,34497,7965,21741,33793
+22791,WI,2010,Wisconsin Public Service Corp,0,1707,1707,893,7566
+22791,WI,2011,Wisconsin Public Service Corp,1200,2329,1402,1847,7586
+22791,WI,2012,Wisconsin Public Service Corp,3624,1713,702,1270,7613
+22791,WI,2013,Wisconsin Public Service Corp,1425,1761,695,1368,7672
+22791,WI,2014,Wisconsin Public Service Corp,2402,2097,861,1684,7728
+22791,WI,2015,Wisconsin Public Service Corp,1699,2565,782,2109,7885
+22791,WI,2016,Wisconsin Public Service Corp,1629,2311,697,1774,8049
+22791,WI,2017,Wisconsin Public Service Corp,2584,2061,715,1575,8115
+22791,WI,2018,Wisconsin Public Service Corp,3143,2108,682,1677,8180
+22791,WI,2019,Wisconsin Public Service Corp,2139,2150,613,1629,8274
+22791,WI,2020,Wisconsin Public Service Corp,479,1743,493,1302,8349
+22791,WI,2021,Wisconsin Public Service Corp,288,1547,454,1066,8427
+22791,WI,2022,Wisconsin Public Service Corp,491,1504,506,1057,8470
+22791,WI,2023,Wisconsin Public Service Corp,718,1830,609,1319,8525
+22791,WI,2024,Wisconsin Public Service Corp,2670,1568,427,1186,8566
+22791,WI,2025,Wisconsin Public Service Corp,1291,1825,477,1395,8616
+12878,WV,2010,Mountaineer Gas Co,1280,3709,659,60,5625
+12878,WV,2011,Mountaineer Gas Co,1077,2905,712,54,5655
+12878,WV,2012,Mountaineer Gas Co,1532,3651,706,127,5690
+12878,WV,2013,Mountaineer Gas Co,1315,3303,598,98,5741
+12878,WV,2014,Mountaineer Gas Co,1246,3317,608,86,5760
+12878,WV,2015,Mountaineer Gas Co,1244,2275,575,74,5836
+12878,WV,2016,Mountaineer Gas Co,1536,3399,627,55,5855
+12878,WV,2017,Mountaineer Gas Co,1588,2934,537,33,5863
+12878,WV,2018,Mountaineer Gas Co,1573,3152,619,16,5908
+12878,WV,2019,Mountaineer Gas Co,1367,3285,562,23,5935
+12878,WV,2020,Mountaineer Gas Co,1275,3304,590,0,5951
+12878,WV,2021,Mountaineer Gas Co,1238,2971,548,4,5964
+12878,WV,2022,Mountaineer Gas Co,1058,3371,460,3,5968
+12878,WV,2023,Mountaineer Gas Co,973,2987,483,29,6048
+12878,WV,2024,Mountaineer Gas Co,969,2800,474,35,6157
+12878,WV,2025,Mountaineer Gas Co,1092,2825,535,84,6204
