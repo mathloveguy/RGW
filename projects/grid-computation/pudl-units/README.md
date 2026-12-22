@@ -57,8 +57,10 @@ The scan also found problems PUDL already knows about. Pumped-storage costs for 
 
 Most other jumps look like accounting changes or volatile items. One is worth a question to EIA or PUDL: green-pricing revenue is about $115 per MWh for homes in 2008 to 2010, against $33 in 2007 and $20 in 2011. The form may have asked for total revenue in those three years and only the premium in others.
 
-[Similar checks on two other datasets](OTHER_DATASETS.md) found nothing new in Our World in Data's files and one minor error in PyPSA's technology data.
+[Similar checks on three other datasets](OTHER_DATASETS.md) found two swapped cost series in NREL's Annual Technology Baseline, one minor error in PyPSA's technology data and nothing new in Our World in Data's files.
 
 ## Limits
+
+No other RGW result uses the affected columns. The power-plan notes use PUDL's copies of other FERC, EPA and EIA data.
 
 This is AI work without independent review. Original files were checked for 2006 to 2009 (RUS Form 7), 2011 and 2012 (EIA) and 2020 (FERC). Other years rest on published values. We searched PUDL's issues and pull requests by column and table name, which can miss a report worded differently. We did not read EPA's or EIA's own files for PUDL-11 and PUDL-12. Errors confined to a few records, and 13 large tables that mostly repeat others, were not covered. We have not measured any effect on published studies.

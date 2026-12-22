@@ -1,11 +1,35 @@
-# Similar checks on two other datasets
+# Similar checks on three other datasets
 
 22 December 2026. This is AI work without independent review. Nothing has been reported upstream.
 
 | Dataset | Result |
 |---|---|
+| NREL Annual Technology Baseline (ATB) 2025, US power plant costs | One clear error. Two residential solar cost series are swapped. |
 | Our World in Data, energy and CO₂ files | No new error. One known error is fixed in their code but not yet in the public CO₂ file. |
 | PyPSA `technology-data`, cost assumptions for energy models | One clear error, in a technology that current PyPSA models do not appear to use. |
+
+## NREL Annual Technology Baseline
+
+**Residential solar maintenance costs are swapped between two scenarios.** The [ATB](https://atb.nlr.gov/electricity/2025/index) is a common source of cost inputs for US electricity models. In the 2025 edition's Expanded case (`Exp` and `Exp + TC`), the Moderate and Conservative fixed O&M values for residential PV are exchanged from 2025 to 2060. Both public releases, v1.0.0 and [v2.0.0](https://oedi-data-lake.s3.amazonaws.com/ATB/electricity/parquet/2025/v2.0.0/ATBe.parquet), have the error.
+
+| Residential PV, Expanded case, class 5, 20-year recovery | Published fixed O&M, $/kW-year | Corrected | Published LCOE, $/MWh | Corrected | Error |
+|---|---:|---:|---:|---:|---:|
+| Moderate, 2030 | 32.70 | 24.84 | 165.31 | 159.36 | +3.7% |
+| Conservative, 2030 | 24.84 | 32.70 | 213.74 | 219.79 | −2.8% |
+| Moderate, 2050 | 30.41 | 15.67 | 99.70 | 89.00 | +12.0% |
+| Conservative, 2050 | 15.67 | 30.41 | 187.18 | 198.26 | −5.6% |
+
+LCOE is the levelized cost of energy. Over all resource classes and recovery periods, the 2050 error in this case is +12% to +15% for Moderate and −6% to −7% for Conservative.
+
+**Why this is a swap.** NREL sets residential PV fixed O&M from its ratio to capital cost. In the R&D case, the two follow one straight line in each year. Exchanging the two Expanded series puts all 2,880 values on that line exactly. As published, they miss it by up to 128%. Commercial PV, checked the same way, is already exact as published. The R&D case and the Advanced scenario are not affected.
+
+- **Fix:** exchange the two series, then recompute LCOE. [atb_check.py](atb_check.py) does both.
+- **Reach:** PUDL's copy has the same values. We did not check which published studies use this case.
+- **Reporting:** we found no earlier report, but NREL's [errata page](https://atb.nlr.gov/electricity/2025/errata) could not be opened from this session. Check it first. We read the O&M rule only as quoted in a search result for NREL's [residential PV page](https://atb.nlr.gov/electricity/2025/residential_pv).
+
+**PUDL still has the first 2025 release, which overstates large nuclear costs.** NREL's replacement file is dated 13 November. For 2030 in the R&D case, capital cost fell from $13,282 to $11,774 per kW in the Conservative scenario and from $7,871 to $7,508 in Moderate. Geothermal capital cost and LCOE changed by less than 1%. PUDL [opened an issue for the update](https://github.com/catalyst-cooperative/pudl/issues/5892) on 21 December, so nothing needs reporting. Until it is done, take these values from NREL's v2.0.0.
+
+Otherwise the 2025 file is consistent. LCOE without tax credits and total capital cost can be rebuilt from their published parts wherever those are given. A few coal, gas and hydropower costs are not in scenario order. We did not trace them.
 
 ## Our World in Data
 
