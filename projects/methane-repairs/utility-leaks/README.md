@@ -10,10 +10,11 @@
 | Massachusetts 2024 | 9,077 | 606 | 611 |
 | New York 2023 | 6,149 | 30 | 64 |
 | New York 2024 | 3,765 | 28 | 72 |
+| National Grid on Long Island 2025 | 1,716 | 2 | 2 |
 
-Leaks are graded by hazard. The lowest grade (Grade 3 or Type 3) is judged not hazardous, but it still releases methane. In Massachusetts the federal number nearly equals the more urgent grades alone. It omits about 93% of the known leaks.
+Leaks are graded by hazard. The lowest grade (Grade 3 or Type 3) is judged not hazardous, but it still releases methane. In Massachusetts the federal number nearly equals the more urgent grades alone. It omits about 93% of the known leaks. The same holds for a single company. National Grid's [Long Island utility](https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B40FEDF9D-0000-C015-B937-14FF766BD99F%7D&DocTitle=Gas+Safety+Annual+Report+CY+2025) told the state it had 1,716 leaks at the end of 2025, two of them "workable". Its federal form says two. Across its three New York utilities the counts are 3,030 and 10.
 
-The 12,159 leaks missing from these two states in 2024 would raise the US total by 11%. The two states have only 5% of the country's gas main miles, so the full gap is probably larger. Pacific Gas & Electric, with 45,000 miles of main, reported zero for 2023–25. Yet it repaired [1,042 below-ground Grade 3 leaks in 2024](https://www.pge.com/assets/pge/docs/about/pge-systems/2025-gas-safety-plan.pdf) under a program that [carries others over from year to year](https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/safety-policy-division/reports/2025-ngla-joint-report_122225.pdf).
+The 12,159 leaks missing from these two states in 2024 would raise the US total by 11%. The two states have only 5% of the country's gas main miles, so the full gap may be larger. Pacific Gas & Electric, with 45,000 miles of main, reported zero for 2023–25. Yet it repaired [1,042 below-ground Grade 3 leaks in 2024](https://www.pge.com/assets/pge/docs/about/pge-systems/2025-gas-safety-plan.pdf) under a program that [carries others over from year to year](https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/safety-policy-division/reports/2025-ngla-joint-report_122225.pdf). We could not find a comparable year-end count for California.
 
 **Why the reports differ.** The form asks for known leaks "scheduled for repair". Texas requires [repair of Grade 3 leaks within 36 months](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-8-207), so every known leak there has a deadline. In New York the lowest type [has none](https://dps.ny.gov/nys-pipeline-safety-reports-and-orders). A utility without a deadline can read the question as not covering those leaks. This is our explanation, not a statement from the utilities. [PHMSA's instructions](https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-01/Current_2024_GD_Annual_Instructions_PHMSA%20F%207100.1-1%20(rev%206-2023)%20CY%202024%20and%20Beyond.pdf) ask for leaks "being monitored and scheduled for repair" and describe monitored leaks as non-hazardous.
 
@@ -44,7 +45,7 @@ Summit Utilities in Arkansas shows a similar pattern on a larger scale. Its back
 ## Limits
 
 - Leak counts are not emissions. A few large leaks release much of the gas. We make no methane estimate.
-- Massachusetts, New York and PG&E are the only comparisons made. Other states may report fully.
+- Massachusetts and New York are the only full comparisons. Other states may report fully.
 - The state totals, the form's instructions and the PHMSA notice were read in search results that quote the documents, because those sites are blocked here. Check the [Massachusetts 2024](https://malegislature.gov/Bills/194/SD3561.pdf) and [2023](https://malegislature.gov/Bills/194/SD10.pdf) reports and [New York's 2024 report](https://dps.ny.gov/nys-pipeline-safety-reports-and-orders) (Case 25-G-0147) before quoting them.
 - New York's report covers the main gas companies. The federal total includes small ones.
 - The problem was partly known. PHMSA [noted in 2023](https://www.federalregister.gov/documents/2023/05/18/2023-09918/pipeline-safety-gas-pipeline-leak-detection-and-repair) that the reports omit leaks not scheduled for repair. We found no earlier side-by-side count, but searched only briefly.
@@ -54,4 +55,4 @@ Summit Utilities in Arkansas shows a similar pattern on a larger scale. Its back
 
 [utility_leaks.py](utility_leaks.py) reads four tables of PHMSA annual reports published by PUDL. National totals match PHMSA's own files for every year from 2010 to 2025. [leaks.csv](leaks.csv) has yearly figures for the 20 systems with the largest backlogs and the main Massachusetts and New York utilities.
 
-**Next:** open the two state reports and compare each company with its federal filing. Then add another state that publishes its backlog, and look for Memphis's explanation in its board papers.
+**Next:** open the two state reports and compare the remaining companies with their federal filings. Then add another state that publishes its backlog, and look for Memphis's explanation in its board papers.
