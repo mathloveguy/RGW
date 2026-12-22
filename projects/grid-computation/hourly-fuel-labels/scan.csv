@@ -1,0 +1,82 @@
+area,plant,gross_twh,coefficient,standard_error,r2,verdict
+CPLE,coal units,2.9,2.04,0.08,0.78,
+CPLE,mixed,0.15,1.7,0.14,0.78,
+CPLE,Asheville,0.26,0.96,0.19,0.78,unclear
+DUK,coal units,0.87,1.01,0.03,0.99,
+DUK,mixed,4.98,0.95,0.02,0.99,
+DUK,Belews Creek,8.71,0.93,0.02,0.99,counted as coal
+DUK,James E. Rogers Energy Complex,2.25,1.04,0.04,0.99,counted as coal
+DUK,Marshall (NC),1.74,1.08,0.02,0.99,counted as coal
+ERCO,coal units,50.73,0.97,0.0,1.0,
+ERCO,mixed,0.33,0.83,0.03,1.0,
+ERCO,W A Parish,1.87,0.09,0.03,1.0,not counted as coal
+FMPP,coal units,3.37,1.0,0.0,0.99,
+FMPP,C D McIntosh Jr,1.06,0.0,0.0,0.99,not counted as coal
+JEA,coal units,1.75,0.97,0.0,1.0,
+JEA,Northside Generating Station,1.47,1.0,0.0,1.0,counted as coal
+LGEE,coal units,14.18,0.95,0.01,0.92,
+LGEE,mixed,7.34,0.86,0.02,0.92,
+LGEE,E W Brown,0.26,-0.37,0.15,0.92,not counted as coal
+LGEE,Trimble County,1.63,-0.04,0.06,0.92,not counted as coal
+MISO,coal units,124.51,0.96,0.0,1.0,
+MISO,mixed,25.97,0.72,0.02,1.0,
+MISO,A B Brown,0.59,-0.18,0.1,1.0,not counted as coal
+MISO,AES Petersburg,0.84,1.01,0.1,1.0,counted as coal
+MISO,Belle River,2.13,0.06,0.06,1.0,not counted as coal
+MISO,Big Cajun 2,0.33,-0.19,0.12,1.0,not counted as coal
+MISO,Black Dog,0.42,-0.18,0.14,1.0,not counted as coal
+MISO,Brame Energy Center,1.05,0.27,0.1,1.0,unclear
+MISO,Edwardsport,1.53,0.08,0.18,1.0,not counted as coal
+MISO,Harding Street,3.32,0.02,0.06,1.0,not counted as coal
+MISO,R D Green,0.62,0.11,0.14,1.0,not counted as coal
+NEVP,coal units,0.89,0.59,0.03,0.76,
+NEVP,North Valmy,1.6,0.61,0.04,0.76,unclear
+PACE,coal units,16.76,0.87,0.01,0.99,
+PACE,mixed,0.32,0.98,0.06,0.99,
+PACE,Jim Bridger,2.97,0.85,0.02,0.99,counted as coal
+PACE,Naughton,1.52,0.75,0.04,0.99,counted as coal
+PJM,coal units,89.97,1.01,0.01,0.98,
+PJM,mixed,19.3,0.69,0.09,0.98,
+PJM,Big Sandy,1.09,0.86,0.4,0.98,unclear
+PJM,Brunner Island,2.56,-0.19,0.11,0.98,not counted as coal
+PJM,Chalk Point Power,2.87,0.14,0.1,0.98,not counted as coal
+PJM,Clinch River,0.26,-1.42,0.45,0.98,not counted as coal
+PJM,Dickerson Power,0.26,0.06,0.29,0.98,unclear
+PJM,New Castle Plant,0.57,1.24,0.8,0.98,unclear
+PJM,Shawville,1.19,-0.35,0.39,0.98,not counted as coal
+PJM,TalenEnergy Martins Creek,3.44,-0.26,0.1,0.98,not counted as coal
+PJM,TalenEnergy Montour,4.64,-0.18,0.17,0.98,not counted as coal
+PSCO,coal units,4.0,0.98,0.03,0.97,
+PSCO,mixed,0.11,0.03,0.18,0.97,
+PSCO,Cherokee,0.3,1.06,0.06,0.97,counted as coal
+PSCO,Pawnee,1.9,1.03,0.03,0.97,counted as coal
+PSCO,Rawhide,0.18,-0.07,0.11,0.97,not counted as coal
+SCEG,coal units,4.27,0.93,0.0,0.99,
+SCEG,mixed,0.32,0.01,0.01,0.99,
+SCEG,Cope,0.88,0.01,0.0,0.99,not counted as coal
+SCEG,McMeekin,0.63,0.0,0.01,0.99,not counted as coal
+SOCO,coal units,36.27,0.93,0.0,1.0,
+SOCO,mixed,2.14,0.87,0.02,1.0,
+SOCO,Barry,0.16,-0.17,0.14,1.0,not counted as coal
+SOCO,E C Gaston,0.87,0.02,0.03,1.0,not counted as coal
+SOCO,Greene County,0.7,0.2,0.1,1.0,not counted as coal
+SOCO,Yates,1.03,-0.06,0.05,1.0,not counted as coal
+SWPP,coal units,54.75,0.94,0.02,0.96,
+SWPP,mixed,4.99,0.52,0.16,0.96,
+SWPP,GREC,0.16,0.31,0.4,0.96,unclear
+SWPP,Harrington,2.47,0.41,0.21,0.96,unclear
+SWPP,Hawthorn,0.31,-0.61,0.39,0.96,not counted as coal
+SWPP,Muskogee,1.39,0.07,0.14,0.96,not counted as coal
+SWPP,North Omaha,0.13,2.06,1.07,0.96,unclear
+SWPP,Northeastern,1.99,0.4,0.21,0.96,unclear
+TEC,mixed,0.09,0.01,0.0,0.19,
+TEC,Big Bend,0.66,0.01,0.01,0.19,unclear
+TEC,Polk,0.18,0.1,0.04,0.19,unclear
+TEPC,coal units,4.52,0.5,0.01,0.84,
+TEPC,H Wilson Sundt Generating Station,0.96,0.16,0.03,0.84,unclear
+TVA,coal units,20.8,0.98,0.01,0.97,
+TVA,mixed,0.95,1.04,0.04,0.97,
+TVA,Colbert,1.24,-0.08,0.04,0.97,not counted as coal
+TVA,Gallatin (TN),0.08,-0.67,0.22,0.97,not counted as coal
+TVA,Johnsonville,0.56,0.11,0.07,0.97,not counted as coal
+TVA,Paradise,0.97,-0.02,0.03,0.97,not counted as coal
