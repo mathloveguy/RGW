@@ -1,12 +1,37 @@
-# Similar checks on three other datasets
+# Similar checks on six other datasets
 
 22 December 2026. This is AI work without independent review. Nothing has been reported upstream.
 
 | Dataset | Result |
 |---|---|
+| PowerGenome input data, for US power system models | **Coal is priced at $0 wherever EIA projects no coal use.** By 2050 that covers 60 to 71 of 90 regions in the main EIA cases. |
 | NREL Annual Technology Baseline (ATB) 2025, US power plant costs | Two errors in residential solar: swapped maintenance costs, and outdated financing after its tax credit ends. |
 | Our World in Data, energy and CO₂ files | No new error. One known error is fixed in their code but not yet in the public CO₂ file. |
+| CodeCarbon, emissions of computing | Google Cloud figures are two editions old, and 14 of 39 regions are off by more than 25%. One region name is misspelled. A tested patch is ready. |
 | PyPSA `technology-data`, cost assumptions for energy models | One clear error, in a technology that current PyPSA models do not appear to use. |
+| ReEDS, NREL's US power system model | Plant costs match NREL's source. One small error in an older coal price file. |
+
+## PowerGenome
+
+**Coal becomes free in most of the country by 2050.** [PowerGenome](https://github.com/PowerGenome/PowerGenome) builds inputs for capacity-planning models such as GenX. Its [published fuel prices](https://github.com/gschivley/PowerGenome-data) (commit `f8c25bd`, 16 December) copy EIA's Annual Energy Outlook (AEO). EIA enters $0 in years when a region's power plants burn no coal. That means "no price", but PowerGenome passes it on as a price.
+
+| Coal price, $/MMBtu, AEO2026 baseline case | 2030 | 2038 | 2040 | 2045 | 2050 |
+|---|---:|---:|---:|---:|---:|
+| Mountain | 2.44 | 2.84 | **0** | **0** | **0** |
+| South Atlantic | 3.17 | 2.95 | 2.84 | 2.11 | **0** |
+| East North Central | 2.58 | 2.58 | 2.56 | 2.47 | **0** |
+| New England | **0** | **0** | **0** | **0** | **0** |
+| Regions at $0, of 90 | 6 | 6 | 22 | 22 | 71 |
+
+- **EIA's files confirm the meaning.** We compared price with coal use for every census division, case and year in the original 2025 and 2026 files. Of 1,427 entries without coal use, 1,294 are $0 and the other 133 are leftovers of at most $0.72. With coal use, the price is at least $1.01, except for New England in the first three years of each file.
+- **ReEDS treats the same zeros as missing.** Its [notes](https://github.com/ReEDS-Model/ReEDS/blob/main/inputs/fuelprices/README.md) say it carries the last earlier price forward and gives New England the Mid-Atlantic price.
+- **Why it matters.** A plant using 10 MMBtu per MWh would save about $28 per MWh at the 2038 Mountain price. Any coal plant still in the model, or newly built with carbon capture, would look far too cheap. PowerGenome's data lists 75 GW of coal capacity in the $0 regions that has not reached its listed retirement year by 2050 (59 GW with the AEO2025 reference case). In 2040 it is 7 GW and 11 GW.
+- **Who is affected.** Runs for 2039 or later that use coal prices from 18 of the 22 EIA cases in the table. The other four have zeros only in New England. PowerGenome's [own example settings](https://github.com/PowerGenome/PowerGenome/blob/main/docs/reference/settings/fuels.md) choose the reference coal case, and another example models 2030, 2040 and 2050.
+- **Fix.** Drop coal prices for years without coal use, carry the last real price forward, and give New England the Mid-Atlantic price. Built from EIA's files alone, this matches ReEDS's published prices exactly in every division for both editions, apart from the ReEDS error noted [below](#reeds).
+
+[aeo_coal_check.py](aeo_coal_check.py) repeats all of this. We read PowerGenome's code and found no handling of zeros, but did not run it or GenX. When it merges regions it averages their prices, so a merged region can also be too cheap. We found no earlier report.
+
+PUDL's [regional fuel price table](README.md#findings) carries the same EIA zeros without a warning. They fill 40% of its coal rows.
 
 ## NREL Annual Technology Baseline
 
@@ -43,6 +68,38 @@ Commercial and residential PV have identical financing without credits, and agai
 This reaches at least one model. [PyPSA-USA](https://github.com/PyPSA/pypsa-usa) (commit `2293328`, 6 December) reads the 2025 costs from PUDL v2026.10.0. Its default case prices new large reactors at $7,807 per kW in 2030, 4.8% above NREL's current $7,449. With the Conservative scenario the gap is 12.7%. We found no issue about this there. Small reactors are not affected, and PyPSA-USA does not use the swapped residential series. We did not rerun the model.
 
 Otherwise the 2025 file is consistent. LCOE without tax credits and total capital cost can be rebuilt from their published parts wherever those are given. A few coal, gas and hydropower costs are not in scenario order. We did not trace them, but the hydropower and coal cases also appear in earlier editions.
+
+## CodeCarbon
+
+**The Google Cloud table is two editions old.** [CodeCarbon](https://github.com/mlco2/codecarbon) (commit `214069c`, 16 December) estimates the emissions of computing jobs. Its [cloud table](https://github.com/mlco2/codecarbon/blob/master/codecarbon/data/cloud/impact.csv) covers only Google, and all 39 regions that can be matched equal Google's 2023 grid figures. Google has since [published 2024 and 2025](https://github.com/GoogleCloudPlatform/region-carbon-info).
+
+| Region, gCO₂e per kWh | CodeCarbon (2023) | Google, 2025 | CodeCarbon ÷ 2025 |
+|---|---:|---:|---:|
+| Zurich | 59 | 21 | 2.8 |
+| Paris | 34 | 16 | 2.1 |
+| Warsaw | 723 | 499 | 1.5 |
+| Los Angeles | 198 | 150 | 1.3 |
+| Iowa | 430 | 432 | 1.0 |
+| Toronto | 47 | 74 | 0.6 |
+| Montréal | 2 | 11 | 0.2 |
+
+The median region is 7% too high, and 14 of 39 are off by more than 25%. The 2023 figures are still the right ones for jobs run in 2023.
+
+- **Misspelled region.** Doha is listed as `me-cenrtal1`, so `me-central1` is never found. CodeCarbon then uses the national figure for Qatar, 581 instead of Google's 370.
+- **Missing regions.** Stockholm, Mexico and Bangkok fall back to national figures, for example 546 instead of 365 for Bangkok.
+- **Fix.** [codecarbon.patch](codecarbon.patch) updates the table to 2025, corrects the name and adds the three regions. All 72 tests in the three related test files pass with and without it. [codecarbon_regions.py](codecarbon_regions.py) compares the editions and rebuilds the table.
+- **Reporting.** We found no open request for this update. The project requires contributors to disclose AI use.
+
+CodeCarbon's country figures were refreshed recently and add up. We did not compare its US, Canadian, Chinese or Nordic regional figures with their sources.
+
+## ReEDS
+
+**Plant costs match NREL's 2024 cost data.** [ReEDS](https://github.com/ReEDS-Model/ReEDS) (commit `9f1e2a5`, 21 December) is NREL's main model of the US power system. We compared 4,187 cost and heat-rate values for solar, onshore wind, nuclear, gas, coal, carbon capture, biopower, one solar thermal type and batteries. All agree except coal, which follows an earlier 2024 release and differs by at most 2%. [reeds_check.py](reeds_check.py) repeats this. Offshore wind follows two reference sites, so it cannot be matched to NREL's classes.
+
+- **Error in an older file.** New England coal prices in `coal_AEO_2025_reference.csv` copy the South Atlantic column. The file's description says Mid-Atlantic, which would be up to $1.43 per MMBtu lower. New England has almost no coal power and ReEDS now uses a 2026 file by default, so the effect is small. The 2026 files are correct.
+- **Open question.** ReEDS labels its 2024 geothermal costs as 2021 dollars and everything else as 2022 dollars. The 2023 files also have geothermal one year behind, so this may be deliberate. If it is not, geothermal costs are 8% too high. The public files do not settle it.
+
+NREL staff posted the results of [their own AI-assisted audit](https://github.com/ReEDS-Model/ReEDS/issues/285) in November. It covers the model's code and does not mention either point.
 
 ## Our World in Data
 

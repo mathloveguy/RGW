@@ -1,0 +1,64 @@
+diff --git a/src/pudl/transform/eiaaeo.py b/src/pudl/transform/eiaaeo.py
+index 205b6d6..18564a1 100644
+--- a/src/pudl/transform/eiaaeo.py
++++ b/src/pudl/transform/eiaaeo.py
+@@ -631,10 +631,8 @@ def core_eiaaeo__yearly_projected_fuel_cost_in_electric_sector_by_type(
+ ):
+     """Projected fuel cost for the electric power sector.
+ 
+-    Includes 2022, 2024, 2025, and nominal US dollars per million BTU.
+-
+-    In future report years, the base year for the real cost will change, so we
+-    store that base year as well.
++    Includes real and nominal US dollars per million BTU. The base year of the real
++    costs differs between report years, so we store that base year as well.
+     """
+     sanitized = filter_enrich_sanitize(
+         raw_df=raw_eiaaeo__electric_power_projections_regional,
+@@ -649,8 +647,21 @@ def core_eiaaeo__yearly_projected_fuel_cost_in_electric_sector_by_type(
+         "2022_mmbtu",
+         "nom_mmbtu",
+     }
++    # Each report year states its real prices in the dollars of a single year.
++    basis_year = sanitized.units.str.extract(r"^(\d{4})_mmbtu$", expand=False)
++    report_basis_years = (
++        sanitized.assign(basis_year=basis_year)
++        .dropna(subset="basis_year")
++        .drop_duplicates(["report_year", "basis_year"])
++        .set_index("report_year")["basis_year"]
++        .astype(int)
++    )
++    assert report_basis_years.index.is_unique
+     # turn variable_name into `nominal_fuel_prices` and `real_fuel_prices` based on unit
+-    sanitized["variable_name"] = sanitized.units + "_" + sanitized.variable_name
++    sanitized["variable_name"] = (
++        basis_year.notna().map({True: "real_", False: "nominal_"})
++        + sanitized.variable_name
++    )
+ 
+     trimmed = sanitized.drop(
+         columns=[
+@@ -669,7 +680,11 @@ def core_eiaaeo__yearly_projected_fuel_cost_in_electric_sector_by_type(
+             "dimension",
+             "projection_year",
+         ],
+-    ).assign(real_cost_basis_year=2022)
++    ).assign(
++        real_cost_basis_year=lambda df: df.index.get_level_values("report_year").map(
++            report_basis_years
++        )
++    )
+ 
+     renamed_for_pudl = unstacked.reset_index().rename(
+         columns={
+@@ -677,8 +692,8 @@ def core_eiaaeo__yearly_projected_fuel_cost_in_electric_sector_by_type(
+             "generation": "gross_generation_mwh",
+             "region": "electricity_market_module_region_eiaaeo",
+             "dimension": "fuel_type_eiaaeo",
+-            "2022_mmbtu_fuel_prices": "fuel_cost_real_per_mmbtu_eiaaeo",
+-            "nom_mmbtu_fuel_prices": "fuel_cost_per_mmbtu",
++            "real_fuel_prices": "fuel_cost_real_per_mmbtu_eiaaeo",
++            "nominal_fuel_prices": "fuel_cost_per_mmbtu",
+         }
+     )
+     return renamed_for_pudl

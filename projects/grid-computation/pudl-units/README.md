@@ -2,7 +2,7 @@
 
 22 December 2026
 
-**Not everywhere. Five columns have wrong units and a sixth contradicts its own definition.** We found no earlier report of any of them. [PUDL](https://catalyst.coop/pudl/) turns US federal energy filings into tables that analysts use directly. The errors are in both the nightly tables of 21 December and the stable release of 9 December. A [tested patch](units.patch) fixes the five. Nothing has been reported to the maintainers yet.
+**Not everywhere. Five columns have wrong units, a sixth contradicts its own definition, and one is empty for the two newest editions.** We found no earlier report of any of them. [PUDL](https://catalyst.coop/pudl/) turns US federal energy filings into tables that analysts use directly. The errors are in both the nightly tables of 21 December and the stable release of 9 December. Tested patches fix [the five](units.patch) and [the empty column](aeo.patch). Nothing has been reported to the maintainers yet.
 
 These join two PUDL errors already in the [triage review](../oss-audits-3/TRIAGE_REVIEW.md#report-first).
 
@@ -16,6 +16,7 @@ These join two PUDL errors already in the [triage review](../oss-audits-3/TRIAGE
 | PUDL-08 | `max_oil_heat_input`, [EIA-860 multi-fuel generators](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/src/pudl/transform/eia860.py#L669) | 100 times too low in 2012, the last year with data. | Same cause. EIA's median is 77 in 2011 and 0.75 in 2012. PUDL publishes 0.77 and then 0.0075. |
 | PUDL-09 | `average_energy_cost_dollars_per_mwh`, [power bought by rural cooperatives](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/src/pudl/transform/rus7.py#L568-L589) | A million times too low in every year. The median is $0.00006 per MWh. | Total cost divided by energy in the same row is **1,000,003** times the published value (15,107 rows, 2006–2020). The original column is in cents per kWh. The code treats it as an energy quantity and multiplies by 0.001 instead of 1,000. |
 | PUDL-10 | `capacity_factor`, [renewable plants of rural cooperatives](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/src/pudl/transform/rus12.py#L136) | A percentage, although PUDL [defines the column](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/src/pudl/metadata/fields.py#L939) as a fraction. | Generation divided by capacity gives 0.01 of the published value in all 495 rows. PUDL's data test allows values up to 100, so the maintainers must choose whether to convert or relabel. |
+| PUDL-13 | `fuel_cost_real_per_mmbtu_eiaaeo`, [EIA's projected fuel costs for power plants](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/src/pudl/transform/eiaaeo.py#L672-L681) | Empty in all 62,933 rows from the 2025 and 2026 Annual Energy Outlooks. The column for the dollar year says 2022 in those rows. | The code only reads prices in 2022 dollars. EIA's files for those editions use 2024 and 2025 dollars. Prices in current dollars are complete. |
 
 Two more problems appear to come from the source agencies. PUDL passes the values through without a warning. [check_large.py](check_large.py) repeats both checks.
 
@@ -44,7 +45,11 @@ The 96 related PUDL unit tests pass with and without the patch. We did not run t
 
 The patch applies together with the earlier [PUDL-01](../oss-audits-4/grid-uc-expansion/patches/PUDL-01.patch) and [PUDL-02](../oss-audits-4/grid-uc-expansion/patches/PUDL-02.patch) patches. With all three, PUDL's code turns the original 2009 cooling-water files into rates that match 2010 (median ratio 1, down from 448.8, for 984 withdrawal, 821 discharge and 569 consumption systems). In a wider set of tests, 232 passed. Two could not start, with or without the patches, because we skipped PUDL's shared test setup, which needs a blocked download.
 
-PUDL asks for a [human-written summary and disclosure of AI use](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/CONTRIBUTING.rst). One issue covering PUDL-05 to PUDL-10 is the simplest first step. PUDL-11 and PUDL-12 are requests for a warning or a clean-up.
+PUDL asks for a [human-written summary and disclosure of AI use](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/CONTRIBUTING.rst). One issue covering PUDL-05 to PUDL-10 and PUDL-13 is the simplest first step. PUDL-11 and PUDL-12 are requests for a warning or a clean-up.
+
+**PUDL-13 has its own patch**, [aeo.patch](aeo.patch), which reads the dollar year from EIA's units. We ran PUDL's code on EIA's original 2023, 2025 and 2026 files with and without it. The patch fills all 62,933 values and sets the dollar years to 2024 and 2025. In those years real and current prices are equal, as they should be. No other published value changes. The patch applies together with the other three. [check_aeo_patch.py](check_aeo_patch.py) repeats this.
+
+The same table lists $0 for 40% of its coal prices. EIA enters zero when a region burns no coal, so these are missing prices, not free coal. A warning in PUDL's description would help. The same zeros [cause a larger problem in PowerGenome](OTHER_DATASETS.md#powergenome).
 
 ## How the errors were found
 
@@ -57,7 +62,7 @@ The scan also found problems PUDL already knows about. Pumped-storage costs for 
 
 Most other jumps look like accounting changes or volatile items. One is worth a question to EIA or PUDL: green-pricing revenue is about $115 per MWh for homes in 2008 to 2010, against $33 in 2007 and $20 in 2011. The form may have asked for total revenue in those three years and only the premium in others.
 
-[Similar checks on three other datasets](OTHER_DATASETS.md) found two errors in residential solar in NREL's Annual Technology Baseline, one minor error in PyPSA's technology data and nothing new in Our World in Data's files.
+[Similar checks on six other datasets](OTHER_DATASETS.md) found free coal in PowerGenome's fuel prices, two errors in residential solar in NREL's Annual Technology Baseline, and outdated Google Cloud figures in CodeCarbon. PUDL-13 came out of the PowerGenome check.
 
 ## Limits
 
