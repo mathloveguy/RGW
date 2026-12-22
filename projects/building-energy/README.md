@@ -22,6 +22,10 @@ Positive means less electricity. Each placebo shown is the largest false saving 
 - **Matching.** Group by weekday, 23/24/25-hour day and mean temperature in 5 °F bands starting at multiples of five. Weight each side's group mean kWh by the smaller group count. Savings equal one minus the ratio of weighted post to pre totals. The October placebo still has 84.2 versus 65.0 cooling degree-hours per matched day. Equal daily temperature bands can hide different cooling loads.
 - **Regression.** Fit daily kWh on an intercept, hourly degrees above 65 °F summed by day and, for the mixed meter, degrees below 60 °F. Balance points come from sample metadata. Use all pre-window days, then compare actual post use with its prediction. Missing rank or nonpositive predictions give no estimate. The script flags days exceeding either pre-window degree-hour maximum. In the September placebo, 39 of 56 post days exceed the previous heating maximum. The 42.4% estimate relies heavily on extrapolation.
 
+## Is demand response being used?
+
+[Nine large US utilities](DEMAND_RESPONSE.md) reported no use at their yearly peak from 2019 to 2025. They had 4.9 GW enrolled and spent $394 million on it in 2025. Florida accounts for $252 million, and its regulator says the state would have enough reserve without these programs. The note lists the questions a regulator can ask.
+
 ## Reproduce
 
 Download the [EEmeter 3.1.1 wheel](https://pypi.org/project/eemeter/3.1.1/#files) and run [`python3 projects/building-energy/placebo.py PATH_TO_WHEEL`](placebo.py). The script validates the published SHA-256 and reads the daily meters, hourly temperatures and metadata as data files. No package installation is needed. These estimators are local implementations. This exercise does not evaluate EEmeter's own savings algorithm.

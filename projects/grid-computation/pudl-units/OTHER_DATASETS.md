@@ -1,4 +1,4 @@
-# Similar checks on six other datasets
+# Similar checks on seven other datasets
 
 22 December 2026. This is AI work without independent review. Nothing has been reported upstream.
 
@@ -9,6 +9,7 @@
 | Our World in Data, energy and CO₂ files | No new error. One known error is fixed in their code but not yet in the public CO₂ file. |
 | CodeCarbon, emissions of computing | Google Cloud figures are two editions old, and 14 of 39 regions are off by more than 25%. One region name is misspelled. A tested patch is ready. |
 | PyPSA `technology-data`, cost assumptions for energy models | One clear error, in a technology that current PyPSA models do not appear to use. |
+| EIA-861, US utility efficiency programs | One Delaware filing in the wrong unit adds $13 billion to 2024 spending. |
 | ReEDS, NREL's US power system model | Plant costs match NREL's source. One small error in an older coal price file. |
 
 ## PowerGenome
@@ -132,3 +133,13 @@ The cause is one cell in the Danish Energy Agency workbook it reads. On sheet `0
 - **Reporting:** we found no earlier report. PyPSA rejects issues generated end to end by AI, so a person must write it. Given the limited reach, it ranks below the PUDL findings.
 
 [techdata_check.py](techdata_check.py) compared 8,426 values in the agency's workbooks with their own uncertainty ranges. Most of the other values outside their range are minor emission, outage or size entries. We did not trace them.
+
+## EIA-861 energy efficiency
+
+**One filing triples national efficiency spending in 2024.** The Delaware Sustainable Energy Utility entered $13.06 billion in customer incentives for 15,692 MWh of savings. EIA's column is in thousands of dollars, and the filing appears to use whole dollars. The likely figure is $13.06 million, in line with $12–74 million in nearby years.
+
+- **Effect:** US program costs for 2024 read $19.95 billion instead of about $6.9 billion. Costs were $6.4 billion in 2023 and $7.1 billion in 2025.
+- **Source:** the error is in EIA's original `Energy_Efficiency_2024.xlsx`. PUDL copies it correctly.
+- **Fix:** divide Delaware's 2024 incentive columns by 1,000, or exclude the entry.
+
+PUDL's efficiency table also includes `total` rows beside the customer classes. Exclude them before adding up, or every figure doubles.
