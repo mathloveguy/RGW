@@ -16,7 +16,7 @@ Check for commitments before the [2028 operating budget review](JANUARY.md). Ask
 * **Idaho Power, February 11.** [Coordinate the coal date](IDAHO_FEEDBACK.md) with PacifiCorp. In [three 2025 load cases](IDAHO_BRIDGER.md), conversion versus continued coal lowers modeled portfolio CO₂ by 18.94–20.11 Mt at under 1% added present cost. [Test the buyer’s dispatch after any transfer](BRIDGER_TRANSFER.md). Test physical retirement with updated loads and bids. [Two customer groups](IDAHO_CLOCK.md) improve coverage in historical hours. A [forecast trigger](IDAHO_SHIFT.md) misses critical days.
 * **MISO winter operations.** [Campbell's post-retirement-date record](CAMPBELL.md) and [six units across three emergency orders](MISO_WINTER.md) identify the meter data and dispatch replay needed. Track winter availability and any federal renewals before February 12 and March 18.
 
-**Coal closings.** All nine US coal units [listed to close by the end of 2026](COAL_DATES.md) will stay available into 2027. Colorado's [63% output cap on Comanche 2](COMANCHE.md) is close to what the unit already runs. Ask which capacity the cap uses.
+**Coal closings.** All nine US coal units [listed to close by the end of 2026](COAL_DATES.md) will stay available into 2027. Before orders are renewed, ask [whether each unit can run](FEDERAL_ORDERS.md). Four of 11 did not run in January–March 2026. Colorado's [63% output cap on Comanche 2](COMANCHE.md) is close to what the unit already runs. Ask which capacity the cap uses.
 
 **Cost check.** Test a plan's prices against [what utilities paid for new wind, solar and batteries](RENEWABLE_COSTS.md). In 2025 wind averaged $2,199 per kW and solar $1,555. Recent four-hour batteries averaged $1,820.
 

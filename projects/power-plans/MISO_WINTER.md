@@ -1,5 +1,7 @@
 # What did three emergency coal orders contribute on January 24?
 
+[All 11 units kept open by federal order, hour by hour](FEDERAL_ORDERS.md)
+
 **Midcontinent Independent System Operator (MISO) · December 20, 2026.** Request the hourly net injections and a rerun without the three ordered resources, both together and individually. Two public arguments about Winter Storm Fern rely on numbers with different meanings. One reports power produced. The other compares mixed daily quantities with an operating margin. Neither measures how much load would have been lost.
 
 ## What actually ran

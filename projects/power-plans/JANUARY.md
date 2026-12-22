@@ -18,6 +18,8 @@
 | **January 29 comment deadline** in the [federal notice](https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25259.pdf) | [TVA environmental review](TVA_SCOPE.md), New Build Capacity 2032 | Which alternatives meet the same winter need? How does each change coal generation elsewhere? |
 | Before the [February 11 analysis meeting](https://www.idahopower.com/about-us/energy/planning-and-electrical-projects/our-twenty-year-plan/) | [Idaho Power planning team](IDAHO_FEEDBACK.md) | If Idaho exits, does the plant close? Match PacifiCorp’s dates and retest actual replacement capacity and the hours of flexible demand. |
 
+**Federal coal orders.** Parties have about until 17 January to ask for rehearing of the 18 December orders. [Four of 11 ordered units did not run in January–March 2026](FEDERAL_ORDERS.md). Check the exact date first.
+
 Only January 29 is a confirmed comment deadline in this table. Use the public text below each draft’s separator. Recheck live submission instructions and assume contact details may become public.
 
 * Michigan accepts separate docket comments at `mpscedockets@michigan.gov`. The [joint notice, p. 3](https://openmpsc.com/files/c2/a00cs00002g6gD4AAI.pdf#page=3) requests a U-22127 reference. Lead the DTE comment with U-22168 and cite U-22127 as the companion case. Written comments are public. [January 12](CONSUMERS_COMMENT.md) and [February 4](DTE_COMMENT.md) are testimony dates for parties.

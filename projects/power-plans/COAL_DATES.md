@@ -27,8 +27,9 @@ Between October 2025 and October 2026, EIA's planned dates moved as follows. The
 
 ## Limits
 
-- EIA's dates come from owners and can lag. In February 2026 [TVA voted to postpone](https://www.industrialinfo.com/iirenergy/industry-news/article/tva-to-delay-retirement-of-two-large-coal-fired-power-plants--354686) closing Kingston and Cumberland. EIA still shows six Kingston units for 2027 and Cumberland 1 for 2028. TVA had planned to close Cumberland 1 at the end of 2026, and it is now [under a federal order](https://thedailytimes.com/news/energy-department-keeps-cumberland-coal-plant-online-at-tva-request/article_1462d136-d90b-4f84-858b-377956204552.html) too.
-- Federal orders keep a unit available. They do not say how much it will run.
+- EIA's dates come from owners and can lag. In February 2026 [TVA voted to postpone](https://www.industrialinfo.com/iirenergy/industry-news/article/tva-to-delay-retirement-of-two-large-coal-fired-power-plants--354686) closing Kingston and Cumberland. EIA still shows six Kingston units for 2027 and one Cumberland unit for 2028. Both Cumberland units are now [under a federal order](https://www.energy.gov/ceser/federal-power-act-section-202c-tva-order-no-202-26-55) too.
+- The list of nine leaves out two more coal units under federal orders, Centralia 2 in Washington and Stanton 1 in Florida. EIA shows no planned closing date for them.
+- Federal orders keep a unit available. [Four units under orders did not run at all](FEDERAL_ORDERS.md) from January through March 2026.
 - Order dates come from search results and news reports, except Campbell's. Check them before use.
 
 [coal_dates.py](coal_dates.py) rebuilds the list from EIA-860M, as compiled by PUDL.
