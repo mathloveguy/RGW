@@ -333,6 +333,7 @@ The two long-run series disagree in sign in five of the eight regions: SERTP, PJ
 
 **Balancing-authority data, 2024.** [`observed_mef.py`](observed_mef.py) uses [EIA-930](https://www.eia.gov/electricity/gridmonitor/) hourly generation by fuel with EIA's 2023 U.S. average factors (2.31, 0.96 and 2.46 lb CO₂/kWh for coal, gas and petroleum; [EIA FAQ 74](https://www.eia.gov/tools/faqs/faq.php?id=74&t=11)). Neither of its two estimators can test timing:
   - **Regression on fossil output.** Storage raises CO₂ by 1.0–2.6% in all 13 mapped regions, each within 1.4 points of its extra electricity. With fuel-average factors, the slope is just the gas factor in every hour in CAISO and Florida Power & Light. It is nearly flat in NYISO.
+  - **Do not use the Duke rows.** The table also lists Duke Energy Carolinas (`DUK`), but no result uses it. More than half of the "coal" EIA reports there is [gas burned in dual-fuel units](../../grid-computation/hourly-fuel-labels/), so those factors are too high.
   - **Regression on demand.** This reproduces Cambium's SRMER sign in 11 of 13 regions. But bins of 13 and 33 kg/MWh at 18:00 and 15:00 in NYISO's winter, and five negative bins, show confounding by solar, wind and imports.
 
 ## Checks

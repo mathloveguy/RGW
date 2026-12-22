@@ -45,7 +45,7 @@ EIA [asks operators](https://docs.catalyst.coop/pudl/en/latest/data_sources/eia9
 
 - **Trackers such as Electricity Maps.** Its [public settings](https://github.com/electricitymaps/electricitymaps-contrib/tree/0ccf408929f20b76dda78978b095b16c28262586/config/zones) use coal rates of 1,019–1,124 kg/MWh in the four areas, based on 2023 plant data. Moving these units to gas would correct the total.
 - **EIA and the grid operators.** Relabel the units, as Nevada did, and restate past months.
-- **Researchers.** Correct the coal column before estimating emissions or the effect of coal closures.
+- **Researchers.** Correct the coal column before estimating emissions or the effect of coal closures. In this repository, only an unused Duke table in the [heat study](../../industrial-heat/marginal/README.md) is affected, and it now carries a warning.
 
 ## Draft report, not sent
 
