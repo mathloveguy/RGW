@@ -4,7 +4,7 @@
 
 | Dataset | Result |
 |---|---|
-| NREL Annual Technology Baseline (ATB) 2025, US power plant costs | One clear error. Two residential solar cost series are swapped. |
+| NREL Annual Technology Baseline (ATB) 2025, US power plant costs | Two errors in residential solar: swapped maintenance costs, and outdated financing after its tax credit ends. |
 | Our World in Data, energy and CO₂ files | No new error. One known error is fixed in their code but not yet in the public CO₂ file. |
 | PyPSA `technology-data`, cost assumptions for energy models | One clear error, in a technology that current PyPSA models do not appear to use. |
 
@@ -23,9 +23,20 @@ LCOE is the levelized cost of energy. Over all resource classes and recovery per
 
 **Why this is a swap.** NREL sets residential PV fixed O&M from its ratio to capital cost. In the R&D case, the two follow one straight line in each year. Exchanging the two Expanded series puts all 2,880 values on that line exactly. As published, they miss it by up to 128%. Commercial PV, checked the same way, is already exact as published. The 2021 to 2024 editions show no such reversal. The R&D case and the Advanced scenario are not affected.
 
-- **Fix:** exchange the two series, then recompute LCOE. [atb_check.py](atb_check.py) does both.
-- **Reach:** PUDL's copy has the same values. We did not check which published studies use this case.
-- **Reporting:** we found no earlier report, but NREL's [errata page](https://atb.nlr.gov/electricity/2025/errata) could not be opened from this session. Check it first. We read the O&M rule only as quoted in a search result for NREL's [residential PV page](https://atb.nlr.gov/electricity/2025/residential_pv).
+**Residential solar with tax credits costs more than without them from 2026 to 2035.** NREL's [credit schedule](https://atb.nlr.gov/electricity/2025/financial_cases_&_methods) ends the residential credit in 2025, and the published financing cost jumps in 2026. The assumed debt share does not follow. It stays near 53% until 2033 and reaches 76% only in 2036. That resembles the 2024 edition, when the credit ran through 2032. For every other technology with a debt share and a credit that ends at once, both change in the same year.
+
+| Residential PV, 30-year recovery | 2025 | 2026 | 2030 | 2035 | 2036 |
+|---|---:|---:|---:|---:|---:|
+| Debt share, with-credit case | 53% | 53% | 53% | 59% | 76% |
+| Commercial PV for comparison, credit ends after 2029 | 46% | 46% | 75% | 76% | 76% |
+| Yearly capital charge (FCR), with-credit case | 4.1% | 6.2% | 6.2% | 5.9% | 5.3% |
+| FCR without credits | 5.6% | 5.6% | 5.6% | 5.6% | 5.6% |
+
+Commercial and residential PV have identical financing without credits, and again from 2036. Using the commercial values would lower residential LCOE from 2030 to 2033, so the published figures are about 9% to 12% too high in those years. Whether NREL intended a slower return to normal debt is a question for them.
+
+- **Fix:** exchange the two O&M series, end the low debt share when the credit ends, then recompute LCOE. [atb_check.py](atb_check.py) tests both errors.
+- **Reach:** PUDL's copy has the same O&M values. We did not check which published studies use these cases.
+- **Reporting:** we found no earlier report, but NREL's [errata page](https://atb.nlr.gov/electricity/2025/errata) could not be opened from this session. Check it first. We read the O&M rule and the credit schedule only as quoted in search results for NREL's [residential PV](https://atb.nlr.gov/electricity/2025/residential_pv) and financing pages.
 
 **PUDL still has the first 2025 release, which overstates large nuclear costs.** NREL's replacement file is dated 13 November. For 2030 in the R&D case, capital cost fell from $13,282 to $11,774 per kW in the Conservative scenario and from $7,871 to $7,508 in Moderate. Geothermal capital cost and LCOE changed by less than 1%. PUDL [opened an issue for the update](https://github.com/catalyst-cooperative/pudl/issues/5892) on 21 December, so PUDL does not need a report. Until it is done, take these values from NREL's v2.0.0.
 
