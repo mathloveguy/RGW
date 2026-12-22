@@ -55,7 +55,7 @@ The scan also found problems PUDL already knows about. Pumped-storage costs for 
 
 Most other jumps look like accounting changes or volatile items. One is worth a question to EIA or PUDL: green-pricing revenue is about $115 per MWh for homes in 2008 to 2010, against $33 in 2007 and $20 in 2011. The form may have asked for total revenue in those three years and only the premium in others.
 
-The same kind of check on [Our World in Data's energy and CO₂ files](OWID.md) found nothing new.
+[Similar checks on two other datasets](OTHER_DATASETS.md) found nothing new in Our World in Data's files and one minor error in PyPSA's technology data.
 
 ## Limits
 
