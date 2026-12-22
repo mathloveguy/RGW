@@ -12,6 +12,8 @@
 4. **BIOSTEAM-01 and -02 · compressor steam use and work.** [Power in kW is passed where kJ/hr is expected](https://github.com/BioSTEAMDevelopmentGroup/biosteam/blob/6424029f2cffdcc7c5de788394ed9fbb2cbb04b2/biosteam/units/compressor.py#L212), so steam duty is 3,600 times too low for the default centrifugal driver. Separately, [polytropic work](https://github.com/BioSTEAMDevelopmentGroup/biosteam/blob/6424029f2cffdcc7c5de788394ed9fbb2cbb04b2/biosteam/units/compressor.py#L745) scales with flow squared. The original BIOSTEAM-01 patch would have broken two upstream doctests. It now updates them.
 5. **ELZ-02 and -03 · electrolyzer stack life.** On `main`, an alkaline stack cannot be created at all, because [end-of-life voltage](https://github.com/NatLabRockies/electrolyzer/blob/e91e9198215ac3ee75cd9997159491d55073a17d/electrolyzer/simulation/stack.py#L622-L630) reads attributes that only PEM cells have. PEM is correct at the default one-second step. The [replacement schedule](https://github.com/NatLabRockies/electrolyzer/blob/e91e9198215ac3ee75cd9997159491d55073a17d/electrolyzer/tools/analysis/lcoh.py#L250-L251) gives 10 replacements in 25 years for a 10-year stack instead of 2. Both bugs are also on `develop`, where a refactor is under way, so ask which branch to target.
 
+A later [scan of PUDL's published tables](../pudl-units/) found four more unit errors, PUDL-05 to PUDL-08. Report them with PUDL-01 and PUDL-02.
+
 Next in line: THERMO-01, TESPY-03, CALLIOPE-05, CYDETS-01 and RDTOOLS-05.
 
 Reproduce the PUDL figures with [pudl_public_data_check.py](triage-review/pudl_public_data_check.py) and the silicone failure with [silicone_pandas3_check.py](triage-review/silicone_pandas3_check.py).
