@@ -42,6 +42,8 @@ The PUDL-06 patch multiplies by 1,000 through 2020 and leaves later years as fil
 
 The 96 related PUDL unit tests pass with and without the patch. We did not run the full pipeline or its data tests. A direct check shows that the two PUDL data tests on outage minutes would still pass.
 
+The patch applies together with the earlier [PUDL-01](../oss-audits-4/grid-uc-expansion/patches/PUDL-01.patch) and [PUDL-02](../oss-audits-4/grid-uc-expansion/patches/PUDL-02.patch) patches. With all three, PUDL's code turns the original 2009 cooling-water files into rates that match 2010 (median ratio 1, down from 448.8, for 984 withdrawal, 821 discharge and 569 consumption systems). In a wider set of tests, 232 passed. Two could not start, with or without the patches, because we skipped PUDL's shared test setup, which needs a blocked download.
+
 PUDL asks for a [human-written summary and disclosure of AI use](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/CONTRIBUTING.rst). One issue covering PUDL-05 to PUDL-10 is the simplest first step. PUDL-11 and PUDL-12 are requests for a warning or a clean-up.
 
 ## How the errors were found
