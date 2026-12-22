@@ -1,12 +1,12 @@
-"""Run PUDL's own transforms on the original RUS and EIA files. Use it with and without units.patch.
+"""Run PUDL's own transforms on the original RUS, EIA and FERC files. Use it with and without units.patch.
 
     PYTHONPATH=<pudl checkout>/src PUDL_INPUT=<dir> PUDL_OUTPUT=<dir> python check_patch.py
 
-Needs PUDL's dependencies and Python 3.14. Downloads about 35 MB into PUDL_INPUT.
-The FERC step uses two made-up rows, because the original database is 98 MB.
+Needs PUDL's dependencies and Python 3.14. Downloads about 130 MB into PUDL_INPUT.
 """
-import logging, os, pathlib, urllib.request, warnings
+import logging, os, pathlib, urllib.request, warnings, zipfile
 import pandas as pd
+from dbfread import DBF
 
 warnings.filterwarnings("ignore")
 import pudl.helpers
@@ -18,7 +18,8 @@ logging.disable(logging.CRITICAL)
 URL = "https://s3.us-west-2.amazonaws.com/pudl.catalyst.coop/zenodo/"
 cache = pathlib.Path(os.environ["PUDL_INPUT"])
 for folder, files in (("rus7/10.5281-zenodo.18793102", [f"rus7-{y}.zip" for y in range(2006, 2010)]),
-                      ("eia860/10.5281-zenodo.22710654", ["eia860-2011.zip", "eia860-2012.zip"])):
+                      ("eia860/10.5281-zenodo.22710654", ["eia860-2011.zip", "eia860-2012.zip"]),
+                      ("ferc1/10.5281-zenodo.22172378", ["ferc1-2020.zip"])):
     (cache / folder).mkdir(parents=True, exist_ok=True)
     for f in ["datapackage.json", *files]:
         if not (cache / folder / f).exists():
@@ -45,8 +46,19 @@ d = call(eia860._core_eia860__generators_multifuel, *(raw[f"multifuel_{s}"] for 
 d = d[d.max_oil_heat_input > 0]
 print("PUDL-08 oil heat input, median:", d.groupby(year(d)).max_oil_heat_input.median().round(4).to_dict())
 
-ferc1.Ferc1AbstractTableTransformer.transform_main = lambda self, df: df
+with zipfile.ZipFile(cache / "ferc1/10.5281-zenodo.22172378/ferc1-2020.zip") as z:
+    z.extract("UPLOADERS/FORM1/working/F1_23.DBF", cache)
+raw = pd.DataFrame(iter(DBF(cache / "UPLOADERS/FORM1/working/F1_23.DBF", load=True, ignore_missing_memofile=True,
+                            encoding="latin1"))).drop(columns="_NullFlags")
+names = ("acct_num depr_plnt_base est_avg_srvce_lf net_salvage apply_depr_rate mrtlty_crv_typ avg_remaining_lf").split()
+raw.columns = ["respondent_id", "report_year", "spplmnt_num", "row_number", "row_seq", "row_prvlg", *names,
+               *(n + "_f" for n in names), "report_prd"]
+raw["sched_table_name"] = "f1_edcfu_epda"
+# Asset lifetimes and PUDL's own utility IDs do not affect the dollar column, and need other inputs.
 ferc1.convert_pnynmndtnhnmns_to_years = lambda df, col: df
-rows = pd.DataFrame({"report_year": [2020, 2021], "depreciable_plant_base": [13577.0, 13577.0]})
-out = object.__new__(ferc1.DepreciationFactorsTransformer).transform_main(rows)
-print("PUDL-06 a filed value of 13,577 becomes:", dict(zip(out.report_year, out.depreciable_plant_base)))
+t = ferc1.DepreciationFactorsTransformer()
+t.assign_utility_id_ferc1 = lambda df, **k: df
+out = t.transform_main(t.process_dbf(raw))
+median = lambda x: x[x > 0].median()
+print(f"PUDL-06 median entry in 2020: filed {median(raw.depr_plnt_base):,.0f} thousand dollars, "
+      f"PUDL {median(out.depreciable_plant_base):,.2f} dollars")
