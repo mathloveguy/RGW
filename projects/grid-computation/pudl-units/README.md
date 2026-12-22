@@ -2,7 +2,7 @@
 
 22 December 2026
 
-**Not everywhere. Five columns have wrong units, a sixth contradicts its own definition, and one is empty for the two newest editions.** We found no earlier report of any of them. [PUDL](https://catalyst.coop/pudl/) turns US federal energy filings into tables that analysts use directly. The errors are in both the nightly tables of 21 December and the stable release of 9 December. Tested patches fix [the five](units.patch) and [the empty column](aeo.patch). Nothing has been reported to the maintainers yet.
+**Not everywhere. Five columns have wrong units, a sixth contradicts its own definition, and one is empty for the two newest editions. The 2025 plant tables also leave out about 40 GW of utility wind and solar without saying so.** We found no earlier report of any of these. [PUDL](https://catalyst.coop/pudl/) turns US federal energy filings into tables that analysts use directly. The errors are in both the nightly tables of 21 December and the stable release of 9 December. Tested patches fix [the five](units.patch) and [the empty column](aeo.patch). Nothing has been reported to the maintainers yet.
 
 These join two PUDL errors already in the [triage review](../oss-audits-3/TRIAGE_REVIEW.md#report-first).
 
@@ -17,6 +17,25 @@ These join two PUDL errors already in the [triage review](../oss-audits-3/TRIAGE
 | PUDL-09 | `average_energy_cost_dollars_per_mwh`, [power bought by rural cooperatives](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/src/pudl/transform/rus7.py#L568-L589) | A million times too low in every year. The median is $0.00006 per MWh. | Total cost divided by energy in the same row is **1,000,003** times the published value (15,107 rows, 2006–2020). The original column is in cents per kWh. The code treats it as an energy quantity and multiplies by 0.001 instead of 1,000. |
 | PUDL-10 | `capacity_factor`, [renewable plants of rural cooperatives](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/src/pudl/transform/rus12.py#L136) | A percentage, although PUDL [defines the column](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/src/pudl/metadata/fields.py#L939) as a fraction. | Generation divided by capacity gives 0.01 of the published value in all 495 rows. PUDL's data test allows values up to 100, so the maintainers must choose whether to convert or relabel. |
 | PUDL-13 | `fuel_cost_real_per_mmbtu_eiaaeo`, [EIA's projected fuel costs for power plants](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/src/pudl/transform/eiaaeo.py#L672-L681) | Empty in all 62,933 rows from the 2025 and 2026 Annual Energy Outlooks. The column for the dollar year says 2022 in those rows. | The code only reads prices in 2022 dollars. EIA's files for those editions use 2024 and 2025 dollars. Prices in current dollars are complete. |
+
+## Missing wind and solar plants in 2025
+
+**PUDL-14: most large utility-owned wind and solar plants vanish from PUDL's FERC Form 1 plant tables in 2025.** Someone using the [all-plants table](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/src/pudl/metadata/resources/ferc1.py#L1993) would see utility solar capacity fall by 92% in one year.
+
+| Capacity in `out_ferc1__yearly_all_plants`, GW | 2023 | 2024 | 2025 as published | 2025 with the missing plants |
+|---|---:|---:|---:|---:|
+| Solar | 11.0 | 16.2 | **1.2** | 19.9 |
+| Wind | 24.7 | 24.8 | **8.4** | 29.0 |
+
+FERC [changed its accounts and forms for renewable plants](https://www.federalregister.gov/documents/2023/10/05/2023-14994/accounting-and-reporting-treatment-of-certain-renewable-energy-assets). In the 2025 filings, these plants are on a new schedule 404 instead of schedule 402. PUDL reads the new schedule into its raw database, but not into its finished tables.
+
+- **The missing rows.** [ferc_renewables_2025.csv](ferc_renewables_2025.csv) lists all 404 plants (39.7 GW, 91.9 TWh, 49 utilities) with PUDL's column names and utility IDs. [ferc_renewables_2025.py](ferc_renewables_2025.py) rebuilds it.
+- **Check against 2024.** PUDL's 2024 steam-plant table has 221 large wind and solar plants, and its 2025 table has none. We found 183 of them on the new schedule by utility and name, and 182 have the same capacity within 5%. The rest may have changed names.
+- **Double counting.** Five Pacific Gas & Electric solar plants (80 MW) are also in the small-plants table. The totals above count them once.
+- **Also affected:** the table that links FERC plants to EIA plants (`out_pudl__yearly_assn_eia_ferc1_plant_parts`) has the same drop.
+- **What the maintainers know.** Their [June update](https://github.com/catalyst-cooperative/pudl/pull/5236) says they want the new renewable and storage tables "but not in this PR". We found no open issue for it and no warning to users. The all-plants description even lists schedule 404 as included, apparently a slip for 410. [renewables_warning.patch](renewables_warning.patch) adds a warning and corrects that.
+
+## Problems that start at the source agencies
 
 Two more problems appear to come from the source agencies. PUDL passes the values through without a warning. [check_large.py](check_large.py) repeats both checks.
 
@@ -45,7 +64,7 @@ The 96 related PUDL unit tests pass with and without the patch. We did not run t
 
 The patch applies together with the earlier [PUDL-01](../oss-audits-4/grid-uc-expansion/patches/PUDL-01.patch) and [PUDL-02](../oss-audits-4/grid-uc-expansion/patches/PUDL-02.patch) patches. With all three, PUDL's code turns the original 2009 cooling-water files into rates that match 2010 (median ratio 1, down from 448.8, for 984 withdrawal, 821 discharge and 569 consumption systems). In a wider set of tests, 232 passed. Two could not start, with or without the patches, because we skipped PUDL's shared test setup, which needs a blocked download.
 
-PUDL asks for a [human-written summary and disclosure of AI use](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/CONTRIBUTING.rst). One issue covering PUDL-05 to PUDL-10 and PUDL-13 is the simplest first step. PUDL-11 and PUDL-12 are requests for a warning or a clean-up.
+PUDL asks for a [human-written summary and disclosure of AI use](https://github.com/catalyst-cooperative/pudl/blob/bfccd4ce155c29ccf7eccd671b03cad1a79897ac/CONTRIBUTING.rst). One issue covering PUDL-05 to PUDL-10 and PUDL-13 is the simplest first step. PUDL-14 deserves its own, because the gap is large and others already read that table, including [an RMI model](https://github.com/rmi-electricity/patio). PUDL-11 and PUDL-12 are requests for a warning or a clean-up.
 
 **PUDL-13 has its own patch**, [aeo.patch](aeo.patch), which reads the dollar year from EIA's units. We ran PUDL's code on EIA's original 2023, 2025 and 2026 files with and without it. The patch fills all 62,933 values and sets the dollar years to 2024 and 2025. In those years real and current prices are equal, as they should be. No other published value changes. The patch applies together with the other three. [check_aeo_patch.py](check_aeo_patch.py) repeats this.
 
@@ -56,6 +75,7 @@ The same table lists $0 for 40% of its coal prices. EIA enters zero when a regio
 - [scan.py](scan.py) compares each numeric column between consecutive years for the same plant, utility or other key. It lists columns whose median changes by more than a factor of two. It covered 220 tables under 30 MB, takes about half a minute after a 570 MB download, and found PUDL-05 to PUDL-08.
 - Comparing unit values with the totals beside them found PUDL-09 and PUDL-10, which affect every year equally.
 - We ran the same yearly comparison on eight tables over 30 MB, and sampled EPA's hourly emissions and the hourly wind and solar profiles. This found PUDL-12 and no other unit error. Comparing masses with rates in the EPA air toxics table found PUDL-11.
+- [blank_scan.py](blank_scan.py) lists columns that are filled one year and empty the next, in 280 tables. A similar scan looked for whole categories that disappear, and found PUDL-14. We reviewed the results from the finished tables. The only other error was PUDL-13. The rest that we traced follow changes in the source forms, such as FERC splitting purchased energy in 2021 and the pipeline regulator dropping excess-flow valve counts in 2023.
 - [check.py](check.py) tests PUDL-05 to PUDL-10 on the published tables. [check_sources.py](check_sources.py) reads the units from the original RUS and EIA files, which PUDL stores publicly.
 
 The scan also found problems PUDL already knows about. Pumped-storage costs for 1995 sit one column to the right ([issue 1666](https://github.com/catalyst-cooperative/pudl/issues/1666), open since 2022). PUDL's descriptions already warn that `net_salvage_pct` and `revenue_per_kwh` mix units.

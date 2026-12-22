@@ -1,0 +1,46 @@
+diff --git a/src/pudl/metadata/resources/ferc1.py b/src/pudl/metadata/resources/ferc1.py
+index 519cf87..00dae23 100644
+--- a/src/pudl/metadata/resources/ferc1.py
++++ b/src/pudl/metadata/resources/ferc1.py
+@@ -4,6 +4,16 @@ from typing import Any
+ 
+ from pudl.metadata.codes import CODE_METADATA
+ 
++RENEWABLE_PLANTS_MISSING = {
++    "type": "custom",
++    "description": (
++        "Large solar, wind, and other renewable plants are missing starting in 2025. FERC "
++        "moved them to the new Schedule 404, which is not yet integrated into PUDL. The "
++        "raw data is in the ``renewable_generating_plant_statistics_large_plants_404`` "
++        "tables of the FERC Form 1 XBRL database."
++    ),
++}
++
+ PLANT_AGGREGATION_HAZARD = {
+     "type": "custom",
+     "description": (
+@@ -295,7 +305,7 @@ columns."""
+             "plants."
+         ),
+         "additional_source_text": "(Schedule 402)",
+-        "usage_warnings": [PLANT_AGGREGATION_HAZARD],
++        "usage_warnings": [PLANT_AGGREGATION_HAZARD, RENEWABLE_PLANTS_MISSING],
+         "additional_primary_key_text": PLANT_PRIMARY_KEY_TEXT,
+     },
+     "yearly_purchased_power_and_exchanges_sched326": {
+@@ -1993,13 +2003,14 @@ RESOURCE_METADATA: dict[str, dict[str, Any]] = {
+     "out_ferc1__yearly_all_plants": {
+         "description": {
+             "additional_summary_text": "plants reported in the steam, small generators, hydro, and pumped storage tables.",
+-            "additional_source_text": "(Schedules 402, 404, 406 and 408)",
++            "additional_source_text": "(Schedules 402, 406, 408 and 410)",
+             "usage_warnings": [
+                 {
+                     "type": "custom",
+                     "description": "Not all columns are originally reported in all of the input plant tables. Expect nulls.",
+                 },
+                 PLANT_AGGREGATION_HAZARD,
++                RENEWABLE_PLANTS_MISSING,
+             ],
+             "additional_details_text": (
+                 "This table is a concatenation of the following plant tables:\n\n"
