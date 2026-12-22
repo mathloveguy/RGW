@@ -21,15 +21,17 @@
 
 LCOE is the levelized cost of energy. Over all resource classes and recovery periods, the 2050 error in this case is +12% to +15% for Moderate and −6% to −7% for Conservative.
 
-**Why this is a swap.** NREL sets residential PV fixed O&M from its ratio to capital cost. In the R&D case, the two follow one straight line in each year. Exchanging the two Expanded series puts all 2,880 values on that line exactly. As published, they miss it by up to 128%. Commercial PV, checked the same way, is already exact as published. The R&D case and the Advanced scenario are not affected.
+**Why this is a swap.** NREL sets residential PV fixed O&M from its ratio to capital cost. In the R&D case, the two follow one straight line in each year. Exchanging the two Expanded series puts all 2,880 values on that line exactly. As published, they miss it by up to 128%. Commercial PV, checked the same way, is already exact as published. The 2021 to 2024 editions show no such reversal. The R&D case and the Advanced scenario are not affected.
 
 - **Fix:** exchange the two series, then recompute LCOE. [atb_check.py](atb_check.py) does both.
 - **Reach:** PUDL's copy has the same values. We did not check which published studies use this case.
 - **Reporting:** we found no earlier report, but NREL's [errata page](https://atb.nlr.gov/electricity/2025/errata) could not be opened from this session. Check it first. We read the O&M rule only as quoted in a search result for NREL's [residential PV page](https://atb.nlr.gov/electricity/2025/residential_pv).
 
-**PUDL still has the first 2025 release, which overstates large nuclear costs.** NREL's replacement file is dated 13 November. For 2030 in the R&D case, capital cost fell from $13,282 to $11,774 per kW in the Conservative scenario and from $7,871 to $7,508 in Moderate. Geothermal capital cost and LCOE changed by less than 1%. PUDL [opened an issue for the update](https://github.com/catalyst-cooperative/pudl/issues/5892) on 21 December, so nothing needs reporting. Until it is done, take these values from NREL's v2.0.0.
+**PUDL still has the first 2025 release, which overstates large nuclear costs.** NREL's replacement file is dated 13 November. For 2030 in the R&D case, capital cost fell from $13,282 to $11,774 per kW in the Conservative scenario and from $7,871 to $7,508 in Moderate. Geothermal capital cost and LCOE changed by less than 1%. PUDL [opened an issue for the update](https://github.com/catalyst-cooperative/pudl/issues/5892) on 21 December, so PUDL does not need a report. Until it is done, take these values from NREL's v2.0.0.
 
-Otherwise the 2025 file is consistent. LCOE without tax credits and total capital cost can be rebuilt from their published parts wherever those are given. A few coal, gas and hydropower costs are not in scenario order. We did not trace them.
+This reaches at least one model. [PyPSA-USA](https://github.com/PyPSA/pypsa-usa) (commit `2293328`, 6 December) reads the 2025 costs from PUDL v2026.10.0. Its default case prices new large reactors at $7,807 per kW in 2030, 4.8% above NREL's current $7,449. With the Conservative scenario the gap is 12.7%. We found no issue about this there. Small reactors are not affected, and PyPSA-USA does not use the swapped residential series. We did not rerun the model.
+
+Otherwise the 2025 file is consistent. LCOE without tax credits and total capital cost can be rebuilt from their published parts wherever those are given. A few coal, gas and hydropower costs are not in scenario order. We did not trace them, but the hydropower and coal cases also appear in earlier editions.
 
 ## Our World in Data
 
