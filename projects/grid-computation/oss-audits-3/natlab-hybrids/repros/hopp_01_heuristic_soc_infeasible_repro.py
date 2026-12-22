@@ -96,6 +96,7 @@ def main():
     d.set_fixed_dispatch(gen=[10.0] * 4, grid_limit=[10.0] * 4)
     expected_soc1 = min(0.9, 0.5 + 2.0 * (d.charge_efficiency / 100.0) * 2.5 / 10.0)
     print(f"Variable dt [0.5, 2.0]: soc[1]={d.blocks[1].soc.value:.6f} vs expected={expected_soc1:.6f}")
+    soc1_variable_dt = d.blocks[1].soc.value  # check 2 below overwrites the blocks
 
     # Check 2: SOC clamping vs soc_inventory equality residual
     d.time_duration = [1.0] * 4
@@ -113,7 +114,9 @@ def main():
         res = b.soc.value - rhs
         max_res = max(max_res, abs(res))
         print(f"  t={t}: soc={b.soc.value:.4f}, charge_MW={b.charge_power.value:.4f}, rhs={rhs:.4f}, residual={res:.4f}")
-    assert np.isclose(d.blocks[1].soc.value, expected_soc1, atol=1e-6)
+    assert np.isclose(soc1_variable_dt, expected_soc1, atol=1e-6), (
+        f"variable dt: soc[1]={soc1_variable_dt:.6f} != {expected_soc1:.6f}"
+    )
     assert max_res < 1e-6, f"soc_inventory violated by {max_res:.4f}"
 
 

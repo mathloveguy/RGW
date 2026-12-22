@@ -2,6 +2,8 @@
 
 > **Epistemic Status & External-Action Boundary**: Every finding indexed here is an **AI-authored local code audit** verified by a separate AI verifier (`oss-verifier`) against pinned shallow upstream clones, standalone reproducers (`EXIT=1` unpatched -> `EXIT=0` patched), minimal git `.patch` files (`git apply --check --whitespace=error`), and upstream-style regression tests. None of these findings represent independent human/maintainer reviews, merged upstream fixes (except the two prior Batch 1/2 PRs tracked in §1), real-world adoption, or measured climate/emissions reductions. **Zero external GitHub issues, pull requests, comments, forks, or reactions** were opened during Batch 3, and **zero** `git commit`/`git push` actions were performed. All local PR/issue drafts remain gitignored under `workspace/agy/oss_3/*/pr_drafts/` pending explicit owner authorization.
 
+> **21 December 2026 release sample.** [14 randomly drawn cases](RELEASE_SAMPLE.md) all reproduce on the current PyPI releases; 13 of their fixes (two hand-ported) make their repros pass on release copies; LINOPY-04's patch needs development-branch code. A [Top 25 release check](TOP25_RELEASE_CHECK.md) reproduced 21 of the 22 triage candidates not checked before; PP-09 is already fixed in pandapower 3.5.6 and affects only `develop`. All 21 audit fixes, applied to copies of the releases, make their repros pass. Novelty, intent and impact were not re-tested; treat the counts below as AI audit results.
+
 ---
 
 ## Executive Summary (Batches 1–3 Combined)

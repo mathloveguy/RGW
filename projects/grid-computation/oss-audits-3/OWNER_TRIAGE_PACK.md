@@ -13,6 +13,8 @@
 
 ## Quick Index (25 Permissive Bugs, 19 Repositories)
 
+> **Release check, 21 December 2026.** 21 of the 22 cases not already checked reproduce on the current PyPI release; PP-08, FLORIS-01 and FLORIS-02 were checked earlier. PP-09 does not reproduce: pandapower 3.5.6 already ships the fix, so report it as a `develop` regression. The HOPP-01 script's first assertion ran on the wrong state; it was corrected on 21 December 2026. Applied to the releases (three by hand-ported equivalent edits), all 21 fixes make their repros pass. See [`TOP25_RELEASE_CHECK.md`](TOP25_RELEASE_CHECK.md).
+
 | # | ID | Repo | Target Branch (Pinned SHA) | License | Policy / Template Gate | Benchmarked Impact Headline |
 | ---: | --- | --- | --- | --- | --- | --- |
 | 1 | `OSCM-01` | `openscm/openscm-units` | `main` (`c183647b`) | BSD-3-Clause | Changelog + `ruff`/`mypy` + 90% cov | `236 / 1,144` (`20.63%`) IPCC GWP cells silently convert to `NaN` CO₂e |
@@ -223,6 +225,7 @@
 - **Patch `sha256sum`**: `bf3fe123d682eb258f9fdef6ad2f47d19c479fc48d2fd9527ff8d959b131a7aa`
 - **Benchmarked impact**: `run_dc_pf.py:108,156-157` and `newtonpf.py:286,861` omit `baseMVA` scaling — `rundcpp` reports `100.0×` power / `10,000.0×` current; `runpp` reports `100.1×` power / `10,000×` loss.
 - **One-line repro**: `python3 projects/grid-computation/oss-audits-3/bonus-fixes/repros/PP-09_repro.py`
+- **Release check (21 Dec 2026)**: pandapower 3.5.6 (7 Oct 2026) contains all five conversions and passes the adapted repro; 3.3.3 fails. The regression is on `develop` only ([`TOP25_RELEASE_CHECK.md`](TOP25_RELEASE_CHECK.md)).
 - **Clean PR title**: `Forward-port baseMVA scaling fix (#3175) to develop`
 - **Clean PR summary**: PR #3175 fixed missing `baseMVA` scaling on the v3 line and is in `master` and 3.5.6, but `develop` and `release/v4.0.0` do not contain it. At `sn_mva = 100` they still report power about `100×` and losses or currents `10,000×` too high. This patch ports the fix and adds regression tests.
 
@@ -353,6 +356,8 @@ Per [`POLICY_COMPLIANCE.md`](POLICY_COMPLIANCE.md), these **10** repositories (`
 ## Batch 4 (`oss-audits-4`) Top 12 Permissive Winners
 
 All `6` Batch 4 sub-audits (`48` verified unreported bugs across `18` repos) passed independent verification (`0` rejected/downgraded). Below are the **Top 12 highest-impact permissive-license winners** (all links relative to `oss-audits-3/`; zero external GitHub mutations, zero AI co-author tags, zero machine-local paths; AI-authored local audit results only, pending owner review):
+
+> **Release check, 21 December 2026.** Eleven of these twelve reproduce on current PyPI releases; OGE-01 has no release. FLUIDS-02's formula matches its own docstring, doctests and tests, so raise it as a question about the convention rather than submit the swap. TEASER-01 changes `sum_heat_load` and the model report, not the exported Modelica models. See [`../oss-audits-4/RELEASE_CHECK.md`](../oss-audits-4/RELEASE_CHECK.md).
 
 | # | ID | Repo | Target Branch (Pinned SHA) | License | Policy / Template Gate | Benchmarked Impact Headline |
 | ---: | --- | --- | --- | --- | --- | --- |

@@ -2,7 +2,7 @@
 
 [Reduced neutrals](REDUCED_NEUTRAL.md) · [Return path](RETURN_PATH.md) · [Checker](heavy_return.py)
 
-16 December 2026 · AI-authored proof (Claude, Anthropic) with an exact-arithmetic checker for every constant, floating-point checks of each bound, and a rational interval certificate for the counterexample. Not independently reviewed.
+16 December 2026 · AI-authored proof (Claude, Anthropic) with an exact-arithmetic checker for every constant, floating-point checks of each bound, and a rational interval certificate for the counterexample. A [separate AI check](SCHWARZ_CAUCHY.md#heavy_return-propositions-2-and-3) on 21 December 2026 reproduced Propositions 2–3 from the formulas and sampled the derivative bounds; no expert review.
 
 Status: **proved** (Lemma 1, Propositions 1–3, Theorem) for the symmetric line model of [RETURN_PATH.md](RETURN_PATH.md) with $|b|\le4|a|$, on the hat-unit domain $|t_i|\le q=0.0146$. Every constant is an exact rational inequality, rounded outward. Checker: [heavy_return.py](heavy_return.py) (standard library only, about 1 s, 12/12 checks).
 
