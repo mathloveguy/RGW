@@ -1,6 +1,6 @@
 # Reports on gas power counted as coal
 
-The owner approved both reports on 22 December 2026. **Neither has been submitted yet.** This session could not open issues in Electricity Maps' repository, and the EIA message needs the owner's own email. Update this line when they go out. The evidence is in the [main note](README.md).
+**Neither report has been submitted (22 December 2026).** The EIA email is on hold: do not send it unless the owner asks. The Electricity Maps issue is left for the owner to submit. Update this line if either goes out. The evidence is in the [main note](README.md).
 
 ## 1. Issue for Electricity Maps
 

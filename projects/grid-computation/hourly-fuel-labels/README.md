@@ -49,7 +49,7 @@ EIA [asks operators](https://www.eia.gov/electricity/930-content/about.html) to 
 
 ## Reports
 
-The owner approved reports to EIA and Electricity Maps on 22 December 2026. [Both texts are ready](REPORTS.md). Neither has been submitted yet.
+[Texts for EIA and Electricity Maps](REPORTS.md) are ready. Neither has been submitted. The EIA email is on hold until the owner asks for it, and the owner will decide on the Electricity Maps issue.
 
 ## Limits
 
@@ -67,4 +67,4 @@ The owner approved reports to EIA and Electricity Maps on 22 December 2026. [Bot
 
 [fuel_labels.py](fuel_labels.py) downloads the public files from PUDL in about a minute. Its `scan`, `units` and `size` commands print the results above.
 
-**Next:** submit the [two approved reports](REPORTS.md), then record any reply. Retest when October–December EPA data appear.
+**Next:** no report goes out without the owner's word. Retest when October–December EPA data appear.
