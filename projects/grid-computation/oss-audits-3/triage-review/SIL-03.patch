@@ -1,0 +1,73 @@
+diff --git a/src/silicone/database_crunchers/time_dep_ratio.py b/src/silicone/database_crunchers/time_dep_ratio.py
+index 2566eb3..f829eb3 100644
+--- a/src/silicone/database_crunchers/time_dep_ratio.py
++++ b/src/silicone/database_crunchers/time_dep_ratio.py
+@@ -139,16 +139,16 @@ class TimeDepRatio(_DatabaseCruncher):
+                 warnings.simplefilter("ignore")
+                 for year in all_times:
+                     pos_inds = data_leader[year].values > 0
+-                    scaling["pos"][year] = np.nanmean(
++                    scaling.loc[year, "pos"] = np.nanmean(
+                         data_follower[year].iloc[pos_inds].values
+                     ) / np.nanmean(data_leader[year].iloc[pos_inds].values)
+-                    scaling["neg"][year] = np.nanmean(
++                    scaling.loc[year, "neg"] = np.nanmean(
+                         data_follower[year].iloc[~pos_inds].values
+                     ) / np.nanmean(data_leader[year].iloc[~pos_inds].values)
+         else:
+             # The tuple is the same in both cases
+             for year in all_times:
+-                scaling["pos"][year] = np.mean(data_follower[year].values) / np.mean(
++                scaling.loc[year, "pos"] = np.mean(data_follower[year].values) / np.mean(
+                     data_leader[year].values
+                 )
+             scaling["neg"] = scaling["pos"]
+diff --git a/tests/integration/crunchers/test_cruncher_time_dep_ratio.py b/tests/integration/crunchers/test_cruncher_time_dep_ratio.py
+index 1fc813c..7b0f005 100644
+--- a/tests/integration/crunchers/test_cruncher_time_dep_ratio.py
++++ b/tests/integration/crunchers/test_cruncher_time_dep_ratio.py
+@@ -265,7 +265,7 @@ class TestDatabaseCruncherTimeDepRatio(_DataBaseCruncherTester):
+     ):
+         leader = ["Emissions|HFC|C2F6"]
+         equal_df = unequal_df.filter(model="model_a").data
+-        equal_df["value"].iloc[0] = np.nan
++        equal_df.iloc[0, equal_df.columns.get_loc("value")] = np.nan
+         equal_df = IamDataFrame(equal_df)
+         tcruncher = self.tclass(equal_df)
+         test_downscale_df = self._adjust_time_style_to_match(
+@@ -310,7 +310,7 @@ class TestDatabaseCruncherTimeDepRatio(_DataBaseCruncherTester):
+         # Otherwise, the ratio is -1 : 1.
+         leader = ["Emissions|HFC|C2F6"]
+         equal_df = unequal_df.filter(scenario="scen_a").data
+-        equal_df["value"].iloc[0] = -1
++        equal_df.iloc[0, equal_df.columns.get_loc("value")] = -1
+         equal_df = IamDataFrame(equal_df)
+         tcruncher = self.tclass(equal_df)
+         test_downscale_df = self._adjust_time_style_to_match(
+@@ -404,7 +404,7 @@ class TestDatabaseCruncherTimeDepRatio(_DataBaseCruncherTester):
+             .filter(year=[2010, 2015])
+             .data
+         )
+-        test_downscale_df["unit"].iloc[0] = "bad units"
++        test_downscale_df.iloc[0, test_downscale_df.columns.get_loc("unit")] = "bad units"
+         test_downscale_df = IamDataFrame(test_downscale_df)
+         with pytest.raises(
+             AssertionError, match="There are multiple units for the lead variable."
+@@ -414,7 +414,7 @@ class TestDatabaseCruncherTimeDepRatio(_DataBaseCruncherTester):
+     @pytest.mark.parametrize("consistent_cases", [True, False])
+     def test_multiple_units_breaks_infiller_follower(self, test_db, consistent_cases):
+         test_db = test_db.data
+-        test_db["unit"].iloc[2] = "bad units"
++        test_db.iloc[2, test_db.columns.get_loc("unit")] = "bad units"
+         test_db = IamDataFrame(test_db)
+         if consistent_cases:
+             error_str = (
+@@ -434,7 +434,7 @@ class TestDatabaseCruncherTimeDepRatio(_DataBaseCruncherTester):
+     @pytest.mark.parametrize("consistent_cases", [True, False])
+     def test_multiple_units_breaks_infiller_leader(self, test_db, consistent_cases):
+         test_db = test_db.data
+-        test_db["unit"].iloc[0] = "bad units"
++        test_db.iloc[0, test_db.columns.get_loc("unit")] = "bad units"
+         test_db = IamDataFrame(test_db)
+         if consistent_cases:
+             error_str = (

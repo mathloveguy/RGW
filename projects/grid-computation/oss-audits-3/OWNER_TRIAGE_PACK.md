@@ -1,5 +1,7 @@
 # Owner Triage Pack — Top 25 Permissive-Repo Bugs (Batches 1–3)
 
+> **Read [TRIAGE_REVIEW.md](TRIAGE_REVIEW.md) first (22 December 2026).** It rechecked all 37 entries, withdrew one, put seven on hold and changed the order. Entries marked "Corrected" or "Hold" below were edited to match. The benchmark figures elsewhere in this pack are the original ones and often describe worst cases.
+
 > **Status & Safety Notice**
 > - **Scope**: Top **25** highest-impact, lowest-friction, permissive-license bugs selected from Batches 1–3 (**205** unique bugs across **55** repos; `206` patch files minus duplicate `DEM-01 == DEMAND-01`).
 > - **Verification & Attribution Boundary**: All bug findings, reproducers, patches, and benchmark numbers are **AI-authored local technical audits** verified in isolated local clones and synthetic/bundled benchmarks. They are **not** independent expert reviews, upstream maintainer endorsements, merged fixes, or realized emissions reductions.
@@ -15,12 +17,12 @@
 | ---: | --- | --- | --- | --- | --- | --- |
 | 1 | `OSCM-01` | `openscm/openscm-units` | `main` (`c183647b`) | BSD-3-Clause | Changelog + `ruff`/`mypy` + 90% cov | `236 / 1,144` (`20.63%`) IPCC GWP cells silently convert to `NaN` CO₂e |
 | 2 | `PVDEG-01` | `NatLabRockies/PVDegradationTools` | `main` (`3e77ab77`) | BSD-3-Clause | None noted | Arrhenius °C-vs-K: Munich `inf`, Phoenix `2.27e37×`, Singapore `3.79e51×`, positive-only `5.11e34×` |
-| 3 | `HOPP-01` | `NatLabRockies/HOPP` | `main` (`7d1905ea`) | BSD-3-Clause | None noted | `7,015 / 8,760` (`80.08%`) infeasible battery steps; `13,996.94 MWh` drift; `2.94×`/`3.33×` ghost throughput |
+| 3 | `HOPP-01` | `NatLabRockies/HOPP` | `main` (`7d1905ea`) | BSD-3-Clause | None noted | **Hold.** `7,015 / 8,760` (`80.08%`) infeasible battery steps; `13,996.94 MWh` drift; `2.94×`/`3.33×` ghost throughput |
 | 4 | `DEMAND-02` | `oemof/oemof-demand` | `dev` (`fc05e6f2`) | MIT | Target `dev`, run `tox`, `CHANGELOG.rst`/`AUTHORS.rst` on merge | 15-min German `EFH`/`GHD` heat demand: max daily err `66.29%`/`55.45%`, winter MAE `4.49%`/`4.99%` → `0.11%`/`0.13%` |
 | 5 | `OEMOF-03` | `oemof/oemof-solph` | `dev` (`cb22cd57`) | MIT (REUSE) | Target `dev` | TSAM inter-period loss: obj `+110.88%`, storage `-49.03%`, `2,431 tCO₂` proxy gas vs `0.0` |
 | 6 | `OEMOF-07` | `oemof/oemof-solph` | `dev` (`cb22cd57`) | MIT (REUSE) | Target `dev` | TSAM `generic_integral_limit`/`emission_limit` omits `tsam_weighting`: `120.00` vs `40.00` cap (`3.00×` breach) |
 | 7 | `OEMOF-08` | `oemof/oemof-solph` | `dev` (`cb22cd57`) | MIT (REUSE) | Target `dev` | 4 inter-period level rules index occurrence `i` vs cluster `k`: `IndexError` or wrong cluster (`0.98` vs `0.80`) |
-| 8 | `RDTOOLS-04` | `NatLabRockies/rdtools` | `master` (`b5eb6e2d`) | MIT | None noted | `aggregation_insol` keeps `NaN`-row insolation: `-30.29%` at `30%` dropout; 5-yr trend `-3.417` vs `-0.500%/yr` |
+| 8 | `RDTOOLS-04` | `NatLabRockies/rdtools` | `master` (`b5eb6e2d`) | MIT | None noted | **Hold.** `aggregation_insol` keeps `NaN`-row insolation: `-30.29%` at `30%` dropout; 5-yr trend `-3.417` vs `-0.500%/yr` |
 | 9 | `RDTOOLS-05` | `NatLabRockies/rdtools` | `master` (`b5eb6e2d`) | MIT | None noted (experimental module) | `CODSAnalysis` `small_soiling_signal=True` omits `* 100`: `0.006987%` vs `0.698715%` (`100.0×` understated) |
 | 10 | `TESPY-03` | `oemof/tespy` | `dev` (`3583c054`) | MIT | Target `dev`, `docs/whats_new/*` | `10 MW_fuel` CHP Second-Law err `+13,078.04 W/K` → `-1.82e-12 W/K`; `E_D +81.4%`; `η_ex 16.46%` vs `53.95%` |
 | 11 | `CALLIOPE-05` | `calliope-project/calliope` | `main` (`79d9578b`) | Apache-2.0 | None noted | `total_curtailment` omits `timestep_weights`: `14.47%` vs `19.07%` (`-4.60 pp`, `-886.2 GWh/yr` hidden) |
@@ -33,17 +35,18 @@
 | 18 | `OPENOA-03` | `NatLabRockies/OpenOA` | `develop` (`cf17ad9e`) | BSD-3-Clause | Target `develop` | Drops valid `1.0 m/s` wind readings: integer `1 m/s` SCADA `mean u_ref +2.920%` vs `+0.393%`, CF `+2.863 pp` |
 | 19 | `CYDETS-01` | `oemof/cydets` | `master` (`60241a29`) | MIT | None noted | `soc_find_start`: `24 h` slice EFC `-42.59%`, fatigue `-72.80%` (full-year `8,760 h`: `-0.037%` / `-0.016%`) |
 | 20 | `OCHRE-03` | `NatLabRockies/OCHRE` | `dev` (`92a78e41`) | BSD-3-Clause | Target `dev`, link issue | Writes thermal W into `EBM Baseline Power (kW)`: `2,000–8,000 kW` vs `0.60–3.84 kW` (`2,083.3×–3,333.3×`) |
-| 21 | `FLORIS-01` | `NatLabRockies/floris` | `main` (`8bcbbb1f`) | BSD-3-Clause | None noted | Legacy `TurbOPark` `np.min(..., 3)` axis bug: at `Ct=0.99`, wake `delta` `0.228537 → 0.136868` (`-40.11%`) |
-| 22 | `FLORIS-02` | `NatLabRockies/floris` | `main` (`8bcbbb1f`) | BSD-3-Clause | None noted | `SimpleDeratingTurbine.thrust_coefficient()`: `Ct=nan` below cut-in; `simple-mean` shear `-12.15%` |
+| 21 | `FLORIS-01` | `NatLabRockies/floris` | `main` (`8bcbbb1f`) | BSD-3-Clause | None noted | **Hold.** Legacy `TurbOPark` `np.min(..., 3)` axis bug: at `Ct=0.99`, wake `delta` `0.228537 → 0.136868` (`-40.11%`) |
+| 22 | `FLORIS-02` | `NatLabRockies/floris` | `main` (`8bcbbb1f`) | BSD-3-Clause | None noted | **Hold.** `SimpleDeratingTurbine.thrust_coefficient()`: `Ct=nan` below cut-in; `simple-mean` shear `-12.15%` |
 | 23 | `egret_03` | `grid-parity-exchange/Egret` | `main` (`c2a3c638`) | BSD-3-Clause | PR-template BSD license checkbox | `pochet_wolsey_startup_costs` leaves lags unscaled at 30-min res: `$500` vs `$100` (`5×` startup cost) |
 | 24 | `gridstatus_02` | `gridstatus/gridstatus` | `main` (`dd84c021`) | BSD-3-Clause | None noted | ERCOT fall-back DST shifts wrong duplicate row, silently swapping repeated 1–2 AM load |
-| 25 | `FAIR-03` | `OMS-NetZero/FAIR` | `master` (`95c9051e`) | Apache-2.0 | None noted | EBM `timestep != 1`: `add_forcing(0.5 after 1.0)` `+0.312 °C` (`+12.21%`); smooth ramps `+0.20–0.30%` |
+| 25 | `FAIR-03` | `OMS-NetZero/FAIR` | `master` (`95c9051e`) | Apache-2.0 | None noted | **Withdrawn.** EBM `timestep != 1`: `add_forcing(0.5 after 1.0)` `+0.312 °C` (`+12.21%`); smooth ramps `+0.20–0.30%` |
 
 ---
 
 ## Detailed Triage Entries (1–25)
 
 ### 1. `OSCM-01` — `openscm/openscm-units`
+- **Corrected 22 December 2026**: the earlier summary said the patch restored a missing factor. No factor exists for these pairs.
 - **Target branch / pinned SHA**: `main` @ `c183647b146b06d99fb851a6f8a621dfaa27231f`
 - **License**: BSD-3-Clause
 - **Gate (DCO / issue-first / PR template)**: No DCO, issue-first, or AI ban. Requires changelog entry, `ruff` (numpy docstrings), strict `mypy`, and 90% test coverage.
@@ -51,8 +54,8 @@
 - **Patch `sha256sum`**: `76e4b25e1a57791b35172adf365cc1220a152eb7c530fc47a71fe6c487991d97`
 - **Benchmarked impact**: `236 / 1,144` (`20.63%`) IPCC GWP matrix cells silently convert to `NaN` CO₂e (`SARGWP100` `61.5%`, `AR4GWP100` `40.4%`, `AR6GWP100` `13.5%`; `src/openscm_units/_unit_registry.py:403-406`).
 - **One-line repro**: `python3 projects/grid-computation/oss-audits-3/emissions-tools/repros/oscm_01_repro.py`
-- **Clean PR title**: `Fix NaN coercion during GWP-weighted unit conversions`
-- **Clean PR summary**: In `src/openscm_units/_unit_registry.py`, GWP unit conversions silently return `NaN` across `236` of `1,144` IPCC metric/species combinations (`SARGWP100`, `AR4GWP100`, `AR5`/`AR6` GWP and GTP tables) instead of applying the registered factor. This patch fixes the conversion lookup and adds a regression test verifying exact CO₂e equivalence across affected GWP contexts.
+- **Clean PR title**: `Raise an error when a GWP context has no factor for a species`
+- **Clean PR summary**: In `src/openscm_units/_unit_registry.py`, 236 of 1,144 metric and species pairs have no published factor in the bundled tables, and converting them silently returns `NaN`. This patch raises a `DimensionalityError` for those pairs and adds a regression test.
 
 ### 2. `PVDEG-01` — `NatLabRockies/PVDegradationTools`
 - **Target branch / pinned SHA**: `main` @ `3e77ab77ba804e592112380d713673b1f3880054`
@@ -66,6 +69,7 @@
 - **Clean PR summary**: The Arrhenius spectral degradation equation in `pvdeg/degradation.py` substitutes Celsius temperatures directly into `exp(-Ea / (R * T))`, causing overflows at or below `0 °C` and errors exceeding `10^34×` even in strictly positive climates. This patch converts temperature to Kelvin prior to evaluating the exponential and adds a unit test checking physical scaling across climates.
 
 ### 3. `HOPP-01` — `NatLabRockies/HOPP`
+- **Hold 22 December 2026**: HOPP always sets one-hour steps, so the `80.08%` figure cannot occur in HOPP itself.
 - **Target branch / pinned SHA**: `main` @ `7d1905ea2b1db17600eeb04be02d7a59e365540a`
 - **License**: BSD-3-Clause
 - **Gate (DCO / issue-first / PR template)**: None noted.
@@ -121,6 +125,7 @@
 - **Clean PR summary**: All four `_storage_inter_{min,max}_level_rule` methods in `src/oemof/solph/components/_generic_storage.py` look up period-specific storage parameters using the sequence index `i` rather than the mapped cluster index `k`, triggering `IndexError` when `len(order) > n_clusters` and silently misapplying parameters otherwise. This patch switches the lookup to cluster index `k` and adds a regression test covering repeated cluster orderings.
 
 ### 8. `RDTOOLS-04` — `NatLabRockies/rdtools`
+- **Hold 22 December 2026**: the default filter removes missing rows before aggregation, so the trend bias does not occur in the default workflow.
 - **Target branch / pinned SHA**: `master` @ `b5eb6e2d`
 - **License**: MIT
 - **Gate (DCO / issue-first / PR template)**: None noted.
@@ -187,6 +192,7 @@
 - **Clean PR summary**: In `conversionDynamic.py`, minimum uptime and downtime constraints mis-index cyclic wraparound timesteps at the horizon boundary, over-constraining start/stop operation and sharply inflating costs in short or typical-day horizons. This patch fixes the cyclic modulo indexing and adds a regression test verifying feasible boundary cycling.
 
 ### 14. `PP-05` — `e2nIEE/pandapower`
+- **Corrected 22 December 2026**: the sign was changed together with its tests in #2856, so ask rather than assert. Open PR #3057 rewrites this controller.
 - **Target branch / pinned SHA**: `develop` @ `9860f086ccfa9b3a578b5a7c5c6a536e832fa183`
 - **License**: BSD-3-Clause
 - **Gate (DCO / issue-first / PR template)**: Target **`develop`**; `[upcoming release]` `CHANGELOG.rst` entry; Google-style docstrings.
@@ -194,8 +200,8 @@
 - **Patch `sha256sum`**: `e02060b2335bbbc3f79542799c2c82c139d6754df2b89cbf94a0024dab3f9bee`
 - **Benchmarked impact**: `DroopControl` double-negative positive feedback (`station_control.py:1100,1112`: `+2.00` vs `-2.00 Mvar`) plus `TypeError` when deadband is unset.
 - **One-line repro**: `python3 projects/grid-computation/oss-audits-3/flagship-grid-deep/repros/PP-05_repro.py`
-- **Clean PR title**: `Fix inverted sign and missing-deadband TypeError in DroopControl`
-- **Clean PR summary**: `DroopControl` in `station_control.py` applies a double negation that reverses reactive-power droop response into positive feedback (`+2.00` instead of `-2.00 Mvar`), and raises `TypeError` when no deadband is configured. This patch corrects the control-action sign, guards optional deadband handling, and adds regression tests covering both behaviors.
+- **Clean PR title**: `Clarify undervoltage sign and fix missing-deadband TypeError in DroopControl`
+- **Clean PR summary**: `DroopControl` in `station_control.py` raises `TypeError` when no deadband is configured. Its undervoltage branch, whose sign changed in #2856, also makes reactive power rise on both sides of the voltage setpoint in a closed-loop test. This patch guards the optional deadband and proposes one sign convention, which needs the maintainers' confirmation.
 
 ### 15. `PP-08` — `e2nIEE/pandapower`
 - **Target branch / pinned SHA**: `develop` @ `9860f086ccfa9b3a578b5a7c5c6a536e832fa183`
@@ -209,6 +215,7 @@
 - **Clean PR summary**: In `ward_generation.py`, the per-unit Schur-reduced admittance is divided by `vm_pu**2`, skewing equivalent ward active and reactive injections whenever boundary voltage deviates from `1.0 p.u.`. This patch removes the extraneous voltage-squared division and adds a regression test validating zero mismatch against the full network.
 
 ### 16. `PP-09` — `e2nIEE/pandapower`
+- **Corrected 22 December 2026**: this is a missing forward-port, not a regression caused by #3175.
 - **Target branch / pinned SHA**: `develop` @ `9860f086ccfa9b3a578b5a7c5c6a536e832fa183`
 - **License**: BSD-3-Clause
 - **Gate (DCO / issue-first / PR template)**: Target **`develop`**; `[upcoming release]` `CHANGELOG.rst` entry; Google-style docstrings *(restores merged PR `#3175` regression — note upstream reference)*.
@@ -216,10 +223,11 @@
 - **Patch `sha256sum`**: `bf3fe123d682eb258f9fdef6ad2f47d19c479fc48d2fd9527ff8d959b131a7aa`
 - **Benchmarked impact**: `run_dc_pf.py:108,156-157` and `newtonpf.py:286,861` omit `baseMVA` scaling — `rundcpp` reports `100.0×` power / `10,000.0×` current; `runpp` reports `100.1×` power / `10,000×` loss.
 - **One-line repro**: `python3 projects/grid-computation/oss-audits-3/bonus-fixes/repros/PP-09_repro.py`
-- **Clean PR title**: `Restore missing baseMVA scaling in DC and AC power-flow routines`
-- **Clean PR summary**: Missing `baseMVA` scaling factors in `run_dc_pf.py` and `newtonpf.py` (a regression affecting behavior from PR `#3175`) inflate reported power flows by ~`100×` and losses/currents by `10,000×` at `sn_mva = 100`. This patch restores the `baseMVA` scaling in both solvers and adds regression tests verifying physical-unit agreement.
+- **Clean PR title**: `Forward-port baseMVA scaling fix (#3175) to develop`
+- **Clean PR summary**: PR #3175 fixed missing `baseMVA` scaling on the v3 line and is in `master` and 3.5.6, but `develop` and `release/v4.0.0` do not contain it. At `sn_mva = 100` they still report power about `100×` and losses or currents `10,000×` too high. This patch ports the fix and adds regression tests.
 
 ### 17. `PANDAPIPES-03` — `e2nIEE/pandapipes`
+- **Corrected 22 December 2026**: open PR #894 rewrites this function and keeps the wrong index, so the patch will conflict. A note on that PR fits better.
 - **Target branch / pinned SHA**: `develop` @ `d0804a3f72a275a941aa5a079d0553dfabe374c3`
 - **License**: BSD-3-Clause
 - **Gate (DCO / issue-first / PR template)**: Target **`develop`**.
@@ -264,6 +272,7 @@
 - **Clean PR summary**: `make_equivalent_battery_model()` in `HVAC.py` writes raw thermal load in Watts directly into `EBM Baseline Power (kW)` without multiplying by EIR or converting units to kW, inflating exported baseline power by `2,083×–3,333×`. This patch applies the electric-power conversion (`W → kW` and EIR scaling) and adds a unit test checking consistency with `EBM Max Power`.
 
 ### 21. `FLORIS-01` — `NatLabRockies/floris`
+- **Hold 22 December 2026**: matters only above a thrust coefficient of 0.96, which one bundled turbine exceeds, at 3 and 4 m/s.
 - **Target branch / pinned SHA**: `main` @ `8bcbbb1f`
 - **License**: BSD-3-Clause
 - **Gate (DCO / issue-first / PR template)**: None noted.
@@ -275,6 +284,7 @@
 - **Clean PR summary**: The legacy `TurbOPark` wake model calls `np.min(..., 3)` where an elementwise upper clamp was intended, silently reducing across array axis 3 and understating wake deficit by `40.1%` at `Ct = 0.99`. This patch replaces the axis reduction with an elementwise clamp and adds a regression test preserving array shape and deficit magnitude.
 
 ### 22. `FLORIS-02` — `NatLabRockies/floris`
+- **Hold 22 December 2026**: two unrelated defects. The earlier summary wrongly linked the `NaN` to the `-12.15%` shear case.
 - **Target branch / pinned SHA**: `main` @ `8bcbbb1f`
 - **License**: BSD-3-Clause
 - **Gate (DCO / issue-first / PR template)**: None noted.
@@ -282,8 +292,8 @@
 - **Patch `sha256sum`**: `139ccb2f36858b648afaa7c8b1d168391a6d12bc4a99112a138ff87ebd10834a`
 - **Benchmarked impact**: `SimpleDeratingTurbine.thrust_coefficient()` (`operation_models.py:353-360`) produces `Ct=nan` below cut-in; `simple-mean` shear `Ct=0.409948` vs `0.466667` (`-12.15%`).
 - **One-line repro**: `python3 projects/grid-computation/oss-audits-2/repro_floris_02_simple_derating_ct.py`
-- **Clean PR title**: `Fix NaN thrust coefficient below cut-in in SimpleDeratingTurbine`
-- **Clean PR summary**: `SimpleDeratingTurbine.thrust_coefficient()` in `operation_models.py` emits `NaN` for wind speeds below cut-in, corrupting rotor-averaged thrust under sheared inflow (`-12.15%` in a `simple-mean` test case). This patch handles sub-cut-in entries without introducing `NaN` values and adds a regression test covering sheared rotor speeds.
+- **Clean PR title**: `Fix NaN thrust at zero setpoint and forward average_method in SimpleDeratingTurbine`
+- **Clean PR summary**: `SimpleDeratingTurbine.thrust_coefficient()` in `operation_models.py` returns `NaN` when the power setpoint is exactly 0 and base power is zero. Separately, it does not forward `average_method`, which changes results only for non-default averaging. This patch fixes both and adds regression tests.
 
 ### 23. `egret_03` — `grid-parity-exchange/Egret`
 - **Target branch / pinned SHA**: `main` @ `c2a3c638c441cd3b1b5c49be37f00130ed1661dd`
@@ -308,6 +318,7 @@
 - **Clean PR summary**: ERCOT fall-back DST disambiguation in `ercot.py` selects the wrong duplicate row when shifting local timestamps, silently swapping the first and second occurrences of the repeated 1–2 AM hour. This patch assigns the DST offset in chronological order and adds a regression test preserving load ordering across the transition.
 
 ### 25. `FAIR-03` — `OMS-NetZero/FAIR`
+- **Withdrawn 22 December 2026**: reported and fixed upstream in issue #199 and open PR #200 (21 December). Do not submit.
 - **Target branch / pinned SHA**: `master` @ `95c9051eed6a3d423689a81b9db171b8064005a6`
 - **License**: Apache-2.0
 - **Gate (DCO / issue-first / PR template)**: None noted.
@@ -351,18 +362,19 @@ All `6` Batch 4 sub-audits (`48` verified unreported bugs across `18` repos) pas
 | B4-4 | `ELZ-03` | `NatLabRockies/electrolyzer` | `main` (`e91e9198`) | Apache-2.0 | No AI ban | `calc_stack_replacement_schedule()`: 10-yr stack over 25-yr life schedules `10` replacements vs `2` (`5×` overcount) |
 | B4-5 | `THERMO-01` | `CalebBell/thermo` | `master` (`2bb466e9`) | MIT | No `CONTRIBUTING.md`/AI ban | `HEOS_FIT` `CpL` `∫ Cp/T dT` float64 cancellation: argon `128.0` vs `9.6446` (`13.27×`), CO `-46.62%`, benzene `0.0` on 1 K step |
 | B4-6 | `FLUIDS-02` | `CalebBell/fluids` | `master` (`7737f705`) | MIT | Welcoming; outside open `PR#116` | `heating_degree_days` and `cooling_degree_days` swapped: `CDD(-10°C)=28` vs `0`, `HDD(+35°C)=17` vs `0` (`T_base=18°C`) |
-| B4-7 | `FLUIDS-01` | `CalebBell/fluids` | `master` (`7737f705`) | MIT | Welcoming; outside open `PR#116` | `Q_weir_rectangular_full_SIA` `h1` vs `h1**1.5` & `+` vs `*(1+...)`: `+81.68%` doctest, `+122.89%` at `(0.2, 1.0, 2.0)` |
-| B4-8 | `OGE-01` | `singularity-energy/open-grid-emissions` | `main` (`ed4d7a08`) | MIT | No AI ban | Drops `NaN` emission hours while keeping `net_consumed_mwh`: `750.00` vs `1000.00 lb/MWh` (`-25.00%`); all-`NaN` `0.0` vs `nan` |
+| B4-7 | `FLUIDS-01` | `CalebBell/fluids` | `master` (`7737f705`) | MIT | Welcoming; outside open `PR#116` | **Hold.** `Q_weir_rectangular_full_SIA` `h1` vs `h1**1.5` & `+` vs `*(1+...)`: `+81.68%` doctest, `+122.89%` at `(0.2, 1.0, 2.0)` |
+| B4-8 | `OGE-01` | `singularity-energy/open-grid-emissions` | `main` (`ed4d7a08`) | MIT | No AI ban | **Hold.** Drops `NaN` emission hours while keeping `net_consumed_mwh`: `750.00` vs `1000.00 lb/MWh` (`-25.00%`); all-`NaN` `0.0` vs `nan` |
 | B4-9 | `SIL-01` | `GranthamImperial/silicone` | `master` (`bdf982f5`) | BSD-3-Clause | No AI ban | `time_dep_ratio` maps `x == 0` to `"pos"` vs `"neg"`: silently drops net-zero 2050 row or raises `ValueError` |
 | B4-10 | `PUDL-01` | `catalyst-cooperative/pudl` | `main` (`42715c27`) | MIT | **`CONTRIBUTING.rst:26-58` LLM disclosure policy** | EIA-923 cooling-water rates multiplied by `448.8311688` twice: **`448.831169×`** inflation across consumption/discharge/withdrawal |
 | B4-11 | `GRIDPATH-02` | `sylvan-energy/gridpath` | `develop` (`6107e220`) | Apache-2.0 | Target `develop`; no AI ban | `gen_hydro_water` multiplies MW ramp by `hrs_in_tmp`: `130.0` (`infeasible`) vs `70.0` (`feasible`) against `100 MW` limit |
-| B4-12 | `TEASER-01` | `RWTH-EBC/TEASER` | `main` (`92ec587c`) | MIT | No AI ban | `calc_building_parameter()` omits `self.sum_heat_load = 0`: `19,523.86 W` (`2.00×`) / `29,285.79 W` (`3.00×`) vs `9,761.93 W` |
+| B4-12 | `TEASER-01` | `RWTH-EBC/TEASER` | `main` (`92ec587c`) | MIT | No AI ban | **Hold.** `calc_building_parameter()` omits `self.sum_heat_load = 0`: `19,523.86 W` (`2.00×`) / `29,285.79 W` (`3.00×`) vs `9,761.93 W` |
 
 ### B4-1. `BIOSTEAM-01` — `BioSTEAMDevelopmentGroup/biosteam`
+- **Corrected 22 December 2026**: the patch now also updates the two compressor doctests that contained the old duty.
 - **Target branch / pinned SHA**: `master` @ `435f506e5265aefcd1dbdf7620ea38f1168f21c7`
 - **License / gate**: UIUC/NCSA (`LICENSE.txt`; `setup.py` lists MIT); no AI ban (`AGENTS.md` present; `tests/test_*.py` uses `if __name__ == '__main__':`).
 - **Patch**: [`../oss-audits-4/heat-buildings-process/patches/BIOSTEAM-01.patch`](../oss-audits-4/heat-buildings-process/patches/BIOSTEAM-01.patch)
-- **Patch `sha256sum`**: `8931b2506d633466daae733533a6fabae575349a8ad96df47466fcc319e8015f`
+- **Patch `sha256sum`**: `440574656c65f8bb7522834c4c3ce1c2bd9950658236a7f652dfd693ec8bfac2`
 - **Impact**: Default centrifugal compressor (`Steam turbine`, `H2=100 kmol/hr`, `1→50 bar`, `eta=0.7`): HPS duty `1,272.38` → `4,580,571.17 kJ/hr` (exact `3,600.00×` undercount); HPS cost `$0.012544/hr` → `$45.158109/hr`.
 - **One-line repro**: `python3 projects/grid-computation/oss-audits-4/heat-buildings-process/repros/BIOSTEAM-01_repro.py`
 - **Clean PR title**: `Convert compressor power from kW to kJ/hr when calling add_heat_utility`
@@ -419,6 +431,7 @@ All `6` Batch 4 sub-audits (`48` verified unreported bugs across `18` repos) pas
 - **Clean PR summary**: In `fluids/design_climate.py`, `heating_degree_days` computes `max(T - T_base, 0)` and `cooling_degree_days` computes `max(T_base - T, 0)`, inverting both formulas, docstrings, doctests, and unit tests. This patch restores `HDD = max(T_base - T, 0)` and `CDD = max(T - T_base, 0)` while leaving default `T_base` parameters unchanged, and updates `tests/test_design_climate.py`.
 
 ### B4-7. `FLUIDS-01` — `CalebBell/fluids`
+- **Hold 22 December 2026**: the upstream docstring already says "DO NOT USE". Open PR #116 fixes the sibling function.
 - **Target branch / pinned SHA**: `master` @ `7737f7051109d4de62cfccfc38af37a9214c3103`
 - **License / gate**: MIT (`LICENSE.txt`); welcoming `docs/developers.rst`, no AI ban; **outside open `PR#116`** (which patches `Q_weir_rectangular_SIA` only).
 - **Patch**: [`../oss-audits-4/process-thermo/patches/FLUIDS-01.patch`](../oss-audits-4/process-thermo/patches/FLUIDS-01.patch)
@@ -429,6 +442,7 @@ All `6` Batch 4 sub-audits (`48` verified unreported bugs across `18` repos) pas
 - **Clean PR summary**: `Q_weir_rectangular_full_SIA` in `fluids/open_flow.py` multiplies the primary discharge term by `h1` rather than `h1**1.5` (dimensionally invalid) and adds `0.5*(h1/(h1+h2))**2` instead of multiplying by `(1.0 + 0.5*(h1/(h1+h2))**2)`. This patch fixes both terms, updates the doctest, and verifies `<1%` agreement against `Q_weir_rectangular_full_Rehbock` in `tests/test_open_flow.py`.
 
 ### B4-8. `OGE-01` — `singularity-energy/open-grid-emissions`
+- **Hold 22 December 2026**: only hours the solver cannot handle are affected. The `-25%` case assumed a quarter of hours unsolved.
 - **Target branch / pinned SHA**: `main` @ `ed4d7a0820752c70d5c62fb7af74696e6157c4fa`
 - **License / gate**: MIT; `AGENTS.md` present, no AI ban.
 - **Patch**: [`../oss-audits-4/emissions-lca/patches/OGE-01.patch`](../oss-audits-4/emissions-lca/patches/OGE-01.patch)
@@ -469,6 +483,7 @@ All `6` Batch 4 sub-audits (`48` verified unreported bugs across `18` repos) pas
 - **Clean PR summary**: `total_ramp_up_constraint_rule` and `total_ramp_down_constraint_rule` in `gridpath/project/operations/operational_types/gen_hydro_water.py` multiply MW ramp variables by `mod.hrs_in_tmp[tmp]` when comparing against MW-denominated limits, falsely flagging feasible ramps whenever `hrs_in_tmp != 1`. This patch removes the `hrs_in_tmp` factor and adds a non-unit-duration regression test.
 
 ### B4-12. `TEASER-01` — `RWTH-EBC/TEASER`
+- **Hold 22 December 2026**: the inflated value appears only in the model report, not in exported simulations.
 - **Target branch / pinned SHA**: `main` @ `92ec587c7cb25837879db52e2cd0cd46763ceaf4`
 - **License / gate**: MIT (`License.md` + `setup.py`); no AI ban.
 - **Patch**: [`../oss-audits-4/solar-tea-buildings/patches/TEASER-01.patch`](../oss-audits-4/solar-tea-buildings/patches/TEASER-01.patch)

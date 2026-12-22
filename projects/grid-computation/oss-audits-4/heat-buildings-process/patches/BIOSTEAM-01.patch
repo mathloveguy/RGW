@@ -1,5 +1,5 @@
 diff --git a/biosteam/units/compressor.py b/biosteam/units/compressor.py
-index bae137c..d18a307 100644
+index bae137c..2ec6b83 100644
 --- a/biosteam/units/compressor.py
 +++ b/biosteam/units/compressor.py
 @@ -209,7 +209,7 @@ class Compressor(Unit, isabstract=True):
@@ -11,6 +11,116 @@ index bae137c..d18a307 100644
              elif driver == 'Gas turbine':
                  # TODO: Possibly have an optional inlet stream that can work
                  # as either steam or gas feed to the turbine.
+@@ -389,9 +389,9 @@ class IsentropicCompressor(Compressor, new_graphics=False):
+     Isentropic compressor                               Units             K1
+     Electricity              Power                         kW              0
+                              Cost                      USD/hr              0
+-    High pressure steam      Duty                       kJ/hr           12.7
+-                             Flow                     kmol/hr       0.000396
+-                             Cost                      USD/hr       0.000125
++    High pressure steam      Duty                       kJ/hr       4.58e+04
++                             Flow                     kmol/hr           1.42
++                             Cost                      USD/hr          0.452
+     Design inputs            Outlet pressure               Pa          5e+06
+                              Isentropic efficiency                       0.7
+                              Driver efficiency                          0.65
+@@ -404,7 +404,7 @@ class IsentropicCompressor(Compressor, new_graphics=False):
+     Purchase cost            Compressor(s)                USD       5.87e+04
+     Total purchase cost                                   USD       5.87e+04
+     Installed equipment cost                              USD       1.17e+05
+-    Utility cost                                       USD/hr       0.000125
++    Utility cost                                       USD/hr          0.452
+ 
+ 
+     Per default, the outlet phase is assumed to be the same as the inlet phase. 
+@@ -431,9 +431,9 @@ class IsentropicCompressor(Compressor, new_graphics=False):
+     Isentropic compressor                               Units             K2
+     Electricity              Power                         kW              0
+                              Cost                      USD/hr              0
+-    High pressure steam      Duty                       kJ/hr            9.8
+-                             Flow                     kmol/hr       0.000305
+-                             Cost                      USD/hr       9.66e-05
++    High pressure steam      Duty                       kJ/hr       3.53e+04
++                             Flow                     kmol/hr            1.1
++                             Cost                      USD/hr          0.348
+     Design inputs            Outlet pressure               Pa          1e+07
+                              Isentropic efficiency                         1
+                              Driver efficiency                          0.65
+@@ -446,7 +446,7 @@ class IsentropicCompressor(Compressor, new_graphics=False):
+     Purchase cost            Compressor(s)                USD       4.98e+04
+     Total purchase cost                                   USD       4.98e+04
+     Installed equipment cost                              USD       9.97e+04
+-    Utility cost                                       USD/hr       9.66e-05
++    Utility cost                                       USD/hr          0.348
+ 
+ 
+     """
+@@ -862,9 +862,9 @@ class MultistageCompressor(Unit):
+     Multistage compressor                             Units                      K
+     Electricity              Power                       kW                      0
+                              Cost                    USD/hr                      0
+-    High pressure steam      Duty                     kJ/hr                   5.68
+-                             Flow                   kmol/hr               0.000177
+-                             Cost                    USD/hr                5.6e-05
++    High pressure steam      Duty                     kJ/hr               2.05e+04
++                             Flow                   kmol/hr                  0.636
++                             Cost                    USD/hr                  0.202
+     Chilled water            Duty                     kJ/hr              -1.12e+04
+                              Flow                   kmol/hr                   7.42
+                              Cost                    USD/hr                 0.0559
+@@ -883,7 +883,7 @@ class MultistageCompressor(Unit):
+                              K h4 - Double pipe         USD               1.78e+03
+     Total purchase cost                                 USD                6.3e+04
+     Installed equipment cost                            USD               1.27e+05
+-    Utility cost                                     USD/hr                  0.056
++    Utility cost                                     USD/hr                  0.258
+ 
+     Show the fluid state at the outlet of each heat exchanger:
+     
+@@ -930,9 +930,9 @@ class MultistageCompressor(Unit):
+     Multistage compressor                             Units                     K2
+     Electricity              Power                       kW                      0
+                              Cost                    USD/hr                      0
+-    High pressure steam      Duty                     kJ/hr                   6.48
+-                             Flow                   kmol/hr               0.000202
+-                             Cost                    USD/hr               6.39e-05
++    High pressure steam      Duty                     kJ/hr               2.33e+04
++                             Flow                   kmol/hr                  0.726
++                             Cost                    USD/hr                   0.23
+     Chilled water            Duty                     kJ/hr              -5.63e+03
+                              Flow                   kmol/hr                   3.73
+                              Cost                    USD/hr                 0.0282
+@@ -954,7 +954,7 @@ class MultistageCompressor(Unit):
+                              K2 h5 - Double pipe        USD               2.03e+03
+     Total purchase cost                                 USD               7.27e+04
+     Installed equipment cost                            USD               1.49e+05
+-    Utility cost                                     USD/hr                 0.0306
++    Utility cost                                     USD/hr                  0.261
+ 
+     Show the fluid state at the outlet of each heat exchanger:
+     
+@@ -1024,9 +1024,9 @@ class MultistageCompressor(Unit):
+     Multistage compressor                             Units                     K2
+     Electricity              Power                       kW                      0
+                              Cost                    USD/hr                      0
+-    High pressure steam      Duty                     kJ/hr                   6.48
+-                             Flow                   kmol/hr               0.000202
+-                             Cost                    USD/hr               6.39e-05
++    High pressure steam      Duty                     kJ/hr               2.33e+04
++                             Flow                   kmol/hr                  0.726
++                             Cost                    USD/hr                   0.23
+     Chilled water            Duty                     kJ/hr              -5.63e+03
+                              Flow                   kmol/hr                   3.73
+                              Cost                    USD/hr                 0.0282
+@@ -1048,7 +1048,7 @@ class MultistageCompressor(Unit):
+                              K2 h5 - Double pipe        USD               2.03e+03
+     Total purchase cost                                 USD               7.27e+04
+     Installed equipment cost                            USD               1.49e+05
+-    Utility cost                                     USD/hr                 0.0306
++    Utility cost                                     USD/hr                  0.261
+ 
+     """
+ 
 diff --git a/tests/test_compressor_steam_duty.py b/tests/test_compressor_steam_duty.py
 new file mode 100644
 index 0000000..e520a24
