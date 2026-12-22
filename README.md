@@ -1,6 +1,6 @@
 # RGW — Resolving Global Warming
 
-Hi, I'm **[Dohyeon Lee](https://mathloveguy.com)**, a graduate student in the Department of Mathematical Sciences at KAIST and a student researcher at the IBS Discrete Mathematics Group (DIMAG). RGW is my personal project.
+RGW is a personal, independent project.
 
 I'm not a climate expert. I started RGW on a simple bet: frontier AI is getting smart enough to help people outside a field push on some of the hardest real-world problems we face. Rather than small lifestyle campaigns, RGW aims that intelligence at high-leverage analytical, technical, and mathematical problems that can inform real decisions and measurably cut greenhouse gas emissions.
 
