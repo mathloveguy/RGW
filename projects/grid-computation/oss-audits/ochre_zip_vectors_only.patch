@@ -1,0 +1,13 @@
+--- a/ochre/Equipment/Equipment.py
++++ b/ochre/Equipment/Equipment.py
+@@ -212,8 +212,8 @@
+             zip_p, zip_q, pf_mult = self.zip_data
+             v_quadratic = np.array([(v / v0) ** 2, v / v0, 1])
+ 
+-            self.reactive_kvar = self.electric_kw * pf_mult * zip_p.dot(v_quadratic)
+-            self.electric_kw = self.electric_kw * zip_q.dot(v_quadratic)
++            self.reactive_kvar = self.electric_kw * pf_mult * zip_q.dot(v_quadratic)
++            self.electric_kw = self.electric_kw * zip_p.dot(v_quadratic)
+ 
+     def update_model(self, control_signal=None):
+         # run equipment controller to determine mode

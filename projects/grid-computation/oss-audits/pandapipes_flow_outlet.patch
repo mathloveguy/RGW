@@ -1,0 +1,36 @@
+--- a/pandapipes/pf/result_extraction.py
++++ b/pandapipes/pf/result_extraction.py
+@@ -3,7 +3,7 @@
+ from pandapipes.constants import NORMAL_PRESSURE, NORMAL_TEMPERATURE
+ from pandapipes.idx_branch import IdxBranch
+ from pandapipes.idx_node import IdxNode
+-from pandapipes.pf.internals_toolbox import _sum_by_group, branch_area
++from pandapipes.pf.internals_toolbox import _sum_by_group, branch_area, get_to_nodes_corrected
+ from pandapipes.pf.pipeflow_setup import get_table_number, get_lookup, get_net_option
+ from pandapipes.properties.fluids import get_fluid
+ from pandapipes.properties.properties_toolbox import get_branch_real_density
+@@ -243,17 +243,13 @@
+ 
+             for i, (res_name, entry) in enumerate(res_mean_hydraulics):
+                 res_table[res_name].values[pt] = res[i + 3][connected_ind] / num_internals
+-        if len(res_branch) > 0:
+-            use_numba = get_net_option(net, "use_numba")
+-            _, sections, connected_sum = _sum_by_group(use_numba, idx_pit, np.ones_like(idx_pit),
+-                                comp_connected.astype(np.int32))
+-            connected_ind = connected_sum > 0.99
+-            indices_last_section = (np.cumsum(sections) - 1).astype(int)[connected_ind]
+-            # hint: idx_pit[placement_table] should result in the indices as ordered in the table
+-            pt = placement_table[connected_ind]
+-
+-            for i, (res_name, entry) in enumerate(res_branch):
+-                res_table[res_name].values[pt] = branch_results[entry][indices_last_section]
++        if res_branch:
++            # The last section in the direction of flow ends at an external node.
++            downstream = get_to_nodes_corrected(branch_pit[f:t])
++            outlets = comp_connected & (node_pit[downstream, IdxNode.TABLE_IDX] != ext_node_tbl_idx)
++            pipe_ids = idx_pit[outlets].astype(int)
++            for res_name, entry in res_branch:
++                res_table.loc[pipe_ids, res_name] = branch_results[entry][f:t][outlets]
+ 
+ 
+ def extract_branch_results_without_internals(net, branch_results, required_results_hydraulic,

@@ -1,0 +1,22 @@
+--- a/pandapipes/create.py
++++ b/pandapipes/create.py
+@@ -466,7 +466,7 @@
+ 
+ 
+ def create_pipe(net, from_junction, to_junction, std_type, length_km, loss_coefficient=0,
+-                sections=1, text_k=0, name=None, index=None,
++                sections=1, text_k=None, name=None, index=None,
+                 geodata=None, in_service=True, type="pipe", **kwargs):
+     """Creates a pipe element in net["pipe"] from pipe parameters.
+ 
+--- a/pandapipes/component_models/pipe_component.py
++++ b/pandapipes/component_models/pipe_component.py
+@@ -169,7 +169,7 @@
+             k_vals = _rep(net[tbl].k_mm.values / 1000)
+             alpha_vals = _rep(net[tbl].u_w_per_m2k.values)
+             text_vals = _rep(net[tbl].text_k.values)
+-            text_vals[np.isnan(text_vals)] = get_net_option(net, 'ambient_temperature')
++            text_vals = np.where(np.isnan(text_vals), get_net_option(net, 'ambient_temperature'), text_vals)
+ 
+             registry.add(PitEntries(*build_pit_entries(
+                 rows,

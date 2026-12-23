@@ -81,6 +81,13 @@ pandapipes 0.19.0 appeared on 21 December, after the first session's checks. Bot
 
 The four hand-ports (PP-01, PP-02, PP-03, PYPSA-01) are kept in the helper's `PORTS`. The pandapower ports were tested on 3.5.6 only, not on 3.3.3. A fix that makes its check pass is not shown to be complete or free of side effects. The bundled test suites were not run.
 
+## Additional checks on dwelling and pipe models
+
+- **OCHRE-01.** [Release and dev tests](OCHRE_CHECK.md) reproduced the real/reactive ZIP reversal and a separate dropped voltage input. In a [full dwelling day](OCHRE_VOLTAGE.md), forwarding alone increased the electrical error. The two corrections together matched the independent device sums.
+- **OCHRE-02.** [Measured model demand at lockout](OCHRE_LOCKOUT.md) distinguishes an idle heater from missed backup allocation. Five of six eligible steps missed demand in the bundled default case. Reallocating backup at the same simulated state restored heating.
+- **PANDAPIPES-02.** The [0.19.0 release](PANDAPIPES_CHECK.md) gave 88.454 kW of heat loss with the omitted single-pipe default and 17.533 kW with explicit ambient. A separate correction prevents reuse of the first ambient after an input change.
+- **PANDAPIPES-01.** [Both solver backends](PANDAPIPES_FLOW.md) separate the pressure and reporting effects. The strongest case within documented scope is a reversed hot-water pipe reporting the midpoint as its outlet. The actual simulated delivery temperature is correct.
+
 ## Original small checks
 
 1. OCHRE's [constructor](https://github.com/NatLabRockies/OCHRE/blob/92a78e4161eeb26a0a35b96169a37f6f5229a3a0/ochre/Equipment/Equipment.py#L67-L72) sets the real and then the reactive ZIP vectors. Give 2 kW constant impedance and 1 kvar constant power. At 0.95 per unit the expected pair is (2 × 0.95², 1) = **(1.805 kW, 1 kvar)**. Executing the isolated [method](https://github.com/NatLabRockies/OCHRE/blob/92a78e4161eeb26a0a35b96169a37f6f5229a3a0/ochre/Equipment/Equipment.py#L198-L216) on a minimal object gave **(2 kW, 0.9025 kvar)**. The two scalings are reversed. The [release](https://github.com/NatLabRockies/OCHRE/blob/0bf050355048a92301ece3122f8e5043889ad81c/ochre/Equipment/Equipment.py#L203-L221) has the same implementation. Confirm against the imported package before proposing a change on dev.
@@ -100,12 +107,12 @@ The four hand-ports (PP-01, PP-02, PP-03, PYPSA-01) are kept in the helper's `PO
 | PVLIB-02 | Review | [Unexpected AC return shape](https://github.com/pvlib/pvlib-python/blob/ebdc82bd1b5bf2d176cb3fc3b2b8e05030d01a5e/pvlib/modelchain.py#L729-L749) only. Summing outputs derived from voltage, current and power cannot quantify excess energy. |
 | OEMOF-01 | Review | Use [the single-period case](https://github.com/oemof/oemof-solph/blob/cb22cd570f5d717f02c76d228b8bd07d70691f13/src/oemof/solph/flows/_invest_non_convex_flow_block.py#L225-L289) with convex investment and nonconvex operation. A 100 MW peak with 60 MW existing should require only 40 MW new. |
 | OEMOF-02 | Review | Count constructed [motoric CHP constraints](https://github.com/oemof/oemof-solph/blob/cb22cd570f5d717f02c76d228b8bd07d70691f13/src/oemof/solph/components/_generic_chp.py#L500-L539) for custom properties, zero versus 24 expected in each family. |
-| PANDAPIPES-01 | Review | Solver and endpoint effects separated and confirmed on 0.18.0 with both backends. The stored source fix removes both without bundled test failures. Check the development branch after [dispatch changes](https://github.com/e2nIEE/pandapipes/pull/886) before reporting. |
-| PANDAPIPES-02 | Review | Single-pipe ambient default confirmed on 0.18.0. Search existing issues before reporting. |
+| PANDAPIPES-01 | Review | [Two-section hot-water outlet](PANDAPIPES_FLOW.md) only. Keep the gas thermal tests separate because they fall outside the manual’s intended scope. |
+| PANDAPIPES-02 | Review | [Ambient handling](PANDAPIPES_CHECK.md) in the constructor and when resolving a reused network. Preserve explicit numeric overrides. |
 | ATLITE-01 | Hold, low priority | An internal consistency check on 0.8.0 points to °C and a humidity fraction for the [correlation's inputs](https://github.com/PyPSA/atlite/blob/f9b9e1814e4dc6dcf952f81a60dc81436f6e0308/atlite/pv/irradiation.py#L69-L109). Only custom cutouts reach the code. Read the paper's units and validity range before proposing a conversion. |
 | ATLITE-02 | Withdraw bundle | [Issue 464](https://github.com/PyPSA/atlite/issues/464) and [PR 467](https://github.com/PyPSA/atlite/pull/467) overlap tracker geometry. Isolate exactly zero horizontal rotation for later investigation. |
-| OCHRE-01 | Review | ZIP reversal and dropped voltage input confirmed on 0.9.2. Report them together. |
-| OCHRE-02 | Review | Confirmed on 0.9.2: every lockout step counted as off had positive demand within heat pump capacity. Report with the counterfactual, not the earlier peaks alone. |
+| OCHRE-01 | Review | [Coefficient choice and voltage forwarding](OCHRE_VOLTAGE.md) are independently testable. Check islanding before generalizing. |
+| OCHRE-02 | Review | [Positive-demand backup misses](OCHRE_LOCKOUT.md) under ideal control without external overrides. Separate thermostatic control and timing restrictions. |
 
 ## Limits
 
