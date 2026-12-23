@@ -28,7 +28,7 @@ Huafeng [says](https://www.huafeng.com/xwmt/hfxw47/277933.shtml) one unit servin
 | Tanager-1 satellite, 1 September 2026 | 56 (36–75) |
 | EMIT instrument, 28 April 2024 | 60 (55–66) |
 
-The satellite figures fit little or no treatment on those two days, although the low end for September would also allow for two working units. The central figures are above what the whole plant should form, so they may be too high. Two passes cannot give a yearly total. The paper names the city, not the company.
+The satellite figures fit little or no treatment on those two days, although the low end for September would also allow for two working units. The central figures are above what the whole plant should form, so they may be too high. The same is true [at Dezhou](DEZHOU.md). Two passes cannot give a yearly total. The paper names the city, not the company.
 
 ## What to ask
 
