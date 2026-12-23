@@ -1,6 +1,6 @@
 # Draft question to the Climate Action Reserve
 
-**Not sent.** Sending needs the owner's approval. The [Program Manual](https://www.climateactionreserve.org/wp-content/uploads/2021/03/Reserve_Offset_Program_Manual_March_2021.pdf) (section 3.5.2) names reserve@climateactionreserve.org for questions about a project.
+**Not sent. On hold by the owner's decision of 23 December 2026.** Do not send it unless the owner asks. The [Program Manual](https://www.climateactionreserve.org/wp-content/uploads/2021/03/Reserve_Offset_Program_Manual_March_2021.pdf) (section 3.5.2) names reserve@climateactionreserve.org for questions about a project.
 
 **Subject:** CAR1480: were July–September 2021 emissions below the baseline?
 
