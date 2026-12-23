@@ -72,4 +72,6 @@ Upstream issues, development branches and contribution rules could not be read f
 
 PUDL's PyPI release is a year older than the audited commit. PUDL is mainly distributed as data products, which were not examined.
 
+**Rerun, 23 December 2026.** A separate AI session reinstalled the same versions on Python 3.12 and ran nine cases: BIOSTEAM-01, BIOSTEAM-02, ELZ-03, THERMO-01, FLUIDS-01, FLUIDS-02, SIL-01, GRIDPATH-02 and TEASER-01. All gave the recorded numbers.
+
 Reproduce: create a clean environment per package and install one pinned line: `biosteam==2.56.2`; `electrolyzer==0.2.1`; `thermo==0.6.1 fluids==1.3.1 scipy`; `silicone==1.3.0 "pandas<3"`; `gridpath==2026.15.0`; `teaser==1.3.1`. For PUDL, download the 2025.12.1 wheel and run `release_check.py pudl01` with numpy and pandas installed. Run each repro from an empty directory. GRIDPATH-02 takes a path that does not exist, so the installed package is used, and ELZ-02 takes the adapted copy described above.
