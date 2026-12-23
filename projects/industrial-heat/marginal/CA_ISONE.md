@@ -1,5 +1,7 @@
 # Ontario (`IESO Class A 5CP`) & New England (`ISO-NE`) 2024–2025 industrial heat-pump & thermal-storage audit
 
+[Post-renewal follow-up](ontario/README.md) uses October and November 2026 day-ahead prices plus settlement adjustments. The post-April 2025 hourly gap in this earlier comparison remains open.
+
 **P5 · Zero-auth public data across two cold-climate, low-coal North American grids — strictly native currency per grid (`CAD` ex-HST for Ontario, `USD` for New England; zero FX pooling, zero PJM data, zero CAPTCHA/login bypass).**
 
 - **Ontario (`IESO`, `reports-public.ieso.ca`, EST year-round, zero coal since 2014):** Complete `CY2024` (`8,784` exact hrs: `HOEP`, `Demand`, `GenOutputbyFuelHourly`) + `Jan–Apr 2025` pre-MRP `HOEP` (`2,880` hrs ending right before the **May 1, 2025 Market Renewal Program `MRP` transition**) + complete `CY2025` `Demand` (`8,759` hrs; solely `2025-05-01 HE1` cutover interpolated), `GenOutputbyFuelHourly` (`8,760` hrs), and official **Final `2025` `5CP` peaks (`PUB_ICIPeakTracker_2025.xml`)**. *Because `reports-public.ieso.ca` retains only a rolling 90-day window of post-May-1-2025 `MRP` `OZP` XMLs (`2026-09-21..2026-12-20`), no May–Dec 2025 prices are fabricated.*

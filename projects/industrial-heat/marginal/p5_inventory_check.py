@@ -18,7 +18,7 @@ modifying any prior report, script, `SYNTHESIS.md`, `synthesis_check.py`, or `__
      metrics across `Basis A Fix50+pwl_90`, `1hSpk`, `Dual-Fuel 0%->50%`,
      `E-boiler / HTHP / Cascade / Shift`, `MACC`, and `Coal Flip`.
      Dynamically flags any in-flight reports listed in `IN_FLIGHT` (currently empty:
-     all 32 P5 reports are complete and verified).
+     the inventory includes the six Milestone 2 additions and Ontario).
 
 Epistemic status: read-only local repository consistency check only; does not
 re-execute LP/MILP solvers, validate external sites, or establish adoption /
@@ -41,7 +41,7 @@ HERE = Path(__file__).resolve().parent
 # Authoritative completed P5 reports:
 #   (md_name, script_name, category, currencies, markets_label, summary_metric, needles)
 # Every `needles` token is asserted verbatim against `HERE / md_name`.
-STUDY_INVENTORY: list[tuple[str, str, str, tuple[str, ...], str, str, tuple[str, ...]]] = [
+STUDY_INVENTORY: list[tuple[str, str | None, str, tuple[str, ...], str, str, tuple[str, ...]]] = [
     ("README.md", "caiso_economics.py", "Legacy/Base", ("USD", "GBP"),
      "CAISO (SP15/NP15), GB (legacy), 8 CAMPD/Cambium US reg.",
      "CAISO -4.77%..-6.10%; NP15 solar-ahead -7.4%..-25.4%; CAMPD CEMS",
@@ -170,17 +170,46 @@ STUDY_INVENTORY: list[tuple[str, str, str, tuple[str, ...], str, str, tuple[str,
      "8 EU grids (2025 + 2022-2025 + VEA 2016)",
      "Stat%R 100.0% 8/8; 2022-25 SavRet collapses FR 2.9%/NL -24.2%; VEA_62 401.4%",
      ("100.0%", "2.9%", "−24.2%", "401.4%", "11.54×")),
+    ("EMERGING_MARKETS_BR_NZ_AB.md", "br_nz_ab_dispatch.py", "Expansion", ("CAD", "BRL"),
+     "Alberta and Brazil (SE/NE), New Zealand excluded",
+     "BR ONS COFF 34.519 TWh (19.5%) and 37.216 TWh (20.7%)",
+     ("34.519", "37.216", "19.5%", "20.7%")),
+    ("MULTI_YEAR_GLOBAL_2022_2025.md", "multi_year_global.py", "Multi-year", ("AUD", "JPY", "USD", "CAD"),
+     "15 non-EU grids, 35 transitions",
+     "pwl_90_tu+r365 savings retention 81.2% to 184.4%",
+     ("81.2%", "184.4%", "77.9%", "138.7%")),
+    ("MODEL_TARIFF_CLAUSE.md", None, "Specification", (),
+     "26 markets, 27 regional rows",
+     "Draft Basis A Fix50 + pwl_90_tu + r365",
+     ("Fix50", "pwl_90_tu", "r365", "`26` markets", "`27` regional rows")),
+    ("MVR_HIGH_TEMP_120_250C.md", "mvr_high_temp.py", "Heat", ("EUR", "GBP", "AUD", "USD", "JPY"),
+     "8 grids, 120 to 250 C",
+     "Waste-vapor MVR COP 2.57 to 10.41",
+     ("2.57", "10.41", "141.5%", "66.9%")),
+    ("DUNKELFLAUTE_TURNDOWN.md", "dunkelflaute_turndown.py", "Stress test", ("EUR", "DKK", "PLN", "GBP", "CAD"),
+     "8 grids, worst 168-hour week",
+     "TES_8 at or below LiIon_8 in 4/16 cases",
+     ("4/16", "192", "168")),
+    ("FLEET_MERIT_ORDER_FEEDBACK.md", "fleet_merit_order.py", "Feedback", ("EUR", "PLN", "DKK"),
+     "8 EU grids",
+     "OOS R-squared 0.62 to 0.70 in 7/8, DK1 0.34",
+     ("7/8", "521/732", "0.34", "0.62", "0.70")),
+    ("ontario/README.md", "ontario/settlement.py", "Day-ahead", ("CAD",),
+     "Ontario IESO, October and November 2026",
+     "Daily replanning retains 99.70% of hindsight savings over 55 days",
+     ("99.70%", "5,838.51", "55 days", "1.06242")),
 ]
 
 IN_FLIGHT: tuple[tuple[str, str, str], ...] = ()
 
 # Unique price-driven markets / zones tracked across completed P5 reports (zero FX pooling)
-UNIQUE_CURRENCIES = ("USD", "CAD", "EUR", "GBP", "DKK", "PLN", "SEK", "NOK", "CHF", "CZK", "HUF", "AUD", "JPY")
+UNIQUE_CURRENCIES = ("USD", "CAD", "EUR", "GBP", "DKK", "PLN", "SEK", "NOK", "CHF", "CZK", "HUF", "AUD", "JPY", "BRL")
 UNIQUE_MARKETS_BY_REGION = {
     "North America": (
         "CAISO (SP15/NP15)", "ERCOT (HB_WEST, HB_HOUSTON)", "MISO (9 hubs/nodes)",
-        "NYISO (6 zones)", "ISO-NE (5 zones)", "Ontario IESO",
+        "NYISO (6 zones)", "ISO-NE (5 zones)", "Ontario IESO", "Alberta AESO",
     ),
+    "South America": ("Brazil (SE/NE)",),
     "Europe": (
         "DE-LU", "ES", "FR", "NL", "IT-North", "BE", "AT", "GB", "DK1", "PL", "SE3", "NO2", "CH",
         "CZ", "HU", "SI",
@@ -209,7 +238,7 @@ PJM_OK_RE = re.compile(
 
 
 def check_py_compile() -> tuple[int, list[tuple[str, str]]]:
-    pys = sorted(HERE.glob("*.py"))
+    pys = sorted(HERE.rglob("*.py"))
     failures: list[tuple[str, str]] = []
     with tempfile.TemporaryDirectory(prefix="rgw_p5_pyc_") as td:
         for p in pys:
@@ -222,24 +251,24 @@ def check_py_compile() -> tuple[int, list[tuple[str, str]]]:
 
 def check_markdown_reports() -> dict[str, list[str]]:
     issues: dict[str, list[str]] = {"epistemic": [], "pjm": [], "links": [], "stale": [], "ai_tag_notes": []}
-    for p in sorted(HERE.glob("*.md")):
+    for p in sorted(HERE.rglob("*.md")):
         txt = p.read_text(encoding="utf-8")
         lines = txt.splitlines()
 
         # (a) Epistemic disclaimer
         if not (MODEL_RE.search(txt) and NON_REALIZED_RE.search(txt)):
-            issues["epistemic"].append(f"{p.name}: missing modeled+non-realized/non-metered disclaimer")
+            issues["epistemic"].append(f"{p.relative_to(HERE)}: missing modeled+non-realized/non-metered disclaimer")
         if not AI_CHECK_RE.search(txt):
-            issues["ai_tag_notes"].append(f"{p.name}: predates explicit 'AI-check'/'Epistemic' label (still carries modeled/non-metered caveat)")
+            issues["ai_tag_notes"].append(f"{p.relative_to(HERE)}: predates explicit 'AI-check'/'Epistemic' label (still carries modeled/non-metered caveat)")
 
         # (b) Restricted PJM Data Miner check
         for i, line in enumerate(lines, 1):
             if re.search(r"data\s*miner", line, re.I) and not re.search(r"zero\s+PJM|no\s+PJM|exclud|without\s+an?\s+active|as\s+read\s+on|member", line, re.I):
-                issues["pjm"].append(f"{p.name}:{i}: suspicious Data Miner line: {line[:110]}")
+                issues["pjm"].append(f"{p.relative_to(HERE)}:{i}: suspicious Data Miner line: {line[:110]}")
             if re.search(r"\bPJM\b", line, re.I) and not PJM_OK_RE.search(line):
                 # Legacy EPA CAMPD state-group table inside README.md is permitted (not Data Miner rates)
-                if p.name != "README.md":
-                    issues["pjm"].append(f"{p.name}:{i}: unallowlisted PJM reference: {line[:110]}")
+                if p != HERE / "README.md":
+                    issues["pjm"].append(f"{p.relative_to(HERE)}:{i}: unallowlisted PJM reference: {line[:110]}")
 
         # (c) Internal markdown file links
         for i, line in enumerate(lines, 1):
@@ -249,29 +278,29 @@ def check_markdown_reports() -> dict[str, list[str]]:
                     continue
                 rel = tgt.split("#", 1)[0]
                 if rel and not (p.parent / rel).exists():
-                    issues["links"].append(f"{p.name}:{i}: broken link -> {tgt}")
+                    issues["links"].append(f"{p.relative_to(HERE)}:{i}: broken link -> {tgt}")
 
         # (d) Stale corrected strings
         for i, line in enumerate(lines, 1):
             if "218.33" in line:
-                issues["stale"].append(f"{p.name}:{i}: stale '218.33' (corrected CA_ISONE 218.36)")
+                issues["stale"].append(f"{p.relative_to(HERE)}:{i}: stale '218.33' (corrected CA_ISONE 218.36)")
             if "3.88" in line and re.search(r"\bzakelijk\b", line, re.I):
                 # Allowed ONLY when tagged as niet-zakelijk
                 cleaned = re.sub(r"niet-zakelijk[^;)\n]{0,25}3\.88", "", line, flags=re.I)
                 if "3.88" in cleaned and re.search(r"\bzakelijk\b", cleaned, re.I):
-                    issues["stale"].append(f"{p.name}:{i}: stale €3.88 misattributed as zakelijk: {line[:100]}")
+                    issues["stale"].append(f"{p.relative_to(HERE)}:{i}: stale €3.88 misattributed as zakelijk: {line[:100]}")
             if "5.80" in line and re.search(r"\bNOK\b", line):
-                issues["stale"].append(f"{p.name}:{i}: stale '5.80 NOK' check: {line[:100]}")
+                issues["stale"].append(f"{p.relative_to(HERE)}:{i}: stale '5.80 NOK' check: {line[:100]}")
             if "DS-3" in line and "2.272" in line and not re.search(r"ds1_vol_cf|DS-1|residential", line, re.I):
-                issues["stale"].append(f"{p.name}:{i}: stale DS-3 misattributed 2.272: {line[:100]}")
+                issues["stale"].append(f"{p.relative_to(HERE)}:{i}: stale DS-3 misattributed 2.272: {line[:100]}")
             if p.name == "CA_ISONE.md" and "1.79" in line and re.search(r"\bfoss\b", line, re.I):
-                issues["stale"].append(f"{p.name}:{i}: stale CA_ISONE Foss 1.79 (corrected 1.85)")
+                issues["stale"].append(f"{p.relative_to(HERE)}:{i}: stale CA_ISONE Foss 1.79 (corrected 1.85)")
     return issues
 
 
 def verify_inventory_and_print() -> list[str]:
     errs: list[str] = []
-    present_mds = {p.name for p in HERE.glob("*.md")}
+    present_mds = {p.relative_to(HERE).as_posix() for p in HERE.rglob("*.md")}
     inv_mds = {row[0] for row in STUDY_INVENTORY}
     unlisted = sorted(present_mds - inv_mds - {x[0] for x in IN_FLIGHT})
     if unlisted:
@@ -285,19 +314,20 @@ def verify_inventory_and_print() -> list[str]:
     used_curs = set()
     for md_name, scr_name, cat, curs, _mkts, metric, needles in STUDY_INVENTORY:
         md_p = HERE / md_name
-        scr_p = HERE / scr_name
-        used_scripts.add(scr_name)
+        if scr_name is not None:
+            used_scripts.add(scr_name)
         used_curs.update(curs)
         if not md_p.is_file():
             errs.append(f"Missing report {md_name}")
             continue
-        if not scr_p.is_file():
+        if scr_name is not None and not (HERE / scr_name).is_file():
             errs.append(f"Missing script {scr_name}")
         txt = md_p.read_text(encoding="utf-8")
         missing = [n for n in needles if n not in txt]
         if missing:
             errs.append(f"{md_name}: missing expected needles {missing}")
         cur_s = ",".join(curs)
+        scr_name = scr_name or "(standalone specification)"
         print(f"  {md_name:<28} {scr_name:<29} {cur_s:<14} {cat:<13} {metric}")
 
     # In-flight dynamic status
@@ -309,7 +339,7 @@ def verify_inventory_and_print() -> list[str]:
         print(f"  {md_name:<28} {scr_name:<29} [{st}] — {desc}")
 
     # Coverage summary
-    all_pys = sorted(p.name for p in HERE.glob("*.py"))
+    all_pys = sorted(p.relative_to(HERE).as_posix() for p in HERE.rglob("*.py"))
     other_pys = [n for n in all_pys if n not in used_scripts]
     n_mkts = sum(len(v) for v in UNIQUE_MARKETS_BY_REGION.values())
     print("\n[5] Unique market & currency coverage (strictly native currency; ZERO FX pooling)")
@@ -335,7 +365,7 @@ def main() -> int:
         print(f"  FAIL {fn}: {err}")
 
     issues = check_markdown_reports()
-    n_md = len(list(HERE.glob("*.md")))
+    n_md = len(list(HERE.rglob("*.md")))
     print(f"\n[2] Markdown hygiene checks across {n_md} .md reports:")
     print(f"  epistemic_fails : {len(issues['epistemic'])}")
     print(f"  pjm_flags       : {len(issues['pjm'])}")

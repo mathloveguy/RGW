@@ -478,6 +478,10 @@ Extending the 6-grid foundation above (`README.md`, [`ERCOT.md`](ERCOT.md), [`DE
 | [`DUNKELFLAUTE_TURNDOWN.md`](DUNKELFLAUTE_TURNDOWN.md) | [`dunkelflaute_turndown.py`](dunkelflaute_turndown.py) | `EUR`, `DKK`, `PLN`, `GBP`, `CAD` | Worst `168 h` week (`8` grids, MILP): `TES_8 ≤ LiIon_8` `4/16` (all cycling `pwl90_wk`), `Shift4h > TES_8` `15/16`, `AllEl_168` `1.33×–5.68×` cost & spikes `DE-LU +84%`, `PL +69%/+31%` | Verified |
 | [`FLEET_MERIT_ORDER_FEEDBACK.md`](FLEET_MERIT_ORDER_FEEDBACK.md) | [`fleet_merit_order.py`](fleet_merit_order.py) | `EUR`, `PLN`, `DKK` | Endogenous `PAVA` equilibrium (`0%–40%` peak, `8` EU grids): `7/8` `OOS_R²=0.62–0.70`, `FR` `521/732` shallow `≤€0` hrs, `PL` flips `+24.5%/+37.4%` at `φ=1%`; `pwl90_tu` `AE%R 67%–106%` vs frozen `141%–457%` | Verified |
 
+## Ontario after the 2025 market change
+
+[P-ON](ontario/README.md) tests a daily rolling schedule with 55 days of final 2026 settlement adjustments. It retained 99.70% of the savings with all hourly prices known. The model used 2.42% more electricity, requiring displaced power to be 6.24% more carbon-intensive than charging power to break even. Every hourly gas total carried a telemetry flag. The [inventory checker](p5_inventory_check.py) includes the original 32 documents, six Milestone 2 additions and this follow-up, covering 26 market groups and 14 currencies. It checks report contents and links. Run the individual studies to verify calculations.
+
 ## What would change the answer
 
 - **Observed prices and marginal rates.** The CEMS checks above cover all eight regions with a 2025 increase, and the MISO and NYISO checks cover three of them with observed prices. Still missing are observed PJM prices, which PJM's terms keep out of a public result (below), and a marginal series that includes storage, renewables and flows from beyond the pooled Eastern-time footprint. The Southeast has no organized wholesale market, so a customer there faces a utility tariff such as the Georgia Power one above. Other sources do not qualify as they stand:
