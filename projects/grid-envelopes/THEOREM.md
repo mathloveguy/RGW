@@ -10,6 +10,8 @@ For the model below, checking the eight corners suffices for a continuous rectan
 
 This is a proposed reference case for testing algorithms. There is no claim of novelty, independent engineering validation, or permission to use these values in a network. An academic review of the assumptions and argument is welcome.
 
+The [Lean verification](LEAN.md) covers the model, voltage-acceptable branch, rectangular corner reduction and exact limits. Its proof uses a current contraction and a finite secant bound in place of derivatives.
+
 ## 1. Model and scope
 
 Use complex RMS voltages. Put $\omega=e^{2\pi i/3}$ and $u=(1,\omega^2,\omega)^T$. The balanced source is $s u$ with $220\le s\le240$ volts. Three identical phase resistances are $r>0$ ohms. A shared return path has effective resistance $\rho r$, $0\le\rho\le1$. The receiving neutral can shift for $\rho>0$. The endpoint $\rho=0$ represents a fixed neutral. A positive $P_i$ in watts means export, and negative means import. The model has constant real powers, no reactive power, no line reactance, no mutual impedance, no other loads and no controls.

@@ -16,6 +16,8 @@ At the reference 230 V, 0.4 Ω, $\rho=1$, $B=1$ V, a guaranteed right to import 
 
 Run [`python3 projects/grid-envelopes/frontier.py`](frontier.py). It checks constants, compares 30 combinations of endpoints and circuit parameters and tests the table against [all-corner enclosures](verify.py). Export equality uses the [exact formula](THEOREM.md#4-exact-common-one-direction-limits). The last row makes no claim beyond the domain. The first forces some import even at the upper endpoint.
 
+[Lean verifies](LEAN.md) the one-corner equivalence and quantitative gap. For a 1,300 W import allowance it places the maximum export strictly between **384.205611037688 and 384.205611037689 W**. The extra digits are for reproducibility on exact synthetic inputs.
+
 ## Why the high singleton wins
 
 Use [R1 §§1–3](THEOREM.md) with **identical** normalized ranges $[l,h]\subset[-0.0141,0.0141]$. Uniform corners give zero. Apart from cyclic permutations the two remaining corners have form $(t,p,p)$, ordered $(h,l)$ or $(l,h)$. Write their dimensionless negative sequences as $w_+$ and $w_-$. For $l<h$, $0<\rho\le1$ we show

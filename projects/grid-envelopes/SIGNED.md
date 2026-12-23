@@ -4,6 +4,8 @@
 
 Run [`python3 projects/grid-envelopes/signed.py`](signed.py) from the root to bracket the algebraic threshold and check both endpoints with the contraction method.
 
+[Lean now checks](LEAN.md) the unique root, the equivalence with physical feasibility for every signed limit and both numerical brackets in this note. It uses the R10 ordering and a direct comparison of scaled currents to handle parameter uncertainty.
+
 ## Comparing the corners
 
 By separate convexity it suffices to check corners. The two uniform corners give zero since all currents are the same real multiple of their respective source phasors. Cycling phases and rotating the reference back preserves the measurement magnitude. It suffices to consider normalized injections $(t,-t,-t)$ with $t=\pm p$. Conjugation and exchanging the last two phases preserve this problem. By uniqueness, $x=\rho\sum_i h_i$ and $a=h_1$ are real. Since $h_j\overline{u_j+x}=t_j-|h_j|^2$ is real, write $h_j=-v(u_j+x)$ for $j=2,3$, with the same real $v$. Define $d=1-x+x^2$. Then

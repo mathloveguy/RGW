@@ -4,7 +4,7 @@
 
 20 December 2026 · AI-authored analysis, 40-digit witnesses, and interval-arithmetic diagnostics (Antigravity swarm, standard library + NumPy + mpmath). Not human-reviewed. No field measurements were used.
 
-Status: **unpartitioned `[0, 1]^55` root contraction certified (`th_root = 0.9732 < 1.0`)** and **partial-use interior bracket `[3629.1, 3629.2] W/cust` verified to 40 digits for `fbest`**, **global `[0, 1]^55` upper bound still OPEN**. Extending `eu_nonlinear_cert.py`'s electrical-distance weighted-slab octree (which closed the `240.18 V` and `235.75 V` taps) hits a concrete **`+13.4 V`** kink-wrapping obstruction on interior slabs at `230.00 V`.
+**Update, 22 December 2026.** The [new proof](VOLTVAR_GLOBAL.md) closes the continuous and binary bounds. This note preserves the earlier search and the obstruction encountered by the slab method.
 
 ## 1. Model and parameters
 
@@ -73,8 +73,8 @@ python3 projects/grid-envelopes/voltvar_230.py workspace/codex/20261213-afternoo
 
 Runs in ~`16.8 s` and asserts `th_root < 1.0`, all seven 40-digit witnesses (`res < 1e-36`), the `LOAD44` knee check, the seven converged slab probes, and the `Interior-AB` comparison (`200` loose box draws + `20,000` rejection tries yielding `2,338` strictly in-slab draws).
 
-## 5. Limitations and open handoff
+## 5. Scope of the original run
 
-* **Epistemic status:** Only root contraction inside `[211.07, 265.63] V` and the `fbest` / binary / 7-pattern point witnesses are certified. **`[3629.1, 3629.2] W/cust` is NOT yet proved to be the global `[0, 1]^55` cap.**
+* **Epistemic status:** Only root contraction inside `[211.07, 265.63] V` and the `fbest` / binary / 7-pattern point witnesses are certified. **`[3629.1, 3629.2] W/cust` was insufficient in this run to prove the global `[0, 1]^55` cap.**
 * **Not human-reviewed;** separately AI-verified (`@verifier-research`, 20 Dec 2026: live `voltvar_230.py` run matching all assertions, witnesses, slab probes, and `Interior-AB` loose/in-slab sampling; `run_230_solve.py` 144.1 s log was not re-run end-to-end by verifier).
-* **Next approaches to close `230.00 V` globally:** (1) McCormick / LP / MILP relaxation of the piecewise-linear Volt-VAR curve coupled with Krawczyk validation to eliminate per-home `[0, 1]` slack on interior slabs; (2) coordinate-level branch-and-bound splitting directly on homes crossing `225.4 V` / `234.6 V` (especially `LOAD44` and B homes near `fbest`).
+* The [subsequent method](VOLTVAR_GLOBAL.md) retains voltage and current together at each inverter and bounds any possible violating dispatch with checked dual inequalities.
