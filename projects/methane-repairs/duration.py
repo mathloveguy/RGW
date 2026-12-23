@@ -10,7 +10,7 @@ uses three recurrence percentages quoted from RECORDS.md at 150 m and 2,000 m
 grouping. DURATION.md states the lemma this script applies and its assumptions.
 
 Lemma (DURATION.md, section 1). If a clear pass at gap t after a detection is
-scheduled independently of the source's emission, and detects any emission at
+scheduled independently of the source's emission, and gives a published match for any emission at
 or above the scene's 50% detection rate (POD50) with probability at least d,
 then P(the source emits at or above POD50 at t) <= R(t) / d, where R(t) is the
 probability that the pass shows a plume within the grouping radius. Averaged
@@ -152,10 +152,10 @@ def main():
             need[(who, horizon)] = (min(ds), max(ds))
             print(f"   {who:46s} {horizon}: {min(ds):5.1f}-{max(ds):5.1f} days")
 
-    d_values = [("0.5, the definition of POD50", 0.5),
+    d_values = [("0.5, assumed public match floor", 0.5),
                 (f"{cp_lower(kc, nc):.3f}, coal control 95% lower bound", cp_lower(kc, nc)),
                 (f"{kc/nc:.3f}, coal control point estimate", kc / nc),
-                ("0.375, POD50 with a quarter of clear scenes clouded over the source", 0.375)]
+                ("0.375, 25% obscuration and full reporting", 0.375)]
     print("\n3. Cap on days at or above POD50 over a window of mean length H after repair")
     for H in (45, 90):
         print(f"   H = {H} days")
@@ -171,7 +171,7 @@ def main():
         print(f"   {who:46s} {horizon}: H >= {hs[0]:5.1f} (95% upper rate),"
               f" {hs[1]:5.1f} (largest bin), {hs[2]:5.1f} days (first detections)")
 
-    print("\n5. Share of detections still at or above POD50 when a 7-11 day notice arrives")
+    print("\n5. Conditional share at or above POD50 in the 8-21 day sample")
     r821 = table["Permian, all detection days, 8-21 d"]
     for name, d in d_values[:2]:
         print(f"   d = {name:52s} at most {100*r821[0]/d:4.1f}%"

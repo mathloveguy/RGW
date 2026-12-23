@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Direct catalog re-derivation of DURATION.md §7, Lemma 1 extensions, and pre-2027 baselines.
+"""Direct catalog re-derivation of DURATION.md §6, Lemma 1 extensions, and pre-2027 baselines.
 
 Extends duration.py and recurrence.py on the 7 U.S. Tanager STAC basin caches
 (<basin>_scenes.json and <basin>_plumes.json, l2b/l4a-ch4-mfa-v3..v3g, cloud < 25%,
@@ -8,13 +8,13 @@ d0 <= 2026-08-31, end <= 2026-11-11 — matching REFLIGHT.md and triage.py).
 Sections:
   0. Reproduce REFLIGHT.md / triage.py 1B2 counts & Permian next-clear-pass rates.
   1. First-detection & all-detection gap bins (<=7, 8-21, 22-60, >60 d) with exact 95%
-     Clopper-Pearson intervals and 45-day caps at d = 0.5 and coal control d = 15/19.
+     Clopper-Pearson intervals and 45-day caps under an assumed public match floor and a coal scenario.
   2. POD50-restricted (q0 >= POD50_next, >= 2x, >= 4x) & flux-weighted Lemma 1 (including
      q_next / q0 persistence and bootstrap 95% CIs) vs CARB's 20-yr (11.7-14.7 d) and
      100-yr (33.1-42.3 d) implied durations.
   3. Plume-drift / grouping-radius curve (50, 100, 150, 300, 500, 1000, 2000 m) with
      5 km shifted negative controls AND annular hit-density excess (0-50 .. 2000-5000 m)
-     to separate same-source plume drift from neighboring oilfield pad coincidence.
+     as diagnostics. See SHIFTED_CONTROL.md for matched footprints and overlap.
   4. Pre-2027 notice-program baseline table (CO Denver-Julesburg, NM Permian vs TX Permian,
      CA SJV, Eagle Ford, Haynesville, Anadarko, Appalachia) plus 80%-power sample-size
      requirements for detecting a 50% relative drop in recurrence in 2027.
@@ -294,6 +294,7 @@ def main():
         integ_post7_hi = (14 * dur.cp_upper(*r2) + 31 * dur.cp_upper(*r3)) / 0.5
         print(f"  45-d piecewise integral ({lbl:17s}): d1..45 = {integ:4.1f} d [95% hi {integ_hi:4.1f} d] | >7d bin rates = {integ_post7:4.1f} d [hi {integ_post7_hi:4.1f} d]")
 
+    print("Duration scenarios require a public match floor. Rate ratios and subtractions are diagnostics.")
     # Section 2: POD50-restricted and Flux-Weighted Lemma 1
     print("\n=== 2. POD50-Restricted (q0 >= k * POD50_next) & Flux-Weighted Lemma 1 (150 m) ===")
     for lbl, rows in [("Permian (all gaps)", perm), ("Permian (>7 d)", p_gt7), ("7 basins (all gaps)", all_7b), ("7 basins (>7 d)", [s for s in all_7b if s["gap"] > 7])]:
@@ -317,11 +318,11 @@ def main():
             # Also cap at d=0.5 for 45-d window
             cap_u = (k / n) * 90 if n else 0.0
             cap_fw = fw_hit * 90
-            cap_rat = fw_rat * 90
+            scaled_ratio = fw_rat * 90
             print(
                 f"    {mult_lbl:20s}: uw={fmt_cp(k, n)} (cap {cap_u:4.1f}d) | "
                 f"fw_hit={100*fw_hit:5.1f}% [{100*fw_lo:4.1f},{100*fw_hi:4.1f}] (cap {cap_fw:4.1f}d) | "
-                f"sum(q_nxt)/sum(q0)={100*fw_rat:5.1f}% [{100*r_lo:4.1f},{100*r_hi:4.1f}] (cap {cap_rat:4.1f}d)"
+                f"sum(q_nxt)/sum(q0)={100*fw_rat:5.1f}% [{100*r_lo:4.1f},{100*r_hi:4.1f}] (x90 {scaled_ratio:4.1f})"
             )
     # Also check all-detection-day flux-weighted in Permian >7 d for apples-to-apples comparison
     ad_gt7 = [t for t in all_det_perm if t["gap"] > 7 and t["q_cur"] > 0]
@@ -419,8 +420,8 @@ def main():
         fw_rat_g7 = sum(x["q_next"] for x in g7_q) / sum_q0 if sum_q0 else 0.0
         c2_str = f", c2k {100*ctrl2_all:4.1f}%" if not math.isnan(ctrl2_all) else ""
         print(
-            f"  r={rad:4d} m | n={n_all:3d} | all: {k_all:3d}/{n_all:3d}={100*k_all/n_all:5.1f}% (c5k {100*ctrl_all:4.1f}%{c2_str}, exc {100*exc_all:4.1f}%, cap {90*k_all/n_all:4.1f}/{90*exc_all:4.1f}d) | "
-            f">7d: {k_g7:2d}/{n_g7:3d}={100*k_g7/n_g7:5.1f}% (c5k {100*ctrl_g7:4.1f}%, exc {100*exc_g7:4.1f}%, cap {90*k_g7/n_g7:4.1f}/{90*exc_g7:4.1f}d [hi {90*hi_g7:4.1f}d]) | "
+            f"  r={rad:4d} m | n={n_all:3d} | all: {k_all:3d}/{n_all:3d}={100*k_all/n_all:5.1f}% (c5k {100*ctrl_all:4.1f}%{c2_str}, exc {100*exc_all:4.1f}%, raw cap / scaled excess {90*k_all/n_all:4.1f}/{90*exc_all:4.1f}d) | "
+            f">7d: {k_g7:2d}/{n_g7:3d}={100*k_g7/n_g7:5.1f}% (c5k {100*ctrl_g7:4.1f}%, exc {100*exc_g7:4.1f}%, raw cap / scaled excess {90*k_g7/n_g7:4.1f}/{90*exc_g7:4.1f}d [hi {90*hi_g7:4.1f}d]) | "
             f"fw_rat(>7d)={100*fw_rat_g7:4.1f}% | all-later={100*al_k/al_n:5.1f}%"
         )
 
@@ -468,7 +469,7 @@ def main():
         cg_l = [md for gp, md in shifted_cases if gp > 7]
         cg = sum(1 for md in cg_l if md <= r) / len(cg_l)
         ra, rg = nxt_le[r] / len(perm), nxt_gt7_le[r] / len(p_gt7)
-        print(f"    r={r:4d} m: all={100*ra:5.1f}% (ctrl {100*ca:4.1f}%, exc {100*(ra-ca):4.1f}%, cap {90*(ra-ca):4.1f}d) | >7d={100*rg:5.1f}% (ctrl {100*cg:4.1f}%, exc {100*(rg-cg):4.1f}%, cap {90*(rg-cg):4.1f}d)")
+        print(f"    r={r:4d} m: all={100*ra:5.1f}% (ctrl {100*ca:4.1f}%, exc {100*(ra-ca):4.1f}%, scaled excess {90*(ra-ca):4.1f}d) | >7d={100*rg:5.1f}% (ctrl {100*cg:4.1f}%, exc {100*(rg-cg):4.1f}%, scaled excess {90*(rg-cg):4.1f}d)")
 
     # Section 4: Pre-2027 notice-program baseline table (CO DJ, NM Permian vs TX Permian, CA SJV, etc.)
     print("\n=== 4. Pre-2027 Notice-Program Baselines (1B2 Oil & Gas, cloud<25%, d0<=2026-08-31, end<=2026-11-11) ===")

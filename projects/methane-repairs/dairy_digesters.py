@@ -3,9 +3,9 @@
 
 See DAIRY_DIGESTERS.md.  Two steps:
 
-  build   public inputs -> dairy_passes.csv (one row per dairy and UTC date covered by a Tanager scene)
+  build   public inputs -> dairy_passes_latest.csv (one row per facility and UTC date covered by a Tanager scene)
       python3 -I dairy_digesters.py build --plumes PLUMES.csv --scenes SCENES.json --cadd "CADD v2.0.0.xlsx" \
-          --out dairy_passes.csv [--fetch-scenes] [--control]
+          --out dairy_passes_latest.csv [--fetch-scenes] [--control] [--legacy]
   stats   dairy_passes.csv -> every table in DAIRY_DIGESTERS.md (no network, no other input)
       python3 -P dairy_digesters.py stats --passes dairy_passes.csv
   (build needs only the standard library unless --fetch-scenes, which needs requests; stats needs NumPy and
@@ -40,7 +40,7 @@ GWP_AR4 = 25.0                         # CARB inventory (2024 ed.) uses AR4 100-
 EF_LAGOON = 8.3 / GWP_AR4 * 1e6 / 8760    # g CH4/h per cow: CARB Jan 2026 dairy report p. 20, ~8.3 tCO2e/cow/yr
 EF_DIGESTER = 2.1 / GWP_AR4 * 1e6 / 8760  # ~2.1 tCO2e/cow/yr with a digester
 
-# CADD dairies absent from CADD's digester table whose name and city match a California dairy-manure
+# Candidate links from CADD dairies absent from CADD's digester table to a California dairy-manure
 # pathway in CARB's LCFS current-pathways_all.xlsx (downloaded 21 Dec 2026; reviewed by hand).
 # value: (first certification date in that table, pathway number, match quality)
 LCFS_MATCH = {
@@ -49,11 +49,11 @@ LCFS_MATCH = {
     "11005": ("2024-12-09", "B009805", "ambiguous: several Sousa dairies"),
     "10519": ("2026-09-30", "B095103", "name+city"), "10666": ("2026-08-27", "A074209", "name+city"),
     "10726": ("2026-08-27", "A074206", "name+city"), "10772": ("2026-08-27", "A074208", "name+city"),
-    "10018": ("2026-11-06", "A075305", "name+city"), "11474": ("2026-11-06", "A075305", "name, same city"),
+    "10018": ("2026-11-06", "A075305", "name+city"), "11474": ("2026-11-06", "A075305", "uncertain: different city"),
     "10383": ("2026-11-06", "A075306", "name+city"), "11431": ("2026-11-06", "A075304", "name+city"),
     "11527": ("2026-11-06", "A075301", "name+city"), "11517": ("2026-07-13", "A061202", "name+city"),
     "11533": ("2026-07-13", "A061205", "name+city"), "11534": ("2026-07-13", "A061207", "name+city"),
-    "11686": ("2026-12-03", "A063502", "name+city"),
+    "11686": ("2026-12-03", "A063502", "uncertain: different city"),
 }
 # Rejected name hits: 10055 (Kern vs "Aukeman Farm in Tulare"), 10624 (Kern vs Turlock), 11008 (Tulare vs
 # Hilmar), 11102 (Tulare vs Ceres), 11549 ("central" in an SMR description).
@@ -160,8 +160,10 @@ def fetch_scenes(path, bbox=(-122.6, 34.8, -118.6, 40.2), step=0.5, end="2026-12
                         out.append({"id": f["id"], "collection": f["collection"], "geometry": f["geometry"],
                                     "properties": {k: p.get(k) for k in
                                                    ("datetime", "platform", "cm:scene:cloud_cover_pct", "cm:pod")}})
-                nxt = [l["href"] for l in j.get("links", []) if l.get("rel") == "next"]
-                url = nxt[0] if nxt else None
+                nxt = next((link for link in j.get("links", []) if link.get("rel") == "next"), None)
+                url = nxt["href"] if nxt else None
+                if nxt:
+                    body = nxt.get("body", body)
         return out
 
     seen = {}
@@ -172,9 +174,18 @@ def fetch_scenes(path, bbox=(-122.6, 34.8, -118.6, 40.2), step=0.5, end="2026-12
     json.dump({"features": list(seen.values())}, open(path, "w"))
 
 
-def load_scenes(path):
+def load_scenes(path, legacy=False):
+    """Choose one footprint per ID before checking any site. See DAIRY_VERSIONS.md."""
+    features = json.load(open(path))["features"]
+    if not legacy:
+        # Reprocessed images can change platform labels, POD and polygon together.
+        # Collections in STAC_COLS are ordered from oldest to newest.
+        by_id = {}
+        for f in sorted(features, key=lambda f: STAC_COLS.index(f["collection"])):
+            by_id[f["id"]] = f
+        features = [by_id[key] for key in sorted(by_id)]
     acq = {}
-    for f in json.load(open(path))["features"]:
+    for f in features:
         p = f["properties"]
         d = date.fromisoformat(p["datetime"][:10])
         if d > LAST_DAY:
@@ -182,7 +193,7 @@ def load_scenes(path):
         cc = p.get("cm:scene:cloud_cover_pct")
         cc = 100.0 if cc is None else float(cc)
         geom = f["geometry"]["coordinates"]
-        key = (p["datetime"], p["platform"])          # same acquisition appears in several versions
+        key = (p["datetime"], p["platform"]) if legacy else f["id"]
         if key not in acq or cc < acq[key]["cloud"]:
             lons, lats = [c[0] for c in geom[0]], [c[1] for c in geom[0]]
             acq[key] = {"day": d, "cloud": cc, "pod50": (p.get("cm:pod") or {}).get("0.5"), "geom": geom,
@@ -248,8 +259,8 @@ def build(a):
           f"{sum(len(v) for v in plumes.values())}; second facility within 1.5x the nearest distance: {amb} "
           f"(of which with a different digester status: {mixed})")
 
-    scenes = load_scenes(a.scenes)
-    print(f"Tanager acquisitions over the Central Valley box <= {LAST_DAY}: {len(scenes)}")
+    scenes = load_scenes(a.scenes, legacy=a.legacy)
+    print(f"Tanager scene groups over the Central Valley box <= {LAST_DAY}: {len(scenes)}")
     inside = sum(1 for r in liv if any(
         s["day"] == date.fromisoformat(r["datetime"][:10]) and
         in_polygon(float(r["plume_longitude"]), float(r["plume_latitude"]), s["geom"]) for s in scenes))
@@ -289,6 +300,7 @@ def build(a):
 
     if a.control:
         for radius in (600.0, 1000.0):
+            actual = sum(dist <= radius for events in plumes.values() for _, _, dist in events)
             hit = tot = 0
             for ang in range(0, 360, 45):
                 dlat = 5000 * math.cos(math.radians(ang)) / 111195
@@ -300,7 +312,7 @@ def build(a):
                     tot += 1
                     hit += bool(c) and c[0][0] <= radius
             print(f"Shifted control (5 km, 8 directions): {hit}/{tot} = {100*hit/tot:.1f}% of moved livestock plumes "
-                  f"fall within {radius:.0f} m of a CADD facility (vs 100% unshifted)")
+                  f"fall within {radius:.0f} m of a CADD facility (vs {actual}/{len(liv)} unshifted)")
 
 
 # ------------------------------------------------------------------------------------------ stats
@@ -518,7 +530,7 @@ def stats(a):
     unq = sum(r["unquantified"] for r in recs)
     print(f"  plumes without an emission estimate (counted as detections, zero flux): {unq}")
 
-    print("\nDetection-time bound (DURATION.md lemma: share of passes at or above POD50 <= 2 x detection share):")
+    print("\nConditional duration bound, assuming at least 50% public matches at or above POD50:")
     for g, st in (("digester", "all"), ("digester", ">=3.5k"), ("none", "2-3.5k"), ("none", ">=3.5k")):
         G = [r for r in recs if r["group"] == g and (st == "all" or r["stratum"] == st)]
         k, n = sum(r["hit"] for r in G), len(G)
@@ -572,7 +584,8 @@ def main():
     b.add_argument("--plumes", required=True)
     b.add_argument("--scenes", required=True)
     b.add_argument("--cadd", required=True)
-    b.add_argument("--out", default="dairy_passes.csv")
+    b.add_argument("--out", default="dairy_passes_latest.csv")
+    b.add_argument("--legacy", action="store_true", help="replay original timestamp/platform grouping and input order")
     b.add_argument("--fetch-scenes", action="store_true")
     b.add_argument("--control", action="store_true")
     s = sub.add_parser("stats")
