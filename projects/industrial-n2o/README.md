@@ -47,7 +47,7 @@ If other plants without controls still rely on one-day tests, their reports coul
 
 | Plant | 2023, million tonnes CO₂e | Cuts since, or credits now |
 |---|---:|---|
-| CF Industries, Donaldsonville, Louisiana | 1.53 | None found |
+| CF Industries, Donaldsonville, Louisiana | 1.53 | One of four lines treated [by 2020](https://insideclimatenews.org/news/30122020/chemical-plant-nitrous-oxide-climate-warming-emissions/), none found since |
 | CF Industries, Yazoo City, Mississippi | 1.15 | One unit credited since 2009 |
 | CF Industries, Verdigris, Oklahoma | 1.11 | New project, October 2025 |
 | Dyno Nobel, Louisiana, Missouri | 0.76 | New project, January 2025 |
@@ -66,6 +66,11 @@ A [2026 study](https://www.tandfonline.com/doi/full/10.1080/14693062.2026.266299
 4. **EPA:** Keep nitric acid plants in the greenhouse gas reporting program. EPA [proposed in 2025](https://www.lexology.com/library/detail.aspx?g=4ec767cf-0752-4421-b3e8-a7c31d8e45b2) to drop most sources, and we found no final decision. Reports for 2025 are now due on 10 March 2027. Without them, a reversal like this one would be invisible.
 
 **Next check:** the 2024 and 2025 reports, which should show whether N₂O fell at Verdigris and in Missouri, and why Geismar rose.
+
+## Checked and set aside
+
+- **SF₆ from magnesium plants.** The two largest US sources had [stopped using it by 2024](https://insideclimatenews.org/news/23112026/indiana-magnesium-recycler-stopped-releasing-super-pollutant/). The rest reported about 13 tonnes in 2023, or 0.3 million tonnes of CO₂e. Spartan Light Metal in Sparta, Illinois made up almost half.
+- **Credits for reclaimed refrigerants (30 million issued).** A [Yale lab](https://carboncontainmentlab.org/publications/reclamation-technical-note) has already argued that they are not reliable.
 
 ## How it was checked
 
