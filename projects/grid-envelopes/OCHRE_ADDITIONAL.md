@@ -27,6 +27,8 @@ Averaging the ordinary demand also obscures the problem. For the labeled model, 
 
 For each customer, average only the five nominal background draws in a window. Advance one minute at a time without wrapping at midnight. Solve a fresh nonlinear voltage problem for each averaged profile. No averaging of computed voltages enters the test. Since the admissible pump sets are nested, 1,000 W also passes all five-minute windows. The 1,200 W test is a lower bound on the averaged-profile allowance. The [PV export study](VOLTVAR_DAY.md) tests the same sampling issue in a different voltage and control regime.
 
+[Targeted limits](OCHRE_RELIEF.md) restore the full-day guarantee by reducing the caps at just two homes during 09:28.
+
 ## Reproduce
 
 [Checker](ochre_additional.py) · [Network and local bounds](OCHRE_SINGLE.md#how-the-continuous-check-works) · [Archive and dependencies](VOLTVAR_GLOBAL.md#reproduce). Also install mpmath. From the repository root run

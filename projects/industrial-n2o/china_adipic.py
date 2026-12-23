@@ -28,7 +28,16 @@ for code, g in d.groupby("project"):
     per_day = formed / counted  # tonnes of N2O formed on an average counted day
     vent_days = sum((pd.Timestamp(b) - pd.Timestamp(a)).total_seconds() for a, b in VENTS[code]) / 86400
     low, high = vent_days * per_day, DAYS_BELOW[code] * per_day  # full output released: only while venting, or on every day below 90%
+    # Compare physical gas quantities, excluding energy and steam adjustments to credits.
+    destroyed = formed - left
+    at_ninety = destroyed / 0.90 - formed
+    if not (0 < destroyed <= formed and counted > 0 and high > 0):
+        raise ValueError(code)
+    if abs(destroyed / (formed + at_ninety) - 0.90) > 1e-10:
+        raise ValueError("90% threshold")
     rows.append({"plant": g.plant.iloc[0], "days": days, "below90": DAYS_BELOW[code], "vent_days": vent_days, "formed_t": formed, "left_t": left, "destroyed": 1 - left / formed,
+                 "formed_below_pct_at_90": 100 * at_ninety / high,
+                 "untreated_t_at_90": at_ninety, "all_days_destroyed_pct": 100 * destroyed / (formed + high),
                  "cut_mt": (formed - left) * GWP / 1e6, "credits": credits, "cut_per_credit": (formed - left) * GWP / credits, "formed_kg_t": 1000 * formed / acid, "left_kg_t": 1000 * left / acid,
                  "day_ktco2e": per_day * GWP / 1000, "day_credits": credits / counted, "uncounted_low_mt": low * GWP / 1e6, "uncounted_high_mt": high * GWP / 1e6,
                  "kg_t_with_vents": 1000 * (left + low) / (acid + vent_days * acid / counted), "kg_t_all_days": 1000 * (left + high) / (acid * days / counted),

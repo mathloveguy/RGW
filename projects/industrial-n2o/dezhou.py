@@ -1,34 +1,43 @@
-"""Compare satellite N2O at Dezhou and Chongqing with capacity and with Hualu Hengsheng's reported emissions.
+"""Reconcile production, recovery, inventory factors and overpass rates. See DEZHOU.md."""
 
-python3 -I dezhou.py        Sources for every input are in DEZHOU.md.
-"""
 HOURS = 8760
-PER_TONNE = (0.220, 0.291)            # t N2O formed per t adipic acid, three credited Chinese plants
-CAP = {"Dezhou": (526_600, 526_600), "Chongqing": (1_355_000, 1_500_000)}   # t adipic acid a year
-SAT = {"Dezhou": (19.6, 17.7, 21.2), "Chongqing": (55.6, 35.9, 75.0)}       # t N2O an hour, Tanager-1
-EMIT_DEZHOU = 19.2                    # mean of four EMIT days, June 2025 to May 2026
-SCOPE1, TOTAL = 50_269_984, 52_127_980   # t CO2e, 2025 company report
-RECOVERED = 20_530                    # t N2O recovered in 2025, company report
-GWP = 5_440_700 / RECOVERED           # the factor the company used
-print("Company's CO2 factor for N2O: %.0f" % GWP)
+DESIGN = 526_600  # t adipic acid/year
+UTILIZATION = 0.8996
+RECOVERY = 20_530  # approx t N2O, consolidated
+RECOVERY_EQ = 5_440_700  # t CO2e
+DIRECT, PURCHASED, TOTAL = 50_269_984, 1_857_995.52, 52_127_979.52
+GUIDE = 310
+EXAMPLE = round(RECOVERY_EQ / RECOVERY)
+RATES = (0.220, 0.291, 0.300)  # peer endpoints, then the nitric oxidation default
+PROXY = DESIGN * UTILIZATION
+TANAGER = (19.6, 17.7, 21.2)  # central and reported endpoints, t N2O/h
+EMIT = 19.2  # mean of four sampled days
 
-q, lo, hi = SAT["Dezhou"]
-print("Dezhou, if constant all year: %.0f (%.0f-%.0f) kt N2O = %.0f (%.0f-%.0f) Mt CO2e = %.0f%% (%.0f-%.0f%%) of reported Scope 1" % (
-    *(x * HOURS / 1e3 for x in (q, lo, hi)), *(x * HOURS * GWP / 1e6 for x in (q, lo, hi)),
-    *(100 * x * HOURS * GWP / SCOPE1 for x in (q, lo, hi))))
-print("At the four-day EMIT mean: %.0f Mt CO2e" % (EMIT_DEZHOU * HOURS * GWP / 1e6))
-formed = [c * e for c, e in zip(CAP["Dezhou"], PER_TONNE)]
-print("N2O formed at full output: %.0f-%.0f kt a year; recovered %.0f-%.0f%% of it" % (
-    formed[0] / 1e3, formed[1] / 1e3, 100 * RECOVERED / formed[1], 100 * RECOVERED / formed[0]))
-rest = [f - RECOVERED for f in formed]
-print("Released at full output after recovery: %.0f-%.0f kt = %.0f-%.0f Mt CO2e = %.0f-%.0f%% of the reported total" % (
-    rest[0] / 1e3, rest[1] / 1e3, rest[0] * GWP / 1e6, rest[1] * GWP / 1e6, 100 * rest[0] * GWP / TOTAL, 100 * rest[1] * GWP / TOTAL))
 
-for site in CAP:
-    a, b = (c * e / HOURS for c, e in zip(CAP[site], PER_TONNE))
-    print("%s: formed at full output %.1f-%.1f t an hour; satellite %.1f (%.1f-%.1f), %.0f%% above the top" % (
-        site, a, b, *SAT[site], 100 * (SAT[site][0] / b - 1)))
-both = sum(SAT[s][0] for s in SAT) * HOURS / 1e6
-ceiling = sum(CAP[s][1] * PER_TONNE[1] for s in CAP) / 1e6
-floor = sum(SAT[s][1] for s in SAT) * HOURS / 1e6
-print("Both sites, satellite rate all year: %.2f Mt N2O (low ends %.2f); most they could form: %.2f" % (both, floor, ceiling))
+def main():
+    if abs(DIRECT + PURCHASED - TOTAL) > 0.01 or abs(EXAMPLE * RECOVERY - RECOVERY_EQ) > 500:
+        raise ValueError("ESG rounding")
+    print(f"Implied adipic acid output {PROXY:,.2f} t. Approximate recovery factor {EXAMPLE}.")
+    print("kg/t | formed t | recovered % | remaining t | Mt CO2e at 265, 310 | difference Mt")
+    for factor in RATES:
+        formed = PROXY * factor
+        remaining = formed - RECOVERY
+        print(round(factor * 1000), f"{formed:.1f}", f"{100 * RECOVERY / formed:.2f}",
+              f"{remaining:.1f}", *(f"{remaining * g / 1e6:.3f}" for g in
+                                    (EXAMPLE, GUIDE, GUIDE - EXAMPLE)))
+    print("Maximum inlet at 90% recovery of routed gas (t)", round(RECOVERY / 0.90))
+    print("Share of gas routed at 90% unit efficiency (%)",
+          [round(100 * RECOVERY / (0.90 * f * PROXY), 2) for f in RATES])
+    print("If held for 8760 hours, no claim that the passes represent 2025:")
+    for q in (*TANAGER, EMIT):
+        print(q, "t/h ->", round(q * HOURS), "t N2O. Mt CO2e",
+              *(round(q * HOURS * g / 1e6, 3) for g in (EXAMPLE, GUIDE)))
+    print("Full design, before recovery (t/h)", [round(DESIGN * f / HOURS, 2) for f in RATES])
+    # Preserve the two-site, full-output comparison under the earlier peer assumption.
+    print("Dezhou + Chongqing, Mt N2O, central / low / high peer at design",
+          *[round(v / 1e6, 3) for v in ((19.6 + 55.6) * HOURS,
+                                       (17.7 + 35.9) * HOURS, (DESIGN + 1_500_000) * RATES[1])])
+
+
+if __name__ == "__main__":
+    main()

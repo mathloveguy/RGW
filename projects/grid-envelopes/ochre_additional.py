@@ -114,14 +114,16 @@ def witness(h, day, model, cap, net, fail, all_on=False):
     print(
         f"{model} {cap / 100:.1f} W, 639B [{lo / S:.13f}, {hi / S:.13f}], theta {theta}", flush=True
     )
-    if net is None:
-        return
+    if net is not None:
+        replay_point(h, net, model, day[CRITICAL].astype(float), cap * mask, obs)
+
+
+def replay_point(h, net, model, b, p, obs):
+    """Independently replay background and pump draws (both in centiwatts)."""
     from eu_measured import MeasuredGrid, mp_check, pf_to_t
 
     # At fixed dispatch, combine the two ZIP laws with distinct real
     # and reactive weights and solve again in physical volts.
-    b = day[CRITICAL].astype(float)
-    p = cap * mask
     q1 = b * pf_to_t(0.95)
     q2 = p * pf_to_t(0.84)
     total = b + p
