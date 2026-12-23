@@ -1,0 +1,21 @@
+year,operator_id_phmsa,state_operator,grade1,grade2,grade3_sei,grade3_nonsei,all_grades
+2023,1344,Berkshire Gas Company,0,9,0,64,73
+2023,40196,Eversource Gas of Massachusetts,0,41,24,1587,1652
+2023,2652,NSTAR Gas Company,0,41,62,1176,1279
+2023,7330,Holyoke Gas & Electric Department,0,0,0,0,0
+2023,31770,Liberty Utilities (New England Natural Gas Company),0,10,0,248,258
+2023,12444,Middleborough Gas & Electric Department,0,0,0,0,0
+2023,1640,Boston Gas Company and Colonial Gas Company (National Grid),37,485,463,6363,7348
+2023,5200,Fitchburg Gas and Electric Light Company (Unitil),0,0,0,0,0
+2023,22035,Wakefield Municipal Gas & Electric Light Department,0,1,1,34,36
+2023,22511,Westfield Gas & Electric Light Department,0,6,0,0,6
+2024,1344,Berkshire Gas Company,0,3,1,15,19
+2024,40196,Eversource Gas of Massachusetts,0,57,28,1342,1427
+2024,2652,NSTAR Gas Company,0,44,43,1038,1125
+2024,7330,Holyoke Gas & Electric Department,0,0,0,0,0
+2024,31770,Liberty Utilities (New England Natural Gas Company),0,4,0,242,246
+2024,12444,Middleborough Gas & Electric Department,0,0,0,0,0
+2024,1640,Boston Gas Company and Colonial Gas Company (National Grid),40,455,449,5298,6242
+2024,5200,Fitchburg Gas and Electric Light Company (Unitil),0,0,0,0,0
+2024,22035,Wakefield Municipal Gas & Electric Light Department,0,0,0,13,13
+2024,22511,Westfield Gas & Electric Light Department,0,3,0,2,5

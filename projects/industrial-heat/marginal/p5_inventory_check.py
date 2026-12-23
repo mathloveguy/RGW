@@ -198,6 +198,10 @@ STUDY_INVENTORY: list[tuple[str, str | None, str, tuple[str, ...], str, str, tup
      "Ontario IESO, October and November 2026",
      "Daily replanning retains 99.70% of hindsight savings over 55 days",
      ("99.70%", "5,838.51", "55 days", "1.06242")),
+    ("ontario/DEMAND.md", "ontario/demand.py", "Monthly peak", ("CAD",),
+     "Ontario IESO and Hydro Ottawa, October and November 2026",
+     "October energy-only control loses CAD 319, a 500 kW cap saves CAD 780",
+     ("−318.82", "780.45", "7.6543", "358.35 kW")),
 ]
 
 IN_FLIGHT: tuple[tuple[str, str, str], ...] = ()

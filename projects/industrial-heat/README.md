@@ -72,7 +72,7 @@ Run `python3 projects/industrial-heat/uk_dispatch.py DIR --fetch` (or omit `--fe
 
 ## Ontario after market renewal
 
-**[P-ON · October and November 2026](marginal/ontario/README.md).** Across 55 days with final settlement adjustments, a once-daily schedule using only day-ahead prices saved CAD 5,838.51 in the model, 99.70% of the savings with full price knowledge. Requiring an empty tank every midnight cost CAD 399.52. Electricity use rose 2.42% and the two timing estimates disagree on emissions. Test winter demand charges and a metered heat profile next.
+**[P-ON · October and November 2026](marginal/ontario/README.md).** Across 55 days with final settlement adjustments, a once-daily schedule using only day-ahead prices saved CAD 5,838.51 in the model, 99.70% of the savings with full price knowledge. Requiring an empty tank every midnight cost CAD 399.52. Electricity use rose 2.42% and the two timing estimates disagree on emissions. With [a monthly demand charge and Global Adjustment](marginal/ontario/DEMAND.md), the October schedule loses CAD 319. A 500 kW cap saves CAD 780. Test a winter meter trace next.
 
 ## Marginal rates across US regions
 

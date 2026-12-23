@@ -24,7 +24,7 @@ Positive means less electricity. Each placebo shown is the largest false saving 
 
 ## Is demand response being used?
 
-[Nine large US utilities](DEMAND_RESPONSE.md) reported no use at their yearly peak from 2019 to 2025. They had 4.9 GW enrolled and spent $394 million on it in 2025. Florida accounts for $252 million, and its regulator says the state would have enough reserve without these programs. Calling the programs more often would save little fuel, so their value depends on avoiding new plants or batteries. The note lists the questions a regulator can ask.
+[The seven-year survey check](DEMAND_RESPONSE.md) found 35 zeros and 35 missing peak totals at nine utilities. None had seven complete years of zeros. Duke Florida reported zero at its 2025 peak and 53 residential control events. [Florida's plans](florida-capacity/) need more than half the credited response in 10 of 60 seasonal cases to maintain 20% reserves. At Tampa Electric, compare measured winter delivery and forecast revisions with the 4,905 MW firm limit in winter 2033–34.
 
 ## Reproduce
 

@@ -480,7 +480,7 @@ Extending the 6-grid foundation above (`README.md`, [`ERCOT.md`](ERCOT.md), [`DE
 
 ## Ontario after the 2025 market change
 
-[P-ON](ontario/README.md) tests a daily rolling schedule with 55 days of final 2026 settlement adjustments. It retained 99.70% of the savings with all hourly prices known. The model used 2.42% more electricity, requiring displaced power to be 6.24% more carbon-intensive than charging power to break even. Every hourly gas total carried a telemetry flag. The [inventory checker](p5_inventory_check.py) includes the original 32 documents, six Milestone 2 additions and this follow-up, covering 26 market groups and 14 currencies. It checks report contents and links. Run the individual studies to verify calculations.
+[P-ON](ontario/README.md) tests a daily rolling schedule with 55 days of final 2026 settlement adjustments. It retained 99.70% of the savings with all hourly prices known. The model used 2.42% more electricity, requiring displaced power to be 6.24% more carbon-intensive than charging power to break even. Every hourly gas total carried a telemetry flag. The [inventory checker](p5_inventory_check.py) includes the original 32 documents, six Milestone 2 additions and two Ontario follow-ups, including [monthly demand costs](ontario/DEMAND.md), covering 26 market groups and 14 currencies. It checks report contents and links. Run the individual studies to verify calculations.
 
 ## What would change the answer
 

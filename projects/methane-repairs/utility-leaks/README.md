@@ -1,28 +1,36 @@
-# How many known gas leaks are waiting for repair?
+# What does a federal gas leak count measure?
 
-22 December 2026. AI check of public records, without independent review.
+**Do not rank utilities by their federal backlog.** The US figure of 108,776 at year-end 2025 counts leaks reported as scheduled for repair. For the same 11 New York companies, the state lists 3,225 across all grades and federal filings give 38. Six federal values equal the higher-hazard count alone, four equal all grades and one is zero on both measures.
 
-**Nobody can tell from the federal count.** US gas utilities reported 108,776 known leaks waiting for repair at the end of 2025. Utilities in at least two states leave out nearly all of their lowest-grade leaks, even though the federal instructions include them. Ranking utilities by this number would punish the ones that report fully.
+| Year-end | State all grades | State excluding Grade or Type 3 | Federal, same operators | Federal, other operators in state |
+|---|---:|---:|---:|---:|
+| [Massachusetts 2023](ma/COMPARISON.md) | 10,652 | 630 | 643 | 0 |
+| Massachusetts 2024 | 9,077 | 606 | 611 | 0 |
+| [New York 2023](ny/) | 6,151 | 33 | 58 | 6 |
+| New York 2024 | 3,764 | 28 | 48 | 24 |
+| New York 2025 | 3,225 | 21 | 38 | 45 |
 
-| Year-end | All known leaks, state report | Without the lowest grade, state report | Federal form |
-|---|---:|---:|---:|
-| Massachusetts 2023 | 10,652 | 630 | 643 |
-| Massachusetts 2024 | 9,077 | 606 | 611 |
-| New York 2023 | 6,149 | 30 | 64 |
-| New York 2024 | 3,765 | 28 | 72 |
-| National Grid on Long Island 2025 | 1,716 | 2 | 2 |
+Matching 21 utilities gives a 2024 difference of **12,182** (8,466 + 3,716). This supersedes 12,159, which included 24 federal counts from outside the New York panel and used a state total one higher. The difference measures reporting scope. Adding it to a national count of scheduled repairs would mix definitions.
 
-Leaks are graded by hazard. The lowest grade (Grade 3 or Type 3) is judged not hazardous, but it still releases methane. In Massachusetts the federal number nearly equals the more urgent grades alone. It omits about 93% of the known leaks. The same holds for a single company. National Grid's [Long Island utility](https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B40FEDF9D-0000-C015-B937-14FF766BD99F%7D&DocTitle=Gas+Safety+Annual+Report+CY+2025) told the state it had 1,716 leaks at the end of 2025, two of them "workable". Its federal form says two. Across its three New York utilities the counts are 3,030 and 10.
+[PHMSA's instructions, Part C, p. 6](https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-01/Current_2024_GD_Annual_Instructions_PHMSA%20F%207100.1-1%20(rev%206-2023)%20CY%202024%20and%20Beyond.pdf#page=6) say “being monitored and scheduled for repair” and include temporary repairs awaiting permanent work. That wording does not explicitly include every monitored leak without a deadline. New York's Type 3 has no fixed repair deadline. The repeated matches suggest different coverage, but do not prove an error or explain any company's choice.
 
-The 12,159 leaks missing from these two states in 2024 would raise the US total by 11%. The two states have only 5% of the country's gas main miles, so the full gap may be larger. Pacific Gas & Electric, with 45,000 miles of main, reported zero for 2023–25. Yet it repaired [1,042 below-ground Grade 3 leaks in 2024](https://www.pge.com/assets/pge/docs/about/pge-systems/2025-gas-safety-plan.pdf) under a program that [carries others over from year to year](https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/safety-policy-division/reports/2025-ngla-joint-report_122225.pdf). We could not find a comparable year-end count for California.
+## A third check at Pacific Gas & Electric
 
-**Why the reports differ.** The form asks for known leaks "scheduled for repair". Texas requires [repair of Grade 3 leaks within 36 months](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-8-207), so every known leak there has a deadline. In New York the lowest type [has none](https://dps.ny.gov/nys-pipeline-safety-reports-and-orders). A utility without a deadline can read the question as not covering those leaks. This is our explanation, not a statement from the utilities. [PHMSA's instructions](https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-01/Current_2024_GD_Annual_Instructions_PHMSA%20F%207100.1-1%20(rev%206-2023)%20CY%202024%20and%20Beyond.pdf) ask for leaks "being monitored and scheduled for repair" and describe monitored leaks as non-hazardous.
+PG&E reported zero scheduled distribution leaks to PHMSA in 2023, 2024 and 2025. California's independent safety monitor documented open records even in grades above Grade 3.
+
+| Year-end | Open Grade 2 | Open Grade 3 | Source and scope |
+|---|---:|---:|---|
+| 2023 | 60 + 1,431 = 1,491 | 528 + 8,950 = 9,478 | [Report 8, Fig. 33](https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/safety-policy-division/reports/ism-status-update-report-8.pdf#page=97), distribution above + below ground |
+| 2024 | 37 + 1,336 = 1,373 | 462 + 9,271 = 9,733 | Same figure, excluding transmission |
+| 2025 | 1,786 | 6,480 | [Report 9, Table 49 and footnote 116](https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/safety-policy-division/reports/ism-status-update-report-9_final.pdf#page=157), open records by age and grade |
+
+The 2025 table also includes 1,659 Grade 0 and 29 Grade 1 records, for 9,954 total. PG&E said the Grade 1 work was repaired but still open administratively, including one duplicate. The table lists 744 Grade 2 records older than 180 days. Check which were awaiting a field repair, which were awaiting paperwork and which were within the federal reporting boundary before interpreting the difference. The 2025 table lacks the earlier distribution/transmission split. These figures establish neither a continuous trend nor a count of active releases.
 
 ## Two uses now
 
 **1. Fix the federal question.** The federal pipeline agency (PHMSA) is revising this form. Its [12 November notice](https://www.federalregister.gov/documents/2026/11/12/2026-23022/pipeline-safety-information-collection-activities) took comments until 14 December, so that window has closed. The change would drop the section on unaccounted-for gas. PHMSA can still clarify the instructions before utilities file their 2026 reports. State regulators can also ask their utilities to correct past reports. Suggested question:
 
-> Should the count of known leaks at year-end include Grade 3 leaks that have no repair deadline? Massachusetts and New York utilities appear to leave them out. In Massachusetts the 2024 federal total was 611, against 9,077 in the state's own report. Could the form ask for all known leaks by grade?
+> Should the count of known leaks at year-end include Grade 3 leaks that have no repair deadline? Some utilities’ counts match higher grades alone, while others match all grades. In Massachusetts the 2024 federal total was 611, against 9,077 in the state's own report. Could the form ask for all known leaks by grade?
 
 **2. Ask Memphis about its backlog.** A utility's own history is a fairer comparison than a national ranking. Memphis Light, Gas & Water had 4,751 leaks waiting at the end of 2025, about one per mile of main. That is the highest rate among the 20 systems with at least 1,000 waiting. Its repairs fell further than any of theirs:
 
@@ -38,21 +46,32 @@ The City Council approved [three years of gas rate increases](https://www.yahoo.
 
 > How many of the 4,751 leaks are in each grade, and how old are they? Why did yearly repairs fall from 6,028 in 2018 to 1,236 in 2025? How much of the new gas revenue will go to leak repair, and by when will the backlog be cleared?
 
-Nearly the whole fall is in equipment leaks, mostly on service lines. Memphis may have found fewer, repaired fewer or changed how it counts them. The filings do not say which.
+**Start with service-line equipment in 2021–23.** [Memphis filings](memphis.csv) show the decline even across three-year windows. Part C includes leaks eliminated by replacement as well as repairs.
+
+| Memphis, sum of three reports | 2018–20 | 2023–25 |
+|---|---:|---:|
+| Equipment on services, all | 12,308 | 1,414 |
+| Of these, hazardous | 6,048 | 692 |
+| All other hazardous, mains and services | 1,503 | 1,650 |
+| Excavation on services, all | 567 | 879 |
+
+The service count stayed near 312,000. Using the sum of Part B3 year-end counts, hazardous equipment cases on services fell from 6.47 to 0.73 per thousand service-years. Using counts by installation decade gives 6.46 and 0.73. The two inventories differ slightly. Neither supports a shrinking network as the main explanation.
+
+[Part C instructions, p. 6](https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2023-12/Current_2024_GD_Annual_Instructions_PHMSA%20F%207100.1-1%20%28rev%206-2023%29%20CY%202024.pdf#page=6) exclude some minor nonhazardous fixes. Changing only that exclusion could not explain the hazardous series if grading stayed constant. Check changes in meter surveys, grading and work-order coding against discoveries and closures in 2021–23. These annual flows do not identify the grades or causes of the year-end backlog.
 
 Summit Utilities in Arkansas shows a similar pattern on a larger scale. Its backlog grew from 3,419 in 2010 to 10,793 in 2025, while yearly repairs fell from a peak of 8,110 in 2017 to 5,133. Atmos Mid-Tex in Texas has the largest backlog, 22,996, but it also tripled its yearly repairs from 2016–18 to 2025. That fits a utility that is finding more leaks.
 
-## Limits
-
-- Leak counts are not emissions. A few large leaks release much of the gas. We make no methane estimate.
-- Massachusetts and New York are the only full comparisons. Other states may report fully.
-- The state totals, the form's instructions and the PHMSA notice were read in search results that quote the documents, because those sites are blocked here. Check the [Massachusetts 2024](https://malegislature.gov/Bills/194/SD3561.pdf) and [2023](https://malegislature.gov/Bills/194/SD10.pdf) reports and [New York's 2024 report](https://dps.ny.gov/nys-pipeline-safety-reports-and-orders) (Case 25-G-0147) before quoting them.
-- New York's report covers the main gas companies. The federal total includes small ones.
-- The problem was partly known. PHMSA [noted in 2023](https://www.federalregister.gov/documents/2023/05/18/2023-09918/pipeline-safety-gas-pipeline-leak-detection-and-repair) that the reports omit leaks not scheduled for repair. We found no earlier side-by-side count, but searched only briefly.
-- Nothing has been sent to PHMSA, Memphis or anyone else.
-
 ## Reproduce
 
-[utility_leaks.py](utility_leaks.py) reads four tables of PHMSA annual reports published by PUDL. National totals match PHMSA's own files for every year from 2010 to 2025. [leaks.csv](leaks.csv) has yearly figures for the 20 systems with the largest backlogs and the main Massachusetts and New York utilities.
+Run `python3 match.py` here. The [checker](match.py) joins the [Massachusetts](ma/state.csv) and [New York](ny/state.csv) transcriptions to [PHMSA](phmsa.csv) by operating state, year and operator ID. Inspect the source appendices linked in the two state notes to check the transcription and mapping. It rejects duplicate keys and incomplete panels and compares all overlapping counts with the earlier [short extract](leaks.csv).
 
-**Next:** open the two state reports and compare the remaining companies with their federal filings. Then add another state that publishes its backlog, and look for Memphis's explanation in its board papers.
+Rebuild from the [archived original PHMSA distribution files, v34](https://zenodo.org/records/24244208/files/phmsagas_gas_distribution_2010_present.zip?download=1), dated 2 November 2026. Use `STOP` for operating state, `REPORT_NUMBER` for the filing and `KNOWN_LEAKS` for Part C. The script pins the archive digest. The 127 filing IDs and counts also matched PUDL's distribution tables on 23 December. The [national script](utility_leaks.py) separately uses four PUDL tables for repair history and miles.
+
+~~~sh
+python3 match.py --extract phmsagas_gas_distribution_2010_present.zip > rebuilt.csv
+cmp rebuilt.csv phmsa.csv
+python3 memphis.py phmsagas_gas_distribution_2010_present.zip | cmp - memphis.csv
+python3 match.py
+~~~
+
+AI check, 23 December 2026. No independent expert review or external contact. Next reconcile PG&E's open Grade 2 status with the federal field and check Memphis board papers for changes in service equipment surveys and coding in 2021–23.

@@ -4,7 +4,7 @@
 
 **Preventing releases.** [Two proposed holes at Maules Creek and a federal review](open-cut-coal/) give a chance to preserve gas predictions before results arrive. Check whether later measurements change mitigation before extraction. At [Hunter Valley](open-cut-coal/HVO.md), test the coverage of pre-drainage before crediting it across the mine. Ask for annual gas balances and the net methane destroyed in each zone. About 35% of the indicated target pool falls in the first three years of the assessment.
 
-**Leaks known but not repaired.** US gas utilities reported 108,776 [leaks waiting for repair](utility-leaks/) at the end of 2025. The count leaves out about 93% of known leaks in Massachusetts and 98% in New York. Use it to follow one utility over time, not to rank utilities.
+**Gas distribution leaks.** The same 11 New York utilities reported [3,225 leaks across all grades and 38 scheduled federally](utility-leaks/) at the end of 2025. Six federal entries match only the potentially hazardous count and four match only the all-grade count. Before ranking backlogs, separate pending field repairs from administrative closeout, particularly at PG&E.
 
 ## What to retain when a site reports a repair
 
