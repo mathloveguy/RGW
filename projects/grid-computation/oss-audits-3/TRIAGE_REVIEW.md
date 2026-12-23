@@ -4,7 +4,7 @@
 
 **Start with PUDL and silicone.** Both problems are visible without any synthetic benchmark: PUDL's in its own published tables, silicone's in a fresh `pip install`. Of the 37 findings, 26 are ready for human review, three need their claim rewritten, seven are too narrow to lead with, and one is withdrawn because someone else reported it on 21 December. Where this page and the pack disagree, use this page. Nothing has been submitted.
 
-**Released software.** A separate session on 21 December reproduced 35 of the 37 on the current PyPI releases ([Top 25](TOP25_RELEASE_CHECK.md), [batch 4](../oss-audits-4/RELEASE_CHECK.md)). PP-09 is already fixed in pandapower 3.5.6, and OGE-01 has no release. The fixes also work on copies of the releases, some after small edits. Whether a finding reproduces does not settle whether it is worth reporting, so the decisions below stand.
+**Released software.** A separate session on 21 December reproduced 35 of the 37 on the current PyPI releases ([Top 25](TOP25_RELEASE_CHECK.md), [batch 4](../oss-audits-4/RELEASE_CHECK.md)). PP-09 is already fixed in pandapower 3.5.6, and OGE-01 has no release. The fixes also work on copies of the releases, some after small edits. Two packages have released since, tespy 0.12.4 and pandapipes 0.19.0, and [neither fixes its finding](TOP25_RELEASE_CHECK.md). Whether a finding reproduces does not settle whether it is worth reporting, so the decisions below stand.
 
 ## Report first
 
