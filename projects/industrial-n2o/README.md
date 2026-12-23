@@ -25,6 +25,16 @@
 
 **It is one case.** At Geismar, Louisiana, credits also stopped, after 2012. Emissions rose for two years, then fell below the credited level in 2016–2017. They jumped 83% in 2023, which deserves a question.
 
+## Landfills behaved differently
+
+We ran the same check on landfills that burned or used methane for credits. We found 45 cases where credits stopped for at least four years. **Reported methane did not rise more there than elsewhere.** It rose 5% at the median site, against 11% at landfills that kept earning credits. The difference is −7%, with a 95% range of −18% to +8%.
+
+So gas collection generally seems to have continued without credits. Landfills can sell the gas, and some must collect it by law. A nitric acid plant earns nothing from destroying N₂O. That may be why the outcome differed, but one plant cannot prove it.
+
+This also raises a doubt about the landfill credits: some may have paid for collection that would have happened anyway. [CarbonPlan](https://carbonplan.org/research/icvcm-landfill-additionality) made that point in 2024 about several of the 14 projects it studied. The [Climate Action Reserve](https://climateactionreserve.org/wp-content/uploads/2024/10/CarbonPlan-US-landfill-study-response-09243.pdf) disagrees.
+
+**Limit:** landfills mostly calculate their methane instead of measuring it. Satellites have found [far more at some sites](https://arxiv.org/html/2408.10957v1). A leakier system could therefore go unreported.
+
 ## One-day tests may miss more than half
 
 Dyno Nobel's plant in the town of Louisiana, Missouri reported 1,255 tonnes of N₂O for 2021 and 2,942 for 2022. The company [says](https://www.dynonobel.com.au/globalassets/corporate-shared-assets/sustainability/reports/sustainability-reports/2021-sustainability-report/13677_ipl_climate-report-2021_v25_fa_interactive.pdf) its older figures came from a single day of stack testing, which it replaced with continuous monitoring in 2021. It then restated earlier years. The higher figure looks right: credits for 2025 alone claim cuts of about 2,100 tonnes, more than the plant used to report in total.
@@ -59,8 +69,11 @@ A [2026 study](https://www.tandfonline.com/doi/full/10.1080/14693062.2026.266299
 
 [`n2o_credits.py`](n2o_credits.py) combines two public sources. Emissions are what companies reported to EPA for 2011–2023, taken from EPA's [StEWI](https://github.com/USEPA/standardizedinventories) files. Credits come from CarbonPlan's [OffsetsDB](https://carbonplan.org/research/offsets-db), a copy of the public registries dated June 2026. We matched projects to plants by name and place. N₂O counts as 265 times CO₂. The results by plant and year are in [n2o_plants.csv](n2o_plants.csv).
 
+[`landfill_credits.py`](landfill_credits.py) runs the landfill comparison, using [68 landfills](landfill_matches.csv) matched by name and checked by eye. It compares each stop with 12–29 landfills credited throughout. The range ignores that many stops share the same comparison group, so the true uncertainty is somewhat wider.
+
 EPA figures cover whole sites, while credits cover single units. Company and registry documents were read only as search results, because those sites are blocked here.
 
 ```bash
 python n2o_credits.py CACHE_DIR n2o_plants.csv
+python landfill_credits.py CACHE_DIR
 ```
