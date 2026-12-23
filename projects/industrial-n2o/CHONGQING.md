@@ -14,6 +14,7 @@
 | Avoid buying allowances | None are needed. Allowances rise with emissions. |
 | Gain more under a different formula | A surplus or shortfall counts only up to 100,000 tonnes of CO₂e a company. At the [2025 average price](https://icapcarbonaction.com/en/ets/china-chongqing-pilot-ets) of 35.86 yuan, that is 3.6 million yuan a year. The first treatment unit cost over 30 million. |
 | Sell carbon credits | The Climate Action Reserve [does not allow them](https://www.climateactionreserve.org/wp-content/uploads/2024/12/ENG_China_Adipic_Acid_Production_V1.0_12.6.2024.pdf) for emissions covered by a carbon market, unless that market clearly approves. It says Chongqing's market covers N₂O, "likely at control rates below" 90%. The allowance formula requires no control at all. |
+| Sell national voluntary credits | China's [2025 N₂O plan](https://www.mee.gov.cn/ywdt/zbft/202508/t20250830_1126406.shtml) wants to use them. We found no approved or draft method for adipic acid, including in reports on the 11 drafts opened in [October 2026](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202610/t20261016_1183138.html). |
 
 **The market may once have worked.** Chongqing's press [reported](http://www.cq.gov.cn/ywdt/jrcq/202406/t20240619_13304883_app.html) that Huafeng was short by over a million allowances in both 2018 and 2019 and spent more than 10 million yuan to comply. It started its first N₂O unit in 2019 and had a surplus for 2020. A [notice for 2021 and 2022](https://sthjj.cq.gov.cn/zwgk_249/zfxxgkml/zcwj/qtwj/202311/t20231121_12586841_wap.html) then gave non-CO₂ gases allowances equal to emissions. One plant cannot prove that the shortage caused the cut.
 
@@ -33,7 +34,7 @@ The satellite figures fit little or no treatment on those two days, although the
 ## What to ask
 
 1. **Chongqing's environment bureau:** What was Huafeng's verified N₂O in 2023, 2024 and 2025, and how much output was treated? Will the 2026 plan stop matching N₂O allowances to emissions? The last draft was open for comment from 15 June to 14 July 2026, so the next chance may be mid-2027.
-2. **China's environment ministry:** Chemical plants are [expected](https://finance.sina.com.cn/esg/2026-02-07/doc-inhkznnv3789907.shtml) to join the national market in 2027. Will it cover their N₂O? If Huafeng moves and N₂O is left out, no carbon market would count it.
+2. **China's environment ministry:** Chemical plants are [expected](https://finance.sina.com.cn/esg/2026-02-07/doc-inhkznnv3789907.shtml) to join the national market in 2027. Will it cover their N₂O? When will voluntary credits have a method for it, and could plants in Chongqing's market use them? If Huafeng moves and N₂O is left out, no carbon market would count it.
 3. **Climate Action Reserve:** Will it correct its assumption that Chongqing's market requires some N₂O control?
 4. **Huafeng:** On which dates will the remaining output be treated?
 
@@ -43,6 +44,6 @@ The satellite figures fit little or no treatment on those two days, although the
 
 - **Read in full:** the 2023, 2024 and 2025 plans with their method annexes, as copied by a Chinese carbon news site. Chongqing's own site did not load. The 2023 list names the plant; its place on the 2025 list was read only in search results.
 - **Also read directly:** the satellite paper, the market profile by the International Carbon Action Partnership, and the registry's rule. The profile lists N₂O as covered and does not mention how its allowances are set.
-- **Read only in search results:** the 2021–2022 notice, the press report, Huafeng's own figures, the comment dates and the national market's timing.
+- **Read only in search results:** the 2021–2022 notice, the press report, Huafeng's own figures, the comment dates, the national market's timing, the 2025 N₂O plan and the October 2026 drafts. We did not see the full list of drafts.
 - **Calculated:** [`chongqing.py`](chongqing.py). Untreated N₂O uses 220–291 kg per tonne of product, from the three credited Chinese plants. Huafeng's own figures give 257. CO₂ equivalents use 273.
 - **Unknown:** the plant's reported N₂O, whether the market counts it in full, and why the city chose this formula. The city's published explanation, read in search results, says it applies no reduction pressure yet to gases without mandatory national control.

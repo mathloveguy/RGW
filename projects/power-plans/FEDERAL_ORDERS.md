@@ -28,7 +28,7 @@ Orders for these plants end between 12 February and 24 March 2027. The Departmen
 
 > Before renewing, publish each unit's working capacity, its outage status and its output in the 100 highest-demand hours of the last order. For a unit that cannot run, what will the repair cost, when will it finish, and what else could that money buy for the same winter?
 
-States and other parties to an order have 30 days to [ask for rehearing](https://www.law.cornell.edu/uscode/text/16/825l). For the orders of 18 December covering Schahfer, Culley, Craig and Sherburne County, that is about 17 January 2027. Nothing has been sent.
+States and other parties to an order have 30 days to [ask for rehearing](https://www.law.cornell.edu/uscode/text/16/825l). For the orders of 18 December covering Schahfer, Culley, Craig and Sherburne County, the 30th day is Sunday, 17 January 2027. We found no rule that extends it, so Friday, 15 January is the safe date. Nothing has been sent.
 
 ## What explains the idle units
 
