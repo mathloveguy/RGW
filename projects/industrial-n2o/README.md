@@ -4,7 +4,7 @@
 
 **At one Oklahoma plant, they did not.** The Verdigris fertilizer complex cut nitrous oxide (N₂O) from a nitric acid plant under a carbon credit project from 2008. The last credits cover 2013. Its reported N₂O then averaged 36% more in 2014–2023 than in 2011–2012. In October 2025 the owner, CF Industries, finished a new project to cut N₂O at what appears to be the same unit, and is selling carbon credits again.
 
-**This matters because large US cuts in factory N₂O now rest on credits.** No federal rule requires nitric acid plants to cut it, [according to the Climate Action Reserve](https://climateactionreserve.org/wp-content/uploads/2025/04/Nitric-Acid-Protocol-Public-Comment-Draft_V3.0.pdf), which issues most of the credits. In 2023, US nitric and adipic acid plants reported 9.5 million tonnes of CO₂-equivalent. Credits were issued for another 6.7 million tonnes of cuts, 5.0 million of them at one Florida plant that makes nylon ingredients. If those cuts were real and stopped, emissions would be about 70% higher. [That Florida plant's credits](ADIPIC_BASELINE.md) raise a separate question: fewer than half would have been issued had its baseline matched what it achieved in 2015.
+**This matters because large US cuts in factory N₂O now rest on credits.** No federal rule requires nitric acid plants to cut it, [according to the Climate Action Reserve](https://climateactionreserve.org/wp-content/uploads/2025/04/Nitric-Acid-Protocol-Public-Comment-Draft_V3.0.pdf), which issues most of the credits. In 2023, US nitric and adipic acid plants reported 9.5 million tonnes of CO₂-equivalent. Credits were issued for another 6.7 million tonnes of cuts, 5.0 million of them at one Florida plant that makes nylon ingredients. If those cuts were real and stopped, emissions would be about 70% higher. [That Florida plant's credits](ADIPIC_BASELINE.md) raise two separate questions. Only about a third would have been issued had its baseline matched what it achieved in 2015. And it appears to have emitted more than its baseline in one quarter that was left out.
 
 ## Verdigris
 
@@ -21,7 +21,19 @@
 
 **Same plant, same method.** The [first project](https://thereserve2.apx.com/mymodule/reg/prjView.asp?id1=766) was "Terra Verdigris #2", a catalyst placed inside the reactor. CF's [2025 report](https://www.cfindustries.com/globalassets/cf-industries/media/documents/reports/sustainability-reports/2025_cf-industries_cs-report.pdf) names the "Verdigris Nitric Acid 2" plant and expects cuts of over 600,000 tonnes of CO₂e a year. The [project's developer](https://3degreesinc.com/projects/verdigris-nitricacid-project/) also describes catalysts inside the reactor.
 
-**We do not know why the first project ended.** We found no public explanation. Catalysts wear out, so the abatement may have lapsed rather than been removed. Emissions rose by only 40–50% of what the credits had claimed, so some cuts may have continued, or the credits and EPA reports may measure differently.
+**The cuts were already fading before the credits stopped.** The [project's public files](https://thereserve2.apx.com/mymodule/reg/TabDocuments.asp?r=111&ad=Prpt&act=update&type=PRO&aProj=pub&tablename=doc&id1=766) give the N₂O left in the exhaust for each production run. Without the catalyst it was 3,147 mg per cubic metre.
+
+| Run | N₂O left, mg per cubic metre | Destroyed |
+|---|---:|---:|
+| January–June 2012 | 516 | 84% |
+| June–October 2012 | 827 | 74% |
+| October 2012–January 2013 | 863 | 73% |
+| February–June 2013 | 1,023 | 67% |
+| June–August 2013 | 1,171 | 63% |
+
+This suggests that the catalyst was wearing out and was not renewed. In 2015 the owner asked for two years without credits, to postpone verification. The rules still required proof that emissions stayed below the baseline. We found no later verification, and the project is marked completed, although it could have earned credits until October 2018. The files do not say why.
+
+Site emissions rose by only 40–50% of what the credits had claimed. So some cuts may have continued, or the credits and EPA reports may measure differently.
 
 **The same thing happened abroad.** When the price of UN carbon credits collapsed, nitric acid projects elsewhere were [put on hold](https://www.nitricacidaction.org/wp-content/uploads/2021/08/NACAG_FAQs_EN_2021.pdf), and [many operators removed the equipment](https://www.carbon-mechanisms.de/fileadmin/media/dokumente/Publikationen/CMR/CMR_2020_3_Scaling_Up.pdf), according to an international group that funds N₂O controls. In China, adipic acid plants that had cut nearly all their N₂O for UN credits [lost the incentive to continue](https://arxiv.org/abs/2610.07542) after the EU stopped accepting those credits. What we add is a US case that shows up in the plant's own emissions reports.
 
@@ -78,7 +90,7 @@ A [2026 study](https://www.tandfonline.com/doi/full/10.1080/14693062.2026.266299
 
 [`landfill_credits.py`](landfill_credits.py) runs the landfill comparison, using [68 landfills](landfill_matches.csv) matched by name and checked by eye. It compares each stop with 12–29 landfills credited throughout. The range ignores that many stops share the same comparison group, so the true uncertainty is somewhat wider.
 
-EPA figures cover whole sites, while credits cover single units. Company and registry documents were read only as search results, because those sites are blocked here.
+EPA figures cover whole sites, while credits cover single units. We read the registry files for the first Verdigris project and for Ascend. Company documents and the files of the new Verdigris project were read only as search results.
 
 ```bash
 python n2o_credits.py CACHE_DIR n2o_plants.csv
