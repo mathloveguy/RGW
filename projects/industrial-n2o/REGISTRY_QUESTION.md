@@ -14,7 +14,7 @@ Public figures suggest that emissions may have been above the baseline:
 
 - The plant reported 22,741 tonnes of N₂O to EPA for 2021 (adipic acid production).
 - The three verified periods in 2021 account for about 10,139 tonnes (3,021,476 tonnes of CO₂e at a factor of 298).
-- That leaves about 12,600 tonnes for July–September and 1–19 January. I estimate that July–September was about 1.3 million tonnes of CO₂e above the baseline, with a range of 0.9 to 2.0 million.
+- That leaves about 12,600 tonnes for July–September and 1–19 January. I estimate that July–September was about 1.3 million tonnes of CO₂e above the baseline, with a range of 0.8 to 1.9 million.
 
 EPA and project figures may be measured differently, so I may be missing something. Could you tell me:
 

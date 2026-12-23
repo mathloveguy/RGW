@@ -4,7 +4,7 @@
 
 **At one Oklahoma plant, they did not.** The Verdigris fertilizer complex cut nitrous oxide (N₂O) from a nitric acid plant under a carbon credit project from 2008. The last credits cover 2013. Its reported N₂O then averaged 36% more in 2014–2023 than in 2011–2012. In October 2025 the owner, CF Industries, finished a new project to cut N₂O at what appears to be the same unit, and is selling carbon credits again.
 
-**This matters because large US cuts in factory N₂O now rest on credits.** No federal rule requires nitric acid plants to cut it, [according to the Climate Action Reserve](https://climateactionreserve.org/wp-content/uploads/2025/04/Nitric-Acid-Protocol-Public-Comment-Draft_V3.0.pdf), which issues most of the credits. In 2023, US nitric and adipic acid plants reported 9.5 million tonnes of CO₂-equivalent. Credits were issued for another 6.7 million tonnes of cuts, 5.0 million of them at one Florida plant that makes nylon ingredients. If those cuts were real and stopped, emissions would be about 70% higher. [That Florida plant's credits](ADIPIC_BASELINE.md) raise two separate questions. Only about a third would have been issued had its baseline matched what it achieved in 2015. And it appears to have emitted more than its baseline in one quarter that was left out.
+**This matters because large US cuts in factory N₂O now rest on credits.** No federal rule requires nitric acid plants to cut it, [according to the Climate Action Reserve](https://climateactionreserve.org/wp-content/uploads/2025/04/Nitric-Acid-Protocol-Public-Comment-Draft_V3.0.pdf), which issues most of the credits. In 2023, US nitric and adipic acid plants reported 9.5 million tonnes of CO₂-equivalent. Credits were issued for another 6.7 million tonnes of cuts, 5.0 million of them at one Florida plant that makes nylon ingredients. If those cuts were real and stopped, emissions would be about 70% higher. [That Florida plant's credits](ADIPIC_BASELINE.md) raise two separate questions. Only 33–39% would have been issued had its baseline matched what it achieved in 2015. And it appears to have emitted more than its baseline in one quarter that was left out.
 
 ## Verdigris
 
@@ -31,13 +31,22 @@
 | February–June 2013 | 1,023 | 67% |
 | June–August 2013 | 1,171 | 63% |
 
-This suggests that the catalyst was wearing out and was not renewed. In 2015 the owner asked for two years without credits, to postpone verification. The rules still required proof that emissions stayed below the baseline. We found no later verification, and the project is marked completed, although it could have earned credits until October 2018. The files do not say why.
+This suggests that the catalyst was wearing out and was not renewed ([two other plants](#credits-alone-do-not-keep-the-rate-up) show similar declines). In 2015 the owner asked for two years without credits, to postpone verification. The rules still required proof that emissions stayed below the baseline. We found no later verification, and the project is marked completed, although it could have earned credits until October 2018. The files do not say why.
 
 Site emissions rose by only 40–50% of what the credits had claimed. So some cuts may have continued, or the credits and EPA reports may measure differently.
 
 **The same thing happened abroad.** When the price of UN carbon credits collapsed, nitric acid projects elsewhere were [put on hold](https://www.nitricacidaction.org/wp-content/uploads/2021/08/NACAG_FAQs_EN_2021.pdf), and [many operators removed the equipment](https://www.carbon-mechanisms.de/fileadmin/media/dokumente/Publikationen/CMR/CMR_2020_3_Scaling_Up.pdf), according to an international group that funds N₂O controls. In China, adipic acid plants that had cut nearly all their N₂O for UN credits [lost the incentive to continue](https://arxiv.org/abs/2610.07542) after the EU stopped accepting those credits. What we add is a US case that shows up in the plant's own emissions reports.
 
 **In the US it is one case.** At Geismar, Louisiana, credits also stopped, after 2012. Emissions rose for two years, then fell below the credited level in 2016–2017. They jumped 83% in 2023, which deserves a question.
+
+## Credits alone do not keep the rate up
+
+Two similar plants kept earning credits. Their files suggest that much depends on renewing the catalyst.
+
+- **Yazoo City, Mississippi.** Destruction fell from 73% in 2012 to 43% in the winter of 2016–2017. It was 54% in the run before a catalyst change in October 2022 and 78% in the run after it. In 2024–2025 it was 61–71%.
+- **El Dorado Nitrogen, Baytown, Texas.** Destruction was 74–89% in most runs from 2010 to 2024, but fell to 60% in the second half of 2020 before returning to 81%. After a second catalyst unit was added in November 2024, it reached 97% and then 99%.
+
+So a credit contract, or a permit, should say when the catalyst must be replaced or set a minimum destruction rate. Credits alone did not keep the rate up at either plant. The figures are in [`report_check.py`](report_check.py). Some reports give only the credits, so runs are missing: 2017–2022 at Yazoo City and 2016–2019 at Baytown.
 
 ## Landfills behaved differently
 
@@ -54,6 +63,8 @@ This also raises a doubt about the landfill credits: some may have paid for coll
 Dyno Nobel's plant in the town of Louisiana, Missouri reported 1,255 tonnes of N₂O for 2021 and 2,942 for 2022. The company [says](https://www.dynonobel.com.au/globalassets/corporate-shared-assets/sustainability/reports/sustainability-reports/2021-sustainability-report/13677_ipl_climate-report-2021_v25_fa_interactive.pdf) its older figures came from a single day of stack testing, which it replaced with continuous monitoring in 2021. It then restated earlier years. The higher figure looks right: credits for 2025 alone claim cuts of about 2,100 tonnes, more than the plant used to report in total.
 
 If other plants without controls still rely on one-day tests, their reports could also be wrong, in either direction. At Coffeyville, Kansas, the older reports and the later credits agree well.
+
+**One figure in the new project's papers needs correcting.** The [third verification report](https://thereserve2.apx.com/mymodule/reg/TabDocuments.asp?r=111&ad=Prpt&act=update&type=PRO&aProj=pub&tablename=doc&id1=2060), for November 2025–July 2026, lists 349.5 and 424.3 mg of N₂O per cubic metre after treatment. Those values give 73,000 tonnes of CO₂e. The credits were calculated from 7,302, a tenth of that. A misplaced decimal point in the report is the likely reason, because the two earlier reports list about 33 mg. If the listed values were right, about 65,700 too many credits were verified. The same calculation matches the reported emissions in four other recent reports. In Dyno Nobel's first report it differs by 1,400 tonnes.
 
 ## Where the remaining N₂O is
 
@@ -72,7 +83,7 @@ A [2026 study](https://www.tandfonline.com/doi/full/10.1080/14693062.2026.266299
 
 ## What to ask
 
-1. **CF Industries and the companies funding the new project:** Will the catalyst be replaced and kept running after the credits end? Can the contract require it?
+1. **CF Industries and the companies funding the new project:** What minimum destruction rate and replacement schedule does the contract require? What happens after the credits end?
 2. **Climate Action Reserve:** When a plant returns with a second project, is the earlier abatement disclosed, and does it affect the baseline?
 3. **State air agencies in Oklahoma, Louisiana, Mississippi and Iowa:** Can operating permits lock in controls once they are installed?
 4. **EPA:** Keep nitric acid plants in the greenhouse gas reporting program. EPA [proposed in 2025](https://www.lexology.com/library/detail.aspx?g=4ec767cf-0752-4421-b3e8-a7c31d8e45b2) to drop most sources, and we found no final decision. Reports for 2025 are now due on 10 March 2027. Without them, a reversal like this one would be invisible.
@@ -88,11 +99,12 @@ A [2026 study](https://www.tandfonline.com/doi/full/10.1080/14693062.2026.266299
 
 [`n2o_credits.py`](n2o_credits.py) combines two public sources. Emissions are what companies reported to EPA for 2011–2023, taken from EPA's [StEWI](https://github.com/USEPA/standardizedinventories) files. Credits come from CarbonPlan's [OffsetsDB](https://carbonplan.org/research/offsets-db), a copy of the public registries dated June 2026. We matched projects to plants by name and place. N₂O counts as 265 times CO₂. The results by plant and year are in [n2o_plants.csv](n2o_plants.csv).
 
-[`landfill_credits.py`](landfill_credits.py) runs the landfill comparison, using [68 landfills](landfill_matches.csv) matched by name and checked by eye. It compares each stop with 12–29 landfills credited throughout. The range ignores that many stops share the same comparison group, so the true uncertainty is somewhat wider.
+[`report_check.py`](report_check.py) recalculates figures from the registry's verification reports, copied by hand. [`landfill_credits.py`](landfill_credits.py) runs the landfill comparison, using [68 landfills](landfill_matches.csv) matched by name and checked by eye. It compares each stop with 12–29 landfills credited throughout. The range ignores that many stops share the same comparison group, so the true uncertainty is somewhat wider.
 
-EPA figures cover whole sites, while credits cover single units. We read the registry files for the first Verdigris project and for Ascend. Company documents and the files of the new Verdigris project were read only as search results.
+EPA figures cover whole sites, while credits cover single units. We read the registry files for the first Verdigris project, Ascend, Yazoo City, El Dorado Nitrogen, Coffeyville and Dyno Nobel. Company documents and the files of the new Verdigris project were read only as search results.
 
 ```bash
 python n2o_credits.py CACHE_DIR n2o_plants.csv
 python landfill_credits.py CACHE_DIR
+python report_check.py
 ```
