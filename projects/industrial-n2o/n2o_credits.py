@@ -77,5 +77,8 @@ print(f"\nVerdigris: N2O {a:.0f} t a year in 2011-12, {b.mean():.0f} in 2014-23 
       f" ammonia-plant CO2 {g.loc[1002275, [2011, 2012]].mean() / 1e3:.0f} and {g.loc[1002275, after].mean() / 1e3:.0f} kt")
 never = [i for i in v.index if i not in {f for f, p in PROJECTS.values() if p == "V"} and v.loc[i].notna().all()]
 print(f"{len(never)} plants that never had credits: {v.loc[never, [2011, 2012]].sum().mean():.0f} t a year in 2011-12, {v.loc[never, after].sum().mean():.0f} in 2014-23")
+big = [i for i in n2o.loc["V"].index if i not in {f for f, p in PROJECTS.values() if p == "V"} and v.loc[i, [2011, 2012]].mean() >= 400]
+change = (v.loc[big, after].mean(axis=1) / v.loc[big, [2011, 2012]].mean(axis=1) - 1).sort_values()
+print(f"Same change at the {len(big)} never-credited plants above 400 t a year: median {change.median():+.0%}, largest {change.max():+.0%}")
 for f, name in [(1003489, "Geismar"), (1006100, "Louisiana, Missouri"), (1002170, "Coffeyville")]:
     print(name, v.loc[f].round(0).astype(int).to_dict(), "credits", credits.loc[("V", f)].dropna().round(0).astype(int).to_dict())

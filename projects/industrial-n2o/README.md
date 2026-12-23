@@ -16,14 +16,16 @@
 
 - Nine of the ten later years were above both credited years. The exception was 2021.
 - Ammonia output, as shown by its CO₂, did not grow. So more production is not an obvious cause.
-- At 20 nitric acid plants that never had credits, N₂O fell 13% over the same period.
+- A rise this large is unusual. Among 13 plants of at least 400 tonnes a year that never had credits, N₂O fell 11% at the median plant, and the largest rise was 14%.
 - The extra N₂O over those ten years equals about 3.3 million tonnes of CO₂.
 
 **Same plant, same method.** The [first project](https://thereserve2.apx.com/mymodule/reg/prjView.asp?id1=766) was "Terra Verdigris #2", a catalyst placed inside the reactor. CF's [2025 report](https://www.cfindustries.com/globalassets/cf-industries/media/documents/reports/sustainability-reports/2025_cf-industries_cs-report.pdf) names the "Verdigris Nitric Acid 2" plant and expects cuts of over 600,000 tonnes of CO₂e a year. The [project's developer](https://3degreesinc.com/projects/verdigris-nitricacid-project/) also describes catalysts inside the reactor.
 
 **We do not know why the first project ended.** We found no public explanation. Catalysts wear out, so the abatement may have lapsed rather than been removed. Emissions rose by only 40–50% of what the credits had claimed, so some cuts may have continued, or the credits and EPA reports may measure differently.
 
-**It is one case.** At Geismar, Louisiana, credits also stopped, after 2012. Emissions rose for two years, then fell below the credited level in 2016–2017. They jumped 83% in 2023, which deserves a question.
+**The same thing happened abroad.** When the price of UN carbon credits collapsed, nitric acid projects elsewhere were [put on hold](https://www.nitricacidaction.org/wp-content/uploads/2021/08/NACAG_FAQs_EN_2021.pdf), and [many operators removed the equipment](https://www.carbon-mechanisms.de/fileadmin/media/dokumente/Publikationen/CMR/CMR_2020_3_Scaling_Up.pdf), according to an international group that funds N₂O controls. What we add is a US case that shows up in the plant's own emissions reports.
+
+**In the US it is one case.** At Geismar, Louisiana, credits also stopped, after 2012. Emissions rose for two years, then fell below the credited level in 2016–2017. They jumped 83% in 2023, which deserves a question.
 
 ## Landfills behaved differently
 
