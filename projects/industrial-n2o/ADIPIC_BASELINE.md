@@ -25,6 +25,7 @@ The bold row is our estimate. The others come from the verification reports.
 - **How sure we are.** The quarter would only have matched its baseline if the plant had destroyed almost no N₂O in those 19 days. The main doubt is that EPA and registry figures may be measured differently. They agreed within 5% in 2022 and 2023, but we cannot compare them for 2021.
 - **What the rule says.** A project may skip credits for a period. But the next verifier must confirm that emissions stayed below the baseline during it. If that cannot be confirmed, the Reserve decides what to do case by case ([Program Manual, March 2021, section 3.4.6](https://www.climateactionreserve.org/wp-content/uploads/2021/03/Reserve_Offset_Program_Manual_March_2021.pdf)).
 - **What the public file shows.** The Reserve [approved the skipped quarter](https://thereserve2.apx.com/mymodule/reg/TabDocuments.asp?r=111&ad=Prpt&act=update&type=PRO&aProj=pub&tablename=doc&id1=1480) in March 2022. The next verification report, dated 27 April 2022, says only that the new equipment's power use in that quarter was deducted. It does not mention the N₂O check. The verifier's list of findings is not public, so the matter may have been settled there.
+- **How another project was handled.** At a nitric acid plant in East Dubuque, Illinois, the same verification company [wrote in its next report](https://thereserve2.apx.com/mymodule/reg/TabDocuments.asp?r=111&ad=Prpt&act=update&type=PRO&aProj=pub&tablename=doc&id1=1027) that emissions "did not exceed baseline emissions" in the skipped period, when the plant was idle. The Reserve's letters to three nitric acid projects, East Dubuque, Yazoo City and Verdigris, repeat the verifier's duty to check. Its letter to Ascend does not.
 
 ## The baseline
 
@@ -43,7 +44,7 @@ The [US rule](https://climateactionreserve.org/wp-content/uploads/2020/10/Adipic
 
 ## What to ask
 
-1. **Climate Action Reserve:** Did emissions exceed the baseline in July–September 2021, and what was decided? If they did, will credits be cancelled to cover the excess?
+1. **Climate Action Reserve:** Did emissions exceed the baseline in July–September 2021, and what was decided? If they did, will credits be cancelled to cover the excess? A [draft question](REGISTRY_QUESTION.md) is ready but not sent.
 2. **Climate Action Reserve:** Will the US rule publish approved baselines, replace the outlier test, and adopt the 90% floor used in China?
 3. **Companies that bought these credits:** Ask for the approved baseline and the 2021 answer. Buyers of 2021 credits are the most exposed. About 9.5 million credits of all years had been used by June 2026.
 4. **Ascend:** What destruction rate will the plant commit to after the credits end, in January 2031?
