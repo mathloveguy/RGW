@@ -18,6 +18,8 @@ Check for commitments before the [2028 operating budget review](JANUARY.md). Ask
 
 **Coal closings.** All nine US coal units [listed to close by the end of 2026](COAL_DATES.md) will stay available into 2027. Before orders are renewed, ask [whether each unit can run](FEDERAL_ORDERS.md). Four of 11 did not run in January–March 2026. Colorado's [63% output cap on Comanche 2](COMANCHE.md) is close to what the unit already runs. Ask which capacity the cap uses.
 
+**Coal run at a loss.** In 2023–2024 Southern Company, Duke Energy in the Carolinas and TVA [paid $1.76 billion more for coal](COAL_LOSSES.md) than the power was worth at their own reported marginal cost. Ask what coal price they used to run the units and how much coal they were obliged to take.
+
 **Growth check.** Forecasts of 16% or more energy growth in four years [came true 5 times out of 51](LOAD_FORECASTS.md) since 2006. Georgia Power, Arizona Public Service and Idaho Power now forecast 46–62%. Ask for each plan at half that growth.
 
 **Cost check.** Test a plan's prices against [what utilities paid for new wind, solar and batteries](RENEWABLE_COSTS.md). In 2025 wind averaged $2,199 per kW and solar $1,555. Recent four-hour batteries averaged $1,820.
