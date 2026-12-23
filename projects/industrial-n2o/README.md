@@ -33,6 +33,10 @@
 
 This suggests that the catalyst was wearing out and was not renewed ([two other plants](#credits-alone-do-not-keep-the-rate-up) show similar declines). In 2015 the owner asked for two years without credits, to postpone verification. The rules still required proof that emissions stayed below the baseline. We found no later verification, and the project is marked completed, although it could have earned credits until October 2018. The files do not say why.
 
+**Can the same unit start over?** The new project's [developer](https://3degreesinc.com/projects/verdigris-nitricacid-project/) says it is verified under the Climate Action Reserve, has cut emissions by up to 80% since October 2025, and will avoid over 2 million tonnes in five years. It was not on the registry's list of 23 December 2026. The [draft of the registry's current rule](https://climateactionreserve.org/wp-content/uploads/2025/04/Nitric-Acid-Protocol-Public-Comment-Draft_V3.0.pdf#page=14) counts the start date from "the first installation" of a catalyst, and a project must be submitted within 12 months of it. If this is the same unit, the first project already set that date as 21 October 2008. Read strictly, that would rule out a new project. The registry may read it differently.
+
+If the project is accepted, its baseline would be the N₂O measured before the new catalyst goes in. That would give full credit again to a unit whose earlier cut was allowed to fade. The registry should say how it treats such cases and publish the old and new baselines side by side. The old one was 3,147 mg per cubic metre.
+
 Site emissions rose by only 40–50% of what the credits had claimed. So some cuts may have continued, or the credits and EPA reports may measure differently.
 
 **The same thing happened abroad.** When the price of UN carbon credits collapsed, nitric acid projects elsewhere were [put on hold](https://www.nitricacidaction.org/wp-content/uploads/2021/08/NACAG_FAQs_EN_2021.pdf), and [many operators removed the equipment](https://www.carbon-mechanisms.de/fileadmin/media/dokumente/Publikationen/CMR/CMR_2020_3_Scaling_Up.pdf), according to an international group that funds N₂O controls. In China, adipic acid plants that had cut nearly all their N₂O for UN credits [lost the incentive to continue](https://arxiv.org/abs/2610.07542) after the EU stopped accepting those credits. What we add is a US case that shows up in the plant's own emissions reports. Three Chinese plants [now earn credits](CHINA_ADIPIC.md) under a stricter rule. The largest Chinese producer does not, and [its city's carbon market gives it free allowances for all the N₂O it releases](CHONGQING.md).
@@ -72,7 +76,7 @@ If other plants without controls still rely on one-day tests, their reports coul
 |---|---:|---|
 | CF Industries, Donaldsonville, Louisiana | 1.53 | One of four lines treated [by 2020](https://insideclimatenews.org/news/30122020/chemical-plant-nitrous-oxide-climate-warming-emissions/), none found since |
 | CF Industries, Yazoo City, Mississippi | 1.15 | One unit credited since 2009 |
-| CF Industries, Verdigris, Oklahoma | 1.11 | New project, October 2025; not on the Climate Action Reserve's list of 23 December 2026 |
+| CF Industries, Verdigris, Oklahoma | 1.11 | New project, October 2025, under the Climate Action Reserve according to its developer; not on the registry's list of 23 December 2026 |
 | Dyno Nobel, Louisiana, Missouri | 0.76 | New project, January 2025 |
 | Nutrien, Geismar, Louisiana | 0.70 | None found since 2012 |
 | CF Industries, Port Neal, Iowa | 0.53 | None found |
@@ -101,7 +105,7 @@ A [2026 study](https://www.tandfonline.com/doi/full/10.1080/14693062.2026.266299
 
 [`report_check.py`](report_check.py) recalculates figures from the registry's verification reports, copied by hand. [`landfill_credits.py`](landfill_credits.py) runs the landfill comparison, using [68 landfills](landfill_matches.csv) matched by name and checked by eye. It compares each stop with 12–29 landfills credited throughout. The range ignores that many stops share the same comparison group, so the true uncertainty is somewhat wider.
 
-EPA figures cover whole sites, while credits cover single units. We read the registry files for the first Verdigris project, Ascend, Yazoo City, El Dorado Nitrogen, Coffeyville and Dyno Nobel. Company documents and the files of the new Verdigris project were read only as search results.
+EPA figures cover whole sites, while credits cover single units. We read the registry files for the first Verdigris project, Ascend, Yazoo City, El Dorado Nitrogen, Coffeyville and Dyno Nobel. Company documents and the developer's page on the new Verdigris project were read only as search results. We read the April 2025 draft of the registry's nitric acid rule, not the final version adopted that August.
 
 ```bash
 python n2o_credits.py CACHE_DIR n2o_plants.csv
