@@ -35,7 +35,7 @@ This suggests that the catalyst was wearing out and was not renewed ([two other 
 
 Site emissions rose by only 40–50% of what the credits had claimed. So some cuts may have continued, or the credits and EPA reports may measure differently.
 
-**The same thing happened abroad.** When the price of UN carbon credits collapsed, nitric acid projects elsewhere were [put on hold](https://www.nitricacidaction.org/wp-content/uploads/2021/08/NACAG_FAQs_EN_2021.pdf), and [many operators removed the equipment](https://www.carbon-mechanisms.de/fileadmin/media/dokumente/Publikationen/CMR/CMR_2020_3_Scaling_Up.pdf), according to an international group that funds N₂O controls. In China, adipic acid plants that had cut nearly all their N₂O for UN credits [lost the incentive to continue](https://arxiv.org/abs/2610.07542) after the EU stopped accepting those credits. What we add is a US case that shows up in the plant's own emissions reports.
+**The same thing happened abroad.** When the price of UN carbon credits collapsed, nitric acid projects elsewhere were [put on hold](https://www.nitricacidaction.org/wp-content/uploads/2021/08/NACAG_FAQs_EN_2021.pdf), and [many operators removed the equipment](https://www.carbon-mechanisms.de/fileadmin/media/dokumente/Publikationen/CMR/CMR_2020_3_Scaling_Up.pdf), according to an international group that funds N₂O controls. In China, adipic acid plants that had cut nearly all their N₂O for UN credits [lost the incentive to continue](https://arxiv.org/abs/2610.07542) after the EU stopped accepting those credits. What we add is a US case that shows up in the plant's own emissions reports. Three Chinese plants [now earn credits again](CHINA_ADIPIC.md), under a stricter rule.
 
 **In the US it is one case.** At Geismar, Louisiana, credits also stopped, after 2012. Emissions rose for two years, then fell below the credited level in 2016–2017. They jumped 83% in 2023, which deserves a question.
 
@@ -72,7 +72,7 @@ If other plants without controls still rely on one-day tests, their reports coul
 |---|---:|---|
 | CF Industries, Donaldsonville, Louisiana | 1.53 | One of four lines treated [by 2020](https://insideclimatenews.org/news/30122020/chemical-plant-nitrous-oxide-climate-warming-emissions/), none found since |
 | CF Industries, Yazoo City, Mississippi | 1.15 | One unit credited since 2009 |
-| CF Industries, Verdigris, Oklahoma | 1.11 | New project, October 2025 |
+| CF Industries, Verdigris, Oklahoma | 1.11 | New project, October 2025; not on the Climate Action Reserve's list of 23 December 2026 |
 | Dyno Nobel, Louisiana, Missouri | 0.76 | New project, January 2025 |
 | Nutrien, Geismar, Louisiana | 0.70 | None found since 2012 |
 | CF Industries, Port Neal, Iowa | 0.53 | None found |

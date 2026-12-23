@@ -21,7 +21,9 @@ EPA and project figures may be measured differently, so I may be missing somethi
 1. Did the verifier confirm that emissions were below the baseline in that quarter?
 2. If not, what did the Reserve decide, and were any credits cancelled or withheld?
 
-The calculation is here: https://github.com/mathloveguy/rgw/blob/main/projects/industrial-n2o/ADIPIC_BASELINE.md
+A smaller point on another project, CAR2060 (Dyno Nobel, Louisiana, Missouri). The verification report for November 2025 to July 2026 lists outlet N₂O of 349.5 and 424.3 mg per cubic metre. With the listed flows and hours, that gives about 73,000 tonnes of CO₂e, but the report's project emissions are 7,302. Is this a misplaced decimal point in the listed concentrations?
+
+The calculation for CAR1480 is here: https://github.com/mathloveguy/rgw/blob/main/projects/industrial-n2o/ADIPIC_BASELINE.md
 
 It was done with AI assistance and has not been independently reviewed.
 
