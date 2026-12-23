@@ -1,0 +1,48 @@
+# China's one carbon market that covers N₂O gives it free allowances for every tonne
+
+23 December 2026. AI check of public documents, without independent review. Nothing has been sent to any company, regulator or registry.
+
+**Chongqing's carbon market does not reward cutting N₂O, although it is described as covering it.** The city's [plan for 2025](https://www.ccn.ac.cn/carbon-market/carbon-emissions-trading/8607.html), issued in September 2026, gives companies allowances for N₂O and other non-CO₂ gases equal to their verified emissions. The formula is "allowances = verified emissions". So if a plant destroys N₂O, it loses the same number of allowances. If it releases more, it receives more. The plans for [2023](https://www.ccn.ac.cn/carbon-market/carbon-emissions-trading/2908.html) and [2024](https://www.ccn.ac.cn/carbon-market/carbon-emissions-trading/7403.html) say the same.
+
+**This matters because of one plant.** Chongqing Huafeng can make about 1.4–1.5 million tonnes a year of adipic acid, a nylon ingredient. It is on the market's list. A [satellite](https://arxiv.org/html/2610.07542) measured about 56 tonnes of N₂O an hour at Chongqing's adipic acid site on 1 September 2026. A second instrument measured 60 in April 2024. If that rate held all year, it would equal over 130 million tonnes of CO₂. All the market's allowances for 2025 come to 161 million.
+
+## Why the market does not push for a cut
+
+| Possible reason to cut | What the rules say |
+|---|---|
+| Sell spare allowances | None are left over. Allowances fall with emissions. |
+| Avoid buying allowances | None are needed. Allowances rise with emissions. |
+| Gain more under a different formula | A surplus or shortfall counts only up to 100,000 tonnes of CO₂e a company. At the [2025 average price](https://icapcarbonaction.com/en/ets/china-chongqing-pilot-ets) of 35.86 yuan, that is 3.6 million yuan a year. The first treatment unit cost over 30 million. |
+| Sell carbon credits | The Climate Action Reserve [does not allow them](https://www.climateactionreserve.org/wp-content/uploads/2024/12/ENG_China_Adipic_Acid_Production_V1.0_12.6.2024.pdf) for emissions covered by a carbon market, unless that market clearly approves. It says Chongqing's market covers N₂O, "likely at control rates below" 90%. The allowance formula requires no control at all. |
+
+**The market may once have worked.** Chongqing's press [reported](http://www.cq.gov.cn/ywdt/jrcq/202406/t20240619_13304883_app.html) that Huafeng was short by over a million allowances in both 2018 and 2019 and spent more than 10 million yuan to comply. It started its first N₂O unit in 2019 and had a surplus for 2020. A [notice for 2021 and 2022](https://sthjj.cq.gov.cn/zwgk_249/zfxxgkml/zcwj/qtwj/202311/t20231121_12586841_wap.html) then gave non-CO₂ gases allowances equal to emissions. One plant cannot prove that the shortage caused the cut.
+
+## How much is treated?
+
+Huafeng [says](https://www.huafeng.com/xwmt/hfxw47/277933.shtml) one unit serving 180,000 tonnes of output destroys 46,200 tonnes of N₂O a year. It reports two units and plans to treat all output in steps, but we found no dates. Two units would cover about a quarter of its capacity.
+
+| | N₂O, tonnes an hour |
+|---|---:|
+| Whole plant at full output, no treatment (estimate) | 34–50 |
+| Same, with two units working perfectly (estimate) | 25–38 |
+| Tanager-1 satellite, 1 September 2026 | 56 (36–75) |
+| EMIT instrument, 28 April 2024 | 60 (55–66) |
+
+The satellite figures fit little or no treatment on those two days, although the low end for September would also allow for two working units. The central figures are above what the whole plant should form, so they may be too high. Two passes cannot give a yearly total. The paper names the city, not the company.
+
+## What to ask
+
+1. **Chongqing's environment bureau:** What was Huafeng's verified N₂O in 2023, 2024 and 2025, and how much output was treated? Will the 2026 plan stop matching N₂O allowances to emissions? The last draft was open for comment from 15 June to 14 July 2026, so the next chance may be mid-2027.
+2. **China's environment ministry:** Chemical plants are [expected](https://finance.sina.com.cn/esg/2026-02-07/doc-inhkznnv3789907.shtml) to join the national market in 2027. Will it cover their N₂O? If Huafeng moves and N₂O is left out, no carbon market would count it.
+3. **Climate Action Reserve:** Will it correct its assumption that Chongqing's market requires some N₂O control?
+4. **Huafeng:** On which dates will the remaining output be treated?
+
+**A legal limit looks like a better fix than trading here.** One unit cuts 12.6 million tonnes of CO₂e a year, equal to 8% of all the market's allowances. Rewarding cuts of that size in full could flood it. A limit per tonne of product, [averaged over the whole year](CHINA_ADIPIC.md), avoids that. China already plans N₂O standards by 2030. Until then, the bureau could set a separate N₂O benchmark and make shortfalls count in full.
+
+## How it was checked
+
+- **Read in full:** the 2023, 2024 and 2025 plans with their method annexes, as copied by a Chinese carbon news site. Chongqing's own site did not load. The 2023 list names the plant; its place on the 2025 list was read only in search results.
+- **Also read directly:** the satellite paper, the market profile by the International Carbon Action Partnership, and the registry's rule. The profile lists N₂O as covered and does not mention how its allowances are set.
+- **Read only in search results:** the 2021–2022 notice, the press report, Huafeng's own figures, the comment dates and the national market's timing.
+- **Calculated:** [`chongqing.py`](chongqing.py). Untreated N₂O uses 220–291 kg per tonne of product, from the three credited Chinese plants. Huafeng's own figures give 257. CO₂ equivalents use 273.
+- **Unknown:** the plant's reported N₂O, whether the market counts it in full, and why the city chose this formula. The city's published explanation, read in search results, says it applies no reduction pressure yet to gases without mandatory national control.

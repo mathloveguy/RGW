@@ -24,13 +24,28 @@ China plans to bring N₂O per tonne of adipic acid down to leading internationa
 
 Credits stop once destroying N₂O becomes a legal duty. Earlier Chinese projects lost their reason to run when [credit sales ended](README.md), so a legal limit is what would make this cut last. The verification reports say no law requires treatment. They do not mention the 2025 plan or the guideline.
 
+The largest plant is outside this system. Chongqing Huafeng has no credits from this registry, and [Chongqing's carbon market gives it no reason to cut N₂O](CHONGQING.md).
+
 ## What to ask
 
 1. **China's environment ministry and standard writers:** Will the limit be a yearly average that includes venting and shutdowns?
 2. **Climate Action Reserve:** Will reports state how much N₂O was released on days not counted? Could a project below a set share of treated days lose credits?
 3. **ClimeCo:** What caused 16 days in a row below 90% at Zhonghao in December 2025, and 12 days of venting at Shenma in October?
-4. **Buyers of these credits:** Do Shenma's lines 1 and 2, which are outside the project, destroy their N₂O? What happens when the credits end?
-5. **Satellite teams:** Can they observe the three sites? [Recent work](https://arxiv.org/abs/2610.07542) measured 2 to 56 tonnes of N₂O an hour at three other Chinese sites. These plants would release about 4–6 tonnes an hour untreated, and far less than 1 when treated. So a clear pass could show whether the equipment is running.
+4. **Shenma, ClimeCo and buyers of these credits:** What was venting on 9 April and 6 September 2026 (see below)? Do Shenma's lines 1 and 2, which are outside the project, destroy their N₂O? What happens when the credits end?
+5. **Satellite teams:** What rates did they see at Pingdingshan? Can they observe Zhonghao and Haoyuan too?
+
+## A satellite saw N₂O near the Shenma plant after credits began
+
+A [recent paper](https://arxiv.org/html/2610.07542) reports two N₂O sources in Pingdingshan. On its map, the northern one is about 0.4 km from the plant coordinates in Shenma's verification report. The southern one is 7 km away.
+
+| Satellite pass | Northern source seen? | Credited lines 3–4 |
+|---|---|---|
+| 7 July 2025 | Yes | Equipment running since May 2024, in testing |
+| 9 April 2026 | Yes | After the first credit period, which ended 28 February 2026 |
+| 28 June 2026 | No | Same |
+| 6 September 2026 | Yes | Same |
+
+**This does not show that the credits are wrong.** None of the passes fell in the first credit period. Shenma also runs lines 1 and 2 outside the project, and the N₂O may be theirs. The paper gives no rate for this site and says the changes could reflect production or treatment. Treated, lines 3–4 would release far less than a tonne an hour; untreated, about 3.5. The next verification report should show what the monitors on lines 3–4 recorded on 9 April and 6 September.
 
 **Two gaps in the public papers**
 - Three venting days are not on the lists of days below 90%: 27 October and 3 November at Shenma, and 27 September at Haoyuan. At most this affects about 7,000 credits.
@@ -42,4 +57,5 @@ Credits stop once destroying N₂O becomes a legal duty. Earlier Chinese project
 
 - **Days not counted.** The low estimate assumes normal output during the listed venting times only. The high one assumes that all N₂O escaped on every day below 90%. Output may have been lower at those times. Zhonghao's report does not make clear whether its 1,266 tonnes already include some venting.
 - **What caused the cut.** The equipment started 5–16 months before the first counted day. We did not test whether the plants would have installed it without credits.
-- **Read only in search results:** the Chinese plan, the guideline's title and dates, ClimeCo's announcement and the satellite paper.
+- **Satellite source.** We read its position off the paper's Figure S3 with [`chongqing.py`](chongqing.py), so it is good to a few hundred metres. The paper shows a map only for 7 July 2025.
+- **Read only in search results:** the Chinese plan, the guideline's title and dates, and ClimeCo's announcement.
