@@ -16,6 +16,7 @@ RGW runs across two open tracks: **Deployment** (analyzing real-world energy, in
 | [Grid envelopes](projects/grid-envelopes/) | Research | **Active** | Proving and checking when separate solar export/import limits miss mixed-sign voltage-imbalance violations. |
 | [Industrial heat](projects/industrial-heat/) | Deployment | **Active** | Testing when cost-optimal thermal storage increases emissions under gas backup and grid import limits. |
 | [Methane repairs](projects/methane-repairs/) | Deployment | **Active** | Tracing published satellite methane leaks to pinpoint the missing evidence blocking verified repairs. |
+| [Industrial N₂O](projects/industrial-n2o/) | Deployment | **Active** | Checking whether cheap cuts in factory nitrous oxide last after carbon credits stop. |
 | [Building energy](projects/building-energy/) | Deployment | **Active** | Stress-testing commercial building energy-savings claims against baseline shifts and placebo dates. |
 | [Material yield](projects/material-yield/) | Research → Deployment | **Active** | Checking when offcut-aware cutting layouts genuinely reduce fresh material purchases. |
 | [Grid computation](projects/grid-computation/) | Research | **Active** | Measuring where verification, retries, and setup dominate runtime in power-grid workloads. |

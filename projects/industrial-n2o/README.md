@@ -1,0 +1,66 @@
+# Factory N₂O: do cuts last when the carbon credits stop?
+
+23 December 2026. AI check of public data, without independent review. Nothing has been sent to any company, registry or regulator.
+
+**At one Oklahoma plant, they did not.** The Verdigris fertilizer complex cut nitrous oxide (N₂O) from a nitric acid plant under a carbon credit project from 2008. The last credits cover 2013. Its reported N₂O then averaged 36% more in 2014–2023 than in 2011–2012. In October 2025 the owner, CF Industries, finished a new project to cut N₂O at what appears to be the same unit, and is selling carbon credits again.
+
+**This matters because large US cuts in factory N₂O now rest on credits.** No federal rule requires nitric acid plants to cut it, [according to the Climate Action Reserve](https://climateactionreserve.org/wp-content/uploads/2025/04/Nitric-Acid-Protocol-Public-Comment-Draft_V3.0.pdf), which issues most of the credits. In 2023, US nitric and adipic acid plants reported 9.5 million tonnes of CO₂-equivalent. Credits were issued for another 6.7 million tonnes of cuts, 5.0 million of them at one Florida plant that makes nylon ingredients. If those cuts were real and stopped, emissions would be about 70% higher.
+
+## Verdigris
+
+| | 2011–2012, with credits | 2014–2023, without |
+|---|---:|---:|
+| N₂O reported to EPA, tonnes a year | 3,514 | 4,769 |
+| Credits issued, tonnes CO₂e a year | 764,000 | 0 |
+| CO₂ from the site's ammonia plants, thousand tonnes a year | 1,203 | 1,181 |
+
+- Nine of the ten later years were above both credited years. The exception was 2021.
+- Ammonia output, as shown by its CO₂, did not grow. So more production is not an obvious cause.
+- At 20 nitric acid plants that never had credits, N₂O fell 13% over the same period.
+- The extra N₂O over those ten years equals about 3.3 million tonnes of CO₂.
+
+**Same plant, same method.** The [first project](https://thereserve2.apx.com/mymodule/reg/prjView.asp?id1=766) was "Terra Verdigris #2", a catalyst placed inside the reactor. CF's [2025 report](https://www.cfindustries.com/globalassets/cf-industries/media/documents/reports/sustainability-reports/2025_cf-industries_cs-report.pdf) names the "Verdigris Nitric Acid 2" plant and expects cuts of over 600,000 tonnes of CO₂e a year. The [project's developer](https://3degreesinc.com/projects/verdigris-nitricacid-project/) also describes catalysts inside the reactor.
+
+**We do not know why the first project ended.** We found no public explanation. Catalysts wear out, so the abatement may have lapsed rather than been removed. Emissions rose by only 40–50% of what the credits had claimed, so some cuts may have continued, or the credits and EPA reports may measure differently.
+
+**It is one case.** At Geismar, Louisiana, credits also stopped, after 2012. Emissions rose for two years, then fell below the credited level in 2016–2017. They jumped 83% in 2023, which deserves a question.
+
+## One-day tests may miss more than half
+
+Dyno Nobel's plant in the town of Louisiana, Missouri reported 1,255 tonnes of N₂O for 2021 and 2,942 for 2022. The company [says](https://www.dynonobel.com.au/globalassets/corporate-shared-assets/sustainability/reports/sustainability-reports/2021-sustainability-report/13677_ipl_climate-report-2021_v25_fa_interactive.pdf) its older figures came from a single day of stack testing, which it replaced with continuous monitoring in 2021. It then restated earlier years. The higher figure looks right: credits for 2025 alone claim cuts of about 2,100 tonnes, more than the plant used to report in total.
+
+If other plants without controls still rely on one-day tests, their reports could also be wrong, in either direction. At Coffeyville, Kansas, the older reports and the later credits agree well.
+
+## Where the remaining N₂O is
+
+| Plant | 2023, million tonnes CO₂e | Cuts since, or credits now |
+|---|---:|---|
+| CF Industries, Donaldsonville, Louisiana | 1.53 | None found |
+| CF Industries, Yazoo City, Mississippi | 1.15 | One unit credited since 2009 |
+| CF Industries, Verdigris, Oklahoma | 1.11 | New project, October 2025 |
+| Dyno Nobel, Louisiana, Missouri | 0.76 | New project, January 2025 |
+| Nutrien, Geismar, Louisiana | 0.70 | None found since 2012 |
+| CF Industries, Port Neal, Iowa | 0.53 | None found |
+
+**CF Industries' five sites produced 55% of all US nitric acid N₂O in 2023.** The work can be cheap. Dyno Nobel [reports](https://investors.dynonobel.com.au/FormBuilder/_Resource/_module/IRFIV2_oUU-KYHmGgn6eWg/files/agm/2025/2025_Annual_Report.pdf) spending US$8 million in Missouri to cut about 550,000 tonnes of CO₂e a year. Over ten years that is about $1.50 per tonne, before running costs.
+
+A [2026 study](https://www.tandfonline.com/doi/full/10.1080/14693062.2026.2662997) already counts 13 US nitric acid plants with no controls and reviews the legal options. We add the Verdigris reversal and the match between credits and reported emissions. We could read only search extracts of it, so it may cover some of this.
+
+## What to ask
+
+1. **CF Industries and the companies funding the new project:** Will the catalyst be replaced and kept running after the credits end? Can the contract require it?
+2. **Climate Action Reserve:** When a plant returns with a second project, is the earlier abatement disclosed, and does it affect the baseline?
+3. **State air agencies in Oklahoma, Louisiana, Mississippi and Iowa:** Can operating permits lock in controls once they are installed?
+4. **EPA:** Keep nitric acid plants in the greenhouse gas reporting program. EPA [proposed in 2025](https://www.lexology.com/library/detail.aspx?g=4ec767cf-0752-4421-b3e8-a7c31d8e45b2) to drop most sources, and we found no final decision. Reports for 2025 are now due on 10 March 2027. Without them, a reversal like this one would be invisible.
+
+**Next check:** the 2024 and 2025 reports, which should show whether N₂O fell at Verdigris and in Missouri, and why Geismar rose.
+
+## How it was checked
+
+[`n2o_credits.py`](n2o_credits.py) combines two public sources. Emissions are what companies reported to EPA for 2011–2023, taken from EPA's [StEWI](https://github.com/USEPA/standardizedinventories) files. Credits come from CarbonPlan's [OffsetsDB](https://carbonplan.org/research/offsets-db), a copy of the public registries dated June 2026. We matched projects to plants by name and place. N₂O counts as 265 times CO₂. The results by plant and year are in [n2o_plants.csv](n2o_plants.csv).
+
+EPA figures cover whole sites, while credits cover single units. Company and registry documents were read only as search results, because those sites are blocked here.
+
+```bash
+python n2o_credits.py CACHE_DIR n2o_plants.csv
+```

@@ -16,6 +16,8 @@
 
 LG&E and KU in Kentucky show the normal gap for a coal-heavy system: about $4 per MWh in losing months. Southern's was $19, Duke's $21 and TVA's $15. Santee Cooper and Seminole, which also burn coal, lost little.
 
+A second yardstick gives a similar answer. Valued at the fuel cost of Georgia Power's and Duke Energy Carolinas' own combined-cycle gas plants, the gap is about $900 million at Southern and $450 million at Duke. Those plants often had little room to run more, so the hourly figure is the better guide.
+
 The gap follows gas prices. In 2022 coal at the same three groups cost about $3.8 billion less than marginal cost. By 2025 the losses had fallen to $113 million at Southern, $97 million at Duke and $20 million at TVA.
 
 ## Two plants to ask about first
