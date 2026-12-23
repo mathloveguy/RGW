@@ -6,6 +6,8 @@ Check the months on both sides of a plant's emissions rate. In 2023 at Martin La
 
 EPA [explains the missing generation issue on p. 18](https://www.epa.gov/system/files/documents/2025-01/egrid2023_technical_guide.pdf#page=29). EIA estimates generation by state and fuel and accurate attribution to individual generators is difficult. This check measures consequences of that documented limitation and suggests a flag. The alternate denominators still need reconciliation with the operators. Leave official factors intact when citing them.
 
+[Three more annual comparisons](PLANT_ANNUAL.md) use utility filings and the EIA generator table. At Big Bend the three missing months contain 1,973,927 thermal MWh, but differences in reported months offset about 133,424 MWh. Fort Myers 2 accounts for 873,578 MWh in October, 98.41% of the annual discrepancy. Only one of the 140 flagged months has numeric generation on EIA Page 4.
+
 ## Two annual cross-checks
 
 Use [EPA eGRID2023 revision 2](https://www.epa.gov/system/files/documents/2025-06/egrid2023_data_rev2.xlsx), PLNT23. Hold plant CO₂ fixed, multiply short tons by 2,000 and divide by net MWh. Independently sum the hourly EPA facility records including the omitted month. Both annual masses equal the published values within 0.001 short ton.

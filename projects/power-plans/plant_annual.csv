@@ -1,0 +1,27 @@
+year,id,name,months,source,gap_gross_mwh,eia_prev_mwh,alternate_prev_mwh,eia_mwh,alternate_mwh,eia_next_mwh,alternate_next_mwh,conditional_mwh,published_lb_mwh,conditional_lb_mwh
+2023,3,Barry,1,"FERC 402 annual, EIA Page 4 for sensitivity",1067898.25,11894419.04,11894419.0,8675796.0,10248936.0,14055869.0,14055869.0,9709919.0,1266.157,1131.309
+2023,56,Charles R Lowman,8,No matched alternate annual record found in the selected FERC or EIA nonutility tables,,,,1341342.0,,4268824.0,,,963.311,
+2023,492,Martin Drake,11,No matched alternate annual record found in the selected FERC or EIA nonutility tables,9991.37,211633.0,,130280.003,,153280.999,,,1285.1,
+2023,533,McWilliams,2,No matched alternate annual record found in the selected FERC or EIA nonutility tables,206350.26,3895666.061,,3342941.029,,2898570.024,,,955.821,
+2023,612,Fort Myers,10,"FERC 402, three site groups",895062.9,10511178.0,10515670.6,9810023.003,10697688.8,9764778.002,9765572.28,10697688.8,926.416,849.544
+2023,645,Big Bend,2/6/7,"FERC 402 and 410, four site groups",2027304.6,2898347.97,3497414.0,4821327.0,6669991.0,7169248.997,7240272.0,6669991.0,1368.753,989.387
+2023,1396,Coughlin Power Station,1,"FERC 402, previous-year discrepancy",148536.91,3871117.0,3540430.0,3818358.0,3964009.0,4344901.0,4344901.0,,937.67,
+2023,2963,Northeastern,5,"FERC 402, residual above gap gross",392782.96,4640654.04,4725543.0,3489797.03,3964829.0,4228966.0,4164613.034,,1971.354,
+2023,3406,Johnsonville,12,No matched alternate annual record found in the selected FERC or EIA nonutility tables,,845832.003,,590121.0,,781233.003,,,1671.268,
+2023,3628,R W Miller,11,No matched alternate annual record found in the selected FERC or EIA nonutility tables,18789.01,354437.004,,457933.001,,476539.55,,,1552.743,
+2023,6061,R D Morrow Senior Generating Plant,1/2/3,No matched alternate annual record found in the selected FERC or EIA nonutility tables,505538.47,,,2859547.0,,2677705.0,,,778.073,
+2023,6071,Trimble County,11,"FERC 402 scaled shares, adjacent-year deviations",677232.29,10383752.967,10017904.667,7373638.087,7774454.667,9059844.988,8896458.0,,2074.568,
+2023,6146,Martin Lake,1,"EIA Schedule 6, prior cross-check",644310.64,12592121.522,12592122,11322155.731,11886821,9741080.996,9740938,11886821,2472.377,2354.93
+2023,6165,Hunter,7,"FERC 402 scaled shares, inconsistent owner totals",580344.45,7381184.028,6928158.463,3594294.007,4038157.478,4066271.0,3902704.305,,2735.368,
+2023,7158,Woodsdale,5,"FERC 402, prior cross-check",26695.34,101264.0,101264.0,166823.002,192403.0,371086.003,371086.0,192403.0,2407.264,2087.218
+2023,7790,Bonanza,2,"FERC 402 scaled thermal-only share, solar excluded",305062.0,3450642.977,3436356.468,3160963.963,3433862.13,3219758.014,3237037.714,,2445.773,
+2023,8219,Ray D Nixon,11,No matched alternate annual record found in the selected FERC or EIA nonutility tables,118302.09,1179254.995,,976462.999,,1131666.013,,,2395.239,
+2023,62949,Guernsey Power Station,1,"EIA Schedule 6, annual balance below Page 1",,,,8154972.0,8132695,11615196.0,11615195,,861.278,
+2024,55076,Red Hills Generating Facility,9,"EIA Schedule 6, gross less station use",,2545789.043,2545789,1619222.974,1816761,2388114.956,2388116,,,
+2024,55736,Hanging Rock Energy Facility,10,"EIA Schedule 6, gross less station use",487655.62,10533130.0,10533130,8326927.0,8928107,10201773.0,10201809,,,
+2025,10633,Hopewell Cogeneration,1,"EIA Schedule 6, gross less station use",39149.95,2031334.989,2046367,1773262.029,1829756,,,,,
+2025,3,Barry,6,"FERC 402, gap gross plausibility",1049991.75,14055869.0,14055869.0,12486289.0,13509463.0,,,13509463.0,,938.245
+2025,55229,Montpelier Electric Generating Station,3,"EIA Schedule 6, gross less station use",11659.18,85495.0,83421,141926.0,151560,,,,,
+2025,7158,Woodsdale,4,"FERC 402, repeated gap",41798.35,371086.003,371086.0,321121.0,361742.0,,,361742.0,,2150.603
+2025,7826,Rowan,6,"EIA Schedule 6, gross less station use",414655.39,4154609.001,4154609,4296911.002,4706052,,,4706052,,889.38
+2025,879,Powerton,5,"EIA Schedule 6, gross less station use",101206.68,2220805.04,2219553,3360233.019,3444914,,,3444914,,2706.45
