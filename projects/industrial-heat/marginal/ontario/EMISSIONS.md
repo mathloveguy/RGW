@@ -12,13 +12,13 @@ This is an AI calculation without independent review. It is a model of an assume
 | Margin proxy | 390 if gas generation exceeds 500 MWh in the hour, otherwise 0 |
 | Net-load slope | Fitted change in 390 × gas per unit change in Ontario demand less wind, solar and nuclear, within day-ahead-plus-LFDA price bands at 0, 30 and 70 CAD/MWh |
 
-* **Gas factor.** The IESO states that [Ontario's gas fleet averages about 390 t CO2e/GWh](https://www.IESO.ca/-/media/Files/IESO/Document-Library/planning-forecasts/apo/Mar2024/Carbon-Pricing-Module.pdf). README.md uses 400. With one non-zero fuel, the factor scales tonnes and leaves percentages and signs unchanged.
+* **Gas factor.** The IESO states that [Ontario's gas fleet averages about 390 t CO2e/GWh](https://www.IESO.ca/-/media/Files/IESO/Document-Library/planning-forecasts/apo/Mar2024/Carbon-Pricing-Module.pdf). The document is dated March 2024 and gives no data year for the figure. README.md uses 400. With one non-zero fuel, the factor scales tonnes and leaves percentages and signs unchanged.
 * **Other fuels** count as zero. Biogenic CO2 from biofuel is not counted. Upstream methane, line losses and imports are left out.
 * **The margin proxy is not a dispatch model.** It assumes gas responds whenever it is running above a threshold. Otherwise hydro, nuclear, wind or exports are assumed to adjust. It ignores imports and exports.
 * **The net-load slope** reuses `settlement.net_rate`. It is a regression fitted after the fact, here month by month. It is a descriptive estimate. Its tonnes are not an inventory total.
-* **Split.** "Extra use" values the added electricity at the month's mean factor. "Timing" is the rest. The extra electricity comes from tank losses. COP is fixed at 2.5.
+* **Split.** "Extra use" values the added electricity at the month's mean factor. "Timing" is the rest. The extra electricity comes from tank losses. COP is fixed at 2.5. Of the 124.5 MWh, about 103.6 MWh is charging and discharging loss (95% round trip) and 20.9 MWh is standing loss (0.1% of the stored heat per hour).
 
-README.md's "two timing estimates" are the average mix and the net-load slope. Its +2.42% is the constant gas rate, which is the extra electricity alone.
+The "two timing estimates" in the [industrial-heat overview](../../README.md) are the average mix and the net-load slope. The +2.42% in README.md is the constant gas rate, which is the extra electricity alone.
 
 ## Schedules
 
@@ -65,9 +65,9 @@ Pearson correlation of the day-ahead price with the hourly factor, over all hour
 | SON | +0.34 / +0.46 | factor constant | −0.40 / −0.65 |
 | All | +0.47 / +0.37 | +0.12 / +0.06 | −0.39 / −0.48 |
 
-* Cheap hours have a smaller gas share. Moving use into them lowers the average-mix total by more than the extra electricity adds.
+* Cheap hours tend to have a smaller gas share. Over the 18 months, moving use into them lowers the average-mix total by more than the extra electricity adds. It did not in February or October 2026.
 * Gas exceeded 500 MWh in 98.1% of hours. The margin proxy is therefore nearly constant, and mostly counts the extra electricity. Its timing part comes chiefly from spring.
-* Cheap price bands have a larger fitted net-load slope. Moving use into them raises that estimate.
+* The fitted net-load slope is smallest in the top price band (70 CAD/MWh and above; hour-weighted mean 113 kg/MWh) and largest in the 30–70 band (165), not in the cheapest ones (145 for 0–30). Moving use from the top band into lower ones raises that estimate.
 
 ## How much the margin threshold matters
 
@@ -149,3 +149,34 @@ python3 -B emissions.py /path/to/cache > emissions.csv
 [emissions.py](emissions.py) prints the totals behind this note to stderr. It exits with an error if hours are missing, if its schedules do not reproduce `seasons.csv` savings to CAD 0.01, or if the README.md estimates are not reproduced. The 2026 IESO files change daily; a changed digest prints a warning.
 
 Copyright © 2004-2026 Independent Electricity System Operator, all rights reserved. This information is subject to the Terms of Use set out in the IESO's website (www.ieso.ca).
+
+## Independent check, 24 December 2026
+
+A second AI session checked this note with its own fuel and demand parser, factor, fit and season code. It took the schedules from `seasons.py` and `settlement.py` without rewriting the optimiser. This is an AI check, not expert review. No tonne or percentage in the text above or in `emissions.csv` needed changing.
+
+| Quantity | This note | Recomputed |
+|---|---:|---:|
+| MWh flat / shifted | 5,260.8 / 5,385.3 | 5,260.8 / 5,385.3 |
+| Average mix, difference | −18.94 t (−4.08%) | −18.94 t (−4.08%) |
+| Margin proxy, difference | +29.15 t (+1.45%) | +29.15 t (+1.45%) |
+| Net-load slope, monthly fits | +56.06 t (+7.15%) | +56.06 t (+7.15%) |
+
+* **Also matched.** Flat and shifted totals, the monthly table, the season table and its 500 kW figures, the peak-limit table, the gas thresholds, the correlations, the sign-agreement counts and the 11,013 quality codes. A rerun of `emissions.py` reproduced `emissions.csv` byte for byte. In all 750 rows extra use plus timing equals the difference to within rounding (0.0001 t).
+* **Schedules.** Every hour of the energy-only schedules stays within 0–0.8 MW, the 8 MWh tank and 1 MW charge and discharge limits, meets the heat demand and ends each month empty.
+* **Hours.** All 13,152 hours are present once in the generation and demand files, with 24 on each clock-change day. Gas is never missing. `OTHER` has no value in 18 hours of the generation files and is then left out of the total. `CONTROL ACTIONS` entries with a value are zero.
+* **Gas factor.** The cached IESO document says the gas fleet averages approximately 390 t CO2e/GWh.
+* **Wording corrected.** Three statements under "Why" and "Conventions" were narrowed or completed: the split of tank losses, the two months in which the average mix rose, and which price band has the largest slope. The missing data year of the gas factor was added. A quoted phrase credited to README.md is from the industrial-heat overview.
+
+**Time alignment.** Generation and demand were moved together by one hour against price and schedule. A shift of −1 means each price hour takes the previous hour's data.
+
+| Shift, hours | Average mix | Margin proxy | Net-load slope |
+|---:|---:|---:|---:|
+| −1 | −17.08 t (−3.68%) | +30.74 t (+1.53%) | +56.23 t (+7.07%) |
+| 0 (as published) | −18.94 t (−4.08%) | +29.15 t (+1.45%) | +56.06 t (+7.15%) |
+| +1 | −17.20 t (−3.70%) | +31.33 t (+1.56%) | +61.85 t (+7.84%) |
+
+No sign changes. The within-day correlation of price with Ontario demand is highest at zero shift, both in daylight-saving months and in standard-time months, which supports the alignment used.
+
+**Net-load slope fit.** The monthly fits are applied to the hours they were fitted on, so this is a description of those hours. Fitting each month on the other 17 months gives +58.09 t (+7.38%), up in 18 of 18. One fit on all months gives +58.01 t (+7.37%) from the script. So the 18-month result does not come from fitting month by month. Some monthly price bands are thin. Bands with fewer than 25 hours fall back to the month's overall slope (80 of 13,152 hours). A few others have only 28–49 hours and poorly determined slopes, for example 34 hours in July 2025. The standard errors behind that remark assume independent hours and are not reported as results.
+
+**Not checked.** The day-ahead prices against IESO originals (see SEASONS.md), the optimality of the schedules, the generation report's 20 MW coverage statement, the live IESO files (cached copies only), whether the gas thresholds were fixed before results were seen, and the monthly figures of the peak-limit schedules one by one (only their 18-month and stated season totals).
