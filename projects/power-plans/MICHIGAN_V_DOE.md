@@ -66,22 +66,25 @@ Our [table of hours run](FEDERAL_ORDERS.md) covers each order period through Sep
 ## What to watch
 
 - **Renewals.** The next decision is Campbell on 12 February 2027, then Eddystone on 18 February, Stanton on 28 February, Centralia on 11 March, Cumberland on 14 March, Schahfer and Culley on 18 March, Craig on 24 March and Sherburne County on 31 March. Check whether a renewal gives the size, place and timing of a shortfall, the grid operator's own finding, why other tools fall short, and the unit's working condition.
-- **Supreme Court.** We found no petition. [Its rule](https://www.law.cornell.edu/rules/supct/rule_13) allows 90 days from the 4 December rehearing denial, so to 4 March 2027 by our count, unless extended. Some law-firm notes give 10 December, which counts from the original decision.
-- **The court's mandate.** This formal step normally follows [seven days after rehearing is denied](https://www.law.cornell.edu/rules/frap/rule_41), here 11 December. We could not confirm that it issued.
+- **Supreme Court.** A search of the [Court's docket](https://www.supremecourt.gov/docket/docket.aspx) on 24 December found no petition or application for more time in this case. The Department [asked for rehearing](https://statepowerproject.org/wp-content/uploads/2026/10/202c-dc-cir-doe-rehearing-petition.pdf) on 26 October, and the full court [denied en banc rehearing](https://library.edf.org/AssetLink/35xbxw7jw0ph1634wob1c3yjo4lb05hs.pdf) on 4 December. [The rule](https://www.law.cornell.edu/rules/supct/rule_13) allows 90 days from a rehearing denial, so to 4 March 2027 by our count, unless extended. Some law-firm notes give 10 December, which counts from the original decision.
+- **The court's mandate.** This formal step normally follows [seven days after rehearing is denied](https://www.law.cornell.edu/rules/frap/rule_41), here 11 December. **It issued on 11 December 2026.** A public copy of the court's docket ([CourtListener](https://www.courtlistener.com/docket/70913476/people-of-the-state-of-michigan-v-doe/), last updated 11 December) shows "MANDATE ISSUED to Department of Energy" on that date for 25-1159, 25-1160 and 25-1162. It shows no motion to stay the mandate. The copy can lag the court, so later entries may exist.
+- **What the Department says.** The six December orders say it disagrees with the ruling and is [evaluating its options](https://www.energy.gov/documents/202-26-59-order-sherco-1) (for example the Sherburne County order, 18 December). All nine say they are consistent with the opinion. A Department spokesperson [was quoted](https://www.ottawanewsnetwork.org/federal-appeals-court-denies-energy-dept-rehearing-bid-over-j-h-campbell-coal-plant-order/) (news report updated 9 December) as saying it will "continue to explore all options". We found no statement on how renewals due from 12 February 2027 will treat the ruling.
 - **Three orders' length.** The [law](https://www.law.cornell.edu/uscode/text/16/824a) says an order that may conflict with environmental rules expires within 90 days after it is issued. Counted from issue, Sherburne County runs 103 days (issued 18 December, page 15), Craig 96 (18 December, page 10) and Campbell 91 (13 November, page 14). Each is 90 days or less from its later effective date: 31 December, 26 December and 15 November (pages 15, 10 and 13). We found no explanation in the orders, and the court did not address how to count.
 
-**Pending cases (secondary sources).** An [AI-compiled docket table](https://github.com/munimtechnologies/eia860m-slip/blob/main/docs/doe-202c-court.md) of 19 October 2026 counts 35 petitions. We could not open the dockets ourselves, and their status may have changed since.
+**Pending cases (still mostly secondary sources).** We could not open the court dockets. The status column rests on an AI-compiled [table of 35 petitions](https://github.com/munimtechnologies/eia860m-slip/blob/main/data/doe_202c_petitions.csv) built from CourtListener's public archive, as of 19 October 2026. Anything since then may be missing.
 
-| Plant | Court and main case numbers | Status in October |
-|---|---|---|
-| Campbell, later orders | D.C. Circuit 25-1198, 25-1202, 25-1254 (second order); 26-1024, 26-1028 (third); 26-1233 (fifth) | Second order on hold. No status order seen for the rest |
-| Eddystone | D.C. Circuit 25-1193, 25-1194, 25-1287, 25-1288; 26-1167 | First four on hold until after the Campbell mandate |
-| Schahfer and Culley | D.C. Circuit 26-1056 and nine others | On hold |
-| Craig | D.C. Circuit 26-1059, 26-1060, 26-1101; 26-1255, 26-1256, 26-1273 | First three on hold |
-| Stanton | D.C. Circuit 26-1224 (plant inferred from the petitioners) | No status order seen |
-| Centralia | Ninth Circuit 26-1252, 26-1261, 26-3781 | Being briefed. This is a different court from the one that decided Campbell |
+| Plant | Court and main case numbers | Latest status we saw (19 October) | Other support for the case numbers |
+|---|---|---|---|
+| Campbell, first order | D.C. Circuit 25-1159, 25-1160, 25-1162 | Decided 11 September. [En banc rehearing denied](https://library.edf.org/AssetLink/35xbxw7jw0ph1634wob1c3yjo4lb05hs.pdf) 4 December. [Mandate issued](https://www.courtlistener.com/docket/70913476/people-of-the-state-of-michigan-v-doe/) 11 December | Court's opinion, 4 December order and a public docket copy |
+| Campbell, later orders | D.C. Circuit 25-1198, 25-1202, 25-1254 (second order); 26-1024, 26-1028 (third); 26-1233 (fifth) | Second order on hold until 25-1159 is resolved. No status order seen for the rest | None |
+| Eddystone | D.C. Circuit 25-1193, 25-1194, 25-1287, 25-1288; 26-1026; 26-1167 | First four on hold, with next filings due 14 days after the Campbell mandate. 26-1026 (plant inferred) on hold until 30 days after a decision in those four. None seen for 26-1167 | None |
+| Schahfer and Culley | D.C. Circuit 26-1056 and nine others, including 26-1057 | On hold | [State Power Project](https://statepowerproject.org/challenges-to-doe-202c-orders/) lists 26-1057 |
+| Craig | D.C. Circuit 26-1059, 26-1060, 26-1101; 26-1255, 26-1256, 26-1273 | First three on hold, with next filings due 60 days after the 11 September decision (10 November by count). We did not see what happened then. None seen for the rest | State Power Project lists 26-1059 and 26-1060 |
+| Stanton | D.C. Circuit 26-1224 (plant inferred from the petitioners) | No status order seen | None |
+| Centralia | Ninth Circuit 26-1252, 26-1261, 26-3781 | Briefing was scheduled. No decision found. This is a different court from the one that decided Campbell | State Power Project and a [case database](https://www.climatecasechart.com/collections/washington-v-u-s-department-of-energy_a5c9) list 26-1252 and 26-1261 |
+| Cumberland, Sherburne County | None found | Orders issued in December | None |
 
-The [State Power Project](https://statepowerproject.org/challenges-to-doe-202c-orders/) lists several of the same cases. The groups' Craig filing linked above also lists 26-1172, over the second Craig order. We found no petition over any of the nine current orders. A request to the Department must come first.
+We found no petition over any of the nine current orders. A request to the Department must come first.
 
 ## Limits
 
@@ -91,8 +94,29 @@ The [State Power Project](https://statepowerproject.org/challenges-to-doe-202c-o
 - EPA hours are in local standard time. We placed Craig 1's stop at 0.9 of its last operating hour, which assumes it ran from the start of that hour.
 - Operating data end on 30 September 2026. A unit may have returned since.
 
-**Next:** when the Campbell order ends on 12 February, compare any renewal with this table, and confirm the mandate and case status from the court's docket.
+**Next:** when the Campbell order ends on 12 February, compare any renewal with this table. The mandate issued on 11 December, so the next filings in the first four Eddystone cases were due 14 days later, about 25 December. Check those dockets and the Craig docket.
 
 ## Independent check, 24 December 2026
 
 A second AI session compared this note with the court opinion and the orders; it corrected statements about which orders call blackouts "probable", which run past 90 days from issue and what support they give, added missing facts on Craig, Schahfer and the last-resort holding, and narrowed two conclusions. It confirmed with EPA's API that Craig 1's last operating hour through 30 September was hour 13 (standard time) on 20 July; SPP's timeline slide names no time zone, but SPP's [summer report](https://spp.org/documents/77689/summer%202026%20operating%20conditions%20in%20spp%20west%20baa%20report.pdf#page=11) (page 11) gives that evening in Central time. It did not check whether the mandate issued, the pending-case table, Craig's April hours or every table entry against every cited page, and this is not legal or expert review.
+
+## Docket check, 24 December 2026
+
+This is an AI reading of public records, not legal advice. Docket copies on third-party sites can lag the court.
+
+**Confirmed.**
+
+- The Department's [petition for rehearing](https://statepowerproject.org/wp-content/uploads/2026/10/202c-dc-cir-doe-rehearing-petition.pdf) is dated to 26 October 2026 by the Department's own [December orders](https://www.energy.gov/documents/202-26-59-order-sherco-1), which cite it. The copy we opened is posted by the State Power Project.
+- The full court [denied en banc rehearing](https://library.edf.org/AssetLink/35xbxw7jw0ph1634wob1c3yjo4lb05hs.pdf) on 4 December 2026, with no judge asking for a vote. This is the court's order, in a copy posted by the Environmental Defense Fund. It does not mention the mandate. The session that commissioned this check then opened the public docket copy in a browser (the scripted request had been refused): the panel denied rehearing in a separate order the same day (Judges Srinivasan, Pillard and Wilkins), and the mandate issued on 11 December.
+- The nine current orders, read from [energy.gov](https://www.energy.gov/ceser/2026-doe-202c-orders), all cite the rehearing petition. None mentions a mandate, a stay or a Supreme Court filing.
+- The [Supreme Court docket search](https://www.supremecourt.gov/docket/docket.aspx), tried with party names and the number 25-1159, showed no filing from this case. The Court's own No. 25-1159 is an unrelated Utah case. A very new filing, or one worded differently, could be missed.
+
+**Not confirmed.**
+
+- Any entry after 11 December. The public docket copy was last updated that day.
+- Any change to the held cases after 19 October. The mandate issued on 11 December, so the next filings in the first four Eddystone cases would be due about now.
+- The status of the Centralia appeals.
+
+**Could not be opened.** CourtListener's docket pages refused automated access, and its search interface requires a key. We found no usable govinfo copy. Justia's docket page, the Michigan Attorney General's news release, the State Impact Center's pages, Jones Day's note and the Troutman note also refused. The D.C. Circuit's public pages we checked showed nothing on this case. We did not use PACER.
+
+**Next:** check the Eddystone and Craig dockets for new motions, and the 25-1159 docket for anything after 11 December.
