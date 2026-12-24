@@ -8,7 +8,7 @@ Use its "Data Issue" form.
 
 **Title:** [Data Issue]: Gas-converted units still counted as coal in PACE, PSCO and JEA (EIA source labels)
 
-**When did this happen?** Ongoing. Confirmed for January–September 2026, the latest hourly EPA data.
+**When did this happen?** Confirmed for January–September 2026, the latest hourly EPA data. October–December cannot be tested until EPA publishes the fourth quarter, and JEA's reported coal fell sharply from mid-October for a reason not yet known ([24 December status check](../STATUS_1224.md)), so check before calling it ongoing.
 
 **What zones are affected?** US-NW-PACE, US-NW-PSCO, US-FLA-JEA. Also US-NW-NEVP before 31 July 2026.
 
