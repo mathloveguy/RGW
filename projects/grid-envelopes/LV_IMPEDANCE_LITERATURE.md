@@ -15,7 +15,7 @@ Several R16 handoffs (`RETURN_XR`, `FIRST_ORDER_WINDOW`, `FIRST_ORDER_BOTH`) ask
 * **symmetric sequence impedances** ($R_1, X_1, R_0, X_0$), which encode transposed equivalents and cannot test phase asymmetry or $|c_S|$ near-ties; or
 * **analytical Carson / Kersting calculations** from nominal conductor geometries (the same model family already evaluated in `RETURN_XR` and `UNTRANSPOSED`).
 
-We did locate one open-access laboratory/field validation paper on German LV cables (`Geis-Schroer et al., Energies 2021`, DOI `10.3390/en14051265`) whose Appendix A (`Table A1`) and `Table 7` report NAYY / NAYCWY line parameters and measured capacitances, though automated retrieval returned an HTML wrapper rather than the numerical table body; extracting those cells requires manual browser/PDF inspection (recorded transparently in §4).
+We did locate one open-access laboratory/field validation paper on German LV cables (`Geis-Schroer et al., Energies 2021`, DOI `10.3390/en14051265`) whose Appendix A (`Table A1`) and `Table 7` report NAYY / NAYCWY line parameters and measured capacitances, though automated retrieval returned an HTML wrapper rather than the numerical table body; the values were extracted on 24 December 2026 (see §4 and [GEIS_SCHROER](GEIS_SCHROER.md)).
 
 ## 1. Public sources checked and comparison against RETURN_XR
 
@@ -65,7 +65,7 @@ Assuming a symmetric sequence table represents $V = su + aI + b\,\mathbf{1}\math
   * how far real sector-shaped cores (`NAYY`, `NAYCWY`) and unequal overhead rack spacings deviate from `UNTRANSPOSED`'s round-conductor Carson matrices,
   * how often deployed LV lines sit near the 2-way (`FIRST_ORDER_WINDOW`) or 3-way (`FIRST_ORDER_BOTH`) $|c_S|$ ties, or
   * whether real bonded concentric Cu shields / SWA armour / parallel water-pipe earths shift return $X/R$ significantly above `RETURN_XR`'s `5.04` model ceiling (as flagged by CIGRE WG B1.90's update to TB 531).
-* **Smallest useful human follow-up (optional, non-blocking):** If field-grounding of untransposed 4x4 matrices is prioritized later, manually downloading the open-access PDF of `Geis-Schroer et al. (2021)` (`https://www.mdpi.com/1996-1073/14/5/1265`) and checking whether `Table A1` / `Section 5` reports full asymmetric 4x4 entries (and measured vs calculated residuals for NAYY and NAYCWY) is the highest-value single paper to extract next.
+* **Update, 24 December 2026: the Geis-Schroer paper has now been read, in [GEIS_SCHROER](GEIS_SCHROER.md).** The MDPI PDF downloaded normally. `Table A1` holds *calculated* resistances and self and mutual inductances for each conductor, not sequence impedances. The measured values appear only as plotted points in Figures 13, 15 and 16, which are vector graphics and could be read exactly. They give one complete measured 4x4 matrix, for a 100 m NAYY-J 4x150 cable, except that mutual resistances are not reported: return $X/R=0.336$ and $|b|/|a|=1.015$ with the return in the cable. Three-core NAYCWY cables with a concentric return come out at $X/R$ 0.014-0.027 from calculated or part-measured parameters. All are inside the proved region. The ground return itself was not measured as an impedance, so the bonded-shield, armour and parallel-pipe question above stays open for measured data.
 
 ## Sources
 
