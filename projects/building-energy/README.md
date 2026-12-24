@@ -24,7 +24,7 @@ Positive means less electricity. Each placebo shown is the largest false saving 
 
 ## Is demand response being used?
 
-[The seven-year survey check](DEMAND_RESPONSE.md) found 35 zeros and 35 missing peak totals at nine utilities. None had seven complete years of zeros. Duke Florida reported zero at its 2025 peak and 53 residential control events. [Florida's plans](florida-capacity/) need more than half the credited response in 10 of 60 seasonal cases to maintain 20% reserves. At Tampa Electric the winter 2033–34 result leaves 13 MW of margin, while [its forecasts for one winter](florida-capacity/REVISIONS.md) moved by a median 28 MW between consecutive plans and 127 MW over six or more years. Compare measured winter delivery and weather-adjusted peaks next.
+[The seven-year survey check](DEMAND_RESPONSE.md) found 35 zeros and 35 missing peak totals at nine utilities. None had seven complete years of zeros. Duke Florida reported zero at its 2025 peak and 53 residential control events. [Florida's plans](florida-capacity/) need more than half the credited response in 10 of 60 seasonal cases to maintain 20% reserves. At Tampa Electric the winter 2033–34 result leaves 13 MW of margin, while [its forecasts for one winter](florida-capacity/REVISIONS.md) moved by a median 28 MW between consecutive plans and 136 MW over six or more years. The forecast assumes a 31°F peak day; only winter 2017–18 was that cold, and in the other ten winters since 2014–15 the actual firm peak was about 500 to 1,200 MW below forecast. Compare measured winter delivery next.
 
 ## Reproduce
 
