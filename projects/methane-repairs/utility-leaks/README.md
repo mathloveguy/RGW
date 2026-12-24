@@ -42,6 +42,8 @@ The 2025 table also includes 1,659 Grade 0 and 29 Grade 1 records, for 9,954 tot
 | 2023 | 1,098 | 622 | 3,857 |
 | 2025 | 1,236 | 605 | 4,751 |
 
+The federal form counts leaks eliminated or repaired, and both series are uneven between the years shown: 2,588 were eliminated in 2017 with 452 waiting, 6,652 were waiting at the end of 2019 and 1,200 at the end of 2022 ([details](PGE_MEMPHIS.md)).
+
 The City Council approved [three years of gas rate increases](https://www.yahoo.com/news/us/articles/city-council-approves-mlgw-rate-012944234.html) on 8 December, and the utility says the money is for maintenance. Suggested question:
 
 > How many of the 4,751 leaks are in each grade, and how old are they? Why did yearly repairs fall from 6,028 in 2018 to 1,236 in 2025? How much of the new gas revenue will go to leak repair, and by when will the backlog be cleared?
