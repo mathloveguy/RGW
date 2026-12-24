@@ -61,6 +61,10 @@ The next chances are the 2027 fuel cases. We found no docket numbers for them. [
 | Duke Energy Carolinas | calendar 2026 | 23 February | 11 May | 1 June |
 | Duke Energy Progress | April 2026 – March 2027 | 15 June | 31 August | 21 September |
 
+**Fuel charges can now also change between the yearly cases (added 25 December 2026).** A 2025 state law, Senate Bill 266, lets Duke recover fuel costs at shorter intervals. In April 2026 Duke [asked for higher fuel charges from 1 June](https://www.wunc.org/2026-04-17/duke-energy-announces-plans-for-809-rate-hikes-in-june), partly for January's storms. The yearly dates above may therefore not be the only chance to raise the question. We have not read the law's text or found the docket. A search summary of Duke's rider sheet names an order of 8 May 2026 in "Sub 1358B"; we could not open the sheet.
+
+**South Carolina reviews the same utilities' fuel costs, and its document server opens.** Testimony there says Duke may [adjust the coal price it uses to schedule plants](DUKE_COAL_PRICE.md), a method Duke Energy Progress began on 15 May 2023. That bears on question 2 below.
+
 The company must show its fuel costs were reasonable and prudent (paragraph k). Useful questions:
 
 1. In which hours was each coal unit marked must-run, and why?

@@ -1,0 +1,5 @@
+state,company,year,grade1,grade2,grade3,other,state_total,federal_known_leaks,phmsa_operator_id,phmsa_report_number,match,source_url,source_page
+CT,Connecticut Natural Gas,2022,,11,,,,11,2700,20230665,equals Grade 2; Grade 1 and 3 not published,https://web.archive.org/web/20250219193604/https://portal.ct.gov/-/media/pura/2023-annual-report---section-5-natural-gas-sector.pdf,PDF p. 5 (printed p. 89)
+CT,Southern Connecticut Gas,2022,,11,,,,11,18496,20230668,equals Grade 2; Grade 1 and 3 not published,https://web.archive.org/web/20250219193604/https://portal.ct.gov/-/media/pura/2023-annual-report---section-5-natural-gas-sector.pdf,PDF p. 5 (printed p. 89)
+CT,Yankee Gas,2022,,5,,,,5,24015,20231244,equals Grade 2; Grade 1 and 3 not published,https://web.archive.org/web/20250219193604/https://portal.ct.gov/-/media/pura/2023-annual-report---section-5-natural-gas-sector.pdf,PDF p. 5 (printed p. 89)
+CT,Connecticut Natural Gas,2014,,74,,,,84,2700,20153564,not equal to Grade 2; unverified: state figure read only in search-result text,https://hartfordbusiness.com/article/cng-fined-50k-over-gas-leaks/,page not opened (HTTP 403)

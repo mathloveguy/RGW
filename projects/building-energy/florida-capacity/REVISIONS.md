@@ -168,4 +168,4 @@ The 2021 and 2022 plans are missing, both inside the 2020–2023 reset. The 2025
 
 Run `python3 revisions.py` here. It reads [revisions.csv](revisions.csv), checks the retail-basis reconciliation on every Schedule 3.2 row, prints the statistics and asserts the headline inputs. The colder-day values, airport minimums and Schedule 4 monthly peaks are written into [the script](revisions.py). Except for 2025, rows were parsed from `pdftotext -layout` output and all 1,450 parsed values were matched against a second `pdftotext -raw` extraction of the same pages. Both use the same text layer, so this checks parsing, not the PDF itself.
 
-AI source and arithmetic check, 24 December 2026.
+AI source and arithmetic check, 24 December 2026. On 25 December the empty 2026 row was compared with [federal hourly demand](WINTER_2026.md): the actual firm peak is probably near 4,060 MW, an estimate until Tampa Electric's 2027 plan reports it.

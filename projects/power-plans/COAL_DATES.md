@@ -25,7 +25,7 @@ Between October 2025 and November 2026, EIA's planned dates moved as follows. Th
 
 **What changed from the October to the November 2026 file.** Seven coal units got a new date. Campbell 1–3 moved from November 2026 to February 2027, Schahfer 17–18 from December 2026 to March 2027, and Comanche 2 from December 2026 to December 2027. Painesville 3 in Ohio (7.5 MW, on standby) gained a December 2026 date. No other coal unit's planned date or status sheet changed.
 
-**Where to look next.** Twenty coal units at eleven plants list December 2027. Besides Comanche 2 and others covered in our notes, they include Baldwin, Kincaid and Newton in Illinois, Daniel in Mississippi, Hayden 2 in Colorado, South Oak Creek in Wisconsin and Springerville 1 in Arizona. Their owners must settle fuel, staffing and replacement supply during 2027. [coal_dates.csv](coal_dates.csv) lists every unit that changed or is due by the end of 2028.
+**Where to look next.** Twenty coal units at eleven plants list December 2027. Besides Comanche 2 and others covered in our notes, they include Baldwin, Kincaid and Newton in Illinois, Daniel in Mississippi, Hayden 2 in Colorado, South Oak Creek in Wisconsin and Springerville 1 in Arizona. Their owners must settle fuel, staffing and replacement supply during 2027. [coal_dates.csv](coal_dates.csv) lists every unit that changed or is due by the end of 2028. **[Our 25 December check of these eleven plants](COAL_2027.md)** finds the closing decision most open at Kingston and Dave Johnston 3.
 
 ## Limits
 
@@ -36,7 +36,7 @@ Between October 2025 and November 2026, EIA's planned dates moved as follows. Th
 
 [coal_dates.py](coal_dates.py) rebuilds the list from EIA-860M, as compiled by PUDL. The November figures here come from reading EIA's three spreadsheets (October 2025, October 2026, November 2026) directly with the same rules, including Puerto Rico. That reading matched every unit, date and size in the October-based [coal_dates.csv](coal_dates.csv) before we updated it. To repeat it with the script, set the end date to 2026-11-01 once PUDL carries the November file.
 
-**Next:** rerun when December data appear (EIA's next release is 25 January 2027). Pick one December 2027 plant with an open state decision.
+**Next:** rerun when December data appear (EIA's next release is 25 January 2027). For the December 2027 plants, follow the two open decisions in [COAL_2027.md](COAL_2027.md).
 
 ## Independent check, 24 December 2026
 

@@ -10,6 +10,8 @@
 
 From the root, run [`python3 projects/grid-envelopes/unequal.py`](unequal.py) for outward rational enclosures and [`python3 projects/grid-envelopes/neutral.py`](neutral.py) for a separate floating-point current-balance replay. The latter gives 1.0036957316817 V for the failing triple. This AI-derived extension and its AI review concern a synthetic resistive circuit. No field calibration or operational recommendation is implied.
 
+**Unequal reactances matter too.** [A follow-up](UNEQUAL_REACTANCE.md) finds that using the mean reactance allows 4.0% too much power when phases differ by 20% at a reactance/resistance ratio of 0.25. The worst export then sits on the middle reactance.
+
 ## Why finitely many tests cover both continuous ranges
 
 Use the [R1 specification and notation](THEOREM.md#1-model-and-scope) with $s=230$ V, $B=1$ V and resistance unit $r_0=0.4$ Ω. The only change is the phase resistances $r_i=r_0d_i$, with $0.95\le d_i\le1.05$. Set $D=\operatorname{diag}(d)$, $A=D+\mathbf1\mathbf1^T$, $t_i=r_0 P_i/s^2$ and $p=r_0 L/s^2\le q=0.0141$. Then
