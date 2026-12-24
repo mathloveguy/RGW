@@ -176,7 +176,7 @@ The binding set can change. The pair of cores a and c replaces the single core a
 | −5%, every pair | 2.516 / 2.408 | a | 14.1% / 12.2% |
 | −5%, adjacent cores only | 2.468 / 2.364 | a | 18.1% / 16.0% |
 
-For scale, 5% is 0.011 Ω/km, and the measured rise from DC to 50 Hz resistance is 0.013 Ω/km. These cases are assumptions, not estimates. That the transposed model overstates the limit holds in all of them. The size of the overstatement and the binding set are robust to an even mutual resistance but not to an uneven one.
+For scale, 5% is 0.011 Ω/km, and the measured rise from DC to 50 Hz resistance is 0.013 Ω/km. These cases are assumptions, not estimates. Finite-element matrices for similar cables put the adjacent-minus-opposite mutual resistance at only 0.3–2.7% of core resistance, which would move this cable's overstatement to about 14.3% / 12.3% ([CABLE_MATRICES](CABLE_MATRICES.md)). That the transposed model overstates the limit holds in all of them. The size of the overstatement and the binding set are robust to an even mutual resistance but not to an uneven one.
 
 ### What is certified and what is not
 
