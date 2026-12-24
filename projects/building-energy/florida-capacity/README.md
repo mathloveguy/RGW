@@ -49,4 +49,4 @@ In the CSV, suffixes s3 and s7 identify the demand and capacity schedules. Use S
 
 AI source and arithmetic check, 23 December 2026. [Annual survey and actual events](../DEMAND_RESPONSE.md) answer separate questions.
 
-[What load control delivered](DELIVERY.md): the public records read on 24 December 2026 show no measured winter delivery for any of the three utilities. The plans' historical columns are capability, not activation, at FPL and Duke. The regulator's activation spreadsheets (filings 02631-2026 and 02640-2026) could not be opened and are the next thing to read.
+[What load control delivered](DELIVERY.md): in its answers to the regulator, FPL reports two winter events in 2024 (at most 130 MW) and two in 2025 (at most 60 MW), with about 450,000 customers activated each time and the basis of the MW unstated, against 1,452 MW credited for winter 2025/26. It reports no load control at any monthly peak in 2020–2025. Duke reports no winter events in 2023–2025. Tampa Electric's activation tables were not obtained. None of these figures is stated to be metered, and a small event does not show what a full call would deliver.
