@@ -257,6 +257,16 @@ SDG&E's counts are too small to test a rule by ratio. It had almost no open Grad
 - SDG&E Appendix 4 filings on the commission's document server: [2018](https://docs.cpuc.ca.gov/PublishedDocs/SupDoc/R1501008/1449/215914947.pdf), PDF p. 10, and [2024](https://docs.cpuc.ca.gov/PublishedDocs/SupDoc/R1501008/8259/570400998.pdf), PDF p. 5.
 - Federal values: PHMSA gas distribution archive, field KNOWN_LEAKS, report years as shown.
 
+**Federal counts for later years.** The commissioning session read the federal year-end line for 2017 to 2025 from the PHMSA archive's yearly csv files (field KNOWN_LEAKS), to set beside California counts when they are found.
+
+| Year | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| SoCalGas | 10,463 | 14,151 | 9,801 | 9,899 | 8,113 | 6,400 | 4,633 | 5,212 | 5,509 |
+| PG&E | 29 | 165 | 0 | 0 | 1 | 1 | 0 | 0 | 0 |
+| SDG&E | 19 | 19 | 13 | 9 | 10 | 6 | 22 | 109 | 37 |
+
+SoCalGas's federal count roughly halved between 2018 and 2023. Without its open leaks by grade for those years, we cannot say whether its backlog fell or its counting changed.
+
 **Not obtained.**
 
 - SoCalGas year-ends 2019–25.
