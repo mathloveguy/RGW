@@ -16,13 +16,13 @@
 | [Coil cutting instances](https://zenodo.org/records/10123916), Sierra-Paradinas and others, 2023 | CC BY 4.0 | Same setting | 12 instances. No date field in the readme | Real subset | No time order |
 | Honeycomb cardboard, Terán-Viadero and others, [2023](https://zenodo.org/records/10185247) and [2024](https://zenodo.org/records/10555354) | CC BY 4.0 | Cardboard, one firm | 6 and 8 orders. Item sizes and demand. No dates or grades in the readme | Yes | No time order |
 | [Production postings](https://www.kaggle.com/datasets/engamohammed/production-timing), Kaggle user `engamohammed` | CC0 | Furniture factory | 2023. Two files with 4,668 and 3,990 production orders. 64 and 114 item names | Uploader says yes | Dated, but items are product types such as "Sofa". No board grade or size |
-| [Building-supply sales](https://www.kaggle.com/datasets/atylaaalharits/building-supply-store-sales-2020-2025) | CC0 | Retail store | 30,000 rows, 2020 to 2024, 71 product names | Unclear | Rejected. No grade or size |
+| [Building-supply sales](https://www.kaggle.com/datasets/atylaaalharits/building-supply-store-sales-2020-2025) | CC0 | Retail store | 30,000 rows, 2020 to 2024, 71 product names | Unclear | Rejected. Retail sales, not cut orders. No steel grade, board thickness or cut length. Some names carry a size, such as rebar diameter |
 | [Brightline](https://www.kaggle.com/datasets/omarkoryakin/brightline-manufacturing-sales-and-quality-data) and a [hardware retail set](https://www.kaggle.com/datasets/datatalesbyagos/retail-hardware-salesventas-ferreteria) | CC BY 4.0 | Bike parts, retail | Not measured | No, both say invented | Rejected |
 | [Usable-leftover instances](https://data.mendeley.com/datasets/ddc79swng4), do Nascimento, Cherri and Oliveira, 2021 | CC BY 4.0 | Benchmark | Not opened | No, generated | Rejected |
 | ROADEF/EURO 2018 batches, already used in [GLASS.md](GLASS.md) | Project's existing input | Flat glass | Batches of one glass type, no order dates | Challenge data | No time order |
 | IEEE DataPort [steel rule set](https://ieee-dataport.org/documents/feature-set-and-rule-set-steel) | Unknown | Steel | Unknown | Unknown | Not opened. Needs an account |
 
-We searched Zenodo, Mendeley Data, figshare, 4TU, DataCite, Kaggle, Hugging Face, GitHub and the general web. Harvard Dataverse did not answer our queries. This was a keyword search, not an exhaustive one. A small listing of the file we did not find can still exist.
+We searched Zenodo, Mendeley Data, figshare, 4TU, DataCite, Kaggle, Hugging Face, GitHub and the general web. Harvard Dataverse did not answer our queries. This was a keyword search, not an exhaustive one. A suitable file that we did not find may still exist.
 
 ## Results per dataset
 
@@ -60,7 +60,7 @@ Items 1 to 3 answer the reorder question. Item 4 shows what really happens to re
 
 A person can download `salesDataset.csv` from the dataset page in a browser. Keep it outside the repository. It is 7 MB. Then run the `--log` mode below. It prints the columns. Choose the date and grade columns from them. We have not seen those columns ourselves. The preprint reports 77,895 rows and 13 variables, while the dataset page says 18 features.
 
-Even then, a rolling mill serves many customers. Its grades will probably repeat far more often than in a small cutting shop. Read any result as that mill's, not a shop's.
+Even then, a rolling mill serves many customers. Its grades may well repeat more often than in a small cutting shop. Read any result as that mill's, not a shop's.
 
 ## Reproduce
 
@@ -70,8 +70,12 @@ python3 projects/material-yield/reorder.py
 python3 projects/material-yield/reorder.py --log PATH.csv --date COLUMN --grade COL1,COL2 --weight COLUMN --out reorder.csv
 ```
 
-The second command downloads four small files, checks each SHA-256 and prints the screening counts. Downloads go to a temporary directory. The script uses only the standard library. `--date` also accepts three columns for year, month number and day.
+The second command downloads four small files, checks each SHA-256 and prints the screening counts for the one-week, coil-slitting and furniture files. Counts for the other rows are not produced by the script. Downloads go to a temporary directory. The script uses only the standard library. `--date` also accepts three columns for year, month number and day.
 
 In `--log` mode, a later order means a later calendar day. Orders too close to the end of the log to be followed for `D` days are left out. Weights are the chosen column, or one per row. The self-test checks this arithmetic on a six-row example worked by hand. We have run the mode on no qualifying data.
+
+## Second check, 24 December 2026
+
+A second AI session ran the script and compared the note with it. This is an AI check, not expert review. The self-test passes, and the full screen on the cached, hash-matching files reproduces the counts in the table for the one-week, coil-slitting and furniture sources. It recomputed the order counts, thickness counts and the Poisson table with its own code. It corrected four statements: the building-supply file does carry some sizes; the script does not print counts for every row; and two sentences were reworded. Not checked: the preprint's date range and its 77,895 and 13 figures, the uploader's description of the building-supply file, the rows marked not opened, and whether the search was complete. The `--log` mode has still not been run on real data.
 
 [Back to the project](README.md)
