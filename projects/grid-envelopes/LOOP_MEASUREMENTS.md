@@ -91,5 +91,5 @@ Web searches in English and German covered: measured zero-sequence impedance wit
 
 ## Next step
 
-1. Run the certificates of [GEIS_SCHROER §9](GEIS_SCHROER.md#9-certified-limits-for-the-measured-cable) on Table 5-5 and Table 6-8. This would be a second measured cable, this time installed, with copper conductors and armour.
+1. Nothing more to compute for this feeder. [CABLE_MATRICES](CABLE_MATRICES.md) already gives the single-phase limits for Table 5-5 and Table 6-8: the transposed model overstates them by 14–26% and 21–39%, depending on the phase sequence. A separate floating-point search in the session that commissioned this note reproduced those figures and the certified brackets (2.763 and 2.630 kW·km export and import for Table 5-5 in the printed order). Sampling the printed rounding of 0.0005 Ω moves the Table 5-5 figures to between 9% and 31%. The two phase sequences differ far more than a symmetric cable allows, so part of the asymmetry is probably fitting error.
 2. For the PEN case, find a feeder test that records voltages with current phasors on a TN-C-S feeder. Cook et al. 1997 and Werda et al. 2008 are the unopened leads on current split. Neither is known to give impedance.
