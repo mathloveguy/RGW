@@ -134,6 +134,49 @@ $$
 
 For $(x,y,z)=(1+\varepsilon,\,1-\varepsilon,\,1)$ this is $4-13\varepsilon-3\varepsilon^2-\varepsilon^3$. It changes sign at the real root of $\varepsilon^3+3\varepsilon^2+13\varepsilon=4$, about 0.2869. With all three resistances at $1+\varepsilon$ it is $4(1+\varepsilon)^2$, which never changes sign. Run the script with `--sample` to reproduce the vertex comparison, the two voltages and the crossing.
 
-So "export on the largest resistance" is proved to 10.33%, observed to about 28% and reversed from about 28.7% to the 30% tested, for a fixed mean. Above 18.55% this chain no longer proves the power-vertex reduction, so the comparisons beyond it cover vertices only.
+So "export on the largest resistance" is proved to 10.33% by this written argument, observed to about 28% and reversed from about 28.7% to the 30% tested, for a fixed mean. The [certificate below](#certified-range-by-branch-and-bound-24-december-2026) now covers it to 28.25%. Above 18.55% this chain no longer proves the power-vertex reduction, so the comparisons beyond it cover vertices only.
 
 A separate AI check with its own code reproduced the crossings (0.28255 at $p=q$, 0.28688 at $p=0.001q$), both voltages and the cubic by hand, re-derived each parametrised bound, and sampled the derivative bounds at 9%: the largest $|H'-H_0'|$ was 0.108 against a bound of 0.212. It did not sample $H''$, and it preceded the vertex-by-vertex table. This is an AI recheck of arithmetic and derivations in a synthetic resistive circuit. It is not an expert review and says nothing about measured resistance spreads.
+
+## Certified range by branch and bound, 24 December 2026
+
+**With a fixed mean, "one export on the largest resistance and two imports" is now certified as the worst case for every spread up to 28.25%, and the reversal is certified from 28.7% to 30%.**
+
+[`unequal_bnb.py`](unequal_bnb.py) covers the full nonlinear model of this note: neutral fixed at 0.40 Ω, relative resistances $d_i\in[1-\varepsilon,1+\varepsilon]$ and all powers $|t_i|\le p$. It treats every $0<p\le q=0.0141$, which is ±1864.7 W per phase at 0.40 Ω and 230 V. The ±850 W example is inside that range. The maximum is over the whole continuous set of powers and resistances. It is unique up to relabelling phases, which leaves $|w|$ unchanged.
+
+- **Independent resistances, $\varepsilon\le0.30$.** The worst case is one export and two imports with all three resistances at $1+\varepsilon$.
+- **Fixed mean, $\varepsilon\le0.2825$.** The worst case is one export on $1+\varepsilon$ and two imports on $1$ and $1-\varepsilon$.
+- **Fixed mean, $0.287\le\varepsilon\le0.30$.** The worst case is one import on $1+\varepsilon$ and two exports on $1$ and $1-\varepsilon$.
+- **Where the fixed-mean rule first fails.** At each of these two powers the rule holds below a narrow interval and fails from there to 30%. At ±850 W the switch lies in $[0.2859861,\,0.2859862]$. At $p=q$ it lies in $[0.2825500,\,0.2825501]$.
+
+| Claim, for all $p\le q$ | Previously proved to | Now certified to | Sampling suggests |
+|---|---:|---:|---|
+| Fixed mean: one export and two imports | 18.55% | 28.25% | 28.255% at $p=q$ |
+| Fixed mean: and the export is on the largest resistance | 10.33% | 28.25% | 28.255% at $p=q$ |
+| Fixed mean: import on the largest resistance is worst | not proved | from 28.7% to 30% | from about 28.69% as $p\to0$ |
+| Independent: one export, all resistances at the maximum | 10.33% | 30% | at least 30% |
+
+### Method
+
+The script encloses the fixed point and its derivatives over whole boxes of powers and resistances. It uses integer interval arithmetic with outward rounding, and splits a box when the sign is not yet decided. The steps are:
+
+1. The ball of radius 0.07 around $u$ still contains exactly one solution, and every solution above 200 V, for $\varepsilon\le0.30$.
+2. $|w|^2$ is strictly convex in each single power, so the powers can be taken at $\pm p$. This removes the 18.55% limit. The old proof bounded $w$, $w'$ and $w''$ separately at their worst; the boxes keep them together.
+3. Equal signs give $|w|/p<1.5$ for any resistances. One export at the claimed worst-case resistances gives more than 1.5, so equal signs cannot be worst.
+4. With independent resistances and mixed signs, $|w|^2$ increases in each $d_i$. So all three go to the maximum.
+5. With a fixed mean and mixed signs, $|w|^2$ is strictly convex along transfers between two phases. So the resistances are a permutation of $(1-\varepsilon,1,1+\varepsilon)$.
+6. With one export, all placements tie at $\varepsilon=0$. The lead of the largest resistance over the other two placements has a positive derivative in $\varepsilon$ up to 0.30. This removes the 10.33% limit.
+7. Flipping all signs changes $|w|^2$ by $4p^3\operatorname{Re}(\overline{E_0}E_1)$, with $E_0,E_1$ as above. The sign of this product is certified at each placement. It is always positive for the middle and smallest resistance, so an import there never wins. On the largest resistance it changes sign, which gives the switch.
+
+### Limits
+
+- For powers other than the two listed, the switch is only known to lie between 28.25% and 28.7%. A single switch is not proved there. At the two listed powers, a single crossing inside the $10^{-7}$ bracket is not certified either.
+- Nothing is certified above 30%. The ball argument in step 1 stops at about 31.7% for $p=q$.
+- The result locates the worst case. It does not say the 1 V limit is met. At ±850 W the limit is already breached at a 5% spread.
+- This is an AI derivation for a synthetic resistive circuit with a fixed neutral. A second AI session read the script line by line, tested its interval routines against random inputs, checked that the seven steps imply the claims and searched for counterexamples with its own solver and local optimisation. It found none and corrected step 3 and the headline. The session that commissioned both reran the script and reproduced the two crossings (0.2825500 and 0.2859862) with a third short solver. No person has reviewed it. It says nothing about measured resistance spreads.
+
+### Reproduce
+
+Run `python3 projects/grid-envelopes/unequal_bnb.py` from the root. It needs only the Python standard library (3.9 or later). It took 27 seconds and 18 MB on a shared laptop, and prints PASS or FAIL for each step.
+
+As a separate check, a floating-point Newton solver in watts and volts searched 50,000 random points for each resistance set at nine spreads and both powers. No point exceeded the certified pattern, and its crossings were 0.28598616 and 0.28255004. Finite differences agreed with the enclosed derivatives at 200 random points per formula. That check is sampling, not part of the certificate, and its scripts are not in the repository.
