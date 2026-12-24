@@ -1,6 +1,6 @@
 # Four of the 11 generating units kept open by federal order did not run in January–March 2026
 
-22 December 2026. AI check of hourly public data through 30 September 2026, without independent review.
+22 December 2026, order texts checked 24 December. AI check of hourly public data through 30 September 2026, without independent review.
 
 **Four units totaling 2.0 GW produced nothing from January through March 2026.** They are Campbell 2, Centralia 2, Schahfer 18 and Craig 1. Together they hold 40% of the 4.9 GW of nameplate capacity kept open by Department of Energy emergency orders between May 2025 and September 2026. They also ran in at most 8 of the 100 hours when their region's demand was highest during the order period. Some could not run. Craig 1 was reported ready from 20 January but was not used until April.
 
@@ -24,7 +24,7 @@ The 11 units emitted 9.5 million tonnes of CO₂ at the stack during their order
 
 ## Why it matters now
 
-Orders for these plants end between 12 February and 24 March 2027. The Department of Energy then decides whether to renew. Other reports have covered the orders' [cost](https://www.utilitydive.com/news/doe-emergency-power-plants-reliability-benefits-costs/822934/) and the plants' [lower output](https://www.argusmedia.com/en/news-and-insights/latest-market-news/2808100-doe-coal-plant-orders-yield-mixed-results). This check adds the hours when supply was most needed.
+Orders for these plants end between 12 February and 24 March 2027. The Department of Energy then decides whether to renew. On 11 September 2026 a federal appeals court [vacated the first Campbell order](https://media.cadc.uscourts.gov/opinions/docs/2026/09/25-1159.pdf), holding that the department exceeded its emergency authority. [Our reading of the ruling and the nine current orders](MICHIGAN_V_DOE.md) finds that seven appear to rest on the kind of basis the court rejected. The department's [18 December Craig order](https://www.energy.gov/documents/202-26-58-order-craig-5) says the department disagrees with the ruling, records that rehearing was denied on 4 December, and states that the new order is consistent with the opinion. Other reports have covered the orders' [cost](https://www.utilitydive.com/news/doe-emergency-power-plants-reliability-benefits-costs/822934/) and the plants' [lower output](https://www.argusmedia.com/en/news-and-insights/latest-market-news/2808100-doe-coal-plant-orders-yield-mixed-results). This check adds the hours when supply was most needed.
 
 > Before renewing, publish each unit's working capacity, its outage status and its output in the 100 highest-demand hours of the last order. For a unit that cannot run, what will the repair cost, when will it finish, and what else could that money buy for the same winter?
 
@@ -44,7 +44,8 @@ States and other parties to an order have 30 days to [ask for rehearing](https:/
 - Demand is for the Midwest grid (MISO), the mid-Atlantic grid (PJM), Xcel's Colorado area, seven northwestern areas and six Florida areas. Another choice of region would change the counts. It would not change the four units' zero output in January–March.
 - For the Midwest and mid-Atlantic, all of the top 100 hours fall in June–September. The winter column ranks December–February hours inside each order period.
 - Orders of December 2026 are too recent to test. They cover Sherburne County 1 and both units at [Cumberland](https://www.energy.gov/ceser/federal-power-act-section-202c-tva-order-no-202-26-55).
-- Order dates came from search results, except Campbell's. The period starts on the first full day after the order or planned closure.
+- Verified 24 December from the order texts: the current orders end on 12 February ([Campbell](https://www.energy.gov/documents/doe-order-no-202-26-51)), 18 February ([Eddystone](https://www.energy.gov/documents/202-26-52-eddystone-order)), 28 February ([Stanton](https://www.energy.gov/documents/doe-order-no-202-26-53-stanton-3)), 11 March ([Centralia](https://www.energy.gov/documents/202-26-54-202c-centralia-order)), 14 March ([Cumberland](https://www.energy.gov/documents/202-26-55-order)), 18 March ([Schahfer](https://www.energy.gov/documents/202-26-56-order-schahfer-5), [Culley](https://www.energy.gov/documents/202-26-57-order-culley-5)), 24 March ([Craig](https://www.energy.gov/documents/202-26-58-order-craig-5)) and 31 March 2027 ([Sherburne County](https://www.energy.gov/documents/202-26-59-order-sherco-1)). The department's [2026 order list](https://www.energy.gov/ceser/2026-doe-202c-orders) showed none issued after 18 December.
+- The start dates of the periods studied, which go back to the first orders, were not rechecked. They came from search results, except Campbell's. The period starts on the first full day after the order or planned closure.
 
 ## Reproduce
 
