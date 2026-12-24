@@ -1,15 +1,16 @@
 plant_id_eia,generator_id,plant_name_eia,utility_name_eia,state,capacity_mw,planned_before,planned_now,change
-1710,1,J H Campbell,Consumers Energy Co - (MI),MI,265.2,2026-02,2026-11,later
-1710,2,J H Campbell,Consumers Energy Co - (MI),MI,378.8,2026-02,2026-11,later
-1710,3,J H Campbell,Consumers Energy Co - (MI),MI,916.8,2026-02,2026-11,later
-470,2,Comanche (CO),Public Service Co of Colorado,CO,396.0,2025-12,2026-12,later
 6021,1,Craig (CO),"Tri-State G & T Assn, Inc",CO,446.4,2025-12,2026-12,later
 1012,2,F B Culley,Southern Indiana Gas & Elec Co,IN,103.7,2025-12,2026-12,later
-6085,17,R M Schahfer,Northern Indiana Pub Serv Co,IN,423.5,2025-12,2026-12,later
-6085,18,R M Schahfer,Northern Indiana Pub Serv Co,IN,423.5,2025-12,2026-12,later
+2936,3,Painesville,City of Painesville,OH,7.5,,2026-12,date added
 6090,1,Sherburne County,Northern States Power Co - Minnesota,MN,765.3,2026-12,2026-12,same
+1710,1,J H Campbell,Consumers Energy Co - (MI),MI,265.2,2026-02,2027-02,later
+1710,2,J H Campbell,Consumers Energy Co - (MI),MI,378.8,2026-02,2027-02,later
+1710,3,J H Campbell,Consumers Energy Co - (MI),MI,916.8,2026-02,2027-02,later
+6085,17,R M Schahfer,Northern Indiana Pub Serv Co,IN,423.5,2025-12,2027-03,later
+6085,18,R M Schahfer,Northern Indiana Pub Serv Co,IN,423.5,2025-12,2027-03,later
 889,1,Baldwin Energy Complex,Dynegy Midwest Generation Inc,IL,625.1,2027-12,2027-12,same
 889,2,Baldwin Energy Complex,Dynegy Midwest Generation Inc,IL,634.5,2027-12,2027-12,same
+470,2,Comanche (CO),Public Service Co of Colorado,CO,396.0,2025-12,2027-12,later
 4158,3,Dave Johnston,PacifiCorp,WY,229.5,2027-12,2027-12,same
 525,2,Hayden,Public Service Co of Colorado,CO,275.4,2027-12,2027-12,same
 876,1,Kincaid Generation LLC,Dynegy Kincaid Generation,IL,659.5,2027-12,2027-12,same
