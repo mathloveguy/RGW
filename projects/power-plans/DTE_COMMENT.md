@@ -12,14 +12,62 @@ Michigan Public Service Commission,
 
 Please place this comment in DTE Electric case U-22168. The January 7 joint hearing also covers Consumers Energy case U-22127.
 
-Please ask DTE to keep its 2032 coal exit in place and show what customers would pay, how often supply would fall short and how much carbon would be emitted under two alternatives.
+I am a member of the public. I read the public filings with the help of AI tools and may have missed something in them.
 
-1. **Test whether the Monroe gas unit can be deferred.** In Exhibit A-6.1, Tables 2-1 and 2-2 and Figures 2-2 and 2-3, the 2033 preliminary plan misses the reliability target. The revision reduces expected unserved energy from 141 to 53 MWh per year. About 80 MWh of that improvement occurs in the four hours ending 20 through 23. Compare the revision with a competitively priced package of evening demand response and firm supply. Use the same weather, outages and transmission constraints. Account for consecutive events, charging, rebound, backup emissions and failure to procure the 100 MW assumed in A-8. Identify what new physical supply, if any, backs transferred capacity credits. Coordinate with Consumers Energy to test both portfolios under simultaneous July stress.
+Please consider asking DTE to keep its 2032 coal exit in place and show what customers would pay, how often supply would fall short and how much carbon would be emitted under two alternatives.
+
+1. **Test whether the Monroe gas unit can be deferred.** In Exhibit A-6.1, Tables 2-1 and 2-2 and Figures 2-2 and 2-3, the 2033 preliminary plan misses the 0.1 loss-of-load standard and the revision, with a third gas unit, meets it. The revision reduces expected unserved energy from 141 to 53 MWh per year. About 80 MWh of that improvement occurs in the four hours ending 20 through 23. DTE explains why it chose gas over long-duration storage, more batteries or market purchases (Manning, answers 129–134), and it reports zero bids in two demand response solicitations (Leuker, answer 79). I did not find a test of a combined package. Compare the revision with a competitively priced package of evening demand response, storage and firm supply. Use the same weather, outages and transmission constraints. Account for consecutive events, charging, rebound, backup emissions and failure to procure the 100 MW assumed in A-8. Identify what new physical supply, if any, backs transferred capacity credits. Coordinate with Consumers Energy to test both portfolios under simultaneous July stress.
 
 2. **Test capture starting in 2037, 2040 and never.** Stansell Tables 3 and 4 show preliminary future carbon capture system costs of $4,553 million and $2,532 million. Answers 59–60 explain that approval of those construction costs would come separately. Show where those costs enter the current economics, how tax credits change with delay and what substitutes are available. In A-2.5, holding the other entries fixed, line 20 or its replacements must supply qualifying clean energy of at least 10,497,935 MWh in 2040 and 12,752,502 MWh in 2046. Please apply the same disclosure categories DTE used for bidders in A-4.11 §3.7.10. Show each plant’s storage destination, annual injection capacity after competing commitments, authorization schedule and capture outages. Identify replacement energy if a shared facility is late.
 
 Before 2027 equipment orders for the Fermi 2 uprate (Pratt answers 100–104), report cancellation terms and compare continued operation at existing power with the proposed uprate. Show replacement options if operation ends in March 2045. A-2.5 implies a 7.56 TWh qualifying clean energy need in 2046 without nuclear output, holding other entries fixed.
 
-In revised A-15, the proposed portfolio emits 3.48 million fewer tons of fleet CO₂ than portfolio 1 through 2035 but 10.23 million more over 2036–46. Even removing all 3.14 million tons of the two proposed combined cycles' CO₂ from 2035 onward leaves a 3.61 million ton excess through 2046 with all other entries fixed. Please explain Blue Water's dispatch and show both plans including hourly imports and exports. Identify the next cancellation-cost increase for each project and the last point at which a lower-emitting alternative could still be chosen.
+In revised A-15, the proposed portfolio emits 3.48 million fewer tons of fleet CO₂ than portfolio 1 through 2035 but 10.23 million more over 2036–46. Even removing all 3.14 million tons of the two proposed combined cycles' CO₂ from 2035 onward leaves a 3.61 million ton excess through 2046 with all other entries fixed. Please explain Blue Water's dispatch and show both plans including hourly imports and exports. Report what cancelling or deferring each project would cost now, when that cost next rises, and the last point at which a lower-emitting alternative could still be chosen.
 
 Thank you for considering these questions.
+
+---
+
+## Independent check, 24 December 2026
+
+A second AI session reopened the filings and checked each claim. No lawyer, engineer or party to the case has reviewed this. **Every number checked held. The comment left out facts that favor DTE, and those should be added before sending.** Filings were read from the [Open MPSC archive](https://openmpsc.com/cases/U-22168), an unofficial copy of the docket. "PDF p." means the page of the linked file.
+
+| Claim | Source opened | Result |
+|---|---|---|
+| Coal ends in 2032 and the Monroe County gas plant starts that year | [Manning Q125, PDF p. 261](https://openmpsc.com/files/e3/a00cs00002Jut14AAB.pdf#page=261) and [Hajj p. 13, PDF p. 14](https://openmpsc.com/files/e3/a00cs00002Jut14AAB.pdf#page=14) | Confirmed. Two Monroe coal units retire at the end of 2028 and two at the end of 2032. The gas plants are due in 2031 and 2032, with capture by 2035 |
+| Unserved energy in 2033 falls from 141 to 53 MWh a year | [A-6.1 Table 2-1, PDF p. 218](https://openmpsc.com/files/af/a00cs00002JvQppAAF.pdf#page=218) | Confirmed. Loss-of-load days also fall from 0.20 to 0.09, which meets the 0.1 standard. A comment should say so |
+| About 80 MWh of the gain is in hours ending 20–23 | [Figures 2-2 and 2-3, PDF pp. 220–221](https://openmpsc.com/files/af/a00cs00002JvQppAAF.pdf#page=220), read from the images: 129.1 less 49.2 | Confirmed, 79.9 of 88 MWh |
+| The plan assumes 100 MW of demand response still to be bought | [A-8 line 5, PDF p. 236](https://openmpsc.com/files/af/a00cs00002JvQppAAF.pdf#page=236) | Confirmed. [Leuker A79](https://openmpsc.com/files/e3/a00cs00002Jut14AAB.pdf#page=602) reports no bids in two earlier rounds |
+| Capture systems could cost $4,553 million and $2,532 million | [Stansell Tables 3 and 4, PDF pp. 923–924](https://openmpsc.com/files/e3/a00cs00002Jut14AAB.pdf#page=923), read from the images | Confirmed. DTE calls them preliminary |
+| DTE would seek approval of those costs later | Stansell A59 and A60, PDF pp. 924–925 | Confirmed |
+| Portfolio 2 emits 6.75 million more tons of fleet CO₂ than portfolio 1 over 2027–46, 5.56 million of it at Blue Water | [Revised A-15, PDF pp. 80, 87 and 108](https://openmpsc.com/files/bb/a00cs00002UqezzAAB.pdf#page=108), summed again: 6,749,730 and 5,558,294 | Confirmed. [Portfolio 1 is the previously approved plan and 2 is the proposal](https://openmpsc.com/files/e3/a00cs00002Jut14AAB.pdf#page=269). The proposal emits 3.48 million tons less through 2035, and a comment should say so |
+| Clean energy needs of 10,497,935 MWh in 2040, 12,752,502 in 2046, and 7.56 TWh in 2046 without nuclear | [A-2.5, PDF p. 128](https://openmpsc.com/files/86/a00cs00002JuLXIAA3.pdf#page=128), recalculated | Confirmed as arithmetic with all else fixed |
+| Orders for the Fermi 2 uprate are due in 2027 | [Pratt A100–A104, PDF pp. 352–353](https://openmpsc.com/files/e3/a00cs00002Jut14AAB.pdf#page=352) | Confirmed. DTE seeks no uprate cost approval in this case |
+| Bidders had to disclose their capture and storage plans | [A-4.11 section 3.7.10, PDF p. 27](https://openmpsc.com/files/af/a00cs00002JvQppAAF.pdf#page=27) | Confirmed |
+| Cancellation costs are about to rise | No public page found in the testimony file searched | Not supported as a statement. Ask what cancelling costs now and when that rises |
+| Fermi 2's license ends in March 2045 | Not reopened today | Not rechecked |
+
+**Has DTE already answered?** In part.
+
+- [Manning Q129–Q134](https://openmpsc.com/files/e3/a00cs00002Jut14AAB.pdf#page=263) explains why DTE chose gas over long-duration storage, more four-hour batteries and market purchases.
+- DTE also ran a case without its 1,700 MW storage limit. It [cost less and moved the 2032 gas plants to 2043](https://openmpsc.com/files/e3/a00cs00002Jut14AAB.pdf#page=228), but relied more on the market. Its loss-of-load result was 0.45 days in 2033.
+- In the pages we read, we found no test of evening demand response, storage and firm backup together. We also found no case with capture late or absent. [Manning A53](https://openmpsc.com/files/e3/a00cs00002Jut14AAB.pdf#page=192) says the modeling includes no new gas plant without capture.
+
+So both requests still add something, but a comment should acknowledge what DTE filed.
+
+**Can the Commission act on this?** Yes, within limits. Under [MCL 460.6t](https://web.archive.org/web/2026/https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-460-6t) (archived copy of September 2025) it may recommend changes, then must approve or deny. After filing, the utility may update only its cost estimates unless it withdraws and refiles, so new comparisons would normally come through discovery and testimony. DTE asks for [separate certificates for Livingston and Monroe](https://openmpsc.com/files/e3/a00cs00002Jut14AAB.pdf#page=417), so the Monroe plant can be judged on its own. Capture construction costs are not up for approval here.
+
+**Hearing and written comments.** The [notice filed 17 December](https://openmpsc.com/files/c2/a00cs00002g6gD4AAI.pdf) covers both cases.
+
+- Thursday 7 January 2027, 6–8 p.m. Michigan time, on Teams or by phone at 1-248-509-0316, conference ID 788 814 201#. One comment per person, up to three minutes.
+- Written comments go to `mpscedockets@michigan.gov`, or by mail to the Executive Secretary, 7109 W. Saginaw Hwy., Lansing, MI 48917. They become public.
+- The notice asks that all comments cite **U-22127**, even though DTE's case is U-22168. Lead with U-22168, ask for filing there, and also cite U-22127.
+- The notice gives no deadline for written comments. 4 February is the testimony date for parties, not a public cutoff. Comments are not evidence.
+
+**Campbell.** The comment does not mention this Consumers Energy plant. The [September court ruling](MICHIGAN_V_DOE.md) changes nothing in it.
+
+**Since 21 December.** The archive's feed lists filings to number 0203, dated 22 December. By title they are discovery papers. We saw no revised application, exhibit or hearing notice.
+
+**Changes recommended.** Say that a member of the public wrote the comment with AI help. Add the reliability standard, DTE's own discussion of alternatives and the lower emissions through 2035. Ask about cancellation costs instead of asserting them. Do not imply Michigan residence or customer status. The draft above was changed in these ways on 24 December; the claims table describes the 21 December text.
+
+**Not reopened.** The commission's website refused automated access, so its 17 December announcement and event page were seen only as search results. Those agree on the date and time, and give 4 February as the testimony date. The official docket pages loaded without any case content. Discovery answers were not read.
