@@ -74,4 +74,4 @@ python3 memphis.py phmsagas_gas_distribution_2010_present.zip | cmp - memphis.cs
 python3 match.py
 ~~~
 
-AI check, 23 December 2026. No independent expert review or external contact. Next reconcile PG&E's open Grade 2 status with the federal field and check Memphis board papers for changes in service equipment surveys and coding in 2021–23.
+AI check, 23 December 2026. No independent expert review or external contact. See [PG&E and Memphis follow-up](PGE_MEMPHIS.md) (24 December 2026). Open: PG&E's rule for filling the federal field, and Memphis survey and repair records by grade for 2018–23.
