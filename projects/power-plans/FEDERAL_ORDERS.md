@@ -1,8 +1,8 @@
-# Four of the 11 generating units kept open by federal order did not run in January–March 2026
+# Four of the ten generating units then under federal order did not run in January–March 2026
 
 22 December 2026, order texts checked 24 December. AI check of hourly public data through 30 September 2026, without independent review.
 
-**Four units totaling 2.0 GW produced nothing from January through March 2026.** They are Campbell 2, Centralia 2, Schahfer 18 and Craig 1. Together they hold 40% of the 4.9 GW of nameplate capacity kept open by Department of Energy emergency orders between May 2025 and September 2026. They also ran in at most 8 of the 100 hours when their region's demand was highest during the order period. Some could not run. Craig 1 was reported ready from 20 January but was not used until April.
+**Four units totaling 2.0 GW produced nothing from January through March 2026.** They are Campbell 2, Centralia 2, Schahfer 18 and Craig 1. Ten of the 11 units in the table were under order in those months; Stanton 1's first order began in June 2026. Together the four hold 40% of the 4.9 GW of nameplate capacity kept open by Department of Energy emergency orders between May 2025 and September 2026. They also ran in at most 8 of the 100 hours when their region's demand was highest during the order period. Some could not run. Craig 1 was reported ready from 20 January but was not used until April.
 
 The other seven were more useful at peak. Campbell 1 and 3 ran in nearly all of those hours. The Eddystone gas and oil units ran only 4–5% of the time but caught about 80 of the top 100.
 
