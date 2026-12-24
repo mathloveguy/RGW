@@ -39,25 +39,31 @@ Both utilities assume batteries will cost less than recent ones did. That may be
 
 ### Plan prices against built costs
 
-All in $/kW and 2025 dollars. The regional plants are owned by utilities in the Northwest and Mountain West.
+Plant costs in $/kW and 2025 dollars. "Built" rows are capacity-weighted averages for utility-owned plants in the region, with range and number. Verdicts compare each plan with the range.
 
-| Resource | Idaho Power plan: plant / with transmission | PacifiCorp 2025 plan | Built: average (range) |
-|---|---:|---:|---:|
-| Wind | 2,627 / 2,813 | 1,453 to 1,526 | 2,066 (1,917 to 2,402), 4 farms |
-| Solar | 1,455 / 1,642 | 1,245 | 1,217 and 2,192, 2 plants (2023 and 2025) |
-| Four-hour battery | 1,367 / 1,491 | 1,532 | 1,794 (1,452 to 2,121), 7 batteries |
+| | Wind | Solar | Four-hour battery |
+|---|---|---|---|
+| **Built, Northwest and Mountain West** | 2,066 (1,917–2,402; 4) | 1,217 and 2,192 (2) | 1,794 (1,452–2,121; 7) |
+| Idaho Power 2025 plan (with transmission) | 2,627 (2,813): above | 1,455 (1,642): within | 1,367: below; (1,491): within |
+| PacifiCorp 2025 plan, Wyoming East | 1,424: below | 1,244: within | 1,517: within |
+| **Built, Southwest** | none | 1,794 (1,540–2,192; 4) | 1,791 (1,776–1,866; 2) |
+| APS 2026 plan | 1,446: no comparison | 1,376: below | no four-hour price |
+| NV Energy 2026 plan | redacted | redacted | redacted |
 
-- **Wind.** Idaho Power's plant price is 27% above the four-farm average and 9% above the costliest farm. PacifiCorp's is 26% to 30% below the average, although it built two of the four.
-- **Solar.** Both plans fall within a range too wide, and from too few plants, to test them. PacifiCorp is near the bottom.
-- **Batteries.** Idaho Power's plant price is 24% below the average and below all seven. With transmission it is 17% below. PacifiCorp's is 15% below.
+- **Idaho Power.** Wind is 27% above the four-farm average and 9% above the costliest farm. Its battery price is 24% below the average, or 17% with transmission.
+- **PacifiCorp.** Its [location-adjusted](https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Vol_1.pdf#page=170) Wyoming East costs put wind 31% below the average, although it built two of the four farms. Its battery price is 15% below. The [draft 2027 plan](https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2027-irp/2027_IRP_Volume_I_Draft.pdf#page=145) prints yearly fixed costs, not costs per kW; its [charts](https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2027-irp/2027_IRP_Volume_I_Draft.pdf#page=149) show wind and solar forecasts back up. We did not compare it.
+- **APS.** Its [cost table](https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/2026_IRP_PUBLIC_FINAL.pdf#page=283) has solar 23% below the four-plant average. Batteries are priced only at six and eight hours. It names NREL's 2024 baseline as the main source. The [unescalated nuclear cost](APS_2026_IRP.md) affected model runs; the table is corrected.
+- **NV Energy.** Public pages [black out every cost per kW](https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-32.pdf#page=3), including gas. The filing says it used NREL's conservative case, [adjusted for recent bids](https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-8.pdf#page=151). It shows contract prices for a few placeholder projects; these cannot be compared with plant costs.
 
-Plants compared, with filed cost in the dollars of the year built:
+Northwest and Mountain West plants, with filed cost in the dollars of the year built:
 
 - Wind: Rock Creek II (PacifiCorp, 403 MW, 2025, $1,917), Rock Creek I (PacifiCorp, 195 MW, 2025, $1,953), Clearwater (Portland General Electric, 208 MW, 2024, $2,013), Beaver Creek (Puget Sound Energy, 248 MW, 2025, $2,402). Adding three smaller 2023–24 PacifiCorp projects (Foote Creek III, 25 MW, $1,633; Foote Creek IV, 21 MW, $1,634; Rock River I, 54 MW, $1,789) moves the average only to 2,040.
-- Solar: Dry Lake (NV Energy, 150 MW, 2023, $2,098), Rocky Mountain Solar (Public Service of Colorado, 383 MW, 2025, $1,217). Plants in Arizona and Texas are left out.
+- Solar: Dry Lake (NV Energy, 150 MW, 2023, $2,098), Rocky Mountain Solar (Public Service of Colorado, 383 MW, 2025, $1,217).
 - Batteries: Idaho Power's Black Mesa (40 MW, 2024, $1,420), Franklin (60 MW, 2025, $2,023), Hemingway 1 (80 MW, 2025, $1,465), Hemingway 2 (36 MW, 2025, $1,843) and Happy Valley (82 MW, 2025, $1,457); Portland General's Constable (75 MW, 2024, $2,074) and Seaside (200 MW, 2025, $1,932).
 
-**The two sides are not fully alike.** Idaho Power's figures are [overnight costs](https://s26.q4cdn.com/720254477/files/doc_downloads/sustainability/2025-IRP-Final.pdf#page=110): construction financing is added later, at 7.4% a year. PacifiCorp's [base capital](https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Vol_1.pdf#page=175) already includes financing and interconnection, but not the location adjustments its model applies. Its wind, solar and battery rows draw on the 2024 NREL baseline, and its battery rows assume a shared site ([Table 7.3](https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Vol_1.pdf#page=166)). Both plans list costs before tax credits, as the filings do. We found no AC or DC label for solar in either plan and treat all solar figures as AC. Idaho Power's prices are converted with its own 2.4% escalation rate, the rest with the GDP price index in [renewable_costs.py](renewable_costs.py). [plan_costs.csv](plan_costs.csv) holds the plan rows, including gas. The Idaho Power table has no solar-plus-battery row and no capacity factors.
+Southwest plants: solar is Agave (APS, 150 MW, 2023, $1,559), Dry Lake (NV Energy, 150 MW, 2023, $2,098) and El Paso Electric's Felina (100 MW, $1,540, and 50 MW, $1,601, both 2025). Batteries are Red Rock (APS, 41 MW, 2023, $1,786) and [Tucson Electric's Roadrunner Reserve](https://www.tep.com/news/teps-largest-battery-system-to-support-customers-through-summer-heat/) (200 MW, 2025, $1,776). No Southwest wind farm in these filings was built in 2023–25.
+
+**The two sides are not fully alike.** Idaho Power's figures are [overnight costs](https://s26.q4cdn.com/720254477/files/doc_downloads/sustainability/2025-IRP-Final.pdf#page=110): construction financing is added later, at 7.4% a year. APS also lists overnight costs, and its table does not say whether interconnection is in. PacifiCorp's [base capital](https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Vol_1.pdf#page=175) already includes financing and interconnection. Its wind, solar and battery rows draw on the 2024 NREL baseline, and its battery rows assume a shared site ([Table 7.3](https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Vol_1.pdf#page=166)). All plan costs are before tax credits, as the filings are. We found no AC or DC label for plan solar and treat all solar figures as AC. Idaho Power's and APS's prices are converted with their own 2.4% and 2.5% escalation rates, the rest with the GDP price index in [renewable_costs.py](renewable_costs.py). [plan_costs.csv](plan_costs.csv) holds the plan rows, including gas. The Idaho Power table has no solar-plus-battery row and no capacity factors.
 
 **DTE Electric, before 4 February 2027.** DTE's newest gas plant, Blue Water, went into service in 2022 at $757 per kW. Its [current plan](DTE_2026_IRP.md) puts the next two at $2,786 and $3,571 per kW. General inflation explains only a small part of that. DTE's own two solar parks built in 2025 cost $1,707 and $2,099 per kW. Cost per kW alone does not rank them, because gas and solar supply different energy at different hours.
 
@@ -79,4 +85,4 @@ Plants compared, with filed cost in the dollars of the year built:
 - Berkeley Lab's site refused direct requests, so we read Internet Archive copies of its two files (solar captured 15 November, wind 10 December 2026). It calls 2024 and 2025 costs preliminary.
 - The older years count only plants still on the 2025 form.
 
-**Next:** ask Idaho Power which source sets its wind and battery rows. Then add the NV Energy and APS cost tables, and check PacifiCorp's location adjustments and draft 2027 costs against the same plants.
+**Next:** ask Idaho Power which source sets its wind and battery rows. Then read PacifiCorp's 2027 cost workbook, and repeat the comparison when 2026 filings add more Southwest plants and any NV Energy costs.
