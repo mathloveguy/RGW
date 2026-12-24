@@ -119,3 +119,27 @@ The four hand-ports (PP-01, PP-02, PP-03, PYPSA-01) are kept in the helper's `PO
 This AI review compared earlier tests with public code, issues and contribution rules. It included the focused coefficient, constructor and derivative checks above. The full suites were not repeated, except three pandapipes test folders for PANDAPIPES-01. A bounded search can miss related work. None of these local results establishes maintainer acceptance, deployment or avoided emissions.
 
 Use human-written descriptions for [PyPSA](https://github.com/PyPSA/PyPSA/blob/fe3ff3d7bc567b4c51e6bc747ed79d5b928a6492/.github/ISSUE_TEMPLATE/bug_report.yaml) and [atlite](https://github.com/PyPSA/atlite/pull/567). [pvlib](https://github.com/pvlib/pvlib-python/blob/ebdc82bd1b5bf2d176cb3fc3b2b8e05030d01a5e/AGENTS.md) requires human review and posting, discussion and an invitation before writing a fix. Set aside the earlier pvlib patches. Recheck the current project rules and open work before any report.
+
+## Independent check, 24 December 2026
+
+An AI session rechecked two items before any report. This is not maintainer or expert review. Nothing was posted.
+
+**OCHRE-01: post a corrected copy.**
+
+- **Upstream.** The default branch `main` is at `0bf05035` (30 November 2025). `dev` is at `92a78e41` (4 June 2026). Neither has changed since 21 December.
+- **Defect.** Present on both. `run_zip` uses the real coefficients for reactive power and the reactive ones for real power, at `ochre/Equipment/Equipment.py` lines 220–221 on `main` and 215–216 on `dev`.
+- **Bug, not convention.** The constructor labels the vectors real and reactive. Until July 2023 the method used `Zp`, `Ip`, `Pp` for real power. Commit [e12880d](https://github.com/NatLabRockies/OCHRE/commit/e12880ddc5648b9276c7dca9a20bbd9003fd221d) introduced the vectors and the swap.
+- **Arithmetic.** The upstream method, extracted and run alone, gives 2.0 kW and 0.9025 kvar. The correct pair is 1.805 kW and 1 kvar.
+- **Duplicates.** None found. [Issue 11](https://github.com/NatLabRockies/OCHRE/issues/11) is about parameter values. [Issue 107](https://github.com/NatLabRockies/OCHRE/issues/107) is about updating voltage within a time step.
+- **Corrections.** The copy adds the commit history. It also says that the voltage input does not appear to reach equipment in a dwelling run, so users may see no effect today.
+
+**PANDAPIPES-02: post a corrected copy, after one run of its example.**
+
+- **Upstream.** The default branch `develop` is at `722f4961` (22 December 2026). `create.py` is unchanged since 21 December. `pipe_component.py` changed, but the fallback did not. It moved to lines 172–173.
+- **Defect.** Present. `create_pipe` sets `text_k=0` at `src/pandapipes/create.py` line 469. The three sibling constructors use `None`.
+- **Bug, not convention.** The docstring gives `None` as the default. The [parameter table](https://github.com/e2nIEE/pandapipes/blob/722f4961d5e81c0258774815d385aafdc7597fc8/doc/source/components/pipe/pipe_par.csv#L12) requires a value above 0. A June 2024 commit set `None`, and merge [a1df0a7](https://github.com/e2nIEE/pandapipes/commit/a1df0a7ca680bf9394a7ae54d8813dd2210c7fb4) replaced it with 0. The default was 293 in 0.10.0 and 0 in 0.11.0.
+- **Arithmetic.** A hand calculation with constant heat capacity gives 88.37 kW at 0 K and 18.51 kW at 10 °C for the one-pipe case above. The recorded solver results are 88.35 and 18.51 kW.
+- **Duplicates.** None found. [PR 895](https://github.com/e2nIEE/pandapipes/pull/895) adds a heat loss output and does not change the default.
+- **Corrections.** The copy updates the links and line numbers, adds the history and a runnable pipe example, and follows the bug template.
+
+**Not checked.** Neither package was installed or run in this session. The search covered GitHub issues and pull requests by keyword, so a report in other words could be missed. The pandapipes bug template asks for a dependency list, which must come from the person who runs the example. Neither project's contribution files that were read state a rule on AI assistance. Both copies disclose it.
