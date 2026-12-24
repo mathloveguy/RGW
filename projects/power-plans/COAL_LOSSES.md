@@ -22,7 +22,7 @@ The gap follows gas prices. In 2022 coal at the same three groups cost about $3.
 
 ## Two plants to ask about first
 
-**Bowen (Georgia Power) cost $50–54 per MWh in fuel, while Southern's marginal cost averaged $31–33 over the same hours.** It lost money in 23 of 24 months, $432 million in all.
+**Bowen (Georgia Power) cost $50–54 per MWh in fuel, while Southern's marginal cost averaged $31–33 over the same hours.** Bowen's fuel cost exceeded its output's value at that marginal cost in 23 of 24 months, by $432 million in those months.
 
 - Georgia Power's own federal filing gives the same fuel cost: $54.5 and $51.0. Its combined-cycle gas plants cost $29 and $27.
 - Old contracts do not obviously explain it. In the fuel receipts, 91% of Bowen's 2023 contract coal and 86% of its 2024 contract coal came under contracts that first delivered that same year, at $5.03 and $5.17 per MMBtu. They could be renewals, or yearly entries for longer deals.
@@ -36,10 +36,11 @@ The gap follows gas prices. In 2022 coal at the same three groups cost about $3.
 
 - **Method** ([testimony](https://cleanenergy.org/wp-content/uploads/PD-Goggin-Testimony-DN56765.pdf), pages 6–12 and 22): hour by hour, June 2023 to February 2026, each Bowen and Scherer unit's marginal production cost, supplied by Georgia Power, against the company's day-ahead forecast of system lambda. A loss counts only if shutting down and restarting would have cost less. Hours under a must-run designation are left out. Only Georgia Power's ownership share is counted.
 - **What is hidden:** the public version blacks out results by unit, the share of hours and the amount in must-run hours.
-- **Company's answer** ([rebuttal](https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226356/107634), main panel): it says it does not dispatch uneconomically. The analysis omits minimum downtime, transmission, environmental and fuel limits and reserves, and holds lambda fixed although removing large units would change it. The last point applies to our method too. The intervenors [replied](https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226581/107845) (pages 8–9) that even a seven-day minimum downtime changes the total by less than $1 million.
+- **Company's answer** ([rebuttal](https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226356/107634), main panel): it says it does not dispatch uneconomically. The analysis omits minimum downtime, transmission, environmental and fuel limits and reserves, and holds lambda fixed although removing large units would change it. The last point applies to our headline figures too; the rows "after allowing for costlier gas" adjust for it. The intervenors [replied](https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226581/107845) (pages 8–9) that even a seven-day minimum downtime changes the total by less than $1 million.
 - **Staff's position** ([testimony](https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226174/107509), "Coal Review"): whether units ran uneconomically was "not clear". The company had said it could not tell whether a unit ran to manage coal stocks or because of an operating limit. Staff proposed a $10.0 million cut, for other matters.
 - **Order** ([order adopting stipulation](https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227445/108707), pages 7–10): the $152 million was rejected, with no finding on prudence either way. The fuel balance was cut by $13.0 million in a settlement. Higher-than-market coal purchases are limited to 15% of purchases. We found no required report or study on coal commitment. The next fuel case is due by 28 February 2029.
 - **The vote:** Commissioner Hubbard moved to hold back $15.2 million, a tenth of the estimate, unless the company justified the dispatch ([unofficial machine transcript](https://records.gapublicservice.org/transcript/2026-05-28-committee/), 21:43). The motion was voted down, according to an [intervenor's release](https://cleanenergy.org/press-archive/public-service-commission-passes-georgia-power-s-costs-to-ratepayers/).
+- **A second motion:** he also moved to add uneconomic coal dispatch to a review of real-time pricing (same transcript, 21:43). It was voted down too (same release). The review continues in this docket, to end by 31 December 2026, with hourly real-time-pricing generation and dispatch data from the company ([order](https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227445/108707), page 9).
 
 Our figures for the same two plants, by calendar year (losing months only, $ million):
 
@@ -61,7 +62,18 @@ The periods do not match exactly. But 2024–2025 lies wholly inside his window,
 | Must-run | Excluded | Included |
 | Start-ups | Counted | Ignored |
 
-Three differences should make ours larger. Must-run hours are in. Restart costs are ignored. And the company [told staff](https://cleanenergy.org/wp-content/uploads/PD-Goggin-Testimony-DN56765.pdf) (page 15 and its attached response STF-PIA-1-3) that its marginal cost leaves out some coal transport charges until a contract minimum is met, while a delivered price includes what was paid. Other differences could go either way, and we cannot size any of them without the hidden data. Neither figure shows how much was imprudent.
+The methods differ in these ways. Page numbers are those printed in the [testimony](https://cleanenergy.org/wp-content/uploads/PD-Goggin-Testimony-DN56765.pdf).
+
+- **Scherer's owners (makes ours larger).** We count the whole plant. He counts only Georgia Power's share of each unit (pages 8–9).
+- **Coal price (direction not known).** We use the average delivered price. He uses the company's marginal cost (page 15), which its attached response STF-PIA-1-3 describes as a replacement cost. Ours is larger if replacing coal was cheaper than that average, and smaller if it was dearer.
+- **Transport charges (makes ours larger).** Where a contract has a minimum and deliveries are forecast below it, the company leaves the charges covered by the shortfall penalty out of marginal cost (page 15 and STF-PIA-1-3). A delivered price includes what was paid.
+- **Variable operation and maintenance (makes ours smaller).** His cost includes it (page 4). Ours counts fuel only.
+- **Netting (makes ours smaller).** We offset gaining hours against losing hours within each month. He adds up only events with a net cost (pages 7 and 9).
+- **Must-run hours (makes ours larger).** He leaves them out (pages 6 and 12). We include them.
+- **Start-ups (makes ours larger).** He counts restart costs (page 7). We ignore them.
+- **Yardstick (either way).** He uses the day-ahead forecast of lambda (page 8). We use lambda as filed with FERC.
+
+The testimony does not show which of these is largest, and we cannot size them without the hidden data. Neither figure shows how much was imprudent.
 
 North Carolina has a parallel. In the 2025 Duke Energy Progress fuel case ([docket E-2, Sub 1358](https://cleanenergy.org/wp-content/uploads/2025.09.02-PUBLIC-REDACTED-Direct-Testimony-of-M.-Goggin.pdf)), Goggin applied a similar hourly test to Mayo and Roxboro for April 2024 to March 2025. The public version hides the dollar result, and we did not find what the commission decided on it. We found no similar estimate for TVA. Our search was short.
 
@@ -98,3 +110,7 @@ A plant-by-plant [table](coal_losses.csv) covers 2021–2025. To rebuild it, run
 ```bash
 python coal_losses.py CACHE_DIR coal_losses.csv
 ```
+
+## Independent check, 24 December 2026
+
+A second AI session compared this note with the testimony, rebuttal, post-hearing brief, staff testimony, order, hearing transcript and release, and with [coal_losses.csv](coal_losses.csv); it corrected the list of differences from the witness's method, the remark about fixed lambda and the wording on Bowen, and added the second motion. The checked figures matched, but the script was not rerun, the North Carolina decision was not searched again and the machine transcript was not checked against a recording. This is not legal or expert review.
