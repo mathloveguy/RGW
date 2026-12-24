@@ -1,10 +1,10 @@
 # EU_UNTRANSPOSED: uneven cable cores on the IEEE European feeder
 
-[European feeder limits](EU_RETURN.md) · [Cable matrices](CABLE_MATRICES.md) · [Untransposed lines](UNTRANSPOSED.md) · [Checker](eu_untransposed.py)
+[European feeder limits](EU_RETURN.md) · [Cable matrices](CABLE_MATRICES.md) · [Untransposed lines](UNTRANSPOSED.md) · [Checker](eu_untransposed.py) · [Independent check](#independent-check-24-december-2026)
 
-**Replacing only the feeder's 95, 185 and 300 mm² class cables changes almost nothing, because little of the feeder uses them: the 55-home cap does not move and the median single-site limit does not move. If every four-core main is given the uneven part of the published 95 to 300 mm² matrices, the feeder's transposed data overstate the single-site limits by up to 8.3% (export) and 7.2% (import), and the 55-home cap by 0.6–7.5%, depending on which phase faces the neutral.**
+**Replacing only the feeder's 95, 185 and 300 mm² class cables changes almost nothing, because little of the feeder uses them: the 55-home cap does not move and the median single-site limit does not move. If every four-core main is given the uneven part of the published 95 to 300 mm² matrices, the feeder's transposed data overstate the single-site limits by up to 8.3% (export) and 7.2% (import), and the 55-home cap by 0.6–7.5%, depending on which phase faces the neutral. The caps come from a search, not a proof.**
 
-24 December 2026. This is an AI model calculation without independent review. It uses a test feeder with assumed cable matrices, not a measured network. It says nothing about adoption or emissions.
+24 December 2026. This is an AI model calculation. A second AI recomputed the main numbers with separate code; no human expert has reviewed it. It uses a test feeder with assumed cable matrices, not a measured network. It says nothing about adoption or emissions.
 
 The second result is an assumption, not a data match. No published matrix was available for the sizes that carry most of the feeder's current.
 
@@ -78,7 +78,7 @@ Same convention as EU_RETURN: lines only, 230 V, 1 V bound, unity power factor, 
 
 In scenario 1 up to 1.4% comes from the changed average impedance, not from unevenness.
 
-Certified limits for scenario 3, in W per phase:
+Limits for scenario 3, in W per phase. The brackets behind them are certified for the rounded path matrix (section 8):
 
 | Bus | Return | Export, transposed → untransposed | Import, transposed → untransposed | Overstatement |
 |---|---|---:|---:|---:|
@@ -95,7 +95,7 @@ Certified limits for scenario 3, in W per phase:
 
 ## 5. All 55 homes at one cap
 
-Each home is single-phase on its IEEE phase and may use anything from zero to the cap at unity power factor. The bound is 1 V of negative-sequence voltage at all 906 buses. The transformer and the 1.05 pu source are included.
+Each home is single-phase on its IEEE phase and may use anything from zero to the cap at unity power factor. All homes export or all import. The caps do not cover some homes exporting while others import. The bound is 1 V of negative-sequence voltage at all 906 buses. The transformer and the 1.05 pu source are included.
 
 | Case | Export cap (W per home) | Import cap (W per home) |
 |---|---:|---:|
@@ -106,13 +106,13 @@ Each home is single-phase on its IEEE phase and may use anything from zero to th
 | Scenario 3, core n: A faces the neutral | 651.2 (1.5%) | 629.9 (1.4%) |
 | Scenario 3, bonded: B / C / A faces the neutral | 624.9 / 642.1 / 656.8 (5.7 / 2.9 / 0.6%) | 605.2 / 615.5 / 635.1 (5.5 / 3.8 / 0.6%) |
 
-Brackets give the overstatement. **The feeder data imply no core assignment**, so the range is the result. Both rotation senses give the same caps to 0.1 W. What matters is which phase sits opposite the neutral.
+Brackets give the overstatement. **The feeder data imply no core assignment**, so the result is a range. It covers one common assignment along the whole feeder. Both rotation senses give the same caps to 0.1 W. What matters is which phase sits opposite the neutral.
 
 In the transposed case the worst pattern is all 21 homes on phase A at the cap and the rest off.
 
 ## 6. Joints
 
-Core rotation at joints is unknown. The feeder files do not mark joints. Two cases bracket it, both for scenario 3:
+Core rotation at joints is unknown. The feeder files do not mark joints. Two cases were tried, both for scenario 3. They are examples, not bounds on every possible sequence of joints:
 
 * **No rotation.** The numbers above. For one site, no mixture of assignments can raise the first-order voltage by more than 0.7% over one common assignment. That is a first-order floating-point estimate, not a proof. For 55 homes, no mixture was shown to be harmless; none of the random draws exceeded the common-assignment worst case.
 * **Random rotation.** Each cable run between branches or code changes gets a random assignment.
@@ -132,7 +132,7 @@ Using R12's seven phase patterns only, scenario 3 with core n moves the multipli
 
 ## 8. Certified and floating point
 
-* **Certified:** the section 4 table for buses 34, 406 and 899, both returns and both rotation senses, using rational interval arithmetic from [geis_limits.py](geis_limits.py). Theorem A of [UNTRANSPOSED_CORNERS](UNTRANSPOSED_CORNERS.md) holds in each case. The path matrix is formed in floating point, scaled and rounded to six decimals before certification. The certificate covers that rounded matrix.
+* **Certified:** the section 4 table for buses 34, 406 and 899, both returns and both rotation senses, using rational interval arithmetic from [geis_limits.py](geis_limits.py). Theorem A of [UNTRANSPOSED_CORNERS](UNTRANSPOSED_CORNERS.md) holds in each case. The path matrix is formed in floating point, scaled and rounded to six decimals before certification. The certificate covers that rounded matrix only. The rounding error is not included in the brackets, and the conversion to watts is floating point. A floating-point estimate puts the effect of the rounding at about 0.06 W at bus 34 and below 0.02 W at buses 406 and 899, less than the bracket widths.
 * **Floating point:** everything else. The section 4 ranges use the seven on/off corners.
 * **Searched, not proved:** the 55-home caps. The search tries the first-order worst patterns in 72 directions at each load bus, and all whole-phase patterns. Switching any one home to the other end or to one half never raised the voltage above 1 V.
 
@@ -151,3 +151,29 @@ python3 projects/grid-envelopes/eu_untransposed.py European_LV_Test_Feeder_v2.zi
 ~~~
 
 Needs numpy. One process, about 25 s and 110 MB, 3/3 checks. The archive is the pinned IEEE file described in [EUROPEAN](EUROPEAN.md#reproduce). The cable values are from Urquhart and Thomson, [Cable impedance data](https://repository.lboro.ac.uk/articles/dataset/Cable_impedance_data/9513170), CC BY-NC 3.0, read from [cable_matrices.py](cable_matrices.py).
+
+## Independent check, 24 December 2026
+
+A second AI wrote [eu_untransposed_check.py](eu_untransposed_check.py) with its own reader, a nodal-admittance model, exact voltage sensitivities and its own pattern search. It imports only the transcribed cable data. This is an AI check in floating point, not a proof or an expert review.
+
+| Quantity | Note | Check |
+|---|---:|---:|
+| Transposed cap, export / import (W) | 660.7 / 638.7 | 660.66 / 638.71 |
+| Scenarios 1 and 2, all assignments | 660.7 / 638.7 | same within 0.02 |
+| Scenario 3, core n, export, B / C / A faces the neutral | 614.7 / 635.3 / 651.2 | 614.7 / 635.3 / 651.2 |
+| Scenario 3, core n, import | 595.6 / 609.4 / 629.9 | 595.6 / 609.4 / 629.9 |
+| Scenario 3, bonded, export | 624.9 / 642.1 / 656.8 | 624.9 / 642.1 / 656.8 |
+| Scenario 3, bonded, import | 605.2 / 615.5 / 635.1 | 605.2 / 615.5 / 635.1 |
+| One site, scenario 3, core n, export / import (%) | 3.3–8.3 / 2.8–7.2 | 3.32–8.32 / 2.80–7.16 |
+| One site, scenario 3, bonded, export / import (%) | 2.5–6.2 / 2.0–5.2 | 2.47–6.23 / 1.98–5.16 |
+
+* **No counterexample was found.** At each transposed cap, 25 random ascents with single-home changes and 4,000 random partial-power patterns gave no voltage above 1 V. The worst pattern is again the 21 homes on phase A, at bus 906.
+* **Joints.** Choosing the core assignment of each cable run separately, to raise the first-order voltage at buses 906 and 899, led back to one common assignment and the same lowest caps. This is a local search.
+* **Random rotation.** New draws (20 for the cap, 30 for one site) gave these mean overstatements for export / import: 0.9 / 1.1% for the cap with core n, 0.5 / 0.8% for the cap bonded, 1.8 / 1.1% for one site with core n and 1.3 / 0.8% for one site bonded. The means for the cap move by several tenths of a point between sets of draws, so section 6 gives them too precisely.
+* **"Uneven part only"** leaves Z1 and Z0 of every code unchanged to rounding. If each whole matrix is instead scaled to the code's own R1, the cap overstatement is 1.2–9.4% rather than 0.6–7.5%.
+* **Mixed directions are a different and tighter case.** If some homes may export while others import, the transposed cap is about 353 W, with the A homes exporting and the B and C homes importing. This too is a search result.
+* **Reading the percentages.** An overstatement of 8.3% means the limit itself falls by 7.7%, and 7.5% means a fall of 7.0%.
+
+**Corrected in the text:** the joint cases were said to "bracket" the unknown rotation; the assignment range is now limited to one common assignment; the caps are marked as searched in the summary and as one-direction only; and the certificate is stated not to include the rounding error or the conversion to watts. No number changed.
+
+**Not checked:** the interval certificates themselves (only their values, in floating point), section 7, the 185 mm² variant, the transcription of the cable data against its source, and the shared model choices such as the source X/R of 4.
