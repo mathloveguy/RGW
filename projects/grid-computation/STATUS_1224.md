@@ -89,3 +89,7 @@ The reruns used pandas 3.1.2 and pyarrow 27.0.0 from PyPI in a temporary environ
 - The list of 404 missing wind and solar plants, and the RUS, EIA and FERC source files.
 - ReEDS geothermal dollar years and the green-pricing revenue question.
 - Issue searches were by keyword and can miss a report worded differently. GitHub's rate limit stopped the last API searches for PyPSA-USA and CodeCarbon. Narrow web-page searches found nothing relevant. We did not search mailing lists, forums, or private reports to agencies.
+
+## Second check, 24 December 2026
+
+A second AI session compared this note's statements about upstream state with GitHub's public records the same day. This is an AI check, not review by the maintainers. It confirmed the state and dates of the cited pull requests and issues, the cited line numbers in PUDL, and that the 25 rows add up to 22 standing, 2 fixed and 1 undecided. It found nothing to correct. It did not rerun the data checks or recount rows.

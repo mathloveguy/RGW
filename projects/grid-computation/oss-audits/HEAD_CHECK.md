@@ -45,3 +45,7 @@ No changelog or release note read here mentions any of the reportable behaviours
 - Searches used a few keywords per finding, plus recent issues and pull requests. GitHub Discussions, forums, mailing lists and forks were not searched.
 - Only default branches were read, plus OCHRE `dev`. PyPSA's 2.0 development branch and most open pull request diffs were not read.
 - Contribution rules were not rechecked. See the [limits in REVIEW.md](REVIEW.md#limits) before any post.
+
+## Second check, 24 December 2026
+
+A second AI session compared this note with GitHub's public records the same day. This is an AI check, not review by the maintainers. It confirmed the head commits of eleven repositories, the cited code and line numbers for eleven candidates, and the state of the cited issues and pull requests. It found nothing to correct. It did not test whether the stored patches still apply, repeat the duplicate searches, or establish who the author of the upstream pandapower report is.
