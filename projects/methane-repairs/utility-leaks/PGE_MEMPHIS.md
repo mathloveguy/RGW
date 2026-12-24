@@ -215,3 +215,55 @@ This is an AI reading of public documents without independent review. A counting
 **One question for PG&E, or for the California commission to put to it:** For report 20260560, which open records did you count as "known leaks scheduled for repair", by grade and above or below ground, and why were open Grade 2 leaks with repair deadlines not among them?
 
 **Second check.** A second AI session checked this section on 24 December 2026. This is an AI check, not expert review. It compared the year-end definition in the 2010 and rev 6-2023 archive copies and in the 2017, 2021 and 2026 reginfo.gov copies (fetched again), and the page numbers of the other filing copies in the first session's downloads. The definition and pages match. Rev 6-2023 words the general definition of "leak" differently from the 2010 copy, but not the year-end line. The interpretation file (first session's copy), its filed 2009 form (page image), Federal Register pages 31910 and 31954, the two workpaper pages and the PG&E values for 2010–25 in the PHMSA archive also match. Changed above: added the 2023 proposed revision, which the section had missed; made clear that 25,700 is the year-end line; added the notice's remark on repair totals. Not rechecked: the rev 12/05 scan pages, and PG&E's 2010 cover letter, which was not tried again.
+
+## SoCalGas open leaks by grade, 24 December 2026
+
+**SoCalGas's federal year-end count is far above its open Grade 1 and 2 leaks in all four years found (2015–18), so it is closer to a count that includes Grade 3. It matches all open graded leaks well only in 2016; it was 23% higher in 2017 and 63% higher in 2018.**
+
+This is an AI reading of public filings without independent review. The California counts are distribution mains and services. The federal count may differ in scope (other assets, above-ground leaks) and in the date of the count. A difference in counting rules is not evidence of under-reporting. Leak counts are not measured emissions.
+
+**SoCalGas**
+
+| Year-end | Grade 1 | Grade 2 | Grade 3 | Total | Federal | Federal / total |
+|---|---:|---:|---:|---:|---:|---:|
+| 2015 | 4 | 434 | 8,277 | 8,715 | 10,666 | 1.22 |
+| 2016 | 0 | 627 | 10,170 | 10,797 | 11,044 | 1.02 |
+| 2017 | 1 | 615 | 7,866 | 8,482 | 10,463 | 1.23 |
+| 2018 | 0 | 789 | 7,881 | 8,670 | 14,151 | 1.63 |
+
+- **2015:** neither. The federal count is 22% above all open graded leaks, and 24 times Grade 1 plus 2.
+- **2016:** all open leaks including Grade 3 (within 3%).
+- **2017 and 2018:** neither. The gap is 1,981 and 5,481 leaks. The cause was not found.
+- **So the match is not stable.** Grade 1 plus 2 alone was at most 789 in these years.
+
+**San Diego G&E**
+
+| Year-end | Grade 1 | Grade 2 | Grade 3 | Total | Federal | Federal / total |
+|---|---:|---:|---:|---:|---:|---:|
+| 2015 | 0 | 20 | 1 | 21 | 74 | 3.52 |
+| 2016 | 0 | 22 | 0 | 22 | 20 | 0.91 |
+| 2017 | 0 | 2 | 0 | 2 | 19 | 9.50 |
+| 2022 | 0 | 2 | 0 | 2 | 6 | 3.00 |
+| 2023 | 0 | 3 | 0 | 3 | 22 | 7.33 |
+
+SDG&E's counts are too small to test a rule by ratio. It had almost no open Grade 3 leaks in these years, and its federal count was above its total in every year but 2016. Its 2018 filing shows 15 Grade 2 leaks carried into 2017; the joint report shows 22 open at the end of 2016. The difference is not explained.
+
+**PG&E, for contrast** (values above and in [pge_open.csv](pge_open.csv)): its federal count matches neither definition steadily. It was 94 and 52 in 2015 and 2016, against 6,879 and 10,245 open Grade 1 to 3 leaks, and 0 in 2023–25.
+
+**Sources** (rows with pages in [socalgas_open.csv](socalgas_open.csv)):
+
+- [2016 joint staff report, Table 17](https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/safety-policy-division/reports/final-ry2016-gas-leak-abatement_01-02-18.pdf#page=30) (CPUC and CARB), as already recorded above.
+- [SoCalGas 2019 June report, Appendix 4](https://web.archive.org/web/20220126130229id_/https://www.socalgas.com/regulatory/documents/r-15-01-008/R1501008_SCG-2019_Annual_Report_Appendix_4_Distribution_Mains_Services.pdf), PDF p. 161, Internet Archive copy. It gives 8,482 leaks carried into 2018 (the 2017 year-end) and 8,670 remaining at 31 December 2018. The grades add up to both totals.
+- SDG&E Appendix 4 filings on the commission's document server: [2018](https://docs.cpuc.ca.gov/PublishedDocs/SupDoc/R1501008/1449/215914947.pdf), PDF p. 10, and [2024](https://docs.cpuc.ca.gov/PublishedDocs/SupDoc/R1501008/8259/570400998.pdf), PDF p. 5.
+- Federal values: PHMSA gas distribution archive, field KNOWN_LEAKS, report years as shown.
+
+**Not obtained.**
+
+- SoCalGas year-ends 2019–25.
+- SoCalGas's regulatory page refused automated access (bot check). It was not bypassed.
+- The archive copies of SoCalGas's Appendix 4 for 2022 and 2023 data are cut off at 1 MB, before the summary table. The copy for 2017 data is cut off too.
+- The Internet Archive's search was offline for part of the session.
+- No SoCalGas Appendix 4 for later years turned up on docs.cpuc.ca.gov in a few searches. Other utilities' filings are there, so SoCalGas's may be too.
+- SDG&E year-ends 2018–21 and 2024–25 were not looked up.
+
+**A lead for PG&E, not reconciled.** A [PG&E 2024 June report, Appendix 4](https://docs.cpuc.ca.gov/PublishedDocs/SupDoc/R1501008/7548/533676297.pdf), PDF p. 225, shows 202, 1,576 and 11,933 open Grade 1, 2 and 3 leaks at 31 December 2023. The earlier 2023 row has 1,491 Grade 2 and 9,478 Grade 3, from the monitor's reports.
