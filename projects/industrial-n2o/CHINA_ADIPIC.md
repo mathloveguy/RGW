@@ -22,7 +22,7 @@ Without treatment, the plants would release 220–291 kg per tonne.
 
 China plans to bring N₂O per tonne of adipic acid down to leading international levels [by 2030](https://www.mee.gov.cn/ywdt/zbft/202508/t20250830_1126406.shtml), and intends to write emission and monitoring standards. A national [technical guideline](https://openstd.samr.gov.cn/bzgk/std/nd?no=2984) takes effect on 1 May 2027. The [provisional clause check and gas balance](CHINA_COVERAGE.md) show how a 90% equipment rate can coexist with less than 90% destruction across the plant. It should cover the whole year, including days when the equipment is off. A limit of 5 kg would allow only about 1% of output to go untreated.
 
-[China's national carbon market has not decided whether to cover this gas](CHINA_ETS.md). Credits stop once destroying N₂O becomes a legal duty. Earlier Chinese projects lost their reason to run when [credit sales ended](README.md), so a legal limit is what would make this cut last. The verification reports say no law requires treatment. They do not mention the 2025 plan or the guideline.
+We found [no published decision that China's national carbon market will cover this gas](CHINA_ETS.md). Credits stop once destroying N₂O becomes a legal duty. Earlier Chinese projects lost their reason to run when [credit sales ended](README.md), so a legal limit is what would make this cut last. The verification reports say no law requires treatment. They do not mention the 2025 plan or the guideline.
 
 The largest plant is outside this system. Chongqing Huafeng has no credits from this registry, and [Chongqing's carbon market gives it no reason to cut N₂O](CHONGQING.md).
 
