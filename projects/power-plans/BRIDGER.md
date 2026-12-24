@@ -8,7 +8,7 @@ Two items can change this decision. The [conversion cost audit](BRIDGER_COST.md)
 
 ## The two years that change the comparison
 
-The [draft Volume I, pp. 177–178](https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2027-irp/2027_IRP_Volume_I_Draft.pdf#page=195) and [Figures 9.28–30, pp. 218–220](https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2027-irp/2027_IRP_Volume_I_Draft.pdf#page=236) compare different dates and different replacement portfolios. Phase III LT Portfolio Data column H, filtered to JimBridger 3 and 4, confirms these approximate operating capacities after ignoring small placeholders.
+The [draft Volume I, pp. 177–178](https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2027-irp/2027_IRP_Volume_I_Draft.pdf#page=195) and [Figures 9.28 and 9.30, pp. 218 and 220](https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2027-irp/2027_IRP_Volume_I_Draft.pdf#page=236) compare different dates and different replacement portfolios. Phase III LT Portfolio Data column H, filtered to JimBridger 3 and 4, confirms these approximate operating capacities after ignoring small placeholders.
 
 | Portfolio | 2031 | 2032 | 2033–46 |
 |---|---|---|---|

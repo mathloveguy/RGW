@@ -2,6 +2,22 @@
 
 **Decision brief · 21 December 2026 · Unsent drafts**
 
+## Status on 24 December 2026
+
+"Unchanged" compares with our notes of 21–23 December. Read-only check. Nothing was submitted or registered.
+
+| Item | Date shown today | Source | Changed since 21 December? | Note |
+|---|---|---|---|---|
+| 1. PacifiCorp public-input meeting | 6–7 January 2027 | [November slides, pp. 89–90](https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2027-irp/PacifiCorp_2027_IRP_PIM_11.pdf#page=89); [Washington UTC calendar](https://www.utc.wa.gov/node/296) (9–4, Teams) | No | Tentative agenda only: study updates and draft-plan follow-up; final evaluations to be presented 6 January. The [company process page](https://www.pacificorp.com/energy/integrated-resource-plan/public-input-process.html) lists no 2027 meeting or agenda. |
+| 2. Michigan hearing, U-22127 and U-22168 | 7 January, 6–8 p.m. | [Event](https://www.michigan.gov/mpsc/commission/events/2027/01/07/public-hearing-ce-dte-irp); [notice](https://www.michigan.gov/mpsc/commission/news-releases/2026/12/17/mpsc-to-hold-virtual-public-hearing-jan-7-on-dte-electric-consumers-energy-long-range-electric-plans) | No | Email mpscedockets@michigan.gov or post; cite the case number. No written-comment deadline is stated. Testimony remains due 12 January (Consumers) and 4 February (DTE). E-docket scheduling orders were not reviewed. |
+| 3. TVA New Build Capacity 2032 | Comments by 29 January 2027 | [Federal Register](https://www.federalregister.gov/documents/2026/12/11/2026-25259/new-build-capacity-2032-environmental-impact-statement) | No later TVA notice found there since 11 December | nepa@tva.gov, online or post. TVA's project page refused automated access, so an extension posted only there and the 12 January Guthrie session were not rechecked. |
+| 4. Arizona Public Service plan, E-99999A-25-0058 | Stakeholder comments due 10 February 2027 | [APS slide 37](https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/IRP-Second-Public-Stakeholder-Meeting-Presentation_11122026.pdf#page=37) | No | This is a comment deadline, not a meeting. The commission docket and any later procedural order were not checked. |
+| 5. Idaho Power council | 11 February 2027, 9 a.m. Mountain | [Company page](https://www.idahopower.com/about-us/energy/planning-and-electrical-projects/our-twenty-year-plan/) | No | Webex; joining details and files not yet posted. Questions online or to irp@idahopower.com. |
+| 6. NIPSCO stakeholder meeting | 2 February 2027, 9 a.m. Central | [Company page](https://www.nipsco.com/our-company/about-us/regulatory-information/irp) | No | Listed as in person at Fair Oaks Farms, Indiana. No registration link or materials yet; materials are due seven days ahead. |
+| 7. Ameren Missouri, EO-2027-0098 | 25 February 2027 | [Rule text, unofficial copy](https://www.law.cornell.edu/regulations/missouri/20-CSR-4240-22-080) | Not verified from an official page | Our date is 150 days after the 28 September filing, when Staff, Public Counsel and intervenors may report deficiencies. It is not a meeting or a general public deadline. The commission docket and any order moving the date were not checked. |
+| 8. Dominion Virginia, PUR-2026-00163 | None found | [SCC site](https://www.scc.virginia.gov/) | Unknown | The SCC site blocks access from this location. Search found no order or comment date. Do not read this as proof that none exists. |
+| 11. Federal 202(c) orders | Latest 18 December 2026 | [DOE 2026 order list](https://www.energy.gov/ceser/2026-doe-202c-orders) | No | No later order listed. |
+
 **Start with Jim Bridger 3 and 4 in Wyoming.** [PacifiCorp operates the plant and owns two-thirds. Idaho Power owns the rest.](IDAHO_BRIDGER.md) Both companies are reviewing their plans. The [coal supply term runs through December 2027](https://www.pacificpower.net/content/dam/pcorp/documents/en/pacificpower/rates-regulation/oregon/filings/docket-ue-469-advice-26-010/200_Direct_Testimony_and_Exhibits_of_Jayson_D_Branch.pdf#page=5). Here is the question for either owner.
 
 > Before the next coal commitment, will both owners publish the last coal-burning date for each unit? Compare retirement and conversion on January 1, 2031, with the same reliability target. Show how winter demand would be met and whether the boilers would keep burning coal after a sale.
@@ -26,7 +42,7 @@ Only January 29 is a confirmed comment deadline in this table. Use the public te
 
 * Michigan accepts separate docket comments at `mpscedockets@michigan.gov`. The [joint notice, p. 3](https://openmpsc.com/files/c2/a00cs00002g6gD4AAI.pdf#page=3) requests a U-22127 reference. Lead the DTE comment with U-22168 and cite U-22127 as the companion case. Written comments are public. [January 12](CONSUMERS_COMMENT.md) and [February 4](DTE_COMMENT.md) are testimony dates for parties.
 * TVA accepts comments at `nepa@tva.gov`. Its [project page](https://www.tva.com/environment/environmental-stewardship/environmental-reviews/nepa-detail/new-build-capacity-2032) lists a January 12 information session in Guthrie, Kentucky.
-* The form linked from [PacifiCorp’s instructions](https://www.pacificorp.com/energy/integrated-resource-plan/comments.html) returned a 404 in one check. The draft header gives the planning email. Idaho Power accepts [questions online](https://www.idahopower.com/about-us/energy/planning-and-electrical-projects/our-twenty-year-plan/irp-questions-and-responses/).
+* The public input form linked from [PacifiCorp’s feedback page](https://www.pacificorp.com/energy/integrated-resource-plan/comments.html) loaded in a browser on 24 December; a command-line request for it returns a 404, which explains the earlier note. It asks for name, email and organization and carries a CAPTCHA. The draft header gives the planning email. Idaho Power accepts [questions online](https://www.idahopower.com/about-us/energy/planning-and-electrical-projects/our-twenty-year-plan/irp-questions-and-responses/).
 
 ## What justifies the priority?
 

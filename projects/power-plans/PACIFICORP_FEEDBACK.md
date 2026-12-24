@@ -4,7 +4,7 @@
 
 [Meeting 11, slides 90–92](https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2027-irp/PacifiCorp_2027_IRP_PIM_11.pdf#page=90) schedules final evaluations for **6 January 2027**, discussion on January 6–7 and February 17–18, and filing on March 31. Aim to reach the January discussion. These are planning milestones. No formal feedback cutoff was confirmed.
 
-[PacifiCorp’s public input process](https://www.pacificorp.com/energy/integrated-resource-plan/public-input-process.html) · [Participant instructions](https://www.pacificorp.com/energy/integrated-resource-plan/comments.html) · [Feedback form](https://csapps.pacificpower.net/public/stakeholder-feedback-form) · [Draft p. 23](https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2027-irp/2027_IRP_Volume_I_Draft.pdf#page=41) also gives irp@pacificorp.com. A check of the form URL returned a 404. Confirm the live route before use. Supply authorized name, email, organization and submission date separately. Identify the January meeting, specify the posting preference explicitly and assume public disclosure is possible. The following text uses public records and needs no private attachment.
+[PacifiCorp’s public input process](https://www.pacificorp.com/energy/integrated-resource-plan/public-input-process.html) · [Participant instructions](https://www.pacificorp.com/energy/integrated-resource-plan/comments.html) · [Feedback form](https://csapps.pacificpower.net/public/stakeholder-feedback-form) · [Draft p. 23](https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2027-irp/2027_IRP_Volume_I_Draft.pdf#page=41) also gives irp@pacificorp.com. The form loaded in a browser on 24 December; a command-line request for the same address returns a 404. Confirm the live route before use. Supply authorized name, email, organization and submission date separately. Identify the January meeting, specify the posting preference explicitly and assume public disclosure is possible. The following text uses public records and needs no private attachment.
 
 ---
 
@@ -14,7 +14,7 @@ Please include a dated review in Chapter 12 before the next material fuel or cap
 
 [Idaho Power’s December scenarios](https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/irp/2027/2027IRP_ModelingScenarios.pdf#page=6) include exiting its ownership interest. Would the boilers continue operating after a transfer? Please reconcile physical output, fuel and responsibility for closure with the co-owner. Include its 2030 conversion timing as a sensitivity.
 
-**Test direct retirement and gas conversion on the same date.** The two variants in Draft Volume I, Figures 9.28–30, leave coal in different years. BDG Retire operates on coal through 2032. BDG GCV converts in 2031. Under MN dispatch, 4.41 of the 4.81 million metric tonnes of additional direct CO₂ in BDG Retire occur in 2031 and 2032. Only 0.10 million tonnes separate the two portfolios after that. The gap also reflects changes elsewhere in the system.
+**Test direct retirement and gas conversion on the same date.** The two variants in Draft Volume I, Figures 9.28 and 9.30, leave coal in different years. BDG Retire operates on coal through 2032. BDG GCV converts in 2031. Under MN dispatch, 4.41 of the 4.81 million metric tonnes of additional direct CO₂ in BDG Retire occur in 2031 and 2032. Only 0.10 million tonnes separate the two portfolios after that. The gap also reflects changes elsewhere in the system.
 
 Please compare both options on January 1, 2031 and repeat for 2033. Include continued coal and the one-year conversion of Unit 3 in Base SC. Under the conversion outage on p. 165 that unit would provide at most seven months of gas service. Show January–May coverage and the incremental energy value after the outage. Can existing gas service for units 1 and 2 also support unit 3 on peak days? Price any additional reservations. Test shared site limits, storage charging rights and delays to the 751 MW Bridger-area wind selection.
 
@@ -25,3 +25,45 @@ Please explain the $656 million difference in retirement charges between the two
 **Publish the matched results.** In the December 15 workpapers, Base SC has 58–130 million metric tonnes less reported CO₂ and fewer gross purchases than Base MN across the five futures in 2027–46. Its unserved energy is higher in 2030 and 2044 in all five. Please identify the affected hours and locations and price a remedy. Separate customer payments, carbon valuations, risk adjustments and end effects. Report annual direct emissions and the sources and emissions of replacement purchases.
 
 The comparisons use the [draft workpapers](https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2027-irp/studies-support/2027%20IRP%20Draft%20Workpapers.zip), Phase III LT Portfolio Data and ST Generator_by_Category, Cost Summary, Emissions_Summary and ENS_DumpEnergy_Shortage. They were calculated with AI assistance and have not received independent expert review. They describe portfolios. They cannot attribute those changes to Jim Bridger alone.
+
+## Independent check, 24 December 2026
+
+An AI check of a shorter, unsent private version of this question against documents opened on 24 December. It is not expert review and nothing was sent or submitted.
+
+**Result.** The private version needed three edits, and a corrected private copy was prepared. It cited a figure range that includes an unrelated case, it left out a relevant Oregon requirement, and it asked whether a form is needed when PacifiCorp's page already requests one. The long public draft above cited the same range and reported the form as unavailable; both were corrected on 24 December.
+
+Sources: [Volume I draft][v1], [November 2026 slides, PIM 11][p11], [March 2026 slides, PIM 5][p5], [operating agreement][op], [Idaho Power 2025 Form 10-K][k], [Oregon testimony][tam], [Idaho scenario slides][ids], [public input page][pip], [participant feedback page][fb], [web form][form].
+
+| Claim checked (paraphrased) | Source and location | Finding |
+|---|---|---|
+| Discussion on 6–7 January 2027; final evaluations 6 January | PIM 11, slides 90–91; next meeting 17–18 February; filing 31 March | Confirmed. The agenda is tentative: study updates and draft IRP follow-up. |
+| Units 3 and 4 still burn coal (1 and 2 were converted in 2024) | Volume I, text on converted units and Table 8.1; PIM 11 unit table | Confirmed for the draft plan. |
+| PacifiCorp two-thirds and operator; Idaho Power one-third; mine co-owned in the same shares | 10-K, Item 1 | Confirmed. |
+| Bridger Coal Company supply runs through December 2027 | Oregon testimony of J. D. Branch, Table 1 (contracts as of March 2026), PDF p. 5; 10-K says deliveries through 2027 | Confirmed. Reserves allow an extension. Later rounds of that docket were not searched. |
+| Operating budget for 2028 is due 1 October 2027 | Operating agreement §5.4: annual budget for the next calendar year, submitted by PacifiCorp for Idaho Power's approval by 1 October; revision by 1 December if unapproved on 1 November. The 10-K lists the 2014 agreement as exhibit 10.1. | Confirmed as the filed text. Later amendments were not checked. |
+| Draft plan has a retirement case and a conversion case in Figures 9.28–9.30 | Volume I, pp. 177–178 and 218–220 | **Wrong range.** Figure 9.28 is retirement by 2033 and Figure 9.30 is conversion in 2031 (with unit 4 retired in 2033). Figure 9.29 is the case without Kemmerer Unit 1. Each figure compares a case with the preferred portfolio. |
+| Action plan belongs in Chapter 12 | Volume I, Chapter 12, p. 249 | Confirmed. The chapter is still a placeholder pending final results. |
+| Converted units are out from January to 1 June of the first year | Volume I, PDF p. 183 | Confirmed. |
+| Exit in Idaho Power's scenarios ends its ownership interest | Idaho December slides, slide 6 (labelled examples) | Confirmed. |
+| Model inputs were locked with the 14 October 2026 indicative portfolios | PIM 11, slide 91, quoting Utah Docket 23-035-10 order §§3.3–3.4 | Confirmed as PacifiCorp's slide states it. The order itself was not opened. |
+| Oregon asked for a units 3–4 plan that aligns with Idaho Power | PIM 5, slide 114, summarizing Order 26-054 of 24 February 2026 | **Missing from the private version; added.** The order itself could not be fetched. |
+
+**Already answered?** Searches of the 2027 slides (PIM 1–11), the posted 2027 feedback responses (through 2027.043), draft Volumes I–III and the 2025 IRP Update found no same-date retirement and conversion comparison, no unit-by-unit reconciliation with Idaho Power and no mention of the 2028 budget date. These were keyword searches, not a full reading. Volume I does record a variant that forces conversion and one that forces retirement, so ask for the matched-date run, not for those cases.
+
+**Route and timing on 24 December.**
+
+* The [public input page][pip] lists presentations through the 18 November meeting. No January agenda or slides were found there. The Volume I draft file is dated 30 November by the server. No response newer than 2027.043 was listed. No item posted since 21 December that answers the question was found.
+* The [participant feedback page][fb] asks for feedback after each meeting and asks participants to use the [web form][form]. No closing date for the January discussion was found on it.
+* The web form **loaded in a browser** on 24 December. A plain command-line request still returned 404, which explains the 21 December note. It requires first and last name, email, organization, topic, comment and a yes-or-no choice on posting to the IRP website, and it carries a CAPTCHA. Nothing was entered.
+* Volume I, p. 23, and PIM 11, slide 92, give irp@pacificorp.com for IRP messages. The posted response form 2027.043 also says to email completed forms there. The form says the company posts "appropriate feedback" according to the sender's choice. No redaction promise was found, so assume a posted item can show the sender's name and organization.
+
+[v1]: https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2027-irp/2027_IRP_Volume_I_Draft.pdf
+[p11]: https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2027-irp/PacifiCorp_2027_IRP_PIM_11.pdf
+[p5]: https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2027-irp/PacifiCorp_2027_IRP_PIM_5.pdf
+[op]: https://www.sec.gov/Archives/edgar/data/49648/000105787715000043/ida123114ex104.htm
+[k]: https://www.sec.gov/Archives/edgar/data/49648/000105787726000028/ida-20251231.htm
+[tam]: https://www.pacificpower.net/content/dam/pcorp/documents/en/pacificpower/rates-regulation/oregon/filings/docket-ue-469-advice-26-010/200_Direct_Testimony_and_Exhibits_of_Jayson_D_Branch.pdf#page=5
+[ids]: https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/irp/2027/2027IRP_ModelingScenarios.pdf#page=6
+[pip]: https://www.pacificorp.com/energy/integrated-resource-plan/public-input-process.html
+[fb]: https://www.pacificorp.com/energy/integrated-resource-plan/comments.html
+[form]: https://csapps.pacificpower.net/public/stakeholder-feedback-form
