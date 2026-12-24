@@ -75,7 +75,7 @@ The methods differ in these ways. Page numbers are those printed in the [testimo
 
 The testimony does not show which of these is largest, and we cannot size them without the hidden data. Neither figure shows how much was imprudent.
 
-North Carolina has a parallel. In the 2025 Duke Energy Progress fuel case ([docket E-2, Sub 1358](https://cleanenergy.org/wp-content/uploads/2025.09.02-PUBLIC-REDACTED-Direct-Testimony-of-M.-Goggin.pdf)), Goggin applied a similar hourly test to Mayo and Roxboro for April 2024 to March 2025. The public version hides the dollar result. We could not open the commission's order, so we [do not know how it ruled on the claim](NC_COAL_CASE.md); a later order shows only that new fuel factors took effect on 1 December 2025. For those two plants our csv gives at most $229 million over calendar 2024–2025, a ceiling for his twelve months and not an estimate. We found no similar estimate for TVA. Our search was short.
+North Carolina has a parallel. In the 2025 Duke Energy Progress fuel case ([docket E-2, Sub 1358](https://cleanenergy.org/wp-content/uploads/2025.09.02-PUBLIC-REDACTED-Direct-Testimony-of-M.-Goggin.pdf)), Goggin applied a similar hourly test to Mayo and Roxboro for April 2024 to March 2025. The public version hides the dollar result. We could not open the commission's order, so we [do not know how it ruled on the claim](NC_COAL_CASE.md); a later order shows only that new fuel factors took effect on 1 December 2025. For those two plants our csv gives at most $229 million over calendar 2024–2025, a cap on our own measure for his twelve months, not on his result, and not an estimate. We found no similar estimate for TVA. Our search was short.
 
 ## What to ask
 
