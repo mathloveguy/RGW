@@ -177,3 +177,38 @@ A second AI session checked this note. This is an AI check, not expert review. L
 **Confirmed.** No numeric transcription error was found in the tables or CSV rows. California year labels are data years, not filing years. PHMSA years are report (calendar) years.
 
 **Not checked.** The final 2024 federal instructions; a 2011 PHMSA interpretation of a PG&E question about this form, seen only in search results and possibly relevant; the utilities' own SB 1371 filings; a joint report for 2025 data (none found).
+
+## The federal field's rule, 24 December 2026
+
+**The federal instructions define the line, but no document found states how PG&E fills it today, and none explains a zero beside open Grade 2 leaks.** The definition names no grade and does not say what "scheduled" means. PG&E itself entered 25,700 for 2009, under a PHMSA reading that brought in above-ground non-hazardous leaks.
+
+This is an AI reading of public documents without independent review. A counting rule, or the lack of one, is not evidence of under-reporting. Leak counts are not measured emissions.
+
+**The wording.** From calendar year 2010 on, the instructions say the line is leaks "being monitored and scheduled for repair" at year-end. It includes temporary repairs awaiting a permanent one, and says these leaks are non-hazardous unless reclassified. The wording does not say whether a monitored leak with no repair date counts. On a plain reading, an open Grade 2 leak with a repair deadline belongs. That is this note's reading, not an agency ruling.
+
+| Document (body, date) | Page | What it says | Access |
+|---|---|---|---|
+| Instructions rev 12/05 (PHMSA; copy attached to the letter below) | letter PDF pp. 13–17 | No definition of the year-end line was found. | Opened (scan) |
+| [Instructions rev 01/11, calendar year 2010](https://web.archive.org/web/20201019175905/https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/docs/subdoc/3086/gdannualinstructionsphmsa-f-71001-1cy-2010-through-2014.pdf) (PHMSA, 2011) | PDF p. 5 | The definition above. | Archive copy, 19 October 2020 |
+| Same definition in OMB filing copies: [2014 draft](https://www.reginfo.gov/public/do/DownloadDocument?objectID=49952101), [2015 redline](https://www.reginfo.gov/public/do/DownloadDocument?objectID=57421901), [2017](https://www.reginfo.gov/public/do/DownloadDocument?objectID=71158201), [2018](https://www.reginfo.gov/public/do/DownloadDocument?objectID=80228201), [2020](https://www.reginfo.gov/public/do/DownloadDocument?objectID=101540101), [2021](https://www.reginfo.gov/public/do/DownloadDocument?objectID=108637001) (PHMSA) | PDF pp. 6, 8, 6, 11, 11, 10 | No change in the definition. | Opened |
+| [Instructions rev 6-2023, calendar year 2024 on](https://web.archive.org/web/2026id_/https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/2024-01/Current_2024_GD_Annual_Instructions_PHMSA%20F%207100.1-1%20(rev%206-2023)%20CY%202024%20and%20Beyond.pdf) (PHMSA) | PDF p. 6 | No change in the definition. | Archive copy (latest 2026 capture) |
+| [2026 revision proposal](https://www.reginfo.gov/public/do/DownloadDocument?objectID=175144800) (PHMSA, filed November 2026) | PDF p. 10 | No change in the definition. | Opened |
+| [PG&E letter of 23 April 2010](https://web.archive.org/web/20260508135934/https://www.phmsa.dot.gov/sites/phmsa.dot.gov/files/legacy/interpretations/Interpretation%20Files/Pipeline/2011/PG%26E-PI-10-0009-03-08-2011-Form%20F7100.1-1.pdf), in PHMSA's file PI-10-0009 | PDF p. 5 | 2009 scheduled leaks were 25,700. PG&E's older practice would have given about 5,600. It said the increase was all non-hazardous. | Archive copy, 8 May 2026 |
+| PG&E's 2009 annual report, Part F, same file | PDF p. 12 | Says stricter grading gave fewer "Grade 3 (monitor) leaks and more Grade 2 or 2+ (scheduled repair)" leaks. | Page image viewed |
+| [PHMSA interpretation PI-10-0009](https://web.archive.org/web/20260508135933/https://www.phmsa.dot.gov/regulations/title49/interp/pi-10-0009), 8 March 2011 | PDF pp. 1–2 | PG&E should keep reporting above-ground leaks, except non-hazardous ones fixed by lubrication, adjustment or tightening. PHMSA would consider clearer wording. It does not rule on the year-end line or on grades. | Opened (same file) |
+| [Leak detection and repair proposal](https://www.govinfo.gov/content/pkg/FR-2023-05-18/pdf/2023-09918.pdf), PHMSA-2021-0039, 18 May 2023 | 88 FR 31910, 31954 | Says operators need not report "the number of outstanding unrepaired leaks". Proposes unrepaired leaks by grade. No discussion of the existing line's inconsistency was found by text search. | Opened, searched |
+| [2023 rate case workpapers](https://docs.cpuc.ca.gov/PublishedDocs/SupDoc/A2106021/4584/454865293.pdf#page=96) (PG&E, filed 2021) | PDF pp. 96, 157 | Grade 3 leaks are rechecked yearly. A procedure says non-hazardous ungraded leaks "are scheduled for repair". Neither passage mentions the federal line. | Opened in part |
+
+**What this changes above.**
+
+- The 2024 instructions have now been read in an archive copy. Their wording matches the 2014 draft on this line.
+- The PI-10-0009 letter has now been opened. It is relevant to what counts as a leak, not to which open leaks are "scheduled".
+- PG&E's federal value was 12,233 for 2010, 8,064 for 2011, 4,408 for 2012 and 151 for 2013. No document found explains the drop. It was also 0 for 2019 and 2020.
+- PG&E's archive rows for 2017–25 have no Part F note.
+- The ungraded meter leaks are a second group that PG&E's own procedure calls scheduled. Their year-end number was not looked up.
+
+**Not opened.** PG&E's cover letter for its 2010 report (the California commission's file server returned "not found" and no archive copy exists). An omb.report copy of the 2026 filing refused access; the reginfo.gov copy was used. Some Internet Archive searches failed while the service was down. PG&E's comments in PHMSA-2021-0039, its testimony in R.15-01-008 and the safety division's audits were not searched in full. No NTSB statement on this line was looked for in depth.
+
+**Unknown.** PG&E's current rule, when it changed, and whether PHMSA or the state has ever questioned the zero.
+
+**One question for PG&E, or for the California commission to put to it:** For report 20260560, which open records did you count as "known leaks scheduled for repair", by grade and above or below ground, and why were open Grade 2 leaks with repair deadlines not among them?
