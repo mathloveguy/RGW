@@ -2,7 +2,7 @@
 
 **Unsent · 20 December 2026 · [Co-owner comparison](IDAHO_BRIDGER.md) · [Hourly evidence](IDAHO_CLOCK.md)**
 
-The [IRP calendar](https://www.idahopower.com/about-us/energy/planning-and-electrical-projects/our-twenty-year-plan/) lists February 11, 2027 at 9 a.m. Mountain for an analysis check-in. Send early enough to inform modeling. The meeting is a planning milestone. No question deadline was confirmed. The utility accepts questions through [its IRP form](https://www.idahopower.com/about-us/energy/planning-and-electrical-projects/our-twenty-year-plan/irp-questions-and-responses/) or irp@idahopower.com. Use only authorized contact information and assume questions may be public. **Before sending,** confirm the $2,690 wind and $1,400 battery costs in Appendix C, because they were read only from search results ([details](RENEWABLE_COSTS.md#limits)). The following text stands alone.
+The [IRP calendar](https://www.idahopower.com/about-us/energy/planning-and-electrical-projects/our-twenty-year-plan/) lists February 11, 2027 at 9 a.m. Mountain for an analysis check-in. Send early enough to inform modeling. The meeting is a planning milestone. No question deadline was confirmed. The utility accepts questions through [its IRP form](https://www.idahopower.com/about-us/energy/planning-and-electrical-projects/our-twenty-year-plan/irp-questions-and-responses/) or irp@idahopower.com. Use only authorized contact information and assume questions may be public. The $2,690 wind and $1,400 battery costs were confirmed against Appendix C on 24 December ([check below](#independent-check-24-december-2026)). The following text stands alone.
 
 ---
 
@@ -21,3 +21,28 @@ Please repeat the comparison using the revised hourly forecast and a delayed lar
 **Related question on costs.** The 2025 IRP input table lists a plant cost of $2,690 per kW for new wind, in 2026 dollars. Four wind farms finished by PacifiCorp, Portland General Electric and Puget Sound Energy in 2024 and 2025 cost $1,917 to $2,402 per kW in their owners' 2025 FERC Form 1 filings, an average of $2,057. The table lists four-hour batteries at $1,400 per kW, below the $1,615 average that Idaho Power reported for its own five batteries. What are the sources of these two figures, and will the 2027 IRP use recent bids or completed projects?
 
 The calculations above use public records and AI assistance. They have not received independent expert review.
+
+## Independent check, 24 December 2026
+
+This is an AI check, not expert review. Nothing was sent or submitted. Sources were opened on 24 December.
+
+| Claim | Source location | Finding |
+|---|---|---|
+| Analysis check-in on 11 February 2027, 9 a.m. Mountain | [Plan page](https://www.idahopower.com/about-us/energy/planning-and-electrical-projects/our-twenty-year-plan/) | Confirmed |
+| Slide 6 lists coal, gas conversion and exit. Exit means retiring the ownership interest | [Scenario slides](https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/irp/2027/2027IRP_ModelingScenarios.pdf#page=6) | Confirmed. The slide is marked draft. Its "examples" footnote applies to nuclear and geothermal, not Bridger |
+| The 2025 plan modeled coal through 2029, then conversion or exit | [2025 plan, PDF p. 64](https://s26.q4cdn.com/720254477/files/doc_downloads/sustainability/2025-IRP-Final.pdf#page=64) | Confirmed |
+| Company website: scheduled to leave coal at Bridger by the end of 2030 | [Coal page](https://idahopower.com/about-us/energy/energy-sources/our-path-away-from-coal/) | Confirmed. This is a year later than the modeled date |
+| Table 10.2 and Appendix C: conversion against Powder River Basin coal gives 18.94–20.11 million t less CO2 for $18–98 million more | [2025 plan, PDF p. 126](https://s26.q4cdn.com/720254477/files/doc_downloads/sustainability/2025-IRP-Final.pdf#page=126); Appendix C, printed pp. 85–86 (PDF pp. 93–94) | Confirmed |
+| No New Gas case keeps a 350 MW conversion in 2030 | [Appendix C, PDF p. 76](https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Appendix%20C.pdf#page=76) | Confirmed |
+| Load Shift: $27 million lower, before program and added reserve costs; 6–10 p.m. moved to 10 a.m.–2 p.m. | 2025 plan, chapters 9 and 11 | Confirmed |
+| New wind $2,690 per kW and four-hour battery $1,400 per kW, 2026 dollars | [Appendix C, PDF p. 30](https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Appendix%20C.pdf#page=30) | Confirmed. These are overnight plant costs, before interconnection |
+| 2028 operating budget due to Idaho Power by 1 October 2027; approval by 1 November, else revision by 1 December | [Operating agreement, section 5.4](https://www.sec.gov/Archives/edgar/data/49648/000105787715000043/ida123114ex104.htm) | Confirmed for the 2014 text. Later amendments not checked |
+| Wind farm and battery comparison costs, Form 714 growth figures, Form 1 and Form 714 peaks | Repository files | Not checked |
+
+**Private short text.** The unsent short version is not the text above. A corrected private copy was made. It asks about both coal end dates, 1 January 2030 and 1 January 2031, and dates the budget question.
+
+**Already answered?** No answer was found. The questions page shows no posted responses. The newest materials listed are from 10 December.
+
+**Route and timing today.** The [form](https://tools.idahopower.com/forms/IrpQuestionsAndResponses/Submit) requires name, email twice, phone, title, organization, topic and a question of up to 1,000 characters. It asks the sender to acknowledge the privacy policy and terms, and the page loads a CAPTCHA. Email to irp@idahopower.com also works. Relevant questions and comments by either route are published with Idaho Power's responses. The company says it responds within two weeks. No question deadline and no date change were found.
+
+**Not checked.** Idaho commission orders (the site did not answer), the 10-K and 10-Q (not reopened), procurement and contract status, and any email-specific rules.
