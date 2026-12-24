@@ -1,6 +1,6 @@
 # Can a model predict a well it has never seen?
 
-**The choice of test changes the measured error.** In a public Queensland dataset the same depth and distance model gives a root mean squared error of 1.44 m³/t for withheld intervals and 1.75 m³/t for withheld wells. Holding out bands of longitude raises this to 2.25 m³/t. A test of a proposed new hole should withhold entire locations, choose distances relevant to the mine plan and examine individual seams.
+**The choice of test changes the measured error.** In a public Queensland dataset the same depth and distance model gives a root mean squared error of 1.44 m³/t for withheld random groups of intervals (matched in size to the wells, mean of 20 shuffles) and 1.75 m³/t for withheld wells. Holding out bands of longitude raises this to 2.25 m³/t. A test of a proposed new hole should withhold entire locations, choose distances relevant to the mine plan and examine individual seams.
 
 This example concerns **dry ash-free desorbable gas** in deep exploration wells. It illustrates a method for [question 2 of the Australian borehole paper](https://storage.googleapis.com/files-au-climate/climate-au/p/prj40a2397da99ab900780b4/page/fil40ab85fc09974ea6c3830_Discussion_paper_minimum_number_of_boreholes.pdf#page=5). The absolute errors, distances and gas properties have no demonstrated transfer to shallow open-cut mines. For a surface mine where a later hole changed depth coverage, see [Maules Creek](MAULES.md).
 
@@ -38,3 +38,29 @@ diff -u galilee.csv "$out/scores.csv"
 ```
 
 [The script](galilee.py) checks the archive hash, reads the cached worksheet values and emits [the summary](galilee.csv). Bioregional Assessment Programme, *Galilee Upper Permian coal measures gas contents from WCR*. © Commonwealth of Australia (Bioregional Assessment Programme) and Geological Survey of Queensland, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The derived comparison selects, models and aggregates values. No raw workbook is redistributed.
+
+## Independent check, 24 December 2026
+
+A second AI session checked this page, [PLACEMENT.md](PLACEMENT.md) and the unsent feedback for the Method 2 review. This is not expert review. **Nothing was submitted.** No error was found in the numbers on either page. The unsent draft needed changes to wording and context, made in a private copy.
+
+| Claim checked | Source | Finding |
+|---|---|---|
+| Every row of `galilee.csv` | `galilee.py` rerun on an archive saved 21 December, whose digest matches the script | Confirmed. Output is identical |
+| Numbers in the text and table above | Script output | Confirmed |
+| The source archive can be downloaded today | data.gov.au | Not checkable. The site returned HTTP 503. The Internet Archive was also offline |
+| Three PLACEMENT examples and the asymmetric case | `placement.py` | Confirmed |
+| PLACEMENT overlap example (width 4, gains 3.8 and 4) | Width and single-site gain run through `gain()`; joint gain by hand | Confirmed |
+| Whole-well folds keep the test well out of training | `galilee.py` | Confirmed. No leakage found |
+| The gap between held-out wells and random intervals | Extra runs, not in the repository | Confirmed for this dataset. None of 200 shuffles reached 1.754. The gap stayed positive with any one of the 16 wells removed |
+| At least three Type holes per domain, iterative review, further sampling | [Discussion paper](https://storage.googleapis.com/files-au-climate/climate-au/p/prj40a2397da99ab900780b4/page/fil40ab85fc09974ea6c3830_Discussion_paper_minimum_number_of_boreholes.pdf), p. 3 | Confirmed |
+| Thinning with a t-based uncertainty curve | Paper, p. 3 | Confirmed |
+| Paper already names spatial cross-validation and interval coverage | Paper, p. 5 | Confirmed. The unsent draft had not said so |
+| Question 2 is on p. 5 | Paper | Confirmed |
+| EPA recommended two more Maules Creek holes | [NSW assessment](https://www.ipcn.nsw.gov.au/sites/default/files/2026-11/Assessment%20Report_1.pdf), §308 | Confirmed |
+| Hunter Valley recommendation made and withdrawn | Panel advice, July 2024 and February 2026 | Confirmed. The July passage is printed p. 29, which is PDF page 40. The README calls it p. 40 |
+
+**The comparison is narrow.** It shows that two ways of holding out data give different errors. Much of the difference comes from the model using other intervals of the same well. It uses 16 wells, 16 to 111 km from their nearest neighbour. It does not measure error at mine borehole spacing.
+
+**Not checked.** The ACARP Guidelines themselves, the other two discussion papers, the Maules Creek emission tables (checked separately in [MAULES.md](MAULES.md)), the survey questions, and field validity.
+
+**Route and timing on 24 December.** The [consultation page](https://consult.dcceew.gov.au/review-of-nger-method-2-for-estimating-fugitive-emissions-from-open-cut-coal-mines) and the [review page](https://www.dcceew.gov.au/climate-change/emissions-reporting/national-greenhouse-energy-reporting-scheme/review-nger-method-2) both give **5 pm AEDT, Friday 29 January 2027**. The consultation opened on 30 November and invites members of the public. It uses an online form. The first screen asks for agreement to a privacy statement, so the form was not taken further. That statement says submissions may be made public unless confidentiality is requested, and that AI may be used to analyse them. No addendum, FAQ or extension was seen on either page.
