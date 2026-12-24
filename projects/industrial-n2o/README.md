@@ -92,7 +92,7 @@ A [2026 study](https://www.tandfonline.com/doi/full/10.1080/14693062.2026.266299
 3. **State air agencies in Oklahoma, Louisiana, Mississippi and Iowa:** Can operating permits lock in controls once they are installed?
 4. **EPA:** Keep nitric acid plants in the greenhouse gas reporting program. EPA [proposed in 2025](https://www.lexology.com/library/detail.aspx?g=4ec767cf-0752-4421-b3e8-a7c31d8e45b2) to drop most sources, and we found no final decision. Reports for 2025 are now due on 10 March 2027. Without them, a reversal like this one would be invisible.
 
-**Next check:** the 2024 and 2025 reports, which should show whether N₂O fell at Verdigris and in Missouri, and why Geismar rose.
+**Next check:** the 2024 and 2025 reports, which should show whether N₂O fell at Verdigris and in Missouri, and why Geismar rose. On 24 December 2026 EPA's public facility table still ended at 2023.
 
 ## Checked and set aside
 
