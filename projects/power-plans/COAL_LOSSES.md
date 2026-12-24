@@ -32,13 +32,42 @@ The gap follows gas prices. In 2022 coal at the same three groups cost about $3.
 
 ## What is already known
 
-Georgia regulators have looked at this. In the 2026 fuel case, about [$152 million of potentially uneconomic coal dispatch](https://dailyenergyinsider.com/hearing-summaries/52188-georgia-power-seeks-monthly-fuel-rate-decrease-as-commissioners-press-on-data-center-cost-allocation-hedging-losses/) over three years was identified. In May the commission [rejected a motion](https://www.gpb.org/news/2026/05/29/georgia-psc-backs-disputed-georgia-power-fuel-deal-amid-data-center-cost-concerns) to withhold a tenth of it. Our Bowen figure is larger. We could not open the testimony to compare methods, and news and advocacy sources disagree on who produced the $152 million.
+**An outside witness put the loss at Bowen and Scherer at $152 million, and the Georgia commission rejected that disallowance.** Michael Goggin of Grid Strategies testified in the 2026 fuel case ([docket 56765](https://psc.ga.gov/search/facts-docket/?docketId=56765)) for the Southern Alliance for Clean Energy, Sierra Club and the Natural Resources Defense Council. The commission's staff did not produce this figure, although search text from one [hearing summary](https://dailyenergyinsider.com/hearing-summaries/52188-georgia-power-seeks-monthly-fuel-rate-decrease-as-commissioners-press-on-data-center-cost-allocation-hedging-losses/), which we could not open, says so. (Added 24 December 2026.)
 
-We found no similar public estimate for Duke or TVA in 2023–2024. Our search was short, and the North Carolina docket site is blocked here.
+- **Method** ([testimony](https://cleanenergy.org/wp-content/uploads/PD-Goggin-Testimony-DN56765.pdf), pages 6–12 and 22): hour by hour, June 2023 to February 2026, each Bowen and Scherer unit's marginal production cost, supplied by Georgia Power, against the company's day-ahead forecast of system lambda. A loss counts only if shutting down and restarting would have cost less. Hours under a must-run designation are left out. Only Georgia Power's ownership share is counted.
+- **What is hidden:** the public version blacks out results by unit, the share of hours and the amount in must-run hours.
+- **Company's answer** ([rebuttal](https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226356/107634), main panel): it says it does not dispatch uneconomically. The analysis omits minimum downtime, transmission, environmental and fuel limits and reserves, and holds lambda fixed although removing large units would change it. The last point applies to our method too. The intervenors [replied](https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226581/107845) (pages 8–9) that even a seven-day minimum downtime changes the total by less than $1 million.
+- **Staff's position** ([testimony](https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226174/107509), "Coal Review"): whether units ran uneconomically was "not clear". The company had said it could not tell whether a unit ran to manage coal stocks or because of an operating limit. Staff proposed a $10.0 million cut, for other matters.
+- **Order** ([order adopting stipulation](https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227445/108707), pages 7–10): the $152 million was rejected, with no finding on prudence either way. The fuel balance was cut by $13.0 million in a settlement. Higher-than-market coal purchases are limited to 15% of purchases. We found no required report or study on coal commitment. The next fuel case is due by 28 February 2029.
+- **The vote:** Commissioner Hubbard moved to hold back $15.2 million, a tenth of the estimate, unless the company justified the dispatch ([unofficial machine transcript](https://records.gapublicservice.org/transcript/2026-05-28-committee/), 21:43). The motion was voted down, according to an [intervenor's release](https://cleanenergy.org/press-archive/public-service-commission-passes-georgia-power-s-costs-to-ratepayers/).
+
+Our figures for the same two plants, by calendar year (losing months only, $ million):
+
+| Plant | 2023 | 2024 | 2025 | 2023–2025 | 2024–2025 |
+|---|---:|---:|---:|---:|---:|
+| Bowen | 234 | 197 | 48 | 480 | 245 |
+| Scherer, whole plant | 36 | 49 | 2 | 87 | 51 |
+| Both | 270 | 246 | 50 | **566** | **296** |
+| Both, after allowing for costlier gas | 221 | 174 | 29 | **424** | **203** |
+| Goggin, both plants, June 2023–February 2026 | | | | **152** | |
+
+The periods do not match exactly. But 2024–2025 lies wholly inside his window, and our Bowen figure for those two years alone exceeds his total.
+
+| | Goggin | This note |
+|---|---|---|
+| Coal cost | Company's marginal cost of each unit | Average delivered fuel price (or lower Form 1 cost); fuel only |
+| Yardstick | Day-ahead forecast of lambda | Lambda as filed with FERC |
+| Timing | Hourly events | Gains and losses netted within a month |
+| Must-run | Excluded | Included |
+| Start-ups | Counted | Ignored |
+
+Three differences should make ours larger. Must-run hours are in. Restart costs are ignored. And the company [told staff](https://cleanenergy.org/wp-content/uploads/PD-Goggin-Testimony-DN56765.pdf) (page 15 and its attached response STF-PIA-1-3) that its marginal cost leaves out some coal transport charges until a contract minimum is met, while a delivered price includes what was paid. Other differences could go either way, and we cannot size any of them without the hidden data. Neither figure shows how much was imprudent.
+
+North Carolina has a parallel. In the 2025 Duke Energy Progress fuel case ([docket E-2, Sub 1358](https://cleanenergy.org/wp-content/uploads/2025.09.02-PUBLIC-REDACTED-Direct-Testimony-of-M.-Goggin.pdf)), Goggin applied a similar hourly test to Mayo and Roxboro for April 2024 to March 2025. The public version hides the dollar result, and we did not find what the commission decided on it. We found no similar estimate for TVA. Our search was short.
 
 ## What to ask
 
-At the next fuel cases in Georgia and North Carolina, and of TVA's board:
+Georgia's next fuel case is not due until 2029, so an earlier resource-planning case is the likelier place there. A company representative told the commission that a new system will record why coal units are committed (same unofficial transcript, 1:02:43). In such a case, in North Carolina's yearly fuel cases, and of TVA's board:
 
 1. What coal price did you use when deciding to run each unit, and what did you actually pay?
 2. How many tons were you obliged to take or pay for in 2023 and 2024? What would it have cost to defer or resell them?
