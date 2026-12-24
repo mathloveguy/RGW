@@ -1,0 +1,218 @@
+utility,year,season_or_date,measure,mw,source,page_or_sheet,note
+FPL,2026,summer 2026,plan_credit_interruptible,0,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Florida%20Power%20and%20Light%20Company.pdf,"PDF p. 79, Schedule 3",
+FPL,2026,summer 2026,plan_credit_residential_lm,978,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Florida%20Power%20and%20Light%20Company.pdf,"PDF p. 79, Schedule 3",
+FPL,2026,summer 2026,plan_credit_ci_lm,899,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Florida%20Power%20and%20Light%20Company.pdf,"PDF p. 79, Schedule 3",
+FPL,2026,summer 2026,plan_credit_total,1877,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Florida%20Power%20and%20Light%20Company.pdf,"PDF p. 79, sum of three columns",
+FPL,2026,winter 2025/26,plan_credit_interruptible,0,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Florida%20Power%20and%20Light%20Company.pdf,"PDF p. 81, Schedule 3",
+FPL,2026,winter 2025/26,plan_credit_residential_lm,753,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Florida%20Power%20and%20Light%20Company.pdf,"PDF p. 81, Schedule 3",
+FPL,2026,winter 2025/26,plan_credit_ci_lm,699,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Florida%20Power%20and%20Light%20Company.pdf,"PDF p. 81, Schedule 3",
+FPL,2026,winter 2025/26,plan_credit_total,1452,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Florida%20Power%20and%20Light%20Company.pdf,"PDF p. 81, sum of three columns",
+FPL,2027,winter 2026/27,plan_credit_interruptible,0,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Florida%20Power%20and%20Light%20Company.pdf,"PDF p. 81, Schedule 3",
+FPL,2027,winter 2026/27,plan_credit_residential_lm,732,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Florida%20Power%20and%20Light%20Company.pdf,"PDF p. 81, Schedule 3",
+FPL,2027,winter 2026/27,plan_credit_ci_lm,705,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Florida%20Power%20and%20Light%20Company.pdf,"PDF p. 81, Schedule 3",
+FPL,2027,winter 2026/27,plan_credit_total,1437,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Florida%20Power%20and%20Light%20Company.pdf,"PDF p. 81, sum of three columns",
+DEF,2026,summer 2026,plan_credit_interruptible,415,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3",
+DEF,2026,summer 2026,plan_credit_residential_lm,361,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3",
+DEF,2026,summer 2026,plan_credit_ci_lm,107,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3",
+DEF,2026,summer 2026,plan_credit_total,883,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, sum of three columns",
+DEF,2026,winter 2025/26,plan_credit_interruptible,412,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3",
+DEF,2026,winter 2025/26,plan_credit_residential_lm,623,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3",
+DEF,2026,winter 2025/26,plan_credit_ci_lm,99,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3",
+DEF,2026,winter 2025/26,plan_credit_total,1134,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, sum of three columns",
+DEF,2027,winter 2026/27,plan_credit_interruptible,412,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3",
+DEF,2027,winter 2026/27,plan_credit_residential_lm,602,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3",
+DEF,2027,winter 2026/27,plan_credit_ci_lm,109,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3",
+DEF,2027,winter 2026/27,plan_credit_total,1123,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, sum of three columns",
+TEC,2026,summer 2026,plan_credit_interruptible,143,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Tampa%20Electric%20Company.pdf,"PDF p. 53, Schedule 3",
+TEC,2026,summer 2026,plan_credit_residential_lm,0,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Tampa%20Electric%20Company.pdf,"PDF p. 53, Schedule 3",
+TEC,2026,summer 2026,plan_credit_ci_lm,112,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Tampa%20Electric%20Company.pdf,"PDF p. 53, Schedule 3",
+TEC,2026,summer 2026,plan_credit_total,255,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Tampa%20Electric%20Company.pdf,"PDF p. 53, sum of three columns",
+TEC,2026,winter 2025/26,plan_credit_interruptible,128,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Tampa%20Electric%20Company.pdf,"PDF p. 56, Schedule 3",
+TEC,2026,winter 2025/26,plan_credit_residential_lm,0,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Tampa%20Electric%20Company.pdf,"PDF p. 56, Schedule 3",
+TEC,2026,winter 2025/26,plan_credit_ci_lm,115,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Tampa%20Electric%20Company.pdf,"PDF p. 56, Schedule 3",
+TEC,2026,winter 2025/26,plan_credit_total,243,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Tampa%20Electric%20Company.pdf,"PDF p. 56, sum of three columns",
+TEC,2027,winter 2026/27,plan_credit_interruptible,124,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Tampa%20Electric%20Company.pdf,"PDF p. 56, Schedule 3",
+TEC,2027,winter 2026/27,plan_credit_residential_lm,0,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Tampa%20Electric%20Company.pdf,"PDF p. 56, Schedule 3",
+TEC,2027,winter 2026/27,plan_credit_ci_lm,116,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Tampa%20Electric%20Company.pdf,"PDF p. 56, Schedule 3",
+TEC,2027,winter 2026/27,plan_credit_total,240,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Tampa%20Electric%20Company.pdf,"PDF p. 56, sum of three columns",
+FPL,2025,summer 2025,plan_history_interruptible,0,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Florida%20Power%20and%20Light%20Company.pdf,"PDF p. 78, Schedule 3",
+FPL,2025,summer 2025,plan_history_residential_lm,908,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Florida%20Power%20and%20Light%20Company.pdf,"PDF p. 78, Schedule 3",
+FPL,2025,summer 2025,plan_history_ci_lm,960,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Florida%20Power%20and%20Light%20Company.pdf,"PDF p. 78, Schedule 3",
+FPL,2025,summer 2025,plan_history_total,1868,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Florida%20Power%20and%20Light%20Company.pdf,"PDF p. 78, sum of three columns",
+FPL,2025,winter 2024/25,plan_history_interruptible,0,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Florida%20Power%20and%20Light%20Company.pdf,"PDF p. 80, Schedule 3",
+FPL,2025,winter 2024/25,plan_history_residential_lm,757,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Florida%20Power%20and%20Light%20Company.pdf,"PDF p. 80, Schedule 3",
+FPL,2025,winter 2024/25,plan_history_ci_lm,682,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Florida%20Power%20and%20Light%20Company.pdf,"PDF p. 80, Schedule 3",
+FPL,2025,winter 2024/25,plan_history_total,1439,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Florida%20Power%20and%20Light%20Company.pdf,"PDF p. 80, sum of three columns",
+DEF,2025,summer 2025,plan_history_interruptible,415,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3",
+DEF,2025,summer 2025,plan_history_residential_lm,355,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3",
+DEF,2025,summer 2025,plan_history_ci_lm,97,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3",
+DEF,2025,summer 2025,plan_history_total,867,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, sum of three columns",
+DEF,2025,winter 2024/25,plan_history_interruptible,412,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3",
+DEF,2025,winter 2024/25,plan_history_residential_lm,639,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3",
+DEF,2025,winter 2024/25,plan_history_ci_lm,90,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3",
+DEF,2025,winter 2024/25,plan_history_total,1141,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, sum of three columns",
+TEC,2025,summer 2025,plan_history_interruptible,113,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Tampa%20Electric%20Company.pdf,"PDF p. 53, Schedule 3",
+TEC,2025,summer 2025,plan_history_residential_lm,0,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Tampa%20Electric%20Company.pdf,"PDF p. 53, Schedule 3",
+TEC,2025,summer 2025,plan_history_ci_lm,105,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Tampa%20Electric%20Company.pdf,"PDF p. 53, Schedule 3",
+TEC,2025,summer 2025,plan_history_total,218,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Tampa%20Electric%20Company.pdf,"PDF p. 53, sum of three columns",
+TEC,2025,winter 2024/25,plan_history_interruptible,156,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Tampa%20Electric%20Company.pdf,"PDF p. 56, Schedule 3",
+TEC,2025,winter 2024/25,plan_history_residential_lm,0,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Tampa%20Electric%20Company.pdf,"PDF p. 56, Schedule 3",
+TEC,2025,winter 2024/25,plan_history_ci_lm,109,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Tampa%20Electric%20Company.pdf,"PDF p. 56, Schedule 3",
+TEC,2025,winter 2024/25,plan_history_total,265,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Tampa%20Electric%20Company.pdf,"PDF p. 56, sum of three columns",
+DEF,2015,summer 2015,def_total_col2,10107,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans//2016/Duke%20Energy%20Florida.pdf,"PDF p. 20, Schedule 3.1.1",
+DEF,2015,summer 2015,def_res_conservation,435,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans//2016/Duke%20Energy%20Florida.pdf,"PDF p. 20, Schedule 3.1.1",
+DEF,2015,summer 2015,def_ci_conservation,322,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans//2016/Duke%20Energy%20Florida.pdf,"PDF p. 20, Schedule 3.1.1",
+DEF,2015,summer 2015,def_cogeneration,132,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans//2016/Duke%20Energy%20Florida.pdf,"PDF p. 20, Schedule 3.1.1",cogeneration = summer OTH column of the same year
+DEF,2015,summer 2015,def_recorded_net_peak,9218,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans//2016/Duke%20Energy%20Florida.pdf,"PDF p. 23, Schedule 4.1",Aug 2015
+DEF,2015,summer 2015,def_derived_load_control,0,derived by delivery.py,col2 - recorded - conservation - cogeneration,"derived, not reported"
+DEF,2017,summer 2017,def_total_col2,10220,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3.1.1",
+DEF,2017,summer 2017,def_res_conservation,498,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3.1.1",
+DEF,2017,summer 2017,def_ci_conservation,349,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3.1.1",
+DEF,2017,summer 2017,def_cogeneration,80,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3.1.1",cogeneration = summer OTH column of the same year
+DEF,2017,summer 2017,def_recorded_net_peak,9293,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans//2018/Duke%20Energy%20Florida.pdf,"PDF p. 37, Schedule 4.1",Jul 2017
+DEF,2017,summer 2017,def_derived_load_control,0,derived by delivery.py,col2 - recorded - conservation - cogeneration,"derived, not reported"
+DEF,2020,summer 2020,def_total_col2,10765,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3.1.1",
+DEF,2020,summer 2020,def_res_conservation,599,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3.1.1",
+DEF,2020,summer 2020,def_ci_conservation,440,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3.1.1",
+DEF,2020,summer 2020,def_cogeneration,80,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3.1.1",cogeneration = summer OTH column of the same year
+DEF,2020,summer 2020,def_recorded_net_peak,9647,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans//2021/Duke%20Energy%20Florida.pdf,"PDF p. 38, Schedule 4.1",Jun 2020
+DEF,2020,summer 2020,def_derived_load_control,-1,derived by delivery.py,col2 - recorded - conservation - cogeneration,"derived, not reported"
+DEF,2022,summer 2022,def_total_col2,11012,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3.1.1",
+DEF,2022,summer 2022,def_res_conservation,513,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3.1.1",
+DEF,2022,summer 2022,def_ci_conservation,441,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3.1.1",
+DEF,2022,summer 2022,def_cogeneration,80,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3.1.1",cogeneration = summer OTH column of the same year
+DEF,2022,summer 2022,def_recorded_net_peak,9977,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans//2023/Duke%20Energy%20Florida.pdf,"PDF p. 42, Schedule 4.1",Jun 2022
+DEF,2022,summer 2022,def_derived_load_control,1,derived by delivery.py,col2 - recorded - conservation - cogeneration,"derived, not reported"
+DEF,2023,summer 2023,def_total_col2,11357,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3.1.1",
+DEF,2023,summer 2023,def_res_conservation,550,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3.1.1",
+DEF,2023,summer 2023,def_ci_conservation,459,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3.1.1",
+DEF,2023,summer 2023,def_cogeneration,80,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3.1.1",cogeneration = summer OTH column of the same year
+DEF,2023,summer 2023,def_recorded_net_peak,10268,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans//2024/Duke%20Energy%20Florida.pdf,"PDF p. 43, Schedule 4.1",Aug 2023
+DEF,2023,summer 2023,def_derived_load_control,0,derived by delivery.py,col2 - recorded - conservation - cogeneration,"derived, not reported"
+DEF,2024,summer 2024,def_total_col2,10539,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3.1.1",
+DEF,2024,summer 2024,def_res_conservation,548,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3.1.1",
+DEF,2024,summer 2024,def_ci_conservation,443,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3.1.1",
+DEF,2024,summer 2024,def_cogeneration,80,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3.1.1",cogeneration = summer OTH column of the same year
+DEF,2024,summer 2024,def_recorded_net_peak,9468,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans//2025/Duke%20Energy%20Florida.pdf,"PDF p. 44, Schedule 4.1",Jul 2024
+DEF,2024,summer 2024,def_derived_load_control,0,derived by delivery.py,col2 - recorded - conservation - cogeneration,"derived, not reported"
+DEF,2025,summer 2025,def_total_col2,10865,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3.1.1",
+DEF,2025,summer 2025,def_res_conservation,566,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3.1.1",
+DEF,2025,summer 2025,def_ci_conservation,449,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3.1.1",
+DEF,2025,summer 2025,def_cogeneration,80,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 36, Schedule 3.1.1",cogeneration = summer OTH column of the same year
+DEF,2025,summer 2025,def_recorded_net_peak,9770,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 45, Schedule 4.1",Jul 2025
+DEF,2025,summer 2025,def_derived_load_control,0,derived by delivery.py,col2 - recorded - conservation - cogeneration,"derived, not reported"
+DEF,2015,winter 2014/15,def_total_col2,10648,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans//2016/Duke%20Energy%20Florida.pdf,"PDF p. 21, Schedule 3.2.1",
+DEF,2015,winter 2014/15,def_res_conservation,815,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans//2016/Duke%20Energy%20Florida.pdf,"PDF p. 21, Schedule 3.2.1",
+DEF,2015,winter 2014/15,def_ci_conservation,237,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans//2016/Duke%20Energy%20Florida.pdf,"PDF p. 21, Schedule 3.2.1",
+DEF,2015,winter 2014/15,def_cogeneration,132,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans//2016/Duke%20Energy%20Florida.pdf,"PDF p. 21, Schedule 3.2.1",cogeneration = summer OTH column of the same year
+DEF,2015,winter 2014/15,def_recorded_net_peak,9473,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans//2016/Duke%20Energy%20Florida.pdf,"PDF p. 23, Schedule 4.1",Feb 2015
+DEF,2015,winter 2014/15,def_derived_load_control,-9,derived by delivery.py,col2 - recorded - conservation - cogeneration,"derived, not reported"
+DEF,2017,winter 2016/17,def_total_col2,8739,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3.2.1",
+DEF,2017,winter 2016/17,def_res_conservation,878,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3.2.1",
+DEF,2017,winter 2016/17,def_ci_conservation,243,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3.2.1",
+DEF,2017,winter 2016/17,def_cogeneration,80,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3.2.1",cogeneration = summer OTH column of the same year
+DEF,2017,winter 2016/17,def_recorded_net_peak,7538,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans//2018/Duke%20Energy%20Florida.pdf,"PDF p. 37, Schedule 4.1",Jan 2017
+DEF,2017,winter 2016/17,def_derived_load_control,0,derived by delivery.py,col2 - recorded - conservation - cogeneration,"derived, not reported"
+DEF,2020,winter 2019/20,def_total_col2,9725,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3.2.1",
+DEF,2020,winter 2019/20,def_res_conservation,982,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3.2.1",
+DEF,2020,winter 2019/20,def_ci_conservation,256,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3.2.1",
+DEF,2020,winter 2019/20,def_cogeneration,80,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3.2.1",cogeneration = summer OTH column of the same year
+DEF,2020,winter 2019/20,def_recorded_net_peak,8407,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans//2021/Duke%20Energy%20Florida.pdf,"PDF p. 38, Schedule 4.1",Jan 2020
+DEF,2020,winter 2019/20,def_derived_load_control,0,derived by delivery.py,col2 - recorded - conservation - cogeneration,"derived, not reported"
+DEF,2022,winter 2021/22,def_total_col2,10594,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3.2.1",
+DEF,2022,winter 2021/22,def_res_conservation,1013,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3.2.1",
+DEF,2022,winter 2021/22,def_ci_conservation,261,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3.2.1",
+DEF,2022,winter 2021/22,def_cogeneration,80,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3.2.1",cogeneration = summer OTH column of the same year
+DEF,2022,winter 2021/22,def_recorded_net_peak,9240,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans//2023/Duke%20Energy%20Florida.pdf,"PDF p. 42, Schedule 4.1",Jan 2022
+DEF,2022,winter 2021/22,def_derived_load_control,0,derived by delivery.py,col2 - recorded - conservation - cogeneration,"derived, not reported"
+DEF,2023,winter 2022/23,def_total_col2,10474,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3.2.1",
+DEF,2023,winter 2022/23,def_res_conservation,975,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3.2.1",
+DEF,2023,winter 2022/23,def_ci_conservation,262,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3.2.1",
+DEF,2023,winter 2022/23,def_cogeneration,80,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3.2.1",cogeneration = summer OTH column of the same year
+DEF,2023,winter 2022/23,def_recorded_net_peak,9157,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans//2023/Duke%20Energy%20Florida.pdf,"PDF p. 42, Schedule 4.1",Dec 2022
+DEF,2023,winter 2022/23,def_derived_load_control,0,derived by delivery.py,col2 - recorded - conservation - cogeneration,"derived, not reported"
+DEF,2024,winter 2023/24,def_total_col2,8854,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3.2.1",
+DEF,2024,winter 2023/24,def_res_conservation,1055,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3.2.1",
+DEF,2024,winter 2023/24,def_ci_conservation,263,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3.2.1",
+DEF,2024,winter 2023/24,def_cogeneration,80,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3.2.1",cogeneration = summer OTH column of the same year
+DEF,2024,winter 2023/24,def_recorded_net_peak,7365,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans//2025/Duke%20Energy%20Florida.pdf,"PDF p. 44, Schedule 4.1",Jan 2024
+DEF,2024,winter 2023/24,def_derived_load_control,91,derived by delivery.py,col2 - recorded - conservation - cogeneration,"derived, not reported"
+DEF,2025,winter 2024/25,def_total_col2,10441,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3.2.1",
+DEF,2025,winter 2024/25,def_res_conservation,1084,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3.2.1",
+DEF,2025,winter 2024/25,def_ci_conservation,268,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3.2.1",
+DEF,2025,winter 2024/25,def_cogeneration,80,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 39, Schedule 3.2.1",cogeneration = summer OTH column of the same year
+DEF,2025,winter 2024/25,def_recorded_net_peak,9009,https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/DEF-revised.pdf,"PDF p. 45, Schedule 4.1",Jan 2025
+DEF,2025,winter 2024/25,def_derived_load_control,0,derived by delivery.py,col2 - recorded - conservation - cogeneration,"derived, not reported"
+DEF,2026,2026-02-02,advance_estimate_prepared_to_reduce_more_than,960,https://www.energy.gov/documents/duke-energy-florida-202c-application,PDF p. 2,forecast before the event; includes voltage reduction and other measures; not delivery
+DEF,2026,2026-02-02,advance_estimate_secured,1140,https://www.energy.gov/documents/duke-energy-florida-202c-application,PDF p. 2,forecast before the event; content of figure not defined; not delivery
+Florida Peninsula (all utilities),2026,winter 2025/26,nerc_dr_available,3127,https://www.nerc.com/globalassets/programs/rapa/ra/2026-2027_wra.pdf,PDF p. 55,
+Florida Peninsula (all utilities),2027,winter 2026/27,nerc_dr_available,3135,https://www.nerc.com/globalassets/programs/rapa/ra/2026-2027_wra.pdf,PDF p. 55,
+FPL,2015,annual,eia_potential_peak,1666.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612015.zip,"Demand_Response_2015, sheet ""Demand Response_States"", row 119",
+FPL,2015,annual peak hour,eia_actual_peak,0.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612015.zip,"Demand_Response_2015, sheet ""Demand Response_States"", row 119","""."" = no value printed"
+DEF,2015,annual,eia_potential_peak,1039.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612015.zip,"Demand_Response_2015, sheet ""Demand Response_States"", row 120",
+DEF,2015,annual peak hour,eia_actual_peak,0.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612015.zip,"Demand_Response_2015, sheet ""Demand Response_States"", row 120","""."" = no value printed"
+TEC,2015,annual,eia_potential_peak,188.9,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612015.zip,"Demand_Response_2015, sheet ""Demand Response_States"", row 349",
+TEC,2015,annual peak hour,eia_actual_peak,0.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612015.zip,"Demand_Response_2015, sheet ""Demand Response_States"", row 349","""."" = no value printed"
+FPL,2016,annual,eia_potential_peak,1707.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612016.zip,"Demand_Response_2016, sheet ""Demand Response_States"", row 117",
+FPL,2016,annual peak hour,eia_actual_peak,0.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612016.zip,"Demand_Response_2016, sheet ""Demand Response_States"", row 117","""."" = no value printed"
+DEF,2016,annual,eia_potential_peak,977.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612016.zip,"Demand_Response_2016, sheet ""Demand Response_States"", row 118",
+DEF,2016,annual peak hour,eia_actual_peak,.,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612016.zip,"Demand_Response_2016, sheet ""Demand Response_States"", row 118","""."" = no value printed"
+TEC,2016,annual,eia_potential_peak,225.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612016.zip,"Demand_Response_2016, sheet ""Demand Response_States"", row 353",
+TEC,2016,annual peak hour,eia_actual_peak,0.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612016.zip,"Demand_Response_2016, sheet ""Demand Response_States"", row 353","""."" = no value printed"
+FPL,2017,annual,eia_potential_peak,1608.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612017.zip,"Demand_Response_2017, sheet ""Demand Response_States"", row 119",
+FPL,2017,annual peak hour,eia_actual_peak,.,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612017.zip,"Demand_Response_2017, sheet ""Demand Response_States"", row 119","""."" = no value printed"
+DEF,2017,annual,eia_potential_peak,1051.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612017.zip,"Demand_Response_2017, sheet ""Demand Response_States"", row 120",
+DEF,2017,annual peak hour,eia_actual_peak,.,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612017.zip,"Demand_Response_2017, sheet ""Demand Response_States"", row 120","""."" = no value printed"
+TEC,2017,annual,eia_potential_peak,192.7,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612017.zip,"Demand_Response_2017, sheet ""Demand Response_States"", row 350",
+TEC,2017,annual peak hour,eia_actual_peak,0.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612017.zip,"Demand_Response_2017, sheet ""Demand Response_States"", row 350","""."" = no value printed"
+FPL,2018,annual,eia_potential_peak,1615.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612018.zip,"Demand_Response_2018, sheet ""Demand Response_States"", row 117",
+FPL,2018,annual peak hour,eia_actual_peak,.,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612018.zip,"Demand_Response_2018, sheet ""Demand Response_States"", row 117","""."" = no value printed"
+DEF,2018,annual,eia_potential_peak,1026.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612018.zip,"Demand_Response_2018, sheet ""Demand Response_States"", row 118",
+DEF,2018,annual peak hour,eia_actual_peak,0.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612018.zip,"Demand_Response_2018, sheet ""Demand Response_States"", row 118","""."" = no value printed"
+TEC,2018,annual,eia_potential_peak,183.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612018.zip,"Demand_Response_2018, sheet ""Demand Response_States"", row 354",
+TEC,2018,annual peak hour,eia_actual_peak,.,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612018.zip,"Demand_Response_2018, sheet ""Demand Response_States"", row 354","""."" = no value printed"
+FPL,2019,annual,eia_potential_peak,1612.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612019.zip,"Demand_Response_2019, sheet ""Demand Response_States"", row 124",
+FPL,2019,annual peak hour,eia_actual_peak,0.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612019.zip,"Demand_Response_2019, sheet ""Demand Response_States"", row 124","""."" = no value printed"
+DEF,2019,annual,eia_potential_peak,1017.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612019.zip,"Demand_Response_2019, sheet ""Demand Response_States"", row 125",
+DEF,2019,annual peak hour,eia_actual_peak,0.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612019.zip,"Demand_Response_2019, sheet ""Demand Response_States"", row 125","""."" = no value printed"
+TEC,2019,annual,eia_potential_peak,180.281,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612019.zip,"Demand_Response_2019, sheet ""Demand Response_States"", row 367",
+TEC,2019,annual peak hour,eia_actual_peak,0.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612019.zip,"Demand_Response_2019, sheet ""Demand Response_States"", row 367","""."" = no value printed"
+FPL,2020,annual,eia_potential_peak,.,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612020.zip,"Demand_Response_2020, sheet ""Demand Response_States"", row 103",
+FPL,2020,annual peak hour,eia_actual_peak,.,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612020.zip,"Demand_Response_2020, sheet ""Demand Response_States"", row 103","""."" = no value printed"
+DEF,2020,annual,eia_potential_peak,1017.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612020.zip,"Demand_Response_2020, sheet ""Demand Response_States"", row 104",
+DEF,2020,annual peak hour,eia_actual_peak,0.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612020.zip,"Demand_Response_2020, sheet ""Demand Response_States"", row 104","""."" = no value printed"
+TEC,2020,annual,eia_potential_peak,176.911,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612020.zip,"Demand_Response_2020, sheet ""Demand Response_States"", row 321",
+TEC,2020,annual peak hour,eia_actual_peak,.,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612020.zip,"Demand_Response_2020, sheet ""Demand Response_States"", row 321","""."" = no value printed"
+FPL,2021,annual,eia_potential_peak,.,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612021.zip,"Demand_Response_2021, sheet ""Demand Response_States"", row 82",
+FPL,2021,annual peak hour,eia_actual_peak,.,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612021.zip,"Demand_Response_2021, sheet ""Demand Response_States"", row 82","""."" = no value printed"
+DEF,2021,annual,eia_potential_peak,1372.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612021.zip,"Demand_Response_2021, sheet ""Demand Response_States"", row 83",
+DEF,2021,annual peak hour,eia_actual_peak,.,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612021.zip,"Demand_Response_2021, sheet ""Demand Response_States"", row 83","""."" = no value printed"
+TEC,2021,annual,eia_potential_peak,192.604,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612021.zip,"Demand_Response_2021, sheet ""Demand Response_States"", row 265",
+TEC,2021,annual peak hour,eia_actual_peak,.,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612021.zip,"Demand_Response_2021, sheet ""Demand Response_States"", row 265","""."" = no value printed"
+FPL,2022,annual,eia_potential_peak,1614.291,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612022.zip,"Demand_Response_2022, sheet ""Demand Response_States"", row 85",
+FPL,2022,annual peak hour,eia_actual_peak,.,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612022.zip,"Demand_Response_2022, sheet ""Demand Response_States"", row 85","""."" = no value printed"
+DEF,2022,annual,eia_potential_peak,818.963,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612022.zip,"Demand_Response_2022, sheet ""Demand Response_States"", row 86",
+DEF,2022,annual peak hour,eia_actual_peak,0.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612022.zip,"Demand_Response_2022, sheet ""Demand Response_States"", row 86","""."" = no value printed"
+TEC,2022,annual,eia_potential_peak,211.623,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612022.zip,"Demand_Response_2022, sheet ""Demand Response_States"", row 269",
+TEC,2022,annual peak hour,eia_actual_peak,0.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612022.zip,"Demand_Response_2022, sheet ""Demand Response_States"", row 269","""."" = no value printed"
+FPL,2023,annual,eia_potential_peak,1672.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612023.zip,"Demand_Response_2023, sheet ""Demand Response_States"", row 85",
+FPL,2023,annual peak hour,eia_actual_peak,.,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612023.zip,"Demand_Response_2023, sheet ""Demand Response_States"", row 85","""."" = no value printed"
+DEF,2023,annual,eia_potential_peak,853.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612023.zip,"Demand_Response_2023, sheet ""Demand Response_States"", row 86",
+DEF,2023,annual peak hour,eia_actual_peak,.,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612023.zip,"Demand_Response_2023, sheet ""Demand Response_States"", row 86","""."" = no value printed"
+TEC,2023,annual,eia_potential_peak,236.285,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612023.zip,"Demand_Response_2023, sheet ""Demand Response_States"", row 268",
+TEC,2023,annual peak hour,eia_actual_peak,0.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612023.zip,"Demand_Response_2023, sheet ""Demand Response_States"", row 268","""."" = no value printed"
+FPL,2024,annual,eia_potential_peak,1737.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612024.zip,"Demand_Response_2024, sheet ""Demand Response_States"", row 85",
+FPL,2024,annual peak hour,eia_actual_peak,.,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612024.zip,"Demand_Response_2024, sheet ""Demand Response_States"", row 85","""."" = no value printed"
+DEF,2024,annual,eia_potential_peak,851.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612024.zip,"Demand_Response_2024, sheet ""Demand Response_States"", row 86",
+DEF,2024,annual peak hour,eia_actual_peak,0.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612024.zip,"Demand_Response_2024, sheet ""Demand Response_States"", row 86","""."" = no value printed"
+TEC,2024,annual,eia_potential_peak,242.0,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612024.zip,"Demand_Response_2024, sheet ""Demand Response_States"", row 268",
+TEC,2024,annual peak hour,eia_actual_peak,.,https://www.eia.gov/electricity/data/eia861/archive/zip/f8612024.zip,"Demand_Response_2024, sheet ""Demand Response_States"", row 268","""."" = no value printed"
+FPL,2025,annual,eia_potential_peak,1748.0,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,"Demand_Response_2025, sheet ""Demand Response_States"", row 87",
+FPL,2025,annual peak hour,eia_actual_peak,.,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,"Demand_Response_2025, sheet ""Demand Response_States"", row 87","""."" = no value printed"
+FPL,2025,annual,eia_customers_enrolled,633677.0,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,"Demand_Response_2025, sheet ""Demand Response_States"", row 87","count, not MW"
+DEF,2025,annual,eia_potential_peak,1141.0,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,"Demand_Response_2025, sheet ""Demand Response_States"", row 88",
+DEF,2025,annual peak hour,eia_actual_peak,0.0,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,"Demand_Response_2025, sheet ""Demand Response_States"", row 88","""."" = no value printed"
+DEF,2025,annual,eia_customers_enrolled,380438.0,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,"Demand_Response_2025, sheet ""Demand Response_States"", row 88","count, not MW"
+TEC,2025,annual,eia_potential_peak,234.659,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,"Demand_Response_2025, sheet ""Demand Response_States"", row 273",
+TEC,2025,annual peak hour,eia_actual_peak,0.0,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,"Demand_Response_2025, sheet ""Demand Response_States"", row 273","""."" = no value printed"
+TEC,2025,annual,eia_customers_enrolled,2142.0,https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip,"Demand_Response_2025, sheet ""Demand Response_States"", row 273","count, not MW"
