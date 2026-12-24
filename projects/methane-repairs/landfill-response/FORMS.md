@@ -34,3 +34,39 @@ Save the three linked workbooks as `Plume.xlsx`, `Third.xlsx` and `GCCS.xlsx`. R
 The [marked final order](https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2025/LMR/final%20reg%20ord%20att_a-1.pdf) used here has SHA-256 `68afbab5f2d0f0ec81f3a3850ab124b505e1a4e4b1c646d8b08fe71eecce155d`. Pages 25 and 55 were also read visually, since plain-text extraction keeps deleted words. Compare the [agency reading copy, pp. 22–25, 27–28, 37–38 and 48–49](https://ww2.arb.ca.gov/sites/default/files/2026-08/Unofficial%20Clean%20LMR%20Effective%201-1-2027.pdf) with the marked order.
 
 [Why a single facility flag loses information](README.md)
+
+## Independent check, 24 December 2026
+
+A second AI reviewer downloaded the pages, both workbooks and the regulation again and checked every statement in [the comment](COMMENT.md). The workbooks were read with openpyxl and directly from their XML. They were not opened in a spreadsheet program. Nothing was submitted.
+
+**Deadline shown today.** The [templates page](https://ww2.arb.ca.gov/resources/documents/draft-templates-2027-lmr-reports) and the [feedback page](https://ww2.arb.ca.gov/public-comments/public-feedback-solicitation-draft-2027-landfill-methane-regulation-reports) both request feedback on the notification templates by **29 December 2026**. The form itself is listed as open from 9 November to 31 December. The requested dates for the quarterly templates (7 December) and annual templates (18 December) have passed. The page address ending in "reports" redirects to the one ending in "report".
+
+| Claim in the comment | Source read | Result |
+|---|---|---|
+| Form fields | Feedback page. Required: first name, last name, email, confirmation of email, subject, message. Optional: phone, affiliation, files | CONFIRMED, list made complete |
+| Workbooks and final order unchanged | Digests below | CONFIRMED |
+| M11 wording | `Controlled_landfill_response` M11: "Due within 5 calendar days after each repair" | CONFIRMED (the cell has no full stop) |
+| C14 counts from re-monitoring | `CARB notification` C14: "due within 5 calendar days after re-monitoring that shows the leak is repaired" | CONFIRMED |
+| Quoted five-day rule | Final order, §95470(b)(7)(B), p. 55, read as text and as an image. The phrase is exact and is underlined as adopted text | CONFIRMED |
+| March 10 and 11 example | Same paragraph. March 11 + 5 = March 16. March 10 + 5 = March 15. §95475 defines neither "calendar day" nor "repair" | CONFIRMED |
+| C16 asks for earlier entries to stay unaltered | C16: "do not delete or alter the previously-submitted information" | CONFIRMED |
+| "Final" and "Intermediate" headings, M to W | M14: "Final Repair and Re-monitoring (at or below 500 ppmv)" over M to O. P14: "Intermediate Re-monitorings" over P to W | CONFIRMED |
+| No stated place for a later exceedance | All visible cells and text boxes. C20 lets users insert rows and Y15 is a general "Comments" column. Neither mentions a later exceedance | CONFIRMED, but the request was weak. (b)(7)(B) asks only for results up to the first passing one, so the comment now asks whether the form should hold later readings |
+| One-month check | §95469(a)(1)(B)2, applied to plume responses by §95469(b)(2)(B). Component leaks follow §95469(c) and have no such check | CONFIRMED for surface exceedances. The comment now says so |
+| D25 and D29 identical | B25 "Event ID*", B29 "Message ID". D25 and D29 both "Example_123" | CONFIRMED. Only Event ID has the asterisk for a required field. The comment now says so |
+| Identification number | §95470(b)(7)(A), p. 55: "identification number provided by CARB in the notification" | CONFIRMED |
+| Lists in B and J cover row 12 only | `Third SEM Exceedance` list ranges: B12, J12. The remaining list is D6:E6, for the facility name | CONFIRMED |
+| Due-date formula through row 20 | I12 to I20: date in F + 120 days | CONFIRMED |
+| Column H and the 30-day notice | H10: "Third Exceedance Date *". §95469(a)(1)(B)3 and (2)(B)3: "within 30 calendar days after detecting the third exceedance" | CONFIRMED. B4 already states this rule in words but no cell calculates the date. The comment now says so |
+| Final text and effective date | [Rulemaking page](https://ww2.arb.ca.gov/rulemaking/2025/landfill-methane-regulation-0): approved and filed 13 August 2026, effective 1 January 2027. The order is posted there as the Final Regulation Order | CONFIRMED |
+| Within the scope of the request | The templates page invites comments on labels, missing information, terminology, instructions and data organization, by template and field | CONFIRMED |
+
+**Limits.** March 16 uses ordinary counting, where the day of the re-monitoring is day zero. The regulation states no counting rule. In 2027 the two dates fall on a Monday and a Tuesday, so moving weekend deadlines would not merge them. The dates coincide when repair and first passing re-monitoring happen on the same day. How the lists behave after a user inserts a row was NOT CHECKABLE without a spreadsheet program. Which identifier CARB intends is also NOT CHECKABLE from the files.
+
+| File fetched on 24 December 2026 | SHA-256 | Compared with the earlier record |
+|---|---|---|
+| Plume Notification Response | `558388eb2c870ac2b59086ed712dddf09c44932dd56d339a3a77b77af2af5854` | Same |
+| Third SEM Exceedance Notification | `e23b0661124703d99a418c25f4940d1874dd481366f30b0153b0d47ec8573979` | Same |
+| Annual GCCS draft | `d7277820ef4b08a5061518a0990d337adff34902f3ad2a679f0fb1d56d8bffaa` | Same |
+| Final Regulation Order | `68afbab5f2d0f0ec81f3a3850ab124b505e1a4e4b1c646d8b08fe71eecce155d` | Same |
+| Agency reading copy | `83f1ee67124a3f8a07462994761e2a33b529eb7287577ac87b338c0228c04e86` | No earlier digest |
