@@ -4,7 +4,7 @@
 
 24 December 2026. AI reading of public documents, without independent review. The values were transcribed from published work. We measured nothing. This says nothing about adoption or emissions.
 
-**One installed feeder with a measured impedance matrix sits far inside the proved range (g about 0.9–1.0, return X/R about 0.47), but its neutral is earthed only at the substation.** We found no measurement that gives g or return X/R for a multi-earthed PEN feeder, so that case is still open.
+**For one installed feeder, the transposed equivalent of an impedance matrix fitted to measurements sits far inside the proved range (g about 0.9–1.0, return X/R about 0.47). This does not bound the untransposed cable, and the feeder's neutral is earthed only at the substation.** We found no measurement that gives g or return X/R for a multi-earthed PEN feeder, so that case is still open.
 
 ## Definitions
 
@@ -19,7 +19,7 @@ Proved import bounds on return X/R at 220 V are 19.79 for $g\le1$, 15.78 for $g\
 Source: A. J. Urquhart, *Accuracy of Low Voltage Electricity Distribution Network Modelling*, PhD thesis, Loughborough University, 2016 ([record](https://dspace.lboro.ac.uk/2134/21799), [PDF](https://ndownloader.figshare.com/files/17145515); SHA-256 starts `e9a30493`). The thesis is © the author; only numbers are copied here. Chapters 5 and 6 and related passages were read as extracted text. The whole thesis was not read.
 
 * **Network.** An in-service feeder on the university campus, from a secondary substation to a building cabinet. It is a 126.7 m, 4-core 95 mm² copper cable to BS 5467 with steel wire armour and no branches (p. 117). There is one buried repair joint.
-* **Earthing.** TN-S as wired: neutral and armour are both bonded at the substation. At the cabinet only the armour is bonded (p. 119). So earth and armour are not in parallel with the neutral through a second bond. **This is not a multi-earthed PEN.**
+* **Earthing.** TN-S as wired: neutral and armour are both bonded at the substation. At the cabinet only the armour is bonded (p. 118). So earth and armour are not in parallel with the neutral through a second bond. **This is not a multi-earthed PEN.**
 * **Method.** Two Fluke 435-II power quality analysers, one at each end, with building load plus added heaters and capacitors. The 3×3 matrix was fitted to the measured voltages and currents (chapters 5 and 6). It is a fit, not a direct injection test.
 
 Values are in ohms for the whole 126.7 m at 50 Hz. $g$ and X/R are computed here.
@@ -35,7 +35,7 @@ The source values behind the two measured rows are as follows (entries 11, 22, 3
 * Table 5-5: 0.050+0.018j, 0.051+0.028j, 0.052+0.023j; 0.024+0.014j, 0.027+0.007j, 0.025+0.014j.
 * Table 6-8: 0.053+0.022j, 0.051+0.028j, 0.054+0.021j; 0.026+0.014j, 0.024+0.006j, 0.025+0.015j.
 
-**Spread.** Moving $a$ and $b$ by the printed rounding gives X/R 0.43–0.50 and $g$ 0.86–1.07. This is not a measurement error budget. Fitting each of the eight waveform tests separately (Table 6-7, p. 182) gives X/R 0.37–0.62 and $g$ 0.75–2.40. The two values above 1.5 are tests 7 ($g=2.40$) and 8 ($g=1.73$). The author warns that tests 4–8 varied little and are noise-sensitive (pp. 183–184). In them $b$ stays near its usual size and the fitted $a$ collapses. Even so, all are inside the largest $g$ with proofs. A value above 2 is outside the range of the $g\le2$ import bound.
+**Spread.** Moving $a$ and $b$ by the printed rounding gives X/R 0.43–0.50 and $g$ 0.86–1.07. This is not a measurement error budget. Fitting each of the eight waveform tests separately (Table 6-7, p. 182) gives X/R 0.37–0.62 and $g$ 0.75–2.40. The two values above 1.5 are tests 7 ($g=2.40$) and 8 ($g=1.73$). The author warns that tests 4–8 varied little and are noise-sensitive (pp. 183–184). In tests 7 and 8, $b$ stays near its usual size and the fitted $a$ collapses. Even so, all are inside the largest $g$ with proofs. A value above 2 is outside the range of the $g\le2$ import bound.
 
 **Model check.** The author found measured reactance above the finite-element prediction, by 17% in the zero sequence on the waveform data (p. 184). An error analysis says current-sensor tolerance does not explain the zero-sequence part (p. 190). Resistance agreed to within a few percent for the zero sequence. In our terms the effect on return X/R is small: 0.42 predicted against 0.46–0.47 measured.
 
@@ -51,7 +51,7 @@ These bound nothing by themselves. They are current magnitudes without phase ang
 | [emfs.info](https://www.emfs.info/sources/distribution/) (industry information site) | The same kind of UK sample | 3.6 A, said to be 15% of neutral current on average | **search snippet only** (page returned 403) |
 | Werda et al. 2008, as reported in Urquhart p. 49 | Australian LV network with neutral bonded to water pipes | metal pipes carried about 20% of the current returning to the substation | **secondary report only**; original not found |
 
-A ratio $I_G/I_{PEN}$ cannot be turned into an earth share without the angle between the two currents. The large German ratios show that earth is a real part of the return on some PEN feeders. So a cable-only matrix, like the one above, does not settle the PEN case.
+A ratio $I_G/I_{PEN}$ cannot be turned into an earth share without the angle between the two currents. The large German ratios show that on some PEN feeders the phase and PEN currents do not sum to zero. The authors compute this residual as if each feeder were alone. From the much lower ratios at the substation busbars (their Table 3) they infer ground currents circulating between feeders. So the residual is not necessarily the share of that feeder's own return. So a cable-only matrix, like the one above, does not settle the PEN case.
 
 ## Other material that gives no g or return X/R
 
@@ -93,3 +93,7 @@ Web searches in English and German covered: measured zero-sequence impedance wit
 
 1. Nothing more to compute for this feeder. [CABLE_MATRICES](CABLE_MATRICES.md) already gives the single-phase limits for Table 5-5 and Table 6-8: the transposed model overstates them by 14–26% and 21–39%, depending on the phase sequence. A separate floating-point search in the session that commissioned this note reproduced those figures and the certified brackets (2.763 and 2.630 kW·km export and import for Table 5-5 in the printed order). Sampling the printed rounding of 0.0005 Ω moves the Table 5-5 figures to between 9% and 31%. The two phase sequences differ far more than a symmetric cable allows, so part of the asymmetry is probably fitting error.
 2. For the PEN case, find a feeder test that records voltages with current phasors on a TN-C-S feeder. Cook et al. 1997 and Werda et al. 2008 are the unopened leads on current split. Neither is known to give impedance.
+
+## Independent check, 24 December 2026
+
+A second AI session compared this note with the local copies of its sources. This is an AI check, not expert review. It confirmed the German ratios (0.06–0.66 and 0.06–0.93, median 0.275, 18 feeders; 0.01–0.21 at substations), the thesis tables and the values of g and X/R drawn from them, and the figures quoted from the cable-matrix note. It corrected four statements: the headline now says the matrix is fitted and that only its transposed equivalent was placed in the proved range; the German residual currents are not read as each feeder's own earth share; the fitted-test remark is limited to tests 7 and 8; and one page number. The commissioning session re-read the two source passages behind the first two corrections. Not rechecked: the 15% figure from emfs.info (seen as a snippet), the Romanian paper, and the web links.
