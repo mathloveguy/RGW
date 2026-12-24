@@ -105,3 +105,35 @@ Hence one export on the highest resistance and two imports attain the maximum fo
 - **Derivative bounds.** At 300 random resistances, power corners and loads between 0.2q and q, central differences gave at most 0.105 for $|H'-H_0'|$ (bound 0.211) and 2.43 for $|H''|/p$ (bound 5.72). These were taken along single-coordinate and transfer directions. Along the singleton-ordering moves the smallest $\operatorname{Re}(\overline H H')$ was 0.767, against the guaranteed 0.157. Along single powers, half the second derivative of $|w|^2$ was at least 0.784, against 0.31.
 
 This is a separate AI check of the same model with ordinary floating-point and high-precision arithmetic, not an interval certificate. Sampling cannot prove the derivative bounds. No independent human review has been made.
+
+## Line-by-line recheck and range of the argument, 24 December 2026
+
+[`unequal_constants.py`](unequal_constants.py) recomputes every numeric bound above in exact rational arithmetic, as a function of the resistance spread $\varepsilon$ ($1-\varepsilon\le d_i\le1+\varepsilon$), the power bound $q$ and the ball radius. Run `python3 projects/grid-envelopes/unequal_constants.py`. It takes about a second.
+
+- **All 26 printed constants are valid at 5%, and the four closing inequalities hold.** Each rounded constant bounds its exact value on the correct side. The margins are 0.309 for power vertices, 0.335 for resistance vertices, 0.157 for the singleton ordering and 1.598 for the export singleton. A separate reading of each derivation step, including the transfer derivative and the singleton ordering, found no gap.
+- **The argument as written closes for any spread up to 9.24%.** Every bound grows with $\varepsilon$ and every leading term shrinks, so one check at the endpoint covers the range. The steps stop closing at different spreads: power vertices at 18.55%, the singleton ordering at 10.33% and the export singleton at 9.24%. The resistance-vertex step still closes at 30%, and mixed signs provably beat uniform signs up to 24%. Using the smallest admissible ball, radius $1.15(4+\varepsilon)q$, moves 9.24% only to 9.43%.
+- **Comparing the two mixed patterns vertex by vertex reaches further.** The last proof bounds $E_0$ and $E_1$ around their equal-resistance values. At a resistance vertex their leading values are known exactly, and the same remainders then give the ranges below.
+
+| Statement | Proved for spreads up to | Step that stops it |
+|---|---:|---|
+| Fixed mean: the worst point has one export and two imports | 18.55% | power vertices |
+| Fixed mean: and the export is on the largest resistance | 10.33% | singleton ordering |
+| Independent: all three resistances at the maximum, one export | 10.33% | singleton ordering |
+
+These limits belong to the bounds, not to the circuit. The vertex comparison alone holds to 22.8% for all six fixed-mean permutations.
+
+### The export rule is not universal
+
+With the mean fixed, floating-point evaluation of all 48 vertices finds one export on the largest resistance and two imports worst up to a spread of 28.26% at $p=q$ and 28.69% as $p\to0$. From there to the 30% tested, the worst vertex has one import on the largest resistance and two exports. At 30% and $p=q$ the two patterns give 2.3488 V and 2.3451 V. With independent resistances the export pattern stays worst at every spread tested, up to 30%.
+
+The small-power threshold has a closed form. Put the single opposite sign on a phase of relative resistance $x$, with the other two at $y$ and $z$. The leading terms of $E_0$ and $E_1$ in the last proof are $E_0=x-y\omega-z\omega^2$ and $E_1=-(x^2+y^2\omega+z^2\omega^2)-2(x-y-z)$, so
+
+$$
+\operatorname{Re}(\overline{E_0}E_1)=\Bigl[x+\tfrac{y+z}{2}\Bigr]\Bigl[-x^2+\tfrac{y^2+z^2}{2}-2x+2(y+z)\Bigr]+\tfrac34(z-y)(z^2-y^2).
+$$
+
+For $(x,y,z)=(1+\varepsilon,\,1-\varepsilon,\,1)$ this is $4-13\varepsilon-3\varepsilon^2-\varepsilon^3$. It changes sign at the real root of $\varepsilon^3+3\varepsilon^2+13\varepsilon=4$, about 0.2869. With all three resistances at $1+\varepsilon$ it is $4(1+\varepsilon)^2$, which never changes sign. Run the script with `--sample` to reproduce the vertex comparison, the two voltages and the crossing.
+
+So "export on the largest resistance" is proved to 10.33%, observed to about 28% and reversed from about 28.7% to the 30% tested, for a fixed mean. Above 18.55% this chain no longer proves the power-vertex reduction, so the comparisons beyond it cover vertices only.
+
+A separate AI check with its own code reproduced the crossings (0.28255 at $p=q$, 0.28688 at $p=0.001q$), both voltages and the cubic by hand, re-derived each parametrised bound, and sampled the derivative bounds at 9%: the largest $|H'-H_0'|$ was 0.108 against a bound of 0.212. It did not sample $H''$, and it preceded the vertex-by-vertex table. This is an AI recheck of arithmetic and derivations in a synthetic resistive circuit. It is not an expert review and says nothing about measured resistance spreads.
