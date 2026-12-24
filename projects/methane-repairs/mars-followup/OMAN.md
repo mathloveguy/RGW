@@ -42,3 +42,26 @@ python3 oman_mask.py /path/to/mars.zip "$meta"
 ```
 
 [Metadata check](reconcile.py) · [Image check with file hashes](oman_mask.py). These calculations select, join and summarize UNEP IMEO MARS and Mateo-García et al. MARS-S2L records and processed Landsat data. The derived comparisons are shared under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). No raw files or source coordinates are republished.
+
+## Independent check, 24 December 2026
+
+This is an AI check, not expert review. Nothing was sent. No error was found in the text that could be checked, so no sentence above was changed. A satellite label and a modelled rate are not verified site conditions.
+
+| Claim | Where checked | Finding |
+|---|---|---|
+| Image `a6de085b-4aae-4c74-9da3-39b90463ecb1`: Landsat 8, 31 January 2024 06:40 UTC, clear, positive, not notified | [MARS-S2L](https://huggingface.co/datasets/UNEP-IMEO/MARS-S2L/tree/c26b1d7e31a0c5241fa37c9140802622c215eb32), `validated_images_all.csv` | Confirmed |
+| Plume `4ee7f000-6832-4ecd-b030-b7281f65c419`, validated, product `LC08_L1TP_159044_20240131_20240131_02_RT` | Same release, `validated_images_plumes.csv` | Confirmed |
+| Five positive rows share one research source and origin. Four match OMN_S_002 by product and date | Release joined to [today's portal export](https://methanedata.unep.org/download-dataset), by `id_source` and `tile` | Confirmed |
+| The 31 January product is absent from the portal. No observation that day within 500 m | Portal export, `tile` and UTC date | Confirmed |
+| Six portal records for OMN_S_002, the last on 8 January 2024 | Portal export; last plume `f70d5fd9-b1d7-48ab-a4a9-9a4a422f2ae6` | Confirmed |
+| Image centre 379 m and plume origin within 1 m of the portal source | Recalculated (origin 0.6 m) | Confirmed |
+| 66 clear dates with no positive after January; one among 72 from 17 January | [`reconcile.py`](reconcile.py) functions on today's export | Confirmed |
+| 1,823 of 1,827 rows link; 121 of 122 unnotified Landsat 8 real-time rows | Same run | Confirmed |
+| Case sheet: pilot gas adjustment, flare relighting on 16 January, no further detection | UNEP document site returned a bot check | Not checkable today |
+| Publication FAQ includes unnotified observations; operational review page | UNEP sites refused automated access | Not checkable today |
+
+**Revisions.** The portal export was reissued on 24 December. The results above did not change from the 21 December check. The research release is still at commit `c26b1d7`. Its dataset card does not explain differences from the portal. The [release paper](https://arxiv.org/html/2511.21777v3) says validated detections are published on the portal. It does not answer why this one is absent.
+
+**Route.** A web search result from UNEP's MARS FAQ gives unep-mars@un.org for data questions. The portal contact page returned a bot check, so its fields and any human check were not inspected. Email has no public posting step that was found.
+
+**Not checked.** The case sheet and FAQ text today. The image pixel table and the Sentinel-2 comparison. Whether the address delivers or the team replies.
