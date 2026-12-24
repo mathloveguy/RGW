@@ -101,3 +101,54 @@ The funded amounts give no sign of a survey cut in 2021–23. The 2022 rise equa
 - **PG&E:** the Part C work instruction or query named above, or PG&E's written statement of the rule, with the matching year-end inventory by grade.
 - **SoCalGas comparison:** its year-end open leaks by grade from the SB 1371 filing.
 - **Memphis:** survey units completed and leaks found, repaired and open by grade, source (equipment type) and discovery method for 2018–23, plus Tennessee Public Utility Commission inspection reports for 2021–23.
+
+## Southern California Gas and San Diego Gas & Electric, 24 December 2026
+
+**The PG&E pattern does not simply repeat: in 2016 the federal count for Southern California Gas (SoCalGas) included its Grade 3 leaks while PG&E's did not, SoCalGas's backlog appears to have shrunk since, and San Diego Gas & Electric (SDG&E) has had very little lower-grade backlog.** This is an AI reading of public reports without independent review. Counts of leaks are not measured emissions.
+
+| Year-end open | SoCalGas G2 / G3 | SoCalGas federal | SDG&E G2 / G3 | SDG&E federal | PG&E G2 / G3 | PG&E federal |
+|---|---:|---:|---:|---:|---:|---:|
+| 2015 | 434 / 8,277 | 10,666 | 20 / 1 | 74 | 844 / 5,964 | 94 |
+| 2016 | 627 / 10,170 | 11,044 | 22 / 0 | 20 | 30 / 10,215 | 52 |
+| 2023 | not found | 4,633 | not found | 22 | 1,491 / 9,478 | 0 |
+| 2024 | not found | 5,212 | not found | 109 | 1,373 / 9,733 | 0 |
+| 2025 | not found | 5,509 | not found | 37 | 1,786 / 6,480 | 0 |
+
+Grade counts for 2015 and 2016 are from the [2016 joint report, Table 17, PDF p. 30](https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/safety-policy-division/reports/final-ry2016-gas-leak-abatement_01-02-18.pdf#page=30), checked against the page image. The 2015 values are its carry-over into 2016. Grade 1 was zero at year-end 2016 for all three; SoCalGas carried 4 and PG&E 71 from 2015. Above-ground non-hazardous was zero at SoCalGas and SDG&E. PG&E's 2023–25 values are the monitor's, from a different source. Rows are in [ca_open.csv](ca_open.csv).
+
+- In 2016 SoCalGas repaired 934 Grade 2 and 2,569 Grade 3 leaks. SDG&E repaired 98 and 4.
+- SoCalGas's total open graded leaks (10,797) are within 3% of its federal value (11,044). PG&E's were 10,327 against 52. This is the clearest evidence of different federal counting. In 2015 the match is looser (8,715 against 10,666).
+- It also corrects a reading above. PG&E's 2015 federal value (94) did not equal its carried Grade 2 count (844).
+
+**Trend.** SoCalGas: probably shrinking from 2016–18 to 2023, then about flat. The evidence is indirect. Its federal series peaked at 14,151 in 2018 and was 4,633 to 5,509 in 2023–25. It [reported](https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/safety-policy-division/reports/2022-ngla-joint-report.pdf#page=27) no leak older than 24 months carried into 2022. It repaired 8,392 distribution leaks in 2019 and 10,503 in 2020 ([2020 data, PDF p. 27](https://webproda.cpuc.ca.gov/-/media/cpuc-website/divisions/safety-policy-division/reports/final-2021-ngla-joint-report_012122.pdf#page=27)). SDG&E: small, with no clear trend; its federal value moved between 6 and 109.
+
+**Emissions.** The reports give grade-level emissions for all companies together, not per company. Per company they give modeled distribution pipeline leak emissions, which include estimates for unsurveyed areas:
+
+| Thousand cubic feet | 2023 | 2024 | Page in [2024 data report](https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/safety-policy-division/reports/2025-ngla-joint-report_122225.pdf) |
+|---|---:|---:|---|
+| SoCalGas | 472,038 | 518,715 | PDF p. 29 (the text misprints the second year) |
+| SDG&E | 14,691 | 20,230 | PDF p. 31 |
+
+These are not open-backlog emissions, and methods were revised between editions.
+
+**Days to repair, Grade 2 / Grade 3**, show different practice among utilities:
+
+| Data year | SoCalGas | SDG&E | PG&E | Joint report, PDF page |
+|---|---:|---:|---:|---|
+| 2016 | 164 / 838 | 58 / 132 | 63 / 1,067 | 2016, p. 29 |
+| 2018 | 187 / 972 | 4 / 8 | 165 / 981 | 2018, p. 40 |
+| 2021 | 272 / 452 | 30 / 64 | not transcribed | 2021, p. 40 |
+| 2024 | 185 / 286 | 24 / none | 170 / 759 | 2024, p. 43 |
+
+### Counting rules that differ
+
+- **Federal field.** SoCalGas's 2016 value includes Grade 3 and PG&E's does not (Table 17 above against PHMSA). This is inferred from totals. No company rule was found, and the later years cannot be matched directly.
+- **Repair priority.** PG&E gives priority to high-emitting leaks, so more Grade 3 leaks carry over ([2023 data report, PDF p. 43](https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/safety-policy-division/reports/2024-ngla-joint-report_122424.pdf#page=43)). SoCalGas reported the 24-month limit above.
+- **Discovery source.** Sempra's 2017 reclassification of survey finds as operations finds changed unsurveyed estimates and emissions, not the sum of known leaks ([2017 data report, PDF p. 40](https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/safety-policy-division/reports/2017-ngla-joint-report-12-21-18.pdf#page=40)).
+
+### Not checked
+
+- The utilities' own SB 1371 filings. SoCalGas's and SDG&E's sites refused automated access.
+- Per-company open counts by grade after 2016. The joint reports' grade tables after 2016 pool the companies, and the 2022 table omits SoCalGas.
+- Appendices to the joint reports, rate case workpapers and the 2019 SoCalGas data response.
+- Memphis is not in these reports. Nothing here tests whether its counting rules differ.

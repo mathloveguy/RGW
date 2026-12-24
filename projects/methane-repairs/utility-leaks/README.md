@@ -74,4 +74,4 @@ python3 memphis.py phmsagas_gas_distribution_2010_present.zip | cmp - memphis.cs
 python3 match.py
 ~~~
 
-AI check, 23 December 2026. No independent expert review or external contact. See [PG&E and Memphis follow-up](PGE_MEMPHIS.md) (24 December 2026). Open: PG&E's rule for filling the federal field, and Memphis survey and repair records by grade for 2018–23.
+AI check, 23 December 2026. No independent expert review or external contact. See [PG&E and Memphis follow-up](PGE_MEMPHIS.md) (24 December 2026). In 2016 SoCalGas's federal count (11,044) was close to its open leaks including Grade 3 (10,797), while PG&E reported 52 against 10,327 open, so California's federal counts are not comparable between companies. Open: PG&E's rule for filling the federal field, and Memphis survey and repair records by grade for 2018–23.
