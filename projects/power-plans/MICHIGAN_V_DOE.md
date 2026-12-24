@@ -77,9 +77,9 @@ Our [table of hours run](FEDERAL_ORDERS.md) covers each order period through Sep
 |---|---|---|---|
 | Campbell, first order | D.C. Circuit 25-1159, 25-1160, 25-1162 | Decided 11 September. [En banc rehearing denied](https://library.edf.org/AssetLink/35xbxw7jw0ph1634wob1c3yjo4lb05hs.pdf) 4 December. [Mandate issued](https://www.courtlistener.com/docket/70913476/people-of-the-state-of-michigan-v-doe/) 11 December | Court's opinion, 4 December order and a public docket copy |
 | Campbell, later orders | D.C. Circuit 25-1198, 25-1202, 25-1254 (second order); 26-1024, 26-1028 (third); 26-1233 (fifth) | Second order on hold until 25-1159 is resolved. No status order seen for the rest | None |
-| Eddystone | D.C. Circuit 25-1193, 25-1194, 25-1287, 25-1288; 26-1026; 26-1167 | First four on hold, with next filings due 14 days after the Campbell mandate. 26-1026 (plant inferred) on hold until 30 days after a decision in those four. None seen for 26-1167 | None |
+| Eddystone | D.C. Circuit 25-1193, 25-1194, 25-1287, 25-1288; 26-1026; 26-1167 | First four on hold since 26 August, with motions to govern due 14 days after the Campbell mandate. On 22 December the petitioners filed an unopposed motion to move that date to 11 January 2027, and a clerk's order followed on 23 December ([public docket copy](https://www.courtlistener.com/docket/71467364/illinois-office-of-attorney-general-v-doe/), updated 23 December; the order's text was not opened). 26-1026 (plant inferred) on hold until 30 days after a decision in those four. None seen for 26-1167 | Docket copy for 25-1193 |
 | Schahfer and Culley | D.C. Circuit 26-1056 and nine others, including 26-1057 | On hold | [State Power Project](https://statepowerproject.org/challenges-to-doe-202c-orders/) lists 26-1057 |
-| Craig | D.C. Circuit 26-1059, 26-1060, 26-1101; 26-1255, 26-1256, 26-1273 | First three on hold, with next filings due 60 days after the 11 September decision (10 November by count). We did not see what happened then. None seen for the rest | State Power Project lists 26-1059 and 26-1060 |
+| Craig | D.C. Circuit 26-1059, 26-1060, 26-1101; 26-1255, 26-1256, 26-1273 | First three: Colorado filed a motion to govern future proceedings on 10 November, the Department opposed a motion on 20 November, and a clerk's order followed on 9 December ([public docket copy](https://www.courtlistener.com/docket/72514223/state-of-colorado-v-doe/), updated 9 December; the filings' text was not opened). None seen for the rest | Docket copy for 26-1059; State Power Project lists 26-1059 and 26-1060 |
 | Stanton | D.C. Circuit 26-1224 (plant inferred from the petitioners) | No status order seen | None |
 | Centralia | Ninth Circuit 26-1252, 26-1261, 26-3781 | Briefing was scheduled. No decision found. This is a different court from the one that decided Campbell | State Power Project and a [case database](https://www.climatecasechart.com/collections/washington-v-u-s-department-of-energy_a5c9) list 26-1252 and 26-1261 |
 | Cumberland, Sherburne County | None found | Orders issued in December | None |
@@ -94,7 +94,7 @@ We found no petition over any of the nine current orders. A request to the Depar
 - EPA hours are in local standard time. We placed Craig 1's stop at 0.9 of its last operating hour, which assumes it ran from the start of that hour.
 - Operating data end on 30 September 2026. A unit may have returned since.
 
-**Next:** when the Campbell order ends on 12 February, compare any renewal with this table. The mandate issued on 11 December, so the next filings in the first four Eddystone cases were due 14 days later, about 25 December. Check those dockets and the Craig docket.
+**Next:** when the Campbell order ends on 12 February, compare any renewal with this table. The mandate issued on 11 December. In the first four Eddystone cases the petitioners have asked to file their motion by 11 January 2027. Read that motion and the 9 December order in the Craig cases when they are public.
 
 ## Independent check, 24 December 2026
 
@@ -114,9 +114,9 @@ This is an AI reading of public records, not legal advice. Docket copies on thir
 **Not confirmed.**
 
 - Any entry after 11 December. The public docket copy was last updated that day.
-- Any change to the held cases after 19 October. The mandate issued on 11 December, so the next filings in the first four Eddystone cases would be due about now.
+- Any change to the held cases after 19 October. The mandate issued on 11 December; the Eddystone petitioners asked on 22 December to file by 11 January 2027.
 - The status of the Centralia appeals.
 
 **Could not be opened.** CourtListener's docket pages refused automated access, and its search interface requires a key. We found no usable govinfo copy. Justia's docket page, the Michigan Attorney General's news release, the State Impact Center's pages, Jones Day's note and the Troutman note also refused. The D.C. Circuit's public pages we checked showed nothing on this case. We did not use PACER.
 
-**Next:** check the Eddystone and Craig dockets for new motions, and the 25-1159 docket for anything after 11 December.
+**Next:** read the Eddystone motion due 11 January 2027 and the 9 December order in the Craig cases, and check the 25-1159 docket for anything after 11 December.
