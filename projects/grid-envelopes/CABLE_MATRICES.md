@@ -1,6 +1,6 @@
 # CABLE_MATRICES: published mutual resistances barely move the 14.7% / 12.7% overstatement
 
-[Measured cable](GEIS_SCHROER.md#9-certified-limits-for-the-measured-cable) · [Untransposed lines](UNTRANSPOSED.md) · [Checker](cable_matrices.py)
+[Measured cable](GEIS_SCHROER.md#9-certified-limits-for-the-measured-cable) · [Untransposed lines](UNTRANSPOSED.md) · [Checker](cable_matrices.py) · [One phase exporting while others import](CABLE_MIXED.md)
 
 24 December 2026. AI reading of published matrices. The session that commissioned it recomputed the six four-core limits with a separate solver and reran the transcription check against the dataset files; no person has reviewed it. These are model limits for a single segment, not measured feeder behaviour.
 

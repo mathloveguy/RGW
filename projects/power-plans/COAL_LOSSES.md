@@ -81,7 +81,7 @@ North Carolina has a parallel. In the 2025 Duke Energy Progress fuel case ([dock
 
 Georgia's next fuel case is not due until 2029, so an earlier resource-planning case is the likelier place there. A company representative told the commission that a new system will record why coal units are committed (same unofficial transcript, 1:02:43). In such a case, in North Carolina's yearly fuel cases, and of TVA's board:
 
-1. What coal price did you use when deciding to run each unit, and what did you actually pay?
+1. What coal price did you use when deciding to run each unit, and what did you actually pay? Duke says its Carolinas utilities may use an [adjusted price](DUKE_COAL_PRICE.md), but the public testimony gives no amount or direction (added 25 December 2026).
 2. How many tons were you obliged to take or pay for in 2023 and 2024? What would it have cost to defer or resell them?
 3. Which units had to run for reliability, in which hours?
 4. Will you idle coal units in spring and autumn when forward gas prices are below coal's break-even?

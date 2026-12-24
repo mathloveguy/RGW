@@ -26,6 +26,10 @@ PG&E reported zero scheduled distribution leaks to PHMSA in 2023, 2024 and 2025.
 
 The 2025 table also includes 1,659 Grade 0 and 29 Grade 1 records, for 9,954 total. PG&E said the Grade 1 work was repaired but still open administratively, including one duplicate. The table lists 744 Grade 2 records older than 180 days. Check which were awaiting a field repair, which were awaiting paperwork and which were within the federal reporting boundary before interpreting the difference. The 2025 table lacks the earlier distribution/transmission split. These figures establish neither a continuous trend nor a count of active releases.
 
+## Other states
+
+[A short search of other states](OTHER_STATES.md) (25 December 2026) found one usable year. In Connecticut at the end of 2022, the federal count equals the state's open Grade 2 count at all three large gas companies (11, 11 and 5). The state gives no Grade 3 count, so this fits the pattern above without proving it.
+
 ## Two uses now
 
 **1. Fix the federal question.** The federal pipeline agency (PHMSA) is revising this form. Its [12 November notice](https://www.federalregister.gov/documents/2026/11/12/2026-23022/pipeline-safety-information-collection-activities) took comments until 14 December, so that window has closed. The change would drop the section on unaccounted-for gas. PHMSA can still clarify the instructions before utilities file their 2026 reports. State regulators can also ask their utilities to correct past reports. Suggested question:

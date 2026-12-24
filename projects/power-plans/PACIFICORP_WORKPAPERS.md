@@ -54,6 +54,8 @@ Extracting all 55 official ST Cost Summaries (11 eligible Phase III portfolios �
 | **No Future Tech** | 34,739.8 | 37,611.6 | 45,861.5 | 52,395.6 | 67,054.6 | 47,532.6 | 9,054.6 | 42,652.1 | 5,618.7 |
 | **No KU1** | 35,347.5 | 38,224.1 | 46,330.5 | 52,755.9 | 67,178.8 | 47,967.4 | 9,178.8 | 43,164.5 | 5,979.0 |
 
+*The last row and MN Hunter Retire [share the same new resources](PACIFICORP_SAME_BUILD.md), so treat both costs with care.*
+
 *(Implied CO₂ dispatch prices extracted from `Emission Cost / Co2`: `LN` and `MN` `$0/t`; `MM` `$0` in 2027–29 then `$18.6/t` in 2030 rising to `$63.0/t` in 2042–46; `HH` `$0` in 2027–29 then `$64.6/t` in 2030 rising to `$83.0/t` in 2045–46; `SC` `$99.7/t` in 2027 rising to `$199.9/t` in 2045–46.)*
 
 Four decision-relevant results follow directly from PacifiCorp's own workpapers:
