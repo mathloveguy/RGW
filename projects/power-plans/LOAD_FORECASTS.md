@@ -70,4 +70,6 @@ Two chances to ask are close. Comments on [Arizona Public Service's plan](APS_20
 
 [load_forecasts.py](load_forecasts.py) reads PUDL's copy of FERC Form 714 and writes [load_forecasts.csv](load_forecasts.csv), with the record and latest forecast of 84 areas.
 
-**Next:** add the half-growth request to the Arizona and Idaho comments if the owner approves sending them.
+**One year in.** [January–November 2026 against the same months of 2025](LOAD_2026.md): the 13 fast-growth results that can be tested grew a median 3.3%, against 6.0% forecast for 2026. ERCOT grew 4.9% against 14.3%. Weather is not controlled and one year settles nothing. Arizona Public Service's balancing area grew 8.0% and Idaho Power's 2.3%, both above the first-year figures in their filings, but both areas differ from the filings' boundaries by about 7% and are not counted.
+
+**Next:** add the half-growth request to the Arizona and Idaho comments if the owner approves sending them, and repeat the 2026 comparison when December data and the next filings appear.

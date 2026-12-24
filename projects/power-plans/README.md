@@ -20,7 +20,7 @@ Check for commitments before the [2028 operating budget review](JANUARY.md). Ask
 
 **Coal run at a loss.** In 2023–2024 Southern Company, Duke Energy in the Carolinas and TVA [paid $1.76 billion more for coal](COAL_LOSSES.md) than the power was worth at their own reported marginal cost. Ask what coal price they used to run the units and how much coal they were obliged to take.
 
-**Growth check.** Forecasts of 16% or more energy growth in four years [came true 5 times out of 51](LOAD_FORECASTS.md) since 2006. Georgia Power, Arizona Public Service and Idaho Power now forecast 46–62%. Ask for each plan at half that growth.
+**Growth check.** Forecasts of 16% or more energy growth in four years [came true 5 times out of 51](LOAD_FORECASTS.md) since 2006. Georgia Power, Arizona Public Service and Idaho Power now forecast 46–62%. Ask for each plan at half that growth. [One year in](LOAD_2026.md), the 13 testable fast-growth results grew a median 3.3% in January–November 2026 against 6.0% forecast, with weather not controlled; Arizona Public Service's own area grew 8.0%, on a boundary that differs from its filing.
 
 **Cost check.** Test a plan's prices against [what utilities paid for new wind, solar and batteries](RENEWABLE_COSTS.md). In 2025 wind averaged $2,199 per kW and solar $1,555. Recent four-hour batteries averaged $1,820.
 
