@@ -1,0 +1,18 @@
+diff --git a/pycontrails/models/accf.py b/pycontrails/models/accf.py
+index c4f87eef..1abfb8e0 100644
+--- a/pycontrails/models/accf.py
++++ b/pycontrails/models/accf.py
+@@ -173,9 +173,10 @@ class ACCF(Model):
+         met = met.standardize_variables(variables)
+ 
+         # If relative humidity is in percentage, convert to a proportion
+-        if met["relative_humidity"].attrs.get("units") == "%":
+-            met.data["relative_humidity"] /= 100.0
+-            met.data["relative_humidity"].attrs["units"] = "1"
++        # Do not divide in place: the underlying array is shared with the caller's met
++        rh = met.data["relative_humidity"]
++        if rh.attrs.get("units") == "%":
++            met.data["relative_humidity"] = (rh / 100.0).assign_attrs({**rh.attrs, "units": "1"})
+ 
+         # Ignore humidity scaling warning
+         with warnings.catch_warnings():

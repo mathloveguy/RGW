@@ -1,7 +1,7 @@
 """COCIP-01 triggers: which ways of opening the same file hit the slab route."""
 import runpy,sys,warnings,numpy as np,xarray as xr,os,tempfile; warnings.filterwarnings("ignore")
 import importlib.util,pycontrails
-src=open("/home/user/RGW/projects/contrails/pycontrails-cocip/repros/COCIP-01.py").read().split("def run(")[0]
+src=open(__import__("os").path.join(__import__("os").path.dirname(__import__("os").path.abspath(__file__)), "..", "..", "repros", "COCIP-01.py")).read().split("def run(")[0]
 ns={}; exec(src,ns); make,flight,P,Cocip,MetDataset=ns["make"],ns["flight"],ns["P"],ns["Cocip"],ns["MetDataset"]
 d=tempfile.mkdtemp(dir="."); print(pycontrails.__version__)
 met,rad=make(ci={125:1e-5,150:5e-5},lat0=0); A=dict(provider="ECMWF",dataset="ERA5",product="reanalysis")

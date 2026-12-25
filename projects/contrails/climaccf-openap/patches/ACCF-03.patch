@@ -1,0 +1,30 @@
+diff --git a/climaccf/calc_altrv_vars.py b/climaccf/calc_altrv_vars.py
+index 52e0734..e257153 100644
+--- a/climaccf/calc_altrv_vars.py
++++ b/climaccf/calc_altrv_vars.py
+@@ -50,8 +50,10 @@ def get_pvu_ens(ds):
+         lon = np.ones(shape_gridlat) * ds['u'].longitude.values
+ 
+         R = 6371000  # disregard h
+-        dx = (lon[0, 1] - lon[0, 0]) * np.pi / 180 * R * units.meter
+-        dy = (lat[0, 0] - lat[1, 0]) * np.pi / 180 * R * units.meter
++        # signed spacings in index order; dx shrinks with latitude
++        dx = np.diff(lon, axis=1) * np.pi / 180 * R * np.cos(np.deg2rad(lat[:, 1:]))
++        dx = np.broadcast_to(dx, (3,) + dx.shape) * units.meter
++        dy = (lat[1, 0] - lat[0, 0]) * np.pi / 180 * R * units.meter
+ 
+         for i in range(0, len(ds['time'].values)):
+             for j in range(0, len(ds['number'].values)):
+@@ -115,8 +117,10 @@ def get_pvu_det(ds):
+         lon = np.ones(shape_gridlat) * ds['u'].longitude.values
+ 
+         R = 6371000  # disregard h
+-        dx = (lon[0, 1] - lon[0, 0]) * np.pi / 180 * R * units.meter
+-        dy = (lat[0, 0] - lat[1, 0]) * np.pi / 180 * R * units.meter
++        # signed spacings in index order; dx shrinks with latitude
++        dx = np.diff(lon, axis=1) * np.pi / 180 * R * np.cos(np.deg2rad(lat[:, 1:]))
++        dx = np.broadcast_to(dx, (3,) + dx.shape) * units.meter
++        dy = (lat[1, 0] - lat[0, 0]) * np.pi / 180 * R * units.meter
+ 
+         for i in range(0, len(ds['time'].values)):
+             PT_above_u = calc.potential_temperature(p_above_u, Tna[i, :, :] * units.kelvin)

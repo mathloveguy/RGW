@@ -1,0 +1,15 @@
+diff --git a/climaccf/weather_store.py b/climaccf/weather_store.py
+index b033d2f..81fa7e4 100644
+--- a/climaccf/weather_store.py
++++ b/climaccf/weather_store.py
+@@ -275,7 +275,9 @@ class WeatherStore(WeatherStore_):
+                 else:
+                     A = self.decimate_4d(A)
+             if tag_ == 'r':
+-                if np.max(A) > 100:
++                # Use the declared unit; an undeclared value above 5 can only be a percentage.
++                units_r = str(dict_var_attrs.get('r', {}).get('units', '')).strip()
++                if units_r in ('%', 'percent') or np.nanmax(A) > 5:
+                     A = A / 100
+             self.values[tag_] = A
+             if self.cfg['save_as_xr']:

@@ -1,0 +1,55 @@
+diff --git a/climaccf/processing_surf_vars.py b/climaccf/processing_surf_vars.py
+index 580b78e..1ef28ad 100644
+--- a/climaccf/processing_surf_vars.py
++++ b/climaccf/processing_surf_vars.py
+@@ -32,18 +32,26 @@ def extend_olr_pl_4d(sur_var, pl_var, index, fore_step):
+ 
+ 
+ 
++def select_ssrd(sur_var, pl_var):
++    """ Returns the solar radiation at the times of the pressure level data, as is done for OLR.
++    """
++    for pvn in ['tisr', 'var169', 'ssrd']:
++        if pvn in sur_var:
++            missing = np.setdiff1d(pl_var['time'].values, sur_var['time'].values)
++            if missing.size:
++                raise ValueError("Solar radiation ({}) is not available at: {}".format(pvn, missing))
++            return sur_var[pvn].sel(time=pl_var['time'].values).values
++    raise KeyError("The surface dataset contains none of: ssrd, var169, tisr")
++
++
+ def extend_ssrd_pl_5d(sur_var, pl_var):
+     """ 
+     """
+     arr = np.zeros(pl_var.t.values.shape)
+     n_l = len(pl_var.level.values)
+-    potential_var_names = ['ssrd','var169', 'tisr'] 
+-    for pvn in potential_var_names:
+-        try:
+-            for i_l in range(n_l):
+-                arr[:, :, i_l, :, :] = sur_var[pvn].values[:, :, :, :]
+-        except:
+-            pass
++    ssrd = select_ssrd(sur_var, pl_var)
++    for i_l in range(n_l):
++        arr[:, :, i_l, :, :] = ssrd
+     return arr
+ 
+ def extend_ssrd_pl_4d(sur_var, pl_var):
+@@ -51,13 +59,9 @@ def extend_ssrd_pl_4d(sur_var, pl_var):
+     """
+     arr = np.zeros(pl_var.t.values.shape)
+     n_l = len(pl_var.level.values)
+-    potential_var_names = ['ssrd','var169', 'tisr'] 
+-    for pvn in potential_var_names:
+-        try:
+-            for i_l in range(n_l):
+-                arr[:, i_l, :, :] = sur_var[pvn].values[:, :, :]
+-        except:
+-            pass           
++    ssrd = select_ssrd(sur_var, pl_var)
++    for i_l in range(n_l):
++        arr[:, i_l, :, :] = ssrd
+     return arr
+ 
+ 
