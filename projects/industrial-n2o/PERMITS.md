@@ -20,7 +20,7 @@ We compared public discharge permits and January–September 2026 quarterly repo
 | Zhonghao | 150 [S]–203 | Destruction: DA046 | DA046 has no row; nitric acid unit ran | Credit project |
 | Haoyuan, line 1 | 160 | Nitrous-gas tail outlet DA170, no treatment named | Ran | Credit project |
 | Haoyuan, second line | 0–160 [S] | Second dryer | Dryer zero since April | – |
-| Taiyuan | 140 [S] | Destruction: DA053 | Small NOx each quarter; dryers ran | – |
+| Taiyuan | 140 [S] | Destruction: DA053 | Small NOx each quarter; dryers ran | N₂O plumes at Taiyuan in a [satellite preprint](SATELLITE.md) |
 | Liaoyang | 140 [S] | Destruction: DA113 | All zero, no reason given | UN project 1238 [S] |
 | Tianli | 75–150 [S] | Process outlet: DA002 | Zero, no reason given | – |
 | Jiangsu Haili | 300 [S] | N₂O listed as a fugitive release, no treatment stated | "Not started" (未开机), except some output in April–June | – |
@@ -63,7 +63,7 @@ China [reported](HUAFENG.md#what-chinas-national-inventory-implies-for-2021) 121
 ## What this can and cannot show
 
 - **N₂O has no limit under these permits.** Only Jiangsu Haili's reports have an N₂O row, a plant total of zero.
-- **A named outlet shows permission,** not operation or the share treated.
+- **A named outlet shows permission,** not operation or the share treated. At Taiyuan, which has one, a preprint's satellite passes give about 2 tonnes of N₂O an hour, against 1.8–4.8 that a line of that size would form ([note](SATELLITE.md); the match of city to plant is ours).
 - **Zeros are ambiguous:** an idle line, no reading or no detection. A missing row proves nothing: credited units DA045 and DA046 have none.
 
 **The strongest counter-argument:** permits may be the wrong place to look. Haoyuan's outlet list and Shenma's flowsheets both omit credited units. Gas at Hualu, Hengli or Nylon Technology could go to a boiler, an incinerator or a separate gas company. Then the "none named" groups say little about emissions.
@@ -82,4 +82,4 @@ China [reported](HUAFENG.md#what-chinas-national-inventory-implies-for-2021) 121
 - **Calculated:** Shenma lines 1–2 (290 − 162), sums, and the 2021 share.
 - **Search results only:** everything marked [S]. The UN project pages could not be opened.
 - **Unknown:** where reactor gas goes at Hualu, Hengli and Shenma lines 1–2. The pages read held no table linking it to a treatment unit; most pages were not read.
-- **Data:** [`permits.csv`](permits.csv) (outlets) and [`permits_quarterly.csv`](permits_quarterly.csv).
+- **Data:** [`permits.csv`](permits.csv) (outlets), [`permits_quarterly.csv`](permits_quarterly.csv), and [`china_adipic_plants.csv`](china_adipic_plants.csv), the table above with licence numbers and record addresses, written by [`plants_table.py`](plants_table.py).

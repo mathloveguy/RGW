@@ -99,7 +99,7 @@ For the other readers, change "Could you say" to "Could you ask the group" and a
 
 ## 7. To the authors of China's greenhouse gas budget
 
-Added 25 December 2026 after a [literature check](../TOPDOWN.md). Route: the corresponding authors' addresses printed on [the paper](https://doi.org/10.1093/nsr/nwag658). Attach or link [PERMITS.md](../PERMITS.md), its two data files and [`permit_reports.py`](../permit_reports.py). Do not attach the Chongqing brief.
+Added 25 December 2026 after a [literature check](../TOPDOWN.md). Route: the corresponding authors' addresses printed on [the paper](https://doi.org/10.1093/nsr/nwag658). Attach or link [PERMITS.md](../PERMITS.md), the plant table [`china_adipic_plants.csv`](../china_adipic_plants.csv), the two outlet files and [`permit_reports.py`](../permit_reports.py). Do not attach the Chongqing brief.
 
 > Subject: Plant-level treatment records for adipic acid N₂O in China
 >
