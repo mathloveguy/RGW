@@ -2,7 +2,7 @@
 
 25 December 2026. AI check of public documents, without independent review. Nothing has been sent to anyone.
 
-**The proposal does not newly require gas collection.** That duty is [Annex I, point 4.2](https://data.consilium.europa.eu/doc/document/ST-17319-2026-ADD-1/en/pdf), carried over from Directive 1999/31/EC: "Landfill gas shall be collected from all landfills receiving biodegradable waste". **No collection efficiency, surface limit, leak repair clock or survey method goes with it.** This corrects the [lever scan](../../../workspace/claude/lever-scan/SCAN.md), which also attributed "monitoring from 2034" to this file. That belongs to the Emissions Trading System (ETS) revision.
+**The proposal does not newly require gas collection.** That duty is [Annex I, point 4.2](https://data.consilium.europa.eu/doc/document/ST-17319-2026-ADD-1/en/pdf), carried over from Directive 1999/31/EC: "Landfill gas shall be collected from all landfills receiving biodegradable waste". **No collection efficiency, surface limit, leak repair clock or survey method goes with it.** This corrects an earlier [lever scan](../../LEVERS.md), which also attributed "monitoring from 2034" to this file. That belongs to the Emissions Trading System (ETS) revision.
 
 **A feedback window is expected but was not open on 25 December.** The Commission's [portal data](https://ec.europa.eu/info/law/better-regulation/brpapi/groupInitiatives/14812) show the adopted act as unpublished, with feedback disabled.
 

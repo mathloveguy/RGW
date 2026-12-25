@@ -1,0 +1,98 @@
+# Test fixed in advance: does high-rate venting at Chinese coal mines fall after 1 April 2027?
+
+25 December 2026. Written by an AI session before any data after 25 November 2026 were public. No independent review. Not lodged with any registry; the date rests on this repository's history.
+
+**Everything below is fixed. Later sessions may add analyses, but must label them "not planned" and report the planned ones first.**
+
+## Hypothesis
+
+If [GB 21522-2024](../../potent-gases/COAL_GAS.md) is enforced at existing mines from 1 April 2027, plumes of 430 kg/h or more become rarer at sources seen before that date. The limit covers vents of drained gas. It does not cover ventilation shafts, so those should not change. **We cannot tell the two apart for almost any source, so the test is on all baseline sources together.** The effect it looks for is therefore diluted: even full compliance would silence only the drainage vents among them.
+
+## Baseline sources, frozen
+
+[`baseline_sources.csv`](baseline_sources.csv), SHA-256 `f4dde33cc64e441db89cc9845d72652a713b343b0474f81b509630d706be8e92`. The code refuses to run if the file changes.
+
+- **Rule.** A source is a group of coal-tagged methane plumes whose centre lies within 300 m. It enters a list if plumes of 430 kg/h or more were published on three or more dates before that list's cut-off. The number in each list column is its median rate before the cut-off.
+- **Four lists**, because picking sources for being active makes a later fall certain: some stop for ordinary reasons. Each comparison year has a list chosen before that year began.
+
+| List | Cut-off | Sources in China | Outside China |
+|---|---|---:|---:|
+| `interim_placebo_list` | 1 April 2025 | 69 | 55 |
+| `interim_list` | 1 April 2026 | 187 | 150 |
+| `final_placebo_list` | 26 November 2025 | 144 | 136 |
+| `final_list` | 26 November 2026 | 249 | 205 |
+
+## Primary statistic
+
+- **Look.** One satellite on one UTC day; frames of the same pass are merged. It counts if it is a Tanager look, a frame has scene cloud of 25% or less, and Carbon Mapper's own detection model for that scene gives at least an even chance of seeing the source at its frozen median rate.
+- **Outcome.** 1 if a methane plume of 430 kg/h or more, whatever its sector tag, was published within 300 m on that pass (nearest source wins); 0 if none was. A look whose plume has no rate is left out.
+- **Change at a source.** Share of 1s after, minus share before, for sources with looks on both sides. Weight: n₁n₂/(n₁+n₂).
+- **Main arm and placebo arm.** The same seasons one year apart, across the start date and a year earlier.
+
+| Plan | Main arm | Placebo arm | Run on or after |
+|---|---|---|---|
+| Interim | Apr–Aug 2026 against Apr–Aug 2027 | Apr–Aug 2025 against Apr–Aug 2026 | 15 October 2027 |
+| **Final** | 26 Nov 2026–31 Mar 2027 against 26 Nov 2027–31 Mar 2028 | the same dates one year earlier | 15 May 2028 |
+
+**The primary statistic is the weighted mean change in the main arm minus that in the placebo arm.** The final plan decides. The interim is an early reading and is reported whatever it shows.
+
+**Test.** Sources are summed in cells of 0.25°, since neighbours share scenes and weather. Cells are dealt at random to the two arms 20,000 times, keeping each arm's number of cells. The statistic is the difference divided by its standard error. The p-value is one-sided. The test assumes that without the standard, cells in the two year-pairs would be interchangeable and independent. It is a randomisation test, exact only if both hold. In simulation with no effect it gave p below 0.05 in 4% to 5% of runs.
+
+## What each result will mean
+
+- **Visible fall:** p below 0.05 in the final plan. Report the difference with its 90% interval. Call it "consistent with the standard", not caused by it.
+- **No visible effect:** p of 0.05 or more. Report the 90% interval and state the largest fall it leaves possible. This is **not** evidence that mines ignore the standard, because most plumes may come from exempt shafts.
+- **Undecided:** fewer than 15 cells in either arm of the final plan.
+- **Doubtful:** the control outside China shows a fall as large as China's with p below 0.05. Then a change in sensors or processing is the likelier cause.
+
+## Secondary statistics, all printed by the code
+
+1. Looks with a 90% chance or better at the source's usual rate.
+2. Looks with an even chance at 430 kg/h, the same for all sources.
+3. All clear Tanager looks.
+4. Any published plume, whatever its rate.
+5. Plumes without a rate counted as below, then as above, 430 kg/h.
+6. Tanager 1 only.
+7. **Control:** the same two arms at coal sources outside China, chosen by the same rule. These include open-cut mines, so they check sensors and processing, not mining.
+8. Median rate among plumes of 430 kg/h or more.
+9. Sources "switched off": at least half of three or more looks before, none of three or more after.
+10. **By type, if a map can be had.** Match each source to the nearest feature within 300 m in Global Energy Monitor's "Coal Mine Boundaries and Methane Sources", using the newest release dated before 1 April 2027. Drainage stations should fall and ventilation shafts should not. Fix the matches before reading any plume after that date. If at least 20 sources of each type match, report this beside the primary result.
+
+No correction for many tests is made; secondary results cannot replace the primary one.
+
+## Known threats and how they are handled
+
+| Threat | Handling |
+|---|---|
+| New satellites | Count if Carbon Mapper publishes a detection model for the scene; Tanager only. Repeat with Tanager 1 alone |
+| Changed sensitivity or reprocessing | Pull all years afresh on one day; the per-scene model screens looks; control outside China |
+| Cloud | Scene cloud 25% or less. This is per scene, so some sources will sit under cloud in a "clear" scene |
+| Season, wind | Same calendar months on both sides; wind enters the detection model |
+| Coal output | Not adjusted. Report Shanxi's raw coal output for the four windows beside the result |
+| Publication delay | Half of 2026 plumes appeared within 30 days and 95% within 41, but one took 246. Hence the waiting time. Repeat three months later and report both |
+| Early compliance | Falls before April 2027 shrink the final contrast. Report the shares for every season since 2025 |
+| Sources that stop for ordinary reasons | Placebo arm |
+| Fan and pump station side by side | They merge into one source, and stopping one may leave the other above 430 kg/h. This hides compliance |
+
+## Power
+
+Simulated with `coal_watch.py power`: cells are redrawn from real changes between April–August 2025 and 2026 (19 cells), and in the main arm each source stops entirely with chance f. Entries are the chance of p below 0.05.
+
+| Share of sources that stop | Fall in share of looks | Interim, Oct 2027 (27 and 10 cells) | **Final, May 2028 (26 and 26)** | Final with twice the cells |
+|---:|---:|---:|---:|---:|
+| 0 | 0 | 4% | 4% | 5% |
+| 10% | about 8 points | 17% | 27% | 36% |
+| 17% | 12–14 | 31% | **49%** | 71% |
+| 25% | 19–20 | 49% | 73% | 94% |
+| 36% | 26–29 | 68% | **93%** | 99% |
+| 50% | 38–40 | 86% | 99% | 100% |
+
+**So the interim can reliably see only a stop at nearly half of all sources, and the final at more than a quarter.** The 17% and 36% rows matter: they are the two published hints of how much could be drained gas ([README](README.md)). Partial compliance would be harder to see. The simulation has only 19 real cells to draw on, 300 runs a row, and assumes the look rate of 2026 continues.
+
+## Dry run
+
+The code was run on data from before the standard. From April–August 2025 to the same months of 2026, the share fell by 9 points at the 69 placebo sources (p = 0.19). At the 187 sources of the interim list, chosen partly *because* they were active in between, it fell by 11 points with p = 0.04. **Without a placebo, ordinary turnover would have been read as an effect.** Outside China the same comparison fell by 30 points or more.
+
+## Command
+
+`python3 coal_watch.py pull --cache DIR`, then `python3 coal_watch.py test --cache DIR --plan final` (or `interim`).
