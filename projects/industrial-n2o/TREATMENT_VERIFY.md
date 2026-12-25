@@ -1,4 +1,4 @@
-# Second check of the treatment record: the three outlets hold, but one was not running in 2026, and the 87% furnace case is an upper edge that nothing confirms
+# Second check of the treatment record: the three outlets hold, but one reported zero in January–September 2026, and the 87% furnace case is an upper edge that nothing confirms
 
 25 December 2026. Second AI check of [TREATMENT.md](TREATMENT.md), without independent expert review. Nothing has been sent to anyone. **[S] means read only in search results.**
 
@@ -6,7 +6,7 @@
 
 **What changed.**
 
-- **At most two catalytic units ran in January–September 2026.** The plant's quarterly permit reports give DA051 zero emissions throughout, marked not running (未运行) in the first and third quarters. The 2026 ceiling falls from 34–38% to 23–25%. Its 2025 status is unknown.
+- **By the plant's own reports, at most two catalytic units ran in January–September 2026.** The quarterly reports give DA051 zero emissions throughout, marked not running (未运行) in the first and third quarters. The 2026 ceiling falls from 34–38% to 23–25%. Its 2025 status is unknown.
 - **The furnace case is wider: 59–87%, not "about 87%".** The top assumes that all 875 kt of growth since 2019 is phases V and VI. Documents support only 255 kt [S] and 400 kt.
 - **The gas in question is probably the main N₂O stream.** This makes the furnace route more serious than the first note said.
 - **The furnaces look large enough for phase VI alone, not clearly for both phases.** Phase VI in furnaces plus two catalytic units gives 52–54%.

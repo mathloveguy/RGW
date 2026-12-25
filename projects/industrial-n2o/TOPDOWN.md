@@ -32,7 +32,8 @@
 | Source | Adipic acid or industry |
 |---|---|
 | China's national inventory, 2021 ([our notes](HUAFENG.md)) | Adipic 457 kt |
-| [2020 inventory](https://doi.org/10.1093/nsr/nwad285), Table 1 | Adipic 130 kt (2010), 468 kt (2020); assumes only two plants treat |
+| [2020 inventory](https://doi.org/10.1093/nsr/nwad285), Table 1 | Adipic 130 kt (2010), 468 kt (2020), which is 301 kg a tonne of that year's output; assumes that only Henan Shenma and Liaoyang treat |
+| [Our plant-level range](NATIONAL.md) | 517–722 kt (2024) and 441–715 kt (2025) on documented or named treatment; 255–459 if an unconfirmed furnace route works fully |
 | [Point-source inventory](https://doi.org/10.1093/nsr/nwae481) | All industrial processes 540 kt (2022) |
 
 Per the 2020 inventory, EDGAR assumes Chinese plants abate; GAINS does not for new plants. An inversion inherits its starting map to some degree.

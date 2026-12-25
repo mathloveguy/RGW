@@ -1,10 +1,10 @@
-# A third of China's adipic acid capacity has a permit that names an N₂O destruction outlet; for another third in use, the permits name none
+# A third of China's adipic acid capacity has a permit that names an N₂O destruction outlet; for another third that seems in use, outlet lists name none, which does not show venting
 
 25 December 2026. AI check of public documents, without independent expert review. Nothing has been sent to anyone. **[S] means read only in search results.**
 
 We compared public discharge permits and January–September 2026 quarterly reports for 15 Chinese plants, from the ministry's [permit site](https://permit.mee.gov.cn/perxxgkinfo/syssb/xkgg/xkgg!licenseInformation.action).
 
-**A permit that names no treatment does not show that gas is vented.** Haoyuan has a verified catalytic unit that its permit's outlet list omits. This is a list of places to ask, not of emitters.
+**A permit that names no treatment does not show that gas is vented.** Haoyuan has a verified catalytic unit that its permit's outlet list omits. Most sites, Hengli and Hualu among them, also list incinerators; the pages read do not link them to this gas. This is a list of places to ask, not of emitters.
 
 ## The plants
 
@@ -13,10 +13,10 @@ We compared public discharge permits and January–September 2026 quarterly repo
 | Chongqing Huafeng, phases I, II, III, V | 955 | Destruction outlets for I, III and V; none for II | One of three not running ([details](TREATMENT.md)) | Company filings |
 | Same, phase VI | 400 | None | Hydrogen unit ran | Furnace route [S] |
 | Shenma Nylon Chemical, lines 3–4 | 162 | Destruction: DA045 | DA045 has no row; dryers ran | [Credit project](CHINA_ADIPIC.md) |
-| Same, lines 1–2 | 128 | Plain off-gas outlets: DA024, DA017 | Both ran; line 1 fell | UN project 1083 [S] |
+| Same, lines 1–2 | 128 | Plain off-gas outlets: DA024, DA017 | Both ran; line 1 fell | N₂O destruction project under the UN scheme, 1083 [S] |
 | Shenma Nylon Technology | 125–180 [S] | Absorber outlet: DA013 | Ran | – |
-| Hualu Hengsheng | 527 | Three oxidation outlets: DA071, DA094, DA214 | All ran | 20,530 t of N₂O [recovered in 2025](DEZHOU.md) |
-| Hengli, Dalian | 300 [S] | Dryers only | Nitric acid unit ran; dryers zero | – |
+| Hualu Hengsheng | 527 | Three oxidation outlets: DA071, DA094, DA214 | All ran | 20,530 t of N₂O [recovered in 2025](DEZHOU.md); N₂O plumes at Dezhou in [two satellite preprints](SATELLITE.md) |
+| Hengli, Dalian | 300 [S] | Dryers; two incinerators, no link stated | Nitric acid unit and incinerators ran; dryers zero | – |
 | Zhonghao | 150 [S]–203 | Destruction: DA046 | DA046 has no row; nitric acid unit ran | Credit project |
 | Haoyuan, line 1 | 160 | Nitrous-gas tail outlet DA170, no treatment named | Ran | Credit project |
 | Haoyuan, second line | 0–160 [S] | Second dryer | Dryer zero since April | – |
@@ -31,7 +31,7 @@ We compared public discharge permits and January–September 2026 quarterly repo
 
 A dash means none found.
 
-Left out: Zhejiang Petrochemical (450 planned [S]; its permit adds a NOx-removal outlet) and Xiaguang and Gulei (300 each [S]), none confirmed running.
+Left out: Zhejiang Petrochemical (450 planned [S]; NOx-removal outlet added) and Xiaguang and Gulei (300 each [S]), none confirmed running.
 
 ## Capacity by group
 
@@ -46,11 +46,11 @@ Left out: Zhejiang Petrochemical (450 planned [S]; its permit adds a NOx-removal
 | Unknown | 80–240 | 22–72 |
 | **Total** | **4,082–4,425** | |
 
-**These are amounts formed (270–300 kg a tonne), not emitted.** Hualu's row hides the gas it recovers. Industry totals are 4.10 million for 2024 and 4.45 for 2025 [S]; our entries mix years.
+**These are amounts formed (270–300 kg a tonne), not emitted.** Hualu's row hides the gas it recovers. National capacity was 4.10 million tonnes in 2024, with 2.56 million made (Huafon's 2024 annual report, p. 12). Figures for 2025 differ: 3.84 and 4.12 in two company reports, 4.45 [S]. Our entries mix years. Releases are estimated in [NATIONAL.md](NATIONAL.md).
 
 ## What the permit pages add
 
-- **Shenma makes N₂O as a product, and releases side streams.** The waste table lists three "laughing gas production units" (printed p. 24). The flowsheet (p. 92) sends stripped gas to the adipic unit's 35 m stack and regeneration gas to a 15 m stack. It gives neither the feeding lines nor the N₂O content.
+- **Shenma makes N₂O as a product, and its side streams go to stacks.** The waste table lists three "laughing gas production units" (printed p. 24). The flowsheet (p. 92) sends stripped gas to the adipic unit's 35 m stack and regeneration gas to a 15 m stack. It gives neither the feeding lines nor the N₂O content.
 - **Silence misleads here too.** Shenma's own diagrams for lines 3 and 4 (p. 89) show absorber gas leaving as plain "waste gas". The credited unit is not drawn.
 - **Hualu's refined-acid project lists spent vanadium-titanium catalyst from NOx removal** (p. 127). That shows NOx control, not N₂O destruction.
 - **Shandong Haili's diagram (p. 176)** sends N₂O from nitric acid recovery to a flare with hydrocarbons, and N₂, O₂ and NO₂ to air. It draws destruction, without an efficiency, date or proof of use.

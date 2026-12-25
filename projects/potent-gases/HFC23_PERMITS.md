@@ -1,4 +1,4 @@
-# China's permit reports can show when burners are off: one plant reports its HFC-23 burner off in five months of nine
+# China's permit reports can show when burners are off: one plant reports its HFC-23 burner off in five months of nine, which storage or sale could explain
 
 25 December 2026. AI check of public records with a second AI check ([record](HFC23_PERMITS_VERIFY.md)). Nothing sent to anyone. **[S] means read only in search results.** See [HFC23.md](HFC23.md).
 
@@ -19,9 +19,9 @@ Quota is the ministry's [2026 HCFC-22 quota](https://www.mee.gov.cn/xxgk2018/xxg
 | Quhua (Zhejiang) | 31,702 | Five, none naming HFC-23 | Two active every month; three others at times | b, d |
 | Meilan (Jiangsu) | 30,426 | Four, none naming HFC-23 | The same figures repeated month after month | d |
 | Arkema Changshu (Jiangsu) | 8,670 | DA053 "F23 incinerator" | Active every month | b |
-| Sanmei (Zhejiang) | 7,725 | DA003 "organic thermal decomposition" | No burner listed in Q1–Q2; "incinerator" DA025 zero in Q3, on trial | c, d |
+| Sanmei (Zhejiang) | 7,725 | DA003 "organic thermal decomposition" | No burner listed by name in Q1–Q2 (minor outlets pooled); "incinerator" DA025 zero in Q3, on trial | c, d |
 | Zhonghao, two sites (Jiangsu) | 6,977 | One each | Old site active throughout; new site zero in September | b, d |
-| **Lanxi Juhua (Zhejiang)** | **6,708** | **DA003 "F23 incineration"** | **Active in March and July–September only** | **a** |
+| Lanxi Juhua (Zhejiang) | 6,708 | DA003 "F23 incineration" | Active in March and July–September | a |
 | Limin (Zhejiang) | 6,649 | DA002 | Only traces of organics reported; NOx zero | d |
 | Jinhua Yonghe (Zhejiang) | 3,178 | One | Active every month | b |
 | Xingguo Xingfu (Jiangxi) | 675 | None found | – | c |
@@ -33,14 +33,14 @@ Quota is the ministry's [2026 HCFC-22 quota](https://www.mee.gov.cn/xxgk2018/xxg
 | Haidefu (Fujian) | – | One | Active every month | b |
 | Inner Mongolia Yonghe, Huayi Fuyou (Fujian) | – | Two each | Active every month; HCFC-22 line not confirmed | d |
 
-(a) burner marked off while the site's wastewater still flows; (b) continuous reports, or idle with the whole line; (c) no identifiable outlet; (d) cannot tell. Without a named HFC-23 outlet, class b does not show the burner takes this gas.
+(a) burner marked off while the site's wastewater still flows, which does not show a release; (b) continuous reports, or idle with the whole line; (c) no identifiable outlet; (d) cannot tell. Without a named HFC-23 outlet, class b does not show the burner takes this gas.
 
 Data: [outlets](hfc23_permits.csv), [periods](hfc23_quarterly.csv).
 ## Two questions, not findings
 
 **Lanxi: was HCFC-22 made in January, February and April–June, and if so, where did the HFC-23 go?** The [reports](https://permit.mee.gov.cn/perxxgkinfo/xkgkAction!xkgk.action?xkgk=getxxgkContentzxbg&dataid=e1d590c0189d43b5a2eb8dc59fa6c324) are silent. The HCFC-22 outlets are in a pooled line that reads zero or blank all year. Wastewater oxygen demand was similar in months with the burner off (0.055–0.100 t) and on (0.034–0.151 t), showing site activity, not HCFC-22 output. A ministry [adjustment](https://www.mee.gov.cn/xxgk2018/xxgk/sthjbsh/202607/W020260703512575395148.pdf) posted around July moved 6,410 t of quota from Quhua, another Juhua company, raising Lanxi's from 6,708 to 13,118 t.
 
-**Sanmei: what handled HFC-23 before July?** Its first two reports list no burner or decomposition outlet. The third says a burner on trial had run too briefly to sample.
+**Sanmei: was HFC-23 made before July, and if so what handled it?** Its first two reports name no burner, but pool minor outlets. That line notes dioxin in April, so it may include a thermal unit. The third says a burner on trial had run too briefly to sample.
 
 **Sale may answer both.** The ministry gave [2026 HFC-23 production quotas](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk05/202512/W020251230595804836415.pdf) of 261 t to Lanxi, 338 t to Sanmei and 464 t to Xingguo (all sites 2,952 t). At a 2.4% by-product rate, Lanxi's HCFC-22 quota would make 160–310 t of HFC-23 a year, so its 261 t could cover most or all of that if output were near quota.
 
@@ -48,7 +48,7 @@ Data: [outlets](hfc23_permits.csv), [periods](hfc23_quarterly.csv).
 
 - **Flows:** tonnes of HFC-23 fed, destroyed, stored, sold or vented, or a destruction rate.
 - **Zero is ambiguous.** Many plants enter zero where there is no tonnage limit; Limin's burner may have run normally.
-- **Non-zero is ambiguous too.** Meilan's repeated numbers look like one test carried forward.
+- **Non-zero is ambiguous too.** Meilan's repeated numbers look like one test carried forward, not necessarily an error.
 
 ## Coverage
 

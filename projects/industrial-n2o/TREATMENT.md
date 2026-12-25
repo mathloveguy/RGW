@@ -1,11 +1,11 @@
-# Public records tie 11–38% of the plant's N₂O to known treatment units; an unconfirmed furnace route could raise that to 52–87%
+# Design figures put known treatment units at 11–38% of the plant's N₂O; an unconfirmed furnace route could raise that to 52–87%
 
 25 December 2026. AI check of public documents, without independent expert review; corrected the same day after a [second AI check](TREATMENT_VERIFY.md). Nothing has been sent to anyone. **[S] means read only in search results.** The plant is Chongqing Huafeng Chemical ([output and filings](HUAFENG.md)).
 
 **No public document we found states how much N₂O was destroyed in any year since 2022.** For 2025 the design figures give this range:
 
 - **11–13%** if one unit of the published size ran all year.
-- **23–25%** if two did. That is also the most the catalytic units could do in January–September 2026: the plant's [quarterly permit reports](https://permit.mee.gov.cn/perxxgkinfo/xkgkAction!xkgk.action?xkgk=getxxgkContentzxbg&dataid=aeb6647c72da48ef8c3cbeb0369de0fb) list the third outlet, DA051, at zero, and as not running (未运行) in two quarters of three. In the same reports the phase I nitric acid unit (DA059) emitted NOx in every month, so phase I was probably making acid; its hydrogen unit (DA034) was idle throughout. The reports give no output by phase, so this is likely, not shown.
+- **23–25%** if two did. At that size it is also the most the catalytic units could do in January–September 2026: the plant's [quarterly permit reports](https://permit.mee.gov.cn/perxxgkinfo/xkgkAction!xkgk.action?xkgk=getxxgkContentzxbg&dataid=aeb6647c72da48ef8c3cbeb0369de0fb) list the third outlet, DA051, at zero, and as not running (未运行) in two quarters of three. In the same reports the phase I nitric acid unit (DA059) emitted NOx in every month, which suggests phase I was making acid, but its hydrogen unit (DA034) was marked not running throughout. The reports give no output by phase, so they do not show this or where any gas went.
 - **34–38%** if all three outlets on the plant's permit have units of that size and ran all year.
 - **52–54%** if two units ran and furnaces also took all phase VI gas.
 - **59–87%** if furnaces took all the gas of phases V and VI, as approvals and a later impact report suggest [S]. The width comes from the unknown size of phase V and the number of old units running.
@@ -29,7 +29,7 @@
 
 **The permit shows three N₂O outlets, not two.** On its map, DA051 (氮氧化物减排装置, "NOx reduction unit") is at phase I, DA110 at phase III and DA118 at phase V. The last two are named 氧化亚氮尾气分解消除装置 (N₂O tail-gas decomposition). That DA051 treats N₂O is our inference from the company's use of the name. The permit's waste table supports it: spent denitration catalyst comes from "absorber tail-gas treatment" (吸收塔尾气处理) on adipic phases I, III and V, exactly these three (printed p. 46). The support is weak: another maker's permit lists spent catalyst of this kind where it shows only NOₓ control ([national permits](PERMITS.md)).
 
-**No N₂O outlet is shown for phases II and VI.** Phase VI alone is 400 kt, 30% of capacity. The permit sets no N₂O limit and does not ask for N₂O to be measured: these outlets are sampled by hand for NOx once a quarter (printed pp. 67, 91, 94). It gives no flow, hours or line capacity. Phase IV is labelled an adipic unit on the permit's map (printed pp. 185, 187), but its former outlet is called industrial acid (工业酸), and no phase IV dryer or N₂O outlet is listed. The company also calls its fourth adipic line "phase IV", so the district's "phase IV" N₂O unit [S] may be DA118, on "unit D". All units are in [`treatment_units.csv`](treatment_units.csv).
+**No N₂O outlet is shown for phases II and VI.** That does not show venting: phase VI gas may go to furnaces [S]. Phase VI alone is 400 kt, 30% of capacity. The permit sets no N₂O limit and does not ask for N₂O to be measured: these outlets are sampled by hand for NOx once a quarter (printed pp. 67, 91, 94). It gives no flow, hours or line capacity. Phase IV is labelled an adipic unit on the permit's map (printed pp. 185, 187), but its former outlet is called industrial acid (工业酸), and no phase IV dryer or N₂O outlet is listed. The company also calls its fourth adipic line "phase IV", so the district's "phase IV" N₂O unit [S] may be DA118, on "unit D". All units are in [`treatment_units.csv`](treatment_units.csv).
 
 ## The furnace route
 
@@ -58,7 +58,7 @@ Three documents, all [S], point the same way:
 | 2025 | 369–410 | No figure | 11–13% | 34–38% (three) | 59–87% |
 | 2026 | 366–406, assumed | No figure | 11–13% | 23–25% (two) | 59–75% |
 
-Formation is 270–300 kg a tonne. A unit is taken at its appraised 46,200 t for 180,000 t of acid. Every column from "One unit" on assumes a full year's running. Real removal may be below even the one-unit case. The furnace column applies 98.5% to all phase V and VI gas and adds the units on phases I and III (from 2023, one or both), never counting phase V twice. Its top assumes that all growth since 2019, 875 kt, is phases V and VI. Its bottom takes phase V at the approved 255 kt [S] and phase VI at the filed 400 kt; the filings do not say where the other 220 kt sits. 2026 assumes output at capacity.
+Formation is 270–300 kg a tonne. A unit is taken at its appraised 46,200 t for 180,000 t of acid. Every column from "One unit" on assumes a full year's running. Real removal could be lower or higher: the sizes of DA051 and DA118 are unknown. The furnace column applies 98.5% to all phase V and VI gas and adds the units on phases I and III (from 2023, one or both), never counting phase V twice. Its top assumes that all growth since 2019, 875 kt, is phases V and VI. Its bottom takes phase V at the approved 255 kt [S] and phase VI at the filed 400 kt; the filings do not say where the other 220 kt sits. 2026 assumes output at capacity.
 
 **China's own inventory gives an outside check for 2021.** The [report](HUAFENG.md#what-chinas-national-inventory-implies-for-2021) counts 457 kt released nationally. At 300 kg a tonne, only about 110 kt was destroyed in the whole country. Even if all of it was here, that is 49% of this plant's gas. This sits below the furnace ceiling, though the inventory's ±14% allows more.
 
