@@ -17,7 +17,7 @@
 
 ## A rule that would feed these tools
 
-[REFUELEU.md](REFUELEU.md) finds that the EU's non-CO₂ monitoring rules name the fuel's hydrogen-to-carbon ratio as a per-flight property, while ReFuelEU Aviation makes suppliers report aromatics, naphthalenes and sulphur but not hydrogen. An [unsent comment](REFUELEU_COMMENT.md) asks for hydrogen content in Article 10(d); the call for evidence closes on 25 January 2027. It claims no emission benefit: in a small test, more hydrogen lowered modelled soot, and the net contrail effect moved either way.
+[REFUELEU.md](REFUELEU.md) finds that the EU's non-CO₂ monitoring rules name the fuel's hydrogen-to-carbon ratio as a per-flight property, while ReFuelEU Aviation makes suppliers report aromatics, naphthalenes and sulphur but not hydrogen. A [second check](REFUELEU_VERIFY.md) found that Commission guidance, read only in search summaries, already lets suppliers report it voluntarily and gives a default. The [unsent comment](REFUELEU_COMMENT.md) therefore asks only to make that field mandatory; the call for evidence closes on 25 January 2027. It claims no emission benefit: in a small test, more hydrogen lowered modelled soot, and the modelled net contrail effect rose in seven of eight cases. Two guidance sentences must be checked in the original before anything is sent.
 
 ## What the second checks changed
 

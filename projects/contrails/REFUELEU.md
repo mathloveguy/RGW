@@ -1,15 +1,15 @@
-# EU non-CO₂ rules ask airlines for the fuel's H/C ratio, but ReFuelEU does not make suppliers report it: worth asking for hydrogen content in Article 10(d)
+# ReFuelEU leaves the fuel's H/C ratio voluntary although EU non-CO₂ rules use it: a narrow case for requiring hydrogen content in Article 10(d)
 
-25 December 2026. AI check without independent review. Nothing has been sent or submitted. Unsent draft: [REFUELEU_COMMENT.md](REFUELEU_COMMENT.md). Numbers: [refueleu.py](refueleu.py).
+25 December 2026. AI check without independent review. Nothing has been sent or submitted. Unsent draft: [REFUELEU_COMMENT.md](REFUELEU_COMMENT.md). Numbers: [refueleu.py](refueleu.py). Second AI check the same day: [REFUELEU_VERIFY.md](REFUELEU_VERIFY.md).
 
-**The request holds, in a narrower and better-founded form than [EU_WINDOWS.md](../EU_WINDOWS.md) proposed.** Hydrogen content and the hydrogen-to-carbon (H/C) ratio describe the same thing (H/C 1.92 is 13.88 % hydrogen by mass). The monitoring rules already name it as a per-flight property. The missing piece is a source for it. **It would not necessarily lower any flight's reported CO₂e**, and it is not a fix for contrails by itself.
+**The request holds, in a narrower and better-founded form than [EU_WINDOWS.md](../EU_WINDOWS.md) proposed.** Hydrogen content and the hydrogen-to-carbon (H/C) ratio describe the same thing (H/C 1.92 is 13.88 % hydrogen by mass). The monitoring rules already name it as a per-flight property. **A route for it partly exists:** Commission guidance, read only in search results, lets suppliers report H/C voluntarily, has NEATS use airport values from supplier reports, and sets a default of 13.79 %. The request is only to make that supplier field mandatory. **It would not necessarily lower any flight's reported CO₂e**, and it is not a fix for contrails by itself.
 
-## What the two laws say
+## What the two laws and the guidance say
 
 [Regulation (EU) 2023/2405](https://data.consilium.europa.eu/doc/document/PE-29-2023-INIT/en/pdf) (agreed text, PE-CONS 29/23):
 
 - **Article 10(d):** suppliers report "the content of aromatics and naphthalenes by percentage volume and of sulphur by percentage mass" per batch and per Union airport, with "test method applied". Point (e) adds energy content per airport. No hydrogen.
-- **Article 10, last paragraph:** the data go to the Union database, to which the Agency and competent authorities have access. Aircraft operators are not named. Article 9(2)–(3) gives operators supplier information for reporting SAF use; "greenhouse gas scheme" is defined as one that grants benefits for SAF, so it does not clearly cover non-CO₂ monitoring.
+- **Article 10, last paragraph:** the data go to the Union database, to which the Agency and competent authorities have access. Aircraft operators are not named. Article 9(2)–(3) gives operators supplier information for reporting SAF use, and on request for other reporting obligations (a corrigendum of 16 October 2025 to Article 9(3) was seen only in search results); "greenhouse gas scheme" is defined as one that grants benefits for SAF, so it does not clearly cover non-CO₂ monitoring.
 - **Article 13(1)(h):** EASA publishes average aromatics, naphthalene and sulphur.
 - **Article 17(6):** the Commission "shall assess possible measures to optimise the fuel content of aviation fuels", as part of the first report (due 1 January 2027) or earlier on its own.
 
@@ -17,24 +17,29 @@
 
 - **Section 1:** "flight fuel properties" means, per flight, the **H/C ratio**, aromatic content and net calorific value of the fuel on board.
 - **Section 4:** Method C operators monitor them.
-- **Section 5(4):** defaults are given for aromatics (25 %), sulphur (0.3 %) and naphthalene (3 %). No default for H/C or calorific value is in that text.
+- **Section 5(4):** defaults are given for aromatics (25 %), sulphur (0.3 %) and naphthalene (3 %). No default for H/C, hydrogen content or calorific value is in that text.
 
-**So of the two composition items in that definition, ReFuelEU collects aromatics but not H/C.**
+Commission guidance (**read only in search results; hosts not reachable; check before use**):
+
+- [Article 10 supplier guidance](https://transport.ec.europa.eu/document/download/24d405c0-0db0-47ac-9f64-18cfa210df8a_en?filename=Guidance_document_Reporting_of_aviation_fuel_suppliers_under_Article_10_RFEUA.pdf), version 1.0, November 2025 (a version 1.1 is also listed): energy content and the H/C ratio may be reported voluntarily by the supplier, because of their relevance to EU ETS non-CO₂ reporting.
+- [Non-CO₂ data collection guidance](https://climate.ec.europa.eu/document/download/6aec6267-74ff-435a-87c7-92062db7ccb8_en?filename=policy_ets_aviation_gd_mrv_non_co2_mrv_data_collection_guidance_en.pdf), version 2.1, February 2026: default hydrogen content 13.79 % by mass. For 2025 and 2026, where at least 10 % of an airport's fuel has reported data, NEATS takes minimum H/C (and maximum aromatics) per Union airport from Article 10(d) reports; below 10 %, the defaults apply.
+
+**So a default exists, and an airport-level route exists. What is missing is a duty to supply the H/C value.** How many suppliers report it voluntarily is unknown.
 
 ## Premise tests
 
 | Question | Answer |
 |---|---|
-| Already on fuel certificates? | Not as a rule. EASA's [January 2026 note](https://www.easa.europa.eu/en/downloads/143049/en): hydrogen content "is not currently measured or reported in commercial aviation fuel specifications" |
-| In the EASA annual report? | [2026 report](https://www.easa.europa.eu/en/downloads/144166/en): aromatics 15.51 %, naphthalenes 0.72 %, sulphur 0.04 % for 2025. A search of its text found no hydrogen content |
+| Already on fuel certificates? | Not as part of the specification, according to EASA. EASA's [January 2026 note](https://www.easa.europa.eu/en/downloads/143049/en): hydrogen content "is not currently measured or reported in commercial aviation fuel specifications" |
+| In the EASA annual report? | [2026 report](https://www.easa.europa.eu/en/downloads/144166/en): aromatics 15.51 %, naphthalenes 0.72 %, sulphur 0.04 % for 2025. A search of its text found no average for hydrogen content |
 | Derivable from Article 10 data? | Not by the usual estimate. ASTM D3343 also uses density and distillation (from memory), which Article 10 does not collect. EASA's [SAMPLE IV D7](https://www.easa.europa.eu/en/downloads/141735/en) gives it reproducibility 0.10 % and bias 0.16 % by mass; NMR (D7171) has few laboratories |
-| Already proposed? | Not in the [call for evidence](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19073_en) or in its 13 responses so far. Aligning non-CO₂ monitoring with ReFuelEU was asked in 2024 by Airlines for Europe ([letter](https://ec.europa.eu/info/law/better-regulation/api/download/090166e51011410c)), which also said per-flight fuel testing is not possible. Not checked: the unpublished Article 17 report |
+| Already proposed? | Not as an amendment, as far as found: not in the [call for evidence](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19073_en), the texts of its 13 responses or their three attachments; one web search found no such recommendation. The Article 10 guidance already invites voluntary H/C. Aligning non-CO₂ monitoring with ReFuelEU was asked in 2024 by Airlines for Europe ([letter](https://ec.europa.eu/info/law/better-regulation/api/download/090166e51011410c)), which also said per-flight fuel testing is not possible. Not checked: the unpublished Article 17 report |
 
 The call, which closes 25 January 2027, is about simplification. It does mention "misalignments reported with … the EU Emissions Trading System" and lists "further aligning rules" with other EU law as a measure. That is the opening for this request.
 
 ## What the engine does with it
 
-Public [PyNeats](https://github.com/eurocontrol-asu/PyNeats) code; which version the running NEATS uses is unknown.
+EUROCONTROL's public [PyNeats](https://github.com/eurocontrol-asu/PyNeats) code; which version the running NEATS uses is unknown.
 
 - Default 13.79 % (`core/neats_default_parameters.py:309-310`, `main` `f7502fe`). `core/neats_fuel.py:81-89` takes hydrogen content, else H/C, else the default.
 - Aromatics, sulphur and naphthalene are stored and not used (`docs/explanation/mrv-specification.md:244`).
@@ -64,15 +69,16 @@ Contrail energy forcing at 14.5 %:
 
 ## Strongest counter-arguments
 
-1. **Burden, in a simplification file.** A new field and possibly a new test. Allowing a stated estimate limits this.
-2. **Mixing.** Airport tanks blend batches, so no value traces to a flight. Airport averages can only separate airports and periods.
-3. **Accuracy.** A 0.16 % bias is half the 13.79→14.1 step above.
-4. **Soot is not the whole story.** Volatile particles and sulphur matter, especially for lean-burn engines ([EASA note](https://www.easa.europa.eu/en/downloads/143049/en)).
-5. **Scale unknown.** How much airport values differ from 13.79 % in practice is exactly what is not measured. EASA gives 13.5–15 % for fossil jet fuel, average near 13.8 %.
+1. **Already handled by guidance.** Suppliers can report H/C voluntarily and NEATS has a default. If most airports already pass the 10 % threshold, a mandate adds little. Unknown.
+2. **Burden, in a simplification file.** A new field and possibly a new test. Allowing a stated estimate limits this.
+3. **Mixing.** Airport tanks blend batches, so no value traces to a flight. Airport averages can only separate airports and periods.
+4. **Accuracy.** A 0.16 % bias is half the 13.79→14.1 step above.
+5. **Soot is not the whole story.** Volatile particles and sulphur matter, especially for lean-burn engines ([EASA note](https://www.easa.europa.eu/en/downloads/143049/en)).
+6. **Scale unknown.** How much airport values differ from 13.79 % in practice is exactly what is not measured. EASA gives 13.5–15 % for fossil jet fuel, average near 13.8 %.
 
 ## How it was checked
 
-- **Read in the original:** the quoted articles and recital 30; Annex IIIa Sections 1, 4 and 5(4) (as published in 2024; later amendments not checked); the call for evidence; the EASA note; the hydrogen-method section of SAMPLE IV D7; the fuel-property passage of the 2026 annual report; the fuel passage of the A4E letter; the code lines above. The 13 responses were printed and keyword-searched.
-- **Read only in search results:** the Commission's [monitoring guidance](https://climate.ec.europa.eu/document/download/6aec6267-74ff-435a-87c7-92062db7ccb8_en?filename=policy_ets_aviation_gd_mrv_non_co2_mrv_data_collection_guidance_en.pdf) (host not reachable), reported to use 13.79 % as default and minimum H/C from airports in some cases. No search found a hydrogen reporting requirement in DEF STAN 91-091 or ASTM D1655; their texts were not read.
+- **Read in the original:** the quoted articles and recital 30; Annex IIIa Sections 1, 4 and 5(4) (as published in 2024; later amendments not checked); the call for evidence; the EASA note; the hydrogen-method section of SAMPLE IV D7; the fuel-property passage of the 2026 annual report; the fuel passage of the A4E letter; the code lines above. The 13 responses and three attachments were keyword-searched.
+- **Read only in search results:** both Commission guidance documents and the corrigendum. No search found a hydrogen requirement in DEF STAN 91-091 or ASTM D1655; their texts were not read, so that rests on EASA's note.
 - **Calculated:** both tables, from the runs recorded in `refueleu.py`; the script reproduces the `main` measured-engine values from the formula. The weather is artificial and the net result depends on it.
 - **Unknown:** what NEATS runs today, what the Union database holds in practice, real H/C spread by airport, and any change to reported CO₂e across a fleet.
