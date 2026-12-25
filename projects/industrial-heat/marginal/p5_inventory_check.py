@@ -306,7 +306,9 @@ def verify_inventory_and_print() -> list[str]:
     errs: list[str] = []
     present_mds = {p.relative_to(HERE).as_posix() for p in HERE.rglob("*.md")}
     inv_mds = {row[0] for row in STUDY_INVENTORY}
-    unlisted = sorted(present_mds - inv_mds - {x[0] for x in IN_FLIGHT})
+    # Reviews and Ontario follow-ups that are not market studies of their own.
+    follow_ups = {"CLAIMS_CHECK.md", "ontario/EMISSIONS.md", "ontario/SEASONS.md"}
+    unlisted = sorted(present_mds - inv_mds - follow_ups - {x[0] for x in IN_FLIGHT})
     if unlisted:
         errs.append(f"Unlisted .md reports not in STUDY_INVENTORY: {unlisted}")
 

@@ -2,7 +2,7 @@
 
 **The sign depends on the accounting convention.** From June 2025 through November 2026, daily replanning on price lowered attributed CO2 by 18.9 t (4.1%) under the hourly average Ontario mix, but raised it by 29.2 t (1.5%) under a gas-on-the-margin proxy and by 56.1 t (7.1%) under the net-load slope used in [README.md](README.md). Peak limits of 700 kW or less shrink all three differences, and no tested limit changes a sign.
 
-This is an AI calculation without independent review. It is a model of an assumed 1 MW heat load, not a measurement. It does not show that a load this small changes which plants Ontario runs, or that any emissions happened or were avoided.
+This is an AI calculation without independent review. It is modeled for an assumed 1 MW heat load, with no metered data. It does not show that a load this small changes which plants Ontario runs, or that any emissions happened or were avoided.
 
 ## Conventions
 
