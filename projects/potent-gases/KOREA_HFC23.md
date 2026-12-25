@@ -74,9 +74,9 @@ Ask the Ministry of Trade and Industry (chemical industry division), and the cli
 > 1. HCFC-22 produced, including feedstock use;
 > 2. HFC-23 generated, captured, destroyed, stored at year-end, sold (by use, including exports), imported, and emitted at the factory;
 > 3. operating hours and destruction confirmations of the HFC-23 destruction unit, or a statement that it did not operate;
-> 4. the reason the 2025 facility count reported to the Ozone Secretariat is 0.
+> 4. the report in which the 2025 facility count sent to the Ozone Secretariat is 0, and any record stating the reason.
 >
-> National totals suffice; company names, prices and customers may be removed. If any item is withheld, please disclose the rest (Article 14), give the legal ground item by item, and say whether the record exists. HCFC-22 output is already published.
+> National totals suffice; company names, prices and customers may be removed. If any item is withheld, please disclose the rest (Article 14), give the legal ground item by item, and say whether the record exists. HCFC-22 output for 2021–2023 is already published in the national inventory report.
 
 **Exemption:** [Article 9(1)7](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=251019) allows refusal of business secrets whose release would seriously harm a firm. With one maker, national totals are its data, so expect refusal of sales and perhaps output. Operating status, destroyed and emitted tonnes are hardest to call secret. The health exception (9(1)7 (a)) is a weak basis for a greenhouse gas.
 

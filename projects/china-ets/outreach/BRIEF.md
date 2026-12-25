@@ -15,7 +15,7 @@ Clauses are from the [September 2026 plan](https://www.mee.gov.cn/xxgk2018/xxgk/
 
 ## Three formulas
 
-Let r be intensity divided by the balance value. Reward means the gain in allowances minus emissions per tonne cut.
+Let r be intensity divided by the balance value. Reward means the gain in allowances minus emissions per tonne cut. The balance value is held fixed, which fits a plant with a small share of its sector; if every plant cut alike and the value were reset to the new average, the sector as a whole would gain nothing ([why](../../ALLOCATION_RULES.md#a-balance-value-computed-from-the-sectors-own-emissions-pays-a-large-plant-less)).
 
 1. **Cement and aluminium, inside the band:** reward = **0.15(2r − 1)**. If every line is inside the band, the emission-weighted average is 0.15, whatever the spread. Beyond r = 0.8 it is **−0.03**; beyond r = 1.2, +0.03.
 2. **Any rule A = E(1 + α) with |α| ≤ c, for a cut of a fraction f:** average reward **≤ c(2 − f)/f**. With c = 0.03, halving emissions earns at most 0.09 per tonne from any start, and 0.03 from the balance value.

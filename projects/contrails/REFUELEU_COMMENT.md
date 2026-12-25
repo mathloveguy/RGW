@@ -12,7 +12,7 @@ Why:
 
 - Implementing Regulation (EU) 2024/2493 (Annex IIIa, Section 1) defines the "flight fuel properties" for non-CO2 monitoring as the hydrogen-to-carbon (H/C) ratio, aromatic content and net calorific value of the fuel on board.
 - Article 10 makes suppliers report aromatics, naphthalenes, sulphur and energy content, but not hydrogen content or H/C.
-- The Commission's Article 10 guidance allows suppliers to report H/C voluntarily. For 2025 and 2026, its non-CO2 monitoring guidance has NEATS use airport values from supplier reports when enough are available, and otherwise a default of 13.79% hydrogen.
+- As I understand the Commission's Article 10 guidance, suppliers may report H/C voluntarily. As I understand its non-CO2 monitoring guidance, for 2025 and 2026 NEATS uses airport values from supplier reports when enough are available, and otherwise a default of 13.79% hydrogen.
 - EASA's background note of January 2026 says hydrogen content is not currently measured or reported in commercial aviation fuel specifications.
 - EUROCONTROL's public PyNeats code (commit f7502fe) uses hydrogen content, or H/C, in its soot estimate. It stores aromatics but does not use them.
 
@@ -20,10 +20,10 @@ So the route partly exists, but the value that the public code uses is optional 
 
 Suggested addition to point (d): "and the hydrogen content by percentage mass, stating whether it was measured or estimated and by which method".
 
-To limit the burden, an estimate by an accepted method (for example ASTM D3343) could be allowed, with measurement (for example ASTM D7171) optional. EASA's SAMPLE IV report lists a bias of 0.16% by mass for D3343, so the method should be recorded. Batch and airport values are enough; fuel mixes in airport tanks, so per-flight tracing should not be required.
+To limit the burden, an estimate by an accepted method (for example ASTM D3343) could be allowed, with measurement (for example ASTM D7171) preferred where a laboratory offers it. EASA's SAMPLE IV report lists a bias of 0.16% by mass for D3343 and notes that a Concawe review advises against it for accurate work, while ICAO accepts it for engine emissions reporting. So the method should be recorded. Batch and airport values are enough; fuel mixes in airport tanks, so per-flight tracing should not be required.
 
 Please also cover hydrogen content in the averages EASA publishes under Article 13(1)(h) and in work on fuel content optimisation under Article 17(6).
 
-Limits. Reporting this would not by itself reduce emissions. It need not lower a flight's reported CO2-equivalent: in a small test with artificial weather, more hydrogen lowered modelled soot, but the net contrail warming usually rose and sometimes fell. I do not know how much hydrogen content varies between EU airports, or how many suppliers already report it voluntarily.
+Limits. Reporting this would not by itself reduce emissions. It need not lower a flight's reported CO2-equivalent: in a small test with artificial weather, more hydrogen lowered modelled soot, but the net contrail warming usually rose and sometimes fell. I do not know how much hydrogen content varies between EU airports, or how many suppliers already report it voluntarily. If most of the volume is already covered, this request adds little; EASA could say what share of 2025 supplier reports included it.
 
 This analysis was prepared with AI assistance and has not been independently reviewed.

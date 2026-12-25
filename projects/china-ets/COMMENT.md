@@ -10,9 +10,9 @@ The launch-phase plan has kept costs low while firms learn the rules. For the de
 
 **1. Information.** Please publish, for each sector, the distribution of the intensity deviation X and the share of emissions at the ±3% limits. For power, please publish the emissions of units treated as special cases for co-firing. No plant need be named. This would show which changes matter.
 
-**2. Intensity coefficient (Table 3).** Allowances are calculated from the plant's own verified emissions for the year, so a cut also reduces its allowances. At the sector balance value and unchanged output, a cement line gains about 0.15 allowance for each tonne it cuts.
+**2. Intensity coefficient (Table 3).** Allowances are calculated from the plant's own verified emissions for the year, so a cut also reduces its allowances. At the sector balance value and unchanged output, and taking that value as given, a cement line gains about 0.15 allowance for each tonne it cuts.
 
-*Proposal* (for steel, only together with point 3): set allowances as a weighted mix of verified emissions and an output benchmark: A = (1 − λ) × E + λ × benchmark × output. The reward for a cut is then λ at every intensity. λ = 0.15 is close to today's rule. Raising it in announced steps would move these sectors towards the method used for power. The ±3% limits would need to widen in step.
+*Proposal* (for steel, only together with point 3): set allowances as a weighted mix of verified emissions and an output benchmark: A = (1 − λ) × E + λ × benchmark × output. The reward for a cut is then λ at every intensity. λ = 0.15 is close to today's rule. Raising it in announced steps would move these sectors towards the method used for power. The ±3% limits would need to widen in step. A higher reward also pays more, by the same amount, for a tonne left out of a report, so each step should come with stronger checks on reported data.
 
 *If the ±3% limits must stay:* a steeper coefficient with a narrower range, for example 0.2X within ±15%, would raise the reward at the balance value to 0.20 with the same 3% maximum. Inside the new range each plant's surplus or shortfall rate would be a third larger, and plants between 15% and 20% from the balance value would fall to the limit, where the reward is ±0.03. The data asked for in point 1 would show whether that is worth it.
 

@@ -49,6 +49,8 @@ Both high totals are desk figures for gas formed. Matching allowances give the p
 5. **Note 3** is optional.
 6. **Hold notes 5 and 6.** Send 5 only through a trusted Chinese contact. Send 6 only if the disclosure does not explain the gap and the company has been asked. It may never be needed.
 
+Note 7, to the authors of China's greenhouse gas budget, was added after this review. It shares only the permit survey and does not wait for the disclosure check ([order table](NOTES.md)).
+
 ## How it was checked
 
 - **Read at source:** the six group totals, the April 2023 passage, three city plans, the ministry's table, the preprint's main text, the registry's Chongqing passages, the disclosure rule, and the cited parts of the listed company's reports.

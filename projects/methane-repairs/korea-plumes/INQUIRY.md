@@ -1,5 +1,7 @@
 # Unsent draft
 
+A Korean version, for sending, is kept outside the public repository.
+
 To: Ministry of Climate, Energy and Environment
 
 **Subject: Repeated satellite methane plumes at sites in Korea**
@@ -14,7 +16,7 @@ The public Carbon Mapper catalogue (https://data.carbonmapper.org), retrieved on
 | Daegu Bangcheon-ri landfill (35.875, 128.515) | 3/10 | Sep – Nov 2025 |
 | A point in the Daesan petrochemical complex (37.001, 126.356) | 6/17 | Feb 2025 – Jun 2026 |
 
-Published estimates, which some dates lack, range from about 0.2 to 2 tonnes of methane per hour. These are satellite snapshots that have not been checked on the ground. They do not establish annual emissions, a cause or any breach, and I identified the places myself from coordinates and public maps.
+Published estimates, which some dates lack, range from about 0.2 to 2 tonnes of methane per hour. These are satellite snapshots that have not been checked on the ground. They do not establish annual emissions, a cause or any breach, and the place names are my own matching of the plume coordinates to public maps, not the catalogue's.
 
 Could you tell me:
 

@@ -48,6 +48,23 @@
 
 **In an underlying note:** [CHONGQING.md](../CHONGQING.md) says the plant started its first N₂O unit in 2019. [TREATMENT.md](../TREATMENT.md) says probably November 2015 [S]. No draft uses either date.
 
+## Lead's follow-up, the same night
+
+Each item above was taken up by the lead session. These are edits by the same AI session that wrote most of the drafts, not a second check.
+
+| Item | What was done |
+|---|---|
+| 1. Public repository | Note 2 no longer asks readers not to circulate the brief; it says the brief sits in a public repository and has not been publicised. Note 4 now tells the owner to either say so to the company or make the repository private first. A line was added to the pre-send list. **The choice is the owner's** |
+| 2. Under-reporting | Added to the [market comment](../../china-ets/COMMENT.md), point 2, and to the private Chinese version |
+| 3. Fixed balance value | Stated in the [market brief](../../china-ets/outreach/BRIEF.md) under "Three formulas" and in the comment; the reason is in the [allocation note](../../ALLOCATION_RULES.md) |
+| 4. Chinese translation | The Korea sentence and the cost sentence were added to the private translation by the lead, without a second reading |
+| 5. Order of sending | The table at the top of [NOTES.md](NOTES.md) is now the order in force and lists the lower-risk pack. [PRIOR_WORK.md](PRIOR_WORK.md) and the [review](REVIEW.md) point to it |
+| 6. Attachment | The national comment now attaches only the permit survey; the national range is "only by decision" |
+| 7. Cost | "the highest statement we found is about 34 yuan" added to the national comment |
+| 8. Addressee | [Crossref](https://api.crossref.org/works/10.1093/nsr/nwag658) lists 29 authors with Xuhui Wang first. It does not say who the corresponding authors are, so note 7 now says to check on the paper |
+| 9. Transparency report | Not out when last searched. Still to be checked before anything is sent |
+| Underlying note | [CHONGQING.md](../CHONGQING.md) and [TREATMENT.md](../TREATMENT.md) now each give both dates, 2015 and 2019, as unreconciled. Both come from search results |
+
 ## How it was checked
 
 - **Compared:** the drafts' figures and main claims with the current notes and script output. All 11 scripts named in the task ran without error. Relative links in the six files resolve.

@@ -64,6 +64,21 @@
 
 **California:** the deadline is a California date, so 29 December there runs into 30 December in Korea. The notes say the form stays listed until 31 December, but the board asked for these comments by the 29th.
 
+## Lead's follow-up, the same night
+
+Each item above was taken up by the lead session. These are edits by the same AI session that wrote most of the drafts, not a second check. **The verdicts stand until someone reads the changed drafts again.**
+
+| Draft | What was done |
+|---|---|
+| Private Korean draft on the decree | All five points fixed in the private file: both figures dated 2021, the one-study caveat added, the reminder moved out of the text to paste, one name line, the full reporting chain. The clause was read again in the saved draft decree |
+| ReFuelEU | The two guidance sentences now begin "As I understand". **They are still unread at the source,** so the hold stands. The Concawe caveat was read in the [EASA report](https://www.easa.europa.eu/en/downloads/141735/en), section 4, and added with ICAO's acceptance of the method. The draft now asks EASA what share of 2025 supplier reports included hydrogen content |
+| EU hydrogen | The Texas sentence names its basis (a published summary, $1.13 per euro) and says the share falls with a weaker euro. A reminder to read new submissions was added above the line. The text is 3,878 characters |
+| DTE | The company's own case without the storage limit is now in point 1 |
+| Arizona Public Service, Idaho Power | The 2026 growth so far (8.0% and 2.3%) is now in each body. Arizona stays on hold: how to send it is not settled |
+| PacifiCorp | Oregon's request is now in the public draft, cited to PacifiCorp's own slide. The order itself is still unread |
+| Korean plume inquiry | The sentence now says the place names are the sender's matching of coordinates to maps. The private Korean version was changed the same way |
+| California | The time difference is recorded in the owner's private list |
+
 ## What was checked and what was not
 
 - **Compared:** the figures in each draft with the project notes. Scripts rerun without error: `refueleu.py`, `h2_rules.py`, `korea_plumes.py`, `korea_nf3.py`, `aps_audit.py`. They reproduce the figures the drafts use, from stored values.

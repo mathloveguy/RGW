@@ -10,9 +10,12 @@
 | 1 | Preprint authors | Ready to consider after the disclosure check |
 | 2 | Huafon Group, then its buyers, lenders, raters and CDP | To the group first. To the others only after a fair wait |
 | 3 | NRDC and IGSD | After a reply from the authors, or a fair wait |
+| – | Lower-risk pack for groups that advise the ministry (under note 2) | Can go without the brief. It gives Chongqing Huafeng's share and discusses Hualu by name, so read it first |
 | – | Climate Action Reserve | Optional, changes little |
 | – | Chongqing's environment bureau | **Hold** |
 | – | A reporter | **Hold** |
+
+This table is the order in force. It supersedes the lists in the [prior-work note](PRIOR_WORK.md) and the [review](REVIEW.md).
 
 ## 1. To the preprint's authors
 
@@ -40,7 +43,7 @@ NRDC and IGSD, who launched an Industrial Nitrous Oxide Challenge to companies a
 >
 > Did you know of this rule, and do you read it the same way? Do you know what share of that plant's output is now treated? Its yearly disclosure should give its emissions, but we could not open it.
 >
-> The attached brief sets out the evidence and the strongest innocent explanation. Please do not circulate it: [the company has not yet been asked / was asked on DATE and has not replied]. It was prepared with AI assistance and has had no expert review.
+> The attached brief sets out the evidence and the strongest innocent explanation. It sits in a public repository but has not been publicised, and [the company has not yet been asked / was asked on DATE and has not replied]. It was prepared with AI assistance and has had no expert review, so please read it as a question.
 
 (Choose the bracketed wording that is true on the day.)
 
@@ -73,6 +76,8 @@ Send without the brief. For the group, use the investor contact in the listed co
 
 For the other readers, change "Could you say" to "Could you ask the group" and add its reply, or that it has not replied.
 
+**The brief and the notes that name the group are public in this repository.** Either say so in this note and give the address, or make the repository private first. That choice is the owner's.
+
 ## 5. To Chongqing's environment bureau
 
 **Hold.** Send only in Chinese, through someone the bureau knows, after reading the city's own explanation at its source. Send without the brief.
@@ -101,7 +106,7 @@ For the other readers, change "Could you say" to "Could you ask the group" and a
 
 ## 7. To the authors of China's greenhouse gas budget
 
-Added 25 December 2026 after a [literature check](../TOPDOWN.md). Route: the corresponding authors' addresses printed on [the paper](https://doi.org/10.1093/nsr/nwag658). Attach or link [PERMITS.md](../PERMITS.md), the plant table [`china_adipic_plants.csv`](../china_adipic_plants.csv), the two outlet files and [`permit_reports.py`](../permit_reports.py). Do not attach the Chongqing brief.
+Added 25 December 2026 after a [literature check](../TOPDOWN.md). Route: the corresponding authors' addresses printed on [the paper](https://doi.org/10.1093/nsr/nwag658). Check there who they are and address the note to them; Xuhui Wang is the first of 29 authors. Attach or link [PERMITS.md](../PERMITS.md), the plant table [`china_adipic_plants.csv`](../china_adipic_plants.csv), the two outlet files and [`permit_reports.py`](../permit_reports.py). Do not attach the Chongqing brief.
 
 > Subject: Plant-level treatment records for adipic acid N₂O in China
 >
@@ -119,6 +124,7 @@ Added 25 December 2026 after a [literature check](../TOPDOWN.md). Route: the cor
 - **Save the three group reports in a public web archive.** Their hashes are in the [evidence note](../evidence/README.md).
 - **Make the brief stand alone.** Its links to repository notes will not work as an attachment. Remove the "not sent" line and update what the company has said.
 - **Sign with a real name.** State who prepared it and any interest.
+- **The repository is public.** Anyone can already read the brief and these notes, so do not ask a reader to keep them private.
 - **Do not send notes 4 and 6 together with note 5.** A question to the regulator reads differently once it is in the press.
 - **Do not ask people in China to measure, photograph or obtain documents.** Contacts there may bear the risk.
 - Contact routes are in the [prior-work note](PRIOR_WORK.md).

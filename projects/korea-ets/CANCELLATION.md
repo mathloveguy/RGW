@@ -16,7 +16,7 @@
 |---|---|---|
 | Cause | "시설의 가동중지ㆍ정지ㆍ폐쇄, 가동실적의 감소 등으로 인하여" (shutdown, lower operation and so on; "lower operation" was added on 29 April 2026) | [Act](https://www.law.go.kr/LSW/lsInfoP.do?lsId=011612) art. 17(1)3; the minister "may" cancel (취소할 수 있다), free allowances only |
 | Test | Emissions "100분의 85 이하" of the site's allocation for that year | [Decree](https://www.law.go.kr/LSW/lsInfoP.do?lsId=011712) art. 29(3) |
-| Share of the whole gap cancelled | 50% if emissions are above 75% and up to 85%; 75% if above 50% and up to 75%; 100% if 50% or less | Decree art. 29(4), worded as mandatory (취소한다); [Notice](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000278412) art. 29(3) |
+| Share of the whole gap cancelled | 50% if emissions are above 75% and up to 85%; 75% if above 50% and up to 75%; 100% if 50% or less | Decree art. 29(4), worded as mandatory (취소한다). The same clause then multiplies the amount by a ratio that the minister sets by notice: "중장기감축목표 및 부문별감축목표를 고려하여 환경부장관이 정하여 고시하는 방식으로 산정한 비율을 곱하여" (having regard to the reduction targets). [Notice](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000278412) art. 29(3) |
 | Formula | {allocation − (emissions × allocation coefficient × adjustment coefficient)} × rate, then × the free share | Notice annex 3, part 2 |
 | What counts as emissions | Adds back recognised reductions, renewable electricity and production moved within the firm | Notice art. 24(1), 29(1)2 |
 | Benchmark sites | Test uses "활동자료량에 배출효율계수를 곱한 값" (activity × benchmark); reductions are ignored | Notice art. 24(2), 29(2) |
@@ -36,7 +36,7 @@ The cut must first arise "계획기간 직전 연도 및 계획기간 중" (in t
 **Three unclear points:**
 
 - **Is a pure efficiency gain a cause at all?** The Act points to lower operation. But the Notice defines "가동실적" (operation data) to include "온실가스 배출량" and "배출집약도" (emissions and emission intensity; art. 2(1)). On 16 May 2025 the Seoul Administrative Court (2024구합70098) [upheld](https://www.lawtimes.co.kr/news/articleView.html?idxno=208349) the power company KEPCO's cancellations for 2022, reportedly without requiring a physical shutdown [S]. That case fell under the old 50% line, so it does not test the present rates.
-- **The Decree applies the rate to "할당량에 미달하는 수량"** (the amount short of the allocation). The annex first shrinks emissions by the coefficients, so it can cancel more. With a combined coefficient of 0.96, a site at 50% loses 52% of its allocation under the annex, against 48% if the coefficient multiplies the gap.
+- **The Decree applies the rate to "할당량에 미달하는 수량"** (the amount short of the allocation) and then multiplies by the ratio set by notice. The annex instead shrinks emissions by the coefficients first, so it can cancel more. With a combined coefficient of 0.96, a site at 50% loses 52% of its allocation under the annex, against 48% if the coefficient multiplies the gap.
 - **Fuel benchmarks.** The Notice allows energy use as the activity measure (art. 2(27)). An energy saving would then look like lower output, and art. 24(2) ignores reductions. The 2026 guideline reportedly covers these sites [S], but the Notice does not say so.
 
 ## What a site keeps
@@ -108,11 +108,11 @@ These totals include closures and fall under the old line. For 2024 the main cau
 
 **Partly.** The consultancy [says](https://supple.kr/news/cmt16p167006f1332jtscmved) firms that invested successfully could fall below the line and lose allowances [S]. The government accepted the principle when it relaxed recognition. We found no source describing the jumps, the 115% exclusion or the early-project gap.
 
-**The strongest case for the present rule:** intensity can fall for reasons other than effort, such as product mix. Project evidence filters that out. Fixed lines are simple. A firm can object before a decision (Notice art. 29(1)). The rates also soften the rule: art. 29(3) of the Notice says they "적용할 수 있다" (may be applied), and without them the whole gap would go. That wording gives no room to cancel less. Only the Act's general "may" does, and the Decree narrows it.
+**The strongest case for the present rule:** intensity can fall for reasons other than effort, such as product mix. Project evidence filters that out. Fixed lines are simple. A firm can object before a decision (Notice art. 29(1)). The rates also soften the rule: art. 29(3) of the Notice says they "적용할 수 있다" (may be applied), and without them the whole gap would go. That wording gives no room to cancel less. The Act's general "may" does, and the Decree narrows it. The Decree's ratio is a second opening: the minister sets its method by notice, so a lower ratio would cancel less without amending the Decree. Whether that power reaches beyond the reduction targets it names is a legal question we have not settled.
 
 ## The smallest fixes
 
-**Changing the lines themselves needs a Decree amendment.** Recognition does not, so it comes first.
+**Changing the lines themselves needs a Decree amendment.** Recognition does not, so it comes first. The ratio in art. 29(4) is also set by notice. It could scale every cancellation down; whether it could vary with a site's emissions, and so smooth the jumps, we do not know.
 
 1. **Count verified intensity gains by default.** Art. 15(2)2 of the Notice already admits projects whose cut "객관적으로 입증할 수 있는" (can be shown objectively) from the emissions report. The guideline or form 28 could list this, perhaps without amending the Notice. Doing it without a project needs Notice art. 24(1) and 29(1)2. Where a site has verified output data, test output × base-year intensity. In the recession example the test value is 90%, so nothing is cancelled for the efficiency gain. This follows the EU's 2025 approach, but needs a rule for product mix.
 2. **Remove the jumps** (Decree art. 29(4), then Notice art. 29(3) and annex 3). Apply each rate only to its own slice of the gap. This alone would cancel much less after real output falls: at 60% of allocation, 16% instead of 30%. Higher rates would be needed to keep the windfall control.
@@ -137,5 +137,6 @@ An unsent draft is in [COMMENT.md](COMMENT.md). **Ask for the guideline first.**
 - **Calculated:** [`cancellation.py`](cancellation.py), run with `python3 -I cancellation.py`. It tests the jumps against closed forms, and "no deeper cut makes up the loss" across the whole range.
 - **Could not open:** the fourth allocation plan, the 2026 guideline on recognised reductions, and the full court judgments. So we lack the benchmark share by sector and the 2026 adjustment coefficients. The allocation coefficient for non-power sectors is reported as 1.0 in 2026, falling to 0.96015 in 2030 [S].
 - **Second AI check, 25 December 2026** ([VERIFY.md](VERIFY.md)): the legal texts, forms, annex 3 formula and arithmetic were read or derived again, and the step over the whole gap held. It corrected the meaning of "may be applied", the dates, the scope of the 115% point, the court case and the route.
+- **Added that night:** a check of the Korean drafts noted that this note did not quote the ratio in Decree art. 29(4). The session lead read the clause in the saved copy of the Decree and added it, with the open legal question.
 - **Weakest points:** whether officials apply the rule to pure efficiency gains, the reading for early projects, and the 109 Mt.
 - **Not modelled:** the next plan period's allocation will also follow lower emissions, whether recognised or not. Energy savings may outweigh the lost allowances.

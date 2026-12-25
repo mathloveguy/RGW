@@ -18,7 +18,7 @@
 
 | Date | Acid capacity | Treatment or recovery |
 |---|---|---|
-| 2012–2019 | Phases I–III, 160 kt each: 480 kt in 2019 ([acquisition report](https://static.cninfo.com.cn/finalpage/2019-09-12/1206918216.PDF), pp. 244, 312) | A catalytic unit starts, probably November 2015 [S]. A gas company starts recovering N₂O for sale in 2017, 10 kt a year. September 2019: the acquisition report's list of the site's pollution-control facilities names no N₂O unit (p. 192) |
+| 2012–2019 | Phases I–III, 160 kt each: 480 kt in 2019 ([acquisition report](https://static.cninfo.com.cn/finalpage/2019-09-12/1206918216.PDF), pp. 244, 312) | A catalytic unit starts, probably November 2015 [S]; a press account read only in search results dates the first N₂O unit to 2019 instead ([market note](CHONGQING.md)), and we have not reconciled them. A gas company starts recovering N₂O for sale in 2017, 10 kt a year. September 2019: the acquisition report's list of the site's pollution-control facilities names no N₂O unit (p. 192) |
 | 2020 | | Recovery reaches 20 kt [S]. December: an approval sends phase V and VI tail gas to a sister plant's incinerator [S] |
 | 2021 | 755 kt | |
 | 2022 | 955 kt | "Over 10,000 t" destroyed a year in 2020–2022 |
