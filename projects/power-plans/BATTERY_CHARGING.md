@@ -72,7 +72,7 @@ The areas in the table, with Imperial Irrigation District, hold 79% of US batter
 - **NV Energy, New England and the Southwest Power Pool** report discharging but no charging. Florida Power & Light's record is patchy. PJM, New York and PacifiCorp's eastern area report nothing in the battery column.
 - **Portland General and Idaho Power** report both. We left them out because we expected hydropower to blur the result, as it does in the Southwest. We did not test this.
 
-**Do not use California's hourly gas column before 16 December 2025.** It [counted battery charging as gas](../grid-computation/hourly-fuel-labels/CALIFORNIA_GAS.md), which made midday gas about three times too high. We did not use it. California's hourly output and demand are also stamped one hour late until 1 December 2025, which we corrected. Its demand figure includes battery charging, unlike Texas's, and we allowed for that.
+**Do not use California's hourly gas column before 16 December 2025.** It [counted battery charging as gas](../grid-computation/hourly-fuel-labels/CALIFORNIA_GAS.md), which put midday gas at about three times the smokestack figure. We did not use it. California's hourly output and demand are also stamped one hour late until 1 December 2025, which we corrected. Its demand figure includes battery charging, unlike Texas's, and we allowed for that.
 
 ## How it was calculated
 

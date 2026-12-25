@@ -15,7 +15,7 @@
 
 EIA's own generator list names these units as gas-fired. Cherokee 4 has been listed that way since at least 2018. Naughton 1–2 are the exception. We did not find their entry, but fuel reports show no coal burned there in 2026.
 
-**California has a different error.** Until 15 December 2025, its hourly gas figure [also counted battery charging](CALIFORNIA_GAS.md), which made midday gas about three times too high.
+**California has a different error.** Until 15 December 2025, its hourly gas figure [also counted battery charging](CALIFORNIA_GAS.md), which put midday gas at about three times the smokestack figure.
 
 ## How we know
 

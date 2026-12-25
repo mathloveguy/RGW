@@ -1,8 +1,8 @@
-# EIA's hourly data counted battery charging as gas power in California
+# EIA's hourly data counted battery charging and geothermal power as gas in California
 
 25 December 2026. AI check of public data, without independent review. Nothing has been sent to EIA or anyone else.
 
-**Until 15 December 2025, EIA's hourly gas figure for California's main grid (`CISO`) was far too high, mostly at midday.** When batteries charged, reported gas rose by about the same amount. From 1 January to 15 December 2025, reported gas averaged 11.1 GW between 10 a.m. and 2 p.m. Smokestack records show 3.3 GW. On 16 December the error stopped. The earlier hours have not been corrected in the copy we read.
+**Until 15 December 2025, EIA's hourly gas figure for California's main grid (`CISO`) was far too high, mostly at midday.** When batteries charged, reported gas rose by about the same amount. Geothermal power also appears to have been counted as gas, day and night. From 1 January to 15 December 2025, reported gas averaged 11.1 GW between 10 a.m. and 2 p.m. Smokestack records show 3.3 GW. On 16 December both errors stopped. The earlier hours have not been corrected in the copy we read.
 
 **Do not compare this gas column across that date, or use it for midday gas before it.** From January to November 2025 it adds up to 73.3 TWh. Monthly fuel reports from the same grid's plants show 53.3 TWh. Comparing 2025 with 2026 would show gas use collapsing at midday when most of the drop is a change in the books.
 
@@ -28,16 +28,16 @@ A correct gas column would score near zero in the second column.
 
 **Monthly fuel reports agree with the smokestacks.** Annual gas output, in TWh:
 
-| | EIA hourly | EIA monthly fuel reports | Difference | Battery charging |
-|---|---:|---:|---:|---:|
-| 2021 | 79.0 | 79.2 | −0.1 | 1.2 |
-| 2022 | 82.7 | 79.1 | 3.6 | 3.2 |
-| 2023 | 87.7 | 77.7 | 10.1 | 5.6 |
-| 2024 | 85.1 | 69.2 | 15.8 | 10.2 |
-| January–November 2025 | 73.3 | 53.3 | 20.0 | 13.7 |
-| January–August 2026 | 27.8 | 30.0 | −2.1 | 12.1 |
+| | EIA hourly | EIA monthly fuel reports | Difference | Battery charging | Geothermal |
+|---|---:|---:|---:|---:|---:|
+| 2021 | 79.0 | 79.2 | −0.1 | 1.2 | 8.2 |
+| 2022 | 82.7 | 79.1 | 3.6 | 3.2 | 8.2 |
+| 2023 | 87.7 | 77.7 | 10.1 | 5.6 | 8.1 |
+| 2024 | 85.1 | 69.2 | 15.8 | 10.2 | 7.8 |
+| January–November 2025 | 73.3 | 53.3 | 20.0 | 13.7 | 7.1 |
+| January–August 2026 | 27.8 | 30.0 | −2.1 | 12.1 | 4.3 |
 
-The totals drift apart from about June 2022, as California's battery fleet grew.
+**In 2025, charging and geothermal together come to 20.8 TWh, close to the 20.0 TWh difference.** The match is looser in earlier years. The totals drift apart from about June 2022.
 
 ## Likely cause
 
@@ -47,11 +47,16 @@ This explains the pattern, but we have no statement from EIA or the grid operato
 
 **Texas does not have this error.** The same test on its gas and coal columns scores −0.03 before the change and −0.04 after. Arizona Public Service and PNM also score near zero. Salt River Project scores 0.48 before and 0.28 after, which we cannot explain. The test does not work for the Midwest, where batteries are too small a share. These checks were run once and are not in the script.
 
-**Charging is not the whole error.** Plant reports show batteries drew 13.7 TWh in January–November 2025, about two-thirds of the 20.0 TWh excess. Another 1–3 GW, present at night too, also disappeared on 16 December. We do not know what it was. Subtracting charging from reported gas therefore improves the old figures but does not repair them.
+**Geothermal is the second part.** Three facts point to it:
+
+- California had no geothermal column until 16 December 2025. It then appeared at a steady 0.73 GW. From January to August 2026 it adds up to 4.2 TWh, against 4.3 TWh in plant reports.
+- That same day, the gap between reported gas and smokestacks at night, when batteries barely charge, fell from about 1.6 to 1.1 GW. In the evening it fell from 1.8 to 1.1 GW.
+- The night gap had jumped from about 1.2 to 1.9 GW between June and July 2022, when the yearly totals began to drift. Geothermal seems to have entered the gas figure then. We do not know where it was before.
 
 ## What to do
 
 - **For gas output before 16 December 2025,** use EPA's hourly smokestack data or EIA's monthly fuel reports.
+- **As a rough repair for 2025,** subtract hourly battery charging and 0.73 GW of geothermal power from reported gas. For January–November that gives 54.4 TWh, against 53.3 in plant reports, and the hourly correlation with smokestacks rises from 0.71 to 0.98. It still leaves midday gas too high, at 4.9 GW against 3.2 at smokestacks. This was a one-off check, not in the script.
 - **For total generation,** note that the midday total dropped by about 8 GW overnight because charging is now subtracted. That is also a break in the series.
 - **Batteries** are still inside "other". There is no separate California battery column.
 
@@ -63,7 +68,7 @@ Partly known. Web search summaries say that EIA warns California's gas data befo
 
 ## Limits
 
-- Hourly charging is inferred from negative "other" output, assuming 300 MW of other sources. The yearly charging totals come from plant reports.
+- Hourly charging is inferred from negative "other" output, assuming 300 MW of other sources. The yearly charging and geothermal totals come from plant reports.
 - Smokestack data leave out small plants and measure output before each plant's own use. Monthly fuel reports cover all plants, and are the better check on totals.
 - We did not check what any emissions tracker publishes for California.
 - EPA hourly data end on 30 September 2026. Monthly reports end in August.
@@ -81,4 +86,4 @@ python california_gas.py fetch DIR
 python california_gas.py run DIR california_gas.csv
 ```
 
-**Next:** open EIA's data notes for December 2025 from a network that allows eia.gov, and check whether trackers restated California's midday gas.
+**Next:** open EIA's data notes for December 2025 from a network that allows eia.gov, and check whether trackers restated California's midday gas. A [draft question to EIA](REPORTS.md) is written and has not been sent.

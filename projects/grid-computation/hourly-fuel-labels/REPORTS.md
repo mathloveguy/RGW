@@ -64,3 +64,23 @@ I used public copies of the EIA and EPA data from the PUDL project. The analysis
 
 Thank you.
 <!-- email:end -->
+
+## 3. Email to EIA about California
+
+**Not submitted (25 December 2026). Do not send it unless the owner asks.** First read EIA's data notes for December 2025, which this session could not open. If they already explain the change, drop the email. The evidence is in the [California note](CALIFORNIA_GAS.md).
+
+**Subject:** EIA-930: CISO natural gas before December 16, 2025 appears to include battery charging and geothermal
+
+<!-- email:start -->
+Hello,
+
+Hourly natural gas generation for CISO in Form EIA-930 changed sharply between December 15 and 16, 2025. At midday (11 a.m.-3 p.m. Pacific) it fell from 13.1 GW to 4.2 GW. EPA smokestack data for the same hours show 4.3 GW and 3.5 GW.
+
+Before that date, reported gas rose by about 1.07 MWh for each MWh batteries charged in 2025. After it, there is no such link. Geothermal also first appears as its own column on December 16. For January-November 2025, reported gas adds up to 73.3 TWh, while EIA-923 shows 53.3 TWh at the same grid's plants.
+
+Was there a change in reporting or processing on that date? If so, could the earlier hours be corrected, or a note added that they are not comparable? Someone comparing 2025 with 2026 would otherwise see a drop in midday gas that is mostly a change in accounting.
+
+I used public copies of the EIA and EPA data from the PUDL project. The analysis was done with AI assistance and has not been independently reviewed. I can send the script and results if they would help.
+
+Thank you.
+<!-- email:end -->
