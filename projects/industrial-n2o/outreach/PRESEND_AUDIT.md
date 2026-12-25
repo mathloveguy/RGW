@@ -1,0 +1,55 @@
+# None of the six drafts has a wrong headline number, but one comment implied a false cause for Korea's cut, and a "low-risk" pack named companies
+
+25 December 2026. AI check, without independent review. Nothing has been sent to anyone. **[S] means read only in search results.**
+
+## Verdicts
+
+| File | Verdict | Reason |
+|---|---|---|
+| [N₂O brief](BRIEF.md) | Hold | Numbers match the notes. The plant's own disclosure is unread, the company has not been asked, and the links do not work in an attachment |
+| [N₂O notes](NOTES.md) | Note 7: ready as a draft, once the addressee is checked. Note 1: ready after the disclosure check. Notes 2 and 4: after the points below. Note 3: optional. Notes 5 and 6: hold | Note 7 had four loose statements, now fixed |
+| [National comment](COMMENT_NATIONAL.md) | Ready as a draft; no consultation is open | The Korean example is fixed here, but not in the Chinese translation |
+| [Market brief](../../china-ets/outreach/BRIEF.md) | Ready as a draft, after a Chinese-speaking market specialist reads it | Every number matches the scripts |
+| [Market notes](../../china-ets/outreach/NOTES.md) | Notes 1 and 2: ready after the steps they list. Note 3: hold until a specialist confirms the algebra | One figure disagreed with the national comment, now fixed |
+| [Market comment](../../china-ets/COMMENT.md) | Hold for the 2027 draft | Numbers match. It leaves out the main cost of its own proposal (below) |
+
+## Changes made
+
+| File | Before | After | Why |
+|---|---|---|---|
+| National comment | Korea's plant is under a trading scheme and its line fell from 38,000 to 3 tonnes | Adds that most of the fall came by 2007, before the scheme began in 2015, when the plant had a UN credit project; source row marks that project [S]; history line updated | The old text read as if the scheme caused the cut. [Korea note](../KOREA_ADIPIC.md): 5,172 tonnes in 2007 |
+| N₂O notes, lower-risk pack | Three pieces "make no claim about any one company" | Says the first estimates Chongqing Huafeng's share and discusses Hualu, and the others mention Chongqing or its plant | [National note](../NATIONAL.md) puts Chongqing at 51–58% of 2025 release in reading A |
+| N₂O notes, note 2 | "the company has not yet replied to us" | Bracketed choice: not asked, or asked on a date; instruction below it reworded | It has not been asked |
+| N₂O notes, order table | Note 7 makes "no claim about any plant's emissions" | "no estimate", and says that the survey repeats satellite findings matched to plants by us | [Permit note](../PERMITS.md) includes them |
+| Note 7 | 15 plants; outlets at five "on lines with about a third" of capacity | 15 plants, 14 permits; outlets at five; the four with lines in use hold about a third | One plant has no permit found. With the fifth, the share is 35–39% |
+| Note 7 | "One named outlet at the largest plant" at zero | Its name says NOx reduction; that it treats N₂O is our inference | [Treatment note](../TREATMENT.md) |
+| Note 7 | "no report gives N₂O tonnes" | "no report we read", apart from one plant's total of zero | Jiangsu Haili's reports have an N₂O row |
+| Note 7 | "each month of 2026" | January to September 2026 | Period read |
+| Note 6 | "two satellite passes in a preprint" | Over the city's adipic site; the preprint does not name the company | Missing caveat |
+| N₂O notes, checklist | Read the report of a "phase IV unit" | Read the district documents on burning phase V and VI gas | The brief no longer uses the first and now rests on the second |
+| N₂O brief | The inventory "behind" the 2025 budget assumes two treated plants | The earlier inventory its series cites does; the budget's own method was not read | [Literature note](../TOPDOWN.md) infers this from the predecessor |
+| N₂O brief | Treatment "pays for itself" | Adds [S] | [Routes note](../ROUTES.md) marks it so |
+| N₂O brief, satellite row | No word on who was named | The paper names the city; the match to this plant's output is ours | Missing caveat |
+| N₂O brief | "most of seven local markets" | "the seven pilot markets it lists" | Read in the ministry's annex, printed p. 74; Fujian is not in the table |
+| Market notes | Comment windows of "nine and about fourteen days" | 15 days in 2025 and 10 in 2026, counting both end dates | The national comment says 15 and 10 |
+| Market brief | "the review shows the two new ones" | Names the source of each later number, including `allocation_rules.py` for 0.24 and 0.12 | Two more numbers were added after the review |
+
+## Left for the lead
+
+1. **The repository is public.** Note 2 asks NRDC and IGSD not to circulate a brief that anyone can read here. Note 4 asks the company a neutral question while the brief naming it is online. Decide on this before sending either.
+2. **The market comment does not mention under-reporting.** A higher reward pays more for a tonne left out of a report, by the same amount. The [market brief](../../china-ets/outreach/BRIEF.md) says so, and [INCENTIVES.md](../../china-ets/INCENTIVES.md) says any proposal to raise the reward must come with one on data checks. The ministry would raise it first.
+3. **The market brief and comment hold the balance value fixed without saying so.** If a whole sector cuts equally, nobody gains. A specialist will notice.
+4. **The Chinese translation of the national comment** needs the new Korean sentence.
+5. **The order of sending differs between files.** [PRIOR_WORK.md](PRIOR_WORK.md) puts NRDC before the company, and the [review](REVIEW.md) holds everything, including note 7, which came later. The order table in the notes also leaves out the lower-risk pack.
+6. **The national comment lists the national note as an attachment.** Filing it would send the ministry our estimate of one named company's share.
+7. **The national comment gives costs of 1–11 yuan** and does not mention NRDC's $5 (about 34 yuan), which the N₂O brief does. The point survives at 34 yuan.
+8. **Note 7 is addressed to "Professor Wang",** the first author. Check who the corresponding authors are.
+9. **The transparency report is due by 31 December 2026.** The brief and the national comment will need updating when it appears.
+
+**In an underlying note:** [CHONGQING.md](../CHONGQING.md) says the plant started its first N₂O unit in 2019. [TREATMENT.md](../TREATMENT.md) says probably November 2015 [S]. No draft uses either date.
+
+## How it was checked
+
+- **Compared:** the drafts' figures and main claims with the current notes and script output. All 11 scripts named in the task ran without error. Relative links in the six files resolve.
+- **Read again at the source:** the ministry's table of seven markets (148.64 million tonnes, 299 firms); the listed company's 2025 annual report, PDF pp. 7 and 52 (contact details, and the disclosure address for its Chongqing chemical firm).
+- **Not checked:** other original sources, external links, items marked [S], contact routes, the Chinese translations, and whether the notes themselves are right. Some organisation descriptions in the market notes, such as CREA's position on steel caps, have no support in the notes we read.

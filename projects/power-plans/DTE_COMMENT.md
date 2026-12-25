@@ -22,7 +22,7 @@ Please consider asking DTE to keep its 2032 coal exit in place and show what cus
 
 Before 2027 equipment orders for the Fermi 2 uprate (Pratt answers 100–104), report cancellation terms and compare continued operation at existing power with the proposed uprate. Show replacement options if operation ends in March 2045. A-2.5 implies a 7.56 TWh qualifying clean energy need in 2046 without nuclear output, holding other entries fixed.
 
-In revised A-15, the proposed portfolio emits 3.48 million fewer tons of fleet CO₂ than portfolio 1 through 2035 but 10.23 million more over 2036–46. Even removing all 3.14 million tons of the two proposed combined cycles' CO₂ from 2035 onward leaves a 3.61 million ton excess through 2046 with all other entries fixed. Please explain Blue Water's dispatch and show both plans including hourly imports and exports. Report what cancelling or deferring each project would cost now, when that cost next rises, and the last point at which a lower-emitting alternative could still be chosen.
+In revised A-15, the proposed portfolio emits 3.48 million fewer tons of fleet CO₂ than portfolio 1, the previously approved plan, through 2035 but 10.23 million more over 2036–46. Even removing all 3.14 million tons of the two proposed combined cycles' CO₂ from 2035 onward leaves a 3.61 million ton excess through 2046 with all other entries fixed. Please explain Blue Water's dispatch and show both plans including hourly imports and exports. Report what cancelling or deferring each project would cost now, when that cost next rises, and the last point at which a lower-emitting alternative could still be chosen.
 
 Thank you for considering these questions.
 

@@ -68,11 +68,11 @@ The [commission’s participation page](https://www.michigan.gov/mpsc/commission
 >
 > For Consumers Energy: at higher turbine costs and current demand, Exhibit A-23 shows the model choosing the Karn gas project alone. Adding the 919-megawatt Thetford project lowers reported present cost by about 115 million dollars, or 0.2 percent. Credits for surplus capacity are added after the model runs. How much of that advantage depends on selling the surplus? With both projects, the company reports 0.18 expected loss-of-load days in 2032, above the 0.10 benchmark, although two other benchmarks are met. It does not report Karn alone. Please require that comparison, including storage, flexible demand and firm supply.
 >
-> For DTE: its revised plan, with a third gas unit at Monroe, meets the reliability standard in 2033, which the preliminary plan missed. It also emits 3.48 million fewer tons of fleet carbon dioxide through 2035, but 10.23 million more from 2036 to 2046. DTE explains why it chose gas. I did not find a test of evening demand response, storage and firm supply together. Please test that package against the Monroe unit, and test carbon capture starting in 2037, 2040 and never.
+> For DTE: its revised plan, with a third gas unit at Monroe, meets the reliability standard in 2033, which the preliminary plan missed. Compared with the previously approved plan, it emits 3.48 million fewer tons of fleet carbon dioxide through 2035, but 10.23 million more from 2036 to 2046. DTE explains why it chose gas. I did not find a test of evening demand response, storage and firm supply together. Please test that package against the Monroe unit, and test carbon capture starting in 2037, 2040 and never.
 >
 > For both companies: please report what cancelling or deferring these gas projects would cost now, and when that cost next rises. Show purchased power and its emissions, and whether both utilities can get their imports on the same hot July evening. Thank you.
 
-**279 words**, under three minutes at an ordinary pace. The notice allows one comment per person, up to three minutes. Figures come from the checked drafts for [Consumers](CONSUMERS_COMMENT.md) and [DTE](DTE_COMMENT.md); “tons” is the DTE draft’s unit.
+**284 words**, under three minutes at an ordinary pace. The notice allows one comment per person, up to three minutes. Figures come from the checked drafts for [Consumers](CONSUMERS_COMMENT.md) and [DTE](DTE_COMMENT.md); “tons” is the DTE draft’s unit.
 
 For written questions, use the two separate docket drafts above. The supporting calculations are in the [capacity sale comparison](MICHIGAN_SALES.md), [evening shortfall analysis](DTE_FLEX.md) and [capture and storage study](DTE_STORAGE.md).
 

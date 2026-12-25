@@ -6,7 +6,7 @@
 
 | Order | Note | Status |
 |---|---|---|
-| 0 | Authors of China's greenhouse gas budget (note 7) | **Ready to consider now.** It shares the national permit survey, makes no claim about any plant's emissions and does not depend on the disclosure check |
+| 0 | Authors of China's greenhouse gas budget (note 7) | **Ready to consider now.** It shares the national permit survey, makes no estimate of any plant's emissions (the survey does repeat a satellite rate for Taiyuan and plumes at Dezhou, matched to plants by us) and does not depend on the disclosure check |
 | 1 | Preprint authors | Ready to consider after the disclosure check |
 | 2 | Huafon Group, then its buyers, lenders, raters and CDP | To the group first. To the others only after a fair wait |
 | 3 | NRDC and IGSD | After a reply from the authors, or a fair wait |
@@ -40,11 +40,11 @@ NRDC and IGSD, who launched an Industrial Nitrous Oxide Challenge to companies a
 >
 > Did you know of this rule, and do you read it the same way? Do you know what share of that plant's output is now treated? Its yearly disclosure should give its emissions, but we could not open it.
 >
-> The attached brief sets out the evidence and the strongest innocent explanation. Please do not circulate it: the company has not yet replied to us. It was prepared with AI assistance and has had no expert review.
+> The attached brief sets out the evidence and the strongest innocent explanation. Please do not circulate it: [the company has not yet been asked / was asked on DATE and has not replied]. It was prepared with AI assistance and has had no expert review.
 
-(Adjust the last paragraph if the company has replied or has not been asked.)
+(Choose the bracketed wording that is true on the day.)
 
-**A lower-risk version (added 25 December 2026).** Three later pieces make no claim about any one company and can be sent without the brief: the [plant-by-plant national range](../NATIONAL.md), the [comparison with the five-year plan's 30 million tonnes](../TARGETS.md) and the [five points for the chemicals consultation](COMMENT_NATIONAL.md). They suit groups who advise the ministry before a draft appears.
+**A lower-risk version (added 25 December 2026).** Three later pieces are not about one company and can be sent without the brief, but the first estimates Chongqing Huafeng's share of national release and discusses Hualu by name, and the other two mention Chongqing or its plant: the [plant-by-plant national range](../NATIONAL.md), the [comparison with the five-year plan's 30 million tonnes](../TARGETS.md) and the [five points for the chemicals consultation](COMMENT_NATIONAL.md). They suit groups who advise the ministry before a draft appears.
 
 ## 3. To the Climate Action Reserve
 
@@ -93,7 +93,7 @@ For the other readers, change "Could you say" to "Could you ask the group" and a
 
 > Subject: A lead to check: N₂O at a large adipic acid plant and the carbon market it belongs to
 >
-> In 2020 your outlet reported on N₂O from China's adipic acid plants, including a gas recovery operation at the Huafon plant in Chongqing. Some public records may bear on it now: the city's allowance rule for N₂O, two very different 2023 emissions totals from the parent group, and two satellite passes in a preprint that is not peer reviewed.
+> In 2020 your outlet reported on N₂O from China's adipic acid plants, including a gas recovery operation at the Huafon plant in Chongqing. Some public records may bear on it now: the city's allowance rule for N₂O, two very different 2023 emissions totals from the parent group, and two satellite passes over the city's adipic acid site in a preprint that is not peer reviewed and does not name the company.
 >
 > There are innocent explanations, and the attached brief sets out the strongest. The records do not show how much is released today. We make no claim of misreporting. [State here what the company answered, or that it was asked on DATE and has not replied.]
 >
@@ -107,15 +107,15 @@ Added 25 December 2026 after a [literature check](../TOPDOWN.md). Route: the cor
 >
 > Dear Professor Wang and colleagues,
 >
-> Your 2025 budget reports that adipic acid N₂O rose by 234.5 ± 28.4 Gg in 2024 against the 2019–23 mean. The N₂O inventory to 2020 notes that information on abatement at these plants is "nearly unavailable". Some of it is public. The national discharge-permit site lists each plant's outlets by name, and quarterly permit reports show which reported emissions in each month of 2026.
+> Your 2025 budget reports that adipic acid N₂O rose by 234.5 ± 28.4 Gg in 2024 against the 2019–23 mean. The N₂O inventory to 2020 notes that information on abatement at these plants is "nearly unavailable". Some of it is public. The national discharge-permit site lists each plant's outlets by name, and quarterly permit reports show which reported emissions in each month from January to September 2026.
 >
-> For 15 adipic acid plants, permits name N₂O destruction outlets at five, on lines with about a third of listed capacity. A credit registry verifies units at three plants, one of which has no such outlet on its permit. One named outlet at the largest plant is reported at zero in January–September 2026, and marked "not running" in two of the three quarters. Permits show permission, not operation, and no report gives N₂O tonnes.
+> We looked at 15 adipic acid plants and found permits for 14. They name N₂O destruction outlets at five. The four of these with lines in use hold about a third of listed capacity. A credit registry verifies units at three plants, one of which has no such outlet on its permit. One of three such outlets at the largest plant (its name says NOx reduction; that it treats N₂O is our inference) is reported at zero in January–September 2026, and marked "not running" in two of the three quarters. Permits show permission, not operation, and no report we read gives N₂O tonnes, apart from one plant's total of zero.
 >
 > I can send the table, the data and a script that reads any plant's permit reports. They were prepared with AI assistance and have had no expert review. Would plant-level information of this kind be usable in the next budget, and which gaps would you most want filled?
 
 ## Before sending anything
 
-- **Read the items marked [S]** at their source, above all the city's explanation and the district's report of a phase IV unit. Drop any that do not hold.
+- **Read the items marked [S]** at their source, above all the city's explanation and the district documents on burning the gas of phases V and VI. Drop any that do not hold.
 - **Save the three group reports in a public web archive.** Their hashes are in the [evidence note](../evidence/README.md).
 - **Make the brief stand alone.** Its links to repository notes will not work as an attachment. Remove the "not sent" line and update what the company has said.
 - **Sign with a real name.** State who prepared it and any interest.

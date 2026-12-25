@@ -53,4 +53,4 @@ At the same output, a benchmark times output would give 1.
 
 ## How it was checked
 
-We read the plan and the linked ministry documents. One AI session derived the results, a second re-derived them and a third reviewed this brief; [`incentives.py`](../incentives.py) reproduces the main numbers (`python3 -I incentives.py`), and the review shows the two new ones. The price and the iron output behind k are from search results [S]. [Full algebra and limits](../INCENTIVES.md).
+We read the plan and the linked ministry documents. One AI session derived the results, a second re-derived them and a third reviewed this brief; [`incentives.py`](../incentives.py) reproduces the main numbers (`python3 -I incentives.py`), the review shows the 0.19 and the 0.15 average, and [`allocation_rules.py`](../../allocation_rules.py) gives the 0.24 and 0.12. The price and the iron output behind k are from search results [S]. [Full algebra and limits](../INCENTIVES.md).

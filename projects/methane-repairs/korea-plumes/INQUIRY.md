@@ -6,7 +6,7 @@ To: Ministry of Climate, Energy and Environment
 
 The public Carbon Mapper catalogue (https://data.carbonmapper.org), retrieved on 25 December 2026, shows methane plumes on several dates at:
 
-| Place (lat, lon) | Dates with plumes / satellite pass dates (cloudy ones included) | Period |
+| Place (lat, lon) | Dates with plumes / satellite pass dates since 2023 (cloudy ones included) | First to last plume |
 |---|---|---|
 | Gwangju Yanggwa landfill (35.085, 126.894) | 10/14 | Feb 2025 – Oct 2026 |
 | Sudokwon landfill, cell 3-1 (37.576, 126.601) | 8/12 | Feb 2025 – Oct 2026 |
@@ -14,7 +14,7 @@ The public Carbon Mapper catalogue (https://data.carbonmapper.org), retrieved on
 | Daegu Bangcheon-ri landfill (35.875, 128.515) | 3/10 | Sep – Nov 2025 |
 | A point in the Daesan petrochemical complex (37.001, 126.356) | 6/17 | Feb 2025 – Jun 2026 |
 
-Published estimates range from about 0.2 to 2 tonnes of methane per hour. These are satellite snapshots that have not been checked on the ground. They do not establish annual emissions, a cause or any breach, and I identified the places myself from coordinates and public maps.
+Published estimates, which some dates lack, range from about 0.2 to 2 tonnes of methane per hour. These are satellite snapshots that have not been checked on the ground. They do not establish annual emissions, a cause or any breach, and I identified the places myself from coordinates and public maps.
 
 Could you tell me:
 

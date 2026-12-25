@@ -19,7 +19,7 @@ The order is our judgement. None has been asked. Organisation-level routes only.
 | 7 | CREA: has urged a move to absolute caps for steel [S] | [Contact page](https://energyandcleanair.org/contact/) [S] | Brief |
 | – | Environment ministry, climate department | climate_china@mee.gov.cn, the address in the [July 2026 consultation notice](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202607/t20260727_1162839.html) (read). Use during a comment window, with [the comment draft](../COMMENT.md) | Chinese comment on their form |
 
-The last windows were short (nine and about fourteen days). The group behind the July 2026 draft was set up in October 2025, so the 2027 draft may be under way (our inference). Notes would matter only early in 2027.
+The last windows were short (15 days in 2025 and 10 in 2026, counting both end dates). The group behind the July 2026 draft was set up in October 2025, so the 2027 draft may be under way (our inference). Notes would matter only early in 2027.
 
 ## 1. Tsinghua Institute of Energy, Environment and Economy
 

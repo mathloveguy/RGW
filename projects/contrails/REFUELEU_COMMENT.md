@@ -12,7 +12,7 @@ Why:
 
 - Implementing Regulation (EU) 2024/2493 (Annex IIIa, Section 1) defines the "flight fuel properties" for non-CO2 monitoring as the hydrogen-to-carbon (H/C) ratio, aromatic content and net calorific value of the fuel on board.
 - Article 10 makes suppliers report aromatics, naphthalenes, sulphur and energy content, but not hydrogen content or H/C.
-- The Commission's Article 10 guidance allows suppliers to report H/C voluntarily. Its non-CO2 monitoring guidance has NEATS use airport values from supplier reports when enough are available, and otherwise a default of 13.79% hydrogen.
+- The Commission's Article 10 guidance allows suppliers to report H/C voluntarily. For 2025 and 2026, its non-CO2 monitoring guidance has NEATS use airport values from supplier reports when enough are available, and otherwise a default of 13.79% hydrogen.
 - EASA's background note of January 2026 says hydrogen content is not currently measured or reported in commercial aviation fuel specifications.
 - EUROCONTROL's public PyNeats code (commit f7502fe) uses hydrogen content, or H/C, in its soot estimate. It stores aromatics but does not use them.
 
