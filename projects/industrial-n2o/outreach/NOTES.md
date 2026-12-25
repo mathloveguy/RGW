@@ -1,4 +1,4 @@
-# Six unsent cover notes on Chongqing N₂O, with who should get them and when
+# Seven unsent cover notes on Chongqing and national N₂O, with who should get them and when
 
 25 December 2026, revised the same day after a [check of earlier publications](PRIOR_WORK.md) and a [hostile review](REVIEW.md). Drafts by an AI session, without independent review. **None has been sent.** Sending any of them is the repository owner's decision.
 
@@ -6,6 +6,7 @@
 
 | Order | Note | Status |
 |---|---|---|
+| 0 | Authors of China's greenhouse gas budget (note 7) | **Ready to consider now.** It shares the national permit survey, makes no claim about any plant's emissions and does not depend on the disclosure check |
 | 1 | Preprint authors | Ready to consider after the disclosure check |
 | 2 | Huafon Group, then its buyers, lenders, raters and CDP | To the group first. To the others only after a fair wait |
 | 3 | NRDC and IGSD | After a reply from the authors, or a fair wait |
@@ -95,6 +96,20 @@ For the other readers, change "Could you say" to "Could you ask the group" and a
 > There are innocent explanations, and the attached brief sets out the strongest. The records do not show how much is released today. We make no claim of misreporting. [State here what the company answered, or that it was asked on DATE and has not replied.]
 >
 > The analysis was prepared with AI assistance and has had no expert review. Please treat it as a lead to check, not as a finding.
+
+## 7. To the authors of China's greenhouse gas budget
+
+Added 25 December 2026 after a [literature check](../TOPDOWN.md). Route: the corresponding authors' addresses printed on [the paper](https://doi.org/10.1093/nsr/nwag658). Attach or link [PERMITS.md](../PERMITS.md), its two data files and [`permit_reports.py`](../permit_reports.py). Do not attach the Chongqing brief.
+
+> Subject: Plant-level treatment records for adipic acid N₂O in China
+>
+> Dear Professor Wang and colleagues,
+>
+> Your 2025 budget reports that adipic acid N₂O rose by 234.5 ± 28.4 Gg in 2024 against the 2019–23 mean. The N₂O inventory to 2020 notes that information on abatement at these plants is "nearly unavailable". Some of it is public. The national discharge-permit site lists each plant's outlets by name, and quarterly permit reports show which reported emissions in each month of 2026.
+>
+> For 15 adipic acid plants, permits name N₂O destruction outlets at five, on lines with about a third of listed capacity. A credit registry verifies units at three plants, one of which has no such outlet on its permit. One named outlet at the largest plant is marked "not running" in January–September 2026. Permits show permission, not operation, and no report gives N₂O tonnes.
+>
+> I can send the table, the data and a script that reads any plant's permit reports. They were prepared with AI assistance and have had no expert review. Would plant-level information of this kind be usable in the next budget, and which gaps would you most want filled?
 
 ## Before sending anything
 
