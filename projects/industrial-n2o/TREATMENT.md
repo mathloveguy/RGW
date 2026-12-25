@@ -5,7 +5,7 @@
 **No public document we found states how much N₂O was destroyed in any year since 2022.** For 2025 the design figures give this range:
 
 - **11–13%** if one unit of the published size ran all year.
-- **23–25%** if two did. That is also the most the catalytic units could do in January–September 2026: the plant's [quarterly permit reports](https://permit.mee.gov.cn/perxxgkinfo/xkgkAction!xkgk.action?xkgk=getxxgkContentzxbg&dataid=aeb6647c72da48ef8c3cbeb0369de0fb) list the third outlet, DA051, at zero, and as not running (未运行) in two quarters of three.
+- **23–25%** if two did. That is also the most the catalytic units could do in January–September 2026: the plant's [quarterly permit reports](https://permit.mee.gov.cn/perxxgkinfo/xkgkAction!xkgk.action?xkgk=getxxgkContentzxbg&dataid=aeb6647c72da48ef8c3cbeb0369de0fb) list the third outlet, DA051, at zero, and as not running (未运行) in two quarters of three. In the same reports the phase I nitric acid unit (DA059) emitted NOx in every month, so phase I was probably making acid; its hydrogen unit (DA034) was idle throughout. The reports give no output by phase, so this is likely, not shown.
 - **34–38%** if all three outlets on the plant's permit have units of that size and ran all year.
 - **52–54%** if two units ran and furnaces also took all phase VI gas.
 - **59–87%** if furnaces took all the gas of phases V and VI, as approvals and a later impact report suggest [S]. The width comes from the unknown size of phase V and the number of old units running.
