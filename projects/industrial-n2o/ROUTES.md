@@ -7,7 +7,7 @@
 - **An output benchmark with shortfalls counted in full pays the full price** for each tonne down to the benchmark, if the market can absorb the plant. It cannot: an untreated plant would need about 22 years of average trade.
 - **The same benchmark fails under the city's 100,000-tonne ceiling.** It could then pay at most 7.2 million yuan a year.
 - **The city's accounting rule also blocks a tight benchmark.** With catalytic treatment, its default figures cannot record less than 30 kg of N₂O per tonne of acid.
-- **A measured yearly limit in a standard or permit avoids the market problem.** It looks safer, but we have not confirmed a legal basis.
+- **A measured yearly limit in a standard or permit avoids the market problem.** It looks safer. The 2026 Code allows local emission standards where no national one exists, but does not say whether a greenhouse gas qualifies.
 
 The base case is [2025 output](HUAFENG.md) of 1.365 million tonnes (capacity times utilisation, [annual report](https://static.cninfo.com.cn/finalpage/2026-03-28/1225042070.PDF), p. 12) and 257 kg of N₂O per tonne, Huafeng's own ratio. That forms 96 Mt CO₂e a year. "Full treatment" means 99% destroyed, leaving 2.57 kg per tonne.
 
@@ -104,7 +104,7 @@ US-registry credits count only destruction above 90%, and are [not allowed](SOUR
 | Group Scope 1, earlier reports | 66.7 | 80.4 | 88.4 | – | – |
 | Group Scope 1, 2025 report | – | – | 4.0 | 4.5 | – |
 
-The reports [do not say](HUAFENG.md) which gases they count. **If the high totals counted N₂O the city's way**, direct emissions rose 22 Mt in two years with little sign of treatment, and each tonne would have brought a free allowance. That fits rule (a) but does not prove it caused anything. **If the 4.0 Mt also includes N₂O**, at least 94% was destroyed without any market reward. Then our view of the obstacle is wrong.
+The reports [do not say](HUAFENG.md) which gases they count. **If the high totals counted N₂O the city's way**, direct emissions rose 22 Mt in two years with little sign of treatment, and each tonne would have brought a free allowance. That fits rule (a) but does not prove it caused anything. **If the 4.0 Mt also includes N₂O**, at least 93% was destroyed without any market reward. Then our view of the obstacle is wrong.
 
 ## 6. The smallest change that works
 
@@ -114,7 +114,7 @@ The reports [do not say](HUAFENG.md) which gases they count. **If the high total
 
 Exempting the shortfall gives the incentive. Keeping the ceiling on surpluses limits any windfall to 3.6 million yuan a year. The payment option stands in for allowances that nobody can supply. It acts like a fee and may need its own legal basis.
 
-**Option 2: a standard or permit condition.** "N₂O released must not exceed 10 kg per tonne of adipic acid, as a yearly average by mass, measured at every outlet and including bypass, start-up and downtime." The penalty must exceed the cost avoided. China's new Environmental Code reportedly lets provinces set standards where no national one exists [S]. Whether that covers N₂O is unconfirmed.
+**Option 2: a standard or permit condition.** "N₂O released must not exceed 10 kg per tonne of adipic acid, as a yearly average by mass, measured at every outlet and including bypass, start-up and downtime." The penalty must exceed the cost avoided. Article 153 of the [Ecological Environment Code](https://www.mee.gov.cn/ywgz/fgbz/fl/202603/t20260313_1146496.shtml), in force since 15 August 2026, lets a province-level government set a local pollutant emission standard for items that national standards do not cover ("对国家污染物排放标准中未作规定的项目，可以制定地方污染物排放标准"), filed with the ministry. The Code does not say whether a greenhouse gas is such an item, and Article 181 lists only pollutants among permit contents. The national [methane standard for coal mines](../potent-gases/COAL_GAS.md) is a precedent for limiting a greenhouse gas through an emission standard. Article 82 also brings greenhouse gases into environmental impact assessment, under rules the ministry is still to write, so a condition on new or expanded lines is a third route.
 
 | | Option 1 | Option 2 |
 |---|---|---|
@@ -138,6 +138,7 @@ Exempting the shortfall gives the incentive. Keeping the ceiling on surpluses li
   - Market shares now use 153 Mt, and trading volume was added.
   - The accounting floor, new-line, three-firm, timing, penalty and spare-unit points are new, as are sections 5 and 6.
   - The algebra for (a) to (d) and the 7.2 million yuan held.
+- **Added by the session's lead, 25 December 2026, without a second check:** Articles 82, 153 and 181 of the Ecological Environment Code, read in the ministry's copy.
 - **Read at the source:** EPA's cost pages, NRDC's appendix, the registry's cost page, the 2025 plan, the guideline's N₂O section, the ministry's 2026 market report, the national regulation and formula, and Huafeng's reports at the cited pages.
 - **Read only in search results:** everything marked [S], including Huafeng's 30 million yuan, SEI's paper and the acid and national prices. **The UN project documents were not read:** the site returned a bot check, which we did not try to bypass.
 - **Calculated:** [`routes.py`](routes.py) (`python3 -I routes.py`), at 6.7081 yuan per dollar [S] and a warming value of 273. Credits and the national market use 265. The city uses 265 and a 300 kg default. The first makes city amounts here about 3% high, the second up to 17% low.

@@ -96,6 +96,8 @@ An official factor overrides the default. The ministry's [provincial guide](http
 
 Table 1.2 of Huafeng's verified 2024 report to the city. It has separate columns for CO₂ and other gases.
 
+**A second document should already be public.** The ministry's [disclosure format rule](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk05/202201/t20220110_966488.html) (Article 19) makes every firm under carbon-market allowance management publish "年度碳实际排放量及上一年度实际排放量" (the year's actual carbon emissions and the previous year's), its allowance surrender and its accounting method. Huafon Chemical's [2025 annual report](https://static.cninfo.com.cn/finalpage/2026-03-28/1225042070.PDF) (p. 52) lists the plant among firms that must disclose and gives the address of its report in Chongqing's disclosure system. That system is served from a bare IP address, which this session could not reach. We have not seen the figure. Anyone who can open that address could read it in minutes. **It would narrow the question, not close it.** A low figure helps only if it includes N₂O. A high one shows what was counted, which may be gas formed by a default factor, not gas measured leaving the stack.
+
 ## How it was checked
 
 - **Second AI check, 25 December 2026.** The headline held but weakened. Changed: added heat from national-market power plants, raising high CO₂ from 84 to 99; withdrew the "hard ceiling" of 139, which left that heat out; lowered the least adipic N₂O from about 45 to 31, or 16 with double counting; cut shale methane; added the 2023 statement, the firm-group estimate and the doubt about the column's meaning. Withdrew the statement that no earlier total is public.

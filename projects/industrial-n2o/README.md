@@ -13,7 +13,7 @@ Added 25 December 2026. AI checks of public documents, without independent revie
 | Note | What it establishes | Main limit |
 |---|---|---|
 | [The rule](CHONGQING.md), with [source quotes](SOURCES_CHECK.md) | Chongqing's carbon market, the only one in China that covers N₂O, gives allowances equal to verified emissions | Shows the missing reward, not the amount released |
-| [The market's totals](CAP.md) | The ministry reports 148.64 million tonnes covered for 299 firms, more than their CO₂ seems able to explain | Rests on our rough CO₂ estimate |
+| [The market's totals](CAP.md) | The ministry reports 148.64 million tonnes covered for 299 firms. We estimate their CO₂ at about 58 (34–99) | Support by elimination. Rests on our rough CO₂ estimate |
 | [Company filings](HUAFENG.md), with [page images](evidence/README.md) | The plant's parent published direct emissions of 88.4 million tonnes for 2023, then 4.0 million for the same year | No report says what its total contains |
 | [Satellite passes](SATELLITE.md) | A preprint's two passes at Chongqing fit little treatment on those days. Public scene lists show passes and clear scenes the paper does not report | Two passes; wind models disagree |
 | [Costs and rule designs](ROUTES.md) | Treatment costs about 1–11 yuan per tonne of CO₂e. A benchmark with shortfalls counted in full, or a permit limit, would make it pay | The market cannot absorb one plant's shortfall |

@@ -1,78 +1,107 @@
-# Six unsent cover notes for the Chongqing N₂O brief
+# Six unsent cover notes on Chongqing N₂O, with who should get them and when
 
-25 December 2026, corrected the same day after a [check of earlier publications](PRIOR_WORK.md). Drafts by an AI session, without independent review. **None has been sent.** Sending any of them is the repository owner's decision. Each note goes with [the brief](BRIEF.md) and says only what the linked notes support.
+25 December 2026, revised the same day after a [check of earlier publications](PRIOR_WORK.md) and a [hostile review](REVIEW.md). Drafts by an AI session, without independent review. **None has been sent.** Sending any of them is the repository owner's decision.
 
-**Suggested order.** The authors first, because their answer could strengthen or weaken everything else. Then the policy groups, who already speak with the regulators. The registry and the buyers' route can run in parallel. The regulators come last, ideally through someone they already know.
+**First, open the plant's own disclosure** (address in the [2025 annual report](https://static.cninfo.com.cn/finalpage/2026-03-28/1225042070.PDF), PDF p. 52). It may answer the main question and make most of these notes unnecessary.
 
-| # | Reader | Why this reader | What a useful reply looks like |
-|---|---|---|---|
-| 1 | Authors of the satellite preprint | Only they hold the N₂O images for the other passes | What the other passes showed; a rate under the catalogue's wind |
-| 2 | Groups working on Chinese industrial N₂O (NRDC and IGSD first) | They published on China's adipic acid plants in 2026 and run a campaign aimed at the companies | Whether they knew the allocation rule; the plant's verified figure if they have it |
-| 3 | Climate Action Reserve | Its China protocol describes this market in a way the plans do not support | A corrected sentence. Low priority: the Reserve already credits nothing inside a carbon market without approval |
-| 4 | Buyers, lenders, raters, CDP | The parent group answers their questions every year | The group's Scope 1 by gas for 2022–2024 |
-| 5 | Chongqing's environment bureau | It writes the yearly plan | The plant's verified N₂O; a changed formula in the next plan |
-| 6 | A reporter who has covered these plants | A reporter can put the question to the company and the regulators | An independent check with the company |
+| Order | Note | Status |
+|---|---|---|
+| 1 | Preprint authors | Ready to consider after the disclosure check |
+| 2 | Huafon Group, then its buyers, lenders, raters and CDP | To the group first. To the others only after a fair wait |
+| 3 | NRDC and IGSD | After a reply from the authors, or a fair wait |
+| – | Climate Action Reserve | Optional, changes little |
+| – | Chongqing's environment bureau | **Hold** |
+| – | A reporter | **Hold** |
 
 ## 1. To the preprint's authors
 
+Send without the brief.
+
 > Subject: Questions on the Chongqing N₂O passes in arXiv 2610.07542
 >
-> Dear Dr Balasus and Dr Cusworth,
+> Dear Nicholas Balasus and Daniel Cusworth,
 >
-> I read your preprint on N₂O from Chinese adipic acid plants closely and compared it with public records for the Chongqing site. Four things may interest you. The city's carbon market gives N₂O allowances equal to verified emissions, so it pays nothing for treatment. The plant's parent group published direct emissions of 88.4 million tonnes of CO₂e for 2023, then 4.0 million for the same year in its next report. China's environment ministry reports that the city's market covers 148.64 million tonnes for 299 firms, far more than their CO₂ seems able to explain. And your public catalogue lists four Tanager-1 passes over the site in August and September 2026, of which the paper reports one.
+> Your public catalogue lists four Tanager-1 passes over the Chongqing site in August and September 2026. The paper reports the clearest, 1 September. May I ask three things?
 >
-> Six questions are in the attached note, section "What only the authors can answer". The most useful would be what the passes of 11 and 25 August and 8 September showed, and what rate the catalogue's wind product gives for 1 September, since ERA5, the ECMWF 9 km model and GFS disagree about that hour by a factor of nearly four. NASA's index also lists nearly cloud-free EMIT scenes that the paper does not name, such as 11 June 2024 at Dezhou and 25 June 2024 at Taiyuan. Did they show a plume?
+> 1. Could N₂O be retrieved on 11 or 25 August or 8 September, despite the cloud, and was a plume seen?
+> 2. Weather models differ by nearly a factor of four in 10 m wind speed for 1 September. What rate does the catalogue's wind product give?
+> 3. NASA's index lists low-cloud EMIT scenes that the paper does not name, such as 11 June 2024 at Dezhou and 25 June 2024 at Taiyuan. Did they show a plume?
 >
-> The analysis was prepared with AI assistance and has had no expert review. Corrections are welcome.
+> Reported output suggests that the site would form about 34–47 tonnes an hour with no treatment, less than your central rate. I can share the working. It was prepared with AI assistance and has had no expert review.
 
 ## 2. To groups working on Chinese industrial N₂O
 
-> Subject: Chongqing's carbon market gives adipic acid N₂O free allowances equal to emissions
+NRDC and IGSD, who launched an Industrial Nitrous Oxide Challenge to companies and governments in September 2026. Send with the brief.
+
+> Subject: Does Chongqing's carbon market reward cutting adipic acid N₂O?
 >
-> Your 2026 work on industrial N₂O asks for action at China's adipic acid plants. One fact may be useful to it. Chongqing runs the only Chinese carbon market that covers N₂O, and its allocation plans for 2023, 2024 and 2025 give non-CO₂ gases allowances equal to verified emissions (等量法). For the largest adipic acid plant in the world, that removes any reward for treatment. The attached two-page brief gives the quotes, the parent group's two very different totals for its 2023 direct emissions, the environment ministry's figure of 148.64 million tonnes covered by Chongqing's market, the satellite passes and a cost range of 1–11 yuan per tonne of CO₂e.
+> Your work calls for deeper cuts in industrial N₂O. One rule may matter to it. Chongqing's market is described as the only one in China that covers industrial N₂O. Its allocation plans for 2023, 2024 and 2025 give non-CO₂ gases allowances equal to verified emissions (等量法). As we read them, a plant gains nothing in that market by treating its gas. China's largest adipic acid producer is on the market's 2023 and 2024 lists.
 >
-> Two questions. Did you know of this rule, and do you read it the same way? Do you know the plant's verified N₂O or the share of its output now treated?
+> Did you know of this rule, and do you read it the same way? Do you know what share of that plant's output is now treated? Its yearly disclosure should give its emissions, but we could not open it.
 >
-> If the reading holds, the next yearly plan and the national market's chemicals rules are the two places to fix it. Draft wording is in the linked note on rule designs. The analysis was prepared with AI assistance and has had no expert review.
+> The attached brief sets out the evidence and the strongest innocent explanation. Please do not circulate it: the company has not yet replied to us. It was prepared with AI assistance and has had no expert review.
+
+(Adjust the last paragraph if the company has replied or has not been asked.)
 
 ## 3. To the Climate Action Reserve
 
-> Subject: China Adipic Acid Production Protocol v1.0: the Chongqing assumption
->
-> The protocol's clarification of 9 September 2024 says Chongqing's carbon market covers N₂O from adipic acid, "likely at control rates below" 90%. The city's allocation plans for 2023 to 2025 give non-CO₂ gases allowances equal to verified emissions, so the market requires no control at all. The quotes and links are in the attached brief.
->
-> We understand that the Reserve already credits nothing inside a cap-and-trade programme without that programme's approval, so no project is affected. We suggest only that the sentence be corrected, because others quote it. This is not a complaint about any project. The analysis was prepared with AI assistance and has had no expert review.
+Optional. Send without the brief, which names a company the Reserve has no project with.
 
-## 4. To buyers, lenders, raters and CDP
+> Subject: China Adipic Acid Production Protocol V1.0: a remark on Chongqing
+>
+> Your clarification of 9 September 2024 says that Chongqing's trading system covers industrial N₂O, "likely at control rates below" 90%. The city's plans for 2023, 2024 and 2025 give non-CO₂ gases allowances equal to verified emissions ("等量法"; [2025 plan](https://www.ccn.ac.cn/carbon-market/carbon-emissions-trading/8607.html), Annexes 1 and 2). As we read it, that formula requires no level of control.
+>
+> We understand that the Reserve does not credit reductions under a cap-and-trade programme unless this is explicitly allowed, so we do not think any project is affected. You may wish to check the sentence at the next revision. This was prepared with AI assistance and has had no expert review.
 
-> Subject: A question for Huafon Group on its reported direct emissions
+## 4. To Huafon Group first, then buyers, lenders, raters and CDP
+
+Send without the brief. For the group, use the investor contact in the listed company's annual report (PDF p. 7), in Chinese and English.
+
+> Subject: Question on Huafon Group's reported Scope 1 emissions for 2023
 >
-> Huafon Group's sustainability report for 2024 gives Scope 1 emissions of 88,433,794 tonnes of CO₂e for 2023 (PDF page 23). Its report for 2025 gives 3,978,590 tonnes for the same year (PDF page 23) and states that no information was restated. Neither report lists the gases counted. The group's Chongqing subsidiary makes over half of China's adipic acid, whose by-product N₂O would account for the difference if little of it were treated.
+> Huafon Group's 2024 sustainability report gives Scope 1 emissions of 88,433,794 tonnes of CO₂e for 2023 (PDF p. 23). Its 2025 report gives 3,978,590 tonnes for the same year (PDF p. 23). We found no explanation of the change, and neither report says which gases are counted.
 >
-> One question would settle it: what are the group's Scope 1 emissions by gas and site for 2022 to 2024, and does the later figure include N₂O from adipic acid? Page images and file hashes are in the attached evidence note. We make no claim of misreporting. The analysis was prepared with AI assistance and has had no expert review.
+> There may be a simple reason, such as a change of method or in the gases counted. Could you say:
+>
+> 1. which gases, sites and factors each figure includes, and whether N₂O from adipic acid is in both; and
+> 2. what share of adipic acid output now has its N₂O treated?
+>
+> We make no claim of misreporting and would like to describe the figures correctly. Our reading was prepared with AI assistance and has had no expert review.
+
+For the other readers, change "Could you say" to "Could you ask the group" and add its reply, or that it has not replied.
 
 ## 5. To Chongqing's environment bureau
 
-To be sent in Chinese, by a route the owner chooses. English text:
+**Hold.** Send only in Chinese, through someone the bureau knows, after reading the city's own explanation at its source. Send without the brief.
 
-> Subject: Suggestion on the allocation of allowances for non-CO₂ gases
+> Subject: A suggestion on allowances for N₂O from adipic acid
 >
-> The yearly allocation plans for 2023, 2024 and 2025 give non-CO₂ greenhouse gases allowances by the equal-amount method. We understand that this was chosen so as to put no pressure to cut on gases without national controls for now. For N₂O from adipic acid, the case for that choice has weakened. The national action plan of 2025 sets a 2030 goal for this gas. Treatment is reported to cost 1–11 yuan per tonne of CO₂e, far below the allowance price. And under the present method a plant which installs treatment receives fewer allowances by the same amount, so it gains nothing from the market.
+> The plans for 2023, 2024 and 2025 give non-CO₂ gases allowances by the equal-amount method. We understand that this deliberately puts no pressure, for now, on gases without mandatory national controls.
 >
-> We suggest that the next plan set the allowance for this N₂O by output and a fixed benchmark, count shortfalls in full, and require measurement at every outlet. Suggested wording is attached. We also ask whether the bureau can publish the verified N₂O emissions of adipic acid production for 2023 to 2025.
+> For N₂O from adipic acid, the bureau may wish to review that choice. The national action plan of 2025 aims for leading international levels per tonne of product by 2030. Under the present method, a plant that treats more gas receives equally fewer allowances.
+>
+> One option is a separate output benchmark for this N₂O, based on measurement and phased in so that the cost is bearable. Another is a yearly limit in a standard or permit.
+>
+> Firms with allowances disclose their actual emissions each year. Could the bureau confirm whether those figures include N₂O? This was prepared with AI assistance and has had no expert review.
 
 ## 6. To a reporter
 
-> Subject: The world's largest adipic acid plant and a carbon market that pays nothing for cutting its N₂O
+**Hold** until the disclosure has been read and the company has had a fair chance to answer.
+
+> Subject: A lead to check: N₂O at a large adipic acid plant and the carbon market it belongs to
 >
-> In 2020 you reported that China's adipic acid plants might be releasing N₂O that cheap equipment could destroy, and that Huafon ran a recovery unit. Four public records now bear on its plant in Chongqing, the world's largest: the city's carbon market rule, the parent group's own emission totals, which changed from 88.4 to 4.0 million tonnes for the same year between two reports, the environment ministry's total for the city's market, and satellite passes in a recent preprint. The attached brief links each to its source page.
+> In 2020 your outlet reported on N₂O from China's adipic acid plants, including a gas recovery operation at the Huafon plant in Chongqing. Some public records may bear on it now: the city's allowance rule for N₂O, two very different 2023 emissions totals from the parent group, and two satellite passes in a preprint that is not peer reviewed.
 >
-> We have not asked the company or the regulators for comment and make no claim of misreporting. The analysis was prepared with AI assistance and has had no expert review, so please treat it as a lead to check.
+> There are innocent explanations, and the attached brief sets out the strongest. The records do not show how much is released today. We make no claim of misreporting. [State here what the company answered, or that it was asked on DATE and has not replied.]
+>
+> The analysis was prepared with AI assistance and has had no expert review. Please treat it as a lead to check, not as a finding.
 
 ## Before sending anything
 
-- **Wait for a reply to note 1 if time allows.** A weaker satellite rate would change the wording of every other note.
-- **Save the three group reports in a public web archive first.** The files could move. Their hashes are in the [evidence note](../evidence/README.md).
-- **Send note 5 only in Chinese**, and check the translation of the rule's terms against the plan text. First read the city's own explanation of the equal-amount method at its source; we saw it only in search results.
-- **Public routes for each reader** are in the [prior-work note](PRIOR_WORK.md), with what each has already published.
+- **Read the items marked [S]** at their source, above all the city's explanation and the district's report of a phase IV unit. Drop any that do not hold.
+- **Save the three group reports in a public web archive.** Their hashes are in the [evidence note](../evidence/README.md).
+- **Make the brief stand alone.** Its links to repository notes will not work as an attachment. Remove the "not sent" line and update what the company has said.
+- **Sign with a real name.** State who prepared it and any interest.
 - **Do not send notes 4 and 6 together with note 5.** A question to the regulator reads differently once it is in the press.
+- **Do not ask people in China to measure, photograph or obtain documents.** Contacts there may bear the risk.
+- Contact routes are in the [prior-work note](PRIOR_WORK.md).
