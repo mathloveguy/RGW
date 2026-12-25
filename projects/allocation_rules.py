@@ -434,4 +434,82 @@ print(f"  by listed capacity instead: share {100 * cap_lo:.0f}-{100 * cap_hi:.0f
       f"{1 - cap_hi:.2f}-{1 - cap_lo:.2f}")
 
 
+# Can a rule balance exactly and still pay every plant the full price? Share each plant's emissions out in
+# full among the OTHER plants: N_j = -E_j + sum_{i != j} (F_ji / q_i) E_i, F >= 0, zero diagonal, column
+# sums q. Then positions sum to zero and rho_j = 1. Zero positions at equal intensity need row sums q too,
+# which is possible with F >= 0 if and only if no plant makes more than half the output.
+def opposite_arcs(q):
+    """F_ji = length of arc i lying opposite arc j when outputs are laid around a circle of length sum(q)."""
+    Q, n = sum(q), len(q)
+    edge = [0.0]
+    for x in q:
+        edge.append(edge[-1] + x)
+
+    def overlap(a0, a1, b0, b1):
+        return max(0.0, min(a1, b1) - max(a0, b0))
+
+    F = [[0.0] * n for _ in range(n)]
+    for i in range(n):
+        lo, hi = edge[i] + Q / 2, edge[i + 1] + Q / 2          # arc i moved half-way round
+        for j in range(n):
+            F[j][i] = sum(overlap(lo - k * Q, hi - k * Q, edge[j], edge[j + 1]) for k in (0, 1))
+    return F
+
+
+def positions_shared(E, q, F):
+    return [-E[j] + sum(F[j][i] / q[i] * E[i] for i in range(len(q)) if i != j) for j in range(len(q))]
+
+
+random.seed(12)
+worst = 0.0
+for _ in range(200):
+    n = random.randint(3, 12)
+    q = [random.uniform(1, 10) for _ in range(n)]
+    while max(q) > sum(q) / 2:
+        q[q.index(max(q))] *= 0.9
+    F = opposite_arcs(q)
+    worst = max(worst, max(abs(F[j][j]) for j in range(n)),
+                max(abs(sum(F[j][i] for j in range(n)) - q[i]) for i in range(n)),
+                max(abs(sum(F[j][i] for i in range(n)) - q[j]) for j in range(n)))
+    E = [qi * random.uniform(0.2, 3.0) for qi in q]
+    N = positions_shared(E, q, F)
+    j, h = random.randrange(n), 1e-6
+    up = list(E)
+    up[j] += h
+    worst = max(worst, abs(sum(N)) / sum(E), abs((N[j] - positions_shared(up, q, F)[j]) / h - 1),
+                max(abs(x) for x in positions_shared([1.7 * qi for qi in q], q, F)))
+assert worst < 1e-6
+print(f"  balanced rule with the full reward, no plant above half the output: largest error {worst:.1e}")
+
+# Edge cases: two equal plants, a share of exactly one half (first, last or in the middle).
+for q in ([5, 5], [5, 2, 3], [2, 3, 5], [1, 5, 4], [3, 3, 3]):
+    F = opposite_arcs(q)
+    assert all(F[j][j] == 0 and abs(sum(F[j]) - q[j]) < 1e-9 and abs(sum(row[j] for row in F) - q[j]) < 1e-9
+               for j in range(len(q)))
+# Negative weights escape the bound: a plant with 60% of output, all positions zero at equal intensity.
+q, F = [6, 2, 2], [[0, 3, 3], [3, 0, -1], [3, -1, 0]]
+assert max(abs(x) for x in positions_shared(q, q, F)) < 1e-12
+E = [1, 5, 9]
+N = positions_shared(E, q, F)
+assert abs(sum(N)) < 1e-12 and N[1] + E[1] < 0                          # balanced, but plant 2's allocation is negative
+print("  edge cases hold; with negative allocations allowed, a plant at 60% can have a zero position")
+
+# Sharing by output instead, F_ji = q_j q_i / (Q - q_i): balanced and rho = 1, but at equal intensity
+# plant j's position per tonne it emits is sum_{i != j} s_i / (1 - s_i) - 1, lower for larger plants.
+s = [0.52, 0.18] + [0.03] * 10
+q = [100 * x for x in s]
+F = [[0.0 if i == j else q[j] * q[i] / (sum(q) - q[i]) for i in range(len(q))] for j in range(len(q))]
+N = positions_shared(q, q, F)                                          # equal intensity of 1
+bias = [sum(x / (1 - x) for k, x in enumerate(s) if k != j) - 1 for j in range(len(s))]
+assert abs(sum(N)) < 1e-9 and all(abs(N[j] / q[j] - bias[j]) < 1e-12 for j in range(len(q)))
+print(f"  sharing by output, one plant at 52%: its position at equal intensity {bias[0]:+.2f} of its emissions")
+lo = [(2 * x - 1) / x for x in (cq / 2650, cq / 2570)]
+print(f"  least shortfall of a plant above half, (2s - 1)/s of its emissions: {100 * lo[0]:.0f}-{100 * lo[1]:.0f}%")
+rest = [(1 - cq / T - dz / T, dz / T) for T in (2570, 2650)]
+ends = [f(r, h) for r, h in rest for f in (lambda r, h: h / (1 - h) + r - 1, lambda r, h: h / (1 - h) + r / (1 - r) - 1)]
+print(f"  sharing by output, 2025 shares: largest plant short by {-100 * max(ends):.0f}-{-100 * min(ends):.0f}% "
+      "of its emissions at equal intensity (split of the smaller plants unknown)")
+assert 0.05 < lo[0] < lo[1] < 0.12 and -0.50 < min(ends) and max(ends) < -0.33
+
+
 print("\nall checks passed")

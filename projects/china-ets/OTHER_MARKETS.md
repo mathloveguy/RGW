@@ -30,7 +30,7 @@ Ranked by covered emissions times share returned, then lowered where the cap is 
 | 3 | China local caps together | 560 x about 1.0 | 560 if every cap bound | Far less in fact. Chongqing (161 Mt, absolute cap) and Guangdong (120 Mt) first |
 | 4 | Vietnam | 268 x unknown | unknown | The allocation decision was not read |
 
-China's product is the largest, but it assumes every cap binds, so it ranks third. **The most useful next step** is Japan's guideline and manual read at source: confirm the 50%, the threshold, which sectors qualify, and whether the top-up repeats yearly. If so, a firm over the threshold would see about half the allowance price on a cut.
+China's product is the largest, but it assumes every cap binds, so it ranks third. **The most useful next step** is Japan's guideline and manual read at source: confirm the 50%, the threshold, which sectors qualify, and whether the top-up repeats yearly. If so, a firm over the threshold would see about half the allowance price on a cut. **Tried on 25 December and blocked:** the ministry's site is outside this cloud session's network. The documents to read are the [implementation guideline](https://www.meti.go.jp/policy/energy_environment/global_warming/jisshishishin.pdf) and the [notification and allocation manual](https://www.meti.go.jp/policy/energy_environment/global_warming/ets_todokede.wariate.pdf), both linked from the ministry's [overview page](https://www.meti.go.jp/policy/energy_environment/global_warming/ets.html) [S]. A search summary of council papers of December 2024 and August 2025 confirms the two top-ups in outline but not the 50% or the threshold [S].
 
 ## A second, delayed clawback in China's local markets
 
