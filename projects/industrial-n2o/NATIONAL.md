@@ -40,7 +40,7 @@ From 2020: China's UN report, Huafon's reports.
 
 **China's inventory gives 457 kt for 2021, with 10–19% kept out.** Our 2024 release is higher in A and B, lower in C.
 
-**One company's own total fits A and B for its plant.** Hualu's 2025 direct emissions exceed what its coal can explain by 24–30 Mt CO₂e, against 28–32 for its adipic N₂O with nothing destroyed ([working](DEZHOU.md#what-the-companys-own-totals-imply)).
+**One company's own total can fit A and B for its plant, but does not establish them.** After coal, Hualu's 2025 direct emissions leave 26–32 Mt CO₂e if its reported energy total includes feedstock coal, and 5–14 if that total is fuel only. Its adipic N₂O with nothing destroyed would be 28–32 at 265 and 33–38 at 310 ([working](DEZHOU.md#what-the-companys-own-totals-imply), [second check](PRODUCER_REPORTS_VERIFY.md)).
 
 **A satellite preprint is close to our Hualu arithmetic.** [Its abstract](https://doi.org/10.2139/ssrn.7605304) reports a mean of 13.6 t an hour (uncertainty 14–23%) over six passes at an unnamed Dezhou facility. Hualu's assumed formation less recovery, with nothing destroyed, is 12.3–13.9 over a full year. It names no operator, and six passes are not a yearly mean.
 

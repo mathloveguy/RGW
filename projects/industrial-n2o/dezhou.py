@@ -39,6 +39,32 @@ def main():
                                        (17.7 + 35.9) * HOURS, (DESIGN + 1_500_000) * RATES[1])])
 
 
+# Carbon leaving in three large products (Mt CO2 equivalent): 2025 capacity x utilization x carbon fraction.
+PRODUCTS = (3.07 * 1.1090 * 12 / 60      # urea
+            + 1.50 * 1.0056 * 24 / 60    # acetic acid
+            + 0.48 * 0.4196 * 36 / 73    # DMF
+            ) * 44 / 12
+CARBON = (0.50, 0.75)  # range for raw coal
+# Purchased power and steam in tce: 0.1229 kgce/kWh; 29.3076 GJ/tce.
+BOUGHT = (3_474_646_944 * 0.1229e-3 + 3_119_283 / 29.3076) / 1e6  # Mtce
+FUEL_SHARE = 1 / 3  # assumed share of fuel coal in all coal, if additional to raw coal
+
+
+def carbon_cases():
+    """2025 only: CO2 from coal under different readings, and Scope 1 minus it."""
+    s1, tce, coal = DIRECT / 1e6, 9.42617222, 9.1618
+    raw = [coal * c * 44 / 12 for c in CARBON]
+    cases = {"no carbon in products": (coal * RAW, tce * TCE),
+             "less three products": (raw[0] - PRODUCTS, max(raw[1], tce * TCE) - PRODUCTS),
+             "fuel coal extra, one third": tuple(r / (1 - FUEL_SHARE) - PRODUCTS for r in raw),
+             "energy total is fuel only": tuple(r + (tce - BOUGHT) * TCE - PRODUCTS for r in raw)}
+    print(f"\nCarbon in urea, acetic acid and DMF {PRODUCTS:.2f} Mt CO2; bought power and steam {BOUGHT:.2f} Mtce")
+    for name, (lo, hi) in cases.items():
+        print(f"{name}: CO2 {lo:.1f}-{hi:.1f}; remainder {s1 - hi:.1f}-{s1 - lo:.1f}")
+    print("Nitric acid N2O per 200 kt acid at an assumed 5-12 kg/t, Mt:",
+          f"{200e3 * 5 * EXAMPLE / 1e9:.1f}-{200e3 * 12 * GUIDE / 1e9:.1f}")
+
+
 # Company totals. [S] = read only in search results of reposted reports.
 TCE = 0.0293076 * 94.6  # t CO2 per tce if all energy were bituminous coal (IPCC 94.6 kg/GJ)
 RAW = 0.60 * 44 / 12  # t CO2 per t raw coal: assumed 60% carbon, all oxidized
@@ -62,13 +88,39 @@ def company():
         print(y, f"acid {acid / 1e3:.1f} kt | Scope 1 {s1:.2f} | CO2 {co2[0]:.1f}-{co2[1]:.1f} |"
               f" remainder {rest[0]:.1f}-{rest[1]:.1f} | N2O at 265 {gas[0][0]:.1f}-{gas[0][1]:.1f},"
               f" at 310 {gas[1][0]:.1f}-{gas[1][1]:.1f} | coal needed for Scope 1 {s1 / RAW:.1f} Mt,"
-              f" {s1 / RAW / coal:.1f} times use | coal counted twice {2 * co2[1]:.1f}")
+              f" {s1 / RAW / coal:.1f} times use | raw coal at 75% plus energy {coal * max(CARBON) * 44 / 12 + co2[1]:.1f}")
     a, b = out[2024], out[2025]
     extra = [(b[0] - a[0]) * f * EXAMPLE / 1e6 for f in FORMED]
     print(f"2024-25: acid +{(b[0] - a[0]) / 1e3:.0f} kt; Scope 1 {b[1] - a[1]:+.1f};"
           f" added N2O at 265 {extra[0]:.1f}-{extra[1]:.1f}, less all 2025 recovery"
           f" {extra[0] - RECOVERY_EQ / 1e6:.1f}-{extra[1] - RECOVERY_EQ / 1e6:.1f};"
           f" CO2 change {b[2][1] - a[2][1]:+.1f} to {b[2][0] - a[2][0]:+.1f}")
+
+
+def energy_split():
+    """Session lead's cross-check, 2025: what the energy total says about coal outside the raw-coal line."""
+    tce, coal, s1 = 9.42617222, 9.1618, DIRECT / 1e6
+    power = [3_474_646_944 * k / 1e9 for k in (0.1229, 0.30)]  # Mtce at calorific value, then about the equivalent value
+    steam = 3_119_283 / 29.3076 / 1e6
+    lo, hi = tce - steam - power[1], tce - steam - power[0]    # coal energy inside the total
+    print(f"\nEnergy total less bought power ({power[0]:.2f}-{power[1]:.2f}) and steam ({steam:.2f}):"
+          f" {lo:.2f}-{hi:.2f} Mtce of coal")
+    print(f"  the listed raw coal alone would need {lo / coal * 29.3076:.1f}-{hi / coal * 29.3076:.1f} GJ/t;"
+          f" at 22-25 GJ/t it supplies {coal * 22 / 29.3076:.2f}-{coal * 25 / 29.3076:.2f} Mtce,"
+          f" leaving {lo - coal * 25 / 29.3076:.2f}-{hi - coal * 22 / 29.3076:.2f} of other coal")
+    gross = lo * TCE, hi * TCE
+    rest = s1 - gross[1], s1 - gross[0]
+    net = rest[0] + PRODUCTS, rest[1] + PRODUCTS
+    print(f"  total includes feedstock: coal CO2 at most {gross[0]:.1f}-{gross[1]:.1f}; remainder at least"
+          f" {rest[0]:.1f}-{rest[1]:.1f}; after carbon in three products {net[0]:.1f}-{net[1]:.1f}")
+    for g in (EXAMPLE, GUIDE):
+        gas = [(PROXY * f - RECOVERY) * g / 1e6 for f in FORMED]
+        print(f"    untreated N2O after recovery at {g}: {gas[0]:.1f}-{gas[1]:.1f}; remainder is"
+              f" {100 * rest[0] / gas[1]:.0f}-{100 * net[1] / gas[0]:.0f}% of it")
+    print(f"  total is fuel only: {lo * 29.3076 / 25:.1f}-{hi * 29.3076 / 21:.1f} Mt of fuel coal at 21-25 GJ/t,"
+          f" {lo * 29.3076 / 25 / coal:.1f}-{hi * 29.3076 / 21 / coal:.1f} times the raw coal")
+    for y, (acid, total, s1y, e, c, rec) in YEARS.items():
+        print(f"  {y}: energy total per tonne of raw coal {e / c * 29.3076:.1f} GJ/t before taking out power and steam")
 
 
 def others():
@@ -91,4 +143,6 @@ def others():
 if __name__ == "__main__":
     main()
     company()
+    carbon_cases()
+    energy_split()
     others()

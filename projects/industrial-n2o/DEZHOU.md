@@ -26,25 +26,31 @@ The ESG example equates recovery to 5.4407 million tonnes CO₂e, implying about
 
 ## What the company's own totals imply
 
-**Hualu's reported direct emissions are consistent with a total that counts most of its adipic N₂O as released.** In 2025, coal explains at most 26 of 50.3 million tonnes; the other 24–30 roughly matches untreated N₂O after recovery (28–32 at 265).
+**Hualu's reported direct emissions are consistent with counting most of its adipic N₂O as released, but do not establish it.**
 
-| Mt CO₂e | Acid, kt | Scope 1 | CO₂ from coal | Remainder | N₂O at 265 | At 310 |
-|---|---:|---:|---:|---:|---:|---:|
-| 2023 [S] | 363 | 47.7* | 12–18 | 30–36 | 26–29 | 30–34 |
-| 2024 [S] | 276 | 44.8* | 19–27 | 18–26 | 20–22 | 23–26 |
-| 2025 | 474 | 50.3 | 20–26 | 24–30 | 28–32 | 33–38 |
+In 2025, Scope 1 is 50.3 million tonnes CO₂e. Raw coal used (原料煤) is 9.16 million tonnes (annual report p. 27); energy use (能源消耗总量) is 9.43 million tonnes of coal equivalent (ESG p. 39). Neither report says whether fuel coal is in either figure.
 
-[S] means read only in search results ([2023](http://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600426&id=10301610), [2024](https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600426&id=10821393)). *Reported totals of 49.5 and 46.5 at the 2025 Scope 1 share; the 2023 figure may cover Dezhou only. N₂O is 270–300 kg a tonne, less recovery in 2025 only.
+| Reading of the coal data | CO₂ from coal, Mt | Remainder of Scope 1, Mt |
+|---|---:|---:|
+| All coal counted, no carbon leaves in products | 20–26 | 24–30 |
+| Same, less carbon in urea, acetic acid and DMF | 12–21 | 29–39 |
+| Fuel coal extra, a third of all coal (assumed) | 20–33 | 18–30 |
+| Energy total is fuel only, raw coal extra | 36–45 | 5–14 |
 
-**Low CO₂:** raw coal used (原料煤, 9.16 million tonnes, annual report p. 27), assumed 60% carbon, fully burned. **High:** all energy use (能源消耗总量, 9.43 million tonnes of coal equivalent, ESG p. 39) as coal. Coal alone would need 2.5 times reported use.
+Raw coal is taken as 50–75% carbon (60% in the first row); the energy total is priced as bituminous coal. Untreated adipic N₂O after recovery would be 28–32 at 265 and 33–38 at 310, the guide's factor (270–300 kg a tonne). Nitric acid N₂O could fill some (0.3–0.7 per 200,000 tonnes of acid); no output is reported.
 
-- **N₂O counted mostly as released:** best fit. The report names N₂O as a main gas (p. 29).
-- **N₂O left out:** hard to reconcile with coal use.
-- **Cannot tell:** true of the exact share. We found no split by gas or site, and no nitric acid output.
+The second row fits N₂O counted mostly as released; it assumes the energy total includes feedstock (unconfirmed). The last would fit much treatment credited, or N₂O partly left out. The report names N₂O as a main gas (p. 29).
 
-**The yearly change fits less well.** Acid output rose 198 kt in 2025, after a 200 kt line [started in December 2024](http://static.cninfo.com.cn/finalpage/2024-12-12/1221996713.PDF). Untreated, that adds 14–16 million tonnes, or 9–10 if all recovery was new. Scope 1 rose about 5.5. Earlier recovery, lower formation or a changed warming factor could explain it.
+**A cross-check narrows the rows to two cases (added by the session's lead; no second check).** The ESG report names coal, power and steam as the main energy types and gives bought power (3.47 billion kWh) and steam (3.12 million GJ). Taking them out leaves 8.3–8.9 million tonnes of coal equivalent. The listed raw coal holds only 6.9–7.8 at ordinary heat values, so some coal is bought outside that line, and the energy total measures the coal better than the raw-coal line does.
 
-**Strongest innocent explanations:** the inventory may apply default factors without crediting treatment; it is unverified (p. 29). Or coal was counted twice, as fuel and feedstock: that gives 52 in 2025, but at most 37 in 2023. Company totals do not show venting.
+- **If the total includes feedstock coal,** coal CO₂ is at most 23–25 and the remainder at least 26–27, or 31–32 after carbon in the three products. That is 68–97% of the adipic N₂O the guide would count with nothing destroyed (at 310).
+- **If the total is fuel only,** the boilers burn 10–12 million tonnes of coal on top of the 9.16 gasified, and the remainder is 5–14. The annual report's table of main energy bought lists steam alone.
+
+China's standard for comprehensive energy use counts energy used as raw material, as far as we recall; we did not reopen it. One question to the company would settle this: does 能源消耗总量 include feedstock coal?
+
+**The yearly change fits less well.** On search-only figures [S] ([2023](http://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600426&id=10301610), [2024](https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600426&id=10821393)), acid output rose 198,000 tonnes in 2025, after a 200,000-tonne line [started in December 2024](http://static.cninfo.com.cn/finalpage/2024-12-12/1221996713.PDF). Untreated, that adds 14–16 million tonnes, or 9–10 if all recovery was new. Scope 1, inferred from totals at the 2025 share, rose about 5.5. (2024 output assumes utilisation of year-end capacity.)
+
+**Innocent explanations:** the inventory may apply defaults without crediting treatment; it is unverified (p. 29). Or neither coal figure may hold all the coal. In 2023 [S], even both added give at most 33 against about 48, but the boundary is unclear. Totals do not show venting.
 
 ## Why an overpass cannot settle the annual total
 
