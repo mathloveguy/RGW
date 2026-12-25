@@ -19,13 +19,13 @@ GWP = {"HCFC-22": 1960, "CCl4": 2200, "HCFC-142b": 2300, "CFC-113": 6520,
 # Not in the EU annex: Scientific Assessment of Ozone Depletion 2022, Annex Table A-5 (printed pp. 448-449)
 GWP_MINOR = {"CFC-112a": 3550, "CFC-113a": 3930, "CFC-114a": 7410}
 
-# 2026 TEAP Progress Report, vol. 1, Table 5.1 (printed p. 54): feedstock use in 2024, tonnes
+# 2026 TEAP Progress Report, vol. 1, Table 5.1 (printed p. 55): feedstock use in 2024, tonnes
 FEEDSTOCK_2024 = {"HCFC-22": 990_395, "CCl4": 343_035, "HCFC-142b": 314_881, "total ODS": 1_947_949,
                   "methyl chloroform": 46_667}
 # The one gas with no old equipment holding it, so that the air shows feedstock losses alone
 # (2022 assessment, Box 7-2, printed p. 400). Emissions in 2024: 2026 summary, printed p. 29.
 METHYL_CHLOROFORM_EMITTED_2024 = (1_600, 700)        # t, plus or minus
-# 2024 TEAP Progress Report, vol. 1, Table 5-9 (printed p. 62): share of production emitted
+# 2024 TEAP Progress Report, vol. 1, Table 5-9 (printed p. 63): share of production emitted
 FACTOR = {"low": 0.015, "most likely": 0.036, "high": 0.061}
 # Scientific Assessment of Ozone Depletion 2026, Executive Summary (printed pp. 28-29)
 CCL4_RATE = 0.043            # "about 4.3%" for processes related to feedstock uses
