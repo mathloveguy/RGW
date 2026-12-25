@@ -14,7 +14,7 @@ China's [first transparency report](https://unfccc.int/sites/default/files/resou
 | Caprolactam | 0.5 (0.2) | 8.4 (3.5) | 9.4 (4.0) | 9.0 | IPCC 2006 default for all output |
 | Adipic acid, for scale | 15.8 (0.2) | 99.8 (1.6) | 121.1 (1.9) | 242 | Surveyed factors |
 
-We assume nitric output means 100% acid; the report does not say.
+We assume nitric output means 100% acid; the report does not say. The UN's [expert review](https://unfccc.int/sites/default/files/resource/terr2024_CHN_a01.pdf) (7 October 2026, finding 4.I.2, p. 8) found no detail on the data or processes behind the nitric acid factors. China told it that the low-pressure process is gone, that the dual-pressure process is now the main one, and that all producers are in the reporting system. Abatement is not mentioned.
 
 **Recent output** [S]: nitric acid [13.5–15.5 Mt in 2024](https://finance.sina.com.cn/jjxw/2025-05-30/doc-ineyihxm7915468.shtml) (nitrogen fertiliser association: 15.48; 95% of capacity is dual-pressure). Caprolactam [6.54 Mt in 2024 and about 6.85 in 2025](https://www.sohu.com/a/975441169_639898).
 
