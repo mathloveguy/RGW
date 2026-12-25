@@ -63,6 +63,8 @@ Even with no treatment, remote cleaning gives a third to a half of the study's f
 
 The IPCC's 2019 Refinement sets 95% removal for NF₃ (search; its tables could not be opened). The US has proposed ending its reporting programme (search).
 
+**The state already has NF₃ in its air network.** Since 27 January 2026 the weather agency's network lists the Jeju Gosan station (Kyungpook National University) as an entrusted station for HFCs, PFCs and NF₃ ([agency notice 2026-5, table](https://www.law.go.kr/LSW/flDownload.do?flSeq=164239585), read in the original). Nothing we found requires those measurements to be compared with the inventory ([draft comment point](../KOREA_WINDOWS.md)).
+
 ## Size
 
 **Korean emissions today could be anywhere from about 1.4 to 12 Mt CO₂e a year.** The low end assumes 60% of the two companies' 2025 total is Korean. The high end is the 2021 air estimate plus its error. We found no Korean air estimate after 2021. That study found growth from 0.38 to 0.65 thousand tonnes in 2015–2021. SK hynix's figure rose 15% from 2023 to 2025 and Samsung's 24% in 2025.
