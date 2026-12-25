@@ -20,7 +20,11 @@ GWP = {"HCFC-22": 1960, "CCl4": 2200, "HCFC-142b": 2300, "CFC-113": 6520,
 GWP_MINOR = {"CFC-112a": 3550, "CFC-113a": 3930, "CFC-114a": 7410}
 
 # 2026 TEAP Progress Report, vol. 1, Table 5.1 (printed p. 54): feedstock use in 2024, tonnes
-FEEDSTOCK_2024 = {"HCFC-22": 990_395, "CCl4": 343_035, "HCFC-142b": 314_881, "total ODS": 1_947_949}
+FEEDSTOCK_2024 = {"HCFC-22": 990_395, "CCl4": 343_035, "HCFC-142b": 314_881, "total ODS": 1_947_949,
+                  "methyl chloroform": 46_667}
+# The one gas with no old equipment holding it, so that the air shows feedstock losses alone
+# (2022 assessment, Box 7-2, printed p. 400). Emissions in 2024: 2026 summary, printed p. 29.
+METHYL_CHLOROFORM_EMITTED_2024 = (1_600, 700)        # t, plus or minus
 # 2024 TEAP Progress Report, vol. 1, Table 5-9 (printed p. 62): share of production emitted
 FACTOR = {"low": 0.015, "most likely": 0.036, "high": 0.061}
 # Scientific Assessment of Ozone Depletion 2026, Executive Summary (printed pp. 28-29)
@@ -46,7 +50,11 @@ def arithmetic():
     print("   +-14,000 t is +-             ", mt(14_000 * GWP["CCl4"]))
     print("   4.3% of feedstock use:       ", mt(FEEDSTOCK_2024["CCl4"] * CCL4_RATE * GWP["CCl4"]),
           f"= {FEEDSTOCK_2024['CCl4'] * CCL4_RATE:,.0f} t")
-    print("HCFC-142b, if the general 3.6% applied (our assumption, not the panel's):")
+    e, pm = METHYL_CHLOROFORM_EMITTED_2024
+    made = FEEDSTOCK_2024["methyl chloroform"]
+    print(f"Methyl chloroform, the tracer: {e:,} +- {pm} t emitted over {made:,} t made for feedstock = "
+          f"{100 * e / made:.1f}% ({100 * (e - pm) / made:.1f}-{100 * (e + pm) / made:.1f}%)")
+    print("HCFC-142b at the general 3.6% (the 2022 assessment applied 2-4% to it):")
     print("  ", mt(FEEDSTOCK_2024["HCFC-142b"] * FACTOR["most likely"] * GWP["HCFC-142b"]))
     rest = MINOR_CFCS_2024 - CFC115_2024 - CFC13_2024
     known = CFC115_2024 * GWP["CFC-115"] + CFC13_2024 * GWP["CFC-13"]
