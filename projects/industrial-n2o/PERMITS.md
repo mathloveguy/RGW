@@ -17,7 +17,7 @@ We compared public discharge permits and January–September 2026 quarterly repo
 | Shenma Nylon Technology | 125–180 [S] | Absorber outlet: DA013 | Ran | – |
 | Hualu Hengsheng | 527 | Three oxidation outlets: DA071, DA094, DA214 | All ran | 20,530 t of N₂O [recovered in 2025](DEZHOU.md); N₂O plumes at Dezhou in [two satellite preprints](SATELLITE.md); neither names an operator, and the match to this plant is ours |
 | Hengli, Dalian | 300 [S] | Dryers; two incinerators, no link stated | Nitric acid unit and incinerators ran; dryers zero | Use of the adipic line is inferred; its output was not found |
-| Zhonghao | 150 [S]–203 | Destruction: DA046 | DA046 has no row; nitric acid unit ran | Credit project |
+| Zhonghao | 150–203 | Destruction: DA046 | DA046 has no row; nitric acid unit ran | Credit project; the parent's 2025 report gives 150 at full use and lists the N₂O treatment project as still under construction at year-end |
 | Haoyuan, line 1 | 160 | Nitrous-gas tail outlet DA170, no treatment named | Ran | Credit project |
 | Haoyuan, second line | 0–160 [S] | Second dryer | Dryer zero since April | – |
 | Taiyuan | 140 [S] | Destruction: DA053 | Small NOx each quarter; dryers ran | N₂O plumes at Taiyuan in a [satellite preprint](SATELLITE.md); the match to this plant is ours |
@@ -78,7 +78,7 @@ China [reported](HUAFENG.md#what-chinas-national-inventory-implies-for-2021) 121
 ## How it was checked
 
 - **Read in the original, 25 December 2026:** outlet lists of 14 permits, fetched twice and identical for these names; Huafeng's come from the [earlier check](TREATMENT_VERIFY.md). All 258 quarterly figures for those plants match the saved reports. We used 18 page images for Shenma and Hualu, mostly by machine reading, and the two Haili diagrams.
-- **Capacity from originals:** Huafeng and Hualu filings; Shenma's [2024 annual report](https://static.cninfo.com.cn/finalpage/2025-03-26/1222895769.PDF) (290); project reports for [Shenma](https://thereserve2.apx.com/mymodule/reg/prjView.asp?id1=2059) (162), [Zhonghao](https://thereserve2.apx.com/mymodule/reg/prjView.asp?id1=2050) (203) and [Haoyuan](https://thereserve2.apx.com/mymodule/reg/prjView.asp?id1=2062) (160). The Shenma and Zhonghao figures are peaks from past output.
+- **Capacity from originals:** Huafeng and Hualu filings; Shenma's [2024 annual report](https://static.cninfo.com.cn/finalpage/2025-03-26/1222895769.PDF) (290); project reports for [Shenma](https://thereserve2.apx.com/mymodule/reg/prjView.asp?id1=2059) (162), [Zhonghao](https://thereserve2.apx.com/mymodule/reg/prjView.asp?id1=2050) (203) and [Haoyuan](https://thereserve2.apx.com/mymodule/reg/prjView.asp?id1=2062) (160). The Shenma and Zhonghao figures are peaks from past output. Zhonghao's 150 is in its parent's [2025 annual report](https://static.cninfo.com.cn/finalpage/2026-03-31/1225053335.PDF) (capacity table; 100% use).
 - **Calculated:** Shenma lines 1–2 (290 − 162), sums, and the 2021 share.
 - **Search results only:** everything marked [S]. The UN project pages could not be opened.
 - **Unknown:** where reactor gas goes at Hualu, Hengli and Shenma lines 1–2. The pages read held no table linking it to a treatment unit; most pages were not read.

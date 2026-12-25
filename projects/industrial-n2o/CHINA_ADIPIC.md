@@ -16,6 +16,8 @@ On 15 December 2026 the Climate Action Reserve issued its first credits in China
 
 Without treatment, the plants would release 220–291 kg per tonne.
 
+**One parent's books still show the unit as unfinished.** Zhonghao's parent lists the "adipic acid unit N₂O treatment project" as under construction at the end of 2025: 98.5 million yuan spent of a 116.4 million budget, 84.6% ([2025 annual report](https://static.cninfo.com.cn/finalpage/2026-03-31/1225053335.PDF), construction in progress, read in the original). The project's reports record destruction from 5 January 2025. We did not find what remained to be built; a unit can run before its accounts are closed.
+
 **3. The rule barely rewards fixing this.** A day below 90% earns no credits, and nothing is deducted. At Zhonghao, an average day without treatment would release about 36,000 tonnes of CO₂-equivalent and cost the project about 1,950 credits. Over the period, the uncounted days at the three plants may have released 0.8–1.7 million tonnes in total. The reports do not state the amount.
 
 ## Why this matters now

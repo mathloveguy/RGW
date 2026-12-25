@@ -30,6 +30,11 @@ INFL = 4.00 / 2.61                          # Oct 2010 to June 2026 US dollars, 
 H = "Huafeng unit, capital only"
 show(H, UNIT_CNY, 0, UNIT_N2O)
 show("Same, 10,000 t destroyed (2020)", UNIT_CNY, 0, 10_000)
+# Zhonghao: budget 116,427,100 yuan for the N2O treatment project of a 150 kt plant (parent's annual report 2025,
+# construction in progress); 95.4% destroyed on counted days (china_adipic.csv); formation 270-300 kg/t
+ZH = [(116_427_100 * crf(*k)) / (150_000 * form * .954) / G for k, form in (((.08, 20), .300), ((.12, 10), .270))]
+print("%-34s capital only: %.2f-%.2f CNY/t CO2e" % ("Zhonghao unit, budget", *ZH))
+assert 0.95 < ZH[0] < 1.05 and 1.9 < ZH[1] < 2.05
 # 150 kt model plant (SEI 2010, as printed by NRDC p. 22; the Reserve's p. 9 gives $10.6-17.25 m and $1.33-2.0 m)
 SEI = lambda cap, om, eff, k: (cap * k * 1e6 * USD, om * k * 1e6 * USD, 150_000 * f * eff)
 # EPA 2019, pp. 5-33/34: $156 per t of capacity, $38 per t of output, 73,000 t at 80% use, 96% destroyed

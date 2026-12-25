@@ -21,6 +21,7 @@ A year's capital charge is 10.2% (8%, 20 years) to 17.7% (12%, 10 years) of the 
 |---|---|---:|---:|
 | Huafeng unit, **capital only** [S] | "Over" 30 million yuan; 46,200 t of N₂O a year | – | 0.24–0.42 |
 | Same, plus running cost from the next row | | 1.1–1.3 | 1.6–1.8 |
+| Zhonghao unit, **capital only** ([parent's 2025 annual report](https://static.cninfo.com.cn/finalpage/2026-03-31/1225053335.PDF), construction in progress) | Budget 116.4 million yuan; 150,000 t plant; 270–300 kg formed, 95.4% destroyed | – | 1.0–2.0 |
 | One system, 150,000 t plant ([NRDC](https://www.nrdc.org/sites/default/files/2026-07/Industrial_Abating_N2O_Emissions_R_26-06-A_03_locked.pdf), p. 22, from SEI 2010) | $11.12 million; $1.39 million a year | 1.6–2.2 | 2.5–3.3 |
 | Two systems, same plant | $29.19 million; $3.49 million a year | 4.2–5.6 | 6.4–8.5 |
 | [EPA model plant](https://www.epa.gov/sites/default/files/2019-09/documents/nonco2_methodology_report.pdf), pp. 5-33 to 5-34 | $11.4 million; $2.2 million a year; 58,400 t of acid; 96% | 5.7–7.2 | 8.8–11.0 |
