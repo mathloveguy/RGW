@@ -35,18 +35,18 @@ In 2025, Scope 1 is 50.3 million tonnes CO₂e. Raw coal used (原料煤) is 9.1
 | All coal counted, no carbon leaves in products | 20–26 | 24–30 |
 | Same, less carbon in urea, acetic acid and DMF | 12–21 | 29–39 |
 | Fuel coal extra, a third of all coal (assumed) | 20–33 | 18–30 |
-| Energy total is fuel only, raw coal extra | 36–45 | 5–14 |
+| Energy total is fuel only, raw coal extra | 35–45 | 5–16 |
 
 Raw coal is taken as 50–75% carbon (60% in the first row); the energy total is priced as bituminous coal. Untreated adipic N₂O after recovery would be 28–32 at 265 and 33–38 at 310, the guide's factor (270–300 kg a tonne). Nitric acid N₂O could fill some (0.3–0.7 per 200,000 tonnes of acid); no output is reported.
 
 The second row fits N₂O counted mostly as released; it assumes the energy total includes feedstock (unconfirmed). The last would fit much treatment credited, or N₂O partly left out. The report names N₂O as a main gas (p. 29).
 
-**A cross-check narrows the rows to two cases (added by the session's lead; no second check).** The ESG report names coal, power and steam as the main energy types and gives bought power (3.47 billion kWh) and steam (3.12 million GJ). Taking them out leaves 8.3–8.9 million tonnes of coal equivalent. The listed raw coal holds only 6.9–7.8 at ordinary heat values, so some coal is bought outside that line, and the energy total measures the coal better than the raw-coal line does.
+**A cross-check gives two clean readings (added by the session's lead).** A [second AI check](LEAD_SECTIONS_VERIFY.md) confirmed the factors and the energy arithmetic, but withdrew the inference that some coal must be bought outside the raw-coal line, and corrected two statements below. The ESG report names coal, power and steam as the main energy types and gives bought power (3.47 billion kWh) and steam (3.12 million GJ). Taking them out leaves 8.3–8.9 million tonnes of coal equivalent. The listed raw coal holds 6.9–7.8 at 22–25 GJ a tonne, and would hold all of it at 26.5–28.4, which high-grade coal can reach. So the gap does not show other coal. The total might also count materials such as benzene (0.68 million tonnes used; annual report), though the ESG report does not say so.
 
-- **If the total includes feedstock coal,** coal CO₂ is at most 23–25 and the remainder at least 26–27, or 31–32 after carbon in the three products. That is 68–97% of the adipic N₂O the guide would count with nothing destroyed (at 310).
-- **If the total is fuel only,** the boilers burn 10–12 million tonnes of coal on top of the 9.16 gasified, and the remainder is 5–14. The annual report's table of main energy bought lists steam alone.
+- **If the total includes all feedstock coal,** and subtracts no energy sold, coal CO₂ (priced as bituminous) is at most 23–25 and the remainder at least 26–27, or 31–32 if the carbon in the three products came from that coal. That is 68–97% of the adipic N₂O the guide would count after the reported recovery, with no other destruction (at 310).
+- **If the total is fuel only,** the boilers burn about 10–12 million tonnes of coal on top of the 9.16 gasified, and the remainder is 5–16. The annual report's table of main energy bought lists steam alone; it omits bought power too, so this says little.
 
-China's standard for comprehensive energy use counts energy used as raw material, as far as we recall; we did not reopen it. One question to the company would settle this: does 能源消耗总量 include feedstock coal?
+A total that counts only part of the feedstock would give neither bound. China's standard for comprehensive energy use counts energy used as raw material, as far as we recall; we did not reopen it. National energy-control targets have [excluded feedstock energy](https://www.ndrc.gov.cn/xxgk/zcfb/tz/202211/t20221101_1340642.html) since 2022 [S], so a company figure could too. One question to the company would settle this: does 能源消耗总量 include feedstock coal?
 
 **The yearly change fits less well.** On search-only figures [S] ([2023](http://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600426&id=10301610), [2024](https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600426&id=10821393)), acid output rose 198,000 tonnes in 2025, after a 200,000-tonne line [started in December 2024](http://static.cninfo.com.cn/finalpage/2024-12-12/1221996713.PDF). Untreated, that adds 14–16 million tonnes, or 9–10 if all recovery was new. Scope 1, inferred from totals at the 2025 share, rose about 5.5. (2024 output assumes utilisation of year-end capacity.)
 

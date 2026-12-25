@@ -47,6 +47,7 @@ PRODUCTS = (3.07 * 1.1090 * 12 / 60      # urea
 CARBON = (0.50, 0.75)  # range for raw coal
 # Purchased power and steam in tce: 0.1229 kgce/kWh; 29.3076 GJ/tce.
 BOUGHT = (3_474_646_944 * 0.1229e-3 + 3_119_283 / 29.3076) / 1e6  # Mtce
+BOUGHT_HIGH = (3_474_646_944 * 0.30e-3 + 3_119_283 / 29.3076) / 1e6  # Mtce, power at about its equivalent value
 FUEL_SHARE = 1 / 3  # assumed share of fuel coal in all coal, if additional to raw coal
 
 
@@ -57,7 +58,8 @@ def carbon_cases():
     cases = {"no carbon in products": (coal * RAW, tce * TCE),
              "less three products": (raw[0] - PRODUCTS, max(raw[1], tce * TCE) - PRODUCTS),
              "fuel coal extra, one third": tuple(r / (1 - FUEL_SHARE) - PRODUCTS for r in raw),
-             "energy total is fuel only": tuple(r + (tce - BOUGHT) * TCE - PRODUCTS for r in raw)}
+             "energy total is fuel only": (raw[0] + (tce - BOUGHT_HIGH) * TCE - PRODUCTS,
+                                           raw[1] + (tce - BOUGHT) * TCE - PRODUCTS)}
     print(f"\nCarbon in urea, acetic acid and DMF {PRODUCTS:.2f} Mt CO2; bought power and steam {BOUGHT:.2f} Mtce")
     for name, (lo, hi) in cases.items():
         print(f"{name}: CO2 {lo:.1f}-{hi:.1f}; remainder {s1 - hi:.1f}-{s1 - lo:.1f}")
@@ -119,6 +121,9 @@ def energy_split():
               f" {100 * rest[0] / gas[1]:.0f}-{100 * net[1] / gas[0]:.0f}% of it")
     print(f"  total is fuel only: {lo * 29.3076 / 25:.1f}-{hi * 29.3076 / 21:.1f} Mt of fuel coal at 21-25 GJ/t,"
           f" {lo * 29.3076 / 25 / coal:.1f}-{hi * 29.3076 / 21 / coal:.1f} times the raw coal")
+    raw = [coal * c * 44 / 12 for c in CARBON]
+    print(f"    remainder if fuel only, after carbon in three products:"
+          f" {s1 - raw[1] - gross[1] + PRODUCTS:.1f}-{s1 - raw[0] - gross[0] + PRODUCTS:.1f}")
     for y, (acid, total, s1y, e, c, rec) in YEARS.items():
         print(f"  {y}: energy total per tonne of raw coal {e / c * 29.3076:.1f} GJ/t before taking out power and steam")
 
