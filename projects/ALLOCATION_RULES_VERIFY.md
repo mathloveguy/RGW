@@ -53,3 +53,22 @@ All of this was **read only in search results**.
 - **Compared** with the notes on Chongqing, its routes, China's incentives, Korea and its check, and other markets. Legal texts were not reopened.
 - **Run:** `python3 -I allocation_rules.py`, all checks passed.
 - **Not reached:** the full Goulder paper (host not reachable) and any journal text.
+
+## Third pass: the sector-average section
+
+25 December 2026. A third AI session re-derived the section added after the second check, with its own numerical script.
+
+| Claim | Verdict | Reason |
+|---|---|---|
+| W ≤ c∫r\|g′\|dr | **CONFIRMED**, premises added | One curve n(r) for all plants, fixed output and balance value, g by benchmark allocation, continuous, zero at ends. Steps in n are fine |
+| "What a whole sector can be paid" | **WRONG** | With the balance value recomputed, the sector gains nothing; W averages plants acting alone |
+| Peak formula, 2c·g(1), 0.8c/σ | **CONFIRMED** | Optimum switches at the mode, also if skewed |
+| Only pass-or-fail reaches it | **OVERSTATED** | Needs a strictly single-peaked spread. A flat one gives c(2 − f)/f, matching the per-plant bound |
+| Table | One entry **WRONG** | 10%, coefficient 0.30: 0.20, not 0.21 |
+| "Could double" (5%) | **OVERSTATED** | 0.150 to 0.286 |
+| "No coefficient and no shape above 0.12" (20%) | **OVERSTATED** | Bell only: flat 0.09, Laplace 0.21. Plant-by-plant targets can pay 1 |
+| Under-reporting | **CONFIRMED**, near balance only | |
+| Own effect 1 − share | **CONFIRMED** for plants in an all-in-band sector | Exactly 1 − w·r̄, where r̄ is the owner's emission-weighted r |
+| Sector gains nothing | **CONFIRMED** | In net allowances, apart from rounding of the balance value |
+
+**Changed:** the section's text and the 0.21 entry; conditions on the own-effect sentence; checks for the flat and Laplace cases in the script. INCENTIVES.md was not edited.

@@ -31,6 +31,27 @@ The same step gives the general form: if a rule limits surplus to b(E) and short
 - With a limit of K tonnes instead (b = s = K), a cut of size D earns at most 2K/D per tonne. For K = 100,000 t and a cut of 80 Mt, that is 0.0025.
 - To pay λ per tonne on a cut of fraction f, a rule must let the plant's position swing, from shortfall to surplus, by λf of its starting emissions. **"A small surplus and shortfall for every plant, measured after the year" and "a real price on deep cuts" cannot both be had.** Costs then have to be contained some other way: a transfer fixed before the year, which leaves ρ = 1 (but leaves a plant that cuts deeply with a large surplus), the sector's total, or a price ceiling.
 
+## The same limit caps a sector's average reward
+
+The bound above concerns one plant's deep cut. A second question is what plants across a sector are paid at the margin, on average, **each acting alone with the balance value held fixed.** Write r for a plant's emissions over its benchmark allocation, g(r) for how the sector's benchmark allocation (in effect, output) is spread over r, and n(r) for the position N as a share of benchmark allocation. **One curve n(r) applies to all plants,** with |n(r)| ≤ c·r.
+
+**Claim.** The average reward for a tonne cut, W = ∫ρ(r)g(r)dr, is at most **c∫r|g′(r)|dr**, whatever the shape of that curve. For a single-peaked spread symmetric around r = 1 this is **2c·g(1)**. For a bell curve with standard deviation σ it is **about 0.8c/σ**.
+
+**Proof.** At fixed output ρ = −n′, so W = −∫g dn = ∫n g′ dr ≤ c∫r|g′|dr, integrating by parts with g continuous and zero at both ends (n may have steps). For a single peak at m, ∫r|g′|dr = 2m·g(m) + 1 − 2G(m), where G is the share of g below m. ∎
+
+If the spread rises strictly to its peak and falls strictly after it, only a pass-or-fail rule reaches the ceiling: every plant cleaner than the peak gets the full surplus, every other plant the full shortfall, and the whole reward sits on the line between them. For a flat spread other curves reach it too, and the ceiling is then the c(2 − f)/f of the bound above: 0.15 for plants spread evenly within ±20%.
+
+**A target set plant by plant is not covered.** N = last year's emissions − E, within ±3%, pays 1 per tonne to every plant that ends within 3% of last year, though such targets have their own cost when they follow past emissions.
+
+| Spread of plants around the balance value (standard deviation) | Ceiling under ±3%, any rule | China's coefficient, 0.15 | Coefficient 0.30 | Coefficient 0.60 |
+|---|---:|---:|---:|---:|
+| 5% | 0.48 | 0.15 | 0.29 | 0.41 |
+| 10% | 0.24 | 0.14 | 0.20 | 0.23 |
+| 15% | 0.16 | 0.12 | 0.15 | 0.16 |
+| 20% | 0.12 | 0.10 | 0.11 | 0.12 |
+
+**Which constraint binds therefore depends on a number that we have not seen published.** For a bell-shaped spread of 5%, doubling the coefficient under the present ±3% limit nearly doubles the average reward (0.15 to 0.29); the band where the coefficient applies narrows from ±20% to ±10%. At a spread of 20%, no single curve lifts the average above 0.12 until the limit widens. **That figure depends on the shape, not only the spread:** with the same 20% standard deviation the ceiling is 0.09 for a flat spread and 0.21 for a sharply peaked (Laplace) one. A larger coefficient pays unevenly, more near the balance value and ±0.03 further out, and near the balance value it raises the gain from under-reporting by as much. The table centres the bell on the balance value; recomputing that value so that allowances equal emissions moves the entries by less than 0.01.
+
 ## Four rules, read in the texts
 
 | Rule | Allowances | ρ | Steps | Note |
@@ -46,7 +67,7 @@ Read only in search results, in a [screen of 28 systems](china-ets/OTHER_MARKETS
 
 **Two things the table shows.**
 
-- **The national rule can meet the bound exactly.** A cement or aluminium plant with r between 1.2 and 1.6 that halves its emissions goes from α = −3% to +3% and keeps 0.09 per tonne. From the balance value it keeps 0.03. If every plant is inside the band, the emission-weighted average of ρ is exactly 0.15, because the plan defines the balance value so that the sector's allowances equal its emissions, which puts the emission-weighted mean of r at 1. This holds the balance value fixed.
+- **The national rule can meet the bound exactly.** A cement or aluminium plant with r between 1.2 and 1.6 that halves its emissions goes from α = −3% to +3% and keeps 0.09 per tonne. From the balance value it keeps 0.03. If every plant is inside the band, the emission-weighted average of ρ is exactly 0.15, because the plan defines the balance value so that the sector's allowances equal its emissions, which puts the emission-weighted mean of r at 1. This holds the balance value fixed. A large group also moves the balance value: if all plants are inside the band, its reward is multiplied by about one minus its share of the sector's emissions ([derivation](china-ets/INCENTIVES.md)). The sector as a whole gains no net allowances from a cut, since its allowances are set equal to its emissions.
 - **A step is worse than a low slope.** In Korea a site just above 85% holds a 15% surplus. Anywhere below, it holds at most 12.5%. An unrecognised cut across the line loses allowances, and extra output or emissions just below a line gains them.
 
 ## Fixes, and what each asks of the regulator
@@ -67,6 +88,7 @@ Read only in search results, in a [screen of 28 systems](china-ets/OTHER_MARKETS
 ## How it was checked
 
 - **Derived:** the test, the bound and each ρ, by the session lead; derived again by a second AI session. The script checks the slopes by finite differences. Its random search only tests the algebra of the bound.
+- **Added after that check:** the section on a sector's average reward, derived by the session lead and checked by the script (numerical integration and a search over rule shapes). A [third AI pass](ALLOCATION_RULES_VERIFY.md) re-derived it and corrected one table entry and several conditions.
 - **Read in the original,** by the sessions that wrote the four notes: Chongqing's plans (as copied by a carbon news site), China's 2025–2026 allocation plan, and Korea's Act, Decree (article 29) and Notice 2026-108 on law.go.kr. Each note records a second AI check. This note's second check compared it with those notes, not with the legal texts.
 - **Read only in search results:** Mexico, Japan and the local percentage limits.
 - **Not new in principle:** that allocation tied to own emissions changes the incentive to cut is textbook economics ([Böhringer and Lange 2005](https://doi.org/10.1016/j.euroecorev.2004.06.006); [Rosendahl 2008](https://doi.org/10.1016/j.jeem.2007.12.003); bibliographic records checked, texts not read). The bound is two lines of algebra. A short search (25 December, summaries only) did not find it stated, which is weak evidence that it is new.

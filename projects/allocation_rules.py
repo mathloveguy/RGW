@@ -200,6 +200,66 @@ mean_rho = sum(0.15 * (2 * e / B - 1) * q * e for q, e in plants) / sum(q * e fo
 assert abs(mean_rho - 0.15) < 1e-12
 print(f"  national rule, emission-weighted mean reward with a balancing value: {mean_rho:.3f}")
 
+# The sector's average reward, each plant acting alone with the balancing value fixed. Benchmark
+# allocation is spread over r = E / (benchmark x output) with density g. For one curve
+# n(r) = N / (benchmark x output) with |n| <= c r applied to all plants,
+#   W = integral of rho g dr = integral of n g' dr <= c * integral of r |g'| dr,
+# which is 2 c g(1) for a symmetric single-peaked spread around r = 1: about 0.8 c / sigma for a bell curve.
+import math
+
+
+def bell(r, sigma):
+    return math.exp(-((r - 1) / sigma) ** 2 / 2) / (sigma * math.sqrt(2 * math.pi))
+
+
+def sector_average(n, sigma, lo=0.2, hi=1.8, steps=64000):
+    h = (hi - lo) / steps
+    return sum(-(n(lo + (i + 1) * h) - n(lo + i * h)) * bell(lo + (i + 0.5) * h, sigma) for i in range(steps))
+
+
+def national_n(k, c=0.03):
+    return lambda r: max(-c, min(c, k * (1 - r))) * r
+
+
+step_n = lambda r: (c if r < 1 else -c) * r   # pass or fail at the balance value
+
+print()
+print("Sector-average reward under a +-3% limit, bell-shaped spread of plants around the balance value")
+print("-" * 100)
+print(f"{'spread (standard deviation)':<34}{'ceiling':>9}{'k=0.15':>9}{'k=0.30':>9}{'k=0.60':>9}{'pass/fail':>11}")
+for sigma in (0.05, 0.10, 0.15, 0.20):
+    ceiling = 2 * c * bell(1.0, sigma)
+    row = [sector_average(national_n(k), sigma) for k in (0.15, 0.30, 0.60)]
+    stp = sector_average(step_n, sigma)
+    print(f"{sigma:<34.2f}{ceiling:>9.3f}" + "".join(f"{v:>9.3f}" for v in row) + f"{stp:>11.3f}")
+    assert all(v <= ceiling + 1e-6 for v in row) and abs(stp - ceiling) < 2e-3 * ceiling + 1e-6
+assert abs(2 * c * bell(1.0, 0.10) - 0.8 * c / 0.10) < 1e-3
+assert abs(sector_average(national_n(0.15), 0.10) - 0.15 * (2 * 0.5 * (1 + math.erf(2 / math.sqrt(2))) - 1)) < 1e-4
+
+# The shape matters, not only the spread: at the same 20% standard deviation, a flat and a Laplace spread.
+half = 0.2 * math.sqrt(3)
+flat_ceiling = c * ((1 - half) + (1 + half)) / (2 * half)      # also c(2-f)/f for that range
+laplace_ceiling = 2 * c / (0.2 * math.sqrt(2))                 # 2 c g(1)
+assert round(flat_ceiling, 2) == 0.09 and round(laplace_ceiling, 2) == 0.21
+assert abs(c * (0.8 + 1.2) / 0.4 - 0.15) < 1e-12               # flat within +-20%: the per-plant bound
+assert round(sector_average(national_n(0.30), 0.10), 2) == 0.20
+print(f"  ceiling at 20% spread: flat {flat_ceiling:.3f}, Laplace {laplace_ceiling:.3f}")
+
+# Random search over arbitrary shapes: piecewise-linear n(r) with |n| <= c r never beats the ceiling.
+random.seed(2)
+grid = [0.2 + 1.6 * j / 400 for j in range(401)]
+excess = -1.0
+for _ in range(4000):
+    sigma = random.choice((0.05, 0.10, 0.20))
+    vals = [random.uniform(-c * r, c * r) for r in grid]
+    if random.random() < 0.5:                      # also try shapes that hug the limits
+        cut = random.uniform(0.7, 1.3)
+        vals = [(c if r < cut else -c) * r for r in grid]
+    W = sum(-(vals[j + 1] - vals[j]) * bell((grid[j] + grid[j + 1]) / 2, sigma) for j in range(400))
+    excess = max(excess, W - 2 * c * bell(1.0, sigma) * 1.002)
+print(f"  random search over shapes, largest (average reward - ceiling): {excess:.2e}  (must be <= 0)")
+assert excess <= 0
+
 # Tonne cap: average reward <= 2K / cut.
 K = 0.1   # million tonnes (Chongqing's 100,000 t)
 for cut in (1.0, 10.0, 80.0):
