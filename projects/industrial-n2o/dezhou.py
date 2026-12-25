@@ -138,6 +138,22 @@ def others():
         print(f"  acid {acid}: N2O formed {acid * .27 / 1e3:.0f}-{acid * .3 / 1e3:.0f} kt ="
               f" {acid * .27 * EXAMPLE / 1e6:.1f}-{acid * .3 * EXAMPLE / 1e6:.1f} Mt;"
               f" all of Scope 1 is {100 * s1 * 1e6 / (acid * .27 * EXAMPLE):.0f}% of the lower")
+    # Shenma 2025: sustainability report p.96 (Scope 1), pp.3-4 and 49-50 (43 kt a year); annual report p.32
+    s25, stated, use, lines = 0.11632617, 43.0, 0.95, {"all": 290, "3-4": 162, "1-2": 128}
+    lo, hi = (lines["all"] * use * f for f in (.27, .30))
+    share = [100 * s25 * 1e3 / (x * EXAMPLE) for x in (hi, lo)]
+    print(f"Shenma 2025: acid {lines['all'] * use:.1f} kt forms {lo:.1f}-{hi:.1f} kt ="
+          f" {lo * EXAMPLE / 1e3:.1f}-{hi * EXAMPLE / 1e3:.1f} Mt; Scope 1 {s25:.3f} Mt is"
+          f" {share[0]:.2f}-{share[1]:.2f}% of it (treatment needed {100 - share[1]:.1f}-{100 - share[0]:.1f}%)")
+    print(f"  stated {stated:.0f} kt a year = {100 * stated / hi:.0f}-{100 * stated / lo:.0f}% of formation;"
+          f" lines 3-4 at full output and 265 kg/t {lines['3-4'] * .265:.1f} kt;"
+          f" verified rate {13_207 * 365 / 159 / 1e3:.1f} kt a year, {100 * (1 - 95.73 / 13_207):.1f}% destroyed")
+    a12 = [lines["1-2"] * use * f for f in (.27, .30)]
+    print(f"  lines 1-2 form {a12[0]:.1f}-{a12[1]:.1f} kt; less 9 kt recovery {a12[0] - 9:.1f}-{a12[1] - 9:.1f} kt"
+          f" = {(a12[0] - 9) * EXAMPLE / 1e3:.1f}-{(a12[1] - 9) * EXAMPLE / 1e3:.1f} Mt; less 21 kt"
+          f" {a12[0] - 21:.1f}-{a12[1] - 21:.1f} kt")
+    assert 0.5 < share[0] < share[1] < 0.6 and 52 <= 100 * stated / hi < 100 * stated / lo < 58
+    assert abs(lines["3-4"] * .265 - stated) < 0.2 and 23.5 < a12[0] - 9 < a12[1] - 9 < 27.6
     for y, s1, coal, gas in ((2024, 47.20, 9.9564, 365_498_900), (2025, 38.434129, 11.1895, 440_099_300)):
         co2 = coal * RAW + gas * gas_co2 / 1e6
         print(f"Hengli {y}: Scope 1 {s1:.1f}, coal and gas CO2 {co2:.1f}, rest {s1 - co2:.1f}")

@@ -54,6 +54,22 @@ The often quoted world figure of [36 Mt for nitric acid in 2020](https://www.oek
 
 The [satellite preprint](https://arxiv.org/abs/2610.07542) names no nitric acid or caprolactam source. Its Dezhou plume is at a complex that also [makes nitric acid](DEZHOU.md), so attribution is not clean. We found no atmospheric inversion that separates China's industrial N₂O by source.
 
+## What listed producers' own reports say
+
+**None of 13 listed nitric acid and ammonium nitrate makers names an N₂O treatment unit, an emission figure, recovered gas or credits in its 2025 annual report.** An AI agent searched the reports of 14 companies for 氧化亚氮, 笑气, N₂O and related words ([table](china_n2o_filings.csv), survey A; `python3 -I china_n2o_filings.py`). One report was not found. Twelve say nothing. The only mention is Huachang Chemical's summary of the national action plan (p. 19).
+
+The same holds for the caprolactam makers read in survey B: Luxi Chemical, Hengyi Petrochemical, Lanhua Sci-Tech and Juhua. Hengyi's sustainability report counts CO₂ only.
+
+| Capacity read in the reports | kt a year | Use in 2025 |
+|---|---:|---:|
+| Luxi Chemical, caprolactam | 700 | 102% |
+| Luxi Chemical, nitric acid (safety licence; 58–60% acid) | 270 | not given |
+| Huaertai, concentrated nitric acid (as 100%) | 400 | 100.5% |
+| Huachang Chemical, nitric acid (as 100%) | 150 | 100% |
+| Lanhua Sci-Tech, caprolactam | 140 | 30.1 kt made |
+
+**Silence in an annual report is weak evidence.** Such reports need not describe abatement equipment, separate sustainability reports were not all found, and one text layer was unreliable. It does fit the model result above that most nitric output is unabated. It also means there is no company-level figure to test that model against.
+
 ## Verdict
 
 | | Nitric acid | Caprolactam |
@@ -74,5 +90,6 @@ The [satellite preprint](https://arxiv.org/abs/2610.07542) names no nitric acid 
 - **Read in full:** the action plan; the nitric form pages (as images).
 - **Read in part:** the transparency report's chemical tables; Chongqing's N₂O sections; the UN baseline table; NRDC's cost section; the pollutant standard by keyword. For unfccc.int, plain download returned a bot-check page; the ordinary web-fetch tool returned the files.
 - **Read only in search results:** everything marked [S].
+- **Filings survey:** by an AI agent, later that night. The lead re-read the one mention (Huachang, p. 19), one report with none (Wanhua) and the Luxi and Huaertai capacity lines. Reports that web search missed were found by trying neighbouring announcement numbers on the exchange's public file host.
 - **Calculated:** [`china_other_n2o.py`](china_other_n2o.py) (`python3 -I china_other_n2o.py`). The low caprolactam case assumes ammoximation lines destroy all their N₂O.
 - **Unknown:** the measured Chinese nitric factor; plants now abating; the process mix and factors for caprolactam; the contents of HG/T 6348; the 2013 national guideline's defaults.
