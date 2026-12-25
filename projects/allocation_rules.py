@@ -512,4 +512,186 @@ print(f"  sharing by output, 2025 shares: largest plant short by {-100 * max(end
 assert 0.05 < lo[0] < lo[1] < 0.12 and -0.50 < min(ends) and max(ends) < -0.33
 
 
+# How much of the price can a balanced rule leave a plant above half the output?
+# (d) Any rule, linear or not, with non-negative allocations that sum to emissions: a plant's gain from a cut
+#     of any size is what the others lose, and they cannot lose more than their allocations before the cut.
+#     At equal intensity with zero positions, a plant with share s keeps at most (1 - s)/s per tonne on a cut
+#     to zero; if it is short there by a fraction y of its emissions, at most (1 - s)/s + y.
+def random_balanced_rule(n, rnd):
+    """A_i = total emissions x w_i(E) / sum of w: never negative, always summing to emissions, not linear."""
+    a = [[rnd.uniform(0, 2) for _ in range(n)] for _ in range(n)]
+    b = [rnd.uniform(0.1, 3) for _ in range(n)]
+    pw = [rnd.uniform(0.5, 2) for _ in range(n)]
+
+    def rule(E):
+        w = [b[i] + sum(a[i][k] * E[k] ** pw[k] for k in range(n)) for i in range(n)]
+        return [sum(E) * x / sum(w) for x in w]
+    return rule
+
+
+rnd = random.Random(13)
+excess = -1.0
+for _ in range(2000):
+    n = rnd.randint(2, 8)
+    rule = random_balanced_rule(n, rnd)
+    E = [rnd.uniform(0.1, 5) for _ in range(n)]
+    j = rnd.randrange(n)
+    cut = list(E)
+    cut[j] = E[j] * rnd.choice([0.0, rnd.random()])
+    A0, A1 = rule(E), rule(cut)
+    assert abs(sum(A0) - sum(E)) < 1e-9 and min(A0 + A1) >= 0
+    gain = (A1[j] - cut[j]) - (A0[j] - E[j])
+    excess = max(excess, gain - (sum(A0) - A0[j]))
+assert excess <= 1e-9
+print("\nHow much of the price a balanced rule can leave a plant:")
+print(f"  2,000 random non-linear rules, largest (gain from a cut - the others' allocations before it): {excess:.2e}")
+
+
+# (e) Linear rules A = M E with fixed weights M >= 0 whose columns sum to one (never negative, always summing
+#     to emissions) and M q = q (zero positions at equal intensity). The rewards rho_j = 1 - M_jj can be
+#     reached exactly when q_j rho_j <= sum over the others of q_i rho_i, for every plant.
+def rule_from_rewards(q, rho):
+    """Weights with the wanted rewards: arcs of length rho_i q_i laid round a circle, each shared out opposite."""
+    n, p_ = len(q), [r * x for r, x in zip(rho, q)]
+    F = opposite_arcs(p_) if sum(p_) > 0 else [[0.0] * n for _ in range(n)]
+    return [[1 - rho[j] if i == j else F[j][i] / q[i] for i in range(n)] for j in range(n)]
+
+
+def polygon_slack(q, rho):
+    p_ = [r * x for r, x in zip(rho, q)]
+    return min(sum(p_) - 2 * x for x in p_)
+
+
+rnd = random.Random(14)
+worst = 0.0
+for _ in range(500):                                   # sufficiency: build the rule and check every property
+    n = rnd.randint(2, 10)
+    q = [rnd.uniform(1, 10) for _ in range(n)]
+    rho = [rnd.random() for _ in range(n)]
+    while polygon_slack(q, rho) < 0:                   # pull the offending plant's reward down to its limit
+        p_ = [r * x for r, x in zip(rho, q)]
+        j = p_.index(max(p_))
+        rho[j] = rnd.random() * (sum(p_) - p_[j]) / q[j]
+    M = rule_from_rewards(q, rho)
+    worst = max(worst, -min(min(row) for row in M),
+                max(abs(sum(M[j][i] for j in range(n)) - 1) for i in range(n)),
+                max(abs(sum(M[j][i] * q[i] for i in range(n)) - q[j]) for j in range(n)),
+                max(abs(M[j][j] - (1 - rho[j])) for j in range(n)))
+assert worst < 1e-9
+least = 1.0
+for _ in range(500):                                   # necessity: random rules of this kind obey the inequality
+    n = rnd.randint(2, 8)
+    F = [[0.0] * n for _ in range(n)]
+    for _ in range(rnd.randint(1, 6)):                 # a sum of weighted cycles has equal row and column sums
+        cyc = rnd.sample(range(n), rnd.randint(2, n))
+        w = rnd.uniform(0.1, 2)
+        for a_, b_ in zip(cyc, cyc[1:] + cyc[:1]):
+            F[b_][a_] += w
+    p_ = [sum(F[j]) for j in range(n)]
+    assert all(abs(p_[i] - sum(F[j][i] for j in range(n))) < 1e-9 for i in range(n))
+    q = [x / rnd.uniform(0.05, 1) if x > 0 else rnd.uniform(1, 5) for x in p_]
+    rho = [x / y for x, y in zip(p_, q)]
+    M = [[1 - rho[j] if i == j else F[j][i] / q[i] for i in range(n)] for j in range(n)]
+    assert all(abs(sum(M[j][i] for j in range(n)) - 1) < 1e-9 for i in range(n))
+    assert all(abs(sum(M[j][i] * q[i] for i in range(n)) - q[j]) < 1e-9 for j in range(n))
+    least = min(least, polygon_slack(q, rho))
+assert least >= -1e-9
+print(f"  linear rules: 500 built from allowed rewards (largest error {worst:.1e}); 500 random ones obey the inequality")
+
+# With shortfalls y_j at equal intensity (sum of y_j q_j = 0) the condition is (2 rho_j - y_j) q_j <= sum(rho q)
+# and y_j <= rho_j <= 1: the off-diagonal flows F_ji = M_ji q_i need row sums (rho_j - y_j) q_j and column sums
+# rho_j q_j, which exist with F >= 0 exactly when no row plus its own column exceeds the total. Checked by
+# linear programming where scipy is installed.
+try:
+    from scipy.optimize import linprog
+except ImportError:
+    linprog = None
+if linprog:
+    rnd, agree, seen = random.Random(15), 0, [0, 0]
+    while agree < 300:
+        n = rnd.randint(2, 6)
+        q = [rnd.uniform(1, 10) for _ in range(n)]
+        rho = [rnd.random() for _ in range(n)]
+        z = [rnd.uniform(-0.5, r) for r in rho]
+        m = sum(a_ * b_ for a_, b_ in zip(z, q)) / sum(q)
+        y = [a_ - m for a_ in z]
+        if any(a_ > b_ for a_, b_ in zip(y, rho)):
+            continue
+        tot = sum(r * x for r, x in zip(rho, q))
+        slack = min(tot - (2 * rho[j] - y[j]) * q[j] for j in range(n))
+        if abs(slack) < 1e-6 * tot:
+            continue
+        cells = [(j, i) for j in range(n) for i in range(n) if i != j]
+        rows = [[1.0 if c[0] == j else 0.0 for c in cells] for j in range(n)]
+        cols = [[1.0 if c[1] == i else 0.0 for c in cells] for i in range(n)]
+        rhs = [(rho[j] - y[j]) * q[j] for j in range(n)] + [rho[i] * q[i] for i in range(n)]
+        res = linprog([0.0] * len(cells), A_eq=rows + cols, b_eq=rhs, bounds=(0, None), method="highs")
+        assert (res.status == 0) == (slack > 0), (q, rho, y)
+        seen[slack > 0] += 1
+        agree += 1
+    assert min(seen) > 30
+    print(f"  with shortfalls: linear programming agrees with the condition in 300 cases "
+          f"({seen[1]} possible, {seen[0]} not)")
+
+# The rule that reaches the limit for a plant above half: every other plant gets its output times the
+# largest plant's intensity, and the largest plant gets the rest.
+def yardstick_on_largest(E, q):
+    e1 = E[0] / q[0]
+    rest = [q[i] * e1 for i in range(1, len(q))]
+    return [sum(E) - sum(rest)] + rest
+
+
+rnd = random.Random(16)
+for total in (2570, 2650):
+    s1 = cq / total
+    n = rnd.randint(3, 9)
+    cutp = sorted(rnd.random() for _ in range(n - 2))
+    q = [s1] + [(1 - s1) * (b_ - a_) for a_, b_ in zip([0.0] + cutp, cutp + [1.0])]
+    assert all(abs(a_ - b_) < 1e-12 for a_, b_ in zip(yardstick_on_largest([1.3 * x for x in q], q), [1.3 * x for x in q]))
+    M = [[yardstick_on_largest([1.0 if i == k else 0.0 for i in range(n)], q)[j] for k in range(n)] for j in range(n)]
+    assert min(min(row) for row in M) >= 0 and all(abs(sum(M[j][k] for j in range(n)) - 1) < 1e-12 for k in range(n))
+    rho = [1 - M[j][j] for j in range(n)]
+    assert abs(rho[0] - (1 - s1) / s1) < 1e-12 and all(abs(r - 1) < 1e-12 for r in rho[1:])
+    assert abs(sum(r * x for r, x in zip(rho, q)) - 2 * (1 - s1)) < 1e-12 and abs(polygon_slack(q, rho)) < 1e-12
+    for _ in range(200):
+        E = [x * rnd.uniform(0, 3) for x in q]
+        A = yardstick_on_largest(E, q)
+        assert min(A) >= -1e-12 and abs(sum(A) - sum(E)) < 1e-12
+best_big = [(1 - x) / x for x in (cq / 2570, cq / 2650)]
+best_mean = [2 * (1 - x) for x in (cq / 2570, cq / 2650)]
+print(f"  adipic acid, 2025 shares: the largest plant can keep at most {best_big[0]:.2f}-{best_big[1]:.2f} on a cut "
+      f"to zero ({best_big[0] / 0.95:.2f}-{best_big[1] / 0.95:.2f} on a 95% cut); best output-weighted mean "
+      f"{best_mean[0]:.2f}-{best_mean[1]:.2f}")
+assert 0.88 < best_big[0] < best_big[1] < 0.945 and 0.93 < best_mean[0] < best_mean[1] < 0.97
+assert all(abs((1 - b_) - l_) < 1e-12 for b_, l_ in zip(reversed(best_big), lo))     # reward lost = least shortfall
+
+# Benchmarking each plant on the OTHER plants' average intensity: full reward, zero positions at equal
+# intensity, never negative, but allowances no longer sum to emissions. The sector's position is
+# Q x sum of s_j^2/(1 - s_j) x (B - e_j), with B the average intensity.
+def leave_one_out(E, q):
+    return [q[j] * (sum(E) - E[j]) / (sum(q) - q[j]) for j in range(len(q))]
+
+
+rnd = random.Random(17)
+for _ in range(200):
+    n = rnd.randint(2, 12)
+    q = [rnd.uniform(1, 10) for _ in range(n)]
+    E = [x * rnd.uniform(0.2, 3) for x in q]
+    B, Q = sum(E) / sum(q), sum(q)
+    pos = sum(leave_one_out(E, q)) - sum(E)
+    assert abs(pos - Q * sum((x / Q) ** 2 / (1 - x / Q) * (B - e_ / x) for x, e_ in zip(q, E))) < 1e-9 * sum(E)
+    assert all(abs(a_ - 1.7 * x) < 1e-9 for a_, x in zip(leave_one_out([1.7 * x for x in q], q), q))
+    j, up = rnd.randrange(n), list(E)
+    up[j] += 1.0
+    assert abs(leave_one_out(up, q)[j] - leave_one_out(E, q)[j]) < 1e-12
+short = []
+for m_ in (1, 1000):                                   # a 52% plant 20% above the average, the rest equal
+    q = [0.52] + [0.48 / m_] * m_
+    E = [0.52 * 1.2] + [(1 - 0.52 * 1.2) / m_] * m_
+    short.append((sum(E) - sum(leave_one_out(E, q))) / sum(E))
+print(f"  each plant benchmarked on the others' average: full reward, but with a 52% plant 20% above the "
+      f"average the sector is short by {100 * short[0]:.0f}-{100 * short[1]:.0f}% of its emissions")
+assert 0.016 < short[0] < 0.017 and 0.11 < short[1] < 0.113
+
+
 print("\nall checks passed")
