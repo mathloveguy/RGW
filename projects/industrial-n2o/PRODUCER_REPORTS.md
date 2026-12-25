@@ -1,4 +1,4 @@
-# Shenma's total has room for little adipic N₂O; Hengli's cannot be tested
+# Shenma's total, read only in search results, has room for little adipic N₂O; Hengli's cannot be tested
 
 25 December 2026. AI check, without independent review. Nothing sent. **[S] means read only in search results.**
 
@@ -16,7 +16,7 @@ Does a producer's total count adipic N₂O? [Hualu's may](DEZHOU.md#what-the-com
 
 ## Hengli (600346)
 
-**No test is possible: a refinery and ethylene complex hides any N₂O signal.**
+**No test is possible: a refinery and ethylene complex's emissions swamp any N₂O signal.**
 
 | Mt CO₂e | 2023 | 2024 | 2025 |
 |---|---:|---:|---:|

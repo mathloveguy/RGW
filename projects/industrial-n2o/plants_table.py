@@ -27,7 +27,7 @@ KEYS = {  # first words of the note's plant name -> plant name in permits.csv
 GROUPS = {  # the note's "Capacity by group" table: group -> (first words of the rows in it, low, high)
     "destruction outlet named, line in use": (("Chongqing Huafeng, phases", "Shenma Nylon Chemical, lines 3", "Zhonghao", "Taiyuan"), 1407, 1460),
     "treatment known only from another record": (("Haoyuan, line 1",), 160, 160),
-    "in use, plain reactor outlet": (("Shenma Nylon Chemical, lines 1", "Shenma Nylon Technology", "Hualu"), 780, 835),
+    "in use, reactor outlet with no treatment named": (("Shenma Nylon Chemical, lines 1", "Shenma Nylon Technology", "Hualu"), 780, 835),
     "probably in use, no reactor outlet or treatment named": (("Chongqing Huafeng, phase VI", "Hengli"), 700, 700),
     "reported stopped, wholly or mostly": (("Jiangsu Haili", "Shandong Haili", "Fengxi"), 600, 600),
     "all zeros, no reason given": (("Liaoyang", "Tianli", "Hongding"), 355, 430),

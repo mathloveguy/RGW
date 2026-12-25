@@ -26,7 +26,7 @@ The ESG example equates recovery to 5.4407 million tonnes CO₂e, implying about
 
 ## What the company's own totals imply
 
-**Hualu's reported direct emissions are consistent with counting most of its adipic N₂O as released, but do not establish it.**
+**If its energy total includes feedstock coal, Hualu's reported direct emissions are consistent with counting most of its adipic N₂O as released; they do not establish it.**
 
 In 2025, Scope 1 is 50.3 million tonnes CO₂e. Raw coal used (原料煤) is 9.16 million tonnes (annual report p. 27); energy use (能源消耗总量) is 9.43 million tonnes of coal equivalent (ESG p. 39). Neither report says whether fuel coal is in either figure.
 

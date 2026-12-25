@@ -15,12 +15,12 @@ We compared public discharge permits and January–September 2026 quarterly repo
 | Shenma Nylon Chemical, lines 3–4 | 162 | Destruction: DA045 | DA045 has no row; dryers ran | [Credit project](CHINA_ADIPIC.md) |
 | Same, lines 1–2 | 128 | Plain off-gas outlets: DA024, DA017 | Both ran; line 1 fell | N₂O destruction project under the UN scheme, 1083 [S]; N₂O [recovered for sale](SILENT_PLANTS.md) at the site, about 9 kt a year of capacity [S] |
 | Shenma Nylon Technology | 125–180 [S] | Absorber outlet: DA013 | Ran | – |
-| Hualu Hengsheng | 527 | Three oxidation outlets: DA071, DA094, DA214 | All ran | 20,530 t of N₂O [recovered in 2025](DEZHOU.md); N₂O plumes at Dezhou in [two satellite preprints](SATELLITE.md) |
-| Hengli, Dalian | 300 [S] | Dryers; two incinerators, no link stated | Nitric acid unit and incinerators ran; dryers zero | – |
+| Hualu Hengsheng | 527 | Three oxidation outlets: DA071, DA094, DA214 | All ran | 20,530 t of N₂O [recovered in 2025](DEZHOU.md); N₂O plumes at Dezhou in [two satellite preprints](SATELLITE.md); neither names an operator, and the match to this plant is ours |
+| Hengli, Dalian | 300 [S] | Dryers; two incinerators, no link stated | Nitric acid unit and incinerators ran; dryers zero | Use of the adipic line is inferred; its output was not found |
 | Zhonghao | 150 [S]–203 | Destruction: DA046 | DA046 has no row; nitric acid unit ran | Credit project |
 | Haoyuan, line 1 | 160 | Nitrous-gas tail outlet DA170, no treatment named | Ran | Credit project |
 | Haoyuan, second line | 0–160 [S] | Second dryer | Dryer zero since April | – |
-| Taiyuan | 140 [S] | Destruction: DA053 | Small NOx each quarter; dryers ran | N₂O plumes at Taiyuan in a [satellite preprint](SATELLITE.md) |
+| Taiyuan | 140 [S] | Destruction: DA053 | Small NOx each quarter; dryers ran | N₂O plumes at Taiyuan in a [satellite preprint](SATELLITE.md); the match to this plant is ours |
 | Liaoyang | 140 [S] | Destruction: DA113 | All zero, no reason given | UN project 1238 [S] |
 | Tianli | 75–150 [S] | Process outlet: DA002 | Zero, no reason given | – |
 | Jiangsu Haili | 300 [S] | N₂O listed as a fugitive release, no treatment stated | "Not started" (未开机), except some output in April–June | – |
@@ -39,7 +39,7 @@ Left out: Zhejiang Petrochemical (300 under construction at the end of 2025, by 
 |---|---:|---:|
 | Destruction outlet named, line in use (includes Huafeng phase II, size unknown) | 1,407–1,460 | 380–438 |
 | Treatment known only from another record | 160 | 43–48 |
-| In use, plain reactor outlet | 780–835 | 211–251 |
+| In use, reactor outlet with no treatment named | 780–835 | 211–251 |
 | Probably in use, no reactor outlet or treatment named (Huafeng VI, Hengli) | 700 | 189–210 |
 | Reported stopped, wholly or mostly | 600 | 162–180 |
 | All zeros, no reason (one with a destruction outlet) | 355–430 | 96–129 |
@@ -50,7 +50,7 @@ Left out: Zhejiang Petrochemical (300 under construction at the end of 2025, by 
 
 ## What the permit pages add
 
-- **Shenma makes N₂O as a product, and its side streams go to stacks.** The waste table lists three "laughing gas production units" (printed p. 24). The flowsheet (p. 92) sends stripped gas to the adipic unit's 35 m stack and regeneration gas to a 15 m stack. It gives neither the feeding lines nor the N₂O content.
+- **Shenma makes N₂O as a product; some side streams of that unit go to stacks, with N₂O content not given.** The waste table lists three "laughing gas production units" (printed p. 24). The flowsheet (p. 92) sends stripped gas to the adipic unit's 35 m stack and regeneration gas to a 15 m stack. It gives neither the feeding lines nor the N₂O content.
 - **Silence misleads here too.** Shenma's own diagrams for lines 3 and 4 (p. 89) show absorber gas leaving as plain "waste gas". The credited unit is not drawn.
 - **Hualu's refined-acid project lists spent vanadium-titanium catalyst from NOx removal** (p. 127). That shows NOx control, not N₂O destruction.
 - **Shandong Haili's diagram (p. 176)** sends N₂O from nitric acid recovery to a flare with hydrocarbons, and N₂, O₂ and NO₂ to air. It draws destruction, without an efficiency, date or proof of use.

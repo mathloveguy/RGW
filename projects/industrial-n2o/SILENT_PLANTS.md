@@ -1,4 +1,4 @@
-# No recent public report of N₂O destruction on any silent adipic line; Shenma has more recovery for sale than we had counted
+# A search found no recent public report of an N₂O destruction unit on adipic lines whose permits name none; Shenma recovers more for sale than we had counted
 
 25 December 2026. AI search of public sources, without independent review. Nothing has been sent to anyone. **[S] means read only in search results.**
 
@@ -9,7 +9,7 @@
 | Shenma 1–2 (and whole site) | Recovery: Linggas 6,000 t N₂O a year, started 15 September (2020); Jinhong Gas 3,000 t more; 12,000 t more planned for 2021 | [Inside Climate News](https://insideclimatenews.org/news/01102020/china-super-pollutants-nitrous-oxide-linggas-henan-shenma/) [S] | Sold, so still "released". Capacity 9 kt, not 6; 21 if built |
 | Same | Sales of N₂O to the Jinhong venture: ¥27.5 million in 2023, ¥26.6 million in 2024, ¥12.2 million in January–June 2025; no tonnage | [2024 annual report](https://static.cninfo.com.cn/finalpage/2025-03-26/1222895769.PDF) and [2025 half-year report](https://static.cninfo.com.cn/finalpage/2025-08-29/1224608450.PDF), related-party sales | Shows recovery continued, not how much |
 | Same | A "high-quality adipic acid N₂O reduction project": ¥48.8 million of work in progress at end-2023, ¥82.1 million at end-2024 and the same at mid-2025, so not yet in use and nothing added in six months; line and type not found | Same two reports, construction in progress | None; it may be the [credited unit](CHINA_ADIPIC.md) on lines 3–4 |
-| Same | Manager said the firm still destroys N₂O, extent undisclosed (2020) | Inside Climate News, above [S] | If lines 1–2 are fully treated, up to 35–38 kt would move to "destroyed". Not shown |
+| Same | Manager said the firm still destroys N₂O, extent undisclosed (2020). Lines 1–2 also had a UN-registered destruction project, 1083 [S]; whether it still runs is unknown | Inside Climate News, above [S]; [permit note](PERMITS.md) | If lines 1–2 are fully treated, up to 35–38 kt would move to "destroyed". Not shown |
 | Hualu | Recovery only, [20,530 t](DEZHOU.md); no decomposition unit found | [2025 ESG report](https://static.cninfo.com.cn/finalpage/2026-03-31/1225051462.PDF) | None |
 | Hengli | No adipic unit found. The catalyst is on [nitric acid](PRODUCER_REPORTS.md) | [2025](https://static.cninfo.com.cn/finalpage/2026-04-15/1225101171.PDF) and [2024](https://static.cninfo.com.cn/finalpage/2025-04-17/1223111836.PDF) annual reports | None |
 | Nylon Technology; Haoyuan second line; Tianli; Hongding; Jiangsu Haili; Fengxi; Shuyang | Nothing | Searches below | None |
