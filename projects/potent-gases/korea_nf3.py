@@ -49,6 +49,7 @@ e24 = INV[2024][0] - INV[2024][1]
 print("Korean-site share at which the two alone fill the 2024 inventory: %.0f%%"
       % (100 * e24 / (SKH[2024] + SAM[2024])))
 print("Samsung restated in AR5:", {y: round(v) for y, v in SAM.items()})
+print("2024 sum if Samsung's figure were not AR6 (basis unconfirmed): %.2f Mt" % ((SKH[2024] + SAM6[2024]) / 1000))
 print("SK hynix 2023-2025 %+.0f%%; Samsung 2024-2025 %+.0f%%; inventory 2023-2024 %+.0f%%"
       % (100 * (SKH[2025] / SKH[2023] - 1), 100 * (SAM[2025] / SAM[2024] - 1),
          100 * (INV[2024][0] / INV[2023][0] - 1)))

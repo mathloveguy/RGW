@@ -2,7 +2,7 @@
 
 25 December 2026. AI check of public sources, without independent review. Nothing has been sent to anyone. Nitrogen trifluoride (NF₃) cleans the chambers where chips and displays are made. One tonne warms as much as 16,100 tonnes of CO₂ over 100 years (IPCC Fifth Assessment, AR5; 17,400 in AR6). Figures below use AR5.
 
-**One amendment, on 7 April 2026, both added NF₃ to the law and excluded it from the carbon market and from company targets.** It set no end date. The official inventory counts 1.73 Mt CO₂e for 2021. An [atmospheric study](https://doi.org/10.1021/acs.est.4c04507) (Liu et al. 2024) finds 10.5 ± 1.6 Mt. The inventory then halves to 0.85 Mt in 2024, while Samsung Electronics and SK hynix report about 2.0 Mt between them for that year, overseas plants included.
+**One amendment, on 7 April 2026, both added NF₃ to the law and excluded it from the carbon market and from company targets.** It set no end date. The official inventory counts 1.73 Mt CO₂e for 2021. An [atmospheric study](https://doi.org/10.1021/acs.est.4c04507) (Liu et al. 2024) finds 10.5 ± 1.6 Mt. The inventory then halves to 0.85 Mt in 2024, while Samsung Electronics and SK hynix report about 2.0 Mt between them for that year, overseas plants included (company figures read only in search results). The exclusion covers company duties, not the 2035 national target (2006-guideline basis, search).
 
 ## The law
 
@@ -16,7 +16,7 @@ All texts were read at law.go.kr ([Framework Act as amended](https://www.law.go.
 
 - All three come from **Act No. 21527**. Its official statement of reasons does not mention NF₃. Its supplementary provisions (부칙) contain no date on which the exclusions lapse. Every later version already published keeps them.
 - **Other process gases are covered.** The [trading decree](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291779) (Annex 2) gives warming factors for HFCs, PFCs, SF₆ and N₂O. NF₃ is absent. So is any mention in the [reporting guideline](https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000257748) (April 2025, still current) or the 2026 allocation guideline.
-- **The 2026–2030 allocation plan appears to point the other way** (search results only). NF₃ would be calculated and reported in this trading period, to prepare for the next one, but would earn and cost no allowances. The plan predates the April law, which now leaves "greenhouse gas" in the Trading Act without NF₃. **Whether the 2026 company statements will contain NF₃ is the first thing to ask.** They are due by 31 March 2027 (Art. 24).
+- **The 2026–2030 allocation plan may point the other way** (search summaries only). Added gases, NF₃ with them, would be reported and verified in this period and enter free allocation from the next. The plan predates the April law, which leaves "greenhouse gas" in the Trading Act without NF₃, so we see no legal duty in either Act to report it. The trading decree's warming factors are still the old Second Assessment set (methane 21). **Whether the 2026 company statements will contain NF₃ is the first thing to ask.** They are due by 31 March 2027 (Art. 24).
 - We found no pending bill or draft rule to end the exclusion. The legislation site could not be searched by keyword, so this is not proof.
 
 ## What is counted
@@ -74,28 +74,33 @@ At 10.5 Mt, NF₃ would be 1.4% of Korea's emissions and about 0.02% of the worl
 | Decision | Who | Next date |
 |---|---|---|
 | Is NF₃ in 2026 company statements? | Climate ministry (기후에너지환경부), climate economy division | 31 March 2027 |
-| 2035 sector targets and yearly path | Government; the Act calls for hearings (Art. 8(11)) | **30 June 2027** |
+| Framework Act [enforcement decree amendment](https://opinion.lawmaking.go.kr/gcom/ogLmPp/90116) (read in the copy saved by the [Korean sweep](../KOREA_WINDOWS.md): it does not mention NF₃, but its new Article 40-3 sets up a national greenhouse gas measurement network and leaves the measured gases to the minister) | Climate ministry | **Comments 22 December 2026 to 1 February 2027.** A [draft point](../KOREA_WINDOWS.md#a-second-point-for-the-same-notice-measure-the-fluorinated-gases) asks that the network measure fluorinated gases and be compared with the inventory |
+| Statutory sector targets to 2035 and yearly path for 2031–2034 | Government; the Act calls for hearings (Art. 8(11)) | **30 June 2027** ([Act 21893](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289283), supplementary Art. 3) |
 | Inventory method, production coverage | National Institute of Climate Science (국립기후과학원), which replaced the inventory centre (GIR) by law on 8 October 2026 | Next inventory about autumn 2027 (inference) |
 | End the exclusions | National Assembly climate committee; needs an amendment | None found |
 | Trading plan for 2031–2035 | Climate and budget ministries | Basic plan by end 2029; allocation plan by mid-2030 |
 | Scrubbers | SK hynix aims for 95% efficiency by 2030 (search); Samsung cites 97% for its newest units (search) | 2030 |
 
-**What a citizen can do now:** file an information request (정보공개청구) to the institute for NF₃ use, treated share, efficiency and producers covered, by year. Ask the ministry whether statements will include NF₃. Then take the answers to the sector-target hearings. Changing the law takes longer, by petition or through a member.
+**What a citizen can do now:** file an information request (정보공개청구) to the institute for NF₃ use, treated share, efficiency and producers covered, by year. Ask the ministry whether statements will include NF₃. Read the open decree draft: it cannot lift an exclusion written in the Acts, but if it touches emissions statistics, a comment could ask for NF₃ data to be collected and published. Then take the answers to the sector-target hearings. The Act as amended in September 2026 (in force 9 March 2027) sets the 2035 target at 53–61% and applies the lower bound to trading-scheme regulation (Art. 8(3)–(4)), while the scheme omits one counted gas. Changing the law takes longer, by petition or through a member.
 
 **Others at work:** Korean academics [estimated 4.8–5.2 Mt](https://www.jksee.or.kr/journal/view.php?doi=10.4491%2FKSEE.2024.46.5.205) and [discussed the law](https://jccr.re.kr/_PR/view/?aidx=41822&bidx=3793). Members Kim Sung-hoe and Lee So-young proposed adding NF₃. Kyungpook National University takes part in the air measurements. We found no campaign on the exclusion.
 
 ## Strongest counter-arguments
 
-1. **The air study may overstate.** Its grid is 2.5° by 2°, its Korean result depends on one station with data gaps, and its 2015 value is well below the earlier study's 0.6.
+**The concern may be overstated:** NF₃ is counted nationally, and the whole gas is far below RGW's 0.1% line.
+
+1. **The air study may overstate.** Its grid is 2.5° by 2°, its Korean result depends on one station (gaps in 2016–2018), and its 2015 value is well below the earlier study's 0.6.
 2. **Scrubbers may work well.** Korean tests report over 90% for NF₃ (search). The inventory credits better operation for the fall.
 3. **Inclusion may already be planned for 2031.** Reporting in 2026–2030 would then close the data gap first.
-4. **Few carbon markets cover NF₃.** Industry says there is no ready substitute (search).
+4. **Few carbon markets cover NF₃** (general knowledge; EU, Japan, Taiwan and California rules were not checked). Industry says there is no ready substitute (search).
+5. **Other limits exist, loosely.** The World Semiconductor Council, which includes Korea's association, has a voluntary 2030 goal of 85% emission reduction for fluorinated gases including NF₃ (search). One Korean study says the only legal limit touching NF₃ is the air law's general fluorine-compound standard (search).
 
 ## How it was checked
 
-- **Read at the source:** Act 21527 with its reasons and supplementary provisions; both Acts; the decrees, searched for NF₃; the electronics section of the reporting guideline; the inventory workbooks of 30 October 2026; the NF₃ sections of the inventory report; Liu et al. in full (found through PubMed; main text, not the supplement); the Korean passages of Arnold et al. 2018; the Subpart I tables and test rules; Lee So-young's bill summary.
+- **Read at the source:** Act 21527 and its reasons; both Acts; the decrees, searched for NF₃; the reporting guideline's electronics section; the inventory workbooks of 30 October 2026 and report's NF₃ sections; Liu et al. (main text, via PubMed); Korean passages of Arnold et al. 2018; Subpart I; Lee So-young's bill summary.
 - **Read only in search results:** everything so marked, the academic estimates, Kim Sung-hoe's bill and industry's position. Check the company figures in the reports first.
 - **From general knowledge:** petition and information-request routes; coverage of other carbon markets.
 - **Not opened:** the allocation plan, committee reports explaining the exclusion, Korea's UN transparency report.
+- **Second AI check, 25 December 2026** ([record](KOREA_NF3_VERIFY.md)): law, inventory series and air study held; added the September amendment, the open comment period and other limits; company figures and allocation plan remain unconfirmed.
 - **Calculated:** [`korea_nf3.py`](korea_nf3.py). The 12,000 tonnes of use is an estimate that the scenarios depend on.
 - **Unknown:** Korean NF₃ use, the companies' Korean share, and the cause of the gap.

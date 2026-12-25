@@ -34,6 +34,18 @@
 
 **Why it may be a waste of time:** the numbers are set elsewhere (national target, basic plan, manufacturer sales quotas), and the ministry can answer that the Act already requires consistency.
 
+### A second point for the same notice: measure the fluorinated gases
+
+Found later the same day, while checking the [NF₃ note](potent-gases/KOREA_NF3.md). The same draft adds Article 40-3, a national greenhouse gas measurement network for "도시 대기 중 온실가스 농도 변화의 상시 측정ㆍ조사" (continuous measurement of greenhouse gases in city air), run by the National Institute of Climate Science. Paragraph 3 lists eight tasks; item 3 leaves "측정항목" (what is measured) to the minister, and item 6 covers publication. The reasons give the aim as reliable national statistics ("국가 통계자료의 신뢰성 확보"). **Nothing in the draft says which gases, or that measurements are compared with the inventory.**
+
+**Why it matters:** NF₃ entered the Act's definition on 8 October 2026. The inventory shows 1.73 Mt CO₂e for 2021, where an atmospheric study found 10.5 ± 1.6 Mt. A network that measures only CO₂ and methane cannot test that.
+
+**Comment (English version; unsent).** A Korean draft is kept outside the public repository.
+
+> Article 40-3(3). In item 3, state that the measured gases cover every greenhouse gas in Article 2(5) of the Act, including the fluorinated gases (HFCs, PFCs, SF₆ and NF₃). Add an item: estimate emissions by gas and region from the measurements, compare them at least once a year with the national statistics under Article 36 of the Act, and publish the comparison. Reasons: (1) NF₃ was added to the Act in 2026, and the inventory's figure for 2021 is about a sixth of a published atmospheric estimate; (2) the draft's stated aim is reliable national statistics, which needs a comparison, not only concentrations; (3) these gases are already measured at a research station in Korea, so the cost is mainly integration.
+
+**Why it may be a waste of time:** the ministry can set the measured gases in its operating standard without a decree clause, and a city-air network is built mainly for CO₂. Size is small: the whole NF₃ gap is about 0.02% of world emissions.
+
 ## Pick 2 (not yet open): the 12th power plan
 
 No draft is published, so nothing was tested or drafted. One campaign [estimates](https://www.businesspost.co.kr/BP?command=article_view&num=454712) 64.3 Mt a year from 33 planned gas projects (gross, not net of replaced coal; read only in search results). When the draft appears, check its demand forecast, gas running hours, assumed carbon price against the reserve's price range, and whether the nine coal reserve units have a running-hour cap. **Why it may be a waste of time:** many expert groups will comment, and the plan's main numbers are political decisions.
