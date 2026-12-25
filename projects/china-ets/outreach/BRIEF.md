@@ -39,7 +39,7 @@ At the same output, a benchmark times output would give 1.
 
 ## What could change, and the costs
 
-**1. Publish the spread first:** the share of emissions by X and at the ±3% limits. It decides whether the rest matters.
+**1. Publish the spread first:** the share of emissions by X and at the ±3% limits. It decides whether the rest matters, and which remedy can work. For one formula applied to every plant under a ±3% limit, the average reward cannot exceed about 0.8 × 3% ÷ the spread ([proof](../../ALLOCATION_RULES.md), assuming a bell-shaped spread): 0.24 if intensities have a standard deviation of 10%, 0.12 at 20%. Where plants are alike, a larger coefficient inside the present limit would raise the average reward; where they differ widely, only a wider limit can.
 
 **2. Add weight to an output benchmark:** A = (1 − λ)E + λ·BP·Q, with Q output and BP the balance value. The reward is λ everywhere. λ = 0.15 is close to today's rule, so the gain comes from raising it. Costs: the ±3% limits must widen; the cleanest plants get larger surpluses (15% of emissions at r = 0.5, against 3%); and under-reporting a tonne pays more, by the same λ. **Within ±3%,** 0.2X over ±15% would give 0.20 at r = 1, but nearly nothing to more plants at the edges.
 
