@@ -11,11 +11,18 @@ the notes TREATMENT.md, PERMITS.md and ../potent-gases/HFC23_PERMITS.md were mad
   python3 -I permit_reports.py outlets <outdir>               # outlet ids and names
   python3 -I permit_reports.py reports <outdir>               # open each quarterly report (needs Playwright)
   python3 -I permit_reports.py table   <outdir> [regex]       # rows of the saved reports, by outlet
+  python3 -I permit_reports.py pages   <dataid> <outdir> <first> <last>   # page images of the permit copy
 
 Be polite: one request at a time, three seconds apart (built in). The reports are pages drawn
 by script, so `reports` opens them in a headless Chromium through Playwright for Python
 (`pip install playwright`, run with that environment's interpreter); set CHROME_PATH if
 Playwright has no browser of its own. Everything else needs only curl.
+
+The permit copy (副本) is served as page images, a few hundred for a large site. Its contents
+page is near the front; the drawings (flow diagrams, site plan, a map that places each outlet id
+at its unit) are the last pages; the change record with dates comes just before them. It has no
+table linking production units to treatment units. `pages` prints how many pages there are and
+saves the ones asked for as PNG; reading them needs eyes or OCR.
 
 What the output can and cannot show: a named outlet shows that a unit is permitted, not that it
 runs; a zero may mean "idle", "below detection" or "not entered"; no report gives N2O or HFC-23
@@ -206,6 +213,25 @@ def table(outdir, pattern="."):
             print(outlet, "|", pollutant, "|", " | ".join(cells))
 
 
+def pages(dataid, outdir, first, last):
+    os.makedirs(outdir, exist_ok=True)
+    jar, show = os.path.join(outdir, "jar"), os.path.join(outdir, "show.html")
+    viewer = f"{BASE}/syssb/wysb/hpsp/hpsp-company-sewage!showImage.action?dataid={dataid}"
+    print("viewer", curl(["-c", jar, viewer], show), file=sys.stderr)
+    page = open(show, encoding="utf8", errors="replace").read()
+    pkid = re.search(r'id="pkid" value="([a-f0-9]{32})"', page)
+    count = re.search(r'id="imgCount" value="(\d+)"', page)
+    if not pkid:
+        sys.exit("no permit copy on the viewer page")
+    print("pages in the copy:", count.group(1) if count else "unknown")
+    for i in range(int(first), int(last) + 1):
+        out = os.path.join(outdir, f"page{i:03d}.png")
+        if os.path.exists(out) and os.path.getsize(out) > 0:
+            continue                                          # already saved: do not ask again
+        url = f"{BASE}/syssb/xkgg/xkgg!downFilePng.action?datafileid={pkid.group(1)}_{i}&fileType=pdffile&dataid={dataid}"
+        print(i, curl(["-b", jar, "-e", viewer, url], out))
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if len(a) >= 2 and a[0] == "search":
@@ -216,6 +242,8 @@ if __name__ == "__main__":
         outlets(a[1])
     elif len(a) == 2 and a[0] == "reports":
         reports(a[1])
+    elif len(a) == 5 and a[0] == "pages":
+        pages(a[1], a[2], a[3], a[4])
     elif len(a) in (2, 3) and a[0] == "table":
         table(a[1], a[2] if len(a) == 3 else ".")
     else:

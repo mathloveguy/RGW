@@ -12,6 +12,8 @@ The [Dezhou environmental acceptance report, pp. 5 and 17](https://www.hl-hengsh
 
 ## A conditional mass balance
 
+The plant's discharge permit fits this and adds no destruction unit. Its waste table lists a spent precious-metal catalyst from the "laughing-gas recovery unit" of the refined-acid project, and spent denitration catalyst from the nitrous-gas treatment units of that project and of phase III; it lists no catalyst for decomposing N₂O ([permit survey](PERMITS.md#what-the-permit-pages-add)). A furnace would leave no such trace.
+
 Use the production proxy above. Attribute all reported recovery to that production and assume no other sinks. The residual would be gas formed less recovered product. These are scenarios, without nitric acid emissions, other destruction or later product use.
 
 | N₂O formed per tonne of acid | Formed, kt | Recovered share | Remaining, kt | Remaining at 265, Mt CO₂e | At 310, Mt CO₂e |
