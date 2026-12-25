@@ -1,0 +1,41 @@
+diff --git a/pycontrails/models/dry_advection.py b/pycontrails/models/dry_advection.py
+index 32074506..7e38821f 100644
+--- a/pycontrails/models/dry_advection.py
++++ b/pycontrails/models/dry_advection.py
+@@ -20,7 +20,7 @@ from pycontrails.core.met_var import (
+ )
+ from pycontrails.core.vector import GeoVectorDataset
+ from pycontrails.models.cocip import contrail_properties, wind_shear
+-from pycontrails.physics import geo, thermo
++from pycontrails.physics import geo, thermo, units
+ 
+ 
+ @dataclasses.dataclass
+@@ -433,8 +433,9 @@ def _calc_geometry(
+     ds_dz = wind_shear.wind_shear(u_wind, u_wind_lower, v_wind, v_wind_lower, dz_m)
+ 
+     azimuth = vector["azimuth"]
+-    latitude = vector["latitude"]
+-    cos_a, sin_a = geo.azimuth_to_direction(azimuth, latitude)
++    # Angle ``a`` of the plume axis is measured counterclockwise from east
++    azimuth_rad = units.degrees_to_radians(azimuth)
++    sin_a, cos_a = np.cos(azimuth_rad), np.sin(azimuth_rad)
+ 
+     width = vector["width"]
+     depth = vector["depth"]
+diff --git a/tests/unit/test_dry_advection.py b/tests/unit/test_dry_advection.py
+index 9616cb6e..280936db 100644
+--- a/tests/unit/test_dry_advection.py
++++ b/tests/unit/test_dry_advection.py
+@@ -50,9 +50,9 @@ def test_dry_advection(
+     # Pin some values to ensure that the model is working as expected
+     abs = 0.1
+     if azimuth in (0.0, 180.0):
+-        assert np.nanmean(out["width"]) == pytest.approx(1018.5, abs=abs)
++        assert np.nanmean(out["width"]) == pytest.approx(763.6, abs=abs)
+     elif azimuth in (90.0, 270.0):
+-        assert np.nanmean(out["width"]) == pytest.approx(763.9, abs=abs)
++        assert np.nanmean(out["width"]) == pytest.approx(1026.3, abs=abs)
+     else:
+         assert "width" not in out
+ 

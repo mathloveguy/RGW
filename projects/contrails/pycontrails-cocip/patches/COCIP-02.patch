@@ -1,0 +1,78 @@
+diff --git a/pycontrails/models/cocip/cocip.py b/pycontrails/models/cocip/cocip.py
+index 06656a0a..70e0989a 100644
+--- a/pycontrails/models/cocip/cocip.py
++++ b/pycontrails/models/cocip/cocip.py
+@@ -2817,6 +2817,17 @@ def calc_timestep_contrail_evolution(
+     contrail_2["ef"] = energy_forcing_2
+     contrail_2["age"][energy_forcing_2 == 0.0] = np.timedelta64(0, "ns")
+ 
++    if params["contrail_contrail_overlapping"]:
++        # Sensitivity of EF to rf_net_2, used to correct EF once overlapping is known
++        contrail_2["d_ef_d_rf_net"] = contrail_properties.energy_forcing(
++            rf_net_t1=0.0,
++            rf_net_t2=1.0,
++            width_t1=width_1,
++            width_t2=width_2,
++            seg_length_t2=segment_length_2,
++            dt=dt,
++        )
++
+     if params["compute_atr20"]:
+         contrail_2["global_yearly_mean_rf"] = (
+             contrail_2["ef"] / constants.surface_area_earth / constants.seconds_per_year
+@@ -3058,6 +3069,7 @@ def _contrail_contrail_overlapping(
+ ) -> GeoVectorDataset:
+     """Mutate ``contrail`` to account for contrail-contrail overlapping effects."""
+ 
++    d_ef_d_rf_net = contrail.data.pop("d_ef_d_rf_net", None)
+     if not contrail:
+         return contrail
+ 
+@@ -3071,13 +3083,31 @@ def _contrail_contrail_overlapping(
+         rf_model_s2025=params["parametric_rf_model_s2025"],
+     )
+ 
++    # The overlap RF is computed without the enhancement factors
++    contrail.data.pop("rf_net_overlap")
++    rf_sw = contrail.data.pop("rf_sw_overlap") * params["rf_sw_enhancement_factor"]
++    rf_lw = contrail.data.pop("rf_lw_overlap") * params["rf_lw_enhancement_factor"]
++    rf_net = radiative_forcing.net_radiative_forcing(rf_lw, rf_sw)
++
++    # The EF was computed with the RF before overlapping. Waypoints with zero EF
++    # are discontinuous and remain zero.
++    delta_ef = d_ef_d_rf_net * (rf_net - contrail["rf_net"])
++    ef = np.where(contrail["ef"] == 0.0, 0.0, contrail["ef"] + delta_ef)
++
+     contrail.update(
+         rsr=contrail.data.pop("rsr_overlap"),
+         olr=contrail.data.pop("olr_overlap"),
+         tau_cirrus=contrail.data.pop("tau_cirrus_overlap"),
+-        rf_sw=contrail.data.pop("rf_sw_overlap"),
+-        rf_lw=contrail.data.pop("rf_lw_overlap"),
+-        rf_net=contrail.data.pop("rf_net_overlap"),
++        rf_sw=rf_sw,
++        rf_lw=rf_lw,
++        rf_net=rf_net,
++        ef=ef,
+     )
++    if params["compute_atr20"]:
++        rf_yearly = ef / constants.surface_area_earth / constants.seconds_per_year
++        contrail.update(
++            global_yearly_mean_rf=rf_yearly,
++            atr20=params["global_rf_to_atr20_factor"] * rf_yearly,
++        )
+ 
+     return contrail
+diff --git a/tests/unit/test_cocip.py b/tests/unit/test_cocip.py
+index ce342b31..8c4ecc39 100644
+--- a/tests/unit/test_cocip.py
++++ b/tests/unit/test_cocip.py
+@@ -1206,7 +1206,7 @@ def test_cocip_contrail_contrail_overlapping(
+     out = cocip.eval(fleet)
+ 
+     if contrail_contrail_overlapping:
+-        assert out["ef"].sum() == pytest.approx(621500.1e8, abs=8e7)
++        assert out["ef"].sum() == pytest.approx(621498.1e8, abs=8e7)
+     else:
+         assert out["ef"].sum() == pytest.approx(621502.1e8, abs=8e7)
+ 

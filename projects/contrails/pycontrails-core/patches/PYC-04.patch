@@ -1,0 +1,31 @@
+diff --git a/pycontrails/datalib/ecmwf/era5_model_level.py b/pycontrails/datalib/ecmwf/era5_model_level.py
+index 66592cd0..ea4abcc8 100644
+--- a/pycontrails/datalib/ecmwf/era5_model_level.py
++++ b/pycontrails/datalib/ecmwf/era5_model_level.py
+@@ -268,6 +268,12 @@ class ERA5ModelLevel(ECMWFAPI):
+             f"{'.'.join(sorted(self.variable_shortnames))}-"
+             f"{self.grid}"
+         )
++        # Only include non-default parameters to keep existing cached data valid
++        if self.product_type != "reanalysis":
++            members = ".".join(str(m) for m in sorted(self.ensemble_members or []))
++            string += f"-{self.product_type}-{members}"
++        if sorted(self.model_levels) != list(range(1, 138)):
++            string += f"-ml{'.'.join(str(level) for level in sorted(self.model_levels))}"
+ 
+         name = hashlib.md5(string.encode()).hexdigest()
+         cache_path = f"era5ml-{name}.nc"
+diff --git a/pycontrails/datalib/ecmwf/hres_model_level.py b/pycontrails/datalib/ecmwf/hres_model_level.py
+index 25d35f5c..18e759b0 100644
+--- a/pycontrails/datalib/ecmwf/hres_model_level.py
++++ b/pycontrails/datalib/ecmwf/hres_model_level.py
+@@ -311,6 +311,9 @@ class HRESModelLevel(ECMWFAPI):
+             f"{'.'.join(sorted(self.variable_shortnames))}-"
+             f"{self.grid}"
+         )
++        # Only include non-default parameters to keep existing cached data valid
++        if sorted(self.model_levels) != list(range(1, 138)):
++            string += f"-ml{'.'.join(str(level) for level in sorted(self.model_levels))}"
+ 
+         name = hashlib.md5(string.encode()).hexdigest()
+         cache_path = f"hresml-{name}.nc"

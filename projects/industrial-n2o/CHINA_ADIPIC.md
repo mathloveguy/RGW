@@ -20,7 +20,7 @@ Without treatment, the plants would release 220–291 kg per tonne.
 
 ## Why this matters now
 
-China plans to bring N₂O per tonne of adipic acid down to leading international levels [by 2030](https://www.mee.gov.cn/ywdt/zbft/202508/t20250830_1126406.shtml), and intends to write emission and monitoring standards. A national [technical guideline](https://openstd.samr.gov.cn/bzgk/std/nd?no=2984) takes effect on 1 May 2027. The [provisional clause check and gas balance](CHINA_COVERAGE.md) show how a 90% equipment rate can coexist with less than 90% destruction across the plant. It should cover the whole year, including days when the equipment is off. A limit of 5 kg would allow only about 1% of output to go untreated.
+China plans to bring N₂O per tonne of adipic acid down to leading international levels [by 2030](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202508/W020250829664854719353.pdf), and intends to study and draft emission and monitoring standards, without giving a date. A national [technical guideline](https://openstd.samr.gov.cn/bzgk/std/nd?no=2984) takes effect on 1 May 2027. The [provisional clause check and gas balance](CHINA_COVERAGE.md) show how a 90% equipment rate can coexist with less than 90% destruction across the plant. It should cover the whole year, including days when the equipment is off. A limit of 5 kg would allow only about 1% of output to go untreated.
 
 We found [no published decision that China's national carbon market will cover this gas](CHINA_ETS.md). Credits stop once destroying N₂O becomes a legal duty. Earlier Chinese projects lost their reason to run when [credit sales ended](README.md), so a legal limit is what would make this cut last. The verification reports say no law requires treatment. They do not mention the 2025 plan or the guideline.
 
@@ -58,4 +58,5 @@ A [recent paper](https://arxiv.org/html/2610.07542) reports two N₂O sources in
 - **Days not counted.** The low estimate assumes normal output during the listed venting times only. The high one assumes that all N₂O escaped on every day below 90%. Output may have been lower at those times. Zhonghao's report does not make clear whether its 1,266 tonnes already include some venting.
 - **What caused the cut.** The equipment started 5–16 months before the first counted day. We did not test whether the plants would have installed it without credits.
 - **Satellite source.** We read its position off the paper's Figure S3 with [`chongqing.py`](chongqing.py), so it is good to a few hundred metres. The paper shows a map only for 7 July 2025.
-- **Read only in search results:** the Chinese plan, the guideline's title and dates, and ClimeCo's announcement.
+- **Read in full on 25 December 2026:** the Chinese plan ([quotes](SOURCES_CHECK.md)).
+- **Read only in search results:** the guideline's title and dates, and ClimeCo's announcement.

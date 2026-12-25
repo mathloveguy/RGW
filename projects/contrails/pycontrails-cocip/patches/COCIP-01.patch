@@ -1,0 +1,98 @@
+diff --git a/pycontrails/models/cocip/cocip.py b/pycontrails/models/cocip/cocip.py
+index 06656a0a..40216219 100644
+--- a/pycontrails/models/cocip/cocip.py
++++ b/pycontrails/models/cocip/cocip.py
+@@ -414,8 +414,7 @@ class Cocip(Model):
+         # which is the positive direction for level
+         logger.debug("Downselect met for Cocip initialization")
+         level_buffer = 0, self.params["met_level_buffer"][1]
+-        met = self.source.downselect_met(self.met, level_buffer=level_buffer)
+-        met = add_tau_cirrus(met)
++        met = downselect_met_with_tau_cirrus(self.source, self.met, level_buffer=level_buffer)
+ 
+         # Prepare flight for model
+         self._process_flight(met)
+@@ -1083,8 +1082,7 @@ class Cocip(Model):
+             for coord in ("longitude", "latitude", "level")
+         }
+         logger.debug("Downselect met for start of Cocip evolution")
+-        met = self._downwash_contrail.downselect_met(self.met, **buffers)
+-        met = add_tau_cirrus(met)
++        met = downselect_met_with_tau_cirrus(self._downwash_contrail, self.met, **buffers)
+         rad = self._downwash_contrail.downselect_met(self.rad, **buffers)
+ 
+         calc_continuous(self._downwash_contrail)
+@@ -1217,7 +1215,6 @@ class Cocip(Model):
+         if met is None or time_end > met.indexes["time"].to_numpy()[-1]:
+             logger.debug("Downselect met at time_end %s within Cocip evolution", time_end)
+             met = self._definitely_downselect_met_or_rad(self.met, latest_contrail, time_end)
+-            met = add_tau_cirrus(met)
+ 
+         if rad is None or time_end > rad.indexes["time"].to_numpy()[-1]:
+             logger.debug("Downselect rad at time_end %s within Cocip evolution", time_end)
+@@ -1264,6 +1261,8 @@ class Cocip(Model):
+             max(np.timedelta64(0, "ns"), time_end - vector["time"].max()),
+         )
+ 
++        if met is self.met:
++            return downselect_met_with_tau_cirrus(vector, met, **buffers)
+         return vector.downselect_met(met, **buffers)
+ 
+     def _create_downwash_contrail(self) -> GeoVectorDataset:
+@@ -1721,6 +1720,25 @@ def add_tau_cirrus(met: MetDataset) -> MetDataset:
+     return met
+ 
+ 
++def downselect_met_with_tau_cirrus(
++    vector: GeoVectorDataset,
++    met: MetDataset,
++    *,
++    level_buffer: tuple[float, float],
++    **buffers: Any,
++) -> MetDataset:
++    """Downselect ``met`` to ``vector`` and ensure "tau_cirrus" is attached.
++
++    The "tau_cirrus" variable is an optical depth accumulated from the top of the
++    met domain. It must therefore be computed over all levels of ``met`` *before*
++    levels above ``vector`` are dropped.
++    """
++    if "tau_cirrus" not in met.data:
++        met = vector.downselect_met(met, level_buffer=(np.inf, np.inf), **buffers)
++        met = add_tau_cirrus(met)
++    return vector.downselect_met(met, level_buffer=level_buffer, **buffers)
++
++
+ def _process_rad(rad: MetDataset) -> MetDataset:
+     """Process radiation specific variables for model.
+ 
+diff --git a/pycontrails/models/cocipgrid/cocip_grid.py b/pycontrails/models/cocipgrid/cocip_grid.py
+index c517a837..a80f12f0 100644
+--- a/pycontrails/models/cocipgrid/cocip_grid.py
++++ b/pycontrails/models/cocipgrid/cocip_grid.py
+@@ -224,7 +224,6 @@ class CocipGrid(models.Model):
+         self.set_source(source)
+ 
+         self.met, self.rad = _downselect_met(self.source, self.met, self.rad, self.params)
+-        self.met = cocip.add_tau_cirrus(self.met)
+         self._check_met_covers_source()
+ 
+         # Save humidity scaling type to output attrs
+@@ -2491,7 +2490,7 @@ def _downselect_met(
+ 
+     if not params["downselect_met"]:
+         logger.debug("Avoiding downselecting met because params['downselect_met'] is False")
+-        return met, rad
++        return cocip.add_tau_cirrus(met), rad
+ 
+     logger.debug("Downselecting met domain to vector points")
+ 
+@@ -2505,7 +2504,8 @@ def _downselect_met(
+     t0 = time_buffer[0]
+     t1 = time_buffer[1] + params["max_age"] + params["dt_integration"]
+ 
+-    met = source.downselect_met(
++    met = cocip.downselect_met_with_tau_cirrus(
++        source,
+         met,
+         latitude_buffer=latitude_buffer,
+         longitude_buffer=longitude_buffer,

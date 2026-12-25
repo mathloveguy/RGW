@@ -26,7 +26,7 @@ The ESG example equates recovery to 5.4407 million tonnes CO₂e, implying about
 
 ## Why an overpass cannot settle the annual total
 
-The [satellite study](https://arxiv.org/html/2610.07542) puts the Dezhou source at 19.6 t/h in August 2026 and about 19.2 t/h on four EMIT days between June 2025 and May 2026. It identifies the city, without naming the operator. Even at design capacity, 300 kg/t spread evenly across 8,760 hours gives 18.03 t/h before recovery. Capacity is an annual rating, not an hourly ceiling.
+The [satellite study](https://arxiv.org/html/2610.07542) puts the Dezhou source at 19.6 t/h (range 17.7–21.2) on 9 August 2026. It also gets 19.2 t/h from one averaged picture of four EMIT days between June 2025 and May 2026, with no range given. It identifies the city, without naming the operator. Even at design capacity, 300 kg/t spread evenly across 8,760 hours gives 18.03 t/h before recovery. Capacity is an annual rating, not an hourly ceiling.
 
 Extending 19.6 t/h to a full year would give 171,696 tonnes, or 45.50 Mt CO₂e at 265 and 53.23 Mt at 310. The latter exceeds the entire 2025 direct total. The time periods, boundaries and factor differ. The earlier full-output comparison cannot establish an annual emissions share or an upper bound. Seek actual operating hours, line output and stack measurements on the observation dates.
 

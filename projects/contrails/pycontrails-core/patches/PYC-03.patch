@@ -1,0 +1,13 @@
+diff --git a/pycontrails/core/flight.py b/pycontrails/core/flight.py
+index c6d10149..78dc6178 100644
+--- a/pycontrails/core/flight.py
++++ b/pycontrails/core/flight.py
+@@ -1125,7 +1125,7 @@ class Flight(GeoVectorDataset):
+             )
+ 
+         # If the flight has large gap(s), then call resample and fill, then filter altitude
+-        max_gap = np.max(seg_duration)
++        max_gap = np.nanmax(seg_duration)
+         if max_gap > 300.0:
+             # Ignore warning in intermediate resample
+             with warnings.catch_warnings():

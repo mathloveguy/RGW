@@ -1,0 +1,13 @@
+diff --git a/pycontrails/models/cocip/output_formats.py b/pycontrails/models/cocip/output_formats.py
+index 4b25bf51..faaf9af5 100644
+--- a/pycontrails/models/cocip/output_formats.py
++++ b/pycontrails/models/cocip/output_formats.py
+@@ -1008,7 +1008,7 @@ def time_slice_statistics(
+         "n_waypoints_forming_contrails": len(flight_waypoints.filter(is_sac)),
+         "n_waypoints_forming_persistent_contrails": len(flight_waypoints.filter(is_persistent)),
+         "n_waypoints_with_persistent_contrails_at_t_end": len(contrails.filter(is_at_t_end)),
+-        "n_contrail_waypoints_at_night": len(contrails.filter(is_at_t_end)),
++        "n_contrail_waypoints_at_night": len(contrails.filter(is_night_time)),
+         "pct_contrail_waypoints_at_night": (
+             len(contrails.filter(is_night_time)) / len(contrails) * 100
+         ),

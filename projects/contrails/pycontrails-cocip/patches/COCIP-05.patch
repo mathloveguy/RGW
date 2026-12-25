@@ -1,0 +1,20 @@
+diff --git a/pycontrails/models/cocipgrid/cocip_grid.py b/pycontrails/models/cocipgrid/cocip_grid.py
+index c517a837..2f24d75d 100644
+--- a/pycontrails/models/cocipgrid/cocip_grid.py
++++ b/pycontrails/models/cocipgrid/cocip_grid.py
+@@ -1736,9 +1736,13 @@ def calc_evolve_one_step(
+     cocip.calc_contrail_properties(
+         next_contrail,
+         effective_vertical_resolution=params["effective_vertical_resolution"],
+-        wind_shear_enhancement_exponent=params["wind_shear_enhancement_exponent"],
++        wind_shear_enhancement_exponent=curr_contrail.get(
++            "wind_shear_enhancement_exponent", params["wind_shear_enhancement_exponent"]
++        ),
+         turbulent_vertical_velocity_scale=params["turbulent_vertical_velocity_scale"],
+-        sedimentation_impact_factor=params["sedimentation_impact_factor"],
++        sedimentation_impact_factor=curr_contrail.get(
++            "sedimentation_impact_factor", params["sedimentation_impact_factor"]
++        ),
+         radiative_heating_effects=False,  # Not yet supported in CocipGrid
+         max_horizontal_diffusivity=params["max_horizontal_diffusivity"],
+         max_vertical_diffusivity=params["max_vertical_diffusivity"],

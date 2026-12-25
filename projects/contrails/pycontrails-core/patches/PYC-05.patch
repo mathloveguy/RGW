@@ -1,0 +1,14 @@
+diff --git a/pycontrails/models/humidity_scaling/humidity_scaling.py b/pycontrails/models/humidity_scaling/humidity_scaling.py
+index 2ae9e7b4..600a41aa 100644
+--- a/pycontrails/models/humidity_scaling/humidity_scaling.py
++++ b/pycontrails/models/humidity_scaling/humidity_scaling.py
+@@ -628,6 +628,9 @@ class HumidityScalingByLevel(HumidityScaling):
+         level = air_pressure / 100.0
+         fp = [rhi_adj_stratosphere, rhi_adj_mid_troposphere]
+         rhi_adj = np.interp(level, xp=xp, fp=fp)
++        if isinstance(level, xr.DataArray):
++            # np.interp drops the dimensions needed for broadcasting
++            rhi_adj = level.copy(data=rhi_adj.astype(specific_humidity.dtype))
+ 
+         q = specific_humidity / rhi_adj
+         rhi = thermo.rhi(q, air_temperature, air_pressure)

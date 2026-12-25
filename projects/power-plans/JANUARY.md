@@ -68,6 +68,20 @@ The [commission’s participation page](https://www.michigan.gov/mpsc/commission
 
 For written questions, use the two separate docket drafts above. The supporting calculations are in the [capacity sale comparison](MICHIGAN_SALES.md), [evening shortfall analysis](DTE_FLEX.md) and [capture and storage study](DTE_STORAGE.md).
 
+## Federal notices swept, 25 December 2026
+
+**No other federal climate rule is open for comment into 2027.** We read every daily Federal Register issue from 2 November to 23 December 2026 (36 issues, [bulk XML](https://www.govinfo.gov/bulkdata/FR)) and kept each rule, proposal or notice whose dates mention 2027 and whose title or summary matches a list of energy and climate words. That left 64 documents, almost all licence notices and paperwork renewals.
+
+| Document | Comment date | Why it matters or not |
+|---|---|---|
+| [TVA, New Build Capacity 2032](TVA_SCOPE.md) (11 December) | 29 January 2027 | Already item 3 above |
+| Pipeline safety agency, proposed changes to rules for liquefied natural gas plants (3 November) | 4 January 2027 | Safety rules for LNG plants. We have not studied it |
+| EPA, approval of an Albuquerque plan for "designated facilities" (23 December) | 22 January 2027 | A local plan under existing federal limits. Not read |
+| Energy Department, renewal of a data form (15 December) | 14 January 2027 | Paperwork renewal |
+| Interior Department, oil and gas measurement records (23 December) | 22 February 2027 | Paperwork renewal |
+
+The sweep finds only what the register prints. It misses state dockets, agency web forms such as California's, and anything published before 2 November with a later date. The word list and the code are in [`fr_scan.py`](fr_scan.py): `python3 -I fr_scan.py XML_DIR out.csv`.
+
 ## What to check next
 
 If the owners publish a binding last coal date, [shift the review to replacement bids](IDAHO_BRIDGER.md#what-would-change-the-priority). Otherwise check whether the next avoidable fuel commitment comes before the operating budget review. Check [Indiana’s February 2 meeting](NIPSCO.md) for separate coal dates. Record a reply, a revised model, a binding decision, delivered power and measured emissions as different outcomes. The [EPA data note](EGRID_NOTE.md) is lower urgency. Match output and emissions periods before using a plant rate in any filing.

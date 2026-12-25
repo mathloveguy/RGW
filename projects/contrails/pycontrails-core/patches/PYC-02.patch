@@ -1,0 +1,73 @@
+diff --git a/pycontrails/datalib/gfs/gfs.py b/pycontrails/datalib/gfs/gfs.py
+index 53cf0a45..827c394c 100644
+--- a/pycontrails/datalib/gfs/gfs.py
++++ b/pycontrails/datalib/gfs/gfs.py
+@@ -65,6 +65,9 @@ _IDX_NAMES = {
+ #: Level in the ``.idx`` file for each single-level type
+ _IDX_LEVELS: dict[str | None, str] = {"surface": "surface", "nominalTop": "top of atmosphere"}
+ 
++#: Variables provided as an average over the current 6-hour bucket
++_TOA_RADIATION = (TOAUpwardShortwaveRadiation, TOAUpwardLongwaveRadiation)
++
+ #: Number of timesteps downloaded concurrently
+ _MAX_WORKERS = 4
+ 
+@@ -683,6 +686,16 @@ class GFSForecast(metsource.MetDataSource):
+         else:
+             ds = ds.sel(level=self.pressure_levels)
+ 
++        # Top of atmosphere fluxes are averages over a 6-hour bucket, not instantaneous values
++        if any(v in _TOA_RADIATION for v in self.variables):
++            if all(v in _TOA_RADIATION for v in self.variables):
++                ds = _deaverage_radiation(ds, self.forecast_time)
++            else:
++                warnings.warn(
++                    "GFS radiation is averaged from the start of a 6-hour bucket. The averages "
++                    "are only converted when radiation variables are requested on their own."
++                )
++
+         # harmonize variable names
+         ds = met.standardize_variables(ds, self.variables)
+ 
+@@ -692,6 +705,41 @@ class GFSForecast(metsource.MetDataSource):
+         return met.MetDataset(ds, **kwargs)
+ 
+ 
++def _deaverage_radiation(ds: xr.Dataset, forecast_time: datetime) -> xr.Dataset:
++    """Convert GFS bucket averages to interval means stamped at the interval midpoint.
++
++    At forecast step ``s``, GFS radiation is the average since the last bucket reset, which
++    occurs every 6 hours (steps 0-1, 0-2, ..., 0-6, 6-7, ...). The mean over the interval since
++    the previous available step in the same bucket is recovered by differencing. If the previous
++    step is not in the same bucket, the average already covers the interval of interest.
++
++    As with ECMWF radiation, the last midpoint precedes the last requested time.
++    """
++    step = (ds["time"].values - np.datetime64(forecast_time, "ns")) / np.timedelta64(1, "h")
++    bucket = 6.0 * np.floor((step - 1e-6) / 6.0).clip(min=0.0)
++    start = bucket.copy()
++    same_bucket = bucket[1:] == bucket[:-1]
++    start[1:][same_bucket] = step[:-1][same_bucket]
++    start[step == 0.0] = 0.0  # radiation is nan at step 0
++
++    def to_da(arr: np.ndarray) -> xr.DataArray:
++        return xr.DataArray(arr.astype(np.float32), dims="time", coords={"time": ds["time"]})
++
++    total = ds * to_da(step - bucket)
++    # The accumulated flux is 0 at the start of a bucket, and also for the (nan) step 0
++    previous = total.shift(time=1).where(to_da(start - bucket) > 0.0, 0.0)
++    out = (total - previous) / to_da(np.where(step == 0.0, np.nan, step - start))
++    out = out.clip(min=0.0)  # differencing packed GRIB values can give values just below 0
++    for name in ds.data_vars:
++        out[name] = out[name].transpose(*ds[name].dims).assign_attrs(ds[name].attrs)
++
++    midpoint = np.round((step + start) / 2.0 * 3600.0).astype("timedelta64[s]")
++    time_attrs = {**ds["time"].attrs, "shift_radiation_time": "variable"}
++    out = out.assign_coords(time=np.datetime64(forecast_time, "ns") + midpoint)
++    out["time"].attrs.update(time_attrs)
++    return out.assign_attrs(ds.attrs)
++
++
+ def _progress[T](iterable: collections.abc.Iterable[T], total: int) -> collections.abc.Iterable[T]:
+     """Wrap ``iterable`` in a tqdm progress bar."""
+     try:

@@ -11,7 +11,7 @@ EXAMPLE = round(RECOVERY_EQ / RECOVERY)
 RATES = (0.220, 0.291, 0.300)  # peer endpoints, then the nitric oxidation default
 PROXY = DESIGN * UTILIZATION
 TANAGER = (19.6, 17.7, 21.2)  # central and reported endpoints, t N2O/h
-EMIT = 19.2  # mean of four sampled days
+EMIT = 19.2  # one rate from the averaged picture of four days; no range given
 
 
 def main():
