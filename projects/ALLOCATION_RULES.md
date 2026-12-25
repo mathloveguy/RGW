@@ -52,6 +52,27 @@ If the spread rises strictly to its peak and falls strictly after it, only a pas
 
 **Which constraint binds therefore depends on a number that we have not seen published.** For a bell-shaped spread of 5%, doubling the coefficient under the present ±3% limit nearly doubles the average reward (0.15 to 0.29); the band where the coefficient applies narrows from ±20% to ±10%. At a spread of 20%, no single curve lifts the average above 0.12 until the limit widens. **That figure depends on the shape, not only the spread:** with the same 20% standard deviation the ceiling is 0.09 for a flat spread and 0.21 for a sharply peaked (Laplace) one. A larger coefficient pays unevenly, more near the balance value and ±0.03 further out, and near the balance value it raises the gain from under-reporting by as much. The table centres the bell on the balance value; recomputing that value so that allowances equal emissions moves the entries by less than 0.01.
 
+## A balance value computed from the sector's own emissions pays a large plant less
+
+The section above holds the balance value fixed. China's plan defines it after the year, as the intensity at which a sector's allowances equal its emissions. So a plant's own cut moves it.
+
+**Claim.** If a rule makes the sector's positions sum to zero whatever the emissions, a plant's reward for a cut equals what the other plants lose: ρ_j = Σ_{i≠j} ∂N_i/∂E_j. A sector of one plant earns nothing.
+
+**Proof.** ΣN_i = 0 for all emissions, so its derivative in E_j is zero, and ρ_j = −∂N_j/∂E_j. ∎
+
+**Two cases,** with q for output, e = E/q for intensity and s_j for a plant's share of output:
+
+- **Benchmark times output, counted in full, with the benchmark set to the sector's average** B = ΣE/Σq. Then N_j = Bq_j − E_j and **ρ_j = 1 − s_j.** Weighted by output, the average reward is **1 − H**, where H = Σs_j² is the Herfindahl index.
+- **The present formula without its ±3% limits,** N_j = λE_j(1 − e_j/B). Balance requires B = Σ(E_i²/q_i)/ΣE_i, the emission-weighted mean intensity, and **ρ_j = λ(2r_j − 1)(1 − τ_j)**, where r_j = e_j/B and τ_j is the plant's share of Σ(E_i²/q_i). The first two factors are the reward at a fixed value.
+
+**A lag only delays it.** If each year's value is computed from the year before, a lasting cut keeps 1 in its first year and 1 − s_j in each later year.
+
+**Where it matters.** With hundreds of units in a sector, shares are small. Adipic acid differs. By 2025 output the Chongqing plant made 52–53% of China's acid ([national note](industrial-n2o/NATIONAL.md)). Under a self-balancing benchmark it would keep 0.47–0.48 of the price for each tonne destroyed. The output-weighted average over all plants would lie between 0.60 and 0.70; the split among smaller plants is unknown. At 89 yuan [S] that still exceeds published treatment costs of 1–11 yuan ([routes](industrial-n2o/ROUTES.md)), so destruction would still pay. But the largest source would feel half the price, and the other half of each tonne it destroys would come out of the other plants' allowances.
+
+**Fix.** Use a number fixed in advance and not recomputed from the same plants' results. Or compute each plant's value from the other plants only: that gives ρ = 1, but positions no longer sum exactly to zero.
+
+**Known in another setting.** For emission charges refunded in proportion to output, as with Sweden's NOx charge, the dilution by output share is established ([Fischer 2011](https://doi.org/10.1016/j.reseneeco.2010.04.011); bibliographic record checked, text not re-read). We have not seen it applied to China's balance value.
+
 ## If reports can be falsified, how weak should the reward be?
 
 **The best defence of a weak reward is data fraud, so it deserves a number.** A textbook toy model gives one. A plant can lower its reported emissions by a real cut a, at cost a²/2α, or by hiding m tonnes, at an expected cost m²/2μ in effort and penalties. With a reward of ρ allowances per reported tonne and price p it chooses a = αρp and m = μρp. Let a real tonne be worth D to society and a hidden tonne cost it L. Welfare D·a − a²/2α − L·m − m²/2μ is greatest at
@@ -113,6 +134,7 @@ Read only in search results, in a [screen of 28 systems](china-ets/OTHER_MARKETS
 - **Derived:** the test, the bound and each ρ, by the session lead; derived again by a second AI session. The script checks the slopes by finite differences. Its random search only tests the algebra of the bound.
 - **Added after that check:** the section on a sector's average reward, derived by the session lead and checked by the script (numerical integration and a search over rule shapes). A [third AI pass](ALLOCATION_RULES_VERIFY.md) re-derived it and corrected one table entry and several conditions.
 - **Added last, then given a second AI check:** the section on falsified reports. A [further AI session](ALLOCATION_RULES_VERIFY2.md) re-derived every formula by hand, recomputed each number and compared article 22 with the text on the ministry's site. The formulas and numbers held; it corrected the reading of the fixed fine and added conditions to several sentences. The script checks the optima by brute force; the model's assumptions are the section's own, and nothing in it is measured.
+- **Added on the evening of 25 December, with no second AI check yet:** the section on a self-balancing value. The script checks both closed forms, and the identity with the other plants' loss, by finite differences in 200 random sectors, and computes the adipic acid figures. The output figures are capacity times reported utilisation.
 - **Read in the original,** by the sessions that wrote the four notes: Chongqing's plans (as copied by a carbon news site), China's 2025–2026 allocation plan, and Korea's Act, Decree (article 29) and Notice 2026-108 on law.go.kr. Each note records a second AI check. This note's second check compared it with those notes, not with the legal texts.
 - **Read only in search results:** Mexico, Japan and the local percentage limits.
 - **Not new in principle:** that allocation tied to own emissions changes the incentive to cut is textbook economics ([Böhringer and Lange 2005](https://doi.org/10.1016/j.euroecorev.2004.06.006); [Rosendahl 2008](https://doi.org/10.1016/j.jeem.2007.12.003); bibliographic records checked, texts not read). The bound is two lines of algebra. A short search (25 December, summaries only) did not find it stated, which is weak evidence that it is new.

@@ -364,4 +364,74 @@ print("  fixed fine of 0.5-2 million yuan, share caught at which cheating stops 
 print("  if the fine were counted on the full price of each hidden tonne: q needed = rho/(rho+f):",
       ", ".join(f"rho = {r}, f = {f}: {100 * r / (r + f):.1f}%" for r in (0.15, 1) for f in (5, 10)))
 
+# A balance value computed after the year from the sector's own emissions moves with each plant's cut.
+# (a) Any rule whose positions sum to zero: a plant's reward equals what the other plants lose.
+# (b) Benchmark x output counted in full, benchmark = sector average intensity: rho_j = 1 - s_j
+#     (s_j = share of output); the output-weighted mean is 1 - H, H = sum of squared shares.
+# (c) The national formula without its limits, N_j = lam E_j (1 - e_j/B): balance needs
+#     B = sum(E^2/q)/sum(E), and rho_j = lam (2 r_j - 1)(1 - tau_j), tau_j = share of sum(E^2/q).
+def n_benchmark(E, q):
+    B = sum(E) / sum(q)
+    return [B * qi - Ei for qi, Ei in zip(q, E)]
+
+
+def n_national_free(E, q, lam=0.15):
+    B = sum(Ei * Ei / qi for Ei, qi in zip(E, q)) / sum(E)
+    return [lam * Ei * (1 - (Ei / qi) / B) for Ei, qi in zip(E, q)]
+
+
+def d_own_and_others(rule, E, q, j):
+    h = 1e-6 * E[j]
+    up, dn = list(E), list(E)
+    up[j] += h
+    dn[j] -= h
+    d = [(u - v) / (2 * h) for u, v in zip(rule(up, q), rule(dn, q))]
+    return -d[j], sum(d) - d[j]            # reward of plant j; loss of all the others per tonne j emits less
+
+
+random.seed(11)
+gap = 0.0
+for _ in range(200):
+    n = random.randint(2, 30)
+    q = [random.uniform(1, 10) for _ in range(n)]
+    E = [qi * random.uniform(0.2, 3.0) for qi in q]
+    j = random.randrange(n)
+    s = [qi / sum(q) for qi in q]
+    S2 = sum(Ei * Ei / qi for Ei, qi in zip(E, q))
+    B = S2 / sum(E)
+    tau = [Ei * Ei / qi / S2 for Ei, qi in zip(E, q)]
+    sig = [Ei / sum(E) for Ei in E]
+    for rule, closed in ((n_benchmark, 1 - s[j]),
+                         (n_national_free, 0.15 * (2 * E[j] / q[j] / B - 1) * (1 - tau[j]))):
+        assert abs(sum(rule(E, q))) < 1e-9 * sum(E)                   # positions sum to zero
+        own, others = d_own_and_others(rule, E, q, j)
+        gap = max(gap, abs(own - closed), abs(own - others))          # (b), (c) and (a)
+    mean_b = sum(si * (1 - si) for si in s)
+    assert abs(mean_b - (1 - sum(si * si for si in s))) < 1e-12
+    mean_c = sum(g * 0.15 * (2 * Ei / qi / B - 1) * (1 - tj) for g, Ei, qi, tj in zip(sig, E, q, tau))
+    assert abs(mean_c - 0.15 * (1 - 2 * sum(x * x for x in tau) + sum(a * b for a, b in zip(sig, tau)))) < 1e-12
+assert gap < 1e-6
+print("\nA balance value computed from the sector's own emissions (200 random sectors of 2-30 plants):")
+print(f"  largest gap between the numerical reward and 1 - s, lam(2r-1)(1-tau) or the others' loss: {gap:.1e}")
+
+# Adipic acid, 2025 output in thousand tonnes: Chongqing 1,355 x 100.76%, Dezhou 526.6 x 89.96%,
+# China 2,570-2,650 (industrial-n2o/NATIONAL.md). The other plants' split is unknown, so H is bounded:
+# at least the two known squares, at most those plus the square of all the rest as one plant.
+cq, dz = 1355 * 1.0076, 526.6 * 0.8996
+keep, mean_lo, mean_hi = [], [], []
+for total in (2570, 2650):
+    s1, s2 = cq / total, dz / total
+    rest = 1 - s1 - s2
+    keep.append(1 - s1)
+    mean_lo.append(1 - s1 * s1 - s2 * s2 - rest * rest)
+    mean_hi.append(1 - s1 * s1 - s2 * s2)
+print(f"  adipic acid, 2025 output: largest plant's share {100 * cq / 2650:.1f}-{100 * cq / 2570:.1f}%, "
+      f"so it would keep {min(keep):.2f}-{max(keep):.2f}; output-weighted mean between "
+      f"{min(mean_lo):.2f} and {max(mean_hi):.2f}")
+assert 0.46 < min(keep) and max(keep) < 0.49 and 0.59 < min(mean_lo) and max(mean_hi) < 0.71
+cap_lo, cap_hi = 1355 / 4425, 1355 / 4082                              # share of all listed capacity
+print(f"  by listed capacity instead: share {100 * cap_lo:.0f}-{100 * cap_hi:.0f}%, keeps "
+      f"{1 - cap_hi:.2f}-{1 - cap_lo:.2f}")
+
+
 print("\nall checks passed")
