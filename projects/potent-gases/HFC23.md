@@ -115,4 +115,4 @@ The draft also used the design destruction rate (6.2.1). The final text added a 
 - **Read only in search results:** China's 778,000 t output and its controlled-use quota (used for the feedstock share).
 - **Calculated:** the path table and gap figures, by [hfc23.py](hfc23.py).
 - **Second check:** a second AI session rechecked it on 25 December 2026. It replaced the headline and the claim that downtime gaps do not exist on paper, added four missed draft-to-final differences (laboratory accreditation, reporting deadline, GB 18484, sales form), corrected the drafts' 1% comparison, added the Article 38 fine and removed two unverified remarks about Russia.
-- **Unknown:** GB/T 7375; Russian, Chinese and Indian climate reports at first hand; how verifiers treat burner stops; any plant's data.
+- **Unknown:** GB/T 7375; Russian, Chinese and Indian climate reports at first hand; how verifiers treat burner stops; any plant's HFC-23 flows. Months in which named burners were on or off in 2026 are public: see [HFC23_PERMITS.md](HFC23_PERMITS.md).
