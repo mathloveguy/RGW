@@ -15,12 +15,13 @@ Added 25 December 2026. AI checks of public documents, without independent revie
 | [The rule](CHONGQING.md), with [source quotes](SOURCES_CHECK.md) | Chongqing's carbon market, the only one in China that covers N₂O, gives allowances equal to verified emissions | Shows the missing reward, not the amount released |
 | [The market's totals](CAP.md) | The ministry reports 148.64 million tonnes covered for 299 firms. We estimate their CO₂ at about 58 (34–99) | Support by elimination. Rests on our rough CO₂ estimate |
 | [Company filings](HUAFENG.md), with [page images](evidence/README.md) | The plant's parent published direct emissions of 88.4 million tonnes for 2023, then 4.0 million for the same year | No report says what its total contains |
+| [China's inventory](HUAFENG.md#what-chinas-national-inventory-implies-for-2021) | China's report to the UN counts 121 Mt CO₂e from adipic acid in 2021, or 242 kg of N₂O per tonne: about four-fifths of what forms. The plant made 40% of that year's output | Stops at 2021. The next report is due by 31 December 2026 |
 | [Satellite passes](SATELLITE.md) | A preprint's two passes at Chongqing fit little treatment on those days. Public scene lists show passes and clear scenes the paper does not report | Two passes; wind models disagree |
 | [Costs and rule designs](ROUTES.md) | Treatment costs about 1–11 yuan per tonne of CO₂e. A benchmark with shortfalls counted in full, or a permit limit, would make it pay | The market cannot absorb one plant's shortfall |
 | [Trade and buyers](TRADE.md) | Foreign buyers have little hold. The EU's border charge does not cover adipic acid | Buyers of the acid are not named |
 | [Earlier publications and contacts](outreach/PRIOR_WORK.md), [unsent notes](outreach/NOTES.md) | Each ingredient is public. We found no one who has combined them | Chinese paywalled sources were out of reach |
 
-Other Chinese plants are in [CHINA_ADIPIC.md](CHINA_ADIPIC.md), [CHINA_COVERAGE.md](CHINA_COVERAGE.md) and [DEZHOU.md](DEZHOU.md). The national market's treatment of N₂O is in [CHINA_ETS.md](CHINA_ETS.md).
+Other Chinese plants are in [CHINA_ADIPIC.md](CHINA_ADIPIC.md), [CHINA_COVERAGE.md](CHINA_COVERAGE.md) and [DEZHOU.md](DEZHOU.md). Nitric acid and caprolactam are sized in [CHINA_OTHER_N2O.md](CHINA_OTHER_N2O.md) (19–53 Mt together; no separate lever found). The national market's treatment of N₂O is in [CHINA_ETS.md](CHINA_ETS.md).
 
 ## Verdigris
 

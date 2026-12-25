@@ -116,6 +116,23 @@ def main():
         print(f"  two units at most, {y}: {200 * UNIT_N2O / (acid(y) * FACTORS[0]):.0f}%")
     print(f"  2025, 257,900 t (parent company only, probably): {least_destroyed(ENV_REPORT_CO2E, 2025):.1f}%")
 
+    # China's first biennial transparency report (December 2024), printed pp. 42-44:
+    # adipic acid N2O 99.773 and 121.142 Mt CO2e at a warming value of 265; output 1.554 and 1.889 Mt.
+    print("\nNational inventory against this plant, 2021")
+    nat_co2e, nat_acid, unc = 121.142e6, 1.889e6, 0.141
+    nat_n2o = nat_co2e / 265
+    own = acid(2021)
+    print(f"  national factor: {1e3 * nat_n2o / nat_acid:.0f} kg N2O per t of acid "
+          f"({100 * nat_n2o / nat_acid / 0.3:.0f}% of 300); 2020: {1e3 * 99.773e6 / 265 / 1.554e6:.0f}")
+    print(f"  plant share of national output: {100 * own / nat_acid:.0f}%")
+    for label, n in (("central", nat_n2o), ("inventory 14.1% lower", nat_n2o * (1 - unc))):
+        for other_factor in (0.300, 0.320):
+            least = n - (nat_acid - own) * other_factor
+            print(f"  {label}, other plants venting {1e3 * other_factor:.0f} kg/t: plant at least "
+                  f"{least / 1e3:.0f} kt N2O, {1e3 * least / own:.0f} kg/t, "
+                  f"{100 * least / (own * 0.3):.0f}% of what forms at 300, {least * 265 / 1e6:.0f} Mt CO2e")
+    print(f"  plant at the national factor: {nat_n2o / nat_acid * own * 265 / 1e6:.0f} Mt CO2e")
+
 
 if __name__ == "__main__":
     main()

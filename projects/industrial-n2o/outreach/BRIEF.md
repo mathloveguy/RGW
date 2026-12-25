@@ -24,6 +24,8 @@
 
 **These are not three independent proofs.** The first two may both rest on the company's own accounting, using the same default of 300 kg of N₂O per tonne of acid. Both would then show gas formed, not gas released. Only the satellite measured anything at the site.
 
+**A fourth record is national and covers only 2021.** China's [first transparency report](https://unfccc.int/sites/default/files/resource/The%20People%E2%80%99s%20Republic%20of%20China%20First%20Biennial%20Transparency%20Report%20on%20Climate%20Change.pdf) to the UN (printed pp. 42–44) counts 121 million tonnes of CO₂e from adipic acid that year: 242 kg of N₂O per tonne of acid, about four-fifths of what forms. The plant made about 40% of that output. Even if every other plant vented all its gas, the plant would have released about half of its own for the national figure to hold ([working](../HUAFENG.md#what-chinas-national-inventory-implies-for-2021); as little as 13% at the edge of the report's stated uncertainty). This says nothing about 2023 or later. The next report is due by 31 December 2026.
+
 ## The strongest innocent explanation
 
 The high totals may be desk estimates of gas formed, with treatment left out. Matching allowances give little reason to document treatment. The later 4.0 million may be a corrected figure: the group trained staff with a carbon-accounting consultancy in October 2024. More units may run than the two counted in 2023, and a gas company recovers some N₂O for sale (capacity 20,000 tonnes a year [S]). The satellite may have caught untypical hours, or its wind may be wrong.

@@ -54,7 +54,7 @@ Let *r* be own intensity divided by the balance value, *Q* output, *BP* the bala
 - **A large firm's own effect.** Its cuts lower the balance value. If all plants are inside the band, the reward is multiplied by 1 − w·r, where *w* is the firm's share of sector emissions: a 5% share loses about 5%, and usually a little more if some plants are outside. If a whole sector cuts equally, nobody gains.
 - **EU comparison (general knowledge).** Free allocation there follows a product benchmark and past output, updated when output changes. It does not depend on the plant's current emissions, so a tonne cut frees one allowance.
 
-**Captured CO₂ earns nothing under the current accounting rules.** The guidelines for [steel](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202501/W020250124388842647934.pdf), [cement](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202409/W020240914705756032366.pdf), [aluminium](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202409/W020240914705758174865.pdf) and [power](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202606/W020260629673485282202.pdf) calculate emissions from fuel and materials and never mention capture or storage. On 18 December 2026 the ministry [said](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk13/202612/t20261218_1190114.html) it is still "积极探索CCUS项目纳入全国碳市场的潜在路径" (exploring possible ways to bring capture projects into the market). That could mean voluntary credits instead of a deduction.
+**Captured CO₂ earns nothing under the current accounting rules.** The guidelines for [steel](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202501/W020250124388842647934.pdf), [cement](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202409/W020240914705756032366.pdf), [aluminium](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202409/W020240914705758174865.pdf) and [power](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202606/W020260629673485282202.pdf) calculate emissions from fuel and materials and never mention capture or storage. In a reply to a legislator dated 27 July 2026, the ministry [said](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk13/202612/t20261218_1190114.html) it is still "积极探索CCUS项目纳入全国碳市场的潜在路径" (exploring possible ways to bring capture projects into the market). That could mean voluntary credits instead of a deduction. The gap itself is not new: ICAP reported in 2023 that captured CO₂ was not deductible [S].
 
 ## Steel
 
@@ -102,7 +102,7 @@ These are emissions under a weak signal, **not** avoidable emissions.
 
 ## Is it known?
 
-**We found no source, in English or Chinese, that states the marginal reward, the reversal or the loss at 20% co-firing.** Several analyses could be read only as search summaries, so an earlier statement may exist. The closest:
+**The principle is textbook economics:** allocation that follows a firm's own current emissions weakens the reward for cutting them (Böhringer and Lange 2005; Rosendahl 2008). **We found no source, in English or Chinese, that works it out for this rule:** the marginal reward, the reversal, the general limit or the loss at 20% co-firing. Several analyses could be read only as search summaries, so an earlier statement may exist ([search record](outreach/PRIOR_WORK.md)). The closest:
 
 - **Transition Asia (August 2026) already proposed dividing steel intensity by crude steel instead of iron** [S], to reward electric furnaces inside integrated works.
 - A broker put the largest surplus or shortfall for cement at about 2 yuan per tonne of clinker [S], close to our 1.7.
@@ -149,6 +149,7 @@ The last two drafts for industry opened on [29 September 2025](https://www.mee.g
 - **Read only in search results:** everything marked [S].
 - **Calculated:** [`incentives.py`](incentives.py), run with `python3 -I incentives.py`. It confirms the formulas numerically, including the firm's effect on the balance value.
 - **Weakest inputs:** *k* for steel divides the national iron output [S] by the market's steel emissions. The one-half for coke rests on a rough gas balance.
+- **Third reading, 25 December 2026:** a search for earlier work ([record](outreach/PRIOR_WORK.md)) corrected the date of the ministry's reply on capture and added the two economics references and the ICAP report. The session's lead read the reply's date at the source.
 - **Unknown:** the spread of steel intensities, how many firms use each exemption, and how capture will be treated.
 
 **Second check, 25 December 2026** (separate AI session, which re-derived the formulas before opening the script):

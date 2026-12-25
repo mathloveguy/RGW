@@ -82,6 +82,15 @@ Company-wide income from selling allowances was 19.1 million yuan in 2024 (p. 22
 
 **The most direct question a buyer, lender or CDP can ask:** why did 2023 Scope 1 change from 88.4 to 4.0 million tonnes, and does the new figure include N₂O from adipic acid?
 
+## What China's national inventory implies for 2021
+
+Added 25 December 2026 by the session's lead; the figures were read in the report itself, and this section has had no second check. China's [first transparency report](https://unfccc.int/sites/default/files/resource/The%20People%E2%80%99s%20Republic%20of%20China%20First%20Biennial%20Transparency%20Report%20on%20Climate%20Change.pdf) to the UN (December 2024, printed pp. 42–44) gives N₂O from adipic acid as 99.8 Mt CO₂e in 2020 and 121.1 Mt in 2021, on output of 1.554 and 1.889 Mt. It used "emission factors by technology type ... calculated based on typical surveys" and states an uncertainty of ±14.1%.
+
+- **That is 242 kg of N₂O per tonne of acid in both years, 81% of the 300 kg default.** By the government's own count, about four-fifths of the gas formed nationally was released.
+- **The plant made 40% of 2021 output** (751 of 1,889 thousand tonnes). If every other plant vented 300 kg a tonne, the plant must have released at least 116 thousand tonnes of N₂O (31 Mt CO₂e), about half of what it formed. With other plants at 320 kg and the inventory at the low edge of its uncertainty, the least is 13%.
+- **At the national factor the plant's share is 48 Mt.** The group's 2021 total of 66.7 Mt is higher, and close to no treatment (59.7).
+- **The report stops at 2021.** It cannot test the 4.0 and 4.5 Mt totals for 2023 and 2024. The second report is due by 31 December 2026 and was not on the UN's list on 25 December [S]. Its adipic acid line for 2022 and later is the next public check: if the national factor stays near 242 kg while this plant makes about half of China's acid, a plant total of 4 Mt that includes N₂O would be hard to fit.
+
 ## The record that would settle it
 
 - The group's inventory tables for 2021–2024, by gas and site, with any verification statement.
