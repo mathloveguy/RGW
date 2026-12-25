@@ -15,6 +15,10 @@
 | [pyNEATS](pyneats/FINDINGS.md) | [PyNeats](https://github.com/eurocontrol-asu/PyNeats) `main` and `dev` | 2 (NEATS-02, 03) | Contrails that drift across 180° longitude stop: −36% forcing in one test flight | [VERIFY](pyneats/VERIFY.md) |
 | [CLIMaCCF, OpenAP and opentop](climaccf-openap/FINDINGS.md) | three projects, commits in the note | 6 (ACCF-01 to 04, OPENAP-01, 02) | The route optimiser weights NOx 3.28 times too heavily in every climate objective. With one objective a test flight burned 10,271 kg of fuel against 4,571 kg after correction | [VERIFY](climaccf-openap/VERIFY.md) |
 
+## A rule that would feed these tools
+
+[REFUELEU.md](REFUELEU.md) finds that the EU's non-CO₂ monitoring rules name the fuel's hydrogen-to-carbon ratio as a per-flight property, while ReFuelEU Aviation makes suppliers report aromatics, naphthalenes and sulphur but not hydrogen. An [unsent comment](REFUELEU_COMMENT.md) asks for hydrogen content in Article 10(d); the call for evidence closes on 25 January 2027. It claims no emission benefit: in a small test, more hydrogen lowered modelled soot, and the net contrail effect moved either way.
+
 ## What the second checks changed
 
 - **NEATS-01 was withdrawn.** The first pass read a deliberate change of temperature response as a doubling error. The original argument is kept in the note so that nobody repeats it.

@@ -65,7 +65,7 @@ This is a past-emissions site with fully free allocation and both coefficients a
 | Half recognised, 30% cut | Keeps 0.75 per tonne |
 | Not recognised, 30% cut | Keeps 0.25 per tonne |
 | Lower output | Same losses, as intended |
-| Benchmark site, any intensity cut | One allowance per tonne; the test follows output |
+| Benchmark site, any intensity cut | One allowance per tonne; the test follows output (under the Notice; fuel-benchmark treatment in the guideline unread) |
 | Benchmark site, lower output | Same jumps, so extra output can pay near a line |
 
 **What can qualify.** Efficient equipment and fuel switching can, if a method exists. Operating changes without investment cannot, unless they fall under one of form 28's listed items. Product-mix change is not named, and we doubt it fits a project-based rule. We found no size threshold for small projects.
@@ -99,7 +99,7 @@ These totals include closures and fall under the old line. For 2024 the main cau
 
 ## How much is exposed
 
-- **About 109 Mt a year** of allocation may use past emissions. This takes [2,363 Mt](https://news.nate.com/view/20251228n05214) for 2026–2030 [S] and a [77% benchmark share](http://www.e2news.com/news/articleView.html?idxno=323181) from the draft plan [S]. **Treat it as an order of magnitude:** we could not confirm whether 77% is a share of emissions or of participants, and fuel-benchmark sites may be exposed too. It is not abatement at risk. We found no official count of sites by method.
+- **About 109 Mt a year** of allocation may use past emissions. This takes [2,363 Mt](https://news.nate.com/view/20251228n05214) for 2026–2030 [S] and a [77% benchmark share](http://www.e2news.com/news/articleView.html?idxno=323181) from the draft plan [S]. **Treat it as an order of magnitude:** we could not confirm whether 77% is a share of emissions or of participants, and fuel-benchmark sites may be exposed too. The 2,363 Mt also includes paid allowances, which cannot be cancelled. It is not abatement at risk. We found no official count of sites by method.
 - **Steel, petrochemicals and cement** [keep fully free allocation](https://www.khan.co.kr/article/202612242013005/) [S], but parts of them use benchmarks.
 - **Sites near 85%:** not public. It needs each site's allocation, emissions, method and recognised reductions.
 - **Price:** each won per tonne is worth 1 million won per Mt of allowances.
