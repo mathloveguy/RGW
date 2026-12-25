@@ -6,9 +6,17 @@
 
 **Chongqing Huafeng Chemical makes about half of China's adipic acid, a nylon ingredient.** Its listed parent's [filings](../HUAFENG.md) imply about 1.37 million tonnes in 2025 (capacity times utilisation). Making that much forms 300–410 thousand tonnes of nitrous oxide (N₂O), equal to 80–112 million tonnes of CO₂. How much is then destroyed is not public, as far as we can find.
 
-**The company presents itself as China's pioneer of treatment.** It developed its own catalyst, says that treatment units destroy 97–99% of the N₂O entering them, and is leading a national technical standard. An industry appraisal says a unit serving 180,000 tonnes of acid a year can destroy 46,200 tonnes of N₂O. The parent group counted two sets by April 2023. In November 2025 the district described a unit on phase IV expected to cut about 7 million tonnes of CO₂e a year [S]; it may be one of the two or a third. The company plans to treat all output in steps [S]; we found no dates.
+**The company presents itself as China's pioneer of treatment.** It developed its own catalyst, says that treatment units destroy 97–99% of the N₂O entering them, and is leading a national technical standard. An industry appraisal says a unit serving 180,000 tonnes of acid a year can destroy 46,200 tonnes of N₂O. The parent group counted two sets by April 2023. The plant's discharge permit, which we read on 25 December 2026, lists three outlets that appear to belong to such units, on production phases I, III and V, and none on phases II and VI ([treatment record](../TREATMENT.md)). Phase VI is 30% of capacity. Approvals from 2019 and 2020 describe sending the tail gas of phases V and VI to incinerators [S]. We could not confirm that this happens or that it destroys N₂O. The company plans to treat all output in steps [S]; we found no dates.
 
-**If those two sets are all that runs, 55–87 million tonnes of CO₂e a year would remain at 2025 output.** If the appraised figure covers both sets together, it is 67–99 million. That is 0.09–0.17% of world emissions (58.4 billion tonnes in 2025 [S]). This is a calculation. More treatment than we know of would lower it, possibly to a small fraction.
+**What remains depends on which of these runs, and no public record says.** At 2025 output, if each ran all year:
+
+| What runs | N₂O left, million tonnes of CO₂e a year | Share of world emissions |
+|---|---:|---:|
+| Two units of the appraised size | 55–87 (67–99 if the appraised figure covers both) | 0.09–0.17% |
+| Three such units, one per permitted outlet | 43–74 | 0.07–0.13% |
+| Those on phases I and III, and incinerators taking all gas of phases V and VI | about 10–16 | about 0.02–0.03% |
+
+World emissions were 58.4 billion tonnes in 2025 [S]. These are calculations from design figures, not measurements. The last row would largely dissolve the concern. We cannot rule it out, and nothing we read shows it.
 
 **The city's carbon market does not reward cutting this gas.** Chongqing's [plans](../CHONGQING.md) for 2023, 2024 and 2025 give non-CO₂ gases allowances by the "equal-amount method" (等量法): allowances equal verified emissions. A plant that destroys N₂O loses as many allowances as it saves in emissions. The city reportedly chose this openly, to put no pressure for now on gases without mandatory national controls ("暂不施加减排压力") [S].
 
@@ -28,22 +36,22 @@
 
 ## The strongest innocent explanation
 
-The high totals may be desk estimates of gas formed, with treatment left out. Matching allowances give little reason to document treatment. The later 4.0 million may be a corrected figure: the group trained staff with a carbon-accounting consultancy in October 2024. More units may run than the two counted in 2023, and a gas company recovers some N₂O for sale (capacity 20,000 tonnes a year [S]). The satellite may have caught untypical hours, or its wind may be wrong.
+The high totals may be desk estimates of gas formed, with treatment left out. Matching allowances give little reason to document treatment. The later 4.0 million may be a corrected figure: the group trained staff with a carbon-accounting consultancy in October 2024. Three treatment outlets are on the permit, incinerators may burn the gas of the two newest phases [S], and gas companies recover N₂O for sale (capacity about 40,000 tonnes a year since December 2024 [S]). The city's method deducts gas that is sold, although it may be released when used. The satellite may have caught untypical hours, or its wind may be wrong.
 
-**Two things sit awkwardly with it.** If the low total includes N₂O, at least 93% was destroyed, and we found no public description of equipment on that scale. And at the slowest wind modelled, the central satellite rates are still 20–27 tonnes an hour, against 3–5 for a plant treating 90% of its gas. Neither settles the matter.
+**Two things sit awkwardly with it.** If the low total includes N₂O, at least 93% was destroyed or deducted. The equipment described in public could approach that only if incinerators took all the gas of phases V and VI and the gas sold was deducted too. We found no proof of either. And at the slowest wind modelled, the central satellite rates are still 20–27 tonnes an hour, against 3–5 for a plant treating 90% of its gas. Neither settles the matter.
 
 ## What would settle it
 
 **The plant's own yearly disclosure may already do so.** National [disclosure rules](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk05/202201/t20220110_966488.html) (Article 19) tell firms with carbon-market allowances to publish actual emissions for the year and the year before, and the accounting method. The listed company's [2025 annual report](https://static.cninfo.com.cn/finalpage/2026-03-28/1225042070.PDF) (PDF p. 52) gives the web address of the plant's disclosure. **We could not open it and have not seen it.** We do not know whether its figure includes N₂O, although the city's [guideline](../SOURCES_CHECK.md) counts N₂O from adipic acid.
 
-Failing that: verified N₂O and the share of output treated, for 2023 to 2025.
+Failing that: verified N₂O and the share of output treated, for 2023 to 2025. One more public document would help: the full impact report for an N₂O recovery plant planned beside the site (December 2025) should say where the phase VI gas goes now. The district's website could not be reached from here.
 
 ## What each reader could do
 
 | Reader | Smallest useful step |
 |---|---|
 | Anyone who can open the disclosure | Read the plant's emissions and method |
-| Huafon Group | Say which gases each 2023 total counts, and how much output is treated |
+| Huafon Group | Say which gases each 2023 total counts, how much output is treated, and where the tail gas of phases II and VI goes |
 | The preprint's authors | Say what the other three listed Tanager-1 passes over Chongqing showed, though cloud was 50–100% |
 | Chongqing's environment bureau | Consider an N₂O benchmark or permit limit in place of matching allowances ([options and their drawbacks](../ROUTES.md)) |
 | China's environment ministry | Say whether the national market will count this N₂O when chemicals join, planned by 2027 |

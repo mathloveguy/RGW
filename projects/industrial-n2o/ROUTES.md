@@ -11,7 +11,7 @@
 
 The base case is [2025 output](HUAFENG.md) of 1.365 million tonnes (capacity times utilisation, [annual report](https://static.cninfo.com.cn/finalpage/2026-03-28/1225042070.PDF), p. 12) and 257 kg of N₂O per tonne, Huafeng's own ratio. That forms 96 Mt CO₂e a year. "Full treatment" means 99% destroyed, leaving 2.57 kg per tonne.
 
-**How much is treated now is unknown.** If two sets each treat 180,000 tonnes of acid all year, 55–87 Mt remains. If they do so together, 67–99 Mt remains.
+**How much is treated now is unknown.** If two sets each treat 180,000 tonnes of acid all year, 55–87 Mt remains. If they do so together, 67–99 Mt remains. The permit shows three outlets, and furnaces may burn the gas of the two newest phases [S]; then only about 10–16 Mt would remain and most of what follows would matter less ([treatment record](TREATMENT.md)).
 
 ## 1. What treatment costs
 

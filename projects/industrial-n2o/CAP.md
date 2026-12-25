@@ -83,6 +83,10 @@ Landfills and coal mines are not on the list. The reserve is excluded. Three idl
 | One set | 89 |
 | Two sets | 77 |
 | Two sets at 99%, with 20,000 t of N₂O sold | 69 |
+| Three sets, one per outlet on the permit | 64 |
+| Sets on phases I and III, and furnaces on all gas of phases V and VI [S] | about 13 |
+
+The last two rows come from the [treatment record](TREATMENT.md). The furnace case sits just below the least N₂O that the market total allows (16), so the total argues against it only weakly.
 
 An official factor overrides the default. The ministry's [provincial guide](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk05/202601/W020260104720924663816.pdf) gives 306 or 286 kg by route, so a much lower factor is unlikely.
 
