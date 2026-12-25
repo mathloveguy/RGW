@@ -11,7 +11,7 @@
 
 The base case is [2025 output](HUAFENG.md) of 1.365 million tonnes (capacity times utilisation, [annual report](https://static.cninfo.com.cn/finalpage/2026-03-28/1225042070.PDF), p. 12) and 257 kg of N₂O per tonne, Huafeng's own ratio. That forms 96 Mt CO₂e a year. "Full treatment" means 99% destroyed, leaving 2.57 kg per tonne.
 
-**How much is treated now is unknown.** If two sets each treat 180,000 tonnes of acid all year, 55–87 Mt remains. If they do so together, 67–99 Mt remains. The permit shows three outlets, one idle in January–September 2026, and furnaces may burn the gas of the two newest phases [S]; then about 10–46 Mt would remain, and at the low end most of what follows would matter less ([treatment record](TREATMENT.md)).
+**How much is treated now is unknown.** If two sets each treat 180,000 tonnes of acid all year, 55–87 Mt remains. If they do so together, 67–99 Mt remains. The permit shows three outlets, one reported at zero in January–September 2026, and furnaces may burn the gas of the two newest phases [S]; then about 10–46 Mt would remain, and at the low end most of what follows would matter less ([treatment record](TREATMENT.md)).
 
 ## 1. What treatment costs
 
@@ -33,6 +33,8 @@ A year's capital charge is 10.2% (8%, 20 years) to 17.7% (12%, 10 years) of the 
 - **Huafeng's own running cost was not found.** Neither its filings nor the [ministry's catalogue](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202502/W020250212331090431952.pdf) (p. 56) give one. The company [claims](https://finance.sina.cn/2025-03-14/detail-inepqsvs4065159.d.html) a net gain of over 3 million yuan a year per set [S]. If so, no rule would be needed.
 
 **The last few percent cost more.** If a unit works 97% of the time, about 10 kg per tonne escapes. One spare shared by eight units cuts that to 3.5 kg, for 1–25 yuan per tonne of CO₂e. A spare for every unit costs 8–15 at Huafeng's capital cost alone, but 134–180 at the SEI cost, far above the allowance price.
+
+**A 2026 paper prices a new catalyst.** [Wu and others](https://doi.org/10.1038/s41467-026-75982-x) estimate that platinum on zeolite, using methane at 150 °C, would cut overall cost at Chinese adipic acid plants by 62.3% against decomposition above 400 °C. Their catalyst-only costs are $0.109 against $0.227 per kg of N₂O (about 2.8 against 5.9 yuan per t CO₂e at 7.1 yuan per dollar and 273). It is a laboratory result: simulated tail gas, runs of 168 hours. We did not see the supplement with overall costs.
 
 ## 2. The incentive under each Chongqing rule
 

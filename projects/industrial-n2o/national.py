@@ -81,7 +81,8 @@ def treated(reading, year, f):
         return (UNIT + DA118[0], UNIT + DA118[1]), others
     formed = CQ[year] * f
     line = formed * CQ_OLD / 3 / CQ_CAP                                  # gas of one old line
-    furnace = formed * (CQ_CAP - CQ_OLD) / CQ_CAP * FURNACE + min(UNIT, line)
+    # most favorable: both older units (phases I and III) ran too, as in the top of TREATMENT.md's furnace case
+    furnace = formed * (CQ_CAP - CQ_OLD) / CQ_CAP * FURNACE + 2 * min(UNIT, 0.99 * line)
     return (furnace, furnace), others
 
 
@@ -113,6 +114,13 @@ print(f"  x 300 kg/t: {g*.3:.0f} ({lo*.3:.0f}-{hi*.3:.0f}); x inventory factor {
 print(f"  implied factor {1e3*BUDGET/g:.0f} kg/t ({1e3*(BUDGET-BUDGET_U)/g:.0f}-{1e3*(BUDGET+BUDGET_U)/g:.0f}); "
       f"growth needed at 300: {BUDGET/.3:.0f}")
 print(f"  2020 inventory paper: {FAN_2020} / 1,554 = {1e3*FAN_2020/1554:.0f} kg/t")
+
+others = [OUTPUT[y][1] for y in range(2019, 2023)]
+for label, x in (("2023 low", OUTPUT[2023][0]), ("2023 high", OUTPUT[2023][2])):
+    gx = OUTPUT[2024][1] - (sum(others) + x) / 5
+    print(f"  {label} {x:,.0f} alone: growth {gx:.0f}, x 300 = {gx*.3:.0f}")
+print(f"  2019 at its ends alone moves x 300 by up to {max(abs(OUTPUT[2019][i]-OUTPUT[2019][1]) for i in (0,2))/5*.3:.0f}; "
+      f"budget range {BUDGET-BUDGET_U:.0f}-{BUDGET+BUDGET_U:.0f}")
 
 print("\n3. Plant by plant, destroyed")
 for y in (2024, 2025):
