@@ -14,7 +14,7 @@ The launch-phase plan has kept costs low while firms learn the rules. For the de
 
 *Proposal* (for steel, only together with point 3): set allowances as a weighted mix of verified emissions and an output benchmark: A = (1 − λ) × E + λ × benchmark × output. The reward for a cut is then λ at every intensity. λ = 0.15 is close to today's rule. Raising it in announced steps would move these sectors towards the method used for power. The ±3% limits would need to widen in step.
 
-*If the ±3% limits must stay:* a steeper coefficient with a narrower range, for example 0.2X within ±15%, would raise the reward at the balance value to 0.20 with no larger surplus or shortfall rate.
+*If the ±3% limits must stay:* a steeper coefficient with a narrower range, for example 0.2X within ±15%, would raise the reward at the balance value to 0.20 with the same 3% maximum. Inside the new range each plant's surplus or shortfall rate would be a third larger, and plants between 15% and 20% from the balance value would fall to the limit, where the reward is ±0.03. The data asked for in point 1 would show whether that is worth it.
 
 **3. Steel boundary.** Intensity covers ironmaking and sintering, while allowances cover the whole firm. At the balance value, a cut made only in coking or rolling therefore earns about nothing.
 

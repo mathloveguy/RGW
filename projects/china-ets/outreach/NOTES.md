@@ -43,7 +43,7 @@ Unsent; sending is the repository owner's decision.
 
 ## 3. NCSC
 
-Unsent; sending is the repository owner's decision. Hold until one specialist has confirmed the algebra. A Chinese version is in the owner's local workspace (`workspace/claude/cn-ets-outreach/NOTES_zh.md`); it predates this revision.
+Unsent; sending is the repository owner's decision. Hold until one specialist has confirmed the algebra. A Chinese version is in the owner's local workspace (`workspace/claude/cn-ets-outreach/NOTES_zh.md`). It was rewritten from this revision on the night of 25 December by an AI session and has had no professional native reader.
 
 > Subject: Published data on the spread of the intensity coefficient
 >
