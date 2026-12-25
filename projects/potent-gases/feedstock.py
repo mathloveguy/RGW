@@ -16,6 +16,8 @@ import csv, os, re, sys
 WORLD_2025 = 58.4e9          # t CO2e, the figure used across this repository for 2025
 GWP = {"HCFC-22": 1960, "CCl4": 2200, "HCFC-142b": 2300, "CFC-113": 6520,
        "CFC-115": 9600, "CFC-13": 16200, "CFC-114": 9430}
+# Not in the EU annex: Scientific Assessment of Ozone Depletion 2022, Annex Table A-5 (printed pp. 448-449)
+GWP_MINOR = {"CFC-112a": 3550, "CFC-113a": 3930, "CFC-114a": 7410}
 
 # 2026 TEAP Progress Report, vol. 1, Table 5.1 (printed p. 54): feedstock use in 2024, tonnes
 FEEDSTOCK_2024 = {"HCFC-22": 990_395, "CCl4": 343_035, "HCFC-142b": 314_881, "total ODS": 1_947_949}
@@ -48,14 +50,18 @@ def arithmetic():
     print("  ", mt(FEEDSTOCK_2024["HCFC-142b"] * FACTOR["most likely"] * GWP["HCFC-142b"]))
     rest = MINOR_CFCS_2024 - CFC115_2024 - CFC13_2024
     known = CFC115_2024 * GWP["CFC-115"] + CFC13_2024 * GWP["CFC-13"]
+    # the assessment gives no split of the other three, only that CFC-113a dominates the sum
+    rest_lo = rest * GWP_MINOR["CFC-112a"]                                        # all at the lowest value
+    rest_hi = rest * (GWP_MINOR["CFC-113a"] + GWP_MINOR["CFC-114a"]) / 2          # half CFC-113a, half CFC-114a
     print(f"Minor CFCs, 7,100 t: CFC-115 and CFC-13 give {known / 1e6:.1f} Mt; the other {rest:,} t")
-    print("   (CFC-113a, -114a, -112a) have no value in the EU annex. At 3,500-7,500 each tonne:")
-    print("   ", mt(known + rest * 3500), "to", mt(known + rest * 7500))
+    print("   (CFC-113a, -114a, -112a) are not split. All at CFC-112a's value, to half CFC-113a and half CFC-114a:")
+    print("   ", mt(known + rest_lo), "to", mt(known + rest_hi))
     all_ods = FEEDSTOCK_2024["total ODS"] * FACTOR["most likely"]
     print(f"All feedstock ODS at 3.6%: {all_ods:,.0f} t of gas. At HCFC-22's value, as a floor for scale:")
     print("  ", mt(all_ods * GWP["HCFC-22"]))
-    lo = HCFC22_LEAK_2024 * GWP["HCFC-22"] + FEEDSTOCK_2024["CCl4"] * CCL4_RATE * GWP["CCl4"] + known + rest * 3500
-    hi = lo + FEEDSTOCK_2024["HCFC-142b"] * FACTOR["most likely"] * GWP["HCFC-142b"] + rest * 4000
+    base = HCFC22_LEAK_2024 * GWP["HCFC-22"] + FEEDSTOCK_2024["CCl4"] * CCL4_RATE * GWP["CCl4"] + known
+    lo = base + rest_lo
+    hi = base + rest_hi + FEEDSTOCK_2024["HCFC-142b"] * FACTOR["most likely"] * GWP["HCFC-142b"]
     print("Sum used in the note: HCFC-22 + CCl4 at 4.3% + minor CFCs, without and with HCFC-142b:")
     print("   ", mt(lo), "to", mt(hi))
 
