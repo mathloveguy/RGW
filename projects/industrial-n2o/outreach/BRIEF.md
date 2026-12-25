@@ -19,7 +19,7 @@
 
 World emissions were 58.4 billion tonnes in 2025 [S]. These are calculations from design figures, not measurements. The low end of the last row would largely dissolve the concern. We cannot rule it out, and nothing we read shows it.
 
-**The city's carbon market does not reward cutting this gas.** Chongqing's [plans](../CHONGQING.md) for 2023, 2024 and 2025 give non-CO₂ gases allowances by the "equal-amount method" (等量法): allowances equal verified emissions. A plant that destroys N₂O loses as many allowances as it saves in emissions. The city reportedly chose this openly, to put no pressure for now on gases without mandatory national controls ("暂不施加减排压力") [S].
+**The city's carbon market does not reward cutting this gas.** Chongqing's [plans](../CHONGQING.md) for 2023, 2024 and 2025 give non-CO₂ gases allowances by the "equal-amount method" (等量法): allowances equal verified emissions. A plant that destroys N₂O loses as many allowances as it saves in emissions. The plans' small bonus allowances are calculated after leaving these allowances out. The city reportedly chose this openly, to put no pressure for now on gases without mandatory national controls ("暂不施加减排压力") [S].
 
 **Treatment looks cheap.** Published figures, mostly for older or foreign plants, give about [1–11 yuan per tonne of CO₂e](../ROUTES.md). An NRDC report cites about $5 (34 yuan) for nearly all Chinese industrial N₂O. One Chinese producer's listed parent budgets 116 million yuan for the treatment unit of a 150,000-tonne plant ([annual report](https://static.cninfo.com.cn/finalpage/2026-03-31/1225053335.PDF), construction in progress): 1–2 yuan per tonne of CO₂e for capital alone. We have no audited cost for this plant.
 
