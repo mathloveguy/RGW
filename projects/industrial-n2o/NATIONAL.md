@@ -50,7 +50,7 @@ From 2020: China's UN report, Huafon's reports.
 
 ## Strongest counter-argument
 
-**Silence is not venting.** Shandong Haili's flare (up to 68 kt), Liaoyang (42) or Chongqing's third unit (46) may have run in 2024–2025, and Hengli and others may burn gas unrecorded. A [search of company reports and the press](SILENT_PLANTS.md) found no destruction unit reported on any line whose permit names none; Shenma's 2025 sustainability report states an N₂O unit able to cut 43 kt a year. That is close to what its credited lines 3–4 form, which are already counted; the report names no lines ([producer reports](PRODUCER_REPORTS.md)).
+**Silence is not venting.** Shandong Haili's flare (up to 68 kt), Liaoyang (42) or Chongqing's third unit (46) may have run in 2024–2025, and Hengli and others may burn gas unrecorded. A [search of company reports and the press](SILENT_PLANTS.md) found no destruction unit reported on any line whose permit names none; Shenma's 2025 sustainability report states an N₂O unit able to cut 43 kt a year. That is close to what its credited lines 3–4 form, which are already counted; the report names no lines ([producer reports](PRODUCER_REPORTS.md)). The permits' [solid-waste tables](PERMITS.md#what-the-solid-waste-tables-show) are a second place to look, and they agree: the catalytic units at Haoyuan, Liaoyang and Chongqing appear there through their spent catalyst, while Hengli, Nylon Technology, Hongding and Tianli list none and Hualu lists only NOx control and its recovery unit. Burning would leave no such trace.
 
 **Or the reverse:** units can stand idle, so even A is no ceiling. B's top needs 665 of the 731–811 kt of acid left after Chongqing and Hualu. Plant output is mostly unknown.
 

@@ -1,0 +1,17 @@
+plant,licence,printed_page,entry,waste_code,waste_name_zh,generating_unit_zh,remark_zh,our_reading
+Haoyuan,91341200740899007P006P,58-59,9,HW46 900-037-46,废弃的镍催化剂,尼龙66树脂装置,CDM废催化剂,"Spent catalyst of the 'CDM' unit. Chinese adipic plants commonly call an N2O abatement unit by that name, after the UN mechanism that paid for the first ones (our reading; the table does not explain the word). The plant's catalytic unit is verified by a credit project and is missing from the outlet list"
+Haoyuan,91341200740899007P006P,57,,HW50 772-007-50,烟气脱硝过程中产生的废钒钛系催化剂,尼龙66树脂装置,废脱硝催化剂,Denitration catalyst at the same unit
+Liaoyang Petrochemical,91211000701696207Q001P,163,36,772-007-50,废脱硝催化剂,N2O减排装置,立产立清或进暂存库二,"Spent catalyst of the N2O abatement unit, filed under the denitration code"
+Zhonghao,911302945576763157001P,34,45,HW50 772-007-50,烟气脱硝过程中产生的废钒钛系催化剂,己二酸生产装置,废催化剂,Possibly the credited catalytic unit's catalyst under the denitration code; the table does not say
+Hualu Hengsheng,91370000723286858L001P,118,94,HW50 772-007-50,烟气脱硝过程中产生的废钒钛系催化剂,三期己二酸装置,尼龙66项目亚硝气处理装置,NOx removal on the nylon 66 project's adipic unit
+Hualu Hengsheng,91370000723286858L001P,127-128,131,HW50 772-007-50,烟气脱硝过程中产生的废钒钛系催化剂,己二酸生产装置,精己二酸品质提升项目，亚硝气处理装置，废脱硝催化剂，成分：五氧化二钒,"NOx removal: the catalyst is vanadium pentoxide, which does not break down N2O"
+Hualu Hengsheng,91370000723286858L001P,122,112,SW59 900-004-S59,废催化剂,己二酸生产装置,精己二酸品质提升项目，笑气回收装置，废贵金属催化剂，成分：钯、氧化铜、氧化锰、氧化铝，接触成分：氧化亚氮、乙炔、C3、C4、烷类物质,"Purification catalyst of the N2O recovery unit, on the newest adipic project"
+Jiangsu Haili,913209825678071559001P,92,,HW49 900-041-49,含有或沾染毒性、感染性危险废物的废弃包装物、容器、过滤吸附介质,己二酸生产装置,废脱硝催化剂,Denitration catalyst at the adipic unit; whether it treats N2O or only NOx is not stated
+Jiangsu Haili,913209825678071559001P,98,47,HW50 261-151-50,(catalogue text for another industry),己二酸生产装置,废脱硝催化剂,Same
+Shandong Haili,91370000755449105W001V,44,,HW50 772-007-50,烟气脱硝过程中产生的废钒钛系催化剂,废气处理系统,废脱硝催化剂,Unit not named
+Taiyuan,911401215759961367001P,53,36,HW50 772-007-50,烟气脱硝过程中产生的废钒钛系催化剂,硝酸生产线,废氨催化还原剂（钒催化剂）,NOx removal on the nitric acid lines. Nothing is listed for the laughing-gas treatment unit that the outlet list names (DA053)
+Chongqing Huafeng,91500102556781535M001P,46,,,(denitration catalyst),"己二酸 phases I, III, V",吸收塔尾气处理,From the earlier check of this permit (TREATMENT.md); not re-read for this table
+Hengli,91210244089087324F001P,107-129,,,none tied to adipic tail gas,,,"The adipic unit has a spent catalyst filed with other units under the hydrotreating code (entry 33), carbon and filter media; denitration catalysts come from a waste-liquid incinerator and a dehydrogenation unit (entries 34-35)"
+Shenma Nylon Technology,914104000949049903001P,42-65,,,none from the adipic or nitric acid units,,,"Catalysts listed come from sulphuric acid, cyclohexanol, caprolactam, hydrogen peroxide, boiler and aminocapronitrile units"
+Hongding,91371700566711434N001P,14-16,,,none,,,No catalyst of any kind in the table
+Tianli,91650202MA776QH243001P,63-88,,,none tied to adipic tail gas,,,"A process catalyst shared with the MEK unit (entry 28); boiler SCR catalyst and a nickel catalyst from the utilities centre (entries 18, 36)"
