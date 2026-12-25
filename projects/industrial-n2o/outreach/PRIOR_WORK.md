@@ -50,7 +50,7 @@ Organisation-level routes only. Phone numbers are left out.
 
 **Superseded.** The order in force is the table at the top of [NOTES.md](NOTES.md), set after the [review](REVIEW.md): the budget's authors, the preprint's authors, Huafon Group, then NRDC and IGSD, with the reporter and the bureau held. The list below was written before that review and put NRDC and the reporter ahead of the company. Its reasons still stand.
 
-0. **The authors of China's greenhouse gas budget** (added 25 December). They ask in print for contributions that reduce uncertainty, and [note 7](NOTES.md) offers only the permit survey, with no claim about any plant. It need not wait for the disclosure check.
+0. **The authors of China's greenhouse gas budget** (added 25 December). They ask in print for contributions that reduce uncertainty, and [note 7](NOTES.md) offers only the permit survey, with no estimate of any plant's emissions (the survey does repeat a satellite rate for Taiyuan and plumes at Dezhou, matched to plants by us). It need not wait for the disclosure check.
 1. **The preprint authors.** One email, a printed address, and only they can say what the other passes showed.
 2. **NRDC with IGSD.** These two are, in our judgement, the readers most likely to act. In September 2026 they launched an [Industrial Nitrous Oxide Challenge](https://www.nrdc.org/press-releases/nitrous-oxide-challenge-2) (read) aimed at companies and governments, and NRDC's paper asks for action on China's plants without mentioning this rule.
 3. **The reporter**, after a reply from the authors or a fair wait. The outlet returned to the subject in [September 2026](https://insideclimatenews.org/news/02092026/impact-methane-reporting/) [S].

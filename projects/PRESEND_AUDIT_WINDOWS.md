@@ -87,3 +87,23 @@ Each item above was taken up by the lead session. These are edits by the same AI
 - **Links:** no broken relative links in the public drafts.
 - **Not rerun:** `forms.py`, which needs the California workbooks, and the Michigan, TVA, PacifiCorp and Idaho scripts. Those figures were compared with notes only, and not every one was traced past the draft's own check table.
 - **Not checked:** the original filings, whether any web form works, and the US dates other than TVA's. Five official pages were tried: three answered, and the California and Korean ones did not.
+
+## Re-read of the lead's follow-up
+
+25 December 2026. A separate AI session checked each sentence changed after the audit. It is not expert review, and nothing was sent. "Corrected" means the draft was edited.
+
+| Draft | Sentence checked | Source opened | Verdict |
+|---|---|---|---|
+| [ReFuelEU](contrails/REFUELEU_COMMENT.md) | Concawe advice, ICAO acceptance, 0.16% bias | Saved text of the EASA report, section 4 and Table 7 | Holds |
+| ReFuelEU | Two "As I understand" sentences | None: the guidance hosts were not reachable | **Cannot be checked** |
+| [EU hydrogen](eu-hydrogen/COMMENT.md) | "roughly a quarter" of Houston hours; the effect of a weaker euro | [README](eu-hydrogen/README.md) | Holds against the note. The body is 3,878 characters |
+| [DTE](power-plans/DTE_COMMENT.md) | Case without the 1,700 MW limit: lower cost, 2032 to 2043, 0.45 days | [DTE_FLEX.md](power-plans/DTE_FLEX.md) and the draft's own check | Holds against the notes. The filing was not reopened |
+| [Arizona Public Service](power-plans/APS_COMMENT.md) | 8.0%, ahead of the first-year figure | [LOAD_2026.md](power-plans/LOAD_2026.md) | True (0.7% filed). **Corrected** to give that figure and say that the two cover slightly different areas |
+| [Idaho Power](power-plans/IDAHO_FEEDBACK.md) | 2.3%, ahead of the first-year figure | LOAD_2026.md | True but misleading: the filed figure was 3.9% below metered 2025 use. **Corrected** to say it was below, and that the areas differ |
+| [PacifiCorp](power-plans/PACIFICORP_FEEDBACK.md) | Order 26-054, slide 114 | The draft's own check table | Holds against that table. The slide host was not reachable. **Corrected** a reference-style link that would have broken when pasted |
+| [Korean plume inquiry](methane-repairs/korea-plumes/INQUIRY.md) | Place names are the sender's matching | The draft and its closing AI disclosure | Holds |
+| [HFC-23 request](potent-gases/KOREA_HFC23.md) | Item 4; output published for 2021–2023 | The note's own table | Holds |
+| [Cancellation note](korea-ets/CANCELLATION.md) and [comment](korea-ets/COMMENT.md) | Quoted ratio clause of Decree art. 29(4); form 28 exception; coefficients of 1 | Saved text of the Decree; [VERIFY.md](korea-ets/VERIFY.md) | Holds. The quotation is exact. How far the ratio may be used stays an open legal question |
+| Private Korean drafts (three files) | The five fixes to the decree comment, one request on the ratio, one sentence on place names | [KOREA_WINDOWS.md](KOREA_WINDOWS.md), the saved draft decree, the English drafts | All hold; no edits. One adds a detail that the English comment lacks: it asks whether the coefficients in annex 3 are the ratio |
+
+**The conditions attached to three verdicts are now met:** DTE, the Korean decree draft and the Korean plume inquiry are ready as drafts. ReFuelEU and Arizona Public Service stay on hold. No other verdict changes.

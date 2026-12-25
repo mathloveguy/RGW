@@ -70,3 +70,19 @@ Each item above was taken up by the lead session. These are edits by the same AI
 - **Compared:** the drafts' figures and main claims with the current notes and script output. All 11 scripts named in the task ran without error. Relative links in the six files resolve.
 - **Read again at the source:** the ministry's table of seven markets (148.64 million tonnes, 299 firms); the listed company's 2025 annual report, PDF pp. 7 and 52 (contact details, and the disclosure address for its Chongqing chemical firm).
 - **Not checked:** other original sources, external links, items marked [S], contact routes, the Chinese translations, and whether the notes themselves are right. Some organisation descriptions in the market notes, such as CREA's position on steel caps, have no support in the notes we read.
+
+## Re-read of the lead's follow-up
+
+25 December 2026. A separate AI session checked each sentence changed after the audit. It is not expert review, and nothing was sent. "Corrected" means the draft was edited.
+
+| Draft | Sentence checked | Source opened | Verdict |
+|---|---|---|---|
+| [National comment](COMMENT_NATIONAL.md) | "the highest statement we found is about 34 yuan" | [ROUTES.md](../ROUTES.md); [EIA briefing](https://ozone.unep.org/system/files/documents/2024-EIA-Taking%20Industrial%20Action.pdf), p. 2 | **Wrong. Corrected:** the briefing cites $1–11, so up to about 74 yuan. Both higher figures are now given, and both are below the 89 yuan price. This replaces the wording in item 7 above |
+| National comment | Permit survey as the attachment; national range only by decision | [PERMITS.md](../PERMITS.md), [NATIONAL.md](../NATIONAL.md) as described in the audit | Holds |
+| [N₂O brief](BRIEF.md) | "The plans' small bonus allowances are calculated after leaving these allowances out" | Saved texts of the 2023, 2024 and 2025 plans and the notice of 3 November 2025 | **Too broad. Corrected:** true for 2024 and 2025. The 2023 plan has no such clause; its largest bonus was capped at 2,000 tonnes a firm |
+| [N₂O notes](NOTES.md) | Order table; public-repository wording in notes 2 and 4; 29 authors | [PRIOR_WORK.md](PRIOR_WORK.md), [REVIEW.md](REVIEW.md), Crossref | Holds. The order agrees in all three files, and no note asks a reader to keep a public document private. PRIOR_WORK.md still says that note 7 makes "no claim about any plant", which the order table qualifies (not edited) |
+| [Market brief](../../china-ets/outreach/BRIEF.md) | "if every plant cut alike and the value were reset to the new average, the sector as a whole would gain nothing" | [INCENTIVES.md](../../china-ets/INCENTIVES.md), balance-value clause; [ALLOCATION_RULES.md](../../ALLOCATION_RULES.md) | **Loose. Corrected:** the plan does reset the value each year, to the level where allowances equal emissions, not to a plain average. The sector's net gain is zero however the cuts are shared |
+| [Market comment](../../china-ets/COMMENT.md) | Balance value taken as given; a higher reward pays as much more for an unreported tonne | The same two notes | Holds |
+| Private Chinese translations (three files) | Five new sentences or phrases: meaning, numbers, register | The English drafts | Three hold. Two repeated the faults above (cost, balance value) and were corrected to match. No native speaker has read them |
+
+**No verdict in this file changes.**
