@@ -1,14 +1,16 @@
-# Public records tie 11–38% of the plant's N₂O to known treatment units, but describe furnace routes that could take the total to about 87%
+# Public records tie 11–38% of the plant's N₂O to known treatment units; an unconfirmed furnace route could raise that to 52–87%
 
-25 December 2026. AI check of public documents, without independent review. Nothing has been sent to anyone. **[S] means read only in search results.** The plant is Chongqing Huafeng Chemical ([output and filings](HUAFENG.md)).
+25 December 2026. AI check of public documents, without independent expert review; corrected the same day after a [second AI check](TREATMENT_VERIFY.md). Nothing has been sent to anyone. **[S] means read only in search results.** The plant is Chongqing Huafeng Chemical ([output and filings](HUAFENG.md)).
 
-**No public document we found states how much N₂O was destroyed in any year since 2022.** For 2025 the record supports this range:
+**No public document we found states how much N₂O was destroyed in any year since 2022.** For 2025 the design figures give this range:
 
 - **11–13%** if one unit of the published size ran all year.
-- **34–38%** if all three catalytic outlets on the plant's permit have units of that size and ran all year.
-- **About 87%** if the tail gas of the two newest phases also went through furnaces, as approvals and a later impact report suggest [S].
+- **23–25%** if two did. That is also the most the catalytic units could do in January–September 2026: the plant's [quarterly permit reports](https://permit.mee.gov.cn/perxxgkinfo/xkgkAction!xkgk.action?xkgk=getxxgkContentzxbg&dataid=aeb6647c72da48ef8c3cbeb0369de0fb) list the third outlet, DA051, at zero, and as not running (未运行) in two quarters of three.
+- **34–38%** if all three outlets on the plant's permit have units of that size and ran all year.
+- **52–54%** if two units ran and furnaces also took all phase VI gas.
+- **59–87%** if furnaces took all the gas of phases V and VI, as approvals and a later impact report suggest [S]. The width comes from the unknown size of phase V and the number of old units running.
 
-**The last case would largely dissolve the concern, and we cannot rule it out.** It is not shown either: no document we read says those furnaces destroy N₂O or run on this gas. We previously missed this route. These are ceilings from design figures, not results.
+**Only the top of the last range would largely dissolve the concern, and we cannot rule it out.** It is not shown either. The furnaces exist and ran in 2026, but no document we read says that they burn this gas or destroy N₂O. We previously missed this route. These are ceilings from design figures, not results.
 
 **The document that would narrow this most** is the full [impact report](http://www.fl.gov.cn/bm/sthjj/zwgk_46444/fdzdgknr_46446/zdhjyxpj/jsxmhpspqk/202512/W020260130369958532357.pdf) for Tonghui Kesheng's N₂O plant (December 2025). Its engineering chapter should say where phase VI gas goes now, its flow and its N₂O content. The site could not be reached from this session.
 
@@ -23,35 +25,40 @@
 | 2023 | 1,355 kt with phase VI | 29 March: N₂O unit added to the permit. April: group counts two sets. October: project on unit D registered |
 | 2024 | 1,355 kt | Outlets of both newer units monitored [S]. December: second 20 kt recovery line accepted [S] |
 | 2025 | 1,355 kt | December: a third 20 kt recovery line awaits approval |
+| 2026, January–September | | DA110 reports NOx each month. DA118 reports little or none detected (未检出). DA051 reports zero throughout, marked not running in two of three quarters |
 
-**The permit shows three N₂O outlets, not two.** On its map, DA051 (氮氧化物减排装置, "NOx reduction unit") is at phase I, DA110 at phase III and DA118 at phase V. The last two are named 氧化亚氮尾气分解消除装置 (N₂O tail-gas decomposition). That DA051 treats N₂O is our inference from the company's use of the name.
+**The permit shows three N₂O outlets, not two.** On its map, DA051 (氮氧化物减排装置, "NOx reduction unit") is at phase I, DA110 at phase III and DA118 at phase V. The last two are named 氧化亚氮尾气分解消除装置 (N₂O tail-gas decomposition). That DA051 treats N₂O is our inference from the company's use of the name. The permit's waste table supports it: spent denitration catalyst comes from "absorber tail-gas treatment" (吸收塔尾气处理) on adipic phases I, III and V, exactly these three (printed p. 46).
 
-**No N₂O outlet is shown for phases II and VI.** Phase VI alone is 400 kt, 30% of capacity. The permit lists no N₂O limit, and its public pages give no flow, hours or line capacity. Phase IV appears to be an industrial-acid unit, so the district's "phase IV" N₂O unit [S] may be DA118. All units are in [`treatment_units.csv`](treatment_units.csv).
+**No N₂O outlet is shown for phases II and VI.** Phase VI alone is 400 kt, 30% of capacity. The permit sets no N₂O limit and does not ask for N₂O to be measured: these outlets are sampled by hand for NOx once a quarter (printed pp. 67, 91, 94). It gives no flow, hours or line capacity. Phase IV is labelled an adipic unit on the permit's map (printed pp. 185, 187), but its former outlet is called industrial acid (工业酸), and no phase IV dryer or N₂O outlet is listed. The company also calls its fourth adipic line "phase IV", so the district's "phase IV" N₂O unit [S] may be DA118, on "unit D". All units are in [`treatment_units.csv`](treatment_units.csv).
 
 ## The furnace route
 
 Three documents, all [S], point the same way:
 
 1. **The [2019 approval](http://www.fl.gov.cn/bm/fzggw/zwgk_45790/zfxxgkml/jczwgk_fzggw/zdjsxmly/pzjgxx/jsxmhjyxpjsp/202112/t20211208_10106255.html)** sends phase V absorber gas to a rotary kiln. Phase VI gas goes through the flue-gas system of a waste-alkali incinerator, which may mean after the flame.
-2. **The [2020 approval](http://www.fl.gov.cn/bm/fzggw/zwgk_45790/zfxxgkml/jczwgk_fzggw/zdjsxmly/pzjgxx/jsxmhjyxpjsp/202112/t20211208_10107083.html)** of the sister company's nylon project says tail gas from the "nitrous acid recovery" step (亚硝酸回收) of phases V and VI is burned there, with a 50 m stack.
-3. **The 2025 impact report** says the plant's gas otherwise needs high-temperature decomposition (高温分解), and returns its own residue to that nylon project's incinerator.
+2. **The [2020 approval](http://www.fl.gov.cn/bm/fzggw/zwgk_45790/zfxxgkml/jczwgk_fzggw/zdjsxmly/pzjgxx/jsxmhjyxpjsp/202112/t20211208_10107083.html)** of the sister company's nylon project says tail gas from the "nitrous acid recovery" step (亚硝酸回收) of phases V and VI is burned there, with a 50 m stack. The second check could reproduce the gas's name, not the rest of the sentence.
+3. **The 2025 impact report** says that recovering N₂O saves the energy of direct high-temperature decomposition (高温分解) of the tail gas, and returns its own residue to the liquid-waste incinerator of the sister company's 300,000-tonne project. **This is the best sign that phase VI gas is burned now.**
 
-The sister company's permit, which we read, does list an incinerator with a 50 m stack, 1.4 m wide, at 140 °C. At 15–20 m/s it could carry 55,000–73,000 m³ an hour. The two phases' tail gas would be about 56,000 before any furnace gas, or 26,000 for phase VI alone. So phase VI fits, and both phases fit only tightly.
+**The gas is probably the main N₂O stream, not a side stream.** The ministry's catalogue describes the treated gas as the tail gas of the "nitrous gas absorber" (亚硝气吸收塔), and the recovery plant feeds on the same absorber's tail gas.
 
-**Against this reading:** "nitrous acid recovery" gas may be a small side stream; an approval is not proof of operation; the approvals name no N₂O; and the company, which publicizes its catalytic units, does not mention a furnace route in the filings we read. The catalytic unit on phase V also suggests that phase V gas was not all being burned.
+**The furnaces have room for about one phase, not clearly two.** The sister company's permit lists incinerators at DA015 and DA030. In its waste table only tar is burned on site, and the pages read do not mention adipic gas. Its permitted tonnes imply flue flows of about 27,000–40,000 and 20,000–27,000 m³ an hour. Phase VI gas alone would be 25,000–35,000, and both phases 40,000–57,000 or more. Each furnace is also approved for 2,047 kg of liquid waste an hour [S], whose own flue gas could fill it. The tail gas fits only if it replaces much of the combustion air, which its N₂O content makes possible.
+
+**Both ran in 2026.** Their [quarterly reports](https://permit.mee.gov.cn/perxxgkinfo/xkgkAction!xkgk.action?xkgk=getxxgkContentzxbg&dataid=d15a23eb71bd4fddbbaf3722aef9e1d3) show NOx in every month, but almost none at DA015 in June (0.026 t against 2.7–4.9 in other months), while the plant's phase VI hydrogen unit ran as usual. If DA015 was burning adipic gas, it went elsewhere that month.
+
+**Against this reading:** an approval is not proof of operation; the approvals name no N₂O; for phase VI, the 2019 text names only the flue-gas cleaning system, which would not destroy it; and the company, which publicizes its catalytic units, does not mention a furnace route in the filings we read. The catalytic unit on phase V also suggests that phase V gas was not all being burned.
 
 ## Year by year
 
 | Year | N₂O formed, kt | Documents claim destroyed | One unit | All catalytic outlets | Plus furnaces |
 |---|---:|---|---:|---:|---:|
-| 2021 | 203–225 | Over 10 kt (4–5%) | 21–23% | 21–23% | 56–57% |
-| 2022 | 241–268 | Over 10 kt (4%) | 17–19% | 17–19% | 66% |
-| 2023 | 282–314 | No figure | 15–16% | 29–33% (two) | 87% |
-| 2024 | 347–386 | No figure | 12–13% | 36–40% (three) | 87% |
-| 2025 | 369–410 | No figure | 11–13% | 34–38% (three) | 86–87% |
-| 2026 | 366–406, assumed | No figure | 11–13% | 34–38% (three) | 86–87% |
+| 2021 | 203–225 | Over 10 kt (4–5%) | 21–23% | 21–23% | 54–57% |
+| 2022 | 241–268 | Over 10 kt (4%) | 17–19% | 17–19% | 43–66% |
+| 2023 | 282–314 | No figure | 15–16% | 29–33% (two) | 59–87% |
+| 2024 | 347–386 | No figure | 12–13% | 36–40% (three) | 59–87% |
+| 2025 | 369–410 | No figure | 11–13% | 34–38% (three) | 59–87% |
+| 2026 | 366–406, assumed | No figure | 11–13% | 23–25% (two) | 59–75% |
 
-Formation is 270–300 kg a tonne. A unit is taken at its appraised 46,200 t for 180,000 t of acid. Every column from "One unit" on assumes a full year's running. Real removal may be below even the one-unit case. The furnace column applies 98.5% to all phase V and VI gas and adds the units on phases I and III, never counting phase V twice. It infers that all growth since 2019 is phases V and VI. 2026 assumes output at capacity.
+Formation is 270–300 kg a tonne. A unit is taken at its appraised 46,200 t for 180,000 t of acid. Every column from "One unit" on assumes a full year's running. Real removal may be below even the one-unit case. The furnace column applies 98.5% to all phase V and VI gas and adds the units on phases I and III (from 2023, one or both), never counting phase V twice. Its top assumes that all growth since 2019, 875 kt, is phases V and VI. Its bottom takes phase V at the approved 255 kt [S] and phase VI at the filed 400 kt; the filings do not say where the other 220 kt sits. 2026 assumes output at capacity.
 
 **China's own inventory gives an outside check for 2021.** The [report](HUAFENG.md#what-chinas-national-inventory-implies-for-2021) counts 457 kt released nationally. At 300 kg a tonne, only about 110 kt was destroyed in the whole country. Even if all of it was here, that is 49% of this plant's gas. This sits below the furnace ceiling, though the inventory's ±14% allows more.
 
@@ -69,18 +76,18 @@ Formation is 270–300 kg a tonne. A unit is taken at its appraised 46,200 t for
 
 | Record | Treated share it needs | Fits |
 |---|---|---|
-| Group totals of 4.0 and 4.5 Mt (2023, 2024) | About 95%, if N₂O is counted | Not the catalytic units. Furnaces plus full sales reach 92–94%, just short |
+| Group totals of 4.0 and 4.5 Mt (2023, 2024) | About 95%, if N₂O is counted | Not the catalytic units. Furnaces plus full sales reach 92–94% at most, and under 80% on the lower reading |
 | Earlier 88.4 Mt for 2023 | Close to none | None of the treated cases |
-| Satellite passes, slowest wind | At most 36–55% treated in those hours | The catalytic cases; not a furnace route working normally |
-| City total | 16% central, 70% generous, 84% at most | One unit centrally; three if generous; the furnace case only just misses |
+| Satellite passes, slowest wind | At most 36–55% (April 2024) and 21–43% (September 2026) treated in those hours | The catalytic cases. Phase VI alone in furnaces (52–54%) fits only the top of the first range. Furnaces on both phases fit neither |
+| City total | 16% central, 70% generous, 84% at most | One unit centrally; three units, or furnaces on phase VI or on both phases at the lower reading, if generous; the 87% case only just misses |
 
-**The satellite is the strongest evidence against the 87% case.** But it is two passes, with disputed winds.
+**The satellite is the strongest evidence against the 87% case.** But it is two passes, with disputed winds. In the month of the second, September 2026, DA110 and both sister-company incinerators reported NOx; DA118 reported none detected and DA051 was not running.
 
 ## How it was checked
 
-- **Read in the original, 25 December 2026, on [permit.mee.gov.cn](https://permit.mee.gov.cn/perxxgkinfo/syssb/xkgg/xkgg!licenseInformation.action):** the plant's [summary](https://permit.mee.gov.cn/perxxgkinfo/xkgkAction!xkgk.action?xkgk=getxxgkContent&dataid=aeb6647c72da48ef8c3cbeb0369de0fb) and [air](https://permit.mee.gov.cn/perxxgkinfo/xkgkAction!xkgk.action?xkgk=approveAtmosphere_xkzgk&dataid=aeb6647c72da48ef8c3cbeb0369de0fb) pages, and printed pp. 1–5 and 181–187 of its permit, including the map and change record. For the sister company (重庆华峰材料科技集团, which we take to be the renamed nylon company), the [summary](https://permit.mee.gov.cn/perxxgkinfo/xkgkAction!xkgk.action?xkgk=getxxgkContent&dataid=d15a23eb71bd4fddbbaf3722aef9e1d3) and air pages and 10 of 105 page images. For the two gas companies, the summary and air pages, and 5 of 44 page images for Kesheng. No verification step appeared. Most permit pages were not read.
+- **Read in the original, 25 December 2026, on [permit.mee.gov.cn](https://permit.mee.gov.cn/perxxgkinfo/syssb/xkgg/xkgg!licenseInformation.action):** the plant's [summary](https://permit.mee.gov.cn/perxxgkinfo/xkgkAction!xkgk.action?xkgk=getxxgkContent&dataid=aeb6647c72da48ef8c3cbeb0369de0fb) and [air](https://permit.mee.gov.cn/perxxgkinfo/xkgkAction!xkgk.action?xkgk=approveAtmosphere_xkzgk&dataid=aeb6647c72da48ef8c3cbeb0369de0fb) pages, and printed pp. 1–5 and 181–187 of its permit, including the map and change record. For the sister company (重庆华峰材料科技集团, which we take to be the renamed nylon company), the [summary](https://permit.mee.gov.cn/perxxgkinfo/xkgkAction!xkgk.action?xkgk=getxxgkContent&dataid=d15a23eb71bd4fddbbaf3722aef9e1d3) and air pages and 10 of 105 page images. For the two gas companies, the summary and air pages, and 5 of 44 page images for Kesheng. No verification step appeared. Most permit pages were not read. The [second check](TREATMENT_VERIFY.md) added the plant's waste table and the monitoring pages for its N₂O outlets, the sister company's waste tables, limits, change record and map, and three quarterly reports for each company.
 - **Read in the original, same day, on www.cqthqt.cn:** [recovery since 2017](https://www.cqthqt.cn/newsdetail/4.html), the notices of [2023](https://www.cqthqt.cn/news/136.html) and [December 2025](https://www.cqthqt.cn/newsdetail/16.html), and the [charger plant](https://www.cqthqt.cn/news/138.html). Its full reports sit on a file-sharing site we did not open.
 - **Filings:** as cited in [HUAFENG.md](HUAFENG.md).
 - **Read only in search results:** everything marked [S], including all district documents. Summaries can misquote; the three furnace documents need reading in full.
 - **Calculated:** [`treatment.py`](treatment.py).
-- **Unknown:** real tonnes destroyed, running hours, the size of DA051 and DA118, the size of each old line, and what happens to phase II and VI gas.
+- **Unknown:** real tonnes destroyed, running hours, whether DA051 ran in 2025, the size of DA051 and DA118, the size of each line except phase VI, and what happens to phase I gas while DA051 is idle and to phase II and VI gas.
