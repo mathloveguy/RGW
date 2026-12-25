@@ -57,6 +57,7 @@ A [recent paper](https://arxiv.org/html/2610.07542) reports two N₂O sources in
 
 [`china_adipic.py`](china_adipic.py) reproduces the figures from [`china_adipic.csv`](china_adipic.csv), copied from the project data reports for [Zhonghao](https://thereserve2.apx.com/mymodule/reg/prjView.asp?id1=2050), [Shenma](https://thereserve2.apx.com/mymodule/reg/prjView.asp?id1=2059) and [Haoyuan](https://thereserve2.apx.com/mymodule/reg/prjView.asp?id1=2062). Credits match the registry's list of 23 December 2026. Baselines equal 10% of the N₂O formed, as the rule requires.
 
+- **No fourth project.** On 25 December 2026 the registry's project pages numbered 2044 to 2400 (the newest was 2356) held no other adipic acid project and no other project in China. Earlier numbers predate the protocol and were not read.
 - **Days not counted.** The low estimate assumes normal output during the listed venting times only. The high one assumes that all N₂O escaped on every day below 90%. Output may have been lower at those times. Zhonghao's report does not make clear whether its 1,266 tonnes already include some venting.
 - **What caused the cut.** The equipment started 5–16 months before the first counted day. We did not test whether the plants would have installed it without credits.
 - **Satellite source.** We read its position off the paper's Figure S3 with [`chongqing.py`](chongqing.py), so it is good to a few hundred metres. The paper shows a map only for 7 July 2025.

@@ -27,6 +27,7 @@
 
 - **Read:** text-search matches in the reports linked above (and Hualu's [annual report](https://static.cninfo.com.cn/finalpage/2026-03-31/1225051474.PDF) too).
 - **Search only:** everything marked [S].
+- **Credit registry:** on 25 December 2026 the lead read the Climate Action Reserve's project pages numbered 2044 to 2400; the newest was 2356. The only adipic acid projects, and the only projects in China, are the [three known ones](CHINA_ADIPIC.md). None of the plants in the table has listed one.
 - **Reread by the session's lead:** the N₂O sales lines and the project's balances in Shenma's two reports.
 - **Met on the way:** Zhejiang Petrochemical's adipic acid line (300 kt) was still listed as under construction in [its parent's 2025 annual report](https://static.cninfo.com.cn/finalpage/2026-04-28/1225215329.PDF), so it stays out of the [plant table](PERMITS.md).
 - **Not opened:** Shenma's 2025 annual report (not found), the UN project page, district approvals.
