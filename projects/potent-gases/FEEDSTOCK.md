@@ -14,7 +14,7 @@
 
 A [2026 paper](https://ozone.unep.org/sites/default/files/resources/2026_Nature-Comm_Reimann-et-al_feedstock_emisisons.pdf) by Reimann and thirteen co-authors (*Nature Communications* 17:3190) sets out the same case. It projects that losses at today's rates, and not at 0.5%, would delay the ozone layer's recovery by 7 (6–11) years.
 
-**In tonnes of CO₂e the loss is about 140–180 million a year, 0.24–0.30% of world emissions. This is our arithmetic, not the panels'.**
+**If the panels' factors hold, the loss is about 140–180 million tonnes of CO₂e a year, 0.24–0.30% of world emissions. This is our arithmetic, not the panels'.**
 
 | Gas | Tonnes of gas a year | Mt CO₂e | Basis |
 |---|---:|---:|---|
@@ -29,7 +29,7 @@ Warming values are those of [Regulation (EU) 2024/590](https://eur-lex.europa.eu
 
 ## What limits the estimate
 
-- **The one gas that can test the factor agrees with it.** Methyl chloroform is held in no old equipment, so the air shows its feedstock losses alone; the [2022 assessment](https://ozone.unep.org/system/files/documents/Scientific-Assessment-of-Ozone-Depletion-2022.pdf) calls it "an excellent tracer for generally estimating feedstock losses" (Box 7-2, p. 400) and found 2% for 2019. For 2024 the same division gives 3.4%: 1,600 ± 700 t emitted (2026 summary, p. 29) over 46,667 t made for feedstock, a range of 1.9–4.9%.
+- **The one gas that can test the factor agrees with it.** Methyl chloroform is held in no old equipment, so the air shows its feedstock losses alone; the [2022 assessment](https://ozone.unep.org/system/files/documents/Scientific-Assessment-of-Ozone-Depletion-2022.pdf) calls it "an excellent tracer for generally estimating feedstock losses" (Box 7-2, p. 400) and found 2% for 2019. For 2024 the same division gives 3.4%: 1,600 ± 700 t emitted (2026 summary, p. 29) over 46,667 t made for feedstock, a range of 1.9–4.9%. One caution: it is a liquid kept in tanks at ordinary pressure, and the technology panel expects such liquids to lose more in conversion than liquefied gases such as HCFC-22, which are held in closed systems (2024 report, Table 5-17, p. 77).
 - **For other gases the technology panel's own test against the air is mixed** ([2024 report](https://ozone.unep.org/system/files/documents/TEAP-May2024-Progress-Report.pdf), pp. 64–70). If every tonne found in the air in 2020 had leaked from reported feedstock production, the loss would be 3.2–3.3% for methyl chloroform, under 2% for CFC-114a, 4–6.5% for CFC-113 and over 8% for HCFC-124. For HCFC-133a, reported feedstock production is half or less of what the air shows. The panel's reading of the high cases: these gases also escape as intermediates in making HFC-134a and HFC-125 (over 90% of the HCFC-133a, it concludes), and such intermediates are far larger than the reported feedstock quantities.
 - **For HCFC-142b the factor looks too high.** At 3.6%, losses would be about three-fifths of all the HCFC-142b that the air shows worldwide, though the gas also still escapes from foam. Air-based estimates for China alone, for all uses, were about 6,000 t a year in 2017 and 2019 ([2022 assessment](https://ozone.unep.org/system/files/documents/Scientific-Assessment-of-Ozone-Depletion-2022.pdf), Table 1-3, p. 77; not every industrial region is covered). We did not find China's share of this gas's feedstock production. Feedstock use of the gas grew by about four-fifths between 2019 and 2024 (174,000 t in the 2022 assessment's Table 7-1, p. 399, to 314,881 t), while its world emissions fell 13% between 2020 and 2024 (2026 summary, p. 29). The 2026 paper applies 3.6% all the same.
 - **The technology panel's own 2026 table still calls the losses small.** A note under its Table 5.1 says that of the feedstock total "a relatively minor to insignificant quantity will be emitted depending on the abatement technologies and containment measures utilised" (p. 55).
@@ -64,7 +64,7 @@ A concentration limit at a stack says nothing about tonnes lost from valves, tan
 - **The Institute for Governance & Sustainable Development** presented "Narrow or Eliminate the Feedstock Exemption" on 13 July 2026, in [slides](https://ozone.unep.org/system/files/documents/PPT_Accra-Helsinki_OEWG%20A-H%2013%20July%20FINAL.pdf) posted by the ozone secretariat. It suggests, "for example, a Decision for a 10% annual ODS and HFC feedstock reduction".
 - **The panels** were asked for, and delivered, the figures above.
 
-What we add is small: the firms' own reported rates set beside the panels' factor, the reading of China's programme, regulation and 2026 notice, the permit tabulation, and the EU's 2027 date.
+What we add is small: the limits on the factor set side by side (firms' reports, the one European test of such reports that we found, the HCFC-142b record), the reading of China's programme, regulation and 2026 notice, the permit tabulation, and the EU's 2027 date.
 
 ## What could be done next
 
@@ -80,6 +80,6 @@ What we add is small: the firms' own reported rates set beside the panels' facto
 - **Page numbers** are printed pages, read from each page's footer; an earlier version cited the 2024 report one page low throughout. The highlights page is the fourth page of the assessment file and has no number.
 - **Calculated:** the table and the tracer's 3.4%, by the script. The 18,000 t for HCFC-142b is ours: the 2022 table's shares imply about 21,000 t for 2019, and the 2026 summary reports a 13% fall from 2020 to 2024 (p. 29). The 2022 assessment's table is printed across two facing pages; we matched its rows by order and checked the match on gases whose values we knew from the EU annex.
 - **Permit tabulation:** by `python3 -I feedstock.py permits <folder>`, on pages saved on 25 December 2026 for the HFC-23 survey, in the files that [`permit_reports.py`](../industrial-n2o/permit_reports.py) `fetch` writes. It matches Chinese names of twelve controlled gases; a gas listed under another name would be missed. Only the air pages were read, not the permit copies.
-- **Not read:** the panels' full 2026 assessment reports (the technology panel's was not yet on its page), the 2022 assessment beyond its Table 7-1, Box 7-2 and Annex Table A-5, any other journal article, the EU's or the US's plant data, decision XXXVI/5 itself.
+- **Not read:** the panels' full 2026 assessment reports (the technology panel's was not yet on its page), the 2022 assessment beyond its Tables 1-3 and 7-1, Box 7-2 and Annex Table A-5, any other journal article, the EU's or the US's plant data, decision XXXVI/5 itself.
 - **Read only in search results:** the 0.03% for 2024, the 2021 paper, and what the campaign group found at the US plant.
 - **No second check yet.**
