@@ -566,6 +566,42 @@ for q in ([6, 4], [6, 2, 2], [52, 30, 18]):
     assert all(abs(a_ - x) < 1e-9 for a_, x in zip(capped_yardstick(q, q), q))
 print("  a non-linear balanced rule reaches that limit: the whole price up to a cut of (1 - s)/s, nothing beyond")
 
+
+# The cap is the only limit on plants acting alone: prescribe for every plant any schedule of gains between
+# zero and the others' allocations. The points reached by one plant cutting alone from equal intensity are all
+# different (if k q - x e_j = k' q - x' e_i with i != j, then k = k' and x = x' = 0), so one rule holds them all.
+def rule_with_schedules(q, G):
+    def rule(E):
+        n, Q = len(q), sum(q)
+        e = [E[i] / q[i] for i in range(n)]
+        for j in range(n):
+            others = [e[i] for i in range(n) if i != j]
+            k = others[0]
+            if all(abs(o - k) < 1e-12 for o in others) and e[j] < k - 1e-12:      # plant j alone has cut
+                first = E[j] + G[j](k * q[j] - E[j], k)
+                return [first if i == j else (sum(E) - first) * q[i] / (Q - q[j]) for i in range(n)]
+        return [sum(E) * x / Q for x in q]
+    return rule
+
+
+rnd = random.Random(18)
+for _ in range(300):
+    n = rnd.randint(2, 7)
+    q = [rnd.uniform(1, 10) for _ in range(n)]
+    Q = sum(q)
+    shape = [(rnd.random(), rnd.uniform(0.3, 3)) for _ in range(n)]      # share of the cap reached, curvature
+    G = [lambda x, k, j=j: shape[j][0] * k * (Q - q[j]) * (x / (k * q[j])) ** shape[j][1] for j in range(n)]
+    rule = rule_with_schedules(q, G)
+    k, j = rnd.uniform(0.2, 3), rnd.randrange(n)
+    assert all(abs(a_ - k * x) < 1e-9 for a_, x in zip(rule([k * x for x in q]), q))          # zero positions
+    x = k * q[j] * rnd.choice([1.0, rnd.uniform(0.01, 1)])
+    E = [k * y for y in q]
+    E[j] -= x
+    A = rule(E)
+    assert min(A) > -1e-9 and abs(sum(A) - sum(E)) < 1e-9
+    assert abs((A[j] - E[j]) - G[j](x, k)) < 1e-9                         # the plant's gain is the schedule
+print("  300 random schedules of gains under the cap, for every plant at once: each built into one balanced rule")
+
 # (e) Linear rules A = M E with fixed weights M >= 0 whose columns sum to one (never negative, always summing
 #     to emissions) and M q = q (zero positions at equal intensity). The rewards rho_j = 1 - M_jj can be
 #     reached exactly when q_j rho_j <= sum over the others of q_i rho_i, for every plant.
