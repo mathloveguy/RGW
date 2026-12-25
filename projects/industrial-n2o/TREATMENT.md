@@ -18,7 +18,7 @@
 
 | Date | Acid capacity | Treatment or recovery |
 |---|---|---|
-| 2012–2019 | Phases I–III, 480 kt in 2019 [S] | A catalytic unit starts, probably November 2015 [S]. A gas company starts recovering N₂O for sale in 2017, 10 kt a year |
+| 2012–2019 | Phases I–III, 160 kt each: 480 kt in 2019 ([acquisition report](https://static.cninfo.com.cn/finalpage/2019-09-12/1206918216.PDF), pp. 244, 312) | A catalytic unit starts, probably November 2015 [S]. A gas company starts recovering N₂O for sale in 2017, 10 kt a year. September 2019: the acquisition report's list of the site's pollution-control facilities names no N₂O unit (p. 192) |
 | 2020 | | Recovery reaches 20 kt [S]. December: an approval sends phase V and VI tail gas to a sister plant's incinerator [S] |
 | 2021 | 755 kt | |
 | 2022 | 955 kt | "Over 10,000 t" destroyed a year in 2020–2022 |
@@ -26,6 +26,8 @@
 | 2024 | 1,355 kt | Outlets of both newer units monitored [S]. December: second 20 kt recovery line accepted [S] |
 | 2025 | 1,355 kt | December: a third 20 kt recovery line awaits approval |
 | 2026, January–September | | DA110 reports NOx each month. DA118 reports little or none detected (未检出). DA051 reports zero throughout, marked not running in two of three quarters |
+
+**The 2019 acquisition report does not mention N₂O.** The listed company bought the business that year, and its [report](https://static.cninfo.com.cn/finalpage/2019-09-12/1206918216.PDF) lists the Chongqing site's main waste-gas facilities (p. 192): treatment of adipic dryer gas and of nitric acid tail gas (187,795 m³ an hour), power-plant and soda-incinerator flue gas, a flare, carbon adsorption and dust units. The words 氧化亚氮, 笑气 and N₂O do not occur in its text. **This does not show that no unit existed:** the catalytic unit that search results date to 2015 may be counted under the nitric acid line, or left out as not being pollution control.
 
 **The permit shows three N₂O outlets, not two.** On its map, DA051 (氮氧化物减排装置, "NOx reduction unit") is at phase I, DA110 at phase III and DA118 at phase V. The last two are named 氧化亚氮尾气分解消除装置 (N₂O tail-gas decomposition). That DA051 treats N₂O is our inference from the company's use of the name. The permit's waste table supports it: spent denitration catalyst comes from "absorber tail-gas treatment" (吸收塔尾气处理) on adipic phases I, III and V, exactly these three (printed p. 46). The support is weak: another maker's permit lists spent catalyst of this kind where it shows only NOₓ control ([national permits](PERMITS.md)).
 
