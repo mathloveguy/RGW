@@ -1,6 +1,6 @@
 # Draft feedback on California's plume response form
 
-**Unsent draft · 23 December 2026, rechecked 24 December 2026 · Due 29 December 2026.** Submit through the [California Air Resources Board's feedback form](https://ww2.arb.ca.gov/public-comments/public-feedback-solicitation-draft-2027-landfill-methane-regulation-reports), which requires a first and last name, an email address entered twice, a subject and a message. Paste the message as plain text, without the asterisks and backticks used here. The reasoning is in [the form review](FORMS.md). On 24 December the board's page still gave this date. Both draft workbooks and the final order were unchanged from the copies reviewed on 21 December.
+**Unsent draft · 23 December 2026, rechecked 24 December 2026 · Due 29 December 2026.** Submit through the [California Air Resources Board's feedback form](https://ww2.arb.ca.gov/public-comments/public-feedback-solicitation-draft-2027-landfill-methane-regulation-reports), which requires a first and last name, an email address entered twice, a subject and a message. Paste the message as plain text, without the asterisks and backticks used here. The reasoning is in [the form review](FORMS.md). On 24 December the board's page still gave this date. Both draft workbooks and the final order were unchanged from the copies reviewed on 21 December. On 25 December the page still asked for feedback by 29 December, while the form's own window read "Nov 9, 2026 to Dec 31, 2026". Treat 29 December as the date.
 
 ---
 
