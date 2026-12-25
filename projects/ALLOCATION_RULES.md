@@ -73,7 +73,7 @@ For other smooth convex costs, a best reward between 0 and 1 meets the same cond
 - **The fixed fine covers gains under 0.5 million yuan:** at 60–100 yuan a tonne, 5,000–8,300 hidden tonnes at a full reward, 33,000–56,000 at 0.15. Just under that line the threshold can rise to one in two.
 - **If the fine were counted on the full price of each hidden tonne,** a weak reward would deter at a lower q (ρ/(ρ + f), which is 1.5–2.9% for 0.15). The threshold for a full reward would not change.
 
-So in this model, for gains over 0.5 million, fraud can justify a weak reward only where detection is rarer than about one case in six to eleven, and then raising detection or the multiple is the direct remedy. This is the standard arithmetic of deterrence (Becker 1968). It assumes a plant that weighs expected money only, and a chance of detection that does not rise with the amount hidden; personal fines, and allowance cuts for plants that refuse to correct, are left out and add deterrence; unpaid fines would weaken it. We know of no published estimate of q.
+So in this model, for gains over 0.5 million, fraud can justify a weak reward only where detection is rarer than about one case in six to eleven, and then raising detection or the multiple is the direct remedy. This is the standard arithmetic of deterrence (Becker 1968). It assumes a plant that weighs expected money only, and a chance of detection that does not rise with the amount hidden; personal fines, and allowance cuts for plants that refuse to correct, are left out and add deterrence; unpaid fines would weaken it. We know of no published estimate of q, and a brief search on 25 December 2026 found no penalty decision under article 22 that shows how the gain is counted.
 
 ## Four rules, read in the texts
 
