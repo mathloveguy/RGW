@@ -31,7 +31,7 @@ The largest plant is outside this system. Chongqing Huafeng has no credits from 
 1. **China's environment ministry and standard writers:** Will the limit be a yearly average that includes venting and shutdowns?
 2. **Climate Action Reserve:** Will reports state how much N₂O was released on days not counted? Could a project below a set share of treated days lose credits?
 3. **ClimeCo:** What caused 16 days in a row below 90% at Zhonghao in December 2025, and 12 days of venting at Shenma in October?
-4. **Shenma, ClimeCo and buyers of these credits:** What was venting on 9 April and 6 September 2026 (see below)? Do Shenma's lines 1 and 2, which are outside the project, destroy their N₂O? What happens when the credits end?
+4. **Shenma, ClimeCo and buyers of these credits:** What was venting on 9 April and 6 September 2026 (see below)? Shenma's permit names plain off-gas outlets for lines 1 and 2 (DA024, DA017) and three N₂O production units ([permits](PERMITS.md)). Where does gas from lines 1 and 2 go, and what share is recovered? What happens when the credits end?
 5. **Satellite teams:** What rates did they see at Pingdingshan? Can they observe Zhonghao and Haoyuan too?
 
 ## A satellite saw N₂O near the Shenma plant after credits began
