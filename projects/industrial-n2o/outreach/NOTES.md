@@ -109,7 +109,7 @@ Added 25 December 2026 after a [literature check](../TOPDOWN.md). Route: the cor
 >
 > Your 2025 budget reports that adipic acid N₂O rose by 234.5 ± 28.4 Gg in 2024 against the 2019–23 mean. The N₂O inventory to 2020 notes that information on abatement at these plants is "nearly unavailable". Some of it is public. The national discharge-permit site lists each plant's outlets by name, and quarterly permit reports show which reported emissions in each month of 2026.
 >
-> For 15 adipic acid plants, permits name N₂O destruction outlets at five, on lines with about a third of listed capacity. A credit registry verifies units at three plants, one of which has no such outlet on its permit. One named outlet at the largest plant is marked "not running" in January–September 2026. Permits show permission, not operation, and no report gives N₂O tonnes.
+> For 15 adipic acid plants, permits name N₂O destruction outlets at five, on lines with about a third of listed capacity. A credit registry verifies units at three plants, one of which has no such outlet on its permit. One named outlet at the largest plant is reported at zero in January–September 2026, and marked "not running" in two of the three quarters. Permits show permission, not operation, and no report gives N₂O tonnes.
 >
 > I can send the table, the data and a script that reads any plant's permit reports. They were prepared with AI assistance and have had no expert review. Would plant-level information of this kind be usable in the next budget, and which gaps would you most want filled?
 

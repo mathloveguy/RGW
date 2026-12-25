@@ -1,4 +1,4 @@
-# Each ingredient has a public trace; we found no one who has put them together, and two draft notes rest on wrong premises
+# Each ingredient has a public trace; we found no one who has put them together; two first drafts rested on wrong premises, since corrected
 
 25 December 2026. AI check of public sources, without independent review. **Nothing has been sent, and no form was filled.** "Read" means we opened the document. "[S]" means read only in search results.
 
@@ -54,7 +54,7 @@ Organisation-level routes only. Phone numbers are left out.
 3. **The reporter**, after a reply from the authors or a fair wait. The outlet returned to the subject in [September 2026](https://insideclimatenews.org/news/02092026/impact-methane-reporting/) [S].
 4. Buyers and CDP, then the bureau and ministry.
 
-**Do not send these as drafted.**
+**Faults found in the first drafts, since corrected in [NOTES.md](NOTES.md)** (compared again on 25 December 2026; notes 5 and 6 are still held there for other reasons):
 
 - **Note 2:** its first sentence says the recipient's work describes Chongqing's market as covering N₂O. NRDC's and EIA's papers do not.
 - **Note 3:** since 9 September 2024 the Reserve does "not credit anything under a cap-and-trade program" unless the program explicitly approves. Its "below 90%" remark therefore no longer lets Huafeng earn credits. A short factual correction is possible, but it would change little.
