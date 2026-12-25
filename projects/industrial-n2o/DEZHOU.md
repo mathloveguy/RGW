@@ -24,6 +24,28 @@ The first two factors are observations at [other plants](CHINA_ADIPIC.md). The l
 
 The ESG example equates recovery to 5.4407 million tonnes CO₂e, implying about **265** per tonne. The [cited guide, pp. 17–18](https://www.gov.cn/gzdt/att/att/site1/20131104/001e3741a2cc13e13f1c04.pdf#page=17) gives **310**. Applying these two factors to identical modeled gas changes the comparison by 3.77–5.47 million tonnes CO₂e. The example does not identify the factor in the Scope 1 inventory. This difference alone establishes no reporting error.
 
+## What the company's own totals imply
+
+**Hualu's reported direct emissions are consistent with a total that counts most of its adipic N₂O as released.** In 2025, coal explains at most 26 of 50.3 million tonnes; the other 24–30 roughly matches untreated N₂O after recovery (28–32 at 265).
+
+| Mt CO₂e | Acid, kt | Scope 1 | CO₂ from coal | Remainder | N₂O at 265 | At 310 |
+|---|---:|---:|---:|---:|---:|---:|
+| 2023 [S] | 363 | 47.7* | 12–18 | 30–36 | 26–29 | 30–34 |
+| 2024 [S] | 276 | 44.8* | 19–27 | 18–26 | 20–22 | 23–26 |
+| 2025 | 474 | 50.3 | 20–26 | 24–30 | 28–32 | 33–38 |
+
+[S] means read only in search results ([2023](http://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600426&id=10301610), [2024](https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600426&id=10821393)). *Reported totals of 49.5 and 46.5 at the 2025 Scope 1 share; the 2023 figure may cover Dezhou only. N₂O is 270–300 kg a tonne, less recovery in 2025 only.
+
+**Low CO₂:** raw coal used (原料煤, 9.16 million tonnes, annual report p. 27), assumed 60% carbon, fully burned. **High:** all energy use (能源消耗总量, 9.43 million tonnes of coal equivalent, ESG p. 39) as coal. Coal alone would need 2.5 times reported use.
+
+- **N₂O counted mostly as released:** best fit. The report names N₂O as a main gas (p. 29).
+- **N₂O left out:** hard to reconcile with coal use.
+- **Cannot tell:** true of the exact share. We found no split by gas or site, and no nitric acid output.
+
+**The yearly change fits less well.** Acid output rose 198 kt in 2025, after a 200 kt line [started in December 2024](http://static.cninfo.com.cn/finalpage/2024-12-12/1221996713.PDF). Untreated, that adds 14–16 million tonnes, or 9–10 if all recovery was new. Scope 1 rose about 5.5. Earlier recovery, lower formation or a changed warming factor could explain it.
+
+**Strongest innocent explanations:** the inventory may apply default factors without crediting treatment; it is unverified (p. 29). Or coal was counted twice, as fuel and feedstock: that gives 52 in 2025, but at most 37 in 2023. Company totals do not show venting.
+
 ## Why an overpass cannot settle the annual total
 
 The [satellite study](https://arxiv.org/html/2610.07542) puts the Dezhou source at 19.6 t/h (range 17.7–21.2) on 9 August 2026. It also gets 19.2 t/h from one averaged picture of four EMIT days between June 2025 and May 2026, with no range given. It identifies the city, without naming the operator. Even at design capacity, 300 kg/t spread evenly across 8,760 hours gives 18.03 t/h before recovery. Capacity is an annual rating, not an hourly ceiling.
