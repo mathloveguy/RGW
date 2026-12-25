@@ -296,4 +296,72 @@ for k in (0.1, 0.25, 0.5, 0.739, 1.0):
     print(f"  k = {k:5.3f}: best reward {best_reward(1.0, k, 1, 1, 1):.2f};  if hiding costs are transfers {best_reward(1.0, k, 1, 1, 1, False):.2f}")
 assert abs(best_reward(1.0, 0.85 / 1.15, 1, 1, 1) - 0.15) < 2e-4 and abs(best_reward(1.0, 0.85, 1, 1, 1, False) - 0.15) < 2e-4
 
+# The same with enforcement. A share q of falsified reports is caught; the gain rho*p per hidden tonne is then
+# lost and a fine of f times the gain is paid (China's regulation, article 22: f = 5 to 10 above a threshold).
+# A hidden tonne is worth theta*rho*p to the plant, theta = 1 - q*(1+f), so m = mu*theta*rho*p (0 if theta <= 0)
+# and welfare peaks at rho* = (alpha*D - mu*theta*L) / ((alpha + mu*theta^2)*p).
+def plant_hides(mu, theta, r, p):
+    """Brute-force best response: m >= 0 maximising theta*r*p*m - m^2/(2 mu)."""
+    top = 3 * mu * max(abs(theta), 1e-9) * r * p + 1e-9
+    return max((theta * r * p * m - m * m / (2 * mu), m) for m in (top * j / 3000 for j in range(3001)))[1]
+
+def best_reward_enforced(alpha, mu, D, L, p, q, f):
+    theta = 1 - q * (1 + f)
+    best, arg = -1e99, 0.0
+    for i in range(0, 10001):
+        r = i / 10000
+        a, m = alpha * r * p, max(0.0, mu * theta * r * p)
+        W = D * a - a * a / (2 * alpha) - L * m - m * m / (2 * mu)
+        if W > best:
+            best, arg = W, r
+    return arg
+
+def closed_form_enforced(alpha, mu, D, L, p, q, f):
+    theta = max(0.0, 1 - q * (1 + f))
+    return min(1.0, max(0.0, (alpha * D - mu * theta * L) / ((alpha + mu * theta * theta) * p)))
+
+for _ in range(300):
+    al, mu = random.uniform(0.2, 3), random.uniform(0.02, 3)
+    D, L, p = random.uniform(0.5, 2), random.uniform(0, 2), random.uniform(0.5, 2)
+    q, f = random.uniform(0, 0.25), random.uniform(5, 10)
+    assert abs(best_reward_enforced(al, mu, D, L, p, q, f) - closed_form_enforced(al, mu, D, L, p, q, f)) < 2e-4
+    th, r = 1 - q * (1 + f), random.uniform(0.05, 1)
+    assert abs(plant_hides(mu, th, r, p) - max(0.0, mu * th * r * p)) < 2e-3 * (mu * abs(th) * r * p + 1e-9) + 1e-9
+# Smooth convex costs: at an interior optimum (necessary, not sufficient) (D - rho p) a'(rho) = (L + theta rho p) m'(rho).
+for _ in range(60):
+    n, s = random.uniform(1.5, 3.5), random.uniform(1.5, 3.5)          # C = a^n/(n c), e = m^s/(s d)
+    c, d, th = random.uniform(0.5, 2), random.uniform(0.2, 2), random.uniform(0.1, 1)
+    D, L, p = random.uniform(0.8, 1.5), random.uniform(0.2, 1.5), 1.0
+    a_of = lambda r: (c * r * p) ** (1 / (n - 1))
+    m_of = lambda r: (d * th * r * p) ** (1 / (s - 1))
+    W = lambda r: D * a_of(r) - a_of(r) ** n / (n * c) - L * m_of(r) - m_of(r) ** s / (s * d)
+    star = max((W(i / 20000), i / 20000) for i in range(1, 20001))[1]
+    if 0.02 < star < 0.98:
+        h = 1e-5
+        da, dm = (a_of(star + h) - a_of(star - h)) / (2 * h), (m_of(star + h) - m_of(star - h)) / (2 * h)
+        lhs, rhs = (D - star * p) * da, (L + th * star * p) * dm
+        assert abs(lhs - rhs) < 2e-3 * max(abs(lhs), abs(rhs), 1e-6) + 2e-4, (lhs, rhs, star)
+        kappa = dm / da                                               # ratio of the two responses
+        assert abs(star - (D - kappa * L) / ((1 + kappa * th) * p)) < 2e-3
+print("\nWith a share q of falsified reports caught and a fine of f times the gain (D = L = p):")
+print("  above the fixed-fine line, no cheating pays at any reward once q >= 1/(1+f):", ", ".join(f"f = {f}: {100 / (1 + f):.1f}%" for f in (5, 10)))
+print("  best reward              " + "".join(f"k = {k:<5}" for k in (0.5, 1, 2, 4)))
+for f in (5, 10):
+    for q in (0.0, 0.03, 0.05, 0.08, 0.10, 0.15):
+        th = max(0.0, 1 - q * (1 + f))
+        row = "".join(f"{closed_form_enforced(1.0, k, 1, 1, 1, q, f):<9.2f}" for k in (0.5, 1, 2, 4))
+        need = "never best" if th == 0 else f"best only if k = {0.85 / (th * (1 + 0.15 * th)):.2f}"
+        print(f"  f = {f:>2}, q = {q:4.0%}, theta {th:4.2f}:  {row} 0.15 is {need}")
+assert abs(closed_form_enforced(1.0, 0.85 / (0.4 * 1.06), 1, 1, 1, 0.10, 5) - 0.15) < 1e-9
+assert closed_form_enforced(1.0, 50, 1, 1, 1, 1 / 6, 5) == 1.0 and closed_form_enforced(1.0, 50, 1, 1, 1, 1 / 11, 10) == 1.0
+print("  0.5 million yuan of gain, in tonnes hidden: full reward at 60-100 yuan:",
+      f"{500000 / 100:,.0f}-{500000 / 60:,.0f}; reward 0.15: {500000 / 15:,.0f}-{500000 / 9:,.0f}")
+# The fixed fine F replaces the multiple when the gain G is under 0.5 million yuan: break-even q = G/(G + F).
+fixed_threshold = lambda G, F: G / (G + F)
+assert abs(fixed_threshold(0.5, 0.5) - 1 / 2) < 1e-12 and abs(fixed_threshold(0.1, 0.5) - 1 / 6) < 1e-12
+print("  fixed fine of 0.5-2 million yuan, share caught at which cheating stops paying:",
+      "; ".join(f"gain {G} million: {100 * fixed_threshold(G, 2):.0f}-{100 * fixed_threshold(G, 0.5):.0f}%" for G in (0.1, 0.4, 0.5)))
+print("  if the fine were counted on the full price of each hidden tonne: q needed = rho/(rho+f):",
+      ", ".join(f"rho = {r}, f = {f}: {100 * r / (r + f):.1f}%" for r in (0.15, 1) for f in (5, 10)))
+
 print("\nall checks passed")

@@ -58,9 +58,22 @@ If the spread rises strictly to its peak and falls strictly after it, only a pas
 
 ρ* = (αD − μL) / ((α + μ)p), kept between 0 and 1.
 
-With D = L = p this is ρ* = (1 − k)/(1 + k), where k = μ/α says how easily tonnes are hidden compared with cut. **A reward of 0.15 is best only if k is about 0.74:** hiding must respond three-quarters as strongly as cutting. If hiding is four times harder (k = 0.25), the best reward is 0.6; ten times harder, 0.82. If the cost of hiding is a transfer, such as a fine, and not a loss, ρ* = 1 − k and 0.15 needs k = 0.85.
+With D = L = p this is ρ* = (1 − k)/(1 + k), where k = μ/α says how easily tonnes are hidden compared with cut. **A reward of 0.15 is best only if k is about 0.74:** hiding must respond three-quarters as strongly as cutting. If hiding is four times harder (k = 0.25), the best reward is 0.6; ten times harder, 0.82. If the cost of hiding is a transfer, such as a fine, ρ* = 1 − k and 0.15 needs k = 0.85.
 
-**L = D is the case kindest to a weak reward.** Where a sector's allowances equal its reported emissions, a hidden tonne is first a transfer from honest plants, not an added tonne; then L is smaller and ρ* larger. The model has one plant, one year and quadratic costs, and the principle is the standard one for contracts under costly falsification. Its use is to say what evidence would justify 0.15: audits showing that reports bend almost as easily as emissions. We have not seen such evidence, or its opposite.
+**L = D is already generous to a weak reward,** unless false data do wider harm. Where a sector's allowances equal its reported emissions, a hidden tonne is first a transfer from honest plants, not an added tonne; then L is smaller and ρ* larger. The model has one plant, one year and quadratic costs; the principle is standard for contracts under costly falsification. Its use is to say what evidence would justify 0.15: audits showing that reports bend almost as easily as emissions. We have not seen such evidence, or its opposite.
+
+**The law's fines change the answer.** China's [carbon trading regulation](https://www.mee.gov.cn/zcwj/gwywj/202610/t20261010_1175967.shtml) (as revised in August 2026, article 22) punishes a falsified report by confiscating the gain and fining 5 to 10 times the gain, or 0.5–2 million yuan where the gain is under 0.5 million. Take the gain as the allowances kept, ρp per hidden tonne; the text does not define it, and if avoided purchases did not count, large cases could face only the fixed fine. If a share q of falsified reports is caught, losing the gain once and paying f times it, a hidden tonne is worth θρp, with θ = 1 − q(1 + f), or 0 if that is negative. With m²/2μ now effort alone,
+
+ρ* = (D − kθL) / ((1 + kθ²)p), kept between 0 and 1.
+
+For other smooth convex costs, a best reward between 0 and 1 meets the same condition with kθ replaced by the ratio of the two responses, dm/da.
+
+- **Once q reaches 1/(1 + f), cheating fined at f times the gain does not pay at any reward, and the best reward is the full one** (for D ≥ p). That is one falsified report in six caught at 5 times, or one in eleven at 10 times.
+- **Below that, with quadratic costs, a weak reward shrinks cheating and real cuts in the same proportion.** With one in ten caught at 5 times, 0.15 is best only if hidden tonnes respond twice as strongly per yuan as real cuts (k = 2.0); with none caught, k = 0.74.
+- **The fixed fine covers gains under 0.5 million yuan:** at 60–100 yuan a tonne, 5,000–8,300 hidden tonnes at a full reward, 33,000–56,000 at 0.15. Just under that line the threshold can rise to one in two.
+- **If the fine were counted on the full price of each hidden tonne,** a weak reward would deter at a lower q (ρ/(ρ + f), which is 1.5–2.9% for 0.15). The threshold for a full reward would not change.
+
+So in this model, for gains over 0.5 million, fraud can justify a weak reward only where detection is rarer than about one case in six to eleven, and then raising detection or the multiple is the direct remedy. This is the standard arithmetic of deterrence (Becker 1968). It assumes a plant that weighs expected money only, and a chance of detection that does not rise with the amount hidden; personal fines, and allowance cuts for plants that refuse to correct, are left out and add deterrence; unpaid fines would weaken it. We know of no published estimate of q.
 
 ## Four rules, read in the texts
 
@@ -99,7 +112,7 @@ Read only in search results, in a [screen of 28 systems](china-ets/OTHER_MARKETS
 
 - **Derived:** the test, the bound and each ρ, by the session lead; derived again by a second AI session. The script checks the slopes by finite differences. Its random search only tests the algebra of the bound.
 - **Added after that check:** the section on a sector's average reward, derived by the session lead and checked by the script (numerical integration and a search over rule shapes). A [third AI pass](ALLOCATION_RULES_VERIFY.md) re-derived it and corrected one table entry and several conditions.
-- **Added last, with no second check:** the section on falsified reports, derived by the session lead. The script confirms the optimum by a grid search over ρ for random costs. The model's assumptions are the section's own; nothing in it is measured.
+- **Added last, then given a second AI check:** the section on falsified reports. A [further AI session](ALLOCATION_RULES_VERIFY2.md) re-derived every formula by hand, recomputed each number and compared article 22 with the text on the ministry's site. The formulas and numbers held; it corrected the reading of the fixed fine and added conditions to several sentences. The script checks the optima by brute force; the model's assumptions are the section's own, and nothing in it is measured.
 - **Read in the original,** by the sessions that wrote the four notes: Chongqing's plans (as copied by a carbon news site), China's 2025–2026 allocation plan, and Korea's Act, Decree (article 29) and Notice 2026-108 on law.go.kr. Each note records a second AI check. This note's second check compared it with those notes, not with the legal texts.
 - **Read only in search results:** Mexico, Japan and the local percentage limits.
 - **Not new in principle:** that allocation tied to own emissions changes the incentive to cut is textbook economics ([Böhringer and Lange 2005](https://doi.org/10.1016/j.euroecorev.2004.06.006); [Rosendahl 2008](https://doi.org/10.1016/j.jeem.2007.12.003); bibliographic records checked, texts not read). The bound is two lines of algebra. A short search (25 December, summaries only) did not find it stated, which is weak evidence that it is new.
