@@ -5,7 +5,8 @@ The note stays the single source: this script only parses its "## The plants" ta
 each plant's permit licence number and the address of its public permit record from permits.csv.
 Run in this folder:  python3 -I plants_table.py
 
-Columns: capacity is thousand tonnes of adipic acid a year; "capacity_search_only" is yes where
+Columns: "group" is the note's grouping in its "Capacity by group" table (the script checks that the group
+sums match); "province" is read from the licence code. Capacity is thousand tonnes of adipic acid a year; "capacity_search_only" is yes where
 the note marks the figure [S] (read only in search results). "destruction_outlet" is the id of a
 permit outlet whose name says N2O treatment, if any. A missing name does not show that gas is
 vented, and a named outlet does not show that it is treated: see PERMITS.md.
@@ -21,6 +22,19 @@ KEYS = {  # first words of the note's plant name -> plant name in permits.csv
     "Liaoyang": "Liaoyang Petrochemical", "Tianli": "Tianli", "Jiangsu Haili": "Jiangsu Haili",
     "Shandong Haili": "Shandong Haili", "Hongding": "Hongding", "Fengxi": "Fengxi",
 }
+
+
+GROUPS = {  # the note's "Capacity by group" table: group -> (first words of the rows in it, low, high)
+    "destruction outlet named, line in use": (("Chongqing Huafeng, phases", "Shenma Nylon Chemical, lines 3", "Zhonghao", "Taiyuan"), 1407, 1460),
+    "treatment known only from another record": (("Haoyuan, line 1",), 160, 160),
+    "in use, plain reactor outlet": (("Shenma Nylon Chemical, lines 1", "Shenma Nylon Technology", "Hualu"), 780, 835),
+    "probably in use, no reactor outlet or treatment named": (("Chongqing Huafeng, phase VI", "Hengli"), 700, 700),
+    "reported stopped, wholly or mostly": (("Jiangsu Haili", "Shandong Haili", "Fengxi"), 600, 600),
+    "all zeros, no reason given": (("Liaoyang", "Tianli", "Hongding"), 355, 430),
+    "unknown": (("Shuyang", "Haoyuan, second line"), 80, 240),
+}
+PROVINCE = {"11": "Beijing", "13": "Hebei", "14": "Shanxi", "21": "Liaoning", "32": "Jiangsu", "33": "Zhejiang",
+            "34": "Anhui", "37": "Shandong", "41": "Henan", "50": "Chongqing", "65": "Xinjiang"}
 
 
 def plain(cell):
@@ -53,8 +67,11 @@ def main():
         nums = [float(x) for x in re.findall(r"\d+(?:\.\d+)?", cap.replace(",", ""))]
         outlet = re.search(r"Destruction(?: outlets)?:? ?(DA\d+)", names)
         licence, url = permit.get(owner, ("", ""))
+        group = next((g for g, (keys, _, _) in GROUPS.items() if any(name.startswith(k) for k in keys)), "")
         rows.append({
             "plant_or_line": name,
+            "province": PROVINCE.get(licence[2:4], "") if licence else "",   # digits 3-4 of the licence code
+            "group": group,
             "capacity_low_kt": f"{min(nums):g}" if nums else "",
             "capacity_high_kt": f"{max(nums):g}" if nums else "",
             "capacity_search_only": "yes" if "[S]" in cap else "no",
@@ -73,6 +90,12 @@ def main():
     hi = sum(float(r["capacity_high_kt"]) for r in rows)
     print(f"{len(rows)} rows; capacity {lo:,.0f}-{hi:,.0f} kt (PERMITS.md gives 4,082-4,425)")
     assert len(rows) == 18 and abs(lo - 4082) < 1 and abs(hi - 4425) < 1
+    for g, (_, glo, ghi) in GROUPS.items():                      # group sums must match the note's table
+        mine = [r for r in rows if r["group"] == g]
+        slo, shi = sum(float(r["capacity_low_kt"]) for r in mine), sum(float(r["capacity_high_kt"]) for r in mine)
+        assert mine and abs(slo - glo) < 1 and abs(shi - ghi) < 1, (g, slo, shi)
+        print(f"  group {g}: {slo:,.0f}-{shi:,.0f} kt, {len(mine)} rows")
+    assert all(r["group"] for r in rows)
     for r in rows:
         print(f"  {r['plant_or_line'][:42]:42} {r['capacity_low_kt']:>5}-{r['capacity_high_kt']:<5} {r['destruction_outlet'] or '-':20} {r['permit_licence']}")
 
