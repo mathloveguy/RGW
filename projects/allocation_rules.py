@@ -547,6 +547,25 @@ print("\nHow much of the price a balanced rule can leave a plant:")
 print(f"  2,000 random non-linear rules, largest (gain from a cut - the others' allocations before it): {excess:.2e}")
 
 
+# The limit is an average over a deep cut, not a limit on the marginal reward (added by the second check). This
+# rule is balanced, never negative and has zero positions at equal intensity, yet it pays the plant above half
+# the whole price on every tonne until it has cut (1 - s)/s of its emissions, and nothing after that.
+def capped_yardstick(E, q):
+    rest_E, rest_q = sum(E[1:]), sum(q[1:])
+    first = min(q[0] / rest_q * rest_E, sum(E))
+    return [first] + [(sum(E) - first) * x / rest_q for x in q[1:]]
+
+
+for q in ([6, 4], [6, 2, 2], [52, 30, 18]):
+    s1 = q[0] / sum(q)
+    for f in (0.01, 0.5 * (1 - s1) / s1, (1 - s1) / s1, 0.99, 1.0):
+        E = [q[0] * (1 - f)] + q[1:]
+        A = capped_yardstick(E, q)
+        assert min(A) > -1e-12 and abs(sum(A) - sum(E)) < 1e-9
+        assert abs((A[0] - E[0]) / (f * q[0]) - min(1, (1 - s1) / (s1 * f))) < 1e-9
+    assert all(abs(a_ - x) < 1e-9 for a_, x in zip(capped_yardstick(q, q), q))
+print("  a non-linear balanced rule reaches that limit: the whole price up to a cut of (1 - s)/s, nothing beyond")
+
 # (e) Linear rules A = M E with fixed weights M >= 0 whose columns sum to one (never negative, always summing
 #     to emissions) and M q = q (zero positions at equal intensity). The rewards rho_j = 1 - M_jj can be
 #     reached exactly when q_j rho_j <= sum over the others of q_i rho_i, for every plant.
@@ -632,6 +651,8 @@ if linprog:
     assert min(seen) > 30
     print(f"  with shortfalls: linear programming agrees with the condition in 300 cases "
           f"({seen[1]} possible, {seen[0]} not)")
+else:
+    print("  with shortfalls: scipy is not installed, so the comparison with linear programming was skipped")
 
 # The rule that reaches the limit for a plant above half: every other plant gets its output times the
 # largest plant's intensity, and the largest plant gets the rest.
@@ -692,6 +713,16 @@ for m_ in (1, 1000):                                   # a 52% plant 20% above t
 print(f"  each plant benchmarked on the others' average: full reward, but with a 52% plant 20% above the "
       f"average the sector is short by {100 * short[0]:.0f}-{100 * short[1]:.0f}% of its emissions")
 assert 0.016 < short[0] < 0.017 and 0.11 < short[1] < 0.113
+long_ = []
+for m_ in (1, 1000):                                   # all alike, then the 52% plant cuts 95%
+    q = [0.52] + [0.48 / m_] * m_
+    E = [0.52 * 0.05] + [0.48 / m_] * m_
+    long_.append((sum(leave_one_out(E, q)) - sum(E)) / sum(E))
+print(f"  the same benchmark after the 52% plant cuts 95% from equal intensity: the sector is long by "
+      f"{100 * long_[0]:.0f}-{100 * long_[1]:.0f}% of its remaining emissions")
+assert 0.07 < long_[0] < 0.08 and 0.50 < long_[1] < 0.52
+A = yardstick_on_largest([0.52 * 0.05] + [0.16] * 3, [0.52] + [0.16] * 3)      # the rule with the best average
+assert all(abs(a_ - 0.05 * 0.16) < 1e-12 for a_ in A[1:])                       # the others keep 5% of their allowances
 
 
 print("\nall checks passed")
