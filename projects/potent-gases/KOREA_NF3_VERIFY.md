@@ -24,3 +24,22 @@
 **Not checked:** the decree draft's content; pending bills and administrative pre-announcements (site unstable); committee reports explaining the exclusion; the allocation plan; Japan, Taiwan, EU, California and US treatment; company reports; display makers' emissions; the inventory report's method text and the US rule table; the 1996-guideline workbook. No newer Korean air estimate turned up in one PubMed search and one web search.
 
 **Changes made:** additions and hedges listed in the note's "How it was checked"; one extra line of output in [`korea_nf3.py`](korea_nf3.py). The script ran and its three main results agree with hand calculation (10.5 Mt; ratio 6.0; range 1.4–12.1 Mt). The range's low end rests on an assumed 60% Korean share, not data.
+
+## Check of the measurement-network comment point
+
+25 December 2026. AI check of [the point](../KOREA_WINDOWS.md#a-second-point-for-the-same-notice-measure-the-fluorinated-gases); no independent review; nothing sent.
+
+| Claim | Verdict | Basis |
+|---|---|---|
+| Draft 40-3: city air, eight tasks, items 3 and 6, delegation (73(1)) | Confirmed; tasks are optional ("할 수 있다") | Draft and reasons |
+| Draft says nothing on gases or comparison | Overstated: ¶6 allows "배출량 산정ㆍ검증 연구" use | Draft ¶6 |
+| Act 37(1), decree 40(1) name no gases | Confirmed; 40(1) requires measurement and publication | Saved texts |
+| Art. 36(1) statistics; Art. 2(5) includes NF₃ | Confirmed | Act; date from earlier check |
+| "Already measured at a research station" | Confirmed for Gosan (NF₃ since 2013); current operation and operator only partly verified | Arnold et al. (fetched summary); search |
+| Weather agency publishes NF₃ or HFC | Unverified: search shows SF₆ and CFCs only | Search; report not opened |
+| "Cost is mainly integration" | Unverified | No cost source |
+| 1.73 Mt, 10.5 ± 1.6 Mt, a sixth | Confirmed; 10.5 is an AR5 conversion of 0.65 kt | Earlier check |
+| No prior request | Unverified (limited search) | Two web searches |
+| Ministry can set gases by notice | Confirmed | Draft ¶7 |
+
+**Changed:** disclosed ¶6 and the existing duty; made the comparison binding and linked to background stations; named what is measured; dropped the cost claim; showed the conversion; revised the private Korean text.
