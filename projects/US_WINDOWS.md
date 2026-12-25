@@ -49,6 +49,8 @@ EPA may still read a late comment but, as far as recalled here, need not. The [i
 
 The useful next step is cheap: check claims 1 and 3 against their sources and the filed comments. Draft a late comment only if a material error holds and nobody raised it.
 
+**Done the same day:** [the check](methane-repairs/us-rule-check/README.md) confirmed the wrong attribution in claim 1 (the 1.0 million tons is the DOE study's; Omara and co-authors report about 4 million tonnes) and the per-site against per-well mismatch in claim 3. Neither was shown to change EPA's choice, so they are not worth a late comment alone. Claim 2 was not settled.
+
 ## How it was checked
 
 - **Pulled:** every issue from 1 July to 28 December 2026 (monthly zips under `https://www.govinfo.gov/bulkdata/FR/2026/`). A script parsed 12,603 rules, proposals and notices and their comment dates; 1,254 had a deadline on or after 26 December. These were screened by agency and keyword, then by eye.

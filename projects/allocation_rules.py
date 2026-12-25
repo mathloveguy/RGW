@@ -56,6 +56,14 @@ def tonne_cap(QBP, K):
     return lambda E: max(-K, min(K, QBP - E))
 
 
+def chongqing(QBP, K=100_000.0, c=0.20):
+    """Surplus or shortfall counted only up to the smaller of K tonnes and c x emissions."""
+    def N(E):
+        lim = min(K, c * E)
+        return max(-lim, min(lim, QBP - E))
+    return N
+
+
 def korea_cancel(A0):
     """Fixed past-emissions allocation A0; the whole gap is cancelled at 50/75/100%
     once emissions are at or below 85/75/50% of A0 (reductions not recognised)."""
@@ -110,6 +118,17 @@ line("weight 0.15 on a benchmark", [rho(weighted(QBP, 0.15), r * QBP) for r in r
 line("weight 0.50 on a benchmark", [rho(weighted(QBP, 0.50), r * QBP) for r in rs])
 
 print()
+print("Chongqing limits (tonnes): rho beyond the limit depends on which limit binds")
+print("-" * 100)
+for label, QBP_t, E, want in (("small firm, short (20% binds)", 100e3, 200e3, 0.2),
+                              ("small firm, surplus (20% binds)", 300e3, 200e3, -0.2),
+                              ("large firm, short (100,000 t binds)", 1e6, 2e6, 0.0),
+                              ("large firm, surplus (100,000 t binds)", 3e6, 2e6, 0.0)):
+    got = (chongqing(QBP_t)(E - 1) - chongqing(QBP_t)(E + 1)) / 2
+    line(label, [got])
+    assert abs(got - want) < 1e-6
+
+print()
 print("Korea, past-emissions site, reductions not recognised (allocation = 100)")
 print("-" * 100)
 A0 = 100.0
@@ -154,6 +173,32 @@ for _ in range(200000):
     worst = max(worst, (N1 - N0) / (E0 - E1) - c * (2 - f) / f)
 print(f"  random search, largest (average reward - bound): {worst:.2e}  (must be <= 0)")
 assert worst <= 1e-12
+
+# Sharpness: the straight line through E* = 2 E_lo E_hi / (E_lo + E_hi) pays c(2-f)/f on every
+# tonne of [E_lo, E_hi] and touches both limits at the ends.
+E_lo, E_hi = 0.8 * QBP, 1.2 * QBP
+f = 1 - E_lo / E_hi
+lam = c * (2 - f) / f
+E_star = 2 * E_lo * E_hi / (E_lo + E_hi)
+lin = lambda E: lam * (E_star - E)
+assert abs(lam - 0.15) < 1e-12
+assert abs(lin(E_lo) - c * E_lo) < 1e-9 and abs(lin(E_hi) + c * E_hi) < 1e-9
+assert all(abs(lin(E_lo + i * (E_hi - E_lo) / 1000)) <= c * (E_lo + i * (E_hi - E_lo) / 1000) + 1e-9
+           for i in range(1001))
+print(f"  best uniform reward for plants within +-20% of the balance value: {lam:.3f} "
+      f"(pivot at {E_star / QBP:.2f} of it); the present rule pays "
+      f"{rho(Nn, 0.8 * QBP + 1e-3):.2f} to {rho(Nn, 1.2 * QBP - 1e-3):.2f}")
+
+# Emission-weighted mean of rho when the balance value makes total allowances equal total
+# emissions and every plant is inside the band.
+random.seed(2)
+plants = [(random.uniform(1, 10), random.uniform(0.9, 1.1)) for _ in range(50)]   # output, intensity
+B = sum(q * e * e for q, e in plants) / sum(q * e for q, e in plants)
+assert all(0.8 < e / B < 1.2 for _, e in plants)
+assert abs(sum(0.15 * (1 - e / B) * q * e for q, e in plants)) < 1e-9             # allowances = emissions
+mean_rho = sum(0.15 * (2 * e / B - 1) * q * e for q, e in plants) / sum(q * e for q, e in plants)
+assert abs(mean_rho - 0.15) < 1e-12
+print(f"  national rule, emission-weighted mean reward with a balancing value: {mean_rho:.3f}")
 
 # Tonne cap: average reward <= 2K / cut.
 K = 0.1   # million tonnes (Chongqing's 100,000 t)

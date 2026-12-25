@@ -1,6 +1,6 @@
-# A carbon market that keeps every plant's surplus small cannot pay for deep cuts: one test, a bound, and four rules that fail it
+# A carbon market that keeps every plant's surplus and shortfall small cannot pay much for deep cuts: one test, a bound, and four rules that fail it
 
-25 December 2026. A derivation by an AI session, checked numerically by [`allocation_rules.py`](allocation_rules.py) (`python3 -I allocation_rules.py`), without independent expert review. Nothing has been sent to anyone. It ties together four readings of rule texts made in this repository. **A formula that pays little for a cut is not evidence that plants cut less; no emissions were measured.**
+25 December 2026. A derivation by an AI session, checked numerically by [`allocation_rules.py`](allocation_rules.py) (`python3 -I allocation_rules.py`) and by a [second AI session](ALLOCATION_RULES_VERIFY.md), without independent expert review. Nothing has been sent to anyone. It ties together four readings of rule texts made in this repository. **A formula that pays little for a cut is not evidence that plants cut less; no emissions were measured.**
 
 ## The test
 
@@ -8,58 +8,65 @@ A plant must surrender allowances equal to its verified emissions E. It receives
 
 **ρ = 1 − dA/dE** allowances.
 
-So the only question to ask of a free-allocation rule is **how its allowances move with the plant's own current emissions.** Auctioning, a fixed allocation and a benchmark times output all give ρ = 1: the plant feels the whole carbon price. A rule that hands back allowances as emissions fall gives less.
+So the first question to ask of a free-allocation rule is **how its allowances move with the plant's own current emissions.** Auctioning, a fixed allocation and a benchmark times output all give ρ = 1: the plant feels the whole carbon price. A rule that takes back allowances as emissions fall gives less.
 
-**The same number is the gain from leaving a tonne out of a report.** Under any rule, under-reporting a tonne pays exactly ρ. A regulator who doubts the data has a real reason to keep ρ low, and a proposal to raise it should come with one on verification.
+**The same number is the gain from leaving a tonne out of a report,** within one year's account: if allowances depend on reported emissions, under-reporting a tonne pays ρ. It is not the whole fraud risk. Reported data can also set later allocations, output can be overstated, and in Korea a real cut that is recognised keeps 1 while a tonne merely left out keeps the unrecognised rate. A regulator who doubts the data still has a reason to keep ρ low, and a proposal to raise it should come with one on verification.
 
 ## The bound
 
-**Claim.** Suppose a rule keeps every plant's surplus or shortfall within a fraction c of its emissions: |N(E)| ≤ cE. Then a plant that cuts a fraction f of its emissions keeps, on average, at most **c(2 − f)/f** allowances per tonne cut.
+**Claim.** Suppose a rule keeps every plant's surplus and shortfall within a fraction c of its emissions, applied after the year to the emissions actually reached: |N(E)| ≤ cE. Then a plant that cuts a fraction f of its emissions gains, on average, at most **c(2 − f)/f** allowances per tonne cut.
 
 **Proof.** Let emissions fall from E₀ to E₁ = (1 − f)E₀. The plant's gain is N(E₁) − N(E₀) ≤ cE₁ + cE₀. Divide by the cut, E₀ − E₁ = fE₀. ∎
 
-The same step gives the general form: if a rule limits surplus to b(E) and shortfall to s(E), the average reward for a cut is at most (b(E₁) + s(E₀))/(E₀ − E₁).
+The same step gives the general form: if a rule limits surplus to b(E) and shortfall to s(E), the average reward for a cut is at most (b(E₁) + s(E₀))/(E₀ − E₁). **Both sides must be limited.** A cap on the shortfall alone, such as the 20% limit for China's power firms, implies no such bound.
+
+**What the proof does not need, and what it does.** Output may change too, and the two positions need not come from the same formula; only the limits must hold for both. Banking does not enter. But the bound counts one year's allowances. If this year's emissions also set a later year's allocation, a one-off cut can gain or lose up to a further 2cE in each such year. A permanent cut stays within the bound year by year.
+
+**The bound is sharp, and it fixes the best uniform reward.** Suppose plants' emissions for a given output span a range from E_lo to E_hi, and write f = 1 − E_lo/E_hi for its width. If a rule pays at least λ on every tonne in that range, then λ(E_hi − E_lo) ≤ N(E_lo) − N(E_hi) ≤ c(E_lo + E_hi), so **λ ≤ c(2 − f)/f**. Within the range only the straight line N(E) = λ(E* − E), with E* = 2E_loE_hi/(E_lo + E_hi), reaches it. For c = 3% and plants within ±20% of the balance value (f = 1/3) the best uniform reward is **0.15**. China's present rule reaches this as an average across that band, because it touches the limit at both ends, but not tonne by tonne: it pays 0.09 at the clean end and 0.21 at the dirty end. **Over that range no coefficient can do better under a ±3% limit.** A larger one would pay more near the balance value, over a narrower band.
 
 **Consequences.**
 
 - With c = 3%, halving emissions earns at most 0.09 per tonne, and a 90% cut at most 0.037.
-- **A reward of λ per tonne can hold only for cuts up to f = 2c/(λ + c).** With c = 3%, a full allowance per tonne is possible only for cuts under 5.8% of a plant's emissions; half an allowance, under 11.3%.
+- **An average reward of λ per tonne is possible only for cuts up to f = 2c/(λ + c).** With c = 3%, a full allowance per tonne is possible only for cuts under 5.8% of a plant's emissions; half an allowance, under 11.3%.
 - With a limit of K tonnes instead (b = s = K), a cut of size D earns at most 2K/D per tonne. For K = 100,000 t and a cut of 80 Mt, that is 0.0025.
-- To pay λ on every tonne of a cut of fraction f, a rule must let the plant's surplus reach λf of its starting emissions. **"A small surplus or shortfall for every plant" and "a real price on deep cuts" cannot both be had.** Costs then have to be contained some other way: through the sector's total, a price ceiling, or a weight on the benchmark that rises over time.
+- To pay λ per tonne on a cut of fraction f, a rule must let the plant's position swing, from shortfall to surplus, by λf of its starting emissions. **"A small surplus and shortfall for every plant, measured after the year" and "a real price on deep cuts" cannot both be had.** Costs then have to be contained some other way: a transfer fixed before the year, which leaves ρ = 1 (but leaves a plant that cuts deeply with a large surplus), the sector's total, or a price ceiling.
 
 ## Four rules, read in the texts
 
 | Rule | Allowances | ρ | Steps | Note |
 |---|---|---|---|---|
 | Chongqing, non-CO₂ gases, 2023–2025 | A = E | **0** | None | [CHONGQING](industrial-n2o/CHONGQING.md) |
-| Chongqing, all gases | Surplus or shortfall counted up to 100,000 t, then 20% of emissions | 0 beyond the limit | None | [ROUTES](industrial-n2o/ROUTES.md) |
-| China's national market: steel, cement, aluminium, 2025–2026 | A = E(1 + α), α = 0.15(1 − r) within ±3%, where r is intensity over the sector's balance value | **0.15(2r − 1)** inside the band; +0.03 above r = 1.2; **−0.03** below r = 0.8 | Kinks at r = 0.8 and 1.2. A step at 20% co-firing in power | [INCENTIVES](china-ets/INCENTIVES.md) |
-| Korea, sites allocated on past emissions, since 2025 | Fixed A₀. If E ≤ 85% of A₀, 50% of the whole gap is cancelled; 75% below 75%; all of it below 50%. Recognised reductions are added back | 1 above 85%, then **0.5, 0.25, 0** for unrecognised cuts | Surplus drops by 7.5%, 6.25% and 12.5% of A₀ at the three lines | [CANCELLATION](korea-ets/CANCELLATION.md) |
+| Chongqing, all gases | Surplus or shortfall counted only up to 100,000 t or 20% of emissions, whichever is smaller (2023: 200,000 t) | Beyond the limit: **0** (tonne limit); **+0.2** short or **−0.2** surplus (20% limit) | None | [CHONGQING](industrial-n2o/CHONGQING.md), [ROUTES](industrial-n2o/ROUTES.md) |
+| China's national market: cement, aluminium and (see below) steel, 2025–2026 | A = E(1 + α), α = 0.15(1 − r) within ±3%, where r is intensity over the sector's balance value | **0.15(2r − 1)** inside the band; +0.03 above r = 1.2; **−0.03** below r = 0.8 | ρ jumps at r = 0.8 and 1.2 | [INCENTIVES](china-ets/INCENTIVES.md) |
+| Korea, sites allocated on past emissions, since 2025 | Fixed A₀. If E ≤ 85% of A₀, 50% of the whole gap is cancelled; 75% at 75% or less; all of it at 50% or less. Recognised reductions are added back | 1 above 85%, then **0.5, 0.25, 0** for unrecognised cuts | Surplus drops by 7.5%, 6.25% and 12.5% of A₀ at the three lines | [CANCELLATION](korea-ets/CANCELLATION.md) |
 
-Read only in search results, in a [screen of 28 systems](china-ets/OTHER_MARKETS.md): Mexico's pilot (A = E, ρ = 0), Japan's top-up of half a shortfall for exposed firms (ρ = 0.5 there), and percentage limits of 15–20% in several Chinese local markets (ρ = +c in a capped shortfall and −c in a capped surplus).
+**Conditions the rows leave out.** Steel's intensity covers only ironmaking and sintering, so its ρ is 0.15(m·r/k − (1 − r)), where m is the part of a cut made there and k (about 0.44, an estimate) their share of emissions: from about 0 to 0.34 at r = 1. In China's power sector, crossing 20% co-firing wipes out a surplus, and a firm at the 20% shortfall limit keeps 0.2. The Korean figures assume fully free allocation and coefficients of 1; sites on benchmarks keep 1 for an intensity cut, and whether a pure efficiency gain can trigger cancellation is not settled.
+
+Read only in search results, in a [screen of 28 systems](china-ets/OTHER_MARKETS.md): Mexico's pilot (A = E, ρ = 0), Japan's top-up of half a shortfall above a cost threshold for exposed firms (ρ = 0.5 there), and percentage limits, mostly 10–20% but as low as 3%, in several Chinese local markets (ρ = +c in a capped shortfall and −c in a capped surplus).
 
 **Two things the table shows.**
 
-- **The national rule meets the bound exactly.** A plant that starts at α = −3% and halves its emissions ends at +3% and keeps 0.09 per tonne. From the balance value it keeps 0.03. If every plant is inside the band, the emission-weighted average of ρ is exactly 0.15, because the balance value forces the weighted mean of r to 1.
+- **The national rule can meet the bound exactly.** A cement or aluminium plant with r between 1.2 and 1.6 that halves its emissions goes from α = −3% to +3% and keeps 0.09 per tonne. From the balance value it keeps 0.03. If every plant is inside the band, the emission-weighted average of ρ is exactly 0.15, because the plan defines the balance value so that the sector's allowances equal its emissions, which puts the emission-weighted mean of r at 1. This holds the balance value fixed.
 - **A step is worse than a low slope.** In Korea a site just above 85% holds a 15% surplus. Anywhere below, it holds at most 12.5%. An unrecognised cut across the line loses allowances, and extra output or emissions just below a line gains them.
 
-## Fixes that keep the regulator's aim
+## Fixes, and what each asks of the regulator
 
 | Aim of the rule | Fix | Effect |
 |---|---|---|
-| Recover windfalls from closures and slumps (Korea) | Apply each rate only to the part of the gap beyond its line, as income tax bands do | No step. A cut from 100 to 84 keeps 0.97 per tonne, not 0.50. Closures still lose most of the gap |
-| Keep bills small in a launch phase (China) | A = (1 − λ)E + λ × benchmark × output, with λ raised in announced steps | ρ = λ at every intensity. The limits must widen as λ rises, by the bound above |
-| Put no pressure yet on an uncontrolled gas (Chongqing) | A benchmark with shortfalls counted in full, or a permit limit | See the [routes note](industrial-n2o/ROUTES.md) for the size of the bill |
+| Recover windfalls from closures and slumps (Korea) | Apply each rate only to the slice of the gap between its line and the next, as marginal tax bands do | No step. A cut from 100 to 84 keeps 0.97 per tonne, not 0.50. It recovers less: a closed site keeps 26% of its allocation, not nothing, unless rates rise |
+| Keep bills small in a launch phase (China) | A = (1 − λ)E + λ × benchmark × output, with λ raised in announced steps | ρ = λ at every intensity. The ±3% limit must go or widen as λ rises, so plants far from the benchmark get larger bills and surpluses |
+| Put no pressure yet on an uncontrolled gas (Chongqing) | None keeps that aim. Once it changes: a benchmark with shortfalls counted in full, or a permit limit | See the [routes note](industrial-n2o/ROUTES.md) for the size of the bill |
 
 ## What this does not show
 
+- **The price.** ρ is in allowances. If every plant's ρ is low and the sector faces a binding total, the allowance price can rise and restore part of the signal (Rosendahl 2008; Böhringer and Lange 2005 on closed systems).
 - **Behaviour.** Plants also respond to fuel costs, rank, expected future rules and other policy. We have no evidence of a cut forgone.
-- **How many plants sit where.** No regulator has published the spread of plants across the bands or lines. That data would decide how much any of this matters, and asking for it is the request most likely to be granted.
-- **Intent.** Each rule has a stated reason. The claim here is only that the reason can be met at a lower cost to the signal.
+- **How many plants sit where.** We found no published spread of plants across the bands or lines. That data would decide how much any of this matters.
+- **Intent.** Each rule has a stated reason. The claim here is only that a reason can often be met at a lower cost to the signal.
 
 ## How it was checked
 
-- **Derived:** the test, the bound and each ρ, by the session lead; rechecked by finite differences and a random search for a counter-example to the bound (200,000 draws, none found).
-- **Read in the original:** Chongqing's plans (as copied by a carbon news site), China's 2025–2026 allocation plan, and Korea's Act, Decree (article 29) and Notice 2026-108 on law.go.kr. Second AI checks of the China and Chongqing notes are recorded in them. The Korea note's second check was still running when this was written.
+- **Derived:** the test, the bound and each ρ, by the session lead; derived again by a second AI session. The script checks the slopes by finite differences. Its random search only tests the algebra of the bound.
+- **Read in the original,** by the sessions that wrote the four notes: Chongqing's plans (as copied by a carbon news site), China's 2025–2026 allocation plan, and Korea's Act, Decree (article 29) and Notice 2026-108 on law.go.kr. Each note records a second AI check. This note's second check compared it with those notes, not with the legal texts.
 - **Read only in search results:** Mexico, Japan and the local percentage limits.
-- **Not new in principle:** that allocation tied to own emissions weakens the incentive is textbook economics (Böhringer and Lange 2005; Rosendahl 2008). We have not found the bound stated in this form, but did not search the theory literature for it.
+- **Not new in principle:** that allocation tied to own emissions changes the incentive to cut is textbook economics ([Böhringer and Lange 2005](https://doi.org/10.1016/j.euroecorev.2004.06.006); [Rosendahl 2008](https://doi.org/10.1016/j.jeem.2007.12.003); bibliographic records checked, texts not read). The bound is two lines of algebra. A short search (25 December, summaries only) did not find it stated, which is weak evidence that it is new.

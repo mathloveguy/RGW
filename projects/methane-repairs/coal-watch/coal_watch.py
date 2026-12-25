@@ -604,7 +604,7 @@ def test(cache, plan, windows=None):
         return
     d, p, n = res['PRIM']
     c = res.get('CONT')
-    if n < 15:
+    if n < 15 and plan['main'][0] == 'final_list':
         v = 'undecided (fewer than 15 cells in an arm)'
     elif p >= .05:
         v = 'no visible effect'
@@ -676,6 +676,10 @@ def power(cache, sims=300):
         for f in (0, .1, .17, .25, .36, .5):
             a, b = shared_window_sim(pool, k, kp, f, 2000 if f == 0 else 1000)
             print(f'  {label} ({k} and {kp} cells), f={f:.2f}: {a:.3f}, {b:.3f}', flush=True)
+    a, b = shared_window_sim(pool, 26, 26, 0, 2000, noise=0)
+    print(f'  final (26 and 26 cells), f=0.00, no weather noise: {a:.3f}, {b:.3f}', flush=True)
+    a, b = shared_window_sim(pool, 26, 26, 0, 2000, stop_rate=0, noise=0)
+    print(f'  final (26 and 26 cells), f=0.00, no weather noise, no ordinary stops: {a:.3f}, {b:.3f}', flush=True)
     print('POWER, arms drawn independently (as first written; it ignores the shared window): cells redrawn from the 2025-to-2026 pool for both arms; in the main arm each source stops with chance f')
     one = arm(tab, ids, *pl[1:3], *pl[1:3])
     k0 = len(cells(base))

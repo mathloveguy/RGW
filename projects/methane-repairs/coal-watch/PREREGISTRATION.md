@@ -4,6 +4,8 @@
 
 **Everything below is fixed. Later sessions may add analyses, but must label them "not planned" and report the planned ones first.**
 
+**A second AI session [amended the test](#amendments-before-the-event) on 25 December 2026, before any look in an unfinished window was public. Where the two differ, the amendments govern.** The original wording is left as written.
+
 ## Hypothesis
 
 If [GB 21522-2024](../../potent-gases/COAL_GAS.md) is enforced at existing mines from 1 April 2027, plumes of 430 kg/h or more become rarer at sources seen before that date. The limit covers vents of drained gas. It does not cover ventilation shafts, so those should not change. **We cannot tell the two apart for almost any source, so the test is on all baseline sources together.** The effect it looks for is therefore diluted: even full compliance would silence only the drainage vents among them.
@@ -96,3 +98,36 @@ The code was run on data from before the standard. From April–August 2025 to t
 ## Command
 
 `python3 coal_watch.py pull --cache DIR`, then `python3 coal_watch.py test --cache DIR --plan final` (or `interim`).
+
+## Amendments before the event
+
+25 December 2026. AI check by a second session, without independent review. The newest scene and plume in a fresh pull (12:12 UTC) are dated 25 November 2026. The baseline file and its hash are unchanged. The amender had seen the dry run.
+
+**The main correction: the test as first written would report a fall that is not there more often than one time in twenty.** The placebo arm's "after" window and the main arm's "before" window are the same looks (final: winter 2026-27; interim: April to August 2026). Luck in that window moves the two changes in opposite directions, but dealing cells to arms treats them as independent. The "4% to 5%" above came from a simulation that drew the arms independently, so it could not show this.
+
+| Simulated with no effect, final plan, share of p below 0.05 | First written | Amended |
+|---|---:|---:|
+| Weather noise and ordinary stops (`coal_watch.py power`) | 6.7% | 4.4% |
+| Ordinary stops, no weather noise | 5.9% | 3.9% |
+| Neither | 8.5% | 5.9% |
+
+1. **Primary p-value.** Each cell keeps both arms. Its contribution to the difference, measured against the pooled mean change of both arms, gets a random sign, 20,000 times, seed 20261225; one-sided. The statistic (main change minus placebo change) is unchanged. The first test's p is printed beside it and decides nothing.
+2. **90% interval.** Cells are resampled with both arms together. "The largest fall it leaves possible" is the interval's lower end.
+3. **Verdict order** for the final plan: (a) *undecided* if either arm has fewer than 15 cells with looks on both sides; (b) else *no visible effect* if p is 0.05 or more; (c) else *doubtful* if either guard below trips; (d) else *visible fall*.
+4. **Guards.** Control: the same difference at sources outside China is at least as negative as China's, with p below 0.05 by the same test. Sensitivity (new): the same difference, computed on Carbon Mapper's modelled chance of detecting each source at its frozen rate over the primary's looks, is a fall of 0.05 or more. This catches a change of sensors or viewing conditions that the screen lets through. Between April to August 2025 and 2026 that chance rose from 0.95 to 0.98 at the China placebo sources.
+5. **Deciding run.** The first complete pull started on or after 15 May 2028 (interim: 15 October 2027) decides. The repeat three months later is reported and cannot change the verdict. Use `coal_watch.py` with SHA-256 `140c7f92167d2bdac090fc3d20c1b1d59e900d215ea48197b7d16563db88cc4e`. Change it only to keep the download working, and list each change. Runs with `--windows` are not planned analyses.
+6. **If detection models vanish.** If fewer than 90% of clear Tanager looks at listed China sources have one in any of the four windows, the primary and the control use all clear Tanager looks (secondary 3).
+7. **Definitions, unchanged but spelled out.** Looks come from scenes the catalogue lists as intersecting the frozen source point. A listed pass with no plume record within 300 m counts as no detection. A plume from any frame of a counted pass counts. A pass's rate is its largest plume. Plumes go to the nearest of all frozen sources, listed in that column or not. A cell is the floor of longitude and latitude divided by 0.25.
+
+**Power is lower than stated above.** With the shared window, the amended test, and the simulation's own assumptions (per-source high share drawn from Beta(6, 1), 8% of sources stopping each year for ordinary reasons, weather noise):
+
+| Share of sources that stop | Interim (27 and 10 cells) | Final (26 and 26) | Final with twice the cells |
+|---:|---:|---:|---:|
+| 0 | 4% | 4% | 4% |
+| 10% | 13% | 17% | 24% |
+| 17% | 22% | **32%** | 49% |
+| 25% | 36% | 50% | 77% |
+| 36% | 60% | **77%** | 96% |
+| 50% | 82% | 94% | 100% |
+
+**Not handled by any rule above.** A mine that moves its venting more than 300 m away looks like a stop. So does Carbon Mapper ceasing to publish Chinese plumes while still listing scenes; the control outside China would not show it. A fall much larger than the drained share of what satellites see (0% to 36% on borrowed figures) should be taken as a sign of some other cause: coal output, publication or sensors.
