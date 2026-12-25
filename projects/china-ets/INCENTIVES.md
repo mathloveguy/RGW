@@ -1,8 +1,8 @@
-# China's carbon market pays steel, cement and aluminium plants about 15% of the carbon price for a cut, and slightly penalises cuts beyond 20% better than average
+# China's carbon market pays cement and aluminium plants about 15% of the carbon price for a cut, steel plants from nothing to about 40%, and slightly penalises cuts beyond 20% better than the balance value
 
 25 December 2026. AI check of public documents by two sessions, without independent expert review. Nothing has been sent to anyone. **[S] means read only in search results.**
 
-**The 2026 rule for these three sectors gives allowances equal to a plant's own emissions, plus or minus at most 3%.** So a cut also removes most of the matching allowances. A typical cement line keeps 0.12–0.18 allowance per tonne cut, worth 11–16 yuan at today's price of about 89 [S]. An output benchmark would leave one whole allowance. The three sectors emitted 2,888 Mt CO₂e in 2024.
+**The 2026 rule for these three sectors gives allowances equal to a plant's own emissions, plus or minus at most 3%.** So a cut also removes most of the matching allowances. A cement line within 10% of the sector's balance value keeps 0.12–0.18 allowance per tonne cut, worth 11–16 yuan at today's price of about 89 [S]. An output benchmark would leave one whole allowance. The three sectors emitted 2,888 Mt CO₂e in 2024.
 
 **Three limits on that finding:**
 
@@ -111,8 +111,10 @@ These are emissions under a weak signal, **not** avoidable emissions.
 **The case for the present design is serious:**
 
 - **2024–2026 is officially a launch phase.** The first plan's [note](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202509/W020250930578708018273.pdf) (pp. 23–25) wants time for new sectors to learn the rules and improve their data, with surpluses and shortfalls kept small.
-- Its [July note](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202607/W020260727570785615470.pdf) (pp. 32–33) says high co-firing shares are "难以核查" (hard to verify).
+- Its [July note](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202607/W020260727570785615470.pdf) (pp. 32–33) says high co-firing shares are "难以核查" (hard to verify), and presents equal allocation as support for co-firing. It does help a unit in shortfall.
 - Firms may invest now because they expect tighter rules: the ministry's [2026 report](https://www.mee.gov.cn/ywgz/ydqhbh/wsqtkz/202609/W020260920730894576289.pdf) foresees gradual tightening from 2027 (p. 15). By 2030 the market is to rest mainly on absolute caps, with some allowances sold.
+- The [2025 work plan](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202503/W020250326367625819894.pdf) (p. 6) promises allocation set against advanced levels ("对标行业先进水平") from 2027, which could make the formula point moot.
+- **A weak reward also limits the gain from under-reporting.** A tonne left out of a report earns exactly what a tonne cut earns, so raising the reward raises the pay-off to data fraud as well. This is the ministry's best argument, and any proposal to raise the reward has to come with one on data checks.
 
 **So the weak signal looks like a deliberate choice for now.** But a small bill does not require a weak reward.
 
@@ -122,7 +124,7 @@ These are emissions under a weak signal, **not** avoidable emissions.
 
 > 碳排放强度偏离度 X =（行业平衡值 − 实际碳排放强度）/ 实际碳排放强度；α = λX，2027 年 λ 不低于 0.15，并逐年提高。
 
-This makes A = E + λ(Q·BP − E), and the reward is λ at every intensity. No shortfall can exceed λ. At λ = 0.15 the shortfall at r = 1.1 is 1.4% of emissions (1.5% now), and at r = 1.4 it is 4.3% (3% now).
+This makes A = E + λ(Q·BP − E) = (1 − λ)E + λ·Q·BP, a weight of λ on an output benchmark, and the reward is λ at every intensity. No shortfall can exceed λ. At λ = 0.15 the shortfall at r = 1.1 is 1.4% of emissions (1.5% now), and at r = 1.4 it is 4.3% (3% now).
 
 **At λ = 0.15 this only levels the reward.** The average inside the band is already 0.15, and plants above the balance value would earn less than today (0.15 instead of 0.18 at r = 1.1). The gain comes from removing the reversal and then raising λ: 0.3, 0.5 and 1 would pay 27, 44 and 89 yuan. The limits must go too: a uniform reward of 0.15 stays within ±3% only between r = 0.83 and 1.25, and a higher λ narrows that range.
 

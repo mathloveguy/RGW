@@ -1,25 +1,27 @@
 # Unsent comment on China's 2027 allocation plan
 
-25 December 2026. **Not sent. No comment period is open.** The next draft is likely between July and October 2027 (our inference). Past notices asked for written comments by post, with a copy by email to the ministry's climate department, using a form with four columns: clause, proposed change, main reason and notes. The evidence and algebra are in [INCENTIVES.md](INCENTIVES.md). Before sending, recheck the clauses against the new draft and have a Chinese speaker review the wording. Sending needs the owner's decision.
+25 December 2026, revised the same day after a [hostile review](outreach/REVIEW.md). **Not sent. No comment period is open.** The next draft is likely between July and October 2027 (our inference). Past notices asked for written comments by post, with a copy by email to the ministry's climate department, using a form with four columns: clause, proposed change, main reason and notes. The evidence and algebra are in [INCENTIVES.md](INCENTIVES.md). Before sending, recheck the clauses against the new draft and have a Chinese speaker review the wording. Sending needs the owner's decision.
 
 ---
 
 **Comment on the allocation method for steel, cement, aluminium and power**
 
-The launch-phase plan has kept costs low while firms learn the rules. For the next phase, three changes could strengthen the reward for cutting emissions.
+The launch-phase plan has kept costs low while firms learn the rules. For the deepening phase from 2027, the 2025 work plan calls for allocation set against advanced levels ("对标行业先进水平优化配额分配方法").
 
-**1. Intensity coefficient (Table 3).** Allowances are calculated from the plant's own verified emissions, so a cut also reduces its allowances. At the sector balance value, a cement line gains only about 0.15 allowance for each tonne it cuts. Once it is more than 20% better than the balance value, each further tonne cut reduces its surplus by 0.03. The ±3% limits matter most for deep changes such as hydrogen or new processes: whatever the coefficient, a plant that halves its emissions gains at most 0.09 allowance per tonne cut on average.
+**1. Information.** Please publish, for each sector, the distribution of the intensity deviation X and the share of emissions at the ±3% limits. For power, please publish the emissions of units treated as special cases for co-firing. No plant need be named. This would show which changes matter.
 
-*Proposal:* define the deviation as (balance value − own intensity) ÷ own intensity, and remove the ±3% limits. The reward then equals the coefficient at every intensity. At 0.15, a line 10% above the balance value would be short by 1.4% of its emissions, compared with 1.5% now. Please also publish a schedule for raising the coefficient, and announce the balance value before the year begins.
+**2. Intensity coefficient (Table 3).** Allowances are calculated from the plant's own verified emissions for the year, so a cut also reduces its allowances. At the sector balance value and unchanged output, a cement line gains about 0.15 allowance for each tonne it cuts.
 
-**2. Steel boundary.** Intensity covers ironmaking and sintering, while allowances cover the whole firm. A cut in coking or rolling therefore earns almost nothing.
+*Proposal* (for steel, only together with point 3): set allowances as a weighted mix of verified emissions and an output benchmark: A = (1 − λ) × E + λ × benchmark × output. The reward for a cut is then λ at every intensity. λ = 0.15 is close to today's rule. Raising it in announced steps would move these sectors towards the method used for power. The ±3% limits would need to widen in step.
 
-*Proposal:* use the same boundary for both, per tonne of crude steel, with a rule for purchased coke, lime and pellets.
+*If the ±3% limits must stay:* a steeper coefficient with a narrower range, for example 0.2X within ±15%, would raise the reward at the balance value to 0.20 with no larger surplus or shortfall rate.
 
-**3. Co-firing.** A coal unit co-firing up to 20% biomass keeps its surplus. Above 20%, its allowances equal its emissions and the surplus disappears. For a 600 MW unit at the benchmark, we estimate a loss of about 0.4 million allowances a year.
+**3. Steel boundary.** Intensity covers ironmaking and sintering, while allowances cover the whole firm. At the balance value, a cut made only in coking or rolling therefore earns about nothing.
 
-*Proposal:* grant such units the higher of verified emissions and the benchmark amount. If high shares are hard to verify, hold the surplus at its 20% level until monitoring improves.
+*Proposal:* move towards one boundary for both, as data allow, with a rule for purchased coke, lime and pellets.
 
-**Two requests for information.** Please state how captured and stored CO₂ will be treated, since we found no deduction in the current accounting guidelines. Please also publish how many firms use the 20% shortfall cap and the gas-unit exemption, and their emissions.
+**4. Co-firing.** Units above 20% receive allowances equal to emissions. This helps a unit in shortfall, but one with a surplus loses it.
 
-These points are based on our own calculations from the published plan. We would welcome correction.
+*Proposal:* where the share can be verified, let a unit keep the surplus it would have had at 20%.
+
+These are our own calculations from the published plan. We would welcome correction.
