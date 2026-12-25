@@ -88,6 +88,8 @@ So today we found no national instrument that gives adipic acid plants a lasting
 | No date announced | Draft CCER method for N₂O, and revised measures | Whether credits can run, and what happens on entry to the market |
 | 1 May 2027 | [N₂O technical guideline](CHINA_COVERAGE.md) takes effect | A recommended guideline, not allowance coverage |
 
+**A comment is ready** for the day a chemicals draft is opened for consultation ([unsent draft](outreach/COMMENT_NATIONAL.md)).
+
 **Question for the environment ministry:** Will chemical-sector allowances include process N₂O from adipic and nitric acid? If not, will a voluntary method be issued, and may registered projects continue if the gas is added later?
 
 ## Independent check, 24 December 2026

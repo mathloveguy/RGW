@@ -44,6 +44,8 @@ NRDC and IGSD, who launched an Industrial Nitrous Oxide Challenge to companies a
 
 (Adjust the last paragraph if the company has replied or has not been asked.)
 
+**A lower-risk version (added 25 December 2026).** Three later pieces make no claim about any one company and can be sent without the brief: the [plant-by-plant national range](../NATIONAL.md), the [comparison with the five-year plan's 30 million tonnes](../TARGETS.md) and the [five points for the chemicals consultation](COMMENT_NATIONAL.md). They suit groups who advise the ministry before a draft appears.
+
 ## 3. To the Climate Action Reserve
 
 Optional. Send without the brief, which names a company the Reserve has no project with.
