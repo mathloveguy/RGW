@@ -28,10 +28,11 @@
 
 | Timing | Draft and recipient | Question worth keeping if space is short |
 |---|---|---|
-| Before the [January 6–7 discussion](https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2027-irp/PacifiCorp_2027_IRP_PIM_11.pdf#page=90) | [PacifiCorp planning team](PACIFICORP_FEEDBACK.md) | Who decides on the next fuel purchase, and when would the option to retire close? Ask why the no-Kemmerer and Hunter-closure cases [add the same new plants every year](PACIFICORP_SAME_BUILD.md#question-to-ask), and whether wind, solar and battery costs were [checked against real offers, as gas costs were](PACIFICORP_COSTS.md#questions-to-ask). |
+| Before the [January 6–7 discussion](https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2027-irp/PacifiCorp_2027_IRP_PIM_11.pdf#page=90) | [PacifiCorp planning team](PACIFICORP_FEEDBACK.md), with a [second message](PACIFICORP_FEEDBACK.md#second-message-build-plans-and-costs) | Who decides on the next fuel purchase, and when would the option to retire close? Ask why the no-Kemmerer and Hunter-closure cases [add the same new plants every year](PACIFICORP_SAME_BUILD.md#question-to-ask), and whether wind, solar and battery costs were [checked against real offers, as gas costs were](PACIFICORP_COSTS.md#questions-to-ask). |
 | [January 7 hearing, 6–8 p.m. Eastern](https://www.michigan.gov/mpsc/commission/news-releases/2026/12/17/mpsc-to-hold-virtual-public-hearing-jan-7-on-dte-electric-consumers-energy-long-range-electric-plans) | Michigan PSC, [Consumers Energy U-22127](CONSUMERS_COMMENT.md) | Can Karn alone meet the same reliability target, and does Thetford still save customers money if the utility retains spare capacity? |
 | Same hearing, separate docket | Michigan PSC, [DTE Electric U-22168](DTE_COMMENT.md) | Before equipment orders, what if storage for captured carbon or the Fermi 2 extension comes late? Compare a staged alternative on the same load. DTE prices its Monroe plant at $3,597 per kW before financing, [30% above the costliest recent project we found](GAS_COSTS.md). DTE's own adjusted comparison puts it about 15% above two similar Kansas plants. |
 | **January 29 comment deadline** in the [federal notice](https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25259.pdf) | [TVA environmental review](TVA_SCOPE.md), New Build Capacity 2032 | Which alternatives meet the same winter need? How does each change coal generation elsewhere? |
+| **February 10** stakeholder comment date on [APS slide 37](https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/IRP-Second-Public-Stakeholder-Meeting-Presentation_11122026.pdf#page=37) | [Arizona Public Service, E-99999A-25-0058](APS_COMMENT.md) | Does a 2031 Four Corners exit look different with the same regional market benefit, and what is still needed at half the forecast growth? |
 | Before the [February 11 analysis meeting](https://www.idahopower.com/about-us/energy/planning-and-electrical-projects/our-twenty-year-plan/) | [Idaho Power planning team](IDAHO_FEEDBACK.md) | If Idaho exits, does the plant close? Match PacifiCorp’s dates and retest actual replacement capacity and the hours of flexible demand. |
 
 **Federal coal orders.** Parties have 30 days to ask for rehearing of the 18 December orders. The last day is a Sunday, 17 January, so Friday, 15 January is the safe date. [Four of the ten units then under order did not run in January–March 2026](FEDERAL_ORDERS.md). The court's mandate in the Campbell case [issued on 11 December](MICHIGAN_V_DOE.md); two of the three Centralia appeals in the Ninth Circuit are stayed until 5 January, in the Schahfer, Culley and Craig cases the court has set 8 January for motions on next steps, and in the held Eddystone cases the petitioners have asked to file theirs by 11 January.
@@ -40,7 +41,12 @@
 
 **Growth forecasts.** Since 2006, only 5 of 51 forecasts of 16% or more energy growth over four years came true. Arizona Public Service forecasts 49% for 2026–2030 and Idaho Power 46%. Ask both to [show their plans at half the forecast growth](LOAD_FORECASTS.md) before 10 and 11 February.
 
-Only January 29 is a confirmed comment deadline in this table. Use the public text below each draft’s separator. Recheck live submission instructions and assume contact details may become public.
+Two dated comment deadlines bear on these drafts, and they rest on different evidence.
+
+* **TVA, 29 January: confirmed.** The Federal Register notice and TVA’s project page (opened in a browser on 24 December) both say comments are due by then.
+* **APS, 10 February: the company’s own date.** [APS slide 37](https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Our-Company/Doing-business-with-us/Resource-Planning-and-Management/IRP-Second-Public-Stakeholder-Meeting-Presentation_11122026.pdf#page=37) gives it for stakeholder comments (checked 24 December). The commission docket and any procedural order were not checked, and we do not know whether the commission treats a member of the public’s comment as a stakeholder deliverable.
+
+The other entries are hearings or meetings; the Michigan notice states no written-comment deadline. Use the public text below each draft’s separator. Recheck live submission instructions and assume contact details may become public.
 
 * Michigan accepts separate docket comments at `mpscedockets@michigan.gov`. The [joint notice, p. 3](https://openmpsc.com/files/c2/a00cs00002g6gD4AAI.pdf#page=3) requests a U-22127 reference. Lead the DTE comment with U-22168 and cite U-22127 as the companion case. Written comments are public. [January 12](CONSUMERS_COMMENT.md) and [February 4](DTE_COMMENT.md) are testimony dates for parties.
 * TVA accepts comments at `nepa@tva.gov`. Its [project page](https://www.tva.com/environment/environmental-stewardship/environmental-reviews/nepa-detail/new-build-capacity-2032) lists a January 12 information session in Guthrie, Kentucky.
@@ -58,13 +64,15 @@ This ordering reflects time, ability to change a commitment, and strength of the
 
 The [commission’s participation page](https://www.michigan.gov/mpsc/commission/news-releases/2026/12/17/mpsc-to-hold-virtual-public-hearing-jan-7-on-dte-electric-consumers-energy-long-range-electric-plans) gives the Teams link and telephone option. January 7 from 6 to 8 p.m. Eastern falls on **January 8 from 8 to 10 a.m. in Korea**. Public comments can prompt discovery. The commission explains that a party would need to introduce supporting evidence for a decision.
 
-> I have a question for the parties in each case. Can customers get the same reliability with less new gas while keeping the coal retirement dates?
+> Good evening. I am a member of the public. I read the public filings with the help of AI tools and may have missed something in them. I am speaking on two cases: Consumers Energy, U-22127, and DTE Electric, U-22168. Please keep the planned coal retirement dates and ask for more evidence before approving new gas.
 >
-> For Consumers Energy, U-22127, please test Karn alone against Karn plus Thetford using the same outages and weather. Exhibit A-23 shows a $115 million advantage for both plants in one comparison. How much remains if capacity kept for emergencies cannot also be sold? Please show who pays if the expected sales fall short.
+> For Consumers Energy: at higher turbine costs and current demand, Exhibit A-23 shows the model choosing the Karn gas project alone. Adding the 919-megawatt Thetford project lowers reported present cost by about 115 million dollars, or 0.2 percent. Credits for surplus capacity are added after the model runs. How much of that advantage depends on selling the surplus? With both projects, the company reports 0.18 expected loss-of-load days in 2032, above the 0.10 benchmark, although two other benchmarks are met. It does not report Karn alone. Please require that comparison, including storage, flexible demand and firm supply.
 >
-> For DTE, U-22168, please test whether firm evening supply, storage and flexible demand could defer the Monroe gas unit. If carbon capture is late, where will the emissions go and what will customers pay?
+> For DTE: its revised plan, with a third gas unit at Monroe, meets the reliability standard in 2033, which the preliminary plan missed. It also emits 3.48 million fewer tons of fleet carbon dioxide through 2035, but 10.23 million more from 2036 to 2046. DTE explains why it chose gas. I did not find a test of evening demand response, storage and firm supply together. Please test that package against the Monroe unit, and test carbon capture starting in 2037, 2040 and never.
 >
-> Please put the costs and emissions of purchased power on the record in both cases. Show whether both utilities can actually get those imports on the same hot evening. Thank you.
+> For both companies: please report what cancelling or deferring these gas projects would cost now, and when that cost next rises. Show purchased power and its emissions, and whether both utilities can get their imports on the same hot July evening. Thank you.
+
+**279 words**, under three minutes at an ordinary pace. The notice allows one comment per person, up to three minutes. Figures come from the checked drafts for [Consumers](CONSUMERS_COMMENT.md) and [DTE](DTE_COMMENT.md); “tons” is the DTE draft’s unit.
 
 For written questions, use the two separate docket drafts above. The supporting calculations are in the [capacity sale comparison](MICHIGAN_SALES.md), [evening shortfall analysis](DTE_FLEX.md) and [capture and storage study](DTE_STORAGE.md).
 
@@ -85,3 +93,12 @@ The sweep finds only what the register prints. It misses state dockets, agency w
 ## What to check next
 
 If the owners publish a binding last coal date, [shift the review to replacement bids](IDAHO_BRIDGER.md#what-would-change-the-priority). Otherwise check whether the next avoidable fuel commitment comes before the operating budget review. Check [Indiana’s February 2 meeting](NIPSCO.md) for separate coal dates. Record a reply, a revised model, a binding decision, delivered power and measured emissions as different outcomes. The [EPA data note](EGRID_NOTE.md) is lower urgency. Match output and emissions periods before using a plant rate in any filing.
+
+## Repairs of 25 December 2026
+
+Nothing was sent, and no route or date was rechecked online.
+
+- This file: separated the confirmed TVA deadline from APS’s own date; rewrote the Michigan spoken statement; added the APS row and a second-message link.
+- [PACIFICORP_FEEDBACK.md](PACIFICORP_FEEDBACK.md): added a second message on matching builds and costs.
+- [IDAHO_FEEDBACK.md](IDAHO_FEEDBACK.md): asks about 2030 and 2031, dates the budget question, adds a form-length version.
+- [APS_COMMENT.md](APS_COMMENT.md): new public draft.

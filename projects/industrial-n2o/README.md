@@ -6,6 +6,22 @@
 
 **This matters because large US cuts in factory N₂O now rest on credits.** No federal rule requires nitric acid plants to cut it, [according to the Climate Action Reserve](https://climateactionreserve.org/wp-content/uploads/2025/04/Nitric-Acid-Protocol-Public-Comment-Draft_V3.0.pdf), which issues most of the credits. In 2023, US nitric and adipic acid plants reported 9.5 million tonnes of CO₂-equivalent. Credits were issued for another 6.7 million tonnes of cuts, 5.0 million of them at one Florida plant that makes nylon ingredients. If those cuts were real and stopped, emissions would be about 70% higher. [That Florida plant's credits](ADIPIC_BASELINE.md) raise two separate questions. Only 33–39% would have been issued had its baseline matched what it achieved in 2015. And it appears to have emitted more than its baseline in one quarter that was left out.
 
+## China: the largest plant and a market that does not pay for cuts
+
+Added 25 December 2026. AI checks of public documents, without independent review. Nothing has been sent to anyone. [A two-page summary](outreach/BRIEF.md) links the notes below.
+
+| Note | What it establishes | Main limit |
+|---|---|---|
+| [The rule](CHONGQING.md), with [source quotes](SOURCES_CHECK.md) | Chongqing's carbon market, the only one in China that covers N₂O, gives allowances equal to verified emissions | Shows the missing reward, not the amount released |
+| [The market's totals](CAP.md) | The ministry reports 148.64 million tonnes covered for 299 firms, more than their CO₂ seems able to explain | Rests on our rough CO₂ estimate |
+| [Company filings](HUAFENG.md), with [page images](evidence/README.md) | The plant's parent published direct emissions of 88.4 million tonnes for 2023, then 4.0 million for the same year | No report says what its total contains |
+| [Satellite passes](SATELLITE.md) | A preprint's two passes at Chongqing fit little treatment on those days. Public scene lists show passes and clear scenes the paper does not report | Two passes; wind models disagree |
+| [Costs and rule designs](ROUTES.md) | Treatment costs about 1–11 yuan per tonne of CO₂e. A benchmark with shortfalls counted in full, or a permit limit, would make it pay | The market cannot absorb one plant's shortfall |
+| [Trade and buyers](TRADE.md) | Foreign buyers have little hold. The EU's border charge does not cover adipic acid | Buyers of the acid are not named |
+| [Earlier publications and contacts](outreach/PRIOR_WORK.md), [unsent notes](outreach/NOTES.md) | Each ingredient is public. We found no one who has combined them | Chinese paywalled sources were out of reach |
+
+Other Chinese plants are in [CHINA_ADIPIC.md](CHINA_ADIPIC.md), [CHINA_COVERAGE.md](CHINA_COVERAGE.md) and [DEZHOU.md](DEZHOU.md). The national market's treatment of N₂O is in [CHINA_ETS.md](CHINA_ETS.md).
+
 ## Verdigris
 
 | | 2011–2012, with credits | 2014–2023, without |

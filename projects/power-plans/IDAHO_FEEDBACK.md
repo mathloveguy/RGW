@@ -1,18 +1,18 @@
 # Idaho Power 2027 IRP question for the February analysis meeting
 
-**Unsent · 20 December 2026 · [Co-owner comparison](IDAHO_BRIDGER.md) · [Hourly evidence](IDAHO_CLOCK.md)**
+**Unsent · 20 December 2026, corrected 25 December 2026 · [Co-owner comparison](IDAHO_BRIDGER.md) · [Hourly evidence](IDAHO_CLOCK.md)**
 
-The [IRP calendar](https://www.idahopower.com/about-us/energy/planning-and-electrical-projects/our-twenty-year-plan/) lists February 11, 2027 at 9 a.m. Mountain for an analysis check-in. Send early enough to inform modeling. The meeting is a planning milestone. No question deadline was confirmed. The utility accepts questions through [its IRP form](https://www.idahopower.com/about-us/energy/planning-and-electrical-projects/our-twenty-year-plan/irp-questions-and-responses/) or irp@idahopower.com. Use only authorized contact information and assume questions may be public. The $2,690 wind and $1,400 battery costs were confirmed against Appendix C on 24 December ([check below](#independent-check-24-december-2026)). The following text stands alone.
+The [IRP calendar](https://www.idahopower.com/about-us/energy/planning-and-electrical-projects/our-twenty-year-plan/) lists February 11, 2027 at 9 a.m. Mountain for an analysis check-in. Send early enough to inform modeling. The meeting is a planning milestone. No question deadline was confirmed. The utility accepts questions through [its IRP form](https://www.idahopower.com/about-us/energy/planning-and-electrical-projects/our-twenty-year-plan/irp-questions-and-responses/) or irp@idahopower.com. Use only authorized contact information and assume questions may be public. The $2,690 wind and $1,400 battery costs were confirmed against Appendix C on 24 December ([check below](#independent-check-24-december-2026)). On 25 December the full text was changed to ask about both 1 January 2030 and 1 January 2031 and to date the budget question ([co-owner comparison](IDAHO_BRIDGER.md#rebuild-the-comparison-for-2027), [transfer test](BRIDGER_TRANSFER.md), budget row in the check below), and a [short version](#short-version-for-the-question-form) was added. The full text is too long for the form; email it. The following text stands alone.
 
 ---
 
 **Subject — 2027 IRP scenarios for Jim Bridger 3 and 4 and summer flexibility**
 
-Before either owner commits to coal supply beyond 2027, will Idaho Power and PacifiCorp publish the last coal-burning date for each unit under ownership transfer, retirement and conversion? Please add a physical retirement case alongside the ownership exit in [December slide 6](https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/irp/2027/2027IRP_ModelingScenarios.pdf#page=6). Show how a transfer changes total generation and emissions at the station and in the buyer’s and seller’s systems.
+Before either owner commits to coal supply beyond 2027, will Idaho Power and PacifiCorp publish the last coal-burning date for each unit under ownership transfer, retirement and conversion? Does the operating agreement still require the 2028 operating budget to reach Idaho Power for approval by October 1, 2027, and which fuel or capital commitments come earlier? Please add a physical retirement case alongside the ownership exit in [December slide 6](https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/irp/2027/2027IRP_ModelingScenarios.pdf#page=6). Show how a transfer changes total generation and emissions at the station and in the buyer’s and seller’s systems.
 
 [Table 10.2 of the 2025 IRP](https://s26.q4cdn.com/720254477/files/doc_downloads/sustainability/2025-IRP-Final.pdf#page=126) and [Appendix C, pp. 85–86](https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Appendix%20C.pdf#page=93) show a consequential tradeoff. In the three demand cases without 111(d), gas conversion versus Powder River Basin coal lowered reported 2026–45 portfolio CO₂ by 18.94–20.11 million metric tonnes for $18–98 million more present cost. These are older portfolio comparisons. Even the “No New Gas” test retained the 350 MW conversion.
 
-Please repeat the comparison using the revised hourly forecast and a delayed large-load case. Test retirement and conversion on January 1, 2031 with the same reliability target. Test physical closure with no new gas beyond committed projects. Update the canceled Jackalope wind supply and identify which gas contracts are still avoidable. Report costs, winter and summer reliability, annual plant and replacement energy, upstream methane and emissions associated with purchases and ownership changes.
+Please repeat the comparison using the revised hourly forecast and a delayed large-load case. Test retirement and conversion on January 1, 2030 and on January 1, 2031, each with the same reliability target. The 2025 plan modeled coal through 2029, while the company’s website says it is scheduled to leave coal at Bridger by the end of 2030. Test physical closure with no new gas beyond committed projects. Update the canceled Jackalope wind supply and identify which gas contracts are still avoidable. Report costs, winter and summer reliability, annual plant and replacement energy, upstream methane and emissions associated with purchases and ownership changes.
 
 **Related question on flexible load.** The 2025 Load Shift case modeled $27 million lower present cost before program and additional reserve costs, while also changing solar and batteries. Test each change separately. Compare the 6–10 p.m. block with two groups moving 3–7 and 5–9 p.m. consumption into 10 a.m.–2 p.m. Include limited calls, forecast misses, rebound and existing program overlap. Please confirm the time zone. Form 1 and Form 714 agree on all three 2025 summer monthly peak dates and MW, with Form 1 reporting one hour later in each month.
 
@@ -21,6 +21,20 @@ Please repeat the comparison using the revised hourly forecast and a delayed lar
 **Related question on costs.** The 2025 IRP input table lists a plant cost of $2,690 per kW for new wind, in 2026 dollars. Four wind farms finished by PacifiCorp, Portland General Electric and Puget Sound Energy in 2024 and 2025 cost $1,917 to $2,402 per kW in their owners' 2025 FERC Form 1 filings, an average of $2,057. The table lists four-hour batteries at $1,400 per kW, below the $1,615 average that Idaho Power reported for its own five batteries. What are the sources of these two figures, and will the 2027 IRP use recent bids or completed projects?
 
 The calculations above use public records and AI assistance. They have not received independent expert review.
+
+## Short version for the question form
+
+Added 25 December 2026. **Unsent.** The [form](https://tools.idahopower.com/forms/IrpQuestionsAndResponses/Submit) took up to 1,000 characters on 24 December. The text below is 879 characters with spaces (885 if each line break counts twice). Its evidence is the same as above.
+
+```text
+2027 IRP, Jim Bridger 3 and 4. I read public filings with AI help; no expert review.
+
+1. Will you test retirement and gas conversion on January 1, 2030 and on January 1, 2031, at equal winter and summer reliability, plus physical retirement with no new gas beyond committed projects?
+2. If ownership is transferred, will you report the station's total generation and emissions, including the buyer's share?
+3. Is the 2028 operating budget still due to Idaho Power by October 1, 2027, and which fuel or capital commitments come earlier?
+4. Your 2025 FERC Form 714 forecasts 46% more energy use from 2026 to 2030. How much is under signed contract, and what would still be needed at half that growth?
+5. The 2025 plan lists new wind at $2,690/kW and four-hour batteries at $1,400/kW (2026 dollars). What are the sources, and will the 2027 IRP use recent bids or completed projects?
+```
 
 ## Independent check, 24 December 2026
 

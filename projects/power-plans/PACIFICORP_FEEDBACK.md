@@ -26,6 +26,25 @@ Please explain the $656 million difference in retirement charges between the two
 
 The comparisons use the [draft workpapers](https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2027-irp/studies-support/2027%20IRP%20Draft%20Workpapers.zip), Phase III LT Portfolio Data and ST Generator_by_Category, Cost Summary, Emissions_Summary and ENS_DumpEnergy_Shortage. They were calculated with AI assistance and have not received independent expert review. They describe portfolios. They cannot attribute those changes to Jim Bridger alone.
 
+## Second message: build plans and costs
+
+Added 25 December 2026. **Unsent.** Send it separately, after the message above, through the same route. It rests on [the same-build check](PACIFICORP_SAME_BUILD.md#question-to-ask) and [the cost check](PACIFICORP_COSTS.md#questions-to-ask), both AI checks without expert review.
+
+---
+
+**Topic — 2027 IRP: two cases with matching new builds, and the supply-side cost table**
+
+Please answer these before the 31 March filing.
+
+1. The final No Kemmerer Unit 1 and Hunter Retire portfolios (long-term runs 345582 and 343510) select the same new wind, solar, gas, geothermal, efficiency and battery additions in every year. Was each optimized on its own? If not, will PacifiCorp rerun the affected case and correct its cost?
+2. In the supply-side resource workbook, why does the 2030 column use the inflation factor labeled 2027 (“Cost Breakdown” H20)? This makes the printed 2030 costs about 6% low. The model appears to use the right year. Will the final table be corrected to match?
+3. The workbook doubles the federal cost estimate for early gas plants, then removes the increase by 2037–38. What evidence supports that return, and how do the portfolios change if it does not happen?
+4. PacifiCorp has said it raised gas costs to match offers received. Were wind, solar and battery costs also compared with offers or with PacifiCorp’s own recent projects? If so, what was the difference?
+
+These questions come from the posted draft files, read with AI assistance and without independent expert review.
+
+---
+
 ## Independent check, 24 December 2026
 
 An AI check of a shorter, unsent private version of this question against documents opened on 24 December. It is not expert review and nothing was sent or submitted.

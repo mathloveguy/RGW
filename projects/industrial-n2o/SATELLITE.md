@@ -90,6 +90,18 @@ So passes can **catch a false claim of full treatment at a large plant**. Contin
 
 **These counts are minimums.** Cloudy passes without a plume seem to be left out, and EMIT is incomplete. The paper does not say how it chose Tanager-1 passes or claim to have used them all. It reports non-detections only at Pingdingshan, and does not mention Taiyuan's three other passes.
 
+**NASA's index lists more EMIT scenes than the paper names.** The [public index](https://cmr.earthdata.nasa.gov/search/granules.json?short_name=EMITL1BRAD&version=001&point=116.227,37.47) of EMIT radiance files needs no login. We read it on 25 December 2026 ([list](emit_scenes.csv)). Cloud figures are for the whole scene, not the plant.
+
+| Site | EMIT scenes (dates) | Dates with at most 50% cloud | Dates the paper names | Low-cloud dates it does not name |
+|---|---:|---:|---:|---|
+| Chongqing | 3 (3) | 0 | 1: 28 April 2024 (78% cloud) | None. The other two are 19 February 2024 (88%) and 23 July 2024 (58%) |
+| Dezhou | 13 (12) | 8 | 4, all June 2025 to May 2026 | 10 June 2024 (45%), **11 June 2024 (5%)**, 24 May 2025 (50%), 24 May 2026 (49%) |
+| Taiyuan | 24 (22) | 10 | 9, all March 2025 to June 2026 | 30 January 2024 (43%), **25 June 2024 (18%)**, **2 April 2026 (10%)** |
+| Pingdingshan, north / south | 22 (17) / 18 (17) | 8 / 6 | None by date | – |
+
+- **The paper's EMIT averages start in 2025, although clear scenes exist from 2024.** It does not say whether those scenes showed no plume or were not examined. If clear scenes without a plume were left out, an average of detections overstates the yearly rate. If they showed plumes, the record is a year longer than reported.
+- **At Chongqing EMIT cannot give a time series.** There are three scenes, all in 2024 and all mostly cloudy.
+
 **The catalogue wind is a different product, apparently raised for height.** We reproduced it to four figures: the ECMWF 9 km model at 10 m, averaged over three hours, times 1.8617 for CO₂ from power or industrial combustion. The paper's winds match ERA5 at 10 m. So the 3.4-fold gap at Chongqing (6.08 against 1.77 m/s) is 1.86 for that factor and 1.85 for the model.
 
 | Pass | Paper | ERA5, 10 / 100 m | ECMWF 9 km, 10 / 100 m | NOAA GFS, 10 / 100 m | N₂O rate at the 10 m winds, t/h | Can form, t/h |
@@ -107,10 +119,12 @@ So passes can **catch a false claim of full treatment at a large plant**. Contin
 
 **Strongest counter-argument:** the paper used a standard, documented wind. The spread weakens its number more than its conclusion: only the slowest wind here (27 tonnes an hour) leaves room for sizeable treatment.
 
+**The radiance needed to repeat the measurement is not openly available for these sites.** Planet's open Tanager-1 radiance files (153 scenes from September 2024 to October 2025, footprints read from the file headers on 25 December 2026) include none in China and none over 14 adipic acid sites we tested worldwide. A second open batch of 52 scenes from February to June 2025 has no footprints in its file names and was not tested. EMIT radiance is public but needs a free NASA login, which this session does not have. An independent retrieval from EMIT is therefore possible for someone with that login.
+
 ### What only the authors can answer
 
 1. Was N₂O retrieved on 11 and 25 August and 8 September 2026 at Chongqing, and on 15 December 2025, 17 January and 11 May 2026 at Taiyuan? What was seen?
-2. How were Tanager-1 passes chosen, and how many passes over the three sites were judged unusable or free of N₂O?
+2. How were Tanager-1 and EMIT scenes chosen, and how many over the three sites were judged unusable or free of N₂O? In particular, what do the EMIT scenes of 11 June 2024 at Dezhou and of 25 June 2024 and 2 April 2026 at Taiyuan show?
 3. Why use ERA5 at 10 m for N₂O, when the catalogue uses the ECMWF 9 km model, raised for height, for CO₂ in the same scene? What rate does that model give?
 4. What release height was assumed, and does the stated range allow for disagreement between wind models?
 5. Do you have a view on why the CO₂ and N₂O plumes at Chongqing point in different directions on 1 September?
@@ -123,6 +137,7 @@ So passes can **catch a false claim of full treatment at a large plant**. Contin
 - **Read only in search results:** UNEP's total; another [figure for China's output, about 2.7 million](https://english.news.cn/20261224/dbc29d00299445d2a7ff598a27651bc4/c.html), which would form 0.59–0.81; the 64% use of national capacity in 2023, and Taiyuan's [140,000 tonnes](https://finance.sina.com.cn/money/future/nyzx/2023-07-27/doc-imzeaywy6429557.shtml). We matched that plant to the Taiyuan site by its district and product. The paper does not name it.
 - **Taken from other notes here:** Dezhou output, stated treatment and the 220 kg factor. The 300 kg factor is the IPCC default the paper cites.
 - **Catalogue, scenes and images:** read through the public interface without a token; every scene footprint was checked to contain the source. Scenes appear about 30 days late. Among 1,093 Tanager-1 scenes over eastern China, none without a plume had more than 25% cloud. None of the paper's four Dezhou EMIT dates is listed. At Pingdingshan the paper also leaves out 2, 16 and 23 August 2026. Plume directions come from the plume image files. The 1.8617 factor also fits 6,309 of 7,076 satellite CO₂ plumes tagged as power or industrial combustion in the whole catalogue. Most others tagged differently have no factor. We found no public description of it. The interface's field notes describe the three-hour average; [Carbon Mapper's paper](https://amt.copernicus.org/articles/18/6933/2025/) names the 9 km model, and [a related study](https://doi.org/10.1029/2024JD042755) raises 10 m wind to stack height (both papers read only in search results).
+- **EMIT scene list:** [`emit_scenes.py`](emit_scenes.py) reads NASA's index. It was added by the session's lead on 25 December 2026 and has had no second check. All 14 single EMIT dates that the paper names are in the index.
 - **Winds:** ERA5 from [Google's public copy](https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/.zattrs), nearest cell and hour; the ECMWF 9 km model from [Open-Meteo's public store](https://openmeteo.s3.amazonaws.com/), nearest cell, three-hour mean speed; GFS from [NOAA](https://noaa-gfs-bdp-pds.s3.amazonaws.com/), nearest cell, forecast from 00 UTC. ERA5 and the 9 km model both come from ECMWF, so they are not fully independent. Directions are for 10 m at the nearest hour.
 - **Boilers, stacks and the power plant's location:** read only in search results of [Fuling district](http://www.fl.gov.cn/bm/sthjj/zwgk_46444/fdzdgknr_46446/zdhjyxpj/jsxmhpspqk/202311/W020231116531757539132.pdf) and [Huafon notices](https://www.cqqjsc.com/blog/archives/14151). Boiler CO₂ is our estimate: 1,760 tonnes of steam an hour at 0.27 tonnes each. The plant's own [2022 total](HUAFENG.md) averages 277 tonnes of CO₂e an hour. At Dezhou one CO₂ plume starts near a 2,500–2,700 MW Huaneng power station, so its rate is possible at any of these winds and tests nothing.
 - **Calculated:** [`satellite.py`](satellite.py). Wind and plume angles were read off the figures, to about 10°. The noise is our reading of the pictures, which cut off negative values.
@@ -130,5 +145,6 @@ So passes can **catch a false claim of full treatment at a large plant**. Contin
 
 ```bash
 python3 -I satellite.py                      # tables, scenarios and catalogue checks
+python3 -I emit_scenes.py                    # EMIT scenes per site; add --fetch to query NASA again
 pdfimages -png 2610.07542v1.pdf IMAGE_DIR/x  # then: python3 -I satellite.py IMAGE_DIR
 ```
