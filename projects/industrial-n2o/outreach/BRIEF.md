@@ -55,7 +55,7 @@ Failing that: verified N₂O and the share of output treated, for 2023 to 2025. 
 | Huafon Group | Say which gases each 2023 total counts, how much output is treated, and where the tail gas of phases II and VI goes |
 | The preprint's authors | Say what the other three listed Tanager-1 passes over Chongqing showed, though cloud was 50–100% |
 | Chongqing's environment bureau | Consider an N₂O benchmark or permit limit in place of matching allowances ([options and their drawbacks](../ROUTES.md)) |
-| China's environment ministry | Say whether the national market will count this N₂O when chemicals join, planned by 2027 |
+| China's environment ministry | Say whether the national market will count this N₂O when chemicals join, planned by 2027. Say how much of the five-year plan's 30 million tonnes of non-CO₂ abatement capacity is meant for adipic acid, which the official inventory puts at 121 million tonnes in 2021 ([comparison](../TARGETS.md)) |
 | Buyers, lenders, raters, CDP | Ask the group the same question, after it has had time to answer |
 
 ## What is new, and what we do not claim
