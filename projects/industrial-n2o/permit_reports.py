@@ -224,12 +224,21 @@ def pages(dataid, outdir, first, last):
     if not pkid:
         sys.exit("no permit copy on the viewer page")
     print("pages in the copy:", count.group(1) if count else "unknown")
+    def is_png(path):
+        return os.path.exists(path) and open(path, "rb").read(8) == b"\x89PNG\r\n\x1a\n"
+    failed = []
     for i in range(int(first), int(last) + 1):
         out = os.path.join(outdir, f"page{i:03d}.png")
-        if os.path.exists(out) and os.path.getsize(out) > 0:
+        if is_png(out):
             continue                                          # already saved: do not ask again
         url = f"{BASE}/syssb/xkgg/xkgg!downFilePng.action?datafileid={pkid.group(1)}_{i}&fileType=pdffile&dataid={dataid}"
         print(i, curl(["-b", jar, "-e", viewer, url], out))
+        if not is_png(out):                                   # a stale session answers 200 with a short error text
+            if os.path.exists(out):
+                os.remove(out)
+            failed.append(i)
+    if failed:
+        print("not saved (run the command again for a fresh session):", failed)
 
 
 if __name__ == "__main__":
