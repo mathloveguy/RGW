@@ -46,7 +46,7 @@ TAIYUAN = 140                   # line capacity [S]; destruction outlet DA053 na
 # 4. Recovered for sale, not destroyed
 DEZHOU_SOLD = {2024: (0, 20.53), 2025: (20.53, 20.53)}   # Hualu ESG 2025 pp.29-30; 2024 figure not found
 CQ_SOLD_CAP = {2024: 20, 2025: 40}                       # capacity, partly [S]; actual sales unpublished
-SHENMA_SOLD_CAP = 6                                      # insideclimatenews.org/?p=18206 [S]
+SHENMA_SOLD_CAP = 9                                      # 6 (Linggas) + 3 (Jinhong), insideclimatenews.org/?p=18206 [S]; see SILENT_PLANTS.md
 HUALU_ACID_2025 = 526.6 * 0.8996                         # AR2025 p.26
 
 INV = {2020: (99.773, 1554), 2021: (121.142, 1889)}      # Mt CO2e, kt acid

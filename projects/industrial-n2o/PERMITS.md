@@ -13,7 +13,7 @@ We compared public discharge permits and January–September 2026 quarterly repo
 | Chongqing Huafeng, phases I, II, III, V | 955 | Destruction outlets for I, III and V; none for II | One of three not running ([details](TREATMENT.md)) | Company filings |
 | Same, phase VI | 400 | None | Hydrogen unit ran | Furnace route [S] |
 | Shenma Nylon Chemical, lines 3–4 | 162 | Destruction: DA045 | DA045 has no row; dryers ran | [Credit project](CHINA_ADIPIC.md) |
-| Same, lines 1–2 | 128 | Plain off-gas outlets: DA024, DA017 | Both ran; line 1 fell | N₂O destruction project under the UN scheme, 1083 [S] |
+| Same, lines 1–2 | 128 | Plain off-gas outlets: DA024, DA017 | Both ran; line 1 fell | N₂O destruction project under the UN scheme, 1083 [S]; N₂O [recovered for sale](SILENT_PLANTS.md) at the site, about 9 kt a year of capacity [S] |
 | Shenma Nylon Technology | 125–180 [S] | Absorber outlet: DA013 | Ran | – |
 | Hualu Hengsheng | 527 | Three oxidation outlets: DA071, DA094, DA214 | All ran | 20,530 t of N₂O [recovered in 2025](DEZHOU.md); N₂O plumes at Dezhou in [two satellite preprints](SATELLITE.md) |
 | Hengli, Dalian | 300 [S] | Dryers; two incinerators, no link stated | Nitric acid unit and incinerators ran; dryers zero | – |
@@ -31,7 +31,7 @@ We compared public discharge permits and January–September 2026 quarterly repo
 
 A dash means none found.
 
-Left out: Zhejiang Petrochemical (450 planned [S]; NOx-removal outlet added) and Xiaguang and Gulei (300 each [S]), none confirmed running.
+Left out: Zhejiang Petrochemical (300 under construction at the end of 2025, by [its parent's annual report](https://static.cninfo.com.cn/finalpage/2026-04-28/1225215329.PDF); NOx-removal outlet added) and Xiaguang and Gulei (300 each [S]), none confirmed running.
 
 ## Capacity by group
 

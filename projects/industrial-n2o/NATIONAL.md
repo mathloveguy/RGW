@@ -21,7 +21,7 @@ CO₂e uses 265. Gas formed, at 270–300 kg a tonne: 672–768 kt in 2024, 694�
 - **B.** Two Chongqing units (70–92 kt; the low takes a district figure [S] for one); the third outlet was reported at zero in [2026](PERMITS.md). Credited lines run at that average or capacity. Taiyuan's unit: from 0 to all gas from its 140 kt line [S]. Liaoyang (all zeros) and Shandong Haili (stopped) are out.
 - **C.** Furnaces take all gas from Chongqing phases V and VI (taken as all growth since 2019), and both older catalytic units run, including the one reported at zero in 2026: 302–353 kt. [Nothing confirms this route](TREATMENT_VERIFY.md).
 
-[Hualu in Dezhou](DEZHOU.md) recovered 20.5 kt in 2025; we found no 2024 figure. Adding recovery capacity at Chongqing and Shenma gives up to 67 kt nationally [S], but actual sales are unpublished. Some uses release sold gas.
+[Hualu in Dezhou](DEZHOU.md) recovered 20.5 kt in 2025; we found no 2024 figure. Adding recovery capacity at Chongqing and Shenma gives up to 70 kt nationally [S], but actual sales are unpublished. Some uses release sold gas.
 
 ## Output, Mt
 
@@ -50,7 +50,7 @@ From 2020: China's UN report, Huafon's reports.
 
 ## Strongest counter-argument
 
-**Silence is not venting.** Shandong Haili's flare (up to 68 kt), Liaoyang (42) or Chongqing's third unit (46) may have run in 2024–2025, and Hengli and others may burn gas unrecorded.
+**Silence is not venting.** Shandong Haili's flare (up to 68 kt), Liaoyang (42) or Chongqing's third unit (46) may have run in 2024–2025, and Hengli and others may burn gas unrecorded. A [search of company reports and the press](SILENT_PLANTS.md) found no destruction unit reported on any line whose permit names none; Shenma has an N₂O project still under construction at mid-2025.
 
 **Or the reverse:** units can stand idle, so even A is no ceiling. B's top needs 665 of the 731–811 kt of acid left after Chongqing and Hualu. Plant output is mostly unknown.
 
