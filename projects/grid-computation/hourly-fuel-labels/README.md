@@ -15,6 +15,8 @@
 
 EIA's own generator list names these units as gas-fired. Cherokee 4 has been listed that way since at least 2018. Naughton 1–2 are the exception. We did not find their entry, but fuel reports show no coal burned there in 2026.
 
+**California has a different error.** Until 15 December 2025, its hourly gas figure [also counted battery charging](CALIFORNIA_GAS.md), which made midday gas about three times too high.
+
 ## How we know
 
 We compared each area's hourly "coal" figure with the hourly output EPA measured at each unit. If a unit counts as coal, the coal figure rises by about 1 MWh for each MWh it produces.

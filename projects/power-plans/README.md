@@ -26,6 +26,8 @@ Check for commitments before the [2028 operating budget review](JANUARY.md). Ask
 
 **Older wind farms.** In the Southwest Power Pool, farms built from 2012 on [generated about 24% less](WIND_CREDIT.md) than nearby farms implied in the first year after their ten-year federal tax credit ended. In ERCOT the drop was 9%. Elsewhere there was no clear drop. Ask what output a plan assumes for each farm after year ten. The effect on emissions was not measured.
 
+**Battery claims.** A plan that counts battery charging as free solar overstates the CO₂ cut. Over the year to September 2026, using batteries a little more [probably cut CO₂ in California but did little or nothing in Texas](BATTERY_CHARGING.md). The result depends on how much charging used wind or solar that would have been wasted. Ask for that share, by hour and location.
+
 **Data check.** [Match emissions and generation months](PLANT_GAPS.md) before using a historical plant rate. [Utility records](PLANT_ANNUAL.md) cover three more 2023 plants. Fort Myers 2 accounts for 98.41% of the annual discrepancy. Check the peakers, Barry Unit 8 and Big Bend’s remaining units. [EPA draft](EGRID_NOTE.md) · [Corrected TVA rates](TVA_OBSERVED.md).
 
 The Consumers Energy, NIPSCO and Idaho Power studies above are separate from the original seven-plan matrix below.
