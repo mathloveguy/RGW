@@ -73,6 +73,17 @@ def arithmetic():
     print("Sum used in the note: HCFC-22 + CCl4 at 4.3% + minor CFCs, without and with HCFC-142b:")
     print("   ", mt(lo), "to", mt(hi))
 
+    # Rough check against Reimann et al. 2026 (Nature Communications 17:3190), who put the gap between
+    # today's loss rates and 0.5% at "around 300 Tg CO2-eq." a year in 2050 (p. 5). Growth of feedstock
+    # use is theirs (Table 1): HCFC-22 +4% a year to 2050; CCl4 +4% to 2034, then flat;
+    # HCFC-142b +6% to 2034, then +4% to 2050. Only these three gases are carried forward here.
+    growth = {"HCFC-22": 1.04 ** 26, "CCl4": 1.04 ** 10, "HCFC-142b": 1.06 ** 10 * 1.04 ** 16}
+    rate = {"HCFC-22": FACTOR["most likely"], "CCl4": CCL4_RATE, "HCFC-142b": FACTOR["most likely"]}
+    gap24 = sum(FEEDSTOCK_2024[g] * (rate[g] - 0.005) * GWP[g] for g in growth)
+    gap50 = sum(FEEDSTOCK_2024[g] * growth[g] * (rate[g] - 0.005) * GWP[g] for g in growth)
+    print("Gap between today's rates and 0.5%, three largest gases only:")
+    print(f"    2024: {gap24 / 1e6:.0f} Mt CO2e;  2050 at the paper's growth rates: {gap50 / 1e6:.0f} Mt CO2e (paper: around 300)")
+
 
 ODS_NAMES = {            # names as they appear in permits -> what they are
     "四氯甲烷": "carbon tetrachloride", "四氯化碳": "carbon tetrachloride",
