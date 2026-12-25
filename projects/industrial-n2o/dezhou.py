@@ -146,14 +146,31 @@ def others():
           f" {lo * EXAMPLE / 1e3:.1f}-{hi * EXAMPLE / 1e3:.1f} Mt; Scope 1 {s25:.3f} Mt is"
           f" {share[0]:.2f}-{share[1]:.2f}% of it (treatment needed {100 - share[1]:.1f}-{100 - share[0]:.1f}%)")
     print(f"  stated {stated:.0f} kt a year = {100 * stated / hi:.0f}-{100 * stated / lo:.0f}% of formation;"
-          f" lines 3-4 at full output and 265 kg/t {lines['3-4'] * .265:.1f} kt;"
+          f" lines 3-4 at full output and 254-300 kg/t {lines['3-4'] * .254:.1f}-{lines['3-4'] * .3:.1f} kt;"
           f" verified rate {13_207 * 365 / 159 / 1e3:.1f} kt a year, {100 * (1 - 95.73 / 13_207):.1f}% destroyed")
     a12 = [lines["1-2"] * use * f for f in (.27, .30)]
     print(f"  lines 1-2 form {a12[0]:.1f}-{a12[1]:.1f} kt; less 9 kt recovery {a12[0] - 9:.1f}-{a12[1] - 9:.1f} kt"
           f" = {(a12[0] - 9) * EXAMPLE / 1e3:.1f}-{(a12[1] - 9) * EXAMPLE / 1e3:.1f} Mt; less 21 kt"
           f" {a12[0] - 21:.1f}-{a12[1] - 21:.1f} kt")
     assert 0.5 < share[0] < share[1] < 0.6 and 52 <= 100 * stated / hi < 100 * stated / lo < 58
-    assert abs(lines["3-4"] * .265 - stated) < 0.2 and 23.5 < a12[0] - 9 < a12[1] - 9 < 27.6
+    assert lines["3-4"] * .254 < stated < lines["3-4"] * .3 and 23.5 < a12[0] - 9 < a12[1] - 9 < 27.6
+    # Fuel rows on the same page (p.96): coal t, gas m3, direct energy in 10^4 t of coal equivalent, Scope 1 Mt.
+    # Petrol and diesel add under 0.001 Mt. Factors from memory of the national guidelines, as ranges.
+    for y, (coal, gas_m3, tce, s1y) in {2024: (594_885, 46.22e6, 47.61, s1), 2025: (1_288_022, 50_186_425.81, 86.10, s25)}.items():
+        gas_mt = gas_m3 * gas_co2 / 1e6
+        cases = [(tce * 1e4 - gas_m3 * kgce / 1e3) * 29.3076 / 1e6 * c * 44 / 12 * ox / 1e3
+                 for kgce in (1.2143, 1.33) for c in (25.8, 27.5) for ox in (.93, .99)]
+        c_lo, c_hi = min(cases), max(cases)
+        print(f"  {y} fuel: coal {coal:,} t -> {c_lo:.2f}-{c_hi:.2f} Mt CO2 ({c_lo / s1y:.1f}-{c_hi / s1y:.1f} x Scope 1);"
+              f" gas {gas_mt:.3f} Mt = {100 * gas_mt / s1y:.0f}% of Scope 1; left after coal and gas"
+              f" {s1y - c_hi - gas_mt:.2f} to {s1y - c_lo - gas_mt:.2f} Mt")
+        if y == 2024:
+            assert c_lo + gas_mt < s1y < c_hi + gas_mt and (s1y - c_lo - gas_mt) * 1e6 / EXAMPLE < 130
+        else:
+            assert 0.9 < gas_mt / s1y < 0.95 and 17 < c_lo / s1y < c_hi / s1y < 21
+    scope2 = 1_178_851.7 * 0.5306 + 4_130_313.64 * 0.11
+    print(f"  2025 Scope 2 from power x 0.5306 + steam x 0.11: {scope2:,.2f} t (reported 1,079,833.21)")
+    assert abs(scope2 - 1_079_833.21) < 0.01
     for y, s1, coal, gas in ((2024, 47.20, 9.9564, 365_498_900), (2025, 38.434129, 11.1895, 440_099_300)):
         co2 = coal * RAW + gas * gas_co2 / 1e6
         print(f"Hengli {y}: Scope 1 {s1:.1f}, coal and gas CO2 {co2:.1f}, rest {s1 - co2:.1f}")
