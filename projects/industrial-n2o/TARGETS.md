@@ -19,7 +19,7 @@
 | Cut to reach the EU benchmark, readings A and B | 113–186 | 3.8–6.2 |
 | Same, reading C | 53–88 | 1.8–2.9 |
 
-**What "leading" could mean.** The EU's [benchmark for 2026–2030](https://eur-lex.europa.eu/eli/reg_impl/2026/1412/oj) is 1.40 allowances per tonne of acid, all gases, so at most 5.3 kg of N₂O; its best tenth of plants average 0.34 (1.3 kg). China's [credited lines](CHINA_ADIPIC.md) released 2–14 kg on counted days. We take 30 kg as the loosest reading: it is the least a catalytic unit records with the default figures in [Chongqing's guideline](ROUTES.md).
+**What "leading" could mean.** The EU's [benchmark for 2026–2030](https://eur-lex.europa.eu/eli/reg_impl/2026/1412/oj) is 1.40 allowances per tonne of acid, all gases, so at most 5.3 kg of N₂O; its best tenth of plants average 0.34 (1.3 kg). China's [credited lines](CHINA_ADIPIC.md) released 2–14 kg on counted days. [Korea's one plant](KOREA_ADIPIC.md) is on an inventory line of 3 tonnes in all for 2024. We take 30 kg as the loosest reading: it is the least a catalytic unit records with the default figures in [Chongqing's guideline](ROUTES.md).
 
 **The goals fit only if 73–76% of the gas was already destroyed in 2025** (82–84% for the EU benchmark), at 2025 output, with the whole 30 million tonnes going to adipic acid. The official inventory implies 19% for 2021 at the 300 kg default. Our readings give 10–36% for 2025, or 57–69% in the most favorable case.
 

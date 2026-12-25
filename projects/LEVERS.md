@@ -42,6 +42,7 @@
 - **EU border carbon charge.** Its rule on carbon prices paid abroad closed for comment on 10 June 2026. It does not cover adipic acid.
 - **Chinese credit methods drafted in October 2026.** The ministry's own estimates for the two largest are 4–7 and 16 Mt a year. Not pursued.
 - **An independent satellite retrieval of N₂O.** Open radiance scenes do not cover any adipic acid plant, and the other sensor's data need a login. A second research group has since posted one ([satellite note](industrial-n2o/SATELLITE.md)).
+- **Korea's own adipic acid plant.** Not a lever: the official line that holds its N₂O fell from 37,870 tonnes in 2004 to 3 in 2024, after UN credits ended, with the site under Korea's trading scheme ([note](industrial-n2o/KOREA_ADIPIC.md)). It is the contrast case for China: the gas can stay destroyed once a carbon rule with liability covers it.
 - **Korea's electricity plan, coal reserve rules and public finance.** Large, political and well covered by Korean groups. The plan's draft is due in January 2027 ([Korean sweep](KOREA_WINDOWS.md)).
 
 ## What the first scan got wrong
