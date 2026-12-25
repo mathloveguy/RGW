@@ -1,0 +1,114 @@
+diff --git a/src/pyneats/core/physics.py b/src/pyneats/core/physics.py
+index 2906419..55fe471 100644
+--- a/src/pyneats/core/physics.py
++++ b/src/pyneats/core/physics.py
+@@ -169,13 +169,14 @@ RF_BACKWARD_FACTOR: Final[Mapping[str, float]] = {
+     "PMO": 0.492,
+     "H2O": 0.52,
+ }
+-# Method C factor = 1 / (ACCF_V10A_SCALE x RF_BACKWARD_FACTOR):
+-#   O3  1 / (11 x 0.508) = 0.178955
+-#   CH4 1 / (35 x 0.492) = 0.058072
+-#   PMO 1 / (35 x 0.492) = 0.058072
+-#   H2O 1 / ( 3 x 0.52 ) = 0.641026
++# Method C factor = 1 / ACCF_V10A_SCALE (O3 1/11, CH4 and PMO 1/35, H2O 1/3).
++# This times the regressions of local_accf.py is aCCF V1.0A as defined in Matthes
++# et al. (2023), Annex A: f_AirClim (0.179, 0.058, 0.641) x aCCF V1.0. The
++# regressions already are V1.0 / RF_BACKWARD_FACTOR, so the factor must not be
++# divided by RF_BACKWARD_FACTOR again: V1.0A is calibrated to the P-ATR20 of
++# AirClim, whatever factor V1.0 contains.
+ NON_CO2_FACTOR_ACCF_VERSION_METHOD_C: Final[Mapping[str, float]] = {
+-    sp: 1.0 / (scale * RF_BACKWARD_FACTOR[sp]) for sp, scale in ACCF_V10A_SCALE.items()
++    sp: 1.0 / scale for sp, scale in ACCF_V10A_SCALE.items()
+ }
+ # Method D: the OpenAirClim output was used as it is.
+ NON_CO2_FACTOR_ACCF_VERSION_METHOD_D: Final[Mapping[str, float]] = {
+@@ -209,13 +210,15 @@ _BASELINE_2026_C_TO_D: Final[Mapping[str, float]] = {
+ NON_CO2_FACTOR_BASELINE_2026_METHOD_D: Final[Mapping[str, float]] = dict(
+     _BASELINE_2026_D_TO_LEE
+ )
+-# Method C factor = "accf_version" factor x (C to D) x (D to Lee et al.):
++# Method C factor = 1 / (ACCF_V10A_SCALE x RF_BACKWARD_FACTOR) x (C to D) x (D to
++# Lee et al.); "C to D" was measured with RF_BACKWARD_FACTOR applied:
+ #   O3  0.178955 x 0.889056 x 0.60 = 0.095461
+ #   CH4 0.058072 x 2.316996 x 1.06 = 0.142626
+ #   PMO 0.058072 x 2.316996 x 1.83 = 0.246231
+ #   H2O 0.641026 x 1.480933 x 2.38 = 2.259372
+ NON_CO2_FACTOR_BASELINE_2026_METHOD_C: Final[Mapping[str, float]] = {
+-    sp: NON_CO2_FACTOR_ACCF_VERSION_METHOD_C[sp]
++    sp: 1.0
++    / (ACCF_V10A_SCALE[sp] * RF_BACKWARD_FACTOR[sp])
+     * _BASELINE_2026_C_TO_D[sp]
+     * _BASELINE_2026_D_TO_LEE[sp]
+     for sp in ACCF_V10A_SCALE
+diff --git a/tests/test_non_co2_scaling.py b/tests/test_non_co2_scaling.py
+index 8d406be..217767e 100644
+--- a/tests/test_non_co2_scaling.py
++++ b/tests/test_non_co2_scaling.py
+@@ -72,12 +72,12 @@ def test_historical_inputs_are_unchanged() -> None:
+ 
+ @pytest.mark.parametrize(
+     ("species", "value"),
+-    [("O3", 0.178955), ("CH4", 0.058072), ("PMO", 0.058072), ("H2O", 0.641026)],
++    [("O3", 0.090909), ("CH4", 0.028571), ("PMO", 0.028571), ("H2O", 0.333333)],
+ )
+ def test_accf_version_method_c_factor(species: str, value: float) -> None:
+-    """factor = 1 / (aCCF V1.0A scaling x RF backward factor); values as in physics.py."""
++    """factor = 1 / aCCF V1.0A scaling; values as in physics.py."""
+     factor = non_co2_scaling_factors(LEGACY, "C")[species]
+-    assert factor == 1.0 / (ACCF_V10A_SCALE[species] * RF_BACKWARD_FACTOR[species])
++    assert factor == 1.0 / ACCF_V10A_SCALE[species]
+     assert factor == pytest.approx(value, abs=5e-7)
+ 
+ 
+@@ -96,9 +96,9 @@ def test_baseline_2026_method_d_factor_is_d_to_lee() -> None:
+ def test_baseline_2026_method_c_factor(species: str, value: float) -> None:
+     """C* = C x (C to D) x (D to Lee et al.); values as in physics.py."""
+     factor = non_co2_scaling_factors(NEW, "C")[species]
+-    legacy = non_co2_scaling_factors(LEGACY, "C")[species]
++    measured_with = 1.0 / (ACCF_V10A_SCALE[species] * RF_BACKWARD_FACTOR[species])
+     assert factor == pytest.approx(
+-        legacy
++        measured_with
+         * physics._BASELINE_2026_C_TO_D[species]
+         * physics._BASELINE_2026_D_TO_LEE[species],
+         rel=1e-15,
+@@ -247,23 +247,23 @@ def _gwp(scaling: str = LEGACY) -> GWPMetrics:
+     return m
+ 
+ 
+-def _old_method_c_eagwp(species: str, atr_raw: float, h: int) -> float:
+-    """EAGWP as computed before: aCCF / ACCF scale, then / RF backward in gwp."""
++def _method_c_eagwp(species: str, atr_raw: float, h: int) -> float:
++    """EAGWP from aCCF V1.0A (regression / ACCF scale) and the Dahlmann factors."""
+     atr = atr_raw / ACCF_V10A_SCALE[species]
+     k = (
+         CONVERSION_FACTORS_AGWP_TO_RF[h][species]
+         / CONVERSION_FACTORS_ATR_TO_RF[20][species]
+     )
+-    return k / RF_BACKWARD_FACTOR[species] * EFFICACY[species] ** 2 * atr
++    return k * EFFICACY[species] ** 2 * atr
+ 
+ 
+ @pytest.mark.parametrize("species", SPECIES)
+-def test_gwp_c_accf_version_reproduces_previous_chain(species: str) -> None:
+-    """Default scaling: same EAGWP as the two historical divisions (to rounding)."""
++def test_gwp_c_accf_version_is_v10a(species: str) -> None:
++    """Default scaling: EAGWP of aCCF V1.0A, without a second RF backward factor."""
+     got = _gwp()._eagwp_spec_Wm2yr(species, ATR_RAW_K[species])
+     for h in HORIZONS:
+         assert got[h] == pytest.approx(
+-            _old_method_c_eagwp(species, ATR_RAW_K[species], h), rel=1e-14, abs=0.0
++            _method_c_eagwp(species, ATR_RAW_K[species], h), rel=1e-14, abs=0.0
+         )
+ 
+ 
+@@ -283,7 +283,7 @@ def test_gwp_c_segment_sum_then_factor() -> None:
+     """Sum of unscaled segments x factor = sum of segments scaled one by one."""
+     rng = np.random.default_rng(0)
+     seg = rng.uniform(1e-13, 5e-12, 400)
+-    old = _old_method_c_eagwp("O3", 1.0, 100) * float(np.sum(seg / 1.0))
++    old = _method_c_eagwp("O3", 1.0, 100) * float(np.sum(seg / 1.0))
+     got = _gwp()._eagwp_spec_Wm2yr("O3", float(seg.sum()))[100]
+     assert got == pytest.approx(old, rel=1e-13, abs=0.0)
+ 

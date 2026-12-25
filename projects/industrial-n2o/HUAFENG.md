@@ -1,0 +1,105 @@
+# Huafon Group has published two totals for its 2023 direct emissions, 84 million tonnes apart
+
+25 December 2026, checked against the original filings the same day and rechecked by a second AI session. AI check of public disclosures, without independent review. Nothing has been sent to any company, regulator, lender or investor. **A page number (of the PDF) means we read it in the filing. [S] means read only in search results.**
+
+**Huafon Group, the parent of Huafon Chemical (华峰化学, Shenzhen 002064), gave its 2023 Scope 1 as 88.4 million tonnes of CO₂e in one report and 4.0 million in the next.** The later report does not explain the change, and we found no explanation elsewhere. The gap equals about 81 tonnes of CO₂e per tonne of adipic acid made at its Chongqing plant, close to what the plant's N₂O would be with little or no treatment. The group's reported energy use is far too small to explain it as fuel. That match is our inference. Neither report says what its total contains, and **this is not evidence of misreporting**.
+
+**The plant made about 1.37 million tonnes of adipic acid in 2025, which forms about 300–410 thousand tonnes of N₂O.** If two treatment units each destroyed their appraised amount all year, 55–87 million tonnes of CO₂e would remain, about 0.09–0.15% of world emissions (58.4 billion tonnes in 2025 according to UNEP's 2026 gap report [S], the figure used in the [satellite note](SATELLITE.md)). This is a calculation, not a measured emission.
+
+## Output
+
+The plant is Chongqing Huafeng Chemical (重庆华峰化工有限公司) in Baitao chemical park, Fuling ([2025 annual report](https://static.cninfo.com.cn/finalpage/2026-03-28/1225042070.PDF), pp. 12, 18).
+
+| Year | Capacity, kt | Utilisation | Output, kt | "Basic chemicals" made / sold / in stock, kt | N₂O formed, kt | Source |
+|---|---:|---:|---:|---:|---:|---|
+| 2021 | 755 | 99.53% | 751 | 978 / 819 / 59 | 165–225 | [AR 2021](https://static.cninfo.com.cn/finalpage/2022-04-30/1213261891.PDF), pp. 17, 22 |
+| 2022 | 955 | 93.59% | 894 | 1,023 / 861 / 43 | 197–268 | [AR 2022](https://static.cninfo.com.cn/finalpage/2023-04-28/1216650728.PDF), pp. 16, 21 |
+| 2023 | 1,355 | 77.16% | 1,046 | 1,282 / 1,063 / 62 | 230–314 | [AR 2023](https://static.cninfo.com.cn/finalpage/2024-04-20/1219702302.PDF), pp. 18, 24 |
+| 2024 | 1,355 | 94.96% | 1,287 | 1,681 / 1,366 / 102 | 283–386 | [AR 2024](https://static.cninfo.com.cn/finalpage/2025-03-29/1222945531.PDF), pp. 18, 23 |
+| 2025 | 1,355 | 100.76% | 1,365 | 1,629 / 1,389 / 150 | 300–410 | [AR 2025](https://static.cninfo.com.cn/finalpage/2026-03-28/1225042070.PDF), pp. 12, 25 |
+
+Output is capacity times utilisation (设计产能 × 产能利用率). The filings give no tonnage for adipic acid alone; the "basic chemicals" line (基础化工产品) is larger. The 2023 capacity includes phase VI, which began trial running only that September, so 2023 output is less certain. Formation is taken as 220–300 kg a tonne.
+
+The 2025 output is 53% of the 2.57 million tonnes the report gives for China (p. 16). The group's [2025 report](https://www.huafeng.com/uploads/files/20260601/1780278172/aeeef97f08c232cdcacfc4ddcaa55d0c.pdf) gives capacity as 1.5 million tonnes (p. 8).
+
+**Phase VI adds 400,000 tonnes, not 1.15 million.** Its project is called "1.15 million tonnes", but the [feasibility report](https://static.cninfo.com.cn/finalpage/2021-05-15/1209982725.PDF) says it builds "年产 40 万吨己二酸装置" (a 400,000-tonne adipic acid unit, p. 6). In April 2026 the company said it had no plan for more in 2026–2030: "目前没有规划" ([investor record](https://static.cninfo.com.cn/finalpage/2026-04-24/1225185905.PDF), p. 2).
+
+## Emissions totals
+
+| Year | Scope 1 in earlier reports, t CO₂e | Scope 1 in the 2025 report, t CO₂e |
+|---|---:|---:|
+| 2021 | 66,743,689 ([2023 report](https://www.huafeng.com/uploads/files/20260104/1767518742/b0fbbda81464ef77b53e96bcaaa1221b.pdf), p. 24) | – |
+| 2022 | 80,445,635 (same page); 80,560,979 ([2024 report](https://www.huafeng.com/uploads/files/20260104/1767518753/f3871577c2b86ded6a73d8b684d9d865.pdf), p. 23) | – |
+| 2023 | 88,433,794 (2024 report, pp. 8, 23) | 3,978,590 ([2025 report](https://www.huafeng.com/uploads/files/20260601/1780278172/aeeef97f08c232cdcacfc4ddcaa55d0c.pdf), p. 23) |
+| 2024 | – | 4,523,671 (p. 23) |
+
+- **What the reports say.** The 2023 report's climate table says it covers only some subsidiaries (p. 24); its summary table, with the same 80.4 million, says the group and most subsidiaries (p. 8). The 2024 and 2025 tables carry no such note. The group calls the work a trial calculation (试算; 2023, p. 24; 2024, p. 23). The 2024 and 2025 reports both list the plant in their scope, and both state "无信息重述" (no restatement) and no external assurance (2024, p. 45; 2025, p. 44). None names the gases.
+- **The plant has its own figure for 2022:** 2,426,326 t CO₂e ([2022 report](https://www.huafeng.com/uploads/files/20260104/1767518716/a0cea615bfd4bca1786eb817a0ea93fa.pdf), p. 17). The report says it checked emissions under ISO 14064, a standard that covers N₂O, but gives no scope or gases. The five sites listed total 3.75 million, a year before 80.4 million appeared for 2022.
+- **Fuel cannot account for the high totals.** The same report (p. 16) gives 2022 energy use of 1.71 million tonnes of standard coal for the listed sites, 964,200 at the plant. Even if all of it were coal, it would give only about 4.7 million tonnes of CO₂; 80 million would need 17 times that energy. The plant's own energy and gas share give about 2.4 million, matching its 2,426,326. Process CO₂ from hydrogen making would be extra and is not quantified. The later group reports give no energy or coal totals.
+- **The boundary does not seem to have shrunk for 2023.** Scope 2 for that year rose from 1,541,913 to 1,687,095 t (2024 report p. 23; 2025 report p. 23), and both reports list the plant. Dropping a large site would normally lower it. (Between the 2023 and 2024 reports, 2022 Scope 2 rose 77% while Scope 1 barely moved.)
+- **The group revises figures while declaring no restatement.** For 2023, the 2025 report gives hazardous waste as 100,362 t against 46,862 t in the 2024 report, and particulates as 60.88 t against 23.40 t (p. 24 of each). So "无信息重述" does not show that the old method was kept.
+- **Untreated N₂O would explain the high totals.** The 2023 gap is 84.5 million tonnes. The [city's method](CHONGQING.md) (300 kg a tonne, 265) gives 83.1 with no treatment. The same comparison is looser for 2021 (63.0 against 59.7) and 2022 (76.8 against 71.1). At 298, the factor in the company's appraisal, the high totals instead equal 300 kg a tonne less about 14, 10 and 30 thousand tonnes destroyed. They do not fit two appraised units running all year. We do not know what factor the group used.
+- **The low totals fit two readings.** They may leave out N₂O. If they include it, at least 93–95% was destroyed in 2022–2024, against at most 33–47% for two units running all year.
+- **Other changes are possible:** in method, boundary or treatment credit, or a corrected error. The 2025 report's carbon path lists "treating and using large-volume greenhouse gases" first (大体量温室气体处理与利用, p. 23) without naming N₂O there.
+
+The listed company's 2025 environment report gives [257,900 t](http://www.spandex.com.cn/upload/Attach/ndhjbgs.pdf) [S]. The listed company's own line in the 2022 table is 317,473 t, separate from the plant's, so the 257,900 most likely leaves Chongqing out.
+
+## What is said about treatment
+
+| Who says | Statement |
+|---|---|
+| Industry appraisal, in the [2023 responsibility report](https://static.cninfo.com.cn/finalpage/2024-04-20/1219702325.PDF), p. 26 | "已建成的 18 万吨/年己二酸生产过程氧化亚氮低温催化分解消除工业化应用装置，可实现年减排氧化亚氮 4.62 万吨": the unit built for 180,000 t of acid a year can cut 46,200 t of N₂O (13.76 Mt CO₂e) |
+| Environment ministry, [technology catalogue](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202502/W020250212331090431952.pdf), p. 56 | The project destroys 46,200 t a year; raw gas over 11,000 m³ an hour; at least 95% destroyed |
+| Group, [2023 report](https://www.huafeng.com/uploads/files/20260104/1767518742/b0fbbda81464ef77b53e96bcaaa1221b.pdf), p. 26 | "已建成 2 套可处理 18 万吨己二酸装置氧化亚氮尾气的分解装置": 2 sets built that can treat the gas of 180,000 t of acid; 99% |
+| Company, 2023 responsibility report, p. 38 | "2020-2022 年每年分解氧化亚氮超 1 万吨": over 10,000 t destroyed a year (over 3 Mt CO₂e) |
+| Company, AR 2023, p. 19 | A treatment project on adipic unit D was registered in October 2023 |
+| Company, [2025 responsibility report](https://static.cninfo.com.cn/finalpage/2026-03-28/1225042090.PDF), p. 12 | "N2O 分解率高达 97%以上": over 97%; leads a national technical standard |
+| [Press](http://cq.news.cn/20250106/db25c0507a0245b0a282c02b65ce7f83/c.html) [S] | Two units; all 1.5 Mt to be treated in steps, no dates |
+| [Fuling district](http://www.fl.gov.cn/zwxx_206/ywdt/202511/t20251105_15140688.html) [S] | Phase IV unit expected to cut 6.975 Mt CO₂e a year, about half the appraised ratio |
+
+**The 46,200 tonnes belongs to 180,000 tonnes of acid** (257 kg a tonne). One thing stays open: the two sets may treat 180,000 tonnes each (26% of 2025 output) or together (13%). If together, 67–99 million tonnes would remain, not 55–87.
+
+A 97% or 99% rate describes gas entering a unit, not the plant's share treated. "Over 10,000 t" is a floor. It is 4–6% of the N₂O formed in 2021 and 2022. We found no tonnes destroyed since 2022, running hours, or date for treating the rest in any filing.
+
+Two [S] items could change the picture. A [2019 approval](http://www.fl.gov.cn/bm/fzggw/zwgk_45790/zfxxgkml/jczwgk_fzggw/zdjsxmly/pzjgxx/jsxmhjyxpjsp/202205/t20220526_10752901.html) sends phase VI gas through a waste-alkali incinerator's flue system. Tonghui Kesheng [plans](http://www.fl.gov.cn/bm/sthjj/zwgk_46444/fdzdgknr_46446/zdhjyxpj/jsxmhpspqk/202512/W020260130369958532357.pdf) to make 20,000 t a year of saleable N₂O from it, and sale does not destroy the gas.
+
+## Carbon market
+
+Company-wide income from selling allowances was 19.1 million yuan in 2024 (p. 225) and 22.1 million in 2025 (AR 2025, p. 211). This includes power plants and cannot be tied to N₂O. Current rules [give N₂O allowances equal to emissions](CHONGQING.md). The city's [accounting guideline](SOURCES_CHECK.md) counts adipic N₂O at 300 kg a tonne less treatment, with a line for output, removal rate and treatment running time.
+
+## Who has leverage
+
+| Holder | What is public | Limit |
+|---|---|---|
+| Controlling owners | Huafon Group 45.10%; three You family members 8.03%, 6.58%, 6.34% ([half-year 2026](https://static.cninfo.com.cn/finalpage/2026-08-01/1225450794.PDF), p. 3) | They decide |
+| Foreign investors | Hong Kong Clearing, 2.13% (same page) | Holders not named |
+| Buyers | Over 40% of China's adipic exports (2025 responsibility report, p. 11); overseas revenue, all products, 17.89% (AR 2025, p. 23). AR 2025 (p. 17) names Adidas, Skechers, UGG, Anta, Li Ning, Qiaodan and Xtep as direct or indirect users of its polyurethane stock solution, mostly for shoe soles ([trade note](TRADE.md)) | No buyer of the acid itself is named; adipic content of the solution is not given |
+| Certification | ISCC certificate, May 2024; footprint "about 60%" below fossil-based acid ([2024 responsibility report](https://static.cninfo.com.cn/finalpage/2025-03-29/1222945562.PDF), p. 11) | Treatment assumption not published |
+| CDP | Group scored C for 2023 (2023 report, p. 24); 2024 and 2025 reports say it submitted again | Answers not seen |
+| EU trade | [29.1% anti-dumping duty](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R0913) since May 2026 | Not a climate measure; the regulation never mentions N₂O ([trade note](TRADE.md)) |
+| Lenders | Credit lines up to 10.27 billion yuan sought for 2025 ([notice](https://static.cninfo.com.cn/finalpage/2025-03-29/1222945551.PDF)) | No green-linked loan found |
+| Raters | [LSEG D+](https://finance.sina.cn/2026-07-27/detail-inikevrk8443378.d.html?vt=4); [MSCI B in 2023](https://pdf.dfcfw.com/pdf/H3_AP202305261587191497_1.pdf) [S] | |
+
+**The most direct question a buyer, lender or CDP can ask:** why did 2023 Scope 1 change from 88.4 to 4.0 million tonnes, and does the new figure include N₂O from adipic acid?
+
+## The record that would settle it
+
+- The group's inventory tables for 2021–2024, by gas and site, with any verification statement.
+- The plant's verified emissions report to Chongqing.
+- For each unit: acid output, hours run and bypassed, and N₂O flow and concentration at the inlet and stack.
+
+**The strongest innocent explanation** is that 80–88 million was a desk estimate. The group called it a trial calculation; someone may have applied an untreated or nearly untreated factor to acid output, and the 2025 report replaced it with a figure reflecting real treatment. Then the plant would have released far less. But the low total would need at least 93% destruction on all output, which two units of the appraised size cannot do, and a satellite [saw large N₂O rates](SATELLITE.md) at Chongqing's adipic site in April 2024 and September 2026. Two passes give no yearly total.
+
+**A second reading clears the reporting but not the emissions:** the high totals count all gases and the low ones only CO₂. It fits the energy data. The filings do not say so.
+
+**What would decide:** Scope 1 by gas and site for 2022–2024, with factors and treatment deductions, from the group's ISO 14064 workbook or verification statement, or from its CDP answers if they break Scope 1 down by gas.
+
+**No published explanation found** in the listed company's investor records, annual or responsibility reports, or in web searches. The searches also found no company or regulator response to the [Carbon Mapper preprint](https://arxiv.org/abs/2610.07542). That is limited evidence that none exists.
+
+## How it was checked
+
+- **Read in the original:** the group's 2023–2025 reports in full as page images (small text on non-climate pages only skimmed); the cited sections of other filings, not those filings in full. Group tables were read as images.
+- **Second check, 25 December 2026 (another AI session):** the six group totals, outputs, ratios and shareholdings held. Changed: world share at the low end 0.1% to 0.09% (the script used the previous year's world total); 94–95% to 93–95%; the plant's 2022 figure does have a stated standard; "polyurethane resin" is polyurethane stock solution; added the energy, boundary, 298 and silent-revision points.
+- **Read only in search results:** everything marked [S].
+- **Calculated:** [`huafeng.py`](huafeng.py). To isolate the 2021 and 2022 gaps we subtracted 3.75 million tonnes, the five companies in the 2022 table, so those two are rougher than 2023.
+- **Unknown:** what each group total contains, real destruction, the number and coverage of units now running, and why two capacities are given. The plant's statutory disclosure page (named in AR 2025, p. 52) did not load.

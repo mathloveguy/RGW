@@ -1,0 +1,85 @@
+diff --git a/pycontrails/models/emissions/emissions.py b/pycontrails/models/emissions/emissions.py
+index 868d50bb..dfca1d24 100644
+--- a/pycontrails/models/emissions/emissions.py
++++ b/pycontrails/models/emissions/emissions.py
+@@ -590,7 +590,7 @@ class Emissions(Model):
+         thrust_setting = np.array([0.07, 0.30, 0.85, 1.00])
+ 
+         nvpm_ei_m_scope = nvpm.mass_ei_scope11(
+-            sn=smoke_number, afr=afr, bypass_ratio=edb_gaseous.bypass_ratio
++            sn=smoke_number, afr=afr, bypass_ratio=edb_gaseous.exhaust_bypass_ratio
+         )
+ 
+         average_temp = 0.5 * (edb_gaseous.temp_min + edb_gaseous.temp_max)
+@@ -604,7 +604,7 @@ class Emissions(Model):
+             thrust_setting=thrust_setting,
+             afr=afr,
+             q_fuel=JetA.q_fuel,  # q_fuel not provided in edb_gaseous, but Jet A-1 were mainly used
+-            bypass_ratio=edb_gaseous.bypass_ratio,
++            bypass_ratio=edb_gaseous.exhaust_bypass_ratio,
+             pressure_ratio=edb_gaseous.pressure_ratio,
+         )
+ 
+@@ -758,7 +758,7 @@ class Emissions(Model):
+         thrust_setting = np.array([0.07, 0.30, 0.85, 1.00])
+ 
+         nvpm_ei_m_scope = nvpm.mass_ei_scope11(
+-            sn=smoke_number, afr=afr, bypass_ratio=edb_gaseous.bypass_ratio
++            sn=smoke_number, afr=afr, bypass_ratio=edb_gaseous.exhaust_bypass_ratio
+         )
+ 
+         average_temp = 0.5 * (edb_gaseous.temp_min + edb_gaseous.temp_max)
+@@ -772,7 +772,7 @@ class Emissions(Model):
+             thrust_setting=thrust_setting,
+             afr=afr,
+             q_fuel=JetA.q_fuel,  # q_fuel not provided in edb_gaseous, but Jet A-1 were mainly used
+-            bypass_ratio=edb_gaseous.bypass_ratio,
++            bypass_ratio=edb_gaseous.exhaust_bypass_ratio,
+             pressure_ratio=edb_gaseous.pressure_ratio,
+         )
+ 
+@@ -1010,6 +1010,7 @@ def load_edb_gaseous_database() -> dict[str, gaseous.EDBGaseous]:
+         "Combustor Description": "combustor",
+         "Data Superseded": "data_superseded",
+         "Superseded by UID No": "superseded_by_engine_uid",
++        "Eng Type": "engine_type",
+         "B/P Ratio": "bypass_ratio",
+         "Pressure Ratio": "pressure_ratio",
+         "Rated Thrust (kN)": "rated_thrust",
+diff --git a/pycontrails/models/emissions/gaseous.py b/pycontrails/models/emissions/gaseous.py
+index 5556a041..7ab22f83 100644
+--- a/pycontrails/models/emissions/gaseous.py
++++ b/pycontrails/models/emissions/gaseous.py
+@@ -46,6 +46,8 @@ class EDBGaseous:
+     -------------------------------------
+     ENGINE CHARACTERISTICS:
+     -------------------------------------
++    engine_type: str
++        "TF" for a turbofan with separate exhaust flows, "MTF" for a mixed-flow turbofan
+     bypass_ratio: float
+         engine bypass ratio
+     pressure_ratio: float
+@@ -115,6 +117,7 @@ class EDBGaseous:
+     superseded_by_engine_uid: str
+ 
+     # Engine characteristics
++    engine_type: str
+     bypass_ratio: float
+     pressure_ratio: float
+     rated_thrust: float
+@@ -151,6 +154,15 @@ class EDBGaseous:
+     sn_100: float
+     sn_max: float
+ 
++    @property
++    def exhaust_bypass_ratio(self) -> float:
++        """Bypass ratio of the exhaust gas in which the smoke number is measured.
++
++        The bypass air dilutes the sampled exhaust only in mixed-flow turbofans ("MTF").
++        In turbofans with separate exhaust flows ("TF"), the core exhaust is sampled.
++        """
++        return self.bypass_ratio if self.engine_type == "MTF" else 0.0
++
+     @property
+     def has_finite_smoke_numbers(self) -> bool:
+         """Check whether smoke numbers are available at all four thrust settings."""

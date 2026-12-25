@@ -1,0 +1,37 @@
+diff --git a/src/pyneats/steps/weather/weather_store.py b/src/pyneats/steps/weather/weather_store.py
+index b81f237..dad3b00 100644
+--- a/src/pyneats/steps/weather/weather_store.py
++++ b/src/pyneats/steps/weather/weather_store.py
+@@ -76,6 +76,23 @@ def _norm_chunks(ch: Mapping[str, int] | None) -> tuple[tuple[str, int], ...] |
+     return tuple(sorted((k, int(v)) for k, v in ch.items()))
+ 
+ 
++# Repeat the first meridian at 180 degrees on a global grid
++def _close_longitude_circle(md: MetDataset) -> MetDataset:
++    """
++    Repeat the edge meridian of a global grid, so that it covers [-180, 180].
++
++    A global grid ends one grid step before 180 degrees. Without this, every
++    point in that last step is outside the data: CoCiP drops the waypoints
++    there and ends every contrail that drifts into it. A regional grid is
++    returned unchanged.
++    """
++    lon = md.data["longitude"].to_numpy()
++    if lon.size < 2 or md.is_wrapped:
++        return md
++    is_global = lon[-1] - lon[0] + 1.5 * (lon[1] - lon[0]) >= 360.0
++    return md.wrap_longitude() if is_global else md
++
++
+ # In-memory cache for opened MetDataset objects (per process)
+ _DATASET_CACHE: dict[
+     tuple[str, str | None, str | None, tuple[tuple[str, int], ...] | None],
+@@ -107,7 +124,7 @@ def _open_metdataset_from_zarr(
+     if chunks:
+         ds = ds.chunk(chunks)
+ 
+-    md = MetDataset(ds)
++    md = _close_longitude_circle(MetDataset(ds))
+     _DATASET_CACHE[key] = md
+ 
+     return md
