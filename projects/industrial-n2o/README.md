@@ -26,6 +26,8 @@ Added 25 December 2026. AI checks of public documents, without independent revie
 
 Other Chinese plants are in [CHINA_ADIPIC.md](CHINA_ADIPIC.md), [CHINA_COVERAGE.md](CHINA_COVERAGE.md) and [DEZHOU.md](DEZHOU.md). Nitric acid and caprolactam are sized in [CHINA_OTHER_N2O.md](CHINA_OTHER_N2O.md) (19–53 Mt together; no separate lever found). The national market's treatment of N₂O is in [CHINA_ETS.md](CHINA_ETS.md).
 
+**Next dated checks.** (1) China's second transparency report to the UN is due by 31 December 2026; its adipic acid line for 2022 can be set against the 2021 figure in [HUAFENG.md](HUAFENG.md). (2) Fourth-quarter 2026 permit reports should appear on the ministry's site in January 2027: rerun [`permit_reports.py`](permit_reports.py) for the permits listed in [`permits.csv`](permits.csv) and see whether the idle outlet at Chongqing and the all-zero plants changed. (3) Three district documents on the furnace route could not be opened from the cloud; the addresses are in [TREATMENT.md](TREATMENT.md).
+
 ## Verdigris
 
 | | 2011–2012, with credits | 2014–2023, without |

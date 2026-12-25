@@ -52,6 +52,16 @@ If the spread rises strictly to its peak and falls strictly after it, only a pas
 
 **Which constraint binds therefore depends on a number that we have not seen published.** For a bell-shaped spread of 5%, doubling the coefficient under the present ±3% limit nearly doubles the average reward (0.15 to 0.29); the band where the coefficient applies narrows from ±20% to ±10%. At a spread of 20%, no single curve lifts the average above 0.12 until the limit widens. **That figure depends on the shape, not only the spread:** with the same 20% standard deviation the ceiling is 0.09 for a flat spread and 0.21 for a sharply peaked (Laplace) one. A larger coefficient pays unevenly, more near the balance value and ±0.03 further out, and near the balance value it raises the gain from under-reporting by as much. The table centres the bell on the balance value; recomputing that value so that allowances equal emissions moves the entries by less than 0.01.
 
+## If reports can be falsified, how weak should the reward be?
+
+**The best defence of a weak reward is data fraud, so it deserves a number.** A textbook toy model gives one. A plant can lower its reported emissions by a real cut a, at cost a²/2α, or by hiding m tonnes, at an expected cost m²/2μ in effort and penalties. With a reward of ρ allowances per reported tonne and price p it chooses a = αρp and m = μρp. Let a real tonne be worth D to society and a hidden tonne cost it L. Welfare D·a − a²/2α − L·m − m²/2μ is greatest at
+
+ρ* = (αD − μL) / ((α + μ)p), kept between 0 and 1.
+
+With D = L = p this is ρ* = (1 − k)/(1 + k), where k = μ/α says how easily tonnes are hidden compared with cut. **A reward of 0.15 is best only if k is about 0.74:** hiding must respond three-quarters as strongly as cutting. If hiding is four times harder (k = 0.25), the best reward is 0.6; ten times harder, 0.82. If the cost of hiding is a transfer, such as a fine, and not a loss, ρ* = 1 − k and 0.15 needs k = 0.85.
+
+**L = D is the case kindest to a weak reward.** Where a sector's allowances equal its reported emissions, a hidden tonne is first a transfer from honest plants, not an added tonne; then L is smaller and ρ* larger. The model has one plant, one year and quadratic costs, and the principle is the standard one for contracts under costly falsification. Its use is to say what evidence would justify 0.15: audits showing that reports bend almost as easily as emissions. We have not seen such evidence, or its opposite.
+
 ## Four rules, read in the texts
 
 | Rule | Allowances | ρ | Steps | Note |
@@ -89,6 +99,7 @@ Read only in search results, in a [screen of 28 systems](china-ets/OTHER_MARKETS
 
 - **Derived:** the test, the bound and each ρ, by the session lead; derived again by a second AI session. The script checks the slopes by finite differences. Its random search only tests the algebra of the bound.
 - **Added after that check:** the section on a sector's average reward, derived by the session lead and checked by the script (numerical integration and a search over rule shapes). A [third AI pass](ALLOCATION_RULES_VERIFY.md) re-derived it and corrected one table entry and several conditions.
+- **Added last, with no second check:** the section on falsified reports, derived by the session lead. The script confirms the optimum by a grid search over ρ for random costs. The model's assumptions are the section's own; nothing in it is measured.
 - **Read in the original,** by the sessions that wrote the four notes: Chongqing's plans (as copied by a carbon news site), China's 2025–2026 allocation plan, and Korea's Act, Decree (article 29) and Notice 2026-108 on law.go.kr. Each note records a second AI check. This note's second check compared it with those notes, not with the legal texts.
 - **Read only in search results:** Mexico, Japan and the local percentage limits.
 - **Not new in principle:** that allocation tied to own emissions changes the incentive to cut is textbook economics ([Böhringer and Lange 2005](https://doi.org/10.1016/j.euroecorev.2004.06.006); [Rosendahl 2008](https://doi.org/10.1016/j.jeem.2007.12.003); bibliographic records checked, texts not read). The bound is two lines of algebra. A short search (25 December, summaries only) did not find it stated, which is weak evidence that it is new.

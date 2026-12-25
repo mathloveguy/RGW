@@ -272,4 +272,28 @@ assert abs(rho(china_national(QBP), 0.7 * QBP) + 0.03) < 1e-6
 assert abs(avg_reward(Nn, QBP, 0.5 * QBP) - 0.03) < 1e-9
 assert abs(N(85.0) - 7.5) < 1e-9 and abs(N(75.0) - 6.25) < 1e-9 and N(50.0) == 0.0
 assert best_below <= 12.5 + 1e-9
+# Falsified reports: a plant cuts a (cost a^2/2alpha) or hides m (cost m^2/2mu) for a reward rho*p per
+# reported tonne. Welfare D*a - a^2/2alpha - L*m - m^2/2mu peaks at rho* = (alpha*D - mu*L)/((alpha+mu)*p).
+def best_reward(alpha, mu, D, L, p, hiding_cost_is_social=True):
+    best, arg = -1e99, 0.0
+    for i in range(0, 10001):
+        r = i / 10000
+        a, m = alpha * r * p, mu * r * p
+        W = D * a - a * a / (2 * alpha) - L * m - (m * m / (2 * mu) if hiding_cost_is_social else 0.0)
+        if W > best:
+            best, arg = W, r
+    return arg
+
+for _ in range(300):
+    al, mu = random.uniform(0.2, 3), random.uniform(0.02, 3)
+    D, L, p = random.uniform(0.5, 2), random.uniform(0, 2), random.uniform(0.5, 2)
+    f1 = min(1.0, max(0.0, (al * D - mu * L) / ((al + mu) * p)))
+    f2 = min(1.0, max(0.0, (D - L * mu / al) / p))
+    assert abs(best_reward(al, mu, D, L, p) - f1) < 2e-4
+    assert abs(best_reward(al, mu, D, L, p, False) - f2) < 2e-4
+print("\nFalsified reports, with D = L = p: best reward (1-k)/(1+k), k = ease of hiding / ease of cutting")
+for k in (0.1, 0.25, 0.5, 0.739, 1.0):
+    print(f"  k = {k:5.3f}: best reward {best_reward(1.0, k, 1, 1, 1):.2f};  if hiding costs are transfers {best_reward(1.0, k, 1, 1, 1, False):.2f}")
+assert abs(best_reward(1.0, 0.85 / 1.15, 1, 1, 1) - 0.15) < 2e-4 and abs(best_reward(1.0, 0.85, 1, 1, 1, False) - 0.15) < 2e-4
+
 print("\nall checks passed")
