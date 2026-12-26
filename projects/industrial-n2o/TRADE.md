@@ -1,23 +1,23 @@
-# Foreign buyers have little hold over China's adipic acid N₂O today: the EU takes about 1–3% of output, and no EU border rule prices the gas
+# The EU has little hold over China's adipic acid N₂O today: it bought about 4% of output in 2023–24 and 1–3% since the 2025 duties, and its carbon border charge does not cover adipic acid
 
 25 December 2026. AI check of public sources, without independent review. Nothing has been sent to anyone. **[S] means read only in search results.**
 
-**About a fifth of China's adipic acid is exported, and EU purchases fell by more than half as the EU imposed anti-dumping duties.** Those duties ignore N₂O. The EU's carbon border charge (CBAM) leaves adipic acid out. If it were added with N₂O, the charge on untreated acid would be about five times the price of the acid. Yet the plants could avoid it by selling elsewhere.
+**About a fifth of China's adipic acid is exported, and EU purchases fell by more than half as the EU imposed anti-dumping duties.** The EU took about 4% of China's output in 2023 and 2024, 2.9% in 2025 and 1.4% in the 12 months to October 2026 (measured against 2025 output). These are direct imports of acid only; acid inside nylon, polyurethane and finished goods is not counted. Those duties ignore N₂O. The EU's carbon border charge (CBAM) leaves adipic acid out. If it were added with N₂O, the charge on untreated acid would be about five times the price of the acid. Yet the plants could avoid it by selling elsewhere.
 
 **The most useful step now is a question, not a tariff.** Named shoe brands and CDP can ask Huafon Group why the figure it published for 2023 direct emissions changed from [88.4 to 4.0 million tonnes](HUAFENG.md) between reports. They can also ask for a footprint that counts N₂O.
 
 ## Where the acid goes
 
-| | 2022 | 2023 | 2024 | 2025 | Jan–Oct 2026 |
+| | 2022 | 2023 | 2024 | 2025 | 2026 to date |
 |---|---:|---:|---:|---:|---:|
-| China's exports, kt [S] | 402 | 448 | 490 | 533 | about 287 to August |
-| EU imports from China, kt | 77 | 99 | 107 | 75 | 34 (73 a year earlier) |
+| China's exports, kt [S] | 402 | 448 | 490 | 533 | about 287 (Jan–Aug) |
+| EU imports from China, kt | 77 | 99 | 107 | 75 | 34 (Jan–Oct; 73 a year earlier) |
 | EU price before duty, €/t | 1,919 | 1,283 | 1,274 | 1,071 | 1,255 |
 
 EU rows: [Eurostat](https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&lang=EN&freq=M&reporter=EU27_2020&partner=CN&product=29171200&flow=1&indicators=QUANTITY_IN_100KG&indicators=VALUE_IN_EUROS&sinceTimePeriod=2022-01), CN 2917 12 00 (acid, salts and esters), saved in [`trade_eu_imports.csv`](trade_eu_imports.csv). For 2025 one source says 490 kt of exports, but monthly figures add up to 532.
 
 - **Exports in 2025 were 21% of China's 2.57 million tonnes of output** ([Huafon annual report](https://static.cninfo.com.cn/finalpage/2026-03-28/1225042070.PDF), p. 16). If none is treated, they carry 37–44 million tonnes of CO₂e in N₂O, of which the EU's share is 5–6 million.
-- **Türkiye and India are the largest buyers** in trade press [S]. We found no border price on this gas in either. Italy took 71% of EU imports in 2025.
+- **Türkiye and India are the largest buyers** in trade press [S]. We found no border price on this gas in either. Italy took 71% of EU imports in 2025 (Eurostat; that breakdown is not in the data file saved here).
 - **Huafon says it made over 40% of China's adipic exports in 2024** ([2025 responsibility report](https://static.cninfo.com.cn/finalpage/2026-03-28/1225042090.PDF), p. 11). That is at least 196 kt, or 15% of its output: 14–16 million tonnes of CO₂e untreated, or 10–12 if two units each work fully. Its adipic export revenue is not published.
 
 ## The EU duty
@@ -44,7 +44,7 @@ N₂O only, at €82.32 per tonne [S], after the [EU benchmark](https://eur-lex.
 The October 2026 import price was €1,291, and Huafon's duty adds about €376. The first-year column follows a [July 2026 proposal](https://data.consilium.europa.eu/doc/document/WK-10833-2026-INIT/en/pdf) for new sectors.
 
 - **Current rules average a whole site**, so Huafon could not ship acid from its treated lines alone. But other companies' treated lines could serve the EU: three credited projects run at about 426 kt a year, 12 times recent EU imports from China.
-- **Trade could move downstream.** EU imports of Chinese polyamide (all types) doubled to 68 kt in 2025.
+- **Trade could move downstream, but these data cannot show it.** EU imports of Chinese polyamide were 46 kt in 2023, 32 in 2024 and 68 in 2025; the customs code includes nylon 6, which contains no adipic acid.
 - **N₂O must be named.** Parliament's [2022 text](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52022AP0248) would have added organic chemicals for carbon dioxide only, missing nearly all of this.
 
 **Procedure:** the Commission proposes; Parliament and Council decide. Its [December 2025 review](https://data.consilium.europa.eu/doc/document/ST-16946-2025-INIT/en/pdf) calls some chemicals "technically feasible" but "technically very challenging", and will assess them in 2027. It does not name adipic acid, which meets one stated criterion: an existing EU benchmark. The next report is due before 1 January 2028.
@@ -90,7 +90,7 @@ We found no public supplier requirement that names N₂O or adipic acid.
 | ISCC | ISCC and its auditors | None found | Greenhouse gas module is optional [S] | Not found |
 | Minority investors | Owners holding 66% | Next annual meeting | No votes to force it | Not found |
 
-**Strongest counter-argument:** treatment is cheap per tonne of gas, at 152–1,045 million yuan a year in 2026 money for [all of Huafon's acid](ROUTES.md), so a modest push could be enough. But China's entire EU sales in the last 12 months would earn only about 13–56 million yuan of gross margin at Huafon's published rates. **Losing the EU market would not pay for treatment at any cost in that range.** Rules inside China look like the stronger lever.
+**Strongest counter-argument:** treatment is cheap per tonne of gas, at 152–1,045 million yuan a year in 2026 money for [all of Huafon's acid](ROUTES.md), so a modest push could be enough. But China's entire EU sales in the last 12 months would earn only about 13–56 million yuan of gross margin at Huafon's published rates. **Losing the EU market would not pay for treatment at any cost in that range.** All of Huafon's exports are a different matter: at least 196 kt would earn about 71–313 million yuan at the same price and margins, which overlaps the low end of the cost. We found no common rule among those buyers. Rules inside China look like the stronger lever.
 
 ## How it was checked
 
@@ -100,3 +100,5 @@ We found no public supplier requirement that names N₂O or adipic acid.
 - **Read only in search results:** everything marked [S], including all Chinese export totals, the CBAM price and every database assumption. Parliament asked for CBAM's review clause to name chemicals; we do not know if the deal of 1 December 2026 [S] does.
 - **Calculated:** [`trade.py`](trade.py), at 257 kg (Huafon's ratio) and 300 kg (IPCC default) of N₂O per tonne.
 - **Unknown:** how much N₂O Huafon really destroys. If the 4.0 million tonne total is right and includes N₂O, its border charge and footprint would be far lower than shown. Also unknown: its adipic export revenue, Higg's values and customers' contracts.
+
+**Cold read, 26 December 2026.** An AI in the role of a trade economist reproduced the arithmetic with the script and found the title wrong on two points (the EU's border charge does price N₂O, from nitric acid, and omits this product; the 1–3% share holds only since the 2025 duties), a script line that still used an old treatment cost (now 152 and 1,045 million yuan), a conclusion about all foreign buyers that rested on the EU alone, and a claim about downstream trade that the customs code cannot support. All are corrected above after the lead checked each against the script's output. Open, not applied: imports surged in May–July 2025 before the duties (the reader's count is 45 kt, 61% of the year), which distorts the comparison year; the charge is about four to five times the acid's price, not five, at Huafon's own formation figure; and the charge table uses a warming value of 265 while the footprint table uses 273. No web source was reopened, and these changes were not checked again.

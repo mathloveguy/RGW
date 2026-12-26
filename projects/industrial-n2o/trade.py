@@ -86,7 +86,7 @@ yuan = eu_price * FX
 for name, m in (("overseas margin, all products 17.23%", .1723), ("basic chemicals margin 3.92%", .0392)):
     g = yuan * m
     print(f"  {name}: {g:,.0f} yuan/t; all of China's EU sales in the last 12 months {now * g / 1e6:.0f} M yuan; "
-          f"treatment at 23 / 546 M yuan a year equals {23e6 / g / 1e3:.0f} / {546e6 / g / 1e3:.0f} kt of sales")
+          f"treatment at 152 / 1,045 M yuan a year equals {152e6 / g / 1e3:.0f} / {1045e6 / g / 1e3:,.0f} kt of sales")
 print("  Credited, treated lines, annual rate, kt:", end=" ")
 lines = {"Zhonghao 1": (66066 + 27762, 234), "Shenma 3-4": (27428 + 24576, 159), "Haoyuan 1": (41339 + 27163, 156)}
 s = 0
