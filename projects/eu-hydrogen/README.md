@@ -1,4 +1,4 @@
-# The EU's low-price test for renewable hydrogen cannot screen out cheap gas, whatever the carbon price
+# The EU's draft low-price test for renewable hydrogen may admit power from efficient gas plants where gas is cheap, and a carbon price would not change that
 
 25 December 2026. An AI check without independent review. Nothing has been sent. Figures are model arithmetic, not forecasts. **[S]** marks what was read only in search results.
 
@@ -6,9 +6,9 @@ The Commission has two drafts open until 1 February 2027: [19592](https://ec.eur
 
 **The main findings:**
 
-1. **Outside the EU, the new price rule could count power from gas plants as renewable and zero-emission.** The formula adds 0.36 times the carbon price, which is what an efficient gas plant pays in carbon per MWh. So the carbon price cancels for gas, and the rule screens gas out only where its fuel and other running costs exceed €20 per MWh of power. That holds in the EU and fails where gas is cheap, with or without a carbon price. With no carbon price the limit appears to be €20/MWh. That is at or just below the 2025 average US fuel cost (€20–22), so only gas cheaper than average passes. The draft does not state this case expressly.
-2. **Inside the EU, the formula points the right way.** The price limit is far below the typical fuel and carbon cost of lignite, coal and gas plants. German data still show some added emissions in such hours.
-3. **The larger emissions question is the longer transition**, not the price rule. Others have already made that point.
+1. **Outside the EU, the new price rule could count power from gas plants as renewable and zero-emission.** The formula adds 0.36 times the carbon price, which is what an efficient gas plant pays in carbon per MWh. So the carbon price cancels for an efficient gas plant (about 56%; less efficient plants pay more), and the rule screens such gas out only where its fuel and other running costs exceed €20 per MWh of power. That holds in the EU and fails where gas is cheap, with or without a carbon price. With no carbon price the limit appears to be €20/MWh. That is at or just below the 2025 average US fuel cost (€20–22), so only gas cheaper than average passes. The draft does not state this case expressly.
+2. **Inside the EU, the formula points the right way.** The price limit is far below the typical fuel and carbon cost of lignite, coal and gas plants. German data still show some added emissions in such hours. On the central figure these are smaller than the emissions of the fossil hydrogen replaced (8.4 against 11.3 kg CO₂ per kg of hydrogen), if cross-border changes are counted as carbon-free; the upper bound is far larger.
+3. **The longer transition may matter more than the price rule**, but this note has not measured its effect. Others have already raised it.
 4. **The two drafts do not fit together.** One relies on an act that the other repeals.
 
 An [unsent comment](COMMENT.md), rewritten on 26 December, makes four requests: on the price rule outside and inside the Union, the 61 g rule and direct lines.
@@ -23,7 +23,7 @@ The full table is in [changes.csv](changes.csv).
 | New-plant and no-support rules | Exempt until 2038 if started before 2028 | Exempt until 2040 if started before 2030 |
 | Existing plant on a direct line | Not allowed if over 36 months older | Allowed until 2040 for the same electrolysers |
 | Matching | Hourly from 2030 | Hourly from 2035 |
-| Country below 61 gCO₂e/MJ | No such rule | Subsidised plants allowed; the EU counts as one country |
+| Country below 61 gCO₂e per MJ of electricity | No such rule | Subsidised plants allowed; the EU counts as one country |
 | Nuclear (19515) | No contract route found | Same tests "by analogy" |
 
 Unchanged: the 90% renewable and 18 g/MJ zone rules, and the avoided-curtailment rule.
@@ -32,9 +32,9 @@ Unchanged: the 90% renewable and 18 g/MJ zone rules, and the avoided-curtailment
 
 ## Does a low price identify carbon-free supply?
 
-**For coal and lignite a carbon price makes it work; for gas only the gas price matters.** A plant with other running costs *f* and emissions *e* costs *f* + *e*P at allowance price P. The limit is 20 + 0.36P. Lignite (*e* = 1.1) falls under the limit only if P is below (20 − *f*)/(1.1 − 0.36), about €11 at an assumed *f* of €12. At €73.43 the limit is €46, against €93–102 for lignite, coal and gas. A higher allowance price widens the gap for coal and lignite and leaves it almost unchanged for gas, because a 56%-efficient gas plant emits 0.2016/0.56 = 0.36 t per MWh, the formula's own factor. So a minimum carbon price, which our first draft comment asked for, would not keep cheap gas out (found by a specialist-style AI read on 26 December; the comment was rewritten).
+**For lignite a carbon price makes it work; hard coal is above the limit even without one, at the European fuel cost assumed; for efficient gas only the gas price matters.** A plant with other running costs *f* and emissions *e* costs *f* + *e*P at allowance price P. The limit is 20 + 0.36P. Lignite (*e* = 1.1) falls under the limit only if P is below (20 − *f*)/(1.1 − 0.36), about €11 at an assumed *f* of €12. At €73.43 the limit is €46, against €93–102 for lignite, coal and gas. A higher allowance price widens the gap for coal and lignite and leaves it almost unchanged for gas, because a 56%-efficient gas plant emits 0.2016/0.56 = 0.36 t per MWh, the formula's own factor. So a minimum carbon price, which our first draft comment asked for, would not keep cheap gas out (found by a specialist-style AI read on 26 December; the comment was rewritten).
 
-**Where gas is cheap, no.** A 56%-efficient gas plant costs €20 in fuel alone, before carbon and other running costs, when gas costs €11.2/MWh. US gas averaged $3.53 per million Btu in 2025, or €20–22 per MWh of power. West Texas gas was much cheaper [S].
+**Where gas is cheap, no.** A 56%-efficient gas plant costs €20 in fuel alone, before carbon and other running costs, when gas costs €11.2 per MWh of gas (lower heating value). US gas averaged $3.53 per million Btu in 2025, or €20–22 per MWh of power. West Texas gas was much cheaper [S].
 
 | 2025 hours | At or below zero | Current limit | Draft limit |
 |---|---:|---:|---:|
@@ -60,7 +60,7 @@ The 813 figure describes the *mix* of fossil plants that respond. It is an upper
 
 ## Other defects
 
-- **61 g/MJ is a break-even test** (94 × 65% efficiency). The existing 18 g limit gives about 28 g per MJ of hydrogen, a 70% saving. 61 g gives about 96 g, against a comparator of 94. Recital 2 asks only for "some" savings.
+- **61 g per MJ of electricity looks like a break-even test** (94 × 65% efficiency; our inference). The existing 18 g limit gives about 28 g per MJ of hydrogen, a 70% saving. At 52.5 kWh/kg, hydrogen made from average grid power at 61 g would be about 96 g per MJ, against a comparator of 94. The gate does not assign that value; it only lifts the ban on subsidised plants. Recital 2 asks only for "some" savings.
 - **The EU passes as a block at 60.3 g in 2024**, although 13 Member States were at or above 61. Any one year below 61 counts for five more. The 60.3 follows the new draft's method; the act that Article 4(2a) cites gives no EU value. The effect is narrow: contracts, new plants, matching and location still apply. Only the ban on subsidised plants goes, and electrolysers started before 2030 are exempt from it anyway.
 - **Broken reference.** Article 4(2a) uses the Annex of Regulation 2023/1185. Article 3 of draft 19515 repeals it, with no clause redirecting references. This is easily fixed.
 - **Undefined terms.** Day-ahead prices have been set every 15 minutes since October 2025, but the rule needs one price per hour. The allowance price has no source or date. "Applicable carbon price" has no definition.
@@ -70,7 +70,9 @@ The 813 figure describes the *mix* of fossil plants that respond. It is an upper
 
 ## Size
 
-| Illustration, Mt CO₂ a year | Added | Replaced at most |
+These are gross emissions from all qualifying hours, not the change caused by the draft. In Germany 1,229 of the 1,468 hours already pass today's price test; in Texas the number of hours under the limit does not change (about 2,200), only the conditions those hours waive.
+
+| Illustration, Mt CO₂ a year | Emitted in qualifying hours | Replaced at most |
 |---|---:|---:|
 | Price rule, 4.2 GW (EU committed capacity [S]), all in Germany | 1.0 (upper bound 5.0) | 1.3 |
 | Price rule, 1 GW in Texas, a quarter of hours, gas at the margin | 0.8 | 0.5 |
@@ -107,3 +109,5 @@ Elsewhere, EDF Europe published a study against relaxing the rules, and Hydrogen
 - **Assumed:** 52.5 kWh per kg (50–55 tested), plant fuel costs, $1.13 per euro (the 2025 average). At $1.05 the Texas share is below a quarter; at $1.18 it is above.
 - **Read only in search results:** items marked [S].
 - **Unknown:** the Commission's July 2023 questions and answers for certifiers, which may cover third-country prices, could not be opened; marginal emissions in the exact price band and in other countries; who set the price in the Texas hours; how many projects would use each route; whether the Commission holds unpublished analysis.
+
+**Cold read, 26 December 2026.** An AI in the role of a Commission policy officer reproduced the tables with the script and found the title too absolute (the carbon price cancels only for a gas plant of about 56% efficiency), the size table reading as the draft's effect although it counts all qualifying hours (1,229 of Germany's 1,468 already qualify today), a claim about the longer transition that rested on an outer bound, an omitted result that favors the draft (the central German case is a net saving), and a sentence about coal that the script contradicts for hard coal. All are corrected above after the lead ran the script and checked each figure in its output. The legal texts were not reopened, and these changes were not checked again. Open findings on the unsent response are listed at the top of [COMMENT.md](COMMENT.md).

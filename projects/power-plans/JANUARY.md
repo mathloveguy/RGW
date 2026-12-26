@@ -20,7 +20,7 @@
 
 **Start with Jim Bridger 3 and 4 in Wyoming.** [PacifiCorp operates the plant and owns two-thirds. Idaho Power owns the rest.](IDAHO_BRIDGER.md) Both companies are reviewing their plans. The [coal supply term runs through December 2027](https://www.pacificpower.net/content/dam/pcorp/documents/en/pacificpower/rates-regulation/oregon/filings/docket-ue-469-advice-26-010/200_Direct_Testimony_and_Exhibits_of_Jayson_D_Branch.pdf#page=5). Here is the question for either owner.
 
-> Before the next coal commitment, will both owners publish the last coal-burning date for each unit? Compare retirement and conversion on January 1, 2031, with the same reliability target. Show how winter demand would be met and whether the boilers would keep burning coal after a sale.
+> Before the next coal commitment, will both owners publish the last coal-burning date for each unit? Compare retirement and conversion on January 1, 2030 and on January 1, 2031, with the same reliability target. Show how winter demand would be met and whether the boilers would keep burning coal after a sale.
 
 **Ask what happens before October 1, 2027.** Idaho Power’s [2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/49648/000105787726000028/ida-20251231.htm) incorporates the [operating agreement](https://www.sec.gov/Archives/edgar/data/49648/000105787715000043/ida123114ex104.htm). Part I §§5.1(d) and 5.4–5.5 include coal costs in the operating budget. On those terms PacifiCorp would send the 2028 budget to Idaho Power for approval by that date. If unapproved by November 1, the parties must agree on a revision by December 1. Confirm any amendments and earlier fuel or capital commitments. The budget schedule alone does not establish when an owner could still change course.
 
