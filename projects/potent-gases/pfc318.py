@@ -232,6 +232,8 @@ def us_process(path, save=False):
             yield c
     num = lambda v: float(v) if re.fullmatch(r"-?[0-9.]+(E-?[0-9]+)?", v or "") else 0.0
     plants = ("DAIKIN AMERICA INC.", "CHEMOURS WASHINGTON WORKS", "CHEMOURS CHAMBERS WORKS")
+    every = [(c["A"], c["C"], c.get("D", ""), num(c.get("U")) + num(c.get("Y")))
+             for c in rows("Emissions by Process") if c.get("A", "").isdigit()]
     proc = [(int(c["A"]), c["C"], c.get("D", ""), c.get("F", ""), num(c.get("U")), c.get("X", ""), num(c.get("Y")))
             for c in rows("Emissions by Process")
             if c.get("A", "").isdigit() and c.get("T") == "Fully fluorinated GHGs" and c.get("C") in plants]
@@ -278,6 +280,16 @@ def us_process(path, save=False):
     print(f"Daikin 2023: melt resin {melt:,.0f} t CO2e; other gases of the group {other:,.0f}; so melt resin holds "
           f"{(melt-other)/10300:.1f}-{melt/10300:.1f} t of the plant's {pfc[(2023, plants[0])]:.1f} t of PFC-318 "
           f"({(melt-other)/10300/pfc[(2023, plants[0])]:.0%}-{melt/10300/pfc[(2023, plants[0])]:.0%})")
+    for year in ("2022", "2023"):
+        allrows = [r for r in every if r[0] == year]
+        total = sum(r[3] for r in allrows)
+        byproc = {}
+        for r in allrows:
+            byproc[(r[1], r[2])] = byproc.get((r[1], r[2]), 0) + r[3]
+        (fac, name), top = max(byproc.items(), key=lambda kv: kv[1])
+        melt = byproc.get((plants[0], "Melt Resin Production"), 0)
+        print(f"{year}: all {len({r[1] for r in allrows})} reporting plants, all gas groups, vents and leaks: {total/1e6:.2f} Mt CO2e; "
+              f"largest process {fac} / {name}: {top/1e6:.2f} Mt; Daikin melt resin {melt/1e6:.2f} Mt ({melt/total:.0%})")
     w = sorted((pfc[(y, plants[1])], y) for y in range(2011, 2024))
     print(f"Washington Works, PFC-318 by year: lowest {w[0][0]:.1f} t ({w[0][1]}), highest {w[-1][0]:.1f} t ({w[-1][1]})")
 
