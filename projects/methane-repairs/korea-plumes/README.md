@@ -33,7 +33,7 @@ Identification used plume origins, 10 m Sentinel-2 images and facility outlines 
 | Landfill | Operator; gas use | Company statement 2025, t CO2e (whole entity) |
 |---|---|---|
 | Sudokwon | SL Corporation; 50 MW station, [188.7 GWh in 2024](https://www.newscj.com/news/articleView.html?idxno=3288105); registered CDM project | 996,488 |
-| Gwangju | City; gas power and CDM credits ([city report](https://www.gwangju.go.kr/home/www/down/2025/2-8.pdf)) | 164,399 |
+| Gwangju | City (reported to be part of the Jeonnam-Gwangju Integrated Special City since 1 July 2026 [S]; a special act of that name exists); gas power and CDM credits ([city report](https://www.gwangju.go.kr/home/www/down/2025/2-8.pdf)) | 164,399 |
 | Busan | City; [3–4 MW gas station](https://www.busan.go.kr/environment/ahlandfill01) | 721,968 |
 | Daegu | City; gas purification and 1.5 MW engine; [new credits announced October 2026](https://www.inews24.com/view/2011765) | 447,413 |
 | Sokcho | City; no gas recovery listed | 34,150 |

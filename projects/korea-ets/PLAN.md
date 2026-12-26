@@ -30,7 +30,7 @@
 
 **It cannot be computed as a fact.** It is 2,362.99 ÷ 5 × (1 − 0.77) = 108.7 Mt a year. That assumes 77% is a share of allowances and that the draft figure survived.
 
-- **It includes paid allowances.** Only free ones can be cancelled. If all past-emissions sites are outside power and 85–100% free, the figure would be 92–109 Mt.
+- **It includes paid allowances.** Only free ones can be cancelled. If all past-emissions sites are outside power and 85–100% free, the figure would be 92–109 Mt. (The free share of the 2026–2030 advance allocation is reported as 89.0% overall [S].)
 - **Fuel-benchmark sites may add to it.** The reported guideline covers them, although the Notice says benchmark tests ignore reductions (art. 24(2), 29(2)). How the two fit is unknown and matters for the "benchmark sites" rows in CANCELLATION.md.
 - **It is not abatement at risk.** It says nothing about how many sites are near a line.
 

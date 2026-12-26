@@ -63,7 +63,7 @@ Even with no treatment, remote cleaning gives a third to a half of the study's f
 
 The IPCC's 2019 Refinement sets 95% removal for NF₃ (search; its tables could not be opened). The US has proposed ending its reporting programme (search).
 
-**The state already has NF₃ in its air network.** Since 27 January 2026 the weather agency's network lists the Jeju Gosan station (Kyungpook National University) as an entrusted station for HFCs, PFCs and NF₃ ([agency notice 2026-5, table](https://www.law.go.kr/LSW/flDownload.do?flSeq=164239585), read in the original). Nothing we found requires those measurements to be compared with the inventory ([draft comment point](../KOREA_WINDOWS.md)).
+**The state already has NF₃ in its air network.** Since 27 January 2026 the weather agency's network lists the Jeju Gosan station (Kyungpook National University) as an entrusted station for HFCs, PFCs and NF₃ ([agency notice 2026-5, table](https://www.law.go.kr/LSW/flDownload.do?flSeq=164239585), read in the original; the notice is dated 14 May 2026 and 27 January is the designation date in its table). Nothing we found requires those measurements to be compared with the inventory ([draft comment point](../KOREA_WINDOWS.md)).
 
 ## Size
 

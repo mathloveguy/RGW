@@ -2,7 +2,7 @@
 
 25 December 2026. AI check of public sources, without independent review. Nothing has been sent to anyone. HFC-23 is a by-product of making HCFC-22. One tonne warms as much as 12,400 tonnes of CO₂ over 100 years (IPCC AR5, used below; 14,600 in AR6). **[S]: read only in search results or taken from an unchecked scan.**
 
-**Korea's ozone-treaty entry of 0 covers only the one factory.** Its national inventory says the factory has **captured and sold all its HFC-23 since May 2013**. Korea's 2022 figures to the UN climate treaty show [184 t emitted by users](https://ozone.unep.org/system/files/documents/TEAP-reponse-to-decision-XXXVII-2.pdf), mostly fire extinguishers and chip plants. **The unexplained remainder for 2023 is roughly 70 t (0.9 Mt CO₂e), and is not established.** More important, the by-product appears to be sold into equipment that leaks it.
+**Korea's ozone-treaty entry of 0 covers only the one factory.** Its national inventory says the factory has **captured and sold all its HFC-23 since May 2013**. Korea's 2022 figures to the UN climate treaty show [184 t emitted by users](https://ozone.unep.org/system/files/documents/TEAP-reponse-to-decision-XXXVII-2.pdf), mostly fire extinguishers and chip plants. **The unexplained remainder for 2023 is roughly 70 t (0.9 Mt CO₂e), and is not established.** More important, the by-product is reported as sold, and the reported uses (fire suppression, refrigeration, chip making) emit part of it.
 
 ## The air measurements
 
@@ -14,7 +14,7 @@
 
 - **Not just the starting assumption:** both studies assumed 270 t every year, yet answers range from 30 to 430 t.
 - **Uncertainty is probably understated:** ±20 t is the spread of model runs, but values jump by up to 270 t between years. Gosan lies south of the peninsula; how well it sees Ulsan is not reported.
-- The mean rose from 78 t (2008–2012, destruction running) to 256 t (2013–2019). That fits venting, and also growing use.
+- The mean rose from 78 t (2008–2012, destruction running) to 256 t (2013–2019). Growing use could explain this; so could factory releases. The data cannot separate them, and the inventory reports none.
 
 ## The reports
 
@@ -29,7 +29,7 @@
 - The science panel compares Korea with a 2018 UN figure of 40 t, about our bound for electronics alone (42 t).
 - Ozone "production" excludes feedstock. The 24.79 ODP tonnes reported for 2022 [S] would be 450 t, 6% of output. The Multilateral Fund file cited for it no longer opens. Korea takes no Fund money [S].
 - **Destruction project:** the Ulsan CDM periods ran to 2023 [S], but the inventory says it operated only to April 2013; the EIA says the incinerator stopped in November 2012 [S]. The EU stopped accepting these credits from May 2013 (general knowledge). Credited tonnes were not obtained (bot check).
-- **The maker** is one firm, reportedly Foosung at Ulsan [S]. Its capacity, trade data and emissions statement were not obtained.
+- **The maker** is a single company, according to the inventory report. We do not name it: we did not confirm its identity at source and have no evidence that it released HFC-23. Its capacity, trade data and emissions statement were not obtained.
 
 ## The arithmetic
 
@@ -54,7 +54,8 @@ Electronics explains at most 10% in 2023 (27% with 2022's use); the fall follows
 ## The law
 
 - [Ozone Layer Protection Act](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283977), Art. 12(2), added in 2022: makers **"shall make necessary efforts to destroy"** HFC-23 generated and emitted in manufacture. It sets no rate, and we found no penalty for this paragraph. ([Decree](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280761) Art. 3-2 names HFC-23.)
-- Making, importing and selling HFCs needs permits or filings and an approved **sales plan by use and customer sector** (Arts. 9, 11, 13; [rule](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=278757) Art. 9). The trade ministry should therefore already hold the decisive figures.
+- Making, importing and selling HFCs needs permits or filings and an approved **sales plan by use and customer sector** (Arts. 9, 11, 13; [rule](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=278757) Art. 9). The trade ministry should therefore already hold the decisive figures. Two more provisions matter for a records request (found on 26 December, re-read in saved copies): the trade minister must publish each year the previous year's production, consumption, export and import figures for controlled substances (Art. 3(2); feedstock and destroyed amounts are deducted, so this is not gross HCFC-22 output), and confirmation of destruction is delegated to an industry association (Decree Art. 19), so the ministry may not hold those records itself.
+- The same Act, Art. 18(2), makes the climate minister observe and publish atmospheric concentrations of controlled substances, which include HFCs. We have not checked whether HFC-23 results are published.
 - The treaty asks parties for destruction "to the extent practicable"; capture for sale may satisfy it.
 
 ## Verdict and size
