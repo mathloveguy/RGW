@@ -71,7 +71,7 @@ for y in (2023, 2024, 2025):
 low = {2023: 3.98, 2024: 4.52}
 for y, t in low.items():
     print(y, "group total needs at least", f"{1 - t/(OUT[y]*.27*GWP/1000):.1%}", "to", f"{1 - t/(OUT[y]*.3*GWP/1000):.1%}", "not emitted")
-for name, cen, q in (("1 Sep 2026", 27, 1365), ("28 Apr 2024", 20, 1287)):
+for name, cen, q in (("1 Sep 2026", 27, 1365), ("28 Apr 2024", 20.5, 1287)):
     for f in (270, 300):
         h = q * f / 8760
         print(name, f"slowest-wind central rate {cen} t/h = {cen/h:.0%} of {h:.0f} t/h formed at {f}")
