@@ -11,7 +11,7 @@ The Commission has two drafts open until 1 February 2027: [19592](https://ec.eur
 3. **The larger emissions question is the longer transition**, not the price rule. Others have already made that point.
 4. **The two drafts do not fit together.** One relies on an act that the other repeals.
 
-An [unsent comment](COMMENT.md) sets out the first two in detail, with drafting requests.
+An [unsent comment](COMMENT.md), rewritten on 26 December, makes four requests: on the price rule outside and inside the Union, the 61 g rule and direct lines.
 
 ## What changes
 

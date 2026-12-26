@@ -71,7 +71,7 @@ Each item above was taken up by the lead session. These are edits by the same AI
 | Draft | What was done |
 |---|---|
 | Private Korean draft on the decree | All five points fixed in the private file: both figures dated 2021, the one-study caveat added, the reminder moved out of the text to paste, one name line, the full reporting chain. The clause was read again in the saved draft decree |
-| ReFuelEU | The two guidance sentences now begin "As I understand". **They are still unread at the source,** so the hold stands. The Concawe caveat was read in the [EASA report](https://www.easa.europa.eu/en/downloads/141735/en), section 4, and added with ICAO's acceptance of the method. The draft now asks EASA what share of 2025 supplier reports included hydrogen content |
+| ReFuelEU | The two guidance sentences now begin "As I understand". **They are still unread at the source,** so the hold stands (superseded 26 December, see the first table). The Concawe caveat was read in the [EASA report](https://www.easa.europa.eu/en/downloads/141735/en), section 4, and added with ICAO's acceptance of the method. The draft now asks EASA what share of 2025 supplier reports included hydrogen content |
 | EU hydrogen | The Texas sentence names its basis (a published summary, $1.13 per euro) and says the share falls with a weaker euro. A reminder to read new submissions was added above the line. The text is 3,878 characters |
 | DTE | The company's own case without the storage limit is now in point 1 |
 | Arizona Public Service, Idaho Power | The 2026 growth so far (8.0% and 2.3%) is now in each body. Arizona stays on hold: how to send it is not settled |
@@ -95,7 +95,7 @@ Each item above was taken up by the lead session. These are edits by the same AI
 | Draft | Sentence checked | Source opened | Verdict |
 |---|---|---|---|
 | [ReFuelEU](contrails/REFUELEU_COMMENT.md) | Concawe advice, ICAO acceptance, 0.16% bias | Saved text of the EASA report, section 4 and Table 7 | Holds |
-| ReFuelEU | Two "As I understand" sentences | None: the guidance hosts were not reachable | **Cannot be checked** |
+| ReFuelEU | Two "As I understand" sentences | None: the guidance hosts were not reachable | **Cannot be checked** (superseded 26 December, see the first table) |
 | [EU hydrogen](eu-hydrogen/COMMENT.md) | "roughly a quarter" of Houston hours; the effect of a weaker euro | [README](eu-hydrogen/README.md) | Holds against the note. The body is 3,878 characters |
 | [DTE](power-plans/DTE_COMMENT.md) | Case without the 1,700 MW limit: lower cost, 2032 to 2043, 0.45 days | [DTE_FLEX.md](power-plans/DTE_FLEX.md) and the draft's own check | Holds against the notes. The filing was not reopened |
 | [Arizona Public Service](power-plans/APS_COMMENT.md) | 8.0%, ahead of the first-year figure | [LOAD_2026.md](power-plans/LOAD_2026.md) | True (0.7% filed). **Corrected** to give that figure and say that the two cover slightly different areas |
@@ -106,4 +106,4 @@ Each item above was taken up by the lead session. These are edits by the same AI
 | [Cancellation note](korea-ets/CANCELLATION.md) and [comment](korea-ets/COMMENT.md) | Quoted ratio clause of Decree art. 29(4); form 28 exception; coefficients of 1 | Saved text of the Decree; [VERIFY.md](korea-ets/VERIFY.md) | Holds. The quotation is exact. How far the ratio may be used stays an open legal question |
 | Private Korean drafts (three files) | The five fixes to the decree comment, one request on the ratio, one sentence on place names | [KOREA_WINDOWS.md](KOREA_WINDOWS.md), the saved draft decree, the English drafts | All hold; no edits. One adds a detail that the English comment lacks: it asks whether the coefficients in annex 3 are the ratio |
 
-**The conditions attached to three verdicts are now met:** DTE, the Korean decree draft and the Korean plume inquiry are ready as drafts. ReFuelEU and Arizona Public Service stay on hold. No other verdict changes.
+**The conditions attached to three verdicts are now met:** DTE, the Korean decree draft and the Korean plume inquiry are ready as drafts. ReFuelEU and Arizona Public Service stay on hold (for ReFuelEU, superseded on 26 December, see the first table). No other verdict changes.
