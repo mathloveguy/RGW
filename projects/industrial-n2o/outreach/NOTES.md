@@ -12,7 +12,7 @@
 | 3 | NRDC and IGSD | After a reply from the authors, or a fair wait |
 | – | Lower-risk pack for groups that advise the ministry (under note 2) | Can go without the brief. It gives Chongqing Huafeng's share and discusses Hualu by name, so read it first |
 | – | Environmental Investigation Agency, or the UN assessment's co-chairs, permit survey only (under note 2) | Ready to consider now, on the same footing as note 7. The group works on the ozone-treaty route, whose next meetings are in June–July and October 2027 |
-| – | The ministry's climate department: an adipic acid line in the next data forms (note 8) | Short and low-risk, but **no route has been checked**. The next annual notice may come in February 2027 |
+| – | The ministry's climate department: an adipic acid line in the next data forms (note 8) | Short and low-risk. One route is published (the Minister's mailbox, which asks for an identity number; untested from abroad). The next annual notice may come in February 2027 |
 | – | Climate Action Reserve | Optional, changes little |
 | – | Chongqing's environment bureau | **Hold** |
 | – | A reporter | **Hold** |
@@ -136,7 +136,7 @@ Added 25 December 2026 after a [literature check](../TOPDOWN.md). Route: the cor
 
 ## 8. To the ministry's climate department: an adipic acid line in the next data forms
 
-Added 26 December 2026, after a second AI check of the [national comment](COMMENT_NATIONAL.md) found that its most urgent request had no note of its own. **Route: not checked.** Annual data notices are not normally put to public consultation, so this cannot wait for one. Possible carriers are the groups in the lower-risk pack under note 2, or the ministry's own public message channel if it has one that takes such requests; find and check the route before use. The 2026 notice came out in February, so the next may come early in 2027. A Chinese version is kept privately and has had no native reader. The facts are in the [carbon market note](../CHINA_ETS.md), with links to the forms.
+Added 26 December 2026, after a second AI check of the [national comment](COMMENT_NATIONAL.md) found that its most urgent request had no note of its own. **Route: partly checked.** Annual data notices are not normally put to public consultation, so this cannot wait for one. The ministry's site has a [Minister's mailbox](https://www.mee.gov.cn/hdjl/bzxx/) (部长信箱), described there as for exchange between the ministry and the public and inviting opinions and suggestions on its work ("欢迎您对我部的工作提出意见和建议"). Its [rules](https://www.mee.gov.cn/hdjl/bzxx/lxxz/) ask for the sender's real name, identity number and telephone and for registration, promise no reply, and exclude complaints. The form is on another host and was not opened, so whether someone outside mainland China can use it is not known. No general e-mail address for the ministry or its climate department was found on the pages read (an AI session read them on 26 December; the session lead checked the quoted sentences in the saved pages). The other possible carriers are the groups in the lower-risk pack under note 2. The 2026 notice came out in February, so the next may come early in 2027. A Chinese version is kept privately and has had no native reader. The facts are in the [carbon market note](../CHINA_ETS.md), with links to the forms.
 
 > Subject: A reporting line for adipic acid N₂O in the next annual data forms
 >
