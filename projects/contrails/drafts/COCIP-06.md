@@ -94,4 +94,4 @@ Expected: the reported count equals the number at night (`sdr < 0.1`).
 
 No existing report found in the changelog, git history or by web search; the issue tracker could not be queried directly.
 
-**AI assistance.** This analysis, the reproducer and the proposed patch were produced with AI assistance (Claude). A second, separate AI session re-ran everything from a fresh clone and tried to refute it. No human domain expert has reviewed it yet.
+**AI assistance.** This analysis, the reproducer and the proposed patch were produced with AI assistance. A second, separate AI session re-ran everything from a fresh clone and tried to refute it. No human domain expert has reviewed it yet.

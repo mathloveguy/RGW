@@ -27,15 +27,15 @@
 
 ## Who to write to
 
-Organisation-level routes only. Phone numbers are left out.
+Organisation-level addresses only. Where the route is a named person, the table says where their address is published and does not copy it. Phone numbers are left out.
 
 | Reader | Route | Page that shows it |
 |---|---|---|
-| Preprint authors | nicholas@carbonmapper.org (corresponding author, printed on page 1) | [PDF](https://arxiv.org/pdf/2610.07542) (read) |
+| Preprint authors | Corresponding author's address, printed on page 1 of the preprint; not recorded here | [PDF](https://arxiv.org/pdf/2610.07542) (read) |
 | Authors of China's greenhouse gas budget 2025 (Wang and 28 others) | Corresponding authors' addresses on the paper's first page, not recorded here | [Paper](https://doi.org/10.1093/nsr/nwag658) (main text read) |
-| Accounting-method authors at the Chinese Academy of Sciences (He, Han and Qin) | hanyinghui@ucas.ac.cn (corresponding author, printed in the PubMed record) | [Record](https://doi.org/10.1016/j.jes.2024.03.014) (abstract read) |
+| Accounting-method authors at the Chinese Academy of Sciences (He, Han and Qin) | Corresponding author's address, printed in the article record; not recorded here | [Record](https://doi.org/10.1016/j.jes.2024.03.014) (abstract read) |
 | Second satellite preprint (Huang and six others) | Addresses on the preprint, which we could not open | [Record](https://doi.org/10.2139/ssrn.7605304) (abstract read) |
-| NRDC (author: Caroline Kim) | Media contact on her page, edeanne@nrdc.org; general nrdcinfo@nrdc.org | [Profile](https://www.nrdc.org/bio/caroline-kim), [contact](https://www.nrdc.org/contact-us) (read) |
+| NRDC (author: Caroline Kim) | Media contact named on her page (not recorded here); general nrdcinfo@nrdc.org | [Profile](https://www.nrdc.org/bio/caroline-kim), [contact](https://www.nrdc.org/contact-us) (read) |
 | IGSD | info@igsd.org | [Contact](https://www.igsd.org/contact-us/) [S] |
 | iGDP | igdpoffice@igdp.cn | [Contact](http://www.igdp.cn/contact-us/) [S] |
 | EIA (briefing names no author) | Contact form and addresses | [EIA US](https://eia.org/contact-us/), [N₂O campaign](https://eia-international.org/climate/nitrous-oxide/) [S] |

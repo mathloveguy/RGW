@@ -94,4 +94,4 @@ Expected: the same `tau_cirrus` and EF in both rows.
 
 I looked for an existing report in the changelog, the git history and by web search and found none, but could not query the issue tracker directly.
 
-**AI assistance.** This analysis, the reproducer and the proposed patch were produced with AI assistance (Claude). A second, separate AI session re-ran everything from a fresh clone and tried to refute it. No human domain expert has reviewed it yet.
+**AI assistance.** This analysis, the reproducer and the proposed patch were produced with AI assistance. A second, separate AI session re-ran everything from a fresh clone and tried to refute it. No human domain expert has reviewed it yet.

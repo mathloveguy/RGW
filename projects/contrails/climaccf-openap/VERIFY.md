@@ -99,7 +99,7 @@ The two openap failures are in `test_optional_plotting.py` in both states. No ex
 
 ## What was changed
 
-[FINDINGS.md](FINDINGS.md): title, date, ACCF-02 and ACCF-03 wording, the GTP20 sentence, the OPENAP-01 duplicate, test and duplicate-check statements. [USE.md](USE.md): date and one note. Patches and repros are unchanged. Issue drafts are in the untracked `workspace/claude/contrails-drafts/` (ACCF-01 to 04, OPENAP-01 as a comment for issue 73, OPENAP-02).
+[FINDINGS.md](FINDINGS.md): title, date, ACCF-02 and ACCF-03 wording, the GTP20 sentence, the OPENAP-01 duplicate, test and duplicate-check statements. [USE.md](USE.md): date and one note. Patches and repros are unchanged. Issue drafts are in [the drafts folder](../drafts/) (ACCF-01 to 04, OPENAP-01 as a comment for issue 73, OPENAP-02).
 
 ## How it was checked
 

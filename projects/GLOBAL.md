@@ -36,6 +36,8 @@ Follow the [repository workflow](../AGENTS.md) whenever the owner asks you to wo
 4. **Keep the result where it belongs.** A reproducible claim, counterexample or precise negative finding goes in the project folder. Update the table's next action and record a material change below. Keep the project usable without the chat transcript. Avoid adding an entry when nothing changed. The repository history preserves corrections.
 5. **Handle external actions separately.** Use public or permitted data. Never expose private correspondence, account details, facility records or raw model logs. A technical session need not send messages, submit filings, publish externally, spend money or operate equipment. Follow the authorization for the current task. If an action needs approval, continue useful work elsewhere.
 
+**Saved copies.** Notes written on 25–26 December 2026 often say a text was read "in a saved copy". Those copies were in a session's temporary directory and are not kept in the repository; reopen the source linked beside the statement.
+
 ## Evidence record
 
 | ID | Finding and route to use | Basis and limit | What would change the assessment? |
