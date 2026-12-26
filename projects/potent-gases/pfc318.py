@@ -1,0 +1,163 @@
+"""Numbers behind PFC318.md. Python standard library only.
+
+  python3 -I pfc318.py                      arithmetic on published figures
+  python3 -I pfc318.py air <data folder>    Dordrecht air data (Rust and others 2024,
+                                            https://doi.org/10.5281/zenodo.11208168:
+                                            data_subset.csv and data_extended.csv; not stored here)
+  python3 -I pfc318.py us <l_o_freq_request_data.xlsx>
+                                            US plant reports, from https://www.epa.gov/ghgreporting/data-sets
+  python3 -I pfc318.py permits <folder>     word search of saved Chinese permit pages
+"""
+import csv, os, random, re, statistics, sys, zipfile
+import xml.etree.ElementTree as ET
+
+GWP = 10_200                 # IPCC sixth report; also Annex I to Regulation (EU) 2024/573
+M = {"HFC-23": 70.01, "HCFC-22": 86.47, "PFC-318": 200.03, "HFC-161": 48.06}
+MADE = 47 / 0.0019           # t HCFC-22 a year at Dordrecht, implied by published HFC-23 figures
+
+
+def arithmetic():
+    mt = lambda t: t * GWP / 1e6
+    print("World emissions, Mt CO2e:", {y: round(mt(t), 1) for y, t in
+          ((2002, 770), (2010, 1430), (2016, 2090), (2017, 2260), (2019, 2260), (2020, 2320))})
+    print(f"2020: 2,320 t / 713,536 t of feedstock HCFC-22 = {2320/713536:.2%}; "
+          f"less 100-140 t from other sources: {2180/713536:.2%}-{2220/713536:.2%}")
+    print("\nHCFC-22 feedstock 990,395 t in 2024, growing 4% a year to 2050")
+    for y in (2024, 2050):
+        fs = 990_395 * 1.04 ** (y - 2024)
+        lo, hi = fs * 0.97 * 0.003, fs * 0.0031 + 140
+        print(f"  {y}: {fs:,.0f} t; 0.3% of 97%: {lo:,.0f} t = {mt(lo):.0f} Mt; "
+              f"study's line (0.31% + 140 t): {hi:,.0f} t = {mt(hi):.0f} Mt; at 0.02%: {mt(fs*0.97*0.0002):.1f} Mt; "
+              f"share of 58 Gt: {mt(lo)/58e3:.2%}-{mt(hi)/58e3:.2%}")
+    print("\nChina 2020: 1,120 t at 3.02 g/kg implies", f"{1120/0.00302:,.0f} t of HCFC-22; share of world {1120/2320:.0%}")
+    rest_fs = 713_536 - 1120 / 0.00302
+    print(f"  rest of world 2020: 1,200 t on {rest_fs:,.0f} t = {1200/rest_fs:.2%}; "
+          f"less 100-140 t: {1060/rest_fs:.2%}-{1100/rest_fs:.2%}")
+    parts = {"China 2020": 1120, "Russia, two plants 2016": 240, "India 2016": 140, "US inventory 2020": 120,
+             "NW Europe 2013-17": 26, "W Japan, Koreas, Taiwan 2017": 20 + 14 + 6 + 10, "Australia": 15}
+    s = sum(parts.values())
+    print("  located:", parts, f"sum {s} t = {s/2320:.0%}; not located {2320-s} t = {1-s/2320:.0%}")
+    na5 = 26 + 240 + 20 + 130
+    print(f"\nDeveloped countries (treaty sense, with Russia): 26 + 240 + 20 + 130 = {na5} t on about 200,000 t = {na5/200_000:.2%};"
+          f" with Russia at 90 or 390 t: {(na5-150)/200_000:.2%}-{(na5+150)/200_000:.2%}")
+    print(f"NW Europe: 26 +- 13 t on about 75,000 t (EU chart, FEEDSTOCK_EU.md) = {13/75e3:.3%} - {26/75e3:.3%} - {39/75e3:.3%}")
+    us_max = 200_100 - 208 * 54_954 / 157 
+    print(f"US 2019: at most {us_max:,.0f} t of feedstock HCFC-22, so at least {95/us_max:.2%} (95 t reported)"
+          f" or {150/us_max:.2%} (150 t, EPA inventory)")
+    print(f"\nIf every plant matched Dordrecht (0.012-0.02%), world 2020 saving: "
+          f"{mt(2200-713536*.97*.0002):.0f}-{mt(2200-713536*.97*.00012):.0f} Mt (2,200 t taken as from pyrolysis)")
+    print(f"HFC-23, 14,000 t x 14,600: {14_000*14_600/1e6:.0f} Mt; PFC-318 2020 is {mt(2320)/(14_000*14_600/1e6):.0%} of it")
+    print(f"PFC-318 used in chip making 630-1,160 t (2021) against about 2,200 t emitted by pyrolysis: {630/2200:.0%}-{1160/2200:.0%}")
+    print(f"A 20,000 t HCFC-22 line at 0.3% emits {20_000*.003:.0f} t = {mt(60):.2f} Mt a year")
+
+
+def load(path):
+    rows, hdr = {}, None
+    for r in csv.reader(open(path, encoding="utf8", errors="replace")):
+        if r and r[0].startswith("dd/mm/yyyy"):
+            hdr = r
+        elif hdr and r and r[0].strip():
+            v = [None if x in ("NA", "") else float(x) for x in r[6:13]]
+            rows[r[0]] = dict(zip(("HFC-23", "HCFC-22", "PFC-318", "x1", "x2", "HFC-161", "flow"), v))
+    return rows
+
+
+def air(folder):
+    S = load(os.path.join(folder, "data_subset.csv"))
+    X = load(os.path.join(folder, "data_extended.csv"))
+    gases = ("HCFC-22", "HFC-23", "PFC-318")
+    S = {k: v for k, v in S.items() if None not in v.values()}
+    print("1. Tracer ratio on the subset, samples with tracer running and seen, by background and threshold (t/yr)")
+    absent = [v for v in S.values() if v["HFC-161"] <= 0.015]
+    for name, q in (("10th percentile", .1), ("median, tracer absent", None)):
+        for least in (.1, .3, 1.):
+            sel = [v for v in S.values() if v["HFC-161"] > least and v["flow"] > 0]
+            out = []
+            for g in gases:
+                bg = (sorted(v[g] for v in S.values())[int(q * len(S))] if q else statistics.median(v[g] for v in absent))
+                out.append(f"{g} {sum(v[g]-bg for v in sel)/sum(v['HFC-161']/v['flow'] for v in sel)*M[g]/M['HFC-161']:.1f}")
+            print(f"   {name}, above {least} ppt, {len(sel)} samples: " + ", ".join(out))
+    sel = [(k[:10], v) for k, v in S.items() if v["HFC-161"] > .1 and v["flow"] > 0]
+    bg = statistics.median(v["PFC-318"] for v in absent)
+    days = sorted({d for d, _ in sel}); rnd = random.Random(1); est = []
+    for _ in range(5000):
+        n = d = 0
+        for day in (rnd.choice(days) for _ in days):
+            for dd, v in sel:
+                if dd == day:
+                    n += v["PFC-318"] - bg; d += v["HFC-161"] / v["flow"]
+        est.append(n / d * M["PFC-318"] / M["HFC-161"])
+    est.sort()
+    print(f"   PFC-318, redrawing whole days ({len(days)}): 95% of draws {est[125]:.1f}-{est[4874]:.1f} t/yr (sampling only)")
+
+    print("\n2. Samples the tracer method leaves out: highest PFC-318 values of the whole campaign (ppt)")
+    for k, v in sorted(X.items(), key=lambda kv: -(kv[1]["PFC-318"] or 0))[:4]:
+        print("  ", k, {g: v[g] for g in gases}, "| tracer release rate", S[k]["flow"] if k in S else "not in subset")
+
+    full = {k: v for k, v in X.items() if None not in (v["HCFC-22"], v["HFC-23"], v["PFC-318"])}
+    spike = ("24/06/2022 18:54", "24/06/2022 20:04")
+    print("\n3. PFC-318 per HCFC-22 over the whole campaign, scaled to the published 62 t/yr of HCFC-22")
+    for name, ks in (("all samples", list(full)), ("without the two 24 June samples", [k for k in full if k not in spike])):
+        res = []
+        for q in (.1, .25, .5):
+            b = {g: sorted(v[g] for v in full.values())[int(q * len(full))] for g in gases}
+            res.append(sum(full[k]["PFC-318"] - b["PFC-318"] for k in ks) / sum(full[k]["HCFC-22"] - b["HCFC-22"] for k in ks)
+                       * M["PFC-318"] / M["HCFC-22"] * 62)
+        print(f"   {name}, {len(ks)}: {min(res):.1f}-{max(res):.1f} t/yr")
+    v = full[spike[0]]
+    print(f"   24 June 18:54 alone: {(v['PFC-318']-2.05)/(v['HCFC-22']-259)*M['PFC-318']/M['HCFC-22']:.2f} t PFC-318 per t HCFC-22")
+    print(f"\n4. As a share of HCFC-22 (about {MADE:,.0f} t made): 2.7 t {2.7/MADE:.3%}, 3.1 t {3.1/MADE:.3%}, 4.6 t {4.6/MADE:.3%};"
+          f" if only half were pyrolysed on site: {2*2.7/MADE:.3%}-{2*4.6/MADE:.3%}")
+    print(f"   0.3% is {0.003*MADE/4.6:.0f}-{0.003*MADE/2.7:.0f} times higher ({0.003*MADE:.0f} t)")
+
+
+def us(path):
+    ns = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
+    z = zipfile.ZipFile(path)
+    ss = ["".join(t.text or "" for t in si.iter(ns + "t")) for si in ET.fromstring(z.read("xl/sharedStrings.xml"))]
+    wb = ET.fromstring(z.read("xl/workbook.xml"))
+    rel = {r.get("Id"): r.get("Target") for r in ET.fromstring(z.read("xl/_rels/workbook.xml.rels"))}
+    rid = next(s.get("{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id")
+               for s in wb.iter(ns + "sheet") if s.get("name") == "Emissions from P&T Proc by Chem")
+    tot = {}
+    for row in ET.fromstring(z.read("xl/" + rel[rid].lstrip("/").removeprefix("xl/"))).iter(ns + "row"):
+        c = {}
+        for x in row:
+            v = x.find(ns + "v")
+            if v is not None:
+                c[re.sub(r"\d", "", x.get("r"))] = ss[int(v.text)] if x.get("t") == "s" else v.text
+        if c.get("F") == "115-25-3":
+            tot.setdefault(c["C"], {})[int(c["A"])] = tot.get(c["C"], {}).get(int(c["A"]), 0) + float(c.get("H", 0))
+    for f, d in sorted(tot.items()):
+        print(f, {y: round(t, 1) for y, t in sorted(d.items())})
+    print("sum", {y: round(sum(d.get(y, 0) for d in tot.values()), 1) for y in range(2011, 2024)})
+
+
+def permits(folder):
+    names = {"PFC-318 by any name": r"环丁烷|C4F8|C-?318|PFC", "TFE or HFP named as a pollutant": None,
+             "cracking furnace or superheater for TFE": r"四氟乙烯(装置裂解炉|过热炉)|TFE装置裂解炉",
+             "greenhouse gas (温室气体) or perfluorocarbon": r"温室气体|全氟化碳|全氟碳|全氟烷",
+             "burner or plasma unit": r"焚烧|等离子|RTO"}
+    hit = {k: [] for k in names}; n = 0
+    for lab in sorted(os.listdir(folder)):
+        p = os.path.join(folder, lab, "air.html.txt")
+        if not os.path.exists(p):
+            continue
+        n += 1
+        t = open(p, encoding="utf8", errors="replace").read()
+        for k, rx in names.items():
+            if rx is None:
+                ok = any(len(c) > 2 and re.fullmatch(r"四氟乙烯|六氟丙烯", c[2].strip()) for c in (l.split("|") for l in t.splitlines()))
+            else:
+                ok = re.search(rx, t, re.I)
+            if ok:
+                hit[k].append(lab)
+    print(n, "permits")
+    for k, v in hit.items():
+        print(f"  {k}: {len(v)} {v if len(v) < 12 else ''}")
+
+
+if len(sys.argv) == 3:
+    {"air": air, "us": us, "permits": permits}[sys.argv[1]](sys.argv[2])
+else:
+    arithmetic()
