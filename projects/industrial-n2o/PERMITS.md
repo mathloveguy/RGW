@@ -63,7 +63,7 @@ Left out: Zhejiang Petrochemical (300 under construction at the end of 2025, by 
 
 | Group | Capacity | N₂O **formed** at full output, kt |
 |---|---:|---:|
-| Destruction outlet named, line in use (includes Huafeng phase II, size unknown) | 1,407–1,460 | 380–438 |
+| Destruction outlet named, line in use (includes Huafeng phase II, which has none, and phase I, whose outlet is inferred; sizes by phase are not published) | 1,407–1,460 | 380–438 |
 | Treatment known only from another record | 160 | 43–48 |
 | In use, reactor outlet with no treatment named | 780–835 | 211–251 |
 | Probably in use, no reactor outlet or treatment named (Huafeng VI, Hengli) | 700 | 189–210 |

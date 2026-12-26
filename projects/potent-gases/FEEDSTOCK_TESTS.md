@@ -25,7 +25,7 @@ We found no published ratio of HCFC-22 to HFC-23 in the plume of a Chinese, Indi
 
 ## The three Chinese plants
 
-**The abstract alone gives no HCFC-22 loss rate.** Two conditional calculations, both ours:
+**The abstract alone gives no HCFC-22 loss rate.** Three conditional calculations, all ours:
 
 1. **From its own comparison.** It says the three plants emit about 20–76% of national emissions estimated with the climate panel's 2019 factor, and 2–6 times those estimated with the 2006 factor. Those factors are 4% and 0.5% of production. Suppose the three plants made *all* of China's output. They would still have lost about 0.8–3.0% of it. They made only part, so the true rate would be higher. This covers all eight gases together, not HCFC-22 alone, and assumes the national estimates are simply factor times output of the same gases. It says nothing about HCFC-22 alone, and may not be like for like if the HFCs include by-product HFC-23. The abstract does not say what its range of 20–76% runs over.
 2. **From tonnes.** If HFCs are 46%, the two HCFCs are 54%, or 30.6 Mt CO₂e. If all of that were HCFC-22, it would be about 16–17 thousand t a year. The largest listed plant in each of the three provinces made 400 thousand t together in 2018 ([panel report, September 2023](https://ozone.unep.org/system/files/documents/TEAP-MCTOC-response-to-decision%20XXXIV7-report-september2023.pdf), Table 3.4, p. 22). That gives about 4% (warming factors 1,760–1,960; the abstract does not say which it used). This is an upper figure for these tonnes and this output: a smaller HCFC-22 share lowers it without limit, and smaller plants would raise it.

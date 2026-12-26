@@ -110,6 +110,12 @@ def arithmetic():
     print("Sum used in the note, direct warming only: air part plus carbon tetrachloride plus the HCFCs at")
     print("Dordrecht's rate, to the same with the HCFCs at 3.6%:")
     print("   ", mt(air_lo + d), "to", mt(air_hi + hcfc_panel))
+    base = FEEDSTOCK_2024["HCFC-22"] * GWP["HCFC-22"] + FEEDSTOCK_2024["HCFC-142b"] * GWP["HCFC-142b"]
+    print("Other cases for the two HCFCs (the sum above is two cases, not an uncertainty range):")
+    for label, r in (("the panels' low value, 1.5%", 0.015), ("production plus conversion, 3.1%", 0.031),
+                     ("the panels' high value, 6.1%", 0.061)):
+        print(f"    at {label}: the two HCFCs {base * r / 1e6:.0f} Mt; sum {(air_lo + base * r) / 1e6:.0f} "
+              f"to {(air_hi + base * r) / 1e6:.0f} Mt CO2e")
 
     # Rough check against Reimann et al. 2026 (Nature Communications 17:3190), who put the gap between
     # today's loss rates and 0.5% at "around 300 Tg CO2-eq." a year in 2050 (p. 5). Growth of feedstock
