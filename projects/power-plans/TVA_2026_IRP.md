@@ -2,7 +2,7 @@
 
 **20 December 2026 · Decision for the Todd County environmental review**
 
-Ask TVA to test a smaller or staged build and a portfolio without new gas **on the same coal retirement schedule as the proposed plant**, then vary that schedule for every option. Require equal service and include replacement generation elsewhere. A capacity decision that shifts generation back to coal can delay emissions reductions even if it looks favorable in 2050.
+Ask TVA to test a smaller or staged build and a portfolio without new gas **on the same coal retirement schedule as the proposed plant**, then vary that schedule for every option. Require equal service and include replacement generation elsewhere. Two different effects matter. With the same coal capacity, the Reference case with less gas ran the coal plants harder in 2033–34. Separately, coal closing dates change modeled CO₂ (TVA's earlier-coal and later-coal sensitivities). Ask TVA to report coal output (TWh) as well as closing dates for every alternative.
 
 The [federal notice](https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25259.pdf) and [project page](https://www.tva.com/environment/environmental-stewardship/environmental-reviews/nepa-detail/new-build-capacity-2032) invite scoping comments through **29 January 2027**. TVA seeks firm, dispatchable capacity in 2032. It lists No Action, about 1,550 MW of gas, and about 750 MW of gas with 320 MW of battery power. The notice does not specify the battery’s MWh or establish that the alternatives provide equal seasonal service. See the [hourly comparison](TVA_SERVICE.md), the [historical coal check](TVA_OBSERVED.md) and the [request for a matched study](TVA_SCOPE.md).
 
@@ -14,7 +14,7 @@ The [August Board minutes](https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.ne
 
 The same filing describes three solicitations under evaluation. The [expedited Round 3 notice](https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/information/eras-3-rfi-media-notice-december-2026.pdf#page=2) anticipates a 28 December package and **27 January 2027** responses for firm dispatchable projects over 20 MW. That is two days before scoping closes. Check actual dates and request a comparison using screened offers when available. Deduct commitments already in the plan and reconcile overlapping bids, seasonal capacity, transmission rights and operating dates. A solicitation gives no assurance of a qualifying bid.
 
-## Less gas can mean more near-term CO₂
+## In TVA's Reference scenario, less gas meant more CO₂ in 2032–34; in Scenario 2 it did not
 
 The [final IRP workbooks](https://www.tva.com/environment/final-2026-integrated-resource-plan) compare Baseline Utility Planning (1A) with Distributed (1C) under the same Reference scenario. Over 2026–50, 1C has $4.778 billion higher present-value revenue requirements (PVRR) and 74.99 million metric tonnes (Mt) lower direct CO₂. The first three years from Todd County’s target date tell a different story.
 
@@ -28,7 +28,7 @@ The [final IRP workbooks](https://www.tva.com/environment/final-2026-integrated-
 | 2040–50 | 0 | −169.397 | −56.987 | −61.093 |
 | **2026–50 including the earlier years** | **+2.921** | **−222.969** | **−74.986** | **−74.597** |
 
-Workbook 5 (W5), Energy Tables Scenario 1, rows 7–8 and 29–30, columns H–J, gives the 2032–34 generation comparison. W5 direct emissions and W6 life-cycle tables both expose the timing. Both plans keep the same modeled coal capacity in these years. Changes in utilization matter. Purchases, storage, renewables and other resources also change. These contrasts cannot be assigned to the site, one retirement, one fuel or a single demand program.
+Workbook 5 (W5), Energy Tables Scenario 1, rows 7–8 and 29–30, columns H–J, gives the 2032–34 generation comparison. W5 direct emissions and W6 life-cycle tables both expose the timing. Both plans keep the same modeled coal capacity in these years. Changes in utilization matter. This increase is specific to the scenario: over 2032–34, strategy C minus strategy A changes direct CO₂ by +2.87 Mt in the Reference scenario, −5.54 Mt in Scenario 2 and −0.02 Mt in Scenario 3, with coal generation changing by +6.52, −0.86 and +3.37 TWh ([data](tva_annual.csv); an AI cold reader named Scenarios 2 and 3 as high growth and carbon legislation, which our notes do not record). At 2025 plant rates the Reference coal and gas changes alone would give about +0.15 Mt ([observed rates](TVA_OBSERVED.md)), so most of the +2.87 Mt comes from differences not identified here; ask TVA for emissions by resource. Purchases, storage, renewables and other resources also change. These contrasts cannot be assigned to the site, one retirement, one fuel or a single demand program.
 
 Even the separate **Lower renewable and storage costs** sensitivity under 1A has **+7.22 Mt** direct CO₂ in 2032–34 and **−67.70 Mt** over 2026–50, at **−$1.745 billion** PVRR. It changes assumed prices. It does not establish an offer available at those prices or isolate coal generation. Do not add this sensitivity to a separate coal run.
 
