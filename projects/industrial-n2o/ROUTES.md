@@ -1,17 +1,17 @@
-# A carbon-market rule can make Huafeng treat most of its N₂O, but only if shortfalls count in full, gas is measured and the bill can be paid
+# A carbon-market rule could make treating most of Huafeng's N₂O the cheapest choice if the 100,000-tonne ceiling on shortfalls goes; the last few percent also need measured gas, and the threat of the bill must be credible
 
-25 December 2026, rechecked the same day by a second AI session. AI check of public information, without independent review. Nothing has been sent to any company, regulator or registry. **[S] means read only in search results.**
+25 December 2026, rechecked the same day by a second AI session and corrected on 26 December after a cold read. AI check of public information, without independent review. Nothing has been sent to any company, regulator or registry. **[S] means read only in search results.**
 
-**Treatment costs roughly 1–11 yuan per tonne of CO₂e, against a Chongqing allowance price of about 36.** But under [today's rule](CHONGQING.md) the plant is paid nothing for it.
+**Treatment costs roughly 1.6–11 yuan per tonne of CO₂e in 2026 money, against an average Chongqing allowance price of 35.86 yuan in 2025 [S].** The plant is Chongqing Huafeng (重庆华峰化工有限公司). But under [today's rule](CHONGQING.md) the plant is paid nothing for it.
 
-- **An output benchmark with shortfalls counted in full pays the full price** for each tonne down to the benchmark, if the market can absorb the plant. It cannot: an untreated plant would need about 22 years of average trade.
+- **An output benchmark with shortfalls counted in full pays the full price** for each tonne down to the benchmark. The risk is the transition: until it treats, the plant would be short by about 22 years of average trade, so the city might waive the bill.
 - **The same benchmark fails under the city's 100,000-tonne ceiling.** It could then pay at most 7.2 million yuan a year.
 - **The city's accounting rule also blocks a tight benchmark.** With catalytic treatment, its default figures cannot record less than 30 kg of N₂O per tonne of acid.
 - **A measured yearly limit in a standard or permit avoids the market problem.** It looks safer. The 2026 Code allows local emission standards where no national one exists, but does not say whether a greenhouse gas qualifies.
 
 The base case is [2025 output](HUAFENG.md) of 1.365 million tonnes (capacity times utilisation, [annual report](https://static.cninfo.com.cn/finalpage/2026-03-28/1225042070.PDF), p. 12) and 257 kg of N₂O per tonne, Huafeng's own ratio. That forms 96 Mt CO₂e a year. "Full treatment" means 99% destroyed, leaving 2.57 kg per tonne.
 
-**How much is treated now is unknown.** If two sets each treat 180,000 tonnes of acid all year, 55–87 Mt remains. If they do so together, 67–99 Mt remains. The permit shows three outlets, one reported at zero in January–September 2026, and furnaces may burn the gas of the two newest phases [S]; then about 10–46 Mt would remain, and at the low end most of what follows would matter less ([treatment record](TREATMENT.md)).
+**How much is treated now is unknown.** If two sets each treat 180,000 tonnes of acid all year, 55–87 Mt remains; if the newer is half that size, as one district figure suggests [S], 61–93. If they do so together, 67–99 Mt remains. The permit shows three outlets, one reported at zero in January–September 2026, and furnaces may burn the gas of the two newest phases [S]; then about 10–46 Mt would remain, and at the low end most of what follows would matter less ([treatment record](TREATMENT.md)).
 
 ## 1. What treatment costs
 
@@ -20,7 +20,7 @@ A year's capital charge is 10.2% (8%, 20 years) to 17.7% (12%, 10 years) of the 
 | Source | Input | Yuan per t CO₂e, 2010 money | 2026 money |
 |---|---|---:|---:|
 | Huafeng unit, **capital only** [S] | "Over" 30 million yuan; 46,200 t of N₂O a year | – | 0.24–0.42 |
-| Same, plus running cost from the next row | | 1.1–1.3 | 1.6–1.8 |
+| Huafeng unit, plus SEI's one-system running cost (two rows down) | | 1.1–1.3 | 1.6–1.8 |
 | Zhonghao unit, **capital only** ([parent's 2025 annual report](https://static.cninfo.com.cn/finalpage/2026-03-31/1225053335.PDF), construction in progress) | Budget 116.4 million yuan; 150,000 t plant; 270–300 kg formed, 95.4% destroyed | – | 1.0–2.0 |
 | One system, 150,000 t plant ([NRDC](https://www.nrdc.org/sites/default/files/2026-07/Industrial_Abating_N2O_Emissions_R_26-06-A_03_locked.pdf), p. 22, from SEI 2010) | $11.12 million; $1.39 million a year | 1.6–2.2 | 2.5–3.3 |
 | Two systems, same plant | $29.19 million; $3.49 million a year | 4.2–5.6 | 6.4–8.5 |
@@ -30,16 +30,16 @@ A year's capital charge is 10.2% (8%, 20 years) to 17.7% (12%, 10 years) of the 
 
 - **SEI is behind several rows.** The [US registry's](https://www.climateactionreserve.org/wp-content/uploads/2024/12/ENG_China_Adipic_Acid_Production_V1.0_12.6.2024.pdf) $10.6–17.25 million (p. 9) also comes from it.
 - **Higher statements exist.** NRDC reports about $5 (33.5 yuan) for nearly all Chinese industrial N₂O, our stress case. A briefing by the [Environmental Investigation Agency](https://ozone.unep.org/system/files/documents/2024-EIA-Taking%20Industrial%20Action.pdf) (p. 2) cites $1–11 for 98–99%.
-- **Per tonne of acid, the range is 78–766 yuan**, or 0.9–8.7% of the [East China price](https://pu.oilchem.net/polyurethane/adipicacid.shtml) of 8,850 yuan [S]. For all output it is 107–1,045 million yuan a year.
+- **Per tonne of acid, the range is 111–766 yuan in 2026 money**, or 1.3–8.7% of the [East China price](https://pu.oilchem.net/polyurethane/adipicacid.shtml) of 8,850 yuan [S]. For all output it is 152–1,045 million yuan a year.
 - **Huafeng's own running cost was not found.** Neither its filings nor the [ministry's catalogue](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202502/W020250212331090431952.pdf) (p. 56) give one. The company [claims](https://finance.sina.cn/2025-03-14/detail-inepqsvs4065159.d.html) a net gain of over 3 million yuan a year per set [S]. If so, no rule would be needed.
 
-**The last few percent cost more.** If a unit works 97% of the time, about 10 kg per tonne escapes. One spare shared by eight units cuts that to 3.5 kg, for 1–25 yuan per tonne of CO₂e. A spare for every unit costs 8–15 at Huafeng's capital cost alone, but 134–180 at the SEI cost, far above the allowance price.
+**The last few percent cost more.** If a unit works 97% of the time (our assumption), about 10 kg per tonne escapes. One spare shared by eight units cuts that to 3.5 kg, for 1–25 yuan per tonne of CO₂e. A spare for every unit costs 8–15 at Huafeng's capital cost alone, but 134–180 at the SEI cost, far above the allowance price.
 
 **A 2026 paper prices a new catalyst.** [Wu and others](https://doi.org/10.1038/s41467-026-75982-x) estimate that platinum on zeolite, using methane at 150 °C, would cut overall cost at Chinese adipic acid plants by 62.3% against decomposition above 400 °C. Their catalyst-only costs are $0.109 against $0.227 per kg of N₂O (about 2.8 against 5.9 yuan per t CO₂e at 7.1 yuan per dollar and 273). It is a laboratory result: simulated tail gas, runs of 168 hours. We did not see the supplement with overall costs.
 
 ## 2. The incentive under each Chongqing rule
 
-Let *F* be CO₂e formed, *x* destroyed (at most *X* = 0.99*F*), *c* the cost and *p* the allowance price per tonne, and *b* the benchmark times output. Emissions are *E = F − x*. The plant minimises *cx − p·s(x)*, where *s* is its allowance surplus. It takes *p* as given.
+Let *F* be CO₂e formed, *x* destroyed (at most *X* = 0.99*F*), *c* the cost and *p* the allowance price per tonne, and *b* the benchmark times output. Emissions are *E = F − x*. The plant minimises *cx − p·s(x)*, where *s* is its allowance surplus. It takes *p* as given. Here *c* is constant. On SEI's figures it is not: by our arithmetic on the [source ledger](SOURCES_CHECK.md), the first 90% costs about 2.7–3.7 yuan and the last 10% about 39–52 in 2026 money, around or above the allowance price. So where the table below says full treatment, a real plant might stop near 90%.
 
 | Rule | Surplus *s* | Reward for one more tonne | Full treatment is cheapest |
 |---|---|---|---|
@@ -95,7 +95,7 @@ We found no Chinese plant that has [shown 5 kg](CHINA_ADIPIC.md) over a full yea
 
 ## 4. Credits
 
-US-registry credits count only destruction above 90%, and are [not allowed](SOURCES_CHECK.md) while the city's market covers the gas. At 99% they would bring 2.7 yuan per tonne destroyed at $4.75 [S], 3.4 at $6 [S] and 7.6 at $13. The last is the price NRDC gives for a US plant (p. 9). They end when a law requires treatment, so sellers gain from delay. Huafeng says it is helping to write a national credit method ([2025 responsibility report](https://static.cninfo.com.cn/finalpage/2026-03-28/1225042090.PDF), p. 13).
+US-registry credits count only destruction above 90%, and are [not allowed](SOURCES_CHECK.md) while the city's market covers the gas. At 99% they would bring 2.7 yuan per tonne destroyed at $4.75 [S], 3.4 at $6 [S] and 7.6 at $13. The last is the price NRDC gives for a US plant (p. 9). They end when a law requires treatment, so sellers could gain from delay. Huafeng says it is helping to write a national credit method ([2025 responsibility report](https://static.cninfo.com.cn/finalpage/2026-03-28/1225042090.PDF), p. 13).
 
 ## 5. What the group's own totals suggest
 
@@ -121,15 +121,16 @@ Counting the shortfall in full, outside the ceiling, gives the incentive. Keepin
 
 | | Option 1 | Option 2 |
 |---|---|---|
-| Cost of treatment, million yuan a year | 104–1,016 | 104–1,016 |
+| Cost of treatment, million yuan a year, 2026 money | 147–1,016 | 147–1,016 |
 | Cost if nothing is treated | 3,300 | The penalty; not set |
 | Cut if nothing is treated now | 92 Mt CO₂e a year | 92 |
-| Cut if the two sets run fully | 51–83, or 64–95 if they share one plant | Same |
+| Cut if the two sets run fully | 51–83, or 64–95 if they share one plant (57–89 if the newer set is half size [S]) | Same |
+| Cut if furnaces also take the gas of phases V and VI [S] | about 6–42 | Same |
 | Strongest objection | The bill is so large that the city may waive it, and the national market may replace the rule by 2027 | Nothing rewards cuts below the limit, and a weak penalty makes it cheaper to pay |
 
-**Why 10 kg:** it is close to what units without spares can reach, about 10.2 kg, so it avoids the costliest step. The cuts are model results at full compliance, not forecasts.
+**Why 10 kg:** it is just below the 10.2 kg that units running 97% of the time at 99% would leave, so it needs slightly better running or some spare capacity, and a unit at 95% cannot meet it. Among the credited lines only Haoyuan may have shown such a rate (about 3 kg, estimated over 156 days); a first limit of 20–30 kg would be easier to meet. The cuts are model results at full compliance, not forecasts.
 
-**Dropping only the 100,000-tonne ceiling is not enough.** The 20% limit would still cut the reward to 7.2 yuan.
+**Dropping only the 100,000-tonne ceiling may be enough, but leaves little margin.** The 20% limit would still cut the reward to 7.2 yuan. That covers our lower and middle cost estimates, not EPA's or most of the two-system range. We have not compared a subsidy, an emission fee or a mandatory technology rule: a subsidy covers cost without a market, and a technology rule needs running hours to be checked.
 
 **Strongest counter-argument to this note.** If treatment costs under 9% of the acid's price, or even earns money, price may not be the obstacle. Lead time, maintenance or loose supervision could be. Then a dated legal duty would do more than any market rule.
 
@@ -144,6 +145,7 @@ Counting the shortfall in full, outside the ceiling, gives the incentive. Keepin
 - **Added by the session's lead, 25 December 2026, without a second check:** Articles 82, 153 and 181 of the Ecological Environment Code, read in the ministry's copy.
 - **Read at the source:** EPA's cost pages, NRDC's appendix, the registry's cost page, the 2025 plan, the guideline's N₂O section, the ministry's 2026 market report, the national regulation and formula, and Huafeng's reports at the cited pages.
 - **Read only in search results:** everything marked [S], including Huafeng's 30 million yuan, SEI's paper and the acid and national prices. **The UN project documents were not read:** the site returned a bot check, which we did not try to bypass.
+- **A cold read on 26 December.** An AI in the role of an economist who has designed trading rules found the algebra right and the title's "only if" contradicted by the page's own script: with the 20% limit kept and only the ceiling dropped, the script has the plant destroy 96.8% when treatment costs less than about 7 yuan a tonne. It also found the cost range mixing 2010 money at its low end with 2026 money at its high end (now 1.6–11), a single constant cost where the source's last 10% costs far more, and a 10 kg limit described as reachable without spares when the same assumptions leave 10.2 kg. The lead checked each against `routes.py` and the source ledger. These corrections were not checked again.
 - **Calculated:** [`routes.py`](routes.py) (`python3 -I routes.py`), at 6.7081 yuan per dollar [S] and a warming value of 273. Credits and the national market use 265. The city uses 265 and a 300 kg default. The first makes city amounts here about 3% high, the second up to 17% low.
 - **Conflict:** 46,200 tonnes is confirmed for one 180,000-tonne plant. The group says two sets are built, and it is unclear whether they share that plant.
 - **Unknown:** Huafeng's verified N₂O, running cost and treated share; Chongqing's exact 2025 trade; whether the full city rules contain a fine; and how prices would react.
