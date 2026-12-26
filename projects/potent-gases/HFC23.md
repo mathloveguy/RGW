@@ -93,7 +93,7 @@ The draft also used the design destruction rate (6.2.1). The final text added a 
 
 ## The 2027 opening is for governments
 
-[Decision XXXVIII/3](https://ozone.unep.org/system/files/documents/MOP-38-9-Add-1E.pdf) encourages parties to share nationally acknowledged data from observations, and related analysis, by 1 March 2027. It asks the science panel for an update at the 49th working group; we found no date. Sharing is voluntary, and we found no route for public submissions.
+[Decision XXXVIII/3](https://ozone.unep.org/system/files/documents/MOP-38-9-Add-1E.pdf) encourages parties to share nationally acknowledged data from observations, and related analysis, by 1 March 2027. It asks the science panel for an update at the 49th working group, which meets in Bangkok from 29 June to 2 July 2027 ([secretariat page](https://ozone.unep.org/meetings/49th-meeting-open-ended-working-group-parties)). Sharing is voluntary, and we found no route for public submissions.
 
 ## Is this worth doing?
 
