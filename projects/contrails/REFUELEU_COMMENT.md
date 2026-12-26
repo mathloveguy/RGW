@@ -1,6 +1,6 @@
 # Unsent draft: feedback on initiative 19073 (targeted revision of ReFuelEU Aviation), closes 25 January 2027. Not submitted; the owner decides.
 
-**Before submitting:** the two sentences about Commission guidance come from search results only (the hosts were not reachable). Check them in the [Article 10 supplier guidance](https://transport.ec.europa.eu/document/download/24d405c0-0db0-47ac-9f64-18cfa210df8a_en?filename=Guidance_document_Reporting_of_aviation_fuel_suppliers_under_Article_10_RFEUA.pdf) and the [non-CO2 data collection guidance](https://climate.ec.europa.eu/document/download/6aec6267-74ff-435a-87c7-92062db7ccb8_en?filename=policy_ets_aviation_gd_mrv_non_co2_mrv_data_collection_guidance_en.pdf), and use the latest versions.
+**Before submitting:** the two sentences about Commission guidance (voluntary H/C reporting; NEATS use of airport values in 2025 and 2026) come from search results only, because the hosts were not reachable; a second attempt on 26 December through EASA, Council and EUROCONTROL documents did not find them either. The 13.79% default was read in EUROCONTROL's public PyNeats documentation, not in the guidance. Check all three in the [Article 10 supplier guidance](https://transport.ec.europa.eu/document/download/24d405c0-0db0-47ac-9f64-18cfa210df8a_en?filename=Guidance_document_Reporting_of_aviation_fuel_suppliers_under_Article_10_RFEUA.pdf) and the [non-CO2 data collection guidance](https://climate.ec.europa.eu/document/download/6aec6267-74ff-435a-87c7-92062db7ccb8_en?filename=policy_ets_aviation_gd_mrv_non_co2_mrv_data_collection_guidance_en.pdf), and use the latest versions.
 
 ---
 
@@ -12,7 +12,7 @@ Why:
 
 - Implementing Regulation (EU) 2024/2493 (Annex IIIa, Section 1) defines the "flight fuel properties" for non-CO2 monitoring as the hydrogen-to-carbon (H/C) ratio, aromatic content and net calorific value of the fuel on board.
 - Article 10 makes suppliers report aromatics, naphthalenes, sulphur and energy content, but not hydrogen content or H/C.
-- As I understand the Commission's Article 10 guidance, suppliers may report H/C voluntarily. As I understand its non-CO2 monitoring guidance, for 2025 and 2026 NEATS uses airport values from supplier reports when enough are available, and otherwise a default of 13.79% hydrogen.
+- As I understand the Commission's Article 10 guidance, suppliers may report H/C voluntarily. As I understand its non-CO2 monitoring guidance, for 2025 and 2026 NEATS uses airport values from supplier reports when enough are available. EUROCONTROL's public PyNeats documentation gives a default of 13.79% hydrogen when neither hydrogen content nor H/C is provided.
 - EASA's background note of January 2026 says hydrogen content is not currently measured or reported in commercial aviation fuel specifications.
 - EUROCONTROL's public PyNeats code (commit f7502fe) uses hydrogen content, or H/C, in its soot estimate. It stores aromatics but does not use them.
 
