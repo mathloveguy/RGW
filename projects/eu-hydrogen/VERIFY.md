@@ -2,6 +2,8 @@
 
 25 December 2026. A second AI check of [README.md](README.md) and [COMMENT.md](COMMENT.md), without independent review. Nothing has been sent.
 
+**Superseded in part on 26 December 2026.** This check covered the first version of the comment. A later specialist-style AI read found that version's main request wrong (a minimum carbon price does not keep cheap gas out) and the sentence below that the flow condition "could almost never be met" false for zones whose prices are often equal. The comment was rewritten; see the [note](README.md#how-it-was-checked). The character count below refers to the first version.
+
 **The comparison between current and draft law survives. Three things would have embarrassed a signatory and are now corrected:**
 
 1. **The Texas prices were real-time, not day-ahead.** The legal test uses day-ahead prices. The share of hours at or below €20 falls from 32% to about 25%.

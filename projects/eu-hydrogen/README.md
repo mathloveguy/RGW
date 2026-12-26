@@ -1,4 +1,4 @@
-# The EU's low-price test for renewable hydrogen is sound in principle where carbon is priced, and weak where it is not
+# The EU's low-price test for renewable hydrogen is sound where gas is dear, and weak where gas is cheap, whatever the carbon price
 
 25 December 2026. An AI check without independent review. Nothing has been sent. Figures are model arithmetic, not forecasts. **[S]** marks what was read only in search results.
 
@@ -6,7 +6,7 @@ The Commission has two drafts open until 1 February 2027: [19592](https://ec.eur
 
 **The main findings:**
 
-1. **Outside the EU, the new price rule could count power from gas plants as renewable and zero-emission.** With no carbon price the limit appears to be €20/MWh, about the fuel cost of an efficient US gas plant. The draft does not state this case expressly.
+1. **Outside the EU, the new price rule could count power from gas plants as renewable and zero-emission.** The formula adds 0.36 times the carbon price, which is what an efficient gas plant pays in carbon per MWh. So the carbon price cancels for gas, and the rule screens gas out only where its fuel costs more than €20 per MWh of power. That holds in the EU and fails where gas is cheap, with or without a carbon price. With no carbon price the limit appears to be €20/MWh, about the fuel cost of an efficient US gas plant. The draft does not state this case expressly.
 2. **Inside the EU, the formula points the right way.** The price limit is far below the typical fuel and carbon cost of lignite, coal and gas plants. German data still show some added emissions in such hours.
 3. **The larger emissions question is the longer transition**, not the price rule. Others have already made that point.
 4. **The two drafts do not fit together.** One relies on an act that the other repeals.
@@ -32,9 +32,9 @@ Unchanged: the 90% renewable and 18 g/MJ zone rules, and the avoided-curtailment
 
 ## Does a low price identify carbon-free supply?
 
-**With a carbon price, yes in principle.** A plant with other running costs *f* and emissions *e* costs *f* + *e*P at allowance price P. The limit is 20 + 0.36P. Lignite (*e* = 1.1) falls under the limit only if P is below (20 − *f*)/(1.1 − 0.36), about €11 at an assumed *f* of €12. At €73.43 the limit is €46, against €93–102 for lignite, coal and gas. A higher allowance price widens the gap for coal and lignite and leaves it almost unchanged for gas. This is the right direction.
+**For coal and lignite a carbon price makes it work; for gas only the gas price matters.** A plant with other running costs *f* and emissions *e* costs *f* + *e*P at allowance price P. The limit is 20 + 0.36P. Lignite (*e* = 1.1) falls under the limit only if P is below (20 − *f*)/(1.1 − 0.36), about €11 at an assumed *f* of €12. At €73.43 the limit is €46, against €93–102 for lignite, coal and gas. A higher allowance price widens the gap for coal and lignite and leaves it almost unchanged for gas, because a 56%-efficient gas plant emits 0.2016/0.56 = 0.36 t per MWh, the formula's own factor. So a minimum carbon price, which our first draft comment asked for, would not keep cheap gas out (found by a specialist-style AI read on 26 December; the comment was rewritten).
 
-**Without one, no.** A 56%-efficient gas plant costs €20 when gas costs €11.2/MWh. US gas averaged $3.53 per million Btu in 2025, or €20–22 per MWh of power. West Texas gas was much cheaper [S].
+**Where gas is cheap, no.** A 56%-efficient gas plant costs €20, before carbon, when gas costs €11.2/MWh. US gas averaged $3.53 per million Btu in 2025, or €20–22 per MWh of power. West Texas gas was much cheaper [S].
 
 | 2025 hours | At or below zero | Current limit | Draft limit |
 |---|---:|---:|---:|
@@ -64,7 +64,7 @@ The 813 figure describes the *mix* of fossil plants that respond. It is an upper
 - **The EU passes as a block at 60.3 g in 2024**, although 13 Member States were at or above 61. Any one year below 61 counts for five more. The 60.3 follows the new draft's method; the act that Article 4(2a) cites gives no EU value. The effect is narrow: contracts, new plants, matching and location still apply. Only the ban on subsidised plants goes, and electrolysers started before 2030 are exempt from it anyway.
 - **Broken reference.** Article 4(2a) uses the Annex of Regulation 2023/1185. Article 3 of draft 19515 repeals it, with no clause redirecting references. This is easily fixed.
 - **Undefined terms.** Day-ahead prices have been set every 15 minutes since October 2025, but the rule needs one price per hour. The allowance price has no source or date. "Applicable carbon price" has no definition.
-- **"Direction of the flow"** in Article 7(1)(ba). Power normally flows towards higher prices, so a physical reading could almost never be met.
+- **"Direction of the flow"** in Article 7(1)(ba). The draft says prices must be "equal or decreased" along the flow. Power normally flows towards higher prices, so on a physical reading only hours of equal prices would pass. Those are common between some zones: Spain and Portugal had equal prices in 89% of hours in 2025, Germany and the Netherlands in 13% (Ember's hourly file, counted by an AI session). An earlier version said the condition "could almost never be met", which was wrong.
 - **Nuclear gets an easier "new plant" test than renewables** (19515, point 6). Life extension costing over 10% of a new plant counts as the start of operation; renewables need over 30%. Extensions cost about $500–1,100 per kW [S]. At an assumed $8,000 per kW for new plants, many pass at 10% and none at 30%. The counter-argument is strong: without the extension the reactor would close.
 - **Hours need not coincide** (19515, point 7(c)). Power counts as zero-emission if annual full-load hours do not exceed the hours in which renewables or nuclear set the price *last year*. The electrolyser may run at other times. This flaw already exists.
 
@@ -98,6 +98,7 @@ Elsewhere, EDF Europe published a study against relaxing the rules, and Hydrogen
 
 ## How it was checked
 
+- **Specialist-style AI read, 26 December 2026** (not an expert review). It confirmed the reading of the draft and found the comment's main request wrong: the carbon terms cancel for gas, so a minimum carbon price would not help. It added two arguments from the Directive itself (Article 27(6): grid power must be "produced exclusively from renewable sources"; a directly connected plant must come into operation "after, or at the same time as" the electrolyser) and recital 11 of the current act. The session lead re-read those three passages on EUR-Lex and rewrote the [comment](COMMENT.md). The legal arguments are an AI's reading and need a lawyer's opinion. The rewritten comment has not yet had a second check.
 - **Second AI check, 25 December 2026** ([VERIFY.md](VERIFY.md)). The Texas prices had been called day-ahead but were real-time: 32% of hours became about 25%. The first finding now says "could" and gives the other readings. The flow-direction point, the novelty claim, the title and the self-limiting objection were corrected. The legal comparison held.
 - **Read in full:** draft 19592; the articles of draft 19515; [Regulation 2023/1184](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1184) as published; Article 6 also in the [consolidated text](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02023R1184-20240610), where the 2024 amendment changed only the fuel's name.
 - **Read in part:** the 19515 annex (points 1–12, electricity section, Table 5) and the two methods it replaces.
