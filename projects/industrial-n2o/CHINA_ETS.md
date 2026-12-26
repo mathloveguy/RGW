@@ -76,7 +76,7 @@ So today we found no national instrument that gives adipic acid plants a lasting
 
 - Policy text is not implementation. This says nothing about how much N₂O plants release or cut.
 - The data forms have no text layer. We read the 2026 section pages as images. For earlier years we did not open an official copy of the 2020 or 2021 forms, so the 2021 start of the nitric acid N₂O line rests on the commentary and training deck above. We did not check the 2017 or 2018 forms.
-- We did not open the carbon market management platform, the CCER registry's own method list, the national standard GB/T 32151.10, or the March 2025 work plan itself. A copy of the plan refused access.
+- We did not open the carbon market management platform, the CCER registry's own method list or the national standard GB/T 32151.10. The March 2025 work plan was read in a saved copy on 26 December 2026.
 - "Not found" means not found by our searches on 24 December 2026.
 
 ## What to watch
@@ -88,7 +88,7 @@ So today we found no national instrument that gives adipic acid plants a lasting
 | No date announced | Draft CCER method for N₂O, and revised measures | Whether credits can run, and what happens on entry to the market |
 | 1 May 2027 | [N₂O technical guideline](CHINA_COVERAGE.md) takes effect | A recommended guideline, not allowance coverage |
 
-**A comment is ready** for the day a chemicals draft is opened for consultation ([unsent draft](outreach/COMMENT_NATIONAL.md)).
+**A comment is ready** for the day a chemicals draft is opened for consultation, probably in two rounds, coverage first ([unsent draft](outreach/COMMENT_NATIONAL.md)). Its request for an adipic acid line in the 2027 data forms need not wait, but has no note of its own yet.
 
 **Question for the environment ministry:** Will chemical-sector allowances include process N₂O from adipic and nitric acid? If not, will a voluntary method be issued, and may registered projects continue if the gas is added later?
 
