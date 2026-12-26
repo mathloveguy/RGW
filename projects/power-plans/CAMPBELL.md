@@ -6,7 +6,7 @@
 
 ## Dates change the answer
 
-[DOE Order 202-26-51, pp. 1, 4 and 12–13](https://www.energy.gov/documents/doe-order-no-202-26-51#page=4) describes a planned May 31, 2025 shutdown and successive orders keeping the plant available. Paragraphs A–D address economic dispatch, daily reporting and availability information. Paragraph G explicitly excludes treating Campbell as a capacity resource. This order runs November 15, 2026 through February 12, 2027. The measurements below end **before** this order. They test historical claims only. The [November 2025 order in force during January](https://www.energy.gov/sites/default/files/2025-11/Order%20No%20202-25-9.pdf#page=8) had its own terms.
+[DOE Order 202-26-51, pp. 1, 4 and 12–13](https://www.energy.gov/documents/doe-order-no-202-26-51#page=4) describes a planned May 31, 2025 shutdown and successive orders keeping the plant available. On 11 September 2026 the D.C. Circuit [vacated the first of these orders](MICHIGAN_V_DOE.md). Paragraphs A–D address economic dispatch, daily reporting and availability information. Paragraph G explicitly excludes treating Campbell as a capacity resource. This order runs November 15, 2026 through February 12, 2027. The measurements below end **before** this order. They test historical claims only. The [November 2025 order in force during January](https://www.energy.gov/sites/default/files/2025-11/Order%20No%20202-25-9.pdf#page=8) had its own terms.
 
 | Inclusive dates | Hours with positive gross generation | EPA gross MWh | EIA net MWh | Direct metric t CO₂ |
 |---|---:|---:|---:|---:|

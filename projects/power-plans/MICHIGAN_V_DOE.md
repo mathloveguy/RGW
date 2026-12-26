@@ -1,10 +1,10 @@
-# Seven of nine current plant orders appear to rest on the kind of basis the court rejected
+# Seven of nine current section 202(c) orders lean on supply concerns like those the court rejected, but all add new findings
 
-24 December 2026. AI reading of a court opinion and nine orders, without legal or independent review. Not legal advice.
+24 December 2026. AI reading of a court opinion and nine orders, without legal or independent review. Not legal advice. A second AI session checked parts of it, but not every table entry against its cited page. A cold read on 26 December, by an AI in the role of an energy litigator without the opinion or orders at hand, led to corrections that were not checked again.
 
-**In September 2026 a federal appeals court held that the Department of Energy may use its emergency power only for a grid risk that needs immediate federal action because states, utilities and grid operators have not dealt with it and will not in time.** We compared the nine current orders with that test. Seven rely substantially on grounds resembling those rejected (opinion pages 37–39); the Craig order also cites 2026 emergency alerts (order page 4). One, Cumberland, appears to differ. One, Eddystone, we cannot tell from the text. All nine now state the court's test as a finding. Whether that is enough is for the courts.
+**In September 2026 the D.C. Circuit vacated the first Campbell order. It held that a section 202(c) emergency is a reliability risk that calls for an immediate response by the Department of Energy in particular, and that the Department must find that the state has not acted and will not act in time (27, 36).** We compared the nine current orders with that test. Seven rely substantially on grounds resembling those rejected (opinion pages 37–39); the Craig order also cites 2026 emergency alerts (order page 4). One, Cumberland, appears to differ. One, Eddystone, we cannot tell from the text. All nine now also find that states and regional bodies have not acted and will not act in time, a finding the court required as to states. The Department can be expected to argue that this cures the defect; no court has yet ruled on it.
 
-**The Craig order also leaves out a relevant fact.** It cites the grid operator's top-level alert of 20 July 2026 as evidence of need. Public data show Craig 1 itself stopped that afternoon, about 40 minutes before the first alert, and did not run again through September.
+**The Craig order does not mention an outage.** It cites the grid operator's top-level alert of 20 July 2026 as evidence of need. EPA hourly data indicate that Craig 1 stopped about 40 minutes before the first alert that day and did not run again through September; that this was the unit the grid operator reported as tripped is our inference. The court did not decide whether a unit's condition matters.
 
 ## What the court held
 
@@ -47,17 +47,18 @@ Campbell, Eddystone and Stanton were issued before rehearing was denied and say 
 - **What is new in them.** Each finds that states and regional bodies "have not and will not" act in time, or similar words. The main support is that the retirement was approved or required by law, and that state planning is "not nimbly adjusted" (Campbell 9, Stanton 6, Centralia 8, Schahfer and Culley 13, Craig 8, Sherburne County 12–13). The Campbell, Schahfer, Culley and Sherburne County orders add that new plants take years (9, 4, 4 and 3–4). The opinion treats an approved retirement with replacement supply as planning at work (20–22, 32–33). All but Centralia also cite actual alerts or emergency requests from 2026. A court could weigh these differently than we do.
 - **Appears to differ (Cumberland).** The operator asked, gave a number and a season, named a permit that blocks one unit, and described what it had tried. The opinion notes that past orders came at local request (36) and quotes a rule that lists regulatory limits on a plant among possible causes (34–35). The order still leans on a planning shortfall and repeats the general wording above, so this is not a finding that it would pass.
 - **Cannot tell (Eddystone).** Much of the text is long-term. But the grid operator supported keeping the units, asked for other emergency orders during 2026, and faces some risk this winter. The order does not say PJM requested this renewal. The Craig order also cites its grid operator's requests for emergency orders, in July and August 2026 (4). We still place Craig with the rejected kind because its order reports no operator support for keeping Craig 1, while the Eddystone order reports PJM's support for the first Eddystone order (6). This is a close call.
+- **Also arguable (Stanton).** The order cites two one-week emergency orders that the utility itself requested in the winter 2026 cold (3–4), a fact we weigh for Cumberland, Craig and Eddystone. We still place Stanton with the rejected kind because its order reports a normal winter rating and reserves above 30% against a 15% reference level (6); we did not record whether the utility asked for this renewal.
 
 ## What the orders say about units that did not run
 
-Our [table of hours run](FEDERAL_ORDERS.md) covers each order period through September 2026.
+Our [table of hours run](FEDERAL_ORDERS.md) covers each order period through September 2026. Several units did run when demand was highest: of the top 100 demand hours in their order periods, Campbell 3 ran in 100, Stanton 1 in 91 and Campbell 1 in 90, and Schahfer 17 ran in all of the top 100 winter hours ([data](federal_orders.csv)). The table below covers only units with long idle periods.
 
 | Unit | Our data | What its current order says |
 |---|---|---|
 | Campbell 2 | No output January–March 2026. Last ran December 2025 | Nothing about this unit. It gives whole-plant output and calls the plant "vital" (4) |
 | Centralia 2 | Ran 49 hours, none after 19 December 2025 | Cites average monthly output in 2025, nearly all before the first order (4). It does not say the unit has been idle since |
 | Schahfer 18 | Never ran | Says it is in a forced outage and Unit 17 in a planned maintenance outage (5). Gives output for Unit 17 only, then says both units "have provided vital generation capacity" (5) |
-| Craig 1 | No output January–March. Ran 28 days in April and July | Cites nine-month output of 77,260 MWh (4). It mentions no outage |
+| Craig 1 | No output January–March, although its operator reported it available by 20 January. Ran 28 days in April and July | Cites nine-month output of 77,260 MWh (4). It mentions no outage |
 
 **The 20 July alert at Craig.** The grid operator, SPP, committed Craig 1 on 17 July to cover the coming peak. [Its own timeline](https://www.energy.gov/documents/motion-intervene-and-request-rehearing-and-stay-public-interest-organizations-exhibits-13#page=253) says a unit of about 427 MW capacity tripped at 15:53 Central time on 20 July, before the first alert at 16:35. It does not name the unit. [EPA hourly data](https://api.epa.gov/easey/bulk-files/emissions/hourly/quarter/emissions-hourly-2026-q3.csv) show Craig 1 stopping at about 15:54 Central, and 427 MW is its net capacity. [Colorado](https://www.energy.gov/documents/202-26-49-co-request-rehearing-motion-intervene-and-stay-request#page=56) told the Department the unit had a forced outage in July and was out all of August. The match is our inference, though [groups opposing the order](https://www.energy.gov/documents/2026-202-49-pios-request-rehearing-and-motion-intervene#page=58) say the same. Heat, peak demand and falling solar output also contributed, [SPP says](https://spp.org/documents/77689/summer%202026%20operating%20conditions%20in%20spp%20west%20baa%20report.pdf#page=13). SPP's choice to call on the unit is evidence that it wanted the capacity. The trip is evidence about whether the capacity was dependable.
 
@@ -84,11 +85,11 @@ Our [table of hours run](FEDERAL_ORDERS.md) covers each order period through Sep
 | Centralia | Ninth Circuit 26-1252, 26-1261, 26-3781 | In 26-1252 and 26-1261 Washington filed an [unopposed motion](https://www.courtlistener.com/docket/73148941/27/state-of-washington-v-united-states-department-of-energy-et-al/) on 7 October to pause the appeals until a Supreme Court petition in the Campbell case is filed and decided, or the time to file one runs out. An order of 20 October granted it in part, cancelled the briefing schedule and stayed the appeals until 5 January 2027 ([public docket copy](https://www.courtlistener.com/docket/73148941/state-of-washington-v-united-states-department-of-energy-et-al/), updated 27 October). The copy for 26-3781 shows nothing after 16 June. This is a different court from the one that decided Campbell | Docket copy for 26-1252; State Power Project and a [case database](https://www.climatecasechart.com/collections/washington-v-u-s-department-of-energy_a5c9) list 26-1252 and 26-1261 |
 | Cumberland, Sherburne County | None found | Orders issued in December | None |
 
-We found no petition over any of the nine current orders. A request to the Department must come first.
+We found no petition over any of the nine current orders. A request to the Department must come first, within 30 days of the order. For the four orders of 18 December the 30th day is Sunday, 17 January 2027, so Friday, 15 January is the safe date ([orders note](FEDERAL_ORDERS.md)).
 
 ## Limits
 
-- The sorting is a judgment about resemblance. It does not predict a ruling, and a lawyer could sort some orders differently, Eddystone and Craig most of all.
+- The sorting is a judgment about resemblance. It does not predict a ruling, and a lawyer could sort some orders differently, Eddystone, Craig and Stanton most of all.
 - We read the orders, not the documents they cite, except SPP's summer report. We did not test their statements about NERC or the grid operators.
 - The ruling vacated only the first Campbell order. We do not say what it means for orders now in force.
 - EPA hours are in local standard time. We placed Craig 1's stop at 0.9 of its last operating hour, which assumes it ran from the start of that hour.
@@ -96,7 +97,7 @@ We found no petition over any of the nine current orders. A request to the Depar
 
 **Next:** when the Campbell order ends on 12 February, compare any renewal with this table. The mandate issued on 11 December. In the first four Eddystone cases the petitioners have asked to file their motion by 11 January 2027. In the Schahfer, Culley and Craig cases a clerk's order of 9 December sets 8 January 2027 for motions to govern. Read those motions when they are public.
 
-## Independent check, 24 December 2026
+## Second AI check, 24 December 2026
 
 A second AI session compared this note with the court opinion and the orders; it corrected statements about which orders call blackouts "probable", which run past 90 days from issue and what support they give, added missing facts on Craig, Schahfer and the last-resort holding, and narrowed two conclusions. It confirmed with EPA's API that Craig 1's last operating hour through 30 September was hour 13 (standard time) on 20 July; SPP's timeline slide names no time zone, but SPP's [summer report](https://spp.org/documents/77689/summer%202026%20operating%20conditions%20in%20spp%20west%20baa%20report.pdf#page=11) (page 11) gives that evening in Central time. It did not check whether the mandate issued, the pending-case table, Craig's April hours or every table entry against every cited page, and this is not legal or expert review.
 
