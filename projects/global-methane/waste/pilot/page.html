@@ -1,0 +1,431 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'">
+<title>Methane Bid · Recovery economics</title>
+<style>
+:root{--ink:#132124;--accent:#006e59;--hair:#cfd9da;--deep:#073d3a}
+*{box-sizing:border-box}body{margin:0;background:#f3f6f8;color:var(--ink);font:15px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+header{background:white;border-bottom:1px solid #9facb0}
+nav,.wrap{width:min(1420px,96%);margin:auto}nav,.brand,.actions,.row,button,.state{display:flex;align-items:center}nav,.row{justify-content:space-between}nav{padding:12px 0;gap:10px}.brand{gap:9px;font-size:28px;letter-spacing:-1px;font-weight:850;color:#111}.brand svg{width:48px;color:#00836a}
+.actions{gap:12px}.state{font-size:14px;gap:9px;margin-right:12px}.state:before{content:'';height:10px;width:10px;background:#1d9e52;border-radius:50%}
+button,input,select{font:inherit;color:inherit;background:white;border:1px solid #859298;border-radius:5px;padding:9px 13px}
+button{font-weight:600;gap:9px;border-color:#4a5a63;cursor:pointer}button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9}button:hover{background:#f2f6f6}
+.primary{border-color:var(--accent);background:var(--accent);color:white}.primary:hover{background:#005848}button:disabled{opacity:.45;cursor:default}
+input,select{width:100%;min-width:0;height:41px;padding:7px 10px;font-weight:400;margin-top:5px;font-variant-numeric:tabular-nums}
+:focus-visible{outline:3px solid #16a085;outline-offset:2px}
+h1{letter-spacing:-1.4px;color:var(--deep);font-size:clamp(32px,3.1vw,45px);margin:21px 0 1px;line-height:1.2}
+h2{margin:0;letter-spacing:-.55px;font-size:23px}.sub{margin:6px 0 21px;font-size:17px}
+main{display:grid;grid-template-columns:clamp(265px,23vw,324px) minmax(0,1fr);gap:14px}
+aside,section{background:white;border:1px solid #849399;border-radius:5px;padding:20px 22px;min-width:0}
+label{display:block;font-weight:630;margin:13px 0}.link,summary{color:var(--accent);font-weight:630;cursor:pointer}.link{padding:2px 0;border:none;text-decoration:underline;text-underline-offset:3px}.link:hover,summary:hover{color:var(--deep)}
+.ratings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:end}.ratings label{font-size:14px}summary{font-size:15px}details{margin-top:14px;border-top:1px solid var(--hair);padding-top:13px}
+.note,small{display:block;font-size:13px;color:#465964;line-height:1.52}small{margin:7px 0}
+.stats{display:grid;grid-template-columns:1fr 1.12fr 1fr;gap:12px;border-bottom:1px solid #a7b7b9;padding:0 2px 17px;margin-bottom:14px}
+.stats b{font-size:clamp(14px,1.4vw,19px);display:block}.stats strong{display:block;font-size:clamp(24px,2.9vw,44px);margin:3px 0 0;letter-spacing:-1px;overflow-wrap:anywhere;line-height:1.25;color:var(--accent)}.stats span{font-size:13px;color:#52616a}
+#chart{display:block;width:100%;height:clamp(205px,20vw,300px);margin-top:9px}
+.legend{display:flex;justify-content:center;gap:20px;font-size:14px;flex-wrap:wrap;margin:2px 0 17px}.legend i{width:23px;height:3px;display:inline-block;margin:0 7px 4px 0}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:7px 13px;border-bottom:1px solid #c0c9cc}td:first-child,th:first-child{text-align:left}
+th{background:#eaf0f2;font-weight:650}tr:last-child td{background:#dbf6ef;font-weight:650;color:#164b46}
+#caption{margin:11px 0 0}#status{padding:15px;background:#fff4e6;color:#804000;border:1px solid #f1c78e;border-radius:5px;overflow-wrap:anywhere}
+[hidden]{display:none!important}footer{padding:4px 2px 30px;max-width:1060px}pre{white-space:pre-wrap;font-size:13px}
+@media(max-width:920px){aside,section{padding:16px}.state{display:none}.legend{gap:10px}main{grid-template-columns:230px minmax(0,1fr)}}
+@media(max-width:760px){.wrap,nav{width:94%}nav{flex-wrap:wrap}.brand{font-size:22px}.brand svg{width:34px}.actions{gap:7px}button{padding:8px;font-size:14px}main{grid-template-columns:1fr}.fields{display:grid;grid-template-columns:1fr 1fr;gap:10px}.fields label{margin:0;min-width:0}aside>.row{margin-bottom:12px}.link{margin-top:7px}#chart{height:225px}.stats{gap:5px}.stats strong{font-size:clamp(17px,4.6vw,28px);letter-spacing:-.6px}.stats b{font-size:13px}.stats span{font-size:11px}th,td{padding:8px 6px;font-size:13px}.legend{gap:8px;font-size:11px}.legend i{width:10px;margin-right:4px}.sub{font-size:15px}h2{font-size:21px}}
+@media(max-width:480px){.brand{width:100%}.actions{width:100%}.actions button{justify-content:center;flex:1}aside,section{padding:13px}label{font-size:14px}input,select{font-size:16px}.fields{align-items:end}.fields select{padding-left:5px;padding-right:0;font-size:14px}.stats b{min-height:36px}}
+.check{font:inherit;font-size:13px;color:#455960;cursor:pointer;margin:0}.check input{width:auto;height:auto;margin:0 3px;accent-color:#006e59}#ports p{margin:7px 0}
+@media print{.actions,button,.link{display:none}main{display:block}aside,section{break-inside:avoid}.fields{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5px}.fields label{margin:2px}#chart{height:180px}}
+.notice{background:#edf6f3;color:#124f43;border-left:4px solid var(--accent);padding:11px 14px;font-size:14px;margin:13px 0}.hold{background:#fff3e5;border-color:#a85419;color:#763a11}
+.legend{font-size:13px;gap:16px;margin-bottom:11px}
+.stats{grid-template-columns:1fr 1fr 1fr}.stats strong{font-size:clamp(21px,2.65vw,39px)}
+#chart{height:clamp(205px,18vw,270px)}
+.tabbar{display:flex;gap:24px;border-bottom:1px solid #abb9bc;margin:0 0 20px}
+.tabbar button{padding:11px 2px;color:#435359;background:none;border:none;border-radius:0;border-bottom:3px solid transparent}
+.tabbar button[aria-pressed=true]{color:#006451;border-color:var(--accent)}
+.tabbar button:hover{text-decoration:underline}
+th,td{padding:7px 9px}th{font-size:14px}tr:last-child td{background:inherit;color:inherit;font-weight:inherit}
+tr.selected td{background:#dbf6ef;color:var(--deep);font-weight:bold}
+.scroll{overflow-x:auto}#lookup table{white-space:nowrap}#lookup input{max-width:240px}
+#lookup .fields{display:flex;flex-wrap:wrap;gap:18px}
+#lookup .fields label{flex:1;min-width:135px}#lookup tr:hover{background:#e7f5f1}
+details p,details ol{font-size:14px;line-height:1.5}
+#results h2{font-size:21px}
+@media(max-width:760px){th,td{font-size:12px;padding:6px 3px}.stats strong{font-size:clamp(15px,4vw,24px)}.tabbar{gap:14px}.legend{gap:8px;font-size:11px}.stats b{min-height:36px}#lookup .fields{gap:7px}.sub{margin-bottom:6px}#lookup input{font-size:15px}.stats{padding:0 0 12px}.notice{font-size:13px}}
+@media print{.tabbar,#reset{display:none}.wrap,nav{width:100%}body{background:white}section{break-inside:auto}}
+.outlet-controls{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.outlet-controls label{margin:0}.outlet-controls button{align-self:end;margin-bottom:2px}#pairs button{font-size:inherit;font-weight:500;text-align:left}
+#lookup .fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(136px,1fr));align-items:end;gap:10px}#lookup th{font-size:13px}
+#quote{background:#f4f7fa;padding:14px}#quote p{margin:6px 0 0}
+@media(max-width:760px){.outlet-controls{gap:9px;margin:8px 0}#lookup .fields{grid-template-columns:1fr 1fr}#lookup .fields label{min-width:0;margin:4px 0}}
+.wellBar{justify-content:flex-start;gap:20px;flex-wrap:wrap}.wellBar input{max-width:190px}.wellBar label{margin:6px 0}.tabbar{flex-wrap:wrap}
+@media(max-width:760px){.wellBar,.tabbar{gap:6px 12px}.wellBar input{max-width:136px}.tabbar button{font-size:13px}}
+.wellBar label{display:grid}
+@media(max-width:495px){.tabbar{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.tabbar button{justify-content:center}.wellBar label{flex:1 1 120px}.wellBar input{max-width:100%;width:100%}.wellBar .link{margin-top:0}#lookup td,#lookup th{padding-right:10px}}
+</style>
+<header><nav><div class="brand"><svg viewBox="0 0 57 41" aria-hidden="true"><path d="M3 24H18L25 3L34 38L40 21H54" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="4.5"/></svg>Methane Bid</div><div class="actions"><span class="state">Local calculation</span>
+<button id="import"><svg viewBox="0 0 24 24"><path d="M12 16V3m-6 6 6-6 6 6M3 15v6h18v-6"/></svg>Import CSV</button>
+<button class="primary" id="export"><svg viewBox="0 0 24 24"><path d="M12 3v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg>Export results</button></div></nav></header>
+<div class="wrap"><h1>Recovery economics</h1>
+<p class="sub">Test the value of extra methane against the best use of gas already collected.</p>
+<div class="tabbar"><button id="pilotTab" aria-pressed="true">Site model</button><button id="siteTab" aria-pressed="false">Power outlets</button><button id="reviewTab" aria-pressed="false">Well records</button><button id="guideTab" aria-pressed="false">Trial guide</button></div>
+<input type="file" id="file" hidden accept="text/csv,.csv">
+<main id="pilot">
+<aside><div class="row"><h2>Site inputs</h2><button class="link" id="reset">Reset</button></div>
+<form id="inputs" onsubmit="return false">
+<div id="basic" class="fields"><label>Profile<select id="preset"><option>Spare engine</option><option>US average price</option><option>Low headroom</option><option>Existing heat link</option><option>Full outlets</option></select></label></div>
+<button class="link" id="template" type="button">Get CSV template</button>
+<button class="link" id="inputCopy" type="button">Save current blocks</button>
+<details><summary>Finance &amp; performance</summary><div id="extra" class="fields"></div>
+<small>Cap the modeled life at the earlier of equipment retirement and the next committed recovery upgrade.</small></details></form>
+</aside>
+<section><div role="alert" id="status" hidden></div><div id="results">
+<div class="stats" aria-live="polite">
+<div><b>Annual value</b><strong id="annual"></strong><span>After capital &amp; service</span></div>
+<div><b>Net methane</b><strong id="net"></strong><span>Year 1 · t CH₄ modeled</span></div>
+<div><b>Bid ceiling</b><strong id="ceiling"></strong><span>Collection only · all tests</span></div></div>
+<h2>Discounted value over time</h2>
+<svg id="chart" role="img" aria-label="Cumulative incremental present value in dollars, including capital, by year"></svg>
+<div class="legend"></div>
+<div class="scroll"><table><thead><tr><th>Scenario</th><th>Reference</th><th>Provider NPV</th><th>Buyer NPV</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div id="outcome" class="notice" role="status"></div>
+<p id="caption" class="note"></p>
+<details><summary>Compare hardware bids</summary><div class="scroll">
+<table><thead><tr><th>Design</th><th>Base NPV</th><th>Lowest provider NPV</th></tr></thead><tbody id="hardware"></tbody></table></div>
+<p>Each design competes against the stronger of current use or a heat connection without added collection. Choose a design that passes every test, then prefer the higher minimum provider return. If both fail, show the less adverse bid for diagnosis. “Both” adds collection and the boiler connection.</p></details>
+<details><summary>Year 1 mass balance</summary><p id="mass"></p><p>Keep stack slip outside the fugitive readings. Credit only the smaller of extra collection and lower fugitives per block, less the change in stack losses. Full exports include signed effects and cash by year.</p></details>
+<details><summary>Assumptions &amp; limits</summary><p>The quoted case uses your fields. The 80% gain case cuts positive changes in collection and fugitive reduction by 20%. The combined stress also cuts energy revenues by 20% with collection power costs held at the entered rate and raises both capital bids by 20%. Two additional stresses vary the gas decline. The bid ceiling includes the buyer share and divides out the overrun.</p>
+<p>All profiles are hypothetical. The six Danish measurement dates supply rate differences only. The example is not a Danish plant forecast. Net electricity credit is the avoidable price or signed export price, excluding incentives. Annual value is total NPV converted to an annuity. Buyer gets the entered share of positive incremental annual cash flow. Check the guide before replacing data.</p></details>
+</div></section>
+</main>
+<section id="lookup" hidden><h2>Check your power agreement</h2>
+<div class="outlet-controls" style="margin:12px 0">
+<button id="outletFile" class="primary">Import monthly site CSV</button>
+<button id="outletTemplate" class="link">Get site template</button>
+<button id="outletCopy" hidden>Save local inputs</button>
+<label style="max-width:240px">Net MWh per t CH₄<input id="efficiency" type="number" step="any" min="0" max="10" value="4.360184138227884"></label></div>
+<p class="note" id="localStatus" role="status">For your site use a full non-leap year. Enter total methane collected and flared in metric tonnes, reserved generation in MWh, firm net MW and the monthly total usable MWh limit before subtracting reservations. See the guide.</p>
+<p class="note" id="historical">Historical EIA and EPA records for 107 candidate pairs. Verify ownership, monthly output, current projects and export rights. No site has demonstrated an additional cut here.</p>
+<div class="fields">
+<label>Plant or state<input id="query" placeholder="Name or ID"></label>
+<label>Power ($/MWh)<input id="usd" type="number" value="75"></label>
+<label>Variable ($/MWh)<input id="var" type="number" value="35"></label>
+<label>Annual cost ($)<input id="charge" type="number" value="75000"></label>
+<label>Gas gain (%)<input id="gain" type="number" value="5"></label>
+<label>Uptime (%)<input id="up" type="number" value="85"></label>
+<label>Paid output (%)<input id="paid" type="number" value="100"></label>
+<label>Revenue share (%)<input id="share" type="number" value="0"></label></div>
+<div class="outlet-controls"><label>Prior generation to reserve<select id="mode"><option value="monthly">Higher each month</option><option value="higher">Higher annual total</option><option value="annual">2025 annual total</option></select></label>
+<button id="jed" type="button">Try JED with revenue sharing</button><button id="lean" type="button">Try capped service</button><button id="annualCase" type="button">Annual comparison</button><button id="clear" type="button" class="link">Reset</button></div>
+<p class="note" id="oldProfile">Monthly stress uses 2022 and 2025 and the November 2026 generator list. One site lacks monthly data. Most monthly profiles are estimates. Revenue share is paid to a third party on collected sales. Charge variable costs even on unpaid energy.</p>
+<p class="notice" id="siteSummary"></p>
+<div id="quote" hidden><h2 id="plantName"></h2><p id="plantDetail"></p>
+<details id="calendar" hidden><summary>Where is the outlet limiting recovery?</summary>
+<p id="lost"></p><div class="scroll"><table><thead><tr><th>Month</th><th>After reservations</th><th>Offered</th><th>Usable</th><th>Blocked</th></tr></thead><tbody id="calendarRows"></tbody></table></div>
+<p>All values are net MWh. Negative room flags shortfalls against prior commitments or flare reservations. Resolve these before any bid. The annual estimate also caps use by total room including those shortfalls.</p>
+<button id="monthlySave">Export monthly balance</button></details>
+<details id="terms"><summary>Compare a fee paid only on verified gains</summary>
+<p>Replace the annual charge with a fee capped at that amount and 80% of positive operating surplus. The provider bears all additional fixed costs, even on failure. Require incremental collection, lower total methane and extra paid output. No payment can be approved here.</p>
+<div class="fields">
+<label>Repair hours / yr<input id="labor" type="number" value="48"></label>
+<label>Hourly cost ($)<input id="wage" type="number" value="106.25"></label>
+<label>Extra trips / yr<input id="trips" type="number" value="0"></label>
+<label>Per trip ($)<input id="travel" type="number" value="1550"></label>
+<label>Surveys / yr<input id="surveys" type="number" value="4"></label>
+<label>Per survey ($)<input id="surveyCost" type="number" value="3300"></label>
+<label>Other costs ($/yr)<input id="other" type="number" value="2500"></label></div>
+<p id="feeResult" class="notice"></p>
+<h2>What survives measurement error?</h2>
+<p>Allow for four site periods in a full-year matched comparison. Enter the maximum error per period as a rate. The plant table uses unadjusted values. With zero error entered, you are assuming perfect measurement. This test also caps paid output by extra gas.</p>
+<div class="fields"><label>Collection (kg CH₄/h)<input id="gasError" type="number" value="1.5"></label>
+<label>Paid output (kW)<input id="powerError" type="number" value="2.5"></label>
+<label>Variable cost ($/h)<input id="varError" type="number" value="0.25"></label></div>
+<p id="afterError" class="notice"></p>
+<p>Independent emissions evidence is still required. For a positive result the measured total methane decrease must exceed four times its own per-period error bound. A missing or failed test means no fee.</p>
+<p>Illustrative costs. Use actual incremental labor, extra dispatches, qualified independent measurement and all remaining costs including parts, analysis and annualized startup. Four surveys may be insufficient. Include all costs across both sites, net of existing obligations.</p></details></div>
+<p class="note" id="publicFoot">Select a plant for its contract threshold. Trail Ridge requires a replacement power agreement check. The modeled prices are hypothetical.</p>
+<div class="scroll"><table><thead><tr><th>Power plant</th><th>State</th><th>EIA ID</th><th>EPA ID</th><th>Intake t CH₄/yr</th><th>Extra MWh/yr</th><th>Floor $/MWh</th><th>Margin $/yr</th></tr></thead><tbody id="pairs"></tbody></table></div></section>
+<section id="wellPage" hidden>
+<h2>Which records merit review?</h2>
+<p>Import initial well readings to prioritize a limited desk review. Use one local time convention. Exclude duplicate adjustment readings and common header totals.</p>
+<div class="row wellBar">
+<label>Last known month<input type="month" id="cutoff"></label>
+<label>Review budget<input type="number" id="slots" value="3"></label>
+<button id="wellFile">Import well CSV</button>
+<button id="wellTemplate" class="link">Get well template</button>
+<button id="wellReset" class="link">Reset</button></div>
+<p class="notice" id="wellSummary" role="status"></p>
+<div class="scroll"><table><thead><tr><th>Well</th><th>Reference</th><th>Previous</th><th>Latest</th><th>Drop</th></tr></thead><tbody id="ranked"></tbody></table></div>
+<p class="note">All values in standard cubic feet of methane per minute. Multiply gas flow by measured methane fraction. Use the first reading per month. Rank positive drops from the median in months 1–3 to month 5. Month 4 provides context. Exclude missing histories, then review changes in meters and prior maintenance. No intervention or safety decision follows from this ranking.</p>
+<p class="note">At one site over 13 historical comparisons, ten records selected this way accounted for 44.1% of the following month’s observed shortfall on average, versus 36.7% for the largest historical flows. In 19 separate earlier comparisons this narrowed to 54.5% versus 51.9%. This cannot establish avoidable emissions, probable recovery or sales. The provided example uses constructed measurements.</p>
+</section>
+<section id="guide" hidden><h2>Run a site trial</h2>
+<ol>
+<li>Keep the controller in read-only mode. Obtain an all-in bid from the operator including conditioning, engineering, verification, downtime, monitoring and end-of-life costs. No handling instructions or live dispatch are provided.</li>
+<li>For the monthly site file, use January to December on a 365-day basis. Include scheduled work and future commitments in the baseline. Enter total collected methane including flares, then the methane in those flares separately. Reserve all non-flare competing supply as net generation equivalents, without summing overlapping uses. Set deliverable MWh to the total energy outlet after operational and export limits, including reservations. Gross-up is not required. Enter expected uptime separately. The lower of that adjusted rating and the deliverable ceiling applies. Put zero for no usable outlet. Do not extrapolate numerical results if records are incomplete.</li>
+<li>Match site periods with independent controls. Include existing repairs, future obligations, previously flared gas and all committed deliveries in the reference. Require equal service and documented gas rights.</li>
+<li>Use plain CSV. Check the energy value and the separate collection power price. Enter one row per disjoint time block. Use the template header and unique letter or digit IDs. Weight blocks to 8,760 hours, including shutdowns. Enter methane mass in kg/h at the common inlet before routing, diffuse site losses outside the stacks, and total coincident engine and boiler intake limits. Use zero capacity if an outlet is unavailable. Confirm enough compliant fallback flaring capacity for every block.</li>
+<li>First compare power and boiler alternatives on the same hourly blocks. Never add the full sale of gas to the full value of heat or power from that gas. Verify pressure, quality, export, safety and connection constraints separately with qualified personnel.</li>
+<li>Export a ledger. Reject any proposal with negative downside returns, no buyer savings, missing input evidence or no independently measured net reduction. Require a second period and independent review before procurement.</li>
+</ol>
+<p class="note">Evidence sources include Aghdam et al. (2018), doi.org/10.1016/j.wasman.2017.11.049, table 5, US EIA industrial electricity prices (2025), Forms 860 and 923 and US EPA Landfill Methane Outreach Program. See the accompanying README for data provenance and limitations. The page reads files on device and makes no network requests.</p></section>
+<footer class="note"><p>Planning model · No subsidies or carbon credits · USD in one price year · No live controls</p></footer></div>
+<script>
+/*MODEL*/
+/*CONTRACT*/
+/*REVIEW*/
+const outletDemo=/*OUTLET*/
+const wellDemo=/*WELLS*/
+const raw=/*RAW*/
+const sites=/*SITES*/
+const $=id=>document.getElementById(id)
+const num=(x,n=0)=>x.toLocaleString('en-US',{maximumFractionDigits:n,minimumFractionDigits:n})
+const usd=x=>x.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0})
+const display=(id,x,text)=>{$(id).style.color=x<0?'#963818':'';$(id).textContent=text}
+const colors=['#006e59','#a37100','#4b5b80','#8d4a8b','#ad4529']
+let answer,custom='',sample='',summary=[],tab='pilot'
+for(const [i,[k,[value,min,max,name]]] of Object.entries(settings).entries()){
+  $(i<6?'basic':'extra').insertAdjacentHTML('beforeend','<label>'+name+'<input type="number" step="any" id="'+k+'" value="'+value+'" min="'+min+'" max="'+max+'"></label>')
+}
+function presets(){
+  const ix=$('preset').selectedIndex
+  if(ix>=5){sample=custom;update();return}
+  const rates={...defaults}
+  sample=raw
+  if(ix!==1)rates.price=rates.auxPrice=.2096
+  if(ix===0)sample=sample.replaceAll(',95,',',105,')
+  if(ix>=3){rates.heat=20000;rates.service=1500}
+  if(ix===4)sample=sample.replaceAll(',95,',',45,').replaceAll(',32\n',',15\n')
+  for(const [k,v] of Object.entries(rates))$(k).value=v
+  update()
+}
+function plot(){
+  if(!answer||tab!=='pilot')return
+  let el=$('chart'),w=el.clientWidth,h=el.clientHeight
+  if(!w)return
+  const mobile=w<540, left=mobile?55:82,right=w-14,bot=h-37,top=12
+  const all=answer.scenarios.flatMap(s=>s.series)
+  const min=Math.min(0,...all),max=Math.max(0,...all)
+  const unit=10**Math.floor(Math.log10(Math.max(1,max-min)/5))
+  const tick=Math.ceil((max-min)/5/unit)*unit||1,lo=Math.floor(min/tick)*tick,hi=Math.ceil(max/tick)*tick||(!min?1:0)
+  const x=t=>left+t*(right-left)/answer.p.years,y=v=>bot-(v-lo)/(hi-lo)*(bot-top)
+  let lines=''
+  function line(x1,y1,x2,y2,zero=false){lines+='<path d="M'+x1+' '+y1+'L'+x2+' '+y2+'" stroke="'+(zero?'#687a7e':'#d5dcdf')+'"/>'}
+  function label(t,xx,yy,anchor='middle'){lines+='<text x="'+xx+'" y="'+yy+'" text-anchor="'+anchor+'">'+t+'</text>'}
+  for(let i=0;i<10;i++){
+    const v=lo+i*tick
+    if(v>hi+tick*.01)break
+    label(v.toLocaleString('en-US',{notation:'compact',maximumFractionDigits:2}),left-7,y(v)+4,'end')
+    line(left,y(v),right,y(v),v===0)
+  }
+  const years=answer.p.years,step=Math.ceil(years/(mobile?5:12))
+  for(let i=0;i<=years;i++)if((i%step===0&&i<=years-step)||i===years){
+    line(x(i),top,x(i),bot);label(i,x(i),bot+15)
+  }
+  label('Year',(left+right)/2,h-3)
+  if(!mobile)lines+='<text transform="translate(13 '+(bot+top)/2+') rotate(-90)" text-anchor="middle">Present value ($)</text>'
+  for(const i of [4,3,2,1,0]){
+    const points=answer.scenarios[i].series.map((v,t)=>x(t)+','+y(v)).join(' ')
+    lines+='<polyline points="'+points+'" fill="none" stroke-linejoin="round" stroke-width="'+(i===0?3:2)+'" stroke="'+colors[i]+'" stroke-dasharray="'+(i>2?'5 3':'none')+'"/>'
+  }
+  el.setAttribute('viewBox','0 0 '+w+' '+h)
+  el.innerHTML='<g fill="#38454b" font-size="'+(mobile?10:12)+'">'+lines+'</g>'
+}
+function failed(text){
+  answer=null;$('results').hidden=true;$('status').textContent=text;$('status').hidden=false;$('export').disabled=true
+}
+function update(){
+  const inputs=Object.fromEntries(Object.keys(settings).map(k=>[k,$(k).valueAsNumber]))
+  try{answer=evaluate(sample,inputs)}catch(e){failed(e.message);return}
+  $('export').disabled=false;$('results').hidden=false;$('status').hidden=true
+  const a=answer,base=a.chosen
+  const floors=a.scenarios.map((x,i)=>x.sellerLimit/a.results[i].factor)
+  const lowest=Math.min(...floors)
+  display('annual',base.annual,usd(base.annual))
+  display('net',base.net,num(base.net,1))
+  display('ceiling',lowest,lowest<0?'None':usd(Math.floor(lowest)))
+  $('rows').innerHTML=a.scenarios.map((s,i)=>'<tr class="'+(i===0?'selected':'')+'"><td>'+a.results[i].scenario+'</td><td>'+s.ref+'</td><td>'+usd(s.sellerPV)+'</td><td>'+usd(s.buyerPV)+'</td></tr>').join('')
+  $('hardware').innerHTML=[2,3].map(i=>'<tr class="'+(i===a.id?'selected':'')+'"><td>'+a.results[0].all[i].name+'</td><td>'+usd(a.results[0].all[i].npv)+'</td><td>'+usd(Math.min(...a.results.map(r=>r.all[i].sellerPV)))+'</td></tr>').join('')
+  $('outcome').className='notice'+(a.pass?'':' hold')
+  $('outcome').textContent=(a.pass?'Qualifies for trial review. ':'Hold this bid. ')+(a.id===2?'Collection only':'Collection with heat')+' · Lowest provider NPV '+usd(Math.min(...a.scenarios.map(x=>x.sellerPV)))+'. '+(lowest<0?'A free collection retrofit would still fail a stress case.':a.pass?'Require metered confirmation before purchasing.':'Check both parties’ returns and net methane.')
+  $('caption').textContent=($('preset').selectedIndex===5?'Imported rates':'Illustrative rates')+' · '+a.blocks.length+' blocks · '+a.p.years+' years · '+num(a.p.rate,1)+'% real return required · Zero subsidy. The example compares six field dates using hypothetical plant costs and outlet limits.'
+  const r=base.rows[0]
+  $('mass').textContent='Extra collection '+num(r.extra_kg/1000,2)+' t. Changes in use at the generator, boiler and flare are '+[r.engine_delta_kg,r.boiler_delta_kg,r.flare_delta_kg].map(v=>num(v/1000,2)).join(', ')+' t respectively. Fugitive reduction capped by collection '+num(r.air_bound_kg/1000,2)+' t. Change in stack slip '+num(r.stack_delta_kg/1000,2)+' t. Net '+num(r.net_CH4_t,2)+' t CH₄.'
+  document.querySelector('.legend').innerHTML=a.results.map((r,i)=>'<span><i style="background:'+colors[i]+'"></i>'+r.scenario+'</span>').join('')
+  plot()
+}
+function download(name,s){
+  const a=document.createElement('a')
+  a.href=URL.createObjectURL(new Blob([s],{type:'text/csv;charset=utf-8'}))
+  a.download=name;a.click()
+  setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+}
+let selectedPlant=null,localText='',localActive=false
+function screen(){
+  $('query').parentElement.hidden=$('mode').parentElement.hidden=localActive
+  $('oldProfile').hidden=$('historical').hidden=$('publicFoot').hidden=localActive
+  $('outletCopy').hidden=!localActive||!localText
+  $('calendar').hidden=true
+  const dataSet={...sites,mwh:$('efficiency').valueAsNumber}
+  const [price,variable,fixed,gain,uptime,paid,share]=['usd','var','charge','gain','up','paid','share'].map(k=>$(k).valueAsNumber)
+  const errors=['gasError','powerError','varError'].map(k=>$(k).valueAsNumber)
+  const costs=['labor','wage','trips','travel','surveys','surveyCost','other'].map(k=>$(k).valueAsNumber)
+  const [labor,wage,trips,travel,surveys,surveyCost,other]=costs
+  const delivery=labor*wage+trips*travel+surveys*surveyCost+other
+  const q=$('query').value.trim().toLowerCase(),mode=localActive?'local':$('mode').value
+  const params={price,variable,fixed,gain,uptime,paid,share,mode}
+  summary=[['plant','state','EIA_ID','EPA_ID','intake_t_CH4','added_MWh','floor_USD_MWh','annual_net_USD','price','variable','fixed','gain_pct','uptime_pct','paid_pct','third_party_pct','reserve','MWh_per_t','hours','wage','extra_trips','trip_cost','surveys','survey_cost','other','delivery_cost','fee_if_verified','owner_after_fee','provider_after_cost','provider_if_unverified','gas_error_kg_h','power_error_kW','cost_error_USD_h','adjusted_kg','adjusted_paid_MWh','adjusted_cost','adjusted_surplus','price_for_fee_cap','adjusted_fee_if_verified','adjusted_owner','adjusted_provider','cost_target']]
+  let data
+  try{
+    if(costs.some(v=>!Number.isFinite(v)||v<0)||![trips,surveys].every(Number.isInteger))
+      throw Error('Enter nonnegative service costs and whole numbers of surveys and trips.')
+    offer(0,0,delivery,false)
+    verifiedEconomics({intake:0,mwh:0},params,dataSet.mwh,delivery,errors)
+    const input=localActive?[parseOutlet(localText)]:sites.data
+    data=input.map(s=>screenSite(s,dataSet,params)).filter(s=>s&&(localActive||[s.name,s.id,s.state,s.epa].join(' ').toLowerCase().includes(q))).sort((a,b)=>b.netGain-a.netGain)
+  }catch(e){
+    if(localActive&&!localText)$('quote').hidden=true
+    $('afterError').textContent=$('feeResult').textContent=$('plantDetail').textContent=$('siteSummary').textContent=e.message;$('pairs').replaceChildren();$('export').disabled=true;return
+  }
+  const accepted=data.filter(s=>s.netGain>0)
+  const count=data.filter(r=>verifiedEconomics(r,params,dataSet.mwh,delivery,errors).provider>0).length
+  $('siteSummary').textContent=accepted.length+' of '+data.length+' clear the fixed charge before error allowances. Under the alternative fee, '+count+' cover provider costs after allowances if verified. Extra intake at sites clearing the fixed charge is '+num(accepted.reduce((t,s)=>t+s.intake,0))+' t CH₄/year. Existing flare gas has priority. Actual emissions reductions are unknown.'
+  $('pairs').replaceChildren()
+  function focusPlant(s){
+    $('quote').hidden=false
+    selectedPlant=s.id
+    const f=offer(s.operating,fixed,delivery,true)
+    $('feeResult').className='notice'+(f.provider>0&&f.owner>0?'':' hold')
+    $('feeResult').textContent='Before error allowances, conditional fee '+usd(f.fee)+'. Operator keeps '+usd(f.owner)+', provider earns '+usd(f.provider)+' after costs. Without verification, fee is $0 and provider loses '+usd(delivery)+'. A 20% provider margin requires delivery cost at or below '+usd(f.maxExpense)+' if verified.'
+    const risk=verifiedEconomics(s,params,dataSet.mwh,delivery,errors)
+    const gainNeeded=minimumGain(s,dataSet,params,delivery,errors)
+    $('afterError').className='notice'+(risk.provider>0&&risk.owner>0?'':' hold')
+    $('afterError').textContent='After allowances, surplus before fee is '+usd(risk.operating)+'. Conditional fee '+usd(risk.fee)+', operator '+usd(risk.owner)+', provider '+usd(risk.provider)+'. '+(risk.priceForCap===null?'No positive paid volume.':'Reaching the fee cap requires at least $'+num(Math.ceil(100*risk.priceForCap)/100,2)+'/MWh.')
+    $('afterError').textContent+=gainNeeded===null?' Fee cap unreachable or zero.':' At this price the full fee requires a gas gain of '+num(Math.ceil(100*gainNeeded)/100,2)+'% or more.'
+    $('plantName').textContent=localActive?'Your monthly inputs':s.name+' · '+s.state
+    if(s.months){
+      $('calendar').hidden=false
+      const sum=k=>s.months.reduce((a,b)=>a+b[k],0)
+      const peak=s.months.reduce((a,b)=>a.blocked>=b.blocked?a:b)
+      $('lost').textContent=num(sum('blocked'),1)+' MWh of the proposed increase lack a coincident outlet.'+
+        (peak.blocked>0?' Largest gap in month '+peak.month+' ('+num(peak.blocked,1)+' MWh).':'')+
+        (sum('accepted')-s.mwh>1e-6?' The annual cap removes a further '+num(sum('accepted')-s.mwh,1)+' MWh.':'')+
+        (s.months.some(b=>b.available<0)?' Review all negative balances.':'')
+      $('calendarRows').innerHTML=s.months.map(b=>'<tr><td>'+b.month+'</td>'+[b.available,b.extra,b.accepted,b.blocked].map(v=>'<td>'+num(v,1)+'</td>').join('')+'</tr>').join('')
+      $('monthlySave').onclick=()=>download('balance.csv',['month,rating_MWh,usable_MWh,committed_MWh,flare_MWh,available_MWh,extra_MWh,accepted_MWh,blocked_MWh',...s.months.map(row=>Object.values(row).join(','))].join('\r\n')+'\r\n')
+    }
+    $('plantDetail').textContent='At '+num(s.mwh,1)+' incremental MWh, the annual fixed budget is '+usd(s.operating)+'. '+(s.minMWh===null?'No positive spread.':'Break-even output is '+num(s.minMWh,1)+' MWh, including unpaid output. ')+
+        (s.id==='60701'?'JED has existing energy sales to OUC. Verify the price of the next MWh, prior obligations, current gas rights and revenue share. Check for prepaid and make-up energy. Shared revenue and paid fractions are scenarios.':'Check the current buyer, uncommitted capacity, energy-only settlement and signed gas rights.')
+  }
+  for(const s of data){
+    const tr=document.createElement('tr')
+    const first=document.createElement('td'),button=document.createElement('button')
+    button.className='link';button.textContent=s.name
+    button.onclick=()=>{focusPlant(s);$('quote').scrollIntoView({block:'center'})}
+    first.append(button);tr.append(first)
+    for(const v of [s.state,s.id,s.epa,num(s.intake),num(s.mwh),s.floor===null?'—':num(s.floor,2),usd(s.netGain)]){
+      const td=document.createElement('td');td.textContent=v;tr.append(td)
+    }
+    $('pairs').append(tr)
+    const f=offer(s.operating,fixed,delivery,true)
+    summary.push([s.name,s.state,s.id,s.epa,s.intake,s.mwh,s.floor??'',s.netGain,price,variable,fixed,gain,uptime,paid,share,mode,dataSet.mwh,...costs,delivery,f.fee,f.owner,f.provider,-delivery,...errors,...Object.values(verifiedEconomics(s,params,dataSet.mwh,delivery,errors)).map(v=>v??'')])
+  }
+  const current=data.length===1?data[0]:data.find(r=>r.id===selectedPlant)
+  if(current)focusPlant(current)
+  else $('quote').hidden=true
+  $('export').disabled=!data.length
+}
+function setScreen(q,c,g,u,p,s,m,usd=75){
+  selectedPlant=null
+  localActive=false
+  localText=''
+  $('localStatus').textContent='Public data selected. Import a full year for a private site comparison. Example figures are synthetic.'
+  $('efficiency').value=sites.mwh
+  $('terms').open=c===26000
+  for(const el of $('terms').querySelectorAll('input'))el.value=el.defaultValue
+  for(const [k,v] of Object.entries({query:q,usd,var:35,charge:c,gain:g,up:u,paid:p,share:s,mode:m}))$(k).value=v
+  screen()
+}
+$('outletFile').onclick=()=>$('file').click()
+$('outletTemplate').onclick=()=>download('monthly-site.csv',outletDemo)
+$('outletCopy').onclick=()=>download('monthly-inputs.csv',localText)
+$('jed').onclick=()=>setScreen('60701',75000,5,85,95,10,'monthly')
+$('lean').onclick=()=>setScreen('60701',26000,3,80,95,10,'monthly',65)
+$('annualCase').onclick=()=>setScreen('',50000,10,93,100,0,'higher')
+$('clear').onclick=()=>setScreen('',75000,5,85,100,0,'monthly')
+function switchTo(which){
+  tab=which
+  for(const [k,id] of [['pilot','pilotTab'],['lookup','siteTab'],['wellPage','reviewTab'],['guide','guideTab']]){
+    $(k).hidden=k!==tab;$(id).setAttribute('aria-pressed',String(tab===k))
+  }
+  $('export').hidden=which==='guide'
+  if(which==='wellPage')rankWells()
+  if(which==='lookup')screen()
+  if(which==='pilot'){plot();$('export').disabled=!answer}
+}
+$('pilotTab').onclick=()=>switchTo('pilot')
+$('siteTab').onclick=()=>switchTo('lookup')
+let wellInput=wellDemo,ranking=null
+function rankWells(){
+  $('ranked').replaceChildren();ranking=null
+  try{
+    ranking=review(wellInput,$('cutoff').value,$('slots').valueAsNumber)
+    $('cutoff').value=ranking.end
+    $('wellSummary').className='notice'
+    $('wellSummary').textContent=(wellInput===wellDemo?'Synthetic example':'Imported readings')+' · '+ranking.eligible+' complete histories, '+ranking.excluded+' incomplete. Showing '+ranking.picked.length+' of '+ranking.flagged+' drops. Review records only.'
+    for(const r of ranking.picked){
+      const tr=document.createElement('tr')
+      for(const v of Object.values(r)){
+        const cell=document.createElement('td')
+        cell.textContent=typeof v==='number'?num(v,2):v;tr.append(cell)
+      }
+      $('ranked').append(tr)
+    }
+    $('export').disabled=!ranking.picked.length
+  }catch(e){$('wellSummary').textContent=e.message;$('wellSummary').className='notice hold';$('export').disabled=true}
+}
+$('wellReset').onclick=()=>{wellInput=wellDemo;$('cutoff').value='';$('slots').value=3;rankWells()}
+$('wellTemplate').onclick=()=>download('well-template.csv',wellDemo)
+$('wellPage').oninput=rankWells
+$('wellFile').onclick=()=>$('file').click()
+$('reviewTab').onclick=()=>switchTo('wellPage')
+$('guideTab').onclick=()=>switchTo('guide')
+$('lookup').oninput=screen
+$('export').onclick=()=>{
+  if(tab==='wellPage'&&ranking)download('review.csv',['well,reference,previous,latest,drop,month',...ranking.picked.map(r=>[...Object.values(r),ranking.end].join(','))].join('\r\n')+'\r\n')
+  if(tab==='pilot'&&answer)download('cash-flow.csv',report(answer))
+  if(tab==='lookup')download('outlet-screen.csv',summary.map(row=>row.map(x=>typeof x==='number'?+x.toFixed(6):'"'+x.replaceAll('"','""')+'"').join(',')).join('\r\n')+'\r\n')
+}
+$('template').onclick=()=>download('blocks.csv',raw)
+$('inputCopy').onclick=()=>download('current.csv',sample)
+$('import').onclick=()=>$('file').click()
+$('file').onchange=async ev=>{
+  const f=ev.target.files[0];if(!f)return
+  ev.target.value=''
+  if(tab==='lookup'){
+    localActive=true;localText='';selectedPlant=null
+    $('query').value=''
+    try{
+      if(f.size>16000)throw Error('Use a site file smaller than 16 KB.')
+      const text=await f.text()
+      parseOutlet(text)
+      localText=text
+      $('localStatus').textContent='Local site file loaded. Expected yield, prices, costs and uptime are unchanged. Check each. Public presets clear your file.'
+      $('terms').open=true
+    }catch(e){$('localStatus').textContent=e.message+' File rejected. Correct it or use Reset.'}
+    screen();return
+  }
+  if(tab==='wellPage'){
+    try{wellInput=f.size>12000000?'':await f.text()}catch{wellInput=''}
+    $('cutoff').value='';rankWells();return
+  }
+  switchTo('pilot')
+  try{
+    if(f.size>2200000)throw Error('Use a CSV under 2.2 MB.')
+    const text=await f.text()
+    parse(text);custom=text
+    if($('preset').length===5)$('preset').add(new Option('Imported'))
+    $('preset').selectedIndex=5;presets()
+  }catch(e){failed(e.message+' File rejected. Reset or import corrected data.')}
+}
+$('reset').onclick=()=>{$('preset').length=5;$('preset').selectedIndex=0;custom='';presets()}
+$('inputs').oninput=ev=>{if(ev.target.id==='preset')presets();else update()}
+window.addEventListener('resize',plot)
+presets()
+</script></html>

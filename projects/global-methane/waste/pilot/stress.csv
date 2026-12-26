@@ -1,0 +1,9 @@
+synthetic_case,hypothetical_avoided_kg_h,lower_avoided_kg_h,lower_surplus_USD,conditional_fee_USD,site_after_fee_USD,supplier_after_cost_USD,replication
+lean,20,12.0,15375.57,12300.46,3075.11,-8499.54,HOLD
+lean,8,0.0,15375.57,0,15375.57,-20800,HOLD
+lean_volume,20,12.0,40403.64,26000,14403.64,5200,HOLD
+lean_volume,8,0.0,40403.64,0,40403.64,-20800,HOLD
+lean_high,20,12.0,62304.13,26000,36304.13,5200,HOLD
+lean_high,8,0.0,62304.13,0,62304.13,-20800,HOLD
+lean_low,20,12.0,-3097.35,0.0,-3097.35,-20800.0,HOLD
+lean_low,8,0.0,-3097.35,0,-3097.35,-20800,HOLD

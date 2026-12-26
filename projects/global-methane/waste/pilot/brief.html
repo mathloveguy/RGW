@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Methane Bid | Landfill power pilot</title>
+<style>
+@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;font:11pt/1.4 Arial,sans-serif;color:#173438;font-variant-numeric:tabular-nums}
+section{width:210mm;height:296.7mm;position:relative;padding:13mm 16mm 11mm;break-after:page}
+section:last-child{break-after:auto}
+header,footer,.bar{display:flex;justify-content:space-between;align-items:center}
+header{margin-bottom:11mm;border-bottom:1.4px solid #285551;padding-bottom:4mm}
+.logo{font-size:16pt;font-weight:800;display:flex;align-items:center;gap:3mm;letter-spacing:-.6pt}
+svg{width:11mm}.caption,header small,.num{color:#00614f;font:bold 9pt/1.3 Arial;letter-spacing:1pt;text-transform:uppercase}
+h1{font-size:30pt;letter-spacing:-1pt;line-height:1.06;margin:3mm 0 4mm;color:#073b37}
+h2{font-size:15pt;letter-spacing:-.35pt;margin:7mm 0 2mm}
+p{margin:2mm 0 3mm}.lead{font-size:12pt;line-height:1.45;color:#354e53}
+a{color:#00634f;text-underline-offset:2px}
+.box{background:#073e3b;color:white;padding:5.5mm;display:grid;grid-template-columns:1fr 1fr 1fr;gap:5mm;margin:6mm 0}
+.box b{font-size:23pt;line-height:1;display:block;margin:0 0 2mm;color:#a1f2d7;letter-spacing:-.6pt}
+.box div{font-size:10pt}.muted,footer{font-size:9pt;line-height:1.46;color:#425e5d}
+table{width:100%;border-collapse:collapse;margin:3mm 0;font-size:10.3pt}
+th,td{padding:2.2mm 2.7mm;text-align:right;border-bottom:1px solid #aec2bf}
+th{color:#184a42;background:#edf3f2;font-size:9pt}td:first-child,th:first-child{text-align:left}
+tr.focus td{background:#d4f4e9;color:#003f37;font-weight:bold}
+.aside{padding:3.6mm 4.5mm;background:#edf5f1;border-left:3.5px solid #008766;margin:5mm 0 2mm}
+footer{position:absolute;bottom:11mm;left:16mm;right:16mm;padding-top:3mm;border-top:1px solid #72928f}
+footer b{color:#17423e}li{margin:2.6mm 0}ol{padding-left:5mm}
+li::marker{font-weight:bold;color:#007764}
+.row{display:grid;grid-template-columns:11mm 1fr;align-items:baseline;margin:3mm 0 2.6mm}
+.row b{color:#143e39}.row div:first-child{font-weight:bold;color:#008266}
+</style>
+<section>
+<header><div class="logo"><svg viewBox="0 0 57 41"><path d="M3 24H18L25 3L34 38L40 21H54" fill="none" stroke="#008067" stroke-linejoin="round" stroke-linecap="round" stroke-width="4.5"/></svg>Methane Bid</div><small>Landfill energy &nbsp; / &nbsp; Pilot proposal</small></header>
+<div class="caption">For the plant operator and service contractor</div>
+<h1>Which lost gas is worth recovering?</h1>
+<p class="lead">Use existing well logs to plan the next review. Pay the contractor only if extra gas produces paid electricity and independently measured methane emissions fall.</p>
+<div class="box"><div><b>10 wells</b>Review each month against the existing work queue</div><div><b>$0</b>Proposed fee if the gains cannot be verified</div><div><b>$26,000</b>Annual fee cap, limited to 80% of verified surplus</div></div>
+<h2>What a Florida plant would have to earn</h2>
+<p>JED in Holopaw already sells electricity. Its public data support a capacity check. No incremental power price, gas gain or contractor bid has been confirmed. The example assumes $65 per paid MWh, no incentives and 80% plant availability.</p>
+<table><tr><th>Extra collection</th><th>New generation</th><th>Net before fee¹</th><th>Site keeps</th><th>Provider earns²</th></tr>
+<tr><td>3%</td><td>1,598 MWh</td><td>$15,376</td><td>$3,075</td><td>−$8,500</td></tr>
+<tr class="focus"><td>5%</td><td>2,663 MWh</td><td>$40,404</td><td>$14,404</td><td>$5,200</td></tr>
+<tr><td>5% at $75/MWh</td><td>2,663 MWh</td><td>$62,304</td><td>$36,304</td><td>$5,200</td></tr></table>
+<p class="muted">Annual USD scenarios, rounded. ¹ After incremental operating costs and measurement allowances. ² After $20,800 assumed delivery cost, conditional on verification. The contractor bears that cost if the test fails.</p>
+<div class="aside"><b>At $65/MWh the full fee requires at least 4.37% more collected methane.</b> At a 5% gain the price needed falls to $61.40/MWh. If the contract gives no additional payment for the next MWh, stop here.</div>
+<h2>Test the decision before buying hardware</h2>
+<p>Open <b>Methane-Bid.html</b> offline. In <b>Power outlets</b> choose <b>Try capped service</b>. Raise the JED gas gain from 3% to 5%, then enter twelve extra trips. The contractor loses money again. Next, reset and import your own monthly records and prices.</p>
+<p>In the 5% case at $65, only two of 106 historical US candidates cover delivery costs after allowances. One needs a new power agreement check. Neither has verified extra methane recovery.</p>
+<footer><span><b>Public records</b> &nbsp; <a href="https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2025/Orlando%20Utilities%20Commission.pdf#page=17">OUC site plan §2.4.2</a> &nbsp; · &nbsp; <a href="https://www.epa.gov/lmop/landfill-technical-data">EPA LMOP</a> &nbsp; · &nbsp; <a href="https://www.eia.gov/electricity/data/eia923/">EIA 923</a> &nbsp; · &nbsp; <a href="https://www.eia.gov/electricity/data/eia860m/">EIA 860M</a></span><b>01 / 02</b></footer>
+</section>
+<section>
+<header><div class="logo"><svg viewBox="0 0 57 41"><path d="M3 24H18L25 3L34 38L40 21H54" fill="none" stroke="#008067" stroke-linejoin="round" stroke-linecap="round" stroke-width="4.5"/></svg>Methane Bid</div><small>Field evaluation &nbsp; / &nbsp; Decision criteria</small></header>
+<div class="caption">Start with records only</div>
+<h1>Run a blind comparison</h1>
+<div class="row"><div>01</div><div><b>Commercial manager.</b> Verify current rights, the rate for the next net MWh, curtailment, royalties and any prepaid energy. Reserve existing deliveries, planned work and feasible use of old flare gas first.</div></div>
+<div class="row"><div>02</div><div><b>Maintenance planner.</b> Save the usual ten choices first. In <b>Well records</b>, import five consecutive months of initial readings. Compare each list with the next month’s confirmed unscheduled faults per paid hour. Continue all required work.</div></div>
+<div class="row"><div>03</div><div><b>Independent reviewer.</b> Freeze matched sites, before and after windows, costs and error bounds in the validation kit. Reconcile all gas routes, net paid electricity and whole-site emissions including stack losses. Repeat in a second season.</div></div>
+<h2>What the historical ranking can tell us</h2>
+<p>At one Wisconsin landfill, ranking recent methane flow drops against each well’s earlier median located more of the following month’s observed flow shortfall than ranking the historically largest wells.</p>
+<table><tr><th>Emerald Park records</th><th>Months tested</th><th>Largest flows</th><th>Largest drops</th></tr><tr><td>2023–24, development</td><td>13</td><td>36.7%</td><td>44.1%</td></tr><tr><td>2021–22, separate period</td><td>19</td><td>51.9%</td><td>54.5%</td></tr></table>
+<p class="muted">Of 85 matched repairs in 2022–23, flags anticipated 15 versus 11 for the largest wells. In 2023 alone the rule fell below random expectation. These observations establish neither recoverable fuel nor lower emissions.</p>
+<h2>Can the provider deliver for $20,800?</h2>
+<p>Four additional repair hours per month on scheduled rounds cost $5,100 at a Florida comparator rate. Four $3,300 surveys leave only $2,500 for all other costs. Twelve separate callouts could add $18,600. Confirm the measurement scope first. Four surveys may be insufficient.</p>
+<div class="aside"><b>Stop if either party loses under credible downside assumptions.</b> No fee without verified extra collection, lower total emissions, paid generation and positive surplus. The screen cannot approve field changes or a purchase.</div>
+<p class="muted">Page 1 assumes 95% paid, 10% third-party revenue share and $35 per generated MWh. Per site-period allowances are 1.5 kg CH₄/h for collection, 2 kg/h for emissions, 2.5 kW for paid power and $0.25/h for expense, each applied four times. See OFFER.md and stress.csv for the calculation.</p>
+<footer><span><b>Comparators</b> &nbsp; <a href="https://www.leegov.com/procurement/Project%20Documents/Landfill%20Gas%20Operation%2C%20Monitoring%20and%20Maintenance%20Services/B250148SAM%20-%20Landfill%20Gas%20Operation%20Monitoring%20and%20Maintenance%20Services.pdf#page=29">Lee County rates</a> &nbsp; · &nbsp; <a href="https://rmi.org/app/uploads/dlm_uploads/2024/03/wasteMAP_united_states_playbook.pdf#page=28">RMI p. 28</a> &nbsp; · &nbsp; <a href="https://cms3.revize.com/revize/muskegowi/Departments/Landfill/Reports/2023/EPL_Annual%20Report%202023.pdf#page=83">Emerald Park reports</a> &nbsp; · &nbsp; RGW research prototype</span><b>02 / 02</b></footer>
+</section></html>

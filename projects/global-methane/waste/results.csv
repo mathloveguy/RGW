@@ -1,0 +1,6 @@
+case,net_annual_USD,max_bid_USD,minimum_fee_USD_gal,required_capital_cut_pct
+study_5pct,6291,3796705,0.02858,0
+commercial_10pct,-142160,2359867,0.06207,36.22
+reuse_30pct,-24412,2359867,0.03551,8.89
+fee_stress_or_opportunity,74840,4405507,0.06282,0
+fee_case_shortfall,-33137,3387623,0.08937,8.44

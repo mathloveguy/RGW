@@ -1,0 +1,3825 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'">
+<title>Methane Bid · Recovery economics</title>
+<style>
+:root{--ink:#132124;--accent:#006e59;--hair:#cfd9da;--deep:#073d3a}
+*{box-sizing:border-box}body{margin:0;background:#f3f6f8;color:var(--ink);font:15px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+header{background:white;border-bottom:1px solid #9facb0}
+nav,.wrap{width:min(1420px,96%);margin:auto}nav,.brand,.actions,.row,button,.state{display:flex;align-items:center}nav,.row{justify-content:space-between}nav{padding:12px 0;gap:10px}.brand{gap:9px;font-size:28px;letter-spacing:-1px;font-weight:850;color:#111}.brand svg{width:48px;color:#00836a}
+.actions{gap:12px}.state{font-size:14px;gap:9px;margin-right:12px}.state:before{content:'';height:10px;width:10px;background:#1d9e52;border-radius:50%}
+button,input,select{font:inherit;color:inherit;background:white;border:1px solid #859298;border-radius:5px;padding:9px 13px}
+button{font-weight:600;gap:9px;border-color:#4a5a63;cursor:pointer}button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9}button:hover{background:#f2f6f6}
+.primary{border-color:var(--accent);background:var(--accent);color:white}.primary:hover{background:#005848}button:disabled{opacity:.45;cursor:default}
+input,select{width:100%;min-width:0;height:41px;padding:7px 10px;font-weight:400;margin-top:5px;font-variant-numeric:tabular-nums}
+:focus-visible{outline:3px solid #16a085;outline-offset:2px}
+h1{letter-spacing:-1.4px;color:var(--deep);font-size:clamp(32px,3.1vw,45px);margin:21px 0 1px;line-height:1.2}
+h2{margin:0;letter-spacing:-.55px;font-size:23px}.sub{margin:6px 0 21px;font-size:17px}
+main{display:grid;grid-template-columns:clamp(265px,23vw,324px) minmax(0,1fr);gap:14px}
+aside,section{background:white;border:1px solid #849399;border-radius:5px;padding:20px 22px;min-width:0}
+label{display:block;font-weight:630;margin:13px 0}.link,summary{color:var(--accent);font-weight:630;cursor:pointer}.link{padding:2px 0;border:none;text-decoration:underline;text-underline-offset:3px}.link:hover,summary:hover{color:var(--deep)}
+.ratings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:end}.ratings label{font-size:14px}summary{font-size:15px}details{margin-top:14px;border-top:1px solid var(--hair);padding-top:13px}
+.note,small{display:block;font-size:13px;color:#465964;line-height:1.52}small{margin:7px 0}
+.stats{display:grid;grid-template-columns:1fr 1.12fr 1fr;gap:12px;border-bottom:1px solid #a7b7b9;padding:0 2px 17px;margin-bottom:14px}
+.stats b{font-size:clamp(14px,1.4vw,19px);display:block}.stats strong{display:block;font-size:clamp(24px,2.9vw,44px);margin:3px 0 0;letter-spacing:-1px;overflow-wrap:anywhere;line-height:1.25;color:var(--accent)}.stats span{font-size:13px;color:#52616a}
+#chart{display:block;width:100%;height:clamp(205px,20vw,300px);margin-top:9px}
+.legend{display:flex;justify-content:center;gap:20px;font-size:14px;flex-wrap:wrap;margin:2px 0 17px}.legend i{width:23px;height:3px;display:inline-block;margin:0 7px 4px 0}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:7px 13px;border-bottom:1px solid #c0c9cc}td:first-child,th:first-child{text-align:left}
+th{background:#eaf0f2;font-weight:650}tr:last-child td{background:#dbf6ef;font-weight:650;color:#164b46}
+#caption{margin:11px 0 0}#status{padding:15px;background:#fff4e6;color:#804000;border:1px solid #f1c78e;border-radius:5px;overflow-wrap:anywhere}
+[hidden]{display:none!important}footer{padding:4px 2px 30px;max-width:1060px}pre{white-space:pre-wrap;font-size:13px}
+@media(max-width:920px){aside,section{padding:16px}.state{display:none}.legend{gap:10px}main{grid-template-columns:230px minmax(0,1fr)}}
+@media(max-width:760px){.wrap,nav{width:94%}nav{flex-wrap:wrap}.brand{font-size:22px}.brand svg{width:34px}.actions{gap:7px}button{padding:8px;font-size:14px}main{grid-template-columns:1fr}.fields{display:grid;grid-template-columns:1fr 1fr;gap:10px}.fields label{margin:0;min-width:0}aside>.row{margin-bottom:12px}.link{margin-top:7px}#chart{height:225px}.stats{gap:5px}.stats strong{font-size:clamp(17px,4.6vw,28px);letter-spacing:-.6px}.stats b{font-size:13px}.stats span{font-size:11px}th,td{padding:8px 6px;font-size:13px}.legend{gap:8px;font-size:11px}.legend i{width:10px;margin-right:4px}.sub{font-size:15px}h2{font-size:21px}}
+@media(max-width:480px){.brand{width:100%}.actions{width:100%}.actions button{justify-content:center;flex:1}aside,section{padding:13px}label{font-size:14px}input,select{font-size:16px}.fields{align-items:end}.fields select{padding-left:5px;padding-right:0;font-size:14px}.stats b{min-height:36px}}
+.check{font:inherit;font-size:13px;color:#455960;cursor:pointer;margin:0}.check input{width:auto;height:auto;margin:0 3px;accent-color:#006e59}#ports p{margin:7px 0}
+@media print{.actions,button,.link{display:none}main{display:block}aside,section{break-inside:avoid}.fields{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5px}.fields label{margin:2px}#chart{height:180px}}
+.notice{background:#edf6f3;color:#124f43;border-left:4px solid var(--accent);padding:11px 14px;font-size:14px;margin:13px 0}.hold{background:#fff3e5;border-color:#a85419;color:#763a11}
+.legend{font-size:13px;gap:16px;margin-bottom:11px}
+.stats{grid-template-columns:1fr 1fr 1fr}.stats strong{font-size:clamp(21px,2.65vw,39px)}
+#chart{height:clamp(205px,18vw,270px)}
+.tabbar{display:flex;gap:24px;border-bottom:1px solid #abb9bc;margin:0 0 20px}
+.tabbar button{padding:11px 2px;color:#435359;background:none;border:none;border-radius:0;border-bottom:3px solid transparent}
+.tabbar button[aria-pressed=true]{color:#006451;border-color:var(--accent)}
+.tabbar button:hover{text-decoration:underline}
+th,td{padding:7px 9px}th{font-size:14px}tr:last-child td{background:inherit;color:inherit;font-weight:inherit}
+tr.selected td{background:#dbf6ef;color:var(--deep);font-weight:bold}
+.scroll{overflow-x:auto}#lookup table{white-space:nowrap}#lookup input{max-width:240px}
+#lookup .fields{display:flex;flex-wrap:wrap;gap:18px}
+#lookup .fields label{flex:1;min-width:135px}#lookup tr:hover{background:#e7f5f1}
+details p,details ol{font-size:14px;line-height:1.5}
+#results h2{font-size:21px}
+@media(max-width:760px){th,td{font-size:12px;padding:6px 3px}.stats strong{font-size:clamp(15px,4vw,24px)}.tabbar{gap:14px}.legend{gap:8px;font-size:11px}.stats b{min-height:36px}#lookup .fields{gap:7px}.sub{margin-bottom:6px}#lookup input{font-size:15px}.stats{padding:0 0 12px}.notice{font-size:13px}}
+@media print{.tabbar,#reset{display:none}.wrap,nav{width:100%}body{background:white}section{break-inside:auto}}
+.outlet-controls{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.outlet-controls label{margin:0}.outlet-controls button{align-self:end;margin-bottom:2px}#pairs button{font-size:inherit;font-weight:500;text-align:left}
+#lookup .fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(136px,1fr));align-items:end;gap:10px}#lookup th{font-size:13px}
+#quote{background:#f4f7fa;padding:14px}#quote p{margin:6px 0 0}
+@media(max-width:760px){.outlet-controls{gap:9px;margin:8px 0}#lookup .fields{grid-template-columns:1fr 1fr}#lookup .fields label{min-width:0;margin:4px 0}}
+.wellBar{justify-content:flex-start;gap:20px;flex-wrap:wrap}.wellBar input{max-width:190px}.wellBar label{margin:6px 0}.tabbar{flex-wrap:wrap}
+@media(max-width:760px){.wellBar,.tabbar{gap:6px 12px}.wellBar input{max-width:136px}.tabbar button{font-size:13px}}
+.wellBar label{display:grid}
+@media(max-width:495px){.tabbar{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.tabbar button{justify-content:center}.wellBar label{flex:1 1 120px}.wellBar input{max-width:100%;width:100%}.wellBar .link{margin-top:0}#lookup td,#lookup th{padding-right:10px}}
+</style>
+<header><nav><div class="brand"><svg viewBox="0 0 57 41" aria-hidden="true"><path d="M3 24H18L25 3L34 38L40 21H54" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="4.5"/></svg>Methane Bid</div><div class="actions"><span class="state">Local calculation</span>
+<button id="import"><svg viewBox="0 0 24 24"><path d="M12 16V3m-6 6 6-6 6 6M3 15v6h18v-6"/></svg>Import CSV</button>
+<button class="primary" id="export"><svg viewBox="0 0 24 24"><path d="M12 3v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg>Export results</button></div></nav></header>
+<div class="wrap"><h1>Recovery economics</h1>
+<p class="sub">Test the value of extra methane against the best use of gas already collected.</p>
+<div class="tabbar"><button id="pilotTab" aria-pressed="true">Site model</button><button id="siteTab" aria-pressed="false">Power outlets</button><button id="reviewTab" aria-pressed="false">Well records</button><button id="guideTab" aria-pressed="false">Trial guide</button></div>
+<input type="file" id="file" hidden accept="text/csv,.csv">
+<main id="pilot">
+<aside><div class="row"><h2>Site inputs</h2><button class="link" id="reset">Reset</button></div>
+<form id="inputs" onsubmit="return false">
+<div id="basic" class="fields"><label>Profile<select id="preset"><option>Spare engine</option><option>US average price</option><option>Low headroom</option><option>Existing heat link</option><option>Full outlets</option></select></label></div>
+<button class="link" id="template" type="button">Get CSV template</button>
+<button class="link" id="inputCopy" type="button">Save current blocks</button>
+<details><summary>Finance &amp; performance</summary><div id="extra" class="fields"></div>
+<small>Cap the modeled life at the earlier of equipment retirement and the next committed recovery upgrade.</small></details></form>
+</aside>
+<section><div role="alert" id="status" hidden></div><div id="results">
+<div class="stats" aria-live="polite">
+<div><b>Annual value</b><strong id="annual"></strong><span>After capital &amp; service</span></div>
+<div><b>Net methane</b><strong id="net"></strong><span>Year 1 · t CH₄ modeled</span></div>
+<div><b>Bid ceiling</b><strong id="ceiling"></strong><span>Collection only · all tests</span></div></div>
+<h2>Discounted value over time</h2>
+<svg id="chart" role="img" aria-label="Cumulative incremental present value in dollars, including capital, by year"></svg>
+<div class="legend"></div>
+<div class="scroll"><table><thead><tr><th>Scenario</th><th>Reference</th><th>Provider NPV</th><th>Buyer NPV</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div id="outcome" class="notice" role="status"></div>
+<p id="caption" class="note"></p>
+<details><summary>Compare hardware bids</summary><div class="scroll">
+<table><thead><tr><th>Design</th><th>Base NPV</th><th>Lowest provider NPV</th></tr></thead><tbody id="hardware"></tbody></table></div>
+<p>Each design competes against the stronger of current use or a heat connection without added collection. Choose a design that passes every test, then prefer the higher minimum provider return. If both fail, show the less adverse bid for diagnosis. “Both” adds collection and the boiler connection.</p></details>
+<details><summary>Year 1 mass balance</summary><p id="mass"></p><p>Keep stack slip outside the fugitive readings. Credit only the smaller of extra collection and lower fugitives per block, less the change in stack losses. Full exports include signed effects and cash by year.</p></details>
+<details><summary>Assumptions &amp; limits</summary><p>The quoted case uses your fields. The 80% gain case cuts positive changes in collection and fugitive reduction by 20%. The combined stress also cuts energy revenues by 20% with collection power costs held at the entered rate and raises both capital bids by 20%. Two additional stresses vary the gas decline. The bid ceiling includes the buyer share and divides out the overrun.</p>
+<p>All profiles are hypothetical. The six Danish measurement dates supply rate differences only. The example is not a Danish plant forecast. Net electricity credit is the avoidable price or signed export price, excluding incentives. Annual value is total NPV converted to an annuity. Buyer gets the entered share of positive incremental annual cash flow. Check the guide before replacing data.</p></details>
+</div></section>
+</main>
+<section id="lookup" hidden><h2>Check your power agreement</h2>
+<div class="outlet-controls" style="margin:12px 0">
+<button id="outletFile" class="primary">Import monthly site CSV</button>
+<button id="outletTemplate" class="link">Get site template</button>
+<button id="outletCopy" hidden>Save local inputs</button>
+<label style="max-width:240px">Net MWh per t CH₄<input id="efficiency" type="number" step="any" min="0" max="10" value="4.360184138227884"></label></div>
+<p class="note" id="localStatus" role="status">For your site use a full non-leap year. Enter total methane collected and flared in metric tonnes, reserved generation in MWh, firm net MW and the monthly total usable MWh limit before subtracting reservations. See the guide.</p>
+<p class="note" id="historical">Historical EIA and EPA records for 107 candidate pairs. Verify ownership, monthly output, current projects and export rights. No site has demonstrated an additional cut here.</p>
+<div class="fields">
+<label>Plant or state<input id="query" placeholder="Name or ID"></label>
+<label>Power ($/MWh)<input id="usd" type="number" value="75"></label>
+<label>Variable ($/MWh)<input id="var" type="number" value="35"></label>
+<label>Annual cost ($)<input id="charge" type="number" value="75000"></label>
+<label>Gas gain (%)<input id="gain" type="number" value="5"></label>
+<label>Uptime (%)<input id="up" type="number" value="85"></label>
+<label>Paid output (%)<input id="paid" type="number" value="100"></label>
+<label>Revenue share (%)<input id="share" type="number" value="0"></label></div>
+<div class="outlet-controls"><label>Prior generation to reserve<select id="mode"><option value="monthly">Higher each month</option><option value="higher">Higher annual total</option><option value="annual">2025 annual total</option></select></label>
+<button id="jed" type="button">Try JED with revenue sharing</button><button id="lean" type="button">Try capped service</button><button id="annualCase" type="button">Annual comparison</button><button id="clear" type="button" class="link">Reset</button></div>
+<p class="note" id="oldProfile">Monthly stress uses 2022 and 2025 and the November 2026 generator list. One site lacks monthly data. Most monthly profiles are estimates. Revenue share is paid to a third party on collected sales. Charge variable costs even on unpaid energy.</p>
+<p class="notice" id="siteSummary"></p>
+<div id="quote" hidden><h2 id="plantName"></h2><p id="plantDetail"></p>
+<details id="calendar" hidden><summary>Where is the outlet limiting recovery?</summary>
+<p id="lost"></p><div class="scroll"><table><thead><tr><th>Month</th><th>After reservations</th><th>Offered</th><th>Usable</th><th>Blocked</th></tr></thead><tbody id="calendarRows"></tbody></table></div>
+<p>All values are net MWh. Negative room flags shortfalls against prior commitments or flare reservations. Resolve these before any bid. The annual estimate also caps use by total room including those shortfalls.</p>
+<button id="monthlySave">Export monthly balance</button></details>
+<details id="terms"><summary>Compare a fee paid only on verified gains</summary>
+<p>Replace the annual charge with a fee capped at that amount and 80% of positive operating surplus. The provider bears all additional fixed costs, even on failure. Require incremental collection, lower total methane and extra paid output. No payment can be approved here.</p>
+<div class="fields">
+<label>Repair hours / yr<input id="labor" type="number" value="48"></label>
+<label>Hourly cost ($)<input id="wage" type="number" value="106.25"></label>
+<label>Extra trips / yr<input id="trips" type="number" value="0"></label>
+<label>Per trip ($)<input id="travel" type="number" value="1550"></label>
+<label>Surveys / yr<input id="surveys" type="number" value="4"></label>
+<label>Per survey ($)<input id="surveyCost" type="number" value="3300"></label>
+<label>Other costs ($/yr)<input id="other" type="number" value="2500"></label></div>
+<p id="feeResult" class="notice"></p>
+<h2>What survives measurement error?</h2>
+<p>Allow for four site periods in a full-year matched comparison. Enter the maximum error per period as a rate. The plant table uses unadjusted values. With zero error entered, you are assuming perfect measurement. This test also caps paid output by extra gas.</p>
+<div class="fields"><label>Collection (kg CH₄/h)<input id="gasError" type="number" value="1.5"></label>
+<label>Paid output (kW)<input id="powerError" type="number" value="2.5"></label>
+<label>Variable cost ($/h)<input id="varError" type="number" value="0.25"></label></div>
+<p id="afterError" class="notice"></p>
+<p>Independent emissions evidence is still required. For a positive result the measured total methane decrease must exceed four times its own per-period error bound. A missing or failed test means no fee.</p>
+<p>Illustrative costs. Use actual incremental labor, extra dispatches, qualified independent measurement and all remaining costs including parts, analysis and annualized startup. Four surveys may be insufficient. Include all costs across both sites, net of existing obligations.</p></details></div>
+<p class="note" id="publicFoot">Select a plant for its contract threshold. Trail Ridge requires a replacement power agreement check. The modeled prices are hypothetical.</p>
+<div class="scroll"><table><thead><tr><th>Power plant</th><th>State</th><th>EIA ID</th><th>EPA ID</th><th>Intake t CH₄/yr</th><th>Extra MWh/yr</th><th>Floor $/MWh</th><th>Margin $/yr</th></tr></thead><tbody id="pairs"></tbody></table></div></section>
+<section id="wellPage" hidden>
+<h2>Which records merit review?</h2>
+<p>Import initial well readings to prioritize a limited desk review. Use one local time convention. Exclude duplicate adjustment readings and common header totals.</p>
+<div class="row wellBar">
+<label>Last known month<input type="month" id="cutoff"></label>
+<label>Review budget<input type="number" id="slots" value="3"></label>
+<button id="wellFile">Import well CSV</button>
+<button id="wellTemplate" class="link">Get well template</button>
+<button id="wellReset" class="link">Reset</button></div>
+<p class="notice" id="wellSummary" role="status"></p>
+<div class="scroll"><table><thead><tr><th>Well</th><th>Reference</th><th>Previous</th><th>Latest</th><th>Drop</th></tr></thead><tbody id="ranked"></tbody></table></div>
+<p class="note">All values in standard cubic feet of methane per minute. Multiply gas flow by measured methane fraction. Use the first reading per month. Rank positive drops from the median in months 1–3 to month 5. Month 4 provides context. Exclude missing histories, then review changes in meters and prior maintenance. No intervention or safety decision follows from this ranking.</p>
+<p class="note">At one site over 13 historical comparisons, ten records selected this way accounted for 44.1% of the following month’s observed shortfall on average, versus 36.7% for the largest historical flows. In 19 separate earlier comparisons this narrowed to 54.5% versus 51.9%. This cannot establish avoidable emissions, probable recovery or sales. The provided example uses constructed measurements.</p>
+</section>
+<section id="guide" hidden><h2>Run a site trial</h2>
+<ol>
+<li>Keep the controller in read-only mode. Obtain an all-in bid from the operator including conditioning, engineering, verification, downtime, monitoring and end-of-life costs. No handling instructions or live dispatch are provided.</li>
+<li>For the monthly site file, use January to December on a 365-day basis. Include scheduled work and future commitments in the baseline. Enter total collected methane including flares, then the methane in those flares separately. Reserve all non-flare competing supply as net generation equivalents, without summing overlapping uses. Set deliverable MWh to the total energy outlet after operational and export limits, including reservations. Gross-up is not required. Enter expected uptime separately. The lower of that adjusted rating and the deliverable ceiling applies. Put zero for no usable outlet. Do not extrapolate numerical results if records are incomplete.</li>
+<li>Match site periods with independent controls. Include existing repairs, future obligations, previously flared gas and all committed deliveries in the reference. Require equal service and documented gas rights.</li>
+<li>Use plain CSV. Check the energy value and the separate collection power price. Enter one row per disjoint time block. Use the template header and unique letter or digit IDs. Weight blocks to 8,760 hours, including shutdowns. Enter methane mass in kg/h at the common inlet before routing, diffuse site losses outside the stacks, and total coincident engine and boiler intake limits. Use zero capacity if an outlet is unavailable. Confirm enough compliant fallback flaring capacity for every block.</li>
+<li>First compare power and boiler alternatives on the same hourly blocks. Never add the full sale of gas to the full value of heat or power from that gas. Verify pressure, quality, export, safety and connection constraints separately with qualified personnel.</li>
+<li>Export a ledger. Reject any proposal with negative downside returns, no buyer savings, missing input evidence or no independently measured net reduction. Require a second period and independent review before procurement.</li>
+</ol>
+<p class="note">Evidence sources include Aghdam et al. (2018), doi.org/10.1016/j.wasman.2017.11.049, table 5, US EIA industrial electricity prices (2025), Forms 860 and 923 and US EPA Landfill Methane Outreach Program. See the accompanying README for data provenance and limitations. The page reads files on device and makes no network requests.</p></section>
+<footer class="note"><p>Planning model · No subsidies or carbon credits · USD in one price year · No live controls</p></footer></div>
+<script>
+// All gas rates refer to methane mass, never wet gas volume.
+'use strict'
+const fields=['block','hours','base_kg_h','trial_kg_h','base_fugitive_kg_h','trial_fugitive_kg_h','engine_kg_h','boiler_kg_h']
+const settings={
+  capture:[155000,0,1e10,'Collection bid ($)'],
+  fixed:[21000,0,1e9,'Collection service ($/yr)'],
+  price:[0.0862,0,5,'Electricity ($/kWh)'],
+  fuel:[9,0,250,'Fuel saved ($/GJ)'],
+  heat:[65000,0,1e10,'Heat connection ($)'],
+  service:[4000,0,1e9,'Heat service ($/yr)'],
+  years:[10,1,30,'Life (years)'],
+  rate:[10,0,100,'Real discount rate (%)'],
+  decline:[4,0,100,'Annual gas decline (%)'],
+  kwh:[4.35,0,8,'Net power (kWh/kg)'],
+  variable:[0.025,0,3,'Power upkeep ($/kWh)'],
+  gj:[0.046,0,0.055,'Fuel displaced (GJ/kg)'],
+  treat:[0.035,0,10,'Heat treatment ($/kg)'],
+  aux:[0.2,0,10,'Collection load (kWh/kg)'],
+  auxPrice:[0.0862,0,5,'Collection power ($/kWh)'],
+  powerSlip:[1.6,0,100,'Power methane slip (%)'],
+  heatSlip:[1,0,100,'Boiler methane slip (%)'],
+  flareSlip:[1,0,100,'Flare methane slip (%)'],
+  buyer:[20,0,100,'Buyer share of gains (%)']
+}
+const defaults=Object.fromEntries(Object.entries(settings).map(([k,x])=>[k,x[0]]))
+function parse(text){
+  const lines=text.trim().split(/\r?\n/).map(l=>l.split(',').map(v=>v.trim()))
+  if(lines.shift().join(',')!==fields.join(','))throw Error('Use the exact header in the CSV template.')
+  if(!lines.length||lines.length>8760)throw Error('Enter 1 to 8,760 blocks.')
+  const ids=new Set()
+  let sum=0
+  const blocks=lines.map(([id,...values],i)=>{
+    if(!/^[a-zA-Z0-9][a-zA-Z0-9_-]{0,45}$/.test(id)||ids.has(id))throw Error('Use unique short block IDs. Check line '+(i+2)+'.')
+    ids.add(id)
+    if(values.length!==7||values.some(v=>!/^\d+(\.\d+)?$/.test(v)||+v>1e6))throw Error('Missing or invalid rate on line '+(i+2)+'. Use nonnegative numbers.')
+    const [hours,base,trial,air0,air1,engine,boiler]=values.map(Number)
+    if(!hours)throw Error('Block hours must be positive.')
+    sum+=hours
+    return {id,hours,base,trial,air0,air1,engine,boiler}
+  })
+  if(Math.abs(sum-8760)>1e-5)throw Error('Annual block hours sum to '+sum+'. Expected 8,760 including outages.')
+  return blocks
+}
+const options=['Existing','Heat only','Collection','Both']
+const cases=[{name:'Quoted',lift:1,tariff:1,cost:1},{name:'80% gain',lift:.8,tariff:1,cost:1},
+  {name:'Combined stress',lift:.8,tariff:.8,cost:1.2},
+  {name:'Stress with flat gas',lift:.8,tariff:.8,cost:1.2,decay:0},
+  {name:'Stress with faster decline',lift:.8,tariff:.8,cost:1.2,decay:2}]
+function dispatch(supply,engine,boiler,power,heat){
+  // Sort by marginal value above flaring. Each kg can go to one sink.
+  let e=0,h=0
+  if(power>=heat){
+    if(power>0)e=Math.min(engine,supply)
+    if(heat>0)h=Math.min(boiler,supply-e)
+  }else{
+    if(heat>0)h=Math.min(boiler,supply)
+    if(power>0)e=Math.min(engine,supply-h)
+  }
+  return {e,h,f:Math.max(0,supply-e-h)}
+}
+function run(blocks,p,c){
+  const elec=p.price*c.tariff, power=(elec-p.variable)*p.kwh, heat=p.fuel*c.tariff*p.gj-p.treat
+  const pv=Array.from({length:p.years},(_,i)=>(1+p.rate/100)**(-i-1))
+  const annuity=pv.reduce((a,b)=>a+b,0)
+  const plans=options.map((name,id)=>{
+    const add=id>=2, warm=id%2!==0
+    const cap=((add?p.capture:0)+(warm?p.heat:0))*c.cost
+    const fixed=(add?p.fixed:0)+(warm?p.service:0)
+    let total=-cap
+    const rows=[]
+    for(let i=0;i<p.years;i++){
+      const decline=Math.max(0,1-(c.decay??1)*p.decline/100)**i
+      let e=0,h=0,f=0,extra=0,load=0,air=0
+      for(const b of blocks){
+        const weight=b.hours*decline
+        // Preserve adverse effects in full.
+        const smaller=d=>add?Math.min(d,d*c.lift):0
+        const gain=smaller(b.trial-b.base), avoided=smaller(b.air0-b.air1)
+        const d=dispatch((b.base+gain)*decline,b.engine,warm?b.boiler:0,power,heat)
+        e+=d.e*b.hours;h+=d.h*b.hours;f+=d.f*b.hours
+        extra+=weight*gain;load+=weight*Math.max(0,gain)*p.aux
+        // Smaller paired improvement. Stack losses are outside this boundary.
+        air+=weight*Math.min(gain,avoided)
+      }
+      const stack=(e*p.powerSlip+h*p.heatSlip+f*p.flareSlip)/100
+      const cash=e*power+h*heat-load*p.auxPrice-fixed
+      total+=pv[i]*cash
+      rows.push({year:i+1,e,h,f,extra,air,stack,load,cash,total})
+    }
+    return {id,name,cap,fixed,total,rows}
+  })
+  const better=(a,b)=>a.total>=b.total?a:b
+  const ref=better(plans[0],plans[1]), chosen=better(plans[2],plans[3])
+  function compare(plan){
+    const npv=plan.total-ref.total
+    const rows=plan.rows.map((r,i)=>{
+      const b=ref.rows[i]
+      return {year:r.year,engine_delta_kg:r.e-b.e,boiler_delta_kg:r.h-b.h,flare_delta_kg:r.f-b.f,
+        extra_kg:r.extra,aux_kWh:r.load,air_bound_kg:r.air,stack_delta_kg:r.stack-b.stack,
+        net_CH4_t:(r.air-(r.stack-b.stack))/1000,cash_USD:r.cash-b.cash,cumulative_PV_USD:r.total-b.total}
+    })
+    // Customer keeps a share of positive after-service cash, operator bears losses.
+    // A forgone heat investment is not revenue to the provider.
+    const forgone=plan.id===2 && ref.id===1 ? ref.cap : 0
+    const retained=forgone+rows.reduce((s,r,i)=>s+Math.max(0,r.cash_USD)*pv[i]*p.buyer/100,0)
+    return {name:plan.name,ref:ref.name,rows,npv,annual:npv/annuity,
+      incrementalCapital:plan.cap-ref.cap,capLimit:p.capture*c.cost+npv,
+      sellerLimit:p.capture*c.cost+npv-retained,buyerPV:retained,
+      sellerPV:npv-retained,net:rows[0].net_CH4_t,
+      totalMethane:rows.reduce((s,r)=>s+r.net_CH4_t,0),
+      series:[ref.cap-plan.cap,...rows.map(r=>r.cumulative_PV_USD)]}
+  }
+  return {scenario:c.name,factor:c.cost,all:plans.map(compare),winner:chosen.id,ref:ref.id}
+}
+function evaluate(text,overrides={}){
+  const p={...defaults,...overrides}
+  if(overrides.auxPrice===undefined)p.auxPrice=p.price
+  for(const [k,[,min,max,label]] of Object.entries(settings)){
+    if(!Number.isFinite(p[k])||p[k]<min||p[k]>max||(k==='years'&&!Number.isInteger(p[k])))throw Error('Check '+label+' ('+min+' to '+max+').')
+  }
+  const blocks=parse(text)
+  const results=cases.map(c=>run(blocks,p,c))
+  // Choose a single installation against all scenarios before any investment.
+  const worst=id=>Math.min(...results.map(x=>x.all[id].sellerPV))
+  const viable=id=>results.every(x=>{
+    const v=x.all[id]
+    return v.rows.every(row=>row.net_CH4_t>0 && row.extra_kg>0 && row.air_bound_kg>0) && v.buyerPV>0 && v.sellerPV>0
+  })
+  const id=viable(2)!==viable(3)?(viable(2)?2:3):(worst(2)>=worst(3)?2:3)
+  const casesForChoice=results.map(x=>x.all[id])
+  return {p,blocks,results,id,pass:viable(id),chosen:casesForChoice[0],scenarios:casesForChoice}
+}
+function report(a){
+  const keys=Object.keys(a.chosen.rows[0])
+  const rows=[['scenario','design','counterfactual','selected_at_quote','annual_equivalent_USD','NPV_USD',
+    'collection_bid_limit_USD','seller_limit_after_overrun_USD','buyer_PV_USD',...keys,...Object.keys(settings)]]
+  for(const out of a.results){
+    for(const plan of out.all.slice(2)){
+      for(const r of plan.rows)rows.push([out.scenario,plan.name,plan.ref,Number(plan.name===a.chosen.name),
+        plan.annual,plan.npv,plan.capLimit,plan.sellerLimit,plan.buyerPV,...Object.values(r),...Object.keys(settings).map(k=>a.p[k])])
+    }
+  }
+  return rows.map(row=>row.map(v=>typeof v==='number'?+v.toFixed(6):v).join(',')).join('\r\n')+'\r\n'
+}
+if(typeof module!=='undefined')module.exports={evaluate,parse,dispatch,report,settings,defaults}
+
+// Historical gas and power are availability screens. A signed PPA sets marginal value.
+'use strict'
+function screenSite(s,sites,p){
+  const {price,variable,fixed,gain,uptime,paid,share,mode}=p
+  for(const [k,v] of Object.entries({price,variable,fixed,gain,uptime,paid,share})){
+    if(!Number.isFinite(v)||v<0||v>(['gain','uptime','paid','share'].includes(k)?100:1e10))
+      throw Error('Check costs and enter percentages between 0 and 100.')
+  }
+  if(!(Number.isFinite(sites.mwh)&&sites.mwh>0&&sites.mwh<=10))throw Error('Net power yield must be above 0 and at most 10 MWh per tonne.')
+  let volume,months=null
+  if(s.local){
+    months=s.local.map((b,i)=>{
+      const rating=b.limit*sites.hours[i]*uptime/100
+      const usable=Math.min(b.deliverable,rating)
+      const available=usable-b.committed-b.flare*sites.mwh
+      const extra=b.t*gain/100*sites.mwh
+      const accepted=Math.min(extra,Math.max(0,available))
+      return {month:i+1,rating,usable,committed:b.committed,flare:b.flare*sites.mwh,
+        available,extra,accepted,blocked:extra-accepted}
+    })
+    const annual=months.reduce((a,b)=>a+b.available,0)
+    const used=months.reduce((a,b)=>a+b.accepted,0)
+    volume=Math.max(0,Math.min(used,annual))/sites.mwh
+  }else if(mode==='monthly'){
+    if(!s.monthly)return null
+    const rated=s.monthly.limit*uptime/100,prior=s.monthly.used
+    const blocks=sites.hours.map((hours,i)=>{
+      const frac=hours/8760
+      const spare=(hours*rated-prior[i])/sites.mwh-s.flare*frac
+      return Math.min(s.t*gain/100*frac,Math.max(0,spare))
+    })
+    const annual=Math.max(0,(rated*8760-prior.reduce((a,b)=>a+b,0))/sites.mwh-s.flare)
+    volume=Math.min(annual,blocks.reduce((a,b)=>a+b,0))
+  }else{
+    volume=Math.min(s.t*gain/100,Math.max(0,(s.MW*8760*uptime/100-
+    (mode==='annual'?s.net:Math.max(s.net,s.prior)))/sites.mwh-s.flare))
+  }
+  const mwh=volume*sites.mwh,retained=paid/100*(1-share/100)
+  const margin=price*retained-variable
+  const operating=mwh*margin
+  const floor=mwh*retained>0?(variable+fixed/mwh)/retained:null
+  const minMWh=margin>0?fixed/margin:null
+  return {...s,months,intake:volume,mwh,netGain:operating-fixed,floor,minMWh,operating}
+}
+
+// Optional offer in place of a fixed charge. The provider pays all fixed costs.
+function offer(operating,cap,cost,verified){
+  if(![operating,cap,cost].every(Number.isFinite)||cap<0||cost<0||cost>1e10)
+    throw Error('Check the annual delivery cost.')
+  const fee=verified===true?Math.min(cap,.8*Math.max(0,operating)):0
+  return {fee,owner:operating-fee,provider:fee-cost,maxExpense:.8*fee}
+}
+
+// Four window errors, consistent with ../validation/validate.py. This is the
+// economic sensitivity if an independent site-wide methane test also passes.
+function verifiedEconomics(r,p,conversion,cost,errors){
+  const [gas,power,variable]=errors
+  if(errors.length!==3||!errors.every(x=>Number.isFinite(x)&&x>=0&&x<=1e7))
+    throw Error('Use nonnegative error bounds for all three signals.')
+  const kg=r.intake*1000-4*gas*8760
+  const paid=Math.min(r.mwh*p.paid/100-4*power*8.76,Math.max(0,kg)*conversion/1000)
+  const expense=r.mwh*p.variable+4*variable*8760
+  const retained=paid*(1-p.share/100)
+  const operating=retained*p.price-expense
+  const eligible=kg>0&&paid>0&&operating>0
+  const terms=offer(operating,p.fixed,cost,eligible)
+  const priceForCap=retained>0?(p.fixed/.8+expense)/retained:null
+  return {kg,paid,expense,operating,priceForCap,...terms}
+}
+
+// Invert the actual monthly constraint. With a positive marginal spread,
+// both affine bounds on the surplus rise with intake once intake is creditable.
+function minimumGain(s,sites,p,cost,errors){
+  if(p.fixed<=0)return null
+  function enough(gain){
+    const r=screenSite(s,sites,{...p,gain})
+    if(!r)return false
+    return verifiedEconomics(r,p,sites.mwh,cost,errors).operating>=p.fixed/.8
+  }
+  if(!enough(100))return null
+  let low=0,high=100
+  for(let i=0;i<40;i++){
+    const mid=(low+high)/2
+    if(enough(mid))high=mid
+    else low=mid
+  }
+  return high
+}
+
+// Private monthly records use direct gas and outlet limits instead of US profiles.
+function parseOutlet(text){
+  const rows=text.trim().split(/\r?\n/).map(l=>l.split(',').map(x=>x.trim()))
+  if(rows.shift().join(',')!=='month,collected_t_CH4,flare_t_CH4,committed_MWh,net_MW,deliverable_MWh'||rows.length!==12)
+    throw Error('Use the six-column site template with all 12 months in order.')
+  const local=rows.map(([month,...values],i)=>{
+    if(!/^\d{1,2}$/.test(month)||+month!==i+1||values.length!==5||values.some(x=>!/^\d+(\.\d+)?$/.test(x)||+x>1e8))
+      throw Error('Check month '+(i+1)+'. Enter nonnegative decimals and no blank cells.')
+    const [t,flare,committed,limit,deliverable]=values.map(Number)
+    if(flare>t)throw Error('Flared methane exceeds collection in month '+month+'.')
+    return {t,flare,committed,limit,deliverable}
+  })
+  return {name:'Local outlet',state:'Local',id:'LOCAL',epa:'',local}
+}
+if(typeof module!=='undefined')module.exports={screenSite,offer,verifiedEconomics,minimumGain,parseOutlet}
+
+'use strict'
+// Initial reading per point per month. All calculations are for record review only.
+function review(text,month,k){
+  const lines=text.trim().split(/\r?\n/)
+  if(lines.shift().trim()!=='well,timestamp,gas_scfm,methane_pct')throw Error('Use the four columns in the well template.')
+  if(!Number.isInteger(k)||k<1||k>10000)throw Error('Use an integer review budget of 1–10,000.')
+  if(!lines.length||lines.length>150000)throw Error('Import 1–150,000 initial readings.')
+  const serial=x=>Number(x.slice(0,4))*12+Number(x.slice(5,7))-1
+  const seen=new Set(),wells=new Map()
+  let last=0
+  for(let i=0;i<lines.length;i++){
+    const [name,t,g,p,...rest]=lines[i].split(',').map(s=>s.trim())
+    if(rest.length||!/^[A-Za-z0-9][A-Za-z0-9_-]{0,48}$/.test(name)||!/^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(t)||
+       !Number.isFinite(Date.parse(t+'Z'))||new Date(t+'Z').toISOString().slice(0,16)!==t||
+       ![g,p].every(s=>/^\d+(\.\d+)?$/.test(s))||+g>1e6||+p>100)
+      throw Error('Check well, time, flow and methane percent on line '+(i+2)+'.')
+    if(seen.has(name+' '+t))throw Error('Duplicate timestamp for '+name+'. Keep initial readings only.')
+    seen.add(name+' '+t)
+    const m=serial(t)
+    if(!wells.has(name))wells.set(name,new Map())
+    const h=wells.get(name)
+    if(!h.has(m)||t<h.get(m).t)h.set(m,{t,v:+g*+p/100})
+    last=Math.max(last,m)
+  }
+  if(month&&!/^\d{4}-(0[1-9]|1[0-2])$/.test(month))throw Error('Select a valid month.')
+  const end=month?serial(month):last
+  let complete=0
+  const results=[]
+  for(const [name,h] of wells){
+    const readings=[4,3,2,1,0].map(offset=>h.get(end-offset)?.v)
+    if(readings.includes(undefined))continue
+    complete++
+    const base=readings.slice(0,3).sort((a,b)=>a-b)[1],recent=readings[4]
+    if(base>recent)results.push({name,base,previous:readings[3],recent,drop:base-recent})
+  }
+  if(complete<2)throw Error('Use at least two wells with five consecutive months of initial readings.')
+  results.sort((x,y)=>y.drop-x.drop||(x.name<y.name?-1:1))
+  return {eligible:complete,flagged:results.length,excluded:wells.size-complete,
+    end:Math.floor(end/12)+'-'+String(1+end%12).padStart(2,'0'),picked:results.slice(0,k)}
+}
+if(typeof module!=='undefined')module.exports={review}
+
+const outletDemo="month,collected_t_CH4,flare_t_CH4,committed_MWh,net_MW,deliverable_MWh\n1,950,95,3300,8,5650\n2,930,92,3110,8,4800\n3,960,96,3400,8,5510\n4,940,97,3590,8,5450\n5,980,115,4080,8,4570\n6,1030,140,4220,8,4610\n7,1100,125,3750,8,5000\n8,1080,122,4210,8,5420\n9,1020,114,4100,8,4890\n10,990,105,3610,8,5450\n11,950,100,3450,8,5260\n12,920,94,3300,8,4730\n"
+const wellDemo="well,timestamp,gas_scfm,methane_pct\nP01,2026-01-06T10:00,98,47\nP01,2026-02-06T10:00,102,48\nP01,2026-03-06T10:00,100,49\nP01,2026-04-06T10:00,88,50\nP01,2026-05-06T10:00,62,51\nP02,2026-01-06T10:00,120,48\nP02,2026-02-06T10:00,103,50\nP02,2026-03-06T10:00,110,52\nP02,2026-04-06T10:00,101,47\nP02,2026-05-06T10:00,103,49\nP03,2026-01-06T10:00,97,49\nP03,2026-02-06T10:00,96,52\nP03,2026-03-06T10:00,120,48\nP03,2026-04-06T10:00,101,51\nP03,2026-05-06T10:00,80,47\nP04,2026-01-06T10:00,30,50\nP04,2026-02-06T10:00,45,47\nP04,2026-03-06T10:00,44,51\nP04,2026-04-06T10:00,40,48\nP04,2026-05-06T10:00,45,52\nP05,2026-01-06T10:00,42,51\nP05,2026-02-06T10:00,25,49\nP05,2026-03-06T10:00,31,47\nP05,2026-04-06T10:00,28,52\nP05,2026-05-06T10:00,30,50\nP06,2026-01-06T10:00,50,52\nP06,2026-02-06T10:00,55,51\nP06,2026-03-06T10:00,45,50\nP06,2026-04-06T10:00,37,49\nP06,2026-05-06T10:00,27,48\n"
+const raw="block,hours,base_kg_h,trial_kg_h,base_fugitive_kg_h,trial_fugitive_kg_h,engine_kg_h,boiler_kg_h\nBoth,6000,86.45,110.175,47.7,31.7,95,32\nPower,1500,86.45,110.175,47.7,31.7,95,0\nHeat,500,86.45,110.175,47.7,31.7,0,32\nNeither,760,86.45,110.175,47.7,31.7,0,0\n"
+const sites={
+ "mwh": 4.360184138227884,
+ "data": [
+  {
+   "monthly": {
+    "limit": 3.3000000000000003,
+    "reporting": "AA",
+    "used": [
+     498.245,
+     477.762,
+     509.938,
+     494.721,
+     452.109,
+     468.746,
+     515.396,
+     472.441,
+     431.552,
+     469.277,
+     466.782,
+     496.031
+    ]
+   },
+   "name": "Horry Land Fill Gas Site",
+   "state": "SC",
+   "id": "7958",
+   "epa": "1917",
+   "MW": 3.3,
+   "net": 4248.0,
+   "prior": 5753.0,
+   "t": 1813.9160394,
+   "flare": 437.3172841
+  },
+  {
+   "monthly": {
+    "limit": 2.9760000000000004,
+    "reporting": "AA",
+    "used": [
+     669.025,
+     622.521,
+     688.401,
+     706.872,
+     715.81,
+     666.472,
+     674.778,
+     669.375,
+     606.746,
+     618.942,
+     642.613,
+     676.355
+    ]
+   },
+   "name": "Grand River",
+   "state": "MI",
+   "id": "10532",
+   "epa": "1947",
+   "MW": 2.976,
+   "net": 7944.0,
+   "prior": 6768.0,
+   "t": 1825.5274103,
+   "flare": 0.0
+  },
+  {
+   "monthly": {
+    "limit": 4.743,
+    "reporting": "AA",
+    "used": [
+     3157.553,
+     2796.294,
+     3017.139,
+     2348.138,
+     2423.82,
+     2691.887,
+     2894.26,
+     3044.686,
+     2951.285,
+     2970.853,
+     2522.826,
+     2876.259
+    ]
+   },
+   "name": "Marina Landfill Gas",
+   "state": "CA",
+   "id": "10748",
+   "epa": "217",
+   "MW": 4.743,
+   "net": 9535.0,
+   "prior": 33695.0,
+   "t": 9829.2425839,
+   "flare": 3668.562919
+  },
+  {
+   "monthly": {
+    "limit": 0.0,
+    "reporting": "AA",
+    "used": [
+     5696.64,
+     5076.89,
+     5896.855,
+     5987.81,
+     6660.741,
+     6377.565,
+     6430.254,
+     6420.557,
+     6325.572,
+     6110.577,
+     6056.194,
+     6360.345
+    ]
+   },
+   "name": "High Acres Gas Recovery",
+   "state": "NY",
+   "id": "50568",
+   "epa": "972",
+   "MW": 8.928,
+   "net": 61510.0,
+   "prior": 73400.0,
+   "t": 35272.2774349,
+   "flare": 20130.4754901
+  },
+  {
+   "monthly": {
+    "limit": 4.464000000000001,
+    "reporting": "AA",
+    "used": [
+     2898.051,
+     2721.421,
+     2866.211,
+     2750.119,
+     2857.316,
+     2793.759,
+     2901.114,
+     2870.731,
+     2707.09,
+     2809.077,
+     2872.454,
+     2914.657
+    ]
+   },
+   "name": "Chestnut Ridge Gas Recovery",
+   "state": "TN",
+   "id": "50570",
+   "epa": "1346",
+   "MW": 4.464,
+   "net": 33962.0,
+   "prior": 22336.0,
+   "t": 9139.8857171,
+   "flare": 3650.2284383
+  },
+  {
+   "monthly": {
+    "limit": 1.4880000000000002,
+    "reporting": "AA",
+    "used": [
+     1360.23,
+     1286.83,
+     1423.499,
+     1329.089,
+     1320.192,
+     1210.373,
+     1212.564,
+     1174.57,
+     1244.405,
+     1235.06,
+     1239.414,
+     1025.774
+    ]
+   },
+   "name": "Tazewell Gas Recovery",
+   "state": "IL",
+   "id": "50721",
+   "epa": "518",
+   "MW": 1.488,
+   "net": 10720.0,
+   "prior": 15062.0,
+   "t": 3669.0531458,
+   "flare": 0.0
+  },
+  {
+   "monthly": {
+    "limit": 3.3,
+    "reporting": "AA",
+    "used": [
+     1704.3,
+     1509.31,
+     1628.512,
+     1267.416,
+     1414.245,
+     1452.956,
+     1562.187,
+     1643.381,
+     1592.967,
+     1603.529,
+     1361.705,
+     1552.471
+    ]
+   },
+   "name": "MM Yolo Power",
+   "state": "CA",
+   "id": "54567",
+   "epa": "327",
+   "MW": 3.3,
+   "net": 16206.0,
+   "prior": 18187.0,
+   "t": 6186.2695016,
+   "flare": 1630.2560862
+  },
+  {
+   "monthly": {
+    "limit": 6.696000000000001,
+    "reporting": "AA",
+    "used": [
+     3530.459,
+     3445.508,
+     4344.406,
+     4204.836,
+     4221.357,
+     3970.025,
+     4002.499,
+     3885.796,
+     3968.736,
+     3910.604,
+     3795.181,
+     3922.593
+    ]
+   },
+   "name": "Pheasant Run Landfill Gas Recovery",
+   "state": "WI",
+   "id": "54661",
+   "epa": "1689",
+   "MW": 6.696,
+   "net": 47202.0,
+   "prior": 39739.0,
+   "t": 9477.9180763,
+   "flare": 129.5879418
+  },
+  {
+   "monthly": {
+    "limit": 10.416000000000002,
+    "reporting": "MM",
+    "used": [
+     7405.0,
+     6570.0,
+     7303.0,
+     7111.0,
+     7584.0,
+     6943.0,
+     7477.0,
+     7203.0,
+     7172.0,
+     7308.0,
+     6897.0,
+     7477.0
+    ]
+   },
+   "name": "Metro Methane Recovery Facility",
+   "state": "IA",
+   "id": "54700",
+   "epa": "624",
+   "MW": 10.416,
+   "net": 82993.0,
+   "prior": 84172.0,
+   "t": 17564.1244067,
+   "flare": 22.1862624
+  },
+  {
+   "monthly": {
+    "limit": 2.9760000000000004,
+    "reporting": "AA",
+    "used": [
+     1598.713,
+     1831.538,
+     1979.458,
+     1993.308,
+     1988.641,
+     1851.017,
+     1938.012,
+     1951.771,
+     1800.231,
+     1969.818,
+     2002.362,
+     1868.131
+    ]
+   },
+   "name": "I 95 Landfill Phase II",
+   "state": "VA",
+   "id": "54723",
+   "epa": "1580",
+   "MW": 2.976,
+   "net": 12938.0,
+   "prior": 22773.0,
+   "t": 6474.4948222,
+   "flare": 35.016197
+  },
+  {
+   "monthly": {
+    "limit": 5.952000000000001,
+    "reporting": "AA",
+    "used": [
+     3189.996,
+     3371.712,
+     3519.605,
+     3370.455,
+     3413.072,
+     3177.823,
+     3217.429,
+     3191.664,
+     3060.863,
+     3239.812,
+     3466.073,
+     3224.946
+    ]
+   },
+   "name": "Coopersville",
+   "state": "MI",
+   "id": "54756",
+   "epa": "1883",
+   "MW": 5.952,
+   "net": 37878.0,
+   "prior": 36657.0,
+   "t": 9563.2945678,
+   "flare": 186.7974044
+  },
+  {
+   "monthly": {
+    "limit": 6.696000000000001,
+    "reporting": "AA",
+    "used": [
+     4442.702,
+     4818.191,
+     5029.529,
+     4612.246,
+     4695.006,
+     4292.666,
+     4262.214,
+     4228.083,
+     4373.985,
+     4629.705,
+     4953.032,
+     4272.173
+    ]
+   },
+   "name": "Grand Blanc Generating Station",
+   "state": "MI",
+   "id": "54757",
+   "epa": "1880",
+   "MW": 6.696,
+   "net": 50178.0,
+   "prior": 52383.0,
+   "t": 12762.9976124,
+   "flare": 708.8678917
+  },
+  {
+   "monthly": {
+    "limit": 2.2320000000000007,
+    "reporting": "AA",
+    "used": [
+     824.372,
+     894.046,
+     933.261,
+     855.832,
+     871.188,
+     796.532,
+     673.057,
+     642.15,
+     811.621,
+     859.071,
+     919.067,
+     639.803
+    ]
+   },
+   "name": "Adrian Energy Associates LLC",
+   "state": "MI",
+   "id": "54903",
+   "epa": "1902",
+   "MW": 2.232,
+   "net": 2136.0,
+   "prior": 9720.0,
+   "t": 2609.3509733,
+   "flare": 38.994037
+  },
+  {
+   "monthly": {
+    "limit": 6.510000000000001,
+    "reporting": "AA",
+    "used": [
+     4191.848,
+     4172.307,
+     4355.315,
+     4428.983,
+     4484.985,
+     4175.854,
+     4227.897,
+     4194.041,
+     3801.633,
+     4009.088,
+     4289.072,
+     4237.776
+    ]
+   },
+   "name": "Brent Run Generating Station",
+   "state": "MI",
+   "id": "54910",
+   "epa": "1891",
+   "MW": 6.51,
+   "net": 49774.0,
+   "prior": 45361.0,
+   "t": 10970.3924306,
+   "flare": 339.0408257
+  },
+  {
+   "monthly": {
+    "limit": 5.58,
+    "reporting": "AA",
+    "used": [
+     2997.313,
+     2575.401,
+     3409.999,
+     3189.512,
+     3205.492,
+     3046.256,
+     3072.833,
+     2849.66,
+     2588.258,
+     2915.366,
+     3166.063,
+     3120.61
+    ]
+   },
+   "name": "Lakeview Gas Recovery",
+   "state": "PA",
+   "id": "55074",
+   "epa": "1290",
+   "MW": 5.58,
+   "net": 32635.0,
+   "prior": 35804.0,
+   "t": 8500.0277464,
+   "flare": 410.78201
+  },
+  {
+   "monthly": {
+    "limit": 5.487000000000001,
+    "reporting": "AA",
+    "used": [
+     550.497,
+     486.73,
+     537.33,
+     569.905,
+     599.133,
+     588.97,
+     630.308,
+     629.715,
+     566.767,
+     565.584,
+     538.141,
+     574.92
+    ]
+   },
+   "name": "MM Albany Energy",
+   "state": "NY",
+   "id": "55155",
+   "epa": "985",
+   "MW": 5.487,
+   "net": 6838.0,
+   "prior": 1937.0,
+   "t": 7731.1981189,
+   "flare": 7312.9366492
+  },
+  {
+   "monthly": {
+    "limit": 4.464000000000001,
+    "reporting": "AA",
+    "used": [
+     3107.562,
+     2722.566,
+     3432.856,
+     3322.571,
+     3335.625,
+     3137.028,
+     3162.688,
+     3111.44,
+     3136.01,
+     3231.671,
+     3119.798,
+     3235.883
+    ]
+   },
+   "name": "Ridgeview",
+   "state": "WI",
+   "id": "55925",
+   "epa": "1695",
+   "MW": 4.464,
+   "net": 37298.0,
+   "prior": 35793.0,
+   "t": 8419.0983119,
+   "flare": 10.4628397
+  },
+  {
+   "monthly": {
+    "limit": 5.300999999999999,
+    "reporting": "AA",
+    "used": [
+     1016.151,
+     976.476,
+     1001.04,
+     1054.162,
+     991.442,
+     937.727,
+     980.881,
+     989.295,
+     883.511,
+     940.043,
+     1040.617,
+     987.655
+    ]
+   },
+   "name": "Lee County Landfill",
+   "state": "SC",
+   "id": "56120",
+   "epa": "2094",
+   "MW": 5.301,
+   "net": 11799.0,
+   "prior": 3498.0,
+   "t": 11785.9476713,
+   "flare": 8958.4317843
+  },
+  {
+   "monthly": {
+    "limit": 2.9760000000000004,
+    "reporting": "AA",
+    "used": [
+     1376.085,
+     1319.514,
+     1408.38,
+     1366.351,
+     1248.663,
+     1294.614,
+     1423.453,
+     1304.817,
+     1191.887,
+     1296.078,
+     1289.187,
+     1369.971
+    ]
+   },
+   "name": "Richland County Landfill",
+   "state": "SC",
+   "id": "56122",
+   "epa": "1854",
+   "MW": 2.976,
+   "net": 5063.0,
+   "prior": 15889.0,
+   "t": 20989.4228021,
+   "flare": 13291.4200379
+  },
+  {
+   "monthly": {
+    "limit": 10.416000000000002,
+    "reporting": "AA",
+    "used": [
+     6252.624,
+     5528.347,
+     6239.66,
+     6473.06,
+     7047.953,
+     6748.316,
+     7159.133,
+     7152.392,
+     6693.3,
+     6465.806,
+     6408.262,
+     6730.094
+    ]
+   },
+   "name": "Ontario LFGTE",
+   "state": "NY",
+   "id": "56250",
+   "epa": "1006",
+   "MW": 10.416,
+   "net": 77667.0,
+   "prior": 77667.0,
+   "t": 24252.9883868,
+   "flare": 6836.1631143
+  },
+  {
+   "monthly": {
+    "limit": 2.2320000000000007,
+    "reporting": "AA",
+    "used": [
+     1575.659,
+     1479.626,
+     1558.347,
+     1495.228,
+     1553.511,
+     1518.955,
+     1577.324,
+     1560.804,
+     1471.834,
+     1527.284,
+     1561.741,
+     1584.687
+    ]
+   },
+   "name": "Green Valley LFGTE",
+   "state": "KY",
+   "id": "56278",
+   "epa": "672",
+   "MW": 2.232,
+   "net": 18465.0,
+   "prior": 16336.0,
+   "t": 5367.9829975,
+   "flare": 1903.8446364
+  },
+  {
+   "monthly": {
+    "limit": 5.952000000000001,
+    "reporting": "AA",
+    "used": [
+     3199.693,
+     2829.054,
+     3123.161,
+     3312.498,
+     3482.385,
+     3423.314,
+     3663.586,
+     3660.136,
+     3294.262,
+     3287.384,
+     3127.876,
+     3341.651
+    ]
+   },
+   "name": "Colonie LFGTE Facility",
+   "state": "NY",
+   "id": "56324",
+   "epa": "988",
+   "MW": 5.952,
+   "net": 39745.0,
+   "prior": 37010.0,
+   "t": 10269.9564391,
+   "flare": 308.3526306
+  },
+  {
+   "monthly": {
+    "limit": 2.9760000000000004,
+    "reporting": "AA",
+    "used": [
+     2049.507,
+     1924.595,
+     2026.99,
+     1944.89,
+     2020.7,
+     1975.753,
+     2051.674,
+     2030.187,
+     1914.46,
+     1986.586,
+     2031.406,
+     2061.252
+    ]
+   },
+   "name": "Pendleton County LFGTE",
+   "state": "KY",
+   "id": "56327",
+   "epa": "682",
+   "MW": 2.976,
+   "net": 24018.0,
+   "prior": 20044.0,
+   "t": 6121.3074529,
+   "flare": 1768.2199023
+  },
+  {
+   "monthly": {
+    "limit": 3.0690000000000004,
+    "reporting": "AA",
+    "used": [
+     313.823,
+     296.888,
+     328.42,
+     306.638,
+     304.586,
+     279.249,
+     279.754,
+     274.946,
+     287.101,
+     284.944,
+     285.949,
+     277.813
+    ]
+   },
+   "name": "Beecher Gas Recovery",
+   "state": "IL",
+   "id": "56419",
+   "epa": "521",
+   "MW": 3.069,
+   "net": 3263.0,
+   "prior": 3475.0,
+   "t": 1448.4800044,
+   "flare": 751.1884674
+  },
+  {
+   "monthly": {
+    "limit": 4.65,
+    "reporting": "AA",
+    "used": [
+     2416.137,
+     2316.81,
+     2472.842,
+     2399.048,
+     2192.411,
+     2273.09,
+     2499.307,
+     2291.005,
+     2092.722,
+     2275.662,
+     2263.563,
+     2405.403
+    ]
+   },
+   "name": "Ameresco Delaware South",
+   "state": "DE",
+   "id": "56429",
+   "epa": "1832",
+   "MW": 4.65,
+   "net": 22631.0,
+   "prior": 27898.0,
+   "t": 10127.7206469,
+   "flare": 4103.534118
+  },
+  {
+   "monthly": {
+    "limit": 4.65,
+    "reporting": "AA",
+    "used": [
+     2639.32,
+     2530.819,
+     2701.264,
+     2620.653,
+     2394.929,
+     2483.061,
+     2730.174,
+     2502.63,
+     2286.032,
+     2485.87,
+     2472.653,
+     2627.595
+    ]
+   },
+   "name": "Ameresco Delaware Central",
+   "state": "DE",
+   "id": "56430",
+   "epa": "1831",
+   "MW": 4.65,
+   "net": 26592.0,
+   "prior": 30475.0,
+   "t": 10327.9992872,
+   "flare": 3947.9501515
+  },
+  {
+   "monthly": {
+    "limit": 2.9760000000000004,
+    "reporting": "AA",
+    "used": [
+     2134.444,
+     2019.269,
+     2233.727,
+     2085.581,
+     2072.01,
+     1929.195,
+     1953.239,
+     1937.597,
+     1952.697,
+     1938.032,
+     1944.865,
+     1957.802
+    ]
+   },
+   "name": "Oak Ridge LFGTE",
+   "state": "IN",
+   "id": "56463",
+   "epa": "556",
+   "MW": 2.976,
+   "net": 22995.0,
+   "prior": 23635.0,
+   "t": 5637.2225361,
+   "flare": 7.2973755
+  },
+  {
+   "monthly": {
+    "limit": 2.9760000000000004,
+    "reporting": "AA",
+    "used": [
+     1171.67,
+     996.555,
+     1332.989,
+     1246.799,
+     1253.046,
+     1190.8,
+     1201.189,
+     1113.949,
+     891.871,
+     1139.634,
+     1237.633,
+     1219.865
+    ]
+   },
+   "name": "GLRA Landfill",
+   "state": "PA",
+   "id": "56512",
+   "epa": "1265",
+   "MW": 2.976,
+   "net": 10418.0,
+   "prior": 13996.0,
+   "t": 3027.5424106,
+   "flare": 21.471932
+  },
+  {
+   "monthly": {
+    "limit": 5.952000000000001,
+    "reporting": "AA",
+    "used": [
+     2912.132,
+     2418.856,
+     2993.279,
+     2897.116,
+     2908.499,
+     2735.333,
+     2777.327,
+     2915.763,
+     2927.325,
+     3028.433,
+     2923.595,
+     3032.38
+    ]
+   },
+   "name": "Deertrack Park Gas Recovery",
+   "state": "WI",
+   "id": "56520",
+   "epa": "1661",
+   "MW": 5.952,
+   "net": 32522.0,
+   "prior": 33542.0,
+   "t": 7867.1800183,
+   "flare": 0.0
+  },
+  {
+   "monthly": {
+    "limit": 3.72,
+    "reporting": "AA",
+    "used": [
+     2401.609,
+     2323.598,
+     2751.545,
+     2267.929,
+     2867.21,
+     2814.858,
+     2670.03,
+     2929.072,
+     2960.5,
+     2659.859,
+     2622.095,
+     2394.695
+    ]
+   },
+   "name": "Lake Mills Gas Recovery",
+   "state": "IA",
+   "id": "56521",
+   "epa": "623",
+   "MW": 3.72,
+   "net": 31663.0,
+   "prior": 12887.0,
+   "t": 3187.9446057,
+   "flare": 188.7373017
+  },
+  {
+   "monthly": {
+    "limit": 4.464000000000001,
+    "reporting": "AA",
+    "used": [
+     2921.32,
+     2742.714,
+     2946.061,
+     2967.83,
+     2534.668,
+     2607.987,
+     2857.491,
+     2652.519,
+     2324.699,
+     2553.878,
+     2999.562,
+     2834.329
+    ]
+   },
+   "name": "Springhill Gas Recovery Plant",
+   "state": "FL",
+   "id": "56522",
+   "epa": "409",
+   "MW": 4.464,
+   "net": 32399.0,
+   "prior": 31950.0,
+   "t": 9965.0353958,
+   "flare": 1155.3664227
+  },
+  {
+   "monthly": {
+    "limit": 4.464000000000001,
+    "reporting": "AA",
+    "used": [
+     2546.653,
+     2391.44,
+     2518.673,
+     2416.658,
+     2510.858,
+     2455.007,
+     2549.345,
+     2522.645,
+     2378.847,
+     2468.468,
+     2524.16,
+     2561.246
+    ]
+   },
+   "name": "Two Pine Landfill Gas Recovery",
+   "state": "AR",
+   "id": "56523",
+   "epa": "2043",
+   "MW": 4.464,
+   "net": 29844.0,
+   "prior": 24153.0,
+   "t": 7980.5834738,
+   "flare": 2513.098451
+  },
+  {
+   "monthly": {
+    "limit": 2.9760000000000004,
+    "reporting": "AA",
+    "used": [
+     1466.744,
+     1397.196,
+     1761.711,
+     1705.114,
+     1711.813,
+     1609.895,
+     1623.063,
+     1575.739,
+     1609.372,
+     1585.799,
+     1538.993,
+     1590.66
+    ]
+   },
+   "name": "Timberline Trail Gas Recovery",
+   "state": "WI",
+   "id": "56525",
+   "epa": "2407",
+   "MW": 2.976,
+   "net": 19141.0,
+   "prior": 16894.0,
+   "t": 4456.1612281,
+   "flare": 254.6377845
+  },
+  {
+   "monthly": {
+    "limit": 5.952000000000001,
+    "reporting": "AA",
+    "used": [
+     3477.511,
+     3099.186,
+     3599.733,
+     3655.256,
+     4066.046,
+     3893.182,
+     3925.346,
+     3919.427,
+     3861.443,
+     3730.199,
+     3697.001,
+     3882.67
+    ]
+   },
+   "name": "Chaffee Gas Recovery",
+   "state": "NY",
+   "id": "56526",
+   "epa": "987",
+   "MW": 5.952,
+   "net": 37364.0,
+   "prior": 44807.0,
+   "t": 10302.5495152,
+   "flare": 3.452597
+  },
+  {
+   "monthly": {
+    "limit": 4.464000000000001,
+    "reporting": "AA",
+    "used": [
+     2944.892,
+     2519.196,
+     2777.898,
+     3028.39,
+     3021.352,
+     3095.745,
+     2962.634,
+     2873.087,
+     2926.354,
+     3026.02,
+     2912.845,
+     2984.584
+    ]
+   },
+   "name": "Fitchburg Gas Recovery",
+   "state": "MA",
+   "id": "56527",
+   "epa": "787",
+   "MW": 4.464,
+   "net": 31670.0,
+   "prior": 34769.0,
+   "t": 10780.2334712,
+   "flare": 3484.0415674
+  },
+  {
+   "monthly": {
+    "limit": 4.464000000000001,
+    "reporting": "AA",
+    "used": [
+     2818.629,
+     2994.676,
+     3205.482,
+     3227.911,
+     3248.528,
+     2997.488,
+     3138.365,
+     3287.752,
+     3208.904,
+     3443.391,
+     3403.752,
+     3136.286
+    ]
+   },
+   "name": "Waste Management Bethel LFGTE",
+   "state": "VA",
+   "id": "56531",
+   "epa": "1584",
+   "MW": 4.464,
+   "net": 37317.0,
+   "prior": 36878.0,
+   "t": 12551.5207924,
+   "flare": 3880.8521149
+  },
+  {
+   "monthly": {
+    "limit": 3.72,
+    "reporting": "AA",
+    "used": [
+     2059.581,
+     1974.91,
+     2107.917,
+     2045.012,
+     1868.869,
+     1937.643,
+     2130.476,
+     1952.914,
+     1783.892,
+     1939.835,
+     1929.521,
+     2050.43
+    ]
+   },
+   "name": "Eastern Landfill Gas LLC",
+   "state": "MD",
+   "id": "56571",
+   "epa": "745",
+   "MW": 3.72,
+   "net": 19271.0,
+   "prior": 23781.0,
+   "t": 6736.9412186,
+   "flare": 1030.8768392
+  },
+  {
+   "monthly": {
+    "limit": 4.464000000000001,
+    "reporting": "AA",
+    "used": [
+     2597.945,
+     2363.347,
+     2673.187,
+     2744.913,
+     2779.62,
+     2588.033,
+     2620.287,
+     2599.304,
+     2356.105,
+     2403.465,
+     2495.384,
+     2626.41
+    ]
+   },
+   "name": "Bryon Center",
+   "state": "MI",
+   "id": "56851",
+   "epa": "2237",
+   "MW": 4.464,
+   "net": 30848.0,
+   "prior": 22767.0,
+   "t": 6570.4532084,
+   "flare": 1848.5330517
+  },
+  {
+   "monthly": {
+    "limit": 2.9760000000000004,
+    "reporting": "AA",
+    "used": [
+     1358.346,
+     1402.052,
+     1463.549,
+     1435.189,
+     1453.335,
+     1353.163,
+     1370.028,
+     1359.057,
+     1272.792,
+     1347.204,
+     1441.289,
+     1373.229
+    ]
+   },
+   "name": "Pinconning White Feather",
+   "state": "MI",
+   "id": "56852",
+   "epa": "1896",
+   "MW": 2.976,
+   "net": 16129.0,
+   "prior": 15243.0,
+   "t": 3398.0838071,
+   "flare": 125.9882767
+  },
+  {
+   "monthly": {
+    "limit": 4.464000000000001,
+    "reporting": "AA",
+    "used": [
+     3229.997,
+     2943.368,
+     3233.44,
+     3045.838,
+     3070.57,
+     3099.909,
+     3191.577,
+     3138.757,
+     2955.02,
+     3069.357,
+     2996.323,
+     3105.844
+    ]
+   },
+   "name": "Trans-Jordan Generating Station",
+   "state": "UT",
+   "id": "56853",
+   "epa": "1543",
+   "MW": 4.464,
+   "net": 35166.0,
+   "prior": 37080.0,
+   "t": 8758.9515133,
+   "flare": 0.0
+  },
+  {
+   "monthly": {
+    "limit": 7.44,
+    "reporting": "AA",
+    "used": [
+     1636.163,
+     1568.9,
+     1674.562,
+     1624.59,
+     1525.522,
+     1539.294,
+     1692.484,
+     1551.425,
+     1417.152,
+     1541.035,
+     1601.187,
+     1628.894
+    ]
+   },
+   "name": "Taylor",
+   "state": "GA",
+   "id": "56870",
+   "epa": "461",
+   "MW": 7.44,
+   "net": 18155.0,
+   "prior": 18892.0,
+   "t": 8430.947793,
+   "flare": 4437.1614396
+  },
+  {
+   "monthly": {
+    "limit": 2.325,
+    "reporting": "AA",
+    "used": [
+     405.262,
+     344.693,
+     461.06,
+     431.249,
+     433.409,
+     411.879,
+     415.473,
+     385.298,
+     308.484,
+     394.182,
+     428.078,
+     421.933
+    ]
+   },
+   "name": "SECCRA Community Landfill",
+   "state": "PA",
+   "id": "56873",
+   "epa": "1250",
+   "MW": 2.325,
+   "net": 2028.0,
+   "prior": 4841.0,
+   "t": 4594.8253681,
+   "flare": 4016.2177292
+  },
+  {
+   "monthly": {
+    "limit": 5.952000000000001,
+    "reporting": "AA",
+    "used": [
+     3982.13,
+     3386.977,
+     4530.411,
+     4237.479,
+     4258.71,
+     4047.154,
+     4082.463,
+     3785.964,
+     3268.097,
+     3873.258,
+     4206.326,
+     4145.939
+    ]
+   },
+   "name": "Cumberland County PA LFG Recovery",
+   "state": "PA",
+   "id": "56887",
+   "epa": "1260",
+   "MW": 5.952,
+   "net": 41207.0,
+   "prior": 47568.0,
+   "t": 11422.5635855,
+   "flare": 789.9654039
+  },
+  {
+   "monthly": {
+    "limit": 3.534,
+    "reporting": "AA",
+    "used": [
+     2226.638,
+     1971.887,
+     2127.623,
+     1655.857,
+     1709.227,
+     1898.262,
+     2040.971,
+     2147.048,
+     2081.183,
+     2094.983,
+     1779.044,
+     2028.277
+    ]
+   },
+   "name": "Ameresco Keller Canyon",
+   "state": "CA",
+   "id": "56897",
+   "epa": "184",
+   "MW": 3.534,
+   "net": 15823.0,
+   "prior": 23761.0,
+   "t": 16806.3178781,
+   "flare": 11665.5199666
+  },
+  {
+   "monthly": {
+    "limit": 5.952000000000001,
+    "reporting": "AA",
+    "used": [
+     2051.122,
+     1813.527,
+     2094.267,
+     2126.57,
+     2365.561,
+     2264.991,
+     2348.493,
+     2346.281,
+     2246.526,
+     2170.171,
+     2150.857,
+     2258.876
+    ]
+   },
+   "name": "DANC LFGTE Facility",
+   "state": "NY",
+   "id": "56958",
+   "epa": "989",
+   "MW": 5.952,
+   "net": 25478.0,
+   "prior": 26068.0,
+   "t": 5702.8989152,
+   "flare": 80.27113
+  },
+  {
+   "monthly": {
+    "limit": 2.9760000000000004,
+    "reporting": "AA",
+    "used": [
+     2237.273,
+     2149.918,
+     2204.002,
+     2320.96,
+     2182.87,
+     2064.604,
+     2159.618,
+     2178.142,
+     1945.237,
+     2069.705,
+     2291.14,
+     2174.531
+    ]
+   },
+   "name": "Iredell County LFG Facility",
+   "state": "NC",
+   "id": "56962",
+   "epa": "1098",
+   "MW": 2.976,
+   "net": 25978.0,
+   "prior": 23838.0,
+   "t": 4831.1356751,
+   "flare": 129.1747507
+  },
+  {
+   "monthly": {
+    "limit": 5.952000000000001,
+    "reporting": "AA",
+    "used": [
+     3748.5,
+     3314.289,
+     3658.841,
+     3880.652,
+     4079.679,
+     4010.475,
+     4291.958,
+     4287.917,
+     3859.289,
+     3851.231,
+     3664.364,
+     3914.805
+    ]
+   },
+   "name": "Clinton LFGTE Facility",
+   "state": "NY",
+   "id": "56986",
+   "epa": "999",
+   "MW": 5.952,
+   "net": 46562.0,
+   "prior": 43141.0,
+   "t": 9453.8129263,
+   "flare": 0.0
+  },
+  {
+   "monthly": {
+    "limit": 2.9760000000000004,
+    "reporting": "AA",
+    "used": [
+     1445.558,
+     1278.11,
+     1410.982,
+     1496.521,
+     1573.272,
+     1546.585,
+     1655.135,
+     1653.577,
+     1488.282,
+     1485.175,
+     1413.112,
+     1509.691
+    ]
+   },
+   "name": "Fulton LFGTE Facility",
+   "state": "NY",
+   "id": "57003",
+   "epa": "984",
+   "MW": 2.976,
+   "net": 17956.0,
+   "prior": 15737.0,
+   "t": 3458.9559639,
+   "flare": 0.0
+  },
+  {
+   "monthly": {
+    "limit": 4.464000000000001,
+    "reporting": "AA",
+    "used": [
+     3172.194,
+     2875.595,
+     3608.957,
+     3375.605,
+     3392.518,
+     3223.991,
+     3252.119,
+     3084.134,
+     2889.951,
+     3085.464,
+     3350.788,
+     3313.198
+    ]
+   },
+   "name": "Waste Management Arden LFGTE",
+   "state": "PA",
+   "id": "57014",
+   "epa": "1276",
+   "MW": 4.464,
+   "net": 36439.0,
+   "prior": 37893.0,
+   "t": 9854.1671129,
+   "flare": 1022.711062
+  },
+  {
+   "monthly": {
+    "limit": 2.9760000000000004,
+    "reporting": "AA",
+    "used": [
+     1993.809,
+     1768.983,
+     1919.267,
+     1839.792,
+     1968.161,
+     1985.284,
+     1987.025,
+     1947.134,
+     1883.792,
+     2027.87,
+     1894.548,
+     2021.027
+    ]
+   },
+   "name": "Waste Management Crossroads LFGTE",
+   "state": "ME",
+   "id": "57016",
+   "epa": "2250",
+   "MW": 2.976,
+   "net": 21881.0,
+   "prior": 23035.0,
+   "t": 7144.2286121,
+   "flare": 2363.3411797
+  },
+  {
+   "monthly": {
+    "limit": 2.9760000000000004,
+    "reporting": "AA",
+    "used": [
+     1873.092,
+     1812.249,
+     2146.019,
+     1768.832,
+     2236.23,
+     2195.399,
+     2082.443,
+     2284.478,
+     2308.99,
+     2074.51,
+     2045.057,
+     1867.701
+    ]
+   },
+   "name": "Spruce Ridge Gas Recovery",
+   "state": "MN",
+   "id": "57017",
+   "epa": "1993",
+   "MW": 2.976,
+   "net": 24695.0,
+   "prior": 18523.0,
+   "t": 4631.0741352,
+   "flare": 286.8806986
+  },
+  {
+   "monthly": {
+    "limit": 5.952000000000001,
+    "reporting": "AA",
+    "used": [
+     3668.439,
+     3897.565,
+     4199.861,
+     4229.248,
+     4227.953,
+     3927.345,
+     4111.924,
+     4279.002,
+     4176.382,
+     4481.567,
+     4429.977,
+     4081.87
+    ]
+   },
+   "name": "Waste Management Middle Peninsula LFGTE",
+   "state": "VA",
+   "id": "57018",
+   "epa": "2072",
+   "MW": 5.952,
+   "net": 48568.0,
+   "prior": 48318.0,
+   "t": 15518.3591239,
+   "flare": 5151.0086345
+  },
+  {
+   "monthly": {
+    "limit": 2.9760000000000004,
+    "reporting": "AA",
+    "used": [
+     1602.026,
+     1504.386,
+     1584.425,
+     1520.25,
+     1579.508,
+     1544.374,
+     1603.719,
+     1586.924,
+     1496.464,
+     1552.842,
+     1587.876,
+     1611.206
+    ]
+   },
+   "name": "Westside Landfill Gas Recovery",
+   "state": "TX",
+   "id": "57020",
+   "epa": "1519",
+   "MW": 2.976,
+   "net": 18774.0,
+   "prior": 15145.0,
+   "t": 4934.4264529,
+   "flare": 1609.5124911
+  },
+  {
+   "monthly": {
+    "limit": 5.208000000000001,
+    "reporting": "AA",
+    "used": [
+     3906.127,
+     3573.732,
+     4180.371,
+     3527.697,
+     4397.855,
+     4276.561,
+     4056.526,
+     4450.084,
+     4497.832,
+     4041.073,
+     3983.7,
+     3638.216
+    ]
+   },
+   "name": "Waste Management Rolling Meadows LFGTE",
+   "state": "KS",
+   "id": "57023",
+   "epa": "667",
+   "MW": 5.208,
+   "net": 48105.0,
+   "prior": 45796.0,
+   "t": 10828.6188522,
+   "flare": 31.0943829
+  },
+  {
+   "monthly": {
+    "limit": 5.952000000000001,
+    "reporting": "AA",
+    "used": [
+     4127.819,
+     3966.647,
+     4066.434,
+     4282.225,
+     4027.446,
+     3809.241,
+     4010.556,
+     4018.721,
+     3589.006,
+     3818.652,
+     4227.205,
+     4012.06
+    ]
+   },
+   "name": "Superior Landfill Gas Recovery",
+   "state": "GA",
+   "id": "57026",
+   "epa": "444",
+   "MW": 5.952,
+   "net": 47930.0,
+   "prior": 44767.0,
+   "t": 10879.9035743,
+   "flare": 414.3746719
+  },
+  {
+   "monthly": {
+    "limit": 8.928000000000003,
+    "reporting": "AA",
+    "used": [
+     2867.101,
+     2650.64,
+     2862.802,
+     2734.553,
+     2345.29,
+     2559.583,
+     2804.455,
+     2548.315,
+     2263.726,
+     2506.477,
+     2432.335,
+     2781.723
+    ]
+   },
+   "name": "Trail Ridge Landfill Gas Recovery",
+   "state": "FL",
+   "id": "57123",
+   "epa": "405",
+   "MW": 8.928,
+   "net": 14773.0,
+   "prior": 31357.0,
+   "t": 10462.5875419,
+   "flare": 3954.9533909
+  },
+  {
+   "monthly": {
+    "limit": 0.7440000000000001,
+    "reporting": "AA",
+    "used": [
+     1111.107,
+     1027.221,
+     1109.442,
+     1059.741,
+     908.887,
+     991.933,
+     1086.83,
+     987.567,
+     877.278,
+     971.353,
+     942.62,
+     1078.021
+    ]
+   },
+   "name": "G2 Energy Marion LLC",
+   "state": "FL",
+   "id": "57128",
+   "epa": "415",
+   "MW": 2.232,
+   "net": 18.0,
+   "prior": 12152.0,
+   "t": 2633.9603565,
+   "flare": 3.4385905
+  },
+  {
+   "monthly": {
+    "limit": 3.2550000000000003,
+    "reporting": "AA",
+    "used": [
+     2518.732,
+     2372.436,
+     2406.727,
+     1873.075,
+     2418.598,
+     2387.05,
+     2435.528,
+     2458.724,
+     2354.196,
+     2369.806,
+     2307.117,
+     2547.224
+    ]
+   },
+   "name": "G2 Energy Ostrom Road LLC",
+   "state": "CA",
+   "id": "57133",
+   "epa": "1976",
+   "MW": 3.255,
+   "net": 27715.0,
+   "prior": 26878.0,
+   "t": 6619.1257222,
+   "flare": 1068.5262542
+  },
+  {
+   "monthly": {
+    "limit": 2.9760000000000004,
+    "reporting": "AA",
+    "used": [
+     2146.871,
+     2016.025,
+     2123.285,
+     2037.284,
+     2116.696,
+     2069.613,
+     2149.141,
+     2126.633,
+     2005.408,
+     2080.96,
+     2127.91,
+     2159.174
+    ]
+   },
+   "name": "Waste Management Lockwood LFGTE",
+   "state": "NV",
+   "id": "57166",
+   "epa": "931",
+   "MW": 2.976,
+   "net": 25159.0,
+   "prior": 19358.0,
+   "t": 13523.2202587,
+   "flare": 9339.0298326
+  },
+  {
+   "monthly": {
+    "limit": 2.9760000000000004,
+    "reporting": "AA",
+    "used": [
+     2047.288,
+     1922.512,
+     2024.796,
+     1942.785,
+     2018.513,
+     1973.614,
+     2049.453,
+     2027.989,
+     1912.388,
+     1984.435,
+     2029.207,
+     2059.02
+    ]
+   },
+   "name": "Mesquite Creek LFGTE Project",
+   "state": "TX",
+   "id": "57167",
+   "epa": "1807",
+   "MW": 2.976,
+   "net": 23992.0,
+   "prior": 19964.0,
+   "t": 7119.857339,
+   "flare": 2643.1346001
+  },
+  {
+   "monthly": {
+    "limit": 3.72,
+    "reporting": "AA",
+    "used": [
+     2265.282,
+     2094.257,
+     2261.885,
+     2201.941,
+     1880.563,
+     2022.313,
+     2215.785,
+     2013.41,
+     1788.558,
+     1980.354,
+     2225.485,
+     2197.824
+    ]
+   },
+   "name": "Waste Management Naples LFGTE Project",
+   "state": "FL",
+   "id": "57168",
+   "epa": "401",
+   "MW": 3.72,
+   "net": 24038.0,
+   "prior": 24775.0,
+   "t": 7999.6673012,
+   "flare": 1964.5277058
+  },
+  {
+   "monthly": {
+    "limit": 2.9760000000000004,
+    "reporting": "AA",
+    "used": [
+     1812.113,
+     1701.67,
+     1792.204,
+     1719.614,
+     1786.643,
+     1746.902,
+     1814.029,
+     1795.031,
+     1692.709,
+     1756.48,
+     1796.108,
+     1822.497
+    ]
+   },
+   "name": "Northwest Regional",
+   "state": "AZ",
+   "id": "57403",
+   "epa": "1786",
+   "MW": 2.976,
+   "net": 21236.0,
+   "prior": 18605.0,
+   "t": 6970.7723788,
+   "flare": 3006.5747118
+  },
+  {
+   "monthly": {
+    "limit": 2.9760000000000004,
+    "reporting": "AA",
+    "used": [
+     2064.685,
+     1840.061,
+     2137.248,
+     2170.214,
+     2414.11,
+     2311.476,
+     2330.573,
+     2327.058,
+     2292.632,
+     2214.709,
+     2194.999,
+     2305.235
+    ]
+   },
+   "name": "Oneida Herkimer",
+   "state": "NY",
+   "id": "57404",
+   "epa": "10700",
+   "MW": 2.976,
+   "net": 24339.0,
+   "prior": 26603.0,
+   "t": 11130.598535,
+   "flare": 5811.3440772
+  },
+  {
+   "monthly": {
+    "limit": 4.464000000000001,
+    "reporting": "AA",
+    "used": [
+     3134.613,
+     2856.448,
+     3137.954,
+     2955.892,
+     2979.894,
+     3008.367,
+     3097.327,
+     3046.067,
+     2867.756,
+     2978.716,
+     2907.839,
+     3014.127
+    ]
+   },
+   "name": "West Camden",
+   "state": "TN",
+   "id": "57409",
+   "epa": "1387",
+   "MW": 4.464,
+   "net": 33626.0,
+   "prior": 35985.0,
+   "t": 10195.1478358,
+   "flare": 2834.070919
+  },
+  {
+   "monthly": {
+    "limit": 3.72,
+    "reporting": "AA",
+    "used": [
+     1756.232,
+     1661.465,
+     1837.922,
+     1716.027,
+     1704.54,
+     1562.749,
+     1565.578,
+     1516.523,
+     1606.689,
+     1594.623,
+     1600.245,
+     1394.769
+    ]
+   },
+   "name": "Geneva",
+   "state": "OH",
+   "id": "57410",
+   "epa": "1159",
+   "MW": 3.72,
+   "net": 16382.0,
+   "prior": 19447.0,
+   "t": 4723.9931156,
+   "flare": 81.1815511
+  },
+  {
+   "monthly": {
+    "limit": 3.72,
+    "reporting": "AA",
+    "used": [
+     2411.33,
+     2281.214,
+     2523.493,
+     2439.26,
+     2470.103,
+     2299.849,
+     2328.512,
+     2309.866,
+     2206.006,
+     2189.439,
+     2217.517,
+     2333.953
+    ]
+   },
+   "name": "Mahoning",
+   "state": "OH",
+   "id": "57411",
+   "epa": "2243",
+   "MW": 3.72,
+   "net": 27413.0,
+   "prior": 26701.0,
+   "t": 6316.9779617,
+   "flare": 195.7265347
+  },
+  {
+   "monthly": {
+    "limit": 5.952000000000001,
+    "reporting": "AA",
+    "used": [
+     3849.359,
+     3287.691,
+     4379.36,
+     4096.194,
+     4116.717,
+     3912.215,
+     3946.347,
+     3659.733,
+     3304.104,
+     3744.117,
+     4066.079,
+     4007.706
+    ]
+   },
+   "name": "Blue Ridge Landfill",
+   "state": "PA",
+   "id": "57466",
+   "epa": "1270",
+   "MW": 5.952,
+   "net": 41661.0,
+   "prior": 45982.0,
+   "t": 10843.325655,
+   "flare": 14.1465436
+  },
+  {
+   "monthly": {
+    "limit": 3.3480000000000003,
+    "reporting": "AA",
+    "used": [
+     1282.823,
+     1173.66,
+     1247.617,
+     1158.542,
+     1444.313,
+     1327.028,
+     1294.296,
+     1365.404,
+     1283.703,
+     1129.982,
+     1190.867,
+     1141.765
+    ]
+   },
+   "name": "Oak Grove Power Producers",
+   "state": "KS",
+   "id": "57489",
+   "epa": "668",
+   "MW": 3.348,
+   "net": 10905.0,
+   "prior": 15040.0,
+   "t": 6027.9052491,
+   "flare": 2599.0842243
+  },
+  {
+   "monthly": {
+    "limit": 2.9760000000000004,
+    "reporting": "AA",
+    "used": [
+     2138.363,
+     2319.093,
+     2420.814,
+     2219.968,
+     2259.801,
+     2066.147,
+     1745.862,
+     1665.693,
+     2105.288,
+     2228.371,
+     2383.995,
+     1661.429
+    ]
+   },
+   "name": "Blue Water Renewables Inc",
+   "state": "MI",
+   "id": "57706",
+   "epa": "2195",
+   "MW": 2.976,
+   "net": 19514.0,
+   "prior": 25213.0,
+   "t": 5571.6932251,
+   "flare": 828.0350133
+  },
+  {
+   "monthly": {
+    "limit": 2.0,
+    "reporting": "AA",
+    "used": [
+     1326.931,
+     1261.162,
+     1267.924,
+     986.782,
+     1285.701,
+     1268.931,
+     1294.701,
+     1307.032,
+     1240.249,
+     1248.473,
+     1226.439,
+     1354.077
+    ]
+   },
+   "name": "Ameresco Butte County",
+   "state": "CA",
+   "id": "57771",
+   "epa": "220",
+   "MW": 2.0,
+   "net": 14733.0,
+   "prior": 14160.0,
+   "t": 4219.8579243,
+   "flare": 899.3139839
+  },
+  {
+   "monthly": {
+    "limit": 1.0230000000000001,
+    "reporting": "AA",
+    "used": [
+     370.03,
+     307.351,
+     368.089,
+     347.462,
+     327.678,
+     308.169,
+     352.9,
+     370.49,
+     371.959,
+     384.807,
+     371.485,
+     385.308
+    ]
+   },
+   "name": "Onalaska Campus Landfill Biogas",
+   "state": "WI",
+   "id": "57824",
+   "epa": "1672",
+   "MW": 1.023,
+   "net": 3664.0,
+   "prior": 4262.0,
+   "t": 959.0376095,
+   "flare": 19.2449019
+  },
+  {
+   "monthly": {
+    "limit": 1.4880000000000002,
+    "reporting": "AA",
+    "used": [
+     19.918,
+     19.101,
+     20.387,
+     19.779,
+     18.075,
+     18.74,
+     20.605,
+     18.888,
+     17.253,
+     18.761,
+     18.662,
+     19.831
+    ]
+   },
+   "name": "Wellford Renewable Energy Plant",
+   "state": "SC",
+   "id": "57885",
+   "epa": "1918",
+   "MW": 1.488,
+   "net": 59.0,
+   "prior": 230.0,
+   "t": 1488.398469,
+   "flare": 1417.8758482
+  },
+  {
+   "monthly": {
+    "limit": 1.4880000000000002,
+    "reporting": "AA",
+    "used": [
+     694.459,
+     615.589,
+     675.188,
+     538.508,
+     549.353,
+     599.378,
+     646.247,
+     678.786,
+     654.521,
+     657.144,
+     562.767,
+     635.06
+    ]
+   },
+   "name": "Roseburg LFG",
+   "state": "OR",
+   "id": "57911",
+   "epa": "1245",
+   "MW": 1.488,
+   "net": 5943.0,
+   "prior": 7507.0,
+   "t": 1519.7869879,
+   "flare": 70.2985171
+  },
+  {
+   "monthly": {
+    "limit": 2.9760000000000004,
+    "reporting": "AA",
+    "used": [
+     2007.962,
+     1925.415,
+     2055.088,
+     1993.76,
+     1822.032,
+     1889.082,
+     2077.082,
+     1903.97,
+     1739.184,
+     1891.219,
+     1881.164,
+     1999.042
+    ]
+   },
+   "name": "Millersville LFG",
+   "state": "MD",
+   "id": "58246",
+   "epa": "754",
+   "MW": 2.976,
+   "net": 20895.0,
+   "prior": 23185.0,
+   "t": 5348.7170859,
+   "flare": 352.1789028
+  },
+  {
+   "monthly": {
+    "limit": 0.93,
+    "reporting": "AA",
+    "used": [
+     137.097,
+     131.461,
+     140.315,
+     136.128,
+     124.403,
+     128.981,
+     141.817,
+     129.997,
+     118.746,
+     129.127,
+     128.44,
+     136.488
+    ]
+   },
+   "name": "Alpha Ridge LFG",
+   "state": "MD",
+   "id": "58252",
+   "epa": "734",
+   "MW": 0.93,
+   "net": 250.0,
+   "prior": 1583.0,
+   "t": 665.5878723,
+   "flare": 402.3781228
+  },
+  {
+   "monthly": {
+    "limit": 1.4880000000000002,
+    "reporting": "AA",
+    "used": [
+     1170.717,
+     1093.041,
+     1118.656,
+     870.612,
+     1114.309,
+     1099.774,
+     1122.109,
+     1132.796,
+     1094.24,
+     1101.495,
+     1062.947,
+     1173.57
+    ]
+   },
+   "name": "G2 Energy Hay Rd",
+   "state": "CA",
+   "id": "58320",
+   "epa": "54",
+   "MW": 1.488,
+   "net": 12769.0,
+   "prior": 12493.0,
+   "t": 7429.6106176,
+   "flare": 4978.953049
+  },
+  {
+   "monthly": {
+    "limit": 2.9760000000000004,
+    "reporting": "AA",
+    "used": [
+     1875.801,
+     1774.582,
+     1963.053,
+     1832.858,
+     1820.589,
+     1669.145,
+     1672.167,
+     1619.772,
+     1716.076,
+     1703.188,
+     1709.193,
+     1414.576
+    ]
+   },
+   "name": "Rochelle Energy Center",
+   "state": "IL",
+   "id": "58377",
+   "epa": "507",
+   "MW": 2.976,
+   "net": 13104.0,
+   "prior": 20771.0,
+   "t": 4661.6502784,
+   "flare": 270.0449111
+  },
+  {
+   "monthly": {
+    "limit": 1.302,
+    "reporting": "AA",
+    "used": [
+     949.936,
+     855.07,
+     907.694,
+     706.427,
+     871.708,
+     860.337,
+     877.809,
+     915.981,
+     887.882,
+     893.769,
+     831.528,
+     918.067
+    ]
+   },
+   "name": "Ameresco Johnson Canyon",
+   "state": "CA",
+   "id": "58397",
+   "epa": "182",
+   "MW": 1.302,
+   "net": 9989.0,
+   "prior": 10137.0,
+   "t": 8039.0535196,
+   "flare": 5518.8327741
+  },
+  {
+   "monthly": {
+    "limit": 4.0920000000000005,
+    "reporting": "AA",
+    "used": [
+     2971.82,
+     2802.839,
+     2839.666,
+     2210.016,
+     2857.375,
+     2820.104,
+     2877.376,
+     2904.781,
+     2777.685,
+     2796.103,
+     2725.67,
+     3009.336
+    ]
+   },
+   "name": "Ameresco Vasco Road",
+   "state": "CA",
+   "id": "58435",
+   "epa": "309",
+   "MW": 4.092,
+   "net": 32743.0,
+   "prior": 31713.0,
+   "t": 7626.6537612,
+   "flare": 1018.2009759
+  },
+  {
+   "monthly": {
+    "limit": 4.0920000000000005,
+    "reporting": "AA",
+    "used": [
+     2767.403,
+     2702.172,
+     2591.275,
+     2016.702,
+     2754.75,
+     2718.817,
+     2774.032,
+     2800.452,
+     2653.207,
+     2551.522,
+     2627.774,
+     2901.252
+    ]
+   },
+   "name": "Ameresco Forward",
+   "state": "CA",
+   "id": "58437",
+   "epa": "11120",
+   "MW": 4.092,
+   "net": 31567.0,
+   "prior": 28939.0,
+   "t": 18065.5773572,
+   "flare": 11901.1159431
+  },
+  {
+   "monthly": {
+    "limit": 3.72,
+    "reporting": "AA",
+    "used": [
+     2252.604,
+     2442.99,
+     2550.146,
+     2338.569,
+     2380.531,
+     2176.531,
+     2188.867,
+     2171.339,
+     2217.762,
+     2347.421,
+     2511.359,
+     2193.982
+    ]
+   },
+   "name": "Watervliet",
+   "state": "MI",
+   "id": "58546",
+   "epa": "2241",
+   "MW": 3.72,
+   "net": 25769.0,
+   "prior": 26560.0,
+   "t": 5763.5749813,
+   "flare": 208.899628
+  },
+  {
+   "monthly": {
+    "limit": 2.79,
+    "reporting": "AA",
+    "used": [
+     1128.409,
+     1028.274,
+     1129.611,
+     1064.072,
+     1072.712,
+     1082.962,
+     1114.986,
+     1096.533,
+     1032.344,
+     1072.288,
+     1046.774,
+     1085.035
+    ]
+   },
+   "name": "Bi-County Gas Producers",
+   "state": "TN",
+   "id": "58559",
+   "epa": "1332",
+   "MW": 2.79,
+   "net": 7275.0,
+   "prior": 12954.0,
+   "t": 3722.7119661,
+   "flare": 855.7958543
+  },
+  {
+   "monthly": {
+    "limit": 4.1850000000000005,
+    "reporting": "AA",
+    "used": [
+     2946.386,
+     2841.055,
+     2864.624,
+     2284.732,
+     2819.112,
+     2821.091,
+     2940.483,
+     2927.689,
+     2776.94,
+     2788.069,
+     2732.026,
+     3011.785
+    ]
+   },
+   "name": "LRI LFGTE Facility",
+   "state": "WA",
+   "id": "58688",
+   "epa": "11040",
+   "MW": 4.185,
+   "net": 33180.0,
+   "prior": 31850.0,
+   "t": 20783.8216999,
+   "flare": 14070.3483365
+  },
+  {
+   "monthly": {
+    "limit": 1.4880000000000002,
+    "reporting": "AA",
+    "used": [
+     992.922,
+     825.991,
+     857.522,
+     1021.077,
+     1018.704,
+     1043.787,
+     998.906,
+     968.714,
+     986.673,
+     1020.278,
+     982.119,
+     1006.307
+    ]
+   },
+   "name": "Southbridge Landfill Gas-to-Energy",
+   "state": "MA",
+   "id": "59011",
+   "epa": "10100",
+   "MW": 1.488,
+   "net": 9648.0,
+   "prior": 11723.0,
+   "t": 4901.0420107,
+   "flare": 2605.2050555
+  },
+  {
+   "monthly": {
+    "limit": 3.72,
+    "reporting": "AA",
+    "used": [
+     1919.084,
+     1867.561,
+     1833.744,
+     1427.141,
+     1903.899,
+     1879.065,
+     1917.226,
+     1935.485,
+     1833.719,
+     1805.612,
+     1816.142,
+     2005.152
+    ]
+   },
+   "name": "Waste Mangement Redwood LFGTE",
+   "state": "CA",
+   "id": "59299",
+   "epa": "258",
+   "MW": 3.72,
+   "net": 21817.0,
+   "prior": 20479.0,
+   "t": 9603.4721522,
+   "flare": 5070.0932065
+  },
+  {
+   "monthly": null,
+   "name": "Blue Ridge Generating",
+   "state": "KY",
+   "id": "59392",
+   "epa": "674",
+   "MW": 1.2,
+   "net": 2317.0,
+   "prior": 4647.0,
+   "t": 2497.9854604,
+   "flare": 1417.8758482
+  },
+  {
+   "monthly": {
+    "limit": 1.4880000000000002,
+    "reporting": "AA",
+    "used": [
+     716.103,
+     688.143,
+     705.454,
+     742.89,
+     698.69,
+     660.835,
+     691.247,
+     697.176,
+     622.628,
+     662.468,
+     733.345,
+     696.021
+    ]
+   },
+   "name": "COC Surry LFG, LLC",
+   "state": "NC",
+   "id": "59439",
+   "epa": "2292",
+   "MW": 1.488,
+   "net": 8315.0,
+   "prior": 5724.0,
+   "t": 1071.1804819,
+   "flare": 0.0
+  },
+  {
+   "monthly": {
+    "limit": 22.134,
+    "reporting": "AA",
+    "used": [
+     14617.795,
+     12957.362,
+     13967.757,
+     10870.634,
+     13209.481,
+     13037.179,
+     13398.89,
+     14095.284,
+     13662.885,
+     13753.478,
+     12600.614,
+     13911.986
+    ]
+   },
+   "name": "Bowerman Power LFG, LLC",
+   "state": "CA",
+   "id": "59461",
+   "epa": "62",
+   "MW": 22.134,
+   "net": 151369.0,
+   "prior": 155990.0,
+   "t": 50375.6175889,
+   "flare": 19758.8485915
+  },
+  {
+   "monthly": {
+    "limit": 4.464,
+    "reporting": "AA",
+    "used": [
+     3035.165,
+     3291.69,
+     3436.072,
+     3150.993,
+     3207.532,
+     2932.662,
+     2478.054,
+     2364.263,
+     2988.218,
+     3162.92,
+     3383.81,
+     2355.621
+    ]
+   },
+   "name": "Southeast Berrien Generating Facility",
+   "state": "MI",
+   "id": "59574",
+   "epa": "1992",
+   "MW": 4.464,
+   "net": 20457.0,
+   "prior": 35787.0,
+   "t": 7556.9435163,
+   "flare": 183.5408981
+  },
+  {
+   "monthly": {
+    "limit": 2.9760000000000004,
+    "reporting": "MM",
+    "used": [
+     1959.0,
+     1929.0,
+     2120.0,
+     2072.0,
+     2122.0,
+     1822.0,
+     1929.0,
+     1900.0,
+     1839.0,
+     2033.0,
+     1314.0,
+     1720.0
+    ]
+   },
+   "name": "Clinton LFGTE",
+   "state": "IL",
+   "id": "59635",
+   "epa": "481",
+   "MW": 2.976,
+   "net": 15577.0,
+   "prior": 21982.0,
+   "t": 9486.0978599,
+   "flare": 4821.8143634
+  },
+  {
+   "monthly": {
+    "limit": 1.4880000000000002,
+    "reporting": "AA",
+    "used": [
+     347.465,
+     333.179,
+     355.618,
+     345.006,
+     315.29,
+     326.892,
+     359.424,
+     329.468,
+     300.954,
+     327.262,
+     325.522,
+     345.92
+    ]
+   },
+   "name": "CII Methane Management III LFG Plant",
+   "state": "GA",
+   "id": "59650",
+   "epa": "445",
+   "MW": 1.488,
+   "net": 3437.0,
+   "prior": 4012.0,
+   "t": 1148.531261,
+   "flare": 0.0
+  },
+  {
+   "monthly": {
+    "limit": 5.952000000000001,
+    "reporting": "AA",
+    "used": [
+     3123.82,
+     2960.614,
+     3180.116,
+     3203.615,
+     2736.039,
+     2724.811,
+     2831.797,
+     2863.254,
+     2509.389,
+     2665.547,
+     3237.868,
+     2936.13
+    ]
+   },
+   "name": "Sarasota County LFGTE Facility",
+   "state": "FL",
+   "id": "59686",
+   "epa": "2304",
+   "MW": 5.952,
+   "net": 34973.0,
+   "prior": 31579.0,
+   "t": 7522.8447436,
+   "flare": 26.7173583
+  },
+  {
+   "monthly": {
+    "limit": 4.464000000000001,
+    "reporting": "AA",
+    "used": [
+     2599.154,
+     2368.506,
+     2601.925,
+     2450.963,
+     2470.865,
+     2494.474,
+     2568.238,
+     2525.734,
+     2377.883,
+     2469.889,
+     2411.119,
+     2499.25
+    ]
+   },
+   "name": "Sand Valley Power Station",
+   "state": "AL",
+   "id": "59710",
+   "epa": "2410",
+   "MW": 4.464,
+   "net": 14990.0,
+   "prior": 29838.0,
+   "t": 11048.6536308,
+   "flare": 3087.5881852
+  },
+  {
+   "monthly": {
+    "limit": 1.4880000000000002,
+    "reporting": "AA",
+    "used": [
+     905.398,
+     870.047,
+     891.935,
+     939.266,
+     883.383,
+     835.522,
+     873.973,
+     881.469,
+     787.215,
+     837.586,
+     927.198,
+     880.008
+    ]
+   },
+   "name": "CII Methane Management IV, LLC",
+   "state": "NC",
+   "id": "59711",
+   "epa": "1100",
+   "MW": 1.488,
+   "net": 10513.0,
+   "prior": 8390.0,
+   "t": 1634.6611238,
+   "flare": 0.0
+  },
+  {
+   "monthly": {
+    "limit": 7.44,
+    "reporting": "AA",
+    "used": [
+     5850.961,
+     5181.546,
+     5590.774,
+     4351.111,
+     4882.488,
+     4988.079,
+     5363.078,
+     5641.818,
+     5468.745,
+     5505.006,
+     4674.809,
+     5329.722
+    ]
+   },
+   "name": "Potrero Hills Energy Producers",
+   "state": "CA",
+   "id": "59952",
+   "epa": "250",
+   "MW": 7.44,
+   "net": 55949.0,
+   "prior": 62437.0,
+   "t": 12505.3064156,
+   "flare": 2786.2457972
+  },
+  {
+   "monthly": {
+    "limit": 2.604,
+    "reporting": "AA",
+    "used": [
+     1515.607,
+     1453.3,
+     1551.177,
+     1504.887,
+     1375.267,
+     1425.876,
+     1567.778,
+     1437.113,
+     1312.734,
+     1427.489,
+     1419.899,
+     1508.873
+    ]
+   },
+   "name": "ADS Renewable Energy-Wolf Creek LLC",
+   "state": "GA",
+   "id": "60184",
+   "epa": "10404",
+   "MW": 2.604,
+   "net": 11755.0,
+   "prior": 17500.0,
+   "t": 16102.1631665,
+   "flare": 11976.3167278
+  },
+  {
+   "monthly": {
+    "limit": 2.4,
+    "reporting": "AA",
+    "used": [
+     1454.809,
+     1395.002,
+     1488.953,
+     1444.519,
+     1320.579,
+     1368.678,
+     1504.888,
+     1379.465,
+     1260.074,
+     1370.226,
+     1386.079,
+     1448.346
+    ]
+   },
+   "name": "Union Renewable Energy Facility",
+   "state": "SC",
+   "id": "60241",
+   "epa": "2126",
+   "MW": 2.4,
+   "net": 15716.0,
+   "prior": 16798.0,
+   "t": 8179.3354079,
+   "flare": 4770.0464178
+  },
+  {
+   "monthly": {
+    "limit": 1.4880000000000002,
+    "reporting": "AA",
+    "used": [
+     860.951,
+     825.558,
+     881.157,
+     854.862,
+     781.23,
+     809.979,
+     890.588,
+     816.362,
+     745.708,
+     810.895,
+     806.584,
+     857.126
+    ]
+   },
+   "name": "White Street Renewables",
+   "state": "NC",
+   "id": "60364",
+   "epa": "1064",
+   "MW": 1.488,
+   "net": 3566.0,
+   "prior": 9941.0,
+   "t": 7888.7289859,
+   "flare": 5832.0246432
+  },
+  {
+   "monthly": {
+    "limit": 8.399999999999999,
+    "reporting": "AA",
+    "used": [
+     3800.278,
+     3513.364,
+     3794.58,
+     3624.589,
+     3108.629,
+     3392.669,
+     3717.242,
+     3377.735,
+     3000.518,
+     3322.279,
+     3432.012,
+     3687.111
+    ]
+   },
+   "name": "JED Solid Waste Mgmt Renewable Energy",
+   "state": "FL",
+   "id": "60701",
+   "epa": "11621",
+   "MW": 8.4,
+   "net": 37070.0,
+   "prior": 41563.0,
+   "t": 12213.0612356,
+   "flare": 1877.23933
+  },
+  {
+   "monthly": {
+    "limit": 5.952000000000001,
+    "reporting": "AA",
+    "used": [
+     4159.077,
+     3677.308,
+     4059.599,
+     4305.706,
+     4526.531,
+     4449.748,
+     4762.062,
+     4757.579,
+     4282.002,
+     4273.062,
+     4066.974,
+     4343.599
+    ]
+   },
+   "name": "Mill Seat Renewable Energy Facility",
+   "state": "NY",
+   "id": "61012",
+   "epa": "992",
+   "MW": 5.952,
+   "net": 51662.0,
+   "prior": 49291.0,
+   "t": 18574.2716573,
+   "flare": 7147.8422837
+  },
+  {
+   "monthly": {
+    "limit": 4.464000000000001,
+    "reporting": "AA",
+    "used": [
+     2251.123,
+     2129.652,
+     2355.833,
+     2345.829,
+     2375.49,
+     2211.758,
+     2239.323,
+     2221.391,
+     2059.44,
+     2054.025,
+     2132.579,
+     2244.555
+    ]
+   },
+   "name": "Brown County LFGTE Power Station",
+   "state": "OH",
+   "id": "61145",
+   "epa": "1163",
+   "MW": 4.464,
+   "net": 26363.0,
+   "prior": 24927.0,
+   "t": 7705.6923211,
+   "flare": 2300.8162584
+  },
+  {
+   "monthly": {
+    "limit": 6.138000000000001,
+    "reporting": "AA",
+    "used": [
+     3664.744,
+     3521.651,
+     3610.243,
+     3801.826,
+     3575.629,
+     3381.903,
+     3537.54,
+     3567.883,
+     3186.375,
+     3390.259,
+     3752.978,
+     3561.969
+    ]
+   },
+   "name": "Georgia LFG Pine Ridge Plant",
+   "state": "GA",
+   "id": "61386",
+   "epa": "2266",
+   "MW": 6.138,
+   "net": 42553.0,
+   "prior": 34265.0,
+   "t": 16896.2254655,
+   "flare": 10073.9497748
+  },
+  {
+   "monthly": {
+    "limit": 10.416000000000002,
+    "reporting": "AA",
+    "used": [
+     4803.876,
+     4616.307,
+     4732.437,
+     4983.57,
+     4687.063,
+     4433.12,
+     4637.134,
+     4676.909,
+     4176.815,
+     4444.073,
+     4919.539,
+     4669.157
+    ]
+   },
+   "name": "Georgia LFG Richland Creek Plant",
+   "state": "GA",
+   "id": "61387",
+   "epa": "454",
+   "MW": 10.416,
+   "net": 55780.0,
+   "prior": 51496.0,
+   "t": 19764.2971117,
+   "flare": 8188.7967843
+  },
+  {
+   "monthly": {
+    "limit": 5.952000000000001,
+    "reporting": "AA",
+    "used": [
+     2606.787,
+     2409.98,
+     2602.88,
+     2486.275,
+     2132.354,
+     2327.19,
+     2549.83,
+     2316.946,
+     2058.195,
+     2278.906,
+     2211.496,
+     2529.161
+    ]
+   },
+   "name": "Brevard",
+   "state": "FL",
+   "id": "61777",
+   "epa": "380",
+   "MW": 5.952,
+   "net": 20127.0,
+   "prior": 28510.0,
+   "t": 4728.2160689,
+   "flare": 0.0
+  },
+  {
+   "monthly": {
+    "limit": 4.464000000000001,
+    "reporting": "AA",
+    "used": [
+     1761.842,
+     1628.829,
+     1759.203,
+     1680.394,
+     1441.19,
+     1572.874,
+     1723.349,
+     1565.95,
+     1391.069,
+     1540.24,
+     1494.68,
+     1709.38
+    ]
+   },
+   "name": "Seminole Energy",
+   "state": "FL",
+   "id": "61780",
+   "epa": "431",
+   "MW": 4.464,
+   "net": 10642.0,
+   "prior": 19269.0,
+   "t": 4259.9584731,
+   "flare": 182.280315
+  },
+  {
+   "monthly": {
+    "limit": 1.302,
+    "reporting": "AA",
+    "used": [
+     625.007,
+     569.543,
+     625.672,
+     589.371,
+     594.157,
+     599.834,
+     617.572,
+     607.351,
+     571.798,
+     593.922,
+     579.79,
+     600.983
+    ]
+   },
+   "name": "Morehead Generating Facility",
+   "state": "KY",
+   "id": "62641",
+   "epa": "685",
+   "MW": 1.302,
+   "net": 6774.0,
+   "prior": 7175.0,
+   "t": 2933.8180577,
+   "flare": 1208.6890875
+  },
+  {
+   "monthly": {
+    "limit": 3.6270000000000007,
+    "reporting": "AA",
+    "used": [
+     2275.723,
+     2137.023,
+     2250.721,
+     2159.558,
+     2243.736,
+     2193.827,
+     2278.129,
+     2254.27,
+     2125.77,
+     2205.856,
+     2255.623,
+     2288.764
+    ]
+   },
+   "name": "Milner Butte LFGE",
+   "state": "ID",
+   "id": "63755",
+   "epa": "2191",
+   "MW": 3.627,
+   "net": 26669.0,
+   "prior": 18297.0,
+   "t": 3551.0835782,
+   "flare": 29.07745
+  }
+ ],
+ "hours": [
+  744,
+  672,
+  744,
+  720,
+  744,
+  720,
+  744,
+  744,
+  720,
+  744,
+  720,
+  744
+ ]
+}
+const $=id=>document.getElementById(id)
+const num=(x,n=0)=>x.toLocaleString('en-US',{maximumFractionDigits:n,minimumFractionDigits:n})
+const usd=x=>x.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0})
+const display=(id,x,text)=>{$(id).style.color=x<0?'#963818':'';$(id).textContent=text}
+const colors=['#006e59','#a37100','#4b5b80','#8d4a8b','#ad4529']
+let answer,custom='',sample='',summary=[],tab='pilot'
+for(const [i,[k,[value,min,max,name]]] of Object.entries(settings).entries()){
+  $(i<6?'basic':'extra').insertAdjacentHTML('beforeend','<label>'+name+'<input type="number" step="any" id="'+k+'" value="'+value+'" min="'+min+'" max="'+max+'"></label>')
+}
+function presets(){
+  const ix=$('preset').selectedIndex
+  if(ix>=5){sample=custom;update();return}
+  const rates={...defaults}
+  sample=raw
+  if(ix!==1)rates.price=rates.auxPrice=.2096
+  if(ix===0)sample=sample.replaceAll(',95,',',105,')
+  if(ix>=3){rates.heat=20000;rates.service=1500}
+  if(ix===4)sample=sample.replaceAll(',95,',',45,').replaceAll(',32\n',',15\n')
+  for(const [k,v] of Object.entries(rates))$(k).value=v
+  update()
+}
+function plot(){
+  if(!answer||tab!=='pilot')return
+  let el=$('chart'),w=el.clientWidth,h=el.clientHeight
+  if(!w)return
+  const mobile=w<540, left=mobile?55:82,right=w-14,bot=h-37,top=12
+  const all=answer.scenarios.flatMap(s=>s.series)
+  const min=Math.min(0,...all),max=Math.max(0,...all)
+  const unit=10**Math.floor(Math.log10(Math.max(1,max-min)/5))
+  const tick=Math.ceil((max-min)/5/unit)*unit||1,lo=Math.floor(min/tick)*tick,hi=Math.ceil(max/tick)*tick||(!min?1:0)
+  const x=t=>left+t*(right-left)/answer.p.years,y=v=>bot-(v-lo)/(hi-lo)*(bot-top)
+  let lines=''
+  function line(x1,y1,x2,y2,zero=false){lines+='<path d="M'+x1+' '+y1+'L'+x2+' '+y2+'" stroke="'+(zero?'#687a7e':'#d5dcdf')+'"/>'}
+  function label(t,xx,yy,anchor='middle'){lines+='<text x="'+xx+'" y="'+yy+'" text-anchor="'+anchor+'">'+t+'</text>'}
+  for(let i=0;i<10;i++){
+    const v=lo+i*tick
+    if(v>hi+tick*.01)break
+    label(v.toLocaleString('en-US',{notation:'compact',maximumFractionDigits:2}),left-7,y(v)+4,'end')
+    line(left,y(v),right,y(v),v===0)
+  }
+  const years=answer.p.years,step=Math.ceil(years/(mobile?5:12))
+  for(let i=0;i<=years;i++)if((i%step===0&&i<=years-step)||i===years){
+    line(x(i),top,x(i),bot);label(i,x(i),bot+15)
+  }
+  label('Year',(left+right)/2,h-3)
+  if(!mobile)lines+='<text transform="translate(13 '+(bot+top)/2+') rotate(-90)" text-anchor="middle">Present value ($)</text>'
+  for(const i of [4,3,2,1,0]){
+    const points=answer.scenarios[i].series.map((v,t)=>x(t)+','+y(v)).join(' ')
+    lines+='<polyline points="'+points+'" fill="none" stroke-linejoin="round" stroke-width="'+(i===0?3:2)+'" stroke="'+colors[i]+'" stroke-dasharray="'+(i>2?'5 3':'none')+'"/>'
+  }
+  el.setAttribute('viewBox','0 0 '+w+' '+h)
+  el.innerHTML='<g fill="#38454b" font-size="'+(mobile?10:12)+'">'+lines+'</g>'
+}
+function failed(text){
+  answer=null;$('results').hidden=true;$('status').textContent=text;$('status').hidden=false;$('export').disabled=true
+}
+function update(){
+  const inputs=Object.fromEntries(Object.keys(settings).map(k=>[k,$(k).valueAsNumber]))
+  try{answer=evaluate(sample,inputs)}catch(e){failed(e.message);return}
+  $('export').disabled=false;$('results').hidden=false;$('status').hidden=true
+  const a=answer,base=a.chosen
+  const floors=a.scenarios.map((x,i)=>x.sellerLimit/a.results[i].factor)
+  const lowest=Math.min(...floors)
+  display('annual',base.annual,usd(base.annual))
+  display('net',base.net,num(base.net,1))
+  display('ceiling',lowest,lowest<0?'None':usd(Math.floor(lowest)))
+  $('rows').innerHTML=a.scenarios.map((s,i)=>'<tr class="'+(i===0?'selected':'')+'"><td>'+a.results[i].scenario+'</td><td>'+s.ref+'</td><td>'+usd(s.sellerPV)+'</td><td>'+usd(s.buyerPV)+'</td></tr>').join('')
+  $('hardware').innerHTML=[2,3].map(i=>'<tr class="'+(i===a.id?'selected':'')+'"><td>'+a.results[0].all[i].name+'</td><td>'+usd(a.results[0].all[i].npv)+'</td><td>'+usd(Math.min(...a.results.map(r=>r.all[i].sellerPV)))+'</td></tr>').join('')
+  $('outcome').className='notice'+(a.pass?'':' hold')
+  $('outcome').textContent=(a.pass?'Qualifies for trial review. ':'Hold this bid. ')+(a.id===2?'Collection only':'Collection with heat')+' · Lowest provider NPV '+usd(Math.min(...a.scenarios.map(x=>x.sellerPV)))+'. '+(lowest<0?'A free collection retrofit would still fail a stress case.':a.pass?'Require metered confirmation before purchasing.':'Check both parties’ returns and net methane.')
+  $('caption').textContent=($('preset').selectedIndex===5?'Imported rates':'Illustrative rates')+' · '+a.blocks.length+' blocks · '+a.p.years+' years · '+num(a.p.rate,1)+'% real return required · Zero subsidy. The example compares six field dates using hypothetical plant costs and outlet limits.'
+  const r=base.rows[0]
+  $('mass').textContent='Extra collection '+num(r.extra_kg/1000,2)+' t. Changes in use at the generator, boiler and flare are '+[r.engine_delta_kg,r.boiler_delta_kg,r.flare_delta_kg].map(v=>num(v/1000,2)).join(', ')+' t respectively. Fugitive reduction capped by collection '+num(r.air_bound_kg/1000,2)+' t. Change in stack slip '+num(r.stack_delta_kg/1000,2)+' t. Net '+num(r.net_CH4_t,2)+' t CH₄.'
+  document.querySelector('.legend').innerHTML=a.results.map((r,i)=>'<span><i style="background:'+colors[i]+'"></i>'+r.scenario+'</span>').join('')
+  plot()
+}
+function download(name,s){
+  const a=document.createElement('a')
+  a.href=URL.createObjectURL(new Blob([s],{type:'text/csv;charset=utf-8'}))
+  a.download=name;a.click()
+  setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+}
+let selectedPlant=null,localText='',localActive=false
+function screen(){
+  $('query').parentElement.hidden=$('mode').parentElement.hidden=localActive
+  $('oldProfile').hidden=$('historical').hidden=$('publicFoot').hidden=localActive
+  $('outletCopy').hidden=!localActive||!localText
+  $('calendar').hidden=true
+  const dataSet={...sites,mwh:$('efficiency').valueAsNumber}
+  const [price,variable,fixed,gain,uptime,paid,share]=['usd','var','charge','gain','up','paid','share'].map(k=>$(k).valueAsNumber)
+  const errors=['gasError','powerError','varError'].map(k=>$(k).valueAsNumber)
+  const costs=['labor','wage','trips','travel','surveys','surveyCost','other'].map(k=>$(k).valueAsNumber)
+  const [labor,wage,trips,travel,surveys,surveyCost,other]=costs
+  const delivery=labor*wage+trips*travel+surveys*surveyCost+other
+  const q=$('query').value.trim().toLowerCase(),mode=localActive?'local':$('mode').value
+  const params={price,variable,fixed,gain,uptime,paid,share,mode}
+  summary=[['plant','state','EIA_ID','EPA_ID','intake_t_CH4','added_MWh','floor_USD_MWh','annual_net_USD','price','variable','fixed','gain_pct','uptime_pct','paid_pct','third_party_pct','reserve','MWh_per_t','hours','wage','extra_trips','trip_cost','surveys','survey_cost','other','delivery_cost','fee_if_verified','owner_after_fee','provider_after_cost','provider_if_unverified','gas_error_kg_h','power_error_kW','cost_error_USD_h','adjusted_kg','adjusted_paid_MWh','adjusted_cost','adjusted_surplus','price_for_fee_cap','adjusted_fee_if_verified','adjusted_owner','adjusted_provider','cost_target']]
+  let data
+  try{
+    if(costs.some(v=>!Number.isFinite(v)||v<0)||![trips,surveys].every(Number.isInteger))
+      throw Error('Enter nonnegative service costs and whole numbers of surveys and trips.')
+    offer(0,0,delivery,false)
+    verifiedEconomics({intake:0,mwh:0},params,dataSet.mwh,delivery,errors)
+    const input=localActive?[parseOutlet(localText)]:sites.data
+    data=input.map(s=>screenSite(s,dataSet,params)).filter(s=>s&&(localActive||[s.name,s.id,s.state,s.epa].join(' ').toLowerCase().includes(q))).sort((a,b)=>b.netGain-a.netGain)
+  }catch(e){
+    if(localActive&&!localText)$('quote').hidden=true
+    $('afterError').textContent=$('feeResult').textContent=$('plantDetail').textContent=$('siteSummary').textContent=e.message;$('pairs').replaceChildren();$('export').disabled=true;return
+  }
+  const accepted=data.filter(s=>s.netGain>0)
+  const count=data.filter(r=>verifiedEconomics(r,params,dataSet.mwh,delivery,errors).provider>0).length
+  $('siteSummary').textContent=accepted.length+' of '+data.length+' clear the fixed charge before error allowances. Under the alternative fee, '+count+' cover provider costs after allowances if verified. Extra intake at sites clearing the fixed charge is '+num(accepted.reduce((t,s)=>t+s.intake,0))+' t CH₄/year. Existing flare gas has priority. Actual emissions reductions are unknown.'
+  $('pairs').replaceChildren()
+  function focusPlant(s){
+    $('quote').hidden=false
+    selectedPlant=s.id
+    const f=offer(s.operating,fixed,delivery,true)
+    $('feeResult').className='notice'+(f.provider>0&&f.owner>0?'':' hold')
+    $('feeResult').textContent='Before error allowances, conditional fee '+usd(f.fee)+'. Operator keeps '+usd(f.owner)+', provider earns '+usd(f.provider)+' after costs. Without verification, fee is $0 and provider loses '+usd(delivery)+'. A 20% provider margin requires delivery cost at or below '+usd(f.maxExpense)+' if verified.'
+    const risk=verifiedEconomics(s,params,dataSet.mwh,delivery,errors)
+    const gainNeeded=minimumGain(s,dataSet,params,delivery,errors)
+    $('afterError').className='notice'+(risk.provider>0&&risk.owner>0?'':' hold')
+    $('afterError').textContent='After allowances, surplus before fee is '+usd(risk.operating)+'. Conditional fee '+usd(risk.fee)+', operator '+usd(risk.owner)+', provider '+usd(risk.provider)+'. '+(risk.priceForCap===null?'No positive paid volume.':'Reaching the fee cap requires at least $'+num(Math.ceil(100*risk.priceForCap)/100,2)+'/MWh.')
+    $('afterError').textContent+=gainNeeded===null?' Fee cap unreachable or zero.':' At this price the full fee requires a gas gain of '+num(Math.ceil(100*gainNeeded)/100,2)+'% or more.'
+    $('plantName').textContent=localActive?'Your monthly inputs':s.name+' · '+s.state
+    if(s.months){
+      $('calendar').hidden=false
+      const sum=k=>s.months.reduce((a,b)=>a+b[k],0)
+      const peak=s.months.reduce((a,b)=>a.blocked>=b.blocked?a:b)
+      $('lost').textContent=num(sum('blocked'),1)+' MWh of the proposed increase lack a coincident outlet.'+
+        (peak.blocked>0?' Largest gap in month '+peak.month+' ('+num(peak.blocked,1)+' MWh).':'')+
+        (sum('accepted')-s.mwh>1e-6?' The annual cap removes a further '+num(sum('accepted')-s.mwh,1)+' MWh.':'')+
+        (s.months.some(b=>b.available<0)?' Review all negative balances.':'')
+      $('calendarRows').innerHTML=s.months.map(b=>'<tr><td>'+b.month+'</td>'+[b.available,b.extra,b.accepted,b.blocked].map(v=>'<td>'+num(v,1)+'</td>').join('')+'</tr>').join('')
+      $('monthlySave').onclick=()=>download('balance.csv',['month,rating_MWh,usable_MWh,committed_MWh,flare_MWh,available_MWh,extra_MWh,accepted_MWh,blocked_MWh',...s.months.map(row=>Object.values(row).join(','))].join('\r\n')+'\r\n')
+    }
+    $('plantDetail').textContent='At '+num(s.mwh,1)+' incremental MWh, the annual fixed budget is '+usd(s.operating)+'. '+(s.minMWh===null?'No positive spread.':'Break-even output is '+num(s.minMWh,1)+' MWh, including unpaid output. ')+
+        (s.id==='60701'?'JED has existing energy sales to OUC. Verify the price of the next MWh, prior obligations, current gas rights and revenue share. Check for prepaid and make-up energy. Shared revenue and paid fractions are scenarios.':'Check the current buyer, uncommitted capacity, energy-only settlement and signed gas rights.')
+  }
+  for(const s of data){
+    const tr=document.createElement('tr')
+    const first=document.createElement('td'),button=document.createElement('button')
+    button.className='link';button.textContent=s.name
+    button.onclick=()=>{focusPlant(s);$('quote').scrollIntoView({block:'center'})}
+    first.append(button);tr.append(first)
+    for(const v of [s.state,s.id,s.epa,num(s.intake),num(s.mwh),s.floor===null?'—':num(s.floor,2),usd(s.netGain)]){
+      const td=document.createElement('td');td.textContent=v;tr.append(td)
+    }
+    $('pairs').append(tr)
+    const f=offer(s.operating,fixed,delivery,true)
+    summary.push([s.name,s.state,s.id,s.epa,s.intake,s.mwh,s.floor??'',s.netGain,price,variable,fixed,gain,uptime,paid,share,mode,dataSet.mwh,...costs,delivery,f.fee,f.owner,f.provider,-delivery,...errors,...Object.values(verifiedEconomics(s,params,dataSet.mwh,delivery,errors)).map(v=>v??'')])
+  }
+  const current=data.length===1?data[0]:data.find(r=>r.id===selectedPlant)
+  if(current)focusPlant(current)
+  else $('quote').hidden=true
+  $('export').disabled=!data.length
+}
+function setScreen(q,c,g,u,p,s,m,usd=75){
+  selectedPlant=null
+  localActive=false
+  localText=''
+  $('localStatus').textContent='Public data selected. Import a full year for a private site comparison. Example figures are synthetic.'
+  $('efficiency').value=sites.mwh
+  $('terms').open=c===26000
+  for(const el of $('terms').querySelectorAll('input'))el.value=el.defaultValue
+  for(const [k,v] of Object.entries({query:q,usd,var:35,charge:c,gain:g,up:u,paid:p,share:s,mode:m}))$(k).value=v
+  screen()
+}
+$('outletFile').onclick=()=>$('file').click()
+$('outletTemplate').onclick=()=>download('monthly-site.csv',outletDemo)
+$('outletCopy').onclick=()=>download('monthly-inputs.csv',localText)
+$('jed').onclick=()=>setScreen('60701',75000,5,85,95,10,'monthly')
+$('lean').onclick=()=>setScreen('60701',26000,3,80,95,10,'monthly',65)
+$('annualCase').onclick=()=>setScreen('',50000,10,93,100,0,'higher')
+$('clear').onclick=()=>setScreen('',75000,5,85,100,0,'monthly')
+function switchTo(which){
+  tab=which
+  for(const [k,id] of [['pilot','pilotTab'],['lookup','siteTab'],['wellPage','reviewTab'],['guide','guideTab']]){
+    $(k).hidden=k!==tab;$(id).setAttribute('aria-pressed',String(tab===k))
+  }
+  $('export').hidden=which==='guide'
+  if(which==='wellPage')rankWells()
+  if(which==='lookup')screen()
+  if(which==='pilot'){plot();$('export').disabled=!answer}
+}
+$('pilotTab').onclick=()=>switchTo('pilot')
+$('siteTab').onclick=()=>switchTo('lookup')
+let wellInput=wellDemo,ranking=null
+function rankWells(){
+  $('ranked').replaceChildren();ranking=null
+  try{
+    ranking=review(wellInput,$('cutoff').value,$('slots').valueAsNumber)
+    $('cutoff').value=ranking.end
+    $('wellSummary').className='notice'
+    $('wellSummary').textContent=(wellInput===wellDemo?'Synthetic example':'Imported readings')+' · '+ranking.eligible+' complete histories, '+ranking.excluded+' incomplete. Showing '+ranking.picked.length+' of '+ranking.flagged+' drops. Review records only.'
+    for(const r of ranking.picked){
+      const tr=document.createElement('tr')
+      for(const v of Object.values(r)){
+        const cell=document.createElement('td')
+        cell.textContent=typeof v==='number'?num(v,2):v;tr.append(cell)
+      }
+      $('ranked').append(tr)
+    }
+    $('export').disabled=!ranking.picked.length
+  }catch(e){$('wellSummary').textContent=e.message;$('wellSummary').className='notice hold';$('export').disabled=true}
+}
+$('wellReset').onclick=()=>{wellInput=wellDemo;$('cutoff').value='';$('slots').value=3;rankWells()}
+$('wellTemplate').onclick=()=>download('well-template.csv',wellDemo)
+$('wellPage').oninput=rankWells
+$('wellFile').onclick=()=>$('file').click()
+$('reviewTab').onclick=()=>switchTo('wellPage')
+$('guideTab').onclick=()=>switchTo('guide')
+$('lookup').oninput=screen
+$('export').onclick=()=>{
+  if(tab==='wellPage'&&ranking)download('review.csv',['well,reference,previous,latest,drop,month',...ranking.picked.map(r=>[...Object.values(r),ranking.end].join(','))].join('\r\n')+'\r\n')
+  if(tab==='pilot'&&answer)download('cash-flow.csv',report(answer))
+  if(tab==='lookup')download('outlet-screen.csv',summary.map(row=>row.map(x=>typeof x==='number'?+x.toFixed(6):'"'+x.replaceAll('"','""')+'"').join(',')).join('\r\n')+'\r\n')
+}
+$('template').onclick=()=>download('blocks.csv',raw)
+$('inputCopy').onclick=()=>download('current.csv',sample)
+$('import').onclick=()=>$('file').click()
+$('file').onchange=async ev=>{
+  const f=ev.target.files[0];if(!f)return
+  ev.target.value=''
+  if(tab==='lookup'){
+    localActive=true;localText='';selectedPlant=null
+    $('query').value=''
+    try{
+      if(f.size>16000)throw Error('Use a site file smaller than 16 KB.')
+      const text=await f.text()
+      parseOutlet(text)
+      localText=text
+      $('localStatus').textContent='Local site file loaded. Expected yield, prices, costs and uptime are unchanged. Check each. Public presets clear your file.'
+      $('terms').open=true
+    }catch(e){$('localStatus').textContent=e.message+' File rejected. Correct it or use Reset.'}
+    screen();return
+  }
+  if(tab==='wellPage'){
+    try{wellInput=f.size>12000000?'':await f.text()}catch{wellInput=''}
+    $('cutoff').value='';rankWells();return
+  }
+  switchTo('pilot')
+  try{
+    if(f.size>2200000)throw Error('Use a CSV under 2.2 MB.')
+    const text=await f.text()
+    parse(text);custom=text
+    if($('preset').length===5)$('preset').add(new Option('Imported'))
+    $('preset').selectedIndex=5;presets()
+  }catch(e){failed(e.message+' File rejected. Reset or import corrected data.')}
+}
+$('reset').onclick=()=>{$('preset').length=5;$('preset').selectedIndex=0;custom='';presets()}
+$('inputs').oninput=ev=>{if(ev.target.id==='preset')presets();else update()}
+window.addEventListener('resize',plot)
+presets()
+</script></html>

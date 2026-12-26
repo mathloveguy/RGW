@@ -1,0 +1,26 @@
+case,chosen,scenario,reference,net_year1_t,net_life_t,annual_equiv_USD,provider_PV,customer_PV,bid_ceiling_before_overrun_USD,pass
+national,Both,Quoted,Heat only,137.15,1148.38,-10275.16,-81509.14,18372.72,73490.86,false
+national,Both,80% gain,Heat only,109.71,918.62,-16997.62,-114554.41,10111.40,40445.59,false
+national,Both,Combined stress,Heat only,109.71,918.62,-30974.27,-190686.99,363.54,-3905.83,false
+national,Both,Stress with flat gas,Heat only,109.71,1097.05,-29907.76,-184216.18,445.95,1486.51,false
+national,Both,Stress with faster decline,Heat only,109.71,775.08,-33458.07,-205789.13,203.80,-16490.94,false
+spare_engine,Collection,Quoted,Existing,137.25,1148.33,64534.24,286227.99,110307.00,441227.99,true
+spare_engine,Collection,80% gain,Existing,109.63,918.47,46185.74,196033.11,87758.28,351033.11,true
+spare_engine,Collection,Combined stress,Existing,109.63,918.47,18787.08,55150.77,60287.69,200958.98,true
+spare_engine,Collection,Stress with flat gas,Existing,109.63,1096.31,28108.58,100972.05,71743.01,239143.37,true
+spare_engine,Collection,Stress with faster decline,Existing,109.63,774.99,9690.17,10433.52,49108.38,163694.60,true
+high_power,Both,Quoted,Existing,137.70,1149.64,43379.91,169240.61,97310.15,324240.61,false
+high_power,Both,80% gain,Existing,110.08,919.30,28145.53,94353.68,78588.42,249353.68,false
+high_power,Both,Combined stress,Existing,110.08,919.30,-478.67,-55152.97,52211.76,109039.19,false
+high_power,Both,Stress with flat gas,Existing,110.08,1100.81,-11859.51,-111097.27,38225.68,62418.95,false
+high_power,Both,Stress with faster decline,Existing,110.08,775.53,-7181.74,-88102.93,43974.27,81580.89,false
+reuse,Both,Quoted,Heat only,137.70,1149.64,51894.36,224094.70,94773.68,379094.70,false
+reuse,Both,80% gain,Heat only,110.08,919.30,36659.98,149207.77,76051.94,304207.77,false
+reuse,Both,Combined stress,Existing,110.08,919.30,10809.58,11136.17,55284.04,164280.14,false
+reuse,Both,Stress with flat gas,Existing,110.08,1100.81,-571.26,-44808.13,41297.97,117659.89,false
+reuse,Both,Stress with faster decline,Existing,110.08,775.53,4106.51,-21813.80,47046.55,136821.84,false
+saturated,Both,Quoted,Heat only,138.08,1157.01,-53738.70,-330201.05,0.00,-175201.05,false
+saturated,Both,80% gain,Heat only,110.47,925.61,-52232.35,-320945.15,0.00,-165945.15,false
+saturated,Both,Combined stress,Heat only,110.47,925.61,-57281.52,-351970.13,0.00,-138308.45,false
+saturated,Both,Stress with flat gas,Heat only,110.47,1104.65,-58240.46,-357862.44,0.00,-143218.70,false
+saturated,Both,Stress with faster decline,Heat only,110.47,780.79,-50394.99,-309938.32,282.94,-103281.93,false

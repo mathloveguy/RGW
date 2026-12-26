@@ -1,0 +1,5 @@
+block,hours,base_kg_h,trial_kg_h,base_fugitive_kg_h,trial_fugitive_kg_h,engine_kg_h,boiler_kg_h
+Both,6000,86.45,110.175,47.7,31.7,95,32
+Power,1500,86.45,110.175,47.7,31.7,95,0
+Heat,500,86.45,110.175,47.7,31.7,0,32
+Neither,760,86.45,110.175,47.7,31.7,0,0

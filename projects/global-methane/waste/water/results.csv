@@ -1,0 +1,9 @@
+case,metered_CH4_t,avoided_CH4_t,net_kWh,operating_EUR,max_capital_EUR,annual_margin_EUR,minimum_mg_L,extra_savings_EUR_m3,joint_screen
+gravity,2.97,1.891,-54096,-23014,-141414,-39289,23.004,0.011906,hold
+pressure_winter,5.643,3.593,3873,-7231,-44429,-23505,53.042,0.02508,hold
+pressure_summer,7.306,4.652,10539,-6231,-38285,-22505,53.042,0.024013,hold
+rich_effluent,59.4,37.818,172074,10911,67044,-5363,23.004,0.001625,hold
+rich_high_price,59.4,37.818,172074,19515,119910,3240,18.639,0.0,candidate
+rich_lower_uptime,47.52,30.254,137659,14612,89784,-1663,20.873,0.00063,hold
+already_destroyed,59.4,-8.382,172074,19515,119910,3240,18.639,0.0,hold
+no_outlet,59.4,37.818,-66000,-28100,-172662,-44375,none,0.013447,hold

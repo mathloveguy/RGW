@@ -1,0 +1,4 @@
+EIA,EPA,filing_2022_25,usable_MW,annual_only_t,monthly_t_93pct,monthly_t_85pct,monthly_t_80pct,incremental_MWh,break_even_USD_MWh,annual_fixed_ceiling_USD,annual_margin_USD,annual_margin_at_65_USD,annual_margin_at_3pct_gain_USD,decision
+60701,11621,AA,8.4,610.65,610.65,610.65,610.65,2662.56,63.17,106502.39,31502.39,4876.79,-11098.56,verify energy price and uncommitted volume
+57123,405,AA,8.93,523.13,523.13,523.13,523.13,2280.94,67.88,91237.62,16237.62,-6571.79,-20257.43,exclude pending replacement PPA and gas rights
+54756,1883,AA,5.95,478.16,478.16,426.91,295.51,1861.39,75.29,74455.62,-544.38,-19158.29,-28801.21,hold below monthly cash threshold
