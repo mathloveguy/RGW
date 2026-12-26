@@ -50,7 +50,7 @@ We found no published ratio of HCFC-22 to HFC-23 in the plume of a Chinese, Indi
 
 ## Reported figures and rules
 
-- **Louisville's report cannot be turned into a rate.** At 3.6%, 296 t would mean an output of only about 8 thousand t. The plant's reported HFC-23 (250.5 t in 2019, [our table](hfc23_us_plants.csv)) needs at least about that much. If it made several times more, its reported loss is below 1%. Dordrecht's air showed three times what it reported.
+- **Louisville's report cannot be turned into a rate.** At 3.6%, 296 t would mean an output of only about 8 thousand t. The plant's reported HFC-23 (250.5 t in 2019, [our table](hfc23_us_plants.csv)) needs at least about that much. If it made several times more, its reported loss is below 1%. No air test exists at Louisville, so nothing here says whether its report is high or low. The 296 t is from a search summary that the second check could not confirm.
 - **US and Chinese rules correct HCFC-22 output by 1.5% for losses inside the plant** (40 CFR 98.154(e); China's HJ 1420—2025 takes the same default, section 6.1.1.2). The US value is the middle of a 1–2% loss that one plant cited as "small losses due to fugitive emissions" ([EPA's technical document](https://www.epa.gov/sites/default/files/2015-02/documents/subparto-tsd.pdf), 2009; read by the second check and by the lead); it is a firm's statement, not an air measurement, and the lost gas need not all reach the air.
 - **China's provincial inventory guide still uses 0.5%** for making HFCs and PFCs when there is no measurement ([guide](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk05/202601/W020260104720924663816.pdf), p. 91). That line does not cover HCFC-22.
 

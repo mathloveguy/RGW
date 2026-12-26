@@ -11,7 +11,7 @@
 | 2 | Huafon Group, then its buyers, lenders, raters and CDP | To the group first. To the others only after a fair wait |
 | 3 | NRDC and IGSD | After a reply from the authors, or a fair wait |
 | – | Lower-risk pack for groups that advise the ministry (under note 2) | Can go without the brief. It gives Chongqing Huafeng's share and discusses Hualu by name, so read it first |
-| – | Environmental Investigation Agency, permit survey only (under note 2) | Ready to consider now, on the same footing as note 7. The group works on the ozone-treaty route, whose next meetings are in June–July and October 2027 |
+| – | Environmental Investigation Agency, or the UN assessment's co-chairs, permit survey only (under note 2) | Ready to consider now, on the same footing as note 7. The group works on the ozone-treaty route, whose next meetings are in June–July and October 2027 |
 | – | Climate Action Reserve | Optional, changes little |
 | – | Chongqing's environment bureau | **Hold** |
 | – | A reporter | **Hold** |
@@ -52,7 +52,7 @@ NRDC and IGSD, who launched an Industrial Nitrous Oxide Challenge to companies a
 
 **A further reader for the permit survey (added 26 December 2026).** The Environmental Investigation Agency has twice asked the ozone treaty's parties to study industrial N₂O, and in 2025 to consider then requiring its abatement ([treaty route](../TREATY_ROUTE.md)). Its 2024 briefing says China has "at least 11" adipic acid plants and that abatement there "is thought to have largely ceased in the early 2010s" (p. 3). Public permits add some detail. Like note 7, this note shares only the [permit survey](../PERMITS.md) and estimates no plant's emissions. Attach the survey and its [plant table](../china_adipic_plants.csv), not the Chongqing brief. The survey does repeat a satellite rate for Taiyuan and plumes at Dezhou, matched to plants by us.
 
-**The same survey has a second such reader.** The UN's N₂O assessment of 2024 says that "about half of the 21 adipic acid plants currently abate" worldwide (p. 137). Our survey finds 15 sites in China, some of them stopped or idle; the two counts may not use the same unit. Its co-chairs were David R. Kanter and A. R. Ravishankara (assessment, front matter). Kanter is first author of the 2026 article that proposes the ozone-treaty route. For them the draft below would open with the sentences that follow it. We have no verified address for either.
+**The same survey has a second such reader.** The UN's N₂O assessment of 2024 says that "about half of the 21 adipic acid plants currently abate" worldwide (p. 137). Our survey finds 15 sites in China, some of them stopped or idle; the two counts may not use the same unit. Its co-chairs were David R. Kanter and A. R. Ravishankara (assessment, front matter). Kanter is first author of a 2026 article titled "Nitrous oxide under the international ozone regime: A new governance pathway for a growing threat" (we have not read it). For them the draft below would open with the sentences that follow it. We have no verified address for either.
 
 > Subject: Public permit records on N₂O treatment at China's adipic acid plants
 >

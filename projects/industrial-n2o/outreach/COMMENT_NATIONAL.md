@@ -19,6 +19,8 @@
 > **4. Require measurement at every outlet, including bypass, start-up and downtime, and publish each plant's N₂O and the share of output treated.** On counted days, three Chinese projects credited by the Climate Action Reserve destroyed 95–99%. Days without treatment can dominate the yearly total.
 >
 > **5. Say what happens to voluntary credits for this gas, including overseas registries' credits, when coverage begins,** and measure any credit for early action from a benchmark, not from no treatment.
+>
+> This comment was prepared with AI assistance and has had no expert review.
 
 ## Where each statement comes from
 

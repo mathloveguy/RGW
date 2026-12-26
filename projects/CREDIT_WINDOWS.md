@@ -8,7 +8,7 @@
 
 | Item | Dates | RGW fit |
 |---|---|---|
-| [Japan–Bangladesh JCM, gas leak detection and repair method](https://www.jcm.go.jp/jc/information/20261210/) [S], email bd-pm-pi@jcm.go.jp | 11 to **25 December, 24:00 GMT: today** | Weak: [satellite repair checks](methane-repairs/REFLIGHT.md), not handheld surveys of distribution pipes |
+| [Japan–Bangladesh JCM, gas leak detection and repair method](https://www.jcm.go.jp/jc/information/20261210/) [S], email bd-pm-pi@jcm.go.jp | 11 to 25 December, 24:00 GMT (now closed) | Weak: [satellite repair checks](methane-repairs/REFLIGHT.md), not handheld surveys of distribution pipes |
 | Article 6.4 drafts from the [30 November to 4 December expert panel](https://unfccc.int/sites/default/files/resource/A6.4-MEP017.pdf): landfill gas, grid renewables, cooking, and tools for waste sites, flaring, gas flow and equipment lifetime | **Dates not read.** The [procedure](https://unfccc.int/sites/default/files/resource/A6.4-PROC-METH-001.pdf) gives 21 days, so it may close within days or in early January | Partial for landfill gas |
 | [Gold Standard](https://www.goldstandard.org/newsroom) waste methods, including legacy landfill waste [S] | 21 December to 16 or 19 February. **Year unverified**: the page's age conflicts with these dates | Unread drafts |
 

@@ -13,7 +13,7 @@ All are letters of the ministry's General Office. Each invites any organisation 
 | Item | Issued, deadline, today | What it says on greenhouse gases | A precise outside comment? |
 |---|---|---|---|
 | [Soil conditions in discharge permits](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202612/t20261218_1190158.html) 土壤排污许可 (dixiashuichu@mee.gov.cn) | 18 Dec, 31 Dec, **open** | Nothing found by keyword in the three attachments. It covers key soil-polluting units that need a discharge permit (section 1(2)) | No. Soil and groundwater only |
-| [Electromagnetic facility classes](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202611/t20261124_1187279.html) 电磁辐射设施分类 (diancifushe@mee.gov.cn) | 24 Nov, "before 25 Dec", **last day** | Nothing found by keyword | No |
+| [Electromagnetic facility classes](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202611/t20261124_1187279.html) 电磁辐射设施分类 (diancifushe@mee.gov.cn) | 24 Nov, "before 25 Dec" (closed) | Nothing found by keyword | No |
 | [Stack monitoring, four standards](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202611/t20261103_1185175.html) (zhiguanchu@mee.gov.cn) | 3 Nov, 4 Dec, closed | See below | Closed |
 | [Leak detection amendment, HJ 1230](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202611/t20261103_1185168.html) 泄漏检测与修复 (dqsgdy@mee.gov.cn) | 3 Nov, 4 Dec, closed | Attachment 2, sections 10.2–10.3, adds methane emission formulas for leaking seals using the methane mass fraction (甲烷的平均质量分数), capped at 10% for oil refining | Closed. Not about N₂O |
 

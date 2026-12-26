@@ -24,4 +24,4 @@ The launch-phase plan has kept costs low while firms learn the rules. For the de
 
 *Proposal:* where the share can be verified, let a unit keep the surplus it would have had at 20%.
 
-These are our own calculations from the published plan. We would welcome correction.
+These are our own calculations from the published plan, prepared with AI assistance and with no expert review. We would welcome correction.

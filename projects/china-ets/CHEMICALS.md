@@ -42,7 +42,7 @@ What decides scope today is the [supplementary data forms](https://www.mee.gov.c
 | 27 July 2026 | Draft 2025–2026 allocation (〔2026〕243号) | to 5 August |
 | 31 December 2026 | Checks of chemical firms' 2025 reports due | – |
 | About February 2027 (by pattern) | 2027 work notice and forms | Not announced |
-| Not announced | Chemicals work plan, guideline, allocation draft | Likely 9–14 days if it follows the above |
+| Not announced | Chemicals work plan, guideline, allocation draft | Likely 10–15 days, counting both end dates, if it follows the above |
 
 The 2027 key-emitter list has only the four current sectors: the February notice asked for those alone, and the published total is reported as 3,746 units in power, steel, cement and aluminium [S]. Chemicals could still be added later with a backdated first year, as happened in March 2025.
 
