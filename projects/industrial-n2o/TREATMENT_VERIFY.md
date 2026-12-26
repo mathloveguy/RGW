@@ -33,7 +33,7 @@
 
 ## Is it the main N₂O stream?
 
-**Probably yes.** The ministry's catalogue says its unit takes "the N₂O-bearing tail gas of the nitrous gas absorber (亚硝气吸收塔) of the adipic acid unit". The 2019 approval uses nearly the same term, "nitrogen oxide absorber tail gas" [S]. The 2020 term, "nitrous acid recovery" (亚硝酸回收), is vaguer. But the permit's maps place the N₂O outlets at the recovery units (回收装置). An engineering firm's [patent](https://patentimages.storage.googleapis.com/eb/76/bc/a12c4b3690174b/CN111013382A.pdf) gives such gas at least 30% N₂O by weight.
+**Probably yes.** The ministry's catalogue says its unit takes "the N₂O-bearing tail gas of the NOx-gas absorber (亚硝气吸收塔) of the adipic acid unit". The 2019 approval uses nearly the same term, "nitrogen oxide absorber tail gas" [S]. The 2020 term, "nitrous acid recovery" (亚硝酸回收), is vaguer. But the permit's maps place the N₂O outlets at the recovery units (回收装置). An engineering firm's [patent](https://patentimages.storage.googleapis.com/eb/76/bc/a12c4b3690174b/CN111013382A.pdf) gives such gas at least 30% N₂O by weight.
 
 ## Could the furnaces take it?
 

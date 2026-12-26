@@ -1,4 +1,4 @@
-# On public records, China's adipic acid plants released an estimated 440–715 kt of N₂O in 2025, or 210–350 kt if an unconfirmed furnace route works fully
+# On public records, China's adipic acid plants released an estimated 441–715 kt of N₂O in 2025, or 213–346 kt if an unconfirmed furnace route works fully
 
 25 December 2026. AI calculation from public documents, without independent review. Nothing has been sent to anyone. **[S] means read only in search results.**
 
@@ -13,7 +13,7 @@
 | **C.** B plus Chongqing furnaces, most favorable | 2024 | 320–402 | 307–414 | 81–110 | 46–54% | 12–15% |
 | | 2025 | 417–518 | 213–346 | 56–92 | 57–69% | 16–23% |
 
-CO₂e uses 265. Gas formed, at 270–300 kg a tonne: 672–768 kt in 2024, 694–795 in 2025.
+CO₂e uses 265, the 100-year value of the IPCC's fifth assessment. Gas formed, at 270–300 kg a tonne: 672–768 kt in 2024, 694–795 in 2025.
 
 ## What each reading counts
 

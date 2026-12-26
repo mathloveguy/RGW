@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Write china_adipic_plants.csv: one row per plant or line, from the table in PERMITS.md.
 
-The note stays the single source: this script only parses its "## The plants" table and adds
-each plant's permit licence number and the address of its public permit record from permits.csv.
+The note stays the single source: this script only parses its "## The plants" table and the table of
+names under it, and adds each plant's permit licence number and the address of its public permit
+record from permits.csv.
 Run in this folder:  python3 -I plants_table.py
 
-Columns: "group" is the note's grouping in its "Capacity by group" table (the script checks that the group
+Columns: "name_on_permit_record" is the company's Chinese name as the permit site gives it (the tool
+permit_reports.py searches by it) and "place" is where the plant is; "group" is the note's grouping in its "Capacity by group" table (the script checks that the group
 sums match); "province" is read from the licence code. Capacity is thousand tonnes of adipic acid a year; "capacity_search_only" is yes where
 the note marks the figure [S] (read only in search results). "destruction_outlet" is the id of a
 permit outlet whose name says N2O treatment, if any. A missing name does not show that gas is
@@ -48,6 +50,13 @@ def main():
         permit.setdefault(r["plant"], (r["licence"], r["source_url"]))
 
     lines = open("PERMITS.md", encoding="utf8").read().split("## The plants", 1)[1].split("\n")
+    legal = {}                                                   # short name -> (name on the permit record, place)
+    for line in lines:
+        if line.startswith("## "):
+            break
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if line.startswith("|") and len(cells) == 3 and not line.startswith(("|---", "| Short name")):
+            legal[cells[0]] = (cells[1], cells[2])
     rows, last = [], ""
     for line in lines:
         if line.startswith("## "):
@@ -68,8 +77,11 @@ def main():
         outlet = re.search(r"Destruction(?: outlets)?:? ?(DA\d+)", names)
         licence, url = permit.get(owner, ("", ""))
         group = next((g for g, (keys, _, _) in GROUPS.items() if any(name.startswith(k) for k in keys)), "")
+        short = next((s for s in legal if name.startswith(s)), None)
         rows.append({
             "plant_or_line": name,
+            "name_on_permit_record": legal[short][0] if short else "",
+            "place": legal[short][1] if short else "",
             "province": PROVINCE.get(licence[2:4], "") if licence else "",   # digits 3-4 of the licence code
             "group": group,
             "capacity_low_kt": f"{min(nums):g}" if nums else "",
@@ -96,6 +108,7 @@ def main():
         assert mine and abs(slo - glo) < 1 and abs(shi - ghi) < 1, (g, slo, shi)
         print(f"  group {g}: {slo:,.0f}-{shi:,.0f} kt, {len(mine)} rows")
     assert all(r["group"] for r in rows)
+    assert len(legal) == 15 and all(r["name_on_permit_record"] for r in rows), "every row needs a name from the names table"
     for r in rows:
         print(f"  {r['plant_or_line'][:42]:42} {r['capacity_low_kt']:>5}-{r['capacity_high_kt']:<5} {r['destruction_outlet'] or '-':20} {r['permit_licence']}")
 

@@ -13,6 +13,14 @@ the notes TREATMENT.md, PERMITS.md and ../potent-gases/HFC23_PERMITS.md were mad
   python3 -I permit_reports.py table   <outdir> [regex]       # rows of the saved reports, by outlet
   python3 -I permit_reports.py pages   <dataid> <outdir> <first> <last>   # page images of the permit copy
 
+Example, for the largest adipic acid plant (the dataid is the last part of the record's address,
+which permits.csv gives for each plant; Chinese names are in PERMITS.md and china_adipic_plants.csv):
+  python3 -I permit_reports.py search 重庆华峰化工
+  python3 -I permit_reports.py fetch aeb6647c72da48ef8c3cbeb0369de0fb out
+  python3 -I permit_reports.py outlets out
+  python3 -I permit_reports.py reports out
+  python3 -I permit_reports.py table out "DA051|DA110|DA118"
+
 Be polite: one request at a time, three seconds apart (built in). The reports are pages drawn
 by script, so `reports` opens them in a headless Chromium through Playwright for Python
 (`pip install playwright`, run with that environment's interpreter); set CHROME_PATH if
