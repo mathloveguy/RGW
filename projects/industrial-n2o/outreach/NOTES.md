@@ -45,7 +45,7 @@ NRDC and IGSD launched an Industrial Nitrous Oxide Challenge to companies and go
 >
 > Did you know of this rule, and do you read it the same way? Do you know what share of that plant's output is now treated? Its yearly disclosure should give its emissions, but we could not open it.
 >
-> The attached brief sets out the evidence and the strongest innocent explanation. It sits in a public repository but has not been publicised, and [the company has not yet been asked / was asked on DATE and has not replied]. It was prepared with AI assistance and has had no expert review, so please read it as a question.
+> The attached brief sets out the evidence and the strongest ordinary explanation. It sits in a public repository but has not been publicised, and [the company has not yet been asked / was asked on DATE and has not replied]. It was prepared with AI assistance and has had no expert review, so please read it as a question.
 
 (Choose the bracketed wording that is true on the day.)
 
@@ -116,7 +116,7 @@ For the other readers, change "Could you say" to "Could you ask the group" and a
 >
 > In 2020 your outlet reported on N₂O from China's adipic acid plants, including a gas recovery operation at the Huafon plant in Chongqing. Some public records may bear on it now: the city's allowance rule for N₂O, two very different 2023 emissions totals from the parent group, and two satellite passes over the city's adipic acid site in a preprint that is not peer reviewed and does not name the company.
 >
-> There are innocent explanations, and the attached brief sets out the strongest. The records do not show how much is released today. We make no claim of misreporting. [State here what the company answered, or that it was asked on DATE and has not replied.]
+> There are ordinary explanations, and the attached brief sets out the strongest. The records do not show how much is released today. We make no claim of misreporting. [State here what the company answered, or that it was asked on DATE and has not replied.]
 >
 > The analysis was prepared with AI assistance and has had no expert review. Please treat it as a lead to check, not as a finding.
 

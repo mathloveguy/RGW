@@ -126,7 +126,7 @@ def main():
           f"({100 * nat_n2o / nat_acid / 0.3:.0f}% of 300); 2020: {1e3 * 99.773e6 / 265 / 1.554e6:.0f}")
     print(f"  plant share of national output: {100 * own / nat_acid:.0f}%")
     for label, n in (("central", nat_n2o), ("inventory 14.1% lower", nat_n2o * (1 - unc))):
-        for other_factor in (0.300, 0.320):
+        for other_factor in (0.300, 0.320, 0.330):
             least = n - (nat_acid - own) * other_factor
             print(f"  {label}, other plants venting {1e3 * other_factor:.0f} kg/t: plant at least "
                   f"{least / 1e3:.0f} kt N2O, {1e3 * least / own:.0f} kg/t, "
