@@ -32,6 +32,17 @@ CCL4_RATE = 0.043            # "about 4.3%" for processes related to feedstock u
 CCL4_ALL_SOURCES_2024 = 44_000   # t, +-14,000
 MINOR_CFCS_2024 = 7_100      # t, summed CFC-13, -112a, -113a, -114a, -115
 CFC115_2024, CFC13_2024 = 1_400, 430
+CFC113_2024 = (4_000, 2_000)     # t, plus or minus: world emissions (printed p. 28). The technology panel
+                                 # calls the gas "only used as feedstock", with nothing left in old equipment
+                                 # (2024 report, printed p. 67)
+# 2024 TEAP Progress Report, Table 5-11 (printed p. 65): CFC-114a emitted in 2020, used here for the 2024 split
+CFC114A_2020 = 800
+# HCFC-142b in the air: 19,000 +- 4,000 t in 2020 (2022 assessment, Table 1-1, printed p. 67), and a fall
+# of 13% from 2020 to 2024 (2026 summary, printed p. 29)
+HCFC142B_WORLD_2020, HCFC142B_FALL = 19_000, 0.13
+# The one plant measured from the air: Dordrecht (Netherlands), 2022, HCFC-22 lost as a share of HCFC-22 made,
+# whole site. Rust and others 2024 (Nature 633, 96), as a campaign group's table reports it; see FEEDSTOCK_EU.md
+DORDRECHT_RATE = {"low": 0.0016, "central": 0.0025, "high": 0.0032}
 # TEAP, September 2026, vol. 3 (printed p. 14): HCFC-22 emitted from feedstock use in 2024
 HCFC22_LEAK_2024 = 35_000
 
@@ -56,22 +67,46 @@ def arithmetic():
           f"{100 * e / made:.1f}% ({100 * (e - pm) / made:.1f}-{100 * (e + pm) / made:.1f}%)")
     print("HCFC-142b at the general 3.6% (the 2022 assessment applied 2-4% to it):")
     print("  ", mt(FEEDSTOCK_2024["HCFC-142b"] * FACTOR["most likely"] * GWP["HCFC-142b"]))
-    rest = MINOR_CFCS_2024 - CFC115_2024 - CFC13_2024
-    known = CFC115_2024 * GWP["CFC-115"] + CFC13_2024 * GWP["CFC-13"]
-    # the assessment gives no split of the other three, only that CFC-113a dominates the sum
-    rest_lo = rest * GWP_MINOR["CFC-112a"]                                        # all at the lowest value
-    rest_hi = rest * (GWP_MINOR["CFC-113a"] + GWP_MINOR["CFC-114a"]) / 2          # half CFC-113a, half CFC-114a
-    print(f"Minor CFCs, 7,100 t: CFC-115 and CFC-13 give {known / 1e6:.1f} Mt; the other {rest:,} t")
-    print("   (CFC-113a, -114a, -112a) are not split. All at CFC-112a's value, to half CFC-113a and half CFC-114a:")
+    world_142b = HCFC142B_WORLD_2020 * (1 - HCFC142B_FALL)
+    at36 = FEEDSTOCK_2024["HCFC-142b"] * FACTOR["most likely"]
+    print(f"   that is {at36:,.0f} t, against about {world_142b:,.0f} t of the gas in the air from all sources "
+          f"({100 * at36 / world_142b:.0f}%)")
+    e113, pm113 = CFC113_2024
+    print(f"CFC-113, {e113:,} +- {pm113:,} t in the air:", mt(e113 * GWP["CFC-113"]),
+          f"+- {pm113 * GWP['CFC-113'] / 1e6:.1f} Mt")
+    rest = MINOR_CFCS_2024 - CFC115_2024 - CFC13_2024 - CFC114A_2020
+    known = (CFC115_2024 * GWP["CFC-115"] + CFC13_2024 * GWP["CFC-13"]
+             + CFC114A_2020 * GWP_MINOR["CFC-114a"])
+    # the assessment gives no split of CFC-113a and CFC-112a, only that CFC-113a dominates the sum
+    rest_lo = rest * GWP_MINOR["CFC-112a"]
+    rest_hi = rest * GWP_MINOR["CFC-113a"]
+    print(f"Minor CFCs, 7,100 t: CFC-115 and CFC-13 give "
+          f"{(CFC115_2024 * GWP['CFC-115'] + CFC13_2024 * GWP['CFC-13']) / 1e6:.1f} Mt; CFC-114a at its 2020 level of")
+    print(f"   {CFC114A_2020} t gives {CFC114A_2020 * GWP_MINOR['CFC-114a'] / 1e6:.1f} Mt; the other {rest:,} t "
+          "at CFC-112a's value, or at CFC-113a's:")
     print("   ", mt(known + rest_lo), "to", mt(known + rest_hi))
     all_ods = FEEDSTOCK_2024["total ODS"] * FACTOR["most likely"]
     print(f"All feedstock ODS at 3.6%: {all_ods:,.0f} t of gas. At HCFC-22's value, as a floor for scale:")
     print("  ", mt(all_ods * GWP["HCFC-22"]))
-    base = HCFC22_LEAK_2024 * GWP["HCFC-22"] + FEEDSTOCK_2024["CCl4"] * CCL4_RATE * GWP["CCl4"] + known
-    lo = base + rest_lo
-    hi = base + rest_hi + FEEDSTOCK_2024["HCFC-142b"] * FACTOR["most likely"] * GWP["HCFC-142b"]
-    print("Sum used in the note: HCFC-22 + CCl4 at 4.3% + minor CFCs, without and with HCFC-142b:")
-    print("   ", mt(lo), "to", mt(hi))
+
+    ccl4 = FEEDSTOCK_2024["CCl4"] * CCL4_RATE * GWP["CCl4"]
+    air_lo = ccl4 + e113 * GWP["CFC-113"] + known + rest_lo
+    air_hi = ccl4 + e113 * GWP["CFC-113"] + known + rest_hi
+    print("\nPart seen in the air (CCl4 at 4.3%, CFC-113, five minor CFCs):")
+    print("   ", mt(air_lo), "to", mt(air_hi))
+    hcfc_panel = (HCFC22_LEAK_2024 * GWP["HCFC-22"]
+                  + FEEDSTOCK_2024["HCFC-142b"] * FACTOR["most likely"] * GWP["HCFC-142b"])
+    print("Part that rests on a factor (HCFC-22 and HCFC-142b):")
+    print("    at the panels' 3.6%:            ", mt(hcfc_panel))
+    for k, r in DORDRECHT_RATE.items():
+        x = (FEEDSTOCK_2024["HCFC-22"] * GWP["HCFC-22"] + FEEDSTOCK_2024["HCFC-142b"] * GWP["HCFC-142b"]) * r
+        print(f"    at Dordrecht's rate, {k} ({100 * r:.2f}%):", mt(x),
+              f"; HCFC-22 alone {FEEDSTOCK_2024['HCFC-22'] * r:,.0f} t")
+    d = (FEEDSTOCK_2024["HCFC-22"] * GWP["HCFC-22"] + FEEDSTOCK_2024["HCFC-142b"] * GWP["HCFC-142b"]) \
+        * DORDRECHT_RATE["central"]
+    print("Sum used in the note, direct warming only: air part plus the HCFCs at Dordrecht's rate, to air part")
+    print("plus the HCFCs at 3.6%:")
+    print("   ", mt(air_lo + d), "to", mt(air_hi + hcfc_panel))
 
     # Rough check against Reimann et al. 2026 (Nature Communications 17:3190), who put the gap between
     # today's loss rates and 0.5% at "around 300 Tg CO2-eq." a year in 2050 (p. 5). Growth of feedstock
@@ -94,13 +129,15 @@ ODS_NAMES = {            # names as they appear in permits -> what they are
     "五氟一氯乙烷": "CFC-115", "一氯五氟乙烷": "CFC-115", "氯五氟乙烷": "CFC-115",
     "甲基氯仿": "methyl chloroform", "三氯乙烷": "trichloroethane",
 }
+HCFC22_NAMES = ("R22(", "R22（", "HCFC-22", "二氟一氯甲烷", "一氯二氟甲烷", "氯二氟甲烷")
 
 
 def permits(root, idfile=None):
     ids = dict(l.split()[:2] for l in open(idfile, encoding="utf8") if l.strip()) if idfile else {}
     w = csv.writer(sys.stdout, lineterminator="\n")
     w.writerow(["company", "licence", "permit_record", "names_hcfc22", "controlled_gases_named_at_outlets",
-                "fugitive_voc_entry", "ldar_named_in_fugitive_table"])
+                "fugitive_voc_entry", "ldar_named_in_fugitive_table", "hcfc22_named_in_fugitive_table",
+                "site_fugitive_voc_cap_t_per_year", "hcfc22_unit_seal_caps_t_per_year"])
     for label in sorted(os.listdir(root)):
         air = os.path.join(root, label, "air.html.txt")
         if not os.path.isfile(air):
@@ -124,6 +161,21 @@ def permits(root, idfile=None):
                         named.setdefault(f"{en} (site boundary)", []).append("boundary")
         fug_voc = bool(re.search(r"\|\s*(挥发性有机物|非甲烷总烃|非甲烷碳氢化合物[^|]*)\s*\|", fugitive))
         ldar = bool(re.search(r"LDAR|泄漏检测", fugitive))
+        # The fugitive table: HCFC-22 by any of its names in any column, the site's cap on organic
+        # vapours, and caps on seal leaks at units whose name contains F22 or R22
+        in_fug = "no"
+        for line in fugitive.split("\n"):
+            c = [x.strip() for x in line.split("|")]
+            if c and c[0] == "厂界" and any(n in line for n in HCFC22_NAMES):
+                in_fug = "yes, site-boundary row"
+        m = re.search(r"全厂无组织排放总计[\s\S]{0,400}?VOCs\s*\|\s*([0-9.]+)", fugitive)
+        site_cap = m.group(1) if m else ""
+        unit_caps = []
+        for line in fugitive.split("\n"):
+            c = [x.strip() for x in line.split("|")]
+            for i, cell in enumerate(c):
+                if re.search(r"(F22|R22)装置", cell) and i + 1 < len(c) and re.fullmatch(r"\d+(\.\d+)?", c[i + 1]):
+                    unit_caps.append(f"{cell}: {c[i + 1]}")
         hcfc22 = any(k.startswith("HCFC-22") for k in named)
         name, licence = label, ""
         summ = os.path.join(root, label, "summary.html.txt")
@@ -140,7 +192,8 @@ def permits(root, idfile=None):
             rec = "https://permit.mee.gov.cn/perxxgkinfo/xkgkAction!xkgk.action?xkgk=getxxgkContent&dataid=" + did
         w.writerow([name, licence, rec, "yes" if hcfc22 else "no",
                     "; ".join(f"{k}: {', '.join(sorted(set(v)))}" for k, v in sorted(named.items())) or "none",
-                    "yes" if fug_voc else "no", "yes" if ldar else "no"])
+                    "yes" if fug_voc else "no", "yes" if ldar else "no", in_fug, site_cap,
+                    "; ".join(dict.fromkeys(unit_caps))])
 
 
 if __name__ == "__main__":
