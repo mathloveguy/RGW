@@ -1,4 +1,4 @@
-# ReFuelEU leaves the fuel's H/C ratio voluntary although EU non-CO₂ rules use it: a narrow case for requiring the H/C ratio or hydrogen content in Article 10(d)
+# ReFuelEU Article 10 does not require the fuel's H/C ratio, although EU non-CO₂ monitoring rules name it: a narrow case for adding it (or hydrogen content) to point (d)
 
 25 December 2026. AI check without independent review. Nothing has been sent or submitted. Unsent draft: [REFUELEU_COMMENT.md](REFUELEU_COMMENT.md). Numbers: [refueleu.py](refueleu.py). Second AI check the same day: [REFUELEU_VERIFY.md](REFUELEU_VERIFY.md).
 
@@ -24,7 +24,7 @@ Commission guidance (**read only in search results; hosts not reachable; check b
 - [Article 10 supplier guidance](https://transport.ec.europa.eu/document/download/24d405c0-0db0-47ac-9f64-18cfa210df8a_en?filename=Guidance_document_Reporting_of_aviation_fuel_suppliers_under_Article_10_RFEUA.pdf), version 1.0, November 2025 (a version 1.1 is also listed): energy content and the H/C ratio may be reported voluntarily by the supplier, because of their relevance to EU ETS non-CO₂ reporting.
 - [Non-CO₂ data collection guidance](https://climate.ec.europa.eu/document/download/6aec6267-74ff-435a-87c7-92062db7ccb8_en?filename=policy_ets_aviation_gd_mrv_non_co2_mrv_data_collection_guidance_en.pdf), version 2.1, February 2026: default hydrogen content 13.79 % by mass. For 2025 and 2026, where at least 10 % of an airport's fuel has reported data, NEATS takes minimum H/C (and maximum aromatics) per Union airport from Article 10(d) reports; below 10 %, the defaults apply. This bullet rests on search results only. If it is right, the route is stated for two years that will have ended before an amended Article 10 could apply, and taking each airport's minimum means that mandatory reporting could raise reported CO₂e as well as lower it.
 
-**So a default exists, and an airport-level route exists. What is missing is a duty to supply the H/C value.** How many suppliers report it voluntarily is unknown.
+**So the monitoring tool has a default, and its development version can read an airport fuel file. Whether the guidance provides the same airport route rests on search results. No duty to supply H/C was found in Article 10.** How many suppliers report it voluntarily is unknown.
 
 ## Premise tests
 
@@ -33,7 +33,7 @@ Commission guidance (**read only in search results; hosts not reachable; check b
 | Already on fuel certificates? | Not as part of the specification, according to a note published by EASA (written by an outside contractor, and not a statement of the agency). The [January 2026 note](https://www.easa.europa.eu/en/downloads/143049/en): hydrogen content "is not currently measured or reported in commercial aviation fuel specifications" |
 | In the EASA annual report? | [2026 report](https://www.easa.europa.eu/en/downloads/144166/en): aromatics 15.51 %, naphthalenes 0.72 %, sulphur 0.04 % for 2025. A search of its text found no average for hydrogen content |
 | Derivable from Article 10 data? | Not by the usual estimate. ASTM D3343 also uses density and distillation (from memory), which Article 10 does not collect. The [SAMPLE IV D7](https://www.easa.europa.eu/en/downloads/141735/en) report prepared for EASA gives it reproducibility 0.10 % and bias 0.16 % by mass; NMR (D7171) has few laboratories |
-| Already proposed? | Not as an amendment, as far as found: not in the [call for evidence](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19073_en), the texts of its 14 responses or their four attachments (to 26 December); one web search found no such recommendation. The Article 10 guidance already invites voluntary H/C. Aligning non-CO₂ monitoring with ReFuelEU was asked in 2024 by Airlines for Europe ([letter](https://ec.europa.eu/info/law/better-regulation/api/download/090166e51011410c)), which also said per-flight fuel testing is not possible. Not checked: the unpublished Article 17 report |
+| Already proposed? | Not as an amendment, as far as found: not in the [call for evidence](https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19073_en), the texts of its 14 responses or their four attachments (to 26 December); one web search found no such recommendation. The Article 10 guidance is reported (search results only) to invite voluntary H/C. Aligning non-CO₂ monitoring with ReFuelEU was asked in 2024 by Airlines for Europe ([letter](https://ec.europa.eu/info/law/better-regulation/api/download/090166e51011410c)), which also said per-flight fuel testing is not possible. Not checked: the unpublished Article 17 report |
 
 The call, which closes 25 January 2027, is about simplification. It does mention "misalignments reported with … the EU Emissions Trading System" and lists "further aligning rules" with other EU law as a measure. That is the opening for this request.
 
@@ -58,9 +58,9 @@ Change against 13.79 %, one made-up flight per aircraft in made-up weather:
 
 On `main` the A320 and A333 soot comes from a model for engines without measured soot; on `dev` this A320 engine gets a constant default.
 
-Contrail energy forcing at 14.5 %:
+Contrail energy forcing at 14.5 %, summed over three humidities for each aircraft; each range is across the four aircraft, not across single cases (an AI recomputation of single cases on 26 December found some warming cases slightly larger, by up to about 2 %; not checked by the lead):
 
-| Cases | `main` | `dev` |
+| Start time | `main` | `dev` |
 |---|---|---|
 | Warming (15:00 start): size of forcing | 1–24 % smaller | 1–3 % smaller |
 | Cooling (03:00 start): size of forcing | 13–34 % smaller | 9–14 % smaller |
