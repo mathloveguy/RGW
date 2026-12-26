@@ -122,7 +122,7 @@ These are emissions under a weak signal, **not** avoidable emissions.
 
 **(a) Coefficient.** Divide by the plant's own intensity, and drop the ±3% limits:
 
-> 碳排放强度偏离度 X =（行业平衡值 − 实际碳排放强度）/ 实际碳排放强度；α = λX，2027 年 λ 不低于 0.15，并逐年提高。
+> 碳排放强度偏离度 X =（行业平衡值 − 实际碳排放强度）/ 实际碳排放强度；α = λX，2027 年 λ 高于 0.15，并逐年提高至 1。
 
 This makes A = E + λ(Q·BP − E) = (1 − λ)E + λ·Q·BP, a weight of λ on an output benchmark, and the reward is λ at every intensity. No shortfall can exceed λ. At λ = 0.15 the shortfall at r = 1.1 is 1.4% of emissions (1.5% now), and at r = 1.4 it is 4.3% (3% now).
 
@@ -130,7 +130,7 @@ This makes A = E + λ(Q·BP − E) = (1 − λ)E + λ·Q·BP, a weight of λ on 
 
 **It has costs.** The cleanest plants would get larger surpluses: 15% of emissions at r = 0.5, against 3% now. And if the balance value is fixed before the year, as firms need, a sector's allowances no longer equal its emissions exactly.
 
-For steel, intensity must also cover the same boundary as E, per tonne of crude steel. That hurts firms with more iron per tonne of steel, and needs a rule for bought coke, lime and pellets so that outsourcing does not pay.
+For steel, intensity must also cover the same boundary as E, per tonne of crude steel; Annex Table 2-2 of the plan already collects both numbers (columns ⑥ and ⑤). That hurts firms with more iron per tonne of steel, and needs a rule for bought coke, lime and pellets so that outsourcing does not pay.
 
 **(b) Co-firing units.**
 

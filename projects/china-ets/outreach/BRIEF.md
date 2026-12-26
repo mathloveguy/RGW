@@ -1,6 +1,6 @@
 # Under China's 2025–2026 launch-phase rule, a cement line or smelter at the sector balance value gains only about 0.15 allowance per tonne cut from its verified emissions
 
-25 December 2026, revised the same day after a [hostile review](REVIEW.md). Prepared and checked by AI sessions. **No human expert has reviewed it and it has not been sent to anyone.** It concerns this year's carbon-market reward at unchanged output, not fuel savings, reputation, other policies or expected future rules.
+25 December 2026, revised the same day after a [hostile review](REVIEW.md). On 26 December a specialist-style AI read added the aluminium note under formula 1, and a second AI check brought changes 2 and 3 into line with the [comment](../COMMENT.md). Prepared and checked by AI sessions. **No human expert has reviewed it and it has not been sent to anyone.** It concerns this year's carbon-market reward at unchanged output, not fuel savings, reputation, other policies or expected future rules.
 
 ## What the rule says
 
@@ -18,9 +18,9 @@ Clauses are from the [September 2026 plan](https://www.mee.gov.cn/xxgk2018/xxgk/
 Let r be intensity divided by the balance value. Reward means the gain in allowances minus emissions per tonne cut. The balance value is held fixed, which fits a plant with a small share of its sector. In fact it is worked out after the year so that the sector's allowances equal its emissions, so the sector as a whole gains no net allowances however much it cuts ([why](../../ALLOCATION_RULES.md#a-balance-value-computed-from-the-sectors-own-emissions-pays-a-large-plant-less)).
 
 1. **Cement and aluminium, inside the band:** reward = **0.15(2r − 1)**. If every line is inside the band, the emission-weighted average is 0.15, whatever the spread. Beyond r = 0.8 it is **−0.03**; beyond r = 1.2, +0.03.
-2. **Any rule A = E(1 + α) with |α| ≤ c, for a cut of a fraction f:** average reward **≤ c(2 − f)/f**. With c = 0.03, halving emissions earns at most 0.09 per tonne from any start, and 0.03 from the balance value.
 
-   **For aluminium this covers anode carbon only.** The accounting guideline counts the two perfluorocarbons as output times a fixed factor, so cutting them changes no reported tonne and earns nothing, and purchased electricity is outside the market ([PFC note](../../potent-gases/ALUMINIUM_PFC.md)). Added on 26 December after a specialist-style AI read.
+   **For aluminium, formula 1 pays only for cuts in anode carbon.** The accounting guideline counts the two perfluorocarbons as output times a fixed factor, so cutting them changes no reported tonne and earns nothing, and purchased electricity is outside the market ([PFC note](../../potent-gases/ALUMINIUM_PFC.md)).
+2. **Any rule A = E(1 + α) with |α| ≤ c, for a cut of a fraction f:** average reward **≤ c(2 − f)/f**. With c = 0.03, halving emissions earns at most 0.09 per tonne from any start, and 0.03 from the balance value.
 3. **Steel:** reward = **0.15[m·r/k − (1 − r)]**, where k is the two processes' share of the firm's emissions (about 0.44, our estimate) and m the share of the cut that appears in them. With m = 0 and r = 1, it is zero.
 
 | r (1 = balance value) | Reward now, allowances per tonne | Yuan at 88.88 [S] |
@@ -43,9 +43,9 @@ At the same output, a benchmark times output would give 1.
 
 **1. Publish the spread first:** the share of emissions by X and at the ±3% limits. It decides whether the rest matters, and which remedy can work. For one formula applied to every plant under a ±3% limit, the average reward cannot exceed about 0.8 × 3% ÷ the spread ([proof](../../ALLOCATION_RULES.md), assuming a bell-shaped spread): 0.24 if intensities have a standard deviation of 10% of the balance value, 0.12 at 20%. Where plants are alike, a larger coefficient inside the present limit would raise the average reward; where they differ widely, only a wider limit can.
 
-**2. Add weight to an output benchmark:** A = (1 − λ)E + λ·BP·Q, with Q output and BP the balance value. The reward is λ everywhere. λ = 0.15 is close to today's rule, so the gain comes from raising it. Costs: the ±3% limits must widen; the cleanest plants get larger surpluses (15% of emissions at r = 0.5, against 3%); and under-reporting a tonne pays more, by the same λ. **Within ±3%,** 0.2X over ±15% would give 0.20 at r = 1, but nearly nothing to more plants at the edges.
+**2. Add weight to an output benchmark:** A = (1 − λ)E + λ·BP·Q, with Q output and BP the balance value. The reward is λ everywhere. λ = 0.15 is close to today's rule, so the gain comes from raising it. The end point should be λ = 1, with the yearly values published in advance. Costs: the ±3% limits must widen; the cleanest plants get larger surpluses (15% of emissions at r = 0.5, against 3%); and under-reporting a tonne pays more, by the same λ. **Within ±3%,** 0.2X over ±15% would give 0.20 at r = 1, but nearly nothing to more plants at the edges.
 
-**3. Use one boundary for steel's intensity and its allowances.** Cost: more data to verify, losses for some mills, and rules so that buying in coke, lime or pellets does not pay.
+**3. Use one boundary for steel's intensity and its allowances.** Annex Table 2-2 already collects whole-firm emissions and crude-steel output. Cost: losses for some mills, and rules so that buying in coke, lime or pellets does not pay.
 
 **4. Let co-firing units keep their 20% surplus above 20%.** The ministry [presents equal allocation as support](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202607/W020260727570785615470.pdf) and calls high shares hard to verify (难以核查). It does help a unit in shortfall, but one with a surplus loses it (about 0.43 million allowances a year in our 600 MW example at the benchmark).
 

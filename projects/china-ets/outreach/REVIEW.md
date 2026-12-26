@@ -1,6 +1,6 @@
 # The reading of the rule survives; the brief should lead with a request for data, ask one specialist whether the point is already known, and wait before any note to government bodies
 
-25 December 2026. Hostile review of [BRIEF.md](BRIEF.md), [NOTES.md](NOTES.md) and [COMMENT.md](../COMMENT.md) by an AI session, without independent review. Nothing has been sent. **[S] means read only in search results.**
+25 December 2026. Hostile review of [BRIEF.md](BRIEF.md), [NOTES.md](NOTES.md) and [COMMENT.md](../COMMENT.md) by an AI session, without independent review. Nothing has been sent. The comment was rewritten in part on 26 December; this review covers the earlier text, and its point numbers are the old ones. **[S] means read only in search results.**
 
 **The central claim holds.** In the plan's own words, E is "根据当年度核查结果确定" (set by the same year's verification), p. 9. The annex tables repeat it: "⑦水泥熟料生产线核定配额＝②水泥熟料生产线碳排放量×（1+⑥…系数）", and the compliance duty is the same item ② (p. 26). So surplus is exactly α × E.
 
@@ -51,7 +51,7 @@ The other figures match `incentives.py`, rerun today.
 | "Allowances are linked to output (与其实际产出量动态挂钩)." | True at constant intensity. But the per-tonne-product rate is the plant's own, so it falls when the plant improves |
 | "Firms respond to surplus rates, rank and reputation, not marginal formulas." | Possible; we have no evidence either way. Now excluded in the first paragraph |
 | "The surplus rate does rise with each improvement." | Yes, up to 3%. The absolute surplus peaks at r = 0.8 |
-| "A new method is coming, so this is moot." | Perhaps. The 2025 opinions put total caps first on sectors with stable emissions by 2027. If the 2027 draft uses a benchmark or fixed cap, **drop points 1 and 2** |
+| "A new method is coming, so this is moot." | Perhaps. The 2025 opinions put total caps first on sectors with stable emissions by 2027. If the 2027 draft uses a benchmark, **drop the coefficient point** (point 2 in the 26 December text); a cap alone does not replace it, and the data request stays |
 | "A higher reward means larger transfers." | Yes. No rule within ±3% of emissions can pay well for deep cuts; that is the bound |
 | "This is obvious." | Likely to a market designer. The brief says so |
 
@@ -67,7 +67,7 @@ Ten more searches in Chinese and English found no statement of the 0.15, the bou
 | Steeper slope inside ±3% | 0.2X over ±15% gives 0.20 at r = 1; 0.3X over ±10% gives 0.30. But plants between the new and old edges fall to ±0.03, and halving still earns 0.03 from r = 1. Precedent: the 2025 draft had 0.1X over ±30%, the final 0.15X over ±20%. We do not know why it changed | Fair |
 | Weight λ on an output benchmark, rising | Fixes the signal. Needs wider limits. If the balance value stays after-the-year, the sector still balances exactly; if set in advance, it does not | Fair from 2027, none before |
 | Co-firing keeps its 20% surplus | Works if shares can be verified, which the ministry doubts | Low to fair |
-| Steel on one boundary | Needs verified data for every process; has losers | Low for 2027 |
+| Steel on one boundary | Has losers. Whole-firm emissions per tonne of crude steel needs no new data (Annex Table 2-2 collects both); a boundary by process would need verified data for every process | Low for 2027 |
 
 **Information is more useful than a formula change now.** It is also the only request that stays valid whatever the 2027 method is.
 
