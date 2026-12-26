@@ -8,7 +8,7 @@
 |---|---|---|
 | [N₂O brief](BRIEF.md) | Hold | Numbers match the notes. The plant's own disclosure is unread, the company has not been asked, and the links do not work in an attachment |
 | [N₂O notes](NOTES.md) | Note 7: ready as a draft, once the addressee is checked. Note 1: ready after the disclosure check. Notes 2 and 4: after the points below. Note 3: optional. Notes 5 and 6: hold | Note 7 had four loose statements, now fixed |
-| [National comment](COMMENT_NATIONAL.md) | Ready as a draft; no consultation is open | The Korean example is fixed here, but not in the Chinese translation |
+| [National comment](COMMENT_NATIONAL.md) | Ready as a draft; no consultation is open. **Superseded in part on 26 December:** a specialist-style AI read judged it not fit to file as it stood, and it was rewritten (see the file's own note) | The Korean example is fixed here, but not in the Chinese translation |
 | [Market brief](../../china-ets/outreach/BRIEF.md) | Ready as a draft, after a Chinese-speaking market specialist reads it | Every number matches the scripts |
 | [Market notes](../../china-ets/outreach/NOTES.md) | Notes 1 and 2: ready after the steps they list. Note 3: hold until a specialist confirms the algebra | One figure disagreed with the national comment, now fixed |
 | [Market comment](../../china-ets/COMMENT.md) | Hold for the 2027 draft | Numbers match. It leaves out the main cost of its own proposal (below) |

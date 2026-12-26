@@ -76,7 +76,7 @@ Optional. Send without the brief, which names a company the Reserve has no proje
 
 ## 4. To Huafon Group first, then buyers, lenders, raters and CDP
 
-Send without the brief. For the group, use the investor contact in the listed company's annual report (PDF p. 7), in Chinese and English.
+Send without the brief, in Chinese and English. **Address question 1 to the group itself,** at the feedback address printed on the contact page of its [2025 sustainability report](https://www.huafeng.com/uploads/files/20260601/1780278172/aeeef97f08c232cdcacfc4ddcaa55d0c.pdf), which invites questions on the report. The two figures are in the reports of Huafon Group, not of the listed subsidiary Huafon Chemical, whose annual report says it is separate from its controlling shareholder in business, staff, assets, organisation and finance. Put only question 2, on treatment at the Chongqing plant, to the listed company's investor contact (annual report, PDF p. 7), which can answer only for that company and from information it may give all shareholders. (Corrected on 26 December after a specialist-style AI read: the earlier instruction sent both questions to the listed company.)
 
 > Subject: Question on Huafon Group's reported Scope 1 emissions for 2023
 >
@@ -129,7 +129,7 @@ Added 25 December 2026 after a [literature check](../TOPDOWN.md). Route: the cor
 >
 > Your 2025 budget reports that adipic acid N₂O rose by 234.5 ± 28.4 Gg in 2024 against the 2019–23 mean. The N₂O inventory to 2020 notes that information on abatement at these plants is "nearly unavailable". Some of it is public. The national discharge-permit site lists each plant's outlets by name, and quarterly permit reports show which reported emissions in each month from January to September 2026.
 >
-> We looked at 15 adipic acid plants and found permits for 14. They name N₂O destruction outlets at five. The four of these with lines in use hold about a third of listed capacity. A credit registry verifies units at three plants, one of which has no such outlet on its permit. One of three such outlets at the largest plant (its name says NOx reduction; that it treats N₂O is our inference) is reported at zero in January–September 2026, and marked "not running" in two of the three quarters. Permits show permission, not operation, and no report we read gives N₂O tonnes, apart from one plant's total of zero.
+> We looked at 15 adipic acid plants and found permits for 14. They name N₂O destruction outlets at five. The four of these with lines in use hold about a third of listed capacity. A credit registry has issued credits, on third-party verification, for units at three plants, one of which has no such outlet on its permit. One of three such outlets at the largest plant (its name says NOx reduction; that it treats N₂O is our inference) is reported at zero in January–September 2026, and marked "not running" in two of the three quarters. Permits show permission, not operation, and no report we read gives N₂O tonnes, apart from one plant's total of zero.
 >
 > I can send the table, the data and a script that reads any plant's permit reports. They were prepared with AI assistance and have had no expert review. Would plant-level information of this kind be usable in the next budget, and which gaps would you most want filled?
 
