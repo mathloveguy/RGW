@@ -55,7 +55,7 @@ The workbook doubles the federal cost estimate for gas plants opening through 20
 
 ## Against plants already built
 
-In 2025 dollars, the workbook's Wyoming East prices for 2030 are $1,488 for wind, $1,244 for solar and $1,276 for four-hour batteries. Recent [utility-owned plants in the region](RENEWABLE_COSTS.md#plan-prices-against-built-costs) averaged $2,066 for wind (four plants) and $1,794 for batteries (seven). Two solar plants cost $1,217 and $2,192. So wind is 28% below and batteries 29% below recent experience. The plan's prices are for 2030, and it expects costs to fall before then. PacifiCorp built two of the four wind farms, at $1,917 and $1,953 in the dollars of 2025. The doubling for gas has no counterpart for wind, solar or batteries in the workbook, which is why question 3 matters more than the table error.
+In 2025 dollars, the workbook's Wyoming East prices for 2030 are $1,488 for wind, $1,244 for solar and $1,276 for four-hour batteries. Recent [utility-owned plants in the region](RENEWABLE_COSTS.md#plan-prices-against-built-costs) averaged $2,066 for wind (four plants) and $1,794 for batteries (seven). Two solar plants cost $1,217 and $2,192. So wind is 28% below and batteries 29% below recent experience. The plan's prices are for 2030, and it expects costs to fall before then. PacifiCorp built two of the four wind farms, at $1,917 and $1,953 in the dollars of 2025. The doubling for gas has no counterpart for wind, solar or batteries in the workbook, which is why question 3 matters more than the table lag.
 
 ## Reproduce
 
