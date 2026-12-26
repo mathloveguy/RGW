@@ -28,6 +28,8 @@ A panel co-chair told the November 2026 meeting that N₂O is on the panel's lis
 | Same meeting | "Many representatives cautioned against any decision that would increase the scope of the Montreal Protocol". One said the main sources are agricultural and that he "could never agree to proposals that created new commitments outside the scope". Others thanked Lesotho and asked for a science-led approach | paras. 223–224 |
 | Nov 2025 and Nov 2026, meetings of the parties | The 23 and 22 decisions do not contain the words "nitrous oxide" or "N2O" | [2025](https://ozone.unep.org/system/files/documents/MOP-37-9-Add-1E.pdf), [2026](https://ozone.unep.org/system/files/documents/MOP-38-9-Add-1E.pdf) |
 
+**Lesotho's paper was not posted.** The secretariat lists six conference room papers for the [July meeting](https://ozone.unep.org/meetings/48th-meeting-open-ended-working-group-parties/session-documents) and nine for the [November meeting](https://ozone.unep.org/meetings/thirty-eighth-meeting-parties/session-documents). None concerns N₂O.
+
 The working group left the matter "on the understanding that the issue could be added to the agenda of future meetings" (para. 226). It next meets in Bangkok from 29 June to 2 July 2027 ([secretariat page](https://ozone.unep.org/meetings/49th-meeting-open-ended-working-group-parties)). The parties meet in Nairobi on 25–29 October 2027 (decision XXXVIII/21).
 
 ## Who has asked for this route
@@ -56,6 +58,7 @@ Three other pieces fit a treaty discussion:
 ## What limits this route
 
 - **Many parties objected in July 2026.** The objections recorded were workload, money diverted from HFCs, farming and food security, and the treaty's scope (para. 223). This is the strongest evidence on the route, and it cuts against it. The proposal withdrawn was only a request for information.
+- **Meeting time is shrinking.** The parties cut the 2027 working group to four days, as a one-year pilot to save money, and moved the technology panel's presentation online (decision XXXVIII/4). The 2026 working group ran five days. A new agenda item competes for less time.
 - **The objections were about all N₂O.** A step limited to factories would meet some of them, since the plants are few and the fix is known. The report does not record anyone making that distinction.
 - **N₂O is outside the treaty's controls.** It is listed in Annex I of the Vienna Convention, as Lesotho noted, but a binding duty would need an amendment to the Protocol, as HFCs did.
 - **One country holds most of the plants.** China makes more than half of the world's adipic acid (2024 briefing, p. 3), and the parties normally decide by consensus (our understanding, not checked here).
@@ -65,7 +68,7 @@ Three other pieces fit a treaty discussion:
 ## What could be done next
 
 1. **The owner may wish to offer the permit survey to the Environmental Investigation Agency.** An [unsent cover note](outreach/NOTES.md) is drafted, on the same footing as the note to the budget's authors: the survey only, no estimate of any plant's emissions. That is the owner's decision.
-2. **Watch for a proposal from Lesotho or the African group** before the working group of 29 June–2 July 2027 and the meeting of 25–29 October 2027. Read Lesotho's conference room paper if it is public.
+2. **Watch for a proposal from Lesotho or the African group** before the working group of 29 June–2 July 2027 and the meeting of 25–29 October 2027. Papers appear on the secretariat's meeting pages.
 3. **Read the full 2026 assessment's chapter 7** when it is published, and the *Ambio* article.
 
 ## How it was checked
@@ -73,5 +76,6 @@ Three other pieces fit a treaty discussion:
 - **Read in the original by the session's lead:** the cited passages of the assessment's executive summary; the 2025 and 2026 meeting reports (every paragraph containing "nitrous oxide" or "N2O") and both sets of decisions (word search); the 2026 working group report's paras. 19 and 222–226; para. 261 of the 2024 meeting report and paras. 54, 68 and 103 of the 2025 working group report; the secretariat's page for the 2027 working group; the two briefings' passages on N₂O, China and their recommendations; the UN assessment's three passages.
 - **A second AI session** [checked the first version](TREATY_ROUTE_VERIFY.md). Every quotation held, but the first version had not read the working group's report and so said that no party had asked for the panel reports. That was wrong. The check also found a wrong page range, a table unfair to the 2024 briefing, and an overstatement of what quarterly reports show. All are corrected here, each after the lead confirmed it in the source.
 - **Page and paragraph numbers** were read from the documents' own page footers and paragraph numbers.
-- **Not read:** Lesotho's conference room paper, the panels' full 2026 reports, the briefing's sources for 128 Mt and for 2.5 billion tonnes, the *Ambio* article, the 2024 working group report, and where the African consultations stand. The lead did not open NRDC's paper for this note.
+- **Also read by the lead:** the lists of conference room papers for the July and November 2026 meetings, and decision XXXVIII/4.
+- **Not read:** Lesotho's paper, which was not posted; the panels' full 2026 reports, the briefing's sources for 128 Mt and for 2.5 billion tonnes, the *Ambio* article, the 2024 working group report, and where the African consultations stand. The lead did not open NRDC's paper for this note.
 - **Our record's figures** are those of the notes linked, each with its own check. The plant table's totals come from `python3 -I plants_table.py`.
