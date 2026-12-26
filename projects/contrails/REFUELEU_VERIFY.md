@@ -1,5 +1,7 @@
 # The ReFuelEU hydrogen request survives a second check, but only as "make a voluntary field mandatory"
 
+*Superseded in part by the 26 December checks recorded in [REFUELEU.md](REFUELEU.md) and at the end of [REFUELEU_COMMENT.md](REFUELEU_COMMENT.md): the response count and the response text have changed since this check.*
+
 25 December 2026. Second AI check, no independent expert review. Nothing has been sent. Checks [REFUELEU.md](REFUELEU.md) and [REFUELEU_COMMENT.md](REFUELEU_COMMENT.md).
 
 **The first draft omitted that Commission guidance already invites voluntary H/C reporting, has NEATS use airport values from supplier reports, and gives a default.** This rests on search summaries only.
