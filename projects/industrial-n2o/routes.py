@@ -45,10 +45,14 @@ for tag, k in (("2010 $", 1), ("2026 $", INFL)):
     show("SEI two systems, " + tag, *SEI(11.12 + 18.07, 1.39 + 2.1, .99, k))
     show("EPA model plant, " + tag, *EPA(k))
     show("Shenma CDM, " + tag, 10e6 * k * USD, 1.1e6 * k * USD, 4_046_514 / 310)       # CDM used 310
+# SEI's two steps priced apart: the first system on the first 90% of the gas, the second on the last 10%
+for nm, cap, om, sh in (("first 90%", 11.12, 1.39, .9), ("last 10%", 18.07, 2.1, .1)):
+    show("SEI " + nm + ", 2026 $", *SEI(cap, om, sh, INFL))
 print("SEI, EUR 0.10-0.41 at GWP 310: %.1f-%.1f CNY/t CO2e at 273 as is; %.1f-%.1f in 2026 money" % (
     *(x * EUR * 310 / G for x in (.10, .41)), *(x * 1.3348 * INFL * USD * 310 / G for x in (.10, .41))))
 print("Statements: $0.25, $1, $4, $5, $11 = " + ", ".join("%.1f" % (x * USD) for x in (.25, 1, 4, 5, 11)), "CNY/t CO2e")
-LO, HI, TOP = cost["Huafeng capital + SEI running, 2010 $"][0], cost["EPA model plant, 2026 $"][1], 5 * USD
+# Both ends in 2026 money (the low end was in 2010 money until 26 December 2026)
+LO, HI, TOP = cost["Huafeng capital + SEI running, 2026 $"][0], cost["EPA model plant, 2026 $"][1], 5 * USD
 print("Working range c = %.1f-%.1f, stress %.1f; per t acid %.0f-%.0f (stress %.0f) = %.1f-%.1f%% (%.0f%%) of price" % (
     LO, HI, TOP, *(c * f * e * G for c in (LO, HI, TOP)), *(100 * c * f * e * G / ACID for c in (LO, HI, TOP))))
 for y in CAP:

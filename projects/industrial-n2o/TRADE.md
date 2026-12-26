@@ -90,7 +90,7 @@ We found no public supplier requirement that names N₂O or adipic acid.
 | ISCC | ISCC and its auditors | None found | Greenhouse gas module is optional [S] | Not found |
 | Minority investors | Owners holding 66% | Next annual meeting | No votes to force it | Not found |
 
-**Strongest counter-argument:** treatment is cheap per tonne of gas, at 107–1,045 million yuan a year for [all of Huafon's acid](ROUTES.md), so a modest push could be enough. But China's entire EU sales in the last 12 months would earn only about 13–56 million yuan of gross margin at Huafon's published rates. **Losing the EU market would not pay for treatment at any cost in that range.** Rules inside China look like the stronger lever.
+**Strongest counter-argument:** treatment is cheap per tonne of gas, at 152–1,045 million yuan a year in 2026 money for [all of Huafon's acid](ROUTES.md), so a modest push could be enough. But China's entire EU sales in the last 12 months would earn only about 13–56 million yuan of gross margin at Huafon's published rates. **Losing the EU market would not pay for treatment at any cost in that range.** Rules inside China look like the stronger lever.
 
 ## How it was checked
 
