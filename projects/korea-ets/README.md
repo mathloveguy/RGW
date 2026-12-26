@@ -4,7 +4,7 @@
 
 | Note | What it establishes | Main limit |
 |---|---|---|
-| [CANCELLATION.md](CANCELLATION.md) | A site at 85% of its allocation or less loses 50%, 75% or 100% of the whole gap. Unrecognised cuts can therefore lower its surplus | Number of sites and tonnes affected unknown; the 2026 recognition guideline was not read |
+| [CANCELLATION.md](CANCELLATION.md) | A site at 85% of its allocation or less loses 50%, 75% or 100% of the whole gap. Unrecognised cuts may therefore lower its surplus | Whether officials cancel when only efficiency improved is not known; number of sites and tonnes affected unknown; the 2026 recognition guideline was not read |
 | [VERIFY.md](VERIFY.md) | A second check confirms the jumps in the legal texts and corrects six other points | Also an AI check; the court case, prices and exposure rest on search results |
 | [COMMENT.md](COMMENT.md) | Unsent draft for the ministry, with three proposals | Should wait for the guideline; sending needs the owner's decision |
 | [PLAN.md](PLAN.md) | Locates the 2026–2030 allocation plan (notice 2025-61) and the March 2026 recognition guideline, and what is known of them from search results | Neither could be opened; the exposed tonnage stays an estimate |

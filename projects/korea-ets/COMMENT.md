@@ -12,7 +12,7 @@ The 85% rule rightly recovers windfalls from falling output. Three points may we
 
 **1. Efficiency gains without a registered project (art. 24(1), forms 26 and 28).** At sites allocated by past emissions, the test uses emissions. Under the forms, savings from operating changes without real investment are not considered, apart from the items form 28 lists. With output down 10%, a 6% efficiency gain moves a site from 90% to 84.6% of its allocation. Its surplus then falls from 10% to 7.7%, if the allocation is fully free and the coefficients are 1.
 
-*Proposal:* list verified intensity gains among the cuts that art. 15(2)2 allows to be shown from the emissions report. Alternatively, where verified output data exist, test output multiplied by base-period intensity, with an adjustment for product mix. The EU adopted a similar method from 2026 for heat, fuel and process-emission units (Regulation 2025/772).
+*Proposal:* list verified intensity gains among the cuts that art. 15(2) item 2 allows to be shown from the emissions report. Alternatively, where verified output data exist, test output multiplied by base-period intensity, with an adjustment for product mix. The EU adopted a similar method from 2026 for heat, fuel and process-emission units (Regulation 2025/772).
 
 **2. Jumps at the lines (Decree art. 29(4)).** Each rate applies to the whole gap. Just reaching 85% therefore costs 7.5% of the allocation at once, if it is fully free and the coefficients are 1.
 
