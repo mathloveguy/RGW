@@ -14,7 +14,7 @@ Clause 7.2 also appears to compare monitored inlet and outlet mass with electric
 
 ## What the missing production days could change
 
-Use the [three project reports](CHINA_ADIPIC.md#how-it-was-checked). Let F denote gas formed on counted days, L the residual assigned to those days and U additional gas fully vented on excluded days. Destruction over **all** gas equals (F − L)/(F + U). It reaches 90% when U = (F − L)/0.9 − F.
+Use the [three project reports](CHINA_ADIPIC.md#how-it-was-checked). Let F denote gas formed on counted days (our assumption about what the reports cover; see the [plant note](CHINA_ADIPIC.md)), L the residual assigned to those days and U additional gas fully vented on excluded days. Destruction over **all** gas equals (F − L)/(F + U). It reaches 90% when U = (F − L)/0.9 − F.
 
 | Project | Counted-day destruction | Excluded days | Fully vented gas that leaves 90% overall | Average per excluded day relative to a counted day | Overall at equal daily formation and full venting on excluded days |
 |---|---:|---:|---:|---:|---:|
