@@ -35,7 +35,7 @@ This is an AI check, not expert review. Nothing was submitted. Every number in t
 | Direct CO₂ +2.87 million tonnes in 2032–34 and about −75 million over 2026–50 | Workbook 5, CO2 Direct Emissions, rows 5 and 7 | Confirmed after conversion from +3.17 and −82.66 million short tons |
 | Industrial growth demand response falls from about 1,043 summer MW in 2032 to zero in 2033 in 1A and 1C | Workbook 3 revision 1, Demand-side, H6:I6 and H24:I24 | Confirmed |
 | IRP baseline dates from fall 2025 | [Volume 1](https://tva-azr-eastus-cdn-ep-tvawcm-prd.azureedge.net/cdn-tvawcma/docs/default-source/environment/environmental-stewardship/integrated-resource-plan/2026-final-irp/final-2026-irp-%28vol-1%29.pdf#page=50), §2.6.1, p. 2-19 | Confirmed. TVA says it may have signed short-term contracts since then |
-| About 2,387 and 2,425 discounted TWh for the earlier and later coal cases | Volume 1, Appendix I.4, PDF p. 226. Workbook 7, Sensitivities Metrics, C14:D15 | Confirmed. The table lists no reliability results for these cases |
+| About 2,387 and 2,425 discounted TWh for the earlier and later coal cases | Volume 1, Appendix I.4, PDF p. 226. Workbook 7, Sensitivities Metrics, C14:D15 | Confirmed. The table lists no reliability results for these cases Paragraph removed from the draft on 26 December |
 
 All seven workbooks were downloaded again and matched the stored hashes. `tva_final.py` rebuilt `tva_annual.csv` exactly.
 
