@@ -6,6 +6,8 @@
                                             data_subset.csv and data_extended.csv; not stored here)
   python3 -I pfc318.py us <l_o_freq_request_data.xlsx>
                                             US plant reports, from https://www.epa.gov/ghgreporting/data-sets
+  python3 -I pfc318.py us-save <same file>  write pfc318_us_plants.csv from it (file address:
+                                            https://www.epa.gov/system/files/other-files/2024-10/l_o_freq_request_data.xlsx)
   python3 -I pfc318.py permits <folder>     word search of saved Chinese permit pages
 """
 import csv, os, random, re, statistics, sys, zipfile
@@ -33,6 +35,8 @@ def arithmetic():
     rest_fs = 713_536 - 1120 / 0.00302
     print(f"  rest of world 2020: 1,200 t on {rest_fs:,.0f} t = {1200/rest_fs:.2%}; "
           f"less 100-140 t: {1060/rest_fs:.2%}-{1100/rest_fs:.2%}")
+    print(f"  with the published ranges (world 2,160-2,480 t, China 1,050-1,190 t): {2160-1190}-{2480-1050} t ="
+          f" {(2160-1190)/rest_fs:.2%}-{(2480-1050)/rest_fs:.2%}; the two estimates are not independent draws")
     parts = {"China 2020": 1120, "Russia, two plants 2016": 240, "India 2016": 140, "US inventory 2020": 120,
              "NW Europe 2013-17": 26, "W Japan, Koreas, Taiwan 2017": 20 + 14 + 6 + 10, "Australia": 15}
     s = sum(parts.values())
@@ -44,8 +48,8 @@ def arithmetic():
     us_max = 200_100 - 208 * 54_954 / 157 
     print(f"US 2019: at most {us_max:,.0f} t of feedstock HCFC-22, so at least {95/us_max:.2%} (95 t reported)"
           f" or {150/us_max:.2%} (150 t, EPA inventory)")
-    print(f"\nIf every plant matched Dordrecht (0.012-0.02%), world 2020 saving: "
-          f"{mt(2200-713536*.97*.0002):.0f}-{mt(2200-713536*.97*.00012):.0f} Mt (2,200 t taken as from pyrolysis)")
+    print(f"\nIf every plant matched Dordrecht (0.012-0.03%), world 2020 saving: "
+          f"{mt(2200-713536*.97*.0003):.0f}-{mt(2200-713536*.97*.00012):.0f} Mt (2,200 t taken as from pyrolysis)")
     print(f"HFC-23, 14,000 t x 14,600: {14_000*14_600/1e6:.0f} Mt; PFC-318 2020 is {mt(2320)/(14_000*14_600/1e6):.0%} of it")
     print(f"PFC-318 used in chip making 630-1,160 t (2021) against about 2,200 t emitted by pyrolysis: {630/2200:.0%}-{1160/2200:.0%}")
     print(f"A 20,000 t HCFC-22 line at 0.3% emits {20_000*.003:.0f} t = {mt(60):.2f} Mt a year")
@@ -106,9 +110,27 @@ def air(folder):
         print(f"   {name}, {len(ks)}: {min(res):.1f}-{max(res):.1f} t/yr")
     v = full[spike[0]]
     print(f"   24 June 18:54 alone: {(v['PFC-318']-2.05)/(v['HCFC-22']-259)*M['PFC-318']/M['HCFC-22']:.2f} t PFC-318 per t HCFC-22")
-    print(f"\n4. As a share of HCFC-22 (about {MADE:,.0f} t made): 2.7 t {2.7/MADE:.3%}, 3.1 t {3.1/MADE:.3%}, 4.6 t {4.6/MADE:.3%};"
-          f" if only half were pyrolysed on site: {2*2.7/MADE:.3%}-{2*4.6/MADE:.3%}")
-    print(f"   0.3% is {0.003*MADE/4.6:.0f}-{0.003*MADE/2.7:.0f} times higher ({0.003*MADE:.0f} t)")
+    print(f"\n4. As a share of HCFC-22 (about {MADE:,.0f} t made): 2.7 t {2.7/MADE:.3%}, 3.1 t {3.1/MADE:.3%}, 4.6 t {4.6/MADE:.3%},"
+          f" 8 t {8/MADE:.3%}; if only half were pyrolysed on site: {2*2.7/MADE:.3%}-{2*8/MADE:.3%}")
+    print(f"   0.3% is {0.003*MADE/8:.0f}-{0.003*MADE/2.7:.0f} times higher ({0.003*MADE:.0f} t)")
+
+    # A test added by the second check (PFC318_VERIFY.md): method 3 applied to a gas whose answer is published.
+    def ratio(num, den, ks, scale):
+        res = []
+        for q in (.1, .25, .5):
+            b = {g: sorted(v[g] for v in full.values())[int(q * len(full))] for g in gases}
+            res.append(sum(full[k][num] - b[num] for k in ks) / sum(full[k][den] - b[den] for k in ks)
+                       * M[num] / M[den] * scale)
+        return f"{min(res):.1f}-{max(res):.1f}"
+    sets = (("all samples", list(full)), ("without the two 24 June samples", [k for k in full if k not in spike]))
+    print("\n5. Method 3 tested on HFC-23 (published 47 t/yr): HFC-23 per HCFC-22, scaled to 62 t of HCFC-22")
+    for name, ks in sets:
+        print(f"   {name}: {ratio('HFC-23', 'HCFC-22', ks, 62)} t/yr, so method 3 reads low; HCFC-22 has other sources near the tower")
+    print("6. PFC-318 per HFC-23, scaled to the published 47 t/yr of HFC-23")
+    for name, ks in sets:
+        print(f"   {name}: {ratio('PFC-318', 'HFC-23', ks, 47)} t/yr")
+    seen = [k for k in full if k in S and S[k]["HFC-161"] > .1 and S[k]["flow"] > 0]
+    print(f"   samples with the tracer seen ({len(seen)}): {ratio('PFC-318', 'HFC-23', seen, 47)} t/yr")
 
 
 def us(path):
@@ -131,6 +153,39 @@ def us(path):
     for f, d in sorted(tot.items()):
         print(f, {y: round(t, 1) for y, t in sorted(d.items())})
     print("sum", {y: round(sum(d.get(y, 0) for d in tot.values()), 1) for y in range(2011, 2024)})
+
+
+def us_save(path):
+    """Write pfc318_us_plants.csv: PFC-318 and HFC-23 process emissions by plant and year (subpart L)."""
+    ns = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
+    z = zipfile.ZipFile(path)
+    ss = ["".join(t.text or "" for t in si.iter(ns + "t")) for si in ET.fromstring(z.read("xl/sharedStrings.xml"))]
+    wb = ET.fromstring(z.read("xl/workbook.xml"))
+    rel = {r.get("Id"): r.get("Target") for r in ET.fromstring(z.read("xl/_rels/workbook.xml.rels"))}
+
+    def rows(sheet):
+        rid = next(s.get("{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id")
+                   for s in wb.iter(ns + "sheet") if s.get("name") == sheet)
+        for row in ET.fromstring(z.read("xl/" + rel[rid].lstrip("/").removeprefix("xl/"))).iter(ns + "row"):
+            c = {}
+            for x in row:
+                v = x.find(ns + "v")
+                if v is not None:
+                    c[re.sub(r"\d", "", x.get("r"))] = ss[int(v.text)] if x.get("t") == "s" else v.text
+            yield c
+    place = {c.get("B"): (c.get("E", ""), c.get("F", "")) for c in rows("Facility Overview")}
+    gas = {"115-25-3": "PFC-318", "75-46-7": "HFC-23"}
+    out = sorted((c["C"], gas[c["F"]], int(c["A"]), c["B"], round(float(c.get("H", 0)), 4))
+                 for c in rows("Emissions from P&T Proc by Chem") if c.get("F") in gas)
+    dest = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pfc318_us_plants.csv")
+    with open(dest, "w", newline="", encoding="utf8") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(["facility_name", "city", "state", "epa_facility_id", "gas", "reporting_year", "process_emissions_t",
+                    "source"])
+        for name, g, year, fid, tonnes in out:
+            w.writerow([name, *place.get(fid, ("", "")), fid, g, year, tonnes,
+                        "US EPA greenhouse gas reporting program, subpart L, l_o_freq_request_data.xlsx (October 2024 file)"])
+    print(f"{len(out)} rows written to {dest}")
 
 
 def permits(folder):
@@ -158,6 +213,6 @@ def permits(folder):
 
 
 if len(sys.argv) == 3:
-    {"air": air, "us": us, "permits": permits}[sys.argv[1]](sys.argv[2])
+    {"air": air, "us": us, "us-save": us_save, "permits": permits}[sys.argv[1]](sys.argv[2])
 else:
     arithmetic()
