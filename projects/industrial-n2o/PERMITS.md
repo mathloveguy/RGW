@@ -10,9 +10,9 @@ We compared public discharge permits and January–September 2026 quarterly repo
 
 ## The plants
 
-| Plant | Adipic acid capacity, kt a year (10 kt = 1 万吨) | What the permit names | 2026 reports (NOx, not N₂O) | Other public record |
+| Plant | Adipic acid capacity, kt a year (10 kt = 1 万吨) | What the permit names | 2026 reports (NOx, or dust at dryers; none gives N₂O destroyed) | Other public record |
 |---|---:|---|---|---|
-| Chongqing Huafeng, phases I, II, III, V | 955 | Destruction outlets for I, III and V; none for II | DA110 reported NOx each quarter; DA118 "not detected" (未检出) from April; DA051 zero, marked not running in two of three quarters ([details](TREATMENT.md)) | Company filings |
+| Chongqing Huafeng, phases I, II, III, V | 955 | Destruction outlets for III (DA110) and V (DA118); DA051 for I is named as NOx reduction, and that it treats N₂O is our inference; none for II | DA110 reported NOx each quarter; DA118 0.09 t of NOx in January–March, then "not detected" (未检出); DA051 zero, marked not running in two of three quarters ([details](TREATMENT.md)) | Company filings |
 | Same, phase VI | 400 | None | Hydrogen unit ran | Furnace route [S] |
 | Shenma Nylon Chemical, lines 3–4 | 162 | Destruction: DA045. Also DA023, centrifuge and reactor waste gas of the same lines, no treatment named; the split is not stated | DA045 has no row; DA023 reported NOx each quarter; dryers ran | [Credit project](CHINA_ADIPIC.md) at the Climate Action Reserve, a US registry |
 | Same, lines 1–2 | 128 | Plain off-gas outlets: DA024, DA017 | Both ran; line 1 fell | N₂O destruction project under the UN scheme, 1083 [S]; N₂O [recovered for sale](SILENT_PLANTS.md) at the site, about 9 kt a year of capacity [S] |
@@ -22,7 +22,7 @@ We compared public discharge permits and January–September 2026 quarterly repo
 | Zhonghao | 150–203 | Destruction: DA046 | DA046 has no row; nitric acid unit ran | Credit project (same registry); the parent's 2025 report gives 150 at full use and lists the N₂O treatment project as still under construction at year-end |
 | Haoyuan, line 1 | 160 | NOx-bearing process gas outlet DA170 (亚硝气尾气排放口), no treatment named | Ran | Credit project (same registry) |
 | Haoyuan, second line | 0–160 [S] | Second dryer | Dryer zero since April | – |
-| Taiyuan | 140 [S] | Destruction: DA053. Also absorber outlet DA055; which unit it serves is not stated | DA053: small NOx each quarter; DA055: 2.8–3.6 t of NOx a quarter; dryers ran | N₂O plumes at Taiyuan in a [satellite preprint](SATELLITE.md); the match to this plant is ours |
+| Taiyuan | 140 [S] | Destruction: DA053. Also absorber outlet DA055, not shown to serve the adipic unit | DA053: small NOx each quarter; DA055: 2.8–3.6 t of NOx a quarter; dryers ran | N₂O plumes at Taiyuan in a [satellite preprint](SATELLITE.md); the match to this plant is ours |
 | Liaoyang | 140 [S] | Destruction: DA113 | All zero, no reason given | UN project 1238 [S] |
 | Tianli | 75–150 [S] | Process outlet: DA002 | Zero, no reason given | – |
 | Jiangsu Haili | 300 [S] | N₂O listed as a fugitive release, no treatment stated | "Not started" (未开机), except some output in April–June | – |
@@ -49,11 +49,13 @@ A dash means none found.
 | Tianli | 新疆天利高新石化股份有限公司 | Dushanzi, Karamay, Xinjiang |
 | Jiangsu Haili | 江苏海力化工有限公司 | Dafeng, Yancheng, Jiangsu |
 | Shandong Haili | 山东海力化工股份有限公司 | Huantai, Zibo, Shandong |
-| Hongding | 山东洪鼎化工有限公司 (that it succeeds Hongye 洪业 is our inference) | Yuncheng county, Heze, Shandong |
-| Fengxi | 山西阳煤丰喜化工有限责任公司 | Linyi county, Yuncheng, Shanxi |
-| Shuyang | 浙江曙扬 [S]; no permit found | Quzhou, Zhejiang [S] |
+| Hongding | 山东洪鼎化工有限公司 | Yuncheng county (郓城), Heze, Shandong |
+| Fengxi | 山西阳煤丰喜化工有限责任公司 | Linyi county, Yuncheng (运城), Shanxi |
+| Shuyang | none found | Quzhou, Zhejiang [S] |
 
-Chongqing's phases are numbered as on the permit's map. Phase IV is left out: the map labels it an adipic unit, but the permit lists no phase IV dryer or N₂O outlet and calls its former outlet industrial acid ([details](TREATMENT.md)). The company's own "phase IV" may be the permit's phase V. The two Chongqing rows add up to the 1,355 kt the company states. Shuyang's 80 comes from a 2018 industry table [S].
+That Hongding succeeds Hongye (洪业) is our inference. Shuyang (浙江曙扬) is known only from a 2018 industry table [S], which gives its 80.
+
+Chongqing's phases are numbered as on the permit's map. Phase IV is not named in the table: the map labels it an adipic unit, but the permit lists no phase IV dryer or N₂O outlet and calls its former outlet industrial acid ([details](TREATMENT.md)). The company's own "phase IV" may be the permit's phase V. The company does not give capacity by phase, so any phase IV capacity is inside the 955, which is its total for 2022; with phase VI the two rows add up to the 1,355 kt it states now.
 
 Left out: Zhejiang Petrochemical (300 under construction at the end of 2025, by [its parent's annual report](https://static.cninfo.com.cn/finalpage/2026-04-28/1225215329.PDF); NOx-removal outlet added) and Xiaguang and Gulei (300 each [S]), none confirmed running.
 
@@ -136,4 +138,4 @@ China [reported](HUAFENG.md#what-chinas-national-inventory-implies-for-2021) 121
 - **Search results only:** everything marked [S]. The UN project pages could not be opened.
 - **Unknown:** where reactor gas goes at Hualu, Hengli and Shenma lines 1–2. No permit copy has a table linking it to a treatment unit, and no drawing shows it. Also unknown: whether Nylon Technology built its second phase.
 - **A cold read, 26 December 2026.** An AI in the role of an inventory scientist receiving this table reproduced the capacities, group totals and quarterly statements. It found the table short of what its own data files held: two outlets (Shenma DA023, Taiyuan DA055), a second Chongqing outlet at "not detected", no Chinese names, and an English term that read as N₂O where the Chinese means NOx-bearing gas. The session lead confirmed each in the data files. The names were matched to licence numbers in the saved permit records; Chongqing's was queried again on the site.
-- **Data:** [`permits.csv`](permits.csv) (outlets), [`permits_quarterly.csv`](permits_quarterly.csv), and [`china_adipic_plants.csv`](china_adipic_plants.csv), the table above with names, licence numbers and record addresses, written by [`plants_table.py`](plants_table.py). Most dryer outlets are only in the quarterly file.
+- **Data:** [`permits.csv`](permits.csv) (outlets), [`permits_quarterly.csv`](permits_quarterly.csv), and [`china_adipic_plants.csv`](china_adipic_plants.csv), the table above with names, licence numbers and record addresses, written by [`plants_table.py`](plants_table.py). More than half of the dryer outlets are only in the quarterly file.

@@ -10,7 +10,7 @@ Columns: "name_on_permit_record" is the company's Chinese name as the permit sit
 permit_reports.py searches by it) and "place" is where the plant is; "group" is the note's grouping in its "Capacity by group" table (the script checks that the group
 sums match); "province" is read from the licence code. Capacity is thousand tonnes of adipic acid a year; "capacity_search_only" is yes where
 the note marks the figure [S] (read only in search results). "destruction_outlet" is the id of a
-permit outlet whose name says N2O treatment, if any. A missing name does not show that gas is
+permit outlet whose name says N2O treatment, if any ("inferred" where the name says NOx reduction). A missing name does not show that gas is
 vented, and a named outlet does not show that it is treated: see PERMITS.md.
 """
 import csv
@@ -80,7 +80,7 @@ def main():
         short = next((s for s in legal if name.startswith(s)), None)
         rows.append({
             "plant_or_line": name,
-            "name_on_permit_record": legal[short][0] if short else "",
+            "name_on_permit_record": legal[short][0] if short and not legal[short][0].startswith("none found") else "",
             "place": legal[short][1] if short else "",
             "province": PROVINCE.get(licence[2:4], "") if licence else "",   # digits 3-4 of the licence code
             "group": group,
@@ -88,7 +88,7 @@ def main():
             "capacity_high_kt": f"{max(nums):g}" if nums else "",
             "capacity_search_only": "yes" if "[S]" in cap else "no",
             "permit_names": names,
-            "destruction_outlet": outlet.group(1) if outlet else ("DA051, DA110, DA118" if name.startswith("Chongqing Huafeng, phases") else ""),
+            "destruction_outlet": outlet.group(1) if outlet else ("DA110, DA118, DA051 (inferred)" if name.startswith("Chongqing Huafeng, phases") else ""),
             "reports_jan_sep_2026": reports,
             "other_public_record": "" if other in ("–", "-") else other,
             "permit_licence": licence,
@@ -108,7 +108,7 @@ def main():
         assert mine and abs(slo - glo) < 1 and abs(shi - ghi) < 1, (g, slo, shi)
         print(f"  group {g}: {slo:,.0f}-{shi:,.0f} kt, {len(mine)} rows")
     assert all(r["group"] for r in rows)
-    assert len(legal) == 15 and all(r["name_on_permit_record"] for r in rows), "every row needs a name from the names table"
+    assert len(legal) == 15 and all(r["name_on_permit_record"] or not r["permit_licence"] for r in rows), "every plant with a permit needs a name from the names table"
     for r in rows:
         print(f"  {r['plant_or_line'][:42]:42} {r['capacity_low_kt']:>5}-{r['capacity_high_kt']:<5} {r['destruction_outlet'] or '-':20} {r['permit_licence']}")
 
