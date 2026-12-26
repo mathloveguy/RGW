@@ -60,7 +60,7 @@ Let *F* be CO₂e formed, *x* destroyed (at most *X* = 0.99*F*), *c* the cost an
 - **Who can have a benchmark.** The same table requires at least three firms in the industry. We know of no other adipic acid maker in the city. The fallback, last year's intensity times 0.95, takes back most of the reward: a lasting cut earns about 0.14*p*, or 5 yuan.
 - **Scope of the ceiling.** It applies per company, not per line. If only N₂O moved to a benchmark, N₂O and CO₂ would share one 100,000-tonne band.
 - **Timing.** The plan for 2025 is dated August 2026. A rule issued after the year ends is a bill, not an incentive.
-- **Banking.** Firms staying in the market can keep surpluses with no expiry date (part 7), so a flood would last. We found no borrowing from later years.
+- **Banking.** Firms staying in the market can keep surpluses with no expiry date (part 7), so a flood would last. The 2024 plan lets a firm apply to draw on the next year's pre-allocated allowances (预支), a form of borrowing.
 - **Pre-allocation.** Firms get 70% of this year's amount in advance, frozen unless released as loan collateral (part 4). If the plant is counted at 82–108 Mt, that is 2.1–2.7 billion yuan of possible collateral, which cutting N₂O would shrink.
 - **Penalty.** Articles 29–32 of the city's [2023 rules](https://sthjj.cq.gov.cn/zwgk_249/zfxxgkml/zcwj/qtwj/202302/W020230228365964685006.pdf) [S] mention publicity, trading limits and a credit rating. We found no fine for a shortfall. The [national regulation](https://www.mee.gov.cn/zcwj/gwywj/202610/t20261010_1175967.shtml) sets 1–5 million yuan, then 5–10 times the price, but only for the national market (articles 2 and 24).
 
