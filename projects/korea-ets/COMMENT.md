@@ -16,7 +16,7 @@ The 85% rule rightly recovers windfalls from falling output. Three points may we
 
 **2. Jumps at the lines (Decree art. 29(4)).** Each rate applies to the whole gap. Just reaching 85% therefore costs 7.5% of the allocation at once, if it is fully free and the coefficients are 1.
 
-*Proposal:* apply each rate only to its own slice of the gap, and reset the rates so that recovery after real output falls is maintained.
+*Proposal (this needs an amendment of the Decree):* the rates, and their application to the whole gap, are set by Decree art. 29(4) itself, and Notice art. 29(3) repeats them. Amend the Decree to apply each rate only to its own slice of the gap, and reset the rates so that recovery after real output falls is maintained.
 
 **3. Recognised reductions left out (art. 15(2)).** They are excluded from the 115% test for extra allowances after higher operation (art. 15(1)1-3). If output rises 20% without new equipment, a site that also cuts intensity by 5% reaches 114% and gets nothing. Also, reductions made in the 2022–2024 base years are added to the allocation, but on our reading are not added back in the cancellation test from 2026.
 
