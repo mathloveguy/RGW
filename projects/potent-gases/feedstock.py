@@ -13,7 +13,8 @@ are those of Regulation (EU) 2024/590, Annex I, which takes them from the IPCC's
 """
 import csv, os, re, sys
 
-WORLD_2025 = 58.4e9          # t CO2e, the figure used across this repository for 2025
+WORLD_2025 = 58.4e9          # t CO2e, the figure used across this repository for 2025. As we understand it, it counts
+                             # the climate convention's gases and leaves ozone-depleting gases out, so shares are for scale
 GWP = {"HCFC-22": 1960, "CCl4": 2200, "HCFC-142b": 2300, "CFC-113": 6520,
        "CFC-115": 9600, "CFC-13": 16200, "CFC-114": 9430}
 # Not in the EU annex: Scientific Assessment of Ozone Depletion 2022, Annex Table A-5 (printed pp. 448-449)
@@ -40,7 +41,7 @@ CFC114A_2020 = 800
 # HCFC-142b in the air: 19,000 +- 4,000 t in 2020 (2022 assessment, Table 1-1, printed p. 67), and a fall
 # of 13% from 2020 to 2024 (2026 summary, printed p. 29)
 HCFC142B_WORLD_2020, HCFC142B_FALL = 19_000, 0.13
-# The one plant measured from the air: Dordrecht (Netherlands), 2022, HCFC-22 lost as a share of HCFC-22 made,
+# The one plant measured with a tracer gas: Dordrecht (Netherlands), 2022, HCFC-22 lost as a share of HCFC-22 made,
 # whole site. Rust and others 2024 (Nature 633, 96), as a campaign group's table reports it; see FEEDSTOCK_EU.md
 DORDRECHT_RATE = {"low": 0.0016, "central": 0.0025, "high": 0.0032}
 # TEAP, September 2026, vol. 3 (printed p. 14): HCFC-22 emitted from feedstock use in 2024
@@ -92,11 +93,13 @@ def arithmetic():
     ccl4 = FEEDSTOCK_2024["CCl4"] * CCL4_RATE * GWP["CCl4"]
     air_lo = ccl4 + e113 * GWP["CFC-113"] + known + rest_lo
     air_hi = ccl4 + e113 * GWP["CFC-113"] + known + rest_hi
-    print("\nPart seen in the air (CCl4 at 4.3%, CFC-113, five minor CFCs):")
-    print("   ", mt(air_lo), "to", mt(air_hi))
+    print("\nPart seen in the air (CFC-113, five minor CFCs):")
+    print("   ", mt(air_lo - ccl4), "to", mt(air_hi - ccl4))
+    print("Carbon tetrachloride at the assessment's 4.3% (a factor; the air shows all sources together):")
+    print("   ", mt(ccl4))
     hcfc_panel = (HCFC22_LEAK_2024 * GWP["HCFC-22"]
                   + FEEDSTOCK_2024["HCFC-142b"] * FACTOR["most likely"] * GWP["HCFC-142b"])
-    print("Part that rests on a factor (HCFC-22 and HCFC-142b):")
+    print("Part that rests on the general factor (HCFC-22 and HCFC-142b):")
     print("    at the panels' 3.6%:            ", mt(hcfc_panel))
     for k, r in DORDRECHT_RATE.items():
         x = (FEEDSTOCK_2024["HCFC-22"] * GWP["HCFC-22"] + FEEDSTOCK_2024["HCFC-142b"] * GWP["HCFC-142b"]) * r
@@ -104,8 +107,8 @@ def arithmetic():
               f"; HCFC-22 alone {FEEDSTOCK_2024['HCFC-22'] * r:,.0f} t")
     d = (FEEDSTOCK_2024["HCFC-22"] * GWP["HCFC-22"] + FEEDSTOCK_2024["HCFC-142b"] * GWP["HCFC-142b"]) \
         * DORDRECHT_RATE["central"]
-    print("Sum used in the note, direct warming only: air part plus the HCFCs at Dordrecht's rate, to air part")
-    print("plus the HCFCs at 3.6%:")
+    print("Sum used in the note, direct warming only: air part plus carbon tetrachloride plus the HCFCs at")
+    print("Dordrecht's rate, to the same with the HCFCs at 3.6%:")
     print("   ", mt(air_lo + d), "to", mt(air_hi + hcfc_panel))
 
     # Rough check against Reimann et al. 2026 (Nature Communications 17:3190), who put the gap between

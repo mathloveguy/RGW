@@ -34,6 +34,8 @@ From 2020: China's UN report, Huafon's reports.
 
 ## Against published figures
 
+**Our range is well above the model figures most often quoted, and equals some published totals for the whole world's industry.** The GAINS model gives 288 kt for China's adipic acid in 2020 (76 Mt CO₂e), and published totals for the world's industrial N₂O in 2020 run from 443 to 700 kt ([NRDC 2026](https://www.nrdc.org/sites/default/files/2026-07/Industrial_Abating_N2O_Emissions_R_26-06-A_03_locked.pdf), pp. 7–8, which lists them). Our 441–715 kt for 2025 is 1.5–2.5 times the GAINS figure. Two things explain most of the difference: China's own inventory already gives 457 kt for 2021, and output has risen by more than a third since then. NRDC notes that China's reported figure "already exceeds" two of the world totals, and cites a study that puts China's industrial N₂O at twice the GAINS value. So the models assume more treatment in China than its inventory does. Our range is not a new kind of claim, but it sits at the high end of what is in print.
+
 **The [2025 budget](TOPDOWN.md)'s rise is about what untreated growth would give.** Output in 2024 was about 710 kt above the 2019–23 mean. At the default 300 kg that is 213 kt (171–268 across the output ranges), against the budget's 234.5 ± 28.4. A 2023 output of 1.74 or 2.53 Mt [S] gives 246 or 199; at the 242 kg in China's inventory it is 172, below the budget's range. We have not read its supplement.
 
 **Whether the rise is real depends on the reading.** Against a 2019–23 mean at the inventory's factor (448 kt), 2024 is 178–274 kt higher in A and 69–232 in B. In C it is 34–141 lower. The budget's rise fits A, overlaps only the top of B, and does not fit C.
@@ -59,3 +61,4 @@ From 2020: China's UN report, Huafon's reports.
 - **Read in the original:** output in Huafon's 2021–2025 and Hualu's 2025 annual reports; start dates in three project reports; main text of the [budget](https://doi.org/10.1093/nsr/nwag658) and [2020 inventory](https://doi.org/10.1093/nsr/nwad285), through PubMed Central.
 - **Calculated:** [`national.py`](national.py), which lists all sources, including our notes.
 - **Not used:** a 3.0 Mt forecast for 2025 and trade-model figures of 2.0–2.3 Mt for 2024 [S].
+- **Published comparisons added on 26 December** after a specialist-style AI read: the GAINS figure and the range of world totals, as listed in NRDC's 2026 paper (pp. 7–8, read by the lead in a saved copy). The original model outputs were not read.

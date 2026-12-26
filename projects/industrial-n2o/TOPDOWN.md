@@ -6,7 +6,7 @@
 
 **It is an inventory figure, not a measurement.** The main text gives no method for it. The [N₂O inventory to 2020](https://doi.org/10.1093/nsr/nwad285) that this series cites used default factors and "assumed that only" two plants treat their gas. It adds that information on treatment "is nearly unavailable at both national and regional levels". **That is the gap our [permit survey](PERMITS.md) and [tool](permit_reports.py) address:** named or credited units sit on lines with about 35–40% of listed capacity, so the true rise may be smaller, or not, if units stand idle. The budget closes by welcoming contributions that reduce its uncertainties.
 
-**We found no atmospheric study that measures China's industrial N₂O since 2015.** The inversions we could trace give national totals, not adipic acid, and their published results disagree.
+**We found no inversion that isolates China's industrial N₂O since 2015; two [satellite preprints](SATELLITE.md) measure single plants on a few passes.** The inversions we could trace give national totals, not adipic acid, and their published results disagree.
 
 ## What the atmosphere says
 

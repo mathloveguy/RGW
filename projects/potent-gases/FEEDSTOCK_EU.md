@@ -32,7 +32,7 @@ The European Environment Agency gives 0.04% for 2022, 0.03% for 2024 and 0.02% f
 | Carbon tetrachloride | Europe, 2006–2014 | 2,200 ± 800 t/yr; 1,538 ± 485 t in 2014 | EU register | 35 on average | [Graziosi 2016](https://doi.org/10.5194/acp-16-12849-2016), pp. 12853–12854 | Results |
 | Carbon tetrachloride | Hot spots: S France, central England; Benelux | grid cells near sites | EU register | about 10; 5 | Same, p. 12854 | Results |
 | Carbon tetrachloride | United States, 2008–2012 | 4,000 (2,000–6,500) t/yr | 60 t, toxics inventory | about 67 | [Hu 2016](https://doi.org/10.1073/pnas.1522284113) | Abstract |
-| Methyl chloroform | SE France, 2002–2012 | 490 ± 50 t (2002), 200 ± 60 t (2012) | 44–84 t in 2007–2011, but 5 t in 2010 | about 4 | [Maione 2014](https://doi.org/10.5194/acp-14-9755-2014), Table 2 | Results |
+| Methyl chloroform | SE France, 2002–2012 | 490 ± 50 t (2002), 200 ± 60 t (2012) | 44–84 t in 2007–2009 and 2011; 5 t in 2010 | about 4 | [Maione 2014](https://doi.org/10.5194/acp-14-9755-2014), Table 2 | Results |
 | HCFC-142b | Central and western Europe, Dec 2012–Aug 2013 | 530 (360–700) t/yr | not given | none | [Schoenenberger 2018](https://doi.org/10.5194/acp-18-4069-2018), Table 3, pp. 4081–4083 | Passages |
 | HCFC-22 | Same | 3,100 (1,700–4,500) t/yr | not given | none | Same | Passages |
 | HCFC-22 | NW Europe, 2020 | 400 ± 207 t/yr (column labels uncertain) | not given | none | UK government monitoring report, 2021 | [S] |

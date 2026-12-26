@@ -10,7 +10,7 @@ The two rates are the treaty panels' 3.6% of production (range 1.5–6.1%; 3.1% 
 
 | Place and year | Gas and method | Result | What it implies for the loss rate | Read |
 |---|---|---|---|---|
-| Dordrecht, 2022 | HCFC-22; tracer release, tower 22 km away | 62 (44–76) t a year | About 0.25%. The only tracer test | Original, for the [feedstock note](FEEDSTOCK.md) |
+| Dordrecht, 2022 | HCFC-22; tracer release, tower 22 km away | 62 (44–76) t a year | About 0.25%. The only tracer test | Second-hand (a campaign group's table and a conference abstract); the paper was not read ([feedstock note](FEEDSTOCK.md)) |
 | Three plants in China: Shandong, Jiangsu and Zhejiang [S], November 2021 and May 2022 [S] | Two HCFCs and six HFCs; air samples up- and downwind, plume model | 56.62 Mt CO₂e a year for the three plants, 46% of it HFCs | Compatible with a few percent. Neither output nor HCFC-22 tonnes given | [Abstract](https://doi.org/10.5194/egusphere-egu25-3966) in the original; [paper](https://doi.org/10.1016/j.atmosenv.2024.120688) not obtained |
 | Four plants in China, published 2023 | HFCs, PFCs, SF₆, NF₃; up- and downwind samples | Concentrations only | None. The abstract does not mention HCFC-22 | [Abstract](https://doi.org/10.3390/atmos14050817) |
 | One plant in China, official test (rule drafted by January 2024) | HFC-23 only; canisters 100 m from the fence | 667 ppt upwind, about 95,000 ppt downwind | None. It proves leaks; the authors say it cannot give a rate | [Original](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202401/W020240108539765157912.pdf), Chinese, section 5.5.2 |
@@ -68,7 +68,7 @@ The session's lead applied this on 26 December, after re-reading the abstract: t
 
 ## The strongest argument against this reading
 
-**The only test with a known release found 0.25%, and we lean towards higher losses on the strength of an abstract.** A plume model with a few dozen samples can be wrong by a large factor. Samples are often taken where the plume is strong, and scaling them to a year can exaggerate. The abstract's total also mixes gases, so HCFC-22 might be a small part of the excess. The US report, weak as it is, allows lower losses. If the paper shows little HCFC-22 or very large plants, the Chinese evidence would shrink.
+**The only test with a known release found 0.25%, and the only sign of higher losses at a plant is an abstract.** A plume model with a few dozen samples can be wrong by a large factor. Samples are often taken where the plume is strong, and scaling them to a year can exaggerate. The abstract's total also mixes gases, so HCFC-22 might be a small part of the excess. The US report, weak as it is, allows lower losses. If the paper shows little HCFC-22 or very large plants, the Chinese evidence would shrink.
 
 ## How it was checked
 
