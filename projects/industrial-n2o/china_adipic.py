@@ -45,5 +45,5 @@ for code, g in d.groupby("project"):
 t = pd.DataFrame(rows).set_index("plant")
 print(t.T.round(3).to_string())
 print(f"\nAll three: {t.formed_t.sum():,.0f} t formed, {t.formed_t.sum() - t.left_t.sum():,.0f} t destroyed = {t.cut_mt.sum():.1f} Mt CO2e, {t.credits.sum():,.0f} credits, "
-      f"{t.cut_mt.sum() * 1e6 / t.credits.sum():.1f} t destroyed per credit, {t.cut_mt_year.sum():.0f} Mt a year at this pace")
+      f"{t.cut_mt.sum() * 1e6 / t.credits.sum():.1f} t CO2e destroyed per credit, {t.cut_mt_year.sum():.0f} Mt a year at this pace")
 print(f"Days not counted: {t.uncounted_low_mt.sum():.1f} to {t.uncounted_high_mt.sum():.1f} Mt CO2e if the usual output was released")
