@@ -74,8 +74,9 @@ def treated(reading, year, f):
     """((Chongqing low, high), (other plants low, high)) destroyed"""
     c = credited(year)
     if reading == "A":
-        hi = sum(v[1] for v in c.values()) if year == 2025 else 0      # nothing verified for 2024
-        return (UNIT, UNIT), (sum(v[0] for v in c.values()), hi)
+        # low: verified inside the year (nothing was verified for 2024); high: the verified pace from the day
+        # the equipment started, the same rule in both years (for 2024 that is Shenma's seven months)
+        return (UNIT, UNIT), (sum(v[0] for v in c.values()), sum(v[1] for v in c.values()))
     others = (sum(v[1] for v in c.values()), sum(v[2] for v in c.values()) + TAIYUAN * f)
     if reading == "B":
         return (UNIT + DA118[0], UNIT + DA118[1]), others
@@ -153,6 +154,20 @@ for r in "ABC":
     print(f"  {r}: 2024 less that mean {allr[r,2024][0]-base:+.0f} to {allr[r,2024][1]-base:+.0f}; "
           f"2024 less 2021 {allr[r,2024][0]-457.1:+.0f} to {allr[r,2024][1]-457.1:+.0f}")
 
+# The same comparison against a mean at the 301 kg/t implied by the 2020 inventory paper (468 kt on 1,554 kt of
+# acid), and the part of the first comparison that is only the change of factor (242 to 270-300, no growth)
+base301 = FAN_2020 / 1554 * mean[1]
+print(f"  2019-23 mean release at 301 kg/t: {base301:.0f}; budget rise {BUDGET-BUDGET_U:.0f}-{BUDGET+BUDGET_U:.0f}")
+for r in "ABC":
+    print(f"  {r}: 2024 less that mean {allr[r,2024][0]-base301:+.0f} to {allr[r,2024][1]-base301:+.0f}")
+k242 = INV[2021][0] * 1e3 / GWP / 1889
+print(f"  change of factor alone, on the 2019-23 mean output: {(F[0]-k242)*mean[1]:.0f}-{(F[1]-k242)*mean[1]:.0f}")
+print(f"  growth x 270-300 kg/t on main outputs (reading A, same unit in both periods): {g*F[0]:.0f}-{g*F[1]:.0f}")
+print(f"  inventory factor {1e3*k242:.0f} kg/t on 2024 and 2025 main output: {k242*OUTPUT[2024][1]:.0f}, {k242*OUTPUT[2025][1]:.0f}")
+print(f"  inventory 2020 against GAINS 288: {INV[2020][0]*1e3/GWP/288:.2f} times")
+print(f"  Chongqing share of national output: 2024 {100*CQ[2024]/OUTPUT[2024][2]:.0f}-{100*CQ[2024]/OUTPUT[2024][0]:.0f}%, "
+      f"2025 {100*CQ[2025]/OUTPUT[2025][2]:.0f}-{100*CQ[2025]/OUTPUT[2025][0]:.0f}%")
+
 print("\n6. What moves the 2025 release, kt")
 print(f"  Chongqing tonnes destroyed, one unit to the furnace case: {treated('C',2025,F[1])[0][0]-UNIT:.0f}")
 print(f"  formation factor 270 to 300: {.03*OUTPUT[2025][1]:.0f}; output 2,570 to 2,650: {80*.3:.0f}")
@@ -163,6 +178,21 @@ full = sum(v[6] for v in CREDIT.values()) + TAIYUAN
 print(f"  acid left for all plants but Chongqing and Hualu: {s(rest)}; the four lines at capacity need {full}")
 print(f"  left out of B: Shandong Haili's flare, up to {225*.3:.0f}; Liaoyang, up to {140*.3:.0f}; DA051, up to {UNIT}")
 
+print("\n6b. If less N2O forms per tonne. Factors of the three credited lines (formed / acid, china_adipic.csv):")
+for name, (f25, f, acid, left, days, start, cap) in CREDIT.items():
+    print(f"  {name}: {1e3*f/acid:.0f} kg/t")
+print(f"  the three together: {1e3*sum(v[1] for v in CREDIT.values())/sum(v[2] for v in CREDIT.values()):.0f} kg/t; "
+      f"Chongqing's appraised unit: {1e3*UNIT/180:.0f} kg/t of the 180 kt it is sized for")
+F_MAIN = F
+for low in (0.250, 0.220):
+    F = (low, 0.300)
+    print(f"  formation {1e3*low:.0f}-300 kg/t, 2025: " + "; ".join(
+        f"{r} released {s(result(r, 2025)[1])} kt = {s(tuple(x*GWP/1e3 for x in result(r, 2025)[1]))} Mt"
+        for r in "ABC"))
+    print(f"    2024: " + "; ".join(f"{r} {s(result(r, 2024)[1])}" for r in "ABC")
+          + f"; formation factor {1e3*low:.0f} to 300 moves 2025 by {(0.3-low)*OUTPUT[2025][1]:.0f}")
+F = F_MAIN
+
 print("\n7. Hualu in Dezhou, t of N2O an hour, 2025 output, after the 20.53 kt recovered")
 # Six satellite passes over nearly 14 months: mean 13.6 t/h, uncertainty 14-23% (doi 10.2139/ssrn.7605304,
 # abstract only; it names neither the plant nor the dates)
@@ -170,4 +200,6 @@ for hours in (8760, 8000):
     formed = tuple(HUALU_ACID_2025 * f for f in F)
     print(f"  {hours} h: formed {s(tuple(1e3*x/hours for x in formed), 1)}; "
           f"left {s(tuple(1e3*(x-20.53)/hours for x in formed), 1)}; 13.6 t/h would be {13.6*hours/1e3:.0f} kt; "
-          f"formed {s(formed)} kt, left {s(tuple(x-20.53 for x in formed))} kt")
+          f"formed {s(formed)} kt = {s(tuple(x*GWP/1e3 for x in formed))} Mt, "
+          f"left {s(tuple(x-20.53 for x in formed))} kt = {s(tuple((x-20.53)*GWP/1e3 for x in formed))} Mt "
+          f"({s(tuple((x-20.53)*.310 for x in formed))} at 310)")
