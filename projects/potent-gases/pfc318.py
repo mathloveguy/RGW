@@ -48,8 +48,11 @@ def arithmetic():
           f" with Russia at 90 or 390 t: {(na5-150)/200_000:.2%}-{(na5+150)/200_000:.2%}")
     print(f"NW Europe: 26 +- 13 t on about 75,000 t (EU chart, FEEDSTOCK_EU.md) = {13/75e3:.3%} - {26/75e3:.3%} - {39/75e3:.3%}")
     us_max = 200_100 - 208 * 54_954 / 157 
-    print(f"US 2019: at most {us_max:,.0f} t of feedstock HCFC-22, so at least {95/us_max:.2%} (95 t reported)"
-          f" or {150/us_max:.2%} (150 t, EPA inventory)")
+    print(f"US 2019: at most {us_max:,.0f} t of feedstock HCFC-22, so at least {95/us_max:.2%} (95 t reported by plants;"
+          f" the EPA inventory's 150 t adds a default for plants that do not report)")
+    made = {2019: (9.7, 150, 95), 2020: (8.2, 120, 75), 2021: (7.5, 130, 88), 2022: (11, 120, 66), 2023: (9.1, 130, 84)}
+    print("EPA inventory less plants' sum, per kt made by non-reporting facilities (Table 4-67, 1990-2023 edition):",
+          ", ".join(f"{y}: {(inv-rep)/kt:.1f} t" for y, (kt, inv, rep) in made.items()))
     print(f"\nIf every plant matched Dordrecht (0.012-0.03%), world 2020 saving: "
           f"{mt(2200-713536*.97*.0003):.0f}-{mt(2200-713536*.97*.00012):.0f} Mt (2,200 t taken as from pyrolysis)")
     print(f"HFC-23, 14,000 t x 14,600: {14_000*14_600/1e6:.0f} Mt; PFC-318 2020 is {mt(2320)/(14_000*14_600/1e6):.0%} of it")
