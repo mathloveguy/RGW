@@ -12,6 +12,7 @@
 - At those points the detection limit for HCFC-22 is 0.04 parts per billion (Table A.2). In the lab test at 0.50 ppb it read 0.45 (error −11%, Table D.1).
 - The [second document](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk05/202209/W020220909560088501344.pdf), a trial specification, covers continuous automatic measurement in **background** air only. HCFC-22, carbon tetrachloride and HFC-23 are in its tables.
 - **It is not an HJ standard.** It has no HJ number and no date in force, and it calls itself a "文件" (document). We do not know whether a local regulator treats it as a "method standard".
+- **It has been used at a plant at least once.** For the HFC-23 accounting standard, the drafters took canister samples at one of two pilot HCFC-22 plants, in Jiangsu and Shandong, and analysed them "参考" (with reference to) this specification ([explanation of the draft](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202401/W020240108539765157912.pdf), December 2023, section 5.5.2 and Table 5). HFC-23 was 667 parts per trillion 100 m upwind of the plant boundary and 95,417 downwind (laboratory duplicate 94,145). HCFC-22 results are not reported. The drafters concluded that the process emits much fugitive HFC-23 into the surrounding air, but that readings varied too much to give an emission quantity.
 
 **This matters for the Liaocheng permit.** The [current air page](https://permit.mee.gov.cn/perxxgkinfo/xkgkAction!xkgk.action?xkgk=approveAtmosphere_xkzgk&dataid=983c62f7c2934c39b863fdac6468ced5&isVersion=&operate=readonly) of Liaocheng Fuer's permit still lists R22, R32, TFE, HFP and R125 at the site boundary and says "参照VOCs，待国家或省发布相应的方法标准后，按相应标准执行" (treat as organic vapours; apply the corresponding standard once the state or province issues a method standard). The permit was reissued on 19 May 2025 and last changed on 18 November 2026. So the 2022 document did not end the wait in the permit's wording, although it measures R22, R32 and R125 at such points. We found nothing in it, or since, for TFE or HFP.
 
@@ -24,9 +25,9 @@
 | [HJ 1006—2018](https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/jcffbz/201901/t20190103_688446.shtml), volatile halocarbons | Issued | Stack | Carbon tetrachloride. Not HCFC-22 |
 | [Draft: 117 volatile organics](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202506/t20250605_1120738.html) | For comment, June 2025 | Ambient | Carbon tetrachloride and some CFCs. No HCFC-22 found by word search |
 | Drafts: 70 volatile organics in stacks ([2023](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202308/t20230801_1037849.html), [2025](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202505/t20250516_1119607.html)) | For comment | Stack | Carbon tetrachloride. No HCFC-22 found |
-| [HJ 1420—2025](https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqgdwrywrwpfbz/202512/t20251212_1137623.shtml), HFC-23 accounting | In force 1 Mar 2026 | Process streams | Daily HFC-23 and HCFC-22 content, for accounting HFC-23. Not an emission measurement of HCFC-22 |
+| [HJ 1420—2025](https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/dqhjbh/dqgdwrywrwpfbz/202512/t20251212_1137623.shtml), HFC-23 accounting | In force 1 Mar 2026 | Process streams | Daily HFC-23 and HCFC-22 content, for accounting HFC-23. Not an emission measurement of HCFC-22. Adds a default 1.5% to HCFC-22 output for system loss ("系统损耗"), unless the plant has verifiable data (section 6.1.1.2); the default follows the US reporting rule and is not a measured leak rate or a limit |
 
-HJ 1195—2021, HJ 1194—2021, HJ 1197—2021, HJ 1057—2019 and HJ 1058—2019 name these gases in products (refrigerants, chemicals, foam), not in air, going by their titles.
+HJ 1195—2021, HJ 1194—2021, HJ 1197—2021, HJ 1057—2019 and HJ 1058—2019 cover ozone-depleting substances or HFCs in products (refrigerants, chemicals, foam), not in air. HJ 1194 covers CFC-11 and HCFC-123; HJ 1195 includes HCFC-22 and HFC-23 (second check).
 
 ## 2. Emission standards
 
@@ -48,7 +49,7 @@ HJ 1195—2021, HJ 1194—2021, HJ 1197—2021, HJ 1057—2019 and HJ 1058—201
 
 | Document | What it commits to | Date | Public data? |
 |---|---|---|---|
-| [National ozone programme 2025–2030](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202504/t20250423_1117396.html), item 17 | "逐步完善管控物质的大气监测网络建设" (gradually complete the air-monitoring network). "推进管控物质生产单位、重点使用单位排放和周边环境监测" (advance monitoring of emissions and surroundings at producers and key users). Unified methods and quality control, step by step | Programme period | Data sharing between departments; no publication promised in this item |
+| [National ozone programme 2025–2030](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202504/t20250423_1117396.html), item 17 | "逐步完善管控物质的大气监测网络建设" (gradually complete the air-monitoring network). "推进管控物质生产单位、重点使用单位排放和周边环境监测" (advance monitoring of emissions and surroundings at producers and key users). Unified methods and quality control, step by step | Programme period | Data sharing between departments; no publication promised in this item. The public copy is marked as released with deletions ("此件删减后公开") |
 | [Notice of February 2026](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202602/t20260212_1144083.html), item 19 | Provinces to strengthen "大气在线监测、园区监测、检测实验室建设" (online air monitoring, **park monitoring**, test laboratories) | None | Not mentioned |
 | [Ecological monitoring plan, 15th five-year period](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202607/t20260713_1161428.html) (环监测〔2026〕37号, July 2026) | Keep monitoring ozone-depleting substances and HFCs; box 5: "新建或改造一批…消耗臭氧层物质监测站" (build or upgrade a batch of monitoring stations) | 2026–2030 | Only a general line on publishing monitoring information |
 
@@ -56,7 +57,7 @@ None of the three gives a number of stations, a list of parks or a release sched
 
 ## What this changes
 
-- **Item 4 of "What could be done next" in the feedstock note has been reframed.** A fence method for HCFC-22 exists. The open questions are whether anyone applies it at parks, whether results are released, and whether it becomes an HJ standard that permits will accept.
+- **Item 4 of "What could be done next" in the feedstock note has been reframed.** A fence method for HCFC-22 exists. The open questions are whether anyone applies it routinely at parks, whether results are released, and whether it becomes an HJ standard that permits will accept.
 - **For HFC-23 the fence and stack method is a formal standard.** Lack of a method no longer explains missing HFC-23 measurements at Chinese plants.
 - **The strongest counter-argument:** a method is not monitoring. A fence concentration also does not give a loss rate without a tracer release or a dispersion model, and stacks have no HCFC-22 standard. So this finding changes what could be asked for, not what is known about leaks. It says nothing about emissions.
 
@@ -64,7 +65,8 @@ None of the three gives a number of stations, a list of parks or a release sched
 
 - **Read in the original (the cited passages, not whole documents):** the 2022 notice; scope and detection and accuracy tables of the manual specification; the trial specification's scope and target gases; HJ 1392—2024 scope; GB 31571 Table 6 and its note; HJ 1006 scope; HJ 759 scope and word search; the regulation's Articles 19, 20, 34 and 38; the February notice items 12, 13, 17 and 19; programme items 5, 6, 10, 17 and 20; the monitoring plan's passage and box 5; the Liaocheng permit record and air page.
 - **Searched, by title or word:** all 34 pages of the ministry's list of monitoring method standards; its list of stationary-source air emission standards (4 pages); its list of closed consultations (480 entries, back to 2019), with attachment names of the 2022–2026 notices, and current notices to December 2026. Attachment text was read only for the drafts named above. Words included the Chinese names for HCFC-22, HFC-23, carbon tetrachloride, fluorine compounds and ozone-depleting substances.
+- **A second AI session** [checked this note](FEEDSTOCK_CN_STANDARDS_VERIFY.md) on 26 December. Every claim it re-read in the original held, and it found no counter-example to the negative findings. It added the plant test above, the 1.5% default in HJ 1420—2025 and three smaller points, all applied here; the lead confirmed the plant test and the default in the two documents.
 - **Limits:** a gas listed only inside an unopened draft, under another name, would be missed. Text extraction was incomplete for some PDFs (GB 31573 among them). Department letters that were neither consulted on nor listed as standards would be missed; the 2022 specification itself is of that kind and was found by web search. Internal project plans for new standards were not found or read. Chinese sites other than the ministry's and its permit platform were not read.
 - **Re-read by the session's lead before this note was linked:** the 2022 notice; the specification's scope (both lists of gases) and the HCFC-22 row of Table A.2; the scope and date of HJ 1392—2024. The rest stands on the first reading alone.
 - **Calculated:** nothing beyond reading table values.
-- **Unknown:** whether the 2022 specification is used at any fluorochemical park; how many stations measure these gases; whether an HJ method for HCFC-22 is in preparation.
+- **Unknown:** whether the 2022 specification is used in routine monitoring at any fluorochemical park; how many stations measure these gases; whether an HJ method for HCFC-22 is in preparation.
