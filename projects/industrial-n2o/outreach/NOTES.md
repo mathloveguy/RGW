@@ -37,7 +37,7 @@ Send without the brief.
 
 ## 2. To groups working on Chinese industrial N₂O
 
-NRDC and IGSD, who launched an Industrial Nitrous Oxide Challenge to companies and governments in September 2026. Send with the brief.
+NRDC and IGSD launched an Industrial Nitrous Oxide Challenge to companies and governments in September 2026. Send with the brief.
 
 > Subject: Does Chongqing's carbon market reward cutting adipic acid N₂O?
 >
@@ -57,9 +57,9 @@ NRDC and IGSD, who launched an Industrial Nitrous Oxide Challenge to companies a
 
 > Subject: Public permit records on N₂O treatment at China's adipic acid plants
 >
-> Your briefings ask the parties to the Montreal Protocol to act on industrial N₂O. The 2024 briefing says China has at least 11 adipic acid plants and that abatement there is thought to have largely ceased in the early 2010s. Public discharge permits add some detail. We found 15 sites, 14 of them with a public permit number, with 4.1–4.4 million tonnes of listed capacity; some are stopped or idle, and some capacity figures are unconfirmed. Our reading is of permits in December 2026 and quarterly reports for January–September 2026. Permits name an N₂O destruction outlet on lines in use with about a third of that capacity; a name shows permission, not that the unit runs. For another third that seems in use, outlet lists name no destruction unit, which does not show venting; two firms there recover some of the gas for sale. Quarterly permit reports give other pollutants at some of the named outlets; none gives the N₂O destroyed, and the two outlets on lines with carbon credits have no row.
+> Your briefings ask the parties to the Montreal Protocol to act on industrial N₂O. The 2024 briefing says China has at least 11 adipic acid plants and that abatement there is thought to have largely ceased in the early 2010s. Public discharge permits add some detail. We found 15 sites, 14 of them with a public permit number, with 4.1–4.4 million tonnes of listed capacity; some are stopped or idle, and some capacity figures are unconfirmed. Our reading is of permits in December 2026 and quarterly reports for January–September 2026. Permits name an N₂O destruction outlet on lines in use with about a third of that capacity; a name shows permission, not that the unit runs. For another third that seems in use, outlet lists name no destruction unit, which does not show venting; two firms there recover some of the gas for sale. Quarterly permit reports give other pollutants at some of the named outlets; none gives the N₂O destroyed, and two named outlets, on lines with carbon credits, do not appear in them at all.
 >
-> The attached survey and plant table give the permit numbers, so the permit statements can be checked. It was prepared with AI assistance and has had no expert review. It reads public records and measures nothing. Would it be useful before the working group of June–July 2027? Lesotho said in 2026 that it meant to submit a proposal at a future meeting. Do you read any plant differently?
+> The attached survey and plant table give the permit numbers, so the permit statements can be checked. It was prepared with AI assistance and has had no expert review. It reads public records and measures nothing. Would it be useful before the working group of June–July 2027? Lesotho said in 2026 that it meant to submit a proposal on N₂O at a future meeting. Do you read any plant differently?
 
 Opening for the assessment's co-chairs, in place of the first three sentences:
 
@@ -100,9 +100,9 @@ For the other readers, change "Could you say" to "Could you ask the group" and a
 
 > Subject: A suggestion on allowances for N₂O from adipic acid
 >
-> The plans for 2023, 2024 and 2025 give non-CO₂ gases allowances by the equal-amount method. We understand that this deliberately puts no pressure, for now, on gases without mandatory national controls.
+> Chongqing's allocation plans for 2023, 2024 and 2025 give non-CO₂ gases allowances by the equal-amount method. We understand that this deliberately puts no pressure, for now, on gases without mandatory national controls.
 >
-> For N₂O from adipic acid, the bureau may wish to review that choice. The national action plan of 2025 aims for leading international levels per tonne of product by 2030. Under the present method, a plant that treats more gas receives equally fewer allowances.
+> For N₂O from adipic acid, the bureau may wish to review that choice. The national action plan of 2025 aims for leading international levels per tonne of product by 2030. Under the present method, a plant that treats more gas receives correspondingly fewer allowances.
 >
 > One option is a separate output benchmark for this N₂O, based on measurement and phased in so that the cost is bearable. Another is a yearly limit in a standard or permit.
 >
@@ -128,7 +128,7 @@ Added 25 December 2026 after a [literature check](../TOPDOWN.md). Route: the cor
 >
 > Dear Professor Wang and colleagues,
 >
-> Your 2025 budget reports that adipic acid N₂O rose by 234.5 ± 28.4 Gg in 2024 against the 2019–23 mean. The N₂O inventory to 2020 notes that information on abatement at these plants is "nearly unavailable". Some of it is public. The national discharge-permit site lists each plant's outlets by name, and quarterly permit reports show which reported emissions in each month from January to September 2026.
+> Your 2025 budget reports that adipic acid N₂O rose by 234.5 ± 28.4 Gg in 2024 against the 2019–23 mean. The N₂O inventory to 2020 notes that information on abatement at these plants is "nearly unavailable". Some of it is public. The national discharge-permit site lists each plant's outlets by name, and quarterly permit reports show which of those outlets reported emissions in each month from January to September 2026.
 >
 > We looked at 15 adipic acid plants and found permits for 14. They name N₂O destruction outlets at five. The four of these with lines in use hold about a third of listed capacity. A credit registry has issued credits, on third-party verification, for units at three plants, one of which has no such outlet on its permit. One of three such outlets at the largest plant (its name says NOx reduction; that it treats N₂O is our inference) is reported at zero in January–September 2026, and marked "not running" in two of the three quarters. Permits show permission, not operation, and no report we read gives N₂O tonnes, apart from one plant's total of zero.
 >

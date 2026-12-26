@@ -27,9 +27,9 @@ Unsent; sending is the repository owner's decision.
 
 > Subject: A check on the reward per tonne under the 2025–2026 intensity coefficient
 >
-> Under A = E × (1 + α), a cement line's reward for one tonne cut at fixed output appears to be 0.15(2r − 1) allowances inside the ±20% band, where r is intensity over the balance value, and −0.03 beyond r = 0.8.
+> Under A = E × (1 + α), a cement line's reward for one tonne cut at fixed output appears to be 0.15(2r − 1) allowances inside the ±20% band, where r is intensity over the balance value, and −0.03 below r = 0.8.
 >
-> Is this right, and is it already discussed in published work? I understand that the limits serve a steady start. The algebra and script are available. They were prepared with AI assistance and have had no expert review.
+> Is this right, and is it already discussed in published work? I understand that the ±3% limits on α serve a steady start. The algebra and script are available. They were prepared with AI assistance and have had no expert review.
 
 ## 2. Transition Asia
 

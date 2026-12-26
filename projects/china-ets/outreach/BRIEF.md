@@ -17,7 +17,7 @@ Clauses are from the [September 2026 plan](https://www.mee.gov.cn/xxgk2018/xxgk/
 
 Let r be intensity divided by the balance value. Reward means the gain in allowances minus emissions per tonne cut. The balance value is held fixed, which fits a plant with a small share of its sector. In fact it is worked out after the year so that the sector's allowances equal its emissions, so the sector as a whole gains no net allowances however much it cuts ([why](../../ALLOCATION_RULES.md#a-balance-value-computed-from-the-sectors-own-emissions-pays-a-large-plant-less)).
 
-1. **Cement and aluminium, inside the band:** reward = **0.15(2r − 1)**. If every line is inside the band, the emission-weighted average is 0.15, whatever the spread. Beyond r = 0.8 it is **−0.03**; beyond r = 1.2, +0.03.
+1. **Cement and aluminium, inside the band:** reward = **0.15(2r − 1)**. If every line is inside the band, the emission-weighted average is 0.15, whatever the spread. Below r = 0.8 it is **−0.03**; above r = 1.2, +0.03.
 
    **For aluminium, formula 1 pays only for cuts in anode carbon.** The accounting guideline counts the two perfluorocarbons as output times a fixed factor, so cutting them changes no reported tonne and earns nothing, and purchased electricity is outside the market ([PFC note](../../potent-gases/ALUMINIUM_PFC.md)).
 2. **Any rule A = E(1 + α) with |α| ≤ c, for a cut of a fraction f:** average reward **≤ c(2 − f)/f**. With c = 0.03, halving emissions earns at most 0.09 per tonne from any start, and 0.03 from the balance value.
