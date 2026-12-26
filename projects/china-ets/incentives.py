@@ -1,6 +1,6 @@
 """Marginal incentives in China's 2026 national carbon-market allocation plan.
 
-Run: python3 -I incentives.py   (standard library only; prints every number in INCENTIVES.md)
+Run: python3 -I incentives.py   (standard library only; prints the main numbers in INCENTIVES.md)
 
 Notation: E verified emissions, Q output, I intensity used in the rule, BP balance value,
 r = I/BP, N = allowances - E (net position). "Reward" = -dN/dE at fixed output, in
