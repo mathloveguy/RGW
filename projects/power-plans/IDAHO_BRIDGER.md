@@ -2,7 +2,7 @@
 
 **20 December 2026 · [Idaho Power question](IDAHO_FEEDBACK.md) · [PacifiCorp question](PACIFICORP_FEEDBACK.md) · [Load flexibility](IDAHO_SHIFT.md)**
 
-Ask both owners to identify the first fuel or capital commitment that limits physical retirement of Jim Bridger 3 and 4. Include a retirement case that adds no gas beyond existing commitments. In the 2025 plan, gas conversion had 18.9–20.1 Mt less portfolio CO₂ over 2026–45 than continued coal, for $18–98 million more present cost. That finding makes an updated comparison worth doing. It does not establish that converting the plant is the best climate investment.
+Ask both owners to identify the first fuel or capital commitment that limits physical retirement of Jim Bridger 3 and 4. Include a retirement case that adds no gas beyond existing commitments. In three load cases of the 2025 plan without the federal power-plant CO₂ rule (111(d)), gas conversion had 18.9–20.1 Mt less portfolio CO₂ over 2026–45 than continued coal, for $18–98 million more present cost. That finding makes an updated comparison worth doing. It does not establish that converting the plant is the best climate investment.
 
 ## One station, different operating assumptions
 
@@ -34,7 +34,7 @@ Dividing cost by the undiscounted total describes a ratio. For an illustrative c
 
 **Hold the coal date fixed.** In the exit and conversion portfolios both Idaho coal entitlements end after 2029. Without 111(d), exit produces **0.246 Mt more through 2035**, then 2.972 Mt less in 2036–45. The CO₂ reduction is much smaller than for displacing continued coal. Even the [No New Gas case, PDF p. 76](https://docs.idahopower.com/pdfs/AboutUs/PlanningForFuture/2025IRP/2025%20IRP%20Appendix%20C.pdf#page=76) retains the 350 MW conversion. Versus the preferred plan it removes 550 MW of new gas with a $1,097m premium and 12.774 Mt less CO₂, 11.925 Mt of that after 2035. It cannot answer the combined question of physical retirement and no additional gas.
 
-**Other effects matter.** In the three conversion versus PRB pairs reported SO₂ falls by 20,698–23,107 tonnes and NOₓ by 3,253–9,948 tonnes. For the two coal capture cases versus conversion, modeled CO₂ falls by 4.745–5.470 Mt but SO₂ rises by 28,130–28,280 tonnes and NOₓ by 8,857–9,195 tonnes. Exit versus conversion raises reported NOₓ by 1,735–6,527 tonnes and leaves SO₂ nearly unchanged (33 and 14 tonnes higher). Check assumed controls and actual dispatch. These are portfolio totals. Request imports and exports, upstream methane, coal supply, captured and permanently stored mass and any sales to successors before claiming system-wide climate or health effects.
+**Other effects matter.** In the three conversion versus PRB pairs reported SO₂ falls by 20,698–23,107 tonnes and NOₓ by 3,253–9,948 tonnes. For the two coal capture cases versus conversion, modeled CO₂ falls by 4.745–5.470 Mt but SO₂ rises by 28,130–28,280 tonnes and NOₓ by 8,857–9,195 tonnes. Exit versus conversion raises reported NOₓ by 6,527 tonnes with 111(d) and 1,735 without, and leaves SO₂ nearly unchanged (33 and 14 tonnes higher). Check assumed controls and actual dispatch. These are portfolio totals. Request imports and exports, upstream methane, coal supply, captured and permanently stored mass and any sales to successors before claiming system-wide climate or health effects.
 
 ## Rebuild the comparison for 2027
 
