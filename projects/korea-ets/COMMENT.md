@@ -18,10 +18,10 @@ The 85% rule rightly recovers windfalls from falling output. Three points may we
 
 *Proposal (this needs an amendment of the Decree):* the rates, and their application to the whole gap, are set by Decree art. 29(4) itself, and Notice art. 29(3) repeats them. Amend the Decree to apply each rate only to its own slice of the gap, and reset the rates so that recovery after real output falls is maintained.
 
-**3. Recognised reductions left out (art. 15(2)).** They are excluded from the 115% test for extra allowances after higher operation (art. 15(1)1-3). If output rises 20% without new equipment, a site that also cuts intensity by 5% reaches 114% and gets nothing. Also, reductions made in the 2022–2024 base years are added to the allocation, but on our reading are not added back in the cancellation test from 2026.
+**3. Recognised reductions left out (art. 15(2)).** They are excluded from the 115% test for extra allowances after higher operation (art. 15(1) item 1-3, 제15조제1항제1호의3). If output rises 20% without new equipment, a site that also cuts intensity by 5% reaches 114% and gets nothing. Also, reductions made in the 2022–2024 base years are added to the allocation, but on our reading are not added back in the cancellation test from 2026.
 
 *Proposal:* count recognised reductions in both tests.
 
-**Requests.** Please confirm whether the guideline already resolves the last point, and how energy savings are treated at fuel-benchmark sites. Please also publish yearly cancellations by band and method, and the amount of reductions recognised. Decree art. 29(4) multiplies each band's amount by a ratio set by notice: please say how that ratio is set at present, and whether it could be used to soften the lines.
+**Requests.** Please confirm whether the guideline already resolves the last point, and how energy savings are treated at fuel-benchmark sites. Please also publish yearly cancellations by band and method, and the amount of reductions recognised. Decree art. 29(4) multiplies each band's amount by a ratio set by notice: please say which provision sets that ratio at present (the allocation and adjustment coefficients of Notice art. 29(1) item 2 and annex 3, the correction coefficient of art. 29(3), or the free-allocation share of art. 29(4)), and whether it could be used to soften the lines.
 
 These figures are our own calculations from the published texts. We would welcome correction.
