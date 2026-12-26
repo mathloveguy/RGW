@@ -44,7 +44,7 @@ What decides scope today is the [supplementary data forms](https://www.mee.gov.c
 | About February 2027 (by pattern) | 2027 work notice and forms | Not announced |
 | Not announced | Chemicals work plan, guideline, allocation draft | Likely 9–14 days if it follows the above |
 
-The 2027 key-emitter list in the February notice has only the four current sectors. Chemicals could still be added later with a backdated first year, as happened in March 2025.
+The 2027 key-emitter list has only the four current sectors: the February notice asked for those alone, and the published total is reported as 3,746 units in power, steel, cement and aluminium [S]. Chemicals could still be added later with a backdated first year, as happened in March 2025.
 
 **Open on 25 December 2026: no climate consultation that we found.** The ministry's [comment list](https://www.mee.gov.cn/hdjl/yjzj/zjyj/) shows items such as electromagnetic facility classes (to 25 December) and soil discharge permits (to 31 December). Neither is relevant.
 

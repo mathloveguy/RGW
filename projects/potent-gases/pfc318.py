@@ -6,6 +6,8 @@
                                             data_subset.csv and data_extended.csv; not stored here)
   python3 -I pfc318.py us <l_o_freq_request_data.xlsx>
                                             US plant reports, from https://www.epa.gov/ghgreporting/data-sets
+  python3 -I pfc318.py us-process <same file>
+                                            where fully fluorinated gases leave: vents by destruction range, and leaks
   python3 -I pfc318.py us-save <same file>  write pfc318_us_plants.csv and hfc23_us_plants.csv from it (file address:
                                             https://www.epa.gov/system/files/other-files/2024-10/l_o_freq_request_data.xlsx)
   python3 -I pfc318.py permits <folder>     word search of saved Chinese permit pages
@@ -208,6 +210,78 @@ def us_save(path):
     print(f"{len(out)} rows written to {dest}")
 
 
+def us_process(path, save=False):
+    """Fully fluorinated gases by process at the PFC-318 plants: vents, leaks and the reported range of effective
+    destruction efficiency (40 CFR 98.126(a)(2)-(6): by process and gas group, in t CO2e; the programme's factor for
+    PFC-318 is 10,300). Where PFC-318 is the only gas of the group that a plant names, the rows are PFC-318 alone."""
+    ns = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
+    z = zipfile.ZipFile(path)
+    ss = ["".join(t.text or "" for t in si.iter(ns + "t")) for si in ET.fromstring(z.read("xl/sharedStrings.xml"))]
+    wb = ET.fromstring(z.read("xl/workbook.xml"))
+    rel = {r.get("Id"): r.get("Target") for r in ET.fromstring(z.read("xl/_rels/workbook.xml.rels"))}
+
+    def rows(sheet):
+        rid = next(s.get("{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id")
+                   for s in wb.iter(ns + "sheet") if s.get("name") == sheet)
+        for row in ET.fromstring(z.read("xl/" + rel[rid].lstrip("/").removeprefix("xl/"))).iter(ns + "row"):
+            c = {}
+            for x in row:
+                v = x.find(ns + "v")
+                if v is not None:
+                    c[re.sub(r"\d", "", x.get("r"))] = ss[int(v.text)] if x.get("t") == "s" else v.text
+            yield c
+    num = lambda v: float(v) if re.fullmatch(r"-?[0-9.]+(E-?[0-9]+)?", v or "") else 0.0
+    plants = ("DAIKIN AMERICA INC.", "CHEMOURS WASHINGTON WORKS", "CHEMOURS CHAMBERS WORKS")
+    proc = [(int(c["A"]), c["C"], c.get("D", ""), c.get("F", ""), num(c.get("U")), c.get("X", ""), num(c.get("Y")))
+            for c in rows("Emissions by Process")
+            if c.get("A", "").isdigit() and c.get("T") == "Fully fluorinated GHGs" and c.get("C") in plants]
+    pfc = {}
+    for c in rows("Emissions from P&T Proc by Chem"):
+        if c.get("F") == "115-25-3":
+            pfc[(int(c["A"]), c["C"])] = pfc.get((int(c["A"]), c["C"]), 0) + num(c.get("H"))
+    if save:
+        dest = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pfc318_us_processes.csv")
+        with open(dest, "w", newline="", encoding="utf8") as f:
+            w = csv.writer(f, lineterminator="\n")
+            w.writerow(["reporting_year", "facility_name", "process_name", "process_type", "gas_group",
+                        "process_vents_t_co2e", "effective_destruction_efficiency_range", "equipment_leaks_t_co2e",
+                        "plant_pfc318_t_that_year", "source"])
+            for y, fac, name, kind, vents, rng, leaks in sorted(proc):
+                w.writerow([y, fac, name, kind, "Fully fluorinated GHGs", f"{vents:.6g}", rng, f"{leaks:.6g}",
+                            f"{pfc.get((y, fac), 0):.6g}",
+                            "US EPA greenhouse gas reporting program, subpart L, l_o_freq_request_data.xlsx (October 2024 file)"])
+        print(f"{len(proc)} rows written to {dest}")
+        return
+    for fac in plants[:2]:
+        print(f"\n{fac}: fully fluorinated gases by process (t CO2e), and the share of the group")
+        for y in sorted({r[0] for r in proc if r[1] == fac}):
+            sel = [r for r in proc if r[0] == y and r[1] == fac]
+            total = sum(r[4] + r[6] for r in sel)
+            only = abs(total - pfc.get((y, fac), 0) * 10300) < 0.001 * total
+            print(f"  {y}: group {total:,.0f}; PFC-318 {pfc.get((y, fac), 0):.1f} t x 10,300 = {pfc.get((y, fac), 0)*10300:,.0f}"
+                  f"{' (the group is PFC-318 alone)' if only else ''}")
+            for r in sorted(sel, key=lambda r: -(r[4] + r[6])):
+                if r[4] + r[6] >= 0.005 * total:
+                    print(f"      {r[2][:26]:26s} vents {r[4]:9,.0f} [{r[5]}]  leaks {r[6]:9,.0f}  {(r[4]+r[6])/total:4.0%}"
+                          f"{'  = %.1f t' % ((r[4]+r[6])/10300) if only else ''}")
+    d = [r for r in proc if r[1] == plants[0] and 2016 <= r[0] <= 2020]
+    for key in ("Melt Resin", "TFE", "HFP"):
+        t = [sum(r[4] + r[6] for r in d if r[0] == y and r[2].startswith(key)) / 10300 for y in range(2016, 2021)]
+        s = [sum(r[4] + r[6] for r in d if r[0] == y and r[2].startswith(key)) /
+             sum(r[4] + r[6] for r in d if r[0] == y) for y in range(2016, 2021)]
+        print(f"Daikin 2016-2020, {key}: {min(t):.1f}-{max(t):.1f} t of PFC-318 a year, {min(s):.0%}-{max(s):.0%} of the plant's")
+    mono = [sum(r[4] + r[6] for r in d if r[0] == y and not r[2].startswith("Melt")) / 10300 for y in range(2016, 2021)]
+    print(f"Daikin 2016-2020, TFE and HFP units together: {min(mono):.1f}-{max(mono):.1f} t a year (Dordrecht from the air: 3-8 t)")
+    d23 = [r for r in proc if r[1] == plants[0] and r[0] == 2023]
+    melt = sum(r[4] + r[6] for r in d23 if r[2].startswith("Melt"))
+    other = sum(r[4] + r[6] for r in d23) - pfc[(2023, plants[0])] * 10300
+    print(f"Daikin 2023: melt resin {melt:,.0f} t CO2e; other gases of the group {other:,.0f}; so melt resin holds "
+          f"{(melt-other)/10300:.1f}-{melt/10300:.1f} t of the plant's {pfc[(2023, plants[0])]:.1f} t of PFC-318 "
+          f"({(melt-other)/10300/pfc[(2023, plants[0])]:.0%}-{melt/10300/pfc[(2023, plants[0])]:.0%})")
+    w = sorted((pfc[(y, plants[1])], y) for y in range(2011, 2024))
+    print(f"Washington Works, PFC-318 by year: lowest {w[0][0]:.1f} t ({w[0][1]}), highest {w[-1][0]:.1f} t ({w[-1][1]})")
+
+
 def permits(folder):
     names = {"PFC-318 by any name": r"环丁烷|C4F8|C-?318|PFC", "TFE or HFP named as a pollutant": None,
              "cracking furnace or superheater for TFE": r"四氟乙烯(装置裂解炉|过热炉)|TFE装置裂解炉",
@@ -233,6 +307,7 @@ def permits(folder):
 
 
 if len(sys.argv) == 3:
-    {"air": air, "us": us, "us-save": us_save, "permits": permits}[sys.argv[1]](sys.argv[2])
+    {"air": air, "us": us, "us-save": lambda p: (us_save(p), us_process(p, save=True)), "us-process": us_process,
+     "permits": permits}[sys.argv[1]](sys.argv[2])
 else:
     arithmetic()
