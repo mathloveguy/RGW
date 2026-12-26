@@ -5,7 +5,7 @@
 | Draft | Deadline | Verdict | Deadline re-checked at source today? |
 |---|---|---|---|
 | [California plume form](methane-repairs/landfill-response/COMMENT.md) | 29 December 2026 | Ready as a draft | **No.** The board's site was not reachable. The notes confirmed it on 24 December |
-| [ReFuelEU hydrogen content](contrails/REFUELEU_COMMENT.md) | 25 January 2027 | **Hold** until the two Commission guidance documents are read; the main argument rests on search summaries of them | Yes: open, ends 25 January, 23:59 |
+| [ReFuelEU hydrogen content](contrails/REFUELEU_COMMENT.md) | 25 January 2027 | **Hold** until the two Commission guidance documents are read; the main argument rests on search summaries of them. **Superseded on 26 December:** the draft was rewritten after a specialist-style AI read so that it no longer depends on either document; one sentence still says, as an understanding we could not confirm, that suppliers may already report the ratio voluntarily. Ready to consider as a draft | Yes: open, ends 25 January, 23:59 |
 | [EU hydrogen electricity rules](eu-hydrogen/COMMENT.md) | 1 February 2027 | Ready as a draft; the Texas sentence is its weakest | Yes: open, ends 1 February, 23:59 |
 | Korean decree, private draft ([public notes](KOREA_WINDOWS.md)) | 1 February 2027 | Ready after the fixes listed below | **No.** Connection reset. The copy of the notice saved earlier says 1 February |
 | [PacifiCorp](power-plans/PACIFICORP_FEEDBACK.md) | Before 6–7 January; no formal cutoff | Ready as a draft | No |

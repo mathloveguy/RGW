@@ -32,7 +32,7 @@
 
 | Sweep | Result |
 |---|---|
-| [EU consultations](EU_WINDOWS.md) | 36 open. Two fit: hydrogen electricity criteria (closes 1 February 2027; now a full note, above) and ReFuelEU Aviation (25 January; a narrow [unsent comment](contrails/REFUELEU_COMMENT.md) on fuel hydrogen content, weakened by its second check). None on N₂O or fluorinated gases |
+| [EU consultations](EU_WINDOWS.md) | 36 open. Two fit: hydrogen electricity criteria (closes 1 February 2027; now a full note, above) and ReFuelEU Aviation (25 January; a narrow [unsent comment](contrails/REFUELEU_COMMENT.md) asking that suppliers report the fuel's hydrogen-to-carbon ratio, rewritten on 26 December after a specialist-style AI read). None on N₂O or fluorinated gases |
 | [Carbon-credit rules](CREDIT_WINDOWS.md) | None open that clearly fits our adipic and nitric acid evidence. Best match: the EU's planned rules on international credits |
 | [China's environment ministry](CHINA_WINDOWS.md) | Nine consultations issued since 1 November 2026. On 25 December two were open (one closed that day, one closes 31 December); neither is about greenhouse gases. The nearest miss, stack-monitoring standards that name adipic and nitric acid plants, closed on 4 December |
 | [Korean legislative and administrative notices](KOREA_WINDOWS.md) | 827 notices screened. None open sets a large emissions number. One small comment is drafted (electric vehicle targets, closes 1 February 2027). The 12th power plan draft is expected in January 2027 |
