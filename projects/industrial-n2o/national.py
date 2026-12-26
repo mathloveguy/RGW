@@ -163,6 +163,10 @@ for r in "ABC":
 k242 = INV[2021][0] * 1e3 / GWP / 1889
 print(f"  change of factor alone, on the 2019-23 mean output: {(F[0]-k242)*mean[1]:.0f}-{(F[1]-k242)*mean[1]:.0f}")
 print(f"  growth x 270-300 kg/t on main outputs (reading A, same unit in both periods): {g*F[0]:.0f}-{g*F[1]:.0f}")
+sh24 = sum(v[1] for v in credited(2024).values())
+print(f"  the same less the {sh24:.0f} kt reading A allows at Shenma's unit in 2024 (low end only): {g*F[0]-sh24:.0f}-{g*F[1]:.0f}")
+print(f"  change of factor alone against the 301 kg/t baseline: {(F[0]-FAN_2020/1554)*mean[1]:.0f} to {(F[1]-FAN_2020/1554)*mean[1]:.0f}")
+print(f"  Zhonghao at 150 kt instead of 203: {credited(2025)['Zhonghao line 1'][2]*150/203:.0f} kt, not {credited(2025)['Zhonghao line 1'][2]:.0f}")
 print(f"  inventory factor {1e3*k242:.0f} kg/t on 2024 and 2025 main output: {k242*OUTPUT[2024][1]:.0f}, {k242*OUTPUT[2025][1]:.0f}")
 print(f"  inventory 2020 against GAINS 288: {INV[2020][0]*1e3/GWP/288:.2f} times")
 print(f"  Chongqing share of national output: 2024 {100*CQ[2024]/OUTPUT[2024][2]:.0f}-{100*CQ[2024]/OUTPUT[2024][0]:.0f}%, "
