@@ -2,7 +2,7 @@
 
 25 December 2026. AI check of public pages, without independent review. Nothing has been sent to anyone.
 
-**We found no open window on N₂O, chemical plants in the carbon market, chemical-sector accounting, carbon in impact assessment or voluntary credit (CCER) methods.** We found nine consultations of the Ministry of Ecology and Environment (MEE) issued from 1 November to 25 December. Two are open today, and neither is about greenhouse gases. All nine are in [china_windows.csv](china_windows.csv).
+**We found no open window on N₂O, chemical plants in the carbon market, chemical-sector accounting, carbon in impact assessment or voluntary credit (CCER) methods.** We found nine consultations of the Ministry of Ecology and Environment (MEE) issued from 1 November to 25 December. On 26 December one is open (soil conditions in discharge permits, to 31 December), and it is not about greenhouse gases; the electromagnetic item closed on 25 December. All nine are in [china_windows.csv](china_windows.csv).
 
 **The nearest miss closed on 4 December:** a [set of four stack-monitoring standards](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202611/t20261103_1185175.html) whose drafts name adipic and nitric acid plants.
 

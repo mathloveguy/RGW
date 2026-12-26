@@ -1,4 +1,4 @@
-# Under China's 2025–2026 launch-phase rule, a cement line or smelter at the sector balance value gains only about 0.15 allowance per tonne it cuts
+# Under China's 2025–2026 launch-phase rule, a cement line or smelter at the sector balance value gains only about 0.15 allowance per tonne cut from its verified emissions
 
 25 December 2026, revised the same day after a [hostile review](REVIEW.md). Prepared and checked by AI sessions. **No human expert has reviewed it and it has not been sent to anyone.** It concerns this year's carbon-market reward at unchanged output, not fuel savings, reputation, other policies or expected future rules.
 
@@ -19,6 +19,8 @@ Let r be intensity divided by the balance value. Reward means the gain in allowa
 
 1. **Cement and aluminium, inside the band:** reward = **0.15(2r − 1)**. If every line is inside the band, the emission-weighted average is 0.15, whatever the spread. Beyond r = 0.8 it is **−0.03**; beyond r = 1.2, +0.03.
 2. **Any rule A = E(1 + α) with |α| ≤ c, for a cut of a fraction f:** average reward **≤ c(2 − f)/f**. With c = 0.03, halving emissions earns at most 0.09 per tonne from any start, and 0.03 from the balance value.
+
+   **For aluminium this covers anode carbon only.** The accounting guideline counts the two perfluorocarbons as output times a fixed factor, so cutting them changes no reported tonne and earns nothing, and purchased electricity is outside the market ([PFC note](../../potent-gases/ALUMINIUM_PFC.md)). Added on 26 December after a specialist-style AI read.
 3. **Steel:** reward = **0.15[m·r/k − (1 − r)]**, where k is the two processes' share of the firm's emissions (about 0.44, our estimate) and m the share of the cut that appears in them. With m = 0 and r = 1, it is zero.
 
 | r (1 = balance value) | Reward now, allowances per tonne | Yuan at 88.88 [S] |
@@ -34,7 +36,7 @@ At the same output, a benchmark times output would give 1.
 
 - **Most power-sector cuts earn the full price,** since power uses output benchmarks. Power was 5.3 of the market's 8.2 Gt in 2024. Exceptions include special-case units, gas units in shortfall and firms at the 20% shortfall cap.
 - **The reversal may apply to few plants.** We found no published spread of intensities.
-- **The design is due to change.** The [2025 work plan](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202503/W020250326367625819894.pdf) promises, from 2027, allocation set against advanced levels ("对标行业先进水平") and a gradually tightening sector total. A plain benchmark would remove the problem. Tightening alone would not: scaling these allowances down by 5% raises the reward at r = 1 only from 0.15 to about 0.19.
+- **The design is due to change.** The [2025 work plan](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202503/W020250326367625819894.pdf) promises, from 2027, allocation set against advanced levels ("对标行业先进水平") and a gradually tightening sector total. The August 2025 opinions of the two central offices also call for caps by 2027 in sectors with stable emissions and for a rising paid share. A plain benchmark would remove the problem. Tightening alone would not: scaling these allowances down by 5% raises the reward at r = 1 only from 0.15 to about 0.19.
 - **We estimate no avoided emissions.** The three sectors' 2,888 Mt are emissions covered, not avoidable.
 
 ## What could change, and the costs
