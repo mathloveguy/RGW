@@ -4,20 +4,24 @@
 
 **Unsent.** Public docket address `mpscedockets@michigan.gov`. The hearing is January 7. Staff and intervenor testimony is scheduled for January 12. Public comments may inform parties, who would need to introduce evidence. Use the text below without the preparation notes.
 
+**Revised on 26 December 2026 after a specialist-style AI read** (not a review by a planner or lawyer). The earlier text left out the company's own two cases with no new gas and more batteries, did not say that the cost comparison is a support case and not the proposed plan, and did not disclose that no specialist had reviewed it. All three are now in the text. The session lead checked the added figures against [the note's table](CONSUMERS.md) and the check table below; the filings were not reopened on 26 December.
+
+**Timing.** If this is to be sent, the days before 30 December are better than the hearing night: testimony is due on 12 January, so a comment first made on 7 January is too late to prompt new discovery for it, though it could still inform cross-examination or rebuttal.
+
 ---
 
 **Subject**  U-22127 — Test a Karn-only alternative before committing to Thetford
 
 Michigan Public Service Commission,
 
-I am a member of the public. I read the public filings with the help of AI tools and may have missed something in them.
+I am a member of the public. I read the public filings with the help of AI tools and may have missed something in them. No engineer, lawyer or other specialist has reviewed this comment.
 
-Please consider asking Consumers Energy to show whether customers need the proposed 919 MW Thetford gas project in addition to Karn, and what alternatives would meet the same reliability standard.
+Please consider asking Consumers Energy to show whether customers need the proposed 919 MW Thetford gas project in addition to Karn, and what alternatives would meet the same reliability standard. The company asks for a separate certificate of necessity for each project, so please address each one separately.
 
-In Exhibit A-23, at higher costs and current demand, Support Plan 1b selects Karn alone. Forcing both sites in 1c lowers reported present cost by $115.051 million, about 0.2%. The final calculation credits surplus capacity outside the expansion model. Exhibits A-16 and A-23 leave a practical question. How much of that advantage depends on selling surplus capacity, and how much reflects value customers receive by keeping it?
+In Exhibit A-23, at higher costs and current demand, Support Plan 1b selects Karn alone. This is a support case. The proposed plan uses the higher Probable forecast, so the question is whether Thetford is needed if that demand arrives late or not at all. Forcing both sites in 1c lowers reported present cost by $115.051 million, about 0.2%. The final calculation credits surplus capacity outside the expansion model. Exhibits A-16 and A-23 leave a practical question. How much of that advantage depends on selling surplus capacity, and how much reflects value customers receive by keeping it?
 
 1. Please publish the monthly incremental capacity credits for 1c versus 1b, the costs before those credits, likely sale prices, obligations, transmission costs and amounts returned to customers. Show results with the updated project costs, recent MISO seasonal prices and no sale of capacity retained as insurance.
-2. Exhibit A-34 reports 0.18 expected loss-of-load days for 1c in 2032, above the 0.10 benchmark, although 1c meets the other two benchmarks. The exhibit omits 1b. Please publish a Karn-only reliability comparison for both current and probable demand. Include competitively priced storage, flexible demand and firm supply. Preserve the coal retirement schedule and use the same weather, outages, import limits and reliability targets. Exhibit A-26 shows a summer surplus in 1c, yet Exhibit A-34 still shows expected shortfalls. Test spring capacity and July evenings separately, including hours when DTE also needs supply.
+2. Exhibit A-34 reports 0.18 expected loss-of-load days in 2032 for case 1c, which has both gas projects, above the 0.10 benchmark, although 1c meets the other two benchmarks. The company's adequacy results also report 0.59 and 0.23 days for cases 2a and 2b, which have neither project and more batteries (3,930 and 4,930 MW, against 2,116 MW in 1c). Case 2b relies on the market in far more hours, 340 against 31. The results omit 1b, the Karn-only case between these. I recognize that removing Thetford without replacing it would probably worsen reliability. Please report 1b, and the least-cost addition of storage, flexible demand or firm supply that brings Karn alone to the reliability of 1c, for both current and probable demand. Preserve the coal retirement schedule and use the same weather, outages, import limits and reliability targets. Exhibit A-26 shows a summer surplus in 1c, yet Exhibit A-34 still shows expected shortfalls. Test spring capacity and July evenings separately, including hours when DTE also needs supply.
 3. Report customer costs, shortfall hours, unserved energy and regional CO₂ including purchases in each case. Mr. Washburn's testimony (pages 8 and 9) says turbines for both sites were reserved in November 2025, with purchase agreements planned for September 2026. Please report what cancelling or deferring Thetford would cost now and when that cost next rises.
 
 Thank you for considering these questions.
