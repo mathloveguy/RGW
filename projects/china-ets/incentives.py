@@ -238,6 +238,6 @@ print("    now:", ", ".join(f"{now(i):+.3f}" for i in (1, .95, .9)), "| fixed to
 head("7. Emissions under each signal (2024 verified emissions, Mt)")
 three = E24["steel"] + E24["cement"] + E24["aluminium"]
 print(f"all four sectors {sum(E24.values()):.0f}; three intensity-coefficient sectors {three:.0f}; power {E24['power']:.0f}")
-print(f"cement + aluminium at 12-18% of the price: {E24['cement']+E24['aluminium']:.0f}")
+print(f"cement + aluminium at 9-21% of the price if inside the band (12-18% within 10% of the balance value): {E24['cement']+E24['aluminium']:.0f}")
 print(f"15% / 21% of price: {0.15*P25:.1f}/{0.21*P25:.1f} yuan (2025 average), {0.15*PNOW:.1f}/{0.21*PNOW:.1f} yuan (now)")
 print(f"58 Mt is {100*58/three:.1f}% of the three sectors' emissions")
