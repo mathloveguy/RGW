@@ -212,8 +212,8 @@ def us_save(path):
 
 def us_process(path, save=False):
     """Fully fluorinated gases by process at the PFC-318 plants: vents, leaks and the reported range of effective
-    destruction efficiency (40 CFR 98.126(a)(2)-(6): by process and gas group, in t CO2e; the programme's factor for
-    PFC-318 is 10,300). Where PFC-318 is the only gas of the group that a plant names, the rows are PFC-318 alone."""
+    destruction efficiency (40 CFR 98.126(a)(2)-(6): by process and gas group, in t CO2e; the file's factor for
+    PFC-318 is 10,300, and the rule's table has given 9,540 since its 2024 revision). Where PFC-318 is the only gas of the group that a plant names, the rows are PFC-318 alone."""
     ns = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
     z = zipfile.ZipFile(path)
     ss = ["".join(t.text or "" for t in si.iter(ns + "t")) for si in ET.fromstring(z.read("xl/sharedStrings.xml"))]
@@ -269,7 +269,7 @@ def us_process(path, save=False):
         t = [sum(r[4] + r[6] for r in d if r[0] == y and r[2].startswith(key)) / 10300 for y in range(2016, 2021)]
         s = [sum(r[4] + r[6] for r in d if r[0] == y and r[2].startswith(key)) /
              sum(r[4] + r[6] for r in d if r[0] == y) for y in range(2016, 2021)]
-        print(f"Daikin 2016-2020, {key}: {min(t):.1f}-{max(t):.1f} t of PFC-318 a year, {min(s):.0%}-{max(s):.0%} of the plant's")
+        print(f"Daikin 2016-2020, {key}: {min(t):.1f}-{max(t):.1f} t of PFC-318 a year, {min(s):.1%}-{max(s):.1%} of the plant's")
     mono = [sum(r[4] + r[6] for r in d if r[0] == y and not r[2].startswith("Melt")) / 10300 for y in range(2016, 2021)]
     print(f"Daikin 2016-2020, TFE and HFP units together: {min(mono):.1f}-{max(mono):.1f} t a year (Dordrecht from the air: 3-8 t)")
     d23 = [r for r in proc if r[1] == plants[0] and r[0] == 2023]
