@@ -6,7 +6,7 @@ China's permit site publishes monthly emissions by main outlet in quarterly repo
 
 - **The source can say why.** Chenguang (中昊晨光, Sichuan) writes in its second- and third-quarter reports that one plasma unit is "stopped, F23 sent to the 2,000 t plasma" (停炉，F23送入2000吨等离子焚烧); the first-quarter remark says only 停产 ("production stopped"). F23 and R23 are trade names for HFC-23 (三氟甲烷).
 - **One gap in the record: Lanxi Juhua.** Its "F23 incineration" outlet carries the remarks "incinerator shut down January–February" (焚烧炉1月-2月停产) and "incineration out of use in Q2" (2季度焚烧停用). Both name the burner as what stopped; neither says whether HCFC-22 production ran. **Planned maintenance or repair could explain the stop. Storage, sale or transfer to another works could account for the gas, or little may have been made. The reports would not show which.**
-- **Only four sites name an HFC-23 outlet, so comparison is limited.** At the other three (Dongyue, Arkema, Chenguang) at least one named unit was active every month. At the sites that name none we cannot tell which burner takes HFC-23, so a similar stop could go unseen. There, all listed burners read zero in a month only when the line's furnaces did too (Liwen in April, Sannong and Liaocheng in August), or where no burner is tied to HFC-23 (Sanmei; the newer Changshu 3F Zhonghao site in September). Lanxi stands out partly because its label and remarks are clear.
+- **Only four sites name an HFC-23 outlet, so comparison is limited.** At the other three (Dongyue, Arkema, Chenguang) at least one named unit was active every month. At the sites that name none we cannot tell which burner takes HFC-23, so a similar stop could go unseen. There, all listed burners read zero in a month only when the line's furnaces did too (Liwen in April, Sannong and Liaocheng in August). The two other cases say little: Sanmei's zeros mean "not sampled", and the newer Changshu 3F Zhonghao site, zero in September, has no confirmed HCFC-22 line. Lanxi stands out partly because its label and remarks are clear.
 - **This cannot explain the air gap.** Eastern China's 2023 gap between measured and reported HFC-23 was about 4,700 t. Even if all of Lanxi's gas from those months had escaped, which nothing shows, it would be about 70–210 t on the assumptions below, or about 1–3 Mt CO₂e at a 100-year warming potential of 14,600.
 
 ## Plants
@@ -44,7 +44,7 @@ Quota is the ministry's [2026 HCFC-22 quota](https://www.mee.gov.cn/xxgk2018/xxg
 | Meilan | 泰兴梅兰新材料 |
 | Arkema Changshu | 阿科玛(常熟)特种材料 |
 | Sanmei | 浙江三美化工 |
-| Changshu 3F Zhonghao | 常熟三爱富中昊 |
+| Changshu 3F Zhonghao | 常熟三爱富中昊, followed in the files by "(old site)" or "(new site)" |
 | Lanxi Juhua | 浙江兰溪巨化氟化学 |
 | Limin | 临海市利民化工 |
 | Jinhua Yonghe | 金华永和氟化工 |
