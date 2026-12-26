@@ -20,7 +20,7 @@ Please run each alternative with the same load and coal schedule, then repeat wi
 
 Please specify usable battery MWh, recharge sources and recovery after demand response. Test consecutive cold days with morning and evening peaks, call and notice limits, common fuel disruptions, scarce imports and forecast errors. Report loss-of-load frequency and unserved energy alongside cost, including avoidable spending, pipeline commitments and the alternative uses of purchased equipment.
 
-Sources are TVA’s [Final 2026 IRP](https://www.tva.com/environment/final-2026-integrated-resource-plan), Volume 1 §§2.6, 3.10 and Appendix I, revised Workbook 3 Demand-side H6:I6 and H24:I24, Workbook 5 Energy Tables Scenario 1 H7:J8 and H29:J30 and CO2 Direct Emissions rows 5 and 7, and Workbook 7. Workbook 5 reports CO₂ in short tons. The differences of 3.17 and 82.66 million short tons were converted to metric tonnes. The calculations used AI assistance and have not received independent human expert review.
+Sources are TVA’s [Final 2026 IRP](https://www.tva.com/environment/final-2026-integrated-resource-plan), Volume 1 §§2.6 and 3.10, revised Workbook 3 Demand-side H6:I6 and H24:I24, Workbook 5 Energy Tables Scenario 1 H7:J8 and H29:J30 and CO2 Direct Emissions rows 5 and 7. Workbook 5 reports CO₂ in short tons. The differences of 3.17 and 82.66 million short tons were converted to metric tonnes. The calculations used AI assistance and have not received independent human expert review.
 
 ## Independent check, 24 December 2026
 
