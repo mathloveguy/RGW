@@ -140,7 +140,7 @@ Added 26 December 2026, after a second AI check of the [national comment](COMMEN
 
 > Subject: A reporting line for adipic acid N₂O in the next annual data forms
 >
-> The data forms issued with the ministry's notice of February 2026 give nitric acid its own form, with a line for N₂O (line 1.4, converted to CO₂ at 265). Adipic acid has no form and no N₂O line; other chemical products are reported in CO₂ only. Yet the ministry's explanation of the action plan on industrial N₂O calls adipic acid the largest industrial source of the gas ("己二酸行业是工业氧化亚氮最主要的排放源"), and the plan's fifth task calls for an emissions reporting system for key enterprises ("推进建立重点企业氧化亚氮排放报告制度").
+> The data forms issued with the ministry's notice of February 2026 give nitric acid its own form, with a line for N₂O (line 1.4, converted to CO₂ at 265). Adipic acid has no form and no N₂O line: the form for other chemical products totals CO₂ only, although the summary sheet asks for each firm's total greenhouse gas in CO₂ equivalent. Yet the ministry's explanation of the action plan on industrial N₂O calls adipic acid the largest industrial source of the gas ("己二酸行业是工业氧化亚氮最主要的排放源"), and the plan's fifth task calls for an emissions reporting system for key enterprises ("推进建立重点企业氧化亚氮排放报告制度").
 >
 > Suggestion: in the next annual notice, give adipic acid, and caprolactam, the kind of line nitric acid already has. For each production line: output, N₂O generated, N₂O destroyed or recovered, and N₂O emitted, including bypass, start-up, shutdown and maintenance periods.
 >
