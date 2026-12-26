@@ -83,12 +83,12 @@ So today we found no national instrument that gives adipic acid plants a lasting
 
 | When | Event | What it would settle |
 |---|---|---|
-| Early 2027 (the 2026 notice came out in February) | 2027 work notice and new data forms | Whether an adipic acid N₂O line appears |
+| Early 2027 (the 2026 notice came out in February) | 2027 work notice and new data forms | Whether an adipic acid form or N₂O line appears |
 | No date announced; entry is targeted by 2027 | Draft chemicals work plan, allocation plan or accounting guideline | The main test: sectors, gases and first year |
 | No date announced | Draft CCER method for N₂O, and revised measures | Whether credits can run, and what happens on entry to the market |
 | 1 May 2027 | [N₂O technical guideline](CHINA_COVERAGE.md) takes effect | A recommended guideline, not allowance coverage |
 
-**A comment is ready** for the day a chemicals draft is opened for consultation, probably in two rounds, coverage first ([unsent draft](outreach/COMMENT_NATIONAL.md)). Its request for an adipic acid line in the 2027 data forms need not wait: it has its own short note ([note 8](outreach/NOTES.md)), unsent. A specialist-style AI read on 26 December found the precedent: Chongqing's 2025 chemical guideline already has an adipic acid form (Table 1.3.8.1) whose N₂O rows nearly match those of the national nitric acid form, so the request is to bring it into the national template. The national guideline of 2013 was not opened in that check (its host was out of reach, and a search of two reachable sites did not find a copy); its own report tables may already carry these figures for the firm as a whole.
+**A comment is ready** for the day a chemicals draft is opened for consultation, probably in two rounds, coverage first ([unsent draft](outreach/COMMENT_NATIONAL.md)). Its request for an adipic acid form in the 2027 data template need not wait: it has its own short note ([note 8](outreach/NOTES.md)), unsent. A specialist-style AI read on 26 December found the precedent: Chongqing's 2025 chemical guideline already has an adipic acid form (Table 1.3.8.1) whose N₂O rows nearly match those of the national nitric acid form, so the request is to bring it into the national template. The national guideline of 2013 was not opened in that check (its host was out of reach, and a search of two reachable sites did not find a copy); its own report tables may already carry these figures for the firm as a whole.
 
 **Question for the environment ministry:** Will chemical-sector allowances include process N₂O from adipic and nitric acid? If not, will a voluntary method be issued, and may registered projects continue if the gas is added later?
 
