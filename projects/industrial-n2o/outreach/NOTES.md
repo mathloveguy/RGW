@@ -52,13 +52,17 @@ NRDC and IGSD, who launched an Industrial Nitrous Oxide Challenge to companies a
 
 **A further reader for the permit survey (added 26 December 2026).** The Environmental Investigation Agency has twice asked the ozone treaty's parties to study, and then require, abatement of industrial N₂O ([treaty route](../TREATY_ROUTE.md)). Its 2024 briefing says China has "at least 11" adipic acid plants and that abatement there "is thought to have largely ceased". Public permits allow a more exact statement. Like note 7, this note shares only the [permit survey](../PERMITS.md) and estimates no plant's emissions.
 
-**The same survey has a second such reader.** The UN's N₂O assessment of 2024 says that "about half of the 21 adipic acid plants currently abate" worldwide (p. 137). Our survey finds 15 sites in China alone. Its co-chairs were David R. Kanter and A. R. Ravishankara (assessment, front matter). Kanter is first author of the 2026 article that proposes the ozone-treaty route. The draft below would suit them with its first two sentences replaced by the assessment's count. We have no verified address for either and drafted no separate note.
+**The same survey has a second such reader.** The UN's N₂O assessment of 2024 says that "about half of the 21 adipic acid plants currently abate" worldwide (p. 137). Our survey finds 15 sites in China alone. Its co-chairs were David R. Kanter and A. R. Ravishankara (assessment, front matter). Kanter is first author of the 2026 article that proposes the ozone-treaty route. For them the draft below would open with the two sentences that follow it. We have no verified address for either.
 
 > Subject: Public permit records on N₂O treatment at China's adipic acid plants
 >
 > Your briefings ask the parties to the Montreal Protocol to act on industrial N₂O. The 2024 briefing says China has at least 11 adipic acid plants and that abatement there is thought to have largely ceased. Public discharge permits allow a more exact statement. We found 15 sites with 4.1–4.4 million tonnes of capacity. Permits name an N₂O destruction outlet on lines with about a third of that capacity. For another third that seems in use no treatment is named, which does not show venting. Quarterly permit reports cover some of these outlets, though none gives the N₂O destroyed.
 >
 > The attached survey gives the permit numbers, so each statement can be checked. It was prepared with AI assistance and has had no expert review. It reads public records and measures nothing. Would it be useful before the working group of June 2027, where the proposal that Lesotho withdrew in 2026 may return? Do you read any plant differently?
+
+Opening for the assessment's co-chairs, in place of the first two sentences:
+
+> The Global Nitrous Oxide Assessment says that about half of the world's 21 adipic acid plants abate N₂O, and that several plants in China do, though rising emissions suggest that some cannot be abating much. Public discharge permits allow a more exact statement for China.
 
 ## 3. To the Climate Action Reserve
 
