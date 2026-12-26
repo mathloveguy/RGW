@@ -66,6 +66,8 @@ The first path assumes that the same analyser error matters on the 2% reactor st
 
 China's [2015 fluorochemical guideline](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202401/W020240108539765157912.pdf), as quoted in the draft's explanation, subtracted HFC-23 leaving the burner or a bypass from what entered. The explanation also lists incomplete destruction and unplanned burner stops as emission sources. HJ 1420's formula does not subtract either.
 
+**The drafters themselves found large leaks at one plant, and could not turn them into tonnes.** For the standard they sampled air at two pilot plants in Jiangsu and Shandong. At the second, HFC-23 was 667 parts per trillion 100 m upwind of the boundary and 95,417 downwind (duplicate 94,145). Beside the process units it ran from 1,153 to 53,137, with two samples at one reactor a factor of 27 apart, and 3,045 at the waste-gas burner ([explanation](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202401/W020240108539765157912.pdf), section 5.5.2, Table 5). They concluded that the process "会产生大量的 HFC-23 无组织排放" (gives rise to large fugitive HFC-23 emissions) which spread to the surrounding air, that many steps and joints can leak, and that no measurement method yet gives a stable figure. So the standard counts leaks by formula. HCFC-22 was not reported from the same samples, though the method covers it ([measurement note](FEEDSTOCK_CN_STANDARDS.md)).
+
 ## What changed between draft and final
 
 We found no published comparison. Against the [January 2024 draft](https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202401/W020240108539764487469.pdf), the final text:
