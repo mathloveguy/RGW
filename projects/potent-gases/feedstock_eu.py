@@ -15,7 +15,7 @@ import csv, statistics, sys
 
 
 def tracer(path):
-    mass = {"HFC-23": 70.01, "HCFC-22": 86.47, "HFC-161": 48.06}
+    mass = {"HFC-23": 70.01, "HCFC-22": 86.47, "PFC-318": 200.03, "HFC-161": 48.06}
     lod = 0.015                                   # the file's value for "tracer not detected", ppt
     rows, hdr = [], None
     for r in csv.reader(open(path, encoding="utf8", errors="replace")):
@@ -28,13 +28,15 @@ def tracer(path):
                 pass
     print(f"{len(rows)} samples at the Cabauw tower; tracer release rates {sorted(set(r['flow'] for r in rows))} t/yr")
     absent = [r for r in rows if r["HFC-161"] <= lod]
-    for gas in ("HCFC-22", "HFC-23"):
+    made = 47 / 0.0019                            # t of HCFC-22 a year implied by the published HFC-23 figures
+    for gas in ("HCFC-22", "HFC-23", "PFC-318"):
         bg = statistics.median(r[gas] for r in absent)           # level when the tracer is absent
         for least in (0.1, 0.3, 1.0):                            # ppt of tracer needed to count a sample
             sel = [r for r in rows if r["HFC-161"] > least and r["flow"] > 0]
             est = (sum(max(r[gas] - bg, 0) for r in sel) / sum(r["HFC-161"] / r["flow"] for r in sel)
                    * mass[gas] / mass["HFC-161"])
-            print(f"  {gas}: ratio of summed excesses, tracer above {least} ppt, {len(sel)} samples: {est:.0f} t/yr")
+            print(f"  {gas}: ratio of summed excesses, tracer above {least} ppt, {len(sel)} samples: {est:.1f} t/yr"
+                  f" = {100 * est / made:.3f}% of about {made:,.0f} t of HCFC-22")
         sel = [r for r in rows if r["flow"] > 0.1]               # straight-line fit, all samples with a release
         xs = [max(r["HFC-161"] - lod, 0) / r["flow"] for r in sel]
         ys = [r[gas] for r in sel]
@@ -42,9 +44,11 @@ def tracer(path):
         sxx = sum((x - mx) ** 2 for x in xs)
         sxy = sum((x - mx) * (y - my) for x, y in zip(xs, ys))
         syy = sum((y - my) ** 2 for y in ys)
-        print(f"  {gas}: slope of a straight-line fit, {len(sel)} samples: {sxy / sxx * mass[gas] / mass['HFC-161']:.0f} t/yr"
+        print(f"  {gas}: slope of a straight-line fit, {len(sel)} samples: {sxy / sxx * mass[gas] / mass['HFC-161']:.1f} t/yr"
               f" (correlation {sxy / (sxx * syy) ** 0.5:.2f})")
     print("Published, as the campaign group's table gives it: HCFC-22 62 (44-76) t/yr, HFC-23 47 (36-55) t/yr")
+    print("World averages for comparison: PFC-318 about 0.3% of HCFC-22 converted (Muhle and others 2022);")
+    print(f"   HFC-23 14,000 t in 2024, {100 * 14_000 / 990_395:.1f}% of feedstock HCFC-22 alone (less against all HCFC-22)")
 
 
 if len(sys.argv) == 3 and sys.argv[1] == "tracer":

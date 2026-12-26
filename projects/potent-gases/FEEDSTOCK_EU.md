@@ -58,9 +58,22 @@ What the authors say about sources:
 
 **2. HCFC-142b in the EU: 3.6% looks too high, but is not excluded.** From the letter's charts, feedstock use in 2013 was about 31,000 t, if nearly all HCFC other than HCFC-22 was this gas. At 3.6% that is 1,130 t, above the 530 (360–700) t seen in the air for all sources, foam included. The air total is 1.7% (1.2–2.2%) of use. The catch: we do not know how much was made in the EU. If only the roughly 13,000 t that reported methyl chloroform could yield was made there, the panel's factors give about 670 t, inside the range.
 
-**3. PFC-318: weak support for tighter plants.** The world factor of 0.3% of HCFC-22 used would give about 230 t a year for EU use of 75,000 t. North-western Europe showed 26 t. Italy is not in that total, and we do not know its share.
+**3. PFC-318 across north-western Europe: weak support for tighter plants.** The world factor of 0.3% of HCFC-22 used would give about 230 t a year for EU use of 75,000 t. North-western Europe showed 26 t. Italy is not in that total, and we do not know its share.
 
 **4. Carbon tetrachloride: the air sets no useful ceiling.** EU feedstock use was about 30,000 t in 2012 and 2014, with 8–11 t reported lost. European emissions from all sources were 5–8% of that use, so 3.6% would fit, and so would a much lower rate with large other sources.
+
+## How typical is Dordrecht?
+
+**Probably not typical: for two by-products that the air can see worldwide, it emits far less per tonne than the world average.**
+
+| By-product | Dordrecht, 2022 | World average | Ratio |
+|---|---|---|---:|
+| PFC-318, from converting HCFC-22 | about 3 t a year, 0.012% of the HCFC-22 made (our ratio calculation on the study's public data) | about 0.3% of HCFC-22 converted; 2,320 t in 2020, 24 Mt CO₂e ([Mühle 2022](https://doi.org/10.5194/acp-22-3371-2022), abstract and pp. 3373, 3376) | about 25 |
+| HFC-23, from making HCFC-22 | 0.19% (0.13–0.24%) of the HCFC-22 made | 14,000 ± 1,000 t in 2024 ([2026 assessment summary](https://ozone.unep.org/sites/default/files/2026-12/OA2026%20Exec%20Summary_26Oct2026_highres.pdf), p. 14). That is 1.4% of feedstock HCFC-22 alone, and less against all HCFC-22, whose total we did not look up | up to 7 |
+
+The 2022 study could not tell whether plants in developed and developing countries emit PFC-318 at similar rates, and asked for measurements "covering individual countries and facilities" (p. 3376). Dordrecht is one such measurement. Its rate is about a twenty-fifth of the world's, so most of the world's PFC-318 must come from plants that emit far more per tonne.
+
+**This gives no world rate for HCFC-22 leaks.** By-products escape through vents that a plant either burns or does not; leaks of the main gas depend on seals, tanks and transfers. But a plant that is roughly 6 to 25 times cleaner than average on the two gases the air can check should not be assumed average on the third. The comparison also rests on our own calculation for PFC-318 and on a plant output inferred from the published HFC-23 figures.
 
 ## What this means for the Commission's assessment
 
