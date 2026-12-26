@@ -99,6 +99,18 @@ left("furnaces on 655 kt, units on I and III", furnace(300, 655, 2), furnace(410
 left("furnaces on 655 kt, unit on III only", furnace(300, 655, 1), furnace(410, 655, 1))
 left("furnaces on phase VI only (400 kt), units on III and V", *[x - x * 400 / 1355 * THERMAL - 2 * UNIT for x in (300, 410)])
 left("furnaces on phase VI only, units on I, III and V", *[x - x * 400 / 1355 * THERMAL - 3 * UNIT for x in (300, 410)])
+# The same if DA118 is the district's unit of about 23.4 kt [S] (6.975 Mt CO2e a year at 298), half the appraised size
+D118 = 6975 / 298
+left("2 units, one of them at the district's size", 300 - UNIT - D118, 410 - UNIT - D118)
+left("3 units, one of them at the district's size", 300 - 2 * UNIT - D118, 410 - 2 * UNIT - D118)
+left("furnaces on phase VI only, 2 units, one at the district's size",
+     *[x - x * 400 / 1355 * THERMAL - UNIT - D118 for x in (300, 410)])
+for f in (270, 300):
+    formed = OUT[2025] * f / 1000
+    print(f"2025 share destroyed at {f} kg/t: 2 units {(UNIT + D118) / formed:.0%}, 3 units {(2 * UNIT + D118) / formed:.0%}, "
+          f"2 units and phase VI in furnaces {((UNIT + D118) + formed * 400 / 1355 * THERMAL) / formed:.0%}; "
+          f"1 unit and phase VI {(UNIT + formed * 400 / 1355 * THERMAL) / formed:.0%}, "
+          f"3 units and phase VI {(3 * UNIT + formed * 400 / 1355 * THERMAL) / formed:.0%}")
 
 print("\nFlue flow implied by the permitted tonnes: t / (limit x 8,000 h), Nm3/h")
 for name, t, mg in (("DA015 NOx", 64, 300), ("DA015 SO2", 32, 100), ("DA015 dust", 9.6, 30),
