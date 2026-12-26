@@ -28,6 +28,8 @@ Sources: [secretariat table](https://ozone.unep.org/hfc-23-emissions); [science 
 
 **Russia's two reports disagree.** Its climate inventory gave 1,174 t for 2020 and 1,105 t for 2021 ([2023 panel report](https://ozone.unep.org/system/files/documents/TEAP-MCTOC-response-to-decision%20XXXIV7-report-september2023.pdf)); its ozone reports give zero for 2021–2023. [EIA](https://ozone.unep.org/system/files/documents/EIA%20Briefing%20to%20MOP37%20October%202025.pdf) quotes a later inventory with 760 t for 2021 and 818 t for 2022. Adam et al. had already noted the mismatch. All inventory figures here are second-hand, because unfccc.int served a bot challenge. The cause is unknown.
 
+**One US plant shows what a late fix looks like.** Chemours' Louisville plant reported 141–348 t of HFC-23 a year in 2014–2022 and 31 t in 2023, in EPA's public plant file ([saved extract](hfc23_us_plants.csv), written by `python3 -I pfc318.py us-save`). That was 2–5 Mt CO₂e a year from one plant in a developed country until 2022. We did not look up what changed. Reporting under this programme may end ([PFC-318 note](PFC318.md)).
+
 ## What the standard says
 
 | Clause | Chinese | English |

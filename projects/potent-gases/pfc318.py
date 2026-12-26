@@ -6,7 +6,7 @@
                                             data_subset.csv and data_extended.csv; not stored here)
   python3 -I pfc318.py us <l_o_freq_request_data.xlsx>
                                             US plant reports, from https://www.epa.gov/ghgreporting/data-sets
-  python3 -I pfc318.py us-save <same file>  write pfc318_us_plants.csv from it (file address:
+  python3 -I pfc318.py us-save <same file>  write pfc318_us_plants.csv and hfc23_us_plants.csv from it (file address:
                                             https://www.epa.gov/system/files/other-files/2024-10/l_o_freq_request_data.xlsx)
   python3 -I pfc318.py permits <folder>     word search of saved Chinese permit pages
 """
@@ -185,6 +185,26 @@ def us_save(path):
         for name, g, year, fid, tonnes in out:
             w.writerow([name, *place.get(fid, ("", "")), fid, g, year, tonnes,
                         "US EPA greenhouse gas reporting program, subpart L, l_o_freq_request_data.xlsx (October 2024 file)"])
+    print(f"{len(out)} rows written to {dest}")
+
+    # HCFC-22 plants and HFC-23 destruction (subpart O), facility lines only. Years are as the file gives them.
+    cols = (("C", "reporting_year"), ("D", "facility_name"), ("E", "city"), ("F", "state"), ("A", "epa_facility_id"),
+            ("J", "subpart_o_total_t_co2e"), ("M", "hfc23_emitted_t_equation_o4"), ("N", "hfc23_emitted_t_equation_o5"),
+            ("O", "hfc23_from_equipment_leaks_t"), ("Q", "hfc23_from_process_vents_t"),
+            ("S", "hfc23_from_destruction_device_t"))
+    def tidy(v):
+        try:
+            return f"{float(v):.6g}" if re.fullmatch(r"-?[0-9.]+(E-?[0-9]+)?", v or "") and "." in v or "E" in (v or "") else (v or "")
+        except ValueError:
+            return v or ""
+    out = sorted(([tidy(c.get(k, "")) for k, _ in cols] for c in rows("HCFC-22 Prod. HFC-23 Dest.")
+                  if (c.get("I") or "").startswith("Facility") and c.get("C") != "Year"), key=lambda r: (r[1], r[0]))
+    dest = os.path.join(os.path.dirname(os.path.abspath(__file__)), "hfc23_us_plants.csv")
+    with open(dest, "w", newline="", encoding="utf8") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow([name for _, name in cols] + ["source"])
+        for r in out:
+            w.writerow(r + ["US EPA greenhouse gas reporting program, subpart O, l_o_freq_request_data.xlsx (October 2024 file)"])
     print(f"{len(out)} rows written to {dest}")
 
 
