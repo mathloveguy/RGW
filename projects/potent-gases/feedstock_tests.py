@@ -24,6 +24,30 @@ print(f"   a 0.25% loss on that output is {LOW*top:.1f} kt, or {LOW*top*1.760/56
 print(f"   all eight gases together, if the three plants made ALL national output: 2019 factor {0.20*0.04:.1%} to {0.76*0.04:.1%}; "
       f"2006 factor {2*0.005:.1%} to {6*0.005:.1%}")
 
+print("2b. A floor on tonnes that needs no split between the two HCFCs (ours; the comparisons hold on reading 1 only,")
+print("    and only if the two HCFCs are HCFC-22 and HCFC-142b)")
+allw = (1_174_751, 314_881)                   # t: world HCFC-22, all uses, 2023; HCFC-142b feedstock, 2024
+print(f"   0.25% of all-use world HCFC-22 plus feedstock HCFC-142b: {LOW*sum(allw):,.0f} t, "
+      f"{LOW*(allw[0]*1960+allw[1]*2300)/1e6:.1f} Mt CO2e; reading 1 is {0.54*56.62e6/2300/(LOW*sum(allw)):.1f}x that in tonnes")
+print(f"   if the second HCFC were HCFC-141b (860) and HCFC-22 were at 0.25% of 400 kt: {(0.54*56.62e6-1000*1960)/860/1e3:.0f} kt of HCFC-141b")
+tot = 56.62e6                                 # t CO2e, eight gases, three plants
+world_fs = (990_395, 314_881)                 # t made for feedstock in 2024: HCFC-22, HCFC-142b
+ceiling = 1_174_751 + 314_881                 # t: world HCFC-22, all uses, 2023, plus HCFC-142b feedstock
+SETS = {"AR6": (1960, 2300, 14600), "AR5": (1760, 1980, 12400), "AR4": (1810, 2310, 14800)}   # HCFC-22, -142b, HFC-23
+for name, (g22, g142, g23) in SETS.items():
+    world = LOW * (world_fs[0] * g22 + world_fs[1] * g142)
+    t1 = 0.54 * tot / g142                    # reading 1: 46% is of CO2e; fewest tonnes if all at the higher value
+    m = tot / (0.54 * g22 + 0.46 * g23)       # reading 2: 46% is of tonnes; extreme case, all HFC is HFC-23
+    m142 = tot / (0.54 * g142 + 0.46 * g23)
+    t2, c2 = 0.54 * m142, 0.54 * m * g22
+    print(f"   {name}: reading 1 at least {t1:,.0f} t ({0.54*tot/1e6:.1f} Mt CO2e); reading 2 at least {t2:,.0f} t "
+          f"({c2/1e6:.1f} Mt CO2e if HCFC-22); world feedstock HCFCs at 0.25%: {world/1e6:.1f} Mt CO2e")
+    h20 = 0.54 * tot / 5690                   # reading 1 with 20-year values (AR6: HCFC-22 5,690; HCFC-142b 5,510)
+    print(f"        world feedstock HCFCs at 0.25% in tonnes: {LOW*sum(world_fs):,.0f}; with 20-year values: reading 1 at least {h20:,.0f} t, "
+          f"reading 2 at least {0.54*tot/(0.54*5690+0.46*12400):,.0f} t")
+    print(f"        share of {ceiling/1e6:.2f} Mt made: {t1/ceiling:.2%} and {t2/ceiling:.2%}; of the three largest "
+          f"plants' {top:.0f} kt: {t1/top/1e3:.1%} and {t2/top/1e3:.1%}; too high for 0.25% by {t1/(LOW*top*1e3):.0f}x and {t2/(LOW*top*1e3):.1f}x")
+
 print("3. India, 2016 (Say and others 2019)")
 print(f"   output 55 kt: 3.6% = {HIGH*55:.2f} kt, 0.25% = {LOW*55:.2f} kt; region emits 5.6 (4.3 to 7.1); "
       f"ceiling if all came from plants {5.6/55:.0%} (top of the range {7.1/55:.0%})")
