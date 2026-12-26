@@ -9,7 +9,10 @@
 
 Quantities marked (chart) were read by pixel count from the EU's March 2025
 letter (Figures 1, 3 and 4) and scaled so that the 2023 HCFC-22 bar equals the
-figure printed in its Table 1. Treat them as good to about 1 kt or 1 t.
+figure printed in its Table 1. Treat use as good to about 1 kt. The loss scale
+rests on one bar 40 pixels tall and reads about 4% high for tall bars: a second
+check against the axis gridlines gives 163 t for 2012, not 168. Years 2017 and
+2018 (about 79 and 82 kt of use) were read by the second check and by eye.
 """
 import csv, statistics, sys
 
@@ -47,8 +50,11 @@ def tracer(path):
         print(f"  {gas}: slope of a straight-line fit, {len(sel)} samples: {sxy / sxx * mass[gas] / mass['HFC-161']:.1f} t/yr"
               f" (correlation {sxy / (sxx * syy) ** 0.5:.2f})")
     print("Published, as the campaign group's table gives it: HCFC-22 62 (44-76) t/yr, HFC-23 47 (36-55) t/yr")
-    print("World averages for comparison: PFC-318 about 0.3% of HCFC-22 converted (Muhle and others 2022);")
-    print(f"   HFC-23 14,000 t in 2024, {100 * 14_000 / 990_395:.1f}% of feedstock HCFC-22 alone (less against all HCFC-22)")
+    print("World averages for comparison: PFC-318 0.31% of HCFC-22 made for feedstock (Muhle and others 2022);")
+    print(f"   HFC-23 14,200 t in 2023, {100 * 14_200 / 1_175_000:.1f}% of the 1,175 kt of HCFC-22 reported for all uses"
+          f" (science panel, September 2025); against Dordrecht's 0.19%: {14_200 / 1_175_000 / 0.0019:.1f} times")
+    print("A second check tried seven other methods: HCFC-22 50-64, HFC-23 36-39, PFC-318 2.5-2.9 t/yr (FEEDSTOCK_EU_VERIFY.md).")
+    print("One event with the tracer off (24 June, 40 ppt of PFC-318) is outside this method; see pfc318.py.")
 
 
 if len(sys.argv) == 3 and sys.argv[1] == "tracer":
@@ -56,6 +62,7 @@ if len(sys.argv) == 3 and sys.argv[1] == "tracer":
     sys.exit(0)
 
 P36, PLOW, R03 = 0.036, 0.015, 0.0003  # panel likely, panel low end, EU firms
+P31, P12 = 0.031, 0.012                 # production plus conversion, without 0.5% (0.3-1.2%) for shipping
 
 # EU letter, Table 1: ozone-weighted tonnes, HCFC-22 to TFE, 2023 (ODP 0.055)
 makeup, lost = 3022.437 / 0.055, 0.917 / 0.055
@@ -77,6 +84,8 @@ print("\nDordrecht, HCFC-22, air estimate for the whole site 62 (44-76) t/yr, 20
 prod = 62 / 0.0025
 print(f"  production implied by 62 t and 0.25%: {prod:,.0f} t; by HFC-23, 47 t and 0.19%: {47/0.0019:,.0f} t")
 print(f"  at 0.03%: {prod*R03:.0f} t; 1.5%: {prod*PLOW:.0f} t; 3.6%: {prod*P36:.0f} t")
+print(f"  like for like, an integrated site: 3.1%: {prod*P31:.0f} t; low end 1.2%: {prod*P12:.0f} t;"
+      f" 3.1% / 0.25% = {P31/0.0025:.0f} times")
 print(f"  air / reported: {62/22.11:.1f} (2021), {62/18.66:.1f} (2022); range {44/22.11:.1f}-{76/18.66:.1f}")
 print(f"  HFC-23 air / reported: {47/17.4:.1f} (2021), {47/10.4:.1f} (2022)")
 
@@ -104,7 +113,8 @@ print(f"  EU feedstock use at most {u:.0f} kt (chart); 0.20 kt is at least {0.20
 
 print("\nPFC-318, north-western Europe 2013-17, air: 26 +- 13 t/yr")
 u = sum((204, 219, 216, 214, 224)) / 5 * use_kt
-print(f"  EU HCFC-22 to TFE, mean 2013-17 (chart): {u:.0f} kt; at the world factor 0.3%: {u*3:.0f} t")
+print(f"  EU HCFC-22 to TFE, mean 2013-17 (chart): {u:.0f} kt; at the world factor 0.3%: {u*3:.0f} t;"
+      f" 26 +- 13 t is {13/u/10:.3f}% - {26/u/10:.3f}% - {39/u/10:.3f}% of that use")
 
 print("\nHFC-23, north-western Europe 2023: air 1.3 +- 0.5 or 1.1 +- 0.4, inventories 0.1 Mt CO2e")
 print(f"  in tonnes (GWP 12,400): {1.3e6/12400:.0f}, {1.1e6/12400:.0f}, {0.1e6/12400:.0f}")
