@@ -1,8 +1,8 @@
-# PacifiCorp's draft cost table is three years behind on inflation
+# PacifiCorp's draft cost table appears to run three years behind on inflation
 
 25 December 2026. AI check of public files, without independent expert review. Nothing has been sent.
 
-**PacifiCorp's draft 2027 plan prints the cost of new wind, solar, batteries, gas and nuclear in the dollars of the wrong year. A plant opening in 2030 is priced in 2027 dollars, so the printed costs are about 6% too low. The error appears to stop at the table: wherever we could test the plan's model, it used the right year. We found no sign that it changed the choice of plants.**
+**PacifiCorp's draft 2027 cost table for new wind, solar, batteries, gas and nuclear applies the 2027 inflation factor to plants opening in 2030. If the table is meant to be in each opening year's dollars, as its appendix says, the printed costs are about 6% too low. The lag appears to stop at the table: wherever we could test the plan's model, it used the right year. We found no sign that it changed the choice of plants.**
 
 The question matters before PacifiCorp's [meeting on 6–7 January 2027](https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2027-irp/PacifiCorp_2027_IRP_PIM_11.pdf#page=90) and its final filing on 31 March.
 
