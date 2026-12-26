@@ -11,6 +11,7 @@
 | 2 | Huafon Group, then its buyers, lenders, raters and CDP | To the group first. To the others only after a fair wait |
 | 3 | NRDC and IGSD | After a reply from the authors, or a fair wait |
 | – | Lower-risk pack for groups that advise the ministry (under note 2) | Can go without the brief. It gives Chongqing Huafeng's share and discusses Hualu by name, so read it first |
+| – | Environmental Investigation Agency, permit survey only (under note 2) | Ready to consider now, on the same footing as note 7. The group works on the ozone-treaty route, whose next meeting is in October 2027 |
 | – | Climate Action Reserve | Optional, changes little |
 | – | Chongqing's environment bureau | **Hold** |
 | – | A reporter | **Hold** |
@@ -48,6 +49,14 @@ NRDC and IGSD, who launched an Industrial Nitrous Oxide Challenge to companies a
 (Choose the bracketed wording that is true on the day.)
 
 **A lower-risk version (added 25 December 2026).** Three later pieces are not about one company and can be sent without the brief, but the first estimates Chongqing Huafeng's share of national release and discusses Hualu by name, and the other two mention Chongqing or its plant: the [plant-by-plant national range](../NATIONAL.md), the [comparison with the five-year plan's 30 million tonnes](../TARGETS.md) and the [five points for the chemicals consultation](COMMENT_NATIONAL.md). They suit groups who advise the ministry before a draft appears.
+
+**A further reader for the permit survey (added 26 December 2026).** The Environmental Investigation Agency has twice asked the ozone treaty's parties to study, and then require, abatement of industrial N₂O ([treaty route](../TREATY_ROUTE.md)). Its 2024 briefing says China has "at least 11" adipic acid plants and that abatement there "is thought to have largely ceased". Public permits allow a more exact statement. Like note 7, this note shares only the [permit survey](../PERMITS.md) and estimates no plant's emissions.
+
+> Subject: Public permit records on N₂O treatment at China's adipic acid plants
+>
+> Your briefings ask the parties to the Montreal Protocol to act on industrial N₂O. The 2024 briefing says China has at least 11 adipic acid plants and that abatement there is thought to have largely ceased. Public discharge permits allow a more exact statement. We found 15 sites with 4.1–4.4 million tonnes of capacity. Permits name an N₂O destruction outlet on lines with about a third of that capacity, and quarterly reports show whether each outlet reported any discharge. For another third no treatment is named.
+>
+> The attached survey gives the permit numbers, so each statement can be checked. It was prepared with AI assistance and has had no expert review. It reads public records and measures nothing. Would it be useful before the meeting of October 2027? Do you read any plant differently?
 
 ## 3. To the Climate Action Reserve
 
