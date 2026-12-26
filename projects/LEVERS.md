@@ -26,6 +26,8 @@
 | [Landfill law, EU](methane-repairs/eu-landfill/README.md) | Not sized | The recast changes no gas rule. The openings are the register, inspections and three blank test standards | The scan's premise was wrong and is corrected there | Feedback window not yet open |
 | [Contrail and aviation climate software](contrails/README.md) | Forcing, not tonnes | 19 defects reproduced in four open-source tools. Two reach the EU's monitoring engine | One claim withdrawn, one already reported upstream | Posting the drafts is the owner's decision |
 
+**Three of these rows concern the same few dozen chemical plants.** HFC-23, PFC-318 and the feedstock losses add up to about 335–425 Mt CO₂e a year by our arithmetic, 0.57–0.73% of world emissions, of which about 330 is seen in the air ([table and cautions](potent-gases/README.md#one-industry-three-notes)). Scientists, the treaty's panels and two campaign groups already work on it; what this repository adds is small.
+
 ## Sweeps of comment windows
 
 | Sweep | Result |

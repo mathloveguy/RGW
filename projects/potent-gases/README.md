@@ -1,6 +1,6 @@
 # Potent gases: where a rule text leaves a strong greenhouse gas unpriced or miscounted
 
-25 December 2026. AI checks of public rule texts and data, without independent review. Nothing here has been sent to any ministry, company or researcher. These are readings of rules and published figures. None is a measured emission cut.
+25–26 December 2026. AI checks of public rule texts and data, without independent review. Nothing here has been sent to any ministry, company or researcher. These are readings of rules and published figures. None is a measured emission cut.
 
 **The question for each gas is the same.** Does the rule that is supposed to price or limit the gas actually reward a cut, and is the gas counted the way it is emitted? The model case is [N₂O in Chongqing](../industrial-n2o/CHONGQING.md), where allowances equal emissions. Each first reading below had a second AI check the same day, except where marked. One headline was replaced and one was narrowed.
 
@@ -19,12 +19,37 @@
 
 **Only the HFC-23 gap and the feedstock losses are clearly above 0.1% of world emissions** (about 58 Mt), and others already work on both. The aluminium gap may be half that size. SF₆ is large but has no single rule to fix. The Korean gap is small on a world scale. It matters because the repository's owner can comment on Korean rules directly.
 
+## One industry, three notes
+
+**The HFC-23, PFC-318 and feedstock notes concern the same few dozen chemical plants.** They make HCFC-22 and related gases and turn them into fluoropolymers and other products. Adding up what leaves them (our arithmetic; direct warming over 100 years):
+
+| Gas | Mt CO₂e a year | Basis |
+|---|---:|---|
+| HFC-23, by-product of making HCFC-22 | about 204 | 14,000 ± 1,000 t in 2024, seen in the air. More than three-quarters "cannot be explained by reported emissions and other known sources" ([2026 assessment summary](https://ozone.unep.org/sites/default/files/2026-12/OA2026%20Exec%20Summary_26Oct2026_highres.pdf), p. 14) |
+| PFC-318, by-product of cracking HCFC-22 | about 24 | 2,320 t in 2020, seen in the air; no later figure obtained ([note](PFC318.md)) |
+| Carbon tetrachloride, CFC-113 and five minor CFCs | about 100 | Seen in the air and tied to feedstock chains, though not all to these plants ([note](FEEDSTOCK.md)) |
+| HCFC-22 and HCFC-142b leaks | 7–95 | A factor: the 0.25% measured at one plant, or the treaty panels' 3.6% |
+| **Sum** | **about 335–425** | **0.57–0.73% of world emissions; about 330 of it seen in the air** |
+
+Three cautions:
+
+- **Direct warming only.** On the science panel's net measure carbon tetrachloride adds almost nothing, and ending all feedstock-related emissions prevents about 0.01 °C.
+- **Not one set of plants.** Carbon tetrachloride also comes from chloromethane and chlorine plants, and the minor CFCs' sources are not fully known.
+- **Others already work on each part.** HFC-23 has a treaty duty and a 2026 decision of its own.
+
+What the three notes share:
+
+- **Air measurements found each gap; reports did not.** One plant has been measured with a tracer (Dordrecht, 2022). The treaty has money for at least six new monitoring sites, and the decision on their governance failed in November 2026.
+- **One burner can treat several streams.** At Dordrecht a thermal oxidiser takes "all waste gas streams from the HCFC-22 and monomer plants". Where an HFC-23 burner exists, the question is whether the other vents reach it.
+- **Rules name one gas at a time.** The treaty's duty to destroy a by-product and the EU's sale condition name HFC-23 only. China's detailed measures name carbon tetrachloride and HFC-23.
+
 ## What a later session can do
 
 1. **Aluminium.** When the 2027 allocation plan is put out for comment, ask for a measured option for PFCs. The clause numbers and the arithmetic are ready in the note.
 2. **Coal gas.** Run the [planned comparison](../methane-repairs/coal-watch/) of satellite detections before and after 1 April 2027.
 3. **HFC-23.** Ask whether formula 11 uses a measured or a design destruction rate in practice. The verification guidance due under the standard would show it.
 4. **NF₃.** Read the 2026 company statements when they appear. Check whether the fourth allocation plan treats NF₃ as reported but unallocated.
-5. **Feedstock losses.** Watch for the European Commission's assessment of feedstock uses (due by 31 December 2027) and compare reported with implied losses in the US and EU plant data, which were not opened.
+5. **Feedstock losses.** Watch for the European Commission's assessment of feedstock uses (due by 31 December 2027). The EU's reported losses are now [set beside air tests](FEEDSTOCK_EU.md); the US plant data were opened only for PFC-318.
+6. **PFC-318.** Get the world figure for 2021–2023 from the 2025 data paper, which this session could not reach. If emissions stayed flat while feedstock use rose, capture is spreading.
 
-Scripts: each note names its own (`aluminium_pfc.py`, `coal_gas.py`, `hfc23.py`, `sf6.py`, `korea_nf3.py`, `korea_hfc23.py`, `feedstock.py`). Run them with `python3 -I`.
+Scripts: each note names its own (`aluminium_pfc.py`, `coal_gas.py`, `hfc23.py`, `sf6.py`, `korea_nf3.py`, `korea_hfc23.py`, `feedstock.py`, `feedstock_eu.py`, `pfc318.py`). Run them with `python3 -I`.
