@@ -1,0 +1,3 @@
+per_coil,left_x,right_x,centerline_mm,raw_mm,mark_from_each_finished_tip_mm,remaining_before_trim_mm
+U14,850,3150,94376.9911,94545,30548,105455
+U23,1200,2800,93476.9911,93645,30548,11810

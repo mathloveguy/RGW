@@ -1,0 +1,4 @@
+trial,litres,seconds,fall_mm,extra_loss_mm,bus_Wh
+synthetic_A,12,60,400,80,0.007
+synthetic_B,12,60,400,120,0.005
+synthetic_C,12,60,400,80,0.005

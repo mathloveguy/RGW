@@ -1,0 +1,11 @@
+scope,area_m2,header_rows,face_seals,pieces,raw_m,windows,currency,quote_date,reference,lot_size,tube_grade,material_total,fabrication,delivery,installation,downtime,controls,testing,inspection_pv,replacement_pv,disposal_pv,lost_capacity_pv,net_salvage_pv,horizon_years,discount_rate,total_cost_pv,limits
+Shared four-row,366,4,24,12,368.4,0,,,,,,,,,,,,,,,,,,,,,
+R3-P600,366,3,24,4,376.38,8,,,,,,,,,,,,,,,,,,,,,
+R3-P4,366,3,24,4,376.38,8,,,,,,,,,,,,,,,,,,,,,
+R3-U4,366,3,24,4,373.58,8,,,,,,,,,,,,,,,,,,,,,
+Three P4,366,3,24,12,395.604,0,,,,,,,,,,,,,,,,,,,,,
+Three U4,366,3,24,12,387.204,0,,,,,,,,,,,,,,,,,,,,,
+Three S6,366,3,18,18,550.8,0,,,,,,,,,,,,,,,,,,,,,
+Best existing,366,,,,,,,,,,,,,,,,,,,,,,,,,,
+W4 and W4S bench,,,,,,,,,,,,,,,,,,,,,,,,,,,
+X500 bench,,,,,,,,,,,,,,,,,,,,,,,,,,,

@@ -1,0 +1,17 @@
+bench,name,lph,header,band,reason
+macro,M10400C.txt,10400.0,M10400C,above,header
+macro,M11600B.txt,11600.0,M11600B,above,header
+macro,M12000C.txt,12000.0,M12000C,above,header
+macro,M1200A.txt,1200.0,120 L/h,between,header
+macro,M1200C.txt,1200.0,120 L/h,between,header
+macro,M14800C.txt,14800.0,14800 L/h,above,duplicate
+macro,M15600C.txt,15600.0,M15600C,above,header
+macro,M17600D.txt,17600.0,17600 L//h,above,header
+macro,M18400F.txt,18400.0,184200 L/h,above,header
+macro,M500C.txt,500.0,500 L/h,between,duplicate
+macro,M6000A.txt,6000.0,M6000A,above,header
+macro,M6400C.txt,6400.0,6400 L/h,above,duplicate
+macro,M8800B.txt,8800.0,8800 L/h,above,duplicate
+micro,1975c.txt,1975.0,1975 L/h,high,duplicate
+micro,2075c.txt,2075.0,2075 L/h,high,duplicate
+micro,2375c.txt,2375.0,2375 L/h,high,duplicate

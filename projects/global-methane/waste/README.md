@@ -1,5 +1,18 @@
 # Waste methane recovery without subsidies
 
+[Collector lab kit](Collector-lab.zip) · [R3 drawings](bypass/output/pdf/R3.pdf) · [P4 and F6 drawings](bypass/output/pdf/P4.pdf) · [Commercial comparison](bypass/OFFER.md) · [Bench protocol](bypass/BENCH.md)
+
+**Hardware decision.** Compare a [through tube](bypass/R3.md) with a tee and a straight control on a guarded clean-air bench. A continuous U can discharge into an intermediate collector through four holes and still flow to the next collector when the first is unavailable. On a 366 m² reference layout, the design removes one of four shared collector rows. The same two coils and 24 seals are needed. The saving must pay for eight window stations and the extra handling. Seek independent bays first. On a long strip with shared boundaries, [only one row may be saved in total](bypass/OFFER.md#where-the-row-saving-disappears). No unit has been built, priced by a supplier or tested on waste.
+
+| Technical question | Result and next decision |
+|---|---|
+| Can a blocked row be tolerated? | [R3-P600](bypass/continuous/R3-P600.step) gives a worst peak of 50.56 Pa with one receiver row out under uniform supply. The straight four-row control gives 25.37 Pa at the same axes and 23.53 Pa with even spacing. Loss of the middle row plus two outer cuts raises P600 to 161.57 Pa. Test wet opening and through-flow before long pieces. |
+| Can a smaller assembly win? | [Four flat lanes](bypass/) need four continuous pieces and no end fittings. At fixed positions, nested paths reduce a modeled 151 Pa paired fault to 53 Pa. Separate lane spacing can reverse the result for a 500 mm event. Measure real damage widths. |
+| Can companies earn money through other mechanisms? | Compare [wear shoes](cover/) with a passive shoe, [paste recovery](separation/) with a commercial blade, and [service routing](service/) with the current schedule. Existing services can retain most of the savings. |
+| Does a repair or a cheaper separation step recover extra gas? | The [drawdown comparison](drawdown/) and [pump sensor](delivery/) do not justify a gas credit. [Two-stage pressure recovery](head/) has little cost headroom over a simpler alternative. |
+
+## Existing-asset pilot
+
 [Download the operator kit](Methane-Bid-kit.zip) · [Two-page operator brief](pilot/brief.pdf) · [Offline calculator](pilot/Methane-Bid.html) · [Start a local test](pilot/) · [Measurement protocol](validation/)
 
 **Pilot decision.** Test existing landfill meters before buying equipment. Find drops worth checking on routine visits. Reserve existing gas uses and pay for incremental power only when independently measured whole-site methane falls. No operator has confirmed a bid, a trial or a reduction.
@@ -16,11 +29,13 @@
 
 **The additional 16.27 Mt CH₄/year remains unfilled.** This is the 2050 difference between two waste portfolios against a low-emissions proxy for delivered pledges. It is not a conversion of methane into 10% less warming. At unchanged service, the [noncommercial accounting](residual/) requires another 41.46% of remaining waste methane emissions after the technical tier. Even a high-cost extension adds only 1.855 Mt. Existing municipal solid waste alone contributes 16.14 Mt of residual emissions in this allocation, before access, baseline obligations or losses. A 50% cut across all residual solids would still require nearly the entire projected global wastewater volume at a concentration seen in methane-rich effluents. Retain the target as a stress test. Book zero demonstrated additional tonnes.
 
-The separate [satellite check](plumes/) uses **Data by Carbon Mapper®** for noncommercial mitigation research under [its terms](https://carbonmapper.org/terms). Keep both research folders and their results out of commercial packages. The operator analysis uses a separate US public data calculation.
+The separate [satellite check](plumes/) uses **Data by Carbon Mapper®** for noncommercial mitigation research under [its terms](https://carbonmapper.org/terms). The [domestic access analysis](access/) uses the restricted inventory too. Keep all three research folders and their results out of commercial packages. The operator analysis uses a separate US public data calculation.
 
-**Next independent work.** Repeat the ten-record test at a second facility against existing work orders, measure the available error budget from full-year records, and check for an energy-only marginal price in updated utility filings. For global scale, split residual domestic emissions between treatment facilities and inaccessible diffuse sources before assigning any recovery. Do not extrapolate one site to the world.
+**Next independent work.** Compare W4, W4S and plain stock with air and clean water after drainage. Measure the minimum effective window area, competing axial flow and movement tolerance. Obtain a like-for-like quote including the cheapest conventional control. For the earlier operator study, repeat the ten-record test at a second facility. Global work must resolve access to domestic sources. In one deliberately favorable allocation, the centralized opportunity is only 3.10 Mt/year against the 6.379 Mt still needed after halving all residual solids.
 
-## Reproduce the operator kit
+## Reproduce the kits
+
+Run `python3 bypass/package.py /path/to/new-collector.zip` for the engineering bundle. The [replay instructions](bypass/REPLAY.md) cover the models, drawings and comparisons. No gas revenue or avoided methane is assigned to a successful pressure calculation.
 
 Run `python3 package.py /path/to/new-kit.zip` from here. It uses an explicit list of operator files and excludes site records, outputs from field runs and the two restricted research modules. Each module documents its own data sources and checks.
 

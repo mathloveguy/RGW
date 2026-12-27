@@ -1,0 +1,93 @@
+bench,test,lph,records,expected,high,low,invalid
+micro,held rate,6.25,3,low,0.0,0.996124,0.003876
+micro,held rate,8.25,3,low,0.0,1.0,0.0
+micro,held rate,10.25,3,low,0.003922,0.988189,0.00789
+micro,held rate,12.25,3,low,0.0,0.993109,0.006891
+micro,held rate,14.25,3,low,0.0,0.996078,0.003922
+micro,held rate,16.25,3,low,0.019657,0.972499,0.007844
+micro,held rate,18.25,3,low,0.011494,0.980658,0.007847
+micro,held rate,20.25,3,low,0.0,0.987902,0.012098
+micro,held rate,22.25,3,low,0.111111,0.885057,0.003831
+micro,held rate,24.25,3,low,0.0,0.992016,0.007984
+micro,held rate,25.0,3,low,0.103175,0.884825,0.012
+micro,held rate,75.0,3,low,0.0,0.996032,0.003968
+micro,held rate,125.0,3,low,0.011905,0.976143,0.011953
+micro,held rate,175.0,3,low,0.0,1.0,0.0
+micro,held rate,225.0,3,low,0.004016,0.988,0.007984
+micro,held rate,275.0,3,low,0.0,0.991968,0.008032
+micro,held rate,325.0,3,low,0.031336,0.956849,0.011816
+micro,held rate,375.0,3,low,0.0,0.992062,0.007938
+micro,held rate,1625.0,3,high,0.238358,0.753704,0.007938
+micro,held rate,1675.0,3,high,0.130345,0.865733,0.003922
+micro,held rate,1725.0,3,high,0.0,1.0,0.0
+micro,held rate,1775.0,3,high,0.824727,0.16332,0.011953
+micro,held rate,1825.0,3,high,0.991968,0.004016,0.004016
+micro,held rate,1875.0,3,high,0.991968,0.004016,0.004016
+micro,held rate,1925.0,3,high,0.991968,0.0,0.008032
+micro,held rate,1975.0,2,high,0.993976,0.006024,0.0
+micro,held rate,2025.0,3,high,1.0,0.0,0.0
+micro,held rate,2075.0,2,high,1.0,0.0,0.0
+micro,held rate,2125.0,3,high,0.991919,0.0,0.008081
+micro,held rate,2175.0,3,high,0.992016,0.0,0.007984
+micro,held rate,2225.0,3,high,0.992063,0.0,0.007937
+micro,held rate,2275.0,3,high,0.995984,0.0,0.004016
+micro,held rate,2325.0,3,high,0.996032,0.0,0.003968
+micro,held rate,2375.0,2,high,0.993902,0.0,0.006098
+micro,held rate,2425.0,3,high,0.991968,0.004016,0.004016
+micro,held rate,2475.0,3,high,0.991968,0.0,0.008032
+micro,held rate,2500.0,3,high,1.0,0.0,0.0
+macro,held rate,200.0,3,low,0.011953,0.984079,0.003968
+macro,held rate,260.0,3,low,0.051736,0.944248,0.004016
+macro,held rate,320.0,3,low,0.014433,0.977583,0.007984
+macro,held rate,380.0,3,low,0.048438,0.947546,0.004016
+macro,held rate,1600.0,3,high,1.0,0.0,0.0
+macro,held rate,2000.0,3,high,0.995984,0.0,0.004016
+macro,held rate,2400.0,3,high,0.987902,0.012098,0.0
+macro,held rate,2800.0,3,high,0.984206,0.011777,0.004016
+macro,held rate,3200.0,3,high,0.975804,0.020179,0.004016
+micro,other,6.25,3,low,0.0,0.996124,0.003876
+micro,other,8.25,3,low,0.0,1.0,0.0
+micro,other,10.25,3,low,0.003922,0.988189,0.00789
+micro,other,12.25,3,low,0.0,0.993109,0.006891
+micro,other,14.25,3,low,0.0,0.996078,0.003922
+micro,other,16.25,3,low,0.003968,0.988188,0.007844
+micro,other,18.25,3,low,0.011494,0.980658,0.007847
+micro,other,20.25,3,low,0.0,0.987902,0.012098
+micro,other,22.25,3,low,0.011494,0.984674,0.003831
+micro,other,24.25,3,low,0.0,0.992016,0.007984
+micro,other,25.0,3,low,0.059524,0.928476,0.012
+micro,other,75.0,3,low,0.0,0.996032,0.003968
+micro,other,125.0,3,low,0.0,0.988047,0.011953
+micro,other,175.0,3,low,0.0,1.0,0.0
+micro,other,225.0,3,low,0.0,0.992016,0.007984
+micro,other,275.0,3,low,0.0,0.991968,0.008032
+micro,other,325.0,3,low,0.0078,0.980385,0.011816
+micro,other,375.0,3,low,0.0,0.992062,0.007938
+micro,other,1625.0,3,high,0.0,0.992062,0.007938
+micro,other,1675.0,3,high,0.0,0.996078,0.003922
+micro,other,1725.0,3,high,0.0,1.0,0.0
+micro,other,1775.0,3,high,0.120482,0.867566,0.011953
+micro,other,1825.0,3,high,0.0,0.995984,0.004016
+micro,other,1875.0,3,high,0.0,0.995984,0.004016
+micro,other,1925.0,3,high,0.008032,0.983936,0.008032
+micro,other,1975.0,2,high,0.0,1.0,0.0
+micro,other,2025.0,3,high,0.0,1.0,0.0
+micro,other,2075.0,2,high,0.0,1.0,0.0
+micro,other,2125.0,3,high,0.004016,0.987903,0.008081
+micro,other,2175.0,3,high,0.007984,0.984031,0.007984
+micro,other,2225.0,3,high,0.055842,0.936221,0.007937
+micro,other,2275.0,3,high,0.004016,0.991968,0.004016
+micro,other,2325.0,3,high,0.0,0.996032,0.003968
+micro,other,2375.0,2,high,0.0,0.993902,0.006098
+micro,other,2425.0,3,high,0.0,0.995984,0.004016
+micro,other,2475.0,3,high,0.004016,0.987952,0.008032
+micro,other,2500.0,3,high,0.783133,0.216867,0.0
+macro,other,200.0,3,low,0.512909,0.483123,0.003968
+macro,other,260.0,3,low,0.801843,0.194141,0.004016
+macro,other,320.0,3,low,0.908348,0.083668,0.007984
+macro,other,380.0,3,low,0.963855,0.032129,0.004016
+macro,other,1600.0,3,high,1.0,0.0,0.0
+macro,other,2000.0,3,high,0.995984,0.0,0.004016
+macro,other,2400.0,3,high,1.0,0.0,0.0
+macro,other,2800.0,3,high,0.995984,0.0,0.004016
+macro,other,3200.0,3,high,0.995984,0.0,0.004016

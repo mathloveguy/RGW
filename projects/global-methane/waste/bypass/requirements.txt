@@ -1,0 +1,6 @@
+numpy==2.5.5
+scipy==1.18.1
+scikit-fem==13.0.0
+cadquery==2.6.1
+ezdxf==1.4.5
+reportlab==5.2.0

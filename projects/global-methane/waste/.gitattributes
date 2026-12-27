@@ -1,0 +1,7 @@
+# CAD exports contain generated whitespace and opaque object identifiers.
+bypass/**/*.step binary
+bypass/**/*.dxf binary
+separation/**/*.step binary
+separation/**/*.dxf binary
+bypass/**/*.pdf binary
+separation/**/*.pdf binary

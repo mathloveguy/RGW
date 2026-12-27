@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297" role="img" aria-labelledby="title desc">
+<title id="title">Replaceable skid coupon, revision 1</title>
+<desc id="desc">One to one bench interface for a clean stock abrasion trial. A continuous membrane carries a replaceable rib with a hollow interior. The crown has no holes. Side openings face away from contact.</desc>
+<defs>
+  <pattern id="window" width="1.2" height="20" patternUnits="userSpaceOnUse" y="46">
+    <rect width="1.2" height="8" fill="#027467"/>
+  </pattern>
+  <pattern id="hatched" width="3" height="3" patternUnits="userSpaceOnUse">
+    <path d="M0 3L3 0" stroke="#87acaa" stroke-width=".4"/>
+  </pattern>
+  <style>
+    text{font-family:Helvetica,Arial,sans-serif;fill:#152d38;font-size:3.4px}
+    .h{font-weight:bold;font-size:5px}.sub{font-weight:bold;fill:#006457;font-size:3.4px}
+    .guide{fill:none;stroke:#71808c;stroke-width:.2;stroke-dasharray:1.2 1.2}
+    .line{fill:none;stroke:#203841;stroke-width:.35}
+    .dim{fill:none;stroke:#027467;stroke-width:.25}
+  </style>
+</defs>
+<rect width="210" height="297" fill="#fff"/>
+<text x="12" y="13" class="h" style="font-size:6px">Replaceable skid coupon</text>
+<text x="198" y="13" class="sub" text-anchor="end">COVER STUDY  /  01</text>
+<text x="12" y="21">Clean air and water only. Print on A4 at 100%. All dimensions in millimetres.</text>
+<path d="M12 26H198" class="line"/>
+<text x="12" y="33" class="sub">CONTACT FACE     1 : 1</text>
+<rect x="12" y="38" width="84" height="220" fill="#eff3f5" stroke="#192b33" stroke-width=".35"/>
+<rect x="38.2" y="38" width="31.6" height="220" fill="url(#hatched)" stroke="#18333c" stroke-width=".3"/>
+<rect x="44.2" y="38" width="19.6" height="220" fill="#bce5df" stroke="#006457" stroke-width=".35"/>
+<rect x="44.2" y="38" width="1.2" height="220" fill="url(#window)"/>
+<rect x="62.6" y="38" width="1.2" height="220" fill="url(#window)"/>
+<path d="M54 38V258" class="guide"/>
+<text transform="translate(30 148) rotate(-90)" text-anchor="middle">CONTINUOUS SHEET  ·  NO CUTS</text>
+<text transform="translate(59 148) rotate(-90)" text-anchor="middle">UNBROKEN CROWN  ·  19.6 WIDE</text>
+<text transform="translate(84 148) rotate(-90)" text-anchor="middle">220 TOTAL LENGTH  ·  TEST TRAVEL</text>
+<path d="M12 261V267M96 261V267M12 264H49M59 264H96" class="dim"/>
+<text x="54" y="265.3" text-anchor="middle">84</text>
+<text class="sub" x="106" y="33">SECTION THROUGH LAND     3 : 1</text>
+<path d="M105 60H199" stroke="#203841" stroke-width="1.2"/>
+<path d="M104.6 59.4H125V47.4H179V59.4H199.4V57H181.4V45H122.6V57H104.6Z" fill="#bce5df" stroke="#006457" stroke-width=".25"/>
+<path d="M125 52.5H145M159 52.5H179M125 50V55M179 50V55" class="dim"/>
+<text x="152" y="54" text-anchor="middle">18</text>
+<path d="M121 45H111M115 45V57" class="dim"/>
+<text x="111" y="52" text-anchor="end">4</text>
+<text x="152" y="41" text-anchor="middle">0.8 wall and crown</text>
+<text x="152" y="66" text-anchor="middle">6 flange each side · 31.6 total</text>
+<text class="sub" x="106" y="79">SIDE VIEW     3 : 1</text>
+<rect x="106" y="85" width="90" height="14.4" fill="#bce5df" stroke="#006457" stroke-width=".25"/>
+<rect x="112" y="90.4" width="24" height="6" rx="3" fill="white" stroke="#006457" stroke-width=".25"/>
+<rect x="172" y="90.4" width="24" height="6" rx="3" fill="white" stroke="#006457" stroke-width=".25"/>
+<text x="106" y="106">8 × 2 rounded side windows, 20 pitch.</text>
+<text x="106" y="112">First centre at 12 from leading end.</text>
+<text x="106" y="118">Plan ticks mark hidden side openings.</text>
+<text x="106" y="132" class="sub">MECHANICAL INTERFACE</text>
+<text x="106" y="140">Capture both flanges under flat textile</text>
+<text x="106" y="146">loops on an intact sheet. Keep the rib</text>
+<text x="106" y="152">free to slide as the sheet bends.</text>
+<text x="106" y="160">The crown is the sacrificial wear face.</text>
+<text x="106" y="166">Inspect the flange, sheet and channel</text>
+<text x="106" y="172">after each cycle block.</text>
+<text x="106" y="186" class="sub">MATCHED CONTROLS</text>
+<text x="106" y="194">A  ·  Ordinary flat membrane</text>
+<text x="106" y="201">B  ·  Same shoe without openings</text>
+<text x="106" y="208">C  ·  Shoe with side windows</text>
+<text x="106" y="222" class="sub">BOUNDS</text>
+<text x="106" y="230">Clip, fabric and manifold interfaces</text>
+<text x="106" y="236">require independent qualification.</text>
+<text x="106" y="242">No field attachment, gas service, wind</text>
+<text x="106" y="248">rating or sanitation approval.</text>
+<path d="M12 275H198" class="line"/>
+<path d="M12 281V287M62 281V287M12 284H62" class="dim"/>
+<text x="70" y="285">Verify this bar measures 50 mm before laying out the coupon.</text>
+</svg>

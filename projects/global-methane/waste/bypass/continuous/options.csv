@@ -1,0 +1,3 @@
+code,area_fraction,centroid_z_mm,Ix_fraction,Iz_fraction,min_section_modulus_fraction,land_mm,clear_mm,gross_mm2,max_shift_in_30548
+W4,0.82116664,0.0,0.65710467,0.99095961,0.65710467,9.0,14.5,113.09733553,0.00047466
+W4S,0.91058332,-1.04870102,0.81185983,0.9954798,0.74901998,2.0,10.0,113.09733553,0.00032735
