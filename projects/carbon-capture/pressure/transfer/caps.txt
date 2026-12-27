@@ -1,0 +1,42 @@
+cold-heel charge 1 hot pressure 38.54998532042059 excess after 66 bar -1.9780904775087973
+paired isothermal contact 1 16.886370158784246 1.527620822302159
+cold-heel charge 2 hot pressure 58.820831704374605 excess after 66 bar -0.5340559823597819
+paired isothermal contact 2 25.409355499936815 2.4152876068254345
+cold-heel charge 3 hot pressure 70.66611496944961 excess after 66 bar 0.3536108021634936
+max V (L/kg) to spend 2.42 on pressure lift 1.1692574371305013
+max V (L/kg) to spend 3.0 on pressure lift 1.4494926906576464
+max V (L/kg) to spend 0.5800000000000001 on pressure lift 0.280235253527145
+max V (L/kg) to spend 0.013445030413985823 on pressure lift 0.0064961577702473995
+low gas ideal, unpurged inert min avg max, max inert 0.0832097523915036 0.05806074802438618 0.06782721538551137 0.08118986595237129 0.0007246956684724639
+mixed void replacements min avg max 4.3834933220365 4.5334715218047705 4.718793915715539
+extra CO2 after spending 1 plug, % sales 12.177513392014195
+max mixed fraction after plug 0.008709263609663875
+isolated isothermal evacuation lower stress 0.010684437866916571 0.19992409088623134 0.5226355956327358 0.03613812738146105
+14 dT over, early release, pressure 1.147 0.032 65.1081
+27 dT over, early release, pressure 1.008 0.02766 65.0762
+39 dT over, early release, pressure 0.855 0.02303 65.0433
+49 dT over, early release, pressure 0.703 0.0186 65.0128
+58 dT over, early release, pressure 0.541 0.01402 64.9826
+66 dT over, early release, pressure 0.369 0.00933 64.9533
+73 dT over, early release, pressure 0.186 0.00458 64.9255
+79 dT over, early release, pressure -0.006 0.0 64.9008
+84 dT over, early release, pressure -0.205 0.0 64.9008
+88 dT over, early release, pressure -0.404 0.0 64.9008
+92 dT over, early release, pressure -0.667 0.0 64.9008
+95 dT over, early release, pressure -0.947 0.0 64.9008
+14 dT over, early release, pressure 1.554 0.04331 65.1222
+27 dT over, early release, pressure 1.42 0.03895 65.09
+39 dT over, early release, pressure 1.274 0.03431 65.0568
+49 dT over, early release, pressure 1.13 0.02986 65.0261
+58 dT over, early release, pressure 0.976 0.02526 64.9956
+66 dT over, early release, pressure 0.813 0.02055 64.966
+73 dT over, early release, pressure 0.64 0.01578 64.9378
+79 dT over, early release, pressure 0.46 0.01102 64.912
+84 dT over, early release, pressure 0.275 0.00639 64.8894
+88 dT over, early release, pressure 0.091 0.00204 64.8711
+92 dT over, early release, pressure -0.15 0.0 64.8669
+95 dT over, early release, pressure -0.404 0.0 64.8729
+periodic departure if pressure contacts alone continue the LDF proxy 0.2129455162589256 0.1195481215527769 vs D 0.0
+periodic departure if pressure contacts alone continue the LDF proxy 0.1358347899514304 0.0761032642086139 vs D 0.010307856650722464
+periodic departure if pressure contacts alone continue the LDF proxy 0.145699997791677 0.08214588749054824 vs D 0.004481676804661941
+periodic departure if pressure contacts alone continue the LDF proxy 0.11306958513346398 0.06360086727998812 vs D 0.013445030413985823

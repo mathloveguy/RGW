@@ -1,0 +1,7 @@
+tau,water_in,H,ppm,pre,R_ext,cells,status,outer,bed_capture,net_capture,co2,co2_per_kg,z,tail_ppm,minimum_pc,feed_area,product_area,water_error,carbon_error,cycles
+15.0,0.013,60.0,350,20.0,0.0,48,sweep_wet,1,,,,,,,,,,,,
+15.0,0.013,60.0,425,20.0,100.0,48,no_cut,2,,,,,,,,,,,,
+15.0,0.013,47.0,425,20.0,0.0,48,unresolved,1,,,,,,,,,,,,
+20.0,0.013,60.0,350,20.0,0.0,48,sweep_wet,1,,,,,,,,,,,,
+20.0,0.013,60.0,425,20.0,100.0,48,no_cut,2,,,,,,,,,,,,
+20.0,0.013,47.0,425,20.0,0.0,48,unresolved,1,,,,,,,,,,,,

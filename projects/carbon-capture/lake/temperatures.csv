@@ -1,0 +1,16 @@
+station,year,unit,window,possible,observed,peak_C,gt12.6,gt15.6,gt19,gt22,gt25
+Buffalo,2022,days,year,365,365,25.0,175,138,99,75,0
+Buffalo,2023,days,year,365,365,23.333,161,128,98,55,0
+Buffalo,2024,days,year,366,366,25.556,178,157,114,72,2
+45162,2022,hours,Jun-Sep,2928,2928,22.1,2545,2254,1534,4,0
+45162,2022,hours,Jun-Sep_fixed_weekly,1628,1628,22.1,1626,1537,863,3,0
+lpnm4,2022,hours,Jun-Sep,2928,2924,18.8,2686,822,0,0,0
+lpnm4,2022,hours,Jun-Sep_fixed_weekly,1628,1624,18.8,1624,547,0,0,0
+45162,2023,hours,Jun-Sep,2928,2926,22.5,2924,2533,1160,9,0
+45162,2023,hours,Jun-Sep_fixed_weekly,1628,1626,22.5,1624,1619,579,9,0
+lpnm4,2023,hours,Jun-Sep,2928,2924,21.0,2342,1989,26,0,0
+lpnm4,2023,hours,Jun-Sep_fixed_weekly,1628,1628,21.0,1628,1279,21,0,0
+45162,2024,hours,Jun-Sep,2928,2910,24.9,2772,2461,1570,278,0
+45162,2024,hours,Jun-Sep_fixed_weekly,1604,1586,23.3,1586,1586,897,82,0
+lpnm4,2024,hours,Jun-Sep,2928,2908,20.5,2908,2287,43,0,0
+lpnm4,2024,hours,Jun-Sep_fixed_weekly,1604,1598,19.1,1598,1554,1,0,0

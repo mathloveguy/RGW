@@ -12,6 +12,7 @@ RGW runs across two open tracks: **Deployment** (analyzing real-world energy, in
 
 | Project | Track | Status | Focus |
 |---|---|---|---|
+| [Carbon capture](projects/carbon-capture/) | Research | **Active** | Testing whether cement exhaust and direct air capture can each reach one twentieth of reference cost at equal performance. |
 | [Power plans](projects/power-plans/) | Deployment | **Active** | Auditing public utility resource plans to test portfolio labels and surface lower-emission alternatives. |
 | [Grid envelopes](projects/grid-envelopes/) | Research | **Active** | Proving and checking when separate solar export/import limits miss mixed-sign voltage-imbalance violations. |
 | [Industrial heat](projects/industrial-heat/) | Deployment | **Active** | Testing when cost-optimal thermal storage increases emissions under gas backup and grid import limits. |

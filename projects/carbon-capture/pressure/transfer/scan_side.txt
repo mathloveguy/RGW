@@ -1,0 +1,16 @@
+seconds, cheapest unconstrained, range counts 0.0 5.7096217 193.0 200.0
+smallest passing max, price, previous price 84 5.7752978 inf
+mean f, count, seconds, engagements per 10 years 0.0047989 84.0 1154.2398272 39016276.914253
+return bps by cut 49 48 48 47 48 47 47 48 48 48 49 50
+count by cut 84 84 84 84 84 84 84 84 84 84 84 84
+seconds, cheapest unconstrained, range counts 0.5 5.7613531 142.0 161.0
+smallest passing max, price, previous price 84 5.799981 inf
+mean f, count, seconds, engagements per 10 years 0.0047989 84.0 1238.2398272 36369404.4159857
+return bps by cut 49 48 48 47 48 47 47 48 48 48 49 50
+count by cut 84 84 84 84 84 84 84 84 84 84 84 84
+seconds, cheapest unconstrained, range counts 1.0 5.8005375 117.0 134.0
+smallest passing max, price, previous price 84 5.8246643 inf
+mean f, count, seconds, engagements per 10 years 0.0047989 84.0 1322.2398272 34058849.2477533
+return bps by cut 49 48 48 47 48 47 47 48 48 48 49 50
+count by cut 84 84 84 84 84 84 84 84 84 84 84 84
+seconds, cheapest unconstrained, range counts 3.0 5.9201047 89.0 101.0

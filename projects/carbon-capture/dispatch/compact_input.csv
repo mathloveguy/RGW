@@ -1,0 +1,2 @@
+case,evaluation,beds,cold_slots,hot_slots,period,adsorb,rise,gamma,beta,bias,slope,drive,throttle,diameter,void,ppm,margin,bore_L_kg,bore_um,length_um,link_velocity,zones
+shift,3488,13,6,3,2781.975579708,26.5432738938,3.2149116763,73.4981789907,-0.1612738467,0.0164656454,-0.0540694705,0.8944701108,0.8,457.5843932279,0.1007927584,130,0.0203210191,0.025519022,4.2263284817,679.3089155913,2.182508349,2

@@ -1,0 +1,51 @@
+gas enthalpy difference, effective Cp equalizing reaction heat, maximum Cp before cold pinch 3.0637825861742165 0.027601644920488437 0.0323951776859504
+effective increment kJ/mol/K 0.0
+fraction 0.0 head 0.001 bias 0.5 min 234 max 245 av 237.55 onset 0.5
+ua_rec, UA, sec, base, remaining per connection, cost at .5s and 3s 25.673638 30169.091476 1134.701362 5.738902 0.724168 5.808705 6.157719
+effective increment kJ/mol/K 0.0
+fraction 0.001 head 0.001 bias 0.5 min 156 max 162 av 157.92 onset 0.5
+ua_rec, UA, sec, base, remaining per connection, cost at .5s and 3s 26.526278 30474.25154 1149.21021 5.754629 0.919885 5.801032 6.033048
+effective increment kJ/mol/K 0.0
+fraction 0.0023 head 0.001 bias 0.5 min 122 max 126 av 123.08 onset 0.5
+ua_rec, UA, sec, base, remaining per connection, cost at .5s and 3s 27.719499 30898.936465 1169.279008 5.776479 0.878134 5.812647 5.993487
+effective increment kJ/mol/K 0.0
+fraction 0.003 head 0.001 bias 0.5 min 111 max 115 av 111.86 onset 0.5
+ua_rec, UA, sec, base, remaining per connection, cost at .5s and 3s 28.405838 31142.090978 1180.708469 5.788972 0.776194 5.821843 5.986196
+effective increment kJ/mol/K 0.0
+fraction 0.004 head 0.001 bias 0.5 min 102 max 104 av 102.2 onset 0.5
+ua_rec, UA, sec, base, remaining per connection, cost at .5s and 3s 29.445494 31509.01629 1197.876137 5.8078 0.536107 5.837831 5.987988
+effective increment kJ/mol/K 0.001
+fraction 0.0 head 0.001 bias 0.5 min 238 max 248 av 241.27 onset 0.5
+ua_rec, UA, sec, base, remaining per connection, cost at .5s and 3s 26.158246 30344.75886 1141.283596 5.747435 0.652805 5.818333 6.172822
+effective increment kJ/mol/K 0.001
+fraction 0.001 head 0.001 bias 0.5 min 158 max 163 av 159.17 onset 0.5
+ua_rec, UA, sec, base, remaining per connection, cost at .5s and 3s 27.041703 30660.091234 1156.219155 5.763669 0.815998 5.810441 6.044297
+effective increment kJ/mol/K 0.002
+fraction 0.0 head 0.001 bias 0.5 min 242 max 251 av 244.85 onset 0.5
+ua_rec, UA, sec, base, remaining per connection, cost at .5s and 3s 26.663742 30527.248004 1148.154119 5.756309 0.581594 5.828259 6.188006
+effective increment kJ/mol/K 0.002
+fraction 0.001 head 0.001 bias 0.5 min 159 max 164 av 160.48 onset 0.5
+ua_rec, UA, sec, base, remaining per connection, cost at .5s and 3s 27.580125 30853.452113 1163.545722 5.773086 0.709468 5.820244 6.056033
+effective increment kJ/mol/K 0.005
+fraction 0.0 head 0.001 bias 0.5 min 254 max 260 av 256.21 onset 0.5
+ua_rec, UA, sec, base, remaining per connection, cost at .5s and 3s 28.322172 31121.14413 1170.726268 5.785252 0.363597 5.860539 6.236973
+effective increment kJ/mol/K 0.005
+fraction 0.001 head 0.001 bias 0.5 min 163 max 167 av 164.44 onset 0.5
+ua_rec, UA, sec, base, remaining per connection, cost at .5s and 3s 29.352363 31484.950763 1187.695087 5.803904 0.373498 5.852225 6.09383
+effective increment kJ/mol/K 0.01
+fraction 0.0 head 0.001 bias 0.5 min 278 max 279 av 278.15 onset 0.5
+ua_rec, UA, sec, base, remaining per connection, cost at .5s and 3s 31.692665 32309.902584 1216.734803 5.843427 -0.020964 5.92516 6.333825
+effective increment kJ/mol/K 0.01
+fraction 0.001 head 0.001 bias 0.5 min 171 max 173 av 171.26 onset 0.5
+ua_rec, UA, sec, base, remaining per connection, cost at .5s and 3s 32.983444 32759.941663 1237.319397 5.866381 -0.262109 5.916707 6.168333
+effective increment kJ/mol/K 0.02
+fraction 0.0 head 0.001 bias 0.5 min 321 max 348 av 339.35 onset 0.5
+ua_rec, UA, sec, base, remaining per connection, cost at .5s and 3s 42.734275 36107.225698 1368.427161 6.030648 -0.955949 6.130364 6.628947
+effective increment kJ/mol/K 0.02
+fraction 0.001 head 0.001 bias 0.5 min 184 max 188 av 186.69 onset 0.5
+ua_rec, UA, sec, base, remaining per connection, cost at .5s and 3s 45.21914 36954.040455 1405.62558 6.073389 -2.12714 6.128249 6.402548
+effective increment kJ/mol/K 0.027601644920488437
+fraction 0.0 head 0.001 bias 0.5 min 367 max 442 av 416.05 onset 0.5
+ua_rec, UA, sec, base, remaining per connection, cost at .5s and 3s 63.712428 43181.548097 1659.052194 6.381794 -2.215816 6.50405 7.115331
+effective increment kJ/mol/K 0.027601644920488437
+blocked stalled pressure transfer

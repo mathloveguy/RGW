@@ -1,0 +1,25 @@
+Required margin 0.0 K
+seconds, cheapest unconstrained, range counts 0.5 5.7613531 142.0 161.0
+smallest passing max, price, previous price 98 5.7791661 inf
+mean f, count, seconds, engagements per 10 years 0.0031053 97.8736842 1228.9824559 42695075.51918
+return bps by cut 30 30 31 31 31 31 31 32 32 32 33 34
+count by cut 98 98 97 98 98 98 98 98 98 98 98 98
+seconds, cheapest unconstrained, range counts 1.0 5.8005375 117.0 134.0
+smallest passing max, price, previous price 98 5.807926 inf
+mean f, count, seconds, engagements per 10 years 0.0031053 97.8736842 1326.8561401 39545682.0374622
+return bps by cut 30 30 31 31 31 31 31 32 32 32 33 34
+count by cut 98 98 97 98 98 98 98 98 98 98 98 98
+seconds, cheapest unconstrained, range counts 3.0 5.9206918 89.0 101.0
+Required margin 0.25 K
+seconds, cheapest unconstrained, range counts 0.5 5.7613531 142.0 161.0
+smallest passing max, price, previous price 124 5.764696 inf
+mean f, count, seconds, engagements per 10 years 0.0014916 123.3052632 1233.9125257 53573792.0874507
+return bps by cut 14 14 15 15 15 15 15 15 16 16 16 17
+count by cut 124 124 122 123 123 123 124 124 123 123 124 122
+seconds, cheapest unconstrained, range counts 1.0 5.8006555 120.0 134.0
+smallest passing max, price, previous price 124 5.8008366 inf
+mean f, count, seconds, engagements per 10 years 0.0015284 122.4631579 1355.9110593 48419636.0405106
+return bps by cut 14 15 16 16 15 15 15 15 16 16 16 17
+count by cut 124 122 120 120 123 123 124 124 123 123 124 122
+seconds, cheapest unconstrained, range counts 3.0 5.9266008 89.0 124.0
+No feasible set at margin 0.5

@@ -1,0 +1,48 @@
+# Carbon capture at one twentieth of the cost
+
+**Research · 28 December 2026** · [Project register](../GLOBAL.md) · [Operating cost and geometry](dispatch/) · [Cement](CEMENT.md) · [Material test](MATERIALS.md) · [Wet high-pressure capture](humid/README.md) · [66 bar and service life](pressure/README.md) · [Direct air capture](AIR.md)
+
+**The one-twentieth goal remains unverified.** For the same original kiln service, the working target is **$5.84 per tonne**. A [12-zone model](dispatch/LATTICE.md) gives **$5.38/t** at 95.03% net recovery under favorable conditions. It assumes a high-capacity material, isolated gas contacts and the coolest 7,446 hours. The [gas distribution test](dispatch/DISTRIBUTOR.md) and [calendar analysis](dispatch/STOPS.md) prevent pricing it as a working plant. An expanded layout costs $5.88/t even before resolving lateral pressure loss. A [three-contact design with end plates](dispatch/COMPACT.md) costs $6.43/t. Even a [reversible heat pump](dispatch/RESIDUAL.md) delivering at 145 °C gives $6.03/t on that design before pump capital. Redesigning the 12-zone process for three longer stoppages gives $6.71/t and still leaves equipment unpriced.
+
+Capture is in use. The [IEA's 2026 assessment](https://www.iea.org/reports/financing-ccus-at-scale/executive-summary) counts more than 70 large operating facilities and describes the role of financing, infrastructure and revenue support. [Brevik](https://www.heidelbergmaterials.com/en/investor-relations/faq) is an operating cement example. These facts establish neither unsubsidized profitability nor an industry-wide price.
+
+## What counts as success
+
+Compare levelized cost before subsidies, carbon credits or product revenue on the same feed, annual throughput, recovery, delivered pressure, purity, availability, life, prices and financing. Include capital, energy, pretreatment, drying, compression, labor, maintenance, replacement, waste and any lost output. Charge for displaced uses of heat or power. Hold cement quality and output fixed. Check direct and lifecycle emissions separately. These targets end at the capture plant gate. Transport, permanent storage and monitoring would need a separate matched comparison. A captured tonne does not establish a net tonne removed or avoided.
+
+| Service | Published model | One twentieth | Result |
+|---|---:|---:|---|
+| Cement, per gross tonne captured including boiler CO₂ | $98.80 | $4.94 | Existing compression group costs $7.30 before electricity and about $12.46 with it. |
+| Cement, per tonne of original kiln CO₂ captured, same heat opportunity | $116.80 | **$5.84** | [Including heat exchange and media](humid/COST.md), the 9 bar hypothesis costs $7.82 dry. The least expensive wet steady case for this solid costs $13.28. The [nine-bed design](pressure/PULSE.md) and later [annual cases](dispatch/) depend on unverified materials and equipment. |
+| Atmospheric CO₂, 15 MPa, electricity at $30/MWh | $113 | $5.65 | [Passive contact and extraction](passive/) already require $5.89/t at the favorable published electricity endpoints. A reported 2 V cell implies at least $36.54/t at one CO₂ per electron. |
+
+The two cement rows use [NETL's CM95-B and heat-integrated CM95-B6](CEMENT.md#same-kiln-two-denominators) in November 2022 dollars. The second is the decision rule for a boiler-free retrofit. The air row uses a [separate 2018 model](AIR.md). None is a current vendor quote. Reducing recovery, venting the boiler, changing feed concentration or delivering uncompressed gas cannot earn a pass.
+
+A [different NETL membrane comparison, slides 4 and 7](https://www.netl.doe.gov/projects/files/TheImpactofCementPlantAirIngressonMembraneBasedCO2CaptureRetrofitCost_071624.pdf#page=4) also targets 95% net capture. Its 25 mol% feed without false air and 8.35 mol% high-ingress scenario have very different flows and costs in December 2022 dollars. Using an expensive diluted-feed comparator for a concentrated-feed design would inflate the apparent saving. Retain the November 2022 benchmark and report uncertainty about current plant prices.
+
+## What changed the decision
+
+* [The new cost and operating study](dispatch/) compares the original nine-bed proposal to continuous and staged gas passages. With unbroken flow the [dispersion calculation](dispatch/BACKFLOW.md) gives roughly 57% removal on the gas entering the most favorable high-capacity bed. With isolated contacts the cost calculation leaves just a few nanometres for full-face gas spaces. [Larger bores and a product rinse](dispatch/FACES.md) need a different distributor.
+* [Checking the material per litre](dispatch/PACKING.md) against a published crystal-density estimate gives about 3.73 mol/kg in the favorable envelope. Buying additional mass in the same model raises the price to $5.41/t. This pure-gas estimate cannot establish 66 bar wet release.
+* [Mobile gas](mobile/) rules out using the published CALF-20 packing as a substitute for the target laminate. Even granting complete release, about 0.60 mol/kg remains available after filling external space at 66 bar. The new designs need over 2 mol/kg net. No high-pressure experiment is implied.
+* [The operating model](dispatch/) charges installed bed conductance, rebalances the dryer, and includes peak compression and refrigeration. [Outage timing](weather/CALENDAR.md), [chilled-water storage](dispatch/STORAGE.md) and [lake intake evidence](lake/) make a year-round low-cost cooling claim difficult. [Impurity mixing](dispatch/DELAY.md) and [source competition](dispatch/HEAT.md) cost additional headroom.
+* [Diverting calcination gas](calciner/) can displace purchased heat in a separate model. A $5.645/t subtotal at 20 bar leaves only $1.56 million installed for the calciner and other missing equipment. [Staged release from air](passive/) saves energy in another model. Neither result is a plant price.
+
+## Next test
+
+1. Test whether a [three-contact network including the outer headers](dispatch/COMPACT.md) can fit the volume and pressure budgets with cheaper thermal hardware. At unchanged media price the [ceiling](dispatch/targets.csv) is $54 per kW/K with end plates and the most favorable calendar. On the same formed material measure axial dispersion, uptake versus thickness, heat transfer, pressure loss and unbound gas. Compare against the [necessary thresholds](dispatch/AXIAL.md). For the lower-pressure route the [humid equilibrium measurements](humid/DATA.md) remain relevant.
+2. For a passing geometry, require simultaneous wet 66 bar withdrawal at 145 °C, continuous product purity and a measured heat transfer path. Establish pressure cycling and media retention before projecting ten-year operation. Obtain fabrication and replacement costs for the complete assembly.
+3. Match the host heat uses to the same-site kiln calendar and summer cooling conditions. Reject calculations that double count heat, skip emissions while cold equipment is unavailable or rely on a new tower being free. For air, measure downstream energy and product alongside seasonal contactor yield.
+
+## Reproduce
+
+Use the [dispatch reproduction guide](dispatch/REPRODUCE.md) for the current results, inputs and short checks. The earlier screens below can be run from this folder with Python 3.10 or newer.
+
+```sh
+python3 screen.py
+python3 materials.py
+python3 -B humid/model/audit.py
+python3 -B pressure/model/check.py
+```
+
+The first command rebuilds [energy.csv](energy.csv) and [exchanger.csv](exchanger.csv) from [figure readings](release.csv) and [compression work](work.csv). The second prints the heat, material and air checks. The third checks the [humid cycle and cost calculations](humid/REPRODUCE.md). The fourth verifies the [pressure, timing and lifetime study](pressure/REPRODUCE.md). All four use only the standard library. To verify the property table in a separate environment, install `CoolProp==7.2.0` and run `python3 properties.py`. Inputs, equations and source locations are in the linked notes. AI calculations and separate AI checks only. No independent domain review, procurement, implementation or measured climate effect.
