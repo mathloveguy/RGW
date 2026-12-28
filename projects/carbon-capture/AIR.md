@@ -1,5 +1,19 @@
 # Direct air capture
 
+[Current study](sky/README.md) · [Decision brief](sky/output/pdf/Air-capture.pdf) · [Reprice the scenarios](sky/output/air-cost.html) · [Request a measurement](sky/proposal/REQUEST.md)
+
+The new one-percent investigation uses only ordinary air. At 420 ppm and 74.5% recovery the [reversible electric reference](sky/physics/README.md) for pure dry gas through 15 MPa already costs $5.76/t at $30/MWh. At $4/MWh and a favorable heater price, the [temperature-resolved test](sky/pinch/README.md) on a stressed 400 ppm case still exceeds $5/t for a 6 K minimum passive temperature gap within the compressor grid. Other duties, sources or price terms require a fresh calculation. The immediate experiment is the [paired carbon and water measurement](sky/assay/README.md).
+
+## Evidence for the next decision
+
+- Use the [laboratory bid form](sky/proposal/quote.csv) and [joint material response](sky/assay/README.md) to screen available specimens before buying a module.
+- Apply the [measured heat screen](sky/pinch/MATCH.md) to signed thermal measurements. Record losses and equipment costs separately.
+- Apply [the matched cost test](sky/benchmark/COST.md) to full delivered tonnes. Include all omitted charges, measured uptime and uncertainty before reporting a percentage.
+
+[Download the complete ordinary-air package](sky/output/Air-capture-research.zip). The calculator, PDF, analysis code and blank forms work from an extracted directory. Consult the data and dependency notes before reproducing the external fits.
+
+## Earlier five-percent comparison
+
 [Project](README.md) · [Reproduce](materials.py)
 
 A point source cannot supply the service of removing dispersed atmospheric CO₂. Use a separate cost and mass balance for air. Exclude process fuel CO₂ from the denominator even if it too must be compressed.
@@ -25,7 +39,7 @@ As a cross-check, even relaxing purity to 95 mol%, reversible dry ideal-gas sepa
 
 The [passive contactor check](passive/) combines an outdoor trial with separate electricity and pressure calculations. Even the favorable published electricity endpoints for conveying and release to 15 MPa cost about $5.89/t at $30/MWh, above the $5.65 target. Early withdrawal at higher pressure reduces vapor losses in a separate model. A pond loading rate alone cannot establish net delivery.
 
-## Next test
+## Earlier passive-contactor test
 
 Measure the joint wind, exposure time, mass-transfer rate and downstream withdrawal on a single installation. Close the solution mass balance and reprice the extraction energy at measured conversion.
 

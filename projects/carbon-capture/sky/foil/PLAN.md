@@ -1,0 +1,13 @@
+# A thinner heat spreader for ordinary air
+
+[The assembled calculation](../assembled/PLAN.md) allows only $0.140 and $0.033 per m² of two-sided heat-transfer surface for extra installed hardware at the most demanding $5/t comparison with $4/MWh and a $1/t reserve. A 100 µm aluminum plate already needs around $0.356/m² in primary metal at the illustrative market index. Test replacing that plate with foil, supplied at both edges. Do not assign any benefit to stores or free heat.
+
+Use the [1050 strip data](https://www.matthey.ch/fileadmin/user_upload/downloads/fichetechnique/EN/Al-99.5-1050_v25E.pdf#page=2) for density 2,710 kg/m³, conductivity 222 W/(m K) at 20 °C and heat capacity 899 J/(kg K) at 25 °C. Use the [2025 IMF annual global aluminum index via FRED](https://fred.stlouisfed.org/series/PALUMUSDA/) of $2,630.62308 per metric tonne, excluding conversion, logistics, fabrication and labor. The material is a scenario, without an availability or compatibility commitment.
+
+For the [parallel gap](../conduction/README.md) s = 2 mm, assume film coefficient h = 100 W/(m² K), bed conductivity k = 0.060–0.120 W/(m K). Both foil edges perpendicular to the  air path are fed by isothermal rails a distance L apart, where L is air path length. Let K be foil conductivity, t thickness and V active volume. With uniform loading the total mean resistance is
+
+    1/G = s²/(12 k V) + s/(2 h V) + s L²/(12 K t V).
+
+Compare with a target 1.20 W/K per 10 g. On the longer 7269 path at k = 0.060, 25 µm just clears it with ideal edge contact. Use nominal 30 µm with ±3 µm tolerance to add a small margin. Calculate the worst conductance at 27 µm and the worst mass, area and index price at 33 µm. Keep the previous wall, purge and 7 W / 0.20 W/K program, absolute pressures 6 then 1.5 kPa and 3 L/min constraint. Recalculate the 16 annual records each on 7269 and 218. At fixed duty compare purchased electricity at installed G = 0.60 and 1.20. Freeze pressure and release timing. Price the additional foil separately from the face at 7.5% annualization and also consider straight replacement every five years. Show the margin for omitted items and any unqualified cases.
+
+Decision rule for a materials coupon only. Require gas service throughout and a positive equipment budget after charging index metal at the $5 / $4 / $1 screen. Negative results at $12/MWh, incomplete transfer, narrow temperature margins and other limitations stay visible. The mechanism is conditional on extremely low-cost supply, favorable material prices and the observed response in the full assembly. No metal price is a quote for an installed collector.

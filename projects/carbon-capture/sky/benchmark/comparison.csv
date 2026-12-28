@@ -1,0 +1,8 @@
+test,Celsius,RH_pct,CO2_mmol_g,H2O_mmol_g,mol_CO2_per_mol_water,target_ratio_multiple,active_min_for_CO2,active_max_for_water
+Song TEPA50 Fig2+4,25,70,3.9,15.3,0.2549,16.2605,0.5477,0.0337
+Song PEI30 Fig5,25,70,0.94,41.7,0.0225,183.8714,2.2723,0.0124
+Song PEI30 glycerin Fig5,25,70,0.56,26,0.0215,192.4382,3.8143,0.0198
+Huang TriH S3 50 sccm,20,80,6.4,12.7,0.5039,8.2249,0.3337,0.0406
+Huang TriH S5 50 sccm,20,80,6.4,13.3,0.4812,8.6135,0.3337,0.0387
+Huang TriH S5 100 sccm,20,80,8.3,17.6,0.4716,8.789,0.2573,0.0293
+Huang TriH S5 200 sccm,20,80,8.9,22.7,0.3921,10.5716,0.24,0.0227

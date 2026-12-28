@@ -1,0 +1,8 @@
+# Two independent challenges to the atmospheric results
+
+Use the previously selected **fixed** controls. No pressure retuning, site selection, chamber changes or seasonal bypass after seeing the results. Repeat the same 16 climate and rate combinations per configuration in two one-factor challenges.
+
+* Set dry inlet to **400 ppm** in every exposed parcel, as in the [published comparison](../physics/README.md). Use the same operating targets, annualization and credited-service thresholds as at 420 ppm. This aligns feed concentration only. It cannot align full cost, scale, purity, outlet moisture or price year.
+* Separately keep **420 ppm** and take 70% of the original carbon site capacity across the entire year, with unchanged affinity, hot rates, water-only layer count, geometry, cost, standby and schedule. Water associated with carbon sites follows their occupancy. This is an impaired-bed sensitivity motivated by [degradation evidence](../wear/README.md). It is not a claim of uniform aging or evidence of that loss on any hypothetical material. No production credit is granted for depletion of the initial inventory.
+
+Use A on a 4.5 kPa single and a 12/2 kPa split, both with the 3 L/min limit. Use the 6/1.5 kPa settings on 7269 and 218. Apply the same [pressure challenge](../choice/PLAN.md) cost boundary on A and [tracked-temperature cost](../materials/PLAN.md) on the two hypothetical materials, with independent face and media normalization. Require ≥74.5% annual carbon recovery and ≥99.5% dry purity in every delivered discharge. Count interrupted years, show both reference-versus-split margins and which synthetic design is cheaper at each price basis. Preserve all failures. These are retrospective model challenges rather than climate validation.

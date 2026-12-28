@@ -1,4 +1,18 @@
-# Carbon capture at one twentieth of the cost
+# Carbon capture
+
+**Current research · 28 December 2026 · Ordinary outdoor air**
+
+[One-percent study](sky/README.md) · [Decision brief](sky/output/pdf/Air-capture.pdf) · [Cost calculator](sky/output/air-cost.html) · [Laboratory request](sky/proposal/REQUEST.md) · [Download the study](sky/output/Air-capture-research.zip) · [Project register](../GLOBAL.md)
+
+**No 99% reduction has been demonstrated.** The current question concerns direct air capture at 400–420 ppm dry CO₂. The [reference review](sky/benchmark/COST.md) separates the $5–19/t removal sensitivity from the $1.13/t target for a modeled 15 MPa plant. A hypothetical thin-foil bed with unusually cheap $4/MWh electricity reaches a highest partial bill of $6.36/t across sixteen modeled cases including an indicative heat pump charge. At 400 ppm with 70% of carbon sites, an [insulated insert hypothesis](sky/skin/README.md) and more favorable pump efficiency give $6.50/t with revised compression. Neither case has a matched plant quote.
+
+## Next test
+
+Request the [50 mg simultaneous CO₂ and water assay](sky/assay/README.md) before committing to larger hardware. Measure the thermal approach and reprice [passive heat matching](sky/pinch/README.md) using an actual equipment bid. A separate [paired test on commercial resin](sky/proposal/PLAN.md) checks pressure sequencing under controlled metering. No facility has been commissioned. [Methods and reproduction](sky/office/README.md).
+
+## Earlier one-twentieth comparison across services
+
+The results below retain their original boundaries and targets. Only the one-percent study above addresses the current decision.
 
 **Research · 28 December 2026** · [Project register](../GLOBAL.md) · [Operating cost and geometry](dispatch/) · [Cement](CEMENT.md) · [Material test](MATERIALS.md) · [Wet high-pressure capture](humid/README.md) · [66 bar and service life](pressure/README.md) · [Direct air capture](AIR.md)
 
@@ -28,13 +42,13 @@ A [different NETL membrane comparison, slides 4 and 7](https://www.netl.doe.gov/
 * [The operating model](dispatch/) charges installed bed conductance, rebalances the dryer, and includes peak compression and refrigeration. [Outage timing](weather/CALENDAR.md), [chilled-water storage](dispatch/STORAGE.md) and [lake intake evidence](lake/) make a year-round low-cost cooling claim difficult. [Impurity mixing](dispatch/DELAY.md) and [source competition](dispatch/HEAT.md) cost additional headroom.
 * [Diverting calcination gas](calciner/) can displace purchased heat in a separate model. A $5.645/t subtotal at 20 bar leaves only $1.56 million installed for the calciner and other missing equipment. [Staged release from air](passive/) saves energy in another model. Neither result is a plant price.
 
-## Next test
+## Earlier tests for concentrated sources
 
 1. Test whether a [three-contact network including the outer headers](dispatch/COMPACT.md) can fit the volume and pressure budgets with cheaper thermal hardware. At unchanged media price the [ceiling](dispatch/targets.csv) is $54 per kW/K with end plates and the most favorable calendar. On the same formed material measure axial dispersion, uptake versus thickness, heat transfer, pressure loss and unbound gas. Compare against the [necessary thresholds](dispatch/AXIAL.md). For the lower-pressure route the [humid equilibrium measurements](humid/DATA.md) remain relevant.
 2. For a passing geometry, require simultaneous wet 66 bar withdrawal at 145 °C, continuous product purity and a measured heat transfer path. Establish pressure cycling and media retention before projecting ten-year operation. Obtain fabrication and replacement costs for the complete assembly.
 3. Match the host heat uses to the same-site kiln calendar and summer cooling conditions. Reject calculations that double count heat, skip emissions while cold equipment is unavailable or rely on a new tower being free. For air, measure downstream energy and product alongside seasonal contactor yield.
 
-## Reproduce
+## Reproduce the earlier comparison
 
 Use the [dispatch reproduction guide](dispatch/REPRODUCE.md) for the current results, inputs and short checks. The earlier screens below can be run from this folder with Python 3.10 or newer.
 

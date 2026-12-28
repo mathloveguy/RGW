@@ -1,0 +1,14 @@
+design,result,n
+7258 half,fault 15,153
+7258 half,fault 5,1504
+7258 half,pass,935
+7258 wetter,fault 15,234
+7258 wetter,fault 5,1358
+7258 wetter,pass,1000
+A,fault 15,181
+A,fault 5,148
+A,pass,2263
+B,dry purity,4
+B,fault 15,515
+B,fault 5,247
+B,pass,1826

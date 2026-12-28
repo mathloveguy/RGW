@@ -1,0 +1,3 @@
+station,valid_hours,nonoperating_data_hours,calm_hours,variable_hours,wind_m_s,normal_deg,normal_m_s,min_face_m2_per_Mt_y,min_sheet_m2_per_Mt_y,max_USD_m2_perfect_30
+PHX,8694,90,1185,674,2.904485852,100,2.217472311,45005.442099891,5316238.366699414,2.834084107
+APN,8713,71,1463,333,3.117617353,135,2.074174603,39635.614588292,5564172.491218274,2.707800071

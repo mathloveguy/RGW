@@ -1,0 +1,6 @@
+site,valid,missing,annual_mean_RH,dry_hours,bench_hours,feasible_hours,limited_hours,adiabatic_hours,full_hours,below_zero_hours,median_preheat_GJ_t,median_min_H2O_mol_per_CO2_if_possible
+daejeon_grid,8784,0,81.8856034,0,1867,337,273,41,41,3143,61.8469642,12.3357349
+daejeon_station,8425,359,68.0820411,4,2986,1295,1100,220,220,2606,55.9036639,9.6537264
+phoenix_grid,8784,0,31.3896744,1725,3092,6879,6796,4739,4739,541,20.4939437,4.4556104
+phoenix_station,8694,90,27.4030366,2411,2964,7379,7342,5558,5558,182,15.7687178,4.1368399
+singapore_grid,8784,0,86.0204053,0,1957,2,0,0,0,0,74.7211611,28.4517263

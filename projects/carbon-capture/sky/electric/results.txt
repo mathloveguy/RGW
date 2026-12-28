@@ -1,0 +1,25 @@
+30 $/MWh, $/t 1.13, kWh/t 37.6667, kJ/mol 5.9677, mV eq 61.8507
+60 $/MWh, $/t 1.24, kWh/t 20.6667, kJ/mol 3.2743, mV eq 33.9358
+400 ppm reversible kWh/t 125.3384, $/t 3.7602
+420 ppm reversible kWh/t 124.5877, $/t 3.7376
+16.4 kJ/mol -> kWh/t 103.513, $/t 3.105
+65 kJ/mol -> kWh/t 410.265, $/t 12.308
+106.9 kJ/mol -> kWh/t 674.728, $/t 20.242
+Neutral red apparent carbon ratio 0.3726, including preload 0.3312
+298.15 K feed umol 6.2129, max mg BPT at 3.3 mmol/g 1.8827
+273.15 K feed umol 6.7815, max mg BPT at 3.3 mmol/g 2.0550
+eps 0.796, duty 0.157895, ASR 57.600 ohm cm2
+  Current yield K 0.00162710, air limit 0.00270796 t/m2/y, free-power $/m2 0.04080
+  At 2 A/m2 resistive $/t 0.52881, best A/m2 1.66428, cap $/m2 0.02491, unlimited air $/m2 0.02619
+  $1/m2 limiting ASR 1.50869 ohm cm2, at A/m2 81.58265, air >= 29.41180 m3/h/m2
+eps 0.9, duty 0.450000, ASR 57.600 ohm cm2
+  Current yield K 0.00524311, air limit 0.00270796 t/m2/y, free-power $/m2 0.04080
+  At 2 A/m2 resistive $/t 0.46771, best A/m2 0.51648, cap $/m2 0.03644, unlimited air $/m2 0.09543
+  $1/m2 limiting ASR 5.49672 ohm cm2, at A/m2 25.31766, air >= 29.41180 m3/h/m2
+Fig 4b h 76.00008, 4c cycles 48, FE 79.6079%
+ppm min 0, max 1265, mean 424.8691
+Gate >= 437 ppm incl fractional tie, volume 0.429517, ppm 736.939
+Mixed / time-resolved reversible kWh/t 124.4104 / 118.3608
+Inferred pulse shift -10 s, V -0.85134 / 0.43406, gap 1.28540, kJ/mol at 0.796 155.807
+Inferred pulse shift +0 s, V -0.85991 / 0.44422, gap 1.30413, kJ/mol at 0.796 158.077
+Inferred pulse shift +10 s, V -0.86594 / 0.45250, gap 1.31844, kJ/mol at 0.796 159.811
