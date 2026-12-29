@@ -1,0 +1,4 @@
+case,route,installed_kUSD,working_stock_kUSD,overnight_kUSD,as_spent_kUSD,reported_fixed_USD,reported_variable_USD,reported_power_USD,main_gate_USD_t,appendix_gate_USD_t,air_kg_h,steam_lb_h,cooling_GJ_h,buffer_m3,vent_t_y,fan_kW,compression_kW,vacuum_kW,boiler_kW,cw_pump_kW,cw_fan_kW,bfw_kW,gw_kW,misc_kW,water_USD_y,chemicals_USD_y,glycol_disposal_USD_y
+1-EB,direct steam and vacuum,329339,702,407679,445450,14384593,31428241,23826629,773.3,773.3,34993760,84026,153,7600,26,17560,1545,385,27770,310,160,1,40,39,238366,200583,43
+2-EB,direct steam,327319,710,405551,443124,14324998,34500928,26846197,801.7,801.7,36125605,99835,173,8210,27,18127,1576,0,33540,350,180,1,50,44,274398,240700,45
+3-EB,indirect steam,309910,674,384661,422052,13811417,36078159,29013070,796.2,798.0,36122149,114023,51,8210,27,18120,1576,0,38310,100,50,3,10,47,63749,60175,45

@@ -1,0 +1,66 @@
+case,accounts,scope,unit,quantity,installed_2023_per_unit,installed_2025_per_unit
+1-EB,15.1,Contactor,vessel,370,54299.505377,56586.706939
+1-EB,15.1,Contactor at 0.28956 m depth,m2_total_face,3887.621926,5167.8937335,5385.5755436
+1-EB,15.1,Contactor,m3_bed,1125.7079194,17847.273385,18599.03551
+1-EB,15.4,All headers and isolation dampers,vessel,370,274343.44691,289477.80369
+1-EB,15.4,All headers and isolation dampers,m3_air_s,8100.4074074,12531.107419,13222.395119
+1-EB,15.5,Fans plus one spare,operating_fan,185,342640.12208,366011.79156
+1-EB,15.5,Fans plus one spare,kWe_fan,17560,3609.8190538,3856.046779
+1-EB,15.4 15.5,Fans plus headers and dampers,m3_air_s,8100.4074074,20356.445009,21581.503252
+1-EB,15.6,Desorbed gas collection,vessel,370,5475.6257974,5791.8607634
+1-EB,15.7,Steam distribution,kg_steam_h,38113.552482,116.67659408,123.41692971
+1-EB,15.9,Boiler,kWe_boiler,27770,237.41231343,253.60599439
+1-EB,15.7 15.9,Steam supply,kWe_boiler,27770,397.54769304,422.99229714
+1-EB,15.10,Intermediate holdup,m3_gas_storage,7600,2610.6341141,2752.1527092
+1-EB,15.2 15.3,Product compressor with aftercooler,kWe_compressor,1545,3958.5399928,4288.6822418
+1-EB,15.2 15.3 15.11,Dryer and product compression,tCO2_y,100000,97.249114143,104.30572959
+1-EB,15.11,TEG dryer,tCO2_y,100000,36.089671254,38.045588953
+1-EB,15.8 12,Controls and instruments,tCO2_y,100000,202.01815979,212.89110272
+1-EB,11,Electrical incl backup,kWe_operating,47810,330.80644072,345.64531765
+1-EB,9,Cooling system,kWth_rejected,42500,325.69115088,343.54626666
+1-EB,1 2 10,Sorbent logistics,kg_inventory,432770.66585,4.1915582993,4.3607445003
+1-EB,1 2 3 9 10 11 12 13 14,All support accounts,tCO2_y,100000,852.4722347,887.56199777
+1-EB,15.12,Vacuum compressor,kWe_vacuum,385,39682.755407,43034.12902
+1-EB,15.12,Vacuum compressor rated at 100 kPa,m3_discharge_min,127.4,119920.41469,130048.19209
+2-EB,15.1,Contactor,vessel,370,54300.165894,56587.395278
+2-EB,15.1,Contactor at 0.28956 m depth,m2_total_face,3887.621926,5167.9565974,5385.6410554
+2-EB,15.1,Contactor,m3_bed,1125.7079194,17847.490485,18599.261755
+2-EB,15.4,All headers and isolation dampers,vessel,370,281422.4814,296947.49176
+2-EB,15.4,All headers and isolation dampers,m3_air_s,8362.4085648,12451.713799,13138.627598
+2-EB,15.5,Fans plus one spare,operating_fan,185,351465.93864,375439.41037
+2-EB,15.5,Fans plus one spare,kWe_fan,18127,3586.9806724,3831.6484206
+2-EB,15.4 15.5,Fans plus headers and dampers,m3_air_s,8362.4085648,20227.128997,21444.403425
+2-EB,15.6,Desorbed gas collection,vessel,370,5475.6924046,5791.9312174
+2-EB,15.7,Steam distribution,kg_steam_h,45284.394259,112.09193787,118.5679274
+2-EB,15.9,Boiler,kWe_boiler,33540,228.62323872,244.21733436
+2-EB,15.7 15.9,Steam supply,kWe_boiler,33540,379.96538267,404.3031057
+2-EB,15.10,Intermediate holdup,m3_gas_storage,8210,2593.5523816,2734.1428087
+2-EB,15.2 15.3,Product compressor with aftercooler,kWe_compressor,1576,3911.1794618,4237.3831754
+2-EB,15.2 15.3 15.11,Dryer and product compression,tCO2_y,100000,97.730298578,104.8272106
+2-EB,15.11,TEG dryer,tCO2_y,100000,36.09011026,38.046051752
+2-EB,15.8 12,Controls and instruments,tCO2_y,100000,205.86062893,216.93983502
+2-EB,11,Electrical incl backup,kWe_operating,53868,316.90525273,331.12045119
+2-EB,9,Cooling system,kWth_rejected,48055.555556,309.53851793,326.50141189
+2-EB,1 2 10,Sorbent logistics,kg_inventory,432770.66585,4.1916092868,4.3607975457
+2-EB,1 2 3 9 10 11 12 13 14,All support accounts,tCO2_y,100000,910.272781,947.72740731
+3-EB,15.1,Contactor,vessel,370,54299.824788,56587.039805
+3-EB,15.1,Contactor at 0.28956 m depth,m2_total_face,3887.621926,5167.9241331,5385.6072237
+3-EB,15.1,Contactor,m3_bed,1125.7079194,17847.37837,18599.144917
+3-EB,15.4,All headers and isolation dampers,vessel,370,281399.092,296922.81206
+3-EB,15.4,All headers and isolation dampers,m3_air_s,8361.6085648,12451.870143,13138.792567
+3-EB,15.5,Fans plus one spare,operating_fan,185,351355.62302,375321.7282
+3-EB,15.5,Fans plus one spare,kWe_fan,18120,3587.2400805,3831.9271367
+3-EB,15.4 15.5,Fans plus headers and dampers,m3_air_s,8361.6085648,20225.588532,21442.759343
+3-EB,15.6,Desorbed gas collection,vessel,370,5475.6580071,5791.8948334
+3-EB,15.7,Steam distribution,kg_steam_h,51719.962805,107.71434707,113.93690747
+3-EB,15.9,Boiler,kWe_boiler,38310,222.60434566,237.78829229
+3-EB,15.7 15.9,Steam supply,kWe_boiler,38310,368.0228271,391.60746787
+3-EB,15.10,Intermediate holdup,m3_gas_storage,8210,2593.414287,2733.9943896
+3-EB,15.2 15.3,Product compressor with aftercooler,kWe_compressor,1576,3911.1548924,4237.3565568
+3-EB,15.2 15.3 15.11,Dryer and product compression,tCO2_y,100000,97.729684651,104.82655209
+3-EB,15.11,TEG dryer,tCO2_y,100000,36.089883547,38.045812752
+3-EB,15.8 12,Controls and instruments,tCO2_y,100000,208.41932748,219.63610371
+3-EB,11,Electrical incl backup,kWe_operating,58216,308.17888741,322.00215157
+3-EB,9,Cooling system,kWth_rejected,14166.666667,513.52775474,541.80767253
+3-EB,1 2 10,Sorbent logistics,kg_inventory,432770.66585,4.1915829557,4.3607701519
+3-EB,1 2 3 9 10 11 12 13 14,All support accounts,tCO2_y,100000,722.78766775,751.65443424

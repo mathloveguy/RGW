@@ -1,0 +1,4 @@
+basis,time_min_g,temperature_proxy_C,peak_C_C0,peak_Pa_if_1atm,uniform_shift_60_7,extra_shift_required,required_uniform_H_kJ_mol
+ESA-dry,49.23,80.9,147.57,5981.0121,47.753146996,3.090267538,78.414548339
+TSA-dry,147.69,80.5,86.06,3488.0118,46.652308402,1.8447104323,70.372300191
+ESA-humid,49.23,80.9,288.95,11711.1435,47.753146996,6.0509101112,88.964717162

@@ -1,0 +1,29 @@
+quantity,value,unit
+soda_ash_export,0.1828433718,USD/kg
+carbon_export,1.018028368,USD/kg
+Na_high_input,0.944532088,USD/kg
+Na_high_C_ceiling,0.8302670063,mol/kg
+Na_high_at_q0.07,25.55000538,USD/t
+Na_high_at_q0.10,17.88500377,USD/t
+dry_salt_min_218,0.2502789539,kg/kg
+dry_salt_max_fully_carbonated_218,0.1713837955,kg/kg
+min_other_carbon_218,0.74436417,mol/kg
+dry_salt_min_7269,0.2661896085,kg/kg
+dry_salt_max_fully_carbonated_7269,0.05086511421,kg/kg
+min_other_carbon_7269,2.03155481,mol/kg
+product_pore_volume,0.1332090153,mL/g AC
+pore_volume_half_free,0.2664180306,mL/g AC
+coupon_dry_price,5.511375485,USD/kg
+coupon_at_target,4.419497379,USD/t
+other_budget,0.5805026215,USD/t
+max_purchased_power_58.50,9.923121734,kWh/t
+coupon_C_max,2.424551413,mol/kg
+E_required_full_salt,3.78052066,mol/kg E
+X_for_C,0.9255638847,fraction
+allowable_water_on_AC_if_E0.5,1.113419792,mol/kg AC
+min_X_if_h10_AC1_E0.5,0.9924309932,fraction
+C_required_on_salt_patch,1.309883788,mol/kg patch
+max_W_if_E0_on_salt_patch,2.694968008,mol/kg patch
+min_new_CO2_on_30mg,1.729419917,mg
+max_W_on_30mg_if_E0,1.456518098,mg
+carbonate_origin_CO2_on_30mg,1.868504104,mg

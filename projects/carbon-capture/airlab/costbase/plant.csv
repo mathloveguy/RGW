@@ -1,0 +1,19 @@
+account,scope,equipment_2019_kUSD,material_2019_kUSD,field_labor_2019_kUSD,bare_2019_kUSD,epcm_2019_kUSD,process_2019_kUSD,project_2019_kUSD,installed_2019_kUSD
+1,Fresh medium logistics,246,126,181,553,111,0,99,763
+2,Preparation and feeding,160,44,86,290,58,0,52,401
+3,Water and utility systems,1273,601,1274,3148,630,0,694,4472
+9,Cooling water,2099,315,805,3220,644,0,589,4453
+10,Spent medium logistics,384,61,636,1082,216,0,203,1501
+11,Power distribution and backup,4086,1121,3589,8796,1759,0,1586,12141
+12,Plant instruments and automation,7078,356,2657,10091,2018,484,1889,14483
+13,Site works,500,683,4654,5838,1168,0,1401,8407
+14,Plant buildings,0,976,966,1943,389,0,350,2681
+15.1,Contactor shells,0,1773,1450,3223,645,322,629,4819
+15.2,CO2 drying and compression,1858,279,771,2908,582,291,567,4347
+15.3,Aftercooling,69,11,30,110,22,0,20,152
+15.4,Air headers and dampers,3858,15431,6430,25718,5144,2572,5015,38449
+15.5,Air fans,22107,0,1164,23271,4654,2327,4538,34790
+15.6,Desorbed gas handling,152,647,212,1011,202,101,197,1511
+15.7,Steam headers,260,1110,364,1734,347,173,338,2592
+15.8,Local DAC controls,367,0,234,601,120,60,117,898
+15.9,Electric steam generator,2554,0,134,2688,538,0,484,3709

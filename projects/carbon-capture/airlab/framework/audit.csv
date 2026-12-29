@@ -1,0 +1,216 @@
+case,metric,value,unit
+S5_20C_80RH_50sccm,water_per_credited_carbon,2.078125,mol/mol
+S5_20C_80RH_50sccm,apparent_1.5W_per_C,3.1171875,mol/mol
+S5_20C_80RH_50sccm,sheet_C_scenario,2.16216,mol/kg
+S5_20C_80RH_50sccm,sheet_W_release_plus_seed_and_PP_scenario,5.17296706,mol/kg
+S5_20C_80RH_100sccm,water_per_credited_carbon,2.12048193,mol/mol
+S5_20C_80RH_100sccm,apparent_1.5W_per_C,3.18072289,mol/mol
+S5_20C_80RH_100sccm,sheet_C_scenario,2.80405125,mol/kg
+S5_20C_80RH_100sccm,sheet_W_release_plus_seed_and_PP_scenario,6.78707956,mol/kg
+S5_20C_80RH_200sccm,water_per_credited_carbon,2.5505618,mol/mol
+S5_20C_80RH_200sccm,apparent_1.5W_per_C,3.8258427,mol/mol
+S5_20C_80RH_200sccm,sheet_C_scenario,3.00675375,mol/kg
+S5_20C_80RH_200sccm,sheet_W_release_plus_seed_and_PP_scenario,8.70149206,mol/kg
+S5_20C_80RH_inert_218,min_fraction_carbon,0.368960152,kg/kg
+S5_20C_80RH_inert_218,max_fraction_water,0.0712326346,kg/kg
+S5_20C_80RH_inert_218,overlap_width_signed,-0.297727518,kg/kg
+S5_20C_80RH_seeded_218,min_fraction_carbon,0.42046741,kg/kg
+S5_20C_80RH_seeded_218,max_fraction_water,0.0641696312,kg/kg
+S5_20C_80RH_seeded_218,overlap_width_signed,-0.356297779,kg/kg
+S5_20C_80RH_inert_7269,min_fraction_carbon,0.392415571,kg/kg
+S5_20C_80RH_inert_7269,max_fraction_water,0.0211411825,kg/kg
+S5_20C_80RH_inert_7269,overlap_width_signed,-0.371274388,kg/kg
+S5_20C_80RH_seeded_7269,min_fraction_carbon,0.447197231,kg/kg
+S5_20C_80RH_seeded_7269,max_fraction_water,0.0126758178,kg/kg
+S5_20C_80RH_seeded_7269,overlap_width_signed,-0.434521414,kg/kg
+S5_40C_80RH_50sccm,water_per_credited_carbon,0.513888889,mol/mol
+S5_40C_80RH_50sccm,apparent_1.5W_per_C,0.770833333,mol/mol
+S5_40C_80RH_50sccm,sheet_C_scenario,2.43243,mol/kg
+S5_40C_80RH_50sccm,sheet_W_release_plus_seed_and_PP_scenario,1.56936706,mol/kg
+S5_40C_80RH_100sccm,water_per_credited_carbon,0.472222222,mol/mol
+S5_40C_80RH_100sccm,apparent_1.5W_per_C,0.708333333,mol/mol
+S5_40C_80RH_100sccm,sheet_C_scenario,2.43243,mol/kg
+S5_40C_80RH_100sccm,sheet_W_release_plus_seed_and_PP_scenario,1.45675456,mol/kg
+S5_40C_80RH_200sccm,water_per_credited_carbon,0.493150685,mol/mol
+S5_40C_80RH_200sccm,apparent_1.5W_per_C,0.739726027,mol/mol
+S5_40C_80RH_200sccm,sheet_C_scenario,2.46621375,mol/kg
+S5_40C_80RH_200sccm,sheet_W_release_plus_seed_and_PP_scenario,1.53182956,mol/kg
+S5_40C_80RH_inert_218,min_fraction_carbon,0.32796458,kg/kg
+S5_40C_80RH_inert_218,max_fraction_water,0.437021839,kg/kg
+S5_40C_80RH_inert_218,overlap_width_signed,0.109057259,kg/kg
+S5_40C_80RH_seeded_218,min_fraction_carbon,0.373748809,kg/kg
+S5_40C_80RH_seeded_218,max_fraction_water,0.39838669,kg/kg
+S5_40C_80RH_seeded_218,overlap_width_signed,0.0246378805,kg/kg
+S5_40C_80RH_inert_7269,min_fraction_carbon,0.348813841,kg/kg
+S5_40C_80RH_inert_7269,max_fraction_water,0.129704011,kg/kg
+S5_40C_80RH_inert_7269,overlap_width_signed,-0.219109829,kg/kg
+S5_40C_80RH_seeded_7269,min_fraction_carbon,0.39750865,kg/kg
+S5_40C_80RH_seeded_7269,max_fraction_water,0.0786957473,kg/kg
+S5_40C_80RH_seeded_7269,overlap_width_signed,-0.318812903,kg/kg
+sites,TriH_ceiling,9.07770516,mol/kg active
+sites,fresh_sheet_ceiling,3.40754357,mol/kg sheet
+sites,lean_1to1_swing_ceiling,1.13584786,mol/kg sheet
+218,max_W_per_C,0.684771104,mol/mol
+218,ideal_hydrate_x_ceiling,1.02715666,mol/mol
+218,common_x_ceiling_at_blank_B,0.915632132,mol/mol
+218,min_usable_C_active,6.2906293,mol/kg active
+218,min_fraction_of_1.5_sites,0.692975724,mol/mol
+218,max_W_active,3.82684314,mol/kg active
+218,max_x_new_phase_at_seed_X,0.912510408,mol/mol
+218,min_slab_D_at_15um,7.8043241e-14,m2/s
+218,initial_supply_at_10pct_depletion_50mg,5.24277909,actual L/min
+7269,max_W_per_C,0.191086025,mol/mol
+7269,ideal_hydrate_x_ceiling,0.286629038,mol/mol
+7269,common_x_ceiling_at_blank_B,0.206443017,mol/mol
+7269,min_usable_C_active,6.6905352,mol/kg active
+7269,min_fraction_of_1.5_sites,0.737029358,mol/mol
+7269,max_W_active,0.797669748,mol/kg active
+7269,max_x_new_phase_at_seed_X,0.178835412,mol/mol
+7269,min_slab_D_at_15um,1.39338968e-13,m2/s
+7269,initial_supply_at_10pct_depletion_50mg,9.95555826,actual L/min
+sizing,equal_relative_margin_F,0.384865127,kg/kg
+sizing,retention_needed_at_7.2,0.873698514,fraction
+sizing,water_omission_allowance,0.0476137446,mol/kg sheet
+sizing,water_omission_50mg,42.888747,ug
+sizing,integrated_water_margin_over_5_half_times,0.238164041,wet ppm
+sizing,carbon_margin_50mg,0.15642082,mg
+sizing,max_blank_at_3.7_X1,0.277907835,mol/kg PP
+sizing,water_reduction_from_20C_200,0.831416602,fraction
+sizing,RH_warming_25_to_40,34.3362457,percent
+sizing,max_s_for_any_f_warm_218,0.0630605637,fraction
+sizing,max_s_at_fixed_F_warm_218,0.053493276,fraction
+sizing,min_f_at_s0.14_warm_218,0.423726847,kg/kg
+sizing,max_X_at_s0.14_warm_218,0.440572761,mol/mol
+218,min_C_fraction_in_hydrate_if_dry_1to1,0.113896013,fraction
+218,max_C_fraction_in_hydrate_if_x3,0.304170136,fraction
+218,max_phase_x_at_zmin,8.01178532,mol/mol
+7269,min_C_fraction_in_hydrate_if_dry_1to1,0.286403888,fraction
+7269,max_C_fraction_in_hydrate_if_x3,0.0596118041,fraction
+7269,max_phase_x_at_zmin,0.624416845,mol/mol
+S6,C_abs,37.4,mol/kg TriH over ten
+S6,C_out,33.9,mol/kg TriH over ten
+S6,H2O_out,128.3,mol/kg TriH over ten
+S6,C_gap,3.5,mol/kg TriH over ten
+S6,contact_time,1379,min
+S6,years_80k_support_no_idle,22.9680365,years
+S6,H2O_per_C,3.78466077,mol/mol
+S6,H2O_per_C_mass,1.54925013,kg/kg
+S6,late_H2O_per_C,3.31413613,mol/mol
+S6,scaled_released_C,1.27252125,mol/kg sheet/cycle
+S6,scaled_released_H2O,4.81606125,mol/kg sheet/cycle
+S6,scaled_C_abs,1.4039025,mol/kg sheet/cycle
+S6,C_price_at_5_window,0.00745961025,USD/kg TriH
+S6,gross_recovery_released,0.327978608,fraction
+S6,mixed_N2_sweep_dry_purity,0.2913925,percent
+S6,max_N2_for_99.5_per_cycle,19.0913216,uL STP
+S5,min_half_40C_200_supply,51.832375,min
+S39,max_C_75min_50sccm,1.33844918,mol/kg
+S39,scaled_H2O_if_14_on_sheet,5.25525,mol/kg sheet
+shape,100K_density,1.23230214,g/cm3
+shape,lattice_growth,1.45232695,ratio
+shape,dry_total,49.0874029,g/m2
+shape,bare_support,30,g/m2
+shape,fresh_TriH,18.4261838,g/m2
+shape,seed_TriH_equiv,0.472466252,g/m2
+shape,seed_bound_C,0.188752755,g/m2
+shape,seed_water_X1,0.0515106017,g/m2
+shape,equiv_pristine_thickness,15.3360523,um
+shape,equiv_product_thickness,22.2729621,um
+shape,water_stress_extra,7.72854354,um
+shape,remaining_void_150um_PP0.90,0.57776774,volume fraction
+shape,min_area_15um_uniform,2.00010038,m2/m2
+shape,max_CO2_from_seed_50mg,0.192261909,mg
+shape,PP_water_50mg,0.110101242,mg
+shape,seed_water_50mg,0.0524682492,mg
+shape,square_50mg,31.9153767,mm side
+shape,thickness_stress_at_area_2.4,12.5006274,um
+seed_5um,seeds_per_projected_m2,8.50764484e+09,count/m2
+seed_5um,equivalent_pitch,16.7958097,um
+seed_5um,advance_half,5.77593689,um
+seed_5um,time80_per_time50,1.69302758,ratio
+seed_5um,speed_for_218,0.611018336,um/min
+seed_5um,speed_for_7269,1.09091657,um/min
+seed_25um,seeds_per_projected_m2,68061158.7,count/m2
+seed_25um,equivalent_pitch,187.782861,um
+seed_25um,advance_half,76.5864267,um
+seed_25um,time80_per_time50,1.59931534,ratio
+seed_25um,speed_for_218,8.10183905,um/min
+seed_25um,speed_for_7269,14.4650822,um/min
+make,hydrogenation_isolated_yield,0.790846446,fraction
+make,trinitrile_per_TriH,1.171875,kg/kg
+make,net_H2_measured_per_TriH,0.092925,kg/kg
+make,mesitylene_per_TriH,1.34267348,kg/kg
+make,mesitylene_per_sheet,0.516929289,kg/kg
+make,catalyst_charge_per_TriH,1.171875,kg/kg
+make,solvent_charge_per_TriH,7.03125,L/kg
+price,PP_sheet_FOB_low,0.977847619,USD/kg sheet
+price,PP_sheet_FOB_high,1.5278869,USD/kg sheet
+price,max_loss_for_90pct_10k,10.5359961,ppm/cycle
+price,max_TriH_loss_50mg,202.817924,ng/cycle
+price,amine_loss_per_C_at_218_swing,10.3958907,umol/mol
+price,uncaptured_amine_mean_p_if_1500Pa_CO2,0.015593836,Pa
+price,amine_recovery_needed_at_0.001_mol_mol,0.989604109,fraction
+vapor,boiling_p,53.3289474,Pa
+vapor,100C_gas_equivalent_full_attribution,1.20946277,Pa
+boiling_136C,min_h_no_suppression,197.484913,kJ/mol
+boiling_136C,max_h_if_100C_all_vapor,133.509772,kJ/mol
+boiling_136C,min_p_85.7_if_100C_all_vapor,0.217667604,Pa
+boiling_136C,min_net_suppression_if_100C_all_vapor,0.928359408,fraction
+boiling_136C,critical_vapor_fraction_of_late_loss,0.162947265,fraction
+boiling_139C,min_h_no_suppression,187.736192,kJ/mol
+boiling_139C,max_h_if_100C_all_vapor,124.143417,kJ/mol
+boiling_139C,min_p_85.7_if_100C_all_vapor,0.245496338,Pa
+boiling_139C,min_net_suppression_if_100C_all_vapor,0.936480372,fraction
+boiling_139C,critical_vapor_fraction_of_late_loss,0.143768148,fraction
+stoich_1.5,assumed_swing,3.40754357,mol/kg sheet
+stoich_1.5,price_1t_budget_10k,1.3496786,USD/kg sheet
+stoich_1.5,price_5t_budget_10k,6.748393,USD/kg sheet
+stoich_1.5,PP_low_per_t_10k,0.724504055,USD/t
+stoich_1.5,PP_high_per_t_10k,1.13203759,USD/t
+stoich_1.5,max_TriH_FOB_low_at_1,0.965794756,USD/kg TriH
+stoich_1.5,max_TriH_FOB_low_at_5,14.9884296,USD/kg TriH
+stoich_1.5,min_cycles_PP_only_at_1,7246,cycles
+stoich_1.5,max_TriH_1_USDt_reuse4_fee025_10000,2.22134207,USD/kg TriH
+stoich_1.5,max_mes_1_USDt_reuse4_fee025_10000,1.65441718,USD/kg mesitylene
+stoich_1.5,max_TriH_1_USDt_reuse4_fee025_20000,5.72700077,USD/kg TriH
+stoich_1.5,max_mes_1_USDt_reuse4_fee025_20000,4.26537119,USD/kg mesitylene
+screen_equilibrium_as_swing,assumed_swing,2.36134498,mol/kg sheet
+screen_equilibrium_as_swing,price_1t_budget_10k,0.935294505,USD/kg sheet
+screen_equilibrium_as_swing,price_5t_budget_10k,4.67647253,USD/kg sheet
+screen_equilibrium_as_swing,PP_low_per_t_10k,1.04549702,USD/t
+screen_equilibrium_as_swing,PP_high_per_t_10k,1.6335891,USD/t
+screen_equilibrium_as_swing,max_TriH_FOB_low_at_1,-0.110527568,USD/kg TriH
+screen_equilibrium_as_swing,max_TriH_FOB_low_at_5,9.60681794,USD/kg TriH
+screen_equilibrium_as_swing,min_cycles_PP_only_at_1,10455,cycles
+screen_equilibrium_as_swing,max_TriH_1_USDt_reuse4_fee025_10000,1.14501974,USD/kg TriH
+screen_equilibrium_as_swing,max_mes_1_USDt_reuse4_fee025_10000,0.852790913,USD/kg mesitylene
+screen_equilibrium_as_swing,max_TriH_1_USDt_reuse4_fee025_20000,3.57435612,USD/kg TriH
+screen_equilibrium_as_swing,max_mes_1_USDt_reuse4_fee025_20000,2.66211866,USD/kg mesitylene
+S6_scaled,assumed_swing,1.27252125,mol/kg sheet
+S6_scaled,price_1t_budget_10k,0.504027216,USD/kg sheet
+S6_scaled,price_5t_budget_10k,2.52013608,USD/kg sheet
+S6_scaled,PP_low_per_t_10k,1.94006908,USD/t
+S6_scaled,PP_high_per_t_10k,3.03135795,USD/t
+S6_scaled,max_TriH_FOB_low_at_1,-1.23070235,USD/kg TriH
+S6_scaled,max_TriH_FOB_low_at_5,4.00594405,USD/kg TriH
+S6_scaled,min_cycles_PP_only_at_1,19401,cycles
+S6_scaled,max_TriH_1_USDt_reuse4_fee025_10000,0.0248449632,USD/kg TriH
+S6_scaled,max_mes_1_USDt_reuse4_fee025_10000,0.0185040992,USD/kg mesitylene
+S6_scaled,max_TriH_1_USDt_reuse4_fee025_20000,1.33400656,USD/kg TriH
+S6_scaled,max_mes_1_USDt_reuse4_fee025_20000,0.993545031,USD/kg mesitylene
+lean_1to1,assumed_swing,1.13584786,mol/kg sheet
+lean_1to1,price_1t_budget_10k,0.449892867,USD/kg sheet
+lean_1to1,price_5t_budget_10k,2.24946433,USD/kg sheet
+lean_1to1,PP_low_per_t_10k,2.17351217,USD/t
+lean_1to1,PP_high_per_t_10k,3.39611276,USD/t
+lean_1to1,max_TriH_FOB_low_at_1,-1.37131104,USD/kg TriH
+lean_1to1,max_TriH_FOB_low_at_5,3.30290056,USD/kg TriH
+lean_1to1,min_cycles_PP_only_at_1,21736,cycles
+lean_1to1,max_TriH_1_USDt_reuse4_fee025_10000,-0.115763735,USD/kg TriH
+lean_1to1,max_mes_1_USDt_reuse4_fee025_10000,-0.0862188292,USD/kg mesitylene
+lean_1to1,max_TriH_1_USDt_reuse4_fee025_20000,1.05278916,USD/kg TriH
+lean_1to1,max_mes_1_USDt_reuse4_fee025_20000,0.784099174,USD/kg mesitylene
+powder,post_80RH_diamine_ceiling,1.65014232,mol/kg
+powder,retained_occupancy_for_218,0.555944441,fraction
+bead,post_80RH_diamine_ceiling,2.21593774,mol/kg
+bead,retained_occupancy_for_218,0.736350252,fraction

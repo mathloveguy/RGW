@@ -1,0 +1,27 @@
+item,value,unit
+Fig3A_dry_mean,2.93,mol/kg
+Fig3A_dry_sample_sd,0.15716233646,mol/kg
+Fig3A_wet_mean,6.57,mol/kg
+Fig3A_wet_sample_sd,0.29546573405,mol/kg
+Fig3A_F_peak_wet_sum,1.0126943062,fraction
+time_at_sum_peak,59.49,min/g
+Fig3D_uptake_t50,13.066061667,min
+Fig3D_release_t95,38.123567083,min
+Fig3D_release_t95_per_g,586.51641667,min/g
+Fig4A_sum_duties_0.6A,3.3968,GJ/t
+Fig4A_loss_adjusted_0.6A,3.39,GJ/t
+Fig4A_loss_adjusted_error_0.6A,0.11,GJ/t
+Fig4C_cycle_1,6.59,mol/kg
+Fig4C_cycle_10,6.28,mol/kg
+Fig4C_cycle_100,6.32,mol/kg
+Fig4C_cycle_500,6.16,mol/kg
+Fig5D_ESA-solar PV_CAPEX,663,USD2022/t_net
+Fig5D_ESA-solar PV_Fixed OPEX,278.3,USD2022/t_net
+Fig5D_ESA-solar PV_Variable OPEX,47.5,USD2022/t_net
+Fig5D_ESA-solar PV_Transport & Stroage,23.5,USD2022/t_net
+Fig5D_ESA-solar PV_total,1012.3,USD2022/t_net
+Fig5D_ESA-wind_CAPEX,610.77,USD2022/t_net
+Fig5D_ESA-wind_Fixed OPEX,264.69,USD2022/t_net
+Fig5D_ESA-wind_Variable OPEX,48.8,USD2022/t_net
+Fig5D_ESA-wind_Transport & Stroage,23.5,USD2022/t_net
+Fig5D_ESA-wind_total,947.76,USD2022/t_net

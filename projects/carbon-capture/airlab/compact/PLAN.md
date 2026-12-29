@@ -1,0 +1,7 @@
+# Can smaller voids keep the gas clean without buying deeper vacuum?
+
+The first 250 µm slit wall at 220 kg/m³ suffered off-spec cycles in hot climates, including Cairo and Phoenix. Each extra litre of trapped gas consumes purity headroom and cold suction. Reduce it by increasing the density of the sorbent walls. Retain the 0.35 kPa cold inert end point. Explore a fixed geometry for all climates before considering special equipment. The six-block and ten-site results have already informed this design. This is follow-up engineering.
+
+Fix a design density of 550 kg/m³ within the wall, 200 µm thickness, 250 µm clear slit and six pitches per heat exchange plane. Compare the current 220 kg/m³ and thickness variations. Reject the simple assumption that density has zero kinetic effect. Model the competition between pore transport and site uptake under matched concentration steps, then derive a conditional speed in the annual simulator. Estimate an additional speed margin for diffusion, pressure, temperature and wet pores.
+
+Take forward the 98 °C set point if the inventory can be reached. The hottest option carries a larger unmeasured life penalty. Retain every off-spec discharge in annual rejection counts. Compare with the original open wall and with compact packing on the same weather histories. High pressure, blocked pores, local temperature gradients, manufacturability, contaminant exposure and available power remain separate tests.

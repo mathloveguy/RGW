@@ -1,0 +1,17 @@
+accounts,scope,unit,quantity,USD_2019_per_unit,USD_2025_per_unit
+15.1,Equivalent shell at 0.6096 m bed depth,m2_of_total_face,2889.4238986,1667.7827847,2263.3265347
+15.1,Equivalent shell,m3_of_bed,1761.3928086,2735.8641482,3712.8059953
+15.2+15.3,Dryer plus compressor and aftercooler,kWe_rated,1490,3019.4201267,4479.921193
+15.2+15.3,Dryer plus compressor and aftercooler,tCO2_y,100000,44.989359887,66.750825776
+15.4,Air headers and dampers,kg_air_s,10028.397222,3833.9579197,5101.6229649
+15.5,Fans at 1935 Pa,kWe_rated,28800,1207.968924,1575.4103745
+15.4+15.5,Fans and headers at reported density,m3_air_s,8356.9976852,8763.6685713,11551.14839
+15.6,Product handling excluding compressor,kg_CO2_h,13430,112.50770675,149.10727578
+15.7,Steam distribution,kg_steam_h,26339,98.407802928,130.42351257
+15.9,Electric boiler,kWe_rated,19510,190.10493228,247.92705157
+15.7+15.9,Electric boiler and headers,kWe_rated,19510,322.95798822,424.00213602
+11,Plant electrical systems,kWe_rated,49963,242.99636249,328.42126695
+12+15.8,Local controls and distributed automation,tCO2_y,100000,153.80781161,205.08332714
+9,Cooling at 36 GJ/h,kWth_rejected,10000,445.29366432,592.53016821
+1+2+10,Media handling,kg_packed_inventory,677155.34859,3.9355254127,5.3511662032
+3+9+11+12+13+14+1+2+10,Support accounts 1 to 14,tCO2_y,100000,493.01298537,671.5090985

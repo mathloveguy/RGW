@@ -1,10 +1,22 @@
 # Direct air capture
 
-[Current study](sky/README.md) · [Decision brief](sky/output/pdf/Air-capture.pdf) · [Reprice the scenarios](sky/output/air-cost.html) · [Request a measurement](sky/proposal/REQUEST.md)
+**Current research · 30 December 2026 · Ordinary outdoor air**
 
-The new one-percent investigation uses only ordinary air. At 420 ppm and 74.5% recovery the [reversible electric reference](sky/physics/README.md) for pure dry gas through 15 MPa already costs $5.76/t at $30/MWh. At $4/MWh and a favorable heater price, the [temperature-resolved test](sky/pinch/README.md) on a stressed 400 ppm case still exceeds $5/t for a 6 K minimum passive temperature gap within the compressor grid. Other duties, sources or price terms require a fresh calculation. The immediate experiment is the [paired carbon and water measurement](sky/assay/README.md).
+[Material and cost study](airlab/README.md) · [Four-page decision brief](airlab/Air-lab.pdf) · [Regional calculator](airlab/regions.html) · [Laboratory protocol](airlab/bench/README.md) · [Project register](../GLOBAL.md)
 
-## Evidence for the next decision
+**No verified $5/t solution.** Across 42 climate points the lowest priced [reversible gas separation and partial compression](airlab/globe/DELIVERY.md) is $5.37/t even with free hardware. The new [plant comparison](airlab/service/README.md) includes installed equipment, maintenance, seal cooling, medium replacement and regional utilities. The lowest modeled cost per net tonne including storage that survives three life assumptions is $1,271 in engineering and $639 in the cost-down case. Both depend on an unverified response. The best gate and net results occur at different sites.
+
+## Next decision
+
+Start with the [washed E graft and control](airlab/sites/LAB.md) and a [50 mg joint carbon and water measurement](airlab/bench/README.md). The [paired G calculation](airlab/neighborhood/README.md) gives a conditional water requirement to test if the proposed local mechanism applies. Require measured mass closure, useful desorption, aging and a [full hardware bid](airlab/service/PORTS.md) before considering a module.
+
+## Earlier one-percent study
+
+[One-percent study](sky/README.md) · [Decision brief](sky/output/pdf/Air-capture.pdf) · [Reprice the scenarios](sky/output/air-cost.html) · [Request a measurement](sky/proposal/REQUEST.md)
+
+The earlier one-percent investigation uses only ordinary air. At 420 ppm and 74.5% recovery the [reversible electric reference](sky/physics/README.md) for pure dry gas through 15 MPa already costs $5.76/t at $30/MWh. At $4/MWh and a favorable heater price, the [temperature-resolved test](sky/pinch/README.md) on a stressed 400 ppm case still exceeds $5/t for a 6 K minimum passive temperature gap within the compressor grid. Other duties, sources or price terms require a fresh calculation. The immediate experiment is the [paired carbon and water measurement](sky/assay/README.md).
+
+### Evidence for the earlier comparison
 
 - Use the [laboratory bid form](sky/proposal/quote.csv) and [joint material response](sky/assay/README.md) to screen available specimens before buying a module.
 - Apply the [measured heat screen](sky/pinch/MATCH.md) to signed thermal measurements. Record losses and equipment costs separately.

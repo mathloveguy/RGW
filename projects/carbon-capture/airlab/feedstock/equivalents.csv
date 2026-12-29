@@ -1,0 +1,9 @@
+case,value,basis
+P_acrylonitrile_and_ammonia,0.967262249434,USD2025/kg P
+G_neopentyl_glycol_and_ammonia,1.46719064393,USD2025/kg G
+ethanol_100volpct,1.17134403992,USD2025/kg pure ethanol
+ethanol_80volpct,1.4641800499,USD2025/kg pure ethanol
+EDA_dihydrochloride,2.21331114809,kg dry salt/kg free EDA
+EDA_dihydrochloride_NaOH,1.33101497504,kg extra active NaOH/kg free EDA
+EDA_dihydrochloride_NaCl,1.94485856905,kg extra NaCl/kg free EDA
+VBC99_offer_only,58.0389690649,"USD Dec2026/kg dry carrier, VBC only"

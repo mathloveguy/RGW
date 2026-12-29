@@ -1,18 +1,30 @@
 # Carbon capture
 
-**Current research · 28 December 2026 · Ordinary outdoor air**
+**Current research · 30 December 2026 · Ordinary outdoor air**
+
+[Material and cost study](airlab/README.md) · [Four-page decision brief](airlab/Air-lab.pdf) · [Regional calculator](airlab/regions.html) · [Laboratory protocol](airlab/bench/README.md) · [Project register](../GLOBAL.md)
+
+**No verified $5/t solution.** Across 42 climate points the lowest priced [reversible gas separation and partial compression](airlab/globe/DELIVERY.md) is $5.37/t even with free hardware. The new [plant comparison](airlab/service/README.md) includes installed equipment, maintenance, seal cooling, medium replacement and regional utilities. The lowest modeled cost per net tonne including storage that survives three life assumptions is $1,271 in engineering and $639 in the cost-down case. Both depend on an unverified response. The best gate and net results occur at different sites.
+
+## Next decision
+
+Start with the [washed E graft and control](airlab/sites/LAB.md) and a [50 mg joint carbon and water measurement](airlab/bench/README.md). The [paired G calculation](airlab/neighborhood/README.md) gives a conditional water requirement to test if the proposed local mechanism applies. Require measured mass closure, useful desorption, aging and a [full hardware bid](airlab/service/PORTS.md) before considering a module.
+
+## Earlier one-percent study
+
+**28 December 2026 · Ordinary outdoor air**
 
 [One-percent study](sky/README.md) · [Decision brief](sky/output/pdf/Air-capture.pdf) · [Cost calculator](sky/output/air-cost.html) · [Laboratory request](sky/proposal/REQUEST.md) · [Download the study](sky/output/Air-capture-research.zip) · [Project register](../GLOBAL.md)
 
 **No 99% reduction has been demonstrated.** The current question concerns direct air capture at 400–420 ppm dry CO₂. The [reference review](sky/benchmark/COST.md) separates the $5–19/t removal sensitivity from the $1.13/t target for a modeled 15 MPa plant. A hypothetical thin-foil bed with unusually cheap $4/MWh electricity reaches a highest partial bill of $6.36/t across sixteen modeled cases including an indicative heat pump charge. At 400 ppm with 70% of carbon sites, an [insulated insert hypothesis](sky/skin/README.md) and more favorable pump efficiency give $6.50/t with revised compression. Neither case has a matched plant quote.
 
-## Next test
+### Earlier experimental proposal
 
 Request the [50 mg simultaneous CO₂ and water assay](sky/assay/README.md) before committing to larger hardware. Measure the thermal approach and reprice [passive heat matching](sky/pinch/README.md) using an actual equipment bid. A separate [paired test on commercial resin](sky/proposal/PLAN.md) checks pressure sequencing under controlled metering. No facility has been commissioned. [Methods and reproduction](sky/office/README.md).
 
 ## Earlier one-twentieth comparison across services
 
-The results below retain their original boundaries and targets. Only the one-percent study above addresses the current decision.
+The results below retain their original boundaries and targets. The current material study supersedes these screens for ordinary air.
 
 **Research · 28 December 2026** · [Project register](../GLOBAL.md) · [Operating cost and geometry](dispatch/) · [Cement](CEMENT.md) · [Material test](MATERIALS.md) · [Wet high-pressure capture](humid/README.md) · [66 bar and service life](pressure/README.md) · [Direct air capture](AIR.md)
 

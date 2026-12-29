@@ -1,0 +1,2 @@
+origin,raw_lower_mol_kg,upper_mol_kg,necessary_mol_kg,gap_to_requirement,conclusion
+synthetic,-0.5300596387,0.5514499231,0.581677988,0.03022806486,excludes_price_under_stated_conditions

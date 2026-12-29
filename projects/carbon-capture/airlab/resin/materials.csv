@@ -1,0 +1,6 @@
+case,PEI_USD_kg,PEI_solids,PS_dry_USD_kg,BZ_USD_kg,EGDE_USD_kg,coat_retention,processing_per_kg_before_rejection,pass_fraction,kg_feed_dry_per_kg,raw_per_kg_before_rejection,USD_finished_kg
+PEI_only,22,1,0,0,0,1,0,1,1,9.24,9.24
+PEI_plus_support,22,1,3,0,0,1,0,1,1,10.766164,10.766164
+illustration,22,0.95,5.25,20,4,0.95,1.5,0.9,1.1398409,13.980458,17.200509
+if_wet,22,0.95,13.461538,20,4,0.95,1.5,0.9,1.1398409,18.157842,21.842047
+price_break,4,1,1,3,4,0.95,0.5,0.95,1.0798492,2.5290557,3.1884797

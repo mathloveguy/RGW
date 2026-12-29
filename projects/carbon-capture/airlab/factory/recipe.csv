@@ -1,0 +1,5 @@
+code,carrier,vbc,usable_vbc_fraction,precursor_yield,graft_scheme,E,P,G,amine_charge,amine_recovery,acn,acetone,wash_water,acn_recovery,acetone_recovery,passed,packaging,power,heat,installed,positions,utilization,rate,life,margin_on_cost,waste,kWh,fresh_water,treatment,solvent_MJ,drying_MJ
+cast,0,15,0.9,0.85,proposal,2.32,12,22,5,0.95,12,6,35,0.98,0.96,0.9,0.9,85.1,5.3764648472,16,4,0.85,0.08,20,0.15,1.4,3,1.8,5,3.5,18
+buy_proxy,6.76,15,0.9,0.85,proposal,2.32,12,22,5,0.95,12,0,35,0.98,0.96,0.9,0.9,85.1,5.3764648472,10,3,0.85,0.08,20,0.15,1.4,2,1.8,5,3.5,12
+cast_lean,0,4.97,0.9,0.89,proposal,1.78,6,7,3,0.99,6,3,20,0.995,0.99,0.97,0.4,85.1,5.3764648472,8,2,0.92,0.08,20,0.08,0.7,1.5,1.8,5,1.75,10
+cast_stress,0,63,0.99,0.79,difficult,5.17,45,100,10,0.85,40,12,65,0.94,0.9,0.72,1.6,85.1,5.3764648472,35,6,0.75,0.11,15,0.15,2.5,7,1.8,5,6,36

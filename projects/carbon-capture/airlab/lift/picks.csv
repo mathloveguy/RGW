@@ -1,0 +1,5 @@
+model,group,policy,worst_relative,eligible,both_cheaper
+218,mild,98_24_6,0.654223526,4,1
+218,hot,112_60_18,0.579929277,14,1
+wall,mild,98_24_6,0.6903867612,4,1
+wall,hot,112_48_12,0.6441597942,13,1

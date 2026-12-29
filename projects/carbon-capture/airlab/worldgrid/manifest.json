@@ -1,0 +1,106 @@
+{
+  "annual": [
+    {
+      "bytes": 16149413,
+      "fetched_utc": "2026-12-29",
+      "sha256": "130295933e12e7918c64a998b71aef07e7c139d470b1c0f520a937a1767b3f81",
+      "source": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv"
+    }
+  ],
+  "gb": [
+    {
+      "bytes": 155732,
+      "fetched_utc": "2026-12-29",
+      "sha256": "0bc4b8400ef013cfc6b7e46b483913d4e8e2d5b4d33f84ab1bad83255461a247",
+      "source": "https://api.carbonintensity.org.uk/intensity/2025-01-01T00:00Z/2025-01-30T00:00Z"
+    },
+    {
+      "bytes": 155994,
+      "fetched_utc": "2026-12-29",
+      "sha256": "ae3d926eeb38480f45c4400a20f28be787c83e4dd196c74e1c0575463a3511bc",
+      "source": "https://api.carbonintensity.org.uk/intensity/2025-01-30T00:00Z/2025-02-28T00:00Z"
+    },
+    {
+      "bytes": 156538,
+      "fetched_utc": "2026-12-29",
+      "sha256": "1a8a554d97e4c3594ed28f1d51e01ff37398947e140d4bd433aa3769958524d0",
+      "source": "https://api.carbonintensity.org.uk/intensity/2025-02-28T00:00Z/2025-03-29T00:00Z"
+    },
+    {
+      "bytes": 155345,
+      "fetched_utc": "2026-12-29",
+      "sha256": "e87cec12ee87835759767e016fb672d5e23e89ca84a147ee7cf2f6c0b826563f",
+      "source": "https://api.carbonintensity.org.uk/intensity/2025-03-29T00:00Z/2025-04-27T00:00Z"
+    },
+    {
+      "bytes": 155244,
+      "fetched_utc": "2026-12-29",
+      "sha256": "4ef60a71dcd2515d8233a0c57339cdd2e79e42f9f10a6384cf62332cdb435206",
+      "source": "https://api.carbonintensity.org.uk/intensity/2025-04-27T00:00Z/2025-05-26T00:00Z"
+    },
+    {
+      "bytes": 153923,
+      "fetched_utc": "2026-12-29",
+      "sha256": "2e700f2a577286002b581668d95008dbc14cd573e0da8e3960cf7b968d00b0ba",
+      "source": "https://api.carbonintensity.org.uk/intensity/2025-05-26T00:00Z/2025-06-24T00:00Z"
+    },
+    {
+      "bytes": 155732,
+      "fetched_utc": "2026-12-29",
+      "sha256": "8fc17b0b430693721941c3fe77deee0eb00e389607cee70ce5ece75596caea25",
+      "source": "https://api.carbonintensity.org.uk/intensity/2025-06-24T00:00Z/2025-07-23T00:00Z"
+    },
+    {
+      "bytes": 156217,
+      "fetched_utc": "2026-12-29",
+      "sha256": "0f680b41c86bb2778197a64e1e54cd060b449a81f8280ef13219c52faf429104",
+      "source": "https://api.carbonintensity.org.uk/intensity/2025-07-23T00:00Z/2025-08-21T00:00Z"
+    },
+    {
+      "bytes": 154704,
+      "fetched_utc": "2026-12-29",
+      "sha256": "2f2466b6d3f7e650363b4c7e5cbaab2f6297f7d4e6882e9b9d52f3cdba63b48d",
+      "source": "https://api.carbonintensity.org.uk/intensity/2025-08-21T00:00Z/2025-09-19T00:00Z"
+    },
+    {
+      "bytes": 156319,
+      "fetched_utc": "2026-12-29",
+      "sha256": "ec8e75179ce6108bd7139af6da1229f37ae6730c6fdb24362ef7169066c2d26f",
+      "source": "https://api.carbonintensity.org.uk/intensity/2025-09-19T00:00Z/2025-10-18T00:00Z"
+    },
+    {
+      "bytes": 154016,
+      "fetched_utc": "2026-12-29",
+      "sha256": "7b987adbcc92926741d004dfd4c202c79b81d6bf535a42b1c0ad7c9017e63cc8",
+      "source": "https://api.carbonintensity.org.uk/intensity/2025-10-18T00:00Z/2025-11-16T00:00Z"
+    },
+    {
+      "bytes": 154862,
+      "fetched_utc": "2026-12-29",
+      "sha256": "3f449d3b8baf5f284b8fe8812c1a62801e082a047a17de0fe70388b566340b81",
+      "source": "https://api.carbonintensity.org.uk/intensity/2025-11-16T00:00Z/2025-12-15T00:00Z"
+    },
+    {
+      "bytes": 91906,
+      "fetched_utc": "2026-12-29",
+      "sha256": "0e45c85b7956ff498e45df3f72c55dd4645edc96052514bf8bb3e915890bf7ae",
+      "source": "https://api.carbonintensity.org.uk/intensity/2025-12-15T00:00Z/2026-01-01T00:00Z"
+    }
+  ],
+  "losses": [
+    {
+      "bytes": 408567,
+      "fetched_utc": "2026-12-29",
+      "sha256": "0639328023ad2b3630effc6eadf2c30fee9cd8562cd88bedf54895d1df604c0f",
+      "source": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.LOSS.ZS?date=2020:2025&format=json&per_page=2000"
+    }
+  ],
+  "monthly": [
+    {
+      "bytes": 30271204,
+      "fetched_utc": "2026-12-29",
+      "sha256": "42ebd48b60ad065f13707123d93d55dfe2435c1dc9b0347a2d75aa49e52311ed",
+      "source": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv"
+    }
+  ]
+}

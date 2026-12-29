@@ -1,0 +1,3 @@
+temp_C,inlet_kPa,outlet_kPa,gas_flow_kmol_h,gas_CO2_mol_fraction,upstream_water_removed_kg_h,actual_m3_s_inlet,isothermal_fixed_vapor_kW,ratio_to_385kW
+91,40,100,2726,0.112,0,57.316261937,2100.7343839,5.4564529453
+29,40,100,339.29144121,0.89985175845,42997.222965,5.919256995,216.95041296,0.56350756614

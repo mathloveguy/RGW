@@ -1,0 +1,5 @@
+stage,n,denominator,match_within_000055,worst_fraction_error,implied_peak_RH_pct
+uptake,151,740,151,5.1351351351e-05,74.3034
+uptake,151,800,43,0.0006,80.328
+release,113,740,113,5.4054054054e-05,99.3968
+release,113,800,25,0.0006,107.456

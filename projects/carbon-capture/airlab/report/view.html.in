@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Air capture | Regional calculator</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#14333d;background:#f9faf6;font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}main,header>div{max-width:1140px;margin:auto;padding:27px 4vw}header{background:#0c3841;color:#fff;box-shadow:inset 0 -4px #a5dbba}
+h1,h2{font:normal 2.6rem/1.09 Georgia,serif;letter-spacing:-.035em;margin:11px 0}h2{font-size:1.76rem}header p{color:#d5e8e8;max-width:770px;margin:9px 0;font-size:.95rem}
+small,.tag{letter-spacing:.1em;text-transform:uppercase;font-weight:650;font-size:.73rem}small{color:#a5dbba}.tag{color:#23594f}
+p{margin:.5em 0 1em}a{color:#086451}input,select,button{font:inherit;color:inherit;background:white;border:1px solid #b0c3bf;border-radius:5px;padding:9px;width:100%;min-width:0}
+button{cursor:pointer;font-weight:bold;font-size:.9rem;background:#0c574d;color:white}button:hover{background:#07342d}label{font-size:.86rem;font-weight:600}label input,label select{display:block;font-weight:400;font-size:.93rem;margin-top:5px}
+.row,.stats{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:13px;align-items:end}
+.stats{grid-template-columns:repeat(3,minmax(0,1fr));margin:20px 0 5px;border-top:2px solid #28655b;border-bottom:1px solid #a3b7b3;align-items:stretch}
+.stats>div{padding:15px 0;overflow-wrap:anywhere}.stats strong{font:normal clamp(1.6rem,4vw,2.5rem)/1.3 Georgia,serif;display:block;letter-spacing:-.03em}.stats span{color:#49645f;font-size:.84rem}
+.warn{color:#98451c}.good{color:#09634e}.meta{font-size:.89rem;color:#405b5d}#status{font-weight:550}section{border-bottom:1px solid #a3b7b3;padding:22px 0}section:first-child{padding-top:0}.split{display:grid;grid-template-columns:1.1fr 1fr;gap:32px}
+table{border-collapse:collapse;width:100%;font-size:.91rem}td,th{border-bottom:1px solid #d2dcd8;padding:8px 4px;text-align:right}td:first-child,th:first-child{text-align:left}th{background:#edf2ef;font-weight:600;font-size:.85rem}tbody tr:last-child td{border-bottom:none}
+#bars{display:flex;border-radius:2px;overflow:hidden;margin:12px 0 8px;height:13px}.sw{display:inline-block;width:10px;height:10px;margin-right:7px;border-radius:2px}.quiet{font-weight:inherit;background:transparent;color:#116352;padding:0;border:0;text-align:left}.quiet:hover{color:#12333b;background:#c1e5df}
+#table{max-height:425px;overflow:auto}#table th{position:sticky;top:0;z-index:1}#table td{white-space:nowrap}
+summary{cursor:pointer;color:#07584c;font-weight:600}details{padding:12px 0}input:disabled{background:#e8efeb}
+@media(max-width:720px){.row{grid-template-columns:1fr 1fr}.stats{gap:8px}.split{grid-template-columns:1fr;gap:14px}h1{font-size:2.1rem}.tag,.stats span{font-size:.72rem}.stats strong{font-size:1.42rem}td{font-size:.84rem}main{padding-top:16px}}
+@media(max-width:430px){.stats{grid-template-columns:1fr}.stats>div{padding:4px 0}.stats strong{display:inline-block;min-width:5em;margin-left:.3em}}
+</style>
+<header><div><small>Resolve Global Warming &nbsp; / &nbsp; Direct air capture &nbsp; / &nbsp; 2025 weather</small>
+<h1>What would removal cost here?</h1>
+<p>Explore 42 locations at 420 ppm. These engineering scenarios assume a material response that has yet to be measured. A passing cycle is only the first test.</p></div></header>
+<main>
+<section>
+<div class="row">
+<label>Outdoor air<select id="site"></select></label>
+<label>Plant<select id="plant"><option value="engineering">Engineering</option><option value="cost_down">Cost-down</option><option value="adverse">Adverse</option></select></label>
+<label>Regeneration<select id="hot"><option value="98_24_6">98 °C · 24 / 6 kPa</option><option value="112_same">112 °C · 60 / 18 kPa</option></select></label>
+<label>Thermal aging<select id="age"><option value="dry">Dry stress</option><option value="humid">Humid stress</option><option value="cycle_cap">Fixed life</option></select></label>
+</div><p class="meta" id="climate"></p>
+<div class="row">
+<label>Heat source<select id="source"><option value="hp">Heat pump</option><option id="boiler" value="gas">Gas boiler</option></select></label>
+<label>Storage route<select id="route"><option value="100">100 miles</option><option value="50">50 miles</option><option value="500">500 miles</option><option value="0">At site</option></select></label>
+<label>Power · USD/MWh<input type="number" id="price" min="0" step="any"></label>
+<label>Grid · kg CO₂e/MWh<input type="number" id="grid" min="0" step="any"></label>
+</div>
+<details><summary>Medium, heat price and reset</summary>
+<div class="row"><label>Formed medium · USD/kg<input id="media" type="number" min="0" step="any"></label>
+<label>Heat · USD/GJ<input id="gas" type="number" min="0" step="any"></label>
+<button id="reset">Reset inputs</button><button id="free">Free medium</button></div>
+<p class="meta">Price edits keep performance, equipment and embodied emissions unchanged. Selecting another site resets local prices and grid emissions. Changing plant resets the medium price.</p></details>
+<div id="metrics" class="stats" aria-live="polite"></div><p id="status" role="status"></p>
+<p id="note" class="meta"></p>
+</section>
+<section class="split">
+<div><h2>Cost per tonne delivered</h2><div id="bars"></div><table><tbody id="ledger"></tbody></table></div>
+<div><h2>Removal test</h2><table><tbody id="resources"></tbody></table><p class="meta" id="explain"></p></div>
+</section>
+<section><h2>Compare all climates</h2>
+<p class="meta">This comparison uses the original local prices, grids and medium for the selected plant, heat supply, cycle, aging and route. Your manual price edits apply only to the panel above. Select a location to inspect it. A dash means the row is ineligible or lacks a price.</p>
+<div id="table"><table><thead><tr><th>Location</th><th>USD/MWh</th><th>Gate $/t</th><th>Net t/t</th><th>Stored $/net t</th></tr></thead><tbody id="list"></tbody></table></div>
+</section>
+<p class="meta">100,000 tonnes per year of conditioned CO₂. One modeled heat source, a liquid-ring pump with a separate purge train, refrigerated seal water and no sales or tax credits. A U.S. plant and storage budget is transferred across markets. Annual national grids and tariff proxies do not establish a local offer. A route length changes the storage cost allowance only.</p>
+<p class="meta"><a href="README.md">Research guide</a> · <a href="service/README.md">Assumptions</a> · <a href="service/costs.csv">All rows</a> · <a href="worldpower/sources.md">Tariffs</a> · <a href="worldgrid/README.md">Grid factors</a> · <a href="https://power.larc.nasa.gov/">NASA POWER</a></p>
+<p class="meta">Grid factors adapted from <a href="https://ember-energy.org/data/yearly-electricity-data/">Ember Yearly Electricity Data</a> and IEA via <a href="https://data.worldbank.org/indicator/EG.ELC.LOSS.ZS">World Bank WDI</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Delivery-loss calculations by RGW. <a href="worldgrid/NOTICE.md">Credit and modifications</a>. Meteorology from the NASA POWER Project.</p>
+</main><script>
+'use strict';
+const D=/*DATA*/;
+const el=id=>document.getElementById(id), val=id=>el(id).value, set=(id,t)=>el(id).textContent=t;
+const fmt=(v,d=0)=>Number.isFinite(v)?v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d}):'—';
+const usd=v=>Number.isFinite(v)?'$'+fmt(v,2):'—';
+const keys=Object.keys(D.places).sort((a,b)=>D.places[a].label.localeCompare(D.places[b].label));
+const decode=v=>v&&Object.fromEntries(D.columns.map((x,i)=>[x,v[i]]));
+function row(s){return decode(D.rows[[s,val('hot'),val('plant'),val('source'),val('age')].join('/')]);}
+function value(r,price,grid,heat,media,route){
+ const delta=(price-r.tariff)*r.grid_kWh/1000+heat*r.gas_GJ-(r.energy-r.tariff*r.grid_kWh/1000);
+ const effect=(media-r.material_USD_kg)*r.gate_per_media_USD_kg;
+ const gate=r.gate+delta*r.utility_factor+effect;
+ const net=r.net+(r.grid-grid)*r.grid_kWh/1e6;
+ return {gate,net,stored:gate+route,unit:net>0?(gate+route)/net:null,delta,effect};
+}
+function events(resetLocal=false,resetMedium=false){
+ const s=val('site'),p=D.places[s];
+ if(resetLocal){
+   el('price').value=p.power;el('grid').value=p.grid;el('gas').value=p.gas??'';
+   el('boiler').disabled=p.gas==null;if(p.gas==null)el('source').value='hp';
+ }
+ el('gas').disabled=val('source')!=='gas';
+ const r=row(s),q=D.status[s+'/'+val('hot')],fee=D.fees[val('route')];
+ if(resetMedium||val('media').valueOf()==='')el('media').value=r?r.material_USD_kg:'';
+ set('climate',p.iso+' · '+p.climate+' · '+fmt(p.hours)+' weather hours in range · '+fmt(p.pc,1)+' Pa median CO₂ · '+p.area+' electricity proxy · '+p.year+' national grid');
+ set('note','');set('explain','');for(let name of ['bars','resources','ledger','metrics'])el(name).innerHTML='';
+ const a=['price','grid','gas','media'].map(k=>el(k).disabled?0:val(k)===''?NaN:+val(k));
+ const miss=a.some(x=>!Number.isFinite(x)||x<0||x>1e6);
+ const ok=r&&r.qualify;
+ el('status').className='warn';
+ if(!r)set('status',q[0]!=='pass'?'Receiver failed the '+q[0]+' check. No cost is reported.':'No local fuel series for this case.');
+ else if(!ok)set('status','Finished recovery is '+fmt(r.finished*100,3)+'%. This falls below 74.5%. No qualifying cost.');
+ else if(miss)set('status','Use a number between zero and one million for each active input.');
+ else{
+  const z=value(r,...a,fee);
+  const info=(k,v,u)=>'<div><div class="tag">'+k+'</div><strong>'+v+'</strong><span>'+u+'</span></div>';
+  el('metrics').innerHTML=info('Plant gate',usd(z.gate),' / delivered t')+info('Net removed',fmt(z.net,3),' t per delivered t')+info('With storage',usd(z.unit),' / net t');
+  const useful=z.net>0;
+  set('status',useful?'Positive modeled removal. '+(z.gate>5?'The gate price is '+fmt(z.gate/5,1)+' times the $5 target.':'Verify all inputs before drawing a conclusion.'):'No net removal. Modeled emissions meet or exceed the amount retained.');
+  set('note','The receiver reaches '+fmt(q[1]*100,3)+'% minimum dry purity. After finishing, recovery is '+fmt(r.finished*100,3)+'%. Storage adds '+usd(fee)+' per delivered tonne.');
+  el('status').className=useful?'good':'warn';
+  const costs=[['Capital including initial fill',r.capital,'#11665d'],['Fixed operations',r.fixed,'#294758'],['Maintenance parts',r.maintenance,'#6a9291'],['Power and heat',r.energy+z.delta,'#c67c36'],['Replacement and disposal',r.chemistry_spend,'#895492'],['Water and consumables',r.water+r.consumables,'#6576a5'],['Monitoring and retirement',r.monitoring+r.retirement,'#999b67']];
+  if(Math.abs(z.effect+z.delta*(r.utility_factor-1))>1e-6)costs.push(['Medium and startup adjustments',z.effect+z.delta*(r.utility_factor-1),'#9d463d']);
+  const line=(k,v)=>'<tr><td>'+k+'</td><td>'+v+'</td></tr>';
+  const total=costs.reduce((s,x)=>s+Math.max(x[1],0),0);
+  el('bars').innerHTML=costs.map(x=>'<div style="background:'+x[2]+';width:'+Math.max(x[1],0)/total*100+'%"></div>').join('');
+  el('ledger').innerHTML=costs.map(x=>line('<i class="sw" style="background:'+x[2]+'"></i>'+x[0],usd(x[1]))).join('')+line('<b>Plant gate</b>',usd(z.gate));
+  el('resources').innerHTML=[['Grid ceiling for net removal',fmt(r.grid_limit,1)+' kg/MWh'],['Electricity',fmt(r.grid_kWh)+' kWh/t'],['Heat supplied',fmt(r.hot_GJ,2)+' GJ/t'],['Seal water bleed',fmt(r.blowdown_m3,2)+' m³/t'],['Installed plant',usd(r.plant_MUSD)+' M'],['Medium used',fmt(r.media_use,2)+' kg/t'],['Free energy and lasting medium',usd(r.free_immortal_no_meter)+'/t']].map(x=>line(...x)).join('');
+  set('explain','The last row keeps the installed equipment and labor while removing power and heat bills and giving the plant a free medium lasting its full life. The original cost structure is retained for this diagnostic.');
+ }
+ const list=keys.map(k=>{let x=row(k),v=x&&x.qualify?x:null;return [k,v,v&&v.net>0?(v.gate+fee)/v.net:null];});
+ list.sort((a,b)=>(a[2]??Infinity)-(b[2]??Infinity));
+ el('list').innerHTML=list.map(([k,v,n])=>'<tr><td><button class="quiet" data-place="'+k+'">'+D.places[k].label+'</button></td><td>'+fmt(D.places[k].power,2)+'</td><td>'+usd(v?.gate)+'</td><td>'+fmt(v?.net,3)+'</td><td>'+usd(n)+'</td></tr>').join('');
+}
+el('site').innerHTML=keys.map(k=>'<option value="'+k+'">'+D.places[k].label+' · '+D.places[k].iso+'</option>').join('');
+el('site').value='marseille';
+el('list').onclick=e=>{if(e.target.dataset.place){el('site').value=e.target.dataset.place;events(true,true);el('site').focus();window.scrollTo(0,0);}};
+for(let k of ['site','plant','hot','age','source','route'])el(k).onchange=()=>events(k==='site',k==='plant'||k==='site');
+for(let k of ['price','grid','gas','media'])el(k).oninput=()=>events();
+el('reset').onclick=()=>events(true,true);
+el('free').onclick=()=>{el('media').value=0;events()};
+events(true,true);
+</script></html>

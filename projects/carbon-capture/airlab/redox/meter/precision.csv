@@ -1,0 +1,3 @@
+dry_mass_mg,mass_error_mg,net_gain_error_mg,carbon_error_umol,qC_error,qW_error,minimum_mass_for_C01_W035_mg,duration_min,ppm_offset_if_no_other_carbon_error,clock_s_if_no_other_carbon_error,clock_s_for_W01,water_target_mg
+65,0.1,0.1,5.5,0.095531587057,0.30796279055,62.1,82.8035,1.6250487036,20.18395805,0.38123611686,2.4432534068
+37.4,0.05,0.05,3,0.08969210174,0.28391210634,33.55,47.64386,1.5405177307,11.009431663,0.21935739647,1.4058104217

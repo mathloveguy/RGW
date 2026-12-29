@@ -1,0 +1,2 @@
+PC_out_Pa,PW_out_Pa,mol_condensed,kJ,base_kWh_t,saving_kWh_t,dissolved_fraction,coolant_kg_mol,outlet_C,dew_C,warm_liquid_C,cold_in_C,pump_kWh_t,usable_fraction,net_kWh_t,saving_USD_t,max_parasitic_J_mol
+7488.263893,3169.824486,0.7583120164,34.51626403,165.388107,7.26706506,3.478155645e-05,0.7135033625,25,35.45629233,33.57314719,22,0.0900693616,0.4204605273,3.017643395,0.256801453,478.0979172

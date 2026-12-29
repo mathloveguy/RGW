@@ -1,0 +1,16 @@
+metric,value
+air_all_modules_m3_s,92.16
+equivalent_bed_area_m2,1304.2384733
+packed_kg,13772.758278
+charge_USD_2019_geometry,105237.646
+charge_USD_2019_source,105000
+contactor_per_equivalent_plate_m2,1135.28619
+contactor_per_contact_set,41130.10909
+blower_per_nominal_air_m3_s,9414.3752988
+blower_per_fan,24100.800765
+switching_per_contact_set,42934.061243
+condensers_per_contact_set,8731.1284208
+vacuum_per_nominal_tpy,266.82672578
+heat_pump_EPC_optional_USD_2025,466285.55252
+all_installed_ex_heat_source_ex_first_fill_USD_2025,6740870.5105
+maintenance_only_if_TPC_equals_installed_USD_t,105.32610173
