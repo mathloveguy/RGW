@@ -39,10 +39,14 @@ def slurry_water(s): return LIME * (1 - s) / s         # m3 per t CO2 at solids 
 
 # ---------------------------------------------------------------- cost
 def puro(q): return 1.13 * 4 * (.9 / 4) ** min(1, max(0, math.log10(q / 1e5)))      # N
-CPI = 1.70                                             # U 2004 to 2025 US consumer prices, recalled
+# Plant-cost index to 2025 (../basis/README.md, ../basis/indices.csv): CEPCI 807.7 (2025) / 541.7 (2016), chained before 2016 with
+# the machinery producer price index WPU114 (2016 = 228.0) [N; chaining A]
+WPU = {2004: 160.1, 2005: 168.6, 2014: 222.8}
+def to2025(year): return 807.7 / 541.7 * 228.0 / WPU[year]
 ACRE = 4046.86
-LINED_DOC = 1e5 / ACRE * CPI                           # S waterworld, low end of $100,000-200,000 an acre, 2004, no land
-LINED_MIN, LINED_FULL = 32000 / ACRE, 114000 / ACRE    # N ../inplace (DOE algae pond slides)
+LINED_DOC = 1e5 / ACRE * to2025(2004)                  # S waterworld, low end of $100,000-200,000 an acre, no land; source year 2004, x2.12 (../basis/README.md)
+LINED_MIN = 32000 / ACRE * to2025(2014)                # N ../inplace (DOE algae pond slides); source year 2014 (A, from the slides' cost tables), x1.53 (../basis/README.md)
+LINED_FULL = 114000 / ACRE * to2025(2014)              # N same slides, fully lined; source year 2014 (A), x1.53 (../basis/README.md)
 CASES = {}
 def case(name, **p):
     """per hectare and year, then per net tonne"""
@@ -141,8 +145,8 @@ FLUX = {t: [flux(t, *v, kg) for kg in (.003, .006, None)] for t, v in TEMPS.item
 def gC(g): return g * 365.25 * 44.01 / 12.011 / 100     # g C/m2/day to t CO2/ha/y
 POND = (gC(9), gC(13), gC(21))                          # S osti slide 11, 1-acre pond points at pH 12.3-12.6, read off the chart
 CASCADE = 147 * .4397 * 365.25 / 100                    # S Mayes 2018 Table 1, Howden Burn median 147 g CaCO3/m2/day
-# published pond cost formula: S TWDB report (Mickley 2006), 100 acres, 3 ft dike, contingency 1 (A); 2005 to 2025 prices x1.65 (U)
-def mickley(mil): return (5406 + 465 * mil + .931 * 1000 + 217.5 * 3) * (1 + .155 * 3 / 10) / ACRE * 1.65
+# published pond cost formula: S TWDB report (Mickley 2006), 100 acres, 3 ft dike, contingency 1 (A); source year 2005 (A), x2.02 to 2025 (../basis/README.md)
+def mickley(mil): return (5406 + 465 * mil + .931 * 1000 + 217.5 * 3) * (1 + .155 * 3 / 10) / ACRE * to2025(2005)
 EARTH, GEO = mickley(0), mickley(60)
 case("check: documented, humid, lined", **dict(DOCP, evap=0))
 case("check: documented, humid, unlined at published earthworks", **dict(DOCP, evap=0, pond=EARTH))
@@ -152,6 +156,7 @@ case("check: favorable, humid, unlined, published earthworks", **dict(FAVP, pond
 case("check: favorable, arid, unlined, published earthworks", **dict(FAVP, **ARID, pond=EARTH))
 case("check: favorable, arid, cheapest lined pond", **dict(FAVP, **ARID, pond=LINED_MIN))
 case("check: favorable, humid, published geomembrane pond", **dict(FAVP, pond=GEO))
+case("check: favorable, arid, published geomembrane pond", **dict(FAVP, **ARID, pond=GEO))
 CEIL = 5000 * .22 / CASES["favorable, humid, unlined"]["scale"]
 case("check: favorable, humid, unlined, at the 0.22 Mt ceiling", **dict(FAVP, area=CEIL))
 case("check: favorable, humid, unlined, uptake 174 (pond mean at pH 12.5)", **dict(FAVP, up=POND[1]))
@@ -202,20 +207,21 @@ if __name__ == "__main__":
     HEAD = "route,variant,evidence_class,basis_year,gross_cost_usd_per_t,net_factor,net_cost_usd_per_net_t,lowest_credible_usd_per_net_t,durability_class,scale_mt_per_yr_at_that_cost,items_included,items_missing,binding_constraint,source_keys,tag".split(",")
     INC = "earthworks; liner where named; slurry pipes; upkeep; land; pumping; crust breaking; make-up water in arid cases; closure; staff and sampling; overhead; published registry fee; baseline; energy emissions"
     MISS = "no site; uptake on lime slurry unmeasured; overflow treatment and storm storage; dust when dry; wildlife deterrence; permits; loss of any cement or desulfurization use; freezing"
+    YEAR = "2025 (undated $0.5/m2 earthworks and study assumptions read as 2025)"
     led = []
     for n in ("documented-worst, arid", "central, humid", "central, arid", "favorable, humid, unlined", "favorable, arid, unlined", "favorable, humid, minimal liner"):
         c = CASES[n]; un = "unlined" in n
-        led.append(["pools", "lime slurry in shallow pools, " + n, "AI calculation", "mixed 2004-2025", f"{c['total']*c['factor']:.1f}", f"{c['factor']:.2f}", f"{c['total']:.1f}", f"{c['total']:.1f}", "A", f"{c['scale']:.2f}", INC,
+        led.append(["pools", "lime slurry in shallow pools, " + n, "AI calculation", YEAR, f"{c['total']*c['factor']:.1f}", f"{c['factor']:.2f}", f"{c['total']:.1f}", f"{c['total']:.1f}", "A", f"{c['scale']:.2f}", INC,
             ("liner (Chinese Class II rule requires one); " if un else "") + MISS, "area cost against a surface-limited uptake; no verified idle slurry supply", "osti_pond;miit2010;gb18599;waterworld;patent6310129;n_leachate;n_reconcile_lime;n_sites", "D on A"])
     c = CASES["PAPER CASE: favorable, 25,000 ha, pond and pipes free"]
-    led.append(["pools", "PAPER CASE: favorable, humid, 25,000 ha, pond and pipes paid by others", "PAPER CASE; AI calculation", "mixed 2004-2025", f"{c['total']*c['factor']:.1f}", f"{c['factor']:.2f}", f"{c['total']:.1f}", "", "A", f"{c['scale']:.2f}",
+    led.append(["pools", "PAPER CASE: favorable, humid, 25,000 ha, pond and pipes paid by others", "PAPER CASE; AI calculation", YEAR, f"{c['total']*c['factor']:.1f}", f"{c['factor']:.2f}", f"{c['total']:.1f}", "", "A", f"{c['scale']:.2f}",
         "land; pumping power; crust breaking; closure; staff and sampling; overhead; published registry fee; baseline", "earthworks; liner; slurry pipes; upkeep; site; about 7 Mt of dry lime a year; " + MISS, "paper only: no plant would build 250 km2 of pools for its own use", "n_reconcile_lime", "D on A"])
-    led.append(["pools", "PAPER CASE (superseded): earlier shallow-pool figure rebuilt", "PAPER CASE; AI calculation", "mixed 2014-2025", f"{OLD*.8245:.1f}", "0.82", f"{OLD:.1f}", "", "A", "1 (assumed)",
+    led.append(["pools", "PAPER CASE (superseded): earlier shallow-pool figure rebuilt", "PAPER CASE; AI calculation", "2025 (nominal: superseded figure on assumed prices, not restated)", f"{OLD*.8245:.1f}", "0.82", f"{OLD:.1f}", "", "A", "1 (assumed)",
         "dikes at $0.25/m2; $0.3 lump for labor, pumping and crust; lean monitoring; overhead",
         "liner; slurry pipes; land; closure cover; published registry fee; crust breaking; upkeep; site staff; air-side resistance; make-up water; permits; overflow treatment; site; measured uptake", "paper only", "n_challenge", "D on A"])
     for n in ("check: favorable, humid, unlined, published earthworks", "check: favorable, humid, unlined, uptake 174 (pond mean at pH 12.5)"):
         c = CASES[n]
-        led.append(["pools", "lime slurry in shallow pools, " + n, "AI calculation", "mixed 2004-2025", f"{c['total']*c['factor']:.1f}", f"{c['factor']:.2f}", f"{c['total']:.1f}", "", "A", f"{c['scale']:.2f}", INC,
+        led.append(["pools", "lime slurry in shallow pools, " + n, "AI calculation", YEAR, f"{c['total']*c['factor']:.1f}", f"{c['factor']:.2f}", f"{c['total']:.1f}", "", "A", f"{c['scale']:.2f}", INC,
             "liner (Chinese Class II rule requires one); " + MISS, "paper only" if c['total'] < 10 else "earthworks price", "osti_pond;twdb_ponds", "D on A"])
     for r in led:
         if float(r[6]) <= 5 or "superseded" in r[1]: r[11] = "PAPER CASE, missing: " + r[11]

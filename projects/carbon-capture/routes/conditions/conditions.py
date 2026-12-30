@@ -45,7 +45,7 @@ ROWS = [
  ["Lime slurry pools",
   "CO2 uptake per m2 of water; pond price",
   "511 t CO2/ha/y at $0.5/m2 earthworks, unlined [N]", "163 t/ha/y at $0.5/m2 earthworks [N]",
-  f"about {POOL20} t/ha/y at $0.5/m2 [D]; 117 gives $13, but $35 at $3/m2 and $77 or more lined [N]",
+  f"about {POOL20} t/ha/y at $0.5/m2 [D]; 117 gives $13, but $41 at the published earthworks price of $3.64/m2 and $113 or more lined [N]",
   "110-172 by theory; one-acre salty pond without lime 120-281 (middle 174); none for stirred lime slurry [N]",
   "field pond, not this material", x(13), "a",
   "outdoor boxes with slurry tanks, then a year in lined test pools", "$35k (test L3); $100-200k, which the note says is not worth buying for $5",

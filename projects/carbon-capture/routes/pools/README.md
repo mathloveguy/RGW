@@ -8,13 +8,13 @@
 
 | $/net t | Unlined | Lined |
 |---|---:|---:|
-| Documented (uptake of a flat wetland) | 1,580 / 3,159 (published earthworks) | 11,600 / 13,100 (published lined price) |
-| Central (53 t/ha/y) | 124 / 268 ($1/m2) | **295 / 439** (cheapest lined, $7.91) |
-| Favorable (117 t/ha/y) | **13 / 22** ($0.5/m2); 35 / 44 (published $3) | 77 / 86 (cheapest lined); 52 humid ($5, unsupported) |
+| Documented (uptake of a flat wetland) | 1,749 / 3,328 (published earthworks) | 14,200 / 15,800 (published lined price) |
+| Central (53 t/ha/y) | 124 / 268 ($1/m2) | **398 / 542** (cheapest lined, $12.1) |
+| Favorable (117 t/ha/y) | **13 / 22** ($0.5/m2); 41 / 49 (published $3.6) | 113 / 122 (cheapest lined); 166 / 175 (published sheet); 52 humid ($5, unsupported) |
 
 2. **Free pumping is real but worth about $0.05.** The cost is in the wide shallow surface.
 3. **The water surface limits uptake.** Flat clean lime water: 110-172 t/ha/y by theory over 10-30 C and light to strong wind; 117 is the 15 C light-wind value, not an upper bound. $10 needs 163 (at $0.5 earthworks) and $5 needs 511.
-4. **China's waste-storage standard requires a composite liner for this class.** A published formula gives $15/m2 for the plastic sheet alone: $138 favorable.
+4. **China's waste-storage standard requires a composite liner for this class.** A published formula gives $18/m2 for a pond with the plastic sheet but no clay: $166 favorable.
 5. **Figures under $10 are paper only.** $9.5 if a warm-weather, saline, calcite-free pond rate (174) is taken as the yearly mean, unlined, at $0.5 earthworks. $4.96 at 25,000 ha with others paying for ponds, pipes and upkeep: **PAPER CASE**, leaving out earthworks, liner, pipes, upkeep, permits, overflow, freezing, wildlife protection, a site and about 7 Mt of lime a year.
 
 ## 1. How the waste arises
@@ -47,15 +47,15 @@ Wuhai has 3,025 mm of evaporation and 161 mm of rain [N]: a net loss near 2 m a 
 
 | $ per net tonne, 5,000 ha, humid [D] | Favorable | Central |
 |---|---:|---:|
-| Earthworks and liner ($0.5 / $7.91 per m2) | 3.5 | 134 |
-| Slurry pipes; upkeep | 2.1; 0.7 | 16; 40 |
+| Earthworks and liner ($0.5 / $12.1 per m2) | 3.5 | 205 |
+| Slurry pipes; upkeep | 2.1; 0.7 | 16; 59 |
 | Land; pumping | 0.4; 0.05 | 9; 0.2 |
 | Crust breaking; closure cover | 1.4; 0.7 | 25; 17 |
 | Staff and sampling; registry fee | 2.0; 1.5 | 13; 2.7 |
-| Overhead | 1.1 | 38 |
-| **Total** (net factor 0.92 / 0.84) | **13.4** | **295** |
+| Overhead | 1.1 | 52 |
+| **Total** (net factor 0.92 / 0.84) | **13.4** | **398** |
 
-- **Pond price:** $100,000-200,000 an acre with liner and monitoring ([WaterWorld 2004](https://www.waterworld.com/municipal/drinking-water/article/16192584/research-program-to-examine-inland-desalination-technologies)), $42/m2 or more today [S, D]. The favorable $0.5 rests on an undated fish-pond price [U].
+- **Pond price:** $100,000-200,000 an acre with liner and monitoring ([WaterWorld 2004](https://www.waterworld.com/municipal/drinking-water/article/16192584/research-program-to-examine-inland-desalination-technologies)), $52/m2 or more today [S, D]. The favorable $0.5 rests on an undated fish-pond price [U].
 - **Rule:** China's [GB 18599-2020](https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/gthw/gtfwwrkzbz/202012/W020250717557824114044.pdf) puts waste with leachate outside pH 6-9 in Class II: 1.5 mm plastic sheet over 0.75 m of compacted clay, leak monitoring, layered cover [S]. One unlined store was ordered removed [N].
 - **Baseline:** 5, 12 and 25% deducted for carbonation in an ordinary deep pond. Lime diverted from cement or desulfurization loses an equal avoided emission [N]; none is charged.
 - **Free-handling ruling:** pumping to the plant's edge is admitted; pipes, added area, raking, cover and monitoring are not. Sparing a *future* 3 m pond would lower favorable to $10.9, or $31 with a $5 liner [D on A].
@@ -64,7 +64,7 @@ The earlier $2.7 omitted the published fee, air-side resistance, real earthworks
 
 ## Against thin lime on open ground
 
-[Thin lime](../replication/reconcile_lime/README.md) is $14.5 humid and $19.9 dry favorable at 5,000 ha ($12.7 / $17.5 at 25,000). Pools at $0.5 earthworks look like a tie or slightly lower (13.4 humid). At the published $3 they are $35, and at the located 0.22 Mt ceiling $16.6 even at $0.5. **Thin lime stays the lower paper case:** it does not rest on an unsupported pond price or need a wet store that the Chinese standard would require to be lined.
+[Thin lime](../replication/reconcile_lime/README.md) is $14.5 humid and $19.9 dry favorable at 5,000 ha ($12.7 / $17.5 at 25,000). Pools at $0.5 earthworks look like a tie or slightly lower (13.4 humid). At the published $3.6 they are $41, and at the located 0.22 Mt ceiling $16.6 even at $0.5. **Thin lime stays the lower paper case:** it does not rest on an unsupported pond price or need a wet store that the Chinese standard would require to be lined.
 
 ## Deciding measurement
 
@@ -72,7 +72,7 @@ One year of CO2 uptake per square metre of fresh slurry beside a wet plant: line
 
 ## Sentence for the summary
 
-> "Keeping waste lime as a slurry in shallow pools does not rescue the $5 target: the free pumping is worth cents and the flat water surface limits uptake. An AI desk model gives about $13-35 per net tonne humid with every input favorable and no liner, $50 to $140 with one, and $300-440 centrally with one. Figures below $10 are paper only, and the earlier $2.7-6 is withdrawn."
+> "Keeping waste lime as a slurry in shallow pools does not rescue the $5 target: the free pumping is worth cents and the flat water surface limits uptake. An AI desk model gives about $13-41 per net tonne humid with every input favorable and no liner, $110-170 with one (more in a dry climate), and $400 (humid) to $540 (dry) centrally with one. Figures below $10 are paper only, and the earlier $2.7-6 is withdrawn."
 
 ## Limits
 
@@ -86,13 +86,16 @@ Pond, pipe and water prices are not quotes. The favorable case stacks good assum
 - **Is $13 the floor?** No. It omits overflow, freezing, permits, a site and lost cement use; its 0.54 Mt exceeds the 0.22 Mt ceiling (there $16.6); and its $0.5 earthworks is below a [published formula](https://www.twdb.texas.gov/publications/reports/contracted_reports/doc/2005483027_evapponds.pdf) ($3 unlined, $15 with sheet; 10-100 acres; price factor assumed).
 - **Baseline** may be generous: a stockpile exposed for centuries carbonates more.
 - **Not checked:** the ministry plan, patent, thesis, California order, WaterWorld price; recalled reaction constants.
+- **Script update, 31 Dec 2026:** both CSVs reproduce byte for byte; inputs equal the old ones x1.53, x2.02, x2.12; one case added; low ends, paper cases and thresholds unchanged; ledger header and PAPER CASE rows hold. The older figures above in this section are pre-update. Corrected the summary sentence (lined was $50-170, resting on the unsupported $5 liner at its low end; central mixed humid and dry).
 
 
 ## Later finding: dollar basis (31 Dec 2026)
 
-An AI check, not expert review. `pools.py`, `cases.csv` and `ledger.csv` are unchanged, so **the figures above mix dollar years**. The restated figures below were computed in a scratch copy, with the plant-cost and general price indices of the [basis note](../basis/README.md).
+**Update, same day:** the script and CSVs were then changed to these inputs, so the body above and the ledger now carry the 2025-dollar figures; the "Independent check" section still quotes the old ones.
 
-| Input | Dollar year | In the script | Restated here |
+An AI check, not expert review. The figures first published here mixed dollar years. They were restated with the plant-cost and general price indices of the [basis note](../basis/README.md).
+
+| Input | Dollar year | In the first script | Now |
 |---|---|---|---|
 | Cheapest lined pond, $7.91/m2; full liner, $28.17 | 2014 (the slides' cost tables say 2014$; the pond line itself is undated) [S, A] | **not restated** | x1.53 [D]: $12.1, $43.0 |
 | Published earthworks and sheet formula, $2.98 and $14.89 | 2005, from a 2006 source with no stated price year [A] | consumer index, x1.65 | plant index, x2.02 [D]: $3.64, $18.19 |
@@ -102,11 +105,11 @@ An AI check, not expert review. `pools.py`, `cases.csv` and `ledger.csv` are unc
 | Field passes; registry fee | 2025 farm surveys; current fee list [N] | current | unchanged |
 | Other: $1 and $5 pond prices, low pipe price, land, water, power, cover, staff | study assumptions [A] | read as 2025 | unchanged |
 
-| $/net t, humid / dry [D on A] | Above | 2025 dollars |
+| $/net t, humid / dry [D on A] | First figures | 2025 dollars |
 |---|---:|---:|
 | Favorable, unlined ($0.5 to published earthworks) | 13-35 / 22-44 | **13-41 / 22-49** |
 | Favorable, lined, humid (cheapest pond to published sheet) | 77-138 | **113-166** |
-| Favorable, cheapest lined, dry | 86 | **122** |
+| Favorable, lined, dry (same range) | 86-147 | **122-175** |
 | Central ($1 unlined to cheapest lined) | 124-295 / 268-439 | **124-398 / 268-542** |
 | Documented, unlined | 1,580 / 3,159 | **1,749 / 3,328** |
 | Paper cases (high uptake; ponds and pipes free) | 9.5; 4.96 | 9.5; 4.96 |
