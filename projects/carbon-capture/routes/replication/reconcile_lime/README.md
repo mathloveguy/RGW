@@ -86,3 +86,31 @@ Neither model can settle gain per pass on real paste, drying and crusting, worka
 - **Study's range.** Reconciled favorable $12.7 humid and $17.5 arid lie above its one-at-a-time $3-11 and $5-16 because several inputs move together, mainly charged cake movement ($6.6 / $9.6 with loading only).
 
 Files: [`reconcile.py`](reconcile.py), [`bridge.csv`](bridge.csv), [`quote.csv`](quote.csv), [`ledger.csv`](ledger.csv) (rows for the study's merged ledger), [`sources.csv`](sources.csv). Reproduce with `python3 -B reconcile.py`.
+
+## Later finding: dollar basis (31 Dec 2026)
+
+AI check; no expert review. The script and ledger are unchanged.
+
+| Priced input of the headline cases | Dollar year | Restated? |
+|---|---|---|
+| Surveyed pass ($66, $38) and cake ($32.6/t) rates | 2025 | not needed |
+| Programme staff $386k and $195k (wage rates) | 2025 | not needed |
+| $93 pass, cake-moving rates, rent, pad, dust, access, sites, cores, other staff terms | none: assumed [A], read as 2025 | no source year to restate from |
+| Registry fees, auditor hours, EUR at 1.13 | fee pages opened in 2026 | kept, as [`routes/basis`](../../basis/README.md) does for current fees |
+| Load-and-haul $1.31 and loading $0.22 per t (study's side of the bridge only) | 2023 mine study | yes, ×1.053 to $1.38 and $0.23 in a scratch copy [D] |
+
+| Figure, humid and arid | Present | Restated [D] | If every cost were 2023 dollars [A, stress test] |
+|---|---:|---:|---:|
+| Documented | 248-322 | unchanged | 261-339 |
+| Central | 79-117 | unchanged | 83-123 |
+| Favorable | 12.7-19.9 | unchanged | 13.4-21.0 |
+| Field edge, all four settings | 9.6-17.7 | unchanged | 10.1-18.6 |
+| Paper case, free moving, 25,000 ha humid | 4.98 | unchanged | 5.24 |
+
+The study's $5.1, $52 and $68 also do not move. **For $5, $10 and $20:** no dated input changes any threshold statement, so the basis can be called 2025 dollars with undated assumptions read as such (and current fee pages), but 4.98, 9.6 and 19.9 each sit within about 5% of a line and would cross it if the assumptions were really 2023 prices.
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- **Lined lime pools, restated in 2025 dollars.** The $77-86 quoted above for lined pools becomes $113-166 humid and $122-175 dry on favorable inputs. The unlined low ends, $13 humid and $22 dry, are unchanged ([pools, later finding](../../pools/README.md#later-finding-dollar-basis-31-dec-2026)).

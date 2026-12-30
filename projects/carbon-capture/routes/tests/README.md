@@ -261,6 +261,7 @@ An AI check by a different model, not expert review.
 
 Cross-note audit. The files above are unchanged.
 
+- **Lime pools, restated in 2025 dollars.** These replace the pool costs quoted in this note, whose pond prices mixed dollar years. Favorable unlined: $13-41 humid, $22-49 dry (was 13-35, 22-44). Favorable lined, humid: $113-166 (was 77-138). Central, unlined to lined: $124-398 humid, $268-542 dry (was 124-295, 268-439). The uptake needed for $10 and $5 stays at 163 and 511 t CO2/ha/y ([pools, later finding](../pools/README.md#later-finding-dollar-basis-31-dec-2026)).
 - **Tailings tests.** Enzymes on tailings (C4) are $33 at best on paper, not $8.8, and deposition plots at Mount Keith are $33, not $11.6 ([tailings rebuild](../replication/tailings/README.md)). Neither can open a route at $10.
 - **Slag in seawater (S1).** Ground slag in a power-station or steelworks outfall is now rebuilt at about $168 central (range 122-332; $191 with the time charge) and $39 favorable (33-83; $44), not $86 and $32 ([cooling-water variant](../replication/reconcile_slag/README.md#the-cooling-water-variant)).
 - **Lime slurry pools.** The checked figures ([pools](../pools/README.md)) are now quoted in the update at the top; L3 moved below the line.

@@ -73,7 +73,7 @@ This page lists all 74 notes behind the [summary](README.md) and every route it 
 | [replication/ash](replication/ash/README.md) | Oil-shale ash, rebuilt blind? | About $370 central, $36 best; no documented supply | S/O |
 | [replication/biomass](replication/biomass/README.md) | Buried biomass and biochar, rebuilt blind? | Class B: wood $72-91 central, biochar $112; neither reaches $20 | O/S |
 | [replication/ocean](replication/ocean/README.md) | Ocean nutrients, rebuilt blind? | Iron $161 central, $16 best on 100 years; nothing defensible below $5 | S/O |
-| [pools](pools/README.md) | Waste-lime slurry pools? | $13-35 unlined at best; $295 central | O/S |
+| [pools](pools/README.md) | Waste-lime slurry pools? | $13-41 unlined at best; $124-398 central (humid) | O/S |
 | [review](review/README.md) | What should a reviewer check? | 38 decisive inputs: 4 opened source, 10 derived, 22 assumed, 2 unverified; four numbers to break | O |
 | [roadmap](roadmap/README.md) | Targets of $100, $50, $20? | $200 at best without scarce waste; five options, none recommended | O/S |
 | [sweep](sweep/README.md) | Thirteen more candidates? | None at $5, none left open | O/S |
@@ -115,7 +115,7 @@ This page lists all 74 notes behind the [summary](README.md) and every route it 
 | Natural soda brine to the sea | 389 | none given | 30 ([49 if arsenic is treated](evidence/soda_lakes/README.md)) | 0.065 sustainable at the best large lake | A | distance to sea, arsenic | [hybrids](hybrids/README.md), [soda lakes](evidence/soda_lakes/README.md) |
 | Alkaline effluent no longer neutralized with acid, 20,000 / 100,000 / 500,000 t/y | 290 / 189 / 163 | 68 / 19 / 6.4 | 31 / 10 / 3.6 | 0.015-0.024 at the one works found, at $27-87 | A | size of one site, discharge consent | [rebuilt](replication/effluent/README.md) |
 | Recirculated leachate | no net removal | about 232 (range 140-340) | 13-17 | 0.1-0.4 | A | alkalinity of the water, spreading | [rebuilt](replication/leachate/README.md) |
-| Lime slurry in shallow pools, 5,000 ha | 1,580 or more | 295 humid; 439 dry (lined) | 13-35 humid; 22-44 dry (unlined); about 50-140 lined, humid | at most 0.22 from lime located | A | pond area and liner | [pools](pools/README.md) |
+| Lime slurry in shallow pools, 5,000 ha | 1,749 or more | 124-398 humid; 268-542 dry (unlined to lined) | 13-41 humid; 22-49 dry (unlined); 113-166 humid, 122-175 dry (lined) | at most 0.22 from lime located | A | pond area and liner | [pools](pools/README.md) |
 | Quarry fines in rivers | net source | none can be given; about 470-810 | 25-43 | 0.05, assumed | A | share dissolved by carbonic acid | [rebuilt](replication/riverfines/README.md) |
 | Crushed rock on cropland | no net removal shown | about 417 (837), a planning value | about 127 (180) | 1, assumed | A only if it reaches the sea | share weathered | [rebuilt](replication/croprock/README.md) |
 | Ocean iron, 100-year count | no net removal | 161 | 16 | not established; research only | B for the counted share, mostly C | carbon reaching depth, monitoring | [rebuilt](replication/ocean/README.md) |

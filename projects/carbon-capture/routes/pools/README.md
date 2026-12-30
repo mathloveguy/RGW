@@ -86,3 +86,34 @@ Pond, pipe and water prices are not quotes. The favorable case stacks good assum
 - **Is $13 the floor?** No. It omits overflow, freezing, permits, a site and lost cement use; its 0.54 Mt exceeds the 0.22 Mt ceiling (there $16.6); and its $0.5 earthworks is below a [published formula](https://www.twdb.texas.gov/publications/reports/contracted_reports/doc/2005483027_evapponds.pdf) ($3 unlined, $15 with sheet; 10-100 acres; price factor assumed).
 - **Baseline** may be generous: a stockpile exposed for centuries carbonates more.
 - **Not checked:** the ministry plan, patent, thesis, California order, WaterWorld price; recalled reaction constants.
+
+
+## Later finding: dollar basis (31 Dec 2026)
+
+An AI check, not expert review. `pools.py`, `cases.csv` and `ledger.csv` are unchanged, so **the figures above mix dollar years**. The restated figures below were computed in a scratch copy, with the plant-cost and general price indices of the [basis note](../basis/README.md).
+
+| Input | Dollar year | In the script | Restated here |
+|---|---|---|---|
+| Cheapest lined pond, $7.91/m2; full liner, $28.17 | 2014 (the slides' cost tables say 2014$; the pond line itself is undated) [S, A] | **not restated** | x1.53 [D]: $12.1, $43.0 |
+| Published earthworks and sheet formula, $2.98 and $14.89 | 2005, from a 2006 source with no stated price year [A] | consumer index, x1.65 | plant index, x2.02 [D]: $3.64, $18.19 |
+| Published lined price, $42 | 2004 [S] | consumer index, x1.70 | plant index, x2.12 [D]: $52 |
+| Favorable earthworks, $0.5 | **undated** [U] | taken as current | unchanged; sensitivity below |
+| Slurry pipes, central $0.92 | 2014 Australian prices [N] | already restated, x1.37 | unchanged |
+| Field passes; registry fee | 2025 farm surveys; current fee list [N] | current | unchanged |
+| Other: $1 and $5 pond prices, low pipe price, land, water, power, cover, staff | study assumptions [A] | read as 2025 | unchanged |
+
+| $/net t, humid / dry [D on A] | Above | 2025 dollars |
+|---|---:|---:|
+| Favorable, unlined ($0.5 to published earthworks) | 13-35 / 22-44 | **13-41 / 22-49** |
+| Favorable, lined, humid (cheapest pond to published sheet) | 77-138 | **113-166** |
+| Favorable, cheapest lined, dry | 86 | **122** |
+| Central ($1 unlined to cheapest lined) | 124-295 / 268-439 | **124-398 / 268-542** |
+| Documented, unlined | 1,580 / 3,159 | **1,749 / 3,328** |
+| Paper cases (high uptake; ponds and pipes free) | 9.5; 4.96 | 9.5; 4.96 |
+| Uptake needed for $10 / $5, t/ha/y | 163 / 511 | 163 / 511 |
+
+**If the undated $0.5 is also a 2005 price** (about $1.0 today) [A], favorable unlined starts at $18 humid and $27 dry, the $9.5 paper case becomes $12.5, and $10 / $5 need 229 / 749 t/ha/y. At the published earthworks price, $10 needs 600 (506 before).
+
+**Meaning:** $5 stays out of reach on flat water (110-172 t/ha/y); $10 stays just conceivable only if $0.5 is a current price, and is out of reach on flat water if it is an old one. With the general index for ponds as well, the figures are 13-34 and 22-43 unlined, 101-132 lined and 361 / 505 central lined [D].
+
+Checked by a second AI session (31 Dec 2026): confirmed. All restated figures recomputed in a scratch copy with the same factors; nothing changed. Addition: dry lined favorable is 122-175 (cheapest pond to published sheet).

@@ -84,3 +84,9 @@ The original CSVs reproduced byte for byte. Changes:
 **Dropped too quickly: salt marsh.** Its measured median export, 25 mmol/m2/day [S], is about 3 t/ha/y [D], as large as the strict mangrove gain. A [2026 preprint](https://egusphere.copernicus.org/preprints/2026/egusphere-2026-5782/egusphere-2026-5782.pdf) measured only 3.9 [S], about 0.5 t/ha/y [D], and found more alkalinity released from vegetated than bare mud. Reopening diked marshes to tides deserves a line; methane it stops is avoided emission, not removal.
 
 **For the summary:** Letting tides or trees do the work does not break the answer: mangrove alkalinity costs about $49 a net tonne at best and $1,150 centrally on a modeled gain nobody has measured, with permanence unproven, and iroko trees are capped by calcium supply at about 0.01 t per hectare a year.
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- **Salt marsh, now priced.** The candidate table lists it as not costed. Its alkalinity export is now costed: central $135,000, best $690, with no net removal in the documented case ([salt marsh](../saltmarsh/README.md)). It is dearer than mangroves ($49 best). It borrows the sulfide share of the mangrove model used here.

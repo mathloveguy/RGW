@@ -116,3 +116,9 @@ With one field only, do its row and stop. "I cannot tell from this" is a useful 
 - **Would not open:** US National Academies 2019 and 2022, IPCC AR6 WGIII chapter 12 ([coverage](../coverage/README.md)), Wilson 2014 on Mount Keith ([inplace](../inplace/README.md)), and the [2024 plant-cost index](../basis/README.md), which is assumed. A copy of any would help.
 - **Not done:** no [discharge-records screen](../evidence/effluents/README.md), and the microbe re-analysis awaits the owner's approval of one download. Three [conflicts between notes](../consistency.csv) stay open: churning at Mount Keith, brucite reacted there at slower deposition, and carbide lime already used.
 - **Reproduce:** `python3 -B ../verify_all.py` reruns every script. A match shows that the arithmetic repeats, not that an input is right. The [last recorded run](../summary.csv) may predate the final edits.
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- **Lime pools, restated in 2025 dollars.** These replace the pool costs quoted in this note, whose pond prices mixed dollar years. Favorable unlined: $13-41 humid, $22-49 dry (was 13-35, 22-44). Favorable lined, humid: $113-166 (was 77-138). Central, unlined to lined: $124-398 humid, $268-542 dry (was 124-295, 268-439). The uptake needed for $10 and $5 stays at 163 and 511 t CO2/ha/y ([pools, later finding](../pools/README.md#later-finding-dollar-basis-31-dec-2026)).

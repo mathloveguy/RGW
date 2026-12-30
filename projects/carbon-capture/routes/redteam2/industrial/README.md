@@ -86,3 +86,9 @@ Run `python3 -B attempt.py`; it writes [`results.csv`](results.csv) and [`ledger
 - **Dropped candidates:** gypsum on residue was dropped a little quickly. The $117 is bought gypsum in a flue-gas scheme; waste gypsum beside a refinery would avoid the purchase, and addition worked in an [outdoor pilot](https://doi.org/10.1016/j.jhazmat.2016.12.020) [S, abstract]. It still means moving 3.9 t of gypsum per tonne of CO2 and losing soda [S]; not priced. The other drops seem reasonable; their sources were not re-opened.
 
 **Reconciled** figures are in the result table. **Sentence for the summary:** Using machines that industry already runs on red mud, oil-shale ash or crushed concrete found no documented additional removal at $20 per net tonne or less; the lowest figure, about $20 for farming red mud, is an unmeasured ceiling with no identified unfarmed site.
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- **Gypsum on red mud, now priced.** The check said this candidate was dropped a little quickly. It is now costed: central $2,980, best $44, with no net removal in the documented case ([gypsum](../gypsum/README.md)). It is dearer than farming the mud without gypsum ($20 best), so the verdict stands.

@@ -106,3 +106,10 @@ An AI check against the notes, not an expert review. Nothing was measured and no
 - **Classes (old -> new):** a 4 -> 3, b 4 -> 2, c 1, d 5 -> 1, e 11 -> 18. Class d now means $5 would follow if the effect were real, which holds only for microbes. The resin, the film and phosphate miss $5 even at their best assumed inputs; buried wood stays at $5.5 with free handling; no note states a ceiling for cooling-water slag.
 - **Machines:** ideal energy $5.9 -> $6.0 (the old sum mixed 95% and pure CO2), or about $5.5 with real-gas compression, my own calculation. The capital factor of 10 compares 2016 with 2025 dollars; in like dollars it is about 15.
 - **Not checked:** the notes' own inputs, and whether the test costs are realistic.
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- **Lime pools, restated in 2025 dollars.** These replace the pool costs quoted in this note, whose pond prices mixed dollar years. Favorable unlined: $13-41 humid, $22-49 dry (was 13-35, 22-44). Favorable lined, humid: $113-166 (was 77-138). Central, unlined to lined: $124-398 humid, $268-542 dry (was 124-295, 268-439). The uptake needed for $10 and $5 stays at 163 and 511 t CO2/ha/y ([pools, later finding](../pools/README.md#later-finding-dollar-basis-31-dec-2026)).
+- **Two routes priced after this page.** Neither reaches $20. Gypsum on red mud is $44 at best and $2,980 central ([gypsum](../redteam2/gypsum/README.md)). Salt-marsh alkalinity is $690 at best and $135,000 central; its cost ceilings are $27, $93 and $227 per hectare for $5, $10 and $20 ([salt marsh](../redteam2/saltmarsh/README.md)).

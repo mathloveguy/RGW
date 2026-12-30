@@ -105,4 +105,42 @@ An AI check, not expert review.
 
 Cross-note audit. The files above are unchanged.
 
+- **Adversarial rounds after this note.** Three rounds priced thirteen more cases, and none reaches $5. Best figure per net tonne, on favorable inputs:
+  - Mine-clearing debris buried: $8.5, but not removal ([round one](../redteam/README.md)).
+  - Forest slash piles buried: $11 ([round one](../redteam/README.md)).
+  - Floating Sargassum sunk: $25 ([round one](../redteam/README.md)).
+  - Red mud farmed: $20 ([industrial](../redteam2/industrial/README.md)).
+  - Attarat oil-shale ash worked in lifts: $27 ([industrial](../redteam2/industrial/README.md)).
+  - Crushed concrete held longer: $59 ([industrial](../redteam2/industrial/README.md)).
+  - Gypsum on red mud: $44 ([gypsum](../redteam2/gypsum/README.md)).
+  - Mangroves, alkalinity export: $49 ([natural](../redteam2/natural/README.md)).
+  - Iroko trees: about $19,000 ([natural](../redteam2/natural/README.md)).
+  - Salt marsh, alkalinity export: $690 ([salt marsh](../redteam2/saltmarsh/README.md)).
+  - Base from desalination brine: $185 ([engineered](../redteam3/engineered/README.md)).
+  - CO2 stripped from seawater already pumped: $544 ([engineered](../redteam3/engineered/README.md)).
+  - Retired cooling tower as contactor: $220 ([engineered](../redteam3/engineered/README.md)).
+- **Screened in those rounds but not priced.** Reasons are the rounds' own; this audit did not judge them again. Round one lists no further candidates.
+  - From [industrial](../redteam2/industrial/README.md):
+    - Lime-softening plants, lime sludge, pulp-mill lime mud, soda-ash beds: by-product CO2 would otherwise be vented, or the solid is already carbonate.
+    - Greek and Turkish high-lime lignite ash: no dump uptake data found.
+    - Cooling towers, ventilation, dust control, de-icing: the base must be bought.
+    - Kiln dust, lime-treated mine water: small or reused flows; bought lime's kiln CO2 offsets the uptake.
+  - From [natural](../redteam2/natural/README.md):
+    - Irrigated drylands flushing bicarbonate: about 2,270 m3 of extra water per tonne.
+    - Seagrass: about 0.07 t/ha/y modeled without carbonate dissolution.
+    - Desert and playa soil uptake: where the carbon goes was not established.
+    - Termites, earthworms, ants: no field rate of extra weathering found.
+    - Glacial flour, volcanic ash: spreading it is the cropland-rock case already costed.
+    - Karst springs and water plants: the calcium is from carbonate rock.
+    - Shellfish, coralline algae: making calcium carbonate releases CO2.
+    - Recharge through reactive rock: placing the rock is the crushed-rock cost again.
+    - Peat, permafrost: organic carbon, not shown to last 1,000 years, mostly avoided loss.
+  - From [engineered](../redteam3/engineered/README.md), dropped after a rough figure at most:
+    - Seawater electrolysis with rock for the acid: $110 of power alone, and the same acid problem.
+    - Existing chlor-alkali caustic: already sold, so more must be made; power about $127.
+    - Mine shafts or large buildings instead of fans: only 2,400-12,000 t of CO2 a year each.
+    - Solar updraft tower: about $120 for draft alone.
+    - Polar freezing: heat exchangers alone about $300.
+    - Desert day-night swing: $25-411 left after removing energy.
+    - Solar regeneration of carbonated rock: the lime and magnesia loop, already rebuilt.
 - **Waste-lime machine.** Row 2 (cooling towers) borrows lines from the waste-lime machine in the levers note. That machine is now $219 central and $77 best, all-in ([resin and waste-lime film](../replication/reconcile_lowest/README.md)), against $104 and $39 when this row was built. The $24-76 was not recomputed and is probably low. No verdict changes.
