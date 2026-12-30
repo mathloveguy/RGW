@@ -113,3 +113,33 @@ AI check only. The three script-written CSVs reproduced byte for byte before edi
 **Corrected** (old -> new). Central about $230 (305) -> $130 (165): unused slag, depth 0.40 -> 0.53 mm. Favorable about $15 (17), 9-48 -> $33 (41), 18-126: 1 Mt a year cannot be placed within 2 km. "$108 at a coastal works" dropped; "$9.3 with everything reacting" -> $18; shore slag removed from the closest paper cases; legal position and sensitivities added.
 
 **Not checked.** USGS prices (access had been refused); the Dutch, Nippon Steel, work-index, barge-rate and seawater sources. No newer coarse-slag experiment turned up in a short search.
+
+## Later finding: dollar basis (31 Dec 2026)
+
+AI check; no expert review. The script and ledger are unchanged; restated figures come from a scratch copy.
+
+| Priced input | Dollar year | Restated to 2025? |
+|---|---|---|
+| Loading, $1.31 per t (favorable shore; study's side of the bridge) | 2023 mine study [N] | no; ×1.053 gives $1.38 [D] |
+| Grain barge rate, $0.008 per t-km (favorable shore) | January 2024 [S] | no; ×1.026 [D] |
+| Seaford beach contract (favorable shore and outfall) | 2002-03 pounds [S] | already, ×1.85; UK consumer prices give 1.845 [D on S, [ONS](https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7bt/mm23)] |
+| Beach recycling range (central's low end) | 2008 pounds [S] | already, ×1.60; the same index gives 1.634 [D] |
+| Monitoring staff wages | 2025 [N, thin-lime note] | not needed |
+| Registry fees; laboratory prices | current pages [N] | kept |
+| Crushing, mill, power, central loading, barge and placing, feeder, crew, fixed monitoring programme, ecology and permit sampling, $5 slag | none: assumed [A], read as 2025 | no source year |
+
+Mine and barge factors are the US deflator in [`routes/basis`](../../basis/README.md).
+
+| Figure (time-charged) | Present | Restated [D] | If every cost were 2023 dollars [A, stress test] |
+|---|---:|---:|---:|
+| Shore, documented | no net removal | unchanged | unchanged |
+| Shore, central | 130 (165); from 85 | 130 (165); from 87 | 137 (174); from 91 |
+| Shore, favorable | 33 (41); 18-126 | 33 (42); 18-129 | 35 (44); 19-135 |
+| Paper case, free handling | 4.2 | unchanged | 4.4 |
+| Outfall, central | 168 (191); 122-332 | unchanged | 176 (201); 129-350 |
+| Outfall, favorable | 39 (44); 33-83 | unchanged | 41 (46); 35-87 |
+| Outfall, central, Korea | 210 | unchanged | 221 |
+
+**For $5, $20 and $100:** no figure crosses any of the three, even in the stress test, so the headline costs can be called 2025 dollars if undated assumptions are read as such.
+
+Checked by a second AI session (31 Dec 2026): dollar years, both factors, favorable 33 (42), 18-129 and the unchanged rows confirmed. One correction of attribution: the two factors alone leave central's low end at 85; 87 comes from also re-indexing the 2008 beach prices at 1.634 instead of 1.60. The 2023-dollar stress column was not rechecked.
