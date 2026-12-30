@@ -1,0 +1,18 @@
+key,url,what_was_read,date_opened,status
+leben2021,https://kirj.ee/wp-content/plugins/kirj/pub/OS-1-2021-65-88_20210222125803.pdf,full text extracted from PDF; sections 1-4,2026-12-31,opened
+kuusik2001,https://kirj.ee/wp-content/plugins/kirj/pub/OS-2-2001-109-122_20230315151439.pdf,"scanned PDF text layer; discussion, Table 3 and methods lines (OCR imperfect)",2026-12-31,opened
+uibu2008,https://kirj.ee/public/oilshale_pdf/2008/issue_2/oil-2008-2-254-266.pdf,full text extracted; tables 1-3 and conclusions,2026-12-31,opened
+kuusik2012,https://kirj.ee/public/oilshale_pdf/2012/issue_4/Oil-2012-4-376-403.pdf,text search and sections 3-6; Tables 4-6,2026-12-31,opened
+ummik2025,https://kirj.ee/wp-content/plugins/kirj/pub/OS-2-2025-129-166_20250410122630.pdf,text search; ash flows and free CaO lines,2026-12-31,opened
+puro,https://puro.earth/fees,fee page through a fetch tool summary,2026-12-31,opened
+puro_example,https://puro.earth/certified-carbon-credits/fees/fees-example/,fee examples through a fetch tool summary,2026-12-31,opened
+eesti_energia_2025,https://public-docs.enefit.com/ettevottest/investorile/2025/EE-aruanne-2025-EN_FINAL.pdf,keyword search of extracted text; no ash tonnage found; check read the p.58 chart (oil shale 1.2 TWh in 2024 and 0.9 in 2025),2026-12-31,opened
+err_mining_2024,https://news.err.ee/1609676333/oil-shale-mining-in-estonia-fell-to-record-low-in-2024,article text opened in the check: 8.55 Mt in 2024,2026-12-31,opened
+farm_rates,https://farms.extension.wisc.edu/files/2026/08/Custom-Rates-for-2025-Wisconsin-Farm-Operations.pdf,search excerpt only,2026-12-31,search_only
+ut_thesis,https://dspace.ut.ee/bitstreams/403295dd-62db-4f99-ad89-33abb10652a1/download,fetch timed out,2026-12-31,could_not_open
+konist2016,https://doi.org/10.3176/oil.2016.3.04,search record only; guessed PDF address gave 404,2026-12-31,could_not_open
+pihu2019,https://kirj.ee/public/oilshale_pdf/2019/issue_2/Oil-2019-2-257-270.pdf,address gave 404,2026-12-31,could_not_open
+err_mining_2025,https://news.err.ee/1609986120/vkg-overtakes-enefit-as-estonia-s-largest-oil-shale-miner,"article text: 8,021,108 t mined in 2025",2026-12-31,opened
+err_reserve_2026,https://news.err.ee/1609956356/keeping-oil-shale-power-running-still-cheaper-than-building-gas-fired-plants,article text (3 March 2026),2026-12-31,opened
+err_2030,https://news.err.ee/1608232548/eesti-energia-to-drop-oil-shale-electricity-production-by-2030,search excerpt only,2026-12-31,search_only
+nid_estonia,https://unfccc.int/sites/default/files/resource/NID_EST_1990-2023_15.04.pdf,returned a short block page instead of the PDF,2026-12-31,could_not_open

@@ -1,26 +1,26 @@
 rank_after,id,tier,p_after,reach_after,score_after,rank_in_tests_csv,pass_leaves_usd_per_net_t
-1,L1,1,0.05,0.6,1.5,2,"thin lime 12.7-14.5 humid, 17.5-19.9 arid; slurry pools about 13-35; 10 or less only via the unrebuilt waste-lime stack at 7.3"
-2,E1,1,0.1,0.3,1.5,3,"best about 10 at 100,000 t/y, 5 only at about 281,000 with a registry fee; no documented stream above 50,000; the one works found 27-87"
-3,C2,1,0.1,1,0.357,10,7.3 only if every other lever in ../levers also works
-4,C4,1,0.1,0.5,0.278,11,see tests.csv
-5,O2,1,0.02,100,0.111,13,see tests.csv
-6,D1,1,0.2,0.1,0.0333,16,see tests.csv
-7,E2,1,0.5,1,0.0238,17,"as E1: best about 10 at 100,000 t/y, 5 only at about 281,000"
-8,O1,1,0.5,100,0.00521,19,see tests.csv
-9,D2,1,0.3,0.1,0.000536,22,see tests.csv
-10,M1,2,0.2,10,100,1,"rebuilt best case about 17 (13.8-30), effect and silicate source unproven (../replication/microbial); about 12 at the 2.0 go mark; still worth running at zero cost, it can close the case"
-11,W1,2,0.1,1,1,4,"rebuilt: best 25-43 (12 with every share at its limit), central about 470-810 (../replication/riverfines)"
-12,H1,2,0.4,0.1,0.889,5,"rebuilt: best 13-17, central about 232 (../replication/leachate); a column needs 20 mmol/L and at least 40 meq/L hydroxide"
-13,L2,2,0.2,0.6,0.625,6,thin lime stays above $10
-14,L3,2,0.45,1,0.562,7,slurry pools rebuilt at about 13 or more (../pools); thin lime stays above 10
-15,M2,2,0.5,10,0.417,8,"rebuilt best case about 17 (13.8-30), effect and silicate source unproven (../replication/microbial)"
-16,S1,2,0.02,1,0.37,9,"retired: shore slag about 33 at best (slag reconciliation), cooling water 32"
-17,S3,2,0.1,0.5,0.139,12,24-40
-18,S2,2,0.1,0.5,0.0758,14,24-40
-19,M3,2,0.5,10,0.0419,15,"rebuilt best case about 17 (13.8-30), effect and silicate source unproven (../replication/microbial)"
-20,L4,2,0.35,0.6,0.00933,18,thin lime stays above $10
-21,D3,2,0.05,0.1,0.00179,20,41
-22,A1,2,0.05,0.02,0.00139,21,18
+1,E1,1,0.1,0.3,1.5,3,"best about 10 at 100,000 t/y, 5 only at about 281,000 with a registry fee; no documented stream above 50,000; the one works found 27-87"
+2,E2,1,0.5,1,0.0238,17,"as E1: best about 10 at 100,000 t/y, 5 only at about 281,000"
+3,M1,2,0.2,10,100,1,"rebuilt best case about 17 (13.8-30), effect and silicate source unproven (../replication/microbial); about 12 at the 2.0 go mark; still worth running at zero cost, it can close the case"
+4,L1,2,0.05,0.6,1.5,2,"thin lime 12.7-14.5 humid, 17.5-19.9 arid; slurry pools about 13-35; tilled old yards 21.5 humid, 25.6 dry; waste-lime stack with every lever 19.6 unlined, 32 lined; 53.8 with supported levers only (../replication/reconcile_lowest)"
+5,W1,2,0.1,1,1,4,"rebuilt: best 25-43 (12 with every share at its limit), central about 470-810 (../replication/riverfines)"
+6,H1,2,0.4,0.1,0.889,5,"rebuilt: best 13-17, central about 232 (../replication/leachate); a column needs 20 mmol/L and at least 40 meq/L hydroxide"
+7,L2,2,0.2,0.6,0.625,6,thin lime stays above $10
+8,L3,2,0.45,1,0.562,7,slurry pools rebuilt at about 13 or more (../pools); thin lime stays above 10
+9,M2,2,0.5,10,0.417,8,"rebuilt best case about 17 (13.8-30), effect and silicate source unproven (../replication/microbial)"
+10,S1,2,0.02,1,0.37,9,"retired: shore slag about 33 at best (slag reconciliation), cooling water 39 best, 168 central"
+11,C2,2,0.1,1,0.357,10,"waste-lime stack with every lever 19.6 unlined, 32 lined; 53.8 with supported levers only (../replication/reconcile_lowest)"
+12,C4,2,0.1,0.5,0.278,11,"tailings rebuilt: enzyme or microbes 33 at best, paper only; 8.8 withdrawn (../replication/tailings)"
+13,S3,2,0.1,0.5,0.139,12,24-40
+14,O2,2,0.02,100,0.111,13,"ocean rebuilt: phosphate best 34, central 107; a pass at 333 still leaves about 18; 4.71 is a paper case (../replication/ocean)"
+15,S2,2,0.1,0.5,0.0758,14,24-40
+16,M3,2,0.5,10,0.0419,15,"rebuilt best case about 17 (13.8-30), effect and silicate source unproven (../replication/microbial)"
+17,D1,2,0.2,0.1,0.0333,16,"tailings rebuilt: thinner lifts 33 (26-66) best, 350 central; 8.7 withdrawn (../replication/tailings)"
+18,L4,2,0.35,0.6,0.00933,18,thin lime stays above $10
+19,O1,2,0.5,100,0.00521,19,"ocean rebuilt: iron best defensible 16, central 161, class B for the counted share; 2.35 is a paper case (../replication/ocean)"
+20,D3,2,0.05,0.1,0.00179,20,"tailings rebuilt: tilling 44 best, 420 central (../replication/tailings)"
+21,A1,2,0.05,0.02,0.00139,21,"ash rebuilt: best about 36 (28-67), central about 370, hypothetical (../replication/ash)"
+22,D2,2,0.3,0.1,0.000536,22,"as D1: 33 best, 350 central"
 23,B1,2,0,0.065,0,23,run: set aside
 24,C1,2,0,1,0,24,17 with free sorbent
 25,C3,2,0,1,0,25,bound of 5.37 before equipment; modeled plants 639 and up

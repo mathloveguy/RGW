@@ -31,8 +31,9 @@ at all, for example an avoided emission; it outranks the other readings).
 Row flags (optional input row_flags.csv: note, route, variant, row_in_note,
 reading, reason) add `reading` and `reading_reason` to ledger.csv. A flag is
 matched on note + route + variant; row_in_note only separates duplicates. A
-flag that matches no row, a flag on a row no longer at or below $5, and a row at
-or below $5 with no flag, are warned.
+flag that matches no row, a flag on a row no longer at or below $5 (unless its
+optional keep_above_5 column is `yes`), and a row at or below $5 with no flag,
+are warned.
 
 Superseded rows (optional hand-kept input superseded.csv: note, row_in_note,
 superseded_by, reason, and optionally route, variant). A row that was rebuilt or
@@ -168,7 +169,7 @@ def apply_flags(merged):
                 continue
             if flag.get("reading") not in READINGS:
                 warnings.append(f"unknown reading {flag.get('reading')!r}: {' | '.join(key)}")
-            if not at_or_below(hits[0]):
+            if not at_or_below(hits[0]) and (flag.get("keep_above_5") or "") != "yes":
                 warnings.append(f"flag on a row that is not at or below $5: {' | '.join(key)}")
             hits[0]["reading"] = flag.get("reading") or ""
             hits[0]["reading_reason"] = flag.get("reason") or ""

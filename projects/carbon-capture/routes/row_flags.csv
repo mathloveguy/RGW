@@ -1,47 +1,52 @@
-note,route,variant,row_in_note,reading,reason
-ancillary,ancillary,i_saline_hard_floor,1,partial cost,"Compression and storage floor only, not buildable; no capture cost or capture-plant overheads."
-ancillary,ancillary,iii_in_place_target,6,partial cost,No capture cost; rests on $0.50 monitoring that was not demonstrated and has no published price (Later findings).
-bio,reforestation,"natural regeneration, Busch 2024",1,not durable,"Class C forest removal; MRV, transaction, buffer and leakage are left out."
-bio,reforestation,"assisted regeneration, Humbo Ethiopia",2,not durable,"Class C; 3.9 only if 30 years are undiscounted, the documented cost is $10.7-11.8 per tonne."
-challenge,challenge,Acetylene-lime slurry into shallow pools,2,paper case,No site found; uptake rests on an assumed film-theory rate; $3.8-6.0 with a published registry fee.
-challenge,challenge,Lake Van overflow tunnel to the Tigris,5,paper case,Counts river damage as zero and draws more than twice the lake's inflow; the note says it fails.
-claims,Forestry,afforestation/reforestation,9,not durable,"Class C afforestation; implementation and opportunity cost only, no monitoring, reversible."
-iron,ocean iron fertilization,"deep storage, stacked best case (every factor at best)",3,stacked best case,Multiplies independent best values; the note says it is not a result.
-iron,ocean iron fertilization,"100-year inventory, best",6,not durable,"Class C 100-year inventory, also built on the stacked best-case inputs."
-levers/learning,learning,floor_inplace_mrv_target,6,partial cost,"Floor with no capture capital, sorbent, land or labor; $0.50 monitoring has not been shown."
-levers/learning,learning,floor_inplace_puro_low,7,partial cost,Floor of monitoring and registry list fee only; all capture capital left out.
-levers/learning,learning,floor_inplace_isometric_low,8,partial cost,Floor of monitoring and registry list fee only; all capture capital left out.
-levers/operations,operations-lever,K40_narrow_PV_system,1,partial cost,"O&M and overhead only, per captured tonne; no capture capital, energy, storage or MRV."
-levers/operations,operations-lever,K40_PV_all_in,2,partial cost,"O&M and overhead only, per captured tonne; no capture capital, energy, storage or MRV."
-levers/operations,operations-lever,K40_moving_fluid_low,3,partial cost,"O&M and overhead only, per captured tonne; no capture capital, energy, storage or MRV."
-levers/operations,operations-lever,K40_moving_fluid_high,4,partial cost,"O&M and overhead only, per captured tonne; no capture capital, energy, storage or MRV."
-levers/operations,operations-lever,K40_chemical_plant_NETL,5,partial cost,"O&M and overhead only, per captured tonne; no capture capital, energy, storage or MRV."
-levers/operations,operations-lever,K200_narrow_PV_system,6,partial cost,"O&M and overhead only, per captured tonne; no capture capital, energy, storage or MRV."
-levers/operations,operations-lever,K200_PV_all_in,7,partial cost,"O&M and overhead only, per captured tonne; no capture capital, energy, storage or MRV."
-levers/operations,operations-lever,K200_moving_fluid_low,8,partial cost,"O&M and overhead only, per captured tonne; no capture capital, energy, storage or MRV."
-minerals,minerals,annual tilling of large flat brucite-bearing tailings,2,range end,Low end of 5-56 (central 19); Later findings: no draw below $5 at dozer field-pass rates.
-minerals,minerals,rip and till steel-slag heap tops,5,range end,"Low end of 3-121 (central 10); registry fee missing, about $7.7 with it at farm rates (Later findings)."
-waters,waters,"Alkaline effluent, >=61 kt/y at one site, low fixed cost",14,paper case,No site identified; with registry fees the $5 threshold rises from 61 to about 180-320 kt CO2/y (Later findings).
-waters,waters,Accelerated weathering of limestone on flue gas,16,not air origin,Accelerated weathering of limestone on flue gas needs concentrated CO2; it is not air removal.
-challenge,challenge,"PAPER CASE: slag on tidal shore, free haul, Puro fee, 100% reaction (assumed share, not supported by published seawater evidence)",13,paper case,Paper case in the note: free-haul credit and additional removal largely exclude each other; 100% reaction assumed.
-challenge,challenge,"PAPER CASE: slag on tidal shore, free haul, loading charged, Puro fee, 100% reaction (assumed share, not supported by published seawater evidence)",14,paper case,Paper case in the note: free-haul credit and additional removal largely exclude each other; 100% reaction assumed.
-challenge,challenge,"PAPER CASE: slag on tidal shore, free haul, one dozer pass $230/ha, Puro fee, 100% reaction (assumed share, not supported by published seawater evidence)",19,paper case,Paper case in the note: free-haul credit and additional removal largely exclude each other; 100% reaction assumed.
-challenge,challenge,"PAPER CASE: slag on tidal shore, free haul, loading charged, one dozer pass $230/ha, Puro fee, 100% reaction (assumed share, not supported by published seawater evidence)",20,paper case,Paper case in the note: free-haul credit and additional removal largely exclude each other; 100% reaction assumed.
-iron/macronutrient,ocean macronutrient fertilization,"phosphate, stacked best with C:P 355 (one regional model estimate, search excerpt), assumed unchanged by added P",4,stacked best case,"Stacked set resting on one unread regional C:P value, assumed unchanged by added phosphate; not a result."
-microbial,microbial,"best-defensible, true uptake 7.49 t CO2/ha/y",15,range end,"Top of the uptake range: $3.7 only if the disputed 7.5 t CO2/ha/y is real, with an assumed $2/acre inoculant; buffer pool missing."
-microbial,microbial,"STACKED best case, not evidence, true uptake 1.14 t CO2/ha/y",18,stacked best case,The note labels it stacked and not evidence; no supported case reaches $5.
-microbial,microbial,"STACKED best case, not evidence, true uptake 2.47 t CO2/ha/y",19,stacked best case,The note labels it stacked and not evidence; no supported case reaches $5.
-microbial,microbial,"STACKED best case, not evidence, true uptake 7.49 t CO2/ha/y",20,stacked best case,The note labels it stacked and not evidence; no supported case reaches $5.
-sweep,sweep,"Lime swap, input-metered crediting at price parity (paper corner, not a pass)",14,paper case,"Paper corner, not a pass: needs price parity and a crediting method that does not exist."
-sweep,sweep,"Red mud by a refinery slurry pipeline, none found operating (paper corner, not a pass)",15,paper case,"Paper corner, not a pass: no solids pipeline found operating; pyrite formation unmeasured."
-redteam,redteam,"A1 favorable as first written: NOT REMOVAL, PAPER CASE, SUPERSEDED",10,not removal,"The note's check rules it an avoided emission, not removal; also a paper case, superseded by 27.5 central / 8.5 favorable."
-pools,pools,"PAPER CASE: favorable, humid, 25,000 ha, pond and pipes paid by others",7,paper case,"Labelled PAPER CASE: ponds, pipes and upkeep paid by others; no site or about 7 Mt/y of lime."
-pools,pools,PAPER CASE (superseded): earlier shallow-pool figure rebuilt,8,paper case,Labelled PAPER CASE (superseded): the note withdraws the earlier $2.7 shallow-pool figure.
-replication/effluent,replication/effluent,blind worst 500000 net t/yr (isometric),3,paper case,Labelled PAPER CASE: no site of this size shown; discharge consent and every cost assumed.
-replication/effluent,replication/effluent,blind central 500000 net t/yr (puro),6,paper case,Labelled PAPER CASE: no site of this size shown; discharge consent and every cost assumed.
-replication/effluent,replication/effluent,blind best 100000 net t/yr (verra),8,paper case,Labelled PAPER CASE: no site of this size shown; discharge consent and every cost assumed.
-replication/effluent,replication/effluent,blind best 500000 net t/yr (verra),9,paper case,Labelled PAPER CASE: no site of this size shown; discharge consent and every cost assumed.
-replication/effluent,replication/effluent,check worst 500000 net t/yr (isometric; consent refused),12,paper case,Labelled PAPER CASE: no site of this size shown; discharge consent and every cost assumed.
-replication/effluent,replication/effluent,check central 500000 net t/yr (puro; consent granted),15,paper case,Labelled PAPER CASE: no site of this size shown; discharge consent and every cost assumed.
-replication/effluent,replication/effluent,check best 500000 net t/yr (puro; consent granted),18,paper case,Labelled PAPER CASE: no site of this size shown; discharge consent and every cost assumed.
-replication/reconcile_slag,replication/reconcile_slag,"PAPER CASE: slag on tidal shore, reconciled, all handling free, 50% reacts, 1 Mt/y; monitoring only",4,paper case,"Labelled PAPER CASE: all handling free, 50% reacts; no free stream of that size found."
+note,route,variant,row_in_note,reading,reason,keep_above_5
+ancillary,ancillary,i_saline_hard_floor,1,partial cost,"Compression and storage floor only, not buildable; no capture cost or capture-plant overheads.",
+ancillary,ancillary,iii_in_place_target,6,partial cost,No capture cost; rests on $0.50 monitoring that was not demonstrated and has no published price (Later findings).,
+bio,reforestation,"natural regeneration, Busch 2024",1,not durable,"Class C forest removal; MRV, transaction, buffer and leakage are left out.",
+bio,reforestation,"assisted regeneration, Humbo Ethiopia",2,not durable,"Class C; 3.9 only if 30 years are undiscounted, the documented cost is $10.7-11.8 per tonne.",
+challenge,challenge,Acetylene-lime slurry into shallow pools,2,paper case,No site found; uptake rests on an assumed film-theory rate; $3.8-6.0 with a published registry fee.,
+challenge,challenge,Lake Van overflow tunnel to the Tigris,5,paper case,Counts river damage as zero and draws more than twice the lake's inflow; the note says it fails.,
+claims,Forestry,afforestation/reforestation,9,not durable,"Class C afforestation; implementation and opportunity cost only, no monitoring, reversible.",
+iron,ocean iron fertilization,"deep storage, stacked best case (every factor at best)",3,stacked best case,Multiplies independent best values; the note says it is not a result.,
+iron,ocean iron fertilization,"100-year inventory, best",6,not durable,"Class C 100-year inventory, also built on the stacked best-case inputs.",
+levers/learning,learning,floor_inplace_mrv_target,6,partial cost,"Floor with no capture capital, sorbent, land or labor; $0.50 monitoring has not been shown.",
+levers/learning,learning,floor_inplace_puro_low,7,partial cost,Floor of monitoring and registry list fee only; all capture capital left out.,
+levers/learning,learning,floor_inplace_isometric_low,8,partial cost,Floor of monitoring and registry list fee only; all capture capital left out.,
+levers/operations,operations-lever,K40_narrow_PV_system,1,partial cost,"O&M and overhead only, per captured tonne; no capture capital, energy, storage or MRV.",
+levers/operations,operations-lever,K40_PV_all_in,2,partial cost,"O&M and overhead only, per captured tonne; no capture capital, energy, storage or MRV.",
+levers/operations,operations-lever,K40_moving_fluid_low,3,partial cost,"O&M and overhead only, per captured tonne; no capture capital, energy, storage or MRV.",
+levers/operations,operations-lever,K40_moving_fluid_high,4,partial cost,"O&M and overhead only, per captured tonne; no capture capital, energy, storage or MRV.",
+levers/operations,operations-lever,K40_chemical_plant_NETL,5,partial cost,"O&M and overhead only, per captured tonne; no capture capital, energy, storage or MRV.",
+levers/operations,operations-lever,K200_narrow_PV_system,6,partial cost,"O&M and overhead only, per captured tonne; no capture capital, energy, storage or MRV.",
+levers/operations,operations-lever,K200_PV_all_in,7,partial cost,"O&M and overhead only, per captured tonne; no capture capital, energy, storage or MRV.",
+levers/operations,operations-lever,K200_moving_fluid_low,8,partial cost,"O&M and overhead only, per captured tonne; no capture capital, energy, storage or MRV.",
+minerals,minerals,annual tilling of large flat brucite-bearing tailings,2,range end,Low end of 5-56 (central 19); Later findings: no draw below $5 at dozer field-pass rates.,
+minerals,minerals,rip and till steel-slag heap tops,5,range end,"Low end of 3-121 (central 10); registry fee missing, about $7.7 with it at farm rates (Later findings).",
+waters,waters,"Alkaline effluent, >=61 kt/y at one site, low fixed cost",14,paper case,No site identified; with registry fees the $5 threshold rises from 61 to about 180-320 kt CO2/y (Later findings).,
+waters,waters,Accelerated weathering of limestone on flue gas,16,not air origin,Accelerated weathering of limestone on flue gas needs concentrated CO2; it is not air removal.,
+challenge,challenge,"PAPER CASE: slag on tidal shore, free haul, Puro fee, 100% reaction (assumed share, not supported by published seawater evidence)",13,paper case,Paper case in the note: free-haul credit and additional removal largely exclude each other; 100% reaction assumed.,
+challenge,challenge,"PAPER CASE: slag on tidal shore, free haul, loading charged, Puro fee, 100% reaction (assumed share, not supported by published seawater evidence)",14,paper case,Paper case in the note: free-haul credit and additional removal largely exclude each other; 100% reaction assumed.,
+challenge,challenge,"PAPER CASE: slag on tidal shore, free haul, one dozer pass $230/ha, Puro fee, 100% reaction (assumed share, not supported by published seawater evidence)",19,paper case,Paper case in the note: free-haul credit and additional removal largely exclude each other; 100% reaction assumed.,
+challenge,challenge,"PAPER CASE: slag on tidal shore, free haul, loading charged, one dozer pass $230/ha, Puro fee, 100% reaction (assumed share, not supported by published seawater evidence)",20,paper case,Paper case in the note: free-haul credit and additional removal largely exclude each other; 100% reaction assumed.,
+iron/macronutrient,ocean macronutrient fertilization,"phosphate, stacked best with C:P 355 (one regional model estimate, search excerpt), assumed unchanged by added P",4,stacked best case,"Stacked set resting on one unread regional C:P value, assumed unchanged by added phosphate; not a result.",
+microbial,microbial,"best-defensible, true uptake 7.49 t CO2/ha/y",15,range end,"Top of the uptake range: $3.7 only if the disputed 7.5 t CO2/ha/y is real, with an assumed $2/acre inoculant; buffer pool missing.",
+microbial,microbial,"STACKED best case, not evidence, true uptake 1.14 t CO2/ha/y",18,stacked best case,The note labels it stacked and not evidence; no supported case reaches $5.,
+microbial,microbial,"STACKED best case, not evidence, true uptake 2.47 t CO2/ha/y",19,stacked best case,The note labels it stacked and not evidence; no supported case reaches $5.,
+microbial,microbial,"STACKED best case, not evidence, true uptake 7.49 t CO2/ha/y",20,stacked best case,The note labels it stacked and not evidence; no supported case reaches $5.,
+sweep,sweep,"Lime swap, input-metered crediting at price parity (paper corner, not a pass)",14,paper case,"Paper corner, not a pass: needs price parity and a crediting method that does not exist.",
+sweep,sweep,"Red mud by a refinery slurry pipeline, none found operating (paper corner, not a pass)",15,paper case,"Paper corner, not a pass: no solids pipeline found operating; pyrite formation unmeasured.",
+redteam,redteam,"A1 favorable as first written: NOT REMOVAL, PAPER CASE, SUPERSEDED",10,not removal,"The note's check rules it an avoided emission, not removal; also a paper case, superseded by 27.5 central / 8.5 favorable.",
+pools,pools,"PAPER CASE: favorable, humid, 25,000 ha, pond and pipes paid by others",7,paper case,"Labelled PAPER CASE: ponds, pipes and upkeep paid by others; no site or about 7 Mt/y of lime.",
+pools,pools,PAPER CASE (superseded): earlier shallow-pool figure rebuilt,8,paper case,Labelled PAPER CASE (superseded): the note withdraws the earlier $2.7 shallow-pool figure.,
+replication/effluent,replication/effluent,blind worst 500000 net t/yr (isometric),3,paper case,Labelled PAPER CASE: no site of this size shown; discharge consent and every cost assumed.,
+replication/effluent,replication/effluent,blind central 500000 net t/yr (puro),6,paper case,Labelled PAPER CASE: no site of this size shown; discharge consent and every cost assumed.,
+replication/effluent,replication/effluent,blind best 100000 net t/yr (verra),8,paper case,Labelled PAPER CASE: no site of this size shown; discharge consent and every cost assumed.,
+replication/effluent,replication/effluent,blind best 500000 net t/yr (verra),9,paper case,Labelled PAPER CASE: no site of this size shown; discharge consent and every cost assumed.,
+replication/effluent,replication/effluent,check worst 500000 net t/yr (isometric; consent refused),12,paper case,Labelled PAPER CASE: no site of this size shown; discharge consent and every cost assumed.,
+replication/effluent,replication/effluent,check central 500000 net t/yr (puro; consent granted),15,paper case,Labelled PAPER CASE: no site of this size shown; discharge consent and every cost assumed.,
+replication/effluent,replication/effluent,check best 500000 net t/yr (puro; consent granted),18,paper case,Labelled PAPER CASE: no site of this size shown; discharge consent and every cost assumed.,
+replication/reconcile_slag,replication/reconcile_slag,"PAPER CASE: slag on tidal shore, reconciled, all handling free, 50% reacts, 1 Mt/y; monitoring only",4,paper case,"Labelled PAPER CASE: all handling free, 50% reacts; no free stream of that size found.",
+replication/ash,replication/ash,paper_tillage_only,6,paper case,"Labelled PAPER CASE: one farm-rate pass only; other weekly passes, water, dust control, land and permits left out.",
+levers/learning,learning,floor_tailings_fieldwork,10,partial cost,"Floor on tailings field work only; capture, sorbent, land and other lines are not priced.",yes
+replication/ocean,replication/ocean,iron-best-frozen,3,paper case,"Labelled PAPER CASE: frozen iron best, stacks natural-bloom export; replaced by the check rows.",
+replication/ocean,replication/ocean,"PAPER iron best, study bloom sizes",35,paper case,Labelled PAPER CASE: iron best with the study's bloom sizes; stacks the largest bloom and one deep export.,
+replication/ocean,replication/ocean,"PAPER iron best below 1,000 m (study figure, not recomputed)",36,paper case,"Labelled PAPER CASE: the study's deep iron figure, not recomputed.",

@@ -58,3 +58,10 @@ Sources reopened: Leben 2021, Kuusik 2012 (text, Tables 5-6, Fig. 7), Muriithi 2
 - **Confirmed (6):** 51 kg CO2/t of hydrated sediment (43 dry), three drill cores, single samples 0-153; about 150 more, 200 in total (an estimate assuming full reaction of portlandite and ettringite and 80% calcite formation from C-S-H); over 300 Mt on more than 20 km2; 9-31 kg/t natural binding and doubling by cultivation (authors' estimate); 96.5% in a month in ambient air; 6.8 wt% (68 kg/t) over 20 years in a wet-disposed coal-ash dam (abstract only, one dam).
 - **Corrected:** scope of the 96.5%: "1-5 mm, wetted and mixed" -> daily mixing and moistening, old high-lime ash, percentage of free-lime potential (inferred). The area estimate now states the passes it implies.
 - **Could not open:** none of those tried. US, India, soda-residue, chromite and sludge rows were not rechecked.
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- **Estonian oil-shale ash.** Rebuilt and checked, working the fields in place shows no useful removal at worst, about $370 per net tonne central (200-420) at about 6,000 t a year, and about $36 at best (28-67) at up to 30,000 t a year, which is hypothetical ([ash rebuild](../../replication/ash/README.md)). This withdraws the study's $135 and $17.8. No field gain has been measured.
+- **Fresh ash flow.** About 5 Mt a year is all ash, much of it low-lime shale-oil ash. Only about 0.45-0.65 Mt a year still holds much free lime. With Mount Keith also removed, documented supply at $20 or less is zero.

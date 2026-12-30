@@ -1,0 +1,10 @@
+item,documented_worst,central,best_defensible,unit,frozen_at
+cost_per_net_t,7630,159,19.1,USD2025/t,2026-12-31 05:16:58 KST
+site_net_t_per_yr,1265,30900,100400,t/yr,2026-12-31 05:16:58 KST
+net_factor,0.51,0.82,0.93,,2026-12-31 05:16:58 KST
+gain_per_t_ash,5,25,54,kg CO2/t ash,2026-12-31 05:16:58 KST
+thin_spread_rehandled,3001,260,50,USD2025/t,2026-12-31 05:16:58 KST
+rework_old_deposit,8777,722,190,USD2025/t,2026-12-31 05:16:58 KST
+worldwide_net_t_per_yr,1265,200000,1000000,t/yr,2026-12-31 05:16:58 KST
+paper_case_tillage_only,,,0.6,USD2025/t,2026-12-31 05:16:58 KST
+best_without_registry_fee,,,14.9,USD2025/t,2026-12-31 05:16:58 KST

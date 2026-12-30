@@ -142,6 +142,7 @@ The calcium-loop gap narrows from 53 / 46 to 19 / 19 (12-14%), inside the one-th
 
 Cross-note audit. The files above are unchanged.
 
+- **Ocean, burial, biochar and ash rows.** Listed here as unchanged, they have since been rebuilt. Iron is $161 central and $16 best on a 100-year count, phosphate $107 and $34 ([ocean rebuild](../replication/ocean/README.md)); buried wood $72-91 and $25-47, field biochar $112 and $22 ([biomass rebuild](../replication/biomass/README.md)); oil-shale ash $370 and $36 ([ash rebuild](../replication/ash/README.md)).
 - **Magnesia looping.** The $54-70 listed here is replaced by $681 central and $222 best, all-in ([looping rebuild](../replication/looping/README.md)). It still sets no frontier cell.
 - **Cropland rock.** The $108 listed here is replaced by about $127 best and $417 central, with no net removal shown on documented results ([cropland-rock rebuild](../replication/croprock/README.md)). It still sets no frontier cell.
 - **Slag and microbes.** Two rows listed here as unchanged have since been rebuilt. Shore slag is about $130 central and $33 favorable, not $34 and $12 ([slag reconciliation](../replication/reconcile_slag/README.md)). Farm microbes have no central cost and about $17 at best, not $62 and $8.3 ([microbe rebuild](../replication/microbial/README.md)).

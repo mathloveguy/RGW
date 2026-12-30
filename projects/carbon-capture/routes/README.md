@@ -1,8 +1,8 @@
 # Can CO2 be removed from ordinary air for $5 a tonne, everything included?
 
-**Short answer: not with anything we examined.** Nothing with a known site reaches $5 a tonne on figures rebuilt by a second AI model. The one rebuilt route below $5 that pays for its own material handling is a hypothetical [wastewater site](replication/effluent/README.md) over five times larger than any we could document. With every main input favorable, the next lowest are about $13-20 for [thin waste lime](replication/reconcile_lime/README.md), $13-17 for [leachate](replication/leachate/README.md), $13-35 for unlined [lime pools](pools/README.md) and $17 for [farm microbes](replication/microbial/README.md), whose effect is unproven. Machines that need no scarce waste cost, on [middle assumptions](frontier/README.md), about $250 (hydroxide and kiln) or $370 (solid amine); $165 with every input favorable; and $390 on documented values for the cheaper design. No plant has shown any of this. It is one night of AI desk work: nothing was measured and no expert has checked it. Your decisions are under [What to do next](#what-to-do-next).
+**Short answer: not with anything we examined.** Nothing with a known site reaches $5 a tonne on figures rebuilt by a second AI model. The one rebuilt route below $5 that pays for its own material handling is a hypothetical [wastewater site](replication/effluent/README.md) over five times larger than any we could document. With every main input favorable, the next lowest are about $13-20 for [thin waste lime](replication/reconcile_lime/README.md), $13-17 for [leachate](replication/leachate/README.md), $13-35 for unlined [lime pools](pools/README.md) and $17 for [farm microbes](replication/microbial/README.md), whose effect is unproven; every other figure below $5, ocean iron included, is a paper case, a partial cost or not durable removal from air. Machines that need no scarce waste cost, on [middle assumptions](frontier/README.md), about $250 (hydroxide and kiln) or $370 (solid amine); $165 with every input favorable; and $390 on documented values for the cheaper design. No plant has shown any of this. It is one night of AI desk work: nothing was measured and no expert has checked it. Your decisions are under [What to do next](#what-to-do-next).
 
-31 December 2026. Two AI models wrote the 65 notes listed in the [index](INDEX.md), and cross-checked most of them. Experts should start with the [review packet](review/README.md).
+31 December 2026. Two AI models wrote the 68 notes listed in the [index](INDEX.md), and cross-checked most of them. Experts should start with the [review packet](review/README.md).
 
 **How to read the costs.** They are US dollars per net tonne of CO2 taken from ambient air and stored, before subsidies, credits or product revenue. Each is an AI model result unless marked otherwise. Capital is charged at 7.5% a year, which [favors every route](ancillary/README.md). Storage class A lasts at least 1,000 years, B 100-1,000, C less. The cases are:
 
@@ -18,29 +18,28 @@ The machines are:
 - **Hydroxide film:** the same liquid as a thin film, renewed with waste lime, which keeps the CO2 as a solid.
 - **Humidity swing:** a resin takes up CO2 when dry and releases it when wet, here into mineral waste.
 
-**Which figures this page uses.** Where a second model rebuilt a figure, this page uses the settled one, in 2025 dollars. The original notes keep their own, mostly lower figures; [basis](basis/README.md) lists the earlier machine totals, and [how this was checked](#how-this-was-checked-and-limits) shows the largest changes. Routes not rebuilt are marked; expect them to be too low.
+**Which figures this page uses.** Where a second model rebuilt a figure, this page uses the settled one, in 2025 dollars. The original notes keep their own, mostly lower figures; [how this was checked](#how-this-was-checked-and-limits) shows the largest changes. Forest regrowth is the one route in the table still on first-pass figures.
 
 ## The answer
 
-1. **No route with a known site removes CO2 from ambient air and stores it durably for $5 or less**, in the documented, central or best case. This does not prove that none can. A [completeness audit](coverage/README.md), a [second sweep](sweep/README.md) and a [last adversarial attempt](redteam/README.md) found none. No [published source](claims/README.md) found shows a measured all-in cost at or below $5.
-   - *Machines: high confidence, for the designs examined.* Even on the most favorable inputs, our models give [$37](replication/reconcile_lowest/README.md) for capture alone, before storage and monitoring, or [$135](replication/reconcile_amine/README.md) without scarce waste. These are model results, not floors.
+1. **No route with a known site removes CO2 from ambient air and stores it durably for $5 or less**, in the documented, central or best case. This does not prove that none can. A [completeness audit](coverage/README.md), a [second sweep](sweep/README.md) and a [last adversarial attempt](redteam/README.md) found none. No [published source](claims/README.md) found shows a measured all-in cost at or below $5. Confidence levels are AI judgment.
+   - *Machines: high confidence, for the designs examined.* Even on the most favorable inputs, our models give [$37](replication/reconcile_lowest/README.md) for capture alone, before storage and monitoring, or [$135](replication/reconcile_amine/README.md) without scarce waste.
    - *Waste and biological routes: moderate confidence.* Sites, uptake data and lawful practice are missing, and moving material is costly.
 2. **Only one rebuilt route stays at or below $10 with the project paying its own handling, and it has no site.** The lowest cases, with every main input favorable, are:
-   - *Alkaline wastewater no longer neutralized with acid:* [$31 at 20,000 t of CO2 a year, $10 at 100,000 and $3.6 at 500,000](replication/effluent/README.md); central $68, $19 and $6.4. At best, $5 needs one site of about 281,000 t/y. That includes the fee a carbon registry charges to certify each tonne. It also needs consent to discharge above the permitted pH. No documented stream exceeds 50,000. The one real works found, in Italy, would cost $27-87 for an estimated 15,000-24,000 t/y; its tonnage may be far smaller. *Not counted in the $5 test:* a works would save acid worth an estimated $132-198 per tonne of CO2, at an assumed acid price. That is why a works might act if its permit allowed, and it weakens any claim that the uptake needs a carbon payment.
-   - *Waste lime* (a leftover from making acetylene) spread thinly on open ground: [$12.7-14.5 in a humid climate, $17.5-19.9 in a dry one](replication/reconcile_lime/README.md). Central is $79-82 and $116-117, uncertain by about 2.5 times either way. Only if the lime plant delivers to the field edge at its own cost is favorable $9.6-12.3 humid and $13.5-17.7 dry. No site is known.
-   - *Farm microbes:* about [$17](replication/microbial/README.md) if the seller's column result (1.43 t CO2 per hectare) held in fields every year; $5 needs about 5.1. No independent test has shown the effect, so there is no honest central cost.
-   - *Steel slag on a tidal shore:* about [$33](replication/reconcile_slag/README.md) if half of it reacts in ten years, a judgment.
-   - *Recirculated leachate* of slag heaps: [$13-17](replication/leachate/README.md) at the 0.1-0.4 Mt/y it could reach. No water strength brings it to $5.
-   - *Waste-lime slurry in shallow pools:* [$13-35 humid, $22-44 dry](pools/README.md) unlined, by the price of earthworks, and about $50-140 with the liner Chinese rules appear to require. $5 would need over four times the uptake of flat lime water.
-   - *Old lime heaps, tilled where they lie:* [$22-26](replication/limeyards/README.md), about $240 central, on perhaps 0.01-0.1 Mt/y. The registry fee alone is about $8 at that scale. $5 needs about 620 t CO2 per hectare a year, against 92 in the best model; nobody has measured a worked yard.
-   - *Quarry fines in rivers:* [$25-43](replication/riverfines/README.md), but most of the effect is CO2 kept from leaving the river, which counts for nothing if only CO2 entering from the air is counted.
+   - *Alkaline wastewater no longer neutralized with acid:* [$31 at 20,000 t of CO2 a year, $10 at 100,000 and $3.6 at 500,000 (a paper case)](replication/effluent/README.md); central $68, $19 and $6.4. At best, $5 needs one site of about 281,000 t/y and consent to discharge above the permitted pH. No documented stream exceeds 50,000. The one real works found, in Italy, has an estimated 15,000-24,000 t/y, perhaps far less. *Not counted:* saved acid worth an estimated $132-198 per tonne of CO2, at an assumed price, which weakens any claim that the uptake needs a carbon payment.
+   - *Waste lime* (a leftover from making acetylene) spread thinly on open ground: [$12.7-14.5 in a humid climate, $17.5-19.9 in a dry one](replication/reconcile_lime/README.md). Central is $79-82 and $116-117, uncertain by about 2.5 times either way. No site is known.
+   - *Farm microbes:* about [$17](replication/microbial/README.md) if the seller's column result (1.43 t CO2 per hectare) held in fields every year; $5 needs about 5.1. No independent test has shown the effect.
+   - *Recirculated leachate* of slag heaps: [$13-17](replication/leachate/README.md) at the 0.1-0.4 Mt/y it could reach. In our model, no water strength brings it to $5.
+   - *Waste-lime slurry in shallow pools:* [$13-35 humid, $22-44 dry](pools/README.md) unlined, and about $50-140 with the liner Chinese rules appear to require.
+   - The [table](#the-closest-routes) gives the rest, including ocean iron at $16, whose storage is not shown to last 1,000 years.
    - Where a cement kiln can take unused lime, it [should go there first](inplace/README.md): that avoids at least as much CO2, but is not removal.
-3. **The lowest machine designs on paper need waste nobody has shown to be available.** A humidity-swing resin costs [$56 to $100](replication/reconcile_lowest/README.md), depending on the price of clean water in desert-dry air, and a hydroxide film on waste lime $77. Without such waste the best cases are [$165](replication/reconcile_amine/README.md) for solid amine, given cheap low-carbon heat ($213 with gas), and [$184](replication/reconcile_machine/README.md) for hydroxide and kiln, given a wind-driven contactor nobody has built ($202 with fans). Neither reaches $100 on inputs we can defend. [Magnesia looping](replication/looping/README.md), a kiln design with a lower published model cost, was rebuilt tonight, check pending.
-4. **Figures at or below $5 exist on paper, and none is a pass.** The [merged ledger](ledger.csv) has 46 such rows as written, and [all are flagged](row_flags.csv). After the rebuilds [26 are still current](superseded.csv): 11 partial costs, 8 paper cases, 4 with non-durable carbon, 2 that stack every best input and 1 that is not air capture.
+3. **The lowest machine designs on paper need waste nobody has shown to be available.** A humidity-swing resin costs [$56 to $100](replication/reconcile_lowest/README.md), depending on the price of clean water in desert-dry air, and a hydroxide film on waste lime $77. With every untested lever pulled at once the film [still costs about $20](replication/reconcile_lowest/README.md), or $32 on a lined pad; with only the levers that have any published support, $54. Without such waste the best cases are [$165](replication/reconcile_amine/README.md) for solid amine, given cheap low-carbon heat ($213 with gas), and [$184](replication/reconcile_machine/README.md) for hydroxide and kiln, given a wind-driven contactor nobody has built ($202 with fans). Neither reaches $100 on inputs we can defend. Spreading lime or magnesia in thin layers and re-firing it in a capturing kiln is [no cheaper](replication/looping/README.md): $421 central and $186 best for lime, $681 and $222 for magnesia. The published $46-159 omits compression, storage, monitoring and owner's costs, and assumes uptake at least 13 times the best measured.
+4. **Figures at or below $5 exist on paper, and none is a pass.** The [merged ledger](ledger.csv) has 50 such rows as written, and [all are flagged](row_flags.csv). After the rebuilds [26 are still current](superseded.csv): 11 paper cases, 11 partial costs, 3 with non-durable carbon and 1 that is not air capture. No current class A row at or below $10 has the project paying all its own handling at a site of documented size.
    - Thin lime falls just under $5 ([$4.98](replication/reconcile_lime/README.md), humid, 25,000 ha) and shore slag to [$4.2](replication/reconcile_slag/README.md) only if others pay for all delivery and placing. We count a haul as free only if it replaces an equal trip.
-   - A published [$3.58](iron/README.md) claim for ocean iron omits logistics and monitoring. With them it is $11 or more.
+   - *Ocean iron:* the published [$3.58](iron/README.md) and our own [$1.13-4.80](replication/ocean/README.md) are paper cases. The lowest defensible figure is about $16 ($7.4 with free monitoring), on a 100-year count and if every bloom sinks like the single best experiment. Only research is currently allowed.
 5. **At 1 Mt/y, the costs after capture alone exceed $5 for routes that compress and inject CO2: about [$17-33](replication/ancillary/README.md) per tonne stored.** Routes that store CO2 in place pay about $2-6 for monitoring and registry, so sometimes above $5, and $8-17 at 100 kt/y.
-6. **What paper models allow instead, for machines at 1 Mt/y and above, is about [$250](frontier/README.md) on middle assumptions for hydroxide and kiln** and $370 for solid amine; $165 with every input favorable; and $390 on documented values for the cheaper design. Admitting [crushed rock on cropland](replication/croprock/README.md) would lower only the best figure, to about $127; we leave it out because no field trial shows the weathering this needs. Machine totals still use our older after-capture lines; the [rebuilt ones](replication/ancillary/README.md) would put the hydroxide central near $260. The average disclosed price of air-capture removal is [$516](claims/README.md). Published forecasts for air-capture machines at 1 Gt/y have median costs of [$372-408](basis/README.md), with $124 the lowest. *Documented* supply at up to $20 is about [0.09 Mt/y](frontier/README.md), on best values only: tailings at one idle mine ($11.6 best, $222 central) and ash at one site ($17.8, $135). Both are under review.
+6. **What paper models allow instead, for machines at 1 Mt/y and above, is about [$250](frontier/README.md) on middle assumptions for hydroxide and kiln** and $370 for solid amine; $165 with every input favorable; and $390 on documented values for the cheaper design. [Crushed rock on cropland](replication/croprock/README.md) could lower only the best figure, to about $127, but no field trial shows the weathering this needs. Machine totals still use our older after-capture lines; the [rebuilt ones](replication/ancillary/README.md) would put the hydroxide central near $260. The average disclosed price of air-capture removal is [$516](claims/README.md).
+7. **Documented supply at $20 or less is [zero](frontier/README.md), on best as well as central values.** The lowest real places (best / central) are the one [wastewater works](replication/effluent/README.md) found, $27 / $87; the [tailings](replication/tailings/README.md) of an idle mine, $33 / $350 if it reopens; and [Estonian oil-shale ash](replication/ash/README.md), $36 / $370. The first rests on an old permit; neither of the others has a measured field gain.
 
 ## The closest routes
 
@@ -57,32 +56,38 @@ The machines are:
 | Recirculated leachate | no net removal | about 232 (140-340) | 13-17 | 0.1-0.4 | A | [rebuilt](replication/leachate/README.md) |
 | Lime slurry in shallow pools, 5,000 ha | 1,580 or more | 295 humid; 439 dry (lined) | 13-35 humid; 22-44 dry (unlined) | at most 0.22 from lime located | A | [pools](pools/README.md) |
 | Old lime heaps tilled in place | about 5,600 | about 240 | 22 humid; 26 dry | 0.01-0.1 | A | [rebuilt](replication/limeyards/README.md) |
-| Mine tailings in thinner layers, one idle mine | over 1,000 | 222 | 11.6 | 0.01-0.06 | A | [under review](replication/tailings/README.md); rebuilt tonight, check pending |
+| Tailings of one idle mine: thinner layers; tilled; enzyme or microbes | over 1,000; no useful removal; none | 350 (220-865); 420; none shown | 33 (26-66); 44; 33, paper case | 0.01-0.035 if the mine reopens | A | [rebuilt](replication/tailings/README.md) |
+| Estonian oil-shale ash, worked in place | no useful removal | about 370 (200-420) | about 36 (28-67) | 0.006 central, 0.03 best; hypothetical | A | [rebuilt](replication/ash/README.md) |
+| Ground slag in a power-station cooling outfall | none for an outfall | about 168 (122-332); about 210 in Korea | about 39 (33-83) | 0.03-0.08 per outfall | A | [reconciled](replication/reconcile_slag/README.md#the-cooling-water-variant) |
+| Lime spread thinly and re-fired in a capturing kiln | 1,018 | 421 | 186 | 1, modeled | A | [rebuilt](replication/looping/README.md) |
 | Quarry fines in rivers | net source | none can be given; about 470-810 | 25-43 | 0.05, assumed | A | [rebuilt](replication/riverfines/README.md) |
 | Crushed rock on cropland | no net removal shown | about 417, a planning value (837 with the wait charged) | about 127 (180) | 1, assumed | A only if it reaches the sea | [rebuilt](replication/croprock/README.md) |
-| Buried crop or wood residue, without monitoring (adds about 12) | 200 | 55 | 39 | 1,000 from one review's phrase | B | [under review](frontier/README.md) |
-| Field-kiln biochar | 1,071 | 100 | 23 | 0.2 | B | [under review](biochar/README.md) |
+| Buried wood | 200-254, or no removal | 72-91; about 180 if branches decay as in landfill tests | 25-32 with free slash, 47 with bought wood | 1, hypothetical; at 0.01, central is 141 | B | [rebuilt](replication/biomass/README.md) |
+| Buried straw, dry lined cell | no removal if wet | 158 | not built | 1, assumed | B | [rebuilt](replication/biomass/README.md) |
+| Field-kiln biochar | 470-1,071, or no removal | 112 | 22; 26-39 with more soot or methane | 1, assumed | B | [rebuilt](replication/biomass/README.md) |
+| Ocean iron, 100-year count | no removal | 161 | 16 | not established | B for the counted share, mostly C | [rebuilt](replication/ocean/README.md) |
+| Ocean phosphate, if nitrogen fixers respond as assumed | none shown | 107 | 34 | not established | B in one model | [rebuilt](replication/ocean/README.md) |
 | Forest regrowth | one project 10.7-11.8 | none given | 5 or less in a model | 40-70 modeled | C, which does not count under the test | [not rebuilt](bio/README.md) |
 
 ## Why: the cost limits
 
-The [challenge note](challenge/README.md) lists seven limits:
+The [challenge note](challenge/README.md) lists seven limits. They are cost estimates, not proofs; physics does not forbid $5:
 
 | Limit | What it costs or requires | Known exception |
 |---|---|---|
 | Gas handling | compress and inject: [$17-33](replication/ancillary/README.md) at 1 Mt/y | none found at that scale |
 | Contact surface | $5 allows $2.1/m² for a hydroxide film | earth pools: [$13-35](pools/README.md) at best, unlined |
-| Handling solids | about 480 kg CO2 per tonne moved, less if it reacts partly | treatment in place |
+| Handling solids | $5 needs about 480 kg CO2 taken up per tonne moved; material that reacts only partly delivers less | treatment in place |
 | Buying base | $196 of quicklime | none shown |
 | Moving water | about 52,000 m³ per tonne; pumping it 2 m costs $27 | tides, ship wakes, existing flows |
 | Fixed staff | about $4.9 at 100 kt/y | pooled programmes |
 | Additionality (would the uptake have happened anyway?) | waste already absorbs CO2 or replaces limestone | an unused, unreacting stock |
 
-**Law** is a further limit. Non-binding international resolutions confine ocean iron [to research](iron/README.md) and [ask](evidence/slag_seawater/README.md) the same of marine alkalinity work. One unlined store of waste lime in China was [ordered removed](evidence/carbide_sites/README.md).
+**Law** is a further limit. Non-binding international resolutions confine ocean iron [to research](iron/README.md) and [ask](evidence/slag_seawater/README.md) the same of marine alkalinity work.
 
-**What $5 would take.** Even with burial and monitoring free, the lowest designs are far above $5: the resin [7 to 16 times](replication/reconcile_lowest/README.md), depending on water, and the waste-lime film 12 times. Thin lime cannot reach $5 through faster uptake alone; [someone else must pay](replication/reconcile_lime/README.md) for moving the lime. The unused lime located so far is [at most 0.56 Mt/y](evidence/carbide_sites/README.md).
+**What $5 would take.** Even with burial and monitoring free, the lowest designs are far above $5: the resin [7 to 16 times](replication/reconcile_lowest/README.md), depending on water, and the waste-lime film 12 times. In our model, faster uptake alone [does not bring thin lime to $5](replication/reconcile_lime/README.md) if the project pays to move the lime. The unused lime located so far is [at most 0.56 Mt/y](evidence/carbide_sites/README.md).
 
-**Learning does not close the gap.** From today's average price of $516, $5 needs [3,900 Gt](levers/learning/README.md) of cumulative removal if costs fall 15% per doubling. Published whole-system rates are 5-10%.
+**Learning at published rates does not close the gap.** From today's average price of $516, $5 needs [3,900 Gt](levers/learning/README.md) of cumulative removal if costs fall 15% per doubling. Published whole-system rates are 5-10%.
 
 ## If the target were higher
 
@@ -90,50 +95,53 @@ From the [roadmap](roadmap/README.md), on the reconciled figures.
 
 | Target | Reached at best values | Reached at central values | Guessed chance that a 1 Mt/y operation runs at this cost before 2040 (two AI guesses) |
 |---|---|---|---:|
-| $200 | solid amine 165; hydroxide 184 | no machine; thin lime, shore slag | 8%; 5% |
+| $200 | solid amine 165; hydroxide and kiln 184; lime looping 186 | no machine; thin lime, shore slag | 8%; 5% |
 | $150 | cropland rock 127; waste-lime film 77; resin 56 | shore slag 130 (165 with a charge for delayed uptake); arid thin lime 116-117 | 3%; 2% |
 | $100 | film and resin | humid thin lime only, 79-82 | 1.5%; 1% |
 | $50 | shore slag 33; no machine | none | 0.4%; 0.2% |
 | $20 | thin lime 13-20; microbes 17, removal unproven | none | 0.1%; 0.1% or less |
 
-The chances are two models' judgments, not calculations. Routes too small or without a site, such as wastewater and leachate, are left out. A "$5 for capture only" target would mean about $23-29 all-in with burial; no machine is near it.
+The chances are two models' judgments, not calculations. Wastewater, leachate, river fines and other small routes are left out, as are the lime pools; thin lime and microbes, though listed, have no known site either.
 
 ## What to do next
 
 **Your decisions.** Nothing has been spent, and no one has been contacted.
 
 1. **Target** ([options](roadmap/README.md); none is recommended there).
-   - *Keep $5:* nothing needs to be spent. If you keep it anyway, the one step left is the wastewater records screen (about $5,000, 2 months). We expect it to find no site, and the test plan does not judge it worth its price.
+   - *Keep $5:* nothing needs to be spent. The roadmap's first steps would be the wastewater records screen (about $5,000, 2 months), then the idle-lime search ($9,000); we expect no site, and the test plan does not judge either worth its price for $5.
    - *Aim at $200 for a machine:* an engineer prices the hydroxide plant with quotes for its contactor and pellet reactor ($20,000, 1.5 months). The roadmap's stop mark is above $250, and the central figure on rebuilt after-capture lines is already about $260, so we expect the check to fail.
    - *Aim at $100 with thin lime:* search for idle waste lime in humid climates ($9,000, 1.5 months). A pass would serve only about 0.2 Mt/y, uptake is unmeasured, and the most lime located is in a dry region.
-   - *Aim at $200 with cropland rock:* desk quotes and full trial data (about $15,000, 2 months, its author's guess). The evidence is the weakest here; a pass is unlikely.
+   - *Aim at $200 with cropland rock:* desk quotes and full trial data (about $15,000, 2 months, its author's guess). A pass is unlikely.
    - *Stop air capture.*
 2. **Reviewer:** whether to find a qualified person to check this study. We recommend this first, before any test. The packet needs about two hours.
-3. **Download:** whether to approve one free file, `Field trial dataset.xlsx` (36.5 kB, [Zenodo record 15215207](https://zenodo.org/records/15215207), CC BY 4.0), for the [microbe re-analysis](microbial/reanalysis/README.md). The re-analysis is free and ready. It could close the microbe case (about a 40% chance if the true gain is zero), but the likeliest verdict is "hold", and none can show removal at $5.
+3. **Download:** whether to approve one free file, `Field trial dataset.xlsx` (36.5 kB, [Zenodo record 15215207](https://zenodo.org/records/15215207), CC BY 4.0), for the [microbe re-analysis](microbial/reanalysis/README.md). It is free and ready. It could close the microbe case (about a 40% chance if the true gain is zero), but the likeliest verdict is "hold", and none can show removal at $5.
 
-**No paid test in the [test plan](tests/README.md) is worth its price for the $5 question.** Costs are assumed.
+**No paid test in the [test plan](tests/README.md) is worth its price for the $5 question.** Below the plan's line, a pass cannot leave $10 or less. Costs are assumed.
 
-| Test | Cost, time | Stop mark | What a pass leaves, on paper |
+| Test, in the plan's order | Cost, time | Stop mark | What a pass leaves, on paper |
 |---|---|---|---|
-| 1. Paper trail for idle waste lime (partly done) | $9k, 1.5 months | none above 0.4 Mt/y and 500 ha | thin lime $12.7-20; $7.3 only through an old waste-lime machine stack, not rebuilt |
-| 2. Wastewater records screen ([on hold](evidence/effluents/README.md)) | $5k, 2 months | no site of about 100,000 t CO2/y | about $10 at that size; $5 at 281,000 |
-| 3. Contactor sheets and lime lagoon | $35k, 4 months | either fails | the same $7.3, only if every other untested step also works |
-| 4. Enzymes on mine tailings | $30k, 6 months | no gain | $8.8 on an assumed effect; rebuilt tonight, check pending |
-| 5. Ocean carbon gained per unit of phosphate | $1.5M, 12 months | below 333 carbon atoms sunk per phosphorus atom | $4.7 on a stacked, unverified ratio; class B, not rebuilt |
+| 1. Wastewater records screen ([on hold](evidence/effluents/README.md)) | $5k, 2 months | no site of about 100,000 t CO2/y | about $10 at that size; $5 at 281,000 |
+| 2. A year of field titration, only if test 1 finds a site | $150k, 14 months | same | same |
+| 3. [Microbe re-analysis](microbial/reanalysis/README.md) (below the plan's line) | free, days | upper bound of the gain below 4.8 t/ha/y | about $12 |
+| 4. Paper trail for idle waste lime (below the line; partly done) | $9k, 1.5 months | none above 0.4 Mt/y and 500 ha | thin lime $12.7-20; the waste-lime film with every lever, about $20 |
+| 5. Dissolution of river fines (below the line) | $25k, 4 months | under half dissolves | $25-43 |
 
 The project's amine graft test ranks low for $5: the plant it was designed for already exceeds $5 before equipment.
 
 ## If the rules were different
 
-The [frontier note](frontier/README.md) relaxed one rule at a time, but not on the rebuilt figures. Two results should survive the rebuilds. If storage for decades counted, forest regrowth would pass, at 40-70 Mt/y in a model. If avoided emissions counted, waste lime in cement would pass, though it removes nothing. No other single change admitted durable removal at a documented scale.
+- **Storage for a century (class B).** [Buried wood or field biochar](replication/biomass/README.md) might cost about $70-180 per net tonne centrally, and $22-32 on favorable inputs at 1 Mt/y; neither reaches $5 or $20. The central figure falls from [about $130 (assumed scales) or $249 (none assumed) to $72-91](frontier/README.md) if buried wood decays as slowly as tree stems. No source supports it at 10 Mt/y. Under a 1,000-year test no buried wood is demonstrated and about 17% of biochar's carbon counts.
+- **Ocean nutrients.** On a 100-year count (class B in part), [iron, phosphate and urea](replication/ocean/README.md) cost $161, $107 and $270 centrally and $16, $34 and $110 at best. Counted for 1,000 years, iron removes nothing centrally; its best, $25, is not shown to be class A. No defensible ocean case reaches $5 in any class.
+- **Storage for decades (class C).** Forest regrowth [would pass](frontier/README.md), at 40-70 Mt/y in a model not rebuilt.
+- **Avoided emissions.** Waste lime in cement [would pass on one company's account, not rechecked](frontier/README.md), though it removes nothing.
 
 ## Relation to the project's earlier work
 
-The earlier [air-capture studies](../AIR.md) set $5-class targets for a plant that delivers CO2 at 15 MPa, and [counted costs only up to the plant gate](../README.md). Their lowest modeled cost per net tonne stored was $639-1,271. The designs and boundaries differ, so the two sets are not a before and after.
+The earlier [air-capture studies](../AIR.md) set $5-class targets for a plant that delivers CO2 at 15 MPa, and [counted costs only up to the plant gate](../README.md). Their lowest modeled cost per net tonne stored was $639-1,271. Designs and boundaries differ, so the two sets are not comparable.
 
 ## How this was checked, and limits
 
-Each note was written by one Claude model and attacked by the other, unless the index says otherwise. Then a second model rebuilt thirteen headline figures without seeing the study's workings: four machines, costs after capture and eight other routes. Each was then checked. A separate note costed the [lime pools](pools/README.md).
+Each note was written by one Claude model and attacked by the other, unless the index says otherwise. Then a second model rebuilt eighteen headline figures without seeing the study's workings: four machines, costs after capture and thirteen other routes. Each was then checked. The [lime pools](pools/README.md) and the [cooling-water slag](replication/reconcile_slag/README.md#the-cooling-water-variant) were costed and checked but not rebuilt blind.
 
 | Figure | What the rebuild found |
 |---|---|
@@ -146,16 +154,23 @@ Each note was written by one Claude model and attacked by the other, unless the 
 | [Costs after capture](replication/ancillary/README.md) | Compression and storage were too low; in-place monitoring held at 1 Mt/y. |
 | [Wastewater](replication/effluent/README.md) | Monitoring and closure were too low, so the site must be larger. |
 | [Leachate](replication/leachate/README.md) | Measured water is weaker than assumed; the fee was for a larger scale. |
-| [Old lime heaps](replication/limeyards/README.md) | Uptake and the registry fee were too favorable; 43 central and 5.7-9.8 best are withdrawn. |
+| [Old lime heaps](replication/limeyards/README.md) | Uptake and the registry fee were too favorable. |
 | [River fines](replication/riverfines/README.md) | Milling, fees, permits and strong-acid losses were missing. |
 | [Cropland rock](replication/croprock/README.md) | The central case had no losses after weathering. |
+| [Mine tailings](replication/tailings/README.md) | The assumed gain was too large and is unmeasured at any mine. |
+| [Lime and magnesia looping](replication/looping/README.md) | The published low cost omits storage; measured uptake is far slower. |
+| [Estonian ash](replication/ash/README.md) | Depth and area were too large, passes too few. |
+| [Buried biomass and biochar](replication/biomass/README.md) | Burial ignored methane; biochar held. |
+| [Ocean nutrients](replication/ocean/README.md) | Low figures stacked every best input. |
 
-**The pattern matters most.** Models left out whole cost blocks and favorable cases rested on free handling. The favorable figure rose for every route except cropland rock (130 to 127), and two routes now have no honest central figure. Expect the same of figures still open: [mine tailings](replication/tailings/README.md) and [magnesia looping](replication/looping/README.md) (rebuilt tonight, check pending); the ash site, slag in cooling water, buried residue and biochar (being rebuilt); ocean iron and forests (not rebuilt).
+**The pattern matters most.** Models left out whole cost blocks, and favorable cases rested on free handling. The best figure rose in every case except cropland rock and field biochar, which stayed about the same. No central figure fell. No honest central cost remains for farm microbes, river fines, enzymes on tailings, or ocean iron on a 1,000-year count.
 
-An audit compared notes [191 times](consistency.csv). Three conflicts remain open: two about mine tailings at Mount Keith and one about how much carbide lime is already used. A [harness](verify_all.py) reruns every script: [56 of 57](summary.csv) reproduce their files, and the other writes nothing until its data file is supplied. The merged ledger has 547 rows from 47 notes.
+**Not rebuilt**, and why each matters little: [forest and soil carbon](bio/README.md) (class C does not count); the [sweep's](sweep/README.md) first-pass screens (none passes $5); soda-lake brine and demolition-concrete fines in [hybrids](hybrids/README.md) and [korea](korea/README.md) (their notes put the credible figures at about $30 and $115); [tilled steel slag](inplace/README.md) ($220 central, $24 favorable); and tilling of other mine wastes (the rebuilt case costs $44 at best).
+
+An audit made [222 comparisons](consistency.csv) between notes: 34 agree, 42 differ for a stated reason, 143 are superseded and marked so, and 3 remain open. None of the 3 changes the $5 answer. A [harness](verify_all.py) reruns every script: [63 of 64](summary.csv) reproduce their files, and the other writes nothing until its data file is supplied. The merged ledger has 617 rows from 53 notes; [231](superseded.csv) are marked as replaced by a later rebuild.
 
 - **This is weak verification.** Two models from one developer may share blind spots, and most uptake figures are assumed.
-- **The corrections were large.** At best, shore slag went from $12 to $33, solid amine from $90 to $165 and thin lime from $5.1 to $12.7; centrally, shore slag went from $34 to about $130 and leachate from $102 to $232.
+- **The corrections were large.** At best, solid amine went from $90 to $165 and thin lime from $5.1 to $12.7. The [review packet](review/README.md) lists every change.
 - **Important sources would not open:** the US National Academies reports (2019, 2022), IPCC AR6 WGIII chapter 12 and Wilson 2014 on Mount Keith.
 - **Price years are only partly settled:** some machine inputs state [no year](basis/README.md).
 

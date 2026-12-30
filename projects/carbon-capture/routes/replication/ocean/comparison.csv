@@ -1,0 +1,40 @@
+item,study,replication_frozen,reconciled,note
+"iron, documented",no net removal,1.47e+03,no verified net removal,"Agree in substance: my figure is a 10,000 km2 trial carrying full monitoring"
+"iron, central, 100-year count (all carbon still out)",51,40,161,Frozen close by offsetting differences: my export per m2 is 4x its measured bloom; my ship (3 doses) and MRV per km2 are about 2-9x its values. With its bloom size my costs give 161
+"iron, central, class B (only carbon delivered below 1,000 m)",314,not modeled; 1000-year: no net removal (216 without N2O),314,Study better supported: uses measured transfer; my 1000-year retention was assumed
+"iron, best, 100-year count",4.80,1.13,3.34,"Differs: I took export per m2 from natural Kerguelen fertilization, about 6x the best patch bloom. Study better"
+"iron, best, class B",2.35 (stacked),1.95,"2.35 (stacked, not a result)","Both are paper cases. 2.35 counts all carbon below 1,000 m; it is not a 1,000-year figure"
+"urea, documented or worst","about 2,200",no net removal,no demonstrated removal,Same conclusion
+"urea, central",226,282,270,Within about a quarter; study price is World Bank 2025
+"urea, best",37,94.2,110,"Differs: study uses cheapest urea since 2014, 75% all-in, no retention or delivery loss. More generous than a defensible best"
+"phosphate, documented",no removal shown,1.35e+03,no removal shown,Same conclusion
+"phosphate, central",100,113,95.4,Agree; study C:P 137 is better supported than Redfield
+"phosphate, best defensible",25,34.3,27.4,Differs: I used Redfield C:P 106; study uses a measured regional 177
+"phosphate, stacked best",8.42 (4.71 with C:P 355),not stacked,not re-derived,Rests on C:P seen only in excerpts; not checked
+"O2 pass (C:P 333), my best case","4.71 at C:P 355, stacked",not computed,17.9,A pass of the study test would not reach 5 in my model
+storage class,B at best; much C; no A,"iron: B minority, C majority; macro: B only if re-used",same as study,Agree
+CHECKED: iron 100-year worst,,,no net removal,none; no deep export seen in 12 of 13 experiments; N2O and ship exceed storage
+CHECKED: iron 100-year central,,,161,B for the counted share; most sunk carbon is C; median bloom x about 0.3 sunk; published TEA at 7.5% capital charge gives 162
+CHECKED: iron 100-year best,,,16.4,"B for the counted share; most sunk carbon is C; every bloom sinks as the one good experiment did; monitoring is one chartered ship per 200,000 km2"
+"CHECKED: iron best, monitored area 500,000 km2",,,10.5,B for the counted share; most sunk carbon is C; sensitivity
+"CHECKED: iron best, monitored area 100,000 km2",,,26.2,B for the counted share; most sunk carbon is C; sensitivity
+"CHECKED: iron best, research-grade monitoring ($32M a year, 10,000 km2)",,,606,B for the counted share; most sunk carbon is C; sensitivity
+"CHECKED: iron best, one bloom in four sinks (others store nothing)",,,65.6,B for the counted share; most sunk carbon is C; sensitivity
+"CHECKED: iron best, air refills 51% (highest value in the study note)",,,12.3,B for the counted share; most sunk carbon is C; sensitivity
+"CHECKED: iron best, largest bloom (0.65 mol C/m2 sunk)",,,10.9,B for the counted share; most sunk carbon is C; sensitivity
+"CHECKED: iron best, monitoring free",,,7.38,B for the counted share; most sunk carbon is C; sensitivity
+"CHECKED: iron 1,000-year worst",,,no net removal,none
+"CHECKED: iron 1,000-year central",,,no net removal,"none; 11% passes 1,000 m, about a quarter of that lasts; N2O is larger"
+"CHECKED: iron 1,000-year best",,,24.6,"not shown to be A; all sunk carbon at depth, fully refilled from the air, exponential return"
+CHECKED: phosphate worst,,,no net removal,none; no removal shown in trials
+CHECKED: phosphate central,,,107,"B in one model; C:P 137, cumulative model uptake"
+CHECKED: phosphate best,,,34.1,"B in one model; C:P 177, cumulative model uptake; 90% nitrogen-fixer response never shown"
+CHECKED: phosphate best at the peak-year uptake,,,27.4,B in one model; the replication's 27
+"CHECKED: phosphate 1,000-year central",,,172,not shown to be A; assumed retention
+"CHECKED: phosphate 1,000-year best",,,41.8,not shown to be A; assumed retention
+CHECKED: urea worst,,,no net removal,none
+CHECKED: urea central,,,270,B only if re-used
+CHECKED: urea best,,,110,B only if re-used
+"CHECKED: urea best, nitrogen works once (25% kept)",,,1.77e+03,C; sensitivity; central gives no net removal
+"CHECKED: urea 1,000-year central",,,1.26e+03,not shown to be A; assumed retention
+"CHECKED: urea 1,000-year best",,,151,not shown to be A; assumed retention

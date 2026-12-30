@@ -298,6 +298,7 @@ Brackets change one input. All are models: tailings on small-cell data, slag on 
 
 Cross-note audit. The files above are unchanged.
 
+- **Oil-shale ash.** The $135 central and $18 favorable, and the 0.04 Mt a year at $18, are withdrawn. Rebuilt: about $370 central (200-420) and $36 at best (28-67), with no useful removal at worst ([ash rebuild](../replication/ash/README.md)). The worked layer and area here were too large. Documented supply at $20 or less is now zero.
 - **Tilled lime yards.** Rebuilt and checked: about $236 central, $21.5 humid and $25.6 dry at best ([lime-yard rebuild](../replication/limeyards/README.md)). The $15 holds only with full mixing and about 0.13 Mt a year in one programme, and the $77 is probably low.
 - **Tilled brucite tailings.** A blind rebuild supports the reconciled figures: about $420 central (to 830 with a hired dozer) and $44 at best (to 130), against about $400 and $41 here ([tailings rebuild](../replication/tailings/README.md)).
 - **Thin lime is settled at higher figures (these replace every thin-lift cost in this note and below).** Two models were reconciled ([thin-lime reconciliation](../replication/reconcile_lime/README.md)). Per net tonne at 5,000 / 25,000 ha: central $79 / 82 humid and $117 / 116 arid, not $52 / 49 and $68 / 64; favorable $14.5 / 12.7 humid and $19.9 / 17.5 arid, not $7.3 / 5.1 and $10.9 / 7.7; documented $257 / 248 and $322 / 310. The one-at-a-time ranges $3-11 and $5-16 are withdrawn.

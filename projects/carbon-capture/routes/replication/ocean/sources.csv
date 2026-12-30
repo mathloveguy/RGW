@@ -1,0 +1,27 @@
+key,url,what_was_read,date_opened,status
+deBaar05,https://cafethorium.whoi.edu/wp-content/uploads/sites/9/2019/09/DeBaar_et_al_Synthesis-of_Fe_expts_-JGR_v110_2005.pdf,"PDF text: abstract, C/Fe discussion, iron speciation",2026-12-31,opened
+Sarmiento10,https://bg.copernicus.org/articles/7/3593/2010/bg-7-3593-2010.pdf,"PDF text: introduction, efficiencies, conclusions",2026-12-31,opened
+Jin08,https://bg.copernicus.org/articles/5/385/2008/bg-5-385-2008.pdf,PDF text: efficiency lines (keyword search),2026-12-31,opened
+Oschlies10,https://bg.copernicus.org/articles/7/4017/2010/bg-7-4017-2010.pdf,PDF text: abstract and keyword lines,2026-12-31,opened
+Siegel21,https://par.nsf.gov/servlets/purl/10336002,PDF text: results and discussion,2026-12-31,opened
+Harrison17,https://www.vliz.be/imisdocs/publications/359854.pdf,"PDF text: efficiency, phosphate, capacity sections",2026-12-31,opened
+TEA25,https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2025.1509367/full,"page via fetch summary, first 100,000 characters",2026-12-31,opened
+Buesseler24,https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2024.1430957/full,"page via fetch summary, first 100,000 characters",2026-12-31,opened
+IMO,https://www.imo.org/en/OurWork/Environment/Pages/geoengineering-Default.aspx,page via fetch summary,2026-12-31,opened
+Smetacek12,https://doi.org/10.1038/nature11229,"abstract only, via PubMed",2026-12-31,opened
+Boyd07,https://doi.org/10.1126/science.1131669,"abstract only, via PubMed",2026-12-31,opened
+Harrison13,https://doi.org/10.1504/IJGW.2013.055360,search excerpt only: 457 $/t,2026-12-31,search_snippet_only
+Robinson14,https://eprints.soton.ac.uk/364276/1/grl51570_Robinson.pdf,401 on fetch; search excerpt only; not used in the model,2026-12-31,could_not_open
+NASEM22,https://www.ncbi.nlm.nih.gov/books/NBK580042/,browser verification page; nothing read,2026-12-31,could_not_open
+Smetacek12-pdf,https://www.liverpool.ac.uk/media/Smetacek_et_al_2012.pdf,404,2026-12-31,could_not_open
+prices,https://blogs.worldbank.org/en/opendata/fertilizer-markets-soften-but-remain-constrained-by-trade-polici,percentage changes only; dollar levels from search excerpts,2026-12-31,search_snippet_only
+ammonia-urea-EF,https://www.gov.uk/government/publications/check-the-default-values-for-the-carbon-border-adjustment-mechanism-cbam/fertilisers-default-values,search excerpt only; urea 0.7-1.4 t CO2e/t from several excerpts,2026-12-31,search_snippet_only
+CHECK Yoon18,https://bg.copernicus.org/articles/15/5847/2018/bg-15-5847-2018.pdf,"second session: PDF text, export sections; EIFEX the only experiment with deep export",2026-12-31,opened
+CHECK TEA25,https://public-pages-files-2025.frontiersin.org/journals/climate/articles/10.3389/fclim.2025.1509367/xml,"second session: journal XML; design area, carbon balance table, best-case range",2026-12-31,opened
+CHECK Buesseler24,https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2024.1430957/pdf,"second session: PDF text; patch size, modeled export, budget",2026-12-31,opened
+CHECK Bach23,https://archimer.ifremer.fr/doc/00861/97244/106189.pdf,"second session: PDF text by keyword; delivery cost, N2O factor",2026-12-31,opened
+CHECK Taqieddin24,https://www.nature.com/articles/s44183-024-00064-8,second session: page text by keyword; $3.58 derivation,2026-12-31,opened
+CHECK LC47,https://www.imo.org/en/mediacentre/meetingsummaries/pages/lc-47-lp-20.aspx,second session: nine acceptances of the 2013 amendment,2026-12-31,opened
+CHECK deBaar05 Sarmiento10 Oschlies10 Siegel21 Harrison17,same links as above,"second session: PDFs reopened, text searched, decisive passages read",2026-12-31,opened
+CHECK Smetacek12,https://doi.org/10.1038/nature11229,"second session: abstract only, through PubMed; full text needs sign-in",2026-12-31,opened
+CHECK Emerson24,https://doi.org/10.1029/2023EF003732,search excerpts of abstract and news release only,2026-12-31,search_snippet_only

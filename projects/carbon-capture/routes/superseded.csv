@@ -102,8 +102,8 @@ coverage,8,replication/microbial,"Seeded microbes, rebuilt.",coverage,"microbial
 minerals,9,replication/croprock,"Crushed rock on cropland, rebuilt.",minerals,basalt quarry fines on cropland
 minerals,10,replication/croprock,"Crushed rock on cropland, rebuilt.",minerals,"basalt on cropland, national models"
 minerals,11,replication/croprock,"Crushed rock on cropland, rebuilt.",minerals,dunite on cropland
-minerals,2,inplace,"Tilled or re-spread tailings and slag, reconciled.",minerals,annual tilling of large flat brucite-bearing tailings
-minerals,3,inplace,"Tilled or re-spread tailings and slag, reconciled.",minerals,frequent churning (weekly) of the same tailings
+minerals,2,replication/tailings,"Mine tailings (thin lifts, tilling, bio-acceleration), rebuilt.",minerals,annual tilling of large flat brucite-bearing tailings
+minerals,3,replication/tailings,"Mine tailings (thin lifts, tilling, bio-acceleration), rebuilt.",minerals,frequent churning (weekly) of the same tailings
 minerals,5,inplace,"Tilled or re-spread tailings and slag, reconciled.",minerals,rip and till steel-slag heap tops
 minerals,6,inplace,"Tilled or re-spread tailings and slag, reconciled.",minerals,re-excavate and spread legacy slag heap
 ancillary,1,replication/ancillary,"Compression, storage and in-place monitoring lines, rebuilt.",ancillary,i_saline_hard_floor
@@ -151,3 +151,82 @@ replication/riverfines,2,replication/riverfines,"Frozen and reconciled rows, rep
 replication/riverfines,3,replication/riverfines,"Frozen and reconciled rows, replaced by check rows.",replication/riverfines,frozen best
 replication/riverfines,4,replication/riverfines,"Frozen and reconciled rows, replaced by check rows.",replication/riverfines,reconciled central
 replication/riverfines,5,replication/riverfines,"Frozen and reconciled rows, replaced by check rows.",replication/riverfines,reconciled favorable
+challenge,1,replication/limeyards,"Tilling old lime yards in place, rebuilt.",challenge,Till acetylene-lime yards in place
+inplace,1,replication/limeyards,"Tilling old lime yards in place, rebuilt.",in-place,"carbide_lime_yard, tilled, central"
+inplace,2,replication/limeyards,"Tilling old lime yards in place, rebuilt.",in-place,"carbide_lime_yard, tilled, best"
+frontier,2,replication/limeyards,"Tilling old lime yards in place, rebuilt.",frontier A02,Old carbide-lime yards tilled in place
+replication/limeyards,1,replication/limeyards,"Frozen and pre-check rows, replaced by check rows.",replication/limeyards,blind documented_worst
+replication/limeyards,2,replication/limeyards,"Frozen and pre-check rows, replaced by check rows.",replication/limeyards,blind central
+replication/limeyards,3,replication/limeyards,"Frozen and pre-check rows, replaced by check rows.",replication/limeyards,blind best_defensible
+replication/limeyards,4,replication/limeyards,"Frozen and pre-check rows, replaced by check rows.",replication/limeyards,reconciled central (before check)
+replication/limeyards,5,replication/limeyards,"Frozen and pre-check rows, replaced by check rows.",replication/limeyards,reconciled best_defensible (before check)
+minerals/deposition,1,replication/tailings,"Mine tailings (thin lifts, tilling, bio-acceleration), rebuilt.",minerals/deposition,Mount Keith 2.5% brucite (U): thin lifts on the same area
+minerals/deposition,2,replication/tailings,"Mine tailings (thin lifts, tilling, bio-acceleration), rebuilt.",minerals/deposition,Mount Keith 2.5% brucite (U): double the area
+minerals/deposition,3,replication/tailings,"Mine tailings (thin lifts, tilling, bio-acceleration), rebuilt.",minerals/deposition,Mount Keith 2.5% brucite (U): thin lifts plus one harrow pass per lift
+minerals/deposition,4,replication/tailings,"Mine tailings (thin lifts, tilling, bio-acceleration), rebuilt.",minerals/deposition,Generic 10 Mt/y 5% brucite: thin lifts on the same area
+minerals/deposition,5,replication/tailings,"Mine tailings (thin lifts, tilling, bio-acceleration), rebuilt.",minerals/deposition,Generic 10 Mt/y 5% brucite: double the area
+minerals/deposition,6,replication/tailings,"Mine tailings (thin lifts, tilling, bio-acceleration), rebuilt.",minerals/deposition,Generic 10 Mt/y 5% brucite: thin lifts plus one harrow pass per lift
+catalytic,1,replication/tailings,"Mine tailings (thin lifts, tilling, bio-acceleration), rebuilt.",CA enzyme or microbes on alkaline tailings,documented-worst
+catalytic,2,replication/tailings,"Mine tailings (thin lifts, tilling, bio-acceleration), rebuilt.",CA enzyme or microbes on alkaline tailings,central
+catalytic,3,replication/tailings,"Mine tailings (thin lifts, tilling, bio-acceleration), rebuilt.",CA enzyme or microbes on alkaline tailings,best-defensible
+frontier,10,replication/tailings,"Mine tailings (thin lifts, tilling, bio-acceleration), rebuilt.",frontier A10,Ultramafic nickel tailings in thinner lifts
+frontier,11,replication/tailings,"Mine tailings (thin lifts, tilling, bio-acceleration), rebuilt.",frontier A11,Ultramafic nickel tailings tilled in place
+frontier,41,replication/tailings,"Mine tailings (thin lifts, tilling, bio-acceleration), rebuilt.",frontier N01,Enzyme or microbes on alkaline tailings
+inplace,11,replication/tailings,"Mine tailings (thin lifts, tilling, bio-acceleration), rebuilt.",in-place,"brucite_tailings, tilled, central"
+inplace,12,replication/tailings,"Mine tailings (thin lifts, tilling, bio-acceleration), rebuilt.",in-place,"brucite_tailings, tilled, best"
+minerals,12,replication/looping,"Magnesia or lime looping, rebuilt.",minerals,MgO looping with calcination (comparison)
+frontier,28,replication/looping,"Magnesia or lime looping, rebuilt.",frontier A28,Magnesia looping on open plots with kiln and storage
+challenge,3,replication/reconcile_slag,"Cooling-water slag, reconciled.",challenge,Self-dusting ladle slag into power-plant cooling water
+challenge,15,replication/reconcile_slag,"Cooling-water slag, reconciled.",challenge,"slag to cooling water, favorable inputs, haul charged $1.31/t, Puro fee, no grinding (assumed share, not supported by published seawater evidence)"
+challenge,18,replication/reconcile_slag,"Cooling-water slag, reconciled.",challenge,"slag to cooling water, favorable inputs, haul charged $1.31/t, Isometric fee, no grinding (assumed share, not supported by published seawater evidence)"
+challenge,31,replication/reconcile_slag,"Cooling-water slag, reconciled.",challenge,"slag to cooling water, evidence central case, haul charged, Puro fee, undiscounted"
+challenge,32,replication/reconcile_slag,"Cooling-water slag, reconciled.",challenge,"slag to cooling water, evidence central case, haul charged, Isometric fee, undiscounted"
+challenge,33,replication/reconcile_slag,"Cooling-water slag, reconciled.",challenge,"slag to cooling water, evidence favorable case, haul charged, Puro fee, undiscounted"
+challenge,34,replication/reconcile_slag,"Cooling-water slag, reconciled.",challenge,"slag to cooling water, evidence favorable case, haul charged, Isometric fee, undiscounted"
+korea,1,replication/reconcile_slag,"Cooling-water slag, reconciled.",korea,Dangjin/coast: ground steelmaking slag into cooling water
+frontier,5,replication/reconcile_slag,"Cooling-water slag, reconciled.",frontier A05,Steel slag fines dosed to power-plant cooling water
+inplace,9,replication/ash,"Calcium-rich ash in place, rebuilt.",in-place,"oil_shale_and_calcic_ash, tilled, central"
+inplace,10,replication/ash,"Calcium-rich ash in place, rebuilt.",in-place,"oil_shale_and_calcic_ash, tilled, best"
+frontier,13,replication/ash,"Calcium-rich ash in place, rebuilt.",frontier A13,Oil-shale and high-lime ash tilled
+bio,6,replication/biomass,"Buried wood or residue, or field-kiln biochar, rebuilt.",wood burial,"Wood Vault, waste wood"
+bio,7,replication/biomass,"Buried wood or residue, or field-kiln biochar, rebuilt.",wood burial,"forest burial, Zeng 2008"
+biochar,1,replication/biomass,"Buried wood or residue, or field-kiln biochar, rebuilt.",biochar,"artisan kiln, class B"
+biochar,2,replication/biomass,"Buried wood or residue, or field-kiln biochar, rebuilt.",biochar,"artisan kiln, class A (standard's PAC claim)"
+biochar,5,replication/biomass,"Buried wood or residue, or field-kiln biochar, rebuilt.",biochar,"artisan kiln, class B, favorable stack: PAPER CASE, not a cost anyone has shown"
+claims,10,replication/biomass,"Buried wood or residue, or field-kiln biochar, rebuilt.",Burial,biomass burial
+frontier,33,replication/biomass,"Buried wood or residue, or field-kiln biochar, rebuilt.",frontier B01,Burial of free waste wood
+frontier,34,replication/biomass,"Buried wood or residue, or field-kiln biochar, rebuilt.",frontier B02,Burial of purchased biomass residue
+frontier,35,replication/biomass,"Buried wood or residue, or field-kiln biochar, rebuilt.",frontier B03,Biochar from crop residue
+iron,1,replication/ocean,"Ocean iron or macronutrient fertilization, rebuilt.",ocean iron fertilization,"Antarctic shelf, bottom water at 200 m, programme average"
+iron,2,replication/ocean,"Ocean iron or macronutrient fertilization, rebuilt.",ocean iron fertilization,"deep storage, central"
+iron,3,replication/ocean,"Ocean iron or macronutrient fertilization, rebuilt.",ocean iron fertilization,"deep storage, stacked best case (every factor at best)"
+iron,4,replication/ocean,"Ocean iron or macronutrient fertilization, rebuilt.",ocean iron fertilization,"deep storage, best physics, central costs"
+iron,5,replication/ocean,"Ocean iron or macronutrient fertilization, rebuilt.",ocean iron fertilization,"deep storage, worst"
+iron,6,replication/ocean,"Ocean iron or macronutrient fertilization, rebuilt.",ocean iron fertilization,"100-year inventory, best"
+iron,7,replication/ocean,"Ocean iron or macronutrient fertilization, rebuilt.",ocean iron fertilization,"100-year inventory, central"
+iron,8,replication/ocean,"Ocean iron or macronutrient fertilization, rebuilt.",ocean iron fertilization,"Ward 2025 base case, first plant / 10 Mt"
+iron,9,replication/ocean,"Ocean iron or macronutrient fertilization, rebuilt.",ocean iron fertilization,Ward 2025 best / worst
+iron,10,replication/ocean,"Ocean iron or macronutrient fertilization, rebuilt.",ocean iron fertilization,Bach 2023 Antarctic shelf / open ocean
+iron,11,replication/ocean,"Ocean iron or macronutrient fertilization, rebuilt.",ocean iron fertilization,"Emerson 2024 with MRV, as quoted by ExOIS"
+iron,12,replication/ocean,"Ocean iron or macronutrient fertilization, rebuilt.",ocean iron fertilization,"PUBLISHED PARTIAL CLAIM, NOT A RESULT: Taqieddin 2024 solar electrochemical iron; claimed 3.58 omits logistics, MRV, ship, offsets and measured carbon uptake"
+iron/macronutrient,1,replication/ocean,"Ocean iron or macronutrient fertilization, rebuilt.",ocean macronutrient fertilization,"phosphate with nitrogen fixers, central"
+iron/macronutrient,2,replication/ocean,"Ocean iron or macronutrient fertilization, rebuilt.",ocean macronutrient fertilization,"phosphate, best defensible"
+iron/macronutrient,3,replication/ocean,"Ocean iron or macronutrient fertilization, rebuilt.",ocean macronutrient fertilization,"phosphate, stacked best case (every factor at best)"
+iron/macronutrient,4,replication/ocean,"Ocean iron or macronutrient fertilization, rebuilt.",ocean macronutrient fertilization,"phosphate, stacked best with C:P 355 (one regional model estimate, search excerpt), assumed unchanged by added P"
+iron/macronutrient,5,replication/ocean,"Ocean iron or macronutrient fertilization, rebuilt.",ocean macronutrient fertilization,"phosphate, calculated worst"
+iron/macronutrient,6,replication/ocean,"Ocean iron or macronutrient fertilization, rebuilt.",ocean macronutrient fertilization,"phosphate, documented worst: field trials"
+iron/macronutrient,7,replication/ocean,"Ocean iron or macronutrient fertilization, rebuilt.",ocean macronutrient fertilization,"urea on excess phosphate, best / central / worst"
+iron/macronutrient,8,replication/ocean,"Ocean iron or macronutrient fertilization, rebuilt.",ocean macronutrient fertilization,Jones 2014 ocean nourishment
+claims,8,replication/ocean,"Ocean iron or macronutrient fertilization, rebuilt.",OIF,best case with verification (Emerson)
+frontier,36,replication/ocean,"Ocean iron or macronutrient fertilization, rebuilt.",frontier B04,"Ocean iron fertilization, carbon below 1,000 m"
+frontier,37,replication/ocean,"Ocean iron or macronutrient fertilization, rebuilt.",frontier B05,Phosphate fertilization of the ocean
+frontier,38,replication/ocean,"Ocean iron or macronutrient fertilization, rebuilt.",frontier BC1,Iron fertilization of the Antarctic shelf
+replication/ocean,1,replication/ocean,"Frozen rows, replaced by the check rows.",replication/ocean,iron-documented-frozen
+replication/ocean,2,replication/ocean,"Frozen rows, replaced by the check rows.",replication/ocean,iron-central-frozen
+replication/ocean,3,replication/ocean,"Frozen rows, replaced by the check rows.",replication/ocean,iron-best-frozen
+replication/ocean,4,replication/ocean,"Frozen rows, replaced by the check rows.",replication/ocean,urea-documented-frozen
+replication/ocean,5,replication/ocean,"Frozen rows, replaced by the check rows.",replication/ocean,urea-central-frozen
+replication/ocean,6,replication/ocean,"Frozen rows, replaced by the check rows.",replication/ocean,urea-best-frozen
+replication/ocean,7,replication/ocean,"Frozen rows, replaced by the check rows.",replication/ocean,phosphate-documented-frozen
+replication/ocean,8,replication/ocean,"Frozen rows, replaced by the check rows.",replication/ocean,phosphate-central-frozen
+replication/ocean,9,replication/ocean,"Frozen rows, replaced by the check rows.",replication/ocean,phosphate-best-frozen

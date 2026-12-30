@@ -64,6 +64,8 @@ An idle mine with a modeled gain is not documented supply, for three reasons:
 
 **The frontier note should say:** "Documented supply at $20 or less: none on central values; on best values only, 0.04 Mt/y at one ash deposit ($17.8 best, $135 central, not rebuilt). Mount Keith tailings are removed: idle, with an unmeasured gain."
 
+Later finding, 31 Dec 2026: the ash deposit has since been [rebuilt and checked](../ash/README.md): no useful removal on documented values, about $370 central (200-420) at about 6,000 t/y, and about $36 best (28-67) at up to 30,000 t/y, hypothetical. Documented supply at $20 or less is therefore zero on best as well as central values, and the frontier note now says so.
+
 ## What $5 and $10 would need
 
 - With 35,000 t/y, $5 allows $175,000 a year for everything, less than the assumed fixed monitoring programme [D].

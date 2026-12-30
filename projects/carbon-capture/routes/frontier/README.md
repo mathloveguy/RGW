@@ -6,25 +6,48 @@
 
 This replaces the older tables and planning values below. All figures are AI desk models, in 2025 dollars per net tonne; no such plant or site exists. Rebuilt figures come from the reconciliations of the [calcium loop](../replication/reconcile_machine/README.md), [amine](../replication/reconcile_amine/README.md), [lowest designs](../replication/reconcile_lowest/README.md), [thin lime](../replication/reconcile_lime/README.md) and [shore slag](../replication/reconcile_slag/README.md).
 
+**Last alignment, 31 December 2026:** tailings, ash, looping, lime yards and cooling-water slag were added from their checked rebuilds. **No class A cost cell changed, nor did the plain reading of about $250, range $165-390.** Documented supply at $20 or less fell from 0.09 Mt/y to zero. A second pass the same day replaced the class B cells with the checked [biomass](../replication/biomass/README.md) and [ocean](../replication/ocean/README.md) rebuilds. The checker of this note has not seen either set of edits.
+
 | Rule set | Documented | Central | Best | Set by |
 |---|---:|---:|---:|---|
 | Class A, 1 Mt/y, assumed scales allowed (paper cases, no site) | 390 | 130 | 12.7 | calcium loop (model); slag on a tidal shore, assumed reaction; thin lime, humid, every input favorable |
 | Class A, 1 Mt to 1 Gt/y, assumed scales excluded (models) | 390 | 249 | 165 | calcium loop, calcium loop, solid amine |
-| Classes A and B, 1 Mt/y, assumed scales allowed | 200 | 55 | 12.7 | buried residue, no monitoring; thin lime at best |
-| Classes A and B, 1 Mt to 1 Gt/y, assumed scales excluded | 200 | 55 | 39 | buried residue, no monitoring; about 67 and 51 with it |
-| Documented supply only, 1 Mt/y | none | none | none | 0.09 Mt/y at $20 or less, best values only, two sites (below) |
+| Classes A and B, 1 Mt/y, assumed scales allowed | 200-254 | 72-91 | 12.7 | buried wood, buried wood, thin lime (class A) |
+| Classes A and B, 1 Mt/y, assumed scales excluded (models) | 200-254 | 72-91 | 47 | buried wood in all three, bought residue; 25-32 at best if 1 Mt/y of free slash exists |
+| Classes A and B, 10 Mt to 1 Gt/y, assumed scales excluded | 390 | 249 | 165 | same as class A: no source supports class B at this scale |
+| Documented supply only, 1 Mt/y | none | none | none | none at $20 or less either, on any basis (below) |
+
+**What accepting class B would buy:** at 1 Mt a year the central cell falls from about $130 (assumed scales allowed) or $249 (excluded) to about $72-91, set by buried wood if it decays as little as stem wood, while the best cell stays at $12.7 (thin lime, class A) or becomes $25-47 without assumed lime or slag scales; nothing reaches $5 or $20 on central values.
+
+- **Buried wood.** If branches decay as in landfill tests, central is about $180, and wet hardwood branches may store nothing. At 10,000 t a year it is $141 central and $48-62 best. The old $55 borrowed a net factor from air-capture machines; the $39 used none. Both are withdrawn, and $200 holds only as the low end of the documented case.
+- **Straw** needs a dry lined cell: $158 central, no removal if wet.
+- **Field biochar** costs $470-1,071 (or no removal), $112 and $22, or $26-39 with high soot or methane. It stays listed but not counted, as before; counted, it would set the 47 cell at about $22.
+- **Ocean iron,** on a 100-year count: none, $161 and $16. Phosphate: none shown, $107 and $34. Urea: none, $270 and $110. Only research is allowed now and no scale is established, so none sets a cell. Every figure below $5 is a paper case.
+- **At 1,000 years** no wood or straw storage is demonstrated, about 17 % of biochar's carbon remains, and iron gives none, none and $25, not shown to be class A.
 
 The first row was 132 / 34 / 12, all shore slag. Slag's documented case now shows no net removal, so the calcium loop sets that cell. Slag's central range runs from 85 to no removal ($165 with a time charge). Thin lime is cheaper in the middle ($82) but yields only about 0.7 Mt/y on 25,000 ha.
 
-**Lowest rebuilt favorable figures, none with a proven site and yield:** thin lime $12.7-20 (9.6 on 25,000 humid ha if the plant delivers the cake, 8.5 with full mixing too; no site, no measured uptake), [leachate](../replication/leachate/README.md) $13-17, [farm microbes](../replication/microbial/README.md) about $17 (no independent test or proven silicate source), [river fines](../replication/riverfines/README.md) $25-43, shore slag about $33.
+**Lowest rebuilt favorable figures, none with a proven site and yield:** thin lime $12.7-20 (9.6 on 25,000 humid ha if the plant delivers the cake, 8.5 with full mixing too; no site, no measured uptake), [leachate](../replication/leachate/README.md) $13-17, [farm microbes](../replication/microbial/README.md) about $17 (no independent test or proven silicate source), [river fines](../replication/riverfines/README.md) $25-43, [tilled lime yards](../replication/limeyards/README.md) $21.5 humid and $25.6 dry ($236 central), shore slag about $33, [mine tailings](../replication/tailings/README.md) $33-44, [Estonian ash](../replication/ash/README.md) about $36, and [ground slag in a cooling-water outfall](../replication/reconcile_slag/README.md#the-cooling-water-variant) about $39 ($168 central, about $210 in Korea).
 
 **At or below $5,** only one paper case that pays its own handling survives a second model's rebuild: a hypothetical [wastewater site](../replication/effluent/README.md) of about 280,000 t/y or more with consent to discharge (120,000 without a registry fee). No such site is known. Shore slag ($4.2) and thin lime ($4.98) get there only if others pay all handling, which the study does not admit.
 
-**Documented supply** at $20 or less is unchanged, because the wastewater works was never in it. It is Mount Keith tailings, $11.6 best and $222 central, 0.055 Mt/y, idle since 2024; and Estonian oil-shale ash, $17.8 and $135, 0.037 Mt/y. Neither has been rebuilt, and rebuilt monitoring costs would raise the first to $14 or more. The one real wastewater works is now $27-87 for 0.015-0.024 Mt/y, possibly far less.
+**Documented supply at $20 or less is now zero, on best as well as central values.** The earlier 0.09 Mt/y was Mount Keith tailings and Estonian ash. The mine is idle, so no new layers are being laid, and its gain is modeled. The ash's extra uptake has never been measured in the field. The old $11.6 and $17.8 are withdrawn.
+
+Lowest figures at a real place, none of them documented supply:
+
+| Place | Best | Central | Tonnes a year (best; central) |
+|---|---:|---:|---|
+| Rosignano wastewater works | 27 | 87 | 24,000; 15,000, inferred from an old permit, possibly far fewer |
+| Mount Keith tailings, thinner layers | 33 | 350 | 35,000; 9,000, only if the mine reopens |
+| Estonian ash fields | 36 | about 370 | up to 30,000; 6,000, hypothetical |
+
+Tilling tailings costs $44 and $420. Contracts exist only at far higher prices, $272-473.
+
+**Looping is no cheaper than the other machines.** [Rebuilt](../replication/looping/README.md) (documented, central, best): calcium with a gas kiln $1,018, $421 and $186; with an electric kiln, no net removal, $740 and $197; magnesia $8,840 (in effect a failure), $681 and $222. Leaving out the $54 was right. The published $46-159 omits compression, storage, monitoring and owner's costs, and assumes carbonation at least 13 times faster than the best measured.
 
 **Cropland rock stays out.** [Rebuilt](../replication/croprock/README.md), it shows no net removal in the documented case and costs about $417 central and $127 best ($837 and $180 with the wait charged). No field trial shows the weathering this needs. Admitted, it would lower only the best cell, from 165 to 127. My earlier $187 central, and the claim that rock would undercut the machines there, were wrong.
 
-Lime pools (delivery never priced, still under review), microbes and cooling-water slag (unreconciled) may not set a cell.
+Microbes may not set a cell, since no independent test shows the effect. [Lime pools](../pools/README.md), now checked, cost $13-35 (humid, unlined, favorable) and $124-439 centrally; they use the same lime as thin spreading and set no cell.
 
 **Plain reading, machines only: about $250 per net tonne, range $165-390.** Solid amine sets the low end, and needs nearly carbon-free cheap heat ($213 with a gas boiler). The calcium loop sets the middle and the high end, the latter with early-plant costs. Amine's own documented case is $1,020, so $390 is not a ceiling. This reading uses the study's after-capture lines; on the [rebuilt ones](../replication/ancillary/README.md) the middle would be about $11 higher ($260), and the calcium loop's ends about $4-5. No waste-free machine reaches $100 on defended inputs.
 
@@ -33,11 +56,11 @@ Lime pools (delivery never priced, still under review), microbes and cooling-wat
 
 **Is the old 81 against 78 disagreement moot?** Yes. Neither number stands, and rebuilt cropland rock could now lower only the best cell.
 
-Cells and sources: [frontier_reconciled.csv](frontier_reconciled.csv). The older CSVs are unchanged. Rules (a) to (i) were not rerun; their machine, lime, slag and wastewater figures are too low.
+Cells and sources: [frontier_reconciled.csv](frontier_reconciled.csv). The older CSVs are unchanged. Rules (a) to (i) were not rerun; their machine, lime, slag, wastewater, tailings, ash and class B figures are too low, and their 0.09 Mt/y of documented supply is now zero.
 
 ## Findings (before the reconciliation)
 
-*Superseded where they quote machine, thin-lime, slag, microbe, wastewater, cropland-rock or planning figures; see the update above.*
+*Superseded where they quote machine, thin-lime, slag, microbe, wastewater, cropland-rock, tailings, ash, documented-supply, burial, biochar, ocean or planning figures; see the update above.*
 
 1. **Supply at or below $5 is zero** on documented-worst, central and best-defensible values, for storage over 1,000 years (class A) and with 100-1,000 years (class B) added.
 2. **At any scale that matters, the central cost is about $160 for class A**, or about $55 if burying purchased crop or wood residue (class B) is accepted. Best-defensible values are about $81 and $39; the burial figures omit monitoring. All are models; none is supply. The class B scale rests on one review's phrase, "Gt potential".
@@ -263,7 +286,7 @@ Re-reading the notes as they stand, I confirmed 132 / 34 / 5.1, 212 / 158, 200 /
 
 Cross-note audit. The files above are unchanged.
 
-- **Documented supply.** Mount Keith no longer counts at $20 or less: the mine is idle and the gain is modeled, and thinner lifts cost about $33 at best and $350 central, not $11.6 and $222 ([tailings rebuild](../replication/tailings/README.md)). The 0.09 Mt a year becomes about 0.04, from the Estonian ash alone, on best values only. The $4.0 / 4.5 for thin tailings lifts with monitoring free is withdrawn with it.
+- **Documented supply.** Mount Keith no longer counts at $20 or less: the mine is idle and the gain is modeled, and thinner lifts cost about $33 at best and $350 central, not $11.6 and $222 ([tailings rebuild](../replication/tailings/README.md)). The 0.09 Mt a year is now zero: the Estonian ash fell out too, at about $36 best and $370 central with no measured field gain ([ash rebuild](../replication/ash/README.md)). The $4.0 / 4.5 for thin tailings lifts with monitoring free is withdrawn with it.
 - **Looping and cooling water.** Magnesia looping is $681 central and $222 best, and calcium looping $421 and $186, so neither the $54-70 nor the $100-540 (midpoint 232) is supported at 1 Mt a year ([looping rebuild](../replication/looping/README.md)). The machine range is unchanged. Ground slag in a power-station or steelworks outfall is now rebuilt at about $168 central (range 122-332; $191 with the time charge) and $39 favorable (33-83; $44), not $86 and $32 ([cooling-water variant](../replication/reconcile_slag/README.md#the-cooling-water-variant)).
 - **Rows below the update that are superseded.** Alkaline effluent: $5 needs about 281,000 t a year with Puro's fee (500,000 with Isometric's, 117,000 with none), not 180, 320 and 61 kt/y; the one real site is 15,000-24,000 t a year at $27-87, not 19-26 kt/y at $17-69 ([effluent rebuild](../replication/effluent/README.md)). The $4.0 / 4.5 with monitoring free was not recomputed and is probably low. Cropland rock: $127 best and $417 central, not $108 ([cropland-rock rebuild](../replication/croprock/README.md)).
 - **Lime slurry pools (checked).** The $3.8 ($7.2) and the $58 central are withdrawn. The new figures are $13-35 humid and $22-44 dry on favorable inputs with no liner, $77-86 with the cheapest one, and $124-439 central ([pools note](../pools/README.md)). They set no cell.

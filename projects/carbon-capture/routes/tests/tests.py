@@ -148,15 +148,21 @@ def l1():
 # Update after ../replication/reconcile_lime (thin lime 14.5 / 12.7 humid, 19.9 / 17.5 arid at best). tests.csv rows are left
 # as they were (../roadmap reads them); this writes after_reconciliation.csv. Tier 1: a pass can still leave $10 or less.
 MICRO = "rebuilt best case about 17 (13.8-30), effect and silicate source unproven (../replication/microbial)"
-BELOW = {"L3": "slurry pools rebuilt at about 13 or more (../pools); thin lime stays above 10", "H1": "rebuilt: best 13-17, central about 232 (../replication/leachate); a column needs 20 mmol/L and at least 40 meq/L hydroxide",
-         "W1": "rebuilt: best 25-43 (12 with every share at its limit), central about 470-810 (../replication/riverfines)", "M1": MICRO + "; about 12 at the 2.0 go mark; still worth running at zero cost, it can close the case", "M2": MICRO, "M3": MICRO, "L2": "thin lime stays above $10", "L4": "thin lime stays above $10", "S2": "24-40", "S3": "24-40", "A1": "18", "D3": "41",
-         "C1": "17 with free sorbent", "C3": "bound of 5.37 before equipment; modeled plants 639 and up", "S1": "retired: shore slag about 33 at best (slag reconciliation), cooling water 32", "B1": "run: set aside"}
+BELOW = {"L1": "thin lime 12.7-14.5 humid, 17.5-19.9 arid; slurry pools about 13-35; tilled old yards 21.5 humid, 25.6 dry; waste-lime stack with every lever 19.6 unlined, 32 lined; 53.8 with supported levers only (../replication/reconcile_lowest)",
+         "C2": "waste-lime stack with every lever 19.6 unlined, 32 lined; 53.8 with supported levers only (../replication/reconcile_lowest)",
+         "C4": "tailings rebuilt: enzyme or microbes 33 at best, paper only; 8.8 withdrawn (../replication/tailings)",
+         "D1": "tailings rebuilt: thinner lifts 33 (26-66) best, 350 central; 8.7 withdrawn (../replication/tailings)",
+         "D2": "as D1: 33 best, 350 central",
+         "O1": "ocean rebuilt: iron best defensible 16, central 161, class B for the counted share; 2.35 is a paper case (../replication/ocean)",
+         "O2": "ocean rebuilt: phosphate best 34, central 107; a pass at 333 still leaves about 18; 4.71 is a paper case (../replication/ocean)",
+         "L3": "slurry pools rebuilt at about 13 or more (../pools); thin lime stays above 10", "H1": "rebuilt: best 13-17, central about 232 (../replication/leachate); a column needs 20 mmol/L and at least 40 meq/L hydroxide",
+         "W1": "rebuilt: best 25-43 (12 with every share at its limit), central about 470-810 (../replication/riverfines)", "M1": MICRO + "; about 12 at the 2.0 go mark; still worth running at zero cost, it can close the case", "M2": MICRO, "M3": MICRO, "L2": "thin lime stays above $10", "L4": "thin lime stays above $10", "S2": "24-40", "S3": "24-40", "A1": "ash rebuilt: best about 36 (28-67), central about 370, hypothetical (../replication/ash)", "D3": "tailings rebuilt: tilling 44 best, 420 central (../replication/tailings)",
+         "C1": "17 with free sorbent", "C3": "bound of 5.37 before equipment; modeled plants 639 and up", "S1": "retired: shore slag about 33 at best (slag reconciliation), cooling water 39 best, 168 central", "B1": "run: set aside"}
 NEW = {"E1": dict(p=.1, reach_mt_y=.3),    # [A] 10 per tonne needs a site about twice the largest documented stream (../replication/effluent)
-       "L1": dict(p=.05)}                   # [A] only the unrebuilt waste-lime stack can still reach $10 (pools withdrawn, ../pools)
+       "L1": dict(p=.05)}                   # [A] small: nothing on lime now reaches $10 (pools and the 7.3 stack withdrawn)
 LEAVES = {"E1": "best about 10 at 100,000 t/y, 5 only at about 281,000 with a registry fee; no documented stream above 50,000; the one works found 27-87",
           "E2": "as E1: best about 10 at 100,000 t/y, 5 only at about 281,000",
-          "L1": "thin lime 12.7-14.5 humid, 17.5-19.9 arid; slurry pools about 13-35; 10 or less only via the unrebuilt waste-lime stack at 7.3",
-          "C2": "7.3 only if every other lever in ../levers also works"}
+}
 def after():
     rows = [dict(r, **NEW.get(r["id"], {})) for r in T]
     rows.sort(key=lambda r: (r["id"] in BELOW, -score(r)))

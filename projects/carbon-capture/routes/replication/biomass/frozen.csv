@@ -1,0 +1,17 @@
+variant,scale,case,usd_per_net_t,net_factor,storage_class,frozen_at,note
+wood_vault,small_10kt,documented,354.6,0.448,B,2026-12-31 05:21:02 KST,100-year accounting
+field_biochar,small_10kt,documented,492.1,0.255,B,2026-12-31 05:21:02 KST,100-year accounting
+wood_vault,small_10kt,central,141.0,0.684,B,2026-12-31 05:21:02 KST,100-year accounting
+field_biochar,small_10kt,central,133.0,0.466,B,2026-12-31 05:21:02 KST,100-year accounting
+wood_vault,small_10kt,best,48.1,0.89,B,2026-12-31 05:21:02 KST,100-year accounting
+field_biochar,small_10kt,best,34.7,0.747,B,2026-12-31 05:21:02 KST,100-year accounting
+wood_vault,programme_1Mt,documented,253.7,0.448,B,2026-12-31 05:21:02 KST,100-year accounting
+field_biochar,programme_1Mt,documented,470.2,0.255,B,2026-12-31 05:21:02 KST,100-year accounting
+wood_vault,programme_1Mt,central,91.2,0.684,B,2026-12-31 05:21:02 KST,100-year accounting
+field_biochar,programme_1Mt,central,114.1,0.466,B,2026-12-31 05:21:02 KST,100-year accounting
+wood_vault,programme_1Mt,best,24.7,0.89,B,2026-12-31 05:21:02 KST,100-year accounting
+field_biochar,programme_1Mt,best,20.3,0.747,B,2026-12-31 05:21:02 KST,100-year accounting
+straw_dry_cell,programme_1Mt,central,157.6,0.854,B,2026-12-31 05:21:02 KST,100-year accounting
+field_biochar_1000y_test,programme_1Mt,central,no net removal,-0.107,A share only,2026-12-31 05:21:02 KST,Woolf 1000-year share 0.17
+field_biochar_1000y_test,programme_1Mt,best,98.0,0.119,A share only,2026-12-31 05:21:02 KST,Woolf 1000-year share 0.2
+wood_vault_1000y_test,programme_1Mt,central,not demonstrated,0,B,2026-12-31 05:21:02 KST,one 3775-year log; protocols warrant 100 years

@@ -1,0 +1,42 @@
+key,central,best,unit_or_tag,note
+input_ash_t_yr,500000.0,600000.0,D,"0.9 TWh oil-shale power in 2025 (S, annual report p.58) x 0.5-0.7 t ash/MWh (0.5 S Kuusik 2012; 0.7 D from Ummik 2025 nominal flows)"
+input_gain_kg_t,15.0,54.0,D,"central: laboratory gain from weekly mixing, 31.0 less 15.7 (S Kuusik 2001 Table 3); best: the paper's own extrapolation, 108 less 54.2"
+input_passes,9.0,9.0,D,"samples were mixed once a week, about nine weeks (S Kuusik 2001)"
+input_reg_eur,7.8,7.0,S,"Puro tier for up to 10,000 t and for 20,001-30,000 t a year; frozen 3.50 needs 100,000 t"
+reconciled_usd_per_net_t,368.2,36.4,USD/net t,"frozen model, four corrected inputs"
+reconciled_net_t_yr,6076.6,30054.4,t/y,
+reconciled_area_ha,303.0,363.6,ha/y,one 0.15 m layer a year
+reconciled_net_t_per_ha,20.1,82.6,t/ha/y,
+line_tilling,112.2,10.9,USD/net t,
+line_water,15.0,0.0,USD/net t,
+line_dust_leachate,15.0,1.2,USD/net t,
+line_land_permit,15.0,1.2,USD/net t,
+line_capital_closure,61.0,3.7,USD/net t,
+line_mrv_sampling,19.9,1.8,USD/net t,
+line_programme_fixed,74.1,6.7,USD/net t,
+line_overhead_insurance,46.8,2.5,USD/net t,
+line_registry,9.3,8.4,USD/net t,
+sens_frozen_passes,322.3,28.4,USD/net t,6 and 3 passes
+sens_gain_25_and_26,222.2,66.8,USD/net t,central: authors' field average doubled; best: gap between top 1 cm and whole 6 cm bed after 8 weeks (Kuusik 2012 Table 6)
+sens_gain_25_and_54_frozen_passes,195.7,28.4,USD/net t,favorable end of both ranges
+sens_farm_rate_50_per_pass,265.0,30.4,USD/net t,assumes ordinary disking works on hardening ash
+sens_dozer_200_per_pass,342.4,48.4,USD/net t,tailings note: hired swamp dozer 185-230
+sens_no_registry_fee,358.9,28.0,USD/net t,sensitivity only
+study_as_published,134.7,17.8,USD/net t,"0.30 m, 2000 ha"
+study_as_published_t_yr,16173.2,73614.3,t/y,only for 7 and 5 project years
+study_as_published_t_yr_10y_mean,11321.2,36807.2,t/y,"one-off stock spread over ten years, the study's convention"
+study_0.15m_1000ha,223.3,28.9,USD/net t,tests the rebuild's 223 and 29
+study_0.15m_1000ha_t_yr,6465.2,31138.5,t/y,only for 5 and 3 project years
+study_0.15m_1000ha_t_yr_10y_mean,3232.6,9341.5,t/y,"one-off stock spread over ten years, the study's convention"
+study_0.15m_1000ha_low_capacity,306.7,36.5,USD/net t,tests 307 and 36.5
+study_0.15m_1000ha_low_capacity_t_yr,5973.0,29818.2,t/y,only for 3 and 2 project years
+study_0.15m_1000ha_low_capacity_t_yr_10y_mean,1791.9,5963.6,t/y,"one-off stock spread over ten years, the study's convention"
+study_0.15m_860ha,236.7,31.1,USD/net t,without the closed field
+study_0.15m_860ha_t_yr,7171.2,33312.9,t/y,only for 3 and 2 project years
+study_0.15m_860ha_t_yr_10y_mean,2151.4,6662.6,t/y,"one-off stock spread over ten years, the study's convention"
+study_0.15m_860ha_costs_added,422.8,43.1,USD/net t,"plus this rebuild's dust, water, access and pass prices"
+study_0.15m_860ha_costs_added_t_yr,6167.0,28909.4,t/y,only for 3 and 2 project years
+study_0.15m_860ha_costs_added_t_yr_10y_mean,1850.1,5781.9,t/y,"one-off stock spread over ten years, the study's convention"
+study_0.10m_1000ha,309.1,38.0,USD/net t,
+study_0.10m_1000ha_t_yr,6095.3,29160.3,t/y,only for 3 and 2 project years
+study_0.10m_1000ha_t_yr_10y_mean,1828.6,5832.1,t/y,"one-off stock spread over ten years, the study's convention"

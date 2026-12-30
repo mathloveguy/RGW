@@ -313,11 +313,13 @@ CWS = {c: float(next(r["usd_per_net_t"] for r in read("replication", "reconcile_
 TAIL = {r["key"]: float(r["value"]) for r in read("replication", "tailings", "check.csv") if r["key"] in ("a_central", "a_best", "b_central", "b_best", "c_best")}
 YARD = {r["quantity"]: r["checked"] for r in read("replication", "limeyards", "comparison.csv")}
 YHUM, YDRY = (float(x.split()[0]) for x in YARD["cost favorable, USD/net t"].split(";"))
+ASH = next(r for r in read("replication", "ash", "check.csv") if r["key"] == "reconciled_usd_per_net_t")
 # Not at 1 Mt/y, or no such site known: listed apart, never counted as reaching a target. (name, central, best)
 SMALL = [*((f"wastewater, hypothetical {n // 1000} kt/y site with consent", *WW[n]) for n in WW), ("recirculated leachate, 0.1 Mt/y", LCH["central"], LCH["favorable"]), ("recirculated leachate, 0.4 Mt/y", None, LCH["favorable, programme 0.4 Mt/y"]),
          ("quarry fines in rivers, 50 kt/y, no mill", None, FINES[0]), ("quarry fines in rivers, 50 kt/y, with mill", None, FINES[1]),
          ("ground slag in one cooling-water outfall, 0.03-0.08 Mt/y", CWS["CENTRAL"], CWS["FAVORABLE"]), ("mine tailings in thinner lifts, one large mine", TAIL["a_central"], TAIL["a_best"]),
          ("mine tailings tilled, one large mine", TAIL["b_central"], TAIL["b_best"]), ("mine tailings with enzyme or microbes, paper only", None, TAIL["c_best"]),
+         ("Estonian ash fields worked in place, at most 0.03 Mt/y", float(ASH["central"]), float(ASH["best"])),
          *((f"old lime yards tilled, {k}, 0.01-0.1 Mt/y", float(YARD["cost central, USD/net t"]), v) for k, v in (("humid", YHUM), ("dry", YDRY)))]
 ROUTES = [("solid amine, saline storage", *(rec["b", c][0] for c in CASES), "machine"), ("calcium loop, saline storage", *(rec["a", c][0] for c in CASES), "machine"),
           *((LNAME[v], *(float(LOOP[v, c]) if LOOP[v, c] else None for c in CASES), "machine") for v in LNAME),
@@ -326,7 +328,7 @@ ROUTES = [("solid amine, saline storage", *(rec["b", c][0] for c in CASES), "mac
           ("shore slag", None, SLAG["CENTRAL"], SLAG["FAVORABLE"], "in place"),
           ("farm microbes (effect and storage class unproven)", None, None, MICB, "in place"),
           ("crushed rock on cropland", None, ROCK[0], ROCK[1], "in place")]
-# Left out: Estonian ash fields (rebuilt, check pending), class B and ocean nutrients (being rebuilt); the one real wastewater works (27-87, 15-24 kt/y); shore slag at $15 (small site only).
+# Left out: class B and ocean nutrients (replication/biomass, replication/ocean; not class A); the all-levers waste-lime stack (19.6 unlined, 32 lined; untested levers); the one real wastewater works (27-87, 15-24 kt/y); shore slag at $15 (small site only).
 WHY = {200: ("a mature 1 Mt/y plant: installed contactor and pellet reactor costs, or amine lasting about 4,000 cycles (4.8 kg/t at $15/kg; the best value of $165 assumes 6,300) with nearly carbon-free heat; low-carbon power at $30/MWh", .16, "3-18%",
              "several unlike routes could meet it, and a solid-amine developer, not a loop vendor, projects $185-251 for 2035, but the central machine values are $421-740 (oxide looping, 186 at its best), $249 (loop; $260 on the rebuilt after-capture lines) and $371 (amine), and shore slag now costs about 130, or 165 with a time charge; crushed rock on cropland is 127 at best (180 with the wait charged) but 417 at central"),
        150: ("idle lime, or clean water in dry air beside slag; for shore slag, half of each 5 mm grain reacting in ten years", .06, "0.5-8%", "no waste-free machine reaches it even at best; crushed rock does at best only if 85% weathers in 30 years; at central values only thin lime and undiscounted shore slag do"),
@@ -347,7 +349,7 @@ for T, (dep, p, rng, why) in WHY.items():
     chance = f"{EXIST * p:.4f}"
     N9.append([T] + [hit(3, g) for g in ("machine", "machine on waste", "in place")] + [hit(2, g) for g in ("machine", "machine on waste", "in place")]
               + ["; ".join(f"{s[0]} {s[i]:.3g}" for s in SMALL if s[i] is not None and s[i] <= T) or "none" for i in (2, 1)]
-              + [dep, EXIST, p, chance, rng, CHECKER[T], why, "costs D on N; chances J", "replication/reconcile_*/quote.csv; replication/{microbial,croprock,effluent,leachate,riverfines,looping,tailings,limeyards}/README.md"])
+              + [dep, EXIST, p, chance, rng, CHECKER[T], why, "costs D on N; chances J", "replication/reconcile_*/quote.csv; replication/{microbial,croprock,effluent,leachate,riverfines,looping,tailings,limeyards,ash}/README.md"])
     print(f"  ${T}: best {N9[-1][1:4]}; central {N9[-1][4:7]}; small or hypothetical {N9[-1][7:9]}; chance {EXIST}x{p} = {EXIST * p:.1%} ({rng})")
 print(f"  shore slag with the time charge: central {SLAGT['CENTRAL']:.0f}, favorable {SLAGT['FAVORABLE']:.0f}; loop on rebuilt after-capture lines: " + ", ".join(f"{c} {rec['a', c][0] + UP9[c]:.0f}" for c in CASES))
 hum = next(r for r in read("replication", "reconcile_lime", "quote.csv") if (r["case"], r["climate"], r["area_ha"]) == ("central", "humid", "5000"))

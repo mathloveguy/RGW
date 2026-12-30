@@ -294,6 +294,78 @@ print("water t/t: sheet %.0f-%.0f, packet %.0f, study %.1f; filter share %.2f" %
 print("aspirational resin $/t: S9 %.2f, S7 x 7 $/kg %.2f, x 53.5 %.0f; power S9 %.3f, S7 minimum %.2f" % (78000/1e5, .79*7, .79*53.5, 6600/1e5, 6.2*.04))
 print("structure $/kg resin held: central %.0f, best %.1f; preprint direct: practical %.0f, aspirational %.0f" % (300/15, oc["contactor"]/CRF/12.3, 1240/(2.1*5), 62.6/(.79*10)))
 
+# ---------------- "all levers at once" for the waste-lime film, on the reconciled best case (checked by a second session, 31 Dec 2026)
+from math import log
+LEV = [r for r in read("levers", "waterfall.csv") if any("ALL of the above at once" in str(v) for v in r.values())][0]
+OLD_STACK = [float(v) for v in LEV.values() if v and v.replace(".", "", 1).isdigit()][1]     # net figure in the levers note
+SITE = .15                                       # Mt/yr one site
+def at_site(v100, v1000): return v100 * (SITE / .1) ** (log(v1000 / v100) / log(10))
+MON_FEE = at_site(8.3, 2.4)                      # replication/ancillary, low ends at 0.1 and 1 Mt/yr, published registry fee [N, D]
+# same rebuild with the Verra levy: fixed program 0.3 M$/yr at 0.1 Mt and 0.5 at 1 Mt; 0.53 sampling, 0.27 levy per tonne [N, D]
+MON_LEVY = .3 * (SITE / .1) ** (log(.5 / .3) / log(10)) / SITE + .53 + .27
+def film_stack(lagoon=0, contactor=0, water=0, staff=0, levy=0, additional=0, pad=None, drop=None, site=1):
+    """lines in $ per gross t. Each switch pulls one lever of levers/README.md; everything else stays as ruled for best."""
+    o, back, nf0 = ruled_d("best"); o.pop("net-to-gross"); g = NF["d"]["best"]
+    own_c, own_p = o["contactor"], o["other process capital"]; around = o["plant around the contactor"]
+    if contactor: own_c = .36 + .90 * 1.016; renew = .17      # levers FILM "low": sheets, liquid gear, renewal
+    else: renew = 0
+    L = {}
+    if lagoon:
+        own_p = 0
+        L["soda"] = o["sorbent"] + (1.96 - .71)                    # soda left in an unrinsed heap [N]
+        L["lime moved once"] = sum(v for n, b, k, v in scaled("d", "best") if n == "regeneration" and "lime moving" in b)
+        back["storage or sink placement"] = 0
+    else:
+        L["soda"] = o["sorbent"]; L["lime moved once"] = o["lime handling and filtration"]
+    land = .15
+    L["lined pad"] = o["lined pad and land"] - land if (not lagoon if pad is None else pad) else 0
+    L["contactor"] = own_c + renew; L["causticizer"] = own_p
+    L["buildings, transformer, other equipment"] = around; L["land"] = land
+    L["power and pumping"] = o["power"] + (.06 if lagoon else 0)
+    L["water"] = 0 if water else o["water"]
+    upkeep = sum(v for n, b, k, v in scaled("d", "best") if n == "O&M, labor, tax, insurance" and "overnight" in b)
+    crew = o["labour and upkeep"] - upkeep
+    own = own_c + own_p; own0 = o["contactor"] + o["other process capital"]
+    L["crew"] = .67 if staff else crew                             # 5 people per 1 Mt/yr, already at US pay
+    L["upkeep"] = upkeep * own / own0
+    cap = own + around
+    L["tax and insurance"] = .005 * cap / CRF; L["construction interest"] = IDC * cap
+    L["owner's costs"] = (.20 * around + .38 * own) * (1 + IDC)
+    L["decommissioning"] = back["decommissioning"] * cap / (own0 + around)
+    L["placement of spent solids"] = back["storage or sink placement"]
+    L["monitoring and registry"] = back["monitoring and registry"] if not site else MON_LEVY if levy else MON_FEE
+    if drop:
+        for k in drop: L[k] = 0
+    nf = .97 if additional else g
+    return L, sum(L.values()) / nf, nf
+ALL = dict(lagoon=1, contactor=1, water=1, staff=1, levy=1, additional=1)
+base0 = film_stack(site=0)[1]
+assert abs(base0 - film) < .05, (base0, film)       # with no lever the stack is the reconciled best case
+SL, STACK, SNF = film_stack(**ALL)
+BOP = ("buildings, transformer, other equipment",)
+def nobop():
+    """drop the added plant and the tax, interest, owner's costs and decommissioning that ride on it"""
+    a = SL[BOP[0]]; own_c = .36 + .90 * 1.016; f = own_c / (own_c + a)
+    ride = SL["tax and insurance"] * (1 - f) + SL["construction interest"] * (1 - f) + .20 * a * (1 + IDC) + SL["decommissioning"] * (1 - f)
+    return (a + ride) / SNF
+def stk(label, v, note=""): quote.append([NAME["d"], "stack: " + label, "", "", "", "%.1f" % v, note, "%.1f" % (v / 5)])
+stk("levers note, before reconciliation", OLD_STACK)
+stk("reconciled best, monitoring for one 0.15 Mt/yr site at a published fee", film_stack()[1])
+stk("only the registry levy (published price)", film_stack(levy=1)[1])
+stk("registry levy and low contactor (published prices of parts, never built)", film_stack(levy=1, contactor=1)[1])
+for k in ALL: stk("one lever: " + k, film_stack(**{"levy": 0, k: 1})[1])
+stk("ALL levers on reconciled lines", STACK)
+stk("ALL levers, lagoon lined", film_stack(pad=True, **ALL)[1])
+stk("ALL levers, natural-carbonation debit kept", film_stack(**dict(ALL, additional=0))[1])
+stk("ALL levers, lagoon lined, natural-carbonation debit kept", film_stack(pad=True, **dict(ALL, additional=0))[1])
+stk("ALL levers, published registry fee", film_stack(**dict(ALL, levy=0))[1])
+stk("ALL levers, lime not moved at all", film_stack(drop=("lime moved once",), **ALL)[1])
+stk("ALL levers, monitoring free", film_stack(drop=("monitoring and registry",), **ALL)[1])
+stk("ALL levers, added plant and its tax, interest and owner's costs left out", STACK - nobop())
+stk("ALL levers, added plant and monitoring both left out", STACK - nobop() - SL["monitoring and registry"] / SNF)
+stk("part of ALL levers due to the added plant alone", nobop())
+for k, v in SL.items(): stk("line of ALL levers, per net t: " + k, v / SNF)
+
 write("bridge.csv", ["machine", "case", "row", "study", "replication", "gap_rep_minus_study", "ruled", "ruling"], bridge)
 write("quote.csv", ["machine", "case", "study_capture", "study_all_in", "ruled_capture", "ruled_all_in",
                     "ruled_all_in_burial_and_monitoring_free", "times_5_usd"], quote)
@@ -327,6 +399,11 @@ ledger = [["replication/reconcile_lowest", v, "AI reconciliation of two AI desk 
            CAPT[f] + ("" if free else "; " + SINKL[f]), ("left out: " + SINKL[f] + "; also " if free else "") + OPEN[f],
            BIND[f], KEYS[f], "D on S, N and A"]
           for f, case, v, c, free in LROWS for NF_R in [{g: {k: RULE[g](k)[2] for k in CASES} for g in "cd"}]]
+ledger.append(["replication/reconcile_lowest", FV + "stacked best case, every lever at once (unlined lagoon, lowest contactor, free water, 5 staff per Mt, low levy, no natural carbonation)",
+               "AI reconciliation of two AI desk estimates", 2025, "%.1f" % (STACK * SNF), "%.3f" % SNF, "%.1f" % STACK, "%.1f" % STACK, "A", "0.15 per site (assumed)",
+               "sheets and liquid gear; buildings, transformer and other equipment; soda; power; moving lime once; 5 staff per Mt/yr; upkeep; tax and insurance; construction interest; owner's costs; decommissioning; land; monitoring for one site",
+               "water; lagoon liner; underdrain and rinsing; waste lime purchase; natural carbonation", "lagoon never tested; contactor never built; levy has no usable method; staff shared across 1 Mt/yr; waste lime supply unknown",
+               KEYS["d"] + ";levers;ancillary", "D on N and A"])
 write("ledger.csv", ["route", "variant", "evidence_class", "basis_year", "gross_cost_usd_per_t", "net_factor", "net_cost_usd_per_net_t",
                      "lowest_credible_usd_per_net_t", "durability_class", "scale_mt_per_yr_at_that_cost", "items_included",
                      "items_missing", "binding_constraint", "source_keys", "tag"], ledger)

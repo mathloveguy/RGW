@@ -4,7 +4,7 @@
 
 ## Update after the reconciliation (31 Dec 2026)
 
-**After second-model rebuilds, the only best-case figure at or below $10 (or $5) per net tonne that survives with the project paying its own handling is a hypothetical wastewater site (about 100,000 t CO2 a year for $10, 281,000 for $5) far larger than any documented, and no paid test is worth its price for the $5 question.** This section replaces everything below wherever they differ. The ranking is only for an owner who wants to close what is left cheaply; spending nothing is a sound choice.
+**After second-model rebuilds, the only best-case figure at or below $10 (or $5) per net tonne that survives with the project paying its own handling is a hypothetical wastewater site (about 100,000 t CO2 a year for $10, 281,000 for $5), far larger than any documented, and no paid test is worth its price for the $5 question.** The $7.3 waste-lime stack has been [rerun](../replication/reconcile_lowest/README.md) and is withdrawn, so this holds at $10 as at $5 (paper cases that leave out costs or rest on unsupported rates are not counted). This section replaces everything below wherever they differ. The ranking is only for an owner who wants to close what is left cheaply; spending nothing is a sound choice.
 
 Rebuilt cases, best or favorable, per net tonne (none shown in practice):
 
@@ -17,21 +17,31 @@ Rebuilt cases, best or favorable, per net tonne (none shown in practice):
 | [Shore slag](../replication/reconcile_slag/README.md) | about 33 ($41 with a time charge) | about 130 ($165) |
 | [Farm microbes](../replication/microbial/README.md) | about 17 (13.8-30), effect unproven | none; 224 if 0.5 t/ha/y is real |
 | [River fines](../replication/riverfines/README.md) | 25-43; 12 with every share at its limit | about 470-810 |
+| [Tilled old lime yards](../replication/limeyards/README.md) | 21.5 humid, 25.6 dry | 236 |
+| [Cooling-water slag](../replication/reconcile_slag/README.md) | 39 (44 with a time charge) | 168 (191); about 210 in Korea |
+| [Mine tailings](../replication/tailings/README.md) | thinner lifts 33 (26-66); tilling 44; enzyme or microbes 33, paper only; documented supply at $20 or less is zero | 350 (220-865); 420; none shown |
+| [Oil-shale ash](../replication/ash/README.md) (at most 30,000 t a year, hypothetical) | about 36 | about 370 |
+| [Ocean iron](../replication/ocean/README.md) | 16, class B for the counted share; 25 counted for 1,000 years, not shown to be class A | 161; none for 1,000 years |
+| [Ocean phosphate; urea](../replication/ocean/README.md) | 34, needs an unproven nitrogen-fixer response; 110 | 107; 270 |
+| [Buried wood; field biochar](../replication/biomass/README.md) (not tests here; class B) | 25-32 free slash, 47 bought; 22 (26-39 with high soot or methane) | 72-91, about 180 with landfill-test decay; 112 |
+| [Oxide looping](../replication/looping/README.md) (not a test here) | calcium 186, magnesia 222 | 421; 681 |
+| [Waste-lime stack, every lever](../replication/reconcile_lowest/README.md) | 19.6 unlined lagoon, 32 lined (both untested); 53.8 with supported levers only | not a central case |
 | [Rock on cropland](../replication/croprock/README.md) (not a test here) | 127 | about 417 |
 
-The shore-slag paper cases ($15 for a small site with a 2 km haul, $4.2 with all handling paid by others) do not meet that condition at scale. The wastewater case also needs consent to discharge above the permitted pH. The thresholds of 61,000, 180,000 and 320,000 t are withdrawn. Still **not rebuilt**: the [waste-lime stack](../levers/README.md) with every untested step ($7.3) enzymes on tailings ($8.8), brucite deposition ($8.7, no such mine) and stacked ocean phosphate and iron cases ($4.71 and $2.35, class B).
+The shore-slag paper cases ($15 for a small site with a 2 km haul, $4.2 with all handling paid by others) do not meet that condition at scale. The wastewater case also needs consent to discharge above the permitted pH. The thresholds of 61,000, 180,000 and 320,000 t are withdrawn. So are $11.6, $8.7-9.0 and $8.8 for tailings. Ocean figures of $1.13-4.80 are paper cases: even free monitoring leaves iron at $7.4, and only research is currently allowed.
 
 **Rule applied.** A test whose pass cannot leave $10 or less ranks below every test whose pass can. Full list: [`after_reconciliation.csv`](after_reconciliation.csv).
 
 | Rank | Test | Cost, time [A] | Stop mark | A pass leaves, $/net t (paper) |
 |---:|---|---|---|---|
-| 1 | L1 idle-lime paper trail (partly done) | $9k, 1.5 months | none found above 0.4 Mt/y and 500 ha | 10 or less only through the unrebuilt [waste-lime stack](../levers/README.md) ($7.3); thin lime 12.7-20; pools about 13-35 |
-| 2 | E1 alkaline effluents (run: hold) | about $5k, 2 months | no site of about 100,000 t CO2/y or more (replaces 24,000) | about 10 at 100,000 t/y; 5 at 281,000; none documented above 50,000; the one works found, 15,000-24,000 t/y, is $27-87 |
-| 3 | C2 contactor sheets and lime lagoon | $35k, 4 months | either fails | 7.3 only if every other lever also works; needs unused lime |
-| 4 | C4 enzymes on tailings | $30k, 6 months | no gain | 8.8 on an assumed effect |
-| 5 | O2 ocean carbon-to-phosphorus ratio | $1.5M, 12 months | below 333 | 4.71 on a stacked, unverified ratio; class B |
+| 1 | E1 alkaline effluents (run: hold) | about $5k, 2 months | no site of about 100,000 t CO2/y or more (replaces 24,000) | about 10 at 100,000 t/y; 5 at 281,000; none documented above 50,000; the one works found, 15,000-24,000 t/y, is $27-87 |
+| 2 | E2 a year of titration (only after an E1 site) | $150k, 14 months | no site of about 100,000 t CO2/y or more | as E1 |
+| 3 | M1 reanalysis (below the line; zero cost) | $0, days, needs one approved download | U90 below 4.8 t/ha/y | about 12 at the 2.0 go mark |
+| 4 | L1 idle-lime paper trail (below the line; partly done) | $9k, 1.5 months | none found above 0.4 Mt/y and 500 ha | thin lime 12.7-20; waste-lime stack about 20 (32 lined); pools about 13-35 |
+| 5 | W1 river fines (below the line) | $25k, 4 months | below 50% dissolved | 25-43 |
 
-- **L1 and E1 tie** at the top (E1 p 0.2 -> 0.1, reach 1 -> 0.3; L1 p 0.05, since pools no longer count [A]). Neither is worth buying for $5.
+- **Only E1 and E2 can still leave $10 or less,** and E2 only after E1. L1 and C2 (a pass leaves thin lime at 12.7-20 or the stack at about 20), C4, D1, D2, O1 and O2 now go below the line: a pass leaves about $33 (C4, D1, D2), $16 (O1) and $18 (O2).
+- **Below the line the order means little:** it rests on chances judged before the rebuilds [A].
 - **Pools** get to $10 or $5 only as paper cases ($9.5 if a warm-pond rate is taken as the annual rate; $4.96 if others pay for ponds and pipes). Flat lime water takes up about 110-170 t CO2/ha/y; $10 needs 163 and $5 about 511. The earlier $2.7-6 is withdrawn, and **L3** goes below the line.
 - **H1 and W1 go below the line.** For H1, a column showing 20 mmol/L is necessary, not sufficient: it should also show at least 40 meq/L of hydroxide, and no water strength reaches $5.
 - **M1** stays below the line but is still worth running at zero cost once the download is approved, because it could close the microbe case (*hold* is likeliest). A *go* at its 2.0 mark would be about $12 on the rebuild's prices [D]. M2 and M3 are below the line with it.
@@ -46,7 +56,7 @@ The shore-slag paper cases ($15 for a small site with a 2 km haul, $4.2 with all
 | Test | Cost a pass leaves, $/net t | What else must also improve for $5 |
 |---|---|---|
 | M1 (*go*) | about 10 or less, only with best inputs and if later confirmed | a gain of at least 4.8 t/ha/y, shown to come from silicate, cheap inoculant and lower farmer payment (M2, M3) |
-| L1 (0.8 Mt/y and 2,000 ha) | thin lime 12.7-20 (reconciled); 10 or less only on the unrebuilt waste-lime case (pools withdrawn) | thin lime does not reach $5 if the project moves the cake |
+| L1 (0.8 Mt/y and 2,000 ha) | thin lime 12.7-20 (reconciled); nothing at or below 10 (pools and the 7.3 stack withdrawn) | thin lime does not reach $5 if the project moves the cake |
 | E1 (a site above 180 kt/y; none found) | about 5 with Puro's fee, on paper | every condition must hold: existing dilution water, no extra pumping, the spared acid needs no limestone, a year of titration (E2). The one site found is $12-64 (17-69 with a fee) |
 | W1 (90% of fines dissolve) | about 10, only with free fines and assumed capital | not reachable on these figures; bought fines add about $71 |
 | H1 (20 mmol/L throughout) | about 7.3, only with every other input favorable; 0.1-0.4 Mt/y | not reachable at any published registry fee ([leachate note](../minerals/leachate/README.md)) |
@@ -242,6 +252,10 @@ An AI check by a different model, not expert review.
 **Three more rebuilds, 31 December 2026 (same checker).** E1, H1 and W1 restated from the effluent, leachate and river-fines rebuilds; H1 and W1 moved below the line; `tests.csv` unchanged. New top five: L1, E1, C2, C4, L3.
 
 - Pool figures replaced from the checked [pools note](../pools/README.md); $2.7-6 withdrawn, L1 p 0.1 -> 0.05 [A], L3 below the line.
+
+- Tailings, ocean, biomass, lime-yard, looping, ash and cooling-water rebuilds applied to the update at the top; C4, D1, D2, O1 and O2 moved below the line.
+
+- All-levers waste-lime stack rerun ($19.6; $7.3 withdrawn); L1 and C2 moved below the line.
 
 ## Later findings that affect this note (31 Dec 2026)
 

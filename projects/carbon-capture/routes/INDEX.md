@@ -1,6 +1,6 @@
 # Index of notes and full route table
 
-This page lists all 65 notes behind the [summary](README.md) and every route it costs; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are probably too low. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
+This page lists all 68 notes behind the [summary](README.md) and every route it costs; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
 
 ## Index
 
@@ -9,7 +9,7 @@ This page lists all 65 notes behind the [summary](README.md) and every route it 
 | [ancillary](ancillary/README.md) | Non-capture costs? | Compressed storage uses the whole $5; rebuilt higher | S/O |
 | [basis](basis/README.md) | All figures in one dollar year? | Machine totals in 2025 dollars; totals since superseded | S/O |
 | [bio](bio/README.md) | Biology? | Not durably; one forest project near $11 | S/O |
-| [biochar](biochar/README.md) | Field-kiln biochar? | $100 central, $23 best, class B | S/O |
+| [biochar](biochar/README.md) | Field-kiln biochar? | Superseded by `replication/biomass`: $112 central, $22 best, class B | S/O |
 | [biogenic](biogenic/README.md) | Storing near-pure plant CO2? | About $45-75 working range | S/O |
 | [catalytic](catalytic/README.md) | Near-weightless inputs? | No validated removal at $5 | S/O |
 | [challenge](challenge/README.md) | Cross-family ideas? | Twelve attempts, no pass; slag and pool figures superseded | O/S |
@@ -26,13 +26,13 @@ This page lists all 65 notes behind the [summary](README.md) and every route it 
 | [evidence/soda_lakes](evidence/soda_lakes/README.md) | Soda lakes near the sea? | None; route set aside | S/O |
 | [evidence/tailings](evidence/tailings/README.md) | Field results on tailings? | Frequent churning about doubled uptake | S/O |
 | [evidence/verification](evidence/verification/README.md) | Verification prices? | Durable registries: $1-3 at 1 Mt/y | S/O |
-| [evidence/ash](evidence/ash/README.md) | Idle reactive ash? | None fits on documented values | S/O |
+| [evidence/ash](evidence/ash/README.md) | Idle reactive ash? | None fits on documented values; costs in `replication/ash` | S/O |
 | [evidence/carbide_sites](evidence/carbide_sites/README.md) | Idle carbide lime? | None verified; unused tonnage unknown | S/O |
 | [frontier](frontier/README.md) | What instead of $5? | Machines, modeled: $250 central for the cheaper design, $165 best, $390 documented | O/S |
 | [hybrids](hybrids/README.md) | Unusual combinations? | 32 screened; none at an identified site | O/S |
 | [inplace](inplace/README.md) | Waste treated where it lies? | Thin-lime figures superseded by `reconcile_lime` | O/S |
-| [iron](iron/README.md) | Ocean iron? | About $310 central; no measured case | O/S |
-| [iron/macronutrient](iron/macronutrient/README.md) | Phosphate, nitrogen, upwelling? | Phosphate $100 central | O/S |
+| [iron](iron/README.md) | Ocean iron? | Superseded by `replication/ocean`; no measured case | O/S |
+| [iron/macronutrient](iron/macronutrient/README.md) | Phosphate, nitrogen, upwelling? | Superseded by `replication/ocean`: phosphate $107 central, $34 best | O/S |
 | [korea](korea/README.md) | Korean material? | Little unused stock; none at $5 | S/O |
 | [levers](levers/README.md) | All machine levers together? | Totals superseded by the reconciliations | O/S |
 | [levers/contactor](levers/contactor/README.md) | Cheapest contactor? | $6.9/t central; rigid packing $10.9 | O/S |
@@ -43,7 +43,7 @@ This page lists all 65 notes behind the [summary](README.md) and every route it 
 | [microbial](microbial/README.md) | Soil microbes? | Costs superseded by `replication/microbial` | O/S |
 | [microbial/reanalysis](microbial/reanalysis/README.md) | Gain by field? | Ready, not run | O, unchecked |
 | [minerals](minerals/README.md) | Land-based minerals? | None; several figures superseded by rebuilds | O/S |
-| [minerals/deposition](minerals/deposition/README.md) | Thinner tailings layers? | $222 central at Mount Keith; under review | O/S |
+| [minerals/deposition](minerals/deposition/README.md) | Thinner tailings layers? | Superseded by `replication/tailings` | O/S |
 | [minerals/leachate](minerals/leachate/README.md) | Recirculated leachate? | Superseded by `replication/leachate`; water too weak | O/S |
 | [mrv](mrv/README.md) | Cheapest monitoring? | $2.4-5.7 at 1 Mt/y | O/S |
 | [redteam](redteam/README.md) | A last attempt to reach $5? | Three new routes, none passes; nearest is not removal | S/O |
@@ -54,18 +54,21 @@ This page lists all 65 notes behind the [summary](README.md) and every route it 
 | [replication/slag](replication/slag/README.md) | Shore slag, rebuilt blind? | $299 central, $24 favorable; see `reconcile_slag` | S |
 | [replication/reconcile_machine](replication/reconcile_machine/README.md) | Hydroxide and kiln, settled? | 390 / 249 / 184 | O/S |
 | [replication/reconcile_amine](replication/reconcile_amine/README.md) | Solid amine, settled? | 1,020 / 371 / 165 | O/S |
-| [replication/reconcile_lowest](replication/reconcile_lowest/README.md) | Resin and waste-lime film, settled? | 1,518 / 365 / 56 and 1,068 / 219 / 77 | S/O |
+| [replication/reconcile_lowest](replication/reconcile_lowest/README.md) | Resin and waste-lime film, settled? | 1,518 / 365 / 56 and 1,068 / 219 / 77; film with every untested lever, about 20 | S/O |
 | [replication/reconcile_lime](replication/reconcile_lime/README.md) | Thin lime, settled? | Central $79-117, favorable $12.7-20 | O/S |
-| [replication/reconcile_slag](replication/reconcile_slag/README.md) | Shore slag, settled? | About $130 central, $33 favorable | O/S |
+| [replication/reconcile_slag](replication/reconcile_slag/README.md) | Shore and cooling-water slag, settled? | Shore $130 central, $33 favorable; outfall $168 and $39 | O/S |
 | [replication/effluent](replication/effluent/README.md) | Wastewater, rebuilt blind? | $5 only at a site of 281,000 t/y; none known | S/O |
 | [replication/leachate](replication/leachate/README.md) | Leachate, rebuilt blind? | About $232 central, $13-17 best | S/O |
 | [replication/riverfines](replication/riverfines/README.md) | River fines, rebuilt blind? | $25-43 best; no honest central | S/O |
 | [replication/croprock](replication/croprock/README.md) | Cropland rock, rebuilt blind? | About $417 central, $127 best | S/O |
 | [replication/limeyards](replication/limeyards/README.md) | Old lime yards, rebuilt blind? | About $240 central, $22-26 best | S/O |
-| [replication/tailings](replication/tailings/README.md) | Mine tailings, rebuilt blind? | Rebuilt tonight, check pending | S |
-| [replication/looping](replication/looping/README.md) | Magnesia looping, rebuilt blind? | Rebuilt tonight, check pending | S |
+| [replication/tailings](replication/tailings/README.md) | Mine tailings, rebuilt blind? | $33-44 best, $350 or more central; no measured mine-scale gain | S/O |
+| [replication/looping](replication/looping/README.md) | Lime and magnesia looping, rebuilt blind? | Lime 1,018 / 421 / 186; magnesia 8,840 / 681 / 222 | S/O |
+| [replication/ash](replication/ash/README.md) | Oil-shale ash, rebuilt blind? | About $370 central, $36 best; no documented supply | S/O |
+| [replication/biomass](replication/biomass/README.md) | Buried biomass and biochar, rebuilt blind? | Class B: wood $72-91 central, biochar $112; neither reaches $20 | O/S |
+| [replication/ocean](replication/ocean/README.md) | Ocean nutrients, rebuilt blind? | Iron $161 central, $16 best on 100 years; nothing defensible below $5 | S/O |
 | [pools](pools/README.md) | Waste-lime slurry pools? | $13-35 unlined at best; $295 central | O/S |
-| [review](review/README.md) | What should a reviewer check? | 33 decisive inputs: 3 opened source, 9 derived, 19 assumed, 2 unverified; four numbers to break | O |
+| [review](review/README.md) | What should a reviewer check? | 38 decisive inputs: 4 opened source, 10 derived, 22 assumed, 2 unverified; four numbers to break | O |
 | [roadmap](roadmap/README.md) | Targets of $100, $50, $20? | $200 at best without scarce waste; five options, none recommended | O/S |
 | [sweep](sweep/README.md) | Thirteen more candidates? | None at $5, none left open | O/S |
 | [tests](tests/README.md) | What to measure? | No paid test worth its price for $5 | O/S |
@@ -82,14 +85,19 @@ This page lists all 65 notes behind the [summary](README.md) and every route it 
 |---|---:|---:|---:|---|---|---|---|
 | Machine: hydroxide, kiln, geologic storage | 390 | 249 | 184; 202 with fans | 1,000 modeled, not shown buildable | A | kiln and contactor | [reconciled](replication/reconcile_machine/README.md) |
 | Machine: solid amine, geologic storage | 1,020 | 371 | 165; 213 with gas heat | same | A | sorbent | [reconciled](replication/reconcile_amine/README.md) |
-| Machine: hydroxide film, waste lime | 1,068 | 219 | 77 | 0.15 per site; lime supply unknown | A | contactor, lime handling | [reconciled](replication/reconcile_lowest/README.md) |
+| Machine: lime spread thinly, re-fired in a gas kiln | 1,018 | 421 | 186 | 1, modeled | A | kiln capital, ground | [rebuilt](replication/looping/README.md) |
+| Machine: same, electric kiln | no net removal | 740 | 197 | 1, modeled | A | kiln, power | [rebuilt](replication/looping/README.md) |
+| Machine: magnesia spread thinly, gas kiln | 8,840, in effect fails | 681 | 222 | 1, modeled | A | slow uptake, ground | [rebuilt](replication/looping/README.md) |
+| Machine: hydroxide film, waste lime | 1,068 | 219 | 77; about 20 with every untested lever (32 on a lined pad) | 0.15 per site; lime supply unknown | A | contactor, lime handling | [reconciled](replication/reconcile_lowest/README.md) |
 | Humidity swing into a mineral sink | 1,518 | 365; 535 with a soaked sheet | 56; 100 with delivered desalinated water | 0.15 per site; sinks 8-22, upper estimate | A | resin, clean water | [reconciled](replication/reconcile_lowest/README.md) |
-| Waste alkalinity treated in place: old lime yard | about 5,600 | 236 | 21.5 humid; 25.6 dry | 0.01-0.1 | A | uptake per pass, registry fee at small scale | [rebuilt](replication/limeyards/README.md) |
+| Waste alkalinity treated in place: old lime yard | about 5,600 | about 240 | 21.5 humid; 25.6 dry | 0.01-0.1 | A | uptake per pass, registry fee at small scale | [rebuilt](replication/limeyards/README.md) |
 | Waste alkalinity treated in place: steel slag | about 2,000 | about 220 | 24 | 0 shown; about 0.1, assumed | A | field passes against small yearly gain | [inplace](inplace/README.md) |
 | Fresh waste lime in thin lifts, 5,000-25,000 ha | 248-257 humid; 310-322 arid | 79-82 humid; 116-117 arid | 12.7-14.5 humid; 17.5-19.9 arid | 0 shown | A | uptake per fresh surface, moving the cake | [reconciled](replication/reconcile_lime/README.md) |
-| Mine tailings: tilled (rebuilt tonight, check pending) | about 6,000, or no gain | about 400 | 41 | about 0.02, idle site | A | slow brucite uptake | [inplace](inplace/README.md), [rebuild](replication/tailings/README.md) |
-| Mine tailings: thinner lifts (rebuilt tonight, check pending) | over 1,000 | 222 | 11.6 | 0.01-0.06, idle site | A | cost paid on every tonne of tailings | [deposition](minerals/deposition/README.md) |
-| Alkalinity to sea: slag in cooling water (under review) | no outfall data | 86 (97) | 32 (36) | 0.04-0.09 per outfall, calculated | A | grinding, dilution flow | [challenge](challenge/README.md) |
+| Mine tailings: tilled | no useful removal | 420 (830 with a hired dozer) | 44 (to 130) | not shown; idle site | A | slow brucite uptake, passes | [rebuilt](replication/tailings/README.md) |
+| Mine tailings: thinner lifts | over 1,000 | 350 (220-865) | 33 (26-66) | 0.01-0.035, idle site | A | cost paid on every tonne of tailings | [rebuilt](replication/tailings/README.md) |
+| Mine tailings: enzyme or microbes | no removal | none shown; 290-990 if the assumed gain is real | 33, paper only | not shown | A | gain never shown in the field | [rebuilt](replication/tailings/README.md) |
+| Estonian oil-shale ash, worked in place | no useful removal | about 370 (200-420) | about 36 (28-67) | 0.006 central, up to 0.03 best; hypothetical | A | passes against small extra uptake | [rebuilt](replication/ash/README.md) |
+| Alkalinity to sea: slag in cooling water | none for an outfall | about 168 (191), range 122-332; about 210 in Korea | about 39 (44), range 33-83 | 0.03-0.08 per outfall, calculated | A | small scale, grinding, share dissolved | [reconciled](replication/reconcile_slag/README.md#the-cooling-water-variant) |
 | Alkalinity to sea: slag on a tidal shore | no net removal | about 130 (165) | about 33 (41) | 1, assumed; about 560 km of new shore a year at best | A | share of slag that reacts, handling | [reconciled](replication/reconcile_slag/README.md) |
 | Natural soda brine to the sea | 389 | none given | 30 ([49 if arsenic is treated](evidence/soda_lakes/README.md)) | 0.065 sustainable at the best large lake | A | distance to sea, arsenic | [hybrids](hybrids/README.md), [soda lakes](evidence/soda_lakes/README.md) |
 | Alkaline effluent no longer neutralized with acid, 20,000 / 100,000 / 500,000 t/y | 290 / 189 / 163 | 68 / 19 / 6.4 | 31 / 10 / 3.6 | 0.015-0.024 at the one works found, at $27-87 | A | size of one site, discharge consent | [rebuilt](replication/effluent/README.md) |
@@ -97,12 +105,15 @@ This page lists all 65 notes behind the [summary](README.md) and every route it 
 | Lime slurry in shallow pools, 5,000 ha | 1,580 or more | 295 humid; 439 dry (lined) | 13-35 humid; 22-44 dry (unlined); about 50-140 lined, humid | at most 0.22 from lime located | A | pond area and liner | [pools](pools/README.md) |
 | Quarry fines in rivers | net source | none can be given; about 470-810 | 25-43 | 0.05, assumed | A | share dissolved by carbonic acid | [rebuilt](replication/riverfines/README.md) |
 | Crushed rock on cropland | no net removal shown | about 417 (837), a planning value | about 127 (180) | 1, assumed | A only if it reaches the sea | share weathered | [rebuilt](replication/croprock/README.md) |
-| Ocean iron | no net removal | about 310 | 78 | 10, modeled | B at best | carbon reaching depth | [iron](iron/README.md) |
-| Ocean phosphate | no removal shown | 100 | 25 | not stated | B, modeled | phosphate price | [macronutrient](iron/macronutrient/README.md) |
+| Ocean iron, 100-year count | no net removal | 161 | 16 | not established; research only | B for the counted share, mostly C | carbon reaching depth, monitoring | [rebuilt](replication/ocean/README.md) |
+| Ocean iron, 1,000-year count | no net removal | no net removal | 25 | same | not shown to be A | same | [rebuilt](replication/ocean/README.md) |
+| Ocean phosphate, if nitrogen fixers respond as assumed | none shown | 107 | 34 | not established | B in one model | phosphate price, uptake share | [rebuilt](replication/ocean/README.md) |
+| Ocean urea | no net removal | 270 | 110 | not established | B only if re-used | urea price, re-use of nitrogen | [rebuilt](replication/ocean/README.md) |
 | Microbes in farm soil, if the effect is real | no removal shown | none can be given; about 224 if a gain of 0.5 t/ha/y is real | about 17 (13.8-30) | not shown | unproven | true uptake per hectare | [rebuilt](replication/microbial/README.md) |
-| Field-kiln biochar, low-cost labor (under review) | 1,071 | 100 | 23 | about 0.2, one seller's registry tonnes | B | labor, residue, kiln methane and soot | [biochar](biochar/README.md) |
-| Buried purchased residue, without monitoring (adds about 12; under review) | 200 | 55 | 39 | 1,000, from one review's phrase | B | residue price | [frontier](frontier/README.md) |
+| Field-kiln biochar | 470-1,071, or no removal | 112 (to 269) | 22; 26-39 with more soot or methane | 1, assumed | B | labor, kiln methane and soot | [rebuilt](replication/biomass/README.md) |
+| Buried wood | 200-254, or no removal | 72-91; about 180 if branches decay as in landfill tests | 25-32 with free slash, 47 with bought wood | 1, hypothetical; at 0.01, 141 central | B | methane from decay, residue price | [rebuilt](replication/biomass/README.md) |
+| Buried straw, dry lined cell | no net removal if wet | 158 | not built | 1, assumed | B | lining, straw price | [rebuilt](replication/biomass/README.md) |
 | Biological: forest regrowth | 10.7-11.8* | none given | 5 or less in a model | 40-70, modeled | C, does not count | land, transaction cost | [bio](bio/README.md) |
 | Benchmark, not air capture: fermentation CO2 stored | 126-153 (biogas) | 65 | 18-20 (composite floor) | about 100, from production data | A | compression | [biogenic](biogenic/README.md) |
 
-The [soda-lake survey](evidence/soda_lakes/README.md) found no site for the $9.7-11.8 brine case in `hybrids`: strong brines lie about 270 km or more inland. The 40-70 and 10 Mt/y are as assembled in [frontier](frontier/README.md). *One documented project, not a least-favorable value. Slag in cooling water shares the handling lines that were corrected for the shore, so it is probably well above the figures shown. Kiln soot could cancel much or all of biochar's removal.
+The [soda-lake survey](evidence/soda_lakes/README.md) found no site for the $9.7-11.8 brine case in `hybrids`: strong brines lie about 270 km or more inland. The 40-70 Mt/y is as assembled in [frontier](frontier/README.md). *One documented project, not a least-favorable value. High kiln soot or methane could cancel all of biochar's removal.

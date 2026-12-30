@@ -26,33 +26,35 @@ rule_set,scale_mt_per_yr,cost_basis,usd_2025_per_net_t,route_that_sets_it,source
 "class A, assumed scales excluded, cropland rock let in",1000,documented-worst,390.3,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,"sensitivity, not quoted: no field trial shows the weathering needed"
 "class A, assumed scales excluded, cropland rock let in",1000,central,249.2,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,"sensitivity, not quoted: no field trial shows the weathering needed"
 "class A, assumed scales excluded, cropland rock let in",1000,best-defensible,165.4,solid amine,replication/reconcile_amine/quote.csv,"sensitivity, not quoted: no field trial shows the weathering needed"
-"classes A and B, assumed scales allowed",1,documented-worst,200.0,Burial of purchased biomass residue,routes.csv B02,paper case or model; burial cells omit monitoring
-"classes A and B, assumed scales allowed",1,central,55.1,Burial of purchased biomass residue,routes.csv B02,paper case or model; burial cells omit monitoring
-"classes A and B, assumed scales allowed",1,best-defensible,12.7,"thin fresh lime, humid, 25,000 ha",replication/reconcile_lime/quote.csv,paper case or model; burial cells omit monitoring
-"classes A and B, assumed scales excluded",1,documented-worst,200.0,Burial of purchased biomass residue,routes.csv B02,"burial cells omit monitoring (about 67 central, 51 best with it)"
-"classes A and B, assumed scales excluded",1,central,55.1,Burial of purchased biomass residue,routes.csv B02,"burial cells omit monitoring (about 67 central, 51 best with it)"
-"classes A and B, assumed scales excluded",1,best-defensible,39.0,Burial of purchased biomass residue,routes.csv B02,"burial cells omit monitoring (about 67 central, 51 best with it)"
-"classes A and B, assumed scales excluded",10,documented-worst,200.0,Burial of purchased biomass residue,routes.csv B02,"burial cells omit monitoring (about 67 central, 51 best with it)"
-"classes A and B, assumed scales excluded",10,central,55.1,Burial of purchased biomass residue,routes.csv B02,"burial cells omit monitoring (about 67 central, 51 best with it)"
-"classes A and B, assumed scales excluded",10,best-defensible,39.0,Burial of purchased biomass residue,routes.csv B02,"burial cells omit monitoring (about 67 central, 51 best with it)"
-"classes A and B, assumed scales excluded",100,documented-worst,200.0,Burial of purchased biomass residue,routes.csv B02,"burial cells omit monitoring (about 67 central, 51 best with it)"
-"classes A and B, assumed scales excluded",100,central,55.1,Burial of purchased biomass residue,routes.csv B02,"burial cells omit monitoring (about 67 central, 51 best with it)"
-"classes A and B, assumed scales excluded",100,best-defensible,39.0,Burial of purchased biomass residue,routes.csv B02,"burial cells omit monitoring (about 67 central, 51 best with it)"
-"classes A and B, assumed scales excluded",1000,documented-worst,200.0,Burial of purchased biomass residue,routes.csv B02,"burial cells omit monitoring (about 67 central, 51 best with it)"
-"classes A and B, assumed scales excluded",1000,central,55.1,Burial of purchased biomass residue,routes.csv B02,"burial cells omit monitoring (about 67 central, 51 best with it)"
-"classes A and B, assumed scales excluded",1000,best-defensible,39.0,Burial of purchased biomass residue,routes.csv B02,"burial cells omit monitoring (about 67 central, 51 best with it)"
+"classes A and B, assumed scales allowed",1,documented-worst,200-254,"buried wood residue, bought",replication/biomass/comparison.csv,"paper case or model; burial model at 1 Mt/y with monitoring; central is 181 if branches decay as in landfill tests; no source supports class B above 1 Mt/y, so larger scales fall back on class A"
+"classes A and B, assumed scales allowed",1,central,72-91,"buried wood residue, bought",replication/biomass/comparison.csv,"paper case or model; burial model at 1 Mt/y with monitoring; central is 181 if branches decay as in landfill tests; no source supports class B above 1 Mt/y, so larger scales fall back on class A"
+"classes A and B, assumed scales allowed",1,best-defensible,12.7,"thin fresh lime, humid, 25,000 ha",replication/reconcile_lime/quote.csv,"paper case or model; burial model at 1 Mt/y with monitoring; central is 181 if branches decay as in landfill tests; no source supports class B above 1 Mt/y, so larger scales fall back on class A"
+"classes A and B, assumed scales excluded",1,documented-worst,200-254,"buried wood residue, bought",replication/biomass/comparison.csv,"burial model at 1 Mt/y with monitoring; central is 181 if branches decay as in landfill tests; no source supports class B above 1 Mt/y, so larger scales fall back on class A"
+"classes A and B, assumed scales excluded",1,central,72-91,"buried wood residue, bought",replication/biomass/comparison.csv,"burial model at 1 Mt/y with monitoring; central is 181 if branches decay as in landfill tests; no source supports class B above 1 Mt/y, so larger scales fall back on class A"
+"classes A and B, assumed scales excluded",1,best-defensible,47.0,"buried wood residue, bought",replication/biomass/comparison.csv,"burial model at 1 Mt/y with monitoring; central is 181 if branches decay as in landfill tests; no source supports class B above 1 Mt/y, so larger scales fall back on class A"
+"classes A and B, assumed scales excluded",10,documented-worst,390.3,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,"burial model at 1 Mt/y with monitoring; central is 181 if branches decay as in landfill tests; no source supports class B above 1 Mt/y, so larger scales fall back on class A"
+"classes A and B, assumed scales excluded",10,central,249.2,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,"burial model at 1 Mt/y with monitoring; central is 181 if branches decay as in landfill tests; no source supports class B above 1 Mt/y, so larger scales fall back on class A"
+"classes A and B, assumed scales excluded",10,best-defensible,165.4,solid amine,replication/reconcile_amine/quote.csv,"burial model at 1 Mt/y with monitoring; central is 181 if branches decay as in landfill tests; no source supports class B above 1 Mt/y, so larger scales fall back on class A"
+"classes A and B, assumed scales excluded",100,documented-worst,390.3,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,"burial model at 1 Mt/y with monitoring; central is 181 if branches decay as in landfill tests; no source supports class B above 1 Mt/y, so larger scales fall back on class A"
+"classes A and B, assumed scales excluded",100,central,249.2,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,"burial model at 1 Mt/y with monitoring; central is 181 if branches decay as in landfill tests; no source supports class B above 1 Mt/y, so larger scales fall back on class A"
+"classes A and B, assumed scales excluded",100,best-defensible,165.4,solid amine,replication/reconcile_amine/quote.csv,"burial model at 1 Mt/y with monitoring; central is 181 if branches decay as in landfill tests; no source supports class B above 1 Mt/y, so larger scales fall back on class A"
+"classes A and B, assumed scales excluded",1000,documented-worst,390.3,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,"burial model at 1 Mt/y with monitoring; central is 181 if branches decay as in landfill tests; no source supports class B above 1 Mt/y, so larger scales fall back on class A"
+"classes A and B, assumed scales excluded",1000,central,249.2,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,"burial model at 1 Mt/y with monitoring; central is 181 if branches decay as in landfill tests; no source supports class B above 1 Mt/y, so larger scales fall back on class A"
+"classes A and B, assumed scales excluded",1000,best-defensible,165.4,solid amine,replication/reconcile_amine/quote.csv,"burial model at 1 Mt/y with monitoring; central is 181 if branches decay as in landfill tests; no source supports class B above 1 Mt/y, so larger scales fall back on class A"
 documented supply only,1,documented-worst,none,,,named sites and contracts
-"documented supply only, Mt/y at or below $20",,documented-worst,0,,routes.csv,"answer is Mt/y, not dollars"
+"documented supply only, Mt/y at or below $20",,documented-worst,0,,routes.csv; replication/tailings; replication/ash,"answer is Mt/y, not dollars; was 0.092 on best values (tailings and ash) before their rebuilds"
 documented supply only,1,central,none,,,named sites and contracts
-"documented supply only, Mt/y at or below $20",,central,0,,routes.csv,"answer is Mt/y, not dollars"
+"documented supply only, Mt/y at or below $20",,central,0,,routes.csv; replication/tailings; replication/ash,"answer is Mt/y, not dollars; was 0.092 on best values (tailings and ash) before their rebuilds"
 documented supply only,1,best-defensible,none,,,named sites and contracts
-"documented supply only, Mt/y at or below $20",,best-defensible,0.092,A10 A13,routes.csv,"answer is Mt/y, not dollars"
-"documented site, not rebuilt: Ultramafic nickel tailings in thinner lifts",0.011,documented-worst,over 1000,Ultramafic nickel tailings in thinner lifts,routes.csv A10,Mount Keith on care and maintenance since 2024; 2.5 % brucite is the top of its range
-"documented site, not rebuilt: Ultramafic nickel tailings in thinner lifts",0.011,central,222.0,Ultramafic nickel tailings in thinner lifts,routes.csv A10,Mount Keith on care and maintenance since 2024; 2.5 % brucite is the top of its range
-"documented site, not rebuilt: Ultramafic nickel tailings in thinner lifts",0.055,best-defensible,11.6,Ultramafic nickel tailings in thinner lifts,routes.csv A10,Mount Keith on care and maintenance since 2024; 2.5 % brucite is the top of its range
-"documented site, not rebuilt: Oil-shale and high-lime ash tilled",0.016,documented-worst,none,Oil-shale and high-lime ash tilled,routes.csv A13,ash hardens to stone below the surface
-"documented site, not rebuilt: Oil-shale and high-lime ash tilled",0.016,central,134.7,Oil-shale and high-lime ash tilled,routes.csv A13,ash hardens to stone below the surface
-"documented site, not rebuilt: Oil-shale and high-lime ash tilled",0.037,best-defensible,17.8,Oil-shale and high-lime ash tilled,routes.csv A13,ash hardens to stone below the surface
+"documented supply only, Mt/y at or below $20",,best-defensible,0,,routes.csv; replication/tailings; replication/ash,"answer is Mt/y, not dollars; was 0.092 on best values (tailings and ash) before their rebuilds"
+"lowest figures at a real site, not supply",0.015,central,87.1,"alkaline wastewater, the one real works (Rosignano)",replication/effluent/check.csv,"tonnage inferred from an old permit, possibly far less"
+"lowest figures at a real site, not supply",0.024,best-defensible,27.1,"alkaline wastewater, the one real works (Rosignano)",replication/effluent/check.csv,"tonnage inferred from an old permit, possibly far less"
+"lowest figures at a real site, not supply",0.009,central,350.0,nickel tailings in thinner lifts (needs an operating mine),replication/tailings/check.csv,"real place, but hypothetical: gain unmeasured, mine idle"
+"lowest figures at a real site, not supply",0.035,best-defensible,33.0,nickel tailings in thinner lifts (needs an operating mine),replication/tailings/check.csv,"real place, but hypothetical: gain unmeasured, mine idle"
+"lowest figures at a real site, not supply",0.013,central,417.0,nickel tailings tilled (needs an operating mine),replication/tailings/check.csv,"real place, but hypothetical: gain unmeasured, mine idle"
+"lowest figures at a real site, not supply",0.029,best-defensible,44.0,nickel tailings tilled (needs an operating mine),replication/tailings/check.csv,"real place, but hypothetical: gain unmeasured, mine idle"
+"lowest figures at a real site, not supply",0.006,central,368.2,Estonian oil-shale ash worked in place (gain unmeasured),replication/ash/check.csv,"real place, but hypothetical: gain unmeasured"
+"lowest figures at a real site, not supply",0.03,best-defensible,36.4,Estonian oil-shale ash worked in place (gain unmeasured),replication/ash/check.csv,"real place, but hypothetical: gain unmeasured"
 rebuilt row: hydroxide contactor with calcium loop,,documented-worst,390.3,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,extrapolated scale
 rebuilt row: hydroxide contactor with calcium loop,,central,249.2,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,extrapolated scale
 rebuilt row: hydroxide contactor with calcium loop,,best-defensible,183.7,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,extrapolated scale
@@ -80,11 +82,54 @@ rebuilt row: recirculated leachate,0.4,best-defensible,12.8,recirculated leachat
 rebuilt row: quarry fines in rivers,0.05,documented-worst,"no removal shown, or no figure given",quarry fines in rivers,replication/riverfines/check.csv,assumed scale
 rebuilt row: quarry fines in rivers,0.05,central,"no removal shown, or no figure given",quarry fines in rivers,replication/riverfines/check.csv,assumed scale
 rebuilt row: quarry fines in rivers,0.05,best-defensible,24.7,quarry fines in rivers,replication/riverfines/check.csv,assumed scale
-"left out: partial, uncorrected or unshown",,,,Steel slag fines dosed to power-plant cooling water,routes.csv A05,"unreconciled; shares the slag haul, placing and monitoring lines corrected for the shore case"
-"left out: partial, uncorrected or unshown",,,,Carbide-lime slurry in shallow pools,routes.csv A03,"slurry delivery never priced (challenge haul audit), no liner"
+rebuilt row: nickel tailings in thinner lifts (needs an operating mine),0.0,documented-worst,"no removal shown, or no figure given",nickel tailings in thinner lifts (needs an operating mine),replication/tailings/check.csv,assumed scale
+rebuilt row: nickel tailings in thinner lifts (needs an operating mine),0.009,central,350.0,nickel tailings in thinner lifts (needs an operating mine),replication/tailings/check.csv,assumed scale
+rebuilt row: nickel tailings in thinner lifts (needs an operating mine),0.035,best-defensible,33.0,nickel tailings in thinner lifts (needs an operating mine),replication/tailings/check.csv,assumed scale
+rebuilt row: nickel tailings tilled (needs an operating mine),0.0,documented-worst,"no removal shown, or no figure given",nickel tailings tilled (needs an operating mine),replication/tailings/check.csv,assumed scale
+rebuilt row: nickel tailings tilled (needs an operating mine),0.013,central,417.0,nickel tailings tilled (needs an operating mine),replication/tailings/check.csv,assumed scale
+rebuilt row: nickel tailings tilled (needs an operating mine),0.029,best-defensible,44.0,nickel tailings tilled (needs an operating mine),replication/tailings/check.csv,assumed scale
+rebuilt row: Estonian oil-shale ash worked in place (gain unmeasured),0.0,documented-worst,"no removal shown, or no figure given",Estonian oil-shale ash worked in place (gain unmeasured),replication/ash/check.csv,assumed scale
+rebuilt row: Estonian oil-shale ash worked in place (gain unmeasured),0.006,central,368.2,Estonian oil-shale ash worked in place (gain unmeasured),replication/ash/check.csv,assumed scale
+rebuilt row: Estonian oil-shale ash worked in place (gain unmeasured),0.03,best-defensible,36.4,Estonian oil-shale ash worked in place (gain unmeasured),replication/ash/check.csv,assumed scale
+"rebuilt row: old carbide-lime yards tilled in place, humid best",0.004,documented-worst,5610.0,"old carbide-lime yards tilled in place, humid best",replication/limeyards/ledger.csv,assumed scale
+"rebuilt row: old carbide-lime yards tilled in place, humid best",0.015,central,236.0,"old carbide-lime yards tilled in place, humid best",replication/limeyards/ledger.csv,assumed scale
+"rebuilt row: old carbide-lime yards tilled in place, humid best",0.104,best-defensible,21.5,"old carbide-lime yards tilled in place, humid best",replication/limeyards/ledger.csv,assumed scale
+"rebuilt row: ground slag in a cooling-water outfall, one outfall",0.0,documented-worst,"no removal shown, or no figure given","ground slag in a cooling-water outfall, one outfall",replication/reconcile_slag/quote.csv,assumed scale
+"rebuilt row: ground slag in a cooling-water outfall, one outfall",0.029,central,167.5,"ground slag in a cooling-water outfall, one outfall",replication/reconcile_slag/quote.csv,assumed scale
+"rebuilt row: ground slag in a cooling-water outfall, one outfall",0.083,best-defensible,39.0,"ground slag in a cooling-water outfall, one outfall",replication/reconcile_slag/quote.csv,assumed scale
+"rebuilt row: calcium hydroxide looping, gas kiln",,documented-worst,1017.5,"calcium hydroxide looping, gas kiln",replication/looping/ledger.csv,extrapolated scale
+"rebuilt row: calcium hydroxide looping, gas kiln",,central,421.1,"calcium hydroxide looping, gas kiln",replication/looping/ledger.csv,extrapolated scale
+"rebuilt row: calcium hydroxide looping, gas kiln",,best-defensible,186.1,"calcium hydroxide looping, gas kiln",replication/looping/ledger.csv,extrapolated scale
+"rebuilt row: magnesia looping, gas kiln",,documented-worst,8839.6,"magnesia looping, gas kiln",replication/looping/ledger.csv,extrapolated scale
+"rebuilt row: magnesia looping, gas kiln",,central,681.4,"magnesia looping, gas kiln",replication/looping/ledger.csv,extrapolated scale
+"rebuilt row: magnesia looping, gas kiln",,best-defensible,221.7,"magnesia looping, gas kiln",replication/looping/ledger.csv,extrapolated scale
+"rebuilt row: calcium hydroxide looping, electric kiln",,documented-worst,"no removal shown, or no figure given","calcium hydroxide looping, electric kiln",replication/looping/ledger.csv,extrapolated scale
+"rebuilt row: calcium hydroxide looping, electric kiln",,central,739.8,"calcium hydroxide looping, electric kiln",replication/looping/ledger.csv,extrapolated scale
+"rebuilt row: calcium hydroxide looping, electric kiln",,best-defensible,197.0,"calcium hydroxide looping, electric kiln",replication/looping/ledger.csv,extrapolated scale
+"rebuilt class B row: buried wood residue, bought",1.0,documented-worst,200-254,"buried wood residue, bought",replication/biomass/comparison.csv,extrapolated scale
+"rebuilt class B row: buried wood residue, bought",1.0,central,72-91,"buried wood residue, bought",replication/biomass/comparison.csv,extrapolated scale
+"rebuilt class B row: buried wood residue, bought",1.0,best-defensible,47.0,"buried wood residue, bought",replication/biomass/comparison.csv,extrapolated scale
+"rebuilt class B row: buried wood, free slash (1 Mt a year of it is hypothetical)",1.0,documented-worst,"no removal shown, or no figure given","buried wood, free slash (1 Mt a year of it is hypothetical)",replication/biomass/comparison.csv,assumed scale
+"rebuilt class B row: buried wood, free slash (1 Mt a year of it is hypothetical)",1.0,central,"no removal shown, or no figure given","buried wood, free slash (1 Mt a year of it is hypothetical)",replication/biomass/comparison.csv,assumed scale
+"rebuilt class B row: buried wood, free slash (1 Mt a year of it is hypothetical)",1.0,best-defensible,25-32,"buried wood, free slash (1 Mt a year of it is hypothetical)",replication/biomass/comparison.csv,assumed scale
+rebuilt class B row: buried straw in a dry lined cell,1.0,documented-worst,"no removal shown, or no figure given",buried straw in a dry lined cell,replication/biomass/comparison.csv,assumed scale
+rebuilt class B row: buried straw in a dry lined cell,1.0,central,158.0,buried straw in a dry lined cell,replication/biomass/comparison.csv,assumed scale
+rebuilt class B row: buried straw in a dry lined cell,1.0,best-defensible,"no removal shown, or no figure given",buried straw in a dry lined cell,replication/biomass/comparison.csv,assumed scale
+"rebuilt class B row: field biochar (listed, not counted)",1.0,documented-worst,470-1071,"field biochar (listed, not counted)",replication/biomass/comparison.csv,not counted
+"rebuilt class B row: field biochar (listed, not counted)",1.0,central,112.0,"field biochar (listed, not counted)",replication/biomass/comparison.csv,not counted
+"rebuilt class B row: field biochar (listed, not counted)",1.0,best-defensible,22.0,"field biochar (listed, not counted)",replication/biomass/comparison.csv,not counted
+"rebuilt class B row: ocean iron, 100-year count (only research allowed)",,documented-worst,"no removal shown, or no figure given","ocean iron, 100-year count (only research allowed)",replication/ocean/ledger.csv,no established scale
+"rebuilt class B row: ocean iron, 100-year count (only research allowed)",,central,161.0,"ocean iron, 100-year count (only research allowed)",replication/ocean/ledger.csv,no established scale
+"rebuilt class B row: ocean iron, 100-year count (only research allowed)",,best-defensible,16.4,"ocean iron, 100-year count (only research allowed)",replication/ocean/ledger.csv,no established scale
+rebuilt class B row: ocean phosphate (only research allowed),,documented-worst,"no removal shown, or no figure given",ocean phosphate (only research allowed),replication/ocean/ledger.csv,no established scale
+rebuilt class B row: ocean phosphate (only research allowed),,central,107.0,ocean phosphate (only research allowed),replication/ocean/ledger.csv,no established scale
+rebuilt class B row: ocean phosphate (only research allowed),,best-defensible,34.1,ocean phosphate (only research allowed),replication/ocean/ledger.csv,no established scale
+rebuilt class B row: ocean urea (only research allowed),,documented-worst,"no removal shown, or no figure given",ocean urea (only research allowed),replication/ocean/ledger.csv,no established scale
+rebuilt class B row: ocean urea (only research allowed),,central,270.0,ocean urea (only research allowed),replication/ocean/ledger.csv,no established scale
+rebuilt class B row: ocean urea (only research allowed),,best-defensible,110.0,ocean urea (only research allowed),replication/ocean/ledger.csv,no established scale
+"left out: partial, uncorrected or unshown",,,,Carbide-lime slurry in shallow pools,routes.csv A03,"now checked (routes/pools): 13-35 humid favorable without a liner, 124-439 central; shares thin lime's resource and sets no cell"
 "left out: partial, uncorrected or unshown",,,,Crushed returned or demolition concrete on land,routes.csv A16,"no monitoring, crushing or transport"
 "left out: partial, uncorrected or unshown",,,,Red mud spread in air,routes.csv A17,spreading only
 "left out: partial, uncorrected or unshown",,,,Ocean liming with new kilns and kiln CO2 storage,routes.csv A22,no monitoring
-"left out: partial, uncorrected or unshown",,,,Magnesia looping on open plots with kiln and storage,routes.csv A28,no monitoring; unreconciled
 "left out: partial, uncorrected or unshown",,,,Microbes seeded on farm soil,routes.csv A26,no independent test shows the effect; no central cost (replication/microbial)
 "left out: partial, uncorrected or unshown",,,,Seeded microbes on cropland (fuller note),routes.csv N05,"same; best paper case about 17, 13.8-30 (replication/microbial)"

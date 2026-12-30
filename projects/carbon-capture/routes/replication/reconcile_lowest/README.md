@@ -98,6 +98,41 @@ Compared with [reconcile_machine](../reconcile_machine/README.md):
 - **Summary sentence:** "The lowest paper designs cost about $55 to $100 per net tonne for the resin, depending on the price of clean water in desert-dry air, and about $77 for the waste-lime film; central values are about $365 and $220, and no source shows the best-case values together."
 - **Routes table:** resin **1,520 / 365 / 56 (100 at delivered water)**; film **1,070 / 220 / 77**.
 
+## The all-levers stack on reconciled lines
+
+*Added later on 31 December 2026; checked below.*
+
+The [levers note](../../levers/README.md) reached $7.3 by pulling every lever for the film at once. On the reconciled lines the same levers give **$19.6** [D].
+
+| Lever | Standing | Alone, from $81.7 [D] |
+|---|---|---:|
+| Unlined lagoon replaces tank, filter and pad | Assumed, untested | 55.7 |
+| Lowest contactor cost | Some published part prices; never built | 57.8 |
+| Staff of 5 per Mt/yr | Assumed; needs a crew shared between sites | 77.2 |
+| No natural carbonation | Assumed; evidence points the other way | 77.6 |
+| $0.27 registry levy | Published price, no usable method | 77.7 |
+| Free water | Assumed | 79.2 |
+
+No lever is measured. The start is $81.7, not $77, because one 0.15 Mt/yr site pays more for monitoring ([ancillary rebuild](../ancillary/README.md)).
+
+- **Levers with any published support** (levy, contactor): **$53.8**; levy alone, $77.7 [D].
+- **Deciding line:** buildings, transformer and other equipment, missing from the original. With their tax, interest and owner's costs they add $8.1, above $5 alone; their share is assumed [A].
+- **Above $10:** no single line decides. Without that plant the stack is $11.5; without monitoring too, $8.4 [D].
+- **With the lagoon lined:** $32.2 [D].
+
+**$7.3 should no longer be quoted**, except as superseded.
+
+### Independent check of the all-levers stack (31 Dec 2026, second AI session)
+
+Every lever in the original stack is applied once, to the matching line. CSVs reproduced byte for byte; the hand sum gives $19.6, and $32.2 and $53.8 follow. Monitoring at 0.15 Mt a year ($3.0 gross with the levy) is interpolated correctly.
+
+- **Read $19.6 with its condition.** It also drops the lined pad that this reconciliation judged necessary. With the pad: **$32**.
+- Keeping the natural-carbonation debit: $20.6 unlined, $33.9 lined [D].
+- The $0.27 levy has no usable method, so $53.8 is generous; the contactor alone gives $57.8.
+- Lime is moved at about the study's lower handling rate; charging a $1.31 haul would add about $3 [D].
+
+No combination of levers with published support reaches $20, let alone $10. Do not quote $7.3.
+
 ## What neither model can settle
 
 Whether a sheet can release gas on 10 t of water; resin price and outdoor life; installed contactor costs; slag uptake from 2-5% CO2; how much lime is truly idle.

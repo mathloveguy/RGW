@@ -1,0 +1,9 @@
+variant,case,frozen_usd,study_usd,frozen_vs_study,reconciled_usd,reason
+buried wood or residue,documented,253.7,200,0.27,200-254,"study: top of a review range, no monitoring; mine: cautious inputs, registry default decay"
+buried wood or residue,central,91.2,55,0.66,72-91,"residue and vault lines agree per gross tonne; study's assumed net factor is 0.85, mine 0.68; study omits monitoring"
+"buried residue, bought",best,,39,,47,"study's $39 has no net factor, monitoring or fee; its lines with mine added"
+"buried waste wood, free at landing",best,24.7,11.5-22,,25-32,"study floor omits handling, monitoring and losses; upper value is loose slash with 5 % decay"
+"buried crop straw, dry lined cell",central,157.6,55,1.87,158,study applies a wood vault and $40 residue to crop residue; straw needs dry storage
+field biochar,documented,470.2,1071,-0.56,470-1071,study net 0.40 t/t char and an assumed $10 wage; neither is a documented cost
+field biochar,central,114.1,100,0.14,112,study's wage and days; residue at $8/t kept (study: free)
+field biochar,best,20.3,23,-0.12,22,study's wage and days

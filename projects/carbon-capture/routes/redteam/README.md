@@ -88,3 +88,9 @@ Run `python3 -B redteam.py`; it writes [`attempts.csv`](attempts.csv), [`ledger.
 The original $4.0 stays in `ledger.csv`, marked not removal, paper case and superseded; no other row is at or below $5.
 
 **For the study's summary.** A last adversarial attempt with three new routes did not break the "no". The nearest, burying a surface mine's clearing debris in its own spoil, first appeared to cost $4.0. It should be described as an avoided emission, not a removal: the cleared forest is not replaced, one major registry issues no credits for such biomass, and the other's storage rules exclude the site. Counted as removal anyway, it costs about $27 centrally and $8.5 with every line favorable, for under 1 Mt a year. The other two cost $11 and $25 at best. The attempt adds one lesson: when digging is free, handling, monitoring and the registry fee together still exceed $5.
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- **Slash piles (attempt 2).** A separate rebuild of buried wood gives $72-91 central, or about $180 if branches decay as in landfill tests, and $25-32 with free slash at 1 Mt a year ($48-62 at 10,000 t) ([biomass rebuild](../replication/biomass/README.md)). The $77 central is inside that range. The $11 favorable is too low, since it assumes near-perfect storage. The verdict, fail, stands.

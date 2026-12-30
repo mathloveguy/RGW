@@ -13,3 +13,5 @@ sink,../../enrich/sink/README.md,"Uptake tests of dilute CO2 in mineral waste",2
 challenge,../../challenge/README.md,"Ruling that hauls are charged; $1.31 per tonne of slag",2026-12-31,read_in_repository
 wastelime,../../evidence/wastelime/README.md,"Additionality and natural carbonation of waste lime",2026-12-31,read_in_repository
 carbide_sites,../../evidence/carbide_sites/README.md,"No idle deposit verified",2026-12-31,read_in_repository
+levers,../../levers/README.md,"All-levers case for the waste-lime film; waterfall.py and waterfall.csv inputs",2026-12-31,read_in_repository
+ancillary,../ancillary/README.md,"In-place monitoring and registry at 0.1 and 1 Mt per year; Verra levy case",2026-12-31,read_in_repository

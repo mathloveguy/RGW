@@ -1,0 +1,61 @@
+variant,quantity,documented,central,best,unit
+iron,cost_100y,1.47e+03,40,1.13,USD/net t CO2
+iron,cost_1000y,no net removal,no net removal,1.95,USD/net t CO2
+iron,net_factor,0.78,0.977,1,net/gross
+iron,nutrient_per_t,0.0184,0.00517,0.000693,t product/net t
+iron,line_iron,12,1.81,0.139,USD/net t CO2
+iron,line_ship,292,16.5,0.157,USD/net t CO2
+iron,line_mrv,863,13.9,0.232,USD/net t CO2
+iron,line_permit_eco,130,1.86,0.0232,USD/net t CO2
+iron,line_verify,2,1,0.5,USD/net t CO2
+iron,line_overhead,175,4.84,0.0791,USD/net t CO2
+urea,cost_100y,no net removal,282,94.2,USD/net t CO2
+urea,cost_1000y,no net removal,1.32e+03,130,USD/net t CO2
+urea,net_factor,no net removal,0.534,0.767,net/gross
+urea,nutrient_per_t,no net removal,0.405,0.184,t product/net t
+urea,line_nutrient,no net removal,182,64.6,USD/net t CO2
+urea,line_ship,no net removal,40.5,11.1,USD/net t CO2
+urea,line_mrv,no net removal,20,5,USD/net t CO2
+urea,line_permit_eco,no net removal,2,1,USD/net t CO2
+urea,line_verify,no net removal,1,0.5,USD/net t CO2
+urea,line_overhead,no net removal,36.4,12.1,USD/net t CO2
+phosphate,cost_100y,1.35e+03,113,34.3,USD/net t CO2
+phosphate,cost_1000y,no net removal,183,42.1,USD/net t CO2
+phosphate,net_factor,0.583,0.961,0.988,net/gross
+phosphate,nutrient_per_t,1.3,0.116,0.0461,t product/net t
+phosphate,line_nutrient,912,63.9,20.7,USD/net t CO2
+phosphate,line_ship,195,11.6,2.77,USD/net t CO2
+phosphate,line_mrv,60,20,5,USD/net t CO2
+phosphate,line_permit_eco,5,2,1,USD/net t CO2
+phosphate,line_verify,2,1,0.5,USD/net t CO2
+phosphate,line_overhead,175,14.3,4.28,USD/net t CO2
+iron,cost_1000y_without_n2o_offset,no net removal,216,1.83,USD/net t CO2
+phosphate,kt_P_per_MtCO2,260,23.2,9.22,kt P
+iron,swing_c_fe,41.1,40,38.5,USD/net t CO2
+iron,swing_export_m2,78.6,40,12.8,USD/net t CO2
+iron,swing_uptake100,62.7,40,20.3,USD/net t CO2
+iron,swing_n2o,44.4,40,35.7,USD/net t CO2
+iron,swing_feso4_price,41.7,40,39.1,USD/net t CO2
+iron,swing_ship_day,48.1,40,34.5,USD/net t CO2
+iron,swing_lane_km,60.3,40,28.2,USD/net t CO2
+iron,swing_doses,40,40,26.9,USD/net t CO2
+iron,swing_transit,46.6,40,36,USD/net t CO2
+iron,swing_area_km2,201,40,25.6,USD/net t CO2
+iron,swing_mrv_year,45.3,40,34.6,USD/net t CO2
+urea,swing_price,352,282,236,USD/net t CO2
+urea,swing_utilised,508,282,234,USD/net t CO2
+urea,swing_ret,no net removal,282,193,USD/net t CO2
+urea,swing_airsea,409,282,257,USD/net t CO2
+urea,swing_delivery,306,282,264,USD/net t CO2
+urea,swing_mrv,328,282,265,USD/net t CO2
+phosphate,swing_price,133,113,99.4,USD/net t CO2
+phosphate,swing_utilised,207,113,73.4,USD/net t CO2
+phosphate,swing_ret,288,113,92.9,USD/net t CO2
+phosphate,swing_airsea,132,113,108,USD/net t CO2
+phosphate,swing_delivery,119,113,107,USD/net t CO2
+phosphate,swing_mrv,159,113,95.6,USD/net t CO2
+iron,paper_iron_salt_only,,0.0221,,USD/t CO2
+iron,ceiling_Martin1990_3PgC,,11,,Gt CO2/yr
+iron,ceiling_AumontBopp06_33ppm_per_100y,,2.57,,Gt CO2/yr
+iron,ceiling_Oschlies10_59GtC_per_100y,,2.15,,Gt CO2/yr
+nitrogen,ceiling_Harrison17_0.7PgC,,2.57,,Gt CO2/yr

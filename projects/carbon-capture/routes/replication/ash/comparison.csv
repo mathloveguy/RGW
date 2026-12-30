@@ -1,0 +1,9 @@
+item,study,replication_frozen,ratio,reconciled,differs_over_25pc,why
+central_usd_per_net_t,134.7,159,1.18,about 370 (200-420),no,laboratory gain 15 not 25 kg/t; nine weekly passes not six; ash flow 0.5 not 1.5 Mt
+best_usd_per_net_t,17.8,19.1,1.07,about 36 (28-67),no,"nine passes not three; registry tier for 30,000 t; ash flow 0.6 not 2.0 Mt"
+worst_usd_per_net_t,,7630,,no useful removal,,study: no net removal
+best_net_t_per_yr_counted,37000,100400,2.71,0 documented; up to 30000 hypothetical,yes,study averages a one-off stock over 10 y; frozen flow was above present firing
+central_net_t_per_yr,16200,30900,1.91,about 6000,yes,present ash flow and laboratory gain
+till_depth_m_best,0.3,0.15,0.50,0.15,yes,Kuusik 2001: 6-12 cm; Kuusik 2012: 10-15 cm; 0.15 is the top of both
+programme_area_ha_best,2000,1212,0.61,860 or less,yes,upper fields 1260 ha less the closed 400 ha field (Kuusik 2012 Table 4); 608 ha of the rest is the wet disposal area
+annual_ash_Mt_with_free_lime,5.0,1.5,0.30,0.45-0.65,yes,"0.9 TWh in 2025; about 5 Mt/y is all industry ash, mostly at most 3 percent free CaO"

@@ -1,18 +1,18 @@
 # Review packet: two hours to check the $5 air-removal study
 
-31 December 2026. **An AI model wrote this packet from the notes. It may misstate them; where they differ, the notes prevail.** It adds no new cost or uptake figure. No expert has reviewed any of this and nothing was measured. Costs are 2025 US dollars per net tonne of CO2, documented / central / best. Two rebuilds, of old lime yards and of mine tailings, were still running: their figures here are marked *pending*.
+31 December 2026. **An AI model wrote this packet from the notes. It may misstate them; where they differ, the notes prevail.** It adds no new cost or uptake figure. No expert has reviewed any of this and nothing was measured. Costs are 2025 US dollars per net tonne of CO2, documented / central / best. Every rebuild is finished and checked.
 
 ## 1. What is claimed
 
 1. No route with a known site removes CO2 from ambient air and stores it durably for $5 or less, all costs included ([summary](../README.md)).
-2. Machines fail with high confidence. Capture alone costs at least [$37, or $135 without scarce waste](../roadmap/README.md). All-in, machines come to about [$250, range $165-390](../frontier/README.md).
+2. Machines fail with high confidence. Capture alone costs at least [$37, or $135 without scarce waste](../roadmap/README.md). All-in, machines without scarce waste cost about [$250](../frontier/README.md) centrally for hydroxide and kiln and $370 for solid amine; $165 at best; $390 on documented values for the cheaper design.
 3. Waste and biological routes fail with moderate confidence, because sites, uptake data and lawful practice are missing.
-4. Only one rebuilt figure at or below $5 has the project paying its own handling: a hypothetical [wastewater site](../replication/effluent/README.md) over five times larger than any documented.
+4. Only one rebuilt figure at or below $5 has the project paying its own handling: a hypothetical [wastewater site](../replication/effluent/README.md) over five times larger than any documented. Documented supply at $20 or less is now [zero](../replication/ash/README.md). The lowest real places, best / central, are the one [wastewater works](../replication/effluent/README.md) (27 / 87), an idle mine's [tailings](../replication/tailings/README.md) (33 / 350) and [Estonian ash](../replication/ash/README.md) (36 / 370).
 5. The next lowest, with every main input favorable, are [thin waste lime](../replication/reconcile_lime/README.md) at $12.7-20, [leachate](../replication/leachate/README.md) at $13-17, unlined [lime pools](../pools/README.md) at $13-35 (humid) and [farm microbes](../replication/microbial/README.md) at about $17, with no removal shown.
 
 ## 2. Four numbers to break
 
-The answer now rests on these. The choice is mine.
+The answer rests on these. The choice is mine, and the last rebuilds did not change it.
 
 **A. 281,000 t CO2 a year at one works.** That is the size at which wastewater no longer neutralized with acid reaches $5 at best (117,000 with no registry fee). No documented stream exceeds 50,000.
 - *Ask:* does any single works spend about 400,000 t of sulfuric acid a year, or the equivalent, on dissolved hydroxide? Would a regulator let it stop?
@@ -24,7 +24,7 @@ The answer now rests on these. The choice is mine.
 - *Open:* Table 3 of [Keith 2018](https://davidkeith.earth/wp-content/uploads/2023/10/Keith-et-al.-2018-A-Process-for-Capturing-CO2-from-the-Atmosphere.pdf), then Exhibits 5-9 to 5-13 of the [laboratory study](https://netl.doe.gov/projects/files/DirectAirCaptureCaseStudiesSolventSystem_083122.pdf).
 - *If wrong:* the planning figure moves. The $5 answer does not.
 
-**C. CO2 taken up per square metre of fresh lime surface, per working pass.** The central case uses 43.7 t per hectare a year from about [six passes](../replication/reconcile_lime/quote.csv). Nobody has measured it on damp lime cake.
+**C. CO2 taken up per square metre of fresh lime surface, per working pass.** The central case uses 43.7 t per hectare a year from about [six passes](../replication/reconcile_lime/quote.csv). Nobody has measured it on damp lime cake. The same physics sets [old lime heaps](../replication/limeyards/README.md) and [lime looping](../replication/looping/README.md).
 - *Ask:* is that plausible outdoors, and can a 3 cm layer be re-worked at all?
 - *Open:* the [reconciliation](../replication/reconcile_lime/README.md), then [Criado and Abanades](https://digital.csic.es/bitstream/10261/281328/1/Carbonation%20Rates_Criado.pdf).
 - *If wrong:* half the uptake makes the $79 central $177; double makes it $40. Faster uptake alone does not reach $5 while the project pays to move the lime.
@@ -34,11 +34,11 @@ The answer now rests on these. The choice is mine.
 - *Open:* [Timmermann 2025](https://doi.org/10.1111/gcb.70216), then the prepared [re-analysis](../microbial/reanalysis/README.md).
 - *If wrong:* a proven 5.1 t would reach $5 at best prices.
 
-The ten-year reaction share of slag in seawater was a candidate. It is left out because even full reaction costs [$18](../replication/reconcile_slag/README.md).
+The ten-year reaction share of slag in seawater was a candidate. It is left out because even full reaction costs [$18](../replication/reconcile_slag/README.md). [Ocean iron](../replication/ocean/README.md) is left out because none of it is shown to last 1,000 years.
 
 ## 3. Decisive inputs
 
-[`decisive_inputs.csv`](decisive_inputs.csv) lists 33, in my order of leverage, each with its source, who wrote and checked it, what the notes say if it is wrong, **the question to ask** and who could answer it. By class of the value used: 3 read in an opened source, 9 derived, 19 assumed or a study rule, 2 unverified. The other leading ones:
+[`decisive_inputs.csv`](decisive_inputs.csv) lists 38, in my order of leverage, each with its source, who wrote and checked it, what the notes say if it is wrong, **the question to ask** and who could answer it. By class of the value used: 4 read in an opened source, 10 derived, 22 assumed or a study rule, 2 unverified. The other leading ones:
 
 | Input and value used | Class | If it is wrong, the notes say | Note |
 |---|---|---|---|
@@ -51,13 +51,15 @@ The ten-year reaction share of slag in seawater was a candidate. It is left out 
 | Leachate alkalinity, not calcium: 2.4 mmol/L used per pass | assumed | $232 becomes $338 at 1.4 | [leachate](../replication/leachate/README.md) |
 | River fines: share that is real air-to-water uptake | assumed | zero on a strict count | [river fines](../replication/riverfines/README.md) |
 | Cropland rock weathered in 30 years, 70% central | assumed | best field trial: 16% over four yearly doses | [cropland](../replication/croprock/README.md) |
+| Tilling old lime heaps: 83 t/ha/y net at best | derived | $5 needs about 620 gross | [lime heaps](../replication/limeyards/README.md) |
+| Extra uptake from re-laying mine tailings: doubled at best | assumed | never measured at a mine; $33 best, $350 central | [tailings](../replication/tailings/README.md) |
 | Compress and inject, $17-33 per tonne stored | derived | $9.1 with free power and no storage | [ancillary](../replication/ancillary/README.md) |
 
 Withdrawn since the last version: 1.14 t/ha for microbes, $0.22 per tonne for placing lime, $1.31 for hauling slag without placing it, and effluent thresholds of 180,000 and 320,000 t.
 
 ## 4. What the checking found
 
-One model rebuilt twelve headline figures without seeing the other's workings. Each result was then checked and corrected in a separate session. The [pools note](../pools/README.md) was written and checked separately, not rebuilt blind.
+Eighteen headline figures were rebuilt blind, without sight of the study's workings, then checked and corrected in a separate session. Two more, marked *, were costed and checked but not rebuilt blind.
 
 | Figure | Before (central / best) | Now | What the rebuild found |
 |---|---:|---:|---|
@@ -73,14 +75,26 @@ One model rebuilt twelve headline figures without seeing the other's workings. E
 | [Leachate](../replication/leachate/README.md) | 102 / 7.3 | 232 / 13-17 | water weaker; fee for a larger scale |
 | [River fines](../replication/riverfines/README.md) | none / 10 | none / 25-43 | milling, fees and strong-acid losses missing |
 | [Cropland rock](../replication/croprock/README.md) | 187 / 130 | 417 / 127 | no losses after weathering in the central case |
-| [Pools](../pools/README.md) (not blind) | none / 2.7-6 | 124-295 humid / 13-35 unlined, 77-138 lined | fee, pipes, land and staff missing |
+| [Old lime heaps](../replication/limeyards/README.md) | 43 or 77 / 5.7-15 | 236 / 21.5 humid, 25.6 dry | uptake and registry fee too favorable |
+| [Mine tailings](../replication/tailings/README.md): thinner lifts | 222 / 11.6 | 350 / 33 | gain and fee too favorable |
+| Same, tilled | 400 / 41 | 420 / 44 | nearly held |
+| Same, enzyme or microbes | 288 / 8.8 | none shown / 33, paper only | gain never shown at a mine |
+| [Ash fields](../replication/ash/README.md) | 135 / 17.8 | 370 / 36 | too deep, too large an area, too few passes |
+| [Looping](../replication/looping/README.md), calcium; magnesia | published 46-159 | 421 / 186; 681 / 222 | compression, storage, monitoring and owner's costs left out; rate 13 or more times the best measured |
+| [Buried wood](../replication/biomass/README.md), class B | 55 / 39 | 72-91, or 181 for branches / 47 bought, 25-32 free | decay methane and monitoring missing |
+| [Field biochar](../replication/biomass/README.md), class B | 100 / 23 | 112 / 22, or 26-39 with soot or more methane | held before soot |
+| [Ocean iron](../replication/ocean/README.md), 100-year count | 51 / 4.80 | 161 / 16 | low figures stacked every best input |
+| [Ocean phosphate; urea](../replication/ocean/README.md) | 100 / 25; 226 / 37 | 107 / 34; 270 / 110 | long-term uptake too favorable |
+| [Cooling-water slag](../replication/reconcile_slag/README.md)* | 86 / 32 | 168 / 39 | baseline, haul and monitoring at true scale missing |
+| [Pools](../pools/README.md)* | none / 2.7-6 | 124-295 humid / 13-35 unlined, 77-138 lined | fee, pipes, land and staff missing |
 
-**The pattern.** Whole cost blocks were left out, sometimes by both models. Favorable cases rested on handling paid by others. Two central figures became "no honest central". Every best figure rose except cropland rock.
+**The pattern.** Whole cost blocks were left out, sometimes by both models, and favorable cases rested on handling paid by others or on a registry fee for a far larger scale. Best figures rose everywhere except cropland rock (130 to 127) and biochar before soot (23 to 22). No central figure fell, and in-place monitoring at 1 Mt/y held. Two became "none can be given": farm microbes, and enzymes or microbes on tailings. River fines never had one. Ocean iron removes nothing centrally on a 1,000-year count.
 
-**What it implies.** Figures not yet rebuilt probably err the same way:
-- *Pending:* [old lime yards](../inplace/README.md) (77 / 15) and [mine tailings](../minerals/deposition/README.md) (222 / 11.6).
-- *The two documented-supply sites:* those tailings, at Mount Keith, and [Estonian ash](../frontier/README.md) (135 / 17.8). They are the only documented supply at $20 or less, on best values only.
-- *Not started:* [slag in cooling water](../challenge/README.md), [ocean iron](../iron/README.md), and class B and C biology ([burial](../frontier/README.md), [biochar](../biochar/README.md), [forests](../bio/README.md)).
+**Still not rebuilt.** Expect these to be too low:
+- forest and soil carbon, [class C](../bio/README.md);
+- the first-pass screens in the [second sweep](../sweep/README.md);
+- soda-lake brine and demolition concrete in [hybrids](../hybrids/README.md) and [korea](../korea/README.md): low ends of 8 and 9, but 34 and 115 upward on documented data (one lake is [30, or 49 with arsenic treated](../evidence/soda_lakes/README.md));
+- [steel slag tilled on land](../inplace/README.md) (220 / 24).
 
 **This is weak verification.** Two models from one developer checked each other. They share sources and probably blind spots; for amine, waste-lime film and thin lime, their early agreement proved to be luck or offsetting errors. There was no measurement and no expert.
 
@@ -101,4 +115,4 @@ With one field only, do its row and stop. "I cannot tell from this" is a useful 
 
 - **Would not open:** US National Academies 2019 and 2022, IPCC AR6 WGIII chapter 12 ([coverage](../coverage/README.md)), Wilson 2014 on Mount Keith ([inplace](../inplace/README.md)), and the [2024 plant-cost index](../basis/README.md), which is assumed. A copy of any would help.
 - **Not done:** no [discharge-records screen](../evidence/effluents/README.md), and the microbe re-analysis awaits the owner's approval of one download. Three [conflicts between notes](../consistency.csv) stay open: churning at Mount Keith, brucite reacted there at slower deposition, and carbide lime already used.
-- **Reproduce:** `python3 -B ../verify_all.py` reruns every script. A match shows that the arithmetic repeats, not that an input is right. The [last recorded run](../summary.csv) predates most rebuilds.
+- **Reproduce:** `python3 -B ../verify_all.py` reruns every script. A match shows that the arithmetic repeats, not that an input is right. The [last recorded run](../summary.csv) may predate the final edits.

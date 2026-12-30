@@ -136,3 +136,9 @@ No single factor moved to its best brings the central case below about $50 (`sen
 **Not checked.** Teng's full text and regional table (403); Kwon's 2022 global estimate (403); CYCLOPS export data; sea-going cost inputs beyond consistency with the iron and MRV notes; the freight, dose and overhead assumptions.
 
 **Does any conclusion change?** The practical one does not: no case that can be defended passes. The absolute one does: a stacked set resting on one unread regional value now passes by 6%.
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- **Rebuilt and checked.** Phosphate: none shown at worst, $107 central and $34 best, not $100 and $25. The $34 still assumes nitrogen fixers use 90 % of the phosphate, which no trial has shown. Urea: none, $270 and $110, not $226 and $37 ([ocean rebuild](../../replication/ocean/README.md)). The $8.42 and $4.71 stacks stay paper cases, and a passed test at a carbon-to-phosphorus ratio of 333 would still leave $18-23.

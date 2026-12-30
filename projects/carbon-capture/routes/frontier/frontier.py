@@ -197,6 +197,11 @@ eff = {r[0]: num(r[1]) for r in chk("effluent")}
 lea = {(r[0], r[1]): num(r[2]) for r in chk("leachate")}
 riv = {r[0]: num(r[1]) for r in chk("riverfines")}
 rock = {r[0]: r[1] for r in chk("croprock", "checked.csv")}
+tail = {r[0]: (num(r[1]), float(r[3].split("net ")[1].split(" t/y")[0]) / 1e6) for r in chk("tailings") if r[0] in ("a_central", "a_best", "b_central", "b_best")}
+ash = {r[0]: {"central": num(r[1]), "best": num(r[2])} for r in chk("ash") if r[0].startswith("reconciled_")}
+rows_of = lambda n: {r["variant"]: r for r in csv.DictReader(open(REC / n / "ledger.csv", newline=""))}
+yard, loop = rows_of("limeyards"), rows_of("looping")
+YARD = {"documented": "check worst", "central": "check central", "best": "check best humid"}   # dry best is 25.6
 NEW = [  # id, route, group, scale label, cost by case, scale by case, source
  ("A27a", "hydroxide contactor with calcium loop", "engineered capture", "extrapolated", mach("machine", "usd_2025_per_net_t"), None, "replication/reconcile_machine/quote.csv"),
  ("A27b", "solid amine", "engineered capture", "extrapolated", mach("amine", "value_2025_usd_per_net_t_unless_noted"), None, "replication/reconcile_amine/quote.csv"),
@@ -211,22 +216,58 @@ NEW = [  # id, route, group, scale label, cost by case, scale by case, source
  ("A08", "recirculated leachate", "steel slag", "assumed", {"documented": lea["net", "worst"], "central": lea["net", "central"], "best": lea["net", "favorable, programme 0.4 Mt/y"]},
   {"documented": .1, "central": .1, "best": .4}, "replication/leachate/check.csv"),
  ("A20", "quarry fines in rivers", "rivers and limestone", "assumed", {"documented": None, "central": None, "best": riv["cost: favorable, fines already fine enough (no mill)"]}, .05, "replication/riverfines/check.csv"),
+ # tailings and ash: real places, but the gain is unmeasured (and the mine idle), so the scale is assumed and is not documented supply
+ ("A10", "nickel tailings in thinner lifts (needs an operating mine)", "brucite tailings", "assumed", {"documented": None, "central": tail["a_central"][0], "best": tail["a_best"][0]},
+  {"documented": 0.0, "central": tail["a_central"][1], "best": tail["a_best"][1]}, "replication/tailings/check.csv"),
+ ("A11", "nickel tailings tilled (needs an operating mine)", "brucite tailings", "assumed", {"documented": None, "central": tail["b_central"][0], "best": tail["b_best"][0]},
+  {"documented": 0.0, "central": tail["b_central"][1], "best": tail["b_best"][1]}, "replication/tailings/check.csv"),
+ ("A13", "Estonian oil-shale ash worked in place (gain unmeasured)", "high-lime ash", "assumed", {"documented": None, **ash["reconciled_usd_per_net_t"]},
+  {"documented": 0.0, **{k: v / 1e6 for k, v in ash["reconciled_net_t_yr"].items()}}, "replication/ash/check.csv"),
+ ("A02", "old carbide-lime yards tilled in place, humid best", "carbide lime", "assumed", {k: float(yard[v]["net_cost_usd_per_net_t"]) for k, v in YARD.items()},
+  {k: float(yard[v]["scale_mt_per_yr_at_that_cost"]) for k, v in YARD.items()}, "replication/limeyards/ledger.csv"),
+ ("A05", "ground slag in a cooling-water outfall, one outfall", "steel slag", "assumed", {"documented": None, "central": slag["cooling water, CENTRAL"], "best": slag["cooling water, FAVORABLE"]},
+  {"documented": 0.0, "central": .029, "best": .083}, "replication/reconcile_slag/quote.csv"),
+ *(("A28", n, "engineered capture", "extrapolated", {k: num(loop[f"{v}_{k}"]["net_cost_usd_per_net_t"]) for k in CASE.values()}, None, "replication/looping/ledger.csv")
+   for n, v in (("calcium hydroxide looping, gas kiln", "caoh2_oxyfuel"), ("magnesia looping, gas kiln", "mgo_oxyfuel"), ("calcium hydroxide looping, electric kiln", "caoh2_electric"))),
 ]
+# Class B, from the checked rebuilds. The burial model is for 1 Mt a year; no source supports more, so nothing is claimed above that.
+bio = {(r["variant"], r["case"]): [float(x) for x in r["reconciled_usd"].split("-")] for r in csv.DictReader(open(REC / "biomass" / "comparison.csv", newline=""))}
+sea = {r["variant"]: num(r["net_cost_usd_per_net_t"]) for r in csv.DictReader(open(REC / "ocean" / "ledger.csv", newline=""))}
+WOOD, BM, OC = "buried wood or residue", "replication/biomass/comparison.csv", "replication/ocean/ledger.csv"
+
+
+def class_b(end):
+    """end 0 takes the low end of each reconciled range, -1 the high end."""
+    g = lambda v, c: bio[v, c][end] if (v, c) in bio else None
+    o = lambda n: {"documented": None, "central": sea[f"checked: {n} central"], "best": sea[f"checked: {n} best"]}
+    return [
+        ("B02", "buried wood residue, bought", "biomass residue", "extrapolated", {"documented": g(WOOD, "documented"), "central": g(WOOD, "central"), "best": g("buried residue, bought", "best")}, 1.0, BM),
+        ("B01", "buried wood, free slash (1 Mt a year of it is hypothetical)", "biomass residue", "assumed", {"documented": None, "central": None, "best": g("buried waste wood, free at landing", "best")}, 1.0, BM),
+        ("B06", "buried straw in a dry lined cell", "biomass residue", "assumed", {"documented": None, "central": g("buried crop straw, dry lined cell", "central"), "best": None}, 1.0, BM),
+        ("B03", "field biochar (listed, not counted)", "biomass residue", "not counted", {k: g("field biochar", k) for k in CASE.values()}, 1.0, BM),
+        ("B04", "ocean iron, 100-year count (only research allowed)", "ocean nutrients", "no established", o("iron 100-year"), 0.0, OC),
+        ("B05", "ocean phosphate (only research allowed)", "ocean nutrients", "no established", o("phosphate"), 0.0, OC),
+        ("B07", "ocean urea (only research allowed)", "ocean nutrients", "no established", o("urea"), 0.0, OC),
+    ]
+
+
 # These cannot set a restated cell: partial or uncorrected costs, or a removal nobody has shown.
-PARTIAL = {"A05": "unreconciled; shares the slag haul, placing and monitoring lines corrected for the shore case", "A03": "slurry delivery never priced (challenge haul audit), no liner", "A16": "no monitoring, crushing or transport",
-           "A17": "spreading only", "A22": "no monitoring", "A28": "no monitoring; unreconciled",
+PARTIAL = {"A03": "now checked (routes/pools): 13-35 humid favorable without a liner, 124-439 central; shares thin lime's resource and sets no cell", "A16": "no monitoring, crushing or transport",
+           "A17": "spreading only", "A22": "no monitoring",
            "A26": "no independent test shows the effect; no central cost (replication/microbial)", "N05": "same; best paper case about 17, 13.8-30 (replication/microbial)"}
 rc, rb = (float(x) for x in rock["checked_undiscounted"].split("/"))
 CROP = {"documented-worst": None, "central": rc, "best-defensible": rb}   # replication/croprock: no net removal shown in the documented case
 
 
-def restated(basis, classes, assumed, crop):
-    out = []
-    for i, name, grp, lab, c, s, src in NEW:
+def restated(basis, classes, assumed, crop, end=0):
+    out, new = [], NEW + (class_b(end) if "B" in classes else [])
+    for i, name, grp, lab, c, s, src in new:
+        if lab in ("not counted", "no established"):
+            continue
         if (assumed or lab != "assumed") and c[CASE[basis]] is not None:
             out.append((c[CASE[basis]], 1000 if s is None else s if isinstance(s, float) else s[CASE[basis]], grp, i, name, src))
     for r in rows:
-        if r["counted"] != "yes" or r["durability"] not in classes or r["id"] in PARTIAL or r["id"] in ("A27", "A09", "A04", "A01", "A06", "A18", "A08", "A20"):
+        if r["counted"] != "yes" or r["durability"] not in classes or r["id"] in PARTIAL or r["id"] in {"A27", *(n[0] for n in new)}:
             continue
         if (r["scale_evidence"] == "assumed" and not assumed) or (r["id"] == "A25" and not crop):
             continue
@@ -236,38 +277,47 @@ def restated(basis, classes, assumed, crop):
     return sorted(out)
 
 
-def cell(basis, classes, assumed, crop, mt):
-    off = restated(basis, classes, assumed, crop)
+def cell(basis, classes, assumed, crop, mt, end=0):
+    off = restated(basis, classes, assumed, crop, end)
     for c, s, g, i, name, src in off:
         if available([o[:4] for o in off], c)[0] >= mt:
             return round(c, 1), name, src
     return "not shown", "", ""
 
 
+BURIAL = "burial model at 1 Mt/y with monitoring; central is 181 if branches decay as in landfill tests; no source supports class B above 1 Mt/y, so larger scales fall back on class A"
 FR = [["rule_set", "scale_mt_per_yr", "cost_basis", "usd_2025_per_net_t", "route_that_sets_it", "source", "label"]]
 for name, cs, assumed, crop, mts, label in (
     ("class A, assumed scales allowed", {"A"}, True, False, [1], "paper case, no site; documented cell is a machine model"),
     ("class A, assumed scales excluded", {"A"}, False, False, [1, 10, 100, 1000], "model, extrapolated scale; no such plant"),
     ("class A, assumed scales excluded, cropland rock let in", {"A"}, False, True, [1, 10, 100, 1000], "sensitivity, not quoted: no field trial shows the weathering needed"),
-    ("classes A and B, assumed scales allowed", {"A", "B"}, True, False, [1], "paper case or model; burial cells omit monitoring"),
-    ("classes A and B, assumed scales excluded", {"A", "B"}, False, False, [1, 10, 100, 1000], "burial cells omit monitoring (about 67 central, 51 best with it)"),
+    ("classes A and B, assumed scales allowed", {"A", "B"}, True, False, [1], "paper case or model; " + BURIAL),
+    ("classes A and B, assumed scales excluded", {"A", "B"}, False, False, [1, 10, 100, 1000], BURIAL),
 ):
     for mt in mts:
         for b in BASES:
-            FR.append([name, mt, b, *cell(b, cs, assumed, crop, mt), label])
+            lo, hi = (cell(b, cs, assumed, crop, mt, e) for e in (0, -1))
+            assert lo[1] == hi[1]                       # the same route must set both ends of a range
+            FR.append([name, mt, b, lo[0] if lo == hi else f"{lo[0]:.0f}-{hi[0]:.0f}", *lo[1:], label])
+# Tailings and ash no longer count as documented supply; what is left are contracts at prices far above 20.
 for b in BASES:
-    off = [o for o in offers(b, {"A", "B"}, "documented scales only")]
+    off = [o for o in offers(b, {"A", "B"}, "documented scales only") if o[3] not in ("A10", "A11", "A13")]
     FR.append(["documented supply only", 1, b, "none", "", "", "named sites and contracts"])
-    FR.append(["documented supply only, Mt/y at or below $20", "", b, round(available(off, 20)[0], 3), available(off, 20)[1], "routes.csv", "answer is Mt/y, not dollars"])
-by = {r["id"]: r for r in rows}
-for i in available(offers("best-defensible", {"A", "B"}, "documented scales only"), 20)[1].split():
-    for b in BASES:
-        v = cost(by[i], b)
-        FR.append(["documented site, not rebuilt: " + by[i]["route"], scale(by[i], b), b, v if v is not None else by[i][COL[b]], by[i]["route"], "routes.csv " + i, by[i]["missing_or_caveat"]])
+    FR.append(["documented supply only, Mt/y at or below $20", "", b, round(available(off, 20)[0], 3), available(off, 20)[1], "routes.csv; replication/tailings; replication/ash", "answer is Mt/y, not dollars; was 0.092 on best values (tailings and ash) before their rebuilds"])
+for k in ("A18", "A10", "A11", "A13"):
+    _, name, _, _, cst, sc, src = next(n for n in NEW if n[0] == k)
+    why = "tonnage inferred from an old permit, possibly far less" if k == "A18" else "real place, but hypothetical: gain unmeasured" + ("" if k == "A13" else ", mine idle")
+    for b in BASES[1:]:
+        FR.append(["lowest figures at a real site, not supply", round(sc[CASE[b]], 3), b, round(cst[CASE[b]], 1), name, src, why])
 for i, name, grp, lab, cst, sc, src in NEW:
     for b in BASES:
         v = cst[CASE[b]]
         FR.append(["rebuilt row: " + name, "" if sc is None else sc if isinstance(sc, float) else round(sc[CASE[b]], 3), b, "no removal shown, or no figure given" if v is None else round(v, 1), name, src, lab + " scale"])
+for (i, name, grp, lab, lo, sc, src), (*_, hi, _, _) in zip(class_b(0), class_b(-1)):
+    for b in BASES:
+        l, h = lo[CASE[b]], hi[CASE[b]]
+        v = "no removal shown, or no figure given" if l is None else round(l, 1) if l == h else f"{l:.0f}-{h:.0f}"
+        FR.append(["rebuilt class B row: " + name, sc or "", b, v, name, src, lab + (" scale" if "count" not in lab else "")])
 for k, why in PARTIAL.items():
     FR.append(["left out: partial, uncorrected or unshown", "", "", "", next(r["route"] for r in rows if r["id"] == k), "routes.csv " + k, why])
 with open(HERE / "frontier_reconciled.csv", "w", newline="") as f:

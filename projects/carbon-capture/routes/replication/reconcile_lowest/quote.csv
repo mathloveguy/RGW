@@ -18,3 +18,40 @@ humidity-swing resin,best: slag placement free,,,,41,,
 "hydroxide film, waste lime",best: lime and cake hauled at 1.31 $/t,,,,83,,
 humidity-swing resin,"best: water price at which it equals the film, $/m3",,,,2.6,,
 humidity-swing resin,"best: burial and monitoring free, water at 4.78 $/m3",,,,,81,
+"hydroxide film, waste lime","stack: levers note, before reconciliation",,,,7.3,,1.5
+"hydroxide film, waste lime","stack: reconciled best, monitoring for one 0.15 Mt/yr site at a published fee",,,,81.7,,16.3
+"hydroxide film, waste lime",stack: only the registry levy (published price),,,,77.7,,15.5
+"hydroxide film, waste lime","stack: registry levy and low contactor (published prices of parts, never built)",,,,53.8,,10.8
+"hydroxide film, waste lime",stack: one lever: lagoon,,,,55.7,,11.1
+"hydroxide film, waste lime",stack: one lever: contactor,,,,57.8,,11.6
+"hydroxide film, waste lime",stack: one lever: water,,,,79.2,,15.8
+"hydroxide film, waste lime",stack: one lever: staff,,,,77.2,,15.4
+"hydroxide film, waste lime",stack: one lever: levy,,,,77.7,,15.5
+"hydroxide film, waste lime",stack: one lever: additional,,,,77.6,,15.5
+"hydroxide film, waste lime",stack: ALL levers on reconciled lines,,,,19.6,,3.9
+"hydroxide film, waste lime","stack: ALL levers, lagoon lined",,,,32.2,,6.4
+"hydroxide film, waste lime","stack: ALL levers, natural-carbonation debit kept",,,,20.6,,4.1
+"hydroxide film, waste lime","stack: ALL levers, lagoon lined, natural-carbonation debit kept",,,,33.9,,6.8
+"hydroxide film, waste lime","stack: ALL levers, published registry fee",,,,23.4,,4.7
+"hydroxide film, waste lime","stack: ALL levers, lime not moved at all",,,,17.8,,3.6
+"hydroxide film, waste lime","stack: ALL levers, monitoring free",,,,16.5,,3.3
+"hydroxide film, waste lime","stack: ALL levers, added plant and its tax, interest and owner's costs left out",,,,11.5,,2.3
+"hydroxide film, waste lime","stack: ALL levers, added plant and monitoring both left out",,,,8.4,,1.7
+"hydroxide film, waste lime",stack: part of ALL levers due to the added plant alone,,,,8.1,,1.6
+"hydroxide film, waste lime","stack: line of ALL levers, per net t: soda",,,,2.4,,0.5
+"hydroxide film, waste lime","stack: line of ALL levers, per net t: lime moved once",,,,1.8,,0.4
+"hydroxide film, waste lime","stack: line of ALL levers, per net t: lined pad",,,,0.0,,0.0
+"hydroxide film, waste lime","stack: line of ALL levers, per net t: contactor",,,,1.5,,0.3
+"hydroxide film, waste lime","stack: line of ALL levers, per net t: causticizer",,,,0.0,,0.0
+"hydroxide film, waste lime","stack: line of ALL levers, per net t: buildings, transformer, other equipment",,,,5.8,,1.2
+"hydroxide film, waste lime","stack: line of ALL levers, per net t: land",,,,0.2,,0.0
+"hydroxide film, waste lime","stack: line of ALL levers, per net t: power and pumping",,,,0.6,,0.1
+"hydroxide film, waste lime","stack: line of ALL levers, per net t: water",,,,0.0,,0.0
+"hydroxide film, waste lime","stack: line of ALL levers, per net t: crew",,,,0.7,,0.1
+"hydroxide film, waste lime","stack: line of ALL levers, per net t: upkeep",,,,0.5,,0.1
+"hydroxide film, waste lime","stack: line of ALL levers, per net t: tax and insurance",,,,0.5,,0.1
+"hydroxide film, waste lime","stack: line of ALL levers, per net t: construction interest",,,,0.6,,0.1
+"hydroxide film, waste lime","stack: line of ALL levers, per net t: owner's costs",,,,1.8,,0.4
+"hydroxide film, waste lime","stack: line of ALL levers, per net t: decommissioning",,,,0.1,,0.0
+"hydroxide film, waste lime","stack: line of ALL levers, per net t: placement of spent solids",,,,0.0,,0.0
+"hydroxide film, waste lime","stack: line of ALL levers, per net t: monitoring and registry",,,,3.1,,0.6

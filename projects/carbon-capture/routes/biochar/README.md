@@ -104,3 +104,9 @@ All six original CSVs reproduced exactly. Corrections, old to new:
 - **Confirmed in the sources:** 2016 yields and emissions, the 75 % rule, the 30 kg default, fees, decay-model values, seller's tonnes, piece rates.
 - **"Documented-worst" is only partly documented:** its $10 wage and overheads are assumed.
 - **Not opened:** full texts of the 2023 kiln and US trial papers, the persistence-model test, two US machine-cost studies, the national laboratory report behind the 10 % soot share.
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- **Rebuilt blind.** Central is $112 and best $22, against $100 and $23 here, which hold before soot ([biomass rebuild](../replication/biomass/README.md)). With soot or methane at published high factors the best is $26-39 and the central up to $269. The $6.0 stack stays a paper case. The buried residue this note compares with is no longer $55 and $39 but $72-91 central and $47 best.

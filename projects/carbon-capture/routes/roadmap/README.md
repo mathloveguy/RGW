@@ -27,7 +27,9 @@ Lower rows also meet higher targets. **Rock** is the field route with real scale
 - **Ground slag in a cooling-water outfall** [168 / 39](../replication/reconcile_slag/README.md) at 0.03-0.08 Mt/y each (about 210 in Korea); replaces 86 / 32.
 - **Mine tailings:** thinner lifts 350 / 33, tilling 420 / 44, enzyme or microbes none / 33 (paper only). **Old lime yards** tilled: 236 / 21.5 humid, 25.6 dry.
 - Magnesia looping (681 / 222) misses $200; the published 54-70 leaves out storage and owner's costs.
-- Class B (burial, biochar) and ocean nutrients are being rebuilt.
+- **[Estonian ash](../replication/ash/README.md)** worked in place: 370 / 36, at most 30,000 t/y, hypothetical. With tailings also removed, documented supply at $20 or less is zero.
+- **Waste-lime film with every untested lever at once:** [$19.6](../replication/reconcile_lowest/README.md#the-all-levers-stack-on-reconciled-lines), $32 with the lined pad, $53.8 with supported levers only. The $7.3 cited below is withdrawn.
+- **Not class A.** [Buried wood](../replication/biomass/README.md) 72-91 (about 180 if branches decay as in landfill tests) / 25-32 with free slash, 47 bought; field biochar 112 / 22 (26-39 with soot or methane). [Ocean iron](../replication/ocean/README.md) counted over 100 years 161 / 16, mostly class C (over 1,000 years none / 25, not shown to be class A); phosphate 107 / 34. Ocean figures below $5 are paper cases.
 
 **The chances are judgments.** Event: a plant or field programme storing 1 Mt/y (net, class A) runs before 2040 at an audited, unsubsidized cost, in 2025 dollars, at or below the target. I take 0.5 for one existing at any cost, times a [factor per target](targets_reconciled.csv).
 
@@ -45,13 +47,13 @@ None is recommended. "$100 for a machine, then $50" is dropped.
 
 | Option | First step and cost [A] | What to know |
 |---|---|---|
-| **A. Keep $5** | wastewater records screen (E1), $5k, 2 months; then L1, $9k. Look for about 400,000 t/y of sulfuric acid at one works (281,000 t/y of CO2) † | the only rebuilt route with a figure below $5, on paper; I expect no site †. Spending nothing is sound |
+| **A. Keep $5** | wastewater records screen (E1), $5k, 2 months; then L1, $9k. Look for about 400,000 t/y of sulfuric acid at one works (281,000 t/y of CO2) † | the only class A route whose checked best case falls below $5, and only at a hypothetical site; I expect none †. Spending nothing is sound |
 | **B1. $200, machine** | engineer prices the loop: $20k, 1.5 months. Pass: $200 or less. Stop: above $250 | a pass is unlikely; the central $260 on rebuilt lines is already past the stop |
 | **B2. $100, thin lime** | L1 in humid climates: $9k, 1.5 months. Pass: 1.8 Mt/y of idle wet lime near 5,000 ha (serves 0.2 Mt/y). Stop: none above 0.4 Mt/y and 500 ha | range 35-200; uptake unmeasured. Most lime located: 0.56 Mt/y, in a dry region. Next: 24-plot trial, $150-300k |
 | **B3. $200, cropland rock †** | desk quotes for 5-8 Mt/y in one haul area, and full trial data: about $15k, 2 months. Pass: $21 or less per tonne of rock, spread. Stop: above $40 [D] | weakest evidence, listed for scale. A pass is unlikely ($24 best, $48 central); only trials of several years can prove weathering (best so far 16%) |
 | **C. Stop air capture** | a closing note | unchanged |
 
-The latest rebuilds change no option or cost. † The amine would follow B1 only through ageing test R2 ($200k, 15 months): at most 4.8 kg/t at $15/kg [D]. The $100 marks for R1 and R2 below are superseded. Figures: [targets](targets_reconciled.csv), [stacks](stacks_reconciled.csv).
+The latest rebuilds, these included, change no target row, option, cost or chance guess; the $19.6 stack would join the $20 row only with every untested lever and no lined pad. † The amine would follow B1 only through ageing test R2 ($200k, 15 months): at most 4.8 kg/t at $15/kg [D]. The $100 marks for R1 and R2 below are superseded. Figures: [targets](targets_reconciled.csv), [stacks](stacks_reconciled.csv).
 
 ### Independent check of the update (31 Dec 2026, second AI session)
 
@@ -65,7 +67,7 @@ An AI check, not expert review. Stack, ancillary and capture-only figures match 
 
 **Author's reply:** all corrections accepted. The script's text for `targets_reconciled.csv` now matches, with the checker's chances in their own column; `stacks_reconciled.csv` already held both capture-only readings and needed no change.
 
-**After this check †:** the last four rebuilds were added: rock in the $150 row, the "not counted" list, the screen's mark in A, and option B3. Other text was shortened without changing its figures. A later edit added oxide looping to the $200 row, replaced the cooling-water figures, and listed tailings and old lime yards. The checker's chances predate all of this.
+**After this check †:** the last four rebuilds were added: rock in the $150 row, the "not counted" list, the screen's mark in A, and option B3. Other text was shortened without changing its figures. A later edit added oxide looping to the $200 row, replaced the cooling-water figures, and listed tailings and old lime yards; the last added ash, the all-levers stack, class B and ocean results. The checker's chances predate all of this.
 
 ## Findings (first pass; targets table and chances superseded)
 
@@ -239,6 +241,7 @@ An AI check by a different model, not expert review.
 
 Cross-note audit. The files above are unchanged.
 
+- **Waste-lime stack with every lever.** The $7.3 quoted from the levers note, at $20 and in the list of corrections, is withdrawn. It is $19.6 with an untested, unlined lagoon and $32 with the lined pad, and $53.8 with only the levers that have any published support ([all-levers rerun](../replication/reconcile_lowest/README.md#the-all-levers-stack-on-reconciled-lines)). None is measured, so waste lime does not reach $20 on supported levers.
 - **Magnesia looping.** The $54-70 leaves out compression, storage, monitoring and owner's costs. Rebuilt all-in it is $681 central and $222 best, and with calcium $421 and $186 ([looping rebuild](../replication/looping/README.md)). It does not reach the $100 row.
 - **Tailings.** Any figure here for Mount Keith or thinner lifts should be read as about $350 central and $33 best, with no documented supply at $20 or less ([tailings rebuild](../replication/tailings/README.md)).
 - **Cropland rock and the older test table.** The "73-450 without monitoring" is replaced by $417 central and $127 best, with no net removal shown on documented results ([cropland-rock rebuild](../replication/croprock/README.md)). For tests E1, H1 and W1, use the [effluent rebuild](../replication/effluent/README.md), the [leachate rebuild](../replication/leachate/README.md) and the [river-fines rebuild](../replication/riverfines/README.md). In particular, 24 kt/y is far below the 281,000 t a year that one wastewater site needs for $5. The update at the top already carries these.

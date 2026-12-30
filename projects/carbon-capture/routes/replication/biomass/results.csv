@@ -1,0 +1,52 @@
+variant,scale,case,usd_per_net_t,net_factor,feedstock,labour,haul,burial,kiln_transport,overhead,monitoring_registry
+wood_vault,small_10kt,documented,354.6,0.448,82.0,,29.7,147.8,,64.9,30.1
+field_biochar,small_10kt,documented,492.1,0.255,96.5,219.8,,,47.7,91.0,37.0
+wood_vault,small_10kt,central,141.0,0.684,35.1,,13.1,54.4,,15.4,23.1
+field_biochar,small_10kt,central,133.0,0.466,28.2,54.7,,,7.6,13.6,29.0
+wood_vault,small_10kt,best,48.1,0.89,7.4,,4.3,16.6,,2.8,17.1
+field_biochar,small_10kt,best,34.7,0.747,0.0,12.5,,,0.8,1.3,20.0
+wood_vault,programme_1Mt,documented,253.7,0.448,82.0,,29.7,83.8,,48.9,9.2
+field_biochar,programme_1Mt,documented,470.2,0.255,96.5,219.8,,,47.7,91.0,15.1
+wood_vault,programme_1Mt,central,91.2,0.684,35.1,,13.1,26.6,,11.2,5.2
+field_biochar,programme_1Mt,central,114.1,0.466,28.2,54.7,,,7.6,13.6,10.1
+wood_vault,programme_1Mt,best,24.7,0.89,7.4,,4.3,8.3,,2.0,2.7
+field_biochar,programme_1Mt,best,20.3,0.747,0.0,12.5,,,0.8,1.3,5.6
+straw_dry_cell,programme_1Mt,central,157.6,0.854,,,,,,,
+sensitivity: wood_vault central,programme_1Mt,,91.2,,,,,,,,
+"sensitivity: wood_vault central, registry default decay 8.8 %, no methane oxidation",programme_1Mt,,157.3,,,,,,,,
+"sensitivity: wood_vault central, decay 1.4 %",programme_1Mt,,76.4,,,,,,,,
+"sensitivity: wood_vault central, residue and collection free",programme_1Mt,,50.8,,,,,,,,
+"sensitivity: wood_vault central, double haul",programme_1Mt,,106.2,,,,,,,,
+"sensitivity: wood_vault central, double digging cost",programme_1Mt,,113.7,,,,,,,,
+"sensitivity: wood_vault PAPER: best case, no collection, haul or digging",programme_1Mt,,5.5,,,,,,,,
+sensitivity: field_biochar central,programme_1Mt,,114.1,,,,,,,,
+"sensitivity: field_biochar central, free residue",programme_1Mt,,81.7,,,,,,,,
+"sensitivity: field_biochar central, methane 30 kg/t",programme_1Mt,,159.7,,,,,,,,
+"sensitivity: field_biochar central, methane 5 kg/t",programme_1Mt,,96.6,,,,,,,,
+"sensitivity: field_biochar central, wage 6.5",programme_1Mt,,140.1,,,,,,,,
+"sensitivity: field_biochar PAPER: best, 0.75 kiln days, wage 3",programme_1Mt,,17.3,,,,,,,,
+"check: wood central, decay 13.9 % (lab-landfill branches, Wang and Barlaz 2016)",small_10kt,,264.8,0.334,,,,,,,
+"check: wood central, registry defaults 8.8 %, no oxidation",small_10kt,,231.7,0.387,,,,,,,
+"check: wood free slash, loose (250 kg/m3, decay 5 %)",small_10kt,,61.9,0.744,,,,,,,
+"check: straw dry lined cell, central",small_10kt,,215.1,0.854,,,,,,,
+"check: biochar best, study wage, methane 5 kg/t, soot 0.033 t/t",small_10kt,,36.8,0.735,,,,,,,
+"check: biochar best, study wage, methane 30 kg/t, soot 0.033 t/t",small_10kt,,44.7,0.499,,,,,,,
+"check: biochar central, study wage, methane 15 kg/t, soot 0.033 t/t",small_10kt,,133.7,0.454,,,,,,,
+"check: biochar central, study wage, methane 30 kg/t, soot 0.033 t/t",small_10kt,,181.2,0.312,,,,,,,
+"check: biochar best, study wage, methane 5 kg/t, soot 0.4 t/t",small_10kt,,40.3,0.607,,,,,,,
+"check: biochar best, study wage, methane 30 kg/t, soot 0.4 t/t",small_10kt,,53.3,0.37,,,,,,,
+"check: biochar central, study wage, methane 15 kg/t, soot 0.4 t/t",small_10kt,,175.0,0.325,,,,,,,
+"check: biochar central, study wage, methane 30 kg/t, soot 0.4 t/t",small_10kt,,287.8,0.184,,,,,,,
+"check: wood central, decay 13.9 % (lab-landfill branches, Wang and Barlaz 2016)",programme_1Mt,,181.4,0.334,,,,,,,
+"check: wood central, registry defaults 8.8 %, no oxidation",programme_1Mt,,157.3,0.387,,,,,,,
+"check: wood free slash, loose (250 kg/m3, decay 5 %)",programme_1Mt,,32.4,0.744,,,,,,,
+"check: straw dry lined cell, central",programme_1Mt,,157.6,0.854,,,,,,,
+"check: biochar best, study wage, methane 5 kg/t, soot 0.033 t/t",programme_1Mt,,22.4,0.735,,,,,,,
+"check: biochar best, study wage, methane 30 kg/t, soot 0.033 t/t",programme_1Mt,,30.3,0.499,,,,,,,
+"check: biochar central, study wage, methane 15 kg/t, soot 0.033 t/t",programme_1Mt,,114.8,0.454,,,,,,,
+"check: biochar central, study wage, methane 30 kg/t, soot 0.033 t/t",programme_1Mt,,162.3,0.312,,,,,,,
+"check: biochar best, study wage, methane 5 kg/t, soot 0.4 t/t",programme_1Mt,,25.9,0.607,,,,,,,
+"check: biochar best, study wage, methane 30 kg/t, soot 0.4 t/t",programme_1Mt,,38.9,0.37,,,,,,,
+"check: biochar central, study wage, methane 15 kg/t, soot 0.4 t/t",programme_1Mt,,156.1,0.325,,,,,,,
+"check: biochar central, study wage, methane 30 kg/t, soot 0.4 t/t",programme_1Mt,,268.9,0.184,,,,,,,
+"check: net factor, hardwood branches 28.5 % decay, 36 % oxidised, before other deductions",programme_1Mt,,no net removal,-0.18,,,,,,,

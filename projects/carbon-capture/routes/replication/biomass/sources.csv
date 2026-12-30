@@ -1,0 +1,29 @@
+key,url,what_was_read,date_opened,status
+yab,https://escholarship.org/content/qt4x88r4hc/qt4x88r4hc.pdf,Yablonovitch & Deckman 2023: $60/t from tipping fees and farm revenue; 1.83 t CO2 per dry t; salt under $3/t; main text only,2026-12-31,opened
+zeng24,https://par.nsf.gov/servlets/purl/10545037,"Commentary on Zeng 2024: 3775-year log, up to 5% carbon loss; $100-200/t now",2026-12-31,opened
+zeng22,https://pmc.ncbi.nlm.nih.gov/articles/PMC8974091/,Zeng & Hausmann 2022: browser check; $10-50 and Table 3 seen only in search extracts,2026-12-31,could_not_open
+purotsb,https://docs.google.com/document/d/1FQvNgp9jH2LHYsqPpj8otCU25FIfSXYtrfl0r2FPYdk/export?format=pdf,"Puro burial method 2023: 8.8% loss default, half methane, oxidation 36% mean, 100-year liability; selected sections",2026-12-31,opened
+puro_fees,https://puro.earth/fees,"fee tiers, 12% burial premium, retirement fee",2026-12-31,opened
+isometric,https://registry.isometric.com/module/subsurface-biomass-storage,"liner, 12% water, 50-year monitoring; read AFTER the freeze",2026-12-31,opened
+inl,https://inldigitallibrary.inl.gov/sites/sti/sti/6308219.pdf,"INL/EXT-14-33227: Table 8 stover costs (2011$), pulpwood truck 14.84, bale density, logistics GHG",2026-12-31,opened
+usfs_snip,https://research.fs.usda.gov/treesearch/42808,"slash roadside to chip van $23.62 and woods to van $32.98 per dry ton (2009); page not opened; checker's search extract puts $23.62 under record 42808 (URL corrected from 42810)",2026-12-31,search_snippet_only
+sddot,https://dot.sd.gov/media/qqhgg24h/2024-bid-item-price-report.pdf,2024 excavation $8.74 and $3.61 per cubic yard,2026-12-31,opened
+iowa,https://programs.iowadnr.gov/solidwaste/OpenText/DownloadDocument/116317,"2026 landfill cap estimate $135,962 per acre; clay $4 per cubic yard",2026-12-31,opened
+barlaz,https://archive.epa.gov/epawaste/conserve/tools/warm/pdfs/Barlaz_Biodegradative_analyis_in_laboratory_scale_landfills.pdf,"Table 1 methane yields: grass 144.4, branches 62.6 mL/g",2026-12-31,opened
+ximenes,https://rune.une.edu.au/entities/publication/193af370-39a8-463b-9583-2cdac01f8be3,"Sydney landfill wood: no significant mass loss at 19 and 29 y, 17-18% carbon loss at 46 y; abstract opened by checker",2026-12-31,opened
+nswdpi,https://www.dpi.nsw.gov.au/forestry/science/forest-carbon/landfill-research/research-on-carbon-release-from-decomposition-of-wood-and-paper-products,"1.4% loss factor; HTTP 403, snippet only",2026-12-31,could_not_open
+iastate,https://crops.extension.iastate.edu/encyclopedia/carbon-and-nitrogen-cycling-corn-biomass-harvest,"residue carbon left in soil: 33% at 1 y, 15% at 8 y",2026-12-31,opened
+unl,https://cropwatch.unl.edu/2017/corn-stover-removal-nutrient-value-stover-and-impacts-soil-properties,nutrients per dry ton of residue,2026-12-31,opened
+plos,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0154617,"Cornelissen 2016: yield, carbon, methane, kiln cost, one worker three hours",2026-12-31,opened
+woolf,https://lehmannlab.cals.cornell.edu/files/2021/11/EST-55-14795-14805-2021-Woolf.pdf,Table 3 persistence at 100 and 1000 years,2026-12-31,opened
+csink,https://www.european-biochar.org/media/doc/2/artisan-c-sink-guidelines_v1_0.pdf,"2022 guideline: 30 kg methane per t, 74% at 100 years, 3% margin",2026-12-31,opened
+giz,https://giz.de/en/downloads/giz2024-en-Potential_of_Biochar.pdf,"Kenya: 180 kg/day, 20,773 units, 51,934 staff, $200 per kiln",2026-12-31,opened
+wage,https://www.ceicdata.com/en/india/average-daily-wage-rate-rural-agricultural-by-state-general-agricultural-including-watering-and-irrigation,HTTP 403; Rs 300-600 a day seen in search extracts,2026-12-31,could_not_open
+canary,https://www.canarymedia.com/articles/carbon-capture/burying-plant-waste-removes-co2-from-the-air.-but-can-it-scale,Graphyte sells at $100/t (company claim); about 350 million dry tons of unused US residue,2026-12-31,opened
+spglobal,https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/071125-asias-carbon-credit-developers-mull-industrial-biochar-price-cuts-to-boost-demand,"artisanal biochar credits $100-120 in 2025; HTTP 403, snippet only",2026-12-31,could_not_open
+teri,https://www.teriin.org/sites/default/files/2020-01/crop-residue-management.pdf,"India surplus residue 178 Mt/y, 87 Mt burned",2026-12-31,search_snippet_only
+wang2016,https://pubmed.ncbi.nlm.nih.gov/27016683/,"Checker: abstract only (NCBI efetch). Branches in optimised lab landfills: carbon conversion 0-9.5% softwood, 17.1-28.5% hardwood, mean 13.9%",2026-12-31,opened
+wang2013,https://pubmed.ncbi.nlm.nih.gov/23942265/,"Checker: abstract only. Buried wood 1.5-2.5 y: cellulose+hemicellulose loss 0-10% in most wood samples, up to 38% hardwood OSB",2026-12-31,opened
+isom_biochar,https://registry.isometric.com/module/biochar-production-distributed-small-scale/1.1,"Checker: page read through a fetch summary. Flame-curtain kilns ineligible; black carbon default 0.0328 and methane default 0.672 t CO2e per t biochar",2026-12-31,opened
+burial_price,https://carbon-pulse.com/456532/,"Checker: headline only, a US company burial CDR sale at $158/tCO2e",2026-12-31,search_snippet_only
+senken,https://www.senken.io/carbon-removal/biomass-storage,"Checker: indicative biomass-storage credits EUR 120-170 per t",2026-12-31,search_snippet_only
