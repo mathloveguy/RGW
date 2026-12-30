@@ -1,6 +1,6 @@
 # Index of notes and full route table
 
-This page lists all 70 notes behind the [summary](README.md) and every route it costs; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
+This page lists all 72 notes behind the [summary](README.md) and every route it costs; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
 
 ## Index
 
@@ -14,6 +14,7 @@ This page lists all 70 notes behind the [summary](README.md) and every route it 
 | [catalytic](catalytic/README.md) | Near-weightless inputs? | No validated removal at $5 | S/O |
 | [challenge](challenge/README.md) | Cross-family ideas? | Twelve attempts, no pass; slag and pool figures superseded | O/S |
 | [claims](claims/README.md) | Published claims? | No measured all-in cost at $5 | S/O |
+| [conditions](conditions/README.md) | What would have to be true for $5? | In 18 of 25 rows, costs that better uptake would not remove already exceed $5 | S/O |
 | [coverage](coverage/README.md) | Families missed? | One left open, since examined | S/O |
 | [cycle](cycle/README.md) | Is free energy enough? | No; hardware costs too much | O/S |
 | [enrich/sorbent](enrich/sorbent/README.md) | Humidity-swing resin cost? | About $39 per gross tonne, central | S/O |
@@ -49,6 +50,7 @@ This page lists all 70 notes behind the [summary](README.md) and every route it 
 | [redteam](redteam/README.md) | A last attempt to reach $5? | Three new routes, none passes; nearest is not removal | S/O |
 | [redteam2/industrial](redteam2/industrial/README.md) | Free rides on existing industry? | Twelve screened, three priced; none at $20 at a documented site | O/S |
 | [redteam2/natural](redteam2/natural/README.md) | Natural systems that do the work? | Mangroves $1,150 central, $49 best; iroko trees at least $19,000 | S/O |
+| [redteam3/engineered](redteam3/engineered/README.md) | Borrowed water or air movers? | Three priced; best $185, none at $100 | O/S |
 | [replication/lime](replication/lime/README.md) | Thin lime, rebuilt blind? | Superseded by `reconcile_lime` | S |
 | [replication/machine](replication/machine/README.md) | Machines, rebuilt blind? | Superseded by the reconciliations | S |
 | [replication/ancillary](replication/ancillary/README.md) | After-capture costs, rebuilt blind? | Compress and inject $17-33; in place $2-6 | O/S |
@@ -87,6 +89,8 @@ This page lists all 70 notes behind the [summary](README.md) and every route it 
 |---|---:|---:|---:|---|---|---|---|
 | Machine: hydroxide, kiln, geologic storage | 390 | 249 | 184; 202 with fans | 1,000 modeled, not shown buildable | A | kiln and contactor | [reconciled](replication/reconcile_machine/README.md) |
 | Machine: solid amine, geologic storage | 1,020 | 371 | 165; 213 with gas heat | same | A | sorbent | [reconciled](replication/reconcile_amine/README.md) |
+| Machine: retired cooling tower as contactor for hydroxide and kiln | 471 | 288 | 220 | 0.115 central, 0.33 best per site | A | kiln, energy; the tower saves 9-12% | [checked](redteam3/engineered/README.md) |
+| Machine: CO2 stripped from seawater a desalination plant already pumps, then buried | none citable | 994 | 544 | 0.028 central, 0.097 best per site | A | stripping plant, power | [checked](redteam3/engineered/README.md) |
 | Machine: lime spread thinly, re-fired in a gas kiln | 1,018 | 421 | 186 | 1, modeled | A | kiln capital, ground | [rebuilt](replication/looping/README.md) |
 | Machine: same, electric kiln | no net removal | 740 | 197 | 1, modeled | A | kiln, power | [rebuilt](replication/looping/README.md) |
 | Machine: magnesia spread thinly, gas kiln | 8,840, in effect fails | 681 | 222 | 1, modeled | A | slow uptake, ground | [rebuilt](replication/looping/README.md) |
@@ -104,6 +108,7 @@ This page lists all 70 notes behind the [summary](README.md) and every route it 
 | Crushed concrete held longer in lower stock | 31,000 | 3,900 | 59, a modeled ceiling | 0.0003 central, 0.02 best | A | financing the stock, land | [checked](redteam2/industrial/README.md) |
 | Alkalinity to sea: slag in cooling water | none for an outfall | about 168 (191), range 122-332; about 210 in Korea | about 39 (44), range 33-83 | 0.03-0.08 per outfall, calculated | A | small scale, grinding, share dissolved | [reconciled](replication/reconcile_slag/README.md#the-cooling-water-variant) |
 | Alkalinity to sea: slag on a tidal shore | no net removal | about 130 (165) | about 33 (41) | 1, assumed; about 560 km of new shore a year at best | A | share of slag that reacts, handling | [reconciled](replication/reconcile_slag/README.md) |
+| Alkalinity to sea: electrochemical base from desalination brine | 2,150 | 576; 908 at documented membrane price and life | 185; 396 on the same basis | 0.05 central, 0.2 best per site, if the sea can dilute it | A | power, membranes, acid | [checked](redteam3/engineered/README.md) |
 | Natural soda brine to the sea | 389 | none given | 30 ([49 if arsenic is treated](evidence/soda_lakes/README.md)) | 0.065 sustainable at the best large lake | A | distance to sea, arsenic | [hybrids](hybrids/README.md), [soda lakes](evidence/soda_lakes/README.md) |
 | Alkaline effluent no longer neutralized with acid, 20,000 / 100,000 / 500,000 t/y | 290 / 189 / 163 | 68 / 19 / 6.4 | 31 / 10 / 3.6 | 0.015-0.024 at the one works found, at $27-87 | A | size of one site, discharge consent | [rebuilt](replication/effluent/README.md) |
 | Recirculated leachate | no net removal | about 232 (range 140-340) | 13-17 | 0.1-0.4 | A | alkalinity of the water, spreading | [rebuilt](replication/leachate/README.md) |

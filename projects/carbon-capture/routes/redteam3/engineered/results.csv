@@ -1,0 +1,115 @@
+route,case,item,value,unit,tag
+electro-base,all,deep well,1.053,$/m3,"D on S,A"
+electro-base,documented,electricity,335.7,$/t taken up,D
+electro-base,documented,capital charge,155.4,$/t taken up,D
+electro-base,documented,"upkeep, tax, insurance",124.3,$/t taken up,D
+electro-base,documented,membrane replacement,236.1,$/t taken up,D
+electro-base,documented,brine softening and concentration,60,$/t taken up,D
+electro-base,documented,staff and fixed overhead,100,$/t taken up,D
+electro-base,documented,acid disposal,141.1,$/t taken up,D
+electro-base,documented,"monitoring, registry, permit",31,$/t taken up,D
+electro-base,documented,base needed,1.515,t NaOH/t,D
+electro-base,documented,electricity use,3.357,MWh/t,D
+electro-base,documented,plant cost,2072,$ per t/y,D
+electro-base,documented,gross,1184,$/t,D
+electro-base,documented,net factor,0.5502,t/t,D
+electro-base,documented,NET COST,2151,$/net t,D
+electro-base,documented,net factor on 0.37 t/MWh grid power,-0.3562,t/t,D
+electro-base,central,electricity,114.2,$/t taken up,D
+electro-base,central,capital charge,42.23,$/t taken up,D
+electro-base,central,"upkeep, tax, insurance",33.78,$/t taken up,D
+electro-base,central,membrane replacement,64.16,$/t taken up,D
+electro-base,central,brine softening and concentration,25,$/t taken up,D
+electro-base,central,staff and fixed overhead,40,$/t taken up,D
+electro-base,central,acid disposal,62.73,$/t taken up,D
+electro-base,central,"monitoring, registry, permit",20,$/t taken up,D
+electro-base,central,base needed,1.212,t NaOH/t,D
+electro-base,central,electricity use,2.284,MWh/t,D
+electro-base,central,plant cost,563,$ per t/y,D
+electro-base,central,gross,402.1,$/t,D
+electro-base,central,net factor,0.6978,t/t,D
+electro-base,central,NET COST,576.3,$/net t,D
+electro-base,central,net factor on 0.37 t/MWh grid power,0.08101,t/t,D
+electro-base,best,electricity,51.33,$/t taken up,D
+electro-base,best,capital charge,31.13,$/t taken up,D
+electro-base,best,"upkeep, tax, insurance",20.75,$/t taken up,D
+electro-base,best,membrane replacement,32.08,$/t taken up,D
+electro-base,best,brine softening and concentration,6,$/t taken up,D
+electro-base,best,staff and fixed overhead,7.5,$/t taken up,D
+electro-base,best,acid disposal,14.96,$/t taken up,D
+electro-base,best,"monitoring, registry, permit",8.33,$/t taken up,D
+electro-base,best,base needed,1.136,t NaOH/t,D
+electro-base,best,electricity use,1.711,MWh/t,D
+electro-base,best,plant cost,415,$ per t/y,D
+electro-base,best,gross,172.1,$/t,D
+electro-base,best,net factor,0.9287,t/t,D
+electro-base,best,NET COST,185.3,$/net t,D
+electro-base,best,net factor on 0.37 t/MWh grid power,0.3469,t/t,D
+electro-base,corner,electricity,41.11,$/t taken up,D
+electro-base,corner,capital charge,15.56,$/t taken up,D
+electro-base,corner,"upkeep, tax, insurance",10.38,$/t taken up,D
+electro-base,corner,membrane replacement,16.04,$/t taken up,D
+electro-base,corner,brine softening and concentration,6,$/t taken up,D
+electro-base,corner,staff and fixed overhead,7.5,$/t taken up,D
+electro-base,corner,acid disposal,14.96,$/t taken up,D
+electro-base,corner,"monitoring, registry, permit",8.33,$/t taken up,D
+electro-base,corner,base needed,1.136,t NaOH/t,D
+electro-base,corner,electricity use,1.37,MWh/t,D
+electro-base,corner,plant cost,207.5,$ per t/y,D
+electro-base,corner,gross,119.9,$/t,D
+electro-base,corner,net factor,0.9389,t/t,D
+electro-base,corner,NET COST,127.7,$/net t,D
+electro-base,corner,net factor on 0.37 t/MWh grid power,0.473,t/t,D
+electro-base,floor,"power alone, best lab energy at $30/MWh",38.11,$/t,D
+electro-base,floor,"power alone, reversible 581 kWh/t (N) at $30/MWh",17.43,$/t,D on N
+electro-base,limit,dilution to +500 umol/kg at 1 Mt/y,1800,m3/s,D
+electro-base,limit,"one outfall of 300,000 m3/d kept within +500 umol/kg",1.928,kt CO2/y,D
+electro-base,limit,"all desalination brine (142 Mm3/d, U) within +500 umol/kg",0.9124,Mt CO2/y,D on U
+electro-base,limit,"seawater electrolysis, 2.2 MWh/t (S) at $50/MWh, power alone",110,$/t,D
+electro-base,check,"energy reversible, 0.829 V",0.5555,kWh/kg NaOH,D on A
+electro-base,check,"energy 1.9 V per triplet, 90 %",1.415,kWh/kg NaOH,D on A
+electro-base,check,"energy 2.5 V per triplet, 72 %",2.327,kWh/kg NaOH,D on A
+electro-base,check,"central with documented membranes, 1590 $/m2 and 3 years",907.7,$/net t,"D on S,A"
+electro-base,check,"best with documented membranes, 1590 $/m2 and 3 years",395.5,$/net t,"D on S,A"
+seawater stripping,central,capture,773.1,$/t,D on S
+seawater stripping,central,"pipeline, storage, owner, registry",57.03,$/t,N
+seawater stripping,central,ocean monitoring,14.36,$/t,N
+seawater stripping,central,gross,844.5,$/t,D
+seawater stripping,central,net factor,0.85,t/t,A
+seawater stripping,central,NET COST,993.5,$/net t,D
+seawater stripping,best,capture,477.4,$/t,D on S
+seawater stripping,best,"pipeline, storage, owner, registry",31.47,$/t,N
+seawater stripping,best,ocean monitoring,8.33,$/t,N
+seawater stripping,best,gross,517.2,$/t,D
+seawater stripping,best,net factor,0.95,t/t,A
+seawater stripping,best,NET COST,544.5,$/net t,D
+seawater stripping,limit,"seawater at 0.0025 mol/L dissolved carbon, 70 % removed",12984,m3/t,"D on S,A"
+seawater stripping,limit,"plant taking in 1,000,000 m3/d",28.11,kt CO2/y,D
+seawater stripping,limit,power station passing 40 m3/s,97.23,kt CO2/y,D
+seawater stripping,limit,"all desalination intake, 237 Mm3/d (U)",6.662,Mt CO2/y,D on U
+cooling tower,documented,capture and compression,308.1,$/t,D on S
+cooling tower,documented,"pipeline, storage, registry",76.62,$/t,N
+cooling tower,documented,owner's costs,39,$/t,N
+cooling tower,documented,gross,423.7,$/t,D
+cooling tower,documented,net factor,0.9,t/t,N
+cooling tower,documented,NET COST,470.8,$/net t,D
+cooling tower,central,capture and compression,178.5,$/t,D on S
+cooling tower,central,"pipeline, storage, registry",57.03,$/t,N
+cooling tower,central,owner's costs,24,$/t,N
+cooling tower,central,gross,259.5,$/t,D
+cooling tower,central,net factor,0.9,t/t,N
+cooling tower,central,NET COST,288.3,$/net t,D
+cooling tower,best,capture and compression,154.5,$/t,D on S
+cooling tower,best,"pipeline, storage, registry",31.47,$/t,N
+cooling tower,best,owner's costs,21,$/t,N
+cooling tower,best,gross,207,$/t,D
+cooling tower,best,net factor,0.94,t/t,N
+cooling tower,best,NET COST,220.2,$/net t,D
+cooling tower,test,"study's central 1 Mt/y machine, contactor free",211.8,$/net t,"D on N,A"
+cooling tower,test,"study's best machine with fans, contactor free",167.6,$/net t,"D on N,A"
+screen,polar cold,"heat exchanged per t CO2, 80 K swing",126,GJ/t,D on A
+screen,polar cold,exchanger surface,79.85,m2 per t/y,D on A
+screen,polar cold,capital charge at $50/m2,299.5,$/t,D on A
+screen,air movers,"large mine shaft, 500 m3/s: CO2 passing",11.91,kt/y,D on A
+screen,air movers,"very large building, 100 m3/s: CO2 passing",2.383,kt/y,D on A
+screen,chlor-alkali,"caustic power alone, 2.1 MWh/t NaOH (U), $50/MWh",127.2,$/t,D on U

@@ -155,15 +155,16 @@ as written,all,200,41,claims,4,DACCS,Gt-scale learning forecast (Young),100,1000
 as written,all,200,42,frontier,42,frontier N02,Catalyst for native silicate weathering,103,2,2418.92436,A,synthesis of notes; scale assumed,,
 as written,all,200,43,frontier,4,frontier A04,Hydroxide film regenerated with waste lime,117.6,0.15,2419.07436,A,synthesis of notes; scale assumed,,replication/reconcile_lowest
 as written,all,200,44,replication/croprock,3,replication/croprock,best-defensible,127,1,2420.07436,A,"AI calculation on field, model and assumed inputs, checked",,
-as written,all,200,45,frontier,13,frontier A13,Oil-shale and high-lime ash tilled,134.7,0.016,2420.09036,A,synthesis of notes; scale documented (named site),,replication/ash
-as written,all,200,46,replication/reconcile_machine,7,replication/reconcile_machine,"hydroxide and calcium loop, reconciled, best on paper, capture only",142.2,1,2421.09036,A,AI reconciliation of two AI desk estimates,,
-as written,all,200,47,frontier,43,frontier N03,Trees that deposit soil carbonate,153,0.2,2421.29036,B,synthesis of notes; scale assumed,,
-as written,all,200,48,frontier,27,frontier A27,Sorbent or solvent machines with geologic storage,158.1,1000,3421.29036,A,synthesis of notes; scale extrapolated,,replication/reconcile_machine
-as written,all,200,49,frontier,21,frontier A21,River alkalinity dosing with bought rock,159.9,0.011,3421.30136,A,synthesis of notes; scale documented (contract),,
-as written,all,200,50,bio,10,ocean iron,deployment models,180,1,3422.30136,B-C [A],model; no commercial programme,,
-as written,all,200,51,replication/looping,3,replication/looping,caoh2_oxyfuel_best,186.1,1,3423.30136,A,AI desk calculation on lab rates and paper plant costs,,
-as written,all,200,52,frontier,25,frontier A25,Crushed silicate on cropland,186.5,500,3923.30136,A,synthesis of notes; scale extrapolated,,replication/croprock
-as written,all,200,53,frontier,9,frontier A09,Humidity-swing resin feeding slag fines,192.5,0.15,3923.45136,A,synthesis of notes; scale assumed,,replication/reconcile_lowest
+as written,all,200,45,redteam3/engineered,4,redteam3/engineered,Electro-base from desalination brine to the sea: corner,128,0.2,2420.27436,A if the alkalinity stays dissolved,AI calculation,,
+as written,all,200,46,frontier,13,frontier A13,Oil-shale and high-lime ash tilled,134.7,0.016,2420.29036,A,synthesis of notes; scale documented (named site),,replication/ash
+as written,all,200,47,replication/reconcile_machine,7,replication/reconcile_machine,"hydroxide and calcium loop, reconciled, best on paper, capture only",142.2,1,2421.29036,A,AI reconciliation of two AI desk estimates,,
+as written,all,200,48,frontier,43,frontier N03,Trees that deposit soil carbonate,153,0.2,2421.49036,B,synthesis of notes; scale assumed,,
+as written,all,200,49,frontier,27,frontier A27,Sorbent or solvent machines with geologic storage,158.1,1000,3421.49036,A,synthesis of notes; scale extrapolated,,replication/reconcile_machine
+as written,all,200,50,frontier,21,frontier A21,River alkalinity dosing with bought rock,159.9,0.011,3421.50136,A,synthesis of notes; scale documented (contract),,
+as written,all,200,51,bio,10,ocean iron,deployment models,180,1,3422.50136,B-C [A],model; no commercial programme,,
+as written,all,200,52,replication/looping,3,replication/looping,caoh2_oxyfuel_best,186.1,1,3423.50136,A,AI desk calculation on lab rates and paper plant costs,,
+as written,all,200,53,frontier,25,frontier A25,Crushed silicate on cropland,186.5,500,3923.50136,A,synthesis of notes; scale extrapolated,,replication/croprock
+as written,all,200,54,frontier,9,frontier A09,Humidity-swing resin feeding slag fines,192.5,0.15,3923.65136,A,synthesis of notes; scale assumed,,replication/reconcile_lowest
 as written,durability_A,5,1,replication/effluent,9,replication/effluent,blind best 500000 net t/yr (verra),0.99,0.5,0.5,A,AI model (superseded by check rows),paper case,replication/effluent
 as written,durability_A,5,2,challenge,2,challenge,Acetylene-lime slurry into shallow pools,2.7,1,1.5,A,AI calculation; PAPER CASE at the low end,paper case,pools
 as written,durability_A,5,3,pools,8,pools,PAPER CASE (superseded): earlier shallow-pool figure rebuilt,2.7,1,2.5,A,PAPER CASE; AI calculation,paper case,pools
@@ -391,11 +392,12 @@ current,all,200,22,claims,4,DACCS,Gt-scale learning forecast (Young),100,1000,14
 current,all,200,23,frontier,42,frontier N02,Catalyst for native silicate weathering,103,2,1424.09436,A,synthesis of notes; scale assumed,,
 current,all,200,24,minerals,8,minerals,crushed returned or demolition concrete on fields,115,3,1427.09436,A/B,measured field (10 months),,
 current,all,200,25,replication/croprock,3,replication/croprock,best-defensible,127,1,1428.09436,A,"AI calculation on field, model and assumed inputs, checked",,
-current,all,200,26,replication/reconcile_machine,7,replication/reconcile_machine,"hydroxide and calcium loop, reconciled, best on paper, capture only",142.2,1,1429.09436,A,AI reconciliation of two AI desk estimates,,
-current,all,200,27,frontier,43,frontier N03,Trees that deposit soil carbonate,153,0.2,1429.29436,B,synthesis of notes; scale assumed,,
-current,all,200,28,frontier,21,frontier A21,River alkalinity dosing with bought rock,159.9,0.011,1429.30536,A,synthesis of notes; scale documented (contract),,
-current,all,200,29,bio,10,ocean iron,deployment models,180,1,1430.30536,B-C [A],model; no commercial programme,,
-current,all,200,30,replication/looping,3,replication/looping,caoh2_oxyfuel_best,186.1,1,1431.30536,A,AI desk calculation on lab rates and paper plant costs,,
+current,all,200,26,redteam3/engineered,4,redteam3/engineered,Electro-base from desalination brine to the sea: corner,128,0.2,1428.29436,A if the alkalinity stays dissolved,AI calculation,,
+current,all,200,27,replication/reconcile_machine,7,replication/reconcile_machine,"hydroxide and calcium loop, reconciled, best on paper, capture only",142.2,1,1429.29436,A,AI reconciliation of two AI desk estimates,,
+current,all,200,28,frontier,43,frontier N03,Trees that deposit soil carbonate,153,0.2,1429.49436,B,synthesis of notes; scale assumed,,
+current,all,200,29,frontier,21,frontier A21,River alkalinity dosing with bought rock,159.9,0.011,1429.50536,A,synthesis of notes; scale documented (contract),,
+current,all,200,30,bio,10,ocean iron,deployment models,180,1,1430.50536,B-C [A],model; no commercial programme,,
+current,all,200,31,replication/looping,3,replication/looping,caoh2_oxyfuel_best,186.1,1,1431.50536,A,AI desk calculation on lab rates and paper plant costs,,
 current,durability_A,5,1,replication/effluent,18,replication/effluent,check best 500000 net t/yr (puro; consent granted),3.56,0.5,0.5,A,AI model,paper case,
 current,durability_A,5,2,challenge,5,challenge,Lake Van overflow tunnel to the Tigris,3.9,15,15.5,A,AI calculation; PAPER CASE at the low end,paper case,
 current,durability_A,5,3,replication/reconcile_slag,4,replication/reconcile_slag,"PAPER CASE: slag on tidal shore, reconciled, all handling free, 50% reacts, 1 Mt/y; monitoring only",4.2,1,16.5,A,AI reconciliation of two AI desk estimates,paper case,

@@ -1,0 +1,30 @@
+key,url,what_was_read,date_opened,status
+main,../README.md,full note,2026-12-31,opened
+replication/reconcile_lime,../replication/reconcile_lime/README.md,full note,2026-12-31,opened
+pools,../pools/README.md,full note,2026-12-31,opened
+replication/limeyards,../replication/limeyards/README.md,full note,2026-12-31,opened
+replication/effluent,../replication/effluent/README.md,full note,2026-12-31,opened
+replication/leachate,../replication/leachate/README.md,full note,2026-12-31,opened
+replication/microbial,../replication/microbial/README.md,full note,2026-12-31,opened
+microbial/reanalysis,../microbial/reanalysis/README.md,full note,2026-12-31,opened
+replication/reconcile_slag,../replication/reconcile_slag/README.md,full note,2026-12-31,opened
+replication/tailings,../replication/tailings/README.md,full note,2026-12-31,opened
+replication/ash,../replication/ash/README.md,full note,2026-12-31,opened
+replication/riverfines,../replication/riverfines/README.md,full note,2026-12-31,opened
+replication/croprock,../replication/croprock/README.md,full note,2026-12-31,opened
+replication/reconcile_machine,../replication/reconcile_machine/README.md,parts,2026-12-31,opened
+replication/reconcile_amine,../replication/reconcile_amine/README.md,parts,2026-12-31,opened
+replication/reconcile_lowest,../replication/reconcile_lowest/README.md,full note,2026-12-31,opened
+replication/looping,../replication/looping/README.md,full note,2026-12-31,opened
+replication/ancillary,../replication/ancillary/README.md,full note,2026-12-31,opened
+replication/biomass,../replication/biomass/README.md,full note,2026-12-31,opened
+replication/ocean,../replication/ocean/README.md,full note,2026-12-31,opened
+redteam2/industrial,../redteam2/industrial/README.md,full note,2026-12-31,opened
+redteam2/natural,../redteam2/natural/README.md,parts,2026-12-31,opened
+challenge,../challenge/README.md,parts,2026-12-31,opened
+levers,../levers/README.md,parts,2026-12-31,opened
+levers/regeneration,../levers/regeneration/README.md,parts,2026-12-31,opened
+levers/learning,../levers/learning/README.md,parts,2026-12-31,opened
+tests,../tests/README.md,parts,2026-12-31,opened
+tests/tests.csv,../tests/tests.csv,full note,2026-12-31,opened
+roadmap,../roadmap/README.md,parts,2026-12-31,opened

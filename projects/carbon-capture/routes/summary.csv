@@ -7,6 +7,7 @@ biogenic,13,13,17.5,55,17.5,0,0,A,2025,0,reproduced,13,17.5,17.5,0,0
 catalytic,12,9,8.8,103,8.8,0,0,A; B,2025,0,reproduced,9,12.1,12.1,0,0
 challenge,34,34,2.7,15.95,2.7,6,6,A,mixed 2014-2025,0,reproduced,8,3.9,3.9,1,1
 claims,12,8,5,64.5,23,1,0,A; B; C,2016; 2019; 2022; 2024; 2025; 2026,0,reproduced,10,5,126,1,0
+conditions,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 coverage,8,1,661,661,8,0,0,A; B; B-C; C,2007$; 2025; as published,0,reproduced,6,661,181,0,0
 cycle,7,6,7,50.8,82,0,0,A,mixed; mixed 2013-2024,0,reproduced,5,10.4,121,0,0
 enrich/plant,15,15,32.1,198.2,32.1,0,0,A,mixed 2009-2026,0,reproduced,0,,,0,0
@@ -39,6 +40,7 @@ pools,10,10,2.7,28.6,13.4,2,0,A,mixed 2004-2025; mixed 2014-2025,0,reproduced,9,
 redteam,10,10,4,52.2,,1,0,"B (assumed); B (class unproven); B assumed, not shown; none of it A",mixed 2008-2025,0,reproduced,9,8.5,,0,0
 redteam2/industrial,9,9,20.3,376.5,20.3,0,0,A; A if the carbonate stays in place; not shown,"2025, mixed inputs not restated",0,reproduced,9,20.3,20.3,0,0
 redteam2/natural,9,8,6.2,599.2,,0,0,unproven,2025,0,reproduced,9,6.2,,0,0
+redteam3/engineered,9,9,128,471,185,0,0,A if the alkalinity stays dissolved; A underground,"2025, partly mixed",0,reproduced,9,128,185,0,0
 replication/ancillary,8,0,,,,0,0,A,2025,0,reproduced,8,,,0,0
 replication/ash,6,6,0.6,314.25,36.4,1,0,A,2025,0,reproduced,6,0.6,36.4,1,0
 replication/biomass,3,3,91.2,114.1,22.4,0,0,B,2025,0,reproduced,3,91.2,22.4,0,0
