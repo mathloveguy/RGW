@@ -2,13 +2,15 @@
 
 31 December 2026. **An AI model wrote this packet from the notes. It may misstate them; where they differ, the notes prevail.** It adds no new cost or uptake figure. No expert has reviewed any of this and nothing was measured. Costs are 2025 US dollars per net tonne of CO2, documented / central / best. Every rebuild is finished and checked.
 
+**Fastest way in:** the [conditions note](../conditions/README.md) shows, one row per route, which input decides it and what $5, $10 and $20 would need. Its thresholds are AI arithmetic on the study's own models: attack them like everything else.
+
 ## 1. What is claimed
 
 1. No route with a known site removes CO2 from ambient air and stores it durably for $5 or less, all costs included ([summary](../README.md)).
 2. Machines fail with high confidence. Capture alone costs at least [$37, or $135 without scarce waste](../roadmap/README.md). All-in, machines without scarce waste cost about [$250](../frontier/README.md) centrally for hydroxide and kiln and $370 for solid amine; $165 at best; $390 on documented values for the cheaper design.
 3. Waste and biological routes fail with moderate confidence, because sites, uptake data and lawful practice are missing.
 4. Only one rebuilt figure at or below $5 has the project paying its own handling: a hypothetical [wastewater site](../replication/effluent/README.md) over five times larger than any documented. Documented supply at $20 or less is now [zero](../replication/ash/README.md). The lowest real places, best / central, are the one [wastewater works](../replication/effluent/README.md) (27 / 87), an idle mine's [tailings](../replication/tailings/README.md) (33 / 350) and [Estonian ash](../replication/ash/README.md) (36 / 370).
-5. The next lowest, with every main input favorable, are [thin waste lime](../replication/reconcile_lime/README.md) at $12.7-20, [leachate](../replication/leachate/README.md) at $13-17, unlined [lime pools](../pools/README.md) at $13-35 (humid) and [farm microbes](../replication/microbial/README.md) at about $17, with no removal shown.
+5. The next lowest, with every main input favorable, are [thin waste lime](../replication/reconcile_lime/README.md) at $12.7-20, [leachate](../replication/leachate/README.md) at $13-17, unlined [lime pools](../pools/README.md) at $13-41 (humid) and [farm microbes](../replication/microbial/README.md) at about $17, with no removal shown.
 
 ## 2. Four numbers to break
 
@@ -86,7 +88,7 @@ Eighteen headline figures were rebuilt blind, without sight of the study's worki
 | [Ocean iron](../replication/ocean/README.md), 100-year count | 51 / 4.80 | 161 / 16 | low figures stacked every best input |
 | [Ocean phosphate; urea](../replication/ocean/README.md) | 100 / 25; 226 / 37 | 107 / 34; 270 / 110 | long-term uptake too favorable |
 | [Cooling-water slag](../replication/reconcile_slag/README.md)* | 86 / 32 | 168 / 39 | baseline, haul and monitoring at true scale missing |
-| [Pools](../pools/README.md)* | none / 2.7-6 | 124-295 humid / 13-35 unlined, 77-138 lined | fee, pipes, land and staff missing |
+| [Pools](../pools/README.md)* | none / 2.7-6 | 124-398 humid / 13-41 unlined, 113-166 lined | fee, pipes, land and staff missing |
 
 **The pattern.** Whole cost blocks were left out, sometimes by both models, and favorable cases rested on handling paid by others or on a registry fee for a far larger scale. Best figures rose everywhere except cropland rock (130 to 127) and biochar before soot (23 to 22). No central figure fell, and in-place monitoring at 1 Mt/y held. Two became "none can be given": farm microbes, and enzymes or microbes on tailings. River fines never had one. Ocean iron removes nothing centrally on a 1,000-year count.
 
@@ -119,6 +121,6 @@ With one field only, do its row and stop. "I cannot tell from this" is a useful 
 
 ## Later findings that affect this note (31 Dec 2026)
 
-Cross-note audit. The files above are unchanged.
+Cross-note audit.
 
-- **Lime pools, restated in 2025 dollars.** These replace the pool costs quoted in this note, whose pond prices mixed dollar years. Favorable unlined: $13-41 humid, $22-49 dry (was 13-35, 22-44). Favorable lined, humid: $113-166 (was 77-138). Central, unlined to lined: $124-398 humid, $268-542 dry (was 124-295, 268-439). The uptake needed for $10 and $5 stays at 163 and 511 t CO2/ha/y ([pools, later finding](../pools/README.md#later-finding-dollar-basis-31-dec-2026)).
+- **Lime pools, restated in 2025 dollars.** The body of this packet now carries the restated figures; the earlier ones mixed dollar years in their pond prices. Favorable unlined: $13-41 humid, $22-49 dry (was 13-35, 22-44). Favorable lined, humid: $113-166 (was 77-138). Central, unlined to lined: $124-398 humid, $268-542 dry (was 124-295, 268-439). The uptake needed for $10 and $5 stays at 163 and 511 t CO2/ha/y ([pools, later finding](../pools/README.md#later-finding-dollar-basis-31-dec-2026)).
