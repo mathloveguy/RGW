@@ -1,0 +1,35 @@
+property,value,conditions,source_key,tag
+"max loading, mol/kg",0.82 / 0.64,"Fiban A1 fiber, 15 % RH, 25 / 45 C, saturates near 200 ppm",guzzo2025,S
+"loading at 80 % RH, mol/kg",about 0.2 at 400 ppm; 0.30 at 1 %; 0.35 at 6 %,"25 C, read by eye from Fig. 8",guzzo2025,S
+"release partial pressure, kPa",5-10,"wet resin, highest at 45 C and full load; article statement, no table",lackner2009,S
+"working capacity at 1 % product, mol/kg",0.52,0.82 - 0.30,guzzo2025,D
+"IEC, mol/kg",1.7 (0.85 CO2); 1.91; beads 2.1-2.4; Excellion 1.2,theoretical CO2 is half the IEC,lackner2009;vms2026;cyano2025,S
+"effective capacity, mol/kg",0.675 practical; 4.0 aspirational,preprint Table S1; aspirational not demonstrated,flory2025,S
+"wind-tunnel capacity, mol/kg",about 0.50,"A501 packets, 5 m/s, 15 % RH; read from Fig. S5B; authors note chamber leak",flory2025,S
+"effective capacity, mol/kg",0.56 practical; 1.6 aspirational; 0.7 wind tunnel,first session's reading of the supplement; could not be reopened,florysi2025,U
+"outdoor productivity, mol/kg/day",4.57,"782 g CO2 in 7 days, 278 two-gram packets, 24.4 C, 16.7 % RH, May 2024, release into alkaline pond",flory2025,D
+"loading and release time, min",80 to 90 % loaded; about 15 to 90 % released,"5 m/s, 15 % RH, 25 C; release into 10 mM Na2CO3",flory2025,S
+"vacuum-swing productivity, kg/kg/day",0.55 / 0.50 / 0.44 / 0.28 at 20 / 50 / 65 / 80 % RH,model at 5 MJ/kg; needs vacuum and pure water vapor,vms2026,S
+"assumed resin life, y",5 practical; 10 aspirational,"preprint Table S1, reference column says Assumption",flory2025,S
+"half-time, min",28.6 release / 31.1 uptake,"50 um Fumasep FAA-3 membrane, 30 to 55 ppt water and back",kaneko2022,S
+"uptake rate, umol/g/s",0.09 at 1.6 m/s; 0.14 at 5 m/s,"A501 packets, 15 % RH, 22 C; not reopened",florysi2025,U
+"release rate, umol/g/s",0.24 Excellion; about 1 A501,"into alkaline solution, not gas; not reopened",florysi2025,U
+"cycle time used outdoors, h","2 day, 4 night","Arizona, May 2024",flory2025,S
+"uptake surface flux, umol/m2/s",10-80,carbonate to bicarbonate range,lackner2009,S
+"water use, t/t",about 100,life-cycle model input: 3 g water/g resin in a dipped wet packet; not an outdoor measurement,flory2025,S
+"water use, t/t",1.4-3.5,"model of vacuum vapor swing, evaporation to air only",vms2026,S
+"water use, t/t",8.3,"vapor-only swing 15 to 80 % RH, all sorbed water lost",guzzo2025,D
+"low temperature limit, C",about -5,kinetics too slow below; developer statement,lackner2009,S
+"anion resin life in water treatment, y","3-8 (gel type 1: 6; 3 %/y capacity, 5 %/y attrition)",not air service,dupont2026,S
+aging estimate,"~85 % after ~4,300 cycles; ~70 % after ~9,700","Excellion, accelerated aging, cited second-hand; not reopened",florysi2025,U
+"outdoor capacity, % of new",35 d: 25 (70 after cleaning); 302 d: 10 (35 after cleaning),"CO2 delivered into 10 mM Na2CO3 by dipped A501 packets; 33 and 78 of the days in algae culture; about 143 and 1,380 cycles",cyano2025,S
+fiber stability,"no significant change after 1,000 cycles","Fiban A1; Soldatov, cited second-hand; conditions not given",guzzo2025,S
+bicarbonate-form oxidation,"oxidative degradation after 4 weeks of wet-dry cycles, faster than chloride form",styrenic quaternary ammonium polyionic liquid; cited second-hand; no rate,cyano2025,S
+resin backbone loss in groundwater,"0.08 % of carbon in 10,000 y at 18 C (Arrhenius)","Dowex 21K, iodide-loaded, submerged; not air or bicarbonate service",srs2002,S
+"CO2 in collector gas during wash, ppm",several thousand,"developer observation, carbonate wash, no table",lackner2009,S
+developer change of process,moisture-assisted vacuum swing dropped for thermal vacuum swing,"winter weather, water, further development needed",austell2023,S
+"resin price range, $/kg",7-100,"TEA input, Table S5, one cited reference; mean used is 54",flory2025,S
+"ion exchanger unit value, $/kg",CN export 2.30; IN export 3.61; US import 6.69; US export 16.10,"HS 391400, 2024, all types, shipped weight",comtrade2024,S
+"anion resin asking price, $/kg",2.90-2.93 as shipped; 5.2 dry,"201x7 gel strong-base resin, FOB China, 1 t minimum, marketplace listing",mic2026,S
+"MechanicalTree capture, kg/day",up to 90 expected ('carbon'); no measurement found,"developer claim, 2022",asu2022,S
+Avnos pilot,"30 t CO2/y, 150 t water/y, <$250/t by 2030","developer claim, search snippet",avnos_search,U

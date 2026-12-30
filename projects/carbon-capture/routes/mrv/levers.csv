@@ -1,0 +1,9 @@
+lever,before,after,saves
+cropland: +/-10% (95%) proved in every 2000 ha unit -> once for the pooled project (sampling $/t),5065.87,20.26,5045.6
+"cropland: recommended plot density -> cost-optimal pooled sampling, incl. random discount ($/t)",66.39,1.35,65.05
+cropland: yearly -> 5-yearly remeasurement (total claim),2.71,2.52,0.19
+cropland: P5 -> P30 crediting (total claim),4.7,2.71,1.99
+cropland: systematic error 20% -> 5% (total claim),2.71,2.58,0.13
+ocean: systematic error 15% -> 3% (total claim),2.42,2.11,0.31
+tailings: 14 -> 40 kt/y per site (total claim),3.01,1.78,1.22
+reactor: 100 kt/y -> 1 Mt/y per metered site (total claim),2.57,0.98,1.59

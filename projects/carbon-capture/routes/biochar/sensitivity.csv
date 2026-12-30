@@ -1,0 +1,14 @@
+case,net_t_per_t_biochar,usd_per_net_t
+central,1.17,100.3
+"methane 5 (wood or straw, very dry)",1.43,82.0
+methane 20 (straw at 18 % water),1.04,112.9
+methane 30 (registry default),0.78,151.0
+methane 35 (over 25 % water),0.65,181.6
+methane mean+1sd 90,-0.79,no removal
+"methane 500 (over 40 % water, 2023)",-11.53,no removal
+wage reported Rs500,1.17,94.2
+wage Malawi living,1.17,107.0
+wage US$10,1.17,131.7
+person-days best,1.17,67.0
+person-days worst,1.17,164.2
+"no overhead, lab, audit",1.17,80.6

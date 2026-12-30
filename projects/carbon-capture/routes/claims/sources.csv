@@ -1,0 +1,46 @@
+key,url,what_was_read,date_opened,status
+keith,https://www.jefftk.com/keith2018.pdf,"full PDF (hosted copy of the CC BY-NC-ND Joule article): summary, Table 2, economics",2026-12-31,opened
+keith_cell,https://www.cell.com/joule/fulltext/S2542-4351(18)30225-3,publisher page,2026-12-31,could_not_open
+fasihi,https://api.openalex.org/works/doi:10.1016/j.jclepro.2019.03.086,abstract,2026-12-31,opened
+sievert_full,https://www.research-collection.ethz.ch/bitstreams/30b806a3-a7d2-4265-b2ed-d7edeab9911f/download,"open-access full text (CC BY), p.979-990 and methods",2026-12-31,opened
+sievert,https://api.openalex.org/works/doi:10.1016/j.joule.2024.02.005,abstract,2026-12-31,opened
+young,https://www.osti.gov/pages/servlets/purl/2424630,"full text PDF, One Earth 6:899",2026-12-31,opened
+mcqueen,https://iopscience.iop.org/article/10.1088/2516-1083/abf1ce,review text and cost tables (cites Keith 94-232; sorbent-only 60-194),2026-12-31,opened
+iea2022,https://iea.blob.core.windows.net/assets/78633715-15c0-44e1-81df-41123c556d57/DirectAirCapture_Akeytechnologyfornetzero.pdf,"summary, p.27-30",2026-12-31,opened
+iea2025,https://www.iea.org/commentaries/driving-down-the-cost-of-carbon-removal-why-innovation-matters,403; search snippet only,2026-12-31,could_not_open
+bcg,https://www.bcg.com/publications/2023/solving-direct-air-carbon-capture-challenge,article text,2026-12-31,opened
+eisenberger,https://arxiv.org/pdf/2411.15369,"abstract, p.1-4, appendix greps",2026-12-31,opened
+house,https://pmc.ncbi.nlm.nih.gov/articles/PMC3251141/,full text (first session); bot check on re-opening,2026-12-31,opened
+house_pubmed,https://pubmed.ncbi.nlm.nih.gov/22143760/,"abstract, through the PubMed connector",2026-12-31,opened
+lackner,https://econpapers.repec.org/RePEc:eee:energy:v:50:y:2013:i:c:p:38-46,abstract,2026-12-31,opened
+azarabadi,https://econpapers.repec.org/RePEc:eee:appene:v:250:y:2019:i:c:p:959-975,truncated abstract only; no numbers used,2026-12-31,opened
+dahmus,https://api.openalex.org/works/doi:10.1021/es062254b,abstract (product-recycling Sherwood analogy); separation constants taken from House,2026-12-31,opened
+emerson,https://api.openalex.org/works/doi:10.1029/2023EF003732,abstract (DOAJ and Wiley pages returned 403),2026-12-31,opened
+emerson_pre,https://eartharxiv.org/repository/object/5272/download/10382/,"preprint full text: Tables 1-4, sections 2.1 and 5.3",2026-12-31,opened
+ward,https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2025.1509367/pdf,abstract and methods greps,2026-12-31,opened
+socdr10,https://www.stateofcdr.org/asset/SoCDR-Ed3_Chapter-10_Final.pdf,"method cost paragraphs, p.233-253",2026-12-31,opened
+mannheim,https://www.uni-mannheim.de/media/Einrichtungen/mises/Dokumente/260820_Comparative_Carbon_Removal.pdf,abstract and introduction,2026-12-31,opened
+yao,https://par.nsf.gov/servlets/purl/10545037,Science perspective on Zeng et al.,2026-12-31,opened
+doe_cns,https://www.energy.gov/sites/default/files/2025-01/Strategy%20for%20the%20Carbon%20Negative%20Shot.pdf,target statement,2026-12-31,opened
+cdrfyi,https://www.cdr.fyi/,"home page: price-by-method chart, contracted and delivered totals",2026-12-31,opened
+cdrfyi2024,https://www.cdr.fyi/blog/2024-year-in-review,price sentence,2026-12-31,opened
+ornl,https://innovationcrossroads.ornl.gov/news/our-first-of-its-kind-direct-air-capture-deal-forges-a-path-to-lower-costs/,Google-Holocene price text (first session); 403 on re-opening,2026-12-31,opened
+googleblog,https://blog.google/outreach-initiatives/sustainability/google-holocene-direct-air-capture/,"announcement, 10 Sep 2024",2026-12-31,opened
+trellis,https://trellis.net/article/how-google-negotiated-the-lowest-price-yet-for-a-direct-air-carbon-capture-contract,unsubsidized price,2026-12-31,opened
+payne,https://payneinstitute.mines.edu/dacs-recent-cost-curve-signals/,"Frontier offtake prices, Stratos estimate",2026-12-31,opened
+prometheus,https://www.esgtoday.com/prometheus-announces-breakthrough-to-slash-cost-of-dac-carbon-capture-by-80/,article,2026-12-31,opened
+gv,https://globalventuring.com/corporate/energy-and-natural-resources/direct-air-capture-startups-slashing-carbon-costs/,Parallel Carbon entry,2026-12-31,opened
+heirloom_snip,https://www.canarymedia.com/articles/carbon-removal/heirloom-raises-150m-for-its-limestone-based-carbon-removal-tech,page opened but figure not found in text; snippet only,2026-12-31,opened
+oxy_q3,https://www.fool.com/earnings/call-transcripts/2026/11/10/occidental-petroleum-oxy-q3-2026-earnings-call-transcript/,STRATOS remarks (third-party transcript),2026-12-31,opened
+cleanthinking,https://www.cleanthinking.de/climeworks-mammoth-durchsatz-kosten-2026/,"Mammoth output, container count, net full-build figure",2026-12-31,opened
+energyconnects,https://www.energyconnects.com/news/renewables/2026/september/carbon-removal-pioneer-climeworks-increases-co2-capture-sixfold/,syndicated Bloomberg report on Mammoth,2026-12-31,opened
+busch,https://api.openalex.org/works/doi:10.1038/s41558-024-02068-1,abstract,2026-12-31,opened
+sylvera_q2,https://www.sylvera.com/blog/q2-2026-carbon-data-snapshot,reforestation credit prices,2026-12-31,opened
+sylvera_q3,https://www.sylvera.com/blog/q3-2026-carbon-data-snapshot,reforestation credit prices,2026-12-31,opened
+carbonmark,https://www.carbonmark.com/post/carbon-removal-credits-buyers-guide,price table of 16 Dec 2026,2026-12-31,opened
+vesta,https://vesta.earth/,home page cost claim,2026-12-31,opened
+climeworks_pr,https://climeworks.com/press-release/climeworks-doubles-capture-performance,403,2026-12-31,could_not_open
+esgtoday_cw,https://www.esgtoday.com/climeworks-doubles-co2-capture-performance-at-iceland-carbon-removal-plant/,Mammoth upgrade,2026-12-31,opened
+mittr,https://www.technologyreview.com/2025/10/24/1126478/whats-next-for-carbon-removal/,"Noya shutdown, Climeworks layoffs",2026-12-31,opened
+heatmap,https://heatmap.news/politics/doe-dac-hubs,DAC hub termination list,2026-12-31,opened
+wef,https://reports.weforum.org/docs/WEF_Carbon_Dioxide_Removal_Technologies_2026.pdf,"cost ranges, 45Q values",2026-12-31,opened

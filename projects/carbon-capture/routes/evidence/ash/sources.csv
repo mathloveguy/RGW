@@ -1,0 +1,20 @@
+key,url,what_was_read,date_opened,status
+leben2021,https://kirj.ee/wp-content/plugins/kirj/pub/OS-1-2021-65-88_20210222125803.pdf,"full text, sec. 1-4",2026-12-31,opened
+kuusik2012,https://kirj.ee/public/oilshale_pdf/2012/issue_4/Oil-2012-4-376-403.pdf,parts of sec. 1-6,2026-12-31,opened
+os2025,https://kirj.ee/wp-content/plugins/kirj/pub/OS-2-2025-129-166_20250410122630.pdf,introduction and leaching passages,2026-12-31,opened
+acaa2023,https://acaa-usa.org/wp-content/uploads/2025/05/2023-Production-and-Use-Survey-Results-FINAL.pdf,survey table,2026-12-31,opened
+cse2020,https://cseindia.org/content/downloadreports/10422,legacy-ash passage,2026-12-31,opened
+muriithi2013,https://scholarsmine.mst.edu/min_nuceng_facwork/1826,abstract page; DOI 10.1016/j.jenvman.2013.05.027,2026-12-31,opened
+gomes2016,https://eprints.whiterose.ac.uk/id/eprint/90915/7/1-s2.0-S0959652615013396-main.pdf,Table 1 and excerpts,2026-12-31,opened
+kanjo,https://orbi.uliege.be/bitstream/2268/349185/1/IEK_PhD_Manuscript_v4.pdf,introduction and sec. 1.8 (year of thesis not checked),2026-12-31,opened
+mezni2026,https://uhra.herts.ac.uk/id/eprint/26880/1/1-s2.0-S2352186426002002-main.pdf,introduction and discussion,2026-12-31,opened
+zong2023,https://doi.org/10.1039/d3ra04863b,full text via PubMed Central PMC10548433,2026-12-31,opened
+alam2025,https://doi.org/10.1177/03091333251360750,full text via PubMed Central PMC12401493,2026-12-31,opened
+ma2022,https://authors.library.caltech.edu/117193,abstract; DOI 10.1016/j.jclepro.2022.132454,2026-12-31,opened
+psa_search,https://openresearch.lsbu.ac.uk/download/f41ccaa3db47f1bc412a6e53ac83cdc240bc33b353ec8e78f84374ac14e59b54/2100706/0734242x20983890.pdf,search excerpt,2026-12-31,not opened
+jordan_search,https://www.powermag.com/attarat-power-plant-unlocks-domestic-energy-source-for-jordan/,search excerpt,2026-12-31,not opened
+latrobe_search,https://bridges.monash.edu/articles/thesis/Study_of_the_accelerated_carbonation_of_coal_fly_ash_for_carbon_dioxide_sequestration_and_soil_amendment/4679341,search excerpt,2026-12-31,not opened
+unito,https://iris.unito.it/bitstream/2318/2044553/1/Final-paper.pdf,HTTP 403,2026-12-31,could_not_open
+tripathi2019,https://gala.gre.ac.uk/id/eprint/26679/,HTTP 502,2026-12-31,could_not_open
+ut_diss,https://dspace.ut.ee/handle/10062/71480,timed out,2026-12-31,could_not_open
+cea,https://cea.nic.in/api/dashboardReports/view-pdf/en/2bd71281-8777-430b-adeb-5b034737ced1,HTTP 404,2026-12-31,could_not_open

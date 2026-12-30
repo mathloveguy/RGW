@@ -1,0 +1,15 @@
+item,study,frozen,reconciled,differs_from_study_over_25pct,better_supported
+cost documented_worst USD/net t,197,1.095e+04,1.098e+04,yes,definitions differ: study holds gain at 0.5; neither is a true worst
+cost central USD/net t,62,265.2,212.8,yes,gain not established; prices: study better
+cost best USD/net t,8.3,7.969,13.18,no,study: farmer payment sourced
+gain central tCO2/ha/yr,1.14,0.3,0.5,yes,neither; study anchor is one seller column preprint
+gain best tCO2/ha/yr,2.47,1.5,1.5,yes,neither; judgment
+cost/ha central at own gain (study: implied),60.08,66.75,89.69,no,study for product and farmer payment
+cost/ha best at own gain (study: implied),19.48,10.96,18.37,yes,study for farmer payment
+gain for 5 USD central,21,16.61,22.31,no,study
+gain for 5 USD best,4.8,2.44,4.09,yes,study
+central prices at gain 1.14,62,69.37,93.11,no,close
+best prices at gain 2.47,8.3,4.943,8.105,yes,study
+field difference tCO2/ha,7.5,7.49,7.49,no,agree
+"field t, point level",2.1,2.13,2.13,no,agree
+natural silicate flux tCO2/ha/yr,0.04,0.046,0.04,no,study: opened source (catalytic note)

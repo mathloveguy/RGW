@@ -1,0 +1,25 @@
+item,lowest_2025usd_per_t,typical_or_upper_2025usd_per_t,source_keys,tag
+"compression to 15 MPa, 1 Mt/y, bare compressor model",7.89,11.04,mccollum,D
+"compression to 15 MPa, 1 Mt/y, complete plant with dehydration (starts at 0.16 MPa)",13.95,16.43,netl_ind,D
+"compression, complete plant, NETL as published at 0.55 Mt/y",,20.29,netl_ind,S
+compression to 2.5 MPa + 25 t water/t pumped,6.43,9.39,mccollum;unconfined,D
+dehydration: glycol make-up (inside the NETL plant total),0.73,,netl_ind,S
+transport: none (capture at storage site) / 10 km line,0.00,0.44,mccollum,A
+transport: 100 km pipeline (lowest at 40 Mt/y),0.68,4.38,srccs;netl_qts;mccollum,S/D
+"saline storage, IPCC 2005 low end + monitoring",1.02,,srccs,S
+"saline storage, GCCSI 2025 onshore good reservoir, 50-y monitoring (open / closed)",2.06,10.28,gccsi,S
+"saline storage, NPC SE-US preliminary",3.72,,npc7,S
+"saline storage incl. Class VI, 50-y care, financial assurance: NETL best site / Mt Simon 1.4 Mt/y",6.29,10.17,netl_agu;netl_qts,S
+"saline storage, NETL Mt Simon, all inputs optimistic",5.78,,netl_agu,S
+"state stewardship fee, Ohio / Colorado (search summary only)",0.03,0.08,state_fee,U
+registry issuance,0.23,0.85,verra;puro,S
+"registry, Puro retirement fee unless waived",,0.28,puro,S
+"registry, Isometric buyer fee at 50-75 kt/y (pathway not shown)",,8.00,isometric,S
+monitoring of geologic storage (not added to mode i except in the IPCC floor),0.17,82.80,srccs;lse,S
+MRV mineralisation (type not stated; one data point each),19.98,42.06,lse,S
+MRV ocean alkalinity (lowest respondent / mean),5.26,28.91,lse,S
+MRV enhanced weathering (lowest respondent / Frontier 2024 mean),5.26,269.43,lse,S
+"MRV enhanced weathering, survey mean",55.20,,lse,S
+"biomass burial, whole chain, authors' range",10.93,54.63,zeng_cbm,S
+biomass burial facility,13.11,19.67,zeng_cbm,S
+biomass residue at $40 / $70 per dry short ton,26.28,45.98,bt23_search;bt23,U

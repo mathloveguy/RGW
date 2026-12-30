@@ -1,0 +1,59 @@
+variant,line_item,usd_per_gross_t_crf7.5
+"A compressed to geologic storage, favorable value on every line",contactor support,1.64
+"A compressed to geologic storage, favorable value on every line",sorbent,2.11
+"A compressed to geologic storage, favorable value on every line",regeneration water,0.26
+"A compressed to geologic storage, favorable value on every line",vacuum equipment,2.60
+"A compressed to geologic storage, favorable value on every line",vacuum and vapor power,1.12
+"A compressed to geologic storage, favorable value on every line",compressor on solar hours,3.44
+"A compressed to geologic storage, favorable value on every line",compression power,1.47
+"A compressed to geologic storage, favorable value on every line",storage,5.64
+"A compressed to geologic storage, favorable value on every line",land,0.11
+"A compressed to geologic storage, favorable value on every line","O&M, insurance, overhead",1.25
+"A compressed to geologic storage, documented values",contactor support,14.88
+"A compressed to geologic storage, documented values",sorbent,37.53
+"A compressed to geologic storage, documented values",regeneration water,3.50
+"A compressed to geologic storage, documented values",vacuum equipment,8.50
+"A compressed to geologic storage, documented values",vacuum and vapor power,15.99
+"A compressed to geologic storage, documented values",compressor on solar hours,5.26
+"A compressed to geologic storage, documented values",compression power,7.59
+"A compressed to geologic storage, documented values",storage,10.00
+"A compressed to geologic storage, documented values",land,0.11
+"A compressed to geologic storage, documented values","O&M, insurance, overhead",16.84
+"A compressed to geologic storage, documented values",capture-side MRV,1.00
+"B 1 bar mineralized on site, favorable value on every line",contactor support,1.64
+"B 1 bar mineralized on site, favorable value on every line",sorbent,2.11
+"B 1 bar mineralized on site, favorable value on every line",regeneration water,0.26
+"B 1 bar mineralized on site, favorable value on every line",vacuum equipment,2.60
+"B 1 bar mineralized on site, favorable value on every line",vacuum and vapor power,1.12
+"B 1 bar mineralized on site, favorable value on every line",storage,1.63
+"B 1 bar mineralized on site, favorable value on every line",land,0.11
+"B 1 bar mineralized on site, favorable value on every line","O&M, insurance, overhead",0.70
+"B 1 bar, dissolved into basalt, documented values",contactor support,14.88
+"B 1 bar, dissolved into basalt, documented values",sorbent,37.53
+"B 1 bar, dissolved into basalt, documented values",regeneration water,3.50
+"B 1 bar, dissolved into basalt, documented values",vacuum equipment,8.50
+"B 1 bar, dissolved into basalt, documented values",vacuum and vapor power,15.99
+"B 1 bar, dissolved into basalt, documented values",storage,12.93
+"B 1 bar, dissolved into basalt, documented values",land,0.11
+"B 1 bar, dissolved into basalt, documented values","O&M, insurance, overhead",14.67
+"B 1 bar, dissolved into basalt, documented values",capture-side MRV,1.00
+"B' dilute moist CO2 into existing tailings, no vacuum, favorable",contactor support,1.64
+"B' dilute moist CO2 into existing tailings, no vacuum, favorable",sorbent,2.11
+"B' dilute moist CO2 into existing tailings, no vacuum, favorable",regeneration water,0.26
+"B' dilute moist CO2 into existing tailings, no vacuum, favorable",gas blower power,0.31
+"B' dilute moist CO2 into existing tailings, no vacuum, favorable",regeneration enclosure,0.47
+"B' dilute moist CO2 into existing tailings, no vacuum, favorable",storage,1.63
+"B' dilute moist CO2 into existing tailings, no vacuum, favorable",land,0.11
+"B' dilute moist CO2 into existing tailings, no vacuum, favorable","O&M, insurance, overhead",0.35
+"B' dilute moist CO2 into tailings, documented values where they exist",contactor support,14.88
+"B' dilute moist CO2 into tailings, documented values where they exist",sorbent,37.53
+"B' dilute moist CO2 into tailings, documented values where they exist",regeneration water,3.50
+"B' dilute moist CO2 into tailings, documented values where they exist",gas blower power,2.96
+"B' dilute moist CO2 into tailings, documented values where they exist",regeneration enclosure,0.47
+"B' dilute moist CO2 into tailings, documented values where they exist",storage,1.63
+"B' dilute moist CO2 into tailings, documented values where they exist",land,0.11
+"B' dilute moist CO2 into tailings, documented values where they exist","O&M, insurance, overhead",11.35
+"B' dilute moist CO2 into tailings, documented values where they exist",capture-side MRV,1.00
+"C physics-only, unattainable",sheet at gas-limited 100 umol/m2/s,0.07
+"C physics-only, unattainable","reversible humidity work, water",0.26
+"C physics-only, unattainable",land,0.11

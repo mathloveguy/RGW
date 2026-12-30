@@ -1,0 +1,100 @@
+kind,family,line,best_defensible_usd_per_net_t,best_documented_usd_per_net_t,target_proportional,target_equal_share,best_over_target_prop,best_over_target_equal,documented_over_target_prop,documented_over_target_equal,note
+line,"(a) hydroxide, calcium loop, saline storage",contactor and air movement,10.34,20.37,0.456,0.455,22.7,22.7,44.6,44.8,"Keith mature design, $30/MWh"
+line,"(a) hydroxide, calcium loop, saline storage",sorbent,1.24,1.24,0.055,0.455,22.7,2.7,22.7,2.7,measured drift plus design purge
+line,"(a) hydroxide, calcium loop, saline storage",regeneration,51.28,51.28,2.263,0.455,22.7,112.8,22.7,112.8,Keith mature design
+line,"(a) hydroxide, calcium loop, saline storage",water,2.42,none,0.107,0.455,22.7,5.3,,,nothing published in the notes
+line,"(a) hydroxide, calcium loop, saline storage","O&M, labor, tax, insurance",17.09,26.80,0.754,0.455,22.7,37.6,35.6,59.0,"Keith C, without tax and insurance"
+line,"(a) hydroxide, calcium loop, saline storage",land,0.13,none,0.006,0.455,22.7,0.3,,,nothing published in the notes
+line,"(a) hydroxide, calcium loop, saline storage",compression,15.55,18.70,0.686,0.455,22.7,34.2,27.3,41.1,"NETL complete plant, 1 Mt/y"
+line,"(a) hydroxide, calcium loop, saline storage",storage or sink placement,2.76,2.76,0.122,0.455,22.7,6.1,22.7,6.1,GCCSI range low end
+line,"(a) hydroxide, calcium loop, saline storage",monitoring and registry,1.82,1.05,0.081,0.455,22.7,4.0,13.1,2.3,Puro list fee only
+line,"(a) hydroxide, calcium loop, saline storage",owner's costs and contingency,10.02,none,0.442,0.455,22.7,22.0,,,nothing published in the notes
+line,"(a) hydroxide, calcium loop, saline storage",decommissioning,0.66,none,0.029,0.455,22.7,1.5,,,nothing published in the notes
+line,"(b) solid amine, heat and vacuum, saline storage",contactor and air movement,11.36,135.05,0.816,0.500,13.9,22.7,165.6,270.1,"NETL Case 0B-EB plant capital, includes regeneration gear; no power"
+line,"(b) solid amine, heat and vacuum, saline storage",sorbent,14.85,46.39,1.066,0.500,13.9,29.7,43.5,92.8,$15/kg at 3 kg/t
+line,"(b) solid amine, heat and vacuum, saline storage",regeneration,13.47,13.47,0.967,0.500,13.9,26.9,13.9,26.9,"Academies model, low"
+line,"(b) solid amine, heat and vacuum, saline storage","O&M, labor, tax, insurance",8.31,104.12,0.597,0.500,13.9,16.6,174.5,208.2,NETL Case 0B-EB
+line,"(b) solid amine, heat and vacuum, saline storage",land,0.13,none,0.010,0.500,13.9,0.3,,,nothing published in the notes
+line,"(b) solid amine, heat and vacuum, saline storage",compression,11.96,14.38,0.859,0.500,13.9,23.9,16.8,28.8,"NETL complete plant, 1 Mt/y"
+line,"(b) solid amine, heat and vacuum, saline storage",storage or sink placement,2.12,2.12,0.152,0.500,13.9,4.2,13.9,4.2,GCCSI range low end
+line,"(b) solid amine, heat and vacuum, saline storage",monitoring and registry,1.82,1.05,0.131,0.500,13.9,3.6,8.0,2.1,Puro list fee only
+line,"(b) solid amine, heat and vacuum, saline storage",owner's costs and contingency,5.36,none,0.385,0.500,13.9,10.7,,,nothing published in the notes
+line,"(b) solid amine, heat and vacuum, saline storage",decommissioning,0.25,none,0.018,0.500,13.9,0.5,,,nothing published in the notes
+line,"(c) humidity-swing resin, mineral sink",contactor and air movement,3.11,8.28,0.450,0.625,6.9,5.0,18.4,13.3,"curtain and steel prices, assumed seals"
+line,"(c) humidity-swing resin, mineral sink",sorbent,17.36,58.95,2.513,0.625,6.9,27.8,23.5,94.3,"floor price, outdoor rate, 2 y"
+line,"(c) humidity-swing resin, mineral sink",regeneration,0.63,none,0.091,0.625,6.9,1.0,,,nothing published in the notes
+line,"(c) humidity-swing resin, mineral sink",water,4.95,42.51,0.717,0.625,6.9,7.9,59.3,68.0,"delivered mine water, Chile"
+line,"(c) humidity-swing resin, mineral sink","O&M, labor, tax, insurance",4.32,27.92,0.625,0.625,6.9,6.9,44.6,44.7,"published cost model, labor only"
+line,"(c) humidity-swing resin, mineral sink",land,0.16,none,0.023,0.625,6.9,0.3,,,nothing published in the notes
+line,"(c) humidity-swing resin, mineral sink",storage or sink placement,1.53,28.55,0.221,0.625,6.9,2.4,128.9,45.7,installed liner price on lab uptake
+line,"(c) humidity-swing resin, mineral sink",monitoring and registry,2.48,8.58,0.359,0.625,6.9,4.0,23.9,13.7,"Puro fee, one 150 kt/y site"
+line,"(d) hydroxide film, waste lime, calcite in place",contactor and air movement,10.88,21.44,1.383,0.500,7.9,21.8,15.5,42.9,"Keith mature design, $30/MWh"
+line,"(d) hydroxide film, waste lime, calcite in place",sorbent,1.15,2.78,0.147,0.500,7.9,2.3,19.0,5.6,drift plus kraft-mill washing limit
+line,"(d) hydroxide film, waste lime, calcite in place",regeneration,7.13,18.36,0.906,0.500,7.9,14.3,20.3,36.7,published tailings and tank costs; process never built
+line,"(d) hydroxide film, waste lime, calcite in place",water,2.55,none,0.324,0.500,7.9,5.1,,,nothing published in the notes
+line,"(d) hydroxide film, waste lime, calcite in place","O&M, labor, tax, insurance",8.05,29.30,1.023,0.500,7.9,16.1,28.6,58.6,"published cost model, labor only"
+line,"(d) hydroxide film, waste lime, calcite in place",land,0.14,none,0.018,0.500,7.9,0.3,,,nothing published in the notes
+line,"(d) hydroxide film, waste lime, calcite in place",storage or sink placement,1.87,none,0.237,0.500,7.9,3.7,,,nothing published in the notes
+line,"(d) hydroxide film, waste lime, calcite in place",monitoring and registry,2.63,9.01,0.334,0.500,7.9,5.3,27.0,18.0,"Puro fee, one 150 kt/y site"
+line,"(d) hydroxide film, waste lime, calcite in place",owner's costs and contingency,4.73,none,0.601,0.500,7.9,9.5,,,nothing published in the notes
+line,"(d) hydroxide film, waste lime, calcite in place",decommissioning,0.22,none,0.028,0.500,7.9,0.4,,,nothing published in the notes
+limit,all,"minimum separation work, pure CO2",3.54,,,,,,,,118 kWh/t; at $30/MWh; $2.36 at $20/MWh
+limit,all,"minimum separation work, 10% CO2",2.13,,,,,,,,71 kWh/t; at $30/MWh
+limit,all,"minimum separation work, 1% CO2",1.05,,,,,,,,35 kWh/t; at $30/MWh
+limit,all,"minimum work, 1 bar to 15 MPa",2.34,,,,,,,,78 kWh/t; at $30/MWh; learning note
+limit,all,air containing 1 t CO2 at 420 ppm,5.00,,,,,,,,1.324e+06 m3/t; $5 allows $3.78 per million m3 with 100% capture
+limit,all,"same air at 75% capture through 100 Pa, 60% fan",2.45,,,,,,,,"1.765e+06 m3/t; a design value, not a limit: wind can supply it"
+limit,all,"heat to decompose CaCO3, 178 kJ/mol",12.13,,,,,,,,4.045 GJ/t; at $3/GJ
+limit,all,"heat to release CO2 from bicarbonate or amine, 118-150 kJ/mol",8.04,,,,,,,,"2.681 GJ/t, low end; at $3/GJ; $10.2 at 150 kJ/mol"
+limit,all,"water, reversible humidity swing at 30% humidity",1.30,,,,,,,,2.6 t/t; at $0.50/m3; $12.4 at $4.78/m3
+limit,all,"portlandite consumed, stoichiometric",1.58,,,,,,,,"1.684 t/t; waste lime free, moved wet at $0.50/t"
+limit,all,quicklime if bought instead of found,331.29,,,,,,,,1.274 t/t; at $260/t; buying the base is excluded
+limit,all,calcite produced,1.14,,,,,,,,2.274 t/t; at $0.50/t to move once
+learning,"(a) hydroxide, calcium loop, saline storage","best stack, no floor, 10% per doubling",,,,,,,,,"14.4 dbl, 2.1e+08 t, $2.8e+10 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(a) hydroxide, calcium loop, saline storage","within 10 % of best stack, floor = stack, 10% per doubling",,,,,,,,,"33.9 dbl, 1.6e+14 t, $1.9e+16 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(a) hydroxide, calcium loop, saline storage","$5, no floor, 10% per doubling",,,,,,,,,"44.0 dbl, 1.8e+17 t, $1.6e+17 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(a) hydroxide, calcium loop, saline storage","$5, floor = stack, 10% per doubling",,,,,,,,,never
+learning,"(a) hydroxide, calcium loop, saline storage","best stack, no floor, 15% per doubling",,,,,,,,,"9.3 dbl, 6.4e+06 t, $9.1e+08 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(a) hydroxide, calcium loop, saline storage","within 10 % of best stack, floor = stack, 15% per doubling",,,,,,,,,"22.0 dbl, 4.1e+10 t, $5.1e+12 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(a) hydroxide, calcium loop, saline storage","$5, no floor, 15% per doubling",,,,,,,,,"28.5 dbl, 3.9e+12 t, $5.9e+12 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(a) hydroxide, calcium loop, saline storage","$5, floor = stack, 15% per doubling",,,,,,,,,never
+learning,"(a) hydroxide, calcium loop, saline storage","best stack, no floor, 20% per doubling",,,,,,,,,"6.8 dbl, 1.1e+06 t, $1.7e+08 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(a) hydroxide, calcium loop, saline storage","within 10 % of best stack, floor = stack, 20% per doubling",,,,,,,,,"16.0 dbl, 6.6e+08 t, $8.2e+10 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(a) hydroxide, calcium loop, saline storage","$5, no floor, 20% per doubling",,,,,,,,,"20.8 dbl, 1.8e+10 t, $4.3e+10 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(a) hydroxide, calcium loop, saline storage","$5, floor = stack, 20% per doubling",,,,,,,,,never
+learning,"(b) solid amine, heat and vacuum, saline storage","best stack, no floor, 10% per doubling",,,,,,,,,"19.0 dbl, 5.3e+09 t, $4.1e+11 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(b) solid amine, heat and vacuum, saline storage","within 10 % of best stack, floor = stack, 10% per doubling",,,,,,,,,"39.5 dbl, 7.7e+15 t, $5.6e+17 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(b) solid amine, heat and vacuum, saline storage","$5, no floor, 10% per doubling",,,,,,,,,"44.0 dbl, 1.8e+17 t, $1.6e+17 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(b) solid amine, heat and vacuum, saline storage","$5, floor = stack, 10% per doubling",,,,,,,,,never
+learning,"(b) solid amine, heat and vacuum, saline storage","best stack, no floor, 15% per doubling",,,,,,,,,"12.3 dbl, 5.1e+07 t, $4.4e+09 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(b) solid amine, heat and vacuum, saline storage","within 10 % of best stack, floor = stack, 15% per doubling",,,,,,,,,"25.6 dbl, 5.1e+11 t, $3.7e+13 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(b) solid amine, heat and vacuum, saline storage","$5, no floor, 15% per doubling",,,,,,,,,"28.5 dbl, 3.9e+12 t, $5.9e+12 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(b) solid amine, heat and vacuum, saline storage","$5, floor = stack, 15% per doubling",,,,,,,,,never
+learning,"(b) solid amine, heat and vacuum, saline storage","best stack, no floor, 20% per doubling",,,,,,,,,"9.0 dbl, 5e+06 t, $4.8e+08 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(b) solid amine, heat and vacuum, saline storage","within 10 % of best stack, floor = stack, 20% per doubling",,,,,,,,,"18.6 dbl, 4.1e+09 t, $3.1e+11 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(b) solid amine, heat and vacuum, saline storage","$5, no floor, 20% per doubling",,,,,,,,,"20.8 dbl, 1.8e+10 t, $4.3e+10 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(b) solid amine, heat and vacuum, saline storage","$5, floor = stack, 20% per doubling",,,,,,,,,never
+learning,"(c) humidity-swing resin, mineral sink","best stack, no floor, 10% per doubling",,,,,,,,,"25.7 dbl, 5.3e+11 t, $1.9e+13 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(c) humidity-swing resin, mineral sink","within 10 % of best stack, floor = stack, 10% per doubling",,,,,,,,,"46.9 dbl, 1.3e+18 t, $4.3e+19 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(c) humidity-swing resin, mineral sink","$5, no floor, 10% per doubling",,,,,,,,,"44.0 dbl, 1.8e+17 t, $1.6e+17 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(c) humidity-swing resin, mineral sink","$5, floor = stack, 10% per doubling",,,,,,,,,never
+learning,"(c) humidity-swing resin, mineral sink","best stack, no floor, 15% per doubling",,,,,,,,,"16.6 dbl, 1e+09 t, $4.1e+10 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(c) humidity-swing resin, mineral sink","within 10 % of best stack, floor = stack, 15% per doubling",,,,,,,,,"30.4 dbl, 1.4e+13 t, $4.8e+14 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(c) humidity-swing resin, mineral sink","$5, no floor, 15% per doubling",,,,,,,,,"28.5 dbl, 3.9e+12 t, $5.9e+12 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(c) humidity-swing resin, mineral sink","$5, floor = stack, 15% per doubling",,,,,,,,,never
+learning,"(c) humidity-swing resin, mineral sink","best stack, no floor, 20% per doubling",,,,,,,,,"12.1 dbl, 4.4e+07 t, $2e+09 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(c) humidity-swing resin, mineral sink","within 10 % of best stack, floor = stack, 20% per doubling",,,,,,,,,"22.1 dbl, 4.6e+10 t, $1.6e+12 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(c) humidity-swing resin, mineral sink","$5, no floor, 20% per doubling",,,,,,,,,"20.8 dbl, 1.8e+10 t, $4.3e+10 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(c) humidity-swing resin, mineral sink","$5, floor = stack, 20% per doubling",,,,,,,,,never
+learning,"(d) hydroxide film, waste lime, calcite in place","best stack, no floor, 10% per doubling",,,,,,,,,"24.4 dbl, 2.3e+11 t, $9.3e+12 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(d) hydroxide film, waste lime, calcite in place","within 10 % of best stack, floor = stack, 10% per doubling",,,,,,,,,"45.5 dbl, 5.1e+17 t, $2e+19 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(d) hydroxide film, waste lime, calcite in place","$5, no floor, 10% per doubling",,,,,,,,,"44.0 dbl, 1.8e+17 t, $1.6e+17 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(d) hydroxide film, waste lime, calcite in place","$5, floor = stack, 10% per doubling",,,,,,,,,never
+learning,"(d) hydroxide film, waste lime, calcite in place","best stack, no floor, 15% per doubling",,,,,,,,,"15.8 dbl, 5.9e+08 t, $2.7e+10 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(d) hydroxide film, waste lime, calcite in place","within 10 % of best stack, floor = stack, 15% per doubling",,,,,,,,,"29.5 dbl, 7.7e+12 t, $3e+14 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(d) hydroxide film, waste lime, calcite in place","$5, no floor, 15% per doubling",,,,,,,,,"28.5 dbl, 3.9e+12 t, $5.9e+12 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(d) hydroxide film, waste lime, calcite in place","$5, floor = stack, 15% per doubling",,,,,,,,,never
+learning,"(d) hydroxide film, waste lime, calcite in place","best stack, no floor, 20% per doubling",,,,,,,,,"11.5 dbl, 3e+07 t, $1.6e+09 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(d) hydroxide film, waste lime, calcite in place","within 10 % of best stack, floor = stack, 20% per doubling",,,,,,,,,"21.5 dbl, 3e+10 t, $1.2e+12 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(d) hydroxide film, waste lime, calcite in place","$5, no floor, 20% per doubling",,,,,,,,,"20.8 dbl, 1.8e+10 t, $4.3e+10 (doublings, cumulative tonnes, spending above $5/t)"
+learning,"(d) hydroxide film, waste lime, calcite in place","$5, floor = stack, 20% per doubling",,,,,,,,,never

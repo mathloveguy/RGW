@@ -1,0 +1,219 @@
+architecture,case,usd_per_kwh,line,usd_per_t_gross,tag,basis
+A1 KOH + Ca loop,documented,0.03,contactor capital,38.76,S,"Keith Table 3 contactor, scaled to TPC, CRF 7.5 %"
+A1 KOH + Ca loop,documented,0.03,air-side electricity,0,D,"100 Pa, 75 % capture, fan 0.7"
+A1 KOH + Ca loop,documented,0.03,other capital,85.04,S,Keith Table 3 other lines less compressor
+A1 KOH + Ca loop,documented,0.03,sorbent make-up,0.0,S,included in Keith O&M
+A1 KOH + Ca loop,documented,0.03,regeneration heat,30.84,S,8.81 GJ/t
+A1 KOH + Ca loop,documented,0.03,other electricity,0.0,D,total 0 kWh/t
+A1 KOH + Ca loop,documented,0.03,"labour, upkeep, overhead",55.86,S,Keith O&M $42/t x 1.33
+A1 KOH + Ca loop,documented,0.03,net-to-gross correction,37.15,A,net factor 0.85
+A1 KOH + Ca loop,documented,0.01,contactor capital,38.76,S,"Keith Table 3 contactor, scaled to TPC, CRF 7.5 %"
+A1 KOH + Ca loop,documented,0.01,air-side electricity,0,D,"100 Pa, 75 % capture, fan 0.7"
+A1 KOH + Ca loop,documented,0.01,other capital,85.04,S,Keith Table 3 other lines less compressor
+A1 KOH + Ca loop,documented,0.01,sorbent make-up,0.0,S,included in Keith O&M
+A1 KOH + Ca loop,documented,0.01,regeneration heat,30.84,S,8.81 GJ/t
+A1 KOH + Ca loop,documented,0.01,other electricity,0.0,D,total 0 kWh/t
+A1 KOH + Ca loop,documented,0.01,"labour, upkeep, overhead",55.86,S,Keith O&M $42/t x 1.33
+A1 KOH + Ca loop,documented,0.01,net-to-gross correction,37.15,A,net factor 0.85
+A1 KOH + Ca loop,central,0.03,contactor capital,22.95,S,"Keith Table 3 contactor, scaled to TPC, CRF 7.5 %"
+A1 KOH + Ca loop,central,0.03,air-side electricity,2.07,D,"100 Pa, 75 % capture, fan 0.7"
+A1 KOH + Ca loop,central,0.03,other capital,56.92,S,Keith Table 3 other lines less compressor
+A1 KOH + Ca loop,central,0.03,sorbent make-up,0.0,S,included in Keith O&M
+A1 KOH + Ca loop,central,0.03,regeneration heat,18.38,S,5.25 GJ/t
+A1 KOH + Ca loop,central,0.03,other electricity,5.61,D,total 256 kWh/t
+A1 KOH + Ca loop,central,0.03,"labour, upkeep, overhead",39.9,S,Keith O&M $30/t x 1.33
+A1 KOH + Ca loop,central,0.03,net-to-gross correction,16.2,A,net factor 0.9
+A1 KOH + Ca loop,central,0.01,contactor capital,22.95,S,"Keith Table 3 contactor, scaled to TPC, CRF 7.5 %"
+A1 KOH + Ca loop,central,0.01,air-side electricity,0.69,D,"100 Pa, 75 % capture, fan 0.7"
+A1 KOH + Ca loop,central,0.01,other capital,56.92,S,Keith Table 3 other lines less compressor
+A1 KOH + Ca loop,central,0.01,sorbent make-up,0.0,S,included in Keith O&M
+A1 KOH + Ca loop,central,0.01,regeneration heat,18.38,S,5.25 GJ/t
+A1 KOH + Ca loop,central,0.01,other electricity,1.87,D,total 256 kWh/t
+A1 KOH + Ca loop,central,0.01,"labour, upkeep, overhead",39.9,S,Keith O&M $30/t x 1.33
+A1 KOH + Ca loop,central,0.01,net-to-gross correction,15.63,A,net factor 0.9
+A1 KOH + Ca loop,best,0.03,contactor capital,21.57,S,"Keith Table 3 contactor, scaled to TPC, CRF 7.5 %"
+A1 KOH + Ca loop,best,0.03,air-side electricity,2.07,D,"100 Pa, 75 % capture, fan 0.7"
+A1 KOH + Ca loop,best,0.03,other capital,53.49,S,Keith Table 3 other lines less compressor
+A1 KOH + Ca loop,best,0.03,sorbent make-up,0.0,S,included in Keith O&M
+A1 KOH + Ca loop,best,0.03,regeneration heat,18.38,S,5.25 GJ/t
+A1 KOH + Ca loop,best,0.03,other electricity,3.24,D,total 177 kWh/t
+A1 KOH + Ca loop,best,0.03,"labour, upkeep, overhead",28.75,S,Keith O&M $23/t x 1.25
+A1 KOH + Ca loop,best,0.03,net-to-gross correction,6.71,A,net factor 0.95
+A1 KOH + Ca loop,best,0.01,contactor capital,21.57,S,"Keith Table 3 contactor, scaled to TPC, CRF 7.5 %"
+A1 KOH + Ca loop,best,0.01,air-side electricity,0.69,D,"100 Pa, 75 % capture, fan 0.7"
+A1 KOH + Ca loop,best,0.01,other capital,45.91,S,Keith Table 3 other lines less compressor and oxygen plant
+A1 KOH + Ca loop,best,0.01,sorbent make-up,0.0,S,included in Keith O&M
+A1 KOH + Ca loop,best,0.01,regeneration heat,12.5,S,4.5 GJ/t
+A1 KOH + Ca loop,best,0.01,other electricity,0.08,D,total 77 kWh/t
+A1 KOH + Ca loop,best,0.01,"labour, upkeep, overhead",28.75,S,Keith O&M $23/t x 1.25
+A1 KOH + Ca loop,best,0.01,net-to-gross correction,5.76,A,net factor 0.95
+A2 KOH + waste-mineral sink,documented,0.03,contactor capital,38.76,S,Keith Table 3 contactor
+A2 KOH + waste-mineral sink,documented,0.03,air-side electricity,3.1,D,150 Pa
+A2 KOH + waste-mineral sink,documented,0.03,other capital,41.95,A,causticiser/filter share of Keith Table 3; best halves it
+A2 KOH + waste-mineral sink,documented,0.03,sorbent make-up,8,A,KOH loss and water
+A2 KOH + waste-mineral sink,documented,0.03,regeneration: waste alkali,50,A,"1.7 t Ca(OH)2-equivalent per t CO2, delivered and handled"
+A2 KOH + waste-mineral sink,documented,0.03,other electricity,2.4,A,"pumps, causticiser, solids"
+A2 KOH + waste-mineral sink,documented,0.03,"labour, upkeep, overhead",39.9,A,scaled down from Keith $30/t
+A2 KOH + waste-mineral sink,documented,0.03,net-to-gross correction,32.49,A,net factor 0.85
+A2 KOH + waste-mineral sink,documented,0.01,contactor capital,38.76,S,Keith Table 3 contactor
+A2 KOH + waste-mineral sink,documented,0.01,air-side electricity,1.03,D,150 Pa
+A2 KOH + waste-mineral sink,documented,0.01,other capital,41.95,A,causticiser/filter share of Keith Table 3; best halves it
+A2 KOH + waste-mineral sink,documented,0.01,sorbent make-up,8,A,KOH loss and water
+A2 KOH + waste-mineral sink,documented,0.01,regeneration: waste alkali,50,A,"1.7 t Ca(OH)2-equivalent per t CO2, delivered and handled"
+A2 KOH + waste-mineral sink,documented,0.01,other electricity,0.8,A,"pumps, causticiser, solids"
+A2 KOH + waste-mineral sink,documented,0.01,"labour, upkeep, overhead",39.9,A,scaled down from Keith $30/t
+A2 KOH + waste-mineral sink,documented,0.01,net-to-gross correction,31.84,A,net factor 0.85
+A2 KOH + waste-mineral sink,central,0.03,contactor capital,22.95,S,Keith Table 3 contactor
+A2 KOH + waste-mineral sink,central,0.03,air-side electricity,2.07,D,100 Pa
+A2 KOH + waste-mineral sink,central,0.03,other capital,29.76,A,causticiser/filter share of Keith Table 3; best halves it
+A2 KOH + waste-mineral sink,central,0.03,sorbent make-up,5,A,KOH loss and water
+A2 KOH + waste-mineral sink,central,0.03,regeneration: waste alkali,15,A,"1.7 t Ca(OH)2-equivalent per t CO2, delivered and handled"
+A2 KOH + waste-mineral sink,central,0.03,other electricity,1.5,A,"pumps, causticiser, solids"
+A2 KOH + waste-mineral sink,central,0.03,"labour, upkeep, overhead",26.6,A,scaled down from Keith $30/t
+A2 KOH + waste-mineral sink,central,0.03,net-to-gross correction,11.43,A,net factor 0.9
+A2 KOH + waste-mineral sink,central,0.01,contactor capital,22.95,S,Keith Table 3 contactor
+A2 KOH + waste-mineral sink,central,0.01,air-side electricity,0.69,D,100 Pa
+A2 KOH + waste-mineral sink,central,0.01,other capital,29.76,A,causticiser/filter share of Keith Table 3; best halves it
+A2 KOH + waste-mineral sink,central,0.01,sorbent make-up,5,A,KOH loss and water
+A2 KOH + waste-mineral sink,central,0.01,regeneration: waste alkali,15,A,"1.7 t Ca(OH)2-equivalent per t CO2, delivered and handled"
+A2 KOH + waste-mineral sink,central,0.01,other electricity,0.5,A,"pumps, causticiser, solids"
+A2 KOH + waste-mineral sink,central,0.01,"labour, upkeep, overhead",26.6,A,scaled down from Keith $30/t
+A2 KOH + waste-mineral sink,central,0.01,net-to-gross correction,11.17,A,net factor 0.9
+A2 KOH + waste-mineral sink,best,0.03,contactor capital,21.57,S,Keith Table 3 contactor
+A2 KOH + waste-mineral sink,best,0.03,air-side electricity,1.45,D,70 Pa
+A2 KOH + waste-mineral sink,best,0.03,other capital,14.46,A,causticiser/filter share of Keith Table 3; best halves it
+A2 KOH + waste-mineral sink,best,0.03,sorbent make-up,2,A,KOH loss and water
+A2 KOH + waste-mineral sink,best,0.03,regeneration: waste alkali,0,A,"1.7 t Ca(OH)2-equivalent per t CO2, delivered and handled"
+A2 KOH + waste-mineral sink,best,0.03,other electricity,0.75,A,"pumps, causticiser, solids"
+A2 KOH + waste-mineral sink,best,0.03,"labour, upkeep, overhead",12.5,A,scaled down from Keith $30/t
+A2 KOH + waste-mineral sink,best,0.03,net-to-gross correction,2.77,A,net factor 0.95
+A2 KOH + waste-mineral sink,best,0.01,contactor capital,21.57,S,Keith Table 3 contactor
+A2 KOH + waste-mineral sink,best,0.01,air-side electricity,0.48,D,70 Pa
+A2 KOH + waste-mineral sink,best,0.01,other capital,14.46,A,causticiser/filter share of Keith Table 3; best halves it
+A2 KOH + waste-mineral sink,best,0.01,sorbent make-up,2,A,KOH loss and water
+A2 KOH + waste-mineral sink,best,0.01,regeneration: waste alkali,0,A,"1.7 t Ca(OH)2-equivalent per t CO2, delivered and handled"
+A2 KOH + waste-mineral sink,best,0.01,other electricity,0.25,A,"pumps, causticiser, solids"
+A2 KOH + waste-mineral sink,best,0.01,"labour, upkeep, overhead",12.5,A,scaled down from Keith $30/t
+A2 KOH + waste-mineral sink,best,0.01,net-to-gross correction,2.7,A,net factor 0.95
+B solid amine TVSA,documented,0.03,"all capital (contactor, sorbent bed, NGCC steam and power, BOP)",416.02,S,"NETL Exhibit 5-16, 100 kt/yr"
+B solid amine TVSA,documented,0.03,fixed O&M,182.55,S,NETL Exhibit 5-16
+B solid amine TVSA,documented,0.03,variable O&M incl. sorbent,76.75,S,NETL Exhibit 5-16
+B solid amine TVSA,documented,0.03,fuel for heat and power,142.5,S,"NETL Exhibit 5-16 (gas, not the $/kWh case)"
+B solid amine TVSA,documented,0.03,net-to-gross correction,0.0,A,net factor 1.0
+B solid amine TVSA,documented,0.01,"all capital (contactor, sorbent bed, NGCC steam and power, BOP)",416.02,S,"NETL Exhibit 5-16, 100 kt/yr"
+B solid amine TVSA,documented,0.01,fixed O&M,182.55,S,NETL Exhibit 5-16
+B solid amine TVSA,documented,0.01,variable O&M incl. sorbent,76.75,S,NETL Exhibit 5-16
+B solid amine TVSA,documented,0.01,fuel for heat and power,142.5,S,"NETL Exhibit 5-16 (gas, not the $/kWh case)"
+B solid amine TVSA,documented,0.01,net-to-gross correction,0.0,A,net factor 1.0
+B solid amine TVSA,central,0.03,contactor capital,37.5,A,"$500/t-yr contactor, vessels, vacuum, valves"
+B solid amine TVSA,central,0.03,air-side electricity,7.5,S,NAS range 0.55-1.12 GJ/t via NETL Exhibit 2-3
+B solid amine TVSA,central,0.03,sorbent make-up,105.35,D,"0.8 mol/kg, 1.0 h, 1.5 yr, $40/kg"
+B solid amine TVSA,central,0.03,regeneration heat,14.33,D,4.3 GJ/t by heat pump COP 2.5
+B solid amine TVSA,central,0.03,other electricity,1.5,A,"vacuum, pumps"
+B solid amine TVSA,central,0.03,other capital (heat pump),7.84,D,$700/kWth
+B solid amine TVSA,central,0.03,"labour, upkeep, overhead",32.4,A,labour plus share of capital
+B solid amine TVSA,central,0.03,net-to-gross correction,22.94,A,net factor 0.9
+B solid amine TVSA,central,0.01,contactor capital,37.5,A,"$500/t-yr contactor, vessels, vacuum, valves"
+B solid amine TVSA,central,0.01,air-side electricity,2.5,S,NAS range 0.55-1.12 GJ/t via NETL Exhibit 2-3
+B solid amine TVSA,central,0.01,sorbent make-up,105.35,D,"0.8 mol/kg, 1.0 h, 1.5 yr, $40/kg"
+B solid amine TVSA,central,0.01,regeneration heat,4.78,D,4.3 GJ/t by heat pump COP 2.5
+B solid amine TVSA,central,0.01,other electricity,0.5,A,"vacuum, pumps"
+B solid amine TVSA,central,0.01,other capital (heat pump),7.84,D,$700/kWth
+B solid amine TVSA,central,0.01,"labour, upkeep, overhead",32.4,A,labour plus share of capital
+B solid amine TVSA,central,0.01,net-to-gross correction,21.21,A,net factor 0.9
+B solid amine TVSA,best,0.03,contactor capital,11.25,A,"$150/t-yr contactor, vessels, vacuum, valves"
+B solid amine TVSA,best,0.03,air-side electricity,4.65,S,NAS range 0.55-1.12 GJ/t via NETL Exhibit 2-3
+B solid amine TVSA,best,0.03,sorbent make-up,7.32,D,"1.2 mol/kg, 0.75 h, 5.0 yr, $15/kg"
+B solid amine TVSA,best,0.03,regeneration heat,11.33,D,3.4 GJ/t by heat pump COP 2.5
+B solid amine TVSA,best,0.03,other electricity,0.45,A,"vacuum, pumps"
+B solid amine TVSA,best,0.03,other capital (heat pump),3.54,D,$400/kWth
+B solid amine TVSA,best,0.03,"labour, upkeep, overhead",9.48,A,labour plus share of capital
+B solid amine TVSA,best,0.03,net-to-gross correction,2.53,A,net factor 0.95
+B solid amine TVSA,best,0.01,contactor capital,11.25,A,"$150/t-yr contactor, vessels, vacuum, valves"
+B solid amine TVSA,best,0.01,air-side electricity,1.55,S,NAS range 0.55-1.12 GJ/t via NETL Exhibit 2-3
+B solid amine TVSA,best,0.01,sorbent make-up,7.32,D,"1.2 mol/kg, 0.75 h, 5.0 yr, $15/kg"
+B solid amine TVSA,best,0.01,regeneration heat,3.78,D,3.4 GJ/t by heat pump COP 2.5
+B solid amine TVSA,best,0.01,other electricity,0.15,A,"vacuum, pumps"
+B solid amine TVSA,best,0.01,other capital (heat pump),3.54,D,$400/kWth
+B solid amine TVSA,best,0.01,"labour, upkeep, overhead",9.48,A,labour plus share of capital
+B solid amine TVSA,best,0.01,net-to-gross correction,1.95,A,net factor 0.95
+C moisture swing to solution,documented,0.03,all capture lines (published total to solution),670.0,S,arXiv 2508.02650 practical case
+C moisture swing to solution,documented,0.03,net-to-gross correction,0.0,A,net factor 1.0
+C moisture swing to solution,documented,0.01,all capture lines (published total to solution),670.0,S,arXiv 2508.02650 practical case
+C moisture swing to solution,documented,0.01,net-to-gross correction,0.0,A,net factor 1.0
+C moisture swing to solution,central,0.03,contactor capital,22.5,A,$300/t-yr conveyor/frames; Flory aspirational about $100
+C moisture swing to solution,central,0.03,air-side electricity,0.0,A,natural wind
+C moisture swing to solution,central,0.03,sorbent make-up,100.89,D,"0.7 mol/kg, 2.0 h, 3 yr, $20/kg"
+C moisture swing to solution,central,0.03,"regeneration electricity (conveying, pumping)",4.8,S,"Flory Table S7: 6-38 aspirational, 160-800 practical kWh"
+C moisture swing to solution,central,0.03,water and solution make-up,13,D,"5,700 L/t aspirational [S]"
+C moisture swing to solution,central,0.03,"labour, upkeep, overhead",31.41,A,"Flory labour $27/t at 100 kt, scaled"
+C moisture swing to solution,central,0.03,net-to-gross correction,30.46,A,net factor 0.85
+C moisture swing to solution,central,0.01,contactor capital,22.5,A,$300/t-yr conveyor/frames; Flory aspirational about $100
+C moisture swing to solution,central,0.01,air-side electricity,0.0,A,natural wind
+C moisture swing to solution,central,0.01,sorbent make-up,100.89,D,"0.7 mol/kg, 2.0 h, 3 yr, $20/kg"
+C moisture swing to solution,central,0.01,"regeneration electricity (conveying, pumping)",1.6,S,"Flory Table S7: 6-38 aspirational, 160-800 practical kWh"
+C moisture swing to solution,central,0.01,water and solution make-up,13,D,"5,700 L/t aspirational [S]"
+C moisture swing to solution,central,0.01,"labour, upkeep, overhead",31.41,A,"Flory labour $27/t at 100 kt, scaled"
+C moisture swing to solution,central,0.01,net-to-gross correction,29.9,A,net factor 0.85
+C moisture swing to solution,best,0.03,contactor capital,7.5,A,$100/t-yr conveyor/frames; Flory aspirational about $100
+C moisture swing to solution,best,0.03,air-side electricity,0.0,A,natural wind
+C moisture swing to solution,best,0.03,sorbent make-up,4.24,D,"1.0 mol/kg, 1.0 h, 10 yr, $7/kg"
+C moisture swing to solution,best,0.03,"regeneration electricity (conveying, pumping)",0.3,S,"Flory Table S7: 6-38 aspirational, 160-800 practical kWh"
+C moisture swing to solution,best,0.03,water and solution make-up,2.5,D,"5,700 L/t aspirational [S]"
+C moisture swing to solution,best,0.03,"labour, upkeep, overhead",7.48,A,"Flory labour $27/t at 100 kt, scaled"
+C moisture swing to solution,best,0.03,net-to-gross correction,1.41,A,net factor 0.94
+C moisture swing to solution,best,0.01,contactor capital,7.5,A,$100/t-yr conveyor/frames; Flory aspirational about $100
+C moisture swing to solution,best,0.01,air-side electricity,0.0,A,natural wind
+C moisture swing to solution,best,0.01,sorbent make-up,4.24,D,"1.0 mol/kg, 1.0 h, 10 yr, $7/kg"
+C moisture swing to solution,best,0.01,"regeneration electricity (conveying, pumping)",0.1,S,"Flory Table S7: 6-38 aspirational, 160-800 practical kWh"
+C moisture swing to solution,best,0.01,water and solution make-up,2.5,D,"5,700 L/t aspirational [S]"
+C moisture swing to solution,best,0.01,"labour, upkeep, overhead",7.48,A,"Flory labour $27/t at 100 kt, scaled"
+C moisture swing to solution,best,0.01,net-to-gross correction,1.39,A,net factor 0.94
+D passive lime looping,documented,0.03,"contactor capital (trays, plot, handling)",112.5,A,$1500/t-yr
+D passive lime looping,documented,0.03,air-side energy,0.0,A,natural wind
+D passive lime looping,documented,0.03,sorbent make-up,15,A,lime loss
+D passive lime looping,documented,0.03,regeneration heat,22.75,D,6.5 GJ/t; CaCO3 minimum 4.05
+D passive lime looping,documented,0.03,"other capital (calciner, hydrator)",18.75,A,cf. Keith calciner-slaker
+D passive lime looping,documented,0.03,other electricity,7.5,A,handling; O2 if gas
+D passive lime looping,documented,0.03,"labour, upkeep, overhead",60,A,
+D passive lime looping,documented,0.03,net-to-gross correction,41.74,A,net factor 0.85
+D passive lime looping,documented,0.01,"contactor capital (trays, plot, handling)",112.5,A,$1500/t-yr
+D passive lime looping,documented,0.01,air-side energy,0.0,A,natural wind
+D passive lime looping,documented,0.01,sorbent make-up,15,A,lime loss
+D passive lime looping,documented,0.01,regeneration heat,18.06,D,6.5 GJ/t; CaCO3 minimum 4.05
+D passive lime looping,documented,0.01,"other capital (calciner, hydrator)",18.75,A,cf. Keith calciner-slaker
+D passive lime looping,documented,0.01,other electricity,1.5,A,handling; O2 if gas
+D passive lime looping,documented,0.01,"labour, upkeep, overhead",60,A,
+D passive lime looping,documented,0.01,net-to-gross correction,39.85,A,net factor 0.85
+D passive lime looping,central,0.03,"contactor capital (trays, plot, handling)",37.5,A,$500/t-yr
+D passive lime looping,central,0.03,air-side energy,0.0,A,natural wind
+D passive lime looping,central,0.03,sorbent make-up,6,A,lime loss
+D passive lime looping,central,0.03,regeneration heat,18.38,D,5.25 GJ/t; CaCO3 minimum 4.05
+D passive lime looping,central,0.03,"other capital (calciner, hydrator)",11.25,A,cf. Keith calciner-slaker
+D passive lime looping,central,0.03,other electricity,5.4,A,handling; O2 if gas
+D passive lime looping,central,0.03,"labour, upkeep, overhead",30,A,
+D passive lime looping,central,0.03,net-to-gross correction,12.06,A,net factor 0.9
+D passive lime looping,central,0.01,"contactor capital (trays, plot, handling)",37.5,A,$500/t-yr
+D passive lime looping,central,0.01,air-side energy,0.0,A,natural wind
+D passive lime looping,central,0.01,sorbent make-up,6,A,lime loss
+D passive lime looping,central,0.01,regeneration heat,14.58,D,5.25 GJ/t; CaCO3 minimum 4.05
+D passive lime looping,central,0.01,"other capital (calciner, hydrator)",11.25,A,cf. Keith calciner-slaker
+D passive lime looping,central,0.01,other electricity,0.8,A,handling; O2 if gas
+D passive lime looping,central,0.01,"labour, upkeep, overhead",30,A,
+D passive lime looping,central,0.01,net-to-gross correction,11.13,A,net factor 0.9
+D passive lime looping,best,0.03,"contactor capital (trays, plot, handling)",11.25,A,$150/t-yr
+D passive lime looping,best,0.03,air-side energy,0.0,A,natural wind
+D passive lime looping,best,0.03,sorbent make-up,2,A,lime loss
+D passive lime looping,best,0.03,regeneration heat,15.75,D,4.5 GJ/t; CaCO3 minimum 4.05
+D passive lime looping,best,0.03,"other capital (calciner, hydrator)",6.75,A,cf. Keith calciner-slaker
+D passive lime looping,best,0.03,other electricity,3.9,A,handling; O2 if gas
+D passive lime looping,best,0.03,"labour, upkeep, overhead",15,A,
+D passive lime looping,best,0.03,net-to-gross correction,2.88,A,net factor 0.95
+D passive lime looping,best,0.01,"contactor capital (trays, plot, handling)",11.25,A,$150/t-yr
+D passive lime looping,best,0.01,air-side energy,0.0,A,natural wind
+D passive lime looping,best,0.01,sorbent make-up,2,A,lime loss
+D passive lime looping,best,0.01,regeneration heat,12.5,D,4.5 GJ/t; CaCO3 minimum 4.05
+D passive lime looping,best,0.01,"other capital (calciner, hydrator)",6.75,A,cf. Keith calciner-slaker
+D passive lime looping,best,0.01,other electricity,0.3,A,handling; O2 if gas
+D passive lime looping,best,0.01,"labour, upkeep, overhead",15,A,
+D passive lime looping,best,0.01,net-to-gross correction,2.52,A,net factor 0.95

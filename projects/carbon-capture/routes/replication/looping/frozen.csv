@@ -1,0 +1,10 @@
+variant,case,usd_per_net_t,net_factor,frozen_at
+caoh2_oxyfuel,documented,943.5,0.547,2026-12-31 05:10:11 KST
+caoh2_oxyfuel,central,360.3,0.785,2026-12-31 05:10:11 KST
+caoh2_oxyfuel,best,172.5,0.936,2026-12-31 05:10:11 KST
+mgo_oxyfuel,documented,8069.1,0.218,2026-12-31 05:10:11 KST
+mgo_oxyfuel,central,622.8,0.779,2026-12-31 05:10:11 KST
+mgo_oxyfuel,best,169.4,0.944,2026-12-31 05:10:11 KST
+caoh2_electric,documented,nan,-0.114,2026-12-31 05:10:11 KST
+caoh2_electric,central,633.6,0.505,2026-12-31 05:10:11 KST
+caoh2_electric,best,179.6,0.937,2026-12-31 05:10:11 KST

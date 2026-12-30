@@ -1,0 +1,13 @@
+item,key,case,study,reconciled,why
+(a) thinner lifts same area USD/net t,a_cost,worst,over 1000,over 1000,both: no useful gain
+(a) thinner lifts same area USD/net t,a_cost,central,222,350 (220-865),"study gain and sourced practice cost, with one-mine monitoring, an 8 USD fee and a 20 % uncertainty deduction"
+(a) thinner lifts same area USD/net t,a_cost,best,11.6,33 (26-66),"sourced low practice cost and doubled uptake (assumed), 1 sample/ha/y and a 6 USD fee; 26 with the study's gain; 66 with the second-hand Wilson gain"
+(a) thinner lifts 5 % brucite best,a_cost,best,8.7,none,no operating mine with documented 5 % brucite; does not hold
+(b) tilling USD/net t,b_cost,worst,6000 or no gain,no useful removal,both
+(b) tilling USD/net t,b_cost,central,400,420 (to 830),agree; 830 at the hired-dozer rate
+(b) tilling USD/net t,b_cost,best,41,44 (44-130),FPX gain annualised; 63 at the farm rate per pass; 130 if weekly passes are needed
+(c) enzyme or microbes USD/net t,c_cost,worst,no removal,no removal,agree; only field plot is inconclusive
+(c) enzyme or microbes USD/net t,c_cost,central,288,none shown (290-990 if the assumed gain is real),no measured gain; the frozen model credited the whole area but treated 70 %
+(c) enzyme or microbes USD/net t,c_cost,best,8.8,33 (paper only),"same area error corrected, sampling and a 6 USD fee added; doubling of uptake is assumed"
+(a)+(b) world or group gain Mt/yr,family_gain,central,0.12-1.2,0.1-2.5,"agree in order of magnitude; assumed shares; potential, not supply"
+documented supply at 20 USD or less (tailings part) Mt/yr,none,best,0.055,0,"no tailings arrive at the idle mine, the gain is modeled, and the corrected best cost is above 20"

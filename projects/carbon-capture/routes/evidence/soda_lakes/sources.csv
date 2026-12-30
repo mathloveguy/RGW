@@ -1,0 +1,40 @@
+key,url,what_was_read,date_opened,status
+eugster1970,http://www.minsocam.org/MSA/OpenAccess_Publications/MSA_SP_3/MSA_SP3_215-236.pdf,"Eugster 1970, MSA Special Paper 3: Table 1 Magadi and Natron brines, springs; trona accumulation rates",2026-12-31,opened
+godebo,https://www.socminpet.it/files/download/vol-35/godebo.pdf,"Plinius 35: Ethiopian rift lake salinity, pH, arsenic, fluoride",2026-12-31,opened
+grewe,https://publishup.uni-potsdam.de/files/9834/grewe_diss.pdf,"Kenyan rift lakes, fluoride in saline lakes (section 3.1)",2026-12-31,opened
+klemp,https://pangea.stanford.edu/ftp/sklemp/ETHIOPIA/Klemp.JAfES.revised.pdf,Lake Shala volume 36.7 km3; data table did not extract,2026-12-31,opened
+abhe,https://hal-insu.archives-ouvertes.fr/insu-01077019/file/30172.pdf,"Lake Abhe chimneys: lake pH 10, Na 13.3 ppt, site coordinates",2026-12-31,opened
+arxiv,https://arxiv.org/pdf/2406.16451,Djibouti geothermal waters; no Lake Abhe lake-water analysis found,2026-12-31,opened
+monoeir,https://www.monobasinresearch.org/images/mbeir/dchapter3/3b.pdf,Mono Basin EIR 1993 ch. 3B: As 17 mg/L and F 65 mg/L at 100 g/L TDS; alkalinity 24% of TDS,2026-12-31,opened
+mono2023,https://www.waterboards.ca.gov/waterrights/water_issues/programs/mono_lake/docs/2026/john-melack-report.pdf,"2023 monitoring: salinity 69-91 g/kg, evaporation about 1 m/y",2026-12-31,opened
+abert,https://www.nalms.org/wp-content/uploads/2018/09/31-4-9.pdf,Lake Abert ion table and morphometry (also LakeLine 34-3-8),2026-12-31,opened
+natrun,http://real.mtak.hu/88836/1/2128-6939-1-PB.pdf,"Wadi El Natrun water table; units implausible, not used",2026-12-31,opened
+epa,https://www.epa.gov/wqc/national-recommended-water-quality-criteria-aquatic-life-criteria-table,Arsenic saltwater chronic criterion 36 ug/L,2026-12-31,opened
+hybrids,../../hybrids/hybrids.py,"cost lines, Owens and Searles strengths",2026-12-31,opened
+boros2018,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0202205,Eurasian soda lake review; class means only (soda type mean salinity 5 g/L),2026-12-31,opened
+toner2019,https://faculty.washington.edu/dcatling/Toner2019_Phosphate_rich_lakes_OoL_with_Supplement.pdf,opened; no usable alkalinity table extracted,2026-12-31,opened
+search_turkana,https://www.afdb.org/fileadmin/uploads/afdb/Documents/Compliance-Review/REPORT_NOV_2010_S_AVERY_TURKANA_Small_file.pdf,report returned 403; values from search summary,2026-12-31,could_not_open
+azaria,https://phd.mater.uni-mate.hu/621/1/Azaria_Dissertation_doi.pdf,"checker: Table 1, compiled ions and alkalinity of East African lakes (secondary)",2026-12-31,opened
+hamra2024,https://doi.org/10.1007/s10661-024-12573-7,"checker, via PubMed full text PMC11001755: Table 1 El-Hamra lakes, Wadi Natrun; 23 m below sea level",2026-12-31,opened
+van_ions,https://dergipark.org.tr/en/download/article-file/419684,checker: Table 1 Lake Van ions after Degens 1978; level 1648 m; 607 km3,2026-12-31,opened
+van_budget,https://dergipark.org.tr/en/download/article-file/518393,"checker: water budget 1956-2007, rain 1.73, runoff 2.55, evaporation 4.23 km3/y",2026-12-31,opened
+bendimahi,https://dergipark.org.tr/tr/download/article-file/5004000,"checker: Bendimahi stream HCO3 651.6 mg/L mean, 414.8-841.8",2026-12-31,opened
+sarazin2020,https://comptes-rendus.academie-sciences.fr/geoscience/item/10.5802/crgeos.43.pdf,"checker: Dziani Dzaha, Table 4 alkalinity 115 +/- 8 times seawater; area 0.236 km2",2026-12-31,opened
+deocampo2021,https://par.nsf.gov/servlets/purl/10539382,"checker: Magadi core sediments, As to 200 mg/kg; no brine arsenic",2026-12-31,opened
+wiki_coords,https://en.wikipedia.org/wiki/Soda_lake,"checker: coordinates of listed lakes via the site's API; Natron, Magadi and Van pages",2026-12-31,opened
+coastline,https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_coastline.geojson,checker: Natural Earth 50 m coastline for distances,2026-12-31,opened
+tata,https://www.tatachemicals.com/kenya/facilities/lake-magadi-facility,"checker: soda ash from trona at Lake Magadi, wagons to Mombasa; no lease or capacity stated",2026-12-31,opened
+birdlife,https://datazone.birdlife.org/site/factsheet/lake-natron-and-engaruka-basin-iba-tanzania/details,checker: HTTP 429,2026-12-31,could_not_open
+ramsar1080,https://rsis.ramsar.org/ris/1080,checker: service unavailable; information sheet PDF timed out,2026-12-31,could_not_open
+imhoff1979,https://doi.org/10.1080/01490457909377733,"checker: Wadi Natrun, six lakes; 403; abstract from search summary only",2026-12-31,could_not_open
+van,https://link.springer.com/article/10.1007/s10498-008-9049-9,"Lake Van chemistry; repository copy 403, MDPI Life arsenic paper 403; search summaries only",2026-12-31,could_not_open
+search_bogoria,https://anorg-chemie.univie.ac.at/publications/publications-detail/pure/262b2d10-13d4-465b-b693-316137244f08/show/publ/Pure/,Jirsa 2013 abstract via search summary,2026-12-31,could_not_open
+search_natrun,https://link.springer.com/article/10.1007/s11270-023-06637-6,El Bieda salinity from search summary,2026-12-31,could_not_open
+search_lonar,https://cwejournal.org/vol16no1/a-review-on-chemical-and-ecological-status-of-lonar-lake,search summary,2026-12-31,could_not_open
+search_werowrap,https://www.publish.csiro.au/mf/MF9730021,search summary,2026-12-31,could_not_open
+search_texcoco,https://usuarios.geofisica.unam.mx/ihr/files/articles/118.pdf,search summary,2026-12-31,could_not_open
+search_chad,https://horizon.documentation.ird.fr/exl-doc/pleins_textes/cahiers/geologie/17123.pdf,search summary,2026-12-31,could_not_open
+search_tibet,https://doaj.org/article/7361484d3767492280858cdb4c25a9a5,search summary,2026-12-31,could_not_open
+search_searles,https://pmc.ncbi.nlm.nih.gov/articles/PMC1610296,bot check; value from search summary,2026-12-31,could_not_open
+bianchini,https://doi.org/10.3390/min10050453,Ethiopian rift F and As; repository copy 403,2026-12-31,could_not_open
+tanz2025,https://www.sciencedirect.com/science/article/pii/S0009254125005492,Tanzanian alkaline lakes; 403,2026-12-31,could_not_open

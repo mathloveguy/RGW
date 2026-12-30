@@ -1,0 +1,33 @@
+arrangement,item,documented_usd_per_m2_frontal,best_usd_per_m2_frontal,documented_usd_per_t_y,best_usd_per_t_y,life_y,tag,basis
+(a) fixed sheets behind curtains,frame and foundations,24.0,24.0,7.22,5.89,25,S,"heliostat steel and foundations about $24/m2, OSTI 2005683"
+(a) fixed sheets behind curtains,two motorized curtain walls,86.1,26.9,25.90,6.60,10,S,"$4/ft2 (Wisconsin upper) or $1.25/ft2 (1-acre range, Greenhouse Grower)"
+(a) fixed sheets behind curtains,"gas-tight roof, floor, ends",4.1,4.1,1.25,1.02,20,S/A,0.7 m2 per m2 frontal at WSU $0.55/ft2 installed 40-mil HDPE
+(a) fixed sheets behind curtains,edge seals,25.0,3.0,7.52,0.74,10,A,curtains are not sold as gas barriers
+(a) fixed sheets behind curtains,misting and drains,10.0,5.0,3.01,1.23,10,A,no quote
+(a) fixed sheets behind curtains,controls and sensors,20.0,5.0,6.01,1.23,10,A,"one controller of about $1,600 [U] per 100 or 1,000 m2, plus sensors"
+(a) fixed sheets behind curtains,grading and wiring,8.0,4.0,2.41,0.98,25,S/A,"ACES site preparation $2,150 per 268 m2; half at scale"
+(a) fixed sheets behind curtains,SUBTOTAL before indirects,,,53.3,17.7,,D,
+(b) moving curtain,frame and foundations,24.0,24.0,7.22,5.89,25,S,as (a)
+(b) moving curtain,"wet chamber, one quarter of the sheet",15.0,10.0,4.51,2.45,20,A,rigid tunnel with slot seals
+(b) moving curtain,"track, chain, drives",,,646.34,54.75,15,S/D,Flory Table S8 Area 100 less first resin fill
+(b) moving curtain,slot seals,25.0,5.0,7.52,1.23,5,A,wear part
+(b) moving curtain,misting and drains,10.0,5.0,3.01,1.23,10,A,no quote
+(b) moving curtain,controls and sensors,20.0,5.0,6.01,1.23,10,A,as (a)
+(b) moving curtain,grading and wiring,8.0,4.0,2.41,0.98,25,S/A,as (a)
+(b) moving curtain,SUBTOTAL before indirects,,,677.0,67.7,,D,
+(c) panels lowered into a chamber,"mast, guides and foundations",48.0,36.0,14.44,8.83,25,A,1.5 to 2 times (a); must carry panels raised and lowered
+(c) panels lowered into a chamber,winch,149.2,37.3,44.87,9.15,10,S/A,"poultry curtain machine $1,492 (5,000 lb) per 10 or 40 m2 of panel"
+(c) panels lowered into a chamber,sunken chamber with lid,60.0,30.0,18.04,7.36,25,A,about 1.5 m2 of wall per m2 of panel at $20-40/m2
+(c) panels lowered into a chamber,lid seal,10.0,3.0,3.01,0.74,5,A,single compression seal
+(c) panels lowered into a chamber,misting and drains,10.0,5.0,3.01,1.23,10,A,no quote
+(c) panels lowered into a chamber,controls and sensors,20.0,5.0,6.01,1.23,10,A,as (a)
+(c) panels lowered into a chamber,grading and wiring,8.0,4.0,2.41,0.98,25,S/A,as (a)
+(c) panels lowered into a chamber,SUBTOTAL before indirects,,,91.8,29.5,,D,
+common,"loop ducts and blower, 10 kt/y block (documented-worst)",,,,,10-15,S/A,"11.5 m3/s, 1.35 m duct, 500 m out and back, blower $1500/(m3/s)"
+common,sink cover and perforated pipe (documented-worst),,,,,single use,S/A,"$5.92 + $5.00 per m2 over 5 m of bed, 64 kg CO2/m2"
+common,"loop ducts and blower, 10 kt/y block (central)",,,,,10-15,S/A,"11.5 m3/s, 1.35 m duct, 500 m out and back, blower $1000/(m3/s)"
+common,sink cover and perforated pipe (central),,,,,single use,S/A,"$5.92 + $3.00 per m2 over 5 m of bed, 323 kg CO2/m2"
+common,"loop ducts and blower, 10 kt/y block (best defensible)",,,,,10-15,S/A,"4.6 m3/s, 0.86 m duct, 500 m out and back, blower $500/(m3/s)"
+common,sink cover and perforated pipe (best defensible),,,,,single use,S/A,"$1.00 + $1.50 per m2 over 10 m of bed, 1692 kg CO2/m2"
+common,"clean-water plant or supply, tank, pumps",,,,,,S/U,"bought as water, see ledger"
+common,"two CO2 and flow stations, core sampling",,,,,,S/A,in monitoring line

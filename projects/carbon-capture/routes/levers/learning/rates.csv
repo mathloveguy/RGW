@@ -1,0 +1,20 @@
+technology,learning_rate,note,source_key,tag
+solar PV modules 1976-2025,0.273,own endpoint fit,owid,D
+solar PV electricity (Way),0.198,exponent 0.319,way,D
+solar PV installed cost 2010-2023,0.334,p.51,irena,S
+"solar PV, literature mean",0.23,"range 0.10-0.47, Table 1",rubin,S
+onshore wind electricity (Way),0.126,exponent 0.194,way,D
+onshore wind installed 2010-2023,0.226,"0.086 since 1984, p.51",irena,S
+"onshore wind, literature mean",0.12,range -0.11-0.32,rubin,S
+Li-ion batteries (Way),0.211,exponent 0.342,way,D
+PEM electrolyzers (Way),0.086,"exponent 0.129, s.e. 0.067",way,D
+flue-gas desulfurization,0.11,"secondary citation of Rubin 2004, which used five data points; one study found a rising but insignificant trend",iiasa_fgd,S
+SCR NOx control,0.12,secondary citation of Rubin 2004,iiasa_fgd,S
+pulverized coal plant,0.083,range 0.056-0.12,rubin,S
+coal plant with CCS,,"projected 0.011-0.099, no history",rubin,S
+gas combined cycle with CCS,,"projected 0.02-0.07, no history",rubin,S
+nuclear,,negative to 0.06,rubin,S
+large field-built process systems,,"heuristic 0.10-0.15, p.912",young,S
+"DAC, technology Type 1 / 2 / 3",,0.22 / 0.13 / 0.05,sievert_full,S
+DAC capex by design (Young),,0.05-0.19; variable opex 0-0.05,young,S
+"DAC whole system, Sievert to 10 Mt/y",,"0.07 liquid, 0.08 solid, 0.10 CaO; later 0.05-0.07",sievert_full,S

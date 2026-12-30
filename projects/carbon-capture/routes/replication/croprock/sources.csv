@@ -1,0 +1,24 @@
+key,url,what_was_read,date_opened,status
+beerling2024,https://pmc.ncbi.nlm.nih.gov/articles/PMC10907306/,full text (PMC) by checker: 10.5 t CO2/ha; 16 +/- 6 pct of Ca+Mg lost; p80 267 um; strong acids 5.2 pct; cations held on soil sites not accounted for,2026-12-31,opened
+beerling2020,https://eprints.whiterose.ac.uk/163140/44/Supplementary%20Information%2018%20June%202020_final.pdf,text extracted: US mining 6.99/t; spreading 15.18/t; transport tables S10-S12,2026-12-31,opened
+beerling2025,https://pmc.ncbi.nlm.nih.gov/articles/PMC11821523/,full text (PMC XML) by checker: 100-150 USD/t by 2050; 10-25 pct ocean rebound shared by all CDR; further 5 pct backflow; river and ocean losses not necessarily additive,2026-12-31,opened
+li2024,https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2024.1380651/full,page summaries (twice): grinding cost 0.95/1.88/5.81 USD/t and 5.6/11.1/34.2 kg CO2/t at 100/50/10 um,2026-12-31,opened
+mcbride2025,https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2025.1606574/full,"page summaries (partial, twice): 1.1-1.7 pct of maximum; D50 1006 um; one plot per treatment",2026-12-31,opened
+maxbauer2026,https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2025.1657058/full,"page summaries (partial, twice): no basalt signal in three years; coarse basalt; slag signal on acid soil",2026-12-31,opened
+vienne2026,https://bg.copernicus.org/articles/23/1681/2026/,"page summaries (twice): Belfast, Northern Ireland, 40 t/ha, 550 days; no detectable inorganic removal",2026-12-31,opened
+holden2024,https://researchonline.jcu.edu.au/84066/1/84066.pdf,text extracted twice: 0.026 t CO2/ha/y not significant (p = 0.082); most weathering by other acids,2026-12-31,opened
+carbonplan2026,https://carbonplan.org/blog/lithos-first-issuance,"page text by checker, about three quarters: 15676 t; 2990.6 gross and 2362 net; 64 pct implied; above about 90 pct of published rates",2026-12-31,opened
+frontier_price,https://frontierclimate.com/pathway/enhanced-weathering,page text by checker: average 362/t; range 270-500; 333k t contracted,2026-12-31,opened
+wisconsin2025,https://farms.extension.wisc.edu/files/2026/08/Custom-Rates-for-2025-Wisconsin-Farm-Operations.pdf,text extracted: lime application 31.71/ton mean; 22 median,2026-12-31,opened
+strefler2018,https://iopscience.iop.org/article/10.1088/1748-9326/aaa9c4/pdf,text extracted after freeze: road transport 0.05/t-km,2026-12-31,opened
+usgs_stone,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-stone-crushed.pdf,HTTP 403; search excerpt only (about 17.5/t),2026-12-31,could_not_open
+atri2025,https://www.ttnews.com/articles/atri-truck-costs-2025,HTTP 403; search excerpt only (2.336/mile),2026-12-31,could_not_open
+iowa_custom,https://www.no-tillfarmer.com/articles/14239-iowas-average-custom-no-till-rate-increases-by-65-cents-in-2025,HTTP 403; search excerpt only (lime 8/ton),2026-12-31,could_not_open
+bts321,https://www.bts.gov/content/average-freight-revenue-ton-mile,HTTP 403; not used,2026-12-31,could_not_open
+usda_bulk,https://www.ams.usda.gov/sites/default/files/media/DeterminantsofBulkTruckRatesSummary.pdf,HTTP 403; not used,2026-12-31,could_not_open
+kanzaki2023,https://reinhard.gatech.edu/uploads/5/4/1/0/54106417/kanzaki_pnasnexus_2023.pdf,not fetched; search excerpt only: ocean storage about 90 pct,2026-12-31,could_not_open
+netl2024,https://netl.doe.gov/projects/files/Screeninganalysisenhancedweatheringofigneousrocksandindustrialwastematerials_010625.pdf,"full text by checker: Table 1 rock 25, transport 35 for 250 miles, application 6 USD/t, 57 kWh/t at 20 um; Fig 5 cost by weathering rate and potential; process emissions excluded",2026-12-31,opened
+kanzaki2025,https://reinhard.gatech.edu/uploads/5/4/1/0/54106417/kanzaki_2025_environ._res._lett._20_074055.pdf,"text extracted, results section on lags read: US cropland 25/50/75 pct at 5/8/22 years; Southeast 50 pct at 3 years",2026-12-31,opened
+suhrhoff2024,https://goldschmidtabstracts.info/2024/23948.pdf,"abstract, full: lime ions take 10-15 years to reach the Mississippi; 60-90 pct ultimately leave the soil; preliminary",2026-12-31,opened
+zhang2023,https://doi.org/10.1021/acs.est.3c01658,"abstract only, via PubMed: 45-472 USD per net t, mining waste, Midwest",2026-12-31,opened
+lse2024,https://researchonline.lse.ac.uk/id/eprint/129071/,"not opened here; figures taken from the study ancillary note (survey means about 55-270, one answer 5.3 USD/t)",2026-12-31,not_opened

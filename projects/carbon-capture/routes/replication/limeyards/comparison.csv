@@ -1,0 +1,14 @@
+quantity,study_challenge,study_inplace,blind_frozen,reconciled_before_check,checked,note
+"cost central, USD/net t",43.4,76.8,177,222,236,"site, dust, sampling, fee and small-project lines here exceed the study's; uptake per ha similar; water and small project unsupported on either side"
+"cost favorable, USD/net t",5.7 (9.8 spent layer hauled),15.2 (11.6 fee at cost),13.8,11.2,21.5 humid; 25.6 dry,study 5.7 rests on unopened uptake excerpts and a 0.05 USD fee; 15.2 needs full mixing and about 0.13 Mt a year in one programme
+"cost worst, USD/net t",not given,2188,4.15e+03,not rerun,5.61e+03,both say no useful case
+"net uptake central, t CO2/ha/yr",52,33.9,37.4,18.9,11.6,blind moist share 0.65 too high for dry north China (site note)
+"net uptake favorable, t CO2/ha/yr",179,132,113,102,82.9,no field rate for either
+passes per year central,4,8,11,13,7,optimum is flat and set by assumed pass cost and mixing
+"pass cost central, USD/ha",47,93,185,93,93,study nearer: farm disking 38-66; soft-ground multiplier unsupported
+baseline: share additional,0.85 x 0.70 (cement use),100-year passive uptake subtracted,0.9,0.9,passive curve subtracted; x0.7 if 30 % would go to cement,study rightly prices cement use; blind case assumes unsold yards only
+"till depth central, m",0.2,0.25,0.3,0.25,0.25,farm tools reach less than assumed here
+"registry fee central, USD/t",from ../mrv,Isometric 3-30 or Puro,8,8,9.87 (Puro at project size),8 is the calculator example on the Isometric page; agrees in kind
+"yard area used, ha",1400,1000 programme; 2000 class,1250,1250,1250,none documented (carbide_sites); all three are assumptions
+"annual net supply central, Mt CO2",0.073,0.034,0.0468,0.0236,0.0145,all below 0.1 Mt/yr; study counts only sites it assumes to work
+"uptake needed for 5 USD, t CO2/ha/yr",none at central,none at central,none at central (fee 8 > 5),none at central,none at central below 1000; best 620 (10 USD: 227),checked figures let the fee follow tonnes; passes and hectares fixed

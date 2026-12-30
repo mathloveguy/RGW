@@ -1,0 +1,20 @@
+machine,case,study_capture,study_all_in,ruled_capture,ruled_all_in,ruled_all_in_burial_and_monitoring_free,times_5_usd
+humidity-swing resin,documented,844,1290,1023,1518,1024,204.7
+humidity-swing resin,central,148,211,265,365,272,54.4
+humidity-swing resin,best,36,40,37,56,37,7.3
+"hydroxide film, waste lime",documented,670,831,920,1068,951,190.2
+"hydroxide film, waste lime",central,107,143,179,219,183,36.5
+"hydroxide film, waste lime",best,56,67,64,77,59,11.8
+humidity-swing resin,best: water at 1 $/m3,,,,61,,
+humidity-swing resin,best: water at 4.78 $/m3,,,,100,,
+humidity-swing resin,"best: soaked sheet, water at 0.50 $/m3",,,,73,,
+humidity-swing resin,"best: soaked sheet, water at 4.78 $/m3",,,,264,,
+humidity-swing resin,central: resin at 7 $/kg,,,,280,,
+humidity-swing resin,central: soaked sheet,,,,535,,
+humidity-swing resin,"central: dipped bead packets, 100 t/t",,,,880,,
+"hydroxide film, waste lime",best: no lined pad,,,,64,,
+"hydroxide film, waste lime",central: no lined pad,,,,203,,
+humidity-swing resin,best: slag placement free,,,,41,,
+"hydroxide film, waste lime",best: lime and cake hauled at 1.31 $/t,,,,83,,
+humidity-swing resin,"best: water price at which it equals the film, $/m3",,,,2.6,,
+humidity-swing resin,"best: burial and monitoring free, water at 4.78 $/m3",,,,,81,

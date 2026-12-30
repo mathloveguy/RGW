@@ -1,0 +1,145 @@
+item,case,value,unit_or_note,tag
+input_ta,documented_worst,8,"mol alkalinity per kg if fully dissolved; Moras 2024: 12.0+-1.1 mean, 12.7 BOF",S/A
+input_eta,documented_worst,0.7,mol CO2 per mol alkalinity; Moras 2024 uses about 0.8,S/A
+input_precip,documented_worst,0.75,share kept after carbonate crust/precipitation,A
+input_D_mm,documented_worst,20,grain diameter: gravel / crushed 0-10 mm / coarse sand,A
+input_k_um,documented_worst,10,surface retreat per year on a shore; no multi-year measurement found,A
+input_cap,documented_worst,0.6,largest share that can ever dissolve,A
+input_slag,documented_worst,20,USD/t; USGS: cents to far more; all-slag mean 40 USD/t,S/A
+input_process,documented_worst,2,screening/crushing USD/t incl. plant capital,A
+input_load,documented_worst,4,loading and unloading USD/t,A
+input_km,documented_worst,100,haul distance,A
+input_tkm,documented_worst,0.131957,"USD per t-km: truck (worst), barge or rail",D/A
+input_place,documented_worst,8,placing on shore USD/t,A
+input_rework,documented_worst,2,re-working USD/t,A
+input_ovh,documented_worst,0.25,"staff, overhead, insurance, permits, lease as share of operations",A
+input_ef_tkm,documented_worst,0.1,"kg CO2e per t-km; GLEC road 0.100, rail 0.018, barge 0.010",U/A
+input_ef_hand,documented_worst,6,"kg CO2e per t slag: loading, crushing, placing",A
+input_baseline,documented_worst,0.03,t CO2/t the slag would take up anyway (Pullin 2019: about 3% in a heap),A
+input_displace,documented_worst,0.03,t CO2/t from replacing the slag's present use,A
+input_mrv_fix,documented_worst,1e+07,"USD/yr monitoring, modelling, ecology, permitting",A
+input_registry,documented_worst,10,USD per net t verification and issuance,U
+fraction_dissolved_1y,documented_worst,0.0030,share,D from A
+cost_time_charged_1y,documented_worst,no removal,USD/net t,D
+cost_uncharged_1y,documented_worst,no removal,USD/net t,D
+fraction_dissolved_10y,documented_worst,0.0297,share,D from A
+cost_time_charged_10y,documented_worst,no removal,USD/net t,D
+cost_uncharged_10y,documented_worst,no removal,USD/net t,D
+fraction_dissolved_30y,documented_worst,0.0873,share,D from A
+cost_time_charged_30y,documented_worst,no removal,USD/net t,D
+cost_uncharged_30y,documented_worst,no removal,USD/net t,D
+cost_per_t_slag_10y,documented_worst,61.4946,,D
+potential_10y,documented_worst,0.1848,,D
+net_t_per_t_10y,documented_worst,-0.0705,,D
+net_factor_10y,documented_worst,-12.8465,,D
+slag_Mt_10y,documented_worst,no removal,,D
+mrv_10y,documented_worst,20.0000,,D
+input_ta,central,10,"mol alkalinity per kg if fully dissolved; Moras 2024: 12.0+-1.1 mean, 12.7 BOF",S/A
+input_eta,central,0.8,mol CO2 per mol alkalinity; Moras 2024 uses about 0.8,S/A
+input_precip,central,0.9,share kept after carbonate crust/precipitation,A
+input_D_mm,central,5,grain diameter: gravel / crushed 0-10 mm / coarse sand,A
+input_k_um,central,30,surface retreat per year on a shore; no multi-year measurement found,A
+input_cap,central,0.75,largest share that can ever dissolve,A
+input_slag,central,5,USD/t; USGS: cents to far more; all-slag mean 40 USD/t,S/A
+input_process,central,3,screening/crushing USD/t incl. plant capital,A
+input_load,central,3,loading and unloading USD/t,A
+input_km,central,150,haul distance,A
+input_tkm,central,0.03,"USD per t-km: truck (worst), barge or rail",D/A
+input_place,central,3,placing on shore USD/t,A
+input_rework,central,1,re-working USD/t,A
+input_ovh,central,0.15,"staff, overhead, insurance, permits, lease as share of operations",A
+input_ef_tkm,central,0.02,"kg CO2e per t-km; GLEC road 0.100, rail 0.018, barge 0.010",U/A
+input_ef_hand,central,4,"kg CO2e per t slag: loading, crushing, placing",A
+input_baseline,central,0.012,t CO2/t the slag would take up anyway (Pullin 2019: about 3% in a heap),A
+input_displace,central,0.005,t CO2/t from replacing the slag's present use,A
+input_mrv_fix,central,4e+06,"USD/yr monitoring, modelling, ecology, permitting",A
+input_registry,central,3,USD per net t verification and issuance,U
+fraction_dissolved_1y,central,0.0356,share,D from A
+cost_time_charged_1y,central,no removal,USD/net t,D
+cost_uncharged_1y,central,no removal,USD/net t,D
+fraction_dissolved_10y,central,0.3185,share,D from A
+cost_time_charged_10y,central,491.22,USD/net t,D
+cost_uncharged_10y,central,298.58,USD/net t,D
+fraction_dissolved_30y,central,0.7379,share,D from A
+cost_time_charged_30y,central,281.90,USD/net t,D
+cost_uncharged_30y,central,113.91,USD/net t,D
+cost_per_t_slag_10y,central,22.4250,,D
+potential_10y,central,0.3168,,D
+net_t_per_t_10y,central,0.0769,,D
+net_factor_10y,central,0.7622,,D
+slag_Mt_10y,central,13.0023,,D
+mrv_10y,central,7.0000,,D
+shore_km_per_year,central,1300,km,D from A
+hectares_per_year,central,6501,ha,D from A
+input_ta,favorable,12.7,"mol alkalinity per kg if fully dissolved; Moras 2024: 12.0+-1.1 mean, 12.7 BOF",S/A
+input_eta,favorable,0.85,mol CO2 per mol alkalinity; Moras 2024 uses about 0.8,S/A
+input_precip,favorable,1,share kept after carbonate crust/precipitation,A
+input_D_mm,favorable,2,grain diameter: gravel / crushed 0-10 mm / coarse sand,A
+input_k_um,favorable,50,surface retreat per year on a shore; no multi-year measurement found,A
+input_cap,favorable,0.9,largest share that can ever dissolve,A
+input_slag,favorable,0,USD/t; USGS: cents to far more; all-slag mean 40 USD/t,S/A
+input_process,favorable,3.5,screening/crushing USD/t incl. plant capital,A
+input_load,favorable,2,loading and unloading USD/t,A
+input_km,favorable,30,haul distance,A
+input_tkm,favorable,0.03,"USD per t-km: truck (worst), barge or rail",D/A
+input_place,favorable,1.5,placing on shore USD/t,A
+input_rework,favorable,0,re-working USD/t,A
+input_ovh,favorable,0.1,"staff, overhead, insurance, permits, lease as share of operations",A
+input_ef_tkm,favorable,0.015,"kg CO2e per t-km; GLEC road 0.100, rail 0.018, barge 0.010",U/A
+input_ef_hand,favorable,2.5,"kg CO2e per t slag: loading, crushing, placing",A
+input_baseline,favorable,0.005,t CO2/t the slag would take up anyway (Pullin 2019: about 3% in a heap),A
+input_displace,favorable,0,t CO2/t from replacing the slag's present use,A
+input_mrv_fix,favorable,2e+06,"USD/yr monitoring, modelling, ecology, permitting",A
+input_registry,favorable,1,USD per net t verification and issuance,U
+fraction_dissolved_1y,favorable,0.1426,share,D from A
+cost_time_charged_1y,favorable,160.81,USD/net t,D
+cost_uncharged_1y,favorable,148.33,USD/net t,D
+fraction_dissolved_10y,favorable,0.8750,share,D from A
+cost_time_charged_10y,favorable,32.05,USD/net t,D
+cost_uncharged_10y,favorable,24.32,USD/net t,D
+fraction_dissolved_30y,favorable,0.9000,share,D from A
+cost_time_charged_30y,favorable,31.53,USD/net t,D
+cost_uncharged_30y,favorable,23.71,USD/net t,D
+cost_per_t_slag_10y,favorable,8.6900,,D
+potential_10y,favorable,0.4750,,D
+net_t_per_t_10y,favorable,0.4077,,D
+net_factor_10y,favorable,0.9809,,D
+slag_Mt_10y,favorable,2.4530,,D
+mrv_10y,favorable,3.0000,,D
+shore_km_per_year,favorable,245,km,D from A
+hectares_per_year,favorable,1227,ha,D from A
+swing_ta,central,702.37 / 350.44,worst/favorable value; base 491.22,D
+swing_eta,central,604.64 / 449.26,worst/favorable value; base 491.22,D
+swing_precip,central,655.26 / 421.33,worst/favorable value; base 491.22,D
+swing_D_mm,central,no removal / 186.70,worst/favorable value; base 491.22,D
+swing_k_um,central,18920.11 / 271.13,worst/favorable value; base 491.22,D
+swing_cap,central,491.22 / 491.22,worst/favorable value; base 491.22,D
+swing_slag,central,863.70 / 367.06,worst/favorable value; base 491.22,D
+swing_process,central,466.39 / 503.64,worst/favorable value; base 491.22,D
+swing_load,central,516.05 / 466.39,worst/favorable value; base 491.22,D
+swing_km,central,444.53 / 382.37,worst/favorable value; base 491.22,D
+swing_tkm,central,870.99 / 491.22,worst/favorable value; base 491.22,D
+swing_place,central,615.38 / 453.98,worst/favorable value; base 491.22,D
+swing_rework,central,516.05 / 466.39,worst/favorable value; base 491.22,D
+swing_ovh,central,533.33 / 470.17,worst/favorable value; base 491.22,D
+swing_ef_tkm,central,660.57 / 483.51,worst/favorable value; base 491.22,D
+swing_ef_hand,central,513.08 / 476.03,worst/favorable value; base 491.22,D
+swing_baseline,central,799.09 / 427.64,worst/favorable value; base 491.22,D
+swing_displace,central,1059.26 / 444.04,worst/favorable value; base 491.22,D
+swing_mrv_fix,central,497.22 / 489.22,worst/favorable value; base 491.22,D
+swing_registry,central,498.22 / 489.22,worst/favorable value; base 491.22,D
+grain_20mm_k10um,central,no removal,fraction10y 0.030,D from A
+grain_20mm_k30um,central,no removal,fraction10y 0.087,D from A
+grain_20mm_k100um,central,593.67,fraction10y 0.271,D from A
+grain_5mm_k10um,central,22757.67,fraction10y 0.115,D from A
+grain_5mm_k30um,central,493.32,fraction10y 0.319,D from A
+grain_5mm_k100um,central,155.52,fraction10y 0.750,D from A
+grain_2mm_k10um,central,670.51,fraction10y 0.271,D from A
+grain_2mm_k30um,central,192.79,fraction10y 0.657,D from A
+grain_2mm_k100um,central,135.13,fraction10y 0.750,D from A
+grain_0.1mm_k10um,central,159.60,fraction10y 0.750,D from A
+grain_0.1mm_k30um,central,155.27,fraction10y 0.750,D from A
+grain_0.1mm_k100um,central,155.27,fraction10y 0.750,D from A
+favorable_all_reacts_at_once,favorable,21.61,USD/net t,D
+max_cost_per_t_slag_for_5usd,favorable,0.93,USD/t slag,D
+favorable_all_reacts_free_haul_loading,favorable,14.77,USD/net t,D

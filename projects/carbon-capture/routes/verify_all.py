@@ -1,0 +1,468 @@
+#!/usr/bin/env python3
+"""Reproduce every route note and merge their ledgers. Standard library only.
+
+    python3 verify_all.py        (from any working directory)
+
+A "note" is any folder below routes/ that holds a .py script (other than this
+one) or a ledger.csv. New folders are picked up automatically. A folder with a
+script and no ledger.csv is normal: its script is tested and nothing is merged.
+A script that exits 0 and rewrites no CSV (for example a re-analysis waiting for
+a data file) is reported as `ran, wrote no CSV`: it did not fail, and no output
+was compared.
+
+Reproduction: for each script the routes/ tree is copied to a temporary
+directory (so relative layout is preserved), the script runs there with
+`python3 -B`, and every CSV it rewrites is compared byte for byte with the
+committed file. The note folders are never written to. CSVs a script does not
+rewrite are not tested by this. Every script in a folder is run. A CSV that
+differs only in line endings is reported as `line endings only`, apart from a
+real difference.
+
+Outputs, written beside this file:
+  ledger.csv    all note ledgers, with `note`, `row_in_note` and parsed numbers
+  summary.csv   one row per note
+  ledger_thresholds.csv  mechanical listing of ledger rows by cost threshold.
+                It is NOT a supply estimate; do not quote it as supply.
+
+Readings: partial cost, paper case, stacked best case, not durable, not air
+origin, range end, and not removal (the note rules that the row is not a removal
+at all, for example an avoided emission; it outranks the other readings).
+
+Row flags (optional input row_flags.csv: note, route, variant, row_in_note,
+reading, reason) add `reading` and `reading_reason` to ledger.csv. A flag is
+matched on note + route + variant; row_in_note only separates duplicates. A
+flag that matches no row, a flag on a row no longer at or below $5, and a row at
+or below $5 with no flag, are warned.
+
+Superseded rows (optional hand-kept input superseded.csv: note, row_in_note,
+superseded_by, reason, and optionally route, variant). A row that was rebuilt or
+reconciled elsewhere keeps its original figures; ledger.csv marks it in
+`superseded_by`. Entries are matched on note + route + variant when those are
+given (row_in_note separates duplicates), else on note + row_in_note. Entries
+matching no row are warned. summary.csv and ledger_thresholds.csv report both
+`as written` (all rows) and `current` (rows not superseded). "Current" means
+not listed in that file; it does not mean the row is right or checked.
+
+Parsing (original text is kept unchanged in ledger.csv):
+  number, range `a-b` / `a to b` / `a-over b` (low end used for "lowest"),
+  inequality `<N`, `<=N`, `>N`, `>=N` (N used; `>N` does not meet a threshold
+  equal to N), each optionally followed by one comment in parentheses.
+  Anything else is missing and counted in the report. A scale given only as
+  an upper bound (`<N`, `<=N`) is missing.
+
+Threshold listing (mechanical, not supply). Rows flagged `partial cost`,
+`not air origin` or `not removal` are excluded; only flagged rows can be excluded, and flags are
+kept only for rows at or below $5. Rows need a parsed net cost and a parsed scale. Many rows are
+alternatives for the same physical resource (favorable and central variants of
+one route), so they are not added: for each threshold one row is taken per
+(note, route) pair, the cheapest variant that meets the threshold (ties: the
+smaller scale). The total is an upper bound on overlap-free supply ONLY IF
+routes in different notes do not draw on the same resource, which this script
+cannot know (several notes do study the same resources). It also includes
+lower-bound, partial-cost, stacked-best-case and point-source rows exactly as
+the notes recorded them; read the variant and evidence_class columns. Basis
+years are mixed and are not escalated here. Scale is the low end of the stated
+range; cost is the low end of the stated range.
+
+Subsets: all; durability_A (durability_class is A, not A/B or B-C);
+measured_or_documented (tag is S or S/D or starts "S (", or evidence_class
+says measured, contract, transaction, actual spending, reported, field data or
+survey; rows whose evidence_class says assumed, assumptions, no field test or
+model calibrated are excluded). The last subset is a text match, not a review.
+
+Exit status is non-zero only if a script failed to run.
+"""
+import csv
+import os
+import re
+import shutil
+import statistics
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+SELF = Path(__file__).name
+TIMEOUT = 90  # seconds per script
+
+COMMON = ("route variant evidence_class basis_year gross_cost_usd_per_t net_factor "
+          "net_cost_usd_per_net_t lowest_credible_usd_per_net_t durability_class "
+          "scale_mt_per_yr_at_that_cost items_included items_missing binding_constraint "
+          "source_keys tag").split()
+PARSED = ["net_cost_low", "net_cost_high", "lowest_credible_low",
+          "scale_low_mt", "scale_high_mt", "measured_or_documented",
+          "reading", "reading_reason",
+          "superseded_by"]
+THRESHOLDS = (5, 10, 20, 50, 100, 200)
+READINGS = ("partial cost", "paper case", "stacked best case", "not durable",
+            "not air origin", "range end", "not removal")
+EXCLUDED = ("partial cost", "not air origin", "not removal")
+
+NUM = r"-?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?(?:e[+-]?\d+)?"
+RANGE = re.compile(rf"({NUM})(?:\s*(?:-|\u2013|to|-over)\s*({NUM}))?")
+INEQ = re.compile(rf"(<=|>=|<|>)\s*({NUM})")
+
+
+def parse(text):
+    """Return (low, high, operator) or None. high is None if open above."""
+    t = (text or "").strip()
+    t = re.sub(r"\s+\([^()]*\)$", "", t)
+    val = lambda s: float(s.replace(",", ""))
+    m = INEQ.fullmatch(t)
+    if m:
+        op, v = m[1], val(m[2])
+        return (v, v if op[0] == "<" else None, op)
+    m = RANGE.fullmatch(t)
+    if m:
+        lo = val(m[1])
+        hi = val(m[2]) if m[2] else lo
+        if "-over" in t:
+            hi = None
+        if hi is not None and hi < lo:
+            return None
+        return (lo, hi, "")
+    return None
+
+
+def meets(p, threshold):
+    return p is not None and (p[0] < threshold if p[2] == ">" else p[0] <= threshold)
+
+
+def fmt(v):
+    return "" if v is None else f"{v:.10g}"
+
+
+def at_or_below(row, limit=5):
+    """Either cost column is at or below `limit`, including text that starts so."""
+    for c in ("net_cost_usd_per_net_t", "lowest_credible_usd_per_net_t"):
+        text = (row.get(c) or "").strip()
+        p = parse(text)
+        if p:
+            if meets(p, limit):
+                return True
+        else:
+            m = re.match(rf"(?:<=|<)?\s*({NUM})", text)
+            if m and float(m[1].replace(",", "")) <= limit:
+                return True
+    return False
+
+
+def apply_flags(merged):
+    """Set reading/reading_reason from row_flags.csv; return warnings."""
+    warnings = []
+    for r in merged:
+        r["reading"] = r["reading_reason"] = ""
+    path = ROOT / "row_flags.csv"
+    if not path.exists():
+        return ["row_flags.csv not found"]
+    with open(path, newline="", encoding="utf-8-sig") as f:
+        for flag in csv.DictReader(f):
+            key = tuple((flag.get(c) or "").strip() for c in ("note", "route", "variant"))
+            hits = [r for r in merged
+                    if (r["note"], r.get("route", "").strip(), r.get("variant", "").strip()) == key]
+            if len(hits) > 1:
+                hits = [r for r in hits if str(r["row_in_note"]) == flag.get("row_in_note")]
+            if len(hits) != 1:
+                warnings.append(f"flag matches no row: {' | '.join(key)}")
+                continue
+            if flag.get("reading") not in READINGS:
+                warnings.append(f"unknown reading {flag.get('reading')!r}: {' | '.join(key)}")
+            if not at_or_below(hits[0]):
+                warnings.append(f"flag on a row that is not at or below $5: {' | '.join(key)}")
+            hits[0]["reading"] = flag.get("reading") or ""
+            hits[0]["reading_reason"] = flag.get("reason") or ""
+    return warnings
+
+
+def apply_superseded(merged):
+    """Set superseded_by from superseded.csv; return warnings."""
+    warnings = []
+    for r in merged:
+        r["superseded_by"] = ""
+    path = ROOT / "superseded.csv"
+    if not path.exists():
+        return ["superseded.csv not found"]
+    with open(path, newline="", encoding="utf-8-sig") as f:
+        for e in csv.DictReader(f):
+            note, num = (e.get("note") or "").strip(), (e.get("row_in_note") or "").strip()
+            text = tuple((e.get(c) or "").strip() for c in ("route", "variant"))
+            hits = [r for r in merged if r["note"] == note]
+            if any(text):
+                hits = [r for r in hits
+                        if (r.get("route", "").strip(), r.get("variant", "").strip()) == text]
+            if len(hits) > 1 or not any(text):
+                hits = [r for r in hits if str(r["row_in_note"]) == num]
+            if len(hits) != 1:
+                warnings.append(f"superseded entry matches no row: {note} row {num}")
+                continue
+            by = (e.get("superseded_by") or "").strip()
+            if not by or not (ROOT / by).is_dir():
+                warnings.append(f"superseded_by is not a folder: {note} row {num}: {by!r}")
+            hits[0]["superseded_by"] = by
+    return warnings
+
+
+def is_measured(row):
+    ev = (row.get("evidence_class") or "").lower()
+    tag = (row.get("tag") or "").strip()
+    if re.search(r"assum|no field test|model calibrated", ev):
+        return False
+    return (tag in ("S", "S/D") or tag.startswith("S (") or bool(re.search(
+        r"measured|contract|transaction|actual spending|reported|field data|survey", ev)))
+
+
+def find_notes():
+    notes = {}
+    for dirpath, dirs, files in os.walk(ROOT):
+        dirs[:] = sorted(d for d in dirs if d != "__pycache__" and not d.startswith("."))
+        d = Path(dirpath)
+        if d == ROOT:
+            continue
+        scripts = sorted(f for f in files if f.endswith(".py") and f != SELF)
+        if scripts or "ledger.csv" in files:
+            notes[d.relative_to(ROOT).as_posix()] = scripts
+    return dict(sorted(notes.items()))
+
+
+def first_diff(a, b):
+    la, lb = a.split(b"\n"), b.split(b"\n")
+    for i in range(max(len(la), len(lb))):
+        x = la[i] if i < len(la) else None
+        y = lb[i] if i < len(lb) else None
+        if x != y:
+            show = lambda s: "<no line>" if s is None else s.decode("utf-8", "replace")[:160]
+            return f"line {i + 1}: committed {show(x)!r} / regenerated {show(y)!r}"
+    return "bytes differ"
+
+
+def reproduce(note, script):
+    """Return (status, detail, number of CSVs rewritten)."""
+    with tempfile.TemporaryDirectory() as tmp:
+        work = Path(tmp) / "routes"
+        try:
+            shutil.copytree(ROOT, work, ignore=shutil.ignore_patterns("__pycache__", ".*"))
+            for p in work.rglob("*.csv"):
+                os.utime(p, (0, 0))
+        except (OSError, shutil.Error) as e:
+            return "failed", f"copy failed (folder changing?): {str(e)[:160]}", 0
+        try:
+            run = subprocess.run([sys.executable, "-B", script], cwd=work / note,
+                                 capture_output=True, timeout=TIMEOUT)
+        except subprocess.TimeoutExpired:
+            return "failed", f"timed out after {TIMEOUT} s", 0
+        if run.returncode != 0:
+            err = run.stderr.decode("utf-8", "replace").strip().splitlines()
+            return "failed", err[-1] if err else f"exit {run.returncode}", 0
+        written = sorted(p for p in work.rglob("*.csv") if p.stat().st_mtime > 1)
+        problems, endings = [], []
+        for p in written:
+            rel = p.relative_to(work)
+            orig = ROOT / rel
+            if not orig.exists():
+                problems.append(f"{rel}: not committed")
+                continue
+            a, b = orig.read_bytes(), p.read_bytes()
+            if a == b:
+                continue
+            norm = lambda x: x.replace(b"\r\n", b"\n").replace(b"\r", b"\n")
+            if norm(a) == norm(b):
+                endings.append(str(rel))
+            else:
+                problems.append(f"{rel}: {first_diff(norm(a), norm(b))}")
+        if problems:
+            return "differs", "; ".join(problems), len(written)
+        if endings:
+            return "line endings only", ", ".join(endings), len(written)
+        if not written:
+            return "ran, wrote no CSV", "exit 0; nothing to compare", 0
+        return "reproduced", "", len(written)
+
+
+def write(name, header, rows):
+    with open(ROOT / name, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=header, lineterminator="\n", restval="")
+        w.writeheader()
+        w.writerows(rows)
+
+
+def main():
+    notes = find_notes()
+    print(f"{len(notes)} note folders")
+
+    status, failed = {}, False
+    for note, scripts in notes.items():
+        results = []
+        for script in scripts:
+            st, detail, n = reproduce(note, script)
+            results.append(st)
+            failed |= st == "failed"
+            print(f"  {st:10s} {note}/{script} ({n} CSVs rewritten) {detail}")
+        status[note] = next((s for s in ("failed", "differs", "line endings only", "reproduced", "ran, wrote no CSV") if s in results),
+                            "no script")
+
+    merged, extras, unparsed, problems, no_ledger = [], [], [], [], []
+    for note in notes:
+        path = ROOT / note / "ledger.csv"
+        if not path.exists():
+            no_ledger.append(note)
+            continue
+        try:
+            with open(path, newline="", encoding="utf-8-sig") as f:
+                reader = csv.DictReader(f)
+                header = reader.fieldnames or []
+                rows = list(reader)
+        except (OSError, UnicodeError, csv.Error) as e:
+            problems.append(f"{note}: ledger.csv unreadable: {e}")
+            continue
+        missing = [c for c in COMMON if c not in header]
+        extra = [c for c in header if c not in COMMON]
+        if missing or extra:
+            problems.append(f"{note}: missing {missing}, extra {extra}")
+        extras += [c for c in extra if c not in extras and c not in ["note", "row_in_note"] + PARSED]
+        for i, raw in enumerate(rows, 1):
+            if None in raw:
+                problems.append(f"{note} row {i}: more cells than header")
+            row = {k: (v or "") for k, v in raw.items() if k is not None}
+            p = {c: parse(row.get(c)) for c in
+                 ("net_cost_usd_per_net_t", "lowest_credible_usd_per_net_t",
+                  "scale_mt_per_yr_at_that_cost")}
+            for c, v in p.items():
+                if v is None and row.get(c, "").strip():
+                    unparsed.append((note, i, c, row[c]))
+            cost, low, scale = p.values()
+            if scale and scale[2].startswith("<"):
+                unparsed.append((note, i, "scale_mt_per_yr_at_that_cost",
+                                 row["scale_mt_per_yr_at_that_cost"]))
+                scale = None
+            row.update(note=note, row_in_note=i,
+                       net_cost_low=fmt(cost and cost[0]), net_cost_high=fmt(cost and cost[1]),
+                       lowest_credible_low=fmt(low and low[0]),
+                       scale_low_mt=fmt(scale and scale[0]), scale_high_mt=fmt(scale and scale[1]),
+                       measured_or_documented="yes" if is_measured(row) else "no")
+            row["_cost"], row["_low"], row["_scale"] = cost, low, scale
+            merged.append(row)
+
+    warnings = apply_flags(merged) + apply_superseded(merged)
+    header = ["note", "row_in_note"] + COMMON + extras + PARSED
+    write("ledger.csv", header, [{k: r.get(k, "") for k in header} for r in merged])
+
+    summary = []
+    for note in notes:
+        rs = [r for r in merged if r["note"] == note]
+        costs = [r["_cost"][0] for r in rs if r["_cost"]]
+        lows = [r["_low"][0] for r in rs if r["_low"]]
+        uniq = lambda c: "; ".join(sorted({r.get(c, "").strip() for r in rs} - {""}))
+        summary.append({
+            "note": note, "ledger_rows": len(rs),
+            "rows_with_parsed_net_cost": len(costs),
+            "lowest_net_cost_usd_per_net_t": fmt(min(costs, default=None)),
+            "median_net_cost_usd_per_net_t": fmt(statistics.median(costs) if costs else None),
+            "lowest_lowest_credible_usd_per_net_t": fmt(min(lows, default=None)),
+            "rows_net_cost_le_5": sum(meets(r["_cost"], 5) for r in rs),
+            "rows_lowest_credible_le_5": sum(meets(r["_low"], 5) for r in rs),
+            "durability_classes": uniq("durability_class"),
+            "basis_years": uniq("basis_year"),
+            "rows_le_5_unflagged": sum(at_or_below(r) and not r["reading"] for r in rs),
+            "reproduction": status[note]})
+        cur = [r for r in rs if not r["superseded_by"]]
+        summary[-1].update({
+            "rows_current": len(cur),
+            "lowest_net_cost_current": fmt(min((r["_cost"][0] for r in cur if r["_cost"]), default=None)),
+            "lowest_lowest_credible_current": fmt(min((r["_low"][0] for r in cur if r["_low"]), default=None)),
+            "rows_net_cost_le_5_current": sum(meets(r["_cost"], 5) for r in cur),
+            "rows_lowest_credible_le_5_current": sum(meets(r["_low"], 5) for r in cur)})
+    if summary:
+        write("summary.csv", list(summary[0]), summary)
+
+    subsets = (
+        ("all", lambda r: True),
+        ("durability_A", lambda r: re.fullmatch(r"A(\s*\[A\])?", r.get("durability_class", "").strip())),
+        ("measured_or_documented", lambda r: r["measured_or_documented"] == "yes"),
+    )
+    frontier, totals = [], {}
+    for basis, name, keep in [(b, n, k) for b in ("as written", "current") for n, k in subsets]:
+        for t in THRESHOLDS:
+            best = {}
+            for r in merged:
+                if basis == "current" and r["superseded_by"]:
+                    continue
+                if r["reading"] in EXCLUDED or not (
+                        r["_scale"] and meets(r["_cost"], t) and keep(r)):
+                    continue
+                key = (r["note"], r.get("route", ""))
+                rank = (r["_cost"][0], r["_scale"][0], r["row_in_note"])
+                if key not in best or rank < best[key][0]:
+                    best[key] = (rank, r)
+            chosen = sorted(best.values(), key=lambda x: (x[0], x[1]["note"]))
+            total = 0.0
+            for n, (rank, r) in enumerate(chosen, 1):
+                total += rank[1]
+                frontier.append({
+                    "rows_basis": basis, "superseded_by": r["superseded_by"],
+                    "subset": name, "threshold_usd_per_net_t": t, "order": n,
+                    "note": r["note"], "row_in_note": r["row_in_note"],
+                    "route": r.get("route", ""), "variant": r.get("variant", ""),
+                    "net_cost_low": fmt(rank[0]), "scale_low_mt": fmt(rank[1]),
+                    "cumulative_scale_mt_per_yr": fmt(total),
+                    "durability_class": r.get("durability_class", ""),
+                    "evidence_class": r.get("evidence_class", ""),
+                    "reading": r["reading"]})
+            if not chosen:
+                frontier.append({"rows_basis": basis, "subset": name, "threshold_usd_per_net_t": t, "order": 0,
+                                 "cumulative_scale_mt_per_yr": "0"})
+            totals[basis, name, t] = (total, len(chosen))
+    write("ledger_thresholds.csv", ["rows_basis", "subset", "threshold_usd_per_net_t", "order", "note", "row_in_note",
+                           "route", "variant", "net_cost_low", "scale_low_mt",
+                           "cumulative_scale_mt_per_yr", "durability_class", "evidence_class",
+                           "reading", "superseded_by"],
+          frontier)
+
+    print(f"\n{len(merged)} merged ledger rows")
+    print(f"No ledger.csv, so nothing to merge (not an error): {', '.join(no_ledger) or 'none'}")
+    print("Column problems:" if problems else "Column problems: none")
+    for p in problems:
+        print("  " + p)
+    print(f"Unparsed non-empty cells (treated as missing): {len(unparsed)}")
+    for note, i, c, text in unparsed:
+        print(f"  {note} row {i} {c}: {text!r}")
+    print("Rows at or below $5 (net cost or lowest credible):")
+    for r in merged:
+        if at_or_below(r):
+            print(f"  {r['note']} row {r['row_in_note']}: net {r.get('net_cost_usd_per_net_t') or '-'}"
+                  f" / low {r.get('lowest_credible_usd_per_net_t') or '-'}"
+                  f" | {r['reading'] or 'NO FLAG'} | {r.get('variant', '')}")
+    unflagged = sum(at_or_below(r) and not r["reading"] for r in merged)
+    if unflagged:
+        warnings.append(f"{unflagged} rows at or below $5 carry no flag")
+    for limit in (5, 10):
+        for basis, rs in (("as written", merged),
+                          ("current", [r for r in merged if not r["superseded_by"]])):
+            low = [r for r in rs if at_or_below(r, limit)]
+            by = {}
+            for r in low:
+                by[r["reading"] or "no flag"] = by.get(r["reading"] or "no flag", 0) + 1
+            print(f"Rows at or below ${limit}, {basis}: {len(low)} {by}")
+    print("Current rows at or below $10 with no flag:")
+    for r in merged:
+        if at_or_below(r, 10) and not r["superseded_by"] and not r["reading"]:
+            print(f"  {r['note']} row {r['row_in_note']}: net {r.get('net_cost_usd_per_net_t') or '-'}"
+                  f" / low {r.get('lowest_credible_usd_per_net_t') or '-'} | {r.get('variant', '')}")
+    for w in warnings:
+        print("WARNING: " + w)
+    counts = {}
+    for note, scripts in notes.items():
+        counts[status[note]] = counts.get(status[note], 0) + 1
+    print(f"Notes by reproduction status: {counts}; ledgers merged: "
+          f"{len({r['note'] for r in merged})}; rows: {len(merged)}")
+    print("Mechanical threshold listing, Mt CO2/yr (rows); NOT a supply estimate:")
+    for basis in ("as written", "current"):
+        for name, _ in subsets:
+            print(f"  {basis}, {name}: " + ", ".join(
+                f"<=${t}: {totals[basis, name, t][0]:.6g} ({totals[basis, name, t][1]})"
+                for t in THRESHOLDS))
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

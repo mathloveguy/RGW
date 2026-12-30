@@ -1,0 +1,137 @@
+key,case,value,unit,note
+a_cost,worst,18440.4,USD/net t,
+a_net_gain,worst,758,t/yr,
+a_annual_cost,worst,13962500,USD/yr,
+a_per_t_tailings,worst,1.396,USD/t tailings,excludes per-credit fee
+a_line_capital,worst,2812500,USD/yr,
+a_line_labour,worst,900000,USD/yr,
+a_line_maintenance,worst,1125000,USD/yr,
+a_line_pumping,worst,225000,USD/yr,
+a_line_water,worst,4500000,USD/yr,
+a_line_overhead,worst,2025000,USD/yr,
+a_line_mrv,worst,2000000,USD/yr,
+a_line_permits_closure,worst,375000,USD/yr,
+a_cost,central,865.1,USD/net t,
+a_net_gain,central,8885,t/yr,
+a_annual_cost,central,7616000,USD/yr,
+a_per_t_tailings,central,0.762,USD/t tailings,excludes per-credit fee
+a_line_capital,central,2250000,USD/yr,
+a_line_labour,central,450000,USD/yr,
+a_line_maintenance,central,900000,USD/yr,
+a_line_pumping,central,80000,USD/yr,
+a_line_water,central,2250000,USD/yr,
+a_line_overhead,central,736000,USD/yr,
+a_line_mrv,central,800000,USD/yr,
+a_line_permits_closure,central,150000,USD/yr,
+a_cost,best,38.2,USD/net t,
+a_net_gain,best,32524,t/yr,
+a_annual_cost,best,1144400,USD/yr,
+a_per_t_tailings,best,0.114,USD/t tailings,excludes per-credit fee
+a_line_capital,best,225000,USD/yr,
+a_line_labour,best,225000,USD/yr,
+a_line_maintenance,best,90000,USD/yr,
+a_line_pumping,best,14000,USD/yr,
+a_line_water,best,200000,USD/yr,
+a_line_overhead,best,52900,USD/yr,
+a_line_mrv,best,300000,USD/yr,
+a_line_permits_closure,best,37500,USD/yr,
+a_cost_40Mt,best,24.7,USD/net t,MRV held at one-mine value
+a_cost_no_mrv_no_fee,best,26.0,USD/net t,floor: operations only
+a_allowed_total_at_5,best,65049,USD/yr,actual 1144400
+a_allowed_ops_at_5,best,-234951,USD/yr,left after MRV; negative = impossible
+a_allowed_total_at_10,best,227671,USD/yr,actual 1144400
+a_allowed_ops_at_10,best,-72329,USD/yr,left after MRV; negative = impossible
+b_cost,worst,35525.3,USD/net t,
+b_net_gain,worst,570,t/yr,
+b_annual_cost,worst,20256364,USD/yr,
+b_per_t_tailings,worst,2.026,USD/t tailings,excludes per-credit fee
+b_line_capital,worst,225000,USD/yr,
+b_line_tilling,worst,13581818,USD/yr,
+b_line_overhead,worst,4074545,USD/yr,
+b_line_mrv,worst,2000000,USD/yr,
+b_line_permits_closure,worst,375000,USD/yr,
+b_cost,central,412.3,USD/net t,
+b_net_gain,central,11493,t/yr,
+b_annual_cost,central,4646818,USD/yr,
+b_per_t_tailings,central,0.465,USD/t tailings,excludes per-credit fee
+b_line_capital,central,75000,USD/yr,
+b_line_tilling,central,3018182,USD/yr,
+b_line_overhead,central,603636,USD/yr,
+b_line_mrv,central,800000,USD/yr,
+b_line_permits_closure,central,150000,USD/yr,
+b_cost,best,22.9,USD/net t,
+b_net_gain,best,47354,t/yr,
+b_annual_cost,best,941000,USD/yr,
+b_per_t_tailings,best,0.094,USD/t tailings,excludes per-credit fee
+b_line_capital,best,22500,USD/yr,
+b_line_tilling,best,528182,USD/yr,
+b_line_overhead,best,52818,USD/yr,
+b_line_mrv,best,300000,USD/yr,
+b_line_permits_closure,best,37500,USD/yr,
+b_cost_40Mt,best,17.5,USD/net t,MRV held at one-mine value
+b_cost_no_mrv_no_fee,best,13.5,USD/net t,floor: operations only
+b_allowed_total_at_5,best,94708,USD/yr,actual 941000
+b_allowed_ops_at_5,best,-205292,USD/yr,left after MRV; negative = impossible
+b_allowed_total_at_10,best,331477,USD/yr,actual 941000
+b_allowed_ops_at_10,best,31477,USD/yr,left after MRV; negative = impossible
+c_cost,worst,,USD/net t,no net removal
+c_net_gain,worst,0,t/yr,
+c_annual_cost,worst,41650600,USD/yr,
+c_per_t_tailings,worst,4.165,USD/t tailings,excludes per-credit fee
+c_line_product,worst,27465455,USD/yr,
+c_line_application,worst,2746545,USD/yr,
+c_line_overhead,worst,9063600,USD/yr,
+c_line_mrv,worst,2000000,USD/yr,
+c_line_permits_closure,worst,375000,USD/yr,
+c_cost,central,671.0,USD/net t,
+c_net_gain,central,6939,t/yr,
+c_annual_cost,central,4600793,USD/yr,
+c_per_t_tailings,central,0.460,USD/t tailings,excludes per-credit fee
+c_line_product,central,2535273,USD/yr,
+c_line_application,central,507055,USD/yr,
+c_line_overhead,central,608465,USD/yr,
+c_line_mrv,central,800000,USD/yr,
+c_line_permits_closure,central,150000,USD/yr,
+c_cost,best,19.8,USD/net t,
+c_net_gain,best,32568,t/yr,
+c_annual_cost,best,546660,USD/yr,
+c_per_t_tailings,best,0.055,USD/t tailings,excludes per-credit fee
+c_line_product,best,126764,USD/yr,
+c_line_application,best,63382,USD/yr,
+c_line_overhead,best,19015,USD/yr,
+c_line_mrv,best,300000,USD/yr,
+c_line_permits_closure,best,37500,USD/yr,
+c_cost_40Mt,best,12.0,USD/net t,MRV held at one-mine value
+c_cost_no_mrv_no_fee,best,7.6,USD/net t,floor: operations only
+c_allowed_total_at_5,best,65136,USD/yr,actual 546660
+c_allowed_ops_at_5,best,-234864,USD/yr,left after MRV; negative = impossible
+c_allowed_total_at_10,best,227975,USD/yr,actual 546660
+c_allowed_ops_at_10,best,-72025,USD/yr,left after MRV; negative = impossible
+b_cost_company_rate,best,9.8,USD/net t,148 t/ha/yr (60 t/acre company estimate)
+b_cost_company_rate_central_cost,central,60.4,USD/net t,
+a_passive,central,36218,t/yr,"baseline, not additional"
+layer_stock_10cm,central,19.3,t CO2/ha,brucite stock in one 10 cm layer
+family_brucite_ceiling,worst,0.38,Mt CO2/yr,419 Mt/yr residues [S iea2022]
+family_gain,worst,0.08,Mt CO2/yr,share of ceiling not already passive [A]
+family_brucite_ceiling,central,1.77,Mt CO2/yr,419 Mt/yr residues [S iea2022]
+family_gain,central,0.89,Mt CO2/yr,share of ceiling not already passive [A]
+family_brucite_ceiling,best,3.54,Mt CO2/yr,419 Mt/yr residues [S iea2022]
+family_gain,best,2.48,Mt CO2/yr,share of ceiling not already passive [A]
+post_a_wilson_cost,best,38.2,USD/net t,SUPERSEDED by check.csv (wrong baseline); 10000 USD per extra ha
+post_a_wilson_net_gain,best,75926,t/yr,SUPERSEDED by check.csv
+post_a_wilson_cost,central,213.0,USD/net t,SUPERSEDED by check.csv (wrong baseline); 40000 USD per extra ha
+post_a_wilson_net_gain,central,66751,t/yr,SUPERSEDED by check.csv
+post_a_wilson_cost,central_crawford_area_cost,307.9,USD/net t,SUPERSEDED by check.csv (wrong baseline); 77000 USD per extra ha
+post_a_wilson_net_gain,central_crawford_area_cost,66304,t/yr,SUPERSEDED by check.csv
+a_cost_crf_0.05,central,775.1,USD/net t,capital-charge sensitivity
+a_cost_crf_0.05,best,35.5,USD/net t,capital-charge sensitivity
+b_cost_crf_0.05,central,405.8,USD/net t,capital-charge sensitivity
+b_cost_crf_0.05,best,22.4,USD/net t,capital-charge sensitivity
+c_cost_crf_0.05,central,663.8,USD/net t,capital-charge sensitivity
+c_cost_crf_0.05,best,19.4,USD/net t,capital-charge sensitivity
+a_cost_crf_0.125,central,1045.2,USD/net t,capital-charge sensitivity
+a_cost_crf_0.125,best,43.6,USD/net t,capital-charge sensitivity
+b_cost_crf_0.125,central,425.4,USD/net t,capital-charge sensitivity
+b_cost_crf_0.125,best,23.7,USD/net t,capital-charge sensitivity
+c_cost_crf_0.125,central,685.4,USD/net t,capital-charge sensitivity
+c_cost_crf_0.125,best,20.6,USD/net t,capital-charge sensitivity

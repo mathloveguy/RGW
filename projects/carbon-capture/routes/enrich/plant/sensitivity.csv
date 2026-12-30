@@ -1,0 +1,14 @@
+input (halved or doubled; usable fraction 0.45 to 1.0),total_favorable,total_unfavorable,span
+sorbent speed (cycles per day),23.84,56.32,32.48
+usable fraction of the year,32.37,56.51,24.14
+sorbent life,26.89,50.24,23.35
+sorbent price,27.42,48.81,21.39
+water per tonne,31.95,39.76,7.81
+water price,32.07,39.50,7.42
+enclosure cost,32.65,38.35,5.71
+labor,32.89,37.86,4.97
+monitoring,33.31,37.03,3.72
+CO2 fraction of gas,34.08,36.05,1.97
+leakage,33.98,35.75,1.76
+CO2 taken up per tonne of sink material,34.20,35.87,1.68
+bed permeability,34.34,34.97,0.63

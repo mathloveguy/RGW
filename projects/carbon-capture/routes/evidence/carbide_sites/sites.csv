@@ -1,0 +1,16 @@
+site,operator,country,province,area_ha,depth_m,stock_mt,status,year_of_information,source_key,tag
+Wuhai Chemical yard (incl. temporary dump),Wuhai Chemical,China,Inner Mongolia (Wuhai),,30 (temporary dump),0 left; 4.18 removed,"cleared, soil-covered, capped by Oct 2023",2023,wuhai_cancel,S
+Landfills that received that slag,Yujie and Guanning solid-waste landfills,China,Inner Mongolia (Wuhai),,,3.00 placed,landfilled 2022-23; later condition unknown,2023,wuhai_cancel,S
+Closed store and silos that received that slag,Wuhai Chemical / Haier,China,Inner Mongolia (Wuhai),,,0.45 placed,held for later use,2023,wuhai_cancel,S
+Haohua new slag yard,Heilongjiang Haohua Chemical,China,Heilongjiang (Qiqihar),2,,0.20,"lined, walled yard; current stock unknown",2020,haohua,S
+Jinlu Resin slag yard,Jinlu Resin,China,"Sichuan (Deyang, Luojiang)",,,,landscaped and covered; slag being processed and sold,2023,luojiang,S
+Unnamed company yard and gully,unnamed,China,"Xinjiang (XPCC 4th Division, Kokdala)",0.33,,0.03,unlined; removal ordered by 1 Jul 2026,2026,yili,S
+Unnamed closed works,unnamed,China,"Ningxia (Shizuishan, Huinong)",,,0.02,cleared 2026 after prosecutors' action,2026,shizuishan,S
+North temporary yard at cement plant,unnamed electrochemical company,China,"Yunnan (Kunming, Xundian)",,,0.68,over design footprint; citizen claimed 3 Mt,2024,xundian,U
+Lime Pile,Chemours (ex DuPont) Montague Works,USA,Michigan,,,about 1 million cubic yards (1983),being reused and remediated,2018,montague,U
+Carbide lime impoundment,Air Liquide,USA,Louisiana,0.6,,31000 cubic yards removed 2003,emptied at least in part,2003,marshall,U
+TEMK carbide sludge burial,Temirtau Electrometallurgical Plant,Kazakhstan,Karaganda region,,,0.0018 per reporting year,buried; stock not given,,temk,S
+Yujie mine-area reclamation and use project (took part of Wuhai slag),Inner Mongolia Yujie Environmental,China,Inner Mongolia (Wuhai),,,see Wuhai 3.00; 2025 intake 1.18 gangue and fly ash,listed as utilization (reclamation); slag not among 2025 waste types,2025,wuhai2025,S
+Guanning industrial solid-waste landfill (took part of Wuhai slag),Inner Mongolia Guanning,China,Inner Mongolia (Wuhai),,,see Wuhai 3.00; 2025 intake 0.97,"open, due to close Sep 2032; 2025 types ash and gangue",2025,wuhai2025,S
+"Wanbiao industrial waste landfill (accepts carbide slag, mixed)",Ningxia Wanbiao,China,Ningxia (Shizuishan),,,1.81 all wastes received 2025,"class II fill, 30 million m3 design",2025,szs2025,S
+"Yinglite slag, buried by a contractor before 2023-24",Ningxia Yinglite Chemical,China,Ningxia (Shizuishan),,,about 0.30 per year,location not given; now mostly used,2024,ceic2024,S

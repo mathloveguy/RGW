@@ -1,0 +1,33 @@
+material,quantity,value,unit,region,year,source_key,tag,quote_or_note
+carbide lime,annual generation,about 5000 (3000-3500 dry),10^4 t/y,China,2026 web article,cciac_web,S,年产生量约5000万吨（湿基，折合干基约3000~3500万吨）
+carbide lime,annual generation and accumulated stock,about 5000; above 250000,10^4 t,China,2022,cciac_news,S,电石渣产量约 5000 万吨，历年累计电石渣存量在 25 亿吨以上 (stock figure doubtful)
+carbide lime,annual generation,about 200,Mt/y,world,2025,bmc,S,"carbide slag is generated in a great volume of approximately 200 Mt per year globally (cited, not derived)"
+carbide lime,utilization,about 40,%,China,2023,hans,S,每生产一吨聚氯乙烯将产生 1.5~1.9 吨的电石渣...利用率仅约 40%
+carbide lime,moisture after filter press,30-40,wt%,China,,zkg,S,water content of wet calcium carbide slag after filter pressing is generally around 30~40 wt%
+carbide lime,moisture dry process,3-10,wt%,China,,zkg,S,moisture content of dry calcium carbide slag is about 3~10 wt%
+carbide lime,Ca(OH)2 content wet slag,70-80,wt%,China one plant,,zkg,S,taken wet calcium carbide slag with 70~80 wt% Ca(OH)2
+carbide lime,moisture slurry sample,about 65,%,UAE,2025,bmc,S,in the form of a slurry with ~ 65% moisture content
+carbide lime,theoretical capacity,416-475,kg CO2/t dry,,,zkg,D,(0.70 to 0.80)*44/74*1000
+carbide lime,natural uptake,363 (324-402),kg CO2/t,China,preprint (undated),xi_rs,S,Table 1: Calcium carbide slag 363.05 402.29 323.80
+carbide lime,annual natural carbonation ratio in stockpile,68.66 (49.94-91.85),%,China,preprint (undated),xi_rs,S,"Table 1; not peer reviewed; pile-average MODEL PARAMETER; labelled self-measured but no pile height, depth, age or sample count given; particles 10-50 um"
+carbide lime,dry lab carbonation,0.9,mol CO2/kg,lab,2025,bmc,S,CE of 7.3% ... CCC of 0.9 mol CO2 kg-1
+carbide lime,wetted lab carbonation L:S 0.2,4.6,mol CO2/kg,lab,2025,bmc,S,maximum CCC of 4.6 mol CO2 kg-1
+carbide lime,cumulative natural uptake already counted,about 0.2,Gt CO2,world 1930-2024,2026,bing,S,"PCC, CS, and SUG contributed 0.3 Gt CO2 (6.5 %), 0.2 Gt CO2 (4.5 %), and 0.2 Gt CO2 (3.8 %)"
+carbide lime,avoided limestone CO2 per t Ca(OH)2,0.594,t CO2/t,,,,D,44/74
+carbide lime,mineralization project CO2 / slag,10 / 26,10^4 t/y,China Ningxia,2026,cciac_web,S,每年可捕集利用10万吨CO₂、消耗26万吨电石渣 (industrial CO2; announced)
+lime kiln dust,generation,1.8-3.6,Mt/y,US,undated FHWA,fhwa,S,Approximately 1.8 to 3.6 million metric tons ... of LKD are generated each year
+lime kiln dust,free lime,up to about 40,%,US,,fhwa,S,free lime content of LKD can be significantly higher than that of CKD (up to about 40 percent)
+cement kiln dust,gross / net generation,12.9 / 4.6,Mt,US,1990,epa,S,"12.9 million metric tons of gross CKD in 1990, and 4.6 million metric tons of net CKD"
+cement kiln dust,surplus dumped,about 80,%,US,,fhwa,S,approximately 80 percent of the surplus CKD ... is stockpiled or landfilled
+kiln dust,legacy stockpile,over 90,Mt,US,,fhwa,S,currently stockpiled ... close to 90 million metric tons
+kiln dust,free lime after exposure,very little if any,,US,,fhwa,S,"very little, if any, free lime ... in stockpiled CKD and LKD that has been exposed to the environment for long periods"
+cement kiln dust,carbonated share,100,%,China,preprint (undated),xi_rs,S,Table 1 Cement kiln dust 100%
+cement materials,uptake,0.84 (0.71-1.00),Gt CO2/y,world,2023,niu,S,"abstract: to 0.84 Gt yr-1 (95 % CI: 0.71–1.00 Gt yr-1 ) in 2023"
+waste hydrated lime,reburned to quicklime,qualitative,,US,2026,usgs,S,Quicklime is regenerated from waste hydrated lime in the carbide industry.
+carbide lime,one-year pile-average CaO conversion used for the 0.2 Gt,66 (57-74),%,global,2026,bing_si,S,"SI-3 Data 17: one value for LKD, LM, RM and CS; only source is Muriithi 2013 (South African coal fly-ash dam, about 20 y)"
+carbide lime,utilization assumed in preprint,90 (20-100),%,China,preprint (2025),xi_si,S,Supplementary Data 18
+carbide lime,utilization assumed in 2026 inventory,27.5 (10-50),%,by country,2026,bing_si,S,SI-3 Data 9
+carbide lime,dried powder below 200 mesh in ambient air,24.75 at 48 h; 165.4 at 396 h; 188.7 at 2870 h,mL CO2/g (standard state),lab,2026,aging2026,S,Table 4; peer-reviewed; thin powder
+carbide lime,depth that air can supply at the claimed uptake,0.3-0.7,m/y,,,,D on A,0.77 g/m3 x 0.5-1 cm/s x 3.156e7 s / (363 kg/t x 1 t/m3)
+all alkaline industrial wastes,natural uptake,0.43 (0.33-0.53),Gt CO2/y,world,2020,xi_rs,S,"abstract, preprint"
+sugar carbonation lime / PCC,carbonation at production,complete,,world,2026,bing,S,"For PCC and SUG, uptake is assigned to the production year because carbonation is integral to production."

@@ -1,0 +1,16 @@
+line,documented-worst_5%,documented-worst_7.5%,documented-worst_12.5%,central_5%,central_7.5%,central_12.5%,best defensible_5%,best defensible_7.5%,best defensible_12.5%,share_of_best_7.5%,removable
+sorbent,580.63,612.95,666.55,43.04,46.24,51.63,12.82,14.26,16.75,41%,no
+sorbent forming and change-out,32.26,34.05,37.03,12.30,13.21,14.75,2.79,3.10,3.64,9%,no
+"enclosure, mechanism, mist, controls",12.53,15.50,21.05,6.47,8.08,11.11,2.20,2.83,4.02,8%,no
+ducts and blowers,0.92,1.15,1.60,0.59,0.74,1.04,0.22,0.28,0.40,1%,"no, only shorter"
+power,4.49,4.49,4.49,4.96,4.96,4.96,0.63,0.63,0.63,2%,"small, not zero"
+water,57.46,57.46,57.46,48.84,48.84,48.84,4.95,4.95,4.95,14%,no; evaporation is the driving force
+sink cover and pipes,213.84,213.84,213.84,30.40,30.40,30.40,1.53,1.53,1.53,4%,only with a sink the mine already encloses
+sink material placement,156.66,156.66,156.66,14.49,14.49,14.49,0.00,0.00,0.00,0%,zero only if dumped over pipes anyway
+maintenance,4.14,4.14,4.14,1.51,1.51,1.51,0.43,0.43,0.43,1%,no
+"tax, insurance, overhead",2.76,2.76,2.76,1.51,1.51,1.51,0.58,0.58,0.58,2%,no
+labor,33.84,33.84,33.84,11.01,11.01,11.01,3.31,3.31,3.31,10%,"shareable with a mine crew, not zero"
+monitoring,26.63,26.63,26.63,9.91,9.91,9.91,2.48,2.48,2.48,7%,no
+land and decommissioning,0.34,0.34,0.34,0.23,0.23,0.23,0.16,0.16,0.16,0%,no
+TOTAL per net tonne,1126.49,1163.82,1226.39,185.25,191.14,201.39,32.11,34.55,38.89,100%,
+net factor,0.798,0.798,0.798,0.908,0.908,0.908,0.967,0.967,0.967,,

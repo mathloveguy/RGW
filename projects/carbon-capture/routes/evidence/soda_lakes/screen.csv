@@ -1,0 +1,8 @@
+item,equivalents_per_year,sustainable_Mt_CO2_per_year
+"Magadi, new input 0.5 Mt solids/y (S, counted as Na2CO3)",9.43e+09,0.065
+"Magadi, new input after the soda company's 25% (S, 1970)",7.08e+09,0.049
+"Magadi, gross spring input 1.5 Mt Na2CO3/y (S, mostly recycled)",2.83e+10,0.196
+"Van, 2.55 km3/y runoff (S) at 3 meq/L (A), low",7.65e+09,0.053
+"Van, same runoff at 10.7 meq/L, the Bendimahi stream mean (S), high",2.73e+10,0.189
+"Turkana, 19 km3/y inflow (A) at 1.5-2 meq/L (A), high",3.8e+10,0.264
+"Abhe, 1 km3/y terminal inflow (A) at 3 meq/L (A)",3e+09,0.021

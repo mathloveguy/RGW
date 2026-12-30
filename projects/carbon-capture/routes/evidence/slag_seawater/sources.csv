@@ -1,0 +1,27 @@
+key,url,what_was_read,date_opened,status
+moras2024,https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2024.1396487/pdf,full text,2026-12-31,opened
+guo2024,https://bg.copernicus.org/articles/21/2335/2024/bg-21-2335-2024.pdf,"text extraction: methods, results",2026-12-31,opened
+guo2025,https://www.nature.com/articles/s43247-025-02248-7,"text extraction: abstract, results, methods lines",2026-12-31,opened
+takeuchi2015,https://www.jstage.jst.go.jp/article/isijinternational/55/10/55_ISIJINT-2015-137/_pdf,full text,2026-12-31,opened
+matsuda2019,https://www.jstage.jst.go.jp/article/tetsutohagane/105/4/105_TETSU-2018-092/_pdf,"full text (Japanese), figures viewed; added by the check",2026-12-31,opened
+li2024,https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2024.1380651/pdf,"eq. 4, Bond index 29.75 kWh/t (basalt), costs by size; added by the check",2026-12-31,opened
+tongli,https://cementl.com/solution/ground-granulated-blast-furnace-steel-slag-grinding-mill,vendor kWh/t for granulated blast-furnace slag (fetch summary); added by the check,2026-12-31,opened
+lp4_8,https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/LCLPDocuments/LP.4(8).pdf,"2013 amendment, Article 6bis and Annex 4; added by the check",2026-12-31,opened
+opiniojuris,https://opiniojuris.org/2026/11/19/what-the-london-convention-and-protocols-new-assessment-frameworks-mean-for-marine-geoengineering-governance/,amendment not in force (fetch summary); added by the check,2026-12-31,opened
+rawlins2008,https://onemine.org/documents/grindability-study-of-steelmaking-slag-for-size-by-size-recovery-of-free-metal,Bond index of steel slags; 403,2026-12-31,could_not_open
+jsm2020,https://core.ac.uk/download/322384479.pdf,packed-bed slag in seawater; 403,2026-12-31,could_not_open
+tamaki2013,https://www.jstage.jst.go.jp/article/tetsutohagane/99/11/99_676/_article,batch test on lump slag; server error 500,2026-12-31,could_not_open
+kato2016,https://link.springer.com/article/10.1007/s40831-016-0107-z,abstract only (paywalled),2026-12-31,opened
+macdonald2024,https://link.springer.com/content/pdf/10.1007/s11356-024-33897-4.pdf,"text extraction, Fig. 7",2026-12-31,opened
+yang2021,https://www.jstage.jst.go.jp/article/matertrans/62/8/62_MT-M2020346/_pdf,abstract and pH text; synthetic slags,2026-12-31,opened
+moras2022,https://bg.copernicus.org/articles/19/3537/2022/bg-19-3537-2022.pdf,"text extraction: abstract, methods, results",2026-12-31,opened
+hartmann2023,https://bg.copernicus.org/articles/20/781/2023/bg-20-781-2023.pdf,abstract and selected lines,2026-12-31,opened
+he2023,https://bg.copernicus.org/articles/20/27/2023/bg-20-27-2023.pdf,abstract,2026-12-31,opened
+nippon109_03,https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-03.pdf,"steelmaker report, port and marine use",2026-12-31,opened
+jsa2025,https://hbw1004a2drq.smartrelease.jp/cms/wp-content/themes/original/pdf/booklet-slag-en_2025.pdf,Japanese slag statistics; 401,2026-12-31,could_not_open
+posco,https://newsroom.posco.com/en/posco-uses-steel-slag-to-create-a-sea-forest-and-save-the-marine-ecosystem-2/,"page opened, no tonnage in its text; count 7,654 from search excerpt",2026-12-31,opened
+lp2006,https://www.epa.gov/sites/default/files/2015-10/documents/lpamended2006.pdf,Article 1.4,2026-12-31,opened
+lc2023,https://wwwcdn.imo.org/localresources/en/OurWork/Environment/Documents/LC_LP/2023%20STATEMENT%20ON%20MARINE%20GEOENGINEERING.pdf,full statement,2026-12-31,opened
+imo2026,https://www.imo.org/en/mediacentre/pressbriefings/pages/imo-adopts-marine-geoengineering-frameworks-for-research-activities.aspx,"press release, 9 Oct 2026 (fetch summary)",2026-12-31,opened
+epa_locness,https://epa.gov/ocean-dumping/loc-ness-project-overview-and-permitting-status,permit page (fetch summary),2026-12-31,opened
+gasworld_stives,https://www.gasworld.com/story/uk-ocean-carbon-capture-trial-scrapped-over-viability-concerns/2154523.article,UK trial status; 403,2026-12-31,could_not_open

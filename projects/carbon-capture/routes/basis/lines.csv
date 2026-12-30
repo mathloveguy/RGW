@@ -1,0 +1,218 @@
+note,route,case,line,value,unit,stated_dollar_year,publication_year,kind,index,factor_stated_only,factor_with_publication_year,value_2025_stated_only,value_2025_with_publication_year,flag,basis
+levers,(a) hydroxide calcium loop,documented,contactor and air movement,20.35,USD/net t,2016,2018,cap,CEPCI,1.491,1.491,30.34,30.34,,"Keith 2018 Table 3, 2016 USD"
+levers,(a) hydroxide calcium loop,documented,contactor and air movement,5.79,USD/net t,2025 or current,,now,none,1.000,1.000,5.79,5.79,,fan and pump power at an assumed price
+levers,(a) hydroxide calcium loop,documented,sorbent,1.75,USD/net t,not stated,2018,op,GDP deflator,1.000,1.260,1.75,2.21,FLAG: year not stated,drift and purge; price year not stated
+levers,(a) hydroxide calcium loop,documented,regeneration,36.03,USD/net t,2016,2018,cap,CEPCI,1.491,1.491,53.72,53.72,,"Keith 2018 capital, 2016 USD"
+levers,(a) hydroxide calcium loop,documented,regeneration,29.53,USD/net t,2025 or current,,now,none,1.000,1.000,29.53,29.53,,gas and power at assumed prices
+levers,(a) hydroxide calcium loop,documented,water,0.00,USD/net t,2025 or current,,now,none,1.000,1.000,0.00,0.00,,assumed or current water price
+levers,(a) hydroxide calcium loop,documented,"O&M, labor, tax, insurance",30.59,USD/net t,2016,2018,op,GDP deflator,1.312,1.312,40.14,40.14,,"Keith O&M, 2016 USD"
+levers,(a) hydroxide calcium loop,documented,"O&M, labor, tax, insurance",15.04,USD/net t,2016,2018,cap,CEPCI,1.491,1.491,22.42,22.42,,tax and insurance on Keith capital
+levers,(a) hydroxide calcium loop,documented,land,0.65,USD/net t,not stated,2021,cap,CEPCI,1.000,1.140,0.65,0.74,FLAG: year not stated,"$3,000/acre from NETL cost method; year not stated"
+levers,(a) hydroxide calcium loop,documented,compression,25.13,USD/net t,2025 or current,,now,none,1.000,1.000,25.13,25.13,,ancillary/ already converted to 2025 USD
+levers,(a) hydroxide calcium loop,documented,transport,6.70,USD/net t,2025 or current,,now,none,1.000,1.000,6.70,6.70,,ancillary/ already converted to 2025 USD
+levers,(a) hydroxide calcium loop,documented,storage or sink placement,15.55,USD/net t,2025 or current,,now,none,1.000,1.000,15.55,15.55,,ancillary/ already converted to 2025 USD
+levers,(a) hydroxide calcium loop,documented,monitoring and registry,4.71,USD/net t,2025 or current,,now,none,1.000,1.000,4.71,4.71,,current registry fees
+levers,(a) hydroxide calcium loop,documented,owner's costs and contingency,11.28,USD/net t,follows plant capital,,plant,stack capital mix,1.491,1.491,16.82,16.82,,share of plant capital
+levers,(a) hydroxide calcium loop,documented,decommissioning,1.75,USD/net t,follows plant capital,,plant,stack capital mix,1.491,1.491,2.61,2.61,,share of plant capital
+roadmap,(a) hydroxide calcium loop,documented,interest during construction,6.81,USD/net t,follows plant capital,,plant,stack capital mix,1.491,1.491,10.16,10.16,,share of plant capital
+levers,(a) hydroxide calcium loop,central,contactor and air movement,7.10,USD/net t,not stated,2016,cap,CEPCI,1.000,1.491,7.10,10.59,FLAG: year not stated,"PVC packing price from Keith 2018; year not stated beside it, study's 2016 basis used"
+levers,(a) hydroxide calcium loop,central,contactor and air movement,5.18,USD/net t,not stated,2024,cap,CEPCI,1.000,1.016,5.18,5.26,FLAG: year not stated,"rigid cassette and liquid-gear inputs, mixed years"
+levers,(a) hydroxide calcium loop,central,contactor and air movement,0.64,USD/net t,2025 or current,,now,none,1.000,1.000,0.64,0.64,,fan and pump power at an assumed price
+levers,(a) hydroxide calcium loop,central,sorbent,1.66,USD/net t,not stated,2018,op,GDP deflator,1.000,1.260,1.66,2.09,FLAG: year not stated,drift and purge; price year not stated
+levers,(a) hydroxide calcium loop,central,regeneration,34.04,USD/net t,2016,2018,cap,CEPCI,1.491,1.491,50.76,50.76,,"Keith 2018 capital, 2016 USD"
+levers,(a) hydroxide calcium loop,central,regeneration,21.23,USD/net t,2025 or current,,now,none,1.000,1.000,21.23,21.23,,gas and power at assumed prices
+levers,(a) hydroxide calcium loop,central,water,5.22,USD/net t,2025 or current,,now,none,1.000,1.000,5.22,5.22,,assumed or current water price
+levers,(a) hydroxide calcium loop,central,"O&M, labor, tax, insurance",13.35,USD/net t,2016,2018,op,GDP deflator,1.312,1.312,17.51,17.51,,Keith loop O&M
+levers,(a) hydroxide calcium loop,central,"O&M, labor, tax, insurance",9.08,USD/net t,2016,2018,cap,CEPCI,1.491,1.491,13.53,13.53,,tax on Keith loop capital
+levers,(a) hydroxide calcium loop,central,"O&M, labor, tax, insurance",2.84,USD/net t,not stated,2016,cap,CEPCI,1.000,1.491,2.84,4.24,FLAG: year not stated,upkeep % of packing capital
+levers,(a) hydroxide calcium loop,central,"O&M, labor, tax, insurance",2.07,USD/net t,not stated,2024,cap,CEPCI,1.000,1.016,2.07,2.11,FLAG: year not stated,upkeep % of other contactor capital
+levers,(a) hydroxide calcium loop,central,land,0.14,USD/net t,not stated,2021,cap,CEPCI,1.000,1.140,0.14,0.16,FLAG: year not stated,"$3,000/acre from NETL cost method; year not stated"
+levers,(a) hydroxide calcium loop,central,compression,20.15,USD/net t,2025 or current,,now,none,1.000,1.000,20.15,20.15,,ancillary/ already converted to 2025 USD
+levers,(a) hydroxide calcium loop,central,transport,2.46,USD/net t,2025 or current,,now,none,1.000,1.000,2.46,2.46,,ancillary/ already converted to 2025 USD
+levers,(a) hydroxide calcium loop,central,storage or sink placement,9.09,USD/net t,2025 or current,,now,none,1.000,1.000,9.09,9.09,,ancillary/ already converted to 2025 USD
+levers,(a) hydroxide calcium loop,central,monitoring and registry,2.69,USD/net t,2025 or current,,now,none,1.000,1.000,2.69,2.69,,current registry fees
+levers,(a) hydroxide calcium loop,central,owner's costs and contingency,13.57,USD/net t,follows plant capital,,plant,stack capital mix,1.361,1.438,18.47,19.51,,share of plant capital
+levers,(a) hydroxide calcium loop,central,decommissioning,1.55,USD/net t,follows plant capital,,plant,stack capital mix,1.361,1.438,2.11,2.23,,share of plant capital
+roadmap,(a) hydroxide calcium loop,central,interest during construction,6.05,USD/net t,follows plant capital,,plant,stack capital mix,1.361,1.438,8.24,8.71,,share of plant capital
+levers,(a) hydroxide calcium loop,best,contactor and air movement,6.59,USD/net t,not stated,2016,cap,CEPCI,1.000,1.491,6.59,9.83,FLAG: year not stated,"PVC packing price from Keith 2018; year not stated beside it, study's 2016 basis used"
+levers,(a) hydroxide calcium loop,best,contactor and air movement,3.16,USD/net t,not stated,2024,cap,CEPCI,1.000,1.016,3.16,3.21,FLAG: year not stated,"rigid cassette and liquid-gear inputs, mixed years"
+levers,(a) hydroxide calcium loop,best,contactor and air movement,0.59,USD/net t,2025 or current,,now,none,1.000,1.000,0.59,0.59,,fan and pump power at an assumed price
+levers,(a) hydroxide calcium loop,best,sorbent,1.24,USD/net t,not stated,2018,op,GDP deflator,1.000,1.260,1.24,1.56,FLAG: year not stated,drift and purge; price year not stated
+levers,(a) hydroxide calcium loop,best,regeneration,31.58,USD/net t,2016,2018,cap,CEPCI,1.491,1.491,47.09,47.09,,"Keith 2018 capital, 2016 USD"
+levers,(a) hydroxide calcium loop,best,regeneration,19.70,USD/net t,2025 or current,,now,none,1.000,1.000,19.70,19.70,,gas and power at assumed prices
+levers,(a) hydroxide calcium loop,best,water,2.42,USD/net t,2025 or current,,now,none,1.000,1.000,2.42,2.42,,assumed or current water price
+levers,(a) hydroxide calcium loop,best,"O&M, labor, tax, insurance",12.38,USD/net t,2016,2018,op,GDP deflator,1.312,1.312,16.25,16.25,,Keith loop O&M
+levers,(a) hydroxide calcium loop,best,"O&M, labor, tax, insurance",2.11,USD/net t,2016,2018,cap,CEPCI,1.491,1.491,3.14,3.14,,tax on Keith loop capital
+levers,(a) hydroxide calcium loop,best,"O&M, labor, tax, insurance",1.76,USD/net t,not stated,2016,cap,CEPCI,1.000,1.491,1.76,2.62,FLAG: year not stated,upkeep % of packing capital
+levers,(a) hydroxide calcium loop,best,"O&M, labor, tax, insurance",0.84,USD/net t,not stated,2024,cap,CEPCI,1.000,1.016,0.84,0.86,FLAG: year not stated,upkeep % of other contactor capital
+levers,(a) hydroxide calcium loop,best,land,0.13,USD/net t,not stated,2021,cap,CEPCI,1.000,1.140,0.13,0.15,FLAG: year not stated,"$3,000/acre from NETL cost method; year not stated"
+levers,(a) hydroxide calcium loop,best,compression,15.55,USD/net t,2025 or current,,now,none,1.000,1.000,15.55,15.55,,ancillary/ already converted to 2025 USD
+levers,(a) hydroxide calcium loop,best,transport,0.00,USD/net t,2025 or current,,now,none,1.000,1.000,0.00,0.00,,ancillary/ already converted to 2025 USD
+levers,(a) hydroxide calcium loop,best,storage or sink placement,2.76,USD/net t,2025 or current,,now,none,1.000,1.000,2.76,2.76,,ancillary/ already converted to 2025 USD
+levers,(a) hydroxide calcium loop,best,monitoring and registry,1.82,USD/net t,2025 or current,,now,none,1.000,1.000,1.82,1.82,,current registry fees
+levers,(a) hydroxide calcium loop,best,owner's costs and contingency,10.02,USD/net t,follows plant capital,,plant,stack capital mix,1.375,1.455,13.78,14.58,,share of plant capital
+levers,(a) hydroxide calcium loop,best,decommissioning,0.66,USD/net t,follows plant capital,,plant,stack capital mix,1.375,1.455,0.91,0.96,,share of plant capital
+roadmap,(a) hydroxide calcium loop,best,interest during construction,5.07,USD/net t,follows plant capital,,plant,stack capital mix,1.375,1.455,6.98,7.38,,share of plant capital
+levers,(b) solid amine,documented,contactor and air movement,154.14,USD/net t,2019,2022,cap,CEPCI,1.330,1.330,204.94,204.94,,"NETL 2022 DAC study, cost base September 2019"
+levers,(b) solid amine,documented,contactor and air movement,152.18,USD/net t,2025 or current,,now,none,1.000,1.000,152.18,152.18,,fan and pump power at an assumed price
+levers,(b) solid amine,documented,sorbent,290.24,USD/net t,not stated,2019,op,GDP deflator,1.000,1.240,290.24,359.78,FLAG: year not stated,"$15/kg, Academies 2019 low end quoted by NETL; year not stated"
+levers,(b) solid amine,documented,regeneration,102.56,USD/net t,2025 or current,,now,none,1.000,1.000,102.56,102.56,,electric boiler at an assumed power price
+levers,(b) solid amine,documented,water,0.00,USD/net t,2025 or current,,now,none,1.000,1.000,0.00,0.00,,assumed or current water price
+levers,(b) solid amine,documented,"O&M, labor, tax, insurance",118.82,USD/net t,2019,2022,op,GDP deflator,1.240,1.240,147.29,147.29,,"NETL Case 0B-EB O&M, cost base September 2019"
+levers,(b) solid amine,documented,land,0.65,USD/net t,not stated,2021,cap,CEPCI,1.000,1.140,0.65,0.74,FLAG: year not stated,"$3,000/acre from NETL cost method; year not stated"
+levers,(b) solid amine,documented,compression,7.84,USD/net t,2025 or current,,now,none,1.000,1.000,7.84,7.84,,electric power at an assumed price
+levers,(b) solid amine,documented,transport,5.15,USD/net t,2025 or current,,now,none,1.000,1.000,5.15,5.15,,ancillary/ already converted to 2025 USD
+levers,(b) solid amine,documented,storage or sink placement,11.96,USD/net t,2025 or current,,now,none,1.000,1.000,11.96,11.96,,ancillary/ already converted to 2025 USD
+levers,(b) solid amine,documented,monitoring and registry,4.71,USD/net t,2025 or current,,now,none,1.000,1.000,4.71,4.71,,current registry fees
+levers,(b) solid amine,documented,owner's costs and contingency,0.00,USD/net t,follows plant capital,,plant,stack capital mix,1.330,1.330,0.00,0.00,,share of plant capital
+levers,(b) solid amine,documented,decommissioning,3.98,USD/net t,follows plant capital,,plant,stack capital mix,1.330,1.330,5.29,5.29,,share of plant capital
+roadmap,(b) solid amine,documented,interest during construction,13.09,USD/net t,follows plant capital,,plant,stack capital mix,1.330,1.330,17.40,17.40,,share of plant capital
+levers,(b) solid amine,central,contactor and air movement,14.04,USD/net t,not stated,2016,cap,CEPCI,1.000,1.491,14.04,20.93,FLAG: year not stated,"PVC packing price from Keith 2018; year not stated beside it, study's 2016 basis used"
+levers,(b) solid amine,central,contactor and air movement,12.37,USD/net t,not stated,2024,cap,CEPCI,1.000,1.016,12.37,12.57,FLAG: year not stated,"rigid cassette and liquid-gear inputs, mixed years"
+levers,(b) solid amine,central,contactor and air movement,2.73,USD/net t,2025 or current,,now,none,1.000,1.000,2.73,2.73,,fan and pump power at an assumed price
+levers,(b) solid amine,central,sorbent,78.89,USD/net t,not stated,2019,op,GDP deflator,1.000,1.240,78.89,97.79,FLAG: year not stated,"$15/kg, Academies 2019 low end quoted by NETL; year not stated"
+levers,(b) solid amine,central,regeneration,6.26,USD/net t,not stated,2019,cap,CEPCI,1.000,1.330,6.26,8.32,FLAG: year not stated,Academies 2019 model
+levers,(b) solid amine,central,regeneration,13.67,USD/net t,2025 or current,,now,none,1.000,1.000,13.67,13.67,,heat at assumed $3/GJ
+levers,(b) solid amine,central,regeneration,1.44,USD/net t,not stated,2019,op,GDP deflator,1.000,1.240,1.44,1.79,FLAG: year not stated,"non-energy operating, Academies"
+levers,(b) solid amine,central,water,1.78,USD/net t,2025 or current,,now,none,1.000,1.000,1.78,1.78,,assumed or current water price
+levers,(b) solid amine,central,"O&M, labor, tax, insurance",39.15,USD/net t,follows plant capital,,plant,stack capital mix,1.000,1.280,39.15,50.12,,% of overnight cost
+levers,(b) solid amine,central,land,0.14,USD/net t,not stated,2021,cap,CEPCI,1.000,1.140,0.14,0.16,FLAG: year not stated,"$3,000/acre from NETL cost method; year not stated"
+levers,(b) solid amine,central,compression,15.50,USD/net t,2025 or current,,now,none,1.000,1.000,15.50,15.50,,ancillary/ already converted to 2025 USD
+levers,(b) solid amine,central,transport,1.89,USD/net t,2025 or current,,now,none,1.000,1.000,1.89,1.89,,ancillary/ already converted to 2025 USD
+levers,(b) solid amine,central,storage or sink placement,6.99,USD/net t,2025 or current,,now,none,1.000,1.000,6.99,6.99,,ancillary/ already converted to 2025 USD
+levers,(b) solid amine,central,monitoring and registry,2.69,USD/net t,2025 or current,,now,none,1.000,1.000,2.69,2.69,,current registry fees
+levers,(b) solid amine,central,owner's costs and contingency,17.96,USD/net t,follows plant capital,,plant,stack capital mix,1.000,1.280,17.96,22.99,,share of plant capital
+levers,(b) solid amine,central,decommissioning,1.31,USD/net t,follows plant capital,,plant,stack capital mix,1.000,1.280,1.31,1.68,,share of plant capital
+roadmap,(b) solid amine,central,interest during construction,5.05,USD/net t,follows plant capital,,plant,stack capital mix,1.000,1.280,5.05,6.46,,share of plant capital
+roadmap,(b) solid amine,central,"fans, sorbent contactor",10.60,USD/net t,2025 or current,,now,none,1.000,1.000,10.60,10.60,,power at $30/MWh
+levers,(b) solid amine,best,contactor and air movement,6.59,USD/net t,not stated,2016,cap,CEPCI,1.000,1.491,6.59,9.83,FLAG: year not stated,"PVC packing price from Keith 2018; year not stated beside it, study's 2016 basis used"
+levers,(b) solid amine,best,contactor and air movement,4.77,USD/net t,not stated,2024,cap,CEPCI,1.000,1.016,4.77,4.84,FLAG: year not stated,"rigid cassette and liquid-gear inputs, mixed years"
+levers,(b) solid amine,best,contactor and air movement,0.00,USD/net t,2025 or current,,now,none,1.000,1.000,0.00,0.00,,fan and pump power at an assumed price
+levers,(b) solid amine,best,sorbent,14.85,USD/net t,2025 or current,,now,none,1.000,1.000,14.85,14.85,,"amine and silica market prices, 2026"
+levers,(b) solid amine,best,regeneration,2.75,USD/net t,not stated,2019,cap,CEPCI,1.000,1.330,2.75,3.66,FLAG: year not stated,Academies 2019 model
+levers,(b) solid amine,best,regeneration,10.72,USD/net t,2025 or current,,now,none,1.000,1.000,10.72,10.72,,mostly energy at assumed prices
+levers,(b) solid amine,best,water,0.00,USD/net t,2025 or current,,now,none,1.000,1.000,0.00,0.00,,assumed or current water price
+levers,(b) solid amine,best,"O&M, labor, tax, insurance",8.31,USD/net t,follows plant capital,,plant,stack capital mix,1.000,1.299,8.31,10.80,,% of overnight cost
+levers,(b) solid amine,best,land,0.13,USD/net t,not stated,2021,cap,CEPCI,1.000,1.140,0.13,0.15,FLAG: year not stated,"$3,000/acre from NETL cost method; year not stated"
+levers,(b) solid amine,best,compression,11.96,USD/net t,2025 or current,,now,none,1.000,1.000,11.96,11.96,,ancillary/ already converted to 2025 USD
+levers,(b) solid amine,best,transport,0.00,USD/net t,2025 or current,,now,none,1.000,1.000,0.00,0.00,,ancillary/ already converted to 2025 USD
+levers,(b) solid amine,best,storage or sink placement,2.12,USD/net t,2025 or current,,now,none,1.000,1.000,2.12,2.12,,ancillary/ already converted to 2025 USD
+levers,(b) solid amine,best,monitoring and registry,1.82,USD/net t,2025 or current,,now,none,1.000,1.000,1.82,1.82,,current registry fees
+levers,(b) solid amine,best,owner's costs and contingency,5.36,USD/net t,follows plant capital,,plant,stack capital mix,1.000,1.299,5.36,6.96,,share of plant capital
+levers,(b) solid amine,best,decommissioning,0.25,USD/net t,follows plant capital,,plant,stack capital mix,1.000,1.299,0.25,0.32,,share of plant capital
+roadmap,(b) solid amine,best,interest during construction,2.21,USD/net t,follows plant capital,,plant,stack capital mix,1.000,1.299,2.21,2.88,,share of plant capital
+roadmap,(b) solid amine,best,"fans, sorbent contactor",9.28,USD/net t,2025 or current,,now,none,1.000,1.000,9.28,9.28,,power at $30/MWh
+levers/enrich-plant,(c) humidity-swing resin,documented,sorbent,612.95,USD/net t,not stated,2022,op,GDP deflator,1.000,1.092,612.95,669.39,FLAG: year not stated,resin $7-100/kg in a 2025 preprint; its reference 55 is a 2015 paper; 2022 is a midpoint
+levers/enrich-plant,(c) humidity-swing resin,documented,sorbent forming and change-out,34.05,USD/net t,2025 or current,,now,none,1.000,1.000,34.05,34.05,,assumed by the study
+levers/enrich-plant,(c) humidity-swing resin,documented,"enclosure, mechanism, mist, controls",15.50,USD/net t,not stated,2016,cap,CEPCI,1.000,1.491,15.50,23.11,FLAG: year not stated,"curtain, steel and liner prices, 2010-2024"
+levers/enrich-plant,(c) humidity-swing resin,documented,ducts and blowers,1.15,USD/net t,not stated,2016,cap,CEPCI,1.000,1.491,1.15,1.71,FLAG: year not stated,year not stated
+levers/enrich-plant,(c) humidity-swing resin,documented,power,4.49,USD/net t,2025 or current,,now,none,1.000,1.000,4.49,4.49,,assumed power price
+levers/enrich-plant,(c) humidity-swing resin,documented,water,57.46,USD/net t,2025 or current,,now,none,1.000,1.000,57.46,57.46,,2026 desalinated-water report or assumed $0.50
+levers/enrich-plant,(c) humidity-swing resin,documented,sink cover and pipes,115.93,USD/net t,not stated,2017,cap,CEPCI,1.000,1.423,115.93,165.00,FLAG: year not stated,liner case study; year not stated
+levers/enrich-plant,(c) humidity-swing resin,documented,sink cover and pipes,97.91,USD/net t,2025,2025,cap,CEPCI,1.000,1.000,97.91,97.91,,pipe or film price assumed by the study
+levers/enrich-plant,(c) humidity-swing resin,documented,sink material placement,156.66,USD/net t,2025 or current,,now,none,1.000,1.000,156.66,156.66,,handling $/t assumed by the study
+levers/enrich-plant,(c) humidity-swing resin,documented,maintenance,4.14,USD/net t,follows plant capital,,plant,stack capital mix,1.000,1.248,4.14,5.17,,% of capital
+levers/enrich-plant,(c) humidity-swing resin,documented,"tax, insurance, overhead",2.76,USD/net t,follows plant capital,,plant,stack capital mix,1.000,1.248,2.76,3.45,,% of capital
+levers/enrich-plant,(c) humidity-swing resin,documented,labor,33.84,USD/net t,not stated,2024,op,GDP deflator,1.000,1.026,33.84,34.73,FLAG: year not stated,published labor cost model
+levers/enrich-plant,(c) humidity-swing resin,documented,monitoring,26.63,USD/net t,2025 or current,,now,none,1.000,1.000,26.63,26.63,,current fees
+levers/enrich-plant,(c) humidity-swing resin,documented,land and decommissioning,0.34,USD/net t,not stated,2021,cap,CEPCI,1.000,1.140,0.34,0.39,FLAG: year not stated,year not stated
+roadmap,(c) humidity-swing resin,documented,interest during construction,8.45,USD/net t,follows plant capital,,plant,stack capital mix,1.000,1.248,8.45,10.54,,share of plant capital
+levers/enrich-plant,(c) humidity-swing resin,central,sorbent,46.24,USD/net t,not stated,2022,op,GDP deflator,1.000,1.092,46.24,50.50,FLAG: year not stated,resin $7-100/kg in a 2025 preprint; its reference 55 is a 2015 paper; 2022 is a midpoint
+levers/enrich-plant,(c) humidity-swing resin,central,sorbent forming and change-out,13.21,USD/net t,2025 or current,,now,none,1.000,1.000,13.21,13.21,,assumed by the study
+levers/enrich-plant,(c) humidity-swing resin,central,"enclosure, mechanism, mist, controls",8.08,USD/net t,not stated,2016,cap,CEPCI,1.000,1.491,8.08,12.05,FLAG: year not stated,"curtain, steel and liner prices, 2010-2024"
+levers/enrich-plant,(c) humidity-swing resin,central,ducts and blowers,0.74,USD/net t,not stated,2016,cap,CEPCI,1.000,1.491,0.74,1.10,FLAG: year not stated,year not stated
+levers/enrich-plant,(c) humidity-swing resin,central,power,4.96,USD/net t,2025 or current,,now,none,1.000,1.000,4.96,4.96,,assumed power price
+levers/enrich-plant,(c) humidity-swing resin,central,water,48.84,USD/net t,2025 or current,,now,none,1.000,1.000,48.84,48.84,,2026 desalinated-water report or assumed $0.50
+levers/enrich-plant,(c) humidity-swing resin,central,sink cover and pipes,20.18,USD/net t,not stated,2017,cap,CEPCI,1.000,1.423,20.18,28.72,FLAG: year not stated,liner case study; year not stated
+levers/enrich-plant,(c) humidity-swing resin,central,sink cover and pipes,10.22,USD/net t,2025,2025,cap,CEPCI,1.000,1.000,10.22,10.22,,pipe or film price assumed by the study
+levers/enrich-plant,(c) humidity-swing resin,central,sink material placement,14.49,USD/net t,2025 or current,,now,none,1.000,1.000,14.49,14.49,,handling $/t assumed by the study
+levers/enrich-plant,(c) humidity-swing resin,central,maintenance,1.51,USD/net t,follows plant capital,,plant,stack capital mix,1.000,1.328,1.51,2.01,,% of capital
+levers/enrich-plant,(c) humidity-swing resin,central,"tax, insurance, overhead",1.51,USD/net t,follows plant capital,,plant,stack capital mix,1.000,1.328,1.51,2.01,,% of capital
+levers/enrich-plant,(c) humidity-swing resin,central,labor,11.01,USD/net t,2025 or current,,now,none,1.000,1.000,11.01,11.01,,current US mine pay
+levers/enrich-plant,(c) humidity-swing resin,central,monitoring,9.91,USD/net t,2025 or current,,now,none,1.000,1.000,9.91,9.91,,current fees
+levers/enrich-plant,(c) humidity-swing resin,central,land and decommissioning,0.23,USD/net t,not stated,2021,cap,CEPCI,1.000,1.140,0.23,0.26,FLAG: year not stated,year not stated
+roadmap,(c) humidity-swing resin,central,interest during construction,1.36,USD/net t,follows plant capital,,plant,stack capital mix,1.000,1.328,1.36,1.81,,share of plant capital
+levers/enrich-plant,(c) humidity-swing resin,best,sorbent,14.26,USD/net t,2024,2024,op,GDP deflator,1.026,1.026,14.64,14.64,,"UN Comtrade 2024 export value, doubled"
+levers/enrich-plant,(c) humidity-swing resin,best,sorbent forming and change-out,3.10,USD/net t,2025 or current,,now,none,1.000,1.000,3.10,3.10,,assumed by the study
+levers/enrich-plant,(c) humidity-swing resin,best,"enclosure, mechanism, mist, controls",2.83,USD/net t,not stated,2016,cap,CEPCI,1.000,1.491,2.83,4.22,FLAG: year not stated,"curtain, steel and liner prices, 2010-2024"
+levers/enrich-plant,(c) humidity-swing resin,best,ducts and blowers,0.28,USD/net t,not stated,2016,cap,CEPCI,1.000,1.491,0.28,0.42,FLAG: year not stated,year not stated
+levers/enrich-plant,(c) humidity-swing resin,best,power,0.63,USD/net t,2025 or current,,now,none,1.000,1.000,0.63,0.63,,assumed power price
+levers/enrich-plant,(c) humidity-swing resin,best,water,4.95,USD/net t,2025 or current,,now,none,1.000,1.000,4.95,4.95,,2026 desalinated-water report or assumed $0.50
+levers/enrich-plant,(c) humidity-swing resin,best,sink cover and pipes,1.53,USD/net t,2025,2025,cap,CEPCI,1.000,1.000,1.53,1.53,,pipe or film price assumed by the study
+levers/enrich-plant,(c) humidity-swing resin,best,sink material placement,0.00,USD/net t,2025 or current,,now,none,1.000,1.000,0.00,0.00,,handling $/t assumed by the study
+levers/enrich-plant,(c) humidity-swing resin,best,maintenance,0.43,USD/net t,follows plant capital,,plant,stack capital mix,1.000,1.329,0.43,0.57,,% of capital
+levers/enrich-plant,(c) humidity-swing resin,best,"tax, insurance, overhead",0.58,USD/net t,follows plant capital,,plant,stack capital mix,1.000,1.329,0.58,0.77,,% of capital
+levers/enrich-plant,(c) humidity-swing resin,best,labor,3.31,USD/net t,2025 or current,,now,none,1.000,1.000,3.31,3.31,,current US mine pay
+levers/enrich-plant,(c) humidity-swing resin,best,monitoring,2.48,USD/net t,2025 or current,,now,none,1.000,1.000,2.48,2.48,,current fees
+levers/enrich-plant,(c) humidity-swing resin,best,land and decommissioning,0.16,USD/net t,not stated,2021,cap,CEPCI,1.000,1.140,0.16,0.18,FLAG: year not stated,year not stated
+roadmap,(c) humidity-swing resin,best,interest during construction,0.57,USD/net t,follows plant capital,,plant,stack capital mix,1.000,1.329,0.57,0.76,,share of plant capital
+roadmap,(c) humidity-swing resin,best,crew at US mine pay,1.70,USD/net t,2025 or current,,now,none,1.000,1.000,1.70,1.70,,current pay
+levers,"(d) hydroxide film, waste lime",documented,contactor and air movement,65.66,USD/net t,2016,2018,cap,CEPCI,1.491,1.491,97.90,97.90,,"Keith 2018 Table 3, 2016 USD"
+levers,"(d) hydroxide film, waste lime",documented,contactor and air movement,18.67,USD/net t,2025 or current,,now,none,1.000,1.000,18.67,18.67,,fan and pump power at an assumed price
+levers,"(d) hydroxide film, waste lime",documented,sorbent,5.65,USD/net t,not stated,2018,op,GDP deflator,1.000,1.260,5.65,7.13,FLAG: year not stated,drift; year not stated
+levers,"(d) hydroxide film, waste lime",documented,sorbent,43.27,USD/net t,2025 or current,,now,none,1.000,1.000,43.27,43.27,,soda at current caustic price
+levers,"(d) hydroxide film, waste lime",documented,regeneration,10.20,USD/net t,2025,2025,cap,CEPCI,1.000,1.000,10.20,10.20,,tank price assumed by the study
+levers,"(d) hydroxide film, waste lime",documented,regeneration,7.63,USD/net t,not stated,2007,cap,CEPCI,1.000,1.850,7.63,14.10,FLAG: year not stated,"filter capital, Scola 2007"
+levers,"(d) hydroxide film, waste lime",documented,regeneration,21.86,USD/net t,not stated,2023,op,GDP deflator,1.000,1.053,21.86,23.01,FLAG: year not stated,"lime moving, from 2023 mine study"
+levers,"(d) hydroxide film, waste lime",documented,regeneration,24.52,USD/net t,not stated,2010,op,GDP deflator,1.000,1.438,24.52,35.26,FLAG: year not stated,"filtration and thickening, Hogg 2010 / Scola 2007"
+levers,"(d) hydroxide film, waste lime",documented,water,85.26,USD/net t,2025 or current,,now,none,1.000,1.000,85.26,85.26,,assumed or current water price
+levers,"(d) hydroxide film, waste lime",documented,"O&M, labor, tax, insurance",102.47,USD/net t,not stated,2024,op,GDP deflator,1.000,1.026,102.47,105.16,FLAG: year not stated,published labor cost model; year not stated
+levers,"(d) hydroxide film, waste lime",documented,"O&M, labor, tax, insurance",111.05,USD/net t,follows plant capital,,plant,stack capital mix,1.386,1.464,153.94,162.56,,% of overnight cost
+levers,"(d) hydroxide film, waste lime",documented,land,2.11,USD/net t,not stated,2021,cap,CEPCI,1.000,1.140,2.11,2.40,FLAG: year not stated,"$3,000/acre from NETL cost method; year not stated"
+levers,"(d) hydroxide film, waste lime",documented,storage or sink placement,22.33,USD/net t,2023,2023,op,GDP deflator,1.053,1.053,23.50,23.50,,"load and dump $1.64/t, 2023 mine study"
+levers,"(d) hydroxide film, waste lime",documented,monitoring and registry,44.55,USD/net t,2025 or current,,now,none,1.000,1.000,44.55,44.55,,current registry fees
+levers,"(d) hydroxide film, waste lime",documented,owner's costs and contingency,60.11,USD/net t,follows plant capital,,plant,stack capital mix,1.386,1.464,83.32,87.99,,share of plant capital
+levers,"(d) hydroxide film, waste lime",documented,decommissioning,3.71,USD/net t,follows plant capital,,plant,stack capital mix,1.386,1.464,5.14,5.43,,share of plant capital
+roadmap,"(d) hydroxide film, waste lime",documented,interest during construction,12.32,USD/net t,follows plant capital,,plant,stack capital mix,1.386,1.464,17.08,18.03,,share of plant capital
+roadmap,"(d) hydroxide film, waste lime",documented,lined pad,30.36,USD/net t,not stated,2014,cap,CEPCI,1.000,1.526,30.36,46.33,FLAG: year not stated,"$8/t pad at $28.88/m2, 2014 leach-pad benchmark (cycle note)"
+levers,"(d) hydroxide film, waste lime",central,contactor and air movement,8.36,USD/net t,not stated,2016,cap,CEPCI,1.000,1.491,8.36,12.47,FLAG: year not stated,"PVC packing price from Keith 2018; year not stated beside it, study's 2016 basis used"
+levers,"(d) hydroxide film, waste lime",central,contactor and air movement,6.10,USD/net t,not stated,2024,cap,CEPCI,1.000,1.016,6.10,6.20,FLAG: year not stated,"rigid cassette and liquid-gear inputs, mixed years"
+levers,"(d) hydroxide film, waste lime",central,contactor and air movement,0.74,USD/net t,2025 or current,,now,none,1.000,1.000,0.74,0.74,,fan and pump power at an assumed price
+levers,"(d) hydroxide film, waste lime",central,sorbent,3.35,USD/net t,2025 or current,,now,none,1.000,1.000,3.35,3.35,,current caustic soda price
+levers,"(d) hydroxide film, waste lime",central,regeneration,3.51,USD/net t,2025,2025,cap,CEPCI,1.000,1.000,3.51,3.51,,tank price assumed by the study
+levers,"(d) hydroxide film, waste lime",central,regeneration,2.63,USD/net t,not stated,2007,cap,CEPCI,1.000,1.850,2.63,4.86,FLAG: year not stated,"filter capital, Scola 2007"
+levers,"(d) hydroxide film, waste lime",central,regeneration,7.53,USD/net t,not stated,2023,op,GDP deflator,1.000,1.053,7.53,7.93,FLAG: year not stated,"lime moving, from 2023 mine study"
+levers,"(d) hydroxide film, waste lime",central,regeneration,8.45,USD/net t,not stated,2010,op,GDP deflator,1.000,1.438,8.45,12.15,FLAG: year not stated,"filtration and thickening, Hogg 2010 / Scola 2007"
+levers,"(d) hydroxide film, waste lime",central,water,6.14,USD/net t,2025 or current,,now,none,1.000,1.000,6.14,6.14,,assumed or current water price
+levers,"(d) hydroxide film, waste lime",central,"O&M, labor, tax, insurance",13.07,USD/net t,2025 or current,,now,none,1.000,1.000,13.07,13.07,,assumed current crew pay
+levers,"(d) hydroxide film, waste lime",central,"O&M, labor, tax, insurance",12.77,USD/net t,follows plant capital,,plant,stack capital mix,1.000,1.312,12.77,16.76,,% of overnight cost
+levers,"(d) hydroxide film, waste lime",central,land,0.17,USD/net t,not stated,2021,cap,CEPCI,1.000,1.140,0.17,0.19,FLAG: year not stated,"$3,000/acre from NETL cost method; year not stated"
+levers,"(d) hydroxide film, waste lime",central,storage or sink placement,7.69,USD/net t,2023,2023,op,GDP deflator,1.053,1.053,8.09,8.09,,"load and dump $1.64/t, 2023 mine study"
+levers,"(d) hydroxide film, waste lime",central,monitoring and registry,11.76,USD/net t,2025 or current,,now,none,1.000,1.000,11.76,11.76,,current registry fees
+levers,"(d) hydroxide film, waste lime",central,owner's costs and contingency,11.33,USD/net t,follows plant capital,,plant,stack capital mix,1.000,1.312,11.33,14.87,,share of plant capital
+levers,"(d) hydroxide film, waste lime",central,decommissioning,0.83,USD/net t,follows plant capital,,plant,stack capital mix,1.000,1.312,0.83,1.09,,share of plant capital
+roadmap,"(d) hydroxide film, waste lime",central,interest during construction,2.71,USD/net t,follows plant capital,,plant,stack capital mix,1.000,1.312,2.71,3.56,,share of plant capital
+roadmap,"(d) hydroxide film, waste lime",central,lined pad,10.46,USD/net t,not stated,2014,cap,CEPCI,1.000,1.526,10.46,15.96,FLAG: year not stated,"$8/t pad at $28.88/m2, 2014 leach-pad benchmark (cycle note)"
+levers,"(d) hydroxide film, waste lime",best,contactor and air movement,6.94,USD/net t,not stated,2016,cap,CEPCI,1.000,1.491,6.94,10.35,FLAG: year not stated,"PVC packing price from Keith 2018; year not stated beside it, study's 2016 basis used"
+levers,"(d) hydroxide film, waste lime",best,contactor and air movement,3.33,USD/net t,not stated,2024,cap,CEPCI,1.000,1.016,3.33,3.38,FLAG: year not stated,"rigid cassette and liquid-gear inputs, mixed years"
+levers,"(d) hydroxide film, waste lime",best,contactor and air movement,0.61,USD/net t,2025 or current,,now,none,1.000,1.000,0.61,0.61,,fan and pump power at an assumed price
+levers,"(d) hydroxide film, waste lime",best,sorbent,1.15,USD/net t,2025 or current,,now,none,1.000,1.000,1.15,1.15,,current caustic soda price
+levers,"(d) hydroxide film, waste lime",best,regeneration,0.08,USD/net t,2025,2025,cap,CEPCI,1.000,1.000,0.08,0.08,,tank price assumed by the study
+levers,"(d) hydroxide film, waste lime",best,regeneration,2.09,USD/net t,not stated,2007,cap,CEPCI,1.000,1.850,2.09,3.87,FLAG: year not stated,"filter capital, Scola 2007"
+levers,"(d) hydroxide film, waste lime",best,regeneration,1.80,USD/net t,not stated,2023,op,GDP deflator,1.000,1.053,1.80,1.90,FLAG: year not stated,"lime moving, from 2023 mine study"
+levers,"(d) hydroxide film, waste lime",best,regeneration,3.16,USD/net t,not stated,2010,op,GDP deflator,1.000,1.438,3.16,4.54,FLAG: year not stated,"filtration and thickening, Hogg 2010 / Scola 2007"
+levers,"(d) hydroxide film, waste lime",best,water,2.55,USD/net t,2025 or current,,now,none,1.000,1.000,2.55,2.55,,assumed or current water price
+levers,"(d) hydroxide film, waste lime",best,"O&M, labor, tax, insurance",3.47,USD/net t,2025 or current,,now,none,1.000,1.000,3.47,3.47,,assumed current crew pay
+levers,"(d) hydroxide film, waste lime",best,"O&M, labor, tax, insurance",4.58,USD/net t,follows plant capital,,plant,stack capital mix,1.000,1.421,4.58,6.51,,% of overnight cost
+levers,"(d) hydroxide film, waste lime",best,land,0.14,USD/net t,not stated,2021,cap,CEPCI,1.000,1.140,0.14,0.16,FLAG: year not stated,"$3,000/acre from NETL cost method; year not stated"
+levers,"(d) hydroxide film, waste lime",best,storage or sink placement,1.87,USD/net t,2025 or current,,now,none,1.000,1.000,1.87,1.87,,assumed $0.50/t
+levers,"(d) hydroxide film, waste lime",best,monitoring and registry,2.63,USD/net t,2025 or current,,now,none,1.000,1.000,2.63,2.63,,current registry fees
+levers,"(d) hydroxide film, waste lime",best,owner's costs and contingency,4.73,USD/net t,follows plant capital,,plant,stack capital mix,1.000,1.421,4.73,6.72,,share of plant capital
+levers,"(d) hydroxide film, waste lime",best,decommissioning,0.22,USD/net t,follows plant capital,,plant,stack capital mix,1.000,1.421,0.22,0.31,,share of plant capital
+roadmap,"(d) hydroxide film, waste lime",best,interest during construction,1.46,USD/net t,follows plant capital,,plant,stack capital mix,1.000,1.421,1.46,2.08,,share of plant capital
+roadmap,"(d) hydroxide film, waste lime",best,lined pad,8.68,USD/net t,not stated,2014,cap,CEPCI,1.000,1.526,8.68,13.25,FLAG: year not stated,"$8/t pad at $28.88/m2, 2014 leach-pad benchmark (cycle note)"
+roadmap,"(d) hydroxide film, waste lime",best,crew at US mine pay,1.78,USD/net t,2025 or current,,now,none,1.000,1.000,1.78,1.78,,current pay
+ancillary,compression,input,"complete plant 1 Mt/y, central",13.95,USD/t,2025 or current,,now,none,1.000,1.000,13.95,13.95,,already converted from Dec 2018 USD in ancillary.py
+ancillary,compression,input,"complete plant 1 Mt/y, documented",16.43,USD/t,2025 or current,,now,none,1.000,1.000,16.43,16.43,,already converted
+ancillary,storage,input,lowest estimate (GCCSI 2025),2.06,USD/t,2025 or current,,now,none,1.000,1.000,2.06,2.06,,converted from an assumed 2024 basis in ancillary.py; year not stated at source
+ancillary,storage,input,NETL Mt Simon,10.17,USD/t,2025 or current,,now,none,1.000,1.000,10.17,10.17,,already converted from 2023 USD
+mrv; evidence/verification,monitoring,input,"registry fees, 1 Mt/y, low",2.4,USD/t,2025 or current,,now,none,1.000,1.000,2.40,2.40,,"current fee schedules, ECB 2025 rates"
+mrv; evidence/verification,monitoring,input,"registry fees, 1 Mt/y, high",5.7,USD/t,2025 or current,,now,none,1.000,1.000,5.70,5.70,,current fee schedules
+inplace; challenge; minerals,waste in place and to sea,input,load and haul per t material,1.31,USD/t material,2023,2023,op,GDP deflator,1.053,1.053,1.38,1.38,,Baptiste PFS Oct 2023
+minerals/deposition,tailings,input,practice costs,1.0,multiplier,2025 or current,,now,none,1.000,1.000,1.00,1.00,,deposition.py escalates with rounded CPI
+microbial,farm microbes,input,inoculant blend per acre,9.1,USD/acre,not stated,2024,op,GDP deflator,1.000,1.026,9.10,9.34,FLAG: year not stated,extension article; year not stated
+hybrids,soda brine,input,pipeline per m3 per 100 km (doubled from the paper),0.11,USD/m3,2025 or current,,now,none,1.000,1.000,0.11,0.11,,"author doubled a paper of about 2004; GDP factor would be 1.63, so not understated"
+claims,forecast,input,"Sievert median, liquid",341,USD/net t,2022,2024,op,GDP deflator,1.092,1.092,372.40,372.40,,2022 USD
+claims,forecast,input,"Sievert median, solid",374,USD/net t,2022,2024,op,GDP deflator,1.092,1.092,408.44,408.44,,2022 USD
+claims,forecast,input,Young lower bound at Gt/y,100,USD/net t,2019,2023,op,GDP deflator,1.240,1.240,123.96,123.96,,2019 USD
+claims,market,input,average disclosed DACCS price,516,USD/credit,2025 or current,,now,none,1.000,1.000,516.00,516.00,,cumulative average of past transactions; years mixed

@@ -1,0 +1,44 @@
+quantity,value,unit,tag
+anorthite: needed per t CO2 as solid carbonate,6.3,t/t,D
+anorthite: needed per t CO2 as dissolved bicarbonate,3.2,t/t,D
+"anorthite: needed at 0.10 t CO2/ha/y, solid carbonate",0.6,t/ha/y,D
+"anorthite: needed at 0.50 t CO2/ha/y, solid carbonate",3.2,t/ha/y,D
+"anorthite: needed at 2.00 t CO2/ha/y, solid carbonate",12.6,t/ha/y,D
+"anorthite: needed at 2.47 t CO2/ha/y, solid carbonate",15.6,t/ha/y,D
+"anorthite: needed at 7.49 t CO2/ha/y, solid carbonate",47.4,t/ha/y,D
+labradorite An60: needed per t CO2 as solid carbonate,10.3,t/t,D
+labradorite An60: needed per t CO2 as dissolved bicarbonate,3.9,t/t,D
+"labradorite An60: needed at 0.10 t CO2/ha/y, solid carbonate",1.0,t/ha/y,D
+"labradorite An60: needed at 0.50 t CO2/ha/y, solid carbonate",5.1,t/ha/y,D
+"labradorite An60: needed at 2.00 t CO2/ha/y, solid carbonate",20.6,t/ha/y,D
+"labradorite An60: needed at 2.47 t CO2/ha/y, solid carbonate",25.4,t/ha/y,D
+"labradorite An60: needed at 7.49 t CO2/ha/y, solid carbonate",77.1,t/ha/y,D
+oligoclase An20: needed per t CO2 as solid carbonate,30.2,t/t,D
+oligoclase An20: needed per t CO2 as dissolved bicarbonate,5.0,t/t,D
+"oligoclase An20: needed at 0.10 t CO2/ha/y, solid carbonate",3.0,t/ha/y,D
+"oligoclase An20: needed at 0.50 t CO2/ha/y, solid carbonate",15.1,t/ha/y,D
+"oligoclase An20: needed at 2.00 t CO2/ha/y, solid carbonate",60.3,t/ha/y,D
+"oligoclase An20: needed at 2.47 t CO2/ha/y, solid carbonate",74.5,t/ha/y,D
+"oligoclase An20: needed at 7.49 t CO2/ha/y, solid carbonate",225.9,t/ha/y,D
+albite: needed per t CO2 as solid carbonate,not possible,t/t,D
+albite: needed per t CO2 as dissolved bicarbonate,6.0,t/t,D
+K-feldspar: needed per t CO2 as solid carbonate,not possible,t/t,D
+K-feldspar: needed per t CO2 as dissolved bicarbonate,6.3,t/t,D
+amphibole (tremolite formula): needed per t CO2 as solid carbonate,2.6,t/t,D
+amphibole (tremolite formula): needed per t CO2 as dissolved bicarbonate,1.3,t/t,D
+"amphibole (tremolite formula): needed at 0.10 t CO2/ha/y, solid carbonate",0.3,t/ha/y,D
+"amphibole (tremolite formula): needed at 0.50 t CO2/ha/y, solid carbonate",1.3,t/ha/y,D
+"amphibole (tremolite formula): needed at 2.00 t CO2/ha/y, solid carbonate",5.3,t/ha/y,D
+"amphibole (tremolite formula): needed at 2.47 t CO2/ha/y, solid carbonate",6.5,t/ha/y,D
+"amphibole (tremolite formula): needed at 7.49 t CO2/ha/y, solid carbonate",19.8,t/ha/y,D
+soil mass sampled,4056,t/ha,D
+feldspar stock,718-1116,t/ha,D on S
+Ca+Mg needed at field claim,170,kmol/ha/y,D
+new clay at field claim,44,t/ha/y,D
+"silicate CaO, Stutsman mesocosm soil",0.47,wt%,D on S
+"silicate MgO, Stutsman mesocosm soil",1.17,wt%,D on S
+CO2 capacity of silicate Ca,15,t CO2/ha,D
+CO2 capacity of silicate Mg,52,t CO2/ha,D
+years to exhaust silicate Ca at field claim,2.0,y,D
+years to exhaust silicate Ca+Mg at field claim,8.9,y,D
+share of silicate Ca dissolved in 63-day mesocosm,11,%,D

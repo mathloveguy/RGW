@@ -1,0 +1,14 @@
+item,study,replication_frozen,reconciled,differs_more_than_25pct,why
+documented-worst USD/net t,455,no net removal,no net removal,yes,study takes the top of its field range; three null trials and a near-zero tropical one support no upper price
+"central USD/net t, delay charged",186.5,1206,837,yes,"study: midpoint of a field range, no delay charge, no acid or ocean loss, spread 7, rock 5, monitoring 5.3"
+"central USD/net t, 30 y undiscounted",186.5,598,417,yes,same; study counts 20 years linear
+"best USD/net t, delay charged",130.3,196,180,yes,"study 130 comes from a national-model midpoint (108 in its older table, restated); modeled dissolution and different losses"
+"best USD/net t, 30 y undiscounted",130.3,138,127,no,close
+"lowest figure quoted anywhere, before MRV",55,138,127,yes,55 is the low end of 2020 national models with modeled weathering
+rock at gate USD/t,5,14,14,yes,study 5 is by-product fines bound; 14 is crushed stone (neither opened by me: USGS 403); by-product fines cannot be assumed at scale without a survey
+"transport USD/t rock, 100 km",5,13,10,yes,"study 0.05 per t-km is published (Strefler, old dollars); NETL 2024 implies 0.087; the rebuild used a search excerpt"
+spreading USD/t,7,16,12,yes,"study uses the lowest Kentucky charge; NETL 6, Beerling 15.18, Wisconsin mean 31.71 per short ton for light lime doses"
+grinding USD/t,2.8,5,5,yes,study 2.8 is electricity only to 20 um; rebuild adds mill capital and wear (assumed); study cases mostly omit it
+MRV plus fees USD/net t,5.3,65,30,yes,"5.3 is one survey answer, the same survey averages about 55; reconciled value assumed between"
+5 USD reachable,no,no,no,no,agree; spreading alone exceeds it
+storage class,A,A conditional,A conditional,yes,bicarbonate export to sea not measured

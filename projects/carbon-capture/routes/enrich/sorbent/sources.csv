@@ -1,0 +1,25 @@
+key,url,what_was_read,date_opened,status
+lackner2009,"https://www.columbia.edu/cu/alliance/documents/EDF/Wednesday/Lackner_Euro%20Physics%20Special%20Topics,%20clean.pdf",sections 3-6,2026-12-31,opened
+guzzo2025,https://par.nsf.gov/servlets/purl/10600043,"Chem. Eng. J. 514, 163024: abstract, Figs 6-8, Table 7",2026-12-31,opened
+flory2025,https://arxiv.org/pdf/2508.02650,"full text and supplementary pages 20-31 (Tables S1-S9, Figs S4, S5)",2026-12-31,opened
+florysi2025,https://ndownloader.figshare.com/files/67452171,"first session: Tables S1-S5, p. S15; second session: 403, could not reopen",2026-12-31,could_not_open
+cyano2025,https://arxiv.org/pdf/2508.04547,"sorbent IEC, outdoor biofouling, damage, QA loss",2026-12-31,opened
+vms2026,https://arxiv.org/pdf/2606.26438,"abstract, methods, sorbent characterization",2026-12-31,opened
+kaneko2022,https://www.osti.gov/pages/servlets/purl/1881281,"PCCP accepted manuscript, Table 2",2026-12-31,opened
+dupont2026,https://www.dupont.com/content/dam/water/amer/us/en/water/public/documents/en/IER-Resin-wear-out-Guidelines-TechFact-45-D01119-en.pdf,Table 1 and text,2026-12-31,opened
+comtrade2024,"https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=156&period=2024&cmdCode=391400&flowCode=X,M&partnerCode=0&motCode=0&customsCode=C00&partner2Code=0",world totals; also reporterCode 842 and 699,2026-12-31,opened
+asu2022,https://news.asu.edu/20220415-solutions-first-mechanicaltree-installed-asu-carbon-collect-tempe,article (via fetch summary),2026-12-31,opened
+behbahani,https://par.nsf.gov/servlets/purl/10486089,"new QA polysulfone sorbents, capacities",2026-12-31,opened
+srs2002,https://www.osti.gov/servlets/purl/799356,"Resin Longevity Studies, Dowex 21K, text and Table 3 discussion",2026-12-31,opened
+austell2023,https://netl.doe.gov/sites/default/files/netl-file/23CM_CDR31_Austell.pdf,"Carbon Collect / ASU DOE project slides, risk table",2026-12-31,opened
+mic2026,https://extrepureresin.en.made-in-china.com/product/aNcmGgYdaWVp/China-201-7-Strong-Alkaline-Anion-Resin-Ion-Exchange-Resin.html,"price, capacity, density; asking price, not a quote",2026-12-31,opened
+princeton2024,https://international.princeton.edu/news/engineers-use-moisture-pull-carbon-dioxide-out-air,press article,2026-12-31,opened
+klaschka1967,https://core.ac.uk/download/76994368.pdf,403; thermal stability of nine anion resins,2026-12-31,could_not_open
+nrel63275,https://nrel.gov/docs/fy15osti/63275.pdf,no response; quaternary ammonium hydroxide kinetics,2026-12-31,could_not_open
+us10807042,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10807042,429; greenhouse enrichment patent,2026-12-31,could_not_open
+servapure,https://www.servapure.com/ResinTech-SBG1-Strong-Base-Anion-Exchange-Resin-Cl-Form-1-Cubic-Foot_p_9386.html,search snippet only,2026-12-31,could_not_open
+avnos_search,https://www.businesswire.com/news/home/20231106857589/en,403; claims from search snippets,2026-12-31,could_not_open
+wang2013,https://pubs.rsc.org/en/content/articlehtml/2013/cp/c2cp43124f,403,2026-12-31,could_not_open
+shi2017pone,https://pmc.ncbi.nlm.nih.gov/articles/PMC5480984/,bot check,2026-12-31,could_not_open
+nasem2019,https://www.nationalacademies.org/read/25259/chapter/7,bot check,2026-12-31,could_not_open
+delft2024,https://repository.tudelft.nl/file/File_4128e48e-3f71-4fd5-9dd0-d4c5cda0ac1a,404,2026-12-31,could_not_open

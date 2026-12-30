@@ -1,0 +1,15 @@
+key,url,what_was_read,date_opened,status
+netl_sorbent,https://www.netl.doe.gov/projects/files/DirectAirCaptureCaseStudiesSorbentSystem_070822.pdf,"Exhibits 2-1 to 2-11 (Academies and literature inputs), 5-15, 5-16, 5-19 (scale), 6-3, 6-8 (plant cost by account), 6-9, 6-10, 6-11",2026-12-31,opened
+rosen2024,https://mediatum.ub.tum.de/doc/1753174/1753174.pdf,"Energy and Fuels 38:15469; Table 1 (contactor and regeneration capital at 1 Mt/y, 2019 USD, from Keith and the Academies) and Table 2 (sorbent ranges)",2026-12-31,opened
+young2023,https://www.osti.gov/pages/servlets/purl/2424630,"One Earth 6:899; Conclusions (solid sorbent $170-730 at 1 Gt/y), Table 2, Table 3, sorbent process section (heat pump COP 2); its supplement with equipment costs was not obtained",2026-12-31,opened
+young2023_si,https://spiral.imperial.ac.uk/bitstream/10044/1/100177/4/ONE-EARTH-D-22-00191%28SI%29_Spiral.pdf,"returned a web page, not the PDF",2026-12-31,could_not_open
+netl_climeworks,https://edx.netl.doe.gov/dataset/1949b26f-ab23-48b1-ab38-1ece22fa3621/resource/90736856-c9f6-4557-88d8-61e6c462a58f/download,"Table 2 and calculation basis: 2035 projection $150-210, long-term about $100, capital 30-50% of total, sorbent replaced every three years, 90% net factor",2026-12-31,opened
+eisenberger2024,https://arxiv.org/pdf/2411.15369,"developer preprint: 400 kWh/t with vacuum; $150 per t/yr contactor by analogy with trucks; quotes the Academies on the lower bound",2026-12-31,opened
+carbonbrief2017,https://www.carbonbrief.org/swiss-company-hoping-capture-1-global-co2-emissions-2025/,"Hinwil cost $3-4m to build, 900 t/y; 2.5 MWh heat and 0.5 MWh power per tonne (read through a page-reading tool)",2026-12-31,opened
+deutz2021,https://www.research-collection.ethz.ch/items/4fb34150-5abb-41d0-9adc-d3cd2d22ce79,"abstract only: efficiencies 85.4% and 93.1% (read through a page-reading tool); sorbent use figures are second-hand through levers/sorbent",2026-12-31,opened
+basis_note,../../basis/lines.csv,study figures line by line in 2025 dollars; indices.csv,2026-12-31,opened (sibling note)
+replication_note,../machine/lines.csv,replication figures line by line; replication.py for the inputs,2026-12-31,opened (sibling note)
+levers_note,../../levers/waterfall.py,which inputs the study used; also levers/sorbent and roadmap/roadmap.py,2026-12-31,opened (sibling note)
+s_range,https://arxiv.org/pdf/2411.09520,"section 2.1: solid sorbent use 2.3-14 kg/t (0.5-3 years); 3-7.5 kg/t from Climeworks data",2026-12-31,opened
+cdrfyi,https://cdr.fyi/,"weighted average disclosed price, DACCS $516/t (read through a page-reading tool)",2026-12-31,opened
+nasem_ch,https://nap.nationalacademies.org/read/25259/chapter/7,"bot check page only; not retried",2026-12-31,could_not_open

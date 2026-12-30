@@ -1,0 +1,19 @@
+key,url,what_was_read,date_opened,status
+criado2022,https://digital.csic.es/bitstream/10261/281328/1/Carbonation%20Rates_Criado.pdf,"full text: methods, Figs 3-9, Eqs 1-4, humidity limits (lab)",2026-12-31,opened
+dostie2025,https://static1.squarespace.com/static/5806b872ff7c50adea9acb25/t/68d3e228d56e836a99b90fd9/1758716456486/Dostie+et+al%2C+2025+-+Journal+of+Cleaner+Production.pdf,"methods, section 3.3, Tables 1-2 (lab columns); also its citation of Rausis 2022 (about 9.0 kg CO2/m2/yr over 1 yr)",2026-12-31,opened
+paulsen2025,https://vbn.aau.dk/ws/files/814641115/1-s2.0-S2212982025002392-main.pdf,"section 2.2.2, section 3.1, Fig 4 read by eye (outdoor covered trays, 7 days)",2026-12-31,opened
+rausis2022abs,https://goldschmidtabstracts.info/2022/11408.pdf,"abstract only: 10 cm MgO bed tilled daily, wet-dry cycles, 5 months",2026-12-31,opened
+rodriguez2023,https://zenodo.org/records/11125639/files/CementAndConcreteResearch_Carlos%20and%20Teodora.pdf,"section 7.2 and Table 2: carbonation rate constants of lime mortars and paste (review)",2026-12-31,opened
+despotou2016,https://eula.eu/wp-content/uploads/2023/09/2016_Despotou-et-al_Literature-study-on-the-rate-and-mechanism-of-carbonation-of-lime-in-mortars_Mauerwerk-Pp.124-137.pdf,"rate constant about 1 mm/day^0.5, range 0.8-1.2 (review)",2026-12-31,opened
+mcqueen2020,https://www.nature.com/articles/s41467-020-16510-3.pdf,"design assumption only: 0.1 m MgO layers stirred daily; not a measurement",2026-12-31,opened
+rainwet2023,https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_journals_2862003623,"search snippet only: concrete carbonation modeled as square root of the time conducive to carbonation",2026-12-31,could_not_open
+kem922,https://re.public.polimi.it/retrieve/65ff30f0-4466-463c-9893-6de0117cd4ee/KEM.922.139.pdf,HTTP 403,2026-12-31,could_not_open
+limesoil,https://www.issmge.org/uploads/publications/1/141/1226.pdf,"HTTP 403; snippet: carbonation front 12 cm after 7 years in lime-treated soil, not used",2026-12-31,could_not_open
+limepatent,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12544734,HTTP 429,2026-12-31,could_not_open
+study,../../inplace/README.md,"README, inplace.py, arid.csv, sensitivity.csv, ledger.csv",2026-12-31,opened
+replication,../lime/README.md,"README, replication.py, all CSVs; surveyed disking $38-66/ha and custom cake handling $32.6/t taken from here, not reopened",2026-12-31,opened
+carbide_sites,../../evidence/carbide_sites/README.md,climate and supply,2026-12-31,opened
+wastelime,../../evidence/wastelime/README.md,cake moisture and lack of field data,2026-12-31,opened
+sink,../../enrich/sink/README.md,rate law for carbide lime,2026-12-31,opened
+wisconsin_rates2025,https://farms.extension.wisc.edu/files/2026/08/Custom-Rates-for-2025-Wisconsin-Farm-Operations.pdf,"second check: Table 1 disking $18.80-25 per acre average; manure spreading $147 per acre",2026-12-31,opened
+second_check,https://goldschmidtabstracts.info/2022/11408.pdf,"second check reopened this abstract, Paulsen sections 2.2.2 and 3.1, and Criado RH limit",2026-12-31,opened

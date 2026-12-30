@@ -1,0 +1,55 @@
+attempt,case,line,usd_per_net_t
+A1 mine clearing debris into bottom of spoil,documented,"handling incl. machine capital, labor, maintenance",73.71
+A1 mine clearing debris into bottom of spoil,documented,overhead and insurance 10%,7.37
+A1 mine clearing debris into bottom of spoil,documented,"engineering, permits, closure",1.0
+A1 mine clearing debris into bottom of spoil,documented,programme monitoring,6.0
+A1 mine clearing debris into bottom of spoil,documented,registry and verification fee,6.0
+A1 mine clearing debris into bottom of spoil,documented,"feedstock, land, water, consumables",0.0
+A1 mine clearing debris into bottom of spoil,documented,TOTAL per net t,94.08
+A1 mine clearing debris into bottom of spoil,central,"handling incl. machine capital, labor, maintenance",19.09
+A1 mine clearing debris into bottom of spoil,central,overhead and insurance 10%,1.91
+A1 mine clearing debris into bottom of spoil,central,"engineering, permits, closure",0.5
+A1 mine clearing debris into bottom of spoil,central,programme monitoring,3.0
+A1 mine clearing debris into bottom of spoil,central,registry and verification fee,3.0
+A1 mine clearing debris into bottom of spoil,central,"feedstock, land, water, consumables",0.0
+A1 mine clearing debris into bottom of spoil,central,TOTAL per net t,27.5
+A1 mine clearing debris into bottom of spoil,favorable,"handling incl. machine capital, labor, maintenance",3.96
+A1 mine clearing debris into bottom of spoil,favorable,overhead and insurance 10%,0.4
+A1 mine clearing debris into bottom of spoil,favorable,"engineering, permits, closure",0.1
+A1 mine clearing debris into bottom of spoil,favorable,programme monitoring,1.0
+A1 mine clearing debris into bottom of spoil,favorable,registry and verification fee,3.0
+A1 mine clearing debris into bottom of spoil,favorable,"feedstock, land, water, consumables",0.0
+A1 mine clearing debris into bottom of spoil,favorable,TOTAL per net t,8.46
+A2 slash piles buried beside the pile instead of burned,documented,"handling incl. machine capital, labor, maintenance",327.98
+A2 slash piles buried beside the pile instead of burned,documented,overhead and insurance 10%,32.8
+A2 slash piles buried beside the pile instead of burned,documented,"engineering, permits, closure",2.0
+A2 slash piles buried beside the pile instead of burned,documented,programme monitoring,6.0
+A2 slash piles buried beside the pile instead of burned,documented,registry and verification fee,6.0
+A2 slash piles buried beside the pile instead of burned,documented,"feedstock, land, water, consumables",0.0
+A2 slash piles buried beside the pile instead of burned,documented,TOTAL per net t,374.78
+A2 slash piles buried beside the pile instead of burned,central,"handling incl. machine capital, labor, maintenance",60.79
+A2 slash piles buried beside the pile instead of burned,central,overhead and insurance 10%,6.08
+A2 slash piles buried beside the pile instead of burned,central,"engineering, permits, closure",1.0
+A2 slash piles buried beside the pile instead of burned,central,programme monitoring,3.0
+A2 slash piles buried beside the pile instead of burned,central,registry and verification fee,6.0
+A2 slash piles buried beside the pile instead of burned,central,"feedstock, land, water, consumables",0.0
+A2 slash piles buried beside the pile instead of burned,central,TOTAL per net t,76.87
+A2 slash piles buried beside the pile instead of burned,favorable,"handling incl. machine capital, labor, maintenance",9.1
+A2 slash piles buried beside the pile instead of burned,favorable,overhead and insurance 10%,0.91
+A2 slash piles buried beside the pile instead of burned,favorable,"engineering, permits, closure",0.1
+A2 slash piles buried beside the pile instead of burned,favorable,programme monitoring,0.25
+A2 slash piles buried beside the pile instead of burned,favorable,registry and verification fee,1.02
+A2 slash piles buried beside the pile instead of burned,favorable,"feedstock, land, water, consumables",0.0
+A2 slash piles buried beside the pile instead of burned,favorable,TOTAL per net t,11.38
+A3 Sargassum sunk where it floats,documented,"collect and sink, all-in per wet t",1506.78
+A3 Sargassum sunk where it floats,documented,programme monitoring,5.0
+A3 Sargassum sunk where it floats,documented,registry and verification fee,6.0
+A3 Sargassum sunk where it floats,documented,TOTAL per net t,1517.78
+A3 Sargassum sunk where it floats,central,"collect and sink, all-in per wet t",204.67
+A3 Sargassum sunk where it floats,central,programme monitoring,2.0
+A3 Sargassum sunk where it floats,central,registry and verification fee,3.0
+A3 Sargassum sunk where it floats,central,TOTAL per net t,209.67
+A3 Sargassum sunk where it floats,favorable,"collect and sink, all-in per wet t",23.92
+A3 Sargassum sunk where it floats,favorable,programme monitoring,0.25
+A3 Sargassum sunk where it floats,favorable,registry and verification fee,1.02
+A3 Sargassum sunk where it floats,favorable,TOTAL per net t,25.19

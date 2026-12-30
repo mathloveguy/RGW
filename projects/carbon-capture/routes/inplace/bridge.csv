@@ -1,0 +1,35 @@
+route,input,minerals_value,minerals_source,minerals_tag,inplace_value,inplace_source,inplace_tag,better_supported,reason
+steel_slag,"reactive capacity, kg CO2/t",95 (30 % of 317),"minerals.py: share assumed, 317 Pullin 2019",A on S,60 (18-107),Purdue abstract range,A on S,inplace,outdoor storage simulation gave 18-107; lumps took 9-29 in 30 y
+steel_slag,"stock reachable in tilled layer, t CO2/ha",not limited,no depletion test for slag,missing,306 (0.30 m),inplace.py,D on A,inplace,at 40 t/ha/y the 306 t/ha is gone in under 8 years
+steel_slag,"uptake without treatment, t CO2/ha/y","0.1, constant",Consett drainage,D,"1.6 mean, falling as square root of age (surface 20 y old)",front model,D on A,inplace,exposed slag does carbonate; Consett is capped
+steel_slag,"first-year uptake of fresh surface, t CO2/ha",35,"front law, always moist, De 1.6e-6",D on A,"14 (fresh, 0.6 moist), 1.9 on the aged surface",front law,D on A,neither,no uptake-against-time measurement exists
+steel_slag,gain against pass frequency,"square root, full mixing, x0.86",law,A,square root with half the ideal gain kept,law plus mixing share,A,inplace,clods and cement; untested in both
+steel_slag,"gross additional uptake, t CO2/ha/y",40.0,minerals.py,D on A,4.3,inplace.py,D on A,inplace,9-29 kg/t in 30 y over 0.3 m is 1.5-4.9 t/ha/y
+steel_slag,share still additional at 100 y,100 % (not tested),-,missing,100 %,100-year rule tested,D on A,inplace,does not bind in either
+steel_slag,passes per year; cost per pass,1.76; $93/ha,2 x farm rate,A on S,2; $93/ha,2 x farm rate,A on S,dozer proxy,$185-230 for a low-ground-pressure dozer; a drained heap may carry a tractor
+steel_slag,water,"none, not listed",-,missing,"none, listed as missing",-,missing,neither,0.6 moist share needs rain
+steel_slag,"project length, y",unlimited,-,missing,15,cheapest schedule,D,inplace,stock is finite
+steel_slag,"area, ha; t/y","1600; 62,000",ten Consett-size heaps,A,"1600; 6,600",sixteen 100 ha sites,A,minerals for heap size,Consett is 160 ha; tonnage follows uptake
+steel_slag,"staff, $/y","200,000 for all fixed cost",assumed,A,"386,000 (two engineers)",mrv note,A,inplace,"the Isometric fee carries the verifier; an earlier double count of 104,000 is removed"
+steel_slag,"site cost, $/y",0,-,missing,"25,000 x 16",mrv note,A,"inplace, ten sites","every site needs access, weather and records"
+steel_slag,"sampling, $/ha/y","36 ($120 a sample, 0.6/ha, every 2 y)","Stubbs density, unopened",U/A,"19 (1,452 cores a round)",spread from Consett,D on A,inplace,sized to the signal
+steel_slag,"hazard, access, capital, closure, $/ha/y",0,-,missing,198,assumed,A,inplace,required by the $5 test; amounts have no source
+steel_slag,"registry fee, $/t",0,-,missing,25,Isometric price list,S,inplace,required by the $5 test
+steel_slag,overhead; net factor,15 %; 0.97,assumed,A,15 %; 0.97 on the gain (0.70 on gross uptake),fuel; baseline,D on A,same,"net-factor definitions differ, values agree"
+brucite_tailings,"reactive capacity, kg CO2/t",56.6 (7.5 % brucite),King City grade,S,15 (about 2-2.5 % brucite),Mount Keith,D on S,inplace,"7.5 % exists on 14 ha, not on 1,660"
+brucite_tailings,"stock reachable in tilled layer, t CO2/ha","170 (half of 0.40 m), stated, not enforced",minerals.py,D,72 (0.30 m),inplace.py,D,inplace,sets project length
+brucite_tailings,"uptake without treatment, t CO2/ha/y","10.3, constant",King City chamber,S,"1.9 mean, falling (surface 2 y old)",reaction-diffusion model,D on A,minerals,Baptiste control and King City are 2-9 times above the in-place model
+brucite_tailings,"first-year uptake of fresh surface, t CO2/ha",25,"front law, no reaction limit",D on A,8.5,front with reaction film,D on S,between,Baptiste control extrapolates to about 11 at 1-2 % brucite
+brucite_tailings,gain against pass frequency,"square root, full mixing",law,A,"near linear uptake, half the ideal gain kept",rate fitted to churned cells,D on S,between,"cells imply uptake as time to the 0.74, so passes to the 0.26"
+brucite_tailings,"gross additional uptake, t CO2/ha/y",29.8,minerals.py,D on A,3.2,inplace.py,D on A,"between, nearer inplace",see decomposition.csv
+brucite_tailings,share still additional at 100 y,100 % (not tested),-,missing,100 %,100-year rule tested,D on A,inplace,does not bind over short projects
+brucite_tailings,passes per year; cost per pass,3.48; $93/ha,2 x farm rate,A on S,3; $93/ha,2 x farm rate,A on S,dozer proxy,soft tailings need low ground pressure: $185-230
+brucite_tailings,water,"none, not listed",-,missing,"none, listed as missing",-,missing,neither,Mount Keith is a desert and no longer receives slurry
+brucite_tailings,"project length, y",unlimited,-,missing,7,cheapest schedule,D,inplace,half the brucite goes in a few years
+brucite_tailings,"area, ha; t/y","1660; 48,000","Mount Keith area, King City grade",A,"1660; 5,000",Mount Keith,S area,inplace,one real site
+brucite_tailings,"staff, $/y","200,000 for all fixed cost",assumed,A,"386,000",mrv note,A,inplace,as for slag
+brucite_tailings,"site cost, $/y",0,-,missing,"25,000",mrv note,A,inplace,-
+brucite_tailings,"sampling, $/ha/y",36,"Stubbs density, unopened",U/A,16 (732 cores a round),spread from Consett,D on A,inplace,-
+brucite_tailings,"hazard, access, capital, closure, $/ha/y",0,-,missing,236,assumed,A,inplace,fibres and dust; amounts have no source
+brucite_tailings,"registry fee, $/t",0,-,missing,25,Isometric price list,S,inplace,-
+brucite_tailings,overhead; net factor,15 %; 0.97,assumed,A,15 %; 0.95 on the gain (0.59 on gross uptake),fuel; baseline,D on A,same,-

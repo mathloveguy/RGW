@@ -1,0 +1,5 @@
+price_ceiling_usd_per_net_t,demonstrated_mt_per_yr,conditional_low_mt_per_yr,conditional_high_mt_per_yr,evidence_class,what_it_is
+5,0,0,0.1,hypothesis,"one tailings site plus ten slag heaps, only if every optimistic input holds together (A); non-additional passive uptake (about 0.04 Mt/y at Mount Keith) excluded"
+10,0,0,0.33,hypothesis,best 30% (A) of the tilled tailings and slag tranches
+20,0,0,0.8,hypothesis,best 70% (A) of the same two tranches
+50,0,0,1.2,hypothesis,all tailings and slag tranches; still no cropland rock

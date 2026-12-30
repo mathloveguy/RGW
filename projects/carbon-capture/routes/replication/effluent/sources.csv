@@ -1,0 +1,31 @@
+key,url,what_was_read,date_opened,status
+puro,https://puro.earth/fees,fee page and tier table via page-reading tool,2026-12-31,opened
+verra,https://verra.org/new-verra-program-fee-schedule-faqs/,FAQ amounts via page-reading tool,2026-12-31,opened
+isometric_price,https://isometric.com/pricing,page text via tool; only one band price (USD 8/t verification at 50-75 kt) appeared; tier table missing,2026-12-31,opened (partial)
+isometric_wae,https://registry.isometric.com/protocol/wastewater-alkalinity-enhancement,first 100000 characters; excludes chemical treatment of industrial wastewater,2026-12-31,opened (partial)
+he_tyka,https://bg.copernicus.org/articles/20/27/2023/,abstract figures via tool,2026-12-31,opened (partial)
+cbay,https://iopscience.iop.org/article/10.1088/1748-9326/adc1e3/meta,article summary via tool; pH 6-9 limit,2026-12-31,opened
+goldstandard,https://globalgoals.goldstandard.org/fees/,search summary only; USD 0.25 per credit,2026-12-31,search snippet only
+aughinish_acid,https://epawebapp.epa.ie/licences/lic_eDMS/090151b28052cba0.pdf,search summary only; acid about 12-20 kt/y; page not fetched,2026-12-31,search snippet only
+epa_ie_neutralisation,https://epawebapp.epa.ie/licences/lic_eDMS/090151b2806ec77b.pdf,refused (403),2026-12-31,could_not_open
+epa_ie_leap,https://leap.epa.ie/docs/1ebd8f52-bbd2-453f-b4cf-d3b0ef0db9b9.pdf,a different document on a second EPA Ireland host; tried after the first 403; refused (403); not retried,2026-12-31,could_not_open
+acs_co2ww,https://pubs.acs.org/estlcu/article/13/4/487/5146630/Carbon-Dioxide-Sequestration-and-Carbon-Crediting,refused (403),2026-12-31,could_not_open
+ros_ph,https://va.mite.gov.it/File/Documento/679794,step 3: page fetched by tool and its text extracted locally; pH 5.5-9.5 and HCl dosing passages read,2026-12-31,opened (partial)
+ros_decree,https://va.mite.gov.it/File/Documento/574322,step 3: over the page tool's size limit; not downloaded; acid tonnage taken from the study,2026-12-31,could_not_open
+ros_decree_check,https://va.mite.gov.it/File/Documento/574322,"check: downloaded and text extracted; PDF p.113 acid table, sludge acid plant, 20-30 kt/y solids",2026-12-31,opened (partial)
+ros_ph_check,https://va.mite.gov.it/File/Documento/679794,"check: text extracted; 33 % HCl dosing, pH 5.5-9.5 band, excess hydroxide in distiller liquor",2026-12-31,opened (partial)
+puro_check,https://puro.earth/fees,"check: full tier table re-read via page-reading tool; auditor fees not listed",2026-12-31,opened
+isometric_check,https://isometric.com/pricing,"check: USD 8 band at 50-75 kt only; fee includes the verifier; USD 6 and 3 tiers taken from ../../evidence/verification",2026-12-31,opened (partial)
+isometric_oae,https://registry.isometric.com/protocol/ocean-alkalinity-enhancement/1.0,"check: read in two parts via tool; waste alkalinity allowed, acid omission not addressed, permits required, validated coastal model, 2 % minimum buffer; v1.1 not read",2026-12-31,opened (partial)
+he_tyka_check,https://bg.copernicus.org/articles/20/27/2023/,"check: uptake plateau and Iceland figures via tool; no Mediterranean efficiency",2026-12-31,opened (partial)
+moras,https://bg.copernicus.org/articles/19/3537/2022/,"check: runaway precipitation thresholds, uptake 0.8 to 0.1",2026-12-31,opened (partial)
+gardanne_icsoba,https://icsoba.org/assets/files/publications/2021/Papers/BR16%20-%20Improvement%20of%20Discharged%20Water%20Quality%20by%20Alteo%20Gardanne.pdf,"check: pH 12-12.4 in 2016, permit renewal below 9.5 expected, CO2 chosen, pH 8.5 in 2021",2026-12-31,opened (partial)
+aughinish_eiar,https://www.pleanala.ie/publicaccess/EIAR-NIS/312146/EIAR/EIAR%20Main%20Text/EIAR%20(All%20Chapters).pdf,"check: planning file on another public body's site; p. 11-17 confirms sulfuric acid neutralization and effluent content; no acid tonnage found",2026-12-31,opened (partial)
+cfr_401_17,https://www.law.cornell.edu/cfr/text/40/401.17,pH excursion rule,2026-12-31,opened
+macoma_ecology,https://ecology.wa.gov/blog/july-2024/proposed-port-angeles-pilot-project-seeks-to-test-technology-to-pull-harmful-carbon-dioxide-out-of-t,"state regulator page: final permit October 2024, volume cut, monitoring strengthened; no pH limit",2026-12-31,opened
+macoma_news,https://carbonherald.com/ebb-carbon-secures-historic-first-npdes-permit-for-its-macoma-mcdr-project/,"up to 1,000 t, up to two years; trade news",2026-12-31,opened
+cranston,https://www.mass.gov/info-details/ota-case-study-cranston-print-works-co-toxics-use-reduction,"search summary only; 2.66 million lb of sulfuric acid a year ended",2026-12-31,search snippet only
+ecfr_415,https://www.ecfr.gov/current/title-40/chapter-I/subchapter-N/part-415,redirected to a bot check; not followed,2026-12-31,could_not_open
+alunorte_thesis,https://repositorio.ufpa.br/bitstream/2011/16535/1/Dissertacao_CaracterizacaoFisciaBalanco.pdf,returned a login page; search summary says sulfuric acid neutralizes the effluent; no tonnage,2026-12-31,could_not_open
+gove_eis,https://ntepa.nt.gov.au/_resources/documents/eia/alcan-gove-alumina-refinery/eis/volume1/section4.pdf,returned a web page instead of the document,2026-12-31,could_not_open
+ancillary_check,../ancillary/README.md,"checked rebuild in this repository: in-place monitoring and registry costs by size",2026-12-31,opened

@@ -1,0 +1,18 @@
+key,url,what_was_read,date_opened,status
+timmermann2025,https://doi.org/10.1111/gcb.70216,"article text via the session's PubMed connector (PMC12046632), used after the journal archive's web page showed a bot check; re-read the same way by the checker: methods 2.7-2.8, results 3.2-3.4; supplement not read",2026-12-31,opened
+timmermann2025_pmc_web,https://pmc.ncbi.nlm.nih.gov/articles/PMC12046632/,"bot check page on a direct request; not retried or bypassed; article text then came from the PubMed connector, an official interface to the same archive (row above)",2026-12-31,could_not_open
+yang2026,https://doi.org/10.1111/gcb.70705,"PDF from the company site: abstract, soil inorganic carbon and alkalinity passages, conflicts; checker read the article text via the PubMed connector (PMC12811823)",2026-12-31,opened
+lawrence2026,https://static1.squarespace.com/static/57a7b2f8f5e231cfd157e7fc/t/6987cd75ab861a541fd2a1e2/1770507637588/lawrence-et-al_msv2.pdf,"preprint PDF hosted by the company: abstract, durability paragraph; not peer reviewed; checker re-read sections 2, 3, 4.5-4.6 as text extracted from the PDF",2026-12-31,opened
+goldstandard2026,https://globalgoals.goldstandard.org/standards/458_v1.0_PAA-M400-04_Microbial-Carbon-di-oxide-Mineralisation.pdf,"sections 1, 2, 11 (uncertainty), 15.3; checker re-read 2.1.7-2.1.8, 11.3, 14, 15.2-15.3 as text extracted from the PDF",2026-12-31,opened
+gs_fees,https://globalgoals.goldstandard.org/standards/Gold-Standard-Fee-Schedule-v.3.1.pdf,fee tables,2026-12-31,opened
+ndsu2023,https://www.ag.ndsu.edu:8000/agriculture/sites/default/files/2023-11/soil_testing_charges_for_researchers_11_2_2023.pdf,"CCE 8.00, pH 3.00, CEC 17.50 per depth",2026-12-31,opened
+beerling2024,https://doi.org/10.1073/pnas.2319436121,abstract (PubMed),2026-12-31,opened
+niron2024,https://doi.org/10.1111/gcb.17511,abstract (PubMed),2026-12-31,opened
+andes_removals,https://www.andes.bio/carbon-removals,"company page: no rates, prices or payments",2026-12-31,opened
+andes_signup,https://gonzalo-fuenzalida-tr49.squarespace.com/signup,"after the freeze: 10 USD treated and 3 USD untreated acre; inoculant free; re-opened by the checker, read through a page summary",2026-12-31,opened
+unl2026,https://cropwatch.unl.edu/cutting-seed-treatment-costs-midwest-soybean/,biological seed treatment 9.00-9.20 USD/acre (opened after the freeze),2026-12-31,opened
+hartmann2009,https://epic.awi.de/id/eprint/20640/,access-denied page; 2 t C/km2/yr and 63% silicate from search summary only,2026-12-31,could_not_open
+andes_enrolment,https://www.klimate.co/project/andes-microbial-carbon-mineralization,"about 50,000 acres (opened after the freeze); 38 M USD raised seen in a search summary only",2026-12-31,opened
+lawrence2026_reviews,https://egusphere.copernicus.org/preprints/2026/egusphere-2026-4145/,"checker: discussion page read through a page summary; referee comments on statistics, mineral data and significance",2026-12-31,opened
+mrv_note,../../mrv/README.md,"checker: sibling note; sample price of 55 USD (core 15, visit 400/20, assay 20) taken from the study's script, which cites this note",2026-12-31,opened
+reanalysis_note,../../microbial/reanalysis/README.md,"checker: plan and decision rule; not run, no data file downloaded",2026-12-31,opened

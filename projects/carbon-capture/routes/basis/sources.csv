@@ -1,0 +1,10 @@
+key,url,what_was_read,status_2026_12_31
+bea_nipa,https://apps.bea.gov/national/Release/TXT/NipaDataA.txt,"series A191RD, GDP implicit price deflator, annual 2002-2025",opened
+bls_api,https://api.bls.gov/publicAPI/v2/timeseries/data/,CUUR0000SA0 (CPI-U) and WPU114 (general purpose machinery) annual averages 2002-2025,opened
+ce_sep2024,https://www.chemengonline.com/wp-content/uploads/2024/08/19_CHE_0924_EconInd_p45.pdf,annual CEPCI 2016-2023; June 2024 preliminary month 798.8,opened
+ce_2025,https://www.chemengonline.com/inflationary-pressures-push-2025-cepci-annual-average-higher-than-2024/,"2025 annual average 1.6 % above 2024, reversing two years of decreases; no level shown",opened
+keith2018,https://davidkeith.earth/wp-content/uploads/2023/10/Keith-et-al.-2018-A-Process-for-Capturing-CO2-from-the-Atmosphere.pdf,Table 3 heading: capital costs in 2016 dollars,opened
+netl2022,https://www.netl.doe.gov/projects/files/DirectAirCaptureCaseStudiesSorbentSystem_070822.pdf,all costs in 2019 dollars; Exhibits 6-8 to 6-10 cost base September 2019 (only the transport and storage Exhibit 3-7 is 2018),opened
+flory2025,https://arxiv.org/pdf/2508.02650,"Table S5 resin $7-100/kg, labelled Sinha, reference 55, which is Amini et al. 2015",opened by the check
+emr_pei,https://www.expertmarketresearch.com/price-forecast/polyethyleneimine-price-trends,prices are Q2 2026,opened by the check
+repo,../,"sibling notes' CSVs, scripts and READMEs; other source years are as those notes describe them","read, not reopened"

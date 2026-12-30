@@ -1,0 +1,47 @@
+programme,scale,cost,unit,currency,year,what_is_included,source_key,tag
+EU ETS stationary,all sizes,0.2-0.8,per tCO2,EUR,2023,"all MRV and accreditation, operator costs, standard-cost extrapolation",swd2026,S
+EU ETS stationary,largest installations,0.1-0.4,per tCO2,EUR,2023,all MRV,swd2026,S
+EU ETS stationary,below 25 kt/y,3-7,per tCO2,EUR,2023,all MRV,swd2026,S
+EU ETS stationary,average installation,9000,per installation-year,EUR,2023,"verification only (58000 monitoring, 27000 reporting)",swd2026,S
+"EU ETS verification, derived",1 Mt/y,0.0090,per tCO2,EUR,2023,all-size average fee divided by tonnes; large sites probably pay more than average,swd2026,D
+"EU ETS verification, derived",10 Mt/y,0.0009,per tCO2,EUR,2023,all-size average fee divided by tonnes; large sites probably pay more than average,swd2026,D
+EU ETS aviation,54 Mt over 378 operators,0.2-0.4,per tCO2,EUR,2023,all MRV,swd2026,S
+EU ETS administrative cost study,average,0.16,per tCO2,EUR,2016,all MRV (as cited in SWD 2026),swd2026,S
+UK participants in EU ETS phase III,below 25 kt/y,2.83,per tCO2e,GBP,2015,"weighted compliance cost, mainly MRV",uk_cost,S
+UK participants in EU ETS phase III,25-50 kt/y,0.59,per tCO2e,GBP,2015,"weighted compliance cost, mainly MRV",uk_cost,S
+UK participants in EU ETS phase III,50-500 kt/y,0.34,per tCO2e,GBP,2015,"weighted compliance cost, mainly MRV",uk_cost,S
+UK participants in EU ETS phase III,above 500 kt/y,0.03,per tCO2e,GBP,2015,"weighted compliance cost, mainly MRV",uk_cost,S
+"US GHGRP Subpart RR, saline reference site","1.84 Mt/y, first year",0.173,per t received,USD,2008,"reporting cost 318000 per year incl MRV-plan duties; EPA reporting programme, ex-ante estimate",fr2010,D
+"US GHGRP Subpart RR, saline reference site","1.84 Mt/y, second year",0.130,per t received,USD,2008,as above,fr2010,D
+US GHGRP RR and UU average,"50.6 Mt/y, 93 projects",0.02,per t,USD,2008,reporting cost only,fr2010,S
+"California MRR, simple facility",per facility,3000-20000,per year,USD,2007,"reporting (and verification where required), ex-ante",carb2007,S
+"California MRR, medium complexity",per facility,7000-50000,per year,USD,2007,"reporting and verification, ex-ante",carb2007,S
+"California MRR, refinery-class",per facility,50000-300000,per year,USD,2007,"reporting incl monitoring equipment, ex-ante",carb2007,S
+California MRR 2018 amendments,newly subject entity,5155,per year after year one,USD,2018,"added cost, mostly verification; small electricity importers",carb2018,S
+Commercial CO2 storage monitoring,about 1 Mt/y,1-4,million per year (= per t at 1 Mt/y),USD,2020,"monitoring programme, no verifier or registry",ieaghg,S
+Sleipner,about 1 Mt/y,2.0,per tCO2,EUR,2018,monitoring estimates incl 4D seismic; excludes staff,ieaghg,S
+Quest,about 1 Mt/y,1.5-2.0,per tCO2,CAD,2017,"operational monitoring, from interviews",ieaghg,S
+Michigan MRCSP,2.2 Mt over 1996-2018,1.23,per tCO2,USD,2018,monitoring invoices; excludes wells and staff,ieaghg,S
+Verra VCS,100 kt/y,0.263,per t,USD,2026,levy + account + verification review; auditor extra,verra,D
+Gold Standard,100 kt/y,0.280,per t,USD,2025,cash issuance + account + performance review; auditor extra,gs,D
+American Carbon Registry,100 kt/y,0.315,per t,USD,2026,"activation + account; auditor, transfer and retirement 0.02 extra",acr,D
+Climate Action Reserve,100 kt/y,0.205,per t,USD,2026,issuance + account; snippet only,car,U
+Puro.earth,100 kt/y,4.014,per t,EUR,2026,"tier fee + annual fee; auditor, premiums and 0.25 retirement extra; tier rate on all tonnes assumed",puro,D
+Puro.earth,100 kt/y,4.54,per t,USD,2025,"same, converted",puro,D
+Isometric,100 kt/y,6.00,per t,USD,2026,certification fee including verification body; removal schedules except biosphere,isometric,S
+Verra VCS,1000 kt/y,0.233,per t,USD,2026,levy + account + verification review; auditor extra,verra,D
+Gold Standard,1000 kt/y,0.253,per t,USD,2025,cash issuance + account + performance review; auditor extra,gs,D
+American Carbon Registry,1000 kt/y,0.301,per t,USD,2026,"activation + account; auditor, transfer and retirement 0.02 extra",acr,D
+Climate Action Reserve,1000 kt/y,0.201,per t,USD,2026,issuance + account; snippet only,car,U
+Puro.earth,1000 kt/y,0.901,per t,EUR,2026,"tier fee + annual fee; auditor, premiums and 0.25 retirement extra; tier rate on all tonnes assumed",puro,D
+Puro.earth,1000 kt/y,1.02,per t,USD,2025,"same, converted",puro,D
+Isometric,1000 kt/y,3.00,per t,USD,2026,certification fee including verification body; removal schedules except biosphere,isometric,S
+Verra VCS,10000 kt/y,0.230,per t,USD,2026,levy + account + verification review; auditor extra,verra,D
+Gold Standard,10000 kt/y,0.250,per t,USD,2025,cash issuance + account + performance review; auditor extra,gs,D
+American Carbon Registry,10000 kt/y,0.300,per t,USD,2026,"activation + account; auditor, transfer and retirement 0.02 extra",acr,D
+Climate Action Reserve,10000 kt/y,0.200,per t,USD,2026,issuance + account; snippet only,car,U
+Puro.earth,10000 kt/y,0.400,per t,EUR,2026,"tier fee + annual fee; auditor, premiums and 0.25 retirement extra; tier rate on all tonnes assumed",puro,D
+Puro.earth,10000 kt/y,0.45,per t,USD,2025,"same, converted",puro,D
+Isometric,10000 kt/y,3.00,per t,USD,2026,certification fee including verification body; removal schedules except biosphere,isometric,S
+CDM very large projects,very large,0.1,per tCO2e,EUR,2003,"all transaction costs, not verification alone",cdm_snip,U
+Australia ERF land projects,per audit,9000-13250,per audit,AUD,2017,audit fee estimate,meta_snip,U

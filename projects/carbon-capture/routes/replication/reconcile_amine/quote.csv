@@ -1,0 +1,113 @@
+item,case,value_2025_usd_per_net_t_unless_noted,tag,note
+"study, capture only",documented,984.9,N,
+"study, all-in",documented,1019.8,N,
+"replication, capture only",documented,817.8,N,
+"study, capture only",central,226.9,N,
+"study, all-in",central,278.7,N,
+"replication, capture only",central,229.4,N,
+"study, capture only",best,67.0,N,
+"study, all-in",best,90.2,N,
+"replication, capture only",best,50.6,N,
+RECONCILED capture only,documented,935.8,D on S and A,"study's figure less compressor and owner's costs, Exh. 6-8 and 6-9; contingency stays in"
+"RECONCILED all-in, class A",documented,1019.8,N,unchanged: this column already used the published total
+RECONCILED capture only,central,295.7,D on S and A,"before contingency, as in both models"
+"RECONCILED all-in, class A",central,370.6,D on S and A,
+  line: contactor and chamber,central,33.5,D,
+"  line: fans, vacuum pump, condenser (equipment)",central,14.8,D,
+  line: power for fans and vacuum,central,13.3,D,
+"  line: heat, with heat pump in central",central,24.6,D,
+  line: balance of plant,central,17.0,D,
+  line: sorbent purchase,central,113.2,D,
+  line: interest on sorbent inventory,central,6.7,D,
+"  line: labor, upkeep, tax, insurance",central,64.2,D,
+  line: water and land,central,1.9,D,
+  line: interest during construction,central,6.3,D,
+  line: compression,central,15.5,D,
+  line: transport,central,1.9,D,
+  line: storage,central,7.0,D,
+  line: monitoring and registry,central,2.7,D,
+  line: contingency and owner's costs,central,40.7,D,
+  line: interest on compressor and owner's costs,central,4.2,D,
+  line: decommissioning,central,3.0,D,
+RECONCILED capture only,best,134.9,D on S and A,"before contingency, as in both models"
+"RECONCILED all-in, class A",best,165.4,D on S and A,
+  line: contactor and chamber,best,15.0,D,
+"  line: fans, vacuum pump, condenser (equipment)",best,6.7,D,
+  line: power for fans and vacuum,best,9.7,D,
+"  line: heat, with heat pump in central",best,10.7,D,
+  line: balance of plant,best,10.0,D,
+  line: sorbent purchase,best,58.7,D,
+  line: interest on sorbent inventory,best,2.6,D,
+"  line: labor, upkeep, tax, insurance",best,18.7,D,
+  line: water and land,best,0.2,D,
+  line: interest during construction,best,2.7,D,
+  line: compression,best,12.2,D,
+  line: transport,best,0.0,D,
+  line: storage,best,2.2,D,
+  line: monitoring and registry,best,1.9,D,
+  line: contingency and owner's costs,best,12.0,D,
+  line: interest on compressor and owner's costs,best,1.6,D,
+  line: decommissioning,best,0.6,D,
+"sensitivity, capture only: 5% capital charge",central,266.6,D,
+"sensitivity, all-in: 5% capital charge",central,323.6,D,
+"sensitivity, capture only: 12.5% capital charge",central,353.8,D,
+"sensitivity, all-in: 12.5% capital charge",central,464.7,D,
+"sensitivity, capture only: 5% capital charge",best,122.6,D,
+"sensitivity, all-in: 5% capital charge",best,146.2,D,
+"sensitivity, capture only: 12.5% capital charge",best,159.7,D,
+"sensitivity, all-in: 12.5% capital charge",best,203.7,D,
+"sensitivity, capture only: balance of plant left out",best,118.1,D,what both models did
+"sensitivity, all-in: balance of plant left out",best,144.3,D,what both models did
+"sensitivity, capture only: balance of plant, size exponent 0.6",best,143.7,D,central's exponent
+"sensitivity, all-in: balance of plant, size exponent 0.6",best,176.4,D,central's exponent
+"sensitivity, capture only: balance of plant, size exponent 0.8",central,312.1,D,
+"sensitivity, all-in: balance of plant, size exponent 0.8",central,392.9,D,
+"sensitivity, capture only: sorbent at raw-material cost",best,88.8,D,the study's sorbent line; nobody sells it at this price
+"sensitivity, all-in: sorbent at raw-material cost",best,119.2,D,the study's sorbent line; nobody sells it at this price
+"sensitivity, capture only: raw-material sorbent and no balance of plant",best,72.0,D,"closest to the study's $90 case, with fan equipment added"
+"sensitivity, all-in: raw-material sorbent and no balance of plant",best,98.1,D,"closest to the study's $90 case, with fan equipment added"
+"sensitivity, capture only: sorbent free",best,73.6,D,
+"sensitivity, all-in: sorbent free",best,104.0,D,
+"sensitivity, capture only: 3-year amino-polymer at $16/kg",best,100.2,D,"one model's assumption quoted in Exh. 2-8; 1.0 kg/t at an assumed 1 h cycle (about 24,000 cycles; at the laboratory's 3.3 h cycle it is about 3.4 kg/t)"
+"sensitivity, all-in: 3-year amino-polymer at $16/kg",best,130.6,D,"one model's assumption quoted in Exh. 2-8; 1.0 kg/t at an assumed 1 h cycle (about 24,000 cycles; at the laboratory's 3.3 h cycle it is about 3.4 kg/t)"
+"sensitivity, capture only: 5-year sorbent at $15/kg",best,83.2,D,"the replication's sorbent; about 53,000 cycles"
+"sensitivity, all-in: 5-year sorbent at $15/kg",best,113.6,D,"the replication's sorbent; about 53,000 cycles"
+"sensitivity, capture only: Academies low contactor and fan power with a 5-year sorbent",best,56.1,D,"contactor $1.3/t, 153 kWh/t, and the replication's sorbent in place of the Academies' own $70-186/t line"
+"sensitivity, all-in: Academies low contactor and fan power with a 5-year sorbent",best,80.8,D,"contactor $1.3/t, 153 kWh/t, and the replication's sorbent in place of the Academies' own $70-186/t line"
+"sensitivity, capture only: early-plant use, 7.5 kg/t",best,223.0,D,
+"sensitivity, all-in: early-plant use, 7.5 kg/t",best,253.4,D,
+"sensitivity, capture only: early-plant use, 7.5 kg/t",central,465.4,D,
+"sensitivity, all-in: early-plant use, 7.5 kg/t",central,540.4,D,
+"sensitivity, capture only: sorbent at $15/kg",central,241.4,D,
+"sensitivity, all-in: sorbent at $15/kg",central,316.4,D,
+"sensitivity, capture only: sorbent at $50/kg",central,394.6,D,
+"sensitivity, all-in: sorbent at $50/kg",central,469.6,D,
+"sensitivity, capture only: Academies' own low sorbent line, $70/t",best,165.0,D,Exh. 2-4
+"sensitivity, all-in: Academies' own low sorbent line, $70/t",best,195.4,D,Exh. 2-4
+"sensitivity, capture only: Academies' own lows for sorbent, contactor and fan power",best,137.9,D,Exh. 2-4 and 2-3
+"sensitivity, all-in: Academies' own lows for sorbent, contactor and fan power",best,162.6,D,Exh. 2-4 and 2-3
+"sensitivity, capture only: 3 years at $15/kg, 1 h cycle",best,92.5,D,"needs about 24,000 cycles"
+"sensitivity, all-in: 3 years at $15/kg, 1 h cycle",best,123.0,D,"needs about 24,000 cycles"
+"sensitivity, capture only: 5,000 cycles to replacement at $15/kg",best,150.3,D,"several thousand cycles, as the developer states"
+"sensitivity, all-in: 5,000 cycles to replacement at $15/kg",best,180.8,D,"several thousand cycles, as the developer states"
+"sensitivity, capture only: 2.3 kg/t at $15/kg",best,120.6,D,low end of the wider published range
+"sensitivity, all-in: 2.3 kg/t at $15/kg",best,151.1,D,low end of the wider published range
+"sensitivity, capture only: sorbent free and no balance of plant",best,56.8,D,
+"sensitivity, all-in: sorbent free and no balance of plant",best,82.9,D,
+"sensitivity, all-in: heat pump COP 2 instead of 2.5",central,374.6,D on A,running cost only; Young 2023 uses COP 2
+"sensitivity, all-in: power at 300 kg CO2/MWh",central,485.8,D on A,materials and construction taken as 0.05 t/t
+"sensitivity, all-in: heat from a gas boiler",best,212.8,D on A,"56.1 kg CO2/GJ of gas, 90% boiler"
+"CHECK: developer projection per net tonne, 2035, low",,185.7,D on S,"DOE compendium Table 2, taken as 2022 USD [A]"
+"CHECK: developer projection per net tonne, 2035, high",,251.2,D on S,"DOE compendium Table 2, taken as 2022 USD [A]"
+"CHECK: developer projection per net tonne, long-term",,120.1,D on S,"DOE compendium Table 2, taken as 2022 USD [A]"
+CHECK: Academies low realistic capture cost per net tonne,,110.3,D on S,"Exh. 2-5, solar power and heat; capture only; financing not stated"
+sorbent line that would bring best to $100 all-in,best,-3.8,D,per gross tonne; negative means impossible on the other lines
+"CHECK: installed plant cost used, $ per actual t/yr",central,888.9,D,before contingency and owner's costs; not $/t
+"CHECK: installed plant cost used, $ per actual t/yr",best,401.4,D,before contingency and owner's costs; not $/t
+"CHECK: US laboratory plant, installed, 0.1 Mt/y",documented,1487.0,D on S,Exh. 6-8 less compressor; not $/t
+"CHECK: Hinwil as built, low",documented,3333.3,D on S,"$3-4m for 900 t/y, 2017 dollars, press report; not $/t"
+"CHECK: Hinwil as built, high",documented,4444.4,D on S,same
+"CHECK: fan power at 300 Pa, 60% capture, 70% fan, kWh/t",,258.3,D,not $/t
+CHECK: cycles to use 3 kg/t at 1.2 mol/kg,,6311.8,D,not $/t
+"CHECK: forecast range, solid sorbent with storage at 1 Gt/y, low",,210.7,D on S,"Young 2023, $170-730 in 2019 USD"
+"CHECK: forecast range, high",,904.9,D on S,Young 2023

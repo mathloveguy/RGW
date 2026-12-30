@@ -1,0 +1,68 @@
+key,value,unit,tag
+check_worst_20000_consent_granted,140.74,USD/net t,D on A
+check_worst_100000_consent_granted,39.94,USD/net t,D on A
+check_worst_500000_consent_granted,13.81,USD/net t,D on A
+check_worst_20000_no_registry,132.74,USD/net t,D on A
+check_worst_100000_no_registry,33.94,USD/net t,D on A
+check_worst_500000_no_registry,10.81,USD/net t,D on A
+check_size5_worst_none,2638000,net t/yr,D on A
+check_size5_worst_puro,4487000,net t/yr,D on A
+check_size5_worst_isometric,never,net t/yr,D on A
+check_acid_t_per_net_t_worst,2.58,t H2SO4,D
+check_acid_needed_worst_20000,52,kt H2SO4/yr,D
+check_acid_needed_worst_100000,258,kt H2SO4/yr,D
+check_acid_needed_worst_500000,1290,kt H2SO4/yr,D
+check_central_20000_consent_granted,67.96,USD/net t,D on A
+check_central_100000_consent_granted,19.47,USD/net t,D on A
+check_central_500000_consent_granted,6.45,USD/net t,D on A
+check_central_20000_no_registry,59.40,USD/net t,D on A
+check_central_100000_no_registry,14.94,USD/net t,D on A
+check_central_500000_no_registry,4.47,USD/net t,D on A
+check_size5_central_none,424000,net t/yr,D on A
+check_size5_central_puro,701000,net t/yr,D on A
+check_size5_central_isometric,2208000,net t/yr,D on A
+check_acid_t_per_net_t_central,1.68,t H2SO4,D
+check_acid_needed_central_20000,34,kt H2SO4/yr,D
+check_acid_needed_central_100000,168,kt H2SO4/yr,D
+check_acid_needed_central_500000,838,kt H2SO4/yr,D
+check_best_20000_consent_granted,31.10,USD/net t,D on A
+check_best_100000_consent_granted,10.20,USD/net t,D on A
+check_best_500000_consent_granted,3.56,USD/net t,D on A
+check_best_20000_no_registry,22.55,USD/net t,D on A
+check_best_100000_no_registry,5.66,USD/net t,D on A
+check_best_500000_no_registry,1.58,USD/net t,D on A
+check_size5_best_none,117000,net t/yr,D on A
+check_size5_best_puro,281000,net t/yr,D on A
+check_size5_best_isometric,500000,net t/yr,D on A
+check_acid_t_per_net_t_best,1.42,t H2SO4,D
+check_acid_needed_best_20000,28,kt H2SO4/yr,D
+check_acid_needed_best_100000,142,kt H2SO4/yr,D
+check_acid_needed_best_500000,711,kt H2SO4/yr,D
+check_worst_20000_consent_refused_contactor,289.74,USD/net t,D on A
+check_worst_100000_consent_refused_contactor,188.94,USD/net t,D on A
+check_worst_500000_consent_refused_contactor,162.81,USD/net t,D on A
+check_acid_at_best_size5_none,166,kt H2SO4/yr,D
+check_acid_at_best_size5_puro,399,kt H2SO4/yr,D
+check_basin_20kt_50molm3_area,2.2,km2,D on A
+check_basin_50molm3_cost,107,USD/t,D on A
+check_basin_20kt_100molm3_area,1.6,km2,D on A
+check_basin_100molm3_cost,75,USD/t,D on A
+check_uptake_hydroxide,0.85,mol CO2 from air/eq,D
+check_avoided_release_hydroxide,0.00,mol CO2/eq,D
+check_uptake_carbonate,0.35,mol CO2 from air/eq,D
+check_avoided_release_carbonate,0.50,mol CO2/eq,D
+check_uptake_bicarbonate,-0.15,mol CO2 from air/eq,D
+check_avoided_release_bicarbonate,1.00,mol CO2/eq,D
+check_rosignano_acid_36pct,1088,million eq,D from S
+check_rosignano_acid_33pct,11.6,million eq,D from S
+check_rosignano_all_acid_as_CO2_1to1,48.4,kt/yr,D from S
+check_rosignano_acid_as_H2SO4,54,kt/yr,D from S
+check_soda_works_for_best_size5_puro,5.1,"Mt soda/yr (Rosignano made 684,085 t)",D from S
+check_rosignano_net_best,24153,net t/yr,D on A
+check_rosignano_cost_best,27.09,USD/net t,D on A
+check_rosignano_cost_no_registry_best,19.11,USD/net t,D on A
+check_rosignano_net_best_if_only_33pct_acid,400,net t/yr,D from S
+check_rosignano_net_central,14633,net t/yr,D on A
+check_rosignano_cost_central,87.09,USD/net t,D on A
+check_rosignano_cost_no_registry_central,78.51,USD/net t,D on A
+check_rosignano_net_central_if_only_33pct_acid,339,net t/yr,D from S

@@ -1,0 +1,9 @@
+route,variant,evidence_class,basis_year,gross_cost_usd_per_t,net_factor,net_cost_usd_per_net_t,lowest_credible_usd_per_net_t,durability_class,scale_mt_per_yr_at_that_cost,items_included,items_missing,binding_constraint,source_keys,tag
+coverage,biomass sinking: residue logistics line only,AI arithmetic on a design cost,2007$,20,,,,B,,harvest to reactor throat,"grower payment, sinking, MRV",residue logistics,inl_logistics,D
+coverage,"microalgae burial, realistic",model,as published,661,,661,181,B,,"growth, processing, burial",,cultivation,brunel_algae,S
+coverage,timber in buildings: wood purchase only,AI arithmetic on assumed price,2025,167,,,,C,,wood,everything else,wood price,rs2018,A
+coverage,ocean N fertilisation: ammonia line only,AI arithmetic on published price,2025,29,,,,B-C,,ammonia at 100% efficiency,"delivery, export losses, MRV",nitrogen,usgs_n,D
+coverage,"ocean P fertilisation, soluble phosphate, C:P 300-106: phosphate line only",AI arithmetic on published price,2025,5.6-16,,,,B-C,,phosphate at 100% efficiency,"delivery, iron, export and air-sea losses, MRV",phosphate price,intratec_tsp,D
+coverage,"ocean P fertilisation, raw rock, C:P 300, 50% efficiency",AI scenario,2025,5.7,,,,B-C,,"rock, freight, registry fee","iron, dissolution, monitoring beyond fee",rock does not dissolve fast,usgs_p; mrv note,D on A
+coverage,"microbial weathering, mesocosm uptake",AI arithmetic on a laboratory preprint,2025,29,,,8,A,,"seed treatment, MRV with published fee, 15% overhead","life-cycle emissions, source of cations",uptake per hectare,mcm_preprint; nebraska; mrv note,D on A
+coverage,"microbial weathering, field upper limit",AI arithmetic on one company-funded field season,2025,4.9-9.7,,,,A,,"seed treatment, MRV, 15% overhead","life-cycle emissions, source of cations, persistence",uptake is an upper limit,timmermann2025; nebraska; mrv note,D on A

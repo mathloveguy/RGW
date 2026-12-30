@@ -1,0 +1,105 @@
+case,climate,area_ha,step,usd_change,usd_change_in_listed_order,usd_change_reverse_order,running_usd,better_supported,reason
+central,humid,5000,study figure,,,,51.65,,"0.03 m lift, 4 exposures, gross 45 t/ha/y"
+central,humid,5000,uptake law at equal exposures,16.45,40.55,-15.21,68.09,study,"One undisturbed year: outdoor trays gave 5-10 t/ha in one week (Paulsen), lime paste and mortar fronts give 36-50 t/ha/y; the replication's central law gives 10 t/ha in a year"
+central,humid,5000,moisture form: root or proportional,21.17,24.96,25.32,89.26,study,Front law run on moist time only (derivation in README)
+central,humid,5000,moist share of the year,0.0,0.0,0.0,89.26,neither,Both assumed; 0.12-0.35 for a Wuhai-type site
+central,humid,5000,passes per year,-3.4,7.53,-9.03,85.87,study (few),Daily-tilled MgO bed gave 22-125 t/ha/y (Rausis); churned tailings kept about 0.3 of the ideal gain
+central,humid,5000,"deductions (pile baseline, fuel)",-0.91,-1.47,-0.69,84.96,neither,Both assumed; no pile has been cored
+central,humid,5000,cost per pass,-39.07,-72.05,-5.89,45.89,study (nearer),Surveyed farm disking is $38-66/ha; a pass over wet cake is unmeasured; study's $93 assumes twice the farm rate; $20 and $8 have no source
+central,humid,5000,moving and spreading cake,-3.04,-2.02,-2.87,42.85,replication,Project must move cake across the site; both rates assumed; surveyed custom rate is $32.6/t
+central,humid,5000,"land, pad, closure, hazard",10.53,7.0,9.93,53.38,neither,"All assumed; replication's rent is nearer cropland, study alone prices dust"
+central,humid,5000,"staff, sites, sampling",9.55,6.35,9.01,62.93,neither,All assumed
+central,humid,5000,overhead rate,-1.96,-1.52,-1.24,60.97,neither,"Assumed, 15/10 % against 12/5 %"
+central,humid,5000,registry fee,0.52,0.52,0.52,61.49,study,Replication's fees leave out the verifier (central) or have no method that fits (favorable)
+central,humid,5000,replication figure,9.84,9.84,9.84,61.49,,"52 passes, gross 65 t/ha/y"
+central,humid,25000,study figure,,,,48.94,,"0.03 m lift, 4 exposures, gross 45 t/ha/y"
+central,humid,25000,uptake law at equal exposures,15.84,39.1,-15.03,64.78,study,"One undisturbed year: outdoor trays gave 5-10 t/ha in one week (Paulsen), lime paste and mortar fronts give 36-50 t/ha/y; the replication's central law gives 10 t/ha in a year"
+central,humid,25000,moisture form: root or proportional,20.77,24.06,25.02,85.55,study,Front law run on moist time only (derivation in README)
+central,humid,25000,moist share of the year,0.0,0.0,0.0,85.55,neither,Both assumed; 0.12-0.35 for a Wuhai-type site
+central,humid,25000,passes per year,-2.08,10.39,-8.56,83.47,study (few),Daily-tilled MgO bed gave 22-125 t/ha/y (Rausis); churned tailings kept about 0.3 of the ideal gain
+central,humid,25000,"deductions (pile baseline, fuel)",-0.77,-1.26,-0.59,82.7,neither,Both assumed; no pile has been cored
+central,humid,25000,cost per pass,-39.11,-72.17,-5.89,43.6,study (nearer),Surveyed farm disking is $38-66/ha; a pass over wet cake is unmeasured; study's $93 assumes twice the farm rate; $20 and $8 have no source
+central,humid,25000,moving and spreading cake,2.6,1.73,2.45,46.19,replication,Project must move cake across the site; both rates assumed; surveyed custom rate is $32.6/t
+central,humid,25000,"land, pad, closure, hazard",10.54,7.02,9.93,56.73,neither,"All assumed; replication's rent is nearer cropland, study alone prices dust"
+central,humid,25000,"staff, sites, sampling",4.47,2.98,4.22,61.21,neither,All assumed
+central,humid,25000,overhead rate,-1.92,-1.51,-1.2,59.28,neither,"Assumed, 15/10 % against 12/5 %"
+central,humid,25000,registry fee,-1.98,-1.98,-1.98,57.3,study,Replication's fees leave out the verifier (central) or have no method that fits (favorable)
+central,humid,25000,replication figure,8.36,8.36,8.36,57.3,,"52 passes, gross 65 t/ha/y"
+central,arid,5000,study figure,,,,68.04,,"0.03 m lift, 4 exposures, gross 34 t/ha/y"
+central,arid,5000,uptake law at equal exposures,22.82,53.78,-28.41,90.86,study,"One undisturbed year: outdoor trays gave 5-10 t/ha in one week (Paulsen), lime paste and mortar fronts give 36-50 t/ha/y; the replication's central law gives 10 t/ha in a year"
+central,arid,5000,moisture form: root or proportional,67.14,77.76,73.1,158.0,study,Front law run on moist time only (derivation in README)
+central,arid,5000,moist share of the year,15.06,32.43,5.27,173.06,neither,Both assumed; 0.12-0.35 for a Wuhai-type site
+central,arid,5000,passes per year,-5.64,15.11,-9.48,167.42,study (few),Daily-tilled MgO bed gave 22-125 t/ha/y (Rausis); churned tailings kept about 0.3 of the ideal gain
+central,arid,5000,"deductions (pile baseline, fuel)",0.15,0.31,0.08,167.57,neither,Both assumed; no pile has been cored
+central,arid,5000,cost per pass,-69.24,-146.44,-7.79,98.33,study (nearer),Surveyed farm disking is $38-66/ha; a pass over wet cake is unmeasured; study's $93 assumes twice the farm rate; $20 and $8 have no source
+central,arid,5000,moving and spreading cake,-17.12,-14.02,-12.93,81.21,replication,Project must move cake across the site; both rates assumed; surveyed custom rate is $32.6/t
+central,arid,5000,"land, pad, closure, hazard",17.49,14.32,13.21,98.7,neither,"All assumed; replication's rent is nearer cropland, study alone prices dust"
+central,arid,5000,"staff, sites, sampling",15.84,12.97,11.96,114.54,neither,All assumed
+central,arid,5000,overhead rate,-3.14,-2.85,-1.65,111.4,neither,"Assumed, 15/10 % against 12/5 %"
+central,arid,5000,registry fee,-0.48,-0.48,-0.48,110.92,study,Replication's fees leave out the verifier (central) or have no method that fits (favorable)
+central,arid,5000,replication figure,42.88,42.88,42.88,110.92,,"52 passes, gross 33 t/ha/y"
+central,arid,25000,study figure,,,,63.78,,"0.03 m lift, 4 exposures, gross 34 t/ha/y"
+central,arid,25000,uptake law at equal exposures,7.09,51.85,-54.54,70.87,study,"One undisturbed year: outdoor trays gave 5-10 t/ha in one week (Paulsen), lime paste and mortar fronts give 36-50 t/ha/y; the replication's central law gives 10 t/ha in a year"
+central,arid,25000,moisture form: root or proportional,73.69,74.97,90.65,144.56,study,Front law run on moist time only (derivation in README)
+central,arid,25000,moist share of the year,16.02,31.27,5.89,160.58,neither,Both assumed; 0.12-0.35 for a Wuhai-type site
+central,arid,25000,passes per year,22.41,57.43,-2.63,182.99,study (few),Daily-tilled MgO bed gave 22-125 t/ha/y (Rausis); churned tailings kept about 0.3 of the ideal gain
+central,arid,25000,"deductions (pile baseline, fuel)",1.59,3.52,0.81,184.58,neither,Both assumed; no pile has been cored
+central,arid,25000,cost per pass,-90.0,-184.4,-7.79,94.58,study (nearer),Surveyed farm disking is $38-66/ha; a pass over wet cake is unmeasured; study's $93 assumes twice the farm rate; $20 and $8 have no source
+central,arid,25000,moving and spreading cake,-8.69,-6.2,-6.81,85.88,replication,Project must move cake across the site; both rates assumed; surveyed custom rate is $32.6/t
+central,arid,25000,"land, pad, closure, hazard",16.84,12.01,13.2,102.73,neither,"All assumed; replication's rent is nearer cropland, study alone prices dust"
+central,arid,25000,"staff, sites, sampling",7.15,5.1,5.6,109.87,neither,All assumed
+central,arid,25000,overhead rate,-3.31,-2.77,-1.58,106.56,neither,"Assumed, 15/10 % against 12/5 %"
+central,arid,25000,registry fee,-1.98,-1.98,-1.98,104.58,study,Replication's fees leave out the verifier (central) or have no method that fits (favorable)
+central,arid,25000,replication figure,40.8,40.8,40.8,104.58,,"78 passes, gross 39 t/ha/y"
+favorable,humid,5000,study figure,,,,7.29,,"0.05 m lift, 4 exposures, gross 98 t/ha/y"
+favorable,humid,5000,uptake law at equal exposures,-0.57,0.72,-2.01,6.72,study,"One undisturbed year: outdoor trays gave 5-10 t/ha in one week (Paulsen), lime paste and mortar fronts give 36-50 t/ha/y; the replication's central law gives 10 t/ha in a year"
+favorable,humid,5000,moisture form: root or proportional,0.7,0.3,1.3,7.42,study,Front law run on moist time only (derivation in README)
+favorable,humid,5000,moist share of the year,0.68,0.76,0.24,8.1,neither,Both assumed; 0.12-0.35 for a Wuhai-type site
+favorable,humid,5000,passes per year,0.26,4.01,-2.67,8.36,study (few),Daily-tilled MgO bed gave 22-125 t/ha/y (Rausis); churned tailings kept about 0.3 of the ideal gain
+favorable,humid,5000,"deductions (pile baseline, fuel)",-0.1,-0.13,-0.12,8.26,neither,Both assumed; no pile has been cored
+favorable,humid,5000,cost per pass,-4.67,-7.64,-1.52,3.59,study (nearer),Surveyed farm disking is $38-66/ha; a pass over wet cake is unmeasured; study's $93 assumes twice the farm rate; $20 and $8 have no source
+favorable,humid,5000,moving and spreading cake,4.02,2.73,4.71,7.61,replication,Project must move cake across the site; both rates assumed; surveyed custom rate is $32.6/t
+favorable,humid,5000,"land, pad, closure, hazard",0.63,0.43,0.74,8.24,neither,"All assumed; replication's rent is nearer cropland, study alone prices dust"
+favorable,humid,5000,"staff, sites, sampling",0.88,0.59,1.02,9.12,neither,All assumed
+favorable,humid,5000,overhead rate,-0.36,-0.31,-0.23,8.76,neither,"Assumed, 15/10 % against 12/5 %"
+favorable,humid,5000,registry fee,-1.97,-1.97,-1.97,6.79,study,Replication's fees leave out the verifier (central) or have no method that fits (favorable)
+favorable,humid,5000,replication figure,-0.5,-0.5,-0.5,6.79,,"26 passes, gross 175 t/ha/y"
+favorable,humid,25000,study figure,,,,5.12,,"0.03 m lift, 2 exposures, gross 73 t/ha/y"
+favorable,humid,25000,uptake law at equal exposures,-2.02,0.79,-5.6,3.11,study,"One undisturbed year: outdoor trays gave 5-10 t/ha in one week (Paulsen), lime paste and mortar fronts give 36-50 t/ha/y; the replication's central law gives 10 t/ha in a year"
+favorable,humid,25000,moisture form: root or proportional,0.87,0.26,2.52,3.98,study,Front law run on moist time only (derivation in README)
+favorable,humid,25000,moist share of the year,0.7,0.66,-0.0,4.68,neither,Both assumed; 0.12-0.35 for a Wuhai-type site
+favorable,humid,25000,passes per year,-0.12,3.15,-2.12,4.56,study (few),Daily-tilled MgO bed gave 22-125 t/ha/y (Rausis); churned tailings kept about 0.3 of the ideal gain
+favorable,humid,25000,"deductions (pile baseline, fuel)",-0.04,-0.05,-0.06,4.52,neither,Both assumed; no pile has been cored
+favorable,humid,25000,cost per pass,-3.93,-6.27,-0.68,0.59,study (nearer),Surveyed farm disking is $38-66/ha; a pass over wet cake is unmeasured; study's $93 assumes twice the farm rate; $20 and $8 have no source
+favorable,humid,25000,moving and spreading cake,6.63,3.94,7.66,7.21,replication,Project must move cake across the site; both rates assumed; surveyed custom rate is $32.6/t
+favorable,humid,25000,"land, pad, closure, hazard",0.85,0.51,0.98,8.07,neither,"All assumed; replication's rent is nearer cropland, study alone prices dust"
+favorable,humid,25000,"staff, sites, sampling",0.25,0.15,0.29,8.32,neither,All assumed
+favorable,humid,25000,overhead rate,-0.4,-0.34,-0.19,7.92,neither,"Assumed, 15/10 % against 12/5 %"
+favorable,humid,25000,registry fee,-0.68,-0.68,-0.68,7.24,study,Replication's fees leave out the verifier (central) or have no method that fits (favorable)
+favorable,humid,25000,replication figure,2.12,2.12,2.12,7.24,,"18 passes, gross 148 t/ha/y"
+favorable,arid,5000,study figure,,,,10.86,,"0.03 m lift, 2 exposures, gross 45 t/ha/y"
+favorable,arid,5000,uptake law at equal exposures,-3.95,1.55,-9.55,6.91,study,"One undisturbed year: outdoor trays gave 5-10 t/ha in one week (Paulsen), lime paste and mortar fronts give 36-50 t/ha/y; the replication's central law gives 10 t/ha in a year"
+favorable,arid,5000,moisture form: root or proportional,7.43,6.02,9.0,14.34,study,Front law run on moist time only (derivation in README)
+favorable,arid,5000,moist share of the year,-3.92,-4.54,-0.84,10.42,neither,Both assumed; 0.12-0.35 for a Wuhai-type site
+favorable,arid,5000,passes per year,1.88,6.47,-5.77,12.3,study (few),Daily-tilled MgO bed gave 22-125 t/ha/y (Rausis); churned tailings kept about 0.3 of the ideal gain
+favorable,arid,5000,"deductions (pile baseline, fuel)",-0.06,-0.08,-0.07,12.24,neither,Both assumed; no pile has been cored
+favorable,arid,5000,cost per pass,-8.3,-12.26,-1.09,3.94,study (nearer),Surveyed farm disking is $38-66/ha; a pass over wet cake is unmeasured; study's $93 assumes twice the farm rate; $20 and $8 have no source
+favorable,arid,5000,moving and spreading cake,5.1,2.5,5.78,9.04,replication,Project must move cake across the site; both rates assumed; surveyed custom rate is $32.6/t
+favorable,arid,5000,"land, pad, closure, hazard",1.4,0.68,1.58,10.43,neither,"All assumed; replication's rent is nearer cropland, study alone prices dust"
+favorable,arid,5000,"staff, sites, sampling",1.94,0.95,2.2,12.37,neither,All assumed
+favorable,arid,5000,overhead rate,-0.62,-0.4,-0.34,11.75,neither,"Assumed, 15/10 % against 12/5 %"
+favorable,arid,5000,registry fee,-3.07,-3.07,-3.07,8.68,study,Replication's fees leave out the verifier (central) or have no method that fits (favorable)
+favorable,arid,5000,replication figure,-2.18,-2.18,-2.18,8.68,,"26 passes, gross 109 t/ha/y"
+favorable,arid,25000,study figure,,,,7.72,,"0.03 m lift, 2 exposures, gross 45 t/ha/y"
+favorable,arid,25000,uptake law at equal exposures,-2.31,1.39,-6.8,5.41,study,"One undisturbed year: outdoor trays gave 5-10 t/ha in one week (Paulsen), lime paste and mortar fronts give 36-50 t/ha/y; the replication's central law gives 10 t/ha in a year"
+favorable,arid,25000,moisture form: root or proportional,6.2,5.4,7.36,11.62,study,Front law run on moist time only (derivation in README)
+favorable,arid,25000,moist share of the year,-3.5,-4.07,-1.06,8.12,neither,Both assumed; 0.12-0.35 for a Wuhai-type site
+favorable,arid,25000,passes per year,0.46,5.04,-5.08,8.57,study (few),Daily-tilled MgO bed gave 22-125 t/ha/y (Rausis); churned tailings kept about 0.3 of the ideal gain
+favorable,arid,25000,"deductions (pile baseline, fuel)",-0.05,-0.06,-0.06,8.52,neither,Both assumed; no pile has been cored
+favorable,arid,25000,cost per pass,-6.5,-10.06,-1.09,2.02,study (nearer),Surveyed farm disking is $38-66/ha; a pass over wet cake is unmeasured; study's $93 assumes twice the farm rate; $20 and $8 have no source
+favorable,arid,25000,moving and spreading cake,6.13,3.45,6.73,8.15,replication,Project must move cake across the site; both rates assumed; surveyed custom rate is $32.6/t
+favorable,arid,25000,"land, pad, closure, hazard",1.44,0.81,1.58,9.59,neither,"All assumed; replication's rent is nearer cropland, study alone prices dust"
+favorable,arid,25000,"staff, sites, sampling",0.42,0.24,0.46,10.01,neither,All assumed
+favorable,arid,25000,overhead rate,-0.56,-0.41,-0.31,9.45,neither,"Assumed, 15/10 % against 12/5 %"
+favorable,arid,25000,registry fee,-0.71,-0.71,-0.71,8.74,study,Replication's fees leave out the verifier (central) or have no method that fits (favorable)
+favorable,arid,25000,replication figure,1.02,1.02,1.02,8.74,,"18 passes, gross 92 t/ha/y"

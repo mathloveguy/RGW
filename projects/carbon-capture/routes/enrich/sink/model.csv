@@ -1,0 +1,110 @@
+quantity,value,unit,tag,note
+"CO2 per kg brucite, 1:1 (nesquehonite)",0.7546,kg/kg,D,IMWA 2013 gives 0.75 [S]
+Mount Keith capacity at 2.5% brucite,18.87,kg/t,D,
+Mount Keith arisings x capacity,0.2075,Mt/y,D,11 Mt/y tailings [S]; upper end
+"Mount Keith capacity range, 1.0-2.5% brucite",7.5-18.9,kg/t,D,0.11-0.28 Mt brucite in 11 Mt/y (Harrison 2013) [S]
+Gas per tonne CO2 at 2%,2.779e+04,m3/t,D,
+Linear speed-up 10% vs 0.042%,238.1,x,D,
+Water bound per kg CO2 as nesquehonite,0.8187,kg/kg,D,
+CO2 released if nesquehonite turns to hydromagnesite,0.2,fraction,D,5 MgCO3 -> Mg5(CO3)4(OH)2
+FPX 2022: CO2 fed,2.072,kg/t/day,D,"4 mL/min, 10% CO2, 0.5 kg [S]"
+"FPX 2022: uptake rate, first 3.5 d (at least)",1.346,kg/t/day,D,60% of 7.3-8.4 kg/t [S]
+FPX 2022: capture in first 3.5 d (at least),0.6493,fraction,D,
+"FPX 2022: capture over 14 d, low",0.2516,fraction,D,
+"FPX 2022: capture over 14 d, high",0.2895,fraction,D,
+Gahcho Kue pipe: uptake at 44 h without breakthrough,1.9,kg/t,D,"1 L/min, 10%, 250 kg [S]"
+Gahcho Kue pipe: rate (supply limited),1.036,kg/t/day,D,
+Independent check from Harrison rate,3.462,kg/t/day,D,"0.3 mol/m2/y at 10%, 6.6 m2/g, 1.45% brucite [S]"
+"Harrison 2013 slurry: CO2 retained, single pass, 10-50% CO2",0.43-0.51,fraction,S,"3 L stirred flasks, brucite ore; no 1-5% data"
+"Sparging 1 m head, 2% CO2, 100% retained: kWh/t / $/t",126/5.0,,D,0.04 $/kWh [A]; power only
+"Sparging 1 m head, 2% CO2, 47% retained: kWh/t / $/t",269/10.7,,D,0.04 $/kWh [A]; power only
+"Sparging 1 m head, 5% CO2, 47% retained: kWh/t / $/t",107/4.3,,D,0.04 $/kWh [A]; power only
+"Sparging 1 m head, 10% CO2, 47% retained: kWh/t / $/t",54/2.1,,D,0.04 $/kWh [A]; power only
+"Effective diffusivity low, Millington-Quirk",3.967e-07,m2/s,D,"porosity 46%, saturation 55% [S]; D air 1.6e-5 [S]"
+"Effective diffusivity central, Penman",2.186e-06,m2/s,D,"porosity 46%, saturation 55% [S]; D air 1.6e-5 [S]"
+"Effective diffusivity high, fitted to Baptiste column",3.94e-06,m2/s,D,"porosity 46%, saturation 55% [S]; D air 1.6e-5 [S]"
+"Tailings bed, first-year uptake at 0.042%",0.7-1.5-2.1,kg/m2/y,D,low-central-high diffusivity
+"Tailings bed, depth used in one year at 0.042%",0.03-0.07-0.09,m,D,
+"Tailings bed, first-year uptake at 1%",3.2-7.5-10.0,kg/m2/y,D,low-central-high diffusivity
+"Tailings bed, depth used in one year at 1%",0.14-0.33-0.45,m,D,
+"Tailings bed, first-year uptake at 2%",4.5-10.6-14.2,kg/m2/y,D,low-central-high diffusivity
+"Tailings bed, depth used in one year at 2%",0.20-0.47-0.63,m,D,
+"Tailings bed, first-year uptake at 5%",7.1-16.7-22.4,kg/m2/y,D,low-central-high diffusivity
+"Tailings bed, depth used in one year at 5%",0.32-0.74-1.00,m,D,
+"Tailings bed, first-year uptake at 10%",10.1-23.6-31.7,kg/m2/y,D,low-central-high diffusivity
+"Tailings bed, depth used in one year at 10%",0.45-1.05-1.41,m,D,
+"Area for 1 Mt/y, tailings, 5% CO2, central",59.83,km2,D,
+"Carbide lime bed, first-year uptake at 0.042%",6.645,kg/m2/y,D,depth 0.02 m; must be drained
+"Carbide lime bed, first-year uptake at 1%",32.42,kg/m2/y,D,depth 0.11 m; must be drained
+"Carbide lime bed, first-year uptake at 2%",45.85,kg/m2/y,D,depth 0.16 m; must be drained
+"Carbide lime bed, first-year uptake at 5%",72.5,kg/m2/y,D,depth 0.25 m; must be drained
+"Carbide lime bed, first-year uptake at 10%",102.5,kg/m2/y,D,depth 0.35 m; must be drained
+Carbide lime pile 10 m deep: share taken from air in 10 y,0.00719,fraction,D,
+FPX bed: fitted transfer number N,1.61,-,D,
+Fitted rate constant k,2.735e-05,m3/kg/s,D,lower bound: source says over 60%
+Reaction-zone thickness in a diffusion-fed bed,8.515,cm,D,"thin compared with yearly depth, so sharp front is fair at 1% or more"
+Numerical bed at 0.042%: 30 d / 91 d / 1 y,0.07/0.21/0.79,kg/m2,D,half-used to 0.00 m
+Numerical bed at 1%: 30 d / 91 d / 1 y,1.40/3.24/7.19,kg/m2,D,half-used to 0.31 m
+Numerical bed at 2%: 30 d / 91 d / 1 y,2.40/4.93/10.32,kg/m2,D,half-used to 0.45 m
+Numerical bed at 5%: 30 d / 91 d / 1 y,4.37/8.12/16.39,kg/m2,D,half-used to 0.71 m
+Numerical bed at 10%: 30 d / 91 d / 1 y,6.45/11.60/23.12,kg/m2,D,half-used to 1.01 m
+Time to fill a fixed lift depth: speed-up 10% vs 0.042%,238.1,x,D,"front depth ~ sqrt(c t); the 15x is uptake in a fixed time, unlimited depth"
+Covered bed at 10% slip: mean flux / inlet flux,0.6581,fraction,D,
+N needed for 10% mean slip at 70% use of capacity,4.155,-,D,
+"2 m bed, 1%, K=1e-11: days / kPa / kWh per t",76/0.54/15.4,,D,"face velocity 0.145 mm/s, fan 60% [A]"
+"2 m bed, 1%, K=1e-12: days / kPa / kWh per t",76/5.37/153.5,,D,"face velocity 0.145 mm/s, fan 60% [A]"
+"2 m bed, 2%, K=1e-11: days / kPa / kWh per t",38/0.54/7.7,,D,"face velocity 0.145 mm/s, fan 60% [A]"
+"2 m bed, 2%, K=1e-12: days / kPa / kWh per t",38/5.37/76.8,,D,"face velocity 0.145 mm/s, fan 60% [A]"
+"2 m bed, 5%, K=1e-11: days / kPa / kWh per t",15/0.54/3.1,,D,"face velocity 0.145 mm/s, fan 60% [A]"
+"2 m bed, 5%, K=1e-12: days / kPa / kWh per t",15/5.37/30.7,,D,"face velocity 0.145 mm/s, fan 60% [A]"
+"2 m bed, 10%, K=1e-11: days / kPa / kWh per t",8/0.54/1.5,,D,"face velocity 0.145 mm/s, fan 60% [A]"
+"2 m bed, 10%, K=1e-12: days / kPa / kWh per t",8/5.37/15.4,,D,"face velocity 0.145 mm/s, fan 60% [A]"
+"10 m heap over one year, 1%, K=1e-11: kPa / kWh per t / $ per t",2.65/72/2.87,,D,N=21; 0.04 $/kWh [A]
+"10 m heap over one year, 1%, K=1e-12: kPa / kWh per t / $ per t",26.46/717/28.68,,D,N=21; 0.04 $/kWh [A]
+"10 m heap over one year, 2%, K=1e-11: kPa / kWh per t / $ per t",1.32/18/0.72,,D,N=42; 0.04 $/kWh [A]
+"10 m heap over one year, 2%, K=1e-12: kPa / kWh per t / $ per t",13.23/179/7.17,,D,N=42; 0.04 $/kWh [A]
+"10 m heap over one year, 5%, K=1e-11: kPa / kWh per t / $ per t",0.53/3/0.11,,D,N=105; 0.04 $/kWh [A]
+"10 m heap over one year, 5%, K=1e-12: kPa / kWh per t / $ per t",5.29/29/1.15,,D,N=105; 0.04 $/kWh [A]
+Single FPX-type bed run to 85% use: slip,0.4902,fraction,D,
+"2 m lift, brucite tailings: CO2 stored",22.4,kg/m2,D,"8.0 kg/t, 1.4 t/m3"
+   ...cover+pipe budget at $1.63/t,0.03651,$/m2,D,"greenhouse film alone 0.51 $/m2 [S, cycle note]"
+"2 m lift, steel-slag fines: CO2 stored",216,kg/m2,D,"60.0 kg/t, 1.8 t/m3"
+   ...cover+pipe budget at $1.63/t,0.3521,$/m2,D,"greenhouse film alone 0.51 $/m2 [S, cycle note]"
+"2 m lift, carbide lime: CO2 stored",584,kg/m2,D,"365.0 kg/t, 0.8 t/m3"
+   ...cover+pipe budget at $1.63/t,0.9519,$/m2,D,"greenhouse film alone 0.51 $/m2 [S, cycle note]"
+B' favorable total with 0% slip,7.02,$/net t,D,upstream lines from cycle/items.csv
+B' favorable total with 5% slip,7.302,$/net t,D,upstream lines from cycle/items.csv
+B' favorable total with 10% slip,7.616,$/net t,D,upstream lines from cycle/items.csv
+B' favorable total with 30% slip,9.316,$/net t,D,upstream lines from cycle/items.csv
+B' favorable total with 70% slip,19.52,$/net t,D,upstream lines from cycle/items.csv
+"Storage line at 100 kg/t, cycle note assumption",1.625,$/t,D,same formula as cycle note
+"   ...B' favorable total, 10% slip",7.611,$/net t,D,
+"Storage line at 60 kg/t, steel-slag fines",2.042,$/t,D,same formula as cycle note
+"   ...B' favorable total, 10% slip",8.036,$/net t,D,
+"Storage line at 8 kg/t, brucite tailings",8.812,$/t,D,same formula as cycle note
+"   ...B' favorable total, 10% slip",14.94,$/net t,D,
+B' with storage at C$11/t (published opex model),14.15,$/net t,D,10% slip; 0.73 USD/CAD [A]
+B' with storage at C$26/t (published opex model),25.32,$/net t,D,10% slip; 0.73 USD/CAD [A]
+"Supply: Brucite nickel tailings, Mount Keith, Australia",0.043-0.17,Mt CO2/y,S/D,
+"Supply: Brucite nickel tailings, Baptiste, Canada",0.29-0.61,Mt CO2/y,S/D,
+"Supply: Brucite nickel tailings, Crawford, Canada",1.3,Mt CO2/y,S,
+"Supply: Chrysotile tailings, Quebec",0.53,Mt CO2/y,S/A,
+"Supply: Chrysotile tailings, Woodsreef, Australia",0.0081,Mt CO2/y,S/A,
+"Supply: Kimberlite residue, world",0.69-2.8,Mt CO2/y,S/D,
+"Supply: Kimberlite residue, Venetia, South Africa",0.014-0.057,Mt CO2/y,S/D,
+"Supply: Steel slag, dumped fraction, world",0.28-8.2,Mt CO2/y,S/A/D,
+"Supply: Carbide lime, China",5.7-8.5,Mt CO2/y,S/D,
+"Supply: Cement kiln dust, Egypt",0.082-0.26,Mt CO2/y,S/U,
+"Supply: Cement kiln dust, world, ceiling",not counted,Mt CO2/y,S,
+"Supply: Lime kiln dust, world, ceiling",not counted,Mt CO2/y,S,
+"Supply: Concrete fines, world",0.84-1.7,Mt CO2/y,S/D,
+"Supply: Coal ash, unused, world",not counted,Mt CO2/y,S/U,
+"Supply: Bauxite residue, world",1.8,Mt CO2/y,S/D,
+"Supply: Paper-mill lime mud, world",0,Mt CO2/y,D,
+"Supply: Oil shale ash, Estonia",not counted,Mt CO2/y,S,
+Sum of extrapolated sinks that exist today,8-22,Mt/y,D,"no Mount Keith, unbuilt mines, bauxite"
+China ash natural uptake 2020,23.07,Mt/y,D,
+Bench: flow for 10 kg at N above,31.01,mL/min,D,same for any CO2 level
+Bench: days to 70% use at 2%,38.01,days,D,
+"Storage line at 16 kg/t / B' total, 10% slip",4.91/10.96,$/t / $/net t,D,"Mount Keith capacity at 2.5% brucite, 85% and 100% reacted"
+"Storage line at 19 kg/t / B' total, 10% slip",4.29/10.33,$/t / $/net t,D,"Mount Keith capacity at 2.5% brucite, 85% and 100% reacted"

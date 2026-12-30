@@ -1,0 +1,5 @@
+case,person_days_per_t_biochar,wage_usd_day,cost_usd_per_t_biochar,net_B,usd_per_net_t_B,net_A_standard_claim,usd_A_standard_claim,net_A_decay_model,usd_A_decay_model,net_registry_style,usd_registry_style,usd_B_gwp20,usd_B_reported_pay
+documented-worst,22.0,10.0,422,0.4,1070.8,0.63,685.5,-0.79,no removal,1.69,254.5,no removal,841.3
+central,10.5,6.5,110,1.17,100.3,1.15,102.3,-0.36,no removal,1.77,66.4,305.3,94.2
+best-defensible,4.5,6.5,43,2.13,23.2,1.93,25.6,0.32,155.2,2.07,23.9,26.6,21.8
+favorable-stack,1.5,4.0,8,2.56,6.0,2.56,6.0,0.98,15.7,2.18,7.1,6.0,7.1

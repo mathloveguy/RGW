@@ -1,0 +1,32 @@
+key,url,what_was_read,date_opened,status
+matear2004,https://www.vliz.be/imisdocs/publications/ocrd/360515.pdf,"Abstract, sections 4-6, Table 1, Fig. 7 text",2026-12-31,opened
+harrison2017,https://www.vliz.be/imisdocs/publications/ocrd/359854.pdf,"Full text (CC BY); supplement not opened. Quotes Lawrence 2014, Jones 2014, Ledgard 2011. Author consulted for the Ocean Nourishment Foundation",2026-12-31,opened
+thingstad2005,https://doi.org/10.1126/science.1112632,Abstract only (PubMed 16099984 and White Rose repository),2026-12-31,opened
+feep2007,https://www.meetings.copernicus.org/www.cosis.net/abstracts/EGU2007/01440/EGU2007-J-01440.pdf,"Conference abstract, full",2026-12-31,opened
+feep2005,https://meetings.copernicus.org/www.cosis.net/abstracts/EGU05/06654/EGU05-J-06654.pdf,"Conference abstract, full",2026-12-31,opened
+berthelot2015,https://opac.geologie.ac.at/ais312/dokumente/copernicus.org/bg-12-4099-2015.pdf,Open-access article: abstract and results passages,2026-12-31,opened
+vahine,https://bg.copernicus.org/articles/13/5103/2016/bg-13-5103-2016.html,"Abstract-level statements, extracted by a page-reading tool",2026-12-31,opened
+nutgenie,https://assets-eu.researchsquare.com/files/rs-9496384/v1/85996f6c1e8363aa9020229e.pdf,Supplement of an unreviewed preprint: text and Sup. table 1; main text not opened,2026-12-31,opened
+martiny2013,https://www.nature.com/articles/ngeo1757,Abstract only,2026-12-31,opened
+quay2021,https://par.nsf.gov/servlets/purl/10299967,"Author manuscript: abstract (maxima 177), body (exported C/P about 90 to 220)",2026-12-31,opened
+galbraith2015,https://doi.org/10.1073/pnas.1423917112,Abstract only (PubMed 26056296),2026-12-31,opened
+nuester2012,https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2012.00150/full,Abstract,2026-12-31,opened
+worldbank,https://thedocs.worldbank.org/en/doc/18675f1d1639c7a34d463f59263ba0a2-0050012025/related/CMO-Historical-Data-Annual.xlsx,Annual nominal and real prices 2014-2025; also the January and December 2026 Pink Sheets,2026-12-31,opened
+argus2025,https://www.argusmedia.com/news-and-insights/latest-market-news/2671705-cil-jpmc-settle-indian-phosacid-98-t-p2o5-higher,"Phosphoric acid, India: $1,055/t P2O5 in Q1 2025",2026-12-31,opened
+koweek2022,https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.841894/pdf,"Abstract, introduction, methods, parts of results and discussion",2026-12-31,opened
+oschlies2010au,https://www.geomar.de/fileadmin/news_import/pm_2010_10_zauberlehrling_e.pdf,Institute press release; the paper itself was not opened,2026-12-31,opened
+white2008,https://www.sciencedaily.com/releases/2008/09/080902143232.htm,News release on the Hawaii wave-pump trial; the 2010 paper would not download,2026-12-31,opened
+karl2008,https://int-res.com/abstracts/meps/v364/p257-268,Abstract,2026-12-31,opened
+lp4_2013,https://wwwcdn.imo.org/localresources/en/OurWork/Environment/Documents/LC_LP/LP.4(8).pdf,Annex 4 definition and prohibition,2026-12-31,opened
+imo_2026,https://www.imo.org/en/mediacentre/pressbriefings/pages/imo-adopts-marine-geoengineering-frameworks-for-research-activities.aspx,Page text,2026-12-31,opened
+jones2014,https://dx.doi.org/10.1108/ijccsm-11-2012-0063,Not opened; $20 figure read in harrison2017,2026-12-31,could_not_open
+lawrence2014,https://doi.org/10.1504/ijgw.2014.058754,Not opened; 75% figure read in harrison2017,2026-12-31,could_not_open
+nasem2022,https://www.nationalacademies.org/read/26278/chapter/5,403,2026-12-31,could_not_open
+teng2014,https://escholarship.org/content/qt3gx415pv/qt3gx415pv.pdf,escholarship PDF 403 (not retried). Publisher preview read: no numbers. Range 63-355 and North Atlantic maximum 355 seen only in web-search excerpts [U],2026-12-31,could_not_open
+krom2005,https://cris.haifa.ac.il/en/publications/summary-and-overview-of-the-cyclops-p-addition-lagrangian-experim/,403,2026-12-31,could_not_open
+letscher2015,https://www.osti.gov/pages/biblio/1402350,Abstract-level page summary: degradable DOM C:P about 317,2026-12-31,opened
+kwon2022,https://www.vliz.be/imisdocs/publications/ocrd/386551.pdf,"Kwon et al., Sci. Adv. 8, eadd2475: Fig. 1 caption fits of P:C on PO4 at ALOHA; BATS inverse relation",2026-12-31,opened
+sullivan2024,https://par.nsf.gov/servlets/purl/10525749,Inverse model: subtropical export and production C:P discussion,2026-12-31,opened
+kwon2022gbc,https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021GB007154,403; later three-dimensional export C:P estimate not read,2026-12-31,could_not_open
+zhou2005,https://link.springer.com/article/10.1007/s10584-005-5933-0,Page returned no article text; search excerpt only,2026-12-31,could_not_open
+mongabay2025,https://news.mongabay.com/2025/06/marine-artificial-upwelling-problematic-climate-solution-slow-to-advance/,403; pipe price from a search excerpt,2026-12-31,could_not_open

@@ -1,0 +1,6 @@
+setting,base,programme_half,programme_double,site_cost_double,u_half,u_double,sample_price_double,P16,P5,noise_double,at_10Mt
+tailings,3.01,2.76,3.5,4.78,2.94,3.21,3.1,3.35,3.78,3.18,2.39
+slag_heap,1.77,1.53,2.27,2.27,1.71,1.97,1.88,2.13,2.58,2.01,1.14
+cropland,2.71,2.46,3.2,2.71,2.61,3.04,3.04,3.61,4.7,3.45,1.65
+closed_reactor,1.51,1.26,2.0,2.21,1.47,1.59,1.51,1.58,1.68,1.51,1.06
+ocean_outfall,2.42,1.98,3.32,3.33,2.23,2.82,2.42,2.78,3.26,2.42,1.62

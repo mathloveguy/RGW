@@ -1,0 +1,22 @@
+input,documented_worst,central,best_defensible,unit,tag,basis
+ca_mmol_l,1,3,18,mmol/L,S/A,"Consett slag drainage Ca about 1-5 [S mayes2018]; best is lime waste near Ca(OH)2 saturation, about 20 [S mayes2018, harpur]"
+precip_frac,0.6,0.8,0.85,-,A,share of dissolved Ca dropped as calcite per pass
+flux_g_m2_d,2.2,13.6,64.7,g CO2/m2/d,D,"0.44 x CaCO3 rate 5 (wetland), 31 (Dene Burn), 147 (Howden cascade) [S mayes2018]"
+availability,0.7,0.85,0.95,-,A,"frost, storm, repair"
+head_m,45,20,5,m,A,Consett deposit up to 45 m deep [S mayes2018]; best is a low waste bed
+pump_eff,0.45,0.6,0.7,-,A,wire to water
+power_usd_kwh,0.15,0.1,0.06,USD/kWh,A,delivered industrial power
+grid_kg_kwh,0.7,0.4,0.05,kg/kWh,A,best is near zero-carbon supply
+pond_usd_m2,60,20,3,USD/m2,A,"lined pond; shallow lined channel; unlined cascade on the waste itself (liner installed 5-27, snippet [U])"
+pumps_usd_m3yr,0.6,0.25,0.1,USD per m3/yr,A,"pumps, pipes, sump, drains, power connection"
+upkeep,0.05,0.03,0.02,of capital/yr,A,civil and mechanical
+scaling_upkeep,0.15,0.08,0.04,of pump capital/yr,A,"carbonate fouling of pumps, pipes, emitters"
+closure,0.1,0.05,0.05,of capital,A,"removal and restoration, added to capital"
+overhead,0.2,0.15,0.1,of O&M and fixed,A,overhead and insurance
+fixed_usd_yr,300000,180000,100000,USD/yr,A,"staff, sampling and carbon assay, audit, discharge permit"
+site_t_yr,100,1000,10000,gross t/yr,A,Consett natural uptake is 8-78 t/yr [S mayes2018]
+fee_eur_t,120,10,7.5,EUR/CORC,S,"Puro: EUR 12000 flat to 1000, 10 at 1001-2000, 7.5 at 10001-20000 [S puro]; +6 % carbonated materials"
+evap_m_yr,2.0,0.5,0.0,m/yr,A,net make-up after rain
+water_usd_m3,1.0,0.3,0.0,USD/m3,A,make-up water
+constr_t_t,0.15,0.05,0.02,t CO2/gross t,A,"liners, pipe, earthworks, materials"
+baseline_frac,0.8,0.4,0.1,-,A,would be taken up anyway where leachate emerges or waste weathers

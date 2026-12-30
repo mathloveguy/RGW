@@ -1,0 +1,28 @@
+key,url,what_was_read,date_opened,status
+timmermann2025,https://doi.org/10.1111/gcb.70216,"full text via PubMed Central PMC12046632; methods 2.5-2.9, results 3.2-3.3, section 4, conflicts. Supplement not read",2026-12-31,opened
+yang2026,https://doi.org/10.1111/gcb.70705,full text via PMC12811823; results 3.1-3.3 and conflicts,2026-12-31,opened
+lawrence2026,https://doi.org/10.70212/cdrxiv.2026464.v3,"full preprint text, sections 2-5, competing interests",2026-12-31,opened
+lawrence2026_supp,https://egusphere.copernicus.org/preprints/2026/egusphere-2026-4145/egusphere-2026-4145-CC1-supplement.pdf,Tables S1-S3,2026-12-31,opened
+lawrence2026_reviews,https://egusphere.copernicus.org/preprints/2026/egusphere-2026-4145/,"four referee reports; author replies AC2, AC3",2026-12-31,opened
+niron2024,https://doi.org/10.1111/gcb.17511,abstract only (PubMed),2026-12-31,opened
+goldstandard2026,https://globalgoals.goldstandard.org/standards/458_v1.0_PAA-M400-04_Microbial-Carbon-di-oxide-Mineralisation.pdf,"sections 2, 7, 11, 12, 14, 15",2026-12-31,opened
+andes_ab1305,https://gonzalo-fuenzalida-tr49.squarespace.com/california-ab1305-disclosures,"company disclosure: annual tonnes, own registry, verifier",2026-12-31,opened
+andes_signup,https://gonzalo-fuenzalida-tr49.squarespace.com/signup,company grower terms: $10 and $3 per acre,2026-12-31,opened
+andes_conf,https://gonzalo-fuenzalida-tr49.squarespace.com/scientific-conferences,"company summary: 300 fields, x7 and x10 model rates",2026-12-31,opened
+klimate,https://klimate.co/project/andes-microbial-carbon-mineralization,"reseller page: 50,000 acres",2026-12-31,opened
+newatlas2023,https://newatlas.com/environment/andes-microbes-farmers-fields-carbon-sequestration/,company claim of 1-3 t per acre per season,2026-12-31,opened
+palandri2004,https://pubs.usgs.gov/of/2004/1068/pdf/OFR_2004_1068.pdf,"Tables 13, 15, 27",2026-12-31,opened
+wild2022,https://www.nature.com/articles/s41529-022-00312-7,review: biological weathering enhancement factors,2026-12-31,opened
+neon_wood,https://data.neonscience.org/api/v0/documents/WOOD_PedonDescription,"Stutsman County soil descriptions, 2015: carbonate depths (grassland and wetland, not cropland)",2026-12-31,opened
+kanzaki2023,https://doi.org/10.1093/pnasnexus/pgad059,abstract only (PubMed),2026-12-31,opened
+unl_drybean,https://cropwatch.unl.edu/using-rhizobium-inoculant-dry-edible-beans/,Exceed legume inoculant $2.20/acre in 2025,2026-12-31,opened
+timmermann2025_supp,https://pmc.ncbi.nlm.nih.gov/articles/instance/12046632/bin/GCB-31-e70216-s001.pdf,download gate; Europe PMC supplement API returned 500; baseline carbonate by field not read,2026-12-31,could_not_open
+unl2026,https://cropwatch.unl.edu/cutting-seed-treatment-costs-midwest-soybean/,biological seed treatment cost $9.00-9.20/acre,2026-12-31,opened
+usgs_white2001,https://www.usgs.gov/publications/differential-rates-feldspar-weathering-granitic-regoliths,403; field feldspar rates seen in search result only,2026-12-31,could_not_open
+hartmann2009,https://epic2-clone.awi.de/20640/1/Har2009d.pdf,timed out; 2 t C/km2/y seen in search result only,2026-12-31,could_not_open
+verra_m0265,https://verra.org/methodologies/methodology-for-microbial-carbon-mineralization-mcm/,403; 'under development' seen in search result only,2026-12-31,could_not_open
+zenodo_mesocosm,https://doi.org/10.5281/zenodo.18420180,403; dataset cited in the preprint,2026-12-31,could_not_open
+farmprogress2023,https://farmprogress.com/technology/bio-based-technology-offers-carbon-opportunity,"403; 25,000 acres in 2022 and 50,000 in 2023 seen in search result only",2026-12-31,could_not_open
+osd_barnes,https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BARNES.html,timed out,2026-12-31,could_not_open
+andes_registry,https://registry.andes.bio/,page needs scripts; no records read,2026-12-31,could_not_open
+agweb_inoculant,https://www.agweb.com/news/crops/crop-production/bacteria-give-beans-boost,$2-4 per acre inoculant in search result; related AgWeb page returned 403,2026-12-31,could_not_open

@@ -1,0 +1,37 @@
+item,case,blind_frozen,study,reconciled,note
+usd_per_net_t_uncharged,documented_worst,no removal,131.53,no removal,ten-year count
+usd_per_net_t_time_charged,documented_worst,no removal,163.29,no removal,7.5% per year
+share_dissolved_10y,documented_worst,0.0297,0.036,0.036,study's gravel judgment adopted
+uptake_mol_per_eq,documented_worst,0.7,0.7,0.7,study's modeled range adopted
+alkalinity_eq_per_kg,documented_worst,8.0,10.7,10.7,
+slag_price_usd_per_t,documented_worst,20,0,10,study charges none
+load_and_haul_usd_per_t,documented_worst,17.20,1.31,17.20,study's figure is an in-pit mine haul
+process_place_rework_usd_per_t,documented_worst,12.00,0,12.00,not priced in the study
+baseline_plus_displaced_t_per_t,documented_worst,0.060,0,0.039,
+registry_and_monitoring_usd_per_net_t,documented_worst,20.00,3.21,20.00,
+usd_per_net_t_uncharged,central,298.58,34.39,795.67,ten-year count
+usd_per_net_t_time_charged,central,491.22,42.01,1212.93,7.5% per year
+share_dissolved_10y,central,0.3185,0.15,0.15,study's gravel judgment adopted
+uptake_mol_per_eq,central,0.8,0.7,0.7,study's modeled range adopted
+alkalinity_eq_per_kg,central,10.0,10.7,10.7,
+slag_price_usd_per_t,central,5,0,5,study charges none
+load_and_haul_usd_per_t,central,7.50,1.31,7.50,study's figure is an in-pit mine haul
+process_place_rework_usd_per_t,central,7.00,0,7.00,not priced in the study
+baseline_plus_displaced_t_per_t,central,0.017,0,0.014,
+registry_and_monitoring_usd_per_net_t,central,7.00,3.21,7.00,
+usd_per_net_t_uncharged,favorable,24.32,11.77,49.88,ten-year count
+usd_per_net_t_time_charged,favorable,32.05,13.61,60.81,7.5% per year
+share_dissolved_10y,favorable,0.8750,0.5,0.5,study's gravel judgment adopted
+uptake_mol_per_eq,favorable,0.85,0.8,0.8,study's modeled range adopted
+alkalinity_eq_per_kg,favorable,12.7,10.7,10.7,
+slag_price_usd_per_t,favorable,0,0,0,study charges none
+load_and_haul_usd_per_t,favorable,2.90,1.31,2.90,study's figure is an in-pit mine haul
+process_place_rework_usd_per_t,favorable,5.00,0,5.00,not priced in the study
+baseline_plus_displaced_t_per_t,favorable,0.005,0,0.000,
+registry_and_monitoring_usd_per_net_t,favorable,3.00,3.21,3.00,
+bridge_central,study as published,,34.40,,study's other inputs unchanged
+bridge_central,coast haul and loading instead of mine haul,,179.39,,study's other inputs unchanged
+bridge_central,"plus crushing, placing, re-working",,343.35,,study's other inputs unchanged
+bridge_central,plus slag price 5 USD/t,,460.47,,study's other inputs unchanged
+bridge_central,"plus own overhead, monitoring, emissions, baseline (reconciled)",,,795.67,
+favorable_without_slag_price_or_baseline_change_free_place_process,favorable,,11.77,20.21,reconciled favorable with the study's zero for placing and processing

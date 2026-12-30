@@ -1,0 +1,25 @@
+key,url,what_was_read,date_opened,status
+cciac_web,http://www.cciac.org.cn/detail.htm?id=30006,"full page, Chinese",2026-12-31,opened
+cciac_news,https://www.cciac.org.cn/files/2022/202207/20220708182480108010.pdf,"one article in newsletter, Chinese",2026-12-31,opened
+hans,https://pdf.hanspub.org/aep20230200000_57028759.pdf,"introduction, Chinese",2026-12-31,opened
+bmc,https://link.springer.com/article/10.1186/s42834-025-00251-3,"introduction, methods, results extracts",2026-12-31,opened
+zkg,https://www.zkg.de/en/artikel/zkg_Application_technology_of_calcium_carbide_slag_a_case_study_concerning-3535204.html,article text,2026-12-31,opened
+xi_rs,https://assets-eu.researchsquare.com/files/rs-5763182/v1/8de3a2256eb3bdff734d52bf.docx,Table 1; abstract start from https://www.researchsquare.com/article/rs-5763182/v1,2026-12-31,opened
+bing,https://essd.copernicus.org/articles/18/6741/2026/essd-18-6741-2026.pdf,methods 2.2 and results 3,2026-12-31,opened
+xi_main,https://assets-eu.researchsquare.com/files/rs-5763182/v1_covered_40072f8c-f3fe-41fd-8b27-01861ddf9b77.pdf,preprint main text: methods on Natural Carbonation Ratio,2026-12-31,opened
+xi_si,https://assets-eu.researchsquare.com/files/rs-5763182/v1/e18fbe2549426acdfb282151.docx,"supplement section 3.2.1; data file 887ff2f9262cb319f126ccae.xlsx, Data 18 and 29",2026-12-31,opened
+bing_si,https://essd.copernicus.org/articles/18/6741/2026/essd-18-6741-2026-supplement.zip,"SI-3 Data 9, 12, 14, 17",2026-12-31,opened
+aging2026,https://www.mdpi.com/2673-7167/6/4/81,"methods, Tables 3 and 4",2026-12-31,opened
+niu,https://essd.copernicus.org/articles/17/2231/2025/essd-17-2231-2025.pdf,methods; totals only from search summary,2026-12-31,opened
+fhwa,https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/97148/030.cfm,"kiln dust chapter, Table 8-2",2026-12-31,opened
+epa,https://archive.epa.gov/epawaste/nonhaz/industrial/special/web/pdf/chap-3.pdf,section on CKD generation,2026-12-31,opened
+usgs,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lime.pdf,lime chapter page 1,2026-12-31,opened
+iso10,https://registry.isometric.com/protocol/open-system-ex-situ-mineralization/1.0,feedstock list,2026-12-31,opened
+iso11,https://registry.isometric.com/protocol/open-system-ex-situ-mineralization/1.1,"feedstock list, baselines, counterfactual",2026-12-31,opened
+puro,https://7518557.fs1.hubspotusercontent-na1.net/hubfs/7518557/Carbonated_Materials_2022_3.pdf,section 5.4,2026-12-31,opened
+carbonplan,https://carbonplan.org/research/cdr-verification/alkaline-waste-mineralization,baseline and by-product text,2026-12-31,opened
+xjtu_review,https://gr.xjtu.edu.cn/html/documents/upload/14337/Wang+Hongxia-Resource+utilization+of+solid+waste+carbide+slag-a+brief+review+of+application+technologies+in+various+scenes.pdf,404,2026-12-31,could_not_open
+mdpi_ma17051068,https://www.mdpi.com/1996-1944/17/5/1068,403,2026-12-31,could_not_open
+polimi_lime,https://re.public.polimi.it/bitstream/11311/1208311/1/Natural%20and%20enhanced%20carbonation%20of%20lime%20in%20its%20different%20applications%20a%20review.pdf,403,2026-12-31,could_not_open
+kraft_uc,https://estudogeral.sib.uc.pt/bitstream/10316/105770/1/Inorganic-waste-generated-in-kraft-pulp-mills-The-transition-from-landfill-to-industrial-applicationsApplied-Sciences-Switzerland.pdf,no response,2026-12-31,could_not_open
+pmc7101415,https://pmc.ncbi.nlm.nih.gov/articles/PMC7101415,browser check page only,2026-12-31,could_not_open

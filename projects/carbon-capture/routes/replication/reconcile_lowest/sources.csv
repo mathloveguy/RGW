@@ -1,0 +1,15 @@
+key,url,what_was_read,date_opened,status
+flory_cost,https://arxiv.org/pdf/2508.02650,"Preprint: cost discussion and Figure 9 text; Tables S1, S5, S7, S8, S9; Figure S4B water uptake of sheet and bead packet, read from the plot",2026-12-31,opened
+flory_outdoor,https://arxiv.org/pdf/2508.04547,"Preprint: binding capacity after 35 and 302 days outdoors",2026-12-31,opened
+keith2018,https://davidkeith.earth/wp-content/uploads/2023/10/Keith-et-al.-2018-A-Process-for-Capturing-CO2-from-the-Atmosphere.pdf,"Contactor drift and water loss; contactor cost per t/yr; fan energy; share of calcium leaving the pellet reactor as fines",2026-12-31,opened
+basis,../../basis/lines.csv,"2025-dollar lines and headline figures of the study",2026-12-31,read_in_repository
+replication,../machine/lines.csv,"Replication lines and net factors",2026-12-31,read_in_repository
+method,../reconcile_machine/README.md,"Method, ruled lines and completed independent check",2026-12-31,read_in_repository
+vacuum_swing,https://arxiv.org/pdf/2606.26438,"Preprint, model: abstract, 1.4-3.5 kg water lost per kg CO2 in a vacuum moisture swing",2026-12-31,opened
+delft_thesis,https://repository.tudelft.nl/file/File_4128e48e-3f71-4fd5-9dd0-d4c5cda0ac1a,"Moisture-swing columns; water use seen only in a search summary, not used",2026-12-31,could_not_open
+plant,../../enrich/plant/README.md,"Resin plant mass balance, sink delivery, water price, slag capacity",2026-12-31,read_in_repository
+sorbent,../../enrich/sorbent/README.md,"Isotherm capacity, vapor-swing water, price and life evidence",2026-12-31,read_in_repository
+sink,../../enrich/sink/README.md,"Uptake tests of dilute CO2 in mineral waste",2026-12-31,read_in_repository
+challenge,../../challenge/README.md,"Ruling that hauls are charged; $1.31 per tonne of slag",2026-12-31,read_in_repository
+wastelime,../../evidence/wastelime/README.md,"Additionality and natural carbonation of waste lime",2026-12-31,read_in_repository
+carbide_sites,../../evidence/carbide_sites/README.md,"No idle deposit verified",2026-12-31,read_in_repository

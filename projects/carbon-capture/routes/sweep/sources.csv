@@ -1,0 +1,31 @@
+key,url,what_was_read,date_opened,status
+tsao,https://essd.copernicus.org/articles/18/8801/2026/,US agricultural lime 10-25 Mt/y over the past two decades (section 4.5); 15-25 Mt/y 1954-1987 (abstract); read through a page-summary tool,2026-12-31,opened
+kukla,https://groups.google.com/g/carbondioxideremoval/c/j-SjCa3sD-k,"Repost of the preprint abstract: liming can remove more than basalt projects, especially in less acid soil. Paper itself not opened",2026-12-31,opened
+usgs_slag,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-steel-slag.pdf,US sales 16 Mt; prices from a few cents to about $140/t; average $40; some slags used as soil conditioner,2026-12-31,opened
+usgs_stone,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-stone-crushed.pdf,"Average $18.50/t, 2025 estimate; 1% for agricultural uses",2026-12-31,opened
+usgs_soda,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-soda-ash.pdf,"Average $150/t f.o.b., 2025 estimate",2026-12-31,opened
+usgs_iron,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-ore.pdf,"62% fines $99.07/t delivered Tianjin, first nine months of 2025",2026-12-31,opened
+usgs_n,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf,"Ammonia $450 per short ton, 2025 estimate",2026-12-31,opened
+usgs_mg,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-magnesium-compounds.pdf,No brucite price given; magnesite and brucite resources 13 billion t,2026-12-31,opened
+usgs_wo,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-wollastonite.pdf,Price data unavailable,2026-12-31,opened
+techcrunch,https://techcrunch.com/2021/02/24/noya-labs-turns-cooling-towers-into-direct-air-capture-devices-for-co2-emissions/amp,"Company claims, Feb 2021: under $100/t, 0.5-1 t/day per device; no measured result",2026-12-31,opened
+trellis,https://trellis.net/article/capturing-carbon-one-cooling-tower-time/,One creamery pilot; 0.55-1.1 t/day expected; permanent storage not disclosed,2026-12-31,opened
+noya_blog,https://www.noya.co/news/raising-our-sail-to-leverage-dac-tailwinds,TLS error; search excerpt says the company committed to standalone projects,,could_not_open
+yespress,https://yespress.io/noya,403; search excerpt says the company wound down in 2025,,could_not_open
+rm_sulfide,https://eprints.whiterose.ac.uk/99779/,"Accepted manuscript PDF: raw red mud took up 5.2 mg S/g from 4.66 mg/L sulfide water, laboratory",2026-12-31,opened
+poulton,https://eprints.whiterose.ac.uk/466/1/raiswellr7.pdf,"Goethite, magnetite and hematite react with sulfide on a time-scale of tens of days; ferrihydrite in minutes to hours",2026-12-31,opened
+gustafsson,https://bg.copernicus.org/articles/16/437/2019/,Abstract: iron-sulfide burial up to 26% of missing Baltic Proper alkalinity source; Fe is the ultimate limiting factor. Model,2026-12-31,opened
+gsa,https://www.globalseafood.org/advocate/can-burying-sulfide-with-reactive-iron-capture-millions-of-tons-of-carbon/,"Fish-farm model 2-10 t CO2/ha/y; $110-300 with iron ore, unit not stated",2026-12-31,opened
+wiki_rm,https://en.wikipedia.org/wiki/Red_mud,170 Mt red mud in 2023; Fe2O3 5-60%; sea disposal stopped from 2016 (secondary source),2026-12-31,opened
+zavarin,https://agris.fao.org/search/ru/records/65df05b40f3e94b9e5d42dd1,Abstract: about 0.2 mg/L inorganic phosphate stopped calcite precipitation in simple solutions,2026-12-31,opened
+trnews,https://onlinepubs.trb.org/Onlinepubs/trnews/tr-news-60-02.pdf,Search excerpt only: 50 Mt/y of stone added to US unpaved roads; age of article unclear,,not_opened_excerpt
+west,https://www.canadianwollastonite.com/wp-content/uploads/2021/11/The-contribution-of-agricultural-lime-to-carbon-dioxide-emissions-in-the-United-States.pdf,West and McBride 2005 text: net 0.059 t C per t limestone; about 38% dissolved by nitric acid,2026-12-31,opened
+msu_slag,https://archive.lib.msu.edu/tic/golfd/article/2003nov47.pdf,"Table: ECCE 22 steel furnace slag, 27 blast furnace slag, 77 agricultural lime (one study, one sample each)",2026-12-31,opened
+london,https://www.epa.gov/sites/default/files/2015-10/documents/lpamended2006.pdf,"Art. 1.4 dumping = disposal from vessels, aircraft, platforms; Annex 1 closed list without industrial waste",2026-12-31,opened
+cr_geo,https://comptes-rendus.academie-sciences.fr/geoscience/articles/10.5802/crgeos.341/,"2026: Gardanne solid red mud discharge ended January 2016, residual liquid effluent since; no sulfide or pyrite data; page-summary tool",2026-12-31,opened
+alteo,https://icsoba.org/assets/files/publications/2021/Shorts/BR16S%20-%20Improvement%20of%20Discharged%20Water%20Quality%20by%20Alteo%20Gardanne.pdf,"Suspended solids 75,000 to 35 mg/L; company moving from bauxite to hydroxide feed",2026-12-31,opened
+imarc,https://www.imarcgroup.com/news/magnesium-hydroxide-price-index,"Mg(OH)2 $490-796/t by country, price-index vendor; no natural brucite price",2026-12-31,opened
+calanques,https://calanques-parcnational.fr/en/waste-discharge-sea-gardanne-factory,403; not retried,,could_not_open
+effluent_ii,https://www.sciencedirect.com/science/article/pii/S2666765721000582,403; not retried,,could_not_open
+seawater_v,https://www.sciencedirect.com/science/article/abs/pii/S0025326X26000482,403; search excerpt only on porewater Fe and Mn reduction,,could_not_open
+n_*,../challenge ../mrv ../levers ../hybrids ../minerals ../waters ../evidence/slag ../catalytic,"Sibling notes: limits, monitoring costs, line items, prices",2026-12-31,opened

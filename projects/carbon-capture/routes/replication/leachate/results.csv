@@ -1,0 +1,74 @@
+quantity,case,value,unit,tag
+water_per_gross_t,documented_worst,3.787e+04,m3/t,D
+contactor_area_per_t_yr,documented_worst,1779,m2,D
+pump_energy_per_gross_t,documented_worst,1.032e+04,kWh/t,D
+line_capital_contactor,documented_worst,8806,USD/gross t,D
+line_capital_pumping,documented_worst,1875,USD/gross t,D
+line_electricity,documented_worst,1548,USD/gross t,D
+line_upkeep_and_scaling,documented_worst,1.053e+04,USD/gross t,D
+line_makeup_water,documented_worst,3558,USD/gross t,D
+line_staff_mrv_permit,documented_worst,3000,USD/gross t,D
+line_registry_fee,documented_worst,148.8,USD/gross t,D
+line_overhead_insurance,documented_worst,2706,USD/gross t,D
+gross_cost,documented_worst,3.217e+04,USD/gross t,D
+net_factor,documented_worst,-7.174,net t per gross t,D
+net_cost,documented_worst,none,USD/net t,D
+water_per_gross_t,central,9468,m3/t,D
+contactor_area_per_t_yr,central,237,m2,D
+pump_energy_per_gross_t,central,860,kWh/t,D
+line_capital_contactor,central,373.3,USD/gross t,D
+line_capital_pumping,central,186.4,USD/gross t,D
+line_electricity,central,86,USD/gross t,D
+line_upkeep_and_scaling,central,413.2,USD/gross t,D
+line_makeup_water,central,35.55,USD/gross t,D
+line_staff_mrv_permit,central,180,USD/gross t,D
+line_registry_fee,central,12.4,USD/gross t,D
+line_overhead_insurance,central,88.98,USD/gross t,D
+gross_cost,central,1376,USD/gross t,D
+net_factor,central,0.206,net t per gross t,D
+net_cost,central,6678,USD/net t,D
+water_per_gross_t,best_defensible,1485,m3/t,D
+contactor_area_per_t_yr,best_defensible,44.57,m2,D
+pump_energy_per_gross_t,best_defensible,28.91,kWh/t,D
+line_capital_contactor,best_defensible,10.53,USD/gross t,D
+line_capital_pumping,best_defensible,11.7,USD/gross t,D
+line_electricity,best_defensible,1.734,USD/gross t,D
+line_upkeep_and_scaling,best_defensible,11.87,USD/gross t,D
+line_makeup_water,best_defensible,0,USD/gross t,D
+line_staff_mrv_permit,best_defensible,10,USD/gross t,D
+line_registry_fee,best_defensible,9.301,USD/gross t,D
+line_overhead_insurance,best_defensible,2.187,USD/gross t,D
+gross_cost,best_defensible,57.32,USD/gross t,D
+net_factor,best_defensible,0.8786,net t per gross t,D
+net_cost,best_defensible,65.24,USD/net t,D
+ca_needed_for_5usd_as_is,10000 t/yr,none,mmol/L,D
+ca_needed_for_5usd_as_is,100000 t/yr,none,mmol/L,D
+ca_needed_for_5usd_as_is,1000000 t/yr,none,mmol/L,D
+ca_needed_for_5usd_free_contactor,10000 t/yr,none,mmol/L,D
+ca_needed_for_5usd_free_contactor,100000 t/yr,none,mmol/L,D
+ca_needed_for_5usd_free_contactor,1000000 t/yr,125.4,mmol/L,D
+ca_needed_for_5usd_free_contactor_no_registry,10000 t/yr,none,mmol/L,D
+ca_needed_for_5usd_free_contactor_no_registry,100000 t/yr,127.6,mmol/L,D
+ca_needed_for_5usd_free_contactor_no_registry,1000000 t/yr,98.19,mmol/L,D
+floor_cost_infinite_alkalinity_10kt,best_defensible,38.55,USD/net t,D
+central_net_cost_with_best_value_of,ca_mmol_l,1818,USD/net t,D
+central_net_cost_with_best_value_of,precip_frac,5931,USD/net t,D
+central_net_cost_with_best_value_of,flux_g_m2_d,4453,USD/net t,D
+central_net_cost_with_best_value_of,availability,6382,USD/net t,D
+central_net_cost_with_best_value_of,head_m,2826,USD/net t,D
+central_net_cost_with_best_value_of,pump_eff,5344,USD/net t,D
+central_net_cost_with_best_value_of,power_usd_kwh,6511,USD/net t,D
+central_net_cost_with_best_value_of,grid_kg_kwh,2714,USD/net t,D
+central_net_cost_with_best_value_of,pond_usd_m2,4430,USD/net t,D
+central_net_cost_with_best_value_of,pumps_usd_m3yr,5252,USD/net t,D
+central_net_cost_with_best_value_of,upkeep,6262,USD/net t,D
+central_net_cost_with_best_value_of,scaling_upkeep,6150,USD/net t,D
+central_net_cost_with_best_value_of,closure,6678,USD/net t,D
+central_net_cost_with_best_value_of,overhead,6534,USD/net t,D
+central_net_cost_with_best_value_of,fixed_usd_yr,6232,USD/net t,D
+central_net_cost_with_best_value_of,site_t_yr,5774,USD/net t,D
+central_net_cost_with_best_value_of,fee_eur_t,6663,USD/net t,D
+central_net_cost_with_best_value_of,evap_m_yr,6506,USD/net t,D
+central_net_cost_with_best_value_of,water_usd_m3,6506,USD/net t,D
+central_net_cost_with_best_value_of,constr_t_t,5829,USD/net t,D
+central_net_cost_with_best_value_of,baseline_frac,2719,USD/net t,D

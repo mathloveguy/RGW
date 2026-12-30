@@ -1,0 +1,19 @@
+variant,case,frozen_blind,study,reconciled,checked,note
+caoh2_oxyfuel,documented,943.5,540.0,916.0,1017.5,study carries published MgO range 100-540; no calcium or electric stack
+caoh2_oxyfuel,central,360.3,232.4,338.8,421.1,study carries published MgO range 100-540; no calcium or electric stack
+caoh2_oxyfuel,best,172.5,100.0,153.2,186.1,study carries published MgO range 100-540; no calcium or electric stack
+mgo_oxyfuel,documented,8069.1,540.0,7972.8,8839.6,study carries published MgO range 100-540; no calcium or electric stack
+mgo_oxyfuel,central,622.8,232.4,600.6,681.4,study carries published MgO range 100-540; no calcium or electric stack
+mgo_oxyfuel,best,169.4,100.0,161.6,221.7,study carries published MgO range 100-540; no calcium or electric stack
+caoh2_electric,documented,nan,,,,study carries published MgO range 100-540; no calcium or electric stack
+caoh2_electric,central,633.6,,619.1,739.8,study carries published MgO range 100-540; no calcium or electric stack
+caoh2_electric,best,179.6,,161.9,197.0,study carries published MgO range 100-540; no calcium or electric stack
+mgo_published_plus_omissions,documented,,159,,,study quotes McQueen 46-159 and 46+8=54; rebuild bridge gives 118.0 per t air CO2
+mgo_published_plus_omissions,central,,,,,study quotes McQueen 46-159 and 46+8=54; rebuild bridge gives 118.0 per t air CO2
+mgo_published_plus_omissions,best,,54,,,study quotes McQueen 46-159 and 46+8=54; rebuild bridge gives 118.0 per t air CO2
+line_central_kiln_and_plant_capital,central,84.8,63.9,89.6,,within a quarter except solids plant
+line_central_contactor_vs_weathering_ground_and_handling,central,83.4,28.6,83.4,,different hardware: spreading costs more than the fan contactor
+line_central_gas_and_power,central,70.5,26.9,61.4,,study gas price better; rebuild power price better (ancillary note); solid loop heats unconverted feed
+line_central_labour_upkeep,central,54.5,39.0,51.0,,study better supported (paper plant estimate)
+line_central_tax_insurance,central,31.8,24.7,32.9,,similar rule; rebuild has more capital and includes closure
+line_central_transport_storage_monitoring,central,35.3,15.0,20.4,,study better supported (NETL fits)

@@ -1,0 +1,32 @@
+key,url,what_was_read,date_opened,status
+criado,https://doi.org/10.1021/acs.iecr.2c01675,"full text via PubMed Central PMC9562275 (Criado & Abanades 2022)",2026-12-31,opened
+xi_t1,https://assets-eu.researchsquare.com/files/rs-5763182/v1/8de3a2256eb3bdff734d52bf.docx,"Table 1 of preprint (all rows)",2026-12-31,opened
+xi_si,https://assets-eu.researchsquare.com/files/rs-5763182/v1/e18fbe2549426acdfb282151.docx,"supplementary methods 3.1-3.2, Eq S18-S20",2026-12-31,opened
+bing,https://essd.copernicus.org/articles/18/6741/2026/essd-18-6741-2026.pdf,"methods: Eq 9-10, Eq 26 and text",2026-12-31,opened
+leben,https://kirj.ee/wp-content/plugins/kirj/pub/OS-1-2021-65-88_20210222125803.pdf,"methods, results and discussion extracts",2026-12-31,opened
+kuusik,https://kirj.ee/public/oilshale_pdf/2012/issue_4/Oil-2012-4-376-403.pdf,"sections 4.1-4.3, Tables 5-6",2026-12-31,opened
+pullin,https://eprints.whiterose.ac.uk/id/eprint/148854/16/acs.est.9b01265.pdf,"site description, 3.6% result, borehole CO2",2026-12-31,opened
+khudhur,https://eprints.gla.ac.uk/305731/1/305731.pdf,"site, samples, 8.7-29.2 kg/t",2026-12-31,opened
+gazzetti,https://papers.acg.uwa.edu.au/d/2315_094_Gazzetti/094_Gazzetti.pdf,"Table 1 rows Mt Keith and Dumont (secondary)",2026-12-31,opened
+fpx,https://fpxnickel.com/blog/2021/06/09/fpx-nickel-reports-expanded-field-tests-demonstrating-the-baptiste-deposit-has-unique-potential-to-become-the-nickel-industrys-first-large-scale-carbon-neutral-operation/,"release text (company result)",2026-12-31,opened
+huntzinger,https://doi.org/10.1016/j.jhazmat.2009.01.122,"abstract via PubMed",2026-12-31,opened
+fhwa,https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/97148/030.cfm,"stockpile and disposal passages",2026-12-31,opened
+iso11,https://registry.isometric.com/protocol/open-system-ex-situ-mineralization/1.1,"section 10.3 and counterfactual horizon text",2026-12-31,opened
+isometric,https://isometric.com/pricing,"fee bands for open pathways, from the page's calculator",2026-12-31,opened
+puro,https://puro.earth/fees,"service fee table, 37 tiers",2026-12-31,opened
+wis,https://farms.extension.wisc.edu/files/2026/08/Custom-Rates-for-2025-Wisconsin-Farm-Operations.pdf,"Table 1",2026-12-31,opened
+plant,https://blog.iseekplant.com.au/machine-hire-rates,"swamp dozer hire rates",2026-12-31,opened
+wuhai,http://sthjj.wuhai.gov.cn/sthjj/1116061/1116063/1342387/index.html,"2021 bulletin, Table 2 (Chinese)",2026-12-31,opened
+hans,https://pdf.hanspub.org/aep20230200000_57028759.pdf,"40% utilization sentence (Chinese)",2026-12-31,opened
+cciac_news,https://www.cciac.org.cn/files/2022/202207/20220708182480108010.pdf,"2.5 Gt stock sentence (Chinese)",2026-12-31,opened
+usgs_slag,https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-iron-steel-slag.pdf,"world slag output",2026-12-31,opened
+puro_method,https://7518557.fs1.hubspotusercontent-na1.net/hubfs/7518557/Carbonated_Materials_2022_3.pdf,"not reopened; 50-year rule quoted from evidence/wastelime",,sibling_note
+abanades2020,https://pubs.rsc.org/en/content/articlehtml/2020/se/d0se00094a,"HTTP 403",2026-12-31,could_not_open
+mattech2026,https://www.mattech-journal.org/articles/mattech/full_html/2026/04/mt20250072/mt20250072.html,"HTTP 403",2026-12-31,could_not_open
+utah_dust,https://water.utah.gov/wp-content/uploads/2026/02/Dust-Mitigation-Options-and-Costs_Final.pdf,"no connection",2026-12-31,could_not_open
+llnl_kingcity,https://netl.doe.gov/sites/default/files/netl-file/24CM/24CM_CTS2_8_Schmidt.pdf,"file truncated; flux taken from evidence/tailings",2026-12-31,could_not_open
+cocks,https://papers.acg.uwa.edu.au/d/1910_36_Cocks/36_Cocks.pdf,"searched for cost per hectare; none given",2026-12-31,opened
+owens_search,https://www.sltrib.com/news/environment/2022/10/10/what-utah-can-learn-monumental,"search excerpt only: Owens Lake tillage about $500,000 per square mile",2026-12-31,not_opened
+criado_check,https://doi.org/10.1021/acs.iecr.2c01675,"checker: full text via PubMed (PMC9562275); the 500-1000 h for 5 mm is literature it cites",2026-12-31,opened
+wis_check,https://farms.extension.wisc.edu/files/2026/08/Custom-Rates-for-2025-Wisconsin-Farm-Operations.pdf,"checker: Table 1 Offset Disk 21.75 USD/acre, 4 responses",2026-12-31,opened
+doe_algae,https://www.energy.gov/sites/prod/files/2017/05/f34/algae_davis_131200.pdf,"checker: slides on pond costs; $32k/acre 10-acre average; fully lined $114k/acre footnote",2026-12-31,opened

@@ -1,0 +1,10 @@
+factor,usd_per_t_at_best,usd_per_t_central,usd_per_t_at_worst,gain_central_over_best
+"Fraction of that passing 1,000 m",32.3,313.6,no net removal,9.7
+Fraction of bloom C leaving 100 m,169.9,313.6,1018.4,1.8
+"Iron and delivery, 2025$/km2",185.6,313.6,573.1,1.7
+"Bloom carbon, t C/km2",188.7,313.6,449.6,1.7
+"N2O, share of carbon leaving 100 m",193.4,313.6,650.4,1.6
+"Overhead, insurance, permits",275.9,313.6,351.2,1.1
+"MRV, $/km2",276.0,313.6,566.6,1.1
+"Nutrient robbing, share of carbon",299.9,313.6,530.4,1.0
+Deep carbon replaced by atmospheric CO2,313.6,313.6,no net removal,1.0

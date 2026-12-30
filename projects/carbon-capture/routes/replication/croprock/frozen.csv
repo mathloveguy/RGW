@@ -1,0 +1,23 @@
+key,value,unit,frozen_at
+worst_cost,no net removal,USD/net t,2026-12-31 04:46:14 KST
+central_cost,1206,USD/net t at 7.5% delay charge,2026-12-31 04:46:14 KST
+central_cost_undiscounted,598,USD/net t 30 y undiscounted,2026-12-31 04:46:14 KST
+best_cost,196,USD/net t at 7.5% delay charge,2026-12-31 04:46:14 KST
+best_cost_undiscounted,138,USD/net t 30 y undiscounted,2026-12-31 04:46:14 KST
+central_cost_per_t_rock,56.35,USD/t rock,2026-12-31 04:46:14 KST
+best_cost_per_t_rock,24.20,USD/t rock,2026-12-31 04:46:14 KST
+central_net_per_t_rock_30y,0.106,t/t,2026-12-31 04:46:14 KST
+best_net_per_t_rock_30y,0.200,t/t,2026-12-31 04:46:14 KST
+central_mrv_fee,65,USD/net t,2026-12-31 04:46:14 KST
+rock_price_central,14,USD/t,2026-12-31 04:46:14 KST
+transport_central,13,USD/t rock,2026-12-31 04:46:14 KST
+spread_central,16,USD/t rock,2026-12-31 04:46:14 KST
+grind_central,5,USD/t rock,2026-12-31 04:46:14 KST
+allowed_at_5_best,1.00,USD/t rock,2026-12-31 04:46:14 KST
+rock_Mt_for_1Mt_central,9.4,Mt/yr,2026-12-31 04:46:14 KST
+rock_Mt_for_1Mt_best,5.0,Mt/yr,2026-12-31 04:46:14 KST
+land_Mha_for_1Mt_central,0.236,Mha/yr,2026-12-31 04:46:14 KST
+reaches_5,no,any case,2026-12-31 04:46:14 KST
+reaches_50,no,any case,2026-12-31 04:46:14 KST
+storage_class,A conditional,not verified,2026-12-31 04:46:14 KST
+deciding_input,share of rock that weathers and is proven,text,2026-12-31 04:46:14 KST

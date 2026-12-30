@@ -1,0 +1,6 @@
+key,url,what_was_read,date_opened,status
+keith2018,https://www.jefftk.com/keith2018.pdf,"Joule 2:1573; Table 2 (p.1587 area) rows A-D; Table 3 p.1589 capital lines (page image); levelized-cost text",2026-12-31,opened
+netl_sorbent,https://www.netl.doe.gov/projects/files/DirectAirCaptureCaseStudiesSorbentSystem_070822.pdf,"Exhibits 2-2, 2-3, 2-4 (NAS values); 5-12, 5-13, 5-16 (Case 0B); sorbent life and price text",2026-12-31,opened
+flory_ms,https://arxiv.org/pdf/2508.02650,"Preprint; Figure 9 text; Tables S1-S9 (moisture swing)",2026-12-31,opened
+young2023,https://www.osti.gov/pages/servlets/purl/2424630,"One Earth 6:899; summary ranges (MgO weathering $100-540); Table 1; no parameter rows used",2026-12-31,opened
+mcqueen2020,https://pmc.ncbi.nlm.nih.gov/articles/PMC7335196/,"Browser verification page only; not retried. Range $46-195 seen only in a search snippet [U], not used",2026-12-31,could_not_open

@@ -1,0 +1,57 @@
+climate,area_ha,case,change,usd_per_net_t,gross_t_ha_yr,passes
+humid,5000,central,pass at $54/ha,88.53,47.0,26
+humid,5000,central,pass at $93/ha,110.72,39.4,18
+humid,5000,central,availability inside square root,51.39,82.2,52
+humid,5000,central,field factor halved,107.19,41.0,78
+humid,5000,central,double uptake (field x2),39.2,121.2,52
+humid,5000,central,handling free (plant places it anyway),51.98,65.0,52
+humid,5000,central,arid moist share 0.35,61.49,65.0,52
+humid,5000,favorable_stack,pass at $54/ha,11.26,88.1,6
+humid,5000,favorable_stack,pass at $93/ha,13.6,72.5,4
+humid,5000,favorable_stack,availability inside square root,6.48,193.5,26
+humid,5000,favorable_stack,field factor halved,9.64,110.9,39
+humid,5000,favorable_stack,double uptake (field x2),5.36,321.3,26
+humid,5000,favorable_stack,handling free (plant places it anyway),3.35,174.9,26
+humid,5000,favorable_stack,arid moist share 0.35,6.79,174.9,26
+humid,25000,central,pass at $54/ha,82.53,39.4,18
+humid,25000,central,pass at $93/ha,103.77,39.4,18
+humid,25000,central,availability inside square root,48.11,82.2,52
+humid,25000,central,field factor halved,100.4,41.0,78
+humid,25000,central,double uptake (field x2),37.02,121.2,52
+humid,25000,central,handling free (plant places it anyway),44.12,65.0,52
+humid,25000,central,arid moist share 0.35,57.3,65.0,52
+humid,25000,favorable_stack,pass at $54/ha,10.86,72.5,4
+humid,25000,favorable_stack,pass at $93/ha,12.67,51.8,2
+humid,25000,favorable_stack,availability inside square root,7.0,163.7,18
+humid,25000,favorable_stack,field factor halved,9.55,91.5,26
+humid,25000,favorable_stack,double uptake (field x2),6.09,274.9,18
+humid,25000,favorable_stack,handling free (plant places it anyway),2.71,147.7,18
+humid,25000,favorable_stack,arid moist share 0.35,7.24,147.7,18
+arid,5000,central,pass at $54/ha,161.38,78.4,78
+arid,5000,central,pass at $93/ha,203.39,65.0,52
+arid,5000,central,availability inside square root,69.36,56.0,52
+arid,5000,central,field factor halved,207.66,16.9,52
+arid,5000,central,double uptake (field x2),65.05,60.6,52
+arid,5000,central,handling free (plant places it anyway),101.23,32.5,52
+arid,5000,central,arid moist share 0.35,96.61,37.9,52
+arid,5000,favorable_stack,pass at $54/ha,15.79,122.3,12
+arid,5000,favorable_stack,pass at $93/ha,19.43,88.1,6
+arid,5000,favorable_stack,availability inside square root,7.33,149.1,26
+arid,5000,favorable_stack,field factor halved,13.27,153.3,78
+arid,5000,favorable_stack,double uptake (field x2),6.38,200.8,26
+arid,5000,favorable_stack,handling free (plant places it anyway),5.23,109.3,26
+arid,5000,favorable_stack,arid moist share 0.35,8.79,284.5,78
+arid,25000,central,pass at $54/ha,156.06,19.7,18
+arid,25000,central,pass at $93/ha,195.69,16.2,12
+arid,25000,central,availability inside square root,64.46,56.0,52
+arid,25000,central,field factor halved,193.83,16.9,52
+arid,25000,central,double uptake (field x2),60.54,60.6,52
+arid,25000,central,handling free (plant places it anyway),91.02,39.2,78
+arid,25000,central,arid moist share 0.35,89.26,37.9,52
+arid,25000,favorable_stack,pass at $54/ha,14.54,45.3,4
+arid,25000,favorable_stack,pass at $93/ha,17.43,32.4,2
+arid,25000,favorable_stack,availability inside square root,7.66,126.6,18
+arid,25000,favorable_stack,field factor halved,12.46,57.2,26
+arid,25000,favorable_stack,double uptake (field x2),6.89,171.8,18
+arid,25000,favorable_stack,handling free (plant places it anyway),4.2,92.3,18
+arid,25000,favorable_stack,arid moist share 0.35,9.48,238.6,52

@@ -1,0 +1,44 @@
+key,url,what_was_read,date_opened,status
+power20,https://doi.org/10.1016/j.ijggc.2019.102895,"Publisher page returned 403; title and DOI checked in Crossref. Mount Keith 2.4 and Diavik 0.4 confirmed via gazz23, 40,000 t/y via icef21; Woodsreef 0.23, Baptiste brucite and lab rates are unverified",2026-12-31,could_not_open
+stubbs22,https://doi.org/10.1016/j.ijggc.2021.103554,No legitimate full copy opened; sampling density and tilled-versus-flat result are unverified. Same authors' conference abstract is stubbs21,2026-12-31,could_not_open
+wilson14,https://researchcommons.waikato.ac.nz/handle/10289/8967,"Repository offline or 403; figures taken from icef21, llnl24 and gazz23",2026-12-31,could_not_open
+kelemen20,https://doi.org/10.1016/j.chemgeo.2020.119628,"Only search-result abstract seen, not used for numbers",2026-12-31,could_not_open
+icef21,https://www.osti.gov/servlets/purl/1829577,"Carbon Mineralization Roadmap draft (Sandalow, Kelemen, Power, Wilson et al.), chapter 5 and Table 1",2026-12-31,opened
+llnl24,https://netl.doe.gov/sites/default/files/netl-file/24CM/24CM_CTS2_8_Schmidt.pdf,"King City project slides: fluxes, area, brucite, tilling plan",2026-12-31,opened
+gsa25,https://studio.m-anage.com/gsa/2025CD/webprogram/Paper409758.html,Abstract 35-3: 1.03 and 1.24 kg CO2/m2/y; no tilling result,2026-12-31,opened
+bullock21,https://www.frontiersin.org/articles/10.3389/fclim.2021.694175/pdf,"Abstract, results, discussion",2026-12-31,opened
+bullock22,https://ora.ox.ac.uk/objects/uuid:eab60094-29ff-41f9-8002-048496b646ce/files/rdb78tc58f,"Accepted manuscript: abstract, section 3.4, Tables 3 and 4",2026-12-31,opened
+e360,https://e360.yale.edu/features/asbestos-mine-tailings-carbon-removal-baie-verte,"Arca claims, North American capacity estimate",2026-12-31,opened
+sbiz25,https://sustainablebiz.ca/arca-microsoft-inks-deal-to-remove-300000-tonnes-of-co2,Arca: 25 t CO2/ha/y claim; cost not disclosed,2026-12-31,opened
+betakit26,https://betakit.com/arca-secures-84-million-usd-carbon-removal-deal-for-its-first-quebec-project/,"US$84M, about 171,000 t, 24,000 t/y design",2026-12-31,opened
+fpx21,https://canadianminingjournal.com/news/fpx-nickel-tests-potential-carbon-neutral-operation-at-baptiste,"5.8 g/kg over 83 days, 12 cm churning. The 24-day 2 vs 1 g/kg split was seen only in a search excerpt",2026-12-31,opened
+baptpfs,https://minedocs.com/25/Baptiste-PFS-10182023.pdf,"NI 43-101 prefeasibility study, Tables 21-5 and 21-17",2026-12-31,opened
+mrnf,https://mrnf.gouv.qc.ca/en/quebec-mines/program/asbestos-mine-tailings-former-sites-perspectives/,"Over 800 Mt of tailings, 15-25% Mg",2026-12-31,opened
+renforth19,https://www.nature.com/articles/s41467-019-09475-5.pdf,"Capacities, production, cost discussion",2026-12-31,opened
+pullin19,https://eprints.whiterose.ac.uk/id/eprint/148854/16/acs.est.9b01265.pdf,"Abstract, Table 3, 3.6% carbonated",2026-12-31,opened
+mayes18,https://eprints.whiterose.ac.uk/132184/1/Mayesetal%202018%20EST%20-%20Atmospheric%20CO2%20sequestration%20in%20iron%20and%20steel%20slag%20%281%29.pdf,"281-2,890 t CO2 since 1980; capacity",2026-12-31,opened
+foteinis23,https://doi.org/10.1021/acs.est.3c03757,"Consett multiproxy paper, PubMed Central PMC10324310: 2.7-3.5 t C/y, 80% atmospheric",2026-12-31,opened
+riley20,https://ore.exeter.ac.uk/repository/handle/10871/122667,UK legacy slag stock; not used for numbers,2026-12-31,could_not_open
+usgs25,https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-iron-steel-slag.pdf,"Slag production, prices",2026-12-31,opened
+usgsstone,https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-stone-crushed.pdf,Crushed stone $17.50/t,2026-12-31,opened
+icsoba25,https://icsoba.org/assets/files/publications/2025/Papers/BR01%20-%20Bauxite%20Residue%20CO2%20Mineral%20Sequestration%20Assessment.pdf,12 kg/t; passive rate close to negligible,2026-12-31,opened
+niu25,https://essd.copernicus.org/articles/17/2231/2025/essd-17-2231-2025.pdf,"Cement uptake 0.83-0.84 Gt in 2023, demolition and kiln dust included",2026-12-31,opened
+xi16,https://doi.org/10.1038/ngeo2840,Not opened; niu25 is the later update by the same approach,2026-12-31,could_not_open
+mcdermott24,https://groups.google.com/g/CarbonDioxideRemoval/c/ry-C59UTvDg,Posted abstract of doi 10.1016/j.apgeochem.2024.106056,2026-12-31,opened
+scot25,https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2025.1606574/full,Field removal and Table 5 of other trials (read through a page-summary tool),2026-12-31,opened
+vineyard25,https://api.unil.ch/iris/server/api/core/bitstreams/39e2c765-969a-4087-ae0a-698fc7c763dd/content,doi 10.1021/acs.est.5c09820: 100 +/- 30 kg CO2/ha/y,2026-12-31,opened
+soil26,https://soil.copernicus.org/articles/12/421/2026/soil-12-421-2026.pdf,Abstract: no significant realised removal,2026-12-31,opened
+maxbauer26,https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2025.1657058/full,"Slag signal on acid soil, none for basalt (page-summary tool)",2026-12-31,opened
+buck22,https://ora.ox.ac.uk/objects/uuid:1fd3be9d-9760-49dd-9058-90e566572dce/files/rp8418n968,5- to 25-fold slower than models,2026-12-31,opened
+beer24,https://arxiv.org/pdf/2307.05343,Preprint: 15.4 +/- 4.1 t/ha over 4 y. The published 10.5 t/ha potential figure was seen only in a search excerpt,2026-12-31,opened
+beer20,https://eprints.whiterose.ac.uk/id/eprint/163140/8/Beerling,Accepted manuscript: cost ranges,2026-12-31,opened
+strefler18,https://iopscience.iop.org/article/10.1088/1748-9326/aaa9c4/pdf,"Rates, $60 and $200/t, transport $0.05/t-km, grinding energy",2026-12-31,opened
+mcqueen20,https://www.nature.com/articles/s41467-020-16510-3.pdf,"Abstract, Tables 1-5",2026-12-31,opened
+wisc25,https://farms.extension.wisc.edu/files/2026/08/Custom-Rates-for-2025-Wisconsin-Farm-Operations.pdf,Table 1: field cultivating $18.82/acre,2026-12-31,opened
+ky24,https://agecon.ca.uky.edu/sites/agecon.ca.uky.edu/files/CustomMachineryRatesApplicableKentucky%282024%29.pdf,Lime application $7.00-10.50/t; with lime and delivery $24.50-37.50/t,2026-12-31,opened
+csu26,https://agsci.colostate.edu/soiltestinglab/price-list/,"Total, organic and inorganic carbon $27.50 per sample",2026-12-31,opened
+gazz23,https://papers.acg.uwa.edu.au/d/2315_094_Gazzetti/094_Gazzetti.pdf,"Table of field rates: Mount Keith 2.4, Diavik about 0.4 kg CO2/m2/y",2026-12-31,opened
+stubbs21,https://goldschmidtabstracts.info/2021/4858.pdf,"Lab fluxes: kimberlite 0.87, 10% brucite in sand 2.94 kg CO2/m2/y",2026-12-31,opened
+frontier26,https://carboncredits.com/frontier-signs-84m-carbon-removal-deal-with-canadian-climate-tech-company-arca/,Frontier estimate $80-120/t eventual; 10-20x at BHP demonstration (company claim),2026-12-31,opened
+trellis,https://trellis.net/article/mining-waste-carbon-removal/,Arca estimate: churning adds 60 t CO2/acre/y at Mount Keith,2026-12-31,opened
+bond911,https://www.911metallurgist.com/blog/table-of-bond-work-index-by-minerals,Basalt 18.9 kWh/t,2026-12-31,opened

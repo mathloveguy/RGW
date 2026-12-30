@@ -1,0 +1,90 @@
+rule_set,scale_mt_per_yr,cost_basis,usd_2025_per_net_t,route_that_sets_it,source,label
+"class A, assumed scales allowed",1,documented-worst,390.3,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,"paper case, no site; documented cell is a machine model"
+"class A, assumed scales allowed",1,central,130.0,steel slag on a tidal shore,replication/reconcile_slag/quote.csv,"paper case, no site; documented cell is a machine model"
+"class A, assumed scales allowed",1,best-defensible,12.7,"thin fresh lime, humid, 25,000 ha",replication/reconcile_lime/quote.csv,"paper case, no site; documented cell is a machine model"
+"class A, assumed scales excluded",1,documented-worst,390.3,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,"model, extrapolated scale; no such plant"
+"class A, assumed scales excluded",1,central,249.2,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,"model, extrapolated scale; no such plant"
+"class A, assumed scales excluded",1,best-defensible,165.4,solid amine,replication/reconcile_amine/quote.csv,"model, extrapolated scale; no such plant"
+"class A, assumed scales excluded",10,documented-worst,390.3,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,"model, extrapolated scale; no such plant"
+"class A, assumed scales excluded",10,central,249.2,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,"model, extrapolated scale; no such plant"
+"class A, assumed scales excluded",10,best-defensible,165.4,solid amine,replication/reconcile_amine/quote.csv,"model, extrapolated scale; no such plant"
+"class A, assumed scales excluded",100,documented-worst,390.3,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,"model, extrapolated scale; no such plant"
+"class A, assumed scales excluded",100,central,249.2,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,"model, extrapolated scale; no such plant"
+"class A, assumed scales excluded",100,best-defensible,165.4,solid amine,replication/reconcile_amine/quote.csv,"model, extrapolated scale; no such plant"
+"class A, assumed scales excluded",1000,documented-worst,390.3,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,"model, extrapolated scale; no such plant"
+"class A, assumed scales excluded",1000,central,249.2,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,"model, extrapolated scale; no such plant"
+"class A, assumed scales excluded",1000,best-defensible,165.4,solid amine,replication/reconcile_amine/quote.csv,"model, extrapolated scale; no such plant"
+"class A, assumed scales excluded, cropland rock let in",1,documented-worst,390.3,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,"sensitivity, not quoted: no field trial shows the weathering needed"
+"class A, assumed scales excluded, cropland rock let in",1,central,249.2,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,"sensitivity, not quoted: no field trial shows the weathering needed"
+"class A, assumed scales excluded, cropland rock let in",1,best-defensible,127.0,Crushed silicate on cropland,routes.csv A25,"sensitivity, not quoted: no field trial shows the weathering needed"
+"class A, assumed scales excluded, cropland rock let in",10,documented-worst,390.3,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,"sensitivity, not quoted: no field trial shows the weathering needed"
+"class A, assumed scales excluded, cropland rock let in",10,central,249.2,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,"sensitivity, not quoted: no field trial shows the weathering needed"
+"class A, assumed scales excluded, cropland rock let in",10,best-defensible,127.0,Crushed silicate on cropland,routes.csv A25,"sensitivity, not quoted: no field trial shows the weathering needed"
+"class A, assumed scales excluded, cropland rock let in",100,documented-worst,390.3,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,"sensitivity, not quoted: no field trial shows the weathering needed"
+"class A, assumed scales excluded, cropland rock let in",100,central,249.2,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,"sensitivity, not quoted: no field trial shows the weathering needed"
+"class A, assumed scales excluded, cropland rock let in",100,best-defensible,127.0,Crushed silicate on cropland,routes.csv A25,"sensitivity, not quoted: no field trial shows the weathering needed"
+"class A, assumed scales excluded, cropland rock let in",1000,documented-worst,390.3,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,"sensitivity, not quoted: no field trial shows the weathering needed"
+"class A, assumed scales excluded, cropland rock let in",1000,central,249.2,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,"sensitivity, not quoted: no field trial shows the weathering needed"
+"class A, assumed scales excluded, cropland rock let in",1000,best-defensible,165.4,solid amine,replication/reconcile_amine/quote.csv,"sensitivity, not quoted: no field trial shows the weathering needed"
+"classes A and B, assumed scales allowed",1,documented-worst,200.0,Burial of purchased biomass residue,routes.csv B02,paper case or model; burial cells omit monitoring
+"classes A and B, assumed scales allowed",1,central,55.1,Burial of purchased biomass residue,routes.csv B02,paper case or model; burial cells omit monitoring
+"classes A and B, assumed scales allowed",1,best-defensible,12.7,"thin fresh lime, humid, 25,000 ha",replication/reconcile_lime/quote.csv,paper case or model; burial cells omit monitoring
+"classes A and B, assumed scales excluded",1,documented-worst,200.0,Burial of purchased biomass residue,routes.csv B02,"burial cells omit monitoring (about 67 central, 51 best with it)"
+"classes A and B, assumed scales excluded",1,central,55.1,Burial of purchased biomass residue,routes.csv B02,"burial cells omit monitoring (about 67 central, 51 best with it)"
+"classes A and B, assumed scales excluded",1,best-defensible,39.0,Burial of purchased biomass residue,routes.csv B02,"burial cells omit monitoring (about 67 central, 51 best with it)"
+"classes A and B, assumed scales excluded",10,documented-worst,200.0,Burial of purchased biomass residue,routes.csv B02,"burial cells omit monitoring (about 67 central, 51 best with it)"
+"classes A and B, assumed scales excluded",10,central,55.1,Burial of purchased biomass residue,routes.csv B02,"burial cells omit monitoring (about 67 central, 51 best with it)"
+"classes A and B, assumed scales excluded",10,best-defensible,39.0,Burial of purchased biomass residue,routes.csv B02,"burial cells omit monitoring (about 67 central, 51 best with it)"
+"classes A and B, assumed scales excluded",100,documented-worst,200.0,Burial of purchased biomass residue,routes.csv B02,"burial cells omit monitoring (about 67 central, 51 best with it)"
+"classes A and B, assumed scales excluded",100,central,55.1,Burial of purchased biomass residue,routes.csv B02,"burial cells omit monitoring (about 67 central, 51 best with it)"
+"classes A and B, assumed scales excluded",100,best-defensible,39.0,Burial of purchased biomass residue,routes.csv B02,"burial cells omit monitoring (about 67 central, 51 best with it)"
+"classes A and B, assumed scales excluded",1000,documented-worst,200.0,Burial of purchased biomass residue,routes.csv B02,"burial cells omit monitoring (about 67 central, 51 best with it)"
+"classes A and B, assumed scales excluded",1000,central,55.1,Burial of purchased biomass residue,routes.csv B02,"burial cells omit monitoring (about 67 central, 51 best with it)"
+"classes A and B, assumed scales excluded",1000,best-defensible,39.0,Burial of purchased biomass residue,routes.csv B02,"burial cells omit monitoring (about 67 central, 51 best with it)"
+documented supply only,1,documented-worst,none,,,named sites and contracts
+"documented supply only, Mt/y at or below $20",,documented-worst,0,,routes.csv,"answer is Mt/y, not dollars"
+documented supply only,1,central,none,,,named sites and contracts
+"documented supply only, Mt/y at or below $20",,central,0,,routes.csv,"answer is Mt/y, not dollars"
+documented supply only,1,best-defensible,none,,,named sites and contracts
+"documented supply only, Mt/y at or below $20",,best-defensible,0.092,A10 A13,routes.csv,"answer is Mt/y, not dollars"
+"documented site, not rebuilt: Ultramafic nickel tailings in thinner lifts",0.011,documented-worst,over 1000,Ultramafic nickel tailings in thinner lifts,routes.csv A10,Mount Keith on care and maintenance since 2024; 2.5 % brucite is the top of its range
+"documented site, not rebuilt: Ultramafic nickel tailings in thinner lifts",0.011,central,222.0,Ultramafic nickel tailings in thinner lifts,routes.csv A10,Mount Keith on care and maintenance since 2024; 2.5 % brucite is the top of its range
+"documented site, not rebuilt: Ultramafic nickel tailings in thinner lifts",0.055,best-defensible,11.6,Ultramafic nickel tailings in thinner lifts,routes.csv A10,Mount Keith on care and maintenance since 2024; 2.5 % brucite is the top of its range
+"documented site, not rebuilt: Oil-shale and high-lime ash tilled",0.016,documented-worst,none,Oil-shale and high-lime ash tilled,routes.csv A13,ash hardens to stone below the surface
+"documented site, not rebuilt: Oil-shale and high-lime ash tilled",0.016,central,134.7,Oil-shale and high-lime ash tilled,routes.csv A13,ash hardens to stone below the surface
+"documented site, not rebuilt: Oil-shale and high-lime ash tilled",0.037,best-defensible,17.8,Oil-shale and high-lime ash tilled,routes.csv A13,ash hardens to stone below the surface
+rebuilt row: hydroxide contactor with calcium loop,,documented-worst,390.3,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,extrapolated scale
+rebuilt row: hydroxide contactor with calcium loop,,central,249.2,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,extrapolated scale
+rebuilt row: hydroxide contactor with calcium loop,,best-defensible,183.7,hydroxide contactor with calcium loop,replication/reconcile_machine/quote.csv,extrapolated scale
+rebuilt row: solid amine,,documented-worst,1019.8,solid amine,replication/reconcile_amine/quote.csv,extrapolated scale
+rebuilt row: solid amine,,central,370.6,solid amine,replication/reconcile_amine/quote.csv,extrapolated scale
+rebuilt row: solid amine,,best-defensible,165.4,solid amine,replication/reconcile_amine/quote.csv,extrapolated scale
+rebuilt row: humidity-swing resin into slag,0.15,documented-worst,1518.0,humidity-swing resin into slag,replication/reconcile_lowest/quote.csv,assumed scale
+rebuilt row: humidity-swing resin into slag,0.15,central,365.0,humidity-swing resin into slag,replication/reconcile_lowest/quote.csv,assumed scale
+rebuilt row: humidity-swing resin into slag,0.15,best-defensible,56.0,humidity-swing resin into slag,replication/reconcile_lowest/quote.csv,assumed scale
+rebuilt row: hydroxide film on waste lime,0.15,documented-worst,1068.0,hydroxide film on waste lime,replication/reconcile_lowest/quote.csv,assumed scale
+rebuilt row: hydroxide film on waste lime,0.15,central,219.0,hydroxide film on waste lime,replication/reconcile_lowest/quote.csv,assumed scale
+rebuilt row: hydroxide film on waste lime,0.15,best-defensible,77.0,hydroxide film on waste lime,replication/reconcile_lowest/quote.csv,assumed scale
+"rebuilt row: thin fresh lime, humid, 25,000 ha",0.637,documented-worst,247.8,"thin fresh lime, humid, 25,000 ha",replication/reconcile_lime/quote.csv,assumed scale
+"rebuilt row: thin fresh lime, humid, 25,000 ha",0.72,central,82.4,"thin fresh lime, humid, 25,000 ha",replication/reconcile_lime/quote.csv,assumed scale
+"rebuilt row: thin fresh lime, humid, 25,000 ha",1.205,best-defensible,12.7,"thin fresh lime, humid, 25,000 ha",replication/reconcile_lime/quote.csv,assumed scale
+rebuilt row: steel slag on a tidal shore,1.0,documented-worst,"no removal shown, or no figure given",steel slag on a tidal shore,replication/reconcile_slag/quote.csv,assumed scale
+rebuilt row: steel slag on a tidal shore,1.0,central,130.0,steel slag on a tidal shore,replication/reconcile_slag/quote.csv,assumed scale
+rebuilt row: steel slag on a tidal shore,1.0,best-defensible,32.8,steel slag on a tidal shore,replication/reconcile_slag/quote.csv,assumed scale
+"rebuilt row: alkaline wastewater, the one real works (Rosignano)",0.015,documented-worst,"no removal shown, or no figure given","alkaline wastewater, the one real works (Rosignano)",replication/effluent/check.csv,inferred (named site) scale
+"rebuilt row: alkaline wastewater, the one real works (Rosignano)",0.015,central,87.1,"alkaline wastewater, the one real works (Rosignano)",replication/effluent/check.csv,inferred (named site) scale
+"rebuilt row: alkaline wastewater, the one real works (Rosignano)",0.024,best-defensible,27.1,"alkaline wastewater, the one real works (Rosignano)",replication/effluent/check.csv,inferred (named site) scale
+rebuilt row: recirculated leachate,0.1,documented-worst,"no removal shown, or no figure given",recirculated leachate,replication/leachate/check.csv,assumed scale
+rebuilt row: recirculated leachate,0.1,central,231.8,recirculated leachate,replication/leachate/check.csv,assumed scale
+rebuilt row: recirculated leachate,0.4,best-defensible,12.8,recirculated leachate,replication/leachate/check.csv,assumed scale
+rebuilt row: quarry fines in rivers,0.05,documented-worst,"no removal shown, or no figure given",quarry fines in rivers,replication/riverfines/check.csv,assumed scale
+rebuilt row: quarry fines in rivers,0.05,central,"no removal shown, or no figure given",quarry fines in rivers,replication/riverfines/check.csv,assumed scale
+rebuilt row: quarry fines in rivers,0.05,best-defensible,24.7,quarry fines in rivers,replication/riverfines/check.csv,assumed scale
+"left out: partial, uncorrected or unshown",,,,Steel slag fines dosed to power-plant cooling water,routes.csv A05,"unreconciled; shares the slag haul, placing and monitoring lines corrected for the shore case"
+"left out: partial, uncorrected or unshown",,,,Carbide-lime slurry in shallow pools,routes.csv A03,"slurry delivery never priced (challenge haul audit), no liner"
+"left out: partial, uncorrected or unshown",,,,Crushed returned or demolition concrete on land,routes.csv A16,"no monitoring, crushing or transport"
+"left out: partial, uncorrected or unshown",,,,Red mud spread in air,routes.csv A17,spreading only
+"left out: partial, uncorrected or unshown",,,,Ocean liming with new kilns and kiln CO2 storage,routes.csv A22,no monitoring
+"left out: partial, uncorrected or unshown",,,,Magnesia looping on open plots with kiln and storage,routes.csv A28,no monitoring; unreconciled
+"left out: partial, uncorrected or unshown",,,,Microbes seeded on farm soil,routes.csv A26,no independent test shows the effect; no central cost (replication/microbial)
+"left out: partial, uncorrected or unshown",,,,Seeded microbes on cropland (fuller note),routes.csv N05,"same; best paper case about 17, 13.8-30 (replication/microbial)"

@@ -1,0 +1,7 @@
+line,central_low_usd_per_net_t,central_high,best_corner_low,best_corner_high,tag
+land,0.0,10.5,0.0,2.3,A
+closure (remove 10% of capital after 20 y),0.6,1.9,0.1,0.4,A
+"surplus-water bleed treatment, 0.5 m/y at $0.1-1/m3",7.0,70.2,1.5,15.0,A
+"make-up water, dry site, 1-2 m/y at $0.1-0.5/m3",14.0,140.4,3.0,30.0,A
+liner on a new pad,127.2,262.9,27.2,56.2,A
+"liner retrofit: move 18 t/m2 at $3/t, then line",695.6,1437.6,148.8,307.5,A

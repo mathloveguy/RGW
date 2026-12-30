@@ -1,0 +1,28 @@
+key,url,what_was_read,date_opened,status
+atb_pv,https://atb.nlr.gov/electricity/2024/utility-scale_pv,O&M and CAPEX text,2026-12-31,opened
+atb_wind,https://atb.nlr.gov/electricity/2024/land-based_wind,OPEX and CAPEX table,2026-12-31,opened
+irena,https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Jul/IRENA_TEC_RPGC_in_2024_2025.pdf,"wind O&M section; Tables A3, A4",2026-12-31,opened
+bolinger_land,https://www.energy.gov/sites/default/files/2022-01/lbnl_ieee-land-requirements-for-utility-scale-pv.pdf,benchmarks in conclusions,2026-12-31,opened
+bci_dfs,https://clients3.weblink.com.au/pdf/BCI/02250069.pdf,"DFS summary s.11, Table 8, personnel",2026-12-31,opened
+gabbs,https://minedocs.com/28/Gabbs-PEA-05172024.pdf,"s.21.2, Tables 21-10, 21-11 (company technical report, third-party host)",2026-12-31,opened
+reward,https://sedar-filings-primary.thecse.com/00047750/2409301510336373.pdf,staffing table,2026-12-31,opened
+sfwmd,https://www.sfwmd.gov/sites/default/files/documents/Dunne%20et%20al%20P%20removal%20performance%20and%20cost%20EcolEng%2079%202015%20%282%29.pdf,"abstract, s.2, O&M table",2026-12-31,opened
+iptrid,https://www.fao.org/docrep/pdf/005/x2089e/x2089e00.pdf,spending table and text,2026-12-31,opened
+wisc,https://farms.extension.wisc.edu/files/2025/04/2025-Wisconsin-Spring-PLanting-Custom-Rates.pdf,tillage table,2026-12-31,opened
+netl_dac,https://www.netl.doe.gov/projects/files/DirectAirCaptureCaseStudiesSorbentSystem_070822.pdf,"Exhibits 5-13, 5-14 (Case 0B), 6-9, 6-10 (Case 0B-EB)",2026-12-31,opened
+keith,https://davidkeith.earth/wp-content/uploads/2023/10/Keith-et-al.-2018-A-Process-for-Capturing-CO2-from-the-Atmosphere.pdf,"Table 2, non-fuel operating costs",2026-12-31,opened
+idaho,https://objects.lib.uidaho.edu/iwdl/iwdl-allen_1979.pdf,"p.100 text (page image checked), p.94 diversions",2026-12-31,opened
+vic_irrig,https://www.gbcma.vic.gov.au/downloads/Farm_Water_Program/2019%20-%20Comparison%20of%20irrigation%20system%20costs.pdf,Tables 3-4 and 3-6,2026-12-31,opened
+twdb_ucm,https://www.twdb.texas.gov/publications/reports/contracted_reports/doc/1800012227_UCM2018_User_Guide.pdf,default assumptions table; s.8.3.2,2026-12-31,opened
+pnnl_psh,https://www.pnnl.gov/sites/default/files/media/file/PSH_Methodology_0.pdf,"cost table (1,000 MW, 10 h); Table 10",2026-12-31,opened
+netl_co2t,https://netl.doe.gov/projects/files/FECMNETLCO2TransportCostModel2022DescriptionandUsersManual_031422.pdf,"engineering-module defaults, p.35",2026-12-31,opened
+irena_hydro,https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2012/RE_Technologies_Cost_Analysis-HYDROPOWER.pdf,s.4.3,2026-12-31,opened
+scola,https://papers.acg.uwa.edu.au/d/702_28_Scola/28_Scola.pdf,"Tables 1, 4, 11",2026-12-31,opened
+emp_opex,https://emp.lbl.gov/news/new-study-finds-increase-expected-useful-life,nothing (403),2026-12-31,could_not_open
+nrel_pv2023,https://docs.nrel.gov/docs/fy23osti/87303.pdf,nothing (no connection),2026-12-31,could_not_open
+spw_snippet,https://www.solarpowerworldonline.com/2025/04/o-m-technicians-are-vital-to-massive-solar-array-upkeep/,not opened; search summary only,2026-12-31,could_not_open
+bc_snippet,https://brownandcaldwell.com/papers-and-reports/cost-of-constructed-wetlands-systems,not opened; search summary only,2026-12-31,could_not_open
+ct_snippet,https://swivl.tech/cost-guide-customer/cooling-towers-repair-installation,not opened; search summary only,2026-12-31,could_not_open
+spx_fill,https://spxcooling.com/wp-content/uploads/WP-CTU-18.pdf,nothing (403),2026-12-31,could_not_open
+tid,https://www.tid.org/wp-content/uploads/2024/05/Turlock-Irrigation-District-2023-Financials.pdf,nothing (403),2026-12-31,could_not_open
+lbnl_slides,https://escholarship.org/content/qt4q73115g/qt4q73115g.pdf,nothing (403),2026-12-31,could_not_open

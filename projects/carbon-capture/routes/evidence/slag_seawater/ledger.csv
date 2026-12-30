@@ -1,0 +1,3 @@
+route,variant,evidence_class,basis_year,gross_cost_usd_per_t,net_factor,net_cost_usd_per_net_t,lowest_credible_usd_per_net_t,durability_class,scale_mt_per_yr_at_that_cost,items_included,items_missing,binding_constraint,source_keys,tag
+slag on tidal shore,"input only: share of 10.7 eq/kg: first year central 5 %, favorable 20 %; ten years central 15 %, favorable 50 %; land analog 3.6 %",assumed,,,,,,A,,,costs not recomputed,unmeasured reaction extent of gravel slag,takeuchi2015;matsuda2019,A
+slag in cooling water,"input only: slag milled to about 40 um, share of 10.7 eq/kg within days: central 65 %, favorable 100 %; outfall unmeasured","lab, assumed for an outfall",,,,,,A,,,costs not recomputed,residence time and settling unmeasured,moras2024;guo2024;guo2025;li2024,A on S

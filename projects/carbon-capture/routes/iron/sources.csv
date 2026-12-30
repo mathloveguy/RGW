@@ -1,0 +1,27 @@
+key,url,what_was_read,date_opened,status
+debaar2005,https://cafethorium.whoi.edu/wp-content/uploads/sites/9/2019/09/DeBaar_et_al_Synthesis-of_Fe_expts_-JGR_v110_2005.pdf,"Table 3 (C:Fe, DIC removal), sections 9-11",2026-12-31,opened
+bach2023,https://archimer.ifremer.fr/doc/00861/97244/106189.pdf,"Methods Eqs. 1-11, sections 3.1-3.3, Fig. 7 text; supporting tables not opened",2026-12-31,opened
+ward2025,https://www.frontiersin.org/articles/10.3389/fclim.2025.1509367/full,"Full text via the journal XML; Tables 1, 2, 5, 6; supplement not opened",2026-12-31,opened
+siegel2021,https://par.nsf.gov/servlets/purl/10336002,Full text; supplement not opened,2026-12-31,opened
+oschlies2010,https://bg.copernicus.org/articles/7/4017/2010/bg-7-4017-2010.pdf,"Abstract, sections 3.2 and 4",2026-12-31,opened
+sarmiento2010,https://bg.copernicus.org/articles/7/3593/2010/bg-7-3593-2010.pdf,"Introduction, section 2.2, Tables 2, 5, 6; also reports Gnanadesikan 2003, Aumont & Bopp 2006, Zeebe & Archer 2005",2026-12-31,opened
+yoon2018,https://bg.copernicus.org/articles/15/5847/2018/bg-15-5847-2018.pdf,Sections 2.4 and 3 on export in the 13 experiments,2026-12-31,opened
+law2008,https://www.vliz.be/imisdocs/publications/ocrd/141454.pdf,"Full text (N2O; reports Jin & Gruber 2003, Law & Ling 2001)",2026-12-31,opened
+boyd2008,https://www.vliz.be/imisdocs/publications/ocrd/141438.pdf,Cost section and Fig. 2 caption (scanned text),2026-12-31,opened
+buesseler2024,https://frontiersin.org/journals/climate/articles/10.3389/fclim.2024.1430957/pdf,"Main text (ExOIS plan, budget, quoted Emerson costs); supplement not opened",2026-12-31,opened
+smetacek2012,https://doi.org/10.1038/nature11229,Abstract only (PubMed 22810695); full-text link returned 404,2026-12-31,opened
+boyd2007,https://doi.org/10.1126/science.1131669,Abstract only (PubMed 17272712),2026-12-31,opened
+buesseler2004,https://www.whoi.edu/press-room/news-release/effects-of-ocean-fertilization-with-iron-to-remove-carbon-dioxide-from-the-atmosphere-reported,Press release on SOFeX; paper not opened,2026-12-31,opened
+martin2013,https://eprints.soton.ac.uk/359627,Abstract as shown in search results; repository page returned 401,2026-12-31,could_not_open
+gnanadesikan2003,https://collaborate.princeton.edu/en/publications/effects-of-patchy-ocean-fertilization-on-atmospheric-carbon-dioxi/,Search excerpt only (403); numbers taken through sarmiento2010,2026-12-31,could_not_open
+gobgc,https://www.mbari.org/go-bgc-release/,"Page text: $53 million, 500 floats, float costs two ship days",2026-12-31,opened
+lp4_2013,https://wwwcdn.imo.org/localresources/en/OurWork/Environment/Documents/LC_LP/LP.4(8).pdf,"Operative paragraphs, Annex 4, Annex 5",2026-12-31,opened
+imo_lc47,https://www.imo.org/en/mediacentre/meetingsummaries/pages/lc-47-lp-20.aspx,Amendment status: nine acceptances; not in force,2026-12-31,opened
+imo_2026,https://www.imo.org/en/mediacentre/pressbriefings/pages/imo-adopts-marine-geoengineering-frameworks-for-research-activities.aspx,October 2026 assessment frameworks,2026-12-31,opened
+opiniojuris2026,https://opiniojuris.org/2026/11/19/what-the-london-convention-and-protocols-new-assessment-frameworks-mean-for-marine-geoengineering-governance/,Legal commentary on the 2008-2026 decisions,2026-12-31,opened
+bio_note,../bio/README.md,Permanence methods and multipliers reused here,2026-12-31,opened
+nasem2022,https://www.nationalacademies.org/read/26278/chapter/5,"403. Search excerpt of a briefing deck: under $50/t, excluding monitoring",2026-12-31,could_not_open
+emerson2024,https://doi.org/10.1029/2023EF003732,Publisher and DOAJ 403; figures only as quoted by buesseler2024 and ward2025,2026-12-31,could_not_open
+harrison2013,https://inderscience.com/offers.php?id=55360,"403. Search excerpt of abstract: US$457/t; inputs used through bach2023 and ward2025",2026-12-31,could_not_open
+markels2001,https://webarchive.library.unt.edu/web/20130302180654id_/http://netl.doe.gov/publications/proceedings/01/carbon_seq/p25.pdf,"Abstract and p. 7: about $2.00 per ton of CO2",2026-12-31,opened
+taqieddin2024,https://www.nature.com/articles/s44183-024-00064-8,"Open-access article page: abstract, introduction, techno-economic assessment, methods; supplement not opened",2026-12-31,opened

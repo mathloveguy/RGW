@@ -1,0 +1,9 @@
+resource,unit,value,what_5_usd_per_t_allows
+air through a fan,m3 air per t at 50% capture,2.56e+06,91 Pa total pressure drop at 65% fan efficiency and $0.05/kWh
+ground area under a perfect passive sink,t CO2/m2/y at 5 mm/s,0.123,"$0.62/m2/y, i.e. $8.2/m2 capital"
+air-saturated pure water,g CO2/m3,0.6,$0.0000030/m3
+seawater DIC fully removed,g CO2/m3,100,$0.00050/m3
+hyperalkaline peridotite water (calculated 400; measured Ca gives 44-110),g CO2/m3,400,$0.0020/m3
+"daily-cycled sorbent, 0.5 mol/kg swing",kg CO2/kg/y,7.7,"$0.0385/kg/y for sorbent, structure and handling together"
+rock fines at 20 kg CO2/t,t rock/t CO2,50,$0.10 per t of rock
+"site with $100,000/y fixed cost",t CO2/y needed,20000,for labor and monitoring alone

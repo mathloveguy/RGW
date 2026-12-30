@@ -1,0 +1,26 @@
+key,url,what_was_read,date_opened,status
+miit2010,http://www.mercury.org.cn/jlyx/zlxz/202202/P020220218588679778902.pdf,"Ministry clean-production plan for PVC, technology 3 (dry acetylene with cement), pp. 3-5: 20% adoption, 1-15% water, ratio 1:17, about 25 t slurry and 1.5 t dry residue per t PVC",2026-12-31,opened
+gb18599,https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/gthw/gtfwwrkzbz/202012/W020250717557824114044.pdf,"definitions 3.6-3.9; 5.3.1-5.3.3 Class II liner; 9.4 closure cover; second session re-read 3.6-3.7 and 5.2-5.3 from the extracted text",2026-12-31,opened
+patent6310129,https://patents.google.com/patent/US6310129B1/en,"background (text read by a page-reading tool, first 100,000 characters): slurry and pond moisture, lagoons, carbonate up to 15%",2026-12-31,opened
+dupont_thesis,https://vtechworks.lib.vt.edu/items/f511261a-acaa-4fc6-a46d-418b6e2546c6/full,"abstract: slurry 7-17% solids, 88% calcium hydroxide in solids",2026-12-31,opened
+ca_order_1979,https://www.waterboards.ca.gov/rwqcb7/board_decisions/adopted_orders/orders/1979/79_25.pdf,"page 1 findings; later pages not readable by the tool",2026-12-31,opened
+osti_pond,https://www.osti.gov/biblio/2440137,"first author: abstract and slides 9-14; second session: PDF text extracted and slides 11 and 14 viewed as images, 1-acre points 9-21 g C/m2/day at pH 12.3-12.6 read off the chart (15-27 C, 20 ppt salinity, no calcite)",2026-12-31,opened
+waterworld,https://www.waterworld.com/municipal/drinking-water/article/16192584/research-program-to-examine-inland-desalination-technologies,"evaporation pond cost per acre, 1 December 2004",2026-12-31,opened
+nsw2014,https://www.epa.nsw.gov.au/sites/default/files/rre14-lime-slurry.pdf,"exemption text: acetylene lime slurry may be applied to land as a soil amendment and must be incorporated; context, not used in the numbers",2026-12-31,opened
+n_leachate,../minerals/leachate/README.md,"film rate constants, stream and wetland uptake, pipe prices",2026-12-31,opened
+n_reconcile_lime,../replication/reconcile_lime/README.md,"pass, rent, staff and overhead lines (also reconcile.py)",2026-12-31,opened
+n_inplace,../inplace/README.md,"algae-pond prices per acre, minimal and full liner",2026-12-31,opened
+n_sites,../evidence/carbide_sites/README.md,"Wuhai climate, landfill flow, removal order",2026-12-31,opened
+n_wastelime,../evidence/wastelime/README.md,"capacity per dry tonne, cake moisture, cement equivalence",2026-12-31,opened
+n_challenge,../challenge/README.md,"earlier pool case and the haul ruling (also challenge.py)",2026-12-31,opened
+morales_idus,https://idus.us.es/handle/11441/82984?show=full,"record page of the 2011 weathering-pool paper; HTTP 403; core.ac.uk copy refused in an earlier session; search excerpt only [U]",,could_not_open
+nmg_water_tax,https://www.nmg.gov.cn/zfbgt/zwgk/zzqwj/202412/P020241231706399238997.pdf,"Inner Mongolia water resource tax; server returned a web page instead of the PDF; 0.7 yuan/m3 from search excerpt only [U]",,could_not_open
+cga_ponds,https://lfweb.sjgov.org/EHD/0/doc/587701/Page21.aspx,"gas-industry guidance on lime ponds; page asks for cookies; search excerpt says dry inactive ponds form a crust [U]; not used",,could_not_open
+bath_putty,https://researchportal.bath.ac.uk/en/publications/microstructural-changes-of-lime-putty-during-aging/,"lime putty stored under water to prevent carbonation; HTTP 403; search excerpt only [U]",,could_not_open
+duncan_ponds,https://www.scribd.com/document/245228151/Lecture-Notes-Duncan-1,"excavated fish pond about $2,100 an acre, undated; search excerpt only, not opened [U]",,not_opened
+cen2010,https://cen.acs.org/articles/88/i3/Chinas-Venerable-Vinyl-Process.html,"carbide-route PVC article; HTTP 406",,could_not_open
+rser2022,https://www.sciencedirect.com/science/article/abs/pii/S1364032122000612,"carbide slag review; HTTP 403",,could_not_open
+poligas,https://era.org.mt/wp-content/uploads/2019/10/IP-0001.26-Poligas-Ltd.-Permit_website.pdf,"Malta acetylene plant permit; HTTP 403",,could_not_open
+mayes2018,https://eprints.whiterose.ac.uk/132184/1/Mayesetal%202018%20EST%20-%20Atmospheric%20CO2%20sequestration%20in%20iron%20and%20steel%20slag%20%281%29.pdf,"second session: PDF text extracted; Table 1 CaCO3 precipitation in slag drainage, medians 5 (flat wetland), 31 and 147 (cascading streams) g/m2/day, from calcium load loss",2026-12-31,opened
+twdb_ponds,https://www.twdb.texas.gov/publications/reports/contracted_reports/doc/2005483027_evapponds.pdf,"second session: PDF text extracted, pages 70-90 region; Mickley 2006 evaporation-pond cost regression (10-100 acres) and liner unit prices",2026-12-31,opened
+spray_search,https://www.cmu.edu/ceic/assets/docs/publications/working-papers/ceic-05-05.pdf,"sodium hydroxide spray contactor energy; search excerpt only, not opened [U]",,not_opened

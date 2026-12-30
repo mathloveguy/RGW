@@ -1,0 +1,20 @@
+key,url,what_was_read,date_opened,status
+dlr_klockow,https://elib.dlr.de/226791/1/2026_Combined%20system%20of%20renewable%20heat%20supply%20and%20DAC%20based%20on%20the%20technical%20lime%20cycle_Klockow%2CLinder.pdf,"PDF text, passage quoting Hawrot and Renforth tray results (second hand); 72.3 % in 62 h",2026-12-31,opened
+dostie2025,https://static1.squarespace.com/static/5806b872ff7c50adea9acb25/t/68d3e228d56e836a99b90fd9/1758716456486/Dostie+et+al%2C+2025+-+Journal+of+Cleaner+Production.pdf,"PDF text: abstract, section 4.3; 32-35 kg/m2/yr CaO; 73 kg/m2/yr cited",2026-12-31,opened
+aalborg2025,https://vbn.aau.dk/ws/files/814641115/1-s2.0-S2212982025002392-main.pdf,PDF text: layer-thickness passage,2026-12-31,opened
+rsm_table,https://assets-eu.researchsquare.com/files/rs-5763182/v1/8de3a2256eb3bdff734d52bf.docx,"preprint table, reopened by the checker: 68.66 % (49.94-91.85); marked self-measured; no height, depth, age or sample count in the table",2026-12-31,opened
+pmc9562275,https://pmc.ncbi.nlm.nih.gov/articles/PMC9562275/,"tool summary, reopened by the checker: conversion above 0.6 needs RH above 50 %, preferably 80-100 %; square-root front; free-air D 1.6e-5 m2/s; 5 mm layers 500-1000 h (cited)",2026-12-31,opened
+pmc10935206,https://pmc.ncbi.nlm.nih.gov/articles/PMC10935206,"tool summary: composition; 82 % of Ca as hydroxide; 32.4 Mt/yr China, under 40 % used",2026-12-31,opened
+delft2026,https://repository.tudelft.nl/file/File_8adfa297-a3cc-4a64-b4fd-e916771e4fd6,PDF text: lime mortar 32 mm carbonated at 182 days,2026-12-31,opened
+huntzinger2009,https://doi.org/10.1016/j.jhazmat.2009.01.122,"PubMed abstract: cement kiln dust cores, over 70 % on forced contact",2026-12-31,opened
+isometric,https://isometric.com/pricing,"tool summary, reopened by the checker: calculator example 8 USD/t is the 50,000-74,999 t band; other bands not shown on the page",2026-12-31,opened
+wisconsin,https://farms.extension.wisc.edu/articles/custom-rates-for-2025-wisconsin-farm-operations/,tool summary: disk/ripper 25 USD/acre,2026-12-31,opened
+cizer2012,https://www.ugr.es/~grupo179/pdf/Cizer%202012.pdf,PDF text skimmed; no depth-time table used,2026-12-31,opened
+hw_layers,https://researchportal.hw.ac.uk/en/publications/atmospheric-carbon-dioxide-removal-using-layers-of-lime/,403,2026-12-31,could_not_open
+polimi_review,https://re.public.polimi.it/retrieve/65ff30f0-4466-463c-9893-6de0117cd4ee/KEM.922.139.pdf,403; search snippet only (K about 1 mm per root day) [U],2026-12-31,could_not_open
+rsc2020,https://pubs.rsc.org/en/content/articlehtml/2020/se/d0se00094a,403,2026-12-31,could_not_open
+unito_zhao,https://iris.unito.it/retrieve/b2f0825c-f7ee-46e2-92ed-059c61aba575/Zhao%20et%20al.%202023.PRE.PRINT.pdf,403,2026-12-31,could_not_open
+xjtu_review,https://gr.xjtu.edu.cn/html/documents/upload/14337/Wang+Hongxia-Resource+utilization+of+solid+waste+carbide+slag-a+brief+review+of+application+technologies+in+various+scenes.pdf,404,2026-12-31,could_not_open
+uminho,https://repositorium.uminho.pt/bitstream/1822/88476/1/paper.pdf,no response,2026-12-31,could_not_open
+puro,https://puro.earth/fees,"tool summary (checker): EUR per t by tier; 8.00 at 2,001-5,000 t, 6.33 at 40,001-50,000 t, 3.25 at 125,001-150,000 t; carbonated-material premium 6 %; retirement EUR 0.25",2026-12-31,opened
+mgo_bed,https://goldschmidtabstracts.info/2022/11408.pdf,"PDF text of abstract (checker): 10 cm MgO bed tilled daily, 5 months; 3.9 wet, 12.5 optimal, 2.2 dry kg CO2/m2/yr; optimum at 7-17 wt% water; supply-limited",2026-12-31,opened

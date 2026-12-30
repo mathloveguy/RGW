@@ -1,0 +1,25 @@
+year,cepci_capital,cepci_status,ppi_wpu114_general_machinery,gdp_deflator_2017_100,cpi_u
+2002,,not obtained,154.2,75.515,179.9
+2003,,not obtained,155.6,77.006,184.0
+2004,,not obtained,160.1,79.077,188.9
+2005,,not obtained,168.6,81.556,195.3
+2006,,not obtained,175.5,84.071,201.6
+2007,,not obtained,183.8,86.349,207.342
+2008,,not obtained,193.2,88.013,215.303
+2009,,not obtained,199.2,88.556,214.537
+2010,,not obtained,200.6,89.632,218.056
+2011,,not obtained,207.6,91.481,224.939
+2012,,not obtained,213.9,93.185,229.594
+2013,,not obtained,218.3,94.771,232.957
+2014,,not obtained,222.8,96.421,236.736
+2015,,not obtained,225.8,97.316,237.017
+2016,541.7,read: CE Sept 2024 page,228.0,98.241,240.007
+2017,567.5,read: CE Sept 2024 page,231.6,100.0,245.12
+2018,603.1,read: CE Sept 2024 page,239.2,102.291,251.107
+2019,607.5,read: CE Sept 2024 page,247.1,103.979,255.657
+2020,596.2,read: CE Sept 2024 page,251.0,105.377,258.811
+2021,708.8,read: CE Sept 2024 page,265.493,110.159,270.97
+2022,816.0,read: CE Sept 2024 page,304.48,118.026,292.655
+2023,797.9,read: CE Sept 2024 page,328.008,122.451,304.702
+2024,795.0,assumed: 795 in 790-797.9 (publisher: below 2023),340.034,125.587,313.689
+2025,807.7,derived: 2024 x 1.016,358.37,128.893,321.943

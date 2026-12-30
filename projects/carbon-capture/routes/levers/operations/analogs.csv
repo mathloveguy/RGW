@@ -1,0 +1,52 @@
+operation,metric,value,unit,year,source_key,tag
+Utility PV,"fixed O&M, all-in",22,USD/kWac-y,2023,atb_pv,S
+Utility PV,system / property / admin split,14.4/5.4/2.4,USD/kWac-y,2023,atb_pv,S
+Utility PV,overnight capital with grid,1560,USD/kWac,2023,atb_pv,S
+Utility PV,"system O&M to capex, 2011-2022 history",0.8,% of capex/y,2022,atb_pv,S
+Utility PV,"LCOE O&M assumption OECD, 2010 to 2024",27.1 to 20.7,2024 USD/kW-y,2024,irena,S
+Utility PV,power density tracking/fixed,0.45/0.69,MWac/ha,2019,bolinger_land,S
+Utility PV,all-in O&M per hectare,10494-16091,2025 USD/ha-y,2025,atb_pv;bolinger_land,D
+Utility PV,technicians at one 250 MW site,4,FTE,2025,spw_snippet,U
+Onshore wind,"OPEX, all-in",44,USD/kW-y,2022,atb_wind,S
+Onshore wind,capex,1370,USD/kW,2022,atb_wind,S
+Onshore wind,"LCOE O&M assumption, US",45,2024 USD/kW-y,2024,irena,S
+Solar salt works (design),pond operating cost,1.05,AUD/t salt,2020,bci_dfs,S
+Solar salt works (design),ex-works cash cost,12.05,AUD/t salt,2020,bci_dfs,S
+Solar salt works (design),operations workforce,190,persons,2020,bci_dfs,S
+Solar salt works (design),"G&A incl insurance, security, env. monitoring",11.1,AUD M/y,2020,bci_dfs,S
+Solar salt works (design),mudflat / pond area,100,km2,2020,bci_dfs,S
+Solar salt works (design),pond cost per hectare,388,2025 USD/ha-y,2025,bci_dfs,D
+Heap leach + mill (PEA design),"process + G&A, life-of-mine average incl. milling",12.51,USD/t ore,2024,gabbs,S
+Heap leach (PEA design),"conveyor stacking + heap systems, excl labor (life-of-mine average)",0.33,USD/t ore,2024,gabbs,S
+Heap leach (PEA design),process and G&A staff at 9 Mt/y (rows; table prints 152),118,persons,2024,gabbs,S
+Heap leach (FS design),"stacking + leach systems, excl labor",0.528,USD/short ton,2024,reward,S
+Heap leach (FS design),stacking + leaching incl leach crew,1.18,2025 USD/t ore,2025,reward,D
+"Tailings, 225,000 t/d Chile (study, +/-35%)",operating cost: gravity slurry / thickened / new conventional,5 / 18.5 / 25.2,USD M/y,undated,scola,S
+"Irrigation canals, Idaho (measured, 17 projects)",O&M mean (range 1.82-12.76),7.7,USD/acre-y,1977,idaho,S
+"Irrigation canals, Idaho (measured, 17 projects)","O&M incl. power and reservoirs, mean (range 1.85-61.38)",12.56,USD/acre-y,1977,idaho,S
+"Drip irrigation, Victoria (planning budget)","repair 95 + labor 35 + motorbike 12; power 137 extra; capital 10,000; 15-y life",142,AUD/ha-y,2018,vic_irrig,S
+"Pipelines, tanks, wells (Texas planning default)",O&M excl. pumping power,1.0,% of construction cost/y,2018,twdb_ucm,S
+Dams and reservoirs (Texas planning default),O&M,1.5,% of construction cost/y,2018,twdb_ucm,S
+Pump stations (Texas planning default),O&M excl. pumping power,2.5,% of construction cost/y,2018,twdb_ucm,S
+CO2 pipeline (NETL model default),O&M option as share of capital,2.5,% of capital/y,2022,netl_co2t,S
+"Pumped storage, 1,000 MW (estimate)",labor + parts + refurbishment,17.8,USD/kW-y,2020,pnnl_psh,S
+"Pumped storage, 1,000 MW (estimate)",project cost,2565,USD/kW,2020,pnnl_psh,S
+Large hydropower (norm),O&M incl. mechanical refurbishment,2-2.5,% of capital/y,2012,irena_hydro,S
+"Treatment marsh, Florida (measured)",O&M / capital excluding land,8.9,%/y,2012,sfwmd,D
+Heap leach (FS design),"process staff, about 2 Mt/y",50-54,persons,2024,reward,S
+"Treatment marsh, Florida (measured)","O&M, 276 ha, 9 years",454795,USD/y,2012,sfwmd,S
+"Treatment marsh, Florida (measured)",O&M per hectare,1648,USD/ha-y,2012,sfwmd,S
+"Irrigation, Asia and Mexico (measured spending)",maintenance only,1.4-26,USD/ha-y,1993,iptrid,S
+"Irrigation, India",maintenance needed vs development cost,20 vs 2300,USD/ha,1995,iptrid,S
+Field operation,"field cultivating, one pass",18.35,USD/acre,2025,wisc,S
+Wastewater wetlands (FWS),operating cost,0.026-0.08,USD/m3,0,bc_snippet,U
+Cooling tower,annual maintenance,3-5,% of installed cost,0,ct_snippet,U
+"Sorbent DAC 0.1 Mt/y (model; Case 0B-EB, purchased power; Exh. 6-10)",fixed O&M,8531096,USD/y,2019,netl_dac,S
+"Sorbent DAC 0.1 Mt/y (model; Case 0B-EB, purchased power; Exh. 6-10)",maintenance material,1602460,USD/y,2019,netl_dac,S
+"Sorbent DAC 0.1 Mt/y (model; Case 0B-EB, purchased power; Exh. 6-10)",property tax + insurance,2,% of TPC/y,2019,netl_dac,S
+"Sorbent DAC 0.1 Mt/y (model; Case 0B-EB, purchased power; Exh. 6-10)",staff per shift,8,persons,2019,netl_dac,S
+"Sorbent DAC 0.1 Mt/y (model; Case 0B, gas turbine; Exh. 5-14)",fixed O&M,15343999,USD/y,2019,netl_dac,S
+"Sorbent DAC 0.1 Mt/y (model; Case 0B, gas turbine; Exh. 5-14)",maintenance material,4234999,USD/y,2019,netl_dac,S
+"Sorbent DAC 0.1 Mt/y (model; Case 0B, gas turbine; Exh. 5-14)",property tax + insurance,2,% of TPC/y,2019,netl_dac,S
+"Sorbent DAC 0.1 Mt/y (model; Case 0B, gas turbine; Exh. 5-14)",staff per shift,8,persons,2019,netl_dac,S
+Solvent DAC 1 Mt/y (developer model),"non-energy O&M, variant D",23,USD/t,2016,keith,S

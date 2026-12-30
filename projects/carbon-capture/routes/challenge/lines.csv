@@ -1,0 +1,197 @@
+attempt,case,line,usd_per_gross_t,tag
+carbide-lime yards,"one yard, 4.00 passes/y; 50 ha, 3 kt/y",field passes,7.13,N/A
+carbide-lime yards,"one yard, 4.00 passes/y; 50 ha, 3 kt/y","site supervision, access, dust control (fixed)",19.17,A
+carbide-lime yards,"one yard, 4.00 passes/y; 50 ha, 3 kt/y",MRV (../mrv cost structure),203.79,N/A
+carbide-lime yards,"one yard, 4.00 passes/y; 50 ha, 3 kt/y",strip the carbonated layer once tilled depth is used up,2.44,A/N
+carbide-lime yards,"one yard, 4.00 passes/y; 50 ha, 3 kt/y","overhead, insurance, closure at 15%",34.88,A
+carbide-lime yards,"one yard, 4.00 passes/y; 50 ha, 3 kt/y",TOTAL per net t at net factor 0.97,275.68,D
+carbide-lime yards,"28 yards pooled, central, 4.00 passes/y; 1,400 ha, 73 kt/y",field passes,7.13,N/A
+carbide-lime yards,"28 yards pooled, central, 4.00 passes/y; 1,400 ha, 73 kt/y","site supervision, access, dust control (fixed)",5.75,A
+carbide-lime yards,"28 yards pooled, central, 4.00 passes/y; 1,400 ha, 73 kt/y",MRV (../mrv cost structure),21.28,N/A
+carbide-lime yards,"28 yards pooled, central, 4.00 passes/y; 1,400 ha, 73 kt/y",strip the carbonated layer once tilled depth is used up,2.44,A/N
+carbide-lime yards,"28 yards pooled, central, 4.00 passes/y; 1,400 ha, 73 kt/y","overhead, insurance, closure at 15%",5.49,A
+carbide-lime yards,"28 yards pooled, central, 4.00 passes/y; 1,400 ha, 73 kt/y",TOTAL per net t at net factor 0.97,43.4,D
+carbide-lime yards,"28 yards pooled, favorable, 4.00 passes/y; 1,400 ha, 250 kt/y",field passes,1.04,N/A
+carbide-lime yards,"28 yards pooled, favorable, 4.00 passes/y; 1,400 ha, 250 kt/y","site supervision, access, dust control (fixed)",0.4,A
+carbide-lime yards,"28 yards pooled, favorable, 4.00 passes/y; 1,400 ha, 250 kt/y",MRV (../mrv cost structure),2.87,N/A
+carbide-lime yards,"28 yards pooled, favorable, 4.00 passes/y; 1,400 ha, 250 kt/y",strip the carbonated layer once tilled depth is used up,0.73,A/N
+carbide-lime yards,"28 yards pooled, favorable, 4.00 passes/y; 1,400 ha, 250 kt/y","overhead, insurance, closure at 10%",0.5,A
+carbide-lime yards,"28 yards pooled, favorable, 4.00 passes/y; 1,400 ha, 250 kt/y",TOTAL per net t at net factor 0.97,5.72,D
+acetylene-lime pools,minimal liner,pond capital $7.91/m2,37.29,N
+acetylene-lime pools,minimal liner,"labor, pumping, crust breaking",1.0,A
+acetylene-lime pools,minimal liner,"MRV at 1 Mt/y, 10 sites",2.18,N/A
+acetylene-lime pools,minimal liner,"overhead, insurance, closure at 15%",6.07,A
+acetylene-lime pools,minimal liner,TOTAL per net t at net factor 0.8075,57.64,D
+acetylene-lime pools,"unlined earth dikes at $0.25/m2, crust-free, 1 Mt/y",pond capital $0.25/m2,1.18,A
+acetylene-lime pools,"unlined earth dikes at $0.25/m2, crust-free, 1 Mt/y","labor, pumping, crust breaking",0.3,A
+acetylene-lime pools,"unlined earth dikes at $0.25/m2, crust-free, 1 Mt/y","MRV lean at 1 Mt/y, 4 sites",0.52,N/A
+acetylene-lime pools,"unlined earth dikes at $0.25/m2, crust-free, 1 Mt/y","overhead, insurance, closure at 10%",0.2,A
+acetylene-lime pools,"unlined earth dikes at $0.25/m2, crust-free, 1 Mt/y",TOTAL per net t at net factor 0.8245,2.66,D
+slag to cooling water,"one plant alone, 76 kt/y",slag handling to the feeder: extra $1.31/t,3.27,N
+slag to cooling water,"one plant alone, 76 kt/y","silos, feeders, screens $5M",4.94,A
+slag to cooling water,"one plant alone, 76 kt/y",4 operators and upkeep $0.5M/y,6.58,A
+slag to cooling water,"one plant alone, 76 kt/y","grinding to 50-200 um, 30 kWh/t at $0.08 (mill capital not priced)",6.0,A/N
+slag to cooling water,"one plant alone, 76 kt/y",MRV,19.66,N/A
+slag to cooling water,"one plant alone, 76 kt/y","overhead, insurance, closure at 15%",6.07,A
+slag to cooling water,"one plant alone, 76 kt/y",TOTAL per net t at net factor 0.7576470588235293,61.4,D
+slag to cooling water,"ten such plants, one programme",slag handling to the feeder: extra $1.31/t,3.27,N
+slag to cooling water,"ten such plants, one programme","silos, feeders, screens $5M each",4.94,A
+slag to cooling water,"ten such plants, one programme",4 operators and upkeep $0.5M/y each,6.58,A
+slag to cooling water,"ten such plants, one programme","grinding to 50-200 um, 30 kWh/t at $0.08 (mill capital not priced)",6.0,A/N
+slag to cooling water,"ten such plants, one programme",MRV,5.76,N/A
+slag to cooling water,"ten such plants, one programme","overhead, insurance, closure at 15%",3.98,A
+slag to cooling water,"ten such plants, one programme",TOTAL per net t at net factor 0.7576470588235293,40.31,D
+slag to cooling water,"ten plants; disposal haul already paid, no grinding, $2M, one operator, lean MRV",extra slag handling,0.0,A
+slag to cooling water,"ten plants; disposal haul already paid, no grinding, $2M, one operator, lean MRV","silos, feeders $2M each",1.58,A
+slag to cooling water,"ten plants; disposal haul already paid, no grinding, $2M, one operator, lean MRV",1 operator and upkeep $0.15M/y each,1.58,A
+slag to cooling water,"ten plants; disposal haul already paid, no grinding, $2M, one operator, lean MRV",MRV lean,2.94,N/A
+slag to cooling water,"ten plants; disposal haul already paid, no grinding, $2M, one operator, lean MRV","overhead, insurance, closure at 10%",0.61,A
+slag to cooling water,"ten plants; disposal haul already paid, no grinding, $2M, one operator, lean MRV",TOTAL per net t at net factor 0.95,7.07,D
+tidal shore,"haul already paid, no loading; Puro fee; 100% reaction; 1 Mt/y, 4 sites",slag handling,0.0,N/A
+tidal shore,"haul already paid, no loading; Puro fee; 100% reaction; 1 Mt/y, 4 sites",MRV,3.21,N
+tidal shore,"haul already paid, no loading; Puro fee; 100% reaction; 1 Mt/y, 4 sites","overhead, insurance, closure at 10%",0.32,A
+tidal shore,"haul already paid, no loading; Puro fee; 100% reaction; 1 Mt/y, 4 sites",TOTAL per net t at net factor 0.95,3.71,D
+tidal shore,"haul already paid, loading charged; Puro fee; 100% reaction; 1 Mt/y, 4 sites",slag handling,0.55,N/A
+tidal shore,"haul already paid, loading charged; Puro fee; 100% reaction; 1 Mt/y, 4 sites",MRV,3.21,N
+tidal shore,"haul already paid, loading charged; Puro fee; 100% reaction; 1 Mt/y, 4 sites","overhead, insurance, closure at 10%",0.38,A
+tidal shore,"haul already paid, loading charged; Puro fee; 100% reaction; 1 Mt/y, 4 sites",TOTAL per net t at net factor 0.95,4.35,D
+tidal shore,"loading and haul charged; Puro fee; 100% reaction; 1 Mt/y, 4 sites",slag handling,3.27,N/A
+tidal shore,"loading and haul charged; Puro fee; 100% reaction; 1 Mt/y, 4 sites",MRV,3.21,N
+tidal shore,"loading and haul charged; Puro fee; 100% reaction; 1 Mt/y, 4 sites","overhead, insurance, closure at 10%",0.65,A
+tidal shore,"loading and haul charged; Puro fee; 100% reaction; 1 Mt/y, 4 sites",TOTAL per net t at net factor 0.95,7.5,D
+tidal shore,"haul already paid, no loading; Isometric fee; 100% reaction; 1 Mt/y, 4 sites",slag handling,0.0,N/A
+tidal shore,"haul already paid, no loading; Isometric fee; 100% reaction; 1 Mt/y, 4 sites",MRV,5.19,N
+tidal shore,"haul already paid, no loading; Isometric fee; 100% reaction; 1 Mt/y, 4 sites","overhead, insurance, closure at 10%",0.52,A
+tidal shore,"haul already paid, no loading; Isometric fee; 100% reaction; 1 Mt/y, 4 sites",TOTAL per net t at net factor 0.95,6.01,D
+tidal shore,"haul already paid, loading charged; Isometric fee; 100% reaction; 1 Mt/y, 4 sites",slag handling,0.55,N/A
+tidal shore,"haul already paid, loading charged; Isometric fee; 100% reaction; 1 Mt/y, 4 sites",MRV,5.19,N
+tidal shore,"haul already paid, loading charged; Isometric fee; 100% reaction; 1 Mt/y, 4 sites","overhead, insurance, closure at 10%",0.57,A
+tidal shore,"haul already paid, loading charged; Isometric fee; 100% reaction; 1 Mt/y, 4 sites",TOTAL per net t at net factor 0.95,6.65,D
+tidal shore,"loading and haul charged; Isometric fee; 100% reaction; 1 Mt/y, 4 sites",slag handling,3.27,N/A
+tidal shore,"loading and haul charged; Isometric fee; 100% reaction; 1 Mt/y, 4 sites",MRV,5.19,N
+tidal shore,"loading and haul charged; Isometric fee; 100% reaction; 1 Mt/y, 4 sites","overhead, insurance, closure at 10%",0.85,A
+tidal shore,"loading and haul charged; Isometric fee; 100% reaction; 1 Mt/y, 4 sites",TOTAL per net t at net factor 0.95,9.8,D
+"tidal shore, evidence",documented: 3.6% in ten years; Puro; undiscounted (basis for comparing notes),load and haul,110.39,N/A
+"tidal shore, evidence",documented: 3.6% in ten years; Puro; undiscounted (basis for comparing notes),MRV,3.21,N
+"tidal shore, evidence",documented: 3.6% in ten years; Puro; undiscounted (basis for comparing notes),"overhead, insurance, closure at 10%",11.36,A
+"tidal shore, evidence",documented: 3.6% in ten years; Puro; undiscounted (basis for comparing notes),TOTAL per net t at net factor 0.95,131.53,D
+"tidal shore, evidence",documented: 3.6% in ten years; Puro; discounted,"load and haul, divided by discount factor 0.801",137.82,N/A
+"tidal shore, evidence",documented: 3.6% in ten years; Puro; discounted,MRV,3.21,N
+"tidal shore, evidence",documented: 3.6% in ten years; Puro; discounted,"overhead, insurance, closure at 10%",14.1,A
+"tidal shore, evidence",documented: 3.6% in ten years; Puro; discounted,TOTAL per net t at net factor 0.95,163.29,D
+"tidal shore, evidence",documented: 3.6% in ten years; Isometric; undiscounted (basis for comparing notes),load and haul,110.39,N/A
+"tidal shore, evidence",documented: 3.6% in ten years; Isometric; undiscounted (basis for comparing notes),MRV,5.19,N
+"tidal shore, evidence",documented: 3.6% in ten years; Isometric; undiscounted (basis for comparing notes),"overhead, insurance, closure at 10%",11.56,A
+"tidal shore, evidence",documented: 3.6% in ten years; Isometric; undiscounted (basis for comparing notes),TOTAL per net t at net factor 0.95,133.83,D
+"tidal shore, evidence",documented: 3.6% in ten years; Isometric; discounted,"load and haul, divided by discount factor 0.801",137.82,N/A
+"tidal shore, evidence",documented: 3.6% in ten years; Isometric; discounted,MRV,5.19,N
+"tidal shore, evidence",documented: 3.6% in ten years; Isometric; discounted,"overhead, insurance, closure at 10%",14.3,A
+"tidal shore, evidence",documented: 3.6% in ten years; Isometric; discounted,TOTAL per net t at net factor 0.95,165.59,D
+"tidal shore, evidence",central: 15.0% in ten years; Puro; undiscounted (basis for comparing notes),load and haul,26.49,N/A
+"tidal shore, evidence",central: 15.0% in ten years; Puro; undiscounted (basis for comparing notes),MRV,3.21,N
+"tidal shore, evidence",central: 15.0% in ten years; Puro; undiscounted (basis for comparing notes),"overhead, insurance, closure at 10%",2.97,A
+"tidal shore, evidence",central: 15.0% in ten years; Puro; undiscounted (basis for comparing notes),TOTAL per net t at net factor 0.95,34.39,D
+"tidal shore, evidence",central: 15.0% in ten years; Puro; discounted,"load and haul, divided by discount factor 0.801",33.08,N/A
+"tidal shore, evidence",central: 15.0% in ten years; Puro; discounted,MRV,3.21,N
+"tidal shore, evidence",central: 15.0% in ten years; Puro; discounted,"overhead, insurance, closure at 10%",3.63,A
+"tidal shore, evidence",central: 15.0% in ten years; Puro; discounted,TOTAL per net t at net factor 0.95,42.01,D
+"tidal shore, evidence",central: 15.0% in ten years; Isometric; undiscounted (basis for comparing notes),load and haul,26.49,N/A
+"tidal shore, evidence",central: 15.0% in ten years; Isometric; undiscounted (basis for comparing notes),MRV,5.19,N
+"tidal shore, evidence",central: 15.0% in ten years; Isometric; undiscounted (basis for comparing notes),"overhead, insurance, closure at 10%",3.17,A
+"tidal shore, evidence",central: 15.0% in ten years; Isometric; undiscounted (basis for comparing notes),TOTAL per net t at net factor 0.95,36.69,D
+"tidal shore, evidence",central: 15.0% in ten years; Isometric; discounted,"load and haul, divided by discount factor 0.801",33.08,N/A
+"tidal shore, evidence",central: 15.0% in ten years; Isometric; discounted,MRV,5.19,N
+"tidal shore, evidence",central: 15.0% in ten years; Isometric; discounted,"overhead, insurance, closure at 10%",3.83,A
+"tidal shore, evidence",central: 15.0% in ten years; Isometric; discounted,TOTAL per net t at net factor 0.95,44.31,D
+"tidal shore, evidence",favorable: 50.0% in ten years; Puro; undiscounted (basis for comparing notes),load and haul,6.95,N/A
+"tidal shore, evidence",favorable: 50.0% in ten years; Puro; undiscounted (basis for comparing notes),MRV,3.21,N
+"tidal shore, evidence",favorable: 50.0% in ten years; Puro; undiscounted (basis for comparing notes),"overhead, insurance, closure at 10%",1.02,A
+"tidal shore, evidence",favorable: 50.0% in ten years; Puro; undiscounted (basis for comparing notes),TOTAL per net t at net factor 0.95,11.77,D
+"tidal shore, evidence",favorable: 50.0% in ten years; Puro; discounted,"load and haul, divided by discount factor 0.814",8.54,N/A
+"tidal shore, evidence",favorable: 50.0% in ten years; Puro; discounted,MRV,3.21,N
+"tidal shore, evidence",favorable: 50.0% in ten years; Puro; discounted,"overhead, insurance, closure at 10%",1.18,A
+"tidal shore, evidence",favorable: 50.0% in ten years; Puro; discounted,TOTAL per net t at net factor 0.95,13.61,D
+"tidal shore, evidence",favorable: 50.0% in ten years; Isometric; undiscounted (basis for comparing notes),load and haul,6.95,N/A
+"tidal shore, evidence",favorable: 50.0% in ten years; Isometric; undiscounted (basis for comparing notes),MRV,5.19,N
+"tidal shore, evidence",favorable: 50.0% in ten years; Isometric; undiscounted (basis for comparing notes),"overhead, insurance, closure at 10%",1.21,A
+"tidal shore, evidence",favorable: 50.0% in ten years; Isometric; undiscounted (basis for comparing notes),TOTAL per net t at net factor 0.95,14.06,D
+"tidal shore, evidence",favorable: 50.0% in ten years; Isometric; discounted,"load and haul, divided by discount factor 0.814",8.54,N/A
+"tidal shore, evidence",favorable: 50.0% in ten years; Isometric; discounted,MRV,5.19,N
+"tidal shore, evidence",favorable: 50.0% in ten years; Isometric; discounted,"overhead, insurance, closure at 10%",1.37,A
+"tidal shore, evidence",favorable: 50.0% in ten years; Isometric; discounted,TOTAL per net t at net factor 0.95,15.9,D
+"slag to cooling water, evidence",central; Puro; undiscounted (basis for comparing notes),load and haul $1.31/t slag,6.11,N
+"slag to cooling water, evidence",central; Puro; undiscounted (basis for comparing notes),"grinding to about 40 um, $5.6/t slag",26.14,N/A
+"slag to cooling water, evidence",central; Puro; undiscounted (basis for comparing notes),silos and feeders,9.59,A
+"slag to cooling water, evidence",central; Puro; undiscounted (basis for comparing notes),operators and upkeep,12.79,A
+"slag to cooling water, evidence",central; Puro; undiscounted (basis for comparing notes),MRV,10.33,N
+"slag to cooling water, evidence",central; Puro; undiscounted (basis for comparing notes),"overhead, insurance, closure at 15%",9.74,A
+"slag to cooling water, evidence",central; Puro; undiscounted (basis for comparing notes),TOTAL per net t at net factor 0.8659909715497124,86.27,D
+"slag to cooling water, evidence",central; Puro; discounted,load and haul $1.31/t slag,7.05,N
+"slag to cooling water, evidence",central; Puro; discounted,"grinding to about 40 um, $5.6/t slag",30.15,N/A
+"slag to cooling water, evidence",central; Puro; discounted,silos and feeders,11.07,A
+"slag to cooling water, evidence",central; Puro; discounted,operators and upkeep,14.75,A
+"slag to cooling water, evidence",central; Puro; discounted,MRV,10.33,N
+"slag to cooling water, evidence",central; Puro; discounted,"overhead, insurance, closure at 15%",11.0,A
+"slag to cooling water, evidence",central; Puro; discounted,TOTAL per net t at net factor 0.8659909715497124,97.42,D
+"slag to cooling water, evidence",central; Isometric; undiscounted (basis for comparing notes),load and haul $1.31/t slag,6.11,N
+"slag to cooling water, evidence",central; Isometric; undiscounted (basis for comparing notes),"grinding to about 40 um, $5.6/t slag",26.14,N/A
+"slag to cooling water, evidence",central; Isometric; undiscounted (basis for comparing notes),silos and feeders,9.59,A
+"slag to cooling water, evidence",central; Isometric; undiscounted (basis for comparing notes),operators and upkeep,12.79,A
+"slag to cooling water, evidence",central; Isometric; undiscounted (basis for comparing notes),MRV,11.92,N
+"slag to cooling water, evidence",central; Isometric; undiscounted (basis for comparing notes),"overhead, insurance, closure at 15%",9.98,A
+"slag to cooling water, evidence",central; Isometric; undiscounted (basis for comparing notes),TOTAL per net t at net factor 0.8659909715497124,88.38,D
+"slag to cooling water, evidence",central; Isometric; discounted,load and haul $1.31/t slag,7.05,N
+"slag to cooling water, evidence",central; Isometric; discounted,"grinding to about 40 um, $5.6/t slag",30.15,N/A
+"slag to cooling water, evidence",central; Isometric; discounted,silos and feeders,11.07,A
+"slag to cooling water, evidence",central; Isometric; discounted,operators and upkeep,14.75,A
+"slag to cooling water, evidence",central; Isometric; discounted,MRV,11.92,N
+"slag to cooling water, evidence",central; Isometric; discounted,"overhead, insurance, closure at 15%",11.24,A
+"slag to cooling water, evidence",central; Isometric; discounted,TOTAL per net t at net factor 0.8659909715497124,99.53,D
+"slag to cooling water, evidence",favorable; Puro; undiscounted (basis for comparing notes),load and haul $1.31/t slag,3.48,N
+"slag to cooling water, evidence",favorable; Puro; undiscounted (basis for comparing notes),"grinding to about 40 um, $5.6/t slag",14.86,N/A
+"slag to cooling water, evidence",favorable; Puro; undiscounted (basis for comparing notes),silos and feeders,1.68,A
+"slag to cooling water, evidence",favorable; Puro; undiscounted (basis for comparing notes),operators and upkeep,1.68,A
+"slag to cooling water, evidence",favorable; Puro; undiscounted (basis for comparing notes),MRV,4.17,N
+"slag to cooling water, evidence",favorable; Puro; undiscounted (basis for comparing notes),"overhead, insurance, closure at 10%",2.59,A
+"slag to cooling water, evidence",favorable; Puro; undiscounted (basis for comparing notes),TOTAL per net t at net factor 0.902219865068899,31.54,D
+"slag to cooling water, evidence",favorable; Puro; discounted,load and haul $1.31/t slag,4.01,N
+"slag to cooling water, evidence",favorable; Puro; discounted,"grinding to about 40 um, $5.6/t slag",17.15,N/A
+"slag to cooling water, evidence",favorable; Puro; discounted,silos and feeders,1.94,A
+"slag to cooling water, evidence",favorable; Puro; discounted,operators and upkeep,1.94,A
+"slag to cooling water, evidence",favorable; Puro; discounted,MRV,4.17,N
+"slag to cooling water, evidence",favorable; Puro; discounted,"overhead, insurance, closure at 10%",2.92,A
+"slag to cooling water, evidence",favorable; Puro; discounted,TOTAL per net t at net factor 0.902219865068899,35.6,D
+"slag to cooling water, evidence",favorable; Isometric; undiscounted (basis for comparing notes),load and haul $1.31/t slag,3.48,N
+"slag to cooling water, evidence",favorable; Isometric; undiscounted (basis for comparing notes),"grinding to about 40 um, $5.6/t slag",14.86,N/A
+"slag to cooling water, evidence",favorable; Isometric; undiscounted (basis for comparing notes),silos and feeders,1.68,A
+"slag to cooling water, evidence",favorable; Isometric; undiscounted (basis for comparing notes),operators and upkeep,1.68,A
+"slag to cooling water, evidence",favorable; Isometric; undiscounted (basis for comparing notes),MRV,6.07,N
+"slag to cooling water, evidence",favorable; Isometric; undiscounted (basis for comparing notes),"overhead, insurance, closure at 10%",2.78,A
+"slag to cooling water, evidence",favorable; Isometric; undiscounted (basis for comparing notes),TOTAL per net t at net factor 0.902219865068899,33.86,D
+"slag to cooling water, evidence",favorable; Isometric; discounted,load and haul $1.31/t slag,4.01,N
+"slag to cooling water, evidence",favorable; Isometric; discounted,"grinding to about 40 um, $5.6/t slag",17.15,N/A
+"slag to cooling water, evidence",favorable; Isometric; discounted,silos and feeders,1.94,A
+"slag to cooling water, evidence",favorable; Isometric; discounted,operators and upkeep,1.94,A
+"slag to cooling water, evidence",favorable; Isometric; discounted,MRV,6.07,N
+"slag to cooling water, evidence",favorable; Isometric; discounted,"overhead, insurance, closure at 10%",3.11,A
+"slag to cooling water, evidence",favorable; Isometric; discounted,TOTAL per net t at net factor 0.902219865068899,37.92,D
+Lake Van tunnel,"20 m3/s, 1.0 Mt/y, no value put on the river","10 km tunnel, $311M",23.08,S/A
+Lake Van tunnel,"20 m3/s, 1.0 Mt/y, no value put on the river",O&M 1% of capital,3.08,A
+Lake Van tunnel,"20 m3/s, 1.0 Mt/y, no value put on the river",MRV,2.52,N/A
+Lake Van tunnel,"20 m3/s, 1.0 Mt/y, no value put on the river","overhead, insurance, closure at 15%",4.3,A
+Lake Van tunnel,"20 m3/s, 1.0 Mt/y, no value put on the river",TOTAL per net t at net factor 0.95,34.71,D
+Lake Van tunnel,"100 m3/s, 5.0 Mt/y, no value put on the river","10 km tunnel, $311M",4.62,S/A
+Lake Van tunnel,"100 m3/s, 5.0 Mt/y, no value put on the river",O&M 1% of capital,0.62,A
+Lake Van tunnel,"100 m3/s, 5.0 Mt/y, no value put on the river",MRV,1.63,N/A
+Lake Van tunnel,"100 m3/s, 5.0 Mt/y, no value put on the river","overhead, insurance, closure at 15%",1.03,A
+Lake Van tunnel,"100 m3/s, 5.0 Mt/y, no value put on the river",TOTAL per net t at net factor 0.95,8.3,D
+Lake Van tunnel,"133 m3/s, 6.7 Mt/y, no value put on the river","10 km tunnel, $311M",3.47,S/A
+Lake Van tunnel,"133 m3/s, 6.7 Mt/y, no value put on the river",O&M 1% of capital,0.46,A
+Lake Van tunnel,"133 m3/s, 6.7 Mt/y, no value put on the river",MRV,1.57,N/A
+Lake Van tunnel,"133 m3/s, 6.7 Mt/y, no value put on the river","overhead, insurance, closure at 15%",0.83,A
+Lake Van tunnel,"133 m3/s, 6.7 Mt/y, no value put on the river",TOTAL per net t at net factor 0.95,6.67,D
+Lake Van tunnel,"300 m3/s, 15.1 Mt/y, no value put on the river","10 km tunnel, $311M",1.54,S/A
+Lake Van tunnel,"300 m3/s, 15.1 Mt/y, no value put on the river",O&M 1% of capital,0.21,A
+Lake Van tunnel,"300 m3/s, 15.1 Mt/y, no value put on the river",MRV,1.48,N/A
+Lake Van tunnel,"300 m3/s, 15.1 Mt/y, no value put on the river","overhead, insurance, closure at 15%",0.48,A
+Lake Van tunnel,"300 m3/s, 15.1 Mt/y, no value put on the river",TOTAL per net t at net factor 0.95,3.9,D

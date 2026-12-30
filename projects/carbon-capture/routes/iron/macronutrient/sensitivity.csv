@@ -1,0 +1,13 @@
+factor,usd_per_t_at_best,usd_per_t_central,usd_per_t_at_worst,gain_central_over_best
+Share of added P for which nitrogen fixers supply the nitrogen,50,100,154,1.99
+Air CO2 uptake per unit of carbon the added P could fix once,65,100,118,1.53
+"P price, $/t P",67,100,100,1.49
+"C:P of exported matter, mol/mol",70,100,130,1.43
+"P dose, kg/km2",84,100,119,1.18
+"N2O, share of CO2 uptake",87,100,108,1.14
+"Ship and spreading, $/km2",92,100,115,1.08
+"Ocean freight, $/t TSP",96,100,106,1.04
+"Registry fee, $/t",97,100,105,1.03
+Overhead on ship and MRV,98,100,102,1.02
+"MRV, $/km2",98,100,114,1.02
+"Iron co-addition, $/t CO2 taken up",99,100,103,1.01

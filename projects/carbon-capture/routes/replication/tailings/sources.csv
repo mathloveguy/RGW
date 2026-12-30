@@ -1,0 +1,23 @@
+key,url,what_was_read,date_opened,status
+power2020,https://www.remineralize.org/wp-content/uploads/2022/01/Power-et-al-2020.pdf,"page-reader saved PDF; text extracted; Mount Keith rate, area, tonnage, brucite, Baptiste aeration and direct capture",2026-12-31,opened
+iea2022,https://publications.ieaghg.org/technicalreports/2022-10%20Mineral%20Carbonation%20using%20Mine%20Tailings%20%E2%80%93%20A%20Strategic%20Overview%20of%20Potential%20and%20Opportunities.pdf,page-reader saved PDF; searched text; 419 Mt residues; 11 Mt and 1-2.5 % brucite at Mount Keith,2026-12-31,opened
+cim2024,https://magazine.cim.org/en/news/2024/tailings-trial-en/,page-reader summary; 50 t/ha/y company estimate,2026-12-31,opened
+trellis,https://trellis.net/article/mining-waste-carbon-removal/,page-reader summary; +60 tons/acre/y company estimate,2026-12-31,opened
+isometric,https://isometric.com/pricing,page-reader summary; fee table empty; one calculator value 8 USD at 50-75 kt,2026-12-31,opened
+mriwa,https://www.mriwa.wa.gov.au/wp-content/uploads/2025/06/Oskierski-Tech-MRIWA.pdf,after the freeze; text extracted; quotation of Wilson 2014 deposition model; check: slide also gives about 55 % of brucite as today's share; third-party slides,2026-12-31,opened
+fpx2021,https://fpxnickel.com/blog/2021/06/09/fpx-nickel-reports-expanded-field-tests-demonstrating-the-baptiste-deposit-has-unique-potential-to-become-the-nickel-industrys-first-large-scale-carbon-neutral-operation/,"after the freeze; page-reader summary; 5.8 vs 2.5 g/kg in 83 days, 12 cm cells; check: page reader again; 1-2 % brucite, about 45 % reacted, 3.7 kg/m2/y for churned cells; company release",2026-12-31,opened
+shiimi,https://papers.acg.uwa.edu.au/d/2655_49_Shiimi/49_Shiimi.pdf,text searched; no treatment result used,2026-12-31,opened
+wilson2014,https://researchcommons.waikato.ac.nz/bitstreams/ef2dde1a-1b85-46da-b05f-16a1922e97db/download,"403 on the full text (first session) and on a university abstract page (check); known only through power2014, power2020, mriwa and a search summary",2026-12-31,could_not_open
+harrison2013,https://boris-portal.unibe.ch/items/f5044883-f7cf-4647-83da-09e77e2875fb,503; only search summaries seen,2026-12-31,could_not_open
+stubbs2022,https://www.remineralize.org/wp-content/uploads/2022/01/Direct-Measurement-of-CO2-Drawdown-In-Min-Wastes.pdf,"independent check: PDF downloaded, text searched; tilled brucite-sand and kimberlite boxes, 2 weeks, laboratory; recommends thinner, more frequent flows",2026-12-31,opened
+rmi2026,https://rmi.org/app/uploads/dlm_uploads/2026/08/rmi-august-2026-mining-and-carbon-dioxide-removal-2.pdf,over the page-reader size limit,2026-12-31,could_not_open
+power2014,https://www.mdpi.com/2075-163X/4/2/399,"check: page-reader summary; 2,400 g/m2/y, 16.6 km2, 50 cm/y, nine risers, 166 kt/y if all brucite reacts; more even spreading proposed, not tested",2026-12-31,opened
+scola2007,https://papers.acg.uwa.edu.au/d/702_28_Scola/28_Scola.pdf,"check: PDF text; Tables 11-12; cell deposition 25.2 against 11.5-11.9 million USD/y at 225,000 t/d",2026-12-31,opened
+jansen2024,https://papers.acg.uwa.edu.au/d/2455_25_Jansen/25_Jansen.pdf,check: PDF text; thin lifts have control risks and a steep learning curve; no cost given,2026-12-31,opened
+mccutcheon2017,https://eprints.whiterose.ac.uk/137279/1/minerals-07-00191-v2.pdf,"check: PDF text; abstract, section 4.5, conclusions; 11-week field plots at Woodsreef",2026-12-31,opened
+power2016,https://doi.org/10.1021/acs.est.5b04779,check: PubMed abstract only; up to 240 % faster in slurry with 10 % CO2,2026-12-31,opened (abstract)
+novozymes2015,https://www.osti.gov/servlets/purl/1222645,check: PDF text searched for dose; 2.5 g/L in a solvent; no price per kg found,2026-12-31,opened
+isometric_osem,https://registry.isometric.com/protocol/open-system-ex-situ-mineralization/1.1,"check: page text; counterfactual, control plots, new tailings, sampling, models",2026-12-31,opened
+ancillary,../ancillary/README.md,"check: sibling note; fees 3 and 6 USD at 1 Mt and 100,000 t; 62-150 USD per sample",2026-12-31,opened (sibling note)
+deposition,../../minerals/deposition/README.md,"check: sibling note; practice cost 0.024 and 0.09 USD/t, water, area capital 7.7 USD/m2, study gains",2026-12-31,opened (sibling note)
+evidence_tailings,../../evidence/tailings/README.md,check: sibling note; swamp-dozer rate 185-230 USD/ha/pass; Mount Keith claims,2026-12-31,opened (sibling note)

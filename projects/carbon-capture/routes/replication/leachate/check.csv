@@ -1,0 +1,95 @@
+quantity,case,value,unit,tag
+line_power,worst,309.6,USD/gross t,D
+line_pumps,worst,140.3,USD/gross t,D
+line_spreading,worst,277.9,USD/gross t,D
+line_drain,worst,337.5,USD/gross t,D
+line_site_staff,worst,333.3,USD/gross t,D
+line_labor,worst,40,USD/gross t,D
+line_crust,worst,60,USD/gross t,D
+line_overhead,worst,299.7,USD/gross t,D
+line_mrv_and_fee,worst,17,USD/gross t,D
+m3,worst,2.272e+04,m3/gross t,D
+kwh,worst,3096,kWh/gross t,D
+gross,worst,1815,USD/gross t,D
+nf,worst,-0.8379,net t per gross t,D
+net,worst,none,USD/net t,D
+line_power,central,38.33,USD/gross t,D
+line_pumps,central,11.97,USD/gross t,D
+line_spreading,central,28.52,USD/gross t,D
+line_drain,central,31,USD/gross t,D
+line_site_staff,central,20,USD/gross t,D
+line_labor,central,5.36,USD/gross t,D
+line_crust,central,8,USD/gross t,D
+line_overhead,central,21.48,USD/gross t,D
+line_mrv_and_fee,central,14.4,USD/gross t,D
+m3,central,9468,m3/gross t,D
+kwh,central,479.1,kWh/gross t,D
+gross,central,179.1,USD/gross t,D
+nf,central,0.7723,net t per gross t,D
+net,central,231.8,USD/net t,D
+line_power,favorable,0.9288,USD/gross t,D
+line_pumps,favorable,0.4781,USD/gross t,D
+line_spreading,favorable,1.816,USD/gross t,D
+line_drain,favorable,1.211,USD/gross t,D
+line_site_staff,favorable,0.8772,USD/gross t,D
+line_labor,favorable,1.411,USD/gross t,D
+line_crust,favorable,1.053,USD/gross t,D
+line_overhead,favorable,0.7774,USD/gross t,D
+line_mrv_and_fee,favorable,8.461,USD/gross t,D
+m3,favorable,1515,m3/gross t,D
+kwh,favorable,30.96,kWh/gross t,D
+gross,favorable,17.01,USD/gross t,D
+nf,favorable,0.9858,net t per gross t,D
+net,favorable,17.26,USD/net t,D
+net,"central, uptake 8",176.6,USD/net t,D
+net,"central, uptake 8 and drop 4 (study)",135.6,USD/net t,D
+net,"central, uptake 3.2 (Dene)",318.9,USD/net t,D
+net,"central, drop 1.4",337.7,USD/net t,D
+net,"central, drop 15",142.9,USD/net t,D
+net,"favorable, programme 0.4 Mt/y",12.75,USD/net t,D
+net,"favorable, programme 1 Mt/y",10.82,USD/net t,D
+net,"favorable, uptake 34 (study), 0.1 Mt/y",14.11,USD/net t,D
+net,"favorable, uptake 34, 0.4 Mt/y",9.607,USD/net t,D
+net,"favorable, spreading at read gravity-channel price 0.74",20.23,USD/net t,D
+net,"favorable, column fails to 10 mmol/L (drop 5)",20.46,USD/net t,D
+net,"favorable, unlimited alkalinity, 0.1 Mt/y",15.66,USD/net t,D
+net,"favorable, unlimited alkalinity, 1 Mt/y",9.236,USD/net t,D
+net,"favorable, unlimited alkalinity, uptake 34, 0.4 Mt/y",8.027,USD/net t,D
+mrv_and_fee,100000 t/y,8.461,USD/gross t,D
+mrv_and_fee,400000 t/y,4.021,USD/gross t,D
+mrv_and_fee,1000000 t/y,2.116,USD/gross t,D
+water_at_drop,0.6 mmol/L,3.787e+04,m3/t,D
+energy_13m_70pct,0.6 mmol/L,1917,kWh/t,D
+water_at_drop,1.4 mmol/L,1.623e+04,m3/t,D
+energy_13m_70pct,1.4 mmol/L,821.4,kWh/t,D
+water_at_drop,2.4 mmol/L,9468,m3/t,D
+energy_13m_70pct,2.4 mmol/L,479.1,kWh/t,D
+water_at_drop,3.3 mmol/L,6885,m3/t,D
+energy_13m_70pct,3.3 mmol/L,348.5,kWh/t,D
+water_at_drop,3.7 mmol/L,6141,m3/t,D
+energy_13m_70pct,3.7 mmol/L,310.8,kWh/t,D
+water_at_drop,4 mmol/L,5681,m3/t,D
+energy_13m_70pct,4 mmol/L,287.5,kWh/t,D
+water_at_drop,15 mmol/L,1515,m3/t,D
+energy_13m_70pct,15 mmol/L,76.66,kWh/t,D
+water_at_drop,20 mmol/L,1136,m3/t,D
+energy_13m_70pct,20 mmol/L,57.5,kWh/t,D
+water_at_drop,21 mmol/L,1082,m3/t,D
+energy_13m_70pct,21 mmol/L,54.76,kWh/t,D
+uptake,"Howden 147, 80 % air",18.87,kg CO2/m2/y,D
+uptake,"Dene 31, 64 % air",3.184,kg CO2/m2/y,D
+uptake,"Hownsgill 5, 79 % air",0.6339,kg CO2/m2/y,D
+uptake,"Howden highest single 259, 80 % air",33.25,kg CO2/m2/y,D
+uptake,"Howden, Ca deposition 14.0 (Hobson), 80 % air",4.489,kg CO2/m2/y,D
+uptake,"Howden, Ca deposition 48.2 (Hobson), 80 % air",15.45,kg CO2/m2/y,D
+uptake,"Howden, Table 2 mass / Table 1 area",8.71,kg CO2/m2/y,D
+uptake,"Dene, Table 2 mass / Table 1 area",2.144,kg CO2/m2/y,D
+calcium,Howden 3CON6,4.022,mmol/L,D
+calcite_limit_from_alkalinity,Howden 3CON6,2.638,mmol/L,D
+CO2_still_to_absorb_from_hydroxide,Howden 3CON6,0.6056,mmol/L,D
+calcium,Howden 3CON7,5.984,mmol/L,D
+calcite_limit_from_alkalinity,Howden 3CON7,3.317,mmol/L,D
+CO2_still_to_absorb_from_hydroxide,Howden 3CON7,0.8467,mmol/L,D
+blind_central_pump_capital,implied,2.049e+04,USD/kW,D
+gap_gross_ratio,blind / study,15.28,x,D
+gap_net_factor_ratio,study / blind,4.272,x,D

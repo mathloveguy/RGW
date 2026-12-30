@@ -1,0 +1,29 @@
+key,url,what_was_read,date_opened,status
+corn2016,https://doi.org/10.1371/journal.pone.0154617,"full XML: yields, carbon content, H/Corg table, emission factors, kiln cost, run time",2026-12-31,opened
+corn2023,https://doi.org/10.1016/j.scitotenv.2023.166547,abstract via PubMed: methane against feedstock moisture,2026-12-31,opened
+csi10,https://www.european-biochar.org/media/doc/2/artisan-c-sink-guidelines_v1_0.pdf,"v1.0 (2022): 74 % at 100 years, 3 % margin, methane",2026-12-31,opened
+csi21a,https://www.carbon-standards.com/docs/transfer/4000137EN.pdf,"v2.1A (June 2024): 75 % over 1000 years, decay function, 20 kg margin, methane 30 kg/t, moisture limit, payments",2026-12-31,opened
+csifees,https://www.carbon-standards.com/docs/transfer/4000051EN.pdf,"2025 price list: label, verification, retirement, annual fees",2026-12-31,opened
+woolf2021,https://lehmannlab.cals.cornell.edu/files/2021/11/EST-55-14795-14805-2021-Woolf.pdf,Table 3 permanence coefficients at 100 500 1000 years; at 25 C and 14.9 C soil,2026-12-31,opened
+anker,https://globallivingwage.org/living-wage-benchmarks/rural-india/,"rural Bhadohi 2025 living wage Rs 14,509/month (US$169); fetched page summary",2026-12-31,opened
+anker_mw,https://globallivingwage.org/countries/malawi/,rural Malawi MWK 304212/month; search text only,2026-12-31,could_not_open
+nl2026,https://www.newslaundry.com/2026/09/25/as-climate-firm-sells-to-big-tech-a-gujarat-grassland-is-left-behind,"press report, fetched summary with quotes: Rs 500/day, Rs 7-10 per kg biochar, $120 pilot credits, 800 t pilot output",2026-12-31,opened
+nl2026b,https://www.newslaundry.com/2026/09/30/as-climate-firm-sells-to-big-tech-a-gujarat-grassland-is-left-behind,"same series: 500 L water per kiln, Rs 500 per tanker",2026-12-31,opened
+ecologi,https://app.ecologi.com/projects/carbon-sequestration-and-grassland-restoration-in-india,"seller page: GBP 150/t, nearly 100000 t delivered, about 15000 t/month, 9572 smallholders; 462 jobs and 47,862 t biochar (Sept 2025 assessment); 83.6 % organic C",2026-12-31,opened
+techcrunch,https://techcrunch.com/2024/02/21/varaha-india-carbon-credits-farmers/,farmers 60-65 % of credit sale value,2026-12-31,opened
+dtu,https://backend.orbit.dtu.dk/ws/files/222805159/POST_PRINT_Owsianiak.pdf,cites Pandit 2018 at USD 144/t biochar; assumes 1 person-day transport and 2 application per t,2026-12-31,opened
+wilson,https://biocharonsite.org/wp-content/uploads/2026/10/Biochar-Job-Estimating-Guidelines.pdf,"US forestry job-estimating sheet: 1 worker per kiln, 9 h day, 690 lb biochar",2026-12-31,opened
+worldbank,https://documents1.worldbank.org/curated/en/188461468048530729/pdf/Biochar-systems-for-smallholders-in-developing-countries-leveraging-current-knowledge-and-exploring-future-potential-for-climate-smart-agriculture.pdf,3.4 h per t biochar field application; 2008 Kenya farm wage,2026-12-31,opened
+spglobal,https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/071125-asias-carbon-credit-developers-mull-industrial-biochar-price-cuts-to-boost-demand,artisanal spot $100-120; search text only (page returned 403),2026-12-31,could_not_open
+cdrfyi,https://www.cdr.fyi/blog/2025-biochar-market-snapshot,404,2026-12-31,could_not_open
+lotz2026,https://www.biochar-journal.org/tbj/media/doc/Emission%20White%20Paper.pdf,"Lotz & Schmidt white paper, Table 2: kiln and open-burning CH4 and CO by feedstock and moisture; journal version doi 10.1111/gcbb.70108 not opened",2026-12-31,opened
+uganda2024,https://www.mdpi.com/2076-3417/14/21/9649,"tables read through fetch extract: CH4, CO, particulates, yields, carbon by feedstock; no N2O or labour",2026-12-31,opened
+bond2011,https://acp.copernicus.org/articles/11/1505/2011/acp-11-1505-2011.pdf,"abstract: 100-year GWP 740 +-370 black carbon, -46 organic matter",2026-12-31,opened
+amonette2026,https://sonomabiocharinitiative.org/wp-content/uploads/2026/07/Biochar_Emission_Factors_Climate_Impacts_Summary.docx,third-party grant summary of a March 2026 webinar; preliminary; one kiln black-carbon measurement,2026-12-31,opened
+sanei2024,https://syncraft.at/wp-content/uploads/2024/10/PU-Sanei-2023-Assessing-biochar-s-permanence-An-inertin_2024_International-Journal-of-Coa.pdf,sample table and origin of the 64 samples; 76 % figure from abstract,2026-12-31,opened
+purdue2026,https://doi.org/10.1016/j.biortech.2026.135686,"abstract via PubMed: three farm kilns, price per kg, wage, labour share",2026-12-31,opened
+airburners,https://airburners.com/charboss,maker's biochar output and fuel use,2026-12-31,opened
+li2024,https://doaj.org/article/988536187a8b421fb898cc699db8b6c7,"403; inert-pool model test, search text only",2026-12-31,could_not_open
+ars_charboss,https://www.ars.usda.gov/ARSUserFiles/60100500/Worksheets/Economic_Analysis_and_Profit_Potential_of_a_Mobile_Air_Curtain_Biochar_Processor.pdf,"403; machine $64,326/y and excavator $22,661/y from search text",2026-12-31,could_not_open
+fs62119,https://research.fs.usda.gov/treesearch/62119,403,2026-12-31,could_not_open
+pnnl37486,https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-37486.pdf,web page returned instead of the report; 10 % black-carbon share from search text,2026-12-31,could_not_open

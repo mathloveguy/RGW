@@ -1,0 +1,49 @@
+route,treatment,area_ha,usd_per_net_t,net_t_co2_ha_y,water_mm_y,water_m3_per_t_co2,inputs
+thin lifts,"no irrigation, moist 0.35",5000,10.9,44.0,0,0,favorable
+thin lifts,"no irrigation, moist 0.35",25000,7.7,44.0,0,0,favorable
+thin lifts,"no irrigation, moist 0.35",36000,7.6,44.0,0,0,favorable
+thin lifts,"no irrigation, moist 0.35",1000000,7.3,44.0,0,0,favorable
+tilled yard,"no irrigation, moist 0.35",5000,16.0,60.8,0,0,favorable
+tilled yard,"no irrigation, moist 0.35",25000,13.4,49.5,0,0,favorable
+tilled yard,"no irrigation, moist 0.35",36000,13.3,60.8,0,0,favorable
+tilled yard,"no irrigation, moist 0.35",1000000,13.0,49.5,0,0,favorable
+thin lifts,"no irrigation, moist 0.12 (derived)",5000,18.4,24.4,0,0,favorable
+thin lifts,"no irrigation, moist 0.12 (derived)",25000,13.9,24.4,0,0,favorable
+thin lifts,"no irrigation, moist 0.12 (derived)",36000,13.4,24.4,0,0,favorable
+thin lifts,"no irrigation, moist 0.12 (derived)",1000000,12.6,24.4,0,0,favorable
+tilled yard,"no irrigation, moist 0.12 (derived)",5000,27.9,27.4,0,0,favorable
+tilled yard,"no irrigation, moist 0.12 (derived)",25000,23.8,27.4,0,0,favorable
+tilled yard,"no irrigation, moist 0.12 (derived)",36000,23.2,27.4,0,0,favorable
+tilled yard,"no irrigation, moist 0.12 (derived)",1000000,22.6,27.4,0,0,favorable
+thin lifts,"irrigated to 0.90, water $0.50/m3",5000,68.5,264.4,2562,97.0,favorable
+thin lifts,"irrigated to 0.90, water $0.50/m3",25000,68.2,264.4,2562,97.0,favorable
+thin lifts,"irrigated to 0.90, water $0.50/m3",36000,68.1,264.4,2562,97.0,favorable
+thin lifts,"irrigated to 0.90, water $0.50/m3",1000000,68.1,264.4,2562,97.0,favorable
+tilled yard,"irrigated to 0.90, water $0.50/m3",5000,73.9,241.8,2562,106.0,favorable
+tilled yard,"irrigated to 0.90, water $0.50/m3",25000,73.5,241.8,2562,106.0,favorable
+tilled yard,"irrigated to 0.90, water $0.50/m3",36000,73.5,241.8,2562,106.0,favorable
+tilled yard,"irrigated to 0.90, water $0.50/m3",1000000,73.5,241.8,2562,106.0,favorable
+thin lifts,"irrigated to 0.90, water $1.00/m3",5000,121.7,264.4,2562,97.0,favorable
+thin lifts,"irrigated to 0.90, water $1.00/m3",25000,121.4,264.4,2562,97.0,favorable
+thin lifts,"irrigated to 0.90, water $1.00/m3",36000,121.4,264.4,2562,97.0,favorable
+thin lifts,"irrigated to 0.90, water $1.00/m3",1000000,121.4,264.4,2562,97.0,favorable
+tilled yard,"irrigated to 0.90, water $1.00/m3",5000,132.1,241.8,2562,106.0,favorable
+tilled yard,"irrigated to 0.90, water $1.00/m3",25000,131.8,241.8,2562,106.0,favorable
+tilled yard,"irrigated to 0.90, water $1.00/m3",36000,131.8,241.8,2562,106.0,favorable
+tilled yard,"irrigated to 0.90, water $1.00/m3",1000000,131.7,241.8,2562,106.0,favorable
+thin lifts,"no irrigation, moist 0.35",5000,68.0,31.5,0,0,central
+thin lifts,"no irrigation, moist 0.35",25000,63.8,31.5,0,0,central
+tilled yard,"no irrigation, moist 0.35",5000,77.9,22.3,0,0,central
+tilled yard,"no irrigation, moist 0.35",25000,71.5,22.3,0,0,central
+thin lifts,"no irrigation, moist 0.12 (derived)",5000,121.2,17.4,0,0,central
+thin lifts,"no irrigation, moist 0.12 (derived)",25000,113.3,17.4,0,0,central
+tilled yard,"no irrigation, moist 0.12 (derived)",5000,138.3,12.1,0,0,central
+tilled yard,"no irrigation, moist 0.12 (derived)",25000,126.7,10.2,0,0,central
+thin lifts,"irrigated to 0.90, water $0.50/m3",5000,203.5,114.6,2562,223.0,central
+thin lifts,"irrigated to 0.90, water $0.50/m3",25000,202.9,114.6,2562,223.0,central
+tilled yard,"irrigated to 0.90, water $0.50/m3",5000,222.9,98.0,2562,261.0,central
+tilled yard,"irrigated to 0.90, water $0.50/m3",25000,221.8,98.0,2562,261.0,central
+thin lifts,"irrigated to 0.90, water $1.00/m3",5000,332.0,114.6,2562,223.0,central
+thin lifts,"irrigated to 0.90, water $1.00/m3",25000,331.4,114.6,2562,223.0,central
+tilled yard,"irrigated to 0.90, water $1.00/m3",5000,373.2,98.0,2562,261.0,central
+tilled yard,"irrigated to 0.90, water $1.00/m3",25000,372.1,98.0,2562,261.0,central

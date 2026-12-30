@@ -1,0 +1,13 @@
+route,variant,evidence_class,basis_year,gross_cost_usd_per_t,net_factor,net_cost_usd_per_net_t,lowest_credible_usd_per_net_t,durability_class,scale_mt_per_yr_at_that_cost,items_included,items_missing,binding_constraint,source_keys,tag
+DAC,"today, disclosed DACCS price",transaction price,2026,,,516,516,A,,price of net credits,audited cost,capital and energy at tiny scale,cdrfyi,S
+DAC,future offtake Holocene,contract,2024,,,280,,A,,projected unsubsidized price; buyer pays 100 after the 180 tax credit,cost basis; delivery not yet shown,unproven,googleblog;trellis,S
+DAC,liquid solvent engineering estimate (Keith),model+pilot,2016,94-232,,,,A,1,"capture capital, gas, power, O&M","transport, storage, MRV, net factor",capital and energy,keith,S
+DACCS,Gt-scale learning forecast (Young),model,2019,,,100-1350,126,A,1000,"capture, T&S, life cycle",lower bound needs 15-19% learning and 50% less energy,capital learning,young,S
+DACCS,Gt cumulative (Sievert),model,2022,,,226-835,375,A,1000,"capture, T&S, net removed",,experience rates,sievert_full,S
+DAC,"2050 capture, PV-wind, free waste heat (Fasihi)",model,2019,37,,,,A,,capture capital and energy,"storage, transport, MRV, net factor",assumes free heat and deep learning,fasihi,A
+DAC,"developer claim below 50 (Prometheus, Global Thermostat)",developer claim,2025,<50,,,,,,capture,"storage, compression, net factor, audit",unverified,prometheus;eisenberger,S
+OIF,best case with verification (Emerson),model,,,,5.7-6.5,23-26,C,,"deployment, verification","overhead, administration, regulation, nutrient robbing, field validation",export efficiency and MRV,emerson;emerson_pre;ward,D
+Forestry,afforestation/reforestation,review,,,,5-53,,C,up to 2200,"implementation, opportunity cost","MRV, reversal risk, permanence",land and durability,socdr10,S
+Burial,biomass burial,review,,,,10-200,,B,,project costs,MRV; durability proof,biomass supply,socdr10,S
+ERW,dunite (working paper),model,2026,,,29-70,,A,,investor break-even,MRV (5-20 more in stress test); field-verified weathering rate,weathering rate and MRV,mannheim,S
+Component,compression plus geological storage,review,,,,,,A,,compression 10-30; storage few-25 onshore,capture itself,alone exceeds $5 for gas-storage routes,socdr10,S

@@ -1,0 +1,37 @@
+key,url,what_was_read,date_opened,status
+netl2022,https://www.netl.doe.gov/projects/files/DirectAirCaptureCaseStudiesSorbentSystem_070822.pdf,Exhibits 2-2 to 2-8 and ES sensitivity,2026-12-31,opened
+keith2018,https://davidkeith.earth/wp-content/uploads/2023/10/Keith-et-al.-2018-A-Process-for-Capturing-CO2-from-the-Atmosphere.pdf,"Table 2, Ca purge paragraph, drift paragraph",2026-12-31,opened
+usgs_lime,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lime.pdf,price table,2026-12-31,opened
+usgs_soda,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-soda-ash.pdf,price table,2026-12-31,opened
+usgs_zeolite,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-zeolites.pdf,price range,2026-12-31,opened
+usgs_stone,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-stone-crushed.pdf,price table,2026-12-31,opened
+mcqueen2020,https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7335196/,full text,2026-12-31,opened
+iop2021,https://iopscience.iop.org/article/10.1088/2516-1083/abf1ce/pdf,passage on solid sorbent materials,2026-12-31,opened
+liege2026,https://orbi.uliege.be/bitstream/2268/343478/1/Stability%20of%20Adsorbents%20for%20Direct%20Air%20Capture.pdf,"introduction, adsorbent tables, stability sections",2026-12-31,opened
+cof2024,https://yaghi.cchem.berkeley.edu/pdfPublications/24CO2COF.pdf,abstract and cycling figure,2026-12-31,opened
+chen2024,https://orbi.umons.ac.be/bitstream/20.500.12907/48779/1/Advanced%20Science%20-%202024%20-%20Chen%20-%20A%20Scalable%20Robust%20Microporous%20Al%e2%80%90MOF%20for%20Post%e2%80%90Combustion%20Carbon%20Capture.pdf,production cost passages,2026-12-31,opened
+voskian2019,https://dspace.mit.edu/handle/1721.1/123890,abstract,2026-12-31,opened
+liu2026,https://light.northwestern.edu/wp-content/uploads/2026/02/Liu_et_al-2026-Nature_Energy.pdf,durability and cost passages,2026-12-31,opened
+burger2024,https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11331561/,"introduction and Table 2",2026-12-31,opened
+emr_pei,https://www.expertmarketresearch.com/price-forecast/polyethyleneimine-price-trends,price summary,2026-12-31,opened
+emr_sg,https://www.expertmarketresearch.com/price-forecast/silica-gel-price-trends,price summary,2026-12-31,opened
+emr_koh,https://www.expertmarketresearch.com/price-forecast/caustic-potash-price-trends,price summary,2026-12-31,opened
+emr_k2co3,https://www.expertmarketresearch.com/price-forecast/potassium-carbonate-price-trends,price summary,2026-12-31,opened
+intratec_naoh,https://www.intratec.us/solutions/primary-commodity-prices/commodity/caustic-soda-prices,price summary,2026-12-31,opened
+intratec_ac,https://www.intratec.us/solutions/primary-commodity-prices/commodity/activated-carbon-prices,price summary,2026-12-31,opened
+gir13x,https://pdf.marketpublishers.com/globalinfo/global-13x-molecular-sieve-4-air-separation-gir.pdf,sample summary paragraph,2026-12-31,opened
+enrich_note,../../enrich/sorbent/README.md,sibling note tables,2026-12-31,opened
+deutz2021,https://doi.org/10.1038/s41560-020-00771-9,search snippets only; used through iop2021,2026-12-31,could_not_open
+desantis2017,https://pubs.acs.org/doi/10.1021/acs.energyfuels.6b02510,HTTP 403; abstract figures seen in search results only,2026-12-31,could_not_open
+young2023,https://www.osti.gov/pages/servlets/purl/2424630,main text; no sorbent price or life found; not used,2026-12-31,opened
+chanal2024,https://arxiv.org/pdf/2411.09520,"section 2.1: PEI-silica use 2.3-14 kg/t, 3-7.5 kg/t citing Deutz and Bardow; KOH 0.4-38 kg/t",2026-12-31,opened
+netl_nccc,https://www.netl.doe.gov/node/14325,"field test: 3,300 hours, 137,000 cycles, 94 % uptime",2026-12-31,opened
+netl_reco2up,https://edx.netl.doe.gov/dataset/b9d87ba4-437f-4230-b0fe-54ae7cf637bb/resource/e72aa826-bc64-489f-8f49-880e96603c85/download,"PEI monolith, ten contactors, 900:90 s cycle, target 5 %/y fade and about 3 y life",2026-12-31,opened
+sseb2024,https://netl.doe.gov/sites/default/files/netl-file/24CM/24CM_CDR_6_Miles.pdf,"campaign hours; no capacity-retention figure in the text layer",2026-12-31,opened
+netl_climeworks,https://edx.netl.doe.gov/dataset/1949b26f-ab23-48b1-ab38-1ece22fa3621/resource/90736856-c9f6-4557-88d8-61e6c462a58f/download,"sorbent replaced every three years, several thousand cycles",2026-12-31,opened
+mdpi2026,https://www.mdpi.com/2227-9717/14/19/3212,"field-test passages: over 1,300 cycles Climeworks/Svante; 500 cycles CA-1 with 2.79 % loss; caveat on the 137,000 cycles",2026-12-31,opened
+osti_degradation,https://www.osti.gov/pages/servlets/purl/3024224,"introduction: optimal replacement time 3 months today",2026-12-31,opened
+aalborg2025,https://vbn.aau.dk/ws/files/814641115/1-s2.0-S2212982025002392-main.pdf,"abstract, cyclic experiments, energy comparison",2026-12-31,opened
+bpmed2025,https://edepot.wur.nl/702989,"abstract and results: 3.65 and 6.60 GJ/t",2026-12-31,opened
+terlouw2021,https://chemrxiv.org/engage/chemrxiv/article-details/60c75939842e65990ddb49bf,HTTP 403 on the PDF; not used,2026-12-31,could_not_open
+climeworks_gen3,https://climeworks.com/news/the-reality-of-deploying-direct-air-capture-in-the-field,HTTP 403; not used,2026-12-31,could_not_open

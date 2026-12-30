@@ -1,0 +1,56 @@
+quantity,documented-worst,central,best-defensible,unit,tag,sources_note
+potential,0.27,0.3,0.32,t CO2/t rock,S,"mcbride2025 (34.48/126), li2024, beerling2024 (16.2/50)"
+f1,0.01,0.1,0.35,share of potential after 1 y,A,worst ~mcbride2025 1.5 pct at 1.6 y; central below beerling2024; best below Lithos implied 64 pct
+f10,0.06,0.45,0.7,share after 10 y,A,no trial runs 10 y
+f30,0.1,0.7,0.85,share after 30 y,A,no trial runs 30 y
+acid,0.5,0.9,0.95,carbonic-acid factor,A,holden2024 mostly strong acids; beerling2024 -5.2 pct
+soil,0.7,0.85,0.95,cation retention/secondary minerals factor,A,not measured field to sea
+river,0.85,0.92,0.97,river degassing factor,A,beerling2025 qualitative
+ocean,0.7,0.85,0.9,ocean factor,A,beerling2025 outgassing 10-25 pct plus 5; kanzaki2023 ~0.9 (U)
+rock,20.0,14.0,6.0,USD/t gate (best: by-product fines),U,usgs search snippet ~17.5 (page 403); beerling2020 US mining 6.99 (S)
+grind,10.0,5.0,3.0,USD/t incl mill capital and wear,A,"li2024 power only 0.95 at 100 um, 5.81 at 10 um (S)"
+km,400,100,50,km one way,A,beerling2020 US rail mean 473 km (S)
+tkm,0.2,0.13,0.08,USD per loaded t-km,D,ATRI 2.336 USD/mile (U) /1.609 x2 empty return /22 t = 0.132
+spread,35.0,16.0,9.0,USD/t,S,wisconsin2025 mean 31.71/short ton; beerling2020 15.18; iowa 8 (U)
+farmer,3.0,1.0,0.0,USD/t farmer/land access,A,before co-benefit revenue
+overhead,0.2,0.15,0.1,"staff, overhead, insurance on direct",A,
+mrv,150.0,60.0,15.0,"USD/net t incl verification, metals sampling",A,no disclosed cost opened
+fee,15.0,5.0,2.0,USD/net t registry,A,
+e_quarry,8,5,4,kg CO2/t rock mining and crushing,A,
+e_grind,34.24,5.6,5.6,kg CO2/t rock,S,li2024 national grid averages 10 um / 100 um
+e_tkm,0.08,0.062,0.05,kg CO2 per loaded t-km,A,diesel truck with empty return
+e_spread,4,3,2,kg CO2/t rock,A,
+cost_rock,20.00,14.00,6.00,USD/t rock,D,
+cost_grinding,10.00,5.00,3.00,USD/t rock,D,
+cost_transport,80.00,13.00,4.00,USD/t rock,D,
+cost_spreading,35.00,16.00,9.00,USD/t rock,D,
+cost_farmer_access,3.00,1.00,0.00,USD/t rock,D,
+cost_overhead,29.60,7.35,2.20,USD/t rock,D,
+cost_total_per_t_rock,177.60,56.35,24.20,USD/t rock,D,
+emissions,0.0782,0.0198,0.0141,t CO2/t rock,D,
+net_per_t_rock_1y,-0.0777,-0.0019,0.0741,t/t,D,
+cost_per_net_t_undiscounted_1y,no net removal,no net removal,343.4,USD/net t,D,
+net_per_t_rock_10y,-0.0749,0.0610,0.1624,t/t,D,
+cost_per_net_t_undiscounted_10y,no net removal,989.4,166.0,USD/net t,D,
+net_per_t_rock_30y,-0.0726,0.1058,0.2002,t/t,D,
+cost_per_net_t_undiscounted_30y,no net removal,597.5,137.9,USD/net t,D,
+cost_30y_charge_5pct,no net removal,978.3,177.5,USD/net t,D,removal discounted at the capital charge
+HEADLINE_cost_30y_charge_7.5pct,no net removal,1205.6,195.6,USD/net t,D,removal discounted at the capital charge
+cost_30y_charge_12.5pct,no net removal,1742.5,229.1,USD/net t,D,removal discounted at the capital charge
+rock_for_1Mt_per_yr,no net removal,9.4,5.0,Mt rock/yr,D,
+land_for_1Mt_per_yr_at_40t_ha,no net removal,0.236,0.125,Mha treated/yr,D,
+rock_for_1000Mt_per_yr,no net removal,9449.3,4994.9,Mt rock/yr,D,
+land_for_1000Mt_per_yr_at_40t_ha,no net removal,236.232,124.873,Mha treated/yr,D,
+cost_with_cobenefit_30y_undisc,no net removal,550.2,87.9,USD/net t,A,co-benefit 0/5/10 USD/t rock; NOT the test
+allowed_USD_per_t_rock_at_5_with_zero_mrv_fee,no net removal,0.53,1.00,USD/t rock,D,
+allowed_USD_per_t_rock_at_50_after_mrv_fee,no net removal,0.00,6.61,USD/t rock,D,
+swing_central_f1+f10+f30,no net removal,1205.6,714.9,USD/net t,D,one group at worst / central / best
+swing_central_potential,1391.4,1205.6,1108.1,USD/net t,D,one group at worst / central / best
+swing_central_acid+soil+river+ocean,13196.6,1205.6,854.8,USD/net t,D,one group at worst / central / best
+swing_central_rock,1345.2,1205.6,1019.3,USD/net t,D,one group at worst / central / best
+swing_central_km+tkm,4395.4,1205.6,941.1,USD/net t,D,one group at worst / central / best
+swing_central_spread,1647.8,1205.6,1042.6,USD/net t,D,one group at worst / central / best
+swing_central_mrv,1295.6,1205.6,1160.6,USD/net t,D,one group at worst / central / best
+swing_central_grind,1321.9,1205.6,1159.0,USD/net t,D,one group at worst / central / best
+lithos_net_per_t_rock_1y_claim,,,0.151,t/t,D,"carbonplan2026; developer claim, verified, not a measurement of export"
+beerling2024_share_of_potential_4y,,0.162,,share,D,"field cation loss, not stored carbon"

@@ -1,0 +1,39 @@
+quantity,value,unit,material,conditions,duration,source_key,tag
+theoretical CO2 capacity (direct carbonation),296-337,kg CO2/t,"Consett legacy blast furnace slag",Steinour-type formula; Table 3,n/a,pullin2019,S
+share of capacity used in heap,3.6 (range 0-12.1),%,"legacy BF slag, ~21 m capped with 0.5 m topsoil",borehole cores TC analysis,decades (works closed about 1980),pullin2019,S
+total carbon in heap slag (includes any original carbon),15.4,kg CO2-equivalent/t,same,"0.42 % TC x 44/12",decades,pullin2019,D
+borehole CO2 concentration,85 vs 403 ambient,ppm,same heap,gas sampling Sept 2017,single visit,pullin2019,S
+passive uptake in 30-year legacy slag,8.7-29.2,kg CO2/t,"Ravenscraig slag, mostly melilite",TGA; outdoor,about 30 years,khudhur2023,S
+semi-natural uptake outdoors,18-107,kg CO2/t,slag (type and sizes not given in abstract),outdoor storage simulation; duration not stated,"long-term",purdue2025,S
+drainage-based atmospheric CO2 uptake of whole deposit,281-2890,t CO2 total,"Consett >20 Mt slag",37 y of drainage chemistry,1978-2015,mayes2018,S
+share of capacity realised by deposit,<1,%,same,estimate,1978-2015,mayes2018,S
+BOF uptake slurry 10 % CO2 (NOT ambient),about 80,kg CO2/t,"BOF <150 um","100 C, 10 bar total, L/S 5",24 h,bac2016,S
+BOF uptake thin film 40 % CO2 (NOT ambient),129-195,kg CO2/t,"BOF <125 um","50 C, 7-10 bar, L/S 0.3",24 h,bac2016,S
+EAF uptake slurry pure CO2 room temperature,58.4,kg CO2/t,"EAF <63 um, 20.9 % CaO","5 bar pure CO2, L/S 5, stirred",3 h,omale2019,S
+EAF uptake aqueous 15 % CO2 (secondary citation),14.7,kg CO2/t,EAF slag,"20 C, L/S 10, pressure not stated",72 h,frontchem2020,U
+steel slag compacts ambient-pressure carbonation,about 75,kg CO2/t,steel slag compacts,CO2 concentration not in abstract,not in abstract,xian2023,S
+model: BOF/EAF near-complete mineralisation (MODEL),few days,time,"ground to ~7 um, 30 C, 100 % RH, 7.2 % CO2",model prediction only,days,myers2022,S
+portlandite content fresh BOF,6.5-17.1,wt%,BOF slag taken at converter outlet,XRD/chemistry-based assumed mineralogy (Table 2),fresh,bac2016,S
+portlandite content stored BOF,26.6-28.0,wt%,BOF slag from storage site (different samples),same,age not stated,bac2016,S
+free lime after ageing (water-reactive),<about 2,wt%,steelmaking slag,natural ageing,6 months,isij1982,S
+ageing practice before use,months to years,time,steel slag,review statement,,mayes2018,S
+leachate Ca at Ca(OH)2 equilibrium,about 20 (800),mmol/L (mg/L),theory,pH 12.5,,mayes2018,S
+drainage Ca observed,1-5 (40-200),mmol/L (mg/L),Consett heap streams,pH about 11.5,>35 y after closure,mayes2018,S
+stream Ca source to downstream,104 to 79,mg/L,Howden Burn,field; pH 11.9 to 11.0,,hobson2017,S
+groundwater in slag fill Ca,0.27-27 (11-1080),mmol/kg (mg/L),"Lake Calumet slag fill, all four sites","field; Table 2: site 2 pH 12.2 = 0.27 (Na-SO4 water); site 3 pH 11.2 = 0.82; site 4 pH 12.5 = 27; site 7 pH 12.2 = 18",old fill,roadcap2005,S
+groundwater chromium,0.31-0.83 (16-43),umol/kg (ug/L),same,field,,roadcap2005,D
+batch leach Ca air-excluded,2.5 at 24 h; 3.0 at 5 d; 3.4 at 50 d,mmol/L,fresh steelmaking slag/refractory waste,"10 g/L, sealed",50 d,hobson2017,S
+block leach after 6 months: V aerated / sealed,859 / 493,ug/L,BOF slag blocks,aerated vs air-excluded,6 months,hobson2017,S
+block leach Ca aerated / sealed,23.5 / 85.2,mg/L,same,"pH 8.0 / 11.9",6 months,hobson2017,S
+block leach Cr aerated / sealed,6.5 / 9.6,ug/L,same,,6 months,hobson2017,S
+stream V source to downstream,37 to 24,ug/L,Howden Burn,field,,hobson2017,S
+CaCO3 precipitation cascading streams,"Howden 147 (8-259); Dene 31 (7-116)",g CaCO3/m2/d,slag leachate streams,Ca load loss method (Table 1),field campaigns,mayes2018,S
+CaCO3 precipitation low-gradient wetland,"5 (1-10)",g CaCO3/m2/d,slag leachate wetland,same,,mayes2018,S
+CO2 equivalent of streams (upper bound if all C atmospheric),"Howden 65 (4-114); Dene 14 (3-51); wetland 2.2 (0.4-4.4)",g CO2/m2/d,same,x 0.44,,mayes2018,D
+fraction of carbonate C from atmosphere,54-99,%,Consett carbonates,d13C mixing model,,mayes2018,S
+reedbed removal of Ca / Cr (V not removed),98 / 90,%,steel slag leachate,constructed wetland,,gomes2019,S
+global slag production,420-610,Mt/y,iron and steel slag,cited estimate,,pullin2019,S
+world iron slag / steel slag 2025,330-390 / 190-290,Mt/y,by type,USGS estimate,2025,usgs2026,U
+EU blast furnace slag / steel slag produced,19.6 / 16.5,Mt,EUROSLAG,relayed by industry blog,2024,euroslag2024,S
+EU steel slag used,13.5 (82 %),Mt,steel slag,"9.0 road, 2.0 building, 0.8 fertiliser, 1.6 metallurgical, 0.1 other",2024,euroslag2024,S
+UK legacy slag stock,>190 (CO2 potential 57-138),Mt,iron and steel slag,inventory,legacy,riley2020,U

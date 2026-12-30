@@ -1,0 +1,21 @@
+item,blind_frozen,study,reconciled,note
+"size for <=$5, no fee",57 kt (best); 251 kt (central),61 kt (low fixed cost),57-61 kt best; 251 kt central,agree on the low-cost case
+"size for <=$5, Puro fee",176 kt; 497 kt,180 kt,176-180 kt best; about 500 kt central,agree; study gives no central-cost threshold
+"size for <=$5, Isometric fee",never (flat $8),320 kt,320 kt (study),"study read tiers I did not ($6 at 100-150 kt, $3 above 500 kt) and interpolated between them; holding $6 up to 500 kt instead gives 501 kt. Study better supported"
+"size for <=$5, Verra fee",62 kt; 268 kt,not given,same as blind,Verra suitability for this route not shown
+"USD/t at 48 kt, no registry fee",6-22,6-25,6-25,agree
+"USD/t at 48 kt, Puro",13-29,at least 11-30,11-31,agree
+USD/t at 20 kt,14-60,15-59 (no fee),15-60,agree
+Rosignano net kt/y,16-26,19-26 (ceiling 41),16-26,study uses full equilibration (0.85); central 0.75 gives less
+"Rosignano USD/t, registry fee, free tie-in",11-72,17-69,19-70 if consent allows,my low end uses the Verra levy; with Puro see next row
+"Rosignano USD/t, Puro fee at its own size tier",19-72,"17-69 (""at least"")",19-72,"Puro charges EUR 7-7.5 at 10-30 kt, about $8, not the $4.5 of the 100 kt tier; study low end looks low"
+"Rosignano USD/t, no registry fee",11-63,12-64,12-64,agree
+"Rosignano USD/t, documented-worst (all worst inputs, with a contactor because outfall pH must stay 5.5-9.5)",438-549,not costed,438-549 if consent refused,study assumes free tie-in; neither is measured; contactor cost is assumed
+"acid needed per year for the 180 kt threshold, t H2SO4",238351-272888,237000,232000-274000,agree
+"acid saved, USD per net t (excluded from headline)",182-199,132,132-198,price and realized uptake assumptions differ
+qualifying site shown,no,no,no,agree
+second acid-using site,"Aughinish alumina, about 19 kt H2SO4/y [U]",none; alumina acid use not shown,lead only: at most 15 kt net/y,search summaries only; EPA pages refused (403)
+"CHECK size for <=$5, no fee",57 kt; 251 kt,61 kt,117 kt (best); 424 kt (central),monitoring raised to the range of the checked ancillary rebuild
+"CHECK size for <=$5, Puro fee",176 kt; 497 kt,180 kt,281 kt; 701 kt,same
+"CHECK size for <=$5, Isometric fee",never,320 kt,500 kt; 2208 kt,"fee held at $6 to 500 kt, then $3; fee includes the verifier, so some overlap"
+CHECK Rosignano USD/t if consent allows,19-72 (Puro),17-69,27-87,"and the hydroxide load itself is inferred, not measured"

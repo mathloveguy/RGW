@@ -1,0 +1,28 @@
+concept,case,uptake_rate,installed_usd_per_m2_surface,surface_ratio,uptake_kg_m2_yr,capital_5pct,capital_7.5pct,capital_12.5pct,sheet_renewal,maintenance,total_7.5pct_usd_per_t
+A curtains,low,10 umol,0.093,400.0,10.3,0.45,0.68,1.13,0.31,0.09,1.08
+A curtains,low,KOH 22,0.093,400.0,19.2,0.24,0.36,0.61,0.17,0.05,0.58
+A curtains,low,100 umol,0.101,300.0,48.5,0.10,0.16,0.26,0.07,0.02,0.24
+A curtains,central,10 umol,0.688,266.7,10.4,3.29,4.94,8.23,6.51,1.32,12.76
+A curtains,central,KOH 22,0.688,266.7,19.5,1.77,2.65,4.42,3.50,0.71,6.85
+A curtains,central,100 umol,0.724,200.0,45.2,0.80,1.20,2.00,1.51,0.32,3.03
+A curtains,high,10 umol,2.643,200.0,10.2,12.94,19.41,32.35,62.25,10.35,92.01
+A curtains,high,KOH 22,2.643,200.0,18.6,7.10,10.65,17.75,34.16,5.68,50.49
+A curtains,high,100 umol,2.783,150.0,39.8,3.50,5.25,8.74,15.98,2.80,24.02
+B trellis strips,low,10 umol,0.139,22.0,7.6,0.91,1.37,2.28,0.42,0.18,1.97
+B trellis strips,low,KOH 22,0.174,14.7,14.3,0.61,0.91,1.52,0.22,0.12,1.26
+B trellis strips,low,100 umol,0.288,7.0,41.1,0.35,0.52,0.87,0.08,0.07,0.67
+B trellis strips,central,10 umol,0.889,8.1,10.1,4.39,6.59,10.98,6.73,1.76,15.07
+B trellis strips,central,KOH 22,1.043,5.4,20.7,2.53,3.79,6.31,3.29,1.01,8.09
+B trellis strips,central,100 umol,1.542,2.6,71.1,1.08,1.63,2.71,0.96,0.43,3.02
+B trellis strips,high,10 umol,4.408,9.7,9.7,22.61,33.92,56.53,65.22,18.09,117.22
+B trellis strips,high,KOH 22,5.484,6.5,19.6,13.98,20.97,34.95,32.41,11.18,64.57
+B trellis strips,high,100 umol,9.062,3.1,65.7,6.90,10.35,17.24,9.68,5.52,25.54
+C cassettes,low,10 umol,0.514,210.0,11.0,2.34,3.51,5.84,0.00,0.47,3.97
+C cassettes,low,KOH 22,0.514,210.0,21.4,1.20,1.80,3.00,0.00,0.24,2.04
+C cassettes,low,100 umol,0.528,157.5,57.1,0.46,0.69,1.16,0.00,0.09,0.79
+C cassettes,central,10 umol,2.196,420.0,10.2,10.73,16.10,26.84,0.00,4.29,20.40
+C cassettes,central,KOH 22,2.311,315.0,20.2,5.71,8.56,14.27,0.00,2.28,10.85
+C cassettes,central,100 umol,2.542,210.0,54.1,2.35,3.52,5.87,0.00,0.94,4.46
+C cassettes,high,10 umol,4.277,630.0,9.4,22.75,34.12,56.87,0.00,18.20,52.32
+C cassettes,high,KOH 22,4.731,420.0,19.0,12.42,18.63,31.06,0.00,9.94,28.57
+C cassettes,high,100 umol,5.185,315.0,48.3,5.37,8.05,13.42,0.00,4.29,12.34

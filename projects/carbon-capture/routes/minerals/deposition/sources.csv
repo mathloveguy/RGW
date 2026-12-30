@@ -1,0 +1,29 @@
+key,url,what_was_read,date_opened,status
+gazz23,https://papers.acg.uwa.edu.au/d/2315_094_Gazzetti/094_Gazzetti.pdf,"Table of rates: Mt Keith 2.4, Baptiste initially 3.5 before decreasing, Baptiste active-aeration simulation 19 kg CO2/m2/y; Dumont cells 1.4 kg/t/y",2026-12-31,opened
+vanderzee20,https://goldschmidtabstracts.info/2020/2661.pdf,only the surface (~1-2 cm) can react before being buried by fresh tailings,2026-12-31,opened
+stubbs21,https://goldschmidtabstracts.info/2021/4858.pdf,"10 wt% brucite in quartz: 2,940 g CO2/m2/y at 14% saturation, lab",2026-12-31,opened
+jones22,https://goldschmidtabstracts.info/2022/9647.pdf,"Cassiar: undisturbed 0.17, reworked 0.64 g C/m2/d over ten days",2026-12-31,opened
+harrison14,https://agu.confex.com/agu/fm14/webprogram/Paper27486.html,Conference abstract: passivation stops the reaction before completion; suggests ~20-60% saturation (10% CO2 columns),2026-12-31,opened
+harrison13_15,https://boris.unibe.ch/176923/2/Harrison_et_al__in_press__minis.pdf,Full text not read: repository returned 503 in the first session and a bot check in the second,2026-12-31,could_not_open
+wilson14,https://researchcommons.waikato.ac.nz/handle/10289/8967,Waikato offline in the first session and 403 in the second; ANU copy restricted,2026-12-31,could_not_open
+stubbs22,https://doi.org/10.1016/j.ijggc.2021.103554,Only a third-party copy was found; not opened. DOI inferred from the article number in a search result,2026-12-31,could_not_open
+epa812,https://www.epa.wa.gov.au/sites/default/files/EPA_Report/776_B812.pdf,"Bot check. Search excerpt only: embankment about 4.6 km in diameter, nine risers, 3% cones",2026-12-31,could_not_open
+bhp20f,https://www.sec.gov/Archives/edgar/data/0000811809/000119312526354647/bhp-20260630.htm,"Too large to load. Search excerpt only: suspension continues, review by February 2027",2026-12-31,could_not_open
+crawford23,https://minedocs.com/25/Crawford-FS-10012023.pdf,"Table 21-22 TMF Operation line C$19M (excludes TMF earthworks opex C$23M and water treatment C$329M); Table 21-10 TMF capital C$197M; section 18.10: 624 Mt, 2,300 ha, central thickened cone; reserves 1,715 Mt at 1.61% brucite; 1 CAD = 0.76 USD; rate-of-rise limits 5 m/y (rock impoundment) and 2.5 m/y (other facilities)",2026-12-31,opened
+baptiste23,https://minedocs.com/25/Baptiste-PFS-10182023.pdf,Table 18-4 tailings 39-59 Mt/y; Table 21-5 tailings facility capital US$565.6M,2026-12-31,opened
+scola07,https://papers.acg.uwa.edu.au/d/702_28_Scola/28_Scola.pdf,"Tables 1, 4, 5, 10-12: disposal costs per tonne for conventional, thickened, paste, filtered; cell deposition at high operating cost; water $0.60-1.40/m3; second check viewed the page image: Table 11 base case 19.3 is one merged cell spanning TMF and Earthmoving equipment",2026-12-31,opened
+jansen24,https://papers.acg.uwa.edu.au/d/2455_25_Jansen/25_Jansen.pdf,Table 2: filtered tailings handling and placement opex $2.10-2.56/t,2026-12-31,opened
+wsp26,https://www.wsp.com/-/media/insights/latam/documents/paper-paste-2026_gerardo-gonzales_wsp.pdf,Small filtered plants: $6.92-7.26/t including haulage,2026-12-31,opened
+gonzalez20,https://papers.acg.uwa.edu.au/d/2052_30_Gonzalez/30_Gonzalez.pdf,"Table 1, hypothetical designs: depth of the flowing sheet 7-8 cm (not deposit thickness), 4-5 sectors, 1.6-2.0 days on, 5.1-5.5 days off, maximum rate of rise 6.1-10 m/y",2026-12-31,opened
+simms10,https://papers.acg.uwa.edu.au/d/1063_25_Simms/25_Simms.pdf,Modeled fresh layers 0.2 and 0.5 m; Bulyanhulu field layer averaged 50 cm,2026-12-31,opened
+mizani15,https://papers.acg.uwa.edu.au/d/1504_04_Mizani/04_Mizani.pdf,Calls 30-35 cm quite thin; 'controlling lift thickness is not trivial',2026-12-31,opened
+wells11,https://papers.acg.uwa.edu.au/d/1104_15_Wells/15_Wells.pdf,Oil sands: 20 cm lifts dried in 6 days before the next lift,2026-12-31,opened
+tinfo,https://tailings.info/disposal/deposition.htm,Cyclic discharge and drying is common; multiple spigots control layer thickness,2026-12-31,opened
+engels18,https://papers.acg.uwa.edu.au/d/1805_32_Engels/32_Engels.pdf,"Sierra Gorda, 2,300 ha facility: discharge near the centre, then distribution bars with 16 spigots",2026-12-31,opened
+lpsdp16,https://www.industry.gov.au/sites/default/files/2019-04/lpsdp-tailings-management-handbook-english.pdf,"Australian handbook, 403",2026-12-31,could_not_open
+usgs25,https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-asbestos.pdf,"World asbestos fibre 1.2 Mt/y, Russia 600,000 t, Kazakhstan 210,000 t",2026-12-31,opened
+mrvnote,../../mrv/README.md,"mrv_by_scale.csv, tailings rows",2026-12-31,opened
+harrison13abs,https://doi.org/10.1021/es3012854,"Abstract via PubMed only: brucite carbonation at Mount Keith conditions formed nesquehonite, limited by CO2 supply; no grade read",2026-12-31,opened
+wagov24,https://www.wa.gov.au/government/media-statements/Cook-Labor-Government/Statement-on-BHP-Nickel-West-20240711,Nickel West to be temporarily suspended; BHP to review by February 2027. Mount Keith not named,2026-12-31,opened
+mrvfees,../../mrv/registry_fees.csv,"Tailings at 1 Mt/y: model levy 3.01, Puro 3.86, Isometric 5.67",2026-12-31,opened
+minnote,../README.md,"Mount Keith tonnage and area, brucite 2.5% (U), harrow $46.5/ha",2026-12-31,opened

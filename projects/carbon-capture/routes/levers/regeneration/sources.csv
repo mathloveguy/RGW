@@ -1,0 +1,34 @@
+key,url,what_was_read,date_opened,status
+keith2018,https://davidkeith.earth/wp-content/uploads/2023/10/Keith-et-al.-2018-A-Process-for-Capturing-CO2-from-the-Atmosphere.pdf,"Tables 1, 2 and 3 (Table 3 read as an image)",2026-12-31,opened
+mcqueen2020,https://doi.org/10.1038/s41467-020-16510-3,Full text via PubMed Central: Tables 1-5,2026-12-31,opened
+mitraki2025,https://orbi.uliege.be/bitstream/2268/348969/1/Mitraki%20et%20al__manuscript%20lime.pdf,"Manuscript: sections 3.1 and 3.2.1, kiln energy and annualised capital",2026-12-31,opened
+netl2022,https://www.netl.doe.gov/projects/files/DirectAirCaptureCaseStudiesSorbentSystem_070822.pdf,"Exhibits 2-3, 2-4, 2-7 and text; 4.3 GJ/t assumption",2026-12-31,opened
+beuttler2019,https://www.frontiersin.org/articles/10.3389/fclim.2019.00010/full,"Climeworks authors: 400 kWh electrical and 1,600 kWh thermal, projection",2026-12-31,opened
+vallejo2024,https://edepot.wur.nl/656521,"Chem. Eng. J. 488, 150870: 8.8 GJ/t at 250 A/m2; its review of Shu 2020, Eisaman and Bui",2026-12-31,opened
+chen2024tea,https://pmc.ncbi.nlm.nih.gov/articles/PMC11331561/,"Review text quoting Sabatino 2020 (1.49 MWh/t, $773/t) and 2022 ($750 and $75/m2)",2026-12-31,opened
+jin2022,https://www.nature.com/articles/s41467-022-29791-7.pdf,Abstract and Table 2,2026-12-31,opened
+liu2026,https://light.northwestern.edu/wp-content/uploads/2026/02/Liu_et_al-2026-Nature_Energy.pdf,Abstract and air-capture section,2026-12-31,opened
+stolaroff2006,https://www.cmu.edu/ceic/assets/docs/publications/phd-dissertations/2006/joshuah-stolaroff-phd-thesis-2006.pdf,"Sections 1.4.2, 2.3.2 (temperature) and Table 2.4; quotes Stolaroff 2005 at $8/t",2026-12-31,opened
+us7947239,https://patents.google.com/patent/US7947239B2/en,"Causticizing kinetics, efficiency, Ca solubility; quotes Dotson and Krishnagopalan 1990",2026-12-31,opened
+us9206140,https://patents.google.com/patent/US9206140,"Example 3: 20 C, two hours, 0.3 mol/L",2026-12-31,opened
+lime911,https://911metallurgist.com/wp-content/uploads/2015/09/Lime-Slaking.pdf,"Recausticizing chapter: 80% typical, equilibrium curve, 90-180 min causticizers",2026-12-31,opened
+us10179972,https://patents.google.com/patent/US10179972B2/en,"Lime-mud soluble alkali limit, 0.3% as Na2O",2026-12-31,opened
+hogg2010,https://papers.acg.uwa.edu.au/d/1008_38_Hogg/38_Hogg.pdf,"Table 4: filtration $2.25/t, thickening $1.5/t operating",2026-12-31,opened
+scola2007,https://papers.acg.uwa.edu.au/d/702_28_Scola/28_Scola.pdf,"Tables 3-5: vacuum filtration $690M and $1.06/t at 225,000 t/d",2026-12-31,opened
+brand2020,https://www.mdpi.com/2076-3417/10/22/8210/html,Basic oxygen slag 0-10% free CaO (composition paragraph),2026-12-31,opened
+carbide24,https://www.mdpi.com/1996-1944/17/5/1068,"32.4 Mt/y in China, under 40% used, 82% Ca(OH)2",2026-12-31,opened
+cycle,../../cycle/README.md,"repository note, solar heat and power prices, water, enclosure, reaction heats",2026-12-31,opened
+sorbent_lever,../sorbent/README.md,"repository note, hydroxide line, zeolite capacity",2026-12-31,opened
+sorbent_enrich,../../enrich/sorbent/README.md,"repository note, humidity-swing water, resin cost",2026-12-31,opened
+contactor,../contactor/README.md,"repository note, contactor and liquid equipment",2026-12-31,opened
+sink,../../enrich/sink/README.md,"repository note, waste supply, lime uptake in still air",2026-12-31,opened
+minerals,../../minerals/README.md,"repository note, $1.64/t loading and hauling, waste capacities",2026-12-31,opened
+challenge,../../challenge/README.md,"repository note, wet lime handled without soda; 30-40% water in pressed lime",2026-12-31,opened
+shu2020,https://edepot.wur.nl/528382,"Environ. Sci. Technol. 54, 8990: abstract and results, 374 kJ/mol at 50 A/m2, 520 at 150 (university repository copy)",2026-12-31,opened
+slagsoda2026,https://pubs.rsc.org/en/content/articlehtml/2026/ee/d5ee07347b,"HTTP 403; search excerpt only [U]: slag with Na2CO3, $252/t for air",2026-12-31,could_not_open
+stolaroff2005,https://scholar.harvard.edu/files/davidkeith/files/68.stolaroff.2005.caoandmgowaststreams.e.pdf,HTTP 403; $8/t read in stolaroff2006,2026-12-31,could_not_open
+sabatino2022,https://dspace.library.uu.nl/handle/1874/422745,"Ind. Eng. Chem. Res. 61, 12668: results; $757-860/t DAC total, 3-year membrane life, carbonate-only feed, $367/t with 10x cheaper membranes",2026-12-31,opened
+vallejo2025,https://edepot.wur.nl/702989,"J. Mater. Chem. A 13, 37544: 3.65 GJ/t at 100 A/m2 and 6.60 at 1000, pure KHCO3 feed; 8.4 partly saturated at 250",2026-12-31,opened
+us4639514,https://patents.google.com/patent/US4639514,"Examples 1-2: causticizing at about 100 C only, not ambient evidence",2026-12-31,opened
+deutz2021,https://www.nature.com/articles/s41560-020-00771-9,Abstract page only; no plant energy table readable,2026-12-31,could_not_open
+bpmed2025,https://pubs.rsc.org/en/content/articlepdf/2025/ta/d5ta04909a,HTTP 403,2026-12-31,could_not_open

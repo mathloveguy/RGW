@@ -1,0 +1,82 @@
+key,value,unit,tag
+CO2_per_t_H2SO4_hydroxide,0.897,t/t,D
+CO2_per_t_HCl100_hydroxide,1.207,t/t,D
+CO2_per_t_H2SO4_if_all_CaCO3,0.449,t/t,D
+basin_flux_pH11,2.52,kgCO2/m2/yr,D
+basin_area_20kt_pH11,7.9,km2,D
+basin_flux_pH10,0.80,kgCO2/m2/yr,D
+basin_area_20kt_pH10,25.1,km2,D
+basin_flux_pH9,0.40,kgCO2/m2/yr,D
+basin_area_20kt_pH9,50.4,km2,D
+contactor_cost,149,USD/net t,A
+cost_worst_20000,344.95,USD/net t,D
+cost_with_acid_saved_worst_20000,138.60,USD/net t,D
+cost_worst_100000,196.99,USD/net t,D
+cost_with_acid_saved_worst_100000,-9.36,USD/net t,D
+cost_worst_500000,167.40,USD/net t,D
+cost_with_acid_saved_worst_500000,-38.95,USD/net t,D
+size5_worst_none,never,net t/yr,D
+size5_worst_verra,never,net t/yr,D
+size5_worst_goldstandard,never,net t/yr,D
+size5_worst_puro,never,net t/yr,D
+size5_worst_isometric,never,net t/yr,D
+acid_t_per_net_t_worst,2.58,t H2SO4,D
+cost_central_20000,59.73,USD/net t,D
+cost_with_acid_saved_central_20000,-122.20,USD/net t,D
+cost_central_100000,15.57,USD/net t,D
+cost_with_acid_saved_central_100000,-166.35,USD/net t,D
+cost_central_500000,4.99,USD/net t,D
+cost_with_acid_saved_central_500000,-176.94,USD/net t,D
+size5_central_none,251000,net t/yr,D
+size5_central_verra,268000,net t/yr,D
+size5_central_goldstandard,268000,net t/yr,D
+size5_central_puro,497000,net t/yr,D
+size5_central_isometric,never,net t/yr,D
+acid_t_per_net_t_central,1.52,t H2SO4,D
+cost_best_20000,14.48,USD/net t,D
+cost_with_acid_saved_best_20000,-184.15,USD/net t,D
+cost_best_100000,3.24,USD/net t,D
+cost_with_acid_saved_best_100000,-195.39,USD/net t,D
+cost_best_500000,0.99,USD/net t,D
+cost_with_acid_saved_best_500000,-197.63,USD/net t,D
+size5_best_none,57400,net t/yr,D
+size5_best_verra,61500,net t/yr,D
+size5_best_goldstandard,60800,net t/yr,D
+size5_best_puro,176000,net t/yr,D
+size5_best_isometric,never,net t/yr,D
+acid_t_per_net_t_best,1.32,t H2SO4,D
+central_none_20000,51.17,USD/net t,D
+central_none_100000,11.04,USD/net t,D
+central_none_500000,3.01,USD/net t,D
+central_verra_20000,51.69,USD/net t,D
+central_verra_100000,11.32,USD/net t,D
+central_verra_500000,3.25,USD/net t,D
+central_goldstandard_20000,51.48,USD/net t,D
+central_goldstandard_100000,11.29,USD/net t,D
+central_goldstandard_500000,3.26,USD/net t,D
+central_puro_20000,59.73,USD/net t,D
+central_puro_100000,15.57,USD/net t,D
+central_puro_500000,4.99,USD/net t,D
+central_isometric_20000,55.42,USD/net t,D
+central_isometric_100000,18.29,USD/net t,D
+central_isometric_500000,10.86,USD/net t,D
+central_100000_crf0.05,14.95,USD/net t,D
+central_100000_crf0.125,16.82,USD/net t,D
+aughinish_net_t_worst_h1.0,7637,net t/yr,D
+aughinish_cost_worst_h1.0,644.35,USD/net t,D
+aughinish_cost_none_worst_h1.0,662.54,USD/net t,D
+aughinish_net_t_worst_h0.5,3819,net t/yr,D
+aughinish_cost_worst_h0.5,1128.58,USD/net t,D
+aughinish_cost_none_worst_h0.5,1172.95,USD/net t,D
+aughinish_net_t_central_h1.0,12994,net t/yr,D
+aughinish_cost_central_h1.0,86.82,USD/net t,D
+aughinish_cost_none_central_h1.0,78.23,USD/net t,D
+aughinish_net_t_central_h0.5,6497,net t/yr,D
+aughinish_cost_central_h0.5,164.46,USD/net t,D
+aughinish_cost_none_central_h0.5,155.46,USD/net t,D
+aughinish_net_t_best_h1.0,14877,net t/yr,D
+aughinish_cost_best_h1.0,19.32,USD/net t,D
+aughinish_cost_none_best_h1.0,18.70,USD/net t,D
+aughinish_net_t_best_h0.5,7439,net t/yr,D
+aughinish_cost_best_h0.5,38.20,USD/net t,D
+aughinish_cost_none_best_h0.5,37.20,USD/net t,D

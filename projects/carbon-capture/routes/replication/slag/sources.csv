@@ -1,0 +1,13 @@
+key,url,what_was_read,date_opened,status
+usgs_mcs2026,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-steel-slag.pdf,"full 2-page chapter: sales 16 Mt, all-slag mean 40 USD/t, few cents to 140, world steel slag 190-290 Mt",2026-12-31,opened
+moras2024,https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2024.1396487/pdf,"sections 2-4: 50-200 um slag, 12.0 +-1.1 mmol/g, uptake about 0.8",2026-12-31,opened
+riley2024,https://link.springer.com/content/pdf/10.1007/s11356-024-33897-4.pdf,"abstract, deposits, leaching: over 49 million m3 in GB coastal deposits; seawater Cr and V under 0.006 mg/L",2026-12-31,opened
+pullin2019,https://doi.org/10.1021/acs.est.9b01265,"abstract through Europe PMC: about 3% of capacity used in a blast-furnace slag heap",2026-12-31,opened
+atri,https://truckingresearch.org/about-atri/atri-research/operational-costs-of-trucking/,"2025 truck operating cost 2.336 USD per mile",2026-12-31,opened
+lc48,https://blogs.law.columbia.edu/climatechange/files/2026/10/LC-48-5-1-Draft-revised-Ocean-Alkalinity-Enhancement-Assessment-Framework-Secretariat.pdf,"draft research framework: no financial gain directly from the experiment",2026-12-31,opened
+mrv_review,https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2025.1487138/pdf,"keyword lines only: marine MRV could be prohibitively expensive; no per-tonne figure found",2026-12-31,opened
+isometric_pricing,https://isometric.com/pricing,"single fee includes verifier; example 8 USD/t at 50-75 kt; full table blank",2026-12-31,opened
+glec_snippet,https://greencalculus.com/factors/freight-transport-emission-factors/,"search excerpt only: road 0.100, rail 0.018, barge 0.010 kg CO2e per t-km",2026-12-31,could_not_open
+bts_freight,https://www.bts.gov/content/average-freight-revenue-ton-mile,"HTTP 403, not retried",2026-12-31,could_not_open
+usgs_myb2022,https://pubs.usgs.gov/myb/vol1/2022/myb1-2022-iron-steel-slag.pdf,"HTTP 404: no steel-slag-only price",2026-12-31,could_not_open
+baptiste_pfs,https://minedocs.com/25/Baptiste-PFS-10182023.pdf,"after the freeze: Table 21-17 (load 0.22, haul 1.09 USD/t mined) and haul cycle times of about 6-10 minutes",2026-12-31,opened

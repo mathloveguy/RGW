@@ -1,0 +1,30 @@
+cls,material,price_usd_per_kg,price_kind,capacity_mol_per_kg,cycles_per_day,cycles_demonstrated,demonstration,life_used_years,inventory_kg_per_tyr,cost_usd_per_t,cost_if_5yr_life,cycles_for_5usd,price_for_5usd_at_5yr,cycles_for_2usd,price_for_2usd_at_5yr,cycles_for_1usd,price_for_1usd_at_5yr,evidence_class,source_key,tag,cost_elsewhere
+supported amine,"generic amine, NETL/NAS low price",15,literature estimate,1.2,7.3,,none; 0.5 y assumed,0.5,7.9,246.7,27.78,unreachable,2.7,unreachable,1.08,unreachable,0.54,model,netl2022,S,
+supported amine,"PEI on silica, material-price floor (50/50)",4.77,derived from trade prices,1.2,7.3,275,"lab TSA, Lewatit (not this material) 4.8 % loss; field unit ran ~12,000 cycles per contactor, fade unpublished",0.115,7.9,338.3,8.83,24032,2.7,unreachable,1.08,unreachable,0.54,AI calculation,emr_pei;emr_sg;liege2026,D,
+carbonate on carbon,K2CO3 on activated carbon (30 % salt),2.53,derived from trade prices,0.75,4,50,"moisture swing, 40 % loss by leaching",0.038,23.1,1579.6,13.71,25479,0.92,unreachable,0.37,unreachable,0.18,lab,liege2026;netl2022;intratec_ac;emr_k2co3,D,
+supported amine,"amine resin Lewatit, price borrowed from NETL low",15,assumed,1.2,7.3,180,"air-flow cycling, 31 % capacity loss",0.075,7.9,1624.7,27.78,unreachable,2.7,unreachable,1.08,unreachable,0.54,lab,liege2026;netl2022,A,
+COF,"COF-999, hypothetical $15/kg",15,assumed,1.2,5,100,"outdoor air, Berkeley, no loss",0.061,11.5,2923.3,40.56,unreachable,1.85,unreachable,0.74,unreachable,0.37,"lab, outdoor air",cof2024,A,
+"zeolite, cold dry air",13X at -20 C,2.43,market-research price,2.83,7.3,5,lab TSA; water removal excluded,0.002,3.3,4009.8,1.91,4203,6.37,11364,2.55,26686,1.27,lab,liege2026;gir13x,S,heat about 2.6 GJ/t ($9/t) plus removing up to 1.3 t water per t CO2
+amine MOF,"mmen-Mg2(dobpdc), aqueous-route MOF price low",13,TEA estimate,2.0,7.3,10,"lab TSA, stable; sister 2-ampd MOF 750 humid cycles at 4 % CO2, 6 % diamine loss",0.004,4.7,15178.0,14.45,51178,4.5,unreachable,1.8,unreachable,0.9,lab + TEA,liege2026;chen2024,D,
+"zeolite, ambient",13X at 25 C,2.43,market-research price,0.33,7.3,5,humid cycles degrade uptake,0.002,28.7,34387.3,16.37,66279,0.74,unreachable,0.3,unreachable,0.15,lab,liege2026;gir13x,S,
+aqueous KOH + Ca loop,drift upper bound KOH + Ca purge (Keith),,,,,,,,,1.15,,,,,,,,AI calculation,keith2018;emr_koh,D,"kiln gas $18/t + regeneration capital $30/t (Keith, Nth plant); or bipolar-membrane power $30-55/t at $30/MWh + membranes"
+aqueous KOH + Ca loop,"same, Ca makeup repriced at USGS $18.50/t stone",,,,,,,,,1.49,,,,,,,,AI calculation,keith2018;emr_koh;usgs_stone,D,"kiln gas $18/t + regeneration capital $30/t (Keith, Nth plant); or bipolar-membrane power $30-55/t at $30/MWh + membranes"
+aqueous KOH + Ca loop,"KOH use at literature low, 0.4 kg/t",,,,,,,,,0.57,,,,,,,,AI calculation,chanal2024;emr_koh,D,"kiln gas $18/t + regeneration capital $30/t (Keith, Nth plant); or bipolar-membrane power $30-55/t at $30/MWh + membranes"
+aqueous KOH + Ca loop,"KOH use at literature high, 38 kg/t",,,,,,,,,33.28,,,,,,,,AI calculation,chanal2024;emr_koh,D,"kiln gas $18/t + regeneration capital $30/t (Keith, Nth plant); or bipolar-membrane power $30-55/t at $30/MWh + membranes"
+MgO ambient looping,"5 % loss/cycle, mineral at $10/t (McQueen)",,,,,,,,,1.06,,,,,,,,AI calculation,mcqueen2020,D,kiln gas $21-28/t; whole process $46-159 per net t (McQueen)
+MgO ambient looping,"10 % loss/cycle, mineral at $10/t",,,,,,,,,2.13,,,,,,,,AI calculation,mcqueen2020,D,kiln gas $21-28/t; whole process $46-159 per net t (McQueen)
+MgO ambient looping,"5 % loss/cycle, ground mineral at $50/t (McQueen Table 2)",,,,,,,,,5.32,,,,,,,,AI calculation,mcqueen2020,D,kiln gas $21-28/t; whole process $46-159 per net t (McQueen)
+MgO ambient looping,"10 % loss/cycle, ground mineral at $50/t",,,,,,,,,10.64,,,,,,,,AI calculation,mcqueen2020,D,kiln gas $21-28/t; whole process $46-159 per net t (McQueen)
+CaO looping,5 % loss/cycle replaced as crushed limestone $18.50/t,,,,,,,,,2.47,,,,,,,,AI calculation,usgs_stone,A,kiln heat $14/t at the thermodynamic minimum; electric kiln $41-52/t
+CaO looping,5 % loss/cycle replaced as quicklime $260/t,,,,,,,,,19.49,,,,,,,,AI calculation,usgs_lime,A,kiln heat $14/t at the thermodynamic minimum; electric kiln $41-52/t
+supported amine,3 kg/t (Climeworks-data low end) at $4.8/kg floor,,,,,,,,,14.3,,,,,,,,AI calculation,chanal2024;emr_pei;emr_sg,D,
+supported amine,3 kg/t at $15/kg,,,,,,,,,45,,,,,,,,AI calculation,chanal2024;netl2022,D,
+supported amine,7.5 kg/t (Deutz & Bardow) at $4.8/kg floor,,,,,,,,,35.75,,,,,,,,AI calculation,iop2021;emr_pei;emr_sg,D,
+supported amine,7.5 kg/t at $15/kg,,,,,,,,,112.5,,,,,,,,AI calculation,iop2021;netl2022,D,
+supported amine,7.5 kg/t at $50/kg,,,,,,,,,375.0,,,,,,,,AI calculation,iop2021;burger2024,D,
+carbonate on carbon,"K2CO3 leach re-impregnated, carbon reused",,,,,,,,,79.84,,,,,,,,AI calculation,liege2026;emr_k2co3,D,
+moisture-swing resin,"central case (sibling note, after its own check)",,,,,outdoor fade to 10 % of capacity after 302 days (algae pond),,,,39,,,,,,,,AI calculation,enrich_note,D,
+moisture-swing resin,"optimistic (sibling note, 5 y)",4.6,,0.7,12,,,5,,8.9,,,,,,,,AI calculation,enrich_note,A,
+electrochemical: quinone electro-swing,"polyanthraquinone electrode, 0.6-10 % CO2 feed",,,,,7000,,,,,,,,,,,,lab,voskian2019,S,
+electrochemical: MnO2 surface mineralization,"membrane-electrode assembly, 400 ppm",,,0.42,17.1,714,,,,142,,,,,,,,"lab; authors' estimate, $90 capital + $52 operating",liu2026,S,
+electrochemical: bipolar membrane,"BPM+IEM $825/m2, 1000 A/m2, 3 y",,,,,,,3,,29.5,,,,,,,,AI calculation,burger2024,A,

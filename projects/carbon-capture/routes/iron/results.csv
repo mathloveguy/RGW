@@ -1,0 +1,50 @@
+case,gross_tCO2_per_km2,net_tCO2_per_km2,net_factor,cost_usd_per_km2,usd_per_net_t,note
+deep best,28.6,26.56,0.93,62.4,2.35,
+deep central,1.09,0.48,0.44,150.1,313.56,
+deep worst,0.03,-0.22,-7.97,443.0,no net removal,
+"best physics, chartered-ship MRV",28.6,26.56,0.93,78.2,2.94,
+"best physics, central costs",28.6,26.56,0.93,150.1,5.65,
+"EIFEX export on median bloom, best costs",17.71,16.43,0.93,62.4,3.8,
+"EIFEX export on median bloom, central costs",17.71,16.43,0.93,150.1,9.14,
+"repeatedly measured physics, unmeasured factors best",1.09,0.8,0.73,62.4,78.18,
+"repeatedly measured physics, unmeasured factors central",1.09,0.48,0.44,150.1,313.56,
+"central physics, best costs",1.09,0.48,0.44,62.4,130.32,
+"central, half air replacement",1.09,-0.03,-0.02,150.1,no net removal,
+"central, N2O 13% of carbon respired above 1,000 m",1.09,-0.17,-0.16,150.1,no net removal,
+"EIFEX-like in 1 of 1 blooms, best costs",,16.43,,62.4,3.8,misses store zero
+"EIFEX-like in 1 of 4 blooms, best costs",,4.11,,62.4,15.2,misses store zero
+"EIFEX-like in 1 of 13 blooms, best costs",,1.26,,62.4,49.4,misses store zero
+"EIFEX-like in 1 of 1 blooms, central costs",,16.43,,150.1,9.1,misses store zero
+"EIFEX-like in 1 of 4 blooms, central costs",,4.11,,150.1,36.5,misses store zero
+"EIFEX-like in 1 of 13 blooms, central costs",,1.26,,150.1,118.8,misses store zero
+inventory best (uptake 0.48),28.6,13.0,0.45,62.4,4.8,
+inventory central (uptake 0.33),9.92,2.94,0.3,150.1,51.04,
+"inventory, iron lost after one use (uptake 0.02)",9.92,0.14,0.01,150.1,1043.74,
+"patch model Ross Sea, best costs",11.82,10.72,0.91,62.4,5.82,
+"patch model Ross Sea, central costs",11.82,10.72,0.91,150.1,14.0,
+"patch model Southern Ocean, best costs",6.05,5.47,0.9,62.4,11.4,
+"patch model Southern Ocean, central costs",6.05,5.47,0.9,150.1,27.44,
+Monte Carlo 200 m fSeq 1.0 delivery only,,,,,8.3,no net 0.00; $0-100 0.98; <=$5 0.212
+"Monte Carlo 200 m fSeq 1.0 + ship MRV, 25% overhead",,,,,12.2,no net 0.00; $0-100 0.96; <=$5 0.090
+Monte Carlo 200 m fSeq 1.0 + 2025$ and measured blooms,,,,,32.1,no net 0.00; $0-100 0.78; <=$5 0.005
+Monte Carlo 200 m fSeq 0.5 delivery only,,,,,19.5,no net 0.01; $0-100 0.88; <=$5 0.036
+"Monte Carlo 200 m fSeq 0.5 + ship MRV, 25% overhead",,,,,28.8,no net 0.01; $0-100 0.81; <=$5 0.007
+Monte Carlo 200 m fSeq 0.5 + 2025$ and measured blooms,,,,,76.5,no net 0.01; $0-100 0.48; <=$5 0.000
+Monte Carlo 1000 m fSeq 1.0 delivery only,,,,,158.8,no net 0.59; $0-100 0.28; <=$5 0.019
+"Monte Carlo 1000 m fSeq 1.0 + ship MRV, 25% overhead",,,,,234.1,no net 0.59; $0-100 0.24; <=$5 0.008
+Monte Carlo 1000 m fSeq 1.0 + 2025$ and measured blooms,,,,,688.1,no net 0.60; $0-100 0.13; <=$5 0.001
+Monte Carlo 1000 m fSeq 0.5 delivery only,,,,,none,no net 0.80; $0-100 0.11; <=$5 0.004
+"Monte Carlo 1000 m fSeq 0.5 + ship MRV, 25% overhead",,,,,none,no net 0.80; $0-100 0.09; <=$5 0.001
+Monte Carlo 1000 m fSeq 0.5 + 2025$ and measured blooms,,,,,none,no net 0.81; $0-100 0.04; <=$5 0.000
+published claim: as claimed: hardware only,,1.676,,6.0,3.58,"Taqieddin 2024 partial claim, not a result"
+"published claim: as claimed, 7.5% capital recovery",,1.676,,7.4,4.42,"Taqieddin 2024 partial claim, not a result"
+"published claim: claimed removal + one float, 10% overhead",,1.676,,18.3,10.89,"Taqieddin 2024 partial claim, not a result"
+"published claim: claimed removal + chartered-ship MRV, 10% overhead",,1.676,,24.8,14.77,"Taqieddin 2024 partial claim, not a result"
+"published claim: claimed removal, note central MRV and overhead",,1.676,,28.1,16.78,"Taqieddin 2024 partial claim, not a result"
+"published claim: iron at realized C:Fe 5,620, note central physics and costs",,0.1079,,28.1,260.58,"Taqieddin 2024 partial claim, not a result"
+"published claim: claimed CO2 taken as carbon fixed, central physics and costs",,0.0244,,28.1,1153.15,"Taqieddin 2024 partial claim, not a result"
+"durability: renewal T=100, 2.5% flat price",,,,,2.57,multiplier 1.092 on deep best case
+"durability: damage value T=100, no risk (bio)",,,,,3.36,multiplier 1.430 on deep best case
+"durability: damage value T=100, 1%/yr risk (bio)",,,,,5.0,multiplier 2.130 on deep best case
+durability: linear tonne-year T=400,,,,,5.87,multiplier 2.500 on deep best case
+"durability: renewal T=100, price rises at discount rate",,,,,23.49,multiplier 10.000 on deep best case

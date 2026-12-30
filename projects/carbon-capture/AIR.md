@@ -1,12 +1,26 @@
 # Direct air capture
 
-**Current research · 30 December 2026 · Ordinary outdoor air**
+**Current research · 31 December 2026 · All-in cost of removing CO₂ from ordinary air**
+
+[Route study](routes/README.md) · [Reviewer's packet](routes/review/README.md) · [Targets above $5](routes/roadmap/README.md) · [Test plan](routes/tests/README.md) · [All notes](routes/INDEX.md) · [Cost ledger](routes/ledger.csv) · [Project register](../GLOBAL.md)
+
+**No examined route reaches $5 per net tonne with every cost included.** An overnight desk study by two AI models priced machines, minerals, waters, wastes and biology for taking CO₂ from ambient air and storing it. It counts capture, energy, materials, labor, transport, storage, monitoring and closure, before subsidies, credits or product revenue. One model then rebuilt thirteen of the other's headline figures without seeing its workings, and nearly all rose. In 2025 dollars, machines that need no scarce waste cost about $250 per net tonne on middle assumptions, $165 with every input favorable and $390 on documented values. With every input favorable, the lowest other routes are $13–20 for waste lime spread thinly on open ground, $13–17 for recirculated leachate and about $17 for a microbial treatment whose effect is unproven. None of these has a known site or a field measurement, and on middle assumptions they cost about $70 or more. The one rebuilt figure below $5 is for a hypothetical wastewater works more than five times larger than any documented. Compressing and injecting CO₂ alone costs $17–33 a tonne at 1 Mt a year. Nothing was measured and no expert has reviewed the study.
+
+## Next decision
+
+Three choices belong to the owner: whether a qualified person reviews the study ([packet](routes/review/README.md)); which target to keep ([options](routes/roadmap/README.md): $5, a higher one, or none); and whether to approve the one open-data download that the prepared [re-analysis of a microbial weathering trial](routes/microbial/reanalysis/README.md) needs. The [test plan](routes/tests/README.md) finds no paid test worth its price for the $5 question. Without those choices a session can still rebuild the figures the [route study](routes/README.md) lists as not rebuilt, or read the surveys its [completeness audit](routes/coverage/README.md) could not open.
+
+The laboratory plan below can inform only a machine target far above $5. The plant it was designed for exceeds $5 before equipment ([test plan](routes/tests/README.md)).
+
+## Earlier material and plant study
+
+**30 December 2026 · Ordinary outdoor air**
 
 [Material and cost study](airlab/README.md) · [Four-page decision brief](airlab/Air-lab.pdf) · [Regional calculator](airlab/regions.html) · [Laboratory protocol](airlab/bench/README.md) · [Project register](../GLOBAL.md)
 
 **No verified $5/t solution.** Across 42 climate points the lowest priced [reversible gas separation and partial compression](airlab/globe/DELIVERY.md) is $5.37/t even with free hardware. The new [plant comparison](airlab/service/README.md) includes installed equipment, maintenance, seal cooling, medium replacement and regional utilities. The lowest modeled cost per net tonne including storage that survives three life assumptions is $1,271 in engineering and $639 in the cost-down case. Both depend on an unverified response. The best gate and net results occur at different sites.
 
-## Next decision
+### Earlier next decision
 
 Start with the [washed E graft and control](airlab/sites/LAB.md) and a [50 mg joint carbon and water measurement](airlab/bench/README.md). The [paired G calculation](airlab/neighborhood/README.md) gives a conditional water requirement to test if the proposed local mechanism applies. Require measured mass closure, useful desorption, aging and a [full hardware bid](airlab/service/PORTS.md) before considering a module.
 

@@ -1,0 +1,217 @@
+question,scale_labels_counted,durability,cost_basis,price_usd_or_scale_mt,answer_mt_or_usd,routes_counted
+supply at or below price,all labels,A,documented-worst,5,0,
+supply at or below price,all labels,A,documented-worst,10,0,
+supply at or below price,all labels,A,documented-worst,20,0,
+supply at or below price,all labels,A,documented-worst,50,0,
+supply at or below price,all labels,A,documented-worst,100,0.069,A18 A20
+supply at or below price,all labels,A,documented-worst,200,1.069,A06 A18 A20
+supply at or below price,all labels,A,documented-worst,500,1504.908,A06 A16 A17 A18 A20 A23 A25 A27 A29
+least cost for scale,all labels,A,documented-worst,1,131.5,A06 A18 A20
+least cost for scale,all labels,A,documented-worst,10,211.7,A06 A18 A20 A27
+least cost for scale,all labels,A,documented-worst,100,211.7,A06 A18 A20 A27
+least cost for scale,all labels,A,documented-worst,1000,211.7,A06 A18 A20 A27
+least cost for scale,all labels,A,documented-worst,10000,not shown,notes support 1505 Mt/y at most
+supply at or below price,all labels,A,central,5,0,
+supply at or below price,all labels,A,central,10,0,
+supply at or below price,all labels,A,central,20,0,
+supply at or below price,all labels,A,central,50,1.069,A06 A18 A20
+supply at or below price,all labels,A,central,100,2.069,A03 A06 A18 A20
+supply at or below price,all labels,A,central,200,1502.085,A03 A06 A13 A18 A20 A25 A27
+supply at or below price,all labels,A,central,500,1506.046,A03 A06 A10 A13 A14 A16 A17 A18 A20 A23 A25 A27 A29 A30
+least cost for scale,all labels,A,central,1,34.4,A06 A18 A20
+least cost for scale,all labels,A,central,10,158.1,A03 A06 A13 A18 A20 A27
+least cost for scale,all labels,A,central,100,158.1,A03 A06 A13 A18 A20 A27
+least cost for scale,all labels,A,central,1000,158.1,A03 A06 A13 A18 A20 A27
+least cost for scale,all labels,A,central,10000,not shown,notes support 1506 Mt/y at most
+supply at or below price,all labels,A,best-defensible,5,0,
+supply at or below price,all labels,A,best-defensible,10,1.82,A01 A20
+supply at or below price,all labels,A,best-defensible,20,2.938,A01 A06 A10 A13 A18 A20
+supply at or below price,all labels,A,best-defensible,50,2.955,A01 A06 A10 A13 A14 A18 A20
+supply at or below price,all labels,A,best-defensible,100,1006.885,A04 A06 A10 A13 A14 A18 A20 A27
+supply at or below price,all labels,A,best-defensible,200,1517.785,A04 A06 A10 A13 A14 A16 A17 A18 A20 A25 A27 A30
+supply at or below price,all labels,A,best-defensible,500,1517.829,A04 A06 A10 A12 A13 A14 A16 A17 A18 A20 A23 A25 A27 A29 A30
+least cost for scale,all labels,A,best-defensible,1,5.1,A01
+least cost for scale,all labels,A,best-defensible,10,81.1,A04 A06 A10 A13 A14 A18 A20 A27
+least cost for scale,all labels,A,best-defensible,100,81.1,A04 A06 A10 A13 A14 A18 A20 A27
+least cost for scale,all labels,A,best-defensible,1000,81.1,A04 A06 A10 A13 A14 A18 A20 A27
+least cost for scale,all labels,A,best-defensible,10000,not shown,notes support 1518 Mt/y at most
+supply at or below price,all labels,A+B,documented-worst,5,0,
+supply at or below price,all labels,A+B,documented-worst,10,0,
+supply at or below price,all labels,A+B,documented-worst,20,0,
+supply at or below price,all labels,A+B,documented-worst,50,0,
+supply at or below price,all labels,A+B,documented-worst,100,0.069,A18 A20
+supply at or below price,all labels,A+B,documented-worst,200,1001.069,A06 A18 A20 B02
+supply at or below price,all labels,A+B,documented-worst,500,2504.892,A06 A16 A17 A18 A20 A23 A25 A27 B02
+least cost for scale,all labels,A+B,documented-worst,1,131.5,A06 A18 A20
+least cost for scale,all labels,A+B,documented-worst,10,200.0,A06 A18 A20 B02
+least cost for scale,all labels,A+B,documented-worst,100,200.0,A06 A18 A20 B02
+least cost for scale,all labels,A+B,documented-worst,1000,200.0,A06 A18 A20 B02
+least cost for scale,all labels,A+B,documented-worst,10000,not shown,notes support 2505 Mt/y at most
+supply at or below price,all labels,A+B,central,5,0,
+supply at or below price,all labels,A+B,central,10,0,
+supply at or below price,all labels,A+B,central,20,0,
+supply at or below price,all labels,A+B,central,50,1.069,A06 A18 A20
+supply at or below price,all labels,A+B,central,100,1002.069,A03 A06 A18 A20 B02
+supply at or below price,all labels,A+B,central,200,2502.085,A03 A06 A13 A18 A20 A25 A27 B02
+supply at or below price,all labels,A+B,central,500,2516.03,A03 A06 A10 A13 A14 A16 A17 A18 A20 A23 A25 A27 A30 B02 B04
+least cost for scale,all labels,A+B,central,1,34.4,A06 A18 A20
+least cost for scale,all labels,A+B,central,10,55.1,A01 A06 A18 A20 B02
+least cost for scale,all labels,A+B,central,100,55.1,A01 A06 A18 A20 B02
+least cost for scale,all labels,A+B,central,1000,55.1,A01 A06 A18 A20 B02
+least cost for scale,all labels,A+B,central,10000,not shown,notes support 2516 Mt/y at most
+supply at or below price,all labels,A+B,best-defensible,5,0,
+supply at or below price,all labels,A+B,best-defensible,10,1.82,A01 A20
+supply at or below price,all labels,A+B,best-defensible,20,2.938,A01 A06 A10 A13 A18 A20
+supply at or below price,all labels,A+B,best-defensible,50,1002.955,A01 A06 A10 A13 A14 A18 A20 B02
+supply at or below price,all labels,A+B,best-defensible,100,2016.885,A04 A06 A10 A13 A14 A18 A20 A27 B02 B04
+supply at or below price,all labels,A+B,best-defensible,200,2527.785,A04 A06 A10 A13 A14 A16 A17 A18 A20 A25 A27 A30 B02 B04
+supply at or below price,all labels,A+B,best-defensible,500,2527.813,A04 A06 A10 A12 A13 A14 A16 A17 A18 A20 A23 A25 A27 A30 B02 B04
+least cost for scale,all labels,A+B,best-defensible,1,5.1,A01
+least cost for scale,all labels,A+B,best-defensible,10,39.0,A01 A06 A10 A13 A18 A20 B02
+least cost for scale,all labels,A+B,best-defensible,100,39.0,A01 A06 A10 A13 A18 A20 B02
+least cost for scale,all labels,A+B,best-defensible,1000,39.0,A01 A06 A10 A13 A18 A20 B02
+least cost for scale,all labels,A+B,best-defensible,10000,not shown,notes support 2528 Mt/y at most
+supply at or below price,no assumed scales,A,documented-worst,5,0,
+supply at or below price,no assumed scales,A,documented-worst,10,0,
+supply at or below price,no assumed scales,A,documented-worst,20,0,
+supply at or below price,no assumed scales,A,documented-worst,50,0,
+supply at or below price,no assumed scales,A,documented-worst,100,0.019,A18
+supply at or below price,no assumed scales,A,documented-worst,200,0.019,A18
+supply at or below price,no assumed scales,A,documented-worst,500,1503.869,A16 A17 A18 A21 A23 A25 A27 A29
+least cost for scale,no assumed scales,A,documented-worst,1,211.7,A18 A27
+least cost for scale,no assumed scales,A,documented-worst,10,211.7,A18 A27
+least cost for scale,no assumed scales,A,documented-worst,100,211.7,A18 A27
+least cost for scale,no assumed scales,A,documented-worst,1000,211.7,A18 A27
+least cost for scale,no assumed scales,A,documented-worst,10000,not shown,notes support 1504 Mt/y at most
+supply at or below price,no assumed scales,A,central,5,0,
+supply at or below price,no assumed scales,A,central,10,0,
+supply at or below price,no assumed scales,A,central,20,0,
+supply at or below price,no assumed scales,A,central,50,0.019,A18
+supply at or below price,no assumed scales,A,central,100,0.019,A18
+supply at or below price,no assumed scales,A,central,200,1500.046,A13 A18 A21 A25 A27
+supply at or below price,no assumed scales,A,central,500,1504.007,A10 A13 A14 A16 A17 A18 A21 A23 A25 A27 A29 A30
+least cost for scale,no assumed scales,A,central,1,158.1,A13 A18 A27
+least cost for scale,no assumed scales,A,central,10,158.1,A13 A18 A27
+least cost for scale,no assumed scales,A,central,100,158.1,A13 A18 A27
+least cost for scale,no assumed scales,A,central,1000,158.1,A13 A18 A27
+least cost for scale,no assumed scales,A,central,10000,not shown,notes support 1504 Mt/y at most
+supply at or below price,no assumed scales,A,best-defensible,5,0,
+supply at or below price,no assumed scales,A,best-defensible,10,0,
+supply at or below price,no assumed scales,A,best-defensible,20,0.118,A10 A13 A18
+supply at or below price,no assumed scales,A,best-defensible,50,0.135,A10 A13 A14 A18
+supply at or below price,no assumed scales,A,best-defensible,100,1000.135,A10 A13 A14 A18 A27
+supply at or below price,no assumed scales,A,best-defensible,200,1511.035,A10 A13 A14 A16 A17 A18 A25 A27 A30
+supply at or below price,no assumed scales,A,best-defensible,500,1511.079,A10 A12 A13 A14 A16 A17 A18 A23 A25 A27 A29 A30
+least cost for scale,no assumed scales,A,best-defensible,1,81.1,A10 A13 A14 A18 A27
+least cost for scale,no assumed scales,A,best-defensible,10,81.1,A10 A13 A14 A18 A27
+least cost for scale,no assumed scales,A,best-defensible,100,81.1,A10 A13 A14 A18 A27
+least cost for scale,no assumed scales,A,best-defensible,1000,81.1,A10 A13 A14 A18 A27
+least cost for scale,no assumed scales,A,best-defensible,10000,not shown,notes support 1511 Mt/y at most
+supply at or below price,no assumed scales,A+B,documented-worst,5,0,
+supply at or below price,no assumed scales,A+B,documented-worst,10,0,
+supply at or below price,no assumed scales,A+B,documented-worst,20,0,
+supply at or below price,no assumed scales,A+B,documented-worst,50,0,
+supply at or below price,no assumed scales,A+B,documented-worst,100,0.019,A18
+supply at or below price,no assumed scales,A+B,documented-worst,200,1000.019,A18 B02
+supply at or below price,no assumed scales,A+B,documented-worst,500,2503.853,A16 A17 A18 A21 A23 A25 A27 B02
+least cost for scale,no assumed scales,A+B,documented-worst,1,200.0,A18 B02
+least cost for scale,no assumed scales,A+B,documented-worst,10,200.0,A18 B02
+least cost for scale,no assumed scales,A+B,documented-worst,100,200.0,A18 B02
+least cost for scale,no assumed scales,A+B,documented-worst,1000,200.0,A18 B02
+least cost for scale,no assumed scales,A+B,documented-worst,10000,not shown,notes support 2504 Mt/y at most
+supply at or below price,no assumed scales,A+B,central,5,0,
+supply at or below price,no assumed scales,A+B,central,10,0,
+supply at or below price,no assumed scales,A+B,central,20,0,
+supply at or below price,no assumed scales,A+B,central,50,0.019,A18
+supply at or below price,no assumed scales,A+B,central,100,1000.019,A18 B02
+supply at or below price,no assumed scales,A+B,central,200,2500.046,A13 A18 A21 A25 A27 B02
+supply at or below price,no assumed scales,A+B,central,500,2513.991,A10 A13 A14 A16 A17 A18 A21 A23 A25 A27 A30 B02 B04
+least cost for scale,no assumed scales,A+B,central,1,55.1,A18 B02
+least cost for scale,no assumed scales,A+B,central,10,55.1,A18 B02
+least cost for scale,no assumed scales,A+B,central,100,55.1,A18 B02
+least cost for scale,no assumed scales,A+B,central,1000,55.1,A18 B02
+least cost for scale,no assumed scales,A+B,central,10000,not shown,notes support 2514 Mt/y at most
+supply at or below price,no assumed scales,A+B,best-defensible,5,0,
+supply at or below price,no assumed scales,A+B,best-defensible,10,0,
+supply at or below price,no assumed scales,A+B,best-defensible,20,0.118,A10 A13 A18
+supply at or below price,no assumed scales,A+B,best-defensible,50,1000.135,A10 A13 A14 A18 B02
+supply at or below price,no assumed scales,A+B,best-defensible,100,2010.135,A10 A13 A14 A18 A27 B02 B04
+supply at or below price,no assumed scales,A+B,best-defensible,200,2521.035,A10 A13 A14 A16 A17 A18 A25 A27 A30 B02 B04
+supply at or below price,no assumed scales,A+B,best-defensible,500,2521.063,A10 A12 A13 A14 A16 A17 A18 A23 A25 A27 A30 B02 B04
+least cost for scale,no assumed scales,A+B,best-defensible,1,39.0,A10 A13 A18 B02
+least cost for scale,no assumed scales,A+B,best-defensible,10,39.0,A10 A13 A18 B02
+least cost for scale,no assumed scales,A+B,best-defensible,100,39.0,A10 A13 A18 B02
+least cost for scale,no assumed scales,A+B,best-defensible,1000,39.0,A10 A13 A18 B02
+least cost for scale,no assumed scales,A+B,best-defensible,10000,not shown,notes support 2521 Mt/y at most
+supply at or below price,documented scales only,A,documented-worst,5,0,
+supply at or below price,documented scales only,A,documented-worst,10,0,
+supply at or below price,documented scales only,A,documented-worst,20,0,
+supply at or below price,documented scales only,A,documented-worst,50,0,
+supply at or below price,documented scales only,A,documented-worst,100,0,
+supply at or below price,documented scales only,A,documented-worst,200,0,
+supply at or below price,documented scales only,A,documented-worst,500,0.05,A21 A23 A29
+least cost for scale,documented scales only,A,documented-worst,1,not shown,notes support 0 Mt/y at most
+least cost for scale,documented scales only,A,documented-worst,10,not shown,notes support 0 Mt/y at most
+least cost for scale,documented scales only,A,documented-worst,100,not shown,notes support 0 Mt/y at most
+least cost for scale,documented scales only,A,documented-worst,1000,not shown,notes support 0 Mt/y at most
+least cost for scale,documented scales only,A,documented-worst,10000,not shown,notes support 0 Mt/y at most
+supply at or below price,documented scales only,A,central,5,0,
+supply at or below price,documented scales only,A,central,10,0,
+supply at or below price,documented scales only,A,central,20,0,
+supply at or below price,documented scales only,A,central,50,0,
+supply at or below price,documented scales only,A,central,100,0,
+supply at or below price,documented scales only,A,central,200,0.027,A13 A21
+supply at or below price,documented scales only,A,central,500,0.077,A10 A13 A21 A23 A29
+least cost for scale,documented scales only,A,central,1,not shown,notes support 0 Mt/y at most
+least cost for scale,documented scales only,A,central,10,not shown,notes support 0 Mt/y at most
+least cost for scale,documented scales only,A,central,100,not shown,notes support 0 Mt/y at most
+least cost for scale,documented scales only,A,central,1000,not shown,notes support 0 Mt/y at most
+least cost for scale,documented scales only,A,central,10000,not shown,notes support 0 Mt/y at most
+supply at or below price,documented scales only,A,best-defensible,5,0,
+supply at or below price,documented scales only,A,best-defensible,10,0,
+supply at or below price,documented scales only,A,best-defensible,20,0.092,A10 A13
+supply at or below price,documented scales only,A,best-defensible,50,0.092,A10 A13
+supply at or below price,documented scales only,A,best-defensible,100,0.092,A10 A13
+supply at or below price,documented scales only,A,best-defensible,200,0.092,A10 A13
+supply at or below price,documented scales only,A,best-defensible,500,0.131,A10 A13 A23 A29
+least cost for scale,documented scales only,A,best-defensible,1,not shown,notes support 0 Mt/y at most
+least cost for scale,documented scales only,A,best-defensible,10,not shown,notes support 0 Mt/y at most
+least cost for scale,documented scales only,A,best-defensible,100,not shown,notes support 0 Mt/y at most
+least cost for scale,documented scales only,A,best-defensible,1000,not shown,notes support 0 Mt/y at most
+least cost for scale,documented scales only,A,best-defensible,10000,not shown,notes support 0 Mt/y at most
+supply at or below price,documented scales only,A+B,documented-worst,5,0,
+supply at or below price,documented scales only,A+B,documented-worst,10,0,
+supply at or below price,documented scales only,A+B,documented-worst,20,0,
+supply at or below price,documented scales only,A+B,documented-worst,50,0,
+supply at or below price,documented scales only,A+B,documented-worst,100,0,
+supply at or below price,documented scales only,A+B,documented-worst,200,0,
+supply at or below price,documented scales only,A+B,documented-worst,500,0.05,A21 A23 A29
+least cost for scale,documented scales only,A+B,documented-worst,1,not shown,notes support 0 Mt/y at most
+least cost for scale,documented scales only,A+B,documented-worst,10,not shown,notes support 0 Mt/y at most
+least cost for scale,documented scales only,A+B,documented-worst,100,not shown,notes support 0 Mt/y at most
+least cost for scale,documented scales only,A+B,documented-worst,1000,not shown,notes support 0 Mt/y at most
+least cost for scale,documented scales only,A+B,documented-worst,10000,not shown,notes support 0 Mt/y at most
+supply at or below price,documented scales only,A+B,central,5,0,
+supply at or below price,documented scales only,A+B,central,10,0,
+supply at or below price,documented scales only,A+B,central,20,0,
+supply at or below price,documented scales only,A+B,central,50,0,
+supply at or below price,documented scales only,A+B,central,100,0,
+supply at or below price,documented scales only,A+B,central,200,0.027,A13 A21
+supply at or below price,documented scales only,A+B,central,500,0.077,A10 A13 A21 A23 A29
+least cost for scale,documented scales only,A+B,central,1,not shown,notes support 0 Mt/y at most
+least cost for scale,documented scales only,A+B,central,10,not shown,notes support 0 Mt/y at most
+least cost for scale,documented scales only,A+B,central,100,not shown,notes support 0 Mt/y at most
+least cost for scale,documented scales only,A+B,central,1000,not shown,notes support 0 Mt/y at most
+least cost for scale,documented scales only,A+B,central,10000,not shown,notes support 0 Mt/y at most
+supply at or below price,documented scales only,A+B,best-defensible,5,0,
+supply at or below price,documented scales only,A+B,best-defensible,10,0,
+supply at or below price,documented scales only,A+B,best-defensible,20,0.092,A10 A13
+supply at or below price,documented scales only,A+B,best-defensible,50,0.092,A10 A13
+supply at or below price,documented scales only,A+B,best-defensible,100,0.092,A10 A13
+supply at or below price,documented scales only,A+B,best-defensible,200,0.092,A10 A13
+supply at or below price,documented scales only,A+B,best-defensible,500,0.131,A10 A13 A23 A29
+least cost for scale,documented scales only,A+B,best-defensible,1,not shown,notes support 0 Mt/y at most
+least cost for scale,documented scales only,A+B,best-defensible,10,not shown,notes support 0 Mt/y at most
+least cost for scale,documented scales only,A+B,best-defensible,100,not shown,notes support 0 Mt/y at most
+least cost for scale,documented scales only,A+B,best-defensible,1000,not shown,notes support 0 Mt/y at most
+least cost for scale,documented scales only,A+B,best-defensible,10000,not shown,notes support 0 Mt/y at most

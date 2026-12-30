@@ -1,0 +1,41 @@
+material,quantity,value,unit,region,year,conditions,source_key,tag
+oil-shale ash,deposited stock,>300,Mt,Estonia,2021,'more than 300 million tonnes ... covering more than 20 km2' (p.68); plateaus up to 45 m,leben2021,S
+oil-shale ash,deposit area,>20,km2,Estonia,2021,p.68,leben2021,S
+oil-shale ash,annual generation,5,Mt/y,Estonia,2025,'generates around 5 million tonnes of oil shale ash annually' (introduction),os2025,S
+oil-shale ash,annual ash in 2019 production regime,4-5,Mt/y,Estonia,2021,p.75 text on the 2019 fall to ca 4-5 million tonnes,leben2021,S
+oil-shale ash,disposal share,vast majority,-,Estonia,2012,'the vast majority of ash is still deposited in ash fields'; only a small percentage used (intro),kuusik2012,S
+oil-shale ash,hydraulic transport ash:water,1:20,mass,Estonia,2012,"slurry to settling ponds, solidifies to ash stone (sec. 3)",kuusik2012,S
+oil-shale ash,free CaO fresh,1.6-24.6,wt%,Estonia,2012,'about 1.6% in the CFBC ash to a maximum of 24.6% in the PF ash',kuusik2012,S
+oil-shale ash,portlandite aged,5,wt%,Estonia,2021,"'average contents of portlandite, ettringite and the C-S-H type phase ... 5, 4.9 and 31.8' (sec. 3.3)",leben2021,S
+oil-shale ash,"natural CO2 bound, deposit average",51,kg CO2/t hydrated sediment,Estonia,2021,field drill cores; 43 per t dry ash; range of carbonate CO2 0-153,leben2021,S
+oil-shale ash,full carbonation potential,200,kg CO2/t,Estonia,2021,estimate; about 150 additional (conclusions),leben2021,S
+oil-shale ash,natural binding (lab models and cores),9-31,kg CO2/t,Estonia,2012,'1 ton of ash binds 9-31 kg of CO2' (p.394); doubling by cultivating top 10-15 cm is an estimate,kuusik2012,S
+oil-shale ash,thin layer carbonation,96.5,% in 30 d,Estonia,2012,"LAB open room air 18-20 C; 0.1-0.5 cm hydrated, moistened and mixed daily (Table 5); PF ash with 19-29% free CaO; percentage base not stated, fits free-CaO potential; dry ash 10-30% (p.391)",kuusik2012,S
+oil-shale ash,"PFA binding degree, layers 1-6, 8 weeks",7.7,% of free-CaO potential,Estonia,2012,Table 6 model conditions; CFBC 58.2,kuusik2012,S
+oil-shale ash,top 15 cm one-time ceiling,0.585,Mt CO2,Estonia,2026,20e6 m2*0.15 m*1.3 t/m3*0.150 t/t,leben2021,D on A
+oil-shale ash,annual stream potential,0.75,Mt CO2/y,Estonia,2026,5 Mt/y*0.150,leben2021;os2025,D
+oil-shale ash,thin-layer area for 1 Mt/y,1282,ha,Estonia,2026,1e9 kg/(0.005 m*1300 kg/m3*12 per y); 117 t CO2/ha/y at 150 kg/t,kuusik2012,D on A
+oil-shale ash,trace-element leaching,below inert limits except Mo,-,Estonia,2025,text before Table 17,os2025,S
+coal fly ash,produced / used,21423716 / 15994917,short tons,USA,2023,ACAA survey table; 30% coal-burn sample extrapolated,acaa2023,S
+coal fly ash,unused,4.92,Mt,USA,2023,(21423716-15994917)*0.907185/1e6,acaa2023,D
+coal fly ash,unused share,25.3,%,USA,2023,1-0.7466,acaa2023,D
+FGD material wet scrubbers,unused,4.89,Mt,USA,2023,(5392015-6360)*0.907185/1e6,acaa2023,D
+FGD material dry scrubbers,unused,2.95,Mt,USA,2023,(3296140-44416)*0.907185/1e6,acaa2023,D
+FBC ash,unused,0.82,Mt,USA,2023,(10176388-9272650)*0.907185/1e6; use is mining,acaa2023,D
+coal ash,unused stock,1647,Mt,India,2019,"'the quantity of unused ash ... is 1,647 million tonnes (as on 31 March 2019)'",cse2020,S
+coal fly ash wet dump,natural CO2 uptake,68,kg CO2/t,South Africa,2013,6.8 wt% over about 20 y; abstract page,muriithi2013,S
+fly ash,global production,415-600,Mt/y,World,2016,"Table 1, citing others",gomes2016,S
+MSWI bottom ash,production,19,Mt/y,Europe,2026,thesis introduction,kanjo,S
+MSWI bottom ash,ageing duration,1-6,months,general,2026,sec. 1.8.4 open-air stockpiles; most change in first 60 days,kanjo,S
+MSWI bottom ash fines,production,7-8,Mt/y,EU,2026,<2 mm; introduction,mezni2026,S
+MSWI bottom ash,literature uptake,25-102,kg CO2/t,general,2026,"ACCELERATED carbonation, not ambient",mezni2026,S
+MSWI APC residue,production,1.2,Mt/y,EU28,2016,Table 1 calculated,gomes2016,S
+ammonia-soda residue,annual generation,>10,Mt/y,China,2023,'annual production of soda residue exceeds 10 million tons',zong2023,S
+ammonia-soda residue,utilization,<5,%,China,2023,introduction,zong2023,S
+ammonia-soda residue,pH,10-12,-,China,2023,sec. 2.2; another passage gives 12.0-12.4; chloride up to 23 wt% (table),zong2023,S
+chromite ore processing residue,annual generation,6,Mt/y,China,2015,"Table 1, footnote: China only",gomes2016,S
+paper mill sludge legacy,volume,1450745,m3,Scotland,2025,"23 heaps; about 95% calcite (XRD), cores to 5 m",alam2025,S
+paper sludge ash,generation from 4 mills,140,kt/y,UK,2021,free CaO about 10%; excerpt,psa_search,U
+oil-shale ash,possible generation,5.5,Mt/y,Jordan,2026,inference: 10 Mt/y shale * 55% ash from different sources,jordan_search,U
+brown-coal fly ash,generation,1.3,Mt/y,"Victoria, Australia",2026,excerpt,latrobe_search,U
+all alkaline wastes,modelled natural uptake,64.27,Mt CO2/y,China,2020,MODEL; coal ash 35.9%; abstract,ma2022,S

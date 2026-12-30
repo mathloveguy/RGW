@@ -1,0 +1,5 @@
+key,url,what_was_read,date_opened,status
+zenodo15215207,https://zenodo.org/records/15215207,"record page: file list, sizes, checksums, CC BY 4.0 license; three-page summary PDF in the page's own preview (section 3.3 field variables). No file downloaded; field data not read",2026-12-31,opened
+timmermann2025,https://pmc.ncbi.nlm.nih.gov/articles/PMC12046632/,"machine extract of the first 100000 characters: field methods, results, statistics, data statement",2026-12-31,opened
+parent note,../README.md,"field claim, cost inputs and formula (microbial.py)",2026-12-31,opened
+test plan,../../tests/README.md,"M1 protocol and decision rule",2026-12-31,opened

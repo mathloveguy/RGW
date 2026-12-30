@@ -1,0 +1,40 @@
+key,url,what_was_read,date_opened,status
+usgs_slag,https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-iron-steel-slag.pdf,"p. 98: 2024 slag sales 16 Mt, about $600M; average f.o.b. plant $38/t; granulated slag under 3% of tonnage, about 80% of value",2026-12-31,opened
+n_evidence_slag,../evidence/slag/README.md,"uptake by slag left outdoors, 9-107 kg/t",2026-12-31,"sibling note, read in full"
+n_korea,../korea/README.md,"112,939 t of slag landfilled in 2024; present uses",2026-12-31,"sibling note, read in full"
+n_tailings,../evidence/tailings/README.md,dozer pass $185-230/ha (value taken from the later-findings lines of sibling notes),2026-12-31,"sibling note, search lines only"
+n_slag_sea,../evidence/slag_seawater/README.md,"shares, time, grinding, dose caps, uptake per equivalent, law; with its independent check",2026-12-31,"sibling note, read in full"
+n_tests,../tests/README.md,S1 kill and pass marks (lines found by search),2026-12-31,"sibling note, search lines only"
+ko_kim,https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2024.1338832/pdf,"Section 3.1: Korea 58.5 km3/y for 375 TWh, 0.156 km3/TWh; world 1,066 km3/y, against 300 km3/y from satellite study",2026-12-31,opened
+asiae,https://www.asiae.co.kr/en/article/2020102211090875281,News: Hanul 5.625 bn t Jan-Aug 2020; 39.925 bn t for all reporting plants,2026-12-31,opened
+hanbit,https://bioone.org/journals/journal-of-coastal-research/volume-70/issue-sp1/SI70-061.1/Massive-cooling-water-dispersion-behavior-in-a-shallow-macro-tidal/10.2112/SI70-061.1.full,"354.6 m3/s, seen in search excerpt only",2026-12-31,search_excerpt
+zkg,https://www.zkg.de/en/artikel/zkg_Application_technology_of_calcium_carbide_slag_a_case_study_concerning-3535204.html,Sec. 2.1: 70-80 wt% Ca(OH)2; 30-40 wt% water after filter press; cement lines on 100% carbide slag at Shaanxi Beiyuan and other plants (read through a page extractor),2026-12-31,opened
+morales,https://core.ac.uk/download/187420844.pdf,"Morales-Florez et al. 2011, weathering pools of acetylene waste: up to 88% conversion, 476 kg CO2/t; HTTP 403, abstract excerpt from search only",,could_not_open
+abanades,https://pubs.rsc.org/en/content/articlehtml/2020/se/d0se00094a,"Passive Ca(OH)2 plates, 3 cm, about 6 months, $140-340/t; HTTP 403, search excerpt only",,could_not_open
+mortar,https://re.public.polimi.it/retrieve/65ff30f0-4466-463c-9893-6de0117cd4ee/KEM.922.139.pdf,About 1 mm per sqrt(day) for air-lime mortar; search excerpt only,,could_not_open
+wang,https://link.springer.com/article/10.1007/s42768-021-00090-z,"Nearly 33 Mt/y carbide slag in China, under 30% used; search excerpt only",,could_not_open
+ttbz,https://www.ttbz.org.cn/upload/file/20220609/6379036812409911492693391.pdf,1.5-1.9 t slag per t PVC; slurry about 90% water; search excerpt only,,could_not_open
+gb18599,https://www.chinesestandard.net/PDF.aspx/GB18599-2020,Class II defined by leachate pH outside 6-9 (search excerpt); liner clause not verified,,could_not_open
+ladle,https://link.springer.com/article/10.1007/s40831-023-00743-9,Self-dusting of ladle slag; search excerpt only,,could_not_open
+mapelli,https://www.mattech-journal.org/articles/mattech/full_html/2026/04/mt20250072/mt20250072.html,"Natural uptake of ladle and EAF slag over 30-180 days; HTTP 403, values not seen",,could_not_open
+eu_tunnel,https://ec.europa.eu/regional_policy/sources/studies/assess_unit_cost_rail/annex_13_case_study_tunneling.pdf,"Rail tunnels average 25-30 M EUR/km, can exceed 80",2026-12-31,opened
+van_table,https://rd.springer.com/referenceworkentry/10.1007/978-1-4020-9212-1_191/tables/2,"Lake Van alkalinity 151-156 meq/L, pH 9.74-9.88; salinity 22 g/kg from a second paper; search excerpts only",,could_not_open
+qld_trinity,https://www.qld.gov.au/environment/land/management/soil/acid-sulfate/east-trinity,"About 3,000 t sulfuric acid a year; 774 ha; A$78M estimate for lime alone",2026-12-31,opened
+gisera,https://gisera.csiro.au/wp-content/uploads/2024/12/24-00478_GISERA_FACTSHEET_W37-QldBrineReuse_WEB_241218.pdf,Brine will contain about 5 Mt of salt over the life of the industry,2026-12-31,opened
+e360,https://e360.yale.edu/features/asbestos-mine-tailings-carbon-removal-baie-verte,Baie Verte site; Arca: about 50 t of ultramafic tailings per t CO2,2026-12-31,opened
+gezira,https://core.ac.uk/works/126778406,"8.5 Mt/y of silt into Gezira canals; HTTP 403, search excerpt only",,could_not_open
+fwrj,https://fwrj.com/techarticles/1112%20tech%203.pdf,"Gainesville lime residuals about 30 dry tons a day, $54 per dry ton for wet disposal",2026-12-31,opened
+iowa,https://dr.lib.iastate.edu/entities/publication/a4cd9d76-3831-44c3-8ad8-b12bad9d3d4b/full,"Des Moines 32,000 dry tons/y of lime sludge; HTTP 403, search excerpt only",,could_not_open
+kr_table13,https://www.law.go.kr/LSW/flDownload.do?flSeq=156733297,"Enforcement Rule Table 13 (amended 2025-10-01), rows from 2021: pH 5.8-8.6 in all four zones; applicability to once-through cooling water not checked (checker)",2026-12-31,opened
+moras24,https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2024.1396487/full,"BOF/EAF slag ground to 50-200 um: dissolution on the order of days; about 420 kg CO2/t upper bound (checker, via page extractor)",2026-12-31,opened
+natcarb_preprint,https://assets-eu.researchsquare.com/files/rs-5763182/v1/8de3a2256eb3bdff734d52bf.docx,"Preprint table, not peer reviewed: stockpiled carbide slag natural carbonation ratio 68.66% (49.94-91.85), 363 kg/t, annual (checker)",2026-12-31,opened
+lake_budget,https://link.springer.com/article/10.1007/s13201-023-02095-x,"Evaporation 4.2, rain 1.7, runoff 2.5 km3/y; search summary only, page redirected to a login (checker)",,could_not_open
+n_minerals,../minerals/README.md,"handling costs, passive rates, tilling model",2026-12-31,"sibling note, read in full"
+n_waters,../waters/README.md,"uptake per equivalent, slag yield, lake brine gain, alkalinity prices",2026-12-31,"sibling note, read in full"
+n_mrv,../mrv/mrv_by_scale.csv,"programme, site, fee and discount structure",2026-12-31,"sibling note, read in full"
+n_cycle,../cycle/README.md,installed surface costs,2026-12-31,"sibling note, read in full"
+n_hybrids,../hybrids/README.md,"pipeline cost per m3, budgets",2026-12-31,"sibling note, read in full"
+n_enrich_sink,../enrich/sink/README.md,8 kg/t brucite tailings; Mount Keith operations suspended (first 30 lines read),2026-12-31,"sibling note, read in part"
+n_biogenic_learning,../levers/learning/README.md,$5.2 compression floor with free energy; registry prices (first 30 lines read),2026-12-31,"sibling note, read in part"
+n_ancillary,../ancillary/README.md,"compression, storage",2026-12-31,"sibling note, read in full"
+n_bio,../bio/README.md,"land routes, durability",2026-12-31,"sibling note, read in full"

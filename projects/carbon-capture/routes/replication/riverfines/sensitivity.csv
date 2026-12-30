@@ -1,0 +1,23 @@
+input,central_cost_with_worst_value,central_cost_with_best_value
+grind_GJ,net source,593
+dissolved,net source,636
+grid_kg_kWh,11799,744
+carbonic,net source,840
+haul_km,2720,1210
+doser_tpy,2132,1237
+river_keep,3535,1263
+eta_sea,2175,1343
+purity,1893,1356
+usd_tkm,1740,1361
+fines_price,1961,1377
+doser_labor,1661,1409
+mill_fixed,1851,1440
+usd_kWh,1667,1447
+doser_capex,1608,1462
+overhead,1669,1468
+project_net,1811,1473
+kg_tkm,1597,1478
+mrv_usd_y,1581,1501
+handling,1567,1504
+eco_permit,1610,1519
+registry,1536,1527

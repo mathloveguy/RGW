@@ -1,0 +1,39 @@
+key,url,what_was_read,date_opened,status
+power20,https://doi.org/10.1016/j.ijggc.2020.102895,"Full text incl. Table 5, sections 3-5; read in copy at remineralize.org, licence of that copy not verified",2026-12-31,opened
+imwa13,https://www.imwa.info/docs/imwa_2013/IMWA2013_Harrison_464.pdf,Full paper summarising Harrison 2013 rates,2026-12-31,opened
+harrison13,https://doi.org/10.1021/es3012854,"Full text (copy on the research group site): sparged slurry, rates, retention, Mount Keith brucite",2026-12-31,opened
+pronost11,https://doi.org/10.1021/es203063a,Abstract via PubMed,2026-12-31,opened (abstract only)
+assima12,https://agris.fao.org/search/en/records/65dfb6ea63b8185d9cae4598,Abstract,2026-12-31,opened (abstract only)
+assima13,https://www.infona.pl/resource/bwmeta1.element.elsevier-f7348582-10f8-38ca-b9c4-77987b22f889,404; only a search excerpt seen,2026-12-31,could_not_open
+harrison15,https://boris.unibe.ch/176923,Only search excerpts seen,2026-12-31,could_not_open
+hamilton20,https://doi.org/10.5382/econgeo.4710,Only search excerpts seen,2026-12-31,could_not_open
+power21,https://doi.org/10.1021/acs.est.1c01570,Abstract via PubMed,2026-12-31,opened (abstract only)
+fpx22,https://fpxnickel.com/blog/2022/05/31/fpx-nickel-testing-continues-to-demonstrate-potential-for-significant-carbon-mineralization-at-baptiste-nickel-project/,"Company release: gas, flow, mass, moisture, uptake",2026-12-31,opened
+cmj21a,https://canadianminingjournal.com/news/capturing-carbon-with-tails-could-make-fpx-nickels-batiste-project-carbon-neutral,13.3-15.3 g/kg in 8-18 days at 10% CO2,2026-12-31,opened
+cmj21b,https://canadianminingjournal.com/featured-article/using-tailings-to-get-to-net-zero,"Gahcho Kue pipe test, trade press interview",2026-12-31,opened
+kimb20,https://mdpi.com/2075-163X/10/7/611,Thin-film kimberlite test at 10 and 20% CO2,2026-12-31,opened
+schaffer25,https://doi.org/10.3389/fclim.2025.1592626,"Stocks, passive rates, 11.9 kg/t",2026-12-31,opened
+jones24,https://doi.org/10.3389/fclim.2024.1345085,Venetia treated ore 4.74 Mt in 2016,2026-12-31,opened
+abanades22,https://doi.org/10.1021/acs.iecr.2c01675,"Full text via PubMed Central: Ca(OH)2 fronts, 450 ppm to 12%",2026-12-31,opened
+zhao23,https://www.mdpi.com/2075-163X/13/6/795,"Steel slag at 20% CO2, 25 C, 75% RH",2026-12-31,opened
+reddy,https://par.nsf.gov/servlets/purl/10104623,BOF slag batch and column tests at 50% CO2,2026-12-31,opened
+ss23,https://doi.org/10.3390/ma16186204,"China steel slag stock and use rate, introduction",2026-12-31,opened
+concrete22,https://doi.org/10.3390/ma15196513,"Cement paste powder, 0.04-80% CO2",2026-12-31,opened
+huntzinger09,https://doi.org/10.1016/j.jhazmat.2009.01.122,Abstract via PubMed,2026-12-31,opened (abstract only)
+carbide24,https://doi.org/10.3390/ma17051068,Section 4: 32.4 Mt/y; 82% Ca(OH)2,2026-12-31,opened
+renforth19,https://doi.org/10.1038/s41467-019-09475-5,"Full text via PubMed Central, Table 1",2026-12-31,opened
+ma22,https://authors.library.caltech.edu/117193,Abstract: China natural uptake,2026-12-31,opened (abstract only)
+wp26,https://international-aluminium.org/wp-content/uploads/2026/01/Bauxite-White-Paper-FINAL.pdf,Section 3 end; abstract,2026-12-31,opened
+uibu,https://digikogu.taltech.ee/en/Download/9cad3105-d391-4929-b4b6-b5d8d6a063af,"Section 4.5, Tables 15-16",2026-12-31,opened
+tea24,https://doi.org/10.1016/j.heliyon.2024.e27791,Tailings injection opex model at 10% CO2,2026-12-31,opened
+perm23,https://mdpi.com/2075-163X/13/7/855,Tailings permeability range,2026-12-31,opened
+crawford24,https://ceaa-acee.gc.ca/050/documents/p83857/159990E.pdf,"In-process tailings carbonation section, 1.3 Mt/y",2026-12-31,opened
+ham18,https://eprints.whiterose.ac.uk/128794/1/Manuscript%20IJGGC_2017_767%20Hamilton%20et%20al_REVISED.pdf,Woodsreef 24.2 Mt; trace metals,2026-12-31,opened
+era26,https://www.erawa.com.au/sites/default/files/notice-bhp-nickel-west-pty-ltd-2025-asset-management-system-review.pdf,"Suspended October 2024, care and maintenance; does not give a review date",2026-12-31,opened
+bhp20f,https://www.sec.gov/Archives/edgar/data/0000811809/000119312526354647/bhp-20260630.htm,403; review by February 2027 seen only in a search summary,2026-12-31,could_not_open
+flipkens26,https://bg.copernicus.org/articles/23/399/2026/bg-23-399-2026.pdf,"Kiln dust tonnage, capacity, landfilling",2026-12-31,opened
+kandji17,https://agris.fao.org/search/en/records/65de4ff04c5aef494fdb926a,"Abstract: pH 9-10, low metals, hardpan",2026-12-31,opened (abstract only)
+cbc20,https://amp.cbc.ca/news/canada/montreal/quebec-asbestos-1.5685615,403,2026-12-31,could_not_open
+minerals,../../minerals/README.md,"Sibling note: Quebec stock, slag arisings, kimberlite forecast, Consett",2026-12-31,opened
+plant,../plant/README.md,"Sibling note: whole-plant cost about $24 best, $406 documented",2026-12-31,opened
+cycle,../../cycle/items.csv,Sibling note: cost lines of variant B',2026-12-31,opened

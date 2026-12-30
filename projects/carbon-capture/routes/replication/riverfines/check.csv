@@ -1,0 +1,34 @@
+quantity,value,unit,tag
+"calcite rate, pH 6.5, 2000 uatm, 10 C",1.4e-06,mol/m2/s,D from S
+"share dissolved, 10 um, 1 d in the water",0.96-1.00,fraction (smooth; 3x surface roughness),D on A
+"share dissolved, 10 um, 7 d in the water",1.00-1.00,fraction (smooth; 3x surface roughness),D on A
+"share dissolved, 20 um, 1 d in the water",0.69-1.00,fraction (smooth; 3x surface roughness),D on A
+"share dissolved, 20 um, 7 d in the water",1.00-1.00,fraction (smooth; 3x surface roughness),D on A
+"share dissolved, 30 um, 1 d in the water",0.52-0.96,fraction (smooth; 3x surface roughness),D on A
+"share dissolved, 30 um, 7 d in the water",1.00-1.00,fraction (smooth; 3x surface roughness),D on A
+"share dissolved, 50 um, 1 d in the water",0.34-0.77,fraction (smooth; 3x surface roughness),D on A
+"share dissolved, 50 um, 7 d in the water",1.00-1.00,fraction (smooth; 3x surface roughness),D on A
+"share dissolved, 100 um, 1 d in the water",0.18-0.48,fraction (smooth; 3x surface roughness),D on A
+"share dissolved, 100 um, 7 d in the water",0.84-1.00,fraction (smooth; 3x surface roughness),D on A
+"share dissolved, 1000 um, 1 d in the water",0.02-0.06,fraction (smooth; 3x surface roughness),D on A
+"share dissolved, 1000 um, 7 d in the water",0.13-0.36,fraction (smooth; 3x surface roughness),D on A
+"mill energy, 2 mm to 10 um",35.3,kWh/t,D on A
+"mill energy, 2 mm to 20 um",24.1,kWh/t,D on A
+"mill energy, 2 mm to 50 um",14.3,kWh/t,D on A
+"mill energy, 2 mm to 60 um",12.8,kWh/t,D on A
+"vienne26 extra energy, 100 to 60 um",3.49,kWh/t (preprint prints 0.349),D
+"strong-acid case, acid would have reached the sea, f=1.0",0.68,"mol CO2 per mol CaCO3, all of it avoided sea release",D
+"strong-acid case, acid would have reached the sea, f=0.8",0.34,"mol CO2 per mol CaCO3, all of it avoided sea release",D
+river flow for 50 kt/y at 33771 m3/t,54,"m3/s, all water to saturation",D from S
+river flow for 50 kt/y at 43975 m3/t,70,"m3/s, all water to saturation",D from S
+cost: favorable,42.7,USD/net t,D on A
+"cost: favorable, fines already fine enough (no mill)",24.7,USD/net t,D on A
+"cost: favorable, fines at 5 USD/t",64.5,USD/net t,D on A
+"cost: every share 1, no mill",22.6,USD/net t,D on A
+"cost: every share 1, no mill, 1 Mt/y fees of 2 USD/t",12.3,USD/net t,D on A
+"cost: central, low end (strong acid not deducted)",469.7,USD/net t,D on A
+"cost: central, high end (truck 0.336)",812.6,USD/net t,D on A
+"cost: worst, strong acid not deducted",net source,USD/net t,D on A
+favorable: all spending allowed per t fines at 5 USD,1.26,USD/t fines,D
+same after 2 USD/t verification and fees (1 Mt/y) and 10 pct overhead,0.64,USD/t fines,D
+"favorable: handling, mill and doser per t fines",6.71,USD/t fines,D on A

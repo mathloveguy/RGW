@@ -1,0 +1,40 @@
+case,unit,row,study_input,rebuild_input,reconciled_input,study_to_rebuild,running,study_to_reconciled,better_supported,why
+central,usd per net t,STUDY figure,,,,34.40,,34.40,,"undiscounted, Puro fee"
+central,usd per net t,slag price,0,5,0,110.28,144.68,0.00,"study, for unused slag","Over a quarter of European and most Chinese steel slag is not recovered; steel slag sells for cents to a few dollars; upper average for non-granulated US slag 7.7 [N, from USGS]; zero holds only for unused slag"
+central,usd per net t,baseline uptake and lost present use,0 / 0,0.012 / 0.005,0.0092 / 0,78.06,222.74,23.94,rebuild on baseline; no lost use for unused slag,Study's own rule subtracts baseline uptake but its shore rows set it to zero; 8.7-29.2 kg/t in 30 years [N]
+central,usd per net t,crushing or screening,0,3,3,66.17,288.91,54.25,"rebuild, but not an extra cost for lumps","Works already crush slag to recover iron [S, Nippon Steel report 109]; finer sizes are extra; Bond energy is cents, plant cost assumed"
+central,usd per net t,loading and haul,1.31,7.5,7.5,136.52,425.43,111.93,rebuild; at 1 Mt/y even the best site needs a barge leg,"Study's 1.31 is an open-pit haul of 6-10 minutes; a 2 km shingle beach contract cost about 1.7 with placing [S, D]; barge rate per t-km assumed"
+central,usd per net t,placing and re-working,0,4,4,88.22,513.65,72.33,rebuild,Study left it out; beach contracts GBP 1.5-20/m3 including haul [S]
+central,usd per net t,share reacting in ten years (with grain size),0.15,0.319,0.509,-260.13,253.52,-201.73,"study, weakly; judgment on both sides",Nothing measured past 44 days; study 0.53 mm and rebuild 0.30 mm of surface consumed; the study's is informed by a seawater test
+central,usd per net t,"alkali content, CO2 per alkali, crust loss",10.7 / 0.7 / 1,10 / 0.8 / 0.9,10.7 / 0.7 / 0.9,11.98,265.50,15.95,study,0.6-0.8 mol per eq modeled near coasts; 10.7 eq/kg from milled slag; crust loss unmeasured
+central,usd per net t,own emissions (net-to-gross),0.95 / 0,1 / 0.007,1 / 0.007,20.16,285.66,10.82,rebuild,"Study's flat 5 % ignores that emissions follow slag mass, not CO2"
+central,usd per net t,"monitoring, registry, metals and pH",3.21,7,6.19,4.09,289.75,3.22,study plus an ecology line,Published registry fee plus a built-up programme; no price for shore placement exists
+central,usd per net t,"staff, permits, closure overhead",0.1 / 1.16,0.15 / 1,0.15 / 1,8.82,298.58,4.89,neither,"10 % or 15 % of operations, both assumed"
+central,usd per net t,REBUILD / RECONCILED figure,,,,298.58,298.58,130.00,,undiscounted
+central,usd per net t,time charge at 7.5% (added to each total),7.62,192.64,35.06,185.02,491.22,27.44,neither,"reaction over time is unmeasured; study log time, rebuild steady, reconciled square-root time"
+favorable,usd per net t,STUDY figure,,,,11.77,,11.77,,"undiscounted, Puro fee"
+favorable,usd per net t,slag price,0,0,0,0.00,11.77,0.00,"study, for unused slag","Over a quarter of European and most Chinese steel slag is not recovered; steel slag sells for cents to a few dollars; upper average for non-granulated US slag 7.7 [N, from USGS]; zero holds only for unused slag"
+favorable,usd per net t,baseline uptake and lost present use,0 / 0,0.005 / 0,0.00502 / 0,0.36,12.13,0.51,rebuild on baseline; no lost use for unused slag,Study's own rule subtracts baseline uptake but its shore rows set it to zero; 8.7-29.2 kg/t in 30 years [N]
+favorable,usd per net t,crushing or screening,0,3.5,0,15.18,27.31,0.00,"rebuild, but not an extra cost for lumps","Works already crush slag to recover iron [S, Nippon Steel report 109]; finer sizes are extra; Bond energy is cents, plant cost assumed"
+favorable,usd per net t,loading and haul,1.31,2.9,4.61,6.90,34.21,20.37,rebuild; at 1 Mt/y even the best site needs a barge leg,"Study's 1.31 is an open-pit haul of 6-10 minutes; a 2 km shingle beach contract cost about 1.7 with placing [S, D]; barge rate per t-km assumed"
+favorable,usd per net t,placing and re-working,0,1.5,0,6.51,40.71,0.00,rebuild,Study left it out; beach contracts GBP 1.5-20/m3 including haul [S]
+favorable,usd per net t,share reacting in ten years (with grain size),0.5,0.875,0.5,-10.63,30.09,0.00,"study, weakly; judgment on both sides",Nothing measured past 44 days; study 0.53 mm and rebuild 0.30 mm of surface consumed; the study's is informed by a seawater test
+favorable,usd per net t,"alkali content, CO2 per alkali, crust loss",10.7 / 0.8 / 1,12.7 / 0.85 / 1,10.7 / 0.8 / 1,-4.32,25.76,0.00,study,0.6-0.8 mol per eq modeled near coasts; 10.7 eq/kg from milled slag; crust loss unmeasured
+favorable,usd per net t,own emissions (net-to-gross),0.95 / 0,1 / 0.00295,1 / 0.0057,-0.73,25.03,-0.38,rebuild,"Study's flat 5 % ignores that emissions follow slag mass, not CO2"
+favorable,usd per net t,"monitoring, registry, metals and pH",3.21,3,4.21,-0.23,24.81,1.08,study plus an ecology line,Published registry fee plus a built-up programme; no price for shore placement exists
+favorable,usd per net t,"staff, permits, closure overhead",0.1 / 1.16,0.1 / 1,0.1 / 1,-0.49,24.32,-0.59,neither,"10 % or 15 % of operations, both assumed"
+favorable,usd per net t,REBUILD / RECONCILED figure,,,,24.32,24.32,32.76,,undiscounted
+favorable,usd per net t,time charge at 7.5% (added to each total),1.84,7.73,7.91,5.89,32.05,6.07,neither,"reaction over time is unmeasured; study log time, rebuild steady, reconciled square-root time"
+documented,"usd per t slag, with overhead",STUDY figure,,,,1.44,,1.44,,no dollar bridge exists because the rebuild has no net removal
+documented,"usd per t slag, with overhead",slag price,0,20,5,23.50,24.94,5.63,"study, for unused slag","Over a quarter of European and most Chinese steel slag is not recovered; steel slag sells for cents to a few dollars; upper average for non-granulated US slag 7.7 [N, from USGS]; zero holds only for unused slag"
+documented,"usd per t slag, with overhead",crushing or screening,0,2,1,2.35,27.29,1.12,"rebuild, but not an extra cost for lumps","Works already crush slag to recover iron [S, Nippon Steel report 109]; finer sizes are extra; Bond energy is cents, plant cost assumed"
+documented,"usd per t slag, with overhead",loading and haul,1.31,17.2,7.5,18.67,45.96,6.96,rebuild; at 1 Mt/y even the best site needs a barge leg,"Study's 1.31 is an open-pit haul of 6-10 minutes; a 2 km shingle beach contract cost about 1.7 with placing [S, D]; barge rate per t-km assumed"
+documented,"usd per t slag, with overhead",placing and re-working,0,10,4,11.75,57.71,4.50,rebuild,Study left it out; beach contracts GBP 1.5-20/m3 including haul [S]
+documented,"usd per t slag, with overhead","staff, permits, closure overhead",0.1 / 1.16,0.25 / 1,0.15 / 1,3.79,61.49,0.47,neither,"10 % or 15 % of operations, both assumed"
+documented,"usd per t slag, with overhead",REBUILD / RECONCILED figure,,,,61.49,61.49,20.12,,
+documented,net kg CO2 per t slag,STUDY figure,,,,11.27,,11.27,,no dollar bridge exists because the rebuild has no net removal
+documented,net kg CO2 per t slag,baseline uptake and lost present use,0 / 0,0.03 / 0.03,0.0092 / 0.005,-60.00,-48.73,-14.20,rebuild on baseline; no lost use for unused slag,Study's own rule subtracts baseline uptake but its shore rows set it to zero; 8.7-29.2 kg/t in 30 years [N]
+documented,net kg CO2 per t slag,share reacting in ten years (with grain size),0.036,0.0297,0.036,-1.58,-50.30,0.00,"study, weakly; judgment on both sides",Nothing measured past 44 days; study 0.53 mm and rebuild 0.30 mm of surface consumed; the study's is informed by a seawater test
+documented,net kg CO2 per t slag,"alkali content, CO2 per alkali, crust loss",10.7 / 0.7 / 1,8 / 0.7 / 0.75,10.7 / 0.7 / 1,-4.63,-54.94,0.00,study,0.6-0.8 mol per eq modeled near coasts; 10.7 eq/kg from milled slag; crust loss unmeasured
+documented,net kg CO2 per t slag,own emissions (net-to-gross),0.95 / 0,1 / 0.016,1 / 0.007,-15.57,-70.51,-6.41,rebuild,"Study's flat 5 % ignores that emissions follow slag mass, not CO2"
+documented,net kg CO2 per t slag,REBUILD / RECONCILED figure,,,,-70.51,-70.51,-9.34,,

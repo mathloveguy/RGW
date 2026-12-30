@@ -1,0 +1,27 @@
+key,url,what_was_read,date_opened,status
+dupre2003,https://comptes-rendus.academie-sciences.fr/geoscience/articles/en/10.1016/j.crte.2003.09.015/,Fig. 2 caption via fetch tool: 11.7e12 mol/yr at 360 ppmv (model),2026-12-31,opened
+ma2014,https://bg.copernicus.org/articles/11/6251/2014/,abstract page via fetch tool: NEE -25.00 +/- 12.70 g C m-2 yr-1; DIC from respiration,2026-12-31,opened
+li2015,https://news.agu.org/press-release/carbon-sink-detected-underneath-worlds-deserts,press release on Li et al. 2015; paper itself not opened,2026-12-31,opened
+cailleau2011,https://bg.copernicus.org/articles/8/1755/2011/bg-8-1755-2011.pdf,text searched: non-carbonate Ca condition; no per-hectare rate. 5.76 kg C/tree seen only in search excerpt,2026-12-31,opened
+mccutcheon2018,https://eprints.whiterose.ac.uk/145175/1/McCutcheon_2018_ES%26T_Biogenic_Magnesite_Just_Accepted.pdf,abstract and text lines: up to 238 t/ha/y extrapolated from a fed bioreactor; 240-fold at 10% CO2; in situ water limit,2026-12-31,opened
+power2016,https://doi.org/10.1021/acs.est.5b04779,"PubMed abstract (PMID 26829491): bovine CA, 10% CO2, brucite slurry, up to 240%, still CO2-limited",2026-12-31,opened
+reunion1996,https://goldschmidt.info/1996/372.html,abstract via fetch tool: consumption of atmospheric CO2 varies between 1000 and 4000 10^3 mol/km2/yr,2026-12-31,opened
+power2015,https://meetingorganizer.copernicus.org/EGU2015/EGU2015-4140.pdf,carbonic anhydrase on brucite; search excerpt only (redirect on fetch),2026-12-31,could_not_open
+ohraymond2006,https://lter.kbs.msu.edu/citations/2321,search excerpt only: 0.95 g C m-2 yr-1,2026-12-31,could_not_open
+hamilton2007,https://deepblue.lib.umich.edu/bitstream/2027.42/95356/1/gbc1382.pdf,403; not retried,2026-12-31,could_not_open
+pershing2010,https://www.nationalgeographic.com/environment/article/how-much-is-a-whale-worth,search excerpt only,2026-12-31,could_not_open
+phytolith,https://link.springer.com/10.1007/s11104-024-06700-z,search excerpt only,2026-12-31,could_not_open
+nasem2022,https://www.nap.edu/read/26278,search excerpt only,2026-12-31,could_not_open
+dessert2003,https://home.uevora.pt/~cribeiro/CO2Seq/Dessert%20et%20al%202003%20Basalt%20weathering%20and%20C%20Sequestration.pdf,"course-page copy; Table 1 (Reunion 2.26, Java 6.41 x10^6 mol/km2/yr), 4.08e12 mol/yr over 6.8e6 km2",2026-12-31,opened
+timmermann2025,https://doi.org/10.1111/gcb.70216,PubMed Central full text: 0.57 +/- 0.17% against 0.15 +/- 0.10% CaCO3 equivalent; 'upper limit'; competing interests,2026-12-31,opened
+schlesinger2017,https://doi.org/10.1111/gcb.13336,PubMed abstract (PMID 27135436): eddy-covariance desert uptake 'must now be questioned',2026-12-31,opened
+mccutcheon2017,https://eprints.whiterose.ac.uk/137279/1/minerals-07-00191-v2.pdf,"abstract, methods, Table 1: Woodsreef plots, acid-leached, open to air, one plot inoculated",2026-12-31,opened
+jones2024,https://www.frontiersin.org/articles/10.3389/fclim.2024.1345085/pdf,"abstract, methods 2.7-2.9, Fig. 4 caption and text: kimberlite containers, 15 months",2026-12-31,opened
+bell2024,https://doi.org/10.1101/2024.11.21.624755,preprint abstract via bioRxiv API: enzyme-gene knockouts on basalt,2026-12-31,opened
+fakhraee2024,https://doi.org/10.1038/s43016-024-01077-9,"PubMed abstract (PMID 39528741): model, up to 100 Mt/y",2026-12-31,opened
+gsa2025,https://www.globalseafood.org/advocate/can-burying-sulfide-with-reactive-iron-capture-millions-of-tons-of-carbon/,"trade article on fakhraee2024: 2-10 t/ha/y; $110-250 and $120-300, unit not stated",2026-12-31,opened
+lugworm2026,https://egusphere.copernicus.org/preprints/2026/egusphere-2026-5968/,preprint abstract via fetch tool,2026-12-31,opened
+microbial,../microbial/README.md,"sibling note, whole; no independent check in it yet",2026-12-31,opened
+mrv,../mrv/README.md,sibling note with its check,2026-12-31,opened
+iron,../iron/README.md,"sibling note, first part",2026-12-31,opened
+bio,../bio/README.md,"sibling note, first part",2026-12-31,opened

@@ -1,0 +1,72 @@
+group,item,old,new_stated_years_only,new_with_publication_years,change_with_publication_years,new_low,new_high,method
+machine stack,"(a) hydroxide calcium loop, documented",212,266.4,267.0,+26%,250.6,274.5,line by line
+machine stack,"(a) hydroxide calcium loop, central",158,191.0,198.0,+25%,185.3,204.2,line by line
+machine stack,"(a) hydroxide calcium loop, best",118,144.2,150.0,+27%,139.9,154.7,line by line
+machine stack,"(b) solid amine, documented",865,949.9,1019.5,+18%,949.9,1040.3,line by line
+machine stack,"(b) solid amine, central",233,233.0,279.3,+20%,233.0,286.3,line by line
+machine stack,"(b) solid amine, best",81,81.0,90.1,+11%,81.0,92.3,line by line
+machine stack,"(c) humidity-swing resin, documented",1172,1172.0,1290.4,+10%,1172.0,1432.8,line by line
+machine stack,"(c) humidity-swing resin, central",192,192.0,210.6,+10%,192.0,221.3,line by line
+machine stack,"(c) humidity-swing resin, best",37,37.4,39.5,+7%,37.4,39.8,line by line
+machine stack,"(d) hydroxide film, waste lime, documented",672,777.8,831.1,+24%,777.8,853.7,line by line
+machine stack,"(d) hydroxide film, waste lime, central",118,118.4,143.2,+21%,118.4,146.8,line by line
+machine stack,"(d) hydroxide film, waste lime, best",51,51.0,66.9,+31%,51.0,69.3,line by line
+"frontier class A, 1 Mt to 1 Gt",documented,212,266.4,267.0,+26%,250.6,274.5,"cheaper of (a), (b): (a)"
+"frontier class A, 1 Mt to 1 Gt",central,158,191.0,198.0,+25%,185.3,204.2,"cheaper of (a), (b): (a)"
+"frontier class A, 1 Mt to 1 Gt",best,81,81.0,90.1,+11%,81.0,92.3,"cheaper of (a), (b): (b)"
+"capture only, best",(a),88,110.4,115.4,+31%,107.0,119.3,line by line
+"capture only, best",(b),60,60.0,67.4,+12%,60.0,69.3,line by line
+"capture only, best",(c),33,33.4,35.5,+7%,33.4,35.8,line by line
+"capture only, best",(d),42,42.0,55.9,+33%,42.0,58.0,line by line
+"capture only, central",(a),109,136.6,142.6,+31%,132.1,147.6,line by line
+"capture only, central",(b),186,186.0,226.8,+22%,186.0,232.4,line by line
+"capture only, central",(c),138,138.0,148.1,+7%,138.0,158.9,line by line
+"capture only, central",(d),86,86.0,106.9,+24%,86.0,109.8,line by line
+sensitivity,amine best at 12.5 % capital charge,100,100.1,114.8,+15%,110.0,118.4,line by line
+other route,old lime yard; steel slag (documented): 2188,2188,2188.0,2188.0,+0%,2188.0,2303.1,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,old lime yard; steel slag (documented): 2000,2000,2000.0,2000.0,+0%,2000.0,2105.2,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,old lime yard; steel slag (central): 77,77,77.0,77.0,+0%,77.0,81.1,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,old lime yard; steel slag (central): 220,220,220.0,220.0,+0%,220.0,231.6,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"fresh lime thin lifts (documented, central, humid, arid): 1193",1193,1193.0,1193.0,+0%,1193.0,1255.8,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"fresh lime thin lifts (documented, central, humid, arid): 52",52,52.0,52.0,+0%,52.0,54.7,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"fresh lime thin lifts (documented, central, humid, arid): 7.3",7.3,7.3,7.3,+0%,7.3,7.7,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"fresh lime thin lifts (documented, central, humid, arid): 10.9",10.9,10.9,10.9,+0%,10.9,11.5,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"tailings tilled (central, best): 400",400,400.0,400.0,+0%,400.0,421.0,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"tailings tilled (central, best): 41",41,41.0,41.0,+0%,41.0,43.2,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"tailings thinner lifts (central, best): 222",222,222.0,222.0,+0%,222.0,233.7,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"tailings thinner lifts (central, best): 11.6",11.6,11.6,11.6,+0%,11.6,12.2,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"slag in cooling water (central, best): 86",86,86.0,86.0,+0%,86.0,90.5,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"slag in cooling water (central, best): 32",32,32.0,32.0,+0%,32.0,33.7,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"slag on tidal shore (documented, central, best): 132",132,132.0,132.0,+0%,132.0,138.9,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"slag on tidal shore (documented, central, best): 34",34,34.0,34.0,+0%,34.0,35.8,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"slag on tidal shore (documented, central, best): 12",12,12.0,12.0,+0%,12.0,12.6,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"soda brine to sea (documented, best): 389",389,389.0,389.0,+0%,389.0,389.0,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"soda brine to sea (documented, best): 34",34,34.0,34.0,+0%,34.0,34.0,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"ocean iron (central, best): 310",310,310.0,310.0,+0%,310.0,310.0,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"ocean iron (central, best): 78",78,78.0,78.0,+0%,78.0,78.0,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"ocean phosphate (central, best): 100",100,100.0,100.0,+0%,100.0,100.0,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"ocean phosphate (central, best): 25",25,25.0,25.0,+0%,25.0,25.0,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"farm microbes (documented, central, best): 197",197,197.0,197.0,+0%,197.0,202.2,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"farm microbes (documented, central, best): 62",62,62.0,62.0,+0%,62.0,63.6,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"farm microbes (documented, central, best): 8.3",8.3,8.3,8.3,+0%,8.3,8.5,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"biochar (documented, central, best): 1071",1071,1071.0,1071.0,+0%,1071.0,1099.2,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"biochar (documented, central, best): 100",100,100.0,100.0,+0%,100.0,102.6,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"biochar (documented, central, best): 23",23,23.0,23.0,+0%,23.0,23.6,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"buried residue (documented, central, best): 200",200,200.0,200.0,+0%,200.0,205.3,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"buried residue (documented, central, best): 67",67,67.0,67.0,+0%,67.0,68.8,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"buried residue (documented, central, best): 51",51,51.0,51.0,+0%,51.0,52.3,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"forest regrowth (documented low, high, best): 10.7",10.7,10.7,10.7,+0%,10.7,10.7,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"forest regrowth (documented low, high, best): 11.8",11.8,11.8,11.8,+0%,11.8,11.8,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"forest regrowth (documented low, high, best): 5",5,5.0,5.0,+0%,5.0,5.0,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"fermentation CO2 (documented low, high, central, floor low, high): 126",126,126.0,126.0,+0%,126.0,126.0,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"fermentation CO2 (documented low, high, central, floor low, high): 153",153,153.0,153.0,+0%,153.0,153.0,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"fermentation CO2 (documented low, high, central, floor low, high): 65",65,65.0,65.0,+0%,65.0,65.0,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"fermentation CO2 (documented low, high, central, floor low, high): 18",18,18.0,18.0,+0%,18.0,18.0,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"fermentation CO2 (documented low, high, central, floor low, high): 20",20,20.0,20.0,+0%,20.0,20.0,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"frontier 1 Mt assumed scales (documented, central, best): 132",132,132.0,132.0,+0%,132.0,138.9,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"frontier 1 Mt assumed scales (documented, central, best): 34",34,34.0,34.0,+0%,34.0,35.8,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+other route,"frontier 1 Mt assumed scales (documented, central, best): 5.1",5.1,5.1,5.1,+0%,5.1,5.4,note already in 2025 or current prices; high = ceiling if its oldest dated input applied to the whole row
+published forecast,forecast Young lower bound,100,124.0,124.0,+24%,124.0,125.9,GDP deflator; high = CPI
+published forecast,"forecast median, low",341,372.4,372.4,+9%,372.4,375.1,GDP deflator; high = CPI
+published forecast,"forecast median, high",374,408.4,408.4,+9%,408.4,411.4,GDP deflator; high = CPI
+market,average disclosed DACCS price,516,516.0,516.0,+0%,516.0,516.0,transaction average; not converted

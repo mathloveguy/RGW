@@ -1,0 +1,17 @@
+region_or_company,year,share_used,published_by,use,source_key,tag
+China,published 2016 (data year not stated),100%,"China Chlor-Alkali Industry Association, reposted by CCIA",mainly cement,cc2016,S
+China,2023 review,about 40%,Yao et al.; no citation on that sentence,,yao2023,S
+Wuhai city,2021,74.9% (of 1.91 Mt),Wuhai ecology bureau; category is mainly carbide slag,,wuhai2021,S
+Wuhai city,2023,rate not given; >= 0.87 Mt to two named users,Wuhai ecology bureau,plus mixed flows to cement and pit-reclamation fill,wuhai2023,S
+Wuhai city,2024,rate not given; 0.57 Mt to one named user,Wuhai ecology bureau,plus mixed flows to cement and pit-reclamation fill,wuhai2024,S
+Xinjiang Tianye,2025,100%,company annual report (claim),cement (5.35 Mt/y cement capacity),tianye,S
+Zhongtai Fukang,2022,not given; 7000-7500 t/d to one cement firm,"Fukang government article, reposted",cement clinker,fukang,S
+Wuhai city,2024,used 90.2% of 2.24 Mt; disposed 0.22 Mt; stored 0,"Wuhai ecology bureau; 'chemical waste', contents not defined in the 2024 bulletin",used includes reclamation fill,wuhai2024,S
+Wuhai city,2025,used 83.2% of 3.38 Mt; disposed 0.56 Mt; stored 0.004,"Wuhai ecology bureau; 'chemical waste' = carbide slag, desulfurization ash etc.",used includes reclamation fill,wuhai2025,S
+"Wuhai city, burial as fill inside 'used'",2025,">= 1.08 Mt of category (slag share unknown, none to all)",derived from facility table,pit and mine-void reclamation fill,wuhai2025,D
+Yinglite Chemical (Shizuishan),2024,94.0% of 0.63 Mt; 0.04 Mt unused,company via China News Service,"desulfurizer, neutralizer, bleach",ylt2025,S
+Shizuishan city,2025,no slag category; 0.18 Mt used by two power plants,Shizuishan bulletin,desulfurization,szs2025,S
+"China, carbide output (not a use share)",2024,31.08 Mt CaC2,China Calcium Carbide Industry Association,,neican2025,S
+Ordos,2015,about 4.9 Mt generated,city plan,,ordos13,U
+Yulin,2019,87.1% of 2.19 Mt,journal article quoted in search,"cement, desulfurization",yulin2019,U
+Alxa League,2019,"about 62% of 0.028 Mt (slag, sludge, salt mud)","league report, search summary",,alxa2019,U

@@ -1,0 +1,49 @@
+machine,case,row,study,replication,gap_rep_minus_study,ruled,ruling
+humidity-swing resin,central,sorbent,58.1,100.9,42.8,123.4,study inventory (measured isotherm and outdoor rate); central price 20 $/kg not 7; best keeps study
+humidity-swing resin,central,contactor,11.0,22.5,11.5,22.5,"central 300 $/t-yr (replication, assumed; nothing built); best keeps the unbuilt curtain design"
+humidity-swing resin,central,other process capital,1.0,0.0,-1.0,1.0,"gas loop ducts and blower, study only"
+humidity-swing resin,central,power,4.5,4.8,0.3,4.8,"Flory low end of practical conveying, 160 kWh/t; best keeps study"
+humidity-swing resin,central,water,44.5,13.0,-31.5,44.5,"about 9 t/t at 4.78 central, 0.50 best: vapour floor; a soaked sheet needs about 40, dipped bead packets about 100"
+humidity-swing resin,central,labour and upkeep,11.9,31.4,19.5,21.0,central 15 crew plus 2 % upkeep; best keeps study
+humidity-swing resin,central,tax and insurance,1.8,0.0,-1.8,6.3,2 % of plant cost central; best keeps study
+humidity-swing resin,central,construction interest,1.7,0.0,-1.7,2.0,8.45 % of capital
+humidity-swing resin,central,net-to-gross,13.6,30.5,16.8,39.8,"central 0.85, best 0.94 (Flory life-cycle range is wide)"
+humidity-swing resin,central,TOTAL capture only,148.1,203.1,55.0,265.2,
+humidity-swing resin,best,sorbent,17.4,4.2,-13.1,17.4,study inventory (measured isotherm and outdoor rate); central price 20 $/kg not 7; best keeps study
+humidity-swing resin,best,contactor,4.1,7.5,3.4,4.1,"central 300 $/t-yr (replication, assumed; nothing built); best keeps the unbuilt curtain design"
+humidity-swing resin,best,other process capital,0.4,0.0,-0.4,0.4,"gas loop ducts and blower, study only"
+humidity-swing resin,best,power,0.6,0.3,-0.3,0.6,"Flory low end of practical conveying, 160 kWh/t; best keeps study"
+humidity-swing resin,best,water,4.8,2.5,-2.3,4.8,"about 9 t/t at 4.78 central, 0.50 best: vapour floor; a soaked sheet needs about 40, dipped bead packets about 100"
+humidity-swing resin,best,labour and upkeep,5.5,7.5,2.0,5.5,central 15 crew plus 2 % upkeep; best keeps study
+humidity-swing resin,best,tax and insurance,0.8,0.0,-0.8,0.8,2 % of plant cost central; best keeps study
+humidity-swing resin,best,construction interest,0.7,0.0,-0.7,0.7,8.45 % of capital
+humidity-swing resin,best,net-to-gross,1.2,1.4,0.2,2.2,"central 0.85, best 0.94 (Flory life-cycle range is wide)"
+humidity-swing resin,best,TOTAL capture only,35.5,23.4,-12.1,36.5,
+"hydroxide film, waste lime",central,sorbent,2.6,5.0,2.4,2.6,study: caustic soda for drift and soda left in solids
+"hydroxide film, waste lime",central,contactor,14.3,25.7,11.4,25.7,"central: built-type fan contactor (Keith, vendor SPX); best: unbuilt wind cassettes"
+"hydroxide film, waste lime",central,other process capital,6.4,23.2,16.7,23.2,central: pellet reactor and fines filter; best: study tank and filter
+"hydroxide film, waste lime",central,plant around the contactor,0.0,10.2,10.2,10.2,"buildings, transformer, other equipment: study left them out"
+"hydroxide film, waste lime",central,power,0.6,3.6,3.0,2.5,central: paper's 82 kWh/t fans and pumps
+"hydroxide film, waste lime",central,water,4.7,0.0,-4.7,4.7,"4.7 t/t evaporated, 1 $/t central, 0.50 best"
+"hydroxide film, waste lime",central,lime handling and filtration,15.4,15.0,-0.4,8.7,study's moving cost; central filters only fines and residue after a pellet reactor; best filters all
+"hydroxide film, waste lime",central,lined pad and land,12.4,0.0,-12.4,12.4,needed for soda-bearing calcite; study's assumed pad
+"hydroxide film, waste lime",central,labour and upkeep,22.8,26.2,3.4,26.2,central 20 $ (2016) escalated; best keeps study
+"hydroxide film, waste lime",central,tax and insurance,0.0,0.0,0.0,15.7,"2 % of plant cost central, 0.5 % best"
+"hydroxide film, waste lime",central,construction interest,2.7,0.0,-2.7,5.0,8.45 % of capital
+"hydroxide film, waste lime",central,price year,0.0,-5.9,-5.9,0.0,"replication used 1.33/1.25, index is 1.49"
+"hydroxide film, waste lime",central,net-to-gross,25.1,11.4,-13.7,42.0,study net factor including additional share (required by the test)
+"hydroxide film, waste lime",central,TOTAL capture only,106.9,114.3,7.4,178.8,
+"hydroxide film, waste lime",best,sorbent,1.1,2.0,0.9,1.1,study: caustic soda for drift and soda left in solids
+"hydroxide film, waste lime",best,contactor,12.7,25.7,13.0,12.7,"central: built-type fan contactor (Keith, vendor SPX); best: unbuilt wind cassettes"
+"hydroxide film, waste lime",best,other process capital,3.7,11.6,7.9,3.7,central: pellet reactor and fines filter; best: study tank and filter
+"hydroxide film, waste lime",best,plant around the contactor,0.0,5.7,5.7,5.7,"buildings, transformer, other equipment: study left them out"
+"hydroxide film, waste lime",best,power,0.6,2.2,1.6,0.6,central: paper's 82 kWh/t fans and pumps
+"hydroxide film, waste lime",best,water,2.4,0.0,-2.4,2.4,"4.7 t/t evaporated, 1 $/t central, 0.50 best"
+"hydroxide film, waste lime",best,lime handling and filtration,6.0,0.0,-6.0,6.0,study's moving cost; central filters only fines and residue after a pellet reactor; best filters all
+"hydroxide film, waste lime",best,lined pad and land,12.4,0.0,-12.4,12.4,needed for soda-bearing calcite; study's assumed pad
+"hydroxide film, waste lime",best,labour and upkeep,10.9,13.1,2.2,10.9,central 20 $ (2016) escalated; best keeps study
+"hydroxide film, waste lime",best,tax and insurance,0.0,0.0,0.0,1.5,"2 % of plant cost central, 0.5 % best"
+"hydroxide film, waste lime",best,construction interest,1.9,0.0,-1.9,1.9,8.45 % of capital
+"hydroxide film, waste lime",best,price year,0.0,-7.5,-7.5,0.0,"replication used 1.33/1.25, index is 1.49"
+"hydroxide film, waste lime",best,net-to-gross,4.4,2.8,-1.6,5.0,study net factor including additional share (required by the test)
+"hydroxide film, waste lime",best,TOTAL capture only,55.9,55.5,-0.4,63.6,

@@ -1,0 +1,27 @@
+key,url,what_was_read,date_opened,status
+study,../../challenge/README.md,"full note, lines.csv, ledger.csv, script section 14: shore cases, haul ruling, monitoring lines",2026-12-31,sibling note read
+rebuild,../slag/README.md,"full note, replication.py, results.csv, comparison.csv, sources.csv",2026-12-31,sibling note read
+slag_seawater,../../evidence/slag_seawater/README.md,"full note: seawater experiments, 44-day lump test, share judgments, dilution, law",2026-12-31,sibling note read
+slag_land,../../evidence/slag/README.md,"full note: 8.7-29.2 kg/t after 30 years, Consett 3.6%",2026-12-31,sibling note read
+mrv,../../mrv/README.md,"ocean lines and registry_fees.csv (ocean outfall 3.21 Puro and 5.09 Isometric at 1 Mt/y)",2026-12-31,sibling note read in part
+verification,../../evidence/verification/README.md,"documented costs and registry fee tables",2026-12-31,sibling note read in part
+lime,../reconcile_lime/README.md,"method, handling treatment, reconciled figures",2026-12-31,sibling note read
+ea_coast,https://assets.publishing.service.gov.uk/media/6034ee168fa8f5432c277c23/Cost_estimation_for_coastal_protection.pdf,"section 1.5.1 and Table 1.3: Seaford shingle recycling 360,000 m3 for GBP 451k, maximum 2 km haul (2002-2003); shingle recycling GBP 1.50-20/m3 (2008 costs); recharge schemes GBP 9-32/m3",2026-12-31,opened
+usda_gtr,https://www.ams.usda.gov/sites/default/files/media/GTR01112024.pdf,"Table 9: southbound barge rate St. Louis 13.01 USD per short ton, 9 January 2024 (grain); river distance recalled, not read",2026-12-31,opened
+bond_table,https://www.911metallurgist.com/blog/table-of-bond-work-index-by-minerals,"slag entries about 10-17 kWh per short ton, blast-furnace slag 12.2 and 18.3; steel slag not separated",2026-12-31,opened
+nippon109,https://www.nipponsteel.com/en/tech/report/nssmc/pdf/109-03.pdf,"section 2.3: steelmaking slag is crushed and magnetically separated to recover iron, then sized and aged; port and marine use described, no tonnage",2026-12-31,opened
+oosterschelde,https://pmc.ncbi.nlm.nih.gov/articles/PMC8457184,"BOF slag 45-180 mm applied for underwater dike reinforcement 2009-2018; pH rose to 8.5 in low-refreshment tanks; white precipitate on the slag; no tonnage (page extractor)",2026-12-31,opened
+flume2013,https://www.jstage.jst.go.jp/article/jscejoe/69/2/69_I_1042/_article/-char/en,"abstract: converter slag raised pH of flowing artificial seawater by 0.16-0.35; behavior varied with particle size",2026-12-31,opened
+euroslag2023,https://recycling-magazine.com/?p=40385,"search excerpt only: 0.7 Mt of 15.9 Mt steelworks slag in hydraulic engineering, EU and Great Britain, 2023; page returned 404",2026-12-31,could_not_open
+usgs_mcs2026,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-steel-slag.pdf,"HTTP 403 here, not retried; prices taken from the two notes that opened the 2025 and 2026 editions",2026-12-31,could_not_open
+fx2025,https://www.poundsterlinglive.com/data/currencies/gbp-pairs/GBPUSD-exchange-rate/history/2025,"search excerpt only: 2025 average 1.3186 USD per GBP",2026-12-31,excerpt_only
+jp_booklet,https://hbw1004a2drq.smartrelease.jp/cms/wp-content/themes/original/pdf/booklet-slag-en_2025.pdf,"HTTP 401; Japanese port tonnage not obtained",2026-12-31,could_not_open
+crush_cost,https://www.aggbusiness.com/fixed-cost-tonne-crushing-solution/,"HTTP 403; no published crushing cost per tonne obtained",2026-12-31,could_not_open
+euroslag2018,https://www.recovery-worldwide.com/en/artikel/slag-recycling-3528047.html,"check: EU28 steelworks slag 2018, 16.3 Mt: 72.4% recovered, 15.3% interim storage, 12.3% dumps and landfill, 4.5% hydraulic engineering (trade article citing EUROSLAG; page extractor)",2026-12-31,opened
+mdpi2025,https://www.mdpi.com/2075-4701/15/5/537,"check: review; China 160 Mt steel slag in 2024, utilisation 29.5% (older figure repeated), Japan 98.4%, Europe 87.0%, US 84.4%; first 100,000 characters",2026-12-31,opened
+dte_india,https://www.downtoearth.org.in/energy/inner-steel,"check: over 15 Mt of steel slag stockpiled in Indian slag yards (analysis of pollution board data; page extractor)",2026-12-31,opened
+imyb2022,https://www.ibm.gov.in/writereaddata/files/171817703066694d06a2210IronSteel_Scrap_Slag_IMYB_2022.pdf,"check: steel slag 150-200 kg per tonne; cold slag used internally and sold; no use share found",2026-12-31,opened
+strefler2018,https://publications.pik-potsdam.de/rest/items/item_22335_3/component/file_22336/content,"check: section 4: mining, crushing and grinding investment 5.0 and O&M 25.1 US$ per t rock; mining and crushing energy 0.01-0.03 GJ/t; road 0.05 US$/t-km, ship about 50 times cheaper",2026-12-31,opened
+core_525033843,https://core.ac.uk/download/525033843.pdf,"check: HTTP 403, not retried",2026-12-31,could_not_open
+ancillary,../ancillary/README.md,"checked note and results.csv: in-place monitoring and registry total at 100,000 t a year, 8.33 low and 14.64 central",2026-12-31,sibling note read
+korea,../../korea/README.md,"rows on slag in cooling water, Dangjin tonnage and distance, pH limit 5.8-8.6, later-findings section",2026-12-31,sibling note read in part

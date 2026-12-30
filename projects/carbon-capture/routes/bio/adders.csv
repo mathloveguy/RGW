@@ -1,0 +1,8 @@
+case,mrv_transaction_usd_per_t,buffer,leakage,max_base_cost_for_5_usd2025,natregen_GtCO2_30yr_at_full_5,full_cost_of_a_5_dollar_base_tonne
+none (published curve),0.0,0.0,0.0,5.0,2.62,5.0
+low: lowest transaction cost only,0.13,0.0,0.0,4.87,2.55,5.13
+buffer 8.7%,0.13,0.087,0.0,4.43,2.32,5.62
+buffer 8.7% + leakage 10%,0.13,0.087,0.1,3.98,2.08,6.25
+buffer 19.2% + leakage 10% + BioCarbon average cost,1.43,0.192,0.1,2.2,1.16,8.84
+highest transaction cost without insurance,6.73,0.0,0.0,-1.73,0.0,11.73
+highest transaction cost with insurance,11.38,0.0,0.0,-6.38,0.0,16.38

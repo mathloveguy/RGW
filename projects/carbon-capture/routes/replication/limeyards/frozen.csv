@@ -1,0 +1,67 @@
+# frozen before opening any study file, 2026-12-31 05:04:20 KST
+quantity,documented_worst,central,best_defensible,unit,tag
+input_caoh2_frac,0.6,0.75,0.82,mass fraction of dry solids,A (fresh slag 0.82 of Ca as hydroxide: S)
+input_dry_density,0.7,0.8,0.9,t dry/m3 in place,A
+input_x_max,0.5,0.6,0.85,conversion reached,"A (0.57 plateau, 0.90 pure: S)"
+input_d_eff,1e-07,6e-07,3e-06,m2/s effective CO2 diffusivity,D/A (lab trays give 0.6-4e-6: D from S)
+input_active,0.35,0.65,0.85,"share of year damp, unfrozen, not saturated",A
+input_depth,0.15,0.3,0.5,m reachable by ripping and turning,A
+input_cap,10,25,50,kg CO2/m2/yr air-supply ceiling,"A (32 plot, 73 lab thin layer: S)"
+input_pass_cost,310,185,93,USD/ha/pass,"D: 25 USD/acre custom rate (S) x 5, 3, 1.5 (A)"
+input_water_mm,15,5,0,mm per pass,A
+input_water_price,1.5,0.8,0.5,USD/m3 applied,A
+input_dust_runoff,3e+03,1e+03,300,USD/ha/yr,A
+input_land,1e+03,300,0,USD/ha/yr access,A
+input_closure,1e+04,4e+03,1e+03,USD/ha once,A
+input_overhead,0.3,0.2,0.1,share of site costs,A
+input_sampling,1.5e+03,600,250,USD/ha/yr carbonate coring and assay,A
+input_fixed_mrv,1.5e+05,1e+05,5e+04,USD/project/yr,A
+input_fee,15,8,2,USD/t registry incl. verifier,A / S (8 calculator example) / U (2)
+input_project_ha,20,100,500,ha in one project,A
+input_diesel,20,12,8,L/ha/pass,A
+input_additional,0.7,0.9,0.97,share beyond undisturbed heap and other use,A (crust growth computed)
+input_deduction,0.2,0.1,0,uncertainty deduction,A
+input_stock_mt,20,100,300,Mt dry old unsold slag,A (about 19 Mt/yr unused in China: D from S)
+input_heap_m,15,10,5,m mean heap height,A
+crust_depth_1yr,3.66,9.33,18.1,mm,D (diffusion law; no field profile found)
+crust_depth_10yr,11.6,29.5,57.1,mm,D (diffusion law; no field profile found)
+crust_depth_30yr,20,51.1,99,mm,D (diffusion law; no field profile found)
+co2_available_per_t_dry,0.178,0.267,0.414,t CO2,D
+co2_capacity_per_ha_to_depth,187,642,1.86e+03,t CO2,D
+passes_per_year_cost_optimum,15,11,6,1/yr,D
+gross_uptake,12.5,46.8,117,t CO2/ha/yr,D from A/S
+net_uptake,6.08,37.4,113,t CO2/ha/yr,D
+baseline_crust_uptake_age10,0.704,3.08,10.4,t CO2/ha/yr,D
+net_factor,0.487,0.8,0.969,net t per gross t,D
+layer_life,15,13.7,16,yr,D
+site_cost,1.61e+04,4.74e+03,982,USD/ha/yr,D
+mrv_cost_ex_fee,9e+03,1.6e+03,350,USD/ha/yr,D
+net_cost,4.15e+03,177,13.8,USD/net t,D
+uptake_needed_for_5,not reachable,not reachable,458,gross t CO2/ha/yr,D
+uptake_needed_for_10,not reachable,3.96e+03,172,gross t CO2/ha/yr,D
+uptake_needed_for_5_if_fee_2,1.72e+04,2.64e+03,458,gross t CO2/ha/yr,D
+yard_area,190,1.25e+03,6.67e+03,ha,D from A
+annual_net_supply,0.00116,0.0468,0.753,Mt CO2/yr,D from A
+total_reachable_gross,0.0356,0.802,12.4,Mt CO2,D from A
+total_in_whole_stock,3.56,26.7,124,Mt CO2,D from A
+sensitivity_d_eff,419,177,88.4,USD/net t,D
+sensitivity_project_ha,263,177,155,USD/net t,D
+sensitivity_active,237,177,157,USD/net t,D
+sensitivity_dust_runoff,233,177,153,USD/net t,D
+sensitivity_pass_cost,217,177,141,USD/net t,D
+sensitivity_additional,226,177,165,USD/net t,D
+sensitivity_x_max,195,177,149,USD/net t,D
+sensitivity_water_mm,205,177,162,USD/net t,D
+sensitivity_deduction,199,177,161,USD/net t,D
+sensitivity_sampling,200,177,168,USD/net t,D
+sensitivity_land,199,177,168,USD/net t,D
+sensitivity_caoh2_frac,199,177,170,USD/net t,D
+sensitivity_fixed_mrv,190,177,164,USD/net t,D
+sensitivity_dry_density,190,177,167,USD/net t,D
+sensitivity_overhead,188,177,167,USD/net t,D
+sensitivity_water_price,189,177,172,USD/net t,D
+sensitivity_fee,184,177,171,USD/net t,D
+sensitivity_depth,187,177,174,USD/net t,D
+sensitivity_closure,186,177,173,USD/net t,D
+sensitivity_diesel,179,177,177,USD/net t,D
+sensitivity_cap,177,177,177,USD/net t,D

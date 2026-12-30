@@ -1,0 +1,23 @@
+input,worst,central,best,tag,why
+purity,0.85,0.92,0.97,A,CaCO3 mass fraction of fines
+dissolved,0.3,0.55,0.9,A,share dissolved; anchored on dfo liming data 32-62 pct in lakes; best needs fine grind
+carbonic,0.3,0.7,0.95,A,"share of dissolution driven by carbonic acid, not sulfuric/nitric acid"
+river_keep,0.7,0.9,0.98,A,share not lost to degassing or re-precipitation in river
+eta_sea,0.8,0.84,0.86,S,isometric_losses: about 0.84 mol DIC per mol alkalinity at 15 C
+fines_price,18.5,5.0,0.0,A,USD/t at gate; worst = mcs2026 crushed stone average 18.5 [S]
+handling,3.0,2.0,1.0,A,"loading, reclaim, drying USD/t"
+grind_GJ,1.0,0.5,0.07,A,"GJ/t; strefler: 0.07 at 50 um, 3 at 2 um [S]"
+mill_fixed,15.0,5.0,2.0,A,mill capital and O&M USD/t; strefler 5 USD/t class [S]
+usd_kWh,0.12,0.09,0.07,A,electricity; strefler 23.8 USD/GJ = 0.086 [S]
+grid_kg_kWh,0.6,0.37,0.05,A,grid emission factor
+haul_km,150,50,10,A,"quarry to doser, one way"
+usd_tkm,0.3,0.17,0.06,A,truck rate; search snippets 0.12-0.33 [U]; strefler 0.05 [S]
+kg_tkm,0.12,0.09,0.06,A,truck emissions incl empty return
+doser_capex,300000.0,200000.0,100000.0,A,USD per doser
+doser_labor,60000.0,40000.0,20000.0,A,"USD/y labour, power, repair"
+doser_tpy,2000,5000,20000,A,t fines per doser per year
+mrv_usd_y,500000.0,300000.0,150000.0,A,"sensors, sampling, lab, river model, verification USD/y"
+project_net,1000,5000,50000,A,net t CO2/y sharing one MRV programme
+registry,9.0,8.0,1.0,U,USD per net t; puro about 7.5 EUR seen in search only
+eco_permit,80.0,15.0,1.0,A,ecology monitoring and permits USD per net t
+overhead,0.25,0.15,0.1,A,overhead and insurance on all lines

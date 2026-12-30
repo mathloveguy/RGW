@@ -1,0 +1,22 @@
+stack,case,all_in_usd_2025_per_net_t,capture_only,ancillary,ancillary_share,five_capture_only_as_all_in_owner_costs_scaled,five_capture_only_as_all_in_owner_costs_kept,all_in_with_rebuilt_after_capture_lines,ancillary_share_with_rebuilt_lines,tag,source
+"(a) hydroxide, calcium loop, saline storage",documented,390.3,303.9,86.4,0.221,56.5,91.4,395.0,0.231,D on N,replication/reconcile_machine/quote.csv; replication/ancillary/comparison.csv
+"(a) hydroxide, calcium loop, saline storage",central,249.2,190.9,58.3,0.234,42.5,63.3,260.0,0.266,D on N,replication/reconcile_machine/quote.csv; replication/ancillary/comparison.csv
+"(a) hydroxide, calcium loop, saline storage",best,183.7,142.2,41.5,0.226,28.7,46.5,188.0,0.244,D on N,replication/reconcile_machine/quote.csv; replication/ancillary/comparison.csv
+"(b) solid amine, heat and vacuum, saline storage",documented,1019.8,935.8,84.0,0.082,,89.0,,,D on N,replication/reconcile_amine/quote.csv
+"(b) solid amine, heat and vacuum, saline storage",central,370.6,295.7,74.9,0.202,36.9,79.9,,,D on N,replication/reconcile_amine/quote.csv
+"(b) solid amine, heat and vacuum, saline storage",best,165.4,134.9,30.5,0.184,23.4,35.5,,,D on N,replication/reconcile_amine/quote.csv
+"(c) humidity-swing resin, mineral sink",documented,1518.0,1023.0,495.0,0.326,,500.0,,,D on N,replication/reconcile_lowest/quote.csv
+"(c) humidity-swing resin, mineral sink",central,365.0,265.0,100.0,0.274,,105.0,,,D on N,replication/reconcile_lowest/quote.csv
+"(c) humidity-swing resin, mineral sink",best,56.0,37.0,19.0,0.339,,24.0,,,D on N,replication/reconcile_lowest/quote.csv
+"(d) hydroxide film, waste lime, calcite in place",documented,1068.0,920.0,148.0,0.139,,153.0,,,D on N,replication/reconcile_lowest/quote.csv
+"(d) hydroxide film, waste lime, calcite in place",central,219.0,179.0,40.0,0.183,,45.0,,,D on N,replication/reconcile_lowest/quote.csv
+"(d) hydroxide film, waste lime, calcite in place",best,77.0,64.0,13.0,0.169,,18.0,,,D on N,replication/reconcile_lowest/quote.csv
+"lime looping, gas kiln, saline storage",documented,1017.5,,,,,,,,D on N,replication/looping/comparison.csv
+"lime looping, gas kiln, saline storage",central,421.1,,,,,,,,D on N,replication/looping/comparison.csv
+"lime looping, gas kiln, saline storage",best,186.1,,,,,,,,D on N,replication/looping/comparison.csv
+"lime looping, electric kiln, saline storage",documented,no net removal,,,,,,,,D on N,replication/looping/comparison.csv
+"lime looping, electric kiln, saline storage",central,739.8,,,,,,,,D on N,replication/looping/comparison.csv
+"lime looping, electric kiln, saline storage",best,197.0,,,,,,,,D on N,replication/looping/comparison.csv
+"magnesia looping, gas kiln, saline storage",documented,8839.6,,,,,,,,D on N,replication/looping/comparison.csv
+"magnesia looping, gas kiln, saline storage",central,681.4,,,,,,,,D on N,replication/looping/comparison.csv
+"magnesia looping, gas kiln, saline storage",best,221.7,,,,,,,,D on N,replication/looping/comparison.csv

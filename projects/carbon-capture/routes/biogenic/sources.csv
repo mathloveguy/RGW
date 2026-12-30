@@ -1,0 +1,27 @@
+key,url,what_was_read,date_opened,status
+npc2,https://www.energy.gov/sites/default/files/2022-10/CCUS-Chap_2-030521.pdf,"Tables 2-4, 2-6, 2-7; assumptions",2026-12-31,opened
+sanchez,https://pure.iiasa.ac.at/id/eprint/15245/1/4875.full.pdf,pp. 4875-4879 text,2026-12-31,opened
+payne,https://payneinstitute.mines.edu/largest-ccs-vcm-credit-issuance-to-date/,page via WebFetch,2026-12-31,opened
+adm_few,https://www.netl.doe.gov/sites/default/files/netl-file/Gollakota_Wed12June_Track3_FEW2013.pdf,"project cost, capacity slides",2026-12-31,opened
+adm_deck,https://www.rite.or.jp/news/events/pdf/1-2_Greenberg.pdf,timeline and tonnage slides,2026-12-31,opened
+adm_stmt,https://www.adm.com/globalassets/standalone-pages/carbon-capture-and-storage/adm-statement---8.29.25.pdf,full,2026-12-31,opened
+lse_prices,https://www.lse.ac.uk/granthaminstitute/wp-content/uploads/2026/06/CDR-prices-and-the-challenge-of-emissions-trading-system-integration.pdf,section on price drivers,2026-12-31,opened
+ens_neccs,https://ens.dk/en/press/three-new-ccs-projects-have-been-pledged-support-capture-and-store-biogenic-co2,award table,2026-12-31,opened
+exergi_fid,https://www.stockholmexergi.se/nyheter/stockholm-exergi-to-build-one-of-the-worlds-largest-facilities-for-removing-carbon-dioxide-from-the-atmosphere/,investment and capacity,2026-12-31,opened
+rfa,https://ethanolrfa.org/markets-and-statistics/annual-ethanol-production,"table: 2025 world 32,000 and US 16,494 million gal (31,360 is 2024)",2026-12-31,opened
+trailblazer,https://pgjonline.com/news/2026/may/tallgrass-launches-open-season-for-trailblazer-co2-pipeline,article,2026-12-31,opened
+iea_biogases,https://www.iea.org/reports/renewables-2026/biogases,search snippet only (HTTP 403),2026-12-31,could_not_open
+puro_verif,https://puro.earth/documents/content/jEy8DL_ASdmY3YXIS4ZS5wo19a4,HTTP 404; search snippet only,2026-12-31,could_not_open
+ndic_report,https://www.ndic.nd.gov/sites/www/files/documents/Renewable-Energy-Program/Grant-Rounds--Final-Reports/Approved-Projects/Grant-Rounds-49-40/FR-R-43-53.pdf,timed out,2026-12-31,could_not_open
+puro_audit,https://my.puro.earth/website/listing/audit_pdf/54,"audit statement: 157,592 CORCs, 1 June 2022 to 31 July 2023",2026-12-31,opened
+puro_method,https://7518557.fs1.hubspotusercontent-na1.net/hubfs/7518557/Geologically_Stored_Carbon_2024_6.pdf,"rule 5.2.8, biomass emission attribution",2026-12-31,opened
+goldstd,https://globalgoals.goldstandard.org/standards/440_V2.0_CCS_Biomass-Fermentation-with-Carbon-Capture-and-Geologic-Storage.pdf,section 5.2.3,2026-12-31,opened
+argonne,https://www.energy.gov/sites/default/files/2022-03/02-beto-gen-1-wksp-wang.pdf,slide 6: 45 g/MJ without land-use change,2026-12-31,opened
+kgs,https://www.kgs.ku.edu/PRS/ICKan/2018/Aug/Dubois_Economics_for_Capture_Transport_0726-2018.pdf,"case 2 cost table, slide 11 (image); case 1 and 3",2026-12-31,opened
+efi,https://efifoundation.org/wp-content/uploads/sites/3/2023/02/20230212-CCS-Final_Full-copy.pdf,Tables 1 and C.1,2026-12-31,opened
+summit_ey,https://puc.sd.gov/commission/dockets/HydrocarbonPipeline/2022/HP22-001/SCSIMPACTREPORT.pdf,"executive summary; Figure 1.1; notes 1, 2, 4",2026-12-31,opened
+dea_cost,https://ens.dk/media/386/download,sector assumptions; Table 2,2026-12-31,opened
+chalmers,https://odr.chalmers.se/bitstreams/6c4f2408-f3e6-4204-b0fa-10c73da722a0/download,Table 6.13; section 6.2.3,2026-12-31,opened
+ecb,https://data-api.ecb.europa.eu/service/data/EXR/A.DKK+USD+SEK.EUR.SP00.A,annual averages 2024 and 2025,2026-12-31,opened
+rte_10k,https://www.sec.gov/Archives/edgar/data/1359687/000135968725000002/rte-20240930.htm,HTTP 403; cost figures from other filings seen in search snippets only,2026-12-31,could_not_open
+ancillary,../ancillary/README.md,"compression, transport, storage, registry figures",2026-12-31,opened

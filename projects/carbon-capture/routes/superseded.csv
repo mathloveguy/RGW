@@ -1,0 +1,153 @@
+note,row_in_note,superseded_by,reason,route,variant
+levers,1,replication/reconcile_machine,"Calcium-loop machine total, reconciled.",levers synthesis,"(a) hydroxide, calcium loop, saline storage, documented"
+levers,2,replication/reconcile_machine,"Calcium-loop machine total, reconciled.",levers synthesis,"(a) hydroxide, calcium loop, saline storage, central"
+levers,3,replication/reconcile_machine,"Calcium-loop machine total, reconciled.",levers synthesis,"(a) hydroxide, calcium loop, saline storage, best"
+levers,4,replication/reconcile_amine,"Solid-amine machine total, reconciled.",levers synthesis,"(b) solid amine, heat and vacuum, saline storage, documented"
+levers,5,replication/reconcile_amine,"Solid-amine machine total, reconciled.",levers synthesis,"(b) solid amine, heat and vacuum, saline storage, central"
+levers,6,replication/reconcile_amine,"Solid-amine machine total, reconciled.",levers synthesis,"(b) solid amine, heat and vacuum, saline storage, best"
+levers,7,replication/reconcile_lowest,"Humidity-swing resin total, reconciled.",levers synthesis,"(c) humidity-swing resin, mineral sink, documented"
+levers,8,replication/reconcile_lowest,"Humidity-swing resin total, reconciled.",levers synthesis,"(c) humidity-swing resin, mineral sink, central"
+levers,9,replication/reconcile_lowest,"Humidity-swing resin total, reconciled.",levers synthesis,"(c) humidity-swing resin, mineral sink, best"
+levers,10,replication/reconcile_lowest,"Waste-lime film total, reconciled.",levers synthesis,"(d) hydroxide film, waste lime, calcite in place, documented"
+levers,11,replication/reconcile_lowest,"Waste-lime film total, reconciled.",levers synthesis,"(d) hydroxide film, waste lime, calcite in place, central"
+levers,12,replication/reconcile_lowest,"Waste-lime film total, reconciled.",levers synthesis,"(d) hydroxide film, waste lime, calcite in place, best"
+roadmap,1,replication/reconcile_machine,"Calcium-loop machine total, reconciled.",roadmap,"(a) hydroxide, calcium loop, saline storage, documented, omitted lines added"
+roadmap,2,replication/reconcile_machine,"Calcium-loop machine total, reconciled.",roadmap,"(a) hydroxide, calcium loop, saline storage, central, omitted lines added"
+roadmap,3,replication/reconcile_machine,"Calcium-loop machine total, reconciled.",roadmap,"(a) hydroxide, calcium loop, saline storage, best, omitted lines added"
+roadmap,4,replication/reconcile_amine,"Solid-amine machine total, reconciled.",roadmap,"(b) solid amine, heat and vacuum, saline storage, documented, omitted lines added"
+roadmap,5,replication/reconcile_amine,"Solid-amine machine total, reconciled.",roadmap,"(b) solid amine, heat and vacuum, saline storage, central, omitted lines added"
+roadmap,6,replication/reconcile_amine,"Solid-amine machine total, reconciled.",roadmap,"(b) solid amine, heat and vacuum, saline storage, best, omitted lines added"
+roadmap,7,replication/reconcile_lowest,"Humidity-swing resin total, reconciled.",roadmap,"(c) humidity-swing resin, mineral sink, documented, omitted lines added"
+roadmap,8,replication/reconcile_lowest,"Humidity-swing resin total, reconciled.",roadmap,"(c) humidity-swing resin, mineral sink, central, omitted lines added"
+roadmap,9,replication/reconcile_lowest,"Humidity-swing resin total, reconciled.",roadmap,"(c) humidity-swing resin, mineral sink, best, omitted lines added"
+roadmap,10,replication/reconcile_lowest,"Waste-lime film total, reconciled.",roadmap,"(d) hydroxide film, waste lime, calcite in place, documented, omitted lines added"
+roadmap,11,replication/reconcile_lowest,"Waste-lime film total, reconciled.",roadmap,"(d) hydroxide film, waste lime, calcite in place, central, omitted lines added"
+roadmap,12,replication/reconcile_lowest,"Waste-lime film total, reconciled.",roadmap,"(d) hydroxide film, waste lime, calcite in place, best, omitted lines added"
+roadmap,13,replication/reconcile_slag,Reaction targets computed from the earlier shore-slag model.,roadmap,"unground slag on a tidal shore, reaction needed for $100"
+roadmap,14,replication/reconcile_slag,Reaction targets computed from the earlier shore-slag model.,roadmap,"unground slag on a tidal shore, reaction needed for $50"
+roadmap,15,replication/reconcile_slag,Reaction targets computed from the earlier shore-slag model.,roadmap,"unground slag on a tidal shore, reaction needed for $20"
+enrich/plant,1,replication/reconcile_lowest,"Humidity-swing resin plant total, reconciled.",enrich/plant,"(a) fixed sheets behind curtains, documented-worst values, capital charge 7.5%"
+enrich/plant,2,replication/reconcile_lowest,"Humidity-swing resin plant total, reconciled.",enrich/plant,"(a) fixed sheets behind curtains, documented-worst values, capital charge 5%"
+enrich/plant,3,replication/reconcile_lowest,"Humidity-swing resin plant total, reconciled.",enrich/plant,"(a) fixed sheets behind curtains, documented-worst values, capital charge 12.5%"
+enrich/plant,4,replication/reconcile_lowest,"Humidity-swing resin plant total, reconciled.",enrich/plant,"(b) moving curtain, documented-worst values, capital charge 7.5%"
+enrich/plant,5,replication/reconcile_lowest,"Humidity-swing resin plant total, reconciled.",enrich/plant,"(c) panels lowered into a chamber, documented-worst values, capital charge 7.5%"
+enrich/plant,6,replication/reconcile_lowest,"Humidity-swing resin plant total, reconciled.",enrich/plant,"(a) fixed sheets behind curtains, central values, capital charge 7.5%"
+enrich/plant,7,replication/reconcile_lowest,"Humidity-swing resin plant total, reconciled.",enrich/plant,"(a) fixed sheets behind curtains, central values, capital charge 5%"
+enrich/plant,8,replication/reconcile_lowest,"Humidity-swing resin plant total, reconciled.",enrich/plant,"(a) fixed sheets behind curtains, central values, capital charge 12.5%"
+enrich/plant,9,replication/reconcile_lowest,"Humidity-swing resin plant total, reconciled.",enrich/plant,"(b) moving curtain, central values, capital charge 7.5%"
+enrich/plant,10,replication/reconcile_lowest,"Humidity-swing resin plant total, reconciled.",enrich/plant,"(c) panels lowered into a chamber, central values, capital charge 7.5%"
+enrich/plant,11,replication/reconcile_lowest,"Humidity-swing resin plant total, reconciled.",enrich/plant,"(a) fixed sheets behind curtains, best defensible values, capital charge 7.5%"
+enrich/plant,12,replication/reconcile_lowest,"Humidity-swing resin plant total, reconciled.",enrich/plant,"(a) fixed sheets behind curtains, best defensible values, capital charge 5%"
+enrich/plant,13,replication/reconcile_lowest,"Humidity-swing resin plant total, reconciled.",enrich/plant,"(a) fixed sheets behind curtains, best defensible values, capital charge 12.5%"
+enrich/plant,14,replication/reconcile_lowest,"Humidity-swing resin plant total, reconciled.",enrich/plant,"(b) moving curtain, best defensible values, capital charge 7.5%"
+enrich/plant,15,replication/reconcile_lowest,"Humidity-swing resin plant total, reconciled.",enrich/plant,"(c) panels lowered into a chamber, best defensible values, capital charge 7.5%"
+enrich/sink,1,replication/reconcile_lowest,"Humidity-swing resin into tailings (B') total, reconciled.",enrich/sink,"B' feed, brucite tailings at 8-19 kg/t, 10% slip"
+enrich/sink,2,replication/reconcile_lowest,"Humidity-swing resin into tailings (B') total, reconciled.",enrich/sink,"B' feed, assumed 100 kg/t sink, 10% slip"
+enrich/sink,3,replication/reconcile_lowest,"Humidity-swing resin into tailings (B') total, reconciled.",enrich/sink,"B' feed, published tailings-injection opex C$11"
+enrich/sink,4,replication/reconcile_lowest,"Humidity-swing resin into tailings (B') total, reconciled.",enrich/sink,"B' feed, published tailings-injection opex C$26"
+cycle,5,replication/reconcile_lowest,"Humidity-swing resin into tailings (B') total, reconciled.",cycle,"B' dilute moist CO2 into existing tailings, no vacuum, favorable"
+cycle,6,replication/reconcile_lowest,"Humidity-swing resin into tailings (B') total, reconciled.",cycle,"B' dilute moist CO2 into tailings, documented values where they exist"
+inplace,17,replication/reconcile_lime,"Fresh lime thin lifts, reconciled.",in-place,"fresh carbide lime, thin lifts, central"
+inplace,18,replication/reconcile_lime,"Fresh lime thin lifts, reconciled.",in-place,"fresh carbide lime, thin lifts, best"
+challenge,2,pools,Lime slurry pools rebuilt.,challenge,Acetylene-lime slurry into shallow pools
+challenge,4,replication/reconcile_slag,"Shore slag, reconciled.",challenge,Unground slag on a macro-tidal shore
+challenge,13,replication/reconcile_slag,"Shore slag, reconciled.",challenge,"PAPER CASE: slag on tidal shore, free haul, Puro fee, 100% reaction (assumed share, not supported by published seawater evidence)"
+challenge,14,replication/reconcile_slag,"Shore slag, reconciled.",challenge,"PAPER CASE: slag on tidal shore, free haul, loading charged, Puro fee, 100% reaction (assumed share, not supported by published seawater evidence)"
+challenge,16,replication/reconcile_slag,"Shore slag, reconciled.",challenge,"PAPER CASE: slag on tidal shore, free haul, Isometric fee, 100% reaction (assumed share, not supported by published seawater evidence)"
+challenge,17,replication/reconcile_slag,"Shore slag, reconciled.",challenge,"PAPER CASE: slag on tidal shore, free haul, loading charged, Isometric fee, 100% reaction (assumed share, not supported by published seawater evidence)"
+challenge,19,replication/reconcile_slag,"Shore slag, reconciled.",challenge,"PAPER CASE: slag on tidal shore, free haul, one dozer pass $230/ha, Puro fee, 100% reaction (assumed share, not supported by published seawater evidence)"
+challenge,20,replication/reconcile_slag,"Shore slag, reconciled.",challenge,"PAPER CASE: slag on tidal shore, free haul, loading charged, one dozer pass $230/ha, Puro fee, 100% reaction (assumed share, not supported by published seawater evidence)"
+challenge,21,replication/reconcile_slag,"Shore slag, reconciled.",challenge,"slag on tidal shore, haul charged, 30% share, Puro fee (assumed share, not supported by published seawater evidence)"
+challenge,22,replication/reconcile_slag,"Shore slag, reconciled.",challenge,"slag on tidal shore, haul charged, 100% share, Puro fee (assumed share, not supported by published seawater evidence)"
+challenge,23,replication/reconcile_slag,"Shore slag, reconciled.",challenge,"slag on tidal shore, haul charged, 30% share, Isometric fee (assumed share, not supported by published seawater evidence)"
+challenge,24,replication/reconcile_slag,"Shore slag, reconciled.",challenge,"slag on tidal shore, haul charged, 100% share, Isometric fee (assumed share, not supported by published seawater evidence)"
+challenge,25,replication/reconcile_slag,"Shore slag, reconciled.",challenge,"slag on tidal shore, evidence documented case, haul charged, Puro fee, undiscounted"
+challenge,26,replication/reconcile_slag,"Shore slag, reconciled.",challenge,"slag on tidal shore, evidence documented case, haul charged, Isometric fee, undiscounted"
+challenge,27,replication/reconcile_slag,"Shore slag, reconciled.",challenge,"slag on tidal shore, evidence central case, haul charged, Puro fee, undiscounted"
+challenge,28,replication/reconcile_slag,"Shore slag, reconciled.",challenge,"slag on tidal shore, evidence central case, haul charged, Isometric fee, undiscounted"
+challenge,29,replication/reconcile_slag,"Shore slag, reconciled.",challenge,"slag on tidal shore, evidence favorable case, haul charged, Puro fee, undiscounted"
+challenge,30,replication/reconcile_slag,"Shore slag, reconciled.",challenge,"slag on tidal shore, evidence favorable case, haul charged, Isometric fee, undiscounted"
+korea,2,replication/reconcile_slag,"West-coast shore slag, reconciled.",korea,West coast: unground slag on tidal shore
+waters,8,replication/reconcile_slag,"Free coastal-mill slag, reconciled.",waters,"Steel slag at a coastal mill, free, no haul"
+waters,7,replication/riverfines,"Free fines beside a river, rebuilt.",waters,"Limestone fines, free, dosed beside a river"
+waters,13,replication/effluent,"Effluent left un-acidified, rebuilt.",waters,"Alkaline effluent, stop acid neutralization, 48 kt/y hypothetical site"
+waters,14,replication/effluent,"Effluent left un-acidified, rebuilt.",waters,"Alkaline effluent, >=61 kt/y at one site, low fixed cost"
+minerals/leachate,1,replication/leachate,"Recirculated leachate, rebuilt.",minerals-leachate,heap_top_recirculation_central
+minerals/leachate,2,replication/leachate,"Recirculated leachate, rebuilt.",minerals-leachate,heap_top_recirculation_best_corner_unpublished_fee
+minerals/leachate,3,replication/leachate,"Recirculated leachate, rebuilt.",minerals-leachate,heap_top_recirculation_best_corner_puro_fee
+minerals/leachate,4,replication/leachate,"Recirculated leachate, rebuilt.",minerals-leachate,heap_top_recirculation_high
+minerals/leachate,5,replication/leachate,"Recirculated leachate, rebuilt.",minerals-leachate,heap_top_recirculation_saturated_water
+microbial,1,replication/microbial,"Seeded microbes, rebuilt.",microbial,"documented-worst prices, true uptake 0.10 t CO2/ha/y"
+microbial,2,replication/microbial,"Seeded microbes, rebuilt.",microbial,"documented-worst prices, true uptake 0.50 t CO2/ha/y"
+microbial,3,replication/microbial,"Seeded microbes, rebuilt.",microbial,"documented-worst prices, true uptake 1.14 t CO2/ha/y"
+microbial,4,replication/microbial,"Seeded microbes, rebuilt.",microbial,"documented-worst prices, true uptake 2.47 t CO2/ha/y"
+microbial,5,replication/microbial,"Seeded microbes, rebuilt.",microbial,"documented-worst prices, true uptake 7.49 t CO2/ha/y"
+microbial,6,replication/microbial,"Seeded microbes, rebuilt.",microbial,"central, true uptake 0.10 t CO2/ha/y"
+microbial,7,replication/microbial,"Seeded microbes, rebuilt.",microbial,"central, true uptake 0.50 t CO2/ha/y"
+microbial,8,replication/microbial,"Seeded microbes, rebuilt.",microbial,"central, true uptake 1.14 t CO2/ha/y"
+microbial,9,replication/microbial,"Seeded microbes, rebuilt.",microbial,"central, true uptake 2.47 t CO2/ha/y"
+microbial,10,replication/microbial,"Seeded microbes, rebuilt.",microbial,"central, true uptake 7.49 t CO2/ha/y"
+microbial,11,replication/microbial,"Seeded microbes, rebuilt.",microbial,"best-defensible, true uptake 0.10 t CO2/ha/y"
+microbial,12,replication/microbial,"Seeded microbes, rebuilt.",microbial,"best-defensible, true uptake 0.50 t CO2/ha/y"
+microbial,13,replication/microbial,"Seeded microbes, rebuilt.",microbial,"best-defensible, true uptake 1.14 t CO2/ha/y"
+microbial,14,replication/microbial,"Seeded microbes, rebuilt.",microbial,"best-defensible, true uptake 2.47 t CO2/ha/y"
+microbial,15,replication/microbial,"Seeded microbes, rebuilt.",microbial,"best-defensible, true uptake 7.49 t CO2/ha/y"
+microbial,16,replication/microbial,"Seeded microbes, rebuilt.",microbial,"STACKED best case, not evidence, true uptake 0.10 t CO2/ha/y"
+microbial,17,replication/microbial,"Seeded microbes, rebuilt.",microbial,"STACKED best case, not evidence, true uptake 0.50 t CO2/ha/y"
+microbial,18,replication/microbial,"Seeded microbes, rebuilt.",microbial,"STACKED best case, not evidence, true uptake 1.14 t CO2/ha/y"
+microbial,19,replication/microbial,"Seeded microbes, rebuilt.",microbial,"STACKED best case, not evidence, true uptake 2.47 t CO2/ha/y"
+microbial,20,replication/microbial,"Seeded microbes, rebuilt.",microbial,"STACKED best case, not evidence, true uptake 7.49 t CO2/ha/y"
+coverage,7,replication/microbial,"Seeded microbes, rebuilt.",coverage,"microbial weathering, mesocosm uptake"
+coverage,8,replication/microbial,"Seeded microbes, rebuilt.",coverage,"microbial weathering, field upper limit"
+minerals,9,replication/croprock,"Crushed rock on cropland, rebuilt.",minerals,basalt quarry fines on cropland
+minerals,10,replication/croprock,"Crushed rock on cropland, rebuilt.",minerals,"basalt on cropland, national models"
+minerals,11,replication/croprock,"Crushed rock on cropland, rebuilt.",minerals,dunite on cropland
+minerals,2,inplace,"Tilled or re-spread tailings and slag, reconciled.",minerals,annual tilling of large flat brucite-bearing tailings
+minerals,3,inplace,"Tilled or re-spread tailings and slag, reconciled.",minerals,frequent churning (weekly) of the same tailings
+minerals,5,inplace,"Tilled or re-spread tailings and slag, reconciled.",minerals,rip and till steel-slag heap tops
+minerals,6,inplace,"Tilled or re-spread tailings and slag, reconciled.",minerals,re-excavate and spread legacy slag heap
+ancillary,1,replication/ancillary,"Compression, storage and in-place monitoring lines, rebuilt.",ancillary,i_saline_hard_floor
+ancillary,2,replication/ancillary,"Compression, storage and in-place monitoring lines, rebuilt.",ancillary,i_saline_best_literature
+ancillary,3,replication/ancillary,"Compression, storage and in-place monitoring lines, rebuilt.",ancillary,i_saline_netl_best_site
+ancillary,4,replication/ancillary,"Compression, storage and in-place monitoring lines, rebuilt.",ancillary,ii_dissolved_basalt
+ancillary,5,replication/ancillary,"Compression, storage and in-place monitoring lines, rebuilt.",ancillary,iii_in_place_today
+ancillary,6,replication/ancillary,"Compression, storage and in-place monitoring lines, rebuilt.",ancillary,iii_in_place_target
+frontier,1,replication/reconcile_lime,Route rebuilt or reconciled.,frontier A01,Fresh carbide lime spread in thin layers
+frontier,3,pools,Route rebuilt or reconciled.,frontier A03,Carbide-lime slurry in shallow pools
+frontier,4,replication/reconcile_lowest,Route rebuilt or reconciled.,frontier A04,Hydroxide film regenerated with waste lime
+frontier,6,replication/reconcile_slag,Route rebuilt or reconciled.,frontier A06,Unground steel slag on a macro-tidal shore
+frontier,8,replication/leachate,Route rebuilt or reconciled.,frontier A08,Alkaline leachate recirculated over heaps
+frontier,9,replication/reconcile_lowest,Route rebuilt or reconciled.,frontier A09,Humidity-swing resin feeding slag fines
+frontier,18,replication/effluent,Route rebuilt or reconciled.,frontier A18,Alkaline effluent no longer neutralized with acid
+frontier,20,replication/riverfines,Route rebuilt or reconciled.,frontier A20,Free limestone fines beside a river
+frontier,25,replication/croprock,Route rebuilt or reconciled.,frontier A25,Crushed silicate on cropland
+frontier,26,replication/microbial,Route rebuilt or reconciled.,frontier A26,Microbes seeded on farm soil
+frontier,27,replication/reconcile_machine,Route rebuilt or reconciled.,frontier A27,Sorbent or solvent machines with geologic storage
+frontier,44,replication/microbial,Route rebuilt or reconciled.,frontier N05,Seeded microbes on cropland (fuller note)
+pools,8,pools,"Earlier figure, withdrawn within this note.",pools,PAPER CASE (superseded): earlier shallow-pool figure rebuilt
+redteam,10,redteam,"First-written case, superseded by the note's check.",redteam,"A1 favorable as first written: NOT REMOVAL, PAPER CASE, SUPERSEDED"
+replication/effluent,1,replication/effluent,"Blind-model rows, replaced by the check rows.",replication/effluent,blind worst 20000 net t/yr (isometric)
+replication/effluent,2,replication/effluent,"Blind-model rows, replaced by the check rows.",replication/effluent,blind worst 100000 net t/yr (isometric)
+replication/effluent,3,replication/effluent,"Blind-model rows, replaced by the check rows.",replication/effluent,blind worst 500000 net t/yr (isometric)
+replication/effluent,4,replication/effluent,"Blind-model rows, replaced by the check rows.",replication/effluent,blind central 20000 net t/yr (puro)
+replication/effluent,5,replication/effluent,"Blind-model rows, replaced by the check rows.",replication/effluent,blind central 100000 net t/yr (puro)
+replication/effluent,6,replication/effluent,"Blind-model rows, replaced by the check rows.",replication/effluent,blind central 500000 net t/yr (puro)
+replication/effluent,7,replication/effluent,"Blind-model rows, replaced by the check rows.",replication/effluent,blind best 20000 net t/yr (verra)
+replication/effluent,8,replication/effluent,"Blind-model rows, replaced by the check rows.",replication/effluent,blind best 100000 net t/yr (verra)
+replication/effluent,9,replication/effluent,"Blind-model rows, replaced by the check rows.",replication/effluent,blind best 500000 net t/yr (verra)
+replication/leachate,1,replication/leachate,"Frozen and reconciled rows, replaced by checker rows.",replication/leachate,documented_worst
+replication/leachate,2,replication/leachate,"Frozen and reconciled rows, replaced by checker rows.",replication/leachate,central
+replication/leachate,3,replication/leachate,"Frozen and reconciled rows, replaced by checker rows.",replication/leachate,best_defensible
+replication/leachate,4,replication/leachate,"Frozen and reconciled rows, replaced by checker rows.",replication/leachate,reconciled_central
+replication/leachate,5,replication/leachate,"Frozen and reconciled rows, replaced by checker rows.",replication/leachate,reconciled_best
+replication/microbial,1,replication/microbial,"Frozen and reconciled rows, replaced by checked rows.",replication/microbial,"frozen documented_worst, gain 0.05 tCO2/ha/yr"
+replication/microbial,2,replication/microbial,"Frozen and reconciled rows, replaced by checked rows.",replication/microbial,"frozen central, gain 0.3 tCO2/ha/yr"
+replication/microbial,3,replication/microbial,"Frozen and reconciled rows, replaced by checked rows.",replication/microbial,"frozen best_defensible, gain 1.5 tCO2/ha/yr"
+replication/microbial,4,replication/microbial,"Frozen and reconciled rows, replaced by checked rows.",replication/microbial,"reconciled documented_worst, gain 0.05 tCO2/ha/yr"
+replication/microbial,5,replication/microbial,"Frozen and reconciled rows, replaced by checked rows.",replication/microbial,"reconciled central, gain 0.5 tCO2/ha/yr"
+replication/microbial,6,replication/microbial,"Frozen and reconciled rows, replaced by checked rows.",replication/microbial,"reconciled best_defensible, gain 1.5 tCO2/ha/yr"
+replication/riverfines,1,replication/riverfines,"Frozen and reconciled rows, replaced by check rows.",replication/riverfines,frozen worst
+replication/riverfines,2,replication/riverfines,"Frozen and reconciled rows, replaced by check rows.",replication/riverfines,frozen central
+replication/riverfines,3,replication/riverfines,"Frozen and reconciled rows, replaced by check rows.",replication/riverfines,frozen best
+replication/riverfines,4,replication/riverfines,"Frozen and reconciled rows, replaced by check rows.",replication/riverfines,reconciled central
+replication/riverfines,5,replication/riverfines,"Frozen and reconciled rows, replaced by check rows.",replication/riverfines,reconciled favorable

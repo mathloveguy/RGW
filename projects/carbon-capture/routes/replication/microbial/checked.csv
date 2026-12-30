@@ -1,0 +1,20 @@
+quantity,value,unit,note
+documented,no removal shown,,"no significant soil carbonate change in Yang 2026 or, in bulk, Lawrence 2026"
+"central, conditional on gain 0.5",223.5,USD/net t,gain assumed; 84 kt/yr programme
+"central prices, 2 Mha programme",177.1,USD/net t,about 0.84 Mt/yr
+"best, protocol sampling",17,USD/net t,"gain 1.43; 0.06 points/ha, 2 visits, 55 USD/sample"
+"best, sampling at 19 USD/sample",13.81,USD/net t,the rebuild's price
+"best, 10 USD per treated acre",30.29,USD/net t,the published payment
+"best, gain 2.47",9.947,USD/net t,"company range, not measured"
+"best, after 20% buffer",21.18,USD/credit,Gold Standard buffer
+"best, cost per hectare",22.69,USD/ha/yr,
+"central, cost per hectare",94.19,USD/ha/yr,
+"gain needed for 5 USD, central",23.43,tCO2/ha/yr,
+"gain needed for 5 USD, best",5.051,tCO2/ha/yr,
+"best sampling, per net t",4.865,USD/net t,
+column soil mass,2776,t/ha,"Lawrence 2026; the 1.14 assumes 4,056"
+"column gain by column area, low",0.5551,tCO2/ha in 63 days,
+"column gain by column area, middle",0.7772,tCO2/ha in 63 days,study: 1.14
+"column gain by column area, high",0.9992,tCO2/ha in 63 days,
+column spore dose over field dose,2.684,ratio per area,3.9e6 spores/column; 37 mL/ha at 5e10/mL
+"first columns, weathering difference t",1.844,-,if the errors are standard errors; 2.23 needed at 10 df

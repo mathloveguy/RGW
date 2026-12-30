@@ -1,0 +1,17 @@
+key,url,what_was_read,date_opened,status
+criado2022,https://digital.csic.es/bitstream/10261/281328/1/Carbonation%20Rates_Criado.pdf,"front model, humidity limits, test conditions",2026-12-31,opened
+dostie2025,https://static1.squarespace.com/static/5806b872ff7c50adea9acb25/t/68d3e228d56e836a99b90fd9/1758716456486/Dostie+et+al%2C+2025+-+Journal+of+Cleaner+Production.pdf,"abstract, sections on CO2 removal and thickness",2026-12-31,opened
+klockow_linder_dlr,https://elib.dlr.de/226791/1/2026_Combined%20system%20of%20renewable%20heat%20supply%20and%20DAC%20based%20on%20the%20technical%20lime%20cycle_Klockow%2CLinder.pdf,literature review on carbonation conditions,2026-12-31,opened
+mcqueen2020,https://www.nature.com/articles/s41467-020-16510-3,"10 cm MgO layer stirred daily, 90 pct a year assumed",2026-12-31,opened
+eula_review,https://eula.eu/wp-content/uploads/2023/11/LITERATURE-REVIEW-ON-THE-ASSESSMENT-OF-THE-CARBONATION-POTENTIAL-OF-LIME-IN-DIFFERENT-MARKETS-AND-BEYOND.pdf,"carbide lime composition, lime carbonation",2026-12-31,opened
+umd_udel_rates2025,https://udel.edu/content/dam/udelImages/canr/pdfs/extension/Agribusiness/CustomWorkRates_FS-683_2-25-2025.pdf,custom rate tables,2026-12-31,opened
+repo_mrv,../../mrv/README.md,registry fee schedules and MRV costs,2026-12-31,opened
+repo_verification,../../evidence/verification/README.md,fee table,2026-12-31,opened
+ivl_lime,https://ivl.diva-portal.org/smash/get/diva2:2109364/FULLTEXT01.pdf,HTTP 403,2026-12-31,could_not_open
+sd_lime_layers,https://www.sciencedirect.com/science/article/abs/pii/S0048969725014020,HTTP 403; search snippet only and not used,2026-12-31,could_not_open
+erans_nottingham,https://nottingham-repository.worktribe.com/preview/2845449/Fulltext-Accepted%20version.pdf,HTTP 403,2026-12-31,could_not_open
+abanades2020_rsc,https://pubs.rsc.org/se/article/4/7/3409/706906/An-air-CO2-capture-system-based-on-the-passive,HTTP 403,2026-12-31,could_not_open
+iowa_rates,https://www.extension.iastate.edu/agdm/crops/pdf/a3-10.pdf,HTTP 503,2026-12-31,could_not_open
+nass_rents,https://data.nass.usda.gov/Publications/Highlights/2025/2025LandValuesCashRents_FINAL.pdf,HTTP 403; rent figure from search snippet only,2026-12-31,could_not_open
+wisconsin_rates2025,https://farms.extension.wisc.edu/files/2026/08/Custom-Rates-for-2025-Wisconsin-Farm-Operations.pdf,disking rates,2026-12-31,opened
+purdue_rates2025,https://ag.purdue.edu/commercialag/home/wp-content/uploads/2025/04/20250417_Langemeier_2025IndianaFarmCustomRates.pdf,disking rate table,2026-12-31,opened

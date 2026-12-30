@@ -1,0 +1,17 @@
+item,study,frozen_blind,reconciled,note
+"cost favorable, USD/net t",10.0,33.9,39.1,differs: study omits lines and factors
+"cost high or central, USD/net t",66.7,1535.1,680.8,differs: study has no central; 67 is its high case
+cost worst,,net source,net source,study has no documented-worst case
+"dissolved share, favorable",0.9,0.9,0.9,agrees; both unsourced
+"air CO2 per CaCO3 dissolved, mol/mol",0.695,0.68,0.68,agrees within 3 pct
+purity x carbonic-acid share x river retention (favorable),1.0,0.903,0.903,study omits
+t fines per gross t CO2 (favorable),3.64,3.89,3.89,within 25 pct
+net factor (favorable),0.95,0.982,0.982,agrees; central falls to 0.4-0.8
+"grinding energy, GJ/t",0.0,0.07,0.11,study omits; screenings are mm-sized
+"haul, km (favorable)",0,10,0,"co-location possible, site not shown"
+"truck rate, USD/t-km",0.336,0.17,0.17,differs 2x; neither measured for this haul
+"registry fee, USD/net t",0.0,1.0,5.0,study evidence folder better supported than mine
+"ecology and permits, USD/net t",0.0,1.0,1.0,study omits
+"fines price favorable, USD/t",0.0,0.0,0.0,"agrees; free is an assumption, not shown"
+"river flow for 50 kt/y, m3/s",70,about 200,70-200,depends on the dose a river takes
+meets 5 USD,no,no,no,agrees

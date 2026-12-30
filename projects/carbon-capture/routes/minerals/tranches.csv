@@ -1,0 +1,7 @@
+tranche,usd_low,usd_high,mt_low,mt_high,evidence_class,basis
+"annual tilling, large flat brucite-bearing nickel/kimberlite tailings",5,56,0.045,0.27,hypothesis,10-30% of active area is brucite-bearing and trafficable (A); 10-20 t/ha/y extra (D)
+regrade and till chrysotile piles (asbestos controls),20,100,0.013,0.089,hypothesis,30-100% of pile surface (A); 10-20 t/ha/y extra (D)
+rip and till steel-slag heap tops,3,180,0.091,0.835,hypothesis,"15-30 t/ha/y (D, 10-30% of capacity reactive)"
+thin re-spreading of red mud,137,400,0.75,1.8,model,"5-12 kg/t, 150 Mt/y"
+"crushed demolition fines, extra exposure",55,200,3.0,9.0,lab/pilot,10-30 kg/t additional (A) on 300 Mt/y; large passive baseline
+basalt or dunite on cropland,60,500,500,2000,model; field results mostly lower,"beerling20 model: $55-190/t, 0.5-2 Gt/y"

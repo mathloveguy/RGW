@@ -1,0 +1,17 @@
+structure,usd_per_m2_ground,usd_per_m2_sheet,usd_per_m2_exposed_surface,year,source_key,tag,note
+"Drape hail net, material only",,0.60,0.30,2021,umn2023,S,gross net area; needs trees as support
+"Drape hail net, machine install+removal labour",,0.02,0.01,2021,umn2023,D,5 people x 211 min (= 3.52 h/ha tractor time) = 17.6 person-h/ha
+"Permanent citrus net, installed (Riverland)",2.70,2.70,1.35,2016,riverland2016,S,"AUD 36,000/ha"
+"Permanent cherry net, installed (Australia)",5.20-6.50,5.20-6.50,2.60-3.25,2025,cherry_au,S,AUD 80-100k/ha; year not stated; 0.65 USD/AUD [A]
+Anti-bird/hail net norm (India),0.40,0.40,0.20,2015,nhb_india,S,"subsidy norm, year approximate"
+"Shade net house, bamboo/tubular (India)",4.09-8.07,4.09-8.07,2.05-4.03,2015,nhb_india,S,subsidy norm; year approximate
+Shade cloth house 0.4 ha+ (California),19.48-22.93,19.48-22.93,9.74-11.46,2024,boe534,S,"posts, cables, flat shade fabric, 7-9 ft; range shared with hoop houses"
+"Hop trellis, no sheet (Michigan)",1.84,,,2014,msu_e3236,S,"sum of trellis lines, 2014 $"
+"Raisin overhead trellis, no sheet (California)",1.52-2.12,,,2024,boe534,S,"$6,160-8,580/acre"
+Fog collector,,5.00-50.00,2.50-25.00,2018,fog2018,S,life 5-10 y
+"Silt fence, installed (South Dakota)",,26.89,13.45,2024,sddot2024,S,$5.00/ft; 0.61 m height [A]; includes trenching
+"Separator geotextile, laid (South Dakota)",3.96,3.96,3.96,2024,sddot2024,S,rolled on the ground
+"Chain-link fence 12 ft, stands in wind (California)",,37.62,18.81,2024,boe534,S,
+PV tracker hardware,,8.80-30.80,4.40-15.40,2026,taiyang2026,S,$0.04/W India to $0.14/W US at 220 W/m2; no field labour
+"Cooling-tower fill, material (Keith)",,,1.19,2018,keith2018,D,1.19 per m2 surface
+"Cooling-tower contactor, installed (Keith)",,,3.10,2018,keith2018,D,"3.10 per m2 surface, from cycle note"

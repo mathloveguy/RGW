@@ -1,0 +1,32 @@
+key,url,what_was_read,date_opened,status
+sorbent_note,../sorbent/README.md,"checked bracket $9/$39/$443, outdoor 4.6 mol/kg/day, isotherm working capacity, water 8.3 t/t; sibling AI note",2026-12-31,opened
+sink_note,../sink/README.md,brucite 8-19 kg/t (7.3-8.4 measured at 10 % CO2); slag fines 94 and 2-5 mm 15 kg/t at 20 % CO2; carbide lime 290-440; slip; permeability range; sibling AI note,2026-12-31,opened
+mrv_note,../../mrv/README.md,"Isometric and Puro fee schedules; per-tonne monitoring at 0.1-10 Mt/y; sibling AI note, checked",2026-12-31,opened
+cycle_note,../../cycle/README.md,"variant B', greenhouse film $0.51/m2, land $0.11/t",2026-12-31,opened
+minerals,../../minerals/README.md,"brucite 19-57 kg/t, slag 296-337 kg/t, Mount Keith brucite, diffusivity range",2026-12-31,opened
+ancillary,../../ancillary/README.md,"mineralization monitoring $21/t, registry $0.23, owner's cost multipliers 1.38-1.72, tax and insurance 2 %",2026-12-31,opened
+flory2025,https://arxiv.org/pdf/2508.02650,"Tables S1, S6, S8, S9; Figs 5-6; practical and aspirational cost",2026-12-31,opened
+cyano2025,https://arxiv.org/pdf/2508.04547,"outdoor sorbent ageing, 35 and 302 days; mesh damage",2026-12-31,opened
+lackner2009,"https://www.columbia.edu/cu/alliance/documents/EDF/Wednesday/Lackner_Euro%20Physics%20Special%20Topics,%20clean.pdf","sections 3-5: 10 % packing, 4 m2/kg, release at 5-10 kPa, vapor and brine, chamber train, climate limits",2026-12-31,opened
+water_patent,https://patents.google.com/patent/US12084370B2/en,chloride and sulfate deactivate the resin; vapor avoids this; make-up water treatment,2026-12-31,opened
+mdpi_ira900,https://www.mdpi.com/2071-1050/16/9/3601,"12 to 37 mol water per mol CO2, citing earlier work",2026-12-31,opened
+goldschmidt2022,https://goldschmidtabstracts.info/2022/10411.pdf,"550 kg kimberlite pad, 1.4 kt CO2 per Mt; 2.1 at bench",2026-12-31,opened
+goldschmidt2020,https://goldschmidtabstracts.info/2020/2911.pdf,"six-meter pipe, 44 h without CO2 breakthrough",2026-12-31,opened
+cmj2021,https://canadianminingjournal.com/featured-article/using-tailings-to-get-to-net-zero,"250 kg, 10 % CO2, about 1 L/min, 44 h",2026-12-31,opened
+harrison2013imwa,https://www.imwa.info/docs/imwa_2013/IMWA2013_Harrison_464.pdf,brucite rate rises linearly with CO2; supply must match reaction; Mount Keith 11 Mt/y tailings,2026-12-31,opened
+osti2005683,https://www.osti.gov/servlets/purl/2005683,heliostat steel and foundations about $24/m2,2026-12-31,opened
+curtain_wi,https://fyi.extension.wisc.edu/energy/files/2016/09/ThermalCurtains_narrative.pdf,greenhouse curtains $2-4/ft2 installed (2010),2026-12-31,opened
+curtain_gg,https://www.greenhousegrower.com/management/finance-operations/calculating-energy-savings/,$1.25-1.50/ft2 on a one-acre range,2026-12-31,opened
+aces2018,https://www.aces.edu/wp-content/uploads/2019/10/Greenhouse-Construction-Budget.pdf,"30x96 ft greenhouse budget, fans, pads, site preparation",2026-12-31,opened
+wsu,https://wpcdn.web.wsu.edu/wp-puyallup/uploads/sites/346/2017/06/Lagoon-Liner-case-study.pdf,40-mil HDPE $0.55/ft2 supplied and installed,2026-12-31,opened
+hogslat,https://www.hogslat.com/hired-hand-powertrak-curtain-machine,"curtain machine $1,491.92, 5,000 lb",2026-12-31,opened
+plus2026,https://plusmining.com/wp-content/uploads/2026/05/202605-Cost-of-Desalinated-Water-in-Chile-Plusmining-ACADES-1.pdf,"Fig. 3: mining supply at 1,500 m, base $4.78/m3",2026-12-31,opened
+epa_mon,https://19january2021snapshot.epa.gov/sites/static/files/2020-11/documents/cs2ch4.pdf,"Table 4.6: monitoring station $26,650/y",2026-12-31,opened
+usgr,https://www.usgr.com/?p=4525,vendor claim: shade structure from $0.40/ft2; not used,2026-12-31,opened
+swro_low,https://sustainableatlas.org/post/cost-breakdown-desalination-advanced-water-treatment-economics-capex-opex-and-pa-3639,search snippet only: Sorek B $0.41/m3; best-case $0.50 is a rounded-up value,2026-12-31,snippet_only
+bnamericas,https://bnamericas.com/en/reportajes/how-brine-mining-could-reduce-water-desalination-costs-in-chile,page body empty; snippet: treatment about $0.5/m3,2026-12-31,could_not_open
+nrel80482,https://www.nrel.gov/docs/fy22osti/80482.pdf,host did not resolve; snippet: heliostat $127/m2,2026-12-31,could_not_open
+harrison2013est,https://boris.unibe.ch/176928/2/Harrison_et_al__2013__-accepted_version.pdf,bot check,2026-12-31,could_not_open
+ubc_thesis,https://open.library.ubc.ca/media/download/json/24/1.0402341/0.json,bot check,2026-12-31,could_not_open
+wang2011,https://pure.kfupm.edu.sa/en/publications/moisture-swing-sorbent-for-carbon-dioxide-capture-from-ambient-ai/,blocked,2026-12-31,could_not_open
+enr2022,https://www.enr.com/articles/54508-efficient-tree-pulls-carbon-from-thin-air,blocked,2026-12-31,could_not_open

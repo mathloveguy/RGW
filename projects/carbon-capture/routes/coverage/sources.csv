@@ -1,0 +1,30 @@
+key,url,what_was_read,date_opened,status
+socdr3,https://www.stateofcdr.org/asset/SoCDR-Ed3_Chapter-10_Final.pdf,Fig. 10.1 and method cost paragraphs,2026-12-31,opened
+rs2018,https://raeng.org.uk/media/j1sg4p5w/greenhouse-gas-removal.pdf,Table 2 (p.67); section 2.7,2026-12-31,opened
+puro,https://puro.earth/carbon-removal-methods,method list (fetch summary),2026-12-31,opened
+isometric,https://isometric.com/protocols,protocol families (fetch summary),2026-12-31,opened
+frontier,https://frontierclimate.com/portfolio,portfolio by pathway (fetch summary),2026-12-31,opened
+xprize,https://www.xprize.org/prizes/carbonremoval,winners and finalists (fetch summary),2026-12-31,opened
+griscom_si,https://bpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/2/7553/files/2017/11/Griscom2017_Natural-climate-solutions_and_supplement-1be1idj.pdf,Table S4 (p.23-25),2026-12-31,opened
+inl_logistics,https://inl.gov/content/uploads/2023/07/Tech-Memo-Model-Analysis.pdf,total logistics cost per dry metric ton,2026-12-31,opened
+brunel_algae,https://bura.brunel.ac.uk/bitstream/2438/33733/2/FullText.pdf,Figure 4 discussion,2026-12-31,opened
+raven2026,https://bg.copernicus.org/articles/23/3755/2026/bg-23-3755-2026.pdf,searched text for cost terms; none found,2026-12-31,opened
+oschlies_au_2022,https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.841894/full,"conclusions (fetch summary, first 100,000 characters)",2026-12-31,opened
+graphyte,https://graphyte.com/news-highlights/graphyte-announces-worlds-first-permanent-affordable-and-scalable-carbon-removal-solution/,claim of under $100/t,2026-12-31,opened
+jones2014,https://ui.adsabs.harvard.edu/abs/2014IJCCS...6..391S,search summary only; abstract page returned 405 after redirect,2026-12-31,could_not_open
+ipcc_ar6_ch12,https://www.ipcc.ch/report/ar6/wg3/chapter/chapter-12/,403,2026-12-31,could_not_open
+nasem2022,https://www.nationalacademies.org/read/26278/chapter/2,bot-protection page only,2026-12-31,could_not_open
+nasem2019,https://nap.nationalacademies.org/catalog/25259,not requested after the same host blocked the 2022 report,2026-12-31,could_not_open
+ipcc_ar6_ch12_pdf,https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter_12.pdf,"403 (checker, one try)",2026-12-31,could_not_open
+nasem2022_nap,https://nap.nationalacademies.org/catalog/26278/a-research-strategy-for-ocean-based-carbon-dioxide-removal-and-sequestration,403 (checker),2026-12-31,could_not_open
+nasem2019_page,https://www.nationalacademies.org/projects/DELS-BASC-16-03/publication/25259,bot-protection page only (checker),2026-12-31,could_not_open
+isometric_list,https://www.icao.int/sites/default/files/environmental-protection/CORSIA/TAB/2026/Isometric_MCA-form_April2026.pdf,"list of 17 published protocols (16 removal, 1 landfill methane)",2026-12-31,opened
+nrdc_of,https://edf.org/content/ocean-fertilization,"ocean fertilization fact sheet citing NASEM 2022: nutrients, under $50 per ton, 10-100 years",2026-12-31,opened
+bousfield2022,https://ueaeprints.uea.ac.uk/84808/1/1_s2.0_S0301479722006673_main.pdf,"abstract, introduction and discussion: carbon price that matches logging income",2026-12-31,opened
+usgs_n,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nitrogen.pdf,"ammonia price, 2025e $450 per short ton",2026-12-31,opened
+usgs_p,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-phosphate.pdf,"phosphate rock, 2025e $100 per metric ton f.o.b. mine",2026-12-31,opened
+intratec_tsp,https://www.intratec.us/solutions/primary-commodity-prices/commodity/triple-superphosphate-prices,"Morocco export $616 in May 2026, +28% on the year (fetch summary; page calls data illustrative)",2026-12-31,opened
+timmermann2025,https://doi.org/10.1111/gcb.70216,"full text via PubMed Central PMC12046632: field and mesocosm results, conflicts of interest",2026-12-31,opened
+mcm_preprint,https://egusphere.copernicus.org/preprints/2026/egusphere-2026-4145/,abstract and referee remarks (fetch summary),2026-12-31,opened
+nebraska,https://cropwatch.unl.edu/cutting-seed-treatment-costs-midwest-soybean/,biological seed treatment $9.00-9.20/acre (fetch summary),2026-12-31,opened
+snexplores,https://www.snexplores.org/article/stashing-more-co2-in-the-ocean-could-slow-climate-change,403,2026-12-31,could_not_open

@@ -1,0 +1,28 @@
+key,url,what_was_read,date_opened,status
+keith2018,https://davidkeith.earth/wp-content/uploads/2023/10/Keith-et-al.-2018-A-Process-for-Capturing-CO2-from-the-Atmosphere.pdf,Tables 1-3; packing < 250 $/m3; O&M; compressor,2026-12-31,opened
+lackner2009,"https://www.columbia.edu/cu/alliance/documents/EDF/Wednesday/Lackner_Euro%20Physics%20Special%20Topics,%20clean.pdf","Section 3: momentum and CO2 transport, stagnation pressure, uptake 10-100 umol/m2/s, resin mass",2026-12-31,opened
+netl2022,https://www.netl.doe.gov/projects/files/DirectAirCaptureCaseStudiesSorbentSystem_070822.pdf,"Exhibits 2-2, 2-4, 2-8; cycle time, capacity, 0.5 y life",2026-12-31,opened
+netl2024poster,https://netl.doe.gov/sites/default/files/netl-file/24CM/24CM_Posters_KPatel.pdf,"~$10/kg sorbent price, 2023 dollars",2026-12-31,opened
+netl_ts2024,https://netl.doe.gov/projects/files/QualityGuidelinesforEnergySystemStudiesCarbonDioxideTransportandStorageCostsinNETLStudies_073124.pdf,"Exhibits ES-0-1, 3-4, 3-5",2026-12-31,opened
+irena2024,https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Jul/IRENA_TEC_RPGC_in_2024_Summary_2025.pdf,"Solar PV 691 USD/kW, capacity factor 17%",2026-12-31,opened
+irena2024full,https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Jul/IRENA_TEC_RPGC_in_2024_2025.pdf,Solar PV total installed cost table: India 2024 weighted average 525 USD/kW (5th-95th 415-831),2026-12-31,opened
+lbl2025,https://emp.lbl.gov/sites/default/files/2025-10/Utility%20Scale%20Solar%202025%20Edition%20Slides.pdf,"$1.2/Wdc, $1.6/Wac; O&M $11/kWac-yr; opex $25/kWdc-yr (first session; HTTP 403 in the independent check)",2026-12-31,opened
+task68,https://iea-shc.org/Data/Sites/1/publications/IEA-SHC-Task68--Report-RC3.pdf,Table 3 cost phases; Table 4 yields; LCoH EUR 51/MWh south,2026-12-31,opened
+exkoll,https://solarthermalworld.org/news/germany-polymer-collector-design-eur-25-production/,"Polymer collector EUR 24/m2 production cost, calculated, 2015",2026-12-31,opened
+nrel_algae,https://www.energy.gov/sites/prod/files/2017/05/f34/algae_davis_131200.pdf,~$32k/acre 10-acre pond; $114k/acre fully lined,2026-12-31,opened
+leachpad2014,https://911metallurgist.com/wp-content/uploads/2016/06/Leach-Pad-Cost-Benchmarking-for-Heap-Leach-Solutions.pdf,"Table 1: US average $28.88/m2, all 44.90",2026-12-31,opened
+uky_lowtunnel,https://ccd.uky.edu/sites/default/files/2024-11/ccd-fs-13_lowtunneleconomics.pdf,Film $0.94/ft by 10 ft; row cover $0.16/ft by 83 in,2026-12-31,opened
+steuben2025,https://steubencountyny.gov/Archive.aspx?ADID=2459,Geotextile stabilization bids $0.57-0.70/sq yd,2026-12-31,opened
+bci2021,https://clients3.weblink.com.au/pdf/BCI/02365378.pdf,Mardie salt Tables 2-4,2026-12-31,opened
+usgs_lime2026,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lime.pdf,Quicklime $260/t,2026-12-31,opened
+usgs_soda2026,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-soda-ash.pdf,Soda ash $150/t,2026-12-31,opened
+ieaghg2017,https://publications.ieaghg.org/technicalreports/2017-TR2%20Review%20of%20CO2%20Storage%20in%20Basalts.pdf,"27 t water/t; break-even EUR 9.3/t at maximum exploitation, 22.5 full scale, 344 pilot",2026-12-31,opened
+nist_henry,https://webbook.nist.gov/cgi/cbook.cgi?ID=C124389&Mask=10,"0.034 mol/(kg bar), 2400 K",2026-12-31,opened
+vms_preprint,https://arxiv.org/pdf/2606.26438,1.4-3.5 kg water/kg; 1-15 MJ/kg including compression to 0.1 MPa,2026-12-31,opened
+mcqueen2020,https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7335196/,Land $1390/acre; 0.61 Mha per Gt/yr,2026-12-31,opened
+ltwp_esia,https://www.eib.org/attachments/registers/53222536.pdf,"Mean wind 11 m/s, masts 43-83 m; rainfall < 300 mm/yr",2026-12-31,opened
+holmes2012,https://typeset.io/papers/an-air-liquid-contactor-for-large-scale-capture-of-co2-from-3pajo26rds,Contacting ~$60/t; search snippet only; not used,2026-12-31,snippet_only
+holmes2024si,https://rsc.org/suppdata/d4/ee/d4ee00616j/d4ee00616j1.pdf,sorbent and contactor cost inputs,2026-12-31,could_not_open
+gunnarsson2018,https://eprints.soton.ac.uk/425577/1/Gunnarsson_et_al._IJGGC_manuscript_revised.pdf,Hellisheidi US$25/t of gas mixture; snippet only,2026-12-31,could_not_open
+netting,https://www.farmprogress.com/fruit/weighing-benefits-cost-of-fruit-netting,"~$9,000/acre installed orchard net; snippet only",2026-12-31,could_not_open
+nrel_algae_report,https://www.nrel.gov/docs/fy16osti/64772.pdf,pond design report,2026-12-31,could_not_open

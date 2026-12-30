@@ -1,0 +1,45 @@
+item,case,value,unit
+frozen_at,all,2026-12-31 04:17 KST,
+fraction_dissolved_1y,documented_worst,0.0030,share
+cost_time_charged_1y,documented_worst,no removal,USD/net t
+cost_uncharged_1y,documented_worst,no removal,USD/net t
+fraction_dissolved_10y,documented_worst,0.0297,share
+cost_time_charged_10y,documented_worst,no removal,USD/net t
+cost_uncharged_10y,documented_worst,no removal,USD/net t
+fraction_dissolved_30y,documented_worst,0.0873,share
+cost_time_charged_30y,documented_worst,no removal,USD/net t
+cost_uncharged_30y,documented_worst,no removal,USD/net t
+cost_per_t_slag_10y,documented_worst,61.4946,
+net_t_per_t_10y,documented_worst,-0.0705,
+slag_Mt_10y,documented_worst,no removal,
+fraction_dissolved_1y,central,0.0356,share
+cost_time_charged_1y,central,no removal,USD/net t
+cost_uncharged_1y,central,no removal,USD/net t
+fraction_dissolved_10y,central,0.3185,share
+cost_time_charged_10y,central,491.22,USD/net t
+cost_uncharged_10y,central,298.58,USD/net t
+fraction_dissolved_30y,central,0.7379,share
+cost_time_charged_30y,central,281.90,USD/net t
+cost_uncharged_30y,central,113.91,USD/net t
+cost_per_t_slag_10y,central,22.4250,
+net_t_per_t_10y,central,0.0769,
+slag_Mt_10y,central,13.0023,
+shore_km_per_year,central,1300,km
+hectares_per_year,central,6501,ha
+fraction_dissolved_1y,favorable,0.1426,share
+cost_time_charged_1y,favorable,160.81,USD/net t
+cost_uncharged_1y,favorable,148.33,USD/net t
+fraction_dissolved_10y,favorable,0.8750,share
+cost_time_charged_10y,favorable,32.05,USD/net t
+cost_uncharged_10y,favorable,24.32,USD/net t
+fraction_dissolved_30y,favorable,0.9000,share
+cost_time_charged_30y,favorable,31.53,USD/net t
+cost_uncharged_30y,favorable,23.71,USD/net t
+cost_per_t_slag_10y,favorable,8.6900,
+net_t_per_t_10y,favorable,0.4077,
+slag_Mt_10y,favorable,2.4530,
+shore_km_per_year,favorable,245,km
+hectares_per_year,favorable,1227,ha
+favorable_all_reacts_at_once,favorable,21.61,USD/net t
+max_cost_per_t_slag_for_5usd,favorable,0.93,USD/t slag
+favorable_all_reacts_free_haul_loading,favorable,14.77,USD/net t

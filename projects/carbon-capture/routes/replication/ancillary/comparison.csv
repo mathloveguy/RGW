@@ -1,0 +1,26 @@
+scale,item,study_low,study_high,frozen_low,frozen_central,frozen_high,frozen_low_vs_study_low,frozen_central_vs_study_high,reconciled_low,reconciled_high,why
+1Mt,compression and drying,7.89,13.95,12.00,19.06,23.70,+52%,+37%,12.00,19.06,"study low is a 2006 bare-compressor correlation without drying or switchgear; study high uses $30/MWh and NETL's own 6.05 % capital charge; frozen central uses $67/MWh, 7.5 % and a compressor price index"
+1Mt,geological storage,2.06,6.29,4.85,8.58,10.32,+135%,+36%,4.85,11.48,study low comes from a model of multi-well sites (up to nine wells at 1 Mt/y each) that does not test permitting or liability cost; study high is a 4.3 Mt/y site; neither is a 1 Mt/y cost
+1Mt,"compress and inject, sum",9.95,20.24,17.31,29.61,39.03,+74%,+46%,17.31,32.51,"sum of the two lines above; frozen total adds pipeline, overhead and decommissioning; study sum has no pipeline"
+1Mt,in-place monitoring and registry,2.42,5.67,2.11,6.00,20.00,-13%,+6%,2.40,6.00,"agree within a quarter; same two fee schedules, different sampling model"
+100kt,compression and drying,,,31.91,46.50,52.98,,,31.91,46.50,study gives no figure at this scale
+100kt,geological storage,,,25.48,45.15,54.28,,,25.48,45.15,study gives no figure; frozen is extrapolated far below NETL's smallest case (1.42 Mt/y)
+100kt,in-place monitoring and registry,11.26,16.55,8.33,14.36,31.00,-26%,-13%,8.30,16.55,low end differs by just over a quarter: smaller assumed fixed program (0.3 against 0.49 M$/y) and no per-site cost; all are assumptions
+stress,"inject 1Mt: frozen low compression with free electricity, no storage",,,9.11,,,,,,,
+stress,inject 1Mt: same plus study's lowest storage,,,11.17,,,,,,,
+stress,inject 1Mt: study's own two lowest figures,,,9.95,,,,,,,
+stress,compression 1Mt: frozen central at $30/MWh,,,15.61,,,,,,,
+stress,compression 1Mt: study's $13.95 with 7.5 % for NETL's 6.05 % capital charge,,,15.49,,,,,,,
+stress,"storage at 4.31 Mt/y, frozen low site factors",,,4.23,,,,,,,
+stress,in place 1Mt: frozen low with Isometric fee,,,4.03,,,,,,,
+stress,in place 100kt: frozen low with Isometric fee,,,9.53,,,,,,,
+stress,in place 100kt: frozen low with Verra levy 0.23 and 0.04 transfer and retirement,,,3.80,,,,,,,
+check,compression 1Mt: central with the plant-cost index CEPCI in place of 1.405,,,18.60,,,,,,,
+check,compression 1Mt: same at $30/MWh,,,15.15,,,,,,,
+check,compress and inject 1Mt: frozen central with compression at $30/MWh,,,26.10,,,,,,,
+check,storage 1Mt: two injection wells,,,11.48,,,,,,,
+check,storage: NETL 1.42 Mt/y case at the 7.5 % charge,,,9.45,,,,,,,
+check,"machine all-in, documented: 390.3 becomes 395.0, change",,,4.66,,,,,,,
+check,"machine all-in, central: 249.2 becomes 260.0, change",,,10.77,,,,,,,
+check,"machine all-in, best: 183.7 becomes 188.0, change",,,4.34,,,,,,,
+check,"machine all-in, central, compression at $30/MWh: 249.2 becomes 255.0, change",,,5.80,,,,,,,

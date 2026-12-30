@@ -1,0 +1,29 @@
+key,value,unit,note
+mk_full_brucite,166019,t CO2/y,matches 166 kt/y in power2014
+mk_full_brucite_per_ha,100,t CO2/ha/y,"ceiling, passive uptake included"
+mk_share_reacted_at_2.5pct,24,%,against about 55 % on the 2025 slides
+mk_brucite_implied_by_55pct,1.09,wt%,
+a_wilson_gain_at_80pct,18091,t/y gross,"deposition 50 to 25 cm/y, second-hand model"
+a_wilson_gain_if_all,32564,t/y gross,"same baseline, every gram reacted"
+a_best,33,USD/net t,net 35104 t/y; monitoring and fee 17
+a_best_study_gain,26,USD/net t,net 48510 t/y; monitoring and fee 14
+a_best_wilson_gain,66,USD/net t,net 15956 t/y; monitoring and fee 31
+a_central,350,USD/net t,net 8536 t/y; monitoring and fee 121
+a_double_area_wilson_80pct_40000,429,USD/net t,"area capital, monitoring and fee only"
+a_double_area_wilson_80pct_77000,747,USD/net t,"area capital, monitoring and fee only"
+a_double_area_wilson_all_40000,242,USD/net t,"area capital, monitoring and fee only"
+a_double_area_wilson_all_77000,419,USD/net t,"area capital, monitoring and fee only"
+b_fpx_gain_annualised,28,t/ha/y,if 83 days lasted all year [D on A]
+b_fpx_gain_company_rate,21,t/ha/y,from the company's 3.7 kg/m2/y for churned cells
+b_best,44,USD/net t,net 28938 t/y; monitoring and fee 20
+b_best_farm_rate,63,USD/net t,net 28938 t/y; monitoring and fee 20
+b_best_weekly_farm_rate,130,USD/net t,net 28617 t/y; monitoring and fee 20
+b_central,417,USD/net t,net 12643 t/y; monitoring and fee 84
+b_central_hired_dozer,831,USD/net t,net 12643 t/y; monitoring and fee 84
+b_company_claim_best_cost,13,USD/net t,net 154578 t/y; monitoring and fee 9
+b_company_claim_plus_passive,172,t/ha/y,exceeds the 2.5 % ceiling above
+c_best,33,USD/net t,net 25068 t/y; monitoring and fee 22
+c_central_if_gain_real,987,USD/net t,net 5243 t/y; monitoring and fee 192
+c_frozen_inputs_area_fixed_central,973,USD/net t,"frozen inputs, gain on treated area only"
+c_frozen_inputs_area_fixed_best,27,USD/net t,"frozen inputs, gain on treated area only"
+c_best_dose_in_top_10cm,4.2,mg/L,"1 kg/ha in pore water at 15 % moisture; bench capture used 2,500"

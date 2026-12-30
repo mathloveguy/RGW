@@ -1,0 +1,10 @@
+case,area_ha,usd_per_net_t_humid,referee_usd,reproduced,usd_per_net_t_arid_unirrigated_0p35,net_t_co2_ha_y_humid
+favorable stack (base),25000,5.1,,,7.7,70.8
+placing at $1.31 per wet t,25000,10.5,10.5,yes,15.8,85.9
+"central pad $5,000/ha",25000,9.8,9.8,yes,15.5,108.7
+verification at cost,25000,4.3,4.3,yes,6.9,70.8
+"uptake 2x model, 5,000 ha",5000,4.5,4.5,yes,7.1,129.4
+no placing cost,25000,3.1,3.1,yes,4.9,57.0
+uptake 0.6x model,25000,7.5,,,12.1,45.3
+"added liner, film material only $0.51/m2",25000,9.9,,,15.6,108.7
+"added liner, pond-liner increment $20/m2",25000,80.5,,,155.7,256.5

@@ -1,0 +1,10 @@
+factor,best,central,worst,sources,tag
+"Bloom carbon, t C/km2",15.6,9.66,6.945,"debaar2005 Table 3; best is one experiment (SEEDS), central is median of seven",D from S
+Fraction of bloom C leaving 100 m,0.5,0.28,0.1,smetacek2012; bach2023; ward2025,S
+"Fraction of that passing 1,000 m",1.0,0.11,0.011,"smetacek2012 (half of bloom biomass below 1,000 m in total); bach2023 b=0.96, 1.97",S/D
+Deep carbon replaced by atmospheric CO2,1.0,1.0,0.5,bach2023 fSeq; model,S
+"Nutrient robbing, share of carbon",0.05,0.07,0.25,"ward2025 from harrison2013, aumont2006",S
+"N2O, share of carbon leaving 100 m",0.02,0.05,0.075,ward2025; oschlies2010,S
+"Iron and delivery, 2025$/km2",54.6,103.6,203.0,bach2023 39/74/145 (Harrison 2013 price inputs) x CPI 1.40; model estimate,S/A
+"MRV, $/km2",2.12,16.5,113.414,gobgc; ward2025,D/A
+"Overhead, insurance, permits",0.1,0.25,0.4,assumed,A

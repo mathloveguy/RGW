@@ -1,0 +1,12 @@
+quantity,blind_frozen,study,reconciled,why
+central USD/net t,6678,102.3,269.8,Blind central overbuilt: lined channel at 20 USD/m2 and pump-and-pipe capital about 20 times the study's; blind baseline taken as 40 % of uptake. Study better supported (irrigation cost read).
+favourable or best USD/net t,65.24,7.3,14.64,Same capital difference. Study uptake (34 kg/m2/y) is higher than the measured cascade supports (about 19); study fee and monitoring assume a 1 Mt/y programme.
+"same, 1 Mt/y programme fee",,7.3,7.683,Puro fee and audit spread over 1 Mt/y.
+central net factor,0.206,0.88,0.7344,"Blind used 20 m lift, 0.4 kg/kWh and a 40 % baseline."
+central water m3 per gross t,9468,5700,9468,Study drop 5 to 1 mmol/L; blind 2.4 net. Consett medians 1.4 and 3.7 (study's reading; 3.7 also cited in Hobson 2017) favour the smaller drop. Checker: Howden alkalinity caps the drop at 2.6-3.3.
+best water m3 per gross t,1485,1500,1485,Agree.
+Ca mmol/L needed for 5 USD,125.4,none reached,none,Blind figure was with a free contactor at 1 Mt/y; lime saturation is about 20. Reconciled figure is at a 50 kt/y site.
+"Ca mmol/L needed for 5 USD, 1 Mt/y programme",,none reached,none,Above saturation or unreachable.
+Ca mmol/L needed for 7.3 USD (reconciled best),,20,none,Net precipitable Ca times 0.85; study asks 20 mmol/L at the outlet with 5 at the inlet.
+Ca mmol/L needed for 10 USD (reconciled best),,,none,
+any case at or below 5 USD,no,"no (charged, published fee)",no,Agree.

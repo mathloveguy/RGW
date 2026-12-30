@@ -1,0 +1,4 @@
+case,registry_fee_usd_per_net_t,usd_left_per_t_biochar,person_days_allowed_per_t_biochar,person_days_allowed_per_t_co2,person_days_in_case
+central,6.08,0.0,0.0,0.0,10.5
+best-defensible,3.24,3.75,0.58,0.27,4.5
+favorable-stack,2.84,5.54,1.38,0.54,1.5

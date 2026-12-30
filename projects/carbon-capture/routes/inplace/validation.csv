@@ -1,0 +1,24 @@
+case,measured,measured_low,measured_high,model,unit,model_over_measured,inside_range,comment,source_keys
+"Lab Ca(OH)2, porosity 0.83: effective diffusivity",11.07,8.85,13.28,12.48,1e-6 m2/s,1.13,yes,dry samples; +-20% band is mine,criado
+"Lab Ca(OH)2, porosity 0.71: effective diffusivity",8.81,7.04,10.57,10.134,1e-6 m2/s,1.15,yes,dry samples; +-20% band is mine,criado
+"Lab Ca(OH)2, porosity 0.52: effective diffusivity",6.4,5.12,7.68,6.69,1e-6 m2/s,1.05,yes,dry samples; +-20% band is mine,criado
+"Lab Ca(OH)2, porosity 0.25: effective diffusivity",2.16,1.73,2.59,2.52,1e-6 m2/s,1.17,yes,dry samples; +-20% band is mine,criado
+"Lab lime powder, days to carbonate 5 mm",31,21,42,10.936,days,0.35,no,TIME to 5 mm: ratio below 1 means the model is FASTER than measured. Value is literature cited by Criado (not their run); density and conversion assumed,criado
+Lime mortar front,19.6,4.2,39.4,19.268,mm/y^0.5,0.98,yes,"200 kg lime/m3, porosity 0.30, saturation 0.3 assumed",xi_t1
+Concrete front,2.1,0.3,15.0,5.1,mm/y^0.5,2.43,yes,"geometric mid of the range; porosity 0.12, saturation 0.6 assumed",xi_t1
+"Mount Keith passive, bed left alone 1 y",2.4,2.3,2.5,0.852,kg/m2/y,0.36,no,no fresh deposition,gazzetti
+"Mount Keith passive, 4 fresh layers/y",2.4,2.3,2.5,1.448,kg/m2/y,0.6,no,four layers a year assumed,gazzetti
+"King City old tailings, rate at 50 y",1.15,1.03,1.26,0.124,kg/m2/y,0.11,no,surface age assumed,N:tailings
+"Baptiste control cells, 83 d",2.5,2.0,3.0,2.534,g/kg,1.01,yes,12 cm cells; +-0.5 band is mine,fpx
+"Baptiste churned cells, 83 d (first 24 daily)",5.8,5.0,6.5,5.353,g/kg,0.92,yes,"rate constant was derived from this result, so NOT a test",fpx
+"Ravenscraig slag blocks, 30 y",19,9,29,17.242,kg/t,0.91,yes,"50 mm blocks, 0.23 mm/y^0.5, 30% of 400 kg/t accessible: size and share assumed",khudhur xi_t1
+"Consett 21 m heap, 100 y",3.6,0,12.1,0.232,% of capacity,0.06,yes,static heap; ignores tipping exposure and air draughts,pullin
+"Estonian oil-shale ash plateau, 1 layer a year",43,21.5,64.5,1.654,kg/t,0.04,no,slurry transport uptake not modelled; authors say measured average may be too high near edges,leben
+"Oil-shale ash, 6 cm bed in open air, 8 weeks",8.9,6,12,14.69,g/kg,1.65,no,"average of layers 1-6, pulverised-firing ash, wetted weekly; range is mine",kuusik
+"Oil-shale ash, 5 mm, 30 d (measured mixed daily)",96.5,90,100,53.35,% of free lime,0.55,no,model has no mixing; 29% free CaO assumed,N:ash kuusik
+"Oil-shale ash, 1 cm unmixed, 8 weeks (upper bound)",50,0,50,88.138,g/kg,1.76,no,measured 'under 5 wt%'; same ash as the 6 cm bed,N:ash kuusik
+"Carbide lime layer 0.01 m, share carbonated in 1 y",68.7,49.9,91.9,100.0,% of reactive lime,1.4556,no,inventory value has no stated thickness; always moist,xi_t1 xi_si bing
+"Carbide lime layer 0.02 m, share carbonated in 1 y",68.7,49.9,91.9,78.09,% of reactive lime,1.1366,yes,inventory value has no stated thickness; always moist,xi_t1 xi_si bing
+"Carbide lime layer 0.05 m, share carbonated in 1 y",68.7,49.9,91.9,31.23,% of reactive lime,0.4546,no,inventory value has no stated thickness; always moist,xi_t1 xi_si bing
+"Carbide lime layer 1 m, share carbonated in 1 y",68.7,49.9,91.9,1.56,% of reactive lime,0.0227,no,inventory value has no stated thickness; always moist,xi_t1 xi_si bing
+"Carbide lime layer 10 m, share carbonated in 1 y",68.7,49.9,91.9,0.16,% of reactive lime,0.0023,no,inventory value has no stated thickness; always moist,xi_t1 xi_si bing

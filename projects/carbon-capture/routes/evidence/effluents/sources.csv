@@ -1,0 +1,23 @@
+key,url,what_was_read,date_opened,status
+brgm_gardanne,https://www.actu-environnement.com/media/pdf/news-24297-rapport-brgm.pdf,"BRGM/RP-64161-FR: flows, Na2O table 5 (p.42), evaporation option, acid/CO2 OPEX table (p.149)",2026-12-31,opened
+dreal_ap,https://www.georisques.gouv.fr/webappReport/ws/installations/document/8a8d18be64fae0bd0164faebafd3000c,"DREAL report: pH table, 270 m3/h, CO2 pilot and choice",2026-12-31,opened
+jde_co2,https://www.lejournaldesentreprises.com/article/alteo-construit-une-nouvelle-station-de-traitement-de-ses-eaux-residuelles-par-injection-de-c02-118789,"about 6,000 t CO2/y, start expected 2019",2026-12-31,opened
+thomas_abstract,https://groups.google.com/g/CarbonDioxideRemoval/c/aVs5Ig1jMe0,repost of abstract: 11-32 Mt CO2/y,2026-12-31,opened
+thomas_paper,https://pubs.acs.org/doi/10.1021/acs.estlett.6c00081,full paper (HTTP 403),2026-12-31,could_not_open
+hereon,https://idw-online.de/en/news868462,press release: cement and steel wastewater now acid-neutralised; no site,2026-12-31,opened
+esapa_readkong,https://www.readkong.com/page/ippc-bat-reference-document-large-volume-solid-inorganic-6828226,third-party copy of ESAPA soda ash BREF to s.2.1.2.7; wastewater table missing,2026-12-31,opened
+search_volume,https://www.researchgate.net/publication/245167925_Cleaner_production_in_the_Solvay_Process_general_strategies_and_recent_developments,search snippet only: about 10 m3 distiller waste per t soda ash,2026-12-31,could_not_open
+ifc_lvic,https://www.ifc.org/content/dam/ifc/doc/2000/2007-large-vol-inorganic-compounds-coaltar-ehs-guidelines-en.pdf,"soda ash suspended solids 90-700, mean 240 kg/t",2026-12-31,opened
+jrc_bref,https://bureau-industrial-transformation.jrc.ec.europa.eu/sites/default/files/2019-11/lvic-s_bref_0907.pdf,service temporarily unavailable,2026-12-31,could_not_open
+bialowicz,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-71b0da14-11ff-45a2-890a-b5435f765511/c/Polish_Journal_of_Chemical_Technology_2_2014_Bialowicz.pdf,distiller liquid analysis (HTTP 403),2026-12-31,could_not_open
+gardanne_paper,https://www.sciencedirect.com/science/article/pii/S2666765721000582,effluent chemistry (HTTP 403),2026-12-31,could_not_open
+eprtr,https://www.legislation.gov.uk/eur/2006/166/annex/II/2019-07-26?view=plain,"E-PRTR pollutant list: no alkalinity, hydroxide, pH or sulphate",2026-12-31,opened
+mite_dm38,https://va.mite.gov.it/File/Documento/574322,"Italian permit decree DM 38 of 20 Jan 2022 with technical opinion (PIC): 2017 HCl use, production, distiller flow, sludge acid plant, 250,000 t/y solids limit",2026-12-31,opened
+mite_ph,https://va.mite.gov.it/File/Documento/679794,"operator's 2022 study of outfall pH: 33 % HCl dosing, excess lime, limits 5.5-9.5",2026-12-31,opened
+aac_seawater,https://aluminium.org.au/wp-content/uploads/2020/11/201130-Sea-Water-Neutralisation.pdf,seawater neutralisation at QAL and Yarwun; insoluble precipitates; discharge pH about 7.8,2026-12-31,opened
+openalex_thomas,https://api.openalex.org/works/doi:10.1021/acs.estlett.6c00081,"index record with the paper's abstract: 11-32 Mt CO2/y, bottom-up, present volumes",2026-12-31,opened
+thomas_repository,https://nbn-resolving.org/urn:nbn:de:hbz:1044-opus-95506,university repository deposit of the paper; server did not answer,2026-12-31,could_not_open
+echo_help,https://echo.epa.gov/help/loading-tool/water-pollution-search/search-results-help-dmr,alkalinity loads are excluded from the Water Pollution Search; Custom Search needed,2026-12-31,opened
+solvay_pres,https://www.solvay.com/sites/solvay_solvay/files/2024-05/Rosignano%20presentation%202024.pdf,operator presentation (HTTP 403),2026-12-31,could_not_open
+aiche_caustic,https://aiche.org/conferences/aiche-spring-meeting-and-global-congress-on-process-safety/2019/proceeding/paper/157d-cleanest-way-treat-spent-caustic,"18.2 m3/h spent caustic, search snippet only (HTTP 403)",2026-12-31,could_not_open
+echo_api,https://echodata.epa.gov/echo/dmr_rest_services.get_custom_data_annual,"annual DMR query: record fields seen; parameter filter ignored; then throttled; checker repeated one query, 1,026,836 rows, refused",2026-12-31,opened

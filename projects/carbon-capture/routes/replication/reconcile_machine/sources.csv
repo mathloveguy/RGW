@@ -1,0 +1,6 @@
+key,url,what_was_read,date_opened,status
+keith2018,https://davidkeith.earth/wp-content/uploads/2023/10/Keith-et-al.-2018-A-Process-for-Capturing-CO2-from-the-Atmosphere.pdf,"Tables 1 and 2; Table 3 read as a page image; text on process economics, operating costs, contactor comparison and life-cycle emissions",2026-12-31,opened
+netl_solvent,https://netl.doe.gov/projects/files/DirectAirCaptureCaseStudiesSolventSystem_083122.pdf,"Exhibits 5-9 (capital), 5-10 (owner's costs), 5-11 (operating costs), 5-13 (cost of capture); sections 3.5 and 3.6",2026-12-31,opened
+basis_note,../../basis/lines.csv,study figures line by line in 2025 dollars; indices.csv,2026-12-31,opened (sibling note)
+replication_note,../machine/lines.csv,replication figures line by line; replication.py for the inputs,2026-12-31,opened (sibling note)
+levers_note,../../levers/waterfall.py,which published equipment lines and rates the study used; also levers/regeneration/regen.py and levers/contactor/concepts.csv,2026-12-31,opened (sibling note)

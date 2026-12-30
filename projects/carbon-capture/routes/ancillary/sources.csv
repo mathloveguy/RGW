@@ -1,0 +1,32 @@
+key,url,what_was_read,date_opened,status
+npc7,https://www.energy.gov/sites/default/files/2022-10/CCUS-Chap_7-030521.pdf,"NPC 2019 ch.7 p.7-1 summary: saline storage $1-18/t (2013$), most sites $7-13, SE US as low as $3; Table 7-2: the $1 low end is IPCC 2005; remediation excluded",2026-12-31,opened
+npc2,https://www.energy.gov/sites/default/files/2022-10/CCUS-Chap_2-030521.pdf,cost-curve assumptions; transport $2-38/t over 20 years,2026-12-31,opened
+netl_qts,https://netl.doe.gov/projects/files/QualityGuidelinesforEnergySystemStudiesCarbonDioxideTransportandStorageCostsinNETLStudies_073124.pdf,"Exhibits ES-0-1, 3-1, 3-4, 3-5, 3-6, 3-8 (2023$)",2026-12-31,opened
+netl_agu,https://www.osti.gov/servlets/purl/2484162,"best formation per state; Mt Simon3 optimistic $5.49 and pessimistic $10.06 (2023$); 4.3 Mt/y, 30 y, 50 y PISC",2026-12-31,opened
+netl_scost,https://www.osti.gov/servlets/purl/2496286,CO2_S_COM 2024 manual: financial responsibility and fee structure; 10.77% real return on equity,2026-12-31,opened
+netl_qcost,https://netl.doe.gov/projects/files/QGESSCostEstMethodforNETLAssessmentsofPowerPlantPerformance_022621.pdf,sec. 2.4-2.5 and Exhibit 2-4 contingencies and owner's costs; Exhibit 3-6 real CRF 0.0630,2026-12-31,opened
+netl_base,https://netl.doe.gov/projects/files/CostAndPerformanceBaselineForFossilEnergyPlantsVolume1BituminousCoalAndNaturalGasToElectricity_101422.pdf,sec. 2.7.2: taxes and insurance 2% of TPC; admin labor 25% of O&M labor,2026-12-31,opened
+mccollum,https://itspubs.ucdavis.edu/download_pdf.php?id=1047,McCollum & Ogden 2006: compression equations and capital correlation; 100 km pipeline table in appendix (2005$),2026-12-31,opened
+unconfined,https://doi.org/10.1038/s41598-022-24623-6,abstract via Europe PMC: water:CO2 ratio no less than ~24:1,2026-12-31,opened
+carbfix,https://www.carbfix.com/carbfix2,"Carbfix statement: industrial-scale application at Hellisheidi less than $25/ton; about 12,000 t CO2 and 6,000 t H2S a year; search summary of the paper abstract: US$25/ton of the gas mixture",2026-12-31,opened
+carbfix_paper,https://discovery.ucl.ac.uk/id/eprint/10061583/,Gunnarsson et al. 2018 (cost breakdown): HTTP 403,2026-12-31,could_not_open
+lse,https://researchonline.lse.ac.uk/id/eprint/129071/3/Towards-improved-cost-estimates-for-monitoring-reporting-and-verification-of-carbon-dioxide-removal-.pdf,"Mercer, Burke, Rodway-Dyer 2024: sec. 3 text and Figures S1a/S1b (2024 prices); second session: Fig. 3.2a and appendix, range bars for ERW and OAE bottom at about GBP 4; mineralisation 15.2",2026-12-31,opened
+puro,https://puro.earth/fees,annual fee 1400 EUR; service fee table (0.75 EUR at 1-2 million CORC/y); flat 12000 EUR below minimum,2026-12-31,opened
+verra,https://verra.org/documents/verra-program-fee-schedule-v1-2/,VCU issuance levy USD 0.23 per claimed tCO2e; second session got HTTP 403; search summary dates v1.2 to 15 Sept 2026,2026-12-31,opened
+isometric,https://isometric.com/pricing,one calculator example $8.00/t at 50000-74999 t; full table not on page,2026-12-31,opened
+deutz,https://www.nature.com/articles/s41560-020-00771-9,abstract only: capture efficiencies 85.4% and 93.1%; adsorbent up to 45 and construction up to 15 gCO2e/kg,2026-12-31,opened
+terlouw,https://psi.ch/en/media/63137/download,"final draft (Nov 2020) abstract: up to ca. 96%; published abstract via Europe PMC: up to 97%, autonomous 79-91%",2026-12-31,opened
+madhu,https://www.nature.com/articles/s41560-021-00922-6,not attempted; no number used,2026-12-31,could_not_open
+zeng_cbm,https://cbmjournal.biomedcentral.com/counter/pdf/10.1186/s13021-022-00202-0.pdf,"Zeng & Hausmann 2022: abstract $10-50/tCO2; Tables 3-4 wood vault $12-18 and $13-22/tCO2; second session: bot check at publisher, abstract only via PubMed",2026-12-31,opened
+zeng_sci,https://par.nsf.gov/servlets/purl/10545037,"Science Perspective on Zeng 2024: $100-200/t now, potentially $30-100 in 1-2 decades",2026-12-31,opened
+bt23,https://bioenergykdf.ornl.gov/sites/default/files/2024-08/BT23_constraints_summary.pdf,reference price up to $70 per dry ton,2026-12-31,opened
+bt23_search,https://www.energy.gov/sites/default/files/2024-03/beto-2023-billion-ton-report_4-forestry.pdf,logging residues up to $40/dry ton: search summary only; document not fetched,2026-12-31,could_not_open
+ofgem,https://www.ofgem.gov.uk/sites/default/files/2025-12/RIIO-3-Final-Determinations-Finance-Annex.pdf,"Table 16: CPIH-real WACC 4.28% (gas), 4.46-4.67% (electricity transmission)",2026-12-31,opened
+deflator,https://api.worldbank.org/v2/country/US/indicator/NY.GDP.DEFL.ZS?format=json&date=2005:2026,US GDP deflator 2005-2025,2026-12-31,opened
+erw_ml,https://arxiv.org/pdf/2610.28973,preprint: MRV is a third to over half of ERW cost (citing Mercer); model cuts samples 28-98% on test fields,2026-12-31,opened
+srccs,https://www.ipcc.ch/site/assets/uploads/2018/03/srccs_technicalsummary-1.pdf,"IPCC SRCCS 2005 Table TS.9 (2002$): storage 0.5-8, monitoring 0.1-0.3, transport 1-8 per 250 km at 40 to 5 Mt/y",2026-12-31,opened
+gccsi,https://www.globalccsinstitute.com/wp-content/uploads/2025/12/Cost-of-CO2-Storage-1225.pdf,"Dec 2025 model study: onshore open good reservoir from $2, closed $10; 50-y post-injection monitoring; CRF 9.86%; 100% contingency; dollar year not stated",2026-12-31,opened
+netl_ind,https://www.osti.gov/servlets/purl/2007619,"DOE/NETL-2023/3907, Exhibits 4-2, 5-32 to 5-37: natural gas processing compression case (Dec 2018$)",2026-12-31,opened
+ieaghg_mon,https://publications.ieaghg.org/technicalreports/2020-01%20Monitoring%20and%20Modelling%20of%20CO2%20Storage.pdf,case studies: Niagaran reef $1.23/t from invoices; Quest CAD 1.5-2.0/t; commercial scale US$1-4 million a year,2026-12-31,opened
+ecb,https://data-api.ecb.europa.eu/service/data/EXR/A.USD+GBP.EUR.SP00.A?startPeriod=2023&format=csvdata,"annual averages: 2024 USD/EUR 1.08238, GBP/EUR 0.846617; 2025 USD/EUR 1.12998",2026-12-31,opened
+state_fee,https://codes.ohio.gov/ohio-revised-code/section-1509.78,search summary only: Ohio $0.03 and Colorado $0.08 per tonne,2026-12-31,could_not_open

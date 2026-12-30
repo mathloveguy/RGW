@@ -1,0 +1,124 @@
+variant,case,line,usd_per_gross_t
+soda brine to sea,corner,collection,0.91
+soda brine to sea,corner,lift,0.00
+soda brine to sea,corner,conveyance,0.53
+soda brine to sea,corner,dissolution_water,0.00
+soda brine to sea,corner,arsenic_boron_treatment,0.00
+soda brine to sea,corner,outfall,0.45
+soda brine to sea,corner,MRV,2.00
+soda brine to sea,corner,overhead_insurance_closure,0.39
+soda brine to sea,corner,TOTAL per net t,4.41
+soda brine to sea,best,collection,1.36
+soda brine to sea,best,lift,0.53
+soda brine to sea,best,conveyance,1.58
+soda brine to sea,best,dissolution_water,0.91
+soda brine to sea,best,arsenic_boron_treatment,0.00
+soda brine to sea,best,outfall,0.91
+soda brine to sea,best,MRV,2.00
+soda brine to sea,best,overhead_insurance_closure,0.73
+soda brine to sea,best,TOTAL per net t,8.26
+soda brine to sea,best_As,collection,1.36
+soda brine to sea,best_As,lift,0.53
+soda brine to sea,best_As,conveyance,1.58
+soda brine to sea,best_As,dissolution_water,0.91
+soda brine to sea,best_As,arsenic_boron_treatment,22.74
+soda brine to sea,best_As,outfall,0.91
+soda brine to sea,best_As,MRV,2.00
+soda brine to sea,best_As,overhead_insurance_closure,3.00
+soda brine to sea,best_As,TOTAL per net t,34.05
+soda brine to sea,remote_strong,collection,2.02
+soda brine to sea,remote_strong,lift,0.00
+soda brine to sea,remote_strong,conveyance,9.78
+soda brine to sea,remote_strong,dissolution_water,1.01
+soda brine to sea,remote_strong,arsenic_boron_treatment,0.00
+soda brine to sea,remote_strong,outfall,0.40
+soda brine to sea,remote_strong,MRV,2.00
+soda brine to sea,remote_strong,overhead_insurance_closure,1.52
+soda brine to sea,remote_strong,TOTAL per net t,17.61
+soda brine to sea,remote_lake,collection,2.27
+soda brine to sea,remote_lake,lift,0.00
+soda brine to sea,remote_lake,conveyance,22.07
+soda brine to sea,remote_lake,dissolution_water,2.27
+soda brine to sea,remote_lake,arsenic_boron_treatment,0.00
+soda brine to sea,remote_lake,outfall,0.91
+soda brine to sea,remote_lake,MRV,2.00
+soda brine to sea,remote_lake,overhead_insurance_closure,2.95
+soda brine to sea,remote_lake,TOTAL per net t,34.19
+soda brine to sea,central,collection,4.55
+soda brine to sea,central,lift,2.63
+soda brine to sea,central,conveyance,10.51
+soda brine to sea,central,dissolution_water,9.10
+soda brine to sea,central,arsenic_boron_treatment,22.74
+soda brine to sea,central,outfall,2.27
+soda brine to sea,central,MRV,6.00
+soda brine to sea,central,overhead_insurance_closure,11.56
+soda brine to sea,central,TOTAL per net t,74.58
+soda brine to sea,high,collection,21.39
+soda brine to sea,high,lift,12.35
+soda brine to sea,high,conveyance,49.42
+soda brine to sea,high,dissolution_water,53.48
+soda brine to sea,high,arsenic_boron_treatment,106.97
+soda brine to sea,high,outfall,10.70
+soda brine to sea,high,MRV,10.00
+soda brine to sea,high,overhead_insurance_closure,66.08
+soda brine to sea,high,TOTAL per net t,388.70
+solution-mined soda to sea,best,solution_mining,216.68
+solution-mined soda to sea,best,conveyance,2.50
+solution-mined soda to sea,best,MRV,2.00
+solution-mined soda to sea,best,overhead_insurance_closure,0.45
+solution-mined soda to sea,best,TOTAL per net t,233.29
+solution-mined soda to sea,central,solution_mining,433.36
+solution-mined soda to sea,central,conveyance,7.49
+solution-mined soda to sea,central,MRV,6.00
+solution-mined soda to sea,central,overhead_insurance_closure,2.70
+solution-mined soda to sea,central,TOTAL per net t,499.49
+thermosyphon wells,best,well_capital,287.58
+thermosyphon wells,best,OandM,76.69
+thermosyphon wells,best,MRV,5.00
+thermosyphon wells,best,TOTAL per net t,380.69
+thermosyphon wells,central,well_capital,1623.97
+thermosyphon wells,central,OandM,649.59
+thermosyphon wells,central,MRV,25.00
+thermosyphon wells,central,TOTAL per net t,2471.56
+piggyback on geothermal reinjection,best,aeration_capital,4.75
+piggyback on geothermal reinjection,best,aeration_power,1.95
+piggyback on geothermal reinjection,best,labor_scale_control,3.17
+piggyback on geothermal reinjection,best,MRV,6.34
+piggyback on geothermal reinjection,best,TOTAL per net t,16.71
+piggyback on geothermal reinjection,central,aeration_capital,39.61
+piggyback on geothermal reinjection,central,aeration_power,3.24
+piggyback on geothermal reinjection,central,labor_scale_control,52.81
+piggyback on geothermal reinjection,central,MRV,52.81
+piggyback on geothermal reinjection,central,TOTAL per net t,164.97
+pumped hyperalkaline groundwater,best,electricity,17.69
+pumped hyperalkaline groundwater,best,wells_ponds_OandM,90.89
+pumped hyperalkaline groundwater,best,MRV,5.00
+pumped hyperalkaline groundwater,best,TOTAL per net t,119.56
+pumped hyperalkaline groundwater,central,electricity,221.13
+pumped hyperalkaline groundwater,central,wells_ponds_OandM,1136.11
+pumped hyperalkaline groundwater,central,MRV,20.00
+pumped hyperalkaline groundwater,central,TOTAL per net t,1620.28
+concrete fines management,best,extra_handling,4.17
+concrete fines management,best,land,1.30
+concrete fines management,best,runoff_control,1.25
+concrete fines management,best,MRV,2.08
+concrete fines management,best,TOTAL per net t,9.07
+concrete fines management,central,extra_handling,80.00
+concrete fines management,central,land,4.17
+concrete fines management,central,runoff_control,4.00
+concrete fines management,central,MRV,26.67
+concrete fines management,central,TOTAL per net t,127.59
+diurnal enrichment + ultramafic,best,sorbent,16.05
+diurnal enrichment + ultramafic,best,structure_capital,2.43
+diurnal enrichment + ultramafic,best,OandM,0.65
+diurnal enrichment + ultramafic,best,fan_power,1.00
+diurnal enrichment + ultramafic,best,shallow_injection,2.00
+diurnal enrichment + ultramafic,best,MRV,2.00
+diurnal enrichment + ultramafic,best,TOTAL per net t,25.40
+diurnal enrichment + ultramafic,central,sorbent,291.25
+diurnal enrichment + ultramafic,central,structure_capital,22.72
+diurnal enrichment + ultramafic,central,OandM,12.12
+diurnal enrichment + ultramafic,central,fan_power,3.00
+diurnal enrichment + ultramafic,central,shallow_injection,10.00
+diurnal enrichment + ultramafic,central,MRV,10.00
+diurnal enrichment + ultramafic,central,TOTAL per net t,410.70

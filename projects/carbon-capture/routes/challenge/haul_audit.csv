@@ -1,0 +1,13 @@
+id,attempt,material_cost,transport_worst_case_built,transport_central,transport_favorable,reading,favorable_under_haul_ruling_usd_per_net_t
+1,acetylene-lime yards,"free, in place; central 30% of uptake assumed lost to cement use, favorable 0%",one yard: none (in place); spent layer moved at $1.31/t,none; spent layer $1.31/t,none; spent layer $0.22/t,in place: no haul to credit; 15% baseline assumed,"9.8 (spent layer hauled, not only loaded)"
+2,acetylene-lime pools,free (unused waste),no worst case; lined: slurry transport not priced,not priced (assumed delivered),not priced (assumed delivered),admissible only if pools sit on the existing disposal route and replace the stockpile,2.7 (only on the existing disposal route)
+3,slag to cooling water,free; purchase not priced,one plant: extra $1.31/t; truck haul from mill not priced,extra $1.31/t; truck haul from mill not priced,0: disposal haul already paid,favorable credit needs a displaced disposal trip of equal length; fails anyway when charged,"31.5 (Puro fee, haul charged, seawater evidence, undiscounted)"
+4,slag on tidal shore,free; purchase not priced,$1.31/t (3.6% reaction),$1.31/t (30%),$1.31/t (100%),was charged; credit now shown both ways,"11.8 (Puro fee, haul charged, seawater evidence, undiscounted)"
+5,Lake Van tunnel,free natural water; river damage 0 in favorable,tunnel capital charged (20 m3/s),"tunnel charged, with $0.01/m3 damage",tunnel charged (300 m3/s),charged,3.9
+6,East Trinity reflooding,no material bought; tide brings water,not costed,works not priced,works not priced,no haul,>100
+7,coal-seam-gas brine,free waste brine,no worst case,400 km pipe charged,400 km pipe charged,charged,145.6
+8,Mount Keith spigots,free; already placed by the mine,no worst case,none (existing tailings pumping),none (existing tailings pumping),operator's haul; baseline uptake subtracted through the gain only,59.5
+9,Baie Verte tailings,free,8 kg/t case: $1.31/t,$1.31/t,$1.31/t,charged,15.5
+10,Blue Nile silt,free,no worst case,flushing water $0.30/t silt,flushing water $0.30/t silt,charged as water,19.3
+11,softening sludge,free; avoided disposal shown apart,no worst case,transport to river not priced,transport to river not priced,free haul not shown to be admissible; fails anyway,79.2
+12,basalt fines at canal head,free,no worst case,$1.31/t; canal spreading free,$1.31/t; canal spreading free,charged,86.5

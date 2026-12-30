@@ -1,0 +1,17 @@
+material,slag_type,grain_size,solid_to_water,water,duration,released,eq_alk_per_kg,share_of_study_yield,share_of_Ca_Mg_content,pH,secondary_precipitation,source,locator,tag
+steel slag,BOF,50-200 um ring milled,3.9-38 mg/kg,"natural seawater, 21 C",plateau about 7 d; held 28 d,12.72 mmol/g,12.7,119%,52%,not reported,none seen in 28 d,moras2024,sec. 4.1,S/D
+steel slag,EAF,50-200 um ring milled,4.5-45 mg/kg,"natural seawater, 21 C",plateau about 7 d; held 28 d,11.18 mmol/g,11.2,105%,51%,not reported,none seen in 28 d,moras2024,sec. 4.1,S/D
+iron slag,BF,50-200 um ring milled,607 mg/kg,"natural seawater, 21 C",28 d,about +230 umol/kg,0.379,4%,2%,,TA dip d7-14; authors doubt CaCO3,moras2024,"sec. 3.3, Fig. 2",S/D
+steel slag,BOF,150-250 um,38 mg/L (2 g per 53 L),"natural seawater with plankton, 13.5 C",6 d,TA 2259 to 2522 umol/kg,6.92,65%,,mean pH_T higher than control,not reported,guo2024,sec. 3.2,D on S
+steel slag,BOF,150-250 um,38 mg/L,"natural seawater with plankton, 13.5 C",22 d,+361 umol/kg,9.5,89%,,8.31 on d23,not reported,guo2024,"abstract, sec. 3.2",D on S
+steel slag,BOF,<44 um,2 mg/L,"natural surface seawater, 19 deck incubations",48 h,8 mmol/g (+16 umol/kg),8,75%,,,not reported,guo2025,"results, Fig. 2a",S
+steel slag,converter,13-26 mm (mean 21.7),"1 kg per 5 L, seawater renewed every 10 min","natural seawater, stirred",per 6 h at the first-hour rate,pH 8.57 in outflow,0.0528,0%,0%,8.57 (from about 8.25),not reported,takeuchi2015,"Table 3 run 1, Figs. 5-6","D on S,A"
+iron and steel slag,"mostly BF, weathered coastal",<4 mm crushed,"90 g, 10 L/kg",natural seawater,24 h,Ca not usable (seawater background not stated as removed),,,,about 9,not reported,macdonald2024,Figs. 6-7,S
+"CaO, +250 umol/kg target",lime,<63 um,,filtered natural seawater,47 d,"peak +200, end +200 umol/kg",,,,,none in 47 d,moras2022,sec. 3.2,S
+"CaO, +500 umol/kg target",lime,<63 um,,filtered natural seawater,47 d,"peak +410, end -540 umol/kg",,,,,runaway CaCO3,moras2022,sec. 3.2,S
+"Ca(OH)2, +250 umol/kg target",lime,<63 um,,filtered natural seawater,about 6 weeks,"peak +220, end +210 umol/kg",,,,,none,moras2022,sec. 3.3,S
+"Ca(OH)2, +500 umol/kg target",lime,<63 um,,filtered natural seawater,about 6 weeks,"peak +440, end about -420 umol/kg",,,,,runaway CaCO3,moras2022,sec. 3.3,S
+Ca(OH)2 +500 diluted 1:1 after 10 min to 1 week,lime,<63 um,,seawater,29 d,stable at +230 (+205 if diluted after 1 week) umol/kg,,,,,stopped by dilution,moras2022,sec. 3.5.1,S
+Ca(OH)2 +2000 diluted 1:7 after 10 min or 1 h / 1 d or 1 week,lime,<63 um,,seawater,48 d,+240 / -160 to -190 umol/kg,,,,,stopped only if diluted within 1 h,moras2022,sec. 3.5.2,S
+steel slag,converter,12-30 mm,0.5 m deep bed under flowing seawater (0.02 m/s),natural seawater,44 d; then 6 h batch,rate after 44 d = 0.03-0.19 of fresh (0.25 eq/kg/day fresh),,,,downstream pH equal to inlet after 20 h,"Mg(OH)2 with CaCO3 crust, 0.15-0.45 m deep",matsuda2019,"Figs. 4, 5, 7, 8, 14","S; rate D on S,A"
+steel slag,converter,9.5-12 mm,0.5 m deep bed under flowing seawater (0.02 m/s),natural seawater,44 d; then 6 h batch,rate after 44 d = 0.11-0.38 of fresh (0.33 eq/kg/day fresh),,,,downstream pH equal to inlet after 20 h,"Mg(OH)2 with CaCO3 crust, 0.15-0.45 m deep",matsuda2019,"Figs. 4, 5, 7, 8, 14","S; rate D on S,A"

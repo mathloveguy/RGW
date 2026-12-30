@@ -1,0 +1,37 @@
+site,brucite_pct,scheme,case,lifts_per_y,lift_cm,area_km2,baseline_t,added_t,brucite_used_pct,cost_before_mrv,mrv_one_site,total_one_site,total_pooled_1Mt,gross_with_mrv,binding
+Mount Keith,2.5,"A thin lifts, same area",low,17.7,2.5,16.6,39840,55287,46,5.7,5.8,11.6,6.6,11.3,diffusion and thinnest placeable lift
+Mount Keith,2.5,B double the area,low,2.0,11.0,33.2,39840,39840,38,36.7,7.9,44.6,37.5,43.7,capital per m2
+Mount Keith,2.5,C thin lifts + 1 harrow pass per lift,low,17.7,2.5,16.6,39840,83382,59,23.0,4.01,27.0,23.8,26.5,uptake gained per pass
+Mount Keith,2.5,"A thin lifts, same area",central,5.9,7.5,16.6,39840,10654,24,167.3,54.2,221.5,170.4,214.8,diffusion and thinnest placeable lift
+Mount Keith,2.5,B double the area,central,2.9,7.5,33.2,39840,39279,38,288.7,18.5,307.2,291.8,298.0,capital per m2
+Mount Keith,2.5,C thin lifts + 1 harrow pass per lift,central,5.9,7.5,16.6,39840,24367,31,117.4,27.4,144.8,120.5,140.4,uptake gained per pass
+Mount Keith,2.5,"A thin lifts, same area",high,5.9,7.5,16.6,39840,1140,20,over 1000,531.4,over 1000,over 1000,over 1000,diffusion and thinnest placeable lift
+Mount Keith,2.5,B double the area,high,2.9,7.5,33.2,39840,34787,36,663.8,22.1,685.9,667.1,637.9,capital per m2
+Mount Keith,2.5,C thin lifts + 1 harrow pass per lift,high,5.9,7.5,16.6,39840,5294,22,over 1000,116.8,over 1000,over 1000,over 1000,uptake gained per pass
+Generic 10 Mt/y,1.0,"A thin lifts, same area",low,17.7,2.5,15.1,22906,31788,72,9.0,9.7,18.7,9.9,18.4,diffusion and thinnest placeable lift
+Generic 10 Mt/y,1.0,B double the area,low,2.0,11.0,30.2,22906,22906,61,58.0,13.1,71.1,58.8,69.6,capital per m2
+Generic 10 Mt/y,1.0,C thin lifts + 1 harrow pass per lift,low,17.7,2.5,15.1,22906,47941,94,36.3,6.7,43.0,37.2,42.1,uptake gained per pass
+Generic 10 Mt/y,1.0,"A thin lifts, same area",central,5.9,7.5,15.1,22906,6126,38,264.4,93.1,357.5,267.6,346.8,diffusion and thinnest placeable lift
+Generic 10 Mt/y,1.0,B double the area,central,2.9,7.5,30.2,22906,22584,60,456.5,29.2,485.7,459.7,471.2,capital per m2
+Generic 10 Mt/y,1.0,C thin lifts + 1 harrow pass per lift,central,5.9,7.5,15.1,22906,14010,49,185.6,43.3,228.8,188.7,222.0,uptake gained per pass
+Generic 10 Mt/y,1.0,"A thin lifts, same area",high,5.9,7.5,15.1,22906,655,31,over 1000,562.8,over 1000,over 1000,over 1000,diffusion and thinnest placeable lift
+Generic 10 Mt/y,1.0,B double the area,high,2.9,7.5,30.2,22906,20001,57,over 1000,34.8,over 1000,over 1000,over 1000,capital per m2
+Generic 10 Mt/y,1.0,C thin lifts + 1 harrow pass per lift,high,5.9,7.5,15.1,22906,3044,34,over 1000,201.7,over 1000,over 1000,over 1000,uptake gained per pass
+Generic 10 Mt/y,2.5,"A thin lifts, same area",low,17.7,2.5,15.1,36218,50261,46,5.7,6.4,12.1,6.6,11.8,diffusion and thinnest placeable lift
+Generic 10 Mt/y,2.5,B double the area,low,2.0,11.0,30.2,36218,36218,38,36.7,8.6,45.3,37.5,44.4,capital per m2
+Generic 10 Mt/y,2.5,C thin lifts + 1 harrow pass per lift,low,17.7,2.5,15.1,36218,75802,59,23.0,4.38,27.4,23.8,26.8,uptake gained per pass
+Generic 10 Mt/y,2.5,"A thin lifts, same area",central,5.9,7.5,15.1,36218,9686,24,167.3,59.2,226.5,170.4,219.7,diffusion and thinnest placeable lift
+Generic 10 Mt/y,2.5,B double the area,central,2.9,7.5,30.2,36218,35708,38,288.7,20.0,308.8,291.8,299.5,capital per m2
+Generic 10 Mt/y,2.5,C thin lifts + 1 harrow pass per lift,central,5.9,7.5,15.1,36218,22152,31,117.4,29.7,147.0,120.5,142.6,uptake gained per pass
+Generic 10 Mt/y,2.5,"A thin lifts, same area",high,5.9,7.5,15.1,36218,1036,20,over 1000,562.8,over 1000,over 1000,over 1000,diffusion and thinnest placeable lift
+Generic 10 Mt/y,2.5,B double the area,high,2.9,7.5,30.2,36218,31624,36,663.8,23.9,687.7,667.1,639.6,capital per m2
+Generic 10 Mt/y,2.5,C thin lifts + 1 harrow pass per lift,high,5.9,7.5,15.1,36218,4813,22,over 1000,128.4,over 1000,over 1000,over 1000,uptake gained per pass
+Generic 10 Mt/y,5.0,"A thin lifts, same area",low,17.7,2.5,15.1,51220,71079,32,4.04,4.64,8.7,4.9,8.5,diffusion and thinnest placeable lift
+Generic 10 Mt/y,5.0,B double the area,low,2.0,11.0,30.2,51220,51220,27,25.9,6.3,32.2,26.8,31.6,capital per m2
+Generic 10 Mt/y,5.0,C thin lifts + 1 harrow pass per lift,low,17.7,2.5,15.1,51220,107200,42,16.3,3.24,19.5,17.1,19.1,uptake gained per pass
+Generic 10 Mt/y,5.0,"A thin lifts, same area",central,5.9,7.5,15.1,51220,13698,17,118.3,44.1,162.3,121.4,157.5,diffusion and thinnest placeable lift
+Generic 10 Mt/y,5.0,B double the area,central,2.9,7.5,30.2,51220,50499,27,204.2,15.0,219.2,207.3,212.6,capital per m2
+Generic 10 Mt/y,5.0,C thin lifts + 1 harrow pass per lift,central,5.9,7.5,15.1,51220,31328,22,83.0,22.3,105.3,86.1,102.1,uptake gained per pass
+Generic 10 Mt/y,5.0,"A thin lifts, same area",high,5.9,7.5,15.1,51220,1465,14,over 1000,414.8,over 1000,over 1000,over 1000,diffusion and thinnest placeable lift
+Generic 10 Mt/y,5.0,B double the area,high,2.9,7.5,30.2,51220,44724,25,469.4,17.9,487.3,472.6,453.2,capital per m2
+Generic 10 Mt/y,5.0,C thin lifts + 1 harrow pass per lift,high,5.9,7.5,15.1,51220,6806,15,over 1000,91.2,over 1000,over 1000,over 1000,uptake gained per pass

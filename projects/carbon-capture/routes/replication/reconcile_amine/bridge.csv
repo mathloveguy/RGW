@@ -1,0 +1,23 @@
+case,line,study,replication,replication_minus_study,reconciled,difference,ruling,source
+central,"contactor, chamber, fans and vacuum equipment",41.82,41.67,-0.15,48.32,"study: cassettes plus a lidded pit, about $360 / 170 per t/yr, no fans bought; replication: $500 / 150 assumed for everything","study, plus the Academies' fan equipment; neither priced a vacuum-tight chamber",levers/waterfall.py; netl_sorbent Exh. 2-4
+central,power for fans and vacuum,15.12,10.00,-5.12,13.33,study 400 / 300 kWh/t; replication 300 / 170,study: 300 Pa at 60% capture already needs about 260 kWh/t,"netl_sorbent Exh. 2-2, 2-3"
+central,heat and heat pump,13.67,24.63,+10.96,24.64,study buys 4.1 / 3.4 GJ/t at $3/GJ and prices no source; replication makes 4.3 / 3.4 GJ/t with a heat pump,replication for central; study's cheap nearby heat only in best,"netl_sorbent Exh. 2-7, 2-11; young2023"
+central,"sorbent, with interest on inventory",97.79,117.06,+19.27,119.86,"study 4.7 kg/t at $15 (2019) / 3 kg/t at $4.8 raw material, no inventory; replication 2.4 kg/t at $40 / 0.36 kg/t at $15","neither: 3 kg/t at $27 central, 3 kg/t at $15 best (2019 USD), plus inventory",levers/sorbent; rosen2024 Table 2; netl_sorbent Exh. 2-8
+central,"balance of plant: electrical, controls, water, cooling, site, buildings",0.00,0.00,+0.00,17.04,left out by both,"include: published accounts, scaled to 1 Mt/y",netl_sorbent Exh. 6-8
+central,"labor, upkeep, tax, insurance",50.12,36.00,-14.12,64.25,"study 5.8% / 3.2% of overnight cost; replication $10 / 5 plus 3% / 2% of capital, no tax","study's approach, on the fuller plant",netl_sorbent Exh. 6-10
+central,water and land,1.94,0.00,-1.94,1.94,replication omits,study,basis/lines.csv
+central,"interest during construction, capture plant",3.55,0.00,-3.55,6.28,replication omits,study: a real cost,roadmap
+central,interest on compressor and owner's costs,2.91,0.00,-2.91,0.00,study left it inside a capture-only figure,belongs in the all-in figure,basis/lines.csv
+central,net tonnes per gross tonne,0.00,0.00,+0.00,0.00,"study 0.9, replication 0.9",same,deutz2021 abstract; netl_climeworks
+central,TOTAL capture only,226.92,229.36,+2.44,295.66,,,
+best,"contactor, chamber, fans and vacuum equipment",18.33,11.60,-6.73,21.21,"study: cassettes plus a lidded pit, about $360 / 170 per t/yr, no fans bought; replication: $500 / 150 assumed for everything","study, plus the Academies' fan equipment; neither priced a vacuum-tight chamber",levers/waterfall.py; netl_sorbent Exh. 2-4
+best,power for fans and vacuum,9.49,5.26,-4.23,9.48,study 400 / 300 kWh/t; replication 300 / 170,study: 300 Pa at 60% capture already needs about 260 kWh/t,"netl_sorbent Exh. 2-2, 2-3"
+best,heat and heat pump,10.51,15.33,+4.82,10.52,study buys 4.1 / 3.4 GJ/t at $3/GJ and prices no source; replication makes 4.3 / 3.4 GJ/t with a heat pump,replication for central; study's cheap nearby heat only in best,"netl_sorbent Exh. 2-7, 2-11; young2023"
+best,"sorbent, with interest on inventory",14.85,7.55,-7.30,60.06,"study 4.7 kg/t at $15 (2019) / 3 kg/t at $4.8 raw material, no inventory; replication 2.4 kg/t at $40 / 0.36 kg/t at $15","neither: 3 kg/t at $27 central, 3 kg/t at $15 best (2019 USD), plus inventory",levers/sorbent; rosen2024 Table 2; netl_sorbent Exh. 2-8
+best,"balance of plant: electrical, controls, water, cooling, site, buildings",0.00,0.00,+0.00,9.83,left out by both,"include: published accounts, scaled to 1 Mt/y",netl_sorbent Exh. 6-8
+best,"labor, upkeep, tax, insurance",10.80,9.77,-1.03,18.27,"study 5.8% / 3.2% of overnight cost; replication $10 / 5 plus 3% / 2% of capital, no tax","study's approach, on the fuller plant",netl_sorbent Exh. 6-10
+best,water and land,0.15,0.00,-0.15,0.15,replication omits,study,basis/lines.csv
+best,"interest during construction, capture plant",1.56,0.00,-1.56,2.64,replication omits,study: a real cost,roadmap
+best,interest on compressor and owner's costs,1.32,0.00,-1.32,0.00,study left it inside a capture-only figure,belongs in the all-in figure,basis/lines.csv
+best,net tonnes per gross tonne,0.00,1.04,+1.04,2.78,"study 0.97, replication 0.95",replication: the better of two published plant life-cycle results is 0.93,deutz2021 abstract; netl_climeworks
+best,TOTAL capture only,67.01,50.55,-16.46,134.94,,,

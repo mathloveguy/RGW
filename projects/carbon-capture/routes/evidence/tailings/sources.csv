@@ -1,0 +1,39 @@
+key,url,what_was_read,date_opened,status
+mriwa,https://www.mriwa.wa.gov.au/wp-content/uploads/2025/06/Oskierski-Tech-MRIWA.pdf,"Mount Keith slides, pp.15-20",2026-12-31,opened
+trellis,https://trellis.net/article/mining-waste-carbon-removal/,churning estimate,2026-12-31,opened
+yahoo,https://ca.news.yahoo.com/rover-help-piles-mine-waste-100010147.html,rover article,2026-12-31,opened
+fpx_feb,https://fpxnickel.com/blog/2021/02/16/fpx-nickel-reports-positive-field-tests-demonstrating-potential-for-significant-carbon-capture-at-baptiste-nickel-project/,phase 1 results,2026-12-31,opened
+fpx_jun,https://fpxnickel.com/blog/2021/06/09/fpx-nickel-reports-expanded-field-tests-demonstrating-the-baptiste-deposit-has-unique-potential-to-become-the-nickel-industrys-first-large-scale-carbon-neutral-operation/,"phase 1+2, brucite",2026-12-31,opened
+gs22,https://goldschmidtabstracts.info/2022/10637.pdf,abstract,2026-12-31,opened
+venetia24,https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2024.1345085/full,first 100k characters,2026-12-31,opened
+gk25,https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2025.1592626/full,first 100k characters,2026-12-31,opened
+llnl,https://netl.doe.gov/sites/default/files/netl-file/24CM/24CM_CTS2_8_Schmidt.pdf,slides text,2026-12-31,opened
+gsa25,https://studio.m-anage.com/gsa/2025CD/webprogram/Paper409758.html,abstract,2026-12-31,opened
+gazz23,https://papers.acg.uwa.edu.au/d/2315_094_Gazzetti/094_Gazzetti.pdf,Table 1 and references,2026-12-31,opened
+power14,https://www.mdpi.com/2075-163X/4/2/399,Table 1 (first 100k characters),2026-12-31,opened
+baptpfs,https://minedocs.com/25/Baptiste-PFS-10182023.pdf,"Table 18-4, operating costs",2026-12-31,opened
+iaac,https://iaac-aeic.gc.ca/050/documents/p83857/167397E.pdf,"project description, glossary",2026-12-31,opened
+cnc_pilot,https://wp-canadanickel-2025.s3.ca-central-1.amazonaws.com/media/2026/02/CNC-Canada-Nickel-Completes-Carbon-Sequestration-Pilot_FINAL-3_02.19.2026.pdf,in-situ pilot release,2026-12-31,opened
+imwa13,https://www.imwa.info/docs/imwa_2013/IMWA2013_Harrison_464.pdf,"11 Mt/y, injection rationale",2026-12-31,opened
+frontier,https://frontierclimate.com/portfolio/arca,"tonnes, value",2026-12-31,opened
+esgtoday,https://www.esgtoday.com/google-anthropic-join-84-million-deal-to-remove-and-store-carbon-using-mining-waste/,AMI project,2026-12-31,opened
+sbiz,https://sustainablebiz.ca/arca-microsoft-inks-deal-to-remove-300000-tonnes-of-co2,"Microsoft deal, 25 t/ha claim",2026-12-31,opened
+cim24,https://magazine.cim.org/en/news/2024/tailings-trial-en/,"16 km2 facility, chamber reading",2026-12-31,opened
+arca_web,https://arcaclimate.com/what-we-do/,18-month demonstration,2026-12-31,opened
+diavik,https://www.sec.gov/Archives/edgar/data/863064/000086306426000019/ex18d26mr_diavikfinal.htm,final production,2026-12-31,opened
+jck,https://www.jckonline.com/editorial-article/de-beers-gahcho-kue-mine/,Gahcho Kue producing,2026-12-31,opened
+min853,https://pdfs.semanticscholar.org/2281/ec5e89b618930f59af6ab31484d47a5721e9.pdf,"tailings farming, pp.18-19",2026-12-31,opened
+cooling,https://papers.acg.uwa.edu.au/d/702_0.01_Cooling/0.01_Cooling.pdf,Alcoa mud farming p.6,2026-12-31,opened
+willan,https://papers.acg.uwa.edu.au/d/1504_14_Willan/14_Willan.pdf,600 mm layers; no cost found,2026-12-31,opened
+scola,https://papers.acg.uwa.edu.au/d/702_28_Scola/28_Scola.pdf,disposal cost table,2026-12-31,opened
+wsp,https://www.wsp.com/-/media/insights/latam/documents/paper-paste-2026_gerardo-gonzales_wsp.pdf,filtered tailings opex,2026-12-31,opened
+iseek,https://blog.iseekplant.com.au/machine-hire-rates,"swamp dozer rates, updated 2026-10-30",2026-12-31,opened
+fx,https://api.frankfurter.dev/v1/2025-01-01..2025-12-31?base=AUD&symbols=USD,"daily ECB reference rates, 2025 mean 0.6447",2026-12-31,opened
+guide,https://ancold.org.au/wp-content/uploads/2025/09/BHP-Rio-Tinto_Filtered-Stacked-tailings-A-Guide-for-Study-Managers-Digital-March2024.pdf,searched for farming cost; none,2026-12-31,opened
+arca_bw,https://www.businesswire.com/news/home/20251029160688/en,403,2026-12-31,could_not_open
+srk,https://www.srk.com/download/file/382,403,2026-12-31,could_not_open
+tacora,https://tacoraresources.com/wp-content/uploads/2025/02/Scully-Mine-Assessment-of-Alternatives-for-Tailings-Disposal-Report.pdf,403,2026-12-31,could_not_open
+dtic,https://apps.dtic.mil/sti/tr/pdf/ADA052687.pdf,403,2026-12-31,could_not_open
+em5027,https://www.publications.usace.army.mil/Portals/76/Publications/EngineerManuals/EM_1110-2-5027.pdf,403,2026-12-31,could_not_open
+venetia_pause,https://www.engineeringnews.co.za/article/de-beers-to-pause-venetia-production-amid-portfolio-organisational-changes-2026-07-13,403; search summary only,2026-12-31,could_not_open
+bhp_oct26,https://www.bhp.com/news/media-centre/releases/2026/10/bhp-kambalda-nickel-concentrator,403; search summary only,2026-12-31,could_not_open

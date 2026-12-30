@@ -1,0 +1,4 @@
+case,gain_tco2_ha,cost_usd_ha_yr,net_tco2_ha_yr,cost_usd_per_net_t,gain_needed_for_5usd,frozen_at
+documented_worst,0.05,339.5,0.031,10950,102.5,2026-12-31 04:27:15 KST
+central,0.30,66.75,0.252,265.2,16.61,2026-12-31 04:27:15 KST
+best_defensible,1.50,10.96,1.423,7.97,2.44,2026-12-31 04:27:15 KST

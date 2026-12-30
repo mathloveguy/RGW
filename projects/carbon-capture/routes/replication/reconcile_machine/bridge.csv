@@ -1,0 +1,29 @@
+case,line,study,replication,replication_minus_study,reconciled,difference,better_supported,source
+central,contactor capital,15.85,28.59,+12.74,28.59,"study: wind-driven cassettes, $2.31 per m2 of surface before escalation; replication: published fan contactor (vendor estimate)","replication for central (built type, SPX estimate); study's wind design only in best (nobody has built one)","keith2018 Table 3, p. 16"
+central,air-side power,0.64,2.30,+1.66,2.73,"study 19 kWh/t (pumps); replication 69 kWh/t (fans, no pumps)",neither: published 61 fan + 21 pump = 82 kWh/t; 19 in best with wind,keith2018 Table 1
+central,"kiln, pellet reactor, oxygen, filter",49.51,49.48,-0.03,49.51,both use the same published Nth-plant lines,agree,keith2018 Table 3
+central,"other equipment, buildings, transformer, steam turbine",1.25,21.42,+20.17,14.38,"study keeps the turbine but omits $99.5M of direct cost in three lines; replication includes them, drops turbine",replication; ruled value is what plant C's printed $694 per t/yr leaves,keith2018 Tables 2 and 3
+central,gas,17.50,20.42,+2.92,20.42,5.25 GJ/t both; $3.0 against $3.5 per GJ,replication for central (published price; the US laboratory study used $4.42 per MMBtu); study's $3.0 for best,keith2018 Table 2; netl_solvent Exh. 5-11
+central,other power,3.73,6.23,+2.50,3.75,"study 112 kWh/t; replication 187 central, 108 best","study: the replication took off 110 kWh for the compressor, the paper implies 132 x 1.30 = 172",keith2018 Tables 1 and 2
+central,"labour, upkeep, sorbent, water",31.17,43.73,+12.56,38.84,"study: 46% of the published $26, plus its own contactor upkeep, sorbent and water; replication: $30 central, $23 best",neither: $26 is the row for this plant and already holds water and make-up; $23 is for a plant given free oxygen,"keith2018 Table 2, p. 18"
+central,property tax and insurance,13.53,0.00,-13.53,24.66,study 2% (best 0.5%) a year on the loop only; replication none,"study on principle, but on the whole plant",netl_solvent Exh. 5-11 ($27 of $45 fixed); keith2018 names labour as dominant
+central,land,0.16,0.00,-0.16,0.16,,study,sibling note
+central,"interest during construction, capture plant",5.66,0.00,-5.66,7.83,study 8.45% of capital; replication none,"study: a real cost, not in the overnight figure",netl_solvent Exh. 5-10 (9.3% uplift)
+central,interest on compressor and owner's costs,3.05,0.00,-3.05,0.00,study left it inside a capture-only figure,replication: it belongs in the all-in figure,basis/lines.csv
+central,price year,0.00,-10.15,-10.15,0.00,"study 1.49 on capital, 1.31 on upkeep; replication 1.33 on both",study: an index read from its publisher; the replication's factor is assumed,basis/indices.csv
+central,net tonnes per gross tonne,0.00,0.00,+0.00,0.00,"study 0.9, replication 0.9",same,keith2018 p. 20 (0.9 at 8.81 GJ/t)
+central,TOTAL capture only,142.05,162.03,+19.98,190.87,,,
+best,contactor capital,13.04,26.53,+13.49,13.04,"study: wind-driven cassettes, $2.31 per m2 of surface before escalation; replication: published fan contactor (vendor estimate)","replication for central (built type, SPX estimate); study's wind design only in best (nobody has built one)","keith2018 Table 3, p. 16"
+best,air-side power,0.59,2.13,+1.54,0.59,"study 19 kWh/t (pumps); replication 69 kWh/t (fans, no pumps)",neither: published 61 fan + 21 pump = 82 kWh/t; 19 in best with wind,keith2018 Table 1
+best,"kiln, pellet reactor, oxygen, filter",45.93,45.90,-0.03,45.93,both use the same published Nth-plant lines,agree,keith2018 Table 3
+best,"other equipment, buildings, transformer, steam turbine",1.16,19.87,+18.72,13.35,"study keeps the turbine but omits $99.5M of direct cost in three lines; replication includes them, drops turbine",replication; ruled value is what plant C's printed $694 per t/yr leaves,keith2018 Tables 2 and 3
+best,gas,16.24,18.95,+2.71,16.24,5.25 GJ/t both; $3.0 against $3.5 per GJ,replication for central (published price; the US laboratory study used $4.42 per MMBtu); study's $3.0 for best,keith2018 Table 2; netl_solvent Exh. 5-11
+best,other power,3.46,3.34,-0.12,3.48,"study 112 kWh/t; replication 187 central, 108 best","study: the replication took off 110 kWh for the compressor, the paper implies 132 x 1.30 = 172",keith2018 Tables 1 and 2
+best,"labour, upkeep, sorbent, water",23.71,31.11,+7.40,34.10,"study: 46% of the published $26, plus its own contactor upkeep, sorbent and water; replication: $30 central, $23 best",neither: $26 is the row for this plant and already holds water and make-up; $23 is for a plant given free oxygen,"keith2018 Table 2, p. 18"
+best,property tax and insurance,3.14,0.00,-3.14,4.82,study 2% (best 0.5%) a year on the loop only; replication none,"study on principle, but on the whole plant",netl_solvent Exh. 5-11 ($27 of $45 fixed); keith2018 names labour as dominant
+best,land,0.15,0.00,-0.15,0.15,,study,sibling note
+best,"interest during construction, capture plant",5.10,0.00,-5.10,6.13,study 8.45% of capital; replication none,"study: a real cost, not in the overnight figure",netl_solvent Exh. 5-10 (9.3% uplift)
+best,interest on compressor and owner's costs,2.28,0.00,-2.28,0.00,study left it inside a capture-only figure,replication: it belongs in the all-in figure,basis/lines.csv
+best,price year,0.00,-16.39,-16.39,0.00,"study 1.49 on capital, 1.31 on upkeep; replication 1.25 on both",study: an index read from its publisher; the replication's factor is assumed,basis/indices.csv
+best,net tonnes per gross tonne,0.00,2.77,+2.77,4.40,"study 0.97, replication 0.95",replication: upstream gas losses alone give about 0.94,keith2018 p. 20 (0.9 at 8.81 GJ/t)
+best,TOTAL capture only,114.80,134.21,+19.41,142.21,,,

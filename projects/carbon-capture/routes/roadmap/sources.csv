@@ -1,0 +1,31 @@
+key,url,what_was_read,date_opened,status
+levers,../levers/README.md,"stacks, published values, conditions; waterfall.csv, targets.csv, ledger.csv read by the script (repository note)",2026-12-31,opened
+regeneration,../levers/regeneration/README.md,lined pad about $8/t; jar and column pass marks (repository note),2026-12-31,opened
+contactor,../levers/contactor/README.md,rigid packing against hung sheets (repository note),2026-12-31,opened
+sorbent,../levers/sorbent/README.md,amine use 3-7.5 kg/t; prices (repository note),2026-12-31,opened
+operations,../levers/operations/README.md,upkeep rates (repository note),2026-12-31,opened
+learning,../levers/learning/README.md,"start price, rates, cumulative tonnes (repository note)",2026-12-31,opened
+plant,../enrich/plant/README.md,"humidity-swing plant, kill marks, water price (repository note)",2026-12-31,opened
+cycle,../cycle/README.md,free-energy cycles (repository note),2026-12-31,opened
+frontier,../frontier/README.md,routes and scale; routes.csv (repository note),2026-12-31,opened
+tests,../tests/README.md,"current ranking M1, L1, E1, W1, H1; S1 retired; B1 run and set aside; tests.csv read by the script (repository note)",2026-12-31,opened
+inplace,../inplace/README.md,"thin lime, arid sites (repository note)",2026-12-31,opened
+challenge,../challenge/README.md,"slag to sea, seawater evidence cases; lines.csv read by the script (repository note)",2026-12-31,opened
+slag_seawater,../evidence/slag_seawater/README.md,read through challenge (repository note),2026-12-31,opened
+biochar,../biochar/README.md,"class B, outside targets (repository note)",2026-12-31,opened
+sweep,../sweep/README.md,thirteen further candidates (repository note),2026-12-31,opened
+effluents,../evidence/effluents/README.md,test E1: hold (repository note),2026-12-31,opened
+soda_lakes,../evidence/soda_lakes/README.md,test B1: set aside (repository note),2026-12-31,opened
+waters,../waters/README.md,"law section, effluent thresholds (repository note)",2026-12-31,opened
+mrv,../mrv/README.md,monitoring cost (repository note),2026-12-31,opened
+ancillary,../ancillary/README.md,"compression, storage, owner's costs (repository note)",2026-12-31,opened
+claims,../claims/README.md,"published prices, forecasts, deliveries (repository note)",2026-12-31,opened
+microbial,../microbial/README.md,read through frontier and tests only (repository note),2026-12-31,opened
+airlab,../../airlab/README.md,published version of 30 Dec 2026: plant results (repository note),2026-12-31,opened
+bench,../../airlab/bench/README.md,published version: graft E thresholds (repository note),2026-12-31,opened
+factory,../../airlab/factory/README.md,"published version: $12.44/kg, $9.97/t (repository note)",2026-12-31,opened
+referee,workspace/claude/dac5/referee.md,AI referee's report on the summary (repository note),2026-12-31,opened
+eisenberger2024,https://arxiv.org/pdf/2411.15369,"preprint: 200 Pa contactor + 200 Pa routing, 5 m/s, 80% fan: 300 kWh/t for fans; about 400 with vacuum",2026-12-31,opened
+netl_qgess,https://netl.doe.gov/projects/files/QGESSCostEstMethodforNETLAssessmentsofPowerPlantPerformance_022621.pdf,Exhibit 3-7: TASC/TOC real 1.093 for a 3-year build (includes financing and escalation during construction),2026-12-31,opened
+keith2018,https://davidkeith.earth/wp-content/uploads/2023/10/Keith-et-al.-2018-A-Process-for-Capturing-CO2-from-the-Atmosphere.pdf,capital recovery factor is applied to overnight capital cost: no interest during construction,2026-12-31,opened
+beuttler2019,https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2019.00010/full,"projection: 400 kWh electrical and 1,600 kWh thermal per t; no fan split",2026-12-31,opened

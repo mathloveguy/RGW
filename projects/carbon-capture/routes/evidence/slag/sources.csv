@@ -1,0 +1,24 @@
+key,url,what_was_read,date_opened,status
+mayes2018,https://eprints.whiterose.ac.uk/132184/1/Mayesetal%202018%20EST%20-%20Atmospheric%20CO2%20sequestration%20in%20iron%20and%20steel%20slag%20%281%29.pdf,author manuscript text (Table 1 and 2; carbon budget),2026-12-31,opened
+pullin2019,https://eprints.whiterose.ac.uk/id/eprint/148854/16/acs.est.9b01265.pdf,published article text (Table 3; emplacement conditions),2026-12-31,opened
+hobson2017,https://etheses.whiterose.ac.uk/id/eprint/20280/1/Hobson_AJ_SEE_PhD_2017.pdf,thesis: selected passages (Table 4.5; 5.3.3; 6.x),2026-12-31,opened
+roadcap2005,https://www.csu.edu/cerc/documents/GeochemistryofExtremelyAlkalinepH12GroundWaterinSlagFilledAquifers2005.pdf,article text (chemistry table; site 7 flowpath),2026-12-31,opened
+bac2016,https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2015.00056/pdf,article text (methods; Table 2; results),2026-12-31,opened
+khudhur2023,https://eprints.gla.ac.uk/305731/1/305731.pdf,article text (abstract; uptake discussion),2026-12-31,opened
+omale2019,https://doi.org/10.1016/j.heliyon.2019.e02602,PMC full text via PubMed tool (PMC6812231),2026-12-31,opened
+xian2023,https://doi.org/10.1016/j.jenvman.2022.116603,PubMed abstract only,2026-12-31,opened
+hobson2018wm,https://doi.org/10.1016/j.wasman.2018.09.046,PubMed abstract only,2026-12-31,opened
+gomes2019,https://doi.org/10.1016/j.jenvman.2019.04.127,PubMed abstract only,2026-12-31,opened
+gomes2017,https://doi.org/10.1016/j.jenvman.2016.10.063,PubMed abstract only,2026-12-31,opened
+purdue2025,https://docs.lib.purdue.edu/icdcs/2025/ddm/2,conference abstract only (via fetch summary),2026-12-31,opened
+isij1982,https://www.jstage.jst.go.jp/article/tetsutohagane1955/68/6/68_6_641/_article,abstract only (via fetch summary),2026-12-31,opened
+myers2022,https://www.jstage.jst.go.jp/article/isijinternational/62/12/62_ISIJINT-2022-091/_html/-char/en,article (model results only),2026-12-31,opened
+frontchem2020,https://www.frontiersin.org/journals/chemistry/articles/10.3389/fchem.2020.571504/full,review Table 1 (via fetch summary),2026-12-31,opened
+euroslag2024,https://www.asa-inc.org.au/blog/2025/12/euroslag-figures-for-2024-on-the-production-and-use-of-ferrous-slag,industry blog relaying EUROSLAG 2024 figures (secondary),2026-12-31,opened
+usgs2026,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-steel-slag.pdf,search snippet only (403),2026-12-31,could_not_open
+riley2020,https://ore.exeter.ac.uk/repository/handle/10871/122667,search snippet only (403),2026-12-31,could_not_open
+stolaroff2005,https://scholar.harvard.edu/files/davidkeith/files/68.stolaroff.2005.caoandmgowaststreams.e.pdf,nothing (403),2026-12-31,could_not_open
+mattech2026,https://www.mattech-journal.org/fr/articles/mattech/pdf/2026/04/mt20250072.pdf,search snippet only (403),2026-12-31,could_not_open
+ferrara2026,https://iris.polito.it/retrieve/0a6fed12-eda8-4969-bec6-1d5113d60062/Ferrara%20et%20al%202026%20bw.pdf,search snippet only (403),2026-12-31,could_not_open
+hal_bof_perm,https://hal.science/hal-00869832,search snippet only (bot check),2026-12-31,could_not_open
+pmc5891564,https://pmc.ncbi.nlm.nih.gov/articles/PMC5891564,nothing (bot check),2026-12-31,could_not_open

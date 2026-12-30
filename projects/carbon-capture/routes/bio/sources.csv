@@ -1,0 +1,42 @@
+key,url,what_was_read,date_opened,status
+busch2024,https://www.nature.com/articles/s41558-024-02068-1,"main text, methods, Fig. 4 image",2026-12-31,opened
+busch_data,https://zenodo.org/records/11372275,"11_MAC_curves_consolidated.xlsx: Description, Core results, Other results, alt1-alt15",2026-12-31,opened
+cpi,https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,annual averages 2006-2025,2026-12-31,opened
+humbo_dfid,https://assets.publishing.service.gov.uk/media/57a08a85e5274a27b2000639/AfricanAgCarbon-CaseStudy-Humbo.pdf,"project finances, Table 2",2026-12-31,opened
+humbo_ox,https://gpg.oxfordeconomics.com/projects/HumboAssistedNaturalRegenerationProject.html,"delivery of 165,000 t (citing a World Bank IEG case study, not itself read)",2026-12-31,opened
+humbo_blog,https://blogs.worldbank.org/en/climatechange/how-small-grant-helped-lead-way-greener-landscape-humbo-ethiopia,"73,339 credits issued; forecasts",2026-12-31,opened
+humbo_reg,https://cdm.unfccc.int/Projects/DB/JACO1245724331.7/view,"blocked for direct reading; 181,650 seen in a search extract only",2026-12-31,could_not_open
+biocf,https://documents1.worldbank.org/curated/en/327231468336659605/pdf/765660WP0Bioca00Box374386B00PUBLIC0.pdf,"paras 3.7, 6.21-6.27, Table 6.1, Figs 6.4 and 6.6",2026-12-31,opened
+macintosh2024,https://www.nature.com/articles/s43247-024-01313-x.pdf,results and methods,2026-12-31,opened
+atlantic2020,https://hal.inrae.fr/hal-02969261v1,abstract,2026-12-31,opened
+carbonplan2023,https://carbonplan.org/blog/buffer-update-three,full post,2026-12-31,opened
+carbonplan2025,https://carbonplan.org/blog/lionshead-fifth-anniversary,full post,2026-12-31,opened
+pearson_t3,https://link.springer.com/article/10.1007/s11027-013-9469-8/tables/3,Table 3,2026-12-31,opened
+busch2019,https://www.nature.com/articles/s41558-019-0485-x,abstract only (paywalled),2026-12-31,opened
+griscom2017,https://pmc.ncbi.nlm.nih.gov/articles/PMC5676916/,full text,2026-12-31,opened
+griscom_si,https://bpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/2/7553/files/2017/11/Griscom2017_Natural-climate-solutions_and_supplement-1be1idj.pdf,"Table S4, pp 22-27; methods",2026-12-31,opened
+austin2020,https://pmc.ncbi.nlm.nih.gov/articles/PMC7708837/,full text,2026-12-31,opened
+austin_data,https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-020-19578-z/MediaObjects/41467_2020_19578_MOESM4_ESM.xlsx,"sheet 1, Total rows",2026-12-31,opened
+roe2021,https://pmc.ncbi.nlm.nih.gov/articles/PMC9293189/,"full text, only <=$100 potentials",2026-12-31,opened
+zeng2022,https://repository.library.noaa.gov/view/noaa/58644/noaa_58644_DS1.pdf,"abstract, Tables 3-4",2026-12-31,opened
+zeng2008,https://pmc.ncbi.nlm.nih.gov/articles/PMC2266747/,full text,2026-12-31,opened
+markels2001,https://webarchive.library.unt.edu/web/20130302180654id_/http://netl.doe.gov/publications/proceedings/01/carbon_seq/p25.pdf,full poster,2026-12-31,opened
+boyd2008,https://www.vliz.be/imisdocs/publications/ocrd/141438.pdf,"p. 217, Fig. 2",2026-12-31,opened
+harrison2013,https://www.inderscienceonline.com/doi/abs/10.1504/IJGW.2013.055360,HTTP 403; figure from search snippet only,2026-12-31,could_not_open
+nasem2022,https://www.nationalacademies.org/read/26278/chapter/11,bot check page,2026-12-31,could_not_open
+emerson2024,https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2023EF003732,HTTP 403; abstract figures seen in a search extract; range confirmed in ward2025,2026-12-31,could_not_open
+emerson_pr,https://www.eurekalert.org/news-releases/1039584,official news release (403 on the second check),2026-12-31,opened
+ward2025,https://public-pages-files-2025.frontiersin.org/journals/climate/articles/10.3389/fclim.2025.1509367/xml,first 100k characters,2026-12-31,opened
+deangelo2022,https://pmc.ncbi.nlm.nih.gov/articles/PMC9873559/,full text,2026-12-31,opened
+coleman2022,https://par.nsf.gov/servlets/purl/10438576,"abstract, cost tables",2026-12-31,opened
+cdrfyi,https://cdr.fyi/blog/cdr-pricing-survey-jan-2025,survey figures,2026-12-31,opened
+frontier,https://frontierclimate.com/writing/first-offtake,offtake announcement,2026-12-31,opened
+charm,https://charmindustrial.com/blog/learnings-from-the-field,MRV costs,2026-12-31,opened
+pearson2014,https://link.springer.com/article/10.1007/s11027-013-9469-8,abstract and introduction,2026-12-31,opened
+badgley2022,https://www.frontiersin.org/journals/forests-and-global-change/articles/10.3389/ffgc.2022.930426/pdf,"methods, Fig. 1",2026-12-31,opened
+murray2004,https://econpapers.repec.org/RePEc:uwp:landec:v:80:y:2004:i:1:p:109-124,abstract page; numeric range not verified,2026-12-31,opened
+kim2008,https://agecoresearch.tamu.edu/mccarl/wp-content/uploads/sites/4/2023/12/1136.pdf,"author preprint, sec. 4",2026-12-31,opened
+groom2023,https://www.exeter.ac.uk/v8media/research/leep/documents/events/leepat10/LEEP10-social-value-offsets-poster.pdf,authors' poster (Nature paper not read),2026-12-31,opened
+mrv_soil,https://research.dial.uclouvain.be/bitstreams/17fb593b-88c4-4bff-a9e7-807c2e9f8976/download,cost results,2026-12-31,opened
+smith2016,https://core.ac.uk/download/78911648.pdf,HTTP 403,2026-12-31,could_not_open
+ipcc_ar6_ch12,https://www.ipcc.ch/report/ar6/wg3/chapter/chapter-12/,HTTP 403,2026-12-31,could_not_open

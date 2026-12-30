@@ -1,0 +1,21 @@
+deposit_class,scenario,usd_per_net_t,area_ha,demonstrated_below_5,hypothetical_Mt_y_below_5,demonstrated_below_10,hypothetical_Mt_y_below_10,demonstrated_below_20,hypothetical_Mt_y_below_20,demonstrated_below_50,hypothetical_Mt_y_below_50,project_years,tonnage_evidence
+carbide_lime_yard,central,76.8,2000,0,0,0,0,0,0,0,0,5,"extrapolated: 20 y of output (32 Mt/y dry) at 10 m, 25% unused (one city's official 2021 share) or 60% (uncited review)"
+carbide_lime_yard,best (favorable stack),15.2,5000,0,0,0,0,0,0.132,0,0.132,2,"extrapolated: 20 y of output (32 Mt/y dry) at 10 m, 25% unused (one city's official 2021 share) or 60% (uncited review)"
+steel_slag,central,273.4,2800,0,0,0,0,0,0,0,0,15,"assumed: 10-30% dumped, 20 y at 10 m"
+steel_slag,best (favorable stack),39.6,8500,0,0,0,0,0,0,0,0.137,10,"assumed: 10-30% dumped, 20 y at 10 m"
+lime_kiln_dust,central,243.1,200,0,0,0,0,0,0,0,0,3,"extrapolated from US 1.8-3.6 Mt/y, 20 y at 10 m, a third still bare"
+lime_kiln_dust,best (favorable stack),44.8,600,0,0,0,0,0,0,0,0.017,2,"extrapolated from US 1.8-3.6 Mt/y, 20 y at 10 m, a third still bare"
+cement_kiln_dust,central,442.6,300,0,0,0,0,0,0,0,0,3,"extrapolated from 90 Mt US kiln-dust stock (1997) at 10 m, a third still bare"
+cement_kiln_dust,best (favorable stack),78.7,1000,0,0,0,0,0,0,0,0,2,"extrapolated from 90 Mt US kiln-dust stock (1997) at 10 m, a third still bare"
+oil_shale_and_calcic_ash,central,134.7,2000,0,0,0,0,0,0,0,0,7,"documented: over 20 km2 of Estonian plateaus, named sites"
+oil_shale_and_calcic_ash,best (favorable stack),17.8,2000,0,0,0,0,0,0.037,0,0.037,5,"documented: over 20 km2 of Estonian plateaus, named sites"
+brucite_tailings,central,321.7,1660,0,0,0,0,0,0,0,0,7,"named site (Mount Keith), idle; area from sibling notes"
+brucite_tailings,best (favorable stack),50.6,1660,0,0,0,0,0,0,0,0,3,"named site (Mount Keith), idle; area from sibling notes"
+kimberlite_chrysotile,central,1919.3,1800,0,0,0,0,0,0,0,0,3,extrapolated: 800 Mt Quebec chrysotile at 30 m
+kimberlite_chrysotile,best (favorable stack),378.6,1800,0,0,0,0,0,0,0,0,2,extrapolated: 800 Mt Quebec chrysotile at 30 m
+concrete_fines,central,829.1,500,0,0,0,0,0,0,0,0,2,assumed; no survey found
+concrete_fines,best (favorable stack),140.0,500,0,0,0,0,0,0,0,0,2,assumed; no survey found
+carbide_lime_fresh_thin_lifts,central,51.6,5000,0,0,0,0,0,0,0,0,while unused lime arises,assumed area; flow extrapolated
+carbide_lime_fresh_thin_lifts,best (favorable stack),5.1,25000,0,0,0,1.77,0,1.77,0,1.77,while unused lime arises,assumed area; flow extrapolated
+TOTAL (carbide counted once),central,,,0,0,0,0,0,0,0,0,,sum of the above
+TOTAL (carbide counted once),best,,,0,0,0,1.77,0,1.807,0,1.961,,sum of the above

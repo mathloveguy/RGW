@@ -1,0 +1,13 @@
+case,basis,t_per_t_biochar,usd_per_t
+central,"strict: kiln methane charged in full, residue would decay (headline)",1.17,100.3
+central,"residue would be burned: methane not above baseline, char left by fire deducted",1.59,73.8
+central,"registry: 75 % of carbon, methane and soot not deducted",1.77,66.4
+central,"strict, less soot at 11 g/kg particulates",0.82,142.7
+central,"strict, less soot at 27 g/kg particulates",0.32,371.0
+central,"strict, less soot at 62 g/kg particulates",-0.79,no removal
+best-defensible,"strict: kiln methane charged in full, residue would decay (headline)",2.13,23.2
+best-defensible,"residue would be burned: methane not above baseline, char left by fire deducted",2.07,23.9
+best-defensible,"registry: 75 % of carbon, methane and soot not deducted",2.07,23.9
+best-defensible,"strict, less soot at 11 g/kg particulates",1.77,27.9
+best-defensible,"strict, less soot at 27 g/kg particulates",1.25,39.6
+best-defensible,"strict, less soot at 62 g/kg particulates",0.11,454.3

@@ -1,0 +1,21 @@
+key,url,what_was_read,date_opened,status
+swd2026,https://climate.ec.europa.eu/document/download/99598752-a214-4e89-bddd-6aeb10a96d0d_en?filename=swd_2026_616_part_5_en.pdf,SWD(2026) 616 part 5: pp.46-47; appendix section 8.4 pp.168-176,2026-12-31,opened
+uk_cost,https://assets.publishing.service.gov.uk/media/5ccb1d40e5274a34eb6b991f/Cost_of_Compliance_Report.pdf,"key findings; Tables 2, 5, 6; Figure 6",2026-12-31,opened
+fr2010,https://www.govinfo.gov/content/pkg/FR-2010-12-01/pdf/2010-29934.pdf,p.75073 Tables 4 and 5,2026-12-31,opened
+rr_rtc,https://www.epa.gov/sites/default/files/2015-07/documents/subpart-rr-uu_rtc.pdf,response 10.1-d,2026-12-31,opened
+carb2007,https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2007/ghg2007/isor.pdf,"economic impacts, p.64",2026-12-31,opened
+carb2018,https://ww2.arb.ca.gov/sites/default/files/barcu/regact/2018/ghg2018/isor.pdf,economic impacts section,2026-12-31,opened
+ieaghg,https://publications.ieaghg.org/technicalreports/2020-01%20Monitoring%20and%20Modelling%20of%20CO2%20Storage.pdf,key messages; project sheets pp.43-45,2026-12-31,opened
+verra,https://verra.org/wp-content/uploads/2026/09/Verra-Program-Fee-Schedule-v1.2.pdf,sections 2.1-2.3,2026-12-31,opened
+gs,https://globalgoals.goldstandard.org/fees/,Fee Schedule v3.1,2026-12-31,opened
+acr,https://acrcarbon.org/wp-content/uploads/2026/04/ACR-Fee-Schedule-April-2026.pdf,effective 1 June 2026,2026-12-31,opened
+car,https://climateactionreserve.org/how/program/program-fees/,HTTP 403; figures from search summary only,2026-12-31,could_not_open
+puro,https://puro.earth/fees,"tier table, via WebFetch",2026-12-31,opened
+isometric,https://isometric.com/pricing,fee bands in page script; statement that the fee covers VVB costs,2026-12-31,opened
+canada,https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/government-of-canada-establishes-national-standing-offers-for-canadian-carbon-dioxide-removal-credits.html,news release,2026-12-31,opened
+ms_ab1305,https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-FY25-California-AB-1305-Regulation.pdf,project table: registries of delivered credits,2026-12-31,opened
+doe_prize,https://www.energy.gov/node/4833574,redirect not followed; search summary only,2026-12-31,could_not_open
+euets2016,https://climate.ec.europa.eu/system/files/2016-11/review_of_eu_ets_en.pdf,HTTP 429,2026-12-31,could_not_open
+epa_appg,https://downloads.regulations.gov/EPA-HQ-OAR-2012-0333-0042/content.pdf,HTTP 403,2026-12-31,could_not_open
+meta_snip,https://www.climatechangeauthority.gov.au/sites/default/files/Meta%20Economics%20Consulting%20Group.pdf,HTTP 403; search summary only,2026-12-31,could_not_open
+cdm_snip,https://core.ac.uk/download/14039727.pdf,"not opened; search summary only, attribution uncertain",2026-12-31,could_not_open

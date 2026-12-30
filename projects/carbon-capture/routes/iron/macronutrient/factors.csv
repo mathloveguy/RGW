@@ -1,0 +1,16 @@
+variant,factor,best,defensible,central,worst,sources,tag
+phosphate,"C:P of exported matter, mol/mol",195,177,137,106,"martiny2013 gyres 195, warm upwelling 137; quay2021 subtropical export 177; Redfield 106",S
+phosphate,Air CO2 uptake per unit of carbon the added P could fix once,0.78,0.615,0.51,0.435,"matear2004: run G maximum; run D, C (to 2200), C (to 2080) cumulative over 96 Gt C",S/D
+phosphate,Share of added P for which nitrogen fixers supply the nitrogen,1.0,1.0,0.5,0.33,nutgenie preprint: total uptake +41% for +125% P and Fe = 0.33; central and best assumed,D/A
+phosphate,"N2O, share of CO2 uptake",0.02,0.05,0.14,0.2,"best and defensible from ../iron.py (share of exported carbon, favorable); matear2004: 0.08-0.12 of about 0.6 Gt C/yr",S/D
+phosphate,"P price, $/t P",1565.605,2254.431,2877.157,2877.157,worldbank; triple superphosphate,S/D
+phosphate,"Ocean freight, $/t TSP",20,35,50,100,assumed; Argus 2021 excerpt $49-61 [U],A
+phosphate,"P dose, kg/km2",1239,206.528,206.528,103.264,vahine 0.8 umol/L over 50 m; feep2007 20 t salt on 25 km2; half of that,D/A
+phosphate,"Ship and spreading, $/km2",54.6,103.6,103.6,203.0,../iron.py (Bach 2023 x 1.40),S/A
+phosphate,"Iron co-addition, $/t CO2 taken up",0.0,0.395,0.677,3.384,"../iron.py C:Fe 5,620; worst x5 because modeled export is 5 x uptake (245/49)",D/A
+phosphate,"MRV, $/km2",2.12,16.5,16.5,113.4,../iron.py,D/A
+phosphate,"Registry fee, $/t",0.23,3.0,3.0,8.0,../../mrv,S
+phosphate,Overhead on ship and MRV,0.1,0.25,0.25,0.4,"assumed; not applied to phosphate, which favors the route",A
+nitrogen,Net t CO2 per t N,16.423,,5.067,0.651,"harrison2017 (0.75 all-in, manufacture 10-23%); matear2004; ../iron.py robbing 7%, 25%",S/D
+nitrogen,"N price, $/t N (urea)",521.061,,918.804,918.804,worldbank,S/D
+upwelling,"Removal, t CO2/km2/yr at one pipe per km2",0.66,,,below 0,koweek2022,S

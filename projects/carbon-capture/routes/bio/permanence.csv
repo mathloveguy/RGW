@@ -1,0 +1,40 @@
+method,case,cost_multiplier,cost_of_a_5_dollar_temporary_tonne,max_temporary_cost_for_5_equivalent
+renewal,T=30y r=2.5% flat price,1.911,9.56,2.616
+renewal,T=30y r=2.5% price rises at discount rate,34.0,170.0,0.147
+renewal,T=30y r=5.0% flat price,1.301,6.51,3.843
+renewal,T=30y r=5.0% price rises at discount rate,34.0,170.0,0.147
+renewal,T=30y r=7.5% flat price,1.129,5.64,4.429
+renewal,T=30y r=7.5% price rises at discount rate,34.0,170.0,0.147
+renewal,T=40y r=2.5% flat price,1.593,7.97,3.138
+renewal,T=40y r=2.5% price rises at discount rate,25.0,125.0,0.2
+renewal,T=40y r=5.0% flat price,1.166,5.83,4.29
+renewal,T=40y r=5.0% price rises at discount rate,25.0,125.0,0.2
+renewal,T=40y r=7.5% flat price,1.059,5.29,4.723
+renewal,T=40y r=7.5% price rises at discount rate,25.0,125.0,0.2
+renewal,T=100y r=2.5% flat price,1.092,5.46,4.577
+renewal,T=100y r=2.5% price rises at discount rate,10.0,50.0,0.5
+renewal,T=100y r=5.0% flat price,1.008,5.04,4.962
+renewal,T=100y r=5.0% price rises at discount rate,10.0,50.0,0.5
+renewal,T=100y r=7.5% flat price,1.001,5.0,4.996
+renewal,T=100y r=7.5% price rises at discount rate,10.0,50.0,0.5
+permanence discount,"maintenance payments, flat price",1.57,7.85,3.185
+permanence discount,"buy-back at year 25-26, flat price",1.965,9.82,2.545
+permanence discount,"buy-back, rising price (discount 100%)",inf,inf,0
+permanence discount,"forest kept, upkeep only",1.002,5.01,4.99
+permanence discount,"forest cut in year 85, no replanting",1.109,5.54,4.51
+permanence discount,"forest cut in year 50, no replanting",1.443,7.22,3.465
+permanence discount,"forest cut in year 20, no replanting",3.509,17.54,1.425
+replace by $100 permanent removal in year 30,r=2.5%,10.53,52.67,
+replace by $100 permanent removal in year 30,r=5.0%,5.63,28.14,
+replace by $100 permanent removal in year 30,r=7.5%,3.28,16.42,
+damage-value equivalence,T=25y annual risk=0%,4.17,20.83,1.2
+damage-value equivalence,T=50y annual risk=0%,2.27,11.36,2.2
+damage-value equivalence,T=100y annual risk=0%,1.43,7.14,3.5
+damage-value equivalence,T=25y annual risk=1%,4.76,23.81,1.05
+damage-value equivalence,T=50y annual risk=1%,2.94,14.71,1.7
+damage-value equivalence,T=100y annual risk=1%,2.13,10.64,2.35
+linear tonne-year /1000,T=30y,33.33,166.67,0.15
+linear tonne-year /1000,T=40y,25.0,125.0,0.2
+linear tonne-year /1000,T=100y,10.0,50.0,0.5
+buffer pool (100-year only),buffer=8.7%,1.095,5.48,4.565
+buffer pool (100-year only),buffer=19.2%,1.238,6.19,4.04

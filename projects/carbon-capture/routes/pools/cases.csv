@@ -1,0 +1,39 @@
+case,area_ha,gross_t_co2_ha_y,net_factor,net_mt_per_y,fill_life_y,net_evaporation_m3_per_gross_t,pond: earthworks and any liner $/net t,slurry distribution pipes $/net t,upkeep of pond and pipes $/net t,land $/net t,pumping power $/net t,crust breaking and raking $/net t,make-up water $/net t,"closure and cover, sinking fund $/net t","staff, site monitoring, sampling $/net t",overhead and insurance $/net t,registry fee $/net t,total_usd_per_net_t
+"documented-worst, arid",5000,6.0,0.712,0.021,25.0,3261,7369.80,161.40,2008.32,11.70,0.26,185.26,1373.03,172.05,133.33,1712.27,4.52,13131.96
+"documented liner price at central uptake, arid",5000,52.8,0.836,0.221,25.0,371,713.83,15.63,194.52,1.13,0.22,17.94,132.99,16.66,12.91,165.88,2.71,1274.43
+"central, humid",5000,52.8,0.836,0.221,25.0,0,134.37,15.63,40.00,9.06,0.22,25.29,0.00,16.66,12.91,38.12,2.71,294.98
+"central, arid",5000,52.8,0.836,0.221,25.0,371,134.37,15.63,40.00,1.13,0.22,25.29,132.99,16.66,12.91,56.88,2.71,438.79
+"central, arid, full liner",5000,52.8,0.836,0.221,25.0,371,478.68,15.63,131.82,1.13,0.22,25.29,132.99,16.66,12.91,122.30,2.71,940.35
+"favorable, humid, unlined",5000,117.3,0.921,0.541,25.0,0,3.47,2.08,0.74,0.37,0.05,1.41,0.00,0.68,2.03,1.08,1.51,13.43
+"favorable, arid, unlined",5000,117.3,0.921,0.541,25.0,167,3.47,2.08,0.74,0.37,0.05,1.41,8.04,0.68,2.03,1.89,1.51,22.28
+"favorable, humid, minimal liner",5000,117.3,0.921,0.541,25.0,0,54.86,2.08,7.59,0.37,0.05,1.41,0.00,0.68,2.03,6.91,1.51,77.49
+"favorable, humid, liner to the Chinese Class II rule at $5/m2",5000,117.3,0.921,0.541,25.0,0,34.69,2.08,4.90,0.37,0.05,1.41,0.00,0.68,2.03,4.62,1.51,52.35
+"favorable, humid, 25,000 ha",25000,117.3,0.921,2.703,25.0,0,3.47,2.08,0.74,0.37,0.05,1.41,0.00,0.68,1.07,0.99,1.02,11.87
+"favorable, humid, 1,000 ha (about 0.1 Mt/y)",1000,117.3,0.921,0.108,25.0,0,3.47,2.08,0.74,0.37,0.05,1.41,0.00,0.68,6.84,1.56,4.30,21.50
+"favorable, humid, no crust breaking",5000,117.3,0.921,0.541,25.0,0,3.47,2.08,0.74,0.37,0.05,0.00,0.00,0.68,2.03,0.94,1.51,11.88
+"favorable, humid, pond and pipes free",5000,117.3,0.921,0.541,25.0,0,0.00,0.00,0.00,0.37,0.05,1.41,0.00,0.68,2.03,0.45,1.51,6.51
+"favorable, humid, half the uptake",5000,58.7,0.921,0.270,25.0,0,6.94,4.16,1.48,0.74,0.05,2.81,0.00,1.36,4.07,2.16,2.37,26.15
+"PAPER CASE: favorable, 25,000 ha, pond and pipes free",25000,117.3,0.921,2.703,25.0,0,0.00,0.00,0.00,0.37,0.05,1.41,0.00,0.68,1.07,0.36,1.02,4.96
+"central, humid, unlined at $1/m2",5000,52.8,0.836,0.221,25.0,0,16.99,15.63,8.70,9.06,0.22,25.29,0.00,16.66,12.91,15.82,2.71,124.00
+"favorable, humid, unlined, avoided deep pond credited",5000,117.3,0.921,0.541,25.0,0,1.76,2.08,0.51,0.37,0.05,1.41,0.00,0.34,2.03,0.86,1.51,10.93
+"favorable, humid, $5/m2 liner, avoided deep pond credited",5000,117.3,0.921,0.541,25.0,0,17.56,2.08,2.62,0.37,0.05,1.41,0.00,0.34,2.03,2.65,1.51,30.63
+"check: documented, humid, lined",5000,6.0,0.712,0.021,25.0,0,7369.80,161.40,2008.32,11.70,0.26,185.26,0.00,172.05,133.33,1506.32,4.52,11552.97
+"check: documented, humid, unlined at published earthworks",5000,6.0,0.712,0.021,25.0,0,523.21,161.40,182.56,11.70,0.26,185.26,0.00,172.05,133.33,205.47,4.52,1579.77
+"check: documented, arid, unlined at published earthworks",5000,6.0,0.712,0.021,25.0,3261,523.21,161.40,182.56,11.70,0.26,185.26,1373.03,172.05,133.33,411.42,4.52,3158.76
+"check: central, arid, unlined at $1/m2",5000,52.8,0.836,0.221,25.0,371,16.99,15.63,8.70,1.13,0.22,25.29,132.99,16.66,12.91,34.58,2.71,267.82
+"check: favorable, humid, unlined, published earthworks",5000,117.3,0.921,0.541,25.0,0,20.69,2.08,3.04,0.37,0.05,1.41,0.00,0.68,2.03,3.03,1.51,34.90
+"check: favorable, arid, unlined, published earthworks",5000,117.3,0.921,0.541,25.0,167,20.69,2.08,3.04,0.37,0.05,1.41,8.04,0.68,2.03,3.84,1.51,43.75
+"check: favorable, arid, cheapest lined pond",5000,117.3,0.921,0.541,25.0,167,54.86,2.08,7.59,0.37,0.05,1.41,8.04,0.68,2.03,7.71,1.51,86.34
+"check: favorable, humid, published geomembrane pond",5000,117.3,0.921,0.541,25.0,0,103.27,2.08,14.05,0.37,0.05,1.41,0.00,0.68,2.03,12.39,1.51,137.85
+"check: favorable, humid, unlined, at the 0.22 Mt ceiling",2034.9177706068615,117.3,0.921,0.220,25.0,0,3.47,2.08,0.74,0.37,0.05,1.41,0.00,0.68,3.79,1.26,2.71,16.56
+"check: favorable, humid, unlined, uptake 174 (pond mean at pH 12.5)",5000,174.0,0.921,0.802,20.0,0,2.34,1.40,0.50,0.25,0.05,0.95,0.00,0.72,1.37,0.76,1.17,9.52
+"check: favorable, humid, unlined, uptake 281 (highest single pond point)",5000,281.0,0.921,1.295,12.4,0,1.45,0.87,0.31,0.15,0.05,0.59,0.00,1.00,0.85,0.53,1.02,6.81
+"bridge: earlier paper case, no published fee",,,,,,,,,,,,,,,,,,2.67
+bridge: published registry fee (0.67 Mt/y),,,,,,,,,,,,,,,,,,4.07
+"bridge: uptake with air-side resistance at 15 C, baseline 5%",,,,,,,,,,,,,,,,,,4.50
+"bridge: dikes and grading at $0.5 instead of $0.25/m2, upkeep",,,,,,,,,,,,,,,,,,6.92
+bridge: pipes to spread the slurry over the pools,,,,,,,,,,,,,,,,,,9.51
+bridge: crust breaking four times a year instead of a $0.3 lump,,,,,,,,,,,,,,,,,,10.66
+bridge: land,,,,,,,,,,,,,,,,,,11.06
+bridge: closure cover,,,,,,,,,,,,,,,,,,11.81
+"bridge: staff, monitoring and sampling at the reconciled lime rate",,,,,,,,,,,,,,,,,,13.43

@@ -1,0 +1,42 @@
+key,case,value,unit,frozen_at
+a_cost,worst,18440.4,USD/net t,2026-12-31T05:03:53+0900
+a_net_gain,worst,758,t/yr,2026-12-31T05:03:53+0900
+a_per_t_tailings,worst,1.396,USD/t tailings,2026-12-31T05:03:53+0900
+a_cost,central,865.1,USD/net t,2026-12-31T05:03:53+0900
+a_net_gain,central,8885,t/yr,2026-12-31T05:03:53+0900
+a_per_t_tailings,central,0.762,USD/t tailings,2026-12-31T05:03:53+0900
+a_cost,best,38.2,USD/net t,2026-12-31T05:03:53+0900
+a_net_gain,best,32524,t/yr,2026-12-31T05:03:53+0900
+a_per_t_tailings,best,0.114,USD/t tailings,2026-12-31T05:03:53+0900
+a_cost_40Mt,best,24.7,USD/net t,2026-12-31T05:03:53+0900
+a_cost_no_mrv_no_fee,best,26.0,USD/net t,2026-12-31T05:03:53+0900
+b_cost,worst,35525.3,USD/net t,2026-12-31T05:03:53+0900
+b_net_gain,worst,570,t/yr,2026-12-31T05:03:53+0900
+b_per_t_tailings,worst,2.026,USD/t tailings,2026-12-31T05:03:53+0900
+b_cost,central,412.3,USD/net t,2026-12-31T05:03:53+0900
+b_net_gain,central,11493,t/yr,2026-12-31T05:03:53+0900
+b_per_t_tailings,central,0.465,USD/t tailings,2026-12-31T05:03:53+0900
+b_cost,best,22.9,USD/net t,2026-12-31T05:03:53+0900
+b_net_gain,best,47354,t/yr,2026-12-31T05:03:53+0900
+b_per_t_tailings,best,0.094,USD/t tailings,2026-12-31T05:03:53+0900
+b_cost_40Mt,best,17.5,USD/net t,2026-12-31T05:03:53+0900
+b_cost_no_mrv_no_fee,best,13.5,USD/net t,2026-12-31T05:03:53+0900
+c_cost,worst,,USD/net t,2026-12-31T05:03:53+0900
+c_net_gain,worst,0,t/yr,2026-12-31T05:03:53+0900
+c_per_t_tailings,worst,4.165,USD/t tailings,2026-12-31T05:03:53+0900
+c_cost,central,671.0,USD/net t,2026-12-31T05:03:53+0900
+c_net_gain,central,6939,t/yr,2026-12-31T05:03:53+0900
+c_per_t_tailings,central,0.460,USD/t tailings,2026-12-31T05:03:53+0900
+c_cost,best,19.8,USD/net t,2026-12-31T05:03:53+0900
+c_net_gain,best,32568,t/yr,2026-12-31T05:03:53+0900
+c_per_t_tailings,best,0.055,USD/t tailings,2026-12-31T05:03:53+0900
+c_cost_40Mt,best,12.0,USD/net t,2026-12-31T05:03:53+0900
+c_cost_no_mrv_no_fee,best,7.6,USD/net t,2026-12-31T05:03:53+0900
+b_cost_company_rate,best,9.8,USD/net t,2026-12-31T05:03:53+0900
+b_cost_company_rate_central_cost,central,60.4,USD/net t,2026-12-31T05:03:53+0900
+family_brucite_ceiling,worst,0.38,Mt CO2/yr,2026-12-31T05:03:53+0900
+family_gain,worst,0.08,Mt CO2/yr,2026-12-31T05:03:53+0900
+family_brucite_ceiling,central,1.77,Mt CO2/yr,2026-12-31T05:03:53+0900
+family_gain,central,0.89,Mt CO2/yr,2026-12-31T05:03:53+0900
+family_brucite_ceiling,best,3.54,Mt CO2/yr,2026-12-31T05:03:53+0900
+family_gain,best,2.48,Mt CO2/yr,2026-12-31T05:03:53+0900

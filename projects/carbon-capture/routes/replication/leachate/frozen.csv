@@ -1,0 +1,27 @@
+key,value,unit,frozen_at
+net_worst,none,USD/net t,Thu Dec 31 04:43:21 KST 2026
+gross_worst,3.217e+04,USD/gross t,Thu Dec 31 04:43:21 KST 2026
+nf_worst,-7.174,net t per gross t,Thu Dec 31 04:43:21 KST 2026
+water_worst,3.787e+04,m3/t,Thu Dec 31 04:43:21 KST 2026
+area_worst,1779,m2,Thu Dec 31 04:43:21 KST 2026
+kwh_worst,1.032e+04,kWh/t,Thu Dec 31 04:43:21 KST 2026
+net_central,6678,USD/net t,Thu Dec 31 04:43:21 KST 2026
+gross_central,1376,USD/gross t,Thu Dec 31 04:43:21 KST 2026
+nf_central,0.206,net t per gross t,Thu Dec 31 04:43:21 KST 2026
+water_central,9468,m3/t,Thu Dec 31 04:43:21 KST 2026
+area_central,237,m2,Thu Dec 31 04:43:21 KST 2026
+kwh_central,860,kWh/t,Thu Dec 31 04:43:21 KST 2026
+net_best,65.24,USD/net t,Thu Dec 31 04:43:21 KST 2026
+gross_best,57.32,USD/gross t,Thu Dec 31 04:43:21 KST 2026
+nf_best,0.8786,net t per gross t,Thu Dec 31 04:43:21 KST 2026
+water_best,1485,m3/t,Thu Dec 31 04:43:21 KST 2026
+area_best,44.57,m2,Thu Dec 31 04:43:21 KST 2026
+kwh_best,28.91,kWh/t,Thu Dec 31 04:43:21 KST 2026
+floor_infinite_alk,38.55,USD/net t,Thu Dec 31 04:43:21 KST 2026
+ca_for_5_as_is_1Mt,none,mmol/L,Thu Dec 31 04:43:21 KST 2026
+ca_for_5_free_contactor_1Mt,125.4,mmol/L,Thu Dec 31 04:43:21 KST 2026
+ca_central,3,mmol/L,Thu Dec 31 04:43:21 KST 2026
+ca_best,18,mmol/L,Thu Dec 31 04:43:21 KST 2026
+flux_central,13.6,g CO2/m2/d,Thu Dec 31 04:43:21 KST 2026
+deciding_input,dissolved calcium per m3 of water passed (sets pumping),,Thu Dec 31 04:43:21 KST 2026
+any_case_at_or_below_5,no,,Thu Dec 31 04:43:21 KST 2026

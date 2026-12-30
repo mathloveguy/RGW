@@ -1,0 +1,114 @@
+quantity,value,unit,tag,note
+brucite Mg(OH)2 -> MgCO3 (1 C per Mg),0.7546,t/t,D,stoichiometry
+"forsterite, carbonate",0.6256,t/t,D,stoichiometry
+"forsterite, bicarbonate x1.5",0.9384,t/t,D,stoichiometry
+"wollastonite, carbonate",0.3789,t/t,D,stoichiometry
+"slag, carbonate (Consett)",0.296-0.337,t/t,S,pullin19
+"slag, bicarbonate x1.7 (Consett)",0.513-0.584,t/t,S,pullin19
+"red mud, theoretical / realistic mineralised",0.128 / 0.012,t/t,S,renforth19 / icsoba25
+labile (brucite only) Mount Keith 2.5 wt% (U),18.87,kg/t,D,"brucite grade: King City S llnl24, others U"
+labile (brucite only) King City 7.5 wt%,56.6,kg/t,D,"brucite grade: King City S llnl24, others U"
+"labile (brucite only) Baptiste 0.6 wt%, low end of 0.6-12.6 (U)",4.528,kg/t,D,"brucite grade: King City S llnl24, others U"
+"dunite (olivine) 20 um, 1/10/100 y",5.6/47/1e+02,% reacted,D,
+"dunite (olivine) 100 um, 1/10/100 y",1.1/11/76,% reacted,D,
+"dunite (olivine) 1000 um, 1/10/100 y",0.11/1.1/11,% reacted,D,
+"basalt 20 um, 1/10/100 y",2.8/25/1e+02,% reacted,D,
+"basalt 100 um, 1/10/100 y",0.56/5.5/46,% reacted,D,
+"basalt 1000 um, 1/10/100 y",0.056/0.56/5.5,% reacted,D,
+"check: olivine 75 um, 1 y (Bullock table: 1.0)",1.515,%,D,
+"check: olivine 75 um, 70 y (Bullock table: 54.7)",73.21,%,D,
+5 mm -> 100 um,16.23,kWh/t rock,D,= $1.14/t rock at $0.07/kWh (A)
+5 mm -> 50 um,24.06,kWh/t rock,D,= $1.68/t rock at $0.07/kWh (A)
+5 mm -> 20 um,39.59,kWh/t rock,D,= $2.77/t rock at $0.07/kWh (A)
+"load + haul + road + supervision, large mine",1.64,$/t rock,S,"baptpfs, LOM average"
+CO2 yield needed for $5/t at that handling cost,328,kg/t rock,D,
+"tailings, all brucite, 2.5 wt%",86.93,$/t CO2 (one line only),D,$1.64/t over 19 kg/t
+"tailings, all brucite, 7.5 wt%",28.98,$/t CO2 (one line only),D,$1.64/t over 57 kg/t
+"slag, 100% carbonated",5.174,$/t CO2 (one line only),D,$1.64/t over 317 kg/t
+"slag, 100% as bicarbonate",2.987,$/t CO2 (one line only),D,$1.64/t over 549 kg/t
+"red mud, realistic mineralised",136.7,$/t CO2 (one line only),D,$1.64/t over 12 kg/t
+"basalt, FREE rock, spread only, 100% of 0.3 t/t",23.33,$/t CO2 (one line only),D,$7.00/t over 300 kg/t
+"dunite, FREE rock, spread only, 100% of 0.94 t/t",7.447,$/t CO2 (one line only),D,$7.00/t over 940 kg/t
+"returned concrete, spread only, 10-month field yield",101.4,$/t CO2 (one line only),D,$7.00/t over 69 kg/t
+"basalt, FREE rock, spread only, carbonate only (CaO 10%, MgO 7%, A)",45.18,$/t CO2 (one line only),D,0.155 t/t; the 0.3 t/t above includes bicarbonate
+cement kiln dust: haul only / farm spread only,6-20 / 27-85,$/t CO2 (one line only),D,"82-260 kg/t, S renforth19"
+hard coal ash: haul only / farm spread only,55-82 / 233-350,$/t CO2 (one line only),D,"20-30 kg/t, S renforth19"
+lignite ash: haul only / farm spread only,6-7 / 27-30,$/t CO2 (one line only),D,"230-264 kg/t, S renforth19"
+delivered and spread,17,$/t rock,D,
+"20-year cost, Scotland, 2.1 kg/t/y",454.8,$/net t before MRV,D,42 kg/t; net 0.89 (S mcdermott24)
+"20-year cost, Swiss vineyards, 0.1 t/ha/y on 20 t/ha",191,$/net t before MRV,D,100 kg/t; net 0.89 (S mcdermott24)
+"20-year cost, US Corn Belt, 10.5 t/ha potential on ~200 t/ha, x5 for 20 y, cap 300",72.77,$/net t before MRV,D,262 kg/t; net 0.89 (S mcdermott24)
+air per t CO2 at 50% capture,2.642e+06,m3,D,
+"pressure drop that alone costs $5/t ($0.05/kWh, eff 0.6)",81.75,Pa,D,
+blower cost at 10 kPa (sparging ~1 m wet tailings),611.6,$/t CO2,D,
+"allowable area capital at 2.4 kg/m2/y, CRF 7.5%",0.16,$/m2 for $5/t,D,
+"allowable area capital at 19 kg/m2/y, CRF 7.5%",1.267,$/m2 for $5/t,D,
+Baptiste tailings facility capital per t tailings,0.3801,$/t,D,"565.6 M$ and 1,488 Mt milled, S baptpfs"
+"first-year uptake, brucite 2.5%, Deff 8.0e-07",10.4,t CO2/ha,D,front 3.7 cm
+"first-year uptake, brucite 2.5%, Deff 1.6e-06",14.71,t CO2/ha,D,front 5.2 cm
+"first-year uptake, brucite 2.5%, Deff 2.4e-06",18.01,t CO2/ha,D,front 6.4 cm
+"first-year uptake, brucite 7.5%, Deff 8.0e-07",18.01,t CO2/ha,D,front 2.1 cm
+"first-year uptake, brucite 7.5%, Deff 1.6e-06",25.48,t CO2/ha,D,front 3.0 cm
+"first-year uptake, brucite 7.5%, Deff 2.4e-06",31.2,t CO2/ha,D,front 3.7 cm
+"measured passive, Mount Keith / King City / Woodsreef / Diavik",24 / 10.3-12.4 / 2.3-4.1 / 4,t CO2/ha/y,S,"gazz23, llnl24; Woodsreef low end 2.3 is U"
+"sqrt(n) speed-up, weekly / daily passes",7.2 / 19.1,x,D,Arca claims 10 to 25x (e360)
+one tillage pass at farm rates,46.51,$/ha,D,wisc25 $18.82/acre
+CO2 needed per pass at $3/t field work,15.5,t CO2/ha,D,
+"Baptiste trial, extra CO2 per daily pass",0.075,t CO2/ha,D,"1 g/kg over control, 12 cm, 24 passes"
+  field work cost at that yield,620.1,$/t CO2,D,
+cost per tonne stirred: farm tillage / mine loader,0.0155 / 0.22,$/t material,D,0.2 m depth
+"first-year uptake, slag bed, 10% of capacity reactive",20.3,t CO2/ha,D,
+"first-year uptake, slag bed, 30% of capacity reactive",35.16,t CO2/ha,D,
+"first-year uptake, slag bed, 100% of capacity reactive",64.19,t CO2/ha,D,
+"loader turning a 2 m slag pile, one turn a year",212.8,$/t CO2,D,"34,000 t/ha turned for 35 t CO2/ha"
+"Consett heap drainage uptake, 2.7-3.5 t C/y over 160 ha",0.06-0.08,t CO2/ha/y,D,foteinis23
+"carbon already in the Consett heap, as CO2 per ha per year",27.89,t CO2/ha/y,D,"0.42% C on 29 Mt (S pullin19), 160 ha, 100 y; if all from air"
+mean uptake factor while half the labile stock is used,0.8619,-,D,
+"usable stock, top 40 cm, half reacted: 2.5% / 7.5% brucite",57 / 170,t CO2/ha,D,
+"optimistic, 1,660 ha, 7.5% brucite",4.81,$/net t,D,"n=1.94/y, extra 37.9 t/ha/y, 62.96 kt/y"
+"central, 1,660 ha, 7.5% brucite",19.1,$/net t,D,"n=3.48/y, extra 29.8 t/ha/y, 49.53 kt/y"
+"pessimistic, 1,660 ha, 7.5% brucite",55.75,$/net t,D,"n=5.96/y, extra 25.4 t/ha/y, 42.15 kt/y"
+"actual Mount Keith grade, 2.5% brucite",73.24,$/net t,D,"n=17.43/y, extra 28.8 t/ha/y, 47.79 kt/y"
+"Mount Keith, first-year uptake set to the measured 24",31.04,$/net t,D,"n=8.39/y, extra 35.8 t/ha/y, 59.38 kt/y"
+"central, 100 ha pile",53.16,$/net t,D,"n=27.05/y, extra 101.5 t/ha/y, 10.15 kt/y"
+"central, King City 14 ha",157.8,$/net t,D,"n=51.00/y, extra 143.2 t/ha/y, 2.01 kt/y"
+"legacy slag heap top, 160 ha (Consett size)",27.15,$/net t,D,"n=13.66/y, extra 111.6 t/ha/y, 17.86 kt/y"
+"legacy slag, ten such heaps under one programme",9.626,$/net t,D,"n=1.76/y, extra 40.0 t/ha/y, 64.02 kt/y"
+"optimistic slag, ten heaps",3.08,$/net t,D,"n=1.60/y, extra 54.2 t/ha/y, 86.77 kt/y"
+"pessimistic slag, ten heaps",121.3,$/net t,D,"n=2.14/y, extra 6.2 t/ha/y, 9.90 kt/y"
+"years until half the brucite in the top 40 cm is used, central",4.231,y,D,
+  same at the actual Mount Keith grade,1.072,y,D,
+"central, but weekly tilling (King City protocol)",40.9,$/net t,D,extra 145 t/ha/y
+"closed form, field work only: cost = 4 B p / U^2",4.145,$/t CO2,D,at n* = (2B/U)^2 = 0.92 passes/y
+Baptiste lab churning: exponent implied by 2x gain over 24 daily passes,0.2181,-,D,law assumes 0.5 (would give 4.9x); 2 vs 1 g/kg is U
+"exponent 0.5, at least 1 pass/y: tailings / slag central",19.1 / 9.6,$/net t,D,
+"exponent 0.35, at least 1 pass/y: tailings / slag central",23.7 / 10.0,$/net t,D,
+"exponent 0.22, at least 1 pass/y: tailings / slag central",26.3 / 10.0,$/net t,D,
+"exponent 0.0, at least 1 pass/y: tailings / slag central",26.4 / 10.0,$/net t,D,
+"one input changed, u1 = 14.7 (tailings) / 14.7 (slag)",40.9 / 23.1,$/net t,D,all else central
+"one input changed, u1 = 35 (tailings) / 50 (slag)",12.3 / 6.8,$/net t,D,all else central
+"one input changed, baseline = 24 (tailings) / 2 (slag)",29.0 / 10.1,$/net t,D,all else central
+"one input changed, cost multiplier = 1 (tailings) / 1 (slag)",12.2 / 6.8,$/net t,D,all else central
+"one input changed, $/sample = 60 (tailings) / 60 (slag)",18.4 / 9.1,$/net t,D,all else central
+"one input changed, fixed $/y = 100000 (tailings) / 100000 (slag)",16.5 / 7.5,$/net t,D,all else central
+"Monte Carlo tailings, 1,660 ha, 5th/50th/95th percentile",10/21/70,$/net t,D,"20,000 draws; ranges A"
+  share of draws <= $5 / 10 / 20 / 50,0.0/4.9/48.2/87.8,%,D,"share of assumed ranges, not a probability"
+"Monte Carlo slag heaps, 1,600 ha, 5th/50th/95th percentile",6/13/83,$/net t,D,"20,000 draws; ranges A"
+  share of draws <= $5 / 10 / 20 / 50,0.8/33.4/68.1/89.4,%,D,"share of assumed ranges, not a probability"
+area for 1 Mt/y at 15 t/ha/y additional,666.7,km2,D,
+"surface of 800 Mt Quebec piles, 30 m mean height (A)",17.78,km2,D,tonnage S mrnf
+"surface of 2 Gt Canadian chrysotile waste, same height",44.44,km2,D,tonnage S icef21
+active area of Ni-sulphide + kimberlite tailings,450.7,km2,D,"338 Mt/y S bullock22; 0.5 m/y rise, U"
+surface of 40 years of dumped steel slag,61-278,km2,D,10-30% dumped (A); 125 kt/ha as at Consett (S foteinis23)
+"annual tilling, large flat brucite-bearing nickel/kimberlite tailings",0.045-0.27,Mt CO2/y,D,$5-56/net t; hypothesis
+regrade and till chrysotile piles (asbestos controls),0.013-0.089,Mt CO2/y,D,$20-100/net t; hypothesis
+rip and till steel-slag heap tops,0.091-0.84,Mt CO2/y,D,$3-180/net t; hypothesis
+thin re-spreading of red mud,0.75-1.8,Mt CO2/y,D,$137-400/net t; model
+"crushed demolition fines, extra exposure",3-9,Mt CO2/y,D,$55-200/net t; lab/pilot
+basalt or dunite on cropland,5e+02-2e+03,Mt CO2/y,D,$60-500/net t; model; field results mostly lower
+cumulative at <= $5,0-0.1,Mt CO2/y,D,demonstrated: 0
+cumulative at <= $10,0-0.33,Mt CO2/y,D,demonstrated: 0
+cumulative at <= $20,0-0.8,Mt CO2/y,D,demonstrated: 0
+cumulative at <= $50,0-1.2,Mt CO2/y,D,demonstrated: 0
+"minimum heat, CaCO3 / MgCO3",4.04 / 2.68,GJ/t CO2,D,"178 and 118 kJ/mol (A, textbook)"
+"MgO loop kiln fuel at $3.5/GJ, 5.89-7.97 GJ/t",20.6-27.9,$/t CO2 captured,D,S mcqueen20 Tables 1 and 3

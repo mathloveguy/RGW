@@ -1,0 +1,63 @@
+case,climate,area_ha,usd_per_net_t,low,high,factor_up,factor_down,gross_t_ha_y,net_t_ha_y,lift_m,years_per_lift,exposures_per_lift,wet_cake_t_per_net_t,one_change_at_a_time_usd,tag
+documented,humid,5000,256.6,,,,,26.9,25.5,0.03,3,12,4.8,,D on A
+documented,humid,25000,247.8,,,,,26.9,25.5,0.03,3,12,4.8,,D on A
+documented,arid,5000,322.1,,,,,18.7,17.5,0.03,4,52,5.3,,D on A
+documented,arid,25000,310.0,,,,,18.7,17.5,0.03,4,52,5.3,,D on A
+central,humid,5000,78.7,34.0,201.7,2.56,2.32,43.7,40.1,0.03,1,6,9.2,uptake per fresh surface x0.5 / x2: 176.8 / 39.9; mixing gain kept 0.1 / 1.0: 85.4 / 54.2; moving cake x3 / ÷3: 114.0 / 62.4; cost per pass x2 / ÷2: 85.0 / 70.8; moist share: 104.4 / 64.7,D on A
+central,humid,25000,82.4,35.4,201.0,2.44,2.33,30.6,28.8,0.03,2,6,6.4,uptake per fresh surface x0.5 / x2: 173.3 / 42.7; mixing gain kept 0.1 / 1.0: 90.6 / 56.9; moving cake x3 / ÷3: 123.3 / 59.8; cost per pass x2 / ÷2: 89.6 / 74.5; moist share: 106.1 / 68.5,D on A
+central,arid,5000,117.0,45.2,303.2,2.59,2.59,18.0,16.8,0.03,2,6,11.0,uptake per fresh surface x0.5 / x2: 270.6 / 56.1; mixing gain kept 0.1 / 1.0: 128.5 / 74.6; moving cake x3 / ÷3: 161.5 / 89.0; cost per pass x2 / ÷2: 128.2 / 105.5; moist share: 156.1 / 89.2,D on A
+central,arid,25000,115.5,45.7,296.9,2.57,2.53,18.0,16.8,0.03,2,6,11.0,uptake per fresh surface x0.5 / x2: 259.9 / 58.2; mixing gain kept 0.1 / 1.0: 129.5 / 73.8; moving cake x3 / ÷3: 166.3 / 83.8; cost per pass x2 / ÷2: 126.2 / 103.6; moist share: 153.1 / 87.9,D on A
+favorable,humid,5000,14.5,7.9,33.9,2.35,1.83,73.9,71.9,0.03,1,4,5.1,uptake per fresh surface x0.5 / x2: 26.1 / 9.1; mixing gain kept 0.1 / 1.0: 16.5 / 12.5; moving cake x3 / ÷3: 23.8 / 10.4; cost per pass x2 / ÷2: 15.9 / 12.7; moist share: 19.9 / 13.8,D on A
+favorable,humid,25000,12.7,7.1,32.4,2.55,1.79,49.2,48.2,0.03,2,4,3.8,uptake per fresh surface x0.5 / x2: 22.6 / 8.7; mixing gain kept 0.1 / 1.0: 14.0 / 11.9; moving cake x3 / ÷3: 24.6 / 8.2; cost per pass x2 / ÷2: 13.6 / 12.0; moist share: 17.5 / 12.4,D on A
+favorable,arid,5000,19.9,10.2,52.4,2.63,1.96,38.1,37.4,0.03,2,6,4.9,uptake per fresh surface x0.5 / x2: 39.4 / 11.4; mixing gain kept 0.1 / 1.0: 24.6 / 17.3; moving cake x3 / ÷3: 30.3 / 14.9; cost per pass x2 / ÷2: 22.5 / 17.6; moist share: 32.4 / 17.3,D on A
+favorable,arid,25000,17.5,9.1,47.2,2.7,1.92,38.1,37.4,0.03,2,6,4.9,uptake per fresh surface x0.5 / x2: 33.3 / 10.8; mixing gain kept 0.1 / 1.0: 21.5 / 15.0; moving cake x3 / ÷3: 29.9 / 12.2; cost per pass x2 / ÷2: 19.7 / 15.2; moist share: 28.0 / 15.0,D on A
+"favorable, plant delivers to the field edge (load and spread $0.70/t)",humid,5000,12.3,,,,,73.9,71.9,0.03,1,4,5.1,,D on A
+"favorable, plant delivers to the field edge (load and spread $0.70/t)",humid,25000,9.6,,,,,73.9,71.9,0.03,1,4,5.1,,D on A
+"favorable, plant delivers to the field edge (load and spread $0.70/t)",arid,5000,17.7,,,,,54.2,52.7,0.03,1,6,7.0,,D on A
+"favorable, plant delivers to the field edge (load and spread $0.70/t)",arid,25000,13.5,,,,,38.1,37.4,0.03,2,6,4.9,,D on A
+"favorable, no charge for moving cake",humid,5000,8.1,,,,,65.4,62.3,0.05,1,2,9.9,,D on A
+"favorable, no charge for moving cake",humid,25000,5.0,,,,,55.4,53.5,0.03,1,1,6.9,,D on A
+"favorable, no charge for moving cake",arid,5000,11.5,,,,,41.4,40.0,0.03,1,2,9.2,,D on A
+"favorable, no charge for moving cake",arid,25000,7.4,,,,,41.4,40.0,0.03,1,2,9.2,,D on A
+"favorable, mixing gain fully kept",humid,5000,12.5,,,,,92.7,90.7,0.03,1,6,4.1,,D on A
+"favorable, mixing gain fully kept",humid,25000,11.9,,,,,92.7,90.7,0.03,1,6,4.1,,D on A
+"favorable, mixing gain fully kept",arid,5000,17.3,,,,,44.2,43.5,0.03,2,6,4.2,,D on A
+"favorable, mixing gain fully kept",arid,25000,15.0,,,,,44.2,43.5,0.03,2,6,4.2,,D on A
+"favorable, both: delivered and full mixing",humid,5000,10.8,,,,,92.7,90.7,0.03,1,6,4.1,,D on A
+"favorable, both: delivered and full mixing",humid,25000,8.5,,,,,84.0,82.0,0.03,1,4,4.5,,D on A
+"favorable, both: delivered and full mixing",arid,5000,15.0,,,,,65.2,63.7,0.03,1,6,5.8,,D on A
+"favorable, both: delivered and full mixing",arid,25000,11.6,,,,,44.2,43.5,0.03,2,6,4.2,,D on A
+"favorable, all of: free moving, full mixing, uptake x2",humid,5000,3.0,,,,,246.7,234.6,0.2,1,6,10.5,,D on A
+"favorable, all of: free moving, full mixing, uptake x2",humid,25000,2.5,,,,,208.6,196.6,0.2,1,4,12.5,,D on A
+"favorable, all of: free moving, full mixing, uptake x2",arid,5000,4.6,,,,,212.8,204.6,0.2,1,12,12.0,,D on A
+"favorable, all of: free moving, full mixing, uptake x2",arid,25000,3.4,,,,,134.8,128.7,0.15,1,4,14.3,,D on A
+"favorable, no charge for moving cake and full mixing",humid,5000,6.4,,,,,115.0,108.8,0.1,1,6,11.3,,D on A
+"favorable, no charge for moving cake and full mixing",humid,25000,4.5,,,,,98.3,92.2,0.1,1,4,13.4,,D on A
+"favorable, no charge for moving cake and full mixing",arid,5000,10.0,,,,,62.1,58.0,0.1,1,4,21.2,,D on A
+"favorable, no charge for moving cake and full mixing",arid,25000,6.8,,,,,46.5,44.4,0.05,1,2,13.9,,D on A
+"favorable, uptake x2",humid,5000,9.1,,,,,102.6,100.7,0.03,1,1,3.7,,D on A
+"favorable, uptake x2",humid,25000,8.7,,,,,102.6,100.7,0.03,1,1,3.7,,D on A
+"favorable, uptake x2",arid,5000,11.4,,,,,93.7,92.3,0.03,1,4,4.0,,D on A
+"favorable, uptake x2",arid,25000,10.8,,,,,93.7,92.3,0.03,1,4,4.0,,D on A
+"favorable, central pad $5,000/ha",humid,5000,19.2,,,,,80.9,78.8,0.03,1,6,4.7,,D on A
+"favorable, central pad $5,000/ha",humid,25000,18.4,,,,,80.9,78.8,0.03,1,6,4.7,,D on A
+"favorable, central pad $5,000/ha",arid,5000,27.7,,,,,54.2,52.7,0.03,1,6,7.0,,D on A
+"favorable, central pad $5,000/ha",arid,25000,26.4,,,,,44.3,43.4,0.03,2,12,4.2,,D on A
+"central, moist share at the ends",arid,5000,117.0,89.2,156.1,,,18.0,16.8,0.03,2,6,11.0,,D on A
+"central, moist share at the ends",arid,25000,115.5,87.9,153.1,,,18.0,16.8,0.03,2,6,11.0,,D on A
+"central, lift at least 5 cm",humid,5000,90.5,,,,,36.8,33.7,0.05,2,12,9.1,,D on A
+"central, lift at least 5 cm",humid,25000,92.4,,,,,29.8,27.8,0.05,3,12,7.4,,D on A
+"central, lift at least 5 cm",arid,5000,132.9,,,,,17.4,16.1,0.05,3,12,12.8,,D on A
+"central, lift at least 5 cm",arid,25000,130.2,,,,,15.2,14.2,0.05,4,12,10.9,,D on A
+"favorable, lift at least 5 cm",humid,5000,15.4,,,,,71.5,69.8,0.05,2,12,4.4,,D on A
+"favorable, lift at least 5 cm",humid,25000,13.9,,,,,54.6,53.5,0.05,3,12,3.8,,D on A
+"favorable, lift at least 5 cm",arid,5000,21.1,,,,,39.9,39.1,0.05,3,12,5.2,,D on A
+"favorable, lift at least 5 cm",arid,25000,18.5,,,,,33.9,33.3,0.05,4,12,4.6,,D on A
+"central, lift at least 10 cm",humid,5000,105.2,,,,,33.0,29.9,0.1,4,26,10.3,,D on A
+"central, lift at least 10 cm",humid,25000,107.6,,,,,33.0,29.9,0.1,4,26,10.3,,D on A
+"central, lift at least 10 cm",arid,5000,160.9,,,,,18.6,16.7,0.1,4,26,18.5,,D on A
+"central, lift at least 10 cm",arid,25000,166.7,,,,,18.6,16.7,0.1,4,26,18.5,,D on A
+"favorable, lift at least 10 cm",humid,5000,16.3,,,,,69.2,67.5,0.1,4,26,4.6,,D on A
+"favorable, lift at least 10 cm",humid,25000,15.1,,,,,69.2,67.5,0.1,4,26,4.6,,D on A
+"favorable, lift at least 10 cm",arid,5000,22.9,,,,,47.7,46.5,0.1,4,26,6.6,,D on A
+"favorable, lift at least 10 cm",arid,25000,21.6,,,,,47.7,46.5,0.1,4,26,6.6,,D on A

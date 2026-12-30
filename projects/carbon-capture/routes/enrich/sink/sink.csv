@@ -1,0 +1,18 @@
+material,site,arisings_mt_per_yr,stock_mt,labile_capacity_kg_per_t,rate_1pct,rate_5pct,rate_10pct,rate_unit,mt_co2_per_yr,evidence_class,climate,competing_use,baseline,source_keys,tag
+Brucite nickel tailings,"Mount Keith, Australia",11 (before suspension),,7.5-19,0.13,0.67,1.3,kg/t/day,0.043-0.17,"documented tonnage, extrapolated uptake; 0 today: suspended Oct 2024, decision due by Feb 2027",arid [S],none known,0.04 Mt/y subtracted,power20;fpx22;era26,S/D
+Brucite nickel tailings,"Baptiste, Canada",40 (proposed),,7.3-15.3,0.13,0.67,1.3,kg/t/day,0.29-0.61,"lab-measured uptake, mine not built","cold, below 0 C five months [S]",in-mine offsets,small if buried in 12 days,power20;fpx22;cmj21a,S/D
+Brucite nickel tailings,"Crawford, Canada",,,,,,,,1.3,"company design for concentrated industrial CO2 in slurry, not built","cold, humid [U]",already offered to industrial emitters,,crawford24,S
+Chrysotile tailings,Quebec,0,800+,about 20 (best 22),,,,,0.53,extrapolated: stock spread over 30 y [A],humid [U],Mg and Ni recovery,interior already vents CO2-poor air,assima12;minerals,S/A
+Chrysotile tailings,"Woodsreef, Australia",0,24.2,10 [A],,,,,0.0081,extrapolated over 30 y [A],semi-arid [U],none known,0.23-0.41 kg/m2/y,ham18;power20,S/A
+Kimberlite residue,world,231 (2030 forecast),3900,3-12,,0.52,>=1,kg/t/day,0.69-2.8,extrapolated from two mines,South Africa partly dry [U],none known,0.38-0.51 kg/m2/y,schaffer25;cmj21b;minerals,S/D
+Kimberlite residue,"Venetia, South Africa",4.74 ore (2016),,3-12,,,,,0.014-0.057,"documented tonnage, extrapolated uptake",dry [U],none known,0.47 kg/m2/y,jones24;schaffer25,S/D
+"Steel slag, dumped fraction",world,19-87 of 190-290,800+ (China),15-94 by grain size,4.7,24,47,"kg/t/day (fines, scaled linearly from 20%)",0.28-8.2,extrapolated; dumped share 10-30% [A],mixed,"aggregate, cement",about 3-4% of capacity used in decades,zhao23;ss23;minerals,S/A/D
+Carbide lime,China,"32.4, under 40% used",,290-440,32,72,103,kg/m2/y diffusion-fed,5.7-8.5,"documented tonnage, extrapolated conversion",many plants in dry northwest [U],cement raw meal replacing limestone: better use,under 1% of a 10 m pile in 10 y from air,carbide24;abanades22,S/D
+Cement kiln dust,Egypt,about 1 [U],,82-260,,,,,0.082-0.26,extrapolated,arid [U],kiln recycling limited by alkali,unknown,renforth19;huntzinger09,S/U
+Cement kiln dust,"world, ceiling","287 (production, mostly landfilled)",,88 (seawater dissolution),,,,,,"ceiling 25 Mt/y by ocean alkalinity route; not a carbonation measurement, availability unknown",mixed,"cement, soil stabilisation",unknown,flipkens26,S
+Lime kiln dust,"world, ceiling",29 (production),,297 (seawater dissolution),,,,,,ceiling 8.7 Mt/y by ocean alkalinity route; availability unknown,mixed,soil stabilisation and other,unknown,flipkens26,S
+Concrete fines,world,30-60 (10-20% of 300),,about 28,,,,,0.84-1.7,extrapolated from lab concrete powder,mixed,"aggregate, clinker replacement",thin layers fill in 2 weeks in air,concrete22;renforth19,S/D
+"Coal ash, unused",world,about 800 total [U],,20-30 hard coal,,,,,,not counted: no dilute-CO2 ambient rate found,mixed,cement and concrete,China ash took up about 23 Mt in 2020 by model,renforth19;ma22,S/U
+Bauxite residue,world,150,,below 20; about 12,,,,,1.8,extrapolated; bicarbonate share returns to air in days,mixed,limited,slow,wp26;renforth19,S/D
+Paper-mill lime mud,world,,,0,,,,,0,already CaCO3,,lime kiln feed,,,D
+Oil shale ash,Estonia,5 (2006),,22-52,,,,,,mostly carbonates anyway: about 0.1 Mt/y,humid [U],,9-31 kg/t binds naturally,uibu,S

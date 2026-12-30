@@ -1,0 +1,48 @@
+key,url,what_was_read,date_opened,status
+hetyka23,https://bg.copernicus.org/articles/20/27/2023/bg-20-27-2023.pdf,abstract; section 1 Eq. 1 (definition of efficiency); section 3.2; Fig 5,2026-12-31,opened
+tyka26,https://bg.copernicus.org/articles/23/4943/2026/bg-23-4943-2026.pdf,abstract; Eqs. 7-11: alkalinity additions behave as DIC removals; deficit decays first-order,2026-12-31,opened
+moras22,https://bg.copernicus.org/articles/19/3537/2022/bg-19-3537-2022.pdf,abstract,2026-12-31,opened
+renforth13,https://ora.ox.ac.uk/objects/uuid:ffe2032e-0339-473c-9949-1254a31f005a/files/m447d4a9a18ac8a293168ccd65043dd70,"accepted manuscript; Tables 2 and 4, section 6.2",2026-12-31,opened
+renforth19,https://www.nature.com/articles/s41467-019-09475-5.pdf,Table 1; discussion,2026-12-31,opened
+moras24,https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2024.1396487/pdf,methods; discussion; conclusion,2026-12-31,opened
+flipkens26,https://bg.copernicus.org/articles/23/399/2026/bg-23-399-2026.pdf,abstract; discussion; conclusion,2026-12-31,opened
+bach24,https://bg.copernicus.org/articles/21/261/2024/bg-21-261-2024.pdf,abstract,2026-12-31,opened
+milde26,https://bg.copernicus.org/articles/23/8421/2026/bg-23-8421-2026.pdf,abstract and introduction,2026-12-31,opened
+foteinis23,https://doi.org/10.1021/acs.est.2c08633,"abstract only, via PubMed",2026-12-31,opened
+varliero26,https://doi.org/10.1021/acsestwater.6c00342,"abstract only, via PubMed",2026-12-31,opened
+vienne26,https://janeway.cdrxiv.org/repository/object/539/download/642/,"preprint; sections 2.3, 3.3, 4.6; Table S1",2026-12-31,opened
+wap26,https://groups.google.com/g/CarbonDioxideRemoval/c/aVs5Ig1jMe0,"abstract of doi 10.1021/acs.estlett.6c00081, reposted; paper itself 403",2026-12-31,opened
+icsoba25,https://icsoba.org/assets/files/publications/2025/Papers/BR01%20-%20Bauxite%20Residue%20CO2%20Mineral%20Sequestration%20Assessment.pdf,abstract; Table 1; price and emission assumptions,2026-12-31,opened
+gault15,https://icsoba.org/assets/files/publications/2015/Papers/AA19%20-%20Drivers%20for%20seawater%20neutralisation%20of%20bauxite%20residue.pdf,sections 1-2,2026-12-31,opened
+campbell26,https://eartharxiv.org/repository/view/12053/,preprint PDF; section 3.3 and Table 1 (abstract first read at sciety.org),2026-12-31,opened
+rau06,https://groups.google.com/group/CarbonDioxideRemoval/attach/917545cf41f48/Rau_et%20al%202006%20copy.pdf?part=0.1,whole paper,2026-12-31,opened
+usgs_lime,https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-lime.pdf,price table,2026-12-31,opened
+usgs_stone,https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-stone-crushed.pdf,price table,2026-12-31,opened
+usgs_slag,https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-iron-steel-slag.pdf,price text; world production,2026-12-31,opened
+usgs_soda,https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-soda-ash.pdf,price table,2026-12-31,opened
+usgs_bauxite,https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-bauxite-alumina.pdf,world alumina production,2026-12-31,opened
+frontier_planetary,https://frontierclimate.com/writing/planetary,offtake announcement,2026-12-31,opened
+frontier_carbonrun,https://frontierclimate.com/portfolio/carbonrun,contract terms,2026-12-31,opened
+scotiabank,https://www.scotiabank.com/ca/en/about/perspectives.articles.impact.2025-04-dalhousie-carbonrun-river-rocks-carbon-dioxide.html,company cost statement,2026-12-31,opened
+chemworld,https://chemistryworld.com/news/the-start-ups-taking-on-climate-change-by-extracting-carbon-dioxide-from-the-sea/4019062.article,news story (partly gated); sub-$100/t aims,2026-12-31,opened
+pnnl_h2loop,https://www.pnnl.gov/publications/electrochemical-hydrogen-looping-system-low-cost-co2-capture-seawater,abstract; 660 kWh/t,2026-12-31,opened
+lp_text,https://www.epa.gov/sites/default/files/2015-10/documents/lpamended2006.pdf,Article 1 definition of dumping; Annex 1,2026-12-31,opened
+opiniojuris26,https://opiniojuris.org/2026/11/19/what-the-london-convention-and-protocols-new-assessment-frameworks-mean-for-marine-geoengineering-governance/,status of 2013 amendment and OAE framework,2026-12-31,opened
+cfr133,https://www.law.cornell.edu/cfr/text/40/133.102,pH limit,2026-12-31,opened
+cfr436,https://www.law.cornell.edu/cfr/text/40/436.22,pH limit for crushed stone,2026-12-31,opened
+carbonplan25,https://carbonplan.org/blog/counterfactual-accounting-update,whole post,2026-12-31,opened
+wanninkhof14,https://doi.org/10.4319/lom.2014.12.351,coefficient 0.251 from search summary only,2026-12-31,could_not_open
+kowalczyk24,https://oceanrep.geomar.de/60524/1/Kowalczyk_2024_Environ._Res._Lett._19_074033.pdf,timed out,2026-12-31,could_not_open
+nasem22,https://www.nationalacademies.org/read/26278/chapter/10,403; nap.nationalacademies.org chapter 9 returned a bot-check page,2026-12-31,could_not_open
+tyka22,https://pubs.rsc.org/en/content/articlehtml/2022/ee/d1ee01532j,403,2026-12-31,could_not_open
+usgs_lime26,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lime.pdf,"price table (quicklime 2024 $261.4, 2025e $260)",2026-12-31,opened
+usgs_stone26,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-stone-crushed.pdf,price table (2025e $18.50),2026-12-31,opened
+usgs_slag26,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-steel-slag.pdf,price table (2025e $40),2026-12-31,opened
+usgs_soda26,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-soda-ash.pdf,price table (2025e $150),2026-12-31,opened
+frontier_crew,https://frontierclimate.com/portfolio/crew,contract terms,2026-12-31,opened
+hartmann23,https://bg.copernicus.org/articles/20/781/2023/bg-20-781-2023.pdf,"abstract and keyword search; lab precipitation, no cost estimate",2026-12-31,opened
+hereon26,https://renewable-carbon.eu/news/neutralizing-co2-at-a-grand-scale/,press release on the alkaline-wastewater paper; names no plant,2026-12-31,opened
+ornl26,https://www.ornl.gov/publications/mining-waste-driven-carbon-capture-via-ocean-alkalinity-enhancement/,abstract ($266/t processing cost),2026-12-31,opened
+whoi26,https://www.whoi.edu/press-room/news-release/oae-prelim,"preliminary field results, no efficiency number",2026-12-31,opened
+renforth17,https://orca.cardiff.ac.uk/102182/1/2016RG000533.pdf,403; $20-100/t seen in a search summary only,2026-12-31,could_not_open
+vesta,https://vesta.earth/duck,search summary only,2026-12-31,not_opened

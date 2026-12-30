@@ -1,0 +1,106 @@
+item,case,usd_2025_per_net_t,tag,note
+"study, capture only",documented,195.1,N,sum of basis/lines.csv; the basis note prints 142.6 and 115.4 because it scales rounded totals
+"study, all-in",documented,266.6,N,basis/lines.csv
+"replication, capture only",documented,247.6,N,machine/results.csv
+RECONCILED capture only,documented,303.9,D on S and A,baseline A early plant
+"RECONCILED all-in, class A",documented,390.3,D on S and A,
+  line: contactor capital,documented,48.3,D,
+  line: other plant capital,documented,105.4,D,
+  line: gas,documented,34.3,D,
+"  line: power, air side",documented,0.0,D,
+"  line: power, rest",documented,0.0,D,
+"  line: O&M, sorbent, water",documented,61.2,D,
+  line: tax and insurance,documented,41.0,D,
+  line: land,documented,0.7,D,
+  line: interest during construction,documented,13.1,D,
+  line: compression,documented,18.8,D,
+  line: transport,documented,7.2,D,
+  line: storage,documented,16.7,D,
+  line: monitoring and registry,documented,4.4,D,
+  line: owner's costs,documented,30.7,D,
+  line: decommissioning,documented,4.8,D,
+  line: interest on compressor and owner's costs,documented,3.7,D,
+"study, capture only",central,142.1,N,sum of basis/lines.csv; the basis note prints 142.6 and 115.4 because it scales rounded totals
+"study, all-in",central,198.2,N,basis/lines.csv
+"replication, capture only",central,162.0,N,machine/results.csv
+RECONCILED capture only,central,190.9,D on S and A,"plant C, mature, fan contactor"
+"RECONCILED all-in, class A",central,249.2,D on S and A,
+  line: contactor capital,central,28.6,D,
+  line: other plant capital,central,63.9,D,
+  line: gas,central,20.4,D,
+"  line: power, air side",central,2.7,D,
+"  line: power, rest",central,3.7,D,
+"  line: O&M, sorbent, water",central,38.8,D,
+  line: tax and insurance,central,24.7,D,
+  line: land,central,0.2,D,
+  line: interest during construction,central,7.8,D,
+  line: compression,central,20.1,D,
+  line: transport,central,2.5,D,
+  line: storage,central,9.1,D,
+  line: monitoring and registry,central,2.7,D,
+  line: owner's costs,central,18.5,D,
+  line: decommissioning,central,2.9,D,
+  line: interest on compressor and owner's costs,central,2.5,D,
+"study, capture only",best,114.8,N,sum of basis/lines.csv; the basis note prints 142.6 and 115.4 because it scales rounded totals
+"study, all-in",best,150.5,N,basis/lines.csv
+"replication, capture only",best,134.2,N,machine/results.csv
+RECONCILED capture only,best,142.2,D on S and A,"plant C, mature, untested wind contactor"
+"RECONCILED all-in, class A",best,183.7,D on S and A,
+  line: contactor capital,best,13.5,D,
+  line: other plant capital,best,61.2,D,
+  line: gas,best,16.8,D,
+"  line: power, air side",best,0.6,D,
+"  line: power, rest",best,3.6,D,
+"  line: O&M, sorbent, water",best,35.2,D,
+  line: tax and insurance,best,5.0,D,
+  line: land,best,0.2,D,
+  line: interest during construction,best,6.3,D,
+  line: compression,best,16.0,D,
+  line: transport,best,0.0,D,
+  line: storage,best,2.8,D,
+  line: monitoring and registry,best,1.9,D,
+  line: owner's costs,best,17.3,D,
+  line: decommissioning,best,1.2,D,
+  line: interest on compressor and owner's costs,best,2.2,D,
+"sensitivity, capture only: fan contactor",best,160.2,D,no untested contactor
+"sensitivity, all-in: fan contactor",best,202.3,D,no untested contactor
+"sensitivity, capture only: wind contactor",central,171.6,D,the study's design choice
+"sensitivity, all-in: wind contactor",central,229.9,D,the study's design choice
+"sensitivity, capture only: no property tax or insurance",central,166.2,D,as in the replication and Keith 2018
+"sensitivity, all-in: no property tax or insurance",central,224.5,D,as in the replication and Keith 2018
+"sensitivity, capture only: general deflator on capital",central,175.9,D,1.31 instead of 1.49
+"sensitivity, all-in: general deflator on capital",central,231.4,D,1.31 instead of 1.49
+"sensitivity, capture only: 5% capital charge",central,157.4,D,
+"sensitivity, all-in: 5% capital charge",central,204.8,D,
+"sensitivity, capture only: 12.5% capital charge",central,257.8,D,
+"sensitivity, all-in: 12.5% capital charge",central,337.9,D,
+"sensitivity, capture only: added if the contactor costs $285 per t/yr",central,10.8,D on S,"Keith 2018 p. 19 text; Table 3 gives $207 mature, $350 early; the text does not explain which"
+"cross-check: US laboratory solvent plant, capture only",documented,316.4,D on S,"NETL 2022 Case 1, 0.9 Mt/yr net; 7.5% charge, compressor capital removed, owner's costs removed; compressor fuel and upkeep remain"
+"cross-check: same as published, 2020 USD, without transport and storage",documented,276.9,S,Exhibit 5-13; includes compression and owner's costs
+"sensitivity, capture only: US laboratory capital on the mature plant",central,244.4,D,"same process, other estimator; includes its gas power plant, so somewhat high"
+"sensitivity, all-in: US laboratory capital on the mature plant",central,312.5,D,"same process, other estimator; includes its gas power plant, so somewhat high"
+"check: paper plant A as published, 2016 USD per captured t, with 15 MPa compression",documented,168.3,D on S,
+"check: paper plant A restated, 2025 USD per net t, with compression",documented,264.4,D on S and N,"no tax, insurance or construction interest"
+"check: reconciled capture plus compression, less tax, insurance and construction interest (plant A)",documented,268.7,D,compare with the line above
+"check: paper plant C as published, 2016 USD per captured t, with 15 MPa compression",central,113.2,D on S,
+"check: paper plant C restated, 2025 USD per net t, with compression",central,176.5,D on S and N,"no tax, insurance or construction interest"
+"check: reconciled capture plus compression, less tax, insurance and construction interest (plant C)",central,178.5,D,compare with the line above
+"sensitivity, capture only: no property tax, insurance or construction interest",central,158.4,D,the paper's own scope
+check: US laboratory solvent plant with gas at $3.5/GJ,documented,308.8,D on S,its own gas price is $4.19/GJ
+"sensitivity, all-in: power at 100 kg CO2/MWh",central,248.1,D on S,net factor 0.904 = 0.940 less grid emissions
+"sensitivity, all-in: power at 300 kg CO2/MWh",central,270.0,D on S,net factor 0.831 = 0.940 less grid emissions
+"solid amine, study capture only",documented,984.9,N,
+"solid amine, study all-in",documented,1019.8,N,
+"solid amine, replication capture only",documented,817.8,N,
+"solid amine, study capture only",central,226.9,N,
+"solid amine, study all-in",central,278.7,N,
+"solid amine, replication capture only",central,229.4,N,
+"  solid amine sorbent, study",central,97.8,N,
+"  solid amine sorbent, replication",central,117.1,N,
+"solid amine, study capture only",best,67.0,N,
+"solid amine, study all-in",best,90.2,N,
+"solid amine, replication capture only",best,50.6,N,
+"  solid amine sorbent, study",best,14.8,N,
+"  solid amine sorbent, replication",best,7.7,N,
+"solid amine, 3 kg/t at $15/kg: capture only",best,109.7,D on N,"low sorbent use at lowest published price, 2019 dollars escalated; one-line sensitivity, superseded by ../reconcile_amine"
+"solid amine, 3 kg/t at $15/kg: all-in",best,132.8,D on N,still no vacuum-tight chamber priced

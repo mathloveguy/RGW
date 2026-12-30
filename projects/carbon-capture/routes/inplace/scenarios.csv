@@ -1,0 +1,37 @@
+variant,treated_uptake_multiple,baseline,usd_per_net_t
+yard central,0.6,1x model in project years,115.1
+yard central,0.6,3x model in project years,177.1
+yard central,0.6,9x model in project years,1565.3
+yard central,1,1x model in project years,76.8
+yard central,1,3x model in project years,101.0
+yard central,1,9x model in project years,282.0
+yard central,2,1x model in project years,47.5
+yard central,2,3x model in project years,57.2
+yard central,2,9x model in project years,110.5
+yard favorable,0.6,1x model in project years,22.2
+yard favorable,0.6,3x model in project years,27.3
+yard favorable,0.6,9x model in project years,54.5
+yard favorable,1,1x model in project years,15.2
+yard favorable,1,3x model in project years,17.4
+yard favorable,1,9x model in project years,28.1
+yard favorable,2,1x model in project years,10.0
+yard favorable,2,3x model in project years,11.0
+yard favorable,2,9x model in project years,14.8
+thin lifts central,0.6,model,82.1
+thin lifts central,0.6,dumped pile reaches 10% of capacity,98.7
+thin lifts central,0.6,dumped pile reaches 20% of capacity,136.5
+thin lifts central,1,model,51.6
+thin lifts central,1,dumped pile reaches 10% of capacity,58.0
+thin lifts central,1,dumped pile reaches 20% of capacity,73.3
+thin lifts central,2,model,30.3
+thin lifts central,2,dumped pile reaches 10% of capacity,32.7
+thin lifts central,2,dumped pile reaches 20% of capacity,37.2
+thin lifts best,0.6,model,7.5
+thin lifts best,0.6,dumped pile reaches 10% of capacity,9.2
+thin lifts best,0.6,dumped pile reaches 20% of capacity,11.3
+thin lifts best,1,model,5.1
+thin lifts best,1,dumped pile reaches 10% of capacity,5.7
+thin lifts best,1,dumped pile reaches 20% of capacity,6.7
+thin lifts best,2,model,3.2
+thin lifts best,2,dumped pile reaches 10% of capacity,3.4
+thin lifts best,2,dumped pile reaches 20% of capacity,3.8

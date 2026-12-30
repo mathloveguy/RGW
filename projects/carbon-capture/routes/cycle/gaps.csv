@@ -1,0 +1,9 @@
+parameter,required,best_documented,gap_factor,tag_of_documented
+"installed contactor, $/m2 surface at 25 umol/m2/s",0.17,3.10,18.6,S+D Keith 2018 per m2 of fill
+"sorbent price, $/kg, 5-year life",0.32,10,31,S NETL 2024 poster
+or cycles of life at $10/kg and 1.2 mol/kg,157794,1195,132,S+D NETL 2022 assumption
+"concentration step, $/t, equipment and power",0.80,2.8,3.5,S NAS low ends in NETL Exh. 2-4 (vacuum pump 2.6 capital + 0.2 operation; model)
+"storage and MRV, $/t",1.30,5.64,4.3,S NETL 2024 low-cost case
+"compression to 15 MPa, $/t",0,8.40,none,S+D must be avoided
+"O&M, insurance, overhead, $/t",0.80,23,29,S Keith 2018 case D
+"total capital, $ per t/yr",40,609,15,S Keith 2018 case D

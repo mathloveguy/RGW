@@ -1,0 +1,23 @@
+quantity,value,unit,tag,note
+input_river,1 / 1,central / best,D,merged with ocean: beerling2025 says river and shallow-ocean losses are not necessarily additive
+input_ocean,0.9 / 0.95,central / best,A,"river plus ocean; beerling2025 5 pct backflow (S). Its 10-25 pct is the rebound every removal route shares, not charged elsewhere in the study"
+input_tkm,0.1 / 0.08,central / best,D,netl2024 35 USD/t over 250 miles = 0.087 in 2023 dollars
+input_spread,12 / 9,central / best,A,"between netl2024 6 and beerling2020 15.18, both S; published lime rates are for far lighter doses"
+input_mrv,25 / 15,central / best,A,between this study's 1 Mt/y model (about 3) and its survey mean (about 55)
+illinois_first_order_share_10y_30y,0.54 / 0.90,share,D,constant fractional rate; upper reading
+illinois_square_root_share_10y_30y,0.34 / 0.58,share,D,rate slows as grains coat; lower reading
+checked_undiscounted,417 / 127,USD/net t central / best,D,
+checked_time_charged,837 / 180,USD/net t central / best,D,
+checked_time_charged_with_soil_lag,2968 / 255,USD/net t central / best,D,
+checked_cost_per_t_rock,48.3 / 24.2,USD/t rock,D,
+checked_net_per_t_rock_30y,0.125 / 0.219,t/t,D,
+central_if_share_square_root,509 / 1110,USD/net t undiscounted / time-charged,D,
+central_if_share_first_order,320 / 663,USD/net t undiscounted / time-charged,D,
+central_if_share_basalt_100um_model,3184 / no net removal,USD/net t undiscounted / time-charged,D,
+central_if_half_lost_to_other_acids,828 / 2006,USD/net t undiscounted / time-charged,D,
+central_if_spreading_16,454 / 914,USD/net t undiscounted / time-charged,D,
+central_if_rock_free_no_grinding,242 / 472,USD/net t undiscounted / time-charged,D,
+central_if_monitoring_55,442 / 862,USD/net t undiscounted / time-charged,D,
+high_trial_share_only,3676,USD/net t,D,Illinois 16 pct counted and nothing after it; other trials show none
+cost_at_lithos_claimed_yield,351,USD/net t,D,central cost per t rock at the 0.15 net t per t credited in one year; compare 362 average price
+paper_floor_free_fines,67,USD/net t undiscounted,D,"best case plus fines free, no grinding, spreading 6; not defended at 1 Mt/y"

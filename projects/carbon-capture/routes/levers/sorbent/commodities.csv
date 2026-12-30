@@ -1,0 +1,13 @@
+material,usd_per_t,note,kg_per_tco2_at_5usd,kg_per_tco2_at_2usd,kg_per_tco2_at_1usd,source_key,tag
+crushed stone (mostly limestone),18.5,US 2025 average,270.27,108.11,54.05,usgs_stone,S
+natural zeolite,50,low end of $50-300,100.0,40.0,20.0,usgs_zeolite,S
+soda ash,150,US 2025 fob,33.33,13.33,6.67,usgs_soda,S
+quicklime,260,US 2025 at plant,19.23,7.69,3.85,usgs_lime,S
+caustic soda,463,US May 2026,10.8,4.32,2.16,intratec_naoh,S
+caustic potash,870,global 2025 Q4,5.75,2.3,1.15,emr_koh,S
+silica gel,874,global 2026 Q2,5.72,2.29,1.14,emr_sg,S
+potassium carbonate,1098,global 2026 Q2,4.55,1.82,0.91,emr_k2co3,S
+zeolite 13X (air separation),2430,2025 average,2.06,0.82,0.41,gir13x,S
+"ion-exchange resin, as shipped wet",2300,"China export unit value 2024, sibling note",2.17,0.87,0.43,enrich_note,S
+activated carbon,3150,US May 2026 (China 1890),1.59,0.63,0.32,intratec_ac,S
+polyethylenimine,8660,global 2026 Q2,0.58,0.23,0.12,emr_pei,S

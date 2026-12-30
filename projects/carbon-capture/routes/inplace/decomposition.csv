@@ -1,0 +1,15 @@
+route,factor,ratio_inplace_over_minerals,same_in_reverse_order
+steel_slag,uptake (gross additional),9.385,5.312
+steel_slag,pass cost per ha,1.069,1.013
+steel_slag,"staff, site and sampling per ha",2.007,1.255
+steel_slag,"everything else (hazard, access, capital, closure, fuel CO2)",1.282,1.169
+steel_slag,registry fee,1.101,3.597
+steel_slag,product,28.4,28.4
+steel_slag,printed ratio,28.4,
+brucite_tailings,uptake (gross additional),9.356,5.672
+brucite_tailings,pass cost per ha,0.906,0.969
+brucite_tailings,"staff, site and sampling per ha",1.245,1.08
+brucite_tailings,"everything else (hazard, access, capital, closure, fuel CO2)",1.471,1.229
+brucite_tailings,registry fee,1.084,2.309
+brucite_tailings,product,16.84,16.84
+brucite_tailings,printed ratio,16.84,

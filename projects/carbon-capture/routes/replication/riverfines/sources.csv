@@ -1,0 +1,20 @@
+key,url,what_was_read,date_opened,status
+mcs2026,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-stone-crushed.pdf,text of first page and salient statistics,2026-12-31,opened
+fhwa,https://www.fhwa.dot.gov/publications/research/infrastructure/structures/97148/qbp121.cfm,"by-product quantities, screenings, pond and baghouse fines text; old report, data undated here",2026-12-31,opened
+isometric_protocol,https://registry.isometric.com/protocol/river-alkalinity-enhancement/1.0,"whole text in two parts, through fetch summaries (second part read by the check)",2026-12-31,opened
+isometric_losses,https://registry.isometric.com/module/river-and-ocean-losses/1.0,"first 100000 of 138334 characters, through a fetch summary; a v1.1 exists and was not read",2026-12-31,opened
+vienne26,https://janeway.cdrxiv.org/repository/object/539/download/642/,"preprint text: methods 2.3 and 2.4, mixing and grinding passages (URL taken from the study at step 3; abstract page cdrxiv.org/preprint/539 read before the freeze)",2026-12-31,opened
+cdrxiv539,https://cdrxiv.org/preprint/539,"abstract page, through a fetch summary",2026-12-31,opened
+strefler18,https://iopscience.iop.org/article/10.1088/1748-9326/aaa9c4/pdf,"techno-economic section: grinding energy, electricity price, transport, mining and grinding cost; supplement not read",2026-12-31,opened
+dfo,https://waves-vagues.dfo-mpo.gc.ca/Library/257927.pdf,"dissolution section and Table 4 (lake liming), lake costs; check also read the lime doser section (40 pct dry, 100 pct slurry, citing Bjerle 1983)",2026-12-31,opened
+scotiabank,https://www.scotiabank.com/ca/en/about/perspectives.articles.impact.2025-04-dalhousie-carbonrun-river-rocks-carbon-dioxide.html,"company cost statement, through a fetch summary",2026-12-31,opened
+puro_fees,https://puro.earth/fees,search summary only,2026-12-31,unverified
+haul_rates,,search summary only (0.18-0.48 USD per short ton-mile),2026-12-31,unverified
+bts,https://www.bts.gov/content/average-freight-revenue-ton-mile,HTTP 403; not retried,2026-12-31,could_not_open
+cdr_eu,https://carbondioxide-removal.eu/2026/07/21/vienne-et-al-2026-river-alkalinity-enhancement-for-scalable-and-energy-efficient-geochemical-carbon-dioxide-removal-potential-costs-and-risks/,redirect then timeout,2026-12-31,could_not_open
+frontiers_fines,https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2019.00130/epub,"binary e-book, not readable; nothing used",2026-12-31,could_not_open
+palandri04,https://pubs.usgs.gov/of/2004/1068/pdf/OFR_2004_1068.pdf,"Table 33, calcite rate parameters (added by the check)",2026-12-31,opened
+knapp22,https://www.frontiersin.org/articles/10.3389/fclim.2022.928215/full,"first 100000 of 145403 characters, through a fetch summary; section 4.2 share of oversaturated rivers (added by the check)",2026-12-31,opened
+downey94,https://pubs.usgs.gov/publication/70198522,"abstract only: limestone sand in Virginia streams (added by the check)",2026-12-31,opened
+killag21,https://meetingorganizer.copernicus.org/EGU21/EGU21-13633.html,"page redirected; search summary of the abstract only (added by the check)",2026-12-31,unverified
+menendez_sand,https://www.literature.wolkersdorfer.info/,"limestone sand in mine-drainage streams: login required; nothing used (added by the check)",2026-12-31,could_not_open
