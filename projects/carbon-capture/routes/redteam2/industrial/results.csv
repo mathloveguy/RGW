@@ -1,0 +1,22 @@
+candidate,case,net_factor,kt_net_per_y,operations,overhead,monitoring_registry,usd_per_net_t,note
+bauxite residue farming,worst,0.870,1.25,932.9,186.6,813.9,1933.5,uptake 1.0 kg/t; 20 passes at $250; 1.37 Mt/y; 5868 t/ha per lift
+bauxite residue farming,central,0.976,3.77,123.7,18.6,168.6,310.9,uptake 2.8 kg/t; 10 passes at $200; 1.37 Mt/y; 5868 t/ha per lift
+bauxite residue farming,best,0.997,42.36,7.2,0.7,12.4,20.3,uptake 11.8 kg/t; 5 passes at $100; 3.6 Mt/y; 5868 t/ha per lift
+Attarat oil-shale ash,worst,0.269,0.40,8514.9,1703.0,2476.5,12694.3,extra uptake 5 kg/t (Estonian values); 12 passes at $600; 0.30 of 6.0 Mt/y ash worked
+Attarat oil-shale ash,central,0.851,11.48,274.3,41.1,61.0,376.5,extra uptake 15 kg/t (Estonian values); 9 passes at $250; 0.90 of 6.0 Mt/y ash worked
+Attarat oil-shale ash,best,0.983,119.46,17.6,1.8,7.5,26.9,extra uptake 54 kg/t (Estonian values); 9 passes at $100; 2.25 of 6.0 Mt/y ash worked
+crushed-concrete stock,worst,0.613,0.05,8564.0,1712.8,20905.3,31182.1,gain 0.78 kg/t; $4.07 per t of concrete; 0.1 Mt/y
+crushed-concrete stock,central,0.806,0.31,1664.7,249.7,1943.7,3858.1,gain 1.55 kg/t; $2.08 per t of concrete; 0.25 Mt/y
+crushed-concrete stock,best,1.000,16.53,32.8,3.3,23.4,59.4,gain 16.53 kg/t; $0.54 per t of concrete; 1.0 Mt/y
+"test: mud, all work free",,,,,,,12.4,"PAPER CASE: monitoring and registry only, best uptake, 3.6 Mt/y"
+"test: mud, best also counting dissolved soda",,,,,,,17.0,15.2 kg/t; 54.5 kt/y; soda not shown to be additional or lasting
+"test: mud, best prices, end point on placement water",,,,,,,55.6,3.5 kg/t; 12.6 kt/y
+"test: mud, best but field-proven uptake",,,,,,,90.9,2.1 kg/t; 7.4 kt/y
+"test: ash, best on the whole ash flow",,,,,,,23.8,319 kt/y; needs 800 ha open at once
+"test: ash, whole flow, all work free",,,,,,,4.4,PAPER CASE: monitoring and registry only
+"test: ash, best with desert evaporation",,,,,,,78.0,"4,000 m3/ha per lift at $1 [A, check]"
+"test: ash, best but measured laboratory gain",,,,,,,87.6,15 kg/t; 32 kt/y
+"test: ash, best with a hired dozer",,,,,,,39.3,$200 per pass
+"test: ash, best with no added water",,,,,,,19.8,"dry ash barely reacts, so not a real case"
+"test: world bauxite residue, kt CO2/y low",,,,,,,315,150 Mt/y at the field end point; not a cost
+"test: world bauxite residue, kt CO2/y high",,,,,,,2277,"150 Mt/y, full reaction; not a cost"

@@ -37,6 +37,8 @@ minerals/leachate,11,7,5.5,39.9,7.3,0,0,A,2005; 2025,0,reproduced,6,10.9,14.2,0,
 mrv,16,0,,,,0,0,A,2024; 2025,0,reproduced,16,,,0,0
 pools,10,10,2.7,28.6,13.4,2,0,A,mixed 2004-2025; mixed 2014-2025,0,reproduced,9,5,13.4,1,0
 redteam,10,10,4,52.2,,1,0,"B (assumed); B (class unproven); B assumed, not shown; none of it A",mixed 2008-2025,0,reproduced,9,8.5,,0,0
+redteam2/industrial,9,9,20.3,376.5,20.3,0,0,A; A if the carbonate stays in place; not shown,"2025, mixed inputs not restated",0,reproduced,9,20.3,20.3,0,0
+redteam2/natural,9,8,6.2,599.2,,0,0,unproven,2025,0,reproduced,9,6.2,,0,0
 replication/ancillary,8,0,,,,0,0,A,2025,0,reproduced,8,,,0,0
 replication/ash,6,6,0.6,314.25,36.4,1,0,A,2025,0,reproduced,6,0.6,36.4,1,0
 replication/biomass,3,3,91.2,114.1,22.4,0,0,B,2025,0,reproduced,3,91.2,22.4,0,0

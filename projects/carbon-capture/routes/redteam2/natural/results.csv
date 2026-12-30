@@ -1,0 +1,19 @@
+case,value_usd_per_net_t_or_stated_unit,mt_co2_per_yr,capex_usd_per_ha,gain_t_co2_per_ha_yr,class
+"mangrove worst: low end of model, model methane: no net removal",,0,,-0.4,unproven
+"mangrove central, strict, net of methane",1149.6,0.372,5280,1.527,unproven
+"mangrove best defensible, strict, net of methane",48.8,0.237,550,3.027,unproven
+"mangrove best, carbonate dissolution counted correctly, net of methane",30.7,0.392,550,5.002,unproven
+"mangrove paper case, strict: $100/ha tranche, no upkeep, no land cost",15.9,0.131,110,3.027,unproven
+"mangrove paper case, carbonate counted: $100/ha, no methane, no losses, no delay",6.2,0.311,100,5.775,unproven
+iroko worst: rock calcium only,14830293.5,0.0,3000,0.001,unproven
+iroko central: half of all calcium supply,217950.7,0.005,2000,0.006,unproven
+iroko best: all calcium supply captured,19186.4,0.011,1000,0.011,unproven
+mangrove: carbonate-counted uptake corrected for mineral carbon (figure shows 12),5.77,,,,
+"mangrove: measured mean methane, t CO2e/ha/yr",0.67,,,,
+iroko: kg CO2 per tree per year at the measured tree,21.1,,,,
+iroko: hectares of full calcium supply one such tree needs,1.86,,,,
+"mangrove: present value of all costs per ha allowed at $5, $3 fee, best strict gain",45,,,,
+"mangrove: present value of all costs per ha allowed at $10, $3 fee, best strict gain",156,,,,
+"mangrove: present value of all costs per ha allowed at $20, $3 fee, best strict gain",379,,,,
+irrigation leaching: m3 of extra water per t CO2,2272,,,,
+irrigation leaching: water price that uses up $5 ($/m3),0.0022,,,,

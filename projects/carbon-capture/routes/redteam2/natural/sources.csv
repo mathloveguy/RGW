@@ -1,0 +1,14 @@
+key,url,what_was_read,date_opened,status
+ns2023,https://www.nature.com/articles/s41893-023-01128-2,PDF text; Fig. 4 read by eye from a rendered page; restoration cost paragraph,2026-12-31,opened
+reith2023,https://www.nature.com/articles/s41467-023-44037-w,"PDF text: abstract, Fig. 4, implications",2026-12-31,opened
+cail2011,https://bg.copernicus.org/articles/8/1755/2011/bg-8-1755-2011.pdf,"PDF text: abstract, calcium source, discussion",2026-12-31,opened
+thesis,https://libra.unine.ch/bitstreams/de9c4f2e-864c-4c38-8efa-a0734d049b22/download,"PDF text of the 2005 doctoral thesis: abstract, sections 5.4.1-5.4.4 (carbonate mass, calcium supply, tree age, trees per ha)",2026-12-31,opened
+cail2004,https://doc.rero.ch/record/313033/files/114_2004_Article_512.pdf,server error 503; replaced by the thesis,2026-12-31,could_not_open
+mongabay,https://news.mongabay.com/short-article/how-much-does-it-cost-to-restore-a-mangrove-forest/,"median $8,143/ha, range from $9 (news account of Goto 2025); 403 to the checker",2026-12-31,opened by first session only
+goto,https://zenodo.org/records/15786388,"data files: project database (256 projects), areacurve.csv (modeled area by cost, with and without opportunity cost), READ_ME; paper itself not opened",2026-12-31,opened (data only)
+methane,https://pmc.ncbi.nlm.nih.gov/articles/PMC6007160/,full text: mean flux and GWP100 global total; doi 10.1126/sciadv.aao4985,2026-12-31,opened
+survival,https://conservationevidencejournal.com/individual-study/6979,"summary of Bayraktarov 2016: 51% mean survival, 0-95%+ range; original not opened",2026-12-31,opened (secondary summary)
+marsh2026,https://egusphere.copernicus.org/preprints/2026/egusphere-2026-5782/egusphere-2026-5782.pdf,abstract: marsh alkalinity export 3.9 +- 1.4 mmol/m2/day; preprint,2026-12-31,opened
+pyrite,https://ui.adsabs.harvard.edu/abs/2021GBioC..3506785R,"pyrite-linked alkalinity about 3 mol/m2/yr, search summary",2026-12-31,search_summary_only
+li2015,https://agupubs.onlinelibrary.wiley.com/doi/10.1002/2015GL064222,403; only the Crossref abstract and press accounts seen,2026-12-31,could_not_open
+schlesinger,https://deepblue.lib.umich.edu/bitstream/2027.42/95356/1/gbc1382.pdf,irrigation carbonate releases CO2; secondhand figures in a search summary,2026-12-31,search_summary_only

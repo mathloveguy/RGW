@@ -2,7 +2,7 @@
 
 **Short answer: not with anything we examined.** Nothing with a known site reaches $5 a tonne on figures rebuilt by a second AI model. The one rebuilt route below $5 that pays for its own material handling is a hypothetical [wastewater site](replication/effluent/README.md) over five times larger than any we could document. With every main input favorable, the next lowest are about $13-20 for [thin waste lime](replication/reconcile_lime/README.md), $13-17 for [leachate](replication/leachate/README.md), $13-35 for unlined [lime pools](pools/README.md) and $17 for [farm microbes](replication/microbial/README.md), whose effect is unproven; every other figure below $5, ocean iron included, is a paper case, a partial cost or not durable removal from air. Machines that need no scarce waste cost, on [middle assumptions](frontier/README.md), about $250 (hydroxide and kiln) or $370 (solid amine); $165 with every input favorable; and $390 on documented values for the cheaper design. No plant has shown any of this. It is one night of AI desk work: nothing was measured and no expert has checked it. Your decisions are under [What to do next](#what-to-do-next).
 
-31 December 2026. Two AI models wrote the 68 notes listed in the [index](INDEX.md), and cross-checked most of them. Experts should start with the [review packet](review/README.md).
+31 December 2026. Two AI models wrote the 70 notes listed in the [index](INDEX.md), and cross-checked most of them. Experts should start with the [review packet](review/README.md).
 
 **How to read the costs.** They are US dollars per net tonne of CO2 taken from ambient air and stored, before subsidies, credits or product revenue. Each is an AI model result unless marked otherwise. Capital is charged at 7.5% a year, which [favors every route](ancillary/README.md). Storage class A lasts at least 1,000 years, B 100-1,000, C less. The cases are:
 
@@ -18,11 +18,11 @@ The machines are:
 - **Hydroxide film:** the same liquid as a thin film, renewed with waste lime, which keeps the CO2 as a solid.
 - **Humidity swing:** a resin takes up CO2 when dry and releases it when wet, here into mineral waste.
 
-**Which figures this page uses.** Where a second model rebuilt a figure, this page uses the settled one, in 2025 dollars. The original notes keep their own, mostly lower figures; [how this was checked](#how-this-was-checked-and-limits) shows the largest changes. Forest regrowth is the one route in the table still on first-pass figures.
+**Which figures this page uses.** Where a second model rebuilt a figure, this page uses the settled one, in 2025 dollars. The original notes keep their own, mostly lower figures; [how this was checked](#how-this-was-checked-and-limits) shows the largest changes. Forest regrowth, red mud and mangroves are the routes in the table still on first-pass figures.
 
 ## The answer
 
-1. **No route with a known site removes CO2 from ambient air and stores it durably for $5 or less**, in the documented, central or best case. This does not prove that none can. A [completeness audit](coverage/README.md), a [second sweep](sweep/README.md) and a [last adversarial attempt](redteam/README.md) found none. No [published source](claims/README.md) found shows a measured all-in cost at or below $5. Confidence levels are AI judgment.
+1. **No route with a known site removes CO2 from ambient air and stores it durably for $5 or less**, in the documented, central or best case. This does not prove that none can. A [completeness audit](coverage/README.md), a [second sweep](sweep/README.md) and two adversarial rounds ([first](redteam/README.md); second, [industrial](redteam2/industrial/README.md) and [natural](redteam2/natural/README.md)) found none. No [published source](claims/README.md) found shows a measured all-in cost at or below $5. Confidence levels are AI judgment.
    - *Machines: high confidence, for the designs examined.* Even on the most favorable inputs, our models give [$37](replication/reconcile_lowest/README.md) for capture alone, before storage and monitoring, or [$135](replication/reconcile_amine/README.md) without scarce waste.
    - *Waste and biological routes: moderate confidence.* Sites, uptake data and lawful practice are missing, and moving material is costly.
 2. **Only one rebuilt route stays at or below $10 with the project paying its own handling, and it has no site.** The lowest cases, with every main input favorable, are:
@@ -58,6 +58,7 @@ The machines are:
 | Old lime heaps tilled in place | about 5,600 | about 240 | 22 humid; 26 dry | 0.01-0.1 | A | [rebuilt](replication/limeyards/README.md) |
 | Tailings of one idle mine: thinner layers; tilled; enzyme or microbes | over 1,000; no useful removal; none | 350 (220-865); 420; none shown | 33 (26-66); 44; 33, paper case | 0.01-0.035 if the mine reopens | A | [rebuilt](replication/tailings/README.md) |
 | Estonian oil-shale ash, worked in place | no useful removal | about 370 (200-420) | about 36 (28-67) | 0.006 central, 0.03 best; hypothetical | A | [rebuilt](replication/ash/README.md) |
+| Red mud (bauxite residue) farmed where it is not now | 1,930 | 310 | 20, an unmeasured ceiling | 0.004 central, 0.04 best; 0 documented | A for calcite; not shown for dissolved soda | [checked](redteam2/industrial/README.md) |
 | Ground slag in a power-station cooling outfall | none for an outfall | about 168 (122-332); about 210 in Korea | about 39 (33-83) | 0.03-0.08 per outfall | A | [reconciled](replication/reconcile_slag/README.md#the-cooling-water-variant) |
 | Lime spread thinly and re-fired in a capturing kiln | 1,018 | 421 | 186 | 1, modeled | A | [rebuilt](replication/looping/README.md) |
 | Quarry fines in rivers | net source | none can be given; about 470-810 | 25-43 | 0.05, assumed | A | [rebuilt](replication/riverfines/README.md) |
@@ -67,6 +68,7 @@ The machines are:
 | Field-kiln biochar | 470-1,071, or no removal | 112 | 22; 26-39 with more soot or methane | 1, assumed | B | [rebuilt](replication/biomass/README.md) |
 | Ocean iron, 100-year count | no removal | 161 | 16 | not established | B for the counted share, mostly C | [rebuilt](replication/ocean/README.md) |
 | Ocean phosphate, if nitrogen fixers respond as assumed | none shown | 107 | 34 | not established | B in one model | [rebuilt](replication/ocean/README.md) |
+| Mangroves restored for alkalinity export | no net removal | 1,150 | 49, on a modeled gain | 0.37 central, 0.24 best | unproven | [checked](redteam2/natural/README.md) |
 | Forest regrowth | one project 10.7-11.8 | none given | 5 or less in a model | 40-70 modeled | C, which does not count under the test | [not rebuilt](bio/README.md) |
 
 ## Why: the cost limits
@@ -167,7 +169,7 @@ Each note was written by one Claude model and attacked by the other, unless the 
 
 **Not rebuilt**, and why each matters little: [forest and soil carbon](bio/README.md) (class C does not count); the [sweep's](sweep/README.md) first-pass screens (none passes $5); soda-lake brine and demolition-concrete fines in [hybrids](hybrids/README.md) and [korea](korea/README.md) (their notes put the credible figures at about $30 and $115); [tilled steel slag](inplace/README.md) ($220 central, $24 favorable); and tilling of other mine wastes (the rebuilt case costs $44 at best).
 
-An audit made [222 comparisons](consistency.csv) between notes: 34 agree, 42 differ for a stated reason, 143 are superseded and marked so, and 3 remain open. None of the 3 changes the $5 answer. A [harness](verify_all.py) reruns every script: [63 of 64](summary.csv) reproduce their files, and the other writes nothing until its data file is supplied. The merged ledger has 617 rows from 53 notes; [231](superseded.csv) are marked as replaced by a later rebuild.
+An audit made [222 comparisons](consistency.csv) between notes: 34 agree, 42 differ for a stated reason, 143 are superseded and marked so, and 3 remain open. None of the 3 changes the $5 answer. A second adversarial round priced five unexamined routes, each checked by the other model; none reached $20 or less on evidence. A [harness](verify_all.py) reruns every script: [65 of 66](summary.csv) reproduce their files, and the other writes nothing until its data file is supplied. The merged ledger has 635 rows from 55 notes; [231](superseded.csv) are marked as replaced by a later rebuild.
 
 - **This is weak verification.** Two models from one developer may share blind spots, and most uptake figures are assumed.
 - **The corrections were large.** At best, solid amine went from $90 to $165 and thin lime from $5.1 to $12.7. The [review packet](review/README.md) lists every change.
