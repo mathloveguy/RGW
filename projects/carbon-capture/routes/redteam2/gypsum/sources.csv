@@ -1,0 +1,9 @@
+key,url,what_was_read,date_opened,status
+bray,https://eprints.whiterose.ac.uk/id/eprint/124757/8/acs.est.pdf,"Open-access article PDF (CC BY), extracted text searched; introduction, methods on the plots and the carbon results read: 3 % gypsum to 30 cm, TIC 1.5 % in top 10 cm, under 0.5 % untreated, no difference below 10 cm. Figures and supplement not opened",2026-12-31,opened
+rij,https://international-aluminium.org/wp-content/uploads/2026/01/Bauxite-White-Paper-FINAL.pdf,"Extracted text searched; gypsum paragraph read: 3.9 t gypsum per t CO2, $24-40 per t delivered in the US, 40 kg CO2e per t",2026-12-31,opened
+usgs,https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-gypsum.pdf,"Extracted text searched: crude gypsum f.o.b. mine $13 per t in 2024",2026-12-31,opened
+han,https://doi.org/10.1016/j.jhazmat.2016.12.020,"Abstract only, through PubMed: outdoor pilot; added calcium led to calcite from atmospheric CO2; no tonnage in the abstract",2026-12-31,opened (abstract only)
+hull,https://hull-repository.worktribe.com/OutputFile/1133824,"Repository file returned 403; not used",2026-12-31,could_not_open
+n_anc,../../replication/ancillary/README.md,"Sibling note: in-place monitoring and registry at 100 kt/y and fixed shares",2026-12-31,opened
+n_ind,../industrial/README.md,"Sibling note: liquor uptake, site tonnages 1.37-3.6 Mt/y, dry tonnes per hectare, passes and prices",2026-12-31,opened
+n_chal,../../challenge/README.md,"Sibling note: load and haul at $1.31 per tonne",2026-12-31,opened

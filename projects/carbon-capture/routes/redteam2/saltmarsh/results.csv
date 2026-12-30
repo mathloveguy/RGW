@@ -1,0 +1,15 @@
+case,capex_usd_per_ha,gain_t_co2_per_ha_yr,discounted_gross_t_per_ha,discounted_net_t_per_ha,usd_per_net_t,mt_co2_per_yr,class
+worst,192186,0.11,0.3,-2.4,no net removal,0,unproven
+central,46800,0.36,2.2,0.4,135017,0.02,unproven
+best defensible,8234,1.69,14.0,13.3,687,0.49,unproven
+"favorable, all export counted (carbonate dissolution included)",8234,4.63,38.3,37.7,245,1.4,unproven
+"best, soil organic carbon also counted",8234,5.39,44.7,44.0,210,1.63,C
+"PAPER CASE: cheapest scheme, all export, no upkeep, monitoring, lag or losses",2925,4.63,54.6,54.6,57,1.76,unproven
+"present value of all costs per ha allowed at $5, best gain",27,,,,,,
+"present value of all costs per ha allowed at $10, best gain",93,,,,,,
+"present value of all costs per ha allowed at $20, best gain",227,,,,,,
+"present value of best-case upkeep and monitoring, $/ha",886,,,,,,
+"soil organic carbon gain, t CO2/ha/yr",3.7,,,,,,
+"all measured marsh export as CO2, t/ha/yr (median)",3.21,,,,,,
+"signal: alkalinity rise in ebb water, micromol/L, 25 mmol/m2/day over 1 m3/m2/day of tide",25,,,,,,
+"signal as share of seawater alkalinity (2,350), percent",1.1,,,,,,

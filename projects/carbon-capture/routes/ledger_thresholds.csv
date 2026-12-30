@@ -69,7 +69,8 @@ as written,all,50,26,frontier,18,frontier A18,Alkaline effluent no longer neutra
 as written,all,50,27,frontier,6,frontier A06,Unground steel slag on a macro-tidal shore,34.4,1,410.77436,A,synthesis of notes; scale assumed,,replication/reconcile_slag
 as written,all,50,28,levers,9,levers synthesis,"(c) humidity-swing resin, mineral sink, best",34.5,0.15,410.92436,A,AI synthesis of AI calculations,,replication/reconcile_lowest
 as written,all,50,29,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,410.95436,A,AI calculation on lab-based gain,,
-as written,all,50,30,frontier,38,frontier BC1,Iron fertilization of the Antarctic shelf,49.3,1.1,412.05436,B-C,synthesis of notes; scale extrapolated,,replication/ocean
+as written,all,50,30,redteam2/gypsum,3,redteam2/gypsum,gypsum spread on bauxite residue: best,43.8,0.01956,410.97392,A for calcite that stays,AI calculation,,
+as written,all,50,31,frontier,38,frontier BC1,Iron fertilization of the Antarctic shelf,49.3,1.1,412.07392,B-C,synthesis of notes; scale extrapolated,,replication/ocean
 as written,all,100,1,replication/effluent,9,replication/effluent,blind best 500000 net t/yr (verra),0.99,0.5,0.5,A,AI model (superseded by check rows),paper case,replication/effluent
 as written,all,100,2,replication/ocean,3,replication/ocean,iron-best-frozen,1.13,1,1.5,B for the minority still out at 100 y; C for most exported carbon,AI calculation,paper case,replication/ocean
 as written,all,100,3,microbial,20,microbial,"STACKED best case, not evidence, true uptake 7.49 t CO2/ha/y",1.9,1,2.5,A if silicate-sourced; otherwise not removal,"uptake is authors' upper limit, seller-funded field trial",stacked best case,replication/microbial
@@ -99,18 +100,20 @@ as written,all,100,26,frontier,18,frontier A18,Alkaline effluent no longer neutr
 as written,all,100,27,frontier,6,frontier A06,Unground steel slag on a macro-tidal shore,34.4,1,410.77436,A,synthesis of notes; scale assumed,,replication/reconcile_slag
 as written,all,100,28,levers,9,levers synthesis,"(c) humidity-swing resin, mineral sink, best",34.5,0.15,410.92436,A,AI synthesis of AI calculations,,replication/reconcile_lowest
 as written,all,100,29,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,410.95436,A,AI calculation on lab-based gain,,
-as written,all,100,30,frontier,38,frontier BC1,Iron fertilization of the Antarctic shelf,49.3,1.1,412.05436,B-C,synthesis of notes; scale extrapolated,,replication/ocean
-as written,all,100,31,frontier,1,frontier A01,Fresh carbide lime spread in thin layers,51.6,0.21,412.26436,A,synthesis of notes; scale assumed,,replication/reconcile_lime
-as written,all,100,32,korea,5,korea,Landfilled coal ash,55,0.036,412.30036,A,sibling model applied to Korean statistics,,
-as written,all,100,33,frontier,34,frontier B02,Burial of purchased biomass residue,55.1,1000,1412.30036,B,synthesis of notes; scale extrapolated,,replication/biomass
-as written,all,100,34,frontier,3,frontier A03,Carbide-lime slurry in shallow pools,57.6,1,1413.30036,A,synthesis of notes; scale assumed,,pools
-as written,all,100,35,frontier,44,frontier N05,Seeded microbes on cropland (fuller note),62.5,1,1414.30036,A,synthesis of notes; scale assumed,,replication/microbial
-as written,all,100,36,frontier,2,frontier A02,Old carbide-lime yards tilled in place,76.8,0.034,1414.33436,A,synthesis of notes; scale assumed,,replication/limeyards
-as written,all,100,37,replication/reconcile_amine,11,replication/reconcile_amine,"solid amine, EXTREME COMBINATION, not defended: 5-year sorbent with Academies' low contactor and fan power, all-in",81,1,1415.33436,A,AI reconciliation of two AI desk estimates,,
-as written,all,100,38,frontier,5,frontier A05,Steel slag fines dosed to power-plant cooling water,86.3,0.39,1415.72436,A,synthesis of notes; scale assumed,,replication/reconcile_slag
-as written,all,100,39,replication/biomass,1,replication/biomass,wood in a clay-capped vault,91.2,1,1416.72436,B,AI model on published inputs,,
-as written,all,100,40,biochar,1,biochar,"artisan kiln, class B",100,0.2,1416.92436,B,"AI model on field emission data, published fees, assumed labour",,replication/biomass
-as written,all,100,41,claims,4,DACCS,Gt-scale learning forecast (Young),100,1000,2416.92436,A,model,,
+as written,all,100,30,redteam2/gypsum,3,redteam2/gypsum,gypsum spread on bauxite residue: best,43.8,0.01956,410.97392,A for calcite that stays,AI calculation,,
+as written,all,100,31,frontier,38,frontier BC1,Iron fertilization of the Antarctic shelf,49.3,1.1,412.07392,B-C,synthesis of notes; scale extrapolated,,replication/ocean
+as written,all,100,32,frontier,1,frontier A01,Fresh carbide lime spread in thin layers,51.6,0.21,412.28392,A,synthesis of notes; scale assumed,,replication/reconcile_lime
+as written,all,100,33,korea,5,korea,Landfilled coal ash,55,0.036,412.31992,A,sibling model applied to Korean statistics,,
+as written,all,100,34,frontier,34,frontier B02,Burial of purchased biomass residue,55.1,1000,1412.31992,B,synthesis of notes; scale extrapolated,,replication/biomass
+as written,all,100,35,redteam2/saltmarsh,6,redteam2/saltmarsh,"PAPER CASE: cheapest scheme, all export, no upkeep, monitoring, lag or losses",57,1.76,1414.07992,unproven,AI calculation on field exports,,
+as written,all,100,36,frontier,3,frontier A03,Carbide-lime slurry in shallow pools,57.6,1,1415.07992,A,synthesis of notes; scale assumed,,pools
+as written,all,100,37,frontier,44,frontier N05,Seeded microbes on cropland (fuller note),62.5,1,1416.07992,A,synthesis of notes; scale assumed,,replication/microbial
+as written,all,100,38,frontier,2,frontier A02,Old carbide-lime yards tilled in place,76.8,0.034,1416.11392,A,synthesis of notes; scale assumed,,replication/limeyards
+as written,all,100,39,replication/reconcile_amine,11,replication/reconcile_amine,"solid amine, EXTREME COMBINATION, not defended: 5-year sorbent with Academies' low contactor and fan power, all-in",81,1,1417.11392,A,AI reconciliation of two AI desk estimates,,
+as written,all,100,40,frontier,5,frontier A05,Steel slag fines dosed to power-plant cooling water,86.3,0.39,1417.50392,A,synthesis of notes; scale assumed,,replication/reconcile_slag
+as written,all,100,41,replication/biomass,1,replication/biomass,wood in a clay-capped vault,91.2,1,1418.50392,B,AI model on published inputs,,
+as written,all,100,42,biochar,1,biochar,"artisan kiln, class B",100,0.2,1418.70392,B,"AI model on field emission data, published fees, assumed labour",,replication/biomass
+as written,all,100,43,claims,4,DACCS,Gt-scale learning forecast (Young),100,1000,2418.70392,A,model,,
 as written,all,200,1,replication/effluent,9,replication/effluent,blind best 500000 net t/yr (verra),0.99,0.5,0.5,A,AI model (superseded by check rows),paper case,replication/effluent
 as written,all,200,2,replication/ocean,3,replication/ocean,iron-best-frozen,1.13,1,1.5,B for the minority still out at 100 y; C for most exported carbon,AI calculation,paper case,replication/ocean
 as written,all,200,3,microbial,20,microbial,"STACKED best case, not evidence, true uptake 7.49 t CO2/ha/y",1.9,1,2.5,A if silicate-sourced; otherwise not removal,"uptake is authors' upper limit, seller-funded field trial",stacked best case,replication/microbial
@@ -140,31 +143,33 @@ as written,all,200,26,frontier,18,frontier A18,Alkaline effluent no longer neutr
 as written,all,200,27,frontier,6,frontier A06,Unground steel slag on a macro-tidal shore,34.4,1,410.77436,A,synthesis of notes; scale assumed,,replication/reconcile_slag
 as written,all,200,28,levers,9,levers synthesis,"(c) humidity-swing resin, mineral sink, best",34.5,0.15,410.92436,A,AI synthesis of AI calculations,,replication/reconcile_lowest
 as written,all,200,29,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,410.95436,A,AI calculation on lab-based gain,,
-as written,all,200,30,frontier,38,frontier BC1,Iron fertilization of the Antarctic shelf,49.3,1.1,412.05436,B-C,synthesis of notes; scale extrapolated,,replication/ocean
-as written,all,200,31,frontier,1,frontier A01,Fresh carbide lime spread in thin layers,51.6,0.21,412.26436,A,synthesis of notes; scale assumed,,replication/reconcile_lime
-as written,all,200,32,korea,5,korea,Landfilled coal ash,55,0.036,412.30036,A,sibling model applied to Korean statistics,,
-as written,all,200,33,frontier,34,frontier B02,Burial of purchased biomass residue,55.1,1000,1412.30036,B,synthesis of notes; scale extrapolated,,replication/biomass
-as written,all,200,34,frontier,3,frontier A03,Carbide-lime slurry in shallow pools,57.6,1,1413.30036,A,synthesis of notes; scale assumed,,pools
-as written,all,200,35,frontier,44,frontier N05,Seeded microbes on cropland (fuller note),62.5,1,1414.30036,A,synthesis of notes; scale assumed,,replication/microbial
-as written,all,200,36,frontier,2,frontier A02,Old carbide-lime yards tilled in place,76.8,0.034,1414.33436,A,synthesis of notes; scale assumed,,replication/limeyards
-as written,all,200,37,replication/reconcile_amine,11,replication/reconcile_amine,"solid amine, EXTREME COMBINATION, not defended: 5-year sorbent with Academies' low contactor and fan power, all-in",81,1,1415.33436,A,AI reconciliation of two AI desk estimates,,
-as written,all,200,38,frontier,5,frontier A05,Steel slag fines dosed to power-plant cooling water,86.3,0.39,1415.72436,A,synthesis of notes; scale assumed,,replication/reconcile_slag
-as written,all,200,39,replication/biomass,1,replication/biomass,wood in a clay-capped vault,91.2,1,1416.72436,B,AI model on published inputs,,
-as written,all,200,40,biochar,1,biochar,"artisan kiln, class B",100,0.2,1416.92436,B,"AI model on field emission data, published fees, assumed labour",,replication/biomass
-as written,all,200,41,claims,4,DACCS,Gt-scale learning forecast (Young),100,1000,2416.92436,A,model,,
-as written,all,200,42,frontier,42,frontier N02,Catalyst for native silicate weathering,103,2,2418.92436,A,synthesis of notes; scale assumed,,
-as written,all,200,43,frontier,4,frontier A04,Hydroxide film regenerated with waste lime,117.6,0.15,2419.07436,A,synthesis of notes; scale assumed,,replication/reconcile_lowest
-as written,all,200,44,replication/croprock,3,replication/croprock,best-defensible,127,1,2420.07436,A,"AI calculation on field, model and assumed inputs, checked",,
-as written,all,200,45,redteam3/engineered,4,redteam3/engineered,Electro-base from desalination brine to the sea: corner,128,0.2,2420.27436,A if the alkalinity stays dissolved,AI calculation,,
-as written,all,200,46,frontier,13,frontier A13,Oil-shale and high-lime ash tilled,134.7,0.016,2420.29036,A,synthesis of notes; scale documented (named site),,replication/ash
-as written,all,200,47,replication/reconcile_machine,7,replication/reconcile_machine,"hydroxide and calcium loop, reconciled, best on paper, capture only",142.2,1,2421.29036,A,AI reconciliation of two AI desk estimates,,
-as written,all,200,48,frontier,43,frontier N03,Trees that deposit soil carbonate,153,0.2,2421.49036,B,synthesis of notes; scale assumed,,
-as written,all,200,49,frontier,27,frontier A27,Sorbent or solvent machines with geologic storage,158.1,1000,3421.49036,A,synthesis of notes; scale extrapolated,,replication/reconcile_machine
-as written,all,200,50,frontier,21,frontier A21,River alkalinity dosing with bought rock,159.9,0.011,3421.50136,A,synthesis of notes; scale documented (contract),,
-as written,all,200,51,bio,10,ocean iron,deployment models,180,1,3422.50136,B-C [A],model; no commercial programme,,
-as written,all,200,52,replication/looping,3,replication/looping,caoh2_oxyfuel_best,186.1,1,3423.50136,A,AI desk calculation on lab rates and paper plant costs,,
-as written,all,200,53,frontier,25,frontier A25,Crushed silicate on cropland,186.5,500,3923.50136,A,synthesis of notes; scale extrapolated,,replication/croprock
-as written,all,200,54,frontier,9,frontier A09,Humidity-swing resin feeding slag fines,192.5,0.15,3923.65136,A,synthesis of notes; scale assumed,,replication/reconcile_lowest
+as written,all,200,30,redteam2/gypsum,3,redteam2/gypsum,gypsum spread on bauxite residue: best,43.8,0.01956,410.97392,A for calcite that stays,AI calculation,,
+as written,all,200,31,frontier,38,frontier BC1,Iron fertilization of the Antarctic shelf,49.3,1.1,412.07392,B-C,synthesis of notes; scale extrapolated,,replication/ocean
+as written,all,200,32,frontier,1,frontier A01,Fresh carbide lime spread in thin layers,51.6,0.21,412.28392,A,synthesis of notes; scale assumed,,replication/reconcile_lime
+as written,all,200,33,korea,5,korea,Landfilled coal ash,55,0.036,412.31992,A,sibling model applied to Korean statistics,,
+as written,all,200,34,frontier,34,frontier B02,Burial of purchased biomass residue,55.1,1000,1412.31992,B,synthesis of notes; scale extrapolated,,replication/biomass
+as written,all,200,35,redteam2/saltmarsh,6,redteam2/saltmarsh,"PAPER CASE: cheapest scheme, all export, no upkeep, monitoring, lag or losses",57,1.76,1414.07992,unproven,AI calculation on field exports,,
+as written,all,200,36,frontier,3,frontier A03,Carbide-lime slurry in shallow pools,57.6,1,1415.07992,A,synthesis of notes; scale assumed,,pools
+as written,all,200,37,frontier,44,frontier N05,Seeded microbes on cropland (fuller note),62.5,1,1416.07992,A,synthesis of notes; scale assumed,,replication/microbial
+as written,all,200,38,frontier,2,frontier A02,Old carbide-lime yards tilled in place,76.8,0.034,1416.11392,A,synthesis of notes; scale assumed,,replication/limeyards
+as written,all,200,39,replication/reconcile_amine,11,replication/reconcile_amine,"solid amine, EXTREME COMBINATION, not defended: 5-year sorbent with Academies' low contactor and fan power, all-in",81,1,1417.11392,A,AI reconciliation of two AI desk estimates,,
+as written,all,200,40,frontier,5,frontier A05,Steel slag fines dosed to power-plant cooling water,86.3,0.39,1417.50392,A,synthesis of notes; scale assumed,,replication/reconcile_slag
+as written,all,200,41,replication/biomass,1,replication/biomass,wood in a clay-capped vault,91.2,1,1418.50392,B,AI model on published inputs,,
+as written,all,200,42,biochar,1,biochar,"artisan kiln, class B",100,0.2,1418.70392,B,"AI model on field emission data, published fees, assumed labour",,replication/biomass
+as written,all,200,43,claims,4,DACCS,Gt-scale learning forecast (Young),100,1000,2418.70392,A,model,,
+as written,all,200,44,frontier,42,frontier N02,Catalyst for native silicate weathering,103,2,2420.70392,A,synthesis of notes; scale assumed,,
+as written,all,200,45,frontier,4,frontier A04,Hydroxide film regenerated with waste lime,117.6,0.15,2420.85392,A,synthesis of notes; scale assumed,,replication/reconcile_lowest
+as written,all,200,46,replication/croprock,3,replication/croprock,best-defensible,127,1,2421.85392,A,"AI calculation on field, model and assumed inputs, checked",,
+as written,all,200,47,redteam3/engineered,4,redteam3/engineered,Electro-base from desalination brine to the sea: corner,128,0.2,2422.05392,A if the alkalinity stays dissolved,AI calculation,,
+as written,all,200,48,frontier,13,frontier A13,Oil-shale and high-lime ash tilled,134.7,0.016,2422.06992,A,synthesis of notes; scale documented (named site),,replication/ash
+as written,all,200,49,replication/reconcile_machine,7,replication/reconcile_machine,"hydroxide and calcium loop, reconciled, best on paper, capture only",142.2,1,2423.06992,A,AI reconciliation of two AI desk estimates,,
+as written,all,200,50,frontier,43,frontier N03,Trees that deposit soil carbonate,153,0.2,2423.26992,B,synthesis of notes; scale assumed,,
+as written,all,200,51,frontier,27,frontier A27,Sorbent or solvent machines with geologic storage,158.1,1000,3423.26992,A,synthesis of notes; scale extrapolated,,replication/reconcile_machine
+as written,all,200,52,frontier,21,frontier A21,River alkalinity dosing with bought rock,159.9,0.011,3423.28092,A,synthesis of notes; scale documented (contract),,
+as written,all,200,53,bio,10,ocean iron,deployment models,180,1,3424.28092,B-C [A],model; no commercial programme,,
+as written,all,200,54,replication/looping,3,replication/looping,caoh2_oxyfuel_best,186.1,1,3425.28092,A,AI desk calculation on lab rates and paper plant costs,,
+as written,all,200,55,frontier,25,frontier A25,Crushed silicate on cropland,186.5,500,3925.28092,A,synthesis of notes; scale extrapolated,,replication/croprock
+as written,all,200,56,frontier,9,frontier A09,Humidity-swing resin feeding slag fines,192.5,0.15,3925.43092,A,synthesis of notes; scale assumed,,replication/reconcile_lowest
 as written,durability_A,5,1,replication/effluent,9,replication/effluent,blind best 500000 net t/yr (verra),0.99,0.5,0.5,A,AI model (superseded by check rows),paper case,replication/effluent
 as written,durability_A,5,2,challenge,2,challenge,Acetylene-lime slurry into shallow pools,2.7,1,1.5,A,AI calculation; PAPER CASE at the low end,paper case,pools
 as written,durability_A,5,3,pools,8,pools,PAPER CASE (superseded): earlier shallow-pool figure rebuilt,2.7,1,2.5,A,PAPER CASE; AI calculation,paper case,pools
@@ -345,6 +350,7 @@ current,all,50,15,replication/limeyards,8,replication/limeyards,check best humid
 current,all,50,16,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,420.00236,A,AI calculation,,
 current,all,50,17,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,420.03236,A,AI calculation on lab-based gain,,
 current,all,50,18,inplace,4,in-place,"steel_slag, tilled, best",39.6,0.026,420.05836,A,model on assumed site,,
+current,all,50,19,redteam2/gypsum,3,redteam2/gypsum,gypsum spread on bauxite residue: best,43.8,0.01956,420.07792,A for calcite that stays,AI calculation,,
 current,all,100,1,replication/effluent,18,replication/effluent,check best 500000 net t/yr (puro; consent granted),3.56,0.5,0.5,A,AI model,paper case,
 current,all,100,2,challenge,5,challenge,Lake Van overflow tunnel to the Tigris,3.9,15,15.5,A,AI calculation; PAPER CASE at the low end,paper case,
 current,all,100,3,replication/reconcile_slag,4,replication/reconcile_slag,"PAPER CASE: slag on tidal shore, reconciled, all handling free, 50% reacts, 1 Mt/y; monitoring only",4.2,1,16.5,A,AI reconciliation of two AI desk estimates,paper case,
@@ -363,10 +369,12 @@ current,all,100,15,replication/limeyards,8,replication/limeyards,check best humi
 current,all,100,16,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,420.00236,A,AI calculation,,
 current,all,100,17,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,420.03236,A,AI calculation on lab-based gain,,
 current,all,100,18,inplace,4,in-place,"steel_slag, tilled, best",39.6,0.026,420.05836,A,model on assumed site,,
-current,all,100,19,korea,5,korea,Landfilled coal ash,55,0.036,420.09436,A,sibling model applied to Korean statistics,,
-current,all,100,20,replication/reconcile_amine,11,replication/reconcile_amine,"solid amine, EXTREME COMBINATION, not defended: 5-year sorbent with Academies' low contactor and fan power, all-in",81,1,421.09436,A,AI reconciliation of two AI desk estimates,,
-current,all,100,21,replication/biomass,1,replication/biomass,wood in a clay-capped vault,91.2,1,422.09436,B,AI model on published inputs,,
-current,all,100,22,claims,4,DACCS,Gt-scale learning forecast (Young),100,1000,1422.09436,A,model,,
+current,all,100,19,redteam2/gypsum,3,redteam2/gypsum,gypsum spread on bauxite residue: best,43.8,0.01956,420.07792,A for calcite that stays,AI calculation,,
+current,all,100,20,korea,5,korea,Landfilled coal ash,55,0.036,420.11392,A,sibling model applied to Korean statistics,,
+current,all,100,21,redteam2/saltmarsh,6,redteam2/saltmarsh,"PAPER CASE: cheapest scheme, all export, no upkeep, monitoring, lag or losses",57,1.76,421.87392,unproven,AI calculation on field exports,,
+current,all,100,22,replication/reconcile_amine,11,replication/reconcile_amine,"solid amine, EXTREME COMBINATION, not defended: 5-year sorbent with Academies' low contactor and fan power, all-in",81,1,422.87392,A,AI reconciliation of two AI desk estimates,,
+current,all,100,23,replication/biomass,1,replication/biomass,wood in a clay-capped vault,91.2,1,423.87392,B,AI model on published inputs,,
+current,all,100,24,claims,4,DACCS,Gt-scale learning forecast (Young),100,1000,1423.87392,A,model,,
 current,all,200,1,replication/effluent,18,replication/effluent,check best 500000 net t/yr (puro; consent granted),3.56,0.5,0.5,A,AI model,paper case,
 current,all,200,2,challenge,5,challenge,Lake Van overflow tunnel to the Tigris,3.9,15,15.5,A,AI calculation; PAPER CASE at the low end,paper case,
 current,all,200,3,replication/reconcile_slag,4,replication/reconcile_slag,"PAPER CASE: slag on tidal shore, reconciled, all handling free, 50% reacts, 1 Mt/y; monitoring only",4.2,1,16.5,A,AI reconciliation of two AI desk estimates,paper case,
@@ -385,19 +393,21 @@ current,all,200,15,replication/limeyards,8,replication/limeyards,check best humi
 current,all,200,16,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,420.00236,A,AI calculation,,
 current,all,200,17,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,420.03236,A,AI calculation on lab-based gain,,
 current,all,200,18,inplace,4,in-place,"steel_slag, tilled, best",39.6,0.026,420.05836,A,model on assumed site,,
-current,all,200,19,korea,5,korea,Landfilled coal ash,55,0.036,420.09436,A,sibling model applied to Korean statistics,,
-current,all,200,20,replication/reconcile_amine,11,replication/reconcile_amine,"solid amine, EXTREME COMBINATION, not defended: 5-year sorbent with Academies' low contactor and fan power, all-in",81,1,421.09436,A,AI reconciliation of two AI desk estimates,,
-current,all,200,21,replication/biomass,1,replication/biomass,wood in a clay-capped vault,91.2,1,422.09436,B,AI model on published inputs,,
-current,all,200,22,claims,4,DACCS,Gt-scale learning forecast (Young),100,1000,1422.09436,A,model,,
-current,all,200,23,frontier,42,frontier N02,Catalyst for native silicate weathering,103,2,1424.09436,A,synthesis of notes; scale assumed,,
-current,all,200,24,minerals,8,minerals,crushed returned or demolition concrete on fields,115,3,1427.09436,A/B,measured field (10 months),,
-current,all,200,25,replication/croprock,3,replication/croprock,best-defensible,127,1,1428.09436,A,"AI calculation on field, model and assumed inputs, checked",,
-current,all,200,26,redteam3/engineered,4,redteam3/engineered,Electro-base from desalination brine to the sea: corner,128,0.2,1428.29436,A if the alkalinity stays dissolved,AI calculation,,
-current,all,200,27,replication/reconcile_machine,7,replication/reconcile_machine,"hydroxide and calcium loop, reconciled, best on paper, capture only",142.2,1,1429.29436,A,AI reconciliation of two AI desk estimates,,
-current,all,200,28,frontier,43,frontier N03,Trees that deposit soil carbonate,153,0.2,1429.49436,B,synthesis of notes; scale assumed,,
-current,all,200,29,frontier,21,frontier A21,River alkalinity dosing with bought rock,159.9,0.011,1429.50536,A,synthesis of notes; scale documented (contract),,
-current,all,200,30,bio,10,ocean iron,deployment models,180,1,1430.50536,B-C [A],model; no commercial programme,,
-current,all,200,31,replication/looping,3,replication/looping,caoh2_oxyfuel_best,186.1,1,1431.50536,A,AI desk calculation on lab rates and paper plant costs,,
+current,all,200,19,redteam2/gypsum,3,redteam2/gypsum,gypsum spread on bauxite residue: best,43.8,0.01956,420.07792,A for calcite that stays,AI calculation,,
+current,all,200,20,korea,5,korea,Landfilled coal ash,55,0.036,420.11392,A,sibling model applied to Korean statistics,,
+current,all,200,21,redteam2/saltmarsh,6,redteam2/saltmarsh,"PAPER CASE: cheapest scheme, all export, no upkeep, monitoring, lag or losses",57,1.76,421.87392,unproven,AI calculation on field exports,,
+current,all,200,22,replication/reconcile_amine,11,replication/reconcile_amine,"solid amine, EXTREME COMBINATION, not defended: 5-year sorbent with Academies' low contactor and fan power, all-in",81,1,422.87392,A,AI reconciliation of two AI desk estimates,,
+current,all,200,23,replication/biomass,1,replication/biomass,wood in a clay-capped vault,91.2,1,423.87392,B,AI model on published inputs,,
+current,all,200,24,claims,4,DACCS,Gt-scale learning forecast (Young),100,1000,1423.87392,A,model,,
+current,all,200,25,frontier,42,frontier N02,Catalyst for native silicate weathering,103,2,1425.87392,A,synthesis of notes; scale assumed,,
+current,all,200,26,minerals,8,minerals,crushed returned or demolition concrete on fields,115,3,1428.87392,A/B,measured field (10 months),,
+current,all,200,27,replication/croprock,3,replication/croprock,best-defensible,127,1,1429.87392,A,"AI calculation on field, model and assumed inputs, checked",,
+current,all,200,28,redteam3/engineered,4,redteam3/engineered,Electro-base from desalination brine to the sea: corner,128,0.2,1430.07392,A if the alkalinity stays dissolved,AI calculation,,
+current,all,200,29,replication/reconcile_machine,7,replication/reconcile_machine,"hydroxide and calcium loop, reconciled, best on paper, capture only",142.2,1,1431.07392,A,AI reconciliation of two AI desk estimates,,
+current,all,200,30,frontier,43,frontier N03,Trees that deposit soil carbonate,153,0.2,1431.27392,B,synthesis of notes; scale assumed,,
+current,all,200,31,frontier,21,frontier A21,River alkalinity dosing with bought rock,159.9,0.011,1431.28492,A,synthesis of notes; scale documented (contract),,
+current,all,200,32,bio,10,ocean iron,deployment models,180,1,1432.28492,B-C [A],model; no commercial programme,,
+current,all,200,33,replication/looping,3,replication/looping,caoh2_oxyfuel_best,186.1,1,1433.28492,A,AI desk calculation on lab rates and paper plant costs,,
 current,durability_A,5,1,replication/effluent,18,replication/effluent,check best 500000 net t/yr (puro; consent granted),3.56,0.5,0.5,A,AI model,paper case,
 current,durability_A,5,2,challenge,5,challenge,Lake Van overflow tunnel to the Tigris,3.9,15,15.5,A,AI calculation; PAPER CASE at the low end,paper case,
 current,durability_A,5,3,replication/reconcile_slag,4,replication/reconcile_slag,"PAPER CASE: slag on tidal shore, reconciled, all handling free, 50% reacts, 1 Mt/y; monitoring only",4.2,1,16.5,A,AI reconciliation of two AI desk estimates,paper case,

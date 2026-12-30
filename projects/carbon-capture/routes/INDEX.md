@@ -1,6 +1,6 @@
 # Index of notes and full route table
 
-This page lists all 72 notes behind the [summary](README.md) and every route it costs; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
+This page lists all 74 notes behind the [summary](README.md) and every route it costs; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
 
 ## Index
 
@@ -50,6 +50,8 @@ This page lists all 72 notes behind the [summary](README.md) and every route it 
 | [redteam](redteam/README.md) | A last attempt to reach $5? | Three new routes, none passes; nearest is not removal | S/O |
 | [redteam2/industrial](redteam2/industrial/README.md) | Free rides on existing industry? | Twelve screened, three priced; none at $20 at a documented site | O/S |
 | [redteam2/natural](redteam2/natural/README.md) | Natural systems that do the work? | Mangroves $1,150 central, $49 best; iroko trees at least $19,000 | S/O |
+| [redteam2/gypsum](redteam2/gypsum/README.md) | Gypsum worked into red mud? | About $3,000 central, $44 best; no documented additional tonnes | S/O |
+| [redteam2/saltmarsh](redteam2/saltmarsh/README.md) | Diked salt marsh reopened to the tide? | $690 best on sulfide-backed alkalinity; no gain measured | O/S |
 | [redteam3/engineered](redteam3/engineered/README.md) | Borrowed water or air movers? | Three priced; best $185, none at $100 | O/S |
 | [replication/lime](replication/lime/README.md) | Thin lime, rebuilt blind? | Superseded by `reconcile_lime` | S |
 | [replication/machine](replication/machine/README.md) | Machines, rebuilt blind? | Superseded by the reconciliations | S |
@@ -104,6 +106,7 @@ This page lists all 72 notes behind the [summary](README.md) and every route it 
 | Mine tailings: enzyme or microbes | no removal | none shown; 290-990 if the assumed gain is real | 33, paper only | not shown | A | gain never shown in the field | [rebuilt](replication/tailings/README.md) |
 | Estonian oil-shale ash, worked in place | no useful removal | about 370 (200-420) | about 36 (28-67) | 0.006 central, up to 0.03 best; hypothetical | A | passes against small extra uptake | [rebuilt](replication/ash/README.md) |
 | Red mud (bauxite residue) farmed where it is not now | 1,930 | 310 | 20, an unmeasured ceiling | 0.004 central, 0.04 best; 0 documented | A for calcite; not shown for dissolved soda | uptake per tonne, monitoring at small scale | [checked](redteam2/industrial/README.md) |
+| Gypsum worked into red mud | no net removal | 2,980 | 44 | 0.0008 central, 0.02 best; 0 documented | A for calcite | soda that would carbonate anyway, gypsum, monitoring | [checked](redteam2/gypsum/README.md) |
 | Jordanian oil-shale ash, wetted and harrowed (unproven) | 12,700 | 380 | 27; about 78 with water priced for that climate | 0.01 central, 0.12 best | A | unknown free lime, water | [checked](redteam2/industrial/README.md) |
 | Crushed concrete held longer in lower stock | 31,000 | 3,900 | 59, a modeled ceiling | 0.0003 central, 0.02 best | A | financing the stock, land | [checked](redteam2/industrial/README.md) |
 | Alkalinity to sea: slag in cooling water | none for an outfall | about 168 (191), range 122-332; about 210 in Korea | about 39 (44), range 33-83 | 0.03-0.08 per outfall, calculated | A | small scale, grinding, share dissolved | [reconciled](replication/reconcile_slag/README.md#the-cooling-water-variant) |
@@ -120,6 +123,7 @@ This page lists all 72 notes behind the [summary](README.md) and every route it 
 | Ocean phosphate, if nitrogen fixers respond as assumed | none shown | 107 | 34 | not established | B in one model | phosphate price, uptake share | [rebuilt](replication/ocean/README.md) |
 | Ocean urea | no net removal | 270 | 110 | not established | B only if re-used | urea price, re-use of nitrogen | [rebuilt](replication/ocean/README.md) |
 | Mangroves restored for alkalinity export | no net removal | 1,150 | 49; 31 if carbonate dissolution is counted | 0.37 central, 0.24 best | unproven | modeled gain, methane, restoration cost | [checked](redteam2/natural/README.md) |
+| Diked salt marsh reopened to the tide | no net removal | 135,000 | 690; 245 if all exported alkalinity is counted | 0.02 central, 0.49 best | unproven | cost per hectare against a small gain | [checked](redteam2/saltmarsh/README.md) |
 | Oxalate-forming iroko trees | 15 million | 220,000 | 19,000 | 0.005 central, 0.011 best, on an assumed 1 Mha | unproven | calcium supply, about 0.01 t/ha/y | [checked](redteam2/natural/README.md) |
 | Microbes in farm soil, if the effect is real | no removal shown | none can be given; about 224 if a gain of 0.5 t/ha/y is real | about 17 (13.8-30) | not shown | unproven | true uptake per hectare | [rebuilt](replication/microbial/README.md) |
 | Field-kiln biochar | 470-1,071, or no removal | 112 (to 269) | 22; 26-39 with more soot or methane | 1, assumed | B | labor, kiln methane and soot | [rebuilt](replication/biomass/README.md) |
