@@ -1,0 +1,9 @@
+pathway,elec_mwh_t,fuel_gj_t,direct_co2_t_t,lhv_efficiency,capex_usd_t,elec_usd_t,fuel_usd_t,fom_usd_t,total_usd_t_nh3,usd_t_n,note
+SMR_HB,0.15,28.5,1.9,0.6406,111.99,7.5,142.5,32.0,293.99,357.45,"Natural gas SMR+HB ($5/GJ gas, IEA 1.9 tCO2/t direct)"
+COAL_HB,0.25,38.0,4.0,0.4782,167.98,12.5,133.0,48.0,361.48,439.52,"Coal gasification+HB ($3.5/GJ coal, IEA 4.0 tCO2/t direct)"
+GREEN_HB_2026,10.071,0.0,0.0,0.5131,203.61,503.56,0.0,45.0,752.17,914.55,"2026 Alk/PEM electrolyzer (51.5 kWh/kg, $950/kW) + ASU + HB"
+GREEN_HB_2035,9.35,0.0,0.0,0.5526,130.31,467.51,0.0,34.0,631.83,768.23,"2035 electrolyzer (47.5 kWh/kg, $400/kW) + ASU + HB"
+LI_NRR_THERMO_FLOOR,20.201,0.0,0.0,0.2558,223.97,1010.05,0.0,55.0,1289.03,1567.31,"Thermodynamic floor: 4.28 V (Li -3.05 + OER +1.23 V), FE=100%, 25.6% LHV eff"
+LI_NRR_OPERATING,26.661,0.0,0.0,0.1938,264.7,1333.04,0.0,75.0,1672.74,2033.86,"Realistic Li-NRR (4.80 V, FE=85%, SEI/solvent makeup excluded = lower bound)"
+PLASMA_NOX_OPT_1P5,24.466,0.0,0.0,0.2112,183.25,1223.29,0.0,50.0,1456.55,1770.99,Non-thermal plasma NOx->HNO3 optimistic 1.5 MJ/mol N (per t NH3-eq)
+PLASMA_NOX_2P5,40.776,0.0,0.0,0.1267,183.25,2038.82,0.0,50.0,2272.07,2762.58,Non-thermal plasma NOx->HNO3 typical 2.5 MJ/mol N (per t NH3-eq)

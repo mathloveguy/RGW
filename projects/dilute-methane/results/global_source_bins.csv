@@ -1,0 +1,16 @@
+bin_id,sector,region,ppm_rep,ppm_range,em_mt_ch4_yr,winner_eff,net_abatable_mt_yr,best_tech,usd_tco2e100_zero,usd_tco2e100_200,rto_2bed_usd_tco2e100,source_basis
+VAM_CN_RICH,Coal VAM,China,5000,"4,000-10,000",0.59,0.985,0.523,RTO_3BED_MONO,3.71,3.72,4.16,Gong et al. 2026 0.882 Gm3 (~0.59 Mt) near-autothermal/blendable share
+VAM_CN_MID,Coal VAM,China,2500,"2,000-4,000",1.8,0.985,1.507,RTO_3BED_MONO,7.24,7.26,27.57,Modeled Shanxi/national shaft tail above conventional RTO 0.25% floor
+VAM_CN_LEAN,Coal VAM,China,1500,"1,000-2,000",3.6,0.988,3.023,RCO_100CPSI_PD,15.76,15.86,69.48,"Modeled lean shaft bulk (Creedy/Shanxi survey, majority sub-0.25% CH4)"
+VAM_CN_ULEAN,Coal VAM,China,800,"500-1,000",3.99,0.988,3.154,RCO_100CPSI_PD,28.82,29.11,160.67,"Modeled ultra-lean shafts (0.05-0.12% CH4, remainder of 9.98 Mt VAM)"
+VAM_ROW_RICH,Coal VAM,Rest of World,5000,"4,000-10,000",1.2,0.985,1.04,RTO_3BED_MONO,3.71,3.72,4.16,Australia/US/Russia/Poland gassy longwall shafts (modeled split)
+VAM_ROW_MID,Coal VAM,Rest of World,2500,"2,000-4,000",2.0,0.985,1.674,RTO_3BED_MONO,7.24,7.26,27.57,IEA/EPA underground VAM mid-concentration bin (modeled split)
+VAM_ROW_LEAN,Coal VAM,Rest of World,1500,"1,000-2,000",2.8,0.988,2.213,RCO_100CPSI_PD,15.76,15.86,69.48,IEA/EPA underground VAM lean bin (modeled split)
+VAM_ROW_ULEAN,Coal VAM,Rest of World,800,"500-1,000",2.0,0.988,1.482,RCO_100CPSI_PD,28.82,29.11,160.67,IEA/EPA underground VAM ultra-lean bin (modeled split)
+LF_HOTSPOT,Landfill,Global,5000,"2,000-10,000",5.5,0.985,3.521,RTO_3BED_MONO,3.71,3.72,4.16,Uncaptured LFG hotspots/passive vents/edge zones (modeled ~15% of LF)
+LF_DIFFUSE_MID,Landfill,Global,1500,"500-2,000",8.0,0.988,3.952,RCO_100CPSI_PD,15.76,15.86,69.48,Weak-suction cover / passive biofilter candidate vents (modeled)
+WW_MANURE_MID,WW & Manure,Global,1500,"500-3,000",4.5,0.988,2.668,RCO_100CPSI_PD,15.76,15.86,69.48,"Covered slurry tanks, digestate lagoons, industrial WW vents (modeled)"
+WW_MANURE_LEAN,WW & Manure,Global,500,200-800,5.5,0.988,2.989,RCO_100CPSI_PD,48.96,50.22,278.09,Wastewater aeration basins & partially covered manure storage (modeled)
+BARN_WINTER,Livestock Barns,Global,200,100-350,3.5,0.988,2.594,RCO_100CPSI_PD,166.9,208.86,747.02,Winter low-ventilation mechanically exhausted dairy/swine barns (modeled)
+BARN_ANNUAL,Livestock Barns,Global,50,20-100,11.5,0.7388,5.947,TPPB_PDMS_5GB1C,2783.99,16067.78,inf,High-airflow summer/annual dairy & swine barn exhaust (modeled)
+ATMOS_BG,Atmosphere,Global,2,1.93 ppm,50.0,0.7393,36.965,TPPB_PDMS_5GB1C,69509.8,inf,inf,Hypothetical 50 Mt/yr atmospheric methane removal (AMR) benchmark

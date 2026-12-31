@@ -1,0 +1,5 @@
+cell_design,e_rev_960C_V,anode_overpot_V,cathode_overpot_V,bath_ohmic_V,bubble_res_V,ext_bus_anode_V,acd_cm,v_cell_total_V,dc_kwh_kg_ce955
+HH_MODERN_CARBON,1.186,0.504,0.08,1.48,0.25,0.5,4.5,4.0,12.482
+INERT_CONV_CATHODE,2.215,0.425,0.08,1.48,0.3,0.45,4.5,4.95,15.446
+INERT_TIB2_WETTED,2.215,0.425,0.08,0.66,0.3,0.47,2.0,4.15,12.95
+INERT_TIB2_2035_OPT,2.215,0.325,0.07,0.52,0.25,0.47,1.6,3.85,12.014

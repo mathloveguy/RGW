@@ -1,0 +1,9 @@
+pathway,cost_usd_t_jet,cost_ratio_vs_jet_a1,wtw_co2e_t_t,avoided_pct,usd_per_tco2e,supply_cap_mt_yr,share_of_320mt_pct,contrail_red_frac,h2_ft_elec_mwh_t,dac_elec_mwh_t,dac_heat_mwh_th_t,note
+JET_A1_FOSSIL,850.0,1.0,3.81,0.0,0.0,1000.0,100.0,0.0,0.0,0.0,0.0,"2025 baseline Jet-A1 ($850/t, 3.16 TTW + 0.65 WTT)"
+HEFA_WASTE_UCO,1650.0,1.94,0.72,81.1,258.9,38.0,11.9,0.25,0.3,0.0,0.0,Waste cooking oil/tallow/PFAD; hard 38 Mt/yr (11.9%) global ceiling
+ATJ_ETHANOL_CROP,1850.0,2.18,1.45,61.9,423.7,75.0,23.4,0.2,0.8,0.0,0.0,Alcohol-to-jet crop ethanol (ILUC/food-competition cap ~75 Mt/yr)
+ESAF_FT_PS_CO2_2035,2090.3,2.46,0.19,95.0,342.6,120.0,37.5,0.35,25.09,0.0,0.0,FT PtL w/ $2.6/kg H2 + $60/t bio/PS CO2 ($550/t FT; ~0.19 t WTW)
+ESAF_FT_DAC_CO2_2035,2607.1,3.07,0.19,95.0,485.4,1000.0,100.0,0.35,25.09,1.85,5.54,FT PtL w/ $2.6/kg H2 + $200/t DAC ($550/t FT; 26.9 MWh_e + 5.5 MWh_th/t)
+ESAF_FT_DAC_HIGH_FT,2907.1,3.42,0.19,95.0,568.3,1000.0,100.0,0.35,25.09,1.85,5.54,Sensitivity: upper-range $850/t FT+hydrocracking CAPEX/OPEX
+ESAF_FT_DAC_2026,4324.5,5.09,0.35,90.8,1004.2,1000.0,100.0,0.35,27.5,1.85,5.54,"2026 early-FOAK FT PtL ($4.5/kg H2, $350/t DAC, $750/t FT)"
+LH2_REGIONAL_SHORT_HAUL,2078.0,2.44,0.12,96.9,332.8,85.0,26.6,0.3,21.49,0.0,0.0,Cryo LH2 (12.2 kWh/kg liq.; 2.6x H2O contrail sign uncertainty)

@@ -1,0 +1,7 @@
+pathway,elec_35_base_usd_t,h2_credit_2usd_kg,o2_credit_40usd_t,al2o3_credit_niche_350,al2o3_global_cap_share_pct,net_usd_t_with_h2_only,net_usd_t_with_all_niche_credits,net_usd_t_with_capped_global_credits,usd_tco2_vs_opc_zero_credit,usd_tco2_vs_opc_with_h2
+OPC_REF_91,69.62,0.0,0.0,0.0,0.0,69.62,69.62,69.62,0.0,0.0
+LC3_50_E_CALC,67.07,0.0,0.0,0.0,0.0,67.07,67.07,67.07,-7.6,-7.6
+E_SILICATE_WOLL,190.81,39.54,6.28,0.0,0.0,151.27,144.99,144.99,162.3,109.4
+E_SILICATE_BASALT_SLAG,198.87,39.54,6.28,42.0,31.8,159.32,111.05,139.69,173.1,120.2
+ANORTHITE_REFINERY,189.59,0.0,0.0,359.62,3.7,189.59,-170.03,176.23,160.7,160.7
+MG_SILICATE_CARBONATE,193.82,45.02,7.15,0.0,0.0,148.81,141.66,141.66,125.2,79.8

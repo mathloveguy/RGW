@@ -1,0 +1,8 @@
+case,cat_frac,y_h2o_pct,y_ch4_min_pct,usd_tco2e_at_min,usd_tco2e_1500ppm,usd_tco2e_1000ppm,heat_kwh_1000ppm,cat_usd_t_1500ppm,auto_1500ppm,auto_1000ppm,converged
+BASE_dH-31_Pd32,0.5,2.0,0.0954,25.11,16.18,23.96,0.0,109.6,True,True,True
+SEVERE_H2O_dH-60_K2000,0.5,2.0,0.0925,25.88,16.19,23.99,0.0,109.6,True,True,True
+HYDROPHOBIC_COAT_K110,0.5,2.0,0.102,23.48,16.17,24.33,164.7,109.6,True,False,True
+NARROW_CAT_020_WET,0.2,2.0,0.0887,22.86,13.75,20.38,0.0,43.8,True,True,True
+NARROW_CAT_020_DRY,0.2,0.0,0.0897,22.63,13.75,20.38,0.0,43.8,True,True,True
+PD_HIGH_65USD_G,0.5,2.0,0.0954,31.68,20.36,30.23,0.0,222.6,True,True,True
+CAT_DEACT_2YR,0.5,2.0,0.0954,34.72,22.29,33.13,0.0,275.0,True,True,True

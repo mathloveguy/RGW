@@ -1,0 +1,13 @@
+table,name,mt_yr,co2_intensity_t_t,annual_gt_co2,dr_accessible_share,cum_gt_co2_2030_2060,tcre_C_central,tcre_C_low,tcre_C_high,note
+regional_2025,China,880.0,2.05,1.8039999999999998,0.08,,,,,Mostly BF-grade; shrinking long-run to ~600 Mt via scrap
+regional_2025,India,110.0,2.25,0.2475,0.05,,,,,Rapid growth to ~250 Mt by 2050; high-Al2O3 Odisha ores
+regional_2025,Japan_Korea,105.0,1.98,0.2079,0.12,,,,,Seaborne Pilbara/Carajas importers; zero domestic salt caverns
+regional_2025,EU_27_UK,78.0,1.92,0.14976,0.28,,,,,DR-pellet constrained unless Swedish/Brazilian expansion
+regional_2025,Russia_CIS,68.0,2.15,0.1462,0.15,,,,,Integrated domestic ore + coal
+regional_2025,ASEAN_Rest_Asia,55.0,2.2,0.12100000000000001,0.05,,,,,Rapid growth to ~130 Mt by 2050; BF-grade seaborne
+regional_2025,Americas,48.0,1.95,0.09359999999999999,0.35,,,,,Brazil high-grade DR hub; US salt cavern corridor
+regional_2025,MENA_Africa,15.0,2.0,0.03,0.65,,,,,Already heavily DRI-gas; low-cost solar expansion
+scenario_2030_2060,DR_Grade_Only_Wall,220.0,1.9699999999999998,0.4333999999999999,0.1774193548387097,10.401599999999998,0.004680719999999999,0.002808432,0.006553007999999999,Technical addressable potential only; IPCC AR6 TCRE 0.45 C/Tt (0.27-0.63); no adoption implied.
+scenario_2030_2060,Moderate_BF_Unlock,806.0,1.9699999999999998,1.5878199999999998,0.65,37.215861,0.01674713745,0.01004828247,0.023445992429999996,Technical addressable potential only; IPCC AR6 TCRE 0.45 C/Tt (0.27-0.63); no adoption implied.
+scenario_2030_2060,Rapid_BF_Unlock_2050,1240.0,1.9699999999999998,2.4427999999999996,1.0,51.10273809523809,0.022996232142857138,0.013797739285714284,0.032194725,Technical addressable potential only; IPCC AR6 TCRE 0.45 C/Tt (0.27-0.63); no adoption implied.
+scenario_2030_2060,Rapid_BF_Residual_0.23,1240.0,1.8169999999999997,2.2530799999999993,1.0,47.13384523809523,0.021210230357142854,0.012726138214285714,0.0296943225,Technical addressable potential only; IPCC AR6 TCRE 0.45 C/Tt (0.27-0.63); no adoption implied.

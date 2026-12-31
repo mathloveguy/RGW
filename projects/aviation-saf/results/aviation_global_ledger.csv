@@ -1,0 +1,5 @@
+scenario,em_2030_gt_yr,em_2050_2060_gt_yr,cum_2030_2060_gt_co2e,avoided_vs_flat_bau_gt_co2e,avoided_pct,tcre_co2_warming_avoided_c,contrail_erf_cut_pct_separate
+BAU_JET_A1_FLAT_320MT,1.219,1.219,37.8,0.0,0.0,0.0,0.0
+BAU_2PCT_GROWTH_SENS,1.219,1.812,51.67,0.0,0.0,0.0,0.0
+HEFA_MAX_38MT_ONLY,1.219,1.102,35.39,2.41,6.4,0.0011,3.0
+FULL_ESAF_DAC_PLUS_ISSR,1.219,0.061,14.05,23.75,62.8,0.0107,55.0

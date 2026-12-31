@@ -1,0 +1,7 @@
+reaction,dH_kJ_mol,dG_kJ_mol,mj_per_kg_cao,co2_kg_per_kg_cao,caco3_kg_per_kg_cao,sio2_per_caoh2,woll_per_caoh2,e_rev_v,e_tn_v,al2o3_per_cao,sio2_per_cao,anorth_per_cao,co2_seq_kg_per_kg_mgco3,mgoh2_per_forsterite,sio2_per_forsterite
+limestone_calcination,178.79,131.04,3.1883,0.7848,1.7848,,,,,,,,,,
+wollastonite_to_caoh2_sio2,23.93,32.03,,,,0.8109,1.5678,,,,,,,,
+water_electrolysis_2e,285.83,237.13,,,,,,1.2288,1.4812,,,,,,
+anorthite_split,36.63,51.63,,,,,,,,1.8182,2.1429,4.9611,,,
+forsterite_carbonation,-177.28,-72.98,,,,,,,,,,,0.522,,
+forsterite_to_mgoh2,-15.04,4.56,,,,,,,,,,,,0.829,0.4271

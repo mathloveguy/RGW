@@ -13,6 +13,14 @@ RGW runs across two open tracks: **Deployment** (analyzing real-world energy, in
 | Project | Track | Status | Focus |
 |---|---|---|---|
 | [Carbon capture](projects/carbon-capture/) | Research | **Active** | Testing whether cement exhaust and direct air capture can each reach one twentieth of reference cost at equal performance. |
+| [Primary iron](projects/primary-iron/) | Research → Deployment | **Active** | Testing whether zero-carbon ironmaking on abundant low-grade ores can beat unsubsidized blast furnaces under real intermittent renewables. |
+| [Dilute methane](projects/dilute-methane/) | Research → Deployment | **Active** | Mapping physical walls and cost crossovers for destroying ultra-dilute methane (`2–10,000 ppm`) across catalytic/thermal oxidizers, bioreactors, sorbents, and photonics. |
+| [Primary cement](projects/primary-cement/) | Research → Deployment | **Active** | Testing non-carbonate cement chemistries, co-product mass-balance ceilings, and flexible renewable-coupled electrolysis without carbon capture. |
+| [Nitrogen cycle](projects/nitrogen-cycle/) | Research → Deployment | **Active** | Coupling flexible green Haber–Bosch dispatch, `Li-NRR` limits, dual-inhibitor `NH₃` pollution-swap elimination, and cropland `NUE` recovery. |
+| [Primary aluminum](projects/primary-aluminum/) | Research → Deployment | **Active** | Testing wetted `TiB₂` + inert `O₂` anodes, `40%` active-sidewall potline thermal modulation, electric Bayer refining, and ERA5 dispatch limits. |
+| [Maritime fuels](projects/maritime-fuels/) | Research → Deployment | **Active** | Quantifying `e-NH₃` `N₂O` slip cliffs (`0.45%`), `LNG` `CH₄` slip traps, `e-MeOH` drop-in economics, `LH₂` volume walls, and battery shipping range. |
+| [Aviation SAF & contrails](projects/aviation-saf/) | Research → Deployment | **Active** | Comparing waste-`HEFA` ceilings, `FT` e-SAF electricity/cost walls, ISSR contrail rerouting ERF economics, and Breguet aircraft range limits. |
+| [Industrial flex synthesis](projects/industrial-flex-synthesis/) | Research | **Active** | Co-locating aluminum, ammonia, cement, and iron on shared ERA5 renewables and unifying the 7-pillar non-CCS `2030–2060` planetary ledger. |
 | [Power plans](projects/power-plans/) | Deployment | **Active** | Auditing public utility resource plans to test portfolio labels and surface lower-emission alternatives. |
 | [Grid envelopes](projects/grid-envelopes/) | Research | **Active** | Proving and checking when separate solar export/import limits miss mixed-sign voltage-imbalance violations. |
 | [Industrial heat](projects/industrial-heat/) | Deployment | **Active** | Testing when cost-optimal thermal storage increases emissions under gas backup and grid import limits. |

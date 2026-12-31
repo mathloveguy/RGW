@@ -1,0 +1,9 @@
+pillar,case,annual_ss_gt_co2e_yr,cum_2030_2060_gt_co2e,high_case_cum_gt_co2e,low_or_wall_cum_gt_co2e,tcre_or_slcp_c,climate_metric,source_csv,boundary_note
+primary-iron,Moderate_BF_Unlock (65%),1.588,37.22,51.1,10.4,0.0167,CO2_TCRE,projects/primary-iron/results/global_impact.csv,Zero-EF power; BF-grade unlock vs DR-grade wall (10.4 Gt)
+primary-cement,FULL_NON_CCS_STACK,1.876,42.21,42.21,21.94,0.019,CO2_TCRE,projects/primary-cement/results/cement_global_ledger.csv,LC3+e-kiln (21.9 Gt) + mafic/Mg-carb non-CCS; no CCS
+aviation-saf,FULL_ESAF_DAC (CO2-only; contrails sep.),1.158,23.75,23.75,2.41,0.0107,CO2_TCRE,projects/aviation-saf/results/aviation_global_ledger.csv,Excl. contrail ERF (-31.6 mW/m2 via 2% ISSR rerouting tracked separately)
+maritime-fuels,E_NH3_0P02_ULTRA_SCR (high: E_MEOH_DAC),0.951,19.5,20.4,15.88,0.0088,CO2e100_TCRE_approx,projects/maritime-fuels/results/maritime_global_ledger.csv,Requires <=0.02% N-to-N2O; 0.5% slip flips -2.21 Gt worse than VLSFO
+primary-aluminum,INERT_TIB2_ZERO_PWR_EBAYER,0.896,18.37,18.37,12.85,0.0083,CO2e100_TCRE_approx,projects/primary-aluminum/results/al_global_ledger.csv,Includes Scope 2 coal-grid exit (0.58->0 EF) + inert anode + PFC + 2.21 Bayer->e-Bayer
+nitrogen-cycle,FULL_COUPLED_STACK (WT 2035 LP),0.843,17.28,17.28,9.37,0.0078,CO2e100_TCRE_approx,projects/nitrogen-cycle/results/nitrogen_global_ledger.csv,Combined upstream HB + cropland N2O; excludes pasture/sewage/industrial N2O
+dilute-methane,<=$35/tCO2e100 (21-yr linear ramp),0.67,13.74,15.4,13.74,0.0354,CH4_SLCP_2060,projects/dilute-methane/results/global_macc_climate.csv,GWP100 cum equiv; warming col uses explicit CH4-lifetime 2060 delta T (non-additive w/ CO2)
+TOTAL_SEVEN_PILLARS_NON_CCS,Zero CCS/DAC overlap,7.982,172.07,188.51,86.59,0.0713,LL_TCRE_ONLY_CH4_EXCL,sum of 7 rows above (warming col excludes CH4 SLCP),Combined technical potential (NOT adoption forecast); CH4 0.0354 C 2060 & contrail ERF separate

@@ -1,0 +1,7 @@
+aircraft_propulsion,spec_energy_kwh_kg,eta_total,lift_to_drag,energy_mass_frac,reserve_frac,max_range_km,max_range_nm,covers_transatlantic_5500km
+BATT_REGIONAL_250Wh_kg,0.25,0.72,17.0,0.3,0.15,286.0,155.0,False
+BATT_REGIONAL_400Wh_kg,0.4,0.72,18.0,0.3,0.15,485.0,262.0,False
+BATT_FUTURE_500Wh_kg,0.5,0.75,20.0,0.35,0.15,819.0,442.0,False
+LH2_NARROWBODY_GI35,33.33,0.38,15.0,0.07,0.15,4279.0,2310.0,False
+JET_A1_A320_CLASS,12.0,0.36,16.0,0.24,0.15,5789.0,3126.0,True
+JET_A1_B777_WIDEBODY,12.0,0.38,18.0,0.41,0.15,12911.0,6971.0,True

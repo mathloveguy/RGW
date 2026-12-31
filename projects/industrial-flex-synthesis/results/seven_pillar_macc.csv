@@ -1,0 +1,12 @@
+lever,pillar,usd_per_tco2e,ss_gt_co2e_yr,note
+Nitrogen 4R Precision (NUE 46.8->58.9%),nitrogen-cycle,-40.5,0.457,Net profitable private savings (-$40.5/t)
+Cement LC3-50 + e-calciner ($35/MWh),primary-cement,-7.6,0.599,Immediate parity lever vs OPC
+Primary Iron ALK_EW_DIR (Pilbara 2035),primary-iron,0.0,1.5878199999999998,Beats new BF-BOF in 5/7 regions ($446-$484/t)
+Aviation ISSR Contrail Rerouting (2% fl.),aviation-saf,3.95,0.344,"Short-lived ERF proxy (-31.6 mW/m2), NOT cum CO2!"
+Nitrogen Full Coupled Stack (WT 2035 LP),nitrogen-cycle,6.0,0.843,4R + BNF + dual inhib + green HB residual
+Primary Al INERT_TIB2 + e-Bayer (firm $50),primary-aluminum,7.7,0.896,Incl. +$57.6/t Al e-Bayer premium vs global avg
+"Ultra-dilute CH4 RCO (<=$35/t, 24.8 Mt/yr)",dilute-methane,25.1,0.67,RCO_40CPSI_ULD anchor; 0.0354 C 2060
+Nitrogen Green HB ONLY (no soil reform),nitrogen-cycle,107.8,0.356,Counter-example: misses 72% GHG & 100% soil N
+"Maritime e-NH3 (0.02% N2O, Pilbara 2035)",maritime-fuels,248.7,0.951,Best-site lower bound; 0.5% slip flips worse
+Maritime e-MeOH ($60/t bio/PS CO2),maritime-fuels,272.8,0.995,2.28x tank vol; no N2O slip risk
+"Aviation FT e-SAF ($200/t DAC, 2035)",aviation-saf,485.4,1.158,"Hardest-to-abate; ~8,032 TWh/yr for 100%"

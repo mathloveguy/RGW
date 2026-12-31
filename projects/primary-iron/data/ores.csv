@@ -1,0 +1,5 @@
+ore_id,display_name,fe_wt_pct,fe2o3_wt_pct,sio2_wt_pct,al2o3_wt_pct,cao_wt_pct,mgo_wt_pct,p_wt_pct,s_wt_pct,loi_wt_pct,other_wt_pct,fob_price_usd_t,pellet_premium_usd_t,source_note
+DR_67,DR-Grade Pellet (67.5% Fe),67.50,96.506,1.80,0.70,0.20,0.15,0.030,0.010,0.50,0.104,145.0,0.0,Carajas/DR-pellet benchmark; delivered DR pellet price includes $35/t premium over 62% base
+PILBARA_62,Pilbara BF Fines (61.5% Fe),61.50,87.928,4.80,2.40,0.20,0.20,0.090,0.020,4.20,0.162,70.0,20.0,Typical Pilbara Blend Fines dry wt%; FOB Pilbara $70/t (landed East Asia ~$100/t)
+ODISHA_60,Odisha High-Alumina Hematite (59.5% Fe),59.50,85.069,4.20,4.00,0.15,0.15,0.080,0.020,5.80,0.531,60.0,22.0,Odisha Bonai-Keonjhar typical high-Al2O3 fines dry wt%; mine-mouth/domestic India $60/t
+LEAN_55,Lean Siliceous Fines (55.0% Fe),55.00,78.635,11.50,3.50,0.30,0.30,0.100,0.030,5.50,0.135,40.0,24.0,Low-grade siliceous stress-test ore dry wt%; mine-mouth discount price $40/t
