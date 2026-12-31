@@ -1,0 +1,7 @@
+design,case,usd_per_net_t,cell,tag
+hydroxide and kiln,documented,390,"sum of 'line:' cells, replication/reconcile_machine/quote.csv",N
+hydroxide and kiln,central,249,"sum of 'line:' cells, replication/reconcile_machine/quote.csv",N
+hydroxide and kiln,best,184,"sum of 'line:' cells, replication/reconcile_machine/quote.csv",N
+solid amine,documented,1020,"total only: reconcile_amine/quote.csv 'RECONCILED all-in, class A'",N
+solid amine,central,370,"sum of 'line:' cells, replication/reconcile_amine/quote.csv",N
+solid amine,best,166,"sum of 'line:' cells, replication/reconcile_amine/quote.csv",N

@@ -1,4 +1,5 @@
 note,ledger_rows,rows_with_parsed_net_cost,lowest_net_cost_usd_per_net_t,median_net_cost_usd_per_net_t,lowest_lowest_credible_usd_per_net_t,rows_net_cost_le_5,rows_lowest_credible_le_5,durability_classes,basis_years,rows_le_5_unflagged,reproduction,rows_current,lowest_net_cost_current,lowest_lowest_credible_current,rows_net_cost_le_5_current,rows_lowest_credible_le_5_current
+agenda_e20,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 alkali_bound,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 ancillary,7,7,0.75,6.87,0.75,2,2,A; B,2025,0,reproduced,1,11.5,11.5,0,0
 basis,0,0,,,,0,0,,,0,reproduced,0,,,0,0
@@ -40,6 +41,7 @@ levers/learning,10,10,0.75,5.635,0.75,3,3,A,2025,0,reproduced,10,0.75,0.75,3,3
 levers/operations,15,0,,,0.36,0,8,,2025,0,reproduced,15,,0.36,0,8
 levers/regeneration,23,0,,,,0,0,A,mixed 2008-2025,0,reproduced,23,,,0,0
 levers/sorbent,5,0,,,,0,0,,mixed 2018-2026,0,reproduced,5,,,0,0
+machines_e20,14,14,289,756.5,247,0,0,A; C,2025,0,reproduced,14,289,247,0,0
 microbial,20,20,1.9,27.05,,4,0,A if silicate-sourced; otherwise not removal,2025,0,reproduced,0,,,0,0
 microbial/fieldcheck,8,8,116,892,35.3,0,0,unproven; A by argument only if silicate-sourced,2025,0,needs a data file,8,116,35.3,0,0
 microbial/reanalysis,0,0,,,,0,0,,,0,needs a data file,0,,,0,0

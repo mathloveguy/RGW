@@ -1,6 +1,6 @@
 # Index of notes and full route table
 
-This page lists 94 notes: the 74 behind the [$5 summary](README.md) and twenty [added for the $20 target](#added-for-the-20-expected-cost-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
+This page lists 96 notes: the 74 behind the [$5 summary](README.md) and twenty-two [added for the $20 target](#added-for-the-20-expected-cost-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
 
 ## Index
 
@@ -90,9 +90,11 @@ Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](targe
 | Note | Question | Headline | By |
 |---|---|---|---|
 | [expected](expected/README.md) | Which route has an expected cost of $20 or less? | None from air at a documented site; supply zero at $20, $50 and $100 | O/S |
-| [effluent_sites](effluent_sites/README.md) | Real alkaline-wastewater sites? | Best site, Rosignano: $497 expected for about 760 t/y at this note's consent weights (now [about $600](consent_e20/README.md)); none passes | S/O |
-| [consent_e20](consent_e20/README.md) | Would a regulator let Rosignano stop neutralizing? | Unlikely (full 2%, partial 10%, none 88%): about $600 expected (500-1,130) for about 400 t/y | S/O |
-| [alkali_bound](alkali_bound/README.md) | Could any one works destroy enough alkali for $20? | It needs about 905,000 t CO2-eq a year; the largest documented is 48,400; no single works in any sector examined reaches it at central costs, even on its chemical ceiling | S/O |
+| [effluent_sites](effluent_sites/README.md) | Real alkaline-wastewater sites? | Best site, Rosignano: $497 expected for about 760 t/y at this note's consent weights (now [about $605](consent_e20/README.md)); none passes | S/O |
+| [consent_e20](consent_e20/README.md) | Would a regulator let Rosignano stop neutralizing? | Unlikely (full 2%, partial 10%, none 88%): about $605 expected (500-1,130) for about 410 t/y | S/O |
+| [machines_e20](machines_e20/README.md) | What is a capture machine expected to cost, failures counted? | First large plant about $920 (750-1,070) for 236,000 t/y; mature paper plant $289; none reaches $20 | S/O |
+| [agenda_e20](agenda_e20/README.md) | Where can cost still be taken out? | No action reaches $20; top five are not durable air; idle-lime search ranks first for that (about 2% chance of about $80) | O/S |
+| [alkali_bound](alkali_bound/README.md) | Could any one works destroy enough alkali for $20? | It needs about 1.06 million t CO2-eq a year ([settled consent odds](consent_e20/README.md); 905,000 at earlier ones); the largest documented is 48,400; no single works in any sector examined reaches it at central costs, even on its chemical ceiling | S/O |
 | [microbial/fieldcheck](microbial/fieldcheck/README.md) | Do the seller's field data show a microbe gain? | They do not decide: 1.5 t CO2/ha/y, 95% interval -12.4 to 15.3; about $1,000 expected | O/S |
 | [renewal](renewal/README.md) | Forest storage renewed for 1,000 years? | A financial promise; its 1,000-year arithmetic stands, its forest costs are superseded by `reconcile_forest` | O/S |
 | [replication/forest](replication/forest/README.md) | Forest regrowth, rebuilt blind? | $64 on Amazon pasture; superseded by `reconcile_forest` | S, blind |
@@ -116,6 +118,7 @@ Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](targe
 
 | Family | Documented-worst | Central | Best on paper | Possible scale, Mt/y | Class | Line that sets the cost | Note |
 |---|---:|---:|---:|---|---|---|---|
+| Machine: first large hydroxide plant today, failures counted (expected; mature paper plant 289) | 3,060 | 753; expected 916 (750-1,070) | 259 | 236,000 t/y per plant, modeled; none has stored | A | capital, share of nameplate captured | [checked](machines_e20/README.md) |
 | Machine: hydroxide, kiln, geologic storage | 390 | 249 | 184; 202 with fans | 1,000 modeled, not shown buildable | A | kiln and contactor | [reconciled](replication/reconcile_machine/README.md) |
 | Machine: solid amine, geologic storage | 1,020 | 371 | 165; 213 with gas heat | same | A | sorbent | [reconciled](replication/reconcile_amine/README.md) |
 | Machine: retired cooling tower as contactor for hydroxide and kiln | 471 | 288 | 220 | 0.115 central, 0.33 best per site | A | kiln, energy; the tower saves 9-12% | [checked](redteam3/engineered/README.md) |

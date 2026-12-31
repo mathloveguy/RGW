@@ -1,0 +1,22 @@
+rank,action,kind,counted_start_usd_per_t,after_usd_per_t,usd_removed_per_t,net_Mt_per_yr,chance,chance_from,cost_million_usd,years,score_expected_usd_saved_per_yr_per_usd_and_year,rank_without_tonnes,rank_if_my_chances_were_all_25pct,who,private_person,source
+1,Bury only slash piles certain to be burned,class B,85.2,72.3,12.9,0.53,0.25,assumed here: 0.5 a burial site x 0.5 proof,0.2,1,8.55,6,2,forest agency,no,expected/expected.py re-run
+2,Regenerate naturally with little fencing,class C,62.8,58.5,4.3,0.3,0.5,assumed here,0.1,1,6.45,3,4,forest programme,no,forest_design/levers.csv
+3,Pick only pasture with no burn record,class C,62.8,56.0,6.8,0.3,0.5,assumed here,0.2,1,5.1,4,5,forest programme,"desk part, do",forest_design/levers.csv
+4,Compress CO2 instead of liquefying at the next small plant,plant-captured,,,4.4,0.136,0.8,assumed here,0.1,1,4.8,2,7,plant owner,no,hub_e20/actions.csv
+5,Pilot burial of slash with timed one-pass handling,class B,85.2,58.6,26.6,0.53,0.1,assumed here: 0.5 a burial site x 0.2 one pass is enough,0.3,1,4.7,7,1,"forest agency, contractor",no,expected/expected.py re-run
+6,"Trace idle waste lime at a humid site, then outdoor uptake boxes","class A, from air",109.0,80.0,29.0,0.198,0.0225,tests_e20 D6 0.05 x P3 0.45,0.044,0.8,3.23,5,3,researcher,"yes, fund",expected/conditional.csv; tests_e20/tests.csv
+7,Buy power near $45 per MWh,plant-captured,,,4.0,0.925,0.4,assumed here,0.5,1,2.96,10,6,"utility, plant",no,hub_e20/actions.csv
+8,Develop sites near 1 Mt a year first,plant-captured,50.8,38.1,12.7,1.33,0.4,assumed here,1,3,2.25,11,8,ethanol companies,no,hub_e20/thresholds.csv
+9,Split-field blinded microbe trial,"class A, from air",249.0,67.0,182.0,0.286,0.04,tests_e20 P2,0.77,2,1.35,8,9,"university, farmers",large donor,tests_e20; microbial/fieldcheck/next_test.csv
+10,Read bulk discharge registers for a very large alkaline stream,"class A, from air",249.0,50.0,199.0,0.0112,0.01,tests_e20 D3,0.005,0.17,0.889,1,10,one person,"yes, do",tests_e20/tests.csv; alkali_bound/README.md
+11,Bench test of hung sheets and lime lagoon,"class A, from air",244.0,208.0,36.0,0.128,0.003,tests_e20 P6 0.06 x D6 0.05,0.035,0.33,0.553,9,11,laboratory,"yes, fund",expected/conditional.csv
+12,Lean verification,plant-captured,,,1.4,0.929,0.4,assumed here,0.5,2,0.52,13,12,registries,no,hub_e20/actions.csv
+13,Tender that also scores additionality,class C,62.8,59.4,3.4,0.3,0.3,assumed here,0.5,2,0.306,12,13,"government, programme",no,forest_design/levers.csv
+14,Settle and extend the Marquis permit,plant-captured,,,6.5,0.846,0.4,assumed here,5.0,2,0.22,15,14,"EPA, plant",no,hub_e20/actions.csv
+15,Fill ADM Decatur's spare permitted rate,plant-captured,,,13.1,0.458,0.5,assumed here,12.3,2,0.122,14,16,ADM,no,hub_e20/actions.csv
+16,Build at the engineering estimate,plant-captured,,,4.7,0.936,0.3,assumed here,5.0,3,0.088,18,15,"builders, lenders",no,hub_e20/actions.csv
+17,Pay more to protect regrowth from fire and grazing,class C,62.8,56.8,6.0,0.3,0.3,assumed here,1.5,5,0.072,16,17,forest programme,no,forest_design/levers.csv
+18,Tropical quarry-fines trial with tracers,"class A, from air",249.0,242.0,7.2,0.1,0.2,"outlook_e20 second model, 0.20",2,3.5,0.0206,17,18,"university, quarry",no,replication/croprock/checked.csv
+no gain,Age air-capture sorbents outdoors,"class A, from air",249.0,316.0,0.0,1.0,0.15,"outlook_e20 first model, 0.15",0.2,1.25,0.0,19,19,"university, supplier",large donor,replication/reconcile_amine/quote.csv
+no gain,Consent at Rosignano to stop neutralizing,"class A, from air",249.0,476.0,0.0,0.0034,0.12,consent_e20 0.12,2.5,3,0.0,20,20,"works, regulator",no,consent_e20/thresholds.csv
+no gain,"Prove 1,000-year storage in a sealed waste cavern","class A, from air",249.0,511.0,0.0,0.0097,0.5,slurry_e20 0.50,5,3,0.0,21,21,operator,no,slurry_e20/gap.csv

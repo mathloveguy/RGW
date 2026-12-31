@@ -6,35 +6,35 @@
 
 **Expected cost** is total expected yearly spending divided by total expected net tonnes, including projects that are refused or fail. The target is $20 or less at real sites.
 
-- **Claimed:** no examined route meets it for CO2 taken from ordinary air and stored at least 1,000 years (class A). The best real site, alkaline wastewater at an Italian factory (Rosignano), is [about $600 (range $500-1,130)](../consent_e20/README.md) for about 400 tonnes a year; the earlier estimate was [$497](../effluent_sites/README.md).
+- **Claimed:** no examined route meets it for CO2 taken from ordinary air and stored at least 1,000 years (class A). At a real site, the lowest is alkaline wastewater at an Italian factory (Rosignano), [about $605 (range $500-1,130)](../consent_e20/README.md) for about 410 tonnes a year; nothing is removed there today. A [first large capture machine](../machines_e20/README.md) is expected at about $920 ($750-1,070) for about 236,000 tonnes a year. On paper the lowest is about $56, at a wastewater works larger than any found, against about $290 for a mature machine.
 - **Benchmarks, kept apart:**
   - Durable from air: the figure above.
   - Plant-captured (ethanol fermentation; durable, not air capture): [about $75](../hub_e20/README.md) at the best-documented plant.
   - Short-lived (forest regrowth, stored for decades): [$48](../forest_design/README.md) on the best-documented land.
-- **One conditional pass under a rule change:** Rosignano, [if the acid it stops buying counts and its 33% acid is worth about $108 a tonne](../consent_e20/README.md) ($89-204 across the range of consent odds; $88 at the earlier odds). What the works pays is unknown. It is about 400 tonnes a year.
-- **Not claimed:** that it cannot be done, or that $600 is accurate. The pass/fail result is firmer than any single figure.
+- **One conditional pass under a rule change:** Rosignano, [if the acid it stops buying counts and its 33% acid is worth about $108 a tonne](../consent_e20/README.md) ($89-204 across the range of consent odds; $88 at the earlier odds). What the works pays is unknown. It is about 410 tonnes a year.
+- **Not claimed:** that it cannot be done, or that $605 is accurate. The pass/fail result is firmer than any single figure.
 
 ## 2. Ten assumptions or readings to attack
 
 Most decisive first (the author's judgment). "Read" means seen in an opened source. † marks a figure computed for this page by changing one input in a copy of the note's script.
 
-**1. No works is large enough.** An expected $20 needs one works [destroying 905,000 t a year of alkali](../alkali_bound/README.md) (counted as the CO2 it could take up) with bought acid. The largest documented is 48,400. Even if all their alkali counted, large works reach: alumina 576,000, soda ash 377,000, textiles 317,000.
-*Basis:* derived (at the earlier consent weights), which are kinder than the [settled ones](../consent_e20/README.md); capacities read, rates partly assumed; the search is English-language web only. *If wrong:* at the lowest site costs the need is 337,000, inside two of those ceilings though above every realistic reading (at most 233,000). A real 905,000 t works would overturn the verdict on paper. *Judge:* alkaline-waste chemist.
+**1. No works is large enough.** An expected $20 needs one works [destroying 1.06 million t a year of alkali](../consent_e20/README.md) (counted as the CO2 it could take up) with bought acid. The largest documented is 48,400. Even if all their alkali counted, large works reach: alumina 576,000, soda ash 377,000, textiles 317,000.
+*Basis:* derived; capacities read, rates partly assumed; the search is English-language web only. *If wrong:* across the consent odds the need is 0.90-1.8 million; an unlimited pool of works needs 595,000 each, 475,000 at the most favorable odds, which the alumina ceiling exceeds. Every realistic reading is at most 233,000. A real 1.06 million t works would overturn the verdict on paper. *Judge:* alkaline-waste chemist.
 
 **2. What "expected" means.** Refusals and failures are charged; unbought acid is not credited.
-*Basis:* our reading of the owner's "average expected cost". *If wrong:* counting only sites that proceed, Rosignano is [$433](../effluent_sites/README.md) (at the earlier consent weights). Assuming permit and method both succeed, it is [$87](../rules_e20/README.md), and with avoided acid also credited it passes at about $18 a tonne of acid. *Judge:* cost analyst.
+*Basis:* our reading of the owner's "average expected cost". *If wrong:* counting only sites that proceed, Rosignano is [$476](../consent_e20/README.md). Assuming permit and method both succeed, it is [$87](../rules_e20/README.md), and with avoided acid also credited it passes at about $18 a tonne of acid. *Judge:* cost analyst.
 
-**3. Consent to discharge at higher pH.** Rosignano: full consent 2% (0.3-5), lasting partial 10% (3-20), none 88%. Earlier: 3, 17, 80.
+**3. Consent to discharge at higher pH.** Rosignano: full consent 2% (0.3-5), lasting partial 10% (3-20), none 88%.
 *Basis:* AI judgment from the [permit and precedents](../consent_e20/README.md). *If wrong:* the low and high ends give $1,130 and $500; with the [earlier split of shares, generous (30/40/30) $309 and certain $176](../effluent_sites/README.md). With consent already held, the size in item 1 falls [to 299,000](../alkali_bound/README.md). *Judge:* discharge-permit specialist.
 
 **4. Rosignano's alkali load and uptake.** Mean load [454 million acid-equivalents a year, 0.7 mol CO2 taken up per equivalent](../effluent_sites/README.md), 15% chance the spared acid causes emissions elsewhere, 5% chance of no uptake.
-*Basis:* acid purchases read; the share reaching the outfall is inferred; uptake never measured. *If wrong* (at the earlier consent weights), base $497: half the load $887†, double $263†, four times $141†. [All inputs best and consent given: $27](../effluent_sites/README.md). *Judge:* ocean-alkalinity geochemist.
+*Basis:* acid purchases read; the share reaching the outfall is inferred; uptake never measured. *If wrong*, base $605: half the load $1,090†, double $319†, four times $169†. [All inputs best and consent given: $27](../effluent_sites/README.md). *Judge:* ocean-alkalinity geochemist.
 
 **5. The ethanol operator's cost report.** ADM Decatur [rebuilt at $75](../hub_e20/README.md): $34.7 capital and $19.8 reported operation, plus about $20 for items the report lacks (ageing equipment, insurance, tax, closure, land, registry).
 *Basis:* report table read; added items AI judgment. *If wrong:* without the added items, [$54.5](../hub_e20/README.md); with donated software and a training centre counted, $82. *Judge:* carbon-storage cost analyst.
 
 **6. Storage and monitoring at scale.** Compressing and injecting is expected to cost [$31 at 1 Mt a year, $99 at 0.1 Mt](../expected/README.md), before capture.
-*Basis:* derived from [US laboratory cost studies](../replication/ancillary/README.md). *If wrong:* with storage at $4.9, $8.6 or $11.5 a tonne, the ethanol [all-best floor is $19, $23 or $26](../hub_e20/README.md). For wastewater (at the earlier consent weights), monitoring halved gives $426† and doubled $630†. *Judge:* storage engineer.
+*Basis:* derived from [US laboratory cost studies](../replication/ancillary/README.md). *If wrong:* with storage at $4.9, $8.6 or $11.5 a tonne, the ethanol [all-best floor is $19, $23 or $26](../hub_e20/README.md). For wastewater, monitoring halved gives $530† and doubled $755†. *Judge:* storage engineer.
 
 **7. Yearly loss of regrowth on paid forest land.** 1.5%, on the [$48 design](../forest_design/README.md).
 *Basis:* AI judgment; no source measures it; [unpaid regrowth loses about 8%](../replication/reconcile_forest/README.md). *If wrong:* 0.75% gives $40†; 2.5% $59†; 4% $77†. With no loss, refusal or collapse, $30.5†. *Judge:* forest carbon economist.
@@ -43,7 +43,7 @@ Most decisive first (the author's judgment). "Read" means seen in an opened sour
 *Basis:* AI judgment informed by studies of other places. *If wrong:* share regrowing anyway 0, 40% or 60% gives $40†, $66†, $99†; displaced clearing 0 or 50% gives $35† or $69†. *Judge:* forest carbon economist.
 
 **9. Capital charged at 7.5% a year; forest costs and tonnes both discounted at that rate.**
-*Basis:* study rule, assumed. *If wrong:* ethanol is [$62 at 5% and $102 at 12.5%](../hub_e20/README.md); at 3% interest [Rosignano is $422 (at the earlier consent weights) and forest $41](../rules_e20/README.md). Forest with [nothing discounted is $48 instead of $63](../replication/reconcile_forest/README.md) (ordinary design). *Judge:* cost analyst.
+*Basis:* study rule, assumed. *If wrong:* ethanol is [$62 at 5% and $102 at 12.5%](../hub_e20/README.md); at 3% interest [Rosignano is $504 and forest $41](../rules_e20/README.md). Forest with [nothing discounted is $48 instead of $63](../replication/reconcile_forest/README.md) (ordinary design). *Judge:* cost analyst.
 
 **10. Storage class rulings.** [Bicarbonate in the sea counts as 1,000 years](../waters/README.md) (that line cites no source; [another note cites a registry](../replication/riverfines/README.md)). [Organic slurry in salt caverns or deep rock is unproven](../slurry_e20/README.md).
 *If wrong:* without the first, the wastewater tonnes are not durable and the conditional pass goes. With slurry accepted whatever its class, it is still [$420 to $786](../slurry_e20/README.md). *Judge:* geochemist; storage engineer.
@@ -79,10 +79,10 @@ With one specialty only, answer yours and stop. "I cannot tell" is a useful answ
 
 ## 4. What you need not check
 
-- **Arithmetic.** An automated harness reran the notes' scripts: [87 of 88 reproduced, one stops by design](../summary.csv). A match shows the sums repeat, not that inputs are right.
+- **Arithmetic.** An automated harness reran the notes' scripts: [88 of 89 reproduced, one stops by design](../summary.csv). A match shows the sums repeat, not that inputs are right.
 - **Transcription.** In an [audit of 40 headline figures](../evidence/verification_e20/README.md), 36 matched their source, one matched in number but not in meaning (since corrected) and three could not be checked. It does not test assumed inputs.
 - **To rerun one script** (Python 3.10+, no network, about 40 s): in `projects/carbon-capture/routes/effluent_sites/`, run `python3 -B effluent_sites.py`. It rewrites its CSV files; they should not change.
-- **To repeat a † figure:** in a copy, scale the load (`destroyed_eq`), `CONSENT` or the monitoring costs in [effluent_sites.py](../effluent_sites/effluent_sites.py) and call `simulate()` with 100,000 draws (baseline $494, against $497 at 200,000, both at the site note's earlier consent weights); or fix `bau`, `leak` or `h` in [design.py](../forest_design/design.py).
+- **To repeat a † figure:** for wastewater, in a copy of [consent_e20.py](../consent_e20/README.md)'s model, scale Rosignano's load (and the 5,000 t stop rule with it) or the monitoring cost `mrv1`, and average 200,000 draws at the settled weights (base $605); for forest, fix `bau`, `leak` or `h` in [design.py](../forest_design/design.py).
 
 ## 5. Reply form
 

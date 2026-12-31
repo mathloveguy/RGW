@@ -120,3 +120,9 @@ Run `python3 -B reconcile.py`. It writes [bridge.csv](bridge.csv), [quote.csv](q
 **Corrected:** "every Academies low value, $81" had swapped their own $70-186/t sorbent line for a 5-year one (with theirs, $163). The free-sorbent test is not decisive ($83 without balance of plant). $165 is below, not inside, the forecast ranges. Climeworks figures are now per net tonne. 3 kg/t is not the lowest published use. Added heat-carbon and power-carbon conditions; the headline "about $165" became "$165-185".
 
 **Not checked:** sibling storage-chain figures; price indices. The Academies' chapter could not be opened (read through the laboratory report). The lidded pit and site works may overlap slightly.
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- (1 Jan 2027 session) **Capture machines now have an expected cost.** With failures counted, a first large plant today is about $916 per net tonne (checker's variants $750-1,070), a mature plant on paper about $289, and by 2035 about $820 ($600-910). Earlier machine figures here are modeled costs without failures, or coarse ([machine note](../../machines_e20/README.md)).

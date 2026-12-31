@@ -94,3 +94,8 @@ Brine treatment, staffing, installation, power carbon and rock are assumed; pric
 - **Ruling:** documented / central / best are 2,150 / 576 / 185 (base to sea), none / 994 / 544 (stripping) and 471 / 288 / 220 (tower). Nothing reaches $100 or beats $165.
 - **For the summary:** borrowing a desalination plant's water or a retired cooling tower leaves every defensible case at $185 per net tonne or more, and the lowest one depends on an unverified membrane price.
 
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- (1 Jan 2027 session) **Capture machines now have an expected cost.** With failures counted, a first large plant today is about $916 per net tonne (checker's variants $750-1,070), a mature plant on paper about $289, and by 2035 about $820 ($600-910). Earlier machine figures here are modeled costs without failures, or coarse ([machine note](../../machines_e20/README.md)).

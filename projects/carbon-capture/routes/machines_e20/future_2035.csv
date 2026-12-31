@@ -1,0 +1,7 @@
+scenario,cumulative_mt_per_yr_2035,capital_learning_rate,variant,expected,median,p10,p90
+slow,0.6,0.05,published learning rates on cost only,911,895,575,no removal
+slow,0.6,0.05,learning plus reliability catching up [A],896,880,571,no removal
+middle,1.5,0.08,published learning rates on cost only,823,809,523,no removal
+middle,1.5,0.08,learning plus reliability catching up [A],690,678,484,1050
+fast,4.5,0.15,published learning rates on cost only,601,592,391,no removal
+fast,4.5,0.15,learning plus reliability catching up [A],435,433,337,540

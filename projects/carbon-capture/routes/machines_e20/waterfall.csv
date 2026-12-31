@@ -1,0 +1,9 @@
+step_added_in_this_order,change_usd_per_net_t,expected_so_far
+favorable: every input at its good end,,259
+installed capital,+185,444
+construction delay,+21,465
+share of nameplate captured,+167,632
+"upkeep, tax, chemicals",+92,724
+"energy use, price and carbon",+98,822
+storage and monitoring,+20,843
+chance of never running,+74,916

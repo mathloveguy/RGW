@@ -1,0 +1,172 @@
+# Where cost can still be taken out
+
+**AI model results and judgments from desk work. Nothing was measured and no expert has reviewed this.** Plant-captured carbon and short-lived storage are not durable removal from ordinary air, and are kept apart below.
+
+1 January 2027. Costs are 2025 US dollars per net tonne of CO2, before credits or product income. Storage classes: A is 1,000 years or more, B 100-1,000, C decades. This note prices actions, not routes, so it has no ledger.
+
+## Findings
+
+**The five top-ranked actions below do not remove carbon from air durably:** they are forest (class C), buried slash (class B) or plant-captured ethanol CO2. **The best-ranked action for durable removal from ordinary air is sixth: search for idle waste lime, then test it in outdoor boxes** (about $44,000, about 2% chance of leading to about $80 a tonne, no site yet).
+
+1. **For durable removal from air, no action we can list is likely to give a low cost.** Machines have no expected cost yet; one is being computed.
+2. **The surest savings are elsewhere:** ethanol-plant CO2 (from about $75 toward $47, or $36 with every saving), buried forest slash (about $85 to $72, or $59 with cheap handling) and forest regrowth ($63 to $48).
+3. **Nothing here reaches $20.** For durable removal from air, that needs a discovery, not engineering.
+
+## Today, best design, floor
+
+"Best design" uses only known engineering. "Floor" puts every input at its best at once; it is not a forecast.
+
+| Family | Today, best documented case | Best design | Floor |
+|---|---|---|---|
+| **From ordinary air, class A** | | | |
+| Machines, underground storage | no expected cost yet (being computed); none running at a known cost; first-plant design [390](../replication/reconcile_machine/README.md) | [249](../replication/reconcile_machine/README.md), middle inputs | [165](../replication/reconcile_amine/README.md) |
+| Machines or contactors, mineral or bicarbonate | none built | [244](../expected/README.md), expected, with untested parts | [19.6](../replication/reconcile_lowest/README.md); 54 with published prices only |
+| Waste alkalinity | [about 605](../consent_e20/README.md), Rosignano, 400 t a year | [109](../expected/README.md), thin waste lime, no site | [27](../effluent_sites/README.md) Rosignano; 12.7 lime |
+| Rock weathering | [no net removal shown](../replication/croprock/README.md) | 242, free fines, central | 127 |
+| Soil microbes | [effect unproven](../microbial/fieldcheck/README.md); 1,030 on paper | same | 17 |
+| **Not air capture, class A** | | | |
+| Ethanol-plant CO2 | [75](../hub_e20/README.md), ADM Decatur | 47, or 36 with every saving; one unbuilt site | 17.9 at 1 Mt a year |
+| **Shorter or unproven storage** | | | |
+| Durable biomass | [840](../slurry_e20/README.md), Kansas slurry, class unproven | 72, slash piles (B), no burial site | [25-32](../replication/biomass/README.md) (an earlier 11 was superseded) |
+| Forest regrowth (C) | [63](../forest_design/README.md), Acre land, no contract | 48 | [5](../replication/reconcile_forest/README.md) |
+
+## The largest levers
+
+Dollars removed per tonne. They overlap, so do not add them. The full list, with evidence, cost, time and tonnes: [levers.csv](levers.csv).
+
+| Lever | Removes | Evidence | Who acts |
+|---|---:|---|---|
+| Hydroxide machine: first plant to mature plant | 141 | engineering study, never shown | company |
+| Hydroxide machine: lower tax and insurance; wind-driven contactor | 20; 15 | assumed; untested | government; company |
+| Amine machine: sorbent at $15 a kg, from $27 | 54 | no bulk quote | supplier |
+| Film machine: hung sheets and lime lagoon both work | 36 | untested | researcher |
+| Thin waste lime: outdoor uptake proves high | 29 | laboratory only | researcher |
+| Rosignano: any lasting consent | 129, from [605 to 476](../consent_e20/README.md) | 12% judged likely | regulator |
+| Cropland rock: free fines, no grinding | 175 | assumed price | quarry |
+| Ethanol CO2: 1 Mt a year at a site, not 0.4 | 13 | cost curve, checked against built plants | company |
+| Slash: one-pass handling; only piles sure to burn | 27; 13 | no time study; assumed share | forest agency |
+| Kansas slurry: 1,000-year storage shown | 329, still 511 | 50% judged | operator |
+| Forest: unburnt land; natural regeneration | 7; 4 | growth maps; published costs | programme |
+
+## Ten actions, ranked
+
+**Rule:** chance of success, times dollars removed per tonne, times tonnes a year in reach, divided by (cost of the step times its years). It mixes storage classes, so compare ranks within a kind.
+
+- For class A from air, a saving counts only below $249, the cheapest machine on middle inputs: cutting a $1,030 route to $300 helps nobody. The script applies no such ceiling to the other kinds.
+- Cost covers the named step, not the plant that follows. Steps are counted as at least $50,000 and half a year.
+- Costs, years and most chances are assumed, so close ranks mean little. The full list is in [actions.csv](actions.csv).
+
+| # | Action | Kind | Removes | Chance | Cost, time | Who; can a private person? |
+|---:|---|---|---:|---:|---|---|
+| 1 | Bury only slash piles certain to be burned | B | $13 | 25% | $0.2M, 1 year | forest agency; no |
+| 2 | Let forest regrow naturally, little fencing | C | $4 | 50% | $0.1M, 1 year | programme; no |
+| 3 | Pick only pasture with no burn record | C | $7 | 50% | $0.2M, 1 year | programme; **could do the map work** |
+| 4 | Compress CO2 instead of liquefying at the next small ethanol plant | plant CO2 | $4 | 80% | $0.1M, 1 year | company; no |
+| 5 | Pilot slash burial with timed one-pass handling | B | $27 | 10% | $0.3M, 1 year | agency, contractor; no |
+| 6 | **Trace idle waste lime at a humid site, then outdoor boxes** | **A, air** | $29 | 2% | $44,000, 10 months | researcher; **could fund** |
+| 7 | Buy power near $45 per MWh | plant CO2 | $4 | 40% | $0.5M, 1 year | company, utility; no |
+| 8 | Develop ethanol sites near 1 Mt a year first | plant CO2 | $13 | 40% | $1M, 3 years | company; no |
+| 9 | Split-field blinded microbe trial | A if shown, air | $182 | 4% | $0.77M, 2 years | university; large donor |
+| 10 | Read bulk discharge registers for a huge alkaline stream | A, air | $199 | 1% | $5,000, 2 months | **could do**; needs a download |
+
+**Sensitivity.** Setting every chance I assumed to 25% keeps the same ten but puts slash handling first and the lime search third. Ignoring tonnes puts the register search first, because it is so cheap, though its chance is only 1%.
+
+**No gain counted:** ageing amine sorbents (success leaves $316, above the other machine), consent at Rosignano ($433) and the sealed-cavern test ($511).
+
+Expert review is not ranked, because it removes no cost, but it could change any figure here.
+
+## What looks reachable by 2035
+
+Chances are the two models' earlier judgments that at least one operation of 100,000 t a year meets the mark ([outlook](../outlook_e20/README.md)). They are not conditional on these actions.
+
+| Kind | Lowest expected cost if actions succeed | Chance by 2035, first / second model | Tonnes at that cost |
+|---|---|---|---|
+| Class A, from air | about 50-80: thin lime 80; 67 or 50 if a long shot comes off | $100 or less: 9 / 14%; $50: 2.4 / 4%; $20: 0.35 / 0.7% | 0.2 Mt a year on paper; no site |
+| Ethanol-plant CO2 | 47; 36 with every saving | $50 or less: 42 / 60% | 0.72 Mt (Marquis); 2.2 Mt modeled if all permits are granted |
+| Class B | 72; 59 with one-pass handling | $100 or less, any durable biomass: 50 / 33% | about 0.5 Mt modeled; no burial site |
+| Class C | 48 | $50 or less: 75 / 85% | 0.3 Mt if 100,000 ha enroll |
+
+For class A from air, both models put even odds at about $230. Much ethanol CO2 is already claimed as cleaner fuel, so fewer tonnes may count as removal.
+
+## What stays after the listed levers
+
+Large costs that the listed levers do not remove, or remove only partly, at the sizes shown ([reachable.csv](reachable.csv)). They are not physical floors.
+
+| Cost | Size |
+|---|---|
+| Compressing and injecting CO2 | [$31 at 1 Mt a year, $99 at 0.1 Mt](../expected/README.md), expected. It falls with size and good inputs: $18 at 1 Mt with every input best; the [ethanol hub floor](../hub_e20/README.md), capture included, is $17.9, against $38 expected |
+| Monitoring and registry for storage in place | $9.8 at 1 Mt, $18.5 at 0.1 Mt; lean rules trim this only a little |
+| Spreading rock | $41 at best, $96 central |
+| Forest in Acre, each removed alone from $63 (cheaper land, unburnt land and a scored tender trim these) | rent and owner premium $32; lost forest $21; displaced grazing $18; land that would regrow anyway $11 |
+| Permission | no price: a refusal removes nothing |
+
+**What $20 from air would need.** Each is a discovery:
+
+- a cheap soil treatment proven to add [about 4.8 t of CO2 per hectare a year](../microbial/fieldcheck/README.md) from silicate rock;
+- a works destroying [about 1.06 million t a year of alkali](../consent_e20/README.md) with bought acid (largest documented: 48,400), or one of about 299,000 t with consent already in hand;
+- a reactive solid already being moved that takes up [over 126 kg of CO2 per tonne](../sweep_e20/README.md), at 1 Mt a year, and would not have reacted anyway;
+- a way to capture and store that needs neither compression nor bought material.
+
+## What ranks first for durable removal from air
+
+If the aim is cost rather than a verdict, and the durable, from-air rule stays, the idle-lime search ranks first: about $9,000 of desk work, then $35,000 of outdoor boxes only if a site is found. The likeliest result, about 95%, is that no large idle stock exists in a humid place. That would close one of the cheapest class A routes we have on paper. If one does exist, the result would give its size, its owner and, after the boxes, whether the lime takes up CO2 outdoors as fast as in the laboratory. Neither is known now. If plant-captured carbon counts, the largest single saving on durable CO2 is siting ethanol storage near 1 Mt a year ($13), which only companies can do. This is a ranking, not a recommendation to spend or to contact anyone.
+
+## Limits
+
+- Savings come from sibling models. Machine levers are gaps between central and best lines, not tested improvements.
+- The slash levers were re-run here with the [expected-cost model](../expected/README.md).
+- "Today" mixes expected costs with central design costs where no expected cost exists (machines, rock).
+- No row for ocean alkalinity, electrochemical routes or ocean biology.
+- Checked once by a second AI session (end).
+
+Run `python3 -B agenda_e20.py` (a few seconds). It reads the sibling CSVs and writes the three tables here.
+
+## Independent check (1 Jan 2027, second AI session)
+
+An AI check by the second outlook model, not expert review. The `machines_e20` note was not opened.
+
+**Confirmed**
+- Two runs of the delivered script gave byte-identical CSVs, equal to the delivered files. The edited script also reruns identically.
+- The levers and headline figures traced to the cells or notes named: both machine stacks and their lines, the film, rock, hub, forest and slurry figures, and the slash re-runs.
+- The $31 and $99 storage figures and the $9.8 and $18.5 monitoring figures match the [expected-cost note](../expected/README.md).
+
+**Corrected**
+
+| Item | Old | New | Why |
+|---|---|---|---|
+| Rosignano lever | 497 to 433 (saves 64) | 605 to 476 (saves 129) | [consent note](../consent_e20/README.md), settled odds; no rank changes |
+| Alkali needed for $20 | 905,000 t | 1.06 million t | same |
+| Biomass floor | 11 | 25-32 | 11 was superseded by a rebuild |
+| Lowest class A from air if actions succeed | about 80 | about 50-80 | two long-shot actions end lower |
+| "Cannot be bought down" | no listed action removes these | they stay, or fall only partly | size cuts storage cost; land and tender levers cut the Acre items |
+| Ranking rule | ceiling for every kind | ceiling applied to air only | that is what the script does |
+| Opening | top actions' classes not stated | stated, with the best durable air action apart | |
+| Wording | "first effort" as advice | a ranking | |
+
+**My own top five.** Same rule, with my judged chances; other costs and gains as in the table. The ceiling is also applied to ethanol CO2, so compressing at a small plant (about $74, above Cardinal's $57) scores nothing.
+
+| # | Action | Kind | My chance |
+|---:|---|---|---:|
+| 1 | Regenerate naturally with little fencing | C | 60% |
+| 2 | Bury only slash certain to be burned | B | 15% |
+| 3 | Pilot one-pass slash handling | B | 10% |
+| 4 | Pick pasture with no burn record | C | 40% |
+| 5 | Idle-lime search and boxes | A, air | 2% |
+
+The order mostly survives. For durable removal from air the lime search stays first, then the register screen. All these chances are judgment.
+
+**Weak points**
+- The score divides by step cost and compares unlike things. A $4 forest choice outranks a $199 long shot. Read it within a kind.
+- "Removes" assumes the step's success delivers the whole saving. Picking unburnt land or selecting sure-to-burn piles is a rule to adopt more than a research result.
+- The tropical quarry trial takes its 20% chance from my outlook, where success meant $100-150 a tonne, but books only $242 (free fines). With about $125 it would still not reach the top five.
+- One check in [tests](../tests_e20/README.md) is missing: reading reports on acid use at Chinese soda works ($1,000, days, 3%). On this rule it would rank near the lime search.
+- The register screen's tonnes use the earlier 20% consent odds; today's 12% would lower its score.
+- There are no rows for ocean routes, and no expected cost yet for machines.
+
+**Two sentences for the summary page:** No listed action reaches $20, and the five that rank highest save money only on forest, buried slash or ethanol-plant CO2, not on durable removal from ordinary air. For that, the best-ranked step is a search for idle waste lime with outdoor tests, with about a 2% chance of leading to about $80 a tonne at a site not yet found.
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- (1 Jan 2027 session) **Capture machines now have an expected cost.** With failures counted, a first large plant today is about $916 per net tonne (checker's variants $750-1,070), a mature plant on paper about $289, and by 2035 about $820 ($600-910). Earlier machine figures here are modeled costs without failures, or coarse ([machine note](../machines_e20/README.md)).

@@ -1,0 +1,15 @@
+item,unit,earlier_3_17_80,settled_2_10_88,low_chances_0.3_3_96.7,high_chances_5_20_75,basis_tag
+"paper works 20,000 t/y, expected cost",USD/net t,359,436,801,362,D on A: paper case
+"paper works 100,000 t/y, expected cost",USD/net t,86.1,101,175,85.7,D on A: paper case
+"paper works 200,000 t/y, expected cost",USD/net t,48.3,55.7,93.5,47.9,D on A: paper case
+"one works, size for expected USD 20",t CO2-eq/y,903000,1060000,1800000,898000,D on A: paper case
+"one works, size for expected USD 50",t CO2-eq/y,289000,342000,610000,286000,D on A: paper case
+"one works, size for expected USD 100",t CO2-eq/y,126000,152000,279000,126000,D on A: paper case
+"one works, size for USD 20 with full consent held",t CO2-eq/y,299000,299000,299000,299000,"D on A: not E20; full consent, so the weights do not enter"
+"one works, size for USD 50 with full consent held",t CO2-eq/y,95500,95500,95500,95500,"D on A: not E20; full consent, so the weights do not enter"
+"unlimited pool, size per works for expected USD 20",t CO2-eq/y,475000,595000,1210000,475000,D on A: paper pool
+"unlimited pool, size per works for expected USD 50",t CO2-eq/y,175000,219000,445000,175000,D on A: paper pool
+"unlimited pool, size per works for USD 20 with full consent held",t CO2-eq/y,145000,145000,145000,145000,D on A: not E20
+"Rosignano, expected (check against expected.csv)",USD/net t,496,605,1130,500,D on A
+"Rosignano, sites that proceed",USD/net t,432,476,546,450,D on A: not E20
+"Rosignano, expected, capital at 3 % over 30 years (5.1 % a year)",USD/net t,421,504,872,428,D on A: not the study's rule

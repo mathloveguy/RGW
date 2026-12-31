@@ -1,0 +1,11 @@
+rank_group,route,expected_usd_per_net_t,tonnes_net_per_yr,standing,source
+"real site, nothing removed there yet","Alkaline wastewater, Rosignano, stop neutralizing","about 605 (500-1,130)",about 410,real works; needs a consent judged 88 % refused,consent_e20
+"modeled new plant, no site; capital and size from STRATOS",First large capture machine (modeled STRATOS-type plant),916,236000,no plant of this kind has stored a tonne yet,this note
+operating and storing,Capture machine at Mammoth as it runs,rebuilt 8000-31000 (not an expected value),1350,operating plant,plants.csv
+effect unproven,"Farm microbes, 200,000 ha, if the effect is real","about 1,000",not established,effect unproven,microbial/fieldcheck
+paper,"Alkaline wastewater works of 200,000 t/y alkali",56,"about 11,600",no such works found,"expected, consent_e20"
+paper,Thin waste lime in the open,109-162,0 documented,hypothetical sites,expected
+paper,Lime pools,154-332,0 documented,hypothetical,expected
+paper,"Waste-lime film machine, every lever",244,0 documented,unbuilt,expected
+paper,Recirculated leachate,280,0 documented,uptake unproven,expected
+paper,"nth capture machine, hydroxide and kiln",289,768000 per 1 Mt/y plant,middle assumptions achieved,this note

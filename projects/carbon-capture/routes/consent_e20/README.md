@@ -121,3 +121,24 @@ Reproduce: `python3 -B consent_e20.py` (about 15 s) writes `precedents.csv`, [`c
 **For the summary page, best documented site:** The best documented site for durable removal from air is the Rosignano soda works in Italy, at an expected cost of about $600 per net tonne (range $500-1,130) for about 400 expected tonnes a year, because permission to stop neutralizing is unlikely.
 
 **For the conditional pass:** If avoided acid purchases counted, Rosignano would reach $20 only if its 33 % acid were worth about $108 a tonne (about $89-204 across the range of consent odds; $88 at the earlier odds); what the works pays is unknown.
+
+## Size thresholds at the settled consent weights (1 Jan 2027)
+
+[`thresholds_e20.py`](thresholds_e20.py) writes [`thresholds.csv`](thresholds.csv) with this note's cost model [D on A]. Earlier weights are 3/17/80, recomputed here (within 1% of the figures published elsewhere). Settled weights are 2/10/88. The range runs from the high chances (5/20/75) to the low ones (0.3/3/96.7). All sizes are paper cases; CO2-eq means one CO2 per equivalent of alkali destroyed.
+
+| Figure | Earlier weights | Settled | Range |
+|---|---:|---:|---:|
+| Paper works 20,000 t/y, USD per net t | 359 | 436 | 362-801 |
+| Paper works 100,000 t/y | 86 | 101 | 86-175 |
+| Paper works 200,000 t/y | 48 | 56 | 48-94 |
+| One works, size for $20, t CO2-eq/y | 903,000 | 1,060,000 | 898,000-1,800,000 |
+| for $50 | 289,000 | 342,000 | 286,000-610,000 |
+| for $100 | 126,000 | 152,000 | 126,000-279,000 |
+| for $20, full consent held (not E20) | 299,000 | 299,000 | does not depend on the weights |
+| Unlimited pool, size per works for $20 | 475,000 | 595,000 | 475,000-1,210,000 |
+| Pool, for $50 | 175,000 | 219,000 | 175,000-445,000 |
+| Pool, for $20, consent held (not E20) | 145,000 | 145,000 | does not depend on the weights |
+| Rosignano, sites that proceed, USD (not E20) | 432 | 476 | 450-546 |
+| Rosignano, capital at 3% over 30 years, USD | 421 | 504 | 428-872 |
+
+**For [alkali_bound](../alkali_bound/README.md):** its verdict gets stronger, since one works now needs about 1.06 million t against sector ceilings of 576,000, 377,000 and 317,000, and even an unlimited pool needs 595,000 a works, which is above the alumina ceiling too (at the high end of the chances, 475,000, that ceiling would still exceed the pooled size).

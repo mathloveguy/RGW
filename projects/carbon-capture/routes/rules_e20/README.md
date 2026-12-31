@@ -7,8 +7,8 @@
 Corrected on 1 January 2027 after an [independent check](#independent-check-1-jan-2027-second-ai-session).
 
 - **Under the study's rules, no documented route is at an expected $20.** No single rule change gives a pass at a documented site without depending on a price nobody has read for that site.
-- **The rule that matters most is whether savings count.** At Rosignano, an Italian soda works, leaving acid out of alkaline wastewater costs $497 per expected tonne. The acid not used is worth about $5.46 for each dollar of the price of a tonne of 33% hydrochloric acid. It reaches $20 only if that price is at least **$87.5** (cost is zero at $91). At $0 the cost stays $497; at $150 it is -$321. No price for this works was found. The acid is supplied by the co-located company Inovyn, part of it as a by-product. The prize is about **760 expected tonnes a year**.
-- **"Typical conditions" with the saving** assumes a permit we judge 20% likely. It then needs an acid price of only about $18 a tonne, for about 15,000 t a year.
+- **The rule that matters most is whether savings count.** At Rosignano, an Italian soda works, leaving acid out of alkaline wastewater costs $605 per expected tonne (range $500-1,130 across the consent chances). The acid not used is worth about $5.42 for each dollar of the price of a tonne of 33% hydrochloric acid. It reaches $20 only if that price is at least **$108** (range $89-204; cost is zero at $112). At $0 the cost stays $605; at $150 it is -$209. No price for this works was found. The acid is supplied by the co-located company Inovyn, part of it as a by-product. The prize is about **400 expected tonnes a year**.
+- **"Typical conditions" with the saving** assumes a permit we judge 12% likely. It then needs an acid price of only about $18 a tonne, for about 15,000 t a year.
 - **If the saving is that large, money is not what blocks it.** The works would want to stop buying the acid anyway; the discharge permit stops it. A cost per tonne then no longer measures what a carbon buyer would pay for.
 - **Accepting storage for decades is not enough.** The best documented forest land (all Acre) costs $48 and never goes below $25.7. A far-western zone reaches $16.7, but its area is only derived.
 - **Counting ethanol-plant CO2 gives no pass.** Its lowest figure under any real-cost rules is $27, for an unbuilt design. Only tax credits take it below $20, and those are a transfer.
@@ -19,8 +19,8 @@ Expected 2025 US dollars per net tonne. **Bold** = $20 or less. Parentheses = th
 
 | Route | Admitted by | Strict | 3 Savings credited | 5 Payments counted (transfer) | 6 No registry fee | 7 Capital at 3% | 8 Typical conditions | All real-cost rules, failures counted | All real-cost rules, typical |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Wastewater, Rosignano | strict | 497 | **-321** to 497 [a] | 225 | 487 | 422 | 87 | **-405** to 413 [a] | **-496** to 70 [a, b] |
-| Wastewater, 200,000 t/y works, paper | strict | 48 | **-765** to 48 [a, c] | **-224** [d] | 43 | 43 | **12** [b, c] | **-776** to 38 [a, c] | **-558 to 8** [a, b, c] |
+| Wastewater, Rosignano | strict | 605 | **-209** to 605 [a] | 333 | 595 | 504 | 87 | **-320** to 494 [a] | **-496** to 70 [a, b] |
+| Wastewater, 200,000 t/y works, paper | strict | 56 | **-756** to 56 [a, c] | **-216** [d] | 50 | 49 | **12** [b, c] | **-768** to 43 [a, c] | **-558 to 8** [a, b, c] |
 | Ethanol CO2, Red Trail | 2 | (79) | 79, none saved | **-18** [d, e] | (77) | (71) | (70) | 69 | 62 |
 | Ethanol CO2, Blue Flint | 2 | (77) | 77, none saved | **-15** [d, e] | (75) | (68) | (70) | 66 | 60 |
 | Ethanol CO2, ADM Decatur | 2 | (75) | 75, none saved | **-17** [d, e] | (73) | (62) | (70) | 60 | 56 |
@@ -57,7 +57,7 @@ A negative cost means the acid saved is worth more than the programme costs. The
 | 6. Registry fee charged | An unverified tonne is only a claim | Keep monitoring, drop registry and outside audit | Cost saved, but for a lesser product: nobody has checked the tonne |
 | 7. Capital at 7.5% a year | Roughly a private return | 3% real interest, repaid over 30 years (5.1% a year) | A choice about who bears risk and time |
 | 8. Failures counted | The money is spent even when nothing is removed | Assume it is allowed and works | Neither: it hides a cost |
-| 9. Minimum size | Small projects cannot carry fixed costs | Allow any size | Raises Rosignano to $532; changes no other route |
+| 9. Minimum size | Small projects cannot carry fixed costs | Allow any size | Raises Rosignano to $646; changes no other route |
 
 A literal 3% of capital a year is lower still and adds no documented pass. Forest rows use 3% for money and tonnes alike.
 
@@ -92,7 +92,7 @@ Documented deployments only, in million net tonnes a year. Full lists: [sets.csv
 
 ## How the savings were valued
 
-- **Acid.** Each expected net tonne at Rosignano spares 49,400 equivalents, or 5.46 t of 33% acid. That is more than the ideal ratio, because losses reduce the CO2 but not the acid. It is saved only on the granted share after consent; refused applications stay in the cost. The high and low columns use **$150 and $0** a tonne of 33% acid [A], chosen from these points [S, [sources.csv](sources.csv)]:
+- **Acid.** Each expected net tonne at Rosignano spares 49,100 equivalents, or 5.42 t of 33% acid. That is more than the ideal ratio, because losses reduce the CO2 but not the acid. It is saved only on the granted share after consent; refused applications stay in the cost. The high and low columns use **$150 and $0** a tonne of 33% acid [A], chosen from these points [S, [sources.csv](sources.csv)]:
 
 | Evidence | USD a tonne | What it is, and is not |
 |---|---:|---|
@@ -118,7 +118,7 @@ The study's earlier acid figure, $132-198, is per tonne of CO2 taken up at full 
 
 ## Limits and rebuilding
 
-`python3 -B rules_e20.py` reruns the sibling notes' models and matches each one's strict figure within 2% (waste lime within 5%) before changing a rule. The machine figure is a coarse three-case average. Numbers and their sources: [relaxations.csv](relaxations.csv). Permit odds, acid leakage and many cost lines are AI judgment carried over from those notes.
+`python3 -B rules_e20.py` reruns the sibling notes' models and matches each one's strict figure within 2% (waste lime within 5%) before changing a rule. The machine figure is a coarse three-case average. Numbers and their sources: [relaxations.csv](relaxations.csv). The wastewater consent chances (full 2%, partial 10%, none 88%) and cost model come from [consent_e20](../consent_e20/README.md); the two alumina works keep their site note's earlier chances. Permit odds, acid leakage and many cost lines are AI judgment carried over from those notes.
 
 There is no ledger here: this note changes the rules, and the study's ledger holds strict-rule figures only.
 
@@ -140,18 +140,21 @@ There is no ledger here: this note changes the rules, and the study's ledger hol
 
 **Weak points.** $150 is a judged ceiling: dearer acid would make the case stronger, and surplus by-product could be worth nothing. A break-even within a few dollars of one sample quote decides nothing. Ethanol $27 rests on 3% interest (5.1% with repayment); at 7.5% it is $31. Renewed forest misses by $0.9 on a paper case. The permit odds are judgment. No additionality test was applied.
 
-**For the summary page** ([target20](../target20/README.md), "Saved purchases credited"), replace "That exceeds the expected cost of the two paper works, but not Rosignano's." and the sentence after it with: "At Rosignano the acid not used would be worth about $514 per expected net tonne at $94 a tonne of 33% acid, more than the $497 cost, but no price for this works is known: the route reaches $20 only above $87.5, and stays at $497 if the acid is worth nothing; if it is worth that much, the obstacle is the discharge permit rather than money, and the tonne may need no carbon payment."
+**For the summary page** ([target20](../target20/README.md), "Saved purchases credited"): "At Rosignano the acid not used would be worth about $511 per expected net tonne at $94 a tonne of 33% acid, against a cost of $605, and no price for this works is known: the route reaches $20 only above $108, and stays at $605 if the acid is worth nothing; where the saving covers the cost, the obstacle is the discharge permit rather than money, and the tonne may need no carbon payment."
 
 **Three sentences.**
 
-1. Under the study's rules nothing documented passes; counting avoided acid, Rosignano alone can pass, if its 33% acid is worth at least $87.5 a tonne (about 760 expected tonnes a year), or at least about $18 if the permit is taken as granted (15,000 t).
+1. Under the study's rules nothing documented passes; counting avoided acid, Rosignano alone can pass, if its 33% acid is worth at least $108 a tonne ($89-204 across the consent range; about 400 expected tonnes a year), or at least about $18 if the permit is taken as granted (15,000 t).
 2. Under no real-cost rule set examined do ethanol CO2, slurry, biomass, waste lime, machines, microbes, renewed forest or forest on documented land reach $20; paper works and paper forest can, and have no site.
 3. The owner must decide whether avoided purchases count; if so, the next step is to learn what Rosignano's acid is worth, how much reaches the sea and whether a higher pH could be allowed, and any contact needs the owner's approval.
 
 - Re-plugged later on 1 Jan 2027: ethanol supply at $100 1.67 to 2.29 Mt a year (Blue Flint and ADM added; all-real-cost sets 1.98 and 2.0 to 2.61 and 2.62); Los Angeles slurry strict $1,200 to $1,120, any class $840 to $785, after the source audit. Passing cells and the never-passes list did not change.
 
+- Re-plugged again on 1 Jan 2027 to the settled consent chances ([consent_e20](../consent_e20/README.md)): Rosignano strict $497 to $605, about 760 to 400 expected t a year, acid value for $20 $87.5 to $108, savings cell -321 to 497 now -209 to 605; paper 200,000 t works $48 to $56; paper 700,000 t works $17.8 to $20.1, so it no longer passes strict rules. Passing cells in the matrix did not change. The check's figures above are at the earlier chances.
+
 ## Later findings that affect this note (31 Dec 2026)
 
-Cross-note audit. Both points it raised (ethanol supply, Los Angeles slurry) are now applied above; see the line under the independent check.
+Cross-note audit. The files above are unchanged.
 
-**Later finding (1 Jan 2027):** [Consent precedents](../consent_e20/README.md) put full consent at 2%, lasting partial at 10% and none at 88% (here 3, 17 and 80%). Strict Rosignano is then about $605 (not $497), about 400 t a year, and $20 needs 33% acid worth about $108 a tonne ($89-204 across the consent range), not $87.5.
+- (1 Jan 2027 session) **Capture machines now have an expected cost.** With failures counted, a first large plant today is about $916 per net tonne (checker's variants $750-1,070), a mature plant on paper about $289, and by 2035 about $820 ($600-910). Earlier machine figures here are modeled costs without failures, or coarse ([machine note](../machines_e20/README.md)).
+- (1 Jan 2027 session) **Re-plug done.** The two 'Re-plugged' notes above settle the earlier audit lines: ethanol supply and Los Angeles slurry are updated, and `rules_e20.py` runs through again (checked on a scratch copy).

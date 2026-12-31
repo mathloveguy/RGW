@@ -3,26 +3,32 @@ wastewater,value of acid not used: sulfuric acid at $120/t of pure acid,5.88,"US
 wastewater,"value of acid not used: hydrochloric acid, 33 %, high case $150/t",16.6,"USD per 1,000 equivalents",sources.csv: bulk values,A on S
 wastewater,"value of acid not used: hydrochloric acid, 33 %, at $94.2/t delivered in Germany",10.4,"USD per 1,000 equivalents",sources.csv: intratec_hcl,D on S
 wastewater,"value of acid not used: hydrochloric acid, 31 %, at $21.3/t at a Chinese works",2.51,"USD per 1,000 equivalents",sources.csv: intratec_hcl,D on S
-"Wastewater, Rosignano",check: strict figure rebuilt here against the note's,497 against 497,USD/net t,"effluent_sites/expected.csv, base, rosignano",agrees
-"Wastewater, Rosignano","acid not used, thousand equivalents per expected net t",49.4,"1,000 eq","effluent_sites/expected.csv, base, rosignano; saved only if consent is given and the acid is not an unavoidable by-product (15 % chance it is)",D on N
-"Wastewater, Rosignano","acid price at which expected cost, acid credited, is $20",9.67,"USD per 1,000 equivalents",this script,D on N
-"Wastewater, Rosignano",the same as a price of 33 % hydrochloric acid,87.5,USD/t of 33 % acid,this script,D on N
-"Wastewater, Rosignano",expected tonnes with no minimum size,772,net t/y,effluent_sites model with MIN_NET = 0,D on N
+"Wastewater, Rosignano",check: strict figure rebuilt here against the note's,605 against 605,USD/net t,"consent_e20/expected.csv, strict, second session, central 2/10/88",agrees
+"Wastewater, Rosignano","acid not used, thousand equivalents per expected net t",49.1,"1,000 eq","consent_e20/expected.csv, strict, second session, central 2/10/88; saved only if consent is given and the acid is not an unavoidable by-product (15 % chance it is)",D on N
+"Wastewater, Rosignano","acid price at which expected cost, acid credited, is $20",11.9,"USD per 1,000 equivalents",this script,D on N
+"Wastewater, Rosignano",the same as a price of 33 % hydrochloric acid,108,USD/t of 33 % acid,this script,D on N
+"Wastewater, Rosignano, capital at 3 % over 30 years",check: strict figure rebuilt here against the note's,504 against 504,USD/net t,consent_e20/thresholds.csv,agrees
+"Wastewater, Rosignano, acid credited at 87.5 USD/t",check: strict figure rebuilt here against the note's,130 against 130,USD/net t,consent_e20/expected.csv,agrees
+"Wastewater, Rosignano, acid credited at 150 USD/t",check: strict figure rebuilt here against the note's,-209 against -209,USD/net t,consent_e20/expected.csv,agrees
+"Wastewater, Rosignano",expected tonnes,412,net t/y,consent_e20 model,D on N
+"Wastewater, Rosignano",expected tonnes with no minimum size,418,net t/y,consent_e20 model with MIN_NET = 0,D on N
+"Wastewater, Rosignano","acid price at which expected cost, acid credited, is zero",112,USD/t of 33 % acid,this script,D on N
 "Wastewater, Rosignano, typical conditions",check: strict figure rebuilt here against the note's,87.1 against 87.1,USD/net t,"expected/expected.py, check of eff_ros at 500 million equivalents",agrees
-"Wastewater, Rosignano","acid price needed with fee dropped and capital at 3 % as well, as 33 % hydrochloric acid",72.0,USD/t of 33 % acid,this script,D on N
-"Wastewater, Rosignano",acid at the Chinese price,373,USD/net t,this script,D on N
-"Wastewater, Rosignano","acid at the German price, credited only for the share the works makes on purpose (47 of 77 kt)",184,USD/net t,"effluent_sites/README.md, section on acid no longer bought; partly double counts the 15 % leakage chance",D on N
+"Wastewater, Rosignano","acid price needed with fee dropped and capital at 3 % as well, as 33 % hydrochloric acid",87.3,USD/t of 33 % acid,this script,D on N
+"Wastewater, Rosignano",acid at the Chinese price,482,USD/net t,this script,D on N
+"Wastewater, Rosignano","acid at the German price, credited only for the share the works makes on purpose (47 of 77 kt)",293,USD/net t,"effluent_sites/README.md, section on acid no longer bought; partly double counts the 15 % leakage chance",D on N
 "Wastewater, Rosignano",typical conditions with acid at the Chinese price,1.49,USD/net t,expected/expected.py eff_ros central case; consent taken as granted,D on N
-"Wastewater, Rosignano","acid saved, expected",4150,t/y of 33 % acid,effluent_sites model,D on N
+"Wastewater, Rosignano","acid saved, expected",2240,t/y of 33 % acid,consent_e20 model,D on N
 "Wastewater, Aughinish",check: strict figure rebuilt here against the note's,992 against 992,USD/net t,"effluent_sites/expected.csv, base, aughinish",agrees
 "Wastewater, Aughinish",avoided costs credited: sulfuric acid at $120/t,724,USD/net t,"effluent_sites model; acid tonnage itself inferred; the acid also removes aluminium, not charged here",D on A
 "Wastewater, Alunorte",check: strict figure rebuilt here against the note's,1310 against 1310,USD/net t,"effluent_sites/expected.csv, base, alunorte",agrees
 "Wastewater, Alunorte",avoided costs credited: sulfuric acid at $120/t,1020,USD/net t,"effluent_sites model; acid tonnage itself inferred; the acid also removes aluminium, not charged here",D on A
-"Wastewater, 200,000 t/y works",check: strict figure rebuilt here against the note's,48.4 against 48.4,USD/net t,"expected/results.csv, eff200",agrees
-"Wastewater, 200,000 t/y works","acid not used, thousand equivalents per expected net t",49.1,"1,000 eq","expected/results.csv, eff200; saved only if consent is given and the acid is not an unavoidable by-product (15 % chance it is)",D on N
-"Wastewater, 200,000 t/y works","acid price at which expected cost, acid credited, is $20",0.578,"USD per 1,000 equivalents",this script,D on N
-"Wastewater, 200,000 t/y works",the same as a price of 33 % hydrochloric acid,5.23,USD/t of 33 % acid,this script,D on N
-"Wastewater, 700,000 t/y works (PAPER)","strict rules, unchanged",17.8,USD/net t,"expected/what_if.csv, eff700 (17.8): a paper case that already passes",D on N
+"Wastewater, 200,000 t/y works",check: strict figure rebuilt here against the note's,55.7 against 55.7,USD/net t,consent_e20/thresholds.csv,agrees
+"Wastewater, 200,000 t/y works","acid not used, thousand equivalents per expected net t",49.0,"1,000 eq",consent_e20/thresholds.csv; saved only if consent is given and the acid is not an unavoidable by-product (15 % chance it is),D on N
+"Wastewater, 200,000 t/y works","acid price at which expected cost, acid credited, is $20",0.729,"USD per 1,000 equivalents",this script,D on N
+"Wastewater, 200,000 t/y works",the same as a price of 33 % hydrochloric acid,6.60,USD/t of 33 % acid,this script,D on N
+"Wastewater, 700,000 t/y works (PAPER)","strict rules, unchanged",20.1,USD/net t,consent_e20 model; 17.8 at the earlier consent weights,D on N
+"Wastewater, one works (PAPER)","size for an expected USD 20, strict rules",1060000,t CO2-eq/y,consent_e20/thresholds.csv,N
 "Ethanol CO2, Red Trail",check: strict figure rebuilt here against the note's,78.6 against 78.6,USD/net t,"hub_e20/options.csv, 1a",agrees
 "Ethanol CO2, Red Trail",t stored per net t,1.14,t/t,hub_e20 model,D on N
 "Ethanol CO2, Blue Flint",check: strict figure rebuilt here against the note's,76.8 against 76.8,USD/net t,"hub_e20/options.csv, 1b",agrees
@@ -74,21 +80,21 @@ waste lime,burial fee no longer paid,4.03-5.56,USD/t,"evidence/carbide_sites/REA
 "Farm microbes, cost per hectare",check: strict figure rebuilt here against the note's,79.5 against 79.6,USD/net t,"microbial/fieldcheck/e20.csv, base, cost_usd_ha",agrees
 Farm microbes,check: strict figure rebuilt here against the note's,1030 against 1030,USD/net t,"microbial/fieldcheck/e20.csv, base",agrees
 Farm microbes,"farmer payment inside the strict cost, a transfer",270,USD/net t,microbial/fieldcheck/cost_inputs.csv,D on N
-"Wastewater, Rosignano",strict rules,497,USD/net t,"effluent_sites, expected model rerun",D on N
-"Wastewater, Rosignano",6 no registry or third-party fee,487,USD/net t,"effluent_sites, expected model rerun",D on N
-"Wastewater, Rosignano","7 capital at 3 % real, 30 years",422,USD/net t,"effluent_sites, expected model rerun",D on N
-"Wastewater, Rosignano",7 literal flat 3 % a year,357,USD/net t,"effluent_sites, expected model rerun",D on N
-"Wastewater, Rosignano",8 typical conditions,87.1,USD/net t,"effluent_sites, expected model rerun",D on N
-"Wastewater, Rosignano",9 no minimum size,532,USD/net t,"effluent_sites, expected model rerun",D on N
-"Wastewater, Rosignano",3 avoided costs credited,-321 to 497,USD/net t,strict or any-class cost less the credit; low and high price of the avoided purchase,D on N
-"Wastewater, Rosignano",5 after policy or market payment,225,USD/net t,"ocean alkalinity contract average, claims_e20/table.csv (Planetary)",TRANSFER
-"Wastewater, 200,000 t/y works",strict rules,48.4,USD/net t,"effluent_sites, expected model rerun",D on N
-"Wastewater, 200,000 t/y works",6 no registry or third-party fee,42.9,USD/net t,"effluent_sites, expected model rerun",D on N
-"Wastewater, 200,000 t/y works","7 capital at 3 % real, 30 years",43.1,USD/net t,"effluent_sites, expected model rerun",D on N
-"Wastewater, 200,000 t/y works",7 literal flat 3 % a year,38.4,USD/net t,"effluent_sites, expected model rerun",D on N
-"Wastewater, 200,000 t/y works",8 typical conditions,11.7,USD/net t,"effluent_sites, expected model rerun",D on N
-"Wastewater, 200,000 t/y works",3 avoided costs credited,-765 to 48.4,USD/net t,strict or any-class cost less the credit; low and high price of the avoided purchase,D on N
-"Wastewater, 200,000 t/y works",5 after policy or market payment,-224,USD/net t,"ocean alkalinity contract average, claims_e20/table.csv (Planetary)",TRANSFER
+"Wastewater, Rosignano",strict rules,605,USD/net t,"consent_e20 (site model, settled consent) model rerun",D on N
+"Wastewater, Rosignano",6 no registry or third-party fee,595,USD/net t,"consent_e20 (site model, settled consent) model rerun",D on N
+"Wastewater, Rosignano","7 capital at 3 % real, 30 years",504,USD/net t,"consent_e20 (site model, settled consent) model rerun",D on N
+"Wastewater, Rosignano",7 literal flat 3 % a year,415,USD/net t,"consent_e20 (site model, settled consent) model rerun",D on N
+"Wastewater, Rosignano",8 typical conditions,87.1,USD/net t,"consent_e20 (site model, settled consent) model rerun",D on N
+"Wastewater, Rosignano",9 no minimum size,646,USD/net t,"consent_e20 (site model, settled consent) model rerun",D on N
+"Wastewater, Rosignano",3 avoided costs credited,-209 to 605,USD/net t,strict or any-class cost less the credit; low and high price of the avoided purchase,D on N
+"Wastewater, Rosignano",5 after policy or market payment,333,USD/net t,"ocean alkalinity contract average, claims_e20/table.csv (Planetary)",TRANSFER
+"Wastewater, 200,000 t/y works",strict rules,55.7,USD/net t,"consent_e20 (site model, settled consent) model rerun",D on N
+"Wastewater, 200,000 t/y works",6 no registry or third-party fee,50.3,USD/net t,"consent_e20 (site model, settled consent) model rerun",D on N
+"Wastewater, 200,000 t/y works","7 capital at 3 % real, 30 years",48.6,USD/net t,"consent_e20 (site model, settled consent) model rerun",D on N
+"Wastewater, 200,000 t/y works",7 literal flat 3 % a year,42.3,USD/net t,"consent_e20 (site model, settled consent) model rerun",D on N
+"Wastewater, 200,000 t/y works",8 typical conditions,11.7,USD/net t,"consent_e20 (site model, settled consent) model rerun",D on N
+"Wastewater, 200,000 t/y works",3 avoided costs credited,-756 to 55.7,USD/net t,strict or any-class cost less the credit; low and high price of the avoided purchase,D on N
+"Wastewater, 200,000 t/y works",5 after policy or market payment,-216,USD/net t,"ocean alkalinity contract average, claims_e20/table.csv (Planetary)",TRANSFER
 "Ethanol CO2, Red Trail",strict rules,78.6,USD/net t,hub_e20 model rerun,D on N
 "Ethanol CO2, Red Trail",6 no registry or third-party fee,76.5,USD/net t,hub_e20 model rerun,D on N
 "Ethanol CO2, Red Trail","7 capital at 3 % real, 30 years",71.1,USD/net t,hub_e20 model rerun,D on N

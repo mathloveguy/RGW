@@ -1,0 +1,43 @@
+case,input,low,mode,high,tag,source_or_reason
+"first plant today, hydroxide and kiln, 500,000 t/y nameplate",K,1700,3200,4500,"S,A","installed capital $/(t/yr gross): STRATOS $1.8bn for 500,000 t/y = 3,600 (S energyintel, N eenews); low = study's documented early plant; high 25 % above STRATOS"
+"first plant today, hydroxide and kiln, 500,000 t/y nameplate",delay,0,1,2.5,"S,A","years of delay carried as extra interest: STRATOS planned end-2024, full start-up about end-2026"
+"first plant today, hydroxide and kiln, 500,000 t/y nameplate",u,0.35,0.7,0.9,A,steady gross capture / nameplate: design assumes 0.9 (Keith 2018); operating air plants deliver 0.4 or less; no hydroxide data
+"first plant today, hydroxide and kiln, 500,000 t/y nameplate",om,0.025,0.04,0.055,"N,A","labor, upkeep, tax, insurance, chemicals as share of capital a year; US laboratory 4.1 % (reconcile_amine)"
+"first plant today, hydroxide and kiln, 500,000 t/y nameplate",emult,1,1.3,2,"S,A",energy use / design: Mammoth 5-6 MWh/t against about 2.65 planned (other technology)
+"first plant today, hydroxide and kiln, 500,000 t/y nameplate",gas,3,3.5,6,"N,A","$/GJ: Keith 3.5, US laboratory 4.19"
+"first plant today, hydroxide and kiln, 500,000 t/y nameplate",power,35,67,90,"N,A",$/MWh: NETL low and central (replication/ancillary); hub_e20 industrial about 78
+"first plant today, hydroxide and kiln, 500,000 t/y nameplate",carbon,0.02,0.1,0.37,A,t CO2/MWh of purchased power; operator picks a low-carbon site
+"first plant today, hydroxide and kiln, 500,000 t/y nameplate",chain,12,24,35,"N,A","compression, pipeline, storage $/t stored at design flow, replication/ancillary 17-39 less compressor capital already inside K"
+"first plant today, hydroxide and kiln, 500,000 t/y nameplate",mrv,2,3.5,7,N,"monitoring and registry $/net t: replication/ancillary fees 1-3, mrv note 2.4-5.7"
+"first plant today, hydroxide and kiln, 500,000 t/y nameplate",extra,0,8,32,"N,A",extra make-up chemicals $/t: US laboratory's KOH and limestone (reconcile_machine)
+"first plant today, hydroxide and kiln, 500,000 t/y nameplate",chance never reaches steady operation,0.15,0.15,0.15,A,no dataset read; sensitivity 0 and 0.30 in levers.csv
+"first plant today, solid sorbent, 36,000 t/y nameplate",K,1500,3500,8300,"S,N,A","low = US laboratory model (reconcile_amine); Hinwil 3,300-4,400 (N press); Mammoth low-triple-digit millions / 36,000 t = up to 8,300 (S canarymedia)"
+"first plant today, solid sorbent, 36,000 t/y nameplate",delay,0,1,2.5,"S,A",Mammoth's build-out halted at 12 of 72 containers
+"first plant today, solid sorbent, 36,000 t/y nameplate",u,0.2,0.5,0.85,"S,A",Mammoth about 0.4 of installed net design (D from S); Orca under 0.25 (press)
+"first plant today, solid sorbent, 36,000 t/y nameplate",om,0.025,0.04,0.055,"N,A",as above
+"first plant today, solid sorbent, 36,000 t/y nameplate",emult,1,1.5,3,"S,A","x 878 kWh/t (fans plus heat pump, reconcile_amine central); Mammoth 5,000-6,000 kWh/t (S heimildin)"
+"first plant today, solid sorbent, 36,000 t/y nameplate",power,35,67,90,"N,A",$/MWh
+"first plant today, solid sorbent, 36,000 t/y nameplate",carbon,0.02,0.05,0.37,A,t CO2/MWh
+"first plant today, solid sorbent, 36,000 t/y nameplate",kg,3,7.5,14,N,"sorbent use kg/t: 3-7.5 from developer data, 2.3-14 published (reconcile_amine)"
+"first plant today, solid sorbent, 36,000 t/y nameplate",price,15,27,50,N,"sorbent $/kg, 2019 dollars"
+"first plant today, solid sorbent, 36,000 t/y nameplate",chain,25,60,100,"N,A","compression to storage $/t at 36,000-100,000 t/y: ancillary 59-124 at 100,000 t; low end if a shared hub takes it"
+"first plant today, solid sorbent, 36,000 t/y nameplate",mrv,3,6,12,"N,A","small-plant fees (replication/ancillary 8-17 with monitoring at 100,000 t)"
+"first plant today, solid sorbent, 36,000 t/y nameplate",chance never reaches steady operation,0.15,0.15,0.15,A,no dataset read; sensitivity 0 and 0.30 in levers.csv
+"nth plant PAPER CASE, hydroxide and kiln, 1 Mt/y",mcap,0.748,1,1.66,N,capital-linked lines: best / central / documented cells of reconcile_machine/quote.csv
+"nth plant PAPER CASE, hydroxide and kiln, 1 Mt/y",mom,0.948,1,1.59,N,"O&M and land lines, same cells"
+"nth plant PAPER CASE, hydroxide and kiln, 1 Mt/y",men,0.95,1,1.2,A,"energy use and price around reconcile_machine central (gas $3.5, power $30)"
+"nth plant PAPER CASE, hydroxide and kiln, 1 Mt/y",u,0.8,0.9,0.92,"N,A",study assumes 0.90
+"nth plant PAPER CASE, hydroxide and kiln, 1 Mt/y",chain,17,29.6,39,N,"compress, pipe and store $/t stored, replication/ancillary 1 Mt frozen low/central/high"
+"nth plant PAPER CASE, hydroxide and kiln, 1 Mt/y",mrv,1.9,2.7,4.4,N,monitoring and registry cells
+"nth plant PAPER CASE, hydroxide and kiln, 1 Mt/y",nf,0.85,0.9,0.94,N,net factor cells
+"nth plant PAPER CASE, hydroxide and kiln, 1 Mt/y",chance never reaches steady operation,0.02,0.02,0.02,A,no dataset read; sensitivity 0 and 0.30 in levers.csv
+"nth plant PAPER CASE, solid sorbent, 1 Mt/y",mcap,0.429,1,1.67,N,"best and central cells; high = US laboratory installed capital 1,490 against central 890"
+"nth plant PAPER CASE, solid sorbent, 1 Mt/y",mom,0.302,1,1.25,"N,A",upkeep cells
+"nth plant PAPER CASE, solid sorbent, 1 Mt/y",men,0.568,1,1.5,"N,A",energy cells; low needs cheap low-carbon waste heat
+"nth plant PAPER CASE, solid sorbent, 1 Mt/y",u,0.8,0.9,0.92,"N,A",study assumes 0.90
+"nth plant PAPER CASE, solid sorbent, 1 Mt/y",kg,3,3,7.5,N,reconciled 3 kg/t; 7.5 early plant
+"nth plant PAPER CASE, solid sorbent, 1 Mt/y",price,15,27.4,50,N,"reconciled 15 best, 27 central (2019 $/kg)"
+"nth plant PAPER CASE, solid sorbent, 1 Mt/y",chain,17,29.6,39,N,as above
+"nth plant PAPER CASE, solid sorbent, 1 Mt/y",mrv,1.9,2.7,4.4,N,
+"nth plant PAPER CASE, solid sorbent, 1 Mt/y",nf,0.85,0.9,0.95,N,
+"nth plant PAPER CASE, solid sorbent, 1 Mt/y",chance never reaches steady operation,0.02,0.02,0.02,A,no dataset read; sensitivity 0 and 0.30 in levers.csv

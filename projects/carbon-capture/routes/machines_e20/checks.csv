@@ -1,0 +1,13 @@
+test_on_first_hydroxide_plant,expected_usd_per_net_t
+as published: use constant for life,916
+use starts at 20 % of its steady value and reaches it after 3 years,1020
+use starts at 20 % of its steady value and reaches it after 4 years,1040
+use starts at 20 % of its steady value and reaches it after 5 years,1070
+drawn use is only the first year; climbs to 0.85 after 3 years,743
+drawn use is only the first year; climbs to 0.85 after 4 years,748
+drawn use is only the first year; climbs to 0.85 after 5 years,753
+"overlap test: no 'never runs' chance, use range unchanged",843
+"overlap test: 'never runs' kept, use cut off below 0.50",858
+overlap test: energy overrun capped at 1.6,899
+"capital centered on STRATOS's own 3,600",1030
+"storage chain at 0.4 Mt/y with wells outside the capital, 25 / 35 / 50",936

@@ -64,9 +64,32 @@ for lab, v, src, tag in (("sulfuric acid at $120/t of pure acid", H2SO4, "replic
                     ("hydrochloric acid, 31 %, at $21.3/t at a Chinese works", HCLCN, "sources.csv: intratec_hcl", "D on S")):
     note("wastewater", "value of acid not used: " + lab, v, src, tag, "USD per 1,000 equivalents")
 
-# ================================================================ 1. alkaline wastewater: effluent_sites model
+# ================================================================ 1. alkaline wastewater: effluent_sites model, consent_e20 weights
 ES = load("effluent_sites/effluent_sites.py", swap=(("    return state, net, eq\n", "    return state, net, (eq, dosed_left, leak)\n"),))
-def eff_sum(acc, c, w, protocol):
+CE = load("consent_e20/consent_e20.py")                      # restates the site model; settled consent weights
+CH = {z["outcome_or_item"].split(":")[0].split(" (")[0]: float(z["central"].split()[0]) / 100 for z in table("consent_e20/chances.csv") if z["central"].endswith("%")}
+PF, PP = CH["full consent"], CH["lasting partial consent"]
+SETTLED_W = "second session, central 2/10/88"
+CEX = {(z["deployment"], z["acid_usd_per_t_33pct"]): z for z in table("consent_e20/expected.csv") if z["kind"] == "expected" and z["weights"] == SETTLED_W}
+CTH = {z["item"]: float(z["settled_2_10_88"]) for z in table("consent_e20/thresholds.csv")}
+assert (PF, PP) == (.02, .10) and SETTLED_W.endswith(f"{round(PF * 100)}/{round(PP * 100)}/{round((1 - PF - PP) * 100)}")
+_puro, _paper, _min = CE["puro_fee"], CE["PAPER_MEQ"], CE["MIN_NET"]
+
+def eff_new(size=None, minimum=None):
+    """size None: Rosignano; else a paper works of that net t/y before losses. Returns cost per net t, acid keq per net t, net t/y"""
+    CE["MIN_NET"] = _min if minimum is None else minimum
+    CE["PAPER_MEQ"] = _paper if size is None else size / (CE["MCO2"] * 1e6 * .70 * .95)
+    ws = CE["worlds"](size is not None); o = {}
+    for r in RATES:
+        for fee in (True, False):
+            CE["CRF"] = r; CE["puro_fee"] = _puro if fee else (lambda n: (0., 0.))
+            m = CE["means"](ws, CE["CHECK_SHARE"]); o[r, fee] = CE["mix"](m, PF, PP, 0.)[0]
+            if r == CAP and fee:
+                net = CE["mix"](m, PF, PP, 0.)[1]; keq = (PF * m["full"][2] + PP * m["partial"][2]) / net
+    CE["CRF"], CE["puro_fee"], CE["MIN_NET"], CE["PAPER_MEQ"] = CAP, _puro, _min, _paper
+    return o, keq, net
+
+def eff_sum(acc, c, w, protocol):                            # alumina sites only (notes): the site note's own weights
     st, net, (eq, left, leak) = w; go = st not in ES["OUT"]
     for r in RATES:
         ES["CRF"] = r
@@ -82,16 +105,10 @@ def eff_real(minimum, n):
         for v in ((2e5, 3.5e5, 6e5), (.5, 1., 2.), (.1, .2, .3)): ES["tri"](rng, *v)
         for s, c, w in zip(ES["SITES"], cs, ws): eff_sum(A[s], c, w, p)
     ES["MIN_NET"] = 5000.; return A
-def eff_paper(size, n):                                    # expected.paper_works, restated with the acid kept
-    meq = size / (ES["MCO2"] * 1e6 * .70 * .95); old = ES["destroyed_eq"]; ES["destroyed_eq"] = lambda rng, site: meq
-    rng = random.Random(SEED); a = {}
-    for _ in range(n):
-        sh = rng.random(); c = ES["site_costs"](rng); w = ES["site_draw"](rng, "rosignano", sh); eff_sum(a, c, w, ES["tri"](rng, .3e6, 1e6, 3e6))
-    ES["destroyed_eq"] = old; return a
 def per(a): return {k: v / a["net"] for k, v in a.items() if isinstance(k, tuple)}, a["keq"] / a["net"]
 
 NE = 200_000
-real, real0 = eff_real(5000., NE), eff_real(0., NE)
+real = eff_real(5000., NE)
 exprow = {(z["scenario"], z["deployment"]): z for z in table("effluent_sites/expected.csv")}
 EX = load("expected/expected.py")                          # also gives slash, wood, char, lime, pools and the effluent central case
 EF = EX["EFF"]; _reg, _iso = EF["registry"], EF["iso_fee"]
@@ -106,31 +123,38 @@ def eff_central(net):
     return out, net / (.7 * .95) / 44.01e-6 / 1e3 / net     # thousand eq of acid per net t
 KEQ = {}
 def eff_route(key, name, site, a, a0, net_c, mt, checkval, src):
-    c, k = per(a); cc, kc = eff_central(net_c); KEQ[key] = (k, c[CAP, True], kc)
+    c, k, _ = a; cc, kc = eff_central(net_c); KEQ[key] = (k, c[CAP, True], kc)
     check(name, c[CAP, True], checkval, src)
     nm = None
-    if a0: c0, k0 = per(a0); nm = (c0, (k0 * ACID[0], k0 * ACID[1]))
+    if a0: c0, k0, _ = a0; nm = (c0, (k0 * ACID[0], k0 * ACID[1]))
     r = R(key, name, "A", "air", site, mt, c, cc, (k * ACID[0], k * ACID[1]), (kc * ACID[0], kc * ACID[1]), nm, ("ocean alkalinity contract average, claims_e20/table.csv (Planetary)", 272.),
           "avoided cost is acid", "")
     note(name, "acid not used, thousand equivalents per expected net t", k, src + "; saved only if consent is given and the acid is not an unavoidable by-product (15 % chance it is)", unit="1,000 eq")
     note(name, "acid price at which expected cost, acid credited, is $20", (c[CAP, True] - 20) / k, "this script", unit="USD per 1,000 equivalents")
     note(name, "the same as a price of 33 % hydrochloric acid", (c[CAP, True] - 20) / k * 330 / 36.46, "this script", unit="USD/t of 33 % acid")
     return r
-ros = eff_route("eff_ros", "Wastewater, Rosignano", "documented works", real["rosignano"], real0["rosignano"], 500e6 * 44.01e-6 * .7 * .95, real["rosignano"]["net"] / NE / 1e6,
-                float(exprow["base", "rosignano"]["expected_usd_per_net_t"]), "effluent_sites/expected.csv, base, rosignano")
-note(ros.name, "expected tonnes with no minimum size", real0["rosignano"]["net"] / NE, "effluent_sites model with MIN_NET = 0", unit="net t/y")
+ROS, ROS0 = eff_new(), eff_new(minimum=0.)
+ros = eff_route("eff_ros", "Wastewater, Rosignano", "documented works", ROS, ROS0, 500e6 * 44.01e-6 * .7 * .95, ROS[2] / 1e6,
+                float(CEX["Rosignano", ""]["expected_usd_per_net_t"]), "consent_e20/expected.csv, strict, " + SETTLED_W)
+check(ros.name + ", capital at 3 % over 30 years", ros.c[LOW, True], CTH["Rosignano, expected, capital at 3 % over 30 years (5.1 % a year)"], "consent_e20/thresholds.csv")
+for _p in ("87.5", "150"):
+    check(f"{ros.name}, acid credited at {_p} USD/t", ros.c[CAP, True] - KEQ["eff_ros"][0] * float(_p) / (330 / 36.46), float(CEX["Rosignano", _p]["expected_usd_per_net_t"]), "consent_e20/expected.csv")
+note(ros.name, "expected tonnes", ROS[2], "consent_e20 model", unit="net t/y")
+note(ros.name, "expected tonnes with no minimum size", ROS0[2], "consent_e20 model with MIN_NET = 0", unit="net t/y")
+note(ros.name, "acid price at which expected cost, acid credited, is zero", ros.c[CAP, True] / KEQ["eff_ros"][0] * 330 / 36.46, "this script", unit="USD/t of 33 % acid")
 check(ros.name + ", typical conditions", ros.cc[CAP, True], 87.09, "expected/expected.py, check of eff_ros at 500 million equivalents")
 note(ros.name, "acid price needed with fee dropped and capital at 3 % as well, as 33 % hydrochloric acid", (ros.c[LOW, False] - 20) / KEQ["eff_ros"][0] * 330 / 36.46, "this script", unit="USD/t of 33 % acid")
 note(ros.name, "acid at the Chinese price", ros.c[CAP, True] - KEQ["eff_ros"][0] * HCLCN, "this script")
 note(ros.name, "acid at the German price, credited only for the share the works makes on purpose (47 of 77 kt)", ros.c[CAP, True] - KEQ["eff_ros"][0] * HCL33 * 47 / 77, "effluent_sites/README.md, section on acid no longer bought; partly double counts the 15 % leakage chance")
 note(ros.name, "typical conditions with acid at the Chinese price", ros.cc[CAP, True] - KEQ["eff_ros"][2] * HCLCN, "expected/expected.py eff_ros central case; consent taken as granted")
-note(ros.name, "acid saved, expected", real["rosignano"]["keq"] / NE * 36.46e-3 / .33, "effluent_sites model", unit="t/y of 33 % acid")
+note(ros.name, "acid saved, expected", ROS[1] * ROS[2] * 36.46e-3 / .33, "consent_e20 model", unit="t/y of 33 % acid")
 for s in ("aughinish", "alunorte"):
     c, k = per(real[s]); check("Wastewater, " + s.title(), c[CAP, True], float(exprow["base", s]["expected_usd_per_net_t"]), "effluent_sites/expected.csv, base, " + s)
     note("Wastewater, " + s.title(), "avoided costs credited: sulfuric acid at $120/t", c[CAP, True] - k * H2SO4, "effluent_sites model; acid tonnage itself inferred; the acid also removes aluminium, not charged here", "D on A")
 wi = {z["key"]: z for z in table("expected/results.csv")}
-eff_route("eff200", "Wastewater, 200,000 t/y works", "PAPER", eff_paper(2e5, NE), None, 2e5, 0, float(wi["eff200"]["expected_usd_per_net_t"]), "expected/results.csv, eff200")
-b = eff_paper(7e5, NE); note("Wastewater, 700,000 t/y works (PAPER)", "strict rules, unchanged", per(b)[0][CAP, True], "expected/what_if.csv, eff700 (17.8): a paper case that already passes")
+eff_route("eff200", "Wastewater, 200,000 t/y works", "PAPER", eff_new(2e5), None, 2e5, 0, CTH["paper works 200,000 t/y, expected cost"], "consent_e20/thresholds.csv")
+note("Wastewater, 700,000 t/y works (PAPER)", "strict rules, unchanged", eff_new(7e5)[0][CAP, True], "consent_e20 model; 17.8 at the earlier consent weights")
+note("Wastewater, one works (PAPER)", "size for an expected USD 20, strict rules", CTH["one works, size for expected USD 20"], "consent_e20/thresholds.csv", "N", "t CO2-eq/y")
 
 # ================================================================ 2. fermentation CO2: hub_e20 model
 HB = load("hub_e20/hub_e20.py"); DS = {d[0]: d for d in HB["DESIGNS"]}; opt = {z["key"]: z for z in table("hub_e20/options.csv")}
@@ -340,7 +364,7 @@ for r in R.all:
                cell(r.cost(nomin=True), ok), cell(band(r, nofee=True, rate=LOW)), cell(band(r, nofee=True, rate=LOW, central=True)), sig(r.mt) if r.mt else "0", r.missing])
     for lab, v in (("strict rules", s), ("6 no registry or third-party fee", r.cost(nofee=True)), ("7 capital at 3 % real, 30 years", r.cost(rate=LOW)), ("7 literal flat 3 % a year", r.c.get((FLAT, True))),
                    ("8 typical conditions", r.cost(central=True)), ("9 no minimum size", r.cost(nomin=True) if r.nomin else None)):
-        if v is not None: note(r.name, lab, v, {"e": "effluent_sites, expected", "h": "hub_e20" if r.key != "humbo" else "forest_design", "f": "forest_design", "s": "slurry_e20" if r.key != "slash" else "expected"}.get(r.key[0], "expected; replication/reconcile_machine; microbial/fieldcheck") + " model rerun")
+        if v is not None: note(r.name, lab, v, {"e": "consent_e20 (site model, settled consent)", "h": "hub_e20" if r.key != "humbo" else "forest_design", "f": "forest_design", "s": "slurry_e20" if r.key != "slash" else "expected"}.get(r.key[0], "expected; replication/reconcile_machine; microbial/fieldcheck") + " model rerun")
     if r.credit: note(r.name, "3 avoided costs credited", cell(band(r)).replace(" <=20", ""), "strict or any-class cost less the credit; low and high price of the avoided purchase")
     if r.pay: note(r.name, "5 after policy or market payment", base - r.pay[1], r.pay[0], "TRANSFER")
 def w(name, head, rows):

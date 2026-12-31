@@ -146,3 +146,9 @@ Run `python3 -B reconcile.py`; it writes [bridge.csv](bridge.csv), [quote.csv](q
 **Corrected (all-in, documented / central / best):** resin 1,832 / 333 / 41 to 1,518 / 365 / 56; film 1,093 / 227 / 77 to 1,068 / 219 / 77. Causes: slag haul charged; owner's costs and decommissioning added to the central resin plant; documented water 100 t to 40 t; filtering after the pellet reactor cut. "Measured 100 t" is now a model value.
 
 **Not checked:** sibling figures for monitoring, cover and price indices.
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- (1 Jan 2027 session) **Capture machines now have an expected cost.** With failures counted, a first large plant today is about $916 per net tonne (checker's variants $750-1,070), a mature plant on paper about $289, and by 2035 about $820 ($600-910). Earlier machine figures here are modeled costs without failures, or coarse ([machine note](../../machines_e20/README.md)).

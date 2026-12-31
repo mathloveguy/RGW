@@ -1,0 +1,23 @@
+case,input,value_at_p10,expected_if_p10,value_at_p90,expected_if_p90,swing
+"first plant today, hydroxide and kiln, 500,000 t/y nameplate",u,0.489,1190,0.795,767,425
+"first plant today, hydroxide and kiln, 500,000 t/y nameplate",K,2350,714,3900,1110,396
+"first plant today, hydroxide and kiln, 500,000 t/y nameplate",om,0.0317,869,0.0483,963,93.7
+"first plant today, hydroxide and kiln, 500,000 t/y nameplate",carbon,0.073,881,0.273,962,80.6
+"first plant today, hydroxide and kiln, 500,000 t/y nameplate",emult,1.17,884,1.73,962,78.1
+"first plant today, hydroxide and kiln, 500,000 t/y nameplate",delay,0.498,895,1.89,936,41.9
+"first plant today, hydroxide and kiln, 500,000 t/y nameplate",extra,5.08,906,23.2,928,21.3
+"first plant today, hydroxide and kiln, 500,000 t/y nameplate",chain,17.2,906,30,926,19.7
+"first plant today, hydroxide and kiln, 500,000 t/y nameplate",gas,3.39,909,5.13,924,15.2
+"first plant today, hydroxide and kiln, 500,000 t/y nameplate",power,48.3,911,78.7,921,9.78
+"first plant today, hydroxide and kiln, 500,000 t/y nameplate",mrv,2.87,915,5.67,918,2.8
+"first plant today, hydroxide and kiln, 500,000 t/y nameplate",chance never running,0.0,843,,,
+"first plant today, hydroxide and kiln, 500,000 t/y nameplate",chance never running,0.3,1020,,,
+"nth plant PAPER CASE, hydroxide and kiln, 1 Mt/y",mcap,0.9,252,1.41,333,80.4
+"nth plant PAPER CASE, hydroxide and kiln, 1 Mt/y",u,0.835,300,0.905,281,19.9
+"nth plant PAPER CASE, hydroxide and kiln, 1 Mt/y",nf,0.871,297,0.921,282,15.9
+"nth plant PAPER CASE, hydroxide and kiln, 1 Mt/y",mom,1.01,282,1.39,298,15.7
+"nth plant PAPER CASE, hydroxide and kiln, 1 Mt/y",chain,22.3,282,34.4,296,13.8
+"nth plant PAPER CASE, hydroxide and kiln, 1 Mt/y",men,0.986,287,1.13,291,3.87
+"nth plant PAPER CASE, hydroxide and kiln, 1 Mt/y",mrv,2.35,288,3.75,290,1.4
+"nth plant PAPER CASE, hydroxide and kiln, 1 Mt/y",chance never running,0.0,286,,,
+"nth plant PAPER CASE, hydroxide and kiln, 1 Mt/y",chance never running,0.3,349,,,

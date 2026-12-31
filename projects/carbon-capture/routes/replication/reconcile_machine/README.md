@@ -92,3 +92,9 @@ Run `python3 -B reconcile.py`. It writes [bridge.csv](bridge.csv), [quote.csv](q
 **Corrected:** best net factor 0.95 to 0.94 (capture 141 to 142, all-in 182 to 184); "$20 against $13" to $13 each; quoted low end $90 to $185, solid amine stated apart; added the paper, gas-price and power-carbon checks. The paper's $26 is 3.4% of capital a year for all non-energy items [D], so it is unlikely to hold a further 2% of tax and insurance [A].
 
 **Not checked:** sibling figures for compression, storage, monitoring and solid amine; the price indices' sources. Compression uses 83 kWh per tonne delivered [N] against the paper's 132 [S]; the paper's figure would add about $2 [D].
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- (1 Jan 2027 session) **Capture machines now have an expected cost.** With failures counted, a first large plant today is about $916 per net tonne (checker's variants $750-1,070), a mature plant on paper about $289, and by 2035 about $820 ($600-910). Earlier machine figures here are modeled costs without failures, or coarse ([machine note](../../machines_e20/README.md)).

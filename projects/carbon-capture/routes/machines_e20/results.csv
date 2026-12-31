@@ -1,0 +1,5 @@
+case,documented_worst,central,best_defensible,expected,median,p10,p90,share_no_removal,share_le_100,share_le_200,share_le_300,share_le_500,expected_net_mt_per_yr
+"first plant today, hydroxide and kiln, 500,000 t/y nameplate",3060,753,259,916,900,578,no removal,0.149,0.000,0.000,0.000,0.039,0.236
+"first plant today, solid sorbent, 36,000 t/y nameplate",no removal,1530,335,2420,2530,1350,no removal,0.149,0.000,0.000,0.000,0.000,0.0114
+"nth plant PAPER CASE, hydroxide and kiln, 1 Mt/y",390,249,184,289,284,247,335,0.020,0.000,0.000,0.663,0.980,0.768
+"nth plant PAPER CASE, solid sorbent, 1 Mt/y",1020,371,165,460,453,368,571,0.020,0.000,0.000,0.004,0.717,0.771
