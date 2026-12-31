@@ -103,3 +103,9 @@ AI desk check, not expert review. The script reproduced all CSVs byte for byte a
 **Summary sentence:** "If storage for a century is accepted (class B), buried wood residue or field biochar might cost about $70-180 per net tonne centrally and about $22-32 on favorable inputs at a million tonnes a year, more at today's scale; neither reaches $5 or $20, and almost none of it counts as 1,000-year storage."
 
 Not checked: earthmoving, cap, straw and monitoring inputs, and wages (the official Indian series did not download).
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- (1 Jan 2027 session) **Sinking biomass in oxygen-free basins, later note.** [anoxic_e20](../../anoxic_e20/README.md) prices bagasse sunk in the Orca Basin: expected $256 a net tonne on a 100-year reading, floor $34; storage class unproven and only a research trial is permitted.

@@ -2,6 +2,7 @@ note,ledger_rows,rows_with_parsed_net_cost,lowest_net_cost_usd_per_net_t,median_
 agenda_e20,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 alkali_bound,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 ancillary,7,7,0.75,6.87,0.75,2,2,A; B,2025,0,reproduced,1,11.5,11.5,0,0
+anoxic_e20,6,6,34,185.5,34,0,0,A; B; unproven,2025,0,reproduced,6,34,34,0,0
 basis,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 bio,12,7,10,14,25,0,0,A [A]; B [A]; B-C [A]; C,2006-2017; 2008; 2015; 2015 [A]; 2020; 2022; 2024-2025; 2024-2030; 2025,0,reproduced,10,10,25,0,0
 biochar,5,4,6,101,23,0,0,A; B,2025,0,reproduced,2,1070.8,155,0,0
@@ -18,6 +19,8 @@ classc_e20,35,35,0.977,87.9,9.92,2,0,C,2025,0,reproduced,35,0.977,9.92,2,0
 conditions,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 consent_e20,48,48,-764,48.1,-706,21,8,A,2025,0,reproduced,48,-764,-706,21,8
 coverage,8,1,661,661,8,0,0,A; B; B-C; C,2007$; 2025; as published,0,reproduced,6,661,181,0,0
+coverage_e20,5,5,82.2,126,38.8,0,0,B; C; unproven,2025,0,reproduced,5,82.2,38.8,0,0
+coverage_e20/second,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 cycle,7,6,7,50.8,82,0,0,A,mixed; mixed 2013-2024,0,reproduced,5,10.4,121,0,0
 effluent_sites,5,5,433,622,27.1,0,0,A,2025,0,reproduced,4,433,27.1,0,0
 enrich/plant,15,15,32.1,198.2,32.1,0,0,A,mixed 2009-2026,0,reproduced,0,,,0,0
@@ -89,6 +92,7 @@ replication/slag,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 replication/tailings,3,2,350,383.5,33,0,0,A,2025,0,reproduced,3,350,33,0,0
 roadmap,15,15,20,118.4,36.8,0,0,A,mixed 2009-2026; mixed 2014-2025,0,reproduced,0,,,0,0
 rules_e20,0,0,,,,0,0,,,0,reproduced,0,,,0,0
+serpentine_e20,8,8,95.5,1595,95.5,0,0,A,2025,0,reproduced,8,95.5,95.5,0,0
 slurry_e20,20,20,39.1,455,162,0,0,unproven,2025,0,reproduced,20,39.1,162,0,0
 standing_e20,6,6,44.9,138,27.7,0,0,C,2025,0,reproduced,6,44.9,27.7,0,0
 sweep,15,15,1.4,16,,2,0,A,mixed,0,reproduced,15,1.4,,2,0

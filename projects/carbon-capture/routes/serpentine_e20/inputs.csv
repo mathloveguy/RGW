@@ -1,0 +1,28 @@
+input,low,mode,high,unit,tag,basis
+take,0.03,0.1,0.25,t CO2 / t rock,A,"high: buyer's planning figure, 4 t rock per t CO2 (Frontier) [S]; low: near 1 in 50 for unheated tailings (e360) [S]; middle: 25 % of magnesium at 85 % serpentine, 0.324 x 0.25 = 0.08, to 32 % as leached under 18 % CO2 (INRS), 0.10 [D]. No measurement for heated serpentine in air was found"
+flux,1.5,4.0,9.0,kg CO2/m2/y,A,"MgO tilled daily in a laboratory 2.2 dry, 3.9 wet, 12.5 at best moisture (Trent) [S]; lowered for frost, snow and rain; patent claims at least 2; study's Baptiste cells gained 2.1-2.8 [N]"
+base,0,0.15,1.0,kg CO2/m2/y,A,uptake the same ground would have had; King City 1.0-1.3 [N] as high end
+kwh,200,350,600,kWh/t rock,A,159 minimum with 80 % heat recovery (Balucan) [S]; 239 (Blais) [U]; 300-450 applied by microwave (patent) [S]; clay kilns 2.0-2.8 MJ/kg = 556-778 [S]
+eprice,36,43,55,US$/MWh,A,Rate L 5.446 Canadian cents = US$37.8 at full load [S]; 90 % load and planned increases
+kcap,60,150,350,US$ per t/y of rock,A,"clay calciners $22-34 bare at 300,000 t/y and $217 with grinding at 125,000 t/y, 2019 $ [S, D]; electric kiln plus microwave reactor is a first of its kind"
+hand,4,8,16,US$/t rock,A,"reclaim, grind, spread, lift; study uses 1.31 a move [N]; wet and enclosed handling because of asbestos"
+staff,2.0,3.5,6.0,US$ million/y,A,about 25-60 people
+asb,0.5,1.5,3.0,US$ million/y,A,"fibre monitoring, enclosure, protective gear, medical follow-up; no published figure found"
+mrv,0.3,0.6,1.2,US$ million/y,A,"study: 0.3-1.0 at 100,000 t/y [N]"
+sample,62,106,150,US$/ha/y,A,study: one sample a hectare a year [N]
+passes,50,150,215,passes/y,A,the uptake anchor was tilled daily [S]; about 215 unfrozen days [A]; raised by the second session from 25/50/150
+cpass,30,60,120,US$/ha/pass,A,"farm rate 46.5, hired dozer 185-230 [N]"
+prep,1,3,8,US$/m2,A,"study: 1 low, 7.7 at Crawford [N]"
+close,1,3,6,US$/m2 at closure,A,cover and planting; one metre of clean cover is required if 0.1 % asbestos or more remains [S]
+dev,5,10,20,US$ million,A,"pilot, studies, permits; also spent when refused"
+avail,0.5,0.75,0.9,share of design throughput,A,first plant of its kind
+permission refused or project abandoned,0.15,0.3,0.5,chance,A,favourable / central / unfavourable weights; reasons in README
+granted with costly conditions,0.3,0.35,0.3,chance,A,"kiln capital +25 %, asbestos control doubled, closure +50 %"
+no useful extra uptake in the field,0.1,0.2,0.35,chance,A,never measured in the field; E20 rule 4
+"CO2 capacity, 1 per Mg",,0.4765,,t/t serpentine,D,3 x 44.01 / 277.11
+chance that a pilot shows a missing effect before building,,0.75,,chance,A,"the pilot is also taken to measure uptake per tonne and per square metre exactly, which is generous"
+"CO2 capacity, 4 per 5 Mg at 85 % serpentine",,0.324,,t/t tailings,D on A,dypingite is what formed from MgO in air (Trent)
+US$ per C$,,0.6942,,,D,"84/121, BetaKit"
+Rate L in US$,,37.8,,US$/MWh,D,5.446 Canadian cents
+capital recovery factor,,0.0981,,1/y,D,"7.5 %, 20 years"
+layer load,,130.0,,kg/m2,A,"10 cm, as in the only comparable laboratory test"

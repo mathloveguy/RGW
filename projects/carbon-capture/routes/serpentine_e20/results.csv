@@ -1,0 +1,57 @@
+case,expected_usd_per_net_t,expected_net_t_per_y,p10,median,p90,share_no_removal,share_le_20,share_le_50,share_le_100,build_only_if_projected_below
+central,1650,4980,1360,no removal,no removal,0.767,0,0,0,1500
+favourable chances,1540,6810,1250,no removal,no removal,0.683,0,0,0,1500
+unfavourable chances,1890,2880,1640,no removal,no removal,0.865,0,0,0,1500
+"central, plant always built after permission",2030,11300,1340,2940,no removal,0.44,0,0,0,none
+permission and effect certain,1410,8930,1150,no removal,no removal,0.587,0,0,0,1500
+"central, 5 cm layer",1640,5230,1340,no removal,no removal,0.755,0,0,0,1500
+"PAPER CASE: ten times larger, permission and effect certain",783,29100,850,no removal,no removal,0.871,0,0,0,800
+"buyer's rock figure (0.25 t/t) and best laboratory rate (12.5), permission and effect certain",817,23100,688,812,970,0,0,0,0,none
+"central, given that the plant is built",1480,20200,1090,1440,2030,0.059,0,0,0,1500
+"central, given that the plant is built: share of all draws",0.247,,,,,,,,,
+"central, given that it is built and the effect is real",1430,21500,1080,1410,1850,0,0,0,0,1500
+"central, given that it is built and the effect is real: share of all draws",0.233,,,,,,,,,
+"check (20,000 draws): first author's tilling, 25-50-150 passes",1490,5190,,,,,,,,
+"check (20,000 draws): lower pilot and permit spend, US$1.5-4-10 million",1510,5100,,,,,,,,
+"every input at its mode, plant works",1480,22000,,,,,,,,
+design at modes: rock t/y,269000,,,,,,,,,
+"design at modes: ground, ha",673,,,,,,,,,
+driver (plant always built): take at 10th percentile (0.0694),2740,10600,,,,,,,,
+driver (plant always built): take at 90th percentile (0.193),1560,11900,,,,,,,,
+driver (plant always built): flux at 10th percentile (2.89),2570,10700,,,,,,,,
+driver (plant always built): flux at 90th percentile (7.08),1670,11900,,,,,,,,
+driver (plant always built): base at 10th percentile (0.122),1890,11600,,,,,,,,
+driver (plant always built): base at 90th percentile (0.705),2240,11100,,,,,,,,
+driver (plant always built): kwh at 10th percentile (278),1950,11400,,,,,,,,
+driver (plant always built): kwh at 90th percentile (501),2120,11300,,,,,,,,
+driver (plant always built): eprice at 10th percentile (39.7),2000,11400,,,,,,,,
+driver (plant always built): eprice at 90th percentile (50.2),2070,11400,,,,,,,,
+driver (plant always built): kcap at 10th percentile (112),1760,11700,,,,,,,,
+driver (plant always built): kcap at 90th percentile (274),2360,11000,,,,,,,,
+driver (plant always built): hand at 10th percentile (6.23),1980,11400,,,,,,,,
+driver (plant always built): hand at 90th percentile (12.9),2090,11400,,,,,,,,
+driver (plant always built): staff at 10th percentile (2.77),1970,11400,,,,,,,,
+driver (plant always built): staff at 90th percentile (5.01),2100,11400,,,,,,,,
+driver (plant always built): asb at 10th percentile (0.998),1980,11400,,,,,,,,
+driver (plant always built): asb at 90th percentile (2.39),2090,11400,,,,,,,,
+driver (plant always built): mrv at 10th percentile (0.464),2020,11400,,,,,,,,
+driver (plant always built): mrv at 90th percentile (0.968),2050,11400,,,,,,,,
+driver (plant always built): sample at 10th percentile (81.9),2030,11400,,,,,,,,
+driver (plant always built): sample at 90th percentile (131),2030,11400,,,,,,,,
+driver (plant always built): passes at 10th percentile (90.6),1860,11600,,,,,,,,
+driver (plant always built): passes at 90th percentile (182),2200,11100,,,,,,,,
+driver (plant always built): cpass at 10th percentile (46.7),1910,11400,,,,,,,,
+driver (plant always built): cpass at 90th percentile (96.7),2170,11400,,,,,,,,
+driver (plant always built): prep at 10th percentile (2.2),1950,11500,,,,,,,,
+driver (plant always built): prep at 90th percentile (6.13),2140,11200,,,,,,,,
+driver (plant always built): close at 10th percentile (1.98),2020,11400,,,,,,,,
+driver (plant always built): close at 90th percentile (4.77),2050,11400,,,,,,,,
+driver (plant always built): dev at 10th percentile (7.73),1990,11400,,,,,,,,
+driver (plant always built): dev at 90th percentile (16.2),2080,11300,,,,,,,,
+driver (plant always built): avail at 10th percentile (0.603),2340,9620,,,,,,,,
+driver (plant always built): avail at 90th percentile (0.823),1930,12100,,,,,,,,
+driver (plant always built): refusal 0 %,2000,16200,,,,,,,,
+driver (plant always built): no-uptake chance 0 %,1940,14300,,,,,,,,
+"inputs as first judged, central",2030,6000,1650,no removal,no removal,0.71,0,0,0,2000
+"inputs as first judged, favourable chances",1910,8210,1520,no removal,no removal,0.605,0,0,0,2000
+"inputs as first judged, unfavourable chances",2270,3460,1940,no removal,no removal,0.831,0,0,0,2000

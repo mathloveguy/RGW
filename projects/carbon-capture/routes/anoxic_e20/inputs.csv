@@ -1,0 +1,42 @@
+input,low,mode,high,unit,tag,note
+residue,0,8,40,USD/dry t,A,surplus rots by mills (LSU blog [S]); price if a buyer appears is judgment
+truck,8,16,25,USD/dry t,N+A,"study's 50-mile truck haul (replication/biomass), mill to dock"
+plant_capital,10000000.0,20000000.0,40000000.0,USD,A,"drying, briquetting, dock; 100,000 net t/y size"
+process_om,12,22,40,USD/dry t,A,drying and briquetting running cost incl. heat
+ballast,0.0,0.1,0.4,t/t dry,A,brine is denser than seawater; trial uses steel anchors [S]
+ballast_price,15,30,50,USD/t,A,rock or sand delivered to dock
+vessel_day,15000,25000,45000,USD/day,A,"offshore tug and barge; a fleet average of 22,573 seen only in a search summary [U]"
+trip_days,4.5,6,9,days,A,"270 km offshore [S] plus inland leg, loading, placing"
+payload,3000,6000,10000,t,A,cargo per trip
+bags_place,3,8,25,USD/dry t,A,"bags or netting, placing without dispersal"
+monitor,500000.0,2000000.0,6000000.0,USD/y,A,"cruises, moorings, sampling, audits"
+registry,1,3,6,USD/net t,A,registry and verification fee
+overhead,0.1,0.18,0.3,share,A,"management, insurance, long-term liability"
+fuel_day,5,10,18,t diesel/day,A,tug fuel
+process_co2,0.02,0.07,0.15,t/dry t,A,"drying, briquetting, truck, ballast, bags"
+baseline_left,0.01,0.05,0.15,share of C,A,carbon the rotting pile would still hold at 100 y
+ch4_to_air,0.0,0.001,0.01,share of C,A,carbon reaching the air as methane; brine traps it (preprint [S])
+study_money,3000000.0,8000000.0,20000000.0,USD,A,"trials, environmental review, legal work before any commercial permit"
+p_permit,0.03,0.1,0.25,probability,A,lasting permission to dispose at scale by the mid-2030s
+P_WORKS,,0.8,,probability,A,given permission
+P_SURPLUS,,0.9,,probability,A,surplus stays unwanted
+co2_per_dry_t,,1.72,,t/t,A,carbon 0.47
+design_dry_t,,70300,,dry t/y,D,"for 100,000 net t at modes"
+retention B,,0.96,,weight 0.7,A,share of placed carbon out of the air
+retention B,,0.75,,weight 0.18,A,share of placed carbon out of the air
+retention B,,0.35,,weight 0.08,A,share of placed carbon out of the air
+retention B,,0.0,,weight 0.04,A,share of placed carbon out of the air
+retention A,,0.95,,weight 0.55,A,share of placed carbon out of the air
+retention A,,0.6,,weight 0.2,A,share of placed carbon out of the air
+retention A,,0.2,,weight 0.12,A,share of placed carbon out of the air
+retention A,,0.0,,weight 0.13,A,share of placed carbon out of the air
+retention unproven (heavy weight on failure),,0.95,,weight 0.4,A,share of placed carbon out of the air
+retention unproven (heavy weight on failure),,0.5,,weight 0.2,A,share of placed carbon out of the air
+retention unproven (heavy weight on failure),,0.0,,weight 0.4,A,share of placed carbon out of the air
+implied_loss_100y_sediment,,0.33,,share,D on U,if k stayed constant
+implied_loss_1000y_sediment,,0.982,,share,D on U,if k stayed constant
+implied_loss_1000y_brine_limit,,0.0198,,share,D on S,"upper limit 0.002 %/y from 120 days, unpublished"
+design_wet_t,,141000,,wet t/y,D on A,bagasse about half water
+louisiana_surplus_wet_t,300000.0,,900000.0,wet t/y,D on S,10-30 % of about 3 million tons (LSU blog; tons read as tonnes)
+stage1_money,500000.0,1000000.0,2000000.0,USD,A,"DECISION: ruling on whether bagasse may be placed at all, before other study money"
+p_clear,0.2,0.4,0.6,probability,A,chance the first ruling clears; overall permit odds unchanged

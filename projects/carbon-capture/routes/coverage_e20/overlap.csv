@@ -1,0 +1,54 @@
+direction,second_list_id,second_list_name,match,matrix_cell,matrix_mechanism,matrix_status,our_bound,its_floor,why_bounds_differ_over_1.5x
+second list to matrix,B04,bloom sinking by clay or harvest,already a cell,126,clay on plankton blooms,not examined,250,15.3,"we charge for the clay, from an unverified laboratory yield (a researcher targets $10); it left the clay out"
+second list to matrix,Z01,iron-salt aerosol,added,138,iron-salt aerosol over the ocean,not examined,18,15.3,
+second list to matrix,L08,land biomass sunk in anoxic basins,already a cell,90,residue sunk in airless sea basins,examined,,18.8,"the note finds a floor of 34: 18.8 left out drying, truck haul, fixed monitoring and overhead"
+second list to matrix,O03,artificial downwelling,already a cell,61,"cooling or sinking surface sea water, thicker sea ice",not examined,170,19.8,"we charge for moving 284,000 m3 of water a tonne; its pumping line is an assumed 10.9"
+second list to matrix,O05,air CO2 to deep ocean,already a cell,62,machine CO2 put in the deep sea,not examined,150,20.4,we include capture; it left the capture plant out
+second list to matrix,M07,sorbent on liquefied-gas cold,added,139,sorbent cooled by liquefied-gas import terminals,not examined,36,21.8,"we add a contactor (the study central, not a floor) and vacuum power"
+second list to matrix,M12,light-swing sorbents,already a cell,24,light-driven acid or sorbent swing,same as,,21.8,
+second list to matrix,L11,hydrochar or torrefied biomass,added,140,"hydrochar or torrefied residue, buried",not examined,23,22,
+second list to matrix,N24,heat-activated serpentine in air,added,91,heat-activated serpentine left in air,examined,,22.8,"the note finds a floor of 96: 22.8 left out the kiln, ground, turning and most monitoring"
+second list to matrix,L07,salt-dried biomass in dry landfill,already a cell,89,"straw in a dry, lined cell",examined,,23.7,
+second list to matrix,L25,halophytes on sea water,already a cell,94,"salt-tolerant crops on sea water, salted and buried",not examined,60,25.5,ours is the published full estimate; its floor is farm cost only
+second list to matrix,O02,light-driven sea water capture,added,141,light-driven CO2 release from sea water,not examined,78,30.8,we assume less usable light and yearly panel cost; its 25% of all sunlight usable by a blue dye was too generous
+second list to matrix,X04,oxalate or formate salt,added,142,"CO2 reduced to oxalate or formate salt, stored",not examined,90,32.4,we use a real cell voltage and charge for the cell stack
+second list to matrix,M09,membrane separation from air,already a cell,23,polymer membranes on air,same as,,34.9,
+second list to matrix,L23,algae engineered for durable polymer,added,143,algae engineered to make durable polymer,not examined,200,43.7,we count half the cell as durable and add running cost
+second list to matrix,L02,dryland forest on desalinated water,added,144,desert forest on desalinated water,not examined,100,50,"we add planting and running cost, and water use read from an Egyptian plantation"
+second list to matrix,M10,CO2 from oxygen-plant purifiers,added,145,"CO2 caught by oxygen-plant purifiers, stored",not examined,91,59,we add separation from the purge gas and overhead
+second list to matrix,X08,hydrogen- or power-fed microbes,already a cell,127,"hydrogen-fed bacteria, buried",not examined,320,108,we use a measured cell yield; it used the ideal hydrogen need
+second list to matrix,X07,synthetic oil from air CO2,added,146,"synthetic oil from air CO2, stored",not examined,470,162,we add the captured CO2 and the plant
+second list to matrix,Z02,export to space,added,147,CO2 sent to space,not examined,4400,523,we lift the fuel too; it counted escape energy only
+second list to matrix,L24,large-herbivore rewilding,added,148,large grazing herds restored on cold grassland,not examined,27,none,it built no floor; ours is all assumed
+matrix to second list,,,not in its 89,92,crop straw kept dry in rainless desert,not examined,24,,
+matrix to second list,L08,,inside a broader method,93,crop residue in saturated brine,not examined,23,,
+matrix to second list,,,not in its 89,84,"trees on treated sewage in desert, cut and kept dry",not examined,45,,
+matrix to second list,,,not in its 89,81,wood waste in disused deep mines,not examined,18,,
+matrix to second list,,,not in its 89,82,boreal logs rafted and sunk in the Arctic Ocean,not examined,60,,
+matrix to second list,,,not in its 89,108,one-off full inversion ploughing (30-90 cm),not examined,5.6,,
+matrix to second list,,,not in its 89,109,deep soil flipping by excavator (1-3 m),not examined,7.8,,
+matrix to second list,,,not in its 89,76,nitrogen fed to conifer forest,not examined,47,,
+matrix to second list,P01 (added after reading the study),,inside a broader method,77,"earlier, cooler savanna fires",not examined,12,,
+matrix to second list,,,not in its 89,85,encroaching bush cut and kept dry in desert,not examined,63,,
+matrix to second list,L25,,same item,94,"salt-tolerant crops on sea water, salted and buried",not examined,60,,
+matrix to second list,X08,,same item,127,"hydrogen-fed bacteria, buried",not examined,320,,
+matrix to second list,,,not in its 89,95,"floating water plants from rich ponds, buried",not examined,65,,
+matrix to second list,L15,,inside a broader method,114,"farmed bog moss, buried",not examined,130,,
+matrix to second list,,,not in its 89,125,volcanic ash on the sea bed to bury plankton carbon,not examined,66,,
+matrix to second list,B04,,same item,126,clay on plankton blooms,not examined,250,,
+matrix to second list,O03,,same item,61,"cooling or sinking surface sea water, thicker sea ice",not examined,170,,
+matrix to second list,O05,,same item,62,machine CO2 put in the deep sea,not examined,150,,
+matrix to second list,N05,,inside a broader method,50,incinerator bottom ash aged in thinner layers,not examined,78,,
+matrix to second list,N02,,inside a broader method,51,"phosphorus, manganese and nickel slags",not examined,78,,
+matrix to second list,,,not in its 89,52,spent magnesia furnace brick,not examined,120,,
+matrix to second list,,,not in its 89,33,natural burnt-lime rock,not examined,150,,
+matrix to second list,,,not in its 89,132,gypsum and organic waste turned to carbonate by bacteria,not examined,110,,
+matrix to second list,,,not in its 89,97,plant-based plastic landfilled,not examined,190,,
+matrix to second list,,,not in its 89,98,sugar syrup or plant oil down wells,not examined,140,,
+matrix to second list,,,not in its 89,28,free limestone fines on farm land,not examined,48,,
+matrix to second list,,,not in its 89,115,CO2-rich soil gas drawn off and injected,not examined,69,,
+matrix to second list,M11,,inside a broader method,11,stale barn or sewer air over waste lime,not examined,18,,
+matrix to second list,,,not in its 89,34,whole air blown through reactive rock,not examined,360,,
+matrix to second list,L08,,inside a broader method,83,wood sunk in airless pit lakes,not examined,22,,
+matrix to second list,,,not in its 89,96,"paper and textiles to landfill, not burned",not examined,58,,
+matrix to second list,,,not in its 89,110,iron or alumina residues that hold soil carbon,not examined,38,,

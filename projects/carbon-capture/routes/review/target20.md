@@ -14,7 +14,7 @@
 - **One conditional pass under a rule change:** Rosignano, [if the acid it stops buying counts and its 33% acid is worth about $108 a tonne](../consent_e20/README.md) ($89-204 across the range of consent odds; $88 at the earlier odds). What the works pays is unknown. It is about 410 tonnes a year.
 - **Not claimed:** that it cannot be done, or that $605 is accurate. The pass/fail result is firmer than any single figure.
 
-## 2. Ten assumptions or readings to attack
+## 2. Eleven assumptions or readings to attack
 
 Most decisive first (the author's judgment). "Read" means seen in an opened source. † marks a figure computed for this page by changing one input in a copy of the note's script.
 
@@ -47,6 +47,9 @@ Most decisive first (the author's judgment). "Read" means seen in an opened sour
 
 **10. Storage class rulings.** [Bicarbonate in the sea counts as 1,000 years](../waters/README.md) (that line cites no source; [another note cites a registry](../replication/riverfines/README.md)). [Organic slurry in salt caverns or deep rock is unproven](../slurry_e20/README.md).
 *If wrong:* without the first, the wastewater tonnes are not durable and the conditional pass goes. With slurry accepted whatever its class, it is still [$420 to $786](../slurry_e20/README.md). *Judge:* geochemist; storage engineer.
+
+**11. Nothing decisive was missed (not claimed).** A [matrix sweep](../coverage_e20/README.md) and a second model's blind list shared only 5 uncosted ideas.
+*Basis:* two AI searches; most unexamined cells have only a lowest-cost bound on assumed inputs, and a bound under $20 does not settle an expected cost. *If wrong:* a method on neither list, or a "no net removal" or "same as another" ruling that is mistaken, could change the verdict. Name one. *Judge:* any carbon-removal scientist.
 
 Left out: the [chances of $20 by 2040](../outlook_e20/README.md) (0.5% and 1.6%; both models re-judged after the later results and both fell, from 1.1% and 2.5%) are forecasts and carry no verdict.
 
@@ -101,3 +104,4 @@ For each line: **agree / too high / too low / wrong, because ...**
 8. Regrowth anyway and displaced clearing:
 9. Capital charge and discounting:
 10. Storage class rulings:
+11. A missed method:

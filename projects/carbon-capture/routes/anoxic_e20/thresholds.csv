@@ -1,0 +1,19 @@
+target_usd,quantity,value
+20,permit probability needed (class B),not reachable even at 100 %
+20,"multiple of all operating and plant costs allowed; permit certain, no study money",0.0976
+20,"multiple of all operating and plant costs allowed; permit odds as judged, study money all up front",none: study money per expected tonne alone exceeds the target
+50,permit probability needed (class B),not reachable even at 100 %
+50,"multiple of all operating and plant costs allowed; permit certain, no study money",0.244
+50,"multiple of all operating and plant costs allowed; permit odds as judged, study money all up front",none: study money per expected tonne alone exceeds the target
+100,permit probability needed (class B),not reachable even at 100 %
+100,"multiple of all operating and plant costs allowed; permit certain, no study money",0.488
+100,"multiple of all operating and plant costs allowed; permit odds as judged, study money all up front",none: study money per expected tonne alone exceeds the target
+,"study money per expected net tonne at the judged permit odds, all up front, USD",108
+driver,"p_permit: expected at low / high value (20,000 draws)",416 / 228
+driver,"monitor: expected at low / high value (20,000 draws)",217 / 300
+driver,"payload: expected at low / high value (20,000 draws)",307 / 232
+driver,"study_money: expected at low / high value (20,000 draws)",221 / 293
+driver,"baseline_left: expected at low / high value (20,000 draws)",231 / 286
+driver,"ch4_to_air: expected at low / high value (20,000 draws)",237 / 285
+driver,"plant_capital: expected at low / high value (20,000 draws)",231 / 278
+driver,"vessel_day: expected at low / high value (20,000 draws)",233 / 276

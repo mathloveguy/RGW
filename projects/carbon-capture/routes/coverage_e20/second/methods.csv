@@ -1,0 +1,90 @@
+id,method,takes_up,carbon_ends,class,main_input,status,note,study_cost,sweeps,source
+M01,Aqueous hydroxide with kiln,KOH or NaOH,geologic store,A,"heat, capital",costed,replication/reconcile_machine,249 / 184,C,routes/replication/reconcile_machine
+M02,"Solid amine, temperature or vacuum swing",amine solid,geologic store,A,"heat, sorbent",costed,replication/reconcile_amine,371 / 165,C,routes/replication/reconcile_amine
+M03,Moisture-swing resin,ion-exchange resin,mineral sink or store,A,"water, resin",costed,replication/reconcile_lowest,365 / 56,C,routes/replication/reconcile_lowest
+M04,Passive lime or magnesia looping,Ca or Mg hydroxide,geologic store,A,"kiln energy, land",costed,replication/looping,421 / 186,C,routes/replication/looping
+M05,Electrochemically regenerated air capture,"hydroxide, redox carriers",geologic store,A,electricity,screened,levers/regeneration,23-310 / 20 (regeneration only),C,routes/levers/regeneration
+M06,"Ambient physisorbents (zeolite, MOF)",porous solid,geologic store,A,"heat, drying",costed,levers/sorbent,13+ regeneration,-,routes/levers/sorbent
+M07,Near-cryogenic sorbent on LNG regasification cold,"zeolite, MOF",geologic store,A,LNG cold,absent,,,-,gatech
+M08,Freezing CO2 out of air (incl. Antarctic snow),refrigeration,snow or geologic store,A,power,screened,redteam3/engineered; hybrids,about 300 (exchangers alone),C,routes/redteam3/engineered
+M09,Membrane separation from air,gas membrane,geologic store,A,"power, membrane",absent,,,-,pmc_mdac
+M10,"CO2 removed by air-separation-unit purifiers, stored",molecular sieve,geologic store,A,concentration step,absent,,,-,knowledge_U
+M11,"Capture on free airflow (ventilation, wind, vehicles)",any sorbent or base,store,A,"base, sorbent",costed,levers/contactor; sweep,24-76 (towers),-,routes/levers/contactor
+M12,Light-swing sorbents,photo-switching solid or solvent,geologic store,A,"sunlight, sorbent",absent,,,-,cornell_search_U
+N01,Mine tailings weathered in place,"Mg silicate, brucite","solid carbonate, bicarbonate",A,tilling,costed,replication/tailings,350 / 33,C,routes/replication/tailings
+N02,Slag and other solid waste on land,Ca silicate waste,solid carbonate,A,handling,costed,inplace,220 / 24,CS,routes/inplace
+N03,Waste lime spread thinly or pooled,Ca(OH)2 waste,solid carbonate,A,spreading,costed,replication/reconcile_lime,79-117 / 13-20,C,routes/replication/reconcile_lime
+N04,Demolished concrete carbonation,cement paste,solid carbonate,A,"stock, land",costed,redteam2/industrial,3900 / 59,C,routes/redteam2/industrial
+N05,Ash carbonation,free lime in ash,solid carbonate,A,"passes, water",costed,replication/ash,370 / 36,-,routes/replication/ash
+N06,"Red mud farming, with or without gypsum","soda, gypsum",calcite,A,"gypsum, tilling",costed,redteam2/industrial,310 / 20,-,routes/redteam2/industrial
+N07,Alkaline leachate recirculation,slag leachate,"bicarbonate, carbonate",A,pumping,costed,replication/leachate,232 / 13,CS,routes/replication/leachate
+N08,Silicate rock on cropland,"basalt, olivine",bicarbonate to sea,A,"rock, haul",costed,replication/croprock,417 / 127,C,routes/replication/croprock
+N09,Rock or limestone dosed into rivers,quarry fines,bicarbonate,A,rock,costed,replication/riverfines,470-810 / 25,C,routes/replication/riverfines
+N10,Olivine or basalt on coasts,olivine sand,bicarbonate,A,"quarrying, grinding",screened,waters,above 20 (stone alone),C,routes/waters
+N11,Slag to the sea,slag,bicarbonate,A,grinding,costed,replication/reconcile_slag,130 / 33,C,routes/replication/reconcile_slag
+N12,Ocean liming,calcined limestone,bicarbonate,A,"kiln, ship",costed,waters,99-219,C,routes/waters
+N13,Mined brucite or natural sodium carbonate to sea,natural base,bicarbonate,A,mining,screened,sweep; waters,14-521 (base alone),C,routes/sweep
+N14,Limestone dissolution reactors on ambient air,"limestone, water",bicarbonate,A,"water, reactor",screened,waters,448 (CREW price),C,routes/waters
+N15,Enclosed or heaped silicate weathering,crushed silicate,solid carbonate,A,"rock, water",screened,minerals,none,-,routes/minerals
+N16,Surface water or seawater injected into basalt or peridotite,rock at depth,solid carbonate,A,"wells, pumping",costed,hybrids,381-2472,C,routes/hybrids
+N17,Natural soda brine to sea,brine alkalinity,bicarbonate,A,pipeline,costed,hybrids,34 / 8 (no site),C,routes/hybrids
+N18,Alkaline effluent no longer neutralised,dissolved base,bicarbonate,A,discharge consent,costed,replication/effluent,68-6 by size,CS,routes/replication/effluent
+N19,Alkali added to wastewater plants,added mineral,bicarbonate,A,mineral,screened,waters,448 (price),C,routes/waters
+N20,Electrochemical base released to sea,NaOH from brine,bicarbonate,A,"power, membranes",costed,redteam3/engineered,576 / 185,C,routes/redteam3/engineered
+N21,Electrochemical acid to weather mine waste,acid and base,carbonate,A,power,screened,redteam3/engineered,110 power alone,-,routes/redteam3/engineered
+N22,Alkaline springs or groundwater exposed to air,natural Ca(OH)2 water,calcite,A,flow,screened,sweep_e20,300,S,routes/sweep_e20
+N23,Air-curing lime or magnesia building materials,binder,solid carbonate,A,binder calcination,screened,replication/looping,looping case,C,routes/replication/looping
+N24,Heat-activated serpentine left in air,dehydroxylated serpentine,solid carbonate,A,"heat, handling",absent,,,-,frontier_pf
+N25,Electrolytic seawater mineralisation,electrode base,"carbonate solids, bicarbonate",A,power,screened,waters,30 (ideal energy only),C,routes/waters
+O01,"CO2 stripped from seawater, stored",acid swing,geologic store,A,power,costed,redteam3/engineered,994 / 544,C,routes/redteam3/engineered
+O02,Light-driven seawater capture,photoacid,geologic store,A,"sunlight, pumping",absent,,,-,frontier_pf
+O03,Artificial downwelling,seawater,deep ocean DIC,C,pumping,named_no_cost,iron/macronutrient,,C,zhouflynn_search_U
+O04,Artificial upwelling,plankton,deep ocean,C,pumps,screened,coverage,fails as documented,C,routes/coverage
+O05,Air-captured CO2 to deep ocean water or sediment,any air capture,"deep ocean, sediment",B,"capture, ship",absent,,,-,nap_search_U
+B01,Ocean iron fertilisation,plankton,deep ocean,B,"iron, monitoring",costed,replication/ocean,161 / 16,C,routes/replication/ocean
+B02,Macronutrient fertilisation,plankton,deep ocean,B,"phosphate, urea",costed,replication/ocean,107 / 34,C,routes/replication/ocean
+B03,Seaweed farmed and sunk,seaweed,deep ocean,B,farm cost,costed,bio; redteam,1518 / 25 (Sargassum),C,routes/bio
+B04,Bloom sinking by clay or harvest,natural plankton,deep ocean,B,"clay, monitoring",named_no_cost,coverage,,C,dartmouth
+B05,Mangrove and salt marsh restoration,"plants, sulfate reducers","sediment, bicarbonate",C,restoration,costed,redteam2/natural,1150 / 49,C,routes/redteam2/natural
+B06,Seagrass restoration,seagrass,sediment,C,planting,screened,redteam2/natural,0.07 t/ha/y,C,routes/redteam2/natural
+B07,Shellfish and coral calcifiers,calcifiers,shell (releases CO2),none,farming,screened,redteam2/natural,not removal,C,routes/redteam2/natural
+B08,"Whale, fish, mesopelagic restoration",animals,deep ocean,B,protection,screened,catalytic,scale 0.6 Mt,C,routes/catalytic
+L01,Forest regrowth and planting,trees,standing wood,C,land,costed,standing_e20,58 expected,C,routes/standing_e20
+L02,Dryland forest on desalinated water,trees,standing wood,C,water,absent,,,-,knowledge_U
+L03,Trees on working farmland,trees,"wood, soil",C,"land, labour",costed,classc_e20,79-133 expected,C,routes/classc_e20
+L04,Soil organic carbon management,plants,soil,C,"practice, sampling",costed,classc_e20,about 90+,C,routes/classc_e20
+L05,Biochar,pyrolysed biomass,soil,B,"residue, labour",costed,replication/biomass,112 / 22,C,routes/replication/biomass
+L06,Buried wood and vaults,residue,burial,B,"residue, lining",costed,replication/biomass,72-91 / 25,CS,routes/replication/biomass
+L07,Salt-dried biomass in dry landfill,crops,dry burial,B,"biomass, salt, liner",absent,,,-,yab
+L08,Land biomass sunk in anoxic basins,residue,anoxic seabed,unproven,"haul, ship",named_no_cost,coverage; target20,,C,theconversation
+L09,Organic slurry deep injection,wet organics,"wells, caverns",unproven,wells,costed,slurry_e20,291-664,CS,routes/slurry_e20
+L10,Bio-oil injection,fast pyrolysis,wells,A,"residue, pyrolyser",costed,bio,473 (price),C,routes/bio
+L11,Hydrochar or torrefied biomass stored,residue,burial,B,processing,absent,,,-,knowledge_U
+L12,Bioenergy with capture and storage,biomass plant,geologic store,A,"capture, fuel",costed,biogenic,above 124 (capital),C,routes/biogenic
+L13,Biogenic process CO2 stored,fermentation gas,geologic store,A,compression,costed,hub_e20,75 expected,CS,routes/hub_e20
+L14,Wood in buildings,trees,buildings,C,timber,costed,coverage,170,C,routes/coverage
+L15,Peat regrowth,peat plants,peat,C,water table,screened,bio; coverage,none at 10,C,routes/bio
+L16,"Pond, lake and wetland sediment burial","algae, plants",sediment,C,nutrients,screened,sweep_e20,1200-2800 (pit lakes),S,routes/sweep_e20
+L17,Dryland soil inorganic carbon by irrigation,soil water,"carbonate, groundwater",unproven,water,screened,redteam2/natural,2270 m3 extra water per t,-,routes/redteam2/natural
+L18,Soil microbial inoculants,microbes,bicarbonate,unproven,"inoculant, sampling",costed,microbial/fieldcheck,about 1030 expected,C,routes/microbial/fieldcheck
+L19,Oxalate-carbonate trees,iroko and bacteria,soil CaCO3,B,calcium,costed,redteam2/natural,220000 / 19000,C,routes/redteam2/natural
+L20,Engineered crops with persistent roots,crops,soil,C,seed,screened,catalytic,no per-t cost,C,routes/catalytic
+L21,Phytolith carbon,grasses,soil silica,C,variety,screened,catalytic,no per-t cost,C,routes/catalytic
+L22,Desert pond microalgae buried,microalgae,burial,B,pond capital,costed,coverage,661 / 181,C,routes/coverage
+L23,Algae engineered to make durable biopolymer,algae,stored polymer,B,pond capital,absent,,,-,frontier_pf
+L24,"Large-herbivore rewilding (grassland, permafrost)",plants,"soil, frozen soil",C,"animals, land",absent,,,-,ox_search_U
+L25,"Halophytes on seawater, buried or kept in soil",halophytes,"soil, burial",unproven,"land, pumping",absent,,,-,osti_halo
+X01,Molten-salt electrolysis to solid carbon,molten carbonate,stored carbon,A,power,screened,hybrids; coverage,2487 kWh/t floor,C,routes/hybrids
+X02,"Other reduction to solid carbon (liquid metal, plasma)",catalyst,stored carbon,A,power,screened,hybrids; coverage,same floor,C,routes/hybrids
+X03,Solar artificial photosynthesis to storable solid,catalyst,stored solid,A,"sunlight, device",screened,hybrids,same floor,C,routes/hybrids
+X04,"Reduction to oxalate or formate salt, stored",electrode,salt burial,unproven,"power, cation",absent,,,-,oxalate_search_U
+X05,Air CO2 in polymers or carbon fibre,capture then synthesis,products,C,power,screened,coverage,none,C,routes/coverage
+X06,Air CO2 in concrete or aggregates,capture or direct cure,mineral product,A,capture,costed,minerals,115-500,C,routes/minerals
+X07,"Synthetic oil or bitumen from air CO2, stored",capture and hydrogen,"reservoir, asphalt",B,hydrogen,absent,,,-,knowledge_U
+X08,"Hydrogen- or power-fed microbes, biomass stored",chemoautotrophs,burial,B,hydrogen,absent,,,-,knowledge_U
+Z01,Iron-salt aerosol,"plankton, aerosol",deep ocean,B,"iron, monitoring",absent,,,-,knowledge_U
+Z02,Export of CO2 to space,any capture,space,A,launch energy,absent,,,-,knowledge_U
+P01,Fire-regime change for charcoal (added after reading),fire,soil charcoal,B,management,screened,catalytic,no per-t cost,-,routes/catalytic
+P02,Cable bacteria or burrowers in sediments (added after reading),sediment biology,bicarbonate,unproven,inoculum,screened,catalytic,no per-t cost,-,routes/catalytic
+P03,"Iron added to sulfidic sediments, pyrite burial (added after reading)",sulfate reducers,bicarbonate,unproven,iron,screened,catalytic; sweep,3.9-113,-,routes/catalytic
+P04,Drainage and leaching of saline or sodic soils (added after reading),soil water,bicarbonate,unproven,water,screened,sweep,113-555,-,routes/sweep

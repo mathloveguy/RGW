@@ -1,0 +1,44 @@
+other_conditions,uptake_kg_m2_y,power_usd_per_mwh,kiln_capital_usd_per_t_y,target_usd_per_net_t,co2_uptake_needed_t_per_t_rock,cost_if_all_magnesium_reacts
+as things stand,4.0,43,150,20,never,1250
+as things stand,4.0,43,150,50,never,1250
+as things stand,4.0,43,150,100,never,1250
+as things stand,12.5,43,150,20,never,751
+as things stand,12.5,43,150,50,never,751
+as things stand,12.5,43,150,100,never,751
+as things stand,12.5,25,30,20,never,658
+as things stand,12.5,25,30,50,never,658
+as things stand,12.5,25,30,100,never,658
+permission and effect certain,4.0,43,150,20,never,1110
+permission and effect certain,4.0,43,150,50,never,1110
+permission and effect certain,4.0,43,150,100,never,1110
+permission and effect certain,12.5,43,150,20,never,644
+permission and effect certain,12.5,43,150,50,never,644
+permission and effect certain,12.5,43,150,100,never,644
+permission and effect certain,12.5,25,30,20,never,564
+permission and effect certain,12.5,25,30,50,never,564
+permission and effect certain,12.5,25,30,100,never,564
+"every other line at its floor, 24,000 t/y",4.0,43,150,20,never,117
+"every other line at its floor, 24,000 t/y",4.0,43,150,50,never,117
+"every other line at its floor, 24,000 t/y",4.0,43,150,100,never,117
+"every other line at its floor, 24,000 t/y",12.5,37.8,28.8,20,never,64.5
+"every other line at its floor, 24,000 t/y",12.5,37.8,28.8,50,never,64.5
+"every other line at its floor, 24,000 t/y",12.5,37.8,28.8,100,0.234,64.5
+"every other line at its floor, 24,000 t/y",12.5,25,28.8,20,never,60.1
+"every other line at its floor, 24,000 t/y",12.5,25,28.8,50,never,60.1
+"every other line at its floor, 24,000 t/y",12.5,25,28.8,100,0.205,60.1
+"every other line at its floor, 24,000 t/y",19.0,25,28.8,20,never,56
+"every other line at its floor, 24,000 t/y",19.0,25,28.8,50,never,56
+"every other line at its floor, 24,000 t/y",19.0,25,28.8,100,0.193,56
+"every other line at its floor, 1 Mt/y monitoring",4.0,43,150,20,never,101
+"every other line at its floor, 1 Mt/y monitoring",4.0,43,150,50,never,101
+"every other line at its floor, 1 Mt/y monitoring",4.0,43,150,100,never,101
+"every other line at its floor, 1 Mt/y monitoring",12.5,37.8,28.8,20,never,48
+"every other line at its floor, 1 Mt/y monitoring",12.5,37.8,28.8,50,0.45,48
+"every other line at its floor, 1 Mt/y monitoring",12.5,37.8,28.8,100,0.189,48
+"every other line at its floor, 1 Mt/y monitoring",12.5,25,28.8,20,never,43.7
+"every other line at its floor, 1 Mt/y monitoring",12.5,25,28.8,50,0.393,43.7
+"every other line at its floor, 1 Mt/y monitoring",12.5,25,28.8,100,0.166,43.7
+"every other line at its floor, 1 Mt/y monitoring",19.0,25,28.8,20,never,39.5
+"every other line at its floor, 1 Mt/y monitoring",19.0,25,28.8,50,0.353,39.5
+"every other line at its floor, 1 Mt/y monitoring",19.0,25,28.8,100,0.158,39.5
+floor at 1 Mt/y with free power and a free kiln,12.5,0,0,20,never,29.3

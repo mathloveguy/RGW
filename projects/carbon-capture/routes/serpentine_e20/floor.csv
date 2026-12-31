@@ -1,0 +1,21 @@
+line,value,unit
+rock_t,4,per gross t
+area_m2_per_t_y,80,per gross t
+heat,24.1,per gross t
+kiln capital,11.3,per gross t
+kiln operation,18.3,per gross t
+two moves of rock,10.5,per gross t
+turning,4,per gross t
+ground,7.85,per gross t
+monitoring and registry,18.5,per gross t
+staff and asbestos control,0,per gross t
+net factor,0.99,net t per gross t
+"FLOOR at 24,000 t/y",95.5,US$ per net t
+the same with US$1 million a year of staff and asbestos control,138,US$ per net t
+"the same at 1 Mt/y monitoring cost (2.11), no staff",79,US$ per net t
+"the same with 32 % conversion (measured leaching share, concentrated CO2)",138,US$ per net t
+the same with 100 % conversion,64.5,US$ per net t
+"blind list rebuilt, 50 %",22.8,US$ per net t
+"blind list rebuilt, 100 %",11.8,US$ per net t
+the same with 100 kWh/t of heat (lowest applied example in the patent; a claim),86.4,US$ per net t
+"the same with daily tilling, 215 passes, as in the test behind the 12.5 rate",138,US$ per net t

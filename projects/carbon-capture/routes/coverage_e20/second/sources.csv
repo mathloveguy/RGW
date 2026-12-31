@@ -1,0 +1,26 @@
+key,url,what_was_read,date_opened,status
+frontier_pf,https://frontierclimate.com/portfolio,supplier list with one-line methods (tool summary),2027-01-01,opened
+xprize_fin,https://www.xprize.org/carbon-removal-finalists,20 finalists and tracks,2027-01-01,opened
+socdr7,https://www.stateofcdr.org/asset/SoCDR-Ed3_Chapter-7_Final.pdf,PDF text: method categories and current volumes,2027-01-01,opened
+theconversation,https://theconversation.com/a-deep-ocean-climate-plan-wins-rare-epa-approval-but-is-sinking-plants-in-the-sea-the-answer-282361,"EPA research permit, Orca Basin, 20 sacks, March (2026 inferred)",2027-01-01,opened
+ambrook,https://ambrook.com/offrange/sustainability/just-throw-it-in-the-ocean,company claims; Romanian permit sought,2027-01-01,opened
+yab,https://escholarship.org/content/qt4x88r4hc/qt4x88r4hc.pdf,PDF text: 30+30 = 60 per t; farm revenue 850-1450 per ha; salt under 3 per t biomass,2027-01-01,opened
+berkeley_news,https://news.berkeley.edu/2023/04/11/to-more-effectively-sequester-biomass-and-carbon-just-add-salt/,the 60 per t claim,2027-01-01,opened
+gatech,https://www.chbe.gatech.edu/news/2025/07/study-demonstrates-low-cost-method-remove-co2-air-using-cold-temperatures-common,"70 per t capture claim, LNG cold",2027-01-01,opened
+arca_release,https://www.financialcontent.com/article/gnwcq-2026-12-17-arca-announces-landmark-carbon-removal-project-to-build-canadas-next-clean-technology-industry,"Bell Mine, 24,000 t/y, 84 M for about 170,771 t, deliveries 2031-39",2027-01-01,opened
+osti_halo,https://www.osti.gov/scitech/biblio/10124161,"abstract: 16.7-34 t/ha biomass, 5.4-10.1 t C/ha on seawater",2027-01-01,opened
+dartmouth,https://irving.dartmouth.edu/research/ceraweek-2025/ocean-carbon-sequestration-using-clay-minerals,10 per t target; no pilot,2027-01-01,opened
+anoxic_frontier,https://frontierclimate.com/writing/anoxic-basins,HTTP 404,2027-01-01,could_not_open
+dialogue_earth,https://dialogue.earth/en/climate/geoengineers-eye-up-ocean-dead-zones-for-carbon-storage/,HTTP 403,2027-01-01,could_not_open
+raven_agu,https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2023AV000950,HTTP 403,2027-01-01,could_not_open
+rsc_lng,https://pubs.rsc.org/cs/content/articlehtml/2025/ee/d5ee01473e,HTTP 403,2027-01-01,could_not_open
+pmc_mdac,https://pmc.ncbi.nlm.nih.gov/articles/PMC13298810/,browser check page; membrane figures are search summaries only,2027-01-01,could_not_open
+newcastle_thesis,https://openresearch.newcastle.edu.au/articles/thesis/Thermal_studies_of_magnesium_silicates_from_the_Great_Serpentinite_Belt_in_New_South_Wales_for_CO_sequestration_by_mineral_carbonation_in_Australia/28979825,HTTP 403; 541 MJ/t is a search summary,2027-01-01,could_not_open
+ox_search_U,https://www.ox.ac.uk/news/2020-01-27-rewilding-arctic-could-stop-permafrost-thaw-and-reduce-climate-change-risks,HTTP 403; cost is a search summary,2027-01-01,could_not_open
+zhouflynn_search_U,https://link.springer.com/article/10.1007/s10584-005-5933-0,"redirect to a login-cookie page, not followed; verdict is a search summary",2027-01-01,could_not_open
+nap_search_U,https://www.nationalacademies.org/read/10798/chapter/4,search summary only,2027-01-01,search_only
+cornell_search_U,https://news.cornell.edu/node/330909,search summary only,2027-01-01,search_only
+oxalate_search_U,https://pure.uva.nl/ws/files/195945865/Towards_Sustainable_Oxalic_Acid_from_CO2_and_Biomass.pdf,"search result only, not opened",2027-01-01,search_only
+knowledge_U,,general knowledge; no source opened,2027-01-01,search_only
+web_searches,,"about 40 searches: reviews, registries, prizes and each method family; summaries only",2027-01-01,search_only
+study_notes,projects/carbon-capture/routes/,"INDEX, target20, coverage, sweep_e20, and figures from the notes named in methods.csv",2027-01-01,opened

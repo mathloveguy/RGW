@@ -1,0 +1,28 @@
+key,url,what_was_read,date_opened,status
+epa_permit,https://www.epa.gov/marine-protection-permitting/mprsa-research-permit-carboniferous-inc-research-project,"permit number, March 2026, up to 20 packages of 1 t, 2,200 m, left in place",2027-01-01,opened
+carbo,https://www.carboniferous.co/orca-basin-research,"trial plan, 270 km, recovery at 8 and 14 months",2027-01-01,opened
+conv,https://theconversation.com/a-deep-ocean-climate-plan-wins-rare-epa-approval-but-is-sinking-plants-in-the-sea-the-answer-282361,"permit, developers, side effects (Burns)",2027-01-01,opened
+egu,https://egusphere.copernicus.org/preprints/2025/egusphere-2025-6086/egusphere-2025-6086.pdf,"preprint sections 1-3; capacity, methane, unknowns, competing interests",2027-01-01,opened
+bg,https://bg.copernicus.org/articles/23/3755/2026/,"published version; decay, capacity, legal (summarized by fetch tool; last part references)",2027-01-01,opened
+lab,https://www.ravennoiselab.com/macs,"unpublished incubations, 120-256 days",2027-01-01,opened
+puro,https://7518557.fs1.hubspotusercontent-na1.net/hubfs/7518557/Marine%20Anoxic%20Carbon%20Storage%20-%202025.pdf,"methodology: 200 years, lignocellulose, sinkers, sulfide; cites Keil et al. 2010 for 50-85 % preserved over 100 years",2027-01-01,opened
+eos,https://eos.org/research-spotlights/comparing-carbon-trapping-capacities-of-anoxic-basins,capacity of three basins,2027-01-01,opened
+ucsb,https://news.ucsb.edu/2024/021362/anoxic-marine-basins-are-among-best-candidates-deep-sea-carbon-sequestration,"press release, no figures used",2027-01-01,opened
+ov_comment,https://oceanvisions.org/wp-content/uploads/2025/07/Ocean-Visions_MPRSA-Permit-Comment_Carboniferous_14July2025.pdf,supporting comment; footprint; pesticide test,2027-01-01,opened
+ov_cost,https://oceanvisions.org/?p=7372,10-80 USD per t for biomass sinking; no method or author,2027-01-01,opened
+lsu,https://www.lsu.edu/blog/2025/12/agu_bagasse.php,about 3 million tons bagasse a year; 10-30 % rots by mills; methane,2027-01-01,opened
+lp,https://wwwcdn.imo.org/localresources/en/OurWork/Environment/Documents/PROTOCOLAmended2006.pdf,art. 1 and Annex 1 (organic material of natural origin),2027-01-01,opened
+imo2026,https://www.imo.org/en/mediacentre/pressbriefings/pages/imo-adopts-marine-geoengineering-frameworks-for-research-activities.aspx,5-9 October 2026 research framework for biomass sinking,2027-01-01,opened
+cfr220,https://www.law.cornell.edu/cfr/text/40/220.3,research permits expire within 18 months; special within 3 years,2027-01-01,opened
+cfr227,https://www.law.cornell.edu/cfr/text/40/227.5,materials never permitted,2027-01-01,opened
+usc1414b,https://www.law.cornell.edu/uscode/text/33/1414b,ban on dumping industrial waste; EPA may issue no permit for it to a new entrant; definition; exclusions are dredged material and some tuna waste,2027-01-01,opened
+epa_memo,https://d32i4z0dxazdtp.cloudfront.net/system/files/documents/2025-09/memorandum-to-request-for-additional-data-and-information-related-to-proposed-mprsa-research-permit-no.-epa-hq-mprsa-2025-001.pdf,"EPA request for data, September 2025: six topics on monitoring and impacts; industrial waste not mentioned (added in check)",2027-01-01,opened
+epa_faq,https://www.epa.gov/marine-protection-permitting/marine-protection-research-and-sanctuaries-act-permits-frequently,no geoengineering project has met thresholds for more than research (as worded on page),2027-01-01,opened
+keil,"search summary of Keil, Nuwer and Strand 2010, Marine Chemistry 122:91","700 days in deep-sea sediment, 3-8 % loss, k 0.004 per year; the methodology cites it for 50-85 % kept over 100 years",2027-01-01,search summary only [U]; paper not opened
+raven2024,https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2023AV000950,Raven et al. 2024,2027-01-01,could_not_open (403)
+foe,https://foe.org/wp-content/uploads/backup/2025/08/Public-Comment-from-Friends-of-the-Earth-and-Biofuelwatch.pdf,opposing comment,2027-01-01,could_not_open (403)
+regs,https://downloads.regulations.gov/EPA-HQ-OW-2025-0198-0002/content.pdf,permit application; the permit text was not read,2027-01-01,could_not_open (403)
+tidewater,https://www.businesswire.com/news/home/20260226106218/en,vessel day rates,2027-01-01,could_not_open (403)
+lsu_outlook,https://www.lsuagcenter.com/~/media/system/8/b/1/5/8b1588560ccefbdc573ce686f69555ab/ag%20outlook%202025%20sugarpdf.pdf,Louisiana sugar outlook,2027-01-01,could_not_open (no answer)
+lsu_bmp,https://www.lsuagcenter.com/profiles/astrahan/articles/page1697731513153,bagasse surplus 5-20 %,2027-01-01,could_not_open (no answer); figure seen in search summary [U]
+maritime,https://maritime-executive.com/editorials/could-dumping-crop-waste-in-the-ocean-help-reduce-co2,Rewind 100 t Black Sea application,2027-01-01,search summary only [U]

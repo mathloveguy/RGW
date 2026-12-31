@@ -87,3 +87,9 @@ Later finding, 31 Dec 2026: the ash deposit has since been [rebuilt and checked]
 `frozen.csv` is unchanged. Superseded `results.csv` rows are labeled.
 
 **Not checked.** Wilson 2014 returned 403 (full text and an abstract page) and was not pursued. Harrison 2013 was not opened. Costs of dam safety, asbestos, dust and delayed credit remain unpriced; each would raise the totals.
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- (1 Jan 2027 session) **Heat activation, later note.** [serpentine_e20](../../serpentine_e20/README.md) examines heat-activated serpentine left in ordinary air at the Bell Mine: provisionally (its independent check was not in when this was added) expected about $1,530 a net tonne, floor $96.

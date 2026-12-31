@@ -1,0 +1,149 @@
+cell,family,mechanism,carbon_ends_as,unavoidable_input,storage_class,status,cost_usd_per_net_t_or_reason,note,evidence_class,origin
+1,engineered solid sorbents,solid amine,CO2 underground (or deep sea),bought energy,A,examined,expected 460 mature paper plant; central 371,replication/reconcile_amine; machines_e20,N,this matrix
+2,engineered solid sorbents,humidity-swing resin into mineral wastes,solid carbonate,sunlight and rain; waste stream,A,examined,"central 365, best 56",replication/reconcile_lowest,N,this matrix
+3,engineered solid sorbents,"day-night sorbent swing, shallow reactive rock",solid carbonate,sunlight and rain,A,examined,"best 25-411, inputs assumed",hybrids,N,this matrix
+4,engineered solid sorbents,sorbent on free or solar heat,CO2 underground (or deep sea),waste heat or curtailed power; sunlight and rain,A,examined,free energy is not enough; hardware sets cost,cycle,N,this matrix
+5,engineered solid sorbents,"zeolites, metal-organic frameworks, printed or fluidised sorbents",CO2 underground (or deep sea),bought energy; waste heat or curtailed power,A,same as,solid amine: changes the sorbent line only (levers/sorbent),,D,this matrix
+6,engineered solid sorbents,"sorbent on building, train or tower air flow",CO2 underground (or deep sea),existing industrial flow,A,same as,"solid amine: saves only the fan line, at most about 5.5 a tonne (hybrids)",,D,this matrix
+7,engineered liquid solvents,hydroxide and lime kiln,CO2 underground (or deep sea),bought energy,A,examined,"expected about 920 first plant, 289 mature paper plant",machines_e20,N,this matrix
+8,engineered liquid solvents,hydroxide in retired cooling tower,CO2 underground (or deep sea),existing industrial flow,A,examined,"central 288, best 220",redteam3/engineered,N,this matrix
+9,engineered liquid solvents,hydroxide film fed by waste lime,solid carbonate,waste stream,A,examined,expected 244 with every untested lever; central 219,expected; replication/reconcile_lowest,N,this matrix
+10,engineered liquid solvents,"amino acids, ionic liquids, deep eutectics, ammonia",CO2 underground (or deep sea),bought energy; waste heat or curtailed power,A,same as,hydroxide: solvent is a small line; release of CO2 costs 13 or more (levers/regeneration),,D,this matrix
+11,engineered liquid solvents,stale barn or sewer air over waste lime,solid carbonate,waste stream; existing industrial flow,A,not examined,bound $18 (U28),this note,"D on S, A, N or U; see candidates.csv",this matrix
+12,manufactured alkaline solids and looping,"lime spread thinly, re-fired",CO2 underground (or deep sea),bought energy,A,examined,"central 421, best 186",replication/looping,N,this matrix
+13,manufactured alkaline solids and looping,"magnesia spread thinly, re-fired",CO2 underground (or deep sea),bought energy,A,examined,"central 681, best 222",replication/looping,N,this matrix
+14,manufactured alkaline solids and looping,"solar, curtailed-power or waste-heat kiln",CO2 underground (or deep sea),waste heat or curtailed power; sunlight and rain,A,same as,lime looping: removes fuel only; kiln and ground remain,,D,this matrix
+15,manufactured alkaline solids and looping,bought or fired lime to the sea,dissolved bicarbonate,bought energy,A,examined,99-219 (first pass),waters,N,this matrix
+16,manufactured alkaline solids and looping,"bought brucite, soda ash, sodium hydroxide",dissolved bicarbonate,bought energy,A,examined,14-521 for the base alone,sweep,N,this matrix
+17,manufactured alkaline solids and looping,"fresh lime plaster, lime-treated soils and roads",solid carbonate,bought energy; existing industrial flow,,no net removal,uptake only returns the kiln's own CO2 (hybrids),,D,this matrix
+18,manufactured alkaline solids and looping,iron or other metals rusted to carbonate,solid carbonate,bought energy,,no net removal,smelting emits more than the metal can take up,,A,this matrix
+19,"electrochemical, membrane, cryogenic",electro-swing and membrane-stack air capture,CO2 underground (or deep sea),bought energy; waste heat or curtailed power,A,examined,20-310 for release of CO2 alone,coverage; levers/regeneration,N,this matrix
+20,"electrochemical, membrane, cryogenic",base from desalination brine,dissolved bicarbonate,bought energy; existing industrial flow,A,examined,"central 576, best 185",redteam3/engineered,N,this matrix
+21,"electrochemical, membrane, cryogenic",sea water electrolysis to carbonate,solid carbonate,bought energy,A,examined,ideal energy alone about 30,coverage; waters,N,this matrix
+22,"electrochemical, membrane, cryogenic",freezing CO2 out of air,CO2 underground (or deep sea),bought energy; sunlight and rain,A,examined,heat exchangers alone about 300,hybrids; redteam3/engineered,N,this matrix
+23,"electrochemical, membrane, cryogenic",polymer membranes on air,CO2 underground (or deep sea),bought energy,A,same as,"not costed in a note; compress-and-inject and fans alone pass $20, and about $35 with membrane area (second list, assumed permeance)",,D,this matrix
+24,"electrochemical, membrane, cryogenic",light-driven acid or sorbent swing,CO2 underground (or deep sea),sunlight and rain,A,same as,free energy: hardware sets cost (cycle); compress-and-inject and fans alone about $22 (second list),,D,this matrix
+25,"electrochemical, membrane, cryogenic",CO2 to solid carbon,buried or sunk organic matter,bought energy; sunlight and rain,A,examined,"at least 2,487 kWh a tonne",hybrids,N,this matrix
+26,natural rock and soil minerals,crushed rock on cropland,dissolved bicarbonate,sunlight and rain; waste stream,A if it reaches the sea,examined,"central 417, best 127",replication/croprock,N,this matrix
+27,natural rock and soil minerals,limestone fines in rivers,dissolved bicarbonate,waste stream,A,examined,"best 25-43, no honest central",replication/riverfines,N,this matrix
+28,natural rock and soil minerals,free limestone fines on farm land,dissolved bicarbonate,waste stream,A if it reaches the sea,not examined,bound $48 (U26),this note,"D on S, A, N or U; see candidates.csv",this matrix
+29,natural rock and soil minerals,olivine on beaches and in sea mud,dissolved bicarbonate,bought energy; sunlight and rain,A,examined,16-186,sweep; waters,N,this matrix
+30,natural rock and soil minerals,slag or silicate instead of farm lime,dissolved bicarbonate,waste stream; existing industrial flow,A,examined,central 113,sweep,N,this matrix
+31,natural rock and soil minerals,sea water or air-fed water circulated through peridotite,solid carbonate,sunlight and rain,A,examined,"381-2,472",hybrids,N,this matrix
+32,natural rock and soil minerals,solution-mined or natural soda to the sea,dissolved bicarbonate,bought energy,A,examined,233-499 mined,hybrids,N,this matrix
+33,natural rock and soil minerals,natural burnt-lime rock,solid carbonate,sunlight and rain,A,not examined,bound $150 (U22),this note,"D on S, A, N or U; see candidates.csv",this matrix
+34,natural rock and soil minerals,whole air blown through reactive rock,solid carbonate,bought energy; waste heat or curtailed power,A,not examined,bound $360 (U29),this note,"D on S, A, N or U; see candidates.csv",this matrix
+35,natural rock and soil minerals,volcanic ash or glacial flour on land,dissolved bicarbonate,sunlight and rain; waste stream,A,same as,crushed rock on cropland with free grinding (redteam2/natural),,D,this matrix
+36,natural rock and soil minerals,air chimneys and boreholes in rock heaps,solid carbonate,sunlight and rain,A,same as,"mine tailings, thinner lifts: air is not what limits brucite",,D,this matrix
+37,natural rock and soil minerals,microbes that weather farm soil,dissolved bicarbonate,sunlight and rain,unproven,examined,"expected about 1,030",microbial/fieldcheck,N,this matrix
+38,natural rock and soil minerals,acid used to dissolve silicate,dissolved bicarbonate,waste stream; bought energy,,no net removal,"neutralising acid makes a salt, not alkalinity",,D,this matrix
+39,alkaline solid wastes,waste lime spread thinly,solid carbonate,waste stream,A,examined,"expected 109 humid, 162 dry",expected,N,this matrix
+40,alkaline solid wastes,waste-lime slurry pools,solid carbonate,waste stream,A,examined,"expected 154 humid, 332 dry",expected; pools,N,this matrix
+41,alkaline solid wastes,"idle waste-lime heap, Qingzhen",solid carbonate,waste stream,A,examined,expected 352-707,idle_lime_e20,N,this matrix
+42,alkaline solid wastes,old lime yards tilled,solid carbonate,waste stream,A,examined,expected 331,expected,N,this matrix
+43,alkaline solid wastes,steel slag tilled in place,solid carbonate,waste stream,A,examined,"central 220, best 24",inplace,N,this matrix
+44,alkaline solid wastes,slag on shores and in cooling water,dissolved bicarbonate,waste stream; existing industrial flow,A,examined,central 130 and 168,replication/reconcile_slag,N,this matrix
+45,alkaline solid wastes,"mine tailings tilled, layered or dosed with enzymes",solid carbonate,waste stream,A,examined,"central 350-420, best 33",replication/tailings,N,this matrix
+46,alkaline solid wastes,"oil-shale, lignite and wood ash",solid carbonate,waste stream,A,examined,"central 370-380, best 27-36",replication/ash; redteam2/industrial,N,this matrix
+47,alkaline solid wastes,"red mud farmed, or with gypsum",solid carbonate,waste stream,A,examined,"central 310 and 2,980",redteam2/industrial; redteam2/gypsum,N,this matrix
+48,alkaline solid wastes,crushed concrete held longer,solid carbonate,waste stream; existing industrial flow,A,examined,"central 3,900, best 59",redteam2/industrial,N,this matrix
+49,alkaline solid wastes,red mud iron in airless sea mud,dissolved bicarbonate,waste stream,A,examined,9.7-113 by barge,sweep,N,this matrix
+50,alkaline solid wastes,incinerator bottom ash aged in thinner layers,solid carbonate,waste stream,A,not examined,bound $78 (U19),this note,"D on S, A, N or U; see candidates.csv",this matrix
+51,alkaline solid wastes,"phosphorus, manganese and nickel slags",solid carbonate,waste stream,A,not examined,bound $78 (U20),this note,"D on S, A, N or U; see candidates.csv",this matrix
+52,alkaline solid wastes,spent magnesia furnace brick,solid carbonate,waste stream,A,not examined,bound $120 (U21),this note,"D on S, A, N or U; see candidates.csv",this matrix
+53,alkaline solid wastes,"kiln dust, paper-mill grits, sugar lime, water-softening sludge",solid carbonate,waste stream,A,same as,"small, reused, or already carbonate (redteam2/industrial)",,D,this matrix
+54,alkaline liquid wastes,alkaline waste water no longer dosed with acid,dissolved bicarbonate,waste stream; existing industrial flow,A,examined,"expected about 605 at Rosignano; 56 at a paper works of 300,000 t",consent_e20,N,this matrix
+55,alkaline liquid wastes,slag or lime leachate recirculated,solid carbonate,waste stream,A,examined,expected 280,expected; replication/leachate,N,this matrix
+56,alkaline liquid wastes,"tunnel drains, concrete wash water, spent caustic",dissolved bicarbonate,waste stream; existing industrial flow,A,same as,waste water: flows far below the size needed (alkali_bound),,D,this matrix
+57,alkaline liquid wastes,sewage works alkalinity by denitrification,dissolved bicarbonate,waste stream; existing industrial flow,A,examined,about 320,sweep_e20,N,this matrix
+58,alkaline liquid wastes,ending acid dosing of cooling or desalination water,dissolved bicarbonate,existing industrial flow,,no net removal,avoids a release (sweep_e20),,N,this matrix
+59,alkaline liquid wastes,neutralising acid mine or industrial acid,dissolved bicarbonate,waste stream,,no net removal,avoids a release from water that already holds the bicarbonate,,D,this matrix
+60,sea water and brines,CO2 stripped from desalination intake,CO2 underground (or deep sea),bought energy; existing industrial flow,A,examined,"central 994, best 544",redteam3/engineered,N,this matrix
+61,sea water and brines,"cooling or sinking surface sea water, thicker sea ice",dissolved bicarbonate,bought energy; sunlight and rain,B,not examined,bound $170 (U17),this note,"D on S, A, N or U; see candidates.csv",this matrix
+62,sea water and brines,machine CO2 put in the deep sea,CO2 underground (or deep sea),bought energy; waste heat or curtailed power,B to A,not examined,bound $150 (U18),this note,"D on S, A, N or U; see candidates.csv",this matrix
+63,sea water and brines,flooding desert basins; evaporating sea water,solid carbonate,sunlight and rain,,no net removal,carbonate forms and releases CO2 (hybrids),,N,this matrix
+64,sea water and brines,magnesium or calcium chloride brines,solid carbonate,waste stream; existing industrial flow,,no net removal,balanced by chloride: no alkalinity (hybrids),,N,this matrix
+65,"lakes, springs, groundwater",soda-lake brine to the sea,dissolved bicarbonate,sunlight and rain,A,examined,"central 54, best 30 (Magadi)",evidence/soda_lakes,N,this matrix
+66,"lakes, springs, groundwater",pumped hyperalkaline groundwater,solid carbonate,bought energy; sunlight and rain,A,examined,"120-1,620",hybrids,N,this matrix
+67,"lakes, springs, groundwater",flood recharge into reactive aquifers,dissolved bicarbonate,sunlight and rain,A,examined,"about 1,000",hybrids,N,this matrix
+68,"lakes, springs, groundwater",soda washed from alkali soils,dissolved bicarbonate,sunlight and rain,A,examined,113-555,sweep,N,this matrix
+69,"lakes, springs, groundwater",more flow from hyperalkaline springs,solid carbonate,sunlight and rain,A,examined,about 300,sweep_e20,N,this matrix
+70,"lakes, springs, groundwater","bicarbonate groundwater, oilfield or coal-bed water brought up",dissolved bicarbonate,existing industrial flow,,no net removal,water already holds about one carbon per unit of alkali and loses CO2 in air,,D,this matrix
+71,"lakes, springs, groundwater",terminal lakes refilled; hard springs aerated,solid carbonate,sunlight and rain,,no net removal,carbonate forms and releases CO2,,D,this matrix
+72,trees and wood,forest regrowth,standing biomass and soil,sunlight and rain,C,examined,"expected 58 Acre, best design",standing_e20,N,this matrix
+73,trees and wood,trees on farms and pasture; mangroves; fire-free grassland,standing biomass and soil,sunlight and rain,C,examined,expected 79-147,classc_e20,N,this matrix
+74,trees and wood,wood in buildings,standing biomass and soil,existing industrial flow,C,examined,about 170,coverage,N,this matrix
+75,trees and wood,less logging; other forest management,standing biomass and soil,sunlight and rain,C,examined,mostly avoided loss,coverage,N,this matrix
+76,trees and wood,nitrogen fed to conifer forest,standing biomass and soil,bought energy,C,not examined,bound $47 (U08),this note,"D on S, A, N or U; see candidates.csv",this matrix
+77,trees and wood,"earlier, cooler savanna fires",standing biomass and soil,sunlight and rain,C,not examined,bound $12 (U09),this note,"D on S, A, N or U; see candidates.csv",this matrix
+78,trees and wood,"forest slash buried, not burned",buried or sunk organic matter,waste stream,B,examined,expected 85,expected,N,this matrix
+79,trees and wood,bought or thinned wood buried,buried or sunk organic matter,sunlight and rain,B,examined,expected 157,expected,N,this matrix
+80,trees and wood,storm and city wood in landfills,buried or sunk organic matter,waste stream,B,examined,expected 118,sweep_e20,N,this matrix
+81,trees and wood,wood waste in disused deep mines,buried or sunk organic matter,waste stream,"unproven (registry module asks for 1,000 y)",not examined,bound $18 (U04),this note,"D on S, A, N or U; see candidates.csv",this matrix
+82,trees and wood,boreal logs rafted and sunk in the Arctic Ocean,buried or sunk organic matter,sunlight and rain,unproven,not examined,bound $60 (U05),this note,"D on S, A, N or U; see candidates.csv",this matrix
+83,trees and wood,wood sunk in airless pit lakes,buried or sunk organic matter,waste stream,"B, unproven",not examined,bound $22 (U30),this note,"D on S, A, N or U; see candidates.csv",this matrix
+84,trees and wood,"trees on treated sewage in desert, cut and kept dry",buried or sunk organic matter,waste stream,B; A not shown,not examined,bound $45 (U03),this note,"D on S, A, N or U; see candidates.csv",this matrix
+85,trees and wood,encroaching bush cut and kept dry in desert,buried or sunk organic matter,sunlight and rain,B,not examined,bound $63 (U10),this note,"D on S, A, N or U; see candidates.csv",this matrix
+86,trees and wood,trees that make calcium oxalate,solid carbonate,sunlight and rain,unproven,examined,"19,000 or more",redteam2/natural,N,this matrix
+87,trees and wood,mangrove alkalinity export,dissolved bicarbonate,sunlight and rain,unproven,examined,"central 1,150, best 49",redteam2/natural,N,this matrix
+88,trees and wood,"wood burned for power, CO2 stored",CO2 underground (or deep sea),existing industrial flow,A,examined,capital alone about 124,biogenic; coverage,N,this matrix
+89,"crops, grass and residues","straw in a dry, lined cell",buried or sunk organic matter,waste stream; sunlight and rain,B,examined,central 158,replication/biomass,N,this matrix
+90,"crops, grass and residues",residue sunk in airless sea basins,buried or sunk organic matter,waste stream,unproven,examined,"expected 256 on a class B reading, 344 on class A; floor 34; research permit only",anoxic_e20,N,this matrix
+91,natural rock and soil minerals,heat-activated serpentine left in air,solid carbonate,waste stream; bought energy,A,examined,"expected about 1,650 to 2,030 at Bell Mine, Quebec (judged; anchored by no measurement); floor 96; contract price 492; no published uptake in ordinary air found",serpentine_e20,N,second list
+92,"crops, grass and residues",crop straw kept dry in rainless desert,buried or sunk organic matter,waste stream,B; A not shown,not examined,bound $24 (U01),this note,"D on S, A, N or U; see candidates.csv",this matrix
+93,"crops, grass and residues",crop residue in saturated brine,buried or sunk organic matter,waste stream,unproven,not examined,bound $23 (U02),this note,"D on S, A, N or U; see candidates.csv",this matrix
+94,"crops, grass and residues","salt-tolerant crops on sea water, salted and buried",buried or sunk organic matter,sunlight and rain,B; A not shown,not examined,bound $60 (U11),this note,"D on S, A, N or U; see candidates.csv",this matrix
+95,"crops, grass and residues","floating water plants from rich ponds, buried",buried or sunk organic matter,waste stream,unproven,not examined,bound $65 (U13),this note,"D on S, A, N or U; see candidates.csv",this matrix
+96,"crops, grass and residues","paper and textiles to landfill, not burned",buried or sunk organic matter,waste stream,B,not examined,bound $58 (U31),this note,"D on S, A, N or U; see candidates.csv",this matrix
+97,"crops, grass and residues",plant-based plastic landfilled,buried or sunk organic matter,bought energy,B,not examined,bound $190 (U24),this note,"D on S, A, N or U; see candidates.csv",this matrix
+98,"crops, grass and residues",sugar syrup or plant oil down wells,buried or sunk organic matter,bought energy,unproven,not examined,bound $140 (U25),this note,"D on S, A, N or U; see candidates.csv",this matrix
+99,"crops, grass and residues",field-kiln biochar,buried or sunk organic matter,waste stream,B,examined,expected 150,expected,N,this matrix
+100,"crops, grass and residues",char from sugar-mill bagasse,buried or sunk organic matter,existing industrial flow,B,examined,expected 134,boiler_char_e20,N,this matrix
+101,"crops, grass and residues",bio-oil down wells,buried or sunk organic matter,waste stream,A,examined,"473, a price",bio,N,this matrix
+102,"crops, grass and residues",ethanol-plant CO2 injected (not air capture),CO2 underground (or deep sea),existing industrial flow,A,examined,expected 75 at Decatur,hub_e20,N,this matrix
+103,"crops, grass and residues","deep-rooted crops, plant silica",standing biomass and soil,sunlight and rain,C,examined,tiny per hectare,catalytic; coverage,N,this matrix
+104,"crops, grass and residues","bamboo, energy grass or fast trees planted, cut and buried",buried or sunk organic matter,sunlight and rain,B,same as,bought wood or straw buried: growing cost is the purchase price,,D,this matrix
+105,"crops, grass and residues","shell, coral and other calcifiers grown",solid carbonate,sunlight and rain,,no net removal,making carbonate from bicarbonate releases CO2 (redteam2/natural),,N,this matrix
+106,soils and peat,"soil carbon by cover crops, manure, less tillage",standing biomass and soil,sunlight and rain,C,examined,expected 350,classc_e20,N,this matrix
+107,soils and peat,grazing management,standing biomass and soil,sunlight and rain,C,examined,"expected 54, gain never measured",classc_e20,N,this matrix
+108,soils and peat,one-off full inversion ploughing (30-90 cm),standing biomass and soil,bought energy; sunlight and rain,C,not examined,bound $5.6 (U06),this note,"D on S, A, N or U; see candidates.csv",this matrix
+109,soils and peat,deep soil flipping by excavator (1-3 m),standing biomass and soil,bought energy; sunlight and rain,C,not examined,bound $7.8 (U07),this note,"D on S, A, N or U; see candidates.csv",this matrix
+110,soils and peat,iron or alumina residues that hold soil carbon,standing biomass and soil,waste stream,C,not examined,bound $38 (U32),this note,"D on S, A, N or U; see candidates.csv",this matrix
+111,soils and peat,salt marsh reopened to the tide,dissolved bicarbonate,sunlight and rain,unproven,examined,best 690,redteam2/saltmarsh,N,this matrix
+112,soils and peat,desert soil crusts seeded with microbes,standing biomass and soil,sunlight and rain,C,examined,"screened out: carbon source unproven, no field rate",catalytic,N,this matrix
+113,soils and peat,dryland and pedogenic carbonate,solid carbonate,sunlight and rain,A,examined,"baseline, or releases CO2",hybrids,N,this matrix
+114,soils and peat,"farmed bog moss, buried",buried or sunk organic matter,sunlight and rain,B,not examined,bound $130 (U14),this note,"D on S, A, N or U; see candidates.csv",this matrix
+115,soils and peat,CO2-rich soil gas drawn off and injected,CO2 underground (or deep sea),bought energy,A,not examined,bound $69 (U27),this note,"D on S, A, N or U; see candidates.csv",this matrix
+116,soils and peat,peat rewetted,standing biomass and soil,sunlight and rain,C,examined,screened only: mostly an avoided loss; methane offsets early uptake,coverage,N,this matrix
+117,fresh-water and marine biology,ocean iron,buried or sunk organic matter,sunlight and rain,B-C,examined,expected 140,expected,N,this matrix
+118,fresh-water and marine biology,"ocean phosphate, urea, upwelling",buried or sunk organic matter,sunlight and rain,B-C,examined,"central 107 phosphate, 270 urea",replication/ocean,N,this matrix
+119,fresh-water and marine biology,seaweed grown or caught and sunk,buried or sunk organic matter,sunlight and rain,B,examined,central 210 Sargassum; farmed 480 or more,redteam; bio,N,this matrix
+120,fresh-water and marine biology,microalgae grown and buried,buried or sunk organic matter,sunlight and rain,B,examined,181-661 published,coverage,N,this matrix
+121,fresh-water and marine biology,pit lakes fertilised,buried or sunk organic matter,waste stream,unproven,examined,"about 2,800",sweep_e20,N,this matrix
+122,fresh-water and marine biology,"whales, fish, seagrass, kelp beds",standing biomass and soil,sunlight and rain,C,examined,no removal cost; tiny or unmeasured,catalytic; coverage,N,this matrix
+123,fresh-water and marine biology,carbonate-forming microbes in tailings ponds,solid carbonate,waste stream,A,examined,"about 160, no field gain",sweep_e20,N,this matrix
+124,fresh-water and marine biology,burrowing animals or cable bacteria that raise sea-bed alkalinity,dissolved bicarbonate,sunlight and rain,A,examined,no rate without added rock,catalytic,N,this matrix
+125,fresh-water and marine biology,volcanic ash on the sea bed to bury plankton carbon,buried or sunk organic matter,waste stream,"B to A, unproven",not examined,bound $66 (U15),this note,"D on S, A, N or U; see candidates.csv",this matrix
+126,fresh-water and marine biology,clay on plankton blooms,buried or sunk organic matter,waste stream,"C to B, unproven",not examined,bound $250 (U16),this note,"D on S, A, N or U; see candidates.csv",this matrix
+127,fresh-water and marine biology,"hydrogen-fed bacteria, buried",buried or sunk organic matter,bought energy; waste heat or curtailed power,B,not examined,bound $320 (U12),this note,"D on S, A, N or U; see candidates.csv",this matrix
+128,biogenic gas and organic waste,organic slurry down deep wells,buried or sunk organic matter,waste stream,unproven,examined,"expected 840 and 1,120",slurry_e20,N,this matrix
+129,biogenic gas and organic waste,"stillage, manure, mill effluent down wells",buried or sunk organic matter,waste stream,A or unproven,examined,expected 142 stillage; others above 90,sweep_e20,N,this matrix
+130,biogenic gas and organic waste,biogas and fermentation CO2 dissolved in disposal water,dissolved bicarbonate,existing industrial flow,A,examined,expected 118,sweep_e20,N,this matrix
+131,biogenic gas and organic waste,biogas-plant CO2 injected,CO2 underground (or deep sea),existing industrial flow,A,examined,about 140,sweep_e20,N,this matrix
+132,biogenic gas and organic waste,gypsum and organic waste turned to carbonate by bacteria,solid carbonate,waste stream,A,not examined,bound $110 (U23),this note,"D on S, A, N or U; see candidates.csv",this matrix
+133,biogenic gas and organic waste,"breweries, compost halls, landfill gas",CO2 underground (or deep sea),waste stream; existing industrial flow,A,same as,"biogas CO2, at smaller size",,D,this matrix
+134,bulk air and exotic physics,"tall towers, updraft chimneys, mine shafts, building exhaust",CO2 underground (or deep sea),existing industrial flow; sunlight and rain,A,examined,saves draft only; chimney draft about 120,hybrids; redteam3/engineered,N,this matrix
+135,bulk air and exotic physics,"altitude separation, night-sky cooling",CO2 underground (or deep sea),sunlight and rain,A,examined,"saves at most about 6 a tonne, or cannot run",hybrids,N,this matrix
+136,bulk air and exotic physics,air dissolved in deep water shafts,dissolved bicarbonate,sunlight and rain,A,examined,hundreds,hybrids,N,this matrix
+137,bulk air and exotic physics,alkaline dust spread from aircraft,dissolved bicarbonate,bought energy,A,examined,rock alone above 5; worse than spreading,hybrids,N,this matrix
+138,fresh-water and marine biology,iron-salt aerosol over the ocean,buried or sunk organic matter,bought energy; sunlight and rain,B,not examined,bound $18 (V01),this note,"D on S, A, N or U; see candidates.csv",second list
+139,engineered solid sorbents,sorbent cooled by liquefied-gas import terminals,CO2 underground (or deep sea),existing industrial flow,A,not examined,bound $36 (V02),this note,"D on S, A, N or U; see candidates.csv",second list
+140,"crops, grass and residues","hydrochar or torrefied residue, buried",buried or sunk organic matter,waste stream,B,not examined,bound $23 (V03),this note,"D on S, A, N or U; see candidates.csv",second list
+141,sea water and brines,light-driven CO2 release from sea water,CO2 underground (or deep sea),sunlight and rain,A,not examined,bound $78 (V04),this note,"D on S, A, N or U; see candidates.csv",second list
+142,"electrochemical, membrane, cryogenic","CO2 reduced to oxalate or formate salt, stored",buried or sunk organic matter,bought energy,unproven,not examined,bound $90 (V05),this note,"D on S, A, N or U; see candidates.csv",second list
+143,fresh-water and marine biology,algae engineered to make durable polymer,buried or sunk organic matter,sunlight and rain,B,not examined,bound $200 (V06),this note,"D on S, A, N or U; see candidates.csv",second list
+144,trees and wood,desert forest on desalinated water,standing biomass and soil,bought energy,C,not examined,bound $100 (V07),this note,"D on S, A, N or U; see candidates.csv",second list
+145,"electrochemical, membrane, cryogenic","CO2 caught by oxygen-plant purifiers, stored",CO2 underground (or deep sea),existing industrial flow,A,not examined,bound $91 (V08),this note,"D on S, A, N or U; see candidates.csv",second list
+146,"electrochemical, membrane, cryogenic","synthetic oil from air CO2, stored",buried or sunk organic matter,bought energy,B,not examined,bound $470 (V09),this note,"D on S, A, N or U; see candidates.csv",second list
+147,bulk air and exotic physics,CO2 sent to space,CO2 underground (or deep sea),bought energy,A,not examined,bound $4400 (V10),this note,"D on S, A, N or U; see candidates.csv",second list
+148,soils and peat,large grazing herds restored on cold grassland,standing biomass and soil,sunlight and rain,C,not examined,bound $27 (V11),this note,"D on S, A, N or U; see candidates.csv",second list

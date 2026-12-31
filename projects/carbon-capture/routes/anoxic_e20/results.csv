@@ -1,0 +1,15 @@
+case,class,expected_usd_per_net_t,p10,median,p90,share_no_removal,share_le20,share_le50,share_le100,expected_net_t_per_y
+"expected, class B reading",B,256,no removal,no removal,no removal,0.913,0,0,2.5e-05,7090
+"expected, class A reading",A,344,no removal,no removal,no removal,0.926,0,0,1.5e-05,5260
+"expected, class unproven (heavy weight on failure) reading",unproven (heavy weight on failure),558,no removal,no removal,no removal,0.946,0,0,1e-05,3220
+"class B, all study money spent before any ruling (not optimized)",B,314,no removal,no removal,no removal,0.913,0,0,2.5e-05,7090
+"class A, all study money spent before any ruling (not optimized)",A,422,no removal,no removal,no removal,0.926,0,0,1.5e-05,5260
+"class unproven (heavy weight on failure), all study money spent before any ruling (not optimized)",unproven (heavy weight on failure),687,no removal,no removal,no removal,0.946,0,0,1e-05,3220
+"class B, spread over operating draws only (permit given, plant works, no study money)",B,,136,174,282,,0,0,0.000992,
+"class B, permit already given, study money still paid",B,219,,,,,,,,
+"class B, permit given, no study money",B,205,,,,,,,,
+"class B, permission 50 %, study money up front",B,232,,,,,,,,
+"class B, permission 30 %, study money up front",B,251,,,,,,,,
+"class B, permission 3 %, study money up front",B,663,,,,,,,,
+"class B, 250,000 t design, unit costs and study money unchanged",B,199,no removal,no removal,no removal,0.913,0,0,0.00038,17700
+"class B, 30,000 t design",B,475,no removal,no removal,no removal,0.913,0,0,0,2130

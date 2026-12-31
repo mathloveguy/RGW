@@ -1,6 +1,6 @@
 # Index of notes and full route table
 
-This page lists 101 notes: the 74 behind the [$5 summary](README.md) and twenty-seven [added for the $20 target](#added-for-the-20-expected-cost-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
+This page lists 104 notes: the 74 behind the [$5 summary](README.md) and thirty [added for the $20 target](#added-for-the-20-expected-cost-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
 
 ## Index
 
@@ -94,6 +94,9 @@ Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](targe
 | [consent_e20](consent_e20/README.md) | Would a regulator let Rosignano stop neutralizing? | Unlikely (full 2%, partial 10%, none 88%): about $605 expected (500-1,130) for about 410 t/y | S/O |
 | [machines_e20](machines_e20/README.md) | What is a capture machine expected to cost, failures counted? | First large plant about $920 (750-1,070) for 236,000 t/y; mature paper plant $289; none reaches $20 | S/O |
 | [buydown_e20](buydown_e20/README.md) | Can learning bring a capture machine to $100, or $20? | Not by learning alone: $289 only after some 2,900 large plants and $5.5 trillion spent above $100 a tonne, one draw in four never; floor about $110 on paper ($85-141) | O/S |
+| [coverage_e20](coverage_e20/README.md) ([blind list](coverage_e20/second/README.md)) | Is any way of removing CO2 still missing? | Completeness not claimed; none shown to reach $20 at a documented site; five unexamined cells priced at $82-331 (class C, B or unproven); lowest class A or B bound, iron-salt aerosol $17.5, no site | O/S |
+| [serpentine_e20](serpentine_e20/README.md) | Heat-activated serpentine left in air? | Class A, Bell Mine: expected $1,650-2,030 (judged), floor $96, contract price $492; fails $20; dearest of the three durable-from-air cases with a site or modeled plant, order not firm | O/S |
+| [anoxic_e20](anoxic_e20/README.md) | Bagasse sunk in an oxygen-free sea basin? | Storage unproven: $256 expected on a 100-year reading ($344 on 1,000), $219 with a permit, floor $34; research permit only | S/O |
 | [agenda_e20](agenda_e20/README.md) | Where can cost still be taken out? | No best design reaches $20; top five are not durable air; for that a microbe trial and a register search lead, both long shots | O/S |
 | [alkali_bound](alkali_bound/README.md) | Could any one works destroy enough alkali for $20? | It needs about 1.06 million t CO2-eq a year ([settled consent odds](consent_e20/README.md); 905,000 at earlier ones); the largest documented is 48,400; no single works in any sector examined reaches it at central costs, even on its chemical ceiling | S/O |
 | [microbial/fieldcheck](microbial/fieldcheck/README.md) | Do the seller's field data show a microbe gain? | They do not decide: 1.5 t CO2/ha/y, 95% interval -12.4 to 15.3; about $1,000 expected | O/S |
@@ -124,6 +127,7 @@ Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](targe
 | Family | Documented-worst | Central | Best on paper | Possible scale, Mt/y | Class | Line that sets the cost | Note |
 |---|---:|---:|---:|---|---|---|---|
 | Machine: first large hydroxide plant today, failures counted (expected; mature paper plant 289) | 3,060 | 753; expected 916 (750-1,070) | 259 | 236,000 t/y per plant, modeled; none has stored | A | capital, share of nameplate captured | [checked](machines_e20/README.md) |
+| Heated serpentine left in air, Bell Mine, spread and turned (announced project) | not given | 1,480 (inputs at mode, plant works); expected 1,650-2,030, judged (1,540-2,270) | 96 | 24,000 t/y announced; 0.005-0.006 expected | A | uptake per tonne and area in ordinary air, never published | [checked](serpentine_e20/README.md) |
 | Machine: hydroxide, kiln, geologic storage | 390 | 249 | 184; 202 with fans | 1,000 modeled, not shown buildable | A | kiln and contactor | [reconciled](replication/reconcile_machine/README.md) |
 | Machine: solid amine, geologic storage | 1,020 | 371 | 165; 213 with gas heat | same | A | sorbent | [reconciled](replication/reconcile_amine/README.md) |
 | Machine: retired cooling tower as contactor for hydroxide and kiln | 471 | 288 | 220 | 0.115 central, 0.33 best per site | A | kiln, energy; the tower saves 9-12% | [checked](redteam3/engineered/README.md) |
@@ -177,6 +181,12 @@ Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](targe
 | Not air capture: distillery waste injected, Jalisco | 504 | 105; **expected 142** | 25.5 | 0.009 expected, no such project | A | dilute waste, suitable rock, consent | [checked](sweep_e20/README.md) |
 | Organic waste slurry injected, Kansas and Los Angeles | 1,980; 2,280 | 291; 664; **expected 840 and 1,120** (699 at a size never reached) | 97; 306 | 0 counted; storage unproven | unproven | storage proof, solids handling | [slurry](slurry_e20/README.md) |
 | Storm wood in existing landfills | no removal | 68; **expected 118** | 15 | 0.088 expected, no documented landfill | B | landfill cost, wood otherwise burned | [checked](sweep_e20/README.md) |
+| Bagasse sunk in an oxygen-free, salty Gulf basin | not given | 115; expected 256 (344 read as 1,000 years) | 34 | 0.007 expected; research permit for 20 t only | unproven | lasting permit; storage not shown | [checked](anoxic_e20/README.md) |
+| Rice straw kept dry in desert cells, Nile Delta | 615 | 78; expected 126 | 28 | 0.27 expected; no burial cell exists | B; A not shown | no cell or consent | [checked](coverage_e20/README.md) |
+| Sawmill waste in a disused deep mine, Tkibuli | 1,590 | 103; expected 160 | 26 | 0.019 expected | unproven | costs and gas losses unpublished | [checked](coverage_e20/README.md) |
+| Full inversion ploughing of old pasture (paper case) | 1,340 | 32; expected 82 | 5.6 | 0.062 expected; trials only | C, does not count | whether carbon is gained | [checked](coverage_e20/README.md) |
+| Deep soil flipping, West Coast, New Zealand | no net removal | 84; expected 122 | 8.4 | 0.022 expected | C, does not count | size of the gain; extra cattle | [checked](coverage_e20/README.md) |
+| Nitrogen fed to conifer forest, Norway | no net removal | 309; expected 331 | 51 | 0.012 expected | C, does not count | trees felled about ten years later | [checked](coverage_e20/README.md) |
 | Forest slash piles buried, not burned | 375 | 77; **expected 85** | 11; 25-32 rebuilt | 0.53 modeled, no burial site | B | would the pile have burned | [red team](redteam/README.md), [expected](expected/README.md) |
 | Char from a pyrolyser added at a sugar mill burning surplus bagasse (retuned boiler: no net removal) | not given | 78; expected 134 | 19.9 | no mill with measured surplus | B | surplus fuel, carbon kept | [checked](boiler_char_e20/README.md) |
 

@@ -1,0 +1,66 @@
+case,input,low,mode,high,favorable_end,tag_and_reason
+straw,bale,15.5,22,40,low,"S range, Philippines and Vietnam; Egypt not found"
+straw,buy,1,3,10,low,S low end (EGP 50-100); rise with demand A
+straw,store,2,5,10,low,A
+straw,km,60,100,160,low,"A, delta to desert"
+straw,tkm,0.05,0.08,0.14,low,A
+straw,pit,5,6,8,low,"A, m3 per t of bales"
+straw,dig,1,2,4,low,A
+straw,cell,1,4,10,low,"A, cap, salt, drainage"
+straw,oh,1.08,1.12,1.2,low,A
+straw,mrv,6,11,22,low,"N, expected in-place cost at 0.1-1 Mt"
+straw,carbon,0.36,0.39,0.41,high,S mode
+straw,lost,0.02,0.05,0.12,low,"A, before burial"
+straw,displaced,0.05,0.2,0.5,low,"A, feed, compost and board that must be replaced"
+straw,decay,0,0.05,0.35,low,"A, 100 years, methane counted"
+straw,own,0.03,0.05,0.08,low,A
+mine,wet,8000.0,30000.0,65000.0,high,A below the plan
+mine,buy,0,5,20,low,A
+mine,haul,4,8,16,low,A
+mine,place,5,10,25,low,A
+mine,fixed,400000.0,800000.0,2000000.0,low,"A, staff, ventilation, gas watch, rehabilitation capital at 7.5%"
+mine,oh,1.08,1.12,1.2,low,A
+mine,mrv,12,20,40,low,"N, expected in-place cost at 0.1 Mt and below"
+mine,water,0.3,0.45,0.55,low,A
+mine,fuel,0,0.15,0.4,low,"A, heat that must be replaced"
+mine,decay,0,0.08,0.35,low,"A, methane counted"
+mine,own,0.03,0.05,0.08,low,A
+fit,plough,60,130,400,low,A around S: deep ploughing GBP 96.57/ha in all
+fit,fert,0,80,250,low,"A, lime and nutrients for poorer topsoil"
+fit,prog,20,50,120,low,A
+fit,mrv,40,80,200,low,"A, soil cores to 1 m, three rounds, present value"
+fit,oh,1.08,1.12,1.2,low,A
+fit,gain,2,10,16,high,13 in Germany after 36-48 y S; about 14 in one trial after 4 y U
+fit,n2o,0,0.08,0.3,low,A
+fit,base,0,0.05,0.2,low,A
+fit,loss,0.002,0.01,0.03,low,"A, yearly, re-ploughing and decay"
+flip,flip,1900,3500,7800,low,"D on S and U: NZ$2,500 quoted 2016, NZ$10,000 with fences and grass"
+flip,prog,20,50,120,low,A
+flip,mrv,60,120,250,low,A
+flip,oh,1.08,1.12,1.2,low,A
+flip,gain,40,80,179,high,"S: 72 new topsoil carbon, 179 total difference; low end A"
+flip,stock,5,25,60,low,"A on S, t C-eq/ha from more cattle; 78.5 in all"
+flip,base,0.05,0.3,0.7,low,"A, farmers flip unaided"
+flip,loss,0.002,0.008,0.02,low,A
+fert,cost,440,550,680,low,"D on S: NOK 4,160/ha in 2020; exchange 9.4 and inflation 1.24 A"
+fert,prog,15,30,80,low,A
+fert,oh,1.05,1.1,1.15,low,A
+fert,grow,14,28,34,high,"S mode, t CO2/ha over 10 y"
+fert,emit,1.1,1.25,2.5,low,S mode
+fert,stand,0.05,0.2,0.5,high,"A, share still held at year 30 after felling at about year 10"
+fert,extra,0.6,0.8,0.9,high,"D on S: 7,000-10,000 decare before the subsidy, 62,000 after"
+straw,fail,,0.1,,low,A
+straw,refuse,,0.25,,low,A
+straw,study,,500000.0,,low,A
+mine,fail,,0.1,,low,A
+mine,refuse,,0.1,,low,A
+mine,study,,500000.0,,low,A
+fit,fail,,0.3,,low,A
+fit,refuse,,0.05,,low,A
+fit,study,,200000.0,,low,A
+flip,fail,,0.1,,low,A
+flip,refuse,,0.5,,low,A
+flip,study,,200000.0,,low,A
+fert,fail,,0.03,,low,A
+fert,refuse,,0,,low,A
+fert,study,,0,,low,A

@@ -1,0 +1,40 @@
+key,url,what_was_read,date_opened,status
+frontier_arca,https://frontierclimate.com/portfolio/arca,"heating step, spread and churned, fibre tests, 170,771 t, $84M, 2031-39",2027-01-01,opened
+frontier_hub,https://frontierclimate.com/writing/surficial-mineralization,"25 % of rock reacts (planning), 4 t rock per t CO2, under $80 hoped for, 10,000 t tailings for pilots, permits said to be in place at the hub",2027-01-01,opened
+gnw,https://www.financialcontent.com/article/gnwcq-2026-12-17-arca-announces-landmark-carbon-removal-project-to-build-canadas-next-clean-technology-industry,"company announcement: 24,000 t/y design, 5 Mt rights, C$2M pilot, $80-120 estimate",2027-01-01,opened
+miningau,https://mining.com.au/google-backs-arca-as-anthropic-joins-130-million-carbon-deal/,"fine grinding, electric kiln and microwave reactor, thin layers; press",2027-01-01,opened
+carboncredits,https://carboncredits.com/frontier-signs-84m-carbon-removal-deal-with-canadian-climate-tech-company-arca/,"same process, periodic turning, new layers over old; press",2027-01-01,opened
+betakit,https://betakit.com/arca-secures-84-million-usd-carbon-removal-deal-for-its-first-quebec-project/,US$84M = C$121M; microwave and thermal heating; no start date,2027-01-01,opened
+e360,https://e360.yale.edu/features/asbestos-mine-tailings-carbon-removal-baie-verte,"over 1,000 F by microwave; dust objections",2027-01-01,opened
+patent,https://ipiq.io/patents/6819397,"US 2025/0214061: 100-448 kWh/t applied, 54-109 absorbed; 2-20 kg CO2/m2/y claimed; tested in ambient air, results only in a figure not shown",2027-01-01,opened
+patent_ep,https://data.epo.org/publication-server/rest/v1.2/patents/EP4526030NWA1/document.html,first page only,2027-01-01,opened
+trent_mgo,https://goldschmidtabstracts.info/2022/11408.pdf,"MgO powder, 10 cm, 76 kg/m2, tilled daily, 5 months: 3.9 / 12.5 / 2.2 kg CO2/m2/y; 3-18 % a year; supply-limited",2027-01-01,opened
+ornl_mgo,https://www.osti.gov/pages/servlets/purl/2281110,surface layers slow MgO uptake in air; quotes 5-27 years for 90 %,2027-01-01,opened
+stanford,https://www.eurekalert.org/news-releases/1073822,calcium-exchanged silicate (not plain heating) carbonates in air in weeks to months; press release,2027-01-01,opened
+inrs,https://espace.inrs.ca/id/eprint/10344/,abstract: 32 % of Mg leached from heated serpentine under 18.2 % CO2 (not air),2027-01-01,opened
+alberta,https://goldschmidtabstracts.info/2025/27692.pdf,unheated tailings in humid laboratory air; no figures given,2027-01-01,opened
+arca_gsa,https://gsa.confex.com/gsa/2025CD/webprogram/Paper410154.html,"Mount Keith churning, unheated; no rates given",2027-01-01,opened
+balucan,https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/Energy-cost-of-heat-activating-serpentinites/991005542537307891,"abstract: at least 574 MJ/t with 80 % heat recovery, gas",2027-01-01,opened
+blais,"https://katalog.lib.cas.cz/KNAV/EdsRecord/edsair,edsair.doi...........4642fd0dce8898a8f2b26ac0ec141c7d",0.86 GJ/t read in a search summary only; page loaded without usable text [U],2027-01-01,could_not_open
+lc3,https://ebe.uct.ac.za/media/169457,"clay calciner deck, Nov 2019: $10.3M flash, $6.6M rotary at 300,000 t/y; $27M / $26M with grinding at about 125,000 t/y; 2.0-2.8 MJ/kg",2027-01-01,opened
+zkg,https://zkg.de/en/pdf/4719,"clay kilns: 2.0 against 2.8 MJ/kg, rotary 35-40 % cheaper",2027-01-01,opened
+hq_rate,https://www.regie-energie.qc.ca/fr/participants/dossiers/R-4307-2025/doc/R-4307-2025-B-0225-Dem-Piece-2026_04_07.pdf,"Rate L from 1 April 2026: C$15.027/kW, 3.821 cents/kWh; 5.446 cents at 120 kV and full load",2027-01-01,opened
+hq_web,https://hydroquebec.com/business/customer-space/rates/rate-l-industrial-rate-large-power-customers-billing.html,redirected to a restricted-access page; not followed,2027-01-01,could_not_open
+bape351,https://consultation.quebec.ca/rails/active_storage/blobs/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBVUT09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--f297bf6cab84a6a110f5b85f36aebc9c6c9a4392/Rapport_351_-_Enqu%C3%AAte_et_audience_publique.pdf,"inquiry report 351: fibre destruction (9.2.4), strict conditions (9.2.9), heaps 2,308 ha, Olimag kiln since 1986; searched, not read whole",2027-01-01,opened
+qc2026,https://www.quebec.ca/nouvelles/actualites/details/gestion-des-sols-et-autres-materiaux-granulaires-amiantes-un-encadrement-plus-flexible-pour-une-valorisation-durable-et-securitaire-72022,"17 July 2026: 0.1 % asbestos threshold, one-metre cover, ministerial authorization",2027-01-01,opened
+qc_bilan,https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/environnement/publications-adm/plans-action/amiante/amiante-plan-action-2022-2025-bilan-2024-2025.pdf,"15 promoters helped 2022-25, 10 authorized, the rest pending; often over a year",2027-01-01,opened
+isometric,https://registry.isometric.com/protocol/open-system-ex-situ-mineralization/1.1,"protocol lists thermal activation, notably of serpentine, as a pretreatment",2027-01-01,opened
+rmi,https://rmi.org/app/uploads/dlm_uploads/2026/08/rmi-august-2026-mining-and-carbon-dioxide-removal-3.pdf,"thermal activation 'cost intensive', low readiness; surface mineralization price about $330 now, about $100 next; survey-based",2027-01-01,opened
+frontier_github,https://github.com/frontierclimate/carbon-removal-source-materials,folder list only; 2022 application not located,2027-01-01,opened
+qc_impact,https://www.environnement.gouv.qc.ca/air/amiante/analyse-impact-reglementaire-plan-amiante-residus.pdf,no connection,2027-01-01,could_not_open
+legisquebec,"https://www.legisquebec.gouv.qc.ca/fr/document/rc/Q-2,%20r.%2023.1",403; impact-assessment thresholds not read,2027-01-01,could_not_open
+arca_site,https://arcaclimate.com/,403,2027-01-01,could_not_open
+axios,https://www.axios.com/2026/12/17/frontier-carbon-removal-deal-arca,403,2027-01-01,could_not_open
+esgtoday,https://www.esgtoday.com/google-anthropic-join-84-million-deal-to-remove-and-store-carbon-using-mining-waste/,403,2027-01-01,could_not_open
+chemrxiv,https://chemrxiv.org/engage/chemrxiv/article-details/65f21ef566c1381729f051a6,403,2027-01-01,could_not_open
+milano,https://boa.unimib.it/retrieve/2d0443a5-96bd-40d0-a728-b86f2bed3895/Corti%20et%20al-2026-Applied%20Geochemistry-VoR.pdf,403; so was a second paper there (Campione 2024),2027-01-01,could_not_open
+agu_mgo,https://ui.adsabs.harvard.edu/abs/2022AGUFM.B25F1622R,page needs scripts; no text,2027-01-01,could_not_open
+pubmed_mgo,https://pubmed.ncbi.nlm.nih.gov/37737106/,script check; no text,2027-01-01,could_not_open
+nrcan,https://natural-resources.canada.ca/maps-tools-publications/publications/mineralogical-characterization-near-surface-tailings-materials-produced-chrysotile-mining-thetford-mines-area-quebec,page came back blank,2027-01-01,could_not_open
+second_session,"frontier_arca, gnw, betakit, frontier_hub, trent_mgo, qc2026 re-opened; patent, bape351, qc_bilan, lc3 re-read from the first session's copies; two web searches found no published ordinary-air uptake for heated serpentine, no plant cost, build date or permit",independent check,2027-01-01,opened
+study_notes,"projects/carbon-capture/routes/: replication/tailings, minerals/deposition, evidence/tailings, replication/ancillary, coverage_e20/second, consent_e20, target20","rates, costs per move and per pass, monitoring, comparison figures [N]",2027-01-01,opened

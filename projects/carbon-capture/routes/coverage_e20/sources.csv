@@ -1,0 +1,44 @@
+key,url,what_was_read,date_opened,status
+alcantara2017,https://pmc.ncbi.nlm.nih.gov/articles/PMC5511150/,Deep-ploughed cropland 105 against 92 t C/ha to 1 m after 36-48 years; forest sites no significant gain; buried carbon 32% more stable,2027-01-01,opened
+schiedung2019,https://pmc.ncbi.nlm.nih.gov/articles/PMC6850463/,"Flipped West Coast soils: 179 +/- 40 t C/ha more after 20 years; 3.6 t C/ha/y in new topsoil; about 2,000 ha; diesel 900 L/ha; dairy emissions 78.5 t C-eq/ha. End of page and the 2021 correction not read",2027-01-01,opened
+nzffa2016,https://c.pool.nzffa.org.nz/farm-forestry-model/tree-grower-articles/august-2016/arahura-valley---where-the-soil-may-bring-you-to-tears/,"A farmer's recollection: flipping around NZ$2,500 a hectare, with some superphosphate",2027-01-01,opened
+countrywide,https://country-wide.co.nz/flipping-may-reduce-co2-emissions/,"About 2,000 ha flipped in three decades",2027-01-01,opened
+farmersweekly,https://www.farmersweekly.co.nz/?p=16881,"NZ$10,000 a hectare for flipped, fenced, grassed land seen in search summary only",2027-01-01,could_not_open
+fwi2025,https://www.fwi.co.uk/machinery/naac-contractor-price-guide-2025-26,UK contractor prices 2025: deep ploughing over 30 cm GBP 96.57/ha; lime spreading GBP 9.53/t,2027-01-01,opened
+nzagrc,https://www.ag-emissions.nz/publications/full-inversion-tillage-during-pasture-renewal-to-increase-soil-carbon-storage,"Citation only, no numbers; 20-36 Mt C on 2.0-2.6 Mha and +14 t C/ha after 4 years come from search summaries",2027-01-01,opened
+hedley2020,https://flrc.massey.ac.nz/workshops/20/Manuscripts/Paper_Hedley_2020.pdf,Inversion tillage economics; timed out,2027-01-01,could_not_open
+don2020,https://massey.ac.nz/%7Eflrc/workshops/20/Manuscripts/Paper_Don_2020.pdf,Timed out,2027-01-01,could_not_open
+massey_deep,https://mro.massey.ac.nz/items/9c2967f6-881f-4354-bd20-b9a1e6b615cc,Timed out,2027-01-01,could_not_open
+landbruksdir2021,https://www.landbruksdirektoratet.no/nb/filarkiv/rapporter/Vurdering%20av%20tilskuddsordning%20for%20gj%C3%B8dsling%20av%20skog%20Rapport%2036_2021.pdf,"Norway's forest fertilisation subsidy: 310,000 decare 2016-2020; NOK 416 per decare in 2020; 2.8 t CO2 taken up and 2.6 net per decare over ten years; felling about ten years after; 7,000-10,000 decare a year before the subsidy",2027-01-01,opened
+skogforsk1022,https://www.skogforsk.se/contentassets/59700fdedb8c4d6694726faec7c46f70/arbetsrapport-1022-2019.pdf,Sweden: 11-14 m3/ha extra from 150 kg N; no significant effect in a young stand; effect ends after seven years,2027-01-01,opened
+skogsstyrelsen2025,https://skogsstyrelsen.se/globalassets/om-oss/rapporter/rapporter-2025/rapport-2025-07-atgarder-for-okad-skogsgodsling---system-arealer-styrmedel-och-konsekvenser.pdf,Timed out,2027-01-01,could_not_open
+slu_n2o,https://pub.epsilon.slu.se/id/document/20422745,Redirected to a home page; N2O after feeding not read,2027-01-01,could_not_open
+said2020,https://bioresources.cnr.ncsu.edu/wp-content/uploads/2020/01/BioRes_15_1_1510_Said_AHA_Anal_Energy_GHG_Emission_Rice_Straw_Energy_Chain_16742.pdf,"Egypt: 3.61 Mt rice straw in 2015, Dakahlia 35%; carbon 39.01%, moisture 7.18%; no costs",2027-01-01,opened
+enterprise2026,https://enterpriseam.com/egypt/goinggreens/what-would-it-take-to-get-black-cloud-fires-to-zero/,"2.6 Mt collected in 2025; industry takes at most 300,000-350,000 t; farmers get EGP 50-100 a ton; rest is feed, bedding, compost, fuel",2027-01-01,opened
+dne2025,https://www.dailynewsegypt.com/2025/12/10/egypt-reports-sharp-drop-in-waste-burning-incidents-during-autumn-2025/,2.7 Mt straw collected in 2025 against 2.1 Mt; 655 sites,2027-01-01,opened
+mdpi2020,https://www.mdpi.com/2071-1050/12/17/7150,"Baling rice straw: $15.51-26.10 a ton with better square balers, up to 133; Vietnam 19.0",2027-01-01,opened
+amarna,https://www.amarnaproject.com/our-work/biological-remains/archaeobotany/,Dried plant remains of about 1350 BC survive at Amarna; some decayed after excavation,2027-01-01,opened
+eurekalert_yab,https://www.eurekalert.org/news-releases/985753,Dry salted burial claimed at $60 a tonne; no decay below 60% water activity; no field data,2027-01-01,opened
+ceew_a,https://www.ceew.in/publications/ex-situ-crop-residue-management-scalable-solution-for-paddy-stubble-burning,Refused (403); Punjab straw cost seen in search summary only,2027-01-01,could_not_open
+ceew_b,https://www.ceew.in/publications/how-can-india-make-biomass-collection-storage-and-supply-chain-effective-with-paddy-straw-storage-solutions,Refused (403),2027-01-01,could_not_open
+unhabitat_eg,https://unhabitat.org/sites/default/files/2022/07/egypt_en_country.pdf,"Egypt waste: collection and transport EGP 100-150, disposal 250-350 a ton (2019 exchange 17.27); not used in the model",2027-01-01,opened
+rural21,https://www.rural21.com/english/a-closer-look-at/detail/article/greening-the-desert.html,"Sewage-watered forest at Serapium, 200 ha, 2,000 m3 of water a day; fast species average 350 m3/ha in 11-15 years; no costs",2027-01-01,opened
+fao_serapium,http://www.fao.org/4/i2890e/i2890e10.pdf,Serapium project described; no yields or costs,2027-01-01,opened
+fao_tww,http://www.fao.org/forestry-fao/25855-03bca96ccfcb346490a604faddedafe64.pdf,"Paragraphs 1-9 read: Egypt waste water 4,930 million m3 a year; Jordan eucalyptus 15-25 m3/ha/y",2027-01-01,opened
+elkateb,https://mediatum.ub.tum.de/doc/1279528/document.pdf,Bot check; not retried,2027-01-01,could_not_open
+elkateb_ema,https://www.ema-germany.org/media/DE/foren/WaFo/2012/MGB/praes/El_Kateb_EMA_Wasserforum_2012.pdf,Connection failed,2027-01-01,could_not_open
+ekb_serapium,https://journals.ekb.eg/article_3472_a0715e347a06a4a1aed5c306340c8026.pdf,Timed out,2027-01-01,could_not_open
+usfs38824,https://research.fs.usda.gov/treesearch/38824,Refused (403),2027-01-01,could_not_open
+carbonherald2025,https://carbonherald.com/rewind-launches-worlds-first-deep-mine-carbon-storage-project-in-georgia/,"Company claims: 400 t stored, 50,000 t a year by 2027, 1.3 km deep; no cost",2027-01-01,opened
+impactful,https://impactful.ninja/worlds-first-deep-mine-carbon-storage-project-locks-away-co2-for-millennia/,Same company claims; no cost,2027-01-01,opened
+isometric_mines,https://registry.isometric.com/module/biomass-storage-subsurface-mines/1.0,"Rules for mines: at least 150 m deep, seals for 1,000 years, gas monitoring, 20 years of watch after closure; status not shown",2027-01-01,opened
+iea_georgia,https://www.iea.org/reports/sustainable-bioenergy-for-georgia-a-roadmap/context-for-bioenergy-in-georgia,Refused (403),2027-01-01,could_not_open
+acg_lee,https://papers.acg.uwa.edu.au/d/1404_17_Lee/17_Lee.pdf,Timed out; mine backfill cost,2027-01-01,could_not_open
+buntgen2026,https://www.climatology.uni-mainz.de/files/2026/01/Buentgen_2026_npj.pdf,"Arctic driftwood comment: 180,000 km2 logged and rafted a year for up to 1 Gt; called a thought experiment; no cost",2027-01-01,opened
+longman2020,https://eprints.soton.ac.uk/444404/1/Ctephra_Anthropocene_Viewpoint_Revised2.pdf,"Refused (403); 2,750 t CO2 per 50,000 t ash and about 55 a tonne from search summary",2027-01-01,could_not_open
+hob2026,https://www.mdpi.com/2076-2607/14/2/346,Hydrogen-fed bacterium: 3.01 g cells per g hydrogen; cell formula,2027-01-01,opened
+zhou2005,https://link.springer.com/article/10.1007/s10584-005-5933-0,Sign-in redirect; conclusion from search summary,2027-01-01,could_not_open
+ipcc_ar4,https://archive.ipcc.ch/publications_and_data/ar4/wg3/en/ch4s4-3-6-1.html,Refused (403); ocean disposal 5-30 a tonne from search summary,2027-01-01,could_not_open
+statsforvalteren,https://www.statsforvalteren.no/innlandet/landbruk-og-mat/skogbruk/skogkultur1/gjodsling/,Not found (404),2027-01-01,could_not_open
+clay,https://www.eurekalert.org/news-releases/1067152,"Clay on blooms, laboratory: search summary only",2027-01-01,search_only
+namibia,https://www.n-big.org/wp-content/uploads/2024/12/GIZ-A4-20MW-Biomass-Power-Plant-Brief-print.pdf,Bush chips N$450-750 a ton at plant gate: search summary only,2027-01-01,search_only

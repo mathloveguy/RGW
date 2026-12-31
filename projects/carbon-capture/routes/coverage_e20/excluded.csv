@@ -1,0 +1,51 @@
+family,dimension,value_without_a_row,reason
+engineered solid sorbents,sink,dissolved bicarbonate,a sorbent releases gas; bicarbonate needs added alkali (other families)
+engineered solid sorbents,sink,buried or sunk organic matter,makes no organic matter
+engineered solid sorbents,sink,standing biomass and soil,makes no organic matter
+engineered liquid solvents,sink,dissolved bicarbonate,spent alkali sent to the sea is bought base: see looping family
+engineered liquid solvents,sink,buried or sunk organic matter,makes no organic matter
+engineered liquid solvents,sink,standing biomass and soil,makes no organic matter
+engineered liquid solvents,input,sunlight and rain,free energy: hardware sets the cost (cycle)
+manufactured alkaline solids and looping,sink,buried or sunk organic matter,makes no organic matter
+manufactured alkaline solids and looping,sink,standing biomass and soil,makes no organic matter
+manufactured alkaline solids and looping,input,waste stream,a waste base is the solid-waste family
+"electrochemical, membrane, cryogenic",sink,standing biomass and soil,makes no living matter
+"electrochemical, membrane, cryogenic",input,waste stream,no waste stream supplies the voltage
+natural rock and soil minerals,sink,CO2 underground (or deep sea),rock binds CO2; it does not deliver gas
+natural rock and soil minerals,sink,buried or sunk organic matter,makes no organic matter
+natural rock and soil minerals,sink,standing biomass and soil,side effect on crops only; soil family
+alkaline solid wastes,sink,CO2 underground (or deep sea),re-firing a waste is the looping family
+alkaline solid wastes,sink,buried or sunk organic matter,makes no organic matter
+alkaline solid wastes,sink,standing biomass and soil,soil family (iron and alumina residues)
+alkaline solid wastes,input,bought energy,energy is a small line (moving solids)
+alkaline solid wastes,input,waste heat or curtailed power,heat does not limit ambient carbonation
+alkaline solid wastes,input,sunlight and rain,already uses rain and wind in every row
+alkaline liquid wastes,sink,CO2 underground (or deep sea),alkali binds CO2; releasing it needs acid
+alkaline liquid wastes,sink,buried or sunk organic matter,see algae and biogenic families
+alkaline liquid wastes,sink,standing biomass and soil,see sewage-watered trees
+alkaline liquid wastes,input,bought energy,energy is a small line
+alkaline liquid wastes,input,waste heat or curtailed power,heat does not limit uptake
+alkaline liquid wastes,input,sunlight and rain,mixing by wind and waves is already free
+sea water and brines,sink,buried or sunk organic matter,see algae family
+sea water and brines,sink,standing biomass and soil,see algae and trees (mangroves)
+"lakes, springs, groundwater",sink,CO2 underground (or deep sea),holds too little gas; stripping is the sea-water case at smaller size
+"lakes, springs, groundwater",sink,buried or sunk organic matter,see algae family
+"lakes, springs, groundwater",sink,standing biomass and soil,see algae family
+"lakes, springs, groundwater",input,waste heat or curtailed power,pumping power is a small line against wells and pipes
+"lakes, springs, groundwater",input,waste stream,alkaline waste water has its own family
+trees and wood,input,waste heat or curtailed power,growth is not limited by heat supply at field scale
+"crops, grass and residues",sink,dissolved bicarbonate,weathering by roots and microbes is in the rock family
+"crops, grass and residues",input,waste heat or curtailed power,greenhouse heat does not pay for bulk carbon
+soils and peat,input,waste heat or curtailed power,heating soil releases carbon
+soils and peat,input,existing industrial flow,no industrial flow moves farm soil
+fresh-water and marine biology,sink,CO2 underground (or deep sea),digested or burned algae is the biogenic family
+fresh-water and marine biology,input,existing industrial flow,piggyback nutrients are the waste-stream rows
+biogenic gas and organic waste,sink,standing biomass and soil,spread on land: soil family (manure)
+biogenic gas and organic waste,input,bought energy,"handling, not energy, sets the cost"
+biogenic gas and organic waste,input,waste heat or curtailed power,"handling, not energy, sets the cost"
+biogenic gas and organic waste,input,sunlight and rain,"sunlight entered upstream, in the crop"
+bulk air and exotic physics,sink,solid carbonate,a sink is still needed: rock and waste families
+bulk air and exotic physics,sink,buried or sunk organic matter,makes no organic matter
+bulk air and exotic physics,sink,standing biomass and soil,makes no living matter
+bulk air and exotic physics,input,waste heat or curtailed power,waste-heat draft is the retired-tower and chimney row
+bulk air and exotic physics,input,waste stream,no waste stream moves bulk air

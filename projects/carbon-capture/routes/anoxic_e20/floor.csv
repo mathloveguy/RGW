@@ -1,0 +1,37 @@
+case,line,usd_per_net_t,tag,note
+blind list (as published),loading,8.22,N,coverage_e20/second L08
+blind list (as published),barge_200km,5.48,N,coverage_e20/second L08
+blind list (as published),sinking,2.05,N,coverage_e20/second L08
+blind list (as published),checking,3.1,N,coverage_e20/second L08
+blind list (as published),TOTAL USD per net t,18.9,N,net t CO2 per dry t 1.46
+"floor: briquettes, every input favorable",residue,0,"D on N,A",
+"floor: briquettes, every input favorable",truck,4.97,"D on N,A",
+"floor: briquettes, every input favorable",drying_briquetting_om,7.46,"D on N,A",
+"floor: briquettes, every input favorable",barge,4.66,"D on N,A",
+"floor: briquettes, every input favorable",ballast,0,"D on N,A",
+"floor: briquettes, every input favorable",bags_placing,1.86,"D on N,A",
+"floor: briquettes, every input favorable",plant_capital,6.63,"D on N,A",
+"floor: briquettes, every input favorable",monitoring,4.42,"D on N,A",
+"floor: briquettes, every input favorable",overhead,3.0,"D on N,A",
+"floor: briquettes, every input favorable",registry,1.0,"D on N,A",
+"floor: briquettes, every input favorable",TOTAL USD per net t,34.0,"D on N,A",net t CO2 per dry t 1.61
+"central: modal inputs, operating, permit given",residue,5.56,"D on N,A",
+"central: modal inputs, operating, permit given",truck,11.1,"D on N,A",
+"central: modal inputs, operating, permit given",drying_briquetting_om,15.3,"D on N,A",
+"central: modal inputs, operating, permit given",barge,21.0,"D on N,A",
+"central: modal inputs, operating, permit given",ballast,2.08,"D on N,A",
+"central: modal inputs, operating, permit given",bags_placing,5.56,"D on N,A",
+"central: modal inputs, operating, permit given",plant_capital,14.8,"D on N,A",
+"central: modal inputs, operating, permit given",monitoring,19.8,"D on N,A",
+"central: modal inputs, operating, permit given",overhead,17.1,"D on N,A",
+"central: modal inputs, operating, permit given",registry,3.0,"D on N,A",
+"central: modal inputs, operating, permit given",TOTAL USD per net t,115,"D on N,A",net t CO2 per dry t 1.44
+"paper floor: wet bales, no drying (untested design)",residue,0,"D on N,A",
+"paper floor: wet bales, no drying (untested design)",truck,8.98,"D on N,A",
+"paper floor: wet bales, no drying (untested design)",baling_loading,7.49,"D on N,A",
+"paper floor: wet bales, no drying (untested design)",barge,8.42,"D on N,A",
+"paper floor: wet bales, no drying (untested design)",bags_placing,1.87,"D on N,A",
+"paper floor: wet bales, no drying (untested design)",monitoring,4.44,"D on N,A",
+"paper floor: wet bales, no drying (untested design)",overhead,3.12,"D on N,A",
+"paper floor: wet bales, no drying (untested design)",registry,1.0,"D on N,A",
+"paper floor: wet bales, no drying (untested design)",TOTAL USD per net t,35.3,"D on N,A",net t CO2 per dry t 1.6

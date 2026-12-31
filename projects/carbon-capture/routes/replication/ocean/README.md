@@ -92,3 +92,9 @@ The 2008 and 2010 London Convention/Protocol decisions, not binding in themselve
 - **Not checked:** the EIFEX and Emerson full texts, the Kerguelen export figure, the C:P 355 case, upwelling.
 - **For the summary, main test (class A):** "No ocean fertilization case stores carbon for 1,000 years; counting only what might remain that long, iron removes nothing in the central case and costs about $25 per tonne at the most favorable."
 - **For an owner who accepts class B:** "Iron would cost about $160 per tonne centrally and $16 at the lowest defensible, if every bloom sank like the single best experiment; figures below $5 are paper cases, and only research is currently allowed."
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- (1 Jan 2027 session) **Sinking biomass in oxygen-free basins, later note.** [anoxic_e20](../../anoxic_e20/README.md) prices bagasse sunk in the Orca Basin: expected $256 a net tonne on a 100-year reading, floor $34; storage class unproven and only a research trial is permitted.

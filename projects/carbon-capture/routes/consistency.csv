@@ -309,3 +309,38 @@ Outlook chances quoted in the ranked-actions note,"percent, first / second",agen
 "Capture machine first large plant, learning path against machine note",USD/net t,buydown_e20,917,machines_e20,916,916,machines_e20,agree,Failure share 15 against 14.9 %
 "Capture machine floor cost, paper",USD/net t,buydown_e20,about 110 (85-141),roadmap; frontier,165,165 best defensible; 110 floor after unlimited learning,buydown_e20,differ-explained,Floor assumes unlimited learning; 165-184 is best-defensible on current designs. buydown calls its residual plant cost the weakest number
 Judged chance of a machine at 20 / 100 USD by 2040,percent,buydown_e20,under 0.05 / 2,outlook_e20 re-judged,0.005 / 0.5 first; 0.01 / 1 second,0.005-0.01 / 0.5-1,outlook_e20,stale,"buydown judged after reading the earlier outlook, so agreement was weak evidence"
+"Buried forest slash, expected, quoted for basin rank",USD/net t,anoxic_e20,85,expected,85,85,expected,agree,Ranking line
+"Storm wood in landfills, expected, quoted for basin rank",USD/net t,anoxic_e20,118,sweep_e20,118,118,sweep_e20,agree,Ranking line
+"Sugar-mill pyrolyser char, expected, quoted for basin rank",USD/net t,anoxic_e20,134,boiler_char_e20,134,134,boiler_char_e20,agree,Ranking line
+"Ocean iron, expected, quoted for basin rank",USD/net t,anoxic_e20,140,expected,140,140,expected,agree,Ranking line
+"Field biochar, expected, quoted for basin rank",USD/net t,anoxic_e20,150,expected,150,150,expected,agree,Ranking line
+"Buried wood, expected, quoted for basin rank",USD/net t,anoxic_e20,157,expected,157,157,expected,agree,Ranking line
+"Forest regrowth, expected (class C), quoted for basin rank",USD/net t,anoxic_e20,58,standing_e20,58,58,standing_e20,agree,Ranking line
+"Rosignano wastewater, expected, study best class A",USD/net t,anoxic_e20; serpentine_e20,605,target20; effluent_sites,605,605,target20; effluent_sites,agree,Serpentine side provisional until its check is in
+"First large capture machine, expected",USD/net t,anoxic_e20; serpentine_e20,about 920; 916,machines_e20,916,916,machines_e20,agree,Rounding only; serpentine side provisional
+"Buried slash, expected, quoted in cell table",USD/net t,coverage_e20,85,expected,85,85,expected,agree,Pit lake and hydrochar cells
+"Ocean iron, expected, quoted for iron-salt aerosol",USD/net t,coverage_e20,140,expected,140,140,expected,agree,Findings 4
+"Forest regrowth, expected, quoted against deep ploughing",USD/net t,coverage_e20,58,standing_e20,58,58,standing_e20,agree,Findings 5
+"Stale air over waste lime with lined pad, floor",USD/net t,coverage_e20,about 31,idle_lime_e20,no $31 figure in the README; the note finds no idle reactive stock,about 31 (coverage derivation),coverage_e20/candidates.csv,differ-explained,candidates.csv credits the lined pad to that note; the audit did not find the figure or the wording there
+"Churned nickel tailings, uptake gain",kg CO2/m2/y,serpentine_e20,2.1-2.8,replication/tailings,2.1-2.8,2.1-2.8,replication/tailings,agree,Company test; serpentine side provisional
+Frontier contract price for heated-serpentine project,USD/net t,serpentine_e20,about 492,evidence/tailings,about 492,about 492,evidence/tailings,agree,"A price, not a cost; serpentine side provisional"
+Compress and inject floor at 1 Mt/y,USD/net t,coverage_e20/second,17.3,replication/ancillary,17.3,17.3,replication/ancillary,agree,Used to build floors for gas-delivering methods
+"Basin residue sinking, $20 page quick estimate (best / central)",USD/net t,target20,18 / 100,anoxic_e20,"floor 34 / central 115, expected 256",34 / 256,anoxic_e20,stale,Summary page not edited by the audit; it still says legality not checked
+"Basin residue sinking, expected and floor quoted by the matrix note",USD/net t,coverage_e20; coverage_e20/second erratum,"359-483, floor 36",anoxic_e20,"256 (B), 344 (A), 558 (heavy failure); floor 34",256; floor 34,anoxic_e20 independent check,stale,Figures before the check (capital at 9.8 % and study money all up front)
+"Basin residue sinking, blind-list floor",USD/net t,coverage_e20/second,19,anoxic_e20,34,34,anoxic_e20,differ-explained,"Blind list left out drying and briquetting, plant, truck haul, fixed monitoring at this size and overhead"
+"Basin residue sinking, blind-list rough expected",USD/net t,coverage_e20/second,129,anoxic_e20,256,256,anoxic_e20,differ-explained,Blind list judged inputs roughly; note adds full cost lines and permit odds
+"Heated serpentine in air, blind-list floor",USD/net t,coverage_e20/second,23,serpentine_e20,96,96 (provisional),serpentine_e20,differ-explained,"Note: blind list omitted kiln capital and operation, ground, turning, monitoring at real size; used natural gas and 50 % conversion"
+"Heated serpentine in air, matrix status",USD/net t,coverage_e20,"open, not judged",serpentine_e20,"expected about 1,530, floor 96","about 1,530 (provisional)",serpentine_e20,stale,Serpentine note's check not yet in when this row was written
+"Floor, two lists: bloom sinking by clay or harvest",USD/net t,coverage_e20/second,15.3,coverage_e20 matrix,250,250,coverage_e20,differ-explained,"we charge for the clay, from an unverified laboratory yield (a researcher targets $10); it left the clay out"
+"Floor, two lists: artificial downwelling",USD/net t,coverage_e20/second,19.8,coverage_e20 matrix,170,170,coverage_e20,differ-explained,"we charge for moving 284,000 m3 of water a tonne; its pumping line is an assumed 10.9"
+"Floor, two lists: air CO2 to deep ocean",USD/net t,coverage_e20/second,20.4,coverage_e20 matrix,150,150,coverage_e20,differ-explained,we include capture; it left the capture plant out
+"Floor, two lists: sorbent on liquefied-gas cold",USD/net t,coverage_e20/second,21.8,coverage_e20 matrix,36,36,coverage_e20,differ-explained,"we add a contactor (the study central, not a floor) and vacuum power"
+"Floor, two lists: halophytes on sea water",USD/net t,coverage_e20/second,25.5,coverage_e20 matrix,60,60,coverage_e20,differ-explained,ours is the published full estimate; its floor is farm cost only
+"Floor, two lists: light-driven sea water capture",USD/net t,coverage_e20/second,30.8,coverage_e20 matrix,78,78,coverage_e20,differ-explained,we assume less usable light and yearly panel cost; its 25% of all sunlight usable by a blue dye was too generous
+"Floor, two lists: oxalate or formate salt",USD/net t,coverage_e20/second,32.4,coverage_e20 matrix,90,90,coverage_e20,differ-explained,we use a real cell voltage and charge for the cell stack
+"Floor, two lists: algae engineered for durable polymer",USD/net t,coverage_e20/second,43.7,coverage_e20 matrix,200,200,coverage_e20,differ-explained,we count half the cell as durable and add running cost
+"Floor, two lists: dryland forest on desalinated water",USD/net t,coverage_e20/second,50,coverage_e20 matrix,100,100,coverage_e20,differ-explained,"we add planting and running cost, and water use read from an Egyptian plantation"
+"Floor, two lists: CO2 from oxygen-plant purifiers",USD/net t,coverage_e20/second,59,coverage_e20 matrix,91,91,coverage_e20,differ-explained,we add separation from the purge gas and overhead
+"Floor, two lists: hydrogen- or power-fed microbes",USD/net t,coverage_e20/second,108,coverage_e20 matrix,320,320,coverage_e20,differ-explained,we use a measured cell yield; it used the ideal hydrogen need
+"Floor, two lists: synthetic oil from air CO2",USD/net t,coverage_e20/second,162,coverage_e20 matrix,470,470,coverage_e20,differ-explained,we add the captured CO2 and the plant
+"Floor, two lists: export to space",USD/net t,coverage_e20/second,523,coverage_e20 matrix,4400,4400,coverage_e20,differ-explained,we lift the fuel too; it counted escape energy only
