@@ -1,0 +1,42 @@
+key,url,what_was_read,date_opened,status
+mite_pic,https://va.mite.gov.it/File/Documento/574322,"DM 38/2022 file with the commission opinion: prescriptions 17-35 (outfall SF limits, solids cap, mixing ban), BAT 10 discussion, water status, art. 29-sexies recitals",2027-01-01,opened
+mite_ph,https://va.mite.gov.it/File/Documento/679794,"operator study July 2022: pH at SF, 3-hour mean within 5.5-9.5, HCl dosing, decree art. 1(3)(e)",2027-01-01,opened
+mite_1941,https://va.mite.gov.it/it-IT/Oggetti/Info/1941,"portal list of AIA procedures for Solvay and Inovyn with dates, including review 127/19595 filed 15 Dec 2026",2027-01-01,opened
+mite_19164,https://va.mite.gov.it/File/Documento/1414547,"start notice for procedure 127/19164 (dechlorination change), July 2026",2027-01-01,opened
+mite_19595_zip,https://va.mite.gov.it/File/Documento/1464618,"content of review 127/19595: a zip archive; fetched by mistake, deleted unopened, not read",2027-01-01,not read (archive)
+dlgs152,https://www.bosettiegatti.eu/info/norme/statali/2006_0152.htm,"arts. 5, 29-nonies, 29-sexies(9-ter), 101(1), (2), (3), (5), (6); unofficial consolidation, date of consolidation not checked",2027-01-01,opened
+dlgs152_all,https://www.bosettiegatti.eu/info/norme/statali/2006_0152_allegati.htm,Annex 5 part III: Table 5 list (pH not in it),2027-01-01,opened
+arpat,https://www.arpat.toscana.it/documentazione/report/sintesi-delle-attivita-di-controllo-di-arpat-presso-lo-stabilimento-solvay-chimica-italia-s.p.a/attachment_download/pubblicazione,connection failed,2027-01-01,could_not_open
+tar_appeal,https://www.ansa.it/toscana/notizie/2022/03/22/solvay-da-bluebell-al-wwf-ricorso-al-tar-su-rosignano_25e9dc9b-63bb-4368-ac5b-ae59d30daadb.html,March 2022 appeal against DM 38 (solids); no ruling found,2027-01-01,search summary only
+lp_text,https://wwwcdn.imo.org/localresources/en/OurWork/Environment/Documents/PROTOCOLAmended2006.pdf,"art. 1(4): dumping is from vessels, aircraft, platforms or structures at sea",2027-01-01,opened
+lc_statement,https://wwwcdn.imo.org/localresources/en/OurWork/Environment/Documents/LC_LP/2023%20STATEMENT%20ON%20MARINE%20GEOENGINEERING.pdf,"2023: non-research marine geoengineering, alkalinity enhancement included, should be deferred",2027-01-01,opened
+columbia_2026,https://blogs.law.columbia.edu/climatechange/2026/10/07/parties-to-the-london-convention-and-protocol-debate-marine-carbon-dioxide-removal-governance/,HTTP 403; not retried,2027-01-01,could_not_open
+uba_mge,https://www.umweltbundesamt.de/en/topics/water/seas/permitting-research-projects-on-marine,amendment in force 9 June 2026: research only,2027-01-01,opened
+ta_alteo,https://marseille.tribunal-administratif.fr/content/download/196036/file/26f47846859411de8ee7061ebebf4905.pdf,"interim order: application May 2014, 6-year derogation, pH up to 12.4 (claimants' statement), 270 m3/h",2027-01-01,opened
+tam_alteo_press,https://marseille.tribunal-administratif.fr/content/download/195977/file/b34f0db7c5e394b1748150473f841d35.pdf,press release 20 July 2018: derogation shortened to 31 Dec 2019,2027-01-01,opened
+wa_blog,https://ecology.wa.gov/blog/july-2024/proposed-port-angeles-pilot-project-seeks-to-test-technology-to-pull-harmful-carbon-dioxide-out-of-t,comment period and final permit dates; two-year pilot,2027-01-01,opened
+wa_paris,https://apps.ecology.wa.gov/paris/PermitVersionDocuments.aspx?PermitId=924355,permit documents index returned an empty page; the permit WA0991051 itself was not read,2027-01-01,could_not_open
+ebb_macoma_paper,https://www.frontiersin.org/journals/environmental-engineering/articles/10.3389/fenve.2025.1641277/full,Sequim trial within 6.0-9.0; Macoma permit allows below pH 9.8 into a mixing zone,2027-01-01,opened
+c2s_framework,https://www.carbontosea.org/oae-field-research-environmental-impact-monitoring-framework/1-0-0/,"permitted-project tables: Macoma (7-12 at discharge point, 7.0-8.5 at mixing-zone edge: conflicts with the paper), Hvalfjordur, LOC-NESS",2027-01-01,opened
+epa_locness,https://www.epa.gov/marine-protection-permitting/mprsa-research-permit-loc-ness-wilkinson-basin-study,"dates, withdrawal of one study, permit April 2025",2027-01-01,opened
+rdworld_locness,https://www.rdworldonline.com/scientists-release-sodium-hydroxide-into-the-ocean-to-combat-acidification/,"about 16,200 gallons released",2027-01-01,search summary only
+isometric_pdd,https://storage.googleapis.com/isometric--production--eu--public-documents/spl_1H4RJ0NBR1S0JKNR/prj_1H502CZZH1S0VMYW/pjd_1K5EZPEM31S0KEH1/pdd.pdf,"Nova Scotia approval 2023-3366981-00, pH 6.5-9, amendment May 2024 (developer's document)",2027-01-01,opened
+planetary_ns,https://www.planetarytech.com/projects/nova-scotia/,tonnage dosed,2027-01-01,opened
+hakai_stives,https://hakaimagazine.com/features/a-dose-of-antacids-a-quaint-british-bay-and-a-public-relations-fiasco/,"tonnages, council vote, regulator's audit, pause",2027-01-01,opened (press)
+hits_stives,https://www.hellorayo.co.uk/hits-radio/cornwall/news/magnesium-hydroxide-plans-abandoned-st-ives,April 2025: plans dropped; regulator had outstanding requests,2027-01-01,opened (press)
+dailynorthern,https://www.dailynorthern.com/34550/leaseholder-says-hvalfjord-permit-relies-on-unpassed-bill/,"2025 refusal, 2026 permit, dispute",2027-01-01,opened (press)
+carbonrun_search,https://www.nationalobserver.com/2026/10/20/news/capture-carbon-company-proposes-adding-limestone-quebecs-saint-maurice-river,approvals not yet obtained,2027-01-01,search summary only
+natobserver_402,https://www.nationalobserver.com/2026/12/15/news/scientists-independent-assessment-carbon-project,HTTP 402; not retried,2027-01-01,could_not_open
+hav_2022,https://www.havochvatten.se/download/18.7b3c5e1618cf60211e36e03e/1705328473649/rapport-kalkaret-2022.pdf,liming history and quantities,2027-01-01,opened
+uba_2001,https://www.umweltbundesamt.de/system/files/medien/publikation/long/3233.pdf,Table 2: Rheinberg pH 9.5-11.3 direct to the river,2027-01-01,opened
+mite_562917,https://va.mite.gov.it/File/Documento/562917,2021 commission opinion on an AIA change; nothing on the pH limit used,2027-01-01,opened
+mite_356751,https://va.mite.gov.it/File/Documento/356751,2019 study on ammonia basins; not relevant,2027-01-01,opened
+mite_1946,https://va.mite.gov.it/it-IT/Oggetti/Info/1946,neighbouring INEOS installation's procedures; not used,2027-01-01,opened
+mite_docs,https://va.mite.gov.it/it-IT/Oggetti/Documentazione/1941/19595,"document lists for procedures 19595, 19164, 14123",2027-01-01,opened
+caa_alteo,https://marseille.cour-administrative-appel.fr/decisions-de-justice/dernieres-decisions/alteo-gardanne,stay of the 2019 deadline refused,2027-01-01,opened
+imo_lclp,https://www.imo.org/en/OurWork/Environment/Pages/London-Convention-Protocol.aspx,"no definition of dumping; also meeting note whatsnew-2170, neither used",2027-01-01,opened
+ea_winnington,https://assets.publishing.service.gov.uk/media/5a80743ae5274a2e8ab503c5/Partial_Surrender_and_Consolidation_Notice.pdf,"Tata Chemicals Europe permit EPR/SP3630BE: Table 1.1.1 (pH adjustment of clear liquor), 2.2.4a, 2.2.5a (W12 pH 5-11), 2.2.5b; permit issued 9 Feb 2007",2027-01-01,opened (second session)
+yarwun_ea,https://storagesolutiondocsprod.blob.core.windows.net/register-documents-ea/EPPR00926513.pdf,"environmental authority: W4 dilution 1:54, Table 2 W1 pH 6.5-9.5",2027-01-01,opened (second session)
+omaha_softening,https://mudomaha.com/sites/default/files/NPDES%20Studies%20Memos%203-6.pdf,HTTP 403; search summary: two lime-softening plants whose permits require pH mixing-zone studies,2027-01-01,could_not_open
+dlgs152_recheck,https://www.bosettiegatti.eu/info/norme/statali/2006_0152.htm,"second session: refused (code 999), so the first session's reading of arts. 29-sexies and 101 was not re-checked",2027-01-01,could_not_open
+limenet,https://www.limenet.tech/,page fetched; no permit text found; the company's claim of an Italian wastewater permit for a pH-balanced release rests on a search summary,2027-01-01,"opened, nothing used"

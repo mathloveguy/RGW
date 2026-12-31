@@ -1,0 +1,11 @@
+step,usd_per_net_t,tag
+"capital charge from Table 1, core",34.7,D on S
+"operation from Table 1, without training centre",19.8,D on S
+"added capital: older compressor (half), repairs since 2022, fewer tonnes in outages",5.6,A
+"power price now against then, outage effect on fixed costs, chance that electricity was left out",2.1,A
+"closure fund, assurance, dismantling",3.0,A on S amounts
+insurance and property tax,6.3,A
+pore space and state fee,0.8,"A, U"
+repairs after incidents,0.7,A
+verification and registry,2.0,A
+"total, expected",75.0,D on A

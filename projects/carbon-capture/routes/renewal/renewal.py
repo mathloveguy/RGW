@@ -150,7 +150,7 @@ rows += [["second judgment " + n, sig(v)] for n, v in (("p10", c2[int(.1 * N)]),
 rows += [["frozen blind: " + k, sig(v)] for k, v in frozen.items()]
 write("forest_costs.csv", ["case", "usd2025_per_net_t_or_share"], rows)
 # Busch's supply is in DISCOUNTED tonnes. Physical tonnes per discounted tonne: 1.48 (front-loaded
-# growth) to 2.1 (S-shaped), 1.91 if even; see workspace/claude/dac5/renewal_check [D].
+# growth) to 2.1 (S-shaped), 1.91 if even; see the separate check, kept outside the repository [D].
 phys = lambda x: f"{sig(1.48 * x, 2)}-{sig(2.1 * x, 2)}"
 marg2 = (20 * G2 - M2) / K2
 lo, hi = 0.0, 40.0

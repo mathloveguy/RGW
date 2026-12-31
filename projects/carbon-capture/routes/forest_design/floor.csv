@@ -1,0 +1,32 @@
+case,formula_or_quantity,value
+"Acre: rent r = $73, regrowth g = 10.4 t/ha/y, s = 0, l = 0",payment only: r / (g (1-s)(1-l)),7.05
+"Acre: same, plus k = $40/ha/y of programme cost",society's cost: (r + k/(1-s)) / (g (1-l)),10.9
+"Acre: rent r = $73, regrowth g = 10.4 t/ha/y, s = 0.12, l = 0.25",payment only: r / (g (1-s)(1-l)),10.7
+"Acre: same, plus k = $40/ha/y of programme cost",society's cost: (r + k/(1-s)) / (g (1-l)),15.2
+"Acre: rent r = $73, regrowth g = 10.4 t/ha/y, s = 0.17, l = 0.28",payment only: r / (g (1-s)(1-l)),11.8
+"Acre: same, plus k = $40/ha/y of programme cost",society's cost: (r + k/(1-s)) / (g (1-l)),16.3
+"Acre: rent r = $73, regrowth g = 10.4 t/ha/y, s = 0.3, l = 0.3",payment only: r / (g (1-s)(1-l)),14.4
+"Acre: same, plus k = $40/ha/y of programme cost",society's cost: (r + k/(1-s)) / (g (1-l)),17.9
+"Acre: rent r = $73, regrowth g = 10.4 t/ha/y, s = 0.5, l = 0.3",payment only: r / (g (1-s)(1-l)),20.1
+"Acre: same, plus k = $40/ha/y of programme cost",society's cost: (r + k/(1-s)) / (g (1-l)),21.1
+"Acre: rent r = $73, regrowth g = 10.4 t/ha/y, s = 0.75, l = 0.3",payment only: r / (g (1-s)(1-l)),40.3
+"Acre: same, plus k = $40/ha/y of programme cost",society's cost: (r + k/(1-s)) / (g (1-l)),32.1
+"free choice of land rent, s = exp(-r/5), k = $15, g = 10.4, l = 0.28, no loss","cheapest rent $8.7/ha/y, where s = 0.18",3.85
+"free choice of land rent, s = exp(-r/5), k = $40, g = 10.4, l = 0.28, no loss","cheapest rent $12.2/ha/y, where s = 0.087",7.67
+"free choice of land rent, s = exp(-r/10), k = $15, g = 10.4, l = 0.28, no loss","cheapest rent $13.5/ha/y, where s = 0.26",5.16
+"free choice of land rent, s = exp(-r/10), k = $40, g = 10.4, l = 0.28, no loss","cheapest rent $19.4/ha/y, where s = 0.14",9.3
+"free choice of land rent, s = exp(-r/20), k = $15, g = 10.4, l = 0.28, no loss","cheapest rent $20.4/ha/y, where s = 0.36",7.42
+"free choice of land rent, s = exp(-r/20), k = $40, g = 10.4, l = 0.28, no loss","cheapest rent $30.1/ha/y, where s = 0.22",12.1
+"free choice of land rent, s = exp(-r/40), k = $15, g = 10.4, l = 0.28, no loss","cheapest rent $30.3/ha/y, where s = 0.47",11.4
+"free choice of land rent, s = exp(-r/40), k = $40, g = 10.4, l = 0.28, no loss","cheapest rent $45.8/ha/y, where s = 0.32",16.9
+"unpaid loss rate, first 5 years (35 % recleared)",-ln(0.65)/5,0.0862
+s for STANDING carbon if 75 % of enrolled land would start regrowing anyway; 20 % still standing after 20 years (Nunes),0.75 x surviving share,0.15
+s for STANDING carbon if 75 % of enrolled land would start regrowing anyway; 8 % a year for 30 years,0.75 x surviving share,0.068
+"loss on paid land if payment cuts the unpaid 8 % a year by 54% (Uganda trial, 9.1 -> 4.2 % over two years)",yearly loss,0.0369
+   settled Acre case at that loss,expected $/t,105
+"loss on paid land if payment cuts the unpaid 8 % a year by 50% (Mexico programme, about half)",yearly loss,0.04
+   settled Acre case at that loss,expected $/t,114
+"loss on paid land if payment cuts the unpaid 8 % a year by 87% (Costa Rica programme, 87 %)",yearly loss,0.0104
+   settled Acre case at that loss,expected $/t,54
+loss on paid land if payment cuts the unpaid 8 % a year by 81% (needed for the settled 1.5 %),yearly loss,0.015
+   settled Acre case at that loss,expected $/t,60.4

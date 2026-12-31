@@ -1,0 +1,8 @@
+expected_cost_at_or_below,MODEL_plants_over_likely_storage,MODEL_net_Mt_per_yr_if_80pct_permits_all_granted,MODEL_nebraska_plants_by_pipeline,MODEL_nebraska_net_Mt_per_yr,DOCUMENTED_injecting_or_shipping,DOCUMENTED_net_Mt_per_yr
+20,0,0,0,0,none,0
+30,0,0,0,0,none,0
+40,2,1.64,0,0,none,0
+50,3,2.17,0,0,none,0
+60,16,6.04,2,1.33,none,0
+75,29,8.65,22,5.01,1c+6,1.99
+100,43,10.5,23,5.07,1a+1b+1c+6,2.29

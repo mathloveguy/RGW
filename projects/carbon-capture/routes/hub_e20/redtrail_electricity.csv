@@ -1,0 +1,14 @@
+period,gallons_sold,electricity_usd_per_gal,electricity_usd,tag
+H1 FY2022 (before capture),34454694,0.048,1653825,S; D
+FY2021 (before capture),51893094,0.045,2335189,S; D
+FY2020 (before capture),56510517,0.042,2373442,S; D
+FY2022 (4 months of capture),66268466,0.052,3445960,S; D
+9 months to Jun 2023 (capturing),48317107,0.09,4348540,S; D
+FY2023 as printed in 10-K,64779275,0.074,4793666,S; D
+quarter to Dec 2023,16704306,0.118,1971108,S; D
+quarter to Jun 2024,15292810,0.096,1468110,S; D
+FY2024 as printed in 10-K,67122136,0.035,2349275,S; D
+quarter to Dec 2024,16559396,0.095,1573143,S; D
+"added by capture, quarterly reports, $ per t captured",,,17.5,D
+"added by capture, annual report, $ per t captured",,,12.2,D
+implied $/MWh at 184 kWh/t: quarterly; annual,,,95; 66,D

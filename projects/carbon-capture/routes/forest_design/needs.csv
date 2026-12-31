@@ -1,0 +1,31 @@
+kind,change,expected_usd_per_t_or_value
+"cheapest priced land with an area (derived, not documented)",Acre far west: Jurua only,36.7
+one change,rent free,25.6
+one change,no loss of area (collapse kept),24.2
+one change,no refusal or collapse,34.4
+one change,no leakage,26.3
+one change,nothing would regrow anyway,27.5
+one change,same share would regrow anyway as the rest of Acre (mean 0.17),33.2
+one change,"owner premium left out (a transfer, not a resource cost)",35.3
+one change,establishment at Busch's $171/ha,27.8
+one change,establishment at $171/ha and loss median 0.75 % a year,23.4
+one change,no establishment cost,22.2
+one change,no upkeep,27.9
+one change,no overhead,28.6
+one change,no monitoring,35.2
+one change,"rent free and no loss, refusal or collapse",15.4
+one change,"no leakage and no loss, refusal or collapse",16.3
+one change,"no loss, refusal or collapse",22.7
+one change,loss 3 % a year,51.7
+one change,loss 3.7 % a year (Uganda effect on 8 %),62.2
+regrowth multiple that alone gives $20,times the designed regrowth,1.8
+without the scored tender and lean monitoring,"Acre, all degraded pasture",52.3
+without any of the four design levers,"Acre, all degraded pasture",63
+without the scored tender and lean monitoring,Acre west: Jurua and Tarauaca/Envira,43.6
+without any of the four design levers,Acre west: Jurua and Tarauaca/Envira,53.8
+without the scored tender and lean monitoring,Acre far west: Jurua only,39.3
+without any of the four design levers,Acre far west: Jurua only,48.9
+without the scored tender and lean monitoring,"Western Amazonas, low-capacity pasture",36.8
+without any of the four design levers,"Western Amazonas, low-capacity pasture",41.7
+without the scored tender and lean monitoring,PAPER: cheapest modeled land,23.6
+without any of the four design levers,PAPER: cheapest modeled land,35.7

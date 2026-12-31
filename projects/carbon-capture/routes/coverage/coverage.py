@@ -63,7 +63,7 @@ w('coverage.csv',H,[
 [f"{S}; {F}","BECCS","power, heat, pulp mill, waste-to-energy","biogenic; claims","partly","above 124 (Stockholm Exergi, capital charge only)","above 17.5 [D logic]","SoCDR modelled 2030: 140-260, 150-290, 300-470","A","yes (biogenic)","flue-gas separation adds to the near-pure-stream floor"],
 [f"{RS}; {S}; {P}; {X}","Biochar","","bio","covered","143","50","RS 0-200; SoCDR 70-360","B","yes","RS low end depends on co-benefit"],
 [f"{S}; {F}","Bio-oil storage","","bio","covered","473","","SoCDR insufficient data","A","yes","price, not cost"],
-[f"{S}; {P}; {F}; {I}; {X}","Biomass burial / injection","vaults, pits, compressed blocks, slurry injection","bio; claims; ancillary","covered","10-50","7 (2008 desk range 7-27)","SoCDR 10-200 (injection <100)","B","yes","published low values use free or cheap feedstock"],
+[f"{S}; {P}; {F}; {I}; {X}","Biomass burial / injection","vaults, pits, compressed blocks, slurry injection","bio; claims; ancillary; slurry_e20 (slurry only)","partly","10-50 (wood burial); slurry 291-708","7 (2008 desk range 7-27)","SoCDR 10-200 (injection <100)","B; slurry unproven","yes","published low values use free or cheap feedstock; slurry injection first priced 1 Jan 2027: expected 739-1200 with class A required"],
 [f"{P}; {F}; {S}","Biomass sinking","anoxic basin or deep sea storage of residues","none","not covered","","","SoCDR insufficient/none","B","yes","see gaps.csv"],
 [f"{S}; {RS}","Macroalgae","cultivate and sink","bio","covered","1257-17048 (kelp model)","480-540 (best sites, most optimistic)","SoCDR >1000 likely","B","yes",""],
 [f"{P}","Microalgae","grow, dry, bury or sink","none","not covered","","","","B","yes","see gaps.csv"],

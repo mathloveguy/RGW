@@ -246,12 +246,12 @@ SRC = [("levers", "../levers/README.md", "stacks, published values, conditions; 
        ("challenge", "../challenge/README.md", "slag to sea, seawater evidence cases; lines.csv read by the script"), ("slag_seawater", "../evidence/slag_seawater/README.md", "read through challenge"), ("biochar", "../biochar/README.md", "class B, outside targets"), ("sweep", "../sweep/README.md", "thirteen further candidates"), ("effluents", "../evidence/effluents/README.md", "test E1: hold"), ("soda_lakes", "../evidence/soda_lakes/README.md", "test B1: set aside"), ("waters", "../waters/README.md", "law section, effluent thresholds"), ("mrv", "../mrv/README.md", "monitoring cost"), ("ancillary", "../ancillary/README.md", "compression, storage, owner's costs"),
        ("claims", "../claims/README.md", "published prices, forecasts, deliveries"), ("microbial", "../microbial/README.md", "read through frontier and tests only"),
        ("airlab", "../../airlab/README.md", "published version of 30 Dec 2026: plant results"), ("bench", "../../airlab/bench/README.md", "published version: graft E thresholds"), ("factory", "../../airlab/factory/README.md", "published version: $12.44/kg, $9.97/t"),
-       ("referee", "workspace/claude/dac5/referee.md", "AI referee's report on the summary")]
+       ("referee", "not in the repository", "AI referee's report on the summary, kept outside the repository")]
 WEB = [("eisenberger2024", "https://arxiv.org/pdf/2411.15369", "preprint: 200 Pa contactor + 200 Pa routing, 5 m/s, 80% fan: 300 kWh/t for fans; about 400 with vacuum"),
        ("netl_qgess", "https://netl.doe.gov/projects/files/QGESSCostEstMethodforNETLAssessmentsofPowerPlantPerformance_022621.pdf", "Exhibit 3-7: TASC/TOC real 1.093 for a 3-year build (includes financing and escalation during construction)"),
        ("keith2018", "https://davidkeith.earth/wp-content/uploads/2023/10/Keith-et-al.-2018-A-Process-for-Capturing-CO2-from-the-Atmosphere.pdf", "capital recovery factor is applied to overnight capital cost: no interest during construction"),
        ("beuttler2019", "https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2019.00010/full", "projection: 400 kWh electrical and 1,600 kWh thermal per t; no fan split")]
-write("sources.csv", ["key", "url", "what_was_read", "date_opened", "status"], [[a, b, c + " (repository note)", D, "opened"] for a, b, c in SRC] + [[a, b, c, D, "opened"] for a, b, c in WEB])
+write("sources.csv", ["key", "url", "what_was_read", "date_opened", "status"], [[a, b, c + ("" if a == "referee" else " (repository note)"), D, "opened"] for a, b, c in SRC] + [[a, b, c, D, "opened"] for a, b, c in WEB])
 
 # ------------------------------------------------------------ 9. targets on the reconciled stacks, 2025 dollars
 # Added after the reconciliation. Writes two new files only; nothing above depends on it.

@@ -1,0 +1,21 @@
+deployment,case,usd_per_net_t,p10,median,p90,share_no_removal,share_le_20,share_le_50,share_le_100,net_t_per_yr,net_per_wet_t,tag
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y","documented-worst (permit granted, class accepted)",1980,,,,,,,,9200,0.119,D
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y",central (class accepted),291,,,,,,,,24000,0.311,D
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y",best-defensible (class accepted),96.6,,,,,,,,32200,0.418,D
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y","expected (E20), class A as ruled",840,346,no removal,no removal,0.528,0,0,0,9660,,D
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y",expected (E20) if any durability class were accepted,420,,,,,,,,19300,,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day","documented-worst (permit granted, class accepted)",2280,,,,,,,,3420,0.167,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day",central (class accepted),664,,,,,,,,10200,0.431,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day",best-defensible (class accepted),306,,,,,,,,18200,0.607,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day","expected (E20), class A as ruled",1120,651,994,no removal,0.41,0,0,0,5060,,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day",expected (E20) if any durability class were accepted,786,,,,,,,,7230,,D
+"Los Angeles expanded to 250 short tons a day (priced in contract, never reached)","documented-worst (permit granted, class accepted)",1420,,,,,,,,6270,0.138,D
+"Los Angeles expanded to 250 short tons a day (priced in contract, never reached)",central (class accepted),396,,,,,,,,20000,0.338,D
+"Los Angeles expanded to 250 short tons a day (priced in contract, never reached)",best-defensible (class accepted),198,,,,,,,,33800,0.497,D
+"Los Angeles expanded to 250 short tons a day (priced in contract, never reached)","expected (E20), class A as ruled",699,410,906,no removal,0.479,0,0,0,8400,,D
+"Los Angeles expanded to 250 short tons a day (priced in contract, never reached)",expected (E20) if any durability class were accepted,490,,,,,,,,12000,,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y","documented-worst (permit granted, class accepted)",590,,,,,,,,206000,0.206,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",central (class accepted),125,,,,,,,,352000,0.352,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",best-defensible (class accepted),39.1,,,,,,,,438000,0.438,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y","expected (E20), class A as ruled",333,162,no removal,no removal,0.672,0,0,0.00016,104000,,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",expected (E20) if any durability class were accepted,183,,,,,,,,189000,,D

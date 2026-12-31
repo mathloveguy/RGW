@@ -1,0 +1,19 @@
+first_cost_case,first_cost_usd_per_t,variant,real_interest,fund_usd_per_t_low,fund_usd_per_t_high
+documented: agrof,79.1,rent land; losses replaced on new land,0,1780,4140
+documented: agrof,79.1,rent land; losses replaced on new land,0.02,183,303
+documented: agrof,79.1,rent land; losses replaced on new land,0.03,155,235
+documented: agrof,79.1,buy land; lost cover regrows in place,0,228,285
+documented: agrof,79.1,buy land; lost cover regrows in place,0.02,111,168
+documented: agrof,79.1,buy land; lost cover regrows in place,0.03,109,166
+documented at scale: fmnr,89.6,rent land; losses replaced on new land,0,1970,4700
+documented at scale: fmnr,89.6,rent land; losses replaced on new land,0.02,205,344
+documented at scale: fmnr,89.6,rent land; losses replaced on new land,0.03,174,267
+documented at scale: fmnr,89.6,buy land; lost cover regrows in place,0,241,307
+documented at scale: fmnr,89.6,buy land; lost cover regrows in place,0.02,125,190
+documented at scale: fmnr,89.6,buy land; lost cover regrows in place,0.03,123,188
+not documented: graze,53.9,rent land; losses replaced on new land,0,1330,2790
+not documented: graze,53.9,rent land; losses replaced on new land,0.02,131,205
+not documented: graze,53.9,rent land; losses replaced on new land,0.03,110,160
+not documented: graze,53.9,buy land; lost cover regrows in place,0,197,232
+not documented: graze,53.9,buy land; lost cover regrows in place,0.02,80,115
+not documented: graze,53.9,buy land; lost cover regrows in place,0.03,78,113

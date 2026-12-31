@@ -224,8 +224,8 @@ def allin(cost, n=200_000):
     return C / T
 HA_T = 2728 * 12 / 181650                                              # Humbo hectare-years per tonne, 2006-2017 [N]
 add("check: Humbo all-in, land and community labor free", allin(lambda g: g.triangular(10.7, 11.8, 11.2)), why="rough E20; later loss and discounting left out")
-add("check: Humbo all-in, land and labor $0-60/ha/y (mode 20)", allin(lambda g: g.triangular(10.7, 11.8, 11.2) + g.triangular(0, 60, 20) * HA_T), why="same")
-add("check: COOPEAGRI all-in, rough", allin(lambda g: coop * CPI[2025] / CPI[2008]), why="farmers' costs still left out")
+add("check: Humbo all-in, land and labor counted, to the reporting date", "33", tag="N", why="settled 1 Jan 2027 with ../../forest_design/programmes.csv; 46.7 if only carbon standing at year 30 counts")
+add("check: COOPEAGRI all-in, to the reporting date", "54.5", tag="N", why="settled 1 Jan 2027 with ../../forest_design/programmes.csv; 83.4 if only carbon standing at year 30 counts")
 add("check: Atlantic Forest plots all-in, rough (20 % overhead and monitoring added)", allin(lambda g: 1.2 * 1000 / 15.1 / CO2_C), why="study, not a programme")
 add("check: China national programmes all-in, rough", allin(lambda g: 21.2), why="what the figure includes is unknown")
 

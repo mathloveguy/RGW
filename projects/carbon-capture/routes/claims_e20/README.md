@@ -9,7 +9,7 @@
 1. **We found no durable tonne delivered or contracted at or near $20**, and no credible price at or below $50 for one. This is not proof of absence.
 2. **Class A (1,000 years or more).** The lowest priced contract we could match to delivered tonnes averages **$272** (Planetary, ocean alkalinity: 6,424 t delivered, 115,211 t contracted) [D]. Vaulted's averages $382. Price ranges and offers are far lower: **$120-195** for bioenergy storage credits delivered within 12 months ([broker benchmark](https://www.senken.io/academy/carbon-credit-price)) [S], a **$130** median for ethanol-plant storage ([ClimeFi](https://www.climefi.com/blog-posts/bioethanol-ccs-and-the-near-term-cdr-trade-off), offers) [S], and "$100 to $300" ([Gevo management](https://www.fool.com/earnings/call-transcripts/2026/03/05/gevo-gevo-q4-2025-earnings-call-transcript), March 2026) [S]. US sellers can also earn tax credits, so these understate cost.
 3. **Class B (100-1,000 years).** Cheapest prices with delivery behind them: biochar offered at **$87.48** (180 t in stock, [Carbonmark](https://www.carbonmark.com/post/carbon-removal-credits-buyers-guide), 16 December 2026) [S] and biomass burial at **$100** (Graphyte's statement, April 2024, [Canary](https://www.canarymedia.com/articles/carbon-capture/burying-plant-waste-removes-co2-from-the-air.-but-can-it-scale)) [S]. Multi-year biochar contracts reached **$80** ([Senken, citing Platts](https://www.senken.io/reports/carbon-removal-prices-2026-2040-en.pdf)) [S, second-hand].
-4. **One operator has published its cost with a breakdown.** ADM's [final report to the US energy department](https://www.osti.gov/servlets/purl/2315702) (Table 1) lists **$73.61** per tonne injected at its Decatur ethanol plant, of which **$15.24** is operation [S]. This is stored fermentation CO2, not air capture. No audited cost per *net* tonne was found, by any method.
+4. **One operator has published its cost with a breakdown.** ADM's [final report to the US energy department](https://www.osti.gov/servlets/purl/2315702) (Table 1) lists **$73.61** per tonne injected at its Decatur ethanol plant, of which **$15.24** is operation [S]. That figure has no capital recovery rate; rebuilt under this study's rules it is about **$75 per net tonne** (67-85) [D on A, [hub study](../hub_e20/README.md); corrected 1 Jan 2027]. This is stored fermentation CO2, not air capture. No audited cost per *net* tonne was found, by any method.
 5. **Public support for biogenic CO2 storage is about $137-185 per tonne**, apart from Denmark's small lots ($172 and $400). Credit sales often come on top.
 6. **Real sales below $50 exist only for storage guaranteed for 50 years or more:** Puro's first auction in May 2019 averaged €26.92 (about $31 [D]), across mixed methods.
 
@@ -48,8 +48,9 @@
 | Study's rule: 7.5% of capital a year, plus operation | 39.2 | D |
 | The same in 2025 dollars, per net tonne | 57.0 | D on A |
 | Without $19 million of donated software and a training building | 51.9 | D on A |
+| With the missing items added, without donated software and training building (corrected 1 Jan 2027) | 75 (67-85) | D on A |
 
-Rows 1-3 are nominal dollars per tonne injected. Not counted: an older compressor still in use, registry fees, insurance, closure, and repairs after 2022. The report does not say whether all electricity is included. So $52-57 is partial, and below the [fermentation note's](../replication/fermentation/README.md) $77 for this plant. That note says no plant publishes its running cost; this table does.
+Rows 1-3 are nominal dollars per tonne injected. Not counted: an older compressor still in use, registry fees, insurance, closure, and repairs after 2022. The report does not say whether all electricity is included. So $52-57 is partial and must not be set against full costs. *Correction, 1 Jan 2027:* with those items the [hub study](../hub_e20/README.md) gets $75, close to the [fermentation note's](../replication/fermentation/README.md) $77 for this plant. That note says no plant publishes its running cost; this table does.
 
 - **FS, Brazil:** a BRL 552 million investment for 423,000 t a year is **$17.6** in capital charge alone, at full output [D on S, U].
 - **Stockholm Exergi:** a SEK 13 billion investment ([annual report](https://www.stockholmexergi.se/arsredovisning-2025/files/PDF/annualreport_2025_en.pdf)) [S] for 800,000 t a year is **$122** in capital charge alone at the study's flat 7.5%, or $146 as a 25-year annuity [D]. It is a budget.
@@ -115,7 +116,7 @@ A real $20 route could be missing because [A]:
 
 A strong test would match every registry issuance to a price, read operators' grant reports and tax filings, and ask sellers under confidentiality. None of this is evidence that such a route exists.
 
-**Against tonight's models.** Nothing contradicts their conclusion. Danish support ($137-172) is near the [biogas figure](../biogenic/README.md) of $126-153, and Graphyte's $100 just above [buried wood](../replication/biomass/README.md) at $72-91. Ethanol-plant offers ($130) are about 1.6-2 times the [fermentation figure](../biogenic_e20/README.md) of $64-82, which neither confirms nor refutes it. ADM's reported operating cost suggests the modeled running costs may be too high at that plant.
+**Against tonight's models.** Nothing contradicts their conclusion. Danish support ($137-172) is near the [biogas figure](../biogenic/README.md) of $126-153, and Graphyte's $100 just above [buried wood](../replication/biomass/README.md) at $72-91. Ethanol-plant offers ($130) are about 1.6-2 times the [fermentation figure](../biogenic_e20/README.md) of $64-82, which neither confirms nor refutes it. *Correction, 1 Jan 2027:* ADM's report does not show that modeled running costs are too high; [rebuilt with the missing items](../hub_e20/README.md), ADM costs about $75.
 
 ## Gaps
 
@@ -143,4 +144,11 @@ Not found or not opened: Swedish bids, Gevo's realized price, US pilot and Canad
 
 **Could not open again:** the wood-vault paper and Gevo's 10-Q (both 403), so those figures rest on the first session.
 
-**For the summary page:** We found no durable tonne sold near $20; the lowest class A prices are about $100-150, often with subsidies on top, and the one operator cost report we found (ADM, ethanol CO2) works out at roughly $52-57 a net tonne before several missing items.
+**For the summary page:** We found no durable tonne sold near $20; the lowest class A prices are about $100-150, often with subsidies on top, and the one operator cost report we found (ADM, ethanol CO2) works out at about $75 a net tonne (67-85) under our rules; $52-57 is its reported spending alone, a partial figure (corrected 1 Jan 2027).
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- (1 Jan 2027 session) **Red Trail moved.** The plant note's figure is now $79 expected, not $74, and its deployment range is $63-79, not $64-82 ([plant note](../biogenic_e20/README.md)).
+- (1 Jan 2027 session) **Source audit.** Planetary's 6,424 t delivered is supplier-wide; the sources do not show it was delivered under the $31.3M contract, so $272 is not a matched contract price ([source audit](../evidence/verification_e20/README.md)).

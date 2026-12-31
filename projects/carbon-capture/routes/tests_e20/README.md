@@ -1,120 +1,109 @@
 # Which checks could still move an answer toward $20?
 
-31 December 2026, corrected 1 January 2027 after an [independent check](#independent-check-1-jan-2027-second-ai-session). AI desk work: **a ranking of checks, not a result or a recommendation to spend.** Nothing was measured or expert-reviewed, and nobody was contacted. US$ (2025) per net tonne of CO2. Chances are AI judgments, from a sibling note [N] or made here [A]. [C] marks a conditional cost the checker computed with a sibling note's own model. No ledger (this prices tests, not routes) and no `sources.csv` (no outside source opened).
+31 December 2026; [checked](#independent-check-1-jan-2027-second-ai-session) and then [updated](#update-after-tonights-desk-checks-1-jan-2027) on 1 January 2027. AI desk work: **a ranking of checks, not a result or a recommendation to spend.** Nothing was measured or expert-reviewed, and nobody was contacted. US$ (2025) per net tonne of CO2. Chances are AI judgments, from a sibling note [N] or made here [A]. No ledger (this prices tests, not routes) and no `sources.csv` (no outside source opened).
 
 ## Findings
 
-1. **No test listed has more than a small chance, about 1% at most [A], of producing an expected cost of $20 or less for durable (class A) removal at a documented site.** The checker puts it at 0.3% at most. Two have any chance: an expert review that finds a large missed error or route, and a register screen that finds a works destroying about 600,000 t a year of alkali with bought acid. The largest documented stream is worth 32,200 on the same basis.
-2. **The leading routes are mostly expensive, not merely unknown.** Fermentation CO2 loses only about $6-8 if its main unknown turns out well. Rosignano's wastewater still costs $433 with consent, and $176 even with unconditional consent (judged 3% likely).
-3. **For a re-based target, the best-value checks are cheap:** an expert review, published costs of forest programmes, two sets of company filings, and one regulator question. Three of these five need no contact and no spending.
+1. **Nothing left has more than a very small chance, under 1% [A], of producing an expected $20 or less for durable (class A) removal at a documented site.** Only two checks have any: expert review, which might find a missed error or route, and a download of bulk discharge registers, which might find a huge alkaline stream in a sector not yet examined.
+2. **The one known way in for wastewater is not available in any sector examined.** At today's consent odds and central site costs, a works would have to destroy about 905,000 t a year of alkali (CO2 equivalent; 602,000 on the net-equivalent basis used before) with bought acid. The largest documented is 48,400. Even the chemical ceilings stop short: alumina 576,000, soda ash 377,000, a textile cluster 317,000.
+3. **Fermentation CO2 is now priced from a real cost report,** about $75 at ADM and $70 across the plants. It is expensive rather than unknown.
+4. **For a re-based target** (durable near $50-80, or short-lived near $20-30), expert review still ranks first.
 
 ## What is price and what is ignorance
 
-Two measures, because the notes do not offer one for every route. **P10** is the 10th percentile of simulated outcomes, defined the same way in every row. **Settled** is the expected cost once the named unknown goes well; the chance of that differs by row, so compare rows on P10 and read "settled" with its chance. Penalty is expected minus settled. All 21 rows: [split.csv](split.csv).
+P10 is the 10th percentile of simulated outcomes. "Settled" is the expected cost once one named unknown goes well. Penalty is expected minus settled. All rows: [split.csv](split.csv).
 
-| Route (class) | Expected | P10 | Settled (what) | Chance | Penalty | Settled at or below $20 / 50 / 100 |
-|---|---:|---:|---:|---:|---:|---|
-| Fermentation CO2, Red Trail (A, plant CO2) | 74.7 | 67.7 | 68.4 (running costs in best tenth) [C] | 10% | 6 | no / no / yes |
-| Fermentation CO2, pipeline (A, plant CO2) | 64.4 | 56.7 | 56.4 (fee in best tenth) [C] | 10% | 8 | no / no / yes |
-| Wastewater, Rosignano (A) | 497 | 592 | 433 (any consent) | 20% | 64 | no / no / no |
-| The same | 497 | 592 | 176 (clean consent) | 3% | 321 | no / no / no |
-| Wastewater, 200,000 t/y, no such works (A) | 48.4 | 54 | 43.9 (any consent) | 20% | 5 | no / yes / yes |
-| The same | 48.4 | 54 | 18.6 (clean consent, no acid leakage) | 3% | 30 | yes / yes / yes |
-| Thin lime, humid, no site (A) | 109 | 90.9 | 91.8 (permitted, lime idle) | 21% | 17 | no / no / yes |
-| Farm microbes (not shown) | 1,030 | 310 | 67 (1.43 t/ha/y certain) | 4% | 963 | no / no / yes |
-| Slash piles buried (B) | 85.2 | 44.8 | 35.6 (three inputs favorable) | 3% | 50 | no / yes / yes |
-| Ocean iron (B; research only) | 140 | 28.8 | 19.7 (blooms sink and export well) | 6% | 120 | yes / yes / yes |
-| Forest, documented Acre pasture (C) | 52.5 | 31.8 | 35.6 (no failure, losses in best tenth) [C] | 8% | 17 | no / yes / yes |
-| Forest, cheapest modeled land, no site (C) | 24.1 | 14.6 | 16.4 (the same) [C] | 8% | 8 | yes / yes / yes |
+| Route (class) | Expected | P10 | Settled (what; chance) | Penalty |
+|---|---:|---:|---|---:|
+| Fermentation CO2, Red Trail (A, plant CO2) | 78.6 | 71.7 | not recomputed | - |
+| Fermentation CO2, Nebraska pipeline plants (A, plant CO2) | 68.2 | 58.4 | not recomputed | - |
+| Fermentation CO2, Marquis, unbuilt (A, plant CO2) | 47.2 | 37.4 | 40.7 (permit extended; 75%) | 6.5 |
+| Wastewater, Rosignano (A) | 497 | 592 | 433 (any consent; 20%) | 64 |
+| Wastewater, 200,000 t/y, no such works (A) | 48.4 | 54 | 43.9 (any consent; 20%) | 4.5 |
+| Organic slurry, Kansas (not proven) | 840 | 346 | 422 (class A accepted, test free; 50%) | 418 |
+| Thin lime, humid, no site (A) | 109 | 90.9 | 91.8 (permitted, lime idle; 21%) | 17 |
+| Farm microbes (not shown) | 1,030 | 310 | 67 (1.43 t/ha/y certain; 4%) | 963 |
+| Ocean iron (B; research only) | 140 | 28.8 | 19.7 (blooms sink well; 6%) | 120 |
+| Forest, documented Acre pasture (C) | 63.0 | 39.1 | 43.1 (no failure, low loss; 8%) | 20 |
+| Forest, best design, all Acre (C) | 48.2 | 30.8 | not priced | - |
+| Forest, cheapest modeled land, no site (C) | 24.1 | 14.6 | 16.4 (as Acre; 8%) | 8 |
 
-Wastewater's P10 exceeds its expected cost because the few large successes carry most of the tonnes.
+No documented class A row is at or below $20. Fermentation CO2 is plant-captured, not air capture, and counts only if the owner accepts it. No documented supply of it exists at $60 or less.
 
-The three "yes" rows at $20 are not passes. Fermentation CO2 is not air capture and counts only if the owner accepts it. A western Amazonas forest case is $36.5, with no land area found.
+## Done since the plan
 
-## The checks
+| Check | What it found | What is left |
+|---|---|---|
+| D1 ethanol running costs ([hub_e20](../hub_e20/README.md)) | ADM's cost report rebuilt: $75 (67-85). Red Trail 79, Blue Flint 77. Best design $47 at one very large unbuilt site, $36 with every saving; $20 rounds to zero | audited costs of one large site (C2); insurance, closure, registry assumed |
+| D2 pipeline fee (same) | a Texas tariff of $12.72, transport only; Nebraska plants $67-68 | the actual fee with storage |
+| D4 forest programmes ([forest_design](../forest_design/README.md)) | real programmes all-in $45-83; best design on documented land $48 ($37 where area is derived) | loss on paid land (D8) |
+| D3, web part ([alkali_bound](../alkali_bound/README.md)) | finding 2 | bulk registers |
+| Organic slurry ([slurry_e20](../slurry_e20/README.md)) | class A not proven; $333 on paper to $1,200 at a real site | nothing that reaches $20 |
 
-Cost is cash plus **paid** person time ($75 an hour, floor $1,000) [A]. For the checks marked "AI", a further AI session could do the work with no cash cost. "Chance" is of the check's own pass mark, not of $20: first the plan author's, then the checker's. **[N]** means the cited note gives the author's figure; **[A]** means the author judged it. Reasons and owner actions: [tests.csv](tests.csv).
+## What is left
 
-| Check, cost, time | Pass / stop mark | Chance: author; checker | Expected after pass / fail | Who can do it | Rank, re-based: author; checker |
-|---|---|---|---|---|---:|
-| **Desk** | | | | | |
-| D1 Gevo filings, Red Trail running costs; $1k, 1 day | $65 or less / $75 or more | 0.2 [A]; 0.03 | about 65 / 75 to 90 | AI | 1; 3 |
-| D2 Green Plains filings, pipeline fee; $1k, 1 day | fee $15 or less / $30 or more | 0.15 [A]; 0.01 | 53-56 / 73-89 | AI | 2; 5 |
-| D4 Filed costs of forest programmes; $2k, 1 week | two at $30 or less, all-in / none | 0.15 [A]; 0.07 | class C 20-30 / 53-96 | AI | 4; 2 |
-| D5 Person opens refused effluent files; $1k, days | load over 100,000 t/y / no larger | 0.02 [A]; 0.01 | about 86 or less / unchanged | owner opens files | 6; 6 |
-| D3 Register screen for larger alkaline streams; $5k, 2 months | a 200,000 t/y works / none over 32,200 | 0.03 [A]; 0.01 | 48 (20.0 at 600,000) / 497 | AI for web pages; download approval for registers | 8; 9 |
-| D6 Idle-lime paper trail; $9k, 1.5 months | 0.8 Mt/y and 2,000 ha / under 0.4 and 500 | 0.05 [N]; 0.05 | 92 humid / no site | AI for bulletins; download approval or $2k for images | 9; 8 |
-| **Needs contact: the owner's decision** | | | | | |
-| R1 Expert review of the whole study; $2k, weeks | headline error found / none | 0.5 [A]; 0.5 | direction unknown / firmer | contact, fee | 3; 1 |
-| C1 Ask a regulator about alkaline discharge; $1k | not a plain no / no | 0.4 [N]; 0.4 | Rosignano about 480 [C] / closed | contact | 5; 4 |
-| W1 Blind re-assay of archived trial soil, if any; $3k | gain reproduced / vanishes | 0.3 [A]; 0.08 | little change / toward 6,400 | contact, money | 7; 7 |
-| **Paid work** | | | | | |
-| P3 Outdoor lime boxes; $35k, 8 months | best 45% / under 40 t/ha/y | 0.45 [N]; 0.45 | lime 80-115 / no lower | money | 10; 10 |
-| P7 Engineering quote for a cheaper ethanol design; $50k | about $35 / near present | 0.05 [A]; 0.05 | 30-37 / 75 | contact, money | 11; 11 |
-| P5 Leachate column; $15k | 20 mmol/L / under 10 | 0.15 [N]; 0.15 | 175 / no lower | money | 12; 12 |
-| P8 Kiln or burial measurement, only if class B counts; $30k | $50 or less / no gain | 0.05 [A]; 0.03 | 36-90 / 85-157 | money | 13; 13 |
-| P4 Core a lime heap; $24k | fresh / carbonated | 0.75 [N]; 0.5 | 248 / no lower | money | 14; 14 |
-| P1 Titration year at Rosignano; $150k, 14 months | 100,000 t/y / 32,200 or less | 0.02 [A]; 0.002 | 86 / 497 | money | 15; 16 |
-| P6 Film-machine sheets and lagoon; $35k | both work / either fails | 0.06 [N]; 0.06 | 208 / no lower | money | 16; 15 |
-| P2 Split-field microbe trial; $770k, 2 seasons | gain 1.2 t/ha/y from silicate / none | 0.04 [N]; 0.04 | 67 at best-shown gain / closed | money | 17; 17 |
+Cost is cash plus paid time ($75 an hour, floor $1,000) [A]; "AI" work has no cash cost. "Chance" is of the check's own pass mark, not of $20. Details: [tests.csv](tests.csv).
 
-Effluent loads here are "net-equivalent": net tonnes before carbonate, acid and consent losses. One-to-one alkali is 1.5 times larger, so the site note's "about 50,000 t" is 32,200 here, and its 374,000 net t after losses is about 600,000 here.
+| Rank | Check, cost | Pass mark; chance | After a pass | Who |
+|---:|---|---|---|---|
+| 1 | R1 expert review, $2k | a headline error; 0.5 [A] | direction unknown | contact |
+| 2 | C2 operator's audited costs, $1k | $60 or less; 0.05 [A] | about $60 | contact |
+| 3 | D8 satellite studies of paid regrowth, $2k | a measured standing share; 0.1 [A] | forest $37-62 | AI |
+| 4 | C1 regulator question, $1k | not a plain no; 0.4 [N] | only matters with a large works | contact |
+| 5 | D7 acid use at Keqiao and Chinese soda works, $1k | 289,000 t; 0.03 [A] | about $50 | AI |
+| 6 | D5 open refused files, $1k | load over 100,000 t net-equivalent; 0.02 [A] | about $86 | owner |
+| 7 | W1 re-assay trial soil, $3k | gain reproduced; 0.3 [A] | little change | contact, money |
+| 8 | D6 idle-lime trail, $9k | 0.8 Mt/y idle; 0.05 [N] | $92 | owner (images) |
+| 9 | D3 bulk discharge registers, $5k | 289,000 t; 0.01 [A] | about $50 | owner (download) |
+| 10-17 | P3, P5, P8, P4, P7, P1, P6, P2: $15k-770k | see tests.csv | $30 to $270 | money |
 
-**What each group could still learn**
+**Who can do what**
 
-- **A further AI session, no contact, spending or download approval:** D1 (US regulator copies of Gevo's filings, not recorded as tried), D2, D4, and the web-page parts of D3 and D6. None can reach $20 for durable storage, except D3 in principle.
-- **The owner's approval or a few minutes of the owner's time:** bulk discharge registers for D3 and images for D6 (downloads); D5 (opening files that refuse machines).
-- **Contact or money:** R1, C1, W1 and all of P1-P8.
+- **An AI session, no contact, spending or download:** D7 and D8 (published pages only), and reading bulletins for D6. None can reach $20 for durable storage.
+- **The owner's approval or time:** D3 registers, D6 images and any satellite map data (downloads); D5 (files that refuse machines).
+- **Contact or money:** R1, C1, C2, W1 and all paid work.
 
-## How they are ranked
+## Ranking rule
 
-- **For $20:** chance of a class A, documented-site expected cost of $20 or less, per $1,000. Only R1 (0.0025) and D3 (0.002) score above zero on the author's chances [A]; the checker has R1 at 0.0015 and D3 at 0.0002.
-- **For a re-based target** (durable near $50-80, or short-lived near $20-30): chance of changing what the owner does, per $1,000. All judged here, so near scores mean little.
+- **For $20:** chance of a documented class A pass per $1,000. Only R1 (0.0025) and D3 (0.0002) score above zero [A]. The second session's check had R1 at 0.3%.
+- **For a re-based target:** chance of changing what the owner does, per $1,000. All judged here; near scores mean little.
 
-**Do not buy these for the $20 target; whatever they find, they cannot pass:**
-
-- **D1, D2:** Red Trail's capital alone is $23; a free pipeline would still leave $40.
-- **D4:** forests store for decades, not 1,000 years.
-- **D5, C1, P1:** Rosignano's best case is $27 with consent granted, and $20.5 even if every tonne of acid in its soda-unit table went to the outfall.
-- **D6, P3, P4, P5, P6:** their passes leave about $80-270. Some have paper best cases under $20 ($12.7-19.6), but only with every input favorable and no documented site.
-- **P7:** every design change together gives $24-31 on paper, and the lowest judged plausible is $30.
-- **P2, W1:** even a perfect test has about zero chance of $20 at expected prices [N].
-- **P8:** slash, biochar and buried wood are class B, and no short test shows 100 years.
+**Cannot produce a $20 pass, whatever they find:** C2 (capital alone is over $20), D8 (class C), D7 and C1 (at today's odds the size needed exceeds every sector ceiling), D5, D6, W1 and P1-P8.
 
 ## When to stop searching
 
-**Proposed rule [A]: stop broad searching for a durable $20 route now.** The grounds:
+**Proposed rule [A]: stop broad searching for a durable $20 route now.** Searches found no documented site; compressing and injecting at 1 Mt a year already costs about $31 before capture (the fermentation floor of $18 needs every input at its best); and tonight's checks closed the named openings. Model a new idea only if its carbon or reactive material is already collected or moved, its after-capture floor is under $20, and a named site has a best case of $20 or less.
 
-- Four searches and tonight's re-pricing found no documented site at an expected $20.
-- Floors are high. Compressing and injecting 1 Mt a year is expected to cost $30.7 before capture, so injecting routes need a different cost structure, not another candidate. In-place monitoring is $9.8 at 1 Mt and $18.5 at 0.1 Mt; after net factor and overhead that leaves $6.6 and nothing.
-- The cheapest durable or century-scale tonne found offered for sale is about $87 (biochar, class B).
+**What would reopen it** ([reopen.csv](reopen.csv)):
 
-Model a new idea only if it passes three desk gates: carbon or reactive material already collected or moved; after-capture floor under $20; a named site with a best case of $20 or less. D3 can run as a bounded last check.
-
-**What should reopen the search** ([reopen.csv](reopen.csv)). The plan named only the first, at 700,000 t.
-
-| Finding | Class | Expected cost |
-|---|---|---|
-| A named works destroying about 600,000 t/y of spare alkali with bought acid | A | 20.0 at today's consent odds; 17.8 at 700,000 |
-| A works of about 200,000 t/y that **already holds** unconditional consent | A | 19.9, just passing [C] |
-| An audited all-in cost, or an unsubsidized delivered price, at $20 or less for 1,000-year storage | A | as reported |
-| A trial showing 4.8 t CO2/ha/y from silicate on farmland (3.5 at 2 million ha) | not shown | 20 |
-| An idle reactive solid already moved on site, 1 Mt/y, taking up 126 kg CO2 per tonne (about 200 at expected monitoring costs); or organic slurry of 335 kg CO2/m3 at a disposal field | A | about 20 at central costs: reason to model, not a pass |
-| A fermentation plant with a disclosed all-in cost of $20 or less | A, plant CO2 | counts only if the owner accepts it; near $30 would move a re-based target only |
-| Iron blooms shown to sink reliably, with a legal route | B | 19.7 |
-| A named forest programme with an observed all-in cost of $20 or less and measured standing tonnes | C | as reported |
-
-**The first is close to impossible in the two sectors sized.** At the site note's alkali rates, 600,000 t needs a soda works making 7-28 Mt a year (Rosignano makes 0.68; the world makes 52 by this process) or at least 50 Mt of alumina (world 150) [D on N]. The second needs at least 2.4 Mt of soda ash. Other sectors were not sized.
+- A named works destroying 905,000 t CO2-eq of alkali a year with bought acid. **Not found in any sector examined, even on chemical ceilings.** Still unknown: acid use at Chinese works, the real consent odds, and site costs. At the lowest site costs one works would need only 337,000, under two ceilings, though no realistic reading reaches it.
+- A works of about 299,000 t CO2-eq that already holds unconditional consent.
+- An audited all-in cost, or unsubsidized delivered price, of $20 or less for 1,000-year storage.
+- A field trial showing 4.8 t CO2/ha/y from silicate.
+- Organic slurry is no longer a "model it" candidate. It would need both a sealed-cavern carbon balance showing class A and haul plus injection at about $1.3 per wet tonne.
+- Other conditions, including class B and C ones, are in the CSV.
 
 ## Limits
 
-- "After pass" figures come from sibling models, some for a different mark; D1 and D2 are simple arithmetic on them. "No lower": the note does not price the failure.
-- "Settled" rows rest on different chances (3% to 75% in the full file), so they do not rank the routes.
-- Red Trail is $74.7 in the rebuild and $77.0 in the corrected plant note. Supply at $75 is 0.66-0.8 Mt a year, zero at $50.
-- D4 is partly done: [the forest reconciliation](../replication/reconcile_forest/README.md) lists real programmes at $11-32, mostly omitting land or losses.
-- Chances marked [A] are one AI's judgment; changing them changes the order.
+- "Settled" rows rest on different chances, and three fermentation rows were not recomputed on the new figures.
+- Chances marked [A] are one AI's judgment. This update has not had a second check.
+- "After pass" figures come from sibling models, some for a different mark.
 
-Reproduce: `python3 -B tests_e20.py` writes `split.csv`, `tests.csv`, `reopen.csv` and `figures.csv`, which hold every number above with its source note.
+Reproduce: `python3 -B tests_e20.py` writes `split.csv`, `tests.csv`, `reopen.csv` and `figures.csv`, which hold the figures above with their source notes.
+
+## Update after tonight's desk checks (1 Jan 2027)
+
+| Item | Before | Now |
+|---|---|---|
+| D1, D2, D4 and D3's web part | open, ranked | done |
+| Fermentation, Red Trail | $74.7 | $78.6 (running costs read) |
+| Forest, documented Acre | $52.5; settled $35.6 | $63.0; settled $43.1 |
+| Real forest programmes | $11-32 partial | $11-31 partial; $45-83 all-in |
+| Works needed for $20 | 600,000 t net-equivalent | about 600,000 t/y net-equivalent (905,000 t CO2-eq); 200,000 (299,000) with clean consent |
+| Organic slurry | a candidate to model | priced; dropped |
+| Top five (author) | D1, D2, R1, D4, C1 | R1, C2, D8, C1, D7 |
+
+The second session's check below refers to the version before this update; its top five (R1, D4, D1, C1, D2) included checks now done. forest_design's own check, reported as running when the update was ordered, is now in that note and its corrected figures are used.
 
 ## Independent check (1 Jan 2027, second AI session)
 
@@ -148,3 +137,8 @@ Cross-note audit. The files above are unchanged.
 
 - (1 Jan 2027 session) **Forest figures moved.** The Acre row ($52.5 expected, settled $35.6) and '$11-32' predate the corrected [forest reconciliation](../replication/reconcile_forest/README.md): Acre $63 expected, real programmes $11-31 partial and roughly $19-52 all-in. The row was not recomputed.
 - (1 Jan 2027 session) 'Red Trail's capital alone is $23' includes assumed site studies; the [rebuild](../replication/fermentation/README.md) now gives $21.5.
+- (1 Jan 2027 session) **Size of a passing wastewater works, one conversion.** The sizes quoted for $20 are on three bases: 905,000 t CO2-eq a year of alkali destroyed, about 602,000 net-equivalent, and about 356,000 net at full grant (374,000 in the site note). The search for such a works has been done: the largest documented is 48,400 t CO2-eq and no sector reaches it, which makes it very unlikely, not proven absent ([size of the alkali resource](../alkali_bound/README.md)).
+
+**Later finding (1 Jan 2027):** The slurry range '$333 on paper to $1,200 at a real site' is now $333 to $1,120 ([slurry note](../slurry_e20/README.md)).
+
+**Later finding (1 Jan 2027):** [Consent precedents](../consent_e20/README.md) put full consent at 2%, lasting partial at 10% and none at 88% (here 3, 17 and 80%). Rosignano is then about $600 (not $497). The work sizes needed for $20 were computed at the earlier, kinder odds, so the true need is larger.

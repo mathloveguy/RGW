@@ -1,0 +1,100 @@
+route,input,form,mode_or_median,range
+fmnr,prog_once,tri,57,45 to 120
+fmnr,prog_year,tri,1,0 to 4
+fmnr,days,tri,14,10 to 20
+fmnr,wage,tri,2.9,2.0 to 3.5
+fmnr,mrv,tri,3,1 to 8
+fmnr,rate,ln,0.35,"95th/5th ratio 10, cap 1.5"
+fmnr,s,tri,0.5,0.2 to 0.85
+fmnr,leak,tri,0.05,0 to 0.2
+fmnr,h,ln,0.02,"95th/5th ratio 9, cap 0.25"
+fmnr,chance of no added carbon,weight,0.1,
+fmnr,chance land is never enrolled,weight,0.05,
+fmnr,chance of collapse (10 %/y extra loss from a random year),weight,0.15,
+silvo,prog_once,tri,1300,700 to 2500
+silvo,farm_year,tri,30,10 to 70
+silvo,mrv,tri,5,2 to 10
+silvo,ch4,tri,0.1,0 to 1.32
+silvo,rate,ln,1.2,"95th/5th ratio 9, cap 4.0"
+silvo,s,tri,0.2,0.05 to 0.45
+silvo,leak,tri,0.05,0 to 0.2
+silvo,h,ln,0.02,"95th/5th ratio 9, cap 0.25"
+silvo,chance of no added carbon,weight,0.05,
+silvo,chance land is never enrolled,weight,0.1,
+silvo,chance of collapse (10 %/y extra loss from a random year),weight,0.1,
+agrof,prog_once,tri,50,20 to 150
+agrof,prog_early,tri,35,8 to 70
+agrof,farm_once,tri,120,50 to 250
+agrof,farm_year,tri,15,0 to 50
+agrof,days,tri,8,3 to 15
+agrof,wage,tri,2.5,1.5 to 4
+agrof,mrv,tri,8,3 to 15
+agrof,rate,ln,1.0,"95th/5th ratio 9, cap 3.0"
+agrof,s,tri,0.45,0.2 to 0.7
+agrof,leak,tri,0.08,0 to 0.25
+agrof,h,ln,0.03,"95th/5th ratio 8, cap 0.25"
+agrof,chance of no added carbon,weight,0.05,
+agrof,chance land is never enrolled,weight,0.05,
+agrof,chance of collapse (10 %/y extra loss from a random year),weight,0.1,
+kenya,prog_once,tri,49,30 to 150
+kenya,farm_year,tri,10,0 to 40
+kenya,days,tri,8,3 to 20
+kenya,wage,tri,2.5,1.5 to 4
+kenya,mrv,tri,8,3 to 15
+kenya,rate,ln,0.37,"95th/5th ratio 6, cap 1.0"
+kenya,s,tri,0.5,0.3 to 0.8
+kenya,leak,tri,0.08,0 to 0.25
+kenya,h,ln,0.03,"95th/5th ratio 8, cap 0.25"
+kenya,chance of no added carbon,weight,0.1,
+kenya,chance land is never enrolled,weight,0.05,
+kenya,chance of collapse (10 %/y extra loss from a random year),weight,0.1,
+soil,prog_once,tri,50,30 to 150
+soil,prog_year,tri,4,1 to 10
+soil,farm_year,tri,10,0 to 40
+soil,days,tri,8,3 to 20
+soil,wage,tri,2.5,1.5 to 4
+soil,mrv,tri,10,3 to 20
+soil,life,tri,0.05,0 to 0.15
+soil,rate,ln,0.25,"95th/5th ratio 6, cap 0.8"
+soil,s,tri,0.5,0.3 to 0.8
+soil,leak,tri,0.1,0 to 0.3
+soil,h,ln,0.03,"95th/5th ratio 8, cap 0.25"
+soil,chance of no added carbon,weight,0.25,
+soil,chance land is never enrolled,weight,0.05,
+soil,chance of collapse (10 %/y extra loss from a random year),weight,0.1,
+graze,prog_once,tri,4,1 to 15
+graze,prog_year,tri,1.5,0.5 to 5
+graze,mrv,tri,0.6,0.2 to 2
+graze,rate,ln,0.15,"95th/5th ratio 8, cap 0.6"
+graze,s,tri,0.2,0 to 0.5
+graze,leak,tri,0.2,0 to 0.5
+graze,h,ln,0.03,"95th/5th ratio 8, cap 0.25"
+graze,chance of no added carbon,weight,0.5,
+graze,chance land is never enrolled,weight,0.0,
+graze,chance of collapse (10 %/y extra loss from a random year),weight,0.25,
+mangrove,prog_once,tri,650,450 to 1200
+mangrove,prog_year,tri,3,0 to 10
+mangrove,farm_once,tri,80,30 to 200
+mangrove,mrv,tri,8,3 to 20
+mangrove,success,tri,0.4,0.2 to 0.7
+mangrove,ch4,tri,0.67,0.2 to 1.5
+mangrove,rate,ln,1.8,"95th/5th ratio 6, cap 4.5"
+mangrove,s,tri,0.5,0.2 to 0.85
+mangrove,leak,tri,0.02,0 to 0.1
+mangrove,h,ln,0.015,"95th/5th ratio 9, cap 0.25"
+mangrove,chance of no added carbon,weight,0.0,
+mangrove,chance land is never enrolled,weight,0.0,
+mangrove,chance of collapse (10 %/y extra loss from a random year),weight,0.1,
+imperata,prog_once,tri,1250,700 to 2200
+imperata,prog_year,tri,45,15 to 100
+imperata,farm_year,tri,30,0 to 100
+imperata,mrv,tri,6,2 to 15
+imperata,ovh,tri,0.2,0.1 to 0.45
+imperata,life,tri,0.03,0.02 to 0.1
+imperata,rate,ln,2.0,"95th/5th ratio 5, cap 4.5"
+imperata,s,tri,0.2,0.05 to 0.5
+imperata,leak,tri,0.15,0.02 to 0.35
+imperata,h,ln,0.03,"95th/5th ratio 8, cap 0.25"
+imperata,chance of no added carbon,weight,0.05,
+imperata,chance land is never enrolled,weight,0.1,
+imperata,chance of collapse (10 %/y extra loss from a random year),weight,0.25,

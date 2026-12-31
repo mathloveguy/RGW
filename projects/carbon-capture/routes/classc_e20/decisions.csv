@@ -1,0 +1,5 @@
+route,expected_as_modeled,stop_in_year_5_where_no_gain,stop_in_year_5_at_best_cutoff,best_cutoff_as_multiple_of_median_gain,no_refusals,enroll_only_land_least_likely_to_regrow_anyway,no_collapse
+agrof,79.1,77.4,76.3,0.5,78.9,64.7,73.8
+fmnr,89.6,85.5,83.5,0.5,89.5,75.4,81.5
+silvo,96.7,95.7,95.7,0.25,94.5,80.9,90.2
+kenya,133,127,126,0.5,133,113,125

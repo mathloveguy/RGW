@@ -189,3 +189,14 @@ Another AI model, not an expert review.
 - Pasture is placed by 2007 cattle numbers, not a map of degraded land.
 - Pará pairs rent and growth independently, though its zones differ in both.
 - Only Acre, Amazonas and Pará were searched. Cheaper land elsewhere is not excluded.
+
+**Added 1 January 2027, after reading [forest_design](../../forest_design/README.md).** Humbo all-in is $33 (was $27: sourced land value, 11 years not 12, World Bank preparation cost) and COOPEAGRI $55 (was $52), both to the reporting date. That basis, and the "$19-52" above, omit later loss. On the basis used for Acre and Pará, counting only carbon standing at year 30, Humbo is $47, Khasi Hills $45 and COOPEAGRI $83; use these.
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- (1 Jan 2027 session) **Source audit.** The R$770 per hectare pasture lease has no stated period in the press source; reading it as per year is an assumption ([source audit](../../evidence/verification_e20/README.md)).
+- (1 Jan 2027 session) **Source audit.** Humbo's 181,650 t issued rests on a search extract only; the registry page was not read ([source audit](../../evidence/verification_e20/README.md)).
+
+**Later finding (1 Jan 2027):** 'At least $41' for 1,000-year renewal rests on this note's $24 modeled case. The later [design](../../forest_design/README.md) gives $38-46 on modeled land, at least about $71 on documented Acre land and $56-77 on a zone with derived area, all at 3% real.

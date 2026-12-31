@@ -1,0 +1,271 @@
+kind,deployment,weights,acid_credit,acid_usd_per_t_33pct,p_full,p_partial,share_left_out_partial,target_usd,expected_usd_per_net_t,chance_needed,expected_net_t_per_yr,p10,median,p90,share_no_removal,share_le_20,share_le_50,share_le_100
+expected,Rosignano,site note 3/17/80,strict,,0.03,0.17,0.2-0.6,,496,,762,594,no removal,no removal,0.827,0,0,0.00238
+expected,Rosignano,site note 3/17/80,avoided acid purchase counted (not the study's rule),0,0.03,0.17,0.2-0.6,,496,,762,594,no removal,no removal,0.827,0,0,0.00238
+expected,Rosignano,site note 3/17/80,avoided acid purchase counted (not the study's rule),18,0.03,0.17,0.2-0.6,,398,,762,494,no removal,no removal,0.827,0.00367,0.0103,0.017
+expected,Rosignano,site note 3/17/80,avoided acid purchase counted (not the study's rule),87.5,0.03,0.17,0.2-0.6,,21.1,,762,92.7,no removal,no removal,0.827,0.087,0.0927,0.101
+expected,Rosignano,site note 3/17/80,avoided acid purchase counted (not the study's rule),150,0.03,0.17,0.2-0.6,,-318,,762,-240,no removal,no removal,0.827,0.13,0.131,0.134
+expected,Rosignano,"first version, central 1/4/95",strict,,0.01,0.04,0.06-0.4,,924,,149,no removal,no removal,no removal,0.957,0,0,0.000805
+expected,Rosignano,"first version, central 1/4/95",avoided acid purchase counted (not the study's rule),0,0.01,0.04,0.06-0.4,,924,,149,no removal,no removal,no removal,0.957,0,0,0.000805
+expected,Rosignano,"first version, central 1/4/95",avoided acid purchase counted (not the study's rule),18,0.01,0.04,0.06-0.4,,827,,149,no removal,no removal,no removal,0.957,0.00135,0.00362,0.00564
+expected,Rosignano,"first version, central 1/4/95",avoided acid purchase counted (not the study's rule),87.5,0.01,0.04,0.06-0.4,,450,,149,no removal,no removal,no removal,0.957,0.0121,0.0131,0.0144
+expected,Rosignano,"first version, central 1/4/95",avoided acid purchase counted (not the study's rule),150,0.01,0.04,0.06-0.4,,110,,149,no removal,no removal,no removal,0.957,0.0211,0.0216,0.0226
+expected,Rosignano,"first version, low end 0.2/1/98.8",strict,,0.002,0.01,0.06-0.4,,2360,,33.5,no removal,no removal,no removal,0.989,0,0,0.000205
+expected,Rosignano,"first version, low end 0.2/1/98.8",avoided acid purchase counted (not the study's rule),0,0.002,0.01,0.06-0.4,,2360,,33.5,no removal,no removal,no removal,0.989,0,0,0.000205
+expected,Rosignano,"first version, low end 0.2/1/98.8",avoided acid purchase counted (not the study's rule),18,0.002,0.01,0.06-0.4,,2270,,33.5,no removal,no removal,no removal,0.989,0.00035,0.000755,0.00115
+expected,Rosignano,"first version, low end 0.2/1/98.8",avoided acid purchase counted (not the study's rule),87.5,0.002,0.01,0.06-0.4,,1890,,33.5,no removal,no removal,no removal,0.989,0.00258,0.0028,0.00329
+expected,Rosignano,"first version, low end 0.2/1/98.8",avoided acid purchase counted (not the study's rule),150,0.002,0.01,0.06-0.4,,1550,,33.5,no removal,no removal,no removal,0.989,0.00517,0.00532,0.00556
+expected,Rosignano,"first version, high end 3/12/85",strict,,0.03,0.12,0.06-0.4,,655,,448,1830,no removal,no removal,0.87,0,0,0.00238
+expected,Rosignano,"first version, high end 3/12/85",avoided acid purchase counted (not the study's rule),0,0.03,0.12,0.06-0.4,,655,,448,1830,no removal,no removal,0.87,0,0,0.00238
+expected,Rosignano,"first version, high end 3/12/85",avoided acid purchase counted (not the study's rule),18,0.03,0.12,0.06-0.4,,557,,448,1720,no removal,no removal,0.87,0.00367,0.0103,0.0162
+expected,Rosignano,"first version, high end 3/12/85",avoided acid purchase counted (not the study's rule),87.5,0.03,0.12,0.06-0.4,,180,,448,1290,no removal,no removal,0.87,0.036,0.0389,0.0437
+expected,Rosignano,"first version, high end 3/12/85",avoided acid purchase counted (not the study's rule),150,0.03,0.12,0.06-0.4,,-159,,448,959,no removal,no removal,0.87,0.0646,0.0663,0.0693
+expected,Rosignano,"first version, central, site note's share left out",strict,,0.01,0.04,0.2-0.6,,687,,202,no removal,no removal,no removal,0.957,0,0,0.000805
+expected,Rosignano,"first version, central, site note's share left out",avoided acid purchase counted (not the study's rule),0,0.01,0.04,0.2-0.6,,687,,202,no removal,no removal,no removal,0.957,0,0,0.000805
+expected,Rosignano,"first version, central, site note's share left out",avoided acid purchase counted (not the study's rule),18,0.01,0.04,0.2-0.6,,589,,202,no removal,no removal,no removal,0.957,0.00135,0.00362,0.00579
+expected,Rosignano,"first version, central, site note's share left out",avoided acid purchase counted (not the study's rule),87.5,0.01,0.04,0.2-0.6,,212,,202,no removal,no removal,no removal,0.957,0.0222,0.0236,0.0254
+expected,Rosignano,"first version, central, site note's share left out",avoided acid purchase counted (not the study's rule),150,0.01,0.04,0.2-0.6,,-127,,202,no removal,no removal,no removal,0.957,0.0318,0.0323,0.0329
+expected,Rosignano,"second session, central 2/10/88",strict,,0.02,0.1,0.06-0.6,,605,,412,4790,no removal,no removal,0.895,0,0,0.00153
+expected,Rosignano,"second session, central 2/10/88",avoided acid purchase counted (not the study's rule),0,0.02,0.1,0.06-0.6,,605,,412,4790,no removal,no removal,0.895,0,0,0.00153
+expected,Rosignano,"second session, central 2/10/88",avoided acid purchase counted (not the study's rule),18,0.02,0.1,0.06-0.6,,507,,412,4560,no removal,no removal,0.895,0.00248,0.0068,0.0111
+expected,Rosignano,"second session, central 2/10/88",avoided acid purchase counted (not the study's rule),87.5,0.02,0.1,0.06-0.6,,130,,412,3860,no removal,no removal,0.895,0.043,0.0454,0.0491
+expected,Rosignano,"second session, central 2/10/88",avoided acid purchase counted (not the study's rule),150,0.02,0.1,0.06-0.6,,-209,,412,3440,no removal,no removal,0.895,0.0634,0.0645,0.066
+expected,Rosignano,"second session, low end 0.3/3/96.7",strict,,0.003,0.03,0.06-0.6,,1130,,100,no removal,no removal,no removal,0.971,0,0,0.000275
+expected,Rosignano,"second session, low end 0.3/3/96.7",avoided acid purchase counted (not the study's rule),0,0.003,0.03,0.06-0.6,,1130,,100,no removal,no removal,no removal,0.971,0,0,0.000275
+expected,Rosignano,"second session, low end 0.3/3/96.7",avoided acid purchase counted (not the study's rule),18,0.003,0.03,0.06-0.6,,1030,,100,no removal,no removal,no removal,0.971,0.000475,0.00109,0.00176
+expected,Rosignano,"second session, low end 0.3/3/96.7",avoided acid purchase counted (not the study's rule),87.5,0.003,0.03,0.06-0.6,,652,,100,no removal,no removal,no removal,0.971,0.0107,0.0115,0.0124
+expected,Rosignano,"second session, low end 0.3/3/96.7",avoided acid purchase counted (not the study's rule),150,0.003,0.03,0.06-0.6,,313,,100,no removal,no removal,no removal,0.971,0.0166,0.0169,0.0174
+expected,Rosignano,"second session, high end 5/20/75",strict,,0.05,0.2,0.06-0.6,,500,,903,545,no removal,no removal,0.783,0,0,0.00417
+expected,Rosignano,"second session, high end 5/20/75",avoided acid purchase counted (not the study's rule),0,0.05,0.2,0.06-0.6,,500,,903,545,no removal,no removal,0.783,0,0,0.00417
+expected,Rosignano,"second session, high end 5/20/75",avoided acid purchase counted (not the study's rule),18,0.05,0.2,0.06-0.6,,403,,903,440,no removal,no removal,0.783,0.00609,0.0171,0.0275
+expected,Rosignano,"second session, high end 5/20/75",avoided acid purchase counted (not the study's rule),87.5,0.05,0.2,0.06-0.6,,25.8,,903,59.1,no removal,no removal,0.783,0.0934,0.0985,0.106
+expected,Rosignano,"second session, high end 5/20/75",avoided acid purchase counted (not the study's rule),150,0.05,0.2,0.06-0.6,,-313,,903,-271,no removal,no removal,0.783,0.134,0.136,0.14
+expected,Rosignano,"consent certain, partial (not E20)",strict,,0.0,1.0,0.06-0.4,,937,,1790,443,1270,no removal,0.129,0,0,0
+expected,Rosignano,"consent certain, partial (not E20)",avoided acid purchase counted (not the study's rule),0,0.0,1.0,0.06-0.4,,937,,1790,443,1270,no removal,0.129,0,0,0
+expected,Rosignano,"consent certain, partial (not E20)",avoided acid purchase counted (not the study's rule),18,0.0,1.0,0.06-0.4,,840,,1790,357,1180,no removal,0.129,0,0,4e-05
+expected,Rosignano,"consent certain, partial (not E20)",avoided acid purchase counted (not the study's rule),87.5,0.0,1.0,0.06-0.4,,462,,1790,-2.89,776,no removal,0.129,0.119,0.144,0.185
+expected,Rosignano,"consent certain, partial (not E20)",avoided acid purchase counted (not the study's rule),150,0.0,1.0,0.06-0.4,,123,,1790,-362,395,no removal,0.129,0.359,0.374,0.397
+expected,Rosignano,"consent certain, full (not E20)",strict,,1.0,0.0,0.06-0.4,,176,,7780,102,194,no removal,0.129,0,5e-06,0.09
+expected,Rosignano,"consent certain, full (not E20)",avoided acid purchase counted (not the study's rule),0,1.0,0.0,0.06-0.4,,176,,7780,102,194,no removal,0.129,0,5e-06,0.09
+expected,Rosignano,"consent certain, full (not E20)",avoided acid purchase counted (not the study's rule),18,1.0,0.0,0.06-0.4,,77.9,,7780,16.8,81.1,no removal,0.129,0.123,0.352,0.551
+expected,Rosignano,"consent certain, full (not E20)",avoided acid purchase counted (not the study's rule),87.5,1.0,0.0,0.06-0.4,,-299,,7780,-524,-254,no removal,0.129,0.741,0.741,0.741
+expected,Rosignano,"consent certain, full (not E20)",avoided acid purchase counted (not the study's rule),150,1.0,0.0,0.06-0.4,,-638,,7780,-1030,-526,no removal,0.129,0.741,0.741,0.741
+threshold,Rosignano,"full:partial 3:17, site note share",strict,,,,0.2-0.6,100,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 3:17, site note share",strict,,,,0.2-0.6,50,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 3:17, site note share",strict,,,,0.2-0.6,20,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 3:17, site note share",avoided acid purchase counted (not the study's rule),0,,,0.2-0.6,100,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 3:17, site note share",avoided acid purchase counted (not the study's rule),0,,,0.2-0.6,50,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 3:17, site note share",avoided acid purchase counted (not the study's rule),0,,,0.2-0.6,20,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 3:17, site note share",avoided acid purchase counted (not the study's rule),18,,,0.2-0.6,100,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 3:17, site note share",avoided acid purchase counted (not the study's rule),18,,,0.2-0.6,50,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 3:17, site note share",avoided acid purchase counted (not the study's rule),18,,,0.2-0.6,20,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 3:17, site note share",avoided acid purchase counted (not the study's rule),87.5,,,0.2-0.6,100,,0.1,,,,,,,,
+threshold,Rosignano,"full:partial 3:17, site note share",avoided acid purchase counted (not the study's rule),87.5,,,0.2-0.6,50,,0.147,,,,,,,,
+threshold,Rosignano,"full:partial 3:17, site note share",avoided acid purchase counted (not the study's rule),87.5,,,0.2-0.6,20,,0.203,,,,,,,,
+threshold,Rosignano,"full:partial 3:17, site note share",avoided acid purchase counted (not the study's rule),150,,,0.2-0.6,100,,0.0318,,,,,,,,
+threshold,Rosignano,"full:partial 3:17, site note share",avoided acid purchase counted (not the study's rule),150,,,0.2-0.6,50,,0.0354,,,,,,,,
+threshold,Rosignano,"full:partial 3:17, site note share",avoided acid purchase counted (not the study's rule),150,,,0.2-0.6,20,,0.0379,,,,,,,,
+threshold,Rosignano,"full:partial 1:4, first version's share",strict,,,,0.06-0.4,100,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 1:4, first version's share",strict,,,,0.06-0.4,50,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 1:4, first version's share",strict,,,,0.06-0.4,20,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 1:4, first version's share",avoided acid purchase counted (not the study's rule),0,,,0.06-0.4,100,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 1:4, first version's share",avoided acid purchase counted (not the study's rule),0,,,0.06-0.4,50,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 1:4, first version's share",avoided acid purchase counted (not the study's rule),0,,,0.06-0.4,20,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 1:4, first version's share",avoided acid purchase counted (not the study's rule),18,,,0.06-0.4,100,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 1:4, first version's share",avoided acid purchase counted (not the study's rule),18,,,0.06-0.4,50,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 1:4, first version's share",avoided acid purchase counted (not the study's rule),18,,,0.06-0.4,20,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 1:4, first version's share",avoided acid purchase counted (not the study's rule),87.5,,,0.06-0.4,100,,0.373,,,,,,,,
+threshold,Rosignano,"full:partial 1:4, first version's share",avoided acid purchase counted (not the study's rule),87.5,,,0.06-0.4,50,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 1:4, first version's share",avoided acid purchase counted (not the study's rule),87.5,,,0.06-0.4,20,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 1:4, first version's share",avoided acid purchase counted (not the study's rule),150,,,0.06-0.4,100,,0.0513,,,,,,,,
+threshold,Rosignano,"full:partial 1:4, first version's share",avoided acid purchase counted (not the study's rule),150,,,0.06-0.4,50,,0.0588,,,,,,,,
+threshold,Rosignano,"full:partial 1:4, first version's share",avoided acid purchase counted (not the study's rule),150,,,0.06-0.4,20,,0.0645,,,,,,,,
+threshold,Rosignano,"full:partial 1:5, second session's share",strict,,,,0.06-0.6,100,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 1:5, second session's share",strict,,,,0.06-0.6,50,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 1:5, second session's share",strict,,,,0.06-0.6,20,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 1:5, second session's share",avoided acid purchase counted (not the study's rule),0,,,0.06-0.6,100,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 1:5, second session's share",avoided acid purchase counted (not the study's rule),0,,,0.06-0.6,50,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 1:5, second session's share",avoided acid purchase counted (not the study's rule),0,,,0.06-0.6,20,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 1:5, second session's share",avoided acid purchase counted (not the study's rule),18,,,0.06-0.6,100,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 1:5, second session's share",avoided acid purchase counted (not the study's rule),18,,,0.06-0.6,50,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 1:5, second session's share",avoided acid purchase counted (not the study's rule),18,,,0.06-0.6,20,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,"full:partial 1:5, second session's share",avoided acid purchase counted (not the study's rule),87.5,,,0.06-0.6,100,,0.151,,,,,,,,
+threshold,Rosignano,"full:partial 1:5, second session's share",avoided acid purchase counted (not the study's rule),87.5,,,0.06-0.6,50,,0.266,,,,,,,,
+threshold,Rosignano,"full:partial 1:5, second session's share",avoided acid purchase counted (not the study's rule),87.5,,,0.06-0.6,20,,0.488,,,,,,,,
+threshold,Rosignano,"full:partial 1:5, second session's share",avoided acid purchase counted (not the study's rule),150,,,0.06-0.6,100,,0.0385,,,,,,,,
+threshold,Rosignano,"full:partial 1:5, second session's share",avoided acid purchase counted (not the study's rule),150,,,0.06-0.6,50,,0.0433,,,,,,,,
+threshold,Rosignano,"full:partial 1:5, second session's share",avoided acid purchase counted (not the study's rule),150,,,0.06-0.6,20,,0.0468,,,,,,,,
+threshold,Rosignano,partial only,strict,,,,0.06-0.4,100,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,partial only,strict,,,,0.06-0.4,50,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,partial only,strict,,,,0.06-0.4,20,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,partial only,avoided acid purchase counted (not the study's rule),0,,,0.06-0.4,100,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,partial only,avoided acid purchase counted (not the study's rule),0,,,0.06-0.4,50,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,partial only,avoided acid purchase counted (not the study's rule),0,,,0.06-0.4,20,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,partial only,avoided acid purchase counted (not the study's rule),18,,,0.06-0.4,100,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,partial only,avoided acid purchase counted (not the study's rule),18,,,0.06-0.4,50,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,partial only,avoided acid purchase counted (not the study's rule),18,,,0.06-0.4,20,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,partial only,avoided acid purchase counted (not the study's rule),87.5,,,0.06-0.4,100,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,partial only,avoided acid purchase counted (not the study's rule),87.5,,,0.06-0.4,50,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,partial only,avoided acid purchase counted (not the study's rule),87.5,,,0.06-0.4,20,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,partial only,avoided acid purchase counted (not the study's rule),150,,,0.06-0.4,100,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,partial only,avoided acid purchase counted (not the study's rule),150,,,0.06-0.4,50,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,partial only,avoided acid purchase counted (not the study's rule),150,,,0.06-0.4,20,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,full only,strict,,,,0.06-0.4,100,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,full only,strict,,,,0.06-0.4,50,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,full only,strict,,,,0.06-0.4,20,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,full only,avoided acid purchase counted (not the study's rule),0,,,0.06-0.4,100,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,full only,avoided acid purchase counted (not the study's rule),0,,,0.06-0.4,50,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,full only,avoided acid purchase counted (not the study's rule),0,,,0.06-0.4,20,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,full only,avoided acid purchase counted (not the study's rule),18,,,0.06-0.4,100,,0.26,,,,,,,,
+threshold,Rosignano,full only,avoided acid purchase counted (not the study's rule),18,,,0.06-0.4,50,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,full only,avoided acid purchase counted (not the study's rule),18,,,0.06-0.4,20,,never (above target even with consent certain),,,,,,,,
+threshold,Rosignano,full only,avoided acid purchase counted (not the study's rule),87.5,,,0.06-0.4,100,,0.0191,,,,,,,,
+threshold,Rosignano,full only,avoided acid purchase counted (not the study's rule),87.5,,,0.06-0.4,50,,0.0217,,,,,,,,
+threshold,Rosignano,full only,avoided acid purchase counted (not the study's rule),87.5,,,0.06-0.4,20,,0.0237,,,,,,,,
+threshold,Rosignano,full only,avoided acid purchase counted (not the study's rule),150,,,0.06-0.4,100,,0.0104,,,,,,,,
+threshold,Rosignano,full only,avoided acid purchase counted (not the study's rule),150,,,0.06-0.4,50,,0.0111,,,,,,,,
+threshold,Rosignano,full only,avoided acid purchase counted (not the study's rule),150,,,0.06-0.4,20,,0.0116,,,,,,,,
+acid price for $20,Rosignano,site note 3/17/80,avoided acid purchase counted (not the study's rule),87.7,0.03,0.17,0.2-0.6,20,,,,,,,,,,
+acid price for $20,Rosignano,"first version, central 1/4/95",avoided acid purchase counted (not the study's rule),167,0.01,0.04,0.06-0.4,20,,,,,,,,,,
+acid price for $20,Rosignano,"first version, low end 0.2/1/98.8",avoided acid purchase counted (not the study's rule),432,0.002,0.01,0.06-0.4,20,,,,,,,,,,
+acid price for $20,Rosignano,"first version, high end 3/12/85",avoided acid purchase counted (not the study's rule),117,0.03,0.12,0.06-0.4,20,,,,,,,,,,
+acid price for $20,Rosignano,"first version, central, site note's share left out",avoided acid purchase counted (not the study's rule),123,0.01,0.04,0.2-0.6,20,,,,,,,,,,
+acid price for $20,Rosignano,"second session, central 2/10/88",avoided acid purchase counted (not the study's rule),108,0.02,0.1,0.06-0.6,20,,,,,,,,,,
+acid price for $20,Rosignano,"second session, low end 0.3/3/96.7",avoided acid purchase counted (not the study's rule),204,0.003,0.03,0.06-0.6,20,,,,,,,,,,
+acid price for $20,Rosignano,"second session, high end 5/20/75",avoided acid purchase counted (not the study's rule),88.6,0.05,0.2,0.06-0.6,20,,,,,,,,,,
+acid price for $20,Rosignano,"consent certain, partial (not E20)",avoided acid purchase counted (not the study's rule),169,0.0,1.0,0.06-0.4,20,,,,,,,,,,
+acid price for $20,Rosignano,"consent certain, full (not E20)",avoided acid purchase counted (not the study's rule),28.7,1.0,0.0,0.06-0.4,20,,,,,,,,,,
+expected,"paper 200,000 t/y works",site note 3/17/80,strict,,0.03,0.17,0.2-0.6,,48.3,,11600,53.8,no removal,no removal,0.81,0.0146,0.0902,0.16
+expected,"paper 200,000 t/y works",site note 3/17/80,avoided acid purchase counted (not the study's rule),0,0.03,0.17,0.2-0.6,,48.3,,11600,53.8,no removal,no removal,0.81,0.0146,0.0902,0.16
+expected,"paper 200,000 t/y works",site note 3/17/80,avoided acid purchase counted (not the study's rule),18,0.03,0.17,0.2-0.6,,-49.1,,11600,-42.4,no removal,no removal,0.81,0.162,0.166,0.177
+expected,"paper 200,000 t/y works",site note 3/17/80,avoided acid purchase counted (not the study's rule),87.5,0.03,0.17,0.2-0.6,,-425,,11600,-357,no removal,no removal,0.81,0.162,0.166,0.177
+expected,"paper 200,000 t/y works",site note 3/17/80,avoided acid purchase counted (not the study's rule),150,0.03,0.17,0.2-0.6,,-763,,11600,-639,no removal,no removal,0.81,0.162,0.166,0.177
+expected,"paper 200,000 t/y works","first version, central 1/4/95",strict,,0.01,0.04,0.06-0.4,,78,,2280,no removal,no removal,no removal,0.953,0.00466,0.0131,0.0297
+expected,"paper 200,000 t/y works","first version, central 1/4/95",avoided acid purchase counted (not the study's rule),0,0.01,0.04,0.06-0.4,,78,,2280,no removal,no removal,no removal,0.953,0.00466,0.0131,0.0297
+expected,"paper 200,000 t/y works","first version, central 1/4/95",avoided acid purchase counted (not the study's rule),18,0.01,0.04,0.06-0.4,,-19.4,,2280,no removal,no removal,no removal,0.953,0.033,0.037,0.0403
+expected,"paper 200,000 t/y works","first version, central 1/4/95",avoided acid purchase counted (not the study's rule),87.5,0.01,0.04,0.06-0.4,,-396,,2280,no removal,no removal,no removal,0.953,0.0399,0.0411,0.042
+expected,"paper 200,000 t/y works","first version, central 1/4/95",avoided acid purchase counted (not the study's rule),150,0.01,0.04,0.06-0.4,,-734,,2280,no removal,no removal,no removal,0.953,0.0399,0.0411,0.042
+expected,"paper 200,000 t/y works","first version, low end 0.2/1/98.8",strict,,0.002,0.01,0.06-0.4,,179,,510,no removal,no removal,no removal,0.989,0.00094,0.00271,0.00675
+expected,"paper 200,000 t/y works","first version, low end 0.2/1/98.8",avoided acid purchase counted (not the study's rule),0,0.002,0.01,0.06-0.4,,179,,510,no removal,no removal,no removal,0.989,0.00094,0.00271,0.00675
+expected,"paper 200,000 t/y works","first version, low end 0.2/1/98.8",avoided acid purchase counted (not the study's rule),18,0.002,0.01,0.06-0.4,,81.8,,510,no removal,no removal,no removal,0.989,0.00774,0.00863,0.00941
+expected,"paper 200,000 t/y works","first version, low end 0.2/1/98.8",avoided acid purchase counted (not the study's rule),87.5,0.002,0.01,0.06-0.4,,-294,,510,no removal,no removal,no removal,0.989,0.00934,0.00958,0.00979
+expected,"paper 200,000 t/y works","first version, low end 0.2/1/98.8",avoided acid purchase counted (not the study's rule),150,0.002,0.01,0.06-0.4,,-632,,510,no removal,no removal,no removal,0.989,0.00934,0.00958,0.00979
+expected,"paper 200,000 t/y works","first version, high end 3/12/85",strict,,0.03,0.12,0.06-0.4,,59.2,,6840,117,no removal,no removal,0.857,0.0146,0.0396,0.0906
+expected,"paper 200,000 t/y works","first version, high end 3/12/85",avoided acid purchase counted (not the study's rule),0,0.03,0.12,0.06-0.4,,59.2,,6840,117,no removal,no removal,0.857,0.0146,0.0396,0.0906
+expected,"paper 200,000 t/y works","first version, high end 3/12/85",avoided acid purchase counted (not the study's rule),18,0.03,0.12,0.06-0.4,,-38.2,,6840,20.8,no removal,no removal,0.857,0.0997,0.112,0.122
+expected,"paper 200,000 t/y works","first version, high end 3/12/85",avoided acid purchase counted (not the study's rule),87.5,0.03,0.12,0.06-0.4,,-414,,6840,-290,no removal,no removal,0.857,0.121,0.124,0.127
+expected,"paper 200,000 t/y works","first version, high end 3/12/85",avoided acid purchase counted (not the study's rule),150,0.03,0.12,0.06-0.4,,-752,,6840,-545,no removal,no removal,0.857,0.121,0.124,0.127
+expected,"paper 200,000 t/y works","first version, central, site note's share left out",strict,,0.01,0.04,0.2-0.6,,60.9,,3090,no removal,no removal,no removal,0.953,0.00469,0.0234,0.0397
+expected,"paper 200,000 t/y works","first version, central, site note's share left out",avoided acid purchase counted (not the study's rule),0,0.01,0.04,0.2-0.6,,60.9,,3090,no removal,no removal,no removal,0.953,0.00469,0.0234,0.0397
+expected,"paper 200,000 t/y works","first version, central, site note's share left out",avoided acid purchase counted (not the study's rule),18,0.01,0.04,0.2-0.6,,-36.5,,3090,no removal,no removal,no removal,0.953,0.0399,0.0411,0.0438
+expected,"paper 200,000 t/y works","first version, central, site note's share left out",avoided acid purchase counted (not the study's rule),87.5,0.01,0.04,0.2-0.6,,-413,,3090,no removal,no removal,no removal,0.953,0.0399,0.0411,0.0438
+expected,"paper 200,000 t/y works","first version, central, site note's share left out",avoided acid purchase counted (not the study's rule),150,0.01,0.04,0.2-0.6,,-751,,3090,no removal,no removal,no removal,0.953,0.0399,0.0411,0.0438
+expected,"paper 200,000 t/y works","second session, central 2/10/88",strict,,0.02,0.1,0.06-0.6,,55.7,,6290,177,no removal,no removal,0.886,0.00954,0.045,0.082
+expected,"paper 200,000 t/y works","second session, central 2/10/88",avoided acid purchase counted (not the study's rule),0,0.02,0.1,0.06-0.6,,55.7,,6290,177,no removal,no removal,0.886,0.00954,0.045,0.082
+expected,"paper 200,000 t/y works","second session, central 2/10/88",avoided acid purchase counted (not the study's rule),18,0.02,0.1,0.06-0.6,,-41.7,,6290,88.3,no removal,no removal,0.886,0.0855,0.0926,0.102
+expected,"paper 200,000 t/y works","second session, central 2/10/88",avoided acid purchase counted (not the study's rule),87.5,0.02,0.1,0.06-0.6,,-418,,6290,60.5,no removal,no removal,0.886,0.0966,0.0991,0.104
+expected,"paper 200,000 t/y works","second session, central 2/10/88",avoided acid purchase counted (not the study's rule),150,0.02,0.1,0.06-0.6,,-756,,6290,60.5,no removal,no removal,0.886,0.0966,0.0991,0.104
+expected,"paper 200,000 t/y works","second session, low end 0.3/3/96.7",strict,,0.003,0.03,0.06-0.6,,93.5,,1530,no removal,no removal,no removal,0.969,0.00142,0.0108,0.0218
+expected,"paper 200,000 t/y works","second session, low end 0.3/3/96.7",avoided acid purchase counted (not the study's rule),0,0.003,0.03,0.06-0.6,,93.5,,1530,no removal,no removal,no removal,0.969,0.00142,0.0108,0.0218
+expected,"paper 200,000 t/y works","second session, low end 0.3/3/96.7",avoided acid purchase counted (not the study's rule),18,0.003,0.03,0.06-0.6,,-3.87,,1530,no removal,no removal,no removal,0.969,0.0233,0.025,0.0276
+expected,"paper 200,000 t/y works","second session, low end 0.3/3/96.7",avoided acid purchase counted (not the study's rule),87.5,0.003,0.03,0.06-0.6,,-380,,1530,no removal,no removal,no removal,0.969,0.0265,0.0269,0.0284
+expected,"paper 200,000 t/y works","second session, low end 0.3/3/96.7",avoided acid purchase counted (not the study's rule),150,0.003,0.03,0.06-0.6,,-718,,1530,no removal,no removal,no removal,0.969,0.0265,0.0269,0.0284
+expected,"paper 200,000 t/y works","second session, high end 5/20/75",strict,,0.05,0.2,0.06-0.6,,47.9,,13800,50.7,no removal,no removal,0.763,0.0248,0.0983,0.173
+expected,"paper 200,000 t/y works","second session, high end 5/20/75",avoided acid purchase counted (not the study's rule),0,0.05,0.2,0.06-0.6,,47.9,,13800,50.7,no removal,no removal,0.763,0.0248,0.0983,0.173
+expected,"paper 200,000 t/y works","second session, high end 5/20/75",avoided acid purchase counted (not the study's rule),18,0.05,0.2,0.06-0.6,,-49.5,,13800,-45.8,no removal,no removal,0.763,0.179,0.194,0.212
+expected,"paper 200,000 t/y works","second session, high end 5/20/75",avoided acid purchase counted (not the study's rule),87.5,0.05,0.2,0.06-0.6,,-426,,13800,-390,no removal,no removal,0.763,0.201,0.207,0.218
+expected,"paper 200,000 t/y works","second session, high end 5/20/75",avoided acid purchase counted (not the study's rule),150,0.05,0.2,0.06-0.6,,-764,,13800,-706,no removal,no removal,0.763,0.201,0.207,0.218
+expected,"paper 200,000 t/y works","consent certain, partial (not E20)",strict,,0.0,1.0,0.06-0.4,,85.2,,27300,48.1,96.5,394,0.0495,0,0.119,0.519
+expected,"paper 200,000 t/y works","consent certain, partial (not E20)",avoided acid purchase counted (not the study's rule),0,0.0,1.0,0.06-0.4,,85.2,,27300,48.1,96.5,394,0.0495,0,0.119,0.519
+expected,"paper 200,000 t/y works","consent certain, partial (not E20)",avoided acid purchase counted (not the study's rule),18,0.0,1.0,0.06-0.4,,-12.2,,27300,-62.8,-8.2,248,0.0495,0.629,0.702,0.786
+expected,"paper 200,000 t/y works","consent certain, partial (not E20)",avoided acid purchase counted (not the study's rule),87.5,0.0,1.0,0.06-0.4,,-388,,27300,-636,-324,221,0.0495,0.808,0.808,0.828
+expected,"paper 200,000 t/y works","consent certain, partial (not E20)",avoided acid purchase counted (not the study's rule),150,0.0,1.0,0.06-0.4,,-726,,27300,-1160,-604,221,0.0495,0.808,0.808,0.828
+expected,"paper 200,000 t/y works","consent certain, full (not E20)",strict,,1.0,0.0,0.06-0.4,,19.9,,119000,13.7,19.9,68.2,0.0495,0.504,0.846,0.936
+expected,"paper 200,000 t/y works","consent certain, full (not E20)",avoided acid purchase counted (not the study's rule),0,1.0,0.0,0.06-0.4,,19.9,,119000,13.7,19.9,68.2,0.0495,0.504,0.846,0.936
+expected,"paper 200,000 t/y works","consent certain, full (not E20)",avoided acid purchase counted (not the study's rule),18,1.0,0.0,0.06-0.4,,-77.5,,119000,-128,-65.6,41.9,0.0495,0.808,0.924,0.937
+expected,"paper 200,000 t/y works","consent certain, full (not E20)",avoided acid purchase counted (not the study's rule),87.5,1.0,0.0,0.06-0.4,,-454,,119000,-719,-380,41.9,0.0495,0.808,0.924,0.937
+expected,"paper 200,000 t/y works","consent certain, full (not E20)",avoided acid purchase counted (not the study's rule),150,1.0,0.0,0.06-0.4,,-792,,119000,-1250,-663,41.9,0.0495,0.808,0.924,0.937
+threshold,"paper 200,000 t/y works","full:partial 3:17, site note share",strict,,,,0.2-0.6,100,,0.0193,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 3:17, site note share",strict,,,,0.2-0.6,50,,0.153,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 3:17, site note share",strict,,,,0.2-0.6,20,,never (above target even with consent certain),,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 3:17, site note share",avoided acid purchase counted (not the study's rule),0,,,0.2-0.6,100,,0.0193,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 3:17, site note share",avoided acid purchase counted (not the study's rule),0,,,0.2-0.6,50,,0.153,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 3:17, site note share",avoided acid purchase counted (not the study's rule),0,,,0.2-0.6,20,,never (above target even with consent certain),,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 3:17, site note share",avoided acid purchase counted (not the study's rule),18,,,0.2-0.6,100,,0.00714,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 3:17, site note share",avoided acid purchase counted (not the study's rule),18,,,0.2-0.6,50,,0.0106,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 3:17, site note share",avoided acid purchase counted (not the study's rule),18,,,0.2-0.6,20,,0.0148,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 3:17, site note share",avoided acid purchase counted (not the study's rule),87.5,,,0.2-0.6,100,,0.00208,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 3:17, site note share",avoided acid purchase counted (not the study's rule),87.5,,,0.2-0.6,50,,0.0023,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 3:17, site note share",avoided acid purchase counted (not the study's rule),87.5,,,0.2-0.6,20,,0.00245,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 3:17, site note share",avoided acid purchase counted (not the study's rule),150,,,0.2-0.6,100,,0.00127,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 3:17, site note share",avoided acid purchase counted (not the study's rule),150,,,0.2-0.6,50,,0.00135,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 3:17, site note share",avoided acid purchase counted (not the study's rule),150,,,0.2-0.6,20,,0.0014,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:4, first version's share",strict,,,,0.06-0.4,100,,0.0281,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:4, first version's share",strict,,,,0.06-0.4,50,,never (above target even with consent certain),,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:4, first version's share",strict,,,,0.06-0.4,20,,never (above target even with consent certain),,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:4, first version's share",avoided acid purchase counted (not the study's rule),0,,,0.06-0.4,100,,0.0281,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:4, first version's share",avoided acid purchase counted (not the study's rule),0,,,0.06-0.4,50,,never (above target even with consent certain),,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:4, first version's share",avoided acid purchase counted (not the study's rule),0,,,0.06-0.4,20,,never (above target even with consent certain),,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:4, first version's share",avoided acid purchase counted (not the study's rule),18,,,0.06-0.4,100,,0.00955,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:4, first version's share",avoided acid purchase counted (not the study's rule),18,,,0.06-0.4,50,,0.0144,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:4, first version's share",avoided acid purchase counted (not the study's rule),18,,,0.06-0.4,20,,0.0208,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:4, first version's share",avoided acid purchase counted (not the study's rule),87.5,,,0.06-0.4,100,,0.00269,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:4, first version's share",avoided acid purchase counted (not the study's rule),87.5,,,0.06-0.4,50,,0.00298,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:4, first version's share",avoided acid purchase counted (not the study's rule),87.5,,,0.06-0.4,20,,0.00318,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:4, first version's share",avoided acid purchase counted (not the study's rule),150,,,0.06-0.4,100,,0.00164,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:4, first version's share",avoided acid purchase counted (not the study's rule),150,,,0.06-0.4,50,,0.00174,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:4, first version's share",avoided acid purchase counted (not the study's rule),150,,,0.06-0.4,20,,0.0018,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:5, second session's share",strict,,,,0.06-0.6,100,,0.0225,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:5, second session's share",strict,,,,0.06-0.6,50,,0.272,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:5, second session's share",strict,,,,0.06-0.6,20,,never (above target even with consent certain),,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:5, second session's share",avoided acid purchase counted (not the study's rule),0,,,0.06-0.6,100,,0.0225,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:5, second session's share",avoided acid purchase counted (not the study's rule),0,,,0.06-0.6,50,,0.272,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:5, second session's share",avoided acid purchase counted (not the study's rule),0,,,0.06-0.6,20,,never (above target even with consent certain),,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:5, second session's share",avoided acid purchase counted (not the study's rule),18,,,0.06-0.6,100,,0.00807,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:5, second session's share",avoided acid purchase counted (not the study's rule),18,,,0.06-0.6,50,,0.012,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:5, second session's share",avoided acid purchase counted (not the study's rule),18,,,0.06-0.6,20,,0.017,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:5, second session's share",avoided acid purchase counted (not the study's rule),87.5,,,0.06-0.6,100,,0.00232,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:5, second session's share",avoided acid purchase counted (not the study's rule),87.5,,,0.06-0.6,50,,0.00256,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:5, second session's share",avoided acid purchase counted (not the study's rule),87.5,,,0.06-0.6,20,,0.00274,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:5, second session's share",avoided acid purchase counted (not the study's rule),150,,,0.06-0.6,100,,0.00141,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:5, second session's share",avoided acid purchase counted (not the study's rule),150,,,0.06-0.6,50,,0.0015,,,,,,,,
+threshold,"paper 200,000 t/y works","full:partial 1:5, second session's share",avoided acid purchase counted (not the study's rule),150,,,0.06-0.6,20,,0.00156,,,,,,,,
+threshold,"paper 200,000 t/y works",partial only,strict,,,,0.06-0.4,100,,0.137,,,,,,,,
+threshold,"paper 200,000 t/y works",partial only,strict,,,,0.06-0.4,50,,never (above target even with consent certain),,,,,,,,
+threshold,"paper 200,000 t/y works",partial only,strict,,,,0.06-0.4,20,,never (above target even with consent certain),,,,,,,,
+threshold,"paper 200,000 t/y works",partial only,avoided acid purchase counted (not the study's rule),0,,,0.06-0.4,100,,0.137,,,,,,,,
+threshold,"paper 200,000 t/y works",partial only,avoided acid purchase counted (not the study's rule),0,,,0.06-0.4,50,,never (above target even with consent certain),,,,,,,,
+threshold,"paper 200,000 t/y works",partial only,avoided acid purchase counted (not the study's rule),0,,,0.06-0.4,20,,never (above target even with consent certain),,,,,,,,
+threshold,"paper 200,000 t/y works",partial only,avoided acid purchase counted (not the study's rule),18,,,0.06-0.4,100,,0.0205,,,,,,,,
+threshold,"paper 200,000 t/y works",partial only,avoided acid purchase counted (not the study's rule),18,,,0.06-0.4,50,,0.0364,,,,,,,,
+threshold,"paper 200,000 t/y works",partial only,avoided acid purchase counted (not the study's rule),18,,,0.06-0.4,20,,0.068,,,,,,,,
+threshold,"paper 200,000 t/y works",partial only,avoided acid purchase counted (not the study's rule),87.5,,,0.06-0.4,100,,0.0048,,,,,,,,
+threshold,"paper 200,000 t/y works",partial only,avoided acid purchase counted (not the study's rule),87.5,,,0.06-0.4,50,,0.00534,,,,,,,,
+threshold,"paper 200,000 t/y works",partial only,avoided acid purchase counted (not the study's rule),87.5,,,0.06-0.4,20,,0.00573,,,,,,,,
+threshold,"paper 200,000 t/y works",partial only,avoided acid purchase counted (not the study's rule),150,,,0.06-0.4,100,,0.00284,,,,,,,,
+threshold,"paper 200,000 t/y works",partial only,avoided acid purchase counted (not the study's rule),150,,,0.06-0.4,50,,0.00302,,,,,,,,
+threshold,"paper 200,000 t/y works",partial only,avoided acid purchase counted (not the study's rule),150,,,0.06-0.4,20,,0.00314,,,,,,,,
+threshold,"paper 200,000 t/y works",full only,strict,,,,0.06-0.4,100,,0.00672,,,,,,,,
+threshold,"paper 200,000 t/y works",full only,strict,,,,0.06-0.4,50,,0.0177,,,,,,,,
+threshold,"paper 200,000 t/y works",full only,strict,,,,0.06-0.4,20,,0.844,,,,,,,,
+threshold,"paper 200,000 t/y works",full only,avoided acid purchase counted (not the study's rule),0,,,0.06-0.4,100,,0.00672,,,,,,,,
+threshold,"paper 200,000 t/y works",full only,avoided acid purchase counted (not the study's rule),0,,,0.06-0.4,50,,0.0177,,,,,,,,
+threshold,"paper 200,000 t/y works",full only,avoided acid purchase counted (not the study's rule),0,,,0.06-0.4,20,,0.844,,,,,,,,
+threshold,"paper 200,000 t/y works",full only,avoided acid purchase counted (not the study's rule),18,,,0.06-0.4,100,,0.00304,,,,,,,,
+threshold,"paper 200,000 t/y works",full only,avoided acid purchase counted (not the study's rule),18,,,0.06-0.4,50,,0.00423,,,,,,,,
+threshold,"paper 200,000 t/y works",full only,avoided acid purchase counted (not the study's rule),18,,,0.06-0.4,20,,0.00552,,,,,,,,
+threshold,"paper 200,000 t/y works",full only,avoided acid purchase counted (not the study's rule),87.5,,,0.06-0.4,100,,0.000977,,,,,,,,
+threshold,"paper 200,000 t/y works",full only,avoided acid purchase counted (not the study's rule),87.5,,,0.06-0.4,50,,0.00107,,,,,,,,
+threshold,"paper 200,000 t/y works",full only,avoided acid purchase counted (not the study's rule),87.5,,,0.06-0.4,20,,0.00114,,,,,,,,
+threshold,"paper 200,000 t/y works",full only,avoided acid purchase counted (not the study's rule),150,,,0.06-0.4,100,,0.000607,,,,,,,,
+threshold,"paper 200,000 t/y works",full only,avoided acid purchase counted (not the study's rule),150,,,0.06-0.4,50,,0.000643,,,,,,,,
+threshold,"paper 200,000 t/y works",full only,avoided acid purchase counted (not the study's rule),150,,,0.06-0.4,20,,0.000667,,,,,,,,
+acid price for $20,"paper 200,000 t/y works",site note 3/17/80,avoided acid purchase counted (not the study's rule),5.23,0.03,0.17,0.2-0.6,20,,,,,,,,,,
+acid price for $20,"paper 200,000 t/y works","first version, central 1/4/95",avoided acid purchase counted (not the study's rule),10.7,0.01,0.04,0.06-0.4,20,,,,,,,,,,
+acid price for $20,"paper 200,000 t/y works","first version, low end 0.2/1/98.8",avoided acid purchase counted (not the study's rule),29.4,0.002,0.01,0.06-0.4,20,,,,,,,,,,
+acid price for $20,"paper 200,000 t/y works","first version, high end 3/12/85",avoided acid purchase counted (not the study's rule),7.24,0.03,0.12,0.06-0.4,20,,,,,,,,,,
+acid price for $20,"paper 200,000 t/y works","first version, central, site note's share left out",avoided acid purchase counted (not the study's rule),7.56,0.01,0.04,0.2-0.6,20,,,,,,,,,,
+acid price for $20,"paper 200,000 t/y works","second session, central 2/10/88",avoided acid purchase counted (not the study's rule),6.6,0.02,0.1,0.06-0.6,20,,,,,,,,,,
+acid price for $20,"paper 200,000 t/y works","second session, low end 0.3/3/96.7",avoided acid purchase counted (not the study's rule),13.6,0.003,0.03,0.06-0.6,20,,,,,,,,,,
+acid price for $20,"paper 200,000 t/y works","second session, high end 5/20/75",avoided acid purchase counted (not the study's rule),5.16,0.05,0.2,0.06-0.6,20,,,,,,,,,,
+acid price for $20,"paper 200,000 t/y works","consent certain, partial (not E20)",avoided acid purchase counted (not the study's rule),12,0.0,1.0,0.06-0.4,20,,,,,,,,,,
+acid price for $20,"paper 200,000 t/y works","consent certain, full (not E20)",avoided acid purchase counted (not the study's rule),-0.0185,1.0,0.0,0.06-0.4,20,,,,,,,,,,

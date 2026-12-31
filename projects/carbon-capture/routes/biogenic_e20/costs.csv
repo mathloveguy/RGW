@@ -2,7 +2,7 @@ plant,line,basis,usd_per_gross_t,usd_per_net_t
 rte,capital,reported spend (capital) and audited power,21.69,24.72
 rte,labour_maintenance,assumed,11.09,12.63
 rte,insurance_tax,assumed,5.78,6.59
-rte,power,audited kWh/t; price assumed,13.09,14.92
+rte,power,audited kWh/t; price assumed,14.76,16.82
 rte,consumables,assumed,0.57,0.65
 rte,injection_monitoring,assumed,4.63,5.28
 rte,post_injection_care,assumed,1.87,2.13
@@ -12,11 +12,11 @@ rte,registry,assumed,1.57,1.78
 rte,decommissioning,assumed,0.85,0.97
 rte,remediation,assumed,2.11,2.41
 rte,transport_storage_fee,"ASSUMED: fee not public, no source",0.00,0.00
-rte,TOTAL,,67.62,77.04
+rte,TOTAL,,69.28,78.94
 bf,capital,reported total investment,28.87,31.35
 bf,labour_maintenance,assumed,14.76,16.03
 bf,insurance_tax,assumed,7.69,8.36
-bf,power,assumed,8.71,9.46
+bf,power,assumed,9.82,10.67
 bf,consumables,assumed,0.57,0.62
 bf,injection_monitoring,assumed,4.46,4.84
 bf,post_injection_care,assumed,1.83,1.99
@@ -26,21 +26,21 @@ bf,registry,assumed,1.57,1.70
 bf,decommissioning,assumed,1.14,1.23
 bf,remediation,assumed,1.97,2.14
 bf,transport_storage_fee,"ASSUMED: fee not public, no source",0.00,0.00
-bf,TOTAL,,75.83,82.34
-adm,capital,reported project value,31.29,33.81
-adm,labour_maintenance,assumed,15.98,17.27
-adm,insurance_tax,assumed,8.34,9.02
+bf,TOTAL,,76.94,83.55
+adm,capital,reported project value,29.41,31.78
+adm,labour_maintenance,"reported operation, DOE final report; modelled power taken out of upkeep",7.46,8.06
+adm,insurance_tax,assumed,7.84,8.48
 adm,power,assumed,8.12,8.78
-adm,consumables,assumed,0.57,0.61
-adm,injection_monitoring,assumed,2.08,2.25
+adm,consumables,assumed,0.00,0.00
+adm,injection_monitoring,"reported operation, DOE final report; modelled power taken out of upkeep",1.73,1.87
 adm,post_injection_care,scaled from EPA-reviewed estimate (PureField),2.79,3.02
 adm,financial_assurance,assumed,2.32,2.51
 adm,land_pore_space,assumed,1.25,1.35
 adm,registry,assumed,1.57,1.69
-adm,decommissioning,assumed,1.23,1.33
+adm,decommissioning,assumed,1.16,1.25
 adm,remediation,assumed,0.57,0.61
 adm,transport_storage_fee,"ASSUMED: fee not public, no source",0.00,0.00
-adm,TOTAL,,76.11,82.26
+adm,TOTAL,,64.21,69.39
 pf,capital,modelled,25.73,28.19
 pf,labour_maintenance,assumed,13.15,14.41
 pf,insurance_tax,assumed,6.86,7.52

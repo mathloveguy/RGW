@@ -1,0 +1,49 @@
+key,url,what_was_read,date_opened,status
+ggw_brief,https://a.storyblok.com/f/294528925021651/x/ed1cb6db43/why-it-pays-to-invest-in-assisted-natural-regeneration-in-great-green-wall-countries-project-brief.pdf,"whole PDF (CIFOR-ICRAF brief 2026): EUR 7M, 140,000 ha, EUR 50/ha, 10-20 days/ha/y, spontaneous adoption, 61 vs 14 trees/ha",2027-01-01,opened
+chomba,https://www.frontiersin.org/journals/forests-and-global-change/articles/10.3389/ffgc.2020.571679/full,"review of FMNR, first 100,000 characters via fetch tool: no measured FMNR carbon; 12-16 more trees/ha; parkland proxy 0.5 t C/ha/y; USD 20/ha is expert opinion",2027-01-01,opened
+cardinael,https://iopscience.iop.org/article/10.1088/1748-9326/aaeb5f,"Tables 2 and 3 via fetch tool: parkland, silvopasture, alley cropping rates; check: dry African parkland 0.59 above + 0.21 below ground t C/ha/y at 152 trees/ha (7 observations)",2027-01-01,opened
+cardinael_copy,https://www.chairedi.fsaa.ulaval.ca/fileadmin/Fichiers/Entente_FAO-UL/Cardinael2018_Revisiting_IPCC_Tier_1_coefficients_for_soil_organic_and_biomass_carbon_storage_in_agroforestry_systems.pdf,404,2027-01-01,could_not_open
+luedeling,https://ideas.repec.org/a/spr/climat/v115y2012i3p443-461.html,abstract page opened by the independent check: total system carbon rises 0.4 t C/ha/y in modeled new parklands,2027-01-01,opened
+tucker2023,https://science.nasa.gov/svs/continental-scale-carbon-stocks-of-individual-trees-in-african-drylands/,"page opened, no averages on it; 63-98 kg C per tree seen only in a search extract [U]",2027-01-01,opened
+tbi_niger,https://fire-smart-landscapes.tropenbos.org/file.php/2552/tbi-niger-fmnr-review-web-lo-final.pdf,503,2027-01-01,could_not_open
+jpal_niger,https://www.povertyactionlab.org/node/8136167,"page opened by the independent check: randomized FMNR and land-rights trial, sample 3,000 farmers; no results used",2027-01-01,opened
+uk_sps_bc,https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/65631/7069-business-case-and-intervention-summary-silvopastor.pdf,"UK business case: GBP 540/ha, 27,975 ha, carbon factors (modeled), annex methane; check: annex per-hectare balance, scattered trees fix 2.8 t C, livestock gases rise from 0.658 to 1.974 t CO2e/ha/y (modeled)",2027-01-01,opened
+uk_sps_review,https://assets.publishing.service.gov.uk/media/5a8187fee5274a2e8ab547d1/SPS_annual_review_2013_2014.pdf,"annual review: project cost table USD 37.1M, targets",2027-01-01,opened
+wb_sps_icr,https://documents.worldbank.org/en/publication/documents-reports/documentdetail/882481609960019945,403,2027-01-01,could_not_open
+wb_sps_icr_gef,https://www.gefieo.org/sites/default/files/documents/projects/tes/3574-terminal-evaluation.pdf,404 (not retried elsewhere),2027-01-01,could_not_open
+wb_sps_results,https://www.worldbank.org/en/results/2021/03/01/enhancing-environmental-services-in-colombia,"page opened by the independent check: 38,390 ha turned to silvopasture, 100,522 ha in all, 1,565,026 t CO2e, stocking about 15 %, 65 % of conversion in two lowland regions mostly by natural regeneration of scattered trees",2027-01-01,opened
+yale_sps,https://e360.yale.edu/features/in_the_pastures_of_colombia_cows_crops_and_timber_coexist,"article opened by the independent check: USD 1,000-2,000/ha to plant intensive silvopasture",2027-01-01,opened
+fao_silvo,https://fao.org/4/i1880e/i1880e06.pdf,"pasture and silvopasture soil carbon, chronic stock differences (context)",2027-01-01,opened
+tgb2023,https://cotap.org/wp-content/uploads/2025/10/Uganda-Annual-Report-2023.pdf,"Trees for Global Benefits 2023: area, operating costs, tree systems, forward-issued tonnes; check: Table 11b, monitored area 811.53 ha interplanting, 82.42 ha boundary, 8,879 ha woodlots",2027-01-01,opened
+vi_case,https://assets.publishing.service.gov.uk/media/57a08a94ed915d3cfd000834/AfricanAgCarbon-CaseStudy-ViAgroforestry.pdf,"Kenya Agricultural Carbon Project case study: budget, area, modeled tonnes; check: planned 1.37 t CO2e/ha/y (trees and soil), Table 2 cost USD 1.46 M",2027-01-01,opened
+kacp_salm,https://www.worldbank.org/content/dam/Worldbank/document/Climate/Climate-Finance-Projects-briefs/Kenya-SALM.pdf,"World Bank brief: 45,000 ha, 25,000 t CO2",2027-01-01,opened
+kacp_nyberg,https://mdpi.com/2073-445X/9/10/389,"adoption on project and control farms; trees 86 vs 48; no soil carbon measured (first 100,000 characters)",2027-01-01,opened
+tist_case,https://assets.publishing.service.gov.uk/media/57a08a8e40f0b64974000662/AfricanAgCarbon-CaseStudy-Tist.pdf,"TIST budget, payments, claimed tonnes",2027-01-01,opened
+tist_mr,https://www.cooleffect.org/lib/content/wp-content/uploads/2021/01/TIST-KE-PD-VCS-001k-App10-Verif-02-Monitoring-Rpt-160323.pdf,"monitoring report: tree counts, 354 ha groves, removals, method (context, not priced: woodlots)",2027-01-01,opened
+anu_accu,https://law.anu.edu.au/files/2025-04/ACCU%20Soil%20C%20method%20submission%2011%20April%202025%20%28final%29.pdf,"submission quoting observed soil gains 0.2-0.3 t C/ha/y cropping, 0.1-0.3 grazing",2027-01-01,opened
+pnnl_cc,https://www.pnnl.gov/publications/meta-analysis-global-cropland-soil-carbon-changes-due-cover-cropping,abstract: cover crops 0.56 t C/ha/y,2027-01-01,opened
+wb_mrv,https://documents1.worldbank.org/curated/en/948041625049766862/pdf/Soil-Organic-Carbon-MRV-Sourcebook-for-Agricultural-Landscapes.pdf,downloaded; no cost per hectare found,2027-01-01,opened
+zimbabwe_ca,https://soil.copernicus.org/articles/10/151/2024/,search extract: no full-profile gain after 8 years [U],2027-01-01,search_only
+ti_nrt,https://www.transparency.org/projects/climate-governance-integrity-programme/climate-corruption-atlas/kenyas-soil-carbon-offset-scheme-accused-of-indigenous-land-dispossession,search extract: about 1.9 Mha [U],2027-01-01,search_only
+mongabay_nrt,https://news.mongabay.com/2023/03/carbon-credits-from-award-winning-kenyan-offset-suspended-by-verra/,"article opened by the independent check: 1.9 Mha, 50 Mt over 30 years claimed, credits suspended March 2023, soil samples unreleased",2027-01-01,opened
+planvivo_ethiotrees,https://s3.eu-west-2.amazonaws.com/assets.planvivo.org/documents/ethiotrees-annual-report-2024-2025.pdf,403 (also the 2020-21 report); not retried,2027-01-01,could_not_open
+mekuria_pmc,https://pmc.ncbi.nlm.nih.gov/articles/PMC6580272,bot check; not retried,2027-01-01,could_not_open
+exclosure_kul,https://lirias.kuleuven.be/retrieve/577762,exclosure carbon 39 t C/ha with 8 above ground (context),2027-01-01,opened
+exclosure_mu,https://journal.mu.edu.et/index.php/ityopis/article/download/1055/633,downloaded; no guard cost found,2027-01-01,opened
+hakai,https://hakaimagazine.com/features/the-social-cost-of-carbon-credits/,"Senegal mangroves: USD 4.4M over 20 years, 10,410 ha, day wage about USD 3, payment per hectare",2027-01-01,opened
+reddmonitor_ghost,https://reddmonitor.substack.com/p/ghost-carbon-how-the-livelihoods,"advocacy article citing verification reports and researchers: 18-20% survival, 36% plots failed, 96% spontaneous regrowth in Saloum",2027-01-01,opened
+e360_mangrove,https://e360.yale.edu/features/african_mangroves_blue_carbon_win_for_climate_and_for_people,"2016: nearly 142,000 verified credits, 1.5M forecast",2027-01-01,opened
+livelihoods,https://livelihoods.eu/?p=74,"about 10,000 ha, 500,000 t expected",2027-01-01,opened
+song2023,https://www.nature.com/articles/s41467-023-36477-1.pdf,"restored mangrove carbon by age, 379 sites (chronosequence)",2027-01-01,opened
+fao_anr,https://fao.org/4/i1734e/i1734e00.pdf,Table 1 ANR cost USD 579/ha; one ANR site 123 vs 56 t C/ha after 20 years,2027-01-01,opened
+yassir,https://edepot.wur.nl/218713,thesis abstract: Imperata turns to secondary forest if not burned,2027-01-01,opened
+pao_ngp,https://wgea.org/wp-content/uploads/formidable/2/pao-2019-01_ngp.pdf,Philippines audit: fire a leading cause of loss; survival declines,2027-01-01,opened
+wages,https://wageindicator.org/en-ke/work-in-kenya/minimum-wage/2230-agricultural-industry,"search extracts: Kenya farm minimum about USD 2.6/day, Niger casual about USD 2.9 [U]",2027-01-01,search_only
+verra_fee,https://verra.org/verra-releases-updated-fee-schedule/,search extract: levy USD 0.23/t [U; value as in forest_design],2027-01-01,search_only
+forest_design,../forest_design/README.md,comparison and method,2027-01-01,opened
+renewal_note,../renewal/renewal.py,"1,000-year arithmetic (restated, not imported)",2027-01-01,opened
+fews_niger,https://fews.net/west-africa/niger/food-security-outlook/june-2023,"read by the independent check: farm labour income comparable to the average of 1,500-2,000 CFA a day for sowing and ploughing; region not separated",2027-01-01,opened
+grazing_au,https://era.daf.qld.gov.au/id/eprint/12647/1/1-s2.0-S0301479723019345-main.pdf,"McDonald et al. 2023, abstract: no significant effect of stocking intensity or method on soil carbon in Australia",2027-01-01,opened
+grazing_meta,https://hal.archives-ouvertes.fr/hal-03608182,"2022 worldwide meta-analysis, abstract: 235 sites; controlled high-density grazing +21 % soil carbon content",2027-01-01,opened
+reddmonitor_nrt,https://reddmonitor.substack.com/p/crooked-carbon-business-northern,"advocacy site, Nov 2025: second suspension in May 2025; January 2025 court ruling on two conservancies",2027-01-01,opened
+verra_nrt,https://verra.org/program-notice/update-northern-kenya-grassland-carbon-project/,notice: project on hold and credit issue suspended during review; no result given,2027-01-01,opened

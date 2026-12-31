@@ -1,0 +1,47 @@
+deployment,change,before_usd_per_net_t,after_usd_per_net_t,saving,tag
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y",gross at its favourable end,291,244,47.7,D
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y",crew_m at its favourable end,291,246,45.9,D
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y",haul_km at its favourable end,291,256,35.4,D
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y",capital_m at its favourable end,291,257,34.3,D
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y",haul_rate at its favourable end,291,265,26.4,D
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y",cf_stored at its favourable end,291,276,15.5,D
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y",brine_m3 at its favourable end,291,277,14.1,D
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y",brine_usd at its favourable end,291,278,13.2,D
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y",emis at its favourable end,291,282,9.41,D
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y",prep at its favourable end,291,284,7.07,D
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y",mrv at its favourable end,291,285,6.71,D
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y",gas_loss at its favourable end,291,285,6.4,D
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y",closure at its favourable end,291,289,2.48,D
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y",150000 wet t/y through the same plant and crew (assumed possible),291,215,76.8,D on A
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y",300000 wet t/y through the same plant and crew (assumed possible),291,174,117,D on A
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y",class A ruled certain (expected),840,420,420,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day",days at its favourable end,664,580,84.3,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day",one_off at its favourable end,664,602,61.5,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day",ts at its favourable end,664,603,61.3,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day",short_t_day at its favourable end,664,605,58.9,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day",sludge at its favourable end,664,612,51.5,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day",c_ts at its favourable end,664,615,49.3,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day",struct_month_09 at its favourable end,664,624,39.5,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day",cf_stored at its favourable end,664,629,34.5,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day",capital_m at its favourable end,664,644,20.2,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day",extra_m at its favourable end,664,648,16.2,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day",emis at its favourable end,664,649,14.7,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day",gas_loss at its favourable end,664,650,14.3,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day",mrv at its favourable end,664,657,6.71,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day",fee_month_09 at its favourable end,664,664,0,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day",class A ruled certain (expected),1120,785,337,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",cavern at its favourable end,125,97.1,28.1,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",gross at its favourable end,125,111,13.8,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",capital_m at its favourable end,125,114,10.8,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",haul_km at its favourable end,125,116,9.38,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",brine_m3 at its favourable end,125,118,7.5,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",cf_stored at its favourable end,125,119,6.38,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",prep at its favourable end,125,119,6.25,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",crew_m at its favourable end,125,119,6.25,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",mrv at its favourable end,125,121,4.29,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",haul_rate at its favourable end,125,121,4.25,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",brine_usd at its favourable end,125,121,4.12,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",gas_loss at its favourable end,125,123,2.64,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",emis at its favourable end,125,123,2.64,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",closure at its favourable end,125,123,2.19,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",class A ruled certain (expected),333,183,150,D

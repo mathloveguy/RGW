@@ -1,4 +1,5 @@
 key,url,what_was_read,date_opened,status
+adm_final,https://www.osti.gov/servlets/purl/2315702,Table 1 (page image): $208.3M is capital plus $43.1M operation; Table 2 yearly tonnes (1 Jan 2027),2026-12-31,opened
 puro_2025,https://carbonmeld.com/docs/red-trail-energy-llc-e3a0d8/7a2c1b17083c044d.pdf,"Red Trail output audit, Puro, 27 Feb 2025: tables 2 and 4, allocation text",2026-12-31,opened
 rte_plan,https://www.epa.gov/system/files/documents/2022-04/rtemrvplan.pdf,"MRV plan: 180,000 t/y, 20 y injection, 10 y care, 2-mile flowline",2026-12-31,opened
 bf_plan,https://www.epa.gov/system/files/documents/2023-06/bfscmrvplan.pdf,"project description: 200,000 t/y, 3-mile flowline, 20 y + 10 y",2026-12-31,opened

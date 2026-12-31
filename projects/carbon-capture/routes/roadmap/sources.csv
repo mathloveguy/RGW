@@ -24,7 +24,7 @@ microbial,../microbial/README.md,read through frontier and tests only (repositor
 airlab,../../airlab/README.md,published version of 30 Dec 2026: plant results (repository note),2026-12-31,opened
 bench,../../airlab/bench/README.md,published version: graft E thresholds (repository note),2026-12-31,opened
 factory,../../airlab/factory/README.md,"published version: $12.44/kg, $9.97/t (repository note)",2026-12-31,opened
-referee,workspace/claude/dac5/referee.md,AI referee's report on the summary (repository note),2026-12-31,opened
+referee,not in the repository,"AI referee's report on the summary, kept outside the repository",2026-12-31,opened
 eisenberger2024,https://arxiv.org/pdf/2411.15369,"preprint: 200 Pa contactor + 200 Pa routing, 5 m/s, 80% fan: 300 kWh/t for fans; about 400 with vacuum",2026-12-31,opened
 netl_qgess,https://netl.doe.gov/projects/files/QGESSCostEstMethodforNETLAssessmentsofPowerPlantPerformance_022621.pdf,Exhibit 3-7: TASC/TOC real 1.093 for a 3-year build (includes financing and escalation during construction),2026-12-31,opened
 keith2018,https://davidkeith.earth/wp-content/uploads/2023/10/Keith-et-al.-2018-A-Process-for-Capturing-CO2-from-the-Atmosphere.pdf,capital recovery factor is applied to overnight capital cost: no interest during construction,2026-12-31,opened

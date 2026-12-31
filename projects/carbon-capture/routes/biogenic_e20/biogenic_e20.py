@@ -22,7 +22,7 @@ ROUTE = "biogenic point source storage (fermentation CO2, not direct air capture
 PLANTS = [
  ("adm", "ADM Decatur (CCS2)", "IL, US", "injecting; paused Sep 2024 to Aug 2025", "2011 pilot; 2017",
   "1,000,000 [S]", "about 1 Mt 2011-14 and 3.8 Mt 2017 on, almost 5 Mt [S]; Class VI 2017-21 = 2.52 Mt [D]",
-  "$208M project, includes research [S, first-pass note]", "on site [S]", "Mt. Simon", "not found [U]",
+  "$165M capital; $208M total includes $43M of 2017-22 operation [S, DOE final report]", "on site [S]", "Mt. Simon", "not found [U]",
   "removal offered via Super6 [U]", "S", "adm_deck;epa_supply;first_note"),
  ("rte", "Red Trail Energy (Gevo North Dakota)", "Richardton ND, US", "injecting", "June 2022", "180,000 [S]",
   "about 180,000 captured, 157,592 net, Jun 2022-Jul 2023; 253,444 Aug 2023-Jan 2025 [S]; 112,602 Feb-Sep 2025 and 136,950 Jan-Sep 2026 [U]",
@@ -118,7 +118,9 @@ def draw(r, key, common):
     elif kind == "bf":
         x["capex"] = d25(60e6, 2023) * tri(r, 0.95, 1.00, 1.15)
     elif kind == "adm":
-        x["capex"] = d25(208e6, 2014) * tri(r, 0.70, 0.90, 1.05)       # value includes research; 2014 dollars [A]
+        # $208.3M in the final report is capital AND 2017-22 operation; capital is $165.2M, of which $141.9M
+        # without donated software and a training building (Table 1 [S]); 2014 dollar year [A]
+        x["capex"] = d25(165.15e6, 2014) * tri(r, 0.86, 0.93, 1.00)
     elif kind == "gp":
         x["capex"] = 130e6 * tri(r, 0.97, 1.00, 1.15)
     else:  # scaled from reported plants: $240 per t/y at 200,000 t/y, size exponent 0.65
@@ -152,6 +154,16 @@ def draw(r, key, common):
         x["nf"] = tri(r, *m["nf"])
     else:
         x["nf"] = 1 - x["kwh"] * common["grid"] / 1000 - tri(r, 0.005, 0.01, 0.025)
+    if key in ("rte", "bf"):   # Red Trail's filings imply $66-95/MWh ($12-18 per t captured, ../hub_e20) [D]
+        x["price"] = common["price"] + 9
+    if kind == "adm":          # running cost as reported (Table 1 [S]) in place of assumed upkeep and monitoring
+        v = common["ops_r"]
+        hist = 0.0 if v.random() < 0.10 else tri(v, 95, 113, 136) * tri(v, 50, 62, 75) / 1000 * 515878
+        x["om_usd"] = (38022467 / 5.48 - hist) * 1.213                  # compression, pipeline, substation, management
+        x["mon"] = 4592193 / 5.48 * 1.213                              # injection, seismic, monitoring
+        x["cons"] = 0.0                                                 # inside the reported operation
+        # outside Table 1: the older compressor that shares the load, and repairs after 2022 [A, as ../hub_e20]
+        x["capex"] += 30.5e6 * v.random() + 1e6 * tri(v, 3, 8, 20)
     x["refused"] = False
     if key in PERMIT:                                                  # permit outcome is averaged [A]
         ok, costly = PERMIT[key]
@@ -164,9 +176,11 @@ def draw(r, key, common):
             x["mon"] *= 1.5
     return x
 
+OPS_R = random.Random(SEED + 7)       # separate stream, so other plants' draws keep their sequence
+
 def common_draw(r):
     return dict(price=tri(r, 45, 67, 100), grid=tri(r, 0.20, 0.55, 0.85),
-                capex=logn(r, 1.0, 1.20), tariff=tri(r, 12, 20, 35))
+                capex=logn(r, 1.0, 1.20), tariff=tri(r, 12, 20, 35), ops_r=OPS_R)
 
 def evaluate(x, q, lever=None, crf=CRF):
     """Yearly cost lines ($), gross tonnes, net tonnes. lever = dict of design changes."""
@@ -190,6 +204,7 @@ def evaluate(x, q, lever=None, crf=CRF):
     om = x["om"] * capex
     if capex and om < 0.5e6:
         om = 0.5e6                                                     # floor for staff [A]
+    om = x.get("om_usd", om)
     lines = (crf * capex, om, x["instax"] * capex, kwh * price / 1000 * t, x["cons"] * t,
              mon * share if x["pisc"] else 0.0, pisc * sink * share,
              fa_fee * (pisc + emerg) * share, x["land"] * t, lv.get("reg", x["reg"]) * t,
@@ -305,6 +320,8 @@ def main():
             tot, g, nt = perlines[k]
             for name, v in zip(LINES, tot):
                 basis = rep[k] if name == "capital" else ("audited kWh/t; price assumed" if (k == "rte" and name == "power") else "assumed")
+                if k == "adm" and name in ("labour_maintenance", "injection_monitoring"):
+                    basis = "reported operation, DOE final report; modelled power taken out of upkeep"
                 if name == "transport_storage_fee":
                     basis = "ASSUMED: fee not public, no source"
                 if name == "post_injection_care" and k in ("pf", "mq", "oe", "hub", "adm"):
@@ -380,6 +397,7 @@ def main():
                         "capital and power of compressing or liquefying, at plant scale", "puro_2025;bf_plan;hlcp;gpre_call;pf_fact;rte_plan", "D"])
 
     SRC = [
+     ("adm_final", "https://www.osti.gov/servlets/purl/2315702", "Table 1 (page image): $208.3M is capital plus $43.1M operation; Table 2 yearly tonnes (1 Jan 2027)", "opened"),
      ("puro_2025", "https://carbonmeld.com/docs/red-trail-energy-llc-e3a0d8/7a2c1b17083c044d.pdf", "Red Trail output audit, Puro, 27 Feb 2025: tables 2 and 4, allocation text", "opened"),
      ("rte_plan", "https://www.epa.gov/system/files/documents/2022-04/rtemrvplan.pdf", "MRV plan: 180,000 t/y, 20 y injection, 10 y care, 2-mile flowline", "opened"),
      ("bf_plan", "https://www.epa.gov/system/files/documents/2023-06/bfscmrvplan.pdf", "project description: 200,000 t/y, 3-mile flowline, 20 y + 10 y", "opened"),

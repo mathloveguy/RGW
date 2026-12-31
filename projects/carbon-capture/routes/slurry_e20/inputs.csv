@@ -1,0 +1,66 @@
+deployment,input,low,mode,high,favourable,tag,note
+kansas,cf_stored,0.0,0.05,0.15,lo,A on S,share of injected carbon that would have stayed stored anyway; manure retention 12% at 18 y (Maillard and Angers)
+kansas,gas_loss,0.0,0.02,0.12,lo,A,share of injected carbon returned as gas or with brine
+kansas,gross,0.25,0.37,0.44,hi,D on S,"t CO2 per wet t; 10 registry entries 0.14-0.45, pooled 0.34; project 0.34 net"
+kansas,emis,0.022,0.033,0.063,lo,S,"project emissions per wet t, registry entries"
+kansas,haul_km,60,110,250,lo,S,registry entries 60-249 km
+kansas,haul_rate,0.132,0.2,0.336,lo,N,$/t-km
+kansas,prep,1.0,3.0,8.0,lo,A,"grinding and pumping power and wear, $/wet t (registry 7-15 kWh/t)"
+kansas,capital_m,6.0,12.5,20.0,lo,A on S,"surface plant, wells and caverns, $M (Los Angeles about $12.5M)"
+kansas,crew_m,1.0,2.0,3.5,lo,A on S,"staff and site operation, $M/y (Los Angeles contract $3.0M/y with equipment)"
+kansas,brine_m3,0.2,0.6,1.0,lo,A,"excess displaced brine to a disposal well, m3 per wet t"
+kansas,brine_usd,3.8,10.0,40.0,lo,N/U,"$/m3; salt water $3.8, industrial Class I up to $47-66 (search summary)"
+kansas,closure,0.3,1.0,3.0,lo,A,"cavern plugging and post-closure, $/wet t"
+kansas,mrv,8.3,14.4,31.0,lo,N,"monitoring and registry, $/net t at 100 kt/y (replication/ancillary)"
+la,cf_stored,0.0,0.05,0.15,lo,A on S,share of injected carbon that would have stayed stored anyway; manure retention 12% at 18 y (Maillard and Angers)
+la,gas_loss,0.0,0.02,0.12,lo,A,share of injected carbon returned as gas or with brine
+la,ts,0.22,0.26,0.3,hi,A,solids in dewatered cake
+la,c_ts,0.27,0.33,0.37,hi,S,carbon share of solids (Kleinman appendix 0.30-0.37)
+la,sludge,0.08,0.17,0.21,hi,D on S,"extra CO2 per t cake from the liquid sludge; contract counts 200,000 gal as 53.6 wet tons of cake"
+la,emis,0.01,0.02,0.05,lo,A,pumping power and site emissions per t cake
+la,short_t_day,90,100,110,hi,S,cake per operating day (EPA: about 100)
+la,days,250,261,300,hi,A,operating days a year
+la,fee_month_09,165000.0,165000.0,165000.0,lo,S,"contract injection fee, 2009 $/month"
+la,struct_month_09,100975,128100,128100,lo,S,"second contract fee, 2009 $/month over 47 months: well upkeep, logging, EPA monitoring, modeling (recur), also a licence and third-well engineering (one-off); low end without tiltmeters"
+la,one_off,0.0,0.25,0.6,hi,A,"share of the second fee taken as licence and engineering (no split in the source); that share of $6,020,710 is capital, the rest recurs"
+la,capital_m,10.0,12.5,16.0,lo,S,"wells and city construction, $M ($7.9M in 2008; $12.5M in 2026 $)"
+la,extra_m,0.05,0.2,0.5,lo,A,"city power, water, site work and staff outside the contract, $M/y"
+la,mrv,8.3,14.4,31.0,lo,N,"monitoring and registry, $/net t at 100 kt/y (replication/ancillary)"
+la_big,cf_stored,0.0,0.05,0.15,lo,A on S,share of injected carbon that would have stayed stored anyway; manure retention 12% at 18 y (Maillard and Angers)
+la_big,gas_loss,0.0,0.02,0.12,lo,A,share of injected carbon returned as gas or with brine
+la_big,ts,0.22,0.26,0.3,hi,A,solids in dewatered cake
+la_big,c_ts,0.27,0.33,0.37,hi,S,carbon share of solids (Kleinman appendix 0.30-0.37)
+la_big,sludge,0.04,0.07,0.1,hi,D on S,"220,000 gal a day, about 59 wet tons of cake equivalent, over 250 tons"
+la_big,emis,0.01,0.02,0.05,lo,A,pumping power and site emissions per t cake
+la_big,short_t_day,200,250,250,hi,S,"contract's expanded case, 250 wet tons a day (never shown sustained)"
+la_big,days,250,261,300,hi,A,operating days a year
+la_big,fee_month_09,215000.0,215000.0,215000.0,lo,S,"contract fee with second equipment set, 2009 $/month"
+la_big,struct_month_09,100975,128100,128100,lo,S,"second contract fee, 2009 $/month over 47 months: well upkeep, logging, EPA monitoring, modeling (recur), also a licence and third-well engineering (one-off); low end without tiltmeters"
+la_big,one_off,0.0,0.25,0.6,hi,A,"share of the second fee taken as licence and engineering (no split in the source); that share of $6,020,710 is capital, the rest recurs"
+la_big,capital_m,10.0,12.5,16.0,lo,S,"wells and city construction, $M ($7.9M in 2008; $12.5M in 2026 $)"
+la_big,extra_m,0.05,0.2,0.5,lo,A,"city power, water, site work and staff outside the contract, $M/y"
+la_big,mrv,8.3,14.4,31.0,lo,N,"monitoring and registry, $/net t at 100 kt/y (replication/ancillary)"
+paper,cf_stored,0.0,0.05,0.15,lo,A on S,share of injected carbon that would have stayed stored anyway; manure retention 12% at 18 y (Maillard and Angers)
+paper,gas_loss,0.0,0.02,0.12,lo,A,share of injected carbon returned as gas or with brine
+paper,gross,0.33,0.4,0.45,hi,D on S,"thick feedlot manure, top of the registry entries"
+paper,emis,0.012,0.02,0.035,lo,A on S,short haul
+paper,haul_km,5,20,50,lo,A,no documented site
+paper,haul_rate,0.132,0.2,0.336,lo,N,$/t-km
+paper,prep,1.0,3.0,8.0,lo,A,$/wet t
+paper,capital_m,40.0,70.0,150.0,lo,A,"surface plants and wells for 1 Mt/y, $M"
+paper,crew_m,3.0,5.0,10.0,lo,A,$M/y
+paper,brine_m3,0.2,0.6,1.0,lo,A,m3 per wet t
+paper,brine_usd,3.8,6.0,20.0,lo,A on N,"$/m3, own disposal wells"
+paper,cavern,3.0,12.0,30.0,lo,A,"new cavern space, $/wet t (no source)"
+paper,closure,0.3,1.0,3.0,lo,A,$/wet t
+paper,mrv,2.1,6.0,20.0,lo,N,the same at 1 Mt/y
+kansas,permit kept or granted (probability),,0.95,,,A,
+la,permit kept or granted (probability),,0.85,,,A,
+la_big,permit kept or granted (probability),,0.75,,,A,
+paper,permit kept or granted (probability),,0.6,,,A,
+kansas,class A accepted (probability),,0.5,,,A,
+la,class A accepted (probability),,0.7,,,A,
+la_big,class A accepted (probability),,0.7,,,A,
+paper,class A accepted (probability),,0.55,,,A,
+all,containment failure (probability; share of a year's carbon lost 0.2-1.0),,0.05,,,A,
+"la, la_big",methane later recovered and burned (probability; 0.10-0.40 of carbon),,0.2,,,A on S,

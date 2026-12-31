@@ -88,7 +88,7 @@ USD per net tonne [D on A]. "Programme" counts failed applications and is the E2
 
 ## Why the study had both $175 and $615 for Rosignano
 
-The [expected-cost note](../expected/README.md) gave $175; this note's first version gave $615. [`check.py`](../../../../workspace/claude/dac5/effluent_check/check.py), a separate script, walks from one to the other. Steps depend on their order.
+The [expected-cost note](../expected/README.md) gave $175; this note's first version gave $615. A separate scratch calculation, kept outside the repository, walks from one to the other. Steps depend on their order.
 
 | Change, applied in turn | USD/net t |
 |---|---:|
@@ -151,3 +151,13 @@ Reproduce: `python3 -B effluent_sites.py` (about 40 s) writes `sites.csv`, `deri
 **Weak points.** The consent weights are still judgment, and the share left out under conditions matters as much: 40-80 % gives $376. Stopping below 10,000 t instead of 5,000 gives $455. These choices were made by the checker after seeing the first result; none tested brings the figure near $20. The Aughinish "soda" basis is unknown.
 
 **For the summary page:** Leaving acid out of alkaline wastewater is expected to cost about $500 per net tonne at the best documented site (Rosignano, about 760 expected tonnes a year, failed applications included), and even its best case stays above $20.
+
+Later finding (1 Jan 2027): the 374,000 and 123,000 net t a year needed for $20 above are net tonnes after all losses; on the basis of one CO2 per equivalent of alkali destroyed they are about 905,000 and 299,000 t a year (602,000 and 199,000 net-equivalent), and no sector examined reaches the first even on its chemical ceiling ([alkali bound](../alkali_bound/README.md)).
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- (1 Jan 2027 session) **Size of a passing wastewater works, one conversion.** The sizes quoted for $20 are on three bases: 905,000 t CO2-eq a year of alkali destroyed, about 602,000 net-equivalent, and about 356,000 net at full grant (374,000 in the site note). The search for such a works has been done: the largest documented is 48,400 t CO2-eq and no sector reaches it, which makes it very unlikely, not proven absent ([size of the alkali resource](../alkali_bound/README.md)).
+
+**Later finding (1 Jan 2027):** [Consent precedents](../consent_e20/README.md) put full consent at 2%, lasting partial at 10% and none at 88% (here 3, 17 and 80%). Rosignano is then about $600 per net tonne (range $500-1,130) for about 400 expected t a year; $497 and about 760 t are the earlier estimate.

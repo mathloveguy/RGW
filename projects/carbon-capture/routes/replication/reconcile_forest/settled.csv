@@ -129,8 +129,8 @@ check: paper case mean rent,23.7,USD/ha/y,D on A,
 check: paper: expected if rent is fixed at 80 % of the tier rent before selection,19.9,USD2025/net t,D on S and A,
 check: paper: that rent,12.7,USD/ha/y,D on S and A,
 "check: Humbo all-in, land and community labor free",19,USD2025/net t,D on S and A,rough E20; later loss and discounting left out
-"check: Humbo all-in, land and labor $0-60/ha/y (mode 20)",27.1,USD2025/net t,D on S and A,same
-"check: COOPEAGRI all-in, rough",51.5,USD2025/net t,D on S and A,farmers' costs still left out
+"check: Humbo all-in, land and labor counted, to the reporting date",33,USD2025/net t,N,settled 1 Jan 2027 with ../../forest_design/programmes.csv; 46.7 if only carbon standing at year 30 counts
+"check: COOPEAGRI all-in, to the reporting date",54.5,USD2025/net t,N,settled 1 Jan 2027 with ../../forest_design/programmes.csv; 83.4 if only carbon standing at year 30 counts
 "check: Atlantic Forest plots all-in, rough (20 % overhead and monitoring added)",36.6,USD2025/net t,D on S and A,"study, not a programme"
 "check: China national programmes all-in, rough",35.8,USD2025/net t,D on S and A,what the figure includes is unknown
 "paper supply, each site expected at or below 20: first model's loads",61-86,Mt/y physical,D on S and A,"sites up to 2020$4.35; 41 Mt/y in discounted tonnes; potential, not uptake"

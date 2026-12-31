@@ -1,0 +1,39 @@
+key,url,what_was_read,date_opened,status
+adm_final,https://www.osti.gov/servlets/purl/2315702,"ADM final report DE-FE0001547. Table 1 (an image, read by eye): total $208,275,489, $73.61 per t; operation $43,122,718, $15.24; footnotes 1-3. Table 2 yearly tonnes. p.11 plugging and 87.3% to 70.3% capture; p.15-16 motors; one operator per shift",2026-12-31,opened
+trimeric,https://www.osti.gov/servlets/purl/1871212,"Trimeric for ISGS: 'operating costs could range between $7 and $11 per tonne' for ADM; Table 7-1 cost curve 246,000 to 6,000,000 t/y; pipelines $51,000-119,000 per inch-mile",2026-12-31,opened
+trimeric2018,https://www.osti.gov/servlets/purl/1462187,"1.6 Mt/y compression: 17,429 kW; maintenance $53.62/kW-yr 'based on past experience'; fixed operating $1,567,000; power $0.0712/kWh; plant $44.0M",2026-12-31,opened
+ibdp_osti,https://www.osti.gov/servlets/purl/1874347,CarbonSAFE Illinois Macon County report; no measured power or running cost found by keyword,2026-12-31,opened
+rte10k21,https://www.sec.gov/Archives/edgar/data/1359687/000135968721000015/rte-20210930.htm,"electricity $0.045/gal (FY2020 0.042); 51,893,094 gal; 46 employees; read through a page-reading tool",2026-12-31,opened
+rte10k22,https://www.sec.gov/Archives/edgar/data/1359687/000135968722000020/rte-20220930.htm,"electricity $0.052/gal; 66,268,466 gal; 49 employees; $38.5M capitalised; G&A $3,801,583",2026-12-31,opened
+rte10k23,https://sec.gov/Archives/edgar/data/1359687/000135968723000028/rte-20230930.htm,"electricity $0.074/gal; 64,779,275 gal; 49 employees; G&A $5,812,462, attributed to carbon and industrial-alcohol fees and permitting",2026-12-31,opened
+rte10k24,https://www.sec.gov/Archives/edgar/data/1359687/000135968725000002/rte-20240930.htm,"electricity printed as $0.035/gal, which conflicts with $0.096-0.118 in that year's quarterly reports; 48 employees; closure obligation $1,002,032",2026-12-31,opened
+rte10q_mar23,https://www.sec.gov/Archives/edgar/data/1359687/000135968723000018/rte-20230331.htm,electricity six months $0.090 against 0.048 a year before; no cause given; no capture running cost,2026-12-31,opened
+rte10q_jun23,https://www.sec.gov/Archives/edgar/data/1359687/000135968723000023/rte-20230630.htm,electricity nine months $0.090 against 0.049; G&A up 'due to additional consulting fees and CCS payments to pore space owners',2026-12-31,opened
+rte10q_dec23,https://www.sec.gov/Archives/edgar/data/1359687/000135968724000008/rte-20231231.htm,electricity $0.118 against 0.097,2026-12-31,opened
+rte10q_jun24,https://sec.gov/Archives/edgar/data/1359687/000135968724000022/rte-20240630.htm,electricity quarter $0.096 against 0.091,2026-12-31,opened
+rte10q_dec24,https://www.sec.gov/Archives/edgar/data/1359687/000135968725000016/rte-20241231.htm,electricity $0.095 against 0.118; plant sold for $210M; no split for the carbon assets,2026-12-31,opened
+gevo_q1_26,https://last10k.com/sec-filings/gevo/0001392380-26-000012.htm,"46,000 t in Q1 2026; no capture running cost",2026-12-31,opened
+rex_call,https://www.fool.com/earnings/call-transcripts/2026/03/26/rex-rex-q4-2025-earnings-call-transcript,"One Earth capture 'already complete', waiting for permits; capital not split from expansion",2026-12-31,opened
+green_tariff,https://www.rrc.state.tx.us/media/0d5pi4z5/1-0-0.pdf,"Denbury Green Pipeline Texas local tariff, effective 1 April 2024: uncommitted shipper rate $12.72 per metric ton, transport only",2026-12-31,opened
+marquis_fa,https://www.epa.gov/system/files/documents/2025-09/508_2-il-155-6a-0001-attachment-i.pdf,"Marquis financial responsibility: closure and 12 years of care $9,370,170; emergency $7,342,390",2026-12-31,opened
+marquis_appeal,https://ecojusticecollaborative.org/wp-content/uploads/2026/05/Marquis_Appeal_Summary_05-29-26.pdf,"opponents' summary: permit 10 April 2026, 9 Mt over six years, eleven issues",2026-12-31,opened
+cardinal_fs,https://www.epa.gov/system/files/documents/2025-10/in-135-6a-0001-fact-sheet-508ed.pdf,"Cardinal draft permit: one well, 450,000 t/y, 13.5 Mt, 3,100-3,659 ft; assurance $8,687,704 plus $8,300,000",2026-12-31,opened
+adm_notice,https://www.epa.gov/node/302016,"10 Dec 2026 notice: changes to ADM's two permits and two more wells, for CO2 from the ethanol plant and five other sources; comments to 24 Jan 2027",2026-12-31,opened
+adm_attA,https://www.epa.gov/system/files/documents/2022-01/adm-ccs2-att-a-summary-of-requirements.pdf,"2,750 t/day is 83.3% of the permitted maximum, so 3,300 t/day",2026-12-31,opened
+crs,https://www.everycrsreport.com/files/2026-10-19_R48033_f9e0381b23dcc2e42f25b43b8799a2c4c59855ff.pdf,EPA has issued at least 23 storage well permits; 44 projects pending September 2026,2026-12-31,opened
+rfa,https://ethanolrfa.org/resources/ethanol-biorefinery-locations,"plant list with capacities, read through a page-reading tool",2026-12-31,opened
+rfa_world,https://ethanolrfa.org/markets-and-statistics/annual-ethanol-production,"2025: world 32,000, US 16,494 million gallons",2026-12-31,opened
+er_roughrider,https://electricrates.org/north-dakota/electric-utilities/roughrider-electric-cooperativ/,Red Trail's supplier: industrial average 8.8 cents/kWh in 2025 (site's rendering of EIA-861),2026-12-31,opened
+er_ameren,https://electricrates.org/illinois/electric-utilities/ameren-illinois-company/,"industrial 7.6 cents/kWh in 2025, full service",2026-12-31,opened
+er_nppd,https://electricrates.org/nebraska/electric-utilities/nebraska-public-power-district/,industrial 4.5 cents/kWh in 2025; plants' own suppliers not confirmed,2026-12-31,opened
+towns,https://en.wikipedia.org/w/api.php,town coordinates for the distances,2026-12-31,opened
+quest_reports,https://open.alberta.ca/publications/quest-carbon-capture-and-storage-project-report-2017,403 on the 2021 cost-per-tonne table and the 2021 and 2022 summaries; not pursued,2026-12-31,could_not_open
+cbc_quest,https://www.cbc.ca/1.5645077,"403; search excerpt only: Quest operating cost about C$25 per t against C$40 forecast, including solvent capture",2026-12-31,could_not_open
+sleipner,https://sequestration.mit.edu/tools/projects/sleipner.html,not opened; search excerpt only: injection about $17 per t,2026-12-31,could_not_open
+nd_grants,https://www.ndic.nd.gov/,three project documents timed out,2026-12-31,could_not_open
+ideals_ibdp,https://www.ideals.illinois.edu/items/110908,403; Decatur surface facilities report with measured power not read,2026-12-31,could_not_open
+gevo_10k,https://investors.gevo.com/static-files/c0f7bef4-7854-4656-8d23-778902481df4,not retried; refused earlier tonight,2026-12-31,could_not_open
+uschamber,https://www.uschamber.com/economy/your-electric-bill-is-going-up-but-where-you-live-decides-how-much,403; search excerpt only: Indiana industrial 8.89 cents/kWh,2026-12-31,could_not_open
+il_fee,https://ilga.gov/legislation/ilcs/documents/041500050K59.17.htm,not opened; search excerpt only: $0.62 per ton,2026-12-31,could_not_open
+levelten,https://www.leveltenenergy.com/post/levelten-energy-north-america-ppa-price-index-q3-2025,"opened, but dollar prices are for subscribers; search excerpts give wind contracts at about $75-79/MWh",2026-12-31,could_not_open
+"FER, BIO, ANC, BAS","../replication/fermentation/, ../biogenic_e20/, ../replication/ancillary/, ../basis/",sibling notes: inputs marked [N] in the script,2026-12-31,sibling note

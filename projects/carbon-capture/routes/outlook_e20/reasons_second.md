@@ -59,3 +59,9 @@ A single private person can usefully do bet 1 and the first step of bets 2 and 3
 ## Limits
 
 Unions assume members are positively correlated (shared power prices, verification rules, policy interest). Probabilities below 1% mean little beyond "very unlikely". The high figure for plant-captured CO2 at $50 departs from the study's zero documented supply: it rests on judged errors in assumed running costs and on nine to fourteen more years of larger sites.
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- (1 Jan 2027 session) **Size of a passing wastewater works, one conversion.** The sizes quoted for $20 are on three bases: 905,000 t CO2-eq a year of alkali destroyed, about 602,000 net-equivalent, and about 356,000 net at full grant (374,000 in the site note). The search for such a works has been done: the largest documented is 48,400 t CO2-eq and no sector reaches it, which makes it very unlikely, not proven absent ([size of the alkali resource](../alkali_bound/README.md)).

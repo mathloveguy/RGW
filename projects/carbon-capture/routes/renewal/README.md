@@ -17,7 +17,7 @@
 
 ## What forest regrowth costs
 
-The base is [Busch et al. 2024](https://www.nature.com/articles/s41558-024-02068-1) [S]: 138 low- and middle-income countries, a median of $23.80 per tonne for natural regeneration, and 12.0 Gt over 30 years at $20 or less (2020 dollars). It includes 30 years of land rent and establishment (protection in the first 3-5 years only), leaves out programme, transaction and offsite costs, and assumes no re-clearing. Its cost is dollars per **discounted** tonne (5% a year), which is a levelized cost. If rent is paid yearly, moving to 7.5% changes it by about -9% to +6%; if the land must be paid for up front, it rises 16-35% ([second check](../../../../workspace/claude/dac5/renewal_check/check.csv)).
+The base is [Busch et al. 2024](https://www.nature.com/articles/s41558-024-02068-1) [S]: 138 low- and middle-income countries, a median of $23.80 per tonne for natural regeneration, and 12.0 Gt over 30 years at $20 or less (2020 dollars). It includes 30 years of land rent and establishment (protection in the first 3-5 years only), leaves out programme, transaction and offsite costs, and assumes no re-clearing. Its cost is dollars per **discounted** tonne (5% a year), which is a levelized cost. If rent is paid yearly, moving to 7.5% changes it by about -9% to +6%; if the land must be paid for up front, it rises 16-35% (second check, a separate scratch calculation kept outside the repository).
 
 | Case | $/t |
 |---|---:|
@@ -118,7 +118,7 @@ Only the buffer pool gives $20 or less, and it promises only a century.
 
 ## How the rebuild compares
 
-I saved my figures (`workspace/claude/dac5/renewal/blind_frozen.txt`, copied into the script's `frozen` table) before opening the [frontier](../frontier/README.md) and [bio](../bio/README.md) notes. **It was not fully blind:** the assignment had told me the 40-70 Mt a year, the $23.80 median, the 12 Gt and Humbo's cost of about $11.
+I saved my figures (in a file kept outside the repository, copied into the script's `frozen` table) before opening the [frontier](../frontier/README.md) and [bio](../bio/README.md) notes. **It was not fully blind:** the assignment had told me the 40-70 Mt a year, the $23.80 median, the 12 Gt and Humbo's cost of about $11.
 
 - **Agree:** the cost curve, and the scale of supply, though at a different price.
 - **Differ on price:** those notes cut tonnes for a buffer and leakage but kept the $5 price label. I also charge losses, overhead, landholder premium and non-additional land, which gives $12. The second model adds selection bias, project failure and longer guarding.
@@ -135,7 +135,7 @@ I saved my figures (`workspace/claude/dac5/renewal/blind_frozen.txt`, copied int
 
 ## Independent check (31 Dec 2026, second AI session)
 
-Own code: [check.py](../../../../workspace/claude/dac5/renewal_check/check.py). Not expert review.
+Own code: a separate scratch calculation, kept outside the repository. Not expert review.
 
 **Confirmed.** The script ran twice with exit 0 in about 10 seconds; all CSVs were identical to each other and to the files. $12.5, its percentiles, the 41 and 79 Mt, the renewal closed forms (also summed year by year), the 3% and 84% surviving shares (68% for case E; 70% unweighted) match. Reopened: Busch and its supplement, Piffer, Wang, Pearson, Pan, Badgley (default rates, fire buffer), Hasler, Brunner; all say what is cited. Anderegg, Griscom and the Groom and Venmans and Balmford figures were not rechecked.
 
@@ -174,3 +174,5 @@ No single change breaks $20; together they do. The rent factor follows a shrinka
 Cross-note audit. The files above are unchanged.
 
 - (1 Jan 2027 session) **Forest, settled.** Class C (decades): expected $63 a net tonne on priced pasture in Acre, $96 in Pará and $24 on unsited modeled land; no examined documented deployment is at an expected $20 or less, and renewal for 1,000 years costs at least $41 ([forest reconciliation](../replication/reconcile_forest/README.md)). This note's forest figures ($12.5, about $28, and the $26-28 renewal) are superseded; its 1,000-year arithmetic stands.
+
+**Later finding (1 Jan 2027):** The 1,000-year renewal figure of at least $41 is for the reconciled modeled case; the [design note](../forest_design/README.md) gives $38-46 on modeled land and at least about $71 on documented land.

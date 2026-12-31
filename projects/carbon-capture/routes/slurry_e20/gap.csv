@@ -1,0 +1,37 @@
+deployment,step,usd_per_net_t,tag
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y","central: every input at its most likely value, class accepted",291,D
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y",all inputs averaged over their ranges,405,D
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y","plus 5% containment failure, learned after building",420,D
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y",plus permit refusal (any class counted),420,D
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y","plus class A not accepted, full cost still spent (headline expected)",840,D
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y","NOT HEADLINE: class settled before building, test free",422,D
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y","NOT HEADLINE: class settled before building, test $5M",461,D on A
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y","NOT HEADLINE: plant exists, running stops if class A is rejected, test free",472,D
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y","NOT HEADLINE: plant exists, running stops if class A is rejected, test $5M",511,D on A
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day","central: every input at its most likely value, class accepted",664,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day",all inputs averaged over their ranges,757,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day","plus 5% containment failure, learned after building",784,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day",plus permit refusal (any class counted),786,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day","plus class A not accepted, full cost still spent (headline expected)",1120,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day","NOT HEADLINE: class settled before building, test free",788,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day","NOT HEADLINE: class settled before building, test $5M",862,D on A
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day","NOT HEADLINE: plant exists, running stops if class A is rejected, test free",839,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day","NOT HEADLINE: plant exists, running stops if class A is rejected, test $5M",913,D on A
+"Los Angeles expanded to 250 short tons a day (priced in contract, never reached)","central: every input at its most likely value, class accepted",396,D
+"Los Angeles expanded to 250 short tons a day (priced in contract, never reached)",all inputs averaged over their ranges,471,D
+"Los Angeles expanded to 250 short tons a day (priced in contract, never reached)","plus 5% containment failure, learned after building",489,D
+"Los Angeles expanded to 250 short tons a day (priced in contract, never reached)",plus permit refusal (any class counted),490,D
+"Los Angeles expanded to 250 short tons a day (priced in contract, never reached)","plus class A not accepted, full cost still spent (headline expected)",699,D
+"Los Angeles expanded to 250 short tons a day (priced in contract, never reached)","NOT HEADLINE: class settled before building, test free",491,D
+"Los Angeles expanded to 250 short tons a day (priced in contract, never reached)","NOT HEADLINE: class settled before building, test $5M",536,D on A
+"Los Angeles expanded to 250 short tons a day (priced in contract, never reached)","NOT HEADLINE: plant exists, running stops if class A is rejected, test free",518,D
+"Los Angeles expanded to 250 short tons a day (priced in contract, never reached)","NOT HEADLINE: plant exists, running stops if class A is rejected, test $5M",563,D on A
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y","central: every input at its most likely value, class accepted",125,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",all inputs averaged over their ranges,176,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y","plus 5% containment failure, learned after building",182,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",plus permit refusal (any class counted),183,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y","plus class A not accepted, full cost still spent (headline expected)",333,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y","NOT HEADLINE: class settled before building, test free",183,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y","NOT HEADLINE: class settled before building, test $5M",187,D on A
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y","NOT HEADLINE: plant exists, running stops if class A is rejected, test free",202,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y","NOT HEADLINE: plant exists, running stops if class A is rejected, test $5M",205,D on A

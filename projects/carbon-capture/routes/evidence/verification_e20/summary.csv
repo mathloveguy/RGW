@@ -1,0 +1,16 @@
+note,sampled,confirmed,confirmed in a secondary source,confirmed with a difference,not found,contradicted,source would not open,search summary only
+expected,2,2,0,0,0,0,0,0
+effluent_sites,3,3,0,0,0,0,0,0
+alkali_bound,3,2,1,0,0,0,0,0
+biogenic_e20,4,4,0,0,0,0,0,0
+replication/fermentation,3,3,0,0,0,0,0,0
+hub_e20,3,3,0,0,0,0,0,0
+replication/forest,2,1,1,0,0,0,0,0
+replication/reconcile_forest,3,3,0,0,0,0,0,0
+forest_design,3,3,0,0,0,0,0,0
+renewal,2,1,1,0,0,0,0,0
+slurry_e20,4,0,0,1,0,0,3,0
+sweep_e20,3,3,0,0,0,0,0,0
+claims_e20,3,3,0,0,0,0,0,0
+microbial/fieldcheck,2,2,0,0,0,0,0,0
+TOTAL,40,33,3,1,0,0,3,0

@@ -133,3 +133,5 @@ By the author of [biogenic_e20](../../biogenic_e20/README.md), so not blind to t
 - Its $50 supply of 0.69 Mt is one modelled plant (Marquis); it should not be read as documented supply.
 
 **Sentence both notes support:** Storing ethanol fermentation CO2, which is plant-captured carbon and not direct air capture, has an expected cost of about $75 per net tonne at the best documented plant and $64-81 across the deployments examined, with no documented supply at $50 or less, about 0.8 Mt a year at about $75 on a knife-edge, and much of it already claimed as lower-carbon fuel.
+
+**Later finding (1 Jan 2027).** Running costs are partly published: ADM's [DOE final report](https://www.osti.gov/servlets/purl/2315702) lists $15.24 of operation per tonne injected, and its $208M total includes that operation (capital is $165M); Red Trail's filings imply $12-18 per tonne captured for power ([hub study](../../hub_e20/README.md), which gets ADM $75 and Red Trail $79). Figures above are unchanged.

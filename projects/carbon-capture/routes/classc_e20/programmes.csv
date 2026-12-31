@@ -1,0 +1,10 @@
+programme,reported,unit,value,left_out_or_warning
+"Both Ends FMNR, 2018-2024","EUR 7 million external, 140,000 ha [S]",usd_per_ha,57,no tonnes reported
+Kenya Agricultural Carbon Project (plan),"USD 1.46 million (6 years); 1,236,373 t CO2e over 20 years, modeled [S]",usd_per_t,1.18,planned cost and modeled tonnes; farmers' costs and monitoring after year 6 left out
+"Trees for Global Benefits, Uganda, 2023","USD 1,882,903 operating cost; 27,298 ha [S]",usd_per_ha_per_y,69,farmers' labour and land left out; credits are forward-issued from modeled growth
+"TIST Kenya, 2005-2010","operating budget USD 1.33 million; 209,613 t CO2 reported [S]",usd_per_t,6.34,"validation, land and farmers' labour left out; tonnes are the programme's own"
+Colombia cattle ranching project (UK plan),GBP 540 a hectare converted [S],usd2012_per_ha,853,farmers' own establishment cost partly left out
+Colombia cattle ranching project (World Bank results),"USD 37 million planned total; 1,565,026 t CO2e, mostly not removal [S]",usd_per_t_co2e,23.7,avoided emissions included; not a removal cost
+"Livelihoods mangroves, Senegal","USD 4.4 million over 20 years [S]; 142,000 verified credits by 2016 [S press]",usd_per_t,31,credits disputed: 18-20 % tree survival reported; budget covers 20 years
+"Livelihoods mangroves, Senegal (forecast)",USD 4.4 million; 1.5 million t over 30 years [S press],usd_per_t,2.93,"forecast, not measured"
+Philippine assisted regeneration method (FAO),"USD 579 a hectare over 3 years, 166 person-days [S]",usd_per_ha,579,wage USD 3 a day; no protection after year 3

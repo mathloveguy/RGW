@@ -1,0 +1,16 @@
+service,unit_read,low_read,high_read,price_year,low_2025_usd_per_m3_or_t,high_2025_usd_per_m3_or_t,tag
+"salt-water disposal well, liquid only, no solids",USD/bbl,0.5,2.5,2025,3.14,15.7,N (sweep: Mercer)
+"Texas commercial salt cavern, oilfield muds, soils and sludges",USD/bbl,2.0,15.0,2006,20.1,151,S (Argonne 2006)
+Texas and Louisiana commercial slurry injection (Newpark),USD/bbl,5.0,10.5,2006,50.2,105,S (Argonne 2006)
+"Los Angeles contract, 88 wet short tons and 200,000 gallons a day: injection fee per wet tonne of cake only",USD/month,165000.0,165000.0,2009,143,143,D on S
+"Los Angeles contract, 88 wet short tons and 200,000 gallons a day: injection fee per wet tonne of cake plus sludge as cake equivalent",USD/month,165000.0,165000.0,2009,88.6,88.6,D on S
+"Los Angeles contract, 88 wet short tons and 200,000 gallons a day: injection fee per m3 of slurry, cake taken as 1 t/m3",USD/month,165000.0,165000.0,2009,13.6,13.6,D on S
+"Los Angeles contract, 88 wet short tons and 200,000 gallons a day: both fees during the 47 months of the second per wet tonne of cake only",USD/month,293100.0,293100.0,2009,253,253,D on S
+"Los Angeles contract, 88 wet short tons and 200,000 gallons a day: both fees during the 47 months of the second per wet tonne of cake plus sludge as cake equivalent",USD/month,293100.0,293100.0,2009,157,157,D on S
+"Los Angeles contract, 88 wet short tons and 200,000 gallons a day: both fees during the 47 months of the second per m3 of slurry, cake taken as 1 t/m3",USD/month,293100.0,293100.0,2009,24.2,24.2,D on S
+"Los Angeles contract, 250 wet short tons and 220,000 gallons a day: injection fee per wet tonne of cake only",USD/month,215000.0,215000.0,2009,65.4,65.4,D on S
+"Los Angeles contract, 250 wet short tons and 220,000 gallons a day: injection fee per wet tonne of cake plus sludge as cake equivalent",USD/month,215000.0,215000.0,2009,52.9,52.9,D on S
+"Los Angeles contract, 250 wet short tons and 220,000 gallons a day: injection fee per m3 of slurry, cake taken as 1 t/m3",USD/month,215000.0,215000.0,2009,14.0,14.0,D on S
+"Los Angeles contract, 250 wet short tons and 220,000 gallons a day: both fees during the 47 months of the second per wet tonne of cake only",USD/month,343100.0,343100.0,2009,104,104,D on S
+"Los Angeles contract, 250 wet short tons and 220,000 gallons a day: both fees during the 47 months of the second per wet tonne of cake plus sludge as cake equivalent",USD/month,343100.0,343100.0,2009,84.5,84.5,D on S
+"Los Angeles contract, 250 wet short tons and 220,000 gallons a day: both fees during the 47 months of the second per m3 of slurry, cake taken as 1 t/m3",USD/month,343100.0,343100.0,2009,22.3,22.3,D on S

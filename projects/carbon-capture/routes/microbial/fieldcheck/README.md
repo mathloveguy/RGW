@@ -26,7 +26,7 @@ Three design problems:
 
 ## The treatment effect
 
-I wrote the [plan](../../../../../workspace/claude/dac5/fieldcheck/PLAN.md) before computing any contrast, but I had already seen the article's headline and some raw rows. The first row was frozen in `frozen.csv` before I opened the registered run.
+I wrote the plan (a file kept outside the repository) before computing any contrast, but I had already seen the article's headline and some raw rows. The first row was frozen in `frozen.csv` before I opened the registered run.
 
 | Method, t CO2/ha in one season | Estimate ± SE | 95% interval |
 |---|---:|---:|

@@ -1,0 +1,24 @@
+item,value,tag
+"US fuel ethanol 2025, million gallons",16494,S
+"world 2025, million gallons",32000,S
+"US fermentation CO2, Mt/y",47.2,D
+"world fermentation CO2, Mt/y",91.6,D
+"Greenville OH to Cardinal, km, straight line between towns",19,D
+"Portland IN to Cardinal, km",30,D
+"Peoria to Pekin, km",14,D
+Marquis expected if its 6-year permit is surely extended,40.7,D on A
+Trailblazer shippers before any transport and storage fee,37.5,D on A
+"three injecting plants together, expected",76.0,D
+"three injecting plants, net Mt/y",0.761,D
+"with Trailblazer shippers, expected",69.7,D
+"with Trailblazer shippers, p10 to p90",62.0 to 78.4,D
+"with Trailblazer shippers, net Mt/y",2.29,D
+ADM: cost of each ADDED net tonne when spare rate is filled,22.8,D on A
+"ADM: running cost only, capital sunk, per net tonne",34.6,D on A
+ADM as built net Mt/y left after 58% / 80% fuel claims (Red Trail shares),0.193 / 0.0921,A
+documented fleet net Mt/y left after 58% / 80% fuel claims,0.963 / 0.458,A
+"share of ADM spending that was electricity, unknown: assumed included with chance",0.9,A
+"floor at 1 Mt: storage part inside it, $ per net t",4.1,D
+floor at 1 Mt with NETL storage at $4.9 per t stored,18.9,D on N
+floor at 1 Mt with NETL storage at $8.6 per t stored,22.8,D on N
+floor at 1 Mt with NETL storage at $11.5 per t stored,25.9,D on N

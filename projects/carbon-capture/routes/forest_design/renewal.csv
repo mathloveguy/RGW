@@ -1,0 +1,61 @@
+first_cost_case,first_cost_usd_per_t,variant,real_interest,fund_usd_per_t_land_cost_as_in_note,fund_usd_per_t_land_cost_scaled,at_or_below_20
+"designed, Acre far west: Jurua only",36.7,A rent land; losses replaced on new land,0,1020,1870,no
+"designed, Acre far west: Jurua only",36.7,A rent land; losses replaced on new land,0.02,94.7,138,no
+"designed, Acre far west: Jurua only",36.7,A rent land; losses replaced on new land,0.03,78.6,108,no
+"designed, Acre far west: Jurua only",36.7,B buy land; losses replaced on new land,0,858,1200,no
+"designed, Acre far west: Jurua only",36.7,B buy land; losses replaced on new land,0.02,92.7,130,no
+"designed, Acre far west: Jurua only",36.7,B buy land; losses replaced on new land,0.03,79.3,111,no
+"designed, Acre far west: Jurua only",36.7,C buy land; lost forest regrows in place,0,175,196,no
+"designed, Acre far west: Jurua only",36.7,C buy land; lost forest regrows in place,0.02,58.5,79.2,no
+"designed, Acre far west: Jurua only",36.7,C buy land; lost forest regrows in place,0.03,56.5,77.1,no
+"designed, Acre far west: Jurua only",36.7,E buy land; losses replaced by stored fermentation CO2,0,107,124,no
+"designed, Acre far west: Jurua only",36.7,E buy land; losses replaced by stored fermentation CO2,0.02,64.5,80.5,no
+"designed, Acre far west: Jurua only",36.7,E buy land; losses replaced by stored fermentation CO2,0.03,59.2,75.3,no
+"designed, Acre far west: Jurua only",36.7,F buy land; everything moved to stored fermentation CO2 in year 50,0,104,120,no
+"designed, Acre far west: Jurua only",36.7,F buy land; everything moved to stored fermentation CO2 in year 50,0.02,72.8,88.9,no
+"designed, Acre far west: Jurua only",36.7,F buy land; everything moved to stored fermentation CO2 in year 50,0.03,64.9,81,no
+"designed, Acre all",48.2,A rent land; losses replaced on new land,0,1220,2490,no
+"designed, Acre all",48.2,A rent land; losses replaced on new land,0.02,119,183,no
+"designed, Acre all",48.2,A rent land; losses replaced on new land,0.03,99.3,142,no
+"designed, Acre all",48.2,B buy land; losses replaced on new land,0,1070,1570,no
+"designed, Acre all",48.2,B buy land; losses replaced on new land,0.02,117,171,no
+"designed, Acre all",48.2,B buy land; losses replaced on new land,0.03,100,146,no
+"designed, Acre all",48.2,C buy land; lost forest regrows in place,0,190,220,no
+"designed, Acre all",48.2,C buy land; lost forest regrows in place,0.02,72.9,103,no
+"designed, Acre all",48.2,C buy land; lost forest regrows in place,0.03,70.8,101,no
+"designed, Acre all",48.2,E buy land; losses replaced by stored fermentation CO2,0,119,143,no
+"designed, Acre all",48.2,E buy land; losses replaced by stored fermentation CO2,0.02,76,99.7,no
+"designed, Acre all",48.2,E buy land; losses replaced by stored fermentation CO2,0.03,70.7,94.4,no
+"designed, Acre all",48.2,F buy land; everything moved to stored fermentation CO2 in year 50,0,115,139,no
+"designed, Acre all",48.2,F buy land; everything moved to stored fermentation CO2 in year 50,0.02,84.3,108,no
+"designed, Acre all",48.2,F buy land; everything moved to stored fermentation CO2 in year 50,0.03,76.4,100,no
+PAPER designed,21.6,A rent land; losses replaced on new land,0,746,1070,no
+PAPER designed,21.6,A rent land; losses replaced on new land,0.02,63.4,79.8,no
+PAPER designed,21.6,A rent land; losses replaced on new land,0.03,51.4,62.4,no
+PAPER designed,21.6,B buy land; losses replaced on new land,0,588,718,no
+PAPER designed,21.6,B buy land; losses replaced on new land,0.02,61.3,75.2,no
+PAPER designed,21.6,B buy land; losses replaced on new land,0.03,52.1,64,no
+PAPER designed,21.6,C buy land; lost forest regrows in place,0,156,164,no
+PAPER designed,21.6,C buy land; lost forest regrows in place,0.02,39.8,47.5,no
+PAPER designed,21.6,C buy land; lost forest regrows in place,0.03,37.7,45.5,no
+PAPER designed,21.6,E buy land; losses replaced by stored fermentation CO2,0,92.4,98.5,no
+PAPER designed,21.6,E buy land; losses replaced by stored fermentation CO2,0.02,49.4,55.5,no
+PAPER designed,21.6,E buy land; losses replaced by stored fermentation CO2,0.03,44.1,50.2,no
+PAPER designed,21.6,F buy land; everything moved to stored fermentation CO2 in year 50,0,88.6,94.6,no
+PAPER designed,21.6,F buy land; everything moved to stored fermentation CO2 in year 50,0.02,57.7,63.8,no
+PAPER designed,21.6,F buy land; everything moved to stored fermentation CO2 in year 50,0.03,49.8,55.9,no
+check: RF Acre,63,A rent land; losses replaced on new land,0,1490,3280,no
+check: RF Acre,63,A rent land; losses replaced on new land,0.02,150,240,no
+check: RF Acre,63,A rent land; losses replaced on new land,0.03,126,187,no
+check: RF Acre,63,B buy land; losses replaced on new land,0,1330,2050,no
+check: RF Acre,63,B buy land; losses replaced on new land,0.02,147,224,no
+check: RF Acre,63,B buy land; losses replaced on new land,0.03,127,192,no
+check: RF Acre,63,C buy land; lost forest regrows in place,0,208,251,no
+check: RF Acre,63,C buy land; lost forest regrows in place,0.02,91.3,134,no
+check: RF Acre,63,C buy land; lost forest regrows in place,0.03,89.3,132,no
+check: RF Acre,63,E buy land; losses replaced by stored fermentation CO2,0,134,167,no
+check: RF Acre,63,E buy land; losses replaced by stored fermentation CO2,0.02,90.8,124,no
+check: RF Acre,63,E buy land; losses replaced by stored fermentation CO2,0.03,85.5,119,no
+check: RF Acre,63,F buy land; everything moved to stored fermentation CO2 in year 50,0,130,163,no
+check: RF Acre,63,F buy land; everything moved to stored fermentation CO2 in year 50,0.02,99.1,133,no
+check: RF Acre,63,F buy land; everything moved to stored fermentation CO2 in year 50,0.03,91.2,125,no

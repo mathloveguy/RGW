@@ -5,8 +5,10 @@ Stdlib only, deterministic, no network. Reads no other note: figures are copied 
 block with their source note. Writes split.csv, tests.csv, reopen.csv and figures.csv here.
 Tags: [N] sibling note, [D] derived here, [A] assumed. Chances taken from notes are judgments.
 No ledger: this prices tests, not routes.
+Updated 1 Jan 2027 after hub_e20, forest_design, alkali_bound and slurry_e20: several desk checks are now done (DONE below)
+and are left out of the ranking. The second session's check covers the version before this update.
 Checked and corrected 1 Jan 2027 by a second AI session. Tag [C] = conditional figure that the checker computed
-with the sibling note's own model (workspace/claude/dac5/tests_e20_check/recompute.py, 60,000 draws).
+with the sibling note's own model (a separate scratch calculation kept outside the repository, 60,000 draws).
 Tonnages called "net-equivalent" are sibling note expected's size: net t before carbonate, acid and consent losses;
 one-to-one alkali is 1.5 times larger.
 """
@@ -20,12 +22,12 @@ NA = None
 # route, class, documented site, expected now, 10th percentile of draws, expected if the named unknown is settled,
 # best on paper, what is settled, chance of it, basis of that chance, source
 SPLIT = [
- ("Fermentation CO2, Red Trail", "A (plant CO2, not air)", "yes", 74.7, 67.7, 68.4, 24.1,
-  "labour, upkeep, insurance and tax in their best tenth", "10%", "by definition [C]",
-  "replication/fermentation reconciled.csv; biogenic_e20 now gives 77.0, P10 67.8, settled 69.0; best = every design change, biogenic_e20 levers.csv"),
- ("Fermentation CO2, pipeline (Green Plains)", "A (plant CO2, not air)", "yes", 64.4, 56.7, 56.4, 40.3,
-  "transport and storage fee in its best tenth (16 or less)", "10%", "by definition; the fee range itself is assumed [C]",
-  "biogenic_e20 expected.csv; best = zero fee, levers.csv, outside its 12-35 range; the rebuild's wider group is 73.5"),
+ ("Fermentation CO2, Red Trail", "A (plant CO2, not air)", "yes", 78.6, 71.7, NA, 36,
+  "running costs now partly read; not recomputed", "", "", "hub_e20 options.csv 1a; best = its floor at Red Trail's size"),
+ ("Fermentation CO2, Nebraska plants on a pipeline", "A (plant CO2, not air)", "yes; tonnage not reported", 68.2, 58.4, NA, 37.5,
+  "pipeline tariff read; storage fee still assumed; not recomputed", "", "", "hub_e20 options.csv 1e; best = before any fee, totals.csv"),
+ ("Fermentation CO2, Marquis, very large plant", "A (plant CO2, not air)", "permit stayed; unbuilt", 47.2, 37.4, 40.7, 35.7,
+  "permit extended past six years", "75%", "25% not extended, judged [N]", "hub_e20 options.csv 3 and 7b, totals.csv"),
  ("Fermentation CO2 into Kansas disposal water", "A (plant CO2, not air)", "wells yes; project no", 118, 96, 118, 36,
   "permission granted (counting built projects only)", "60%", "note's 40% refusal, judged [N]", "sweep_e20"),
  ("Wastewater, Rosignano: any consent", "A", "works yes; load inferred", 497, 592, 433, 27,
@@ -36,6 +38,10 @@ SPLIT = [
   "consent, clean or with costly conditions", "20%", "judged [N]", "expected conditional.csv"),
  ("Wastewater, 200,000 t/y: clean consent, no acid leakage", "A", "no such works", 48.4, 54, 18.6, 6.3,
   "unconditional consent and spared acid never needs limestone (19.9 with the 15% leakage risk kept [C])", "3%", "0.03 x 0.85, judged [D on N]", "expected doubled.csv"),
+ ("Organic slurry, Kansas caverns", "not proven", "yes (operating)", 840, 346, 422, 97,
+  "storage accepted as class A before spending, test free", "50%", "judged [N]", "slurry_e20 results.csv; class-first table"),
+ ("Organic slurry, paper 1 Mt/y", "not proven", "no", 333, 162, 183, 39,
+  "storage accepted as class A before building, test free", "55%", "judged [N]", "slurry_e20 README class-first table"),
  ("Thin waste lime, humid", "A", "no", 109, 90.9, 91.8, 12.7,
   "unlined spreading allowed and lime truly unused", "21%", "judged [N]", "expected what_if.csv"),
  ("Thin waste lime, dry", "A", "stock partly; field no", 162, 139, 134, 17.5,
@@ -59,12 +65,16 @@ SPLIT = [
   "not priced by the note", "", "", "expected results.csv"),
  ("Field-kiln biochar", "B", "no", 150, 90.6, NA, 20,
   "not priced by the note", "", "", "expected results.csv"),
- ("Forest regrowth, Acre pasture", "C", "rent and regrowth documented; no programme", 52.5, 31.8, 35.6, 4.98,
-  "no refusal or collapse, and yearly loss in its best tenth", "8%", "0.81 x 0.10 [C]", "replication/reconcile_forest settled.csv"),
+ ("Forest regrowth, Acre pasture (settled inputs)", "C", "rent and regrowth documented; no programme", 63.0, 39.1, 43.1, 4.98,
+  "no refusal or collapse, and yearly loss in its best tenth", "8%", "0.81 x 0.10 [D]", "replication/reconcile_forest settled.csv; settled column rerun 1 Jan"),
+ ("Forest regrowth, all Acre, best design", "C", "price and area documented; no site", 48.2, 30.8, NA, NA,
+  "not priced by the note", "", "", "forest_design sites.csv"),
+ ("Forest regrowth, Jurua, best design", "C", "price documented, area derived", 36.7, 22.3, NA, NA,
+  "not priced by the note", "", "", "forest_design sites.csv"),
  ("Forest regrowth, Para pasture", "C", "rent and regrowth documented; no programme", 96.2, 59.4, 66.1, 9.9,
-  "no refusal or collapse, and yearly loss in its best tenth", "8%", "0.81 x 0.10 [C]", "replication/reconcile_forest settled.csv"),
+  "no refusal or collapse, and yearly loss in its best tenth", "8%", "0.81 x 0.10 [D]", "replication/reconcile_forest settled.csv"),
  ("Forest regrowth, cheapest modeled land", "C", "no (paper case)", 24.1, 14.6, 16.4, 2.29,
-  "no refusal or collapse, and yearly loss in its best tenth", "8%", "0.81 x 0.10 [C]", "replication/reconcile_forest settled.csv"),
+  "no refusal or collapse, and yearly loss in its best tenth", "8%", "0.81 x 0.10 [D]", "replication/reconcile_forest settled.csv"),
 ]
 
 # Tests. cost = cash plus person time at USD 75/h, floor USD 1,000 [A].
@@ -85,23 +95,14 @@ TESTS = [
   "about 53-56 at a fee of 12-15; 40 only at zero [D on N]", "about 73-89 at a fee of 30-45 [D on N]",
   "pipeline plants become the cheapest evidenced durable route", "no change", 0.0, 0.15,
   "even a zero fee leaves 40 [N]"),
- ("D3", "desk", "Permit-database and register screen for larger alkaline effluent streams", "whether one works destroys far more alkali with bought acid than any found",
-  "Wastewater", "stream size at a real works", 5000, "2 months", "remaining screen [N tests]",
-  "one works at 200,000 t/y net-equivalent or more (about 48)", "none above 32,200 t/y net-equivalent (48,400 one-to-one), the largest known", "0.03", "[A] two search rounds found none above about 50,000 [N]",
-  "48 at 200,000; 20.0 at 600,000 [C]; 17.8 at 700,000 [N]", "497 at Rosignano, unchanged",
-  "at 600,000 t/y: go on to a consent inquiry for a passing route; at 200,000: a lead near 50", "drop wastewater", 0.01, 0.03,
-  "only a works of about 600,000 t/y passes at present consent odds; [A] 0.01"),
+ ('D3', 'desk', 'Bulk discharge registers for larger alkaline streams (web-page part done)', 'whether one works destroys far more alkali with bought acid than any found', 'Wastewater', 'stream size at a real works', 5000, '2 months', 'remaining screen [N tests]', 'one works at 289,000 t CO2-eq/y or more (expected 50)', 'none above 48,400 one-to-one', '0.01', '[A] sector arithmetic puts realistic readings below this [N alkali_bound]', 'about 50 or less; 20 needs 905,000 one-to-one (602,000 net-equivalent)', '497 at Rosignano, unchanged', 'a lead near 50 for a re-based target', 'close wastewater', 0.001, 0.01, "905,000 one-to-one is above every sector's chemical ceiling at central costs; an unexamined sector is the only room [A]"),
  ("D4", "desk", "Filed costs per delivered tonne of real forest-regeneration programmes", "all-in cost including land, staff and failures",
   "Forest regrowth (class C)", "loss, delivery, land payment", 2000, "1 week", "about 3 days [A]",
   "two or more programmes with all-in cost (land, losses, failures) of USD 30 or less", "none, or those items left out", "0.15", "[A] real figures of 11-32 are already known but mostly leave out items [N]",
   "class C near 20-30", "documented land stays 53-96 [N]",
   "adopt short-lived storage as a labelled second target", "drop the class C re-base", 0.0, 0.25,
   "class C cannot pass the durable target"),
- ("D5", "desk", "Person opens refused files: Torrelavega statements, Aughinish annual reports, Rosignano acid split", "acid load and where it goes",
-  "Wastewater", "alkali load", 1000, "1-2 days", "about 2 hours [A]",
-  "documented load above 100,000 t/y net-equivalent", "load at or below present estimate", "0.02", "[A]",
-  "about 86 or less [N]", "unchanged",
-  "as D3", "no change", 0.0, 0.02, "with clean consent Rosignano is still 176 [N]"),
+ ('D5', 'desk', 'Person opens refused files: Torrelavega statements, Aughinish annual reports, Rosignano acid split', 'acid load and where it goes', 'Wastewater', 'alkali load', 1000, '1-2 days', 'about 2 hours [A]', 'documented load above 100,000 t/y net-equivalent', 'load at or below present estimate', '0.02', '[A]', 'about 86 or less [N]', 'unchanged', 'as D3', 'no change', 0.0, 0.01, 'with clean consent Rosignano is still 176 [N]'),
  ("D6", "desk", "Idle-lime paper trail (city bulletins, plant lists, images)", "whether an idle lime stock and flat field exist",
   "Thin lime; pools", "site", 9000, "1.5 months", "remaining budget [N tests]",
   "0.8 Mt/y and 2,000 ha idle, humid", "none above 0.4 Mt/y and 500 ha", "0.05", "[N] L1 judged 0.05 after pool rebuild",
@@ -112,11 +113,7 @@ TESTS = [
   "UG gain reproduced", "gain vanishes", "0.3", "[A] balances do not support it [N]",
   "1030, little changed: one field cannot prove it", "toward 6400 (skeptical prior) [N]",
   "consider the split-field trial", "drop microbes", 0.0, 0.03, "cannot prove an effect [N]"),
- ("C1", "contact: owner's decision", "Regulator inquiry: may an alkaline discharge be left unneutralized?", "whether consent is possible",
-  "Wastewater", "consent", 1000, "weeks to months", "one letter [A]; the note's titration-plus-ask stage is USD 0.1-0.4M [N]",
-  "not a plain no", "plain no", "0.4", "[D on N] 20% consent plus a quarter of refusals not yet plain",
-  "Rosignano about 480, paper 200,000 t/y about 47 [C]: half of the answers that are not a plain no still end in refusal. 433 and 44 need consent itself; 176 and 19 need clean consent", "wastewater closed",
-  "worth looking for a larger works", "close wastewater", 0.0, 0.05, "Rosignano's best case with consent is 27 [N]"),
+ ('C1', "contact: owner's decision", 'Regulator inquiry: may an alkaline discharge be left unneutralized?', 'whether consent is possible', 'Wastewater', 'consent', 1000, 'weeks to months', "one letter [A]; the note's titration-plus-ask stage is USD 0.1-0.4M [N]", 'not a plain no', 'plain no', '0.4', '[D on N] 20% consent plus a quarter of refusals not yet plain', 'Rosignano about 480, paper 200,000 t/y about 47 [C]: half of the answers that are not a plain no still end in refusal. 433 and 44 need consent itself; 176 and 19 need clean consent', 'wastewater closed', 'worth it only with a works near 289,000 t/y or more', 'close wastewater', 0.0, 0.03, "Rosignano's best case with consent is 27 [N]"),
  ("P1", "paid", "A year of flow and titration at Rosignano", "true alkali load and acid to the outfall",
   "Wastewater", "load", 150000, "14 months", "[N tests E2]",
   "load 100,000 t/y net-equivalent or more", "at or below 32,200, the most its documented acid allows", "0.02", "[A] largest documented figure is below that [N]",
@@ -147,11 +144,7 @@ TESTS = [
   "both work", "either fails", "0.06", "[N] 6% in expected, 10% in tests",
   "208 [N]", "no lower",
   "nothing: far above 20", "set machine aside", 0.0, 0.01, "pass leaves 208 [N]"),
- ("P7", "paid", "Engineering quote for gas compression and a standard skid at one ethanol works", "whether design changes cut fermentation cost",
-  "Fermentation CO2", "capital and power of a new design", 50000, "3 months", "[A]",
-  "quote supports about 35 or less", "quote near present capital", "0.05", "[A] every lever together gives 24-31 [N]",
-  "about 30-37 [N]", "about 75",
-  "take plant CO2 near 35 as the durable target", "keep 75", 0.0, 0.05, "lowest plausible by 2035 is 30-37 [N]"),
+ ('P7', 'paid', 'Engineering quote for gas compression and a standard skid at one ethanol works', 'whether design changes cut fermentation cost', 'Fermentation CO2', 'capital and power of a new design', 50000, '3 months', '[A]', 'quote supports about 35 or less', 'quote near present capital', '0.05', '[A] hub_e20 design options from a public cost curve: 36 at best, one very large unbuilt site [N]', 'about 30-37 [N]', 'about 75', 'take plant CO2 near 35 as the durable target', 'keep 75', 0.0, 0.02, 'hub_e20: chance of 20 rounds to zero in every design'),
  ("P8", "paid; only if class B is accepted", "Field-kiln or burial measurement", "soot, methane or first-year decay",
   "Biochar; buried wood; slash", "decay and emissions over 100 years", 30000, "12 months or more", "[A]",
   "class B route at 50 or less", "no lower than now", "0.05", "[A] a short test cannot show 100 years",
@@ -162,7 +155,29 @@ TESTS = [
   "finds an error that changes a headline figure or the ranking", "no material error", "0.5", "[A] tonight's second-model checks each found large corrections [N]",
   "direction unknown", "figures stand, with more weight",
   "fix, then decide", "decide on present figures", 0.005, 0.3, "[A] a missed error or route could open one"),
+ ("D7", "desk", "Impact reports and permits for acid use at Keqiao and Chinese soda works", "whether any works buys acid for a large alkaline stream",
+  "Wastewater", "acid use", 1000, "1-2 days", "AI reading; floor [A]",
+  "documented acid for 289,000 t CO2-eq/y or more at one works", "no such acid use, or not published", "0.03", "[A] realistic readings are below this [N alkali_bound]",
+  "about 50 at best", "unchanged",
+  "a lead near 50", "close wastewater", 0.0, 0.03, "905,000 needed at consent odds; above every ceiling"),
+ ("D8", "desk", "Published satellite studies: how much paid natural regrowth still stands after 10-20 years", "the yearly loss on paid land",
+  "Forest regrowth (class C)", "loss rate", 2000, "1 week", "AI reading; [A] 3 days",
+  "a measured standing share for paid regrowth in the western Amazon or similar", "none published", "0.1", "[A] no opened source measures it [N forest_design]",
+  "Jurua 37 if loss is 1.5% a year; 62 if 3.7% [N]", "unchanged",
+  "a firmer class C figure", "keep class C as unmeasured", 0.0, 0.1, "class C cannot pass the durable target"),
+ ("C2", "contact: owner's decision", "Ask one large ethanol-storage operator for audited running costs", "running costs, insurance, closure and registry actually paid",
+  "Fermentation CO2", "running costs (partly assumed)", 1000, "weeks", "one letter [A]",
+  "costs that put the site at 60 or less", "no answer, or 70 or more", "0.05", "[A] operators have little reason to disclose; 67-85 range [N hub_e20]",
+  "about 60 [A]", "70-79 [N]",
+  "a lower re-based durable figure", "keep 70-79", 0.0, 0.05, "capital alone is above 20 [N]"),
 ]
+
+# Done since the plan was written (1 Jan 2027): id -> what was found, and what is left
+DONE = {
+ "D1": "DONE (hub_e20, checked). ADM's cost report to the US energy department, rebuilt: about 75 (67-85). With read running costs Red Trail 79, Blue Flint 77, all plants 70; no documented supply at 60 or less. Best design 47 at one very large unbuilt site, 36 with every saving; chance of 20 rounds to zero. Left: audited running costs of one large site; insurance, closure and registry still assumed (see C2)",
+ "D2": "DONE (hub_e20, checked). No fee published for the pipeline; a read Texas tariff of 12.72 per t, transport only; Nebraska plants 67-68. Left: the actual fee including storage",
+ "D4": "DONE (forest_design; its second-session check is now in the note). Real programmes all-in 45-83 with carbon standing at year 30; best design on documented land 48, on priced land with derived area 37; 20 not reached. Left: loss on paid land (see D8)",
+}
 
 # Other figures quoted in the README: key, value, source
 FIGURES = [
@@ -212,10 +227,39 @@ FIGURES = [
  ("rebase_durable_low", 50, "coordinator brief: re-based durable target"),
  ("rebase_durable_high", 80, "coordinator brief: re-based durable target"),
  ("paper_forest_share_of_draws_le20", 0.299, "replication/reconcile_forest settled.csv"),
- ("forest_documented_acre_expected", 52.5, "replication/reconcile_forest"),
+ ("forest_documented_acre_expected", 63.0, "replication/reconcile_forest"),
  ("forest_documented_para_expected", 96.2, "replication/reconcile_forest"),
  ("forest_real_programmes_low", 11, "replication/reconcile_forest"),
- ("forest_real_programmes_high", 32, "replication/reconcile_forest"),
+ ("forest_real_programmes_high", 31, "replication/reconcile_forest; partial costs"),
+ ("forest_programmes_all_in_low", 45, "forest_design; year-30 basis"),
+ ("forest_programmes_all_in_high", 83, "forest_design; year-30 basis"),
+ ("forest_best_design_documented_acre", 48.2, "forest_design sites.csv"),
+ ("forest_best_design_jurua_area_derived", 36.7, "forest_design sites.csv"),
+ ("adm_rebuilt_expected", 75.0, "hub_e20 options.csv 1c"),
+ ("adm_rebuilt_p10", 66.5, "hub_e20"),
+ ("adm_rebuilt_p90", 85.3, "hub_e20"),
+ ("redtrail_expected_hub", 78.6, "hub_e20 1a"),
+ ("blueflint_expected_hub", 76.8, "hub_e20 1b"),
+ ("all_plants_expected_hub", 69.7, "hub_e20 totals.csv"),
+ ("no_documented_supply_at_or_below", 60, "hub_e20 supply.csv"),
+ ("pipeline_tariff_transport_only", 12.72, "hub_e20; Texas tariff"),
+ ("best_design_expected", 47.2, "hub_e20 3, Marquis, unbuilt"),
+ ("best_design_every_saving", 35.7, "hub_e20 7b"),
+ ("alkali_needed_for_20_co2eq", 905000, "alkali_bound"),
+ ("alkali_needed_for_20_net_equivalent", 602000, "alkali_bound"),
+ ("alkali_needed_for_20_consent_held_co2eq", 299000, "alkali_bound"),
+ ("alkali_needed_for_20_consent_held_net_equivalent", 199000, "alkali_bound"),
+ ("alkali_needed_for_50_co2eq", 289000, "alkali_bound"),
+ ("acid_98pct_sulfuric_for_20_Mt", 1.03, "alkali_bound"),
+ ("acid_33pct_hydrochloric_for_20_Mt", 2.27, "alkali_bound"),
+ ("ceiling_alumina_co2eq", 576000, "alkali_bound"),
+ ("ceiling_soda_ash_co2eq", 377000, "alkali_bound"),
+ ("ceiling_textile_cluster_co2eq", 317000, "alkali_bound"),
+ ("alkali_needed_for_20_lowest_site_costs_one_works", 337000, "alkali_bound, settled lowest site costs"),
+ ("slurry_expected_paper", 333, "slurry_e20"),
+ ("fermentation_floor_1Mt_every_input_best", 17.9, "hub_e20"),
+ ("slurry_expected_la_today", 1200, "slurry_e20"),
+ ("slurry_haul_injection_limit_per_wet_t_expected_20", 1.3, "slurry_e20"),
  ("rebase_short_low", 20, "coordinator brief: re-based short-lived target"),
  ("rebase_short_high", 30, "coordinator brief: re-based short-lived target"),
  ("max_chance_of_20_pass_per_test", 0.01, "tests.csv, [A] plan author; checker 0.003"),
@@ -260,18 +304,23 @@ CHECK = {
         3, "contact and a fee", "the only check that covers routes nobody thought of"),
 }
 
+for _i, _grp, _acc, _why in (("D7", 1, "public web documents", "needs 905,000 t at consent odds"),
+                            ("D8", 1, "published studies; map data would need a download approval", "class C"),
+                            ("C2", 3, "contact", "capital alone is above 20")):
+    CHECK[_i] = ("not checked", None, None, None, "added after the check", _grp, _acc, _why)
+
 # What should reopen the search: condition, class, resulting figure, does it pass E20 by itself, basis
 REOPEN = [
- ("A named works destroying about 600,000 t/y (net-equivalent; 900,000 one-to-one) of spare alkali with bought acid", "A", "20.0 at today's consent odds; 17.8 at 700,000", "yes",
-  "[C] and expected what_if.csv. The plan said 700,000, the smallest size tested that passed"),
- ("A named works of about 200,000 t/y that already holds unconditional consent to stop neutralizing", "A", "19.9 (18.6 if the spared acid never needs limestone)", "yes, just",
-  "[C] and expected doubled.csv; same as effluent_sites' 123,000 net t/y"),
+ ("A named works destroying about 905,000 t CO2-eq of alkali a year with bought acid (602,000 net-equivalent; 1.03 Mt of 98% sulfuric or 2.27 Mt of 33% hydrochloric acid)", "A", "20.0 at today's consent odds and central site costs", "yes",
+  "alkali_bound: largest documented 48,400; no sector examined reaches it even on its chemical ceiling (alumina 576,000, soda ash 377,000, textile cluster 317,000)"),
+ ("A named works of about 299,000 t CO2-eq/y (199,000 net-equivalent) that already holds unconditional consent to stop neutralizing", "A", "20 (18.6 if the spared acid never needs limestone)", "yes, just",
+  "alkali_bound and expected doubled.csv; chemical ceilings of three sectors exceed it, no realistic reading does; no such consent found"),
  ("An audited all-in cost, or an unsubsidized delivered price, at or below 20 for 1,000-year storage", "A", "as reported", "yes if from air and all-in",
   "claims_e20 found none; [A]"),
  ("An idle reactive solid already moved on site at about 1 Mt CO2/y, taking up 126 kg CO2 per tonne moved (about 200 at expected monitoring cost) that would not react anyway", "A", "about 20 at central costs", "no: model it",
   "sweep_e20 passing route 3; 200 is [D]"),
- ("Organic slurry of 335 kg CO2/m3 or more whose trips already end at a disposal field, about 1 Mt/y", "A (per one registry)", "about 20 with nothing charged for solids", "no: model it",
-  "sweep_e20 passing route 1"),
+ ("Organic slurry: a sealed-cavern carbon balance showing class A, AND haul plus injection at or below about 1.3 USD per wet t at 30% solids and 1 Mt/y", "not proven", "about 20 expected", "yes, if both",
+  "slurry_e20: priced, expected 333 on paper to 1,200; fees found are far above the limit"),
  ("A replicated field trial with a silicate-sourced gain of 4.8 t CO2/ha/y (3.5 on 2 million ha)", "not shown", "20 at expected prices", "yes if storage class is shown", "microbial/fieldcheck"),
  ("A named fermentation plant with a disclosed all-in cost at or below 20", "A (plant CO2, not air)", "as reported", "only if plant CO2 is accepted", "none known; near 30 moves a re-based target, not this one [N]"),
  ("Published evidence that iron blooms reliably sink and export as in their best fifth, with a legal route", "B", "19.7", "class B only", "expected what_if.csv"),
@@ -302,33 +351,28 @@ def main():
 
     tests = [dict(zip(T_KEYS, t)) for t in TESTS]
     assert all(len(t) == len(T_KEYS) for t in TESTS)
-    for t in tests:
-        t["score20"] = round(t["p20"] / (t["cost_usd"] / 1000), 5)
-        t["score_dec"] = round(t["pdec"] / (t["cost_usd"] / 1000), 5)
-    r20 = sorted((t for t in tests if t["p20"] > 0), key=lambda t: -t["score20"])
-    rdec = sorted(tests, key=lambda t: (-t["score_dec"], t["cost_usd"]))
-    for t in tests:
-        t["rank20"] = r20.index(t) + 1 if t in r20 else "cannot pass"
-        t["rank_decision"] = rdec.index(t) + 1
     assert set(CHECK) == {t["id"] for t in tests}
     C_KEYS = "chance_from_note check_p_pass check_p20 check_pdec check_reason access_group access_note why_cannot_leave_20".split()
     for t in tests:
         t.update(zip(C_KEYS, CHECK[t["id"]]))
-        t["check_score20"] = round(t["check_p20"] / (t["cost_usd"] / 1000), 5)
-        t["check_score_dec"] = round(t["check_pdec"] / (t["cost_usd"] / 1000), 5)
-    c20 = sorted((t for t in tests if t["check_p20"] > 0), key=lambda t: -t["check_score20"])
-    cdec = sorted(tests, key=lambda t: (-t["check_score_dec"], t["cost_usd"]))
+        t["status"] = DONE.get(t["id"], "open")
+        t["score20"] = round(t["p20"] / (t["cost_usd"] / 1000), 5)
+        t["score_dec"] = round(t["pdec"] / (t["cost_usd"] / 1000), 5)
+    openl = [t for t in tests if t["id"] not in DONE]
+    r20 = sorted((t for t in openl if t["p20"] > 0), key=lambda t: -t["score20"])
+    rdec = sorted(openl, key=lambda t: (-t["score_dec"], t["cost_usd"]))
     for t in tests:
-        t["check_rank20"] = c20.index(t) + 1 if t in c20 else "cannot pass"
-        t["check_rank_decision"] = cdec.index(t) + 1
-    keys = T_KEYS + ["score20", "score_dec", "rank20", "rank_decision"] + C_KEYS + ["check_score20", "check_score_dec", "check_rank20", "check_rank_decision"]
-    names = {"score20": "score20_per_kusd", "score_dec": "score_decision_per_kusd", "check_score20": "check_score20_per_kusd", "check_score_dec": "check_score_decision_per_kusd"}
-    write("tests.csv", [names.get(k, k) for k in keys], [[t[k] for k in keys] for t in rdec])
+        done = t["id"] in DONE
+        t["rank20"] = "done" if done else r20.index(t) + 1 if t in r20 else "cannot pass"
+        t["rank_decision"] = "done" if done else rdec.index(t) + 1
+    keys = ["id", "status"] + T_KEYS[1:] + ["score20", "score_dec", "rank20", "rank_decision"] + C_KEYS
+    names = {"score20": "score20_per_kusd", "score_dec": "score_decision_per_kusd"}
+    ordered = rdec + [t for t in tests if t["id"] in DONE]
+    write("tests.csv", [names.get(k, k) for k in keys], [["" if t[k] is None else t[k] for k in keys] for t in ordered])
     write("reopen.csv", ["condition", "class", "expected_usd_per_net_t", "passes_by_itself", "basis"], REOPEN)
     write("figures.csv", ["key", "value", "source_note"], FIGURES)
     for t in rdec:
-        print(t["rank_decision"], t["id"], t["rank20"], t["score20"], t["score_dec"], "| check", t["check_rank_decision"], t["check_rank20"], t["check_score_dec"], "| group", t["access_group"])
-
+        print(t["rank_decision"], t["id"], t["rank20"], t["score20"], t["score_dec"], "group", t["access_group"])
 
 if __name__ == "__main__":
     main()

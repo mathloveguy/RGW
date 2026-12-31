@@ -80,3 +80,6 @@ Forest regrowth (class C, decades only) is expected to cost about $64 a net tonn
 Cross-note audit. The files above are unchanged.
 
 - (1 Jan 2027 session) **Forest, settled.** Class C (decades): expected $63 a net tonne on priced pasture in Acre, $96 in Pará and $24 on unsited modeled land; no examined documented deployment is at an expected $20 or less, and renewal for 1,000 years costs at least $41 ([forest reconciliation](../../replication/reconcile_forest/README.md)). This rebuild's $64 (Amazon pasture) and about $30 (modeled land) are superseded.
+- (1 Jan 2027 session) **Source audit.** The R$770 per hectare pasture lease has no stated period in the press source; reading it as per year is an assumption ([source audit](../../evidence/verification_e20/README.md)).
+
+**Later finding (1 Jan 2027):** The 1,000-year renewal figure of at least $41 is for the reconciled modeled case; the [design note](../../forest_design/README.md) gives $38-46 on modeled land and at least about $71 on documented land.

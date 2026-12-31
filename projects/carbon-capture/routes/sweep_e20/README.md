@@ -4,7 +4,7 @@
 
 ## Findings
 
-1. **None of the 27 routes screened here passes (24 by the author, 3 added in the check).** None has an expected cost of $20 or less, so supply at that cost is zero. The four priced properly come out at an expected **$118 to $173**.
+1. **None of the 27 routes screened here passes (24 by the author, 3 added in the check).** None has an expected cost of $20 or less, so supply at that cost is zero. The four priced properly come out at an expected **$118 to $173**. (The $173, Los Angeles sludge, was replaced on 1 Jan 2027: see "Later finding".)
 2. **The closest with 1,000-year storage (class A) is CO2 from ethanol fermentation, dissolved in wastewater that a Kansas city already sends down two deep wells: $118 expected, $80 central, $36 at best.** It is a **biogenic point source, not direct air capture**, and adds to no air-capture supply. Ordinary injection of such CO2 is cheaper but far above $20: about $75 expected at the best documented plant and $74 for the 2.4 Mt a year examined, with no documented supply at $50 or less ([rebuild](../replication/fermentation/README.md), [plant note](../biogenic_e20/README.md)) [N].
 3. **At central monitoring costs, with a registry fee, a $20 target leaves about $2 a tonne at 100,000 t a year for everything except monitoring and registry, and about $10 at 1 Mt. At expected monitoring costs it leaves nothing and $6.6** [D on N]. Most new ideas are smaller than that at one site.
 4. **Carbon that is already collected is usually too dilute.** Sending liquid down a disposal well costs about $3.8 per m³ [D on S], so $20 needs about 360 kg of CO2 per m³ at 1 Mt a year. Distillery waste holds about 95 [D on U], and Los Angeles sludge, as injected, about 60 [D].
@@ -58,6 +58,8 @@ Rough **central** costs [D on A], before any chance of refusal; the four priced 
 
 **Reopened:** deep injection of organic slurry. The [coverage audit](../coverage/README.md) lists it as covered under class B burial, but no note prices it. A [registry method](https://registry.isometric.com/protocol/biomass-geological-storage) states storage estimated at over 1,000 years [S], so I treat it as class A.
 
+**Later finding (1 Jan 2027):** the [slurry note](../slurry_e20/README.md) now prices this route from two operating projects and replaces my figures for it. Los Angeles paid about $22-24 per m³ of thin slurry, against the $1.9-6.3 for a well that I assumed, plus $4-20 per tonne for solids. So **my $173 expected for Los Angeles sludge is too low: $739 (enlarged site) to $1,200 (today)**, and the storage class is unproven, not A. My thick-waste paper case of $21.5-37 used a well cost for liquids only; with fees for wells and caverns that take solids it is about $85-590 before haul. The rough manure and paper-mill slurry rows in the screen rest on the same well cost and are also too low. No finding that a route passes changes, because none did.
+
 **Not reopened:** slag on paddies, silicate for lime and beach olivine ([sweep](../sweep/README.md)); thinning slash, $25-32 at best ([biomass](../replication/biomass/README.md)); mine-clearing debris, not removal ([red team](../redteam/README.md)); sunk crop residue ([coverage](../coverage/README.md)).
 
 ## Four routes priced
@@ -93,7 +95,7 @@ Storm wood's $15 is class B, stacks every favorable input and has no documented 
 **3. Sludge slurry.** This is real. Los Angeles hauls [85 of its 750 short tons a day](https://cityclerk.lacity.org/onlinedocs/2026/26-0784_rpt_cao_03-19-26.pdf) to a deep well [S]; an [EPA draft](https://archive.epa.gov/region09/water/archive/web/pdf/r9uic-ca5-fy11-3r-draft-city-of-la-class-v-exp-uic-permit-fact-sheet.pdf) allows 400 [S]. Only the extra 315 count.
 - *Permit:* experimental Class V; the first term expired in 2011 and was continued. The project aims to recover methane [S], and recovered methane that is burned is not storage, so class A is uncertain.
 - *Haul:* free under the study's rule, because it replaces a longer trip to a farm.
-- *Cost:* each tonne of cake went down with about 5.5 m³ of slurry [D on S, five years assumed]. No operating cost was found.
+- *Cost:* each tonne of cake went down with about 5.5 m³ of slurry [D on S, five years assumed]. No operating cost was found at the time; a 2010 city contract has since given one (see "Later finding").
 - *Yield:* a Kansas site reports about [79,000 t removed](https://ktar.com/national-news/from-oil-field-storage-to-climate-tool-the-salt-caverns-now-swallowing-sewage-sludge) from 230,000 t of waste, 0.34 t per tonne [D on S]. The article says "carbon"; I read it as CO2. A buyer paid about $382 per tonne [D on U], a price, not a cost.
 
 **4. Storm wood.** Only wood that would be burned or mulched counts.
@@ -107,7 +109,7 @@ Storm wood's $15 is class B, stacks every favorable input and has no documented 
 [passing_routes.csv](passing_routes.csv) has the arithmetic. All are paper cases.
 
 1. **Thick organic waste beside a very large disposal field:** about 335 kg of CO2 per m³ (roughly 9% carbon by weight), on trips that already end there, at about 1 Mt a year.
-   - At 300 kg/m³, with nothing charged for solids or haulage, $21.5; with $4 per m³ for solids, $37.
+   - **Withdrawn (1 Jan 2027):** the 335 kg/m³ threshold and $21.5-37 at 300 kg/m³ used liquid-only well costs. With fees for solids: about $85-590 before haul (see "Later finding").
    - Cattle feedlots near western Kansas disposal wells might come closest. I found no record of manure tonnage, thickness limits and spare well capacity together.
 2. **Alkaline water now destroyed, at a works far larger than any documented, with consent to discharge.** A hypothetical 200,000 t a year of alkali gives $48 expected; $20 needs about 700,000 t a year ([expected note](../expected/README.md)), or about 374,000 net t a year on the [site note](../effluent_sites/README.md) basis.
 3. **A reactive solid already moved on site,** over 126 kg per tonne moved, that would not have reacted anyway, at 1 Mt a year. Waste lime meets the first condition; no idle stock of that size is documented.
@@ -122,7 +124,7 @@ Run `python3 -B sweep_e20.py`; it writes every CSV here except `sources.csv`.
 
 ## Independent check (31 Dec 2026, second AI session)
 
-**Confirmed.** Two reruns reproduced the original CSVs byte for byte. A separate calculation ([workspace](../../../../workspace/claude/dac5/sweep_e20_check/recompute.py)) gave the first four expected costs: $101, $142, $173, $118. Re-opened: the Hutchinson, Jalisco, Los Angeles, Belle Glade and registry sources. The coverage claim holds: the [row](../coverage/coverage.csv) "Biomass burial / injection" lists slurry injection as covered at class B, $10-50, but those are wood-burial estimates; only a bio-oil contract price exists for any injection. Organic slurry was never priced.
+**Confirmed.** Two reruns reproduced the original CSVs byte for byte. A separate scratch calculation, kept outside the repository, gave the first four expected costs: $101, $142, $173, $118. Re-opened: the Hutchinson, Jalisco, Los Angeles, Belle Glade and registry sources. The coverage claim holds: the [row](../coverage/coverage.csv) "Biomass burial / injection" lists slurry injection as covered at class B, $10-50, but those are wood-burial estimates; only a bio-oil contract price exists for any injection. Organic slurry was never priced.
 
 **Corrected (old to new):**
 - Hutchinson: expected $101 to $118, central $73 to $80. The old compression mode ($28) lay below the rebuilt note's lowest 100,000 t figure, and storage-well terms had too little weight. Each change alone gives $107 and $112.
@@ -135,3 +137,10 @@ Run `python3 -B sweep_e20.py`; it writes every CSV here except `sources.csv`.
 **Weak points.** Costs for landfills, wells and solids handling are assumed. The envelope's monitoring is for field routes; an Isometric fee also buys verification. Storm wood assumes a storm supply every year; a [congressional report](https://www.everycrsreport.com/files/20080402_RL33477_3c8d5e97fff163566dd9cbbcda1226da3605b599.html) confirms such debris is ground for re-use or burned, but gives no wood tonnage. A [chart](https://journals.ku.edu/mg/article/download/15525/14185) groups three disposal wells in Rice County, where Lyons is, as "Kansas Ethanol & Compass Minerals" [S]; injecting at the plant itself, without a pipeline, was not priced.
 
 **For the summary page:** A fourth search found no route with an expected cost of $20; the closest class A case, plant-captured (not air-captured) fermentation CO2 in disposal water at Hutchinson, Kansas, comes to about $118 a tonne.
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- (1 Jan 2027 session) **Size of a passing wastewater works, one conversion.** The sizes quoted for $20 are on three bases: 905,000 t CO2-eq a year of alkali destroyed, about 602,000 net-equivalent, and about 356,000 net at full grant (374,000 in the site note). The search for such a works has been done: the largest documented is 48,400 t CO2-eq and no sector reaches it, which makes it very unlikely, not proven absent ([size of the alkali resource](../alkali_bound/README.md)).
+- (1 Jan 2027 session) **Slurry figures superseded.** The $173 for Los Angeles sludge and the thick-waste paper case are replaced by the [slurry note](../slurry_e20/README.md): $1,120 (enlarged $699) with class unproven, and $333 for its 1 Mt paper case. Its corrected figures also replace the $739 to $1,200 quoted above.

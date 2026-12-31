@@ -1,0 +1,49 @@
+route,change_held_in_every_draw,expected_usd_per_t_40000_draws,expected_usd_per_t_200000_draws
+fmnr,no unpriced farmer labour or inputs (NOT the study rule),35.7,89.6
+fmnr,nothing would have happened anyway,71.2,89.6
+fmnr,no leakage,82.2,89.6
+fmnr,no yearly loss or collapse,50.3,89.6
+fmnr,carbon gain known to be the central value,101,89.6
+fmnr,"carbon gain twice the central value, known",50.5,89.6
+silvo,no unpriced farmer labour or inputs (NOT the study rule),82,96.8
+silvo,nothing would have happened anyway,77.6,96.8
+silvo,no leakage,88.6,96.8
+silvo,no yearly loss or collapse,49.4,96.8
+silvo,carbon gain known to be the central value,113,96.8
+silvo,"carbon gain twice the central value, known",53.4,96.8
+agrof,no unpriced farmer labour or inputs (NOT the study rule),46.3,79.1
+agrof,nothing would have happened anyway,58.4,79.1
+agrof,no leakage,70.4,79.1
+agrof,no yearly loss or collapse,33.8,79.1
+agrof,carbon gain known to be the central value,89.5,79.1
+agrof,"carbon gain twice the central value, known",44.9,79.1
+kenya,no unpriced farmer labour or inputs (NOT the study rule),60,133
+kenya,nothing would have happened anyway,101,133
+kenya,no leakage,118,133
+kenya,no yearly loss or collapse,62.7,133
+kenya,carbon gain known to be the central value,136,133
+kenya,"carbon gain twice the central value, known",68,133
+soil,no unpriced farmer labour or inputs (NOT the study rule),189,350
+soil,nothing would have happened anyway,249,350
+soil,no leakage,303,350
+soil,no yearly loss or collapse,166,350
+soil,carbon gain known to be the central value,300,350
+soil,"carbon gain twice the central value, known",150,350
+graze,no unpriced farmer labour or inputs (NOT the study rule),53.1,53.9
+graze,nothing would have happened anyway,40.7,53.9
+graze,no leakage,40.6,53.9
+graze,no yearly loss or collapse,23.1,53.9
+graze,carbon gain known to be the central value,32.5,53.9
+graze,"carbon gain twice the central value, known",16.4,53.9
+mangrove,no unpriced farmer labour or inputs (NOT the study rule),98.9,104
+mangrove,nothing would have happened anyway,53.1,104
+mangrove,no leakage,100,104
+mangrove,no yearly loss or collapse,60.6,104
+mangrove,carbon gain known to be the central value,119,104
+mangrove,"carbon gain twice the central value, known",55.9,104
+imperata,no unpriced farmer labour or inputs (NOT the study rule),131,147
+imperata,nothing would have happened anyway,114,147
+imperata,no leakage,121,147
+imperata,no yearly loss or collapse,54.7,147
+imperata,carbon gain known to be the central value,154,147
+imperata,"carbon gain twice the central value, known",76.9,147

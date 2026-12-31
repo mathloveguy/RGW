@@ -1,6 +1,6 @@
 # Index of notes and full route table
 
-This page lists 86 notes: the 74 behind the [$5 summary](README.md) and twelve [added for the $20 target](#added-for-the-20-expected-cost-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
+This page lists 94 notes: the 74 behind the [$5 summary](README.md) and twenty [added for the $20 target](#added-for-the-20-expected-cost-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
 
 ## Index
 
@@ -90,17 +90,25 @@ Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](targe
 | Note | Question | Headline | By |
 |---|---|---|---|
 | [expected](expected/README.md) | Which route has an expected cost of $20 or less? | None from air at a documented site; supply zero at $20, $50 and $100 | O/S |
-| [effluent_sites](effluent_sites/README.md) | Real alkaline-wastewater sites? | Best site, Rosignano: $497 expected for about 760 t/y; none passes | S/O |
+| [effluent_sites](effluent_sites/README.md) | Real alkaline-wastewater sites? | Best site, Rosignano: $497 expected for about 760 t/y at this note's consent weights (now [about $600](consent_e20/README.md)); none passes | S/O |
+| [consent_e20](consent_e20/README.md) | Would a regulator let Rosignano stop neutralizing? | Unlikely (full 2%, partial 10%, none 88%): about $600 expected (500-1,130) for about 400 t/y | S/O |
+| [alkali_bound](alkali_bound/README.md) | Could any one works destroy enough alkali for $20? | It needs about 905,000 t CO2-eq a year; the largest documented is 48,400; no single works in any sector examined reaches it at central costs, even on its chemical ceiling | S/O |
 | [microbial/fieldcheck](microbial/fieldcheck/README.md) | Do the seller's field data show a microbe gain? | They do not decide: 1.5 t CO2/ha/y, 95% interval -12.4 to 15.3; about $1,000 expected | O/S |
 | [renewal](renewal/README.md) | Forest storage renewed for 1,000 years? | A financial promise; its 1,000-year arithmetic stands, its forest costs are superseded by `reconcile_forest` | O/S |
 | [replication/forest](replication/forest/README.md) | Forest regrowth, rebuilt blind? | $64 on Amazon pasture; superseded by `reconcile_forest` | S, blind |
-| [replication/reconcile_forest](replication/reconcile_forest/README.md) | Forest regrowth, settled? | Class C: expected $63 in Acre, $96 in Pará, $24 on paper; no examined documented deployment at $20; 1,000-year renewal at least $41 | O/S |
-| [biogenic_e20](biogenic_e20/README.md) | Ethanol-plant CO2 stored underground? | Not air capture: $77 at Red Trail, $64-81 by deployment; none at $50 or less | S/O |
-| [replication/fermentation](replication/fermentation/README.md) | Ethanol-plant CO2, rebuilt blind? | Not air capture: $75 at Red Trail, $74 for 2.4 Mt/y; none at $50 or less | O/S |
-| [sweep_e20](sweep_e20/README.md) | Routes missed, for $20? | 27 screened, four priced at $118-173; none passes | O/S |
-| [claims_e20](claims_e20/README.md) | What does the market record show near $20? | No durable tonne delivered near $20; short search | S, O check running |
-| [tests_e20](tests_e20/README.md) | Which checks could move an answer toward $20? | None has more than about a 1% chance for durable removal at a documented site; expert review matters most | S/O |
+| [replication/reconcile_forest](replication/reconcile_forest/README.md) | Forest regrowth, settled? | Class C: expected $63 in Acre, $96 in Pará, $24 on paper; no examined documented deployment at $20; 1,000-year renewal at least $41 (about $38 with the later [design](forest_design/README.md) on modeled land) | O/S |
+| [forest_design](forest_design/README.md) | Cheapest forest programme design? | Class C: $48 on documented land in Acre; real programmes $45-83 all-in at 30 years; $20 not reached | O/S |
+| [classc_e20](classc_e20/README.md) | Trees, soil or mangroves on working or idle land, for decades? | Class C: nothing at $20; no documented route below about $79 ($90 at programme scale), against $48 for forest regrowth; gains unmeasured | S/O |
+| [biogenic_e20](biogenic_e20/README.md) | Ethanol-plant CO2 stored underground? | Not air capture: $79 at Red Trail, $63-79 by deployment after a correction; none documented at $50 or less; benchmark settled in `hub_e20` | S/O |
+| [replication/fermentation](replication/fermentation/README.md) | Ethanol-plant CO2, rebuilt blind? | Not air capture: $75 at Red Trail; benchmark settled in `hub_e20` | O/S |
+| [hub_e20](hub_e20/README.md) | How cheap could stored ethanol-plant CO2 get? | Not air capture: about $75 (67-85) from an operator's cost report; $47 at one unbuilt site, $36 with every saving; never $20 | O/S |
+| [sweep_e20](sweep_e20/README.md) | Routes missed, for $20? | 27 screened, four priced, none passes; its slurry figures are withdrawn, see `slurry_e20` | O/S |
+| [slurry_e20](slurry_e20/README.md) | Organic waste slurry down deep wells? | $840 and $1,120 at two real sites ($699 at a size never reached), $333 on paper; 1,000-year storage unproven | S/O |
+| [claims_e20](claims_e20/README.md) | What does the market record show near $20? | No durable tonne sold near $20; lowest 1,000-year prices about $100-150 | S/O |
+| [tests_e20](tests_e20/README.md) | Which checks could move an answer toward $20? | Two left, expert review and a bulk register download, each judged under 1% | S/O; later update unchecked |
+| [rules_e20](rules_e20/README.md) | Would different rules change the answer? | Only Rosignano could pass, if avoided acid counts and is worth about $108 a tonne ([settled consent odds](consent_e20/README.md); $88 at earlier odds) | O/S |
 | [outlook_e20](outlook_e20/README.md) | How likely is $20 by 2035 or 2040? | Judgments: durable removal from air at $20 by 2040, about 1% and 2.5% | O and S, separately, compared once |
+| [evidence/verification_e20](evidence/verification_e20/README.md) | Do the sources say what the notes say? | 40 headline figures: 36 matched, one had another meaning (since corrected), three not opened | S |
 
 ## All routes
 
@@ -149,13 +157,16 @@ Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](targe
 | Buried wood | 200-254, or no removal | 72-91; about 180 if branches decay as in landfill tests | 25-32 with free slash, 47 with bought wood | 1, hypothetical; at 0.01, 141 central | B | methane from decay, residue price | [rebuilt](replication/biomass/README.md) |
 | Buried straw, dry lined cell | no net removal if wet | 158 | not built | 1, assumed | B | lining, straw price | [rebuilt](replication/biomass/README.md) |
 | Biological: forest regrowth, pasture in Acre, Brazil | 3,310 | 41; **expected 63** | 5.0 | 0.27 if 100,000 ha enrolled; no contracted site | C, does not count | land, yearly loss, leakage | [settled](replication/reconcile_forest/README.md) |
+| Biological: forest regrowth, all Acre, best programme design | not given | 30; **expected 48** | not given | 0.3 if 100,000 ha enrolled; no contracted site | C, does not count | loss, leakage, rent | [design](forest_design/README.md) |
 | Biological: forest regrowth, pasture in Pará, Brazil | 5,140 | 59; **expected 96** | 9.9 | 2.0 if 1 million ha enrolled; no contracted site | C, does not count | land, slower regrowth | [settled](replication/reconcile_forest/README.md) |
+| Biological: trees on working farmland and pasture (Sahel 140,000 ha; Colombia; Uganda 894 ha; Kenya 45,000 ha) | 3,120-22,900 | 69-88; **expected 79-133** | 3-8 | none at $50; 0.0006-0.05 per programme | C, does not count | little carbon per hectare, gain unmeasured | [class C search](classc_e20/README.md) |
 | Biological: forest regrowth, cheapest modeled land, paper case | 1,340 | 14; **expected 24** | 2.3 | 0 documented | C, does not count | implied rent, assumed growth | [settled](replication/reconcile_forest/README.md) |
 | Benchmark, not air capture: ethanol-plant CO2 stored, first screen | 126-153 (biogas) | 65 | 18-20 (composite floor, not an all-in cost) | about 100, from production data | A | compression | [biogenic](biogenic/README.md); superseded by the next row |
-| Benchmark, not air capture: ethanol-plant CO2 stored, Red Trail | none audited | 67; **expected 75** | 24 with every change at once | 0.14; 2.4 for all plants examined, expected 74 | A | capital, power, upkeep | [rebuilt](replication/fermentation/README.md), [levers](biogenic_e20/README.md) |
+| Benchmark, not air capture: ethanol-plant CO2 stored, ADM Decatur | none audited per net tonne | **expected 75** (67-85) | not given | 0.46; 2.3 for all plants injecting or shipping, expected 70 | A | capital, upkeep, power | [hub](hub_e20/README.md) |
+| Not air capture: ethanol-plant CO2, one very large unbuilt site (Marquis) | not given | **expected 47** | 36 expected with every saving | 0.72, permit under appeal | A | permit, site size | [hub](hub_e20/README.md) |
 | Not air capture: ethanol-plant CO2 dissolved in a Kansas city's disposal water | 258 | 80; **expected 118** | 36 | 0.046 expected, not built | A | compression, well permit | [checked](sweep_e20/README.md) |
 | Not air capture: distillery waste injected, Jalisco | 504 | 105; **expected 142** | 25.5 | 0.009 expected, no such project | A | dilute waste, suitable rock, consent | [checked](sweep_e20/README.md) |
-| Sewage sludge injected, extra tonnage at Los Angeles | 458 | 137; **expected 173** | 44 | 0.014 expected | A, uncertain if methane is recovered | dilute slurry | [checked](sweep_e20/README.md) |
+| Organic waste slurry injected, Kansas and Los Angeles | 1,980; 2,280 | 291; 664; **expected 840 and 1,120** (699 at a size never reached) | 97; 306 | 0 counted; storage unproven | unproven | storage proof, solids handling | [slurry](slurry_e20/README.md) |
 | Storm wood in existing landfills | no removal | 68; **expected 118** | 15 | 0.088 expected, no documented landfill | B | landfill cost, wood otherwise burned | [checked](sweep_e20/README.md) |
 | Forest slash piles buried, not burned | 375 | 77; **expected 85** | 11; 25-32 rebuilt | 0.53 modeled, no burial site | B | would the pile have burned | [red team](redteam/README.md), [expected](expected/README.md) |
 

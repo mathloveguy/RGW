@@ -1,0 +1,5 @@
+route,gain_median_t_c_per_ha_y,gain_needed_for_20_t_c_per_ha_y,same_in_t_co2,share_would_happen_anyway_held_at,chance_a_test_of_gain_and_additionality_leaves_expected_le20,highest_gain_in_the_assumed_range_t_c,needed_gain_is_above_that_range
+fmnr,0.35,1.8,6.6,0.5,0%,1.5,yes
+silvo,1.2,6.26,23,0.2,0%,4.0,yes
+agrof,1,4.41,16,0.45,0%,3.0,yes
+mangrove,1.8,9.27,34,0.5,0%,4.5,yes

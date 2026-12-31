@@ -1,0 +1,5 @@
+site,expected_if_waiting_for_permit,expected_if_building_first,better
+marquis,47.2,51.9,wait
+indiana,57.6,63.6,wait
+pekin,47.8,60.8,wait
+cardinal,57.1,59.2,wait

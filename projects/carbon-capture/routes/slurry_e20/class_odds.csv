@@ -1,0 +1,13 @@
+deployment,weight_on_not_accepted,probability_not_accepted,expected_usd_per_net_t,tag
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y",half,0.25,560,D
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y",as used,0.5,841,D
+"Kansas salt caverns (Great Plains, operating), 77,000 wet t/y",double,1.0,no removal,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day",half,0.15,924,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day",as used,0.3,1120,D
+"Los Angeles deep sandstone (TIRE, operating), about 100 short tons of cake a day",double,0.6,1960,D
+"Los Angeles expanded to 250 short tons a day (priced in contract, never reached)",half,0.15,576,D
+"Los Angeles expanded to 250 short tons a day (priced in contract, never reached)",as used,0.3,700,D
+"Los Angeles expanded to 250 short tons a day (priced in contract, never reached)",double,0.6,1220,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",half,0.225,236,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",as used,0.45,332,D
+"PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",double,0.9,1830,D

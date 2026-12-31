@@ -1,0 +1,8 @@
+case,cost_at_0.17_Mt,cost_at_0.4_Mt,cost_at_1_Mt,cost_at_3_Mt,cost_at_6_Mt,Mt_per_yr_for_50,Mt_per_yr_for_30,Mt_per_yr_for_20
+expected inputs,76.0,50.8,38.1,22.7,19.3,0.417,1.66,5.25
+power $45,72.0,46.8,34.1,20.1,16.6,0.347,1.32,3.16
+built at the engineering estimate,69.8,45.6,33.4,20.4,17.5,0.331,1.29,3.31
+power $45 and engineering-estimate cost,65.8,41.6,29.4,17.7,14.8,0.275,0.955,2.29
+"poor rock: 0.25 Mt/y per well, 7,200 ft",80.4,54.4,40.9,25.1,21.6,0.490,2.00,9.33
+"shallow good rock: 2 Mt/y per well, 3,600 ft",74.5,50.2,37.9,22.5,19.0,0.407,1.62,4.90
+"floor inputs, power $45",36.3,24.0,17.9,10.1,8.38,0.100,0.245,0.676

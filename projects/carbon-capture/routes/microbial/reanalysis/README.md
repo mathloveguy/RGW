@@ -21,7 +21,7 @@ The check was left in place. Getting past it means choosing the unit of analysis
 3. **Repair of `load()` only**, as the registration allows (diff below; md5 after `d1bd3be4db75e0fc2b86357306925a78`). No threshold, estimator or check changed.
 4. **Rerun:** 47 points read, 47 with a baseline, none skipped, change equal to post minus pre within the script's tolerance. Then the stop above. A second run printed the same text. No `results.csv`, `fields.csv`, `verdict.csv` or `ledger.csv` was written, so this folder adds no ledger row.
 
-Screen outputs are in `workspace/claude/dac5/m1/` (`registered_run.txt`, `registered_run_after_repair.txt`, `repeat_run.txt`).
+Screen outputs (`registered_run.txt`, `registered_run_after_repair.txt`, `repeat_run.txt`) are kept outside the repository.
 
 ```diff
      cce = {}                                       # sample ID -> CCE %
@@ -63,7 +63,7 @@ Chosen after seeing the data. It applies the script's own functions to four ways
 | Untreated points dropped | 8 + 5 | 23 + 21 | 1.95 | -6.81 | 10.71 | -12.3 to 16.2 | hold |
 | Whole field dropped | 7 + 5 | 22 + 21 | 1.72 | -8.27 | 11.71 | -14.7 to 18.2 | hold |
 
-With `QT-PV` as two units (the full script run on that relabelling, outputs in `workspace/claude/dac5/m1/exploratory/`):
+With `QT-PV` as two units (the full script run on that relabelling, outputs kept outside the repository):
 
 - 0.082% CCE; two-sided 90% interval -9.8 to 12.7 t; Welch p = 0.82; exact permutation p = 0.84.
 - Bootstrap of whole fields: 95% -9.6 to 13.2 t, one-sided lower bound -5.8.

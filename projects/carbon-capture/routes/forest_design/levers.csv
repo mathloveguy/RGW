@@ -1,0 +1,24 @@
+lever,expected_usd_per_t,change_from_settled,evidence
+settled Acre case,62.8,0,"30000 draws, like every row here; $63 with 200,000"
+site choice: only land without a burn record,56,-6.8,"unburnt stands average 2.61 against 2.22 t C/ha/y for all stands in the region [D on S]; part credit taken, mean 2.3 against 2.03"
+"natural regeneration, little fencing, no planting",58.5,-4.27,BNDES-IDB low end $191; Busch median $171 (2025$); published medians $513 passive and $804 assisted [S via N]; mean $440 against $571
+planting instead (same growth),120,57.3,"published cost of full planting is several times regeneration [S via N, A for the range]"
+auction or tender that also scores additionality: premium 13 % on average instead of 27 %,59.4,-3.37,Malawi trial: 30 % lower cost per surviving tree; size here [A]
+auction on price alone: share that would regrow anyway 0.20-0.80,98.2,35.4,US conservation auction: three quarters of marginal winners not additional; cheap bids come from them [S]; range [A]
+"satellite maps with field samples, $1-8/ha/y",61.5,-1.26,World Bank carbon fund: $0.40-3.70 per contracted tonne for project development [S]; range [A]
+"payment only on verified results, behaviour unchanged",62.8,0,moves risk to the landholder; no change in real cost
+scale: overhead,62.8,0,no saving taken: 26 % (Khasi 2024) and 27 % (COOPEAGRI) are already the settled average of 25 %
+improve remaining pasture: leakage 5-40 % (mode 15) instead of 5-55 % (mode 25),74.1,11.3,adds $600 per enrolled hectare in present value [D on S and A]; effect on leakage [A]
+"same, if ranchers bear and recover the cost (not counted)",56.3,-6.53,shown to size the lever; a cost is left out
+"fire and grazing protection: loss halved to 0.75 % a year, free",52.4,-10.4,shown to size the lever; no source gives the effect of spending on loss
+loss doubled to 3 % a year (median),84.9,22.1,same
+"loss halved, but upkeep raised to $40/ha/y",56.8,-5.97,break-even search
+"loss halved, but upkeep raised to $60/ha/y",62.7,-0.0835,break-even search
+"loss halved, but upkeep raised to $80/ha/y",68.6,5.8,break-even search
+"contract of 10 years, tonnes counted as standing at its end",57.4,-5.43,shorter contracts store for less time; Uganda: clearing resumed at 5.9 % a year in villages after payment ended [S]
+"contract of 20 years, tonnes counted as standing at its end",54.8,-7.99,shorter contracts store for less time; Uganda: clearing resumed at 5.9 % a year in villages after payment ended [S]
+"contract of 30 years, tonnes counted as standing at its end",62.8,0,shorter contracts store for less time; Uganda: clearing resumed at 5.9 % a year in villages after payment ended [S]
+cumulative design: + no burn record,56,-6.8,
+cumulative design: + natural regeneration,52.2,-10.6,
+cumulative design: + scored tender,49.2,-13.6,
+cumulative design: + lean monitoring,48.1,-14.7,

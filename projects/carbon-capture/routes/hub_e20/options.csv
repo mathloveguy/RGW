@@ -1,0 +1,15 @@
+key,design,note,status,expected_usd_per_net_t,p10,median,p90,share_le20,share_le30,share_le50,share_le75,share_no_removal,mean_net_mt_per_yr,expected_without_registry_fee,expected_at_5pct_charge,expected_at_12.5pct_charge
+1a,as built: Red Trail ND,running costs from filings and ADM,documented,78.6,71.7,77.6,87.8,0.000,0.000,0.000,0.294,0.000,0.137,76.5,70.8,94.3
+1b,as built: Blue Flint ND,running costs scaled from ADM,documented,76.8,69.8,76.1,85.6,0.000,0.000,0.000,0.419,0.000,0.163,74.8,67.2,96.1
+1c,as built: ADM Decatur IL,capital and running cost from ADM's final report,documented,75.0,66.5,75.0,85.3,0.000,0.000,0.000,0.501,0.000,0.460,73.0,61.5,102
+1d,as built: ADM Decatur IL with donated software and training centre,all of Table 1,documented,82.1,72.8,82.1,93.3,0.000,0.000,0.000,0.170,0.000,0.460,80.1,66.6,113
+1e,"as built: Trailblazer shippers NE (Green Plains, ADM Columbus)",power at $70,documented,68.2,58.4,67.4,79.5,0.000,0.000,0.000,0.786,0.000,1.53,66.3,63.1,78.4
+2a,"gas compression, own well: Red Trail redesigned",what-if at a real plant,what-if,74.2,67.5,73.3,82.9,0.000,0.000,0.000,0.626,0.000,0.152,72.3,64.9,92.9
+2b,"gas compression, own well: Cardinal IN",permit granted March 2026,permitted,57.1,51.7,56.7,67.3,0.000,0.000,0.040,0.947,0.050,0.272,55.1,50.3,70.7
+3,one very large plant: Marquis IL,"permit issued, stayed by appeal","permitted, stayed",47.2,37.4,42.9,no removal,0.000,0.000,0.627,0.833,0.151,0.719,45.2,40.2,61.0
+4a,shared well field: Cardinal + Greenville + Portland (IN/OH),needs a larger permit,proposed here,57.6,51.5,57.2,65.8,0.000,0.000,0.047,0.988,0.000,0.530,55.6,49.9,72.8
+4b,shared well field: Pekin + Peoria IL,no permit filed that we found,proposed here,47.8,43.2,48.4,no removal,0.000,0.000,0.590,0.749,0.251,0.611,45.8,41.6,60.1
+5,fill spare permitted rate: ADM Decatur IL,"same well and skids, more tonnes",what-if,61.9,52.4,61.0,79.4,0.000,0.000,0.036,0.836,0.000,0.614,59.9,51.3,83.1
+6,low-cost power: Trailblazer shippers NE,Nebraska public power price,documented,66.5,56.5,65.7,77.9,0.000,0.000,0.003,0.834,0.000,1.53,64.5,61.4,76.7
+7a,stacked: ADM Decatur IL,5 + shared storage work + power at $60 or less + lean verification,what-if,56.6,47.4,55.8,73.5,0.000,0.000,0.217,0.918,0.000,0.614,55.5,46.1,77.8
+7b,stacked: Marquis IL,3 + cheaper skids + permit extended + power at $60 or less + lean verification,what-if,35.7,32.5,35.8,no removal,0.000,0.006,0.849,0.849,0.151,0.719,34.5,31.5,44.1

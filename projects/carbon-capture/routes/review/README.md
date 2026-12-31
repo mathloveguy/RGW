@@ -130,3 +130,6 @@ Cross-note audit.
 - (1 Jan 2027 session) **Expected cost at real sites.** Rosignano is expected to cost $497 per net tonne ($27 only at best with consent), for about 760 expected net t a year; no documented site passes $20 ([site note](../effluent_sites/README.md)).
 - (1 Jan 2027 session) A $20 expected cost needs about 374,000 net t a year at one works at the judged consent odds; the largest documented stream is worth 32,200 net t ([site note](../effluent_sites/README.md)).
 - (1 Jan 2027 session) The target is now a $20 average expected cost, not $5; see the [expected-cost note](../expected/README.md).
+- (1 Jan 2027 session) **Size of a passing wastewater works, one conversion.** The sizes quoted for $20 are on three bases: 905,000 t CO2-eq a year of alkali destroyed, about 602,000 net-equivalent, and about 356,000 net at full grant (374,000 in the site note). The search for such a works has been done: the largest documented is 48,400 t CO2-eq and no sector reaches it, which makes it very unlikely, not proven absent ([size of the alkali resource](../alkali_bound/README.md)).
+
+**1 January 2027, new target.** The owner now asks for an average expected cost of $20 per net tonne. Everything above concerns the $5 study only. For the $20 work (ten assumptions to attack, questions by specialty and a reply form), see [review packet, part 2](target20.md).

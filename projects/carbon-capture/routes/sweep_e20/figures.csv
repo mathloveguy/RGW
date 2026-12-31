@@ -12,7 +12,7 @@ Kansas removal per tonne waste,0.343,"79,000 of 230,000 t [S]"
 "all Kansas Arbuckle water, Mt CO2 a year",4.83,127 million m3 x 38 kg
 "cheapest screened removal with monitoring free, $/net t",39,D
 "truck rate quoted in replication/slag prose, $/t-km",0.18,N; its script computes 0.132
-"Hutchinson expected, compression change alone",107,workspace/claude/dac5/sweep_e20_check/recompute.py
+"Hutchinson expected, compression change alone",107,"a separate scratch calculation, kept outside the repository"
 "Hutchinson expected, permit weights alone",112,same
 "alkaline wastewater 200,000 t/y expected",48,"N, expected/results.csv row eff200; hypothetical works"
 "alkali needed for $20, t/y",700000,"N, expected/what_if.csv row eff700, 17.8"
@@ -22,4 +22,4 @@ Kansas removal per tonne waste,0.343,"79,000 of 230,000 t [S]"
 expected note's own remainder at 100 kt,1.5,"20 - 18.5, expected note"
 "contact surface at 12 kg/m2/y, 100 kt, rounded",0.23,envelope.csv 0.229
 "Frontier price, $/t",382,"U; a price, not a cost"
-Hutchinson expected under the first-session compression and permit weights,101,"first session, reproduced exactly by workspace check"
+Hutchinson expected under the first-session compression and permit weights,101,"first session, reproduced exactly by a separate scratch calculation"

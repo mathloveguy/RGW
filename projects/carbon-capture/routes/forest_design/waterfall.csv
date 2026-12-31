@@ -1,0 +1,27 @@
+step,change_usd_per_t,running_total_usd_per_t,kind,input_taken_from
+land rent / regrowth ($73 / 10.4 t CO2 a hectare a year),7.05,7.05,real resource cost,"RF settled.csv 'check: Acre rent weighted by cattle share'; Acre growth central 2.1 t C above ground, x1.25 roots, +0.2 soil, x44/12"
+"slow first years, with cost and tonnes both discounted at 7.5 %",-0.0192,7.03,time convention,RF SHAPE; README 'Time convention'
+"establishment, $500/ha",3.79,10.8,real resource cost; partly a design choice,RF differences.csv 'establishment' (BNDES-IDB range)
+"upkeep and protection, $20/ha/y for 30 years",1.93,12.7,real resource cost; dollar value assumed,RF differences.csv 'protection and upkeep'
+monitoring $6/ha/y and registry levy $0.23/t,0.808,13.6,real resource cost,RF differences.csv 'monitoring and verification'
+"owner premium, 20 % of rent",1.41,15,consequence of how the programme is run: a transfer above what the land is worth,RF differences.csv 'overhead and landholder payments'
+overhead 20 % and preparation $20/ha,3.14,18.1,real resource cost,same row
+own emissions 2 % and darker land 3 %,0.929,19,real resource cost (smaller benefit),RF differences.csv 'albedo'; forest.py LIFE
+"land that would regrow anyway, 12 %",2.56,21.6,consequence of how the programme is run (whom it enrolls),RF differences.csv 'additionality'
+"leakage: displaced grazing, 25 %",7.12,28.7,real resource cost (forest cleared elsewhere),RF differences.csv 'leakage'
+"loss of area, 1.5 % a year (only carbon standing at year 30 counts)",12.2,40.9,real resource cost; the rate is a guess,"RF differences.csv 'yearly loss on paid land', 'how a loss is counted'"
+"spread of inputs: averages are worse than most-likely values, and cost rises faster than it falls",18.1,59,penalty for not knowing,RF base_draw ranges
+refusal: 10 % of land never enrolled after preparation,0.0467,59.1,consequence of how the programme is run,RF base_draw
+collapse: 10 % of programmes lose 10 % a year more from a random year (delivery shortfall and outright failure),3.92,63,consequence of how the programme is run; probability assumed,RF base_draw
+"CHECK against RF: central, expected",,"40.9, 63",,RF: 40.9 and 63
+"same expected case, nothing discounted",,47.8,time convention,RF: 48
+removed alone from the expected $63: leakage,-17.9,45,order-free size,30000 draws
+removed alone from the expected $63: loss of area (collapse kept),-20.7,42.2,order-free size,30000 draws
+removed alone from the expected $63: land that would regrow anyway,-11,51.9,order-free size,30000 draws
+removed alone from the expected $63: rent and premium,-32,30.9,order-free size,30000 draws
+removed alone from the expected $63: establishment,-18.8,44.2,order-free size,30000 draws
+removed alone from the expected $63: upkeep,-8.81,54.2,order-free size,30000 draws
+removed alone from the expected $63: monitoring,-3.09,59.9,order-free size,30000 draws
+removed alone from the expected $63: overhead,-12.7,50.3,order-free size,30000 draws
+removed alone from the expected $63: owner premium,-6.9,56.1,order-free size,30000 draws
+removed alone from the expected $63: refusal and collapse,-3.88,59.1,order-free size,30000 draws

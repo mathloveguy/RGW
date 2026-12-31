@@ -6,19 +6,19 @@ AI desk study, 31 December 2026. 2025 USD per net tonne. `python3 biogenic_e20.p
 
 ## Findings
 
-**No examined case has an expected cost of $20 or less. Supply at $20: zero. No audited all-in cost per tonne was found.**
+**No examined case has an expected cost of $20 or less. Supply at $20: zero. No audited all-in cost per tonne was found**, though parts of the running cost have now been read ([later finding](#later-finding-1-jan-2027-running-costs-that-can-be-read)).
 
 | Deployment | Expected $ | 10th / median / 90th | Share of draws at or below $20 / $30 / $50 / $75 | Net t a year |
 |---|---|---|---|---|
-| 1. Best documented plant: Red Trail | **77** | 68 / 76 / 88 | 0% / 0% / 0% / 43% | 139,000 |
-| 2a. On site or <=50 km, injecting with reported capital (Red Trail, Blue Flint, ADM) | **81** | 71 / 82 / 94 | 0% / 0% / 0% / 22% | 840,000 |
-| 2b. Same, all seven built or permitted sites | **67** (four sites with modelled capital) | 59 / 66 / 76 | 0% / 0% / 0.04% / 88% | 2.06 million |
+| 1. Best documented plant: Red Trail | **79** | 70 / 78 / 90 | 0% / 0% / 0% / 33% | 139,000 |
+| 2a. On site or <=50 km, injecting with reported capital (Red Trail, Blue Flint, ADM) | **74** | 65 / 74 / 84 | 0% / 0% / 0% / 56% | 840,000 |
+| 2b. Same, all seven built or permitted sites | **63** (four sites with modelled capital) | 56 / 63 / 73 | 0% / 0% / 0.2% / 93% | 2.06 million |
 | 3. Pipeline: Green Plains' three plants on Trailblazer | **64** (transport and storage fee assumed, no source) | 57 / 64 / 73 | 0% / 0% / 0.3% / 95% | 655,000 |
 | Paper case: one new 1 Mt/y well on site | 46 | 36 / 44 / 64 | 0% / 0.5% / 74% / 94% | 706,000 |
 
 200,000 draws. 5% of paper-case draws remove nothing (permit refused [A]).
 
-**Supply by expected cost** (plants with reported capital, [supply.csv](supply.csv)): **zero at $20, $30 and $50.** At $75, 0.66 Mt/y (Green Plains alone, and only at the assumed fee). At $100, 1.5 Mt/y.
+**Supply by expected cost** (plants with reported capital, [supply.csv](supply.csv)): **zero at $20, $30 and $50.** At $75, 1.2 Mt/y (ADM, and Green Plains only at the assumed fee). At $100, 1.5 Mt/y.
 
 Sites with modelled capital are not supply. The model puts Marquis (0.69 Mt/y) at $47, but it has no published cost, has injected nothing and its permit is under appeal [U]. The CSV lists such sites as paper only.
 
@@ -38,13 +38,13 @@ Central expected values, $ per net tonne ([costs.csv](costs.csv)).
 
 | Line | Red Trail | Blue Flint | Basis |
 |---|---|---|---|
-| Capital (compression or liquefaction, flowline, wells) | 24.7 | 31.3 | **reported spending**, charged at 7.5% a year |
-| Power | 14.9 | 9.5 | Red Trail 184 kWh/t audited; price $45-100/MWh and Blue Flint use [A] |
+| Capital (compression or liquefaction, flowline, wells) | 24.7 | 31.4 | **reported spending**, charged at 7.5% a year |
+| Power | 16.8 | 10.7 | Red Trail 184 kWh/t audited; price $54-109/MWh [D from its filings] and Blue Flint use [A] |
 | Labour, maintenance, insurance, tax | 19.2 | 24.4 | [A] 2-6% plus 1-3% of capital |
 | Monitoring, post-injection care, financial assurance | 11.0 | 10.1 | [A]; amounts scaled from [PureField's EPA estimates](https://www.epa.gov/system/files/documents/2026-01/pcc-fact-sheet_2025-12_final.pdf) [S] |
 | Land and pore space, decommissioning, remediation | 4.8 | 4.7 | [A] |
 | Registry, consumables | 2.4 | 2.3 | [A] |
-| **Total** | **77** | **82** | |
+| **Total** | **79** | **84** | |
 
 - **Red Trail capital:** $38.5M capitalised for the project ([10-K, 2022](https://www.sec.gov/Archives/edgar/data/1359687/000135968722000020/rte-20220930.htm)) [S], in line with Payne's $39M including research [S, secondary]; I add $0-8M for site studies paid by public research money [A].
 - **Blue Flint capital:** about $60M for the whole project, $34M of it systems and equipment ([operator to legislature](https://ndlegis.gov/sites/default/files/committees/68-2023/25.5134.02000presentation1150.pdf)) [S].
@@ -59,39 +59,39 @@ Central expected values, $ per net tonne ([costs.csv](costs.csv)).
 
 ## What would bring the cost toward $20
 
-One change at a time on Red Trail (base $77) and the 1 Mt/y paper case ($46) ([levers.csv](levers.csv)). These are design what-ifs [A], not results.
+One change at a time on Red Trail (base $79) and the 1 Mt/y paper case ($46) ([levers.csv](levers.csv)). These are design what-ifs [A], not results.
 
 | Change | Red Trail | 1 Mt case | Shown at a plant? |
 |---|---|---|---|
-| Five times the size | 49 | 30 | Partly: ADM's 1 Mt plant cost $82 here, mainly from half-use and research spending |
-| Compress gas, no liquefaction | 61 | n/a (already compresses) | Yes: ADM and Trailblazer shippers compress; no cost published by them except Green Plains' capital |
-| Standard skids, capital -25% | 66 | 39 | No cost evidence |
-| One well shared by three | 68 | n/a | Shared pipeline operating; shared well planned (Sterling and Yuma) [U]; Dakota Spirit to use Blue Flint's formation [U] |
+| Five times the size | 51 | 30 | Partly: ADM's 1 Mt plant costs $69 here, mainly because it runs about half full |
+| Compress gas, no liquefaction | 63 | n/a (already compresses) | Yes: ADM and Trailblazer shippers compress; ADM publishes capital and operation; Green Plains only capital |
+| Standard skids, capital -25% | 68 | 39 | No cost evidence |
+| One well shared by three | 70 | n/a | Shared pipeline operating; shared well planned (Sterling and Yuma) [U]; Dakota Spirit to use Blue Flint's formation [U] |
 | Power at $35/MWh | 70 | 42 | Price, not a design; not shown at these plants |
-| Capital charge 5% | 69 | 41 | Financing, not engineering |
-| Monitoring halved; self-insured assurance | 73; 74 | 43; 44 | No |
+| Capital charge 5% | 71 | 41 | Financing, not engineering |
+| Monitoring halved; self-insured assurance | 75; 76 | 43; 44 | No |
 | All together, still at a 7.5% charge | 24 | 31 | No. 0.5% and 0.6% of draws reach $20 |
 
 Skipping dehydration would corrode carbon-steel lines [A]; no plant was found doing so.
 
 **Judgment [A], no site:** the lowest expected cost this route could plausibly show by 2035 is about **$30-37 per net tonne, at 0.5-1 Mt/y per site** on good rock next to a large plant. Even with every change in the table and 5% money, the results are $21 and $27.
 
-**Next check.** The largest uncertain line on the reported plants is labour, maintenance, insurance and tax ($19-24, assumed); on the pipeline case it is the fee ($24, assumed). The checker opened Red Trail's 2022 and 2024 annual reports and Green Plains' 2025 report and found neither number in the parts read. Gevo's 2025 annual report still refused this machine.
+**Next check.** The largest uncertain line on the reported plants is labour, maintenance, insurance and tax ($19-24, assumed); on the pipeline case it is the fee ($24, assumed). The checker opened Red Trail's 2022 and 2024 annual reports and Green Plains' 2025 report and found neither number in the parts read. Gevo's 2025 annual report still refused this machine. ADM's report now gives a reading for one large plant (below).
 
 ## Against the first note
 
 | First note | Here | Why |
 |---|---|---|
-| Red Trail $48 (33-86) | $77 (10th-90th: 68-88) | Added monitoring, post-injection care, assurance, land, decommissioning, remediation (about $16 per net tonne); 139,000 net t achieved instead of 180,000 captured at design; registry, power and upkeep somewhat higher |
+| Red Trail $48 (33-86) | $79 (10th-90th: 70-90) | Added monitoring, post-injection care, assurance, land, decommissioning, remediation (about $16 per net tonne); 139,000 net t achieved instead of 180,000 captured at design; registry, power and upkeep somewhat higher |
 | Composite floor $17.5 | paper case $46 | The floor paired an engineering compression estimate at a large site's low storage price and $30 power. Red Trail and Blue Flint spent about $240-320 per yearly tonne, wells included [D] |
 | Single-plant design $31 | small plants $77-99 | Design had no monitoring and lower capital than built plants |
-| Typical ethanol $65; working range $45-75 | $64-81 by deployment, part assumed | The typical case agrees; the range shifts up |
+| Typical ethanol $65; working range $45-75 | $63-79 by deployment, part assumed | The typical case agrees; the range shifts up |
 | Summit $55-75 | not redone | Still unbuilt; rerouted [U] |
 
 ## Limits
 
-- Capital is charged at 7.5% of its value each year (study convention). A 7.5% interest rate over 20 years is 9.8% and gives Red Trail $85; a 12.5% charge gives $94.
-- Seven of the nine plant models rest partly or wholly on assumed lines or scaled capital. ADM's value includes research; its 2014 dollar year is assumed.
+- Capital is charged at 7.5% of its value each year (study convention). A 7.5% interest rate over 20 years is 9.8% and gives Red Trail $87; a 12.5% charge gives $95.
+- Seven of the nine plant models rest partly or wholly on assumed lines or scaled capital. ADM's 2014 dollar year is assumed.
 - Power and grid emissions are shared across plants in a draw; other inputs are independent, which narrows the multi-plant spread.
 - Incidents: 1-10% per project-year, about one pause in the roughly 18 project-years seen [A on S].
 - North Dakota's regulator site did not answer, so state injection records were not read. See [sources.csv](sources.csv).
@@ -127,3 +127,30 @@ Done by the author of the [blind rebuild](../replication/fermentation/README.md)
 - The rebuild's mix of plants differs, so the fleet figures are not like for like.
 
 **Reconciled headline, both models:** best documented plant about **$75** ($75 there, $77 here); fleet about **$74** for 2.4 Mt/y, from the rebuild, with part of its capital and the pipeline fee assumed; **no documented supply at $50 or less**.
+
+## Later finding (1 Jan 2027): running costs that can be read
+
+The sentences above and in the check that no running cost is published were wrong. Old figures in the check section stand as the record of that stage.
+
+- **ADM** ([DOE final report](https://www.osti.gov/servlets/purl/2315702), Table 1 [S]): operation **$15.24** per tonne injected, April 2017 to September 2022. Inclusion of power is not stated.
+- **Red Trail** filings imply **$12-18 per tonne captured** for power and about three added staff ([hub study](../hub_e20/README.md)).
+- **An error of this note.** The $208M used as ADM's capital includes $43M of that operation, which was then charged again. Capital is $165M.
+
+The script now uses $165M (less up to $23M of donated software and training building), adds the older compressor and later repairs [A], takes ADM's upkeep and monitoring from the report, and raises the North Dakota power price by $9/MWh.
+
+| Expected $ per net t | Before | Now |
+|---|---:|---:|
+| Red Trail | 77 | 79 |
+| Blue Flint | 82 | 84 |
+| ADM | 82 | 69 |
+| Three injecting plants | 81 | 74 |
+| All seven sites | 67 | 63 |
+| Supply at $75, Mt a year | 0.66 | 1.2 |
+
+ADM is below the hub study's $75 mainly because this model lets it store more (about 545,000 net t a year against 460,000; it injected about 516,000 gross in 2017-22). **No result at $50 or less changes.** Maintenance, insurance and tax at the other plants are still assumed.
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- (1 Jan 2027 session) **ADM and supply differ from the hub study.** ADM is $69 and supply at $75 is 1.2 Mt a year here, against $75 (67-85) and 2.0 Mt in the [hub study](../hub_e20/README.md), which is the current figure. The ADM gap is storage rate (545,000 against 461,000 net t): run at the other model's tonnage, each moves past the other. The supply gap is that rate plus the pipeline group (three Green Plains plants, 0.655 Mt, here; five plants including ADM Columbus, 1.5 Mt, there).

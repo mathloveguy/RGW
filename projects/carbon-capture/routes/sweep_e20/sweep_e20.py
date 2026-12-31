@@ -201,7 +201,7 @@ res, inp, led, out = [], [], [], {}
 SRC = {"A_dissolved_brine":"newell;pw2021;ickan;lyons;carey","B_vinasse":"tequila;usgs76;thunder","C_sludge":"cao26;la_epa;esgdive;ap;thunder;labpw","D_storm_wood":"rune;crs"}
 MISS = {"A_dissolved_brine":"biogenic point source, not direct air capture; adds to no air-capture supply; consent of the city that owns the wells; well class ruling; corrosion test; farm and fuel-chain emissions stay with the ethanol; buying the CO2 if it is already sold",
         "B_vinasse":"no receiving rock shown in volcanic Jalisco; consent; loss of water and potassium to fields",
-        "C_sludge":"actual operating cost never published; land-applied nutrients lost to the city farm",
+        "C_sludge":"SUPERSEDED by slurry_e20: contract injection and upkeep fees left out, storage class unproven; land-applied nutrients lost to the city farm",
         "D_storm_wood":"no named landfill; decay of storm branches unmeasured; yearly supply irregular"}
 BIND = {"A_dissolved_brine":"compression at under 100 kt/y","B_vinasse":"carbon per m3 and finding rock","C_sludge":"dilution water and small unit","D_storm_wood":"placing wet wood; methane"}
 HAVE = "all lines in results.csv: handling, wells or placing, energy, monitoring, registry, overhead 10%, refused-permit study money (expected rows only)"
@@ -225,9 +225,11 @@ write("inputs.csv", ["case","input","low","mode","high","kind","source"], inp)
 comb = []
 def add(n, spec, val, note): comb.append([n, spec, sig(val), note])
 def thick(kg, T, m=SWD, solids=0.0): return (1000*(m+solids)/kg+mrv(T))*OH/.95
-add("thick organic slurry, 1 Mt/y hub","300 kg CO2/m3, $3.77/m3, nothing for solids or haul", thick(300,1e6), "PAPER CASE")
-add("same with solids handling","as above plus $4/m3", thick(300,1e6,solids=4), "PAPER CASE")
-add("same at 100 kt/y","300 kg CO2/m3, $3.77/m3", thick(300,1e5), "PAPER CASE")
+add("thick organic slurry, 1 Mt/y hub","300 kg CO2/m3, $3.77/m3, nothing for solids or haul", thick(300,1e6), "SUPERSEDED 1 Jan 2027 (liquid-only well cost); PAPER CASE")
+add("same with solids handling","as above plus $4/m3", thick(300,1e6,solids=4), "SUPERSEDED 1 Jan 2027 (liquid-only well cost); PAPER CASE")
+add("same at 100 kt/y","300 kg CO2/m3, $3.77/m3", thick(300,1e5), "SUPERSEDED 1 Jan 2027 (liquid-only well cost); PAPER CASE")
+for lab, m in (("lowest cavern fee",20.1),("lowest slurry-injection fee",50.2),("highest slurry-injection fee",105),("highest cavern fee",151)):  # N, slurry_e20/fees.csv
+    add(f"thick organic slurry, 1 Mt/y hub, {lab}", f"300 kg CO2/m3, ${m}/m3 (2005-06 fee in 2025 $), nothing for haul", thick(300,1e6,m=m), "PAPER CASE; replaces the liquid-only rows")
 add("needed carbon content for $20 at 1 Mt/y, kg CO2/m3","$3.77/m3, no solids cost", 1000*SWD/(20*.95/OH-mrv(1e6)), "threshold")
 add("needed carbon content for $20 at 1 Mt/y with $4/m3 solids cost","$7.77/m3", 1000*(SWD+4)/(20*.95/OH-mrv(1e6)), "threshold")
 add("dissolved CO2, 1 Mt/y at one well field","compression 0.8 x 19.1, pipe 1.2, wells 2, monitoring 6 [N, A]", (.8*19.06+1.16+2+6)*OH/.9, "PAPER CASE")
@@ -244,7 +246,7 @@ fig = [["disposal well cost, $/m3", sig(SWD), "0.60/bbl [S]"],
  ["all Kansas Arbuckle water, Mt CO2 a year", sig(127*38/1000), "127 million m3 x 38 kg"],
  ["cheapest screened removal with monitoring free, $/net t", sig(min(h*OH/nf for _,_,_,_,h,nf,*_ in C if h is not None), 2), "D"],
  ["truck rate quoted in replication/slag prose, $/t-km", "0.18", "N; its script computes 0.132"],
- ["Hutchinson expected, compression change alone", "107", "workspace/claude/dac5/sweep_e20_check/recompute.py"],
+ ["Hutchinson expected, compression change alone", "107", "a separate scratch calculation, kept outside the repository"],
  ["Hutchinson expected, permit weights alone", "112", "same"],
  ["alkaline wastewater 200,000 t/y expected", "48", "N, expected/results.csv row eff200; hypothetical works"],
  ["alkali needed for $20, t/y", "700000", "N, expected/what_if.csv row eff700, 17.8"],
@@ -254,7 +256,7 @@ fig = [["disposal well cost, $/m3", sig(SWD), "0.60/bbl [S]"],
  ["expected note's own remainder at 100 kt", "1.5", "20 - 18.5, expected note"],
  ["contact surface at 12 kg/m2/y, 100 kt, rounded", "0.23", "envelope.csv 0.229"],
  ["Frontier price, $/t", sig(58.3e6/152480), "U; a price, not a cost"],
- ["Hutchinson expected under the first-session compression and permit weights", "101", "first session, reproduced exactly by workspace check"]]
+ ["Hutchinson expected under the first-session compression and permit weights", "101", "first session, reproduced exactly by a separate scratch calculation"]]
 write("figures.csv", ["figure", "value", "basis"], fig)
 H = ["route","variant","evidence_class","basis_year","gross_cost_usd_per_t","net_factor","net_cost_usd_per_net_t","lowest_credible_usd_per_net_t","durability_class","scale_mt_per_yr_at_that_cost","items_included","items_missing","binding_constraint","source_keys","tag"]
 write("ledger.csv", H, led)

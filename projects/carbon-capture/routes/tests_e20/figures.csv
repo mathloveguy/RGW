@@ -45,10 +45,39 @@ lowest_plausible_fermentation_2035_high,37,replication/fermentation
 rebase_durable_low,50,coordinator brief: re-based durable target
 rebase_durable_high,80,coordinator brief: re-based durable target
 paper_forest_share_of_draws_le20,0.299,replication/reconcile_forest settled.csv
-forest_documented_acre_expected,52.5,replication/reconcile_forest
+forest_documented_acre_expected,63.0,replication/reconcile_forest
 forest_documented_para_expected,96.2,replication/reconcile_forest
 forest_real_programmes_low,11,replication/reconcile_forest
-forest_real_programmes_high,32,replication/reconcile_forest
+forest_real_programmes_high,31,replication/reconcile_forest; partial costs
+forest_programmes_all_in_low,45,forest_design; year-30 basis
+forest_programmes_all_in_high,83,forest_design; year-30 basis
+forest_best_design_documented_acre,48.2,forest_design sites.csv
+forest_best_design_jurua_area_derived,36.7,forest_design sites.csv
+adm_rebuilt_expected,75.0,hub_e20 options.csv 1c
+adm_rebuilt_p10,66.5,hub_e20
+adm_rebuilt_p90,85.3,hub_e20
+redtrail_expected_hub,78.6,hub_e20 1a
+blueflint_expected_hub,76.8,hub_e20 1b
+all_plants_expected_hub,69.7,hub_e20 totals.csv
+no_documented_supply_at_or_below,60,hub_e20 supply.csv
+pipeline_tariff_transport_only,12.72,hub_e20; Texas tariff
+best_design_expected,47.2,"hub_e20 3, Marquis, unbuilt"
+best_design_every_saving,35.7,hub_e20 7b
+alkali_needed_for_20_co2eq,905000,alkali_bound
+alkali_needed_for_20_net_equivalent,602000,alkali_bound
+alkali_needed_for_20_consent_held_co2eq,299000,alkali_bound
+alkali_needed_for_20_consent_held_net_equivalent,199000,alkali_bound
+alkali_needed_for_50_co2eq,289000,alkali_bound
+acid_98pct_sulfuric_for_20_Mt,1.03,alkali_bound
+acid_33pct_hydrochloric_for_20_Mt,2.27,alkali_bound
+ceiling_alumina_co2eq,576000,alkali_bound
+ceiling_soda_ash_co2eq,377000,alkali_bound
+ceiling_textile_cluster_co2eq,317000,alkali_bound
+alkali_needed_for_20_lowest_site_costs_one_works,337000,"alkali_bound, settled lowest site costs"
+slurry_expected_paper,333,slurry_e20
+fermentation_floor_1Mt_every_input_best,17.9,hub_e20
+slurry_expected_la_today,1200,slurry_e20
+slurry_haul_injection_limit_per_wet_t_expected_20,1.3,slurry_e20
 rebase_short_low,20,coordinator brief: re-based short-lived target
 rebase_short_high,30,coordinator brief: re-based short-lived target
 max_chance_of_20_pass_per_test,0.01,"tests.csv, [A] plan author; checker 0.003"

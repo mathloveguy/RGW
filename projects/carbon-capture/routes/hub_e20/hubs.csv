@@ -1,0 +1,3 @@
+plants_sharing_wells,1,2,4,8,16
+"expected inputs, each plant storing 0.35 Mt with its own compressor, no gathering-line cost",53.7,45.3,41.2,38.9,37.7
+"expected inputs, each plant storing 0.95 Mt with its own compressor, no gathering-line cost",38.6,35.5,33.8,32.9,32.4

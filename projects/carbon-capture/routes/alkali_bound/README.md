@@ -138,3 +138,11 @@ Reproduce: `python3 -B alkali_bound.py` (about 40 s, standard library; loads the
 **Weak points.** Consent odds and site costs are judgment, and the lowest site costs cut the $20 requirement by about 60 %. The model keeps capital at $1-6 million at any size; three times that raises the requirement to about 1.28 million t. Whether Haihua uses acid, or even discharges distiller waste, is unknown. Whether any Chinese refinery site is larger than Alunorte was not settled.
 
 **For the summary page:** At today's consent odds, one works would have to destroy about 905,000 t a year of alkali, counted at one CO2 per equivalent, to reach an expected $20 per net tonne; that takes about 1.03 million t of 98 % sulfuric acid or 2.27 million t of 33 % hydrochloric acid. No works found comes near it: the largest documented is 48,400 t, and no sector reaches it even if all its alkali were destroyed with bought acid.
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- (1 Jan 2027 session) **Source audit.** The textile cluster's 820,000 t a day is treatment capacity, not measured flow; over 170 Mt a year is the volume treated ([source audit](../evidence/verification_e20/README.md)).
+
+**Later finding (1 Jan 2027):** [Consent precedents](../consent_e20/README.md) put full consent at 2%, lasting partial at 10% and none at 88% (here 3, 17 and 80%). The sizes needed at "today's consent odds" use the earlier, kinder ones, so the true need is larger.

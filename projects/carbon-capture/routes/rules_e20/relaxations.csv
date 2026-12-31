@@ -1,0 +1,220 @@
+route,quantity,value,unit,source_note_and_cell,tag
+wastewater,value of acid not used: sulfuric acid at $120/t of pure acid,5.88,"USD per 1,000 equivalents","replication/effluent/replication.py, CASES central acid price",A in note
+wastewater,"value of acid not used: hydrochloric acid, 33 %, high case $150/t",16.6,"USD per 1,000 equivalents",sources.csv: bulk values,A on S
+wastewater,"value of acid not used: hydrochloric acid, 33 %, at $94.2/t delivered in Germany",10.4,"USD per 1,000 equivalents",sources.csv: intratec_hcl,D on S
+wastewater,"value of acid not used: hydrochloric acid, 31 %, at $21.3/t at a Chinese works",2.51,"USD per 1,000 equivalents",sources.csv: intratec_hcl,D on S
+"Wastewater, Rosignano",check: strict figure rebuilt here against the note's,497 against 497,USD/net t,"effluent_sites/expected.csv, base, rosignano",agrees
+"Wastewater, Rosignano","acid not used, thousand equivalents per expected net t",49.4,"1,000 eq","effluent_sites/expected.csv, base, rosignano; saved only if consent is given and the acid is not an unavoidable by-product (15 % chance it is)",D on N
+"Wastewater, Rosignano","acid price at which expected cost, acid credited, is $20",9.67,"USD per 1,000 equivalents",this script,D on N
+"Wastewater, Rosignano",the same as a price of 33 % hydrochloric acid,87.5,USD/t of 33 % acid,this script,D on N
+"Wastewater, Rosignano",expected tonnes with no minimum size,772,net t/y,effluent_sites model with MIN_NET = 0,D on N
+"Wastewater, Rosignano, typical conditions",check: strict figure rebuilt here against the note's,87.1 against 87.1,USD/net t,"expected/expected.py, check of eff_ros at 500 million equivalents",agrees
+"Wastewater, Rosignano","acid price needed with fee dropped and capital at 3 % as well, as 33 % hydrochloric acid",72.0,USD/t of 33 % acid,this script,D on N
+"Wastewater, Rosignano",acid at the Chinese price,373,USD/net t,this script,D on N
+"Wastewater, Rosignano","acid at the German price, credited only for the share the works makes on purpose (47 of 77 kt)",184,USD/net t,"effluent_sites/README.md, section on acid no longer bought; partly double counts the 15 % leakage chance",D on N
+"Wastewater, Rosignano",typical conditions with acid at the Chinese price,1.49,USD/net t,expected/expected.py eff_ros central case; consent taken as granted,D on N
+"Wastewater, Rosignano","acid saved, expected",4150,t/y of 33 % acid,effluent_sites model,D on N
+"Wastewater, Aughinish",check: strict figure rebuilt here against the note's,992 against 992,USD/net t,"effluent_sites/expected.csv, base, aughinish",agrees
+"Wastewater, Aughinish",avoided costs credited: sulfuric acid at $120/t,724,USD/net t,"effluent_sites model; acid tonnage itself inferred; the acid also removes aluminium, not charged here",D on A
+"Wastewater, Alunorte",check: strict figure rebuilt here against the note's,1310 against 1310,USD/net t,"effluent_sites/expected.csv, base, alunorte",agrees
+"Wastewater, Alunorte",avoided costs credited: sulfuric acid at $120/t,1020,USD/net t,"effluent_sites model; acid tonnage itself inferred; the acid also removes aluminium, not charged here",D on A
+"Wastewater, 200,000 t/y works",check: strict figure rebuilt here against the note's,48.4 against 48.4,USD/net t,"expected/results.csv, eff200",agrees
+"Wastewater, 200,000 t/y works","acid not used, thousand equivalents per expected net t",49.1,"1,000 eq","expected/results.csv, eff200; saved only if consent is given and the acid is not an unavoidable by-product (15 % chance it is)",D on N
+"Wastewater, 200,000 t/y works","acid price at which expected cost, acid credited, is $20",0.578,"USD per 1,000 equivalents",this script,D on N
+"Wastewater, 200,000 t/y works",the same as a price of 33 % hydrochloric acid,5.23,USD/t of 33 % acid,this script,D on N
+"Wastewater, 700,000 t/y works (PAPER)","strict rules, unchanged",17.8,USD/net t,"expected/what_if.csv, eff700 (17.8): a paper case that already passes",D on N
+"Ethanol CO2, Red Trail",check: strict figure rebuilt here against the note's,78.6 against 78.6,USD/net t,"hub_e20/options.csv, 1a",agrees
+"Ethanol CO2, Red Trail",t stored per net t,1.14,t/t,hub_e20 model,D on N
+"Ethanol CO2, Blue Flint",check: strict figure rebuilt here against the note's,76.8 against 76.8,USD/net t,"hub_e20/options.csv, 1b",agrees
+"Ethanol CO2, Blue Flint",t stored per net t,1.08,t/t,hub_e20 model,D on N
+"Ethanol CO2, ADM Decatur",check: strict figure rebuilt here against the note's,75.0 against 75.0,USD/net t,"hub_e20/options.csv, 1c",agrees
+"Ethanol CO2, ADM Decatur",t stored per net t,1.08,t/t,hub_e20 model,D on N
+"Ethanol CO2, Nebraska pipeline shippers",check: strict figure rebuilt here against the note's,66.4 against 66.5,USD/net t,"hub_e20/options.csv, 6",agrees
+"Ethanol CO2, Nebraska pipeline shippers",t stored per net t,1.07,t/t,hub_e20 model,D on N
+"Ethanol CO2, Marquis (cheapest named site)",check: strict figure rebuilt here against the note's,47.2 against 47.2,USD/net t,"hub_e20/options.csv, 3",agrees
+"Ethanol CO2, Marquis (cheapest named site)",t stored per net t,1.08,t/t,hub_e20 model,D on N
+"Ethanol CO2, best design at Marquis",check: strict figure rebuilt here against the note's,35.7 against 35.7,USD/net t,"hub_e20/options.csv, 7b",agrees
+"Ethanol CO2, best design at Marquis",t stored per net t,1.08,t/t,hub_e20 model,D on N
+"Ethanol CO2, Red Trail",strict figure in the other rebuild,74.7,USD/net t,replication/fermentation/README.md,N
+"Ethanol CO2, ADM Decatur",only new spending counted at a plant already built: each added tonne,22.8,USD/net t,hub_e20/totals.csv; not one of the nine rules,N
+"Ethanol CO2, plants examined",tonnes that can count as removal after fuel claims,0.458-0.963,Mt/y,hub_e20/totals.csv; its checker warns the lower end could be near zero,N
+"Forest, far-west Acre (Jurua), designed",check: strict figure rebuilt here against the note's,36.7 against 36.7,USD/net t,"forest_design/sites.csv, Acre far west",agrees
+"Forest, far-west Acre (Jurua), designed","owner premium left out (a transfer, not a resource)",35.4,USD/net t,forest_design model,D on N
+"Forest, far-west Acre (Jurua), designed, renewed 1,000 years",check: strict figure rebuilt here against the note's,56.5 against 56.5,USD/net t,"forest_design/renewal.csv, variant C at 3 % real, lower figure",agrees
+"Forest, all Acre, designed",check: strict figure rebuilt here against the note's,48.2 against 48.2,USD/net t,"forest_design/sites.csv, Acre, all degraded pasture",agrees
+"Forest, all Acre, designed","owner premium left out (a transfer, not a resource)",45.2,USD/net t,forest_design model,D on N
+"Forest, cheapest modeled land",check: strict figure rebuilt here against the note's,21.6 against 21.6,USD/net t,"forest_design/sites.csv, PAPER",agrees
+"Forest, cheapest modeled land","owner premium left out (a transfer, not a resource)",20.7,USD/net t,forest_design model,D on N
+"Forest, cheapest modeled land, renewed 1,000 years",check: strict figure rebuilt here against the note's,37.7 against 37.7,USD/net t,"forest_design/renewal.csv, variant C at 3 % real, lower figure",agrees
+"Forest, Humbo (Ethiopia, real programme)","Humbo, Ethiopia: land and labor free, no later loss",19.0,USD/net t,forest_design/programmes.csv,N
+"Forest, Humbo (Ethiopia, real programme)","Humbo: land at rent, labor at local wages, World Bank preparation cost, no later loss",33.0,USD/net t,forest_design/programmes.csv,N
+"Forest, Humbo (Ethiopia, real programme)","Humbo: same, and only carbon still standing 30 years after the start",46.7,USD/net t,forest_design/programmes.csv,N
+"Forest, Humbo (Ethiopia, real programme)","Humbo: forecast for all 30 years at the same pace, costs and tonnes both discounted",47.1,USD/net t,forest_design/programmes.csv,N
+"Forest, Khasi Hills (India, real programme)","land and labor free, no later loss",19.2,USD/net t,forest_design/programmes.csv,N
+"Forest, Humbo, Ethiopia, real programme",check: strict figure rebuilt here against the note's,47.1 against 47.1,USD/net t,"forest_design/programmes.csv, 30-year forecast row",agrees
+"Slurry, Kansas salt caverns, 1,000-year class required",check: strict figure rebuilt here against the note's,836 against 840,USD/net t,slurry_e20/results.csv,agrees
+"Slurry, Kansas salt caverns, any class",check: strict figure rebuilt here against the note's,420 against 420,USD/net t,slurry_e20/results.csv,agrees
+"Slurry, Kansas salt caverns",disposal fee per wet t that would bring any-class cost to $20,106,USD/wet t,this script; no such fee is published,D on N
+"Slurry, Los Angeles deep wells, 1,000-year class required",check: strict figure rebuilt here against the note's,1120 against 1120,USD/net t,slurry_e20/results.csv,agrees
+"Slurry, Los Angeles deep wells, any class",check: strict figure rebuilt here against the note's,785 against 786,USD/net t,slurry_e20/results.csv,agrees
+"Slurry, Los Angeles deep wells",disposal no longer paid: composting haul and tipping less the haul to the wells,21.7-96.3,USD/t of cake,"slurry_e20/sources.csv, cao26 ($39.62-107.30 less $19.96 per wet short ton)",D on S
+Slash piles buried,check: strict figure rebuilt here against the note's,85.2 against 85.2,USD/net t,"expected/results.csv, slash",agrees
+Slash piles buried,pile burning no longer paid,7.26,USD/bone-dry t,"redteam/redteam.py, BURN = 98 / 13.5; only where the pile would have been burned",D on S via N
+Wood buried in clay vaults,check: strict figure rebuilt here against the note's,158 against 157,USD/net t,"expected/results.csv, wood",agrees
+Field biochar,check: strict figure rebuilt here against the note's,151 against 150,USD/net t,"expected/results.csv, char",agrees
+waste lime,burial fee no longer paid,4.03-5.56,USD/t,"evidence/carbide_sites/README.md line on Yinglite, 29-40 yuan/t at 7.2 yuan per USD; another site, and most of that slag is now used",D on S and A
+"Waste lime spread thinly, humid",check: strict figure rebuilt here against the note's,109 against 109,USD/net t,"expected/results.csv, lime_wet",agrees
+"Waste lime spread thinly, humid",wet lime used per net t,8.93,t/t,model's own cake or slurry,D on N
+"Waste lime spread thinly, dry (Wuhai)",check: strict figure rebuilt here against the note's,162 against 162,USD/net t,"expected/results.csv, lime_dry",agrees
+"Waste lime spread thinly, dry (Wuhai)",wet lime used per net t,14.7,t/t,model's own cake or slurry,D on N
+"Waste lime in pools, humid",check: strict figure rebuilt here against the note's,154 against 154,USD/net t,"expected/results.csv, pool_wet",agrees
+"Waste lime in pools, humid",wet lime used per net t,2.88,t/t,model's own cake or slurry,D on N
+"Capture machine, typical conditions",check: strict figure rebuilt here against the note's,249 against 249,USD/net t,"replication/reconcile_machine/quote.csv, central all-in",agrees
+"Capture machine, solid amine",typical conditions,371,USD/net t,replication/reconcile_amine via INDEX.md,N
+"Farm microbes, cost per hectare",check: strict figure rebuilt here against the note's,79.5 against 79.6,USD/net t,"microbial/fieldcheck/e20.csv, base, cost_usd_ha",agrees
+Farm microbes,check: strict figure rebuilt here against the note's,1030 against 1030,USD/net t,"microbial/fieldcheck/e20.csv, base",agrees
+Farm microbes,"farmer payment inside the strict cost, a transfer",270,USD/net t,microbial/fieldcheck/cost_inputs.csv,D on N
+"Wastewater, Rosignano",strict rules,497,USD/net t,"effluent_sites, expected model rerun",D on N
+"Wastewater, Rosignano",6 no registry or third-party fee,487,USD/net t,"effluent_sites, expected model rerun",D on N
+"Wastewater, Rosignano","7 capital at 3 % real, 30 years",422,USD/net t,"effluent_sites, expected model rerun",D on N
+"Wastewater, Rosignano",7 literal flat 3 % a year,357,USD/net t,"effluent_sites, expected model rerun",D on N
+"Wastewater, Rosignano",8 typical conditions,87.1,USD/net t,"effluent_sites, expected model rerun",D on N
+"Wastewater, Rosignano",9 no minimum size,532,USD/net t,"effluent_sites, expected model rerun",D on N
+"Wastewater, Rosignano",3 avoided costs credited,-321 to 497,USD/net t,strict or any-class cost less the credit; low and high price of the avoided purchase,D on N
+"Wastewater, Rosignano",5 after policy or market payment,225,USD/net t,"ocean alkalinity contract average, claims_e20/table.csv (Planetary)",TRANSFER
+"Wastewater, 200,000 t/y works",strict rules,48.4,USD/net t,"effluent_sites, expected model rerun",D on N
+"Wastewater, 200,000 t/y works",6 no registry or third-party fee,42.9,USD/net t,"effluent_sites, expected model rerun",D on N
+"Wastewater, 200,000 t/y works","7 capital at 3 % real, 30 years",43.1,USD/net t,"effluent_sites, expected model rerun",D on N
+"Wastewater, 200,000 t/y works",7 literal flat 3 % a year,38.4,USD/net t,"effluent_sites, expected model rerun",D on N
+"Wastewater, 200,000 t/y works",8 typical conditions,11.7,USD/net t,"effluent_sites, expected model rerun",D on N
+"Wastewater, 200,000 t/y works",3 avoided costs credited,-765 to 48.4,USD/net t,strict or any-class cost less the credit; low and high price of the avoided purchase,D on N
+"Wastewater, 200,000 t/y works",5 after policy or market payment,-224,USD/net t,"ocean alkalinity contract average, claims_e20/table.csv (Planetary)",TRANSFER
+"Ethanol CO2, Red Trail",strict rules,78.6,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, Red Trail",6 no registry or third-party fee,76.5,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, Red Trail","7 capital at 3 % real, 30 years",71.1,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, Red Trail",7 literal flat 3 % a year,64.5,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, Red Trail",8 typical conditions,70.3,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, Red Trail",5 after policy or market payment,-18.2,USD/net t,"US storage credit, $85 per t stored, claims_e20",TRANSFER
+"Ethanol CO2, Blue Flint",strict rules,76.8,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, Blue Flint",6 no registry or third-party fee,74.8,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, Blue Flint","7 capital at 3 % real, 30 years",67.6,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, Blue Flint",7 literal flat 3 % a year,59.5,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, Blue Flint",8 typical conditions,70.1,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, Blue Flint",5 after policy or market payment,-15.1,USD/net t,"US storage credit, $85 per t stored, claims_e20",TRANSFER
+"Ethanol CO2, ADM Decatur",strict rules,75.0,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, ADM Decatur",6 no registry or third-party fee,73.0,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, ADM Decatur","7 capital at 3 % real, 30 years",62.1,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, ADM Decatur",7 literal flat 3 % a year,50.8,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, ADM Decatur",8 typical conditions,70.2,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, ADM Decatur",5 after policy or market payment,-16.7,USD/net t,"US storage credit, $85 per t stored, claims_e20",TRANSFER
+"Ethanol CO2, Nebraska pipeline shippers",strict rules,66.4,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, Nebraska pipeline shippers",6 no registry or third-party fee,64.5,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, Nebraska pipeline shippers","7 capital at 3 % real, 30 years",61.5,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, Nebraska pipeline shippers",7 literal flat 3 % a year,57.3,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, Nebraska pipeline shippers",8 typical conditions,56.4,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, Nebraska pipeline shippers",5 after policy or market payment,-24.8,USD/net t,"US storage credit, $85 per t stored, claims_e20",TRANSFER
+"Ethanol CO2, Marquis (cheapest named site)",strict rules,47.2,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, Marquis (cheapest named site)",6 no registry or third-party fee,45.2,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, Marquis (cheapest named site)","7 capital at 3 % real, 30 years",43.7,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, Marquis (cheapest named site)",7 literal flat 3 % a year,40.7,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, Marquis (cheapest named site)",8 typical conditions,36.2,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, Marquis (cheapest named site)",5 after policy or market payment,-44.6,USD/net t,"US storage credit, $85 per t stored, claims_e20",TRANSFER
+"Ethanol CO2, best design at Marquis",strict rules,35.7,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, best design at Marquis",6 no registry or third-party fee,34.5,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, best design at Marquis","7 capital at 3 % real, 30 years",31.7,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, best design at Marquis",7 literal flat 3 % a year,28.2,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, best design at Marquis",8 typical conditions,31.8,USD/net t,hub_e20 model rerun,D on N
+"Ethanol CO2, best design at Marquis",5 after policy or market payment,-56.0,USD/net t,"US storage credit, $85 per t stored, claims_e20",TRANSFER
+"Forest, far-west Acre (Jurua), designed",strict rules,36.7,USD/net t,forest_design model rerun,D on N
+"Forest, far-west Acre (Jurua), designed",6 no registry or third-party fee,36.4,USD/net t,forest_design model rerun,D on N
+"Forest, far-west Acre (Jurua), designed","7 capital at 3 % real, 30 years",29.8,USD/net t,forest_design model rerun,D on N
+"Forest, far-west Acre (Jurua), designed",8 typical conditions,20.6,USD/net t,forest_design model rerun,D on N
+"Forest, far-west Acre (Jurua), designed",5 after policy or market payment,19.7,USD/net t,"forest credit average, claims_e20 (about 17)",TRANSFER
+"Forest, Jurua, renewed 1,000 years by a fund",strict rules,56.5,USD/net t,forest_design model rerun,D on N
+"Forest, Jurua, renewed 1,000 years by a fund",6 no registry or third-party fee,56.1,USD/net t,forest_design model rerun,D on N
+"Forest, Jurua, renewed 1,000 years by a fund","7 capital at 3 % real, 30 years",47.8,USD/net t,forest_design model rerun,D on N
+"Forest, Jurua, renewed 1,000 years by a fund",8 typical conditions,36.4,USD/net t,forest_design model rerun,D on N
+"Forest, all Acre, designed",strict rules,48.2,USD/net t,forest_design model rerun,D on N
+"Forest, all Acre, designed",6 no registry or third-party fee,47.9,USD/net t,forest_design model rerun,D on N
+"Forest, all Acre, designed","7 capital at 3 % real, 30 years",41.1,USD/net t,forest_design model rerun,D on N
+"Forest, all Acre, designed",8 typical conditions,29.7,USD/net t,forest_design model rerun,D on N
+"Forest, all Acre, designed",5 after policy or market payment,31.2,USD/net t,"forest credit average, claims_e20 (about 17)",TRANSFER
+"Forest, cheapest modeled land",strict rules,21.6,USD/net t,forest_design model rerun,D on N
+"Forest, cheapest modeled land",6 no registry or third-party fee,21.4,USD/net t,forest_design model rerun,D on N
+"Forest, cheapest modeled land","7 capital at 3 % real, 30 years",17.7,USD/net t,forest_design model rerun,D on N
+"Forest, cheapest modeled land",8 typical conditions,12.2,USD/net t,forest_design model rerun,D on N
+"Forest, cheapest modeled land",5 after policy or market payment,4.65,USD/net t,"forest credit average, claims_e20 (about 17)",TRANSFER
+"Forest, cheapest modeled land, renewed 1,000 years by a fund",strict rules,37.7,USD/net t,forest_design model rerun,D on N
+"Forest, cheapest modeled land, renewed 1,000 years by a fund",6 no registry or third-party fee,37.3,USD/net t,forest_design model rerun,D on N
+"Forest, cheapest modeled land, renewed 1,000 years by a fund","7 capital at 3 % real, 30 years",32.8,USD/net t,forest_design model rerun,D on N
+"Forest, cheapest modeled land, renewed 1,000 years by a fund",8 typical conditions,25.6,USD/net t,forest_design model rerun,D on N
+"Forest, Humbo, Ethiopia, real programme",strict rules,47.1,USD/net t,forest_design model rerun,D on N
+"Forest, Humbo, Ethiopia, real programme",6 no registry or third-party fee,47.1,USD/net t,forest_design model rerun,D on N
+"Forest, Humbo, Ethiopia, real programme","7 capital at 3 % real, 30 years",47.1,USD/net t,forest_design model rerun,D on N
+"Forest, Humbo, Ethiopia, real programme",8 typical conditions,38.4,USD/net t,forest_design model rerun,D on N
+"Forest, Humbo, Ethiopia, real programme",5 after policy or market payment,30.1,USD/net t,lowest forest credit in claims_e20 to average (9.12-17); average used,TRANSFER
+"Slurry, Kansas salt caverns",strict rules,836,USD/net t,slurry_e20 model rerun,D on N
+"Slurry, Kansas salt caverns",6 no registry or third-party fee,414,USD/net t,slurry_e20 model rerun,D on N
+"Slurry, Kansas salt caverns","7 capital at 3 % real, 30 years",404,USD/net t,slurry_e20 model rerun,D on N
+"Slurry, Kansas salt caverns",7 literal flat 3 % a year,389,USD/net t,slurry_e20 model rerun,D on N
+"Slurry, Kansas salt caverns",8 typical conditions,291,USD/net t,slurry_e20 model rerun,D on N
+"Slurry, Kansas salt caverns",5 after policy or market payment,38.4,USD/net t,"slurry contract average, claims_e20 (Vaulted)",TRANSFER
+"Slurry, Los Angeles deep wells",strict rules,1120,USD/net t,slurry_e20 model rerun,D on N
+"Slurry, Los Angeles deep wells",6 no registry or third-party fee,779,USD/net t,slurry_e20 model rerun,D on N
+"Slurry, Los Angeles deep wells","7 capital at 3 % real, 30 years",737,USD/net t,slurry_e20 model rerun,D on N
+"Slurry, Los Angeles deep wells",7 literal flat 3 % a year,695,USD/net t,slurry_e20 model rerun,D on N
+"Slurry, Los Angeles deep wells",8 typical conditions,664,USD/net t,slurry_e20 model rerun,D on N
+"Slurry, Los Angeles deep wells",3 avoided costs credited,508 to 723,USD/net t,strict or any-class cost less the credit; low and high price of the avoided purchase,D on N
+"Slurry, Los Angeles deep wells",5 after policy or market payment,403,USD/net t,"slurry contract average, claims_e20 (Vaulted)",TRANSFER
+Slash piles buried,strict rules,85.2,USD/net t,expected model rerun,D on N
+Slash piles buried,6 no registry or third-party fee,79.1,USD/net t,expected model rerun,D on N
+Slash piles buried,"7 capital at 3 % real, 30 years",85.2,USD/net t,expected model rerun,D on N
+Slash piles buried,7 literal flat 3 % a year,85.2,USD/net t,expected model rerun,D on N
+Slash piles buried,8 typical conditions,76.8,USD/net t,expected model rerun,D on N
+Slash piles buried,3 avoided costs credited,73.6,USD/net t,strict or any-class cost less the credit; low and high price of the avoided purchase,D on N
+Slash piles buried,5 after policy or market payment,-8.82,USD/net t,"biomass burial averages 61-127, claims_e20; middle used",TRANSFER
+Wood buried in clay vaults,strict rules,158,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+Wood buried in clay vaults,6 no registry or third-party fee,155,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+Wood buried in clay vaults,"7 capital at 3 % real, 30 years",158,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+Wood buried in clay vaults,7 literal flat 3 % a year,158,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+Wood buried in clay vaults,8 typical conditions,91.2,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+Wood buried in clay vaults,5 after policy or market payment,63.5,USD/net t,as above,TRANSFER
+Field biochar,strict rules,151,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+Field biochar,6 no registry or third-party fee,148,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+Field biochar,"7 capital at 3 % real, 30 years",151,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+Field biochar,7 literal flat 3 % a year,151,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+Field biochar,8 typical conditions,131,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+Field biochar,5 after policy or market payment,14.6,USD/net t,"biochar average, claims_e20",TRANSFER
+"Waste lime spread thinly, humid",strict rules,109,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+"Waste lime spread thinly, humid",6 no registry or third-party fee,105,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+"Waste lime spread thinly, humid","7 capital at 3 % real, 30 years",104,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+"Waste lime spread thinly, humid",7 literal flat 3 % a year,100,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+"Waste lime spread thinly, humid",8 typical conditions,96.4,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+"Waste lime spread thinly, humid",3 avoided costs credited,59.0 to 72.6,USD/net t,strict or any-class cost less the credit; low and high price of the avoided purchase,D on N
+"Waste lime spread thinly, humid",5 after policy or market payment,-161,USD/net t,"enhanced weathering contracts 270-352, claims_e20; low end",TRANSFER
+"Waste lime spread thinly, dry (Wuhai)",strict rules,162,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+"Waste lime spread thinly, dry (Wuhai)",6 no registry or third-party fee,151,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+"Waste lime spread thinly, dry (Wuhai)","7 capital at 3 % real, 30 years",153,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+"Waste lime spread thinly, dry (Wuhai)",7 literal flat 3 % a year,146,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+"Waste lime spread thinly, dry (Wuhai)",8 typical conditions,152,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+"Waste lime spread thinly, dry (Wuhai)",3 avoided costs credited,79.6 to 102,USD/net t,strict or any-class cost less the credit; low and high price of the avoided purchase,D on N
+"Waste lime spread thinly, dry (Wuhai)",5 after policy or market payment,-108,USD/net t,"enhanced weathering contracts 270-352, claims_e20; low end",TRANSFER
+"Waste lime in pools, humid",strict rules,154,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+"Waste lime in pools, humid",6 no registry or third-party fee,151,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+"Waste lime in pools, humid","7 capital at 3 % real, 30 years",145,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+"Waste lime in pools, humid",7 literal flat 3 % a year,139,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+"Waste lime in pools, humid",8 typical conditions,124,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+"Waste lime in pools, humid",3 avoided costs credited,138 to 143,USD/net t,strict or any-class cost less the credit; low and high price of the avoided purchase,D on N
+"Waste lime in pools, humid",5 after policy or market payment,-116,USD/net t,"enhanced weathering contracts 270-352, claims_e20; low end",TRANSFER
+Capture machine with underground storage,strict rules,259,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+Capture machine with underground storage,6 no registry or third-party fee,256,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+Capture machine with underground storage,"7 capital at 3 % real, 30 years",213,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+Capture machine with underground storage,7 literal flat 3 % a year,173,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+Capture machine with underground storage,8 typical conditions,249,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+Capture machine with underground storage,5 after policy or market payment,58.8,USD/net t,"US credit for air capture, $180 per t stored, claims_e20",TRANSFER
+Farm microbes,strict rules,1030,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+Farm microbes,6 no registry or third-party fee,1030,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+Farm microbes,"7 capital at 3 % real, 30 years",971,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+Farm microbes,7 literal flat 3 % a year,922,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+Farm microbes,8 typical conditions,224,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+Farm microbes,5 after policy or market payment,756,USD/net t,"enhanced weathering contracts, low end, claims_e20",TRANSFER
