@@ -1,5 +1,7 @@
 # Storing near-pure biogenic CO2: the cheap durable benchmark
 
+> **1 January 2027, later finding:** ethanol CO2 figures here are out of date. $48 for Red Trail, the $65 typical case and the $17.5 floor left out costs; the expected cost is about $75 (67-85) at the best documented plant, none at $20 ([hub study](../hub_e20/README.md); [plant note](../biogenic_e20/README.md)). Details are in dated lines at the end of this note.
+
 AI desk study, 31 December 2026. Costs are 2025 USD (US GDP deflator, World Bank, as in [../ancillary](../ancillary/README.md)). `python3 biogenic.py` rebuilds the stack, `ledger.csv` and `sources.csv`. No expert review, no measurement. This is **not direct air capture**: plants do the contacting. Tags: [S] read in an opened source, [D] derived, [A] assumed, [U] unverified or search snippet only.
 
 ## Findings

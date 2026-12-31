@@ -1,5 +1,7 @@
 # How likely is $20, $50 or $100 a tonne by 2035 and 2040?
 
+> **1 January 2027, later finding:** the chances below were judged on older figures and not re-judged: forest is now about $58 (best design), Rosignano $605, and the search for a very large alkali-destroying works found none ([standing note](../standing_e20/README.md); [consent note](../consent_e20/README.md); [alkali bound](../alkali_bound/README.md)). Details are in dated lines at the end of this note.
+
 **These are the judgments of two AI models, made independently, then shown to each other once. They are not calculations, and no expert has reviewed them.** 31 December 2026 to 1 January 2027.
 
 **Both models judge durable removal from ordinary air at $20 a tonne very unlikely: 0.35% and 0.7% by 2035, 1.1% and 2.5% by 2040.**

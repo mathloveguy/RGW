@@ -116,7 +116,7 @@ With one field only, do its row and stop. "I cannot tell from this" is a useful 
 ## 6. Gaps, and how to reproduce
 
 - **Would not open:** US National Academies 2019 and 2022, IPCC AR6 WGIII chapter 12 ([coverage](../coverage/README.md)), Wilson 2014 on Mount Keith ([inplace](../inplace/README.md)), and the [2024 plant-cost index](../basis/README.md), which is assumed. A copy of any would help.
-- **Not done:** no [discharge-records screen](../evidence/effluents/README.md), and the microbe re-analysis awaits the owner's approval of one download. Three [conflicts between notes](../consistency.csv) stay open: churning at Mount Keith, brucite reacted there at slower deposition, and carbide lime already used.
+- **Not done:** no [discharge-records screen](../evidence/effluents/README.md), and the microbe re-analysis awaits the owner's approval of one download. *Updated 1 January 2027:* no [conflict between notes](../consistency.csv) is left. The three once open (churning at Mount Keith, brucite reacted there at slower deposition, carbide lime already used) were settled as differences of basis; the underlying uncertainties have not been measured.
 - **Reproduce:** `python3 -B ../verify_all.py` reruns every script. A match shows that the arithmetic repeats, not that an input is right. The [last recorded run](../summary.csv) may predate the final edits.
 
 ## Later findings that affect this note (31 Dec 2026)

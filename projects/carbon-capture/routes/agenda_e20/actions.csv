@@ -3,14 +3,14 @@ rank,action,kind,counted_start_usd_per_t,after_usd_per_t,usd_removed_per_t,net_M
 2,Regenerate naturally with little fencing,class C,76.5,71.1,5.4,0.237,0.5,assumed here,0.1,1,6.39,3,3,3,forest programme,no,standing_e20/results.csv
 3,Pick only pasture with no burn record,class C,76.5,68.2,8.3,0.237,0.5,assumed here,0.2,1,4.91,4,4,4,forest programme,"desk part, do",standing_e20/results.csv
 4,Compress CO2 instead of liquefying at the next small plant,plant-captured,,,4.4,0.136,0.8,assumed here,0.1,1,4.8,2,7,5,plant owner,no,hub_e20/actions.csv
-5,Pilot burial of slash with timed one-pass handling,class B,85.2,58.6,26.6,0.53,0.1,assumed here: 0.5 a burial site x 0.2 one pass is enough,0.3,1,4.7,7,1,6,"forest agency, contractor",no,expected/expected.py re-run
+5,Pilot burial of slash with timed one-pass handling,class B,85.2,58.6,26.6,0.53,0.1,assumed here: 0.5 a burial site x 0.2 one pass is enough,0.3,1,4.7,6,1,6,"forest agency, contractor",no,expected/expected.py re-run
 6,Buy power near $45 per MWh,plant-captured,,,4.0,0.925,0.4,assumed here,0.5,1,2.96,10,5,7,"utility, plant",no,hub_e20/actions.csv
 7,Develop sites near 1 Mt a year first,plant-captured,50.8,38.1,12.7,1.33,0.4,assumed here,1,3,2.25,11,8,8,ethanol companies,no,hub_e20/thresholds.csv
 8,Split-field blinded microbe trial,"class A, from air",289.0,67.0,222.0,0.286,0.04,tests_e20 P2,0.77,2,1.65,8,6,9,"university, farmers",large donor,tests_e20; microbial/fieldcheck/next_test.csv
 9,Read bulk discharge registers for a very large alkaline stream,"class A, from air",289.0,50.0,239.0,0.00792,0.01,tests_e20 D3,0.005,0.17,0.757,1,9,1,one person,"yes, do",tests_e20/tests.csv; alkali_bound/README.md
-10,"Verify Qingzhen or another heap on the ground, then outdoor uptake boxes","class A, from air",289.0,160.0,129.0,0.0442,0.01,"idle_lime_e20: about 1% for $120-200, one-off (checker's chances give 0.6%)",0.1,1,0.57,6,10,11,researcher with local access,fund only,idle_lime_e20/README.md; results.csv
-11,Bench test of hung sheets and lime lagoon,"class A, from air",244.0,208.0,36.0,0.128,0.003,tests_e20 P6 0.06 x D6 0.05,0.035,0.33,0.553,9,11,10,laboratory,"yes, fund",expected/conditional.csv
-12,Lean verification,plant-captured,,,1.4,0.929,0.4,assumed here,0.5,2,0.52,15,12,12,registries,no,hub_e20/actions.csv
+10,Bench test of hung sheets and lime lagoon,"class A, from air",244.0,208.0,36.0,0.128,0.003,tests_e20 P6 0.06 x D6 0.05,0.035,0.33,0.553,9,10,10,laboratory,"yes, fund",expected/conditional.csv
+11,Lean verification,plant-captured,,,1.4,0.929,0.4,assumed here,0.5,2,0.52,15,12,11,registries,no,hub_e20/actions.csv
+12,"Verify Qingzhen or another heap on the ground, then outdoor uptake boxes","class A, from air",289.0,160.0,129.0,0.0442,0.006,"idle_lime_e20: about 0.6% for $120-200, one-off; about 4% without permission; checker's chances about 0.2%",0.1,1,0.342,7,11,12,researcher with local access,fund only,idle_lime_e20/README.md; results.csv
 13,Tender that also scores additionality,class C,76.5,72.5,4.0,0.237,0.3,assumed here,0.5,2,0.284,13,13,13,"government, programme",no,standing_e20/results.csv
 14,Settle and extend the Marquis permit,plant-captured,,,6.5,0.846,0.4,assumed here,5.0,2,0.22,17,14,14,"EPA, plant",no,hub_e20/actions.csv
 15,Tropical quarry-fines trial with tracers,"class A, from air",289.0,242.0,47.0,0.1,0.2,"outlook_e20 second model, 0.20",2,3.5,0.134,12,15,15,"university, quarry",no,replication/croprock/checked.csv

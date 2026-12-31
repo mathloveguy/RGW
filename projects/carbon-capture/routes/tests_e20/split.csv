@@ -7,7 +7,7 @@ Fermentation CO2 into Kansas disposal water,"A (plant CO2, not air)",wells yes; 
 "Wastewater, Rosignano: full consent",A,works yes; load inferred,605,4790,176,429,27,unconditional consent,2%,judged [N],no,no,no,consent_e20 README
 "Wastewater, 200,000 t/y, settled weights",A,no such works,55.7,,,,6.3,consent-held figures not recomputed at the settled weights,,,,,,consent_e20 thresholds.csv; best from expected
 "Wastewater, 200,000 t/y: full consent, no acid leakage",A,no such works,55.7,,18.6,37.1,6.3,unconditional consent and spared acid never needs limestone,1.7%,"0.02 x 0.85, judged [D on N]",yes,yes,yes,"expected doubled.csv; consent-held, so weights do not enter"
-"Waste-lime heap, Qingzhen 2018 listing",A,listed 2018; state unknown,276,no removal,240,36,17.2,every permission held (lime may still be gone),1.7%,judged [N]; checker's chances give 614 expected,no,no,no,idle_lime_e20 results.csv
+"Waste-lime heap, Qingzhen 2018 listing",A,listed 2018; state unknown,352,no removal,240,112,17.2,every permission held (lime may still be gone),0.5%,judged [N]; checker's chances give 707 expected,no,no,no,idle_lime_e20 results.csv
 "Capture machine, first large hydroxide plant",A,plant designs; no site priced,916,578,,,,not priced by the note,,,,,,machines_e20 results.csv
 "Capture machine, mature hydroxide plant (paper)",A,no,289,247,,,,not priced by the note,,,,,,machines_e20 results.csv
 "Organic slurry, Kansas caverns",not proven,yes (operating),840,346,422,418,97,"storage accepted as class A before spending, test free",50%,judged [N],no,no,no,slurry_e20 results.csv; class-first table

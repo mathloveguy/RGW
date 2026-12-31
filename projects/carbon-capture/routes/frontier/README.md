@@ -1,5 +1,7 @@
 # If not $5, what is the least-cost durable removal, and which rule would have to give?
 
+> **1 January 2027, later finding:** the tables below give modeled costs without failures, mostly against the earlier $5 target. Expected costs are higher: a first capture plant about $916, a mature one on paper $289 ([machine note](../machines_e20/README.md); [$20 page](../target20/README.md)). Details are in dated lines at the end of this note.
+
 31 December 2026. AI synthesis of the sibling notes, which are themselves AI calculations, mostly on assumed inputs. No measurement, no expert review. A second AI session checked and corrected this note (see the end). No new source or cost model. Costs are $ per net tonne of CO2 in mixed dollar years. Tags: [S] read in an opened source by the cited note, [D] derived, [A] assumed.
 
 ## Update after the reconciliation (31 Dec 2026)

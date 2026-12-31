@@ -1,5 +1,7 @@
 # How much spare alkali can one works destroy with bought acid?
 
+> **1 January 2027, later finding:** at the settled consent odds an expected $20 needs about 1.06 million t CO2-eq a year (0.90-1.8), not 905,000; the verdict gets stronger ([consent note](../consent_e20/README.md)). Details are in dated lines at the end of this note.
+
 31 December 2026, corrected 1 January 2027 after an [independent check](#independent-check-1-jan-2027-second-ai-session). AI desk work from public pages and process chemistry. No measurement, expert review or contact with anyone. Tags: **[S]** opened this session, **[N]** sibling note, **[D]** derived, **[A]** assumed, **[U]** unverified. Numbers: [`bound.csv`](bound.csv). Sources, including those that would not open: [`sources.csv`](sources.csv).
 
 ## Findings

@@ -1,0 +1,44 @@
+block,target_or_case,doublings_expected_path,doublings_median_draw,doublings_p10,doublings_p90,share_of_learning_draws_not_reaching_by_14_doublings,cumulative_nameplate_mt_per_yr,new_plants_of_500kt,year_pipeline_growth,year_tenfold,year_constant_build,lifetime_net_mt,total_spend_usd_bn,above_100_usd_bn,above_100_p10,above_100_p90,above_20_usd_bn,above_20_p10,above_20_p90,average_usd_per_net_t,note
+buy-down,500,4.55,4.53,3.22,7.12,0.00,12.9,24.6,2041,2033,2056,183,106,87.2,33.4,516,102,38.8,608,575,
+buy-down,289,11.4,11,7.73,not reached,0.24,1450,2890,2062,2052,after 2200,24600,7930,5470,468,not reached,7430,622,not reached,322,
+buy-down,200,not reached,not reached,11.5,not reached,0.70,not reached,not reached,not reached,not reached,not reached,,,,3540,not reached,,5680,not reached,,
+buy-down,100,not reached,not reached,not reached,not reached,1.00,not reached,not reached,not reached,not reached,not reached,,,,not reached,not reached,,not reached,not reached,,
+buy-down,50,not reached,not reached,not reached,not reached,1.00,not reached,not reached,not reached,not reached,not reached,,,,not reached,not reached,,not reached,not reached,,
+buy-down,20,not reached,not reached,not reached,not reached,1.00,not reached,not reached,not reached,not reached,not reached,,,,not reached,not reached,,not reached,not reached,,
+lever or branch,base,"today 917; after 5 doublings 478; to $289: 11.3 doublings, 2062 / 2052, $bn above $100 5370; to $200: not reached doublings, not reached / not reached, $bn above $100 not reached",,,,,,,,,,,,,,,,,,,years: pipeline / tenfold
+lever or branch,"reliability: half of the remaining gap closed per doubling (0.50, not about 0.25)","today 917; after 5 doublings 442; to $289: 11 doublings, 2061 / 2051, $bn above $100 4260; to $200: not reached doublings, not reached / not reached, $bn above $100 not reached",,,,,,,,,,,,,,,,,,,years: pipeline / tenfold
+lever or branch,"modular units: capital learns 15 % per doubling, same starting capital","today 917; after 5 doublings 353; to $289: 6.39 doublings, 2047 / 2038, $bn above $100 187; to $200: 9.34 doublings, 2056 / 2046, $bn above $100 844",,,,,,,,,,,,,,,,,,,years: pipeline / tenfold
+lever or branch,energy at half price from today,"today 888; after 5 doublings 459; to $289: 10.6 doublings, 2059 / 2050, $bn above $100 3240; to $200: not reached doublings, not reached / not reached, $bn above $100 not reached",,,,,,,,,,,,,,,,,,,years: pipeline / tenfold
+lever or branch,make-up chemicals halved (hydroxide's equivalent of sorbent life),"today 909; after 5 doublings 471; to $289: 11.1 doublings, 2061 / 2051, $bn above $100 4430; to $200: not reached doublings, not reached / not reached, $bn above $100 not reached",,,,,,,,,,,,,,,,,,,years: pipeline / tenfold
+lever or branch,"reliability gap closed almost at once (0.95 per doubling, upper bound)","today 917; after 5 doublings 438; to $289: 11 doublings, 2061 / 2051, $bn above $100 4260; to $200: not reached doublings, not reached / not reached, $bn above $100 not reached",,,,,,,,,,,,,,,,,,,years: pipeline / tenfold
+lever or branch,"next plants cost 25 % less to build ($2,350 per yearly tonne, not 3,130)","today 716; after 5 doublings 380; to $289: 8.34 doublings, 2053 / 2043, $bn above $100 657; to $200: not reached doublings, not reached / not reached, $bn above $100 not reached",,,,,,,,,,,,,,,,,,,years: pipeline / tenfold
+lever or branch,"all at once: reliability 0.50, capital 15 %, half-price energy, half the chemicals, storage 2.5 %, energy use 5 %","today 880; after 5 doublings 294; to $289: 5.13 doublings, 2043 / 2034, $bn above $100 83.2; to $200: 7.69 doublings, 2051 / 2041, $bn above $100 298",,,,,,,,,,,,,,,,,,,years: pipeline / tenfold
+lever or branch,reliability never improves,"today 917; after 5 doublings 615; to $289: not reached doublings, not reached / not reached, $bn above $100 not reached; to $200: not reached doublings, not reached / not reached, $bn above $100 not reached",,,,,,,,,,,,,,,,,,,years: pipeline / tenfold
+lever or branch,capital learns 5 % only,"today 917; after 5 doublings 552; to $289: not reached doublings, not reached / not reached, $bn above $100 not reached; to $200: not reached doublings, not reached / not reached, $bn above $100 not reached",,,,,,,,,,,,,,,,,,,years: pipeline / tenfold
+lever or branch,fast branch: next plants hold 75 % of nameplate or more; gap closes 0.35 per doubling,"today 656; after 5 doublings 398; to $289: 9.44 doublings, 2056 / 2046, $bn above $100 1470; to $200: not reached doublings, not reached / not reached, $bn above $100 not reached",,,,,,,,,,,,,,,,,,,years: pipeline / tenfold
+lever or branch,slow branch: next plants hold 50 % or less; gap closes 0.10 per doubling,"today 1520; after 5 doublings 722; to $289: not reached doublings, not reached / not reached, $bn above $100 not reached; to $200: not reached doublings, not reached / not reached, $bn above $100 not reached",,,,,,,,,,,,,,,,,,,years: pipeline / tenfold
+lever or branch,"fast branch, output information only (capital not re-drawn)","today 763; after 5 doublings 446; to $289: 11 doublings, 2061 / 2051, $bn above $100 4320; to $200: not reached doublings, not reached / not reached, $bn above $100 not reached",,,,,,,,,,,,,,,,,,,years: pipeline / tenfold
+lever or branch,"slow branch, output information only (capital not re-drawn)","today 1290; after 5 doublings 626; to $289: 13.1 doublings, 2067 / 2057, $bn above $100 16300; to $200: not reached doublings, not reached / not reached, $bn above $100 not reached",,,,,,,,,,,,,,,,,,,years: pipeline / tenfold
+lever or branch,"solid-sorbent first plant, sorbent use halved",2420 to 2210,,,,,,,,,,,,,,,,,,,today only
+lever or branch,share of first-plant draws on the fast / slow branch,0.20 / 0.12,,,,,,,,,,,,,,,,,,,machines_e20 distribution [A]
+starting-capacity test,to $289 if experience starts at 0.05 Mt/y (running plants only),"131 Mt/y, above $100: $497 bn",,,,,,,,,,,,,,,,,,,same doublings; tonnes and dollars scale
+starting-capacity test,years for $500 if experience starts at 0.05 Mt/y and still reaches 4.5 Mt/y in 2035 (65% growth a year),2034 / 2030,,,,,,,,,,,,,,,,,,,pipeline / tenfold; if the growth rate is held at 26 % the years do not change
+starting-capacity test,years for $289 if experience starts at 0.05 Mt/y and still reaches 4.5 Mt/y in 2035 (65% growth a year),2044 / 2039,,,,,,,,,,,,,,,,,,,pipeline / tenfold; if the growth rate is held at 26 % the years do not change
+build rate,pipeline growth a year,26%,,,,,,,,,,,,,,,,,,,0.55 to 4.5 Mt/y by end 2035
+asymptote,"path after 60 doublings, mean / p10 / p90",132 / 101 / 169,,,,,,,,,,,,,,,,,,,share of draws ever at or below $100 / $50: 0.09 / 0.00
+ramp-up record,"44 pioneer process plants (RAND 1981), months 1-3",about 0.40,,,,,,,,,,,,,,,,,,,S; rand1981
+ramp-up record,"same, months 7-9",about 0.63,,,,,,,,,,,,,,,,,,,S; rand1981
+ramp-up record,"same, 15 plants handling solids, months 7-12",0.49,,,,,,,,,,,,,,,,,,,S; rand1981
+ramp-up record,"same, 28 gas and liquid plants, months 7-12",0.84,,,,,,,,,,,,,,,,,,,S; rand1981
+ramp-up record,"same, 9 plants with no new step, months 7-12",0.94,,,,,,,,,,,,,,,,,,,S; rand1981
+ramp-up record,"same, plants with one or more new steps, months 7-12",0.66,,,,,,,,,,,,,,,,,,,S; rand1981
+ramp-up record,"Petra Nova, flue gas, years 1-3 average",0.69,,,,,,,,,,,,,,,,,,,D on S; petranova
+ramp-up record,"Boundary Dam 3, flue gas, 1 Mt/y design, year 2 (2016)",0.79,,,,,,,,,,,,,,,,,,,S (compiled by a commenter from operator reports); bd3_table
+ramp-up record,"Boundary Dam 3, flue gas, 1 Mt/y design, year 3 (2017)",0.51,,,,,,,,,,,,,,,,,,,S (compiled by a commenter from operator reports); bd3_table
+ramp-up record,"Boundary Dam 3, flue gas, 1 Mt/y design, year 5 (2019)",0.62,,,,,,,,,,,,,,,,,,,S (compiled by a commenter from operator reports); bd3_table
+ramp-up record,"Boundary Dam 3, flue gas, 1 Mt/y design, year 6 (2020)",0.73,,,,,,,,,,,,,,,,,,,S (compiled by a commenter from operator reports); bd3_table
+ramp-up record,"Boundary Dam 3, flue gas, 1 Mt/y design, year 7 (2021)",0.44,,,,,,,,,,,,,,,,,,,S (compiled by a commenter from operator reports); bd3_table
+ramp-up record,"Boundary Dam 3, flue gas, 1 Mt/y design, year 8 (2022)",0.75,,,,,,,,,,,,,,,,,,,S (compiled by a commenter from operator reports); bd3_table
+ramp-up record,"same, year 10 (2024)",0.85,,,,,,,,,,,,,,,,,,,S operator; bd3_2024
+ramp-up record,"Mammoth, air, year 1-2 (first half 2025, times 2)","0.007 of 36,000 gross",,,,,,,,,,,,,,,,,,,D; machines_e20
+ramp-up record,"same, year 3 (first half 2026, times 2)","0.037 of 36,000 gross; 0.39 of the installed units' net design",,,,,,,,,,,,,,,,,,,D; machines_e20

@@ -1,5 +1,7 @@
 # Settling the cost of removal by forest regrowth
 
+> **1 January 2027, later finding:** with measured survival the expected cost is about $77 (51-114) in Acre, $117 in Pará and $29 on modeled land, not $63, $96 and $24 ([standing note](../../standing_e20/README.md)). Details are in dated lines at the end of this note.
+
 **This is class C storage: carbon in living forest, for decades. It is not durable removal and must not be added to 1,000-year supply.** 31 December 2026, checked and corrected by a second AI session on 1 January 2027 ([what changed](#independent-check-1-jan-2027-second-ai-session)). AI reconciliation of AI desk estimates: nothing measured, no expert review. 2025 US dollars per net tonne of CO2. Tags: [S] read in the source, [D] derived, [A] assumed, [N] from a sibling note, [U] unverified.
 
 ## Settled answer

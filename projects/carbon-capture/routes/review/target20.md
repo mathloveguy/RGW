@@ -40,10 +40,10 @@ Most decisive first (the author's judgment). "Read" means seen in an opened sour
 *Basis:* transferred from studies of paying to protect old forest; no source measures paid regrowth. *If wrong:* ratios 0.13 and 0.47 give $42 and $82; if payment does nothing, $259; with no clearing on paid land, $33. *Judge:* forest carbon economist.
 
 **8. Forest that would regrow anyway, and clearing moved elsewhere.** [Averages of about 17% and 28%](../forest_design/README.md).
-*Basis:* AI judgment informed by studies of other places. *If wrong* (at the old loss assumption, base $48; not recomputed): share regrowing anyway 0, 40% or 60% gives $40†, $66†, $99†; displaced clearing 0 or 50% gives $35† or $69†. *Judge:* forest carbon economist.
+*Basis:* AI judgment informed by studies of other places. *If wrong*, with the inferred loss ([base $58](../standing_e20/README.md)): share regrowing anyway 0, 40% or 60% gives $48, $80, $120; displaced clearing 0 or 50% gives $42 or $84. *Judge:* forest carbon economist.
 
 **9. Capital charged at 7.5% a year; forest costs and tonnes both discounted at that rate.**
-*Basis:* study rule, assumed. *If wrong:* ethanol is [$62 at 5% and $102 at 12.5%](../hub_e20/README.md); at 3% interest [Rosignano is $504 and forest $49](../rules_e20/README.md). At the old loss assumption, forest with [nothing discounted is $48 instead of $63](../replication/reconcile_forest/README.md) (ordinary design). *Judge:* cost analyst.
+*Basis:* study rule, assumed. *If wrong:* ethanol is [$62 at 5% and $102 at 12.5%](../hub_e20/README.md); at 3% interest [Rosignano is $504 and forest $49](../rules_e20/README.md). With [nothing discounted the ordinary forest programme is $56 instead of $77](../standing_e20/README.md). *Judge:* cost analyst.
 
 **10. Storage class rulings.** [Bicarbonate in the sea counts as 1,000 years](../waters/README.md) (that line cites no source; [another note cites a registry](../replication/riverfines/README.md)). [Organic slurry in salt caverns or deep rock is unproven](../slurry_e20/README.md).
 *If wrong:* without the first, the wastewater tonnes are not durable and the conditional pass goes. With slurry accepted whatever its class, it is still [$420 to $786](../slurry_e20/README.md). *Judge:* geochemist; storage engineer.
@@ -85,7 +85,7 @@ With one specialty only, answer yours and stop. "I cannot tell" is a useful answ
 - **Arithmetic.** An automated harness reran the notes' scripts: see the reproduction line under [How this was checked](../README.md#how-this-was-checked-and-limits). A match shows the sums repeat, not that inputs are right.
 - **Transcription.** A [source audit](../evidence/verification_e20/README.md) checked two batches: of 40 headline figures, 36 matched, one matched in number but not in meaning and three could not be opened; of 42 further figures, 37 matched, 1 differed, 3 had a different meaning and 1 would not open. The errors were corrected. It does not test assumed inputs.
 - **To rerun one script** (Python 3.10+, no network, about 40 s): in `projects/carbon-capture/routes/effluent_sites/`, run `python3 -B effluent_sites.py`. It rewrites its CSV files; they should not change.
-- **To repeat a † figure:** for wastewater, in a copy of [consent_e20.py](../consent_e20/README.md)'s model, scale Rosignano's load (and the 5,000 t stop rule with it) or the monitoring cost `mrv1`, and average 200,000 draws at the settled weights (base $605); for the old forest figures in item 8, fix `bau` or `leak` in [design.py](../forest_design/design.py).
+- **To repeat a † figure:** for wastewater, in a copy of [consent_e20.py](../consent_e20/README.md)'s model, scale Rosignano's load (and the 5,000 t stop rule with it) or the monitoring cost `mrv1`, and average 200,000 draws at the settled weights (base $605).
 
 ## 5. Reply form
 

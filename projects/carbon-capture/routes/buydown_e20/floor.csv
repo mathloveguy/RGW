@@ -1,0 +1,11 @@
+line,every_input_best,middle,every_input_worst,mean,p10,p90,tag
+"energy: 200 kWh/t reversible, 13 / 20 / 40 % efficient, $20 / 35 / 60 per clean MWh",10.5,36.8,97.2,35.1,,,"D,A"
+pipeline and storage,5.47,10.3,13.4,9.72,,,D
+monitoring and registry,2,2.84,4.63,3.16,,,D
+"residual plant capital, $200 / 400 / 850 per yearly tonne",19.5,39,83,47.2,,,A
+upkeep at 2 / 2.5 / 4.5 % of it a year,4.68,11.7,44.7,16.9,,,"S,A"
+floor with no plant at all (first three lines),18,50,115,47.9,34.5,63.6,D
+floor with a residual plant,42.2,101,243,112,85,141,D
+share of floor draws at or below $20: no plant / residual plant,,,,0.000 / 0.000,,,D
+share of floor draws at or below $50: no plant / residual plant,,,,0.620 / 0.000,,,D
+share of floor draws at or below $100: no plant / residual plant,,,,1.000 / 0.318,,,D

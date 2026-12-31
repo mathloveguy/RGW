@@ -184,8 +184,8 @@ def main():
     air, plant, b, c_ = "class A, from air", "plant-captured", "class B", "class C"
     INF = float("inf")
     qz = cell("idle_lime_e20/results.csv", "net_t_per_year", site="Qingzhen yards", case="central") / 1e6
-    act("Verify Qingzhen or another heap on the ground, then outdoor uptake boxes", air, bench, 160, qz, .01,
-        "idle_lime_e20: about 1% for $120-200, one-off (checker's chances give 0.6%)", .1, 1, "researcher with local access", "fund only", "idle_lime_e20/README.md; results.csv", bench)
+    act("Verify Qingzhen or another heap on the ground, then outdoor uptake boxes", air, bench, 160, qz, .006,
+        "idle_lime_e20: about 0.6% for $120-200, one-off; about 4% without permission; checker's chances about 0.2%", .1, 1, "researcher with local access", "fund only", "idle_lime_e20/README.md; results.csv", bench)
     act("Split-field blinded microbe trial", air, expd("micro"), 67, .286, .04, "tests_e20 P2", .77, 2, "university, farmers", "large donor", "tests_e20; microbial/fieldcheck/next_test.csv", bench)
     act("Read bulk discharge registers for a very large alkaline stream", air, ros, 50, cell("consent_e20/thresholds.csv", "settled_2_10_88", item="one works, size for expected USD 50") / 1e6 * .394 * .49 * .12, .01, "tests_e20 D3", .005, .17, "one person", "yes, do", "tests_e20/tests.csv; alkali_bound/README.md", bench)
     act("Bench test of hung sheets and lime lagoon", air, expd("film"), cond("film"), expd("film", "expected_net_Mt_per_y"), .06 * .05, "tests_e20 P6 0.06 x D6 0.05", .035, .33, "laboratory", "yes, fund", "expected/conditional.csv", bench)

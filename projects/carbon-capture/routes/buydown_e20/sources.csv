@@ -1,0 +1,29 @@
+key,url,what_was_read,date_opened,status
+machines_e20,"../machines_e20/README.md, inputs.csv, machines_e20.py","first-plant distributions, 0.55 Mt/y start, pipeline reading, Mammoth tonnes",2027-01-01,opened
+young2023,https://www.osti.gov/pages/servlets/purl/2424630,"Table 3: capital learning 5/10/15 % KOH-Ca, 10/14/19 and 10/14/18 % others; variable cost 0/2.5/5 %, 20 % second-law limit (re-read by the checker, pdftotext)",2027-01-01,opened
+sievert2024,https://www.research-collection.ethz.ch/bitstreams/30b806a3-a7d2-4265-b2ed-d7edeab9911f/download,"novel and non-novel component experience rates, 2.5 % (0-5 %) for common parts and variable cost (re-read by the checker)",2027-01-01,opened
+levers_learning,../levers/learning/README.md,"learning rates (Young 2023, Sievert 2024), reversible work 122 and 78 kWh/t",2027-01-01,opened
+ancillary,../replication/ancillary/README.md,"storage, pipeline, registry ranges; NETL bare CO2 compression plant",2027-01-01,opened
+hub_e20,../hub_e20/README.md and floor.csv,floor by site size; storage lines,2027-01-01,opened
+outlook_e20,../outlook_e20/README.md,"two models' chances, family 1 and row 10",2027-01-01,opened
+roadmap_frontier,../roadmap/README.md and ../frontier/README.md,best-defensible 165 and 184,2027-01-01,opened
+agenda_e20,../agenda_e20/README.md,machine levers,2027-01-01,opened
+rand1981,https://www.osti.gov/servlets/purl/6207657,"Merrow, Phillips, Myers 1981, R-2569-DOE, ch. 5, Fig. 5.2, Tables 5.1 and 5.9: share of design capacity after start-up",2027-01-01,opened
+bd3_table,https://ww2.arb.ca.gov/system/files/webform/public_comments/4796/BD3%20Annual%20Carbon%20Capture%20to%2003%2031%2023.pdf,"Boundary Dam 3 yearly tonnes; compiled by a public commenter from operator reports; 2018 listed twice, so left out",2027-01-01,opened
+bd3_2024,https://saskpower.com/about-us/our-company/blog/2025/bd3-status-update-q4-2024,"848,388 t in 2024, best calendar year (page-reading tool)",2027-01-01,opened
+petranova,https://publications.ieaghg.org/insightpapers/2020-IP11%20DOE%20report%20on%20Petra%20Nova.pdf,"3.54 Mt in three years against 4,700 t a day; 85 % capacity factor not met",2027-01-01,opened
+abdulla2021,https://climatechangepolicies.legislature.ca.gov/sites/climatechangepolicies.legislature.ca.gov/files/Abdulla_2021_Environ._Res._Lett._16_014036.pdf,more than 100 of 149 storage projects planned for 2020 ended or put on hold (mostly before building),2027-01-01,opened
+socdr3,https://www.stateofcdr.org/asset/SoCDR-Ed3_Chapter-3_Final.pdf,59 % of demonstration projects due by 2025 running or under construction; no total air-capture capacity,2027-01-01,opened
+bnef_pipeline,https://www.energyconnects.com/news/renewables/2026/september/carbon-removal-pioneer-climeworks-increases-co2-capture-sixfold/,"4.5 Mt/y by 2035, many unlikely to materialize; Mammoth 675 t",2027-01-01,opened
+idcon,https://www.idcon.com/?p=504,"maintenance 1.5-6.3 % of replacement value a year, average about 4.5 %",2027-01-01,opened
+rand3357_page,https://www.rand.org/pubs/reports/R3357.html,"abstract only: improvement depends on process complexity and on solid, liquid or gas; no rates",2027-01-01,opened
+cdrfyi,https://www.cdr.fyi/blog/direct-air-capture-market-snapshot-2025,"1,186 t delivered by mid-2025; no capacity figure",2027-01-01,opened
+hatch,https://www.hatch.com/About-Us/Publications/Blogs/2026/04/Part-3-The-Ramp-up-Series-Beyond-the-Curves,"McNulty ramp-up curves described, no numbers",2027-01-01,opened
+rand3357_pdf,https://www.rand.org/content/dam/rand/pubs/reports/2006/R3357.pdf,HTTP 403,2027-01-01,could_not_open
+iea_dac,https://www.iea.org/energy-system/carbon-capture-utilisation-and-storage/direct-air-capture,HTTP 403,2027-01-01,could_not_open
+quest_cost,https://open.alberta.ca/dataset/113f470b-7230-408b-a4f6-8e1917f4e608/resource/7083de43-b850-4767-9253-f3fb3ff21ee3/download/quest-annual-status-report-2021-cost-per-tonne.pdf,HTTP 403; Quest's roughly full output from year one is [U],2027-01-01,could_not_open
+doe_dac,https://www.energy.gov/sites/default/files/2025-01/Direct%20Air%20Capture%20Definition%20and%20Company%20Analysis%20Report.pdf,HTTP 404,2027-01-01,could_not_open
+uvic,https://dspace.library.uvic.ca/items/82636fa6-6f8a-4e60-98b6-5a7c0b2da4b0,HTTP 403; its 7.8 % second-law efficiency is [U],2027-01-01,could_not_open
+house2011,https://pmc.ncbi.nlm.nih.gov/articles/pmid/22143760,bot check,2027-01-01,could_not_open
+irena2024,https://www.irena.org/News/pressreleases/2025/Jul/91-Percent-of-New-Renewable-Projects-Now-Cheaper-Than-Fossil-Fuels-Alternatives,HTTP 403; onshore wind $34 and solar $43 per MWh in 2024 are [U],2027-01-01,could_not_open
+running_total,"web searches, 1 Jan 2027","running air-capture capacity: 15,000 and 50,000 t/y claimed by secondary pages, not opened [U]",2027-01-01,search summary only

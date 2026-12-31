@@ -4,7 +4,7 @@
 
 ## Findings
 
-1. **No check on this list can now be run for free by an AI alone.** Every one left needs the owner's approval of a download or owner's time, contact with someone, or money. Free reading outside the list is not exhausted: a third, regional idle-lime search is still running, and some regions and sectors remain unread.
+1. **No check on this list can now be run for free by an AI alone.** Every one left needs the owner's approval of a download or owner's time, contact with someone, or money. Free reading outside the list is not exhausted: some regions and sectors remain unread.
 2. **Very little could still produce an expected $20 or less for durable (class A) removal at a documented site:** expert review (0.5% [A]; second session 0.3%) and a bulk discharge-register download (0.1% [A]; second session 0.02%).
 3. **The wastewater way in got farther off.** At settled consent weights one works must destroy about 1.06 million t a year of alkali (CO2 equivalent) with bought acid; $50 needs 342,000 and $100 needs 152,000. The largest documented stream that might be released is 48,400 (one Chinese plant buys more acid, 56,600-73,700, but as a treatment reagent), and the alumina, soda ash and textile-cluster ceilings are 576,000, 377,000 and 317,000. Rosignano is about $605.
 4. **For a re-based target** (durable near $50-80, or short-lived near $20-30), expert review still ranks first.
@@ -20,7 +20,7 @@ P10 is the simulated 10th percentile. "Settled" is the expected cost once one na
 | Fermentation CO2, Marquis, unbuilt (A, plant CO2) | 47.2 | 37.4 | 40.7 (permit extended; 75%) | 6.5 |
 | Wastewater, Rosignano (A) | 605 | 4,790 | 476 (any lasting consent; 12%) | 129 |
 | Wastewater, 200,000 t/y, no such works (A) | 55.7 | - | 18.6 (full consent, no acid leakage; 1.7%) | 37 |
-| Waste-lime heap, Qingzhen, present state unknown (A) | 276 | none | 240 (every permission; 1.7%) | 36 |
+| Waste-lime heap, Qingzhen, present state unknown (A) | 352 | none | 240 (every permission; 0.5%) | 112 |
 | Capture machine, first large plant (A) | 916 | 578 | not priced | - |
 | Organic slurry, Kansas (not proven) | 840 | 346 | 422 (class A accepted, test free; 50%) | 418 |
 | Thin lime, humid, no site (A) | 109 | 90.9 | 91.8 (permitted, lime idle; 21%) | 17 |
@@ -36,8 +36,8 @@ No documented class A row is at or below $20. Fermentation CO2 is plant-captured
 ## Done since the plan
 
 - **D1, D2** ([hub_e20](../hub_e20/README.md)): ADM's running costs rebuilt, $75 (67-85); Red Trail $79; no pipeline fee published. Best unbuilt design $47.
-- **D4** ([forest_design](../forest_design/README.md)): real programmes all-in $45-83 for carbon standing at year 30; with measured survival $52-100 if someone keeps paying (not priced) and $83-176 if payment stops ([standing_e20](../standing_e20/README.md)).
-- **D6, idle lime** ([idle_lime_e20](../idle_lime_e20/README.md)): 50 candidates in 17 countries; no documented idle, reactive stock; nothing at or below $100. Qingzhen's 3.1 Mt, listed in 2018, calculates to $276-614, one-off.
+- **D4** ([forest_design](../forest_design/README.md)): real programmes all-in $45-83 for carbon standing at year 30; with measured survival $52-100 if someone keeps paying (not priced) and about $77-92 if payment stops ([standing_e20](../standing_e20/README.md)).
+- **D6, idle lime** ([idle_lime_e20](../idle_lime_e20/README.md)): three searches, 68 candidates in 21 countries; no documented idle, reactive stock; nothing at or below $100. Qingzhen's 3.1 Mt, listed in 2018, calculates to $352-707, one-off; its state is unknown.
 - **D7, Chinese acid use** ([china_acid_e20](../china_acid_e20/README.md)): no works reaches the $100 size (largest ceiling 73,700 t a year); that buyer appears to use its acid as a treatment reagent. Chance of a works at the $50 size: 0.03 before, about 0.002 now.
 - **D8, standing regrowth** ([standing_e20](../standing_e20/README.md)): unpaid regrowth 43%, 20% and 10-20% standing after 10, 20 and about 30 years; paid regrowth unmeasured. Best design in Acre $58 (was $48), far west $45 (was $37); even with no clearing $33 and $24. Its pass mark, a measured rate for paid land, was not met.
 - Also D3's web part and organic slurry, priced and dropped.
@@ -57,7 +57,7 @@ Ranked within each need by the $20 chance, then by chance of changing what the o
 | R1 expert review, $2k | a headline error; 0.5 [A] | 0.5% | direction unknown |
 | C2 ethanol operator's audited costs, $1k | $60 or less; 0.05 [A], 0.02 | 0 | about $60 |
 | C1 regulator question on neutralizing, $1k | not a plain no; 0.34 [N] | 0 | about $580 at Rosignano; $476 only if consent follows |
-| C3 what is left at Qingzhen, $2k | still there and free; 0.08 [N], 0.04 | 0 | $240; $123 with a box trial |
+| C3 what is left at Qingzhen, $2k | still there and free; 0.04 [N], 0.03 | 0 | $240; $123 with a box trial |
 | **(c) Money: trials and outdoor tests** | | | |
 | W1 re-assay trial soil (also contact), $3k | gain reproduced; 0.3 [A], 0.08 | 0 | little change |
 | P3 outdoor lime boxes, then P5, P8, P4, P6 ($15-35k) | 0.06-0.75 | 0 | $36-270 |
@@ -150,24 +150,26 @@ Cross-note audit. The files above are unchanged.
 - (1 Jan 2027 session) **Capture machines now have an expected cost.** With failures counted, a first large plant today is about $916 per net tonne (checker's variants $750-1,070), a mature plant on paper about $289, and by 2035 about $820 ($600-910). Earlier machine figures here are modeled costs without failures, or coarse ([machine note](../machines_e20/README.md)).
 - (1 Jan 2027 session) **Real programmes if payment stops.** The check of the family part carries about $77-92, not $83-176: Costa Rica's row now uses its own unpaid rate ([standing note](../standing_e20/README.md)).
 
+Idle-lime figures refreshed 1 January 2027 to the three merged searches ([idle_lime_e20](../idle_lime_e20/README.md)); the whole lime action is now about 0.6% for about $120-200, one-off. Programmes if payment stops: about $77-92.
+
 ## Second check of the update (1 Jan 2027, second AI session)
 
 An AI check, not expert review. Costs are expected 2025 US$ per net tonne.
 
-**Confirmed.** Two runs of the delivered script exit 0, with CSVs byte-identical to each other and to the files. These match their notes: the settled wastewater sizes, Rosignano ($605; $476 and $176 with consent), D7 (73,700 t ceiling; chance 0.03 to about 0.002), D8 ($58, 42-82; $45, 31-63), idle lime (50 candidates, 17 countries, Qingzhen $276-614), capture machines ($916 and $289) and the ethanol rows. The text ranks checks and recommends no spending, download or contact.
+**Confirmed.** Two runs of the delivered script exit 0, with CSVs byte-identical to each other and to the files. These match their notes: the settled wastewater sizes, Rosignano ($605; $476 and $176 with consent), D7 (73,700 t ceiling; chance 0.03 to about 0.002), D8 ($58, 42-82; $45, 31-63), idle lime (since settled: 68 candidates, 21 countries, Qingzhen $352-707), capture machines ($916 and $289) and the ethanol rows. The text ranks checks and recommends no spending, download or contact.
 
 **Corrected.**
 
 | Item | Was | Now | Why |
 |---|---|---|---|
 | Acre pasture; Pará; cheapest modeled land | $63.0; $96.2; $24.1 | $76.5; $117; $29.4 | the survival evidence behind D8 had been applied only to the best designs |
-| Real forest programmes, standing at year 30 | $45-83 | also $52-100 if still paid, $83-176 if payment stops | same |
+| Real forest programmes, standing at year 30 | $45-83 | also $52-100 if still paid, $83-176 if payment stops (since corrected to about $77-92) | same |
 | C1 chance; what a pass leaves | 0.4; $476 | 0.34; about $580 | settled consent odds; two in three such answers still end in refusal |
 | D9, what a pass leaves | $476 | about $500 | a reopened review shifts the odds; it is not consent |
 | Slurry, top of range | $1,200 | $1,120 | its note was corrected |
 
-**Chances that differ by a factor of two or more:** D3 0.003 (and 0.02% for $20), D5 0.003, C2 0.02, C3 0.04, W1 0.08, P1 0.001. Reasons are in [tests.csv](tests.csv). The order within each group does not change, and expert review stays first.
+**Chances that differ by a factor of two or more:** D3 0.003 (and 0.02% for $20), D5 0.003, C2 0.02, C3 0.03, W1 0.08, P1 0.001. Reasons are in [tests.csv](tests.csv). The order within each group does not change, and expert review stays first.
 
-**Is "no free desk check remains" fair?** For this list, yes. As a general statement, no. A third regional idle-lime search was running when this was written, and its result is not included. Also unread: soda works in Liaoning and Tianjin, Chinese sectors beyond dyeing and soda ash (one thin search), and lime-softening outfalls. I judge the chance that such reading yields a documented $20 at well under 0.1% [A].
+**Is "no free desk check remains" fair?** For this list, yes. As a general statement, no. A third regional idle-lime search has since finished and found no documented stock. Also unread: soda works in Liaoning and Tianjin, Chinese sectors beyond dyeing and soda ash (one thin search), and lime-softening outfalls. I judge the chance that such reading yields a documented $20 at well under 0.1% [A].
 
 **Weak points.** All chances remain judgment by two models from one developer. The forest figures borrow the paid-to-unpaid clearing ratio from old-forest payment schemes. Machine and fermentation rows have no "settled" figure.

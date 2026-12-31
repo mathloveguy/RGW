@@ -1,5 +1,7 @@
 # Forest regrowth: the cheapest programme design
 
+> **1 January 2027, later finding:** with measured survival the best design is about $58 (42-82) on documented Acre land, not $48, and $45 (31-63) far west, not $37; renewal and programme figures also moved ([standing note](../standing_e20/README.md)). Details are in dated lines at the end of this note.
+
 This is storage for decades, not durable removal (class C).
 These are AI model results. Nothing was measured, and no independent expert has reviewed them. A second AI session [checked and corrected them](#independent-check-1-jan-2027-second-ai-session) on 1 January 2027.
 

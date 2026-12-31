@@ -50,8 +50,8 @@ forest_documented_acre_range_low,54,"standing_e20 family.csv, ratio 0.13"
 forest_documented_acre_range_high,107,"standing_e20 family.csv, ratio 0.47"
 forest_programmes_year30_if_paid_low,52,standing_e20 family.csv; later payment not priced
 forest_programmes_year30_if_paid_high,100,standing_e20 family.csv; later payment not priced
-forest_programmes_year30_payment_stops_low,83,standing_e20 family.csv
-forest_programmes_year30_payment_stops_high,176,standing_e20 family.csv
+forest_programmes_year30_payment_stops_low,77,standing_e20 family.csv
+forest_programmes_year30_payment_stops_high,92,standing_e20 family.csv
 forest_jurua_no_clearing,24.2,standing_e20 results.csv
 rosignano_after_not_a_plain_no_settled,578,[C2] odds then 35% lasting consent
 rosignano_at_high_consent_odds,500,consent_e20 thresholds.csv
@@ -91,14 +91,19 @@ rosignano_range_high,1130,consent_e20
 rosignano_any_lasting_consent,476,"consent_e20 thresholds.csv, sites that proceed"
 largest_china_acid_ceiling_co2eq,73700,china_acid_e20
 china_chance_of_works_at_50_size,0.002,"china_acid_e20, [A]; was 0.03"
-idle_lime_candidates,50,idle_lime_e20
-idle_lime_countries,17,idle_lime_e20
+idle_lime_candidates,68,idle_lime_e20
+idle_lime_countries,21,idle_lime_e20
 qingzhen_listed_Mt,3.1,idle_lime_e20
-qingzhen_expected,276,idle_lime_e20
+qingzhen_expected,352,idle_lime_e20
 qingzhen_with_every_permission,240,idle_lime_e20
 qingzhen_with_box_trial_not_e20,123,idle_lime_e20
 paper_works_100k_expected_settled,101,consent_e20 thresholds.csv; the about-100 paper case
-qingzhen_expected_checker_chances,614,idle_lime_e20 results.csv variant
+jinlu_expected,405,idle_lime_e20 results.csv
+wuhai_expected,444,idle_lime_e20 results.csv
+lime_action_chance,0.006,"idle_lime_e20 README, [A]"
+lime_action_usd_low,120,idle_lime_e20 README
+lime_action_usd_high,200,idle_lime_e20 README
+qingzhen_expected_checker_chances,707,idle_lime_e20 results.csv variant
 ceiling_alumina_co2eq,576000,alkali_bound
 ceiling_soda_ash_co2eq,377000,alkali_bound
 ceiling_textile_cluster_co2eq,317000,alkali_bound

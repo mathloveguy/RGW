@@ -1,5 +1,7 @@
 # Was any family of carbon removal left out? A completeness audit
 
+> **1 January 2027, later finding:** cost cells below are the 31 December first pass against $5, and many are superseded (forest, ethanol CO2, slurry, microbes). Current figures are on the [$20 page](../target20/README.md) and in the dated lines at the end. Details are in dated lines at the end of this note.
+
 31 December 2026. AI desk check, corrected by a second AI session (end of note). No expert review and no measurement. `python3 coverage.py` writes `coverage.csv`, `gaps.csv`, `ledger.csv` and `sources.csv`. Tags: [S] read in an opened source, [D] derived in the script, [A] assumed, [U] unverified or search summary only. Published cost ranges are claims, not results.
 
 ## Findings

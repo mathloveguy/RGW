@@ -288,6 +288,99 @@ for key, pubs in (("agrof", {"A": ("155", "235"), "C": ("109", "166")}), ("fmnr"
         row(4, "classc_e20 (renewal.csv)", f"{key}; 1,000 years; buy land, regrow; {end}", pubs["C"][j], old["C"][j], new["C"][j],
             [fix[m]["C"][j] for m in RANGE], fix[1.0]["C"][j], "paid for 1,000 years", f"first cost {sig(pf)} -> {sig(a)}", "before")
 
+# ================================================================ second batch (1 Jan 2027): cells the summary pages still labelled "old loss"
+# Rows are appended after the earlier ones, which stay as the independent check left them.
+NOTE1 = "replication/reconcile_forest"
+AREA = {"Acre": .10e6, "Para": 1.0e6}                                  # that note's enrolled hectares [A]
+def rf_stats(draws, mfix):
+    """reconcile_forest.simulate's outputs with the paid loss in place of its own (mfix="own" keeps its own)."""
+    hs = [p["h"] for p in draws] if mfix == "own" else [h for h, _, _ in loss(mfix, len(draws))]
+    n, End, cs = len(draws), 0.0, []
+    for p, h in zip(draws, hs):
+        o = RF["run"](dict(p, h=h)); End += o["end"]
+        cs.append(o["c"] / o["surv"] if o["surv"] > 1e-9 else INF)
+    out = {f"le{x}": 100 * sum(c <= x for c in cs) / n for x in (20, 50, 100)}
+    out["tha"] = End / n / 30
+    return out
+for key, label, fn, pub in (("Acre", "Acre degraded pasture", "acre", ("3310", "5", "0.01", "26", "68", "2.7", "0.27")),
+                            ("Para", "Para pasture", "para", ("5140", "9.9", "0", "4", "46", "2", "2")),
+                            ("paper", "cheapest modeled land (PAPER CASE)", "paper", ("1340", "2.3", "30", "75", "82", "2.9", ""))):
+    for j, (kind, name, hu, m) in enumerate((("worst", "documented-worst (modeled worst for paper)", ST["HU"][1], 1.0),
+                                            ("best", "best-defensible (a floor)", ST["HU"][0], ST["M"][0]))):
+        c = dict(RF["CASES"][key][kind])
+        price = lambda h: (lambda o: o["c"] / o["surv"])(RF["run"](dict(c, h=h)))
+        row(6, NOTE1, f"{label}, {name}", pub[j], price(c["h"]), price(m * hu), [price(x * hu) for x in RANGE], price(hu), PAID,
+            f"every input at its {'poor' if kind == 'worst' else 'favorable'} end; loss = ratio {m:g} x unpaid {100 * hu:g} %/y, the matching end of the settled spread")
+    D = rf_draws(RF[fn])
+    old, new = rf_stats(D, "own"), rf_stats(D, None)
+    band = {x: rf_stats(D[:FEW], x) for x in RANGE + (1.0,)}
+    cells = [("le20", "share of draws at or below $20, %", pub[2], 1), ("le50", "share of draws at or below $50, %", pub[3], 1),
+             ("le100", "share of draws at or below $100, %", pub[4], 1), ("tha", "net t CO2 per enrolled hectare per year", pub[5], 1)]
+    if key in AREA: cells.append(("tha", f"expected Mt CO2 a year on {AREA[key] / 1e6:g} Mha enrolled", pub[6], AREA[key] / 1e6))
+    for k, what, pb, f in cells:
+        row(6, NOTE1, f"{label}, {what}", pb, old[k] * f, new[k] * f, [band[x][k] * f for x in RANGE], band[1.0][k] * f, PAID,
+            "not dollars; range columns on 40,000 draws, not scaled")
+
+# ---------------------------------------------------------------- reviewer packet (review/target20.md), items 8 and 9
+NOTE7 = "review/target20.md item 8 (best Acre design)"
+def fd_e(mfix, n, **k): return ST["simulate"](ACRE, n, mfix=mfix, **k)[30]["e"]
+for cell, pub, fx in (("share regrowing anyway 0", "40", dict(bau=0.0)), ("share regrowing anyway 40 %", "66", dict(bau=.40)),
+                      ("share regrowing anyway 60 %", "99", dict(bau=.60)), ("displaced clearing 0", "35", dict(leak=0.0)),
+                      ("displaced clearing 50 %", "69", dict(leak=.50))):
+    after = fd_e(None, N, fix=fx)
+    rng, unp = scaled(after, lambda m_, n: fd_e(m_, n, fix=fx))
+    row(7, NOTE7, cell, pub, fd_e(None, N, loss="fd", fix=fx), after, rng, unp, PAID, "base $48.2 -> $58.4")
+
+NOTE8 = "review/target20.md item 9"
+keep = ST["R"]; ST["R"] = .03                  # money and tonnes both at 3 %, as rules_e20 does
+after = fd_e(None, N)
+rng, unp = scaled(after, lambda m_, n: fd_e(m_, n))
+before = fd_e(None, N, loss="fd"); ST["R"] = keep
+row(8, NOTE8, "best Acre design at 3 % interest", "", before, after, rng, unp, PAID,
+    "the packet's $49 (from rules_e20) is already this value: it used measured survival")
+D = rf_draws(RF["acre"])
+def rf_cash(mfix, n):                           # nothing discounted: cash / standing tonnes
+    C = T = 0.0
+    hs = [p["h"] for p in D[:n]] if mfix == "own" else [h for h, _, _ in loss(mfix, n)]
+    for p, h in zip(D, hs):
+        o = RF["run"](dict(p, h=h)); C += o["tot"]; T += o["end"]
+    return C / T
+after = rf_cash(None, N); rng, unp = scaled(after, rf_cash)
+row(8, NOTE8, "ordinary Acre programme, nothing discounted", "47.8", rf_cash("own", N), after, rng, unp, PAID,
+    "against $76.5 discounted (was $48 against $63)")
+
+# ---------------------------------------------------------------- South-East Asian grassland: the reviewer's quick estimate
+# No note. Inputs restated from an AI reviewer's quick scratch estimate of 1 Jan 2027, kept outside the repository;
+# model and drawer are forest_design's. It depends on trees standing.
+FM = pick("run drawer simulate SETTLED ORDER", {"random": random, "exp": exp, "INF": INF, "N": N, "SEED": SEED, "DEV": ST["DEV"],
+          "CO2_C": ST["CO2_C"], "ROOT": ST["ROOT"], "LIFE": ST["LIFE"], "LEVY": ST["LEVY"], "R": ST["R"], "SHAPE": ST["SHAPE"]},
+          "forest_design", "design.py")
+IMP = dict(FM["SETTLED"], ag=(1.2, 3.0, 2.0), soil=(0, .6, .2), rent=(10, 80, 35), prem=(0, .4, .15), est=(600, 1400, 850),
+           up=(10, 50, 25), mrv=(2, 15, 6), leak=(.05, .45, .20), bau=(.05, .45, .20))
+def imp(hz, n, hmed=.015, fail=(.10, .10)):
+    """Expected cost; hz = None for the assumed loss with median hmed, else one paid hazard per draw."""
+    rng = random.Random(SEED); draw = FM["drawer"](IMP, fail=fail, hmed=hmed); C = T = 0.0
+    for i in range(n):
+        p = draw(rng)
+        if hz is not None: p["h"] = hz[i]
+        c, t, _, _ = FM["run"](p); C += c; T += t
+    return C / T
+def imp_m(mfix, n, **k): return imp([h for h, _, _ in loss(mfix, n)], n, **k)
+NOTE9 = "reviewer's quick estimate (no note); quoted on target20 page"
+mid = {k: (v[2] if isinstance(v, tuple) else v) for k, v in IMP.items()}; mid.update(h=.02, collapse=0, refused=False)
+o = FM["run"](mid)
+row(9, NOTE9, "Imperata grassland, central", "47", o[0] / o[1], o[0] / o[1], ("",) * 4, "", "2 %/y, already the central paid value",
+    "the estimate's central loss equals ratio 0.25 x unpaid 8 %")
+for cell, pub, hmed, fail in (("expected, base failure rates (10 % collapse, 10 % refusal)", "59", .015, (.10, .10)),
+                              ("expected, with 2.5 % loss and 15 % collapse", "77", .025, (.15, .10)),
+                              ("expected, with 4 % loss, 20 % collapse, 15 % refusal", "107", .04, (.20, .15))):
+    after = imp_m(None, N, fail=fail)
+    rng, unp = scaled(after, lambda m_, n: imp_m(m_, n, fail=fail))
+    main = fail == (.10, .10)
+    row(9, NOTE9, "Imperata grassland, " + cell, pub, imp(None, N, hmed, fail), after, rng, unp, PAID,
+        "test: Amazon paid rate borrowed for Asian grassland" if main else "the higher loss was a fire allowance; the borrowed rate drops it, so this is a test, not a figure to carry",
+        "none" if hmed == .025 else "before")      # check: keep the old range; 73 and 107 use two different loss models
+
 HEAD = ("item,note,cell,published_before,before_recomputed,after,at_ratio_0.10,at_ratio_0.50,at_ratio_0.13,at_ratio_0.47,"
         "payment_does_nothing_ratio_1,moved,loss_rate_used,reason,carry").split(",")
 with open(os.path.join(HERE, "family.csv"), "w", newline="") as f:

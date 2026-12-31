@@ -160,7 +160,7 @@ AI desk calculation; nothing measured by us; no expert review. Everything here i
 - For Ethiopia, India, Costa Rica and all classc_e20 rows, the loss rate is borrowed from Amazon secondary forest. For trees that farmers plant or keep on working land this is a weak transfer, and none of those classc_e20 designs pays for keeping trees. Agroforestry's fall from $79 to $69 comes from replacing one assumption with a borrowed one; it is not evidence that the route got cheaper.
 - A 1,000-year count needs payment and replanting to continue for all of it. If payments stop at year 30 and nobody renews, about 37% of the year-30 stand is left in year 50, 4% in year 100 and 0.1% in year 200 (expected values).
 - The paper case falls to $17-20 only at a ratio of 0.10, on land that is modeled and has no site.
-- Not re-priced: renewal/'s own $26-28 (already superseded), classc_e20's rented-land renewal rows and paper variants, and the separate $59-107 grassland estimate quoted on the target20 page.
+- Not re-priced: renewal/'s own $26-28 (already superseded), classc_e20's rented-land renewal rows and paper variants. (The grassland estimate is taken up in the next subsection.)
 
 **Renewal rows.** The low end re-prices only the first cost and keeps the fund's own loss (median 1.2% a year) on land it owns and guards. The high end also applies the contract loss for 1,000 years. The range columns use the contract loss.
 
@@ -186,3 +186,42 @@ By the session that wrote reconcile_forest. AI check of arithmetic and method; n
 6. **Agroforestry, $79 to $69: do not carry.** The borrowed loss is the lower one: 2.8% a year on average, against 3.7% in classc_e20 (its median is 3%, with a long upper tail). Mean survival to year 30 rises from 40% to 47%. Scaled to the old average, the borrowed loss gives $82, so the fall is only the lower rate. The same holds for Kenya and Imperata. An Amazon rate for paid natural regrowth says little about trees on farms where nobody is paid to keep them. All classc_e20 figures stay; the new ones are tests.
 
 **Carried (all class C):** ordinary Acre programme $77 (51-114), Pará $117, paper case $29; real programmes $77-92 after payments end; renewal as in the table above; working land $79 and $90. The "still paid" programme figures are not carried, because that payment is not priced. Humbo with 30 years of costs and growth is $59 (36-94). `family.csv` has a `carry` column. **Still open:** nobody has measured loss on paid regrowth, on fund-owned forest or on farm trees. Nothing here is at or below $20.
+
+7. **Second batch (below): confirmed, with two corrections.** A separate rewrite of the hectare model gives the same worst, floor, expected and draw-share figures.
+   - *Worst and floor* follow reconcile_forest's definitions, with every input at one end and no refusal or collapse. Only the loss changes: 8% to 9% a year for the worst, 0.4% to 0.7% for the floor. Old and new losses are not mixed. The Acre floor also uses rent of $24, the cheapest zone, as it did before.
+   - *Shares fit the mean.* For Acre the median draw is $82, and draws at or below $100 hold about 88% of the tonnes. $4,450 is not a ceiling: 10% of draws store nothing (refusal), and collapsed stands can cost more.
+   - *Packet items 8 and 9* reproduce by hand from the average shares (17% regrowing anyway, 28% displaced).
+   - *Corrected:* two rounding slips in the shares (Pará 32%; paper 71 and 78%), and the grassland range, which paired $73 on the borrowed loss with $107 on the old one. Carry **$59-107** unchanged, for the reason in item 6. Carry every other value in the table below.
+
+### The cells still on the old loss (1 January 2027, second batch)
+
+AI desk calculation, checked and corrected by the second AI session (item 7 above). Class C, not durable removal. `family.py` appends these rows to `family.csv`; earlier rows are unchanged. Same shared loss function: the inferred paid loss (a quarter of the unpaid rate, spread as above). Dollars are per net tonne.
+
+| Cell | Before | After | Where quoted |
+|---|---|---|---|
+| Ordinary programme, documented-worst: Acre; Pará; modeled land | 3,310; 5,140; 1,340 | 4,450; 6,870; 1,800 | reconcile_forest; routes page |
+| Best-defensible floor: Acre; Pará; modeled land | 5.0; 9.9; 2.3 | 5.3; 10.6; 2.5 | reconcile_forest; routes page |
+| Draws at or below $20 / 50 / 100: Acre | 0.01 / 26 / 68% | 0 / 12 / 63% | reconcile_forest |
+| Same: Pará | 0 / 4 / 46% | 0 / 1 / 32% | reconcile_forest |
+| Same: modeled land (paper) | 30 / 75 / 82% | 16 / 71 / 78% | reconcile_forest |
+| Net t per enrolled ha a year: Acre; Pará; modeled land | 2.7; 2.0; 2.9 | 2.1; 1.6; 2.3 | reconcile_forest |
+| Expected Mt a year: Acre (0.1 Mha); Pará (1 Mha) | 0.27; 2.0 | 0.21; 1.6 | reconcile_forest; routes page |
+| Share regrowing anyway 0, 40, 60% (best design) | 40, 66, 99 | 48, 80, 120 (base 58) | target20 packet, item 8 |
+| Displaced clearing 0, 50% (best design) | 35, 69 | 42, 84 (base 58) | target20 packet, item 8 |
+| Best design at 3% interest | 41 | 49 (already quoted) | target20 packet, item 9 |
+| Ordinary programme, nothing discounted | 48 (against 63) | 56 (against 77) | target20 packet, item 9 |
+| Imperata grassland, central | 47 | 47, unchanged | target20 page, item 7 |
+| Imperata grassland, expected | 59-107 | **carry 59-107**; 73 (47-111 across the ratio) is a test | target20 page, item 7 |
+
+- The worst case now takes "payment does nothing" with the highest unpaid rate (9% a year), the best case a ratio of 0.10 with the lowest (7%). At a ratio of 0.50 the worst Acre case would be about $1,250.
+- The grassland figure was never a note: it is the reviewing model's quick estimate, and its inputs are restated in `family.py` from that session's scratch script. It depends on trees standing. Its central loss (2% a year) already equals the inferred paid rate. Its $77 and $107 cases raised the loss to allow for fire; with the borrowed Amazon rate in place of that allowance they become $76 and $78, which says nothing about fire on grassland. So the old range stays.
+
+**One-line replacements.**
+
+| Page | Replacement |
+|---|---|
+| routes/README.md, forest table row and storage-for-decades bullet | Cells: documented-worst 4,450; 6,870; 1,800; central 46; 67; 16; floor 5.3; 10.6; 2.5 (only the modeled-land floor still reaches $5). Expected $77, $117, $29, with 0.21 Mt a year on 0.1 Mha in Acre and 1.6 Mt on 1 Mha in Pará. |
+| target20 packet, item 8 | With the inferred loss (base $58): share regrowing anyway 0, 40% or 60% gives $48, $80, $120; displaced clearing 0 or 50% gives $42 or $84. |
+| target20 packet, item 9 | At 3% interest forest is $49; with nothing discounted the ordinary programme is $56 instead of $77. |
+| target20 page, item 7 | Regrowth on Philippine or Indonesian grassland (decades): no change: central $47, expected $59-107 (a quick estimate, not a note; loss on grassland not measured). |
+

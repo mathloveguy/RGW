@@ -1,5 +1,7 @@
 # Can cheap, short-lived forest storage be renewed into a 1,000-year removal at $20?
 
+> **1 January 2027, later finding:** the $12.5 first cost and the $26-28 renewal fund below are superseded. With measured survival, 1,000-year renewal needs at least $81 a tonne on documented land and $44-62 on modeled land ([standing note](../standing_e20/README.md)). Details are in dated lines at the end of this note.
+
 31 December 2026. AI desk work: nothing was measured and no expert has reviewed it. Costs are 2025 US dollars per net tonne of CO2, before credits or product revenue. Tags: [S] read in the source, [D] derived, [A] assumed, [U] unverified, [N] from a sibling note.
 
 > **Nothing here is durable removal, and nothing here passes the $20 test.** Forest regrowth is class C: decades. The costing pays for land to year 30 only. The "renewed" figures price a promise to keep replacing lost forest, resting on a fund and an institution lasting 1,000 years. They must not be added to, or quoted as, class A supply. No site is documented: every forest figure is a paper case on modeled land.

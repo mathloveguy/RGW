@@ -21,14 +21,14 @@
 | **From ordinary air, class A** | | | |
 | Machines, underground storage | [916](../machines_e20/README.md) expected, first large plant; no running plant has an audited cost | 289, mature plant on paper, expected; [249](../replication/reconcile_machine/README.md) middle inputs | [165](../replication/reconcile_amine/README.md) |
 | Machines or contactors, mineral or bicarbonate | none built | [244](../expected/README.md), expected, with untested parts | [19.6](../replication/reconcile_lowest/README.md); 54 with published prices only |
-| Waste alkalinity | [about 605](../consent_e20/README.md), Rosignano, 400 t a year | [109](../expected/README.md), thin waste lime, no site; [best idle heaps 276-614](../idle_lime_e20/README.md), one-off, state unknown | [27](../effluent_sites/README.md) Rosignano; 12.7 lime |
+| Waste alkalinity | [about 605](../consent_e20/README.md), Rosignano, 400 t a year | [109](../expected/README.md), thin waste lime, no site; [best idle heap, Qingzhen, 352-707](../idle_lime_e20/README.md), one-off, state unknown | [27](../effluent_sites/README.md) Rosignano; 12.7 lime |
 | Rock weathering | [no net removal shown](../replication/croprock/README.md) | 242, free fines, central | 127 |
 | Soil microbes | [effect unproven](../microbial/fieldcheck/README.md); 1,030 on paper | same | 17 |
 | Alkalinity to sea (ocean) | [389](../hybrids/README.md), natural soda brine, no suitable lake near the sea; [electrochemical brine 2,150](../redteam3/engineered/README.md) | [about 130](../replication/reconcile_slag/README.md), slag on a shore; 168 in cooling water; no net removal or outfall measurement documented | [30](../evidence/soda_lakes/README.md) soda brine, Lake Magadi (49 with arsenic treated); 33 shore slag |
 | **Not air capture, class A** | | | |
 | Ethanol-plant CO2 | [75](../hub_e20/README.md), ADM Decatur | 47, or 36 with every saving; one unbuilt site | 17.9 at 1 Mt a year |
 | **Shorter or unproven storage** | | | |
-| Durable biomass | [840](../slurry_e20/README.md), Kansas slurry, class unproven | 72, slash piles (B), no burial site | [25-32](../replication/biomass/README.md) (an earlier 11 was superseded) |
+| Durable biomass | [840](../slurry_e20/README.md), Kansas slurry, class unproven | 72, slash piles (B), no burial site; [boiler char](../boiler_char_e20/README.md): 134 with a pyrolyser at a sugar mill, retuned boiler no net removal | [25-32](../replication/biomass/README.md) (an earlier 11 was superseded) |
 | Ocean iron, phosphate, urea (B for the counted share, mostly C) | [no net removal documented](../replication/ocean/README.md); research only | 161 iron, 107 phosphate, central | 16 iron, best defensible |
 | Forest regrowth (C) | about 77, Acre, without the four design choices (re-run here); no site contracted | [58](../standing_e20/README.md) (42-82); 45 far west, area derived | [5](../replication/reconcile_forest/README.md), older loss assumption |
 
@@ -73,7 +73,7 @@ Dollars removed per tonne. They overlap, so do not add them. The full list, with
 | 7 | Develop ethanol sites near 1 Mt a year first | plant CO2 | $13 | 40% | $1M, 3 years | company; no |
 | 8 | **Split-field blinded microbe trial** | **air; class A unproven** | $222 | 4% | $0.77M, 2 years | university; large donor |
 | 9 | **Read bulk discharge registers for a huge alkaline stream** | **A, air** | $239 | 1% | $5,000, 2 months | **could do**; needs a download |
-| 10 | **Check an idle lime heap on the ground, then outdoor boxes** | **A, air** | $129, one-off tonnes | 1% | $0.1M, 1 year | researcher with local access; could fund |
+| 10 | **Bench test of hung sheets and a lime lagoon** | **A, air** | $36 | 0.3% | $35,000, 4 months | laboratory; could fund |
 
 **Sensitivity.**
 
@@ -128,7 +128,7 @@ By the rule, the **microbe trial**, but narrowly in substance: it wins on a larg
 
 The cheapest ranked step is the **register search** ($5,000, two months, a download needed, about 1%).
 
-The former first pick, the idle-lime search, has had its desk part done by [two independent searches](../idle_lime_e20/README.md): 50 candidates in 17 countries, no documented stock that is both idle and reactive, nothing at or below $100. **What is left** is to find out on the ground whether a heap such as Qingzhen's (3.1 Mt of carbide slag listed in 2018) still exists, is unpromised and may be spread, core it, and run outdoor boxes: about $0.1M and a year (assumed), about 1% chance of $120-200 a tonne, once (the checking model's chances give 0.6%; 4-5% if permission were not needed). If plant-captured carbon counts, the largest single saving on durable CO2 is siting ethanol storage near 1 Mt a year ($13), which only companies can do. This is a ranking, not a recommendation to spend or to contact anyone.
+The former first pick, the idle-lime search, has had its desk part done by [three desk searches](../idle_lime_e20/README.md), merged: 68 candidates in 21 countries, no documented stock that is both idle and reactive, nothing at or below $100. The best paper case, Qingzhen, calculates to $352-707 a tonne on two models' chances, and its present state is unknown. **What is left** is to find out on the ground whether such a heap still exists, is unpromised and may be spread, core it, and run outdoor boxes: about $0.1M and a year (assumed), about 0.6% chance of $120-200 a tonne, once (about 4% if spreading permission were not needed; the checking model's chances give about 0.2%). It now ranks twelfth. If plant-captured carbon counts, the largest single saving on durable CO2 is siting ethanol storage near 1 Mt a year ($13), which only companies can do. This is a ranking, not a recommendation to spend or to contact anyone.
 
 ## Limits
 
@@ -199,7 +199,7 @@ By the second model, which also made the check above; an AI update, not expert r
 |---|---|---|
 | Machines | no expected cost | 916 first large plant; 289 mature on paper; about 820 by 2035 |
 | Ceiling for air actions | 249 | 289 |
-| Idle-lime action | rank 6, 2% of about $80 | rank 10, what is left: 1% of $120-200, one-off |
+| Idle-lime action | rank 6, 2% of about $80 | rank 12, what is left: 0.6% of $120-200, one-off |
 | Best durable-air action | idle-lime search | microbe trial (rank 8) |
 | Acre forest design; far west | 48; 37 | 58; 45 |
 | Acre forest, without the four design choices | 63 | about 77 (re-run here, not in the standing note) |
@@ -239,3 +239,5 @@ Still assumed, not checkable here: the lime remainder's cost and year, and most 
 **My own top five**, same rule: 1 bury only slash certain to be burned (B); 2 natural regrowth (C); 3 pasture with no burn record (C); 4 compress CO2 at the next small ethanol plant (plant-captured); 5 one-pass slash pilot (B). None is durable removal from air. For that I would place the register search before the microbe trial, because it costs about 1/150 as much; both will probably fail. This is a ranking, not a recommendation to spend or to contact anyone.
 
 **Two sentences for the summary page (these replace the earlier ones):** No best design here is expected to reach $20, and the five actions that rank highest save money only on forest, buried slash or ethanol-plant CO2, not on durable removal from ordinary air. For that, two long shots lead: a blinded field trial of soil microbes (about $770,000, about a 4% chance of a result worth about $67 a tonne on paper, storage class unproven) and a $5,000 search of discharge registers (about a 1% chance of about $50), and which comes first depends on how small costs are counted.
+
+1 January 2027, after the third idle-lime search: the lime remainder's chance fell from 1% to 0.6%, moving it from rank 10 to 12 and bringing the bench test into the ten; a boiler-char pointer was added. Older sections above keep their figures of the time.
