@@ -1,0 +1,7 @@
+pool,dry_Mt_per_year,share_low,share_central,share_high,Mt_CO2_low,Mt_CO2_central,Mt_CO2_high,basis
+bagasse,291,0.03,0.1,0.2,0.632,4.57,14.8,U cane 1.94 Gt; S 0.30 t/t; A share burned only to be rid of it
+rice husk (boiler mills),108,0.0,0.05,0.15,0,0.849,4.12,S 120 Mt husk; A share burned in boilers with no use for the heat
+"sawmill, pulp, palm, coffee, nut residues",100,0.0,0.05,0.15,0,0.786,3.82,A pool; no world figure found
+"all pools, technical",,,,,0.632,6.21,22.7,D
+at the central cost (assumed half the pool in mills large enough),,,,,0.316,3.1,11.4,A
+at up to twice it (assumed four fifths),,,,,0.506,4.97,18.2,A

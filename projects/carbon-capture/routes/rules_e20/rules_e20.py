@@ -153,7 +153,7 @@ for s in ("aughinish", "alunorte"):
     note("Wastewater, " + s.title(), "avoided costs credited: sulfuric acid at $120/t", c[CAP, True] - k * H2SO4, "effluent_sites model; acid tonnage itself inferred; the acid also removes aluminium, not charged here", "D on A")
 wi = {z["key"]: z for z in table("expected/results.csv")}
 eff_route("eff200", "Wastewater, 200,000 t/y works", "PAPER", eff_new(2e5), None, 2e5, 0, CTH["paper works 200,000 t/y, expected cost"], "consent_e20/thresholds.csv")
-note("Wastewater, 700,000 t/y works (PAPER)", "strict rules, unchanged", eff_new(7e5)[0][CAP, True], "consent_e20 model; 17.8 at the earlier consent weights")
+note("Wastewater, 700,000 t/y works (PAPER)", "strict rules", eff_new(7e5)[0][CAP, True], "consent_e20 model; 17.8 at the earlier consent weights")
 note("Wastewater, one works (PAPER)", "size for an expected USD 20, strict rules", CTH["one works, size for expected USD 20"], "consent_e20/thresholds.csv", "N", "t CO2-eq/y")
 
 # ================================================================ 2. fermentation CO2: hub_e20 model
@@ -207,28 +207,61 @@ def renew(c):                                              # design.py section F
     lo = sum(d["net"] * FD["fund"]("C", d, .03, FD["BUSCH"], c - FD["first"](FD["BUSCH"])) for d in SUB) / WS
     hi = sum(d["net"] * FD["fund"]("C", d, .03, (c * FD["G"] - FD["M"]) / FD["K"], 0) for d in SUB) / WS
     return min(lo, hi)
+FAM = table("standing_e20/family.csv")
+def famc(start, part):
+    z = [x for x in FAM if x["cell"].startswith(start) and part in x["cell"] and x["carry"].startswith("after")]
+    assert len(z) == 1, (start, part, len(z)); return float(z[0]["after"])
+# Measured survival (standing_e20): its own run() and draws(), with its interest rate R and levy LEVY set per rule
+ST = load("standing_e20/standing.py", until="# ================================================================ survival table")
+STRES = {(z["block"], z["case"]): float(z["expected_usd_per_net_t"]) for z in table("standing_e20/results.csv") if z["block"] in ("headline", "check")}
+STNAME = {"for_jur": "Acre far west: Jurua only", "for_acre": "Acre, all degraded pasture"}
+def standing(case, rate, fee, loss="new"):
+    ST["R"], ST["LEVY"] = rate, .23 if fee else 0.
+    z = ST["simulate"](case, loss=loss)[30]; ST["R"], ST["LEVY"] = CAP, .23
+    return z
+def stypical(case, rate, fee, h=None):
+    ST["R"], ST["LEVY"] = rate, .23 if fee else 0.
+    mode = {k: v[2] for k, v in case.items()}; h = ST["M"][2] * ST["HU"][2] if h is None else h
+    pv, t = ST["run"](dict(mode, h=h, ha=h, collapse=0, refused=False)); ST["R"], ST["LEVY"] = CAP, .23
+    return pv / t
 for key, name, case, site, v, mt, lab in CASES:
-    c = forest(case, 40_000); check(name, c[CAP, True], v, "forest_design/sites.csv, " + lab); cc = forest(case, 0)
+    old = forest(case, 40_000); check(name + ", before measured survival", old[CAP, True], v, "forest_design/sites.csv, " + lab)
+    stc = ST["CASES"].get(STNAME.get(key), None)
+    if stc is None:                                        # paper land: not in standing_e20; same function, forest_design's paper inputs
+        stc = {**ST["SETTLED"], **ST["DESIGN"], **{k: case[k] for k in ("est", "ag", "up", "ovh", "rent")}}
+    z = {(r, f): standing(stc, .03 if r == LOW else CAP, f) for r in (CAP, LOW) for f in (True, False)}
+    c = {k: x["e"] for k, x in z.items()}
+    cc = {(r, f): stypical(stc, .03 if r == LOW else CAP, f) for r in (CAP, LOW) for f in (True, False)}
+    check(name + ", typical conditions with the old loss", stypical(stc, CAP, True, h=.015), forest(case, 0)[CAP, True], "forest_design typical case, rebuilt with standing.py's function", .005)
+    check(name + ", expected with the old loss", standing(stc, CAP, True, loss="fd")["e"], v, "forest_design/sites.csv, rebuilt with standing.py's function")
+    if key in STNAME:
+        check(name + ", measured survival", c[CAP, True], STRES["headline", STNAME[key]], "standing_e20/results.csv, headline")
+        if key == "for_acre": mt = ST["AREA_HA"][STNAME[key]] * z[CAP, True]["t"] / 30 / 1e6
     r = R(key, name, "C", "air", site, mt, c, cc, None, None, None, ("forest credit average, claims_e20 (about 17)", 17.), "", "timber, grazing and grass value: no figure in the notes")
-    note(name, "owner premium left out (a transfer, not a resource)", FD["simulate"](FD["drawer"](case, fix=dict(prem=0)), 40_000)["e"], "forest_design model")
-    if key != "for_acre":
-        rn, rc = {k: renew(x) for k, x in c.items()}, {k: renew(x) for k, x in cc.items()}
+    note(name, "typical-conditions yearly loss on paid land", ST["M"][2] * ST["HU"][2], "standing_e20/standing.py, modes of M and HU", unit="share a year")
+    note(name, "owner premium left out (a transfer, not a resource)", ST["simulate"](stc, 40_000, fix=dict(prem=0))[30]["e"], "standing_e20 model")
+    if key != "for_acre":                                  # renewal: first cost at measured survival, the fund keeps its own loss on land it owns
         first = [z for z in table("forest_design/renewal.csv") if z["first_cost_case"].startswith("PAPER" if key == "for_paper" else "designed, Acre far west") and z["variant"].startswith("C") and z["real_interest"] == "0.03"][0]
-        check(name + ", renewed 1,000 years", rn[CAP, True], float(first["fund_usd_per_t_land_cost_as_in_note"]), "forest_design/renewal.csv, variant C at 3 % real, lower figure")
-        R(key + "_1000", ("Forest, Jurua" if key == "for_jur" else "Forest, cheapest modeled land") + ", renewed 1,000 years by a fund", "fund", "air", site, mt, rn, rc, why="", missing="as above")
+        check(name + ", renewed 1,000 years, before measured survival", renew(old[CAP, True]), float(first["fund_usd_per_t_land_cost_as_in_note"]), "forest_design/renewal.csv, variant C at 3 % real, lower figure")
+        rn, rc = {k: renew(x) for k, x in c.items()}, {k: renew(x) for k, x in cc.items()}
+        fam = famc(("PAPER designed" if key == "for_paper" else "designed, Acre far west") , "regrow lost forest; low; only the first cost")
+        check(name + ", renewed 1,000 years", rn[CAP, True], fam, "standing_e20/family.csv, carry, low end")
+        R(key + "_1000", ("Forest, Jurua" if key == "for_jur" else "Forest, cheapest modeled land") + ", renewed 1,000 years by a fund", "fund", "air", site, mt, rn, rc, why="", missing="fund loss is its own; if the contract loss applies for 1,000 years the figure is higher (family.csv)")
 pr = [z for z in table("forest_design/programmes.csv") if z["programme_and_reading"].startswith("Humbo")]
 for z in pr: note("Forest, Humbo (Ethiopia, real programme)", z["programme_and_reading"], float(z["expected_usd_per_net_t"]), "forest_design/programmes.csv", "N")
 note("Forest, Khasi Hills (India, real programme)", "land and labor free, no later loss", 19.2, "forest_design/programmes.csv", "N")
-def humbo(n):                                              # design.py humbo30: whole 30 years, cost and tonnes at a constant pace, so the discount rate cancels
+def humbo(n, hm=.015):                                     # design.py humbo30: whole 30 years, cost and tonnes at a constant pace, so the discount rate cancels
     rng = random.Random(SEED); C = T = 0.; crop = 689 / 8.68 * 321.9 / 195.3; ta = 181650 / 11 / 2728
     tr = rng.triangular if n else (lambda lo, hi, m: m)
     for _ in range(max(n, 1)):
-        leak, bau, h = tr(.05, .55, .25), tr(.05, .35, .12), min(.3, .015 * math.exp(.84 * rng.gauss(0, 1))) if n else .015
+        leak, bau, h = tr(.05, .55, .25), tr(.05, .35, .12), min(.3, .015 * math.exp(.84 * rng.gauss(0, 1))) if n else hm
         C += 8.37 * ta + tr(0, crop / 3, crop / 4.5) + tr(5, 30, 12) + tr(.4, 3.7, 1.) * ta; T += ta * (1 - leak) * (1 - bau) * math.exp(-30 * h)
     return C / T
 h1 = humbo(200_000); check("Forest, Humbo, Ethiopia, real programme", h1, [float(z["expected_usd_per_net_t"]) for z in pr if "forecast" in z["programme_and_reading"]][0], "forest_design/programmes.csv, 30-year forecast row")
-hc = humbo(0); full = lambda v: {(r, f): v for r in (CAP, LOW) for f in (True, False)}
-R("humbo", "Forest, Humbo, Ethiopia, real programme", "C", "air", "documented, running", .017, full(h1), full(hc), pay=("lowest forest credit in claims_e20 to average (9.12-17); average used", 17.),
+h2 = famc("Humbo forecast for all 30 years", "Humbo")          # measured survival, standing_e20
+hc = humbo(0, ST["M"][2] * ST["HU"][2]); full = lambda v: {(r, f): v for r in (CAP, LOW) for f in (True, False)}
+note("Forest, Humbo, Ethiopia, real programme", "forecast before measured survival (loss 1.5 %/y)", h1, "forest_design/programmes.csv")
+R("humbo", "Forest, Humbo, Ethiopia, real programme", "C", "air", "documented, running", .017, full(h2), full(hc), pay=("lowest forest credit in claims_e20 to average (9.12-17); average used", 17.),
   missing="registry fee and interest not separable; value of the cut grass not given")
 
 # ================================================================ 4. organic slurry: slurry_e20 model
@@ -314,6 +347,7 @@ def lime_like(key, name, central, checkcol, n):
     R(key, name, "A", "air", "PAPER" if "wet" in key else "stock partly, field no", 0, o, cc, (w * BURY[0], w * BURY[1]), (w0 * BURY[0], w0 * BURY[1]), None, ("enhanced weathering contracts 270-352, claims_e20; low end", 270.), "", "liming value of the spent lime: no figure in the notes")
 LIMEW = 74.09 / 44.01 / .65 / .9                           # t of wet cake (65 % solids, 90 % lime) per t CO2: D on A
 note("waste lime", "burial fee no longer paid", f"{sig(BURY[0])}-{sig(BURY[1])}", "evidence/carbide_sites/README.md line on Yinglite, 29-40 yuan/t at 7.2 yuan per USD; another site, and most of that slag is now used", "D on S and A", "USD/t")
+note("waste lime", "idle stocks of reactive lime documented", "none; no named site at or below $100 expected", "idle_lime_e20/README.md; paper rows here are unchanged", "N", "text")
 lime_like("lime_wet", "Waste lime spread thinly, humid", (1, .3, .6, .05, 93, EX["LIME"]["haul"](25000, .5, .8, .25), 1, 1, 1), wi["lime_wet"]["expected_usd_per_net_t"], 40_000)
 lime_like("lime_dry", "Waste lime spread thinly, dry (Wuhai)", (1, .3, math.sqrt(.12 * .35), .05, 93, EX["LIME"]["haul"](2000, .5, .8, .25), 1, 1, 1), wi["lime_dry"]["expected_usd_per_net_t"], 40_000)
 lime_like("pool_wet", "Waste lime in pools, humid", (117.3, .75, .6, 1, 12, 93, .30, 1, 1, 1), wi["pool_wet"]["expected_usd_per_net_t"], 15_000)
@@ -323,10 +357,31 @@ MC = load("replication/reconcile_machine/reconcile.py", until="# ---- bridge")
 def machine(case, s, fee):
     x, y = MC["allin"](case, crf=s); return sum(x.values()) + sum(y.values()) - (0 if fee else y["monitoring and registry"])
 W3 = dict(documented=.3, central=.5, best=.2)              # N: expected.py W3
-mach = {(s, f): 1 / sum(w / machine(c, s, f) for c, w in W3.items()) for s in RATES for f in (True, False)}
-check("Capture machine, typical conditions", machine("central", CAP, True), 249, "replication/reconcile_machine/quote.csv, central all-in")
-R("machine", "Capture machine with underground storage", "A", "air", "PAPER (mature plant)", 0, mach, {(s, f): machine("central", s, f) for s in RATES for f in (True, False)}, None, None, None,
-  ("US credit for air capture, $180 per t stored, claims_e20", 180 / .9), "makes nothing and replaces nothing", "expected value is coarse: three cases weighted 30/50/20; fee taken out together with monitoring")
+MM = load("machines_e20/machines_e20.py", until="# ------------------------------------------------------------------ waterfall")
+MRES = {z["case"].split(",")[0]: float(z["expected"]) for z in table("machines_e20/results.csv") if "hydroxide" in z["case"]}
+_hc, _hcrf = MM["h_cap"]["central"], MM["CRF"]
+def mset(key, rate, fee, designed=False):
+    """machines_e20's own model with the capital rate, the monitoring-and-registry line and, for typical, design performance"""
+    first = key == "first_hyd"; spec = MM["HYD1"] if first else MM["NTH_H"]
+    MM["CRF"] = rate                                      # first plant: capital charge; nth plant: shift its capital lines by the reconciliation's own difference
+    MM["h_cap"]["central"] = _hc - (machine("central", CAP, True) - machine("central", rate, True)) * MM["NF_H"]["central"]
+    model = MM["first_hyd"] if first else MM["nth_hyd"]
+    def one(d): return model(d if fee else dict(d, mrv=0.))
+    if designed:
+        d = MM["fixed"](spec, "central")
+        if first: d.update(u=.9, emult=1.0, delay=0)
+        v = MM["point"](one, d)
+    else:
+        v = MM["stats"](one, MM["DS"][key], 1)["expected"]
+    MM["CRF"], MM["h_cap"]["central"] = _hcrf, _hc
+    return v
+for key, rkey, name, site, label in (("first_hyd", "machine_first", "Capture machine, first large plant", "modeled, no site", "first plant today"),
+                                     ("nth_hyd", "machine_nth", "Capture machine, mature plant, paper", "PAPER (mature plant)", "nth plant PAPER CASE")):
+    mc = {(s, f): mset(key, s, f) for s in RATES for f in (True, False)}
+    mcc = {(s, f): mset(key, s, f, True) for s in RATES for f in (True, False)}
+    check(name, mc[CAP, True], MRES[label], "machines_e20/results.csv, expected")
+    R(rkey, name, "A", "air", site, 0, mc, mcc, None, None, None, ("US credit for air capture, $180 per t stored, claims_e20", 180 / .9), "makes nothing and replaces nothing", "no-fee column takes out monitoring together with the registry fee")
+note("Capture machine, first large plant", "central inputs with the plant running (not as designed)", MM["P"]["first_hyd"]["central"], "machines_e20/results.csv, central")
 note("Capture machine, solid amine", "typical conditions", 371, "replication/reconcile_amine via INDEX.md", "N")
 
 # ================================================================ 7. farm microbes
@@ -357,14 +412,14 @@ COLS = ["route", "site", "storage_class", "carbon_source", "strict", "1a_century
 M_ = []
 for r in R.all:
     base = r.cost(); s = getattr(r, "strict", base); ok = r.cls == "A" and r.src == "air"
-    av = band(r) if r.credit else ("0 avoided" if r.cls == "A" and r.src != "air" or r.key == "machine" else "not computable")
+    av = band(r) if r.credit else ("0 avoided" if r.cls == "A" and r.src != "air" or r.key.startswith("machine") else "not computable")
     M_.append([r.name, r.site, r.cls, r.src, cell(s, ok), cell(base, adm(r, ("B", "unproven"), False)) if r.cls != "C" and r.cls != "fund" else cell(base, False), cell(base, adm(r, ALLC, False)), cell(base, adm(r, (), True)),
-               cell(av, ok) if r.credit else av, "none made" if r.src == "plant gas" or r.key == "machine" or r.key.startswith("eff") else "not computable",
+               cell(av, ok) if r.credit else av, "none made" if r.src == "plant gas" or r.key.startswith("machine") or r.key.startswith("eff") else "not computable",
                cell(base - r.pay[1]) + " (operator)" if r.pay else "no price", cell(r.cost(nofee=True), ok), cell(r.cost(rate=LOW), ok), cell(r.cost(central=True), ok),
                cell(r.cost(nomin=True), ok), cell(band(r, nofee=True, rate=LOW)), cell(band(r, nofee=True, rate=LOW, central=True)), sig(r.mt) if r.mt else "0", r.missing])
     for lab, v in (("strict rules", s), ("6 no registry or third-party fee", r.cost(nofee=True)), ("7 capital at 3 % real, 30 years", r.cost(rate=LOW)), ("7 literal flat 3 % a year", r.c.get((FLAT, True))),
                    ("8 typical conditions", r.cost(central=True)), ("9 no minimum size", r.cost(nomin=True) if r.nomin else None)):
-        if v is not None: note(r.name, lab, v, {"e": "consent_e20 (site model, settled consent)", "h": "hub_e20" if r.key != "humbo" else "forest_design", "f": "forest_design", "s": "slurry_e20" if r.key != "slash" else "expected"}.get(r.key[0], "expected; replication/reconcile_machine; microbial/fieldcheck") + " model rerun")
+        if v is not None: note(r.name, lab, v, {"e": "consent_e20 (site model, settled consent)", "h": "hub_e20" if r.key != "humbo" else "forest_design", "f": "forest_design" if r.key.endswith("_1000") else "standing_e20", "m": "machines_e20" if r.key.startswith("machine") else "microbial/fieldcheck", "s": "slurry_e20" if r.key != "slash" else "expected"}.get(r.key[0], "expected; replication/reconcile_machine; microbial/fieldcheck") + " model rerun")
     if r.credit: note(r.name, "3 avoided costs credited", cell(band(r)).replace(" <=20", ""), "strict or any-class cost less the credit; low and high price of the avoided purchase")
     if r.pay: note(r.name, "5 after policy or market payment", base - r.pay[1], r.pay[0], "TRANSFER")
 def w(name, head, rows):

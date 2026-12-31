@@ -61,3 +61,9 @@ Sources reopened: Xi preprint (PDF, Table 1, supplement, data file), Bing 2026 (
 - **Corrected:** the 68.7% and the 0.2 Gt are now described as model parameters, the second taken from a coal-ash dam, not as field evidence that deep piles carbonate. 363 kg/t moved out of the capacity column. "About 60% unused" -> unsettled. "No peer-reviewed measurement from air" -> one, on thin powder.
 - **Could not open:** the Springer paper `bmc` (script check): its 200 Mt/y world figure, 0.9 and 4.6 mol/kg and 65% moisture were not rechecked.
 - **Not rechecked:** kiln-dust, registry, Niu and newsletter-stock rows.
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- (1 Jan 2027 session) **Idle waste lime searched.** Two independent desk searches (50 candidates, 17 countries) found no documented stock that is both idle and reactive, and no site at or below an expected $100; waste-lime heaps remain a paper case. This does not prove none exists ([idle-lime search](../../idle_lime_e20/README.md)).

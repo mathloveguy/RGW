@@ -1,0 +1,75 @@
+input,low,mode,high,unit,tag,basis
+c_fuel,0.45,0.47,0.49,t C per dry t fuel,A,bagasse and husk-free biomass carbon
+persist,0.66,0.76,0.85,share at 100 y,S/A,study's Woolf 76 % at 25 C; upper end Puro formula at H/Corg 0.1 gives 84 %
+f0,0.005,0.02,0.05,share of fuel C,A,carbon the boiler already leaves in ash that is dumped or spread (bagasse ash about 2-4 % of dry fuel at 20-60 % C)
+cchar,0.2,0.4,0.6,t C per dry t char-ash,S,bagasse fly ash about 20 % (Brazil mills) to 60 % (review); husk gasifier char 35 %
+ch4,0.0,3.0,15.0,kg CH4 per t dry char-ash,A,extra methane in starved-air running; not measured
+water,0.2,0.35,0.5,share of wet mass,A,quenched char
+km,3.0,8.0,25.0,km one way,A,to the mill's own or grower fields
+tkm,0.15,0.3,0.6,$ per wet t km,A,"tractor or truck, empty return included"
+spread,2.0,5.0,12.0,$ per wet t,A,loading and spreading with filter cake
+surplus,0.02,0.15,0.3,share of bagasse,A,"bagasse the mill burns only to be rid of it, where there is any"
+labour,10000.0,30000.0,80000.0,$ per year,A,extra operators over a season
+maint,0.02,0.04,0.06,share of capital per year,A,upkeep
+overhead,0.01,0.02,0.04,share of capital per year,A,insurance and overhead
+lab,3000.0,8000.0,20000.0,$ per year,A,H/Corg and carbon analyses by batch
+audit,10000.0,25000.0,60000.0,$ per year,A,third-party verification support and life-cycle report
+mrvstaff,8000.0,20000.0,50000.0,$ per year,A,"weighbridge records, field records"
+dev,50000.0,120000.0,300000.0,$ once,A,"trial burns, permit, registration"
+fuel_gj,1.5,3.0,6.0,$ per GJ,U,bought replacement fuel; a Pakistan bagasse price seen only in a search summary implies 2-4
+fuel_co2,0.0,0.03,0.095,t CO2 per GJ,A,"0 for another surplus residue, 0.095 for coal"
+power,40.0,66.0,100.0,$ per MWh,S/A,WSU 2019 TEA uses 66
+grid,0.3,0.7,1.0,t CO2 per MWh,A,grid replaced when export falls
+eff,0.12,0.2,0.28,MWh_e per MWh fuel,S/A,WSU: 0.8 MWh per dry t
+f_retune,0.01,0.025,0.037,share of fuel C kept as char,A,"retune: three Cuban grate boilers left about 1-4 % of fuel carbon in fly ash as air was cut (Zaragoza/Matanzas tests, Figure 2: 0.07-0.30 kg C per kg ash, 4 % ash); less air than tested made combustion stop. addon: WSU 15 % mass yield on wood is about 25 % of carbon"
+capex_retune,300000.0,1200000.0,3500000.0,$,A,"addon: Pacific Biochar material says 6-10 million a plant (search summary, U)"
+p_fail_retune,,0.3,,probability,A,char mode does not work or cannot meet dust rule
+f_addon,0.12,0.2,0.25,share of fuel C kept as char,A,"retune: three Cuban grate boilers left about 1-4 % of fuel carbon in fly ash as air was cut (Zaragoza/Matanzas tests, Figure 2: 0.07-0.30 kg C per kg ash, 4 % ash); less air than tested made combustion stop. addon: WSU 15 % mass yield on wood is about 25 % of carbon"
+capex_addon,4000000.0,8000000.0,13000000.0,$,A,"addon: Pacific Biochar material says 6-10 million a plant (search summary, U)"
+p_fail_addon,,0.15,,probability,A,char mode does not work or cannot meet dust rule
+p_no_surplus,,0.25,,probability,A,conventional mills often burn all bagasse for their own steam
+p_refused,,0.08,,probability,A,permit
+p_costly,,0.15,,probability,A,permit with conditions
+p_not_additional,,0.05,,probability,A,registry finds nothing additional
+p_late,,0.3333333333333333,,probability,A,share of failures and missing surplus found only after building
+costly_extra,300000.0,1000000.0,2500000.0,$,A,extra capital under costly conditions
+cane,,750000,,t per season,A,"5,000 t/day, 150 days"
+fuel_dry,,112500.0,,dry t bagasse per season,D,"0.30 wet t per t cane [S], half water [A]"
+swing_addon_surplus,23400,78,69.8,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_addon_capex,51.6,78,111,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_addon_ch4,71.6,78,126,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_addon_f,112,78,78,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_addon_cchar,101,78,71.6,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_addon_f0,71.2,78,97.7,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_addon_persist,90.5,78,69.9,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_addon_spread,72.8,78,90.1,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_addon_maint,70.2,78,85.8,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_addon_km,75.3,78,87.2,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_addon_overhead,74.1,78,85.8,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_addon_water,75.6,78,81.9,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_addon_tkm,75.9,78,82.2,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_addon_c_fuel,81.1,78,75.7,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_addon_labour,77,78,80.4,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_addon_audit,77.3,78,79.7,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_addon_mrvstaff,77.4,78,79.5,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_addon_dev,77.7,78,78.7,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_addon_lab,77.8,78,78.6,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_retune_f0,121,747,no removal,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_retune_ch4,435,747,no removal,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_retune_f,no removal,747,162,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_retune_cchar,3150,747,576,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_retune_capex,433,747,1690,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_retune_surplus,1620,747,747,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_retune_persist,978,747,617,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_retune_labour,699,747,869,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_retune_spread,710,747,834,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_retune_audit,711,747,832,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_retune_maint,689,747,806,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_retune_km,722,747,837,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_retune_mrvstaff,718,747,820,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_retune_overhead,718,747,806,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_retune_c_fuel,779,747,719,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_retune_water,728,747,778,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_retune_dev,735,747,780,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_retune_tkm,733,747,777,"$ per net t at low, central, high input",D,"one input moved, central case"
+swing_retune_lab,735,747,777,"$ per net t at low, central, high input",D,"one input moved, central case"

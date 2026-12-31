@@ -1,0 +1,12 @@
+deployment,case,usd_per_net_t,net_t_per_yr,p10,median,p90,share_no_removal,share_le_20,share_le_50,share_le_100,what_it_assumes
+Jiangbin (Keqiao),carried result (also documented-worst),no net removal,0,,,,,,,,"Fenton-type step kept: its acid cannot be left out, so no alkalinity is freed"
+Jiangbin (Keqiao),"PAPER sensitivity: acid alone, consent held (not E20)",42.2,39900,,,,,,,,"76,000 t/y acid; treatment assumed to need none of it; central costs"
+Jiangbin (Keqiao),"PAPER sensitivity: acid alone, every input at its best, consent held (not E20)",16.6,56000,,,,,,,,"83,800 t/y of 98 % acid; no leakage; treatment assumed to need none of it"
+Jiangbin (Keqiao),"PAPER sensitivity: acid alone, 2/10/88",212,1360,727,no removal,no removal,0.886,0,0.00403,0.0183,not a deployment: removes the treatment's acid at no cost and ignores bought base
+Jiangbin (Keqiao),"PAPER sensitivity: acid alone, 0.3/3/96.7",382,331,no removal,no removal,no removal,0.969,0,0.00062,0.00331,as above; low consent set
+Jiangbin (Keqiao),"PAPER sensitivity: all chemicals netted, 2/10/88",430,633,1860,no removal,no removal,0.887,0,2.5e-05,0.00553,Fenton-type step replaced at no cost; acid plus iron acidity less bought base
+Jiangbin (Keqiao),"PAPER sensitivity: all chemicals netted, first phase only, 0.3/3/96.7",1500,74.2,no removal,no removal,no removal,0.972,0,0,1e-05,as above; only the half that does not pass through Shaoxing Water's own Fenton step
+Lianyungang Soda,expected (E20),2190,19.5,no removal,no removal,no removal,0.989,0,0,0,load from yard flow and assumed alkalinity; no acid tonnage published
+Sanyou Tangshan,expected (E20),1080,128,no removal,no removal,no removal,0.945,0,0,2e-05,load from assumed flow and alkalinity; may use its own waste acid
+hypothetical: all Keqiao acid at one works,expected (E20),115,2700,372,no removal,no removal,0.886,3.5e-05,0.014,0.046,ceiling on assumptions; no such works
+hypothetical: all Keqiao acid at one works,consent held (not E20),39.2,50800,26.4,39.4,138,0.0495,0.00156,0.686,0.848,no such works

@@ -74,3 +74,9 @@ Reproduce with `python3 -B replication.py`. It writes [`results.csv`](results.cs
 > "Tilling old acetylene-lime heaps where they lie moves no material but still does not approach $5: an AI desk model gives about $240 per net tonne centrally and $22-26 with favorable inputs, on perhaps 0.01-0.1 Mt a year. At that scale the registry fee alone is about $8. No one has measured a worked yard."
 
 **Not checked:** the tray papers, custom-rate page and climate source (sibling notes relied on). Sources marked "tool summary" were read that way.
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- (1 Jan 2027 session) **Idle waste lime searched.** Two independent desk searches (50 candidates, 17 countries) found no documented stock that is both idle and reactive, and no site at or below an expected $100; waste-lime heaps remain a paper case. This does not prove none exists ([idle-lime search](../../idle_lime_e20/README.md)).

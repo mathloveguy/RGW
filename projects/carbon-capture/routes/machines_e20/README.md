@@ -9,7 +9,7 @@ Costs are 2025 US dollars per net tonne of CO2 taken from ordinary air and store
 1. **A first large plant ordered today is expected to cost about $900 per net tonne** (modeled; STRATOS-like hydroxide and kiln, 500,000 t/y nameplate, about 236,000 expected net t/y). Median $900, 10th percentile $580, 90th "no removal" (15% of draws never run). Fewer than 1 draw in 1,000 is at or below $300; 4% are at or below $500. **$20 is not reached.**
 2. **Last night's $249 was a mature-plant middle figure.** As a paper "nth plant" with failures and ranges counted it is **$289**.
 3. **The real plants cost far more than the models.** STRATOS is now estimated to cost about $3,600 per yearly tonne of nameplate, about twice the capital of the study's "documented" early plant. Mammoth, as it runs, rebuilds to thousands of dollars a tonne.
-4. **At a real site, the lowest expected cost of durable removal from air is the Rosignano wastewater case, about $605** (500-1,130 across consent odds) for about 410 t a year. Nothing is removed there today, and consent is judged 88% refused. The first machine is higher but has no site; it offers about 600 times the tonnage. The only plants operating and storing are machines, at thousands of dollars a tonne. On paper the lowest is a large wastewater works not known to exist, $56.
+4. **At a real site, the lowest expected cost of durable removal from air is the Rosignano wastewater case, about $605** (500-1,130 across consent odds) for about 410 t a year. Nothing is removed there today, and consent is judged 88% refused. The first machine is higher but has no site; it offers about 600 times the tonnage. The only plants operating and storing are machines, at more than $1,000 a tonne. On paper the lowest is a large wastewater works not known to exist, $56.
 5. **By 2035, published learning rates alone give about $820 (range $600-910).** Assuming that reliability also catches up gives $690 ($435-900), but nothing supports that step.
 6. **How fast a plant ramps up matters.** If it needs three to five years to reach its steady output, $916 becomes $1,020-1,070. If early output is poor but climbs to 85%, it is about $750 ([checks.csv](checks.csv)).
 
@@ -43,9 +43,11 @@ Main first-plant inputs (low / likely / high):
 |---|---|---|---|---:|
 | [STRATOS](https://www.energyintel.com/000001a1-c75d-dd9b-adff-ef7d920f0000), Texas | [500,000 t/y](https://www.ogj.com/energy-transition/news/55361290/oxys-1pointfive-expects-stratos-dac-plant-online-in-second-quarter-2026) design [S] | [over 2,000 t captured into stock](https://www.fool.com/earnings/call-transcripts/2026/11/10/occidental-petroleum-oxy-q3-2026-earnings-call-transcript/); none reported stored [S] | $1.8bn, estimated construction cost [S] | at nameplate 520-710; at half 910-1,200 |
 | [Mammoth](https://www.cleanthinking.de/climeworks-mammoth-durchsatz-kosten-2026/), Iceland | 36,000 gross; 20-22,000 net at full build; 12 of 72 units | 675 t net removed and stored, first half 2026; 119 t a year earlier [S, operator] | ["low triple-digit millions"](https://www.canarymedia.com/articles/carbon-capture/worlds-largest-direct-air-capture-plant-starts-sucking-co2-from-the-sky) [S, claim] | **as it runs 8,000-31,000**; full build 570-2,200 (never built) |
-| Orca, Iceland | 4,000 t/y | [about 860 t/y](https://heimildin.is/FGY3); best year about 1,000 [S] | [$10-15m](https://www.bloomberglinea.com/2021/09/12/worlds-largest-carbon-sucking-plant-starts-making-tiny-dent-in-emissions/) [S, operator, 2021] | as it runs 1,200-2,600; nameplate 360-740 |
+| Orca, Iceland | 4,000 t/y | not published for Orca alone; [the Iceland total](https://heimildin.is/FGY3) is about 860 t/y [S] | [$10-15m](https://www.bloomberglinea.com/2021/09/12/worlds-largest-carbon-sucking-plant-starts-making-tiny-dent-in-emissions/) [S, operator, 2021] | as it runs not separable, at least 1,200; nameplate 360-740 |
 | Heirloom Shreveport, Louisiana | 17,000 t/y | none reported | [$475m](https://www.opportunitylouisiana.gov/project/heirloom-carbon-technologies) [S] | at nameplate 3,400-4,500 |
 | Hinwil, Switzerland (closed) | 900 t/y | not published | $3-4m [N, press] | at nameplate 420-720, capture only |
+
+**Orca.** Heimildin gives no tonnage for Orca alone. The 876 t (December 2023 to October 2024), about 860 t a year and best year of about 1,000 t are Climeworks' Icelandic total, which includes Mammoth from May 2024. Orca cannot have delivered more than that total, so $1,200 is a floor and there is no upper value. The Mammoth row uses a different figure (675 t in the first half of 2026), so no tonnage is used twice.
 
 No rebuild was possible for these:
 
@@ -123,7 +125,7 @@ Run `python3 -B machines_e20.py` (about 25 seconds, seed 20261231). Ledger rows:
 - Mammoth: 675 t net, removed and stored, confirmed. The yearly 1,350 t is that figure doubled.
 - Orca: the $10-15m was a search summary. It is now read, as an operator statement that includes site and storage.
 - Heirloom: $475m is a plan for the first facility, about 17,000 t a year. The state's project page names two facilities, so scope stays unclear.
-- Tonnes and capital are the operators' own statements throughout, except the press count for Orca.
+- Tonnes and capital are the operators' own statements throughout, except the press count for the Icelandic total.
 
 **Simulation** ([checks.csv](checks.csv)).
 
@@ -153,3 +155,5 @@ Run `python3 -B machines_e20.py` (about 25 seconds, seed 20261231). Ledger rows:
 > On paper the lowest is about $56 a tonne for about 11,600 tonnes a year at a wastewater works larger than any we found, against about $290 for a mature capture machine storing about 770,000 tonnes a year.
 
 **Not checked:** Deep Sky, Octavia, CarbonBox, the Gobi plant and Aramco; the full STRATOS cost article; real power and gas prices.
+
+Corrected after the source audit (1 Jan 2027): the Orca tonnage is the Icelandic total, not Orca alone. Orca's as-run cost is now not separable, at least $1,200 (was $1,200-2,600). No expected cost moved.

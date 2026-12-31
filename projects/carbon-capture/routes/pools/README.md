@@ -120,3 +120,9 @@ An AI check, not expert review. The figures first published here mixed dollar ye
 **Meaning:** $5 stays out of reach on flat water (110-172 t/ha/y); $10 stays just conceivable only if $0.5 is a current price, and is out of reach on flat water if it is an old one. With the general index for ponds as well, the figures are 13-34 and 22-43 unlined, 101-132 lined and 361 / 505 central lined [D].
 
 Checked by a second AI session (31 Dec 2026): confirmed. All restated figures recomputed in a scratch copy with the same factors; nothing changed. Addition: dry lined favorable is 122-175 (cheapest pond to published sheet).
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- (1 Jan 2027 session) **Idle waste lime searched.** Two independent desk searches (50 candidates, 17 countries) found no documented stock that is both idle and reactive, and no site at or below an expected $100; waste-lime heaps remain a paper case. This does not prove none exists ([idle-lime search](../idle_lime_e20/README.md)).

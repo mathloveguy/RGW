@@ -110,3 +110,4 @@ All six original CSVs reproduced exactly. Corrections, old to new:
 Cross-note audit. The files above are unchanged.
 
 - **Rebuilt blind.** Central is $112 and best $22, against $100 and $23 here, which hold before soot ([biomass rebuild](../replication/biomass/README.md)). With soot or methane at published high factors the best is $26-39 and the central up to $269. The $6.0 stack stays a paper case. The buried residue this note compares with is no longer $55 and $39 but $72-91 central and $47 best.
+- (1 Jan 2027 session) **Another biomass candidate.** *Corrected, 1 January 2027:* char kept from boilers that already burn surplus residue (class B, not durable removal from ordinary air) is expected to cost about $134 a net tonne with a pyrolyser added beside the boiler; retuning the boiler's own grate gives no net removal in expectation ([boiler char note](../boiler_char_e20/README.md)).

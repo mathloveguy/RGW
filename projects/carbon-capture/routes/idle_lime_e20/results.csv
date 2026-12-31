@@ -1,0 +1,61 @@
+site,case,usd_per_net_t,p10,p50,p90,share_le_20,share_le_50,share_le_100,share_no_removal,total_net_t,years,net_t_per_year,area_ha,chance_all_gates
+"Qingzhen yards, China",documented,329.0,,,,,,,,469000.0,17.9,26200.0,1500,
+"Qingzhen yards, China",central,129.0,,,,,,,,396000.0,8.96,44200.0,1500,
+"Qingzhen yards, China",favorable,17.2,,,,,,,,695000.0,2.8,248000.0,3000,
+"Qingzhen yards, China",expected (E20),352.0,no removal,no removal,no removal,0.0,0.0,7e-05,0.9948,1220.0,14.0,87.3,640,0.0051
+"Qingzhen yards, China",expected if every permission is held (not E20),240.0,131.0,234.0,no removal,0.0,0.0,0.01922,0.1479,201000.0,13.9,14400.0,640,0.85
+"Gamsenried, Switzerland",documented,592.0,,,,,,,,87300.0,9.94,8780.0,640,
+"Gamsenried, Switzerland",central,325.0,,,,,,,,87300.0,9.94,8780.0,640,
+"Gamsenried, Switzerland",favorable,27.2,,,,,,,,382000.0,2.83,135000.0,3000,
+"Gamsenried, Switzerland",expected (E20),1060.0,no removal,no removal,no removal,0.0,0.0,0.0,0.9965,231.0,6.45,35.8,640,0.0034
+"Gamsenried, Switzerland",expected if every permission is held (not E20),465.0,241.0,494.0,no removal,0.0,0.0,0.00022,0.148,57600.0,6.43,8970.0,640,0.85
+"Hopkins Street, Buffalo, USA",documented,722.0,,,,,,,,9790.0,2.59,3770.0,160,
+"Hopkins Street, Buffalo, USA",central,400.0,,,,,,,,9790.0,2.59,3770.0,160,
+"Hopkins Street, Buffalo, USA",favorable,48.2,,,,,,,,22200.0,1.0,22200.0,320,
+"Hopkins Street, Buffalo, USA",expected (E20),2730.0,no removal,no removal,no removal,0.0,0.0,0.0,0.9906,65.8,3.32,19.8,160,0.00956
+"Hopkins Street, Buffalo, USA",expected if every permission is held (not E20),708.0,401.0,698.0,no removal,0.0,0.0,0.0,0.1479,6040.0,3.33,1810.0,160,0.85
+"Wuhai landfills, China",documented,387.0,,,,,,,,376000.0,17.3,21700.0,1500,
+"Wuhai landfills, China",central,168.0,,,,,,,,329000.0,17.3,19000.0,1500,
+"Wuhai landfills, China",favorable,24.2,,,,,,,,706000.0,5.42,130000.0,3000,
+"Wuhai landfills, China",expected (E20),444.0,no removal,no removal,no removal,0.0,0.0,3e-05,0.9958,866.0,10.2,84.9,1500,0.00408
+"Wuhai landfills, China",expected if every permission is held (not E20),288.0,154.0,293.0,no removal,0.0,0.0,0.00554,0.1479,178000.0,10.2,17500.0,1500,0.85
+typical documented heap (hypothetical),documented,520.0,,,,,,,,32500.0,3.83,8490.0,320,
+typical documented heap (hypothetical),central,235.0,,,,,,,,32500.0,3.83,8490.0,320,
+typical documented heap (hypothetical),favorable,29.8,,,,,,,,69700.0,1.32,53000.0,640,
+typical documented heap (hypothetical),expected (E20),780.0,no removal,no removal,no removal,0.0,0.0,0.0,0.9839,372.0,3.95,94.2,320,0.01594
+typical documented heap (hypothetical),expected if every permission is held (not E20),425.0,244.0,411.0,no removal,0.0,0.0,0.0,0.1479,19900.0,3.96,5020.0,320,0.85
+"Jinlu yard, Sichuan, China",documented,338.0,,,,,,,,315000.0,12.0,26200.0,1500,
+"Jinlu yard, Sichuan, China",central,135.0,,,,,,,,266000.0,14.1,18900.0,640,
+"Jinlu yard, Sichuan, China",favorable,18.5,,,,,,,,456000.0,3.68,124000.0,1500,
+"Jinlu yard, Sichuan, China",expected (E20),405.0,no removal,no removal,no removal,0.0,0.0,6e-05,0.9948,870.0,9.97,87.2,640,0.0051
+"Jinlu yard, Sichuan, China",expected if every permission is held (not E20),249.0,135.0,242.0,no removal,0.0,0.0,0.01468,0.1479,143000.0,9.91,14400.0,640,0.85
+"hypothetical humid heap of 100,000 wet t",expected if every permission is held (not E20),656.0,371.0,642.0,no removal,0.0,0.0,0.0,0.1469,5950.0,3.31,1800.0,160,0.85
+"hypothetical humid heap of 300,000 wet t",expected if every permission is held (not E20),439.0,251.0,427.0,no removal,0.0,0.0,0.0,0.1469,17800.0,3.75,4760.0,320,0.85
+"hypothetical humid heap of 1,000,000 wet t",expected if every permission is held (not E20),338.0,189.0,327.0,no removal,0.0,0.0,0.00075,0.1469,59500.0,5.21,11400.0,640,0.85
+"hypothetical humid heap of 3,000,000 wet t",expected if every permission is held (not E20),288.0,155.0,285.0,no removal,0.0,0.0,0.00705,0.1469,157000.0,12.0,13200.0,640,0.85
+"hypothetical humid heap of 10,000,000 wet t",expected if every permission is held (not E20),258.0,139.0,250.0,no removal,0.0,0.0,0.01515,0.1469,529000.0,19.6,27000.0,1500,0.85
+"Qingzhen yards, China",what if (not E20): lime beside the field and free of charge,158.0,86.6,153.0,no removal,0.0,0.00105,0.1807,0.1469,204000.0,13.9,14700.0,640,
+"Qingzhen yards, China",what if (not E20): also outdoor uptake in its best 45 % (box trial succeeds),123.0,75.4,113.0,no removal,0.0,0.00285,0.3616,0.1469,266000.0,13.9,19100.0,640,
+"Qingzhen yards, China",what if (not E20): also certain to stay unused otherwise,105.0,73.6,106.0,153.0,0.0,0.00345,0.42435,0.0,312000.0,13.9,22400.0,640,
+"Jinlu yard, Sichuan, China",what if (not E20): lime beside the field and free of charge,166.0,90.6,162.0,no removal,0.0,0.00065,0.1514,0.1469,145000.0,9.9,14700.0,640,
+"Jinlu yard, Sichuan, China",what if (not E20): also outdoor uptake in its best 45 % (box trial succeeds),129.0,79.1,118.0,no removal,0.0,0.00165,0.30725,0.1469,189000.0,9.9,19100.0,640,
+"Jinlu yard, Sichuan, China",what if (not E20): also certain to stay unused otherwise,110.0,77.0,111.0,162.0,0.0,0.00195,0.36045,0.0,222000.0,9.9,22400.0,640,
+"Wuhai landfills, China",what if (not E20): lime beside the field and free of charge,218.0,117.0,221.0,no removal,0.0,0.0001,0.0463,0.1469,179000.0,10.2,17600.0,1500,
+"Wuhai landfills, China",what if (not E20): also outdoor uptake in its best 45 % (box trial succeeds),167.0,101.0,157.0,no removal,0.0,0.00025,0.09535,0.1469,235000.0,10.2,23100.0,1500,
+"Wuhai landfills, China",what if (not E20): also certain to stay unused otherwise,142.0,98.1,146.0,227.0,0.0,0.00025,0.1106,0.0,276000.0,10.2,27100.0,1500,
+"hypothetical humid heap of 1,000,000 wet t",what if (not E20): lime beside the field and free of charge,241.0,135.0,233.0,no removal,0.0,0.0,0.01885,0.1469,60500.0,5.21,11600.0,640,
+"hypothetical humid heap of 1,000,000 wet t",what if (not E20): also outdoor uptake in its best 45 % (box trial succeeds),201.0,119.0,186.0,no removal,0.0,0.0,0.0333,0.1469,73200.0,5.21,14000.0,640,
+"hypothetical humid heap of 1,000,000 wet t",what if (not E20): also certain to stay unused otherwise,171.0,116.0,172.0,272.0,0.0,0.0,0.0388,0.0,85900.0,5.21,16500.0,640,
+"hypothetical humid heap of 10,000,000 wet t",what if (not E20): lime beside the field and free of charge,158.0,85.6,152.0,no removal,0.0,0.00225,0.1907,0.1469,539000.0,19.6,27500.0,1500,
+"hypothetical humid heap of 10,000,000 wet t",what if (not E20): also outdoor uptake in its best 45 % (box trial succeeds),127.0,74.6,116.0,no removal,0.0,0.0056,0.34485,0.1469,677000.0,19.6,34600.0,1500,
+"hypothetical humid heap of 10,000,000 wet t",what if (not E20): also certain to stay unused otherwise,108.0,72.7,108.0,169.0,0.0,0.0065,0.40535,0.0,796000.0,19.6,40700.0,1500,
+"Gamsenried, Switzerland","variant, permissions held (not E20): priced as humid",328.0,185.0,318.0,no removal,0.0,0.0,0.0012,0.1469,82800.0,6.44,12900.0,640,
+"Gamsenried, Switzerland","variant, expected (E20): priced as humid",736.0,no removal,no removal,no removal,0.0,0.0,0.0,0.9965,335.0,6.44,52.0,640,
+"Gamsenried, Switzerland","variant, permissions held (not E20): all 3 million m3 counted as lime",431.0,222.0,455.0,no removal,0.0,0.0,0.00025,0.1471,115000.0,12.4,9230.0,640,
+"Gamsenried, Switzerland","variant, expected (E20): all 3 million m3 counted as lime",741.0,no removal,no removal,no removal,0.0,0.0,0.0,0.9965,459.0,12.4,36.9,640,
+"Qingzhen yards, China","variant: second model's chances, expected (E20)",707.0,no removal,no removal,no removal,0.0,0.0,3e-05,0.9986,336.0,7.35,45.7,1500,0.00144
+"Qingzhen yards, China","variant: second model's chances, permissions held (not E20)",318.0,155.0,309.0,no removal,0.0,0.0,0.00538,0.2477,175000.0,7.35,23800.0,1500,0.75
+"Jinlu yard, Sichuan, China","variant: second model's chances, expected (E20)",1990.0,no removal,no removal,no removal,0.0,0.0,1e-05,0.9994,92.5,12.3,7.49,640,0.00045
+"Jinlu yard, Sichuan, China","variant: second model's chances, permissions held (not E20)",699.0,197.0,no removal,no removal,0.0,0.0,0.00098,0.6489,58300.0,12.3,4720.0,640,0.35
+"Wuhai landfills, China","variant: second model's chances, expected (E20)",1010.0,no removal,no removal,no removal,0.0,0.0,1e-05,0.9987,220.0,10.1,21.8,1500,0.00126
+"Wuhai landfills, China","variant: second model's chances, permissions held (not E20)",421.0,187.0,470.0,no removal,0.0,0.0,0.00152,0.2979,121000.0,10.1,12000.0,1500,0.7

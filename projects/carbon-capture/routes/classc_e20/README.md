@@ -130,3 +130,10 @@ Reproduce: `python3 classc.py` (standard library, seed 20261231, under a minute)
 - The mangrove, soil and Imperata inputs were not re-read.
 
 **For the summary page:** Storage on land that stays in production has no documented route below about $79 per net tonne (about $90 at programme scale), against $48 for forest regrowth, because each hectare gains little carbon and no programme has measured that gain.
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- (1 Jan 2027 session) **Survival of regrowth measured; forest design figures moved.** The best design on documented Acre land is now about $58 per net tonne (range $42-82), not $48, and the far-western zone about $45 ($31-63), not $37, with documented supply about 0.09 Mt a year ([standing note](../standing_e20/README.md)). The comparison 'against $48 for forest regrowth' is now against $58.
+- (1 Jan 2027 session) **Working land unchanged.** The family re-pricing keeps $79 and $90 here; its borrowed-loss figures are tests only, since loss of trees on working land has not been measured. Forest regrowth is now $58 for the best design and $77 for an ordinary programme ([standing note](../standing_e20/README.md)).

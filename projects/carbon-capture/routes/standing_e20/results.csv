@@ -1,0 +1,75 @@
+block,case,variant,expected_usd_per_net_t,median,p10,p80,p90,share_no_removal,share_le_20,share_le_50,share_le_100,net_t_per_ha_y,change_usd_per_t,note
+check,"Acre, all degraded pasture","forest_design's own loss input (median 1.5 % a year), its draws",48.2,52.2,30.8,144,23800,0.099,0.0021,0.47,0.75,1.2,,must give 48.2 and 36.7
+headline,"Acre, all degraded pasture",measured unpaid rate x paid/unpaid ratio + 10 % no effect,58.4,61.1,38,225,4520,0.099,5e-05,0.32,0.73,0.946,10.3,
+payments stop at 30,"Acre, all degraded pasture",carbon still standing at year 40,96.2,103,61.4,370,7730,0.099,0,0.028,0.48,0.575,37.7,costs unchanged; after-payment rate from year 30; no new growth counted
+payments stop at 30,"Acre, all degraded pasture",carbon still standing at year 50,156,176,94.4,605,13600,0.099,0,0.0013,0.13,0.355,97.4,costs unchanged; after-payment rate from year 30; no new growth counted
+payments stop at 30,"Acre, all degraded pasture",carbon still standing at year 60,249,305,141,995,23800,0.099,0,5.5e-05,0.024,0.222,190,costs unchanged; after-payment rate from year 30; no new growth counted
+payments stop at 30,"Acre, all degraded pasture",carbon still standing at year 100,1400,2700,631,10300,292000,0.099,0,0,5e-06,0.0396,1340,costs unchanged; after-payment rate from year 30; no new growth counted
+payments stop early,"Acre, all degraded pasture",payments end after year 10; standing at year 30,73.6,81.8,46.8,141,no removal,0.1,2.5e-05,0.13,0.64,0.573,15.2,growth counted to 30; costs end at the stop
+payments stop early,"Acre, all degraded pasture",payments end after year 20; standing at year 30,70.6,75.5,47.3,153,no removal,0.1,0,0.14,0.69,0.732,12.2,growth counted to 30; costs end at the stop
+one change,"Acre, all degraded pasture",headline at this draw count,58.4,61.2,38,227,no removal,0.1,2.5e-05,0.32,0.73,0.945,-0.018,
+one change,"Acre, all degraded pasture",fire added on top (as first published; repeats a growth discount),65.5,68.8,42.5,258,no removal,0.1,0,0.21,0.7,0.82,7.11,
+one change,"Acre, all degraded pasture",no chance of no effect,54.9,57.7,37.3,97.6,no removal,0.1,2.5e-05,0.35,0.8,1.03,-3.54,
+one change,"Acre, all degraded pasture",no collapse (kept: 10 % no effect),54.7,58,37.3,108,no removal,0.1,7.5e-05,0.35,0.79,1.02,-3.72,
+one change,"Acre, all degraded pasture","ratio .23 (Ecuador, matched), no chance of no effect",50.3,51.2,35.6,80.8,no removal,0.1,0,0.47,0.83,1.15,-8.14,
+one change,"Acre, all degraded pasture",chance of no effect 25 %,65.1,69.9,39.3,299,no removal,0.1,2.5e-05,0.26,0.61,0.817,6.69,
+one change,"Acre, all degraded pasture",payment never slows re-clearing (ratio 1),259,267,176,440,no removal,0.1,0,0,0.00015,0.166,200,
+one change,"Acre, all degraded pasture","ratio .13 (Costa Rica avoided clearing), no chance of no effect",41.5,42.2,29.4,66.6,no removal,0.1,0.00077,0.67,0.83,1.47,-16.9,
+one change,"Acre, all degraded pasture","ratio .47 (Uganda, whole villages: upper bound), no chance of no effect",81.5,82.9,57.1,132,no removal,0.1,0,0.034,0.68,0.637,23,
+one change,"Acre, all degraded pasture",no clearing on paid land,32.5,33.2,23.2,52.1,no removal,0.1,0.028,0.79,0.84,2.01,-25.9,
+one change,"Acre, all degraded pasture","unpaid rate 3.5 % (Costa Rica, 50 % in 20 y) instead of Amazon",42.6,44,29.3,82.2,no removal,0.1,0.0014,0.61,0.82,1.42,-15.9,
+one change,"Acre, all degraded pasture",measured baseline instead of FD's share regrowing anyway,51.5,53.3,33.8,200,no removal,0.1,0.00032,0.44,0.74,1.07,-6.97,s = f x unpaid survival to 30; f mode .75 [A]
+one change,"Acre, all degraded pasture","no loss at all, no collapse or refusal",30.5,30.7,22.5,38.5,43.4,0,0.034,0.96,1,2.41,-27.9,
+check,Acre far west: Jurua only,"forest_design's own loss input (median 1.5 % a year), its draws",36.7,40.2,22.3,114,21700,0.099,0.055,0.62,0.79,1.09,,must give 48.2 and 36.7
+headline,Acre far west: Jurua only,measured unpaid rate x paid/unpaid ratio + 10 % no effect,44.9,47.3,27.7,178,3830,0.099,0.012,0.54,0.75,0.858,8.19,
+payments stop at 30,Acre far west: Jurua only,carbon still standing at year 40,73.9,79.5,44.9,293,6560,0.099,7.5e-05,0.16,0.63,0.522,29,costs unchanged; after-payment rate from year 30; no new growth counted
+payments stop at 30,Acre far west: Jurua only,carbon still standing at year 50,120,136,69.6,480,11600,0.099,0,0.021,0.3,0.322,74.8,costs unchanged; after-payment rate from year 30; no new growth counted
+payments stop at 30,Acre far west: Jurua only,carbon still standing at year 60,191,234,105,793,20600,0.099,0,0.0025,0.087,0.202,146,costs unchanged; after-payment rate from year 30; no new growth counted
+payments stop at 30,Acre far west: Jurua only,carbon still standing at year 100,1070,2070,473,8100,240000,0.099,0,0,0.00023,0.0359,1030,costs unchanged; after-payment rate from year 30; no new growth counted
+payments stop early,Acre far west: Jurua only,payments end after year 10; standing at year 30,60,66.9,36.7,120,no removal,0.1,0.0023,0.28,0.74,0.52,15.1,growth counted to 30; costs end at the stop
+payments stop early,Acre far west: Jurua only,payments end after year 20; standing at year 30,55,59.1,35,123,no removal,0.1,0.0013,0.36,0.76,0.664,10.1,growth counted to 30; costs end at the stop
+one change,Acre far west: Jurua only,headline at this draw count,44.9,47.4,27.8,180,no removal,0.1,0.011,0.54,0.75,0.857,0.00408,
+one change,Acre far west: Jurua only,fire added on top (as first published; repeats a growth discount),50.6,53.6,31.2,206,no removal,0.1,0.0042,0.45,0.74,0.744,5.73,
+one change,Acre far west: Jurua only,no chance of no effect,42,44.5,27.1,78.8,no removal,0.1,0.013,0.6,0.83,0.934,-2.89,
+one change,Acre far west: Jurua only,no collapse (kept: 10 % no effect),42,44.8,27.2,88.5,no removal,0.1,0.012,0.59,0.81,0.924,-2.92,
+one change,Acre far west: Jurua only,"ratio .23 (Ecuador, matched), no chance of no effect",38.3,39.3,25.7,65.2,no removal,0.1,0.015,0.7,0.84,1.04,-6.58,
+one change,Acre far west: Jurua only,chance of no effect 25 %,50.4,55.2,28.8,246,no removal,0.1,0.0095,0.45,0.63,0.741,5.53,
+one change,Acre far west: Jurua only,payment never slows re-clearing (ratio 1),210,218,136,380,no removal,0.1,0,0,0.012,0.15,165,
+one change,Acre far west: Jurua only,"ratio .13 (Costa Rica avoided clearing), no chance of no effect",31.3,32.2,21.1,53.2,no removal,0.1,0.072,0.79,0.84,1.33,-13.6,
+one change,Acre far west: Jurua only,"ratio .47 (Uganda, whole villages: upper bound), no chance of no effect",63.3,65.1,42.1,109,no removal,0.1,2.5e-05,0.23,0.78,0.578,18.5,
+one change,Acre far west: Jurua only,no clearing on paid land,24.2,25,16.4,41.2,no removal,0.1,0.27,0.83,0.85,1.82,-20.6,
+one change,Acre far west: Jurua only,"unpaid rate 3.5 % (Costa Rica, 50 % in 20 y) instead of Amazon",32.2,33.6,21,64.9,no removal,0.1,0.075,0.74,0.84,1.28,-12.7,
+one change,Acre far west: Jurua only,measured baseline instead of FD's share regrowing anyway,35.9,37.2,22.7,144,no removal,0.1,0.047,0.67,0.76,1.07,-8.97,s = f x unpaid survival to 30; f mode .75 [A]
+one change,Acre far west: Jurua only,"no loss at all, no collapse or refusal",22.7,22.8,15.8,29.6,33.9,0,0.33,0.99,1,2.19,-22.2,
+fixed yearly rate,"Acre, all degraded pasture",loss on paid land fixed at 0,32.5,33.2,23.2,52.1,no removal,0.1,0.028,0.79,0.84,2.01,-25.9,
+fixed yearly rate,"Acre, all degraded pasture",loss on paid land fixed at 0.005,36.5,37.2,26,58.5,no removal,0.1,0.0071,0.75,0.84,1.73,-21.9,
+fixed yearly rate,"Acre, all degraded pasture",loss on paid land fixed at 0.01,41.1,41.8,29.2,65.9,no removal,0.1,0.0009,0.67,0.83,1.49,-17.3,
+fixed yearly rate,"Acre, all degraded pasture",loss on paid land fixed at 0.015,46.3,47.1,32.8,74.3,no removal,0.1,7.5e-05,0.56,0.83,1.28,-12.1,
+fixed yearly rate,"Acre, all degraded pasture",loss on paid land fixed at 0.02,52.3,53.2,37,84,no removal,0.1,0,0.43,0.82,1.1,-6.11,
+fixed yearly rate,"Acre, all degraded pasture",loss on paid land fixed at 0.03,67.1,68.2,47.4,108,no removal,0.1,0,0.14,0.78,0.806,8.72,
+fixed yearly rate,"Acre, all degraded pasture",loss on paid land fixed at 0.04,86.8,88.1,61,140,no removal,0.1,0,0.016,0.63,0.59,28.4,
+fixed yearly rate,"Acre, all degraded pasture",loss on paid land fixed at 0.06,148,150,104,240,no removal,0.1,0,0,0.076,0.314,90,
+fixed yearly rate,"Acre, all degraded pasture",loss on paid land fixed at 0.08,261,264,181,423,no removal,0.1,0,0,0,0.164,202,
+fixed yearly rate,Acre far west: Jurua only,loss on paid land fixed at 0,24.2,25,16.4,41.2,no removal,0.1,0.27,0.83,0.85,1.82,-20.6,
+fixed yearly rate,Acre far west: Jurua only,loss on paid land fixed at 0.005,27.4,28.2,18.5,46.5,no removal,0.1,0.16,0.81,0.85,1.57,-17.5,
+fixed yearly rate,Acre far west: Jurua only,loss on paid land fixed at 0.01,31,31.9,20.9,52.7,no removal,0.1,0.077,0.79,0.84,1.35,-13.9,
+fixed yearly rate,Acre far west: Jurua only,loss on paid land fixed at 0.015,35.1,36.1,23.6,59.8,no removal,0.1,0.031,0.74,0.84,1.16,-9.74,
+fixed yearly rate,Acre far west: Jurua only,loss on paid land fixed at 0.02,39.9,41,26.8,68,no removal,0.1,0.0092,0.67,0.83,0.994,-4.97,
+fixed yearly rate,Acre far west: Jurua only,loss on paid land fixed at 0.03,51.8,53.1,34.7,88.3,no removal,0.1,0.00022,0.44,0.82,0.731,6.91,
+fixed yearly rate,Acre far west: Jurua only,loss on paid land fixed at 0.04,67.7,69.3,45.2,116,no removal,0.1,0,0.17,0.76,0.535,22.8,
+fixed yearly rate,Acre far west: Jurua only,loss on paid land fixed at 0.06,118,121,78.3,203,no removal,0.1,0,0.0015,0.3,0.284,73.3,
+fixed yearly rate,Acre far west: Jurua only,loss on paid land fixed at 0.08,212,216,139,364,no removal,0.1,0,0,0.0066,0.149,167,
+equivalent rate,"Acre, all degraded pasture",fixed yearly rate that returns forest_design's price,48.2,,,,,,,,,,,rate 0.017 a year
+equivalent rate,Acre far west: Jurua only,fixed yearly rate that returns forest_design's price,36.7,,,,,,,,,,,rate 0.017 a year
+additionality floor,Acre rent $73,"nothing would regrow anyway; s = 0, k = $40, l = .28, no loss",15.2,,,,,,,,,,,central growth 10.4 t CO2/ha/y; undiscounted formula
+additionality floor,Jurua rent $23.8,"nothing would regrow anyway; s = 0, k = $40, l = .28, no loss",8.56,,,,,,,,,,,central growth 10.4 t CO2/ha/y; undiscounted formula
+additionality floor,Acre rent $73,"all enrolled land would start regrowing: s = unpaid survival to 30; s = 0.091, k = $40, l = .28, no loss",15.7,,,,,,,,,,,central growth 10.4 t CO2/ha/y; undiscounted formula
+additionality floor,Jurua rent $23.8,"all enrolled land would start regrowing: s = unpaid survival to 30; s = 0.091, k = $40, l = .28, no loss",9.09,,,,,,,,,,,central growth 10.4 t CO2/ha/y; undiscounted formula
+additionality floor,Acre rent $73,"three quarters would: s = .75 x unpaid survival; s = 0.069, k = $40, l = .28, no loss",15.5,,,,,,,,,,,central growth 10.4 t CO2/ha/y; undiscounted formula
+additionality floor,Jurua rent $23.8,"three quarters would: s = .75 x unpaid survival; s = 0.069, k = $40, l = .28, no loss",8.95,,,,,,,,,,,central growth 10.4 t CO2/ha/y; undiscounted formula
+additionality floor,Acre rent $73,"Acre secondary share of deforested land, .18 (Nunes), young stands counted as full; s = 0.18, k = $40, l = .28, no loss",16.3,,,,,,,,,,,central growth 10.4 t CO2/ha/y; undiscounted formula
+additionality floor,Jurua rent $23.8,"Acre secondary share of deforested land, .18 (Nunes), young stands counted as full; s = 0.18, k = $40, l = .28, no loss",9.73,,,,,,,,,,,central growth 10.4 t CO2/ha/y; undiscounted formula
+additionality floor,Acre rent $73,"forest_design central; s = 0.12, k = $40, l = .28, no loss",15.9,,,,,,,,,,,central growth 10.4 t CO2/ha/y; undiscounted formula
+additionality floor,Jurua rent $23.8,"forest_design central; s = 0.12, k = $40, l = .28, no loss",9.29,,,,,,,,,,,central growth 10.4 t CO2/ha/y; undiscounted formula
+additionality floor,Acre rent $73,"forest_design cheap-land stress; s = 0.75, k = $40, l = .28, no loss",31.2,,,,,,,,,,,central growth 10.4 t CO2/ha/y; undiscounted formula
+additionality floor,Jurua rent $23.8,"forest_design cheap-land stress; s = 0.75, k = $40, l = .28, no loss",24.6,,,,,,,,,,,central growth 10.4 t CO2/ha/y; undiscounted formula

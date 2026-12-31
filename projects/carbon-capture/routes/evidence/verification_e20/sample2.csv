@@ -1,0 +1,43 @@
+id,note,figure,claimed_source,url
+w01,machines_e20,"STRATOS estimated construction cost $1.8bn, 40 % above the 2023 estimate",energyintel,https://www.energyintel.com/000001a1-c75d-dd9b-adff-ef7d920f0000
+w02,machines_e20,"STRATOS designed for up to 500,000 t/y when fully operational",ogj,https://www.ogj.com/energy-transition/news/55361290/oxys-1pointfive-expects-stratos-dac-plant-online-in-second-quarter-2026
+w03,machines_e20,"STRATOS over 2,000 t captured, none reported stored; start-up about end-2026, ramp-up 2027; calciner supports",fool transcript,https://www.fool.com/earnings/call-transcripts/2026/11/10/occidental-petroleum-oxy-q3-2026-earnings-call-transcript/
+w04,machines_e20,STRATOS was first due at the end of 2024; cost increases raise cost per tonne about 10 %,claims note / fool transcript,../claims/README.md
+w05,machines_e20,"Mammoth 675 t net removed and stored, first half 2026; 119 t a year earlier",cleanthinking,https://www.cleanthinking.de/climeworks-mammoth-durchsatz-kosten-2026/
+w06,machines_e20,"Mammoth 12 of 72 units; 36,000 t gross; 20,000-22,000 net at full build",cleanthinking,https://www.cleanthinking.de/climeworks-mammoth-durchsatz-kosten-2026/
+w07,machines_e20,"Mammoth capital low triple-digit millions; about $1,000/t",canarymedia,https://www.canarymedia.com/articles/carbon-capture/worlds-largest-direct-air-capture-plant-starts-sucking-co2-from-the-sky
+w08,machines_e20,"Orca about 860 t/y (876 t Dec 2023-Oct 2024), best year about 1,000; 5,000-6,000 kWh/t",heimildin,https://heimildin.is/FGY3
+w09,machines_e20,"Orca $10-15m including site and storage, operator 2021",bloomberglinea,https://www.bloomberglinea.com/2021/09/12/worlds-largest-carbon-sucking-plant-starts-making-tiny-dent-in-emissions/
+w10,machines_e20,"Heirloom $475m first facility, about 17,000 t/y",state release,https://www.opportunitylouisiana.gov/news/heirloom-carbon-technologies-announces-475-million-investment-to-establish-north-americas-second-direct-air-capture-facility-in-louisiana
+w11,machines_e20,"BloombergNEF pipeline up to 4.5 Mt/y by 2035, much not expected to be built",energyconnects,https://www.energyconnects.com/news/renewables/2026/september/carbon-removal-pioneer-climeworks-increases-co2-capture-sixfold/
+w12,machines_e20,Capital learning 5-19 % per doubling; 5-15 % for liquid KOH,Young et al. 2023,https://www.osti.gov/pages/servlets/purl/2424630
+w13,consent_e20,Final outfall ditch pH 5.5-9.5 as a three-hour mean,operator study 679794,https://va.mite.gov.it/File/Documento/679794
+w14,consent_e20,"Prescription 28 cites the table; exceptions for solids, E. coli, chlorates, boron, none for pH",commission opinion 574322,https://va.mite.gov.it/File/Documento/574322
+w15,consent_e20,Process seawater is 95 % or more of the ditch flow,commission opinion 574322,https://va.mite.gov.it/File/Documento/574322
+w16,consent_e20,"Solids capped at 250,000 t a year, to be progressively reduced",commission opinion 574322,https://va.mite.gov.it/File/Documento/574322
+w17,consent_e20,"Winnington standing permit: distiller liquor up to 20,000 m3/day to a river, pH 5-11 after settling and pH adjustment",EA notice,https://assets.publishing.service.gov.uk/media/5a80743ae5274a2e8ab503c5/Partial_Surrender_and_Consolidation_Notice.pdf
+w18,consent_e20,Rheinberg soda works: pH 9.5-11.3 to the river; no pH limit shown,UBA 2001,https://www.umweltbundesamt.de/system/files/medien/publikation/long/3233.pdf
+w19,consent_e20,"A review of the works' permit was filed on 15 December 2026, open to comment",MASE portal,https://va.mite.gov.it/it-IT/Oggetti/Info/1941
+w20,standing_e20,"35 %, 57 % and nearly 80 % re-cleared within 5, 10, 20 years; 10-20 % left in 21-32 year cohorts",Nunes 2020,https://iopscience.iop.org/article/10.1088/1748-9326/ab76db
+w21,standing_e20,60.6 % of mapped Amazon secondary forest cleared again by 2017,Smith 2020,https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1126687/1/gcb.15352-2020.pdf
+w22,standing_e20,"Uganda yearly loss 2.8 vs 6.0 % while paid, 7.4 vs 8.3 % after; 32 % enrolled",World Bank working paper,https://documents1.worldbank.org/curated/en/867301589223292444/pdf/Evaluating-the-permanence-of-forest-conservation-following-the-end-of-payments-for-environmental-services-in-Uganda.pdf
+w23,standing_e20,"Ecuador yearly loss 0.15 vs 0.67 % paid, 0.43 vs 1.06 % suspended; matched -0.51 points",PMC7431125 (PubMed connector),https://pmc.ncbi.nlm.nih.gov/articles/PMC7431125/
+w24,standing_e20,Costa Rica payments cut clearing 87 % (behind the 0.13 ratio),Ordonez 2023,https://ace.illinois.edu/sites/default/files/2023-11/JMP_Ordonez_2023_Costa_Rica_PES.pdf
+w25,standing_e20,"Southern Costa Rica: 50 % recleared within 20 years, 85 % within 54",Reid 2018,https://datadryad.org/dataset/doi:10.5061/dryad.31vb2c3
+w26,idle_lime_e20,"Qingzhen about 3.1 Mt carbide slag in three yards, May 2018, river risk",MEE notice,https://www.mee.gov.cn/xxgk2018/xxgk/xxgk15/201805/t20180512_630156.html
+w27,idle_lime_e20,"Wuhai 2.9994 Mt moved to two landfills, 2022-23",Wuhai notice,http://sthjj.wuhai.gov.cn/sthjj/1115793/1115732/1115737/1115778/1551930/index.html
+w28,idle_lime_e20,"Gamsenried 3 million m3, mostly calcium hydroxide, with pollutants, clean-up required",BAFU,https://www.bafu.admin.ch/de/deponie-gamsenried-gamsen-vs
+w29,idle_lime_e20,"Gamsenried 1.5 million m3 of sludge residues (owner, 1990s)",Chimia 1990,https://chimia.ch/chimia/article/download/1990_248/1254/11909
+w30,idle_lime_e20,"Sterlitamak 60 Mt of distiller liquid on 462 ha, half to be planted by 2033",MK,https://www.mk.ru/economics/2023/08/01/rekultivaciya-i-ozelenenie-bsk-soobshhila-o-novoy-zhizni-belykh-morey-v-sterlitamake.html
+w31,idle_lime_e20,"China about 50 Mt wet, 30-35 Mt dry carbide slag a year",CCIAC,http://www.cciac.org.cn/detail.htm?id=30006
+w32,idle_lime_e20,US stockpiles about 90 Mt kiln dust; stockpile samples 0.0 % free lime,FHWA,https://www.fhwa.dot.gov/publications/research/infrastructure/structures/97148/kd1.cfm
+w33,china_acid_e20,"Jiangbin 2026 award 35,200 t concentrated sulfuric acid, 1,132 yuan, 20 Jan 2026",buyer notice,https://shaoxingwater.com/?type=newsinfo&S_id=14736
+w34,china_acid_e20,"Jiangbin 2026 award 15,600 t acid, 2,095 yuan",buyer notice,https://shaoxingwater.com/?type=newsinfo&S_id=14945
+w35,china_acid_e20,"Jiangbin 2026 award 20,000 t acid, 1,936 yuan",buyer notice,https://shaoxingwater.com/?type=newsinfo&S_id=15052
+w36,china_acid_e20,"Jiangbin 2026 award 13,000 t acid, 947 yuan",buyer notice,https://shaoxingwater.com/?type=newsinfo&S_id=15231
+w37,china_acid_e20,"Jiangbin inlet pH 6-11, outlet 6-9",mill EIA 2018,https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2944/site/attach/0/e94a2e4f00a04e5fae2dfc54fd9358b1.pdf
+w38,boiler_char_e20,Cuban bagasse boilers: 0-0.4 kg unburned carbon per kg fly ash as air was cut; 4 % ash,Cuban boiler tests,https://zaguan.unizar.es/record/168412/files/texto_completo.pdf
+w39,boiler_char_e20,76 % of char carbon remains at 100 years (66-85),Woolf 2021,https://lehmannlab.cals.cornell.edu/files/2021/11/EST-55-14795-14805-2021-Woolf.pdf
+w40,boiler_char_e20,Puro retrofit rule requires deducting carbon the boiler already leaves,Puro methodology 2025,https://7518557.fs1.hubspotusercontent-na1.net/hubfs/7518557/Puro%20Biochar%20Methodology%20-%20Edition%202025%20-%20Approved%20Version%20-%20Pending%20Copy%20Edit.pdf
+w41,forest_design,World Bank BioCarbon: preparation $0.40-3.70 per contracted t; transaction cost 6 % of investment,World Bank report,https://documents1.worldbank.org/curated/en/327231468336659605/pdf/765660WP0Bioca00Box374386B00PUBLIC0.pdf
+w42,forest_design,"Humbo 181,650 t issued for 2006-2017",CDM registry,https://cdm.unfccc.int/Projects/DB/JACO1245724331.7

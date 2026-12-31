@@ -1,0 +1,11 @@
+item,low,central,high,unit,basis
+sulfuric acid awarded for 2026,68200,76000,83800,t/y,S; low if the May tender replaced January acid
+liquid caustic for 2026,130000,134000,191000,t/y,"D on S; high adds the 52,000 t awarded in March"
+acid,1290,1470,1670,million eq/y,D on S; strength A
+bought base (lye and lime),1200,1270,1760,million eq/y,D on S; strength A
+acid less bought base,-472,201,471,million eq/y,"D on S, A"
+iron acidity,572,619,673,million eq/y,"D on S, A"
+acid plus iron acidity less base,101,820,1140,million eq/y,"D on S, A"
+"same, as CO2-eq",4430,36100,50400,t CO2-eq/y,D; needs the Fenton-type step gone
+"acid alone, as CO2-eq",56600,64800,73700,t CO2-eq/y,D
+hydrogen peroxide per iron,,1.54,,mol/mol,D on S; peroxide strength 27.5 % A

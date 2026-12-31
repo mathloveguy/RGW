@@ -108,3 +108,9 @@ Sources reopened: Wuhai notice and 2021 bulletin, Qiqihar article, Kokdala notic
 - **Corrected:** "best-supported range 2-10 Mt" -> illustrative scenario inside an evidence span of about 0 to over 20 Mt; 1.08 Mt of fill -> slag share unknown, none to all; fee about 40 -> 29-40 yuan/t; the 2024 category is not defined in that bulletin; the present site of the old Wuhai slag is not settled.
 - **Assumption kept:** 1.0-1.3 t dry slag per t carbide [A]. Pure CaC2 gives 1.16 [D, 74/64], and the Xi preprint's data file uses 1.2 (1.0-1.45) [S]. The bulletins do not say whether tonnes are wet or dry.
 - **Could not open:** none tried. Ordos climate, Tianye, Fukang and the [U] rows were not rechecked.
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- (1 Jan 2027 session) **Idle waste lime searched.** Two independent desk searches (50 candidates, 17 countries) found no documented stock that is both idle and reactive, and no site at or below an expected $100; waste-lime heaps remain a paper case. This does not prove none exists ([idle-lime search](../../idle_lime_e20/README.md)).

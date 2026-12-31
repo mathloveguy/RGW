@@ -1,0 +1,28 @@
+key,url,what_was_read,date_opened,status
+shackley2012,https://www.apn-gcr.org/wp-content/uploads/2020/09/3f28b49595a5a94688cd1c5b29464255.pdf,"Cambodia husk gasifier char: yield, C, H, stability, waste problem, 120 Mt husk",2027-01-01,opened
+cpcb2012,https://prod-qt-images.s3.amazonaws.com/indiawaterportal/import/sites/default/files/iwp2/Guidelines_for_rice_milling_industries___CPCB__2012_.pdf,"Tables 8.4.1-8.4.3: ash quantity, unburnt carbon at three mills; disposal practice",2027-01-01,opened
+indiawater,https://www.indiawaterportal.org/environment/ecology/guidelines-rice-milling-industries-document-central-pollution-control-board-ministry,summary page only,2027-01-01,opened
+patel_bfa,https://pdfs.semanticscholar.org/47ed/d51a403bac3d414d4a7d60d56ff26be57049.pdf,"review: bagasse fly ash proximate and elemental analysis, disposal",2027-01-01,opened
+brazil_ash,https://www.researchgate.net/publication/369913869,"three Brazilian mills, fly and bottom ash carbon; search summary only",2027-01-01,search_only
+unido2025,https://www.unido.org/sites/default/files/unido-publications/2025-07/Unleashing%20the%20Power%20of%20the%20Sugar%20Industry%20Report.pdf,"sugar mills in Africa: low-pressure systems burn all bagasse; no export",2027-01-01,opened
+petersen2014,https://link.springer.com/article/10.1186/1754-6834-7-105,"0.30 t bagasse per t cane; steam demand 0.58; no surplus in inefficient mills",2027-01-01,opened
+wsu2019,https://wpcdn.web.wsu.edu/cahnrs/uploads/sites/44/Biochar-Production-in-Biomass-Power-Plants-.pdf,"boiler char TEA, Oregon Biochar Solutions example",2027-01-01,opened
+puro2025,https://7518557.fs1.hubspotusercontent-na1.net/hubfs/7518557/Puro%20Biochar%20Methodology%20-%20Edition%202025%20-%20Approved%20Version%20-%20Pending%20Copy%20Edit.pdf,"retrofit baseline rules 3.2 and 6.3; persistence formula and table 6.1; leakage",2027-01-01,opened
+puro_fees,https://puro.earth/certified-carbon-credits/fees/,fee table (read through a fetch extract),2027-01-01,opened
+woolf2021,https://lehmannlab.cals.cornell.edu/files/2021/11/EST-55-14795-14805-2021-Woolf.pdf,not reopened here; figures taken from ../biochar/README.md,2026-12-31,opened_by_sibling_note
+freres_doe,https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/Freres%20Engineered%20Wood%20Combined%20Heat%20and%20Power%20and%20Biochar%20Case%20Study.pdf,"boiler size, fuel tonnage, char by-product",2027-01-01,opened
+isometric_pb,https://registry.isometric.com/supplier/spl_1JWTY1R161S033FC,"Pacific Biochar: certificates, annual credits",2027-01-01,opened
+isometric_first,https://isometric.com/writing-articles/first-credits-issued-to-pacific-biochar-under-isometrics-biochar-protocol,"credits issued, Humboldt project",2027-01-01,opened
+blueforest,https://pacificbiochar.com/wp-content/uploads/BiocharCarbonCreditAnalysis-BFReports20221.pdf,"light and heavy boiler upgrades, IRR; capital table not found in the text",2027-01-01,opened
+carbonfuture_pb,https://platform.carbonfuture.earth/api/public/Attachment/2b749a4c-9d56-4230-aa04-0dcfe6a6f245/content.pdf,"Pacific Biochar profile: 3,000-8,000 t char a year per plant",2027-01-01,opened
+husk_iap,https://innovationsagainstpoverty.org/wp-content/uploads/2025/08/Husk-Ventures-IAP-Profile-2025-FINAL.pdf,"company profile: pyrolysis at a rice mill",2027-01-01,opened
+ma2015,https://bioresources.cnr.ncsu.edu/wp-content/uploads/2016/06/BioRes_10_2_2888_Ma_Gasification_Rice_Husk_Downdraft_Gasifier_6859.pdf,"downdraft husk char: 37 % C, 1.0 % H",2027-01-01,opened
+dcfp_puro,https://puro.earth/documents/content/IrVycnvDSZKcT_uUsgmsYQo1777,"404; 4,414 t figure from search summary only",2027-01-01,could_not_open
+puro_doc2,https://puro.earth/documents/content/WyEOtziUSt---zyV1qOIqAo1778,404,2027-01-01,could_not_open
+puro_doc3,https://my.puro.earth/document/download/619/405ab5a4-40f3-4f5d-acd0-dcdc7a7f6630/6291,404,2027-01-01,could_not_open
+kabeyi2023,https://onlinelibrary.wiley.com/doi/10.1155/2023/5749122,403; search summary says mills burn excess bagasse inefficiently,2027-01-01,could_not_open
+eree2023,https://www.bio-conferences.org/articles/bioconf/pdf/2023/07/bioconf_eree2023_02001.pdf,403,2027-01-01,could_not_open
+sra2022,https://sugarresearch.com.au/wp-content/uploads/2022/04/2022_SRA-Nutrition-Manual_F2.pdf,403; mill ash application rates from search summary only,2027-01-01,could_not_open
+fs_pb,https://www.fs.usda.gov/sites/default/files/success-story-pacific-biochar.pdf,403,2027-01-01,could_not_open
+cuban_boilers,https://zaguan.unizar.es/record/168412/files/texto_completo.pdf,"tests on three RETAL bagasse boilers in Cuba: unburned carbon in fly ash 0.07-0.30 kg/kg (Figure 2) against air ratio and load; 4 % ash; below an air ratio of 1.2 combustion becomes unstable and stops; added in the check",2027-01-01,opened
+ap42,https://gaftp.epa.gov/ap42/ch01/s08/final/c01s08_oct1996.pdf,"bagasse was formerly burned as waste disposal, now regarded as fuel; low-air upsets raise CO; collectors 20-60 %; added in the check",2027-01-01,opened

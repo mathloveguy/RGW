@@ -1,0 +1,15 @@
+item,value,note
+candidates,29,
+countries,15,
+stock_tonnes_tag_S,9960000,"named sites, unit t; mixed materials, not additive as lime"
+stock_tonnes_tag_U,25000000,unverified
+sites_with_verdict_idle_and_reactive,0,
+sites_with_a_current_site_assay,0,no opened source gives a recent portlandite assay of a heap
+co2_ceiling_C01_low_t,768000.0,mass S 2018; dry fraction and share A
+co2_ceiling_C01_high_t,1463000.0,mass S 2018; dry fraction and share A
+co2_ceiling_C16_low_t,221000.0,m3 S; dry density and share A
+co2_ceiling_C16_high_t,566000.0,m3 S; dry density and share A
+co2_ceiling_C17_low_t,51000.0,mass S 2011; dry fraction and share A
+co2_ceiling_C17_high_t,149000.0,mass S 2011; dry fraction and share A
+co2_ceiling_C13_low_t,236000.0,mass U; share U generic; dry fraction A
+co2_ceiling_C13_high_t,1180000.0,mass U; share U generic; dry fraction A

@@ -1,6 +1,6 @@
 key,url,what_was_read,date_opened,status
 cleanthinking,https://www.cleanthinking.de/climeworks-mammoth-durchsatz-kosten-2026/,"Mammoth 119 and 675 t, 12 of 72 containers, 20-22 kt net full build",2027-01-01,opened
-heimildin,https://heimildin.is/FGY3,"105 t in ten months, 876 t Dec 2023-Oct 2024, about 2,400 t since 2021, 5,000-6,000 kWh/t, write-down",2027-01-01,opened
+heimildin,https://heimildin.is/FGY3,"Mammoth 105 t in ten months; Iceland totals (no Orca-only tonnage): 876 t Dec 2023-Oct 2024, best year about 1,000 t, about 2,400 t since 2021; 5,000-6,000 kWh/t, write-down",2027-01-01,opened
 canary_mammoth,https://www.canarymedia.com/articles/carbon-capture/worlds-largest-direct-air-capture-plant-starts-sucking-co2-from-the-sky,"36 kt, low-triple-digit millions, about $1,000/t",2027-01-01,opened
 canary_gen3,https://www.canarymedia.com/articles/carbon-capture/co2-removal-leader-climeworks-says-new-tech-can-halve-costs-energy-use,"about $1,000/t now; next generation claims",2027-01-01,opened
 energyconnects,https://www.energyconnects.com/news/renewables/2026/september/carbon-removal-pioneer-climeworks-increases-co2-capture-sixfold/,"675 t; BNEF 4.5 Mt/y by 2035, many unlikely",2027-01-01,opened
@@ -23,7 +23,7 @@ unric_orca,https://unric.org/en/iceland-carbon-capture-plant-operational/,HTTP 4
 orca_bloomberg,https://www.bloomberglinea.com/2021/09/12/worlds-largest-carbon-sucking-plant-starts-making-tiny-dent-in-emissions/,"Orca cost $10-15m incl. construction, site development and storage (operator); second session",2027-01-01,opened
 ogj_stratos,https://www.ogj.com/energy-transition/news/55361290/oxys-1pointfive-expects-stratos-dac-plant-online-in-second-quarter-2026,"designed for up to 500,000 t/y when fully operational, two phases; three wells; second session",2027-01-01,opened
 heirloom_release,https://www.opportunitylouisiana.gov/news/heirloom-carbon-technologies-announces-475-million-investment-to-establish-north-americas-second-direct-air-capture-facility-in-louisiana,"$475m first phase, first facility, about 17,000 t/y; second session",2027-01-01,opened
-search_only,"web search summaries, 1 Jan 2027","Octavia, CarbonBox, Aramco 12 t/y, Orca annual limit, Project Bison pause, Heirloom about $1,000/t: all [U]",2027-01-01,search summary only
+search_only,"web search summaries, 1 Jan 2027","Octavia, CarbonBox, Aramco 12 t/y, Project Bison pause, Heirloom about $1,000/t: all [U]",2027-01-01,search summary only
 sibling_reconciliations,../replication/reconcile_machine/quote.csv and ../replication/reconcile_amine/quote.csv,every 'line:' cell,2027-01-01,opened
 ancillary,../replication/ancillary/README.md,storage chain and registry fees,2027-01-01,opened
 levers_learning,../levers/learning/README.md,learning rates 5-19 % capital,2027-01-01,opened

@@ -1,14 +1,14 @@
 kind,item,usd_per_net_t,mark,chance_first_model_slash_second_or_second_figure,tonnes_or_note,source
-reachable,class A from air,about 50-80 (80 thin lime; 67 microbes if proven; 50 a very large works if found),at or below $100,9% / 14%,"0.2 Mt expected, no site",expected/conditional.csv; outlook_e20/final_both.csv row 10
+reachable,class A from air,"about 50-70 on long shots (67 microbes if proven; 50 a very large works if found); idle waste lime 120-200, one-off",at or below $100,9% / 14%,no site; machines about 823 expected by 2035,machines_e20/future_2035.csv; idle_lime_e20; outlook_e20/final_both.csv row 10
 reachable,class A from air,,at or below $50,2.4% / 4%,none,outlook_e20/final_both.csv row 10
 reachable,class A from air,,at or below $20,0.35% / 0.7%,none,outlook_e20/final_both.csv row 10
 reachable,plant-captured,47.2 (35.7 with every saving),at or below $50,42% / 60%,0.72 Mt at Marquis; 2.2 Mt modeled if every permit is granted,"hub_e20/options.csv 3, 7b; supply in README; outlook row 3"
 reachable,class B,72.3 (slash),at or below $100,50% / 33%,"0.5-0.6 Mt modeled, no burial site",expected/expected.py re-run; outlook row 7 (all durable biomass)
-reachable,class C,48.2 (Acre),at or below $50,75% / 85%,"0.3 Mt if 100,000 ha enroll",forest_design/sites.csv; outlook row 9
+reachable,class C,58.4 (Acre); 44.9 far west,at or below $50,75% / 85%,"about 0.24 Mt if 100,000 ha enroll; odds judged before the price rose",standing_e20/results.csv; outlook row 9
 stays after listed levers (partly for Acre),"monitoring and registry, stored in place",18.5,at 0.1 Mt/y or central,9.76,second figure: at 1 Mt/y or best,"expected/results.csv inp01, inp1"
 stays after listed levers (partly for Acre),compress and inject,98.9,at 0.1 Mt/y or central,30.7,second figure: at 1 Mt/y or best,"expected/results.csv inj01, inj1"
 stays after listed levers (partly for Acre),"spreading rock, central / best inputs",96.0,at 0.1 Mt/y or central,41.1,second figure: at 1 Mt/y or best,replication/croprock/checked.csv input_spread over net t per t rock
-stays after listed levers (partly for Acre),"Acre rent and owner premium, removed alone",32.0,Acre,,,forest_design/waterfall.csv
-stays after listed levers (partly for Acre),"Acre leakage, removed alone",17.9,Acre,,,forest_design/waterfall.csv
-stays after listed levers (partly for Acre),"Acre land that would regrow anyway, removed alone",11.0,Acre,,,forest_design/waterfall.csv
-stays after listed levers (partly for Acre),"Acre loss of forest, removed alone",20.7,Acre,,,forest_design/waterfall.csv
+stays after listed levers (partly for Acre),"Acre rent and owner premium, removed alone (old loss rate)",32.0,Acre,,,forest_design/waterfall.csv
+stays after listed levers (partly for Acre),"Acre leakage, removed alone (old loss rate)",17.9,Acre,,,forest_design/waterfall.csv
+stays after listed levers (partly for Acre),"Acre land that would regrow anyway, removed alone (old loss rate)",11.0,Acre,,,forest_design/waterfall.csv
+stays after listed levers (partly for Acre),"Acre loss of forest, removed alone (old loss rate)",20.7,Acre,,,forest_design/waterfall.csv

@@ -1,0 +1,19 @@
+waste,place,tonnes,free_lime,what_happens_now,flow_or_stock,source_keys,tag
+"carbide lime (acetylene, PVC)",China,31-40 Mt dry a year,about 75-90 % when fresh,"cement kilns, desulfurization; unused share unknown, scenario 1.9-10 Mt a year, evidence span about 0 to over 20",flow,carbide_sites,N
+carbide lime,"China, Shenmu (Shaanxi)",0.35 Mt a year wet into one plant,up to 85 % in product,made into desulfurizer; formerly heaped or buried,flow,shenmu,S
+carbide lime,"China, Shizuishan (Yinglite)","631,800 t generated in 2024, 593,700 t used (94 %)",not given,desulfurization and other uses; formerly buried,flow,2:chinanews_ylt,S
+carbide lime,"China, Wuhai",0.56 Mt a year landfilled in 2025 (slag and desulfurization ash together),not given,landfill,flow,carbide_sites,N
+carbide lime,South Africa,none since 1996 at Coalplex,sold as hydrate,sold,flow (ended),idwala,S
+carbide lime,Poland,"about 20,000 t a year (2004)",not read,not read,flow,oswiecim,U
+carbide lime,India,no national figure found; one PVC works feeds its own cement kiln,not read,cement,flow,ifc_dcm,U
+carbide lime from acetylene cylinder stations,USA,no national figure found,"90.6 % dry (supplier's typical analysis, 1997)",sold as slurry; ponds emptied for sale,flow,ny1997;carbide_sites,S
+lime kiln dust,USA,1.8-3.6 Mt a year,free lime 26.4 % (high) or 5.1 % (low) fresh; 0.0 % in stockpile,most stockpiled or landfilled,flow,fhwa,S
+lime and cement kiln dust heaps,USA,about 90 Mt,free lime 0.0 % in stockpile samples,heaps,stock,fhwa,S
+cement kiln dust,USA,12.9 Mt a year; 4.2 Mt landfilled in 1990,"free lime 4.4 % fresh, 0.0 % stockpiled",about 80 % of the surplus dumped,flow,fhwa;epa4,S
+"lime mud, dregs, slaker grits (kraft pulp)",USA,"1.7 Mt dry a year (1995): mud 59 %, dregs 28 %, grits 14 %",mostly carbonate already; some unreacted hydroxide in mud and grits,81 % landfilled,flow,pulp,S
+"steel slag, all kinds",EU,"16.5 Mt in 2024, 13.5 Mt used",ladle and desulfurization share and free lime not found,about 3 Mt unused,flow,euroslag,S
+soda-ash distiller waste,"world, China above 10 Mt a year",more than 10 Mt a year in China,already mostly carbonate with chloride; reactive part is dissolved in fresh liquor,"ponds, sea",flow and stock,onondaga;janikowo,N
+"sugar-factory lime, water-softening sludge",world,not totalled,ALREADY CARBONATE,"farm lime, lagoons",flow and stock,knox,N
+dry flue-gas scrubber residue,USA,2.9 Mt unused in 2023,some unreacted lime; share not found,landfill,flow,ash_note,N
+"magnesium works, calcium chemicals, tannery lime",-,not searched to a figure,-,-,-,-,not found
+off-grade quicklime,-,no figure found,-,-,-,-,not found

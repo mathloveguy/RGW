@@ -90,7 +90,7 @@ HYD1 = {  # first hydroxide-and-kiln plant ordered today, 500,000 t/y gross name
 SOR1 = {  # first solid-sorbent plant ordered today, 36,000 t/y gross nameplate (Mammoth size)
  "K": (1500, 3500, 8300, "S,N,A", "low = US laboratory model (reconcile_amine); Hinwil 3,300-4,400 (N press); Mammoth low-triple-digit millions / 36,000 t = up to 8,300 (S canarymedia)"),
  "delay": (0, 1, 2.5, "S,A", "Mammoth's build-out halted at 12 of 72 containers"),
- "u": (0.20, 0.50, 0.85, "S,A", "Mammoth about 0.4 of installed net design (D from S); Orca under 0.25 (press)"),
+ "u": (0.20, 0.50, 0.85, "S,A", "Mammoth about 0.4 of installed net design (D from S); all Iceland output, Orca included, under 0.25 of Orca nameplate (heimildin)"),
  "om": (0.025, 0.04, 0.055, "N,A", "as above"),
  "emult": (1.0, 1.5, 3.0, "S,A", "x 878 kWh/t (fans plus heat pump, reconcile_amine central); Mammoth 5,000-6,000 kWh/t (S heimildin)"),
  "power": (35, 67, 90, "N,A", "$/MWh"),
@@ -390,8 +390,8 @@ plant("Mammoth, Iceland (Climeworks)", "operating since May 2024, 12 of 72 conta
       (100e6, 300e6), 1_600, 1_350, om, (5000, 6000), 0, (20, 60), "S,D,A", "capex canarymedia; tonnes cleanthinking and heimildin; geothermal heat and power assumed 15-35 $/MWh", pw=(15, 35))
 plant("Mammoth, Iceland (Climeworks)", "full build never completed", "36,000 t/y gross", "not built", "'low triple-digit millions'", "", "", "", "at nameplate (full build, same capital: favorable)",
       (100e6, 300e6), 23_000, 21_000, om, (2650, 5000), 0, (20, 60), "S,D,A", "capital may cover only what was built, so this is a floor", pw=(15, 35))
-plant("Orca, Iceland (Climeworks)", "operating since 2021; written down", "4,000 t/y", "never more than about 1,000 t in a year; all Iceland 876 t in 11 months to Oct 2024, about 860 t a year (press)", "$10-15m incl. site and storage (operator, 2021, Bloomberg)", "geothermal", "Carbfix", "about $1,000-1,300/t (press)", "as it actually runs (about 900 t/y)",
-      (10e6, 15e6), 1_000, 900, om, (2650, 6000), 0, (20, 60), "S,D,A", "capital is the operator's 2021 statement (bloomberglinea); tonnes heimildin S", pw=(15, 35))
+plant("Orca, Iceland (Climeworks)", "operating since 2021; written down", "4,000 t/y", "not published for Orca alone; Iceland total, Orca plus Mammoth from May 2024: 876 t Dec 2023-Oct 2024, about 860 t a year, best year about 1,000 t (press)", "$10-15m incl. site and storage (operator, 2021, Bloomberg)", "geothermal", "Carbfix", "about $1,000-1,300/t (press)", "as it actually runs: not separable; lower bound, giving Orca all 900 t/y net of the Iceland total",
+      (10e6, 15e6), 1_000, 900, om, (2650, 6000), 0, (20, 60), "S,D,A", "capital is the operator's 2021 statement (bloomberglinea); tonnes heimildin S and are the Iceland total, not Orca alone; so the figure is a floor and no upper value exists", pw=(15, 35))
 plant("Orca, Iceland (Climeworks)", "", "4,000 t/y", "", "$10-15m", "", "", "", "at nameplate",
       (10e6, 15e6), 4_000, 3_600, om, (2650, 2650), 0, (20, 60), "S,D,A", "", pw=(15, 35))
 plant("Heirloom Shreveport, Louisiana", "announced 2024 for 2026; no operation reported", "17,000 t/y", "none reported", "$475m planned for the first facility (state release, June 2024)", "renewable power, electric kilns; use not published", "saline storage planned", "none published", "at nameplate",
@@ -410,6 +410,9 @@ plant("NICE-Climeworks, Inner Mongolia", "reported under construction June 2026 
       None, 0, 0, om, (0, 0), 0, (0, 0), "U", "")
 plant("Aramco test unit, Saudi Arabia", "launched 2025", "12 t/y", "not published", "not published", "not published", "not stated", "none", "cannot be rebuilt",
       None, 0, 0, om, (0, 0), 0, (0, 0), "U", "")
+for row in PL:
+    if "not separable" in row[8]:          # only a floor is known: Orca alone is not published
+        row[10] = row[12] = "not separable"
 write("plants.csv", ["plant", "status", "nameplate", "delivered", "capital", "energy", "storage", "operator_cost_claim", "rebuild_basis",
                      "capital_charge_only_low", "capital_charge_only_high", "rebuilt_all_in_low", "rebuilt_all_in_high", "tag", "note"], PL)
 
@@ -450,14 +453,15 @@ for row in PL:
     if row[11]:
         as_runs = "as it actually runs" if "actually" in row[8] else "at nameplate" if "at nameplate" in row[8] else row[8]
         low = row[11].replace(",", "")
-        LED.append([ROUTE, "%s, %s" % (row[0], as_runs), "desk rebuild of a real plant", 2025, "", "", "%s-%s" % (row[11], row[12]), "", "A" if "Hinwil" not in row[0] else "C",
+        floor = row[12] == "not separable"
+        LED.append([ROUTE, "%s, %s" % (row[0], as_runs), "desk rebuild of a real plant", 2025, "", "", "" if floor else "%s-%s" % (row[11], row[12]), low if floor else "", "A" if "Hinwil" not in row[0] else "C",
                     "", "capital charge, upkeep, energy, storage", "operator has not published energy price or full capital scope; " + row[14], "tonnes delivered against capital spent", "plants.csv", row[13]])
 write("ledger.csv", HEAD, LED)
 
 # ------------------------------------------------------------------ sources
 S = [
  ("cleanthinking", "https://www.cleanthinking.de/climeworks-mammoth-durchsatz-kosten-2026/", "Mammoth 119 and 675 t, 12 of 72 containers, 20-22 kt net full build", "opened"),
- ("heimildin", "https://heimildin.is/FGY3", "105 t in ten months, 876 t Dec 2023-Oct 2024, about 2,400 t since 2021, 5,000-6,000 kWh/t, write-down", "opened"),
+ ("heimildin", "https://heimildin.is/FGY3", "Mammoth 105 t in ten months; Iceland totals (no Orca-only tonnage): 876 t Dec 2023-Oct 2024, best year about 1,000 t, about 2,400 t since 2021; 5,000-6,000 kWh/t, write-down", "opened"),
  ("canary_mammoth", "https://www.canarymedia.com/articles/carbon-capture/worlds-largest-direct-air-capture-plant-starts-sucking-co2-from-the-sky", "36 kt, low-triple-digit millions, about $1,000/t", "opened"),
  ("canary_gen3", "https://www.canarymedia.com/articles/carbon-capture/co2-removal-leader-climeworks-says-new-tech-can-halve-costs-energy-use", "about $1,000/t now; next generation claims", "opened"),
  ("energyconnects", "https://www.energyconnects.com/news/renewables/2026/september/carbon-removal-pioneer-climeworks-increases-co2-capture-sixfold/", "675 t; BNEF 4.5 Mt/y by 2035, many unlikely", "opened"),
@@ -480,7 +484,7 @@ S = [
  ("orca_bloomberg", "https://www.bloomberglinea.com/2021/09/12/worlds-largest-carbon-sucking-plant-starts-making-tiny-dent-in-emissions/", "Orca cost $10-15m incl. construction, site development and storage (operator); second session", "opened"),
  ("ogj_stratos", "https://www.ogj.com/energy-transition/news/55361290/oxys-1pointfive-expects-stratos-dac-plant-online-in-second-quarter-2026", "designed for up to 500,000 t/y when fully operational, two phases; three wells; second session", "opened"),
  ("heirloom_release", "https://www.opportunitylouisiana.gov/news/heirloom-carbon-technologies-announces-475-million-investment-to-establish-north-americas-second-direct-air-capture-facility-in-louisiana", "$475m first phase, first facility, about 17,000 t/y; second session", "opened"),
- ("search_only", "web search summaries, 1 Jan 2027", "Octavia, CarbonBox, Aramco 12 t/y, Orca annual limit, Project Bison pause, Heirloom about $1,000/t: all [U]", "search summary only"),
+ ("search_only", "web search summaries, 1 Jan 2027", "Octavia, CarbonBox, Aramco 12 t/y, Project Bison pause, Heirloom about $1,000/t: all [U]", "search summary only"),
  ("sibling_reconciliations", "../replication/reconcile_machine/quote.csv and ../replication/reconcile_amine/quote.csv", "every 'line:' cell", "opened"),
  ("ancillary", "../replication/ancillary/README.md", "storage chain and registry fees", "opened"),
  ("levers_learning", "../levers/learning/README.md", "learning rates 5-19 % capital", "opened"),

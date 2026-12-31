@@ -1,0 +1,27 @@
+key,url,what_was_read,date_opened,status
+nunes2020,https://iopscience.iop.org/article/10.1088/1748-9326/ab76db,abstract and sections 3-5 through a fetch tool: 35 / 57 / nearly 80 % re-cleared within 5 / 10 / 20 years; half-life 8 years; 10-20 % of 21-32 year cohorts left; 18 % of Acre's deforested area in secondary vegetation; supplement not opened,2027-01-01,opened
+nunes_copy,https://typeset.io/pdf/unmasking-secondary-vegetation-dynamics-in-the-brazilian-40vt1aup8i.pdf,empty response (HTTP 202),2027-01-01,could_not_open
+smith2020,https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1126687/1/gcb.15352-2020.pdf,methods and results: median age 7 years; 60.6 % of mapped secondary forest cleared again by 2017; no state figures found,2027-01-01,opened
+wang2020,https://eprints.whiterose.ac.uk/156696/1/2.manuscript_NatureSustain_accepted%20%28002%29.pdf,accepted manuscript: loss rate falls with age (youngest over five times the oldest); supplement with the rates not read,2027-01-01,opened
+schwartz2017,https://uriartelab.e3b.columbia.edu/sites/uriartelab.e3b.columbia.edu/files/content/Research%20Publications/2017/Schwartz_2017_Environ._Res._Lett._12_074023.pdf,"methods, results, figure 3 (yearly clearing probability by age, read by eye)",2027-01-01,opened
+schwartz2020,https://par.nsf.gov/servlets/purl/10172051,Latin America reversals of reforestation; introduction; not used for a number,2027-01-01,opened
+reid2018,https://datadryad.org/dataset/doi:10.5061/dryad.31vb2c3,"abstract: 50 % recleared within 20 years, 85 % within 54; data files not downloaded",2027-01-01,opened
+reid_repo,https://mdsoar.org/items/ab1fddbb-03b1-432c-8777-9b1a9f49f82a,HTTP 400,2027-01-01,could_not_open
+piffer_erl,https://uriartelab.e3b.columbia.edu/sites/uriartelab.e3b.columbia.edu/files/content/Research%20Publications/2022/Piffer_2022_Environ._Res._Lett._17_045009%20TURNOVER%20RATES.pdf,Table 3 and results: two thirds of 4.47 Mha regrowth persisted to 2019; ephemeral mean age 7.9 years,2027-01-01,opened
+piffer_gcb,https://uriartelab.e3b.columbia.edu/sites/uriartelab.e3b.columbia.edu/files/content/Research%20Publications/2021/Global%20Change%20Biology%20-%202021%20-%20Piffer%20-%20Ephemeral%20forest%20regeneration%20limits%20carbon%20sequestration%20potential%20in%20the.pdf,searched; not used for a number,2027-01-01,opened
+heinrich,https://www.nature.com/articles/s41467-021-22050-1.pdf,fire affected 29.2 % of secondary forest plots; burnt and recleared stands regrow more slowly,2027-01-01,opened
+bousfield2025,https://eprints.whiterose.ac.uk/id/eprint/229160/1/s41559-025-02721-8.pdf,introduction: over half of regrowth cleared within 20 years in regional studies; old regrowth scarce in Africa; context only,2027-01-01,opened
+uganda_after,https://documents1.worldbank.org/curated/en/867301589223292444/pdf/Evaluating-the-permanence-of-forest-conservation-following-the-end-of-payments-for-environmental-services-in-Uganda.pdf,"sections 6-7 and Table 3: yearly tree loss 2.8 vs 6.0 % while paid, 7.4 vs 8.3 % after; check: only 32 % of eligible owners in paid villages enrolled, so these are whole-village rates",2027-01-01,opened
+ecuador_sb,https://pmc.ncbi.nlm.nih.gov/articles/PMC7431125/,"first 100,000 characters: yearly loss 0.15 vs 0.67 % while paid, 0.43 vs 1.06 % during suspension; check: matched estimate -0.51 points a year while paid; USD 30/ha for the first 50 ha",2027-01-01,opened
+crp2025,https://ageconsearch.umn.edu/nanna/record/360765/files/75199_103891_105300_75199_103891_105300_CRP_trees_AAEA_041425.pdf,"conference paper: Table 3, Table A1 (tree effect .097 .082 .084 .076 .053 by years since offer)",2027-01-01,opened
+gfg2024,https://storage.pardot.com/153411/17218463816omlwrIw/Zhang_WP24PZ1.pdf,"Lincoln Institute working paper (publisher's link): sections on planted forest, Table 4, Figure 10; 37 % still forest after 18 years",2027-01-01,opened
+gfg_survey,https://ccap.pku.edu.cn/docs/2018-04/20180406191510377742.pdf,survey: 34 % (Guizhou) and 29 % (Ningxia) intended to reconvert if payments stopped; intentions only,2027-01-01,opened
+coleman2021,https://conservancy.umn.edu/server/api/core/bitstreams/ebef74c7-2559-47d1-b26d-e8a1d1632a22/content,"abstract and results: 430 plantations, no gain in canopy cover",2027-01-01,opened
+banin2023,https://www.abdn.ac.uk/news/16531/,"university release: planted saplings dead 18 % at 1 year, 44 % at 5 years",2027-01-01,opened
+pagiola2016,https://pmc.ncbi.nlm.nih.gov/articles/PMC4773100,browser check,2027-01-01,could_not_open
+chiapas2023,https://pmc.ncbi.nlm.nih.gov/articles/PMC10724165/,browser check,2027-01-01,could_not_open
+carrilho2022,https://hal.inrae.fr/hal-03614704/document,bot check,2027-01-01,could_not_open
+transamazon_sd,https://www.sciencedirect.com/science/article/abs/pii/S0921800922002300,HTTP 403,2027-01-01,could_not_open
+fagan2024,https://link.springer.com/content/pdf/10.1038/s43247-024-01437-0.pdf,client challenge page,2027-01-01,could_not_open
+fd,../forest_design/README.md,"sibling note, script and CSVs: model and all inputs other than the loss inputs",2027-01-01,sibling note read
+ordonez_fd,../forest_design/sources.csv,"Costa Rica clearing down 87 %: taken from the sibling note, not re-opened",2027-01-01,sibling note read

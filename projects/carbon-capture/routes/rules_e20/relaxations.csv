@@ -27,7 +27,7 @@ wastewater,"value of acid not used: hydrochloric acid, 31 %, at $21.3/t at a Chi
 "Wastewater, 200,000 t/y works","acid not used, thousand equivalents per expected net t",49.0,"1,000 eq",consent_e20/thresholds.csv; saved only if consent is given and the acid is not an unavoidable by-product (15 % chance it is),D on N
 "Wastewater, 200,000 t/y works","acid price at which expected cost, acid credited, is $20",0.729,"USD per 1,000 equivalents",this script,D on N
 "Wastewater, 200,000 t/y works",the same as a price of 33 % hydrochloric acid,6.60,USD/t of 33 % acid,this script,D on N
-"Wastewater, 700,000 t/y works (PAPER)","strict rules, unchanged",20.1,USD/net t,consent_e20 model; 17.8 at the earlier consent weights,D on N
+"Wastewater, 700,000 t/y works (PAPER)",strict rules,20.1,USD/net t,consent_e20 model; 17.8 at the earlier consent weights,D on N
 "Wastewater, one works (PAPER)","size for an expected USD 20, strict rules",1060000,t CO2-eq/y,consent_e20/thresholds.csv,N
 "Ethanol CO2, Red Trail",check: strict figure rebuilt here against the note's,78.6 against 78.6,USD/net t,"hub_e20/options.csv, 1a",agrees
 "Ethanol CO2, Red Trail",t stored per net t,1.14,t/t,hub_e20 model,D on N
@@ -44,20 +44,34 @@ wastewater,"value of acid not used: hydrochloric acid, 31 %, at $21.3/t at a Chi
 "Ethanol CO2, Red Trail",strict figure in the other rebuild,74.7,USD/net t,replication/fermentation/README.md,N
 "Ethanol CO2, ADM Decatur",only new spending counted at a plant already built: each added tonne,22.8,USD/net t,hub_e20/totals.csv; not one of the nine rules,N
 "Ethanol CO2, plants examined",tonnes that can count as removal after fuel claims,0.458-0.963,Mt/y,hub_e20/totals.csv; its checker warns the lower end could be near zero,N
-"Forest, far-west Acre (Jurua), designed",check: strict figure rebuilt here against the note's,36.7 against 36.7,USD/net t,"forest_design/sites.csv, Acre far west",agrees
-"Forest, far-west Acre (Jurua), designed","owner premium left out (a transfer, not a resource)",35.4,USD/net t,forest_design model,D on N
-"Forest, far-west Acre (Jurua), designed, renewed 1,000 years",check: strict figure rebuilt here against the note's,56.5 against 56.5,USD/net t,"forest_design/renewal.csv, variant C at 3 % real, lower figure",agrees
-"Forest, all Acre, designed",check: strict figure rebuilt here against the note's,48.2 against 48.2,USD/net t,"forest_design/sites.csv, Acre, all degraded pasture",agrees
-"Forest, all Acre, designed","owner premium left out (a transfer, not a resource)",45.2,USD/net t,forest_design model,D on N
-"Forest, cheapest modeled land",check: strict figure rebuilt here against the note's,21.6 against 21.6,USD/net t,"forest_design/sites.csv, PAPER",agrees
-"Forest, cheapest modeled land","owner premium left out (a transfer, not a resource)",20.7,USD/net t,forest_design model,D on N
-"Forest, cheapest modeled land, renewed 1,000 years",check: strict figure rebuilt here against the note's,37.7 against 37.7,USD/net t,"forest_design/renewal.csv, variant C at 3 % real, lower figure",agrees
+"Forest, far-west Acre (Jurua), designed, before measured survival",check: strict figure rebuilt here against the note's,36.7 against 36.7,USD/net t,"forest_design/sites.csv, Acre far west",agrees
+"Forest, far-west Acre (Jurua), designed, typical conditions with the old loss",check: strict figure rebuilt here against the note's,20.6 against 20.6,USD/net t,"forest_design typical case, rebuilt with standing.py's function",agrees
+"Forest, far-west Acre (Jurua), designed, expected with the old loss",check: strict figure rebuilt here against the note's,36.7 against 36.7,USD/net t,"forest_design/sites.csv, rebuilt with standing.py's function",agrees
+"Forest, far-west Acre (Jurua), designed, measured survival",check: strict figure rebuilt here against the note's,44.9 against 44.9,USD/net t,"standing_e20/results.csv, headline",agrees
+"Forest, far-west Acre (Jurua), designed",typical-conditions yearly loss on paid land,0.0200,share a year,"standing_e20/standing.py, modes of M and HU",D on N
+"Forest, far-west Acre (Jurua), designed","owner premium left out (a transfer, not a resource)",43.3,USD/net t,standing_e20 model,D on N
+"Forest, far-west Acre (Jurua), designed, renewed 1,000 years, before measured survival",check: strict figure rebuilt here against the note's,56.5 against 56.5,USD/net t,"forest_design/renewal.csv, variant C at 3 % real, lower figure",agrees
+"Forest, far-west Acre (Jurua), designed, renewed 1,000 years",check: strict figure rebuilt here against the note's,66.7 against 66.7,USD/net t,"standing_e20/family.csv, carry, low end",agrees
+"Forest, all Acre, designed, before measured survival",check: strict figure rebuilt here against the note's,48.2 against 48.2,USD/net t,"forest_design/sites.csv, Acre, all degraded pasture",agrees
+"Forest, all Acre, designed, typical conditions with the old loss",check: strict figure rebuilt here against the note's,29.7 against 29.7,USD/net t,"forest_design typical case, rebuilt with standing.py's function",agrees
+"Forest, all Acre, designed, expected with the old loss",check: strict figure rebuilt here against the note's,48.2 against 48.2,USD/net t,"forest_design/sites.csv, rebuilt with standing.py's function",agrees
+"Forest, all Acre, designed, measured survival",check: strict figure rebuilt here against the note's,58.4 against 58.4,USD/net t,"standing_e20/results.csv, headline",agrees
+"Forest, all Acre, designed",typical-conditions yearly loss on paid land,0.0200,share a year,"standing_e20/standing.py, modes of M and HU",D on N
+"Forest, all Acre, designed","owner premium left out (a transfer, not a resource)",54.8,USD/net t,standing_e20 model,D on N
+"Forest, cheapest modeled land, before measured survival",check: strict figure rebuilt here against the note's,21.6 against 21.6,USD/net t,"forest_design/sites.csv, PAPER",agrees
+"Forest, cheapest modeled land, typical conditions with the old loss",check: strict figure rebuilt here against the note's,12.2 against 12.2,USD/net t,"forest_design typical case, rebuilt with standing.py's function",agrees
+"Forest, cheapest modeled land, expected with the old loss",check: strict figure rebuilt here against the note's,21.6 against 21.6,USD/net t,"forest_design/sites.csv, rebuilt with standing.py's function",agrees
+"Forest, cheapest modeled land",typical-conditions yearly loss on paid land,0.0200,share a year,"standing_e20/standing.py, modes of M and HU",D on N
+"Forest, cheapest modeled land","owner premium left out (a transfer, not a resource)",25.3,USD/net t,standing_e20 model,D on N
+"Forest, cheapest modeled land, renewed 1,000 years, before measured survival",check: strict figure rebuilt here against the note's,37.7 against 37.7,USD/net t,"forest_design/renewal.csv, variant C at 3 % real, lower figure",agrees
+"Forest, cheapest modeled land, renewed 1,000 years",check: strict figure rebuilt here against the note's,43.6 against 43.7,USD/net t,"standing_e20/family.csv, carry, low end",agrees
 "Forest, Humbo (Ethiopia, real programme)","Humbo, Ethiopia: land and labor free, no later loss",19.0,USD/net t,forest_design/programmes.csv,N
 "Forest, Humbo (Ethiopia, real programme)","Humbo: land at rent, labor at local wages, World Bank preparation cost, no later loss",33.0,USD/net t,forest_design/programmes.csv,N
 "Forest, Humbo (Ethiopia, real programme)","Humbo: same, and only carbon still standing 30 years after the start",46.7,USD/net t,forest_design/programmes.csv,N
 "Forest, Humbo (Ethiopia, real programme)","Humbo: forecast for all 30 years at the same pace, costs and tonnes both discounted",47.1,USD/net t,forest_design/programmes.csv,N
 "Forest, Khasi Hills (India, real programme)","land and labor free, no later loss",19.2,USD/net t,forest_design/programmes.csv,N
 "Forest, Humbo, Ethiopia, real programme",check: strict figure rebuilt here against the note's,47.1 against 47.1,USD/net t,"forest_design/programmes.csv, 30-year forecast row",agrees
+"Forest, Humbo, Ethiopia, real programme",forecast before measured survival (loss 1.5 %/y),47.1,USD/net t,forest_design/programmes.csv,D on N
 "Slurry, Kansas salt caverns, 1,000-year class required",check: strict figure rebuilt here against the note's,836 against 840,USD/net t,slurry_e20/results.csv,agrees
 "Slurry, Kansas salt caverns, any class",check: strict figure rebuilt here against the note's,420 against 420,USD/net t,slurry_e20/results.csv,agrees
 "Slurry, Kansas salt caverns",disposal fee per wet t that would bring any-class cost to $20,106,USD/wet t,this script; no such fee is published,D on N
@@ -69,13 +83,16 @@ Slash piles buried,pile burning no longer paid,7.26,USD/bone-dry t,"redteam/redt
 Wood buried in clay vaults,check: strict figure rebuilt here against the note's,158 against 157,USD/net t,"expected/results.csv, wood",agrees
 Field biochar,check: strict figure rebuilt here against the note's,151 against 150,USD/net t,"expected/results.csv, char",agrees
 waste lime,burial fee no longer paid,4.03-5.56,USD/t,"evidence/carbide_sites/README.md line on Yinglite, 29-40 yuan/t at 7.2 yuan per USD; another site, and most of that slag is now used",D on S and A
+waste lime,idle stocks of reactive lime documented,none; no named site at or below $100 expected,text,idle_lime_e20/README.md; paper rows here are unchanged,N
 "Waste lime spread thinly, humid",check: strict figure rebuilt here against the note's,109 against 109,USD/net t,"expected/results.csv, lime_wet",agrees
 "Waste lime spread thinly, humid",wet lime used per net t,8.93,t/t,model's own cake or slurry,D on N
 "Waste lime spread thinly, dry (Wuhai)",check: strict figure rebuilt here against the note's,162 against 162,USD/net t,"expected/results.csv, lime_dry",agrees
 "Waste lime spread thinly, dry (Wuhai)",wet lime used per net t,14.7,t/t,model's own cake or slurry,D on N
 "Waste lime in pools, humid",check: strict figure rebuilt here against the note's,154 against 154,USD/net t,"expected/results.csv, pool_wet",agrees
 "Waste lime in pools, humid",wet lime used per net t,2.88,t/t,model's own cake or slurry,D on N
-"Capture machine, typical conditions",check: strict figure rebuilt here against the note's,249 against 249,USD/net t,"replication/reconcile_machine/quote.csv, central all-in",agrees
+"Capture machine, first large plant",check: strict figure rebuilt here against the note's,916 against 916,USD/net t,"machines_e20/results.csv, expected",agrees
+"Capture machine, mature plant, paper",check: strict figure rebuilt here against the note's,289 against 289,USD/net t,"machines_e20/results.csv, expected",agrees
+"Capture machine, first large plant",central inputs with the plant running (not as designed),753,USD/net t,"machines_e20/results.csv, central",D on N
 "Capture machine, solid amine",typical conditions,371,USD/net t,replication/reconcile_amine via INDEX.md,N
 "Farm microbes, cost per hectare",check: strict figure rebuilt here against the note's,79.5 against 79.6,USD/net t,"microbial/fieldcheck/e20.csv, base, cost_usd_ha",agrees
 Farm microbes,check: strict figure rebuilt here against the note's,1030 against 1030,USD/net t,"microbial/fieldcheck/e20.csv, base",agrees
@@ -131,34 +148,34 @@ Farm microbes,"farmer payment inside the strict cost, a transfer",270,USD/net t,
 "Ethanol CO2, best design at Marquis",7 literal flat 3 % a year,28.2,USD/net t,hub_e20 model rerun,D on N
 "Ethanol CO2, best design at Marquis",8 typical conditions,31.8,USD/net t,hub_e20 model rerun,D on N
 "Ethanol CO2, best design at Marquis",5 after policy or market payment,-56.0,USD/net t,"US storage credit, $85 per t stored, claims_e20",TRANSFER
-"Forest, far-west Acre (Jurua), designed",strict rules,36.7,USD/net t,forest_design model rerun,D on N
-"Forest, far-west Acre (Jurua), designed",6 no registry or third-party fee,36.4,USD/net t,forest_design model rerun,D on N
-"Forest, far-west Acre (Jurua), designed","7 capital at 3 % real, 30 years",29.8,USD/net t,forest_design model rerun,D on N
-"Forest, far-west Acre (Jurua), designed",8 typical conditions,20.6,USD/net t,forest_design model rerun,D on N
-"Forest, far-west Acre (Jurua), designed",5 after policy or market payment,19.7,USD/net t,"forest credit average, claims_e20 (about 17)",TRANSFER
-"Forest, Jurua, renewed 1,000 years by a fund",strict rules,56.5,USD/net t,forest_design model rerun,D on N
-"Forest, Jurua, renewed 1,000 years by a fund",6 no registry or third-party fee,56.1,USD/net t,forest_design model rerun,D on N
-"Forest, Jurua, renewed 1,000 years by a fund","7 capital at 3 % real, 30 years",47.8,USD/net t,forest_design model rerun,D on N
-"Forest, Jurua, renewed 1,000 years by a fund",8 typical conditions,36.4,USD/net t,forest_design model rerun,D on N
-"Forest, all Acre, designed",strict rules,48.2,USD/net t,forest_design model rerun,D on N
-"Forest, all Acre, designed",6 no registry or third-party fee,47.9,USD/net t,forest_design model rerun,D on N
-"Forest, all Acre, designed","7 capital at 3 % real, 30 years",41.1,USD/net t,forest_design model rerun,D on N
-"Forest, all Acre, designed",8 typical conditions,29.7,USD/net t,forest_design model rerun,D on N
-"Forest, all Acre, designed",5 after policy or market payment,31.2,USD/net t,"forest credit average, claims_e20 (about 17)",TRANSFER
-"Forest, cheapest modeled land",strict rules,21.6,USD/net t,forest_design model rerun,D on N
-"Forest, cheapest modeled land",6 no registry or third-party fee,21.4,USD/net t,forest_design model rerun,D on N
-"Forest, cheapest modeled land","7 capital at 3 % real, 30 years",17.7,USD/net t,forest_design model rerun,D on N
-"Forest, cheapest modeled land",8 typical conditions,12.2,USD/net t,forest_design model rerun,D on N
-"Forest, cheapest modeled land",5 after policy or market payment,4.65,USD/net t,"forest credit average, claims_e20 (about 17)",TRANSFER
-"Forest, cheapest modeled land, renewed 1,000 years by a fund",strict rules,37.7,USD/net t,forest_design model rerun,D on N
-"Forest, cheapest modeled land, renewed 1,000 years by a fund",6 no registry or third-party fee,37.3,USD/net t,forest_design model rerun,D on N
-"Forest, cheapest modeled land, renewed 1,000 years by a fund","7 capital at 3 % real, 30 years",32.8,USD/net t,forest_design model rerun,D on N
-"Forest, cheapest modeled land, renewed 1,000 years by a fund",8 typical conditions,25.6,USD/net t,forest_design model rerun,D on N
-"Forest, Humbo, Ethiopia, real programme",strict rules,47.1,USD/net t,forest_design model rerun,D on N
-"Forest, Humbo, Ethiopia, real programme",6 no registry or third-party fee,47.1,USD/net t,forest_design model rerun,D on N
-"Forest, Humbo, Ethiopia, real programme","7 capital at 3 % real, 30 years",47.1,USD/net t,forest_design model rerun,D on N
-"Forest, Humbo, Ethiopia, real programme",8 typical conditions,38.4,USD/net t,forest_design model rerun,D on N
-"Forest, Humbo, Ethiopia, real programme",5 after policy or market payment,30.1,USD/net t,lowest forest credit in claims_e20 to average (9.12-17); average used,TRANSFER
+"Forest, far-west Acre (Jurua), designed",strict rules,44.9,USD/net t,standing_e20 model rerun,D on N
+"Forest, far-west Acre (Jurua), designed",6 no registry or third-party fee,44.6,USD/net t,standing_e20 model rerun,D on N
+"Forest, far-west Acre (Jurua), designed","7 capital at 3 % real, 30 years",35.7,USD/net t,standing_e20 model rerun,D on N
+"Forest, far-west Acre (Jurua), designed",8 typical conditions,23.4,USD/net t,standing_e20 model rerun,D on N
+"Forest, far-west Acre (Jurua), designed",5 after policy or market payment,27.9,USD/net t,"forest credit average, claims_e20 (about 17)",TRANSFER
+"Forest, Jurua, renewed 1,000 years by a fund",strict rules,66.7,USD/net t,forest_design model rerun,D on N
+"Forest, Jurua, renewed 1,000 years by a fund",6 no registry or third-party fee,66.3,USD/net t,forest_design model rerun,D on N
+"Forest, Jurua, renewed 1,000 years by a fund","7 capital at 3 % real, 30 years",55.2,USD/net t,forest_design model rerun,D on N
+"Forest, Jurua, renewed 1,000 years by a fund",8 typical conditions,39.9,USD/net t,forest_design model rerun,D on N
+"Forest, all Acre, designed",strict rules,58.4,USD/net t,standing_e20 model rerun,D on N
+"Forest, all Acre, designed",6 no registry or third-party fee,58.1,USD/net t,standing_e20 model rerun,D on N
+"Forest, all Acre, designed","7 capital at 3 % real, 30 years",48.9,USD/net t,standing_e20 model rerun,D on N
+"Forest, all Acre, designed",8 typical conditions,33.4,USD/net t,standing_e20 model rerun,D on N
+"Forest, all Acre, designed",5 after policy or market payment,41.4,USD/net t,"forest credit average, claims_e20 (about 17)",TRANSFER
+"Forest, cheapest modeled land",strict rules,26.4,USD/net t,standing_e20 model rerun,D on N
+"Forest, cheapest modeled land",6 no registry or third-party fee,26.1,USD/net t,standing_e20 model rerun,D on N
+"Forest, cheapest modeled land","7 capital at 3 % real, 30 years",21.2,USD/net t,standing_e20 model rerun,D on N
+"Forest, cheapest modeled land",8 typical conditions,13.8,USD/net t,standing_e20 model rerun,D on N
+"Forest, cheapest modeled land",5 after policy or market payment,9.40,USD/net t,"forest credit average, claims_e20 (about 17)",TRANSFER
+"Forest, cheapest modeled land, renewed 1,000 years by a fund",strict rules,43.6,USD/net t,forest_design model rerun,D on N
+"Forest, cheapest modeled land, renewed 1,000 years by a fund",6 no registry or third-party fee,43.2,USD/net t,forest_design model rerun,D on N
+"Forest, cheapest modeled land, renewed 1,000 years by a fund","7 capital at 3 % real, 30 years",37.1,USD/net t,forest_design model rerun,D on N
+"Forest, cheapest modeled land, renewed 1,000 years by a fund",8 typical conditions,27.9,USD/net t,forest_design model rerun,D on N
+"Forest, Humbo, Ethiopia, real programme",strict rules,59.4,USD/net t,forest_design model rerun,D on N
+"Forest, Humbo, Ethiopia, real programme",6 no registry or third-party fee,59.4,USD/net t,forest_design model rerun,D on N
+"Forest, Humbo, Ethiopia, real programme","7 capital at 3 % real, 30 years",59.4,USD/net t,forest_design model rerun,D on N
+"Forest, Humbo, Ethiopia, real programme",8 typical conditions,44.6,USD/net t,forest_design model rerun,D on N
+"Forest, Humbo, Ethiopia, real programme",5 after policy or market payment,42.4,USD/net t,lowest forest credit in claims_e20 to average (9.12-17); average used,TRANSFER
 "Slurry, Kansas salt caverns",strict rules,836,USD/net t,slurry_e20 model rerun,D on N
 "Slurry, Kansas salt caverns",6 no registry or third-party fee,414,USD/net t,slurry_e20 model rerun,D on N
 "Slurry, Kansas salt caverns","7 capital at 3 % real, 30 years",404,USD/net t,slurry_e20 model rerun,D on N
@@ -212,15 +229,21 @@ Field biochar,5 after policy or market payment,14.6,USD/net t,"biochar average, 
 "Waste lime in pools, humid",8 typical conditions,124,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
 "Waste lime in pools, humid",3 avoided costs credited,138 to 143,USD/net t,strict or any-class cost less the credit; low and high price of the avoided purchase,D on N
 "Waste lime in pools, humid",5 after policy or market payment,-116,USD/net t,"enhanced weathering contracts 270-352, claims_e20; low end",TRANSFER
-Capture machine with underground storage,strict rules,259,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
-Capture machine with underground storage,6 no registry or third-party fee,256,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
-Capture machine with underground storage,"7 capital at 3 % real, 30 years",213,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
-Capture machine with underground storage,7 literal flat 3 % a year,173,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
-Capture machine with underground storage,8 typical conditions,249,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
-Capture machine with underground storage,5 after policy or market payment,58.8,USD/net t,"US credit for air capture, $180 per t stored, claims_e20",TRANSFER
-Farm microbes,strict rules,1030,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
-Farm microbes,6 no registry or third-party fee,1030,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
-Farm microbes,"7 capital at 3 % real, 30 years",971,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
-Farm microbes,7 literal flat 3 % a year,922,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
-Farm microbes,8 typical conditions,224,USD/net t,expected; replication/reconcile_machine; microbial/fieldcheck model rerun,D on N
+"Capture machine, first large plant",strict rules,916,USD/net t,machines_e20 model rerun,D on N
+"Capture machine, first large plant",6 no registry or third-party fee,912,USD/net t,machines_e20 model rerun,D on N
+"Capture machine, first large plant","7 capital at 3 % real, 30 years",736,USD/net t,machines_e20 model rerun,D on N
+"Capture machine, first large plant",7 literal flat 3 % a year,579,USD/net t,machines_e20 model rerun,D on N
+"Capture machine, first large plant",8 typical conditions,557,USD/net t,machines_e20 model rerun,D on N
+"Capture machine, first large plant",5 after policy or market payment,716,USD/net t,"US credit for air capture, $180 per t stored, claims_e20",TRANSFER
+"Capture machine, mature plant, paper",strict rules,289,USD/net t,machines_e20 model rerun,D on N
+"Capture machine, mature plant, paper",6 no registry or third-party fee,286,USD/net t,machines_e20 model rerun,D on N
+"Capture machine, mature plant, paper","7 capital at 3 % real, 30 years",238,USD/net t,machines_e20 model rerun,D on N
+"Capture machine, mature plant, paper",7 literal flat 3 % a year,194,USD/net t,machines_e20 model rerun,D on N
+"Capture machine, mature plant, paper",8 typical conditions,250,USD/net t,machines_e20 model rerun,D on N
+"Capture machine, mature plant, paper",5 after policy or market payment,89.1,USD/net t,"US credit for air capture, $180 per t stored, claims_e20",TRANSFER
+Farm microbes,strict rules,1030,USD/net t,microbial/fieldcheck model rerun,D on N
+Farm microbes,6 no registry or third-party fee,1030,USD/net t,microbial/fieldcheck model rerun,D on N
+Farm microbes,"7 capital at 3 % real, 30 years",971,USD/net t,microbial/fieldcheck model rerun,D on N
+Farm microbes,7 literal flat 3 % a year,922,USD/net t,microbial/fieldcheck model rerun,D on N
+Farm microbes,8 typical conditions,224,USD/net t,microbial/fieldcheck model rerun,D on N
 Farm microbes,5 after policy or market payment,756,USD/net t,"enhanced weathering contracts, low end, claims_e20",TRANSFER

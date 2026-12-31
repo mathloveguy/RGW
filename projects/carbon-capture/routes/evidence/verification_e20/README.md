@@ -74,3 +74,35 @@ Where a source could be opened, the sampled readings were accurate: all 37 match
 - Full record: [audit.csv](audit.csv). `python3 summary.py` rebuilds [summary.csv](summary.csv). The slurry rerun copies are kept outside the repository.
 
 **Later finding (1 Jan 2027):** The Los Angeles figures of $1,200 and $739 audited above have since been corrected to $1,120 and $699 ([slurry note](../../slurry_e20/README.md)).
+
+## Second batch (1 Jan 2027)
+
+AI desk check of 42 more figures, from notes written or changed after the first batch, chosen by how much the [summary page](../../target20/README.md) rests on them. Nothing was measured and there was no expert review. The list was written before the sources were opened ([sample2.csv](sample2.csv)). Operator tables and hub costs covered above were not repeated.
+
+| Note | Checked | Matches | Differs | Different meaning | Could not open |
+|---|---:|---:|---:|---:|---:|
+| machines_e20 | 12 | 11 | 0 | 1 | 0 |
+| consent_e20 | 7 | 6 | 0 | 1 | 0 |
+| standing_e20 | 6 | 6 | 0 | 0 | 0 |
+| idle_lime_e20 | 7 | 6 | 0 | 1 | 0 |
+| china_acid_e20 | 5 | 5 | 0 | 0 | 0 |
+| boiler_char_e20 | 3 | 2 | 1 | 0 | 0 |
+| forest_design | 2 | 1 | 0 | 0 | 1 |
+| **Total** | **42** | **37** | **1** | **3** | **1** |
+
+**No difference changes a figure on the summary page.**
+
+### Corrections for the coordinator, most important first
+
+1. **boiler_char_e20: an axis was read as a result.** The note says tests on Cuban bagasse boilers found 0-0.4 kg of carbon per kg of fly ash, "at most about 6 %" of fuel carbon. In the paper's Figure 2 ([source](https://zaguan.unizar.es/record/168412/files/texto_completo.pdf)) the measurements run from about **0.07 to 0.30**; 0.4 is the top of the graph. That is about **1-4 % of fuel carbon**. The note's retuned-grate share (mode 5 %, up to 12 %) is therefore above every test. A rerun of a scratch copy with the share limited to 1 / 2.5 / 3.7 % (other inputs unchanged) gives, for the retuned grate, central $97 to **$747** and expected $168 to **no net removal**. The carried $134 (pyrolyser) does not change. The limit is strict: a grate run with less air than tested might keep more, but nothing read shows it. Fix the README bullet, the basis text in `inputs.csv` and the script.
+2. **machines_e20: Orca's tonnes are Climeworks' Iceland total.** The 876 t (December 2023 to October 2024), "about 860 t a year" and the best year of about 1,000 t include Mammoth from May 2024 ([source](https://heimildin.is/FGY3)). Orca alone is lower, so its as-run cost of $1,200-2,600 is somewhat favorable. Orca is not in the expected machine cost.
+3. **consent_e20: the Winnington flow.** 20,000 m³ a day is the limit on the whole outfall, which also carries cooling and other water, not on the distiller liquor. Those limits give way once soda ash production ends (2014), consistent with the note's "2007-14".
+4. **idle_lime_e20/second and the sentence in the check: Gamsenried.** The federal page says the deposited wastes were mostly calcium hydroxide, and separately that about 3 million m³ of material is contaminated. It does not call the 3 million m³ mostly hydroxide. The priced 1.5 million m³ is unaffected.
+
+**Worth adding, not an error:** the ministry portal shows the review of the Rosignano permit (filed 15 December 2026) with a public comment deadline printed as 14/01/2026, evidently **14 January 2027**. Commenting is the owner's decision.
+
+**Could not open:** the CDM registry entry for Humbo's 181,650 t. It refused an earlier session and was not retried, so the Humbo $19 / $33 / $47 still rest on a search extract.
+
+Every other figure matched, including the STRATOS, Mammoth and Heirloom figures, the learning rates, the Rosignano pH rule and solids cap, the regrowth survival and payment-study rates, the waste-lime tonnages and all four 2026 acid awards. The Ecuador figures were read through PubMed: according to PubMed, the article reports 0.15 against 0.67 % a year while payments ran and 0.43 against 1.06 % while suspended ([DOI](https://doi.org/10.1016/j.worlddev.2020.105124)).
+
+**Method and limits.** One attempt per page, no retries or mirrors, no data files or data services. Only the opening lines of the STRATOS cost article are free. Full record: [audit2.csv](audit2.csv). `python3 summary.py` rebuilds [summary2.csv](summary2.csv); two runs were identical. The boiler rerun copies are outside the repository.

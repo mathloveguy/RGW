@@ -7,7 +7,7 @@ paper_works_that_passes_net_after_losses_t_per_yr,374000,effluent_sites threshol
 paper_works_that_passes_with_clean_consent_t_per_yr,200000,"[C] 19.9; same as effluent_sites' 123,000 net t/y"
 paper_works_200k_clean_consent_expected,19.9,"[C], 15% acid leakage kept"
 paper_works_600k_expected,20.0,[C]
-rosignano_after_not_a_plain_no,480,"[C] consent then 7.5% clean, 42.5% with conditions, 50% refused"
+rosignano_after_not_a_plain_no_earlier_odds,480,"[C] consent then 7.5% clean, 42.5% with conditions, 50% refused"
 paper_works_200k_after_not_a_plain_no,47.4,[C]
 soda_ash_output_needed_for_600k_low_Mt,7.3,"[D] 600,000 / (4.3 Mt / 52 Mt), effluent_sites world ceiling, high reading"
 soda_ash_output_needed_for_600k_typical_Mt,28,"[D] 600,000 / (1.1 Mt / 52 Mt), typical reading"
@@ -45,14 +45,25 @@ lowest_plausible_fermentation_2035_high,37,replication/fermentation
 rebase_durable_low,50,coordinator brief: re-based durable target
 rebase_durable_high,80,coordinator brief: re-based durable target
 paper_forest_share_of_draws_le20,0.299,replication/reconcile_forest settled.csv
-forest_documented_acre_expected,63.0,replication/reconcile_forest
-forest_documented_para_expected,96.2,replication/reconcile_forest
+forest_documented_acre_expected,76.5,standing_e20 family.csv; 63.0 before measured survival
+forest_documented_acre_range_low,54,"standing_e20 family.csv, ratio 0.13"
+forest_documented_acre_range_high,107,"standing_e20 family.csv, ratio 0.47"
+forest_programmes_year30_if_paid_low,52,standing_e20 family.csv; later payment not priced
+forest_programmes_year30_if_paid_high,100,standing_e20 family.csv; later payment not priced
+forest_programmes_year30_payment_stops_low,83,standing_e20 family.csv
+forest_programmes_year30_payment_stops_high,176,standing_e20 family.csv
+forest_jurua_no_clearing,24.2,standing_e20 results.csv
+rosignano_after_not_a_plain_no_settled,578,[C2] odds then 35% lasting consent
+rosignano_at_high_consent_odds,500,consent_e20 thresholds.csv
+china_documented_acid_purchase_low_co2eq,56600,"china_acid_e20; a treatment reagent, none shown releasable"
+keqiao_all_acid_one_works_co2eq,129000,china_acid_e20
+forest_documented_para_expected,117,standing_e20 family.csv; 96.2 before measured survival
 forest_real_programmes_low,11,replication/reconcile_forest
 forest_real_programmes_high,31,replication/reconcile_forest; partial costs
-forest_programmes_all_in_low,45,forest_design; year-30 basis
-forest_programmes_all_in_high,83,forest_design; year-30 basis
-forest_best_design_documented_acre,48.2,forest_design sites.csv
-forest_best_design_jurua_area_derived,36.7,forest_design sites.csv
+forest_programmes_all_in_low,45,forest_design; year-30 basis; before measured survival
+forest_programmes_all_in_high,83,forest_design; year-30 basis; before measured survival
+forest_best_design_documented_acre,58.4,standing_e20 results.csv
+forest_best_design_jurua_area_derived,44.9,standing_e20 results.csv
 adm_rebuilt_expected,75.0,hub_e20 options.csv 1c
 adm_rebuilt_p10,66.5,hub_e20
 adm_rebuilt_p90,85.3,hub_e20
@@ -63,20 +74,38 @@ no_documented_supply_at_or_below,60,hub_e20 supply.csv
 pipeline_tariff_transport_only,12.72,hub_e20; Texas tariff
 best_design_expected,47.2,"hub_e20 3, Marquis, unbuilt"
 best_design_every_saving,35.7,hub_e20 7b
-alkali_needed_for_20_co2eq,905000,alkali_bound
-alkali_needed_for_20_net_equivalent,602000,alkali_bound
+alkali_needed_for_20_co2eq,1060000,consent_e20 thresholds.csv
+alkali_needed_for_20_net_equivalent,705000,"[D] 1,060,000 x 0.665"
 alkali_needed_for_20_consent_held_co2eq,299000,alkali_bound
 alkali_needed_for_20_consent_held_net_equivalent,199000,alkali_bound
-alkali_needed_for_50_co2eq,289000,alkali_bound
-acid_98pct_sulfuric_for_20_Mt,1.03,alkali_bound
-acid_33pct_hydrochloric_for_20_Mt,2.27,alkali_bound
+alkali_needed_for_50_co2eq,342000,consent_e20 thresholds.csv
+alkali_needed_for_100_co2eq,152000,consent_e20 thresholds.csv
+forest_acre_range_low,42,standing_e20 README
+forest_acre_range_high,82,standing_e20 README
+forest_jurua_range_low,31,standing_e20 README
+forest_jurua_range_high,63,standing_e20 README
+forest_acre_no_clearing,32.5,standing_e20 results.csv
+rosignano_expected_settled,605,consent_e20 expected.csv
+rosignano_range_low,500,consent_e20
+rosignano_range_high,1130,consent_e20
+rosignano_any_lasting_consent,476,"consent_e20 thresholds.csv, sites that proceed"
+largest_china_acid_ceiling_co2eq,73700,china_acid_e20
+china_chance_of_works_at_50_size,0.002,"china_acid_e20, [A]; was 0.03"
+idle_lime_candidates,50,idle_lime_e20
+idle_lime_countries,17,idle_lime_e20
+qingzhen_listed_Mt,3.1,idle_lime_e20
+qingzhen_expected,276,idle_lime_e20
+qingzhen_with_every_permission,240,idle_lime_e20
+qingzhen_with_box_trial_not_e20,123,idle_lime_e20
+paper_works_100k_expected_settled,101,consent_e20 thresholds.csv; the about-100 paper case
+qingzhen_expected_checker_chances,614,idle_lime_e20 results.csv variant
 ceiling_alumina_co2eq,576000,alkali_bound
 ceiling_soda_ash_co2eq,377000,alkali_bound
 ceiling_textile_cluster_co2eq,317000,alkali_bound
 alkali_needed_for_20_lowest_site_costs_one_works,337000,"alkali_bound, settled lowest site costs"
 slurry_expected_paper,333,slurry_e20
 fermentation_floor_1Mt_every_input_best,17.9,hub_e20
-slurry_expected_la_today,1200,slurry_e20
+slurry_expected_la_today,1120,slurry_e20
 slurry_haul_injection_limit_per_wet_t_expected_20,1.3,slurry_e20
 rebase_short_low,20,coordinator brief: re-based short-lived target
 rebase_short_high,30,coordinator brief: re-based short-lived target

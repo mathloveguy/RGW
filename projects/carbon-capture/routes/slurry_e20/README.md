@@ -128,3 +128,9 @@ Run `python3 -B slurry_e20.py`; it writes every CSV here except `sources.csv`.
 **For the summary page:** Pumping organic waste slurry underground is real but expected to cost $739 to $1,200 a net tonne where documented, or $420 to $839 if any storage class counts, and its 1,000-year storage is not proven.
 
 **Later finding (1 Jan 2027):** The figures to quote are $840 (Kansas), $1,120 (Los Angeles today) and $699 (enlarged, never reached), or $420, $786 and $490 if any storage class counts. The '$739 to $1,200' and '$420 to $839' in the summary-page sentence above are superseded.
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- (1 Jan 2027 session) **Another biomass candidate.** *Corrected, 1 January 2027:* char kept from boilers that already burn surplus residue (class B, not durable removal from ordinary air) is expected to cost about $134 a net tonne with a pyrolyser added beside the boiler; retuning the boiler's own grate gives no net removal in expectation ([boiler char note](../boiler_char_e20/README.md)).

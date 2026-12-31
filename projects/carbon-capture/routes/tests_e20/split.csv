@@ -3,10 +3,13 @@ route,class,documented_site,expected_now,p10_of_draws,expected_if_named_unknown_
 "Fermentation CO2, Nebraska plants on a pipeline","A (plant CO2, not air)",yes; tonnage not reported,68.2,58.4,,,37.5,pipeline tariff read; storage fee still assumed; not recomputed,,,,,,"hub_e20 options.csv 1e; best = before any fee, totals.csv"
 "Fermentation CO2, Marquis, very large plant","A (plant CO2, not air)",permit stayed; unbuilt,47.2,37.4,40.7,6.5,35.7,permit extended past six years,75%,"25% not extended, judged [N]",no,yes,yes,"hub_e20 options.csv 3 and 7b, totals.csv"
 Fermentation CO2 into Kansas disposal water,"A (plant CO2, not air)",wells yes; project no,118,96,118,0,36,permission granted (counting built projects only),60%,"note's 40% refusal, judged [N]",no,no,no,sweep_e20
-"Wastewater, Rosignano: any consent",A,works yes; load inferred,497,592,433,64,27,"consent, clean or with costly conditions",20%,"3% clean + 17% with conditions, judged [N]",no,no,no,effluent_sites expected.csv
-"Wastewater, Rosignano: clean consent",A,works yes; load inferred,497,592,176,321,27,unconditional consent,3%,judged [N],no,no,no,effluent_sites expected.csv
-"Wastewater, 200,000 t/y: any consent",A,no such works,48.4,54,43.9,4.5,6.3,"consent, clean or with costly conditions",20%,judged [N],no,yes,yes,expected conditional.csv
-"Wastewater, 200,000 t/y: clean consent, no acid leakage",A,no such works,48.4,54,18.6,29.8,6.3,unconditional consent and spared acid never needs limestone (19.9 with the 15% leakage risk kept [C]),3%,"0.03 x 0.85, judged [D on N]",yes,yes,yes,expected doubled.csv
+"Wastewater, Rosignano: any lasting consent",A,works yes; load inferred,605,4790,476,129,27,"lasting consent, clean or with costly conditions",12%,"2% full + 10% partial, judged [N]",no,no,no,"consent_e20 expected.csv, thresholds.csv"
+"Wastewater, Rosignano: full consent",A,works yes; load inferred,605,4790,176,429,27,unconditional consent,2%,judged [N],no,no,no,consent_e20 README
+"Wastewater, 200,000 t/y, settled weights",A,no such works,55.7,,,,6.3,consent-held figures not recomputed at the settled weights,,,,,,consent_e20 thresholds.csv; best from expected
+"Wastewater, 200,000 t/y: full consent, no acid leakage",A,no such works,55.7,,18.6,37.1,6.3,unconditional consent and spared acid never needs limestone,1.7%,"0.02 x 0.85, judged [D on N]",yes,yes,yes,"expected doubled.csv; consent-held, so weights do not enter"
+"Waste-lime heap, Qingzhen 2018 listing",A,listed 2018; state unknown,276,no removal,240,36,17.2,every permission held (lime may still be gone),1.7%,judged [N]; checker's chances give 614 expected,no,no,no,idle_lime_e20 results.csv
+"Capture machine, first large hydroxide plant",A,plant designs; no site priced,916,578,,,,not priced by the note,,,,,,machines_e20 results.csv
+"Capture machine, mature hydroxide plant (paper)",A,no,289,247,,,,not priced by the note,,,,,,machines_e20 results.csv
 "Organic slurry, Kansas caverns",not proven,yes (operating),840,346,422,418,97,"storage accepted as class A before spending, test free",50%,judged [N],no,no,no,slurry_e20 results.csv; class-first table
 "Organic slurry, paper 1 Mt/y",not proven,no,333,162,183,150,39,"storage accepted as class A before building, test free",55%,judged [N],no,no,no,slurry_e20 README class-first table
 "Thin waste lime, humid",A,no,109,90.9,91.8,17.2,12.7,unlined spreading allowed and lime truly unused,21%,judged [N],no,no,yes,expected what_if.csv
@@ -20,8 +23,8 @@ Forest slash piles buried,B,partly,85.2,44.8,35.6,49.6,11,"would have burned, be
 Ocean iron,B,no; research only,140,28.8,19.7,120.3,16,"blooms sink, and export in its best fifth",6%,judged [N]; a legal ban is not modelled,yes,yes,yes,expected what_if.csv
 Buried wood,B,no,157,81.1,,,25,not priced by the note,,,,,,expected results.csv
 Field-kiln biochar,B,no,150,90.6,,,20,not priced by the note,,,,,,expected results.csv
-"Forest regrowth, Acre pasture (settled inputs)",C,rent and regrowth documented; no programme,63.0,39.1,43.1,19.9,4.98,"no refusal or collapse, and yearly loss in its best tenth",8%,0.81 x 0.10 [D],no,yes,yes,replication/reconcile_forest settled.csv; settled column rerun 1 Jan
-"Forest regrowth, all Acre, best design",C,price and area documented; no site,48.2,30.8,,,,not priced by the note,,,,,,forest_design sites.csv
-"Forest regrowth, Jurua, best design",C,"price documented, area derived",36.7,22.3,,,,not priced by the note,,,,,,forest_design sites.csv
-"Forest regrowth, Para pasture",C,rent and regrowth documented; no programme,96.2,59.4,66.1,30.1,9.9,"no refusal or collapse, and yearly loss in its best tenth",8%,0.81 x 0.10 [D],no,no,yes,replication/reconcile_forest settled.csv
-"Forest regrowth, cheapest modeled land",C,no (paper case),24.1,14.6,16.4,7.7,2.29,"no refusal or collapse, and yearly loss in its best tenth",8%,0.81 x 0.10 [D],yes,yes,yes,replication/reconcile_forest settled.csv
+"Forest regrowth, Acre pasture (settled inputs)",C,rent and regrowth documented; no programme,76.5,48.4,53.2,23.3,4.98,"no refusal or collapse, and yearly loss in its best tenth",8%,0.81 x 0.10 [D],no,no,yes,standing_e20 family.csv (measured survival; range 54-107); P10 and settled [C2]; best from reconcile_forest
+"Forest regrowth, all Acre, best design",C,price and area documented; no site,58.4,38,,,32.5,paid re-clearing rate unmeasured; 42-82 by assumed effect,,,,,,standing_e20 results.csv; best = no clearing on paid land
+"Forest regrowth, Jurua, best design",C,"price documented, area derived",44.9,27.7,,,24.2,paid re-clearing rate unmeasured; 31-63 by assumed effect,,,,,,standing_e20 results.csv; best = no clearing on paid land
+"Forest regrowth, Para pasture",C,rent and regrowth documented; no programme,117,73.0,81.4,35.6,9.9,"no refusal or collapse, and yearly loss in its best tenth",8%,0.81 x 0.10 [D],no,no,yes,standing_e20 family.csv (measured survival); P10 and settled [C2]; best from reconcile_forest
+"Forest regrowth, cheapest modeled land",C,no (paper case),29.4,18.1,20.3,9.1,2.29,"no refusal or collapse, and yearly loss in its best tenth",8%,0.81 x 0.10 [D],no,yes,yes,standing_e20 family.csv (measured survival); P10 and settled [C2]; best from reconcile_forest

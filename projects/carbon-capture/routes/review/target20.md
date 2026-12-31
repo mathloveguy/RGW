@@ -10,7 +10,7 @@
 - **Benchmarks, kept apart:**
   - Durable from air: the figure above.
   - Plant-captured (ethanol fermentation; durable, not air capture): [about $75](../hub_e20/README.md) at the best-documented plant.
-  - Short-lived (forest regrowth, stored for decades): [$48](../forest_design/README.md) on the best-documented land.
+  - Short-lived (forest regrowth, stored for decades; not durable): [about $58 (range $42-82)](../standing_e20/README.md) on documented Acre land.
 - **One conditional pass under a rule change:** Rosignano, [if the acid it stops buying counts and its 33% acid is worth about $108 a tonne](../consent_e20/README.md) ($89-204 across the range of consent odds; $88 at the earlier odds). What the works pays is unknown. It is about 410 tonnes a year.
 - **Not claimed:** that it cannot be done, or that $605 is accurate. The pass/fail result is firmer than any single figure.
 
@@ -18,7 +18,7 @@
 
 Most decisive first (the author's judgment). "Read" means seen in an opened source. † marks a figure computed for this page by changing one input in a copy of the note's script.
 
-**1. No works is large enough.** An expected $20 needs one works [destroying 1.06 million t a year of alkali](../consent_e20/README.md) (counted as the CO2 it could take up) with bought acid. The largest documented is 48,400. Even if all their alkali counted, large works reach: alumina 576,000, soda ash 377,000, textiles 317,000.
+**1. No works is large enough.** An expected $20 needs one works [destroying 1.06 million t a year of alkali](../consent_e20/README.md) (counted as the CO2 it could take up) with bought acid. The largest documented is 48,400; a [check of Chinese works](../china_acid_e20/README.md) found none at the size needed for $100. Even if all their alkali counted, large works reach: alumina 576,000, soda ash 377,000, textiles 317,000.
 *Basis:* derived; capacities read, rates partly assumed; the search is English-language web only. *If wrong:* across the consent odds the need is 0.90-1.8 million; an unlimited pool of works needs 595,000 each, 475,000 at the most favorable odds, which the alumina ceiling exceeds. Every realistic reading is at most 233,000. A real 1.06 million t works would overturn the verdict on paper. *Judge:* alkaline-waste chemist.
 
 **2. What "expected" means.** Refusals and failures are charged; unbought acid is not credited.
@@ -36,14 +36,14 @@ Most decisive first (the author's judgment). "Read" means seen in an opened sour
 **6. Storage and monitoring at scale.** Compressing and injecting is expected to cost [$31 at 1 Mt a year, $99 at 0.1 Mt](../expected/README.md), before capture.
 *Basis:* derived from [US laboratory cost studies](../replication/ancillary/README.md). *If wrong:* with storage at $4.9, $8.6 or $11.5 a tonne, the ethanol [all-best floor is $19, $23 or $26](../hub_e20/README.md). For wastewater, monitoring halved gives $530† and doubled $755†. *Judge:* storage engineer.
 
-**7. Yearly loss of regrowth on paid forest land.** 1.5%, on the [$48 design](../forest_design/README.md).
-*Basis:* AI judgment; no source measures it; [unpaid regrowth loses about 8%](../replication/reconcile_forest/README.md). *If wrong:* 0.75% gives $40†; 2.5% $59†; 4% $77†. With no loss, refusal or collapse, $30.5†. *Judge:* forest carbon economist.
+**7. Yearly loss of regrowth on paid forest land.** Taken as 0.25 of the unpaid rate of 7-9% a year (range 0.10-0.50), with a 10% chance payment does nothing, on the [$58 design](../standing_e20/README.md).
+*Basis:* transferred from studies of paying to protect old forest; no source measures paid regrowth. *If wrong:* ratios 0.13 and 0.47 give $42 and $82; if payment does nothing, $259; with no clearing on paid land, $33. *Judge:* forest carbon economist.
 
 **8. Forest that would regrow anyway, and clearing moved elsewhere.** [Averages of about 17% and 28%](../forest_design/README.md).
-*Basis:* AI judgment informed by studies of other places. *If wrong:* share regrowing anyway 0, 40% or 60% gives $40†, $66†, $99†; displaced clearing 0 or 50% gives $35† or $69†. *Judge:* forest carbon economist.
+*Basis:* AI judgment informed by studies of other places. *If wrong* (at the old loss assumption, base $48; not recomputed): share regrowing anyway 0, 40% or 60% gives $40†, $66†, $99†; displaced clearing 0 or 50% gives $35† or $69†. *Judge:* forest carbon economist.
 
 **9. Capital charged at 7.5% a year; forest costs and tonnes both discounted at that rate.**
-*Basis:* study rule, assumed. *If wrong:* ethanol is [$62 at 5% and $102 at 12.5%](../hub_e20/README.md); at 3% interest [Rosignano is $504 and forest $41](../rules_e20/README.md). Forest with [nothing discounted is $48 instead of $63](../replication/reconcile_forest/README.md) (ordinary design). *Judge:* cost analyst.
+*Basis:* study rule, assumed. *If wrong:* ethanol is [$62 at 5% and $102 at 12.5%](../hub_e20/README.md); at 3% interest [Rosignano is $504 and forest $49](../rules_e20/README.md). At the old loss assumption, forest with [nothing discounted is $48 instead of $63](../replication/reconcile_forest/README.md) (ordinary design). *Judge:* cost analyst.
 
 **10. Storage class rulings.** [Bicarbonate in the sea counts as 1,000 years](../waters/README.md) (that line cites no source; [another note cites a registry](../replication/riverfines/README.md)). [Organic slurry in salt caverns or deep rock is unproven](../slurry_e20/README.md).
 *If wrong:* without the first, the wastewater tonnes are not durable and the conditional pass goes. With slurry accepted whatever its class, it is still [$420 to $786](../slurry_e20/README.md). *Judge:* geochemist; storage engineer.
@@ -57,18 +57,21 @@ Left out: the [chances of $20 by 2040](../outlook_e20/README.md) (1.1% and 2.5%)
 2. Should unbought acid lower the cost of removal? (same)
 3. Are any added lines in the ethanol bridge wrong or double counted? ([adm_bridge.csv](../hub_e20/adm_bridge.csv))
 4. Is one flat 7.5% charge fair across these routes? ([hub note](../hub_e20/README.md))
+5. Is about $920 credible for a first large capture plant? ([machine note](../machines_e20/README.md))
 
 **Alkaline wastes and ocean alkalinity**
 1. Do you know a works neutralizing over 300,000 t CO2-equivalent of alkali with bought acid? ([sector table](../alkali_bound/README.md))
 2. Would unneutralized soda-works liquor gain 0.7 mol CO2 per equivalent, or lose it to calcium carbonate? ([site note](../effluent_sites/README.md))
 3. Would a regulator allow it? (same)
 4. Is sea bicarbonate from such an outfall durable for 1,000 years? ([waters](../waters/README.md))
+5. Do you know what is left of the carbide slag at Qingzhen (3.1 Mt listed in 2018), and whether it could be spread? ([idle lime](../idle_lime_e20/README.md))
 
 **Forest carbon economics**
-1. Is 1.5% yearly loss believable on paid Amazon pasture? ([reconciliation](../replication/reconcile_forest/README.md))
+1. Is yearly loss on paid Amazon regrowth about a quarter of the unpaid rate? ([survival](../standing_e20/README.md))
 2. Are 17% and 28% (item 8) reasonable there? ([design](../forest_design/README.md))
 3. Is land rent of $73 a hectare a year right for degraded pasture in Acre? (same)
 4. Should tonnes be discounted? ([time convention](../replication/reconcile_forest/README.md))
+5. What share of paid regrowth is still standing after 10-30 years? ([survival](../standing_e20/README.md))
 
 **Storage engineering**
 1. Is $31 at 1 Mt a year right for compression and injection? ([ancillary](../replication/ancillary/README.md))
@@ -79,10 +82,10 @@ With one specialty only, answer yours and stop. "I cannot tell" is a useful answ
 
 ## 4. What you need not check
 
-- **Arithmetic.** An automated harness reran the notes' scripts: [88 of 89 reproduced, one stops by design](../summary.csv). A match shows the sums repeat, not that inputs are right.
-- **Transcription.** In an [audit of 40 headline figures](../evidence/verification_e20/README.md), 36 matched their source, one matched in number but not in meaning (since corrected) and three could not be checked. It does not test assumed inputs.
+- **Arithmetic.** An automated harness reran the notes' scripts: see the reproduction line under [How this was checked](../README.md#how-this-was-checked-and-limits). A match shows the sums repeat, not that inputs are right.
+- **Transcription.** A [source audit](../evidence/verification_e20/README.md) checked two batches: of 40 headline figures, 36 matched, one matched in number but not in meaning and three could not be opened; of 42 further figures, 37 matched, 1 differed, 3 had a different meaning and 1 would not open. The errors were corrected. It does not test assumed inputs.
 - **To rerun one script** (Python 3.10+, no network, about 40 s): in `projects/carbon-capture/routes/effluent_sites/`, run `python3 -B effluent_sites.py`. It rewrites its CSV files; they should not change.
-- **To repeat a † figure:** for wastewater, in a copy of [consent_e20.py](../consent_e20/README.md)'s model, scale Rosignano's load (and the 5,000 t stop rule with it) or the monitoring cost `mrv1`, and average 200,000 draws at the settled weights (base $605); for forest, fix `bau`, `leak` or `h` in [design.py](../forest_design/design.py).
+- **To repeat a † figure:** for wastewater, in a copy of [consent_e20.py](../consent_e20/README.md)'s model, scale Rosignano's load (and the 5,000 t stop rule with it) or the monitoring cost `mrv1`, and average 200,000 draws at the settled weights (base $605); for the old forest figures in item 8, fix `bau` or `leak` in [design.py](../forest_design/design.py).
 
 ## 5. Reply form
 

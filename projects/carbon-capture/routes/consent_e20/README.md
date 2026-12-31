@@ -2,6 +2,8 @@
 
 1 January 2027, corrected the same day after an [independent check](#independent-check-1-jan-2027-second-ai-session). AI desk work; no legal review, measurement or contact. Tags: **[S]** read in an opened source, **[N]** sibling note, **[D]** derived by [`consent_e20.py`](consent_e20.py), **[A]** assumed or judged, **[U]** unverified. All sources, including failures: [`sources.csv`](sources.csv).
 
+Corrected after the source audit (1 Jan 2027): the Winnington 20,000 m³ a day limit is on the whole outfall, not the liquor alone; comment deadline added under Findings. No figure changed.
+
 ## Findings
 
 1. **The record makes consent less likely than the [site note](../effluent_sites/README.md) assumed, but less clearly than this note first said.** Settled chances: **2 % full, 10 % lasting partial, 88 % none**, against the site note's 3 / 17 / 80 and this note's first 1 / 4 / 95 [A]. This is judgment: precedents give a direction, not a number.
@@ -9,6 +11,8 @@
 3. **Under strict rules the expected cost at Rosignano is about $605 per net tonne** (range $500-1,130), for about 410 expected net tonnes a year [D on A]. The site note has $497; this note first had $924. In about 90 % of draws nothing is removed. No consent odds bring it below $100.
 4. **The rules note's conditional pass weakens.** Counting the acid no longer bought, $20 needs 33 % acid worth about **$108 a tonne** ($89-204 over the range; site weights $88). The [rules note](../rules_e20/README.md) took $150 as its high case [D].
 5. **A review of the works' permit was filed on 15 December 2026** and open to public comment [S, [portal](https://va.mite.gov.it/it-IT/Oggetti/Info/1941)]. Its content was not read. Commenting is the owner's decision.
+
+Re-read 1 Jan 2027: the portal page gives the public comment deadline for procedure 127/19595 as "14/01/2026", apparently a misprint for **14 January 2027** (filed 15 December 2026). The documents remain unread because downloading them needs the owner's approval.
 
 ## The rule at Rosignano
 
@@ -33,7 +37,7 @@ Raising the set point **within** 5.5-9.5 needs no new limit (site note: about $6
 | Case | Asked | Outcome | Time | Likeness | Tag |
 |---|---|---|---|---|---|
 | Gardanne alumina, France, 2014-18 | 6-year derogation, pH to 12.4 | granted; [court](https://marseille.tribunal-administratif.fr/content/download/195977/file/b34f0db7c5e394b1748150473f841d35.pdf) cut it to 4 years; CO2 treatment planned | 19 months to grant | close, but temporary | S |
-| **Winnington soda works, England, 2007-14** | distiller liquor, up to 20,000 m³ a day, to a river | [standing permit](https://assets.publishing.service.gov.uk/media/5a80743ae5274a2e8ab503c5/Partial_Surrender_and_Consolidation_Notice.pdf), **pH 5-11**, after settling and pH adjustment | 17 months | closest: same process, lasting; but still adjusted | S |
+| **Winnington soda works, England, 2007-14** | distiller liquor to a river; outfall flow limit 20,000 m³ a day, which includes the liquor | [standing permit](https://assets.publishing.service.gov.uk/media/5a80743ae5274a2e8ab503c5/Partial_Surrender_and_Consolidation_Notice.pdf), **pH 5-11**, after settling and pH adjustment | 17 months | closest: same process, lasting; but still adjusted | S |
 | Yarwun alumina, Australia, in force 2022 | effluent and seawater return | [standing](https://storagesolutiondocsprod.blob.core.windows.net/register-documents-ea/EPPR00926513.pdf), pH 6.5-9.5, 1:54 dilution within 100 m | not read | mixing zone, but no looser than Rosignano | S |
 | Port Angeles, USA, 2024 | alkaline seawater into a mixing zone | [granted](https://ecology.wa.gov/blog/july-2024/proposed-port-angeles-pilot-project-seeks-to-test-technology-to-pull-harmful-carbon-dioxide-out-of-t), 2-year pilot, pH [below 9.8](https://doi.org/10.3389/fenve.2025.1641277) | 3 months from draft | partial | S |
 | Lukavac soda works, Bosnia, 2024 | overflow at pH 11.5 | permit requires flue-gas neutralizing | renewal | close | N |
