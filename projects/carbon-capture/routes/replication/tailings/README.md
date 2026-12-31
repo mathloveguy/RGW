@@ -92,4 +92,4 @@ Later finding, 31 Dec 2026: the ash deposit has since been [rebuilt and checked]
 
 Cross-note audit. The files above are unchanged.
 
-- (1 Jan 2027 session) **Heat activation, later note.** [serpentine_e20](../../serpentine_e20/README.md) examines heat-activated serpentine left in ordinary air at the Bell Mine: provisionally (its independent check was not in when this was added) expected about $1,530 a net tonne, floor $96.
+- (1 Jan 2027 session) **Heat activation, later note.** [serpentine_e20](../../serpentine_e20/README.md) examines heat-activated serpentine left in ordinary air at the Bell Mine: checked: expected about $1,650 to $2,030 a net tonne (two sets of judged inputs), floor $96, against a contract price of $492 (corrected, 1 January 2027, from a provisional $1,530).

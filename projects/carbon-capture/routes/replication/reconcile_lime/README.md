@@ -114,4 +114,4 @@ The study's $5.1, $52 and $68 also do not move. **For $5, $10 and $20:** no date
 Cross-note audit. The files above are unchanged.
 
 - **Lined lime pools, restated in 2025 dollars.** The $77-86 quoted above for lined pools becomes $113-166 humid and $122-175 dry on favorable inputs. The unlined low ends, $13 humid and $22 dry, are unchanged ([pools, later finding](../../pools/README.md#later-finding-dollar-basis-31-dec-2026)).
-- (1 Jan 2027 session) **Idle waste lime searched.** Two independent desk searches (50 candidates, 17 countries) found no documented stock that is both idle and reactive, and no site at or below an expected $100; waste-lime heaps remain a paper case. This does not prove none exists ([idle-lime search](../../idle_lime_e20/README.md)).
+- (1 Jan 2027 session) **Idle waste lime searched.** Three desk searches (68 candidates, 21 countries; corrected 1 January 2027 from two searches, 50 candidates, 17 countries) found no documented stock that is both idle and reactive, and no site at or below an expected $100; waste-lime heaps remain a paper case. This does not prove none exists ([idle-lime search](../../idle_lime_e20/README.md)).

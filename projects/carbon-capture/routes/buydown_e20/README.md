@@ -18,13 +18,13 @@ $ per net tonne, from the first hydroxide plant in [machines_e20](../machines_e2
 
 | Part | Today | After 5 / 10 doublings | Learning per doubling, low / likely / high |
 |---|---:|---:|---|
-| Capital | 503 | 258 / 162 | 2 / 8 / 15% [A] |
+| Capital | 503 | 259 / 162 | 2 / 8 / 15% [A] |
 | Capital of failed plants | 74 | 13 / 5 | chance falls from 15% to 2%; 5 / 20 / 50% of the gap closes [A] |
 | Upkeep, labor, tax | 226 | 122 / 77 | fixed share of capital [A] |
 | Energy | 57 | 38 / 31 | design use 0 / 2.5 / 5% [A]; price does not learn |
-| Chemicals | 16 | 13 / 11 | 0 / 2.5 / 5% [A] |
+| Chemicals | 16 | 13 / 11.5 | 0 / 2.5 / 5% [A] |
 | Transport, storage, monitoring | 41 | 34 / 32 | 0 / 0 / 2.5% [A] |
-| **Total** | **917** | **478 / 317** | |
+| **Total** | **917** | **478 / 318** | |
 
 **No learning rate has been observed for air capture.** The choices rest on studies [S]: capital 5 / 10 / 15% for this design ([Young 2023](https://www.osti.gov/pages/servlets/purl/2424630)) and lower for most parts ([Sievert 2024](https://www.research-collection.ethz.ch/bitstreams/30b806a3-a7d2-4265-b2ed-d7edeab9911f/download)); variable cost 0-5%.
 
@@ -45,7 +45,7 @@ $ per net tonne, from the first hydroxide plant in [machines_e20](../machines_e2
 
 - Spending covers all tonnes the plants built on the way deliver over 25 years, undiscounted.
 - If yearly building never exceeds the pipeline's rate, $500 comes in 2056 and $289 after 2200.
-- With endless doublings the path settles at $132 (80% range $101-169); 9% of draws get to $100 or less.
+- With endless doublings the path settles at $132 (80% range $101-168); 9% of draws get to $100 or less.
 - The [learning note](../levers/learning/README.md) reached $100 for billions from a $516 price and 10,000 t, with every cost line falling.
 
 ## The floor (paper case)
@@ -66,13 +66,13 @@ No such plant exists or has been designed. $ per net tonne after unlimited learn
 
 ## What speeds it up
 
-Each change alone, for reaching $289 on the pipeline (base: 2062, $5,400 billion above $100; [levers.csv](levers.csv)):
+Each change alone, for reaching $289 on the pipeline (base: 2062, $5,470 billion above $100; [levers.csv](levers.csv)):
 
 1. **Modular units, if capital then learns at 15%** (top of the range read; that modules deliver it is assumed): 2047, $190 billion. This ignores that today's small sorbent plant starts at $2,420.
-2. **Next plants 25% cheaper to build** [A]: 2053, $660 billion.
-3. **Energy at half price** [A]: 2059, $3,200 billion.
+2. **Next plants 25% cheaper to build** [A]: 2053, $670 billion.
+3. **Energy at half price** [A]: 2060, $3,300 billion.
 4. **Reliability gap halved per doubling** [A]: 2061, $4,300 billion. It matters more early, nearly halving the bill to $500. If reliability never improves, $289 is not reached.
-5. **Half the chemicals** [A]: 2061, $4,400 billion. For a sorbent plant, half the sorbent use takes $2,420 to $2,210.
+5. **Half the chemicals** [A]: 2061, $4,500 billion. For a sorbent plant, half the sorbent use takes $2,420 to $2,210.
 
 Fast learning, half-price energy and half the chemicals together reach $200 in 2051, not $100.
 
@@ -95,7 +95,7 @@ The second column assumes, as the draws do, that a troubled plant was also a cos
 
 One design is followed; a new one could start a new curve. The path burns gas while the floor uses clean power. Slow early output is left out ([$100-150 today](../machines_e20/README.md)). Some sources refused access ([sources.csv](sources.csv)).
 
-`python3 -B buydown_e20.py` takes about 10 seconds. More: [path.csv](path.csv), [results.csv](results.csv), [ledger.csv](ledger.csv).
+`python3 -B buydown_e20.py` takes about 20 seconds. More: [path.csv](path.csv), [results.csv](results.csv), [ledger.csv](ledger.csv).
 
 ## Independent check (1 Jan 2027, second AI session)
 
@@ -108,6 +108,8 @@ One design is followed; a new one could start a new curve. The path burns gas wh
 **Ruling for the summary page:** With no observed learning rate, a first large machine at about $900 reaches the mature paper cost of $289 only after some 2,900 large plants and $5.5 trillion spent above $100 a tonne, in the 2050s or 2060s on fast building, and one draw in four never does. Learning alone did not reach $100, $50 or $20.
 
 **Not re-opened:** Boundary Dam, Petra Nova.
+
+*Added 1 January 2027, after this check, by the first session:* lever, branch and parts runs used only the first 4,000 of the 20,000 learning draws, so the base read $5,370 billion there and $5,470 billion in the Findings. All runs now use all 20,000; small figures moved, no conclusion did.
 
 ## Later findings that affect this note (31 Dec 2026)
 

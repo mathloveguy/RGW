@@ -1,11 +1,11 @@
 part,today_usd_per_net_t,share_today,after_5_doublings,after_10_doublings,after_14_doublings,learning_assumed_low_mode_high,tag,evidence,machines_e20_inputs_csv_cell
-capital,503,55%,258,162,117,falls 2 / 8 / 15 % per doubling,"S,A","choice is judgment; read: 5-15 % for this design (Young 2023, Table 3), 2-8 % for 89 % of first-plant cost (Sievert 2024); never observed for air capture","K, delay"
-failed plants' capital,74,8%,12.7,4.59,2.66,chance 15 % to 2 %; gap closes 5 / 20 / 50 % per doubling,A,start and end values from machines_e20; pace assumed,chance never reaches steady operation
-"upkeep, labor, tax",226,25%,122,77,56,"share of capital constant, so falls with capital","S,A","4 % of capital a year; process-industry maintenance alone 1.5-6.3 %, average 4.5 % (idcon)",om
-energy,56.8,6%,37.7,30.6,27.3,"design use 0 / 2.5 / 5 % per doubling, floor 0.6; overrun closes with reliability; price does not learn","S,A","read: variable operating cost 0-5 % (Young, Sievert), 20 % second-law limit (Young)","emult, gas, power, carbon"
-make-up chemicals,15.6,2%,13.2,11.4,10.3,0 / 2.5 / 5 % per doubling,"S,A",same sources,extra
-transport and storage,36.7,4%,30.4,28.1,26.9,0 / 0 / 2.5 % per doubling,A,"hub_e20 and ancillary: falls with site size, no learning rate read",chain
+capital,503,55%,259,162,117,falls 2 / 8 / 15 % per doubling,"S,A","choice is judgment; read: 5-15 % for this design (Young 2023, Table 3), 2-8 % for 89 % of first-plant cost (Sievert 2024); never observed for air capture","K, delay"
+failed plants' capital,74,8%,12.8,4.6,2.67,chance 15 % to 2 %; gap closes 5 / 20 / 50 % per doubling,A,start and end values from machines_e20; pace assumed,chance never reaches steady operation
+"upkeep, labor, tax",226,25%,122,77.2,56.2,"share of capital constant, so falls with capital","S,A","4 % of capital a year; process-industry maintenance alone 1.5-6.3 %, average 4.5 % (idcon)",om
+energy,56.8,6%,37.7,30.7,27.3,"design use 0 / 2.5 / 5 % per doubling, floor 0.6; overrun closes with reliability; price does not learn","S,A","read: variable operating cost 0-5 % (Young, Sievert), 20 % second-law limit (Young)","emult, gas, power, carbon"
+make-up chemicals,15.6,2%,13.2,11.5,10.3,0 / 2.5 / 5 % per doubling,"S,A",same sources,extra
+transport and storage,36.7,4%,30.5,28.1,26.9,0 / 0 / 2.5 % per doubling,A,"hub_e20 and ancillary: falls with site size, no learning rate read",chain
 monitoring and registry,4.17,0%,4,3.84,3.72,0 / 0 / 2.5 % per doubling,A,"published fees fall with volume, not experience",mrv
-total,917,100%,478,317,244,,,,
+total,917,100%,478,318,245,,,,
 share of nameplate delivered (not a cost),0.65,,,,,gap to 0.60 / 0.85 / 0.92 closes 5 / 20 / 50 % per doubling,"S,A","end range from RAND 1981: solids plants 49 %, gas and liquid plants 84 %, no-new-step plants 94 %; pace assumed",u
 net factor (not a cost),0.85,,,,,follows energy use; grid carbon held,"D,A",machines_e20 formula,"emult, carbon"

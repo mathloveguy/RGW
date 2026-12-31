@@ -213,7 +213,7 @@ RH = ["block", "target_or_case", "doublings_expected_path", "doublings_median_dr
 
 # ---------------------------------------------------------------- levers and branches
 def quick(label, M2, change, pw=1.0, block="lever"):
-    ws = [dict(w, **change) for w in WORLDS[:4000]]
+    ws = [dict(w, **change) for w in WORLDS]
     _, C, T = path(M2, ws, pw)
     e = [c / t for c, t in zip(C, T)]
     out = [block, label, "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""]
@@ -267,7 +267,7 @@ assert abs(s1 - 2420) < 10, s1
 # ---------------------------------------------------------------- parts
 def table_parts(k):
     s = [0.0] * len(PARTS); T = 0.0
-    for w in WORLDS[:4000]:
+    for w in WORLDS:
         p, n = plant(M, k, w)
         s = [a + b for a, b in zip(s, p)]; T += n
     return [x / T for x in s]
@@ -343,7 +343,7 @@ add("build rate", "pipeline growth a year", "%.0f%%" % (100 * (math.exp(G) - 1))
 add("asymptote", "path after 60 doublings, mean / p10 / p90", "", "")
 asy = []
 AC = AT = 0.0
-for w in WORLDS[:4000]:
+for w in WORLDS:
     p, n = plant(M, 60, w); asy.append(sum(p) / n); AC += sum(p); AT += n
 ext[-1][3] = "share of draws ever at or below $100 / $50: %.2f / %.2f" % (sum(x <= 100 for x in asy) / len(asy), sum(x <= 50 for x in asy) / len(asy))
 ext[-1][2] = "%s / %s / %s" % (sig(AC / AT), sig(pct(asy, .1)), sig(pct(asy, .9)))

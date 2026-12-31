@@ -151,6 +151,8 @@ Cross-note audit. The files above are unchanged.
 - (1 Jan 2027 session) **Real programmes if payment stops.** The check of the family part carries about $77-92, not $83-176: Costa Rica's row now uses its own unpaid rate ([standing note](../standing_e20/README.md)).
 
 Idle-lime figures refreshed 1 January 2027 to the three merged searches ([idle_lime_e20](../idle_lime_e20/README.md)); the whole lime action is now about 0.6% for about $120-200, one-off. Programmes if payment stops: about $77-92.
+- (1 Jan 2027 session) **Forest figures moved again.** With measured survival an ordinary programme on documented Acre land is $77 a net tonne and the best design $58, not $63 and $48 ([standing note](../standing_e20/README.md)).
+- (1 Jan 2027 session) **Two more routes examined since; neither reaches $20.** Heated serpentine in open air is expected at about $1,650 to $2,030 a net tonne, floor $96 ([serpentine note](../serpentine_e20/README.md)); bagasse sunk in an oxygen-free basin at $256 on a 100-year reading, floor $34 ([basin note](../anoxic_e20/README.md)). The measurements those notes name as decisive, a 12-month outdoor uptake test and recovery of sunk packages after some years, need money or the developers, so the ranking and the statement that no free desk check remains are unchanged.
 
 ## Second check of the update (1 Jan 2027, second AI session)
 
