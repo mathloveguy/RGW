@@ -1,0 +1,19 @@
+key,url,what_was_read,date_opened,status
+busch,https://www.nature.com/articles/s41558-024-02068-1,"full text: costs, discounting (5 %, 30 y), median USD 23.8, implementation USD 140/ha, opportunity cost USD 4807/ha, supply 12.0-25.1 Gt, omissions",2026-12-31,opened
+robinson,https://www.nature.com/articles/s41558-025-02355-5,"full text: age-dependent regrowth rates, 20.3 GtC by 2050 on 800 Mha, R2 0.41, RMSE 0.62",2026-12-31,opened
+heinrich,https://www.nature.com/articles/s41467-021-22050-1,"abstract: west 3.0+-1.0 and east 1.3+-0.3 MgC/ha/y; disturbances -8 to -55 %",2026-12-31,opened
+poorter16,https://www.nature.com/articles/nature16512,"abstract and main text: 122 Mg/ha after 20 y, 3.05 MgC/ha/y (not used in the central rate)",2026-12-31,opened
+williams,https://www.nature.com/articles/s41586-024-08106-4,"main text: 215 Mha tropical natural regeneration potential; 23.4 GtC aboveground in 30 y; roots add 22-28 %",2026-12-31,opened
+nunes,https://iopscience.iop.org/article/10.1088/1748-9326/ab76db,"main text: 35 % of new Amazon secondary vegetation recleared in 5 y, 57 % in 10, nearly 80 % in 20",2026-12-31,opened
+btg,https://brazilstockguide.com/insights/brazilian-rural-land-prices-rise-11-as-lease-rates-fall-9/,"press report of a BTG Pactual report: pasture lease R$770/ha, pasture price R$17524/ha (2026); exchange rate implied R$5.53/USD",2026-12-31,opened
+bndes,https://esgnews.com/bndes-idb-amazon-restoration-study/,"news report of a BNDES-IDB study: assisted natural regeneration R$1095-5856 (USD 191-1024)/ha",2026-12-31,opened
+verhoeven,https://edepot.wur.nl/672325,"Verhoeven et al. 2024: median assisted natural regeneration USD 804/ha, passive 513",2026-12-31,opened
+vmd0054,https://verra.org/documents/vmd0054-arr-leakage-module-v1-1_greenlined,"leakage defaults: 75 % of lost farm output replaced, 40 % of that from new land",2026-12-31,opened
+verra,https://verra.org/new-verra-program-fee-schedule-faqs/,"issuance levy USD 0.23 per credit",2026-12-31,opened
+humbo_pdd,https://s3.amazonaws.com/CCBA/Projects/Humbo_Ethiopia_Assisted_Natural_Regeneration_Project/PDD+of+Humbo+project.pdf,"ex-ante removals 880296 tCO2 in 30 y on 2728 ha; cost items",2026-12-31,opened
+humbo_oe,https://gpg.oxfordeconomics.com/case-studies/HumboAssistedNaturalRegenerationProject.pdf,"project volume USD 1.38 million, 2006-2009",2026-12-31,opened
+cookpatton,https://escholarship.org/content/qt09f6k3zb/qt09f6k3zb.pdf,"returned an empty 202 page; not retried",2026-12-31,could_not_open
+hasler,https://pmc.ncbi.nlm.nih.gov/articles/PMC10965905,"bot check; albedo input is therefore unverified in this note",2026-12-31,could_not_open
+silva,https://www.mdpi.com/2073-445X/14/5/963,"403; its 12 % leakage figure was seen only in a search summary and is not used",2026-12-31,could_not_open
+schwartz,https://conbio.onlinelibrary.wiley.com/doi/10.1111/conl.12722,"403",2026-12-31,could_not_open
+ar4,https://archive.ipcc.ch/publications_and_data/ar4/wg3/en/ch9s9-6-6-1.html,"403",2026-12-31,could_not_open

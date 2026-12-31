@@ -1,0 +1,9 @@
+case,area_ha,p_silicate,cost_usd_ha,net_t_ha,expected_usd_t,p10,median,p90,share_no_removal,share_le20,share_le50,share_le100,supply_mt_y,gain_needed_for_20usd,chance_le20_after_test,chance_le20_after_perfect_test,same_test_if_cost_fell_to_best_22.7_usd_ha
+base,200000,0.4,79.6,0.0775,1030,310,no removal,no removal,0.84,0,0.00426,0.0359,0.0155,4.77,0,0,0.00699
+generous prior,200000,0.4,79.6,0.286,278,67,no removal,no removal,0.72,0.00128,0.0609,0.151,0.0573,4.78,0,5e-06,0.122
+skeptical prior,200000,0.4,79.6,0.0124,6400,no removal,no removal,no removal,0.94,0,1.5e-05,0.00203,0.00249,4.77,0,0,1.12e-06
+silicate chance 0.7,200000,0.7,79.6,0.138,575,141,no removal,no removal,0.719,0,0.00755,0.063,0.0277,4.78,0,0,0.0128
+silicate chance 0.2,200000,0.2,79.6,0.0371,2140,no removal,no removal,no removal,0.92,0,0.0022,0.0179,0.00742,4.77,0,0,0.00332
+programme of 2 Mha,2000000,0.4,58.4,0.0775,754,227,no removal,no removal,0.84,6e-05,0.0149,0.0546,0.155,3.51,0,0,0.00699
+"2 Mha, generous prior, silicate 0.7",2000000,0.7,58.5,0.505,116,35.3,no removal,no removal,0.511,0.0164,0.18,0.315,1.01,3.51,0,4e-05,0.213
+"company's present 30,000 ha",30000,0.4,213,0.0775,2750,827,no removal,no removal,0.84,0,0,0.0008,0.00232,12.8,0,0,0.00699

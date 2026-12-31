@@ -1,0 +1,230 @@
+section,item,value,unit,tag,basis
+requirement,usd20_today_consent_odds_model_size,602000.0,"t/y (net before losses, uptake 0.7)","D on N,A",site-note paper works
+requirement,usd20_today_consent_odds_alkali,905000.0,t CO2-eq/y (to bicarbonate),D,model size / 0.665
+requirement,usd20_today_consent_odds_alkali_to_carbonate,452000.0,t CO2/y (to carbonate),D,half
+requirement,usd20_today_consent_odds_million_eq,20600.0,million eq/y,D,
+requirement,usd20_today_consent_odds_HCl_100,750000.0,t/y of solution,D,equivalent weight / strength
+requirement,usd20_today_consent_odds_HCl_36,2080000.0,t/y of solution,D,equivalent weight / strength
+requirement,usd20_today_consent_odds_HCl_33,2270000.0,t/y of solution,D,equivalent weight / strength
+requirement,usd20_today_consent_odds_H2SO4_98,1030000.0,t/y of solution,D,equivalent weight / strength
+requirement,usd20_today_consent_odds_H2SO4_96,1050000.0,t/y of solution,D,equivalent weight / strength
+requirement,usd20_consent_already_held_model_size,199000.0,"t/y (net before losses, uptake 0.7)","D on N,A",site-note paper works
+requirement,usd20_consent_already_held_alkali,299000.0,t CO2-eq/y (to bicarbonate),D,model size / 0.665
+requirement,usd20_consent_already_held_alkali_to_carbonate,150000.0,t CO2/y (to carbonate),D,half
+requirement,usd20_consent_already_held_million_eq,6790.0,million eq/y,D,
+requirement,usd20_consent_already_held_HCl_100,248000.0,t/y of solution,D,equivalent weight / strength
+requirement,usd20_consent_already_held_HCl_36,688000.0,t/y of solution,D,equivalent weight / strength
+requirement,usd20_consent_already_held_HCl_33,751000.0,t/y of solution,D,equivalent weight / strength
+requirement,usd20_consent_already_held_H2SO4_98,340000.0,t/y of solution,D,equivalent weight / strength
+requirement,usd20_consent_already_held_H2SO4_96,347000.0,t/y of solution,D,equivalent weight / strength
+requirement,usd50_today_consent_odds_model_size,192000.0,"t/y (net before losses, uptake 0.7)","D on N,A",site-note paper works
+requirement,usd50_today_consent_odds_alkali,289000.0,t CO2-eq/y (to bicarbonate),D,model size / 0.665
+requirement,usd50_today_consent_odds_alkali_to_carbonate,144000.0,t CO2/y (to carbonate),D,half
+requirement,usd50_today_consent_odds_million_eq,6570.0,million eq/y,D,
+requirement,usd50_today_consent_odds_HCl_100,239000.0,t/y of solution,D,equivalent weight / strength
+requirement,usd50_today_consent_odds_HCl_36,665000.0,t/y of solution,D,equivalent weight / strength
+requirement,usd50_today_consent_odds_HCl_33,726000.0,t/y of solution,D,equivalent weight / strength
+requirement,usd50_today_consent_odds_H2SO4_98,329000.0,t/y of solution,D,equivalent weight / strength
+requirement,usd50_today_consent_odds_H2SO4_96,335000.0,t/y of solution,D,equivalent weight / strength
+requirement,usd50_consent_already_held_model_size,63500.0,"t/y (net before losses, uptake 0.7)","D on N,A",site-note paper works
+requirement,usd50_consent_already_held_alkali,95500.0,t CO2-eq/y (to bicarbonate),D,model size / 0.665
+requirement,usd50_consent_already_held_alkali_to_carbonate,47800.0,t CO2/y (to carbonate),D,half
+requirement,usd50_consent_already_held_million_eq,2170.0,million eq/y,D,
+requirement,usd50_consent_already_held_HCl_100,79100.0,t/y of solution,D,equivalent weight / strength
+requirement,usd50_consent_already_held_HCl_36,220000.0,t/y of solution,D,equivalent weight / strength
+requirement,usd50_consent_already_held_HCl_33,240000.0,t/y of solution,D,equivalent weight / strength
+requirement,usd50_consent_already_held_H2SO4_98,109000.0,t/y of solution,D,equivalent weight / strength
+requirement,usd50_consent_already_held_H2SO4_96,111000.0,t/y of solution,D,equivalent weight / strength
+requirement,usd100_today_consent_odds_model_size,84100.0,"t/y (net before losses, uptake 0.7)","D on N,A",site-note paper works
+requirement,usd100_today_consent_odds_alkali,126000.0,t CO2-eq/y (to bicarbonate),D,model size / 0.665
+requirement,usd100_today_consent_odds_alkali_to_carbonate,63000.0,t CO2/y (to carbonate),D,half
+requirement,usd100_today_consent_odds_million_eq,2860.0,million eq/y,D,
+requirement,usd100_today_consent_odds_HCl_100,104000.0,t/y of solution,D,equivalent weight / strength
+requirement,usd100_today_consent_odds_HCl_36,290000.0,t/y of solution,D,equivalent weight / strength
+requirement,usd100_today_consent_odds_HCl_33,316000.0,t/y of solution,D,equivalent weight / strength
+requirement,usd100_today_consent_odds_H2SO4_98,143000.0,t/y of solution,D,equivalent weight / strength
+requirement,usd100_today_consent_odds_H2SO4_96,146000.0,t/y of solution,D,equivalent weight / strength
+requirement,usd100_consent_already_held_model_size,27300.0,"t/y (net before losses, uptake 0.7)","D on N,A",site-note paper works
+requirement,usd100_consent_already_held_alkali,41100.0,t CO2-eq/y (to bicarbonate),D,model size / 0.665
+requirement,usd100_consent_already_held_alkali_to_carbonate,20600.0,t CO2/y (to carbonate),D,half
+requirement,usd100_consent_already_held_million_eq,934.0,million eq/y,D,
+requirement,usd100_consent_already_held_HCl_100,34000.0,t/y of solution,D,equivalent weight / strength
+requirement,usd100_consent_already_held_HCl_36,94600.0,t/y of solution,D,equivalent weight / strength
+requirement,usd100_consent_already_held_HCl_33,103000.0,t/y of solution,D,equivalent weight / strength
+requirement,usd100_consent_already_held_H2SO4_98,46700.0,t/y of solution,D,equivalent weight / strength
+requirement,usd100_consent_already_held_H2SO4_96,47700.0,t/y of solution,D,equivalent weight / strength
+check,expected_at_700000_model_size_today_consent_odds,17.8,USD/net t,D,site note / expected what_if gives 17.8 at today odds
+check,net_after_losses_at_usd20_today_consent_odds,175000.0,net t/y per works that proceeds,D,
+check,net_after_losses_at_usd50_today_consent_odds,55700.0,net t/y per works that proceeds,D,
+check,expected_at_700000_model_size_consent_already_held,8.21,USD/net t,D,site note / expected what_if gives 17.8 at today odds
+check,net_after_losses_at_usd20_consent_already_held,118000.0,net t/y per works that proceeds,D,
+check,net_after_losses_at_usd50_consent_already_held,37700.0,net t/y per works that proceeds,D,
+sector,"alumina, all bought caustic (chemical ceiling)",576000.0,t CO2-eq/y upper bound,D on S,"Alunorte, Brazil; 6.3 Mt/y capacity [S]; 83.16 kg NaOH/t (Lanjigarh) x 6.3 Mt, all destroyed by acid; today: most leaves in red mud solids; effluent water acid-neutralized"
+sector_share,"alumina, all bought caustic (chemical ceiling): share of USD20 requirement",0.636,ratio,D,today consent odds
+sector_share,"alumina, all bought caustic (chemical ceiling): share of USD50 requirement",1.99,ratio,D,today consent odds
+sector_share,"alumina, all bought caustic (chemical ceiling): share of USD100 requirement",4.57,ratio,D,today consent odds
+sector_share,"alumina, all bought caustic (chemical ceiling): share of USD20 requirement, consent held",1.93,ratio,D,
+sector,soda ash (ammonia-soda),377000.0,t CO2-eq/y upper bound,"D on S,N","Shandong Haihua, China; 3.0 Mt/y capacity [S]; its process [U]; 80 kg CaO/t (top of manual range, includes undissolved lime) x 3.0 Mt; today: Rheinberg: discharged without acid; Rosignano: HCl; Lukavac: flue gas ordered"
+sector_share,soda ash (ammonia-soda): share of USD20 requirement,0.417,ratio,D,today consent odds
+sector_share,soda ash (ammonia-soda): share of USD50 requirement,1.3,ratio,D,today consent odds
+sector_share,soda ash (ammonia-soda): share of USD100 requirement,2.99,ratio,D,today consent odds
+sector_share,"soda ash (ammonia-soda): share of USD20 requirement, consent held",1.26,ratio,D,
+sector,"textile dyeing cluster, one common operator",317000.0,t CO2-eq/y upper bound,"D on S,A","Keqiao, China; over 170 million m3/y [S]; twice the 1.04 kg H2SO4/m3 of one Turkish plant; today: not found; acid, flue gas, biology and ferrous coagulant all used in the sector"
+sector_share,"textile dyeing cluster, one common operator: share of USD20 requirement",0.35,ratio,D,today consent odds
+sector_share,"textile dyeing cluster, one common operator: share of USD50 requirement",1.1,ratio,D,today consent odds
+sector_share,"textile dyeing cluster, one common operator: share of USD100 requirement",2.52,ratio,D,today consent odds
+sector_share,"textile dyeing cluster, one common operator: share of USD20 requirement, consent held",1.06,ratio,D,
+sector,"propylene oxide, chlorohydrin",179000.0,t CO2-eq/y upper bound,"D on S,A","Dow Stade, Germany; 590 kt/y [S, 2004]; 20 % excess base on 2 eq per mol PO; today: brine recycle or discharge; excess lime often recovered [U]"
+sector_share,"propylene oxide, chlorohydrin: share of USD20 requirement",0.198,ratio,D,today consent odds
+sector_share,"propylene oxide, chlorohydrin: share of USD50 requirement",0.619,ratio,D,today consent odds
+sector_share,"propylene oxide, chlorohydrin: share of USD100 requirement",1.42,ratio,D,today consent odds
+sector_share,"propylene oxide, chlorohydrin: share of USD20 requirement, consent held",0.599,ratio,D,
+sector,kraft pulp,84200.0,t CO2-eq/y upper bound,"D on S,A","Suzano Ribas do Rio Pardo, Brazil; 2.55 Mt/y [S]; 30 kg/t make-up caustic lost, all destroyed by acid; today: recovered; acid and alkaline filtrates mixed; own sulfuric acid"
+sector_share,kraft pulp: share of USD20 requirement,0.093,ratio,D,today consent odds
+sector_share,kraft pulp: share of USD50 requirement,0.291,ratio,D,today consent odds
+sector_share,kraft pulp: share of USD100 requirement,0.668,ratio,D,today consent odds
+sector_share,"kraft pulp: share of USD20 requirement, consent held",0.282,ratio,D,
+sector,"carbide-acetylene PVC, process water only",42600.0,t CO2-eq/y upper bound,"D on U,A",Xinjiang Zhongtai; 2.2 Mt/y PVC [U]; 10 m3/t of saturated lime water (44 eq/m3) sent to acid; today: water recycled; slag to cement and other uses
+sector_share,"carbide-acetylene PVC, process water only: share of USD20 requirement",0.0471,ratio,D,today consent odds
+sector_share,"carbide-acetylene PVC, process water only: share of USD50 requirement",0.147,ratio,D,today consent odds
+sector_share,"carbide-acetylene PVC, process water only: share of USD100 requirement",0.338,ratio,D,today consent odds
+sector_share,"carbide-acetylene PVC, process water only: share of USD20 requirement, consent held",0.142,ratio,D,
+sector,chlor-alkali,33000.0,t CO2-eq/y upper bound,D on A,a large complex; 3 Mt/y NaOH [A]; 1 % of output lost to effluent; today: small; on-site HCl
+sector_share,chlor-alkali: share of USD20 requirement,0.0365,ratio,D,today consent odds
+sector_share,chlor-alkali: share of USD50 requirement,0.114,ratio,D,today consent odds
+sector_share,chlor-alkali: share of USD100 requirement,0.262,ratio,D,today consent odds
+sector_share,"chlor-alkali: share of USD20 requirement, consent held",0.11,ratio,D,
+sector,coal-ash sluice and pond water,22000.0,t CO2-eq/y upper bound,D on A,a very large power station; 100 million m3/y [A]; 5 eq/m3; today: settled; acid or CO2 where pH is high
+sector_share,coal-ash sluice and pond water: share of USD20 requirement,0.0243,ratio,D,today consent odds
+sector_share,coal-ash sluice and pond water: share of USD50 requirement,0.0761,ratio,D,today consent odds
+sector_share,coal-ash sluice and pond water: share of USD100 requirement,0.175,ratio,D,today consent odds
+sector_share,"coal-ash sluice and pond water: share of USD20 requirement, consent held",0.0736,ratio,D,
+sector,aluminium finishing,22000.0,t CO2-eq/y upper bound,D on A,a large extrusion and anodizing works; 20 kt/y NaOH [A]; all etch caustic destroyed; today: mixed with own anodizing acid
+sector_share,aluminium finishing: share of USD20 requirement,0.0243,ratio,D,today consent odds
+sector_share,aluminium finishing: share of USD50 requirement,0.0761,ratio,D,today consent odds
+sector_share,aluminium finishing: share of USD100 requirement,0.175,ratio,D,today consent odds
+sector_share,"aluminium finishing: share of USD20 requirement, consent held",0.0736,ratio,D,
+sector,petroleum refining and ethylene spent caustic,16500.0,t CO2-eq/y upper bound,D on A,"a 3 Mt/y ethylene complex; 3 Mt/y [A]; 5 kg NaOH/t; today: wet-air oxidation, then acid or effluent plant"
+sector_share,petroleum refining and ethylene spent caustic: share of USD20 requirement,0.0182,ratio,D,today consent odds
+sector_share,petroleum refining and ethylene spent caustic: share of USD50 requirement,0.0571,ratio,D,today consent odds
+sector_share,petroleum refining and ethylene spent caustic: share of USD100 requirement,0.131,ratio,D,today consent odds
+sector_share,"petroleum refining and ethylene spent caustic: share of USD20 requirement, consent held",0.0552,ratio,D,
+sector,"tungsten, vanadium, chromium and other alkaline leaching",16500.0,t CO2-eq/y upper bound,D on A,a large works; 15 kt/y spare NaOH [A]; spare caustic all destroyed; today: recovery or acid
+sector_share,"tungsten, vanadium, chromium and other alkaline leaching: share of USD20 requirement",0.0182,ratio,D,today consent odds
+sector_share,"tungsten, vanadium, chromium and other alkaline leaching: share of USD50 requirement",0.0571,ratio,D,today consent odds
+sector_share,"tungsten, vanadium, chromium and other alkaline leaching: share of USD100 requirement",0.131,ratio,D,today consent odds
+sector_share,"tungsten, vanadium, chromium and other alkaline leaching: share of USD20 requirement, consent held",0.0552,ratio,D,
+sector,food and beverage cleaning,11000.0,t CO2-eq/y upper bound,D on A,"a very large dairy or brewery; 10 kt/y NaOH [A]; all cleaning caustic destroyed; today: acid, CO2 or mixing with acid cleaner"
+sector_share,food and beverage cleaning: share of USD20 requirement,0.0122,ratio,D,today consent odds
+sector_share,food and beverage cleaning: share of USD50 requirement,0.0381,ratio,D,today consent odds
+sector_share,food and beverage cleaning: share of USD100 requirement,0.0873,ratio,D,today consent odds
+sector_share,"food and beverage cleaning: share of USD20 requirement, consent held",0.0368,ratio,D,
+sector,steel slag leachate,6830.0,t CO2-eq/y upper bound,"D on U,A","Gwangyang, Korea; 23 Mt/y steel [U]; 15 % slag, 1 m3 water/t slag, saturated lime; today: reused for quenching; some acid"
+sector_share,steel slag leachate: share of USD20 requirement,0.00755,ratio,D,today consent odds
+sector_share,steel slag leachate: share of USD50 requirement,0.0236,ratio,D,today consent odds
+sector_share,steel slag leachate: share of USD100 requirement,0.0542,ratio,D,today consent odds
+sector_share,"steel slag leachate: share of USD20 requirement, consent held",0.0228,ratio,D,
+sector,gold and uranium alkaline circuits,4400.0,t CO2-eq/y upper bound,D on A,a very large mill; 100 million m3/y [A]; 1 eq/m3 free alkali; today: recycled; detox uses SO2 or peroxide
+sector_share,gold and uranium alkaline circuits: share of USD20 requirement,0.00486,ratio,D,today consent odds
+sector_share,gold and uranium alkaline circuits: share of USD50 requirement,0.0152,ratio,D,today consent odds
+sector_share,gold and uranium alkaline circuits: share of USD100 requirement,0.0349,ratio,D,today consent odds
+sector_share,"gold and uranium alkaline circuits: share of USD20 requirement, consent held",0.0147,ratio,D,
+sector,seawater magnesia,5280.0,t CO2-eq/y upper bound,D on A,"a 0.3 Mt/y MgO works; 0.3 Mt/y [A]; 400 m3 seawater/t at 1 eq/m3; today: discharged to sea, mostly without acid [U]"
+sector_share,seawater magnesia: share of USD20 requirement,0.00583,ratio,D,today consent odds
+sector_share,seawater magnesia: share of USD50 requirement,0.0183,ratio,D,today consent odds
+sector_share,seawater magnesia: share of USD100 requirement,0.0419,ratio,D,today consent odds
+sector_share,"seawater magnesia: share of USD20 requirement, consent held",0.0177,ratio,D,
+sector,cement and lime kiln dust leachate,1980.0,t CO2-eq/y upper bound,D on A,a very large works; 1 million m3/y [A]; saturated lime; today: dust returned to kiln; CO2 or acid
+sector_share,cement and lime kiln dust leachate: share of USD20 requirement,0.00219,ratio,D,today consent odds
+sector_share,cement and lime kiln dust leachate: share of USD50 requirement,0.00685,ratio,D,today consent odds
+sector_share,cement and lime kiln dust leachate: share of USD100 requirement,0.0157,ratio,D,today consent odds
+sector_share,"cement and lime kiln dust leachate: share of USD20 requirement, consent held",0.00662,ratio,D,
+sector,lime softening and desalination,0.0,t CO2-eq/y upper bound,D,"any; sludge is carbonate, brine is not alkaline; no free hydroxide to spare; today: CO2 recarbonation"
+sector_share,lime softening and desalination: share of USD20 requirement,0.0,ratio,D,today consent odds
+sector_share,lime softening and desalination: share of USD50 requirement,0.0,ratio,D,today consent odds
+sector_share,lime softening and desalination: share of USD100 requirement,0.0,ratio,D,today consent odds
+sector_share,"lime softening and desalination: share of USD20 requirement, consent held",0.0,ratio,D,
+reading,soda ash 3.0 Mt at typical 20 kg CaO/t,94200.0,t CO2-eq/y,"D on S,N",manual typical value
+reading,soda ash 3.0 Mt at Rosignano acid rate,212000.0,t CO2-eq/y,D on N,all soda-unit acid per t
+reading,Rosignano documented acid,48400.0,t CO2-eq/y,D from N,"2017 table, site note"
+reading,"Alunorte effluent, high reading (site note)",17000.0,t CO2-eq/y,"D on N,A",15 eq/m3
+reading,"soda ash 3.0 Mt, dissolved hydroxide, low (9 kg OH/t)",69900.0,t CO2-eq/y,D on S,manual Table 3-4
+reading,"soda ash 3.0 Mt, dissolved hydroxide, high (30 kg OH/t)",233000.0,t CO2-eq/y,D on S,manual Table 3-4
+reading,"Alunorte at Aughinish effluent soda rate, as Na2CO3",42200.0,t CO2-eq/y,"D on S,N",1.9 Mt/y Aughinish alumina [N]
+reading,"Alunorte at Aughinish effluent soda rate, as NaOH",56000.0,t CO2-eq/y,"D on S,N",
+reading,Alunorte at 53 kg caustic per t (Utkal),367000.0,t CO2-eq/y,D on U,search summary
+reading,Alunorte at 110 kg caustic per t (top of an industry range),762000.0,t CO2-eq/y,"D on S,U","trade article, unnamed estimates"
+reading,"Keqiao from the same plant CO2 dose, 0.44 kg/m3",74800.0,t CO2-eq/y,"D on S,A",CO2 that does the same neutralizing
+reading,Keqiao at one Turkish dose,159000.0,t CO2-eq/y,"D on S,A",1.04 kg H2SO4/m3
+reading,propylene oxide at 10 % excess,89400.0,t CO2-eq/y,"D on S,U",
+reading,"Cranston textile works, acid no longer bought since the 1990s",1080.0,t CO2-eq/y,D from U,2.66 million lb H2SO4
+reading,"Lanjigarh Na2O leaving in red mud, per t alumina at 1.2 t mud/t",70.8,kg NaOH-eq/t,"D on S,A",Na2O 4.57 % [S]; mud rate assumed
+reading,"Lanjigarh alumina output implied by its water figures, 2024-25",1970000.0,t/y,D from S,(process + drinking water per day) x 365 / 1.62 m3/t
+reading,"Lanjigarh red mud rate, 2024-25",1.49,t/t alumina,D from S,"2,926,414 t dry mud"
+reading,Lanjigarh soda in red mud at that rate,87.6,kg NaOH-eq/t,D from S,exceeds the 74.57 kg bought: solids take essentially all of it
+reading,"caustic per t at which Alunorte alone would meet USD20, today odds",131.0,kg NaOH/t,D,
+reading,"Keqiao bound as caustic per t of cloth (4 m3 per 100 m, 0.25 kg/m)",271.0,kg NaOH/t,"D on S,A",water use 3-5 t per 100 m [S]; cloth weight [A]
+reading,"Lanjigarh caustic bought, low year",74.57,kg/t,S,Form V 2024-25
+reading,"Lanjigarh caustic bought, high year",83.16,kg/t,S,Form V 2023-24
+reading,"Keqiao alkali dose if it alone met USD50, today odds",38.6,eq/m3,D,
+reading,"Keqiao alkali dose if it alone met USD20, today odds",121.0,eq/m3,D,
+reading,one Turkish dose as equivalents,21.2,eq/m3,D from S,
+reading,"carbide slag as solid lime, not acid-destroyed (2.2 Mt PVC x 2.1 t x 90 %)",4940000.0,t CO2-eq/y,"D on U,A",a different route: nothing to leave out
+chain,mol CO2 taken up per equivalent,0.667,factor,"N,A","site note, mean"
+chain,running product after: mol CO2 taken up per equivalent,0.667,net per t CO2-eq,D,
+chain,carbonate share counts 41 %,0.926,factor,"N,A","site note, mean"
+chain,running product after: carbonate share counts 41 %,0.618,net per t CO2-eq,D,gross uptake after the first two
+chain,calcium carbonate at the outfall,0.775,factor,"N,A","site note, mean"
+chain,running product after: calcium carbonate at the outfall,0.479,net per t CO2-eq,D,
+chain,5 % chance of no extra uptake,0.95,factor,"N,A","site note, mean"
+chain,running product after: 5 % chance of no extra uptake,0.455,net per t CO2-eq,D,
+chain,spared acid that needs limestone,0.911,factor,"N,A","site note, mean"
+chain,running product after: spared acid that needs limestone,0.415,net per t CO2-eq,D,
+chain,own emissions and storage buffer,0.95,factor,"N,A","site note, mean"
+chain,running product after: own emissions and storage buffer,0.394,net per t CO2-eq,D,
+chain,"part of the acid left out, mean over full and conditional grants",0.49,factor,"N,A","3 % full, 17 % at 20-60 %"
+chain,"usd20_today_consent_odds: gross uptake, full grant",559000.0,t/y,D,
+chain,"usd20_today_consent_odds: net, full grant",356000.0,net t/y,D,"site note thresholds.csv gives 374,000 and 123,000 from mean inputs"
+chain,"expected cost if all Rosignano soda-unit acid (48,400) went to the outfall, today_consent_odds",232.0,USD/net t,"D on N,A",
+chain,"usd20_consent_already_held: gross uptake, full grant",185000.0,t/y,D,
+chain,"usd20_consent_already_held: net, full grant",118000.0,net t/y,D,"site note thresholds.csv gives 374,000 and 123,000 from mean inputs"
+chain,"expected cost if all Rosignano soda-unit acid (48,400) went to the outfall, consent_already_held",87.0,USD/net t,"D on N,A",
+chain,"usd20_today: expected net, all outcomes",34900.0,net t/y,D,20 % chance of any consent
+chain,"700,000 net-equivalent in CO2-eq",1050000.0,t CO2-eq/y,D,
+sensitivity,"USD20, lowest per-site costs, alone, today_consent_odds",337000.0,t CO2-eq/y per works,"D on N,A",settled best-case site costs
+sensitivity,"USD20, lowest per-site costs, unlimited pool, today_consent_odds",150000.0,t CO2-eq/y per works,"D on N,A",settled best-case site costs
+pool,"smallest works that passes USD20 in an unlimited pool, today_consent_odds",477000.0,t CO2-eq/y per works,"D on N,A",shared costs set to zero
+pool,"same as million eq, USD20, today_consent_odds",10800.0,million eq/y,D,
+pool,"textile effluent per works for USD20, today_consent_odds, at 21.2 eq/m3",1400000.0,m3/day,"D on S,A",
+sensitivity,"USD50, lowest per-site costs, alone, today_consent_odds",104000.0,t CO2-eq/y per works,"D on N,A",settled best-case site costs
+sensitivity,"USD50, lowest per-site costs, unlimited pool, today_consent_odds",57700.0,t CO2-eq/y per works,"D on N,A",settled best-case site costs
+pool,"smallest works that passes USD50 in an unlimited pool, today_consent_odds",176000.0,t CO2-eq/y per works,"D on N,A",shared costs set to zero
+pool,"same as million eq, USD50, today_consent_odds",4000.0,million eq/y,D,
+pool,"textile effluent per works for USD50, today_consent_odds, at 21.2 eq/m3",516000.0,m3/day,"D on S,A",
+sensitivity,"USD20, lowest per-site costs, alone, consent_already_held",117000.0,t CO2-eq/y per works,"D on N,A",settled best-case site costs
+sensitivity,"USD20, lowest per-site costs, unlimited pool, consent_already_held",42600.0,t CO2-eq/y per works,"D on N,A",settled best-case site costs
+pool,"smallest works that passes USD20 in an unlimited pool, consent_already_held",145000.0,t CO2-eq/y per works,"D on N,A",shared costs set to zero
+pool,"same as million eq, USD20, consent_already_held",3290.0,million eq/y,D,
+pool,"textile effluent per works for USD20, consent_already_held, at 21.2 eq/m3",426000.0,m3/day,"D on S,A",
+sensitivity,"USD50, lowest per-site costs, alone, consent_already_held",33400.0,t CO2-eq/y per works,"D on N,A",settled best-case site costs
+sensitivity,"USD50, lowest per-site costs, unlimited pool, consent_already_held",16400.0,t CO2-eq/y per works,"D on N,A",settled best-case site costs
+pool,"smallest works that passes USD50 in an unlimited pool, consent_already_held",53400.0,t CO2-eq/y per works,"D on N,A",shared costs set to zero
+pool,"same as million eq, USD50, consent_already_held",1210.0,million eq/y,D,
+pool,"textile effluent per works for USD50, consent_already_held, at 21.2 eq/m3",157000.0,m3/day,"D on S,A",
+pool,"unlimited pool of 10000 m3/day textile plants, today_consent_odds",2440.0,USD/net t,D on A,best possible sharing
+pool,"unlimited pool of 10000 m3/day textile plants, consent_already_held",746.0,USD/net t,D on A,best possible sharing
+pool,alkali of one 10000 m3/day textile plant,3410.0,t CO2-eq/y,"D on S,A",
+pool,"unlimited pool of 50000 m3/day textile plants, today_consent_odds",491.0,USD/net t,D on A,best possible sharing
+pool,"unlimited pool of 50000 m3/day textile plants, consent_already_held",151.0,USD/net t,D on A,best possible sharing
+pool,alkali of one 50000 m3/day textile plant,17000.0,t CO2-eq/y,"D on S,A",
+pool,"fixed cost that stays with each works, central",999000.0,USD/y,"D on N,A","desk, permit, capital, site monitoring, site staff"
+pool,"fixed cost a programme shares, central",736000.0,USD/y,"D on N,A","method, central monitoring team"
+quoted,Rheinberg distiller waste volume,8.7,m3/t soda ash,S,"UBA 2001, Table 2"
+quoted,"Rheinberg outfall pH, low",9.5,pH,S,UBA 2001
+quoted,"Rheinberg outfall pH, high",11.3,pH,S,UBA 2001
+quoted,"Sanyou company total, 2018",3.4,Mt/y,S,"two sites: 2.3 near Tangshan, 1.1 in Qinghai"
+quoted,largest single works used (Haihua),3.0,Mt/y,S,industry table
+quoted,red mud Na2O at Lanjigarh,4.57,%,S,Form V 2024-25
+quoted,Keqiao daily capacity,820000,t/day,S,China News 2026
+quoted,"three-site pool, site note",622,USD/net t,N,effluent_sites
+quoted,"Rosignano alone, site note",497,USD/net t,N,effluent_sites

@@ -1,0 +1,49 @@
+key,url,what_was_read,date_opened,status
+puro_2025,https://carbonmeld.com/docs/red-trail-energy-llc-e3a0d8/7a2c1b17083c044d.pdf,"Red Trail output audit, Puro, 27 Feb 2025: tables 2 and 4, allocation text",2026-12-31,opened
+rte_plan,https://www.epa.gov/system/files/documents/2022-04/rtemrvplan.pdf,"MRV plan: 180,000 t/y, 20 y injection, 10 y care, 2-mile flowline",2026-12-31,opened
+bf_plan,https://www.epa.gov/system/files/documents/2023-06/bfscmrvplan.pdf,"project description: 200,000 t/y, 3-mile flowline, 20 y + 10 y",2026-12-31,opened
+bf23,https://www.epa.gov/system/files/documents/2024-10/2023_blue_flint_sequester_company_llc_mrv_report.pdf,"2023 report: 29,960.82 t",2026-12-31,opened
+rte22,https://www.epa.gov/system/files/documents/2023-09/2022_Red_Trail_Energy_MRV_Report.pdf,"monitoring narrative, no tonnage",2026-12-31,opened
+rte23,https://www.epa.gov/system/files/documents/2024-10/2023_red_trail_energy_llc_mrv_report.pdf,"monitoring narrative, no tonnage",2026-12-31,opened
+adm23,https://www.epa.gov/system/files/documents/2024-10/2023_archer_daniels_midland_co_mrv_report.pdf,vented and leaked amounts; no injected total,2026-12-31,opened
+adm_deck,https://www.rite.or.jp/news/events/pdf/1-2_Greenberg.pdf,"almost 5 Mt; pause; 2,670-3,940 t migrated",2026-12-31,opened
+epa_supply,https://www.epa.gov/ghgreporting/supply-underground-injection-and-geologic-sequestration-carbon-dioxide,Class VI tonnes 2016-2023,2026-12-31,opened
+epa_rr,https://www.epa.gov/ghgreporting/subpart-rr-geologic-sequestration-carbon-dioxide,list of approved MRV plans,2026-12-31,opened
+hlcp,https://ndlegis.gov/sites/default/files/committees/68-2023/25.5134.02000presentation1150.pdf,"Blue Flint $34M systems, about $60M project",2026-12-31,opened
+nd_minutes,https://ndlegis.gov/assembly/68-2023/interim/25-5134-03000-meeting-minutes.pdf,total investment $60 million,2026-12-31,opened
+rte10k22,https://www.sec.gov/Archives/edgar/data/1359687/000135968722000020/rte-20220930.htm,Red Trail 10-K FY2022: capitalized $38.5 million in assets related to the CCS Project; no CCS running cost (opened by the checker),2026-12-31,opened
+rte10k24,https://www.sec.gov/Archives/edgar/data/1359687/000135968725000002/rte-20240930.htm,"Red Trail 10-K FY2024: closure obligation $1,002,032; no CCS running cost (opened by the checker)",2026-12-31,opened
+gpre10k,https://www.sec.gov/Archives/edgar/data/1309402/000130940226000019/gpre-20251231.htm,"Green Plains 10-K FY2025: capacities 120, 120, 60 mmgy; carbon equipment liabilities $104.2M; no transport or storage fee in the parts read (opened by the checker)",2026-12-31,opened
+gevo_call,https://www.fool.com/earnings/call-transcripts/2026/03/05/gevo-gevo-q4-2025-earnings-call-transcript,"In Q4, about 80% of our carbon benefits remained attached to ethanol gallons; 173,000 t in 2025 (opened by the checker)",2026-12-31,opened
+payne,https://payneinstitute.mines.edu/largest-ccs-vcm-credit-issuance-to-date/,"$39M; 180,000 t",2026-12-31,opened
+eerc_2019,https://www.trimeric.com/assets/pages-from-1631156-red-trail-subtask-1.3-final-report.pdf,liquefaction $19.77M installed; 153.6 kWh/t,2026-12-31,opened
+eerc_2017,https://www.trimeric.com/assets/pages-from-1899941-red-trail-energy-final-report.pdf,"injection-grade $13.1M, 111.8 kWh/t",2026-12-31,opened
+eerc_ghgt,https://www.osti.gov/servlets/purl/1960760,"Table 2: liquefaction TASC $35.8M, $35/t captured",2026-12-31,opened
+eco,https://www.ecoengineers.us/wp-content/uploads/2024/03/EcoEngineers-Red-Tail-Case-Study-Website.pdf,Class VI portion estimated $30M,2026-12-31,opened
+pf_fact,https://www.epa.gov/system/files/documents/2026-01/pcc-fact-sheet_2025-12_final.pdf,"150,000 t/y; 5 miles; financial responsibility amounts",2026-12-31,opened
+gpre_call,https://s201.q4cdn.com/120229500/files/doc_events/2025/Nov/19/Stephens_GPRE_FS-Chat-Webcast-Transcript-Final.pdf,"about $130 million, 9% over 12 years",2026-12-31,opened
+gp_herald,https://carbonherald.com/green-plains-activates-carbon-capture-at-all-nebraska-ethanol-plants/,three plants operating; no tonnage,2026-12-31,opened
+andersons,https://uk.investing.com/news/stock-market-news/andersons-q3-2026-slides-record-profit-915m-acquisition-93CH-4957154,"Harvestone sequestration 200,000 t now, 597,000 future",2026-12-31,opened
+oe_wglt,https://www.wglt.org/local-news/2026-10-16/one-earth-energy-scales-back-proposed-carbon-capture-proposal-in-eastern-mclean-county,"one well, 5-mile line",2026-12-31,opened
+oe_agri,https://www.agrinews-pubs.com/business/2025/12/17/ethanol-plant-plans-future-expansion/,"521,000 t/y; expansion",2026-12-31,opened
+gevo_cdr,https://gevo.com/product/carbon-dioxide-removal/,"180,000 t/y; 378,000 credits",2026-12-31,opened
+fs_agfeed,https://agfeed.com.br/esg/fs-acerta-venda-futura-de-creditos-de-carbono-e-preve-beccs-para-2026/,"July 2026 target; 423,000 per year",2026-12-31,opened
+first_note,../biogenic/README.md,earlier figures for ADM value and Summit,2026-12-31,opened
+gevo_snip,https://investors.gevo.com/static-files/8cedd914-9418-4e6b-9d3f-0fb4db9b835b,403; tonnes by quarter seen in search summaries only,2026-12-31,could_not_open
+gevo_gnw,https://www.globenewswire.com/news-release/2026/11/10/3400173/23976/en/gevo-reports-record-third-quarter-2026-financial-results.html,403,2026-12-31,could_not_open
+dmr,https://www.dmr.nd.gov/dmr/oilgas/ClassVI,no answer (two tries on two files of this site),2026-12-31,could_not_open
+regs,https://downloads.regulations.gov/EPA-R05-OW-2026-6569-0297/content.pdf,403,2026-12-31,could_not_open
+rex_ir,https://investors.rexamerican.com/node/13051/html,403,2026-12-31,could_not_open
+rex_snip,search summaries of REX filings,$59.5M on sequestration,2026-12-31,could_not_open
+gasworld,https://www.gasworld.com/story/agricultural-company-launches-ccs-operations-at-kansas-ethanol-plant/2256122.article/,403,2026-12-31,could_not_open
+kxnet,https://www.kxnet.com/news/local-news/underwood-ethanol-plant-now-has-multi-million-dollar-carbon-capture-and-storage-facility-one-of-first-in-nation/,403,2026-12-31,could_not_open
+agribiz,https://www.theagribiz.com/empresas/bioenergia/bndes-libera-384-milhoes-para-projeto-de-estocagem-de-carbono-da-fs,403,2026-12-31,could_not_open
+coop_snip,https://westcentralonline.com/articles/carbon-capture-project-brings-major-emissions-reductions-to-belle-plaine,405; figures from search summaries,2026-12-31,could_not_open
+trail_snip,search summaries,Trailblazer shippers,2026-12-31,could_not_open
+mq_snip,search summaries,Marquis permit,2026-12-31,could_not_open
+fr_snip,search summaries,Front Range permit,2026-12-31,could_not_open
+ca_snip,search summaries,Carbon America,2026-12-31,could_not_open
+aem_snip,search summaries,Aemetis,2026-12-31,could_not_open
+fs_snip,search summaries,"R$500M, R$384.3M",2026-12-31,could_not_open
+gs_snip,search summaries,Greensand,2026-12-31,could_not_open
+summit_snip,search summaries,Summit reroute,2026-12-31,could_not_open

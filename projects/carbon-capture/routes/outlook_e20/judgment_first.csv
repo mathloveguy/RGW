@@ -1,0 +1,73 @@
+family,name,storage_class,year,threshold_usd,probability_percent,basis
+1,"Machines, underground storage",A,2035,20,0.005,"central 249-371, best 165-184; injection alone 31 expected at 1 Mt/y"
+1,"Machines, underground storage",A,2035,50,0.05,"central 249-371, best 165-184; injection alone 31 expected at 1 Mt/y"
+1,"Machines, underground storage",A,2035,100,0.5,"central 249-371, best 165-184; injection alone 31 expected at 1 Mt/y"
+1,"Machines, underground storage",A,2040,20,0.02,"central 249-371, best 165-184; injection alone 31 expected at 1 Mt/y"
+1,"Machines, underground storage",A,2040,50,0.2,"central 249-371, best 165-184; injection alone 31 expected at 1 Mt/y"
+1,"Machines, underground storage",A,2040,100,2,"central 249-371, best 165-184; injection alone 31 expected at 1 Mt/y"
+2,"Machines or passive contactors, mineral or bicarbonate storage",A,2035,20,0.03,"film machine 244 expected, 19.6 with every untested lever"
+2,"Machines or passive contactors, mineral or bicarbonate storage",A,2035,50,0.2,"film machine 244 expected, 19.6 with every untested lever"
+2,"Machines or passive contactors, mineral or bicarbonate storage",A,2035,100,0.8,"film machine 244 expected, 19.6 with every untested lever"
+2,"Machines or passive contactors, mineral or bicarbonate storage",A,2040,20,0.1,"film machine 244 expected, 19.6 with every untested lever"
+2,"Machines or passive contactors, mineral or bicarbonate storage",A,2040,50,0.7,"film machine 244 expected, 19.6 with every untested lever"
+2,"Machines or passive contactors, mineral or bicarbonate storage",A,2040,100,2.5,"film machine 244 expected, 19.6 with every untested lever"
+3,"Plant-captured point-source CO2, underground (not air capture)",A,2035,20,0.4,Red Trail 75 expected and running; 30-37 judged lowest plausible by 2035
+3,"Plant-captured point-source CO2, underground (not air capture)",A,2035,50,30,Red Trail 75 expected and running; 30-37 judged lowest plausible by 2035
+3,"Plant-captured point-source CO2, underground (not air capture)",A,2035,100,92,Red Trail 75 expected and running; 30-37 judged lowest plausible by 2035
+3,"Plant-captured point-source CO2, underground (not air capture)",A,2040,20,1,Red Trail 75 expected and running; 30-37 judged lowest plausible by 2035
+3,"Plant-captured point-source CO2, underground (not air capture)",A,2040,50,40,Red Trail 75 expected and running; 30-37 judged lowest plausible by 2035
+3,"Plant-captured point-source CO2, underground (not air capture)",A,2040,100,95,Red Trail 75 expected and running; 30-37 judged lowest plausible by 2035
+4,Waste alkalinity,A,2035,20,0.2,"best real works 497 at 760 t/y; paper works of 200,000 t/y 48"
+4,Waste alkalinity,A,2035,50,1,"best real works 497 at 760 t/y; paper works of 200,000 t/y 48"
+4,Waste alkalinity,A,2035,100,2.5,"best real works 497 at 760 t/y; paper works of 200,000 t/y 48"
+4,Waste alkalinity,A,2040,20,0.6,"best real works 497 at 760 t/y; paper works of 200,000 t/y 48"
+4,Waste alkalinity,A,2040,50,2.5,"best real works 497 at 760 t/y; paper works of 200,000 t/y 48"
+4,Waste alkalinity,A,2040,100,5,"best real works 497 at 760 t/y; paper works of 200,000 t/y 48"
+5,Rock weathering on land,A if shown,2035,20,0.04,"cropland rock about 420 central, 127 best; microbes 1,030 expected"
+5,Rock weathering on land,A if shown,2035,50,0.3,"cropland rock about 420 central, 127 best; microbes 1,030 expected"
+5,Rock weathering on land,A if shown,2035,100,1.5,"cropland rock about 420 central, 127 best; microbes 1,030 expected"
+5,Rock weathering on land,A if shown,2040,20,0.2,"cropland rock about 420 central, 127 best; microbes 1,030 expected"
+5,Rock weathering on land,A if shown,2040,50,1.2,"cropland rock about 420 central, 127 best; microbes 1,030 expected"
+5,Rock weathering on land,A if shown,2040,100,5,"cropland rock about 420 central, 127 best; microbes 1,030 expected"
+6,Ocean alkalinity and electrochemical,A,2035,20,0.03,"shore slag about 130 central, 33 best; lowest contract found 272"
+6,Ocean alkalinity and electrochemical,A,2035,50,0.2,"shore slag about 130 central, 33 best; lowest contract found 272"
+6,Ocean alkalinity and electrochemical,A,2035,100,1.2,"shore slag about 130 central, 33 best; lowest contract found 272"
+6,Ocean alkalinity and electrochemical,A,2040,20,0.15,"shore slag about 130 central, 33 best; lowest contract found 272"
+6,Ocean alkalinity and electrochemical,A,2040,50,0.9,"shore slag about 130 central, 33 best; lowest contract found 272"
+6,Ocean alkalinity and electrochemical,A,2040,100,4,"shore slag about 130 central, 33 best; lowest contract found 272"
+7,"Biomass made durable, any class",mostly B,2035,20,0.5,"slash 85, biochar 150, buried wood 157 expected; offers at 87-100"
+7,"Biomass made durable, any class",mostly B,2035,50,8,"slash 85, biochar 150, buried wood 157 expected; offers at 87-100"
+7,"Biomass made durable, any class",mostly B,2035,100,50,"slash 85, biochar 150, buried wood 157 expected; offers at 87-100"
+7,"Biomass made durable, any class",mostly B,2040,20,1.2,"slash 85, biochar 150, buried wood 157 expected; offers at 87-100"
+7,"Biomass made durable, any class",mostly B,2040,50,15,"slash 85, biochar 150, buried wood 157 expected; offers at 87-100"
+7,"Biomass made durable, any class",mostly B,2040,100,65,"slash 85, biochar 150, buried wood 157 expected; offers at 87-100"
+7A,Class A part of family 7: slurry or bio-oil injection,A,2035,20,0.05,"sludge 173, distillery waste 142 expected; contract average 382"
+7A,Class A part of family 7: slurry or bio-oil injection,A,2035,50,0.7,"sludge 173, distillery waste 142 expected; contract average 382"
+7A,Class A part of family 7: slurry or bio-oil injection,A,2035,100,4,"sludge 173, distillery waste 142 expected; contract average 382"
+7A,Class A part of family 7: slurry or bio-oil injection,A,2040,20,0.15,"sludge 173, distillery waste 142 expected; contract average 382"
+7A,Class A part of family 7: slurry or bio-oil injection,A,2040,50,1.8,"sludge 173, distillery waste 142 expected; contract average 382"
+7A,Class A part of family 7: slurry or bio-oil injection,A,2040,100,8,"sludge 173, distillery waste 142 expected; contract average 382"
+8,Ocean biology,B at most,2035,20,0.1,"iron 140 expected, 16 best; research only under present rules"
+8,Ocean biology,B at most,2035,50,0.4,"iron 140 expected, 16 best; research only under present rules"
+8,Ocean biology,B at most,2035,100,0.8,"iron 140 expected, 16 best; research only under present rules"
+8,Ocean biology,B at most,2040,20,0.6,"iron 140 expected, 16 best; research only under present rules"
+8,Ocean biology,B at most,2040,50,2,"iron 140 expected, 16 best; research only under present rules"
+8,Ocean biology,B at most,2040,100,3.5,"iron 140 expected, 16 best; research only under present rules"
+9,Forest regrowth,C,2035,20,12,"Acre 53, cheapest modeled land 24 expected; programmes report 11-32 partial"
+9,Forest regrowth,C,2035,50,62,"Acre 53, cheapest modeled land 24 expected; programmes report 11-32 partial"
+9,Forest regrowth,C,2035,100,92,"Acre 53, cheapest modeled land 24 expected; programmes report 11-32 partial"
+9,Forest regrowth,C,2040,20,18,"Acre 53, cheapest modeled land 24 expected; programmes report 11-32 partial"
+9,Forest regrowth,C,2040,50,70,"Acre 53, cheapest modeled land 24 expected; programmes report 11-32 partial"
+9,Forest regrowth,C,2040,100,95,"Acre 53, cheapest modeled land 24 expected; programmes report 11-32 partial"
+10,"ANY class A route from ambient air (1, 2, 4, 5, 6, 7A)",A,2035,20,0.3,union of the class A air rows
+10,"ANY class A route from ambient air (1, 2, 4, 5, 6, 7A)",A,2035,50,2.2,union of the class A air rows
+10,"ANY class A route from ambient air (1, 2, 4, 5, 6, 7A)",A,2035,100,9,union of the class A air rows
+10,"ANY class A route from ambient air (1, 2, 4, 5, 6, 7A)",A,2040,20,1,union of the class A air rows
+10,"ANY class A route from ambient air (1, 2, 4, 5, 6, 7A)",A,2040,50,5,union of the class A air rows
+10,"ANY class A route from ambient air (1, 2, 4, 5, 6, 7A)",A,2040,100,20,union of the class A air rows
+11,Any class A route including plant-captured carbon (10 plus 3),A,2035,20,0.65,almost entirely family 3 at 50 and 100
+11,Any class A route including plant-captured carbon (10 plus 3),A,2035,50,31,almost entirely family 3 at 50 and 100
+11,Any class A route including plant-captured carbon (10 plus 3),A,2035,100,93,almost entirely family 3 at 50 and 100
+11,Any class A route including plant-captured carbon (10 plus 3),A,2040,20,1.9,almost entirely family 3 at 50 and 100
+11,Any class A route including plant-captured carbon (10 plus 3),A,2040,50,43,almost entirely family 3 at 50 and 100
+11,Any class A route including plant-captured carbon (10 plus 3),A,2040,100,96,almost entirely family 3 at 50 and 100

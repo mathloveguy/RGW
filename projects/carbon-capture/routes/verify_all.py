@@ -18,6 +18,14 @@ rewrite are not tested by this. Every script in a folder is run. A CSV that
 differs only in line endings is reported as `line endings only`, apart from a
 real difference.
 
+Known stops (optional hand-kept input known_stops.csv: note, script, exit_code,
+message_contains, status, reason). A script whose exit code and output match an
+entry is reported as `stops by design` (a registered stop, such as a
+pre-registered analysis ending in no verdict) or `needs a data file` (an input
+that is not redistributed is absent, so committed outputs were not re-derived);
+neither counts as failed, but a CSV it rewrites that differs is still `differs`.
+The temporary copy includes such a data file when it exists locally.
+
 Outputs, written beside this file:
   ledger.csv    all note ledgers, with `note`, `row_in_note` and parsed numbers
   summary.csv   one row per note
@@ -71,7 +79,8 @@ says measured, contract, transaction, actual spending, reported, field data or
 survey; rows whose evidence_class says assumed, assumptions, no field test or
 model calibrated are excluded). The last subset is a text match, not a review.
 
-Exit status is non-zero only if a script failed to run.
+Exit status is non-zero only if a script failed to run; a known stop is not a
+failure.
 """
 import csv
 import os
@@ -86,6 +95,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 SELF = Path(__file__).name
 TIMEOUT = 90  # seconds per script
+KNOWN_STATUSES = ("stops by design", "needs a data file")
+STATUS_ORDER = ("failed", "differs", "line endings only", *KNOWN_STATUSES,
+                "reproduced", "ran, wrote no CSV")
 
 COMMON = ("route variant evidence_class basis_year gross_cost_usd_per_t net_factor "
           "net_cost_usd_per_net_t lowest_credible_usd_per_net_t durability_class "
@@ -237,7 +249,26 @@ def first_diff(a, b):
     return "bytes differ"
 
 
-def reproduce(note, script):
+def load_known_stops(notes):
+    """Read known_stops.csv; return (entries, warnings)."""
+    path = ROOT / "known_stops.csv"
+    if not path.exists():
+        return [], []
+    entries, warnings = [], []
+    with open(path, newline="", encoding="utf-8-sig") as f:
+        for e in csv.DictReader(f):
+            e = {k: (v or "").strip() for k, v in e.items() if k is not None}
+            name = f"{e.get('note')}/{e.get('script')}"
+            if e.get("script") not in notes.get(e.get("note"), []):
+                warnings.append(f"known stop matches no script: {name}")
+            elif e.get("status") not in KNOWN_STATUSES or not e.get("message_contains"):
+                warnings.append(f"known stop ignored (bad status or empty message): {name}")
+            else:
+                entries.append(e)
+    return entries, warnings
+
+
+def reproduce(note, script, stops):
     """Return (status, detail, number of CSVs rewritten)."""
     with tempfile.TemporaryDirectory() as tmp:
         work = Path(tmp) / "routes"
@@ -252,7 +283,12 @@ def reproduce(note, script):
                                  capture_output=True, timeout=TIMEOUT)
         except subprocess.TimeoutExpired:
             return "failed", f"timed out after {TIMEOUT} s", 0
-        if run.returncode != 0:
+        output = (run.stdout + run.stderr).decode("utf-8", "replace")
+        stop = next((e for e in stops
+                     if e["note"] == note and e["script"] == script
+                     and e.get("exit_code") == str(run.returncode)
+                     and e["message_contains"] in output), None)
+        if run.returncode != 0 and not stop:
             err = run.stderr.decode("utf-8", "replace").strip().splitlines()
             return "failed", err[-1] if err else f"exit {run.returncode}", 0
         written = sorted(p for p in work.rglob("*.csv") if p.stat().st_mtime > 1)
@@ -275,6 +311,8 @@ def reproduce(note, script):
             return "differs", "; ".join(problems), len(written)
         if endings:
             return "line endings only", ", ".join(endings), len(written)
+        if stop:
+            return stop["status"], stop.get("reason", ""), len(written)
         if not written:
             return "ran, wrote no CSV", "exit 0; nothing to compare", 0
         return "reproduced", "", len(written)
@@ -292,15 +330,15 @@ def main():
     print(f"{len(notes)} note folders")
 
     status, failed = {}, False
+    stops, stop_warnings = load_known_stops(notes)
     for note, scripts in notes.items():
         results = []
         for script in scripts:
-            st, detail, n = reproduce(note, script)
+            st, detail, n = reproduce(note, script, stops)
             results.append(st)
             failed |= st == "failed"
             print(f"  {st:10s} {note}/{script} ({n} CSVs rewritten) {detail}")
-        status[note] = next((s for s in ("failed", "differs", "line endings only", "reproduced", "ran, wrote no CSV") if s in results),
-                            "no script")
+        status[note] = next((s for s in STATUS_ORDER if s in results), "no script")
 
     merged, extras, unparsed, problems, no_ledger = [], [], [], [], []
     for note in notes:
@@ -344,7 +382,7 @@ def main():
             row["_cost"], row["_low"], row["_scale"] = cost, low, scale
             merged.append(row)
 
-    warnings = apply_flags(merged) + apply_superseded(merged)
+    warnings = stop_warnings + apply_flags(merged) + apply_superseded(merged)
     header = ["note", "row_in_note"] + COMMON + extras + PARSED
     write("ledger.csv", header, [{k: r.get(k, "") for k in header} for r in merged])
 

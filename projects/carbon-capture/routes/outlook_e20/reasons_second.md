@@ -1,0 +1,61 @@
+# Outlook for $20, $50 and $100: second, independent judgment
+
+31 December 2026. Probabilities are in `judgment_second.csv`, written first. **They are one AI's judgment, not data.** Base figures come from tonight's notes (under `projects/carbon-capture/routes/`); I opened no new outside source. "Operation" means one real operation of 100,000 net t/y or more whose true all-in cost meets the mark, whether or not anyone has audited it. Family 7 is split: 7 (any class) and 7A (class A only).
+
+## B. Reasons
+
+**1. Machines, underground.** Base $249-371 central, $165-184 best (`roadmap`). Fall would come from modules, cheap heat and capital, perhaps Chinese manufacture [A]. Whole-system learning is published at 5-10% per doubling (`levers/learning`), from delivery of only thousands of tonnes. Compression and storage alone are $17-33. $20 needs a new capture chemistry that removes most capital and energy, plus nearly free storage.
+
+**2. Contactors, mineral or bicarbonate.** Film machine expected $244 (`expected`); $19.6 only with every untested lever. Avoiding compression is the attraction. It needs free alkalinity or very cheap regeneration, and proof that open surfaces take up CO2 as modeled. $20 needs a passive contactor that lasts years with almost no labor, fed by idle alkali.
+
+**3. Plant-captured, underground (not air capture).** Red Trail $75 expected; no-site 2035 case $30-37 (`replication/fermentation`, `biogenic_e20`). Running costs are assumed at every plant, so true costs may already be lower. Fall: 0.5-2 Mt sites, gaseous compression, shared wells. $20 net needs very large clustered sources, cheap power and money, and light monitoring rules.
+
+**4. Waste alkalinity.** Best site $497; paper 200,000 t works $48, $18 near 700,000 t of alkali (`effluent_sites`, `expected`). I sit above the study's near-zero because China and India were hardly searched and mine-tailings work may scale. Against: the largest documented stream is under 50,000 t, consent is doubtful, and much uptake is not additional.
+
+**5. Rock and microbes.** Rock $417 central, $127 best; microbes undecided, $1,030 expected (`replication/croprock`, `microbial/fieldcheck`). Fall: tropical sites, quarry fines, short hauls, cheap labor, faster measured weathering; or a real microbial gain. Against: proving export to the sea and additionality. $20 almost requires a large microbial or biological speed-up, confirmed with tracers.
+
+**6. Ocean alkalinity, electrochemical.** Central $99-219 for ocean alkalinity (`coverage`); favorable membrane regeneration for air capture alone is $20 before contactor or storage. Fall: cheap alkaline minerals dissolved at coastal outfalls, or cheaper membranes and power. Against: monitoring (a two-answer survey mean of $29, `ancillary`) and permits. $20 needs free alkali and accepted model-based verification.
+
+**7. Durable biomass.** Burial expected $157, biochar $150, slash $85 (`expected`); asking prices $87-100 (`claims_e20`). Rows B can fall with free residue, casting or burial at scale and longer decay records. Class A (7A): sludge slurry expected $173, best $44 (`sweep_e20`); it needs thick waste that already travels to a well. $20 in class A needs wet waste of roughly 300 kg CO2 per m3 beside a large well field.
+
+**8. Ocean biology (class B at best).** Iron expected $140, $19.7 if blooms reliably sink (`expected`). One trial of thirteen showed induced deep export. Law restricts it to research, so a 100,000 t operation is the main barrier. $20 needs repeated measured export and a legal regime.
+
+**9. Forest regrowth (class C).** $53 Acre, $96 Para, $24 on modeled land; real programmes $11-32, partial costs (`replication/reconcile_forest`). My $20 odds are high because the question asks for only one project anywhere, among many countries and natural-regeneration designs. Against: land rent, leakage, loss and discounting.
+
+## C. Even-odds cost, 100,000 t/y operation exists
+
+| | by 2035 | by 2040 |
+|---|---:|---:|
+| Class A from ambient air | $230 | $140 |
+| Class A including plant-captured | $38 | $33 |
+| Class C | $22 | $18 |
+
+## D. Five research bets, best chance per dollar first
+
+All costs, times and chances are assumed [A]. "Leaves" means expected cost if the bet succeeds.
+
+| Bet | Who | Cost, time | Chance | Leaves |
+|---|---|---|---:|---|
+| 1. Alkali screen including China, India: large works destroying alkalinity with bought acid, or idle wet lime | one private person can fund | $5-20k, 3 months | 10% | about $48 at 200,000 t of alkali; near $20 at 700,000; consent still open |
+| 2. Real cost of storage after capture at 0.5-2 Mt ethanol sites: filings first, then engineering quote with shared well and compression | filings: one person; quote: company or public programme | $1k then $50-300k, 1 year | 50% of showing $50 or less | $37-46, plant-captured |
+| 3. Waste slurry injection with real operating costs, at sites where waste already moves (sludge, feedlot, distillery) | desk: one person; test: company and regulator | $20k then $1-3M, 2 years | 15% | $60-120, class A |
+| 4. Tropical quarry-fines weathering with tracers, drainage sampling and full cost accounts, including a microbial arm | government or company; a person could co-fund one field | $1-3M, 3-4 years | 20% | $100-150; about $20-70 only if a large biological gain appears (about 3%) |
+| 5. Machine: outdoor ageing of purchasable sorbents and contactors, results published | university or public programme | $0.2-1M, 15-24 months | 20% | about $300 central, $165 best; does not approach $50 |
+
+A single private person can usefully do bet 1 and the first step of bets 2 and 3. Storage-rule reform (monitoring in proportion to risk) is for governments.
+
+## E. What would change my mind within two years
+
+**Up threefold or more at $20 or $50 (class A from air):**
+1. A named works destroying at least 400,000 t/y CO2-equivalent of alkali with bought acid, with a regulator not saying no.
+2. A traced, independent two-season trial showing 5 t CO2/ha/y or more of additional removal from a cheap inoculant or amendment.
+3. A field unit of 1,000 t/y or more (slurry injection, alkalinity or contactor) with audited all-in cost under $100.
+
+**Down threefold or more.** One failure alone would rarely do this at $20, since several routes share it.
+1. Traced trials find no export to water and no microbial gain, and rock weathers under 20% in two years.
+2. The global alkali screen finds nothing above 50,000 t/y, and discharge applications are refused.
+3. Large first machine plants report all-in costs above $500 with energy above design and no cheaper second generation (machines at $100), while ocean alkalinity is restricted to research.
+
+## Limits
+
+Unions assume members are positively correlated (shared power prices, verification rules, policy interest). Probabilities below 1% mean little beyond "very unlikely". The high figure for plant-captured CO2 at $50 departs from the study's zero documented supply: it rests on judged errors in assumed running costs and on nine to fourteen more years of larger sites.

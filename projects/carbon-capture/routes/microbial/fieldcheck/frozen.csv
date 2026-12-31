@@ -1,0 +1,2 @@
+estimator,effect_tco2_ha_y,se_tco2_ha_y,df,lower90_one_sided,upper90_one_sided,ci95_low,ci95_high,perm_p_one_sided,perm_p_two_sided,frozen_at
+"difference of unweighted means of 14 field-by-arm units (8 treated, 6 control), Welch",1.459,6.174,9.42,-7.05,9.97,-12.41,15.33,0.4266,0.8398,2026-12-31 22:40:31 KST

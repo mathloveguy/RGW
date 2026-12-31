@@ -1,0 +1,6 @@
+key,url,what_was_read,date_opened,status
+dataset15215207,https://zenodo.org/records/15215207,"local copy of Field trial dataset.xlsx (md5 cc63f6677a6d716b88487292534b442a, CC BY 4.0), both sheets, every cell; web page not opened by this session",2026-12-31,opened (local file)
+timmermann2025,https://doi.org/10.1111/gcb.70216,"not opened by this session; headline figures, depth and bulk density taken from the notes below",2026-12-31,not opened here
+rebuild,../../replication/microbial/README.md,"settled cost figures; replication.py, results.csv, checked.csv",2026-12-31,opened (repository)
+firstpass,../README.md,"first-pass note: silicate calcium stock, kinetics, column results, depth artefact, 10 % judgment",2026-12-31,opened (repository)
+registered,../reanalysis/README.md,"registered run's outcome and exploratory results; opened only after frozen.csv was written",2026-12-31,opened (repository)

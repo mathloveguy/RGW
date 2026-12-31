@@ -1,0 +1,11 @@
+line,low,mode,high,tag,decision_or_unknown,basis
+product,5,22.5,30,A on S,unknown (price),"settled note: 5 best, 9.10 USD/acre comparable blend central"
+application,0,1,2,A,unknown,settled note's three cases
+agronomy_and_enrolment,2,6,15,A,unknown,settled note's three cases
+sample_usd_each,19,55,80,"N, A",unknown (price),settled note 19 and 55; high end judged
+modelling_data,0.3,1,2,A,unknown,settled note's three cases
+programme_fixed_musd_y,1.5,1.5,3.0,A,unknown,settled note 1.5-2.0; overrun judged; divided by area
+development_capital_musd,10,38,60,A,unknown,settled note 10 and 38; overrun judged; 7.5 %/y; divided by area
+farmer_payment,7.4,25.45,30,"S, A",unknown (market),seller's published 10 USD/treated acre plus 3 USD on a tenth more land; low = 3 USD/acre
+points_per_ha,,0.06,,A,decision,protocol floor in settled note; 2 visits
+programme_area_ha,,200000,,A,decision,settled central programme; 2 Mha shown as sensitivity

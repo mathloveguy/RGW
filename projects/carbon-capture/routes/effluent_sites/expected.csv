@@ -1,0 +1,80 @@
+scenario,deployment,expected_usd_per_net_t,median,p10,p90,share_no_removal,share_le_20,share_le_50,share_le_100,expected_net_t_per_yr,net_t_per_yr_if_any,expected_cost_usd_per_yr
+base,rosignano,497,no removal,592,no removal,0.826,0,0,0.00266,761,4370,378000
+base,aughinish,992,no removal,no removal,no removal,0.93,0,0,0,180,2580,178000
+base,alunorte,1310,no removal,no removal,no removal,0.975,0,0,0,57.7,2270,75500
+base,pool_all,622,no removal,550,no removal,0.767,0,0,0.00143,999,4280,621000
+base,rosignano_if_it_proceeds,433,540,198,2880,0.0527,0,0,0.0145,4140,4370,1790000
+base,pool_if_any_proceeds,516,653,244,2420,0.0454,0,0,0.00585,4090,4280,2110000
+"base, no registry fee",rosignano,487,no removal,582,no removal,0.826,0,0,0.00419,761,4370,371000
+"base, no registry fee",aughinish,981,no removal,no removal,no removal,0.93,0,0,0,180,2580,177000
+"base, no registry fee",alunorte,1300,no removal,no removal,no removal,0.975,0,0,0,57.7,2270,74900
+"base, no registry fee",pool_all,612,no removal,540,no removal,0.767,0,0,0.00241,999,4280,611000
+"base, no registry fee",rosignano_if_it_proceeds,424,530,189,2850,0.0527,0,0,0.0227,4140,4370,1750000
+"base, no registry fee",pool_if_any_proceeds,506,644,235,2410,0.0454,0,0,0.00984,4090,4280,2070000
+consent certain (not E20: shows what consent is worth),rosignano,176,195,102,no removal,0.13,0,0,0.09,7760,8920,1360000
+consent certain (not E20: shows what consent is worth),aughinish,268,305,187,no removal,0.311,0,0,4.5e-05,3870,5620,1040000
+consent certain (not E20: shows what consent is worth),alunorte,314,no removal,263,no removal,0.752,0,0,0,1210,4880,380000
+consent certain (not E20: shows what consent is worth),pool_all,202,209,129,470,0.0306,0,0,0.0185,12800,13200,2600000
+consent certain (not E20: shows what consent is worth),rosignano_if_it_proceeds,176,181,100,806,0.0507,0,0,0.0983,8470,8920,1490000
+consent certain (not E20: shows what consent is worth),pool_if_any_proceeds,202,207,129,435,0.0138,0,0,0.0189,13100,13200,2640000
+"lenient consent 0.3 clean, 0.4 costly, 0.3 refused",rosignano,309,913,147,no removal,0.391,0,0,0.027,3580,5880,1110000
+"lenient consent 0.3 clean, 0.4 costly, 0.3 refused",aughinish,481,no removal,245,no removal,0.518,0,0,1e-05,1780,3700,858000
+"lenient consent 0.3 clean, 0.4 costly, 0.3 refused",alunorte,572,no removal,751,no removal,0.827,0,0,0,554,3210,317000
+"lenient consent 0.3 clean, 0.4 costly, 0.3 refused",pool_all,366,556,182,no removal,0.205,0,0,0.00818,5910,7440,2170000
+"lenient consent 0.3 clean, 0.4 costly, 0.3 refused",rosignano_if_it_proceeds,304,395,123,2190,0.0506,0,0,0.0421,5580,5880,1700000
+"lenient consent 0.3 clean, 0.4 costly, 0.3 refused",pool_if_any_proceeds,362,431,169,1400,0.0241,0,0,0.01,7260,7440,2630000
+"harsh consent 0, 0.05",rosignano,922,no removal,no removal,no removal,0.956,0,0,0,154,3540,142000
+"harsh consent 0, 0.05",aughinish,1490,no removal,no removal,no removal,0.966,0,0,0,77.1,2260,115000
+"harsh consent 0, 0.05",alunorte,2200,no removal,no removal,no removal,0.988,0,0,0,23.8,1950,52500
+"harsh consent 0, 0.05",pool_all,1200,no removal,no removal,no removal,0.923,0,0,0,255,3320,306000
+"harsh consent 0, 0.05",rosignano_if_it_proceeds,550,613,276,2950,0.0501,0,0,0,3360,3540,1850000
+"harsh consent 0, 0.05",pool_if_any_proceeds,690,784,361,2370,0.0426,0,0,0,3180,3320,2190000
+no acid leakage,rosignano,454,no removal,521,no removal,0.826,0,0,0.00313,836,4800,380000
+no acid leakage,aughinish,933,no removal,no removal,no removal,0.93,0,0,0,191,2740,179000
+no acid leakage,alunorte,1240,no removal,no removal,no removal,0.975,0,0,0,61.2,2410,75600
+no acid leakage,pool_all,572,no removal,500,no removal,0.767,0,0,0.0017,1090,4670,622000
+no acid leakage,rosignano_if_it_proceeds,396,480,181,2370,0.0527,0,0,0.017,4540,4800,1800000
+no acid leakage,pool_if_any_proceeds,475,590,228,1950,0.0454,0,0,0.00698,4460,4670,2110000
+acid always leaks to limestone,rosignano,1080,no removal,1260,no removal,0.826,0,0,0,343,1970,372000
+acid always leaks to limestone,aughinish,2260,no removal,no removal,no removal,0.93,0,0,0,78.4,1130,178000
+acid always leaks to limestone,alunorte,3000,no removal,no removal,no removal,0.975,0,0,0,25.1,988,75300
+acid always leaks to limestone,pool_all,1380,no removal,1210,no removal,0.767,0,0,0,446,1910,614000
+acid always leaks to limestone,rosignano_if_it_proceeds,942,1160,411,5770,0.0527,0,0,0,1860,1970,1760000
+acid always leaks to limestone,pool_if_any_proceeds,1140,1430,528,4760,0.0454,0,0,0,1830,1910,2080000
+"first author's consent weights 5/15/80 and 2/8/90, same staging",rosignano,432,no removal,543,no removal,0.827,0,0,0.00468,852,4930,369000
+"first author's consent weights 5/15/80 and 2/8/90, same staging",aughinish,869,no removal,no removal,no removal,0.931,0,0,0,200,2900,174000
+"first author's consent weights 5/15/80 and 2/8/90, same staging",alunorte,1170,no removal,no removal,no removal,0.975,0,0,0,63.2,2510,74000
+"first author's consent weights 5/15/80 and 2/8/90, same staging",pool_all,543,no removal,489,no removal,0.769,0,0,0.00267,1120,4820,606000
+"first author's consent weights 5/15/80 and 2/8/90, same staging",rosignano_if_it_proceeds,376,487,154,2550,0.0513,0,0,0.0257,4670,4930,1760000
+"first author's consent weights 5/15/80 and 2/8/90, same staging",pool_if_any_proceeds,448,591,199,2240,0.0444,0,0,0.011,4610,4820,2070000
+"stop below 10,000 t instead of 5,000",rosignano,455,no removal,700,no removal,0.861,0,0,0.00266,674,4840,307000
+"stop below 10,000 t instead of 5,000",aughinish,26500,no removal,no removal,no removal,1,0,0,0,0.675,3970,17900
+"stop below 10,000 t instead of 5,000",alunorte,181000,no removal,no removal,no removal,1,0,0,0,0.0971,4860,17600
+"stop below 10,000 t instead of 5,000",pool_all,505,no removal,708,no removal,0.861,0,0,0.00232,675,4840,341000
+"stop below 10,000 t instead of 5,000",rosignano_if_it_proceeds,393,474,181,2410,0.053,0,0,0.0181,4580,4840,1800000
+"stop below 10,000 t instead of 5,000",pool_if_any_proceeds,398,481,185,2440,0.0529,0,0,0.0158,4580,4840,1820000
+40-80 % of the acid left out under conditions,rosignano,376,no removal,393,no removal,0.826,0,0,0.00271,1020,5870,384000
+40-80 % of the acid left out under conditions,aughinish,717,no removal,no removal,no removal,0.93,0,0,0,250,3580,179000
+40-80 % of the acid left out under conditions,alunorte,948,no removal,no removal,no removal,0.975,0,0,0,79.9,3150,75800
+40-80 % of the acid left out under conditions,pool_all,464,no removal,377,no removal,0.767,0,0,0.00144,1350,5800,627000
+40-80 % of the acid left out under conditions,rosignano_if_it_proceeds,328,361,167,1800,0.0527,0,0,0.0148,5560,5870,1820000
+40-80 % of the acid left out under conditions,pool_if_any_proceeds,386,441,198,1530,0.0454,0,0,0.00589,5540,5800,2130000
+"first version of this note (no staging, its weights and loads)",rosignano,615,no removal,465,no removal,0.81,0,0,0.00538,957,5030,589000
+"first version of this note (no staging, its weights and loads)",aughinish,1250,no removal,no removal,no removal,0.905,0,0,1.5e-05,350,3690,439000
+"first version of this note (no staging, its weights and loads)",alunorte,2170,no removal,no removal,no removal,0.904,0,0,0,202,2110,438000
+"first version of this note (no staging, its weights and loads)",pool_all,878,no removal,488,no removal,0.705,0,0,0.00011,1510,5110,1320000
+"first version of this note (no staging, its weights and loads)",rosignano_if_it_proceeds,368,467,153,20100,0.0507,0,0,0.0268,4770,5030,1760000
+"first version of this note (no staging, its weights and loads)",pool_if_any_proceeds,570,751,257,14200,0.0383,0,0,0.000358,4910,5110,2800000
+"low per-site costs (settled best-case costs), same unknowns",rosignano,196,no removal,228,no removal,0.826,0,0.00576,0.0281,761,4370,149000
+"low per-site costs (settled best-case costs), same unknowns",aughinish,404,no removal,no removal,no removal,0.93,0,0,0.00377,180,2580,72700
+"low per-site costs (settled best-case costs), same unknowns",alunorte,648,no removal,no removal,no removal,0.975,0,0,0.000965,57.7,2270,37400
+"low per-site costs (settled best-case costs), same unknowns",pool_all,255,no removal,218,no removal,0.767,0,0.00329,0.0242,999,4280,255000
+"low per-site costs (settled best-case costs), same unknowns",rosignano_if_it_proceeds,168,209,82.5,1090,0.0527,0,0.0313,0.153,4140,4370,697000
+"low per-site costs (settled best-case costs), same unknowns",pool_if_any_proceeds,203,256,100,943,0.0454,0,0.0135,0.0992,4090,4280,828000
+"low per-site costs, consent certain (not E20)",rosignano,71.3,78.3,44.2,no removal,0.13,0,0.189,0.625,7760,8920,553000
+"low per-site costs, consent certain (not E20)",aughinish,106,117,77.9,no removal,0.311,0,5e-06,0.369,3870,5620,411000
+"low per-site costs, consent certain (not E20)",alunorte,129,no removal,104,no removal,0.752,0,0,0.0845,1210,4880,157000
+"low per-site costs, consent certain (not E20)",pool_all,79.6,82.2,54.2,177,0.0306,0,0.0522,0.67,12800,13200,1020000
+"low per-site costs, consent certain (not E20)",rosignano_if_it_proceeds,71.2,73.3,43.7,304,0.0507,0,0.207,0.682,8470,8920,602000
+"low per-site costs, consent certain (not E20)",pool_if_any_proceeds,79.6,81.6,54,164,0.0138,0,0.0531,0.681,13100,13200,1040000
+"consent-free set-point move, Rosignano",rosignano,657,978,242,24500,0.0496,0,0,0.00311,355,373,233000

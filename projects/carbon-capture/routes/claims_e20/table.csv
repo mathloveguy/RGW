@@ -1,0 +1,124 @@
+part,method,item,delivered_price,evidenced_cost,auction_price,stated_target,other,unit,durability_class,tag,source_key,status
+A,DAC,"Stripe-Climeworks 2020, 322.5 t",775,,,,,USD/t,A,S,stripe2020,contract; delivery not checked
+A,DAC,"Google-Holocene, before the $180 tax credit",280,,,,,USD/t,A,N,claims,"contract, not delivered"
+A,DAC,CDR.fyi average of disclosed prices,516,,,,,USD/t,A,S,cdrfyi,"market average, mostly future delivery"
+A,BECCS / fermentation,"Gevo web list price, 1 t upward",200,,,,,USD/t,A,S,gevo_list,list price; issued credits; plant also earns 45Z fuel tax credits
+A,BECCS / fermentation,"Senken benchmark, delivered within 12 months, low (EUR 105-170)",120,,,,,USD/t,A,S,senken,"broker's price range, not an identified sale"
+A,BECCS / fermentation,"Senken benchmark, delivered within 12 months, high",195,,,,,USD/t,A,S,senken,"broker's price range, not an identified sale"
+A,BECCS / fermentation,"ClimeFi median, bioethanol CCS, 2026-28 vintages",130,,,,,USD/t,A,S,climefi,offer-side median; US plants can also earn tax credits
+A,BECCS / fermentation,"ClimeFi median, other BECCS",412,,,,,USD/t,A,S,climefi,offer-side median
+A,BECCS / fermentation,"Gevo management, voluntary market range, low (March 2026)",100,,,,,USD/t,A,S,gevo_q4,"statement about the market, not a sale"
+A,BECCS / fermentation,"Gevo management, voluntary market range, high (March 2026)",300,,,,,USD/t,A,S,gevo_q4,"statement about the market, not a sale"
+A,BECCS / fermentation,"FS, Brazil, corn ethanol, about 50,000 credits sold forward",150,,,,,USD/t,A,S,fs_brasilenergia;fs_h2,contract; no delivery found; public development loans
+A,BECCS / fermentation,"JPMorgan-CO280, 450,000 t ('below')",200,,,,,USD/t,A,U,search,"contract ceiling, not delivered"
+A,DAC,"Google-Holocene, what the buyer pays, 100,000 t",100,,,,,USD/t,A,N,claims,contract; $180 tax credit on top; not delivered
+A,BECCS / fermentation,CDR.fyi average,220,,,,,USD/t,A,S,cdrfyi,market average
+A,biochar,"Carbonmark listing 16 Dec 2026, 180 t",87.48,,,,,USD/t,B,S,carbonmark,asking price; issued credits
+A,biochar,"Puro biochar index, Nov 2026",140.0,,,,,USD/t,B,D,puro_index,index of trades
+A,biochar,CDR.fyi average,136,,,,,USD/t,B,S,cdrfyi,market average
+A,buried or cast biomass,"Graphyte, 'already selling' (April 2024); 450 t later delivered to Frontier, their price not stated",100,,,,,USD/t,B,S,canary;frontier_portfolio,company statement
+A,biochar,"multi-year contracts, low (Platts, October 2025)",80,,,,,USD/t,B,S,senken_pdf,"second-hand; contract, not delivered"
+A,biochar,"multi-year contracts, high (Platts, October 2025)",120,,,,,USD/t,B,S,senken_pdf,"second-hand; contract, not delivered"
+A,buried or cast biomass,"CDR.fyi average, biomass direct storage",61,,,,,USD/t,B,S,cdrfyi,market average; sales behind it not found
+A,buried or cast biomass,"CDR.fyi average, biomass direct storage, April 2026",74,,,,,USD/t,B,S,cop31,"market average, second-hand"
+A,buried or cast biomass,"State of CDR average, biomass burial, 2024",101,,,,,USD/t,B,S,socdr,few public prices
+A,buried or cast biomass,"State of CDR average, biomass burial, 2025",127,,,,,USD/t,B,S,socdr,few public prices
+A,buried or cast biomass,"Carbon Sequestration Inc, Texas, 1,100 t (February 2024)",126,,,,,USD/t,B,S,csi,company statement: sold and transferred
+A,bio-oil / slurry injection,"Vaulted contract average 58.3M USD / 152,480 t; 68,651 t delivered (all buyers' price not stated)",382.0,,,,,USD/t,A,D,vaulted_pr;frontier_portfolio,contract; partly delivered
+A,bio-oil / slurry injection,"Stripe-Charm 2020, 416 t",600,,,,,USD/t,A,S,stripe2020,contract
+A,enhanced weathering,"Frontier contract range, low end",270,,,,,USD/t,A,S,frontier_pathway,contract
+A,enhanced weathering,CDR.fyi average,352,,,,,USD/t,A,S,cdrfyi,market average
+A,enhanced weathering,"Stripe-Vesta 2020 olivine sand, 3,333 t prepaid",75,,,,,USD/t,A,S,stripe2020,prepayment; delivery not found
+A,"alkalinity (ocean, river, wastewater)","Frontier-Planetary 31.3M USD / 115,211 t",272.0,,,,,USD/t,A,D,planetary,"contract average; 6,424 t delivered to Frontier, at most about 1,750 t of it under an earlier prepurchase"
+A,"alkalinity (ocean, river, wastewater)",CDR.fyi average,395,,,,,USD/t,A,S,cdrfyi,market average
+A,mineralization of wastes,"Stripe-CarbonCure 2020, CO2 into concrete, 2,500 t",100,,,,,USD/t,A,S,stripe2020,contract; delivery not found
+A,mineralization of wastes,"CDR.fyi average, mineralization",392,,,,,USD/t,A,S,cdrfyi,market average
+A,other: biowaste,"Frontier-NULIFE 44.2M USD / 122,000 t",362.0,,,,,USD/t,A,D,nulife,contract
+A,other: marine biomass,"CDR.fyi average, marine biomass",250,,,,,USD/t,,S,cdrfyi,market average
+A,other: direct ocean removal,CDR.fyi average,1331,,,,,USD/t,A,S,cdrfyi,market average
+A,DAC,no audited cost per net tonne found,,,,,,USD/t,,S,claims,none
+A,BECCS / fermentation,ADM Decatur: all project spending over tonnes to Sept 2022,,73.61,,,,USD/t,A,S,adm_final,operator's report to DOE; gross tonnes; nominal dollars; all capital charged to six years
+A,BECCS / fermentation,ADM Decatur: operating spending only,,15.24,,,,USD/t,A,S,adm_final,as above; not stated whether electricity is all included
+A,BECCS / fermentation,"ADM Decatur: 7.5% a year on capital plus operating, nominal, gross tonne",,39.2,,,,USD/t,A,D,adm_final,"no older compressor, registry, closure, insurance or later repairs"
+A,BECCS / fermentation,ADM Decatur: same in 2025 dollars per net tonne,,57.0,,,,USD/t,A,D,adm_final,as above; price years and net factor assumed
+A,BECCS / fermentation,"ADM Decatur: same, without donated software and training building",,51.9,,,,USD/t,A,D,adm_final,as above
+A,BECCS / fermentation,"FS, Brazil: capital charge only, BRL 552M, 423,000 t/y",,17.6,,,,USD/t,A,D,fs_brasilenergia,investment at full design output; exchange rate from a search summary
+A,BECCS / fermentation,"Exergi: capital charge only, SEK 13bn, 800,000 t/y, 7.5%, 25 y",,146.0,,,,USD/t,A,D,exergi_ar,"investment budget, not an outturn; energy and O&M excluded"
+A,BECCS / fermentation,Exergi: same capital at the study's flat 7.5% a year,,122.0,,,,USD/t,A,D,exergi_ar,"investment budget, not an outturn; energy and O&M excluded"
+A,BECCS / fermentation,"Sweden pre-auction estimate, low",,110.0,,,,USD/t,A,D,eu_decision,"consultation estimate, not audited"
+A,BECCS / fermentation,"Sweden pre-auction estimate, high",,201.0,,,,USD/t,A,D,eu_decision,"consultation estimate, not audited"
+A,buried or cast biomass,"Carbon Lockdown, 100 t, 50-mile haul",,105,,,,USD/t,B,U,search,search summary only; original not found
+A,BECCS / fermentation,"Danish NECCS 2024: BioCirc, 130700 t/y, 968.5 DKK/t support",,,149.0,,,USD/t,A,D,ens_neccs,support awarded; credit sales may add income
+A,BECCS / fermentation,"Danish NECCS 2024: Bioman, 25000 t/y, 1117.5 DKK/t support",,,172.0,,,USD/t,A,D,ens_neccs,support awarded; credit sales may add income
+A,BECCS / fermentation,"Danish NECCS 2024: Carbon Capture Scotland, 4650 t/y, 2600.0 DKK/t support",,,400.0,,,USD/t,A,D,ens_neccs,support awarded; credit sales may add income
+A,BECCS / fermentation,"Danish NECCS 2024, volume-weighted support",,,160.0,,,USD/t,A,D,ens_neccs,support only
+A,BECCS / fermentation,"Danish CCUS fund 2023: Orsted, DKK 8.2bn / 20 y / 430,000 t",,,147.0,,,USD/t,A,D,orsted_press,support only; the seller says credit sales are also needed
+A,BECCS / fermentation,"same, rate as reported, about DKK 890",,,137.0,,,USD/t,A,D,orsted_press,does not match the total above; unexplained
+A,BECCS / fermentation,Sweden round 1 (Jan 2025): award / tonnes (not the bid),,,183.0,,,USD/t,A,D,sea_r1,up to; net of expected other revenue
+A,BECCS / fermentation,Sweden round 2 (Oct 2026): award / tonnes (not the bid),,,162.0,,,USD/t,A,D,sea_r2,up to
+A,DAC,US DOE purchase pilot: no clearing price found,,,,,,USD/t,,U,search,none
+A,all,"Canada 2026 standing offers, 19 projects: prices not published",,,,,,USD/t,,U,search,none
+B,ocean iron,"Emerson 2024, no verification",,,,1.9,,USD/t,,N,claims,"model, best case; covered by replication/ocean"
+B,ocean iron,"Emerson 2024 with verification, low",,,,5.7,,USD/t,,N,claims,"model, best case; covered by replication/ocean"
+B,ocean fertilization,"State of CDR 2026, 'under 10'",,,,10,,USD/t,,N,claims,"model, high-efficiency end; covered by replication/ocean"
+B,"biochar, China","Han et al. 2026, bioenergy crops on abandoned land",,,,9.6,,USD/t,,S,press_news,model; revenue treatment not read; covered by replication/biomass (no China crop case)
+B,DAC,Sievert 2024 single learning rate (authors reject it),,,,16,,USD/t,,N,claims,"model, rejected; covered by levers/learning"
+B,DAC,"NASEM 2019 lower bound, second-hand",,,,18,,USD/t,,N,claims,model; covered by frontier
+B,buried wood,"Zeng-Hausmann 2022, range low (mid 30)",,,,10,,USD/t,,S,zeng2022,design estimate; urban wood arrives free; covered by replication/biomass
+B,buried wood,"Zeng-Hausmann 2022, 1 ha unit table, low",,,,12,,USD/t,,S,zeng2022,design estimate; covered by replication/biomass
+B,enhanced weathering,"Mannheim / Holler-Reichelstein dunite, low",,,,29,,USD/t,,N,claims,"model, before monitoring; covered by replication/croprock"
+B,enhanced weathering,Vesta 'as little as',,,,35,,USD/t,,N,claims,developer claim; covered by replication/slag (nearest)
+B,DAC,"Prometheus, Global Thermostat 'under 50'",,,,50,,USD/t,,N,claims,"developer claim, capture only; covered by machine notes"
+B,bio-oil,Charm long-run target,,,,50,,USD/t,,U,search,company target; covered by sweep_e20
+B,BECCS,"Microsoft-C2X, 'USD 30M for 3.6 Mt' (REJECTED)",,,,,8.33,USD/t,,S,c2x_repost,rejected: only a repost site has it; the original article and company text give no price
+B,concrete mineralization,"market-report page, 2025 credits, low",,,,,40,USD/t,,S,dataintelo,publisher names no source; not used
+B,concrete mineralization,"market-report page, 2025 credits, high",,,,,85,USD/t,,S,dataintelo,publisher names no source; not used
+B,concrete mineralization,"CarbonCure credits, blog range, low",,,,,50,USD/t,,S,regreener,credit also counts avoided cement; not a removal price
+B,"mixed biochar, concrete, wood","Puro first auction May 2019, volume-weighted EUR 26.92",31.0,,,,,USD/t,"mixed, not A",D,puro_auction,real trades; permanence only 50 years or more; no per-method price
+B,"mixed biochar, concrete, wood","Puro auctions, October 2019, EUR 22.67",26.1,,,,,USD/t,"mixed, not A",D,puro_slides,real trades; same limits
+C,"afforestation, reforestation","ARR rated BB or lower, H1 2026",9.12,,,,,USD/t,C,S,sylvera_q2,retired-credit average; contents not stated
+C,"afforestation, reforestation","ARR rated BBB+ , H1 2026",28.55,,,,,USD/t,C,S,sylvera_q2,retired-credit average; contents not stated
+C,"afforestation, reforestation","ARR rated BB or lower, Q3 2026",12.8,,,,,USD/t,C,S,sylvera_q3,retired-credit average; contents not stated
+C,"afforestation, reforestation","ARR rated BBB+, Q3 2026",23.47,,,,,USD/t,C,S,sylvera_q3,retired-credit average; contents not stated
+C,"afforestation, reforestation","Carbonmark listing, lowest (Paraguay, 2000 vintage)",6.94,,,,,USD/t,C,S,carbonmark,asking price
+C,"forests, all types","State of CDR average, 2025",17,,,,,USD/t,C,S,socdr,contracted credits; contents not stated
+C,"afforestation, reforestation","Senken Q4 2026 range low, EUR 18",20.7,,,,,USD/t,C,D,senken,"credits delivered within a year, ex VAT; storage up to 100 years"
+C,"afforestation, reforestation","Senken Q4 2026 range high, EUR 35",40.2,,,,,USD/t,C,D,senken,same
+D,gap to 20,biochar asking price (class B),,,,,4.37,times,,D,table,ratio of the figure to 20
+D,gap to 20,Graphyte statement (class B),,,,,5.0,times,,D,table,ratio of the figure to 20
+D,gap to 20,"Senken BECCS benchmark, low (class A)",,,,,6.0,times,,D,table,ratio of the figure to 20
+D,gap to 20,ClimeFi bioethanol median (class A),,,,,6.5,times,,D,table,ratio of the figure to 20
+D,gap to 20,Danish weighted support (class A),,,,,8.0,times,,D,table,ratio of the figure to 20
+D,gap to 20,Gevo list price (class A),,,,,10.0,times,,D,table,ratio of the figure to 20
+D,gap to 20,Vaulted contract average (class A),,,,,19.1,times,,D,table,ratio of the figure to 20
+D,gap to 20,DAC average,,,,,25.8,times,,D,table,ratio of the figure to 20
+D,learning,doublings from 100 to 20 at 5% per doubling,,,,,31.4,doublings,,D,learning,
+D,learning,cumulative output multiple from 100 at 5%,,,,,2800000000.0,times,,D,learning,
+D,learning,doublings from 200 to 20 at 5% per doubling,,,,,44.9,doublings,,D,learning,
+D,learning,cumulative output multiple from 200 at 5%,,,,,33000000000000.0,times,,D,learning,
+D,learning,doublings from 500 to 20 at 5% per doubling,,,,,62.8,doublings,,D,learning,
+D,learning,cumulative output multiple from 500 at 5%,,,,,7.8e+18,times,,D,learning,
+D,learning,doublings from 100 to 20 at 10% per doubling,,,,,15.3,doublings,,D,learning,
+D,learning,cumulative output multiple from 100 at 10%,,,,,40000.0,times,,D,learning,
+D,learning,doublings from 200 to 20 at 10% per doubling,,,,,21.9,doublings,,D,learning,
+D,learning,cumulative output multiple from 200 at 10%,,,,,3800000.0,times,,D,learning,
+D,learning,doublings from 500 to 20 at 10% per doubling,,,,,30.6,doublings,,D,learning,
+D,learning,cumulative output multiple from 500 at 10%,,,,,1600000000.0,times,,D,learning,
+D,trend,all-durable average 2023,,,,,490,USD/t,,N,cdrfyi2024,
+D,trend,all-durable average 2024,,,,,320,USD/t,,N,cdrfyi2024,
+D,trend,"home-page price, read 31 Dec 2026",,,,,335,USD/t,,S,cdrfyi,
+D,trend,Puro composite index Nov 2026,,,,,130.33,EUR/t,,S,puro_index,
+D,trend,"Puro composite, change since January",,,,,-3.52,percent,,S,puro_index,
+D,trend,"Puro biochar, change since January",,,,,-8.21,percent,,S,puro_index,
+D,trend,"Puro composite, one-month change",,,,,-17.5,percent,,S,puro_index,
+D,trend,supplier 'reasonable profit' price change 2025-26: biochar,,,,,10,percent,,S,cdrfyi_pricing,
+D,trend,same: DACCS,,,,,11,percent,,S,cdrfyi_pricing,
+D,trend,same: BECCS,,,,,1,percent,,S,cdrfyi_pricing,
+D,trend,"survey 2030 supplier breakeven, low",,,,,140,USD/t,,S,cdrfyi_survey,
+D,trend,"survey 2030 supplier breakeven, high",,,,,340,USD/t,,S,cdrfyi_survey,
+D,trend,contracted durable volume,,,,,50.8,Mt,,S,cdrfyi,
+D,trend,delivered durable volume,,,,,1.9,Mt,,S,cdrfyi,
+D,trend,delivered to Frontier: Vaulted,,,,,68651,t,,S,frontier_portfolio,
+D,trend,delivered to all buyers: Graphyte,,,,,36693,t,,S,cdrfyi_graphyte,
+D,trend,delivered to Frontier: Graphyte,,,,,450,t,,S,frontier_portfolio,
+D,trend,delivered to Frontier: Planetary,,,,,6424,t,,S,frontier_portfolio,

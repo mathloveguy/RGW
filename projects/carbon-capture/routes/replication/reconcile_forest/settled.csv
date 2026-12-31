@@ -1,0 +1,143 @@
+quantity,value,unit,tag,basis
+Acre degraded pasture (documented price and area; no site): worst,3310,USD2025/net t,D on S and A,every input at its poor end; loss stays near the measured unpaid rate
+Acre degraded pasture (documented price and area; no site): central,40.9,USD2025/net t,D on S and A,"middle inputs, no refusal or collapse"
+"Acre degraded pasture (documented price and area; no site): central, cash / standing tonnes, nothing discounted",32,USD2025/net t,D on S and A,"other convention, shown beside"
+"Acre degraded pasture (documented price and area; no site): central, discounted cost / undiscounted tonnes",16.1,USD2025/net t,D on S and A,inconsistent; shown only to size the error
+Acre degraded pasture (documented price and area; no site): best,4.98,USD2025/net t,D on S and A,"every input at its favorable end: a floor, not an estimate"
+Acre degraded pasture (documented price and area; no site): expected (E20),63,USD2025/net t,D on S and A,ratio of expectations; costs and tonnes both at 7.5 %
+"Acre degraded pasture (documented price and area; no site): expected, cash / standing tonnes, nothing discounted",47.8,USD2025/net t,D on S and A,"other convention, shown beside"
+"Acre degraded pasture (documented price and area; no site): expected, discounted cost / undiscounted tonnes",24.9,USD2025/net t,D on S and A,inconsistent; shown only to size the error
+Acre degraded pasture (documented price and area; no site): median,69.8,USD2025/net t,D on S and A,across draws
+Acre degraded pasture (documented price and area; no site): p10,39.1,USD2025/net t,D on S and A,across draws
+Acre degraded pasture (documented price and area; no site): p90,31700,USD2025/net t,D on S and A,across draws
+"Acre degraded pasture (documented price and area; no site): share of draws, no net removal",0.0992,fraction,D on S and A,
+"Acre degraded pasture (documented price and area; no site): share of draws, at or below 20",0.000115,fraction,D on S and A,
+"Acre degraded pasture (documented price and area; no site): share of draws, at or below 50",0.256,fraction,D on S and A,
+"Acre degraded pasture (documented price and area; no site): share of draws, at or below 100",0.677,fraction,D on S and A,
+Acre degraded pasture (documented price and area; no site): net tonnes per enrolled hectare,2.71,tCO2/ha/y,D on S and A,"physical, 30-year average"
+"Acre degraded pasture (documented price and area; no site): net removal, 0.1 Mha enrolled",0.271,Mt/y physical,D on S and A,enrolled area is assumed
+Para pasture (documented price; area not sourced): worst,5140,USD2025/net t,D on S and A,every input at its poor end; loss stays near the measured unpaid rate
+Para pasture (documented price; area not sourced): central,59.1,USD2025/net t,D on S and A,"middle inputs, no refusal or collapse"
+"Para pasture (documented price; area not sourced): central, cash / standing tonnes, nothing discounted",47.2,USD2025/net t,D on S and A,"other convention, shown beside"
+"Para pasture (documented price; area not sourced): central, discounted cost / undiscounted tonnes",23.3,USD2025/net t,D on S and A,inconsistent; shown only to size the error
+Para pasture (documented price; area not sourced): best,9.9,USD2025/net t,D on S and A,"every input at its favorable end: a floor, not an estimate"
+Para pasture (documented price; area not sourced): expected (E20),96.2,USD2025/net t,D on S and A,ratio of expectations; costs and tonnes both at 7.5 %
+"Para pasture (documented price; area not sourced): expected, cash / standing tonnes, nothing discounted",75,USD2025/net t,D on S and A,"other convention, shown beside"
+"Para pasture (documented price; area not sourced): expected, discounted cost / undiscounted tonnes",38,USD2025/net t,D on S and A,inconsistent; shown only to size the error
+Para pasture (documented price; area not sourced): median,106,USD2025/net t,D on S and A,across draws
+Para pasture (documented price; area not sourced): p10,59.4,USD2025/net t,D on S and A,across draws
+Para pasture (documented price; area not sourced): p90,46300,USD2025/net t,D on S and A,across draws
+"Para pasture (documented price; area not sourced): share of draws, no net removal",0.0992,fraction,D on S and A,
+"Para pasture (documented price; area not sourced): share of draws, at or below 20",0,fraction,D on S and A,
+"Para pasture (documented price; area not sourced): share of draws, at or below 50",0.038,fraction,D on S and A,
+"Para pasture (documented price; area not sourced): share of draws, at or below 100",0.461,fraction,D on S and A,
+Para pasture (documented price; area not sourced): net tonnes per enrolled hectare,2.04,tCO2/ha/y,D on S and A,"physical, 30-year average"
+"Para pasture (documented price; area not sourced): net removal, 1 Mha enrolled",2.04,Mt/y physical,D on S and A,enrolled area is assumed
+cheapest modeled land (PAPER CASE): worst,1340,USD2025/net t,D on S and A,every input at its poor end; loss stays near the measured unpaid rate
+cheapest modeled land (PAPER CASE): central,13.9,USD2025/net t,D on S and A,"middle inputs, no refusal or collapse"
+"cheapest modeled land (PAPER CASE): central, cash / standing tonnes, nothing discounted",10.5,USD2025/net t,D on S and A,"other convention, shown beside"
+"cheapest modeled land (PAPER CASE): central, discounted cost / undiscounted tonnes",5.48,USD2025/net t,D on S and A,inconsistent; shown only to size the error
+cheapest modeled land (PAPER CASE): best,2.29,USD2025/net t,D on S and A,"every input at its favorable end: a floor, not an estimate"
+cheapest modeled land (PAPER CASE): expected (E20),24.1,USD2025/net t,D on S and A,ratio of expectations; costs and tonnes both at 7.5 %
+"cheapest modeled land (PAPER CASE): expected, cash / standing tonnes, nothing discounted",17.6,USD2025/net t,D on S and A,"other convention, shown beside"
+"cheapest modeled land (PAPER CASE): expected, discounted cost / undiscounted tonnes",9.53,USD2025/net t,D on S and A,inconsistent; shown only to size the error
+cheapest modeled land (PAPER CASE): median,26.5,USD2025/net t,D on S and A,across draws
+cheapest modeled land (PAPER CASE): p10,14.6,USD2025/net t,D on S and A,across draws
+cheapest modeled land (PAPER CASE): p90,556000,USD2025/net t,D on S and A,across draws
+"cheapest modeled land (PAPER CASE): share of draws, no net removal",0.0999,fraction,D on S and A,
+"cheapest modeled land (PAPER CASE): share of draws, at or below 20",0.299,fraction,D on S and A,
+"cheapest modeled land (PAPER CASE): share of draws, at or below 50",0.745,fraction,D on S and A,
+"cheapest modeled land (PAPER CASE): share of draws, at or below 100",0.823,fraction,D on S and A,
+cheapest modeled land (PAPER CASE): net tonnes per enrolled hectare,2.91,tCO2/ha/y,D on S and A,"physical, 30-year average"
+blind rebuild reproduced (its inputs and loss rule),63.7,USD2025/net t,D on S and A,should be 63.7
+"Acre degraded pasture (documented price and area; no site): expected, loss booked when it happens (../forest/ rule)",51.6,USD2025/net t,D on S and A,"60,000 draws"
+Acre degraded pasture (documented price and area; no site): expected at 5 %,57.3,USD2025/net t,D on S and A,"60,000 draws"
+"Para pasture (documented price; area not sourced): expected, loss booked when it happens (../forest/ rule)",78.8,USD2025/net t,D on S and A,"60,000 draws"
+Para pasture (documented price; area not sourced): expected at 5 %,88.3,USD2025/net t,D on S and A,"60,000 draws"
+"cheapest modeled land (PAPER CASE): expected, loss booked when it happens (../forest/ rule)",19.8,USD2025/net t,D on S and A,"60,000 draws"
+cheapest modeled land (PAPER CASE): expected at 5 %,21.7,USD2025/net t,D on S and A,"60,000 draws"
+Acre zones 01 and 02 only (area not found): expected (E20),47.7,USD2025/net t,D on S and A,"60,000 draws; the cheapest documented prices"
+Acre zones 01 and 02 only: net tonnes per enrolled hectare,2.71,tCO2/ha/y,D on S and A,
+Western Amazonas low-capacity pasture (area not found): expected (E20),36.5,USD2025/net t,D on S and A,"60,000 draws; rent 8-20, mode 9.7; same upkeep as Acre although far from roads"
+"Western Amazonas low-capacity pasture: share of draws, at or below 20",0.0688,fraction,D on S and A,
+"rent: Acre zone 01 (Cruzeiro do Sul), low capacity",23.8,USD/ha/y,D on S,INCRA price x 770/17524 / 5.53
+"rent: Acre zone 02 (Feijo, Tarauaca), low capacity",36,USD/ha/y,D on S,INCRA price x 770/17524 / 5.53
+"rent: Acre zone 03 (Rio Branco), low capacity",78.1,USD/ha/y,D on S,INCRA price x 770/17524 / 5.53
+"rent: Western Amazonas (Tabatinga, Eirunepe), low capacity",9.68,USD/ha/y,D on S,INCRA price x 770/17524 / 5.53
+"rent: Para, south-west highways (Altamira, Novo Progresso)",51.7,USD/ha/y,D on S,INCRA price x 770/17524 / 5.53
+"rent: Para, zone 1 (Maraba, Sao Felix do Xingu)",145,USD/ha/y,D on S,INCRA price x 770/17524 / 5.53
+"land price: Acre zone 01 (Cruzeiro do Sul), low capacity",2996.05,BRL/ha,S,"INCRA land atlas 2025, total property value, December 2024"
+"land price: Acre zone 02 (Feijo, Tarauaca), low capacity",4533.69,BRL/ha,S,"INCRA land atlas 2025, total property value, December 2024"
+"land price: Acre zone 03 (Rio Branco), low capacity",9829.28,BRL/ha,S,"INCRA land atlas 2025, total property value, December 2024"
+"land price: Western Amazonas (Tabatinga, Eirunepe), low capacity",1218.11,BRL/ha,S,"INCRA land atlas 2025, total property value, December 2024"
+"land price: Para, south-west highways (Altamira, Novo Progresso)",6511.57,BRL/ha,S,"INCRA land atlas 2025, total property value, December 2024"
+"land price: Para, zone 1 (Maraba, Sao Felix do Xingu)",18205.6,BRL/ha,S,"INCRA land atlas 2025, total property value, December 2024"
+Acre degraded or degrading pasture,380000,ha,S,"Embrapa as reported by the trade press, 2022"
+draws per expected case,200000,count,D,
+rent implied by Busch's cheapest tier,15.8,USD/ha/y,D on S and N,before the 1.0-2.2 selection factor
+Acre central case: rent that would give 20,4.13,USD/ha/y,D on S and A,
+"worked example, $500 then $100/y for 10 t/y, 30 years: steady plant: (capital x charge + yearly cost) / yearly tonnes",14.2,USD2025/net t,D,
+"worked example, $500 then $100/y for 10 t/y, 30 years: both discounted at 7.5 %",14.2,USD2025/net t,D,
+"worked example, $500 then $100/y for 10 t/y, 30 years: nothing discounted",11.7,USD2025/net t,D,
+"worked example, $500 then $100/y for 10 t/y, 30 years: cost discounted, tonnes not",5.6,USD2025/net t,D,
+"real: Humbo, Ethiopia: cash / delivered or verified tonnes",10.7-11.8,USD2025/net t,N on S; one tonnage U,"no community labor, no lost grazing; 0.017 Mt/y"
+"real: COOPEAGRI, Costa Rica: public payments and staff / verified tonnes, nominal",20.4,USD2025/net t,D on S,"$371,060 + $100,000 for 23,084 t, 2006-2012; 43 % of land natural regeneration"
+"real: COOPEAGRI, 2025$",30.5,USD2025/net t,D on S,2008 taken as mid-year of spending; no farmer cost
+"real: China, six national programmes (Lu 2018)",21.2,USD2025/net t,S by first session; page showed a bot check to the second,"dollar year not seen; planting and protection, not only regrowth"
+"real: China, national forest programmes (Zhang 2024), 118.9 per t C",32.4,USD2025/net t,U: abstract in search result only,dollar year not seen; planting and regrowth
+"real: Atlantic Forest second growth, measured plots, 15.1 kg C per US$",18.1,USD2025/net t,D on S (abstract),"a study, not a programme; includes land; no loss, leakage or monitoring"
+"real: Humbo over 30 years at the same pace, plus $20/ha/y for land, labor and upkeep",11.7,USD2025/net t,D on N and A,"before leakage, loss and failure; forecast after 2017"
+"real: Humbo over 30 years at the same pace, plus $60/ha/y for land, labor and upkeep",18.3,USD2025/net t,D on N and A,"before leakage, loss and failure; forecast after 2017"
+check: discount rate equal to a 7.5 % capital recovery factor over 30 years,0.063,fraction,D,
+check: Acre: expected at that rate,60.2,USD2025/net t,D on S and A,"60,000 draws"
+check: Acre: expected with loss rate fixed at central,60.4,USD2025/net t,D on S and A,other inputs still drawn
+check: Acre: expected with leakage fixed at central,60.2,USD2025/net t,D on S and A,other inputs still drawn
+check: Acre: expected with upkeep fixed at central,61.3,USD2025/net t,D on S and A,other inputs still drawn
+"check: Acre: expected with loss, leakage and upkeep fixed at central",56.1,USD2025/net t,D on S and A,other inputs still drawn
+"check: Acre: expected with loss, leakage and upkeep, and no refusal or collapse fixed at central",52.6,USD2025/net t,D on S and A,other inputs still drawn
+check: Acre: expected if the yearly loss is 3%,88,USD2025/net t,D on S and A,unpaid secondary forest loses about 8 % a year (Nunes: 35 % in 5 years)
+check: Acre: expected if the yearly loss is 5%,149,USD2025/net t,D on S and A,unpaid secondary forest loses about 8 % a year (Nunes: 35 % in 5 years)
+check: Acre: expected if the yearly loss is 8%,346,USD2025/net t,D on S and A,unpaid secondary forest loses about 8 % a year (Nunes: 35 % in 5 years)
+check: Acre: expected if land costs 7.5 % of its price a year instead of its lease,85.6,USD2025/net t,D on S and A,
+check: Para: expected at that rate,92.3,USD2025/net t,D on S and A,"60,000 draws"
+check: Para: expected with loss rate fixed at central,92.4,USD2025/net t,D on S and A,other inputs still drawn
+check: Para: expected with leakage fixed at central,91.9,USD2025/net t,D on S and A,other inputs still drawn
+check: Para: expected with upkeep fixed at central,93.9,USD2025/net t,D on S and A,other inputs still drawn
+"check: Para: expected with loss, leakage and upkeep fixed at central",86.2,USD2025/net t,D on S and A,other inputs still drawn
+"check: Para: expected with loss, leakage and upkeep, and no refusal or collapse fixed at central",80.7,USD2025/net t,D on S and A,other inputs still drawn
+check: Para: expected if the yearly loss is 3%,134,USD2025/net t,D on S and A,unpaid secondary forest loses about 8 % a year (Nunes: 35 % in 5 years)
+check: Para: expected if the yearly loss is 5%,225,USD2025/net t,D on S and A,unpaid secondary forest loses about 8 % a year (Nunes: 35 % in 5 years)
+check: Para: expected if the yearly loss is 8%,518,USD2025/net t,D on S and A,unpaid secondary forest loses about 8 % a year (Nunes: 35 % in 5 years)
+check: Para: expected if land costs 7.5 % of its price a year instead of its lease,135,USD2025/net t,D on S and A,
+check: paper: expected at that rate,23,USD2025/net t,D on S and A,"60,000 draws"
+check: paper: expected with loss rate fixed at central,23.1,USD2025/net t,D on S and A,other inputs still drawn
+check: paper: expected with leakage fixed at central,23.1,USD2025/net t,D on S and A,other inputs still drawn
+check: paper: expected with upkeep fixed at central,22.8,USD2025/net t,D on S and A,other inputs still drawn
+"check: paper: expected with loss, leakage and upkeep fixed at central",20.9,USD2025/net t,D on S and A,other inputs still drawn
+"check: paper: expected with loss, leakage and upkeep, and no refusal or collapse fixed at central",19.5,USD2025/net t,D on S and A,other inputs still drawn
+check: paper: expected if the yearly loss is 3%,33.9,USD2025/net t,D on S and A,unpaid secondary forest loses about 8 % a year (Nunes: 35 % in 5 years)
+check: paper: expected if the yearly loss is 5%,57.8,USD2025/net t,D on S and A,unpaid secondary forest loses about 8 % a year (Nunes: 35 % in 5 years)
+check: paper: expected if the yearly loss is 8%,136,USD2025/net t,D on S and A,unpaid secondary forest loses about 8 % a year (Nunes: 35 % in 5 years)
+check: paper: expected if land costs 7.5 % of its price a year instead of its lease,30.6,USD2025/net t,D on S and A,
+"check: Para south-west highways only (rent 52, growth 2.1): expected",54.1,USD2025/net t,D on S and A,
+"check: Para zone 1 only (rent 145, growth 1.25): expected",148,USD2025/net t,D on S and A,
+check: Acre with disturbed-pasture growth (1.6): expected,74.4,USD2025/net t,D on S and A,
+check: western Amazonas with north-west growth (2.5): expected,30.1,USD2025/net t,D on S and A,
+"check: Acre zones 01 and 02 (about 11 % of the herd, so about 43,000 ha): net removal",0.116,Mt/y physical,D on S and A,
+"check: Acre rent weighted by cattle share: zone 03 (88.7 %), Tarauaca (7.5 %), Jurua (3.8 %)",72.9,USD/ha/y,D on S,
+check: paper case mean rent,23.7,USD/ha/y,D on A,
+check: paper: expected if rent is fixed at 80 % of the tier rent before selection,19.9,USD2025/net t,D on S and A,
+check: paper: that rent,12.7,USD/ha/y,D on S and A,
+"check: Humbo all-in, land and community labor free",19,USD2025/net t,D on S and A,rough E20; later loss and discounting left out
+"check: Humbo all-in, land and labor $0-60/ha/y (mode 20)",27.1,USD2025/net t,D on S and A,same
+"check: COOPEAGRI all-in, rough",51.5,USD2025/net t,D on S and A,farmers' costs still left out
+"check: Atlantic Forest plots all-in, rough (20 % overhead and monitoring added)",36.6,USD2025/net t,D on S and A,"study, not a programme"
+"check: China national programmes all-in, rough",35.8,USD2025/net t,D on S and A,what the figure includes is unknown
+"paper supply, each site expected at or below 20: first model's loads",61-86,Mt/y physical,D on S and A,"sites up to 2020$4.35; 41 Mt/y in discounted tonnes; potential, not uptake"
+"paper supply, each site expected at or below 20: second model's loads",9.9-14,Mt/y physical,D on S and A,"sites up to 2020$1.18; 6.71 Mt/y in discounted tonnes; potential, not uptake"
+"paper supply, each site expected at or below 50: first model's loads",160-230,Mt/y physical,D on S and A,"sites up to 2020$13.1; 110 Mt/y in discounted tonnes; potential, not uptake"
+"paper supply, each site expected at or below 50: second model's loads",43-60,Mt/y physical,D on S and A,"sites up to 2020$5.09; 28.8 Mt/y in discounted tonnes; potential, not uptake"
+"check: fund, variant C, first cost 8.5, 2% real, steward never fails",20,USD2025/net t,D on N,
+"check: fund, variant C, first cost 9.5, 3% real, steward never fails",20,USD2025/net t,D on N,
+"check: fund, variant C, paper first cost, 5% real, steward never fails",39.2,USD2025/net t,D on S and A,the lowest-cost rate the renewal note tabulated
+"lowest renewed cost at settled first costs, steward never fails",40.8,USD2025/net t,D on S and A,"paper case, settled; C buy land; lost forest regrows in place; 3% real"

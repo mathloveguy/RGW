@@ -1,0 +1,45 @@
+variant,quantity,steward,value
+A rent land; losses replaced on new land,minimum real discount rate,steward never fails,0.143
+A rent land; losses replaced on new land,minimum real discount rate,steward can fail; per tonne still stored,none up to 0.25
+A rent land; losses replaced on new land,highest first cost at 0.02,steward never fails,6.23 (sites up to 2020$0.693; 6.53 Mt/y potential)
+A rent land; losses replaced on new land,highest first cost at 0.03,steward never fails,7.55 (sites up to 2020$1.46; 13.8 Mt/y potential)
+B buy land; losses replaced on new land,minimum real discount rate,steward never fails,none up to 0.25
+B buy land; losses replaced on new land,minimum real discount rate,steward can fail; per tonne still stored,none up to 0.25
+B buy land; losses replaced on new land,highest first cost at 0.02,steward never fails,6.32 (sites up to 2020$0.745; 7.02 Mt/y potential)
+B buy land; losses replaced on new land,highest first cost at 0.03,steward never fails,7.48 (sites up to 2020$1.42; 13.4 Mt/y potential)
+C buy land; lost forest regrows in place,minimum real discount rate,steward never fails,none up to 0.25
+C buy land; lost forest regrows in place,minimum real discount rate,steward can fail; per tonne still stored,none up to 0.25
+C buy land; lost forest regrows in place,highest first cost at 0.02,steward never fails,8.52 (sites up to 2020$2.03; 19.1 Mt/y potential)
+C buy land; lost forest regrows in place,highest first cost at 0.03,steward never fails,9.5 (sites up to 2020$2.6; 24.5 Mt/y potential)
+D buy land; new-land price rises 1 %/y to the durable price,minimum real discount rate,steward never fails,none up to 0.25
+D buy land; new-land price rises 1 %/y to the durable price,minimum real discount rate,steward can fail; per tonne still stored,none up to 0.25
+D buy land; new-land price rises 1 %/y to the durable price,highest first cost at 0.02,steward never fails,5.19 (sites up to 2020$0.0876; 0.826 Mt/y potential)
+D buy land; new-land price rises 1 %/y to the durable price,highest first cost at 0.03,steward never fails,6.74 (sites up to 2020$0.989; 9.32 Mt/y potential)
+E buy land; losses replaced by stored fermentation CO2,minimum real discount rate,steward never fails,none up to 0.25
+E buy land; losses replaced by stored fermentation CO2,minimum real discount rate,steward can fail; per tonne still stored,none up to 0.25
+E buy land; losses replaced by stored fermentation CO2,highest first cost at 0.02,steward never fails,none: over 20 even on free land
+E buy land; losses replaced by stored fermentation CO2,highest first cost at 0.03,steward never fails,none: over 20 even on free land
+F buy land; everything moved to stored fermentation CO2 in year 50,minimum real discount rate,steward never fails,none up to 0.25
+F buy land; everything moved to stored fermentation CO2 in year 50,minimum real discount rate,steward can fail; per tonne still stored,none up to 0.25
+F buy land; everything moved to stored fermentation CO2 in year 50,highest first cost at 0.02,steward never fails,none: over 20 even on free land
+F buy land; everything moved to stored fermentation CO2 in year 50,highest first cost at 0.03,steward never fails,none: over 20 even on free land
+C buy land; lost forest regrows in place,per tonne still stored at 0,steward can fail; 10% of forest survives anyway,1140
+C buy land; lost forest regrows in place,per tonne still stored at 0,steward can fail; 25% of forest survives anyway,531
+C buy land; lost forest regrows in place,per tonne still stored at 0,steward can fail; 50% of forest survives anyway,280
+C buy land; lost forest regrows in place,per tonne still stored at 0,steward can fail; 100% of forest survives anyway,144
+C buy land; lost forest regrows in place,fund at 0 on almost free land,steward never fails,129
+C buy land; lost forest regrows in place,per tonne still stored at 0.02,steward can fail; 10% of forest survives anyway,225
+C buy land; lost forest regrows in place,per tonne still stored at 0.02,steward can fail; 25% of forest survives anyway,104
+C buy land; lost forest regrows in place,per tonne still stored at 0.02,steward can fail; 50% of forest survives anyway,55
+C buy land; lost forest regrows in place,per tonne still stored at 0.02,steward can fail; 100% of forest survives anyway,28.3
+C buy land; lost forest regrows in place,fund at 0.02 on almost free land,steward never fails,12.7
+C buy land; lost forest regrows in place,per tonne still stored at 0.03,steward can fail; 10% of forest survives anyway,208
+C buy land; lost forest regrows in place,per tonne still stored at 0.03,steward can fail; 25% of forest survives anyway,96.7
+C buy land; lost forest regrows in place,per tonne still stored at 0.03,steward can fail; 50% of forest survives anyway,51.1
+C buy land; lost forest regrows in place,per tonne still stored at 0.03,steward can fail; 100% of forest survives anyway,26.3
+C buy land; lost forest regrows in place,fund at 0.03 on almost free land,steward never fails,10.7
+"C, every input favorable (PAPER CASE)",fund at 0,steward never fails; then with AAA failure rate,30.6; 257
+"C, every input favorable (PAPER CASE)",fund at 0.01,steward never fails; then with AAA failure rate,8.64; 72.7
+"C, every input favorable (PAPER CASE)",fund at 0.02,steward never fails; then with AAA failure rate,7.42; 62.4
+"C, every input favorable (PAPER CASE)",fund at 0.03,steward never fails; then with AAA failure rate,7.01; 59
+"C, every input favorable (PAPER CASE)",fund at 0.05,steward never fails; then with AAA failure rate,6.69; 56.3

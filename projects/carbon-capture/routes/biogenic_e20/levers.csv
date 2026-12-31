@@ -1,0 +1,46 @@
+plant,change,expected_usd_per_net_t
+rte,base,77.0
+rte,"gas compression, no liquefaction (power 115 kWh/t, capital -15%)",61.4
+rte,power at $35/MWh,69.5
+rte,standard skids: capital -25% [A],65.8
+rte,one well shared by three plants (well costs x 1/3),68.1
+rte,monitoring and post-injection care halved,72.8
+rte,financial assurance by own balance sheet (0.25% fee),73.9
+rte,no registry fee (labelled column only),75.2
+rte,five times the size (scale exponent 0.65),48.7
+rte,ALL of the above except removing the registry fee,24.1
+rte,"ALL, share of draws <= $20",0.00488
+rte,"ALL, and capital charge 5%",21.3
+hub,base,45.9
+hub,"gas compression, no liquefaction (power 115 kWh/t, capital -15%)",42.3
+hub,power at $35/MWh,41.6
+hub,standard skids: capital -25% [A],39.0
+hub,one well shared by three plants (well costs x 1/3),41.5
+hub,monitoring and post-injection care halved,43.2
+hub,financial assurance by own balance sheet (0.25% fee),44.2
+hub,no registry fee (labelled column only),44.2
+hub,five times the size (scale exponent 0.65),30.0
+hub,ALL of the above except removing the registry fee,31.0
+hub,"ALL, share of draws <= $20",0.00560
+hub,"ALL, and capital charge 5%",27.2
+gp,transport and storage fee fixed at $0 per t (ASSUMED),40.3
+gp,transport and storage fee fixed at $10 per t (ASSUMED),51.1
+gp,transport and storage fee fixed at $28.7 per t (ASSUMED),71.2
+gp,transport and storage fee fixed at $35 per t (ASSUMED),78.0
+gp,transport and storage fee fixed at $45 per t (ASSUMED),88.8
+rte,capital charge 5%,68.8
+rte,capital charge 7.5%,77.0
+rte,"capital charge 9.8% (7.5% interest, 20 y)",84.7
+rte,capital charge 12.5%,93.5
+bf,capital charge 5%,71.9
+bf,capital charge 7.5%,82.3
+bf,"capital charge 9.8% (7.5% interest, 20 y)",92.0
+bf,capital charge 12.5%,103
+gp,capital charge 5%,59.2
+gp,capital charge 7.5%,64.4
+gp,"capital charge 9.8% (7.5% interest, 20 y)",69.1
+gp,capital charge 12.5%,74.7
+hub,capital charge 5%,40.9
+hub,capital charge 7.5%,45.9
+hub,"capital charge 9.8% (7.5% interest, 20 y)",50.6
+hub,capital charge 12.5%,55.9

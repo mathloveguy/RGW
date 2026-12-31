@@ -1,0 +1,10 @@
+item,net_t_per_yr_if_granted,consent_granted,expected_with_consent_weights
+paper site size,5000,281,826
+paper site size,15000,107,287
+paper site size,30000,61,156
+paper site size,50000,41.1,101
+paper site size,100000,23.4,57.2
+paper site size,200000,14,32.8
+paper site size,500000,7.65,16.1
+size for USD 20,,123000,374000
+size for USD 50,,39000,119000

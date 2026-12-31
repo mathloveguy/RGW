@@ -1,0 +1,29 @@
+key,url,what_was_read,date_opened,status
+renewal_note,../../renewal/README.md,"full note, script, CSVs, and its second model's check.py",2026-12-31,sibling note read
+rebuild,../forest/README.md,"full note, script, CSVs",2026-12-31,sibling note read
+bio_note,../../bio/README.md,"full note, humbo.csv, Humbo and CPI sections of the script; Humbo cost, verified tonnage and Pearson range taken from here",2026-12-31,sibling note read
+incra,https://www.gov.br/incra/pt-br/centrais-de-conteudos/publicacoes/Atlas_do_Mercado_de_Terras_2025.pdf,"INCRA land market atlas 2025, Tables 4.1-4.3 (Acre), 4.6-4.9 (Amazonas) and 4.10-4.22 (Para): price per hectare of formed pasture by zone",2026-12-31,opened
+incra_se_para,https://www.gov.br/incra/pt-br/assuntos/governanca-fundiaria/relatorio-de-analise-de-mercados-de-terras/ramt_sudeste_para_2022.pdf,"zone 1 price table: 14 samples, mean R$13,872/ha in 2022; context only",2026-12-31,opened
+btg,https://brazilstockguide.com/insights/brazilian-rural-land-prices-rise-11-as-lease-rates-fall-9/,"press report: pasture lease R$770/ha, pasture price R$17,524, national averages; exchange rate 5.53 from ../forest/",2026-12-31,opened
+acre_area,https://www.revistacultivar.com.br/noticias/pesquisa-subsidia-o-zoneamento-ecologico-economico-do-acre,"trade press crediting Embrapa: about 380,000 ha of degraded or degrading pasture in Acre",2026-12-31,opened
+heinrich,https://www.nature.com/articles/s41467-021-22050-1,"first 100,000 characters: 20-year regrowth 2.4-3.0 north-west, 1.3 north-east, 1.8 south-east; disturbance -8 to -55 %; plateaus at 11-40 years. States are not named, so Acre = north-west is my reading",2026-12-31,opened
+busch,https://www.nature.com/articles/s41558-024-02068-1,"methods: eq. 12, costs and carbon both discounted at 5 %; medians US$140 and US$4,770/ha; offsite and transaction costs excluded; no re-clearing; less accurate for specific sites",2026-12-31,opened
+richards2004,https://www.uvm.edu/~cbfclass/Carbon-Dropbox/RachelsPapers/Lit%20review/Richards%202004.pdf,"section 3.1: flow summation, average storage, levelization/discounting methods; eq. 6",2026-12-31,opened
+nunes,https://iopscience.iop.org/article/10.1088/1748-9326/ab76db,"35 % of new secondary vegetation re-cleared within 5 years, 57 % within 10, nearly 80 % within 20",2026-12-31,opened
+vmd0054,https://verra.org/documents/vmd0054-arr-leakage-module-v1-1_greenlined,"defaults: 75 % of lost farm output replaced, 40 % of that from new land",2026-12-31,opened
+bndes,https://esgnews.com/bndes-idb-amazon-restoration-study/,"news report: assisted natural regeneration US$191-1,024/ha",2026-12-31,opened
+hasler,https://www.nature.com/articles/s41467-024-46577-1,"6 % of moist tropical forest area has an albedo offset over 50 %; 66 % of project pixels at least 20 %",2026-12-31,opened
+macintosh,https://www.nature.com/articles/s43247-024-01313-x,"182 projects; woody cover +0.8 %; 143 projects with negative or negligible change received 22.9 million credits",2026-12-31,opened
+coopeagri,https://documents1.worldbank.org/curated/en/406571596605825755/pdf/Costa-Rica-Carbon-Sequestration-in-Small-Farms-in-the-Brunca-Region-COOPEAGRI-Project.pdf,"World Bank completion report, 2020: 892 ha, 23,084 t verified 2006-2012, US$371,060 payments, US$100,000 staff cost, net loss about US$70/ha on natural regeneration",2026-12-31,opened
+lu2018,https://pmc.ncbi.nlm.nih.gov/articles/PMC5910802,"main text: average cost US$21.2 per t CO2, six national programmes; method is in SI Appendix C",2026-12-31,opened
+lu2018_si,https://www.pnas.org/doi/suppl/10.1073/pnas.1700294115/suppl_file/pnas.1700294115.sapp.pdf,403,2026-12-31,could_not_open
+zhang2024,https://doaj.org/article/a8047d12119e462ebb57f9b03bb0aa8b,"403; abstract sentences seen in a search result only: 118.9 US$ spent per t of added forest carbon",2026-12-31,could_not_open
+brancalion2021,https://bv.fapesp.br/en/publicacao/189085/the-cost-of-restoring-carbon-stocks-in-brazils-atlantic-for,"abstract: second growth 15.1 kg C per US$, with implementation and land cost",2026-12-31,opened
+nao2026,https://www.nao.org.uk/wp-content/uploads/2026/03/the-nature-for-climate-fund.pdf,"England: spending is not split between trees and peat, so no cost per tonne can be formed; not used",2026-12-31,opened
+albania_icr,https://www.gefieo.org/sites/default/files/documents/projects/tes/2669-terminal-evaluation.pdf,"404; assisted regeneration project in Albania, cost per tonne not obtained",2026-12-31,could_not_open
+badgley,https://www.frontiersin.org/articles/10.3389/ffgc.2022.930426/pdf,"not reopened; steward default rates taken from the renewal note",,not_opened
+acre_herd,https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/510989/1/20985.pdf,"check: 2007 herd shares Baixo Acre 50.53, Alto Acre 30.4, Purus 7.8, Tarauaca/Envira 7.52, Jurua 3.75 percent",2027-01-01,opened
+incra_check,https://www.gov.br/incra/pt-br/centrais-de-conteudos/publicacoes/Atlas_do_Mercado_de_Terras_2025.pdf/@@download/file,"check: zone tables for Acre, Amazonas, Para; prices are VTI (total property value) with VTN about 15 % lower; reference December 2024",2027-01-01,opened
+heinrich_fig,https://www.nature.com/articles/s41467-021-22050-1,"check: Fig. 2a region map (eastern Acre is south-west) and Fig. 3 curves read by eye",2027-01-01,opened
+humbo_dfid_check,https://assets.publishing.service.gov.uk/media/57a08a85e5274a27b2000639/AfricanAgCarbon-CaseStudy-Humbo.pdf,"check: US$653,303 start-up 2006-2010; communities bear labor and lost grazing",2027-01-01,opened
+lu2018_check,https://pmc.ncbi.nlm.nih.gov/articles/PMC5910802,"check: browser verification page only",2027-01-01,could_not_open

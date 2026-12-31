@@ -1,0 +1,32 @@
+route,documented,central,best,durability,gap_best_to_20,verdict,coarse_expected,note
+Lime heaps tilled,5610,236,21.5,A,1.50,cannot pass without a new design,87.2,replication/limeyards
+Slag on a tidal shore,none,130,32.8,A,12.8,cannot pass without a new design,101,replication/reconcile_slag
+Ground slag in cooling water,none,168,39.0,A,19.0,cannot pass without a new design,123,replication/slag
+Red mud farming,1930,311,20.3,A,0.300,cannot pass without a new design,86.1,redteam2/industrial
+Gypsum on red mud,none,2980,44.0,A,24.0,cannot pass without a new design,212,redteam2/industrial
+"Mine tailings, thin lifts",1000,350,33.0,A,13.0,cannot pass without a new design,128,replication/tailings
+"Mine tailings, tilled",none,420,44.0,A,24.0,cannot pass without a new design,174,replication/tailings
+"Oil-shale ash, Estonia",none,370,36.0,A,16.0,cannot pass without a new design,145,replication/ash
+"Oil-shale ash, Attarat",12700,377,27.0,A,7.00,cannot pass without a new design,114,redteam3
+Crushed concrete,31200,3860,59.0,A,39.0,cannot pass without a new design,283,redteam3
+River limestone fines (middle of 470-810),none,640,25.0,A,5.00,cannot pass without a new design,114,replication/riverfines
+Crushed rock on cropland,none,417,127,A,107,cannot pass without a new design,361,replication/croprock
+Hydroxide and kiln machine,390,249,184,A,164,cannot pass without a new design,259,replication/reconcile_machine
+Solid-amine machine,1020,371,165,A,145,cannot pass without a new design,350,replication/reconcile_amine
+Humidity-swing resin,1520,365,56.0,A,36.0,cannot pass without a new design,195,replication/reconcile_lowest
+"Waste-lime film, no levers",1070,219,77.0,A,57.0,cannot pass without a new design,194,replication/reconcile_lowest
+Lime looping,1020,421,186,A,166,cannot pass without a new design,391,replication/looping
+Magnesia looping,8840,681,222,A,202,cannot pass without a new design,599,replication/looping
+Electro-base from desalination,2150,576,185,A,165,cannot pass without a new design,479,redteam3
+CO2 stripped from seawater,994,544,544,A,524,cannot pass without a new design,629,redteam3
+Cooling-tower retrofit,471,288,220,A,200,cannot pass without a new design,305,redteam3
+Soda brine to the sea (Magadi; central is the low pipe price),none,54.0,30.0,A,10.0,cannot pass without a new design,62.8,evidence/soda_lakes
+"Mangroves, alkalinity export",none,1150,49.0,A,29.0,cannot pass without a new design,221,redteam3
+"Salt marsh, alkalinity export",none,135000,690,A,670,cannot pass without a new design,3410,redteam3
+Buried wood,254,82.0,25.0,B,5.00,cannot pass without a new design,65.5,replication/biomass
+Forest slash piles,375,77.0,11.4,B,0,simulated,40.3,redteam
+Floating Sargassum sunk,1520,210,25.0,B,5.00,cannot pass without a new design,94.5,redteam
+Field biochar,1070,112,22.0,B,2.00,cannot pass without a new design,72.3,replication/biomass
+Ocean iron,none,161,16.0,B,0,simulated,64.1,replication/ocean
+Ocean phosphate,none,107,34.0,B,14.0,cannot pass without a new design,94.7,replication/ocean
+Ocean urea,none,270,110,B,90.0,cannot pass without a new design,272,replication/ocean

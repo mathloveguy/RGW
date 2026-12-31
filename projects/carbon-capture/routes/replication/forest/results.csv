@@ -1,0 +1,77 @@
+metric,value,unit,note
+A documented-worst: levelised 7.5 %,2270,USD2025/net t,
+A documented-worst: PV cost / tonnes stored at y30,2650,USD/net t,
+A documented-worst: cash / tonnes stored at y30,4090,USD/net t,
+A documented-worst: levelised 5 %,2490,USD/net t,
+A documented-worst: gross uptake,2.75,tCO2/ha/yr,
+A documented-worst: net factor before reversal,0.225,-,
+A documented-worst: net stored at y30 per enrolled ha,1.52,tCO2/ha,
+A central: levelised 7.5 %,47.8,USD2025/net t,
+A central: PV cost / tonnes stored at y30,22.1,USD/net t,
+A central: cash / tonnes stored at y30,44.7,USD/net t,
+A central: levelised 5 %,46.2,USD/net t,
+A central: gross uptake,8.53,tCO2/ha/yr,
+A central: net factor before reversal,0.627,-,
+A central: net stored at y30 per enrolled ha,102,tCO2/ha,
+A best-defensible: levelised 7.5 %,7.0,USD2025/net t,
+A best-defensible: PV cost / tonnes stored at y30,2.88,USD/net t,
+A best-defensible: cash / tonnes stored at y30,6.29,USD/net t,
+A best-defensible: levelised 5 %,6.7,USD/net t,
+A best-defensible: gross uptake,15.3,tCO2/ha/yr,
+A best-defensible: net factor before reversal,0.878,-,
+A best-defensible: net stored at y30 per enrolled ha,357,tCO2/ha,
+B paper central: levelised 7.5 %,41.2,USD2025/net t,
+B paper central: PV cost / tonnes stored at y30,21.4,USD/net t,
+B paper central: cash / tonnes stored at y30,37.8,USD/net t,
+B paper central: levelised 5 %,39.4,USD/net t,
+B paper central: gross uptake,7.61,tCO2/ha/yr,
+B paper central: net factor before reversal,0.627,-,
+B paper central: net stored at y30 per enrolled ha,67.0,tCO2/ha,
+B paper best: levelised 7.5 %,6.06,USD2025/net t,
+B paper best: PV cost / tonnes stored at y30,2.49,USD/net t,
+B paper best: cash / tonnes stored at y30,5.33,USD/net t,
+B paper best: levelised 5 %,5.76,USD/net t,
+B paper best: gross uptake,15.3,tCO2/ha/yr,
+B paper best: net factor before reversal,0.878,-,
+B paper best: net stored at y30 per enrolled ha,357,tCO2/ha,
+A central: with holding stock to year 100,51.1,USD/net t,
+A E20 expected (levelised 7.5 %),63.7,USD/net t,
+"A E20 cash / stored tonnes, no time charge",60.5,USD/net t,
+A E20 median,70.4,USD/net t,
+A E20 p10,42.0,USD/net t,
+A E20 p90,507,USD/net t,
+A E20 share no net removal,0.0992,fraction,
+A E20 share <= 20,0.0001,fraction,
+A E20 share <= 50,0.209,fraction,
+A E20 share <= 100,0.74,fraction,
+A E20 mean net tonnes per enrolled ha per year,2.5,tCO2/ha/yr,
+B paper E20 expected (levelised 7.5 %),64.5,USD/net t,
+"B paper E20 cash / stored tonnes, no time charge",62.4,USD/net t,
+B paper E20 median,83.1,USD/net t,
+B paper E20 p10,40.5,USD/net t,
+B paper E20 p90,no removal,USD/net t,
+B paper E20 share no net removal,0.199,fraction,
+B paper E20 share <= 20,0.00091,fraction,
+B paper E20 share <= 50,0.201,fraction,
+B paper E20 share <= 100,0.587,fraction,
+B paper E20 mean net tonnes per enrolled ha per year,1.39,tCO2/ha/yr,
+A E20 expected at 5 %,62.0,USD/net t,
+A E20 expected at 12.5 %,69.3,USD/net t,
+swing rent,35.2 to 63.6,USD/net t,input 50..140
+swing ag,83.7 to 28.2,USD/net t,input 0.9..3.0
+swing h,41.5 to 83.6,USD/net t,input 0.004..0.06
+swing leak,37.8 to 79.5,USD/net t,input 0.05..0.55
+swing est,40.5 to 60.2,USD/net t,input 190..1024
+swing ovh,43.8 to 57.7,USD/net t,input 0.1..0.45
+swing bau,44.3 to 64.6,USD/net t,input 0.05..0.35
+swing upkeep,45.2 to 54.4,USD/net t,input 10..45
+swing mrv,46.8 to 50.2,USD/net t,input 2..15
+swing prem,43.1 to 57.3,USD/net t,input 0.0..0.6
+"rent giving 20 USD/t, others central",1.8,USD/ha/yr,negative means unreachable even with free land
+"rent giving 20 USD/t, others best",202,USD/ha/yr,negative means unreachable even with free land
+deployment A: enrolled area,1.0,Mha,
+deployment A: expected net removal,2.5,MtCO2/yr,average over 30 years
+"Busch 2024 natural regeneration below USD 20 (their costs, discounted t)",400,MtCO2/yr,"12.0 Gt / 30 y; no overhead, leakage, MRV or loss"
+"supply at expected cost <= 20, documented",0,MtCO2/yr,
+"tropical biophysical ceiling (215 Mha) at the deployment A rate, at its expected cost, not <= 20",538,MtCO2/yr,Williams 2024 area; arithmetic ceiling
+"realistically obtainable at deployment-A-like expected cost (about 60), judgment",25-125,MtCO2/yr,10-50 Mha enrolled [A]

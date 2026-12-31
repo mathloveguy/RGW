@@ -1,0 +1,58 @@
+key,value,source_note
+test_target_usd_per_net_t,20,CONVENTIONS_E20
+max_documented_stream_one_to_one_t_per_yr,48400,"effluent_sites derived.csv; the 'about 50,000'"
+max_documented_stream_net_equivalent_t_per_yr,32200,effluent_sites derived.csv; the basis of the paper works
+paper_works_that_passes_at_present_odds_t_per_yr,600000,"[C] 20.0 at 600,000; net-equivalent; same as effluent_sites' 374,000 net t/y after losses"
+paper_works_that_passes_net_after_losses_t_per_yr,374000,effluent_sites thresholds.csv
+paper_works_that_passes_with_clean_consent_t_per_yr,200000,"[C] 19.9; same as effluent_sites' 123,000 net t/y"
+paper_works_200k_clean_consent_expected,19.9,"[C], 15% acid leakage kept"
+paper_works_600k_expected,20.0,[C]
+rosignano_after_not_a_plain_no,480,"[C] consent then 7.5% clean, 42.5% with conditions, 50% refused"
+paper_works_200k_after_not_a_plain_no,47.4,[C]
+soda_ash_output_needed_for_600k_low_Mt,7.3,"[D] 600,000 / (4.3 Mt / 52 Mt), effluent_sites world ceiling, high reading"
+soda_ash_output_needed_for_600k_typical_Mt,28,"[D] 600,000 / (1.1 Mt / 52 Mt), typical reading"
+soda_ash_output_needed_for_200k_low_Mt,2.4,"[D] as above, high reading"
+alumina_output_needed_for_600k_low_Mt,50,"[D] 600,000 / (1.8 Mt / 150 Mt), all residue liquor lost to sea"
+rosignano_soda_ash_output_Mt,0.684,effluent_sites
+world_soda_ash_synthetic_Mt,52,effluent_sites
+world_alumina_Mt,150,effluent_sites
+red_trail_expected_in_biogenic_e20,77.0,"biogenic_e20 expected.csv, corrected 1 Jan 2027"
+share_of_red_trail_draws_le_65,0.036,[C] biogenic_e20; 0.032 in the rebuild
+share_of_pipeline_fee_draws_le_15,0.048,[C] 12-20-35 range; 0.0025 in the rebuild's 14-27-45 [D]
+rosignano_every_input_best_and_all_soda_unit_acid,20.5,effluent_sites derived.csv
+fermentation_all_design_changes_low,24.1,biogenic_e20 levers.csv
+fermentation_all_design_changes_high,31.0,biogenic_e20 levers.csv
+supply_at_75_low_Mt,0.66,biogenic_e20 supply.csv
+supply_at_75_high_Mt,0.8,replication/fermentation
+in_place_left_at_1Mt_central_monitoring,10.4,sweep_e20 envelope.csv
+in_place_left_at_1Mt_expected_monitoring,6.6,sweep_e20 envelope.csv
+co2_per_t_solid_moved_central_kg,126,sweep_e20
+co2_per_t_solid_moved_expected_monitoring_kg,199,[D] 126 x 10.4 / 6.6
+slurry_co2_kg_per_m3_needed,335,"sweep_e20 passing_routes.csv, nothing charged for solids"
+humbo_with_land_and_labour_low,11.7,replication/reconcile_forest settled.csv; before losses and leakage
+humbo_with_land_and_labour_high,18.3,replication/reconcile_forest settled.csv; before losses and leakage
+paper_works_700k_expected,17.8,expected what_if.csv eff700
+paper_works_200k_expected,48.4,expected results.csv eff200
+rosignano_best_case,27,effluent_sites
+red_trail_capital_alone_at_7.5pct,23.3,replication/fermentation
+pipeline_fee_zero_expected,40.3,biogenic_e20 levers.csv
+compress_inject_floor_1Mt,30.7,expected results.csv inj1
+monitoring_registry_in_place_1Mt,9.76,expected results.csv inp1
+monitoring_registry_in_place_0.1Mt,18.5,expected results.csv inp01
+cheapest_delivered_or_offered_durable_price_classB,87.48,"claims_e20, biochar asking price"
+lowest_plausible_fermentation_2035_low,30,biogenic_e20 and replication/fermentation
+lowest_plausible_fermentation_2035_high,37,replication/fermentation
+rebase_durable_low,50,coordinator brief: re-based durable target
+rebase_durable_high,80,coordinator brief: re-based durable target
+paper_forest_share_of_draws_le20,0.299,replication/reconcile_forest settled.csv
+forest_documented_acre_expected,52.5,replication/reconcile_forest
+forest_documented_para_expected,96.2,replication/reconcile_forest
+forest_real_programmes_low,11,replication/reconcile_forest
+forest_real_programmes_high,32,replication/reconcile_forest
+rebase_short_low,20,coordinator brief: re-based short-lived target
+rebase_short_high,30,coordinator brief: re-based short-lived target
+max_chance_of_20_pass_per_test,0.01,"tests.csv, [A] plan author; checker 0.003"
+forest_western_amazonas_expected_area_not_found,36.5,replication/reconcile_forest settled.csv
+person_hour_usd,75,"[A], as USD 600/day in tests"
+test_cost_floor_usd,1000,[A]
+adversarial_searches_done,4,study README and sweep_e20

@@ -1,0 +1,36 @@
+case,usd2025_per_net_t_or_share
+"stress: median site, high loads (partly assumed)",221
+central: median site,67.2
+central: cheapest-land deployment,8.85
+frontier's $5 tier (sites up to 2020$4.02): central,8.41
+frontier's $5 tier (sites up to 2020$4.02): expected,12
+"best: cheapest tier, every load favorable",3.85
+expected (E20): cheapest-land deployment,12.5
+"expected, same, albedo-corrected (climate-equivalent)",16.3
+expected (E20): median site,87
+"expected: assisted regeneration, same land",17.8
+"plantation, no wood revenue, medians, before loads (2020$)",53.7
+"plantation, wood products not counted, before loads (2020$)",113
+"second judgment: expected, cheapest-land deployment",27.6
+"second judgment: expected, median site",193
+second judgment: only the loss rate change,14.8
+second judgment: only the delivery change,13.4
+second judgment: only the land-rent selection bias change,16.3
+second judgment: only the project failure change,14.7
+second judgment: only the guarding change,14.9
+E20 deployment p10,7.31
+E20 deployment median,12.3
+E20 deployment p90,23.2
+E20 deployment share <=20,0.846
+E20 deployment share <=50,0.99
+E20 deployment share <=100,0.999
+second judgment p10,14.8
+second judgment median,27.1
+second judgment p90,no removal
+second judgment share <=20,0.277
+frozen blind: documented,204
+frozen blind: central median,67.2
+frozen blind: best,3.8
+frozen blind: expected cheapest-land,12.5
+frozen blind: supply Mt/y each site <= 20,41
+frozen blind: supply Mt/y average <= 20,78.6

@@ -1,0 +1,14 @@
+item,value,unit,tag
+"fields, each split into treated and untreated strips",20,,decision
+points per strip,18,,decision
+seasons,2,,decision
+assumed field-to-field SD of the effect,1.0,t CO2/ha/y,A
+standard error of the yearly gain,0.361,t CO2/ha/y,D
+"gain detectable with 80 % power, one-sided 5 %",0.897,t CO2/ha/y,D
+"cost: 1,440 cores and visits at 35",50400,USD,A on N
+"cost: 4,320 carbonate assays at 20",86400,USD,A on N
+"cost: 1,440 cation and total carbon sets at 30",43200,USD,A on N
+cost: 300 isotope analyses at 300,90000,USD,A on N
+"cost: 2.5 staff years at 120,000",300000,USD,A on N
+"cost: field payments and placebo seed, 20 at 5,000",100000,USD,A on N
+cost: total with 15 % contingency,770000,USD,A

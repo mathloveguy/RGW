@@ -1,0 +1,127 @@
+plant,line,basis,usd_per_gross_t,usd_per_net_t
+rte,capital,reported spend (capital) and audited power,21.69,24.72
+rte,labour_maintenance,assumed,11.09,12.63
+rte,insurance_tax,assumed,5.78,6.59
+rte,power,audited kWh/t; price assumed,13.09,14.92
+rte,consumables,assumed,0.57,0.65
+rte,injection_monitoring,assumed,4.63,5.28
+rte,post_injection_care,assumed,1.87,2.13
+rte,financial_assurance,assumed,3.12,3.55
+rte,land_pore_space,assumed,1.25,1.42
+rte,registry,assumed,1.57,1.78
+rte,decommissioning,assumed,0.85,0.97
+rte,remediation,assumed,2.11,2.41
+rte,transport_storage_fee,"ASSUMED: fee not public, no source",0.00,0.00
+rte,TOTAL,,67.62,77.04
+bf,capital,reported total investment,28.87,31.35
+bf,labour_maintenance,assumed,14.76,16.03
+bf,insurance_tax,assumed,7.69,8.36
+bf,power,assumed,8.71,9.46
+bf,consumables,assumed,0.57,0.62
+bf,injection_monitoring,assumed,4.46,4.84
+bf,post_injection_care,assumed,1.83,1.99
+bf,financial_assurance,assumed,3.01,3.27
+bf,land_pore_space,assumed,1.25,1.36
+bf,registry,assumed,1.57,1.70
+bf,decommissioning,assumed,1.14,1.23
+bf,remediation,assumed,1.97,2.14
+bf,transport_storage_fee,"ASSUMED: fee not public, no source",0.00,0.00
+bf,TOTAL,,75.83,82.34
+adm,capital,reported project value,31.29,33.81
+adm,labour_maintenance,assumed,15.98,17.27
+adm,insurance_tax,assumed,8.34,9.02
+adm,power,assumed,8.12,8.78
+adm,consumables,assumed,0.57,0.61
+adm,injection_monitoring,assumed,2.08,2.25
+adm,post_injection_care,scaled from EPA-reviewed estimate (PureField),2.79,3.02
+adm,financial_assurance,assumed,2.32,2.51
+adm,land_pore_space,assumed,1.25,1.35
+adm,registry,assumed,1.57,1.69
+adm,decommissioning,assumed,1.23,1.33
+adm,remediation,assumed,0.57,0.61
+adm,transport_storage_fee,"ASSUMED: fee not public, no source",0.00,0.00
+adm,TOTAL,,76.11,82.26
+pf,capital,modelled,25.73,28.19
+pf,labour_maintenance,assumed,13.15,14.41
+pf,insurance_tax,assumed,6.86,7.52
+pf,power,assumed,9.78,10.71
+pf,consumables,assumed,0.57,0.62
+pf,injection_monitoring,assumed,5.88,6.44
+pf,post_injection_care,scaled from EPA-reviewed estimate (PureField),5.38,5.89
+pf,financial_assurance,assumed,5.37,5.88
+pf,land_pore_space,assumed,1.25,1.37
+pf,registry,assumed,1.57,1.72
+pf,decommissioning,assumed,1.01,1.11
+pf,remediation,assumed,2.84,3.11
+pf,transport_storage_fee,"ASSUMED: fee not public, no source",0.00,0.00
+pf,TOTAL,,79.37,86.95
+coop,capital,modelled,30.75,33.68
+coop,labour_maintenance,assumed,15.72,17.22
+coop,insurance_tax,assumed,8.20,8.98
+coop,power,assumed,9.77,10.70
+coop,consumables,assumed,0.57,0.62
+coop,injection_monitoring,assumed,8.39,9.20
+coop,post_injection_care,assumed,2.94,3.23
+coop,financial_assurance,assumed,5.43,5.95
+coop,land_pore_space,assumed,1.25,1.37
+coop,registry,assumed,1.57,1.72
+coop,decommissioning,assumed,1.21,1.33
+coop,remediation,assumed,4.69,5.14
+coop,transport_storage_fee,"ASSUMED: fee not public, no source",0.00,0.00
+coop,TOTAL,,90.49,99.12
+oe,capital,modelled,17.70,19.13
+oe,labour_maintenance,assumed,9.06,9.79
+oe,insurance_tax,assumed,4.72,5.10
+oe,power,assumed,8.12,8.78
+oe,consumables,assumed,0.57,0.61
+oe,injection_monitoring,assumed,2.72,2.93
+oe,post_injection_care,scaled from EPA-reviewed estimate (PureField),3.04,3.29
+oe,financial_assurance,assumed,2.68,2.90
+oe,land_pore_space,assumed,1.25,1.35
+oe,registry,assumed,1.57,1.69
+oe,decommissioning,assumed,0.70,0.75
+oe,remediation,assumed,0.86,0.93
+oe,transport_storage_fee,"ASSUMED: fee not public, no source",0.00,0.00
+oe,TOTAL,,52.99,57.26
+mq,capital,modelled,14.13,15.27
+mq,labour_maintenance,assumed,7.23,7.81
+mq,insurance_tax,assumed,3.77,4.07
+mq,power,assumed,8.13,8.78
+mq,consumables,assumed,0.57,0.61
+mq,injection_monitoring,assumed,1.71,1.85
+mq,post_injection_care,scaled from EPA-reviewed estimate (PureField),2.21,2.39
+mq,financial_assurance,assumed,1.84,1.98
+mq,land_pore_space,assumed,1.25,1.35
+mq,registry,assumed,1.57,1.69
+mq,decommissioning,assumed,0.56,0.60
+mq,remediation,assumed,0.45,0.48
+mq,transport_storage_fee,"ASSUMED: fee not public, no source",0.00,0.00
+mq,TOTAL,,43.39,46.89
+gp,capital,reported capital; fee assumed,14.35,15.48
+gp,labour_maintenance,assumed,7.34,7.91
+gp,insurance_tax,assumed,3.83,4.13
+gp,power,assumed,7.89,8.51
+gp,consumables,assumed,0.57,0.61
+gp,injection_monitoring,assumed,0.00,0.00
+gp,post_injection_care,assumed,0.00,0.00
+gp,financial_assurance,assumed,0.00,0.00
+gp,land_pore_space,assumed,1.25,1.35
+gp,registry,assumed,1.57,1.69
+gp,decommissioning,assumed,0.57,0.61
+gp,remediation,assumed,0.00,0.00
+gp,transport_storage_fee,"ASSUMED: fee not public, no source",22.33,24.08
+gp,TOTAL,,59.68,64.37
+hub,capital,paper,13.94,15.03
+hub,labour_maintenance,assumed,7.12,7.68
+hub,insurance_tax,assumed,3.71,4.00
+hub,power,assumed,7.77,8.37
+hub,consumables,assumed,0.57,0.61
+hub,injection_monitoring,assumed,1.74,1.87
+hub,post_injection_care,scaled from EPA-reviewed estimate (PureField),2.16,2.33
+hub,financial_assurance,assumed,1.80,1.94
+hub,land_pore_space,assumed,1.25,1.35
+hub,registry,assumed,1.57,1.69
+hub,decommissioning,assumed,0.55,0.59
+hub,remediation,assumed,0.44,0.47
+hub,transport_storage_fee,"ASSUMED: fee not public, no source",0.00,0.00
+hub,TOTAL,,42.62,45.92

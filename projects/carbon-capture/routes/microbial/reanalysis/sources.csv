@@ -3,3 +3,7 @@ zenodo15215207,https://zenodo.org/records/15215207,"record page: file list, size
 timmermann2025,https://pmc.ncbi.nlm.nih.gov/articles/PMC12046632/,"machine extract of the first 100000 characters: field methods, results, statistics, data statement",2026-12-31,opened
 parent note,../README.md,"field claim, cost inputs and formula (microbial.py)",2026-12-31,opened
 test plan,../../tests/README.md,"M1 protocol and decision rule",2026-12-31,opened
+zenodo15215207,https://zenodo.org/records/15215207,"after the data were obtained: record page re-read for title, authors, DOI, licence, file list and md5",2026-12-31,opened
+field file,https://zenodo.org/records/15215207,"Field trial dataset.xlsx (36471 bytes, md5 cc63f6677a6d716b88487292534b442a), both sheets; local copy supplied by the coordinator",2026-12-31,opened
+timmermann2025 pubmed record,https://doi.org/10.1111/gcb.70216,"PubMed metadata and abstract only (PMID 40317991): title, authors, eight soybean fields",2026-12-31,opened
+timmermann2025 web text,https://pmc.ncbi.nlm.nih.gov/articles/PMC12046632/,"sought the article's account of field QT-PV; browser check page only, not retried",2026-12-31,could_not_open

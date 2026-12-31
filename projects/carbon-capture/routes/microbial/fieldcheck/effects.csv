@@ -1,0 +1,70 @@
+group,quantity,value,se,df,ci95_low,ci95_high,p_two_sided,unit,status
+effect,"PRIMARY unit means, Welch",1.46,6.17,9.42,-12.4,15.3,0.818,t CO2/ha/y,planned
+effect,primary one-sided 90% lower bound,-7.05,,,,,,t CO2/ha/y,planned
+effect,primary one-sided 90% upper bound,9.97,,,,,,t CO2/ha/y,planned
+effect,"exact permutation p, one-sided",0.427,,,,,,3003 relabelings,planned
+effect,"exact permutation p, two-sided",0.84,,,,,,3003 relabelings,planned
+effect,random field effect (REML),2.75,6.65,12,-11.7,17.2,0.687,t CO2/ha/y,planned
+effect,REML between-unit SD,11.4,,,,,,t CO2/ha,planned
+effect,REML within-unit point SD,7.59,,,,,,t CO2/ha,planned
+effect,unit means adjusted for starting carbonate,2.89,3.88,11,-5.65,11.4,0.471,t CO2/ha/y,planned
+effect,random field effect + stratum,5.55,6.34,10,-8.59,19.7,0.403,t CO2/ha/y,added after plan
+effect,random field effect + stratum + starting carbonate,5.85,6.04,9,-7.83,19.5,0.359,t CO2/ha/y,added after plan
+effect,"stratum A only, unit means",6.7,6.76,8.59,-8.7,22.1,0.349,t CO2/ha/y,planned
+effect,"stratum A only, permutation p one-sided",0.267,,,,,,,planned
+effect,"stratum B only, unit means",13,7.82,2.11,-19.1,45.1,0.232,t CO2/ha/y,planned
+effect,"stratum B only, permutation p one-sided",0.0857,,,,,,,planned
+effect,"field PV, treated point minus mean of 3 control points",0.595,,,,,,t CO2/ha/y,planned
+effect,"field PV dropped, unit means",1.72,7.17,8.19,-14.7,18.2,0.816,t CO2/ha/y,planned
+effect,"own bulk density per point, unit means",1.47,6.25,9.41,-12.6,15.5,0.819,t CO2/ha/y,planned
+effect,article's way: points as replicates,7.41,3.54,35.1,0.222,14.6,0.0437,t CO2/ha/y,planned
+effect,"field UG dropped, points as replicates",2.6,2.98,34.7,-3.44,8.65,0.388,t CO2/ha/y,added after plan
+effect,"field UG dropped, random field effect + stratum",3.74,3.77,9,-4.79,12.3,0.347,t CO2/ha/y,added after plan
+effect,"field UG dropped, random field effect + stratum + starting carbonate",5.39,2.94,8,-1.4,12.2,0.105,t CO2/ha/y,added after plan
+baseline,cce0 treated minus control,0.0507,0.206,11,-0.403,0.505,0.811,% CCE,planned
+baseline,ph0 treated minus control,-0.0495,0.43,10.1,-1.01,0.908,0.911,pH,planned
+baseline,ca0 treated minus control,0.96,1.64,9.36,-2.74,4.65,0.573,cmol(+)/kg,planned
+baseline,cec0 treated minus control,3.66,1.7,10.3,-0.114,7.43,0.0561,cmol(+)/kg,planned
+baseline,tc0 treated minus control,0.18,0.198,7.69,-0.279,0.639,0.39,% C,planned
+baseline,bd treated minus control,0.0121,0.0194,6.86,-0.0341,0.0582,0.554,g/cm3,planned
+baseline,treated points in stratum A,16,,,,,,points; 1671.9 acres,planned
+baseline,treated points in stratum B,7,,,,,,points; 163.9 acres,planned
+baseline,treated points in stratum C,0,,,,,,points; 0.0 acres,planned
+baseline,control points in stratum A,8,,,,,,points; 234.7 acres,planned
+baseline,control points in stratum B,12,,,,,,points; 34.8 acres,planned
+baseline,control points in stratum C,4,,,,,,points; 12.6 acres,planned
+baseline,"slope of carbonate change on starting carbonate (unit means, arm-adjusted)",-1.59,0.302,11,-2.25,-0.92,0.000276,% per %,planned
+balance,"total carbon change, treated minus control",0.119,0.0946,11.9,-0.0875,0.325,0.233,% C,planned
+balance,  expected from the carbonate difference (0.12 x primary),0.00982,,,,,,% C,planned
+balance,  expected from the article's point-level difference,0.0498,,,,,,% C,planned
+balance,"exchangeable Ca change, treated minus control",-0.586,0.862,10.2,-2.5,1.33,0.512,cmol(+)/kg,planned
+balance,  Ca needed for the primary carbonate difference (20 x),1.64,,,,,,cmol(+)/kg,planned
+balance,  Ca needed for the article's difference,8.31,,,,,,cmol(+)/kg,planned
+balance,"pH change, treated minus control",0.0362,0.208,11.9,-0.417,0.489,0.865,pH,planned
+balance,"CEC change, treated minus control",1.33,0.842,10.8,-0.528,3.19,0.143,cmol(+)/kg,planned
+balance,"slope of total C change on carbonate change, all 47 points (0.12 if new carbonate)",-0.0261,0.0445,45,-0.116,0.0635,0.56,% C per % CCE,planned
+balance,"slope of total C change on carbonate change, treated points (0.12 if new carbonate)",-0.0786,0.0544,21,-0.192,0.0345,0.163,% C per % CCE,planned
+balance,"slope of total C change on carbonate change, control points (0.12 if new carbonate)",0.0386,0.0876,22,-0.143,0.22,0.664,% C per % CCE,planned
+balance,"slope of total C change on carbonate change, without field UG (0.12 if new carbonate)",0.0273,0.0628,41,-0.0995,0.154,0.666,% C per % CCE,planned
+balance,"  0.12 after shrinking for noise, if all control scatter is noise (treated points)",0.0791,,,,,,% C per % CCE,added after plan
+balance,field UG: mean carbonate gain,1.85,,,,,,% CCE,added after plan
+balance,field UG: Ca needed,37,,,,,,cmol(+)/kg,added after plan
+balance,field UG: gain,33,,,,,,t CO2/ha,added after plan
+balance,rough silicate-held Ca in one other county soil (preprint total minus extracted Ca; 0.47 % CaO),16.8,,,,,,cmol(+)/kg,added after plan
+balance,field UG: total C rise needed,0.222,,,,,,% C,added after plan
+balance,field UG: total C rise measured,0.025,,,,,,% C,added after plan
+balance,field UG: shortfall in standard errors (point scatter of other fields),1.8,,,,,,SE,added after plan
+balance,share of the summed treated gain in field UG (4 of 23 points),0.565,,,,,,share,planned
+balance,share of the summed treated gain at points with final pH below 7,0.427,,,,,,share,planned
+balance,treated points with final pH below 6 and carbonate of 1 % or more,3,,,,,,points,planned
+check,"point-weighted carbonate difference, field-clustered SE",7.41,5.31,12,-4.16,19,0.188,t CO2/ha/y,added by check
+check,"point-weighted exchangeable Ca difference, field-clustered SE",0.845,0.667,12,-0.609,2.3,0.229,cmol(+)/kg,added by check
+check,"point-weighted total C difference, field-clustered SE",0.0797,0.0897,12,-0.116,0.275,0.392,% C,added by check
+check,"slope of total C on carbonate change within field groups, treated points",0.106,0.105,14,-0.119,0.332,0.33,% C per % CCE,added by check
+check,"slope of total C on carbonate change, treated points without field UG",-0.0113,0.0896,17,-0.2,0.178,0.901,% C per % CCE,added by check
+resolution,carbonate readings that are exactly 0: before,10,,,,,,of 47,planned
+resolution,carbonate readings that are exactly 0: after,9,,,,,,of 47,planned
+resolution,"mean carbonate at control points with pH below 6.5 at both dates, after",0.44,,,,,,% CCE,planned
+resolution,SD of change at those control points (empirical blank),0.513,,,,,,% CCE,planned
+resolution,"smallest change detectable at one point, 95 % (1.96 SD)",17.9,,,,,,t CO2/ha,planned
+resolution,"smallest treated-control difference this trial could detect, 80 % power, 5 % two-sided",19.3,,,,,,t CO2/ha/y,planned

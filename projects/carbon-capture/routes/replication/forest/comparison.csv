@@ -1,0 +1,11 @@
+headline,frozen_mine,other_estimate,reconciled,basis
+documented / stress case,2270,221,220-2300,median-site stress case vs a programme that fails to stop re-clearing
+"central, documented land (Amazon pasture)",47.8,none,48,only this note prices observed land
+"central, cheapest modelled land (paper)",41.2,8.85,9-41,growth and annual costs differ
+best (paper floor),7.0,3.85,4-7,both stack favourable ends
+"expected, documented land",63.7,87-193 (median modelled site),64,observed rent and measured growth
+"expected, cheapest modelled land (PAPER CASE)",64.5,12.5 / 28,30.1,"run draw_R: their land selection, my cost lines"
+"expected, same: p10 / p90",40.5 / no removal,7.3 / 23,19.6 / no removal,draw_R
+"expected, same: share at or below 20",0.00091,0.85 / 0.28,0.111,draw_R
+"supply at expected <= 20, documented, Mt/y",0,0,0,no documented site in either
+"supply at expected <= 20, paper case, Mt/y",0,41 / 7 (discounted tonnes),0,turns on modelled land

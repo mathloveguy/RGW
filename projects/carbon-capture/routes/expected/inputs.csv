@@ -1,0 +1,128 @@
+key,input,kind,value_or_distribution,tag,basis
+lime_dry,uptake per fresh surface (1 = note's law),UNKNOWN,"median 1, 5-95% range 0.5 to 2",N+A,the note swings it by 2 either way
+lime_dry,share of mixing gain kept,UNKNOWN,triangle 0.1 / 0.3 / 0.6,N,"note: central 0.3, favorable 0.6, swing low 0.1"
+lime_dry,moist share of the year,UNKNOWN,triangle 0.12 / 0.205 / 0.35,N+A,note's range
+lime_dry,"thinnest lift that can be worked, m",UNKNOWN,0.03 (40%); 0.05 (30%); 0.1 (30%),A,3 cm has never been shown workable
+lime_dry,"cost per pass, USD/ha",UNKNOWN,"median 93, 5-95% range 46.5 to 186",N,note swings it by 2
+lime_dry,"moving wet cake, USD/t",UNKNOWN,"median 1.99155, 5-95% range 0.797 to 4.98",N+A,note swings it by 3; surveyed custom rate 32.6
+lime_dry,price level of all other lines,UNKNOWN,triangle 0 / 1 / 2,A,"all small cost lines move together: 0 is the note's best input, 1 its central, 2 its worst (or the same distance again)"
+lime_dry,unlined spreading allowed,UNKNOWN,chance 0.25,A,China's GB 18599 Class II rule asks for a composite liner; a refusal ends the project
+lime_dry,lime would otherwise stay unused,UNKNOWN,chance 0.85,A,one works went from burying all to selling about 94%
+lime_dry,design chosen,DECISION,"(2000, 50, {0.03: (6, 1), 0.05: (6, 2), 0.1: (26, 4)}, 'central')",D,cheapest expected cost of 18 tried
+lime_wet,uptake per fresh surface (1 = note's law),UNKNOWN,"median 1, 5-95% range 0.5 to 2",N+A,the note swings it by 2 either way
+lime_wet,share of mixing gain kept,UNKNOWN,triangle 0.1 / 0.3 / 0.6,N,"note: central 0.3, favorable 0.6, swing low 0.1"
+lime_wet,moist share of the year,UNKNOWN,triangle 0.35 / 0.6 / 0.9,N+A,note's range
+lime_wet,"thinnest lift that can be worked, m",UNKNOWN,0.03 (40%); 0.05 (30%); 0.1 (30%),A,3 cm has never been shown workable
+lime_wet,"cost per pass, USD/ha",UNKNOWN,"median 93, 5-95% range 46.5 to 186",N,note swings it by 2
+lime_wet,"moving wet cake, USD/t",UNKNOWN,"median 3.11111, 5-95% range 1.24 to 7.78",N+A,note swings it by 3; surveyed custom rate 32.6
+lime_wet,price level of all other lines,UNKNOWN,triangle 0 / 1 / 2,A,"all small cost lines move together: 0 is the note's best input, 1 its central, 2 its worst (or the same distance again)"
+lime_wet,unlined spreading allowed,UNKNOWN,chance 0.25,A,China's GB 18599 Class II rule asks for a composite liner; a refusal ends the project
+lime_wet,lime would otherwise stay unused,UNKNOWN,chance 0.85,A,one works went from burying all to selling about 94%
+lime_wet,design chosen,DECISION,"(25000, 400, {0.03: (6, 1), 0.05: (6, 2), 0.1: (26, 4)}, 'central')",D,cheapest expected cost of 18 tried
+pool_dry,"uptake of clean lime water, t/ha/y",UNKNOWN,triangle 105 / 117.3 / 172,N,"film law 117; pond readings 121-281, middle 174"
+pool_dry,season factor,UNKNOWN,triangle 0.55 / 0.75 / 1,N+A,note's 0.75 central
+pool_dry,factor for calcite skin,UNKNOWN,triangle 0.2 / 0.6 / 1,N+A,note's 0.60 central
+pool_dry,"earthworks, USD/m2",UNKNOWN,triangle 0.5 / 1 / 3.64,N,"0.5 favorable, 3.64 published formula"
+pool_dry,crust-breaking passes a year,UNKNOWN,triangle 4 / 12 / 24,N+A,"4 favorable, 12 central"
+pool_dry,"cost per pass, USD/ha",UNKNOWN,"median 93, 5-95% range 46.5 to 186",N,as thin lime
+pool_dry,"make-up water, USD/m3",UNKNOWN,triangle 0.05 / 0.3 / 0.6,N,note's two values and twice the central
+pool_dry,price level of all other lines,UNKNOWN,triangle 0 / 1 / 2,A,"all small cost lines move together: 0 is the note's best input, 1 its central, 2 its worst (or the same distance again)"
+pool_dry,no liner required,UNKNOWN,chance 0.2,A,Class II rule; standing caustic liquid is a harder case than spread cake
+pool_dry,lime would otherwise stay unused,UNKNOWN,chance 0.85,A,as thin lime
+pool_dry,design chosen,DECISION,"(1500, 1.9565699999999997, 50, 0)",D,cheapest expected cost of 2 tried
+pool_wet,"uptake of clean lime water, t/ha/y",UNKNOWN,triangle 105 / 117.3 / 172,N,"film law 117; pond readings 121-281, middle 174"
+pool_wet,season factor,UNKNOWN,triangle 0.55 / 0.75 / 1,N+A,note's 0.75 central
+pool_wet,factor for calcite skin,UNKNOWN,triangle 0.2 / 0.6 / 1,N+A,note's 0.60 central
+pool_wet,"earthworks, USD/m2",UNKNOWN,triangle 0.5 / 1 / 3.64,N,"0.5 favorable, 3.64 published formula"
+pool_wet,crust-breaking passes a year,UNKNOWN,triangle 4 / 12 / 24,N+A,"4 favorable, 12 central"
+pool_wet,"cost per pass, USD/ha",UNKNOWN,"median 93, 5-95% range 46.5 to 186",N,as thin lime
+pool_wet,"make-up water, USD/m3",UNKNOWN,triangle 0.05 / 0.3 / 0.6,N,note's two values and twice the central
+pool_wet,price level of all other lines,UNKNOWN,triangle 0 / 1 / 2,A,"all small cost lines move together: 0 is the note's best input, 1 its central, 2 its worst (or the same distance again)"
+pool_wet,no liner required,UNKNOWN,chance 0.2,A,Class II rule; standing caustic liquid is a harder case than spread cake
+pool_wet,lime would otherwise stay unused,UNKNOWN,chance 0.85,A,as thin lime
+pool_wet,design chosen,DECISION,"(5000, 0, 400, 0)",D,cheapest expected cost of 2 tried
+yard,"air movement in the bed, m2/s",UNKNOWN,"median 6e-07, 5-95% range 1.2e-07 to 3e-06",N,note's three cases
+yard,moist share of the year,UNKNOWN,triangle 0.12 / 0.35 / 0.6,N,note's range
+yard,share of mixing gain kept,UNKNOWN,triangle 0.1 / 0.3 / 0.6,N,as thin lime
+yard,share of lime that can react,UNKNOWN,triangle 0.5 / 0.6 / 0.85,N,note's range
+yard,"cost per pass, USD/ha",UNKNOWN,"median 93, 5-95% range 46.5 to 186",N,as thin lime
+yard,price level of all other lines,UNKNOWN,triangle 0 / 1 / 2,A,"all small cost lines move together: 0 is the note's best input, 1 its central, 2 its worst (or the same distance again)"
+yard,working the heap allowed,UNKNOWN,chance 0.7,A,"dust, caustic runoff, dam safety"
+yard,lime is still fresh and unsold,UNKNOWN,chance 0.75,A,no heap has been cored; China sells old slag to kilns
+yard,design chosen,DECISION,"(8, 500)",D,cheapest expected cost of 10 tried
+leach,strong-water heap,UNKNOWN,chance 0.15,A,field waters 1-5 mmol/L; a few old slags 18-27
+leach,"lime dropped per pass, ordinary heap, mmol/L",UNKNOWN,triangle 1 / 2.4 / 4,N,note's worst and central; 4 is the study's drop
+leach,"lime dropped per pass, strong heap, mmol/L",UNKNOWN,triangle 5 / 10 / 15,N,15 is the note's favorable
+leach,"uptake, kg/m2/y",UNKNOWN,"median 5, 5-95% range 2 to 12.5",N,"2 worst, 5 central, 19 favorable"
+leach,price level of all other lines,UNKNOWN,triangle 0 / 1 / 2,A,"all small cost lines move together: 0 is the note's best input, 1 its central, 2 its worst (or the same distance again)"
+leach,uptake is additional,UNKNOWN,chance 0.85,A,such waters already absorb CO2 where they emerge
+leach,design chosen,DECISION,"(300, 5)",D,cheapest expected cost of 3 tried
+film,lime lagoon works,UNKNOWN,chance 0.25,A,never built
+film,cheap sheet contactor lasts,UNKNOWN,chance 0.25,A,never tested in wind
+film,water is free,UNKNOWN,chance 0.3,A,needs waste water or a wet site
+film,five-person crew is enough,UNKNOWN,chance 0.4,A,no plant this size
+film,registry accepts the levy price,UNKNOWN,chance 0.4,A,no method accepted
+film,all uptake counted as additional,UNKNOWN,chance 0.4,A,lime partly reacts anyway
+film,lagoon must be lined,UNKNOWN,chance 0.6,A,Class II rule
+film,"rest of the machine: 0 best, 1 central",UNKNOWN,triangle 0 / 1 / 2,A,no unit has been built; 2 is the same distance again above the note's central
+film,lime would otherwise stay unused,UNKNOWN,chance 0.85,A,as thin lime
+film,design chosen,DECISION,None,D,cheapest expected cost of 1 tried
+inj1,"compression, USD/t",UNKNOWN,triangle 12 / 19.06 / 23.7,N,"note's low, central, high"
+inj1,"pipeline, USD/t",UNKNOWN,triangle 0.29 / 1.16 / 2.89,N,"note's low, central, high"
+inj1,"storage well, USD/t",UNKNOWN,triangle 4.85 / 8.58 / 10.32,N,"note's low, central, high"
+inj1,"overhead, closure and registry, USD/t",UNKNOWN,triangle 1.2 / 2.97 / 5.12,N,"note's low, central, high"
+inj1,design chosen,DECISION,1000000.0,D,cheapest expected cost of 1 tried
+inj01,"compression, USD/t",UNKNOWN,triangle 31.91 / 46.5 / 52.98,N,"note's low, central, high"
+inj01,"pipeline, USD/t",UNKNOWN,triangle 0.97 / 3.89 / 9.73,N,"note's low, central, high"
+inj01,"storage well, USD/t",UNKNOWN,triangle 25.48 / 45.15 / 54.28,N,"note's low, central, high"
+inj01,"overhead, closure and registry, USD/t",UNKNOWN,triangle 5.02 / 7.99 / 12.61,N,"note's low, central, high"
+inj01,design chosen,DECISION,100000.0,D,cheapest expected cost of 1 tried
+inp1,"monitoring and registry in place, USD/t",UNKNOWN,triangle 2.11 / 6.12 / 21,N,"note's low, central, high"
+inp1,design chosen,DECISION,1000000.0,D,cheapest expected cost of 1 tried
+inp01,"monitoring and registry in place, USD/t",UNKNOWN,triangle 8.33 / 14.64 / 32.55,N,"note's low, central, high"
+inp01,design chosen,DECISION,100000.0,D,cheapest expected cost of 1 tried
+slash,"handling, USD per bone-dry t",UNKNOWN,triangle 15 / 38 / 54.4,N,note's three cases; one machine pass alone is 23
+slash,carbon still buried after 100 years,UNKNOWN,triangle 0.3 / 0.5 / 0.95,N,note's three cases
+slash,carbon leaving as methane,UNKNOWN,triangle 0.001 / 0.01 / 0.044,N,note's range; 0.044 is the registry default for moist wood
+slash,price level of all other lines,UNKNOWN,triangle 0 / 1 / 2,A,"all small cost lines move together: 0 is the note's best input, 1 its central, 2 its worst (or the same distance again)"
+slash,pile would really have been burned,UNKNOWN,chance 0.85,A,unburned piles rot over decades and count for less
+slash,design chosen,DECISION,1000000.0,D,cheapest expected cost of 1 tried
+wood,"collecting wood, USD/dry t",UNKNOWN,triangle 12 / 39 / 54.5,N,note's three cases
+wood,"haul, USD/dry t",UNKNOWN,triangle 7 / 16.4 / 23.4,N,note's three cases
+wood,carbon lost in 100 years,UNKNOWN,triangle 0.014 / 0.05 / 0.3,N+A,1.4-8.8% for logs; branches lose far more in landfill tests
+wood,carbon that would have stayed on the ground,UNKNOWN,triangle 0.02 / 0.05 / 0.15,N+A,"note's range, widened"
+wood,price level of all other lines,UNKNOWN,triangle 0 / 1 / 2,A,"all small cost lines move together: 0 is the note's best input, 1 its central, 2 its worst (or the same distance again)"
+wood,design chosen,DECISION,1000000.0,D,cheapest expected cost of 1 tried
+char,"wage, USD/day",UNKNOWN,triangle 3.45 / 4.6 / 6,N,note's three cases
+char,work days per t of char,UNKNOWN,"median 18.8, 5-95% range 13.4 to 26.3",N,"note: 7.5 best, 18.8 central, 25.9 documented"
+char,"methane, kg per t of char",UNKNOWN,triangle 5 / 15 / 45,N+A,"note's 5-30, widened"
+char,price level of all other lines,UNKNOWN,triangle 0 / 1 / 2,A,"all small cost lines move together: 0 is the note's best input, 1 its central, 2 its worst (or the same distance again)"
+char,design chosen,DECISION,1000000.0,D,cheapest expected cost of 1 tried
+iron,added carbon sinks at all,UNKNOWN,chance 0.3,A,1 of 13 experiments showed induced deep export; most did not or could not look
+iron,carbon exported per iron,UNKNOWN,"median 5000, 5-95% range 1.67e+03 to 1.5e+04",N,note's three cases
+iron,"extra export, mol C/m2",UNKNOWN,"median 0.5, 5-95% range 0.167 to 1.5",N,"note: 0.25-1 central, 3.7 best"
+iron,share still out of the air at 100 y,UNKNOWN,triangle 0.1 / 0.3 / 0.55,N,note's range
+iron,price level of all other lines,UNKNOWN,triangle 0 / 1 / 2,A,"all small cost lines move together: 0 is the note's best input, 1 its central, 2 its worst (or the same distance again)"
+iron,design chosen,DECISION,500000.0,D,cheapest expected cost of 2 tried
+bio6,which works,UNKNOWN,0 (17%); 1 (17%); 2 (17%); 3 (17%); 4 (17%); 5 (17%),S+N,"three inject today, three hold permits"
+bio6,"plant and well cost, against Red Trail's",UNKNOWN,triangle 0.6 / 1 / 2.5,N+D,"size-adjusted, a 2018 design is 0.65 of it and ADM Decatur 2.5; Red Trail and ADM use their own reported figure"
+bio6,"operation and upkeep, share of capital",UNKNOWN,triangle 0.02 / 0.03 / 0.07,N,note's range
+bio6,"power, USD/kWh",UNKNOWN,triangle 0.05 / 0.06 / 0.08,N,note's range
+bio6,share of design tonnes captured,UNKNOWN,triangle 0.75 / 0.86 / 1,N+D,Red Trail 154 of 180 kt
+bio6,net factor,UNKNOWN,triangle 0.8 / 0.872 / 0.93,N,157 of 180; 0.93 modeled
+bio6,permitted project opens,UNKNOWN,triangle 0 / 0.5 / 1,A,0.9 for the three not yet running
+bio6,design chosen,DECISION,None,D,cheapest expected cost of 1 tried
+biot,storage rock under the works,UNKNOWN,chance 0.35,A,tonnage-weighted state guesses in the script
+biot,"own pipeline otherwise, km",UNKNOWN,triangle 20 / 100 / 300,N+A,note's 100 km
+biot,"plant and well cost, against Red Trail's",UNKNOWN,triangle 0.6 / 1 / 2.5,N+D,"size-adjusted, a 2018 design is 0.65 of it and ADM Decatur 2.5; Red Trail and ADM use their own reported figure"
+biot,"operation and upkeep, share of capital",UNKNOWN,triangle 0.02 / 0.03 / 0.07,N,note's range
+biot,"power, USD/kWh",UNKNOWN,triangle 0.05 / 0.06 / 0.08,N,note's range
+biot,share of design tonnes captured,UNKNOWN,triangle 0.75 / 0.86 / 1,N+D,Red Trail 154 of 180 kt
+biot,net factor,UNKNOWN,triangle 0.8 / 0.872 / 0.93,N,157 of 180; 0.93 modeled
+biot,injection permit granted,UNKNOWN,chance 0.8,A,about 400 applications were pending in the US
+biot,design chosen,DECISION,256770.00000000003,D,cheapest expected cost of 1 tried
+micro,all inputs,UNKNOWN,see ../microbial/fieldcheck/cost_inputs.csv and posterior.csv,N,"60% prior on no effect, silicate origin 40%: judgment, barely moved by one field season"
+eff_ros,all inputs,UNKNOWN,"see ../effluent_sites: consent 3 % granted, 17 % costly conditions, 80 % refused; acid leakage 15 %",N,judgment in the site note
+eff20,all inputs,UNKNOWN,"see ../effluent_sites: consent 3 % granted, 17 % costly conditions, 80 % refused; acid leakage 15 %",N,judgment in the site note
+eff100,all inputs,UNKNOWN,"see ../effluent_sites: consent 3 % granted, 17 % costly conditions, 80 % refused; acid leakage 15 %",N,judgment in the site note
+eff200,all inputs,UNKNOWN,"see ../effluent_sites: consent 3 % granted, 17 % costly conditions, 80 % refused; acid leakage 15 %",N,judgment in the site note

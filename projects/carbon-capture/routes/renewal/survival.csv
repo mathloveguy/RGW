@@ -1,0 +1,9 @@
+case,stored_100y,stored_300y,stored_1000y
+"no renewal, steward guards forest forever",0.363,0.0901,0.00483
+"no renewal, abandoned at year 0",0.0949,0.000903,8.14e-11
+A rent land; losses replaced on new land; steward can fail,0.754,0.324,0.029
+B buy land; losses replaced on new land; steward can fail,0.754,0.324,0.029
+C buy land; lost forest regrows in place; steward can fail,0.754,0.324,0.029
+D buy land; new-land price rises 1 %/y to the durable price; steward can fail,0.754,0.324,0.029
+E buy land; losses replaced by stored fermentation CO2; steward can fail,0.829,0.693,0.675
+F buy land; everything moved to stored fermentation CO2 in year 50; steward can fail,0.863,0.835,0.835

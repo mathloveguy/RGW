@@ -1,0 +1,7 @@
+method,what_it_assumes,multiplier,applied_to_the_expected_first_cost
+buffer pool 8.7-19.2 % (Badgley 2022),100 years only; shown there to be too small,1.10-1.24,13.8-15.5
+"Moura-Costa tonne-years, 30 y stored, 100 y horizon",ignores re-release; CarbonPlan calls it physically invalid,1.75,21.9
+"Lashof tonne-years, 30 y stored, 100 y horizon",ignores all warming after year 100,4.09,51.2
+"Lashof tonne-years, 30 y stored, 1,000 y horizon","same, longer horizon",43.9,550
+"social value, 50 y (Groom and Venmans 2023, 0.33-0.5)",avoided damage in money; needs a discount rate,2.00-3.03,25-37.9
+"PACT equivalent permanence (Balmford 2023, 0.26-0.39)","discounted damage; forest-protection archetypes, not regrowth",2.56-3.85,32-48.2

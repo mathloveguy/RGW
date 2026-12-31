@@ -1,0 +1,16 @@
+key,kind,documented_site,expected,expected_with_judged_chances_doubled,expected_with_every_judged_chance_certain
+eff_ros,ambient air,works yes; alkali load inferred,497,309,176
+eff20,ambient air,no,360,316,121
+eff100,ambient air,no,86.3,77.3,32.2
+eff200,ambient air,no,48.4,43.7,18.6
+lime_dry,ambient air,"stock partly (0.56 Mt/y mixed waste, lime share unknown); field no",162,135,134
+lime_wet,ambient air,no,109,91.9,91.8
+pool_dry,ambient air,stock partly; pools no,332,280,279
+pool_wet,ambient air,no,154,130,130
+yard,ambient air,no,331,245,245
+leach,ambient air,no (largest measured seep 8-78 t/y),280,219,149
+film,ambient air,no,244,190,162
+slash,class B,"partly: 11 US national forests, about 1.15 Mt/y modeled; no burial site",85.2,72.1,72.1
+iron,class B,no; only research is allowed,140,65.6,38.9
+biot,"biogenic point source, not direct air capture",class of 202 works; no single site,80.3,73.6,68.0
+micro,ambient air,"no; company reports about 30,000 ha",1030,116,not computed

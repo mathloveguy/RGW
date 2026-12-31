@@ -1,6 +1,6 @@
 # Index of notes and full route table
 
-This page lists all 74 notes behind the [summary](README.md) and every route it costs; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
+This page lists 86 notes: the 74 behind the [$5 summary](README.md) and twelve [added for the $20 target](#added-for-the-20-expected-cost-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
 
 ## Index
 
@@ -20,7 +20,7 @@ This page lists all 74 notes behind the [summary](README.md) and every route it 
 | [enrich/sorbent](enrich/sorbent/README.md) | Humidity-swing resin cost? | About $39 per gross tonne, central | S/O |
 | [enrich/sink](enrich/sink/README.md) | Wastes as a sink? | Capacity is too low: 8-19 kg/t in tailings | O/S |
 | [enrich/plant](enrich/plant/README.md) | Whole-plant cost? | Superseded by `reconcile_lowest` | O/S |
-| [evidence/effluents](evidence/effluents/README.md) | Large alkaline effluents? | On hold; one site, now 15,000-24,000 t/y | S/O |
+| [evidence/effluents](evidence/effluents/README.md) | Large alkaline effluents? | On hold; later sites and sizes in `effluent_sites` | S/O |
 | [evidence/slag](evidence/slag/README.md) | Slag uptake seen? | 9-107 kg/t outdoors; no ambient rate curve | S/O |
 | [evidence/slag_seawater](evidence/slag_seawater/README.md) | Slag in seawater? | Fine slag reacts in days; gravel crusts | S/O |
 | [evidence/wastelime](evidence/wastelime/README.md) | Waste lime additional? | Cement use avoids as much CO2 | S/O |
@@ -42,7 +42,7 @@ This page lists all 74 notes behind the [summary](README.md) and every route it 
 | [levers/operations](levers/operations/README.md) | Upkeep below $1? | Only cheap, unattended plants | S/O |
 | [levers/learning](levers/learning/README.md) | Learning? | Not at published rates | S/O |
 | [microbial](microbial/README.md) | Soil microbes? | Costs superseded by `replication/microbial` | O/S |
-| [microbial/reanalysis](microbial/reanalysis/README.md) | Gain by field? | Ready, not run | O, unchecked |
+| [microbial/reanalysis](microbial/reanalysis/README.md) | Gain by field? | Run; no registered verdict: one field holds both treatments | S/O |
 | [minerals](minerals/README.md) | Land-based minerals? | None; several figures superseded by rebuilds | O/S |
 | [minerals/deposition](minerals/deposition/README.md) | Thinner tailings layers? | Superseded by `replication/tailings` | O/S |
 | [minerals/leachate](minerals/leachate/README.md) | Recirculated leachate? | Superseded by `replication/leachate`; water too weak | O/S |
@@ -83,9 +83,28 @@ This page lists all 74 notes behind the [summary](README.md) and every route it 
 
 `waters/carbonate`, the `inplace` reconciliation and the consistency audit were by Opus; the harness by Sonnet.
 
+## Added for the $20 expected-cost target
+
+Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](target20/README.md). "Expected" counts refusals and failures.
+
+| Note | Question | Headline | By |
+|---|---|---|---|
+| [expected](expected/README.md) | Which route has an expected cost of $20 or less? | None from air at a documented site; supply zero at $20, $50 and $100 | O/S |
+| [effluent_sites](effluent_sites/README.md) | Real alkaline-wastewater sites? | Best site, Rosignano: $497 expected for about 760 t/y; none passes | S/O |
+| [microbial/fieldcheck](microbial/fieldcheck/README.md) | Do the seller's field data show a microbe gain? | They do not decide: 1.5 t CO2/ha/y, 95% interval -12.4 to 15.3; about $1,000 expected | O/S |
+| [renewal](renewal/README.md) | Forest storage renewed for 1,000 years? | A financial promise; its 1,000-year arithmetic stands, its forest costs are superseded by `reconcile_forest` | O/S |
+| [replication/forest](replication/forest/README.md) | Forest regrowth, rebuilt blind? | $64 on Amazon pasture; superseded by `reconcile_forest` | S, blind |
+| [replication/reconcile_forest](replication/reconcile_forest/README.md) | Forest regrowth, settled? | Class C: expected $63 in Acre, $96 in Pará, $24 on paper; no examined documented deployment at $20; 1,000-year renewal at least $41 | O/S |
+| [biogenic_e20](biogenic_e20/README.md) | Ethanol-plant CO2 stored underground? | Not air capture: $77 at Red Trail, $64-81 by deployment; none at $50 or less | S/O |
+| [replication/fermentation](replication/fermentation/README.md) | Ethanol-plant CO2, rebuilt blind? | Not air capture: $75 at Red Trail, $74 for 2.4 Mt/y; none at $50 or less | O/S |
+| [sweep_e20](sweep_e20/README.md) | Routes missed, for $20? | 27 screened, four priced at $118-173; none passes | O/S |
+| [claims_e20](claims_e20/README.md) | What does the market record show near $20? | No durable tonne delivered near $20; short search | S, O check running |
+| [tests_e20](tests_e20/README.md) | Which checks could move an answer toward $20? | None has more than about a 1% chance for durable removal at a documented site; expert review matters most | S/O |
+| [outlook_e20](outlook_e20/README.md) | How likely is $20 by 2035 or 2040? | Judgments: durable removal from air at $20 by 2040, about 1% and 2.5% | O and S, separately, compared once |
+
 ## All routes
 
-"Best on paper" is the note's best-defensible value or favorable stack at the scale shown. All rest on favorable assumptions. Brackets: delayed tonnes discounted at 7.5%.
+"Best on paper" is the note's best-defensible value or favorable stack at the scale shown. All rest on favorable assumptions. Expected costs of the other routes are in [expected](expected/README.md). Brackets: delayed tonnes discounted at 7.5%.
 
 | Family | Documented-worst | Central | Best on paper | Possible scale, Mt/y | Class | Line that sets the cost | Note |
 |---|---:|---:|---:|---|---|---|---|
@@ -113,7 +132,7 @@ This page lists all 74 notes behind the [summary](README.md) and every route it 
 | Alkalinity to sea: slag on a tidal shore | no net removal | about 130 (165) | about 33 (41) | 1, assumed; about 560 km of new shore a year at best | A | share of slag that reacts, handling | [reconciled](replication/reconcile_slag/README.md) |
 | Alkalinity to sea: electrochemical base from desalination brine | 2,150 | 576; 908 at documented membrane price and life | 185; 396 on the same basis | 0.05 central, 0.2 best per site, if the sea can dilute it | A | power, membranes, acid | [checked](redteam3/engineered/README.md) |
 | Natural soda brine to the sea | 389 | none given | 30 ([49 if arsenic is treated](evidence/soda_lakes/README.md)) | 0.065 sustainable at the best large lake | A | distance to sea, arsenic | [hybrids](hybrids/README.md), [soda lakes](evidence/soda_lakes/README.md) |
-| Alkaline effluent no longer neutralized with acid, 20,000 / 100,000 / 500,000 t/y | 290 / 189 / 163 | 68 / 19 / 6.4 | 31 / 10 / 3.6 | 0.015-0.024 at the one works found, at $27-87 | A | size of one site, discharge consent | [rebuilt](replication/effluent/README.md) |
+| Alkaline effluent no longer neutralized with acid, 20,000 / 100,000 / 500,000 t/y | 290 / 189 / 163 | 68 / 19 / 6.4 | 31 / 10 / 3.6 | 0.0003-0.02 at the best works found; $27-87 if about 0.015 | A | size of one site, discharge consent | [rebuilt](replication/effluent/README.md) |
 | Recirculated leachate | no net removal | about 232 (range 140-340) | 13-17 | 0.1-0.4 | A | alkalinity of the water, spreading | [rebuilt](replication/leachate/README.md) |
 | Lime slurry in shallow pools, 5,000 ha | 1,749 or more | 124-398 humid; 268-542 dry (unlined to lined) | 13-41 humid; 22-49 dry (unlined); 113-166 humid, 122-175 dry (lined) | at most 0.22 from lime located | A | pond area and liner | [pools](pools/README.md) |
 | Quarry fines in rivers | net source | none can be given; about 470-810 | 25-43 | 0.05, assumed | A | share dissolved by carbonic acid | [rebuilt](replication/riverfines/README.md) |
@@ -129,7 +148,15 @@ This page lists all 74 notes behind the [summary](README.md) and every route it 
 | Field-kiln biochar | 470-1,071, or no removal | 112 (to 269) | 22; 26-39 with more soot or methane | 1, assumed | B | labor, kiln methane and soot | [rebuilt](replication/biomass/README.md) |
 | Buried wood | 200-254, or no removal | 72-91; about 180 if branches decay as in landfill tests | 25-32 with free slash, 47 with bought wood | 1, hypothetical; at 0.01, 141 central | B | methane from decay, residue price | [rebuilt](replication/biomass/README.md) |
 | Buried straw, dry lined cell | no net removal if wet | 158 | not built | 1, assumed | B | lining, straw price | [rebuilt](replication/biomass/README.md) |
-| Biological: forest regrowth | 10.7-11.8* | none given | 5 or less in a model | 40-70, modeled | C, does not count | land, transaction cost | [bio](bio/README.md) |
-| Benchmark, not air capture: fermentation CO2 stored | 126-153 (biogas) | 65 | 18-20 (composite floor) | about 100, from production data | A | compression | [biogenic](biogenic/README.md) |
+| Biological: forest regrowth, pasture in Acre, Brazil | 3,310 | 41; **expected 63** | 5.0 | 0.27 if 100,000 ha enrolled; no contracted site | C, does not count | land, yearly loss, leakage | [settled](replication/reconcile_forest/README.md) |
+| Biological: forest regrowth, pasture in Pará, Brazil | 5,140 | 59; **expected 96** | 9.9 | 2.0 if 1 million ha enrolled; no contracted site | C, does not count | land, slower regrowth | [settled](replication/reconcile_forest/README.md) |
+| Biological: forest regrowth, cheapest modeled land, paper case | 1,340 | 14; **expected 24** | 2.3 | 0 documented | C, does not count | implied rent, assumed growth | [settled](replication/reconcile_forest/README.md) |
+| Benchmark, not air capture: ethanol-plant CO2 stored, first screen | 126-153 (biogas) | 65 | 18-20 (composite floor, not an all-in cost) | about 100, from production data | A | compression | [biogenic](biogenic/README.md); superseded by the next row |
+| Benchmark, not air capture: ethanol-plant CO2 stored, Red Trail | none audited | 67; **expected 75** | 24 with every change at once | 0.14; 2.4 for all plants examined, expected 74 | A | capital, power, upkeep | [rebuilt](replication/fermentation/README.md), [levers](biogenic_e20/README.md) |
+| Not air capture: ethanol-plant CO2 dissolved in a Kansas city's disposal water | 258 | 80; **expected 118** | 36 | 0.046 expected, not built | A | compression, well permit | [checked](sweep_e20/README.md) |
+| Not air capture: distillery waste injected, Jalisco | 504 | 105; **expected 142** | 25.5 | 0.009 expected, no such project | A | dilute waste, suitable rock, consent | [checked](sweep_e20/README.md) |
+| Sewage sludge injected, extra tonnage at Los Angeles | 458 | 137; **expected 173** | 44 | 0.014 expected | A, uncertain if methane is recovered | dilute slurry | [checked](sweep_e20/README.md) |
+| Storm wood in existing landfills | no removal | 68; **expected 118** | 15 | 0.088 expected, no documented landfill | B | landfill cost, wood otherwise burned | [checked](sweep_e20/README.md) |
+| Forest slash piles buried, not burned | 375 | 77; **expected 85** | 11; 25-32 rebuilt | 0.53 modeled, no burial site | B | would the pile have burned | [red team](redteam/README.md), [expected](expected/README.md) |
 
-The [soda-lake survey](evidence/soda_lakes/README.md) found no site for the $9.7-11.8 brine case in `hybrids`: strong brines lie about 270 km or more inland. The 40-70 Mt/y is as assembled in [frontier](frontier/README.md). *One documented project, not a least-favorable value. High kiln soot or methane could cancel all of biochar's removal.
+The [soda-lake survey](evidence/soda_lakes/README.md) found no site for the $9.7-11.8 brine case in `hybrids`: strong brines lie about 270 km or more inland. High kiln soot or methane could cancel all of biochar's removal.

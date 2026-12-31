@@ -1,0 +1,11 @@
+set,expected_cost_at_or_below,plants,net_t_per_yr
+reported capital,20,none,0
+reported capital,30,none,0
+reported capital,50,none,0
+reported capital,75,gp,655000
+reported capital,100,rte+bf+adm+gp,1500000
+"PAPER, not supply: adds sites with modelled capital",20,none,0
+"PAPER, not supply: adds sites with modelled capital",30,none,0
+"PAPER, not supply: adds sites with modelled capital",50,mq,689000
+"PAPER, not supply: adds sites with modelled capital",75,gp+oe+mq,1700000
+"PAPER, not supply: adds sites with modelled capital",100,rte+bf+adm+gp+pf+coop+oe+mq,2720000

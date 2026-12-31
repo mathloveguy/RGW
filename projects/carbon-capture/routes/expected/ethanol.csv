@@ -1,0 +1,12 @@
+works_or_size,design_t_per_y,expected_usd_per_net_t,label
+"Red Trail ND, injecting",180000,62.3,"biogenic point source, not direct air capture; coarse, superseded by ../biogenic_e20"
+"Blue Flint ND, injecting",200000,74.4,"biogenic point source, not direct air capture; coarse, superseded by ../biogenic_e20"
+"ADM Decatur IL, injecting",1000000,102,"biogenic point source, not direct air capture; coarse, superseded by ../biogenic_e20"
+"Cardinal IN, permitted",450000,56.2,"biogenic point source, not direct air capture; coarse, superseded by ../biogenic_e20"
+"PureField KS, permitted",150000,82.8,"biogenic point source, not direct air capture; coarse, superseded by ../biogenic_e20"
+"Front Range CO, permitted",127800,87.8,"biogenic point source, not direct air capture; coarse, superseded by ../biogenic_e20"
+"50 million gal/y, storage on site",142650,84.3,"biogenic point source, not direct air capture; PAPER CASE: size only, no site"
+"100 million gal/y, storage on site",285300,65.5,"biogenic point source, not direct air capture; PAPER CASE: size only, no site"
+"150 million gal/y, storage on site",427950,57.1,"biogenic point source, not direct air capture; PAPER CASE: size only, no site"
+"240 million gal/y, storage on site",684720,48.7,"biogenic point source, not direct air capture; PAPER CASE: size only, no site"
+"400 million gal/y, storage on site",1141200,41.3,"biogenic point source, not direct air capture; PAPER CASE: size only, no site"

@@ -1,0 +1,37 @@
+key,if,expected_usd_per_net_t,net_Mt_per_y,judged_chance
+eff100,"sensitivity, 15 % all-or-nothing consent, no acid leakage, carbonate share or method work: 20,000 t/y works",133,0.00271,
+eff100,"sensitivity, 15 % all-or-nothing consent, no acid leakage, carbonate share or method work: 20,000 t/y works, consent granted",79.7,0.0178,0.15
+eff100,"sensitivity, 15 % all-or-nothing consent, no acid leakage, carbonate share or method work: 100,000 t/y works",33.7,0.0135,
+eff100,"sensitivity, 15 % all-or-nothing consent, no acid leakage, carbonate share or method work: 100,000 t/y works, consent granted",23.2,0.0889,0.15
+eff100,"sensitivity, 15 % all-or-nothing consent, no acid leakage, carbonate share or method work: 150,000 t/y works",24.3,0.0203,
+eff100,"sensitivity, 15 % all-or-nothing consent, no acid leakage, carbonate share or method work: 150,000 t/y works, consent granted",17.2,0.133,0.15
+eff100,"sensitivity, 15 % all-or-nothing consent, no acid leakage, carbonate share or method work: 200,000 t/y works",19.6,0.0271,
+eff100,"sensitivity, 15 % all-or-nothing consent, no acid leakage, carbonate share or method work: 200,000 t/y works, consent granted",14.3,0.178,0.15
+eff_ros,"sensitivity, 15 % all-or-nothing consent, no acid leakage, carbonate share or method work: Rosignano",175,,
+eff200,"site-note model: paper works of 200,000 t/y of alkali, consent weights 3/17/80",48.2,0.0116,
+eff300,"site-note model: paper works of 300,000 t/y of alkali, consent weights 3/17/80",34.6,0.0173,
+eff400,"site-note model: paper works of 400,000 t/y of alkali, consent weights 3/17/80",27.4,0.0231,
+eff500,"site-note model: paper works of 500,000 t/y of alkali, consent weights 3/17/80",23.0,0.0289,
+eff700,"site-note model: paper works of 700,000 t/y of alkali, consent weights 3/17/80",17.8,0.0405,
+eff1000,"site-note model: paper works of 1,000,000 t/y of alkali, consent weights 3/17/80",13.6,0.0578,
+lime_dry,thin lime: unlined allowed and lime truly unused,134,0.0451,0.21
+lime_dry,"thin lime: the same, 3 cm lifts work, uptake best tenth, costs best tenth",44.8,0.111,0.001
+lime_dry,thin lime: every number in its best tenth,22.3,0.140,about 1e-8
+lime_wet,thin lime: unlined allowed and lime truly unused,91.8,0.930,0.21
+lime_wet,"thin lime: the same, 3 cm lifts work, uptake best tenth, costs best tenth",33.9,1.98,0.001
+lime_wet,thin lime: every number in its best tenth,16.4,2.08,about 1e-8
+pool_dry,pools built with the cheapest liner everywhere,609,0.0647,
+pool_wet,pools built with the cheapest liner everywhere,433,0.216,
+lime_dry,thin lime with the cheapest $12/m2 liner under it,700,0.0384,0.75
+leach,leachate: water stays strong and uptake is additional,149,0.0156,0.13
+slash,"slash: pile truly burned otherwise, storage in its best fifth, handling in its cheapest fifth",35.6,1.00,0.03
+iron,"iron: blooms sink, export in its best fifth",19.7,7.81,0.06
+bio6,"ethanol hub storing on site, 0.45 Mt/y design",56.2,0.340,
+bio6,"ethanol hub storing on site, 1 Mt/y design",43.4,0.755,
+bio6,"ethanol hub storing on site, 1 Mt/y design, plant cost 0.65 of Red Trail's",29.0,0.754,
+bio6,"ethanol hub storing on site, 2 Mt/y design, plant cost 0.65 of Red Trail's",25.2,1.51,
+slash,slash: handling low end raised from 15 to one machine pass (23 USD/t),90.7,0.530,
+bio6,six works: plant cost upper end 1.5 instead of 2.5 of Red Trail's,72.9,1.26,
+slash,slash best case with handling at one machine pass (redteam uses 15 USD/t),16.7,,
+micro,microbes: generous prior on the effect (../microbial/fieldcheck),278,0.0573,prior
+micro,"microbes: 2 Mha, generous prior, silicate chance 0.7",116,1.01,prior

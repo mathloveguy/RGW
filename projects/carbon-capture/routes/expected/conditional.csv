@@ -1,0 +1,12 @@
+key,route,test,favorable_result,chance_in_this_model,chance_in_tests_csv_or_judged,expected_before,expected_after
+lime_dry,"Thin waste lime, dry stock (Wuhai scale)",L3 outdoor boxes,uptake in the best 45%,45.0%,45.0%,162,115
+lime_wet,"Thin waste lime, humid (hypothetical)",L3 outdoor boxes,uptake in the best 45%,45.0%,45.0%,109,80.0
+pool_dry,"Lime slurry pools, dry site",L3 slurry tanks,skin factor in the best 45%,45.0%,45.0%,332,266
+pool_wet,"Lime slurry pools, humid (hypothetical)",L3 slurry tanks,skin factor in the best 45%,45.0%,45.0%,154,124
+yard,Old lime heaps tilled (hypothetical),L2 core one yard,the heap proves fresh and unsold,75.0%,20.0%,331,248
+leach,Recirculated leachate (hypothetical),H1 leachate column,"water stays strong in the field, not only in the column",15.0%,40.0%,280,175
+film,"Waste-lime film machine, every lever tried",C2 sheets and lagoon jars,both the lagoon and the sheets work,6.2%,10.0%,244,208
+eff_ros,"Alkaline wastewater, Rosignano (real works; figures of ../effluent_sites)",a regulator's answer,"consent, with or without conditions",20.0%,,497,433
+eff20,"Alkaline wastewater, 20,000 t/y of alkali (hypothetical; ../effluent_sites model)",a regulator's answer,"consent, with or without conditions",20.0%,,360,316
+eff100,"Alkaline wastewater, 100,000 t/y of alkali (hypothetical; ../effluent_sites model)",a regulator's answer,"consent, with or without conditions",20.0%,,86.3,77.4
+eff200,"Alkaline wastewater, 200,000 t/y of alkali (hypothetical; ../effluent_sites model)",a regulator's answer,"consent, with or without conditions",20.0%,,48.4,43.9

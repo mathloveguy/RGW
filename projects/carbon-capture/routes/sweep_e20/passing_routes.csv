@@ -1,0 +1,7 @@
+combination,specification,usd_per_net_t_or_value,note
+"thick organic slurry, 1 Mt/y hub","300 kg CO2/m3, $3.77/m3, nothing for solids or haul",21.5,PAPER CASE
+same with solids handling,as above plus $4/m3,37.0,PAPER CASE
+same at 100 kt/y,"300 kg CO2/m3, $3.77/m3",31.2,PAPER CASE
+"needed carbon content for $20 at 1 Mt/y, kg CO2/m3","$3.77/m3, no solids cost",335,threshold
+needed carbon content for $20 at 1 Mt/y with $4/m3 solids cost,$7.77/m3,690,threshold
+"dissolved CO2, 1 Mt/y at one well field","compression 0.8 x 19.1, pipe 1.2, wells 2, monitoring 6 [N, A]",29.8,PAPER CASE

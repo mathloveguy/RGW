@@ -1,0 +1,10 @@
+condition,class,expected_usd_per_net_t,passes_by_itself,basis
+"A named works destroying about 600,000 t/y (net-equivalent; 900,000 one-to-one) of spare alkali with bought acid",A,"20.0 at today's consent odds; 17.8 at 700,000",yes,"[C] and expected what_if.csv. The plan said 700,000, the smallest size tested that passed"
+"A named works of about 200,000 t/y that already holds unconditional consent to stop neutralizing",A,19.9 (18.6 if the spared acid never needs limestone),"yes, just","[C] and expected doubled.csv; same as effluent_sites' 123,000 net t/y"
+"An audited all-in cost, or an unsubsidized delivered price, at or below 20 for 1,000-year storage",A,as reported,yes if from air and all-in,claims_e20 found none; [A]
+"An idle reactive solid already moved on site at about 1 Mt CO2/y, taking up 126 kg CO2 per tonne moved (about 200 at expected monitoring cost) that would not react anyway",A,about 20 at central costs,no: model it,sweep_e20 passing route 3; 200 is [D]
+"Organic slurry of 335 kg CO2/m3 or more whose trips already end at a disposal field, about 1 Mt/y",A (per one registry),about 20 with nothing charged for solids,no: model it,sweep_e20 passing route 1
+A replicated field trial with a silicate-sourced gain of 4.8 t CO2/ha/y (3.5 on 2 million ha),not shown,20 at expected prices,yes if storage class is shown,microbial/fieldcheck
+A named fermentation plant with a disclosed all-in cost at or below 20,"A (plant CO2, not air)",as reported,only if plant CO2 is accepted,"none known; near 30 moves a re-based target, not this one [N]"
+"Published evidence that iron blooms reliably sink and export as in their best fifth, with a legal route",B,19.7,class B only,expected what_if.csv
+"A named forest programme with an observed all-in cost at or below 20 (land, losses, failures, leakage) and measured standing tonnes",C,as reported,class C only,"replication/reconcile_forest: Humbo is the best lead, 12-18 before losses and leakage"

@@ -1,0 +1,24 @@
+key,url,what_was_read,date_opened,status
+rfa,https://ethanolrfa.org/biorefinery-locations/,"state and existing capacity of each US ethanol works, through a page reader; my copied list has 199 works and 18,637 million gallons against the page's stated 18,542 (0.5% apart)",2026-12-31,opened
+epa_purefield,https://www.epa.gov/newsreleases/epa-issues-class-vi-well-permit-purefield-carbon-capture-kansas,"permit of April 2026: up to 150,000 t/y for 12 years, ethanol works near Russell, Kansas",2026-12-31,opened
+epa_cardinal,https://www.epa.gov/system/files/documents/2025-10/in-135-6a-0001-fact-sheet-508ed.pdf,"draft permit fact sheet: up to 450,000 t/y for 30 years, Cardinal Ethanol, Indiana; final permit of March 2026 seen only in a search summary",2026-12-31,opened
+epa_frontrange,https://www.epa.gov/system/files/documents/2026-03/co62455-12770-front-range-storage-complex_fact-sheet.pdf,"draft permit fact sheet: up to 127,800 t/y for 12 years, Front Range Energy, Colorado; final permit of July 2026 seen only in a search summary",2026-12-31,opened
+blueflint,https://news.prairiepublic.org/local-news/2023-11-02/blue-flint-ethanol-begins-carbon-sequestration,"search summary only: injecting since late 2023, about 200,000 t/y",2026-12-31,not_opened
+reconcile_lime,../replication/reconcile_lime/,"README, script and tables; its model is run here",2026-12-31,opened
+carbide_sites,../evidence/carbide_sites/,"README; lime stock, climate and liner rule",2026-12-31,opened
+pools,../pools/,"README and script; its model is run here",2026-12-31,opened
+limeyards,../replication/limeyards/,"README and script; its model is run here",2026-12-31,opened
+effluent,../replication/effluent/,"README and script; its cost lines and fee tables are used here",2026-12-31,opened
+leachate,../replication/leachate/,"README and script; its model is run here",2026-12-31,opened
+microbial,../microbial/fieldcheck/,"README, e20.csv (read by the script) and posterior.csv: field data re-analysed; its result is used, not re-simulated",2026-12-31,opened
+reconcile_lowest,../replication/reconcile_lowest/,"README, script and quote table; its lever model is run here",2026-12-31,opened
+ancillary,../replication/ancillary/,"README and script; its three cases are used here",2026-12-31,opened
+biogenic,../biogenic/,"README and script; Red Trail, ADM and pipeline figures",2026-12-31,opened
+redteam,../redteam/,"README and script; its slash-pile model is run here",2026-12-31,opened
+biomass,../replication/biomass/,"README and script; its models are run here",2026-12-31,opened
+ocean,../replication/ocean/,"README and script; its iron model is run here",2026-12-31,opened
+tests,../tests/tests.csv,"costs and judged chances of the cheapest tests",2026-12-31,opened
+prune_notes,../replication/ ../redteam2/industrial/ ../redteam3/ ../evidence/soda_lakes/,"settled documented, central and best figures in prune.csv",2026-12-31,opened
+biogenic_e20,../biogenic_e20/,"README, supply.csv and expected.csv: plant-by-plant fermentation figures that supersede this note's ethanol rows",2026-12-31,opened
+effluent_sites,../effluent_sites/,"settled site-level note: README, script and expected.csv; Rosignano figures read from expected.csv, its functions used for the hypothetical works",2026-12-31,opened
+renewal,../renewal/README.md,"expected $12.5 and about $28 lines for forest regrowth (class C)",2026-12-31,opened

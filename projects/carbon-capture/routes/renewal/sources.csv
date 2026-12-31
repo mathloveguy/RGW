@@ -1,0 +1,29 @@
+key,url,what_was_read,date_opened,status
+busch2024,https://www.nature.com/articles/s41558-024-02068-1,"full text, Fig. 4 and Extended Data Fig. 5; country tables are images and were not read",2026-12-31,opened
+piffer2022,https://uriartelab.e3b.columbia.edu/sites/uriartelab.e3b.columbia.edu/files/content/Research%20Publications/2022/Piffer_2022_Environ._Res._Lett._17_045009%20TURNOVER%20RATES.pdf,"abstract, Table 3 and section 3.1: 3.1 Mha persistent (15.6 y), 1.37 Mha cleared (7.9 y)",2026-12-31,opened
+wang2020,https://eprints.whiterose.ac.uk/156696/1/2.manuscript_NatureSustain_accepted%20%28002%29.pdf,"accepted manuscript: 2.86 % of secondary forest cut a year in 2008-2010, 7.43 % in 2012-2014",2026-12-31,opened
+badgley2022,https://www.frontiersin.org/articles/10.3389/ffgc.2022.930426/pdf,"searched and read in part: buffer shares, wildfire depletion, 100-year default probabilities (quoting Mizdrakovic et al. 2015)",2026-12-31,opened
+pearson2014,https://ideas.repec.org/a/spr/masfgc/v19y2014i8p1209-1222.html,abstract only; 2025-dollar range taken from ../bio,2026-12-31,opened
+pan2020,https://ideas.repec.org/a/eee/forpol/v115y2020ics1389934119305064.html,abstract only: forest-sector leakage 39.6 %; mixes forest policy types,2026-12-31,opened
+hasler2024,https://www.nature.com/articles/s41467-024-46577-1,abstract and results on project pixels,2026-12-31,opened
+brunner2024,https://www.nature.com/articles/s43247-024-01808-7,"abstract, results in part, horizontal stacking paragraph, conclusion",2026-12-31,opened
+groom2023,https://www.nature.com/articles/s41586-023-06153-x,abstract only,2026-12-31,opened
+balmford2023,https://www.cl.cam.ac.uk/~avsm2/2023-ncc-permanence/document.html,"author-hosted text, read in part: equivalent permanence 0.26-0.39 and US$80-160",2026-12-31,opened
+carbonplan_perm,https://carbonplan.org/research/permanence-calculator-explainer,explainer text,2026-12-31,opened
+carbonplan_tonyear,https://carbonplan.org/research/ton-year-explainer,explainer text; 52.36 tonne-years over 100 years reproduced by the script,2026-12-31,opened
+cullenward2023,https://carbonmarketwatch.org/wp-content/uploads/2023/09/FINAL-CMW-version-of-temporary-storage-paper.pdf,"passages on stacking, stewardship and institutions",2026-12-31,opened
+anderegg2020,https://doi.org/10.1126/science.aaz7005,publisher returned 403; abstract read through PubMed,2026-12-31,could_not_open
+griscom2017,https://doi.org/10.1073/pnas.1710465114,PMC showed a browser check; abstract read through PubMed; not used in the model,2026-12-31,could_not_open
+cookpatton2020,https://www.nature.com/articles/s41586-020-2686-x,"abstract only; context, growth rates enter through Busch",2026-12-31,opened
+austin2020,https://www.nature.com/articles/s41467-020-19578-z,"results in part; market model with timber revenue, not used in the model",2026-12-31,opened
+ipcc_ar4_leakage,https://archive.ipcc.ch/publications_and_data/ar4/wg3/en/ch9s9-6-6-1.html,403,2026-12-31,could_not_open
+brancalion2019,https://escholarship.org/content/qt3r47r075/qt3r47r075.pdf,403; assisted-regeneration cost therefore taken from Humbo in ../bio,2026-12-31,could_not_open
+joos2013,,carbon-cycle response coefficients recalled; checked only against CarbonPlan's 52.36,,not_opened
+bio_note,../bio/README.md,"Humbo project, transaction costs, permanence table; opened after the freeze",2026-12-31,opened
+frontier_note,../frontier/README.md,class C row; opened after the freeze,2026-12-31,opened
+biogenic_note,../biogenic/README.md,"lines on cost: working range $45-75, class A",2026-12-31,opened
+biomass_note,../replication/biomass/README.md,settled class B figures,2026-12-31,opened
+busch2024_si,https://static-content.springer.com/esm/art%3A10.1038%2Fs41558-024-02068-1/MediaObjects/41558_2024_2068_MOESM1_ESM.pdf,"second model: implementation-cost data rules (3-5 years of management; programme costs excluded); opportunity cost is the 30-year present value of land rent at 5 %",2026-12-31,opened
+reid2018,https://datadryad.org/dataset/doi:10.5061/dryad.31vb2c3,"second model: abstract on the data page: 50 % of secondary forest recleared within 20 years (southern Costa Rica)",2026-12-31,opened
+macintosh2024,https://www.nature.com/articles/s43247-024-01313-x,"second model: 182 Australian regeneration projects: woody cover +0.8 %, mirrors comparison areas, 27.4 M credits; auction prices AU$10.23-17.35",2026-12-31,opened
+humbo_case,https://assets.publishing.service.gov.uk/media/57a08a85e5274a27b2000639/AfricanAgCarbon-CaseStudy-Humbo.pdf,"second model: costs section: US$653,303 spent 2006-2010, without community labor or lost grazing",2026-12-31,opened

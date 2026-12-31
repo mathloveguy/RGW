@@ -1,0 +1,4 @@
+note,script,exit_code,message_contains,status,reason
+microbial/reanalysis,reanalysis.py,1,a field holds both treatments: use a within-field analysis instead,stops by design,"Registered outcome of the pre-registered analysis: no verdict, nothing written."
+microbial/reanalysis,reanalysis.py,0,data file absent,needs a data file,"Field trial workbook is not redistributed (data/.gitignore), so the registered stop was not re-checked."
+microbial/fieldcheck,fieldcheck.py,0,Data file absent,needs a data file,"Field trial workbook is not redistributed, so the committed CSVs were not re-derived."

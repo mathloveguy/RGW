@@ -1,0 +1,37 @@
+case,input,low,mode,high,kind,source
+A_dissolved_brine,water_Mm3,2.2,2.8,3.0,unknown,S: two city wells took 28.13 Mm3 in 10 years
+A_dissolved_brine,load_kg_m3,25,38,50,unknown,S: 46 in a published case; lower for part filling [A]
+A_dissolved_brine,uptime,0.75,0.88,0.95,unknown,A
+A_dissolved_brine,compress,21,35,53,unknown,S/N: low = Kansas study 20.7 (2025 dollars); high = rebuilt note high at 100 kt; mode between the two central figures 20.7 and 46.5
+A_dissolved_brine,low_pressure,0.7,0.8,0.95,unknown,A: about 2.5-6 MPa instead of 15
+A_dissolved_brine,pipe_M,0.6,1.0,1.9,unknown,D on N: 9.7 per t at 100 kt and 50 km
+A_dissolved_brine,well_cap_M,4,9,20,unknown,"A: acid-proof tubing, mixing, spare well"
+A_dissolved_brine,well_om_M,0.3,0.6,1.2,unknown,A
+A_dissolved_brine,mrv_M,0.4,0.7,1.3,unknown,N: metered site 0.67
+A_dissolved_brine,fee,4.8,5.5,6.0,unknown,N
+A_dissolved_brine,net,0.85,0.9,0.93,unknown,N
+B_vinasse,vol_Mm3,0.627,0.878,1.076,unknown,"S: Valles region minimum, mean, maximum"
+B_vinasse,share,0.4,0.65,0.9,unknown,A: distilleries that join
+B_vinasse,load,55,95,200,unknown,"D on S: COD 42-100 g/L, BOD mean 119 g/L"
+B_vinasse,net,0.6,0.78,0.9,unknown,"A: biogas and field use displaced, some carbon would stay in soil"
+B_vinasse,well,2.5,4.5,8.0,unknown,S: 3.77 for salt water; filtering and acid extra [A]
+B_vinasse,gather,0.3,0.8,2.0,unknown,A: plants lie within about 5 km [S]
+B_vinasse,mrv_M,0.4,0.7,1.2,unknown,N
+B_vinasse,fee,4.8,5.5,6.0,unknown,N
+C_sludge,cake_kt,80,104,104,unknown,"S: 400 short tons a day allowed, 85 already injected"
+C_sludge,yield,0.2,0.28,0.34,unknown,S: 47/157 and 79/230 at Hutchinson are the top; digested cake lower [A]
+C_sludge,net,0.85,0.93,0.98,unknown,A: fertilizer replaced
+C_sludge,dil,2.0,4.0,5.5,unknown,D on S: about 5.5 m3 per t cake at Los Angeles
+C_sludge,well,1.9,3.77,6.3,unknown,S: $0.3-1.0 per barrel
+C_sludge,solids,4,9,20,unknown,A
+C_sludge,mrv_M,0.4,0.7,1.2,unknown,N
+C_sludge,fee,4.8,5.5,6.0,unknown,N
+D_storm_wood,wet_kt,100,250,600,unknown,A: one regional programme
+D_storm_wood,dry,0.5,0.6,0.75,unknown,A
+D_storm_wood,loss,0.014,0.07,0.22,unknown,S/N: 1.4% proposed for landfill wood; branches 14% mean
+D_storm_wood,ox,0,0.1,0.36,unknown,N
+D_storm_wood,base,0.05,0.12,0.3,unknown,A: would have been landfilled or kept anyway
+D_storm_wood,place,12,22,40,unknown,"A: full landfill cost, not the gate fee"
+D_storm_wood,haul,0,4,12,unknown,A: distance beyond the trip already paid
+D_storm_wood,mrv_M,0.5,1.0,2.0,unknown,N/A
+D_storm_wood,fee,3.0,4.0,6.0,unknown,N

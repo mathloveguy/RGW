@@ -1,0 +1,23 @@
+line,unit,with_fee_1_Mt_per_y,with_fee_100_kt_per_y,no_fee_1_Mt_per_y,no_fee_100_kt_per_y,tag,note
+"Monitoring and registry (already spent), at central monitoring costs",$/gross t,6.00,14.4,3.82,8.82,N,"replication/ancillary/frozen.csv d_inplace_total, central, scales 1Mt and 100kt; last two columns drop the registry fee and keep sampling, staff and audits"
+of which registry fee,$/gross t,2.18,5.54,0,0,N,frozen.csv d_inplace_registry_fee
+"Left for everything else, at central monitoring costs",$/gross t,10.4,2.00,12.5,7.54,D,20 x 0.90 / 1.10 minus the two rows above (replication/ancillary/frozen.csv)
+"Left for everything else, at expected monitoring costs",$/gross t,6.60,none,8.69,3.31,D on N,"20 x 0.90 / 1.10 minus expected/results.csv expected_usd_per_net_t, rows inp1 (9.76) and inp01 (18.5); no-fee columns add back the mean fee from replication/ancillary/frozen.csv. The expected note's own 1.5 at 100 kt is 20 - 18.5, with net factor 1 and no added overhead"
+Capital if nothing else is bought,$ per t handled a year,138,26.7,167,101,D,7.5% a year
+Electricity at $67/MWh if nothing else is bought,kWh/t,155,29.9,187,113,D,
+Electricity at $30/MWh if nothing else is bought,kWh/t,345,66.8,418,251,D,
+"Staff at $100,000 a person-year","t CO2 per person-year, minimum",9650,49900,7970,13300,D on A,
+"Contact surface at 5 kg CO2/m2/y (50 t/ha/y, tilled waste)",$/m2 installed,0.494,0.0954,0.597,0.359,D on A,7.5% capital + 3% upkeep a year
+"Contact surface at 12 kg CO2/m2/y (120 t/ha/y, open pond)",$/m2 installed,1.18,0.229,1.43,0.862,D on A,7.5% capital + 3% upkeep a year
+"Contact surface at 40 kg CO2/m2/y (400 t/ha/y, wetted film)",$/m2 installed,3.95,0.763,4.78,2.87,D on A,7.5% capital + 3% upkeep a year
+"Solids moved, 0 km by truck","kg CO2 per t moved, minimum",126,654,104,174,D on N,$1.31/t loading and pit haul plus the truck rate
+"Solids moved, 20 km by truck at $0.132/t-km","kg CO2 per t moved, minimum",381,1970,315,524,D on N,$1.31/t loading and pit haul plus the truck rate
+"Solids moved, 20 km by truck at $0.336/t-km","kg CO2 per t moved, minimum",775,4010,640,1060,D on N,$1.31/t loading and pit haul plus the truck rate
+"Solids moved, 100 km by truck at $0.132/t-km","kg CO2 per t moved, minimum",1400,7240,1160,1920,D on N,$1.31/t loading and pit haul plus the truck rate
+"Solids moved, 100 km by truck at $0.336/t-km","kg CO2 per t moved, minimum",3370,17400,2780,4630,D on N,$1.31/t loading and pit haul plus the truck rate
+Water lifted 2 m,"m3 per t CO2, maximum",21300,4120,25800,15500,D on N,"75% pump efficiency, power only"
+Water lifted 10 m,"m3 per t CO2, maximum",4260,823,5150,3100,D on N,"75% pump efficiency, power only"
+Liquid or slurry down a disposal well,"kg CO2 per m3, minimum",364,1880,301,500,D on S,"$0.60 per barrel = $3.77/m3, wells built and run"
+Bought base or nutrient,"$/t CO2, maximum",10.4,2.00,12.5,7.54,D,quicklime is 196 [N]
+Total the project may spend per t if the effect has a 50% chance of being nil,$/net t,10.0,10.0,10.0,10.0,D,cost is spent either way
+Left for capture after compressing and injecting gas,$/gross t,none,none,0.690,none,D on N,lowest frozen chain 17.3 at 1 Mt/y (59 at 100 kt/y); central chain 29.6 leaves nothing

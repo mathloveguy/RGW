@@ -66,3 +66,10 @@ The in-place agreement at 1 Mt is partly built in: both use the same fee schedul
 **Effect on the machine totals** ([reconcile_machine](../reconcile_machine/README.md); `check` rows in `comparison.csv`): using these compression, pipeline, storage, registry and overhead figures raises the central all-in total by about **$11 per net tonne** (249 to 260), or $6 with compression at their $30/MWh. Documented rises about $5 (390 to 395, high inputs) and best about $4 (184 to 188, low inputs) [D]. Some overhead overlap is possible.
 
 **Not checked:** the pipeline chart reading, laboratory prices, Isometric protocol text, the Verra fee page, the dollar-euro rate, and any measured project cost.
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- (1 Jan 2027 session) **Expected values for the after-capture chain.** Before any capture, compressing and injecting is expected to cost $31 a tonne at 1 Mt a year and $99 at 0.1 Mt ([expected-cost note](../../expected/README.md)), against the $17-33 central range here at 1 Mt.
+- (1 Jan 2027 session) **Ethanol CO2 (not air capture), rebuilt.** Expected about $75 at the best documented plant and $64-81 across deployments, with no documented supply at $50 or less ([plant note](../../biogenic_e20/README.md); [blind rebuild](../../replication/fermentation/README.md)). These include site lines this chain leaves out.

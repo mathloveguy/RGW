@@ -1,0 +1,31 @@
+variant,real_discount_rate,fund_needed_usd_per_t,stored_1000y_if_steward_lasts,usd_per_t_still_stored_if_steward_lasts,stored_1000y_with_steward_failure,usd_per_t_still_stored_with_failure
+A rent land; losses replaced on new land,0,580,1,580,0.029,20000
+A rent land; losses replaced on new land,0.01,72.5,1,72.5,0.029,2500
+A rent land; losses replaced on new land,0.02,44.3,1,44.3,0.029,1530
+A rent land; losses replaced on new land,0.03,34.9,1,34.9,0.029,1200
+A rent land; losses replaced on new land,0.05,27.3,1,27.3,0.029,944
+B buy land; losses replaced on new land,0,422,1,422,0.029,14600
+B buy land; losses replaced on new land,0.01,62.2,1,62.2,0.029,2150
+B buy land; losses replaced on new land,0.02,42.2,1,42.2,0.029,1460
+B buy land; losses replaced on new land,0.03,35.5,1,35.5,0.029,1230
+B buy land; losses replaced on new land,0.05,30.2,1,30.2,0.029,1040
+C buy land; lost forest regrows in place,0,144,1,144,0.029,4980
+C buy land; lost forest regrows in place,0.01,34.4,1,34.4,0.029,1190
+C buy land; lost forest regrows in place,0.02,28.3,1,28.3,0.029,978
+C buy land; lost forest regrows in place,0.03,26.3,1,26.3,0.029,908
+C buy land; lost forest regrows in place,0.05,24.7,1,24.7,0.029,851
+D buy land; new-land price rises 1 %/y to the durable price,0,1040,1,1040,0.029,35900
+D buy land; new-land price rises 1 %/y to the durable price,0.01,95.3,1,95.3,0.029,3290
+D buy land; new-land price rises 1 %/y to the durable price,0.02,51.9,1,51.9,0.029,1790
+D buy land; new-land price rises 1 %/y to the durable price,0.03,39.9,1,39.9,0.029,1380
+D buy land; new-land price rises 1 %/y to the durable price,0.05,31.7,1,31.7,0.029,1090
+E buy land; losses replaced by stored fermentation CO2,0,83.4,1,83.4,0.675,123
+E buy land; losses replaced by stored fermentation CO2,0.01,50.5,1,50.5,0.675,74.7
+E buy land; losses replaced by stored fermentation CO2,0.02,40.2,1,40.2,0.675,59.6
+E buy land; losses replaced by stored fermentation CO2,0.03,35,1,35,0.675,51.8
+E buy land; losses replaced by stored fermentation CO2,0.05,29.5,1,29.5,0.675,43.7
+F buy land; everything moved to stored fermentation CO2 in year 50,0,79.5,1,79.5,0.835,95.2
+F buy land; everything moved to stored fermentation CO2 in year 50,0.01,60.7,1,60.7,0.835,72.7
+F buy land; everything moved to stored fermentation CO2 in year 50,0.02,48.6,1,48.6,0.835,58.2
+F buy land; everything moved to stored fermentation CO2 in year 50,0.03,40.7,1,40.7,0.835,48.7
+F buy land; everything moved to stored fermentation CO2 in year 50,0.05,31.9,1,31.9,0.835,38.2

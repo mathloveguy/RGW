@@ -1,0 +1,39 @@
+key,value,unit,tag
+floor_net_t_rosignano_700meq,24200,t/yr,D on A
+floor_cost_rosignano_700meq,27.1,USD/net t,D on A
+floor_net_t_rosignano_all_acid_in_table,37900,t/yr,D on A
+floor_cost_rosignano_all_acid_in_table,20.5,USD/net t,D on A
+floor_net_t_aughinish_19.7kt_acid,13900,t/yr,D on A
+floor_cost_aughinish_19.7kt_acid,39.7,USD/net t,D on A
+floor_net_t_alunorte_15eq_m3,13300,t/yr,D on A
+floor_cost_alunorte_15eq_m3,40.9,USD/net t,D on A
+sum_of_three_highest_readings,51300,t/yr,"D on A,U"
+floor_cost_if_that_sum_were_one_site,16.8,USD/net t,D on A (paper case)
+floor_cost_pooled_three_sites,29.8,USD/net t,D on A
+rosignano_hcl_byproduct,30.1,kt HCl/yr,S
+rosignano_hcl_made_on_purpose,46.7,kt HCl/yr,D from S
+rosignano_on_purpose_share,0.608,share,D from S
+rosignano_acid_in_soda_unit_table,40.1,kt HCl/yr,D from S
+rosignano_mean_destroyed,454,million eq/yr,D on A
+alunorte_mean_destroyed,162,million eq/yr,"D on S,A"
+rosignano_all_soda_unit_acid,1100,million eq/yr,D from S
+rosignano_all_soda_unit_acid_net,32200,net t/yr,"D from S,A"
+rosignano_all_soda_unit_acid_one_to_one,48400,t CO2/yr,D from S
+rosignano_from_class_figure_low,171,million eq/yr,D from S
+rosignano_from_class_figure_typical,488,million eq/yr,D from S
+rosignano_from_class_figure_high,1950,million eq/yr,D from S
+aughinish_soda_load_as_Na2CO3,289,million eq/yr,D from S
+aughinish_acid_equal_to_soda_as_Na2CO3,14.2,kt H2SO4/yr,D from S
+aughinish_net_if_soda_as_Na2CO3,8470,net t/yr,"D from S,A"
+aughinish_soda_load_as_NaOH,383,million eq/yr,D from S
+aughinish_acid_equal_to_soda_as_NaOH,18.8,kt H2SO4/yr,D from S
+aughinish_net_if_soda_as_NaOH,11200,net t/yr,"D from S,A"
+share_spared_if_limit_9.5_becomes_9.8_load_300,0.17,share,D on A
+share_spared_if_limit_9.5_becomes_9.8_load_600,0.06,share,D on A
+share_spared_if_limit_9.5_becomes_10.0_load_300,0.29,share,D on A
+share_spared_if_limit_9.5_becomes_10.0_load_600,0.1,share,D on A
+world_ceiling_soda_ash_low,0.38,Mt CO2/yr,"D from S,A"
+world_ceiling_soda_ash_typical,1.1,Mt CO2/yr,"D from S,A"
+world_ceiling_soda_ash_high,4.3,Mt CO2/yr,"D from S,A"
+world_ceiling_alumina_at_aughinish_rate,0.67,Mt CO2/yr,"D from S,N,A"
+world_ceiling_alumina_all_residue_liquor,1.8,Mt CO2/yr,"D from S,N,A"

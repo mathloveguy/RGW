@@ -82,3 +82,11 @@ An AI check by a session that wrote neither side. Not expert review.
 **Sentence for the summary:** "Farm microbes have no honest central cost, because no independent test has shown the effect; if the seller's column result held in fields every year, the best paper case would be about $17 per tonne (13.8-30), beside [thin lime](../reconcile_lime/README.md) ($12.7-20) and below [shore slag](../reconcile_slag/README.md) (about $33, range 18-126), but it ranks behind thin lime because the removal itself is unproven."
 
 **Not checked.** The study's kinetics and pit counts; the seed-treatment price page, laboratory price list and Beerling abstract were not re-opened.
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- (1 Jan 2027 session) **Test M1 has been run, with no registered verdict.** The script stopped on its own design check because one field, QT-PV, holds both treatments ([re-analysis](../../microbial/reanalysis/README.md)).
+- (1 Jan 2027 session) **The data do not decide.** Exploratory field-level analyses of the same file give a gain of 1.46 t CO2/ha (95% -12.4 to 15.3), against the article's point-level 7.4, and the route does not pass the $20 expected test ([field check](../../microbial/fieldcheck/README.md): about $1,030 per net tonne, a paper case resting on priors).
+- (1 Jan 2027 session) "What the prepared field re-analysis could change" is now history: it changed no cost here. Starting carbonate did not explain the gain in the exploratory runs, and $17 still needs best prices and a certain 1.43 t; at expected prices that certain gain would cost about $67 ([field check](../../microbial/fieldcheck/README.md)).

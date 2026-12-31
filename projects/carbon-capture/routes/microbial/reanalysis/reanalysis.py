@@ -76,6 +76,23 @@ def load(path):
     wb = workbook(path)
     print("sheets:", {k: len(v) for k, v in wb.items()})
     cce = {}                                       # sample ID -> CCE %
+    # Reader repair, 31 Dec 2026, after the first run stopped. Real layout: one row per point; "CCE (%)" is in that row
+    # twice (after Pre Plant ID and after Post Harvest ID); the change is headed "Delta CCE (PH-PP)"; summary rows follow.
+    for rows in wb.values():
+        for i, r in enumerate(rows):
+            h = {c: norm(r[c]) for c in sorted(r)}
+            if not {"pointid", "preplantid", "postharvestid", "deltaccephpp"} <= set(h.values()): continue
+            col = lambda n, after=0: next(c for c, v in h.items() if v == n and c > after)
+            r[col("deltaccephpp")] = "Delta CCE"
+            # the point block ends at the first row with no Point ID, Field ID and Treatment
+            del rows[next((j for j in range(i+1, len(rows)) if not any(rows[j].get(col(n)) for n in ("pointid", "fieldid", "treatment"))), len(rows)):]
+            for q in rows[i+1:]:
+                for c in (col("preplantid"), col("postharvestid")):
+                    k, x = q.get(c), num(q.get(col("cce", c)))
+                    if not k or x is None: continue
+                    if k in cce and abs(cce[k]-x) > 1e-9: sys.exit(f"sample ID {k} has two different CCE values.")
+                    cce[k] = x
+            break
     for rows in wb.values():
         for q in tables(rows, ["pointid", "cce"]):
             i, x = q["pointid"], num(q["cce"])

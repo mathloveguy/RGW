@@ -1,0 +1,26 @@
+family,year,threshold_usd,second_round1_percent,first_round1_percent,first_round2_percent,flagged_3x_in_round1,what_moved_or_why_stay
+2,2040,20,0.3,0.1,0.1,yes,Stay: it still needs a near-free contactor and idle alkali together; no new evidence offered.
+3,2035,20,3,0.4,0.4,yes,Stay: Red Trail capital alone is $23 and no design reaches $20 at a 7.5% charge.
+3,2040,20,7,1,1,yes,Stay for the same reason.
+3,2035,50,75,30,42,no,"Raised: a 1 Mt/y site is $46 in the plant note with 74% of draws at or below $50, and one site is enough. Still under half: no such site has a published cost and one must be built and run well filled."
+3,2040,50,85,40,55,no,Raised with 2035; five more years to build one.
+4,2040,100,16,5,7,yes,"Raised a little: China and India were hardly searched. The largest documented stream is still a third of the size needed, and consent is doubtful."
+5,2035,20,0.6,0.04,0.1,yes,"Raised: the microbe effect is undecided, not disproved, and the event needs no publication. It still needs about 4.8 t/ha/y."
+5,2035,50,2,0.3,0.5,yes,Raised slightly for tropical fines and microbes; the best rock case is still $127.
+5,2035,100,6,1.5,2,yes,Raised slightly for unmodeled tropical sites; no trial has traced removal to the sea.
+5,2040,20,1.5,0.2,0.3,yes,Raised with 2035.
+5,2040,50,5,1.2,1.7,yes,Raised with 2035.
+5,2040,100,14,5,6,no,Raised with 2035 for consistency.
+9,2035,20,45,12,18,yes,"Raised: one project anywhere is enough and 30% of draws on the cheapest modeled land are at or below $20. Held down because that land has no documented site and programme costs are partial."
+9,2040,20,55,18,25,yes,Raised with 2035.
+9,2035,50,90,62,75,no,Raised: 40% of draws on documented Acre pasture alone are at or below $50 and there are many other places.
+9,2040,50,93,70,80,no,Raised with 2035.
+10,2035,20,1.2,0.3,0.35,yes,Union after raising row 5; waste alkalinity still dominates.
+10,2040,20,3.5,1,1.1,yes,Union after raising row 5.
+10,2035,50,5,2.2,2.4,no,Union after raising row 5.
+10,2040,50,13,5,5.5,no,Union after raising row 5.
+10,2040,100,36,20,22,no,Union after raising rows 4 and 5.
+11,2035,20,4.2,0.65,0.7,yes,Union of revised rows 3 and 10.
+11,2040,20,10,1.9,2,yes,Union of revised rows 3 and 10.
+11,2035,50,77,31,43,no,Union of revised rows 3 and 10.
+11,2040,50,87,43,57,no,Union of revised rows 3 and 10.

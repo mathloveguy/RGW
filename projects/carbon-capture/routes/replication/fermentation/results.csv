@@ -1,0 +1,349 @@
+block,case,rate,quantity,value
+lines,Red Trail / Gevo ND,0.075,capital,30.5
+lines,Red Trail / Gevo ND,0.075,power,13.5
+lines,Red Trail / Gevo ND,0.075,capture O&M,15.5
+lines,Red Trail / Gevo ND,0.075,well operation and monitoring,6.17
+lines,Red Trail / Gevo ND,0.075,assurance and closure,2.99
+lines,Red Trail / Gevo ND,0.075,"overhead, land, pore space",3.4
+lines,Red Trail / Gevo ND,0.075,verification,2.25
+lines,Red Trail / Gevo ND,0.075,total,74.4
+lines,Blue Flint,0.075,capital,46.2
+lines,Blue Flint,0.075,power,13.4
+lines,Blue Flint,0.075,capture O&M,21.2
+lines,Blue Flint,0.075,well operation and monitoring,5.52
+lines,Blue Flint,0.075,assurance and closure,2.67
+lines,Blue Flint,0.075,"overhead, land, pore space",3.1
+lines,Blue Flint,0.075,verification,2.23
+lines,Blue Flint,0.075,total,94.3
+lines,ADM Decatur CCS2,0.075,capital,47.2
+lines,ADM Decatur CCS2,0.075,power,10.8
+lines,ADM Decatur CCS2,0.075,capture O&M,14.4
+lines,ADM Decatur CCS2,0.075,well operation and monitoring,6.68
+lines,ADM Decatur CCS2,0.075,assurance and closure,0.97
+lines,ADM Decatur CCS2,0.075,"overhead, land, pore space",1.53
+lines,ADM Decatur CCS2,0.075,verification,2.21
+lines,ADM Decatur CCS2,0.075,total,83.8
+lines,PureField (Kansas),0.075,capital,37.6
+lines,PureField (Kansas),0.075,power,10.6
+lines,PureField (Kansas),0.075,capture O&M,17.2
+lines,PureField (Kansas),0.075,well operation and monitoring,7.98
+lines,PureField (Kansas),0.075,assurance and closure,3.48
+lines,PureField (Kansas),0.075,"overhead, land, pore space",3.82
+lines,PureField (Kansas),0.075,verification,2.17
+lines,PureField (Kansas),0.075,total,82.8
+lines,Cardinal (Indiana),0.075,capital,24.8
+lines,Cardinal (Indiana),0.075,power,10.8
+lines,Cardinal (Indiana),0.075,capture O&M,10.6
+lines,Cardinal (Indiana),0.075,well operation and monitoring,4.63
+lines,Cardinal (Indiana),0.075,assurance and closure,1.35
+lines,Cardinal (Indiana),0.075,"overhead, land, pore space",1.88
+lines,Cardinal (Indiana),0.075,verification,2.21
+lines,Cardinal (Indiana),0.075,total,56.3
+lines,Trailblazer shippers,0.075,capital,15.9
+lines,Trailblazer shippers,0.075,power,9.86
+lines,Trailblazer shippers,0.075,capture O&M,9.73
+lines,Trailblazer shippers,0.075,well operation and monitoring,0
+lines,Trailblazer shippers,0.075,assurance and closure,0
+lines,Trailblazer shippers,0.075,"overhead, land, pore space",0.879
+lines,Trailblazer shippers,0.075,verification,2.17
+lines,Trailblazer shippers,0.075,transport and storage service,34.7
+lines,Trailblazer shippers,0.075,total,73.2
+expected (E20),Red Trail / Gevo ND,0.075,expected,81.5
+expected (E20),Red Trail / Gevo ND,0.075,median,81.5
+expected (E20),Red Trail / Gevo ND,0.075,p10,73.8
+expected (E20),Red Trail / Gevo ND,0.075,p90,90
+expected (E20),Red Trail / Gevo ND,0.075,none,0
+expected (E20),Red Trail / Gevo ND,0.075,mt,0.139
+expected (E20),Red Trail / Gevo ND,0.075,le20,0
+expected (E20),Red Trail / Gevo ND,0.075,le30,0
+expected (E20),Red Trail / Gevo ND,0.075,le50,0
+expected (E20),Red Trail / Gevo ND,0.075,le75,0.143
+expected (E20),Red Trail / Gevo ND,0.075,le100,0.996
+expected (E20),Blue Flint,0.075,expected,103
+expected (E20),Blue Flint,0.075,median,103
+expected (E20),Blue Flint,0.075,p10,91.6
+expected (E20),Blue Flint,0.075,p90,116
+expected (E20),Blue Flint,0.075,none,0
+expected (E20),Blue Flint,0.075,mt,0.157
+expected (E20),Blue Flint,0.075,le20,0
+expected (E20),Blue Flint,0.075,le30,0
+expected (E20),Blue Flint,0.075,le50,0
+expected (E20),Blue Flint,0.075,le75,9e-05
+expected (E20),Blue Flint,0.075,le100,0.374
+expected (E20),ADM Decatur CCS2,0.075,expected,86.7
+expected (E20),ADM Decatur CCS2,0.075,median,86.8
+expected (E20),ADM Decatur CCS2,0.075,p10,74
+expected (E20),ADM Decatur CCS2,0.075,p90,102
+expected (E20),ADM Decatur CCS2,0.075,none,0
+expected (E20),ADM Decatur CCS2,0.075,mt,0.445
+expected (E20),ADM Decatur CCS2,0.075,le20,0
+expected (E20),ADM Decatur CCS2,0.075,le30,0
+expected (E20),ADM Decatur CCS2,0.075,le50,0
+expected (E20),ADM Decatur CCS2,0.075,le75,0.122
+expected (E20),ADM Decatur CCS2,0.075,le100,0.874
+expected (E20),PureField (Kansas),0.075,expected,100
+expected (E20),PureField (Kansas),0.075,median,98.7
+expected (E20),PureField (Kansas),0.075,p10,82.6
+expected (E20),PureField (Kansas),0.075,p90,144
+expected (E20),PureField (Kansas),0.075,none,0.0993
+expected (E20),PureField (Kansas),0.075,mt,0.103
+expected (E20),PureField (Kansas),0.075,le20,0
+expected (E20),PureField (Kansas),0.075,le30,0
+expected (E20),PureField (Kansas),0.075,le50,0
+expected (E20),PureField (Kansas),0.075,le75,0.0205
+expected (E20),PureField (Kansas),0.075,le100,0.535
+expected (E20),Cardinal (Indiana),0.075,expected,69.2
+expected (E20),Cardinal (Indiana),0.075,median,67.5
+expected (E20),Cardinal (Indiana),0.075,p10,57.2
+expected (E20),Cardinal (Indiana),0.075,p90,inf
+expected (E20),Cardinal (Indiana),0.075,none,0.151
+expected (E20),Cardinal (Indiana),0.075,mt,0.255
+expected (E20),Cardinal (Indiana),0.075,le20,0
+expected (E20),Cardinal (Indiana),0.075,le30,0
+expected (E20),Cardinal (Indiana),0.075,le50,0.00504
+expected (E20),Cardinal (Indiana),0.075,le75,0.727
+expected (E20),Cardinal (Indiana),0.075,le100,0.849
+expected (E20),case B: five on-site plants,0.075,expected,85.6
+expected (E20),case B: five on-site plants,0.075,median,85.3
+expected (E20),case B: five on-site plants,0.075,p10,76.8
+expected (E20),case B: five on-site plants,0.075,p90,97.1
+expected (E20),case B: five on-site plants,0.075,none,0
+expected (E20),case B: five on-site plants,0.075,mt,1.1
+expected (E20),case B: five on-site plants,0.075,le20,0
+expected (E20),case B: five on-site plants,0.075,le30,0
+expected (E20),case B: five on-site plants,0.075,le50,0
+expected (E20),case B: five on-site plants,0.075,le75,0.0558
+expected (E20),case B: five on-site plants,0.075,le100,0.937
+expected (E20),case C: Trailblazer shippers,0.075,expected,79.4
+expected (E20),case C: Trailblazer shippers,0.075,median,79.1
+expected (E20),case C: Trailblazer shippers,0.075,p10,69.8
+expected (E20),case C: Trailblazer shippers,0.075,p90,89.7
+expected (E20),case C: Trailblazer shippers,0.075,none,0
+expected (E20),case C: Trailblazer shippers,0.075,mt,1.29
+expected (E20),case C: Trailblazer shippers,0.075,le20,0
+expected (E20),case C: Trailblazer shippers,0.075,le30,0
+expected (E20),case C: Trailblazer shippers,0.075,le50,0
+expected (E20),case C: Trailblazer shippers,0.075,le75,0.296
+expected (E20),case C: Trailblazer shippers,0.075,le100,0.998
+expected (E20),documented fleet (B + C),0.075,expected,82.2
+expected (E20),documented fleet (B + C),0.075,median,82.2
+expected (E20),documented fleet (B + C),0.075,p10,75.1
+expected (E20),documented fleet (B + C),0.075,p90,90.1
+expected (E20),documented fleet (B + C),0.075,none,0
+expected (E20),documented fleet (B + C),0.075,mt,2.39
+expected (E20),documented fleet (B + C),0.075,le20,0
+expected (E20),documented fleet (B + C),0.075,le30,0
+expected (E20),documented fleet (B + C),0.075,le50,0
+expected (E20),documented fleet (B + C),0.075,le75,0.098
+expected (E20),documented fleet (B + C),0.075,le100,0.997
+expected (E20),2035 judgment: large on-site plant,0.075,expected,36.2
+expected (E20),2035 judgment: large on-site plant,0.075,median,36.5
+expected (E20),2035 judgment: large on-site plant,0.075,p10,32
+expected (E20),2035 judgment: large on-site plant,0.075,p90,41.7
+expected (E20),2035 judgment: large on-site plant,0.075,none,0
+expected (E20),2035 judgment: large on-site plant,0.075,mt,0.552
+expected (E20),2035 judgment: large on-site plant,0.075,le20,0
+expected (E20),2035 judgment: large on-site plant,0.075,le30,0.0263
+expected (E20),2035 judgment: large on-site plant,0.075,le50,1
+expected (E20),2035 judgment: large on-site plant,0.075,le75,1
+expected (E20),2035 judgment: large on-site plant,0.075,le100,1
+expected (E20),Red Trail / Gevo ND,0.05,expected,75.5
+expected (E20),Red Trail / Gevo ND,0.05,median,75.4
+expected (E20),Red Trail / Gevo ND,0.05,p10,67.9
+expected (E20),Red Trail / Gevo ND,0.05,p90,83.8
+expected (E20),Red Trail / Gevo ND,0.05,none,0
+expected (E20),Red Trail / Gevo ND,0.05,mt,0.139
+expected (E20),Red Trail / Gevo ND,0.05,le20,0
+expected (E20),Red Trail / Gevo ND,0.05,le30,0
+expected (E20),Red Trail / Gevo ND,0.05,le50,0
+expected (E20),Red Trail / Gevo ND,0.05,le75,0.473
+expected (E20),Red Trail / Gevo ND,0.05,le100,1
+expected (E20),Blue Flint,0.05,expected,94.1
+expected (E20),Blue Flint,0.05,median,93.8
+expected (E20),Blue Flint,0.05,p10,83.1
+expected (E20),Blue Flint,0.05,p90,106
+expected (E20),Blue Flint,0.05,none,0
+expected (E20),Blue Flint,0.05,mt,0.157
+expected (E20),Blue Flint,0.05,le20,0
+expected (E20),Blue Flint,0.05,le30,0
+expected (E20),Blue Flint,0.05,le50,0
+expected (E20),Blue Flint,0.05,le75,0.00737
+expected (E20),Blue Flint,0.05,le100,0.746
+expected (E20),ADM Decatur CCS2,0.05,expected,77.9
+expected (E20),ADM Decatur CCS2,0.05,median,77.9
+expected (E20),ADM Decatur CCS2,0.05,p10,66.4
+expected (E20),ADM Decatur CCS2,0.05,p90,91.4
+expected (E20),ADM Decatur CCS2,0.05,none,0
+expected (E20),ADM Decatur CCS2,0.05,mt,0.445
+expected (E20),ADM Decatur CCS2,0.05,le20,0
+expected (E20),ADM Decatur CCS2,0.05,le30,0
+expected (E20),ADM Decatur CCS2,0.05,le50,5e-05
+expected (E20),ADM Decatur CCS2,0.05,le75,0.383
+expected (E20),ADM Decatur CCS2,0.05,le100,0.979
+expected (E20),PureField (Kansas),0.05,expected,91.5
+expected (E20),PureField (Kansas),0.05,median,90.4
+expected (E20),PureField (Kansas),0.05,p10,75.9
+expected (E20),PureField (Kansas),0.05,p90,131
+expected (E20),PureField (Kansas),0.05,none,0.0988
+expected (E20),PureField (Kansas),0.05,mt,0.103
+expected (E20),PureField (Kansas),0.05,le20,0
+expected (E20),PureField (Kansas),0.05,le30,0
+expected (E20),PureField (Kansas),0.05,le50,0
+expected (E20),PureField (Kansas),0.05,le75,0.0853
+expected (E20),PureField (Kansas),0.05,le100,0.732
+expected (E20),Cardinal (Indiana),0.05,expected,63
+expected (E20),Cardinal (Indiana),0.05,median,61.8
+expected (E20),Cardinal (Indiana),0.05,p10,52.5
+expected (E20),Cardinal (Indiana),0.05,p90,inf
+expected (E20),Cardinal (Indiana),0.05,none,0.149
+expected (E20),Cardinal (Indiana),0.05,mt,0.256
+expected (E20),Cardinal (Indiana),0.05,le20,0
+expected (E20),Cardinal (Indiana),0.05,le30,0
+expected (E20),Cardinal (Indiana),0.05,le50,0.0457
+expected (E20),Cardinal (Indiana),0.05,le75,0.821
+expected (E20),Cardinal (Indiana),0.05,le100,0.851
+expected (E20),case B: five on-site plants,0.05,expected,77.7
+expected (E20),case B: five on-site plants,0.05,median,77.5
+expected (E20),case B: five on-site plants,0.05,p10,69.5
+expected (E20),case B: five on-site plants,0.05,p90,88.1
+expected (E20),case B: five on-site plants,0.05,none,0
+expected (E20),case B: five on-site plants,0.05,mt,1.1
+expected (E20),case B: five on-site plants,0.05,le20,0
+expected (E20),case B: five on-site plants,0.05,le30,0
+expected (E20),case B: five on-site plants,0.05,le50,0
+expected (E20),case B: five on-site plants,0.05,le75,0.355
+expected (E20),case B: five on-site plants,0.05,le100,0.991
+expected (E20),case C: Trailblazer shippers,0.05,expected,76.1
+expected (E20),case C: Trailblazer shippers,0.05,median,75.9
+expected (E20),case C: Trailblazer shippers,0.05,p10,66.6
+expected (E20),case C: Trailblazer shippers,0.05,p90,86.4
+expected (E20),case C: Trailblazer shippers,0.05,none,0
+expected (E20),case C: Trailblazer shippers,0.05,mt,1.29
+expected (E20),case C: Trailblazer shippers,0.05,le20,0
+expected (E20),case C: Trailblazer shippers,0.05,le30,0
+expected (E20),case C: Trailblazer shippers,0.05,le50,0
+expected (E20),case C: Trailblazer shippers,0.05,le75,0.453
+expected (E20),case C: Trailblazer shippers,0.05,le100,1
+expected (E20),documented fleet (B + C),0.05,expected,76.9
+expected (E20),documented fleet (B + C),0.05,median,76.8
+expected (E20),documented fleet (B + C),0.05,p10,69.8
+expected (E20),documented fleet (B + C),0.05,p90,84.6
+expected (E20),documented fleet (B + C),0.05,none,0
+expected (E20),documented fleet (B + C),0.05,mt,2.39
+expected (E20),documented fleet (B + C),0.05,le20,0
+expected (E20),documented fleet (B + C),0.05,le30,0
+expected (E20),documented fleet (B + C),0.05,le50,0
+expected (E20),documented fleet (B + C),0.05,le75,0.379
+expected (E20),documented fleet (B + C),0.05,le100,1
+expected (E20),2035 judgment: large on-site plant,0.05,expected,33.1
+expected (E20),2035 judgment: large on-site plant,0.05,median,33.4
+expected (E20),2035 judgment: large on-site plant,0.05,p10,29.2
+expected (E20),2035 judgment: large on-site plant,0.05,p90,38.1
+expected (E20),2035 judgment: large on-site plant,0.05,none,0
+expected (E20),2035 judgment: large on-site plant,0.05,mt,0.553
+expected (E20),2035 judgment: large on-site plant,0.05,le20,0
+expected (E20),2035 judgment: large on-site plant,0.05,le30,0.155
+expected (E20),2035 judgment: large on-site plant,0.05,le50,1
+expected (E20),2035 judgment: large on-site plant,0.05,le75,1
+expected (E20),2035 judgment: large on-site plant,0.05,le100,1
+expected (E20),Red Trail / Gevo ND,0.125,expected,95
+expected (E20),Red Trail / Gevo ND,0.125,median,94.9
+expected (E20),Red Trail / Gevo ND,0.125,p10,86.7
+expected (E20),Red Trail / Gevo ND,0.125,p90,104
+expected (E20),Red Trail / Gevo ND,0.125,none,0
+expected (E20),Red Trail / Gevo ND,0.125,mt,0.139
+expected (E20),Red Trail / Gevo ND,0.125,le20,0
+expected (E20),Red Trail / Gevo ND,0.125,le30,0
+expected (E20),Red Trail / Gevo ND,0.125,le50,0
+expected (E20),Red Trail / Gevo ND,0.125,le75,0.00015
+expected (E20),Red Trail / Gevo ND,0.125,le100,0.765
+expected (E20),Blue Flint,0.125,expected,124
+expected (E20),Blue Flint,0.125,median,124
+expected (E20),Blue Flint,0.125,p10,111
+expected (E20),Blue Flint,0.125,p90,139
+expected (E20),Blue Flint,0.125,none,0
+expected (E20),Blue Flint,0.125,mt,0.157
+expected (E20),Blue Flint,0.125,le20,0
+expected (E20),Blue Flint,0.125,le30,0
+expected (E20),Blue Flint,0.125,le50,0
+expected (E20),Blue Flint,0.125,le75,0
+expected (E20),Blue Flint,0.125,le100,0.0054
+expected (E20),ADM Decatur CCS2,0.125,expected,107
+expected (E20),ADM Decatur CCS2,0.125,median,107
+expected (E20),ADM Decatur CCS2,0.125,p10,90.9
+expected (E20),ADM Decatur CCS2,0.125,p90,125
+expected (E20),ADM Decatur CCS2,0.125,none,0
+expected (E20),ADM Decatur CCS2,0.125,mt,0.445
+expected (E20),ADM Decatur CCS2,0.125,le20,0
+expected (E20),ADM Decatur CCS2,0.125,le30,0
+expected (E20),ADM Decatur CCS2,0.125,le50,0
+expected (E20),ADM Decatur CCS2,0.125,le75,0.000875
+expected (E20),ADM Decatur CCS2,0.125,le100,0.304
+expected (E20),PureField (Kansas),0.125,expected,119
+expected (E20),PureField (Kansas),0.125,median,117
+expected (E20),PureField (Kansas),0.125,p10,97.5
+expected (E20),PureField (Kansas),0.125,p90,168
+expected (E20),PureField (Kansas),0.125,none,0.0988
+expected (E20),PureField (Kansas),0.125,mt,0.103
+expected (E20),PureField (Kansas),0.125,le20,0
+expected (E20),PureField (Kansas),0.125,le30,0
+expected (E20),PureField (Kansas),0.125,le50,0
+expected (E20),PureField (Kansas),0.125,le75,0.000225
+expected (E20),PureField (Kansas),0.125,le100,0.139
+expected (E20),Cardinal (Indiana),0.125,expected,82.6
+expected (E20),Cardinal (Indiana),0.125,median,80
+expected (E20),Cardinal (Indiana),0.125,p10,67.5
+expected (E20),Cardinal (Indiana),0.125,p90,inf
+expected (E20),Cardinal (Indiana),0.125,none,0.149
+expected (E20),Cardinal (Indiana),0.125,mt,0.256
+expected (E20),Cardinal (Indiana),0.125,le20,0
+expected (E20),Cardinal (Indiana),0.125,le30,0
+expected (E20),Cardinal (Indiana),0.125,le50,0
+expected (E20),Cardinal (Indiana),0.125,le75,0.328
+expected (E20),Cardinal (Indiana),0.125,le100,0.833
+expected (E20),case B: five on-site plants,0.125,expected,103
+expected (E20),case B: five on-site plants,0.125,median,103
+expected (E20),case B: five on-site plants,0.125,p10,92.8
+expected (E20),case B: five on-site plants,0.125,p90,117
+expected (E20),case B: five on-site plants,0.125,none,0
+expected (E20),case B: five on-site plants,0.125,mt,1.1
+expected (E20),case B: five on-site plants,0.125,le20,0
+expected (E20),case B: five on-site plants,0.125,le30,0
+expected (E20),case B: five on-site plants,0.125,le50,0
+expected (E20),case B: five on-site plants,0.125,le75,0
+expected (E20),case B: five on-site plants,0.125,le100,0.374
+expected (E20),case C: Trailblazer shippers,0.125,expected,86.6
+expected (E20),case C: Trailblazer shippers,0.125,median,86.4
+expected (E20),case C: Trailblazer shippers,0.125,p10,76.8
+expected (E20),case C: Trailblazer shippers,0.125,p90,97
+expected (E20),case C: Trailblazer shippers,0.125,none,0
+expected (E20),case C: Trailblazer shippers,0.125,mt,1.29
+expected (E20),case C: Trailblazer shippers,0.125,le20,0
+expected (E20),case C: Trailblazer shippers,0.125,le30,0
+expected (E20),case C: Trailblazer shippers,0.125,le50,0
+expected (E20),case C: Trailblazer shippers,0.125,le75,0.0613
+expected (E20),case C: Trailblazer shippers,0.125,le100,0.953
+expected (E20),documented fleet (B + C),0.125,expected,94.2
+expected (E20),documented fleet (B + C),0.125,median,94.2
+expected (E20),documented fleet (B + C),0.125,p10,86.6
+expected (E20),documented fleet (B + C),0.125,p90,103
+expected (E20),documented fleet (B + C),0.125,none,0
+expected (E20),documented fleet (B + C),0.125,mt,2.39
+expected (E20),documented fleet (B + C),0.125,le20,0
+expected (E20),documented fleet (B + C),0.125,le30,0
+expected (E20),documented fleet (B + C),0.125,le50,0
+expected (E20),documented fleet (B + C),0.125,le75,0.0002
+expected (E20),documented fleet (B + C),0.125,le100,0.815
+expected (E20),2035 judgment: large on-site plant,0.125,expected,43.2
+expected (E20),2035 judgment: large on-site plant,0.125,median,43.6
+expected (E20),2035 judgment: large on-site plant,0.125,p10,38.1
+expected (E20),2035 judgment: large on-site plant,0.125,p90,49.8
+expected (E20),2035 judgment: large on-site plant,0.125,none,0
+expected (E20),2035 judgment: large on-site plant,0.125,mt,0.553
+expected (E20),2035 judgment: large on-site plant,0.125,le20,0
+expected (E20),2035 judgment: large on-site plant,0.125,le30,2.5e-05
+expected (E20),2035 judgment: large on-site plant,0.125,le50,0.906
+expected (E20),2035 judgment: large on-site plant,0.125,le75,1
+expected (E20),2035 judgment: large on-site plant,0.125,le100,1
+check,Red Trail capital charge alone,0.075,usd_per_net_t,28.1
+check,Green Plains capture capital,,usd_per_tpy_capacity,121

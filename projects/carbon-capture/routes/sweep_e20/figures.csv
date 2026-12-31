@@ -1,0 +1,25 @@
+figure,value,basis
+"disposal well cost, $/m3",3.77,0.60/bbl [S]
+"CO2 needed per m3 at 1 Mt/y, kg",364,D
+same without registry fee,301,D
+"distillery waste, kg CO2/m3",95,"COD 70 g/L x 44/32 [U input, D]"
+"Los Angeles slurry as injected, kg CO2/m3",62.0,"0.34 t/t x 165,600 t cake in 908,000 m3 (240 million gallons, five years assumed)"
+"slurry volume per tonne cake at Los Angeles, m3",5.48,"D on S, A"
+Kansas removal per tonne waste,0.343,"79,000 of 230,000 t [S]"
+"Hutchinson water, million m3 a year",2.81,S
+"Hutchinson effluent dissolved solids, ppm",1780,"S Newell, City of Hutchinson #1, 2017"
+"Lyons plant CO2, t a year",231000,77 [U] million gal x Kansas study ratio [S]
+"all Kansas Arbuckle water, Mt CO2 a year",4.83,127 million m3 x 38 kg
+"cheapest screened removal with monitoring free, $/net t",39,D
+"truck rate quoted in replication/slag prose, $/t-km",0.18,N; its script computes 0.132
+"Hutchinson expected, compression change alone",107,workspace/claude/dac5/sweep_e20_check/recompute.py
+"Hutchinson expected, permit weights alone",112,same
+"alkaline wastewater 200,000 t/y expected",48,"N, expected/results.csv row eff200; hypothetical works"
+"alkali needed for $20, t/y",700000,"N, expected/what_if.csv row eff700, 17.8"
+"site size needed for $20, net t/y",374000,"N, effluent_sites/thresholds.csv size for USD 20"
+"best documented ethanol plant, expected",75,"N, replication/fermentation/reconciled.csv Red Trail, 74.7"
+"ethanol plants examined, 2.4 Mt/y, expected",74,"N, replication/fermentation/reconciled.csv fleet, 74.1"
+expected note's own remainder at 100 kt,1.5,"20 - 18.5, expected note"
+"contact surface at 12 kg/m2/y, 100 kt, rounded",0.23,envelope.csv 0.229
+"Frontier price, $/t",382,"U; a price, not a cost"
+Hutchinson expected under the first-session compression and permit weights,101,"first session, reproduced exactly by workspace check"

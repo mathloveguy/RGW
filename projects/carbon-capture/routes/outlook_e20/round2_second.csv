@@ -1,0 +1,27 @@
+family,year,threshold_usd,first_percent,second_round1_percent,second_round2_percent,flagged_3x_in_round1,what_moved_or_why_stay
+2,2040,20,0.1,0.3,0.2,yes,Lowered: needs both a near-free contactor and idle alkali; I had little beyond the untested-lever stack.
+3,2035,20,0.4,3,0.8,yes,Lowered: Red Trail capital alone is $23 and every lever together gives $24-31 at 7.5%; I had no design below that. Stay above first for a multi-Mt site or reused equipment.
+3,2040,20,1,7,2,yes,Lowered for the same reason; five more years of very large sites leaves a small chance.
+3,2035,50,30,75,60,no,Largest gap. Lowered: I cannot show that any running-cost line is overstated (upkeep share matches NPC). Stay above first: the notes' own 1 Mt case is $46 with 74% of draws at or below $50.
+3,2040,50,40,85,72,no,Moved with 2035.
+4,2040,100,5,16,10,yes,"Lowered: the 100,000 t floor is three times the largest documented stream; China, India and tailings keep me above first."
+5,2035,20,0.04,0.6,0.25,yes,"Microbe case needs about 4.8 t/ha/y proven-real and cheap (first model, field check); lowered, still above first because the event needs no publication and the effect is undecided."
+5,2035,50,0.3,2,1,yes,Lowered: rock best case rebuilt at $127 with monitoring of at least $17; only biology or very favorable tropical sites reach this.
+5,2035,100,1.5,6,3.5,yes,Lowered: I had leaned on published estimates that omit study-rule monitoring and losses.
+5,2040,20,0.2,1.5,0.8,yes,"Microbe case needs about 4.8 t/ha/y proven-real and cheap (first model, field check); five more years for discovery."
+5,2040,50,1.2,5,3,yes,Lowered with 2035.
+5,2040,100,5,14,10,no,Not flagged; lowered for consistency.
+9,2035,20,12,45,30,yes,Second largest gap. Lowered: study rules discount tonnes at 7.5% and the $11-32 programme figures are partial. Stay above first: the paper case already has 30% of draws at or below $20 and the event needs only one project worldwide.
+9,2040,20,18,55,38,yes,Moved with 2035.
+9,2035,50,62,90,85,no,Not flagged; lowered slightly for the same discounting reason.
+9,2040,50,70,93,90,no,Not flagged; moved with 2035.
+10,2035,20,0.3,1.2,0.7,yes,Union recomputed after lowering row 5.
+10,2040,20,1,3.5,2.5,yes,Union recomputed after lowering rows 2 and 5.
+10,2035,50,2.2,5,4,no,Not flagged; union recomputed.
+10,2040,50,5,13,10,no,Not flagged; union recomputed.
+10,2035,100,9,17,14,no,Not flagged; union recomputed.
+10,2040,100,20,36,30,no,Not flagged; union recomputed.
+11,2035,20,0.65,4.2,1.5,yes,Union of revised rows 3 and 10.
+11,2040,20,1.9,10,4.3,yes,Union of revised rows 3 and 10.
+11,2035,50,31,77,61,no,Union of revised rows 3 and 10.
+11,2040,50,43,87,73,no,Union of revised rows 3 and 10.

@@ -92,3 +92,10 @@ A qualifying site is unlikely. At Rosignano's total acid use per tonne of produc
 **Weak points.** Every cost line except registry fees is assumed. The monitoring range was built for storage on land; open-water alkalinity needs a validated ocean model [S, [Isometric protocol](https://registry.isometric.com/protocol/ocean-alkalinity-enhancement/1.0)] and may cost more. No registry method was found that clearly covers leaving acid out.
 
 Reproduce: `python3 -B replication.py` writes `results.csv`, [`check.csv`](check.csv), [`comparison.csv`](comparison.csv) and [`ledger.csv`](ledger.csv).
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- (1 Jan 2027 session) **Expected cost at real sites.** Rosignano is expected to cost $497 per net tonne ($27 only at best with consent), for about 760 expected net t a year; no documented site passes $20 ([site note](../../effluent_sites/README.md)). The $27-87 here assumes consent and is not an expected cost.
+- (1 Jan 2027 session) A $20 expected cost needs about 374,000 net t a year at one works at the judged consent odds; the largest documented stream is worth 32,200 net t ([site note](../../effluent_sites/README.md)). Its 'about 280,000 t' remains the best-value size for $5.

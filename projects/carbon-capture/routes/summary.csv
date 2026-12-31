@@ -1,15 +1,19 @@
 note,ledger_rows,rows_with_parsed_net_cost,lowest_net_cost_usd_per_net_t,median_net_cost_usd_per_net_t,lowest_lowest_credible_usd_per_net_t,rows_net_cost_le_5,rows_lowest_credible_le_5,durability_classes,basis_years,rows_le_5_unflagged,reproduction,rows_current,lowest_net_cost_current,lowest_lowest_credible_current,rows_net_cost_le_5_current,rows_lowest_credible_le_5_current
+alkali_bound,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 ancillary,7,7,0.75,6.87,0.75,2,2,A; B,2025,0,reproduced,1,11.5,11.5,0,0
 basis,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 bio,12,7,10,14,25,0,0,A [A]; B [A]; B-C [A]; C,2006-2017; 2008; 2015; 2015 [A]; 2020; 2022; 2024-2025; 2024-2030; 2025,0,reproduced,10,10,25,0,0
 biochar,5,4,6,101,23,0,0,A; B,2025,0,reproduced,2,1070.8,155,0,0
 biogenic,13,13,17.5,55,17.5,0,0,A,2025,0,reproduced,13,17.5,17.5,0,0
+biogenic_e20,5,5,45.9,66.5,35.8,0,0,A,2025,0,reproduced,2,45.9,35.8,0,0
 catalytic,12,9,8.8,103,8.8,0,0,A; B,2025,0,reproduced,9,12.1,12.1,0,0
 challenge,34,34,2.7,15.95,2.7,6,6,A,mixed 2014-2025,0,reproduced,8,3.9,3.9,1,1
 claims,12,8,5,64.5,23,1,0,A; B; C,2016; 2019; 2022; 2024; 2025; 2026,0,reproduced,10,5,126,1,0
+claims_e20,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 conditions,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 coverage,8,1,661,661,8,0,0,A; B; B-C; C,2007$; 2025; as published,0,reproduced,6,661,181,0,0
 cycle,7,6,7,50.8,82,0,0,A,mixed; mixed 2013-2024,0,reproduced,5,10.4,121,0,0
+effluent_sites,5,5,433,622,27.1,0,0,A,2025,0,reproduced,5,433,27.1,0,0
 enrich/plant,15,15,32.1,198.2,32.1,0,0,A,mixed 2009-2026,0,reproduced,0,,,0,0
 enrich/sink,4,4,7.6,12.2,10.3,0,0,A,mixed; mixed 2013-2024,0,reproduced,0,,,0,0
 enrich/sorbent,10,10,9.85,48.995,,0,0,,2024-2025 (not escalated),0,reproduced,10,9.85,,0,0
@@ -18,6 +22,7 @@ evidence/effluents,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 evidence/slag_seawater,2,0,,,,0,0,A,,0,reproduced,2,,,0,0
 evidence/soda_lakes,3,3,18,30,,0,0,A,2025,0,reproduced,3,18,,0,0
 evidence/verification,0,0,,,,0,0,,,0,reproduced,0,,,0,0
+expected,24,24,9.76,124.5,4.87,0,1,A; B; unproven; A by argument only if silicate-sourced,2025,0,reproduced,22,9.76,4.87,0,1
 frontier,45,45,11.8,153,5.1,0,0,A; B; B-C; C,"mixed, as in the notes",0,reproduced,20,11.8,6.25,0,0
 hybrids,7,7,8,25,34,0,0,A,2025,0,reproduced,7,8,34,0,0
 inplace,18,18,7.3,106.7,7.3,0,0,A,2025,0,reproduced,10,39.6,39.6,0,0
@@ -31,11 +36,13 @@ levers/operations,15,0,,,0.36,0,8,,2025,0,reproduced,15,,0.36,0,8
 levers/regeneration,23,0,,,,0,0,A,mixed 2008-2025,0,reproduced,23,,,0,0
 levers/sorbent,5,0,,,,0,0,,mixed 2018-2026,0,reproduced,5,,,0,0
 microbial,20,20,1.9,27.05,,4,0,A if silicate-sourced; otherwise not removal,2025,0,reproduced,0,,,0,0
-microbial/reanalysis,0,0,,,,0,0,,,0,"ran, wrote no CSV",0,,,0,0
+microbial/fieldcheck,8,8,116,892,35.3,0,0,unproven; A by argument only if silicate-sourced,2025,0,needs a data file,8,116,35.3,0,0
+microbial/reanalysis,0,0,,,,0,0,,,0,needs a data file,0,,,0,0
 minerals,12,10,3,50.5,5.2,2,0,A; A/B,2014; 2018; 2020; 2024; 2025; 2026,0,reproduced,4,115,115,0,0
 minerals/deposition,6,6,9,23,9,0,0,A,2025,0,reproduced,0,,,0,0
 minerals/leachate,11,7,5.5,39.9,7.3,0,0,A,2005; 2025,0,reproduced,6,10.9,14.2,0,0
 mrv,16,0,,,,0,0,A,2024; 2025,0,reproduced,16,,,0,0
+outlook_e20,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 pools,10,10,2.7,31.45,13.4,2,0,A,"2025 (nominal: superseded figure on assumed prices, not restated); 2025 (undated $0.5/m2 earthworks and study assumptions read as 2025)",0,reproduced,9,5,13.4,1,0
 redteam,10,10,4,52.2,,1,0,"B (assumed); B (class unproven); B assumed, not shown; none of it A",mixed 2008-2025,0,reproduced,9,8.5,,0,0
 redteam2/gypsum,3,2,43.8,1509.7,43.8,0,0,A for calcite that stays,"2025, mixed inputs not restated",0,reproduced,3,43.8,43.8,0,0
@@ -43,11 +50,14 @@ redteam2/industrial,9,9,20.3,376.5,20.3,0,0,A; A if the carbonate stays in place
 redteam2/natural,9,8,6.2,599.2,,0,0,unproven,2025,0,reproduced,9,6.2,,0,0
 redteam2/saltmarsh,6,5,57,245,,0,0,C; unproven,2025,0,reproduced,6,57,,0,0
 redteam3/engineered,9,9,128,471,185,0,0,A if the alkalinity stays dissolved; A underground,"2025, partly mixed",0,reproduced,9,128,185,0,0
+renewal,47,47,3.85,72,7.31,1,0,B; C; class C renewed; financial equivalence,2025,0,reproduced,2,72,22,0,0
 replication/ancillary,8,0,,,,0,0,A,2025,0,reproduced,8,,,0,0
 replication/ash,6,6,0.6,314.25,36.4,1,0,A,2025,0,reproduced,6,0.6,36.4,1,0
 replication/biomass,3,3,91.2,114.1,22.4,0,0,B,2025,0,reproduced,3,91.2,22.4,0,0
 replication/croprock,3,2,127,272,127,0,0,A,2025,0,reproduced,3,127,127,0,0
 replication/effluent,18,18,0.99,25.285,3.56,4,6,A,2025,0,reproduced,9,3.56,3.56,1,3
+replication/fermentation,8,8,36.6,74.4,32.4,0,0,A,2025,0,reproduced,8,36.6,32.4,0,0
+replication/forest,6,6,7,55.75,7,0,0,C,2025,0,reproduced,0,,,0,0
 replication/leachate,8,6,14.64,148.52,14.64,0,0,A,2025,0,reproduced,3,17.26,17.26,0,0
 replication/lime,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 replication/limeyards,9,9,11.2,177,21.5,0,0,A,2025,0,reproduced,4,21.5,21.5,0,0
@@ -56,6 +66,7 @@ replication/machine,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 replication/microbial,8,8,7.969,218.15,,0,0,unproven; A by argument if silicate-sourced; otherwise not removal,2025,0,reproduced,2,17,,0,0
 replication/ocean,36,30,1.13,53.7,16.4,3,0,B (assumes added P is re-used); C if only one pass counts; B (assumes added nutrient is re-used); C if only one pass counts; B for the counted share; most sunk carbon is C; B for the minority still out at 100 y; C for most exported carbon; B in one model; B only if re-used; B; not A; C; none stored; not shown to be A,2025,0,reproduced,27,2.35,16.4,2,0
 replication/reconcile_amine,11,11,81,165,81,0,0,A,2025,0,reproduced,11,81,81,0,0
+replication/reconcile_forest,44,44,2.29,90.05,2.29,2,2,C; class C renewed; financial equivalence,2025,0,reproduced,44,2.29,2.29,2,2
 replication/reconcile_lime,18,18,9.6,80.55,9.6,0,0,A,mixed,0,reproduced,18,9.6,9.6,0,0
 replication/reconcile_lowest,12,12,19.6,90.5,19.6,0,0,A,2025,0,reproduced,12,19.6,19.6,0,0
 replication/reconcile_machine,7,7,142.2,202.3,142.2,0,0,A,2025,0,reproduced,7,142.2,142.2,0,0
@@ -65,6 +76,8 @@ replication/slag,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 replication/tailings,3,2,350,383.5,33,0,0,A,2025,0,reproduced,3,350,33,0,0
 roadmap,15,15,20,118.4,36.8,0,0,A,mixed 2009-2026; mixed 2014-2025,0,reproduced,0,,,0,0
 sweep,15,15,1.4,16,,2,0,A,mixed,0,reproduced,15,1.4,,2,0
+sweep_e20,16,15,15.2,118,15.2,0,0,A; B,2025,0,reproduced,16,15.2,15.2,0,0
 tests,0,0,,,,0,0,,,0,reproduced,0,,,0,0
+tests_e20,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 waters,16,13,5,99,3,1,2,A,"2006; 2024; 2024-2025; 2025; 2025 (2013 x 1.38 CPI, A)",0,reproduced,12,20,3,0,1
 waters/carbonate,0,0,,,,0,0,,,0,reproduced,0,,,0,0

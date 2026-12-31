@@ -1,0 +1,73 @@
+family,family_name,year,threshold_usd_per_net_t,probability,basis_judgment_not_measurement
+1,"machines, underground storage (class A)",2035,20,0.0001,"Central $249-371, best $165; whole-system learning 5-10% per doubling"
+1,"machines, underground storage (class A)",2035,50,0.0005,"Central $249-371, best $165; whole-system learning 5-10% per doubling"
+1,"machines, underground storage (class A)",2035,100,0.004,"Central $249-371, best $165; whole-system learning 5-10% per doubling"
+1,"machines, underground storage (class A)",2040,20,0.0005,"Central $249-371, best $165; whole-system learning 5-10% per doubling"
+1,"machines, underground storage (class A)",2040,50,0.003,"Central $249-371, best $165; whole-system learning 5-10% per doubling"
+1,"machines, underground storage (class A)",2040,100,0.025,"Central $249-371, best $165; whole-system learning 5-10% per doubling"
+2,"machines or passive contactors, mineral or bicarbonate storage (class A)",2035,20,0.0005,Film machine expected $244; $19.6 only with every untested lever
+2,"machines or passive contactors, mineral or bicarbonate storage (class A)",2035,50,0.004,Film machine expected $244; $19.6 only with every untested lever
+2,"machines or passive contactors, mineral or bicarbonate storage (class A)",2035,100,0.015,Film machine expected $244; $19.6 only with every untested lever
+2,"machines or passive contactors, mineral or bicarbonate storage (class A)",2040,20,0.003,Film machine expected $244; $19.6 only with every untested lever
+2,"machines or passive contactors, mineral or bicarbonate storage (class A)",2040,50,0.015,Film machine expected $244; $19.6 only with every untested lever
+2,"machines or passive contactors, mineral or bicarbonate storage (class A)",2040,100,0.05,Film machine expected $244; $19.6 only with every untested lever
+3,"plant-captured biogenic CO2 underground (not air capture, class A)",2035,20,0.03,Red Trail expected $75 with assumed running costs; no-site 2035 case $30-37
+3,"plant-captured biogenic CO2 underground (not air capture, class A)",2035,50,0.75,Red Trail expected $75 with assumed running costs; no-site 2035 case $30-37
+3,"plant-captured biogenic CO2 underground (not air capture, class A)",2035,100,0.98,Red Trail expected $75 with assumed running costs; no-site 2035 case $30-37
+3,"plant-captured biogenic CO2 underground (not air capture, class A)",2040,20,0.07,Red Trail expected $75 with assumed running costs; no-site 2035 case $30-37
+3,"plant-captured biogenic CO2 underground (not air capture, class A)",2040,50,0.85,Red Trail expected $75 with assumed running costs; no-site 2035 case $30-37
+3,"plant-captured biogenic CO2 underground (not air capture, class A)",2040,100,0.99,Red Trail expected $75 with assumed running costs; no-site 2035 case $30-37
+4,waste alkalinity (class A),2035,20,0.004,Best documented site $497; paper 200 kt works $48; China and India barely searched
+4,waste alkalinity (class A),2035,50,0.02,Best documented site $497; paper 200 kt works $48; China and India barely searched
+4,waste alkalinity (class A),2035,100,0.07,Best documented site $497; paper 200 kt works $48; China and India barely searched
+4,waste alkalinity (class A),2040,20,0.015,Best documented site $497; paper 200 kt works $48; China and India barely searched
+4,waste alkalinity (class A),2040,50,0.06,Best documented site $497; paper 200 kt works $48; China and India barely searched
+4,waste alkalinity (class A),2040,100,0.16,Best documented site $497; paper 200 kt works $48; China and India barely searched
+5,rock weathering on land incl. soil microbes (class A if shown),2035,20,0.006,"Rock central $417, best $127; microbe effect undecided"
+5,rock weathering on land incl. soil microbes (class A if shown),2035,50,0.02,"Rock central $417, best $127; microbe effect undecided"
+5,rock weathering on land incl. soil microbes (class A if shown),2035,100,0.06,"Rock central $417, best $127; microbe effect undecided"
+5,rock weathering on land incl. soil microbes (class A if shown),2040,20,0.015,"Rock central $417, best $127; microbe effect undecided"
+5,rock weathering on land incl. soil microbes (class A if shown),2040,50,0.05,"Rock central $417, best $127; microbe effect undecided"
+5,rock weathering on land incl. soil microbes (class A if shown),2040,100,0.14,"Rock central $417, best $127; microbe effect undecided"
+6,ocean alkalinity and electrochemical (class A),2035,20,0.0007,Ocean alkalinity central $99-219; no audited cost
+6,ocean alkalinity and electrochemical (class A),2035,50,0.004,Ocean alkalinity central $99-219; no audited cost
+6,ocean alkalinity and electrochemical (class A),2035,100,0.02,Ocean alkalinity central $99-219; no audited cost
+6,ocean alkalinity and electrochemical (class A),2040,20,0.003,Ocean alkalinity central $99-219; no audited cost
+6,ocean alkalinity and electrochemical (class A),2040,50,0.015,Ocean alkalinity central $99-219; no audited cost
+6,ocean alkalinity and electrochemical (class A),2040,100,0.07,Ocean alkalinity central $99-219; no audited cost
+7,"durable biomass, any class (mostly B)",2035,20,0.006,"Burial expected $157, biochar $150, slash $85; cheapest sold about $87-100"
+7,"durable biomass, any class (mostly B)",2035,50,0.08,"Burial expected $157, biochar $150, slash $85; cheapest sold about $87-100"
+7,"durable biomass, any class (mostly B)",2035,100,0.33,"Burial expected $157, biochar $150, slash $85; cheapest sold about $87-100"
+7,"durable biomass, any class (mostly B)",2040,20,0.02,"Burial expected $157, biochar $150, slash $85; cheapest sold about $87-100"
+7,"durable biomass, any class (mostly B)",2040,50,0.17,"Burial expected $157, biochar $150, slash $85; cheapest sold about $87-100"
+7,"durable biomass, any class (mostly B)",2040,100,0.52,"Burial expected $157, biochar $150, slash $85; cheapest sold about $87-100"
+7A,"durable biomass, class A part only (slurry, sludge, bio-oil injection)",2035,20,0.001,"Sludge slurry expected $173, best $44; bio-oil contracts near $382"
+7A,"durable biomass, class A part only (slurry, sludge, bio-oil injection)",2035,50,0.008,"Sludge slurry expected $173, best $44; bio-oil contracts near $382"
+7A,"durable biomass, class A part only (slurry, sludge, bio-oil injection)",2035,100,0.05,"Sludge slurry expected $173, best $44; bio-oil contracts near $382"
+7A,"durable biomass, class A part only (slurry, sludge, bio-oil injection)",2040,20,0.004,"Sludge slurry expected $173, best $44; bio-oil contracts near $382"
+7A,"durable biomass, class A part only (slurry, sludge, bio-oil injection)",2040,50,0.025,"Sludge slurry expected $173, best $44; bio-oil contracts near $382"
+7A,"durable biomass, class A part only (slurry, sludge, bio-oil injection)",2040,100,0.12,"Sludge slurry expected $173, best $44; bio-oil contracts near $382"
+8,ocean biology (class B at best; not in class A unions),2035,20,0.002,"Iron expected $140, $19.7 if export reliable; deployment restricted"
+8,ocean biology (class B at best; not in class A unions),2035,50,0.004,"Iron expected $140, $19.7 if export reliable; deployment restricted"
+8,ocean biology (class B at best; not in class A unions),2035,100,0.008,"Iron expected $140, $19.7 if export reliable; deployment restricted"
+8,ocean biology (class B at best; not in class A unions),2040,20,0.008,"Iron expected $140, $19.7 if export reliable; deployment restricted"
+8,ocean biology (class B at best; not in class A unions),2040,50,0.018,"Iron expected $140, $19.7 if export reliable; deployment restricted"
+8,ocean biology (class B at best; not in class A unions),2040,100,0.035,"Iron expected $140, $19.7 if export reliable; deployment restricted"
+9,forest regrowth (class C),2035,20,0.45,"Acre $53, paper $24; real programmes report partial costs $11-32"
+9,forest regrowth (class C),2035,50,0.9,"Acre $53, paper $24; real programmes report partial costs $11-32"
+9,forest regrowth (class C),2035,100,0.97,"Acre $53, paper $24; real programmes report partial costs $11-32"
+9,forest regrowth (class C),2040,20,0.55,"Acre $53, paper $24; real programmes report partial costs $11-32"
+9,forest regrowth (class C),2040,50,0.93,"Acre $53, paper $24; real programmes report partial costs $11-32"
+9,forest regrowth (class C),2040,100,0.98,"Acre $53, paper $24; real programmes report partial costs $11-32"
+10,"any class A from ambient air (1,2,4,5,6,7A)",2035,20,0.012,Union of correlated members
+10,"any class A from ambient air (1,2,4,5,6,7A)",2035,50,0.05,Union of correlated members
+10,"any class A from ambient air (1,2,4,5,6,7A)",2035,100,0.17,Union of correlated members
+10,"any class A from ambient air (1,2,4,5,6,7A)",2040,20,0.035,Union of correlated members
+10,"any class A from ambient air (1,2,4,5,6,7A)",2040,50,0.13,Union of correlated members
+10,"any class A from ambient air (1,2,4,5,6,7A)",2040,100,0.36,Union of correlated members
+11,any class A including plant-captured carbon (10 plus 3),2035,20,0.042,Dominated by row 3 at $50 and $100
+11,any class A including plant-captured carbon (10 plus 3),2035,50,0.77,Dominated by row 3 at $50 and $100
+11,any class A including plant-captured carbon (10 plus 3),2035,100,0.98,Dominated by row 3 at $50 and $100
+11,any class A including plant-captured carbon (10 plus 3),2040,20,0.1,Dominated by row 3 at $50 and $100
+11,any class A including plant-captured carbon (10 plus 3),2040,50,0.87,Dominated by row 3 at $50 and $100
+11,any class A including plant-captured carbon (10 plus 3),2040,100,0.992,Dominated by row 3 at $50 and $100

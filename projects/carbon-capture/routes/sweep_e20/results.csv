@@ -1,0 +1,5 @@
+case,deployment,class,documented_worst,central,best,expected,expected_if_built,median,p10,p90,no_removal,le20,le50,le100,expected_kt_per_y,central_kt_per_y_if_built
+A_dissolved_brine,Fermentation CO2 in Hutchinson disposal water,A,258,79.8,36.3,118,118,142,96.0,no removal,40%,0%,0%,13%,46.3,84.3
+B_vinasse,"Tequila stillage down wells, Valles region",A,504,105,25.5,142,123,no removal,124,no removal,80%,0%,under 1%,6%,8.79,42.3
+C_sludge,"Los Angeles sludge, 85 to 400 short tons a day",A,458,137,43.8,173,172,194,134,no removal,25%,0%,0%,under 1%,13.9,27.1
+D_storm_wood,Storm wood in existing landfills,B,no removal,68.2,15.2,118,118,136,60.2,no removal,26%,0%,4%,38%,88.3,129

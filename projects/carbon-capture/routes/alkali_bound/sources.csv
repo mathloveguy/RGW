@@ -1,0 +1,26 @@
+key,url,what_was_read,date_opened,status
+lanjigarh_formv,https://d1rbiogke1jwo5.cloudfront.net/wp-content/uploads/2025/10/Environment-Statement-2024-25.pdf,"scanned Form V, pages 2-4 and 7 viewed: caustic 83.16 and 74.57 kg/t, raw materials list no acid, zero discharge, red mud Na2O 4.57 %; re-opened by checker: also water per tonne and red mud tonnage",2026-12-31,opened
+sanyou_split,https://www.xueqiu.com/7593174194/286755185,"investor post: Sanyou 2.3 Mt/y at headquarters and 1.1 Mt/y in Qinghai, ammonia-soda process",2026-12-31,opened (checker)
+sanyou_audit_2024,https://static.cninfo.com.cn/finalpage/2025-04-16/1223098367.PDF,"audit report: 1.1 Mt/y soda ash project belongs to the group, Qinghai subsidiary",2026-12-31,opened (checker)
+haihua_refit,https://m.gelonghui.com/live/2315549,plan for a 1 Mt/y combined-soda unit that saves 1.8 Mt/y limestone; no waste-liquor figure,2026-12-31,opened (checker)
+caustic_range,https://www.alcircle.com/news/caustic-soda-plant-setup-in-india-how-aluminium-growth-is-reshaping-demand-costs-and-opportunities-121382,"unnamed industry estimates: 70-110 kg caustic per t alumina, Odisha bauxite",2026-12-31,opened (checker)
+utkal_caustic,"Hindalco Utkal Alumina, 2024-25",search summary: 52.96 kg per t,2026-12-31,search snippet only
+uba_soda_2001,https://www.umweltbundesamt.de/system/files/medien/publikation/long/3233.pdf,"sec. 2.3 and Table 2: Rheinberg distiller waste discharged directly, pH 9.5-11.3, about 8.7 m3/t; Bernburg and Stassfurt settle then release",2026-12-31,opened
+keqiao_news,https://www.chinanews.com.cn/sh/2026/03-06/10582351.shtml,"Keqiao dyeing wastewater system 820,000 t/day, over 170 Mt/y; no pH or acid figure",2026-12-31,opened
+fidan_textile,https://dergipark.org.tr/tr/download/article-file/947993,"Table 1: one Turkish textile plant, 2018: 1.04 kg H2SO4 or 0.44 kg CO2 per m3; plant 700,000 m3/y",2026-12-31,opened
+chyxx_soda,https://www.chyxx.com/industry/201906/750121.html,"2018 soda ash capacities (Sanyou 3.4 Mt, Haihua 3.0 Mt); process per works not stated",2026-12-31,opened
+hydro_alunorte,https://www.hydro.com/en/global/about-hydro/hydro-worldwide/americas/brazil/barcarena/alunorte/,nominal capacity 6.3 Mt/y,2026-12-31,opened
+andritz_suzano,https://www.andritz.com/newsroom-en/pulp-paper/2025-11-18-suzano-group,2.55 Mt/y; mill makes its own sulfuric acid,2026-12-31,opened
+dow_stade,https://www.chemeurope.com/en/news/37965/dow-adjusts-its-nameplate-propylene-oxide-production-capability-in-germany.html,Stade 590 kt/y PO (2004); company uses chlorohydrin technology,2026-12-31,opened
+patent_soda_loss,https://patents.google.com/patent/US4486393,no per-tonne soda loss found on the page,2026-12-31,opened
+keqiao_eia_file,https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3001/site/attach/0/ab1f389f2a6644128526becf623c466d.pdf,search summary only: a Keqiao project filing; not opened,2026-12-31,search snippet only
+madej_2023,https://pure.tudelft.nl/ws/portalfiles/portal/154513636/J_of_Chemical_Tech_Biotech_2023_Madej_Eco_efficiency_improvements_in_the_propylene_to_epichlorohydrin_process.pdf,"fetched; text not extracted, nothing used",2026-12-31,opened (not used)
+eu_textile_bat,https://eur-lex.europa.eu/eli/dec_impl/2022/2508/oj/eng,page came back empty,2026-12-31,could_not_open
+ccr_pvc,https://ccr.com.cn/c/2018-11-07/644439.shtml,host name did not resolve; 2.2 Mt/y rests on a search summary,2026-12-31,could_not_open
+zhongtai_snippet,https://faxiangongchang.com/en/reports/xinjiang-huaxueyuanliaohehuaxuezhipinzhizaoye,search summary: PVC capacities,2026-12-31,search snippet only
+carbide_slag_snippet,https://patents.google.com/patent/CN106967192B,search summary: about 2.1 t carbide slag per t PVC,2026-12-31,search snippet only
+cranston,https://www.mass.gov/doc/cranston-print-works-chemical-substitution-case-study/download,search summary: 2.66 million lb/y sulfuric acid replaced by CO2,2026-12-31,search snippet only
+gwangyang,https://gem.wiki/POSCO_Gwangyang_steel_plant,search summary: 23 Mt/y,2026-12-31,search snippet only
+po_excess,https://de.slideshare.net/JayakumarRavikumar/propylene-oxide-unit,search summary: about 10 % excess lime,2026-12-31,search snippet only
+soda_ash_manual,https://environmentclearance.nic.in/writereaddata/Form-1A/HomeLinks/TGM_Soda%20Ash_160910_NK.pdf,"Table 3-4: 7-20-80 kg CaO and 9-30 kg OH per t soda ash, before treatment",2026-12-31,opened (checker)
+thomas_2026,https://doi.org/10.1021/acs.estlett.6c00081,not tried again; refused earlier in the study,2026-12-31,could_not_open

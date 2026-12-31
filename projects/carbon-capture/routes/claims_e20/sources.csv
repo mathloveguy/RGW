@@ -1,0 +1,61 @@
+key,url,what_was_read,date_opened,status
+cdrfyi,https://www.cdr.fyi/,"home page: prices by method, contracted and delivered",2026-12-31,opened
+cdrfyi_pricing,https://www.cdr.fyi/reports/durable-cdr-pricing-2026-2030-abridged-report.pdf,"abridged pricing report, pdftotext",2026-12-31,opened
+cdrfyi_survey,https://www.cdr.fyi/blog/2025-cdr-market-survey-report,2030 supplier price ranges,2026-12-31,opened
+cdrfyi_survey2026,https://www.cdr.fyi/blog/cdr-pricing-survey-may-2026,$100 by 2030 unlikely,2026-12-31,opened
+cdrfyi2024,../claims/sources.csv,"2023 and 2024 averages, as recorded in the claims note",2026-12-31,sibling note
+cdrfyi_yir2025,https://www.cdr.fyi/blog/2025-year-in-review,404,2026-12-31,could_not_open
+claims,../claims/README.md,last night's claim review,2026-12-31,sibling note
+learning,../levers/learning/README.md,learning rates,2026-12-31,sibling note
+table,table.csv,computed from rows above,2026-12-31,derived
+stripe2020,https://stripe.com/blog/first-negative-emissions-purchases,four prices and tonnages,2026-12-31,opened
+gevo_list,https://gevocarbon.com/buy-now/,$200 per tonne,2026-12-31,opened
+gevo_10q,https://www.sec.gov/Archives/edgar/data/0001392380/000162828026072816/gevo-20260930.htm,"first 100,000 characters: no CDR price or cost per tonne; second session: 403",2026-12-31,opened
+carbonmark,https://www.carbonmark.com/post/carbon-removal-credits-buyers-guide,durable listings,2026-12-31,opened
+puro_index,https://puro.earth/buy-carbon-credits/removal-certificate-corc/carbon-removal-indexes/,Nov 2026 index; signs of changes inferred,2026-12-31,opened
+puro_auction,https://www.linkedin.com/pulse/puro-auction-1-everything-happened-antti-vihavainen,EUR 26.92,2026-12-31,opened
+fow,https://www.fow.com/insights/3698841-the-fluctuating-fortunes-of-the-carbon-removal-market,same figure; 50 and 100 year minimums,2026-12-31,opened
+puro_slides,https://www.ieabioenergy.com/wp-content/uploads/2019/10/12_Tikkanen-Puro.pdf,EUR 22.67; minimum 50 years,2026-12-31,opened
+canary,https://www.canarymedia.com/articles/carbon-capture/burying-plant-waste-removes-co2-from-the-air.-but-can-it-scale,Graphyte $100,2026-12-31,opened
+frontier_portfolio,https://frontierclimate.com/portfolio,contracted and delivered tons by supplier,2026-12-31,opened
+frontier_pathway,https://frontierclimate.com/pathway,price ranges by pathway,2026-12-31,opened
+frontier_graphyte,https://frontierclimate.com/portfolio/graphyte,404,2026-12-31,could_not_open
+frontier_vaulted,https://frontierclimate.com/portfolio/vaulted-deep,404,2026-12-31,could_not_open
+vaulted_pr,https://www.prnewswire.com/news-releases/frontier-buyers-sign-58-3m-offtakes-with-vaulted-deep-302132437.html,"$58.3M, 152,480 t",2026-12-31,opened
+planetary,https://frontierclimate.com/writing/planetary,"$31.3M, 115,211 t; <$100 path",2026-12-31,opened
+nulife,https://frontierclimate.com/writing/nulife,"$44.2M, 122,000 t",2026-12-31,opened
+exergi_frontier,https://frontierclimate.com/writing/exergi,no price disclosed; <$100 long-run aim,2026-12-31,opened
+exergi_ar,https://www.stockholmexergi.se/arsredovisning-2025/files/PDF/annualreport_2025_en.pdf,investment level SEK 13 billion,2026-12-31,opened
+sea_r1,https://www.energimyndigheten.se/en/news/2025/20-billion-to-capture-and-store-over-11-million-tons-of-biogenic-carbon-dioxide/,round 1,2026-12-31,opened
+sea_r2,https://via.tt.se/pressmeddelande/4599762/energimyndigheten-beviljar-93-miljarder-kronor-i-bio-ccs-stod-for-att-lagra-575-miljoner-ton-koldioxid?publisherId=3236218,round 2; no per-tonne bid,2026-12-31,opened
+eu_decision,https://ec.europa.eu/competition/state_aid/cases1/202451/SA_107009_141.pdf,"C(2024) 4582, recitals 26, 35, 79, 97",2026-12-31,opened
+ens_neccs,https://ens.dk/en/press/three-new-ccs-projects-have-been-pledged-support-capture-and-store-biogenic-co2,three support rates,2026-12-31,opened
+ens_orsted,https://ens.dk/en/node/4316,404; Orsted rate not found,2026-12-31,could_not_open
+ted,https://ted.europa.eu/en/notice/342907-2023/pdf,returned empty,2026-12-31,could_not_open
+zeng2022,https://repository.library.noaa.gov/view/noaa/58644/noaa_58644_DS1.pdf,abstract and Tables 3-4; second session: 403,2026-12-31,opened
+press_news,https://press-news.org/222072-biochar-from-energy-crops-could-remove-co2-at-9-60-per-ton-in-china.html,press account only; journal article not opened,2026-12-31,opened
+sylvera_q2,https://www.sylvera.com/blog/q2-2026-carbon-data-snapshot,ARR by rating,2026-12-31,opened
+sylvera_q3,https://www.sylvera.com/blog/q3-2026-carbon-data-snapshot,ARR by rating,2026-12-31,opened
+senken,https://www.senken.io/academy/carbon-credit-price,ARR range,2026-12-31,opened
+charm_tech,https://charmindustrial.com/resources/technology,"cites a study: $146/t at 1,000 units",2026-12-31,opened
+adm_final,https://www.osti.gov/servlets/purl/2315702,"final report DE-FE0001547, Table 1 (image, read by eye) and Table 2",2026-12-31,opened
+climefi,https://www.climefi.com/blog-posts/bioethanol-ccs-and-the-near-term-cdr-trade-off,"bioethanol median, issuance, tax credits; 14 Dec 2026",2026-12-31,opened
+climefi_index,https://www.climefi.com/resources/cdr-price-index,prices are indicative offers; numbers not shown,2026-12-31,opened
+gevo_q4,https://www.fool.com/earnings/call-transcripts/2026/03/05/gevo-gevo-q4-2025-earnings-call-transcript,voluntary price range; tax credits,2026-12-31,opened
+fs_h2,https://h2businessnews.com/fs-bioenergia-anuncia-la-primera-venta-futura-de-creditos-de-remocion-de-carbono-en-brasil/,average $150 per tonne of CO2; 30 Sept 2025,2026-12-31,opened
+fs_brasilenergia,https://brasilenergia.azurewebsites.net/brasilenergia/rio-oil-gas-energy-2026/fs-quer-comecar-operar-planta-de-beccs-ainda-este-ano,"$150; about 50,000 credits; BRL 552M",2026-12-31,opened
+orsted_press,https://industrydecarbonization.com/news/denmarks-ccs-strategy-deliver-or-pay.html,"DKK 8.2bn, 20 years, 430,000 t; about DKK 890",2026-12-31,opened
+nordic,https://perspectives.cc/wp-content/uploads/2026/03/Helsinki_bioCCS_workshop_paper-1.pdf,support covers part of cost; page 7,2026-12-31,opened
+senken_pdf,https://www.senken.io/reports/carbon-removal-prices-2026-2040-en.pdf,"page 13: multi-year biochar $80-120, citing Platts",2026-12-31,opened
+cop31,https://cop31tr.com/cdr-brief-issue-5-cdr-credits-supply-gaps-and-the-shape-of-the-market/,biomass storage about $74,2026-12-31,opened
+socdr,https://www.stateofcdr.org/asset/State-of-Carbon-Dioxide-Removal-Edition-3_June-2026.pdf,"Table 4.3, page 101",2026-12-31,opened
+csi,https://www.carbonsequestration-inc.com/02202024,"1,100 t at $126",2026-12-31,opened
+cdrfyi_graphyte,https://www.cdr.fyi/supplier/graphyte,"36,693 t delivered; under $100 cost claim",2026-12-31,opened
+c2x_repost,https://gulfpress.net/technology/microsoft-buys-3-6m-metric-tons-of-carbon-removal-from-bioenergy-plant/,"$30 million, 3.6M credits; unsupported",2026-12-31,opened
+c2x_original,https://techcrunch.com/?p=3075667,no price given,2026-12-31,opened
+dataintelo,https://dataintelo.com/report/mineralization-of-co2-in-concrete-market,"$40-85, no source named",2026-12-31,opened
+regreener,https://www.regreener.earth/blog/the-5-best-us-carbon-credit-projects-of-2026,"CarbonCure $50-120, includes avoided cement",2026-12-31,opened
+platts_biochar,https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/071125-asias-carbon-credit-developers-mull-industrial-biochar-price-cuts-to-boost-demand,403,2026-12-31,could_not_open
+ieefa,https://ieefa.org/fact-sheet-carbon-dioxide-removal,403,2026-12-31,could_not_open
+quest,https://open.alberta.ca/dataset/113f470b-7230-408b-a4f6-8e1917f4e608,"cost-per-tonne file, 403; fossil CO2",2026-12-31,could_not_open
+search,(web search summaries),rows tagged U: no page opened,2026-12-31,not opened

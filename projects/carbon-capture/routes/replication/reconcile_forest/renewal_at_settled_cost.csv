@@ -1,0 +1,46 @@
+first_cost_case,first_cost_usd_per_t,variant,real_discount_rate,fund_steward_never_fails_land_cost_as_in_note,fund_steward_never_fails_land_cost_scaled_up,share_stored_year_1000_if_steward_can_fail,usd_per_t_still_stored_with_failure_low,usd_per_t_still_stored_with_failure_high,any_at_or_below_20
+renewal note's own first cost (check),12.5,A rent land; losses replaced on new land,0,580,580,0.029,20000,20000,no
+renewal note's own first cost (check),12.5,A rent land; losses replaced on new land,0.02,44.3,44.3,0.029,1530,1530,no
+renewal note's own first cost (check),12.5,A rent land; losses replaced on new land,0.03,34.9,34.9,0.029,1200,1200,no
+renewal note's own first cost (check),12.5,B buy land; losses replaced on new land,0,422,422,0.029,14600,14600,no
+renewal note's own first cost (check),12.5,B buy land; losses replaced on new land,0.02,42.2,42.2,0.029,1460,1460,no
+renewal note's own first cost (check),12.5,B buy land; losses replaced on new land,0.03,35.5,35.5,0.029,1230,1230,no
+renewal note's own first cost (check),12.5,C buy land; lost forest regrows in place,0,144,144,0.029,4980,4980,no
+renewal note's own first cost (check),12.5,C buy land; lost forest regrows in place,0.02,28.3,28.3,0.029,978,978,no
+renewal note's own first cost (check),12.5,C buy land; lost forest regrows in place,0.03,26.3,26.3,0.029,908,908,no
+renewal note's own first cost (check),12.5,E buy land; losses replaced by stored fermentation CO2,0,83.4,83.4,0.675,123,123,no
+renewal note's own first cost (check),12.5,E buy land; losses replaced by stored fermentation CO2,0.02,40.2,40.2,0.675,59.6,59.6,no
+renewal note's own first cost (check),12.5,E buy land; losses replaced by stored fermentation CO2,0.03,35,35,0.675,51.8,51.8,no
+renewal note's own first cost (check),12.5,F buy land; everything moved to stored fermentation CO2 in year 50,0,79.5,79.5,0.835,95.2,95.2,no
+renewal note's own first cost (check),12.5,F buy land; everything moved to stored fermentation CO2 in year 50,0.02,48.6,48.6,0.835,58.2,58.2,no
+renewal note's own first cost (check),12.5,F buy land; everything moved to stored fermentation CO2 in year 50,0.03,40.7,40.7,0.835,48.7,48.7,no
+"paper case, settled",24.1,A rent land; losses replaced on new land,0,791,1200,0.029,27300,41600,no
+"paper case, settled",24.1,A rent land; losses replaced on new land,0.02,68.6,89.5,0.029,2370,3090,no
+"paper case, settled",24.1,A rent land; losses replaced on new land,0.03,55.9,70,0.029,1930,2420,no
+"paper case, settled",24.1,B buy land; losses replaced on new land,0,633,799,0.029,21900,27600,no
+"paper case, settled",24.1,B buy land; losses replaced on new land,0.02,66.6,84.3,0.029,2300,2910,no
+"paper case, settled",24.1,B buy land; losses replaced on new land,0.03,56.6,71.8,0.029,1960,2480,no
+"paper case, settled",24.1,C buy land; lost forest regrows in place,0,160,170,0.029,5510,5850,no
+"paper case, settled",24.1,C buy land; lost forest regrows in place,0.02,42.9,52.8,0.029,1480,1820,no
+"paper case, settled",24.1,C buy land; lost forest regrows in place,0.03,40.8,50.8,0.029,1410,1750,no
+"paper case, settled",24.1,E buy land; losses replaced by stored fermentation CO2,0,95,103,0.675,141,152,no
+"paper case, settled",24.1,E buy land; losses replaced by stored fermentation CO2,0.02,51.9,59.7,0.675,76.9,88.3,no
+"paper case, settled",24.1,E buy land; losses replaced by stored fermentation CO2,0.03,46.7,54.4,0.675,69.1,80.5,no
+"paper case, settled",24.1,F buy land; everything moved to stored fermentation CO2 in year 50,0,91.1,98.8,0.835,109,118,no
+"paper case, settled",24.1,F buy land; everything moved to stored fermentation CO2 in year 50,0.02,60.3,68,0.835,72.2,81.4,no
+"paper case, settled",24.1,F buy land; everything moved to stored fermentation CO2 in year 50,0.03,52.4,60.1,0.835,62.7,72,no
+"Acre, settled",63,A rent land; losses replaced on new land,0,1490,3280,0.029,51400,113000,no
+"Acre, settled",63,A rent land; losses replaced on new land,0.02,150,240,0.029,5160,8300,no
+"Acre, settled",63,A rent land; losses replaced on new land,0.03,126,187,0.029,4350,6460,no
+"Acre, settled",63,B buy land; losses replaced on new land,0,1330,2050,0.029,46000,70800,no
+"Acre, settled",63,B buy land; losses replaced on new land,0.02,147,224,0.029,5090,7750,no
+"Acre, settled",63,B buy land; losses replaced on new land,0.03,127,192,0.029,4380,6640,no
+"Acre, settled",63,C buy land; lost forest regrows in place,0,208,251,0.029,7180,8670,no
+"Acre, settled",63,C buy land; lost forest regrows in place,0.02,91.3,134,0.029,3150,4640,no
+"Acre, settled",63,C buy land; lost forest regrows in place,0.03,89.3,132,0.029,3080,4570,no
+"Acre, settled",63,E buy land; losses replaced by stored fermentation CO2,0,134,167,0.675,198,248,no
+"Acre, settled",63,E buy land; losses replaced by stored fermentation CO2,0.02,90.8,124,0.675,134,184,no
+"Acre, settled",63,E buy land; losses replaced by stored fermentation CO2,0.03,85.5,119,0.675,127,176,no
+"Acre, settled",63,F buy land; everything moved to stored fermentation CO2 in year 50,0,130,163,0.835,156,196,no
+"Acre, settled",63,F buy land; everything moved to stored fermentation CO2 in year 50,0.02,99.1,133,0.835,119,159,no
+"Acre, settled",63,F buy land; everything moved to stored fermentation CO2 in year 50,0.03,91.2,125,0.835,109,149,no

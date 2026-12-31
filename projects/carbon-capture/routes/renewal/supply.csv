@@ -1,0 +1,6 @@
+rule,top_site_cost_2020usd,average_expected_cost,discounted_t_basis_mt_per_y,physical_mt_per_y_30y_average,discounted_basis_at_20pct_uptake_assumed
+note: every site expected <= 20,4.35,12.5,41,61-86,8.19
+note: average expected <= 20,9.23,20,78.6,120-160,15.7
+second judgment: every site expected <= 20,1.18,15.5,6.71,9.9-14,1.34
+second judgment: average expected <= 20,2.36,20,13.4,20-28,2.68
+note: every site expected <= 5,none,,0,0,0

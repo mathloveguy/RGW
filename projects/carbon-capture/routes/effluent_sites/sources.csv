@@ -1,0 +1,41 @@
+key,url,what_was_read,date_opened,status
+mite_dm38,https://va.mite.gov.it/File/Documento/574322,"permit decree and technical opinion: soda-unit reagent table 2017, chloromethane and electrolysis HCl tables, outfall flows, sludge attack with HCl",2026-12-31,opened
+mite_ph,https://va.mite.gov.it/File/Documento/679794,"operator study of outfall pH: HCl dosing 33 %, limits 5.5-9.5, alkaline streams",2026-12-31,opened
+mite_2007a,https://va.mite.gov.it/File/Documento/267036,2007 non-technical summary; no acid split,2026-12-31,opened
+mite_2007b,https://va.mite.gov.it/File/Documento/267084,2007 process report; no acid split,2026-12-31,opened
+mite_564614,https://va.mite.gov.it/File/Documento/564614,permit update; no acid tonnage used,2026-12-31,opened (searched)
+mite_630653,https://va.mite.gov.it/File/Documento/630653,"2022 report; lists HCl as raw material, no tonnage",2026-12-31,opened (searched)
+mite_633575,https://va.mite.gov.it/File/Documento/633575,same,2026-12-31,opened (searched)
+mite_277496,https://va.mite.gov.it/File/Documento/277496,"404 (also 277497, 277498)",2026-12-31,could_not_open
+aughinish_eiar,https://www.pleanala.ie/publicaccess/EIAR-NIS/312146/EIAR/EIAR%20Main%20Text/EIAR%20(All%20Chapters).pdf,"sulphuric acid neutralisation, sludge recycle, 1250 m3/h limit, PIC water pH < 11.5; no acid tonnage",2026-12-31,opened
+epa_ie,https://epawebapp.epa.ie/ and https://leap.epa.ie/,refused (403) earlier in this study; search results pointing there were not fetched,2026-12-31,could_not_open
+ufcg_alunorte,https://hydro.com/globalassets/07-media/brasil-situation/documents/ufcg_auditoria_hydro-relatorio_assinado_en.pdf,sulphuric acid neutralisation pH 8-14 to 7.5-8; treated water 2017 flow; rainfall 2650 mm,2026-12-31,opened
+sgw_alunorte,https://www.hydro.com/globalassets/07-media/brasil-situation/documents/pj1333c5330_-sgw-environmental-review-report-updated-april-14.pdf,Table 3 pH 10.7 untreated; Table 4 aluminium 54.7 and 77 mg/L; water balance,2026-12-31,opened
+task_force,https://apublica.org/wp-content/uploads/2018/08/10.-internal-task-force-report.compressed.pdf,treatment area diagram with H2SO4 dosing; pH 6-9 limit,2026-12-31,opened
+ufpa_alunorte,https://repositorio.ufpa.br/bitstream/2011/11016/1/Dissertacao_AvaliacaoTratamentoEfluentes.pdf,untreated effluent sample pH 12.1,2026-12-31,opened
+ufpa_14326,https://www.repositorio.ufpa.br/bitstream/2011/14326/1/Dissertacao_Reducaocustosaumento.pdf,opened; unrelated packaging plant,2026-12-31,opened
+hydro_capacity,https://www.hydro.com/en/global/media/news/2020/new-water-treatment-system-starts-operations-in-alunorte/,"capacity 14,500 m3/h; no chemistry",2026-12-31,opened
+hydro_drp_old,https://drp.hydro.com/ and https://old.hydro.com/,host names did not resolve,2026-12-31,could_not_open
+xunta_res,https://ficheiros-web.xunta.gal/medio-ambiente/litoral/concesions/2026/CNC10-24-27-0001-resolucion-emisario-ALCOA.pdf,"San Ciprian outfall 1086 m, max 500 m3/h; no acid",2026-12-31,opened
+xunta_2017,https://www.xunta.gal/dog/Publicados/2017/20170420/AnuncioG0422-040417-0008_es.html,temporary higher flow and fluoride limits; no acid,2026-12-31,opened
+boe_search,https://www.boe.es/buscar/pdf/2026/BOE-A-2026-17287-consolidado.pdf,"Cantabria environmental law, not about the works",2026-12-31,opened
+solvay_emas,https://www.solvay.com/,"Torrelavega environmental statements: NOT fetched, the site refused an automated request earlier in this study; a person can open them",2026-12-31,not attempted
+nlwkn_nienburg,https://www.nlwkn.niedersachsen.de/download/175068/2._Aenderungsbescheid.pdf,unrelated industrial park,2026-12-31,opened
+mithapur_search,https://www.tatachemicals.com/,search results only; no acid dosing mentioned,2026-12-31,search snippet only
+gramercy_news,https://lailluminator.com/2025/11/25/refinery-discharge-river/,search summary only: high-pH discharges to the Mississippi,2026-12-31,search snippet only
+tateho,https://www.city.kitakyushu.lg.jp/files/000165542.pdf,seawater magnesium hydroxide works discharging to sea; search summary; no acid,2026-12-31,search snippet only
+premier_periclase,https://engineersireland.ie/Engineers-Journal/Mechanical/sintermagnesia-production-for-the-manufacturing-industry,search summary: spent seawater to Irish Sea; no acid,2026-12-31,search snippet only
+it_art101,https://brocardi.it/codice-dell-ambiente/parte-terza/sezione-ii/titolo-iii/capo-iii/art101.html,D.Lgs. 152/2006 art. 101(5): limits may not be met by diluting with water drawn only for that; search summary,2026-12-31,search snippet only
+epa_acid,https://www.epa.gov/system/files/documents/2023-03/Sulfuric%20Acid%20Supply%20Chain%20Profile.pdf,"direct water treatment < 1 % of US sulfuric acid use; this is the water sector, not works neutralising their own effluent",2026-12-31,opened
+acid_supply,https://news.metal.com/newscontent/103653178/,"search summary: smelter acid is involuntary, sulfur burning is not",2026-12-31,search snippet only
+puro,https://puro.earth/fees,fee tiers as copied in ../replication/effluent,2026-12-31,not re-opened
+aughinish_aa,https://www.pleanala.ie/publicaccess/EIAR-NIS/312146/Planning/Planning%20Documents/Reports%20in%20Support%20of%20the%20Appropriate%20Assessment%20Process.pdf,"PDF p.318 streams at pH 11-13; p.319 treated effluent 2018: 4,646,808 m3, soda 3,248 mg/L and 15,338 t, limit pH 6-9; p.101 and 108 volumes and soda 2014-2020; basis of soda not stated",2026-12-31,opened
+ebb_macoma,https://doi.org/10.3389/fenve.2025.1641277,US permit WA0991051 allows seawater below pH 9.8 into a mixing zone; pilot,2026-12-31,opened
+csprt_2018,https://www.ecologie.gouv.fr/sites/default/files/5_CR_CSPRT_20180213_approuv_membres_avis.pdf,"Gardanne: six-year exemption at pH 12.4 against 9.5 in the rules; CO2 chosen, 700 kg/h",2026-12-31,opened
+lukavac_2024,https://fmoit.gov.ba/wp-content/uploads/dokumenti/DOZVOLA-SSL-09.04.-NAJNOVIJA-FINAL.docx,"soda works overflow about 400 m3/h at pH 11.5, limit 6.5-9; permit requires neutralising with flue gas",2026-12-31,opened
+soda_ash_manual,https://environmentclearance.nic.in/writereaddata/Form-1A/HomeLinks/TGM_Soda%20Ash_160910_NK.pdf,Table 3-4: distiller waste alkalinity 7-20-80 kg CaO per t soda ash,2026-12-31,opened
+usgs_mcs_2026,https://pubs.usgs.gov/periodicals/mcs2026/,"world synthetic soda ash 52 Mt, alumina 150 Mt (2025)",2026-12-31,opened (two chapters)
+thomas_2026,https://doi.org/10.1021/acs.estlett.6c00081,abstract only: 11-32 Mt CO2/yr potential of alkaline industrial wastewater; full text refused,2026-12-31,abstract only
+cranston,https://www.mass.gov/,"about 1,200 t/yr sulfuric acid, ended; page refused",2026-12-31,search snippet only
+drogheda,"premier periclase press report, 1999","about 190,000 m3/day at pH about 11 sent to sea without acid; page refused",2026-12-31,search snippet only
+halifax,https://www.planetarytech.com/halifax-project-update/,search summary: alkalinity trial under an existing permit,2026-12-31,search snippet only

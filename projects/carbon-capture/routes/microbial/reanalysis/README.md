@@ -1,6 +1,112 @@
-# Field-level re-analysis of the microbial weathering trial (test M1): ready, not run
+# Field-level re-analysis of the microbial weathering trial (test M1): run, no registered verdict
 
-31 December 2026. AI work, not expert-reviewed, not a measurement. **There is no result yet.** The field data file has not been downloaded: downloading a file needs the owner's explicit approval under the session's rules, and none was available overnight. No estimate, interval or verdict for M1 exists.
+31 December 2026. AI work on the seller's own data (one season, 14 fields by the article's count), not expert-reviewed, not a new measurement. Everything down to the line "Written before the data were seen" was written after the data were seen. So was the last section, the check of the run.
+
+## Result
+
+**There is no registered verdict: not *go*, not *stop*, not *hold*.** The pre-registered script stopped on its own design check:
+
+> a field holds both treatments: use a within-field analysis instead
+
+Field ID `QT-PV`, which the record defines as one field, has 1 treated point (stratum A) and 3 untreated points (stratum B). The script compares treated fields with untreated fields, so it will not treat this one as two. The article's 8 treated and 6 control fields are only **13 distinct Field IDs**: its counts come out only if `QT-PV` is counted once in each arm. The file does not say whether these are two parts of one field or two fields. No registered estimate, bound, interval or cost exists.
+
+A second, exploratory analysis is in [`../fieldcheck/`](../fieldcheck/README.md); its frozen primary equals the two-unit row of the exploratory table below.
+
+The check was left in place. Getting past it means choosing the unit of analysis after seeing the data, which the registration does not allow.
+
+### What happened, in order
+
+1. **Unedited script** (md5 `5d8da9c1973bf892bf7d3e31d81bcb67`), checksum-matched file: stopped in `load()` with "need exactly one sheet with Field ID, Treatment, Delta CCE; found []". Exit 1, no CSV.
+2. **Cause:** the change is headed "Delta CCE (PH-PP)"; there is no separate sample table (both carbonate values sit in the point's row, under two "CCE (%)" headings); summary rows without field or treatment follow the 47 points.
+3. **Repair of `load()` only**, as the registration allows (diff below; md5 after `d1bd3be4db75e0fc2b86357306925a78`). No threshold, estimator or check changed.
+4. **Rerun:** 47 points read, 47 with a baseline, none skipped, change equal to post minus pre within the script's tolerance. Then the stop above. A second run printed the same text. No `results.csv`, `fields.csv`, `verdict.csv` or `ledger.csv` was written, so this folder adds no ledger row.
+
+Screen outputs are in `workspace/claude/dac5/m1/` (`registered_run.txt`, `registered_run_after_repair.txt`, `repeat_run.txt`).
+
+```diff
+     cce = {}                                       # sample ID -> CCE %
++    # Reader repair, 31 Dec 2026, after the first run stopped. Real layout: one row per point; "CCE (%)" is in that row
++    # twice (after Pre Plant ID and after Post Harvest ID); the change is headed "Delta CCE (PH-PP)"; summary rows follow.
+     for rows in wb.values():
++        for i, r in enumerate(rows):
++            h = {c: norm(r[c]) for c in sorted(r)}
++            if not {"pointid", "preplantid", "postharvestid", "deltaccephpp"} <= set(h.values()): continue
++            col = lambda n, after=0: next(c for c, v in h.items() if v == n and c > after)
++            r[col("deltaccephpp")] = "Delta CCE"
++            # the point block ends at the first row with no Point ID, Field ID and Treatment
++            del rows[next((j for j in range(i+1, len(rows)) if not any(rows[j].get(col(n)) for n in ("pointid", "fieldid", "treatment"))), len(rows)):]
++            for q in rows[i+1:]:
++                for c in (col("preplantid"), col("postharvestid")):
++                    k, x = q.get(c), num(q.get(col("cce", c)))
++                    if not k or x is None: continue
++                    if k in cce and abs(cce[k]-x) > 1e-9: sys.exit(f"sample ID {k} has two different CCE values.")
++                    cce[k] = x
++            break
++    for rows in wb.values():
+         for q in tables(rows, ["pointid", "cce"]):
+```
+
+With the data file in `data/`, the script exits 1; without it, as in a clone, it exits 0. `verify_all.py` lists this script in `known_stops.csv` and reports these as "stops by design" and "needs a data file"; neither counts as a failure.
+
+## Exploratory (not registered)
+
+Chosen after seeing the data. It applies the script's own functions to four ways of handling `QT-PV`; no model was added. It is not a verdict.
+
+**Article's point means: reproduced.** Treated 0.570 ± 0.172% CCE on 23 points (article 0.57 ± 0.17, 23); control 0.154 ± 0.099 on 24 (article 0.15 ± 0.10, 24). With points counted as independent the difference is 0.415%, or 7.4 t CO2/ha/y (95% 0.2 to 14.6, p = 0.044).
+
+**By field**, difference of unweighted field means, t CO2/ha/y (1% CCE = 17.84 t):
+
+| Handling of `QT-PV` | Fields T + C | Points T + C | Estimate | L90 | U90 | 95% interval | The rule would give |
+|---|---|---|---:|---:|---:|---|---|
+| Two units (article's counts) | 8 + 6 | 23 + 24 | 1.46 | -7.05 | 9.97 | -12.4 to 15.3 | hold |
+| Treated point dropped | 7 + 6 | 22 + 24 | 1.23 | -8.56 | 11.02 | -15.0 to 17.5 | hold |
+| Untreated points dropped | 8 + 5 | 23 + 21 | 1.95 | -6.81 | 10.71 | -12.3 to 16.2 | hold |
+| Whole field dropped | 7 + 5 | 22 + 21 | 1.72 | -8.27 | 11.71 | -14.7 to 18.2 | hold |
+
+With `QT-PV` as two units (the full script run on that relabelling, outputs in `workspace/claude/dac5/m1/exploratory/`):
+
+- 0.082% CCE; two-sided 90% interval -9.8 to 12.7 t; Welch p = 0.82; exact permutation p = 0.84.
+- Bootstrap of whole fields: 95% -9.6 to 13.2 t, one-sided lower bound -5.8.
+- Within-field correlation 0.65, design effect 2.40 (mean field size 3.16).
+- Leave one field out: estimate -2.7 (without `QT-UG`) to 4.8 (without `QT-RL`); L90 -9.7 to -3.3.
+- Starting carbonate: treated minus control 0.051% CCE (0.9 t); correlation of gain with baseline across fields -0.84; adjusted estimate 2.9 t, adjusted lower bound -2.4. The "explains the gain" clause does not fire, in this or the other three handlings.
+- Field-level standard error 6.2 t with 9.4 df (4.5 and 12 had been assumed). Chances of go / stop / hold at that error: true gain 0: 6 / 30 / 65%; 2: 10 / 20 / 70%; 4.8: 20 / 10 / 70%; 7.5: 33 / 4 / 62% (rounded; ignores the baseline clause).
+- The script's cost lines (parent note's inputs, since replaced): $49 central and $12.9 best-defensible per net t at 1.46 t; no removal at L90.
+
+The drop from 7.4 to 1.5 t comes from weighting each field equally: fields range from 1 to 8 points, and the single-point treated fields `QT-RL` (-1.10% CCE) and `QT-VE` (-0.60%) count as much as large ones.
+
+## What this outcome does and does not show
+
+- It does not close the case and does not support it. The position stands: no independent test has shown the effect.
+- The file does reproduce the article's point-level arithmetic.
+- In all four exploratory handlings the field-level comparison cannot tell zero from the article's 7.5 t/ha/y. That is exploratory and must not be quoted as the registered test's result.
+- Still untested: whether the carbonate is new or from silicate, a depth artefact, repeatability.
+
+## Reading under the new $20 expected-cost target
+
+Cost per net tonne is C/(gain × f - p) + fee ([microbe rebuild](../../replication/microbial/README.md), `replication.py`): C is cost per hectare and year, f the share kept, p process emissions, fee $0.27/t. So the yearly gain over untreated fields needed for $20 is (C/19.73 + p)/f [D]:
+
+| Prices | C, $/ha/y | f; p, t/ha/y | Gain needed, t CO2/ha/y |
+|---|---:|---|---:|
+| Central (0.2 Mha programme) | 94.19 [N] | 0.85; 0.003 | **5.6** |
+| Best (2 Mha programme) | 22.69 [N] | 0.95; 0.002 | **1.21** |
+
+The [conditions note](../../conditions/README.md) rounds the best-price figure to 1.2. **There are no registered numbers, so this test says nothing about either mark.** It does not show a gain of at least 1.21 t, and does not rule one out. The exploratory estimates (1.2-2.0) lie above the best-price mark and well below the central one, with intervals far wider than the gap between the marks; they cannot serve as an input distribution's evidence for a positive gain. An expected cost would also need weight on "no additional removal". An independent, exploratory analysis of the same file follows in [`../fieldcheck/`](../fieldcheck/).
+
+## Found in the workbook
+
+- `QT-PV` in both arms, as above. The yield sheet lists `QT-PV-B` as untreated, names 7 treated and 5 untreated fields, and has no treated `QT-PV` and no `QT-ZL`.
+- The yield sheet gives the year as 2012; the soil sheet gives 2022.
+- Bulk density is listed **per point** (1.25-1.5 g/cm3 seen), not only as an average as "What was learned" says below. There is one value per point, not one per date, so an equal-mass correction is still not possible from it.
+- The soil sheet's summary block carries the seller's calculation: a 0.415% CCE difference, 7.4 t CO2/ha, from point means.
+
+Data: [`data/ATTRIBUTION.md`](data/ATTRIBUTION.md).
+
+---
+
+# Written before the data were seen (registration record, unchanged)
+
+The sections below, including the plan, the decision rule, the earlier independent check and the cross-note findings, were written before the file was obtained. Statements such as "no result yet" and "not checked against the real workbook" refer to that time.
 
 ## What was learned
 
@@ -137,3 +243,14 @@ Merged Field ID cells, a split header, text in a number cell, "Untreated", flipp
 Cross-note audit. The files above are unchanged.
 
 - **Parent costs replaced.** The parent note's $62 and $8.3 are superseded ([microbe rebuild](../../replication/microbial/README.md)): no central cost, and about $17 (13.8-30) at best. The gain needed for $5 is about 5.1 t CO2/ha/y at best prices, not 4.8. The registered stop mark of 4.8 and the script are unchanged. A *go* would not show a route at $10 or less.
+
+## Independent check of the run (31 Dec 2026, second AI session)
+
+AI check, not expert review.
+
+- **Repair: confirmed as reader-only.** The original and current scripts differ only by the printed lines in `load()`. All 47 labelled rows are kept, and their labels and carbonate values match my separate reader. One side effect: rows below the data (here only the seller's summary) skip the stray-number check.
+- **Run: confirmed.** Same stop message, exit 1, no CSV.
+- **Exploratory table: confirmed.** A separate wrapper calls the script's own functions and restates the decision rule. My code reproduces all four estimates, bounds and 95% intervals. The two-unit row equals my [frozen estimate](../fieldcheck/frozen.csv).
+- **Leaving the check: right.** Relabelling `QT-PV` is a choice of analysis unit, not a reader repair. Removing the check alone would not have helped: the script would count 7 treated fields, not the required 8, and stop again. The registration did expect 8 and 6 fields, so two units is its closest reading. All four handlings would give *hold*.
+
+**Corrected:** the opening now covers this section. In the registration record, only the title and opening paragraph had been replaced.

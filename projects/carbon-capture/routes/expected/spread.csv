@@ -1,0 +1,38 @@
+key,unknown,expected_spread_halved,expected,expected_spread_doubled
+lime_dry,unlined spreading allowed,166,162,159
+lime_dry,lime would otherwise stay unused,149,162,186
+lime_wet,unlined spreading allowed,110,109,108
+lime_wet,lime would otherwise stay unused,99.9,109,125
+pool_dry,no liner required,330,332,328
+pool_dry,lime would otherwise stay unused,306,332,379
+pool_wet,no liner required,153,154,152
+pool_wet,lime would otherwise stay unused,142,154,176
+yard,working the heap allowed,330,331,333
+yard,lime is still fresh and unsold,290,331,412
+leach,uptake is additional,258,280,321
+leach,price level of all other lines,241,280,362
+film,"rest of the machine: 0 best, 1 central",244,244,244
+film,lime would otherwise stay unused,225,244,281
+inj1,"compression, USD/t",30.8,30.7,30.6
+inj1,"storage well, USD/t",30.8,30.7,30.6
+inj01,"storage well, USD/t",99.2,98.9,98.2
+inj01,"compression, USD/t",99.1,98.9,98.4
+inp1,"monitoring and registry in place, USD/t",9.46,9.76,10.5
+inp01,"monitoring and registry in place, USD/t",18.2,18.5,19.3
+slash,pile would really have been burned,78.8,85.2,98.4
+slash,carbon still buried after 100 years,87.3,85.2,84.6
+wood,carbon lost in 100 years,149,157,186
+wood,price level of all other lines,154,157,164
+char,price level of all other lines,152,150,149
+char,"methane, kg per t of char",149,150,155
+iron,added carbon sinks at all,255,140,87.1
+iron,price level of all other lines,129,140,171
+bio6,"plant and well cost, against Red Trail's",79.0,79.5,80.8
+bio6,which works,79.6,79.5,79.6
+biot,injection permit granted,80.3,80.3,80.4
+biot,"plant and well cost, against Red Trail's",79.2,80.3,82.6
+micro,prior on the effect: generous / planned / skeptical,278,1030,6400
+eff_ros,discharge consent: harsh consent 0/5 / settled 3/17 / generous consent 30/40,922,497,309
+eff20,"discharge consent: consent halved / settled 3/17 / consent doubled, leakage halved",413,360,316
+eff100,"discharge consent: consent halved / settled 3/17 / consent doubled, leakage halved",97.1,86.3,77.3
+eff200,"discharge consent: consent halved / settled 3/17 / consent doubled, leakage halved",53.7,48.4,43.7
