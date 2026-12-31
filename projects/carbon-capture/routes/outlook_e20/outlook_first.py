@@ -53,6 +53,37 @@ BETS = [
  ("Outdoor ageing of purchasable air-capture sorbents", "A", "$0.2M", "15 months", 15, "310"),
 ]
 
+# Judged again on 1 January 2027, after the later evidence. Percent; same event; 2030 was not judged before.
+# family: (2030: p20,p50,p100), (2035), (2040), one line of reason
+AGAIN = {
+ "1": ((.001, .005, .02), (.002, .02, .15), (.005, .05, .5),
+       "first large plant about 916, mature paper plant 289 only after some 2,900 plants, floor about 110 on paper"),
+ "2": ((.005, .02, .05), (.02, .1, .4), (.06, .4, 1.5),
+       "first plants cost far more than models, and no idle lime was found to feed the cheapest design"),
+ "3": ((.05, 8, 94), (.2, 35, 95), (.5, 48, 97),
+       "only two unbuilt sites are near 47-48 and their permits are open; ADM's own report supports about 75 today; no design reaches 20"),
+ "4": ((.005, .03, .1), (.03, .15, .5), (.1, .5, 1.5),
+       "100 needs about 152,000 t of alkali a year at one works, 20 about 1.06 Mt; largest that might be released 48,400; no lasting consent on record; no idle lime"),
+ "5": ((.005, .03, .2), (.05, .3, 1.5), (.2, 1.2, 5),
+       "the microbe trial has about a 4% chance of about 67, not run or funded; a success still has to be scaled"),
+ "6": ((.003, .02, .1), (.03, .2, 1.2), (.15, .9, 4), "stay: none of the later notes re-prices it"),
+ "7": ((.1, 2, 25), (.3, 6, 46), (.8, 12, 62),
+       "char from sugar-mill boilers 134, small plants; slash 85 or 72 with best design, still no burial site"),
+ "7A": ((.003, .05, .3), (.03, .4, 2.5), (.1, 1.2, 5.5),
+        "slurry at a real Kansas site 840 with 1,000-year storage unproven, not the 173 used before"),
+ "8": ((.01, .04, .1), (.1, .4, .8), (.6, 2, 3.5), "stay: still research only, nothing new"),
+ "9": ((3, 40, 84), (7, 52, 88), (10, 60, 91),
+       "best design on documented land 58 (42-82), 30-33 with no clearing; real programmes 77-92 if payment stops; only modeled land with no site comes near 20"),
+ "10": ((.02, .15, .7), (.15, 1.1, 5.5), (.5, 3.7, 14), "union of the class A air rows"),
+ "11": ((.07, 8.1, 94), (.3, 36, 95.2), (.95, 50, 97.3), "union of rows 3 and 10"),
+}
+EVEN_AGAIN = {"Class A from ambient air": (330, 240), "Class A including plant-captured carbon": (57, 50), "Class C": (49, 44)}
+BETS_AGAIN = [("Alkaline-stream search, then consent", .6, .1, "about 1% to find a works, about 12% for lasting consent"),
+              ("Biochar 1,000-year share", 20, 20, "stay"),
+              ("Thick organic waste down deep wells", 10, 6, "Kansas slurry came out at 840 with class unproven"),
+              ("Shared wells and plain compression", 25, 15, "sharing wells and dropping liquefaction save little; it leaves about 47, not 37"),
+              ("Outdoor ageing of sorbents", 15, 15, "stay; its 310 is a mature paper plant, not a plant built today")]
+
 def write(name, header, rows):
     with open(os.path.join(HERE, name), "w", newline="") as f:
         w = csv.writer(f, lineterminator="\n"); w.writerow(header); w.writerows(rows)
@@ -72,8 +103,37 @@ def check():
     for a, b in EVEN.values():
         assert b <= a
 
+def check_again():
+    for k, (a, b, c, _) in AGAIN.items():
+        for p in (a, b, c):
+            assert 0 <= p[0] <= p[1] <= p[2] <= 100, k
+        assert all(x <= y <= z for x, y, z in zip(a, b, c)), k
+    for u, members in UNIONS.items():
+        for col in range(3):
+            for i in range(3):
+                m = [AGAIN[x][col][i] for x in members]
+                assert max(m) <= AGAIN[u][col][i] <= sum(m) + 1e-9, (u, col, i)
+    assert all(x <= y for col in range(3) for x, y in zip(AGAIN["7A"][col], AGAIN["7"][col]))
+
+def earlier():
+    """The first model's chances as they stood after round 2."""
+    old = {(k, y, t): p for k, (_, _, a, b, _) in P.items() for y, ps in zip(YEARS, (a, b)) for t, p in zip(LEVELS, ps)}
+    with open(os.path.join(HERE, "round2_first.csv"), newline="", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            old[r["family"], int(r["year"]), int(r["threshold_usd"])] = float(r["first_round2_percent"])
+    return old
+
 def main():
-    check()
+    check(); check_again()
+    old = earlier()
+    write("rejudged_first.csv", ["family", "name", "storage_class", "year", "threshold_usd", "earlier_percent", "new_percent", "reason_judgment"],
+          [[k, P[k][0], P[k][1], y, t, old.get((k, y, t), "not judged"), p, why] for k, (a, b, c, why) in AGAIN.items()
+           for y, ps in zip((2030,) + YEARS, (a, b, c)) for t, p in zip(LEVELS, ps)])
+    with open(os.path.join(HERE, "round2_even_odds_first.csv"), newline="", encoding="utf-8") as f:
+        ev = {(r["group"], int(r["year"])): r["usd_per_net_t"] for r in csv.DictReader(f)}
+    write("rejudged_first_other.csv", ["item", "unit", "earlier", "new", "reason_judgment"],
+          [[f"even odds, {g}, {y}", "usd_per_net_t", ev[g, y], v, "follows the new chances"] for g, vs in EVEN_AGAIN.items() for y, v in zip(YEARS, vs)]
+          + [["bet: " + b, "percent", o, n, w] for b, o, n, w in BETS_AGAIN])
     write("judgment_first.csv", ["family", "name", "storage_class", "year", "threshold_usd", "probability_percent", "basis"],
           [[k, n, c, y, t, p, basis] for k, (n, c, a, b, basis) in P.items()
            for y, ps in zip(YEARS, (a, b)) for t, p in zip(LEVELS, ps)])
@@ -87,7 +147,11 @@ def main():
         ["amine central 371 less sorbent saving 78.9-18.3", round(371 - (78.9 - 18.3))],
         ["biochar 150 if 70% (assumed) is stable", round(150 / .7)],
         ["site found 3% times consent 20%, percent", round(3 * .2, 1)]])
-    print("coherent; wrote judgment_first.csv, even_odds.csv, bets.csv, arithmetic.csv")
+    # quoted from the second model's earlier judgment (round 2 discussion of the two disputes); not re-judged
+    write("fewer_costs_second.csv", ["family", "question", "chance_percent", "whose", "status", "rule"], [
+        ["3", "Plant-captured CO2 at or below $50 by 2035", 92, "second model", "earlier judgment, not re-judged", "fewer costs counted: capture, compression and storage only"],
+        ["9", "Forest regrowth at or below $20 by 2035", 65, "second model", "earlier judgment, not re-judged", "fewer costs counted: programme-style costs, no discounting"]])
+    print("coherent; wrote judgment_first.csv, even_odds.csv, bets.csv, arithmetic.csv, rejudged_first.csv, rejudged_first_other.csv, fewer_costs_second.csv")
 
 if __name__ == "__main__":
     main()

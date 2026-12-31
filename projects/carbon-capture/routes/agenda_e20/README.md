@@ -190,6 +190,7 @@ The order mostly survives. For durable removal from air the lime search stays fi
 Cross-note audit. The files above are unchanged.
 
 - (1 Jan 2027 session) **Capture machines now have an expected cost.** With failures counted, a first large plant today is about $916 per net tonne (checker's variants $750-1,070), a mature plant on paper about $289, and by 2035 about $820 ($600-910). Earlier machine figures here are modeled costs without failures, or coarse ([machine note](../machines_e20/README.md)).
+- (1 Jan 2027 session) **Outlook chances re-judged, lower (first / second model).** By 2035, air at $20 / $50 / $100 is now 0.15 / 0.4, 1.1 / 2 and 5.5 / 9 %, not 0.35 / 0.7, 2.4 / 4 and 9 / 14; ethanol and other plant-captured at $50 is 35 / 55 %, not 42 / 60; durable biomass at $100 is 46 / 33 %; forest at $50 is 52 / 70 %, not 75 / 85. Even odds for air is $330 / 350, not $230 ([re-judged outlook](../outlook_e20/README.md#re-judged-after-the-later-evidence-1-jan-2027-first-model); [second model](../outlook_e20/reasons_second.md)).
 
 ## Update after the desk searches (1 Jan 2027)
 

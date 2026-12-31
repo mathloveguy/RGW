@@ -1,0 +1,109 @@
+family,name,storage_class,year,threshold_usd,earlier_percent,new_percent,reason_judgment
+1,"Machines, underground storage",A,2030,20,not judged,0.001,"first large plant about 916, mature paper plant 289 only after some 2,900 plants, floor about 110 on paper"
+1,"Machines, underground storage",A,2030,50,not judged,0.005,"first large plant about 916, mature paper plant 289 only after some 2,900 plants, floor about 110 on paper"
+1,"Machines, underground storage",A,2030,100,not judged,0.02,"first large plant about 916, mature paper plant 289 only after some 2,900 plants, floor about 110 on paper"
+1,"Machines, underground storage",A,2035,20,0.005,0.002,"first large plant about 916, mature paper plant 289 only after some 2,900 plants, floor about 110 on paper"
+1,"Machines, underground storage",A,2035,50,0.05,0.02,"first large plant about 916, mature paper plant 289 only after some 2,900 plants, floor about 110 on paper"
+1,"Machines, underground storage",A,2035,100,0.5,0.15,"first large plant about 916, mature paper plant 289 only after some 2,900 plants, floor about 110 on paper"
+1,"Machines, underground storage",A,2040,20,0.02,0.005,"first large plant about 916, mature paper plant 289 only after some 2,900 plants, floor about 110 on paper"
+1,"Machines, underground storage",A,2040,50,0.2,0.05,"first large plant about 916, mature paper plant 289 only after some 2,900 plants, floor about 110 on paper"
+1,"Machines, underground storage",A,2040,100,2,0.5,"first large plant about 916, mature paper plant 289 only after some 2,900 plants, floor about 110 on paper"
+2,"Machines or passive contactors, mineral or bicarbonate storage",A,2030,20,not judged,0.005,"first plants cost far more than models, and no idle lime was found to feed the cheapest design"
+2,"Machines or passive contactors, mineral or bicarbonate storage",A,2030,50,not judged,0.02,"first plants cost far more than models, and no idle lime was found to feed the cheapest design"
+2,"Machines or passive contactors, mineral or bicarbonate storage",A,2030,100,not judged,0.05,"first plants cost far more than models, and no idle lime was found to feed the cheapest design"
+2,"Machines or passive contactors, mineral or bicarbonate storage",A,2035,20,0.03,0.02,"first plants cost far more than models, and no idle lime was found to feed the cheapest design"
+2,"Machines or passive contactors, mineral or bicarbonate storage",A,2035,50,0.2,0.1,"first plants cost far more than models, and no idle lime was found to feed the cheapest design"
+2,"Machines or passive contactors, mineral or bicarbonate storage",A,2035,100,0.8,0.4,"first plants cost far more than models, and no idle lime was found to feed the cheapest design"
+2,"Machines or passive contactors, mineral or bicarbonate storage",A,2040,20,0.1,0.06,"first plants cost far more than models, and no idle lime was found to feed the cheapest design"
+2,"Machines or passive contactors, mineral or bicarbonate storage",A,2040,50,0.7,0.4,"first plants cost far more than models, and no idle lime was found to feed the cheapest design"
+2,"Machines or passive contactors, mineral or bicarbonate storage",A,2040,100,2.5,1.5,"first plants cost far more than models, and no idle lime was found to feed the cheapest design"
+3,"Plant-captured point-source CO2, underground (not air capture)",A,2030,20,not judged,0.05,only two unbuilt sites are near 47-48 and their permits are open; ADM's own report supports about 75 today; no design reaches 20
+3,"Plant-captured point-source CO2, underground (not air capture)",A,2030,50,not judged,8,only two unbuilt sites are near 47-48 and their permits are open; ADM's own report supports about 75 today; no design reaches 20
+3,"Plant-captured point-source CO2, underground (not air capture)",A,2030,100,not judged,94,only two unbuilt sites are near 47-48 and their permits are open; ADM's own report supports about 75 today; no design reaches 20
+3,"Plant-captured point-source CO2, underground (not air capture)",A,2035,20,0.4,0.2,only two unbuilt sites are near 47-48 and their permits are open; ADM's own report supports about 75 today; no design reaches 20
+3,"Plant-captured point-source CO2, underground (not air capture)",A,2035,50,42.0,35,only two unbuilt sites are near 47-48 and their permits are open; ADM's own report supports about 75 today; no design reaches 20
+3,"Plant-captured point-source CO2, underground (not air capture)",A,2035,100,92,95,only two unbuilt sites are near 47-48 and their permits are open; ADM's own report supports about 75 today; no design reaches 20
+3,"Plant-captured point-source CO2, underground (not air capture)",A,2040,20,1.0,0.5,only two unbuilt sites are near 47-48 and their permits are open; ADM's own report supports about 75 today; no design reaches 20
+3,"Plant-captured point-source CO2, underground (not air capture)",A,2040,50,55.0,48,only two unbuilt sites are near 47-48 and their permits are open; ADM's own report supports about 75 today; no design reaches 20
+3,"Plant-captured point-source CO2, underground (not air capture)",A,2040,100,95,97,only two unbuilt sites are near 47-48 and their permits are open; ADM's own report supports about 75 today; no design reaches 20
+4,Waste alkalinity,A,2030,20,not judged,0.005,"100 needs about 152,000 t of alkali a year at one works, 20 about 1.06 Mt; largest that might be released 48,400; no lasting consent on record; no idle lime"
+4,Waste alkalinity,A,2030,50,not judged,0.03,"100 needs about 152,000 t of alkali a year at one works, 20 about 1.06 Mt; largest that might be released 48,400; no lasting consent on record; no idle lime"
+4,Waste alkalinity,A,2030,100,not judged,0.1,"100 needs about 152,000 t of alkali a year at one works, 20 about 1.06 Mt; largest that might be released 48,400; no lasting consent on record; no idle lime"
+4,Waste alkalinity,A,2035,20,0.2,0.03,"100 needs about 152,000 t of alkali a year at one works, 20 about 1.06 Mt; largest that might be released 48,400; no lasting consent on record; no idle lime"
+4,Waste alkalinity,A,2035,50,1,0.15,"100 needs about 152,000 t of alkali a year at one works, 20 about 1.06 Mt; largest that might be released 48,400; no lasting consent on record; no idle lime"
+4,Waste alkalinity,A,2035,100,2.5,0.5,"100 needs about 152,000 t of alkali a year at one works, 20 about 1.06 Mt; largest that might be released 48,400; no lasting consent on record; no idle lime"
+4,Waste alkalinity,A,2040,20,0.6,0.1,"100 needs about 152,000 t of alkali a year at one works, 20 about 1.06 Mt; largest that might be released 48,400; no lasting consent on record; no idle lime"
+4,Waste alkalinity,A,2040,50,2.5,0.5,"100 needs about 152,000 t of alkali a year at one works, 20 about 1.06 Mt; largest that might be released 48,400; no lasting consent on record; no idle lime"
+4,Waste alkalinity,A,2040,100,7.0,1.5,"100 needs about 152,000 t of alkali a year at one works, 20 about 1.06 Mt; largest that might be released 48,400; no lasting consent on record; no idle lime"
+5,Rock weathering on land,A if shown,2030,20,not judged,0.005,"the microbe trial has about a 4% chance of about 67, not run or funded; a success still has to be scaled"
+5,Rock weathering on land,A if shown,2030,50,not judged,0.03,"the microbe trial has about a 4% chance of about 67, not run or funded; a success still has to be scaled"
+5,Rock weathering on land,A if shown,2030,100,not judged,0.2,"the microbe trial has about a 4% chance of about 67, not run or funded; a success still has to be scaled"
+5,Rock weathering on land,A if shown,2035,20,0.1,0.05,"the microbe trial has about a 4% chance of about 67, not run or funded; a success still has to be scaled"
+5,Rock weathering on land,A if shown,2035,50,0.5,0.3,"the microbe trial has about a 4% chance of about 67, not run or funded; a success still has to be scaled"
+5,Rock weathering on land,A if shown,2035,100,2.0,1.5,"the microbe trial has about a 4% chance of about 67, not run or funded; a success still has to be scaled"
+5,Rock weathering on land,A if shown,2040,20,0.3,0.2,"the microbe trial has about a 4% chance of about 67, not run or funded; a success still has to be scaled"
+5,Rock weathering on land,A if shown,2040,50,1.7,1.2,"the microbe trial has about a 4% chance of about 67, not run or funded; a success still has to be scaled"
+5,Rock weathering on land,A if shown,2040,100,6.0,5,"the microbe trial has about a 4% chance of about 67, not run or funded; a success still has to be scaled"
+6,Ocean alkalinity and electrochemical,A,2030,20,not judged,0.003,stay: none of the later notes re-prices it
+6,Ocean alkalinity and electrochemical,A,2030,50,not judged,0.02,stay: none of the later notes re-prices it
+6,Ocean alkalinity and electrochemical,A,2030,100,not judged,0.1,stay: none of the later notes re-prices it
+6,Ocean alkalinity and electrochemical,A,2035,20,0.03,0.03,stay: none of the later notes re-prices it
+6,Ocean alkalinity and electrochemical,A,2035,50,0.2,0.2,stay: none of the later notes re-prices it
+6,Ocean alkalinity and electrochemical,A,2035,100,1.2,1.2,stay: none of the later notes re-prices it
+6,Ocean alkalinity and electrochemical,A,2040,20,0.15,0.15,stay: none of the later notes re-prices it
+6,Ocean alkalinity and electrochemical,A,2040,50,0.9,0.9,stay: none of the later notes re-prices it
+6,Ocean alkalinity and electrochemical,A,2040,100,4,4,stay: none of the later notes re-prices it
+7,"Biomass made durable, any class",mostly B,2030,20,not judged,0.1,"char from sugar-mill boilers 134, small plants; slash 85 or 72 with best design, still no burial site"
+7,"Biomass made durable, any class",mostly B,2030,50,not judged,2,"char from sugar-mill boilers 134, small plants; slash 85 or 72 with best design, still no burial site"
+7,"Biomass made durable, any class",mostly B,2030,100,not judged,25,"char from sugar-mill boilers 134, small plants; slash 85 or 72 with best design, still no burial site"
+7,"Biomass made durable, any class",mostly B,2035,20,0.5,0.3,"char from sugar-mill boilers 134, small plants; slash 85 or 72 with best design, still no burial site"
+7,"Biomass made durable, any class",mostly B,2035,50,8,6,"char from sugar-mill boilers 134, small plants; slash 85 or 72 with best design, still no burial site"
+7,"Biomass made durable, any class",mostly B,2035,100,50,46,"char from sugar-mill boilers 134, small plants; slash 85 or 72 with best design, still no burial site"
+7,"Biomass made durable, any class",mostly B,2040,20,1.2,0.8,"char from sugar-mill boilers 134, small plants; slash 85 or 72 with best design, still no burial site"
+7,"Biomass made durable, any class",mostly B,2040,50,15,12,"char from sugar-mill boilers 134, small plants; slash 85 or 72 with best design, still no burial site"
+7,"Biomass made durable, any class",mostly B,2040,100,65,62,"char from sugar-mill boilers 134, small plants; slash 85 or 72 with best design, still no burial site"
+7A,Class A part of family 7: slurry or bio-oil injection,A,2030,20,not judged,0.003,"slurry at a real Kansas site 840 with 1,000-year storage unproven, not the 173 used before"
+7A,Class A part of family 7: slurry or bio-oil injection,A,2030,50,not judged,0.05,"slurry at a real Kansas site 840 with 1,000-year storage unproven, not the 173 used before"
+7A,Class A part of family 7: slurry or bio-oil injection,A,2030,100,not judged,0.3,"slurry at a real Kansas site 840 with 1,000-year storage unproven, not the 173 used before"
+7A,Class A part of family 7: slurry or bio-oil injection,A,2035,20,0.05,0.03,"slurry at a real Kansas site 840 with 1,000-year storage unproven, not the 173 used before"
+7A,Class A part of family 7: slurry or bio-oil injection,A,2035,50,0.7,0.4,"slurry at a real Kansas site 840 with 1,000-year storage unproven, not the 173 used before"
+7A,Class A part of family 7: slurry or bio-oil injection,A,2035,100,4,2.5,"slurry at a real Kansas site 840 with 1,000-year storage unproven, not the 173 used before"
+7A,Class A part of family 7: slurry or bio-oil injection,A,2040,20,0.15,0.1,"slurry at a real Kansas site 840 with 1,000-year storage unproven, not the 173 used before"
+7A,Class A part of family 7: slurry or bio-oil injection,A,2040,50,1.8,1.2,"slurry at a real Kansas site 840 with 1,000-year storage unproven, not the 173 used before"
+7A,Class A part of family 7: slurry or bio-oil injection,A,2040,100,8,5.5,"slurry at a real Kansas site 840 with 1,000-year storage unproven, not the 173 used before"
+8,Ocean biology,B at most,2030,20,not judged,0.01,"stay: still research only, nothing new"
+8,Ocean biology,B at most,2030,50,not judged,0.04,"stay: still research only, nothing new"
+8,Ocean biology,B at most,2030,100,not judged,0.1,"stay: still research only, nothing new"
+8,Ocean biology,B at most,2035,20,0.1,0.1,"stay: still research only, nothing new"
+8,Ocean biology,B at most,2035,50,0.4,0.4,"stay: still research only, nothing new"
+8,Ocean biology,B at most,2035,100,0.8,0.8,"stay: still research only, nothing new"
+8,Ocean biology,B at most,2040,20,0.6,0.6,"stay: still research only, nothing new"
+8,Ocean biology,B at most,2040,50,2,2,"stay: still research only, nothing new"
+8,Ocean biology,B at most,2040,100,3.5,3.5,"stay: still research only, nothing new"
+9,Forest regrowth,C,2030,20,not judged,3,"best design on documented land 58 (42-82), 30-33 with no clearing; real programmes 77-92 if payment stops; only modeled land with no site comes near 20"
+9,Forest regrowth,C,2030,50,not judged,40,"best design on documented land 58 (42-82), 30-33 with no clearing; real programmes 77-92 if payment stops; only modeled land with no site comes near 20"
+9,Forest regrowth,C,2030,100,not judged,84,"best design on documented land 58 (42-82), 30-33 with no clearing; real programmes 77-92 if payment stops; only modeled land with no site comes near 20"
+9,Forest regrowth,C,2035,20,18.0,7,"best design on documented land 58 (42-82), 30-33 with no clearing; real programmes 77-92 if payment stops; only modeled land with no site comes near 20"
+9,Forest regrowth,C,2035,50,75.0,52,"best design on documented land 58 (42-82), 30-33 with no clearing; real programmes 77-92 if payment stops; only modeled land with no site comes near 20"
+9,Forest regrowth,C,2035,100,92,88,"best design on documented land 58 (42-82), 30-33 with no clearing; real programmes 77-92 if payment stops; only modeled land with no site comes near 20"
+9,Forest regrowth,C,2040,20,25.0,10,"best design on documented land 58 (42-82), 30-33 with no clearing; real programmes 77-92 if payment stops; only modeled land with no site comes near 20"
+9,Forest regrowth,C,2040,50,80.0,60,"best design on documented land 58 (42-82), 30-33 with no clearing; real programmes 77-92 if payment stops; only modeled land with no site comes near 20"
+9,Forest regrowth,C,2040,100,95,91,"best design on documented land 58 (42-82), 30-33 with no clearing; real programmes 77-92 if payment stops; only modeled land with no site comes near 20"
+10,"ANY class A route from ambient air (1, 2, 4, 5, 6, 7A)",A,2030,20,not judged,0.02,union of the class A air rows
+10,"ANY class A route from ambient air (1, 2, 4, 5, 6, 7A)",A,2030,50,not judged,0.15,union of the class A air rows
+10,"ANY class A route from ambient air (1, 2, 4, 5, 6, 7A)",A,2030,100,not judged,0.7,union of the class A air rows
+10,"ANY class A route from ambient air (1, 2, 4, 5, 6, 7A)",A,2035,20,0.35,0.15,union of the class A air rows
+10,"ANY class A route from ambient air (1, 2, 4, 5, 6, 7A)",A,2035,50,2.4,1.1,union of the class A air rows
+10,"ANY class A route from ambient air (1, 2, 4, 5, 6, 7A)",A,2035,100,9,5.5,union of the class A air rows
+10,"ANY class A route from ambient air (1, 2, 4, 5, 6, 7A)",A,2040,20,1.1,0.5,union of the class A air rows
+10,"ANY class A route from ambient air (1, 2, 4, 5, 6, 7A)",A,2040,50,5.5,3.7,union of the class A air rows
+10,"ANY class A route from ambient air (1, 2, 4, 5, 6, 7A)",A,2040,100,22.0,14,union of the class A air rows
+11,Any class A route including plant-captured carbon (10 plus 3),A,2030,20,not judged,0.07,union of rows 3 and 10
+11,Any class A route including plant-captured carbon (10 plus 3),A,2030,50,not judged,8.1,union of rows 3 and 10
+11,Any class A route including plant-captured carbon (10 plus 3),A,2030,100,not judged,94,union of rows 3 and 10
+11,Any class A route including plant-captured carbon (10 plus 3),A,2035,20,0.7,0.3,union of rows 3 and 10
+11,Any class A route including plant-captured carbon (10 plus 3),A,2035,50,43.0,36,union of rows 3 and 10
+11,Any class A route including plant-captured carbon (10 plus 3),A,2035,100,93,95.2,union of rows 3 and 10
+11,Any class A route including plant-captured carbon (10 plus 3),A,2040,20,2.0,0.95,union of rows 3 and 10
+11,Any class A route including plant-captured carbon (10 plus 3),A,2040,50,57.0,50,union of rows 3 and 10
+11,Any class A route including plant-captured carbon (10 plus 3),A,2040,100,96,97.3,union of rows 3 and 10

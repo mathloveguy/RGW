@@ -1,21 +1,21 @@
 # How likely is $20, $50 or $100 a tonne by 2035 and 2040?
 
-> **1 January 2027, later finding:** the chances below were judged on older figures and not re-judged: forest is now about $58 (best design), Rosignano $605, and the search for a very large alkali-destroying works found none ([standing note](../standing_e20/README.md); [consent note](../consent_e20/README.md); [alkali bound](../alkali_bound/README.md)). Details are in dated lines at the end of this note.
+**These are the judgments of two AI models. They are not evidence or calculations, and no expert has reviewed them.** 31 December 2026 to 1 January 2027.
 
-**These are the judgments of two AI models, made independently, then shown to each other once. They are not calculations, and no expert has reviewed them.** 31 December 2026 to 1 January 2027.
+**Both models judge durable removal from ordinary air at $20 a tonne very unlikely: about 0.5% and 1.6% by 2040** (earlier 1.1% and 2.5%), and 0.15% and 0.4% by 2035 (earlier 0.35% and 0.7%).
 
-**Both models judge durable removal from ordinary air at $20 a tonne very unlikely: 0.35% and 0.7% by 2035, 1.1% and 2.5% by 2040.**
-
-Chance that at least one real operation of 100,000 net tonnes a year meets the cost, **first model / second model**, after round 2:
+Judged chance that at least one real operation of 100,000 net tonnes a year meets the cost, **first model / second model**. Bold is current, judged separately on 1 January 2027; brackets hold the earlier figures, given after each had seen the other's first answers.
 
 | | $20 | $50 | $100 |
 |---|---:|---:|---:|
-| **From ordinary air, 1,000 years or more** (row 10), 2035 | 0.35 / 0.7% | 2.4 / 4% | 9 / 14% |
-| by 2040 | 1.1 / 2.5% | 5.5 / 10% | 22 / 30% |
-| **Same, plus plant-captured CO2** (row 11), 2035 | 0.7 / 1.5% | 43 / 61% | 93 / 98% |
-| by 2040 | 2 / 4.3% | 57 / 73% | 96 / 99.2% |
-| **Forest regrowth, decades only** (row 9), 2035 | 18 / 30% | 75 / 85% | 92 / 97% |
-| by 2040 | 25 / 38% | 80 / 90% | 95 / 98% |
+| **From ordinary air, 1,000 years or more** (row 10), 2035 | **0.15 / 0.4%** (0.35 / 0.7%) | **1.1 / 2%** (2.4 / 4%) | **5.5 / 9%** (9 / 14%) |
+| by 2040 | **0.5 / 1.6%** (1.1 / 2.5%) | **3.7 / 7%** (5.5 / 10%) | **14 / 25%** (22 / 30%) |
+| **Plant-captured CO2,** 1,000 years or more, not air capture (row 3), 2035 | **0.2 / 0.3%** (0.4 / 0.8%) | **35 / 55%** (42 / 60%) | **95 / 98%** (92 / 98%) |
+| by 2040 | **0.5 / 1%** (1 / 2%) | **48 / 68%** (55 / 72%) | **97 / 99%** (95 / 99%) |
+| **Forest regrowth, decades only** (row 9), 2035 | **7 / 14%** (18 / 30%) | **52 / 70%** (75 / 85%) | **88 / 93%** (92 / 97%) |
+| by 2040 | **10 / 20%** (25 / 38%) | **60 / 78%** (80 / 90%) | **91 / 95%** (95 / 98%) |
+
+Later evidence lowered almost every chance: [forest](../standing_e20/README.md) is about $58 at best, the best documented [wastewater site](../consent_e20/README.md) about $605, and a [first large machine](../machines_e20/README.md) about $916. The [comparison](#both-re-judgments-side-by-side-compared-once-1-jan-2027) and the first model's [reasons](#re-judged-after-the-later-evidence-1-jan-2027-first-model) are at the end. **The sections between show the earlier judgments.**
 
 **Both agree:**
 - Even $100 for durable removal from air is well under even odds by 2040.
@@ -23,12 +23,14 @@ Chance that at least one real operation of 100,000 net tonnes a year meets the c
 - Forest regrowth is the likeliest to reach $20, but it stores carbon only for decades.
 
 **Still disputed:**
-- **Plant-captured CO2 at $50 by 2035:** 42% (first) against 60% (second).
-- **Any forest project at $20 by 2035:** 18% against 30%.
+- **Plant-captured CO2 at $50 by 2035:** 35% (first) against 55% (second); earlier 42% and 60%.
+- **Any forest project at $20 by 2035:** 7% against 14%; earlier 18% and 30%.
 
 **The event:** by the end of the year named, the operation's true all-in cost, published or not, is at or below the mark. Costs are 2025 dollars per net tonne, before subsidies, credits and product income. Storage classes: A is 1,000 years or more, B 100-1,000, C under 100.
 
 ## The two disputes
+
+*Written with the earlier judgments; the current gaps are above.*
 
 The gap is not about which costs count. Both models include monitoring, registry fee, overhead, the 7.5% yearly capital charge and losses; forest also carries land rent, displaced farming and tonnes discounted at 7.5%.
 
@@ -39,17 +41,17 @@ If fewer costs counted, the second model would say about 92% for plant-captured 
 
 ## Even-odds costs
 
-The cost at which each model would bet even odds that such an operation exists, $ per net tonne. The second model did not restate its figures in round 2, so its round-2 chances may imply higher ones.
+The cost at which each model would bet even odds that such an operation exists, $ per net tonne. Judgment. The last two columns are current.
 
-| | First, round 1: 2035 / 2040 | First, round 2 | Second, round 1 |
-|---|---:|---:|---:|
-| Class A from ambient air | 230 / 165 | 230 / 160 | 230 / 140 |
-| Class A including plant-captured | 57 / 53 | 53 / 47 | 38 / 33 |
-| Class C | 45 / 40 | 34 / 30 | 22 / 18 |
+| | First, round 1: 2035 / 2040 | First, round 2 | Second, round 1 | **First, now** | **Second, now** |
+|---|---:|---:|---:|---:|---:|
+| Class A from ambient air | 230 / 165 | 230 / 160 | 230 / 140 | 330 / 240 | 350 / 220 |
+| Class A including plant-captured carbon | 57 / 53 | 53 / 47 | 38 / 33 | 57 / 50 | 47 / 40 |
+| Class C | 45 / 40 | 34 / 30 | 22 / 18 | 49 / 44 | 35 / 30 |
 
 ## The other families, by 2040
 
-First / second model, latest figures. 2035 and both rounds: [final_both.csv](final_both.csv).
+First / second model, **earlier judgments** (after round 2). Current ones: [first](rejudged_first.csv), [second](rejudged_second.csv). 2035 and both rounds: [final_both.csv](final_both.csv).
 
 | Family (class) | $20 | $50 | $100 |
 |---|---:|---:|---:|
@@ -117,6 +119,7 @@ The second model's fourth is tropical rock weathering with tracers and a microbi
 
 ## Limits
 
+- Every current and earlier chance and even-odds cost is in this note's CSV files. Route costs and tonnages are quoted from the linked notes and are not repeated there. The second model's two earlier "if fewer costs counted" chances are in [fewer_costs_second.csv](fewer_costs_second.csv).
 - No data stand behind these chances. Below 1% means "very unlikely", not a measured rate.
 - Both models come from one developer and read the same notes, so agreement is weak evidence. The first had also read [last night's guesses](../roadmap/README.md) for a stricter event.
 - Round-1 files ([first](judgment_first.csv), [second](judgment_second.csv)) are unchanged. `python3 -B outlook_first.py`, then `python3 -B compare.py`, rebuild the tables and check their order; they do not derive the chances. [Sources](sources.csv).
@@ -136,3 +139,105 @@ Cross-note audit. The files above are unchanged.
 - (1 Jan 2027 session) **Capture machines now have an expected cost.** With failures counted, a first large plant today is about $916 per net tonne (checker's variants $750-1,070), a mature plant on paper about $289, and by 2035 about $820 ($600-910). Earlier machine figures here are modeled costs without failures, or coarse ([machine note](../machines_e20/README.md)).
 - (1 Jan 2027 session) **Survival of regrowth measured; forest design figures moved.** The best design on documented Acre land is now about $58 per net tonne (range $42-82), not $48, and the far-western zone about $45 ($31-63), not $37, with documented supply about 0.09 Mt a year ([standing note](../standing_e20/README.md)). The forest chances were judged before this and were not re-judged.
 - (1 Jan 2027 session) **Forest family re-priced with measured survival, checked.** Carry: ordinary programme on documented Acre land $77 a net tonne (51-114), Pará $117, modeled land $29, not $63, $96 and $24; real programmes about $77-92 if payment stops, not $45-83; renewal for 1,000 years at least $81 (documented Acre), $67-105 (far west) and $44-62 (modeled), not $71, $56-77 and $38-46. Class C; the loss on paid land is inferred ([standing note, family part](../standing_e20/README.md)). The forecasts were judged on the old figures and were not re-judged.
+
+## Re-judged after the later evidence (1 Jan 2027, first model)
+
+**Every chance here is one AI model's judgment, not a calculation; no expert has reviewed it.** I did not open the second model's reasons or its new judgments while doing this. I had seen its round-2 numbers earlier, so I am not blind to those.
+
+**Durable removal from ordinary air at $20 is now 0.15% by 2035 and 0.5% by 2040, about half my earlier chances.**
+
+The event is unchanged: a real operation of 100,000 net tonnes a year whose true all-in cost meets the mark by the end of that year. It is the actual cost of the best operation anywhere, not an average expected cost. "Earlier" is my figure after round 2. I had not judged 2030 before.
+
+| Kind | Mark | By 2030, new only | By 2035 | By 2040 |
+|---|---:|---:|---:|---:|
+| **Durable removal from ordinary air** (A) | $20 | 0.02% | 0.35 -> 0.15% | 1.1 -> 0.5% |
+|  | $50 | 0.15% | 2.4 -> 1.1% | 5.5 -> 3.7% |
+|  | $100 | 0.7% | 9 -> 5.5% | 22 -> 14% |
+| **Plant-captured CO2**, not air capture (A) | $20 | 0.05% | 0.4 -> 0.2% | 1 -> 0.5% |
+|  | $50 | 8% | 42 -> 35% | 55 -> 48% |
+|  | $100 | 94% | 92 -> 95% | 95 -> 97% |
+| **Durable biomass**, mostly century storage (B) | $20 | 0.1% | 0.5 -> 0.3% | 1.2 -> 0.8% |
+|  | $50 | 2% | 8 -> 6% | 15 -> 12% |
+|  | $100 | 25% | 50 -> 46% | 65 -> 62% |
+| **Forest regrowth**, decades only (C) | $20 | 3% | 18 -> 7% | 25 -> 10% |
+|  | $50 | 40% | 75 -> 52% | 80 -> 60% |
+|  | $100 | 84% | 92 -> 88% | 95 -> 91% |
+
+With plant-captured CO2 counted as well, $20 is 0.3% by 2035 (was 0.7) and $50 is 36% (was 43).
+
+**Why each kind moved**
+
+| Kind | At $50 / $100, by 2035 | Why |
+|---|---:|---|
+| Machines, stored underground | 0.05 -> 0.02% / 0.5 -> 0.15% | $916 first plant; $289 only after some 2,900 plants; the floor is about $110 on paper |
+| Machines or contactors, mineral storage | 0.2 -> 0.1% / 0.8 -> 0.4% | first plants cost far more than models, and no idle lime was found to feed the cheapest design |
+| Waste alkalinity | 1 -> 0.15% / 2.5 -> 0.5% | $100 needs about 152,000 t of alkali a year at one works; the largest stream that might be released is 48,400; no lasting consent on record |
+| Rock weathering and microbes | 0.5 -> 0.3% / 2 -> 1.5% | the microbe trial has about a 4% chance of about $67, is not funded, and would still have to be scaled |
+| Ocean alkalinity | 0.2% (stay) / 1.2% (stay) | stay: nothing later re-prices it |
+| Slurry or bio-oil injection | 0.7 -> 0.4% / 4 -> 2.5% | a real Kansas site came out at $840, with 1,000-year storage unproven; I had used $173 |
+| Plant-captured CO2 | 42 -> 35% / 92 -> 95% | $50 down: only two unbuilt sites are near $47-48 and their permits are open. $20 down: every design has 0% of draws there. $100 up: ADM's own report supports about $75 today |
+| Durable biomass | 8 -> 6% / 50 -> 46% | boiler char is $134 at small plants; slash is $72-85 but still has no burial site |
+| Ocean biology | 0.4% (stay) / 0.8% (stay) | stay: still research only |
+| Forest regrowth | 75 -> 52% / 92 -> 88% | $58 (42-82) at best on documented land, $30-33 with no clearing at all; real programmes $77-92 if payment stops; only modeled land without a site comes near $20 |
+
+**Even-odds costs,** 2035 / 2040: durable from air $330 / 240 (were 230 / 160); with plant-captured CO2 $57 / 50 (were 53 / 47); forest $49 / 44 (were 34 / 30).
+
+**Research bets.** Search for a huge alkaline stream, then consent: 0.6% -> 0.1%. Thick organic waste down deep wells: 10% -> 6%. Shared wells and plain compression for ethanol plants: 25% -> 15%, because sharing saves little and it leaves about $47, not $37. The other two stay.
+
+**What moved me most**
+
+1. [Wastewater size and consent](../consent_e20/README.md). This was the largest part of my chance at $20 from air. It is now about a sixth of what it was by 2035.
+2. [Survival of regrowth](../standing_e20/README.md), for forest at $20.
+3. [Machine costs](../machines_e20/README.md) with the [learning path](../buydown_e20/README.md), for $100 from air.
+
+**What I discount**
+
+- **The learning path's exact numbers.** No learning rate has been observed for air capture, and its floor rests on an assumed plant cost. I use it as a direction, not as proof that $100 is impossible.
+- **Desk searches that found nothing.** The [lime](../idle_lime_e20/README.md) and [acid](../china_acid_e20/README.md) searches lower the chances, but unread registers and regions remain. That is why row 4 is not zero.
+- **Forest loss rates,** which are transferred from other programmes, not measured. One good project can also beat an average, so $50 stays near even odds.
+- **Agreement between the two models,** which come from one developer and read the same notes.
+
+My earlier list said a wide register search finding nothing, plus a refusal at Rosignano, would cut my chances threefold. Neither has happened in full. I cut waste alkalinity further anyway, because the size needed for $20 turned out larger than any sector's ceiling, and even the $100 size is three times the largest stream found.
+
+All rows and years: [rejudged_first.csv](rejudged_first.csv); even odds and bets: [rejudged_first_other.csv](rejudged_first_other.csv). `python3 -B outlook_first.py` writes both and checks that they are coherent.
+
+## Both re-judgments side by side (compared once, 1 Jan 2027)
+
+**A comparison of two AI judgments, not evidence and not a revision.** Each model judged again without opening the other's new figures. Neither changed a number after this comparison.
+
+| Question | First model, earlier -> new | Second model, earlier -> new |
+|---|---:|---:|
+| Durable, from ordinary air (A), $20 by 2035 | 0.35 -> 0.15% | 0.7 -> 0.4% |
+| Durable, from ordinary air (A), $50 by 2035 | 2.4 -> 1.1% | 4 -> 2% |
+| Durable, from ordinary air (A), $100 by 2035 | 9 -> 5.5% | 14 -> 9% |
+| Durable, from ordinary air (A), $20 by 2040 | 1.1 -> 0.5% | 2.5 -> 1.6% |
+| Durable, from ordinary air (A), $50 by 2040 | 5.5 -> 3.7% | 10 -> 7% |
+| Durable, from ordinary air (A), $100 by 2040 | 22 -> 14% | 30 -> 25% |
+| Plant-captured CO2 (A, not air capture), $20 by 2035 | 0.4 -> 0.2% | 0.8 -> 0.3% |
+| Plant-captured CO2 (A, not air capture), $50 by 2035 | 42 -> 35% | 60 -> 55% |
+| Plant-captured CO2 (A, not air capture), $100 by 2035 | 92 -> 95% | 98% (stay) |
+| Plant-captured CO2 (A, not air capture), $20 by 2040 | 1 -> 0.5% | 2 -> 1% |
+| Plant-captured CO2 (A, not air capture), $50 by 2040 | 55 -> 48% | 72 -> 68% |
+| Plant-captured CO2 (A, not air capture), $100 by 2040 | 95 -> 97% | 99% (stay) |
+| Durable biomass, century storage (mostly B), $20 by 2035 | 0.5 -> 0.3% | 0.6% (stay) |
+| Durable biomass, century storage (mostly B), $50 by 2035 | 8 -> 6% | 8% (stay) |
+| Durable biomass, century storage (mostly B), $100 by 2035 | 50 -> 46% | 33% (stay) |
+| Durable biomass, century storage (mostly B), $20 by 2040 | 1.2 -> 0.8% | 2% (stay) |
+| Durable biomass, century storage (mostly B), $50 by 2040 | 15 -> 12% | 17% (stay) |
+| Durable biomass, century storage (mostly B), $100 by 2040 | 65 -> 62% | 52% (stay) |
+| Forest regrowth, decades (C), $20 by 2035 | 18 -> 7% | 30 -> 14% |
+| Forest regrowth, decades (C), $50 by 2035 | 75 -> 52% | 85 -> 70% |
+| Forest regrowth, decades (C), $100 by 2035 | 92 -> 88% | 97 -> 93% |
+| Forest regrowth, decades (C), $20 by 2040 | 25 -> 10% | 38 -> 20% |
+| Forest regrowth, decades (C), $50 by 2040 | 80 -> 60% | 90 -> 78% |
+| Forest regrowth, decades (C), $100 by 2040 | 95 -> 91% | 98 -> 95% |
+
+By 2030, judged for the first time, first / second model at $20, $50 and $100: durable from air 0.02 / 0.05%, 0.15 / 0.4%, 0.7 / 1.5%; plant-captured 0.05 / 0.05%, 8 / 30%, 94 / 93%; forest 3 / 9%, 40 / 55%, 84 / 88%. The second model gave no 2030 figure for biomass.
+
+**Where they differ most**
+
+- **Durable from air at $20 by 2040, about threefold** (0.5 against 1.6%). Most of the gap is rock and microbes (0.2 against 0.8%) and waste alkalinity (0.1 against 0.4%). The second model saw no new cost evidence on rock and left it; the first lowered it because the microbe trial is unlikely to succeed and would still have to be scaled.
+- **Plant-captured CO2 at $50 by 2030, nearly fourfold** (8 against 30%), narrowing to 35 against 55% by 2035. Both rely on one design of about $47 at an unbuilt site. The first gives more weight to open permits and building time.
+- **Forest at $20 by 2035, twofold** (7 against 14%). Both use the same $58 price. The second stresses that one good project anywhere is enough.
+
+Both moved down, for the same main reasons. They come from one developer and read the same notes, so this is weak confirmation. Second model's reasons: [reasons_second.md](reasons_second.md).

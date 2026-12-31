@@ -69,3 +69,38 @@ Cross-note audit. The files above are unchanged.
 - (1 Jan 2027 session) **Capture machines now have an expected cost.** With failures counted, a first large plant today is about $916 per net tonne (checker's variants $750-1,070), a mature plant on paper about $289, and by 2035 about $820 ($600-910). Earlier machine figures here are modeled costs without failures, or coarse ([machine note](../machines_e20/README.md)).
 - (1 Jan 2027 session) **Survival of regrowth measured; forest design figures moved.** The best design on documented Acre land is now about $58 per net tonne (range $42-82), not $48, and the far-western zone about $45 ($31-63), not $37, with documented supply about 0.09 Mt a year ([standing note](../standing_e20/README.md)). The forest chances were judged before this and were not re-judged.
 - (1 Jan 2027 session) **Forest family re-priced with measured survival, checked.** Carry: ordinary programme on documented Acre land $77 a net tonne (51-114), Pará $117, modeled land $29, not $63, $96 and $24; real programmes about $77-92 if payment stops, not $45-83; renewal for 1,000 years at least $81 (documented Acre), $67-105 (far west) and $44-62 (modeled), not $71, $56-77 and $38-46. Class C; the loss on paid land is inferred ([standing note, family part](../standing_e20/README.md)). The forecasts were judged on the old figures and were not re-judged.
+
+## Re-judged after the later evidence (1 Jan 2027, second model)
+
+**One AI's judgment, not data.** I did not read the first model's update. The earlier sections and files are unchanged. Every value, with its reason, is in `rejudged_second.csv` (written by `rejudge_second.py`). The event is as before: one real operation of 100,000 net t a year whose true all-in cost meets the mark, audited or not. A *documented* site is a harder test, so read these as upper values for it. The 2030 figures are new.
+
+Percent, earlier -> new:
+
+| Question | Year | $20 | $50 | $100 |
+|---|---|---|---|---|
+| Class A from ordinary air | 2030 | new: 0.05 | new: 0.4 | new: 1.5 |
+| | 2035 | 0.7 -> 0.4 | 4 -> 2 | 14 -> 9 |
+| | 2040 | 2.5 -> 1.6 | 10 -> 7 | 30 -> 25 |
+| Class A with plant-captured | 2030 | new: 0.1 | new: 30 | new: 93 |
+| | 2035 | 1.5 -> 0.65 | 61 -> 56 | 98 -> 98 |
+| | 2040 | 4.3 -> 2.4 | 73 -> 69 | 99.2 -> 99.2 |
+| Plant-captured only | 2035 | 0.8 -> 0.3 | 60 -> 55 | 98 -> 98 |
+| Century storage (durable biomass, B) | 2035 | 0.6 | 8 | 33 (unchanged) |
+| | 2040 | 2 | 17 | 52 (unchanged) |
+| Decades storage (forest, C) | 2030 | new: 9 | new: 55 | new: 88 |
+| | 2035 | 30 -> 14 | 85 -> 70 | 97 -> 93 |
+| | 2040 | 38 -> 20 | 90 -> 78 | 98 -> 95 |
+
+Even-odds cost, earlier -> new, 2035 / 2040: class A from air $230 -> $350 / $140 -> $220; with plant-captured $38 -> $47 / $33 -> $40; class C $22 -> $35 / $18 -> $30.
+
+**Why each family moved**
+- **Machines:** $20 / $50 / $100 by 2040 from 0.05 / 0.3 / 2.5 to 0.01 / 0.08 / 1. The first large plant is expected at about $916 and short of nameplate; the $289 mature cost needs about 2,900 plants.
+- **Waste alkalinity:** by 2040 from 1.5 / 6 / 10 to 0.4 / 2 / 5. About $605 at the best documented site, 1.06 Mt of alkali needed for $20, no precedent of lasting permission, no Chinese works at the $100 size.
+- **Passive contactors:** by 2040 from 0.2 / 1.5 / 5 to 0.12 / 1 / 3.5. The searches found no idle lime to feed them.
+- **Plant-captured:** the $17.9 all-best floor cuts $20; the $47 best design needs a site nobody has built.
+- **Forest:** measured loss raises the design to $58 and ordinary and real programmes to $77 or more; Acre costs $33 even with no clearing. The event still needs only one project anywhere, so $20 does not fall to zero.
+- **Rock, ocean, biomass:** unchanged. Nothing new bears on them; boiler char at $134 adds no cheaper option.
+
+**What moved me most:** the measured-loss forest prices (largest change), then the wastewater consent and size findings, then the machines' expected cost.
+
+**What I discount:** the buy-down's $110 floor and doubling counts, which rest on assumed learning rates and one design (a different design is why machines are not at zero); the absence of idle lime, since 68 candidates are a small part of the world; the agenda and tests rankings, which order actions and are not cost evidence; and the paid-land forest loss rate, which is inferred, not measured.

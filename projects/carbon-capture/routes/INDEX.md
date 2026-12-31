@@ -114,7 +114,7 @@ Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](targe
 | [claims_e20](claims_e20/README.md) | What does the market record show near $20? | No durable tonne sold near $20; lowest 1,000-year prices about $100-150 | S/O |
 | [tests_e20](tests_e20/README.md) | Which checks could move an answer toward $20? | Free desk checks all done; left are downloads, contact and money; only expert review (0.5% and 0.3%, two models) and a register download (0.1% and 0.02%) could reach $20 | S/O; updates checked |
 | [rules_e20](rules_e20/README.md) | Would different rules change the answer? | Only Rosignano could pass, if avoided acid counts and is worth about $108 a tonne ([settled consent odds](consent_e20/README.md); $88 at earlier odds); relaxed rules also pass paper wastewater and paper forest, and a derived-area Acre zone, none a documented site; decades of storage accepted: forest $58, no pass | O/S |
-| [outlook_e20](outlook_e20/README.md) | How likely is $20 by 2035 or 2040? | Judgments: durable removal from air at $20 by 2040, about 1% and 2.5% | O and S, separately, compared once |
+| [outlook_e20](outlook_e20/README.md) | How likely is $20 by 2035 or 2040? | Judgments: durable removal from air at $20 by 2040, about 0.5% and 1.6%; both re-judged after the later results and both fell (were about 1% and 2.5%) | O and S, separately, compared once, then each re-judged |
 | [evidence/verification_e20](evidence/verification_e20/README.md) | Do the sources say what the notes say? | Two batches: of 40 figures 36 matched, 1 other meaning, 3 not opened; of 42 more, 37 matched, 1 differed, 3 other meaning, 1 not opened; errors corrected | S |
 
 ## All routes

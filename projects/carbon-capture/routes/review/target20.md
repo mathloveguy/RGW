@@ -48,7 +48,7 @@ Most decisive first (the author's judgment). "Read" means seen in an opened sour
 **10. Storage class rulings.** [Bicarbonate in the sea counts as 1,000 years](../waters/README.md) (that line cites no source; [another note cites a registry](../replication/riverfines/README.md)). [Organic slurry in salt caverns or deep rock is unproven](../slurry_e20/README.md).
 *If wrong:* without the first, the wastewater tonnes are not durable and the conditional pass goes. With slurry accepted whatever its class, it is still [$420 to $786](../slurry_e20/README.md). *Judge:* geochemist; storage engineer.
 
-Left out: the [chances of $20 by 2040](../outlook_e20/README.md) (1.1% and 2.5%) are forecasts and carry no verdict.
+Left out: the [chances of $20 by 2040](../outlook_e20/README.md) (0.5% and 1.6%; both models re-judged after the later results and both fell, from 1.1% and 2.5%) are forecasts and carry no verdict.
 
 ## 3. Questions, by specialty
 

@@ -1,0 +1,91 @@
+family,year,threshold_usd_per_net_t_or_even_odds,earlier,new,unit,reason_judgment_not_measurement
+1,2035,20,0.01,0.003,percent chance,"First large plant about $916 and short of nameplate; mature cost needs about 2,900 plants; learning alone misses $100."
+1,2035,50,0.05,0.01,percent chance,"First large plant about $916 and short of nameplate; mature cost needs about 2,900 plants; learning alone misses $100."
+1,2035,100,0.4,0.1,percent chance,"First large plant about $916 and short of nameplate; mature cost needs about 2,900 plants; learning alone misses $100."
+1,2040,20,0.05,0.01,percent chance,"First large plant about $916 and short of nameplate; mature cost needs about 2,900 plants; learning alone misses $100."
+1,2040,50,0.3,0.08,percent chance,"First large plant about $916 and short of nameplate; mature cost needs about 2,900 plants; learning alone misses $100."
+1,2040,100,2.5,1,percent chance,"First large plant about $916 and short of nameplate; mature cost needs about 2,900 plants; learning alone misses $100."
+2,2035,20,0.05,0.03,percent chance,No documented idle reactive lime to feed it; nothing new on the contactor itself.
+2,2035,50,0.4,0.2,percent chance,No documented idle reactive lime to feed it; nothing new on the contactor itself.
+2,2035,100,1.5,1,percent chance,No documented idle reactive lime to feed it; nothing new on the contactor itself.
+2,2040,20,0.2,0.12,percent chance,No documented idle reactive lime to feed it; nothing new on the contactor itself.
+2,2040,50,1.5,1,percent chance,No documented idle reactive lime to feed it; nothing new on the contactor itself.
+2,2040,100,5,3.5,percent chance,No documented idle reactive lime to feed it; nothing new on the contactor itself.
+3,2030,20,not judged,0.05,percent chance,Hub floor $17.9 with every input best leaves little below $20; best design $47 needs an unbuilt site.
+3,2030,50,not judged,30,percent chance,Hub floor $17.9 with every input best leaves little below $20; best design $47 needs an unbuilt site.
+3,2030,100,not judged,93,percent chance,Hub floor $17.9 with every input best leaves little below $20; best design $47 needs an unbuilt site.
+3,2035,20,0.8,0.3,percent chance,Hub floor $17.9 with every input best leaves little below $20; best design $47 needs an unbuilt site.
+3,2035,50,60,55,percent chance,Hub floor $17.9 with every input best leaves little below $20; best design $47 needs an unbuilt site.
+3,2035,100,98,98,percent chance,Hub floor $17.9 with every input best leaves little below $20; best design $47 needs an unbuilt site.
+3,2040,20,2,1,percent chance,Hub floor $17.9 with every input best leaves little below $20; best design $47 needs an unbuilt site.
+3,2040,50,72,68,percent chance,Hub floor $17.9 with every input best leaves little below $20; best design $47 needs an unbuilt site.
+3,2040,100,99,99,percent chance,Hub floor $17.9 with every input best leaves little below $20; best design $47 needs an unbuilt site.
+4,2035,20,0.4,0.1,percent chance,"Best site about $605, $20 needs 1.06 Mt of alkali, no lasting-consent precedent, no Chinese works at the $100 size."
+4,2035,50,2,0.6,percent chance,"Best site about $605, $20 needs 1.06 Mt of alkali, no lasting-consent precedent, no Chinese works at the $100 size."
+4,2035,100,7,2.5,percent chance,"Best site about $605, $20 needs 1.06 Mt of alkali, no lasting-consent precedent, no Chinese works at the $100 size."
+4,2040,20,1.5,0.4,percent chance,"Best site about $605, $20 needs 1.06 Mt of alkali, no lasting-consent precedent, no Chinese works at the $100 size."
+4,2040,50,6,2,percent chance,"Best site about $605, $20 needs 1.06 Mt of alkali, no lasting-consent precedent, no Chinese works at the $100 size."
+4,2040,100,10,5,percent chance,"Best site about $605, $20 needs 1.06 Mt of alkali, no lasting-consent precedent, no Chinese works at the $100 size."
+5,2035,20,0.25,0.25,percent chance,No new cost evidence on rock or microbes.
+5,2035,50,1,1,percent chance,No new cost evidence on rock or microbes.
+5,2035,100,3.5,3.5,percent chance,No new cost evidence on rock or microbes.
+5,2040,20,0.8,0.8,percent chance,No new cost evidence on rock or microbes.
+5,2040,50,3,3,percent chance,No new cost evidence on rock or microbes.
+5,2040,100,10,10,percent chance,No new cost evidence on rock or microbes.
+6,2035,20,0.07,0.07,percent chance,No new evidence weighed.
+6,2035,50,0.4,0.4,percent chance,No new evidence weighed.
+6,2035,100,2,2,percent chance,No new evidence weighed.
+6,2040,20,0.3,0.3,percent chance,No new evidence weighed.
+6,2040,50,1.5,1.5,percent chance,No new evidence weighed.
+6,2040,100,7,7,percent chance,No new evidence weighed.
+7,2035,20,0.6,0.6,percent chance,Boiler char at $134 is above the routes already counted.
+7,2035,50,8,8,percent chance,Boiler char at $134 is above the routes already counted.
+7,2035,100,33,33,percent chance,Boiler char at $134 is above the routes already counted.
+7,2040,20,2,2,percent chance,Boiler char at $134 is above the routes already counted.
+7,2040,50,17,17,percent chance,Boiler char at $134 is above the routes already counted.
+7,2040,100,52,52,percent chance,Boiler char at $134 is above the routes already counted.
+7A,2035,20,0.1,0.1,percent chance,No new evidence.
+7A,2035,50,0.8,0.8,percent chance,No new evidence.
+7A,2035,100,5,5,percent chance,No new evidence.
+7A,2040,20,0.4,0.4,percent chance,No new evidence.
+7A,2040,50,2.5,2.5,percent chance,No new evidence.
+7A,2040,100,12,12,percent chance,No new evidence.
+8,2035,20,0.2,0.2,percent chance,No new evidence.
+8,2035,50,0.4,0.4,percent chance,No new evidence.
+8,2035,100,0.8,0.8,percent chance,No new evidence.
+8,2040,20,0.8,0.8,percent chance,No new evidence.
+8,2040,50,1.8,1.8,percent chance,No new evidence.
+8,2040,100,3.5,3.5,percent chance,No new evidence.
+9,2030,20,not judged,9,percent chance,"Measured loss raises prices: design $58, ordinary $77, real $77-92 if payment stops; $33 in Acre even with no clearing."
+9,2030,50,not judged,55,percent chance,"Measured loss raises prices: design $58, ordinary $77, real $77-92 if payment stops; $33 in Acre even with no clearing."
+9,2030,100,not judged,88,percent chance,"Measured loss raises prices: design $58, ordinary $77, real $77-92 if payment stops; $33 in Acre even with no clearing."
+9,2035,20,30,14,percent chance,"Measured loss raises prices: design $58, ordinary $77, real $77-92 if payment stops; $33 in Acre even with no clearing."
+9,2035,50,85,70,percent chance,"Measured loss raises prices: design $58, ordinary $77, real $77-92 if payment stops; $33 in Acre even with no clearing."
+9,2035,100,97,93,percent chance,"Measured loss raises prices: design $58, ordinary $77, real $77-92 if payment stops; $33 in Acre even with no clearing."
+9,2040,20,38,20,percent chance,"Measured loss raises prices: design $58, ordinary $77, real $77-92 if payment stops; $33 in Acre even with no clearing."
+9,2040,50,90,78,percent chance,"Measured loss raises prices: design $58, ordinary $77, real $77-92 if payment stops; $33 in Acre even with no clearing."
+9,2040,100,98,95,percent chance,"Measured loss raises prices: design $58, ordinary $77, real $77-92 if payment stops; $33 in Acre even with no clearing."
+10,2030,20,not judged,0.05,percent chance,"Union of 1, 2, 4, 5, 6, 7A after lowering 1, 2 and 4."
+10,2030,50,not judged,0.4,percent chance,"Union of 1, 2, 4, 5, 6, 7A after lowering 1, 2 and 4."
+10,2030,100,not judged,1.5,percent chance,"Union of 1, 2, 4, 5, 6, 7A after lowering 1, 2 and 4."
+10,2035,20,0.7,0.4,percent chance,"Union of 1, 2, 4, 5, 6, 7A after lowering 1, 2 and 4."
+10,2035,50,4,2,percent chance,"Union of 1, 2, 4, 5, 6, 7A after lowering 1, 2 and 4."
+10,2035,100,14,9,percent chance,"Union of 1, 2, 4, 5, 6, 7A after lowering 1, 2 and 4."
+10,2040,20,2.5,1.6,percent chance,"Union of 1, 2, 4, 5, 6, 7A after lowering 1, 2 and 4."
+10,2040,50,10,7,percent chance,"Union of 1, 2, 4, 5, 6, 7A after lowering 1, 2 and 4."
+10,2040,100,30,25,percent chance,"Union of 1, 2, 4, 5, 6, 7A after lowering 1, 2 and 4."
+11,2030,20,not judged,0.1,percent chance,Union of 3 and 10.
+11,2030,50,not judged,30,percent chance,Union of 3 and 10.
+11,2030,100,not judged,93,percent chance,Union of 3 and 10.
+11,2035,20,1.5,0.65,percent chance,Union of 3 and 10.
+11,2035,50,61,56,percent chance,Union of 3 and 10.
+11,2035,100,98,98,percent chance,Union of 3 and 10.
+11,2040,20,4.3,2.4,percent chance,Union of 3 and 10.
+11,2040,50,73,69,percent chance,Union of 3 and 10.
+11,2040,100,99.2,99.2,percent chance,Union of 3 and 10.
+Class A from ambient air,2035,even odds,230,350,2025 USD per net t,Follows the changed chances.
+Class A from ambient air,2040,even odds,140,220,2025 USD per net t,Follows the changed chances.
+Class A including plant-captured carbon,2035,even odds,38,47,2025 USD per net t,Follows the changed chances.
+Class A including plant-captured carbon,2040,even odds,33,40,2025 USD per net t,Follows the changed chances.
+Class C,2035,even odds,22,35,2025 USD per net t,Follows the changed chances.
+Class C,2040,even odds,18,30,2025 USD per net t,Follows the changed chances.

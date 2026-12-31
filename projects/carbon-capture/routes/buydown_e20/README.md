@@ -108,3 +108,9 @@ One design is followed; a new one could start a new curve. The path burns gas wh
 **Ruling for the summary page:** With no observed learning rate, a first large machine at about $900 reaches the mature paper cost of $289 only after some 2,900 large plants and $5.5 trillion spent above $100 a tonne, in the 2050s or 2060s on fast building, and one draw in four never does. Learning alone did not reach $100, $50 or $20.
 
 **Not re-opened:** Boundary Dam, Petra Nova.
+
+## Later findings that affect this note (31 Dec 2026)
+
+Cross-note audit. The files above are unchanged.
+
+- (1 Jan 2027 session) **Outlook since re-judged.** For machines with underground storage by 2040 the two models now give $20 at 0.005 / 0.01 % and $100 at 0.5 / 1 %, below the 'under 0.05 %' and '2 %' judged here, which were set after reading the earlier outlook ([re-judged outlook](../outlook_e20/README.md#re-judged-after-the-later-evidence-1-jan-2027-first-model); [second model](../outlook_e20/reasons_second.md)).

@@ -1,0 +1,12 @@
+item,unit,earlier,new,reason_judgment
+"even odds, Class A from ambient air, 2035",usd_per_net_t,230,330,follows the new chances
+"even odds, Class A from ambient air, 2040",usd_per_net_t,160,240,follows the new chances
+"even odds, Class A including plant-captured carbon, 2035",usd_per_net_t,53,57,follows the new chances
+"even odds, Class A including plant-captured carbon, 2040",usd_per_net_t,47,50,follows the new chances
+"even odds, Class C, 2035",usd_per_net_t,34,49,follows the new chances
+"even odds, Class C, 2040",usd_per_net_t,30,44,follows the new chances
+"bet: Alkaline-stream search, then consent",percent,0.6,0.1,"about 1% to find a works, about 12% for lasting consent"
+"bet: Biochar 1,000-year share",percent,20,20,stay
+bet: Thick organic waste down deep wells,percent,10,6,Kansas slurry came out at 840 with class unproven
+bet: Shared wells and plain compression,percent,25,15,"sharing wells and dropping liquefaction save little; it leaves about 47, not 37"
+bet: Outdoor ageing of sorbents,percent,15,15,"stay; its 310 is a mature paper plant, not a plant built today"
