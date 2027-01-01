@@ -1,5 +1,7 @@
 # Fine rock spread in the sea off Norway: is it a candidate for 20 % of today's cost?
 
+> **Later finding (2 January 2027):** the nickel limit allows 12 mg per kg above background, not 27, so one coast is about $977, not $640. The Norwegian storage price is after state aid; allowing for it moves fine rock from 41 to 40 % ([source audit](../evidence/verification_s20/README.md)).
+
 AI desk work, 2 January 2027, checked by a second AI model; nothing measured, nobody contacted, no expert review. All **paper cases**, **research only**.
 
 **No. The expected cost of an established operation is $330 a tonne (41 % of a machine's $799 there) even at the rate the study had assumed, and $671 (84 %) at the longest tank trial's rate. The limit is $160.** On one coast inside Norway's nickel limit (159,000 t of rock a year) it is $640 (80 %). Supply shown at or below 20 %: **0 t a year**.

@@ -11,7 +11,9 @@
 
 **Answer.** No design meets the target on every reading of the evidence (every version of disputed inputs), and no capture machine (equipment built to take CO2 out of the air) meets it on any. The closest machine, in Iceland, is expected at 30.5 % of today's cost. A composite plant in Texas (one combining five or six untested parts) is at 35 %, Kenya 38 %, the best large single-design plant in Texas 42 % and Korea 52 %.
 
-One method passes under conditions: at Dumont, a Quebec nickel mine that has not been built, laying the crushed waste rock ("tailings") in thin layers and turning it over so that it takes up more CO2. Three notes together put it at $153-273 against a limit of $202 (15-27 %). The rock's reactive mineral is brucite, and how much of it would take up CO2 even without turning is unknown; the notes try half and a quarter (half comes out cheaper). With half, Dumont passes, though if turning is added to an ordinary mine plan it must also gain more than about 5 tonnes of CO2 per hectare a year. With a quarter, it is on the line at a gain of 15 tonnes and fails below. Every pass also needs at least 1.1-1.9 % brucite (2 % is assumed, not measured) and a capture machine in Quebec that really costs at least $767 a tonne (the limit is 20 % of that cost). With hired swamp bulldozers it fails everywhere. No design passes once the chance of never reaching the stable state is counted. All are paper designs judged by AI; none has been built or measured.
+One case comes through on most readings, but it is not a firm pass: Dumont, a planned Quebec nickel mine, if its plan from the start lays the crushed waste rock ("tailings") in thin layers and turns it over to take up more CO2. It hangs on three things nobody has measured or built: how much of the reactive mineral brucite the tailings hold (2 % is assumed; no document gives it, and only "up to 10 %" is published), how much turning gains, and the mine itself. The first number to get is the brucite content of its pilot tailings.
+
+If they hold at least 2 %, the cost is $153-201 a tonne against a limit of $202 for every share of brucite that sources say or model as reacting even without turning (40-55 %); the margin can be as small as $1. On the study's own pessimistic estimate, a quarter, 2 % passes only if turning gains 15 tonnes of CO2 per hectare a year or more; with 3 %, every gain tried passes. It fails everywhere with hired swamp bulldozers, or if a capture machine in Quebec costs $616 a tonne, the low end of the model, rather than $1,010. No design passes once the chance of never reaching the stable state is counted. All are paper designs judged by AI; none has been built or measured.
 
 Three figures are kept apart; none is measured.
 
@@ -46,11 +48,11 @@ Three figures are kept apart; none is measured.
 [situations.csv](situations.csv) lists every design carried, with sources. Two cautions:
 
 - **Mount Keith with the mine's own machines** and measuring shared with a partner site (unconfirmed) is at [$127-225 (21-37 %)](../newmine_s20/README.md), a miss on every reading. This assumes $15-60 to turn one hectare once.
-- **Fine rock in the sea off Norway** is research only and [does not pass](../searock_s20/README.md): $106 if it works (13 %; $173 with every input central), but $330 expected (41 %, against a limit of $160) and $372 counting the road, for a million tonnes of rock a year. On one coast within the nickel limit it is $640 (80 %). It would pass only if the rock dissolved at 3.7 times the rate the laboratory formula gives; no published field rate was found. Norway requires a permit; treaty frameworks allow research only.
+- **Fine rock in the sea off Norway** is research only and [does not pass](../searock_s20/README.md): $106 if it works (13 %; $173 with every input central), but $330 expected (41 %, against a limit of $160) and $372 counting the road, for a million tonnes of rock a year. On one coast within the nickel limit it is about $977 (122 %), with that limit read correctly (the note says $640). It would pass only if the rock dissolved at 3.7 times the rate the laboratory formula gives; no published field rate was found. Norway requires a permit; treaty frameworks allow research only.
 
-Dumont comes close because a machine in Quebec is modeled as dear, not because its waste is cheap. Where it passes it would remove 15,000-19,000 tonnes of CO2 a year; where it fails, none counts toward the target. Three other unbuilt Canadian mines [fail even with the method designed in](../newmine_s20/README.md): Baptiste ($240-403), Crawford ($270-628), Turnagain ($280-497). Designing the method into the mine plan from the start saves only $14-22 a tonne at Dumont.
+**Dumont**'s table range, $153-273, also covers turning added to an ordinary mine plan and the pessimistic quarter. Against the cheapest Canadian machine ($873), the stated shares pass except at the lowest gain. Dumont comes close because a machine in Quebec is modeled as dear, not because its waste is cheap. Where it passes it would remove 15,000-19,000 tonnes of CO2 a year; where it fails, none counts toward the target. Three other unbuilt Canadian mines [fail even with the method designed in](../newmine_s20/README.md): Baptiste ($240-403), Crawford ($270-628), Turnagain ($280-497). Designing it in saves only $14-22 a tonne at Dumont.
 
-**No working mine examined passes** ([search](../sites2_s20/README.md)). Venetia, a South African diamond mine, is at 341 % on its better reading. Others may exist: no brucite figure was found for any working mine, and several were judged on search excerpts only. Passing would take about 10 million tonnes of tailings a year with 3-4 % brucite, or 20-30 million with 2 % (on the dearest reading about twice that, or no amount), and untested thinner layers that work.
+**Working mines** ([search](../sites2_s20/README.md)): none examined passes, nor does any idle one. Venetia, a South African diamond mine, is at 341 % on its better reading. Others may exist: no brucite figure was found for any working mine, and several were judged on search excerpts only. Passing would take about 10 million tonnes of tailings a year with 3-4 % brucite, or 20-30 million with 2 % (on the dearest reading about twice that, or no amount), and untested thinner layers that work.
 
 ## What the gap is made of
 
@@ -75,40 +77,39 @@ Machines are assumed to get about 8 % cheaper with each doubling of capacity. No
 
 ## What to show first
 
-In order; steps 1 and 2 test the only conditional pass.
+In order; steps 1 to 3 test the only conditional pass.
 
-**First, a question only the owner can ask:** how much brucite do a large working mine's tailings hold? Ask Kevitsa in Finland first (10.2 million tonnes of ore a year; content unknown, and nothing known about its rock suggests much).
+1. **The brucite content of Dumont's pilot tailings**, by assay. At 1 % it misses on nearly every reading; at 2 % most pass; at 3 % all do if the method is designed in. Only the owner can ask the company. Ask working mines too, Kevitsa in Finland first (10.2 million tonnes of ore a year; content unknown, and nothing known about its rock suggests much).
+2. **Paired plots on nickel-mine waste, one to two years**, turned beside untouched, with the carbon in the rock itself measured. Mount Keith is the place, if its owner agrees; Canadian frost needs its own plots. At Dumont, a gain of 15 tonnes of CO2 per hectare a year gives 15-20.4 % of today's cost, and 3.7 tonnes 19-27 %. Small outdoor test boxes gained about 21 tonnes turned about weekly, which points to roughly 3.7-8.4 at the planned 20 turnings a year. Mount Keith stays above its $121 limit even if a test confirms the assumed gains and shows 20 turnings are enough ($125-196); it needs about 20 tonnes per hectare a year from some 27 turnings.
 
-1. **Paired plots on nickel-mine waste, one to two years**, turned beside untouched, with the carbon in the rock itself measured. Mount Keith is the place, if its owner agrees; Canadian frost needs its own plots. At Dumont, a gain of 15 tonnes of CO2 per hectare a year gives 15-20.4 % of today's cost, and 3.7 tonnes 19-27 %. Small outdoor test boxes point to only 3.7-8.4 tonnes at the planned 20 turnings a year. Mount Keith stays above its $121 limit even if a test confirms the assumed gains and shows 20 turnings are enough ($125-196); it needs about 20 tonnes per hectare a year from some 27 turnings.
+   **Before a mine is built,** the same on pilot-plant tailings over two thaw seasons, with uptake of untouched layers, the gain from thinner layers, and cost per pass on soft ground.
+3. **Then one whole site, credited for three years or more.** To pass, Dumont needs about 14,400-15,800 tonnes of extra CO2 a year, 0.8-1.35 times what the readings give; Mount Keith 17,500, or 1.2-2.1 times.
+4. **For Iceland, a test unit over two winters:** liquid lost (under 7 kg a tonne), heat used (under 3.5 megawatt-hours a tonne; 2.8 is assumed, and 4.2 would raise $280 to $314) and yearly output outdoors (75-93 %). With these met, and also wells that keep taking the water, plant prices near plan and nearly all removed CO2 credited, $280 falls to $216 (24 %): nearer, still a miss. Passing would then need further gains on several items at once.
+5. **For Korea, a working store.** It removes a large doubt on the road ($757) but cannot bring $506 under $194. For the slag, measure what share dissolves in real cooling water: at 65 %, with no crust forming on the grains, $412 falls to $336 (35 %), still a miss.
+6. **For Texas, the real output and cost of STRATOS.** These would test Texas's 42 %, but only a much cheaper kind of plant would reach 20 %.
 
-   **Before a mine is built, on its pilot-plant tailings,** over two thaw seasons: brucite, uptake of untouched layers, the gains from turning and from thinner layers, and cost per pass on soft ground. At 1 % brucite Dumont misses.
-2. **Then one whole site, credited for three years or more.** To pass, Dumont needs about 14,400-15,800 tonnes of extra CO2 a year, 0.8-1.35 times what the readings give; Mount Keith 17,500, or 1.2-2.1 times.
-3. **For Iceland, a test unit over two winters:** liquid lost (under 7 kg a tonne), heat used (under 3.5 megawatt-hours a tonne; 2.8 is assumed, and 4.2 would raise $280 to $314) and yearly output outdoors (75-93 %). With these met, and also wells that keep taking the water, plant prices near plan and nearly all removed CO2 credited, $280 falls to $216 (24 %): nearer, still a miss. Passing would then need further gains on several items at once.
-4. **For Korea, a working store.** It removes a large doubt on the road ($757) but cannot bring $506 under $194. For the slag, measure what share dissolves in real cooling water: at 65 %, with no crust forming on the grains, $412 falls to $336 (35 %), still a miss.
-5. **For Texas, the real output and cost of STRATOS.** These would test Texas's 42 %, but only a much cheaper kind of plant would reach 20 %.
-
-No first step makes a design pass by itself, and none would confirm what a machine costs in Quebec.
+No single step makes a design pass, and none would confirm what a machine costs in Quebec.
 
 ## How this relates to the 3 % record
 
 No design reached the earlier 3 % target ([record](../target3/README.md)). Allowing 20 % does not make designs cheaper.
 
-The earlier notes' "expected, mature" figures for single-design machines [already left out the chance that the method never works](../standing_s20/README.md). So the new definition gives machines no relief.
-
-Of [117 earlier cases](../standing_s20/README.md) put on the new footing, 78 of them machines, only Dumont passes, on some readings.
+The earlier notes' "expected, mature" figures for single-design machines [already left out the chance that the method never works](../standing_s20/README.md). So the new definition gives machines no relief. Of [117 earlier cases](../standing_s20/README.md) put on the new footing, 78 of them machines, only Dumont passes, on some readings.
 
 ## Documented or judged
 
 - **Documented:** the cost and size of STRATOS, the 120 °C water at Iceland's Hellisheidi station, one company's small outdoor tests on mine waste, and some equipment and energy prices.
 - **Judged:** most of the rest, including the size of every remaining risk, learning, the chance of never getting there, turning prices, Dumont's mineral content and Korea's storage price ($60 a tonne, from an article's projection for after 2050; at $110 Korea is at 63 %).
-- **Open:** Kenya's power price rests on no tariff schedule. Against the low end of a machine's modeled cost in Quebec, $616, Dumont fails on every reading.
+- **Open:** Kenya's power price rests on no tariff schedule.
 
 ## How this was made and checked
 
 Desk work by AI sessions. A second AI session checked each linked note, and its corrections are included. No expert has reviewed it and nobody was contacted.
 
-[build_table.py](build_table.py) builds [situations.csv](situations.csv) from the notes' own tables. For Dumont, two notes price adding the method to the mine later and judge the remaining risks differently ([16-26 %](../standing_s20/README.md), [17-27 %](../mineral_s20/README.md)); the third [designs it in](../newmine_s20/README.md) (15-25 %).
+[build_table.py](build_table.py) builds [situations.csv](situations.csv) from the notes' own tables. Dumont's range joins three notes: turning added later ([16-26 %](../standing_s20/README.md); [17-27 %](../mineral_s20/README.md)) and [designed in](../newmine_s20/README.md) (15-25 %).
 
 Changed after that check (2 January 2027): working mines added; Dumont restated; two near-passes corrected to misses. All notes are listed in the [index](../INDEX.md).
 
 AI sessions also checked this page twice, the second time as a cold read (2 January 2027).
+
+Source audit (2 January 2027): of [70 cited figures](../evidence/verification_s20/README.md), 52 match, 2 differ, 1 carries another meaning, 1 finding was withdrawn on adjudication, 5 are not on the cited page and 9 would not open. No machine figure changed; Dumont was reworded. [situations.csv](situations.csv) still shows $640 for the Norwegian coast.

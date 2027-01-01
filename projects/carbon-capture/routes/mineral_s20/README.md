@@ -1,6 +1,8 @@
 # Air capture by exposing rock and mine waste: does any design reach 20 % of today's cost in a stable state?
 
 > **Later finding (2 January 2027):** variant V1's $12 a pass has no source; at $15-60 a pass it is $127-225, not $106-189, and passes on no reading ([new-mine note](../newmine_s20/README.md)).
+>
+> **Later finding (2 January 2027):** "a quarter of the brucite reacts anyway" is a derived pessimistic case, not a sourced share. Dumont with carbonation designed in passes on every reacted share that a source states (40-55 %: $153-201 against $202; margin as small as $1) if its tailings hold at least 2 % brucite, which is unsupported: no document gives it. On the derived quarter it passes at 2 % only where turning gains 15 t per hectare or more, and from 3 % brucite on every gain. Against the cheapest Canadian machine ($873) the stated shares pass except at the lowest gain. The mine is not built and the gain from turning is unmeasured ([source audit](../evidence/verification_s20/README.md)).
 
 AI model results from desk work, 2 January 2027; nothing measured; nobody contacted; no expert review; no web page opened (inputs come from earlier checked notes); checked and corrected by a second AI session (last section). Every design is a PAPER CASE: **none has been run as an operation with measured extra uptake.**
 
