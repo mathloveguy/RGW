@@ -1,5 +1,7 @@
 # Test B1: is there a soda lake that makes the brine-to-sea route cheap?
 
+> **Later findings (1 January 2027):** Lake Magadi now has a full expected cost: about $560 a net tonne at 1 Mt a year ($420-590 across brine cases), floor $38, with pipe, lift, treatment, overrun, interest, halts and refusals counted; the $30 here is a floor on favorable inputs ([Magadi note](../../magadi_e20/README.md)).
+
 31 December 2026. AI desk work: about 25 minutes of web reading and one screening script. A second AI session then checked and corrected it (last section); nothing was measured and no expert reviewed it. Tags: [S] read in an opened source, [D] derived in [`soda_lakes.py`](soda_lakes.py), [A] assumed, [U] recalled or seen only in a search summary.
 
 ## Findings

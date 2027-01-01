@@ -1,0 +1,86 @@
+item,unit,target_usd_per_net_t,value
+"base, 40,000 draws",,,560
+one factor on every capital line,"of today's capital, at most",100,never
+one factor on every capital line,"of today's capital, at most",50,never
+one factor on every capital line,"of today's capital, at most",20,never
+pipe price alone,"million USD/km at 38.3 million m3/y, at most",100,never
+pipe price alone,"million USD/km at 38.3 million m3/y, at most",50,never
+pipe price alone,"million USD/km at 38.3 million m3/y, at most",20,never
+carbon already in the soda alone,"mol/eq, at most (brine 0.504, trona 0.667)",100,never
+carbon already in the soda alone,"mol/eq, at most (brine 0.504, trona 0.667)",50,never
+carbon already in the soda alone,"mol/eq, at most (brine 0.504, trona 0.667)",20,never
+"kind chemistry, distance to the sea alone (lift shrinks below 300 km)","km of pipe, at most",100,never
+"kind chemistry, distance to the sea alone (lift shrinks below 300 km)","km of pipe, at most",50,never
+"kind chemistry, distance to the sea alone (lift shrinks below 300 km)","km of pipe, at most",20,never
+"the same with treatment, power, soda and all payments free","km of pipe, at most",100,never
+"the same with treatment, power, soda and all payments free","km of pipe, at most",50,never
+"the same with treatment, power, soda and all payments free","km of pipe, at most",20,never
+"floor if the 3 Mt pipe carried only undiluted brine as analysed, every input favourable",USD/net t,,21.6
+net t/y in that floor,t/y,,10400000
+what if: pipe free,USD/net t,,265
+what if: pipe and lift free,USD/net t,,242
+what if: brine as analysed all along (0.504),USD/net t,,398
+"what if: undiluted lake brine, 4.35 eq/L",USD/net t,,395
+what if: both of the last two,USD/net t,,281
+what if: no treatment unless conditions,USD/net t,,552
+what if: no payments for the soda or the works,USD/net t,,527
+"what if: no halt, uptake as planned",USD/net t,,464
+"what if: kind chemistry, capital repaid in the 13 years the pore brine could last (12.3 % a year)",USD/net t,,585
+"what if: consent certain, no conditions (not E20)",USD/net t,,471
+driver: r at 10th / 90th percentile (0.554 / 0.631),USD/net t,,474 / 676
+driver: overrun at 10th / 90th percentile (1.08 / 1.71),USD/net t,,471 / 664
+driver: alk at 10th / 90th percentile (2.58 / 3.57),USD/net t,,665 / 481
+driver: f at 10th / 90th percentile (0.649 / 0.866),USD/net t,,659 / 494
+driver: pipe at 10th / 90th percentile (1.31 / 2.2),USD/net t,,488 / 639
+driver: avail at 10th / 90th percentile (0.805 / 0.918),USD/net t,,597 / 532
+driver: km at 10th / 90th percentile (536 / 636),USD/net t,,535 / 586
+driver: lakeworks at 10th / 90th percentile (111 / 274),USD/net t,,536 / 587
+"line, consent held: pipe",USD/net t,,251
+"line, consent held: lake works, stations, outfall",USD/net t,,110
+"line, consent held: pumping power",USD/net t,,23.5
+"line, consent held: treatment",USD/net t,,25.9
+"line, consent held: solvent water",USD/net t,,7.54
+"line, consent held: staff and overhead",USD/net t,,15.2
+"line, consent held: payments for soda, soda works, land, communities",USD/net t,,33.1
+"line, consent held: monitoring and registry",USD/net t,,2.49
+"line, consent held: studies and permits",USD/net t,,2.64
+"soda removed, inflow only",Mt Na2CO3/y,,0.375
+"times the new input of 0.5 Mt/y, inflow only",,,0.75
+"fluoride to the sea at 1,640 mg/kg per 4.35 eq/L brine of 1.28, inflow only",t/y,,3070
+"design flow as share of all spring input (95 million m3/y), inflow only",,,0.0249
+"soda removed, 1 Mt a year",Mt Na2CO3/y,,7.63
+"times the new input of 0.5 Mt/y, 1 Mt a year",,,15.3
+"years the 3 Gt deposit lasts, 1 Mt a year",years,,393
+"lake bed lowered (75 km2, density 2), 1 Mt a year",cm/y,,5.08
+"fluoride to the sea at 1,640 mg/kg per 4.35 eq/L brine of 1.28, 1 Mt a year",t/y,,69400
+"design flow as share of all spring input (95 million m3/y), 1 Mt a year",,,0.562
+"soda removed, 1 Mt a year, kind chemistry",Mt Na2CO3/y,,3.61
+"times the new input of 0.5 Mt/y, 1 Mt a year, kind chemistry",,,7.22
+"years the 3 Gt deposit lasts, 1 Mt a year, kind chemistry",years,,831
+"lake bed lowered (75 km2, density 2), 1 Mt a year, kind chemistry",cm/y,,2.41
+"fluoride to the sea at 1,640 mg/kg per 4.35 eq/L brine of 1.28, 1 Mt a year, kind chemistry",t/y,,32900
+"design flow as share of all spring input (95 million m3/y), 1 Mt a year, kind chemistry",,,0.266
+"soda removed, 3 Mt a year",Mt Na2CO3/y,,27.5
+"times the new input of 0.5 Mt/y, 3 Mt a year",,,54.9
+"years the 3 Gt deposit lasts, 3 Mt a year",years,,109
+"lake bed lowered (75 km2, density 2), 3 Mt a year",cm/y,,18.3
+"fluoride to the sea at 1,640 mg/kg per 4.35 eq/L brine of 1.28, 3 Mt a year",t/y,,250000
+"design flow as share of all spring input (95 million m3/y), 3 Mt a year",,,2.02
+cost with every capital line at zero,USD/net t,,136
+brine M17.3 alkalinity,eq/L,,4.35
+brine M17.3 carbon per equivalent,mol/eq,,0.504
+pore brine M22 carbon per equivalent,mol/eq,,0.555
+pore brine M37B carbon per equivalent,mol/eq,,0.507
+"pore brine stock, one third of 75 km2 x 20 m at 3 eq/L, years at 1 Mt a year if all recovered",years,,13.4
+the same if the trona body is 7 m thick (source range 7-40 m),years,,4.69
+the same if the trona body is 40 m thick (source range 7-40 m),years,,26.8
+bridge: as in this note,USD/net t,,560
+bridge: then no halts and no halved uptake,USD/net t,,488
+"bridge: then no payments for soda, works, land, communities",USD/net t,,458
+bridge: then no capital overrun or interest while building,USD/net t,,332
+bridge: then earlier lake works and outfall,USD/net t,,287
+bridge: then earlier pipe price and lift,USD/net t,,274
+"bridge: then earlier staff, studies, water and power price",USD/net t,,255
+"bridge: then earlier sea chemistry (0.847, share completed 0.67, availability x net 0.93)",USD/net t,,228
+bridge: then earlier carbon in the soda (0.60-0.667),USD/net t,,249
+"bridge: then earlier strength, 4.3 eq/L undiluted",USD/net t,,203

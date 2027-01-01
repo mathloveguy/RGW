@@ -49,7 +49,8 @@ as written,all,20,25,iron,9,ocean iron fertilization,Ward 2025 best / worst,18,1
 as written,all,20,26,expected,15,expected/inp01,"expected (E20): Monitor and register in place only, 0.1 Mt/y",18.5,0.1,401.8508,A,AI simulation on sibling notes' models,,
 as written,all,20,27,forest_design,9,"forest regrowth (class C, decades only), real programme","expected (E20), rebuilt all-in: Humbo, Ethiopia: land and labor free, no later loss",19,0.017,401.8678,C,AI rebuild of reported spending and tonnes,not durable,
 as written,all,20,28,boiler_char_e20,11,char kept from a boiler already burning surplus residue (class B),"paper floor, pyrolyser beside the boiler",19.9,0.042,401.9098,B,"AI model, assumed inputs, published fees",paper case,
-as written,all,20,29,roadmap,15,roadmap,"unground slag on a tidal shore, reaction needed for $20",20,1,402.9098,A,AI calculation,,replication/reconcile_slag
+as written,all,20,29,redteam_e20,4,redteam_e20 / paper works,expected (E20): one works of 1060000 t CO2-eq/y,20,0.0221,401.9319,A,AI calculation,paper case,
+as written,all,20,30,roadmap,15,roadmap,"unground slag on a tidal shore, reaction needed for $20",20,1,402.9319,A,AI calculation,,replication/reconcile_slag
 as written,all,50,1,consent_e20,48,alkaline wastewater left un-neutralized (class A),"expected (E20) paper 200,000 t/y works; second session, high end 5/20/75; avoided acid purchase counted (not the study's rule), 150 USD/t",-764,0.0138,0.0138,A,AI model on desk inputs; judged consent,paper case,
 as written,all,50,2,replication/effluent,9,replication/effluent,blind best 500000 net t/yr (verra),0.99,0.5,0.5138,A,AI model (superseded by check rows),paper case,replication/effluent
 as written,all,50,3,replication/ocean,3,replication/ocean,iron-best-frozen,1.13,1,1.5138,B for the minority still out at 100 y; C for most exported carbon,AI calculation,paper case,replication/ocean
@@ -78,27 +79,28 @@ as written,all,50,25,iron,9,ocean iron fertilization,Ward 2025 best / worst,18,1
 as written,all,50,26,expected,15,expected/inp01,"expected (E20): Monitor and register in place only, 0.1 Mt/y",18.5,0.1,401.8508,A,AI simulation on sibling notes' models,,
 as written,all,50,27,forest_design,9,"forest regrowth (class C, decades only), real programme","expected (E20), rebuilt all-in: Humbo, Ethiopia: land and labor free, no later loss",19,0.017,401.8678,C,AI rebuild of reported spending and tonnes,not durable,
 as written,all,50,28,boiler_char_e20,11,char kept from a boiler already burning surplus residue (class B),"paper floor, pyrolyser beside the boiler",19.9,0.042,401.9098,B,"AI model, assumed inputs, published fees",paper case,
-as written,all,50,29,roadmap,15,roadmap,"unground slag on a tidal shore, reaction needed for $20",20,1,402.9098,A,AI calculation,,replication/reconcile_slag
-as written,all,50,30,redteam2/industrial,3,redteam2/industrial,Farm bauxite residue where it is not farmed now: best,20.3,0.04236,402.95216,A if the carbonate stays in place; not shown,AI calculation,,
-as written,all,50,31,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,411.65216,A,AI calculation,,
-as written,all,50,32,frontier,20,frontier A20,Free limestone fines beside a river,25.9,0.05,411.70216,A,synthesis of notes; scale assumed,,replication/riverfines
-as written,all,50,33,expected,12,expected/inj1,"expected (E20): Compress and inject only, 1 Mt/y (no capture)",30.7,1,412.70216,A,AI simulation on sibling notes' models,,
-as written,all,50,34,enrich/plant,12,enrich/plant,"(a) fixed sheets behind curtains, best defensible values, capital charge 5%",32.1,0.15,412.85216,A,AI calculation,,replication/reconcile_lowest
-as written,all,50,35,anoxic_e20,5,land biomass sunk in an oxygen-free sea basin,"floor, every input favorable (class unproven)",34,0.1,412.95216,unproven,AI calculation,paper case,
-as written,all,50,36,frontier,18,frontier A18,Alkaline effluent no longer neutralized with acid,34.2,0.019,412.97116,A,synthesis of notes; scale inferred (named site),,replication/effluent
-as written,all,50,37,frontier,6,frontier A06,Unground steel slag on a macro-tidal shore,34.4,1,413.97116,A,synthesis of notes; scale assumed,,replication/reconcile_slag
-as written,all,50,38,levers,9,levers synthesis,"(c) humidity-swing resin, mineral sink, best",34.5,0.15,414.12116,A,AI synthesis of AI calculations,,replication/reconcile_lowest
-as written,all,50,39,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,414.15116,A,AI calculation on lab-based gain,,
-as written,all,50,40,replication/fermentation,8,"ethanol fermentation CO2, biogenic point source, not direct air capture","expected (E20), reconciled: 2035 judgment: large on-site plant",36.6,0.552,414.70316,A,AI simulation on reported capital and assumed running costs,,
-as written,all,50,41,forest_design,3,"forest regrowth (class C, decades only)","expected (E20), designed programme, Acre far west: Jurua only",36.7,0.016,414.71916,C,AI calculation on published inputs,,standing_e20
-as written,all,50,42,slurry_e20,18,organic waste slurry injected in deep wells (plant-captured carbon in waste; class as ruled),"best-defensible (class accepted): PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",39.1,0.438,415.15716,unproven,AI calculation,,
-as written,all,50,43,china_acid_e20,11,alkaline wastewater released without acid (class A),hypothetical: all Keqiao acid at one works; consent held (not E20),39.2,0.0508,415.20796,A,AI model on public procurement and permit files; judged consent,paper case,
-as written,all,50,44,redteam2/gypsum,3,redteam2/gypsum,gypsum spread on bauxite residue: best,43.8,0.01956,415.22752,A for calcite that stays,AI calculation,,
-as written,all,50,45,standing_e20,4,forest regrowth under a payment contract (class C),"expected (E20), Acre far west: Jurua only, carbon standing at year 30",44.9,0.0049,415.23242,C,AI calculation on published inputs,,
-as written,all,50,46,biogenic_e20,5,"biogenic point source storage (fermentation CO2, not direct air capture)",expected (E20) paper case: one new 1 Mt/y well on site,45.9,0.706,415.93842,A,AI Monte Carlo on reported and assumed inputs,,
-as written,all,50,47,replication/forest,2,"forest regrowth (class C, living forest)","central, Amazon degraded pasture",47.8,2.5,418.43842,C,model from published rates and costs,,replication/reconcile_forest
-as written,all,50,48,expected,4,expected/eff200,"expected (E20): Alkaline wastewater, 200,000 t/y of alkali (hypothetical; ../effluent_sites model)",48.4,0.0116,418.45002,A,result of ../effluent_sites model,,consent_e20
-as written,all,50,49,frontier,38,frontier BC1,Iron fertilization of the Antarctic shelf,49.3,1.1,419.55002,B-C,synthesis of notes; scale extrapolated,,replication/ocean
+as written,all,50,29,redteam_e20,4,redteam_e20 / paper works,expected (E20): one works of 1060000 t CO2-eq/y,20,0.0221,401.9319,A,AI calculation,paper case,
+as written,all,50,30,roadmap,15,roadmap,"unground slag on a tidal shore, reaction needed for $20",20,1,402.9319,A,AI calculation,,replication/reconcile_slag
+as written,all,50,31,redteam2/industrial,3,redteam2/industrial,Farm bauxite residue where it is not farmed now: best,20.3,0.04236,402.97426,A if the carbonate stays in place; not shown,AI calculation,,
+as written,all,50,32,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,411.67426,A,AI calculation,,
+as written,all,50,33,frontier,20,frontier A20,Free limestone fines beside a river,25.9,0.05,411.72426,A,synthesis of notes; scale assumed,,replication/riverfines
+as written,all,50,34,expected,12,expected/inj1,"expected (E20): Compress and inject only, 1 Mt/y (no capture)",30.7,1,412.72426,A,AI simulation on sibling notes' models,,
+as written,all,50,35,enrich/plant,12,enrich/plant,"(a) fixed sheets behind curtains, best defensible values, capital charge 5%",32.1,0.15,412.87426,A,AI calculation,,replication/reconcile_lowest
+as written,all,50,36,anoxic_e20,5,land biomass sunk in an oxygen-free sea basin,"floor, every input favorable (class unproven)",34,0.1,412.97426,unproven,AI calculation,paper case,
+as written,all,50,37,frontier,18,frontier A18,Alkaline effluent no longer neutralized with acid,34.2,0.019,412.99326,A,synthesis of notes; scale inferred (named site),,replication/effluent
+as written,all,50,38,frontier,6,frontier A06,Unground steel slag on a macro-tidal shore,34.4,1,413.99326,A,synthesis of notes; scale assumed,,replication/reconcile_slag
+as written,all,50,39,levers,9,levers synthesis,"(c) humidity-swing resin, mineral sink, best",34.5,0.15,414.14326,A,AI synthesis of AI calculations,,replication/reconcile_lowest
+as written,all,50,40,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,414.17326,A,AI calculation on lab-based gain,,
+as written,all,50,41,replication/fermentation,8,"ethanol fermentation CO2, biogenic point source, not direct air capture","expected (E20), reconciled: 2035 judgment: large on-site plant",36.6,0.552,414.72526,A,AI simulation on reported capital and assumed running costs,,
+as written,all,50,42,forest_design,3,"forest regrowth (class C, decades only)","expected (E20), designed programme, Acre far west: Jurua only",36.7,0.016,414.74126,C,AI calculation on published inputs,,standing_e20
+as written,all,50,43,slurry_e20,18,organic waste slurry injected in deep wells (plant-captured carbon in waste; class as ruled),"best-defensible (class accepted): PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",39.1,0.438,415.17926,unproven,AI calculation,,
+as written,all,50,44,china_acid_e20,11,alkaline wastewater released without acid (class A),hypothetical: all Keqiao acid at one works; consent held (not E20),39.2,0.0508,415.23006,A,AI model on public procurement and permit files; judged consent,paper case,
+as written,all,50,45,redteam2/gypsum,3,redteam2/gypsum,gypsum spread on bauxite residue: best,43.8,0.01956,415.24962,A for calcite that stays,AI calculation,,
+as written,all,50,46,standing_e20,4,forest regrowth under a payment contract (class C),"expected (E20), Acre far west: Jurua only, carbon standing at year 30",44.9,0.0049,415.25452,C,AI calculation on published inputs,,
+as written,all,50,47,biogenic_e20,5,"biogenic point source storage (fermentation CO2, not direct air capture)",expected (E20) paper case: one new 1 Mt/y well on site,45.9,0.706,415.96052,A,AI Monte Carlo on reported and assumed inputs,,
+as written,all,50,48,replication/forest,2,"forest regrowth (class C, living forest)","central, Amazon degraded pasture",47.8,2.5,418.46052,C,model from published rates and costs,,replication/reconcile_forest
+as written,all,50,49,expected,4,expected/eff200,"expected (E20): Alkaline wastewater, 200,000 t/y of alkali (hypothetical; ../effluent_sites model)",48.4,0.0116,418.47212,A,result of ../effluent_sites model,,consent_e20
+as written,all,50,50,frontier,38,frontier BC1,Iron fertilization of the Antarctic shelf,49.3,1.1,419.57212,B-C,synthesis of notes; scale extrapolated,,replication/ocean
 as written,all,100,1,consent_e20,48,alkaline wastewater left un-neutralized (class A),"expected (E20) paper 200,000 t/y works; second session, high end 5/20/75; avoided acid purchase counted (not the study's rule), 150 USD/t",-764,0.0138,0.0138,A,AI model on desk inputs; judged consent,paper case,
 as written,all,100,2,replication/effluent,9,replication/effluent,blind best 500000 net t/yr (verra),0.99,0.5,0.5138,A,AI model (superseded by check rows),paper case,replication/effluent
 as written,all,100,3,replication/ocean,3,replication/ocean,iron-best-frozen,1.13,1,1.5138,B for the minority still out at 100 y; C for most exported carbon,AI calculation,paper case,replication/ocean
@@ -127,51 +129,52 @@ as written,all,100,25,iron,9,ocean iron fertilization,Ward 2025 best / worst,18,
 as written,all,100,26,expected,15,expected/inp01,"expected (E20): Monitor and register in place only, 0.1 Mt/y",18.5,0.1,401.8508,A,AI simulation on sibling notes' models,,
 as written,all,100,27,forest_design,9,"forest regrowth (class C, decades only), real programme","expected (E20), rebuilt all-in: Humbo, Ethiopia: land and labor free, no later loss",19,0.017,401.8678,C,AI rebuild of reported spending and tonnes,not durable,
 as written,all,100,28,boiler_char_e20,11,char kept from a boiler already burning surplus residue (class B),"paper floor, pyrolyser beside the boiler",19.9,0.042,401.9098,B,"AI model, assumed inputs, published fees",paper case,
-as written,all,100,29,roadmap,15,roadmap,"unground slag on a tidal shore, reaction needed for $20",20,1,402.9098,A,AI calculation,,replication/reconcile_slag
-as written,all,100,30,redteam2/industrial,3,redteam2/industrial,Farm bauxite residue where it is not farmed now: best,20.3,0.04236,402.95216,A if the carbonate stays in place; not shown,AI calculation,,
-as written,all,100,31,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,411.65216,A,AI calculation,,
-as written,all,100,32,frontier,20,frontier A20,Free limestone fines beside a river,25.9,0.05,411.70216,A,synthesis of notes; scale assumed,,replication/riverfines
-as written,all,100,33,expected,12,expected/inj1,"expected (E20): Compress and inject only, 1 Mt/y (no capture)",30.7,1,412.70216,A,AI simulation on sibling notes' models,,
-as written,all,100,34,enrich/plant,12,enrich/plant,"(a) fixed sheets behind curtains, best defensible values, capital charge 5%",32.1,0.15,412.85216,A,AI calculation,,replication/reconcile_lowest
-as written,all,100,35,anoxic_e20,5,land biomass sunk in an oxygen-free sea basin,"floor, every input favorable (class unproven)",34,0.1,412.95216,unproven,AI calculation,paper case,
-as written,all,100,36,frontier,18,frontier A18,Alkaline effluent no longer neutralized with acid,34.2,0.019,412.97116,A,synthesis of notes; scale inferred (named site),,replication/effluent
-as written,all,100,37,frontier,6,frontier A06,Unground steel slag on a macro-tidal shore,34.4,1,413.97116,A,synthesis of notes; scale assumed,,replication/reconcile_slag
-as written,all,100,38,levers,9,levers synthesis,"(c) humidity-swing resin, mineral sink, best",34.5,0.15,414.12116,A,AI synthesis of AI calculations,,replication/reconcile_lowest
-as written,all,100,39,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,414.15116,A,AI calculation on lab-based gain,,
-as written,all,100,40,replication/fermentation,8,"ethanol fermentation CO2, biogenic point source, not direct air capture","expected (E20), reconciled: 2035 judgment: large on-site plant",36.6,0.552,414.70316,A,AI simulation on reported capital and assumed running costs,,
-as written,all,100,41,forest_design,3,"forest regrowth (class C, decades only)","expected (E20), designed programme, Acre far west: Jurua only",36.7,0.016,414.71916,C,AI calculation on published inputs,,standing_e20
-as written,all,100,42,slurry_e20,18,organic waste slurry injected in deep wells (plant-captured carbon in waste; class as ruled),"best-defensible (class accepted): PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",39.1,0.438,415.15716,unproven,AI calculation,,
-as written,all,100,43,china_acid_e20,11,alkaline wastewater released without acid (class A),hypothetical: all Keqiao acid at one works; consent held (not E20),39.2,0.0508,415.20796,A,AI model on public procurement and permit files; judged consent,paper case,
-as written,all,100,44,redteam2/gypsum,3,redteam2/gypsum,gypsum spread on bauxite residue: best,43.8,0.01956,415.22752,A for calcite that stays,AI calculation,,
-as written,all,100,45,standing_e20,4,forest regrowth under a payment contract (class C),"expected (E20), Acre far west: Jurua only, carbon standing at year 30",44.9,0.0049,415.23242,C,AI calculation on published inputs,,
-as written,all,100,46,biogenic_e20,5,"biogenic point source storage (fermentation CO2, not direct air capture)",expected (E20) paper case: one new 1 Mt/y well on site,45.9,0.706,415.93842,A,AI Monte Carlo on reported and assumed inputs,,
-as written,all,100,47,replication/forest,2,"forest regrowth (class C, living forest)","central, Amazon degraded pasture",47.8,2.5,418.43842,C,model from published rates and costs,,replication/reconcile_forest
-as written,all,100,48,expected,4,expected/eff200,"expected (E20): Alkaline wastewater, 200,000 t/y of alkali (hypothetical; ../effluent_sites model)",48.4,0.0116,418.45002,A,result of ../effluent_sites model,,consent_e20
-as written,all,100,49,frontier,38,frontier BC1,Iron fertilization of the Antarctic shelf,49.3,1.1,419.55002,B-C,synthesis of notes; scale extrapolated,,replication/ocean
-as written,all,100,50,frontier,1,frontier A01,Fresh carbide lime spread in thin layers,51.6,0.21,419.76002,A,synthesis of notes; scale assumed,,replication/reconcile_lime
-as written,all,100,51,classc_e20,21,"grazing management on rangeland, northern Kenya (class C, decades only)",expected (E20),53.9,0.08,419.84002,C,AI calculation on published inputs,,
-as written,all,100,52,korea,5,korea,Landfilled coal ash,55,0.036,419.87602,A,sibling model applied to Korean statistics,,
-as written,all,100,53,frontier,34,frontier B02,Burial of purchased biomass residue,55.1,1000,1419.87602,B,synthesis of notes; scale extrapolated,,replication/biomass
-as written,all,100,54,redteam2/saltmarsh,6,redteam2/saltmarsh,"PAPER CASE: cheapest scheme, all export, no upkeep, monitoring, lag or losses",57,1.76,1421.63602,unproven,AI calculation on field exports,,
-as written,all,100,55,frontier,3,frontier A03,Carbide-lime slurry in shallow pools,57.6,1,1422.63602,A,synthesis of notes; scale assumed,,pools
-as written,all,100,56,frontier,44,frontier N05,Seeded microbes on cropland (fuller note),62.5,1,1423.63602,A,synthesis of notes; scale assumed,,replication/microbial
-as written,all,100,57,renewal,10,renewal,"comparison: buried wood, central (sibling note)",72,1,1424.63602,B,AI model on published inputs,,
-as written,all,100,58,frontier,2,frontier A02,Old carbide-lime yards tilled in place,76.8,0.034,1424.67002,A,synthesis of notes; scale assumed,,replication/limeyards
-as written,all,100,59,classc_e20,9,"trees among crops and on boundaries, Uganda (class C, decades only)",expected (E20),79.1,0.00063,1424.67065,C,AI calculation on published inputs,,
-as written,all,100,60,expected,20,expected/bio6,"expected (E20): Ethanol fermentation CO2, six named works",79.5,1.26,1425.93065,A,AI simulation on sibling notes' models,,replication/fermentation
-as written,all,100,61,expected,21,expected/biot,"expected (E20): Ethanol fermentation CO2, typical works",80.3,0.155,1426.08565,A,AI simulation on sibling notes' models,,replication/fermentation
-as written,all,100,62,replication/reconcile_amine,11,replication/reconcile_amine,"solid amine, EXTREME COMBINATION, not defended: 5-year sorbent with Academies' low contactor and fan power, all-in",81,1,1427.08565,A,AI reconciliation of two AI desk estimates,,
-as written,all,100,63,coverage_e20,3,coverage_e20,"expected (E20): Full inversion ploughing of old pasture, New Zealand type, 10,000 ha a year",82.2,0.062,1427.14765,C,AI calculation on published inputs,paper case,
-as written,all,100,64,expected,16,expected/slash,"expected (E20): Forest slash piles buried, not burned",85.2,0.53,1427.67765,B,AI simulation on sibling notes' models,,
-as written,all,100,65,expected,24,expected/coarse,"expected (E20), coarse three-case average: Red mud farming",86.1,0,1427.67765,A,AI three-case average,,
-as written,all,100,66,expected,3,expected/eff100,"expected (E20): Alkaline wastewater, 100,000 t/y of alkali (hypothetical; ../effluent_sites model)",86.3,0.0058,1427.68345,A,result of ../effluent_sites model,,consent_e20
-as written,all,100,67,frontier,5,frontier A05,Steel slag fines dosed to power-plant cooling water,86.3,0.39,1428.07345,A,synthesis of notes; scale assumed,,replication/reconcile_slag
-as written,all,100,68,classc_e20,1,"farmer-managed regeneration on cropland, Sahel (class C, decades only)",expected (E20),89.6,0.039,1428.11245,C,AI calculation on published inputs,,
-as written,all,100,69,replication/biomass,1,replication/biomass,wood in a clay-capped vault,91.2,1,1429.11245,B,AI model on published inputs,,
-as written,all,100,70,classc_e20,5,"trees in grazed pasture, Colombia silvopastoral project (class C, decades only)",expected (E20),96.8,0.053,1429.16545,C,AI calculation on published inputs,,
-as written,all,100,71,expected,13,expected/inj01,"expected (E20): Compress and inject only, 0.1 Mt/y (no capture)",98.9,0.1,1429.26545,A,AI simulation on sibling notes' models,,
-as written,all,100,72,biochar,1,biochar,"artisan kiln, class B",100,0.2,1429.46545,B,"AI model on field emission data, published fees, assumed labour",,replication/biomass
-as written,all,100,73,claims,4,DACCS,Gt-scale learning forecast (Young),100,1000,2429.46545,A,model,,
+as written,all,100,29,redteam_e20,4,redteam_e20 / paper works,expected (E20): one works of 1060000 t CO2-eq/y,20,0.0221,401.9319,A,AI calculation,paper case,
+as written,all,100,30,roadmap,15,roadmap,"unground slag on a tidal shore, reaction needed for $20",20,1,402.9319,A,AI calculation,,replication/reconcile_slag
+as written,all,100,31,redteam2/industrial,3,redteam2/industrial,Farm bauxite residue where it is not farmed now: best,20.3,0.04236,402.97426,A if the carbonate stays in place; not shown,AI calculation,,
+as written,all,100,32,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,411.67426,A,AI calculation,,
+as written,all,100,33,frontier,20,frontier A20,Free limestone fines beside a river,25.9,0.05,411.72426,A,synthesis of notes; scale assumed,,replication/riverfines
+as written,all,100,34,expected,12,expected/inj1,"expected (E20): Compress and inject only, 1 Mt/y (no capture)",30.7,1,412.72426,A,AI simulation on sibling notes' models,,
+as written,all,100,35,enrich/plant,12,enrich/plant,"(a) fixed sheets behind curtains, best defensible values, capital charge 5%",32.1,0.15,412.87426,A,AI calculation,,replication/reconcile_lowest
+as written,all,100,36,anoxic_e20,5,land biomass sunk in an oxygen-free sea basin,"floor, every input favorable (class unproven)",34,0.1,412.97426,unproven,AI calculation,paper case,
+as written,all,100,37,frontier,18,frontier A18,Alkaline effluent no longer neutralized with acid,34.2,0.019,412.99326,A,synthesis of notes; scale inferred (named site),,replication/effluent
+as written,all,100,38,frontier,6,frontier A06,Unground steel slag on a macro-tidal shore,34.4,1,413.99326,A,synthesis of notes; scale assumed,,replication/reconcile_slag
+as written,all,100,39,levers,9,levers synthesis,"(c) humidity-swing resin, mineral sink, best",34.5,0.15,414.14326,A,AI synthesis of AI calculations,,replication/reconcile_lowest
+as written,all,100,40,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,414.17326,A,AI calculation on lab-based gain,,
+as written,all,100,41,replication/fermentation,8,"ethanol fermentation CO2, biogenic point source, not direct air capture","expected (E20), reconciled: 2035 judgment: large on-site plant",36.6,0.552,414.72526,A,AI simulation on reported capital and assumed running costs,,
+as written,all,100,42,forest_design,3,"forest regrowth (class C, decades only)","expected (E20), designed programme, Acre far west: Jurua only",36.7,0.016,414.74126,C,AI calculation on published inputs,,standing_e20
+as written,all,100,43,slurry_e20,18,organic waste slurry injected in deep wells (plant-captured carbon in waste; class as ruled),"best-defensible (class accepted): PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",39.1,0.438,415.17926,unproven,AI calculation,,
+as written,all,100,44,china_acid_e20,11,alkaline wastewater released without acid (class A),hypothetical: all Keqiao acid at one works; consent held (not E20),39.2,0.0508,415.23006,A,AI model on public procurement and permit files; judged consent,paper case,
+as written,all,100,45,redteam2/gypsum,3,redteam2/gypsum,gypsum spread on bauxite residue: best,43.8,0.01956,415.24962,A for calcite that stays,AI calculation,,
+as written,all,100,46,standing_e20,4,forest regrowth under a payment contract (class C),"expected (E20), Acre far west: Jurua only, carbon standing at year 30",44.9,0.0049,415.25452,C,AI calculation on published inputs,,
+as written,all,100,47,biogenic_e20,5,"biogenic point source storage (fermentation CO2, not direct air capture)",expected (E20) paper case: one new 1 Mt/y well on site,45.9,0.706,415.96052,A,AI Monte Carlo on reported and assumed inputs,,
+as written,all,100,48,replication/forest,2,"forest regrowth (class C, living forest)","central, Amazon degraded pasture",47.8,2.5,418.46052,C,model from published rates and costs,,replication/reconcile_forest
+as written,all,100,49,expected,4,expected/eff200,"expected (E20): Alkaline wastewater, 200,000 t/y of alkali (hypothetical; ../effluent_sites model)",48.4,0.0116,418.47212,A,result of ../effluent_sites model,,consent_e20
+as written,all,100,50,frontier,38,frontier BC1,Iron fertilization of the Antarctic shelf,49.3,1.1,419.57212,B-C,synthesis of notes; scale extrapolated,,replication/ocean
+as written,all,100,51,frontier,1,frontier A01,Fresh carbide lime spread in thin layers,51.6,0.21,419.78212,A,synthesis of notes; scale assumed,,replication/reconcile_lime
+as written,all,100,52,classc_e20,21,"grazing management on rangeland, northern Kenya (class C, decades only)",expected (E20),53.9,0.08,419.86212,C,AI calculation on published inputs,,
+as written,all,100,53,korea,5,korea,Landfilled coal ash,55,0.036,419.89812,A,sibling model applied to Korean statistics,,
+as written,all,100,54,frontier,34,frontier B02,Burial of purchased biomass residue,55.1,1000,1419.89812,B,synthesis of notes; scale extrapolated,,replication/biomass
+as written,all,100,55,redteam2/saltmarsh,6,redteam2/saltmarsh,"PAPER CASE: cheapest scheme, all export, no upkeep, monitoring, lag or losses",57,1.76,1421.65812,unproven,AI calculation on field exports,,
+as written,all,100,56,frontier,3,frontier A03,Carbide-lime slurry in shallow pools,57.6,1,1422.65812,A,synthesis of notes; scale assumed,,pools
+as written,all,100,57,frontier,44,frontier N05,Seeded microbes on cropland (fuller note),62.5,1,1423.65812,A,synthesis of notes; scale assumed,,replication/microbial
+as written,all,100,58,renewal,10,renewal,"comparison: buried wood, central (sibling note)",72,1,1424.65812,B,AI model on published inputs,,
+as written,all,100,59,frontier,2,frontier A02,Old carbide-lime yards tilled in place,76.8,0.034,1424.69212,A,synthesis of notes; scale assumed,,replication/limeyards
+as written,all,100,60,classc_e20,9,"trees among crops and on boundaries, Uganda (class C, decades only)",expected (E20),79.1,0.00063,1424.69275,C,AI calculation on published inputs,,
+as written,all,100,61,expected,20,expected/bio6,"expected (E20): Ethanol fermentation CO2, six named works",79.5,1.26,1425.95275,A,AI simulation on sibling notes' models,,replication/fermentation
+as written,all,100,62,expected,21,expected/biot,"expected (E20): Ethanol fermentation CO2, typical works",80.3,0.155,1426.10775,A,AI simulation on sibling notes' models,,replication/fermentation
+as written,all,100,63,replication/reconcile_amine,11,replication/reconcile_amine,"solid amine, EXTREME COMBINATION, not defended: 5-year sorbent with Academies' low contactor and fan power, all-in",81,1,1427.10775,A,AI reconciliation of two AI desk estimates,,
+as written,all,100,64,coverage_e20,3,coverage_e20,"expected (E20): Full inversion ploughing of old pasture, New Zealand type, 10,000 ha a year",82.2,0.062,1427.16975,C,AI calculation on published inputs,paper case,
+as written,all,100,65,expected,16,expected/slash,"expected (E20): Forest slash piles buried, not burned",85.2,0.53,1427.69975,B,AI simulation on sibling notes' models,,
+as written,all,100,66,expected,24,expected/coarse,"expected (E20), coarse three-case average: Red mud farming",86.1,0,1427.69975,A,AI three-case average,,
+as written,all,100,67,expected,3,expected/eff100,"expected (E20): Alkaline wastewater, 100,000 t/y of alkali (hypothetical; ../effluent_sites model)",86.3,0.0058,1427.70555,A,result of ../effluent_sites model,,consent_e20
+as written,all,100,68,frontier,5,frontier A05,Steel slag fines dosed to power-plant cooling water,86.3,0.39,1428.09555,A,synthesis of notes; scale assumed,,replication/reconcile_slag
+as written,all,100,69,classc_e20,1,"farmer-managed regeneration on cropland, Sahel (class C, decades only)",expected (E20),89.6,0.039,1428.13455,C,AI calculation on published inputs,,
+as written,all,100,70,replication/biomass,1,replication/biomass,wood in a clay-capped vault,91.2,1,1429.13455,B,AI model on published inputs,,
+as written,all,100,71,classc_e20,5,"trees in grazed pasture, Colombia silvopastoral project (class C, decades only)",expected (E20),96.8,0.053,1429.18755,C,AI calculation on published inputs,,
+as written,all,100,72,expected,13,expected/inj01,"expected (E20): Compress and inject only, 0.1 Mt/y (no capture)",98.9,0.1,1429.28755,A,AI simulation on sibling notes' models,,
+as written,all,100,73,biochar,1,biochar,"artisan kiln, class B",100,0.2,1429.48755,B,"AI model on field emission data, published fees, assumed labour",,replication/biomass
+as written,all,100,74,claims,4,DACCS,Gt-scale learning forecast (Young),100,1000,2429.48755,A,model,,
 as written,all,200,1,consent_e20,48,alkaline wastewater left un-neutralized (class A),"expected (E20) paper 200,000 t/y works; second session, high end 5/20/75; avoided acid purchase counted (not the study's rule), 150 USD/t",-764,0.0138,0.0138,A,AI model on desk inputs; judged consent,paper case,
 as written,all,200,2,replication/effluent,9,replication/effluent,blind best 500000 net t/yr (verra),0.99,0.5,0.5138,A,AI model (superseded by check rows),paper case,replication/effluent
 as written,all,200,3,replication/ocean,3,replication/ocean,iron-best-frozen,1.13,1,1.5138,B for the minority still out at 100 y; C for most exported carbon,AI calculation,paper case,replication/ocean
@@ -200,74 +203,75 @@ as written,all,200,25,iron,9,ocean iron fertilization,Ward 2025 best / worst,18,
 as written,all,200,26,expected,15,expected/inp01,"expected (E20): Monitor and register in place only, 0.1 Mt/y",18.5,0.1,401.8508,A,AI simulation on sibling notes' models,,
 as written,all,200,27,forest_design,9,"forest regrowth (class C, decades only), real programme","expected (E20), rebuilt all-in: Humbo, Ethiopia: land and labor free, no later loss",19,0.017,401.8678,C,AI rebuild of reported spending and tonnes,not durable,
 as written,all,200,28,boiler_char_e20,11,char kept from a boiler already burning surplus residue (class B),"paper floor, pyrolyser beside the boiler",19.9,0.042,401.9098,B,"AI model, assumed inputs, published fees",paper case,
-as written,all,200,29,roadmap,15,roadmap,"unground slag on a tidal shore, reaction needed for $20",20,1,402.9098,A,AI calculation,,replication/reconcile_slag
-as written,all,200,30,redteam2/industrial,3,redteam2/industrial,Farm bauxite residue where it is not farmed now: best,20.3,0.04236,402.95216,A if the carbonate stays in place; not shown,AI calculation,,
-as written,all,200,31,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,411.65216,A,AI calculation,,
-as written,all,200,32,frontier,20,frontier A20,Free limestone fines beside a river,25.9,0.05,411.70216,A,synthesis of notes; scale assumed,,replication/riverfines
-as written,all,200,33,expected,12,expected/inj1,"expected (E20): Compress and inject only, 1 Mt/y (no capture)",30.7,1,412.70216,A,AI simulation on sibling notes' models,,
-as written,all,200,34,enrich/plant,12,enrich/plant,"(a) fixed sheets behind curtains, best defensible values, capital charge 5%",32.1,0.15,412.85216,A,AI calculation,,replication/reconcile_lowest
-as written,all,200,35,anoxic_e20,5,land biomass sunk in an oxygen-free sea basin,"floor, every input favorable (class unproven)",34,0.1,412.95216,unproven,AI calculation,paper case,
-as written,all,200,36,frontier,18,frontier A18,Alkaline effluent no longer neutralized with acid,34.2,0.019,412.97116,A,synthesis of notes; scale inferred (named site),,replication/effluent
-as written,all,200,37,frontier,6,frontier A06,Unground steel slag on a macro-tidal shore,34.4,1,413.97116,A,synthesis of notes; scale assumed,,replication/reconcile_slag
-as written,all,200,38,levers,9,levers synthesis,"(c) humidity-swing resin, mineral sink, best",34.5,0.15,414.12116,A,AI synthesis of AI calculations,,replication/reconcile_lowest
-as written,all,200,39,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,414.15116,A,AI calculation on lab-based gain,,
-as written,all,200,40,replication/fermentation,8,"ethanol fermentation CO2, biogenic point source, not direct air capture","expected (E20), reconciled: 2035 judgment: large on-site plant",36.6,0.552,414.70316,A,AI simulation on reported capital and assumed running costs,,
-as written,all,200,41,forest_design,3,"forest regrowth (class C, decades only)","expected (E20), designed programme, Acre far west: Jurua only",36.7,0.016,414.71916,C,AI calculation on published inputs,,standing_e20
-as written,all,200,42,slurry_e20,18,organic waste slurry injected in deep wells (plant-captured carbon in waste; class as ruled),"best-defensible (class accepted): PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",39.1,0.438,415.15716,unproven,AI calculation,,
-as written,all,200,43,china_acid_e20,11,alkaline wastewater released without acid (class A),hypothetical: all Keqiao acid at one works; consent held (not E20),39.2,0.0508,415.20796,A,AI model on public procurement and permit files; judged consent,paper case,
-as written,all,200,44,redteam2/gypsum,3,redteam2/gypsum,gypsum spread on bauxite residue: best,43.8,0.01956,415.22752,A for calcite that stays,AI calculation,,
-as written,all,200,45,standing_e20,4,forest regrowth under a payment contract (class C),"expected (E20), Acre far west: Jurua only, carbon standing at year 30",44.9,0.0049,415.23242,C,AI calculation on published inputs,,
-as written,all,200,46,biogenic_e20,5,"biogenic point source storage (fermentation CO2, not direct air capture)",expected (E20) paper case: one new 1 Mt/y well on site,45.9,0.706,415.93842,A,AI Monte Carlo on reported and assumed inputs,,
-as written,all,200,47,replication/forest,2,"forest regrowth (class C, living forest)","central, Amazon degraded pasture",47.8,2.5,418.43842,C,model from published rates and costs,,replication/reconcile_forest
-as written,all,200,48,expected,4,expected/eff200,"expected (E20): Alkaline wastewater, 200,000 t/y of alkali (hypothetical; ../effluent_sites model)",48.4,0.0116,418.45002,A,result of ../effluent_sites model,,consent_e20
-as written,all,200,49,frontier,38,frontier BC1,Iron fertilization of the Antarctic shelf,49.3,1.1,419.55002,B-C,synthesis of notes; scale extrapolated,,replication/ocean
-as written,all,200,50,frontier,1,frontier A01,Fresh carbide lime spread in thin layers,51.6,0.21,419.76002,A,synthesis of notes; scale assumed,,replication/reconcile_lime
-as written,all,200,51,classc_e20,21,"grazing management on rangeland, northern Kenya (class C, decades only)",expected (E20),53.9,0.08,419.84002,C,AI calculation on published inputs,,
-as written,all,200,52,korea,5,korea,Landfilled coal ash,55,0.036,419.87602,A,sibling model applied to Korean statistics,,
-as written,all,200,53,frontier,34,frontier B02,Burial of purchased biomass residue,55.1,1000,1419.87602,B,synthesis of notes; scale extrapolated,,replication/biomass
-as written,all,200,54,redteam2/saltmarsh,6,redteam2/saltmarsh,"PAPER CASE: cheapest scheme, all export, no upkeep, monitoring, lag or losses",57,1.76,1421.63602,unproven,AI calculation on field exports,,
-as written,all,200,55,frontier,3,frontier A03,Carbide-lime slurry in shallow pools,57.6,1,1422.63602,A,synthesis of notes; scale assumed,,pools
-as written,all,200,56,frontier,44,frontier N05,Seeded microbes on cropland (fuller note),62.5,1,1423.63602,A,synthesis of notes; scale assumed,,replication/microbial
-as written,all,200,57,renewal,10,renewal,"comparison: buried wood, central (sibling note)",72,1,1424.63602,B,AI model on published inputs,,
-as written,all,200,58,frontier,2,frontier A02,Old carbide-lime yards tilled in place,76.8,0.034,1424.67002,A,synthesis of notes; scale assumed,,replication/limeyards
-as written,all,200,59,classc_e20,9,"trees among crops and on boundaries, Uganda (class C, decades only)",expected (E20),79.1,0.00063,1424.67065,C,AI calculation on published inputs,,
-as written,all,200,60,expected,20,expected/bio6,"expected (E20): Ethanol fermentation CO2, six named works",79.5,1.26,1425.93065,A,AI simulation on sibling notes' models,,replication/fermentation
-as written,all,200,61,expected,21,expected/biot,"expected (E20): Ethanol fermentation CO2, typical works",80.3,0.155,1426.08565,A,AI simulation on sibling notes' models,,replication/fermentation
-as written,all,200,62,replication/reconcile_amine,11,replication/reconcile_amine,"solid amine, EXTREME COMBINATION, not defended: 5-year sorbent with Academies' low contactor and fan power, all-in",81,1,1427.08565,A,AI reconciliation of two AI desk estimates,,
-as written,all,200,63,coverage_e20,3,coverage_e20,"expected (E20): Full inversion ploughing of old pasture, New Zealand type, 10,000 ha a year",82.2,0.062,1427.14765,C,AI calculation on published inputs,paper case,
-as written,all,200,64,expected,16,expected/slash,"expected (E20): Forest slash piles buried, not burned",85.2,0.53,1427.67765,B,AI simulation on sibling notes' models,,
-as written,all,200,65,expected,24,expected/coarse,"expected (E20), coarse three-case average: Red mud farming",86.1,0,1427.67765,A,AI three-case average,,
-as written,all,200,66,expected,3,expected/eff100,"expected (E20): Alkaline wastewater, 100,000 t/y of alkali (hypothetical; ../effluent_sites model)",86.3,0.0058,1427.68345,A,result of ../effluent_sites model,,consent_e20
-as written,all,200,67,frontier,5,frontier A05,Steel slag fines dosed to power-plant cooling water,86.3,0.39,1428.07345,A,synthesis of notes; scale assumed,,replication/reconcile_slag
-as written,all,200,68,classc_e20,1,"farmer-managed regeneration on cropland, Sahel (class C, decades only)",expected (E20),89.6,0.039,1428.11245,C,AI calculation on published inputs,,
-as written,all,200,69,replication/biomass,1,replication/biomass,wood in a clay-capped vault,91.2,1,1429.11245,B,AI model on published inputs,,
-as written,all,200,70,classc_e20,5,"trees in grazed pasture, Colombia silvopastoral project (class C, decades only)",expected (E20),96.8,0.053,1429.16545,C,AI calculation on published inputs,,
-as written,all,200,71,expected,13,expected/inj01,"expected (E20): Compress and inject only, 0.1 Mt/y (no capture)",98.9,0.1,1429.26545,A,AI simulation on sibling notes' models,,
-as written,all,200,72,biochar,1,biochar,"artisan kiln, class B",100,0.2,1429.46545,B,"AI model on field emission data, published fees, assumed labour",,replication/biomass
-as written,all,200,73,claims,4,DACCS,Gt-scale learning forecast (Young),100,1000,2429.46545,A,model,,
-as written,all,200,74,frontier,42,frontier N02,Catalyst for native silicate weathering,103,2,2431.46545,A,synthesis of notes; scale assumed,,
-as written,all,200,75,classc_e20,25,"mangrove replanting, Senegal (class C, decades only)",expected (E20),104,0.0077,2431.47315,C,AI calculation on published inputs,,
-as written,all,200,76,expected,6,expected/lime_wet,"expected (E20): Thin waste lime, humid (hypothetical)",109,0.198,2431.67115,A,AI simulation on sibling notes' models,,
-as written,all,200,77,microbial/fieldcheck,7,microbial/fieldcheck,"expected (E20) 2 Mha, generous prior, silicate 0.7",116,1.01,2432.68115,unproven; A by argument only if silicate-sourced,AI calculation; prior judgment dominates; one seller field season,,
-as written,all,200,78,frontier,4,frontier A04,Hydroxide film regenerated with waste lime,117.6,0.15,2432.83115,A,synthesis of notes; scale assumed,,replication/reconcile_lowest
-as written,all,200,79,replication/croprock,3,replication/croprock,best-defensible,127,1,2433.83115,A,"AI calculation on field, model and assumed inputs, checked",,
-as written,all,200,80,redteam3/engineered,4,redteam3/engineered,Electro-base from desalination brine to the sea: corner,128,0.2,2434.03115,A if the alkalinity stays dissolved,AI calculation,,
-as written,all,200,81,classc_e20,13,"improved cropping with trees, Kenya project at its own planned gain (class C, decades only)",expected (E20),133,0.009,2434.04015,C,AI calculation on published inputs,,
-as written,all,200,82,frontier,13,frontier A13,Oil-shale and high-lime ash tilled,134.7,0.016,2434.05615,A,synthesis of notes; scale documented (named site),,replication/ash
-as written,all,200,83,expected,19,expected/iron,"expected (E20): Ocean iron, 100-year count",140,0.984,2435.04015,B,AI simulation on sibling notes' models,,
-as written,all,200,84,replication/reconcile_machine,7,replication/reconcile_machine,"hydroxide and calcium loop, reconciled, best on paper, capture only",142.2,1,2436.04015,A,AI reconciliation of two AI desk estimates,,
-as written,all,200,85,classc_e20,29,"fire protection and assisted regrowth of idle Imperata grassland, Philippines method (class C, decades only)",expected (E20),147,0.013,2436.05315,C,AI calculation on published inputs,,
-as written,all,200,86,expected,18,expected/char,expected (E20): Field-kiln biochar,150,0.412,2436.46515,B,AI simulation on sibling notes' models,,
-as written,all,200,87,frontier,43,frontier N03,Trees that deposit soil carbonate,153,0.2,2436.66515,B,synthesis of notes; scale assumed,,
-as written,all,200,88,expected,8,expected/pool_wet,"expected (E20): Lime slurry pools, humid (hypothetical)",154,0.043,2436.70815,A,AI simulation on sibling notes' models,,
-as written,all,200,89,expected,17,expected/wood,expected (E20): Buried wood in clay vaults,157,0.379,2437.08715,B,AI simulation on sibling notes' models,,
-as written,all,200,90,frontier,27,frontier A27,Sorbent or solvent machines with geologic storage,158.1,1000,3437.08715,A,synthesis of notes; scale extrapolated,,replication/reconcile_machine
-as written,all,200,91,frontier,21,frontier A21,River alkalinity dosing with bought rock,159.9,0.011,3437.09815,A,synthesis of notes; scale documented (contract),,
-as written,all,200,92,expected,5,expected/lime_dry,"expected (E20): Thin waste lime, dry stock (Wuhai scale)",162,0.00956,3437.10771,A,AI simulation on sibling notes' models,,idle_lime_e20
-as written,all,200,93,bio,10,ocean iron,deployment models,180,1,3438.10771,B-C [A],model; no commercial programme,,
-as written,all,200,94,replication/looping,3,replication/looping,caoh2_oxyfuel_best,186.1,1,3439.10771,A,AI desk calculation on lab rates and paper plant costs,,
-as written,all,200,95,frontier,25,frontier A25,Crushed silicate on cropland,186.5,500,3939.10771,A,synthesis of notes; scale extrapolated,,replication/croprock
-as written,all,200,96,frontier,9,frontier A09,Humidity-swing resin feeding slag fines,192.5,0.15,3939.25771,A,synthesis of notes; scale assumed,,replication/reconcile_lowest
+as written,all,200,29,redteam_e20,4,redteam_e20 / paper works,expected (E20): one works of 1060000 t CO2-eq/y,20,0.0221,401.9319,A,AI calculation,paper case,
+as written,all,200,30,roadmap,15,roadmap,"unground slag on a tidal shore, reaction needed for $20",20,1,402.9319,A,AI calculation,,replication/reconcile_slag
+as written,all,200,31,redteam2/industrial,3,redteam2/industrial,Farm bauxite residue where it is not farmed now: best,20.3,0.04236,402.97426,A if the carbonate stays in place; not shown,AI calculation,,
+as written,all,200,32,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,411.67426,A,AI calculation,,
+as written,all,200,33,frontier,20,frontier A20,Free limestone fines beside a river,25.9,0.05,411.72426,A,synthesis of notes; scale assumed,,replication/riverfines
+as written,all,200,34,expected,12,expected/inj1,"expected (E20): Compress and inject only, 1 Mt/y (no capture)",30.7,1,412.72426,A,AI simulation on sibling notes' models,,
+as written,all,200,35,enrich/plant,12,enrich/plant,"(a) fixed sheets behind curtains, best defensible values, capital charge 5%",32.1,0.15,412.87426,A,AI calculation,,replication/reconcile_lowest
+as written,all,200,36,anoxic_e20,5,land biomass sunk in an oxygen-free sea basin,"floor, every input favorable (class unproven)",34,0.1,412.97426,unproven,AI calculation,paper case,
+as written,all,200,37,frontier,18,frontier A18,Alkaline effluent no longer neutralized with acid,34.2,0.019,412.99326,A,synthesis of notes; scale inferred (named site),,replication/effluent
+as written,all,200,38,frontier,6,frontier A06,Unground steel slag on a macro-tidal shore,34.4,1,413.99326,A,synthesis of notes; scale assumed,,replication/reconcile_slag
+as written,all,200,39,levers,9,levers synthesis,"(c) humidity-swing resin, mineral sink, best",34.5,0.15,414.14326,A,AI synthesis of AI calculations,,replication/reconcile_lowest
+as written,all,200,40,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,414.17326,A,AI calculation on lab-based gain,,
+as written,all,200,41,replication/fermentation,8,"ethanol fermentation CO2, biogenic point source, not direct air capture","expected (E20), reconciled: 2035 judgment: large on-site plant",36.6,0.552,414.72526,A,AI simulation on reported capital and assumed running costs,,
+as written,all,200,42,forest_design,3,"forest regrowth (class C, decades only)","expected (E20), designed programme, Acre far west: Jurua only",36.7,0.016,414.74126,C,AI calculation on published inputs,,standing_e20
+as written,all,200,43,slurry_e20,18,organic waste slurry injected in deep wells (plant-captured carbon in waste; class as ruled),"best-defensible (class accepted): PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",39.1,0.438,415.17926,unproven,AI calculation,,
+as written,all,200,44,china_acid_e20,11,alkaline wastewater released without acid (class A),hypothetical: all Keqiao acid at one works; consent held (not E20),39.2,0.0508,415.23006,A,AI model on public procurement and permit files; judged consent,paper case,
+as written,all,200,45,redteam2/gypsum,3,redteam2/gypsum,gypsum spread on bauxite residue: best,43.8,0.01956,415.24962,A for calcite that stays,AI calculation,,
+as written,all,200,46,standing_e20,4,forest regrowth under a payment contract (class C),"expected (E20), Acre far west: Jurua only, carbon standing at year 30",44.9,0.0049,415.25452,C,AI calculation on published inputs,,
+as written,all,200,47,biogenic_e20,5,"biogenic point source storage (fermentation CO2, not direct air capture)",expected (E20) paper case: one new 1 Mt/y well on site,45.9,0.706,415.96052,A,AI Monte Carlo on reported and assumed inputs,,
+as written,all,200,48,replication/forest,2,"forest regrowth (class C, living forest)","central, Amazon degraded pasture",47.8,2.5,418.46052,C,model from published rates and costs,,replication/reconcile_forest
+as written,all,200,49,expected,4,expected/eff200,"expected (E20): Alkaline wastewater, 200,000 t/y of alkali (hypothetical; ../effluent_sites model)",48.4,0.0116,418.47212,A,result of ../effluent_sites model,,consent_e20
+as written,all,200,50,frontier,38,frontier BC1,Iron fertilization of the Antarctic shelf,49.3,1.1,419.57212,B-C,synthesis of notes; scale extrapolated,,replication/ocean
+as written,all,200,51,frontier,1,frontier A01,Fresh carbide lime spread in thin layers,51.6,0.21,419.78212,A,synthesis of notes; scale assumed,,replication/reconcile_lime
+as written,all,200,52,classc_e20,21,"grazing management on rangeland, northern Kenya (class C, decades only)",expected (E20),53.9,0.08,419.86212,C,AI calculation on published inputs,,
+as written,all,200,53,korea,5,korea,Landfilled coal ash,55,0.036,419.89812,A,sibling model applied to Korean statistics,,
+as written,all,200,54,frontier,34,frontier B02,Burial of purchased biomass residue,55.1,1000,1419.89812,B,synthesis of notes; scale extrapolated,,replication/biomass
+as written,all,200,55,redteam2/saltmarsh,6,redteam2/saltmarsh,"PAPER CASE: cheapest scheme, all export, no upkeep, monitoring, lag or losses",57,1.76,1421.65812,unproven,AI calculation on field exports,,
+as written,all,200,56,frontier,3,frontier A03,Carbide-lime slurry in shallow pools,57.6,1,1422.65812,A,synthesis of notes; scale assumed,,pools
+as written,all,200,57,frontier,44,frontier N05,Seeded microbes on cropland (fuller note),62.5,1,1423.65812,A,synthesis of notes; scale assumed,,replication/microbial
+as written,all,200,58,renewal,10,renewal,"comparison: buried wood, central (sibling note)",72,1,1424.65812,B,AI model on published inputs,,
+as written,all,200,59,frontier,2,frontier A02,Old carbide-lime yards tilled in place,76.8,0.034,1424.69212,A,synthesis of notes; scale assumed,,replication/limeyards
+as written,all,200,60,classc_e20,9,"trees among crops and on boundaries, Uganda (class C, decades only)",expected (E20),79.1,0.00063,1424.69275,C,AI calculation on published inputs,,
+as written,all,200,61,expected,20,expected/bio6,"expected (E20): Ethanol fermentation CO2, six named works",79.5,1.26,1425.95275,A,AI simulation on sibling notes' models,,replication/fermentation
+as written,all,200,62,expected,21,expected/biot,"expected (E20): Ethanol fermentation CO2, typical works",80.3,0.155,1426.10775,A,AI simulation on sibling notes' models,,replication/fermentation
+as written,all,200,63,replication/reconcile_amine,11,replication/reconcile_amine,"solid amine, EXTREME COMBINATION, not defended: 5-year sorbent with Academies' low contactor and fan power, all-in",81,1,1427.10775,A,AI reconciliation of two AI desk estimates,,
+as written,all,200,64,coverage_e20,3,coverage_e20,"expected (E20): Full inversion ploughing of old pasture, New Zealand type, 10,000 ha a year",82.2,0.062,1427.16975,C,AI calculation on published inputs,paper case,
+as written,all,200,65,expected,16,expected/slash,"expected (E20): Forest slash piles buried, not burned",85.2,0.53,1427.69975,B,AI simulation on sibling notes' models,,
+as written,all,200,66,expected,24,expected/coarse,"expected (E20), coarse three-case average: Red mud farming",86.1,0,1427.69975,A,AI three-case average,,
+as written,all,200,67,expected,3,expected/eff100,"expected (E20): Alkaline wastewater, 100,000 t/y of alkali (hypothetical; ../effluent_sites model)",86.3,0.0058,1427.70555,A,result of ../effluent_sites model,,consent_e20
+as written,all,200,68,frontier,5,frontier A05,Steel slag fines dosed to power-plant cooling water,86.3,0.39,1428.09555,A,synthesis of notes; scale assumed,,replication/reconcile_slag
+as written,all,200,69,classc_e20,1,"farmer-managed regeneration on cropland, Sahel (class C, decades only)",expected (E20),89.6,0.039,1428.13455,C,AI calculation on published inputs,,
+as written,all,200,70,replication/biomass,1,replication/biomass,wood in a clay-capped vault,91.2,1,1429.13455,B,AI model on published inputs,,
+as written,all,200,71,classc_e20,5,"trees in grazed pasture, Colombia silvopastoral project (class C, decades only)",expected (E20),96.8,0.053,1429.18755,C,AI calculation on published inputs,,
+as written,all,200,72,expected,13,expected/inj01,"expected (E20): Compress and inject only, 0.1 Mt/y (no capture)",98.9,0.1,1429.28755,A,AI simulation on sibling notes' models,,
+as written,all,200,73,biochar,1,biochar,"artisan kiln, class B",100,0.2,1429.48755,B,"AI model on field emission data, published fees, assumed labour",,replication/biomass
+as written,all,200,74,claims,4,DACCS,Gt-scale learning forecast (Young),100,1000,2429.48755,A,model,,
+as written,all,200,75,frontier,42,frontier N02,Catalyst for native silicate weathering,103,2,2431.48755,A,synthesis of notes; scale assumed,,
+as written,all,200,76,classc_e20,25,"mangrove replanting, Senegal (class C, decades only)",expected (E20),104,0.0077,2431.49525,C,AI calculation on published inputs,,
+as written,all,200,77,expected,6,expected/lime_wet,"expected (E20): Thin waste lime, humid (hypothetical)",109,0.198,2431.69325,A,AI simulation on sibling notes' models,,
+as written,all,200,78,microbial/fieldcheck,7,microbial/fieldcheck,"expected (E20) 2 Mha, generous prior, silicate 0.7",116,1.01,2432.70325,unproven; A by argument only if silicate-sourced,AI calculation; prior judgment dominates; one seller field season,,
+as written,all,200,79,frontier,4,frontier A04,Hydroxide film regenerated with waste lime,117.6,0.15,2432.85325,A,synthesis of notes; scale assumed,,replication/reconcile_lowest
+as written,all,200,80,replication/croprock,3,replication/croprock,best-defensible,127,1,2433.85325,A,"AI calculation on field, model and assumed inputs, checked",,
+as written,all,200,81,redteam3/engineered,4,redteam3/engineered,Electro-base from desalination brine to the sea: corner,128,0.2,2434.05325,A if the alkalinity stays dissolved,AI calculation,,
+as written,all,200,82,classc_e20,13,"improved cropping with trees, Kenya project at its own planned gain (class C, decades only)",expected (E20),133,0.009,2434.06225,C,AI calculation on published inputs,,
+as written,all,200,83,frontier,13,frontier A13,Oil-shale and high-lime ash tilled,134.7,0.016,2434.07825,A,synthesis of notes; scale documented (named site),,replication/ash
+as written,all,200,84,expected,19,expected/iron,"expected (E20): Ocean iron, 100-year count",140,0.984,2435.06225,B,AI simulation on sibling notes' models,,
+as written,all,200,85,replication/reconcile_machine,7,replication/reconcile_machine,"hydroxide and calcium loop, reconciled, best on paper, capture only",142.2,1,2436.06225,A,AI reconciliation of two AI desk estimates,,
+as written,all,200,86,classc_e20,29,"fire protection and assisted regrowth of idle Imperata grassland, Philippines method (class C, decades only)",expected (E20),147,0.013,2436.07525,C,AI calculation on published inputs,,
+as written,all,200,87,expected,18,expected/char,expected (E20): Field-kiln biochar,150,0.412,2436.48725,B,AI simulation on sibling notes' models,,
+as written,all,200,88,frontier,43,frontier N03,Trees that deposit soil carbonate,153,0.2,2436.68725,B,synthesis of notes; scale assumed,,
+as written,all,200,89,expected,8,expected/pool_wet,"expected (E20): Lime slurry pools, humid (hypothetical)",154,0.043,2436.73025,A,AI simulation on sibling notes' models,,
+as written,all,200,90,expected,17,expected/wood,expected (E20): Buried wood in clay vaults,157,0.379,2437.10925,B,AI simulation on sibling notes' models,,
+as written,all,200,91,frontier,27,frontier A27,Sorbent or solvent machines with geologic storage,158.1,1000,3437.10925,A,synthesis of notes; scale extrapolated,,replication/reconcile_machine
+as written,all,200,92,frontier,21,frontier A21,River alkalinity dosing with bought rock,159.9,0.011,3437.12025,A,synthesis of notes; scale documented (contract),,
+as written,all,200,93,expected,5,expected/lime_dry,"expected (E20): Thin waste lime, dry stock (Wuhai scale)",162,0.00956,3437.12981,A,AI simulation on sibling notes' models,,idle_lime_e20
+as written,all,200,94,bio,10,ocean iron,deployment models,180,1,3438.12981,B-C [A],model; no commercial programme,,
+as written,all,200,95,replication/looping,3,replication/looping,caoh2_oxyfuel_best,186.1,1,3439.12981,A,AI desk calculation on lab rates and paper plant costs,,
+as written,all,200,96,frontier,25,frontier A25,Crushed silicate on cropland,186.5,500,3939.12981,A,synthesis of notes; scale extrapolated,,replication/croprock
+as written,all,200,97,frontier,9,frontier A09,Humidity-swing resin feeding slag fines,192.5,0.15,3939.27981,A,synthesis of notes; scale assumed,,replication/reconcile_lowest
 as written,durability_A,5,1,consent_e20,48,alkaline wastewater left un-neutralized (class A),"expected (E20) paper 200,000 t/y works; second session, high end 5/20/75; avoided acid purchase counted (not the study's rule), 150 USD/t",-764,0.0138,0.0138,A,AI model on desk inputs; judged consent,paper case,
 as written,durability_A,5,2,replication/effluent,9,replication/effluent,blind best 500000 net t/yr (verra),0.99,0.5,0.5138,A,AI model (superseded by check rows),paper case,replication/effluent
 as written,durability_A,5,3,challenge,2,challenge,Acetylene-lime slurry into shallow pools,2.7,1,1.5138,A,AI calculation; PAPER CASE at the low end,paper case,pools
@@ -300,7 +304,8 @@ as written,durability_A,20,13,replication/leachate,8,replication/leachate,checke
 as written,durability_A,20,14,biogenic,1,biogenic_point_source_storage,literature_floor_1Mt,17.5,1,12.8838,A,AI composite of engineering models,,
 as written,durability_A,20,15,hub_e20,15,"fermentation CO2 stored underground (biogenic point source, not direct air capture)","floor (not an expected cost): all inputs at their best end, 1 Mt stored a year",17.9,0.946,13.8298,A,AI arithmetic on assumed best-case inputs,stacked best case,
 as written,durability_A,20,16,expected,15,expected/inp01,"expected (E20): Monitor and register in place only, 0.1 Mt/y",18.5,0.1,13.9298,A,AI simulation on sibling notes' models,,
-as written,durability_A,20,17,roadmap,15,roadmap,"unground slag on a tidal shore, reaction needed for $20",20,1,14.9298,A,AI calculation,,replication/reconcile_slag
+as written,durability_A,20,17,redteam_e20,4,redteam_e20 / paper works,expected (E20): one works of 1060000 t CO2-eq/y,20,0.0221,13.9519,A,AI calculation,paper case,
+as written,durability_A,20,18,roadmap,15,roadmap,"unground slag on a tidal shore, reaction needed for $20",20,1,14.9519,A,AI calculation,,replication/reconcile_slag
 as written,durability_A,50,1,consent_e20,48,alkaline wastewater left un-neutralized (class A),"expected (E20) paper 200,000 t/y works; second session, high end 5/20/75; avoided acid purchase counted (not the study's rule), 150 USD/t",-764,0.0138,0.0138,A,AI model on desk inputs; judged consent,paper case,
 as written,durability_A,50,2,replication/effluent,9,replication/effluent,blind best 500000 net t/yr (verra),0.99,0.5,0.5138,A,AI model (superseded by check rows),paper case,replication/effluent
 as written,durability_A,50,3,challenge,2,challenge,Acetylene-lime slurry into shallow pools,2.7,1,1.5138,A,AI calculation; PAPER CASE at the low end,paper case,pools
@@ -317,21 +322,22 @@ as written,durability_A,50,13,replication/leachate,8,replication/leachate,checke
 as written,durability_A,50,14,biogenic,1,biogenic_point_source_storage,literature_floor_1Mt,17.5,1,12.8838,A,AI composite of engineering models,,
 as written,durability_A,50,15,hub_e20,15,"fermentation CO2 stored underground (biogenic point source, not direct air capture)","floor (not an expected cost): all inputs at their best end, 1 Mt stored a year",17.9,0.946,13.8298,A,AI arithmetic on assumed best-case inputs,stacked best case,
 as written,durability_A,50,16,expected,15,expected/inp01,"expected (E20): Monitor and register in place only, 0.1 Mt/y",18.5,0.1,13.9298,A,AI simulation on sibling notes' models,,
-as written,durability_A,50,17,roadmap,15,roadmap,"unground slag on a tidal shore, reaction needed for $20",20,1,14.9298,A,AI calculation,,replication/reconcile_slag
-as written,durability_A,50,18,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,23.6298,A,AI calculation,,
-as written,durability_A,50,19,sweep_e20,7,sweep_e20,"Tequila stillage down wells, Valles region, best",25.5,0.174,23.8038,A,AI calculation,,
-as written,durability_A,50,20,frontier,20,frontier A20,Free limestone fines beside a river,25.9,0.05,23.8538,A,synthesis of notes; scale assumed,,replication/riverfines
-as written,durability_A,50,21,redteam2/industrial,6,redteam2/industrial,Wet and harrow Attarat oil-shale ash in thin lifts: best,26.9,0.11946,23.97326,A,AI calculation,,
-as written,durability_A,50,22,expected,12,expected/inj1,"expected (E20): Compress and inject only, 1 Mt/y (no capture)",30.7,1,24.97326,A,AI simulation on sibling notes' models,,
-as written,durability_A,50,23,enrich/plant,12,enrich/plant,"(a) fixed sheets behind curtains, best defensible values, capital charge 5%",32.1,0.15,25.12326,A,AI calculation,,replication/reconcile_lowest
-as written,durability_A,50,24,frontier,18,frontier A18,Alkaline effluent no longer neutralized with acid,34.2,0.019,25.14226,A,synthesis of notes; scale inferred (named site),,replication/effluent
-as written,durability_A,50,25,frontier,6,frontier A06,Unground steel slag on a macro-tidal shore,34.4,1,26.14226,A,synthesis of notes; scale assumed,,replication/reconcile_slag
-as written,durability_A,50,26,levers,9,levers synthesis,"(c) humidity-swing resin, mineral sink, best",34.5,0.15,26.29226,A,AI synthesis of AI calculations,,replication/reconcile_lowest
-as written,durability_A,50,27,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,26.32226,A,AI calculation on lab-based gain,,
-as written,durability_A,50,28,replication/fermentation,8,"ethanol fermentation CO2, biogenic point source, not direct air capture","expected (E20), reconciled: 2035 judgment: large on-site plant",36.6,0.552,26.87426,A,AI simulation on reported capital and assumed running costs,,
-as written,durability_A,50,29,china_acid_e20,11,alkaline wastewater released without acid (class A),hypothetical: all Keqiao acid at one works; consent held (not E20),39.2,0.0508,26.92506,A,AI model on public procurement and permit files; judged consent,paper case,
-as written,durability_A,50,30,biogenic_e20,5,"biogenic point source storage (fermentation CO2, not direct air capture)",expected (E20) paper case: one new 1 Mt/y well on site,45.9,0.706,27.63106,A,AI Monte Carlo on reported and assumed inputs,,
-as written,durability_A,50,31,expected,4,expected/eff200,"expected (E20): Alkaline wastewater, 200,000 t/y of alkali (hypothetical; ../effluent_sites model)",48.4,0.0116,27.64266,A,result of ../effluent_sites model,,consent_e20
+as written,durability_A,50,17,redteam_e20,4,redteam_e20 / paper works,expected (E20): one works of 1060000 t CO2-eq/y,20,0.0221,13.9519,A,AI calculation,paper case,
+as written,durability_A,50,18,roadmap,15,roadmap,"unground slag on a tidal shore, reaction needed for $20",20,1,14.9519,A,AI calculation,,replication/reconcile_slag
+as written,durability_A,50,19,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,23.6519,A,AI calculation,,
+as written,durability_A,50,20,sweep_e20,7,sweep_e20,"Tequila stillage down wells, Valles region, best",25.5,0.174,23.8259,A,AI calculation,,
+as written,durability_A,50,21,frontier,20,frontier A20,Free limestone fines beside a river,25.9,0.05,23.8759,A,synthesis of notes; scale assumed,,replication/riverfines
+as written,durability_A,50,22,redteam2/industrial,6,redteam2/industrial,Wet and harrow Attarat oil-shale ash in thin lifts: best,26.9,0.11946,23.99536,A,AI calculation,,
+as written,durability_A,50,23,expected,12,expected/inj1,"expected (E20): Compress and inject only, 1 Mt/y (no capture)",30.7,1,24.99536,A,AI simulation on sibling notes' models,,
+as written,durability_A,50,24,enrich/plant,12,enrich/plant,"(a) fixed sheets behind curtains, best defensible values, capital charge 5%",32.1,0.15,25.14536,A,AI calculation,,replication/reconcile_lowest
+as written,durability_A,50,25,frontier,18,frontier A18,Alkaline effluent no longer neutralized with acid,34.2,0.019,25.16436,A,synthesis of notes; scale inferred (named site),,replication/effluent
+as written,durability_A,50,26,frontier,6,frontier A06,Unground steel slag on a macro-tidal shore,34.4,1,26.16436,A,synthesis of notes; scale assumed,,replication/reconcile_slag
+as written,durability_A,50,27,levers,9,levers synthesis,"(c) humidity-swing resin, mineral sink, best",34.5,0.15,26.31436,A,AI synthesis of AI calculations,,replication/reconcile_lowest
+as written,durability_A,50,28,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,26.34436,A,AI calculation on lab-based gain,,
+as written,durability_A,50,29,replication/fermentation,8,"ethanol fermentation CO2, biogenic point source, not direct air capture","expected (E20), reconciled: 2035 judgment: large on-site plant",36.6,0.552,26.89636,A,AI simulation on reported capital and assumed running costs,,
+as written,durability_A,50,30,china_acid_e20,11,alkaline wastewater released without acid (class A),hypothetical: all Keqiao acid at one works; consent held (not E20),39.2,0.0508,26.94716,A,AI model on public procurement and permit files; judged consent,paper case,
+as written,durability_A,50,31,biogenic_e20,5,"biogenic point source storage (fermentation CO2, not direct air capture)",expected (E20) paper case: one new 1 Mt/y well on site,45.9,0.706,27.65316,A,AI Monte Carlo on reported and assumed inputs,,
+as written,durability_A,50,32,expected,4,expected/eff200,"expected (E20): Alkaline wastewater, 200,000 t/y of alkali (hypothetical; ../effluent_sites model)",48.4,0.0116,27.66476,A,result of ../effluent_sites model,,consent_e20
 as written,durability_A,100,1,consent_e20,48,alkaline wastewater left un-neutralized (class A),"expected (E20) paper 200,000 t/y works; second session, high end 5/20/75; avoided acid purchase counted (not the study's rule), 150 USD/t",-764,0.0138,0.0138,A,AI model on desk inputs; judged consent,paper case,
 as written,durability_A,100,2,replication/effluent,9,replication/effluent,blind best 500000 net t/yr (verra),0.99,0.5,0.5138,A,AI model (superseded by check rows),paper case,replication/effluent
 as written,durability_A,100,3,challenge,2,challenge,Acetylene-lime slurry into shallow pools,2.7,1,1.5138,A,AI calculation; PAPER CASE at the low end,paper case,pools
@@ -348,34 +354,35 @@ as written,durability_A,100,13,replication/leachate,8,replication/leachate,check
 as written,durability_A,100,14,biogenic,1,biogenic_point_source_storage,literature_floor_1Mt,17.5,1,12.8838,A,AI composite of engineering models,,
 as written,durability_A,100,15,hub_e20,15,"fermentation CO2 stored underground (biogenic point source, not direct air capture)","floor (not an expected cost): all inputs at their best end, 1 Mt stored a year",17.9,0.946,13.8298,A,AI arithmetic on assumed best-case inputs,stacked best case,
 as written,durability_A,100,16,expected,15,expected/inp01,"expected (E20): Monitor and register in place only, 0.1 Mt/y",18.5,0.1,13.9298,A,AI simulation on sibling notes' models,,
-as written,durability_A,100,17,roadmap,15,roadmap,"unground slag on a tidal shore, reaction needed for $20",20,1,14.9298,A,AI calculation,,replication/reconcile_slag
-as written,durability_A,100,18,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,23.6298,A,AI calculation,,
-as written,durability_A,100,19,sweep_e20,7,sweep_e20,"Tequila stillage down wells, Valles region, best",25.5,0.174,23.8038,A,AI calculation,,
-as written,durability_A,100,20,frontier,20,frontier A20,Free limestone fines beside a river,25.9,0.05,23.8538,A,synthesis of notes; scale assumed,,replication/riverfines
-as written,durability_A,100,21,redteam2/industrial,6,redteam2/industrial,Wet and harrow Attarat oil-shale ash in thin lifts: best,26.9,0.11946,23.97326,A,AI calculation,,
-as written,durability_A,100,22,expected,12,expected/inj1,"expected (E20): Compress and inject only, 1 Mt/y (no capture)",30.7,1,24.97326,A,AI simulation on sibling notes' models,,
-as written,durability_A,100,23,enrich/plant,12,enrich/plant,"(a) fixed sheets behind curtains, best defensible values, capital charge 5%",32.1,0.15,25.12326,A,AI calculation,,replication/reconcile_lowest
-as written,durability_A,100,24,frontier,18,frontier A18,Alkaline effluent no longer neutralized with acid,34.2,0.019,25.14226,A,synthesis of notes; scale inferred (named site),,replication/effluent
-as written,durability_A,100,25,frontier,6,frontier A06,Unground steel slag on a macro-tidal shore,34.4,1,26.14226,A,synthesis of notes; scale assumed,,replication/reconcile_slag
-as written,durability_A,100,26,levers,9,levers synthesis,"(c) humidity-swing resin, mineral sink, best",34.5,0.15,26.29226,A,AI synthesis of AI calculations,,replication/reconcile_lowest
-as written,durability_A,100,27,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,26.32226,A,AI calculation on lab-based gain,,
-as written,durability_A,100,28,replication/fermentation,8,"ethanol fermentation CO2, biogenic point source, not direct air capture","expected (E20), reconciled: 2035 judgment: large on-site plant",36.6,0.552,26.87426,A,AI simulation on reported capital and assumed running costs,,
-as written,durability_A,100,29,china_acid_e20,11,alkaline wastewater released without acid (class A),hypothetical: all Keqiao acid at one works; consent held (not E20),39.2,0.0508,26.92506,A,AI model on public procurement and permit files; judged consent,paper case,
-as written,durability_A,100,30,biogenic_e20,5,"biogenic point source storage (fermentation CO2, not direct air capture)",expected (E20) paper case: one new 1 Mt/y well on site,45.9,0.706,27.63106,A,AI Monte Carlo on reported and assumed inputs,,
-as written,durability_A,100,31,expected,4,expected/eff200,"expected (E20): Alkaline wastewater, 200,000 t/y of alkali (hypothetical; ../effluent_sites model)",48.4,0.0116,27.64266,A,result of ../effluent_sites model,,consent_e20
-as written,durability_A,100,32,frontier,1,frontier A01,Fresh carbide lime spread in thin layers,51.6,0.21,27.85266,A,synthesis of notes; scale assumed,,replication/reconcile_lime
-as written,durability_A,100,33,korea,5,korea,Landfilled coal ash,55,0.036,27.88866,A,sibling model applied to Korean statistics,,
-as written,durability_A,100,34,frontier,3,frontier A03,Carbide-lime slurry in shallow pools,57.6,1,28.88866,A,synthesis of notes; scale assumed,,pools
-as written,durability_A,100,35,frontier,44,frontier N05,Seeded microbes on cropland (fuller note),62.5,1,29.88866,A,synthesis of notes; scale assumed,,replication/microbial
-as written,durability_A,100,36,frontier,2,frontier A02,Old carbide-lime yards tilled in place,76.8,0.034,29.92266,A,synthesis of notes; scale assumed,,replication/limeyards
-as written,durability_A,100,37,expected,20,expected/bio6,"expected (E20): Ethanol fermentation CO2, six named works",79.5,1.26,31.18266,A,AI simulation on sibling notes' models,,replication/fermentation
-as written,durability_A,100,38,expected,21,expected/biot,"expected (E20): Ethanol fermentation CO2, typical works",80.3,0.155,31.33766,A,AI simulation on sibling notes' models,,replication/fermentation
-as written,durability_A,100,39,replication/reconcile_amine,11,replication/reconcile_amine,"solid amine, EXTREME COMBINATION, not defended: 5-year sorbent with Academies' low contactor and fan power, all-in",81,1,32.33766,A,AI reconciliation of two AI desk estimates,,
-as written,durability_A,100,40,expected,24,expected/coarse,"expected (E20), coarse three-case average: Red mud farming",86.1,0,32.33766,A,AI three-case average,,
-as written,durability_A,100,41,expected,3,expected/eff100,"expected (E20): Alkaline wastewater, 100,000 t/y of alkali (hypothetical; ../effluent_sites model)",86.3,0.0058,32.34346,A,result of ../effluent_sites model,,consent_e20
-as written,durability_A,100,42,frontier,5,frontier A05,Steel slag fines dosed to power-plant cooling water,86.3,0.39,32.73346,A,synthesis of notes; scale assumed,,replication/reconcile_slag
-as written,durability_A,100,43,expected,13,expected/inj01,"expected (E20): Compress and inject only, 0.1 Mt/y (no capture)",98.9,0.1,32.83346,A,AI simulation on sibling notes' models,,
-as written,durability_A,100,44,claims,4,DACCS,Gt-scale learning forecast (Young),100,1000,1032.83346,A,model,,
+as written,durability_A,100,17,redteam_e20,4,redteam_e20 / paper works,expected (E20): one works of 1060000 t CO2-eq/y,20,0.0221,13.9519,A,AI calculation,paper case,
+as written,durability_A,100,18,roadmap,15,roadmap,"unground slag on a tidal shore, reaction needed for $20",20,1,14.9519,A,AI calculation,,replication/reconcile_slag
+as written,durability_A,100,19,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,23.6519,A,AI calculation,,
+as written,durability_A,100,20,sweep_e20,7,sweep_e20,"Tequila stillage down wells, Valles region, best",25.5,0.174,23.8259,A,AI calculation,,
+as written,durability_A,100,21,frontier,20,frontier A20,Free limestone fines beside a river,25.9,0.05,23.8759,A,synthesis of notes; scale assumed,,replication/riverfines
+as written,durability_A,100,22,redteam2/industrial,6,redteam2/industrial,Wet and harrow Attarat oil-shale ash in thin lifts: best,26.9,0.11946,23.99536,A,AI calculation,,
+as written,durability_A,100,23,expected,12,expected/inj1,"expected (E20): Compress and inject only, 1 Mt/y (no capture)",30.7,1,24.99536,A,AI simulation on sibling notes' models,,
+as written,durability_A,100,24,enrich/plant,12,enrich/plant,"(a) fixed sheets behind curtains, best defensible values, capital charge 5%",32.1,0.15,25.14536,A,AI calculation,,replication/reconcile_lowest
+as written,durability_A,100,25,frontier,18,frontier A18,Alkaline effluent no longer neutralized with acid,34.2,0.019,25.16436,A,synthesis of notes; scale inferred (named site),,replication/effluent
+as written,durability_A,100,26,frontier,6,frontier A06,Unground steel slag on a macro-tidal shore,34.4,1,26.16436,A,synthesis of notes; scale assumed,,replication/reconcile_slag
+as written,durability_A,100,27,levers,9,levers synthesis,"(c) humidity-swing resin, mineral sink, best",34.5,0.15,26.31436,A,AI synthesis of AI calculations,,replication/reconcile_lowest
+as written,durability_A,100,28,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,26.34436,A,AI calculation on lab-based gain,,
+as written,durability_A,100,29,replication/fermentation,8,"ethanol fermentation CO2, biogenic point source, not direct air capture","expected (E20), reconciled: 2035 judgment: large on-site plant",36.6,0.552,26.89636,A,AI simulation on reported capital and assumed running costs,,
+as written,durability_A,100,30,china_acid_e20,11,alkaline wastewater released without acid (class A),hypothetical: all Keqiao acid at one works; consent held (not E20),39.2,0.0508,26.94716,A,AI model on public procurement and permit files; judged consent,paper case,
+as written,durability_A,100,31,biogenic_e20,5,"biogenic point source storage (fermentation CO2, not direct air capture)",expected (E20) paper case: one new 1 Mt/y well on site,45.9,0.706,27.65316,A,AI Monte Carlo on reported and assumed inputs,,
+as written,durability_A,100,32,expected,4,expected/eff200,"expected (E20): Alkaline wastewater, 200,000 t/y of alkali (hypothetical; ../effluent_sites model)",48.4,0.0116,27.66476,A,result of ../effluent_sites model,,consent_e20
+as written,durability_A,100,33,frontier,1,frontier A01,Fresh carbide lime spread in thin layers,51.6,0.21,27.87476,A,synthesis of notes; scale assumed,,replication/reconcile_lime
+as written,durability_A,100,34,korea,5,korea,Landfilled coal ash,55,0.036,27.91076,A,sibling model applied to Korean statistics,,
+as written,durability_A,100,35,frontier,3,frontier A03,Carbide-lime slurry in shallow pools,57.6,1,28.91076,A,synthesis of notes; scale assumed,,pools
+as written,durability_A,100,36,frontier,44,frontier N05,Seeded microbes on cropland (fuller note),62.5,1,29.91076,A,synthesis of notes; scale assumed,,replication/microbial
+as written,durability_A,100,37,frontier,2,frontier A02,Old carbide-lime yards tilled in place,76.8,0.034,29.94476,A,synthesis of notes; scale assumed,,replication/limeyards
+as written,durability_A,100,38,expected,20,expected/bio6,"expected (E20): Ethanol fermentation CO2, six named works",79.5,1.26,31.20476,A,AI simulation on sibling notes' models,,replication/fermentation
+as written,durability_A,100,39,expected,21,expected/biot,"expected (E20): Ethanol fermentation CO2, typical works",80.3,0.155,31.35976,A,AI simulation on sibling notes' models,,replication/fermentation
+as written,durability_A,100,40,replication/reconcile_amine,11,replication/reconcile_amine,"solid amine, EXTREME COMBINATION, not defended: 5-year sorbent with Academies' low contactor and fan power, all-in",81,1,32.35976,A,AI reconciliation of two AI desk estimates,,
+as written,durability_A,100,41,expected,24,expected/coarse,"expected (E20), coarse three-case average: Red mud farming",86.1,0,32.35976,A,AI three-case average,,
+as written,durability_A,100,42,expected,3,expected/eff100,"expected (E20): Alkaline wastewater, 100,000 t/y of alkali (hypothetical; ../effluent_sites model)",86.3,0.0058,32.36556,A,result of ../effluent_sites model,,consent_e20
+as written,durability_A,100,43,frontier,5,frontier A05,Steel slag fines dosed to power-plant cooling water,86.3,0.39,32.75556,A,synthesis of notes; scale assumed,,replication/reconcile_slag
+as written,durability_A,100,44,expected,13,expected/inj01,"expected (E20): Compress and inject only, 0.1 Mt/y (no capture)",98.9,0.1,32.85556,A,AI simulation on sibling notes' models,,
+as written,durability_A,100,45,claims,4,DACCS,Gt-scale learning forecast (Young),100,1000,1032.85556,A,model,,
 as written,durability_A,200,1,consent_e20,48,alkaline wastewater left un-neutralized (class A),"expected (E20) paper 200,000 t/y works; second session, high end 5/20/75; avoided acid purchase counted (not the study's rule), 150 USD/t",-764,0.0138,0.0138,A,AI model on desk inputs; judged consent,paper case,
 as written,durability_A,200,2,replication/effluent,9,replication/effluent,blind best 500000 net t/yr (verra),0.99,0.5,0.5138,A,AI model (superseded by check rows),paper case,replication/effluent
 as written,durability_A,200,3,challenge,2,challenge,Acetylene-lime slurry into shallow pools,2.7,1,1.5138,A,AI calculation; PAPER CASE at the low end,paper case,pools
@@ -392,48 +399,49 @@ as written,durability_A,200,13,replication/leachate,8,replication/leachate,check
 as written,durability_A,200,14,biogenic,1,biogenic_point_source_storage,literature_floor_1Mt,17.5,1,12.8838,A,AI composite of engineering models,,
 as written,durability_A,200,15,hub_e20,15,"fermentation CO2 stored underground (biogenic point source, not direct air capture)","floor (not an expected cost): all inputs at their best end, 1 Mt stored a year",17.9,0.946,13.8298,A,AI arithmetic on assumed best-case inputs,stacked best case,
 as written,durability_A,200,16,expected,15,expected/inp01,"expected (E20): Monitor and register in place only, 0.1 Mt/y",18.5,0.1,13.9298,A,AI simulation on sibling notes' models,,
-as written,durability_A,200,17,roadmap,15,roadmap,"unground slag on a tidal shore, reaction needed for $20",20,1,14.9298,A,AI calculation,,replication/reconcile_slag
-as written,durability_A,200,18,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,23.6298,A,AI calculation,,
-as written,durability_A,200,19,sweep_e20,7,sweep_e20,"Tequila stillage down wells, Valles region, best",25.5,0.174,23.8038,A,AI calculation,,
-as written,durability_A,200,20,frontier,20,frontier A20,Free limestone fines beside a river,25.9,0.05,23.8538,A,synthesis of notes; scale assumed,,replication/riverfines
-as written,durability_A,200,21,redteam2/industrial,6,redteam2/industrial,Wet and harrow Attarat oil-shale ash in thin lifts: best,26.9,0.11946,23.97326,A,AI calculation,,
-as written,durability_A,200,22,expected,12,expected/inj1,"expected (E20): Compress and inject only, 1 Mt/y (no capture)",30.7,1,24.97326,A,AI simulation on sibling notes' models,,
-as written,durability_A,200,23,enrich/plant,12,enrich/plant,"(a) fixed sheets behind curtains, best defensible values, capital charge 5%",32.1,0.15,25.12326,A,AI calculation,,replication/reconcile_lowest
-as written,durability_A,200,24,frontier,18,frontier A18,Alkaline effluent no longer neutralized with acid,34.2,0.019,25.14226,A,synthesis of notes; scale inferred (named site),,replication/effluent
-as written,durability_A,200,25,frontier,6,frontier A06,Unground steel slag on a macro-tidal shore,34.4,1,26.14226,A,synthesis of notes; scale assumed,,replication/reconcile_slag
-as written,durability_A,200,26,levers,9,levers synthesis,"(c) humidity-swing resin, mineral sink, best",34.5,0.15,26.29226,A,AI synthesis of AI calculations,,replication/reconcile_lowest
-as written,durability_A,200,27,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,26.32226,A,AI calculation on lab-based gain,,
-as written,durability_A,200,28,replication/fermentation,8,"ethanol fermentation CO2, biogenic point source, not direct air capture","expected (E20), reconciled: 2035 judgment: large on-site plant",36.6,0.552,26.87426,A,AI simulation on reported capital and assumed running costs,,
-as written,durability_A,200,29,china_acid_e20,11,alkaline wastewater released without acid (class A),hypothetical: all Keqiao acid at one works; consent held (not E20),39.2,0.0508,26.92506,A,AI model on public procurement and permit files; judged consent,paper case,
-as written,durability_A,200,30,biogenic_e20,5,"biogenic point source storage (fermentation CO2, not direct air capture)",expected (E20) paper case: one new 1 Mt/y well on site,45.9,0.706,27.63106,A,AI Monte Carlo on reported and assumed inputs,,
-as written,durability_A,200,31,expected,4,expected/eff200,"expected (E20): Alkaline wastewater, 200,000 t/y of alkali (hypothetical; ../effluent_sites model)",48.4,0.0116,27.64266,A,result of ../effluent_sites model,,consent_e20
-as written,durability_A,200,32,frontier,1,frontier A01,Fresh carbide lime spread in thin layers,51.6,0.21,27.85266,A,synthesis of notes; scale assumed,,replication/reconcile_lime
-as written,durability_A,200,33,korea,5,korea,Landfilled coal ash,55,0.036,27.88866,A,sibling model applied to Korean statistics,,
-as written,durability_A,200,34,frontier,3,frontier A03,Carbide-lime slurry in shallow pools,57.6,1,28.88866,A,synthesis of notes; scale assumed,,pools
-as written,durability_A,200,35,frontier,44,frontier N05,Seeded microbes on cropland (fuller note),62.5,1,29.88866,A,synthesis of notes; scale assumed,,replication/microbial
-as written,durability_A,200,36,frontier,2,frontier A02,Old carbide-lime yards tilled in place,76.8,0.034,29.92266,A,synthesis of notes; scale assumed,,replication/limeyards
-as written,durability_A,200,37,expected,20,expected/bio6,"expected (E20): Ethanol fermentation CO2, six named works",79.5,1.26,31.18266,A,AI simulation on sibling notes' models,,replication/fermentation
-as written,durability_A,200,38,expected,21,expected/biot,"expected (E20): Ethanol fermentation CO2, typical works",80.3,0.155,31.33766,A,AI simulation on sibling notes' models,,replication/fermentation
-as written,durability_A,200,39,replication/reconcile_amine,11,replication/reconcile_amine,"solid amine, EXTREME COMBINATION, not defended: 5-year sorbent with Academies' low contactor and fan power, all-in",81,1,32.33766,A,AI reconciliation of two AI desk estimates,,
-as written,durability_A,200,40,expected,24,expected/coarse,"expected (E20), coarse three-case average: Red mud farming",86.1,0,32.33766,A,AI three-case average,,
-as written,durability_A,200,41,expected,3,expected/eff100,"expected (E20): Alkaline wastewater, 100,000 t/y of alkali (hypothetical; ../effluent_sites model)",86.3,0.0058,32.34346,A,result of ../effluent_sites model,,consent_e20
-as written,durability_A,200,42,frontier,5,frontier A05,Steel slag fines dosed to power-plant cooling water,86.3,0.39,32.73346,A,synthesis of notes; scale assumed,,replication/reconcile_slag
-as written,durability_A,200,43,expected,13,expected/inj01,"expected (E20): Compress and inject only, 0.1 Mt/y (no capture)",98.9,0.1,32.83346,A,AI simulation on sibling notes' models,,
-as written,durability_A,200,44,claims,4,DACCS,Gt-scale learning forecast (Young),100,1000,1032.83346,A,model,,
-as written,durability_A,200,45,biochar,2,biochar,"artisan kiln, class A (standard's PAC claim)",102,0.2,1033.03346,A,"AI model on field emission data, published fees, assumed labour",,replication/biomass
-as written,durability_A,200,46,frontier,42,frontier N02,Catalyst for native silicate weathering,103,2,1035.03346,A,synthesis of notes; scale assumed,,
-as written,durability_A,200,47,expected,6,expected/lime_wet,"expected (E20): Thin waste lime, humid (hypothetical)",109,0.198,1035.23146,A,AI simulation on sibling notes' models,,
-as written,durability_A,200,48,frontier,4,frontier A04,Hydroxide film regenerated with waste lime,117.6,0.15,1035.38146,A,synthesis of notes; scale assumed,,replication/reconcile_lowest
-as written,durability_A,200,49,replication/croprock,3,replication/croprock,best-defensible,127,1,1036.38146,A,"AI calculation on field, model and assumed inputs, checked",,
-as written,durability_A,200,50,frontier,13,frontier A13,Oil-shale and high-lime ash tilled,134.7,0.016,1036.39746,A,synthesis of notes; scale documented (named site),,replication/ash
-as written,durability_A,200,51,replication/reconcile_machine,7,replication/reconcile_machine,"hydroxide and calcium loop, reconciled, best on paper, capture only",142.2,1,1037.39746,A,AI reconciliation of two AI desk estimates,,
-as written,durability_A,200,52,expected,8,expected/pool_wet,"expected (E20): Lime slurry pools, humid (hypothetical)",154,0.043,1037.44046,A,AI simulation on sibling notes' models,,
-as written,durability_A,200,53,frontier,27,frontier A27,Sorbent or solvent machines with geologic storage,158.1,1000,2037.44046,A,synthesis of notes; scale extrapolated,,replication/reconcile_machine
-as written,durability_A,200,54,frontier,21,frontier A21,River alkalinity dosing with bought rock,159.9,0.011,2037.45146,A,synthesis of notes; scale documented (contract),,
-as written,durability_A,200,55,expected,5,expected/lime_dry,"expected (E20): Thin waste lime, dry stock (Wuhai scale)",162,0.00956,2037.46102,A,AI simulation on sibling notes' models,,idle_lime_e20
-as written,durability_A,200,56,replication/looping,3,replication/looping,caoh2_oxyfuel_best,186.1,1,2038.46102,A,AI desk calculation on lab rates and paper plant costs,,
-as written,durability_A,200,57,frontier,25,frontier A25,Crushed silicate on cropland,186.5,500,2538.46102,A,synthesis of notes; scale extrapolated,,replication/croprock
-as written,durability_A,200,58,frontier,9,frontier A09,Humidity-swing resin feeding slag fines,192.5,0.15,2538.61102,A,synthesis of notes; scale assumed,,replication/reconcile_lowest
+as written,durability_A,200,17,redteam_e20,4,redteam_e20 / paper works,expected (E20): one works of 1060000 t CO2-eq/y,20,0.0221,13.9519,A,AI calculation,paper case,
+as written,durability_A,200,18,roadmap,15,roadmap,"unground slag on a tidal shore, reaction needed for $20",20,1,14.9519,A,AI calculation,,replication/reconcile_slag
+as written,durability_A,200,19,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,23.6519,A,AI calculation,,
+as written,durability_A,200,20,sweep_e20,7,sweep_e20,"Tequila stillage down wells, Valles region, best",25.5,0.174,23.8259,A,AI calculation,,
+as written,durability_A,200,21,frontier,20,frontier A20,Free limestone fines beside a river,25.9,0.05,23.8759,A,synthesis of notes; scale assumed,,replication/riverfines
+as written,durability_A,200,22,redteam2/industrial,6,redteam2/industrial,Wet and harrow Attarat oil-shale ash in thin lifts: best,26.9,0.11946,23.99536,A,AI calculation,,
+as written,durability_A,200,23,expected,12,expected/inj1,"expected (E20): Compress and inject only, 1 Mt/y (no capture)",30.7,1,24.99536,A,AI simulation on sibling notes' models,,
+as written,durability_A,200,24,enrich/plant,12,enrich/plant,"(a) fixed sheets behind curtains, best defensible values, capital charge 5%",32.1,0.15,25.14536,A,AI calculation,,replication/reconcile_lowest
+as written,durability_A,200,25,frontier,18,frontier A18,Alkaline effluent no longer neutralized with acid,34.2,0.019,25.16436,A,synthesis of notes; scale inferred (named site),,replication/effluent
+as written,durability_A,200,26,frontier,6,frontier A06,Unground steel slag on a macro-tidal shore,34.4,1,26.16436,A,synthesis of notes; scale assumed,,replication/reconcile_slag
+as written,durability_A,200,27,levers,9,levers synthesis,"(c) humidity-swing resin, mineral sink, best",34.5,0.15,26.31436,A,AI synthesis of AI calculations,,replication/reconcile_lowest
+as written,durability_A,200,28,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,26.34436,A,AI calculation on lab-based gain,,
+as written,durability_A,200,29,replication/fermentation,8,"ethanol fermentation CO2, biogenic point source, not direct air capture","expected (E20), reconciled: 2035 judgment: large on-site plant",36.6,0.552,26.89636,A,AI simulation on reported capital and assumed running costs,,
+as written,durability_A,200,30,china_acid_e20,11,alkaline wastewater released without acid (class A),hypothetical: all Keqiao acid at one works; consent held (not E20),39.2,0.0508,26.94716,A,AI model on public procurement and permit files; judged consent,paper case,
+as written,durability_A,200,31,biogenic_e20,5,"biogenic point source storage (fermentation CO2, not direct air capture)",expected (E20) paper case: one new 1 Mt/y well on site,45.9,0.706,27.65316,A,AI Monte Carlo on reported and assumed inputs,,
+as written,durability_A,200,32,expected,4,expected/eff200,"expected (E20): Alkaline wastewater, 200,000 t/y of alkali (hypothetical; ../effluent_sites model)",48.4,0.0116,27.66476,A,result of ../effluent_sites model,,consent_e20
+as written,durability_A,200,33,frontier,1,frontier A01,Fresh carbide lime spread in thin layers,51.6,0.21,27.87476,A,synthesis of notes; scale assumed,,replication/reconcile_lime
+as written,durability_A,200,34,korea,5,korea,Landfilled coal ash,55,0.036,27.91076,A,sibling model applied to Korean statistics,,
+as written,durability_A,200,35,frontier,3,frontier A03,Carbide-lime slurry in shallow pools,57.6,1,28.91076,A,synthesis of notes; scale assumed,,pools
+as written,durability_A,200,36,frontier,44,frontier N05,Seeded microbes on cropland (fuller note),62.5,1,29.91076,A,synthesis of notes; scale assumed,,replication/microbial
+as written,durability_A,200,37,frontier,2,frontier A02,Old carbide-lime yards tilled in place,76.8,0.034,29.94476,A,synthesis of notes; scale assumed,,replication/limeyards
+as written,durability_A,200,38,expected,20,expected/bio6,"expected (E20): Ethanol fermentation CO2, six named works",79.5,1.26,31.20476,A,AI simulation on sibling notes' models,,replication/fermentation
+as written,durability_A,200,39,expected,21,expected/biot,"expected (E20): Ethanol fermentation CO2, typical works",80.3,0.155,31.35976,A,AI simulation on sibling notes' models,,replication/fermentation
+as written,durability_A,200,40,replication/reconcile_amine,11,replication/reconcile_amine,"solid amine, EXTREME COMBINATION, not defended: 5-year sorbent with Academies' low contactor and fan power, all-in",81,1,32.35976,A,AI reconciliation of two AI desk estimates,,
+as written,durability_A,200,41,expected,24,expected/coarse,"expected (E20), coarse three-case average: Red mud farming",86.1,0,32.35976,A,AI three-case average,,
+as written,durability_A,200,42,expected,3,expected/eff100,"expected (E20): Alkaline wastewater, 100,000 t/y of alkali (hypothetical; ../effluent_sites model)",86.3,0.0058,32.36556,A,result of ../effluent_sites model,,consent_e20
+as written,durability_A,200,43,frontier,5,frontier A05,Steel slag fines dosed to power-plant cooling water,86.3,0.39,32.75556,A,synthesis of notes; scale assumed,,replication/reconcile_slag
+as written,durability_A,200,44,expected,13,expected/inj01,"expected (E20): Compress and inject only, 0.1 Mt/y (no capture)",98.9,0.1,32.85556,A,AI simulation on sibling notes' models,,
+as written,durability_A,200,45,claims,4,DACCS,Gt-scale learning forecast (Young),100,1000,1032.85556,A,model,,
+as written,durability_A,200,46,biochar,2,biochar,"artisan kiln, class A (standard's PAC claim)",102,0.2,1033.05556,A,"AI model on field emission data, published fees, assumed labour",,replication/biomass
+as written,durability_A,200,47,frontier,42,frontier N02,Catalyst for native silicate weathering,103,2,1035.05556,A,synthesis of notes; scale assumed,,
+as written,durability_A,200,48,expected,6,expected/lime_wet,"expected (E20): Thin waste lime, humid (hypothetical)",109,0.198,1035.25356,A,AI simulation on sibling notes' models,,
+as written,durability_A,200,49,frontier,4,frontier A04,Hydroxide film regenerated with waste lime,117.6,0.15,1035.40356,A,synthesis of notes; scale assumed,,replication/reconcile_lowest
+as written,durability_A,200,50,replication/croprock,3,replication/croprock,best-defensible,127,1,1036.40356,A,"AI calculation on field, model and assumed inputs, checked",,
+as written,durability_A,200,51,frontier,13,frontier A13,Oil-shale and high-lime ash tilled,134.7,0.016,1036.41956,A,synthesis of notes; scale documented (named site),,replication/ash
+as written,durability_A,200,52,replication/reconcile_machine,7,replication/reconcile_machine,"hydroxide and calcium loop, reconciled, best on paper, capture only",142.2,1,1037.41956,A,AI reconciliation of two AI desk estimates,,
+as written,durability_A,200,53,expected,8,expected/pool_wet,"expected (E20): Lime slurry pools, humid (hypothetical)",154,0.043,1037.46256,A,AI simulation on sibling notes' models,,
+as written,durability_A,200,54,frontier,27,frontier A27,Sorbent or solvent machines with geologic storage,158.1,1000,2037.46256,A,synthesis of notes; scale extrapolated,,replication/reconcile_machine
+as written,durability_A,200,55,frontier,21,frontier A21,River alkalinity dosing with bought rock,159.9,0.011,2037.47356,A,synthesis of notes; scale documented (contract),,
+as written,durability_A,200,56,expected,5,expected/lime_dry,"expected (E20): Thin waste lime, dry stock (Wuhai scale)",162,0.00956,2037.48312,A,AI simulation on sibling notes' models,,idle_lime_e20
+as written,durability_A,200,57,replication/looping,3,replication/looping,caoh2_oxyfuel_best,186.1,1,2038.48312,A,AI desk calculation on lab rates and paper plant costs,,
+as written,durability_A,200,58,frontier,25,frontier A25,Crushed silicate on cropland,186.5,500,2538.48312,A,synthesis of notes; scale extrapolated,,replication/croprock
+as written,durability_A,200,59,frontier,9,frontier A09,Humidity-swing resin feeding slag fines,192.5,0.15,2538.63312,A,synthesis of notes; scale assumed,,replication/reconcile_lowest
 as written,measured_or_documented,5,1,minerals,2,minerals,annual tilling of large flat brucite-bearing tailings,5,0,0,A,AI calculation on measured passive rates,range end,replication/tailings
 as written,measured_or_documented,10,1,minerals,2,minerals,annual tilling of large flat brucite-bearing tailings,5,0,0,A,AI calculation on measured passive rates,range end,replication/tailings
 as written,measured_or_documented,20,1,minerals,2,minerals,annual tilling of large flat brucite-bearing tailings,5,0,0,A,AI calculation on measured passive rates,range end,replication/tailings
@@ -497,6 +505,7 @@ current,all,20,18,hub_e20,15,"fermentation CO2 stored underground (biogenic poin
 current,all,20,19,expected,15,expected/inp01,"expected (E20): Monitor and register in place only, 0.1 Mt/y",18.5,0.1,413.1938,A,AI simulation on sibling notes' models,,
 current,all,20,20,forest_design,9,"forest regrowth (class C, decades only), real programme","expected (E20), rebuilt all-in: Humbo, Ethiopia: land and labor free, no later loss",19,0.017,413.2108,C,AI rebuild of reported spending and tonnes,not durable,
 current,all,20,21,boiler_char_e20,11,char kept from a boiler already burning surplus residue (class B),"paper floor, pyrolyser beside the boiler",19.9,0.042,413.2528,B,"AI model, assumed inputs, published fees",paper case,
+current,all,20,22,redteam_e20,4,redteam_e20 / paper works,expected (E20): one works of 1060000 t CO2-eq/y,20,0.0221,413.2749,A,AI calculation,paper case,
 current,all,50,1,consent_e20,48,alkaline wastewater left un-neutralized (class A),"expected (E20) paper 200,000 t/y works; second session, high end 5/20/75; avoided acid purchase counted (not the study's rule), 150 USD/t",-764,0.0138,0.0138,A,AI model on desk inputs; judged consent,paper case,
 current,all,50,2,replication/effluent,18,replication/effluent,check best 500000 net t/yr (puro; consent granted),3.56,0.5,0.5138,A,AI model,paper case,
 current,all,50,3,challenge,5,challenge,Lake Van overflow tunnel to the Tigris,3.9,15,15.5138,A,AI calculation; PAPER CASE at the low end,paper case,
@@ -518,20 +527,21 @@ current,all,50,18,hub_e20,15,"fermentation CO2 stored underground (biogenic poin
 current,all,50,19,expected,15,expected/inp01,"expected (E20): Monitor and register in place only, 0.1 Mt/y",18.5,0.1,413.1938,A,AI simulation on sibling notes' models,,
 current,all,50,20,forest_design,9,"forest regrowth (class C, decades only), real programme","expected (E20), rebuilt all-in: Humbo, Ethiopia: land and labor free, no later loss",19,0.017,413.2108,C,AI rebuild of reported spending and tonnes,not durable,
 current,all,50,21,boiler_char_e20,11,char kept from a boiler already burning surplus residue (class B),"paper floor, pyrolyser beside the boiler",19.9,0.042,413.2528,B,"AI model, assumed inputs, published fees",paper case,
-current,all,50,22,redteam2/industrial,3,redteam2/industrial,Farm bauxite residue where it is not farmed now: best,20.3,0.04236,413.29516,A if the carbonate stays in place; not shown,AI calculation,,
-current,all,50,23,replication/limeyards,8,replication/limeyards,check best humid,21.5,0.104,413.39916,A,AI calculation,,
-current,all,50,24,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,422.09916,A,AI calculation,,
-current,all,50,25,expected,12,expected/inj1,"expected (E20): Compress and inject only, 1 Mt/y (no capture)",30.7,1,423.09916,A,AI simulation on sibling notes' models,,
-current,all,50,26,anoxic_e20,5,land biomass sunk in an oxygen-free sea basin,"floor, every input favorable (class unproven)",34,0.1,423.19916,unproven,AI calculation,paper case,
-current,all,50,27,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,423.22916,A,AI calculation on lab-based gain,,
-current,all,50,28,replication/fermentation,8,"ethanol fermentation CO2, biogenic point source, not direct air capture","expected (E20), reconciled: 2035 judgment: large on-site plant",36.6,0.552,423.78116,A,AI simulation on reported capital and assumed running costs,,
-current,all,50,29,slurry_e20,18,organic waste slurry injected in deep wells (plant-captured carbon in waste; class as ruled),"best-defensible (class accepted): PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",39.1,0.438,424.21916,unproven,AI calculation,,
-current,all,50,30,china_acid_e20,11,alkaline wastewater released without acid (class A),hypothetical: all Keqiao acid at one works; consent held (not E20),39.2,0.0508,424.26996,A,AI model on public procurement and permit files; judged consent,paper case,
-current,all,50,31,inplace,4,in-place,"steel_slag, tilled, best",39.6,0.026,424.29596,A,model on assumed site,,
-current,all,50,32,forest_design,2,"forest regrowth (class C, decades only)","expected (E20), designed programme, Acre west: Jurua and Tarauaca/Envira",40.6,0.068,424.36396,C,AI calculation on published inputs,,
-current,all,50,33,redteam2/gypsum,3,redteam2/gypsum,gypsum spread on bauxite residue: best,43.8,0.01956,424.38352,A for calcite that stays,AI calculation,,
-current,all,50,34,standing_e20,4,forest regrowth under a payment contract (class C),"expected (E20), Acre far west: Jurua only, carbon standing at year 30",44.9,0.0049,424.38842,C,AI calculation on published inputs,,
-current,all,50,35,biogenic_e20,5,"biogenic point source storage (fermentation CO2, not direct air capture)",expected (E20) paper case: one new 1 Mt/y well on site,45.9,0.706,425.09442,A,AI Monte Carlo on reported and assumed inputs,,
+current,all,50,22,redteam_e20,4,redteam_e20 / paper works,expected (E20): one works of 1060000 t CO2-eq/y,20,0.0221,413.2749,A,AI calculation,paper case,
+current,all,50,23,redteam2/industrial,3,redteam2/industrial,Farm bauxite residue where it is not farmed now: best,20.3,0.04236,413.31726,A if the carbonate stays in place; not shown,AI calculation,,
+current,all,50,24,replication/limeyards,8,replication/limeyards,check best humid,21.5,0.104,413.42126,A,AI calculation,,
+current,all,50,25,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,422.12126,A,AI calculation,,
+current,all,50,26,expected,12,expected/inj1,"expected (E20): Compress and inject only, 1 Mt/y (no capture)",30.7,1,423.12126,A,AI simulation on sibling notes' models,,
+current,all,50,27,anoxic_e20,5,land biomass sunk in an oxygen-free sea basin,"floor, every input favorable (class unproven)",34,0.1,423.22126,unproven,AI calculation,paper case,
+current,all,50,28,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,423.25126,A,AI calculation on lab-based gain,,
+current,all,50,29,replication/fermentation,8,"ethanol fermentation CO2, biogenic point source, not direct air capture","expected (E20), reconciled: 2035 judgment: large on-site plant",36.6,0.552,423.80326,A,AI simulation on reported capital and assumed running costs,,
+current,all,50,30,slurry_e20,18,organic waste slurry injected in deep wells (plant-captured carbon in waste; class as ruled),"best-defensible (class accepted): PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",39.1,0.438,424.24126,unproven,AI calculation,,
+current,all,50,31,china_acid_e20,11,alkaline wastewater released without acid (class A),hypothetical: all Keqiao acid at one works; consent held (not E20),39.2,0.0508,424.29206,A,AI model on public procurement and permit files; judged consent,paper case,
+current,all,50,32,inplace,4,in-place,"steel_slag, tilled, best",39.6,0.026,424.31806,A,model on assumed site,,
+current,all,50,33,forest_design,2,"forest regrowth (class C, decades only)","expected (E20), designed programme, Acre west: Jurua and Tarauaca/Envira",40.6,0.068,424.38606,C,AI calculation on published inputs,,
+current,all,50,34,redteam2/gypsum,3,redteam2/gypsum,gypsum spread on bauxite residue: best,43.8,0.01956,424.40562,A for calcite that stays,AI calculation,,
+current,all,50,35,standing_e20,4,forest regrowth under a payment contract (class C),"expected (E20), Acre far west: Jurua only, carbon standing at year 30",44.9,0.0049,424.41052,C,AI calculation on published inputs,,
+current,all,50,36,biogenic_e20,5,"biogenic point source storage (fermentation CO2, not direct air capture)",expected (E20) paper case: one new 1 Mt/y well on site,45.9,0.706,425.11652,A,AI Monte Carlo on reported and assumed inputs,,
 current,all,100,1,consent_e20,48,alkaline wastewater left un-neutralized (class A),"expected (E20) paper 200,000 t/y works; second session, high end 5/20/75; avoided acid purchase counted (not the study's rule), 150 USD/t",-764,0.0138,0.0138,A,AI model on desk inputs; judged consent,paper case,
 current,all,100,2,replication/effluent,18,replication/effluent,check best 500000 net t/yr (puro; consent granted),3.56,0.5,0.5138,A,AI model,paper case,
 current,all,100,3,challenge,5,challenge,Lake Van overflow tunnel to the Tigris,3.9,15,15.5138,A,AI calculation; PAPER CASE at the low end,paper case,
@@ -553,34 +563,35 @@ current,all,100,18,hub_e20,15,"fermentation CO2 stored underground (biogenic poi
 current,all,100,19,expected,15,expected/inp01,"expected (E20): Monitor and register in place only, 0.1 Mt/y",18.5,0.1,413.1938,A,AI simulation on sibling notes' models,,
 current,all,100,20,forest_design,9,"forest regrowth (class C, decades only), real programme","expected (E20), rebuilt all-in: Humbo, Ethiopia: land and labor free, no later loss",19,0.017,413.2108,C,AI rebuild of reported spending and tonnes,not durable,
 current,all,100,21,boiler_char_e20,11,char kept from a boiler already burning surplus residue (class B),"paper floor, pyrolyser beside the boiler",19.9,0.042,413.2528,B,"AI model, assumed inputs, published fees",paper case,
-current,all,100,22,redteam2/industrial,3,redteam2/industrial,Farm bauxite residue where it is not farmed now: best,20.3,0.04236,413.29516,A if the carbonate stays in place; not shown,AI calculation,,
-current,all,100,23,replication/limeyards,8,replication/limeyards,check best humid,21.5,0.104,413.39916,A,AI calculation,,
-current,all,100,24,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,422.09916,A,AI calculation,,
-current,all,100,25,expected,12,expected/inj1,"expected (E20): Compress and inject only, 1 Mt/y (no capture)",30.7,1,423.09916,A,AI simulation on sibling notes' models,,
-current,all,100,26,anoxic_e20,5,land biomass sunk in an oxygen-free sea basin,"floor, every input favorable (class unproven)",34,0.1,423.19916,unproven,AI calculation,paper case,
-current,all,100,27,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,423.22916,A,AI calculation on lab-based gain,,
-current,all,100,28,replication/fermentation,8,"ethanol fermentation CO2, biogenic point source, not direct air capture","expected (E20), reconciled: 2035 judgment: large on-site plant",36.6,0.552,423.78116,A,AI simulation on reported capital and assumed running costs,,
-current,all,100,29,slurry_e20,18,organic waste slurry injected in deep wells (plant-captured carbon in waste; class as ruled),"best-defensible (class accepted): PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",39.1,0.438,424.21916,unproven,AI calculation,,
-current,all,100,30,china_acid_e20,11,alkaline wastewater released without acid (class A),hypothetical: all Keqiao acid at one works; consent held (not E20),39.2,0.0508,424.26996,A,AI model on public procurement and permit files; judged consent,paper case,
-current,all,100,31,inplace,4,in-place,"steel_slag, tilled, best",39.6,0.026,424.29596,A,model on assumed site,,
-current,all,100,32,forest_design,2,"forest regrowth (class C, decades only)","expected (E20), designed programme, Acre west: Jurua and Tarauaca/Envira",40.6,0.068,424.36396,C,AI calculation on published inputs,,
-current,all,100,33,redteam2/gypsum,3,redteam2/gypsum,gypsum spread on bauxite residue: best,43.8,0.01956,424.38352,A for calcite that stays,AI calculation,,
-current,all,100,34,standing_e20,4,forest regrowth under a payment contract (class C),"expected (E20), Acre far west: Jurua only, carbon standing at year 30",44.9,0.0049,424.38842,C,AI calculation on published inputs,,
-current,all,100,35,biogenic_e20,5,"biogenic point source storage (fermentation CO2, not direct air capture)",expected (E20) paper case: one new 1 Mt/y well on site,45.9,0.706,425.09442,A,AI Monte Carlo on reported and assumed inputs,,
-current,all,100,36,classc_e20,21,"grazing management on rangeland, northern Kenya (class C, decades only)",expected (E20),53.9,0.08,425.17442,C,AI calculation on published inputs,,
-current,all,100,37,korea,5,korea,Landfilled coal ash,55,0.036,425.21042,A,sibling model applied to Korean statistics,,
-current,all,100,38,redteam2/saltmarsh,6,redteam2/saltmarsh,"PAPER CASE: cheapest scheme, all export, no upkeep, monitoring, lag or losses",57,1.76,426.97042,unproven,AI calculation on field exports,,
-current,all,100,39,renewal,10,renewal,"comparison: buried wood, central (sibling note)",72,1,427.97042,B,AI model on published inputs,,
-current,all,100,40,classc_e20,9,"trees among crops and on boundaries, Uganda (class C, decades only)",expected (E20),79.1,0.00063,427.97105,C,AI calculation on published inputs,,
-current,all,100,41,replication/reconcile_amine,11,replication/reconcile_amine,"solid amine, EXTREME COMBINATION, not defended: 5-year sorbent with Academies' low contactor and fan power, all-in",81,1,428.97105,A,AI reconciliation of two AI desk estimates,,
-current,all,100,42,coverage_e20,3,coverage_e20,"expected (E20): Full inversion ploughing of old pasture, New Zealand type, 10,000 ha a year",82.2,0.062,429.03305,C,AI calculation on published inputs,paper case,
-current,all,100,43,expected,16,expected/slash,"expected (E20): Forest slash piles buried, not burned",85.2,0.53,429.56305,B,AI simulation on sibling notes' models,,
-current,all,100,44,expected,24,expected/coarse,"expected (E20), coarse three-case average: Red mud farming",86.1,0,429.56305,A,AI three-case average,,
-current,all,100,45,classc_e20,1,"farmer-managed regeneration on cropland, Sahel (class C, decades only)",expected (E20),89.6,0.039,429.60205,C,AI calculation on published inputs,,
-current,all,100,46,replication/biomass,1,replication/biomass,wood in a clay-capped vault,91.2,1,430.60205,B,AI model on published inputs,,
-current,all,100,47,classc_e20,5,"trees in grazed pasture, Colombia silvopastoral project (class C, decades only)",expected (E20),96.8,0.053,430.65505,C,AI calculation on published inputs,,
-current,all,100,48,expected,13,expected/inj01,"expected (E20): Compress and inject only, 0.1 Mt/y (no capture)",98.9,0.1,430.75505,A,AI simulation on sibling notes' models,,
-current,all,100,49,claims,4,DACCS,Gt-scale learning forecast (Young),100,1000,1430.75505,A,model,,
+current,all,100,22,redteam_e20,4,redteam_e20 / paper works,expected (E20): one works of 1060000 t CO2-eq/y,20,0.0221,413.2749,A,AI calculation,paper case,
+current,all,100,23,redteam2/industrial,3,redteam2/industrial,Farm bauxite residue where it is not farmed now: best,20.3,0.04236,413.31726,A if the carbonate stays in place; not shown,AI calculation,,
+current,all,100,24,replication/limeyards,8,replication/limeyards,check best humid,21.5,0.104,413.42126,A,AI calculation,,
+current,all,100,25,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,422.12126,A,AI calculation,,
+current,all,100,26,expected,12,expected/inj1,"expected (E20): Compress and inject only, 1 Mt/y (no capture)",30.7,1,423.12126,A,AI simulation on sibling notes' models,,
+current,all,100,27,anoxic_e20,5,land biomass sunk in an oxygen-free sea basin,"floor, every input favorable (class unproven)",34,0.1,423.22126,unproven,AI calculation,paper case,
+current,all,100,28,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,423.25126,A,AI calculation on lab-based gain,,
+current,all,100,29,replication/fermentation,8,"ethanol fermentation CO2, biogenic point source, not direct air capture","expected (E20), reconciled: 2035 judgment: large on-site plant",36.6,0.552,423.80326,A,AI simulation on reported capital and assumed running costs,,
+current,all,100,30,slurry_e20,18,organic waste slurry injected in deep wells (plant-captured carbon in waste; class as ruled),"best-defensible (class accepted): PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",39.1,0.438,424.24126,unproven,AI calculation,,
+current,all,100,31,china_acid_e20,11,alkaline wastewater released without acid (class A),hypothetical: all Keqiao acid at one works; consent held (not E20),39.2,0.0508,424.29206,A,AI model on public procurement and permit files; judged consent,paper case,
+current,all,100,32,inplace,4,in-place,"steel_slag, tilled, best",39.6,0.026,424.31806,A,model on assumed site,,
+current,all,100,33,forest_design,2,"forest regrowth (class C, decades only)","expected (E20), designed programme, Acre west: Jurua and Tarauaca/Envira",40.6,0.068,424.38606,C,AI calculation on published inputs,,
+current,all,100,34,redteam2/gypsum,3,redteam2/gypsum,gypsum spread on bauxite residue: best,43.8,0.01956,424.40562,A for calcite that stays,AI calculation,,
+current,all,100,35,standing_e20,4,forest regrowth under a payment contract (class C),"expected (E20), Acre far west: Jurua only, carbon standing at year 30",44.9,0.0049,424.41052,C,AI calculation on published inputs,,
+current,all,100,36,biogenic_e20,5,"biogenic point source storage (fermentation CO2, not direct air capture)",expected (E20) paper case: one new 1 Mt/y well on site,45.9,0.706,425.11652,A,AI Monte Carlo on reported and assumed inputs,,
+current,all,100,37,classc_e20,21,"grazing management on rangeland, northern Kenya (class C, decades only)",expected (E20),53.9,0.08,425.19652,C,AI calculation on published inputs,,
+current,all,100,38,korea,5,korea,Landfilled coal ash,55,0.036,425.23252,A,sibling model applied to Korean statistics,,
+current,all,100,39,redteam2/saltmarsh,6,redteam2/saltmarsh,"PAPER CASE: cheapest scheme, all export, no upkeep, monitoring, lag or losses",57,1.76,426.99252,unproven,AI calculation on field exports,,
+current,all,100,40,renewal,10,renewal,"comparison: buried wood, central (sibling note)",72,1,427.99252,B,AI model on published inputs,,
+current,all,100,41,classc_e20,9,"trees among crops and on boundaries, Uganda (class C, decades only)",expected (E20),79.1,0.00063,427.99315,C,AI calculation on published inputs,,
+current,all,100,42,replication/reconcile_amine,11,replication/reconcile_amine,"solid amine, EXTREME COMBINATION, not defended: 5-year sorbent with Academies' low contactor and fan power, all-in",81,1,428.99315,A,AI reconciliation of two AI desk estimates,,
+current,all,100,43,coverage_e20,3,coverage_e20,"expected (E20): Full inversion ploughing of old pasture, New Zealand type, 10,000 ha a year",82.2,0.062,429.05515,C,AI calculation on published inputs,paper case,
+current,all,100,44,expected,16,expected/slash,"expected (E20): Forest slash piles buried, not burned",85.2,0.53,429.58515,B,AI simulation on sibling notes' models,,
+current,all,100,45,expected,24,expected/coarse,"expected (E20), coarse three-case average: Red mud farming",86.1,0,429.58515,A,AI three-case average,,
+current,all,100,46,classc_e20,1,"farmer-managed regeneration on cropland, Sahel (class C, decades only)",expected (E20),89.6,0.039,429.62415,C,AI calculation on published inputs,,
+current,all,100,47,replication/biomass,1,replication/biomass,wood in a clay-capped vault,91.2,1,430.62415,B,AI model on published inputs,,
+current,all,100,48,classc_e20,5,"trees in grazed pasture, Colombia silvopastoral project (class C, decades only)",expected (E20),96.8,0.053,430.67715,C,AI calculation on published inputs,,
+current,all,100,49,expected,13,expected/inj01,"expected (E20): Compress and inject only, 0.1 Mt/y (no capture)",98.9,0.1,430.77715,A,AI simulation on sibling notes' models,,
+current,all,100,50,claims,4,DACCS,Gt-scale learning forecast (Young),100,1000,1430.77715,A,model,,
 current,all,200,1,consent_e20,48,alkaline wastewater left un-neutralized (class A),"expected (E20) paper 200,000 t/y works; second session, high end 5/20/75; avoided acid purchase counted (not the study's rule), 150 USD/t",-764,0.0138,0.0138,A,AI model on desk inputs; judged consent,paper case,
 current,all,200,2,replication/effluent,18,replication/effluent,check best 500000 net t/yr (puro; consent granted),3.56,0.5,0.5138,A,AI model,paper case,
 current,all,200,3,challenge,5,challenge,Lake Van overflow tunnel to the Tigris,3.9,15,15.5138,A,AI calculation; PAPER CASE at the low end,paper case,
@@ -602,52 +613,53 @@ current,all,200,18,hub_e20,15,"fermentation CO2 stored underground (biogenic poi
 current,all,200,19,expected,15,expected/inp01,"expected (E20): Monitor and register in place only, 0.1 Mt/y",18.5,0.1,413.1938,A,AI simulation on sibling notes' models,,
 current,all,200,20,forest_design,9,"forest regrowth (class C, decades only), real programme","expected (E20), rebuilt all-in: Humbo, Ethiopia: land and labor free, no later loss",19,0.017,413.2108,C,AI rebuild of reported spending and tonnes,not durable,
 current,all,200,21,boiler_char_e20,11,char kept from a boiler already burning surplus residue (class B),"paper floor, pyrolyser beside the boiler",19.9,0.042,413.2528,B,"AI model, assumed inputs, published fees",paper case,
-current,all,200,22,redteam2/industrial,3,redteam2/industrial,Farm bauxite residue where it is not farmed now: best,20.3,0.04236,413.29516,A if the carbonate stays in place; not shown,AI calculation,,
-current,all,200,23,replication/limeyards,8,replication/limeyards,check best humid,21.5,0.104,413.39916,A,AI calculation,,
-current,all,200,24,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,422.09916,A,AI calculation,,
-current,all,200,25,expected,12,expected/inj1,"expected (E20): Compress and inject only, 1 Mt/y (no capture)",30.7,1,423.09916,A,AI simulation on sibling notes' models,,
-current,all,200,26,anoxic_e20,5,land biomass sunk in an oxygen-free sea basin,"floor, every input favorable (class unproven)",34,0.1,423.19916,unproven,AI calculation,paper case,
-current,all,200,27,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,423.22916,A,AI calculation on lab-based gain,,
-current,all,200,28,replication/fermentation,8,"ethanol fermentation CO2, biogenic point source, not direct air capture","expected (E20), reconciled: 2035 judgment: large on-site plant",36.6,0.552,423.78116,A,AI simulation on reported capital and assumed running costs,,
-current,all,200,29,slurry_e20,18,organic waste slurry injected in deep wells (plant-captured carbon in waste; class as ruled),"best-defensible (class accepted): PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",39.1,0.438,424.21916,unproven,AI calculation,,
-current,all,200,30,china_acid_e20,11,alkaline wastewater released without acid (class A),hypothetical: all Keqiao acid at one works; consent held (not E20),39.2,0.0508,424.26996,A,AI model on public procurement and permit files; judged consent,paper case,
-current,all,200,31,inplace,4,in-place,"steel_slag, tilled, best",39.6,0.026,424.29596,A,model on assumed site,,
-current,all,200,32,forest_design,2,"forest regrowth (class C, decades only)","expected (E20), designed programme, Acre west: Jurua and Tarauaca/Envira",40.6,0.068,424.36396,C,AI calculation on published inputs,,
-current,all,200,33,redteam2/gypsum,3,redteam2/gypsum,gypsum spread on bauxite residue: best,43.8,0.01956,424.38352,A for calcite that stays,AI calculation,,
-current,all,200,34,standing_e20,4,forest regrowth under a payment contract (class C),"expected (E20), Acre far west: Jurua only, carbon standing at year 30",44.9,0.0049,424.38842,C,AI calculation on published inputs,,
-current,all,200,35,biogenic_e20,5,"biogenic point source storage (fermentation CO2, not direct air capture)",expected (E20) paper case: one new 1 Mt/y well on site,45.9,0.706,425.09442,A,AI Monte Carlo on reported and assumed inputs,,
-current,all,200,36,classc_e20,21,"grazing management on rangeland, northern Kenya (class C, decades only)",expected (E20),53.9,0.08,425.17442,C,AI calculation on published inputs,,
-current,all,200,37,korea,5,korea,Landfilled coal ash,55,0.036,425.21042,A,sibling model applied to Korean statistics,,
-current,all,200,38,redteam2/saltmarsh,6,redteam2/saltmarsh,"PAPER CASE: cheapest scheme, all export, no upkeep, monitoring, lag or losses",57,1.76,426.97042,unproven,AI calculation on field exports,,
-current,all,200,39,renewal,10,renewal,"comparison: buried wood, central (sibling note)",72,1,427.97042,B,AI model on published inputs,,
-current,all,200,40,classc_e20,9,"trees among crops and on boundaries, Uganda (class C, decades only)",expected (E20),79.1,0.00063,427.97105,C,AI calculation on published inputs,,
-current,all,200,41,replication/reconcile_amine,11,replication/reconcile_amine,"solid amine, EXTREME COMBINATION, not defended: 5-year sorbent with Academies' low contactor and fan power, all-in",81,1,428.97105,A,AI reconciliation of two AI desk estimates,,
-current,all,200,42,coverage_e20,3,coverage_e20,"expected (E20): Full inversion ploughing of old pasture, New Zealand type, 10,000 ha a year",82.2,0.062,429.03305,C,AI calculation on published inputs,paper case,
-current,all,200,43,expected,16,expected/slash,"expected (E20): Forest slash piles buried, not burned",85.2,0.53,429.56305,B,AI simulation on sibling notes' models,,
-current,all,200,44,expected,24,expected/coarse,"expected (E20), coarse three-case average: Red mud farming",86.1,0,429.56305,A,AI three-case average,,
-current,all,200,45,classc_e20,1,"farmer-managed regeneration on cropland, Sahel (class C, decades only)",expected (E20),89.6,0.039,429.60205,C,AI calculation on published inputs,,
-current,all,200,46,replication/biomass,1,replication/biomass,wood in a clay-capped vault,91.2,1,430.60205,B,AI model on published inputs,,
-current,all,200,47,classc_e20,5,"trees in grazed pasture, Colombia silvopastoral project (class C, decades only)",expected (E20),96.8,0.053,430.65505,C,AI calculation on published inputs,,
-current,all,200,48,expected,13,expected/inj01,"expected (E20): Compress and inject only, 0.1 Mt/y (no capture)",98.9,0.1,430.75505,A,AI simulation on sibling notes' models,,
-current,all,200,49,claims,4,DACCS,Gt-scale learning forecast (Young),100,1000,1430.75505,A,model,,
-current,all,200,50,frontier,42,frontier N02,Catalyst for native silicate weathering,103,2,1432.75505,A,synthesis of notes; scale assumed,,
-current,all,200,51,classc_e20,25,"mangrove replanting, Senegal (class C, decades only)",expected (E20),104,0.0077,1432.76275,C,AI calculation on published inputs,,
-current,all,200,52,expected,6,expected/lime_wet,"expected (E20): Thin waste lime, humid (hypothetical)",109,0.198,1432.96075,A,AI simulation on sibling notes' models,,
-current,all,200,53,minerals,8,minerals,crushed returned or demolition concrete on fields,115,3,1435.96075,A/B,measured field (10 months),,
-current,all,200,54,microbial/fieldcheck,7,microbial/fieldcheck,"expected (E20) 2 Mha, generous prior, silicate 0.7",116,1.01,1436.97075,unproven; A by argument only if silicate-sourced,AI calculation; prior judgment dominates; one seller field season,,
-current,all,200,55,replication/croprock,3,replication/croprock,best-defensible,127,1,1437.97075,A,"AI calculation on field, model and assumed inputs, checked",,
-current,all,200,56,redteam3/engineered,4,redteam3/engineered,Electro-base from desalination brine to the sea: corner,128,0.2,1438.17075,A if the alkalinity stays dissolved,AI calculation,,
-current,all,200,57,classc_e20,13,"improved cropping with trees, Kenya project at its own planned gain (class C, decades only)",expected (E20),133,0.009,1438.17975,C,AI calculation on published inputs,,
-current,all,200,58,expected,19,expected/iron,"expected (E20): Ocean iron, 100-year count",140,0.984,1439.16375,B,AI simulation on sibling notes' models,,
-current,all,200,59,replication/reconcile_machine,7,replication/reconcile_machine,"hydroxide and calcium loop, reconciled, best on paper, capture only",142.2,1,1440.16375,A,AI reconciliation of two AI desk estimates,,
-current,all,200,60,classc_e20,29,"fire protection and assisted regrowth of idle Imperata grassland, Philippines method (class C, decades only)",expected (E20),147,0.013,1440.17675,C,AI calculation on published inputs,,
-current,all,200,61,expected,18,expected/char,expected (E20): Field-kiln biochar,150,0.412,1440.58875,B,AI simulation on sibling notes' models,,
-current,all,200,62,frontier,43,frontier N03,Trees that deposit soil carbonate,153,0.2,1440.78875,B,synthesis of notes; scale assumed,,
-current,all,200,63,expected,8,expected/pool_wet,"expected (E20): Lime slurry pools, humid (hypothetical)",154,0.043,1440.83175,A,AI simulation on sibling notes' models,,
-current,all,200,64,expected,17,expected/wood,expected (E20): Buried wood in clay vaults,157,0.379,1441.21075,B,AI simulation on sibling notes' models,,
-current,all,200,65,frontier,21,frontier A21,River alkalinity dosing with bought rock,159.9,0.011,1441.22175,A,synthesis of notes; scale documented (contract),,
-current,all,200,66,bio,10,ocean iron,deployment models,180,1,1442.22175,B-C [A],model; no commercial programme,,
-current,all,200,67,replication/looping,3,replication/looping,caoh2_oxyfuel_best,186.1,1,1443.22175,A,AI desk calculation on lab rates and paper plant costs,,
+current,all,200,22,redteam_e20,4,redteam_e20 / paper works,expected (E20): one works of 1060000 t CO2-eq/y,20,0.0221,413.2749,A,AI calculation,paper case,
+current,all,200,23,redteam2/industrial,3,redteam2/industrial,Farm bauxite residue where it is not farmed now: best,20.3,0.04236,413.31726,A if the carbonate stays in place; not shown,AI calculation,,
+current,all,200,24,replication/limeyards,8,replication/limeyards,check best humid,21.5,0.104,413.42126,A,AI calculation,,
+current,all,200,25,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,422.12126,A,AI calculation,,
+current,all,200,26,expected,12,expected/inj1,"expected (E20): Compress and inject only, 1 Mt/y (no capture)",30.7,1,423.12126,A,AI simulation on sibling notes' models,,
+current,all,200,27,anoxic_e20,5,land biomass sunk in an oxygen-free sea basin,"floor, every input favorable (class unproven)",34,0.1,423.22126,unproven,AI calculation,paper case,
+current,all,200,28,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,423.25126,A,AI calculation on lab-based gain,,
+current,all,200,29,replication/fermentation,8,"ethanol fermentation CO2, biogenic point source, not direct air capture","expected (E20), reconciled: 2035 judgment: large on-site plant",36.6,0.552,423.80326,A,AI simulation on reported capital and assumed running costs,,
+current,all,200,30,slurry_e20,18,organic waste slurry injected in deep wells (plant-captured carbon in waste; class as ruled),"best-defensible (class accepted): PAPER CASE: thick manure into new caverns beside disposal wells, 1 Mt/y",39.1,0.438,424.24126,unproven,AI calculation,,
+current,all,200,31,china_acid_e20,11,alkaline wastewater released without acid (class A),hypothetical: all Keqiao acid at one works; consent held (not E20),39.2,0.0508,424.29206,A,AI model on public procurement and permit files; judged consent,paper case,
+current,all,200,32,inplace,4,in-place,"steel_slag, tilled, best",39.6,0.026,424.31806,A,model on assumed site,,
+current,all,200,33,forest_design,2,"forest regrowth (class C, decades only)","expected (E20), designed programme, Acre west: Jurua and Tarauaca/Envira",40.6,0.068,424.38606,C,AI calculation on published inputs,,
+current,all,200,34,redteam2/gypsum,3,redteam2/gypsum,gypsum spread on bauxite residue: best,43.8,0.01956,424.40562,A for calcite that stays,AI calculation,,
+current,all,200,35,standing_e20,4,forest regrowth under a payment contract (class C),"expected (E20), Acre far west: Jurua only, carbon standing at year 30",44.9,0.0049,424.41052,C,AI calculation on published inputs,,
+current,all,200,36,biogenic_e20,5,"biogenic point source storage (fermentation CO2, not direct air capture)",expected (E20) paper case: one new 1 Mt/y well on site,45.9,0.706,425.11652,A,AI Monte Carlo on reported and assumed inputs,,
+current,all,200,37,classc_e20,21,"grazing management on rangeland, northern Kenya (class C, decades only)",expected (E20),53.9,0.08,425.19652,C,AI calculation on published inputs,,
+current,all,200,38,korea,5,korea,Landfilled coal ash,55,0.036,425.23252,A,sibling model applied to Korean statistics,,
+current,all,200,39,redteam2/saltmarsh,6,redteam2/saltmarsh,"PAPER CASE: cheapest scheme, all export, no upkeep, monitoring, lag or losses",57,1.76,426.99252,unproven,AI calculation on field exports,,
+current,all,200,40,renewal,10,renewal,"comparison: buried wood, central (sibling note)",72,1,427.99252,B,AI model on published inputs,,
+current,all,200,41,classc_e20,9,"trees among crops and on boundaries, Uganda (class C, decades only)",expected (E20),79.1,0.00063,427.99315,C,AI calculation on published inputs,,
+current,all,200,42,replication/reconcile_amine,11,replication/reconcile_amine,"solid amine, EXTREME COMBINATION, not defended: 5-year sorbent with Academies' low contactor and fan power, all-in",81,1,428.99315,A,AI reconciliation of two AI desk estimates,,
+current,all,200,43,coverage_e20,3,coverage_e20,"expected (E20): Full inversion ploughing of old pasture, New Zealand type, 10,000 ha a year",82.2,0.062,429.05515,C,AI calculation on published inputs,paper case,
+current,all,200,44,expected,16,expected/slash,"expected (E20): Forest slash piles buried, not burned",85.2,0.53,429.58515,B,AI simulation on sibling notes' models,,
+current,all,200,45,expected,24,expected/coarse,"expected (E20), coarse three-case average: Red mud farming",86.1,0,429.58515,A,AI three-case average,,
+current,all,200,46,classc_e20,1,"farmer-managed regeneration on cropland, Sahel (class C, decades only)",expected (E20),89.6,0.039,429.62415,C,AI calculation on published inputs,,
+current,all,200,47,replication/biomass,1,replication/biomass,wood in a clay-capped vault,91.2,1,430.62415,B,AI model on published inputs,,
+current,all,200,48,classc_e20,5,"trees in grazed pasture, Colombia silvopastoral project (class C, decades only)",expected (E20),96.8,0.053,430.67715,C,AI calculation on published inputs,,
+current,all,200,49,expected,13,expected/inj01,"expected (E20): Compress and inject only, 0.1 Mt/y (no capture)",98.9,0.1,430.77715,A,AI simulation on sibling notes' models,,
+current,all,200,50,claims,4,DACCS,Gt-scale learning forecast (Young),100,1000,1430.77715,A,model,,
+current,all,200,51,frontier,42,frontier N02,Catalyst for native silicate weathering,103,2,1432.77715,A,synthesis of notes; scale assumed,,
+current,all,200,52,classc_e20,25,"mangrove replanting, Senegal (class C, decades only)",expected (E20),104,0.0077,1432.78485,C,AI calculation on published inputs,,
+current,all,200,53,expected,6,expected/lime_wet,"expected (E20): Thin waste lime, humid (hypothetical)",109,0.198,1432.98285,A,AI simulation on sibling notes' models,,
+current,all,200,54,minerals,8,minerals,crushed returned or demolition concrete on fields,115,3,1435.98285,A/B,measured field (10 months),,
+current,all,200,55,microbial/fieldcheck,7,microbial/fieldcheck,"expected (E20) 2 Mha, generous prior, silicate 0.7",116,1.01,1436.99285,unproven; A by argument only if silicate-sourced,AI calculation; prior judgment dominates; one seller field season,,
+current,all,200,56,replication/croprock,3,replication/croprock,best-defensible,127,1,1437.99285,A,"AI calculation on field, model and assumed inputs, checked",,
+current,all,200,57,redteam3/engineered,4,redteam3/engineered,Electro-base from desalination brine to the sea: corner,128,0.2,1438.19285,A if the alkalinity stays dissolved,AI calculation,,
+current,all,200,58,classc_e20,13,"improved cropping with trees, Kenya project at its own planned gain (class C, decades only)",expected (E20),133,0.009,1438.20185,C,AI calculation on published inputs,,
+current,all,200,59,expected,19,expected/iron,"expected (E20): Ocean iron, 100-year count",140,0.984,1439.18585,B,AI simulation on sibling notes' models,,
+current,all,200,60,replication/reconcile_machine,7,replication/reconcile_machine,"hydroxide and calcium loop, reconciled, best on paper, capture only",142.2,1,1440.18585,A,AI reconciliation of two AI desk estimates,,
+current,all,200,61,classc_e20,29,"fire protection and assisted regrowth of idle Imperata grassland, Philippines method (class C, decades only)",expected (E20),147,0.013,1440.19885,C,AI calculation on published inputs,,
+current,all,200,62,expected,18,expected/char,expected (E20): Field-kiln biochar,150,0.412,1440.61085,B,AI simulation on sibling notes' models,,
+current,all,200,63,frontier,43,frontier N03,Trees that deposit soil carbonate,153,0.2,1440.81085,B,synthesis of notes; scale assumed,,
+current,all,200,64,expected,8,expected/pool_wet,"expected (E20): Lime slurry pools, humid (hypothetical)",154,0.043,1440.85385,A,AI simulation on sibling notes' models,,
+current,all,200,65,expected,17,expected/wood,expected (E20): Buried wood in clay vaults,157,0.379,1441.23285,B,AI simulation on sibling notes' models,,
+current,all,200,66,frontier,21,frontier A21,River alkalinity dosing with bought rock,159.9,0.011,1441.24385,A,synthesis of notes; scale documented (contract),,
+current,all,200,67,bio,10,ocean iron,deployment models,180,1,1442.24385,B-C [A],model; no commercial programme,,
+current,all,200,68,replication/looping,3,replication/looping,caoh2_oxyfuel_best,186.1,1,1443.24385,A,AI desk calculation on lab rates and paper plant costs,,
 current,durability_A,5,1,consent_e20,48,alkaline wastewater left un-neutralized (class A),"expected (E20) paper 200,000 t/y works; second session, high end 5/20/75; avoided acid purchase counted (not the study's rule), 150 USD/t",-764,0.0138,0.0138,A,AI model on desk inputs; judged consent,paper case,
 current,durability_A,5,2,replication/effluent,18,replication/effluent,check best 500000 net t/yr (puro; consent granted),3.56,0.5,0.5138,A,AI model,paper case,
 current,durability_A,5,3,challenge,5,challenge,Lake Van overflow tunnel to the Tigris,3.9,15,15.5138,A,AI calculation; PAPER CASE at the low end,paper case,
@@ -672,6 +684,7 @@ current,durability_A,20,9,replication/leachate,8,replication/leachate,checker_fa
 current,durability_A,20,10,biogenic,1,biogenic_point_source_storage,literature_floor_1Mt,17.5,1,27.3598,A,AI composite of engineering models,,
 current,durability_A,20,11,hub_e20,15,"fermentation CO2 stored underground (biogenic point source, not direct air capture)","floor (not an expected cost): all inputs at their best end, 1 Mt stored a year",17.9,0.946,28.3058,A,AI arithmetic on assumed best-case inputs,stacked best case,
 current,durability_A,20,12,expected,15,expected/inp01,"expected (E20): Monitor and register in place only, 0.1 Mt/y",18.5,0.1,28.4058,A,AI simulation on sibling notes' models,,
+current,durability_A,20,13,redteam_e20,4,redteam_e20 / paper works,expected (E20): one works of 1060000 t CO2-eq/y,20,0.0221,28.4279,A,AI calculation,paper case,
 current,durability_A,50,1,consent_e20,48,alkaline wastewater left un-neutralized (class A),"expected (E20) paper 200,000 t/y works; second session, high end 5/20/75; avoided acid purchase counted (not the study's rule), 150 USD/t",-764,0.0138,0.0138,A,AI model on desk inputs; judged consent,paper case,
 current,durability_A,50,2,replication/effluent,18,replication/effluent,check best 500000 net t/yr (puro; consent granted),3.56,0.5,0.5138,A,AI model,paper case,
 current,durability_A,50,3,challenge,5,challenge,Lake Van overflow tunnel to the Tigris,3.9,15,15.5138,A,AI calculation; PAPER CASE at the low end,paper case,
@@ -684,16 +697,17 @@ current,durability_A,50,9,replication/leachate,8,replication/leachate,checker_fa
 current,durability_A,50,10,biogenic,1,biogenic_point_source_storage,literature_floor_1Mt,17.5,1,27.3598,A,AI composite of engineering models,,
 current,durability_A,50,11,hub_e20,15,"fermentation CO2 stored underground (biogenic point source, not direct air capture)","floor (not an expected cost): all inputs at their best end, 1 Mt stored a year",17.9,0.946,28.3058,A,AI arithmetic on assumed best-case inputs,stacked best case,
 current,durability_A,50,12,expected,15,expected/inp01,"expected (E20): Monitor and register in place only, 0.1 Mt/y",18.5,0.1,28.4058,A,AI simulation on sibling notes' models,,
-current,durability_A,50,13,replication/limeyards,8,replication/limeyards,check best humid,21.5,0.104,28.5098,A,AI calculation,,
-current,durability_A,50,14,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,37.2098,A,AI calculation,,
-current,durability_A,50,15,sweep_e20,7,sweep_e20,"Tequila stillage down wells, Valles region, best",25.5,0.174,37.3838,A,AI calculation,,
-current,durability_A,50,16,redteam2/industrial,6,redteam2/industrial,Wet and harrow Attarat oil-shale ash in thin lifts: best,26.9,0.11946,37.50326,A,AI calculation,,
-current,durability_A,50,17,expected,12,expected/inj1,"expected (E20): Compress and inject only, 1 Mt/y (no capture)",30.7,1,38.50326,A,AI simulation on sibling notes' models,,
-current,durability_A,50,18,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,38.53326,A,AI calculation on lab-based gain,,
-current,durability_A,50,19,replication/fermentation,8,"ethanol fermentation CO2, biogenic point source, not direct air capture","expected (E20), reconciled: 2035 judgment: large on-site plant",36.6,0.552,39.08526,A,AI simulation on reported capital and assumed running costs,,
-current,durability_A,50,20,china_acid_e20,11,alkaline wastewater released without acid (class A),hypothetical: all Keqiao acid at one works; consent held (not E20),39.2,0.0508,39.13606,A,AI model on public procurement and permit files; judged consent,paper case,
-current,durability_A,50,21,inplace,4,in-place,"steel_slag, tilled, best",39.6,0.026,39.16206,A,model on assumed site,,
-current,durability_A,50,22,biogenic_e20,5,"biogenic point source storage (fermentation CO2, not direct air capture)",expected (E20) paper case: one new 1 Mt/y well on site,45.9,0.706,39.86806,A,AI Monte Carlo on reported and assumed inputs,,
+current,durability_A,50,13,redteam_e20,4,redteam_e20 / paper works,expected (E20): one works of 1060000 t CO2-eq/y,20,0.0221,28.4279,A,AI calculation,paper case,
+current,durability_A,50,14,replication/limeyards,8,replication/limeyards,check best humid,21.5,0.104,28.5319,A,AI calculation,,
+current,durability_A,50,15,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,37.2319,A,AI calculation,,
+current,durability_A,50,16,sweep_e20,7,sweep_e20,"Tequila stillage down wells, Valles region, best",25.5,0.174,37.4059,A,AI calculation,,
+current,durability_A,50,17,redteam2/industrial,6,redteam2/industrial,Wet and harrow Attarat oil-shale ash in thin lifts: best,26.9,0.11946,37.52536,A,AI calculation,,
+current,durability_A,50,18,expected,12,expected/inj1,"expected (E20): Compress and inject only, 1 Mt/y (no capture)",30.7,1,38.52536,A,AI simulation on sibling notes' models,,
+current,durability_A,50,19,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,38.55536,A,AI calculation on lab-based gain,,
+current,durability_A,50,20,replication/fermentation,8,"ethanol fermentation CO2, biogenic point source, not direct air capture","expected (E20), reconciled: 2035 judgment: large on-site plant",36.6,0.552,39.10736,A,AI simulation on reported capital and assumed running costs,,
+current,durability_A,50,21,china_acid_e20,11,alkaline wastewater released without acid (class A),hypothetical: all Keqiao acid at one works; consent held (not E20),39.2,0.0508,39.15816,A,AI model on public procurement and permit files; judged consent,paper case,
+current,durability_A,50,22,inplace,4,in-place,"steel_slag, tilled, best",39.6,0.026,39.18416,A,model on assumed site,,
+current,durability_A,50,23,biogenic_e20,5,"biogenic point source storage (fermentation CO2, not direct air capture)",expected (E20) paper case: one new 1 Mt/y well on site,45.9,0.706,39.89016,A,AI Monte Carlo on reported and assumed inputs,,
 current,durability_A,100,1,consent_e20,48,alkaline wastewater left un-neutralized (class A),"expected (E20) paper 200,000 t/y works; second session, high end 5/20/75; avoided acid purchase counted (not the study's rule), 150 USD/t",-764,0.0138,0.0138,A,AI model on desk inputs; judged consent,paper case,
 current,durability_A,100,2,replication/effluent,18,replication/effluent,check best 500000 net t/yr (puro; consent granted),3.56,0.5,0.5138,A,AI model,paper case,
 current,durability_A,100,3,challenge,5,challenge,Lake Van overflow tunnel to the Tigris,3.9,15,15.5138,A,AI calculation; PAPER CASE at the low end,paper case,
@@ -706,21 +720,22 @@ current,durability_A,100,9,replication/leachate,8,replication/leachate,checker_f
 current,durability_A,100,10,biogenic,1,biogenic_point_source_storage,literature_floor_1Mt,17.5,1,27.3598,A,AI composite of engineering models,,
 current,durability_A,100,11,hub_e20,15,"fermentation CO2 stored underground (biogenic point source, not direct air capture)","floor (not an expected cost): all inputs at their best end, 1 Mt stored a year",17.9,0.946,28.3058,A,AI arithmetic on assumed best-case inputs,stacked best case,
 current,durability_A,100,12,expected,15,expected/inp01,"expected (E20): Monitor and register in place only, 0.1 Mt/y",18.5,0.1,28.4058,A,AI simulation on sibling notes' models,,
-current,durability_A,100,13,replication/limeyards,8,replication/limeyards,check best humid,21.5,0.104,28.5098,A,AI calculation,,
-current,durability_A,100,14,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,37.2098,A,AI calculation,,
-current,durability_A,100,15,sweep_e20,7,sweep_e20,"Tequila stillage down wells, Valles region, best",25.5,0.174,37.3838,A,AI calculation,,
-current,durability_A,100,16,redteam2/industrial,6,redteam2/industrial,Wet and harrow Attarat oil-shale ash in thin lifts: best,26.9,0.11946,37.50326,A,AI calculation,,
-current,durability_A,100,17,expected,12,expected/inj1,"expected (E20): Compress and inject only, 1 Mt/y (no capture)",30.7,1,38.50326,A,AI simulation on sibling notes' models,,
-current,durability_A,100,18,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,38.53326,A,AI calculation on lab-based gain,,
-current,durability_A,100,19,replication/fermentation,8,"ethanol fermentation CO2, biogenic point source, not direct air capture","expected (E20), reconciled: 2035 judgment: large on-site plant",36.6,0.552,39.08526,A,AI simulation on reported capital and assumed running costs,,
-current,durability_A,100,20,china_acid_e20,11,alkaline wastewater released without acid (class A),hypothetical: all Keqiao acid at one works; consent held (not E20),39.2,0.0508,39.13606,A,AI model on public procurement and permit files; judged consent,paper case,
-current,durability_A,100,21,inplace,4,in-place,"steel_slag, tilled, best",39.6,0.026,39.16206,A,model on assumed site,,
-current,durability_A,100,22,biogenic_e20,5,"biogenic point source storage (fermentation CO2, not direct air capture)",expected (E20) paper case: one new 1 Mt/y well on site,45.9,0.706,39.86806,A,AI Monte Carlo on reported and assumed inputs,,
-current,durability_A,100,23,korea,5,korea,Landfilled coal ash,55,0.036,39.90406,A,sibling model applied to Korean statistics,,
-current,durability_A,100,24,replication/reconcile_amine,11,replication/reconcile_amine,"solid amine, EXTREME COMBINATION, not defended: 5-year sorbent with Academies' low contactor and fan power, all-in",81,1,40.90406,A,AI reconciliation of two AI desk estimates,,
-current,durability_A,100,25,expected,24,expected/coarse,"expected (E20), coarse three-case average: Red mud farming",86.1,0,40.90406,A,AI three-case average,,
-current,durability_A,100,26,expected,13,expected/inj01,"expected (E20): Compress and inject only, 0.1 Mt/y (no capture)",98.9,0.1,41.00406,A,AI simulation on sibling notes' models,,
-current,durability_A,100,27,claims,4,DACCS,Gt-scale learning forecast (Young),100,1000,1041.00406,A,model,,
+current,durability_A,100,13,redteam_e20,4,redteam_e20 / paper works,expected (E20): one works of 1060000 t CO2-eq/y,20,0.0221,28.4279,A,AI calculation,paper case,
+current,durability_A,100,14,replication/limeyards,8,replication/limeyards,check best humid,21.5,0.104,28.5319,A,AI calculation,,
+current,durability_A,100,15,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,37.2319,A,AI calculation,,
+current,durability_A,100,16,sweep_e20,7,sweep_e20,"Tequila stillage down wells, Valles region, best",25.5,0.174,37.4059,A,AI calculation,,
+current,durability_A,100,17,redteam2/industrial,6,redteam2/industrial,Wet and harrow Attarat oil-shale ash in thin lifts: best,26.9,0.11946,37.52536,A,AI calculation,,
+current,durability_A,100,18,expected,12,expected/inj1,"expected (E20): Compress and inject only, 1 Mt/y (no capture)",30.7,1,38.52536,A,AI simulation on sibling notes' models,,
+current,durability_A,100,19,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,38.55536,A,AI calculation on lab-based gain,,
+current,durability_A,100,20,replication/fermentation,8,"ethanol fermentation CO2, biogenic point source, not direct air capture","expected (E20), reconciled: 2035 judgment: large on-site plant",36.6,0.552,39.10736,A,AI simulation on reported capital and assumed running costs,,
+current,durability_A,100,21,china_acid_e20,11,alkaline wastewater released without acid (class A),hypothetical: all Keqiao acid at one works; consent held (not E20),39.2,0.0508,39.15816,A,AI model on public procurement and permit files; judged consent,paper case,
+current,durability_A,100,22,inplace,4,in-place,"steel_slag, tilled, best",39.6,0.026,39.18416,A,model on assumed site,,
+current,durability_A,100,23,biogenic_e20,5,"biogenic point source storage (fermentation CO2, not direct air capture)",expected (E20) paper case: one new 1 Mt/y well on site,45.9,0.706,39.89016,A,AI Monte Carlo on reported and assumed inputs,,
+current,durability_A,100,24,korea,5,korea,Landfilled coal ash,55,0.036,39.92616,A,sibling model applied to Korean statistics,,
+current,durability_A,100,25,replication/reconcile_amine,11,replication/reconcile_amine,"solid amine, EXTREME COMBINATION, not defended: 5-year sorbent with Academies' low contactor and fan power, all-in",81,1,40.92616,A,AI reconciliation of two AI desk estimates,,
+current,durability_A,100,26,expected,24,expected/coarse,"expected (E20), coarse three-case average: Red mud farming",86.1,0,40.92616,A,AI three-case average,,
+current,durability_A,100,27,expected,13,expected/inj01,"expected (E20): Compress and inject only, 0.1 Mt/y (no capture)",98.9,0.1,41.02616,A,AI simulation on sibling notes' models,,
+current,durability_A,100,28,claims,4,DACCS,Gt-scale learning forecast (Young),100,1000,1041.02616,A,model,,
 current,durability_A,200,1,consent_e20,48,alkaline wastewater left un-neutralized (class A),"expected (E20) paper 200,000 t/y works; second session, high end 5/20/75; avoided acid purchase counted (not the study's rule), 150 USD/t",-764,0.0138,0.0138,A,AI model on desk inputs; judged consent,paper case,
 current,durability_A,200,2,replication/effluent,18,replication/effluent,check best 500000 net t/yr (puro; consent granted),3.56,0.5,0.5138,A,AI model,paper case,
 current,durability_A,200,3,challenge,5,challenge,Lake Van overflow tunnel to the Tigris,3.9,15,15.5138,A,AI calculation; PAPER CASE at the low end,paper case,
@@ -733,29 +748,30 @@ current,durability_A,200,9,replication/leachate,8,replication/leachate,checker_f
 current,durability_A,200,10,biogenic,1,biogenic_point_source_storage,literature_floor_1Mt,17.5,1,27.3598,A,AI composite of engineering models,,
 current,durability_A,200,11,hub_e20,15,"fermentation CO2 stored underground (biogenic point source, not direct air capture)","floor (not an expected cost): all inputs at their best end, 1 Mt stored a year",17.9,0.946,28.3058,A,AI arithmetic on assumed best-case inputs,stacked best case,
 current,durability_A,200,12,expected,15,expected/inp01,"expected (E20): Monitor and register in place only, 0.1 Mt/y",18.5,0.1,28.4058,A,AI simulation on sibling notes' models,,
-current,durability_A,200,13,replication/limeyards,8,replication/limeyards,check best humid,21.5,0.104,28.5098,A,AI calculation,,
-current,durability_A,200,14,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,37.2098,A,AI calculation,,
-current,durability_A,200,15,sweep_e20,7,sweep_e20,"Tequila stillage down wells, Valles region, best",25.5,0.174,37.3838,A,AI calculation,,
-current,durability_A,200,16,redteam2/industrial,6,redteam2/industrial,Wet and harrow Attarat oil-shale ash in thin lifts: best,26.9,0.11946,37.50326,A,AI calculation,,
-current,durability_A,200,17,expected,12,expected/inj1,"expected (E20): Compress and inject only, 1 Mt/y (no capture)",30.7,1,38.50326,A,AI simulation on sibling notes' models,,
-current,durability_A,200,18,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,38.53326,A,AI calculation on lab-based gain,,
-current,durability_A,200,19,replication/fermentation,8,"ethanol fermentation CO2, biogenic point source, not direct air capture","expected (E20), reconciled: 2035 judgment: large on-site plant",36.6,0.552,39.08526,A,AI simulation on reported capital and assumed running costs,,
-current,durability_A,200,20,china_acid_e20,11,alkaline wastewater released without acid (class A),hypothetical: all Keqiao acid at one works; consent held (not E20),39.2,0.0508,39.13606,A,AI model on public procurement and permit files; judged consent,paper case,
-current,durability_A,200,21,inplace,4,in-place,"steel_slag, tilled, best",39.6,0.026,39.16206,A,model on assumed site,,
-current,durability_A,200,22,biogenic_e20,5,"biogenic point source storage (fermentation CO2, not direct air capture)",expected (E20) paper case: one new 1 Mt/y well on site,45.9,0.706,39.86806,A,AI Monte Carlo on reported and assumed inputs,,
-current,durability_A,200,23,korea,5,korea,Landfilled coal ash,55,0.036,39.90406,A,sibling model applied to Korean statistics,,
-current,durability_A,200,24,replication/reconcile_amine,11,replication/reconcile_amine,"solid amine, EXTREME COMBINATION, not defended: 5-year sorbent with Academies' low contactor and fan power, all-in",81,1,40.90406,A,AI reconciliation of two AI desk estimates,,
-current,durability_A,200,25,expected,24,expected/coarse,"expected (E20), coarse three-case average: Red mud farming",86.1,0,40.90406,A,AI three-case average,,
-current,durability_A,200,26,expected,13,expected/inj01,"expected (E20): Compress and inject only, 0.1 Mt/y (no capture)",98.9,0.1,41.00406,A,AI simulation on sibling notes' models,,
-current,durability_A,200,27,claims,4,DACCS,Gt-scale learning forecast (Young),100,1000,1041.00406,A,model,,
-current,durability_A,200,28,frontier,42,frontier N02,Catalyst for native silicate weathering,103,2,1043.00406,A,synthesis of notes; scale assumed,,
-current,durability_A,200,29,expected,6,expected/lime_wet,"expected (E20): Thin waste lime, humid (hypothetical)",109,0.198,1043.20206,A,AI simulation on sibling notes' models,,
-current,durability_A,200,30,replication/croprock,3,replication/croprock,best-defensible,127,1,1044.20206,A,"AI calculation on field, model and assumed inputs, checked",,
-current,durability_A,200,31,minerals,7,minerals,"red mud, ambient",137,0.8,1045.00206,A,review + AI calculation,,
-current,durability_A,200,32,replication/reconcile_machine,7,replication/reconcile_machine,"hydroxide and calcium loop, reconciled, best on paper, capture only",142.2,1,1046.00206,A,AI reconciliation of two AI desk estimates,,
-current,durability_A,200,33,expected,8,expected/pool_wet,"expected (E20): Lime slurry pools, humid (hypothetical)",154,0.043,1046.04506,A,AI simulation on sibling notes' models,,
-current,durability_A,200,34,frontier,21,frontier A21,River alkalinity dosing with bought rock,159.9,0.011,1046.05606,A,synthesis of notes; scale documented (contract),,
-current,durability_A,200,35,replication/looping,3,replication/looping,caoh2_oxyfuel_best,186.1,1,1047.05606,A,AI desk calculation on lab rates and paper plant costs,,
+current,durability_A,200,13,redteam_e20,4,redteam_e20 / paper works,expected (E20): one works of 1060000 t CO2-eq/y,20,0.0221,28.4279,A,AI calculation,paper case,
+current,durability_A,200,14,replication/limeyards,8,replication/limeyards,check best humid,21.5,0.104,28.5319,A,AI calculation,,
+current,durability_A,200,15,waters,9,waters,"Lime kiln dust, free, 20 km truck",24,8.7,37.2319,A,AI calculation,,
+current,durability_A,200,16,sweep_e20,7,sweep_e20,"Tequila stillage down wells, Valles region, best",25.5,0.174,37.4059,A,AI calculation,,
+current,durability_A,200,17,redteam2/industrial,6,redteam2/industrial,Wet and harrow Attarat oil-shale ash in thin lifts: best,26.9,0.11946,37.52536,A,AI calculation,,
+current,durability_A,200,18,expected,12,expected/inj1,"expected (E20): Compress and inject only, 1 Mt/y (no capture)",30.7,1,38.52536,A,AI simulation on sibling notes' models,,
+current,durability_A,200,19,replication/ash,3,replication/ash,till_in_place_best_defensible,36.4,0.03,38.55536,A,AI calculation on lab-based gain,,
+current,durability_A,200,20,replication/fermentation,8,"ethanol fermentation CO2, biogenic point source, not direct air capture","expected (E20), reconciled: 2035 judgment: large on-site plant",36.6,0.552,39.10736,A,AI simulation on reported capital and assumed running costs,,
+current,durability_A,200,21,china_acid_e20,11,alkaline wastewater released without acid (class A),hypothetical: all Keqiao acid at one works; consent held (not E20),39.2,0.0508,39.15816,A,AI model on public procurement and permit files; judged consent,paper case,
+current,durability_A,200,22,inplace,4,in-place,"steel_slag, tilled, best",39.6,0.026,39.18416,A,model on assumed site,,
+current,durability_A,200,23,biogenic_e20,5,"biogenic point source storage (fermentation CO2, not direct air capture)",expected (E20) paper case: one new 1 Mt/y well on site,45.9,0.706,39.89016,A,AI Monte Carlo on reported and assumed inputs,,
+current,durability_A,200,24,korea,5,korea,Landfilled coal ash,55,0.036,39.92616,A,sibling model applied to Korean statistics,,
+current,durability_A,200,25,replication/reconcile_amine,11,replication/reconcile_amine,"solid amine, EXTREME COMBINATION, not defended: 5-year sorbent with Academies' low contactor and fan power, all-in",81,1,40.92616,A,AI reconciliation of two AI desk estimates,,
+current,durability_A,200,26,expected,24,expected/coarse,"expected (E20), coarse three-case average: Red mud farming",86.1,0,40.92616,A,AI three-case average,,
+current,durability_A,200,27,expected,13,expected/inj01,"expected (E20): Compress and inject only, 0.1 Mt/y (no capture)",98.9,0.1,41.02616,A,AI simulation on sibling notes' models,,
+current,durability_A,200,28,claims,4,DACCS,Gt-scale learning forecast (Young),100,1000,1041.02616,A,model,,
+current,durability_A,200,29,frontier,42,frontier N02,Catalyst for native silicate weathering,103,2,1043.02616,A,synthesis of notes; scale assumed,,
+current,durability_A,200,30,expected,6,expected/lime_wet,"expected (E20): Thin waste lime, humid (hypothetical)",109,0.198,1043.22416,A,AI simulation on sibling notes' models,,
+current,durability_A,200,31,replication/croprock,3,replication/croprock,best-defensible,127,1,1044.22416,A,"AI calculation on field, model and assumed inputs, checked",,
+current,durability_A,200,32,minerals,7,minerals,"red mud, ambient",137,0.8,1045.02416,A,review + AI calculation,,
+current,durability_A,200,33,replication/reconcile_machine,7,replication/reconcile_machine,"hydroxide and calcium loop, reconciled, best on paper, capture only",142.2,1,1046.02416,A,AI reconciliation of two AI desk estimates,,
+current,durability_A,200,34,expected,8,expected/pool_wet,"expected (E20): Lime slurry pools, humid (hypothetical)",154,0.043,1046.06716,A,AI simulation on sibling notes' models,,
+current,durability_A,200,35,frontier,21,frontier A21,River alkalinity dosing with bought rock,159.9,0.011,1046.07816,A,synthesis of notes; scale documented (contract),,
+current,durability_A,200,36,replication/looping,3,replication/looping,caoh2_oxyfuel_best,186.1,1,1047.07816,A,AI desk calculation on lab rates and paper plant costs,,
 current,measured_or_documented,5,0,,,,,,,0,,,,
 current,measured_or_documented,10,0,,,,,,,0,,,,
 current,measured_or_documented,20,1,bio,2,reforestation,"assisted regeneration, Humbo Ethiopia",10.7,0.017,0.017,C,"actual spending to 2011, planned after; registry tonnes",not durable,

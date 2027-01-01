@@ -1,0 +1,19 @@
+key,url,what_was_read,date_opened,status
+eugster1970,http://www.minsocam.org/MSA/OpenAccess_Publications/MSA_SP_3/MSA_SP3_215-236.pdf,"Table 1 rows M17.3, M17.4 (lake brine), M22, M37B (pore brine), columns HCO3, CO3, F, density; pp. 228-229: 3 x 10^9 t, 4,300 t Na2CO3 a day, new input 0.5 x 10^6 t a year, works' 25 %, springs 260,000 m3 a day; trona to brine 2:1 assumed by its author",2027-01-01,opened
+mzima,https://www.investkenya.go.ke/mzima-ii-water-supply-pipeline,"220 km, 105,000 m3 a day, USD 389 M with stations, reservoirs and distribution; stage: validated concept",2027-01-01,opened
+kba,https://www.keybiodiversityareas.org/site/factsheet/6437,"Lake Magadi unprotected (0 %), mined for sodium carbonate; 23,250 lesser flamingos, mean January count 1994-2001; mass nesting 1962; endemic cichlid",2027-01-01,opened
+dte2025,https://www.downtoearth.org.in/africa/tanzania-halts-soda-ash-mining-to-save-worlds-lesser-flamingos,"Lake Natron: up to 1 Mt a year soda ash plan stopped 2025; Tata proposal of 2006 withdrawn, blocked 2008",2027-01-01,opened
+tcml,https://www.tatachemicals.com/tata/sites/default/files/2026-08/tcml-press-release-regulatrory-response-to-closure-17-august-final-2026-1%29_0.pdf,"company release 17 Aug 2026: mining suspended since 28 July 2026 by government directive; over 350,000 t exported a year (second session: re-read refused, HTTP 406)",2027-01-01,opened (company)
+standard2026,https://www.standardmedia.co.ke/article/2001557373/govt-tata-chemicals-strike-deal-to-unlock-magadi-mining-standoff,"joint committee 8 Sept 2026; suspension remains in force; several mineral extractors considered",2027-01-01,opened (press)
+bt2026,https://www.businesstoday.in/latest/corporate/story/tata-chemicals-gets-relief-in-kenya-dispute-as-high-court-rules-it-lacks-jurisdiction-563438-2026-10-24,"court without jurisdiction 23 Oct 2026; president says two other companies will take over",2027-01-01,opened (press)
+rio2026,https://www.riotimesonline.com/engaruka-soda-ash-tanzania-kenya-magadi-2026/,"Engaruka soda project: compensation paid in four villages, tender closing 18 Sept 2026",2027-01-01,opened (press)
+lamu,https://news.mongabay.com/short-article/2025/11/kenya-court-upholds-cancellation-of-1050-mw-coal-plant-license/,"Lamu coal plant: licence voided 2019, upheld 16 Oct 2025, for a poor impact study and public participation",2027-01-01,opened (press)
+tata_fy26,https://www.tatachemicals.com/investors/financials/digital-ir/25-26,"286.6 kt sold, USD 218.5 a tonne",2027-01-01,search summary only
+soda_lakes,../evidence/soda_lakes/README.md,"distance 440 km, 572 km of pipe, dilution, fluoride, arsenic in sediment",2027-01-01,sibling note
+carbonate,../waters/carbonate/README.md,"uptake 0.819 per equivalent at 25 C; share completed 0.71-0.94; trona and soda",2027-01-01,sibling note
+consent_e20,../consent_e20/consent_e20.py,"monitoring, protocol, registry, overhead and early-stop functions; Port Angeles and other sea precedents",2027-01-01,sibling note
+hybrids,../hybrids/README.md,"arsenic treatment USD 0.5 per m3",2027-01-01,sibling note
+kenyalaw,https://new.kenyalaw.org/akn/ke/act/ln/2024/177/eng%402025-03-24,"Kenya's water quality rules 2024, Third Schedule (discharge limits): page came back empty",2027-01-01,could_not_open
+policyvault,https://policyvault.africa/wp-content/uploads/policy/KEN788.pdf,"the 2006 rules: connection refused",2027-01-01,could_not_open
+birdlife,https://datazone.birdlife.org/site/factsheet/lake-magadi-iba-kenya/text,"refused (429), not retried",2027-01-01,could_not_open
+eastafrican,https://www.theeastafrican.co.ke/tea/business-tech/tanzania-shelves-lake-natron-soda-ash-project-1387878,"refused (403)",2027-01-01,could_not_open

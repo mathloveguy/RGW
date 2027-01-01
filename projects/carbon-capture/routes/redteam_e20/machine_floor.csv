@@ -1,0 +1,13 @@
+from,line,every_input_best,middle,every_input_worst,mean
+buydown_e20/floor.csv,"energy: 200 kWh/t reversible, 13 / 20 / 40 % efficient, $20 / 35 / 60 per clean MWh",10.5,36.8,97.2,35.1
+buydown_e20/floor.csv,pipeline and storage,5.47,10.3,13.4,9.72
+buydown_e20/floor.csv,monitoring and registry,2,2.84,4.63,3.16
+buydown_e20/floor.csv,"residual plant capital, $200 / 400 / 850 per yearly tonne",19.5,39,83,47.2
+buydown_e20/floor.csv,upkeep at 2 / 2.5 / 4.5 % of it a year,4.68,11.7,44.7,16.9
+buydown_e20/floor.csv,floor with no plant at all (first three lines),18,50,115,47.9
+buydown_e20/floor.csv,floor with a residual plant,42.2,101,243,112
+hub_e20/floor.csv,injection floor at 0.17 Mt stored a year,36.3,,,
+hub_e20/floor.csv,injection floor at 0.4 Mt stored a year,24.0,,,
+hub_e20/floor.csv,injection floor at 1.0 Mt stored a year,17.9,,,
+hub_e20/floor.csv,injection floor at 2.0 Mt stored a year,12.3,,,
+hub_e20/floor.csv,injection floor at 3.0 Mt stored a year,10.1,,,

@@ -1,0 +1,21 @@
+design,odds,expected_usd_per_net_t,expected_net_t_per_y,p10,median,p90,share_no_removal,share_le_20,share_le_50,share_le_100,p10_if_any_removal,median_if_any_removal,p90_if_any_removal,floor_all_favourable,central_all_modes_if_it_works,design_flow_million_m3_y
+inflow only,central,2160,5100,2620,no removal,no removal,0.858,0,0,0,1220,2000,4430,153,1210,2.36
+inflow only,unfavourable,2310,1700,no removal,no removal,no removal,0.954,0,0,0,1220,2030,4450,153,1210,2.36
+inflow only,favourable,2130,10200,1710,no removal,no removal,0.715,0,0,0,1220,2000,4430,153,1210,2.36
+inflow only,"consent held, no conditions (not E20)",1830,34000,,,,,,,,,,,153,1210,2.36
+inflow only,"consent held, with conditions (not E20)",2240,34000,,,,,,,,,,,153,1210,2.36
+1 Mt a year,central,559,78100,no removal,no removal,no removal,0.906,0,0,0,330,522,1130,38.4,277,53.3
+1 Mt a year,unfavourable,573,23400,no removal,no removal,no removal,0.972,0,0,0,325,529,1160,38.4,277,53.3
+1 Mt a year,favourable,552,195000,481,no removal,no removal,0.763,0,0,0,328,521,1120,38.4,277,53.3
+1 Mt a year,"consent held, no conditions (not E20)",470,781000,,,,,,,,,,,38.4,277,53.3
+1 Mt a year,"consent held, with conditions (not E20)",587,781000,,,,,,,,,,,38.4,277,53.3
+"1 Mt a year, kind chemistry",central,420,68800,no removal,no removal,no removal,0.906,0,0,0,259,377,801,45.3,186,25.2
+"1 Mt a year, kind chemistry",unfavourable,437,20600,no removal,no removal,no removal,0.972,0,0,0,255,380,821,45.3,186,25.2
+"1 Mt a year, kind chemistry",favourable,413,172000,352,no removal,no removal,0.763,0,0,0,257,376,794,45.3,186,25.2
+"1 Mt a year, kind chemistry","consent held, no conditions (not E20)",354,688000,,,,,,,,,,,45.3,186,25.2
+"1 Mt a year, kind chemistry","consent held, with conditions (not E20)",437,688000,,,,,,,,,,,45.3,186,25.2
+3 Mt a year,central,438,119000,no removal,no removal,no removal,0.954,0,0,0,266,410,857,30.3,218,192
+3 Mt a year,unfavourable,465,30900,no removal,no removal,no removal,0.988,0,0,0,269,418,888,30.3,218,192
+3 Mt a year,favourable,435,333000,569,no removal,no removal,0.868,0,0,0,268,409,857,30.3,218,192
+3 Mt a year,"consent held, no conditions (not E20)",367,2380000,,,,,,,,,,,30.3,218,192
+3 Mt a year,"consent held, with conditions (not E20)",459,2380000,,,,,,,,,,,30.3,218,192

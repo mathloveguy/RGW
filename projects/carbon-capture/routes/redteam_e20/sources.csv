@@ -1,0 +1,9 @@
+key,url,what_was_read,date_opened,status
+consent_note,../consent_e20/README.md,scripts imported; thresholds.csv; consent weights; permit reading,2027-01-01,opened
+effluent_sites,../effluent_sites/README.md,"48,400 t: all Rosignano soda-unit acid at one CO2 per equivalent",2027-01-01,opened
+effluent_derived,../effluent_sites/derived.csv,row rosignano_all_soda_unit_acid_one_to_one,2027-01-01,opened
+alkali_bound,../alkali_bound/README.md,sector ceilings and realistic readings,2027-01-01,opened
+alkali_csv,../alkali_bound/bound.csv,"rows Rosignano documented acid; consent-held net 118,000",2027-01-01,opened
+buydown,../buydown_e20/README.md,"floor definition, floor.csv, limits",2027-01-01,opened
+hub,../hub_e20/floor.csv,injection floor by size,2027-01-01,opened
+target20,../target20/README.md,summary under attack,2027-01-01,opened

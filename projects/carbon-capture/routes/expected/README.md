@@ -1,6 +1,8 @@
 # Which route has an expected cost of $20 or less?
 
 > **1 January 2027, later finding:** several figures here moved: Rosignano $605 not $497; ethanol about $75 at the best documented plant; forest $77 Acre and $29 modeled land; capture machines $916 (first plant) ([consent note](../consent_e20/README.md); [hub study](../hub_e20/README.md); [standing note](../standing_e20/README.md); [machine note](../machines_e20/README.md)). Details are in dated lines at the end of this note.
+>
+> **Later findings (1 January 2027):** Magadi soda brine, pruned here without a full estimate, is now estimated: expected about $560 a net tonne ($420-590), floor $38; the verdict does not change ([Magadi note](../magadi_e20/README.md)).
 
 31 December 2026. AI desk simulation on the sibling notes' own models, checked by a second AI session (end). Nothing was measured by us and no expert has reviewed it. Costs are 2025 US dollars per net tonne of CO2, before credits or product income. Tags: [S] read in the source, [N] from a sibling note, [D] derived, [A] judged here.
 

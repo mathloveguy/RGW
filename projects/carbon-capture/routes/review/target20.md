@@ -6,15 +6,15 @@
 
 **Expected cost** is total expected yearly spending divided by total expected net tonnes, including projects that are refused or fail. The target is $20 or less at real sites.
 
-- **Claimed:** no examined route meets it for CO2 taken from ordinary air and stored at least 1,000 years (class A). At a real site, the lowest is alkaline wastewater at an Italian factory (Rosignano), [about $605 (range $500-1,130)](../consent_e20/README.md) for about 410 tonnes a year; nothing is removed there today. A [first large capture machine](../machines_e20/README.md) is expected at about $920 ($750-1,070) for about 236,000 tonnes a year. On paper the lowest is about $56, at a wastewater works larger than any found, against about $290 for a mature machine.
+- **Claimed:** no examined route meets it for CO2 taken from ordinary air and stored at least 1,000 years (class A). At a real place, soda brine piped from Lake Magadi, Kenya, to the sea is expected to cost [about $560](../magadi_e20/README.md), and alkaline wastewater at an Italian factory (Rosignano) [about $605 (range $500-1,130)](../consent_e20/README.md) for about 410 tonnes a year; the two are too uncertain to rank, neither has a project ready, and nothing is removed at either today. A [first large capture machine](../machines_e20/README.md) is expected at about $920 ($750-1,070) for about 236,000 tonnes a year. On paper the lowest is about $56, at a wastewater works larger than any found, against about $290 for a mature machine.
 - **Benchmarks, kept apart:**
   - Durable from air: the figure above.
   - Plant-captured (ethanol fermentation; durable, not air capture): [about $75](../hub_e20/README.md) at the best-documented plant.
   - Short-lived (forest regrowth, stored for decades; not durable): [about $58 (range $42-82)](../standing_e20/README.md) on documented Acre land.
 - **One conditional pass under a rule change:** Rosignano, [if the acid it stops buying counts and its 33% acid is worth about $108 a tonne](../consent_e20/README.md) ($89-204 across the range of consent odds; $88 at the earlier odds). What the works pays is unknown. It is about 410 tonnes a year.
-- **Not claimed:** that it cannot be done, or that $605 is accurate. The pass/fail result is firmer than any single figure.
+- **Not claimed:** that it cannot be done, or that $560 or $605 is accurate. The pass/fail result is firmer than any single figure.
 
-## 2. Eleven assumptions or readings to attack
+## 2. Thirteen assumptions or readings to attack
 
 Most decisive first (the author's judgment). "Read" means seen in an opened source. † marks a figure computed for this page by changing one input in a copy of the note's script.
 
@@ -50,6 +50,12 @@ Most decisive first (the author's judgment). "Read" means seen in an opened sour
 
 **11. Nothing decisive was missed (not claimed).** A [matrix sweep](../coverage_e20/README.md) and a second model's list, made largely independently (partly blind), shared only 5 uncosted ideas.
 *Basis:* two AI searches; most unexamined cells have only a lowest-cost bound on assumed inputs, and a bound under $20 does not settle an expected cost. *If wrong:* a method on neither list, or a "no net removal" or "same as another" ruling that is mistaken, could change the verdict. Name one. *Judge:* any carbon-removal scientist.
+
+**12. Lake Magadi at about $560.** [A 1 Mt a year brine pipeline to the sea](../magadi_e20/README.md), $420-590 by brine, floor $38.
+*Basis:* brine analyses read, more than 50 years old; pipe, payments, halts and permission odds are AI judgment. *If wrong:* the level could be off by a factor of two; no single change in the note reaches even $100. *Judge:* pipeline and soda-lake engineer.
+
+**13. Sharing costs across many works does not rescue wastewater.** Even with unlimited works and [undocumented rules](../redteam_e20/README.md) (one rule change for the class, public monitoring, no registry or permit cost), each needs about 216,000 t of alkali a year for $20, 63,000 at the lowest site costs; the largest documented is 48,400.
+*Basis:* the consent note's cost model, rerun. *If wrong:* a set of large acid-buying works, or much lower site costs. *Judge:* cost analyst.
 
 Left out: the [chances of $20 by 2040](../outlook_e20/README.md) (0.5% and 1.6%; both models re-judged after the later results and both fell, from 1.1% and 2.5%) are forecasts and carry no verdict.
 
@@ -105,3 +111,5 @@ For each line: **agree / too high / too low / wrong, because ...**
 9. Capital charge and discounting:
 10. Storage class rulings:
 11. A missed method:
+12. Lake Magadi:
+13. Sharing threshold:

@@ -1,5 +1,7 @@
 # Would a regulator let Rosignano stop neutralizing?
 
+> **Later findings (1 January 2027):** a red team found Rosignano ($605) cannot be called the clear cheapest real site, since Magadi brine is expected at about $560 ([Magadi note](../magadi_e20/README.md)); works sharing costs under undocumented rules would still each need at least 216,000 t CO2-eq a year for an expected $20 (63,000 t only at unusually low site costs), against 48,400 t documented ([red team](../redteam_e20/README.md)).
+
 1 January 2027, corrected the same day after an [independent check](#independent-check-1-jan-2027-second-ai-session). AI desk work; no legal review, measurement or contact. Tags: **[S]** read in an opened source, **[N]** sibling note, **[D]** derived by [`consent_e20.py`](consent_e20.py), **[A]** assumed or judged, **[U]** unverified. All sources, including failures: [`sources.csv`](sources.csv).
 
 Corrected after the source audit (1 Jan 2027): the Winnington 20,000 m³ a day limit is on the whole outfall, not the liquor alone; comment deadline added under Findings. No figure changed.

@@ -1,0 +1,58 @@
+input,low,mode,high,unit,tag,basis
+eta,0.8,0.81,0.83,mol/eq,N+A,sea uptake per unit of carbon-free alkali; waters/carbonate gives 0.819 at 25 C; the coast is warmer
+f,0.55,0.8,0.94,share,N,"share of the air-sea exchange completed; 0.71-0.94 from the ocean-model plateau, lower end for poor sites (waters/carbonate)"
+alk,2.2,3.0,4.0,eq/L,D on S+A,"strength in the pipe; lake brine 4.35 (Eugster Table 1, M17.3) must be thinned or it may crystallise where the route is cool"
+km,500,572,680,km,N+A,440 km straight line x 1.3 (evidence/soda_lakes); no route survey exists
+pipe,1.0,1.6,2.6,million USD/km at 38.3 million m3/y,D on S+A,"Mzima II water pipeline: USD 389 M, 220 km, 105,000 m3/day = 1.77 with stations and tanks (Kenya Investment Authority)"
+lift,500,900,1300,m,A,lake near 600 m up to the rift shoulder; friction taken by the fall beyond it; no profile read
+power,0.06,0.1,0.16,USD/kWh,A,no large-user tariff could be read
+lakeworks,60,150,350,million USD at 38.3,A,"wells, leaching field, solvent water, power line"
+stations,40,90,180,million USD at 38.3,A,"extra pump stations for the shoulder, brine-proof"
+outfall,40,100,250,million USD at 38.3,A,"long diffuser: about 2,300-fold dilution per eq/L is needed (evidence/soda_lakes)"
+overrun,0.9,1.2,2.0,multiplier on capital,A,"first of a kind, no survey"
+om,0.015,0.025,0.04,share of capital a year,A,study range
+staff,4,8,15,million USD/y at 38.3,A,about 200-500 people and security
+treatcost,0.3,0.6,2.0,USD/m3,N+A,0.5 in hybrids for arsenic; fluoride at 1.6 g/kg would cost more
+avail,0.75,0.9,0.95,share of design flow,A,pipeline and power outages
+nf,0.9,0.94,0.97,net factor,D+A,0.97 in soda_lakes; less for steel (about 1 %) and pumping power (about 1-2 %)
+mrv1,0.3,0.55,1.0,"million USD/y at 100,000 t",N,"consent_e20 mrv1, grows with tonnes to the power 0.26"
+protocol,0.3,1.0,3.0,million USD once,N,consent_e20
+ovh,0.1,0.2,0.3,"overhead on monitoring, staff",N,consent_e20
+desk,0.5,1.0,3.0,million USD once,A,"sampling (arsenic first), first talks"
+r (inflow only),0.504,0.62,0.667,mol C/eq,D on S+A,"left alone, the brine would take up CO2 and settle as trona (0.667), so little of the 0.504 as analysed is extra"
+res (inflow only),1,3,10,million USD/y,A,"royalty, soda works, land, communities; the works sold 286.6 kt at USD 218.5 in FY26, about 63 M [U]"
+water (inflow only),0,0.02,0.1,USD/m3,A,water to dissolve or thin; springs give about 95 million m3 a year [D on S]
+dev (inflow only),4,9,22,million USD once,A,"design, impact study, permits"
+design flow (inflow only),,2.36,,million m3/y,D,operator's choice
+r (1 Mt a year),0.52,0.6,0.66,mol C/eq,D on S+A,"pore brine (about 0.51-0.58, Eugster Table 1) lasts roughly 10-20 years, then dissolved trona at 0.667"
+res (1 Mt a year),5,20,60,million USD/y,A,"royalty, soda works, land, communities; the works sold 286.6 kt at USD 218.5 in FY26, about 63 M [U]"
+water (1 Mt a year),0.02,0.1,0.3,USD/m3,A,water to dissolve or thin; springs give about 95 million m3 a year [D on S]
+dev (1 Mt a year),8,20,50,million USD once,A,"design, impact study, permits"
+design flow (1 Mt a year),,53.3,,million m3/y,D,operator's choice
+"r (1 Mt a year, kind chemistry)",0.5,0.504,0.55,mol C/eq,D on S+A,all brine as analysed at the surface and piped undiluted; the pore brine would last about 13 years even if all were recovered
+"res (1 Mt a year, kind chemistry)",5,20,60,million USD/y,A,"royalty, soda works, land, communities; the works sold 286.6 kt at USD 218.5 in FY26, about 63 M [U]"
+"water (1 Mt a year, kind chemistry)",0,0.02,0.1,USD/m3,A,water to dissolve or thin; springs give about 95 million m3 a year [D on S]
+"dev (1 Mt a year, kind chemistry)",8,20,50,million USD once,A,"design, impact study, permits"
+"alk (1 Mt a year, kind chemistry)",3.9,4.35,4.5,eq/L,D on S,"surface brine as analysed, no thinning"
+"design flow (1 Mt a year, kind chemistry)",,25.2,,million m3/y,D,operator's choice
+r (3 Mt a year),0.58,0.635,0.667,mol C/eq,D on S+A,pore brine gone in a few years; mostly dissolved trona at 0.667
+res (3 Mt a year),12,45,130,million USD/y,A,"royalty, soda works, land, communities; the works sold 286.6 kt at USD 218.5 in FY26, about 63 M [U]"
+water (3 Mt a year),0.1,0.4,1.0,USD/m3,A,water to dissolve or thin; springs give about 95 million m3 a year [D on S]
+dev (3 Mt a year),12,30,75,million USD once,A,"design, impact study, permits"
+design flow (3 Mt a year),,192,,million m3/y,D,operator's choice
+treat,,0.5,,chance,A,"treatment ordered when consent carries no conditions; no arsenic value was found; fluoride 1,640 mg/kg [S]; always ordered under conditions"
+poor,,0.15,,chance,A,runaway carbonate formation or fast sinking halves uptake; waters note: efficiency can fall from 0.8 to 0.1
+zero,,0.05,,chance,A,no additional uptake; never measured in the field; E20 rule 4
+stop,,0.15,,chance,A on S,"operation halted after building; 20-100 % of its life lost, capital still paid; Magadi soda works halted by the state in July 2026; Lamu coal licence cancelled 2019, upheld 2025"
+"consent odds, central (inflow only)",,0.05 / 0.1 / 0.85,,granted / with conditions / refused,A,no data; judged from precedents in the README
+"consent odds, central (1 Mt a year)",,0.03 / 0.07 / 0.9,,granted / with conditions / refused,A,no data; judged from precedents in the README
+"consent odds, central (1 Mt a year, kind chemistry)",,0.03 / 0.07 / 0.9,,granted / with conditions / refused,A,no data; judged from precedents in the README
+"consent odds, central (3 Mt a year)",,0.015 / 0.035 / 0.95,,granted / with conditions / refused,A,no data; judged from precedents in the README
+"consent odds, unfavourable (inflow only)",,0.015 / 0.035 / 0.95,,granted / with conditions / refused,A,no data; judged from precedents in the README
+"consent odds, unfavourable (1 Mt a year)",,0.01 / 0.02 / 0.97,,granted / with conditions / refused,A,no data; judged from precedents in the README
+"consent odds, unfavourable (1 Mt a year, kind chemistry)",,0.01 / 0.02 / 0.97,,granted / with conditions / refused,A,no data; judged from precedents in the README
+"consent odds, unfavourable (3 Mt a year)",,0.003 / 0.01 / 0.987,,granted / with conditions / refused,A,no data; judged from precedents in the README
+"consent odds, favourable (inflow only)",,0.1 / 0.2 / 0.7,,granted / with conditions / refused,A,no data; judged from precedents in the README
+"consent odds, favourable (1 Mt a year)",,0.08 / 0.17 / 0.75,,granted / with conditions / refused,A,no data; judged from precedents in the README
+"consent odds, favourable (1 Mt a year, kind chemistry)",,0.08 / 0.17 / 0.75,,granted / with conditions / refused,A,no data; judged from precedents in the README
+"consent odds, favourable (3 Mt a year)",,0.04 / 0.1 / 0.86,,granted / with conditions / refused,A,no data; judged from precedents in the README
