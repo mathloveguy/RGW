@@ -425,3 +425,18 @@ Deep soil flipping floor (U07),USD/net t,plough_e20,7.8,coverage_e20,7.8,7.8,cov
 Savanna fire lowest cost (U09),USD/net t,cells_e20,2.0 floor,coverage_e20,12 (bound),2.0,fire_e20,differ-explained,coverage_e20 read no carbon gain in a source; cells_e20 uses field and model evidence on dead matter
 Savanna fire expected,USD/net t,cells_e20,37,fire_e20,38,38,fire_e20,differ-explained,fire_e20 explains that three input differences nearly cancel
 Savanna fire floor,USD/net t,cells_e20,2.0,fire_e20,2.0,2.0,fire_e20,agree,Class C; paper case
+"Paying the owner, Acre, reused as the comparison for buying",USD/net t,purchase_e20,"58.4 (payment design, same place)",standing_e20,58,58,standing_e20,agree,Class C; paper case for the purchase side
+"Paying the owner, Acre far west (Jurua), reused",USD/net t,purchase_e20,44.9,standing_e20,45,45,standing_e20,agree,Area derived; not a documented place
+"Buying against paying, Acre",USD/net t,purchase_e20,135 bought,standing_e20,58 paid,58 paid; 135 bought,purchase_e20,differ-explained,Different designs: capital on land and buyer-only costs
+"Acre forest cost, purchase note against forest design",USD/net t,purchase_e20,58.4 (payment design),forest_design,48,58,standing_e20,differ-explained,standing_e20 explains the rise from 48 with measured survival
+"Savanna early burning expected, as quoted",USD/net t,switch_south_e20,38,fire_e20,38,38,fire_e20,agree,Class C; paper case
+"Savanna early burning expected, as quoted",USD/net t,switch_north_e20,about 38,fire_e20,38,38,fire_e20,agree,Class C; paper case
+"Restored wetland or pond case, documented prices against paper case",USD/net t,switch_south_e20,298 (reopening shrimp ponds),classc_e20,"21 (mangroves, paper)",not settled; 298 is the priced case,switch_south_e20,differ-explained,"switch_south_e20: classc_e20 assumed cheaper works, no owner payment and higher success"
+"Imperata fire breaks expected, as quoted",USD/net t,switch_south_e20,147,classc_e20,147,147,classc_e20,agree,Not redone
+"Tigray exclosures expected, as quoted",USD/net t,switch_south_e20,59,forest_design,59.3,59,forest_design,agree,Not redone
+Baseline: Marquis stored fermentation CO2,USD/net t,gap_e20,47.2,hub_e20,47,47,hub_e20,agree,Not air capture
+Baseline: Rosignano wastewater,USD/net t,gap_e20,605,consent_e20,605,605,consent_e20,agree,
+"Baseline: forest regrowth, Acre",USD/net t,gap_e20,58.4,standing_e20,58,58,standing_e20,agree,Class C
+Baseline: forest slash buried,USD/net t,gap_e20,85.2,expected,85,85,expected,agree,Class B
+"Baseline: idle carbide-slag yard, Qingzhen",USD/net t,gap_e20,352,idle_lime_e20,352,352,idle_lime_e20,agree,Idle-lime note also gives 707 on the checker's chances
+"Baseline: Gulf basin bagasse (quoted, not re-run)",USD/net t,gap_e20,256,anoxic_e20,256,256,anoxic_e20,agree,Storage class unproven

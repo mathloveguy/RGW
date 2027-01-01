@@ -1,0 +1,8 @@
+route,floor,central_if_it_works_and_is_allowed,all_inputs_unfavourable,expected_E20,p10,median,p90,share_no_removal,share_le_20,net_t_co2_per_ha_over_30y,present_cost_usd_per_ha,cost_usd_per_ha_y_levelled,net_t_co2_per_ha_y
+"blanket liana cutting in logged forest, Sabah (class C, decades only)",2.5,23.8,no removal,51.5,20.1,70.4,no removal,0.25,0.099,12.6,316,26.8,0.42
+"liana cutting on crop trees only, logged forest (class C, decades only)",3.67,85.7,no removal,291,64.8,691,no removal,0.41,0.0025,0.646,32.8,2.77,0.022
+"one liana cutting in logged forest, Sabah (class C, decades only)",1.82,21.3,no removal,48.5,17.3,72.6,no removal,0.28,0.14,8.06,192,16.3,0.27
+"one liana cutting, liana-rich logged forest, low-wage labour (class C, decades only)",0.998,25.9,no removal,82.4,16.8,307,no removal,0.44,0.13,4.61,133,11.2,0.15
+"one liana cutting on 10 crop trees a hectare, logged forest (class C, decades only)",1.89,38.2,no removal,117,26.5,277,no removal,0.41,0.056,1.29,26.4,2.23,0.043
+"tidal reopening of abandoned shrimp ponds (class C, decades only)",8.39,143,27600,298,152,440,no removal,0.2,0,28.8,3390,287,0.96
+"less grazing and fewer feral animals, Australian arid rangeland (class C, decades only)",2.1,37.9,3220,232,60.4,no removal,no removal,0.76,0.0098,1.48,135,11.5,0.049

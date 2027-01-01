@@ -1,0 +1,25 @@
+key,url,what_was_taken,status
+jackson2026,https://www.biorxiv.org/content/10.64898/2026.03.02.709120v1.full.pdf,"Sabah Biodiversity Experiment: +1.31 +/- 0.13 t C/ha/y above ground (canopy height x 5.2); two cuttings; USD 140-330 a hectare from contracts; USD 7 per t C (2025-2050) without management or monitoring",read (preprint pages 1-20)
+jackson2026_journal,https://www.cell.com/current-biology/fulltext/S0960-9822(26)00526-9,journal version,refused (403); not read
+finlayson2024,https://eprints.whiterose.ac.uk/id/eprint/208679/,"400 Mha of tropical forest designated for timber; cutting visible to Sentinel-2 for under 12 months; local contractor teams in Malua",read
+putz2023_blog,https://blog.nature.org/science-brief/liana-cutting-in-selectively-logged-forests-increases-carbon-sequestration/,"0.8 Gt CO2 over 30 years on 250 Mha, 5 trees a hectare, under USD 1 direct a tonne (modeled)",read
+putz2023_news,https://news.mongabay.com/2024/02/freeing-trees-of-their-liana-load-can-boost-carbon-sequestration-in-tropical-forests/,"USD 1.50 and 3.2 t CO2 a hectare over 30 years (modeled)",read
+finlayson2022,https://pmc.ncbi.nlm.nih.gov/articles/PMC8948070/,"26 studies: biomass accumulation higher by about 209 %, lasting at least 19 years","read by the checker (PubMed full text): biomass effect +209 % (60-359); growth effect lasts to 19 years; median growth effect outside the Neotropics 29 %, African studies -36 % and 12 %; biomass effect 18 % larger per repeat; mean cost USD 8.64/ha in Africa and the Americas; some publication bias"
+mills_belize,https://katalog.lib.cas.cz/KNAV/EdsRecord/edsair,"USD 0.11 a tree in a Belize concession",search extract only
+sabah_silv,https://forest.sabah.gov.my/usm/Silviculture.html,"54,976 ha silviculture 2008-2017; climber cutting; RM350/ha (2008, quoted in a blog)",search extract only; pages returned error 500
+bolivia2001,https://bioone.org/journals/biotropica/volume-33/issue-2,"23.6 person-hours and about USD 15 a hectare; 22 % of stumps resprout",read by the checker (abstract)
+cifor_pond,https://news.mongabay.com/short-article/how-much-does-it-cost-to-restore-a-mangrove-forest/,"about USD 1,000/ha for some Indonesian ponds (CIFOR); median of about 250 projects USD 8,143/ha",search extract only
+cifor_6397,https://www.cifor-icraf.org/knowledge/publication/6397,pond restoration cost,refused (403)
+worldbank_id,https://www.worldbank.org/en/news/feature/2023/11/30/planting-mangrove-forests-is-paying-off-in-indonesia,"USD 1,640-3,900 a hectare",search extract only
+krabi2019,https://www.nature.com/articles/s41598-019-54893-6,"biomass about 30.6 t C/ha in ponds abandoned 15 years",search extract only
+macintosh_physorg,https://phys.org/news/2024-03-forest-regeneration-offset-carbon-emissions.pdf,"182 projects; 3.4 Mha credited area; over 27 million credits; almost 80 % negative or negligible tree cover change",read (university release)
+macintosh_journal,https://www.nature.com/articles/s43247-024-01313-x,journal article,not read (redirect to a sign-in service)
+cdratlas,https://carbondioxide-removal.eu/,summary of the same,not read (redirect)
+qld_mulga,https://www.publications.qld.gov.au/dataset/423dafdb-be26-4aba-b225-1fab3495f7bf/resource/a0d7f943-3dad-4f6d-a67b-68c78c32e350/download/mulga-regrowth-mgmt-guideline.pdf,"1-2 t CO2/ha/y possible above 400 mm rain",search extract only
+meta_ffgc,https://www.frontiersin.org/journals/forests-and-global-change/articles/10.3389/ffgc.2021.663291/pdf,liana removal meta-analysis,not readable; nothing used
+panama2015,https://pmc.ncbi.nlm.nih.gov/articles/PMC4629347,"abstract: net above-ground uptake cut about 76 % by lianas at 3 years; 2.43 t C/ha/y (0.55-4.68) from search text",checker: abstract read; figure from search extract
+meunier2021,https://par.nsf.gov/biblio/10343692,"model fitted to 3 years in Panama: +12 t C/ha at 3 years, +18 at 10 years, all pools",read by the checker (abstract)
+cao2025,https://par.nsf.gov/biblio/10586660,"Panama, about 10 years after removal: laser-based heights change biomass stock by -1.8 (control) and +2.5 t C/ha (removal); wording unclear",read by the checker (abstract)
+dryforest2021,https://doi.org/10.1007/s00442-021-04877-z,"13 dry-forest stands, Panama: removal had no effect on tree biomass accumulation",read by the checker (abstract)
+thinning2022,https://doi.org/10.1111/ele.14008,"7 years, Panama: faster growth, then fewer trees",read by the checker (abstract)
+yeong_deramakot,https://eprints.ums.edu.my/id/eprint/44216/1/24%20PAGES.pdf,"blanket cutting about 46 minutes a hectare (search extract); not used",checker: did not open

@@ -1,0 +1,469 @@
+route,part,switch,what_is_set,expected_baseline,expected_with_switch,usd_removed_per_net_t,expected_net_t_per_y
+lime_dry,physical performance,uptake per fresh surface (1 = note's law),uptake per fresh surface (1 = note's law) -> 2,162,85.0,76.7,18700
+lime_dry,building and running cost lines,price level of all other lines,price level of all other lines -> 0,162,101,60.8,10100
+lime_dry,physical performance,moist share of the year,moist share of the year -> 0.35,162,129,33.1,12100
+lime_dry,physical performance,share of mixing gain kept,share of mixing gain kept -> 0.6,162,131,30.8,11900
+lime_dry,building and running cost lines,"moving wet cake, USD/t","moving wet cake, USD/t -> 0.797",162,131,30.7,9560
+lime_dry,capital charge,crf0,"capital charge set to zero (weight of the line, not a design)",162,136,26.1,9560
+lime_dry,refusal / missing site,lime would otherwise stay unused,lime would otherwise stay unused -> 1,162,138,24.0,11200
+lime_dry,physical performance,"thinnest lift that can be worked, m","thinnest lift that can be worked, m -> 0.03",162,145,17.0,11200
+lime_dry,building and running cost lines,"cost per pass, USD/ha","cost per pass, USD/ha -> 46.5",162,146,15.4,9560
+lime_dry,"monitoring, registry, overheads",fee0,registry fee set to zero,162,151,10.6,9560
+lime_dry,refusal / missing site,unlined spreading allowed,unlined spreading allowed -> 1,162,158,3.28,38200
+lime_dry,refusal / missing site,study0,refused-site study money set to zero,162,159,2.94,9560
+lime_wet,physical performance,uptake per fresh surface (1 = note's law),uptake per fresh surface (1 = note's law) -> 2,109,61.8,46.9,355000
+lime_wet,building and running cost lines,price level of all other lines,price level of all other lines -> 0,109,63.6,45.1,209000
+lime_wet,building and running cost lines,"moving wet cake, USD/t","moving wet cake, USD/t -> 1.25",109,79.6,29.0,198000
+lime_wet,physical performance,share of mixing gain kept,share of mixing gain kept -> 0.6,109,91.0,17.6,237000
+lime_wet,refusal / missing site,lime would otherwise stay unused,lime would otherwise stay unused -> 1,109,92.5,16.2,232000
+lime_wet,physical performance,moist share of the year,moist share of the year -> 0.9,109,92.6,16.0,233000
+lime_wet,capital charge,crf0,"capital charge set to zero (weight of the line, not a design)",109,94.5,14.2,198000
+lime_wet,physical performance,"thinnest lift that can be worked, m","thinnest lift that can be worked, m -> 0.03",109,98.0,10.6,232000
+lime_wet,building and running cost lines,"cost per pass, USD/ha","cost per pass, USD/ha -> 46.5",109,99.3,9.35,198000
+lime_wet,"monitoring, registry, overheads",fee0,registry fee set to zero,109,105,3.27,198000
+lime_wet,refusal / missing site,unlined spreading allowed,unlined spreading allowed -> 1,109,108,0.399,789000
+lime_wet,refusal / missing site,study0,refused-site study money set to zero,109,108,0.142,198000
+pool_dry,building and running cost lines,"make-up water, USD/m3","make-up water, USD/m3 -> 0.05",332,193,138,12900
+pool_dry,physical performance,factor for calcite skin,factor for calcite skin -> 1,332,200,131,21500
+pool_dry,building and running cost lines,price level of all other lines,price level of all other lines -> 0,332,229,102,14200
+pool_dry,physical performance,"uptake of clean lime water, t/ha/y","uptake of clean lime water, t/ha/y -> 172",332,254,77.5,16900
+pool_dry,physical performance,season factor,season factor -> 1,332,255,76.9,16900
+pool_dry,refusal / missing site,lime would otherwise stay unused,lime would otherwise stay unused -> 1,332,281,50.4,15200
+pool_dry,building and running cost lines,"earthworks, USD/m2","earthworks, USD/m2 -> 0.5",332,301,30.9,12900
+pool_dry,physical performance,crust-breaking passes a year,crust-breaking passes a year -> 4,332,306,25.4,12900
+pool_dry,capital charge,crf0,"capital charge set to zero (weight of the line, not a design)",332,310,21.1,12900
+pool_dry,building and running cost lines,"cost per pass, USD/ha","cost per pass, USD/ha -> 46.5",332,312,19.6,12900
+pool_dry,refusal / missing site,no liner required,no liner required -> 1,332,328,3.06,64500
+pool_dry,refusal / missing site,study0,refused-site study money set to zero,332,329,2.32,12900
+pool_wet,building and running cost lines,price level of all other lines,price level of all other lines -> 0,154,82.3,71.5,47400
+pool_wet,physical performance,factor for calcite skin,factor for calcite skin -> 1,154,93.0,60.9,71600
+pool_wet,physical performance,"uptake of clean lime water, t/ha/y","uptake of clean lime water, t/ha/y -> 172",154,118,36.0,56300
+pool_wet,physical performance,season factor,season factor -> 1,154,118,35.6,56200
+pool_wet,building and running cost lines,"earthworks, USD/m2","earthworks, USD/m2 -> 0.5",154,123,30.9,43000
+pool_wet,physical performance,crust-breaking passes a year,crust-breaking passes a year -> 4,154,129,25.4,43000
+pool_wet,refusal / missing site,lime would otherwise stay unused,lime would otherwise stay unused -> 1,154,130,23.4,50800
+pool_wet,building and running cost lines,"cost per pass, USD/ha","cost per pass, USD/ha -> 46.5",154,134,19.6,43000
+pool_wet,capital charge,crf0,"capital charge set to zero (weight of the line, not a design)",154,134,19.5,43000
+pool_wet,refusal / missing site,no liner required,no liner required -> 1,154,153,1.08,215000
+pool_wet,refusal / missing site,study0,refused-site study money set to zero,154,153,0.697,43000
+pool_wet,building and running cost lines,"make-up water, USD/m3","make-up water, USD/m3 -> 0.05",154,154,0,43000
+yard,building and running cost lines,price level of all other lines,price level of all other lines -> 0,331,116,215,4730
+yard,physical performance,"air movement in the bed, m2/s","air movement in the bed, m2/s -> 3e-06",331,176,155,7770
+yard,refusal / missing site,lime is still fresh and unsold,lime is still fresh and unsold -> 1,331,248,82.8,5050
+yard,physical performance,share of mixing gain kept,share of mixing gain kept -> 0.6,331,250,80.2,5130
+yard,physical performance,moist share of the year,moist share of the year -> 0.6,331,258,72.8,4980
+yard,building and running cost lines,"cost per pass, USD/ha","cost per pass, USD/ha -> 46.5",331,282,49.1,3780
+yard,physical performance,share of lime that can react,share of lime that can react -> 0.85,331,288,43.0,4350
+yard,refusal / missing site,working the heap allowed,working the heap allowed -> 1,331,327,3.74,5420
+yard,refusal / missing site,study0,refused-site study money set to zero,331,328,2.98,3780
+leach,building and running cost lines,price level of all other lines,price level of all other lines -> 0,280,48.2,232,14400
+leach,effect or technical failure,strong-water heap,strong-water heap -> 1,280,176,104,13200
+leach,physical performance,"uptake, kg/m2/y","uptake, kg/m2/y -> 12.5",280,186,94.0,24800
+leach,capital charge,crf0,"capital charge set to zero (weight of the line, not a design)",280,215,64.8,11200
+leach,physical performance,"lime dropped per pass, ordinary heap, mmol/L","lime dropped per pass, ordinary heap, mmol/L -> 4",280,217,62.5,12300
+leach,losses that cut net tonnes,uptake is additional,uptake is additional -> 1,280,238,42.0,13200
+leach,physical performance,"lime dropped per pass, strong heap, mmol/L","lime dropped per pass, strong heap, mmol/L -> 15",280,277,2.52,11200
+film,building and running cost lines,"rest of the machine: 0 best, 1 central","rest of the machine: 0 best, 1 central -> 0",244,77.2,167,128000
+film,refusal / missing site,lime would otherwise stay unused,lime would otherwise stay unused -> 1,244,208,36.4,150000
+film,effect or technical failure,cheap sheet contactor lasts,cheap sheet contactor lasts -> 1,244,223,20.7,128000
+film,effect or technical failure,lime lagoon works,lime lagoon works -> 1,244,229,15.6,128000
+film,building and running cost lines,five-person crew is enough,five-person crew is enough -> 1,244,241,3.14,128000
+film,"monitoring, registry, overheads",registry accepts the levy price,registry accepts the levy price -> 1,244,241,2.77,128000
+film,losses that cut net tonnes,all uptake counted as additional,all uptake counted as additional -> 1,244,242,2.36,128000
+film,refusal / missing site,lagoon must be lined,lagoon must be lined -> 0,244,242,2.31,128000
+film,physical performance,water is free,water is free -> 1,244,242,2.06,128000
+slash,building and running cost lines,"handling, USD per bone-dry t","handling, USD per bone-dry t -> 15",85.2,42.0,43.2,530000
+slash,losses that cut net tonnes,carbon still buried after 100 years,carbon still buried after 100 years -> 0.95,85.2,46.6,38.6,1100000
+slash,losses that cut net tonnes,carbon leaving as methane,carbon leaving as methane -> 0.001,85.2,59.8,25.4,804000
+slash,losses that cut net tonnes,pile would really have been burned,pile would really have been burned -> 1,85.2,72.3,12.8,624000
+slash,building and running cost lines,price level of all other lines,price level of all other lines -> 0,85.2,72.6,12.6,555000
+wood,losses that cut net tonnes,carbon lost in 100 years,carbon lost in 100 years -> 0.014,157,77.3,79.9,800000
+wood,building and running cost lines,price level of all other lines,price level of all other lines -> 0,157,98.9,58.3,402000
+wood,building and running cost lines,"collecting wood, USD/dry t","collecting wood, USD/dry t -> 12",157,118,38.9,379000
+wood,losses that cut net tonnes,carbon that would have stayed on the ground,carbon that would have stayed on the ground -> 0.02,157,139,17.9,429000
+wood,building and running cost lines,"haul, USD/dry t","haul, USD/dry t -> 7",157,143,14.5,379000
+char,building and running cost lines,price level of all other lines,price level of all other lines -> 0,150,68.7,81.6,577000
+char,losses that cut net tonnes,"methane, kg per t of char","methane, kg per t of char -> 5",150,112,38.9,569000
+char,building and running cost lines,work days per t of char,work days per t of char -> 13.4,150,123,27.5,412000
+char,building and running cost lines,"wage, USD/day","wage, USD/day -> 3.45",150,126,24.1,412000
+iron,building and running cost lines,price level of all other lines,price level of all other lines -> 0,140,21.4,118,1210000
+iron,effect or technical failure,added carbon sinks at all,added carbon sinks at all -> 1,140,39.4,100,3560000
+iron,physical performance,"extra export, mol C/m2","extra export, mol C/m2 -> 1.5",140,60.2,79.5,2530000
+iron,losses that cut net tonnes,share still out of the air at 100 y,share still out of the air at 100 y -> 0.55,140,71.1,68.6,1950000
+iron,physical performance,carbon exported per iron,carbon exported per iron -> 1.5e+04,140,133,7.07,986000
+bio6,capital charge,crf0,"capital charge set to zero (weight of the line, not a design)",79.5,45.4,34.1,1260000
+bio6,scale or design,which works,which works -> 3,79.5,56.2,23.3,2000000
+bio6,building and running cost lines,"plant and well cost, against Red Trail's","plant and well cost, against Red Trail's -> 0.6",79.5,64.2,15.3,1260000
+bio6,building and running cost lines,"operation and upkeep, share of capital","operation and upkeep, share of capital -> 0.02",79.5,70.4,9.09,1260000
+bio6,losses that cut net tonnes,net factor,net factor -> 0.93,79.5,74.2,5.35,1360000
+bio6,losses that cut net tonnes,share of design tonnes captured,share of design tonnes captured -> 1,79.5,74.8,4.72,1370000
+bio6,building and running cost lines,"power, USD/kWh","power, USD/kWh -> 0.05",79.5,76.7,2.85,1260000
+bio6,refusal / missing site,permitted project opens,permitted project opens -> 0,79.5,79.4,0.104,1270000
+ww_rosignano,refusal / missing site,consent,discharge consent certain and full,605,176,429,7780
+ww_rosignano,capital charge,crf0,capital charge set to zero,605,289,316,412
+ww_rosignano,scale or design,load,works destroys the high end of the inferred load (Rosignano) / size doubled (paper),605,427,178,643
+ww_rosignano,losses that cut net tonnes,noloss,no CaCO3 loss and never zero uptake,605,450,155,560
+ww_rosignano,"monitoring, registry, overheads",desk,desk stage and application at low end,605,468,137,412
+ww_rosignano,physical performance,chem,"all alkali hydroxide, uptake 0.8",605,471,134,534
+ww_rosignano,building and running cost lines,capex,site capital at low end,605,497,108,412
+ww_rosignano,refusal / missing site,early,every refusal plain at the desk stage,605,514,91.3,412
+ww_rosignano,"monitoring, registry, overheads",mrv,site monitoring at low end,605,528,77.1,412
+ww_rosignano,"monitoring, registry, overheads",staff,staff at 0.5 FTE,605,547,57.7,412
+ww_rosignano,losses that cut net tonnes,noleak,spared acid never sent to limestone,605,553,51.7,452
+ww_rosignano,"monitoring, registry, overheads",protocol,method and protocol work free (done by someone else first),605,576,28.7,412
+ww_rosignano,"monitoring, registry, overheads",ovh,overhead 10%,605,586,18.9,412
+ww_rosignano,"monitoring, registry, overheads",fee,registry fee zero,605,595,9.93,412
+ww_rosignano,building and running cost lines,var,variable cost at low end,605,604,1.20,412
+ww_150k,refusal / missing site,consent,discharge consent certain and full,101,34.6,66.5,59200
+ww_150k,scale or design,load,works destroys the high end of the inferred load (Rosignano) / size doubled (paper),101,55.8,45.3,6280
+ww_150k,capital charge,crf0,capital charge set to zero,101,56.3,44.8,3140
+ww_150k,losses that cut net tonnes,noloss,no CaCO3 loss and never zero uptake,101,78.5,22.6,4250
+ww_150k,physical performance,chem,"all alkali hydroxide, uptake 0.8",101,80.9,20.2,4070
+ww_150k,"monitoring, registry, overheads",desk,desk stage and application at low end,101,81.7,19.4,3140
+ww_150k,building and running cost lines,capex,site capital at low end,101,85.7,15.5,3140
+ww_150k,"monitoring, registry, overheads",mrv,site monitoring at low end,101,85.9,15.2,3140
+ww_150k,refusal / missing site,early,every refusal plain at the desk stage,101,88.0,13.1,3140
+ww_150k,"monitoring, registry, overheads",staff,staff at 0.5 FTE,101,92.9,8.26,3140
+ww_150k,losses that cut net tonnes,noleak,spared acid never sent to limestone,101,93.5,7.57,3440
+ww_150k,"monitoring, registry, overheads",fee,registry fee zero,101,94.1,7.04,3140
+ww_150k,"monitoring, registry, overheads",protocol,method and protocol work free (done by someone else first),101,97.0,4.11,3140
+ww_150k,"monitoring, registry, overheads",ovh,overhead 10%,101,97.7,3.39,3140
+ww_150k,building and running cost lines,var,variable cost at low end,101,99.9,1.20,3140
+ww_300k,refusal / missing site,consent,discharge consent certain and full,55.8,19.9,35.9,118000
+ww_300k,scale or design,load,works destroys the high end of the inferred load (Rosignano) / size doubled (paper),55.8,31.4,24.4,12600
+ww_300k,capital charge,crf0,capital charge set to zero,55.8,33.4,22.4,6280
+ww_300k,losses that cut net tonnes,noloss,no CaCO3 loss and never zero uptake,55.8,43.9,11.9,8510
+ww_300k,physical performance,chem,"all alkali hydroxide, uptake 0.8",55.8,44.9,10.9,8130
+ww_300k,"monitoring, registry, overheads",desk,desk stage and application at low end,55.8,46.1,9.70,6280
+ww_300k,"monitoring, registry, overheads",mrv,site monitoring at low end,55.8,46.8,8.99,6280
+ww_300k,building and running cost lines,capex,site capital at low end,55.8,48.1,7.73,6280
+ww_300k,refusal / missing site,early,every refusal plain at the desk stage,55.8,49.3,6.55,6280
+ww_300k,"monitoring, registry, overheads",fee,registry fee zero,55.8,50.4,5.40,6280
+ww_300k,"monitoring, registry, overheads",staff,staff at 0.5 FTE,55.8,51.7,4.13,6280
+ww_300k,losses that cut net tonnes,noleak,spared acid never sent to limestone,55.8,51.8,4.01,6890
+ww_300k,"monitoring, registry, overheads",protocol,method and protocol work free (done by someone else first),55.8,53.8,2.06,6280
+ww_300k,"monitoring, registry, overheads",ovh,overhead 10%,55.8,53.9,1.92,6280
+ww_300k,building and running cost lines,var,variable cost at low end,55.8,54.6,1.20,6280
+eth_redtrail,capital charge,crf0,capital charge set to zero,78.6,55.1,23.5,137000
+eth_redtrail,building and running cost lines,upkeep,"capture upkeep and labour at the note's own floor input, $1.4M a year at ADM's size",78.6,70.2,8.35,137000
+eth_redtrail,building and running cost lines,power,power $42-45/MWh,78.6,71.6,7.04,137000
+eth_redtrail,losses that cut net tonnes,capture,"highest tonnage captured (93%, or the plant's own high figure), no outages",78.6,72.3,6.29,158000
+eth_redtrail,"monitoring, registry, overheads",closure,"closure, assurance, land, insurance at low end",78.6,72.8,5.85,137000
+eth_redtrail,building and running cost lines,site,"wells, site work, connection and rock at low end",78.6,75.8,2.78,137000
+eth_redtrail,effect or technical failure,rem,no repair or remediation spend,78.6,76.2,2.43,137000
+eth_redtrail,losses that cut net tonnes,chain,clean grid and low chain losses,78.6,76.6,1.95,141000
+eth_redtrail,building and running cost lines,old,"older compressor never replaced, extra capital at low end",78.6,76.9,1.73,137000
+eth_redtrail,"monitoring, registry, overheads",reg,registry $0.5/t,78.6,77.1,1.52,137000
+eth_redtrail,building and running cost lines,R,built at the engineering estimate (ratio 1.0),78.6,77.5,1.09,137000
+eth_redtrail,building and running cost lines,motor,compression energy at low end,78.6,77.7,0.922,137000
+eth_redtrail,refusal / missing site,extend,six-year permit certainly extended (Marquis),78.6,78.6,0,137000
+eth_redtrail,"monitoring, registry, overheads",mva,monitoring programme $2M,78.6,78.6,0,137000
+eth_redtrail,refusal / missing site,permit,permit never refused or late,78.6,78.6,0,137000
+eth_redtrail,building and running cost lines,pipe,pipeline and tariff at low end,78.6,78.6,0,137000
+eth_adm,capital charge,crf0,capital charge set to zero,75.0,34.6,40.4,460000
+eth_adm,losses that cut net tonnes,capture,"highest tonnage captured (93%, or the plant's own high figure), no outages",75.0,60.9,14.1,602000
+eth_adm,building and running cost lines,upkeep,"capture upkeep and labour at the note's own floor input, $1.4M a year at ADM's size",75.0,69.9,5.13,460000
+eth_adm,"monitoring, registry, overheads",closure,"closure, assurance, land, insurance at low end",75.0,70.6,4.37,460000
+eth_adm,building and running cost lines,power,power $42-45/MWh,75.0,71.0,4.01,460000
+eth_adm,losses that cut net tonnes,chain,clean grid and low chain losses,75.0,72.4,2.63,477000
+eth_adm,building and running cost lines,motor,compression energy at low end,75.0,73.0,1.95,464000
+eth_adm,building and running cost lines,R,built at the engineering estimate (ratio 1.0),75.0,73.3,1.68,460000
+eth_adm,"monitoring, registry, overheads",reg,registry $0.5/t,75.0,73.5,1.44,460000
+eth_adm,building and running cost lines,site,"wells, site work, connection and rock at low end",75.0,73.8,1.19,460000
+eth_adm,effect or technical failure,rem,no repair or remediation spend,75.0,74.3,0.725,460000
+eth_adm,refusal / missing site,extend,six-year permit certainly extended (Marquis),75.0,75.0,0,460000
+eth_adm,"monitoring, registry, overheads",mva,monitoring programme $2M,75.0,75.0,0,460000
+eth_adm,refusal / missing site,permit,permit never refused or late,75.0,75.0,0,460000
+eth_adm,building and running cost lines,pipe,pipeline and tariff at low end,75.0,75.0,0,460000
+eth_adm,building and running cost lines,old,"older compressor never replaced, extra capital at low end",75.0,76.5,-1.53,460000
+eth_marquis,capital charge,crf0,capital charge set to zero,47.2,36.4,10.8,719000
+eth_marquis,building and running cost lines,R,built at the engineering estimate (ratio 1.0),47.2,39.6,7.55,719000
+eth_marquis,refusal / missing site,extend,six-year permit certainly extended (Marquis),47.2,40.7,6.49,719000
+eth_marquis,losses that cut net tonnes,capture,"highest tonnage captured (93%, or the plant's own high figure), no outages",47.2,43.1,4.11,837000
+eth_marquis,building and running cost lines,power,power $42-45/MWh,47.2,43.2,4.01,719000
+eth_marquis,building and running cost lines,upkeep,"capture upkeep and labour at the note's own floor input, $1.4M a year at ADM's size",47.2,43.3,3.90,719000
+eth_marquis,"monitoring, registry, overheads",closure,"closure, assurance, land, insurance at low end",47.2,44.4,2.76,719000
+eth_marquis,building and running cost lines,site,"wells, site work, connection and rock at low end",47.2,44.5,2.62,719000
+eth_marquis,building and running cost lines,motor,compression energy at low end,47.2,45.4,1.71,725000
+eth_marquis,losses that cut net tonnes,chain,clean grid and low chain losses,47.2,45.5,1.65,745000
+eth_marquis,"monitoring, registry, overheads",reg,registry $0.5/t,47.2,45.7,1.44,719000
+eth_marquis,effect or technical failure,rem,no repair or remediation spend,47.2,46.8,0.394,719000
+eth_marquis,"monitoring, registry, overheads",mva,monitoring programme $2M,47.2,46.9,0.292,719000
+eth_marquis,refusal / missing site,permit,permit never refused or late,47.2,47.0,0.136,847000
+eth_marquis,building and running cost lines,old,"older compressor never replaced, extra capital at low end",47.2,47.2,0,719000
+eth_marquis,building and running cost lines,pipe,pipeline and tariff at low end,47.2,47.2,0,719000
+eth_marquis7b,capital charge,crf0,capital charge set to zero,35.7,23.2,12.6,719000
+eth_marquis7b,building and running cost lines,R,built at the engineering estimate (ratio 1.0),35.7,31.1,4.64,719000
+eth_marquis7b,building and running cost lines,upkeep,"capture upkeep and labour at the note's own floor input, $1.4M a year at ADM's size",35.7,31.8,3.90,719000
+eth_marquis7b,losses that cut net tonnes,capture,"highest tonnage captured (93%, or the plant's own high figure), no outages",35.7,32.8,2.91,837000
+eth_marquis7b,"monitoring, registry, overheads",closure,"closure, assurance, land, insurance at low end",35.7,33.1,2.61,719000
+eth_marquis7b,building and running cost lines,site,"wells, site work, connection and rock at low end",35.7,33.6,2.11,719000
+eth_marquis7b,building and running cost lines,power,power $42-45/MWh,35.7,33.9,1.88,719000
+eth_marquis7b,building and running cost lines,motor,compression energy at low end,35.7,34.4,1.33,725000
+eth_marquis7b,losses that cut net tonnes,chain,clean grid and low chain losses,35.7,34.5,1.25,745000
+eth_marquis7b,"monitoring, registry, overheads",reg,registry $0.5/t,35.7,34.9,0.864,719000
+eth_marquis7b,effect or technical failure,rem,no repair or remediation spend,35.7,35.3,0.394,719000
+eth_marquis7b,"monitoring, registry, overheads",mva,monitoring programme $2M,35.7,35.5,0.211,719000
+eth_marquis7b,refusal / missing site,permit,permit never refused or late,35.7,35.6,0.109,847000
+eth_marquis7b,refusal / missing site,extend,six-year permit certainly extended (Marquis),35.7,35.7,0,719000
+eth_marquis7b,building and running cost lines,old,"older compressor never replaced, extra capital at low end",35.7,35.7,0,719000
+eth_marquis7b,building and running cost lines,pipe,pipeline and tariff at low end,35.7,35.7,0,719000
+forest_acre,effect or technical failure,clear,no re-clearing on paid land,58.4,32.5,25.9,60.5
+forest_acre,physical performance,growth,growth and soil gain at high end,58.4,42.8,15.6,38.8
+forest_acre,losses that cut net tonnes,leak,leakage at low end,58.4,44.2,14.3,37.6
+forest_acre,building and running cost lines,est,establishment at low end,58.4,48.5,9.95,28.4
+forest_acre,losses that cut net tonnes,bau,almost nothing would regrow anyway (low end),58.4,50.9,7.54,32.6
+forest_acre,building and running cost lines,rent,land rent at low end,58.4,50.9,7.49,28.4
+forest_acre,"monitoring, registry, overheads",ovh,overhead at low end,58.4,51.5,6.97,28.4
+forest_acre,building and running cost lines,up,upkeep at low end,58.4,52.9,5.51,28.4
+forest_acre,effect or technical failure,collapse,no programme collapse,58.4,54.8,3.66,30.5
+forest_acre,building and running cost lines,prem,owner premium at low end,58.4,54.8,3.58,28.4
+forest_acre,effect or technical failure,noeffect,payment certainly slows re-clearing (no 10% null),58.4,54.9,3.57,31.0
+forest_acre,losses that cut net tonnes,alb,no albedo loss,58.4,54.9,3.49,30.2
+forest_acre,"monitoring, registry, overheads",mrv,monitoring at low end,58.4,57.3,1.10,28.4
+forest_acre,"monitoring, registry, overheads",levy,registry levy zero,58.4,58.1,0.315,28.4
+forest_acre,refusal / missing site,refused,never refused,58.4,58.3,0.0990,31.5
+forest_jurua,effect or technical failure,clear,no re-clearing on paid land,44.9,24.2,20.7,54.9
+forest_jurua,physical performance,growth,growth and soil gain at high end,44.9,32.9,12.0,35.2
+forest_jurua,building and running cost lines,est,establishment at low end,44.9,33.6,11.3,25.8
+forest_jurua,losses that cut net tonnes,leak,leakage at low end,44.9,33.9,10.9,34.1
+forest_jurua,losses that cut net tonnes,bau,almost nothing would regrow anyway (low end),44.9,35.5,9.38,32.6
+forest_jurua,"monitoring, registry, overheads",ovh,overhead at low end,44.9,38.5,6.36,25.8
+forest_jurua,building and running cost lines,up,upkeep at low end,44.9,38.6,6.24,25.8
+forest_jurua,building and running cost lines,rent,land rent at low end,44.9,38.8,6.09,25.8
+forest_jurua,effect or technical failure,noeffect,payment certainly slows re-clearing (no 10% null),44.9,41.9,2.94,28.1
+forest_jurua,effect or technical failure,collapse,no programme collapse,44.9,42.0,2.87,27.7
+forest_jurua,losses that cut net tonnes,alb,no albedo loss,44.9,42.2,2.67,27.4
+forest_jurua,building and running cost lines,prem,owner premium at low end,44.9,43.3,1.55,25.8
+forest_jurua,"monitoring, registry, overheads",mrv,monitoring at low end,44.9,43.6,1.25,25.8
+forest_jurua,"monitoring, registry, overheads",levy,registry levy zero,44.9,44.6,0.315,25.8
+forest_jurua,refusal / missing site,refused,never refused,44.9,44.8,0.106,28.6
+forest_ordinary,effect or technical failure,clear,no re-clearing on paid land,76.5,42.3,34.3,53.9
+forest_ordinary,physical performance,growth,growth and soil gain at high end,76.5,50.0,26.6,38.8
+forest_ordinary,losses that cut net tonnes,leak,leakage at low end,76.5,57.8,18.7,33.5
+forest_ordinary,building and running cost lines,est,establishment at low end,76.5,60.7,15.8,25.3
+forest_ordinary,losses that cut net tonnes,bau,almost nothing would regrow anyway (low end),76.5,66.6,9.89,29.0
+forest_ordinary,building and running cost lines,rent,land rent at low end,76.5,67.1,9.40,25.3
+forest_ordinary,"monitoring, registry, overheads",ovh,overhead at low end,76.5,67.4,9.14,25.3
+forest_ordinary,building and running cost lines,prem,owner premium at low end,76.5,68.5,8.03,25.3
+forest_ordinary,building and running cost lines,up,upkeep at low end,76.5,70.3,6.19,25.3
+forest_ordinary,effect or technical failure,collapse,no programme collapse,76.5,71.7,4.82,27.2
+forest_ordinary,effect or technical failure,noeffect,payment certainly slows re-clearing (no 10% null),76.5,71.8,4.75,27.6
+forest_ordinary,losses that cut net tonnes,alb,no albedo loss,76.5,72.0,4.57,26.9
+forest_ordinary,"monitoring, registry, overheads",mrv,monitoring at low end,76.5,74.2,2.34,25.3
+forest_ordinary,"monitoring, registry, overheads",levy,registry levy zero,76.5,76.2,0.315,25.3
+forest_ordinary,refusal / missing site,refused,never refused,76.5,76.4,0.114,28.1
+fmnr,physical performance,rate,rate -> 1.11,89.6,35.5,54.1,8.37
+fmnr,losses that cut net tonnes,h,h -> 0.00667,89.6,64.0,25.6,5.18
+fmnr,building and running cost lines,days,days -> 10,89.6,72.5,17.2,3.31
+fmnr,building and running cost lines,wage,wage -> 2,89.6,74.2,15.4,3.31
+fmnr,losses that cut net tonnes,s,s -> 0.2,89.6,75.5,14.1,5.48
+fmnr,effect or technical failure,zero,the carbon gain is certainly real,89.6,80.7,8.88,3.67
+fmnr,effect or technical failure,col,no programme collapse,89.6,81.2,8.40,3.70
+fmnr,"monitoring, registry, overheads",mrv,mrv -> 1,89.6,81.5,8.15,3.31
+fmnr,building and running cost lines,prog_once,prog_once -> 45,89.6,81.7,7.87,3.31
+fmnr,losses that cut net tonnes,leak,leak -> 0,89.6,82.2,7.46,3.61
+fmnr,building and running cost lines,prog_year,prog_year -> 0,89.6,85.1,4.52,3.31
+fmnr,"monitoring, registry, overheads",levy0,registry levy zero,89.6,89.4,0.230,3.31
+fmnr,refusal / missing site,refused,land always enrolled,89.6,89.4,0.215,3.48
+silvo,physical performance,rate,rate -> 3.6,96.8,36.9,59.8,43.2
+silvo,building and running cost lines,prog_once,prog_once -> 700,96.8,54.7,42.1,16.4
+silvo,losses that cut net tonnes,h,h -> 0.00667,96.8,63.7,33.0,25.7
+silvo,losses that cut net tonnes,s,s -> 0.05,96.8,80.9,15.8,20.4
+silvo,building and running cost lines,farm_year,farm_year -> 10,96.8,86.1,10.7,16.4
+silvo,losses that cut net tonnes,ch4,ch4 -> 0,96.8,87.7,9.04,18.1
+silvo,losses that cut net tonnes,leak,leak -> 0,96.8,88.7,8.04,17.9
+silvo,effect or technical failure,col,no programme collapse,96.8,90.1,6.60,17.7
+silvo,effect or technical failure,zero,the carbon gain is certainly real,96.8,91.4,5.31,17.4
+silvo,refusal / missing site,refused,land always enrolled,96.8,94.4,2.30,18.2
+silvo,"monitoring, registry, overheads",mrv,mrv -> 2,96.8,94.8,1.91,16.4
+silvo,"monitoring, registry, overheads",levy0,registry levy zero,96.8,96.5,0.231,16.4
+agrof,physical performance,rate,rate -> 3,79.1,31.6,47.5,20.9
+agrof,losses that cut net tonnes,h,h -> 0.0106,79.1,47.3,31.7,15.2
+agrof,building and running cost lines,prog_early,prog_early -> 8,79.1,55.8,23.2,8.33
+agrof,losses that cut net tonnes,s,s -> 0.2,79.1,64.7,14.3,12.1
+agrof,building and running cost lines,farm_year,farm_year -> 0,79.1,67.2,11.9,8.33
+agrof,losses that cut net tonnes,leak,leak -> 0,79.1,70.4,8.67,9.36
+agrof,building and running cost lines,days,days -> 3,79.1,70.8,8.31,8.33
+agrof,building and running cost lines,prog_once,prog_once -> 20,79.1,73.3,5.74,8.33
+agrof,"monitoring, registry, overheads",mrv,mrv -> 3,79.1,73.4,5.67,8.33
+agrof,building and running cost lines,wage,wage -> 1.5,79.1,73.5,5.55,8.33
+agrof,building and running cost lines,farm_once,farm_once -> 50,79.1,73.8,5.25,8.33
+agrof,effect or technical failure,col,no programme collapse,79.1,73.8,5.24,8.96
+agrof,effect or technical failure,zero,the carbon gain is certainly real,79.1,75.1,3.97,8.77
+agrof,"monitoring, registry, overheads",levy0,registry levy zero,79.1,78.8,0.230,8.33
+agrof,refusal / missing site,refused,land always enrolled,79.1,79.0,0.0996,8.77
+kenya,physical performance,rate,rate -> 0.906,133,61.6,71.1,5.09
+kenya,losses that cut net tonnes,h,h -> 0.0106,133,84.7,48.1,4.30
+kenya,building and running cost lines,days,days -> 3,133,101,32.2,2.36
+kenya,building and running cost lines,farm_year,farm_year -> 0,133,105,27.4,2.36
+kenya,"monitoring, registry, overheads",mrv,mrv -> 3,133,113,20.0,2.36
+kenya,losses that cut net tonnes,s,s -> 0.3,133,113,19.9,3.54
+kenya,building and running cost lines,wage,wage -> 1.5,133,113,19.9,2.36
+kenya,building and running cost lines,prog_once,prog_once -> 30,133,115,17.6,2.36
+kenya,losses that cut net tonnes,leak,leak -> 0,133,118,14.6,2.65
+kenya,effect or technical failure,zero,the carbon gain is certainly real,133,120,13.2,2.62
+kenya,effect or technical failure,col,no programme collapse,133,124,8.44,2.54
+kenya,refusal / missing site,refused,land always enrolled,133,132,0.318,2.48
+kenya,"monitoring, registry, overheads",levy0,registry levy zero,133,133,0.230,2.36
+graze,physical performance,rate,rate -> 0.424,53.9,23.1,30.8,1.51
+graze,effect or technical failure,zero,the carbon gain is certainly real,53.9,27.2,26.8,1.28
+graze,building and running cost lines,prog_year,prog_year -> 0.5,53.9,29.2,24.7,0.642
+graze,losses that cut net tonnes,h,h -> 0.0106,53.9,34.6,19.3,1.17
+graze,losses that cut net tonnes,s,s -> 0,53.9,41.3,12.6,0.838
+graze,losses that cut net tonnes,leak,leak -> 0,53.9,41.4,12.5,0.838
+graze,"monitoring, registry, overheads",mrv,mrv -> 0.2,53.9,44.0,9.88,0.642
+graze,effect or technical failure,col,no programme collapse,53.9,45.5,8.47,0.778
+graze,building and running cost lines,prog_once,prog_once -> 1,53.9,45.7,8.21,0.642
+graze,"monitoring, registry, overheads",levy0,registry levy zero,53.9,53.7,0.230,0.642
+mangrove,physical performance,rate,rate -> 4.41,104,45.0,58.8,20.2
+mangrove,effect or technical failure,success,success -> 0.7,104,64.3,39.5,14.1
+mangrove,losses that cut net tonnes,s,s -> 0.2,104,64.8,39.0,14.5
+mangrove,building and running cost lines,prog_once,prog_once -> 450,104,70.1,33.7,8.74
+mangrove,losses that cut net tonnes,h,h -> 0.005,104,74.6,29.2,12.4
+mangrove,losses that cut net tonnes,ch4,ch4 -> 0.2,104,95.3,8.45,9.52
+mangrove,"monitoring, registry, overheads",mrv,mrv -> 3,104,95.5,8.33,8.74
+mangrove,effect or technical failure,col,no programme collapse,104,96.8,7.01,9.40
+mangrove,building and running cost lines,prog_year,prog_year -> 0,104,98.9,4.94,8.74
+mangrove,losses that cut net tonnes,leak,leak -> 0,104,99.6,4.15,9.11
+mangrove,building and running cost lines,farm_once,farm_once -> 30,104,100,3.77,8.74
+mangrove,"monitoring, registry, overheads",levy0,registry levy zero,104,104,0.230,8.74
+imperata,physical performance,rate,rate -> 4.47,147,72.5,74.4,32.1
+imperata,losses that cut net tonnes,h,h -> 0.0106,147,86.5,60.4,28.8
+imperata,building and running cost lines,prog_once,prog_once -> 700,147,100,46.5,15.8
+imperata,losses that cut net tonnes,s,s -> 0.05,147,119,27.6,20.0
+imperata,effect or technical failure,col,no programme collapse,147,122,24.8,19.2
+imperata,building and running cost lines,prog_year,prog_year -> 15,147,123,23.5,15.8
+imperata,losses that cut net tonnes,leak,leak -> 0.02,147,124,23.0,18.7
+imperata,building and running cost lines,farm_year,farm_year -> 0,147,131,15.9,15.8
+imperata,"monitoring, registry, overheads",ovh,ovh -> 0.1,147,132,15.2,15.8
+imperata,effect or technical failure,zero,the carbon gain is certainly real,147,140,7.26,16.6
+imperata,losses that cut net tonnes,life,life -> 0.02,147,142,4.49,16.3
+imperata,"monitoring, registry, overheads",mrv,mrv -> 2,147,144,2.77,15.8
+imperata,refusal / missing site,refused,land always enrolled,147,144,2.69,17.6
+imperata,"monitoring, registry, overheads",levy0,registry levy zero,147,147,0.230,15.8
+boiler_char,capital charge,crf0,capital charge set to zero,134,79.2,54.8,8370
+boiler_char,building and running cost lines,capex,capex -> 4e+06,134,87.2,46.8,8430
+boiler_char,scale or design,big,"12,000 t/day mill (2.4x fuel)",134,99.8,34.2,20200
+boiler_char,losses that cut net tonnes,ch4,ch4 -> 0,134,107,27.1,10700
+boiler_char,physical performance,surplus,surplus -> 0.3,134,112,22.3,10600
+boiler_char,losses that cut net tonnes,f0,f0 -> 0.005,134,113,20.7,10000
+boiler_char,physical performance,cchar,cchar -> 0.6,134,114,19.7,9210
+boiler_char,losses that cut net tonnes,persist,persist -> 0.85,134,117,17.3,9700
+boiler_char,physical performance,f,f -> 0.25,134,119,14.7,9710
+boiler_char,building and running cost lines,maint,maint -> 0.02,134,122,12.0,8370
+boiler_char,building and running cost lines,spread,spread -> 2,134,124,10.2,8370
+boiler_char,"monitoring, registry, overheads",fee,registry fee zero,134,125,8.85,8370
+boiler_char,losses that cut net tonnes,addl,registry certainly finds it additional,134,126,8.04,8940
+boiler_char,"monitoring, registry, overheads",overhead,overhead -> 0.01,134,126,8.01,8370
+boiler_char,building and running cost lines,km,km -> 3,134,126,7.81,8400
+boiler_char,refusal / missing site,surplusreal,surplus certainly exists,134,128,6.25,11200
+boiler_char,building and running cost lines,tkm,tkm -> 0.15,134,128,5.66,8370
+boiler_char,building and running cost lines,water,water -> 0.2,134,129,4.94,8380
+boiler_char,effect or technical failure,nofail,pyrolyser certainly works,134,130,3.77,9860
+boiler_char,refusal / missing site,permit,"permit certain, no costly conditions",134,132,2.25,9090
+boiler_char,building and running cost lines,labour,labour -> 1e+04,134,132,2.10,8370
+boiler_char,"monitoring, registry, overheads",audit,audit -> 1e+04,134,132,1.52,8370
+boiler_char,"monitoring, registry, overheads",mrvstaff,mrvstaff -> 8e+03,134,133,1.26,8370
+boiler_char,building and running cost lines,dev,dev -> 5e+04,134,133,0.955,8370
+boiler_char,"monitoring, registry, overheads",lab,lab -> 3e+03,134,133,0.513,8370
+kansas,refusal / missing site,classvi,no storage-well (Class VI) terms,118,93.3,24.8,46300
+kansas,physical performance,load_kg_m3,load_kg_m3 -> 50,118,99.7,18.4,61500
+kansas,building and running cost lines,compress,compress -> 21,118,103,15.4,46300
+kansas,capital charge,crf0,capital charge set to zero,118,106,12.1,46300
+kansas,scale or design,water_Mm3,water_Mm3 -> 3,118,110,8.32,52100
+kansas,building and running cost lines,pipe_M,pipe_M -> 0.6,118,110,8.07,46300
+kansas,building and running cost lines,well_cap_M,well_cap_M -> 4,118,111,7.47,46300
+kansas,physical performance,uptime,uptime -> 0.95,118,111,7.09,51200
+kansas,building and running cost lines,well_om_M,well_om_M -> 0.3,118,112,5.71,46300
+kansas,"monitoring, registry, overheads",mrv_M,mrv_M -> 0.4,118,112,5.69,46300
+kansas,building and running cost lines,low_pressure,low_pressure -> 0.7,118,113,5.22,46300
+kansas,losses that cut net tonnes,net,net -> 0.93,118,113,4.65,48200
+kansas,"monitoring, registry, overheads",fee,fee -> 4.8,118,117,0.779,46300
+kansas,refusal / missing site,permit,consent certain,118,118,0.108,77200
+tequila,physical performance,load,load -> 200,142,86.8,55.4,15000
+tequila,building and running cost lines,well,well -> 2.5,142,107,35.2,8790
+tequila,capital charge,crf0,capital charge set to zero,142,113,29.1,8790
+tequila,losses that cut net tonnes,net,net -> 0.9,142,120,22.1,10400
+tequila,effect or technical failure,rock,suitable rock certain,142,124,17.8,21900
+tequila,effect or technical failure,noleak,no early closure by leakage,142,125,17.0,9980
+tequila,scale or design,share,share -> 0.9,142,129,13.4,12200
+tequila,building and running cost lines,gather,gather -> 0.3,142,132,10.3,8790
+tequila,building and running cost lines,notest,no test well to pay for,142,132,10.3,8790
+tequila,scale or design,vol_Mm3,vol_Mm3 -> 1.08,142,133,9.67,11000
+tequila,"monitoring, registry, overheads",mrv_M,mrv_M -> 0.4,142,133,9.19,8790
+tequila,refusal / missing site,permit,consent certain,142,140,2.00,17500
+tequila,"monitoring, registry, overheads",fee,fee -> 4.8,142,141,1.04,8790
+stormwood,losses that cut net tonnes,loss,loss -> 0.014,118,48.8,69.3,227000
+stormwood,building and running cost lines,place,place -> 12,118,75.6,42.5,88300
+stormwood,losses that cut net tonnes,base,base -> 0.05,118,87.9,30.2,120000
+stormwood,losses that cut net tonnes,ox,ox -> 0.36,118,87.9,30.2,120000
+stormwood,losses that cut net tonnes,dry,dry -> 0.75,118,97.5,20.6,108000
+stormwood,building and running cost lines,haul,haul -> 0,118,100,17.9,88300
+stormwood,"monitoring, registry, overheads",mrv_M,mrv_M -> 0.5,118,111,7.06,88300
+stormwood,scale or design,wet_kt,wet_kt -> 600,118,112,5.82,167000
+stormwood,"monitoring, registry, overheads",fee,fee -> 3,118,117,1.55,88300
+stormwood,refusal / missing site,permit,landfill always accepts,118,118,0.157,104000
+stormwood,capital charge,crf0,capital charge set to zero,118,118,0.0639,88300
+cov_straw,losses that cut net tonnes,displaced,displaced -> 0.05,126,97.7,28.4,353000
+cov_straw,losses that cut net tonnes,decay,decay -> 0,126,108,18.1,319000
+cov_straw,building and running cost lines,bale,bale -> 15.5,126,110,16.1,273000
+cov_straw,building and running cost lines,dig,dig -> 1,126,113,13.1,273000
+cov_straw,"monitoring, registry, overheads",mrv,mrv -> 6,126,113,12.8,273000
+cov_straw,effect or technical failure,nofail,no technical failure,126,116,10.0,297000
+cov_straw,building and running cost lines,tkm,tkm -> 0.05,126,119,6.65,273000
+cov_straw,building and running cost lines,km,km -> 60,126,120,6.55,273000
+cov_straw,building and running cost lines,cell,cell -> 1,126,120,6.21,273000
+cov_straw,physical performance,carbon,carbon -> 0.41,126,120,5.83,290000
+cov_straw,building and running cost lines,store,store -> 2,126,120,5.71,273000
+cov_straw,building and running cost lines,buy,buy -> 1,126,120,5.69,273000
+cov_straw,building and running cost lines,pit,pit -> 5,126,121,4.84,273000
+cov_straw,"monitoring, registry, overheads",oh,oh -> 1.08,126,121,4.81,273000
+cov_straw,losses that cut net tonnes,own,own -> 0.03,126,121,4.75,284000
+cov_straw,losses that cut net tonnes,lost,lost -> 0.02,126,122,4.52,286000
+cov_straw,refusal / missing site,permit,never refused,126,126,0.490,364000
+cov_straw,"monitoring, registry, overheads",fee0,registry fee zero,126,126,0,273000
+cov_fit,physical performance,gain,gain -> 16,82.2,48.4,33.8,106000
+cov_fit,effect or technical failure,nofail,no technical failure,82.2,57.9,24.3,88100
+cov_fit,losses that cut net tonnes,loss,loss -> 0.002,82.2,58.4,23.9,87400
+cov_fit,building and running cost lines,plough,plough -> 60,82.2,58.4,23.9,61700
+cov_fit,building and running cost lines,fert,fert -> 0,82.2,63.0,19.2,61700
+cov_fit,"monitoring, registry, overheads",mrv,mrv -> 40,82.2,72.0,10.3,61700
+cov_fit,losses that cut net tonnes,n2o,n2o -> 0,82.2,71.9,10.3,70700
+cov_fit,"monitoring, registry, overheads",prog,prog -> 20,82.2,74.7,7.55,61700
+cov_fit,losses that cut net tonnes,base,base -> 0,82.2,75.5,6.77,67300
+cov_fit,"monitoring, registry, overheads",oh,oh -> 1.08,82.2,79.2,3.04,61700
+cov_fit,"monitoring, registry, overheads",fee0,registry fee zero,82.2,81.1,1.08,61700
+cov_fit,refusal / missing site,permit,never refused,82.2,82.0,0.213,65000
+cov_flip,physical performance,gain,gain -> 179,122,50.7,71.8,54400
+cov_flip,building and running cost lines,flip,flip -> 1.9e+03,122,58.8,63.7,22200
+cov_flip,losses that cut net tonnes,stock,stock -> 5,122,73.3,49.2,37300
+cov_flip,losses that cut net tonnes,loss,loss -> 0.002,122,83.0,39.5,33000
+cov_flip,losses that cut net tonnes,base,base -> 0.05,122,84.2,38.2,32500
+cov_flip,effect or technical failure,nofail,no technical failure,122,102,20.6,26800
+cov_flip,"monitoring, registry, overheads",oh,oh -> 1.08,122,117,5.34,22200
+cov_flip,refusal / missing site,permit,never refused,122,118,4.79,44700
+cov_flip,"monitoring, registry, overheads",mrv,mrv -> 60,122,121,1.87,22200
+cov_flip,"monitoring, registry, overheads",fee0,registry fee zero,122,121,1.17,22200
+cov_flip,"monitoring, registry, overheads",prog,prog -> 20,122,121,1.10,22200
+qingzhen,physical performance,u,u -> 2,352,235,117,1850
+qingzhen,refusal / missing site,gate0,"still there, unsealed and not promised to a user (certain)",352,248,105,24000
+qingzhen,refusal / missing site,gate1,thin unlined spreading allowed (certain),352,256,96.0,8180
+qingzhen,refusal / missing site,inquiry,inquiry -> 5e+04,352,284,68.1,1220
+qingzhen,physical performance,f,f -> 0.8,352,286,66.7,1520
+qingzhen,refusal / missing site,idle,lime certainly unused,352,297,55.8,1450
+qingzhen,building and running cost lines,level,level -> 0,352,298,54.4,1220
+qingzhen,physical performance,eff,eff -> 0.6,352,302,50.5,1430
+qingzhen,building and running cost lines,price,price -> 0,352,306,46.2,1220
+qingzhen,physical performance,fresh,the note's favorable material physics (FAV),352,308,44.7,1410
+qingzhen,physical performance,moist,moist -> 0.9,352,312,40.7,1390
+qingzhen,building and running cost lines,km,km -> 1,352,315,37.8,1240
+qingzhen,physical performance,stock,stock -> 1,352,317,35.1,1700
+qingzhen,physical performance,lift,3 cm lift is workable,352,318,34.6,1450
+qingzhen,refusal / missing site,gate2,not mostly carbonate (certain),352,331,21.4,1510
+qingzhen,building and running cost lines,mv,mv -> 0.4,352,335,17.2,1220
+qingzhen,losses that cut net tonnes,bm,bm -> 1,352,337,15.8,1280
+qingzhen,building and running cost lines,tkm,tkm -> 0.1,352,338,14.0,1220
+qingzhen,"monitoring, registry, overheads",lean,lean -> 1.2e+05,352,340,12.5,1220
+qingzhen,building and running cost lines,pas,pas -> 46.5,352,341,11.6,1220
+qingzhen,building and running cost lines,setup,setup -> 1e+05,352,349,3.61,1220

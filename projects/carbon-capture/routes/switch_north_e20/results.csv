@@ -1,0 +1,4 @@
+case,name,land_cost_usd_per_ha_y_central,extra_t_co2_per_ha_y_central,extra_t_co2_per_ha_at_y30_central,floor,central,expected_if_allowed_and_works,expected_E20,p10,median,p90,share_no_removal,share_le_20,share_le_50,share_le_100,net_t_per_y_per_project_if_works,expected_net_t_per_y_per_project
+deer,"Deer culling for self-sown native woodland, Cairngorms Connect type (Scotland)",10.2,0.0426,1.28,24.8,662,477,2180,692,no removal,no removal,0.845,0,0,0.000105,1330,337
+graze,"Paid grazing ban on grazed steppe, Inner Mongolia (China)",18.8,0.257,7.7,8.41,66.6,67.9,139,59.7,no removal,no removal,0.706,0.00011,0.0633,0.212,38400,12800
+defer,"Paid harvest set-aside of mature forest, Finland (METSO-type temporary protection)",112,0.425,12.7,56.3,318,311,579,233,no removal,no removal,0.516,0,0,0.00014,8500,4890

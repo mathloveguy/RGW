@@ -1,5 +1,7 @@
 # How long paid regrowth stands (desk check D8)
 
+> **Later findings (1 January 2027):** buying the pasture instead of paying its owner is dearer, about $135 a net tonne in Acre and $45 even with free land, paper case ([purchase note](../purchase_e20/README.md)).
+
 AI model results from desk work. Nothing was measured by us, nobody was contacted and no expert has reviewed this. Forest regrowth is class C storage (decades only). It is **not durable removal** and does not count toward the study's verdict on removal from air.
 
 ## Findings

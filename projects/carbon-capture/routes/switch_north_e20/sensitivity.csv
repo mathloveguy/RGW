@@ -1,0 +1,27 @@
+case,variant,value,share_le_20
+deer,as modeled,2180,0
+deer,gain shown real (chance 1),1200,0
+deer,real and additional shown,482,0
+deer,payment or culling cost halved,1370,0
+deer,monitoring at a third,1860,0
+deer,regrowth share doubled (seed-rich ground),1090,0
+deer,carbon rate tripled,730,0
+deer,"central, land payment and fence set to zero (monitoring and registry only)",131,
+deer,"central: total land cost, USD/ha/y, that would give 20 USD/t",none,
+graze,as modeled,139,0.00011
+graze,gain shown real (chance 1),97.8,0.00016
+graze,real and additional shown,68.3,0.00029
+graze,payment or culling cost halved,92.1,0.00625
+graze,monitoring at a third,124,0.000465
+graze,no leakage,70.6,0.017
+graze,"central, land payment and fence set to zero (monitoring and registry only)",10.1,
+graze,"central: total land cost, USD/ha/y, that would give 20 USD/t",3.31,
+defer,as modeled,579,0
+defer,gain shown real (chance 1),521,0
+defer,real and additional shown,312,0
+defer,payment or culling cost halved,309,0
+defer,monitoring at a third,557,0
+defer,no leakage,145,0
+defer,"central, land payment and fence set to zero (monitoring and registry only)",14.6,
+defer,"central: total land cost, USD/ha/y, that would give 20 USD/t",1.99,
+graze,"supply, Mt/y, if a fifth of 41 Mha grazed land joined and it all worked (central)",3.15,

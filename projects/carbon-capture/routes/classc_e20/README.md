@@ -1,5 +1,7 @@
 # Carbon stored for decades on land that keeps producing, or has no production
 
+> **Later findings (1 January 2027):** cheap switches priced since, all paper cases: cutting lianas about $50 expected, others $82 to $298 ([tropics and drylands](../switch_south_e20/README.md)); about $140 to $2,200 in temperate and boreal land ([northern switches](../switch_north_e20/README.md)); savanna early burning about $38 ([fire note](../fire_e20/README.md)).
+
 This is storage for decades (class C), not durable removal.
 These are AI model results. Nothing was measured by us, and no expert has reviewed them.
 

@@ -1,6 +1,6 @@
 # Index of notes and full route table
 
-This page lists 118 notes: the 74 behind the [$5 summary](README.md) and forty-four [added for the $20 target](#added-for-the-20-expected-cost-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
+This page lists 122 notes: the 74 behind the [$5 summary](README.md) and forty-eight [added for the $20 target](#added-for-the-20-expected-cost-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
 
 ## Index
 
@@ -85,7 +85,7 @@ This page lists 118 notes: the 74 behind the [$5 summary](README.md) and forty-f
 
 ## Added for the $20 expected-cost target
 
-Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](target20/README.md), with a [reviewer's packet for this target](review/target20.md). "Expected" counts refusals and failures. Nine notes on designing for lower cost were added on 1 January 2027; their routes are in the [$20 page's tables](target20/README.md#designing-for-lower-cost-1-2-january-2027), not in the route table below.
+Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](target20/README.md), with a [reviewer's packet for this target](review/target20.md). "Expected" counts refusals and failures. Thirteen notes on designing for lower cost were added on 1 January 2027; their routes are in the [$20 page's tables](target20/README.md#designing-for-lower-cost-1-2-january-2027), not in the route table below.
 
 | Note | Question | Headline | By |
 |---|---|---|---|
@@ -133,6 +133,10 @@ Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](targe
 | [plough_e20](plough_e20/README.md) | Cheapest one-off deep ploughing? | One-off soil inversion; best of those priced $91 (43-158), class C, paper case; none at $20 | S/O |
 | [cells_e20](cells_e20/README.md) | Unpriced method cells with low floors? | Fourteen cells; none reaches $20; lowest of them savanna fire, $37, class C, paper case | S/O |
 | [fire_e20](fire_e20/README.md) | Early savanna burning, removal only? | Class C, paper case; expected $38 (floor 2, central 12); checked, was 26.5 | S/O |
+| [purchase_e20](purchase_e20/README.md) | Buy pasture and let it regrow? | Buying pasture for regrowth, $135 expected against $58 for paying; class C, paper case | S/O |
+| [switch_south_e20](switch_south_e20/README.md) | Cheap management switches in the tropics and drylands? | Class C: lianas $48-52, others $82-298 | S/O |
+| [switch_north_e20](switch_north_e20/README.md) | Cheap switches in temperate and boreal land? | Class C, paper cases: cheapest $139 | S/O |
+| [gap_e20](gap_e20/README.md) | Which inputs carry each route's cost? | A map, not prices: no single input at its best end brings a real, documented site to $20 | S/O |
 
 ## All routes
 

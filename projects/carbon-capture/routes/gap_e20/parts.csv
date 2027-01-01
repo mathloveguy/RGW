@@ -1,0 +1,9 @@
+part,routes_that_have_it,usd_removed_summed_over_routes,median_usd_removed,largest_in_route,usd_there,routes_where_it_is_the_largest_part,routes_it_alone_brings_from_above_50_to_50_or_less,routes_it_alone_brings_to_20_or_less,routes_where_its_best_switch_is_the_largest_single_switch
+refusal / missing site,30,978,2.50,ww_rosignano,429,3,ww_150k; ww_300k,ww_300k,4
+effect or technical failure,22,586,21.4,leach,104,1,iron; forest_ordinary; graze; forest_acre,,3
+physical performance,28,2010,57.1,yard,234,4,pool_wet; silvo; mangrove; fmnr; agrof; cov_fit; graze; forest_ordinary; forest_acre; ww_300k,,13
+building and running cost lines,37,2870,56.4,pool_dry,258,23,leach; iron; pool_wet; char; kenya; lime_wet; agrof; slash; silvo; cov_fit; fmnr; forest_ordinary; graze; forest_acre; ww_300k,,12
+"monitoring, registry, overheads",28,650,9.02,ww_rosignano,318,0,ww_150k; ww_300k; graze,,0
+losses that cut net tonnes,32,1370,37.1,ww_rosignano,193,6,cov_flip; stormwood; mangrove; silvo; slash; agrof; fmnr; cov_fit; graze; forest_ordinary; forest_acre; ww_300k,,4
+capital charge,17,747,23.5,ww_rosignano,316,0,eth_adm; bio6; ww_300k,,0
+scale or design,8,340,23.9,ww_rosignano,178,0,ww_300k,,1

@@ -1,0 +1,7 @@
+site,status,pasture_brl_ha,forest_brl_ha,pasture_usd_ha,mean_rent_usd_ha_y,buy_expected_usd_per_t,pay_expected_usd_per_t,buy_floor,floor_with_free_land,price_usd_ha_giving_20,price_usd_ha_equal_to_paying,price_x_7.5pct_usd_ha_y,rent_usd_ha_y,rent_at_which_paying_costs_as_much_as_buying
+"Acre, all degraded pasture",pasture price and area read; no parcel,9170,2120,1660,73,135,58.4,13.8,3.34,not reached even if land is free,275,124,72.9,258
+Acre far west (Jurua),price read (5 samples); area derived; no parcel,3000,996,542,27.9,88.7,44.9,6.77,3.34,not reached even if land is free,not reached even if land is free,40.6,23.8,121
+Western Amazonas,price read; area not found; no parcel,1220,683,220,12.4,76.5,42.6,4.72,3.33,not reached even if land is free,not reached even if land is free,16.5,9.68,75.4
+"Para, south-west highways",pasture price read; forest price assumed; area not found; no parcel,6510,1630,1180,51.7,122,55.6,10.8,3.34,not reached even if land is free,109,88.3,51.7,195
+"Para, Maraba zone",pasture price read; forest price assumed; area not found; no parcel,18200,4550,3290,145,393,155,39.4,5.32,not reached even if land is free,854,247,145,471
+"Rondonia, BR-429 zone",prices read; area not found; growth borrowed; no parcel,13100,4640,2360,104,193,79.9,18.3,3.34,not reached even if land is free,549,177,104,347

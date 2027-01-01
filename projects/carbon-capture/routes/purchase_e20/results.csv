@@ -1,0 +1,85 @@
+block,site,variant,expected_usd_per_net_t,median,p10,p80,p90,share_no_removal,share_le_20,share_le_50,share_le_100,net_t_per_ha_y
+headline,"Acre, all degraded pasture","buy, register conservation easement, guard; forest-land value at 30",135,142,83.1,613,14300,0.099,0,0.0015,0.22,0.687
+"payment design, same place","Acre, all degraded pasture",standing_e20 model with this place's rent,58.4,61.1,38,225,4520,0.099,5e-05,0.32,0.73,0.946
+headline,Acre far west (Jurua),"buy, register conservation easement, guard; forest-land value at 30",88.7,94.6,53.4,386,9070,0.099,0,0.073,0.54,0.623
+"payment design, same place",Acre far west (Jurua),standing_e20 model with this place's rent,44.9,47.3,27.7,178,3830,0.099,0.012,0.54,0.75,0.858
+headline,Western Amazonas,"buy, register conservation easement, guard; forest-land value at 30",76.5,83.6,45.2,326,7900,0.099,6.5e-05,0.15,0.6,0.548
+"payment design, same place",Western Amazonas,standing_e20 model with this place's rent,42.6,45.9,25.3,172,4020,0.099,0.027,0.55,0.75,0.755
+headline,"Para, south-west highways","buy, register conservation easement, guard; forest-land value at 30",122,131,73.9,548,13000,0.099,0,0.007,0.29,0.611
+"payment design, same place","Para, south-west highways",standing_e20 model with this place's rent,55.6,59.2,35.1,217,4630,0.099,0.00061,0.36,0.73,0.843
+headline,"Para, Maraba zone","buy, register conservation easement, guard; forest-land value at 30",393,413,239,1810,42600,0.099,0,0,0,0.391
+"payment design, same place","Para, Maraba zone",standing_e20 model with this place's rent,155,162,102,580,11300,0.099,0,1.5e-05,0.09,0.539
+headline,"Rondonia, BR-429 zone","buy, register conservation easement, guard; forest-land value at 30",193,207,116,881,21300,0.099,0,1.5e-05,0.045,0.611
+"payment design, same place","Rondonia, BR-429 zone",standing_e20 model with this place's rent,79.9,85.4,51.3,303,6220,0.099,0,0.087,0.61,0.843
+one change,"Acre, all degraded pasture","land for nothing (price, premium and resale value zero)",45,47.8,27.1,186,no removal,0.1,0.017,0.53,0.75,0.686
+one change,"Acre, all degraded pasture","buyer-only costs removed: no title loss, management, price premium, extra leakage or disputed tax; resold as pasture",80.3,82.6,50.2,373,no removal,0.1,0,0.098,0.62,0.945
+one change,"Acre, all degraded pasture","the same, at 5 % capital",60.1,61.9,37.7,273,no removal,0.1,5e-05,0.31,0.72,1.24
+one change,"Acre, all degraded pasture",capital at 5 % (money and tonnes),106,112,65.6,483,no removal,0.1,0,0.017,0.41,0.897
+one change,"Acre, all degraded pasture",capital at 12.5 %,200,211,122,941,no removal,0.1,0,0,0.03,0.442
+one change,"Acre, all degraded pasture",capital at 4.4 % (the pasture lease yield),99.6,105,61.7,451,no removal,0.1,0,0.027,0.46,0.963
+one change,"Acre, all degraded pasture",no resale value and nothing kept,137,144,84.2,633,no removal,0.1,0,0.001,0.21,0.686
+one change,"Acre, all degraded pasture","cleared again and sold as pasture at 30, same real price",131,138,80.2,602,no removal,0.1,0,0.0019,0.25,0.686
+one change,"Acre, all degraded pasture","same, price up 2 % a year real (not verified)",126,133,77.1,578,no removal,0.1,0,0.0034,0.27,0.686
+one change,"Acre, all degraded pasture","no easement: rural land tax on idle land years 1-10, sold as pasture",171,180,105,797,no removal,0.1,0,0,0.077,0.686
+one change,"Acre, all degraded pasture",leakage the same as the payment design,126,133,77.9,585,no removal,0.1,0,0.0026,0.27,0.734
+one change,"Acre, all degraded pasture",no loss of title or possession,106,109,66,485,no removal,0.1,0,0.013,0.43,0.883
+one change,"Acre, all degraded pasture",title loss 2 % a year,190,197,119,883,no removal,0.1,0,0,0.033,0.482
+one change,"Acre, all degraded pasture",no extra management cost,128,135,78,595,no removal,0.1,0,0.003,0.27,0.686
+one change,"Acre, all degraded pasture",all regrowth additional (hypothesis: bau = 0),112,117,69.1,516,no removal,0.1,0,0.009,0.38,0.83
+one change,"Acre, all degraded pasture",no leakage at all,90.4,92.4,57.4,417,no removal,0.1,0,0.039,0.56,1.03
+one change,"Acre, all degraded pasture",clearing ratio 0.13 (no chance of no effect),88.8,91.7,61.1,151,no removal,0.1,0,0.018,0.59,1.07
+one change,"Acre, all degraded pasture",clearing ratio 0.47 (no chance of no effect),198,205,135,340,no removal,0.1,0,0,0.0069,0.462
+one change,"Acre, all degraded pasture",guarding does nothing (unpaid clearing rate),732,768,488,1320,no removal,0.1,0,0,0,0.12
+one change,"Acre, all degraded pasture",no clearing on owned land,66,68.2,45.5,112,no removal,0.1,0,0.17,0.77,1.46
+one change,"Acre, all degraded pasture",guarded to year 50; tonnes standing at year 50,256,291,139,4980,no removal,0.1,0,0,0.019,0.367
+one change,"Acre, all degraded pasture",headline at this draw count,135,143,82.9,624,no removal,0.1,0,0.0013,0.22,0.686
+one change,Acre far west (Jurua),"land for nothing (price, premium and resale value zero)",50.9,54.7,30.3,210,no removal,0.1,0.0081,0.44,0.73,0.622
+one change,Acre far west (Jurua),"buyer-only costs removed: no title loss, management, price premium, extra leakage or disputed tax; resold as pasture",53.8,56.2,32.6,240,no removal,0.1,0.0024,0.41,0.73,0.857
+one change,Acre far west (Jurua),"the same, at 5 % capital",42.3,44.3,25.9,184,no removal,0.1,0.02,0.58,0.75,1.12
+one change,Acre far west (Jurua),capital at 5 % (money and tonnes),71.8,76.9,43.6,310,no removal,0.1,2.5e-05,0.18,0.65,0.814
+one change,Acre far west (Jurua),capital at 12.5 %,126,134,74.9,574,no removal,0.1,0,0.0073,0.28,0.401
+one change,Acre far west (Jurua),capital at 4.4 % (the pasture lease yield),67.9,72.8,41.4,291,no removal,0.1,7.5e-05,0.21,0.67,0.873
+one change,Acre far west (Jurua),no resale value and nothing kept,89.7,95.8,54.1,398,no removal,0.1,0,0.069,0.53,0.622
+one change,Acre far west (Jurua),"cleared again and sold as pasture at 30, same real price",87.1,93.1,52.5,386,no removal,0.1,0,0.08,0.55,0.622
+one change,Acre far west (Jurua),"same, price up 2 % a year real (not verified)",85.1,90.9,51.2,375,no removal,0.1,0,0.09,0.56,0.622
+one change,Acre far west (Jurua),"no easement: rural land tax on idle land years 1-10, sold as pasture",104,111,62.3,467,no removal,0.1,0,0.029,0.42,0.622
+one change,Acre far west (Jurua),leakage the same as the payment design,82.8,88.1,50,368,no removal,0.1,0,0.1,0.58,0.666
+one change,Acre far west (Jurua),no loss of title or possession,69.9,73.4,42.7,308,no removal,0.1,2.5e-05,0.19,0.67,0.801
+one change,Acre far west (Jurua),title loss 2 % a year,124,130,75.2,552,no removal,0.1,0,0.0056,0.29,0.437
+one change,Acre far west (Jurua),no extra management cost,80.2,85.6,47.7,362,no removal,0.1,0,0.12,0.59,0.622
+one change,Acre far west (Jurua),all regrowth additional (hypothesis: bau = 0),66.5,69.8,40.7,295,no removal,0.1,2.5e-05,0.23,0.69,0.83
+one change,Acre far west (Jurua),no leakage at all,59.4,61.6,36.8,262,no removal,0.1,0.00032,0.32,0.72,0.93
+one change,Acre far west (Jurua),clearing ratio 0.13 (no chance of no effect),59.2,61.8,39.3,106,no removal,0.1,7.5e-05,0.29,0.79,0.967
+one change,Acre far west (Jurua),clearing ratio 0.47 (no chance of no effect),129,135,84.5,233,no removal,0.1,0,0.00077,0.22,0.419
+one change,Acre far west (Jurua),guarding does nothing (unpaid clearing rate),463,490,297,875,no removal,0.1,0,0,0,0.109
+one change,Acre far west (Jurua),no clearing on owned land,44.5,46.4,29.6,79.1,no removal,0.1,0.0036,0.57,0.83,1.32
+one change,Acre far west (Jurua),guarded to year 50; tonnes standing at year 50,169,194,90.7,3210,no removal,0.1,0,0.0036,0.14,0.333
+one change,Acre far west (Jurua),headline at this draw count,88.6,94.6,53.3,392,no removal,0.1,0,0.073,0.54,0.622
+one change,Western Amazonas,"land for nothing (price, premium and resale value zero)",57.9,63.6,33.7,240,no removal,0.1,0.0037,0.34,0.69,0.547
+one change,Western Amazonas,capital at 4.4 % (the pasture lease yield),60.2,66.3,36,251,no removal,0.1,0.0015,0.3,0.69,0.767
+one change,Western Amazonas,no resale value and nothing kept,77.4,84.7,45.7,336,no removal,0.1,7.5e-05,0.14,0.59,0.547
+one change,Western Amazonas,"cleared again and sold as pasture at 30, same real price",76.1,83.4,44.8,330,no removal,0.1,0.00013,0.15,0.6,0.547
+one change,Western Amazonas,"same, price up 2 % a year real (not verified)",75.1,82.2,44.2,325,no removal,0.1,0.00013,0.16,0.61,0.547
+one change,Western Amazonas,headline at this draw count,76.5,83.7,45,332,no removal,0.1,7.5e-05,0.15,0.6,0.547
+one change,"Para, south-west highways","land for nothing (price, premium and resale value zero)",50.5,54.6,29.9,209,no removal,0.1,0.0088,0.44,0.73,0.611
+one change,"Para, south-west highways",capital at 4.4 % (the pasture lease yield),91.3,98.6,55.6,406,no removal,0.1,0,0.058,0.51,0.858
+one change,"Para, south-west highways",no resale value and nothing kept,124,133,74.9,564,no removal,0.1,0,0.006,0.29,0.611
+one change,"Para, south-west highways","cleared again and sold as pasture at 30, same real price",119,128,71.8,540,no removal,0.1,0,0.0095,0.32,0.611
+one change,"Para, south-west highways","same, price up 2 % a year real (not verified)",115,124,69.3,521,no removal,0.1,0,0.013,0.34,0.611
+one change,"Para, south-west highways",headline at this draw count,122,131,73.9,556,no removal,0.1,0,0.007,0.3,0.611
+one change,"Para, Maraba zone","land for nothing (price, premium and resale value zero)",78.9,84,47.4,326,no removal,0.1,0.0001,0.13,0.61,0.39
+one change,"Para, Maraba zone",capital at 4.4 % (the pasture lease yield),282,298,172,1310,no removal,0.1,0,0,0.0009,0.548
+one change,"Para, Maraba zone",no resale value and nothing kept,399,422,244,1890,no removal,0.1,0,0,0,0.39
+one change,"Para, Maraba zone","cleared again and sold as pasture at 30, same real price",378,400,230,1780,no removal,0.1,0,0,0,0.39
+one change,"Para, Maraba zone","same, price up 2 % a year real (not verified)",360,382,219,1690,no removal,0.1,0,0,0,0.39
+one change,"Para, Maraba zone",headline at this draw count,392,414,239,1850,no removal,0.1,0,0,0,0.39
+one change,"Rondonia, BR-429 zone","land for nothing (price, premium and resale value zero)",50.5,54.6,29.9,209,no removal,0.1,0.0088,0.44,0.73,0.611
+one change,"Rondonia, BR-429 zone",capital at 4.4 % (the pasture lease yield),139,149,83.6,636,no removal,0.1,0,0.0019,0.2,0.858
+one change,"Rondonia, BR-429 zone",no resale value and nothing kept,197,212,119,920,no removal,0.1,0,0,0.039,0.611
+one change,"Rondonia, BR-429 zone","cleared again and sold as pasture at 30, same real price",187,202,112,872,no removal,0.1,0,0,0.054,0.611
+one change,"Rondonia, BR-429 zone","same, price up 2 % a year real (not verified)",180,194,108,832,no removal,0.1,0,0,0.071,0.611
+one change,"Rondonia, BR-429 zone",headline at this draw count,193,207,116,898,no removal,0.1,0,0,0.046,0.611
+"payment design, same place","Acre, all degraded pasture",payments stop at 30; standing at year 50,156,176,94.4,605,13600,0.099,0,0.0013,0.13,0.355
+"payment design, same place","Acre, all degraded pasture","capital at 7.5 % (check, standing_e20 published)",58.4,61.1,38,225,4520,0.099,5e-05,0.32,0.73,0.946
+"payment design, same place",Acre far west (Jurua),payments stop at 30; standing at year 50,120,136,69.6,480,11600,0.099,0,0.021,0.3,0.322
+"payment design, same place",Acre far west (Jurua),"capital at 7.5 % (check, standing_e20 published)",44.9,47.3,27.7,178,3830,0.099,0.012,0.54,0.75,0.858

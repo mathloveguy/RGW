@@ -1,0 +1,37 @@
+route,switch,part,what_is_set,expected_baseline,expected_with_this_one_change
+leach,price level of all other lines,building and running cost lines,price level of all other lines -> 0,280,48.2
+slash,"handling, USD per bone-dry t",building and running cost lines,"handling, USD per bone-dry t -> 15",85.2,42.0
+slash,carbon still buried after 100 years,losses that cut net tonnes,carbon still buried after 100 years -> 0.95,85.2,46.6
+iron,price level of all other lines,building and running cost lines,price level of all other lines -> 0,140,21.4
+iron,added carbon sinks at all,effect or technical failure,added carbon sinks at all -> 1,140,39.4
+ww_150k,consent,refusal / missing site,discharge consent certain and full,101,34.6
+ww_300k,consent,refusal / missing site,discharge consent certain and full,55.8,19.9
+ww_300k,load,scale or design,works destroys the high end of the inferred load (Rosignano) / size doubled (paper),55.8,31.4
+ww_300k,noloss,losses that cut net tonnes,no CaCO3 loss and never zero uptake,55.8,43.9
+ww_300k,chem,physical performance,"all alkali hydroxide, uptake 0.8",55.8,44.9
+ww_300k,desk,"monitoring, registry, overheads",desk stage and application at low end,55.8,46.1
+ww_300k,mrv,"monitoring, registry, overheads",site monitoring at low end,55.8,46.8
+ww_300k,capex,building and running cost lines,site capital at low end,55.8,48.1
+ww_300k,early,refusal / missing site,every refusal plain at the desk stage,55.8,49.3
+forest_acre,clear,effect or technical failure,no re-clearing on paid land,58.4,32.5
+forest_acre,growth,physical performance,growth and soil gain at high end,58.4,42.8
+forest_acre,leak,losses that cut net tonnes,leakage at low end,58.4,44.2
+forest_acre,est,building and running cost lines,establishment at low end,58.4,48.5
+forest_ordinary,clear,effect or technical failure,no re-clearing on paid land,76.5,42.3
+forest_ordinary,growth,physical performance,growth and soil gain at high end,76.5,50.0
+fmnr,rate,physical performance,rate -> 1.11,89.6,35.5
+silvo,rate,physical performance,rate -> 3.6,96.8,36.9
+agrof,rate,physical performance,rate -> 3,79.1,31.6
+agrof,h,losses that cut net tonnes,h -> 0.0106,79.1,47.3
+graze,rate,physical performance,rate -> 0.424,53.9,23.1
+graze,zero,effect or technical failure,the carbon gain is certainly real,53.9,27.2
+graze,prog_year,building and running cost lines,prog_year -> 0.5,53.9,29.2
+graze,h,losses that cut net tonnes,h -> 0.0106,53.9,34.6
+graze,s,losses that cut net tonnes,s -> 0,53.9,41.3
+graze,leak,losses that cut net tonnes,leak -> 0,53.9,41.4
+graze,mrv,"monitoring, registry, overheads",mrv -> 0.2,53.9,44.0
+graze,col,effect or technical failure,no programme collapse,53.9,45.5
+graze,prog_once,building and running cost lines,prog_once -> 1,53.9,45.7
+mangrove,rate,physical performance,rate -> 4.41,104,45.0
+stormwood,loss,losses that cut net tonnes,loss -> 0.014,118,48.8
+cov_fit,gain,physical performance,gain -> 16,82.2,48.4

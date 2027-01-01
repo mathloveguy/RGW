@@ -1,0 +1,38 @@
+route,note,name,class,site_status,best_published,central_published_or_script,expected_rerun,expected_net_t_per_y,all_switches_at_best_capital_and_registry_kept,largest_single_switch,expected_with_it,second_switch,expected_with_second,switches_to_reach_50,switches_to_reach_20
+lime_dry,expected,"thin waste lime, dry stock, Wuhai scale",A,stock partly,17.5,116,162,9560,17.6,uptake per fresh surface (1 = note's law) -> 2,85.0,price level of all other lines -> 0,101,3,7
+lime_wet,expected,"thin waste lime, humid",A,paper,12.7,80.0,109,198000,12.5,uptake per fresh surface (1 = note's law) -> 2,61.8,price level of all other lines -> 0,63.6,2,4
+pool_dry,expected,"lime pools, dry",A,stock partly,22.0,268,332,12900,19.0,"make-up water, USD/m3 -> 0.05",193,factor for calcite skin -> 1,200,5,not in 8 switches
+pool_wet,expected,"lime pools, humid",A,paper,13.0,124,154,43000,9.84,price level of all other lines -> 0,82.3,factor for calcite skin -> 1,93.0,2,5
+yard,expected,old lime heaps tilled,A,paper,21.5,236,331,3780,20.8,price level of all other lines -> 0,116,"air movement in the bed, m2/s -> 3e-06",176,3,not in 8 switches
+leach,expected,recirculated slag leachate,A,paper,13.0,232,280,11200,18.9,price level of all other lines -> 0,48.2,strong-water heap -> 1,176,1,4
+film,expected,waste-lime film machine,A,paper,19.6,219,244,128000,19.6,"rest of the machine: 0 best, 1 central -> 0",77.2,lime would otherwise stay unused -> 1,208,3,not in 8 switches
+slash,expected,forest slash buried,B,"partly documented supply, no burial site",11.0,77.0,85.2,530000,11.4,"handling, USD per bone-dry t -> 15",42.0,carbon still buried after 100 years -> 0.95,46.6,1,3
+wood,expected,buried wood in clay vaults,B,paper,25.0,91.0,157,379000,24.7,carbon lost in 100 years -> 0.014,77.3,price level of all other lines -> 0,98.9,2,not in 8 switches
+char,expected,field-kiln biochar,B,paper,22.0,112,150,412000,31.6,price level of all other lines -> 0,68.7,"methane, kg per t of char -> 5",112,3,not in 8 switches
+iron,expected,"ocean iron, 100-year count",B,"paper, research only",16.0,161,140,984000,1.84,price level of all other lines -> 0,21.4,added carbon sinks at all -> 1,39.4,1,2
+bio6,expected,"ethanol CO2, six named works (point source)",A,real works,17.5,,79.5,1260000,25.4,which works -> 3,56.2,"plant and well cost, against Red Trail's -> 0.6",64.2,2,not in 8 switches
+ww_rosignano,consent_e20,"wastewater, Rosignano (real works)",A,real works,27.0,87.0,605,412,32.4,discharge consent certain and full,176,works destroys the high end of the inferred load (Rosignano) / size doubled (paper),427,7,not in 8 switches
+ww_150k,consent_e20,"wastewater, paper works 150,000 t CO2-eq/y",A,paper,10.0,19.0,101,3140,6.32,discharge consent certain and full,34.6,works destroys the high end of the inferred load (Rosignano) / size doubled (paper),55.8,1,2
+ww_300k,consent_e20,"wastewater, paper works 300,000 t CO2-eq/y",A,paper,6.30,12.0,55.8,6280,4.00,discharge consent certain and full,19.9,works destroys the high end of the inferred load (Rosignano) / size doubled (paper),31.4,1,1
+eth_redtrail,hub_e20,"ethanol CO2, Red Trail as built",A,"real, injecting",17.9,,78.6,137000,42.1,"capture upkeep and labour at the note's own floor input, $1.4M a year at ADM's size",70.2,power $42-45/MWh,71.6,5,not in 8 switches
+eth_adm,hub_e20,"ethanol CO2, ADM Decatur as built",A,"real, injecting",17.9,,75.0,460000,43.7,"highest tonnage captured (93%, or the plant's own high figure), no outages",60.9,"capture upkeep and labour at the note's own floor input, $1.4M a year at ADM's size",69.9,4,not in 8 switches
+eth_marquis,hub_e20,"ethanol CO2, Marquis (unbuilt, permit appealed)",A,"permitted, unbuilt",17.9,,47.2,719000,17.7,built at the engineering estimate (ratio 1.0),39.6,six-year permit certainly extended (Marquis),40.7,0,8
+eth_marquis7b,hub_e20,"ethanol CO2, Marquis stacked savings",A,what-if,17.9,,35.7,719000,16.5,built at the engineering estimate (ratio 1.0),31.1,"capture upkeep and labour at the note's own floor input, $1.4M a year at ADM's size",31.8,0,6
+forest_acre,standing_e20,"forest regrowth, Acre, best design",C,documented land,,33.0,58.4,28.4,6.82,no re-clearing on paid land,32.5,growth and soil gain at high end,42.8,1,3
+forest_jurua,standing_e20,"forest regrowth, Acre far west",C,"area derived, no site",,,44.9,25.8,3.57,no re-clearing on paid land,24.2,growth and soil gain at high end,32.9,0,2
+forest_ordinary,standing_e20,"forest regrowth, Acre, ordinary design",C,documented land,5.30,46.0,76.5,25.3,7.02,no re-clearing on paid land,42.3,growth and soil gain at high end,50.0,1,4
+fmnr,classc_e20,"farmer-managed regeneration, Sahel",C,documented programme,7.71,76.1,89.6,3.31,7.71,rate -> 1.11,35.5,h -> 0.00667,64.0,1,4
+silvo,classc_e20,"trees in pasture, Colombia",C,documented programme,6.77,72.5,96.8,16.4,6.77,rate -> 3.6,36.9,prog_once -> 700,54.7,1,3
+agrof,classc_e20,"trees among crops, Uganda",C,documented programme,2.68,69.2,79.1,8.33,2.68,rate -> 3,31.6,h -> 0.0106,47.3,1,2
+kenya,classc_e20,"cropping with trees, Kenya",C,documented programme,5.01,87.9,133,2.36,5.01,rate -> 0.906,61.6,h -> 0.0106,84.7,2,5
+graze,classc_e20,"rangeland grazing, Kenya",C,no measured gain,0.977,16.4,53.9,0.642,0.977,rate -> 0.424,23.1,the carbon gain is certainly real,27.2,1,2
+mangrove,classc_e20,"mangroves, Senegal",C,documented programme,5.55,88.3,104,8.74,5.55,rate -> 4.41,45.0,success -> 0.7,64.3,1,3
+imperata,classc_e20,grassland fire protection,C,paper,7.34,94.2,147,15.8,7.34,rate -> 4.47,72.5,h -> 0.0106,86.5,2,5
+boiler_char,boiler_char_e20,char from a pyrolyser at a sugar mill,B,no mill with measured surplus,19.9,78.0,134,8370,14.7,capex -> 4e+06,87.2,"12,000 t/day mill (2.4x fuel)",99.8,4,not in 8 switches
+kansas,sweep_e20,ethanol CO2 dissolved in Kansas disposal water,A,not built,,,118,46300,37.1,no storage-well (Class VI) terms,93.3,load_kg_m3 -> 50,99.7,6,not in 8 switches
+tequila,sweep_e20,tequila stillage down wells,A,"real plants, no wells",,,142,8790,26.3,load -> 200,86.8,well -> 2.5,107,4,not in 8 switches
+stormwood,sweep_e20,storm wood in existing landfills,B,paper,,,118,88300,16.6,loss -> 0.014,48.8,place -> 12,75.6,1,5
+cov_straw,coverage_e20,"rice straw kept dry in desert cells, Egypt",B,"supply documented, no cell",28.4,78.2,126,273000,28.4,displaced -> 0.05,97.7,decay -> 0,108,7,not in 8 switches
+cov_fit,coverage_e20,full inversion ploughing of old pasture,C,trials only,5.57,31.8,82.2,61700,5.57,gain -> 16,48.4,no technical failure,57.9,1,4
+cov_flip,coverage_e20,"deep soil flipping, New Zealand",C,practice documented,8.43,83.8,122,22200,8.43,gain -> 179,50.7,flip -> 1.9e+03,58.8,2,3
+qingzhen,idle_lime_e20,"idle carbide-slag yard, Qingzhen",A,"listed 2018, state unknown",17.2,129,352,1220,28.8,u -> 2,235,"still there, unsealed and not promised to a user (certain)",248,8,not in 8 switches

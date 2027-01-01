@@ -1,0 +1,203 @@
+route,part,switches_in_part,expected_baseline,expected_with_whole_part_at_best,usd_removed_per_net_t,sum_of_single_switches,interaction
+lime_dry,refusal / missing site,3,162,135,26.9,30.3,-3.40
+lime_dry,physical performance,4,162,55.7,106,158,-51.5
+lime_dry,building and running cost lines,3,162,59.2,102,107,-4.44
+lime_dry,"monitoring, registry, overheads",1,162,151,10.6,10.6,0
+lime_dry,capital charge,1,162,136,26.1,26.1,0
+lime_wet,refusal / missing site,3,109,92.1,16.5,16.7,-0.191
+lime_wet,physical performance,4,109,54.1,54.5,91.1,-36.6
+lime_wet,building and running cost lines,3,109,28.9,79.8,83.4,-3.62
+lime_wet,"monitoring, registry, overheads",1,109,105,3.27,3.27,0
+lime_wet,capital charge,1,109,94.5,14.2,14.2,0
+pool_dry,refusal / missing site,3,332,279,52.4,55.8,-3.38
+pool_dry,physical performance,4,332,112,219,311,-91.7
+pool_dry,building and running cost lines,4,332,73.7,258,291,-33.6
+pool_dry,capital charge,1,332,310,21.1,21.1,0
+pool_wet,refusal / missing site,3,154,130,24.0,25.2,-1.14
+pool_wet,physical performance,4,154,49.7,104,158,-53.7
+pool_wet,building and running cost lines,4,154,41.4,113,122,-9.54
+pool_wet,capital charge,1,154,134,19.5,19.5,0
+yard,refusal / missing site,3,331,245,85.3,89.5,-4.22
+yard,physical performance,4,331,96.1,234,351,-116
+yard,building and running cost lines,2,331,79.9,251,264,-13.1
+leach,effect or technical failure,1,280,176,104,104,0
+leach,physical performance,3,280,131,149,159,-10.5
+leach,building and running cost lines,1,280,48.2,232,232,0
+leach,losses that cut net tonnes,1,280,238,42.0,42.0,0
+leach,capital charge,1,280,215,64.8,64.8,0
+film,refusal / missing site,2,244,206,38.4,38.8,-0.345
+film,effect or technical failure,2,244,208,36.3,36.3,-0.0000000000000284
+film,physical performance,1,244,242,2.06,2.06,0
+film,building and running cost lines,2,244,74.0,170,170,-0.0000000000000284
+film,"monitoring, registry, overheads",1,244,241,2.77,2.77,0
+film,losses that cut net tonnes,1,244,242,2.36,2.36,0
+slash,building and running cost lines,2,85.2,31.3,53.9,55.8,-1.99
+slash,losses that cut net tonnes,3,85.2,33.5,51.6,76.8,-25.2
+wood,building and running cost lines,3,157,51.4,106,112,-5.94
+wood,losses that cut net tonnes,2,157,73.0,84.2,97.8,-13.6
+char,building and running cost lines,3,150,38.7,112,133,-21.6
+char,losses that cut net tonnes,1,150,112,38.9,38.9,0
+iron,effect or technical failure,1,140,39.4,100,100,0
+iron,physical performance,2,140,53.7,86.0,86.6,-0.551
+iron,building and running cost lines,1,140,21.4,118,118,0
+iron,losses that cut net tonnes,1,140,71.1,68.6,68.6,0
+bio6,refusal / missing site,1,79.5,79.4,0.104,0.104,0
+bio6,building and running cost lines,3,79.5,54.5,25.0,27.3,-2.27
+bio6,losses that cut net tonnes,2,79.5,69.8,9.75,10.1,-0.318
+bio6,capital charge,1,79.5,45.4,34.1,34.1,0
+bio6,scale or design,1,79.5,56.2,23.3,23.3,0
+ww_rosignano,refusal / missing site,2,605,176,429,521,-91.3
+ww_rosignano,physical performance,1,605,471,134,134,0
+ww_rosignano,building and running cost lines,2,605,496,109,109,0.0000000000427
+ww_rosignano,"monitoring, registry, overheads",6,605,287,318,330,-11.2
+ww_rosignano,losses that cut net tonnes,2,605,412,193,207,-13.8
+ww_rosignano,capital charge,1,605,289,316,316,0
+ww_rosignano,scale or design,1,605,427,178,178,0
+ww_150k,refusal / missing site,2,101,34.6,66.5,79.6,-13.1
+ww_150k,physical performance,1,101,80.9,20.2,20.2,0
+ww_150k,building and running cost lines,2,101,84.5,16.7,16.7,-0.00000000000594
+ww_150k,"monitoring, registry, overheads",6,101,45.7,55.5,57.4,-1.96
+ww_150k,losses that cut net tonnes,2,101,72.8,28.3,30.2,-1.90
+ww_150k,capital charge,1,101,56.3,44.8,44.8,0
+ww_150k,scale or design,1,101,55.8,45.3,45.3,0
+ww_300k,refusal / missing site,2,55.8,19.9,35.9,42.4,-6.55
+ww_300k,physical performance,1,55.8,44.9,10.9,10.9,0
+ww_300k,building and running cost lines,2,55.8,46.9,8.93,8.93,0.000000000000405
+ww_300k,"monitoring, registry, overheads",6,55.8,24.7,31.1,32.2,-1.09
+ww_300k,losses that cut net tonnes,2,55.8,40.9,14.9,15.9,-0.951
+ww_300k,capital charge,1,55.8,33.4,22.4,22.4,0
+ww_300k,scale or design,1,55.8,31.4,24.4,24.4,0
+eth_redtrail,refusal / missing site,2,78.6,78.6,0,0,0
+eth_redtrail,effect or technical failure,1,78.6,76.2,2.43,2.43,0
+eth_redtrail,building and running cost lines,7,78.6,57.1,21.5,21.9,-0.392
+eth_redtrail,"monitoring, registry, overheads",3,78.6,71.2,7.37,7.37,-0.000000000000185
+eth_redtrail,losses that cut net tonnes,2,78.6,70.5,8.08,8.24,-0.156
+eth_redtrail,capital charge,1,78.6,55.1,23.5,23.5,0
+eth_adm,refusal / missing site,2,75.0,75.0,0,0,0
+eth_adm,effect or technical failure,1,75.0,74.3,0.725,0.725,0
+eth_adm,building and running cost lines,7,75.0,63.2,11.8,12.4,-0.636
+eth_adm,"monitoring, registry, overheads",3,75.0,69.2,5.81,5.81,-0.000000000000639
+eth_adm,losses that cut net tonnes,2,75.0,58.7,16.3,16.8,-0.495
+eth_adm,capital charge,1,75.0,34.6,40.4,40.4,0
+eth_marquis,refusal / missing site,2,47.2,40.6,6.60,6.63,-0.0258
+eth_marquis,effect or technical failure,1,47.2,46.8,0.394,0.394,0
+eth_marquis,building and running cost lines,7,47.2,28.1,19.1,19.8,-0.700
+eth_marquis,"monitoring, registry, overheads",3,47.2,42.7,4.48,4.50,-0.0157
+eth_marquis,losses that cut net tonnes,2,47.2,41.5,5.62,5.76,-0.144
+eth_marquis,capital charge,1,47.2,36.4,10.8,10.8,0
+eth_marquis7b,refusal / missing site,2,35.7,35.6,0.109,0.109,0
+eth_marquis7b,effect or technical failure,1,35.7,35.3,0.394,0.394,0
+eth_marquis7b,building and running cost lines,7,35.7,22.2,13.5,13.9,-0.362
+eth_marquis7b,"monitoring, registry, overheads",3,35.7,32.1,3.67,3.69,-0.0157
+eth_marquis7b,losses that cut net tonnes,2,35.7,31.7,4.06,4.16,-0.102
+eth_marquis7b,capital charge,1,35.7,23.2,12.6,12.6,0
+forest_acre,refusal / missing site,1,58.4,58.3,0.0990,0.0990,0
+forest_acre,effect or technical failure,3,58.4,30.6,27.9,33.2,-5.29
+forest_acre,physical performance,1,58.4,42.8,15.6,15.6,0
+forest_acre,building and running cost lines,4,58.4,32.8,25.7,26.5,-0.882
+forest_acre,"monitoring, registry, overheads",3,58.4,50.2,8.25,8.39,-0.132
+forest_acre,losses that cut net tonnes,3,58.4,36.2,22.2,25.3,-3.05
+forest_jurua,refusal / missing site,1,44.9,44.8,0.106,0.106,0
+forest_jurua,effect or technical failure,3,44.9,22.7,22.1,26.5,-4.33
+forest_jurua,physical performance,1,44.9,32.9,12.0,12.0,0
+forest_jurua,building and running cost lines,4,44.9,20.4,24.4,25.1,-0.717
+forest_jurua,"monitoring, registry, overheads",3,44.9,37.1,7.75,7.92,-0.178
+forest_jurua,losses that cut net tonnes,3,44.9,25.3,19.6,23.0,-3.38
+forest_ordinary,refusal / missing site,1,76.5,76.4,0.114,0.114,0
+forest_ordinary,effect or technical failure,3,76.5,39.7,36.8,43.8,-7.04
+forest_ordinary,physical performance,1,76.5,50.0,26.6,26.6,0
+forest_ordinary,building and running cost lines,4,76.5,39.1,37.4,39.4,-1.98
+forest_ordinary,"monitoring, registry, overheads",3,76.5,65.0,11.5,11.8,-0.280
+forest_ordinary,losses that cut net tonnes,3,76.5,47.4,29.2,33.2,-4.00
+fmnr,refusal / missing site,1,89.6,89.4,0.215,0.215,0
+fmnr,effect or technical failure,2,89.6,73.2,16.4,17.3,-0.851
+fmnr,physical performance,1,89.6,35.5,54.1,54.1,0
+fmnr,building and running cost lines,4,89.6,49.6,40.0,44.9,-4.90
+fmnr,"monitoring, registry, overheads",2,89.6,81.2,8.38,8.38,0.00000000000104
+fmnr,losses that cut net tonnes,3,89.6,49.9,39.7,47.2,-7.45
+silvo,refusal / missing site,1,96.8,94.4,2.30,2.30,0
+silvo,effect or technical failure,2,96.8,85.2,11.5,11.9,-0.368
+silvo,physical performance,1,96.8,36.9,59.8,59.8,0
+silvo,building and running cost lines,2,96.8,44.0,52.8,52.8,0.00000000000167
+silvo,"monitoring, registry, overheads",2,96.8,94.6,2.15,2.15,-0.00000000000178
+silvo,losses that cut net tonnes,4,96.8,44.5,52.2,65.9,-13.7
+agrof,refusal / missing site,1,79.1,79.0,0.0996,0.0996,0
+agrof,effect or technical failure,2,79.1,70.1,8.95,9.21,-0.265
+agrof,physical performance,1,79.1,31.6,47.5,47.5,0
+agrof,building and running cost lines,6,79.1,22.7,56.4,60.0,-3.63
+agrof,"monitoring, registry, overheads",2,79.1,73.2,5.90,5.90,0.00000000000186
+agrof,losses that cut net tonnes,3,79.1,34.8,44.2,54.8,-10.5
+kenya,refusal / missing site,1,133,132,0.318,0.318,0
+kenya,effect or technical failure,2,133,112,20.7,21.6,-0.894
+kenya,physical performance,1,133,61.6,71.1,71.1,0
+kenya,building and running cost lines,4,133,49.7,83.1,97.2,-14.1
+kenya,"monitoring, registry, overheads",2,133,113,20.3,20.3,0.000000000000497
+kenya,losses that cut net tonnes,3,133,64.6,68.1,82.6,-14.5
+graze,effect or technical failure,2,53.9,22.9,31.0,35.2,-4.18
+graze,physical performance,1,53.9,23.1,30.8,30.8,0
+graze,building and running cost lines,2,53.9,21.0,32.9,32.9,0.000000000000469
+graze,"monitoring, registry, overheads",2,53.9,43.8,10.1,10.1,-0.000000000000178
+graze,losses that cut net tonnes,3,53.9,20.4,33.5,44.5,-10.9
+mangrove,effect or technical failure,2,104,60.0,43.8,46.5,-2.65
+mangrove,physical performance,1,104,45.0,58.8,58.8,0
+mangrove,building and running cost lines,3,104,61.4,42.4,42.4,0.00000000000347
+mangrove,"monitoring, registry, overheads",2,104,95.2,8.56,8.56,0.00000000000260
+mangrove,losses that cut net tonnes,4,104,41.1,62.7,80.8,-18.1
+imperata,refusal / missing site,1,147,144,2.69,2.69,0
+imperata,effect or technical failure,2,147,116,30.8,32.0,-1.21
+imperata,physical performance,1,147,72.5,74.4,74.4,0
+imperata,building and running cost lines,3,147,60.9,86.0,86.0,-0.00000000000603
+imperata,"monitoring, registry, overheads",3,147,129,18.2,18.2,-0.00000000000441
+imperata,losses that cut net tonnes,4,147,57.7,89.2,115,-26.2
+boiler_char,refusal / missing site,2,134,126,8.38,8.50,-0.122
+boiler_char,effect or technical failure,1,134,130,3.77,3.77,0
+boiler_char,physical performance,3,134,74.1,59.9,56.7,3.21
+boiler_char,building and running cost lines,8,134,58.0,75.9,90.5,-14.5
+boiler_char,"monitoring, registry, overheads",5,134,114,20.2,20.2,0.00000000000503
+boiler_char,losses that cut net tonnes,4,134,80.2,53.8,73.1,-19.3
+boiler_char,capital charge,1,134,79.2,54.8,54.8,0
+boiler_char,scale or design,1,134,99.8,34.2,34.2,0
+kansas,refusal / missing site,2,118,93.0,25.1,24.9,0.188
+kansas,physical performance,2,118,94.4,23.8,25.5,-1.74
+kansas,building and running cost lines,5,118,78.4,39.7,41.9,-2.21
+kansas,"monitoring, registry, overheads",2,118,112,6.47,6.47,0.00000000000138
+kansas,losses that cut net tonnes,1,118,113,4.65,4.65,0
+kansas,capital charge,1,118,106,12.1,12.1,0
+kansas,scale or design,1,118,110,8.32,8.32,0
+tequila,refusal / missing site,1,142,140,2.00,2.00,0
+tequila,effect or technical failure,2,142,110,32.7,34.8,-2.09
+tequila,physical performance,1,142,86.8,55.4,55.4,0
+tequila,building and running cost lines,3,142,86.3,55.9,55.9,-0.000000000000242
+tequila,"monitoring, registry, overheads",2,142,132,10.2,10.2,-0.00000000000119
+tequila,losses that cut net tonnes,1,142,120,22.1,22.1,0
+tequila,capital charge,1,142,113,29.1,29.1,0
+tequila,scale or design,2,142,122,20.4,23.1,-2.68
+stormwood,refusal / missing site,1,118,118,0.157,0.157,0
+stormwood,building and running cost lines,2,118,57.7,60.4,60.4,-0.00000000000167
+stormwood,"monitoring, registry, overheads",2,118,109,8.61,8.61,-0.00000000000307
+stormwood,losses that cut net tonnes,4,118,35.9,82.2,150,-68.1
+stormwood,capital charge,1,118,118,0.0639,0.0639,0
+stormwood,scale or design,1,118,112,5.82,5.82,0
+cov_straw,refusal / missing site,1,126,126,0.490,0.490,0
+cov_straw,effect or technical failure,1,126,116,10.0,10.0,0
+cov_straw,physical performance,1,126,120,5.83,5.83,0
+cov_straw,building and running cost lines,8,126,66.9,59.2,64.9,-5.68
+cov_straw,"monitoring, registry, overheads",3,126,109,17.6,17.6,0.000000000000185
+cov_straw,losses that cut net tonnes,4,126,78.8,47.3,55.8,-8.51
+cov_fit,refusal / missing site,1,82.2,82.0,0.213,0.213,0
+cov_fit,effect or technical failure,1,82.2,57.9,24.3,24.3,0
+cov_fit,physical performance,1,82.2,48.4,33.8,33.8,0
+cov_fit,building and running cost lines,2,82.2,39.2,43.1,43.1,-0.00000000000147
+cov_fit,"monitoring, registry, overheads",4,82.2,60.6,21.6,21.9,-0.355
+cov_fit,losses that cut net tonnes,3,82.2,46.9,35.3,40.9,-5.63
+cov_flip,refusal / missing site,1,122,118,4.79,4.79,0
+cov_flip,effect or technical failure,1,122,102,20.6,20.6,0
+cov_flip,physical performance,1,122,50.7,71.8,71.8,0
+cov_flip,building and running cost lines,1,122,58.8,63.7,63.7,0
+cov_flip,"monitoring, registry, overheads",4,122,113,9.43,9.48,-0.0517
+cov_flip,losses that cut net tonnes,3,122,39.5,83.0,127,-43.9
+qingzhen,refusal / missing site,5,352,204,148,346,-198
+qingzhen,physical performance,7,352,163,190,389,-200
+qingzhen,building and running cost lines,7,352,183,170,185,-15.1
+qingzhen,"monitoring, registry, overheads",1,352,340,12.5,12.5,0
+qingzhen,losses that cut net tonnes,1,352,337,15.8,15.8,0

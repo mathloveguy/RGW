@@ -1,0 +1,19 @@
+key,url,what_was_read,date_opened,status
+sefari,https://sefari.scot/sites/default/files/documents/Part%201%20-%20Case%20studies%20of%20moorland%20uses.pdf,"text: deer enterprises spend GBP 12/ha, revenue about 5, 1 FTE per 4000 ha",2027-01-01,opened
+cc888,https://cairngormsconnect.org.uk/news/cairngorms-connect-and-the-capercaillie-action-plan,888 ha newly regenerated native forest Jan 2019 to Mar 2024 (checker: page read),2027-01-01,opened
+cam2026,https://www.cam.ac.uk/research/news/successful-woodland-expansion-in-scotlands-cairngorms-revealed-in-aerial-maps,"60,000 ha partnership; over 5,235 ha young woodland on open land (LiDAR 569 km2)",2027-01-01,opened
+gullett2023,https://cairngormsconnect.org.uk/news/109/37/Woodland-Expansion-in-the-Presence-of-Deer,partner summary of the 2023 paper; paper itself not opened,2027-01-01,opened
+fpg,https://www.forestpolicygroup.org/wp-content/uploads/2023/10/Future-Woodlands_Native-woodlands-and-carbon_-1.pdf,"text: native woodland about 1.9 t CO2e/ha/y to 2050; natural colonisation 5.7 modelled",2027-01-01,opened
+futurewoodlands,https://futurewoodlands.org.uk/wp-content/uploads/2026/02/RIG-2023-2-Project-report.pdf,"text: 20 paired plots, 10-30 y natural regeneration, no significant change in total ecosystem carbon; preliminary",2027-01-01,opened
+friggens2020,https://www.stir.ac.uk/news/2020/july-2020/tree-planting-does-not-always-boost-ecosystem-carbon-stocks-study-finds/,search result text only: planted birch on heather moorland did not raise ecosystem carbon,2027-01-01,opened (search text only)
+nz,https://www.mpi.govt.nz/dmsdocument/71655-Identifying-Native-Forest-Management-Techniques-for-Carbon-,search result text only: direct browsing effect on carbon likely small,2027-01-01,opened (search text only)
+nm_rate,http://nm.people.com.cn/n2/2021/0919/c196667-34921830.html,"search result text: third-round payment 7.5 yuan/mu ban, 2.5 balance; Inner Mongolia 404.9 M mu ban, 615.1 M mu balance",2027-01-01,opened (search text only)
+oppcost,https://spj.science.org/doi/10.1080/20964129.2022.2052762,"search result text: county opportunity costs 5.97, 7.77, 10.90 yuan/mu",2027-01-01,opened (search text only)
+hu2016,https://agris.fao.org/search/en/records/65df458f63b8185d9cabe265,abstract: soil carbon and biomass reach steady state after 15 y of grazing exclusion,2027-01-01,opened
+syntheses,https://dx.doi.org/10.3389/fpls.2022.1042953,"checker: page read; Tibetan alpine grassland, response ratios only, no per-hectare rate; no significant soil gain in alpine steppe. The rates 0.49 to 1.16 quoted from search text are NOT in it",2027-01-01,opened
+pmc_ge,https://pmc.ncbi.nlm.nih.gov/articles/PMC13205864/,bot check page; not retried,2027-01-01,could_not_open
+metso_preprint,https://arxiv.org/pdf/2503.23955,"text: 102 EUR/ha/y for 20-year temporary agreements in 2023 (wording on period is muddled)",2027-01-01,opened
+leak_forests2024,https://doi.org/10.3390/f15020254,"checker: page read; leakage falls from 89 % to 57 % as the modelled Finnish cut grows from 10 % to 50 %",2027-01-01,opened
+silva23045,https://www.silvafennica.fi/article/23045,percent changes only; no per-hectare figure usable,2027-01-01,opened
+ccdeer,https://cairngormsconnect.org.uk/restoration-work/deer-management,"up to 15 stalkers; no costs",2027-01-01,opened
+wolf2025,https://eprints.whiterose.ac.uk/id/eprint/223472/,not used in the numbers,2027-01-01,opened

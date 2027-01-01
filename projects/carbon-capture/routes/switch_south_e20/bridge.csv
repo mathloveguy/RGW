@@ -1,0 +1,11 @@
+step,usd_per_net_t
+"the paper's own sum, undiscounted: 235 USD / (1.31 t C x 44/12 x 25 y), above ground",1.96
+"study rules: 7.5 % discounting, 30 years, roots, levy, 2 % life-cycle charge",3.6
+cost per cutting 120 instead of 117.5,3.67
+overhead and monitoring,4.96
+cut lianas rot (2 t C),5.52
+"extra growth lasts 12 years, not 25",8.28
+gain 1.0 instead of 1.31 t C/ha/y,11.4
+self-thinning keeps 85 %,14
+"additionality, leakage, yearly loss (this is the central case)",23.8
+"failures, no-gain chance and the spread of inputs (expected)",51.5

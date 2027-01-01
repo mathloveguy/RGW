@@ -1,0 +1,43 @@
+route,case,expected_usd_per_net_t_or_value,share_le_20
+liana,"as modeled (40,000 draws)",50.8,0.1
+release,"as modeled (40,000 draws)",287,0.0026
+sabah_once,"as modeled (40,000 draws)",47.7,0.14
+liana_once,"as modeled (40,000 draws)",80.2,0.13
+release10,"as modeled (40,000 draws)",116,0.058
+tidal,"as modeled (40,000 draws)",299,0
+grazing,"as modeled (40,000 draws)",231,0.01
+liana,"gain 1.31 t C/ha/y as measured at Sabah, known, never zero",30.3,0.18
+liana,"gain 1.31, only 9 years (the span measured)",41.4,0.049
+liana,"gain held at the first session's median, 0.7",105,0.0018
+liana,gain 0.35,no removal,0
+liana,gain 0.35 for 9 years,no removal,0
+liana,chance of no gain 0.4,92,0.073
+liana,"one cutting at about 120 a hectare keeps the whole gain (favourable, untested)",24.6,0.33
+liana,cost per cutting 330 (top of the read range),107,0.001
+liana,half would have been cut anyway,89.6,0.012
+liana,yearly loss 5 %,140,0.0001
+liana,no cut-liana decay,33.6,0.19
+liana,"gain 1.31, never zero, no refusal or collapse",28.2,0.22
+liana,"gain 1.31, never zero, contract range is for both cuttings (117.5 each)",25.1,0.27
+liana,extra growth lasts 20 years,36.1,0.19
+liana,contract range is per cutting (235 each),77.7,0.013
+sabah_once,"gain 1.31, never zero",21.4,0.4
+sabah_once,"same growth gain and life as two cuttings (1.0, 12 years)",35.9,0.19
+sabah_once,extra growth lasts 6 years,127,0.025
+liana_once,"gain 1.31, never zero",20.5,0.41
+liana_once,cost 30 a hectare (2000 wages in 2025 dollars),41.3,0.26
+liana_once,"gain 0.43 (median effect outside the Neotropics, 29 % of 1.49)",no removal,0.0005
+release10,"modeled gain in full (6.4 t CO2), never zero",53.3,0.037
+release10,"modeled gain and cost in full (6.4 t CO2, 3 USD), never zero",38.8,0.14
+release10,no rotting of cut climbers,35.2,0.18
+release,no rotting of cut climbers,87.2,0.011
+release10,monitoring 0.3 a hectare-year,57.9,0.19
+release,no monitoring charge (breaks the rule),148,0.05
+release,monitoring 0.3 a hectare-year,172,0.027
+tidal,owner paid nothing,196,0
+tidal,success 0.85,204,0
+tidal,"cost 1,000 a hectare",212,0
+grazing,chance of no gain 0.25,77.7,0.03
+grazing,no lost grazing (breaks the rule),77.1,0.1
+liana,"gain (t C/ha/y) needed for 20 USD, other inputs central, no failures",1.15,
+tidal,"gain (t C/ha/y) needed for 20 USD, other inputs central, no failures",13.8,

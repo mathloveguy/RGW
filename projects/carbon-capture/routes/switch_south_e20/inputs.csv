@@ -1,0 +1,87 @@
+route,input,form,a,b,c,tag
+liana,ovh,triangular low/mode/high,0.1,0.2,0.45,A
+liana,leak,triangular low/mode/high,0,0.05,0.2,A
+liana,h,lognormal median / 95th:5th / cap,0.015,9,0.2,A
+liana,cost,triangular low/mode/high,70,120,250,"D on S: 140-330 for the treatment, which was two cuttings; top A, for the per-cutting reading and U RM350 in 2008"
+liana,mrv,triangular low/mode/high,1,3,8,A
+liana,rate,lognormal median / 95th:5th / cap,1.0,4,1.8,"A on S 1.31 at the site, S 2.43 for 3 y in Panama"
+liana,dur,triangular low/mode/high,7,12,20,A on S
+liana,dead,triangular low/mode/high,0.5,2,5,A
+liana,keep,triangular low/mode/high,0.5,0.85,1.0,A
+liana,s,triangular low/mode/high,0,0.05,0.3,A
+liana,chance of no gain,weight,0.15,,,A
+liana,chance refused before work,weight,0.1,,,A
+liana,chance of collapse (10 %/y extra loss from a random year),weight,0.1,,,A
+release,ovh,triangular low/mode/high,0.1,0.2,0.45,A
+release,leak,triangular low/mode/high,0,0.05,0.2,A
+release,h,lognormal median / 95th:5th / cap,0.015,9,0.2,A
+release,cost,triangular low/mode/high,1.5,5,20,U: 1.5 model
+release,mrv,triangular low/mode/high,0.3,1,4,A
+release,gain,lognormal median / 95th:5th / cap,2.5,5,6,A on U 3.2 model
+release,rot,triangular low/mode/high,0.1,0.65,1.5,"A: t CO2/ha in the cut climbers, about 0.13 a tree"
+release,s,triangular low/mode/high,0,0.05,0.3,A
+release,chance of no gain,weight,0.15,,,A
+release,chance refused before work,weight,0.1,,,A
+release,chance of collapse (10 %/y extra loss from a random year),weight,0.1,,,A
+sabah_once,ovh,triangular low/mode/high,0.1,0.2,0.45,A
+sabah_once,leak,triangular low/mode/high,0,0.05,0.2,A
+sabah_once,h,lognormal median / 95th:5th / cap,0.015,9,0.2,A
+sabah_once,cost,triangular low/mode/high,70,120,250,as liana
+sabah_once,mrv,triangular low/mode/high,1,3,8,A
+sabah_once,rate,lognormal median / 95th:5th / cap,0.85,4,1.6,"A: liana less 15 %; S meta-analysis, biomass effect 18 % larger per repeat"
+sabah_once,dur,triangular low/mode/high,5,10,18,A
+sabah_once,dead,triangular low/mode/high,0.5,2,5,A
+sabah_once,keep,triangular low/mode/high,0.5,0.85,1.0,A
+sabah_once,s,triangular low/mode/high,0,0.05,0.3,A
+sabah_once,chance of no gain,weight,0.15,,,A
+sabah_once,chance refused before work,weight,0.1,,,A
+sabah_once,chance of collapse (10 %/y extra loss from a random year),weight,0.1,,,A
+liana_once,ovh,triangular low/mode/high,0.1,0.2,0.45,A
+liana_once,leak,triangular low/mode/high,0,0.05,0.2,A
+liana_once,h,lognormal median / 95th:5th / cap,0.02,9,0.2,A
+liana_once,cost,triangular low/mode/high,30,80,165,"D on S: 23.6 person-hours/ha, 15 USD/ha about 2000; wages and supervision today A"
+liana_once,mrv,triangular low/mode/high,1,3,8,A
+liana_once,rate,lognormal median / 95th:5th / cap,0.8,5,1.8,A: no gain measured at the cost site
+liana_once,dur,triangular low/mode/high,5,10,18,A: 22 % of stumps resprout (S)
+liana_once,dead,triangular low/mode/high,1,3,7,A
+liana_once,keep,triangular low/mode/high,0.5,0.85,1.0,A
+liana_once,s,triangular low/mode/high,0,0.05,0.3,A
+liana_once,chance of no gain,weight,0.2,,,A
+liana_once,chance refused before work,weight,0.1,,,A
+liana_once,chance of collapse (10 %/y extra loss from a random year),weight,0.1,,,A
+release10,ovh,triangular low/mode/high,0.1,0.2,0.45,A
+release10,leak,triangular low/mode/high,0,0.05,0.2,A
+release10,h,lognormal median / 95th:5th / cap,0.015,9,0.2,A
+release10,cost,triangular low/mode/high,2.5,7,20,A on U 0.11-0.30 a tree direct
+release10,mrv,triangular low/mode/high,0.3,1,4,A
+release10,gain,lognormal median / 95th:5th / cap,5,5,12,A on U 3.2 model for 5 trees
+release10,rot,triangular low/mode/high,0.2,1.3,3,"A: t CO2/ha in the cut climbers, about 0.13 a tree"
+release10,s,triangular low/mode/high,0,0.05,0.3,A
+release10,chance of no gain,weight,0.15,,,A
+release10,chance refused before work,weight,0.1,,,A
+release10,chance of collapse (10 %/y extra loss from a random year),weight,0.1,,,A
+tidal,ovh,triangular low/mode/high,0.1,0.2,0.45,A
+tidal,leak,triangular low/mode/high,0,0.1,0.4,A
+tidal,h,lognormal median / 95th:5th / cap,0.015,9,0.2,A
+tidal,cost,triangular low/mode/high,800,1500,3900,U: 1000; 1640-3900
+tidal,rent,triangular low/mode/high,0,50,300,A
+tidal,upkeep,triangular low/mode/high,5,15,40,A
+tidal,mrv,triangular low/mode/high,3,8,20,A
+tidal,rate,lognormal median / 95th:5th / cap,2.0,4,4.0,D on U 30.6 t C at 15 y
+tidal,success,triangular low/mode/high,0.3,0.6,0.85,A
+tidal,s,triangular low/mode/high,0.1,0.35,0.7,A
+tidal,ch4,triangular low/mode/high,0,0.4,1.5,A
+tidal,chance of no gain,weight,0.0,,,A
+tidal,chance refused before work,weight,0.2,,,A
+tidal,chance of collapse (10 %/y extra loss from a random year),weight,0.1,,,A
+grazing,ovh,triangular low/mode/high,0.1,0.2,0.45,A
+grazing,leak,triangular low/mode/high,0.1,0.3,0.6,A
+grazing,h,lognormal median / 95th:5th / cap,0.015,9,0.2,A
+grazing,cost,triangular low/mode/high,5,20,60,A
+grazing,rent,triangular low/mode/high,2,6,15,A
+grazing,mrv,triangular low/mode/high,0.3,1,3,A
+grazing,rate,lognormal median / 95th:5th / cap,0.25,6,0.6,A on S 1-2 t CO2 guide (U)
+grazing,s,triangular low/mode/high,0.1,0.4,0.8,A
+grazing,chance of no gain,weight,0.75,,,A
+grazing,chance refused before work,weight,0.05,,,A
+grazing,chance of collapse (10 %/y extra loss from a random year),weight,0.15,,,A
