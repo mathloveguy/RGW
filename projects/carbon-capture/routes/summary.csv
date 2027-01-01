@@ -65,6 +65,7 @@ iron/macronutrient,9,7,4.71,25,25,1,0,"B (100 years, claimed); B (model)",2002; 
 iron_design_e20,12,9,121,275,92.6,0,0,"A reading, unproven; B",2025,0,reproduced,12,121,92.6,0,0
 jurua_area_e20,2,2,44.9,48.25,27.7,0,0,C,2025,0,reproduced,2,44.9,27.7,0,0
 korea,6,5,16,55,7.1,0,0,A,mixed,0,reproduced,4,55,42,0,0
+korea_sites_t3,21,7,702.6,2251.3,17,0,0,A,2025,0,reproduced,21,702.6,17,0,0
 korea_t3,19,6,572,1255,125,0,0,A,2025,0,reproduced,19,572,125,0,0
 levers,12,12,34.5,171.55,34.5,0,0,A,mixed 2009-2026,0,reproduced,0,,,0,0
 levers/contactor,3,0,,,,0,0,,mixed 2014-2026,0,reproduced,3,,,0,0
