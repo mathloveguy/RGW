@@ -1,0 +1,10 @@
+case,start_usd_per_t_y,mature_usd_per_t_y,learning_per_doubling,doublings,plants_of_500kt
+CG from a STRATOS copy at Ordos prices,2340,727,0.05,22.8,8000000
+CG from a STRATOS copy at Ordos prices,2340,727,0.08,14,18300
+CG from a STRATOS copy at Ordos prices,2340,727,0.15,7.19,160
+IG from a STRATOS copy at Indian prices,2880,895,0.05,22.8,8000000
+IG from a STRATOS copy at Indian prices,2880,895,0.08,14,18300
+IG from a STRATOS copy at Indian prices,2880,895,0.15,7.19,160
+"CF from today's sorbent plant (3,300 $/t-y, baseline_t3) at Ordos prices",2140,522,0.05,27.6,219000000
+"CF from today's sorbent plant (3,300 $/t-y, baseline_t3) at Ordos prices",2140,522,0.08,17,140000
+"CF from today's sorbent plant (3,300 $/t-y, baseline_t3) at Ordos prices",2140,522,0.15,8.7,457

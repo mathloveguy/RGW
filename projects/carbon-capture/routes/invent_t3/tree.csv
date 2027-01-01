@@ -1,0 +1,41 @@
+case,line,usd_per_net_t
+physics and bought goods only,"resin sheets, first fill and frames",0.687
+physics and bought goods only,covers and sprays (release),0.186
+physics and bought goods only,upkeep,0
+physics and bought goods only,sheets replaced,0.668
+physics and bought goods only,water,2.16
+physics and bought goods only,"pipes, blowers and their power (store)",5.81
+physics and bought goods only,other power,0.103
+physics and bought goods only,staff,0
+physics and bought goods only,"monitoring, fees",0
+physics and bought goods only,TOTAL,9.62
+"floor, every line at its best price","resin sheets, first fill and frames",0.721
+"floor, every line at its best price",covers and sprays (release),0.195
+"floor, every line at its best price",upkeep,0.244
+"floor, every line at its best price",sheets replaced,0.668
+"floor, every line at its best price",water,2.16
+"floor, every line at its best price","pipes, blowers and their power (store)",5.81
+"floor, every line at its best price",other power,0.103
+"floor, every line at its best price",staff,2.06
+"floor, every line at its best price","monitoring, fees",1.96
+"floor, every line at its best price",TOTAL,13.9
+"all three exist and work, mature","resin sheets, first fill and frames",22.1
+"all three exist and work, mature",covers and sprays (release),8.49
+"all three exist and work, mature",upkeep,16.3
+"all three exist and work, mature",sheets replaced,31.5
+"all three exist and work, mature",water,16.1
+"all three exist and work, mature","pipes, blowers and their power (store)",118
+"all three exist and work, mature",other power,1.45
+"all three exist and work, mature",staff,16.1
+"all three exist and work, mature","monitoring, fees",4.3
+"all three exist and work, mature",TOTAL,234
+"all three exist and work, first plant","resin sheets, first fill and frames",101
+"all three exist and work, first plant",covers and sprays (release),52.6
+"all three exist and work, first plant",upkeep,103
+"all three exist and work, first plant",sheets replaced,118
+"all three exist and work, first plant",water,47.7
+"all three exist and work, first plant","pipes, blowers and their power (store)",210
+"all three exist and work, first plant",other power,4.09
+"all three exist and work, first plant",staff,34.1
+"all three exist and work, first plant","monitoring, fees",13.6
+"all three exist and work, first plant",TOTAL,684

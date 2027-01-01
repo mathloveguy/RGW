@@ -1,0 +1,7 @@
+composite,place,C0,target,floor,floor_pct,works_mature,works_mature_pct,expected_mature_all_work,expected_mature_all_work_pct,expected_mature_chances_counted,expected_mature_chances_counted_pct,works_first,works_first_pct,expected_first,expected_first_pct,mature_p10_price_ok,mature_p90_price_fails
+C1 iceland,"Hellisheidi, Iceland",919,27.6,24.2,2.63,215,23.4,342,37.3,354,38.5,374,40.7,1370,149,247,480
+C1 kenya,"Olkaria, Kenya",898,26.9,29.6,3.3,245,27.2,394,43.9,431,47.9,419,46.6,1580,176,288,546
+C2 ordos,"Ordos, Inner Mongolia",661,19.8,30.8,4.67,200,30.4,289,43.8,296,44.8,471,71.3,1340,203,210,421
+C3 permian,"Ector County, Texas",617,18.5,26.8,4.34,146,23.6,193,31.3,203,32.9,438,71,1070,174,144,272
+C3 oman,Interior Oman,573,17.2,31.9,5.56,190,33.1,259,45.2,280,48.8,492,85.8,1230,215,202,351
+C4 oman,Interior Oman,573,17.2,32.9,5.74,261,45.6,449,78.4,349,60.9,422,73.7,1350,236,,

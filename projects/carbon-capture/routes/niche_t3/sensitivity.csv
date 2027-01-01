@@ -1,0 +1,17 @@
+extra_uptake_t_per_t,what_it_is,handling_usd_per_t_ash,works_usd,pct_of_659
+0.015,gain measured when Estonian ash was mixed weekly in the laboratory,0.5,160.3,24.3
+0.015,gain measured when Estonian ash was mixed weekly in the laboratory,1.5,231.9,35.2
+0.015,gain measured when Estonian ash was mixed weekly in the laboratory,3.0,339.5,51.5
+0.015,gain measured when Estonian ash was mixed weekly in the laboratory,5.0,482.8,73.3
+0.025,half the unverified free lime,0.5,97.8,14.8
+0.025,half the unverified free lime,1.5,140.8,21.4
+0.025,half the unverified free lime,3.0,205.3,31.2
+0.025,half the unverified free lime,5.0,291.3,44.2
+0.05,"all the unverified free lime, the first result's value",0.5,50.9,7.7
+0.05,"all the unverified free lime, the first result's value",1.5,72.4,11.0
+0.05,"all the unverified free lime, the first result's value",3.0,104.6,15.9
+0.05,"all the unverified free lime, the first result's value",5.0,147.7,22.4
+0.12,"first result's floor; beyond free lime, seen only under CO2 pressure",0.5,23.5,3.6
+0.12,"first result's floor; beyond free lime, seen only under CO2 pressure",1.5,32.5,4.9
+0.12,"first result's floor; beyond free lime, seen only under CO2 pressure",3.0,45.9,7.0
+0.12,"first result's floor; beyond free lime, seen only under CO2 pressure",5.0,63.9,9.7

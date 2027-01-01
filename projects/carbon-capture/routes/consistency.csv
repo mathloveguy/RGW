@@ -536,3 +536,63 @@ Summary table row: norway (floor / works / expected),USD/net t,target3/situation
 Summary table row: oman (floor / works / expected),USD/net t,target3/situations.csv,53/337/1300,desert_t3/ratios.csv,53/337/1300,53/337/1300,desert_t3,agree,Percentages in target3 are recomputed on the common current cost
 Summary table row: korea (floor / works / expected),USD/net t,target3/situations.csv,195/1160/473/1400/572,korea_t3/ratios.csv,195/1160/473/1400/572,195/1160/473/1400/572,korea_t3,agree,Percentages in target3 are recomputed on the common current cost
 Summary table row: mount_keith_tailings (floor / works / expected),USD/net t,target3/situations.csv,24.7/83/132,mineral_t3/ratios.csv,24.7/83/132,24.7/83/132,mineral_t3,agree,Percentages in target3 are recomputed on the common current cost
+Current cost C0: Ordos Basin,USD/net t,china_t3,"661 (hydroxide, 500,000 t/y)",baseline_t3/common_c0.csv,"788 (solid sorbent, 50,000 t/y)",661,china_t3,differ-explained,Different plant type and size. Building factor is 0.65 in both; cold cuts hydroxide output but not the sorbent's; gas $9 against site low-carbon heat. The lower of two as-designed figures is used; common_c0.csv not edited
+Current cost C0: Texas,USD/net t,china_t3,617,baseline_t3/common_c0.csv,617,617,baseline_t3,agree,
+Current cost C0: Gujarat,USD/net t,china_t3,604,baseline_t3/common_c0.csv,not listed,604,china_t3,differ-explained,Place not in the common table; same model at local prices
+Current cost C0: Iceland,USD/net t,combo_t3,919,baseline_t3/common_c0.csv,919,919,baseline_t3,agree,
+Current cost C0: Kenya,USD/net t,combo_t3,898,baseline_t3/common_c0.csv,898,898,baseline_t3,agree,
+Current cost C0: Texas,USD/net t,combo_t3,617,baseline_t3/common_c0.csv,617,617,baseline_t3,agree,
+Current cost C0: Oman,USD/net t,combo_t3,573,baseline_t3/common_c0.csv,573,573,baseline_t3,agree,
+"Current cost C0: Ordos, composite",USD/net t,combo_t3,661,baseline_t3/common_c0.csv,788,661,china_t3,differ-explained,combo_t3 says 788 is a sorbent plant and takes the harder 661
+Current cost C0: Mount Keith,USD/net t,invent_t3,607,baseline_t3/common_c0.csv,607,607,baseline_t3,agree,
+Current cost C0: Oman,USD/net t,invent_t3,573,baseline_t3/common_c0.csv,573,573,baseline_t3,agree,
+"Composite's single: Texas hub, mature works / expected",USD/net t,combo_t3,199 / 236,gulf_t3,199 / 236,199 / 236,gulf_t3,agree,
+"Composite's single: Texas hub, first works / expected",USD/net t,combo_t3,507 / 809,gulf_t3,507 / 809,507 / 809,gulf_t3,agree,
+"Composite's single: Iceland tower, mature works / expected",USD/net t,combo_t3,236 / 333,geo_basalt_t3,236 / 333,236 / 333,geo_basalt_t3,agree,
+"Composite's single: Kenya tower, mature works / expected",USD/net t,combo_t3,283 / 401,geo_basalt_t3,283 / 401,283 / 401,geo_basalt_t3,agree,
+"Composite's single: wet nets, mature works / expected",USD/net t,combo_t3,212 / 351,spec_t3,212 / 351,212 / 351,spec_t3,agree,
+"Composite's single: Ordos modules, mature works / expected",USD/net t,combo_t3,231 / 287,china_t3,231 / 287,231 / 287,china_t3,agree,
+"Composite's single: desert sheets, works / first expected",USD/net t,combo_t3,"337 / 1,300",desert_t3,"337 / 1,300","337 / 1,300",desert_t3,agree,
+Desert sheets mature expected,USD/net t,combo_t3,535,desert_t3,not published,not published,desert_t3,differ-explained,combo_t3 runs desert_t3's mature draws itself and says so in its check table
+Allowed plant at 3 percent: Texas,USD per yearly t,combo_t3,43,limits_t3,43,43,limits_t3,agree,
+Allowed plant at 3 percent: Iceland,USD per yearly t,combo_t3,126,limits_t3,126,126,limits_t3,agree,
+Invention machine against plain tilled tailings,USD/net t,invent_t3,"234 (mature, works)",mineral_t3,83,83,mineral_t3,differ-explained,invent_t3 says plain tilling is far cheaper; different designs
+Tilled tailings figures as quoted,USD/net t,invent_t3,25 floor; 83; 132,mineral_t3,24.7; 83; 132,24.7; 83; 132,mineral_t3,agree,
+"Moisture-swing sheets, Oman / Mount Keith",USD/net t,invent_t3,234 (sheets over tailings),desert_t3,337 (sheets into rock),337 (desert design),desert_t3,differ-explained,Different design: three inventions that do not exist are assumed
+Factors for the three inventions,times cheaper,invent_t3,25 / 8.5 / 6,roadmap_t3,49 / 35 / 13,together 26-35 times,roadmap_t3,differ-explained,invent_t3 says the split is judged; together 26-35 times
+Design sheet: Iceland works mature pct,%,roadmap_t3,23.1,spec_t3,212/919 = 23.1,212/919 = 23.1,spec_t3,agree,
+Design sheet: Iceland expected mature pct,%,roadmap_t3,38.2,spec_t3,351/919 = 38.2,351/919 = 38.2,spec_t3,agree,
+Design sheet: Texas works mature pct,%,roadmap_t3,32.3,gulf_t3,199/617 = 32.3,199/617 = 32.3,gulf_t3,agree,
+Design sheet: Texas expected first pct,%,roadmap_t3,131.1,gulf_t3,809/617 = 131.1,809/617 = 131.1,gulf_t3,agree,
+Design sheet: Korea works mature pct,%,roadmap_t3,48.9,korea_t3,473/969 = 48.8,473/969 = 48.8,korea_t3,agree,Rounding
+Design sheet: Korea expected mature pct,%,roadmap_t3,59.1,korea_t3,572/969 = 59.0,572/969 = 59.0,korea_t3,agree,Rounding
+Design sheet: Quebec works mature pct,%,roadmap_t3,35.8,cold_wind_t3,"362/1,010 = 35.8","362/1,010 = 35.8",cold_wind_t3,agree,
+Design sheet: Gulf desert works mature pct,%,roadmap_t3,60.1,desert_t3,330/549 = 60.1,330/549 = 60.1,desert_t3,agree,
+Design sheet: Mount Keith tailings works pct,%,roadmap_t3,20.0,mineral_t3,83/415 = 20.0,83/415 = 20.0,mineral_t3,agree,
+Design sheet: Halifax works pct,%,roadmap_t3,70.2,ocean_t3,340/484 = 70.2,340/484 = 70.2,ocean_t3,agree,
+Context row: Marquis,USD/net t,wider_t3,47.2,ferment_site_e20,47.2,47.2,ferment_site_e20,agree,
+Context row: ADM next tonne,USD/net t,wider_t3,28.8,spare_e20,28.8,28.8,spare_e20,agree,Partial cost; not an average
+Context row: ADM every cost,USD/net t,wider_t3,66.6,spare_e20,66.6,66.6,spare_e20,agree,
+Context row: savanna with gate,USD/net t,wider_t3,38,fire_gate_e20,38,38,fire_gate_e20,agree,
+Context row: savanna without gate,USD/net t,wider_t3,46.4,fire_evidence_e20,46,46,fire_evidence_e20,agree,
+Context row: far-west regrowth,USD/net t,wider_t3,44.9,jurua_area_e20,45,45,jurua_area_e20,agree,
+"Mount Keith tailings, works / expected",USD/net t,redteam_t3,83 / 132,mineral_t3,83 / 132,83 / 132,mineral_t3,agree,
+"Mount Keith tailings, works / expected",USD/net t,niche_t3,83 / 132,mineral_t3,83 / 132,83 / 132,mineral_t3,agree,
+"Mount Keith tailings, works / expected pct of 415",%,roadmap_t3,20 / 32,mineral_t3,20 / 32,20 / 32,mineral_t3,agree,
+"Mount Keith tailings, works cost as quoted",USD/net t,invent_t3,83,mineral_t3,83,83,mineral_t3,agree,
+Mount Keith baseline: modeled present practice,USD/net t,redteam_t3,415,mineral_t3,415,415,mineral_t3,agree,redteam_t3 labels it
+Mount Keith baseline: modeled present practice,USD/net t,roadmap_t3,415,mineral_t3,415,415,mineral_t3,agree,roadmap_t3 now carries a dated line labelling it modeled present practice; its sheet rows are unchanged
+Mount Keith baseline: machine there,USD/net t,mineral_t3,607,invent_t3,607,607,baseline_t3,agree,
+Mount Keith baseline: machine there with CO2 piping,USD/net t,redteam_t3,662 (634-867; context),mineral_t3,607,607; 662 as context,redteam_t3,differ-explained,redteam_t3 adds about 600 km of pipe because 607 uses Moomba's storage chain
+"Mount Keith baseline: machine there with piping, as quoted",USD/net t,niche_t3,about 662 (13 / 20%),redteam_t3,662,662 as context,redteam_t3,agree,
+Mount Keith baseline: machine against present practice,USD/net t,mineral_t3,607 (14 / 22%),redteam_t3,415 (20 / 32%),415 carried,mineral_t3,differ-explained,Two different comparisons; the own-route one is carried
+Mount Keith tonnage if it works,net t/y,niche_t3,"25,400",redteam_t3,"25,400","25,400",redteam_t3,agree,
+"Mount Keith tonnage, floor case",net t/y,niche_t3,"47,300",mineral_t3,"47,000","about 47,000",mineral_t3,agree,
+Mount Keith tonnage: floor case against if it works,net t/y,redteam_t3,"25,400 if it works",target3,"47,000 (floor case, labelled)","25,400 if it works",redteam_t3,differ-explained,"Different cases; redteam_t3 asks for the 25,400 size beside the ratios"
+"Brazilian basalt fines, floor / works / expected",USD/net t,niche_t3,18 / 150 / 218,mineral_t3,18 / 150 / 218,18 / 150 / 218,mineral_t3,agree,
+"Qingzhen idle lime, floor / works / expected",USD/net t,niche_t3,17 / 129 / 352,idle_lime_e20,17 / 129 / 352,352 (707 on checker odds),idle_lime_e20,agree,
+"Dangjin slag, floor / works / expected",USD/net t,niche_t3,39 / 168 / 604,pruned_e20,39 best; 168 central; 604,604,pruned_e20,agree,
+Qingzhen percent of machine,%,niche_t3,20 / 53 (of 661),china_t3,661,20 / 53,niche_t3,differ-explained,niche_t3 moved from 788 to the checked 661
+"Norway sea rock, wait not charged, mature",USD/net t,redteam_t3,53 / 63,rock_sea_t3,52.7 / 63.4 (no_waiting.csv),101 / 113 with the wait,rock_sea_t3,agree,
+"Norway sea rock, wait charged against not",%,redteam_t3,6.6 / 7.9,rock_sea_t3,13 / 14,13 / 14,rock_sea_t3,differ-explained,redteam_t3: the study charges the wait; uncharged is context only
+Dunite as road gravel against sea rock,USD/net t,redteam_t3,189 / 245 (689 borrowed),rock_sea_t3,101 / 113,101 / 113 sea; 189 / 245 gravel,rock_sea_t3,differ-explained,Different design; redteam_t3 cuts the lab rate to 40% as the sea-rock note does; gravel not established

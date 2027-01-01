@@ -1,0 +1,12 @@
+case,design,place,named_site,floor_usd,works_usd,expected_usd,floor_net_t_per_yr,works_net_t_per_yr,works_net_t_times_share_operating,c0_usd,target_3pct_usd,floor_pct_c0,works_pct_c0,expected_pct_c0,expected_pct_c0_low,uptake_needed_for_3pct,uptake_assumed_works,share_of_draws_operating,stop_rule_or_source
+K,Kosovo B and A lignite ash into thin turned lifts before burial,"Obiliq, Kosovo",yes,15.3,231.9,252.5,36750,10462,1314,659,19.8,2.3,35.2,38.3,58.3,0.217,0.015,0.126,200
+M,Mae Moh unsold lignite fly ash in thin turned lifts,"Mae Moh, Thailand",yes,25.1,275.2,451.7,14550,5400,929,566,17.0,4.4,48.6,79.8,79.8,0.251,0.012,0.172,400
+R,"Raglan filtered nickel tailings, surface turned","Raglan mine, Nunavik, Quebec",yes,46.1,504.5,831.8,10640,3696,854,1010,30.3,4.6,50.0,82.4,135.0,0.057,0.003,0.231,800
+W,Ladle furnace (white) slag fines on a turned pad,no named site,no,14.7,188.2,339.1,5820,2760,962,617,18.5,2.4,30.5,55.0,61.4,1.27,0.1,0.348,400
+carried,Nickel tailings tilled (idle mine),"Mount Keith, Australia",yes,24.7,83,132,,,,607,18.2,4.1,13.7,21.7,,,,,"mineral_t3; 47,300 t a year is the floor case, 25,400 if it works"
+carried,Crushed-basalt quarry fines on farms,"Sao Paulo state, Brazil",yes,18.2,150,218,,,,623,18.7,2.9,24.1,35.0,,,,,mineral_t3; C0 is its machine in the same place
+carried,Oil-shale ash worked in place,"Narva, Estonia",yes,36,370,623,,,,659,19.8,5.5,56.1,94.5,,,,,"replication/ash (36 best, 370 central); pruned_e20 (623 expected, coarse)"
+carried,Idle waste-lime heap spread once,"Qingzhen, China",yes,17,129,352,,,,661,19.8,2.6,19.5,53.3,,,,,idle_lime_e20; C0 is Ordos as checked in china_t3 (788 in baseline_t3); no figure for Guizhou
+carried,Steel slag in station cooling water,"Dangjin, Korea",yes,,168,604,,,,969,29.1,,17.3,62.3,,,,,replication/reconcile_slag; pruned_e20
+carried,Steel slag turned while ageing,Korean yards,yes,,,1740,,,,969,29.1,,,179.6,,,,,pruned_e20
+carried,Red mud farmed,"Yeongam, Korea",yes,,,1790,,,,969,29.1,,,184.7,,,,,pruned_e20

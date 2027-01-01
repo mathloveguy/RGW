@@ -1,0 +1,16 @@
+key,url,what_was_read,date_opened,status
+mk_wiki,https://en.wikipedia.org/wiki/Mount_Keith_Mine,"coordinates 27.213 S 120.552 E; suspended since October 2024; review in February 2027",2027-01-01,opened (page tool)
+bhp_kambalda,https://www.bhp.com/news/media-centre/releases/2026/10/bhp-kambalda-nickel-concentrator,"remaining Western Australian nickel assets still suspended, October 2026",2027-01-01,search summary only
+rlb2026,https://www.rlb.com/wp-content/uploads/sites/1/2026/01/2026-RLB-Rider-Digest_Perth_Digital_2.pdf,"Regional Indices, fourth quarter 2025: Perth 100, Kalgoorlie 155, Geraldton 130; urban commercial buildings only",2027-01-01,opened
+figurenz,https://figure.nz/chart/Cr1tPqLVfnpTm4Hd,"Southland region 3,671.5 km unsealed, 30 June 2024; the district's 2,959.1 km came from the search summary only",2027-01-01,opened (page tool)
+timaru,https://www.timaru.govt.nz/services/roads-parking-and-transport/roads/livingonanunsealedroad,"750 km unsealed; about 35,000 cubic metres of gravel a year",2027-01-01,could_not_open (403); search summary only
+trnews,https://onlinepubs.trb.org/Onlinepubs/trnews/tr-news-60-02.pdf,"about 15 t of stone per km a year on US unsealed roads",2027-01-01,search summary only
+aut_nz,https://ojs.aut.ac.nz/rangahau-aranga/article/download/120/90,"student review proposing olivine on New Zealand unsealed roads, about 100,000 t CO2 a year",2027-01-01,could_not_open (403); search summary only
+greenhills,https://www.mindat.org/loc-300021.html,"dunite quarry at Greenhills near Bluff; no output or price found",2027-01-01,search summary only
+bnews,https://www.bnews.com.br/noticias/bnews-agro/vendas-de-po-de-rocha-aumentam-apos-anos-em-crise-saiba-mais.html,"trade body expects about 2 Mt of rock dust sold in Brazil in 2025",2027-01-01,could_not_open (403); search summary only
+cre2024,https://CRE.fr/fileadmin/Documents/Deliberations/2024/240328_2024-65_Couts_marginaux_ZNI.pdf,"Reunion generation about 267 euro per MWh in 2022; variable cost 180 projected for 2028",2027-01-01,search summary only
+co2crc_nsw,https://www.parliament.nsw.gov.au/ladocs/other/8271/Answers%20to%20questions%20taken%20on%20notice-%20CO2CRC.PDF,"Australian pipeline estimates of A$10 to A$32 a tonne; tonnage not seen",2027-01-01,could_not_open (403); search summary only
+fs_bndes,https://carbon-pulse.com/466546/?site=cpp,"development bank support for the Lucas do Rio Verde project, December 2025; no sign that injection has started",2027-01-01,search summary only
+check_mk_wiki,https://en.wikipedia.org/wiki/Mount_Keith_Mine,"checker: closure announced for October 2024, care and maintenance, review February 2027, coordinates agree",2027-01-01,opened (page tool)
+check_rlb,https://www.rlb.com/wp-content/uploads/sites/1/2026/01/2026-RLB-Rider-Digest_Perth_Digital_2.pdf,"checker: regional-index page says urban precincts and larger commercial projects only, remote locations need special consideration; the three index numbers were not re-read",2027-01-01,opened (PDF text)
+check_netl,https://netl.doe.gov/sites/default/files/netl-file/23CM_CDR31_Dietsch.pdf,"checker: East Mesa heat, Buttonwillow store, 361 miles, truck 126-247 and rail 154 $ per net t; pipeline figure not re-read",2027-01-01,opened (PDF text)

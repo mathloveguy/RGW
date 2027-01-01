@@ -1,0 +1,11 @@
+case,usd_per_net_t,p10,median,p90,pct_of_todays_cost
+"(i) all three exist, mature",304,169,264,486,50.1
+"(i) all three exist, first plant",701,410,998,none,115
+"(ii) tests first, build only if all pass, mature",401,,,,66.1
+"(ii) tests first, build only if all pass, one first plant of 0.02 Mt a year for 10 years",1140,,,,187
+(ii) first plant built without testing,16000,,,,2640
+"(ii) what the place would pay on average: this design if it can be made, today's machine if not",594,,,,97.8
+"Oman (i) all three exist, mature",203,146,196,271,35.4
+"Oman (i) all three exist, first plant",659,410,877,none,115
+"Oman (ii) tests first, mature, 0.5 Mt a year for 25 years",210,,,,36.6
+"Oman (ii) tests first, one first plant",1100,,,,191

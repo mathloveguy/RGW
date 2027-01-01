@@ -1,0 +1,5 @@
+situation,place,class,current_cost_usd_per_net_t,current_cost_low,current_cost_basis,target_usd_per_net_t,design,maturity,floor,if_it_works,expected,ratio_floor,ratio_works,ratio_expected,meets_if_it_works,meets_expected,main_limit
+K,"Obiliq, Kosovo",A,659,433,"Niederaussem, Germany, kept as the reference; Kosovo model in kosovo_c0.csv",19.8,Kosovo B and A lignite ash into thin turned lifts before burial,first project,15.3,231.9,252.5,0.0232,0.352,0.3831,no,no,extra uptake per tonne handled
+M,"Mae Moh, Thailand",A,566,566,"humid-tropics model, low end (no Thai value)",17.0,Mae Moh unsold lignite fly ash in thin turned lifts,first project,25.1,275.2,451.7,0.0443,0.4861,0.798,no,no,extra uptake per tonne handled
+R,"Raglan mine, Nunavik, Quebec",A,1010,616,Quebec (Becancour) model; Arctic site not modeled,30.3,"Raglan filtered nickel tailings, surface turned",first project,46.1,504.5,831.8,0.0457,0.4995,0.8236,no,no,extra uptake per tonne handled
+W,no named site,A,617,552,"Ector County machine, for scale only",18.5,Ladle furnace (white) slag fines on a turned pad,first project,14.7,188.2,339.1,0.0239,0.3051,0.5496,no,no,extra uptake per tonne handled

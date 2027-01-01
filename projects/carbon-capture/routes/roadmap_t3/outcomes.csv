@@ -1,0 +1,44 @@
+key,measurement,input,outcome,chance,input_value,expected_mature_usd,pct_of_C0_mature,expected_first_usd_if_step_works,pct_of_C0_first,best_pct_available_after
+iceland,"wet nets, 100 t a year, with release unit","installed plant, $ per yearly t (mature)",good,0.200,966,307,33.4,411,44.7,33.4
+iceland,"wet nets, 100 t a year, with release unit","installed plant, $ per yearly t (mature)",middle,0.200,1210,346,37.6,492,53.6,37.6
+iceland,"wet nets, 100 t a year, with release unit","installed plant, $ per yearly t (mature)",bad,0.200,1540,402,43.7,613,66.7,40.7
+iceland,"wet nets, 100 t a year, with release unit","installed plant, $ per yearly t (mature)",step fails or is refused,0.400,,no removal,no removal,no removal,no removal,40.7
+texas,one year of stored tonnes and audited cost at the built plant,share of design output,good,0.175,0.8,208,33.6,527,85.4,33.6
+texas,one year of stored tonnes and audited cost at the built plant,share of design output,middle,0.577,0.639,236,38.2,762,123.5,38.2
+texas,one year of stored tonnes and audited cost at the built plant,share of design output,bad,0.098,0.45,270,43.8,1230,199.6,43.8
+texas,one year of stored tonnes and audited cost at the built plant,share of design output,step fails or is refused,0.150,,no removal,no removal,no removal,no removal,53.5
+korea,appraise and price one offshore store,"transport and storage, $ per t stored (mature)",good,0.167,96.5,523,53.9,1340,138.3,53.9
+korea,appraise and price one offshore store,"transport and storage, $ per t stored (mature)",middle,0.167,126,567,58.5,1390,143.8,58.5
+korea,appraise and price one offshore store,"transport and storage, $ per t stored (mature)",bad,0.167,166,625,64.5,1460,150.8,64.5
+korea,appraise and price one offshore store,"transport and storage, $ per t stored (mature)",step fails or is refused,0.500,,no removal,no removal,no removal,no removal,100.0
+cold,a wind-fed contactor with release unit through two winters,"installed contactor, $ per yearly t (mature)",good,0.150,656,455,45.0,938,92.9,45.0
+cold,a wind-fed contactor with release unit through two winters,"installed contactor, $ per yearly t (mature)",middle,0.150,893,502,49.7,1070,106.0,49.7
+cold,a wind-fed contactor with release unit through two winters,"installed contactor, $ per yearly t (mature)",bad,0.150,1190,562,55.6,1240,122.6,55.1
+cold,a wind-fed contactor with release unit through two winters,"installed contactor, $ per yearly t (mature)",step fails or is refused,0.550,,no removal,no removal,no removal,no removal,55.1
+desert,"outdoor magnesia beds, wetted, four seasons","CO2 taken up, kg per m2 of bed a year",good,0.167,47.7,310,56.4,387,70.5,56.4
+desert,"outdoor magnesia beds, wetted, four seasons","CO2 taken up, kg per m2 of bed a year",middle,0.167,19.7,466,84.8,581,105.8,84.8
+desert,"outdoor magnesia beds, wetted, four seasons","CO2 taken up, kg per m2 of bed a year",bad,0.167,9.72,737,134.2,919,167.3,100.0
+desert,"outdoor magnesia beds, wetted, four seasons","CO2 taken up, kg per m2 of bed a year",step fails or is refused,0.500,,no removal,no removal,no removal,no removal,100.0
+tropics,"basalt plots on tropical farmland, drainage water followed",net t CO2 per t of rock,good,0.210,0.164,160,38.2,160,38.2,38.2
+tropics,"basalt plots on tropical farmland, drainage water followed",net t CO2 per t of rock,middle,0.210,0.123,204,48.6,204,48.6,48.6
+tropics,"basalt plots on tropical farmland, drainage water followed",net t CO2 per t of rock,bad,0.210,0.0834,286,68.2,286,68.2,68.2
+tropics,"basalt plots on tropical farmland, drainage water followed",net t CO2 per t of rock,step fails or is refused,0.370,,no removal,no removal,no removal,no removal,78.8
+rock_land,turned strips and control strips on brucite tailings at a working mine,"extra CO2, t per hectare a year",good,0.152,21.3,104,25.1,104,25.1,25.1
+rock_land,turned strips and control strips on brucite tailings at a working mine,"extra CO2, t per hectare a year",middle,0.152,15,122,29.5,122,29.5,29.5
+rock_land,turned strips and control strips on brucite tailings at a working mine,"extra CO2, t per hectare a year",bad,0.152,8.66,149,35.9,149,35.9,35.9
+rock_land,turned strips and control strips on brucite tailings at a working mine,"extra CO2, t per hectare a year",step fails or is refused,0.545,,no removal,no removal,no removal,no removal,100.0
+peridotite,"crushed Hajar peridotite plots, and a search for idle fines",t CO2 per t of rock,good,0.140,0.123,137,23.9,137,23.9,23.9
+peridotite,"crushed Hajar peridotite plots, and a search for idle fines",t CO2 per t of rock,middle,0.140,0.0738,220,38.5,220,38.5,38.5
+peridotite,"crushed Hajar peridotite plots, and a search for idle fines",t CO2 per t of rock,bad,0.140,0.04,397,69.3,397,69.3,69.3
+peridotite,"crushed Hajar peridotite plots, and a search for idle fines",t CO2 per t of rock,step fails or is refused,0.580,,no removal,no removal,no removal,no removal,93.4
+heap,"air test between two holes in a dry asbestos-mine heap, winter and summer","air permeability, m2",good,0.130,1.16e-09,212,21.0,288,28.5,21.0
+heap,"air test between two holes in a dry asbestos-mine heap, winter and summer","air permeability, m2",middle,0.130,3e-10,371,36.7,455,45.0,36.7
+heap,"air test between two holes in a dry asbestos-mine heap, winter and summer","air permeability, m2",bad,0.130,7.75e-11,522,51.7,671,66.4,51.0
+heap,"air test between two holes in a dry asbestos-mine heap, winter and summer","air permeability, m2",step fails or is refused,0.610,,no removal,no removal,no removal,no removal,51.0
+coast,"tender for bulk by-product magnesia, delivered",$ per t delivered,good,0.333,208,357,73.9,357,73.9,73.9
+coast,"tender for bulk by-product magnesia, delivered",$ per t delivered,middle,0.333,271,434,89.6,434,89.6,89.6
+coast,"tender for bulk by-product magnesia, delivered",$ per t delivered,bad,0.333,331,507,104.7,507,104.7,100.0
+rock_sea,fine rock and control plots on an open shelf,share of the published dissolution rate,good,0.051,0.523,109,13.6,239,30.0,13.6
+rock_sea,fine rock and control plots on an open shelf,share of the published dissolution rate,middle,0.215,0.198,173,21.7,382,47.8,21.7
+rock_sea,fine rock and control plots on an open shelf,share of the published dissolution rate,bad,0.074,0.0703,358,44.8,789,98.7,44.8
+rock_sea,fine rock and control plots on an open shelf,share of the published dissolution rate,step fails or is refused,0.660,,no removal,no removal,no removal,no removal,62.8

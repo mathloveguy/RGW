@@ -1,0 +1,28 @@
+key,url,what_was_read,date_opened,status
+wb_eia,https://documents1.worldbank.org/curated/en/457771468266379074/pdf/E13950v20REVIS1CLRP0EIA1Draft0Final.pdf,"Kosovo clean-up draft EIA: Kosovo B ash pumped as slurry into clay cells in Mirash, hardens to cement; coal about 7 Mt a year; 16% ash; 40 Mt dumps",2027-01-01,opened
+wseas2026,"https://wseas.com/journals/ead/2026/b985115-046(2026).pdf","Kosovo B fly ash XRF, CaO 32.93% (2024-25)",2027-01-01,opened
+kosovo_freelime,https://www.researchgate.net/publication/354131744_The_conformity_of_properties_of_fly_ash_of_Kosovo_B_TPP_with_European_Standard_EN_450-1_and_EN_450-2,"free lime 6.49%: search summary only",2027-01-01,search summary only
+kosova_a_rg,https://www.researchgate.net/publication/265786133_Chemical_characteristics_of_lignite_ash_from_Power_Plant_Kosova_A_and_local_geological_settings_in_Kosova_near_Prishtina,nothing,2027-01-01,could_not_open (403)
+ubt,https://files01.core.ac.uk/download/pdf/268078449.pdf,nothing,2027-01-01,could_not_open (403)
+egat,https://www.egat.co.th/home/en/?p=12289,"Mae Moh fly ash sold as Class C, free lime under 3%; no tonnage",2027-01-01,opened
+maemoh_tonnage,https://core.ac.uk/download/185674902.pdf,"over 1.5 Mt a year, about two thirds sold: search summary only",2027-01-01,search summary only
+raglan,https://www.glencore.ca/en/raglan/what-we-do/our-mining-activity,nearly 1.5 Mt ore a year; nothing on tailings,2027-01-01,opened
+raglan_cells,https://core.ac.uk/download/442642401.pdf,"about 1.4 kg CO2 per t a year in test cells; site not named: search summary only",2027-01-01,search summary only
+snow_life,https://webgate.ec.europa.eu/life/publicWebsite/project/LIFE13-ENV-IT-001203/slag-no-waste-innovative-system-for-100-recycling-of-white-slag-and-for-zero-waste-electric-steel-production,"white slag mostly landfilled, 4.8 Mt a year in Europe: search summary only; page redirected to a shutdown notice",2027-01-01,could_not_open
+estonia_review,https://kirj.ee/wp-content/plugins/kirj/pub/OS-1-2021-65-88_20210222125803.pdf,"search summary; figures used come from routes/evidence/ash",2027-01-01,search summary only
+concrete_mit,https://cshub.mit.edu/site-specific-carbon-uptake-estimation-of-crushed-concrete-at-end-of-life,"modeled uptake of stockpiles; crushed concrete sells at 5-15 USD a t: search summary only",2027-01-01,search summary only
+softening,https://programs.iowadnr.gov/solidwaste/OpenText/DownloadDocument/113220,"Des Moines lime residual sold as liming material, mostly calcium carbonate: search summary only",2027-01-01,search summary only
+carbide_review,https://gr.xjtu.edu.cn/html/documents/upload/14337/Wang+Hongxia-Resource+utilization+of+solid+waste+carbide+slag-a+brief+review+of+application+technologies+in+various+scenes.pdf,"search summary only; sites from routes/evidence/carbide_sites",2027-01-01,search summary only
+dregs,https://research.chalmers.se/publication/549021/file/549021_Fulltext.pdf,"green liquor dregs mostly calcite, mostly landfilled: search summary only",2027-01-01,search summary only
+jelsava,https://journals.pan.pl//Content/85830/PDF/csikosova-i-inni.pdf,"magnesite kiln dust; no stockpile tonnage: search summary only",2027-01-01,search summary only
+kimberlite,https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2025.1592626/epub,"search summary only; not priced",2027-01-01,search summary only
+wb_brief,https://www.worldbank.org/en/country/kosovo/brief/energycleanupkosovo,"Kosovo A: new hydraulic system for wet ash, open handling ended because of dust; over 85% of dump rehabilitated; no tonnage (check)",2027-01-01,opened
+wb_2014,https://www.worldbank.org/en/news/feature/2014/03/10/kosovo-open-ash-dumping-practice-ends,"search summary: closed 1:1 water-ash slurry system; open dumping was over half a million t a year (check)",2027-01-01,could_not_open (404)
+bgen2023,https://balkangreenenergynews.com/kosovo-outlines-energy-transition-until-2031-in-strategic-document,"540 MW coal baseload kept, A3 in reserve after 2028, coal out by 2050 (check)",2027-01-01,opened
+wseas2026_check,"https://wseas.com/journals/ead/2026/b985115-046(2026).pdf","SO3 11.42%, MgO 3.62%; Sharrcem used 106,754 t in 2024 and 116,854 t in 2025; clinker 0.8-0.9 t CO2/t; no free lime (check)",2027-01-01,opened
+ptolemais,https://www.osti.gov/scitech/biblio/21073641,"Greek lignite ash, 39% CaO, carbon 1.76 to 4.84-6.15% in an autoclave at 1-15 bar: search summary only (check)",2027-01-01,search summary only
+gem_kosovo_a,https://www.gem.wiki/Kosovo_A_power_station,nothing (check),2027-01-01,could_not_open (403)
+gem_kosovo_b,https://www.gem.wiki/Kosovo_B_power_station,nothing (check),2027-01-01,could_not_open (403)
+utm_kosovo_ash,https://journals.utm.my/jurnalteknologi/article/download/7192/6077/29210,nothing (check),2027-01-01,could_not_open (connection reset)
+scribd_ash,https://www.scribd.com/document/539068029/Cy-3530633070,page shell only (check),2027-01-01,could_not_open (no text)
+wb_2012,https://www.worldbank.org/en/results/2012/10/06/cleaning-ash-and-chemical-waste-in-kosovo,nothing (check),2027-01-01,could_not_open (404)

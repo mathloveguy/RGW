@@ -9,7 +9,8 @@ import csv
 import re
 
 NOTES = ["limits_t3", "gulf_t3", "geo_basalt_t3", "cold_wind_t3", "desert_t3", "ocean_t3", "mineral_t3",
-         "airstream_t3", "humid_tropics_t3", "spec_t3", "korea_t3", "rock_sea_t3"]
+         "airstream_t3", "humid_tropics_t3", "spec_t3", "korea_t3", "rock_sea_t3", "china_t3",
+         "combo_t3", "invent_t3"]
 
 
 def read(path):
@@ -30,7 +31,17 @@ for r in RATIOS["humid_tropics_t3"]:
             "place": r["place"], "route_class": "machine: model, from humid_tropics_t3 (place not in the common table)",
             "C0_low": low, "C0_middle": c0, "target_3pct_of_low": 0.03 * low, "target_3pct_of_middle": 0.03 * c0}
 
+# china_t3 (checked later than the common table) replaces that table's 788 for Ordos, a small sorbent plant,
+# by the cheaper hydroxide plant as designed there, and adds Gujarat: the table's own rule is to keep the lower figure.
+for key in ("ordos", "gujarat"):
+    r = next(x for x in RATIOS["china_t3"] if x["situation"] == key)
+    c0, low = float(r["current_cost_usd_per_net_t"]), float(r["current_cost_low"])
+    C0[key] = {"place": r["place"], "route_class": "machine: model, from china_t3",
+               "C0_low": low, "C0_middle": c0, "target_3pct_of_low": 0.03 * low, "target_3pct_of_middle": 0.03 * c0}
+
 MACHINE, ROCK, SEA = "machine", "rock on land", "seawater route"
+COMBO = "composite of elements from several notes"
+INVENT = "machine that needs three inventions nobody has made"
 RESEARCH = "research only: unmeasured, and not permitted beyond research"
 YARD = "yardstick, not a design"
 
@@ -64,6 +75,16 @@ def maturity(note, place, design):
         n = [int(r["plants_of_500kt"]) for r in read("../gulf_t3/maturity.csv")
              if r["learning_per_doubling"] == "0.08" and "from STRATOS" in r["case"]]
         return f"{min(n)}-{max(n)}", "0.5 Mt a year"
+    if note == "china_t3":
+        for r in read("../china_t3/maturity_path.csv"):
+            if r["design"] == design:
+                return r["plants_of_500kt"], "0.5 Mt a year"
+    if note == "combo_t3":
+        for r in read("../combo_t3/maturity.csv"):
+            if r["composite"] == f"{design} {place}":
+                return r["plants_before_mature"], r["plant_size_mt"] + " Mt a year"
+    if note == "invent_t3":
+        return "about ten doublings", ""
     if note == "korea_t3":
         for r in RATIOS[note]:
             n = re.search(r"([\d,]+-[\d,]+) plants", r["maturity"])
@@ -92,6 +113,8 @@ PLAN = [
     ("atacama", MACHINE, [("desert_t3", "atacama", ("D1", "D2"))]),
     ("australia", MACHINE, [("desert_t3", "australia", ("D1", "D2"))]),
     ("korea", MACHINE, [("korea_t3", "korea", ("K1", "K1E", "K2"))]),
+    ("ordos", MACHINE, [("china_t3", "ordos", ANY)]),
+    ("gujarat", MACHINE, [("china_t3", "gujarat", ANY)]),
     ("niederaussem", MACHINE, [("airstream_t3", "Niederaussem", ANY)]),
     ("cheyenne", MACHINE, [("airstream_t3", "Cheyenne", ANY)]),
     *[("tropics_" + k, MACHINE, [("humid_tropics_t3", k, ("H", "D1", "D2"))]) for k in TROPICS],
@@ -99,6 +122,12 @@ PLAN = [
     ("mount_keith_tailings", ROCK, [("mineral_t3", "Ultramafic", ANY)]),
     ("oman", ROCK, [("mineral_t3", "Peridotite", ANY), ("desert_t3", "oman", ("D3",))]),
     ("brazil", ROCK, [("mineral_t3", "Crushed basalt", ANY)]),
+    ("permian", COMBO, [("combo_t3", "permian", ANY)]),
+    ("iceland", COMBO, [("combo_t3", "iceland", ANY)]),
+    ("kenya", COMBO, [("combo_t3", "kenya", ANY)]),
+    ("ordos", COMBO, [("combo_t3", "ordos", ANY)]),
+    ("oman", COMBO, [("combo_t3", "oman", ANY)]),
+    ("australia", INVENT, [("invent_t3", "australia", ANY)]),  # its Oman case is not carried: see its check section
     ("quebec", ROCK, [("spec_t3", "quebec", ANY)]),
     ("oman", RESEARCH, [("spec_t3", "oman", ANY)]),
     # rock_sea_t3: fine rock only (its surf sand breaks a nickel guideline) and only the two places with their own C0
@@ -119,12 +148,19 @@ PLACE = {  # where the design's place is not the place named in the common table
     "norway_shelf": "Stad coast, Norway, in the sea",
     "oman_shelf": "Muscat to Fujairah coast, Oman, in the sea",
     "korea_slag": "Korea, steel slag in an outfall",
+    "australia": "Moomba, Australia",  # the common row also names Mount Keith, about 1,940 km away
+    "invent": "Mount Keith, Western Australia",
 }
 REMARK = {
     "Magnesia or lime": "C0 borrowed from Ector County, Texas, the cheapest plant orderable; no cost is published for Tracy",
     "Peridotite": "C0 is the capture machine at that place: no current cost of spread rock exists; on the "
                   "note's own C0 of 433, itself a paper design, the percentages are higher",
-    "Ultramafic": "present practice at this mine is put at 420 if it works and 706 expected (desert_t3); "
+    "invent": "expected if the inventions exist; with the judged chance that they can be made, 401 mature and 1140 first; "
+              "C0 is the machine modeled with the storage chain of Moomba",
+    "combo": "stacks five or six untested elements; expected counts every element's chance of failure",
+    "Ultramafic": "C0 is the modeled present practice of this route, not a machine; against a judged machine at the mine "
+                  "(607 to 662) 13 to 14 % if it works and 20 to 22 % expected (redteam_t3, niche_t3); 25,400 t a year if it "
+                  "works, about 47,000 only in the floor case; present practice at this mine is put at 420 if it works and 706 expected (desert_t3); "
                   "the cut rests mostly on a judged 25 dollars a pass; restart of the idle mine not counted",
     "quebec_heap": "C0 is the capture machine modeled for Becancour, Quebec",
     "oman_sea": "not a candidate: uptake in the sea is unmeasured; carry the land row for peridotite",
@@ -142,6 +178,9 @@ STOPS = {
     "wet-net": "installed equipment; staff, solution and storage",
     "breathing": "drilled holes (air permeability of the heap); power for the fans",
     "peridotite ground": "rock handled per tonne of CO2; grinding",
+    "resin sheets over": "pipes in the tailings; sheets",
+    "CF:": "electricity; module capital with its upkeep",
+    "IG:": "plant capital with its upkeep; imported gas",
     "K1:": "plant capital with its upkeep; transport and offshore storage",
     "fine rock": "mill and its power; monitoring and the rock itself",
     "S:": "grinding and crew at small scale; slag already sold",
@@ -163,6 +202,8 @@ STOPS = {
 
 
 def stops(r):
+    if r["design"][:3] in ("C1 ", "C2 ", "C3 ", "C4 "):  # combo_t3 names its two lines in the row itself
+        return r["main_limit"]
     for k, v in STOPS.items():
         if r["design"].startswith(k):
             return v
@@ -196,6 +237,10 @@ def collect(specs):
                 continue
             if codes and code(r) not in codes:
                 continue
+            if note == "combo_t3" and "all elements work" in r["maturity"]:
+                continue  # the row with every element's chance of failure counted is the expected one
+            if note == "invent_t3" and "chance that they can be made" in r["maturity"]:
+                continue  # expected here supposes the inventions exist; the remark gives the other figures
             d = out.setdefault((note, code(r)), {"row": r, "note": note, **{s: None for s in SLOTS}})
             w, e = stages(note, r)
             d["works_" + w], d["expected_" + e] = float(r["if_it_works"]), float(r["expected"])
@@ -230,9 +275,11 @@ def line(key, kind, specs):
             ("rock_sea_t3", "Norway"): "norway_shelf", ("rock_sea_t3", "Oman"): "oman_shelf"}.get((best["note"], text), text)
     if code(r) == "S":
         text = "korea_slag"
+    if best["note"] in ("combo_t3", "invent_t3"):
+        text = best["note"][:-3]
     works = [x for x in (best["works_first"], best["works_mature"]) if x is not None]
     exp = [x for x in (best["expected_first"], best["expected_mature"]) if x is not None]
-    n, size = maturity(best["note"], r["situation"] if best["note"] == "cold_wind_t3" else r["place"]
+    n, size = maturity(best["note"], r["situation"] if best["note"] in ("cold_wind_t3", "china_t3", "combo_t3") else r["place"]
                        if best["note"] != "geo_basalt_t3" else r["situation"], code(r))
     if best["works_mature"] is None:
         n = "no mature figure"
@@ -281,7 +328,7 @@ def yardsticks():
 
 def undesigned():
     """Places with a checked current cost but no design in a checked note."""
-    for key in ("east_mesa", "ordos", "midwest", "chhattisgarh"):
+    for key in ("east_mesa", "midwest", "chhattisgarh"):
         c = C0[key]
         low, mid = float(c["C0_low"]), float(c["C0_middle"])
         yield {"situation": key, "place": c["place"], "kind": ROCK if "rock" in c["route_class"] else MACHINE,

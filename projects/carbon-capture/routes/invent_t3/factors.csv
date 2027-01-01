@@ -1,0 +1,8 @@
+function_Texas,costs_now,allowed_roadmap_split,factor,factor_if_given_45pct_of_plant,factor_if_given_15pct,allowed_here_capital,factor_here
+release,628,12.9,48.6,32.4,97.1,25.2,24.9
+air,375,10.8,34.8,19.3,58,44.1,8.5
+store,115,8.62,13.3,5.93,17.8,18.8,6.13
+three together (needs no split),1120,32.3,34.6,25.9,,88.1,12.7
+"air, today's built plant, $/net t",173,4.9,35.2,,,,
+"release, today's built plant, $/net t",317,6.3,50.2,,,,
+"store, today's built plant, $/net t",73.2,2.8,26.1,,,,

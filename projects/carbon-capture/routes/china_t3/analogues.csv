@@ -1,0 +1,12 @@
+item,china,elsewhere,ratio_china_to_elsewhere,unit,tag,source_key
+"process plant location factor (China coast against US Gulf, 2016 basis)",<0.6,1.0,<0.6,index,S,ihs_brochure
+"alkaline electrolyser installed, 2025 (factory-made equipment)",500-1100,1900-2500,0.364,$/kW,U,iea_ghr2026_summary
+"flue-gas capture, Taizhou planned 455m yuan against Petra Nova about $1bn",128-493,714,0.179-0.69,"$/t-y; scope unclear, not like for like","U,A",taizhou_2022;petra_recalled
+"air capture, Ningdong (next to Ordos): 180m yuan, solar included, for 5,000 t/y; about 70 % built; against Orca about $3,700",5070,3720,1.36,"$/t-y; one press profile seen in a search summary, page refused",U,ningdong_dac
+"regulated city-gate gas, Inner Mongolia, 1.22 yuan/m3 with tax, at 37.5 MJ/m3",4.58,,,$/GJ,U,citygate
+"non-household pipeline gas, Baotou (next to Ordos), 3.049 yuan/m3",11.5,,,$/GJ,U,citygate
+"Ordos 100,000 t/y coal-liquefaction CO2 storage demonstration, 210m yuan",296,,,"$/t-y, 2010 yuan",U,mit_ordos
+"green power, Ordos investment guide 2025 (used as design mode)",56.3,,,$/MWh,S,ordos_guide
+"thermal coal at mine mouth, Ordos, August 2026, at an assumed 23 GJ/t",3.35,,,$/GJ,"S,A",sxcoal
+"LNG ex-plant Inner Mongolia, August 2026, at about 52 GJ/t (a high-price month; design uses 9)",15.5,,,$/GJ,"S,A",sxcoal
+"solar PV installed, 2024",591,691 (world average),0.855,$/kW,U,irena_2024_summary

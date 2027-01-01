@@ -1,0 +1,12 @@
+Stated before any computation (red team, 1 January 2027, about 23:25).
+Design R, road swap. Place: Southland, New Zealand (cool, wet, windy; 2,959 km of unsealed district roads; a dunite quarry at
+Greenhills near Bluff). The council already buys and spreads gravel every year. Buy crushed dunite instead for part of it. Traffic
+grinds the surface to dust, rain and ditches carry the rest. Nothing else changes. Paid by the project: price difference, extra haul,
+monitoring, permits, overhead. The ordinary gravel's price and haul cancel (CONVENTIONS_E20 rule 8).
+Limit expected: share ground finer than about 75 micrometres and how much of that dissolves at 10 C in 30 years.
+Uptake rule: olivine content x 1.15 t CO2 per t olivine x downstream losses x share ground x dissolved fraction (shrinking grain,
+the same recalled rate constant as mineral_t3, slowed from 25 C to 10 C).
+Correction K, Mount Keith: the machine there must be a machine AT Mount Keith (its store is not under the mine), and the route's
+own modeled cost is not today's cost of capturing CO2 there.
+Mature tailings: costs fall 10 % per doubling over 4 doublings; uptake is NOT improved.
+Passive cases: only measurement and registry are paid; additional tonnes are zero.

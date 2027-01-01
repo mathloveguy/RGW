@@ -1,0 +1,17 @@
+place,design,line,C0_as_designed,may_cost_at_3pct,floor,if_it_works_mature,expected_mature,expected_first
+ordos,CG,capital charge,379,4.36,39.5,111,135,536
+ordos,CG,"upkeep, labor, overhead",151,1.78,13.3,48.6,60.6,210
+ordos,CG,kiln fuel,56.7,3.57,36.4,50.7,56,78.3
+ordos,CG,electricity,12,1.78,6.58,11.4,11.6,16.3
+ordos,CG,chemicals and water,31.6,0,2.08,13.9,18.9,19.6
+ordos,CG,transport and storage,27.4,6.94,6.59,13.7,15,20
+ordos,CG,monitoring and registry,4.17,1.39,1,2,2.47,3.17
+ordos,CG,total,661,19.8,105,252,299,884
+gujarat,IG,capital charge,316,3.98,41.6,89,110,518
+gujarat,IG,"upkeep, labor, overhead",122,1.63,13.9,38.9,49.5,171
+gujarat,IG,kiln fuel,76.5,3.26,46.7,67.6,74,103
+gujarat,IG,electricity,14.9,1.63,5.64,9.17,10.1,14.2
+gujarat,IG,chemicals and water,30.7,0,3.12,17.2,21.4,22.2
+gujarat,IG,transport and storage,41.4,6.34,10.5,20.6,29.6,36.2
+gujarat,IG,monitoring and registry,4.17,1.27,1,2,2.47,3.17
+gujarat,IG,total,604,18.1,123,244,297,869

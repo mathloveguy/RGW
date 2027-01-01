@@ -1,0 +1,5 @@
+change after a first result,CG works / expected,CF works / expected,reason
+first run,249 / 298,201 / 261,
+CF electricity mode 1.30 -> 1.50 MWh/t,249 / 298,213 / 273,heat pump is poorer in Ordos winter
+"first module plant priced as today's sorbent plant, not at a factory price (was first works 385, first expected 785)",first 584 / 884,first 541 / 1390,the first version gave a first plant the factory discount
+design power mode 45 -> 56 $/MWh (documented Ordos green price),252 / 299,231 / 287,45 was below the one local document

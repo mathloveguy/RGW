@@ -1,0 +1,6 @@
+building_cost_factor,meaning,C0_H_plant,target,CG_mature_works,CG_ratio,CF_mature_works,CF_ratio,CG_ratio_if_all_prices_scale_too
+0.36,electrolyser price ratio,426,12.8,180,0.423,209,0.492,0.387
+0.5,"factory modules, central",534,16,215,0.402,231,0.432,0.387
+0.65,Ordos central,651,19.5,252,0.387,254,0.391,0.387
+0.85,China high,806,24.2,301,0.373,285,0.354,0.387
+1.0,US building cost,922,27.7,338,0.366,308,0.334,0.386

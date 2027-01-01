@@ -1,0 +1,17 @@
+element,group,note,best checked value (if it works; mature unless said),what it saves per net tonne in its own note,what it needs from the place,chance of failing (that note),used in
+fans and packing or tower,air contact,gulf_t3; geo_basalt_t3,$375 per yearly t with fans (hydroxide); $400 (amino-acid tower),reference,nothing special; thin or cold air raises it,0.15 (hydroxide plant); 0.40 (amino-acid tower),"C2 (boxes with fans)"
+wind contactor for hydroxide,air contact,cold_wind_t3,$190 per yearly t and 118 kWh,not isolated there; $30 when put into the Texas hub here,steady wind about 7 m/s; liquor must not freeze (-2 C),0.50,C3
+wet nets with amino acid,air contact,spec_t3,95 m2 at $2; whole machine $212 in Iceland,$24 against the tower of geo_basalt_t3 ($236),wind; uptake rises with warmth; rain and loss not priced,0.40,C1
+moisture-swing sheets,air contact and sorbent,desert_t3; gulf_t3 PM,$800 per yearly t; $337 in Oman; $252 at a Texas hub,no heat at all,very dry wind and water,0.65,C4
+somebody else's airstream,air contact,airstream_t3,-4 to +9 % of today's cost,at most 21-25 % if the whole contactor were free,a host; small plant,0.15 never runs plus 0.15-0.20 refusal,none
+geothermal brine heat,energy,geo_basalt_t3,2.8 MWh at $6 = $18,$68 against heat bought at $30 per MWh,brine above about 100 C and the field operator's consent,within the 0.40,C1
+industrial waste heat,energy,korea_t3; gulf_t3 GA,10 GJ at $4,$44 if free instead of $4 per GJ (Korea),about 285 MW near 100 C per Mt a year,0.50; no source shown with the heat,C2
+curtailed wind and solar,energy,china_t3,$335 against $231 all year,costs $104 more: idle equipment,very cheap equipment,0.50,none
+gas with its CO2 captured,energy,gulf_t3,$15 of gas a tonne,$16 if gas were free,gas near $3 per GJ and a store for 1.3 t per t,within the 0.15,C3
+factory-made modules at Chinese prices,manufacture,china_t3,0.5 of US installed cost (0.36-0.7) in Ordos,$54 (modules) to $86 (kiln complex) from factor 1.0 to 0.65,erection in China; abroad freight duty and local erection,0.50 for the module; price risk 0.30 judged here,"C1, C2, C3, C4"
+cheap-construction country,manufacture,china_t3,0.65 (Ordos); 0.80 (Gujarat),the ratio to today's cost does not move,China; cold cuts a liquid plant's output to 0.65,not given,C2
+basalt with reinjection water,storage,geo_basalt_t3,$16 Iceland; $24 Kenya,nothing against Texas ($14),geothermal field with injection wells; about 25 t of water per t,0 Iceland; 0.18 for a new large store (from china_t3),C1
+onshore saline rock with shared wells,storage,gulf_t3,$10 per t stored; $14 a net t,$143 against Korea's offshore store,basin with permits; 5 Mt a year,0 Texas; 0.18 elsewhere,"C2, C3, C4"
+offshore storage,storage,korea_t3; cold_wind_t3,$107-157,none: it alone exceeds 3 %,coast,project in doubt (Korea),none
+5 Mt site,size,gulf_t3,0.75 on regeneration and compressor,$39 ($238 to $199),5 Mt store; 1.4 GW of heat if heat-driven,not given,"C3, C4"
+all-hours running,regime,china_t3; korea_t3,90 % of hours,night-only running costs $292 more in Korea,firm power or heat,-,all

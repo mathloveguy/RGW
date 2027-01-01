@@ -1,0 +1,3 @@
+machine,low_p10,middle,high_p90,basis
+"hydroxide, gas kiln, 500,000 t a year",753,887,1058,"method and plant inputs of baseline_t3; local: building 0.9, wages $25,000, power $85/MWh, gas $13/GJ or heat-pump heat, storage chain $80-110 (no site identified); all local values judged"
+"solid sorbent, 36,000 t a year",1027,1214,1445,"method and plant inputs of baseline_t3; local: building 0.9, wages $25,000, power $85/MWh, gas $13/GJ or heat-pump heat, storage chain $80-110 (no site identified); all local values judged"

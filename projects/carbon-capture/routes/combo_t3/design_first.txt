@@ -1,0 +1,36 @@
+Written before any cost was computed (1 January 2027, about 22:36 Korean time).
+
+WHAT CAN SHARE ONE MACHINE
+1. One sorbent, one release. Amino acid or amine releases near 80-150 C: it can use geothermal brine or waste heat. Hydroxide needs a
+   900 C kiln: it cannot. Moisture-swing sheets release in water: heat is worth nothing to them. So "best sorbent of each kind" cannot be added up.
+2. Moisture swing needs dry air; lime needs humid air; liquids lose water in dry air and freeze or slow in cold. Dry sheets and humid lime exclude each other.
+3. Geothermal heat and basalt come together (Iceland, Kenya); cheap building, warm air, cheap gas and a proven large store do not come together anywhere examined.
+4. Curtailed power needs cheap equipment; no machine here is cheap enough (china_t3: $335 on curtailed power, $231 all year). Left out of every composite.
+5. Wind instead of fans: for liquids (nets, hydroxide contactor) the notes price it below towers; for dry amine the notes price wind frames ABOVE
+   fan boxes (800 against 600 $/t-y). So factory-made amine boxes keep their fans.
+6. A host's airstream changes cost by -4 to +9 %, and forces a small plant: it excludes the 5 Mt scale. Left out.
+7. A 5 Mt site needs a 5 Mt store and, on heat, about 1.5 GW of it: the scale element excludes geothermal fields and basalt reinjection.
+8. Factory-made goods can go anywhere by sea, but only the goods are cheap: freight, duty and local erection are not.
+9. A first plant gets neither the factory price nor the 5 Mt discount (rule of china_t3 and gulf_t3).
+
+THE COMPOSITES
+C1 WET NETS ON BRINE, FACTORY-BUILT RELEASE PLANT. Nets in the wind with amino acid (spec_t3) + release plant, heat need, heat price and existing
+   reinjection wells (geo_basalt_t3) + release plant and compressor bought from Chinese factories (china_t3), shipped. 0.1 Mt a year. Hellisheidi, and Olkaria (Kenya).
+C2 FACTORY AMINE BOXES ON WASTE HEAT. Solid-sorbent modules made and erected in Ordos (china_t3) + low-grade heat of a coal-chemical works in place of
+   the heat pump (heat need and price of korea_t3 / gulf_t3, raised 15 % for winter as china_t3 raised its power) + hub store. 1 Mt a year. Ordos.
+C3 WIND-FED HYDROXIDE HUB. 5 Mt gas-kiln complex with shared wells (gulf_t3) + wind contactor without fans (cold_wind_t3) + plant from Chinese
+   factories, shipped. Permian (Ector County), and Oman.
+C4 DRY SHEETS, FACTORY-MADE, AT A HUB. Moisture-swing sheets (desert_t3) + Chinese factory price on sheets, resin and release plant + 5 Mt site
+   sharing for release plant and store (gulf_t3). Interior Oman.
+
+RULES FIXED NOW
+- Each element at its note's central value. Nets ($2 per m2) get no factory discount: that is already a commodity price.
+- Shipped goods: 50 % (40-60) of installed cost is factory goods [A]; those cost 0.5 (0.36-0.7) of US price [N china_t3]; freight and duty 12 % (8-25),
+  Permian 30 % (15-50) [A]; erection at the US price.
+- Failure chances from the notes: nets 0.40; brine-heated amino-acid machine 0.40; wind contactor 0.50; hydroxide plant 0.15; amine modules 0.50;
+  amine on waste heat 0.50; sheets 0.65; an undeveloped large store 0.18 (china_t3's Gujarat plant 0.30 against 0.15 in Ordos).
+  Not given by any note, judged: waste-heat host does not deliver 0.30; factory price does not materialise 0.30.
+- Do they fail together? Partly. Outdoor wear, liquid or sorbent loss and low uptake have common causes, so failures are tied by a normal copula with
+  correlation 0.5, the tie the notes already use between overrun and output. Independent and fully tied cases are shown beside it.
+- First plant: any failed element stops the plant. Mature: two figures. (a) all elements work, as the single notes give it; (b) every element's chance
+  counted: where one fails for good the industry builds the best checked design at the place that does not need it.

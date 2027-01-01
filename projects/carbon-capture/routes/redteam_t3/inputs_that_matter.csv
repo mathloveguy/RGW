@@ -1,0 +1,8 @@
+input,used,favorable,evidence,usd_before,usd_after,pct_before,pct_after
+tailings: price of one pass,$25/ha,$10/ha,judged; no operator quoted it,83.3,72,20.1,17.3
+tailings: price of one pass,$25/ha,$5/ha,judged; no operator quoted it,83.3,68.2,20.1,16.4
+tailings: extra uptake from turning,15 t/ha a year,28 t/ha a year,a company's 83-day test in 37 kg cells,83.3,62.2,20.1,15
+tailings: both,as above,28 t/ha and $5,,83.3,51.2,20.1,12.3
+sea rock: wait charged,yes,no,"a convention, not evidence",101,52.7,12.6,6.6
+wet nets: installed plant,$778 per yearly t,half,judged; no supplier price,212,167,23,18.2
+Quebec heap: air permeability,3e-10 m2,1e-8 m2 (33 times),inferred; no measurement found,332,75.8,32.9,7.5

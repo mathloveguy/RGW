@@ -1,0 +1,18 @@
+composite,place,step,usd_per_net_t_works_mature
+C1,iceland,best tower design of geo_basalt_t3,236
+C1,iceland,nets in the wind instead of tower and fans; staff counted apart,230
+C1,iceland,"release plant and compressor from Chinese factories, shipped",215
+C1,kenya,best tower design of geo_basalt_t3,283
+C1,kenya,nets in the wind instead of tower and fans; staff counted apart,259
+C1,kenya,"release plant and compressor from Chinese factories, shipped",245
+C2,ordos,factory modules of china_t3 (heat pump),231
+C2,ordos,waste heat instead of the heat pump,200
+C3,permian,5 Mt hydroxide hub of gulf_t3 at local prices,199
+C3,permian,wind contactor instead of fans and shell,169
+C3,permian,"plant from Chinese factories, shipped",146
+C3,oman,5 Mt hydroxide hub of gulf_t3 at local prices,253
+C3,oman,wind contactor instead of fans and shell,220
+C3,oman,"plant from Chinese factories, shipped",190
+C4,oman,sheets of desert_t3,337
+C4,oman,"factory price on sheets, release plant and resin, shipped",278
+C4,oman,5 Mt site shares release plant and store,261

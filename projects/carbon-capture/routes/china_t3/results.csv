@@ -1,0 +1,7 @@
+design,place,name,floor_physics_and_materials,ratio_floor,best_ends,works_mature,expected_mature,mature_p10,mature_p90,first_floor,first_works,first_expected,first_p10,first_p90,floor_with_equipment_free,share_mature_draws_at_target
+CG,ordos,"5 Mt hydroxide and gas-kiln complex at Chinese prices, shared wells",29.9,0.0453,105,252,299,238,379,174,584,884,554,no removal,52.6,0
+CC,ordos,same with oxygen-fired coal kiln on mine-mouth coal,29.9,0.0453,92.7,253,310,243,398,166,610,1060,608,no removal,36.5,0
+CE,ordos,same with electric kiln and heat store on wind and solar,29.9,0.0453,114,287,349,279,442,182,646,1140,669,no removal,62.6,0
+CF,ordos,"factory-made solid-sorbent modules, heat pump, wind and solar all year",30.8,0.0467,77.7,231,287,230,357,213,541,1390,771,no removal,59.2,0
+CFc,ordos,the modules run only on curtailed power,30.8,0.0467,62.7,335,469,321,709,353,1240,3930,1890,no removal,21.5,0
+IG,gujarat,"5 Mt hydroxide and gas-kiln complex at Indian prices, basalt or Cambay store",32,0.053,123,244,297,247,357,195,521,869,537,no removal,67.1,0

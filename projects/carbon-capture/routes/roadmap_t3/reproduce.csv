@@ -1,0 +1,11 @@
+figure,here,in_the_note,difference_pct
+"spec_t3 C, expected mature",352,351,0.2
+"gulf_t3 PH, expected mature (note adds 2 % failures)",234,236,-1.0
+"cold_wind_t3 Quebec WH, expected mature",515,515,-0.0
+"desert_t3 D1 Gulf, expected first plant",1010,1010,0.4
+"mineral_t3 tailings, expected",132,132,-0.1
+"mineral_t3 peridotite, expected",231,231,-0.0
+"mineral_t3 basalt, expected",218,218,0.1
+"spec_t3 A, expected mature",314,315,-0.2
+"ocean_t3 M Halifax, expected",433,433,-0.1
+"rock_sea_t3 Norway fine rock, expected mature",113,113,0.3

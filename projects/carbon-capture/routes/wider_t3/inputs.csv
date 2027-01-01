@@ -1,0 +1,4 @@
+key,value,unit,from_file,section,note
+texas_commodity_floor,16.9,USD per net t,gulf_t3/README.md,Independent check (kind of floor),equipment counted as free
+louisiana_commodity_floor,24.8,USD per net t,gulf_t3/README.md,Independent check (kind of floor),equipment counted as free
+alberta_delivered_lower_bound,80000,USD per net t,baseline_t3/plants.csv,Deep Sky Alpha as delivered,"over 80000 in commissioning; not meaningful"

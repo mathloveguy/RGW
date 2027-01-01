@@ -1,0 +1,35 @@
+Written before any cost was computed (1 January 2027, about 22:45 Korean time).
+
+WHAT A MACHINE WITH NO KILN, NO BUILDING AND NO COMPRESSOR CAN BE
+1. Alkaline solid left in the air, used once: the mineral route, already costed (mineral_t3, rock_sea_t3, spec_t3 B).
+2. A re-used sorbent that lets go of the CO2 at 1-5 %, not pure, next to rock that takes it. Letting go at 1.5 % needs less than half the
+   work of letting go pure. Only dryness (water evaporating) supplies that work without buying heat, light or power. So: moisture swing.
+Gas, not water, should carry the CO2 to the rock: at a few kPa both hold about the same grams per m3, and gas is some 50 times thinner.
+
+THE DESIGN: "SHEETS OVER TAILINGS"
+Place: Mount Keith, Western Australia (idle nickel mine; desert air, so moisture swing can work; about 1,660 ha of fine brucite-bearing
+tailings already ground and lying there; C0 607, the common table's inland Australia). Dry air AND broken reactive rock lying in place is
+the pair that decides the place; Oman has the first but its rock must be broken (run as the scale-up case), Quebec the second but is damp
+and frozen, Iceland neither.
+ (a) Meeting the air: thin plastic sheets holding strong-base resin, on wires between posts on the tailings themselves. Wind, no fans, no building.
+ (b) Letting go: several times a day a film cover is drawn over a row and a little water is sprayed; the damp air under it rises to 1-3 % CO2.
+     No heat, no vacuum.
+ (c) Putting away: a low-pressure blower pushes that air through pushed-in perforated pipes 10 m deep; brucite deep in the tailings, which outside
+     air never reaches, turns to carbonate; the stripped damp air returns under the cover, so the water is kept. No compressor, no pipeline.
+Scale: 0.15 Mt a year, mature (n-th); first plant 0.02 Mt a year.
+Deciding numbers: cycles a resin sheet survives outdoors; CO2 reached under the cover without vacuum; kg of CO2 a tonne of tailings takes at depth.
+
+RULES FIXED NOW
+- Floor = physics and bought-in commodity prices, perfect build. "If all three exist" = each works in the field at the judged middle price.
+- Expected (i) = the three exist; site refusal, overruns, short output and plants that never run are counted.
+- Expected (ii) = (i) with the chance that each can be made at all, judged NOW: sheet that lasts five years outdoors at under $10/kg 0.25; release at
+  1 % or more without vacuum and with little water 0.50; deep tailings that take 5 kg or more per tonne from such gas 0.35. Taken as independent.
+  Tests are done in order, cheapest information first; spending on failed tests is counted over the tonnes that result.
+
+CHANGES AFTER THE FIRST RESULT (22:50)
+1. Scale at Mount Keith 0.15 -> 0.075 Mt a year: the tailings that can be reached hold only about 0.9 Mt, which 0.15 would fill in six years.
+   Staff $10 -> $15 a tonne for that smaller plant, and pipes charged by a proper annuity: if it works, mature $222 -> $234, expected $290 -> $304;
+   first plant $672 -> $684. Expected first plant $704 -> $701 (tonnes now weight the draws by plant output).
+2. Two figures in the mechanism table were wrong and were corrected (CO2 per m3 of water a new well needs; the tailings' need at its real pipe price).
+3. Oman, set down as the scale-up case, came out cheaper than Mount Keith if it works (29 % against 39 %). The stated place was kept and both are
+   reported; an expected cost for Oman was added. Its rock inputs (0.14 t/t, $5 a tonne) were set before its first result and not changed.

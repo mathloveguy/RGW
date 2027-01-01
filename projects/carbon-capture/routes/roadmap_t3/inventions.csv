@@ -1,0 +1,15 @@
+invention_on_the_mature_Texas_design,block_costs_usd_per_yearly_t,may_cost_usd_per_yearly_t,times_cheaper,cost_left_usd,pct_of_C0
+none: the mature design as it stands,,,,199,32.2
+"a release step without kiln or fuel, alone, free",628,12.9,48.6,89.9,14.6
+"same, kiln kept on gas but its plant free",628,12.9,48.6,109,17.6
+"an air contactor that is not a building, alone, free",375,10.8,34.8,145,23.5
+"a store that takes CO2 without a compressor, pipe or wells, alone, free",115,8.62,13.3,168,27.3
+"release and contactor at the allowed prices, no fuel",,,,39.6,6.4
+"release and store at the allowed prices, no fuel, storage $4.3",,,,70.4,11.4
+"contactor and store at the allowed prices, storage $4.3",,,,123,20.0
+"all three at the allowed prices, no fuel, storage still bought",,32.3,,24.5,4.0
+"all three at the allowed prices, no fuel, storage $4.3",,32.3,,18.4,3.0
+"the same, with power at $12.9 and monitoring $1",,32.3,,12.9,2.1
+"all three, storage $4.3, release drawing 0.25 MWh of power a tonne at $35",,32.3,,28,4.5
+"all three, storage $4.3, release drawing 0.50 MWh of power a tonne at $35",,32.3,,37.9,6.1
+"all three, storage $4.3, release drawing 0.25 MWh, power $12.9, monitoring $1",,32.3,,16.5,2.7

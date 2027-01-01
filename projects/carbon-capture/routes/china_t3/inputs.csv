@@ -1,0 +1,157 @@
+design,input,low,mode,high
+first module plant,Kc,2800,3300,5500
+first module plant,Kr,0,0,0
+first module plant,Kx,0,0,0
+first module plant,loc,0.5,0.65,0.85
+first module plant,mc,0.9,1.0,1.4
+C0 permian (check of code against baseline_t3),K,2900,3600,4300
+C0 permian (check of code against baseline_t3),u,0.85,0.9,1.0
+C0 permian (check of code against baseline_t3),om,0.02,0.03,0.04
+C0 permian (check of code against baseline_t3),staff,60,90,140
+C0 permian (check of code against baseline_t3),carbon,0.02,0.1,0.37
+C0 permian (check of code against baseline_t3),chem,0,8,32
+C0 permian (check of code against baseline_t3),store,12,24,35
+C0 permian (check of code against baseline_t3),mrv,2.0,3.5,7.0
+C0 permian (check of code against baseline_t3),water,2,6,12
+C0 permian (check of code against baseline_t3),loc,1.0,1.0,1.0
+C0 permian (check of code against baseline_t3),cf,1.0,1.0,1.0
+C0 permian (check of code against baseline_t3),wage,100000.0,130000.0,160000.0
+C0 permian (check of code against baseline_t3),gas,1.0,2.0,3.5
+C0 permian (check of code against baseline_t3),power,45,60,80
+C0 ordos,K,2900,3600,4300
+C0 ordos,u,0.85,0.9,1.0
+C0 ordos,om,0.02,0.03,0.04
+C0 ordos,staff,60,90,140
+C0 ordos,carbon,0.02,0.15,0.6
+C0 ordos,chem,0,14,45
+C0 ordos,store,12,24,35
+C0 ordos,mrv,2.0,3.5,7.0
+C0 ordos,water,2,6,15
+C0 ordos,loc,0.5,0.65,0.85
+C0 ordos,cf,0.5,0.65,0.85
+C0 ordos,wage,20000.0,30000.0,45000.0
+C0 ordos,gas,7,9,12
+C0 ordos,power,35,56,70
+C0 gujarat,K,2900,3600,4300
+C0 gujarat,u,0.85,0.9,1.0
+C0 gujarat,om,0.02,0.03,0.04
+C0 gujarat,staff,60,90,140
+C0 gujarat,carbon,0.05,0.2,0.7
+C0 gujarat,chem,0,12,40
+C0 gujarat,store,15,30,60
+C0 gujarat,mrv,2.0,3.5,7.0
+C0 gujarat,water,3,8,15
+C0 gujarat,loc,0.65,0.8,1.0
+C0 gujarat,cf,0.95,1.0,1.05
+C0 gujarat,wage,15000.0,25000.0,40000.0
+C0 gujarat,gas,9,12,16
+C0 gujarat,power,45,65,85
+CG,Kc,375,375,375
+CG,Kr,838,838,838
+CG,Kx,90,153,199
+CG,loc,0.5,0.65,0.85
+CG,cf,0.5,0.65,0.85
+CG,el,190,190,190
+CG,fuel,5.25,5.25,5.25
+CG,ef,0.056,0.056,0.056
+CG,fuel_p,7,9,12
+CG,p,35,56,70
+CG,cons,0,8,25
+CG,wat,2,5,12
+CG,put,5,10,17
+CG,mrv,1.0,2.0,4.4
+CG,sc,0.62,0.75,0.9
+CG,leak,0.04,0.06,0.1
+CC,Kc,375,375,375
+CC,Kr,922,922,922
+CC,Kx,90,153,199
+CC,loc,0.5,0.65,0.85
+CC,cf,0.5,0.65,0.85
+CC,el,190,190,190
+CC,fuel,5.5,6.0,7.0
+CC,ef,0.095,0.095,0.095
+CC,fuel_p,2.5,3.4,5.0
+CC,p,35,56,70
+CC,cons,5,20,60
+CC,wat,2,5,12
+CC,put,5,10,17
+CC,mrv,1.0,2.0,4.4
+CC,sc,0.62,0.75,0.9
+CC,leak,0.05,0.08,0.14
+CE,Kc,375,375,375
+CE,Kr,838,838,838
+CE,Kx,70,115,150
+CE,loc,0.5,0.65,0.85
+CE,cf,0.5,0.65,0.85
+CE,el,1400,1650,2100
+CE,fuel,0,0,0
+CE,ef,0,0,0
+CE,fuel_p,0,0,0
+CE,p,40,56,70
+CE,cons,0,8,25
+CE,wat,2,5,12
+CE,put,5,10,17
+CE,mrv,1.0,2.0,4.4
+CE,sc,0.62,0.75,0.9
+CE,leak,0.01,0.02,0.04
+CF,Kc,330,600,1100
+CF,Kr,160,290,600
+CF,Kx,90,153,199
+CF,loc,0.36,0.5,0.7
+CF,cf,0.95,1.0,1.05
+CF,el,1100,1500,2100
+CF,fuel,0,0,0
+CF,ef,0,0,0
+CF,fuel_p,0,0,0
+CF,p,35,56,70
+CF,cons,14,42,84
+CF,wat,0,0,0
+CF,put,5,10,17
+CF,mrv,1.9,2.7,4.4
+CF,sc,1.0,1.0,1.0
+CF,leak,0.02,0.04,0.08
+CFc,Kc,330,600,1100
+CFc,Kr,160,290,600
+CFc,Kx,90,153,199
+CFc,loc,0.36,0.5,0.7
+CFc,cf,0.95,1.0,1.05
+CFc,el,1100,1500,2100
+CFc,fuel,0,0,0
+CFc,ef,0,0,0
+CFc,fuel_p,0,0,0
+CFc,p,0,10,20
+CFc,cons,14,42,84
+CFc,wat,0,0,0
+CFc,put,5,10,17
+CFc,mrv,1.9,2.7,4.4
+CFc,sc,1.0,1.0,1.0
+CFc,leak,0.02,0.04,0.08
+CFc,hours,0.15,0.3,0.45
+IG,Kc,375,375,375
+IG,Kr,838,838,838
+IG,Kx,90,153,199
+IG,loc,0.65,0.8,1.0
+IG,cf,0.95,1.0,1.05
+IG,el,190,190,190
+IG,fuel,5.25,5.25,5.25
+IG,ef,0.056,0.056,0.056
+IG,fuel_p,9,12,16
+IG,p,30,45,65
+IG,cons,0,8,25
+IG,wat,3,8,15
+IG,put,8,15,40
+IG,mrv,1.0,2.0,4.4
+IG,sc,0.62,0.75,0.9
+IG,leak,0.04,0.06,0.1
+mature,mc,0.748,1,1.66
+mature,om,0.028,0.0365,0.05
+mature,em,0.95,1,1.2
+mature,c,0.01,0.04,0.12
+mature,delay,0,0,0
+mature,ua,0.8,0.9,0.92
+first,mc,1.2,2.27,3.19
+first,om,0.025,0.04,0.055
+first,em,1,1.3,2
+first,c,0.02,0.05,0.15
+first,delay,0,1,2.5
+first,ua,0.35,0.7,0.9

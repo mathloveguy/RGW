@@ -1,0 +1,18 @@
+Stated before any computing (1 January 2027, about 22:16 Korean time).
+
+Footing. For each situation: the best design in its checked note, the one input that decides it, and the cheapest first
+measurement of that input. The input's distribution is the note's own, cut into three equally likely parts (good, middle,
+bad) and fixed at the middle of each part; the chance that the core step fails, or is refused, is the note's own. The note's
+functions are re-run with the input fixed. Exceptions: Texas is cut at the output levels of buydown_e20 (75 and 50 % of
+design); rock in the sea is cut at 10 and 40 % of the published rate (tank-like, between, design or better).
+Fallback: the cheapest other examined design in the same place, mature and expected, that does not need the step being
+measured; where none exists, today's cost (100 %).
+Fall = fallback minus the chance-weighted best of (result, fallback), in percentage points of today's cost there.
+The measurement is taken to settle its input completely. That flatters every row in the same way.
+Mature figures are ranked; first-plant figures are shown beside them.
+Costs and times of measurements are judged, set against published awards or the notes' own figures.
+
+Added after the first result: the choice of the three first measurements (three.csv) is made on the best figure of the whole
+study, not on the ranking by situation, which had put a magnesia tender and the audit of the Texas plant first although
+neither can move the best figure of the study. The invention table, the needed values solved here, and the column showing how
+much of each fall comes only from avoiding a dearer build were added too. No input of any design and no cost of a measurement was changed.

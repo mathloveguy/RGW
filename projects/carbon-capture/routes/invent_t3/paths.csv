@@ -1,0 +1,28 @@
+quantity,value,unit
+reversible work to let go at pure,122,kWh/t
+reversible work to let go at 5 %,74.8,kWh/t
+reversible work to let go at 1.5 %,55.9,kWh/t
+gas at 1.5 %: CO2 carried,27,g/m3
+"water in balance with it, 25 C",22.4,g/m3
+gas at 5 %: CO2 carried,90,g/m3
+"water in balance with it, 25 C",74.8,g/m3
+"energy to push CO2 through the same rock in the same time, water over gas at 1.5 %",69.5,times
+"existing reinjection of 500 kg/s at 1.5 % CO2, 5 C",667,t CO2 a year
+"all tailings at Mount Keith, about 300 Mt, if half the brucite in them still reacts",2.26,"Mt CO2, once"
+rock handled at $2.2/t taking 0.25 t/t,8.8,$/t CO2
+rock handled at $2.2/t taking 0.55 t/t,4,$/t CO2
+rock handled at $3.1/t taking 0.25 t/t,12.4,$/t CO2
+rock handled at $3.1/t taking 0.55 t/t,5.64,$/t CO2
+rock handled at $5/t taking 0.25 t/t,20,$/t CO2
+rock handled at $5/t taking 0.55 t/t,9.09,$/t CO2
+rock handled at $14.8/t taking 0.25 t/t,59.2,$/t CO2
+rock handled at $14.8/t taking 0.55 t/t,26.9,$/t CO2
+"the same design in Oman, rock broken and stacked, floor",19.1,$/net t
+as percent of 573,3.33,%
+"the same design in Oman, rock broken and stacked, mature",164,$/net t
+as percent of 573,28.6,%
+"the same design in Oman, rock broken and stacked, first plant",585,$/net t
+as percent of 573,102,%
+"rock in the open air, Oman, floor [N desert_t3]",23,$/net t
+"tilled tailings, floor / if it works [N mineral_t3], floor",24.7,$/net t
+"tilled tailings, if it works",83,$/net t

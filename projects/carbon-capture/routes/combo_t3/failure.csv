@@ -1,0 +1,7 @@
+composite,elements_and_chances,p_fail_fully_tied,p_fail_tied_0.5,p_fail_independent,first_expected_fully_tied,first_expected_tied_0.5,first_expected_independent
+C1 iceland,nets 0.4; brine 0.4,0.4,0.56,0.64,1120,1370,1570
+C1 kenya,nets 0.4; brine 0.4; store 0.18,0.4,0.58,0.7,1250,1580,2020
+C2 ordos,module 0.5; host 0.3,0.5,0.58,0.65,1210,1340,1520
+C3 permian,wind 0.5; hyd 0.15,0.5,0.53,0.57,1030,1070,1160
+C3 oman,wind 0.5; hyd 0.15; store 0.18,0.5,0.56,0.65,1130,1230,1450
+C4 oman,sheets 0.65; store 0.18,0.65,0.67,0.71,1300,1350,1490

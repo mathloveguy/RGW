@@ -1,0 +1,8 @@
+composite,single_note_design,single_works,combo_works,single_works_pct,combo_works_pct,single_expected_mature,combo_expected_mature_all_work,single_expected_mature_pct,combo_expected_mature_pct,combo_expected_mature_chances_counted,single_first_works,combo_first_works,single_first_expected,combo_first_expected
+C1 iceland,spec_t3 wet nets,212,215,23.1,23.4,351,342,38.2,37.3,354,288,374,729,1370
+C1 iceland,geo_basalt_t3 tower,236,215,25.7,23.4,333,342,36.2,37.3,354,420,374,1160,1370
+C1 kenya,geo_basalt_t3 tower,283,245,31.5,27.2,401,394,44.7,43.9,431,473,419,1260,1580
+C2 ordos,china_t3 modules,231,200,35,30.4,287,289,43.4,43.8,296,541,471,1390,1340
+C3 permian,gulf_t3 hub,199,146,32.3,23.6,236,193,38.2,31.3,203,507,438,809,1070
+C3 oman,desert_t3 sheets,337,190,58.8,33.1,535,259,93.4,45.2,280,,492,1300,1230
+C4 oman,desert_t3 sheets,337,261,58.8,45.6,535,449,93.4,78.4,349,,422,1300,1350

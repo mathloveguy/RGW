@@ -1,0 +1,25 @@
+key,url,what_was_read,date_opened,status
+pond,https://arxiv.org/pdf/2508.02650,"Flory et al. preprint, text: Table S1 capacity 0.675 and 4.0 mmol/g, resin life 5 and 10 years (assumption); 3.4 mmol/g reported by others with about 1 reached in an hour; Table S7 water 100,000 and 5,700 L, resin 2.1 and 0.79 kg per t; $7/kg case",2027-01-01,opened
+resin_outdoors,https://arxiv.org/pdf/2508.04547,"text: after 302 days outdoors 10 % of capacity left, 35 % after washing; after 35 days 25 %, 70 % after washing; cycles of 2 h by day; loss of ammonium groups (trial beside algae, so partly fouling)",2027-01-01,opened
+kimberlite,https://goldschmidtabstracts.info/2022/10411.pdf,"abstract: simulated flue gas into a 550 kg square-metre pad: 1.4 kt CO2 per Mt; 2.1 at centimetre scale",2027-01-01,opened
+aeration,https://goldschmidtabstracts.info/2020/2661.pdf,"abstract: only the top 1-2 cm of brucite tailings reacts before burial",2027-01-01,opened
+woodsreef_gas,https://hero.epa.gov/hero/index.cfm/reference/details/reference_id/7460211,"abstract on a public EPA page: 10 % CO2 over Woodsreef tailings doubled three decades of uptake in four weeks; no uptake per tonne",2027-01-01,opened
+woodsreef_minerals,https://eprints.whiterose.ac.uk/137279/1/minerals-07-00191-v2.pdf,"Table 1: brucite 0.1-0.5 wt % in Woodsreef tailings; 24 Mt",2027-01-01,opened
+phenazine,https://ideas.repec.org/a/nat/natene/v10y2025i9d10.1038_s41560-025-01836-3.html,"abstract: 104 kJ/mol CO2 from air, 73 from simulated flue gas",2027-01-01,opened
+photoacid,https://www.osti.gov/pages/biblio/1989557-photochemically-driven-co2-release-using-metastable-state-photoacid-energy-efficient-direct-air-capture,"abstract: about 55 % and 68-78 % of inorganic carbon released under moderate light; no yield per photon given",2027-01-01,opened
+roadmap2021,https://www.osti.gov/servlets/purl/1829577,"mineralization roadmap: water circulation through peridotite described as water-intensive because surface water holds little CO2",2027-01-01,opened (searched passages)
+baie_verte,https://e360.yale.edu/features/asbestos-mine-tailings-carbon-removal-baie-verte,"about 50 t of ultramafic tailings per t of CO2 (a company's estimate)",2027-01-01,opened
+wet_resin_pressure,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9616375,"search excerpt only: wet resin can raise CO2 above 60 mbar; 200-500 times the dry pressure",2027-01-01,search excerpt
+resin_price,https://www.marketresearch.com/GlobalInfoResearch-v4117/Global-Strongly-Basic-Anion-Exchange-44737740/,"search excerpt only: average about $2,250 per t of strong-base resin",2027-01-01,search excerpt
+greenhouse_model,https://repository.tudelft.nl/record/uuid:12b73950-3bb7-4e55-b799-b9e283ddc145,"search excerpt only: modeled water loss 45 mol per mol CO2 (19 t per t)",2027-01-01,search excerpt
+ubc_thesis,https://open.library.ubc.ca/collections/24/items/1.0402341,"blocked; search excerpt: 0.1-1 wt % CO2 taken by tailings at centimetre scale",2027-01-01,could_not_open
+algae,https://pmc.ncbi.nlm.nih.gov/articles/PMC6204761,"search excerpt only: 15.2 g of biomass per m2 a day in an alkaline system",2027-01-01,search excerpt
+carbfix,https://en.wikipedia.org/wiki/Carbfix,"search excerpt only: 25 t of water per t of CO2",2027-01-01,search excerpt
+oman_pilot,https://eprints.soton.ac.uk/id/eprint/504566/,"403; search excerpt: about 88 % of CO2 injected in water into Oman peridotite mineralized in 45 days",2027-01-01,could_not_open
+aziz_pdf,https://aziz.seas.harvard.edu/sites/g/files/omnuum6451/files/2025-12/mja350.pdf,"403",2027-01-01,could_not_open
+light_review,https://pubs.rsc.org/zh/content/articlehtml/2026/sc/d6sc01308b,"403",2027-01-01,could_not_open
+pmc_moisture,https://pmc.ncbi.nlm.nih.gov/articles/PMC12076544,"browser check, not read",2027-01-01,could_not_open
+tailings_rheology,https://papers.acg.uwa.edu.au/d/2315_094_Gazzetti/094_Gazzetti.pdf,"no answer",2027-01-01,could_not_open
+siblings,../limits_t3; ../baseline_t3; ../spec_t3; ../mineral_t3; ../rock_sea_t3; ../desert_t3; ../geo_basalt_t3; ../passive_e20; ../roadmap_t3; ../gulf_t3; ../korea_t3,"study notes and CSVs",2027-01-01,opened
+harrison2013imwa,https://www.imwa.info/docs/imwa_2013/IMWA2013_Harrison_464.pdf,"checker; full text: Mount Keith about 11 Mt tailings a year over about 16.6 km2, up to about 19 m deep; brucite carbonation rate rises with CO2 pressure, limited by gas uptake into water; water, crusts and flow not quantified for the field; batch slurries, not packed tailings",2027-01-01,opened
+johns2010,https://members.cgs.ca/documents/conference2010/GEO2010/pdfs/GEO2010_228.pdf,"checker; Western Australian nickel tailings average about 75 % finer than 75 micrometres; no gas permeability found",2027-01-01,opened (searched passages)

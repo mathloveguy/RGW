@@ -1,0 +1,48 @@
+item,storage_class,origin,figure_kind,expected_usd_per_net_t,machine_place_compared,match,machine_cost_there,pct_of_machine_there,pct_of_dearest_machine_place,pct_of_cheapest_machine_place,at_or_below_3pct_there,at_or_below_3pct_of_dearest,source
+"Fermentation CO2, next tonne into ADM Decatur's well (money already spent left out: not an average cost)",A,"air through crops, caught at the fermenter (not captured from air)",expected (partial cost),28.8,Louisiana coast,"same country, other climate",623,4.6,2.0,5.2,no,yes,spare_e20/ledger.csv
+"Fermentation CO2, Marquis with every saving (unbuilt)",A,"air through crops, caught at the fermenter (not captured from air)",expected,35.7,Louisiana coast,"same country, other climate",623,5.7,2.4,6.5,no,yes,hub_e20/ledger.csv
+"Fermentation CO2, Marquis, Illinois (unbuilt; permit under appeal)",A,"air through crops, caught at the fermenter (not captured from air)",expected,47.2,Louisiana coast,"same country, other climate",623,7.6,3.2,8.6,no,no,ferment_site_e20/ledger.csv
+"Alkaline wastewater left un-neutralized, works larger than any found (paper)",A,"air through water or rock, no machine",expected,55.7,,none,,,3.8,10.1,,no,consent_e20/thresholds.csv
+"Fermentation CO2, ADM Decatur spare rate, every cost",A,"air through crops, caught at the fermenter (not captured from air)",expected,66.6,Louisiana coast,"same country, other climate",623,10.7,4.5,12.1,no,no,spare_e20/ledger.csv
+"Fermentation CO2 in disposal water, Kansas",A,"air through crops, caught at the fermenter (not captured from air)",expected,118,Louisiana coast,"same country, other climate",623,18.9,8.0,21.5,no,no,sweep_e20/ledger.csv
+"Old waste-lime heap, Qingzhen, China (remaining stock not confirmed)",A,"air through water or rock, no machine",expected,352,"Ordos, China",same country,788,44.7,23.9,64.1,no,no,idle_lime_e20/ledger.csv
+"Magnesia at a power-station outfall, Halifax (operating)",A,"air through water or rock, no machine",expected,548,"Becancour, Quebec",same country,1010,54.3,37.3,99.8,no,no,calib_e20/ledger.csv
+"Soda brine to the sea, Lake Magadi, Kenya",A,"air through water or rock, no machine",expected,559,Kenya rift valley,same country,898,62.2,38.0,101.8,no,no,magadi_e20/ledger.csv
+"Same, Rosignano, Italy",A,"air through water or rock, no machine",expected,605,,none,,,41.2,110.2,,no,consent_e20/ledger.csv
+"Heated serpentine left in air, Quebec",A,"air through water or rock, no machine",expected,1650,"Becancour, Quebec",same province,1010,163.4,112.2,300.5,no,no,serpentine_e20/ledger.csv
+Forest slash buried,B,air through plants,expected,85.2,Louisiana coast,"same country, other climate",623,13.7,5.8,15.5,no,no,expected/ledger.csv
+Storm wood in landfills,B,air through plants,expected,118,,none,,,8.0,21.5,,no,sweep_e20/ledger.csv
+Pyrolyser char at a sugar mill,B,air through plants,expected,134,,none,,,9.1,24.4,,no,boiler_char_e20/ledger.csv
+Field-kiln biochar,B,air through plants,expected,150,,none,,,10.2,27.3,,no,expected/ledger.csv
+Buried wood in clay vaults,B,air through plants,expected,157,,none,,,10.7,28.6,,no,expected/ledger.csv
+"Ocean iron, Southern Ocean",B,air through plants (plankton),expected,168,,none,,,11.4,30.6,,no,iron_design_e20/ledger.csv
+PAPER: mangroves restored by tidal flow at a good site (no place),C,air through plants,expected (no real place),21.3,,none,,,1.4,3.9,,yes,classc_e20/ledger.csv
+PAPER: forest regrowth on the cheapest modeled land (no place),C,air through plants,expected (no real place),29.4,,none,,,2.0,5.4,,yes,standing_e20/family.csv
+"Early savanna burning with a waiting gate, north Australia",C,air through plants,expected,38,"Moomba / Mount Keith, Australia",same country,607,6.3,2.6,6.9,no,yes,fire_gate_e20/ledger.csv
+"Forest regrowth paid for, far-western Acre",C,air through plants,expected,44.9,"Bahia, Brazil",same country,604,7.4,3.1,8.2,no,no,jurua_area_e20/ledger.csv
+"Early savanna burning, no gate",C,air through plants,expected,46.4,"Moomba / Mount Keith, Australia",same country,607,7.6,3.2,8.5,no,no,fire_evidence_e20/ledger.csv
+"Grazing management, northern Kenya",C,air through plants,expected,53.9,Kenya rift valley,same country,898,6.0,3.7,9.8,no,no,classc_e20/ledger.csv
+"Forest regrowth paid for, all Acre",C,air through plants,expected,58.4,"Bahia, Brazil",same country,604,9.7,4.0,10.6,no,no,standing_e20/ledger.csv
+"Liana cutting, Sabah",C,air through plants,expected,59.4,"Johor, Malaysia",same country,608,9.8,4.0,10.8,no,no,liana_e20/ledger.csv
+"Keeping young regrowth, Acre",C,air through plants,expected,66.3,"Bahia, Brazil",same country,604,11.0,4.5,12.1,no,no,switch_three_e20/ledger.csv
+"Keeping young regrowth, Queensland",C,air through plants,expected,74.4,"Moomba / Mount Keith, Australia",same country,607,12.3,5.1,13.6,no,no,switch_three_e20/ledger.csv
+"Trees among crops, Uganda",C,air through plants,expected,79.1,Kenya rift valley,neighbouring country,898,8.8,5.4,14.4,no,no,classc_e20/ledger.csv
+Fire kept out of Brazilian savanna,C,air through plants,expected,81,"Bahia, Brazil",same country,604,13.4,5.5,14.8,no,no,switch_sweep_e20/ledger.csv
+"One deep ploughing, north German sand",C,air through plants,expected,90.7,"Niederaussem, Germany",same country,659,13.8,6.2,16.5,no,no,plough_e20/ledger.csv
+"Buying pasture for regrowth, Acre",C,air through plants,expected,135,"Bahia, Brazil",same country,604,22.4,9.2,24.6,no,no,purchase_e20/ledger.csv
+"Paid grazing ban, Inner Mongolia",C,air through plants,expected,139,"Ordos, China",same region,788,17.6,9.5,25.3,no,no,switch_north_e20/ledger.csv
+"Phosphorus at planting, US pine",C,air through plants,expected,142,Louisiana coast,"same country, other climate",623,22.8,9.7,25.9,no,no,switch_sweep_e20/ledger.csv
+Browsers taken off dry islands,C,air through plants,expected,163,,none,,,11.1,29.7,,no,switch_sweep_e20/ledger.csv
+Less grazing on Australian arid rangeland,C,air through plants,expected,232,"Moomba / Mount Keith, Australia",same country,607,38.2,15.8,42.3,no,no,switch_south_e20/ledger.csv
+Legume sown into Queensland pasture,C,air through plants,expected,269,"Moomba / Mount Keith, Australia",same country,607,44.3,18.3,49.0,no,no,switch_sweep_e20/ledger.csv
+Early spraying against spruce budworm,C,air through plants,expected,273,"Becancour, Quebec",same country,1010,27.0,18.6,49.7,no,no,switch_sweep_e20/ledger.csv
+Crop-tree liana cutting,C,air through plants,expected,291,"Johor, Malaysia",same country,608,47.9,19.8,53.0,no,no,switch_south_e20/ledger.csv
+Reopening abandoned shrimp ponds,C,air through plants,expected,298,,none,,,20.3,54.3,,no,switch_south_e20/ledger.csv
+"Paid harvest set-aside, Finland",C,air through plants,expected,579,,none,,,39.4,105.5,,no,switch_north_e20/ledger.csv
+"Deer culling, Scotland",C,air through plants,expected,2180,,none,,,148.3,397.1,,no,switch_north_e20/ledger.csv
+"Sawdust kept dry, Kumasi, Ghana",unproven,air through plants,expected,120,"Takoradi, Ghana",same country,607,19.8,8.2,21.9,no,no,vault_e20/ledger.csv
+"Rice husk kept dry, Peru",unproven,air through plants,expected,128,,none,,,8.7,23.3,,no,vault_e20/ledger.csv
+"Wood burial, one monitored clay pit",unproven (B assumed),air through plants,expected,146,Louisiana coast,"same country, other climate",623,23.4,9.9,26.6,no,no,slash_design_e20/ledger.csv
+Bagasse sunk in an oxygen-free Gulf basin,unproven (read as B),air through plants,expected,256,Louisiana coast,same region,623,41.1,17.4,46.6,no,no,anoxic_e20/ledger.csv
+"Organic waste slurry down wells, Kansas",unproven,air through plants,expected,840,Louisiana coast,"same country, other climate",623,134.8,57.1,153.0,no,no,slurry_e20/ledger.csv
+Farm microbes (field data re-analyzed),unproven,air through plants (soil microbes),expected,1030,,none,,,70.1,187.6,,no,expected/ledger.csv

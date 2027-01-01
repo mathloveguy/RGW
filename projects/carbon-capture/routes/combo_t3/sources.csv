@@ -1,0 +1,8 @@
+key,url,what_it_gave,how_read
+sibling notes,../geo_basalt_t3 ../spec_t3 ../china_t3 ../gulf_t3 ../korea_t3 ../desert_t3 ../cold_wind_t3 ../airstream_t3 ../humid_tropics_t3 ../limits_t3 ../baseline_t3 ../buydown_e20,"all costs, quantities and failure chances unless listed below",read
+ksar_heat,https://www.osti.gov/biblio/1922304,"3 M potassium sarcosinate: 1.5 GJ/t sensible heat and 3.68 GJ/t desorption enthalpy, water vapour extra; release above 80 C",search summary only; which of several returned records carries the figure was not checked
+ksar_flux,https://www.osti.gov/pages/biblio/2474761-sub-ambient-performance-potassium-sarcosinate-direct-air-capture-applications-co2-flux-viscosity-measurements,1.3e-5 to 8.0e-5 mol/m2/s over -5 to 45 C,search summary; opened by geo_basalt_t3's checker
+us_duty,https://www.hklaw.com/en/insights/publications/2026/06/annexed-opportunity-proclamation-provides,"temporary 15 % duty on some fixed industrial machinery with metal content; 12.5-25 % on other Chinese goods; exact lines for compressors and vessels not found",search summary only
+duqm_wind,https://www.weather-atlas.com/en/oman/duqm-climate,"monthly mean wind about 4 to 7 m/s at Duqm, Oman; another site gives about 3: wind for C3 in Oman is not shown",search summary only
+modular_cost,https://jpt.spe.org/deeper-look-modularization-facilities-construction,"modular projects are on average not better than site-built ones (one study); no share of factory goods or freight found, so both are judged",search summary only
+coal_waste_heat,https://econpapers.repec.org/RePEc:eee:appene:v:202:y:2017:i:c:p:42-52,heat below 150 C from a coal-to-gas plant studied as a source; no megawatts for any Ordos works found,search summary only

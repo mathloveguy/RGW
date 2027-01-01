@@ -1,0 +1,116 @@
+place,function,quantity,value,unit
+iceland,budget,3 % of today's cost,27.6,$/net t
+iceland,budget,"left after staff, water, overhead, monitoring ($4.5)",23.1,$/net t
+iceland,a. meeting the air,may cost,7.67,$/gross t
+iceland,a. meeting the air,"installed, all structure and surface",72.7,$ per yearly t
+iceland,a. meeting the air,"the same per m2, hydroxide film (45 m2 per yearly t)",1.61,$/m2 erected
+iceland,a. meeting the air,"the same per m2, perfect wall (4.8 m2)",15.1,$/m2 erected
+iceland,a. meeting the air,"fan pressure, if fans at all",19.4,Pa
+iceland,a. meeting the air,"life of a $1/m2 surface, 45 m2, a third of the line for replacement",17.6,years
+iceland,b. letting go and renewing,may cost,9.86,$/gross t
+iceland,b. letting go and renewing,"energy, if bought as electricity",113,kWh/t
+iceland,b. letting go and renewing,"energy, if bought as heat",2.08,GJ/t
+iceland,b. letting go and renewing,equipment,41.5,$ per yearly t
+iceland,b. letting go and renewing,"sorbent used up, at $5/kg",0.394,kg/t
+iceland,b. letting go and renewing,"sorbent loss per cycle at $5/kg, 1 mol CO2 per kg",17.4,parts per million
+iceland,b. letting go and renewing,"cycles a sorbent must last, $5/kg",57600,cycles
+iceland,b. letting go and renewing,"cycles a sorbent must last, $2.25/kg and 3.4 mol/kg",7620,cycles
+iceland,c. putting away,may cost,4.38,$/gross t
+iceland,c. putting away,"wells, pipes, rock work",30.9,$ per yearly t
+iceland,c. putting away,pumping or blowing,41.3,kWh/t
+iceland,c. putting away,"all work per t of rock, if 250 kg/t is taken up",1.1,$/t rock
+iceland,c. putting away,"all work per t of rock, if 10 kg/t is taken up",0.0438,$/t rock
+iceland,ceiling,one function if the other two were free,21.9,$/gross t
+iceland,low end,left after the $4.5 if today's low cost is used,14.3,$/net t
+texas,budget,3 % of today's cost,18.5,$/net t
+texas,budget,"left after staff, water, overhead, monitoring ($4.5)",14,$/net t
+texas,a. meeting the air,may cost,4.66,$/gross t
+texas,a. meeting the air,"installed, all structure and surface",44.1,$ per yearly t
+texas,a. meeting the air,"the same per m2, hydroxide film (45 m2 per yearly t)",0.981,$/m2 erected
+texas,a. meeting the air,"the same per m2, perfect wall (4.8 m2)",9.19,$/m2 erected
+texas,a. meeting the air,"fan pressure, if fans at all",11.8,Pa
+texas,a. meeting the air,"life of a $1/m2 surface, 45 m2, a third of the line for replacement",29,years
+texas,b. letting go and renewing,may cost,5.99,$/gross t
+texas,b. letting go and renewing,"energy, if bought as electricity",68.4,kWh/t
+texas,b. letting go and renewing,"energy, if bought as heat",0.684,GJ/t
+texas,b. letting go and renewing,equipment,25.2,$ per yearly t
+texas,b. letting go and renewing,"sorbent used up, at $5/kg",0.24,kg/t
+texas,b. letting go and renewing,"sorbent loss per cycle at $5/kg, 1 mol CO2 per kg",10.5,parts per million
+texas,b. letting go and renewing,"cycles a sorbent must last, $5/kg",94800,cycles
+texas,b. letting go and renewing,"cycles a sorbent must last, $2.25/kg and 3.4 mol/kg",12600,cycles
+texas,c. putting away,may cost,2.66,$/gross t
+texas,c. putting away,"wells, pipes, rock work",18.8,$ per yearly t
+texas,c. putting away,pumping or blowing,25.1,kWh/t
+texas,c. putting away,"all work per t of rock, if 250 kg/t is taken up",0.665,$/t rock
+texas,c. putting away,"all work per t of rock, if 10 kg/t is taken up",0.0266,$/t rock
+texas,ceiling,one function if the other two were free,13.3,$/gross t
+texas,low end,left after the $4.5 if today's low cost is used,12.1,$/net t
+oman,budget,3 % of today's cost,17.2,$/net t
+oman,budget,"left after staff, water, overhead, monitoring ($4.5)",12.7,$/net t
+oman,a. meeting the air,may cost,4.22,$/gross t
+oman,a. meeting the air,"installed, all structure and surface",40,$ per yearly t
+oman,a. meeting the air,"the same per m2, hydroxide film (45 m2 per yearly t)",0.888,$/m2 erected
+oman,a. meeting the air,"the same per m2, perfect wall (4.8 m2)",8.33,$/m2 erected
+oman,a. meeting the air,"fan pressure, if fans at all",8.28,Pa
+oman,a. meeting the air,"life of a $1/m2 surface, 45 m2, a third of the line for replacement",32,years
+oman,b. letting go and renewing,may cost,5.42,$/gross t
+oman,b. letting go and renewing,"energy, if bought as electricity",48.2,kWh/t
+oman,b. letting go and renewing,"energy, if bought as heat",0.723,GJ/t
+oman,b. letting go and renewing,equipment,22.8,$ per yearly t
+oman,b. letting go and renewing,"sorbent used up, at $5/kg",0.217,kg/t
+oman,b. letting go and renewing,"sorbent loss per cycle at $5/kg, 1 mol CO2 per kg",9.55,parts per million
+oman,b. letting go and renewing,"cycles a sorbent must last, $5/kg",105000,cycles
+oman,b. letting go and renewing,"cycles a sorbent must last, $2.25/kg and 3.4 mol/kg",13900,cycles
+oman,c. putting away,may cost,2.41,$/gross t
+oman,c. putting away,"wells, pipes, rock work",17,$ per yearly t
+oman,c. putting away,pumping or blowing,17.7,kWh/t
+oman,c. putting away,"all work per t of rock, if 250 kg/t is taken up",0.603,$/t rock
+oman,c. putting away,"all work per t of rock, if 10 kg/t is taken up",0.0241,$/t rock
+oman,ceiling,one function if the other two were free,12.1,$/gross t
+oman,low end,left after the $4.5 if today's low cost is used,4.62,$/net t
+korea,budget,3 % of today's cost,29.1,$/net t
+korea,budget,"left after staff, water, overhead, monitoring ($4.5)",24.6,$/net t
+korea,a. meeting the air,may cost,8.17,$/gross t
+korea,a. meeting the air,"installed, all structure and surface",77.4,$ per yearly t
+korea,a. meeting the air,"the same per m2, hydroxide film (45 m2 per yearly t)",1.72,$/m2 erected
+korea,a. meeting the air,"the same per m2, perfect wall (4.8 m2)",16.1,$/m2 erected
+korea,a. meeting the air,"fan pressure, if fans at all",5.64,Pa
+korea,a. meeting the air,"life of a $1/m2 surface, 45 m2, a third of the line for replacement",16.5,years
+korea,b. letting go and renewing,may cost,10.5,$/gross t
+korea,b. letting go and renewing,"energy, if bought as electricity",32.8,kWh/t
+korea,b. letting go and renewing,"energy, if bought as heat",0.42,GJ/t
+korea,b. letting go and renewing,equipment,44.2,$ per yearly t
+korea,b. letting go and renewing,"sorbent used up, at $5/kg",0.42,kg/t
+korea,b. letting go and renewing,"sorbent loss per cycle at $5/kg, 1 mol CO2 per kg",18.5,parts per million
+korea,b. letting go and renewing,"cycles a sorbent must last, $5/kg",54100,cycles
+korea,b. letting go and renewing,"cycles a sorbent must last, $2.25/kg and 3.4 mol/kg",7160,cycles
+korea,c. putting away,may cost,4.67,$/gross t
+korea,c. putting away,"wells, pipes, rock work",32.9,$ per yearly t
+korea,c. putting away,pumping or blowing,12,kWh/t
+korea,c. putting away,"all work per t of rock, if 250 kg/t is taken up",1.17,$/t rock
+korea,c. putting away,"all work per t of rock, if 10 kg/t is taken up",0.0467,$/t rock
+korea,ceiling,one function if the other two were free,23.3,$/gross t
+korea,low end,left after the $4.5 if today's low cost is used,21.3,$/net t
+mount_keith,budget,3 % of today's cost,18.2,$/net t
+mount_keith,budget,"left after staff, water, overhead, monitoring ($4.5)",13.7,$/net t
+mount_keith,a. meeting the air,may cost,4.56,$/gross t
+mount_keith,a. meeting the air,"installed, all structure and surface",43.2,$ per yearly t
+mount_keith,a. meeting the air,"the same per m2, hydroxide film (45 m2 per yearly t)",0.96,$/m2 erected
+mount_keith,a. meeting the air,"the same per m2, perfect wall (4.8 m2)",9,$/m2 erected
+mount_keith,a. meeting the air,"fan pressure, if fans at all",8.95,Pa
+mount_keith,a. meeting the air,"life of a $1/m2 surface, 45 m2, a third of the line for replacement",29.6,years
+mount_keith,b. letting go and renewing,may cost,5.86,$/gross t
+mount_keith,b. letting go and renewing,"energy, if bought as electricity",52.1,kWh/t
+mount_keith,b. letting go and renewing,"energy, if bought as heat",0.586,GJ/t
+mount_keith,b. letting go and renewing,equipment,24.7,$ per yearly t
+mount_keith,b. letting go and renewing,"sorbent used up, at $5/kg",0.234,kg/t
+mount_keith,b. letting go and renewing,"sorbent loss per cycle at $5/kg, 1 mol CO2 per kg",10.3,parts per million
+mount_keith,b. letting go and renewing,"cycles a sorbent must last, $5/kg",96900,cycles
+mount_keith,b. letting go and renewing,"cycles a sorbent must last, $2.25/kg and 3.4 mol/kg",12800,cycles
+mount_keith,c. putting away,may cost,2.6,$/gross t
+mount_keith,c. putting away,"wells, pipes, rock work",18.4,$ per yearly t
+mount_keith,c. putting away,pumping or blowing,19.1,kWh/t
+mount_keith,c. putting away,"all work per t of rock, if 250 kg/t is taken up",0.651,$/t rock
+mount_keith,c. putting away,"all work per t of rock, if 10 kg/t is taken up",0.026,$/t rock
+mount_keith,ceiling,one function if the other two were free,13,$/gross t
+mount_keith,low end,left after the $4.5 if today's low cost is used,5.37,$/net t

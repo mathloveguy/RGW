@@ -2,6 +2,8 @@
 
 1 January 2027: the [3 % summary](../target3/README.md) uses [common_c0.csv](common_c0.csv); where the table at the top of this note differs (for example Iceland, Oman, Alberta), the common file stands.
 
+1 January 2027, Ordos: the summary uses $661 from [china_t3](../china_t3/README.md) (a 500,000 t/y hydroxide plant), not the $788 here (a 50,000 t/y solid-sorbent plant), because the lower of two as-designed figures is the baseline; the building-cost factor, 0.65, is the same in both.
+
 AI model results from desk work, 1 January 2027. **Nothing was measured by us, nobody was contacted, no expert has reviewed this.** Baseline only: no new design is proposed here.
 
 **Result.** Built and run as designed, today's plants and projects cost about $360 to $1,900 per net tonne in fourteen situations, so 3% of today's cost is about $11 to $57. Only two complete storage-linked air-capture plants, STRATOS and Orca, and one test site have a published cost and size, and for none of them are energy use and staff published. As actually delivered, Orca and Mammoth cost thousands of dollars a tonne.

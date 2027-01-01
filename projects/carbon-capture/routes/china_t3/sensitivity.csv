@@ -1,0 +1,29 @@
+design,test,usd_per_net_t
+CG,as stated,252
+CG,location factor 1.0 (US building cost),338
+CG,location factor 0.36 (electrolyser ratio),180
+CG,no winter output loss (cf 1.0),196
+CG,gas at Waha $2.7/GJ,216
+CG,"gas at the regulated city gate, $4.6/GJ",227
+CG,"gas at a nearby city tariff, $11.5/GJ",266
+CG,power free,240
+CG,storage free,238
+CG,capital at a tenth,108
+C0 ordos,C0 with no winter output loss,483
+C0 ordos,C0 with US building cost,922
+C0 ordos,C0 with location factor 0.36,426
+C0 ordos,"gas at the regulated city gate, $4.6/GJ",632
+C0 ordos,"gas at a nearby city tariff, $11.5/GJ",674
+C0 ordos,gas at Texas $2,616
+C0 ordos,Texas in all but building cost,449
+C0 ordos,Texas in all but building cost and cold,635
+CE,power at $30/MWh,240
+CE,power at $35/MWh,249
+CE,power at $45/MWh,267
+CE,"power price at which the electric kiln equals the gas kiln as stated, $/MWh",36.3
+CF,power at $30/MWh,188
+CFc,"hours fraction 0.15, power $10",592
+CFc,"hours fraction 0.30, power $10",335
+CFc,"hours fraction 0.45, power $10",249
+CFc,"hours fraction 0.60, power $10",206
+CFc,"hours fraction 0.90, power $10",163

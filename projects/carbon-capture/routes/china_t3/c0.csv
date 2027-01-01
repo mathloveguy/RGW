@@ -1,0 +1,5 @@
+place,plant,C0_low_p10,C0_middle,C0_high_p90,target_3pct_middle,target_3pct_low,capital charge,"upkeep, labor, overhead",kiln fuel,electricity,chemicals and water,transport and storage,monitoring and registry
+permian (check of code against baseline_t3),"STRATOS copy, 500,000 t/y",552,617,686,18.5,16.6,367,171,12.8,13.4,22.4,26.6,4.17
+ordos,"STRATOS copy, 500,000 t/y",547,661,804,19.8,16.4,379,151,56.7,12,31.6,27.4,4.17
+gujarat,"STRATOS copy, 500,000 t/y",525,604,695,18.1,15.8,316,122,76.5,14.9,30.7,41.4,4.17
+ordos,"solid sorbent, 50,000 t/y (N baseline_t3)",639,788,975,23.6,,,,,,,,

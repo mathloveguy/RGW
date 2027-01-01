@@ -1,0 +1,7 @@
+composite,first_expected,mature_expected,doublings_on_buydown_path,plants_before_mature,plant_size_mt,first_plant_installed_usd_per_yearly_t,mature_installed,capital_doublings_at_8pct,capital_doublings_at_15pct
+C1 iceland,1370,342,beyond 14,over 16000,0.1,1910,733,11,5.9
+C1 kenya,1580,394,beyond 14,over 16000,0.1,2070,804,11,5.8
+C2 ordos,1340,289,beyond 14,over 18000,0.5,2140,522,17,8.7
+C3 permian,1070,193,beyond 14,over 18000,0.5,2680,770,15,7.7
+C3 oman,1230,259,beyond 14,over 18000,0.5,2680,728,16,8
+C4 oman,1350,449,10.6,1700,0.5,2200,999,9.5,4.9

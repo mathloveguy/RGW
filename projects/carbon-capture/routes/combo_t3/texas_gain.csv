@@ -1,0 +1,8 @@
+case,usd_per_net_t_works_mature,current_cost_used,pct
+single hub of gulf_t3,199,617,32.2
+"wind contactor, output as the fan plant",169,617,27.4
+"wind contactor, output 0.78 for calm hours",189,617,30.7
+"factory plant only, with fans",171,617,27.7
+both (the composite),146,617,23.6
+"both, and today's plant buys at the same factory price",146,530,27.5
+"factory plant only, and today's plant the same",171,530,32.2

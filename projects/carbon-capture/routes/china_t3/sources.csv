@@ -1,0 +1,23 @@
+key,url,what_it_gave,date,how_read
+ihs_brochure,https://cdn.ihs.com/www/pdf/0719/CapitalDeploymentBrochure719.pdf,"China location factor below 0.6 against US Gulf Coast; 2016-2019 reports; China coastal; India covered but no value shown",2027-01-01,opened (PDF page 2)
+sxcoal,https://en.sxcoal.com/news/detail/2097489110788247554,"Ordos mine-mouth thermal coal 546.88 yuan/t and Inner Mongolia LNG 5727.5 yuan/t, August 2026",2027-01-01,opened
+ordos_guide,https://cnsubsites.chinadaily.com.cn/investordos/2025-11/27/c_188035.htm,"Ordos industrial power about 0.45 yuan/kWh, green about 0.4; promotional",2027-01-01,opened
+mit_ordos,https://web.mit.edu/sequestration/tools/projects/ordos.html,"Ordos 100,000 t/y capture-and-storage demonstration 210m yuan; operating 2011; page not updated since 2016",2027-01-01,opened
+china_gobi,https://china-environment-news.net/2026/06/22/chinas-largest-direct-air-capture-plant-is-under-construction-in-the-gobi-desert/,"50,000 t/y air capture unit in Inner Mongolia under construction with Climeworks collectors; no cost",2027-01-01,opened
+carbonbox,https://www.chinadaily.com.cn/a/202407/26/WS66a33111a31095c51c510204.html,"CarbonBox air-capture module, about 600 t/y; no cost or energy figures",2027-01-01,search summary
+iea_ghr2026_summary,https://www.iea.org/reports/global-hydrogen-review-2026/production,"alkaline electrolyser 2025: China 500-1100 $/kW, elsewhere 1900-2500",2027-01-01,search summary
+iea_commentary,https://www.iea.org/commentaries/what-explains-the-cost-advantage-of-chinese-electrolysers,not read,2027-01-01,refused (403)
+irena_2024_summary,https://www.pv-magazine-india.com/2025/07/23/global-average-solar-lcoe-stood-at-0-043-kwh-in-2024-says-irena/,"solar installed cost China 591 $/kW, India 525, world 691; China wind LCOE 0.029 $/kWh",2027-01-01,search summary
+taizhou_2022,https://english.jschina.com.cn/23262/202201/t20220113_7384903.shtml,"Taizhou capture: planned 455m yuan; 130,000 t/y first phase, 500,000 t/y later; scope of the sum unclear",2027-01-01,search summary
+petra_recalled,,"Petra Nova about $1bn for 1.4m t/y",2027-01-01,recalled; not opened
+igx_dahej,https://www.tribuneindia.com/news/business/igx-benchmark-gas-price-index-falls-11-yoy-in-oct-2025-first-sslng-trade-executed-at-hazira,"Indian gas exchange about 11-12 $/MMBtu, October 2025",2027-01-01,search summary
+gerc_solar,https://solarquarter.com/2026/09/08/gerc-defers-inr-2-34-kwh-tariff-for-1250-mw-solar-procurement-over-grid-stability-concerns-in-gujarat/,"Gujarat solar tariff 2.34 rupees/kWh deferred over curtailment",2027-01-01,search summary
+curtail_baker,https://www.bakerinstitute.org/research/balancing-renewable-energy-boom-and-grid-reliability-china,"Xinjiang solar curtailment 13.7 % in 2025",2027-01-01,search summary
+curtail_pvtech,https://www.pv-tech.org/chinas-soaring-clean-power-curtailment-highlights-regulatory-gaps/,"official national curtailment H1 2026: wind 9.1 %, solar 8.6 %; others estimate more",2027-01-01,search summary
+gulf_t3,../gulf_t3/README.md,"design lines and Texas figures",2027-01-01,sibling note
+baseline_t3,../baseline_t3/common_c0.csv,"current-cost method and Ordos sorbent figure 788",2027-01-01,sibling note
+passive_e20,../passive_e20/README.md,"mature contactor and plant capital behind gulf_t3",2027-01-01,sibling note
+ningdong_dac,https://yespress.io/carbonology,"air-capture unit at Ningdong: 180m yuan with solar, 5,000 t/y target, about 70 % built",2027-01-01,search summary; page refused (403)
+citygate,https://www.shantou.gov.cn/stzdly/80090201/201905/bfb4ae7f3f92413eb61d6bdc22f787a9/files/16972489de24470e82b52c356b96e557.pdf,"2019 table: Inner Mongolia city-gate gas 1,220 yuan per 1,000 m3; a September 2026 report repeats it and gives Baotou non-household 3.049 yuan/m3",2027-01-01,search summary
+woodmac_2025,https://www.woodmac.com/press-releases/china-claims-70-90-cost-advantage-in-power-plant-carbon-capture-as-european-projects-face-costs-approaching-us$300-per-tonne/,"Chinese owners claim 55-70 % less capital per tonne for flue-gas capture than Europe; unverified, scope not stated",2027-01-01,opened by the checker
+ordos_storage_lca,https://www.mdpi.com/2073-4441/17/15/2320,"Ordos saline store, 1 Mt/y: whole chain from a point source 150-195 yuan/t without labour; storage not split out; at least three wells",2027-01-01,opened by the checker

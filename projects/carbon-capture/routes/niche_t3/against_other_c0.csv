@@ -1,0 +1,6 @@
+reference,c0_usd,source,floor_pct,works_pct,expected_pct
+Germany,659,airstream_t3,2.3,35.2,38.3
+"Kosovo, cheaper machine",887,kosovo_c0.csv,1.7,26.1,28.5
+Korea (dear gas and storage),969,baseline_t3,1.6,23.9,26.1
+Mount Keith on 607,607,desert_t3: storage chain of Moomba,4.1,13.7,21.7
+Mount Keith on 662,662,"redteam_t3: CO2 piped about 600 km, not final",3.7,12.5,19.9
