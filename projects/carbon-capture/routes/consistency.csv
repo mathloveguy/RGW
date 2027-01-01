@@ -426,7 +426,7 @@ Savanna fire lowest cost (U09),USD/net t,cells_e20,2.0 floor,coverage_e20,12 (bo
 Savanna fire expected,USD/net t,cells_e20,37,fire_e20,38,46,fire_evidence_e20,differ-explained,fire_e20 explains its match with cells_e20; both are replaced by 46 in fire_evidence_e20 (dated lines)
 Savanna fire floor,USD/net t,cells_e20,2.0,fire_e20,2.0,2.0,fire_e20,agree,Class C; paper case
 "Paying the owner, Acre, reused as the comparison for buying",USD/net t,purchase_e20,"58.4 (payment design, same place)",standing_e20,58,58,standing_e20,agree,Class C; paper case for the purchase side
-"Paying the owner, Acre far west (Jurua), reused",USD/net t,purchase_e20,44.9,standing_e20,45,45,standing_e20,agree,Area derived; not a documented place
+"Paying the owner, Acre far west (Jurua), reused",USD/net t,purchase_e20,44.9,standing_e20,45,45,standing_e20,agree,Area was derived when written; jurua_area_e20 has since read a published area
 "Buying against paying, Acre",USD/net t,purchase_e20,135 bought,standing_e20,58 paid,58 paid; 135 bought,purchase_e20,differ-explained,Different designs: capital on land and buyer-only costs
 "Acre forest cost, purchase note against forest design",USD/net t,purchase_e20,58.4 (payment design),forest_design,48,58,standing_e20,differ-explained,standing_e20 explains the rise from 48 with measured survival
 "Savanna early burning expected, as quoted",USD/net t,switch_south_e20,38,fire_e20,38,46,fire_evidence_e20,stale,Quotes fire_e20's earlier figure; replaced by fire_evidence_e20
@@ -455,3 +455,20 @@ Priced cell quoted: floating plants buried,USD/net t,switch_sweep_e20,65 (bound)
 Priced cell quoted: fenced horse and bison herds,USD/net t,switch_sweep_e20,"2,590",cells_e20,"2,590","2,590",cells_e20,agree,Mostly avoided thaw
 Priced cell quoted: clay on plankton blooms,USD/net t,switch_sweep_e20,"13,300",cells_e20,"13,300","13,300",cells_e20,agree,
 Switch list floors are not costs (FMNR example),USD/net t,switch_list_e20,2.6 (floor from search extracts),classc_e20,90 (expected),90,classc_e20,differ-explained,switch_list_e20 states its floors are not costs; no floor in it may be carried as a cost
+"Savanna burning expected, with and without a waiting gate",USD/net t,fire_gate_e20,38 (30-50),fire_evidence_e20,46 (40-55),38 with gate; 46 without,fire_gate_e20,differ-explained,Different design: four-year wait; saving is gone if others do not join unpaid
+Far-west Acre regrowth expected,USD/net t,jurua_area_e20,45 (31-78),standing_e20,45,45,jurua_area_e20,agree,Same model; range widened; no parcel
+Far-west Acre pasture area,ha,jurua_area_e20,"221,492 (published, upper figure)",standing_e20,"about 71,000 (derived)","221,492",jurua_area_e20,differ-explained,jurua_area_e20 found a published 2023 area
+"Far-west Acre regrowth, against forest design",USD/net t,jurua_area_e20,45,forest_design,37,45,jurua_area_e20,differ-explained,standing_e20 explains the rise with measured survival; area now published
+Can a far-west figure below 58 be carried,text,jurua_area_e20,"yes: 45, published price and area",purchase_e20,no documented area; 45 kept as derived,"yes, no parcel",jurua_area_e20,differ-explained,purchase_e20 predates the published area; its correction points to jurua_area_e20
+Far-west cost with all six low-capacity land samples,USD/net t,jurua_area_e20,46,purchase_e20,46 (corrected from 45),46 (45 carried),jurua_area_e20,agree,INCRA sample reading corrected by both checks
+"Kept young regrowth, Acre, against planted-from-pasture design",USD/net t,switch_three_e20,66,standing_e20,58,58 and 66 are different designs,standing_e20,differ-explained,"No planting to pay for, but more would stand anyway"
+Stopping re-clearing of regrowth: floor against expected,USD/net t,switch_three_e20,74 Queensland; 66 Acre,switch_list_e20,1.2 (floor from search extracts),66-74,switch_three_e20,differ-explained,Switch list floors are not costs
+Wild grazers: floor against result,USD/net t,switch_three_e20,no figure (nothing to buy),switch_list_e20,0.89 (floor),no figure,switch_three_e20,differ-explained,Switch list floors are not costs; nothing can be bought
+Wolves: floor against result,USD/net t,switch_three_e20,no figure,switch_list_e20,0.26 (floor),no figure,switch_three_e20,differ-explained,Switch list floors are not costs; effect and cost unsourced
+Buried slash expected,USD/net t,slash_design_e20,85 in place; 146 one monitored pit,expected,85,85-146,slash_design_e20,differ-explained,Different designs; 85 monitoring is only sampled
+"Buried slash, sampled against checked monitoring",USD/net t,slash_design_e20,about 109 with trench checks,calib_e20,85.2 (77.1-90.7),85-146,slash_design_e20,differ-explained,calib_e20 swaps overheads only and does not check each trench
+Buried wood against dry-stored mill residue,USD/net t,slash_design_e20,139-269 pits and cells,vault_e20,120-203,not one design,vault_e20,differ-explained,Different residues and stores
+"Storm wood in landfills, as quoted",USD/net t,slash_design_e20,118,sweep_e20,118,118,sweep_e20,agree,Class B; paper case
+Marquis stored fermentation CO2,USD/net t,ferment_site_e20,47 (about 48 with Illinois monitoring rule),biogenic_cut_e20,47,47,biogenic_cut_e20,agree,Unbuilt; not air capture
+Cheapest site against spare wells with everything counted,USD/net t,ferment_site_e20,47 Marquis; 64 One Earth,spare_e20,67,47 unbuilt; 67 existing plant,ferment_site_e20,differ-explained,Different operating cases: new sites against topping up an existing well
+Marquis against hub study,USD/net t,ferment_site_e20,47,hub_e20,47,47,hub_e20,agree,Not air capture

@@ -115,3 +115,5 @@ An AI check, not expert review. New rows are in `check.csv` (40,000 draws); no p
 **Corrected in the text:** the 5 % capital row now shows paying at the same rate (53 / 40; $60 had been set beside the 7.5 % figure); "neither would plausibly bring buying to $20" narrowed; warnings added on the two cheap "pay" figures.
 
 **Carry (Acre):** floor $14; $116 if it works (no refusal or collapse, guarding has its usual effect; paying on the same footing $51); **$135 expected**; class C; paper case.
+
+**Correction (1 January 2027, later the same day):** the "Confirmed" paragraph above misread which Juruá sample INCRA dropped. It was a R$4,500 offer, not the R$5,503 sale, which INCRA counts as medium-capacity pasture. All six low-capacity samples average R$3,247 (not R$3,414), and paying then costs $46 (not $45). The row in `check.csv` is corrected; no headline figure of this note changes. See [jurua_area_e20](../jurua_area_e20/README.md).

@@ -1,0 +1,47 @@
+place,input,low,mode,high,kind,tag,basis
+common,ch4_air,0,,0.25,uniform,U+A,"share of lost carbon leaving as methane if air gets in; top is half the airless share, the inventory rule for semi-aerobic landfill"
+common,loss_ok,0.01,0.05,0.14,triangular,S+A,"carbon lost in 100 y if the pit holds: excavated landfill wood 0.7-9%, Puro default 8.8%, lab softwood branches 0-9.5%; top allows slash needles"
+common,loss_wet,0.08,0.14,0.29,triangular,S+A,carbon lost if water gets in and the pit stays airless: top is the highest loss in optimised laboratory landfills (hardwood 29%)
+common,loss_air,0.2,0.5,0.7,triangular,A,"carbon lost if air gets in (cover breach, digging); mostly as CO2"
+common,ox,0,0.1,0.36,triangular,S+A,share of methane oxidised in the cover; 36% is a landfill mean quoted by Puro
+common,dens,0.15,0.22,0.3,triangular,A,dry tonnes of wood per m3 placed
+common,depth,4,6,10,triangular,D+A,waste depth m; Mast MT1 chamber is about 4 m
+common,cover,1.5,2.0,2.5,triangular,A,"compacted clay and soil cover, m"
+common,dig,3,5,10,triangular,A,"dig and put back, USD per m3 of pit"
+common,capx,3,6,12,triangular,A,"extra to place and compact the cover, USD per m3"
+common,place,3,6,12,triangular,A,"spread and compact the wood, USD per dry t"
+common,land_m2,0.5,2,6,triangular,A,"land or lost use, USD per m2 taken (1.5 x pit area)"
+common,fuel,0.02,0.05,0.08,triangular,N,"project fuel, t CO2e per dry t"
+common,mon,8000,20000,50000,triangular,A,"monitoring and site care per pit per year, 100 years: gas survey, walk-over, report"
+common,setup,60000,150000,400000,triangular,A,"site study, permit, design, easement, project validation, per pit"
+common,audit,8000,20000,40000,triangular,A,yearly verification audit per pit while filling
+common,fee,1.02,6,6,triangular,N,registry fee USD per net t
+common,repair,0.5,1.5,4,triangular,A,repair and liability fund USD per net t
+common,ohead,0.05,0.1,0.2,triangular,A,overhead and insurance on handling and earthworks
+common,sunk,50000,100000,250000,triangular,A,spent before a refusal
+common,liner,8,15,30,triangular,A,extra per dry t if the permit demands a liner and drainage
+forest,haul,12,24,45,triangular,D+A,"load at pile and haul to a central pit, USD per dry t, 20,000 t pit (published loader and truck rates give 16 at 10 km round trip)"
+forest,base_left,0.02,0.03,0.1,triangular,N+A,carbon that would have stayed anyway (char; slow unburned piles)
+county,haul,0,3,10,triangular,A,"move from where the wood already arrives to the cell, USD per dry t"
+county,base_left,0.02,0.05,0.15,triangular,N+A,"carbon that would have stayed (mulch, compost)"
+county,moist,0.2,0.35,0.45,triangular,A,water share of received weight
+county,regas,0,0.5,1.0,triangular,A,if the wood is burned for energy today: share of that energy replaced by gas
+orchard,haul,12,22,40,triangular,D+A,"load and haul to a clay site, USD per dry t, 20,000 t pit"
+orchard,grind,12,20,35,triangular,U,"grinding at the orchard, USD per dry t (600-1,000 USD an acre at about 30 t)"
+orchard,base_left,0.04,0.073,0.15,triangular,S+A,carbon kept in soil by whole-orchard recycling (CDFA factor 7.3%)
+orchard,loss_ok,0.03,0.09,0.2,triangular,S+A,"hardwood: lab branches lost 17-29%, excavated hardwood up to 18% at 46 y"
+forest,chance: refuse,0.4,0.4,0.4,chance,A,judgment
+forest,chance: fail,0.15,0.15,0.15,chance,A,judgment
+forest,chance: liner,0.25,0.25,0.25,chance,A,judgment
+forest,chance: burned,0.85,0.85,0.85,chance,A,judgment
+forest,chance: energy,0.0,0.0,0.0,chance,A,judgment
+county,chance: refuse,0.25,0.25,0.25,chance,A,judgment
+county,chance: fail,0.1,0.1,0.1,chance,A,judgment
+county,chance: liner,0.35,0.35,0.35,chance,A,judgment
+county,chance: burned,1.0,1.0,1.0,chance,A,judgment
+county,chance: energy,0.5,0.5,0.5,chance,A,judgment
+orchard,chance: refuse,0.3,0.3,0.3,chance,A,judgment
+orchard,chance: fail,0.15,0.15,0.15,chance,A,judgment
+orchard,chance: liner,0.25,0.25,0.25,chance,A,judgment
+orchard,chance: burned,1.0,1.0,1.0,chance,A,judgment
+orchard,chance: energy,0.0,0.0,0.0,chance,A,judgment

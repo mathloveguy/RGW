@@ -1,0 +1,15 @@
+case,expected_usd_per_net_t,base_expected,tag
+E permits certain,56.9,64.2,D on A
+E county refusal odds worse (0.60 not 0.80),72.0,64.2,D on A
+E power $45/MWh,60.2,64.2,D on A
+E capital spent before today left out (NOT all-in),40.8,64.2,D on A
+E no outside (DOE) study money counted and no carrying charge while waiting (favorable bound),58.4,64.2,D on A
+M permit surely extended beyond six years,40.7,47.2,D on A
+M appeal certain to fail (permit stands),47.1,47.2,D on A
+M power $45/MWh,43.2,47.2,D on A
+M equipment always 2.1 times the engineering estimate,51.8,47.2,D on A
+M with Illinois's 30 years of monitoring and insurance (not in headline),47.9,47.2,D on A
+E with Illinois's 30 years of monitoring and insurance (not in headline),65.9,64.2,D on A
+R permits and plant certain,48.4,52.4,D on A
+R storage permit odds worse (0.40 not 0.65; a judge has voided it),56.2,52.4,D on A
+R power $45/MWh,48.3,52.4,D on A

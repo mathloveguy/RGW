@@ -94,7 +94,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SELF = Path(__file__).name
-TIMEOUT = 300  # seconds per script (consent_e20/thresholds_e20.py needs about 115)
+TIMEOUT = 900  # seconds per script (gap_e20/gap.py has needed about 285 on a loaded machine)
 KNOWN_STATUSES = ("stops by design", "needs a data file")
 STATUS_ORDER = ("failed", "differs", "line endings only", *KNOWN_STATUSES,
                 "reproduced", "ran, wrote no CSV")

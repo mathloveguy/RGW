@@ -67,7 +67,7 @@ test,place,variant,expected_usd_per_net_t,note
 1 pay: remoteness,Western Amazonas,"establishment, upkeep and monitoring doubled (assumed)",77.3,
 1 pay: remoteness,Western Amazonas,both of the above,79.3,
 1 pay: remoteness,Acre far west (Jurua),"establishment, upkeep and monitoring doubled (assumed)",75.3,
-1 pay: price,Acre far west (Jurua),"rent from all six low-capacity samples, R$3,414 (INCRA drops a R$5,503 sale)",44.5,
+1 pay: price,Acre far west (Jurua),"rent from all six low-capacity samples, R$3,247 (INCRA drops a R$4,500 offer)",46,
 2 buy: same rate for both,"Acre, all degraded pasture",capital 4.4 %: pay,51.6,
 2 buy: same rate for both,"Acre, all degraded pasture",capital 4.4 %: buy,99.6,
 2 buy: same rate for both,"Acre, all degraded pasture","capital 4.4 %: buy without buyer-only costs, resold as pasture",55.3,

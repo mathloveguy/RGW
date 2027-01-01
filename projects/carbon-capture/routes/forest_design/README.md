@@ -1,5 +1,7 @@
 # Forest regrowth: the cheapest programme design
 
+> **Later findings (1 January 2027):** the far-western Acre zone now has a published pasture area, and paid regrowth there is carried at $45 a net tonne (range $31-78), paper case with no parcel ([far-west note](../jurua_area_e20/README.md)).
+>
 > **1 January 2027, later finding:** with measured survival the best design is about $58 (42-82) on documented Acre land, not $48, and $45 (31-63) far west, not $37; renewal and programme figures also moved ([standing note](../standing_e20/README.md)). Details are in dated lines at the end of this note.
 
 This is storage for decades, not durable removal (class C).

@@ -1,6 +1,8 @@
 # Index of notes and full route table
 
-This page lists 126 notes: the 74 behind the [$5 summary](README.md) and fifty-two [added for the $20 target](#added-for-the-20-expected-cost-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
+**Notice, 1 January 2027:** the owner has replaced the $5 and $20 targets with a design at or below 3% of the current cost in each situation; that work will have its own page.
+
+This page lists 131 notes: the 74 behind the [$5 summary](README.md) and fifty-seven [added for the $20 target](#added-for-the-20-expected-cost-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
 
 ## Index
 
@@ -85,7 +87,7 @@ This page lists 126 notes: the 74 behind the [$5 summary](README.md) and fifty-t
 
 ## Added for the $20 expected-cost target
 
-Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](target20/README.md), with a [reviewer's packet for this target](review/target20.md). "Expected" counts refusals and failures. Seventeen notes on designing for lower cost were added on 1 January 2027; their routes are in the [$20 page's tables](target20/README.md#designing-for-lower-cost-1-2-january-2027), not in the route table below.
+Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](target20/README.md), with a [reviewer's packet for this target](review/target20.md). "Expected" counts refusals and failures. Twenty-two notes on designing for lower cost were added on 1 January 2027; their routes are in the [$20 page's tables](target20/README.md#designing-for-lower-cost-1-2-january-2027), not in the route table below.
 
 | Note | Question | Headline | By |
 |---|---|---|---|
@@ -109,7 +111,7 @@ Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](targe
 | [replication/forest](replication/forest/README.md) | Forest regrowth, rebuilt blind? | $64 on Amazon pasture; superseded by `reconcile_forest` | S, blind |
 | [replication/reconcile_forest](replication/reconcile_forest/README.md) | Forest regrowth, settled? | Class C: with re-clearing [inferred from satellite studies](standing_e20/README.md), expected about $77 (51-114) in Acre, $117 in Pará, $29 on paper (central $46, $67, $16); no examined documented deployment at $20 | O/S |
 | [forest_design](forest_design/README.md) | Cheapest forest programme design? | Class C: $48 on documented Acre land at its assumed loss rate (now [$58](standing_e20/README.md)); real programmes about $77-92 all-in per tonne standing at 30 years if payment stops ($45-83 at the older assumed loss); $20 not reached | O/S |
-| [standing_e20](standing_e20/README.md) | How long does paid regrowth stand? | Two parts, both checked. Unmeasured; inferred: Acre best design $58 (42-82), far west $45 (31-63, area derived); ordinary design $77; 1,000-year fund at least about $81 (documented Acre); not durable removal | S/O |
+| [standing_e20](standing_e20/README.md) | How long does paid regrowth stand? | Two parts, both checked. Unmeasured; inferred: Acre best design $58 (42-82), far west $45 (31-63, area then derived; since published, see `jurua_area_e20`); ordinary design $77; 1,000-year fund at least about $81 (documented Acre); not durable removal | S/O |
 | [china_acid_e20](china_acid_e20/README.md) | A better acid-buying site in China? | None: the largest buyer found uses acid as a treatment reagent; no works reaches the $100 size | S/O |
 | [idle_lime_e20](idle_lime_e20/README.md) ([details](idle_lime_e20/details.md); [second](idle_lime_e20/second/README.md) and [third](idle_lime_e20/third/README.md) searches) | Idle waste lime to spread? | Three searches, 68 candidates in 21 countries: no documented idle, reactive stock; best paper case Qingzhen $352-707, one-off; none at or below $100 | O/S |
 | [boiler_char_e20](boiler_char_e20/README.md) | Char kept from sugar-mill boilers? | Class B: pyrolyser about $134 expected, above buried slash; retuning gives no net removal; no mill with measured surplus | S/O |
@@ -121,7 +123,7 @@ Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](targe
 | [slurry_e20](slurry_e20/README.md) | Organic waste slurry down deep wells? | $840 and $1,120 at two real sites ($699 at a size never reached), $333 on paper; 1,000-year storage unproven | S/O |
 | [claims_e20](claims_e20/README.md) | What does the market record show near $20? | No durable tonne sold near $20; lowest 1,000-year prices about $100-150 | S/O |
 | [tests_e20](tests_e20/README.md) | Which checks could move an answer toward $20? | Free desk checks all done; left are downloads, contact and money; only expert review (0.5% and 0.3%, two models) and a register download (0.1% and 0.02%) could reach $20 | S/O; updates checked |
-| [rules_e20](rules_e20/README.md) | Would different rules change the answer? | Only Rosignano could pass, if avoided acid counts and is worth about $108 a tonne ([settled consent odds](consent_e20/README.md); $88 at earlier odds); relaxed rules also pass paper wastewater and paper forest, and a derived-area Acre zone, none a documented site; decades of storage accepted: forest $58, no pass | O/S |
+| [rules_e20](rules_e20/README.md) | Would different rules change the answer? | Only Rosignano could pass, if avoided acid counts and is worth about $108 a tonne ([settled consent odds](consent_e20/README.md); $88 at earlier odds); relaxed rules also pass paper wastewater and paper forest, and a far-western Acre zone (area then derived), none a documented site; decades of storage accepted: forest $58, no pass | O/S |
 | [outlook_e20](outlook_e20/README.md) | How likely is $20 by 2035 or 2040? | Judgments: durable removal from air at $20 by 2040, about 0.5% and 1.6%; both re-judged after the later results and both fell (were about 1% and 2.5%) | O and S, separately, compared once, then each re-judged |
 | [evidence/verification_e20](evidence/verification_e20/README.md) | Do the sources say what the notes say? | Two batches: of 40 figures 36 matched, 1 other meaning, 3 not opened; of 42 more, 37 matched, 1 differed, 3 other meaning, 1 not opened; errors corrected | S |
 | [calib_e20](calib_e20/README.md) | Which cost lines are too high, on two operating projects? | Class A: Halifax model probably 2x high (rebuilt $484 if it works, $548 expected, against $1,000; contract price $272); overheads mixed | O/S |
@@ -141,6 +143,11 @@ Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](targe
 | [liana_e20](liana_e20/README.md) | How cheap is liana cutting, done properly? | Liana cutting, Sabah; $59, class C, paper case | S/O |
 | [switch_sweep_e20](switch_sweep_e20/README.md) | Which cheap switches remain unpriced? | 120-cell sweep; cheapest new case $81, class C, paper | O/S |
 | [switch_list_e20](switch_list_e20/README.md) | What would a blind list of switches contain? | Blind list of 51 switches; floors only, not costs; completeness cannot be claimed | S, not checked |
+| [fire_gate_e20](fire_gate_e20/README.md) | Can waiting before paying lower savanna burning's cost? | Class C, paper case: floor 2.15, central 15, expected $38 (30-50); saving lost if others do not join the scheme unpaid | O/S |
+| [jurua_area_e20](jurua_area_e20/README.md) | Is there documented pasture in far-western Acre? | Far-west regrowth $45 ($31-78), class C, paper case; published price and area, no parcel | S/O |
+| [switch_three_e20](switch_three_e20/README.md) | Three switches the sweep missed? | Kept regrowth $66-74, class C; grazers and wolves cannot be bought | S/O |
+| [slash_design_e20](slash_design_e20/README.md) | Cheaper wood burial? | No: $139-269 expected; paper cases; class unproven (B assumed) | S/O |
+| [ferment_site_e20](ferment_site_e20/README.md) | Cheaper fermentation-CO2 site? | No: Marquis $47, RoughRider $52, One Earth $64; not air capture | S/O |
 
 ## All routes
 

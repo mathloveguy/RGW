@@ -1,0 +1,4 @@
+key,design,floor,if_it_works,expected,p10,median,p90,share_le20,share_le30,share_le50,share_no_removal,net_Mt_per_yr_expected,net_Mt_per_yr_if_it_works
+M,"Marquis, Hennepin IL (unbuilt; permit under appeal)",21.1,47.1,47.2,37.4,42.9,no removal,0.0000,0.0000,0.6284,0.1496,0.721,0.848
+E,"One Earth, Gibson City IL (capture built; waiting for permits)",29.8,56.9,64.2,52.4,59.2,no removal,0.0000,0.0000,0.0267,0.3145,0.244,0.357
+R,"RoughRider, Glen Ullin ND (paper case: plant not built)",26.9,48.4,52.4,46.4,no removal,no removal,0.0000,0.0000,0.2307,0.6789,0.165,0.514

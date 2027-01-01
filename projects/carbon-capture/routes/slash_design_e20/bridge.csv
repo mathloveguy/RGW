@@ -1,0 +1,8 @@
+handling,decay,mean_handling_usd_per_dry_t,expected_usd_per_net_t,expected_net_t_per_dry_t
+"study's handling, in place",study's decay (30/50/95% kept),35.8,85.0,0.531
+"study's handling, in place","this note's pit decay, failures included",35.8,61.5,0.784
+"in-place trench at this note's rates, no haul, dug soil as cover",study's decay (30/50/95% kept),34.4,82.0,0.531
+"in-place trench at this note's rates, no haul, dug soil as cover","this note's pit decay, failures included",34.4,59.5,0.784
+central pit at this note's rates,study's decay (30/50/95% kept),79.8,176,0.531
+central pit at this note's rates,"this note's pit decay, failures included",79.8,123,0.784
+"study's handling, plus a 200 USD visit to every 50 dry t trench each ten years for a century [A]",study's decay (30/50/95% kept),35.8,109,0.531

@@ -242,7 +242,7 @@ REMOTE = dict(est=2, up=2, mrv=2)
 ck("1 pay: remoteness", WA, "establishment, upkeep and monitoring doubled (assumed)", pay_x(WA, case=more(WA, **REMOTE)))
 ck("1 pay: remoteness", WA, "both of the above", pay_x(WA, case=dict(more(WA, **REMOTE), rent=around(2031.35))))
 ck("1 pay: remoteness", JU, "establishment, upkeep and monitoring doubled (assumed)", pay_x(JU, case=more(JU, **REMOTE)))
-ck("1 pay: price", JU, "rent from all six low-capacity samples, R$3,414 (INCRA drops a R$5,503 sale)", pay_x(JU, case=dict(SITES[JU][0], rent=around(3413.81))))
+ck("1 pay: price", JU, "rent from all six low-capacity samples, R$3,247 (INCRA drops a R$4,500 offer)", pay_x(JU, case=dict(SITES[JU][0], rent=tuple(z * 3246.71 / 2996.05 for z in SITES[JU][0]["rent"]))))
 
 STRIP = dict(tau=0.0, mgmt=0.0, same_leak=True, pf=1 / 1.167)
 for name in (AC, JU, WA):

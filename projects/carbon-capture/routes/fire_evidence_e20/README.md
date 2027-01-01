@@ -1,5 +1,7 @@
 # Savanna burning: is the gain real, and does the land need the money?
 
+> **Later findings (1 January 2027):** waiting four years before paying might lower the expected cost to about $38 (30-50), only if others join the government scheme unpaid; $46 stands without that gate ([gate note](../fire_gate_e20/README.md)).
+
 **AI model results from desk work. Nothing was measured by us, nobody was contacted, and no expert has reviewed this.**
 
 **Result.** The expected cost of early, cooler burning on new northern Australian land is about **$40-55 per net tonne** (figure carried: $46; was $38), with wider ends of $35-115. It is still a **paper case**, storing carbon only for **decades** (class C) and only while burning goes on, and we found no measurement of the gain on a managed landscape.

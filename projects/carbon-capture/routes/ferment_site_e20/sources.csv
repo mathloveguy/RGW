@@ -1,0 +1,29 @@
+key,url,what_was_read,date_opened,status
+rex_10q,https://www.sec.gov/Archives/edgar/data/0000744187/000093041326003623/c118173_10q-ixbrl.htm,"to 31 Oct 2026: sequestration project $59.5M spent, $0.2M committed; capture and compression built, testing not complete; EPA draft permit 17 Aug 2026; state and county permits still needed; 175M gal construction permit; easements for the first well about 15 years; read through a page-reading tool",2027-01-01,opened
+oe_narr,https://www.epa.gov/system/files/documents/2023-02/One_Earth_Project_Narrative_0.pdf,"about 458,000 t/y at 160M gal; two reciprocating compressors, TEG dryer; 5 mile pipeline; three wells of 30 Mt; 4.5 Mt/y hub; 10-year post-injection period asked; closure and emergency estimate $15,289,459",2027-01-01,opened
+news_oe,https://www.25newsnow.com/2026/12/11/proposed-co2-pipeline-advances-state-level-local-approval-remains-outstanding-mclean-county/,"ICC pipeline application filed 2 Nov; EPA permit expected January 2027; McLean County use permit needed, unanimously denied December 2023",2027-01-01,opened
+marquis_narr,https://www.epa.gov/system/files/documents/2022-12/Marquis_Narrative.pdf,over a million tons a year; capture and compression to be built; one injection and two monitoring wells; 5 years of post-injection monitoring asked; no cost or power figure found by keyword,2027-01-01,opened
+marquis_qasp,https://www.epa.gov/system/files/documents/2025-09/508_1-marquis-il1556a0001.-attachmnent-k.pdf,"normal flow 118,224 to 386,353 lb/hr",2027-01-01,opened
+eab_docket,https://yosemite.epa.gov/OA/EAB_WEB_Docket.nsf/Active%20Dockets!OpenView,Marquis appeal UIC 26-01 still listed as active,2027-01-01,opened
+region5,https://www.epa.gov/uic/class-vi-permit-applications-region-5,application document list for Marquis and One Earth,2027-01-01,opened
+epa_permitted,https://www.epa.gov/uic/class-vi-wells-permitted-epa,no ethanol permit list on the page,2027-01-01,opened
+rex_expand,https://www.processingjournal.com/article/1131592/rex-expands-ethanol-capacity-while-advancing-carbon-capture,150 to 200M gal; $155.8M spent on expansion and capture together to Q3 2025,2027-01-01,opened
+rr_search,"web search summaries of North Dakota Monitor, 14 Dec 2026, and reprints","240M gal; 700,000 t/y; about 15 mile pipeline; former Summit storage site; $800-900M in all; start 2029",2027-01-01,search_excerpt
+nd_court_search,web search summaries,"storage law found unconstitutional below, Summit permit voided; Supreme Court heard arguments 30 November 2026",2027-01-01,search_excerpt
+purefield_search,web search summaries,"PureField Kansas permit 150,000 t/y; injecting since April 2026",2027-01-01,search_excerpt
+br_search,web search summaries,FS only Brazilian ethanol storage project seen; nothing found for Inpasa,2027-01-01,search_excerpt
+oe_deis_refused,https://downloads.regulations.gov/EPA-R05-OW-2026-6569-0297/content.pdf,403; not retried,2027-01-01,could_not_open
+ndmonitor,https://northdakotamonitor.com/2026/12/14/new-north-dakota-ethanol-plant-plans-to-use-part-of-summit-carbon-storage/,403; no mirror fetched,2027-01-01,could_not_open
+ford_chronicle,https://www.fordcountychronicle.com/articles/local/one-earth-sequestration-files-pipeline-application-with-commerce-commission/,403,2027-01-01,could_not_open
+oe_notice,https://www.epa.gov/publicnotices/epa-seeks-comments-intent-issue-permits-one-earth-sequestration-three-class-vi,404; draft permit and fact sheet not read,2027-01-01,could_not_open
+chk_marquis,https://www.epa.gov/newsreleases/epa-approves-carbon-storage-permit-putnam-county-illinois,"checker: permit 9 or 10 April 2026 (page gives both); 1.5 Mt a year, 9 Mt, six years, 12 years of monitoring",2027-01-01,opened
+chk_il_law,https://www.osti.gov/servlets/purl/3012696,"checker: University of Illinois report, 10 January 2026: state sequestration permit beside EPA's, at least 30 years of monitoring after injection, 25 M USD insurance, pipeline certificates barred until July 2026",2027-01-01,opened
+chk_rr,https://bioenergytimes.com/roughrider-energy-plans-240-million-gallon-corn-ethanol-plant-in-north-dakota/,"checker: 240M gal a year; Summit storage site about 15 miles north; operation targeted for 2029; rezoning approved; no CO2 tonnage, cost or pipe size",2027-01-01,opened
+chk_nd_void,https://www.yahoo.com/news/articles/summit-permit-co2-storage-voided-230011567.html,checker: 10 March 2026 report; district judge voided Summit's storage permits; no valid permit held,2027-01-01,opened
+chk_rr_tons,web search summaries,"checker: 700,000 tons a year; company says it will not need the state law on unwilling owners; Supreme Court argument 30 November 2026, no ruling found",2027-01-01,search_excerpt
+chk_oe_notice,https://www.epa.gov/node/301011,"checker: 404; search summary shows EPA's notice of intent to issue three permits, comments to 23 September 2026",2027-01-01,could_not_open
+chk_worldgrain,https://www.world-grain.com/articles/23423-north-dakota-ethanol-plant-under-development,checker: 403,2027-01-01,could_not_open
+chk_nd_dmr,https://www.dmr.nd.gov/dmr/oilgas/ClassVI,checker: no answer; state regulator's permit list not read,2027-01-01,could_not_open
+chk_purefield,https://www.epa.gov/newsreleases/epa-issues-class-vi-well-permit-purefield-carbon-capture-kansas,"checker: search summary only: permit 10 April 2026, 150,000 t a year, injecting",2027-01-01,search_excerpt
+biogenic_cut,../biogenic_cut_e20/,functions and inputs imported; its own sources.csv applies,2027-01-01,sibling note
+hub,../hub_e20/,cost model imported; its own sources.csv applies,2027-01-01,sibling note

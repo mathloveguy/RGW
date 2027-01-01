@@ -1,5 +1,7 @@
 # Cutting the cost of stored fermentation CO2
 
+> **Later findings (1 January 2027):** a search for a better fermentation-CO2 site found none; Marquis stays the cheapest at about $47-48 ([site note](../ferment_site_e20/README.md)).
+
 AI model results from desk work; nothing measured; nobody contacted; no expert review. 1 January 2027. 2025 USD per net tonne, storage class A, no credits or revenue.
 
 **Result (corrected by the check below): with every cost included, no examined design gets below an expected $47 (Marquis, Illinois, unbuilt, permit under appeal), and the new documents do not lower it. Extra tonnes into ADM Decatur's existing well would cost about $29 each for about 0.10 Mt a year, but only by leaving out the capital already spent; under the study's every-cost rule the same plant costs $67.**

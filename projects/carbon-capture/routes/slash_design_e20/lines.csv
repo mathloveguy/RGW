@@ -1,0 +1,43 @@
+place,line,usd_per_net_t_if_works
+forest,"gathering, loading, hauling",19.7
+forest,grinding,0
+forest,pit digging and backfill,18.7
+forest,clay cover,13.7
+forest,placing and compacting,4.93
+forest,liner demanded by the permit,0
+forest,overhead and insurance,5.7
+forest,land,1.87
+forest,"site study, permit, validation",0.897
+forest,"monitoring and site care, 100 years",3.04
+forest,verification audit,0.821
+forest,registry fee,6.0
+forest,repair and liability fund,1.5
+forest,total if it works and is allowed,76.8
+county,"gathering, loading, hauling",2.54
+county,grinding,0
+county,pit digging and backfill,19.2
+county,clay cover,14.1
+county,placing and compacting,5.08
+county,liner demanded by the permit,0
+county,overhead and insurance,4.1
+county,land,1.92
+county,"site study, permit, validation",2.08
+county,"monitoring and site care, 100 years",7.07
+county,verification audit,1.91
+county,registry fee,6.0
+county,repair and liability fund,1.5
+county,total if it works and is allowed,65.5
+orchard,"gathering, loading, hauling",30.1
+orchard,grinding,27.4
+orchard,pit digging and backfill,31.1
+orchard,clay cover,22.8
+orchard,placing and compacting,8.21
+orchard,liner demanded by the permit,0
+orchard,overhead and insurance,12.0
+orchard,land,3.11
+orchard,"site study, permit, validation",1.49
+orchard,"monitoring and site care, 100 years",5.07
+orchard,verification audit,1.37
+orchard,registry fee,6.0
+orchard,repair and liability fund,1.5
+orchard,total if it works and is allowed,150

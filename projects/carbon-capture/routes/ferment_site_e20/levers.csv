@@ -1,0 +1,9 @@
+step,usd_per_net_t_if_permitted,share_le30,share_le20,net_Mt_per_yr,tag
+"1 Marquis as modelled, permit stands",47.0,0.0000,0.0000,0.848,"D on A; levers are suppositions, not findings"
+2 plus permit surely extended,40.6,0.0000,0.0000,0.848,"D on A; levers are suppositions, not findings"
+3 plus power contract at $45/MWh,36.6,0.0033,0.0000,0.848,"D on A; levers are suppositions, not findings"
+4 plus equipment at 1.3 times the engineering estimate,33.5,0.0558,0.0000,0.848,"D on A; levers are suppositions, not findings"
+5 plus registry at $0.50,32.1,0.1935,0.0000,0.848,"D on A; levers are suppositions, not findings"
+6a plus well filled to the permitted 1.5 Mt a year (PAPER),26.8,0.8996,0.0000,1.32,"D on A; levers are suppositions, not findings"
+"6b filled to 1.5 Mt only, all else as row 2 (PAPER)",34.6,0.0293,0.0000,1.32,"D on A; levers are suppositions, not findings"
+"7 3 Mt a year on two wells, row 5 levers (PAPER, no such plant)",20.8,1.0000,0.3472,2.64,"D on A; levers are suppositions, not findings"
