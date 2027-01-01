@@ -2,7 +2,7 @@
 
 **Notice, 1 January 2027:** the owner has replaced the $5 and $20 targets with a design at or below 3% of the current cost in each situation; that work has its [own summary page](target3/README.md). No examined design meets 3% in any situation, either expected or if it works; the best paper designs that are not research-only cost about a fifth to a half of today's cost if they work, and more in some situations.
 
-This page lists 151 notes: the 74 behind the [$5 summary](README.md), fifty-seven [added for the $20 target](#added-for-the-20-expected-cost-target) and twenty [added for the 3% target](#added-for-the-3-of-current-cost-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
+This page lists 152 notes: the 74 behind the [$5 summary](README.md), fifty-seven [added for the $20 target](#added-for-the-20-expected-cost-target) and twenty-one [added for the 3% target](#added-for-the-3-of-current-cost-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
 
 ## Index
 
@@ -176,6 +176,7 @@ Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](targe
 | [invent_t3](invent_t3/README.md) | What would three inventions have to do? | Paper, Mount Keith: floor 2.3%, mature 39% if it works and 50% expected, if the inventions exist; no pass; tailings permeability unmeasured | O/S |
 | [redteam_t3](redteam_t3/README.md) | Is the 3% verdict wrong? | Verdict holds; tilled tailings keep 20% if they work and 32% expected of $415, the route's modeled present practice, not a machine; a new road-gravel design is $189 / 245, not established | O/S |
 | [niche_t3](niche_t3/README.md) | Alkaline material somebody already handles: any small case at 3%? | None at 3%; lowest Mount Keith tailings, 14% if it works and 22% expected of a machine there; new case Kosovo ash 35% / 38% of a German machine, uptake unmeasured | S/O |
+| [tailings_world_t3](tailings_world_t3/README.md) | Turned mine tailings elsewhere: does any mine come near 3%? | Paper, ten sites: none at 3%; cheapest idle Mount Keith, 14% if it works and 22% expected of a machine there; no mine laying tailings today is at or below 30%; 53,000 t a year at 20% if it works | S/O |
 
 ## All routes
 

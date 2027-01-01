@@ -1,0 +1,11 @@
+site,what_and_status,design,c0_row,c0_usd,c0_low_usd,floor_usd,works_usd,expected_usd,floor_pct,works_pct,expected_pct,works_pct_of_low_c0,expected_pct_of_low_c0,net_t_per_yr_works,net_t_per_yr_expected,input_basis
+"Dumont, Quebec","Ni; planned, dormant",turn + thinner lifts,quebec,1010,616,27.5,121,209,2.7,12.0,20.7,19.6,34.0,27825,6165,"S mill 105,000 t/d, 630 Mt facility; D area at Crawford's 21.5 m; A brucite, c as Baptiste"
+"Mount Keith, Western Australia",Ni; idle; BHP,turn + thinner lifts,australia,607,329,20.9,83,132,3.4,13.7,21.7,25.3,40.1,25389,10688,"S area, tonnes, brucite; c is the reference"
+"Baptiste, British Columbia",Ni; planned; FPX Nickel,turn + thinner lifts,alberta,873,552,39.1,214,323,4.5,24.5,37.0,38.8,58.6,14606,4457,"S tonnes (108 kt/d), brucite, c (about 40 % lost to frost, Power 2020); D area: 1,403 Mt, 73 % above ground, 60 m thick as in the 2013 plan, 1.4 t/m3"
+"Turnagain, British Columbia",Ni; planned; Giga Metals,turn + thinner lifts,alberta,873,552,55.5,238,414,6.4,27.3,47.4,43.1,75.0,12498,2759,"S feed, wet and cold; A area, brucite, c"
+"Crawford, Ontario",Ni; planned; Canada Nickel,turn + thinner lifts,quebec,1010,616,65.7,296,490,6.5,29.3,48.5,48.1,79.5,12191,3510,"S area, mill rate, brucite in reserves (minerals/deposition); A c as Baptiste, share left"
+"Kostanay (Zhitikara), Kazakhstan",asbestos; operating when last read (2018),turn + thinner lifts,ordos,788,639,68.0,342,513,8.6,43.4,65.2,53.6,80.3,3636,848,"D tonnes from 0.2 Mt fibre; A area, brucite, c"
+"Woodsreef, New South Wales",asbestos heaps; closed,re-lay and turn,australia,607,329,115.0,442,1004,18.9,72.7,165.5,134.2,305.3,10625,3451,"S 24 Mt, brucite"
+"Thetford and Black Lake, Quebec",asbestos heaps; idle; Arca contract nearby,re-lay and turn,quebec,1010,616,193.8,747,1803,19.2,73.9,178.5,121.2,292.7,9056,2261,S 450 Mt of waste rock; A brucite
+"Baie Verte, Newfoundland",asbestos heaps; idle,re-lay and turn,quebec,1010,616,290.2,1118,2702,28.7,110.7,267.5,181.5,438.7,6037,1507,S 47 Mt tailings; A brucite
+"Venetia, South Africa",kimberlite; paused; De Beers,turn + thinner lifts,australia (no African row),607,329,255.3,1218,2035,42.1,200.7,335.3,370.3,618.7,1078,271,"S tonnes, brucite-equivalent; A area"

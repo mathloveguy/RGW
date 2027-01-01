@@ -1,0 +1,10 @@
+Design stated before computing (tailings_world_t3, 2027-01-01, about 23:35 KST).
+Question: where in the world is turned ultramafic tailings cheaper than at Mount Keith, how many tonnes, any site at 3 %?
+Working tailings (operating, planned, idle Mount Keith taken as working): mineral_t3 tail() unchanged in form; per site:
+ area, tailings a year, brucite (caps the tonnes), a climate factor c on extra uptake, passes 20 x max(c, 0.6),
+ pass price by country, thinner lifts only where they lower the if-it-works cost; Crawford brucite halved for its own CO2 injection.
+ gain per hectare = mineral_t3 value x c x min(1, brucite/2).
+Old heaps (no new tailings): surface turning is a one-off of a few thousand tonnes, so the heap is re-laid in thin
+ layers and turned: mineral_t3 rock() per tonne of rock.
+Odds: refusal 0.30 operating, 0.50 asbestos or not yet built; failed uptake 0.35 brucite documented, 0.50 not, 0.60 kimberlite.
+Current cost: a capture machine in that country (common_c0.csv, nearest row).

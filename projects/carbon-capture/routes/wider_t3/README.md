@@ -10,7 +10,7 @@ All money is 2025 US dollars per net tonne. A **floor** is physics and low price
 
 | Reading: 3 % target | Floor only | If it works, first / mature | Expected, first / mature | Like for like? |
 |---|---|---|---|---|
-| **1. The study's: as designed, same place.** Machines $16.5-30.3 where designs exist (Texas 18.5, Iceland 27.6) | Below: Iceland (24.2), Texas (16.9, equipment free), research-only sea rock (9.2-11.8) | None / none | None / none | Same place: the study's rule. Mature figures assume many earlier plants |
+| **1. The study's: as designed, same place.** Machines $16.5-30.3 where designs exist (Texas 18.5, Iceland 27.6) | Below: Iceland (24.2), Texas (16.9, equipment free), research-only sea rock (9.2-11.8), Australia if three unmade inventions existed (13.9) | None / none | None / none | Same place: the study's rule. Mature figures assume many earlier plants |
 | **1b. The built plant's own design figure:** Iceland 1,370-1,440, so 41-43; Alberta test site 3,910, so 117 | Iceland, Alberta pass | None / none (lowest 288 / 212; Alberta 619 / 325) | None / none | Same place, but tiny or part-built plants against larger designs |
 | **2a. As delivered, first Icelandic plant:** 117-147 (Iceland) | Iceland passes | None / none (lowest 288 / 212) | None / none | No: small early plant, one audited quarter, staff judged |
 | **2b. As delivered, second Icelandic plant:** 330-840 (Iceland) | Iceland passes | **Pass (288) / pass (212)** | At 840 both pass (729 / 333). At 330 neither: mature misses by $3 | **No:** all announced capital charged to 12 of 72 units, against designs assumed built and running |
@@ -42,7 +42,7 @@ Fermentation CO2 was taken from the air by crops and caught at the fermenter. It
 | Fermentation CO2, Marquis, unbuilt: every cost / every saving | A, crops, at the fermenter | 47.2 / 35.7 | 7.6 / 5.7 | 3.2-8.6 / 2.4-6.5 |
 | Fermentation CO2, filling ADM Decatur's well, every cost | A, crops, at the fermenter | 66.6 | 11 | 4.5-12 |
 | Alkaline wastewater, works larger than any found (paper) | A, air through water | 55.7 | none | 3.8-10 |
-| Old waste-lime heap, China (may be gone) | A, air through rock | 352 | 45 | 24-64 |
+| Old waste-lime heap, China (may be gone) | A, air through rock | 352 | 53 | 24-64 |
 | Magnesia in an outfall, Halifax | A, air through water | 548 | 54 | 37-100 |
 | Forest slash buried, United States | B (100-1,000 years), air through plants | 85.2 | 14 | 5.8-16 |
 | Sawdust kept dry, Ghana | storage unproven, air through plants | 120 | 20 | 8.2-22 |
@@ -55,15 +55,15 @@ Fermentation CO2 was taken from the air by crops and caught at the fermenter. It
 **Nothing is at or below 3 % where a machine cost exists in the same country or region.** The lowest full expected costs there, by class and origin:
 
 - **Class A, crops, caught at the fermenter:** 7.6 % (Marquis, unbuilt, permit under appeal; 5.7 % if every saving is achieved). The next tonne at a well already paid for is 4.6 %, but that leaves money out.
-- **Class A, air through water or rock, no machine:** 45 % (the lime heap, compared with a machine in another Chinese province; the second model's own odds put the heap at $707, or 90 %).
+- **Class A, air through water or rock, no machine:** 53 % (the lime heap, compared with a machine in another Chinese province; the second model's own odds put the heap at $707, or 107 %).
 - **Class B:** 14 % (buried slash). **Class C:** 6.0 %. **Storage unproven:** 20 %.
 
 Five expected figures are under 3 % of the *dearest* machine anywhere ($44.1, East Mesa, California): the sunk-cost fermentation tonne, Marquis with every saving, two paper cases with no place, and savanna burning. East Mesa is dear because its store is 361 miles away, so this is not a like-for-like result.
 
 ## C. What would have to be true, and what the owner is choosing
 
-1. For any capture-machine design to pass, today's cost would have to be at least about $6,600 a tonne (mature, if it works), $7,900 (mature, expected), $9,600 (first plant, if it works) or $24,300 (first plant, expected). Place by place, that is at least 7.7, 12, 10 and 26 times the as-designed cost there (Iceland each time).
-2. Of the readings tested, only the delivered records of the two young sites above reach that.
+1. For any capture-machine design to pass, today's cost would have to be at least about $4,900 a tonne (mature, if it works; a composite of elements from several notes, Texas) or $6,600 for a single design (Texas); $6,800 (mature, expected; composite, Texas) against $7,900 for a single design; $9,600 (first plant, if it works; single) or $24,300 (first plant, expected; single). Place by place, that is at least 7.7 (single design, Iceland), 11 (mature expected, composite, Texas; 12 for a single design), 10 and 26 times the as-designed cost there (single designs, Iceland).
+2. Of the readings tested, only the delivered records of the two young sites above reach that at the design's own place.
 3. The readings answer different questions. "3 % of what a plant costs if it runs as designed" measures how much better a design is than today's design; no examined design meets it. "3 % of what has been paid per tonne so far" also counts today's plants reaching full output; some Icelandic and Alberta paper designs would meet it, if they ran as drawn. A price or a failure-counted figure gives targets of 27-39, which no design meets either.
 4. Accepting shorter storage, or CO2 that crops took from the air and a fermenter released, is a separate choice about what counts. With it the lowest percentages are about 5-8 %, still above 3 %, in the matched comparisons here.
 
@@ -80,6 +80,8 @@ Five expected figures are under 3 % of the *dearest* machine anywhere ($44.1, Ea
 Run: `python3 -B wider_t3.py` from this folder. It writes [readings.csv](readings.csv) and [context.csv](context.csv) from the notes' CSVs; [context_items.csv](context_items.csv) names each source row. [ledger.csv](ledger.csv) is empty: no new estimate.
 
 ## Independent check (1 January 2027, second AI session)
+
+Rerun on 1 January 2027 after upstream tables changed: rows for Ordos, Gujarat, composites and a three-inventions machine entered readings.csv (two new floor-only passes, one equal to Iceland's 24.2); the Ordos machine went from $788 to $661, moving the lime heap from 45 to 53 % (90 to 107 % on the second odds) and the grazing ban from 18 to 21 %. Composite designs are now counted in part C: the smallest current cost a mature pass needs fell from $6,600 to $4,900 if it works and from $7,900 to $6,800 expected (12 to 11 times); 7.7 times is unchanged.
 
 **Traced.** All 47 rows of context.csv were matched to their source rows, each to an expected figure; the rows of readings.csv were traced to target3, baseline_t3, rock_sea_t3, desert_t3 and machines_e20, and the two free-equipment floors to gulf_t3's check section. No number failed to trace. Reruns byte-identical.
 

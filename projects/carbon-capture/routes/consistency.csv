@@ -596,3 +596,16 @@ Qingzhen percent of machine,%,niche_t3,20 / 53 (of 661),china_t3,661,20 / 53,nic
 "Norway sea rock, wait not charged, mature",USD/net t,redteam_t3,53 / 63,rock_sea_t3,52.7 / 63.4 (no_waiting.csv),101 / 113 with the wait,rock_sea_t3,agree,
 "Norway sea rock, wait charged against not",%,redteam_t3,6.6 / 7.9,rock_sea_t3,13 / 14,13 / 14,rock_sea_t3,differ-explained,redteam_t3: the study charges the wait; uncharged is context only
 Dunite as road gravel against sea rock,USD/net t,redteam_t3,189 / 245 (689 borrowed),rock_sea_t3,101 / 113,101 / 113 sea; 189 / 245 gravel,rock_sea_t3,differ-explained,Different design; redteam_t3 cuts the lab rate to 40% as the sea-rock note does; gravel not established
+"Mount Keith tailings, works / expected (world survey)",USD/net t,tailings_world_t3,83 / 132,mineral_t3,83 / 132,83 / 132,mineral_t3,agree,
+"Mount Keith tailings, percent of machine there (world survey)",%,tailings_world_t3,14 / 22,niche_t3,14 / 22,14 / 22,mineral_t3,agree,
+"Mount Keith tailings, against piped machine (world survey)",%,tailings_world_t3,13 / 20 (of 662),redteam_t3,13 / 20,context only,redteam_t3,agree,
+Mount Keith tonnage if it works (world survey),net t/y,tailings_world_t3,"25,400 (10,700 expected)",niche_t3,"25,400","25,400",redteam_t3,agree,
+Mount Keith floor,USD/net t,tailings_world_t3,20.9,mineral_t3,24.7,24.7 (20.9 with thinner lifts),tailings_world_t3,differ-explained,"tailings_world_t3 check: same inputs with thinner lifts left out, cheaper at best prices"
+Machine cost: Australia row,USD/net t,tailings_world_t3,607,baseline_t3/common_c0.csv,607,607,baseline_t3,agree,
+Machine cost: Quebec row for eastern Canada,USD/net t,tailings_world_t3,"1,010",baseline_t3/common_c0.csv,"1,010","1,010",baseline_t3,agree,Nearest row; study model
+Machine cost: Alberta row for British Columbia,USD/net t,tailings_world_t3,873,baseline_t3/common_c0.csv,873,873,baseline_t3,agree,Nearest row; study model
+Machine cost: Ordos row borrowed for Kostanay,USD/net t,tailings_world_t3,788,china_t3,661,661,china_t3,stale,"Still uses the sorbent figure; 342 works would be 52 percent of 661, not 43"
+Crawford brucite grade,percent of ore,tailings_world_t3,1.61%,minerals/deposition,1.61% in reserves,1.61%,minerals/deposition,agree,
+Crawford tailings a year,Mt/y,tailings_world_t3,about 43 (mill rate),minerals/deposition,about 36 (surface phase),36-43,tailings_world_t3,differ-explained,"Different bases, each stated"
+Baptiste tailings a year,Mt/y,tailings_world_t3,39 (phase 1),minerals/deposition,39-59,39-59,minerals/deposition,agree,
+Dumont tailings a year,Mt/y,tailings_world_t3,"about 38 (mill 105,000 t/d)",minerals/deposition,15 (unverified),about 38,tailings_world_t3,differ-explained,tailings_world_t3 check says the daily rate is now documented; the older figure was marked unverified

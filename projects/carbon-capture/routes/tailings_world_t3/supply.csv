@@ -1,0 +1,25 @@
+pct_of_machine,case,set,net_t_per_yr,sites
+3,if it works,"all, planned included",0,none
+3,if it works,mines that exist,0,none
+3,if it works,laying tailings today,0,none
+3,expected,"all, planned included",0,none
+3,expected,mines that exist,0,none
+3,expected,laying tailings today,0,none
+10,if it works,"all, planned included",0,none
+10,if it works,mines that exist,0,none
+10,if it works,laying tailings today,0,none
+10,expected,"all, planned included",0,none
+10,expected,mines that exist,0,none
+10,expected,laying tailings today,0,none
+20,if it works,"all, planned included",53214,Dumont; Mount Keith
+20,if it works,mines that exist,25389,Mount Keith
+20,if it works,laying tailings today,0,none
+20,expected,"all, planned included",0,none
+20,expected,mines that exist,0,none
+20,expected,laying tailings today,0,none
+30,if it works,"all, planned included",92509,Dumont; Mount Keith; Baptiste; Turnagain; Crawford
+30,if it works,mines that exist,25389,Mount Keith
+30,if it works,laying tailings today,0,none
+30,expected,"all, planned included",16853,Dumont; Mount Keith
+30,expected,mines that exist,10688,Mount Keith
+30,expected,laying tailings today,0,none

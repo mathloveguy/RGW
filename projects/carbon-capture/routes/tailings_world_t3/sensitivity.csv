@@ -1,0 +1,65 @@
+site,change,works_usd_base,works_usd_changed,net_t_changed
+"Mount Keith, Western Australia",extra uptake half,83,104,20098
+"Mount Keith, Western Australia",extra uptake 28 t/ha (floor value),83,62,34560
+"Mount Keith, Western Australia",pass price $10,83,72,25389
+"Mount Keith, Western Australia",pass price $80,83,125,25389
+"Mount Keith, Western Australia",no thinner-lift gain,83,128,10312
+"Mount Keith, Western Australia",tailings area half,83,89,20233
+"Mount Keith, Western Australia",tailings area double,83,77,35700
+"Mount Keith, Western Australia",climate factor x 0.5,83,148,12667
+"Mount Keith, Western Australia",no cold penalty (factor 1),83,83,25389
+"Baptiste, British Columbia",extra uptake half,214,249,12506
+"Baptiste, British Columbia",extra uptake 28 t/ha (floor value),214,137,7720
+"Baptiste, British Columbia",pass price $10,214,204,14606
+"Baptiste, British Columbia",pass price $80,214,252,14606
+"Baptiste, British Columbia",no thinner-lift gain,214,255,4080
+"Baptiste, British Columbia",tailings area half,214,401,7303
+"Baptiste, British Columbia",tailings area double,214,120,29213
+"Baptiste, British Columbia",climate factor x 0.5,214,427,7243
+"Baptiste, British Columbia",no cold penalty (factor 1),214,137,24344
+"Crawford, Ontario",extra uptake half,296,346,10420
+"Crawford, Ontario",extra uptake 28 t/ha (floor value),296,210,6385
+"Crawford, Ontario",pass price $10,296,273,12191
+"Crawford, Ontario",pass price $80,296,382,12191
+"Crawford, Ontario",no thinner-lift gain,296,401,3316
+"Crawford, Ontario",tailings area half,296,537,6095
+"Crawford, Ontario",tailings area double,296,233,18230
+"Crawford, Ontario",climate factor x 0.5,296,599,5983
+"Crawford, Ontario",no cold penalty (factor 1),296,195,20318
+"Dumont, Quebec",extra uptake half,121,140,23828
+"Dumont, Quebec",extra uptake 28 t/ha (floor value),121,90,14718
+"Dumont, Quebec",pass price $10,121,111,27825
+"Dumont, Quebec",pass price $80,121,155,27825
+"Dumont, Quebec",no thinner-lift gain,121,166,7790
+"Dumont, Quebec",tailings area half,121,217,13913
+"Dumont, Quebec",tailings area double,121,97,40777
+"Dumont, Quebec",climate factor x 0.5,121,239,13810
+"Dumont, Quebec",no cold penalty (factor 1),121,80,46376
+"Turnagain, British Columbia",extra uptake half,238,277,10690
+"Turnagain, British Columbia",extra uptake 28 t/ha (floor value),238,184,6571
+"Turnagain, British Columbia",pass price $10,238,220,12498
+"Turnagain, British Columbia",pass price $80,238,304,12498
+"Turnagain, British Columbia",no thinner-lift gain,238,347,3438
+"Turnagain, British Columbia",tailings area half,238,433,6249
+"Turnagain, British Columbia",tailings area double,238,191,18241
+"Turnagain, British Columbia",climate factor x 0.5,238,479,6161
+"Turnagain, British Columbia",no cold penalty (factor 1),238,92,35917
+"Kostanay (Zhitikara), Kazakhstan",extra uptake half,342,447,2776
+"Kostanay (Zhitikara), Kazakhstan",extra uptake 28 t/ha (floor value),342,244,5128
+"Kostanay (Zhitikara), Kazakhstan",pass price $10,342,329,3636
+"Kostanay (Zhitikara), Kazakhstan",pass price $80,342,392,3636
+"Kostanay (Zhitikara), Kazakhstan",no thinner-lift gain,342,495,1662
+"Kostanay (Zhitikara), Kazakhstan",tailings area half,342,421,2805
+"Kostanay (Zhitikara), Kazakhstan",tailings area double,342,259,5299
+"Kostanay (Zhitikara), Kazakhstan",climate factor x 0.5,342,692,1789
+"Kostanay (Zhitikara), Kazakhstan",no cold penalty (factor 1),342,216,6060
+"Crawford, Ontario",Crawford: none of its brucite used by injected CO2,296,149,24606
+"Dumont, Quebec",Dumont: 15 Mt a year,121,127,17658
+"Crawford, Ontario",Crawford: first result's cold factor 0.45,296,396,9087
+"Dumont, Quebec",Dumont: first result's cold factor 0.45,121,160,20818
+"Dumont, Quebec",Dumont: brucite 1.0 %,121,239,13810
+"Mount Keith, Western Australia","published aeration model (+155 t/ha/y, never field-tested), 100 passes",83,34,105931
+"Baptiste, British Columbia","published aeration model (+155 t/ha/y, never field-tested), 100 passes",214,52,42801
+"Crawford, Ontario","published aeration model (+155 t/ha/y, never field-tested), 100 passes",296,95,35464
+"Dumont, Quebec","published aeration model (+155 t/ha/y, never field-tested), 100 passes",121,41,81584
+"Turnagain, British Columbia","published aeration model (+155 t/ha/y, never field-tested), 100 passes",238,77,36470

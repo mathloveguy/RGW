@@ -164,7 +164,8 @@ for k in (('brazil', 'rock on land'), ('halifax', 'seawater route')):
 
 # What current cost would a design need in order to pass (best figure / 0.03)
 need = []
-for rc in ('machine', 'rock on land', 'seawater route', 'research only'):
+COMP = 'composite of elements from several notes'
+for rc in ('machine', COMP, 'rock on land', 'seawater route', 'research only'):
     row = dict(reading='C current cost needed for a pass', situation='any place', route_class=rc, place='lowest design anywhere',
                current_cost_basis='lowest figure / 0.03', like_for_like='arithmetic only')
     for c in COLS:
@@ -173,13 +174,14 @@ for rc in ('machine', 'rock on land', 'seawater route', 'research only'):
         row['pass_' + c] = 'needs %d' % round(min(v) / 0.03) if v else ''
     need.append(row)
 # The same place by place, for machines: how many times the as-designed cost there a pass would need
-row = dict(reading='C times the as-designed cost at the same place, smallest', situation='any place', route_class='machine',
-           place='see pass columns', current_cost_basis='lowest (figure / 0.03 / C0) over places', like_for_like='arithmetic only')
-for c in COLS:
-    t, k = min((gp['low'][c] / 0.03 / gp['c0'], k[0]) for k, gp in groups.items() if k[1] == 'machine' and k[0] != 'tracy' and c in gp['low'])
-    row['lowest_' + c] = g(groups[(k, 'machine')]['low'][c])
-    row['pass_' + c] = '%.2g times, %s' % (t, k)
-need.append(row)
+for rc in ('machine', COMP):
+    row = dict(reading='C times the as-designed cost at the same place, smallest', situation='any place', route_class=rc,
+               place='see pass columns', current_cost_basis='lowest (figure / 0.03 / C0) over places', like_for_like='arithmetic only')
+    for c in COLS:
+        t, k = min((gp['low'][c] / 0.03 / gp['c0'], k[0]) for k, gp in groups.items() if k[1] == rc and k[0] != 'tracy' and c in gp['low'])
+        row['lowest_' + c] = g(groups[(k, rc)]['low'][c])
+        row['pass_' + c] = '%.2g times, %s' % (t, k)
+    need.append(row)
 fields = ['reading', 'situation', 'place', 'route_class', 'current_cost_usd_per_net_t', 'current_cost_basis', 'target_3pct']
 fields += [x for c in COLS for x in ('lowest_' + c, 'pass_' + c)] + ['like_for_like']
 write('readings.csv', fields, OUT + need)

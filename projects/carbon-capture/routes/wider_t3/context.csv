@@ -5,7 +5,7 @@ item,storage_class,origin,figure_kind,expected_usd_per_net_t,machine_place_compa
 "Alkaline wastewater left un-neutralized, works larger than any found (paper)",A,"air through water or rock, no machine",expected,55.7,,none,,,3.8,10.1,,no,consent_e20/thresholds.csv
 "Fermentation CO2, ADM Decatur spare rate, every cost",A,"air through crops, caught at the fermenter (not captured from air)",expected,66.6,Louisiana coast,"same country, other climate",623,10.7,4.5,12.1,no,no,spare_e20/ledger.csv
 "Fermentation CO2 in disposal water, Kansas",A,"air through crops, caught at the fermenter (not captured from air)",expected,118,Louisiana coast,"same country, other climate",623,18.9,8.0,21.5,no,no,sweep_e20/ledger.csv
-"Old waste-lime heap, Qingzhen, China (remaining stock not confirmed)",A,"air through water or rock, no machine",expected,352,"Ordos, China",same country,788,44.7,23.9,64.1,no,no,idle_lime_e20/ledger.csv
+"Old waste-lime heap, Qingzhen, China (remaining stock not confirmed)",A,"air through water or rock, no machine",expected,352,"Ordos, China",same country,661,53.3,23.9,64.1,no,no,idle_lime_e20/ledger.csv
 "Magnesia at a power-station outfall, Halifax (operating)",A,"air through water or rock, no machine",expected,548,"Becancour, Quebec",same country,1010,54.3,37.3,99.8,no,no,calib_e20/ledger.csv
 "Soda brine to the sea, Lake Magadi, Kenya",A,"air through water or rock, no machine",expected,559,Kenya rift valley,same country,898,62.2,38.0,101.8,no,no,magadi_e20/ledger.csv
 "Same, Rosignano, Italy",A,"air through water or rock, no machine",expected,605,,none,,,41.2,110.2,,no,consent_e20/ledger.csv
@@ -30,7 +30,7 @@ PAPER: forest regrowth on the cheapest modeled land (no place),C,air through pla
 Fire kept out of Brazilian savanna,C,air through plants,expected,81,"Bahia, Brazil",same country,604,13.4,5.5,14.8,no,no,switch_sweep_e20/ledger.csv
 "One deep ploughing, north German sand",C,air through plants,expected,90.7,"Niederaussem, Germany",same country,659,13.8,6.2,16.5,no,no,plough_e20/ledger.csv
 "Buying pasture for regrowth, Acre",C,air through plants,expected,135,"Bahia, Brazil",same country,604,22.4,9.2,24.6,no,no,purchase_e20/ledger.csv
-"Paid grazing ban, Inner Mongolia",C,air through plants,expected,139,"Ordos, China",same region,788,17.6,9.5,25.3,no,no,switch_north_e20/ledger.csv
+"Paid grazing ban, Inner Mongolia",C,air through plants,expected,139,"Ordos, China",same region,661,21.0,9.5,25.3,no,no,switch_north_e20/ledger.csv
 "Phosphorus at planting, US pine",C,air through plants,expected,142,Louisiana coast,"same country, other climate",623,22.8,9.7,25.9,no,no,switch_sweep_e20/ledger.csv
 Browsers taken off dry islands,C,air through plants,expected,163,,none,,,11.1,29.7,,no,switch_sweep_e20/ledger.csv
 Less grazing on Australian arid rangeland,C,air through plants,expected,232,"Moomba / Mount Keith, Australia",same country,607,38.2,15.8,42.3,no,no,switch_south_e20/ledger.csv

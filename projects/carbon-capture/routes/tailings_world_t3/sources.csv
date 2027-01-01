@@ -1,0 +1,41 @@
+key,url,what_was_used,status
+ieaghg2022,https://publications.ieaghg.org/technicalreports/2022-10%20Mineral%20Carbonation%20using%20Mine%20Tailings%20%E2%80%93%20A%20Strategic%20Overview%20of%20Potential%20and%20Opportunities.pdf,419 Mt/y ultramafic residues; Dumont; Thetford test; Woodsreef,"opened, read as text"
+zeyen2022,"https://static1.squarespace.com/static/5806b872ff7c50adea9acb25/t/65e4e0cb4687304c21f951ff/1709498583960/Zeyen+et+al,+2022+-+Frontiers+in+Climate.pdf",Venetia and Gahcho Kue residues and brucite-equivalent; Baptiste and Woodsreef brucite,"opened, read as text"
+paulo2023,https://static1.squarespace.com/static/5806b872ff7c50adea9acb25/t/65e4debcabb59e1f083b0e33/1709498065427/Paulo+et+al.%2C+2023+-+Appl+Geochem.pdf,"Venetia climate, practice, passive uptake; Diavik","opened, read as text"
+crawford_ch3,https://iaac-aeic.gc.ca/050/documents/p83857/159946E.pdf,"TMF 2,300 ha, 495 Mm3, thickened; CO2 injection","opened, read as text"
+iaac_report,https://iaac-aeic.gc.ca/050/documents/p83857/167397E.pdf,"mill 120,000 t/d","opened, read as text"
+turnagain_pea,https://sec.gov/Archives/edgar/data/1336364/000106299320005843/exhibit99-1.htm,"climate, feed rate",opened (summary by page tool; later part of page not read)
+turnagain_search,https://www.mining.com/testing-at-giga-metals-turnagain-nickel-project-shows-potential-for-carbon-neutrality/,"brucite, one-tenth reacted; PFS 32.85 Mt/y",search summary only
+baptiste_search,https://www.mining.com/prefeasibility-for-fpx-nickels-baptiste-project-puts-npv-over-2-billion/,"108,000 t/d",search summary only
+baptiste_pfs,https://minedocs.com/25/Baptiste-PFS-10182023.pdf,not read (file too large for the page tool),could not open
+baptiste_ipd,https://iaac-aeic.gc.ca/050/documents/p90051/164664E.pdf,not read (too large),could not open
+geosciencebc_camp,https://cdn.geosciencebc.com/project_data/GBCReport2020-15/Geoscience%20BC%20Report%202020-15%20-%20CaMP%20v2022-07_11v2.pdf,not read (too large),could not open
+geosciencebc_lu,https://cdn.geosciencebc.com/project_data/GBCReport2023-01/Sch_Lu_MineralsSoA2022.pdf,no figure used,opened
+dumont_thesis,https://core.ac.uk/download/442642401.pdf,"403, not retried",could not open
+core_147048809,https://core.ac.uk/download/147048809.pdf,403 on the same server; no more requests made there,could not open
+dumont_search,https://www.uqat.ca/forum-planetere/doc/2_B_Kandji.pdf,up to about 10 % brucite,search summary only
+kostanay_search,https://www.amm.kz/en/press-center/news/845-kostanay-minerals-increases-production-of-commodity-chrysotile-in-2018-by-5,"202,700 t fibre in 2018",search summary only
+uralasbest_search,https://rg.ru/2024/03/14/reg-urfo/podzhat-hvosty.html,nothing usable,search summary only
+minacu_search,https://ibasecretariat.org/lka-closing-brazils-asbestos-loopholes.php,"2020 exports 75,000 t; court status",search summary only
+thetford_search,https://www.nationalobserver.com/2026/02/24/news/thetford-asbestos-mine-reclamation,450 Mt,search summary only
+baie_verte_search,https://www.gov.nl.ca/iet/files/mines-production-phase1envass-baievertemine.pdf,47 Mt tailings,search summary only
+clinton_search,https://www.rcaanc-cirnac.gc.ca/eng/1751040668756,12 Mt,search summary only
+cassiar_search,https://www.wcel.org/blog/legacy-cassiar-asbestos-mine-bc-must-ensure-mines-are-properly-cleaned,nothing usable,search summary only
+raglan_search,https://www.glencore.ca/en/raglan/what-we-do/our-mining-activity,about 1.5 Mt ore a year,search summary only
+usgs_botswana_search,https://pubs.usgs.gov/myb/vol3/2019/myb3-2019-botswana.pdf,no tailings tonnage,search summary only
+bushveld_search,https://open.uct.ac.za/items/9af15bdb-1571-4a99-b143-d17ad4eb3ba1,"pyroxene, slow",search summary only
+thompson_search,https://boris.unibe.ch/176928/2/Harrison_et_al__2013__-accepted_version.pdf,nothing on these sites,search summary only
+wa_search,https://www.mindat.org/loc-268175.html,nothing on other nickel sites,search summary only
+evidence_tailings,../evidence/tailings/README.md,"Mount Keith, King City, Clinton Creek, Diavik, Venetia status",study note
+mineral_t3,../mineral_t3/README.md,design and functions,study note
+niche_t3,../niche_t3/README.md,Raglan,study note
+common_c0,../baseline_t3/common_c0.csv,machine costs by country,study note
+power2020,https://www.remineralize.org/wp-content/uploads/2022/01/Power-et-al-2020.pdf,"Baptiste: 3.5 and 19 kg CO2/m2/y, 17 and 95 kt/y on 5 km2, 3 m/y rise, 60 m; about 40 % lost to frost (check)","opened, read as text"
+dumont_csr,https://iaac-aeic.gc.ca/050/documents/p66976/101646E.pdf,"52,500 to 105,000 t/d, 33 years, 630 Mt tailings facility; no brucite grade or area (check)","opened, read as text"
+crawford_fs,https://minedocs.com/25/Crawford-FS-10012023.pdf,"1.61 % brucite in reserves; C$220M for 2,300 ha, through ../minerals/deposition (check)",study note; a 2024 press search summary gives the same grade
+crawford_narwhal,https://thenarwhal.ca/crawford-nickel-carbon-storage/,"54 Mt over 41 years, CO2 bubbled through tailings (check)",opened
+crawford_press,https://www.engineeringnews.co.za/article/crawford-mine-canada-2024-10-25,nothing (check),could not open (403)
+dumont_report,https://www.miningdataonline.com/reports/Dumont_report_072513.pdf,nothing (check),could not open (404)
+dumont_imwa,https://www.imwa.info/docs/imwa_2015/IMWA2015_Hadji_Babacar_Kandji_069.pdf,"brucite a minor mineral at Dumont, no grade (check)","opened, read as text"
+gazzetti,https://papers.acg.uwa.edu.au/d/2315_094_Gazzetti/094_Gazzetti.pdf,nothing (check),could not open (no answer)
+chromite_search,https://open.library.ubc.ca/media/download/json/24/1.0402341/0.json,no chromite mine tonnage or brucite grade (check),search summary only

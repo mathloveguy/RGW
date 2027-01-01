@@ -8,7 +8,7 @@
 - "Current cost" is what a real plant in that kind of place costs when it works as designed or, where there is none, the study's estimate for a first plant there.
 - A design passes only if its *expected* cost is 3 % or less of today's cost in the same place.
 
-**Answer.** No examined design meets 3 % in any situation, expected or if it works; only floors, which are not costs, go below it. The closest single machines, two paper designs for Iceland, would cost 23-26 % of today's cost if they work and 36-38 % expected once mature; as first plants, 31-46 % and 79-126 %. Combining the best parts of all the machines gives, once mature, 23-33 % if it works and 33-49 % expected. The lowest first project, turning over nickel-mine waste in Australia, is 20 % if it works and 32 % expected, measured against that route's modeled present practice ($415), not a machine; against a machine at the same mine, a judged figure, it is 13-14 % and 20-22 %. It is untested and small (25,400 tonnes a year if it works). Air blown through a Quebec mine-waste heap, also untested, is 31 % expected when mature. Rock spread in the sea off Norway looks lower once mature (13 % if it works, 14 % expected) but is not a candidate: that assumes it dissolves 4-8 times faster than tanks have shown, open-water monitoring is unproven, permits cover research only, and no trial has reported a tonne removed. What stops 3 % is mainly the price of building and maintaining the plant, then energy and handling the CO2; elsewhere, the rock, alkali or electricity. The owner has still to confirm this reading of "current cost".
+**Answer.** No examined design meets 3 % in any situation, expected or if it works; only floors, which are not costs, go below it. The closest single machines, two paper designs for Iceland, would cost 23-26 % of today's cost if they work and 36-38 % expected once mature; as first plants, 31-46 % if they work and 79-126 % expected. Combining the best parts of all the machines gives, once mature, 23-33 % if it works and 33-49 % expected. The lowest first project, turning over nickel-mine waste in Australia, is 20 % if it works and 32 % expected, measured against what that route does today as modeled ($415), not a machine; against a machine at the same mine, a judged figure, it is 13-14 % and 20-22 %. It is untested and small (25,400 tonnes a year if it works). Air blown through a Quebec mine-waste heap, also untested, is 31 % expected when mature. Rock spread in the sea off Norway looks lower once mature (13 % if it works, 14 % expected) but is not a candidate: that assumes it dissolves 4-8 times faster than tanks have shown, open-water monitoring is unproven, permits cover research only, and no trial has reported a tonne removed. What stops 3 % is mainly the price of building and maintaining the plant, then energy and handling the CO2; elsewhere, the rock, alkali or electricity. The owner has still to confirm this reading of "current cost".
 
 - **Floor:** physics and lowest prices, with everything at its limit at once; not a cost.
 - **If it works:** the design built and running as intended.
@@ -37,12 +37,12 @@ Each row is the best examined design there. Dollars are 2025 US dollars per net 
 | Alkali into the sea, Halifax, Canada | 484 | 14.5 | 70 % | not given | 89 % / not given |
 | Seawater and electricity, Singapore | 1,590 | 47.7 | not given | 63 %* | 134 % / not given |
 
-\* A later plant; how many must come before it was not estimated. So too for the wet nets (31 % and 23 % if they work, 79 % and 38 % expected). Mature expected figures for the nets and the heap assume their untested step works. For rock and alkali, "first plant" means a first project (at Halifax, a second).
+\* A later plant; how many must come before it was not estimated. For Iceland's wet nets (amino-acid solution on nets in the wind) that number was not estimated either. Mature expected figures for the nets and the heap assume their untested step works. For rock and alkali, "first plant" means a first project (at Halifax, a second).
 
 [situations.csv](situations.csv) has every place, with floors, dollars and sources.
 
-- **Nickel-mine waste:** the mine is idle, and the saving rests on a judged [$25 a pass](../mineral_t3/README.md).
-- **South Korea:** offshore storage with transport costs [about $157 a tonne](../korea_t3/README.md), over five times the $29 target, and no usable store exists yet. Steel slag in an outfall is 17 % if it works, 62 % expected (coarse); almost all is already reused.
+- **Nickel-mine waste:** the mine is idle, and the saving rests on turning the waste at a judged [$25 per hectare each time](../mineral_t3/README.md). Of [ten mine-waste sites worldwide](../tailings_world_t3/README.md), none reaches 3 %, if it works or expected; this is the cheapest. Those at or below 20 % of a machine's cost would remove only about 53,000 tonnes a year if they work; none is that low as expected. No examined mine laying waste today is at or below 30 %.
+- **South Korea:** offshore storage with transport costs [about $157 a tonne](../korea_t3/README.md), and no usable store exists yet. Steel slag in an outfall is 17 % if it works, 62 % expected (coarse); almost all is already reused.
 
 ## What "today's cost" means
 
@@ -52,42 +52,42 @@ Machines as designed cost [$549-1,470](../baseline_t3/README.md) across the situ
 
 [Other readings](../wider_t3/README.md):
 
-- **Prices paid today** (about $1,000-1,300) or **the study's expected first plant** ($916): no design passes.
+- **Prices quoted for the Icelandic plants** (about $1,000-1,300) or **the study's expected first plant, failures counted** ($916): no design passes.
 - **As delivered so far:** none passes against the first Icelandic plant ($3,900-4,900). Some pass against the second Icelandic plant ($11,000-28,000) and an Alberta test site (over $80,000), but not like for like: designs assumed to run are set against sites that barely run.
 
 For a mature, working machine to pass, today's cost would have to be at least 7.7 times the as-designed cost there.
 
-Routes that are **not** air-capture machines also miss 3 %. Expected, as percent of a machine in the same country: fermentation CO2 put underground, Illinois (unbuilt) 7.6 %; forest slash buried, United States (stored for centuries) 14 %; grazing management, Kenya (decades) 6.0 %.
+Routes outside the reading (storage shorter than 1,000 years, or CO2 from fermentation, not from ordinary air) come closer but also miss 3 %. Expected, as percent of a machine in the same country: fermentation CO2 put underground, Illinois (unbuilt) 7.6 %; forest slash buried, United States (stored for centuries) 14 %; grazing management, Kenya (decades) 6.0 %.
 
 ## What would a design at 3 % need?
 
-**Physics allows it:** the least energy to separate and compress the CO2 costs [$3-6 a tonne](../limits_t3/README.md). **Borrowed prices do not:** with every part at the best price a mature industry pays, one type of mature plant still costs [8-14 % of today's cost](../limits_t3/ratios.csv) if it works.
+**Physics allows it:** the least energy to separate and compress the CO2 costs [$3-6 a tonne](../limits_t3/README.md). **Borrowed prices do not:** with every part at the best price a mature industry pays, a mature fan, kiln and compressor plant still costs [8-14 % of today's cost](../limits_t3/ratios.csv) if it works.
 
 **In Texas**, a 3 % machine would be a whole plant, compressor included, built for about [$43 per tonne of yearly capacity](../limits_t3/spec.csv) (STRATOS: about $3,600), using about 470 kWh a tonne at $13 per megawatt-hour all year, a price no named place offers. The plant budget is $31 in Oman and $126 in Iceland.
 
-[Working backwards](../spec_t3/README.md) from such budgets, one note screened fifteen designs and costed three. None passes. Even with some or all other costs at their floors, Iceland's wet nets need a plant 8 times cheaper, the Quebec heap must let air through 6 times more easily, and rock in the sea off Oman (research only) must take up 4.8 times more CO2, beyond what it can. At the [speed seen in tanks](../rock_sea_t3/README.md), Norway would be about 33 %, not 13 %.
+[Working backwards](../spec_t3/README.md) from such budgets, one note screened fifteen designs and costed three; none passes. Even with some or all other costs at their floors, Iceland's wet nets need a plant 8 times cheaper, the Quebec heap must let air through 6 times more easily, and rock in the sea off Oman (research only) must take up 4.8 times more CO2, beyond what it can. At the [speed seen in tanks](../rock_sea_t3/README.md), Norway would be about 33 %, not 13 %.
 
 **Three inventions** nobody has made would be needed together: no kiln, no building, no compressor. [In Texas](../invent_t3/README.md), by a judged split, the surface meeting the air may cost about $1 per square metre, releasing the CO2 may use 68 kWh a tonne, and putting it away may cost $2.70 a tonne. Physics forbids none of the three; energy prices rule out kilns and today's electrochemical cells.
 
 ## Why nothing examined gets there
 
-- **Improving one machine** ends, if it works, at 23-60 % of today's cost when mature and 31-120 % as a first plant. (The deserts, 56-60 %, are a later plant.)
+- **Improving one machine** ends, if it works, at 23-60 % of today's cost when mature and 31-120 % as a first plant (deserts: a later plant).
 - **Combining the best parts** ends at [23-33 %](../combo_t3/README.md). Texas improves from 32 to 24 % only if natural wind can do the work of fans and cheap factory-made plant is available there; Iceland gains nothing.
 - **Building where construction is cheapest** [lowers today's cost and the new design alike](../china_t3/README.md).
-- **Granting all three inventions** still leaves [39 % mature and 113 % as a first plant](../invent_t3/README.md) if it works, and 50 % and 115 % expected; counting the judged chance of making them, 66 % and 187 %. That machine rests on gas passing through nickel-mine waste, which is unmeasured. Plain turning of that waste is cheaper: $83 a tonne against $234, if each works.
+- **Granting all three inventions** still leaves [39 % mature and 113 % as a first plant](../invent_t3/README.md) if it works, and 50 % and 115 % expected; counting the judged chance of making them, 66 % and 187 %. It rests on unmeasured gas flow through nickel-mine waste; plainly turning that waste is cheaper, if both work.
 
 What would reach 3 % is not known.
 
 ## Attacks on this answer
 
-[A red team](../redteam_t3/README.md), told to assume the answer wrong, found no design at 3 %. Measuring uptake that already happens would cost 4-5 % if it works but removes nothing extra: not a pass. [A search of small sites](../niche_t3/README.md) found none at 3 %, expected or if it works, though some floors are lower. Polar stations, ships and platforms were not costed.
+[A red team](../redteam_t3/README.md) assumed the answer wrong and found no design at 3 %. Measuring uptake that already happens would cost 4-5 % if it works but removes nothing extra: not a pass. [A search of small sites](../niche_t3/README.md) found none at 3 %, expected or if it works, though some floors are lower.
 
 ## What to measure first
 
-[No first measurement brings a design to 3 %](../roadmap_t3/README.md). Today's best expected ratio, sea excluded, is 31-32 % (the 32 % is the nickel-mine waste, against present practice).
+[No first measurement brings a design to 3 %](../roadmap_t3/README.md). Today's best expected ratio, sea excluded, is 31-32 % (32 % against present practice, not a machine).
 
-- **By the rule stated beforehand:** a magnesia price tender at Halifax, a year's audit of the Texas plant, and magnesia beds on the Arabian Gulf: about $1.7 million, 1.5 years.
-- **An alternative, chosen after seeing the results:** an air test in the Quebec heap, turned strips on nickel-mine waste, and rock plots in Oman: about $6.5 million, 3 years. The best expected ratio would then average 31 %.
+- **By the rule fixed before computing** (each place tests what decides its own cost): a magnesia price tender at Halifax, a year's audit of the Texas plant, and magnesia beds on the Arabian Gulf: about $1.7 million, 1.5 years.
+- **An alternative, chosen after seeing the results:** an air test in the Quebec heap, turned strips on nickel-mine waste, and rock plots in Oman: about $6.5 million, 3 years. The best expected ratio would then be 21 % (13 % chance) to 36 % (41 % chance), 31 % on average: no lower than today.
 
 ## What "mature" assumes
 
@@ -97,17 +97,17 @@ That the process works and costs keep falling as plants are added, not yet obser
 
 Borrowed air saves [at most 21-25 %](../airstream_t3/README.md). Rock on land takes up CO2 slowly, so [spreading, hauling and monitoring](../mineral_t3/README.md) uses up the target; in Brazil, storage lasts only if the dissolved carbon reaches the sea. At Halifax, freight alone for the [alkali](../ocean_t3/README.md) exceeds the target.
 
-**Design floors below 3 %, none a pass:** [Iceland's tower](../geo_basalt_t3/README.md) and combined machine 2.6 %, Texas [with equipment free](../gulf_t3/README.md) 2.7 %, rock in the sea 1.2-2.3 %, the three-invention machine 2.3 %, and an [English seawater case](../ocean_t3/README.md) without equipment 2.8 %.
+**Design floors below 3 %, none a pass:** [Iceland's tower](../geo_basalt_t3/README.md) and combined machine 2.6 %, Texas [with equipment free](../gulf_t3/README.md) 2.7 %, rock in the sea 1.2-2.3 %, the three-invention machine 2.3 %, an [English seawater case](../ocean_t3/README.md) without equipment 2.8 %, an unbuilt [Quebec nickel mine](../tailings_world_t3/README.md) 2.7 % and [Kosovo power-station ash](../niche_t3/README.md) 2.3 % of a German machine.
 
 ## What has not been examined
 
-Designs for East Mesa, the US Midwest and Chhattisgarh (India); polar stations, ships and platforms; remote islands and a roadless Arctic mine (one-line arithmetic only); permits, land, weather records and supplier quotations anywhere.
+Designs for East Mesa, the US Midwest and Chhattisgarh (India); polar stations, ships and platforms (not costed); remote islands and a roadless Arctic mine (one-line arithmetic only); permits, land, weather records and supplier quotations anywhere.
 
 ## How this was made and checked
 
-Desk work by AI sessions, each note checked by a second one. Every design is a paper case: nothing measured, no expert review, nobody contacted. Most prices and chances are judgment.
+Desk work by AI sessions, each note checked by a second one. Every design is a paper case: nothing measured, no expert review, nobody contacted.
 
-[build_table.py](build_table.py) builds [situations.csv](situations.csv) on [one list of current costs](../baseline_t3/common_c0.csv); the humid places, Ordos and Gujarat use [their](../humid_tropics_t3/README.md) [own notes'](../china_t3/README.md) estimates. "Best" means lowest expected when mature or, where not given, lowest if it works. The earlier $20 target is [kept as a record](../target20/README.md).
+[build_table.py](build_table.py) builds [situations.csv](situations.csv) on [one list of current costs](../baseline_t3/common_c0.csv); the humid places, Ordos and Gujarat use [their](../humid_tropics_t3/README.md) [own notes'](../china_t3/README.md) estimates. "Best" means lowest expected when mature or, where not given, lowest if it works. All notes are listed in the [index](../INDEX.md#added-for-the-3-of-current-cost-target); the record of the work against the earlier $20 target is [here](../target20/README.md).
 
 ## Independent check (1 January 2027, second AI session)
 
@@ -115,6 +115,8 @@ Checked: the script, run twice, reproduces [situations.csv](situations.csv); the
 Changed: one more floor below 3 % added (Texas, equipment free, 2.7 %); the Quebec heap's lower expected figures added to the answer; unclear sentences and terms rewritten. No figure in the tables changed.
 Weak: most current costs, prices, failure chances and learning rates are judgment; floors are drawn differently between notes; the 2.7 % floor is in its note's check section, not in situations.csv.
 
-Changed after this check (1 January 2027), and not yet read cold: South Korea, North China, rock in the sea, other readings, first measurements, combined machines and the three inventions added.
+Changed after this check (1 January 2027): places, routes, other readings, first measurements, inventions and attacks added; nickel-mine baseline and size stated.
 
-Changed again (1 January 2027), not read cold: nickel-mine waste's baseline and size stated, East Mesa and Moomba labeled, attacks added.
+Second cold read (1 January 2027, another AI session): wording and labels only, plus the Kosovo floor added; quoted Icelandic prices are no longer called "prices paid today", and the alternative test programme's 31 % is shown with its range. No table figure changed.
+
+Added after both reads (1 January 2027): ten mine-waste sites, text only.
