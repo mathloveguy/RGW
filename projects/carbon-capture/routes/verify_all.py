@@ -98,6 +98,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SELF = Path(__file__).name
+RUN_LAST = ("target3", "wider_t3")  # wider_t3 reads target3/situations.csv
 TIMEOUT = 900  # seconds per script (gap_e20/gap.py has needed about 285 on a loaded machine)
 KNOWN_STATUSES = ("stops by design", "needs a data file")
 STATUS_ORDER = ("failed", "differs", "line endings only", *KNOWN_STATUSES,
@@ -339,7 +340,11 @@ def main():
 
     status, failed = {}, False
     stops, stop_warnings = load_known_stops(notes)
-    for note, scripts in notes.items():
+    # Summaries of other notes run last. Every script runs in its own copy of the
+    # committed tree, so a summary that lags an input shows as `differs` in any order.
+    order = sorted(notes, key=lambda n: RUN_LAST.index(n) + 1 if n in RUN_LAST else 0)
+    for note in order:
+        scripts = notes[note]
         results = []
         for script in scripts:
             st, detail, n = reproduce(note, script, stops)
