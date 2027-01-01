@@ -1,5 +1,7 @@
 # How low can a machine that takes CO2 from ordinary air go?
 
+> **Later findings (1 January 2027):** the owner's target changed to 3 % of today's cost by situation; no examined design meets it, expected or if it works ([3 % summary](../target3/README.md)).
+
 AI model results from desk work, 1 January 2027. **Nothing was measured by us, nobody was contacted, no expert has reviewed this.** Every design here is a paper design without a site.
 
 **No examined architecture is clearly cheaper than the study's hydroxide plant: about $270-290 expected per net tonne for a mature plant that works, and no new design's first plant, core-step failures counted, is expected below that plant's $900.** With every input at its best end at once the lowest are $56 (gas into mine tailings) and $61-80 (moisture swing with underground storage), and even a thermodynamically perfect machine reaches $20 only if the whole plant costs less than a tenth of what is modeled today.

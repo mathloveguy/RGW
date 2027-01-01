@@ -1,8 +1,10 @@
 note,ledger_rows,rows_with_parsed_net_cost,lowest_net_cost_usd_per_net_t,median_net_cost_usd_per_net_t,lowest_lowest_credible_usd_per_net_t,rows_net_cost_le_5,rows_lowest_credible_le_5,durability_classes,basis_years,rows_le_5_unflagged,reproduction,rows_current,lowest_net_cost_current,lowest_lowest_credible_current,rows_net_cost_le_5_current,rows_lowest_credible_le_5_current
 agenda_e20,0,0,,,,0,0,,,0,reproduced,0,,,0,0
+airstream_t3,12,3,893,1200,56.6,0,0,A,2025,0,reproduced,12,893,56.6,0,0
 alkali_bound,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 ancillary,7,7,0.75,6.87,0.75,2,2,A; B,2025,0,reproduced,1,11.5,11.5,0,0
 anoxic_e20,6,6,34,185.5,34,0,0,A; B; unproven,2025,0,reproduced,6,34,34,0,0
+baseline_t3,14,0,,,,0,0,A,2025,0,reproduced,14,,,0,0
 basis,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 bio,12,7,10,14,25,0,0,A [A]; B [A]; B-C [A]; C,2006-2017; 2008; 2015; 2015 [A]; 2020; 2022; 2024-2025; 2024-2030; 2025,0,reproduced,10,10,25,0,0
 biochar,5,4,6,101,23,0,0,A; B,2025,0,reproduced,2,1070.8,155,0,0
@@ -19,12 +21,14 @@ china_acid_e20,11,10,16.6,297,26.4,0,0,A,2025,0,reproduced,11,16.6,26.4,0,0
 claims,12,8,5,64.5,23,1,0,A; B; C,2016; 2019; 2022; 2024; 2025; 2026,0,reproduced,10,5,126,1,0
 claims_e20,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 classc_e20,35,35,0.977,87.9,9.92,2,0,C,2025,0,reproduced,35,0.977,9.92,2,0
+cold_wind_t3,30,10,384,912.5,35.9,0,0,A,2025,0,reproduced,30,384,35.9,0,0
 conditions,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 consent_e20,48,48,-764,48.1,-706,21,8,A,2025,0,reproduced,48,-764,-706,21,8
 coverage,8,1,661,661,8,0,0,A; B; B-C; C,2007$; 2025; as published,0,reproduced,6,661,181,0,0
 coverage_e20,5,5,82.2,126,38.8,0,0,B; C; unproven,2025,0,reproduced,5,82.2,38.8,0,0
 coverage_e20/second,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 cycle,7,6,7,50.8,82,0,0,A,mixed; mixed 2013-2024,0,reproduced,5,10.4,121,0,0
+desert_t3,36,9,839,1120,22.7,0,0,A,2025,0,reproduced,36,839,22.7,0,0
 effluent_sites,5,5,433,622,27.1,0,0,A,2025,0,reproduced,4,433,27.1,0,0
 enrich/plant,15,15,32.1,198.2,32.1,0,0,A,mixed 2009-2026,0,reproduced,0,,,0,0
 enrich/sink,4,4,7.6,12.2,10.3,0,0,A,mixed; mixed 2013-2024,0,reproduced,0,,,0,0
@@ -43,7 +47,10 @@ fire_gate_e20,2,2,38,39.65,19,0,0,C,2025,0,reproduced,2,38,19,0,0
 forest_design,32,32,19,51.75,13.2,0,0,C,2025,0,reproduced,21,19,15.6,0,0
 frontier,45,45,11.8,153,5.1,0,0,A; B; B-C; C,"mixed, as in the notes",0,reproduced,20,11.8,6.25,0,0
 gap_e20,0,0,,,,0,0,,,0,reproduced,0,,,0,0
+geo_basalt_t3,22,8,333,811,237,0,0,A,2025,0,reproduced,22,333,237,0,0
+gulf_t3,29,14,236,564.5,43.1,0,0,A,2025,0,reproduced,29,236,43.1,0,0
 hub_e20,15,15,17.9,61.9,17.9,0,0,A,2025,0,reproduced,15,17.9,17.9,0,0
+humid_tropics_t3,100,25,218,1100,18.2,0,0,A,2025,0,reproduced,100,218,18.2,0,0
 hybrids,7,7,8,25,34,0,0,A,2025,0,reproduced,7,8,34,0,0
 idle_lime_e20,33,33,17.2,352,17.2,0,0,A,2025,0,reproduced,33,17.2,17.2,0,0
 idle_lime_e20/second,0,0,,,,0,0,,,0,reproduced,0,,,0,0
@@ -54,6 +61,7 @@ iron/macronutrient,9,7,4.71,25,25,1,0,"B (100 years, claimed); B (model)",2002; 
 iron_design_e20,12,9,121,275,92.6,0,0,"A reading, unproven; B",2025,0,reproduced,12,121,92.6,0,0
 jurua_area_e20,2,2,44.9,48.25,27.7,0,0,C,2025,0,reproduced,2,44.9,27.7,0,0
 korea,6,5,16,55,7.1,0,0,A,mixed,0,reproduced,4,55,42,0,0
+korea_t3,19,6,572,1255,125,0,0,A,2025,0,reproduced,19,572,125,0,0
 levers,12,12,34.5,171.55,34.5,0,0,A,mixed 2009-2026,0,reproduced,0,,,0,0
 levers/contactor,3,0,,,,0,0,,mixed 2014-2026,0,reproduced,3,,,0,0
 levers/learning,10,10,0.75,5.635,0.75,3,3,A,2025,0,reproduced,10,0.75,0.75,3,3
@@ -61,15 +69,18 @@ levers/operations,15,0,,,0.36,0,8,,2025,0,reproduced,15,,0.36,0,8
 levers/regeneration,23,0,,,,0,0,A,mixed 2008-2025,0,reproduced,23,,,0,0
 levers/sorbent,5,0,,,,0,0,,mixed 2018-2026,0,reproduced,5,,,0,0
 liana_e20,15,15,1.24,55.9,23.1,5,0,C,2025,0,reproduced,15,1.24,23.1,5,0
+limits_t3,35,10,80.3,154.15,70.7,0,0,A,2025,0,reproduced,35,80.3,70.7,0,0
 machines_e20,14,13,289,690,247,0,0,A; C,2025,0,reproduced,14,289,247,0,0
 magadi_e20,12,12,413,508.5,352,0,0,A,2025,0,reproduced,12,413,352,0,0
 microbial,20,20,1.9,27.05,,4,0,A if silicate-sourced; otherwise not removal,2025,0,reproduced,0,,,0,0
 microbial/fieldcheck,8,8,116,892,35.3,0,0,unproven; A by argument only if silicate-sourced,2025,0,needs a data file,8,116,35.3,0,0
 microbial/reanalysis,0,0,,,,0,0,,,0,needs a data file,0,,,0,0
+mineral_t3,16,4,131.8,224.6,18.2,0,0,A,2025,0,reproduced,16,131.8,18.2,0,0
 minerals,12,10,3,50.5,5.2,2,0,A; A/B,2014; 2018; 2020; 2024; 2025; 2026,0,reproduced,4,115,115,0,0
 minerals/deposition,6,6,9,23,9,0,0,A,2025,0,reproduced,0,,,0,0
 minerals/leachate,11,7,5.5,39.9,7.3,0,0,A,2005; 2025,0,reproduced,6,10.9,14.2,0,0
 mrv,16,0,,,,0,0,A,2024; 2025,0,reproduced,16,,,0,0
+ocean_t3,19,5,433,1580,,0,0,A,2025,0,reproduced,19,433,,0,0
 operating_e20,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 outlook_e20,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 passive_e20,42,42,55.9,509,55.9,0,0,A,2025,0,reproduced,42,55.9,55.9,0,0
@@ -109,6 +120,7 @@ replication/riverfines,9,8,24.7,256.2,24.7,0,0,A,2025,0,reproduced,4,24.7,24.7,0
 replication/slag,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 replication/tailings,3,2,350,383.5,33,0,0,A,2025,0,reproduced,3,350,33,0,0
 roadmap,15,15,20,118.4,36.8,0,0,A,mixed 2009-2026; mixed 2014-2025,0,reproduced,0,,,0,0
+rock_sea_t3,72,24,106,263,7.87,0,0,A,2025,0,reproduced,72,106,7.87,0,0
 rules_e20,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 serpentine_e20,8,8,95.5,1595,95.5,0,0,A,2025,0,reproduced,8,95.5,95.5,0,0
 slash_design_e20,3,3,139,146,77.6,0,0,"B (assumed, not shown)",2025,0,reproduced,3,139,77.6,0,0
@@ -116,6 +128,7 @@ slurry_e20,20,20,39.1,455,162,0,0,unproven,2025,0,reproduced,20,39.1,162,0,0
 soda_works_e20,5,5,205,631,692,0,0,A,2025,0,reproduced,5,205,692,0,0
 soda_works_e20/porbandar,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 spare_e20,16,16,28.8,78.9,20.7,0,0,"A (assumed); A (carbonate minerals); B (determination covers 100 years; A plausible, not shown)",2025,0,reproduced,16,28.8,20.7,0,0
+spec_t3,18,6,156,333,13.1,0,0,A,2025,0,reproduced,18,156,13.1,0,0
 standing_e20,6,6,44.9,138,27.7,0,0,C,2025,0,reproduced,5,58.4,38,0,0
 sweep,15,15,1.4,16,,2,0,A,mixed,0,reproduced,15,1.4,,2,0
 sweep_e20,16,15,15.2,118,15.2,0,0,A; B,2025,0,reproduced,12,15.2,15.2,0,0
@@ -124,6 +137,7 @@ switch_north_e20,3,3,139,579,59.7,0,0,C,2025,0,reproduced,3,139,59.7,0,0
 switch_south_e20,21,21,0.998,37.9,16.8,6,0,C,2025,0,reproduced,6,2.1,60.4,1,0
 switch_sweep_e20,15,15,1,81,46.9,3,0,C,2025,0,reproduced,15,1,46.9,3,0
 switch_three_e20,4,2,66.3,70.35,39.5,0,0,C,2025,0,reproduced,4,66.3,39.5,0,0
+target3,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 tests,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 tests_e20,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 vault_e20,3,3,120,128,56.5,0,0,unproven (B plausible; no measured decay),2025,0,reproduced,3,120,56.5,0,0

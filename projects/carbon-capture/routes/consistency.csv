@@ -472,3 +472,67 @@ Buried wood against dry-stored mill residue,USD/net t,slash_design_e20,139-269 p
 Marquis stored fermentation CO2,USD/net t,ferment_site_e20,47 (about 48 with Illinois monitoring rule),biogenic_cut_e20,47,47,biogenic_cut_e20,agree,Unbuilt; not air capture
 Cheapest site against spare wells with everything counted,USD/net t,ferment_site_e20,47 Marquis; 64 One Earth,spare_e20,67,47 unbuilt; 67 existing plant,ferment_site_e20,differ-explained,Different operating cases: new sites against topping up an existing well
 Marquis against hub study,USD/net t,ferment_site_e20,47,hub_e20,47,47,hub_e20,agree,Not air capture
+Current cost C0: Niederaussem,USD/net t,airstream_t3,659,baseline_t3/common_c0.csv,659,659,baseline_t3,agree,
+Current cost C0: Cheyenne,USD/net t,airstream_t3,558,baseline_t3/common_c0.csv,558,558,baseline_t3,agree,
+Current cost C0: alberta,USD/net t,cold_wind_t3,873,baseline_t3/common_c0.csv,873,873,baseline_t3,agree,
+Current cost C0: norway,USD/net t,cold_wind_t3,799,baseline_t3/common_c0.csv,799,799,baseline_t3,agree,
+Current cost C0: patagonia,USD/net t,cold_wind_t3,689,baseline_t3/common_c0.csv,689,689,baseline_t3,agree,
+Current cost C0: quebec,USD/net t,cold_wind_t3,1010,baseline_t3/common_c0.csv,1010,1010,baseline_t3,agree,
+Current cost C0: wyoming,USD/net t,cold_wind_t3,872,baseline_t3/common_c0.csv,872,872,baseline_t3,agree,
+Current cost C0: atacama,USD/net t,desert_t3,648,baseline_t3/common_c0.csv,648,648,baseline_t3,agree,
+Current cost C0: australia,USD/net t,desert_t3,607,baseline_t3/common_c0.csv,607,607,baseline_t3,agree,
+Current cost C0: arabian_gulf,USD/net t,desert_t3,549,baseline_t3/common_c0.csv,549,549,baseline_t3,agree,
+Current cost C0: oman,USD/net t,desert_t3,573,baseline_t3/common_c0.csv,573,573,baseline_t3,agree,
+Current cost C0: Iceland,USD/net t,geo_basalt_t3,919,baseline_t3/common_c0.csv,919,919,baseline_t3,agree,
+Current cost C0: Kenya,USD/net t,geo_basalt_t3,898,baseline_t3/common_c0.csv,898,898,baseline_t3,agree,
+Current cost C0: Permian,USD/net t,gulf_t3,628,baseline_t3/common_c0.csv,617,617,baseline_t3,differ-explained,gulf_t3 takes a middle of 628 for both places; target3 recomputes percentages on the common value
+Current cost C0: Gulf coast,USD/net t,gulf_t3,628,baseline_t3/common_c0.csv,623,623,baseline_t3,differ-explained,gulf_t3 takes a middle of 628 for both places; target3 recomputes percentages on the common value
+Current cost C0: Korea,USD/net t,korea_t3,969,baseline_t3/common_c0.csv,969,969,baseline_t3,agree,
+Current cost C0: patagonia,USD/net t,limits_t3,689,baseline_t3/common_c0.csv,689,689,baseline_t3,agree,
+Current cost C0: permian,USD/net t,limits_t3,617,baseline_t3/common_c0.csv,617,617,baseline_t3,agree,
+Current cost C0: oman,USD/net t,limits_t3,573,baseline_t3/common_c0.csv,573,573,baseline_t3,agree,
+Current cost C0: gulf_us,USD/net t,limits_t3,623,baseline_t3/common_c0.csv,623,623,baseline_t3,agree,
+Current cost C0: iceland,USD/net t,limits_t3,919,baseline_t3/common_c0.csv,919,919,baseline_t3,agree,
+Current cost C0: Brazil basalt,USD/net t,mineral_t3,420,baseline_t3/common_c0.csv,420,420,baseline_t3,agree,
+Current cost C0: Mount Keith tailings,USD/net t,mineral_t3,415,baseline_t3/common_c0.csv,415,415,baseline_t3,agree,
+"Current cost C0: Oman rock (paper figure, context)",USD/net t,mineral_t3,433,baseline_t3/common_c0.csv,433,433,baseline_t3,agree,
+Current cost C0: Tracy lime looping,USD/net t,mineral_t3,628,baseline_t3/common_c0.csv,395,395,baseline_t3,differ-explained,mineral_t3 states that 395 is a mature lime model and takes the as-designed plant instead
+Current cost C0: Halifax,USD/net t,ocean_t3,484,baseline_t3/common_c0.csv,484,484,baseline_t3,agree,
+Current cost C0: Singapore seawater,USD/net t,ocean_t3,1590,baseline_t3/common_c0.csv,1590,1590,baseline_t3,agree,
+Current cost C0: Gulf desalination,USD/net t,ocean_t3,549,baseline_t3/common_c0.csv,549,549,baseline_t3,agree,
+Current cost C0: England 50 kt,USD/net t,ocean_t3,1100,baseline_t3/common_c0.csv,1100,1100,baseline_t3,agree,
+Current cost C0: Norway,USD/net t,rock_sea_t3,799,baseline_t3/common_c0.csv,799,799,baseline_t3,agree,
+Current cost C0: Oman,USD/net t,rock_sea_t3,573,baseline_t3/common_c0.csv,573,573,baseline_t3,agree,
+Current cost C0: iceland,USD/net t,spec_t3,919,baseline_t3/common_c0.csv,919,919,baseline_t3,agree,
+Current cost C0: oman,USD/net t,spec_t3,573,baseline_t3/common_c0.csv,573,573,baseline_t3,agree,
+Current cost C0: quebec,USD/net t,spec_t3,1010,baseline_t3/common_c0.csv,1010,1010,baseline_t3,agree,
+"Current cost: humid tropics basalt (Bahia, Java)",USD/net t,humid_tropics_t3,420,mineral_t3,420,420,mineral_t3,agree,Transferred from Brazil; its own route class
+Current cost: Singapore by route,USD/net t,humid_tropics_t3,686 (machine),ocean_t3,"1,590 (seawater plant)",not pooled,baseline_t3,differ-explained,Different route classes; baseline_t3 never pools them
+"Oman peridotite on land, if it works / expected",USD/net t,mineral_t3,159 / 231,spec_t3,159 / 231 (quoted),159 / 231,mineral_t3,agree,spec_t3 says the summary carries this
+"Oman peridotite on land, against desert baseline design",USD/net t,mineral_t3,159 / 231,desert_t3,433 / 839,159 / 231,mineral_t3,differ-explained,mineral_t3 takes desert_t3's 433 as its current cost and designs below it; desert expected is a first plant with waiting
+"Oman peridotite on land, as share of a machine",%,rock_sea_t3,28% / 40%,mineral_t3,28% / 40%,28% / 40%,mineral_t3,agree,
+"Oman rock in the sea, if it works / expected mature",USD/net t,rock_sea_t3,152 / 178,spec_t3,88 / 156,152 / 178 beside land 159 / 231,rock_sea_t3,differ-explained,rock_sea_t3 charges the wait for dissolution; research only
+"Australian nickel tailings, if it works / expected",USD/net t,mineral_t3,83 / 132,desert_t3,420 / 706 (present practice),83 / 132 (135-141 with restart risk),mineral_t3,differ-explained,"desert_t3 marks its row as present practice, not a design"
+"Australian nickel tailings, as quoted",USD/net t,mineral_t3,83,spec_t3,83,83,mineral_t3,agree,
+"Iceland best designs, if it works first / expected mature",USD/net t,geo_basalt_t3,420 / 333 (heated tower),spec_t3,288 / 351 (wet net),both kept,target3,differ-explained,Different designs; target3 lists both
+Iceland floor,USD/net t,geo_basalt_t3,24.2 (commodity prices),limits_t3,5.3 (yardstick),not one quantity,geo_basalt_t3,differ-explained,Design floor against a yardstick of borrowed prices; floor definitions differ by note and each says which
+"Iceland floor, two designs",USD/net t,geo_basalt_t3,24.2,spec_t3,34.4,24.2,geo_basalt_t3,differ-explained,Different designs; target3 lists both
+"Texas best design against yardstick, mature if it works",USD/net t,gulf_t3,199,limits_t3,69.6,199 (design),gulf_t3,differ-explained,"limits_t3 is a yardstick at borrowed best prices, not a design"
+Texas built-plant current cost,USD/net t,baseline_t3,617,limits_t3,617,617,baseline_t3,agree,
+First Icelandic plant as delivered,USD/net t,baseline_t3,"3,900-4,900",geo_basalt_t3,"3,900-4,900 (own first figure 3,220)","3,900-4,900",baseline_t3,differ-explained,geo_basalt_t3 had left staff inside upkeep; now carries the baseline figure
+"Machine budget at 3 percent, Oman",USD per yearly t,limits_t3,31,spec_t3,31,31,limits_t3,agree,spec_t3 uses the yardstick arithmetic
+"Machine budget at 3 percent, Iceland",USD per yearly t,limits_t3,126,spec_t3,126,126,limits_t3,agree,
+Machine budget: 3 percent against the old 20 USD,USD per yearly t,limits_t3,31-126 (3 percent),passive_e20,62 (20 USD),31-126 by place,limits_t3,differ-explained,limits_t3 says it agrees in size and charges a different yearly share
+First plant: as designed against expected,USD/net t,baseline_t3,about 550-650 as designed,machines_e20,916 expected,C0 as designed,baseline_t3,differ-explained,916 counts failures; 753 is at 70 percent output
+"First plant, rebuilt generic expected",USD/net t,cold_wind_t3,879,machines_e20,916,916,machines_e20,differ-explained,cold_wind_t3 check states its rebuild
+"Mature machine cost with failures, on the learning path",USD/net t,humid_tropics_t3,289-384,buydown_e20,289 after about 11 doublings,289 (reference site),buydown_e20,differ-explained,humid_tropics_t3 adds local prices and climate
+Lime looping floor,USD/net t,desert_t3,42 (sun-fired loop),passive_e20,150,not one design,desert_t3,differ-explained,desert_t3 states the difference from the passive lime design
+Halifax current cost,USD/net t,ocean_t3,484,calib_e20,484,484,calib_e20,agree,
+Halifax as delivered 2024,USD/net t,ocean_t3,"about 1,300",calib_e20,"1,300","1,300",calib_e20,agree,
+Tailings current cost against rebuild,USD/net t,mineral_t3,415,replication/tailings,415,415,replication/tailings,agree,"Study model, not an operator cost"
+Summary table row: permian (floor / works / expected),USD/net t,target3/situations.csv,108/507/199/809/236,gulf_t3/ratios.csv,108/507/199/809/236,108/507/199/809/236,gulf_t3,agree,Percentages in target3 are recomputed on the common current cost
+Summary table row: iceland (floor / works / expected),USD/net t,target3/situations.csv,24.2/420/236/1160/333,geo_basalt_t3/ratios.csv,24.2/420/236/1160/333,24.2/420/236/1160/333,geo_basalt_t3,agree,Percentages in target3 are recomputed on the common current cost
+Summary table row: norway (floor / works / expected),USD/net t,target3/situations.csv,60.7/694/403/1450/502,cold_wind_t3/ratios.csv,60.7/694/403/1450/502,60.7/694/403/1450/502,cold_wind_t3,agree,Percentages in target3 are recomputed on the common current cost
+Summary table row: oman (floor / works / expected),USD/net t,target3/situations.csv,53/337/1300,desert_t3/ratios.csv,53/337/1300,53/337/1300,desert_t3,agree,Percentages in target3 are recomputed on the common current cost
+Summary table row: korea (floor / works / expected),USD/net t,target3/situations.csv,195/1160/473/1400/572,korea_t3/ratios.csv,195/1160/473/1400/572,195/1160/473/1400/572,korea_t3,agree,Percentages in target3 are recomputed on the common current cost
+Summary table row: mount_keith_tailings (floor / works / expected),USD/net t,target3/situations.csv,24.7/83/132,mineral_t3/ratios.csv,24.7/83/132,24.7/83/132,mineral_t3,agree,Percentages in target3 are recomputed on the common current cost

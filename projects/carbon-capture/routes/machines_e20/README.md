@@ -1,5 +1,7 @@
 # What a capture machine is expected to cost, failures counted
 
+> **Later findings (1 January 2027):** the owner's target changed to 3 % of today's cost by situation; no examined design meets it, expected or if it works ([3 % summary](../target3/README.md)).
+>
 > **Later findings (1 January 2027):** none of the passive or alternative paper machine designs examined is clearly cheaper than this hydroxide plant, and none has a defensible path below $50 ([passive design note](../passive_e20/README.md)).
 
 AI model results from desk work, 1 January 2027. **Nothing was measured by us. No expert review. A second AI session checked and corrected this note ([below](#independent-check-1-jan-2027-second-ai-session)). Operators' targets are not results.**

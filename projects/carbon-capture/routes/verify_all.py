@@ -35,6 +35,10 @@ Outputs, written beside this file:
 Readings: partial cost, paper case, stacked best case, not durable, not air
 origin, range end, and not removal (the note rules that the row is not a removal
 at all, for example an avoided emission; it outranks the other readings).
+Three more readings mark rows that are not cost estimates: baseline (a current
+cost), floor, not a cost, and design if it works, paper. Such rows stay in
+ledger.csv but are left out of the threshold listing, the "at or below" counts and
+the cost columns of summary.csv. Every "(T3)" variant needs one of them.
 
 Row flags (optional input row_flags.csv: note, route, variant, row_in_note,
 reading, reason) add `reading` and `reading_reason` to ledger.csv. A flag is
@@ -108,9 +112,13 @@ PARSED = ["net_cost_low", "net_cost_high", "lowest_credible_low",
           "reading", "reading_reason",
           "superseded_by"]
 THRESHOLDS = (5, 10, 20, 50, 100, 200)
+# Rows that are not cost estimates: a current cost is a baseline, a floor is not a
+# cost, and "if it works" is a design figure that leaves failure out.
+NOT_COST = ("baseline", "floor, not a cost", "design if it works, paper")
+T3_PREFIXES = ("current cost (T3)", "floor (T3)", "if it works (T3)")
 READINGS = ("partial cost", "paper case", "stacked best case", "not durable",
-            "not air origin", "range end", "not removal")
-EXCLUDED = ("partial cost", "not air origin", "not removal")
+            "not air origin", "range end", "not removal") + NOT_COST
+EXCLUDED = ("partial cost", "not air origin", "not removal") + NOT_COST
 
 NUM = r"-?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?(?:e[+-]?\d+)?"
 RANGE = re.compile(rf"({NUM})(?:\s*(?:-|\u2013|to|-over)\s*({NUM}))?")
@@ -389,8 +397,9 @@ def main():
     summary = []
     for note in notes:
         rs = [r for r in merged if r["note"] == note]
-        costs = [r["_cost"][0] for r in rs if r["_cost"]]
-        lows = [r["_low"][0] for r in rs if r["_low"]]
+        est = [r for r in rs if r["reading"] not in NOT_COST]
+        costs = [r["_cost"][0] for r in est if r["_cost"]]
+        lows = [r["_low"][0] for r in est if r["_low"]]
         uniq = lambda c: "; ".join(sorted({r.get(c, "").strip() for r in rs} - {""}))
         summary.append({
             "note": note, "ledger_rows": len(rs),
@@ -398,15 +407,15 @@ def main():
             "lowest_net_cost_usd_per_net_t": fmt(min(costs, default=None)),
             "median_net_cost_usd_per_net_t": fmt(statistics.median(costs) if costs else None),
             "lowest_lowest_credible_usd_per_net_t": fmt(min(lows, default=None)),
-            "rows_net_cost_le_5": sum(meets(r["_cost"], 5) for r in rs),
-            "rows_lowest_credible_le_5": sum(meets(r["_low"], 5) for r in rs),
+            "rows_net_cost_le_5": sum(meets(r["_cost"], 5) for r in est),
+            "rows_lowest_credible_le_5": sum(meets(r["_low"], 5) for r in est),
             "durability_classes": uniq("durability_class"),
             "basis_years": uniq("basis_year"),
-            "rows_le_5_unflagged": sum(at_or_below(r) and not r["reading"] for r in rs),
+            "rows_le_5_unflagged": sum(at_or_below(r) and not r["reading"] for r in est),
             "reproduction": status[note]})
-        cur = [r for r in rs if not r["superseded_by"]]
+        cur = [r for r in est if not r["superseded_by"]]
         summary[-1].update({
-            "rows_current": len(cur),
+            "rows_current": sum(not r["superseded_by"] for r in rs),
             "lowest_net_cost_current": fmt(min((r["_cost"][0] for r in cur if r["_cost"]), default=None)),
             "lowest_lowest_credible_current": fmt(min((r["_low"][0] for r in cur if r["_low"]), default=None)),
             "rows_net_cost_le_5_current": sum(meets(r["_cost"], 5) for r in cur),
@@ -465,25 +474,30 @@ def main():
     print(f"Unparsed non-empty cells (treated as missing): {len(unparsed)}")
     for note, i, c, text in unparsed:
         print(f"  {note} row {i} {c}: {text!r}")
-    print("Rows at or below $5 (net cost or lowest credible):")
     for r in merged:
+        if r.get("variant", "").startswith(T3_PREFIXES) and r["reading"] not in NOT_COST:
+            warnings.append(f"T3 row without a not-a-cost flag: {r['note']} row {r['row_in_note']}")
+    estimates = [r for r in merged if r["reading"] not in NOT_COST]
+    print(f"Rows flagged as not a cost estimate (left out of the listings): {len(merged) - len(estimates)}")
+    print("Rows at or below $5 (net cost or lowest credible):")
+    for r in estimates:
         if at_or_below(r):
             print(f"  {r['note']} row {r['row_in_note']}: net {r.get('net_cost_usd_per_net_t') or '-'}"
                   f" / low {r.get('lowest_credible_usd_per_net_t') or '-'}"
                   f" | {r['reading'] or 'NO FLAG'} | {r.get('variant', '')}")
-    unflagged = sum(at_or_below(r) and not r["reading"] for r in merged)
+    unflagged = sum(at_or_below(r) and not r["reading"] for r in estimates)
     if unflagged:
         warnings.append(f"{unflagged} rows at or below $5 carry no flag")
     for limit in (5, 10):
-        for basis, rs in (("as written", merged),
-                          ("current", [r for r in merged if not r["superseded_by"]])):
+        for basis, rs in (("as written", estimates),
+                          ("current", [r for r in estimates if not r["superseded_by"]])):
             low = [r for r in rs if at_or_below(r, limit)]
             by = {}
             for r in low:
                 by[r["reading"] or "no flag"] = by.get(r["reading"] or "no flag", 0) + 1
             print(f"Rows at or below ${limit}, {basis}: {len(low)} {by}")
     print("Current rows at or below $10 with no flag:")
-    for r in merged:
+    for r in estimates:
         if at_or_below(r, 10) and not r["superseded_by"] and not r["reading"]:
             print(f"  {r['note']} row {r['row_in_note']}: net {r.get('net_cost_usd_per_net_t') or '-'}"
                   f" / low {r.get('lowest_credible_usd_per_net_t') or '-'} | {r.get('variant', '')}")

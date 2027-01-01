@@ -1,5 +1,7 @@
 # Can learning bring a capture machine to $100, or $20?
 
+> **Later findings (1 January 2027):** the owner's target changed to 3 % of today's cost by situation; no examined design meets it, expected or if it works ([3 % summary](../target3/README.md)).
+>
 > **Later findings (1 January 2027):** none of the passive or alternative paper machine designs examined is clearly cheaper than the study's hydroxide plant, and none has a defensible path below $50 ([passive design note](../passive_e20/README.md)).
 
 AI model results from desk work, 1 January 2027. **Nothing was measured by us, nobody was contacted, no expert has reviewed this. A second AI session checked and corrected it ([below](#independent-check-1-jan-2027-second-ai-session)). Developers' targets are not results.**
