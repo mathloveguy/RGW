@@ -46,7 +46,7 @@ Each row is the best examined design there. Dollars are 2025 US dollars per net 
 [situations.csv](situations.csv) has every place, with floors and sources.
 
 - **Nickel-mine waste:** of [ten mine-waste sites worldwide](../tailings_world_t3/README.md), none reaches 3 %, if it works or expected. Those at or below 20 % of a machine's cost would remove 53,000-94,000 tonnes a year if they work and 0-7,700 expected; at or below 30 %, 93,000-116,000 and 17,000-28,000 (two readings of the brucite share).
-- **South Korea:** offshore storage with transport costs [about $157 a tonne](../korea_t3/README.md), and no usable store exists yet. [No examined Korean residue reaches 3 %](../korea_sites_t3/README.md): the best, steel slag in a power-station outfall at Dangjin, is 17 % if it works and 62 % expected (coarse; about 30,000 tonnes a year; almost all slag is reused); none turned in the open is within 30 %.
+- **South Korea:** offshore storage with transport costs [about $157 a tonne](../korea_t3/README.md), and no usable store exists yet. [No examined Korean residue reaches 3 %](../korea_sites_t3/README.md): the best, steel slag in a power-station outfall at Dangjin, is [$257 (26 %) if it works](../korea_s20/README.md) and $604 (62 %) expected (coarse; almost all slag is reused); none turned in the open is within 30 %.
 
 ## What "today's cost" means
 
@@ -125,3 +125,5 @@ Changed after this check (1 January 2027): places, routes, readings, measurement
 Second cold read (1 January 2027, another AI session): wording and labels only, plus the Kosovo floor added; quoted Icelandic prices are no longer called "prices paid today", and the alternative test programme's 31 % is shown with its range. No table figure changed.
 
 Added after both reads, text only: ten mine-waste sites (1 January 2027); air supply, nickel-mine range, Kenya and Ordos footnotes, source audit, Korean residues (2 January 2027).
+
+Corrected 2 January 2027, text only: Dangjin outfall slag if it works is $257 (26 %), not $168 (17 %), which priced idle slag outside Korea without a capital charge. The Korea slag row of situations.csv still shows 168; [this finding](../korea_s20/README.md) overrides it.

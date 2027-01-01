@@ -1,0 +1,21 @@
+reading,case,value,net_t_average
+a quarter of the brucite reacts anyway,turning gain 3.7 t/ha,213,9828
+a quarter of the brucite reacts anyway,turning gain 15.0 t/ha,142,14901
+a quarter of the brucite reacts anyway,turning gain needed,122,17439
+a quarter of the brucite reacts anyway,"that gain, t/ha/yr",20.7,
+a quarter of the brucite reacts anyway,"the same after the model's grade factor (1.0 or 0.6), t/ha/yr on turned ground",20.7,
+half reacts anyway,turning gain 3.7 t/ha,252,8273
+half reacts anyway,turning gain 15.0 t/ha,185,11316
+half reacts anyway,turning gain needed,122,17433
+half reacts anyway,"that gain, t/ha/yr",37.7,
+half reacts anyway,"the same after the model's grade factor (1.0 or 0.6), t/ha/yr on turned ground",22.6,
+"gain measured, either reading","gain needed on turned ground, t/ha/yr: passes as drawn (10-50, mean 27)",19.5,
+"gain measured, either reading","(c) if the gain were 25 t/ha/yr: passes as drawn (10-50, mean 27)",107,19915
+"gain measured, either reading","gain needed on turned ground, t/ha/yr: 20 passes enough",16.0,
+"gain measured, either reading",(c) if the gain were 25 t/ha/yr: 20 passes enough,98,19977
+"gain measured, either reading","gain needed on turned ground, t/ha/yr: weekly, 52 passes",33.0,
+"gain measured, either reading","(c) if the gain were 25 t/ha/yr: weekly, 52 passes",143,19679
+"company demonstration, if on 1 ha as a slide says (100 m scale)","100 net t over 1 ha x 1.5 yr, t/ha/yr",67,
+"company demonstration, verified total","100 net t over at most 16.2 ha x 1.5 yr, t/ha/yr",4.1,
+company spokesman estimate,"60 t per acre a year, t/ha/yr",148,
+the two company figures,"ratio, estimate over verified total",36,

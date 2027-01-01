@@ -1,0 +1,84 @@
+design,input,low,mode,high
+M-H,Kc,330,600,1100
+M-H,Kr,160,290,600
+M-H,Kx,90,153,199
+M-H,el,200,350,700
+M-H,gas,0,0,0
+M-H,heat,7,10,15
+M-H,heat_p,4,9.2,12
+M-H,cons,20,60,120
+M-H,wat,0,0,0
+M-H,put,30,60,100
+M-H,mrv,1.9,2.7,4.4
+M-H,gas_p,10,12,16
+M-H,sc,1,1,1
+M-H,cf,0.85,0.95,1.02
+M-H,land,4,14,35
+M-S,Kc,330,600,1100
+M-S,Kr,160,290,600
+M-S,Kx,90,153,199
+M-S,el,200,350,700
+M-S,gas,0,0,0
+M-S,heat,7,10,15
+M-S,heat_p,4,9.2,12
+M-S,cons,20,60,120
+M-S,wat,0,0,0
+M-S,put,65,145,225
+M-S,mrv,1.9,2.7,4.4
+M-S,gas_p,10,12,16
+M-S,sc,1,1,1
+M-S,cf,0.85,0.95,1.02
+M-S,land,4,14,35
+K-H,Kc,375,375,375
+K-H,Kr,838,838,838
+K-H,Kx,90,153,199
+K-H,el,190,190,190
+K-H,gas,5.25,5.25,5.25
+K-H,heat,0,0,0
+K-H,heat_p,0,0,0
+K-H,cons,0,0,0
+K-H,wat,1,1,1
+K-H,put,30,60,100
+K-H,mrv,1,2,4.4
+K-H,gas_p,10,12,16
+K-H,sc,0.62,0.75,0.9
+K-H,cf,0.7,0.85,1
+K-H,land,4,14,35
+K-S,Kc,375,375,375
+K-S,Kr,838,838,838
+K-S,Kx,90,153,199
+K-S,el,190,190,190
+K-S,gas,5.25,5.25,5.25
+K-S,heat,0,0,0
+K-S,heat_p,0,0,0
+K-S,cons,0,0,0
+K-S,wat,1,1,1
+K-S,put,65,145,225
+K-S,mrv,1,2,4.4
+K-S,gas_p,10,12,16
+K-S,sc,0.62,0.75,0.9
+K-S,cf,0.7,0.85,1
+K-S,land,4,14,35
+all,mature mc,0.748,1,1.66
+all,mature om,0.028,0.0365,0.05
+all,mature em,0.95,1,1.2
+all,mature p,100,128,145
+all,mature c,0.05,0.15,0.42
+all,mature delay,0,0,0
+all,mature u,0.8,0.9,0.92
+M-H,outage typhoon,0,0.01,0.04
+M-H,outage store or ships,0,0.02,0.1
+M-H,outage heat source stops,0,0.02,0.08
+M-S,outage typhoon,0,0.01,0.04
+M-S,outage store or ships,0.01,0.04,0.12
+M-S,outage heat source stops,0,0.02,0.08
+K-H,outage typhoon,0,0.01,0.04
+K-H,outage store or ships,0,0.02,0.1
+K-S,outage typhoon,0,0.01,0.04
+K-S,outage store or ships,0.01,0.04,0.12
+all,monitoring credit withheld,0,0.02,0.05
+all,plants closing early,,0.05,
+M-H,chance never stable,,0.625,
+M-S,chance never stable,,0.325,
+K-H,chance never stable,,0.625,
+K-S,chance never stable,,0.325,

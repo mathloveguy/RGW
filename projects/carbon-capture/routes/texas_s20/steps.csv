@@ -1,0 +1,13 @@
+place,step,if_it_works,steady_expected,pct_of_C0
+permian,0 gulf_t3 hub as checked (reproduced),199,236,38.3
+permian,1 plus a separate allowance for sorbent make-up and water,214,284,46
+permian,"2 plus wind contactor wall, liquor piping priced",212,303,49.2
+permian,3 plus factory-made goods (the design),186,277,44.9
+permian,3e design with electric kiln on wind and solar,250,368,59.6
+permian,"1f fans and factory goods, no wind wall",186,258,41.8
+coast,0 gulf_t3 hub as checked (reproduced),203,243,39
+coast,1 plus a separate allowance for sorbent make-up and water,216,292,46.8
+coast,"2 plus wind contactor wall, liquor piping priced",234,337,54.1
+coast,3 plus factory-made goods (the design),205,308,49.4
+coast,3e design with electric kiln on wind and solar,265,393,63.2
+coast,"1f fans and factory goods, no wind wall",188,266,42.7

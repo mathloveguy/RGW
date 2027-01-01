@@ -1,0 +1,46 @@
+Written 2 January 2027 BEFORE any cost of this design was computed. Before writing it I had read the first design's results, and had
+done rough physical sizing by hand (uptake, drift, steam per tonne) to choose between the candidate moves. No cost total had been made.
+
+AIM. The first design (iceland_s20) has (b) 174 and (c) 280 $; target 184. Attack equipment, sorbent loss and the step from (b) to (c).
+
+CANDIDATES, decided on physics or documents
+A. Station's cooling-water loop carries the absorbent (no new contactor): REJECT. A cooling tower is sized for heat, limited by the air side;
+   CO2 uptake is limited by the liquid side, so the same fill takes only some 5-10 % of the CO2, and the whole circulation (19,000 kg/s)
+   carries absorbent, so drift loses far more absorbent per tonne than a dedicated contactor. Script: screening.csv.
+B. Extra absorbing layer inside the station's tower cells: REJECT. Air goes through at 3 m/s; 2 m of fill takes about 15 %.
+   It saves a shell but needs trays, distribution, eliminators and more fan power for a third of the take, and puts 303 MW at risk.
+C. Carbonate instead of amino acid: REJECT. Cannot degrade, but hydroxide ions are a hundred times fewer than in 1 M hydroxide, so about ten
+   times the surface. Hydroxide itself needs a kiln or 2-3 MWh of electricity a tonne.
+D. Release with turbine EXHAUST steam (about 42-46 C, free): REJECT. At that temperature the CO2 pressure over an air-loaded solution is a few
+   hundred pascal at most: over 10 MWh of steam a tonne, and exchangers, column and vacuum pumps grow with it.
+E. Rock as the regenerator (bicarbonate solution injected, alkali recovered from producing wells): NOT DESIGNED, recorded as untried: 2.4 t of
+   sodium carbonate go round per tonne of CO2, so each 5 % lost underground is 120 kg of soda ash a tonne.
+
+DESIGN Q: COLD-AIR AMINO-ACID CELLS, STEAM FROM THE STATION'S TURBINES, SHARED INJECTION WATER, SPARED MACHINES. One unit of 0.1 Mt a year per station.
+1. Air: ordinary outdoor air at 5 C through our own packed cells. No plume, no duct, no dependence on tower operation. Price of duct: zero.
+   Surface at 5 C, twice that in the plume; housing and fans as in the first design.
+2. Sorbent: 1 M potassium sarcosinate. Loss built from parts, not assumed: drift 0.001 % of a circulation of three times the release flow;
+   heat loss from the published MEA rate at 120 C (29 % in 16 weeks; 29 kcal/mol) taken to 110 C and doubled because amino acids break faster;
+   0.7 kg for purge, oxidation and dust [A]. Range 0.8 to 10 kg.
+3. Release: stripper at 110 C heated with steam taken from the station's turbines at about 115 C, not with brine (brine is in use for
+   district heat). 3.0 MWh a tonne (published model, MEA from air: 10.7 GJ), range 2.2-5.9. Price = power lost = second-law share x power price,
+   share from the Theistareykir unit's published steam use. So heat follows the power price and is not a separate risk.
+4. Spares: three half-size compressors and pumps (compressor price x 1.5), release block +10 %, cells +5 %. The Quest amine unit, built with
+   spares, reports 98-99.6 % operational availability. Output 70 / 90 / 96 % of nameplate (first design 55 / 85 / 94). Central (b) stays 90 %.
+5. Storage: injection water shared with the station. Half the wells already exist, plus one reserve well. $7 / 14 / 35 a tonne (was 10 / 18 / 40);
+   chance of clogging with cost 15 % (was 30 %), paid for by the reserve well.
+6. Everything else as in iceland_s20: learning 8 % a doubling (2-15), price skew 0.75/1/1.6, credit shortfall, site spread, staff, monitoring,
+   host fee, closure 8 %, half of an amine unit as release plant.
+STABLE STATE: after 100 plants of 0.1 Mt.
+TESTS planned: each move separately; release temperature 60-120 C by one rule; learning 5 %; unit size; spares giving nothing; Kenya as context.
+
+CHANGES AFTER THE FIRST RESULT (first result: (b) 171, (c) 248, (d) 312 $)
+1. Found while fitting the release model to the published plant: 10.7 GJ a tonne belongs to 123 C, not to the 110 C written in point 3; at 110 C
+   the fitted model gives 4.2 MWh. Release moved to 120 C with the heat the model gives there (3.2 MWh), steam at 125 C, release plant sized for
+   it, and the larger loss by heat (3.0 kg in all instead of 2.0). This RAISES the figures; to (b) 181, (c) 257, (d) 317 $.
+2. The release model: heat of absorption first guessed at 62 kJ/mol, then fitted (85) to that published plant. It now sets the heat.
+3. Tests added after the miss: live steam, 0.3 Mt units with 10,000 plants, no release plant and no cells, the first design at 4.2 MWh.
+No other input was changed.
+Checker (second AI session, 2 January 2027), after seeing all results: fan energy raised for the colder surface; live 9 bar steam (no 125 C
+port documented); spares removed; output, sorbent, storage and clogging spreads set equal to the first design's. The author's values are tests.
+(b), (c), (d) 181, 257, 317 -> see README. The order "design before computing" could not be verified from file times; nothing contradicts it.

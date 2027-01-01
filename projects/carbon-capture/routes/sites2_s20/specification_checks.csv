@@ -1,0 +1,17 @@
+tailings_mt_per_yr,brucite_pct,climate,reading,steady_expected,without_thinner_lift_gain,machine_cost_needed_to_pass,machine_cost_needed_without_lifts
+11.0,2.0,warm,"quarter, 15 t/ha",159,225,796,1126
+11.0,2.0,warm,"half, 3.7 t/ha",151,1018,755,5091
+11.0,2.0,cold,"quarter, 15 t/ha",237,321,1187,1605
+11.0,2.0,cold,"half, 3.7 t/ha",209,1457,1047,7286
+11.0,4.0,warm,"quarter, 15 t/ha",108,225,542,1126
+11.0,4.0,warm,"half, 3.7 t/ha",109,1018,546,5091
+11.0,4.0,cold,"quarter, 15 t/ha",161,321,804,1605
+11.0,4.0,cold,"half, 3.7 t/ha",162,1457,810,7286
+40.0,2.0,warm,"quarter, 15 t/ha",115,153,573,766
+40.0,2.0,warm,"half, 3.7 t/ha",109,688,544,3442
+40.0,2.0,cold,"quarter, 15 t/ha",163,201,816,1006
+40.0,2.0,cold,"half, 3.7 t/ha",144,908,720,4539
+40.0,4.0,warm,"quarter, 15 t/ha",78,153,392,766
+40.0,4.0,warm,"half, 3.7 t/ha",79,688,395,3442
+40.0,4.0,cold,"quarter, 15 t/ha",111,201,555,1006
+40.0,4.0,cold,"half, 3.7 t/ha",112,908,559,4539

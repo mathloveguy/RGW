@@ -1,0 +1,30 @@
+input,place,low,mode,high,source_or_tag
+price,both,0.75,1,1.6,A: skew of T3 notes
+lr,both,0.02,0.08,0.15,N buydown_e20
+u,both,0.55,0.85,0.94,"A on N: Petra Nova 0.69, Boundary Dam 0.85, gas and liquid plants 0.84"
+om,both,0.02,0.03,0.045,N
+kg,both,1,4,20,N spec_t3
+usdkg,both,2.5,4,6,"N, A"
+life,both,6,12,20,A on U: fill 15-25 years in clean water
+el,both,232,290,464,"D on A, S"
+heat,both,2,2.8,6,N; high end S/U: 21 GJ/t in one abstract
+mrv,both,1.9,2.7,8,N
+credit,both,0,0.03,0.15,A; Orca's audited net share was 0.66
+site,both,0.9,1,1.5,A: average against best field
+hostfee,both,0,4,15,"A, airstream_t3 0-30"
+clog,both,3,8,20,A
+pel,Iceland,25,40,65,"U, N; Kenya: KSh 10 zone rate, 14.7 with a reported pass-through, 205 $/MWh industry average"
+pheat,Iceland,2,6,16,N; cross-check: power lost by taking 2-bar steam
+sto,Iceland,10,18,40,"N, A; EUR 20 chain cost U"
+carbon,Iceland,0.01,0.02,0.04,N
+staff,Iceland,8.62,14.4,28.8,A
+pel,Kenya,78,114,205,"U, N; Kenya: KSh 10 zone rate, 14.7 with a reported pass-through, 205 $/MWh industry average"
+pheat,Kenya,3,8,20,N; cross-check: power lost by taking 2-bar steam
+sto,Kenya,12,24,60,"N, A; EUR 20 chain cost U"
+carbon,Kenya,0.03,0.08,0.15,N
+staff,Kenya,3.75,6.25,12.5,A
+chance of early closure at half life,both,,0.08,,A
+chance of clogging and re-drilling,both,,0.3,,A
+chance never: warm-plume amino-acid cells,both,,0.4,,N
+chance never: brine-heated release without scaling,both,,0.4,,N
+chance never: host and its clean plume,both,,0.3,,N

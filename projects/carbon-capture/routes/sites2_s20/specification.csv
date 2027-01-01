@@ -1,0 +1,19 @@
+tailings_mt_per_yr,brucite_pct,reading,steady_expected,machine_cost_needed_to_pass,net_t_average,passes_where_machine_607,passes_where_machine_1010
+2.0,1.0,"quarter, 15 t/ha",884,4422,1179,no,no
+2.0,1.0,"half, 3.7 t/ha",837,4186,1246,no,no
+2.0,2.0,"quarter, 15 t/ha",436,2180,2403,no,no
+2.0,2.0,"half, 3.7 t/ha",413,2066,2537,no,no
+2.0,4.0,"quarter, 15 t/ha",294,1472,3576,no,no
+2.0,4.0,"half, 3.7 t/ha",296,1482,3549,no,no
+11.0,1.0,"quarter, 15 t/ha",320,1602,6485,no,no
+11.0,1.0,"half, 3.7 t/ha",303,1517,6853,no,no
+11.0,2.0,"quarter, 15 t/ha",159,796,13218,no,yes
+11.0,2.0,"half, 3.7 t/ha",151,755,13953,no,yes
+11.0,4.0,"quarter, 15 t/ha",108,542,19666,yes,yes
+11.0,4.0,"half, 3.7 t/ha",109,546,19521,yes,yes
+40.0,1.0,"quarter, 15 t/ha",230,1148,23582,no,no
+40.0,1.0,"half, 3.7 t/ha",217,1087,24918,no,no
+40.0,2.0,"quarter, 15 t/ha",115,573,48066,yes,yes
+40.0,2.0,"half, 3.7 t/ha",109,544,50739,yes,yes
+40.0,4.0,"quarter, 15 t/ha",78,392,71513,yes,yes
+40.0,4.0,"half, 3.7 t/ha",79,395,70984,yes,yes

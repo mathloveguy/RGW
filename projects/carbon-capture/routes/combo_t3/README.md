@@ -1,6 +1,8 @@
 # The best machine made from every checked idea: does combining get closer to 3 %?
 
 > **Later findings (2 January 2027):** the Kenyan composite inherits geo_basalt_t3's power input, which the source gives as a policy ceiling, not a price paid; the audit computed no new composite figure ([source audit](../evidence/verification_t3/README.md)).
+>
+> **2 January 2027:** same basis; with that allowance, Texas is $161 / $225 (26 / 36 %) ([Texas 20 % note](../texas_s20/README.md)).
 
 AI model results from desk work, 1 January 2027. **Nothing was measured, nobody was contacted, no expert has reviewed this.** These are paper designs made from paper designs, each stacking five or six untested things.
 

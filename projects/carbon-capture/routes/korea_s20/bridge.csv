@@ -1,0 +1,30 @@
+design,figure,step,usd_per_net_t,change
+K-H,b,"korea_t3, mature, if it works",473,
+K-H,b,storage: own chain 110 or 150 -> shared hub 60,402,-71.3
+K-H,c,every risk at its central value,402,
+K-H,c,plant cost: spread of sites and of where learning ends,432,30.2
+K-H,c,output and energy use,448,15.4
+K-H,c,"prices of gas, steam, power; sorbent and heat use",451,3.32
+K-H,c,carbon of the grid's power,460,8.72
+K-H,c,storage price,464,4.79
+K-H,c,land and monitoring price,471,6.07
+K-H,c,"typhoon, store and heat outages",486,15.8
+K-H,c,monitoring credit withheld,498,11.6
+K-H,c,5 % of plants close early,506,8.05
+K-H,c bound,plant-cost multiplier fixed (if its spread is read as learning risk),474,
+M-H,b,"korea_t3, mature, if it works",503,
+M-H,b,storage: own chain 110 or 150 -> shared hub 60,403,-100
+M-H,b,steam price 4 -> 9.2,461,57.9
+M-H,b,output loss in winter and monsoon,470,9.06
+M-H,c,every risk at its central value,470,
+M-H,c,plant cost: spread of sites and of where learning ends,518,48.3
+M-H,c,output and energy use,555,36.8
+M-H,c,"prices of gas, steam, power; sorbent and heat use",558,2.87
+M-H,c,carbon of the grid's power,574,16.1
+M-H,c,storage price,578,3.79
+M-H,c,land and monitoring price,583,5.48
+M-H,c,"typhoon, store and heat outages",608,24.7
+M-H,c,monitoring credit withheld,623,14.5
+M-H,c,5 % of plants close early,630,7.45
+M-H,c bound,plant-cost multiplier fixed (if its spread is read as learning risk),598,
+K-H,c bound,"storage at korea_t3's own-chain price, 110 (60-220), instead of the hub",607,

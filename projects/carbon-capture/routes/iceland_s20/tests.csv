@@ -1,0 +1,51 @@
+place,case,steady_expected_or_value,ratio
+Iceland,"base (first 50,000 draws)",280,0.305
+Iceland,all demonstration gates met (not the headline),216,0.235
+Iceland,equipment price at its mode,270,0.294
+Iceland,output 0.90 every year,262,0.285
+Iceland,"sorbent loss 4 kg, never more",260,0.283
+Iceland,sorbent loss 1 kg,246,0.267
+Iceland,"heat 2.8 MWh, never more",272,0.295
+Iceland,heat 1.5 MWh,258,0.281
+Iceland,heat free,247,0.269
+Iceland,no credit shortfall,263,0.286
+Iceland,best site,266,0.289
+Iceland,"no closures, no clogging",271,0.295
+Iceland,cold outdoor air instead of the plume: surface only,278,0.302
+Iceland,no duct (as first written),271,0.295
+Iceland,"duct at $175 per t/y (ten ducts 11 m across, 100 m long)",302,0.329
+Iceland,"release part is 70 % of the amine unit, not 50 %",298,0.325
+Iceland,"capital falls 5 % a doubling, not 8 %",303,0.33
+Iceland,unit of 0.05 Mt (a 90-150 MWe station),312,0.339
+Iceland,"one unit for the whole field, 0.17 Mt",262,0.285
+Iceland,stack 1: gates met + whole-field unit,202,0.219
+Iceland,stack 2: + heat 1.5 MWh,189,0.206
+Iceland,stack 3: + sorbent loss 1 kg,175,0.191
+Iceland,stacks 2 and 3 on the 0.1 Mt unit,190,0.207
+Iceland,whole plant must be cheaper by this share for (c) = 20 %,0.841,90.4 $ per t/y
+Kenya,"base (first 50,000 draws)",340,0.379
+Kenya,all demonstration gates met (not the headline),269,0.299
+Kenya,equipment price at its mode,329,0.367
+Kenya,output 0.90 every year,321,0.358
+Kenya,"sorbent loss 4 kg, never more",320,0.356
+Kenya,sorbent loss 1 kg,305,0.34
+Kenya,"heat 2.8 MWh, never more",329,0.366
+Kenya,heat 1.5 MWh,311,0.346
+Kenya,heat free,296,0.33
+Kenya,no credit shortfall,319,0.356
+Kenya,best site,322,0.358
+Kenya,power at $78 (Kenya zone rate without pass-through),319,0.355
+Kenya,power at $205 (Kenya industry average),368,0.41
+Kenya,"no closures, no clogging",330,0.368
+Kenya,cold outdoor air instead of the plume: surface only,340,0.379
+Kenya,no duct (as first written),330,0.367
+Kenya,"duct at $175 per t/y (ten ducts 11 m across, 100 m long)",365,0.406
+Kenya,"release part is 70 % of the amine unit, not 50 %",360,0.401
+Kenya,"capital falls 5 % a doubling, not 8 %",366,0.407
+Kenya,unit of 0.05 Mt (a 90-150 MWe station),365,0.406
+Kenya,"one unit for the whole field, 0.28 Mt",315,0.35
+Kenya,stack 1: gates met + whole-field unit,248,0.277
+Kenya,stack 2: + heat 1.5 MWh,232,0.258
+Kenya,stack 3: + sorbent loss 1 kg,218,0.243
+Kenya,stacks 2 and 3 on the 0.1 Mt unit,238,0.265
+Kenya,whole plant must be cheaper by this share for (c) = 20 %,not enough even free,

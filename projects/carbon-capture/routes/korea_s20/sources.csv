@@ -1,0 +1,23 @@
+key,url,what_was_read,date_opened,status
+asiatoday_donghae,https://www.asiatoday.co.kr/kn/view.php?key=20261223010009825,"23 Dec 2026: ministry plans a 50,000 t/y East Sea injection demonstration 2027-2031 (about KRW 40 billion); large-project feasibility application withdrawn over economics; platform removal under way; September 2026 law allows exemption",2027-01-02,opened (page tool)
+esg_plan,https://www.esgeconomy.com/news/articleView.html?idxno=3313,"April 2023: transport / storage $20 / $50 a t in 2030 and $15 / $45 after 2050; domestic storage estimate about 730 Mt; attribution of the cost figures not explicit",2027-01-02,opened (page tool)
+plan15,https://www.plan15.org/press/?bmode=view&idx=161107222,"advocacy group citing a government R&D report: minimum processing cost Australia $158, Malaysia $272 a t; East Sea at least $85 (the group's own estimate); inclusions not stated",2027-01-02,opened (page tool)
+bcg_shipping,https://bcg.com/publications/2024/maritime-transportation-can-help-carbon-capture-sail-ahead,"full chain with capture: Northeast Asia to Australia $167-287 a t; no separate shipping or storage figure in the text",2027-01-02,opened (page tool)
+zep,https://zeroemissionsplatform.eu/publication/the-costs-of-co2-storage,"Europe, mature industry: offshore storage about EUR 2-20 a t; with transport and compression EUR 12-30",2027-01-02,search summary (U)
+ihs_location,https://cdn.ihs.com/www/pdf/0719/CapitalDeploymentBrochure719.pdf,"looked for a Korean location factor: page tool returned no readable text",2027-01-02,not read
+korea_module_price,search,"no Korean shipyard or plant-builder price for factory modules and no Korean location factor found",2027-01-02,not found
+korea_waste_heat,search,"no amount of unused steel-works heat near 100 C found",2027-01-02,not found
+slag_carbonation,search,"no cost per tonne for carbonating steel slag with captured CO2 found",2027-01-02,not found
+gccsi_2025,https://www.globalccsinstitute.com/wp-content/uploads/2025/08/Advancements-in-CCS-Technologies-and-Costs-Report-2.pdf,"page tool returned no readable text",2027-01-02,not read
+korea_t3,../korea_t3/README.md,"machine lines, inputs, current cost, Ulsan steam price (imported)",2027-01-02,read (sibling)
+korea_sites_t3,../korea_sites_t3/README.md,"slag supply and present use",2027-01-02,read (sibling)
+pruned_e20,../pruned_e20/pruned_e20.py,"outfall slag cost model (imported)",2027-01-02,read (sibling)
+reconcile_slag,../replication/reconcile_slag/README.md,"outfall slag $168 central, $39 favorable (carried)",2027-01-02,carried
+baseline_t3,../baseline_t3/common_c0.csv,"Korea current cost 859 / 969 / 1,100",2027-01-02,read (sibling)
+buydown_e20,../buydown_e20/README.md,"one learning draw in four never gets there (via korea_t3)",2027-01-02,carried
+roadmap_t3,../roadmap_t3/README.md,"judged 50 % chance Korea cannot store (coordinator extract)",2027-01-02,carried
+motir_donghae,https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/ac121f4fdd43c93838c17f15fd247f0f,"ministry press release: East Sea project, KRW 2.9529 trillion, 1.2 Mt a year from 2030, 2025-2030; capture in Ulsan and Busan, hub terminal, pipe, depleted field",2027-01-02,opened by the second session (PDF text)
+newsis_donghae,https://www.newsis.com/view/NISX20250702_0003236898,July 2025: same budget and tonnage; withdrawal of the application under discussion,2027-01-02,opened by the second session
+check_reopened,esg_plan; plan15; bcg_shipping; asiatoday_donghae,second session reopened all four: figures as recorded; esg_plan names no study for the cost figures; bcg gives capture and shipping together as 60-80 % of the chain,2027-01-02,opened by the second session
+csiro_ntleh,https://csiro.au/-/media/EF/Files/NTLEH/fact-sheets/24-00423_EN_FACTSHEET_NTLEH-CCUSHub_Task8_WEB_241213.pdf,looked for a Korea to Darwin shipping cost,2027-01-02,did not open (connection error); not retried
+korea_ship_tariff,search,no Korea to Malaysia or Australia tariff found in two searches by the second session,2027-01-02,not found

@@ -1,0 +1,25 @@
+Method fixed before any figure was computed (2 January 2027)
+
+1. Take every design of the T3 notes with its own functions, inputs and seed. Reproduce the note's own
+   figure first. Nothing in those folders is edited.
+2. Sort every risk in the note's draws into (i) the technology never becomes established, (ii) what an
+   established plant still faces.
+   - Machine notes (gulf, geo_basalt, cold_wind, korea, china, combo) draw a mature plant with 2 % of plants
+     failing. Their whole-technology chance of failure appears only in the first-plant figure. So their
+     "expected, mature" already leaves (i) out. (c) starts from it; (i) is taken from the first-plant chance.
+   - Rock, ash and slag notes have lump chances (refusal; no measured gain). Split: a share s of each lump
+     stays with an established plant, the rest is (i). s = 1/3 central, 0.1 low, 0.6 high [A].
+     The two parts multiply back to the note's own chance.
+   - Notes with only a first-plant expected figure (desert, airstream, lime beds, seawater cells): their own
+     working draws, no refusal, 2 % of plants failing.
+3. Add the remaining risks a note leaves out, the same way everywhere [A]:
+   injected CO2: store or pipe shut 0-2-6 % of the year; credited 0-2-10 % less than removed;
+   5-10-20 % of plants close for good between year 5 and year 20.
+   open rock: host works idle 0-10-30 % of the year (fixed costs run on); credited 0-5-20 % less, only where
+   the note draws no credit loss.
+4. Low (c): s = 0.1, nothing added. High (c): s = 0.6, added risks doubled, 10 % of plants failing.
+5. Where a note's expected figure has no spread of inputs at all, draw the spread of its sibling note.
+6. C0 as in the common table; Ordos 661; Kenyan power at 180-205-230 $/MWh; Chinese equipment factor 0.5-0.6-0.7;
+   Mount Keith at both ends of its range.
+Budget at 20 %: $83-200 a tonne for most places; plant, energy, rock and storage together must fit it with the
+risk premium inside.

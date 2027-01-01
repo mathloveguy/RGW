@@ -1,0 +1,23 @@
+key,url,what_was_used,status
+gulf_t3,../gulf_t3,"cost functions, draws, first-plant chances",run and reproduced
+geo_basalt_t3,../geo_basalt_t3,"same; Kenyan power at its later documented tariff",run and reproduced
+cold_wind_t3,../cold_wind_t3,"same; plants before stable state",run and reproduced
+korea_t3,../korea_t3,same,run and reproduced
+china_t3,../china_t3,"same; its like-for-like factory price; Ordos C0 661",run and reproduced
+combo_t3,../combo_t3,"composites and their counted chances",run and reproduced; rerun with corrected price and tariff
+humid_tropics_t3,../humid_tropics_t3,"hydroxide transfer, lime racks, carbonate fill",run and reproduced
+desert_t3,../desert_t3,sun-fired loop; wet-release sheets; ground peridotite,run and reproduced
+airstream_t3,../airstream_t3,tower and data-centre designs,run and reproduced
+ocean_t3,../ocean_t3,seawater cells; magnesia at Halifax,run and reproduced
+invent_t3,../invent_t3,resin sheets; chance and price of three inventions,run and reproduced
+spec_t3,../spec_t3,breathing heap; wet nets; ground peridotite in the sea,run and reproduced
+rock_sea_t3,../rock_sea_t3,fine rock and sand in the sea,run and reproduced
+mineral_t3,../mineral_t3,"Mount Keith tailings, peridotite, magnesia beds, basalt",run and reproduced
+tailings_world_t3,../tailings_world_t3,six more mines; three heaps; harsher readings of the cells,run and reproduced
+aerate_t3,../aerate_t3,"fans, waste rock, weekly churning",run and reproduced; churning redrawn with a spread
+redteam_t3,../redteam_t3,road gravel,run and reproduced
+niche_t3,../niche_t3,"ash, filtered tailings and ladle slag",run and reproduced
+korea_sites_t3,../korea_sites_t3,seven Korean residues,run and reproduced
+pruned_e20,../pruned_e20,slag in an outfall; worked oil-shale ash,run and reproduced
+idle_lime_e20,../idle_lime_e20,Qingzhen waste lime,figures carried over; not rerun
+baseline_t3,../baseline_t3/common_c0.csv,today's cost by situation,read

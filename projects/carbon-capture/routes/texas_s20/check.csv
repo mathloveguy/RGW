@@ -1,0 +1,14 @@
+case,if_it_works_or_blank,expected,pct_if_works,pct_expected
+gulf_t3 PH as published (make-up and water inside upkeep),199,236,32.2,38.3
+gulf_t3 PH with C0's separate allowance,214,258,34.7,41.8
+gulf_t3 GH as published,203,243,32.6,39
+gulf_t3 GH with C0's separate allowance,216,263,34.7,42.2
+"combo_t3 C3 Texas as published, chances counted",146,203,23.6,32.9
+"combo_t3 C3 Texas with C0's separate allowance, chances counted",161,225,26,36.4
+"this design, make-up and water inside upkeep, permian",171,235,27.7,38.2
+"installed plant that would pass on that reading, $ per t/yr, permian",,465,,
+"this design, make-up and water inside upkeep, coast",175,245,28.1,39.3
+"installed plant that would pass on that reading, $ per t/yr, coast",,426,,
+"this design, factory-price risk left out of (c), permian",,246,,39.8
+"same, and no overrun of mature capital",,224,,36.3
+"same, and make-up and water inside upkeep (softest reading)",,201,,32.6

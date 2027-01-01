@@ -1,0 +1,22 @@
+move,quantity,value,tag
+A,"CO2 passing through Hellisheidi's towers, kt/y",452,"D on S, A"
+A,share taken by the existing fill with absorbent in the loop,0.066,D on A
+A,"CO2 taken, kt/y gross, whole station",27,D
+A,"absorbent lost by drift at 0.001 %, kg/t",29,D on A
+A,"same at the EPA factor of 0.02 %, kg/t",570,D on S
+B,share taken by 2 m of extra fill at 3 m/s,0.15,D on A
+B,"kt/y gross, whole station",59,D
+B,"extra fan power at 50 Pa, kWh/t",195,D
+C,"surface with carbonate against 1 M hydroxide, times",18,D on A
+D,"heat of release at 46 C, MWh/t (our equilibrium model)",51.3,D on A
+D,"heat of release at 60 C, MWh/t (our equilibrium model)",26.7,D on A
+D,"heat of release at 80 C, MWh/t (our equilibrium model)",11.7,D on A
+D,"heat of release at 100 C, MWh/t (our equilibrium model)",5.73,D on A
+D,"heat of release at 110 C, MWh/t (our equilibrium model)",4.22,D on A
+D,"heat of release at 120 C, MWh/t (our equilibrium model)",3.21,D on A
+D,"published model, MEA from air, 123 C, MWh/t (our model is fitted to it)",2.97,S
+D,"fitted heat of absorption, kJ/mol",85.1,D
+D,"heat of release at 110 C if the heat of absorption is 62 kJ/mol, MWh/t",32.3,D on A
+E,"sodium carbonate circulated, t per t CO2",2.41,D
+E,"soda ash lost when 5 % stays underground, kg/t",120,D
+E,"its cost at $300 a tonne, $/t",36.1,D on A

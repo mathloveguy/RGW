@@ -1,0 +1,37 @@
+case,steady_expected_or_value,ratio
+"base (first 50,000 draws)",307,0.334
+"author's output spread, spares bought",303,0.33
+"spares bought, output as first design",317,0.345
+"author's sorbent loss built from parts (0.8, 3, 10 kg)",290,0.315
+author's shared wells and clogging,299,0.325
+"heat amount as in the first design (2, 2.8, 6 MWh)",303,0.33
+all the author's narrower spreads and spares,277,0.302
+"fan energy as first written (no rise for the colder, larger surface)",299,0.326
+heat 1.5 MWh,276,0.301
+heat free,263,0.286
+steam extracted at 125 C (no such port documented),294,0.32
+drift at the EPA factor of 0.02 %,354,0.385
+sorbent loss 1 kg,273,0.297
+sorbent never lost,268,0.292
+output 0.90 every year,288,0.313
+equipment price at its mode,296,0.323
+no credit shortfall,289,0.314
+storage free,272,0.296
+"release part is 70 % of the amine unit, not 50 %",327,0.356
+release plant at half price,282,0.307
+no release plant at all,257,0.28
+air cells and first packing free,266,0.29
+capital falls 5 % a doubling,333,0.362
+"after 10,000 plants",265,0.289
+one plant's learning,384,0.418
+unit of 0.05 Mt,340,0.37
+unit of 0.3 Mt,274,0.298
+"release at 80 C: heat, plant and loss by the same rules",459,0.499
+"release at 100 C: heat, plant and loss by the same rules",342,0.372
+"release at 110 C: heat, plant and loss by the same rules",312,0.34
+"release at 115 C: heat, plant and loss by the same rules",301,0.328
+"release at 130 C: heat, plant and loss by the same rules",293,0.319
+"0.3 Mt unit and 10,000 plants (composed after the miss)",240,0.261
+no release plant and no air cells (composed after the miss),217,0.236
+the FIRST design with the heat this model gives at its 110 C,314,0.341
+whole plant must be cheaper by this share for (c) = 20 %,not enough even free,

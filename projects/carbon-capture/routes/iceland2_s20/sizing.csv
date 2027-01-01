@@ -1,0 +1,21 @@
+quantity,value,tag
+"wet surface at 5 C, m2 per t/y",102,D on N
+"salt circulated, t per t CO2",24.1,D on S
+"loss by heat at 110 C, kg/t",0.58,"D on U, A"
+"loss by heat at 120 C, kg/t",1.5,"D on U, A"
+"loss by drift at 0.001 %, kg/t",0.72,D on A
+"loss by drift at the EPA factor 0.02 %, kg/t",14,D on S
+"loss built from parts, kg/t (test)",3.0,"D, A"
+"central loss as first design, kg/t",4,N
+turbine work over reversible work,0.75,D on S
+power lost per MWh of live 9 bar steam heat,0.224,D on S
+"price of heat at $40 per MWh of power, $/MWh",8.95,D
+"power given up, own use and steam, kWh/t",1140,D
+"today's price, $ per t/y: release",439,"D on S, A"
+"today's price, $ per t/y: compressor",44.9,"D on S, A"
+"today's price, $ per t/y: heat link",50,"A, N"
+"today's price, $ per t/y: packed cells",315,"A, N"
+"today's price, $ per t/y: sorbent fill",80,"A, N"
+sum today,929,D
+sum after 100 plants,568,D on N
+Quest: mean of six years over 1.2 Mt,0.894,D on U

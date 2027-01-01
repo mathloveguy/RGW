@@ -3,6 +3,8 @@
 > **Later findings (2 January 2027):** the $83 if it works and $132 expected for tilled tailings at Mount Keith stand with a caution, since the gain per turn is unmeasured at any mine: a stricter reading of outdoor cell tests gives $101-120 (24-29 % of $415; 17-20 % of a machine at $607) if it works and $162-194 (39-47 %; 27-32 %) expected ([aeration note](../aerate_t3/README.md)).
 >
 > **How to carry it from now on (2 January 2027; replaces the dollar ranges in the line above):** Tilled tailings at Mount Keith are carried as **$83-127 a net tonne if it works (20-31 % of the modeled present practice, $415; 14-21 % of a machine there, $607) and $132-229 expected (32-55 %; 22-38 %), for 16,000-25,000 t a year if it works and 6,000-11,000 on average**, a range and not one pair because the gain per turn is unmeasured at any mine, sources disagree on whether a quarter or about half of the brucite already reacts untouched, and the mine is idle, so it delivers none of this until it lays tailings again. ([both readings](../tailings_world_t3/mount_keith_range.csv))
+>
+> **Later finding (2 January 2027):** Dangjin slag if it works is $257 a net tonne (26 %), not $168 (17 %), which priced idle slag outside Korea without a capital charge; $604 expected stands ([Korea 20 % note](../korea_s20/README.md)).
 
 AI model results from desk work; nothing measured; nobody contacted; no expert review; checked by a second AI session. Every case is a paper case.
 

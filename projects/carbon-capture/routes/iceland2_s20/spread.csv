@@ -1,0 +1,2 @@
+steady_expected,p10,median,p90,share_of_draws_at_or_below_20pct,net_output_over_nameplate,first_plant_if_it_works,first_plant_expected,fallback_mature_expected,chance_never
+307,243,306,397,0.0011,0.637,293,919,374,0.51

@@ -1,0 +1,36 @@
+Written before any cost was computed (2 January 2027).
+
+START. Mature and working, the checked designs cost 215-236 $ in Iceland (23-26 %). In combo_t3's tree the largest lines are
+equipment capital (73) and upkeep with staff (50); sorbent and nets are 43. Those must shrink. Nothing else is large enough.
+
+DESIGN P: PLUME-FED AMINO-ACID TOWER, one unit of 0.1 Mt a year per 300 MWe of geothermal power plant.
+1. Air: the moist warm air (about 25 C, saturated) leaving the power station's wet cooling tower, drawn by our own fans through
+   film-fill packs in separate cells, so the station's own fans see no extra resistance. Warm: potassium sarcosinate takes up
+   CO2 about twice as fast at 25 C as at 5 C (same abstract that geo_basalt_t3 used). Saturated: no water lost, no icing.
+   The station's own geothermal gas must be kept out of this air: it is not air capture.
+   New against geo_basalt_t3 (cold-air tower), spec_t3 (nets in the cold wind) and airstream_t3 (hydroxide and dry amine; no cold
+   penalty to remove, big kiln plant made small).
+2. Sorbent: 1 M potassium sarcosinate, flux from the abstract; loss 4 kg a tonne at $4 (spec_t3).
+3. Release: stripper at about 110 C on separated brine at 120 C. Priced from an industry that already does this job: amine capture units
+   (reference cost in a 2024 IEAGHG report), half of the unit taken as the release part, scaled up for the larger heat duty.
+   New: T3 notes judged this block. Heat 2.8 MWh a tonne (geo_basalt_t3), not spec_t3's 1.5.
+4. Storage: gas dissolved in water at about 21 bar at the surface, as the Hellisheidi permit has for the second air capture plant.
+   "Nothing compressed" is tested against this and is expected to lose, because water and wells grow as pressure falls.
+5. No Chinese-factory discount on top of learning (it would be a third discount on the same dollar).
+
+STABLE STATE: after 100 plants of 0.1 Mt using the same release unit and packed cells, at the buydown_e20 capital rate (8 % a doubling,
+range 2-15). Fixed before the result; a curve over the number of plants is shown.
+
+(c) INCLUDES our ignorance of the mature equipment price (a skewed spread), not only year-to-year risk: the strict reading.
+A variant with the demonstration gates met is shown beside it and is not the headline.
+
+CHANGES AFTER THE FIRST RESULT
+1. Unit error in the compression work (0.07 instead of 66.6 kWh a tonne): electricity 220 -> 290 kWh, compressor price unaffected.
+   Iceland works / expected 163 / 266 -> 167 / 271; Kenya 193 / 315 -> 203 / 330.
+2. Supply: the Hellisheidi permit's 106,000 t includes the power station's own gas; 59,000 t is for air capture. The field limit is now
+   shown as physical (heat), and the permit beside it. No cost moved.
+3. Tests added after seeing the miss: unit size, slower learning, and the three stacks. None is the headline.
+No other input was changed.
+Checker (second AI session, 2 January 2027), after seeing all results:
+4. Added an air duct at $50 per yearly tonne [A] (not in the first design). Iceland works / expected 167 / 271 -> see README.
+5. Brine limit restated for a 110 C stripper; field tonnes now set by tower air, with turbine steam. No cost moved.

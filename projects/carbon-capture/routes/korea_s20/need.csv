@@ -1,0 +1,31 @@
+design,test,value
+M-H,steady expected with storage free,554
+M-H,"storage price that gives a pass, $ per stored t",none
+M-H,"capital (share of design) that gives a pass, storage as designed","none, even free"
+M-H,"capital (share of design) that gives a pass, storage $30","none, even free"
+M-S,steady expected with storage free,559
+M-S,"storage price that gives a pass, $ per stored t",none
+M-S,"capital (share of design) that gives a pass, storage as designed","none, even free"
+M-S,"capital (share of design) that gives a pass, storage $30","none, even free"
+K-H,steady expected with storage free,410
+K-H,"storage price that gives a pass, $ per stored t",none
+K-H,"capital (share of design) that gives a pass, storage as designed","none, even free"
+K-H,"capital (share of design) that gives a pass, storage $30",0.0174
+K-S,steady expected with storage free,415
+K-S,"storage price that gives a pass, $ per stored t",none
+K-S,"capital (share of design) that gives a pass, storage as designed","none, even free"
+K-S,"capital (share of design) that gives a pass, storage $30",0.0151
+M-H,steady expected: storage 30,590
+M-H,"steady expected: capital x 0.8 (Korean factory build, no document)",583
+M-H,steady expected: heat at $4,571
+M-H,steady expected: sorbent $20 a gross t,574
+M-H,steady expected: all three and storage 30,429
+M-S,steady expected: storage 30,595
+M-S,"steady expected: capital x 0.8 (Korean factory build, no document)",685
+M-S,steady expected: heat at $4,674
+M-S,steady expected: sorbent $20 a gross t,677
+M-S,steady expected: all three and storage 30,433
+K-H,steady expected: storage 30,456
+K-H,"steady expected: capital x 0.8 (Korean factory build, no document)",458
+K-S,steady expected: storage 30,461
+K-S,"steady expected: capital x 0.8 (Korean factory build, no document)",586

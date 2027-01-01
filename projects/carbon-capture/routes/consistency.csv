@@ -591,7 +591,7 @@ Mount Keith tonnage if it works,net t/y,niche_t3,"25,400",redteam_t3,"25,400","2
 Mount Keith tonnage: floor case against if it works,net t/y,redteam_t3,"25,400 if it works",target3,"47,000 (floor case, labelled)","25,400 if it works",redteam_t3,differ-explained,"Different cases; redteam_t3 asks for the 25,400 size beside the ratios"
 "Brazilian basalt fines, floor / works / expected",USD/net t,niche_t3,18 / 150 / 218,mineral_t3,18 / 150 / 218,18 / 150 / 218,mineral_t3,agree,
 "Qingzhen idle lime, floor / works / expected",USD/net t,niche_t3,17 / 129 / 352,idle_lime_e20,17 / 129 / 352,352 (707 on checker odds),idle_lime_e20,agree,
-"Dangjin slag, floor / works / expected",USD/net t,niche_t3,39 / 168 / 604,pruned_e20,39 best; 168 central; 604,604,pruned_e20,agree,
+"Dangjin slag, floor / works / expected",USD/net t,niche_t3,39 / 168 / 604,pruned_e20,39 best; 168 central; 604,257 / 604,korea_s20,stale,"korea_s20: 168 priced idle slag outside Korea without a capital charge; 257 if it works, 604 expected stands"
 Qingzhen percent of machine,%,niche_t3,20 / 53 (of 661),china_t3,661,20 / 53,niche_t3,differ-explained,niche_t3 moved from 788 to the checked 661
 "Norway sea rock, wait not charged, mature",USD/net t,redteam_t3,53 / 63,rock_sea_t3,52.7 / 63.4 (no_waiting.csv),101 / 113 with the wait,rock_sea_t3,agree,
 "Norway sea rock, wait charged against not",%,redteam_t3,6.6 / 7.9,rock_sea_t3,13 / 14,13 / 14,rock_sea_t3,differ-explained,redteam_t3: the study charges the wait; uncharged is context only
@@ -631,12 +631,71 @@ Magallanes mature expected share,%,limits_t3,14.4 (floor 0.7),evidence/verificat
 Northern Lights storage price basis,EUR/t,cold_wind_t3,EUR 22-27,evidence/verification_t3,"same, after 80% state aid on capital; about double without",unsubsidised about double,evidence/verification_t3,differ-explained,Source audit b16: used with another meaning
 Norway mature works / expected,USD/net t,cold_wind_t3,385 / 527,evidence/verification_t3,398 / 532 unsubsidised,398 / 532,evidence/verification_t3,differ-explained,Source audit b16; current cost 799 becomes 816
 "Kenyan current cost, high case",USD/net t,baseline_t3,"1,350",evidence/verification_t3,"1,440","1,440 high; 898 carried",evidence/verification_t3,differ-explained,Source audit a12: another page gives 180-230 per MWh
-"Dangjin outfall slag, works / expected",USD/net t,korea_sites_t3,168 / 604,korea_t3,168 / 604,168 / 604,pruned_e20,agree,"Coarse; carried, not recomputed"
-"Dangjin outfall slag, works / expected (against small-site ranking)",USD/net t,korea_sites_t3,168 / 604,niche_t3,168 / 604,168 / 604,pruned_e20,agree,
-"Dangjin share of Korean machine, works / expected",%,korea_sites_t3,17 / 62,niche_t3,17 / 62,17 / 62,pruned_e20,agree,
-"Dangjin share of Korean machine, works / expected (against Korea note)",%,korea_sites_t3,17 / 62,korea_t3,17 / 62,17 / 62,korea_t3,agree,
+"Dangjin outfall slag, works / expected",USD/net t,korea_sites_t3,168 / 604,korea_t3,168 / 604,257 / 604,korea_s20,stale,"korea_s20: 168 priced idle slag outside Korea without a capital charge; 257 if it works, 604 expected stands"
+"Dangjin outfall slag, works / expected (against small-site ranking)",USD/net t,korea_sites_t3,168 / 604,niche_t3,168 / 604,257 / 604,korea_s20,stale,"korea_s20: 168 priced idle slag outside Korea without a capital charge; 257 if it works, 604 expected stands"
+"Dangjin share of Korean machine, works / expected",%,korea_sites_t3,17 / 62,niche_t3,17 / 62,26 / 62,korea_s20,stale,"korea_s20: 168 priced idle slag outside Korea without a capital charge; 257 if it works, 604 expected stands"
+"Dangjin share of Korean machine, works / expected (against Korea note)",%,korea_sites_t3,17 / 62,korea_t3,17 / 62,26 / 62,korea_s20,stale,"korea_s20: 168 priced idle slag outside Korea without a capital charge; 257 if it works, 604 expected stands"
 "Dangjin tonnes a year, works",net t/y,korea_sites_t3,"about 30,000",niche_t3,"30,000-80,000","about 30,000",korea_sites_t3,differ-explained,"korea_sites_t3: 80,000 only past the likely effluent pH limit"
 Dangjin tonnes a year (against Korea note),net t/y,korea_sites_t3,"about 30,000",korea_t3,0.03-0.08 Mt,"about 30,000",korea_sites_t3,differ-explained,Upper figure is past the likely pH limit
 Korean machine current cost,USD/net t,korea_sites_t3,969,baseline_t3/common_c0.csv,969,969,baseline_t3,agree,
 Korean machine current cost (against Korea note),USD/net t,korea_sites_t3,969,korea_t3,969,969,baseline_t3,agree,
 Extra uptake per tonne of turned ash,t CO2 per t,korea_sites_t3,0.015,niche_t3,0.015,0.015,niche_t3,agree,Estonian ash laboratory value transferred; unmeasured on either ash
+Current cost C0: Korea (S20),USD/net t,korea_s20,969,baseline_t3/common_c0.csv,969,969,baseline_t3,agree,
+Current cost C0: Ector County (S20),USD/net t,texas_s20,617,baseline_t3/common_c0.csv,617,617,baseline_t3,agree,
+Current cost C0: Louisiana coast (S20),USD/net t,texas_s20,623,baseline_t3/common_c0.csv,623,623,baseline_t3,agree,
+"Current cost C0: Dumont, Quebec row (S20)",USD/net t,standing_s20,"1,010",baseline_t3/common_c0.csv,"1,010","1,010",baseline_t3,agree,
+Current cost C0: Mount Keith machine (S20),USD/net t,standing_s20,607,baseline_t3/common_c0.csv,607,607,baseline_t3,agree,
+Current cost C0: Iceland (S20),USD/net t,standing_s20,919,baseline_t3/common_c0.csv,919,919,baseline_t3,agree,
+Current cost C0: Mount Keith (S20),USD/net t,mineral_s20,607,baseline_t3/common_c0.csv,607,607,baseline_t3,agree,
+Current cost C0: Dumont (S20),USD/net t,mineral_s20,"1,010",baseline_t3/common_c0.csv,"1,010","1,010",baseline_t3,agree,
+Current cost C0: Oman (S20),USD/net t,mineral_s20,573,baseline_t3/common_c0.csv,573,573,baseline_t3,agree,
+"Current cost C0: Baptiste, Alberta row (S20)",USD/net t,mineral_s20,873,baseline_t3/common_c0.csv,873,873,baseline_t3,agree,
+Current cost C0: Ordos (S20),USD/net t,standing_s20,661,baseline_t3/common_c0.csv,788,661,china_t3,differ-explained,Machine cases use 661 (Qingzhen carries it too); common_c0.csv not edited
+"Texas steady if works / expected, Permian",USD/net t,texas_s20,186 / 258,gulf_t3,199 / 236,186 / 258,texas_s20,differ-explained,Factory-made goods and separate make-up and water; risks of a stable state; gulf_t3 with allowance 214 / 258
+"Texas steady if works / expected, coast",USD/net t,texas_s20,188 / 266,gulf_t3,203 / 243,188 / 266,texas_s20,differ-explained,Same reasons; gulf_t3 with allowance 216 / 263
+gulf_t3 Permian with make-up and water allowance,USD/net t,texas_s20,214 / 258,gulf_t3,199 / 236 (upkeep includes them),214 / 258 on C0 basis,texas_s20,differ-explained,texas_s20: C0 carries a separate allowance
+combo_t3 Texas with make-up and water allowance,USD/net t,texas_s20,161 / 225,combo_t3,146 / 193,161 / 225 on C0 basis,texas_s20,differ-explained,texas_s20: same basis
+"Korea machine, mature if it works, percent",USD/net t,korea_s20,402 (41%),korea_t3,473 (49%),402 (41%),korea_s20,differ-explained,One change: storage 60 against 110 per tonne; at 110 the expected figure is 63%
+Korea storage price,USD/stored t,korea_s20,60,korea_t3,110,60 (projection; 110 sensitivity),korea_s20,differ-explained,"A press article's projection for after 2050, no study named"
+Dangjin slag if it works,USD/net t,korea_s20,257 (26%),target3/situations.csv,168 (17%),257 (26%),korea_s20,stale,"korea_s20: 168 priced idle slag outside Korea without a capital charge; 257 if it works, 604 expected stands"
+"Dangjin slag if it works, in the readings table",USD/net t,korea_s20,257 (26%),wider_t3/readings.csv,168,257 (26%),korea_s20,stale,"korea_s20: 168 priced idle slag outside Korea without a capital charge; 257 if it works, 604 expected stands"
+"Dangjin slag if it works, Korea note",USD/net t,korea_s20,257,korea_t3,168,257,korea_s20,stale,"korea_s20: 168 priced idle slag outside Korea without a capital charge; 257 if it works, 604 expected stands; dated line added, table unchanged"
+"Dangjin slag if it works, Korean sites note",USD/net t,korea_s20,257,korea_sites_t3,168,257,korea_s20,stale,"korea_s20: 168 priced idle slag outside Korea without a capital charge; 257 if it works, 604 expected stands; dated line added, table unchanged"
+"Dangjin slag if it works, small-site note",USD/net t,korea_s20,257,niche_t3,168,257,korea_s20,stale,"korea_s20: 168 priced idle slag outside Korea without a capital charge; 257 if it works, 604 expected stands; dated line added, table unchanged"
+"Dangjin tonnes a year, stable state",net t/y,korea_s20,"16,000 (mean)",korea_sites_t3,"about 30,000","16,000",korea_s20,differ-explained,"korea_s20: 30,000 is a central case, not the mean"
+"Dumont tilled, stable-state expected",USD/net t,standing_s20,199,mineral_s20,167-273,167-273 across readings; 199-206 central,mineral_s20,differ-explained,standing_s20 gives 160-259 across readings and 206 with mineral_s20's risks
+Dumont tilled tonnes a year,net t/y,standing_s20,"27,800 (17,000 average)",mineral_s20,"11,600-19,100","11,600-19,100 average",mineral_s20,differ-explained,"standing_s20: 27,800 is design output, not an average"
+Mount Keith steady if it works,USD/net t,standing_s20,83-127,carried range (mineral_t3 and checks),83-127,83-127,mineral_t3,agree,
+Mount Keith steady if it works (mineral_s20),USD/net t,mineral_s20,83-127,carried range (mineral_t3 and checks),83-127,83-127,mineral_t3,agree,
+Mount Keith stable-state expected,USD/net t,standing_s20,134-233,carried range (T3 expected),132-229,134-233,standing_s20,differ-explained,Adds the risks that remain in a stable state
+Mount Keith stable-state expected (mineral_s20),USD/net t,mineral_s20,142-252,carried range (T3 expected),132-229,142-252,mineral_s20,differ-explained,"mineral_s20 bridge.csv adds weather, underperforming sites, rules and closure"
+"Mount Keith stable-state expected, two S20 notes",USD/net t,standing_s20,134-233,mineral_s20,142-252,134-252,mineral_s20,differ-explained,"Different sets of steady risks, each stated"
+"Quebec asbestos heap, with the road",USD/net t,mineral_s20,592,spec_t3,315 (mature expected),592,mineral_s20,differ-explained,mineral_s20: adds steady risks and the chance of not getting there (481 corrected to 592)
+"Quebec asbestos heap, if it works",USD/net t,mineral_s20,332,spec_t3,332,332,spec_t3,agree,
+"Oman crushed peridotite, if it works",USD/net t,mineral_s20,159,mineral_t3,159,159,mineral_t3,agree,
+"Oman crushed peridotite, with the road",USD/net t,mineral_s20,285,mineral_t3,231,285,mineral_s20,differ-explained,mineral_s20: rebuilt on the steady-risk ledger (254) before adding the road
+"Iceland today's cost, second Iceland design",USD/net t,iceland2_s20,919,baseline_t3 common_c0,919,919,baseline_t3,agree,target 184
+"Iceland cold-air cells, (b) if it works",USD/net t,iceland2_s20,198,iceland_s20,174,174 (closer design),iceland2_s20,differ-explained,iceland2_s20: a different design; the first stays closer
+"Iceland cold-air cells, (c) steady expected",USD/net t,iceland2_s20,307,iceland_s20,280,280 (closer design),iceland2_s20,differ-explained,iceland2_s20: a different design; 27 above the first
+"Iceland cold-air cells, (d) with road",USD/net t,iceland2_s20,341,iceland_s20,338,338 (closer design),iceland2_s20,differ-explained,iceland2_s20: a different design
+Iceland supply at 10 % of geothermal power,net t/y,iceland2_s20,"about 310,000",iceland_s20,"16,000 (brine alone); 130,000 (with turbine steam)",depends on heat source,iceland2_s20,differ-explained,different limits: power given up against brine heat and tower air at one field
+"Iceland permitted air-capture injection, Hellisheidi",t/y,iceland2_s20,"59,000 gross",iceland_s20,"59,000","59,000 gross (draft)",iceland_s20,agree,draft permit; apparently for existing plants
+"Dangjin slag if it works, standing table",USD/net t,korea_s20,257 (26%),standing_s20,168 (17%),257 (26%),korea_s20,stale,168 priced idle slag outside Korea without a capital charge; passing count on the target figure unaffected
+stable20 carried rows against iceland_s20 ratios,rows,stable20,2 rows,iceland_s20,2 rows match,match,stable20; iceland_s20 ratios.csv,agree,"today's cost, floor, b, c, d compared"
+stable20 carried rows against iceland2_s20 ratios,rows,stable20,1 row,iceland2_s20,1 row matches,match,stable20; iceland2_s20 ratios.csv,agree,"today's cost, floor, b, c, d compared"
+stable20 carried rows against korea_s20 ratios,rows,stable20,5 rows,korea_s20,5 rows match,match,stable20; korea_s20 ratios.csv,agree,"today's cost, floor, b, c, d compared"
+stable20 carried rows against texas_s20 ratios,rows,stable20,2 rows,texas_s20,2 rows match,match,stable20; texas_s20 ratios.csv,agree,"today's cost, floor, b, c, d compared"
+stable20 carried rows against mineral_s20 ratios,rows,stable20,15 rows,mineral_s20,15 rows match,match,stable20; mineral_s20 ratios.csv,agree,"today's cost, floor, b, c, d compared"
+stable20 carried rows against standing_s20 ratios,rows,stable20,39 rows,standing_s20,37 match; Dumont and Mount Keith tilled shown as ranges (c 160-259; 134-233),ranges,standing_s20 README,differ-explained,"standing_s20: Dumont readings table (half-brucite 160, outdoor-cell gain 259); Mount Keith given as the carried range 134-233"
+"Mount Keith tilled, (b) if it works",USD/net t,sites2_s20,83-127,mineral_s20,83-127,83-127,mineral_s20,agree,carried
+"Mount Keith tilled, (c) steady expected",USD/net t,sites2_s20,142-252,mineral_s20,142-252,142-252,mineral_s20,agree,carried
+"Mount Keith tilled, (d) with road",USD/net t,sites2_s20,212-379,mineral_s20,212-379,212-379,mineral_s20,agree,carried
+"Dumont tilled, (b) if it works, sites table",USD/net t,sites2_s20,103-153,mineral_s20,103-153,103-153,mineral_s20,agree,carried
+"Dumont tilled, (c) steady expected, sites table",USD/net t,sites2_s20,167-273,mineral_s20,167-273,167-273,mineral_s20,agree,carried
+"Dumont tilled, (d) with road, sites table",USD/net t,sites2_s20,299-491,mineral_s20,299-491,299-491,mineral_s20,agree,carried
+"Dumont tilled, (b), sites table against standing",USD/net t,sites2_s20,103-153,standing_s20,121,103-153,mineral_s20,differ-explained,standing_s20: one ranked reading inside the carried range
+"Dumont tilled, (c), sites table against standing",USD/net t,sites2_s20,167-273,standing_s20,199,167-273,mineral_s20,differ-explained,standing_s20 readings table: 160-259 across readings
+"Dumont tilled, (d), sites table against standing",USD/net t,sites2_s20,299-491,standing_s20,221,299-491,mineral_s20,differ-explained,standing_s20 counts no test or operation before the first programme; mineral_s20 charges a field test and an operation
+Machine cost used for Venetia,USD/net t,sites2_s20,607,baseline_t3 common_c0 (australia),607,607,desert_t3,agree,"no South African figure; Australia's borrowed, labelled as an assumption"
+"Only African machine row, Venetia check",USD/net t,sites2_s20,898,baseline_t3 common_c0 (kenya),898,898,geo_basalt_t3,agree,(c) is 230 % on the doubled reading against it; same verdict
+Turning gain: Mount Keith need against outdoor cells,t CO2/ha/y,sites2_s20,about 20 from some 27 passes or fewer,aerate_t3,"24-25, weekly churning",different quantities: need vs cells,sites2_s20,differ-explained,"sites2_s20: cells churned about weekly in 12 cm cells, frost-free; it quotes them as 24-26 (26 not found in aerate_t3)"

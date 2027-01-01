@@ -1,0 +1,9 @@
+line,may_cost_at_20pct,M-H_if_it_works,M-H_steady_expected,M-S_if_it_works,M-S_steady_expected,K-H_if_it_works,K-H_steady_expected,K-S_if_it_works,K-S_steady_expected
+plant capital (incl. failed),60,113,185,113,188,136,185,136,188
+"upkeep, labor, land",25,67.9,109,67.9,111,79.9,111,79.9,113
+heat or gas,45,103,112,103,112,70.3,81.6,70.3,81.6
+electricity,20,49.9,64.9,49.9,64.9,27.1,29,27.1,29
+"sorbent, water",15,66.9,79.6,66.9,79.6,1.12,1.17,1.12,1.17
+storage and transport,25,66.9,75.7,162,173,85.6,95.8,207,219
+monitoring,4,2.7,3.07,2.7,3.07,2,2.52,2,2.52
+total,194,470,630,565,733,402,506,523,635

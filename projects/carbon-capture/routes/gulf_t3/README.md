@@ -1,5 +1,7 @@
 # Air capture in the Permian Basin and on the Gulf Coast: can a design reach 3 % of today's cost?
 
+> **2 January 2027:** upkeep includes make-up and water; with the baseline's separate allowance, Permian is $214 / $258 (35 / 42 %), coast $216 / $263 (35 / 42 %) ([Texas 20 % note](../texas_s20/README.md)).
+
 AI model results from desk work, 1 January 2027; nothing measured; nobody contacted; no expert review. A second AI session checked and corrected it ([below](#independent-check-1-january-2027-second-ai-session)).
 
 **No examined design reaches 3 %. The target is about $16 a net tonne; the best mature design, reached only after some 12-14 doublings of capacity, is expected at about $236 in the Permian (45 % of the low end of today's designed cost) and $243 on the coast (46 %), and its floor with every input at its best end is $108-116 (20-22 %). A first plant costs about $507 if it works (96 %) and $809 expected (153 %).** One floor goes lower: dry-air moisture swing in the Permian, $43 (8 %), with its central case at $252.

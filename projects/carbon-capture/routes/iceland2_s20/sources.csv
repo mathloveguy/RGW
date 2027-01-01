@@ -1,0 +1,24 @@
+key,url,what_was_read,date_opened,status
+kiani,https://www.frontiersin.org/articles/10.3389/fenrg.2020.00092/full,"MEA capture from air, model: 10.7 GJ/t, reboiler 123.1 C, loading 0.20 to 0.35",2027-01-02,opened (read through a page summary)
+theista,https://www.slideshare.net/slideshow/b4-theistareykir-geothermal-power-plant-an-update-on-successful-project/99362851,"45 MW unit: 77.2 kg/s of steam, 9.0 bar inlet, surface condenser at 0.08 bar, wet tower",2027-01-02,opened (presentation; inlet pressure from search summary)
+melbourne,https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/c6eb2a9d-0a6f-4458-9729-95acbeb88270/content,"thesis (Momeni, 2025): 1 M potassium glycinate loaded from air to 0.34-0.35, stripped to about 0.23 under vacuum at 70-90 C",2027-01-02,opened
+ap42,https://www.epa.gov/sites/default/files/2020-10/documents/13.4_wet_cooling_towers.pdf,"drift factor for induced-draft towers 0.020 % of circulating water, rating D",2027-01-02,opened
+davis,https://sites.utexas.edu/rochelle/files/2015/02/Davis-2009-Thermal-Degradation-of-Aqueous-Amines-Used-for-Carbon-Dioxide-Capture.pdf,"MEA at 120 C, loading 0.4: 29 % lost in 16 weeks; 29 kcal/mol from a 2008 report of the same group",2027-01-02,search summary only
+huang,https://scholars.uky.edu/en/publications/thermal-degradation-of-amino-acid-salts-in-cosub2sub-capture/,amino acid salts break down faster than MEA at 125-145 C; sarcosinate the most stable of those tested,2027-01-02,could_not_open (403); search summary only
+ruiz,https://agris.fao.org/search/ru/records/65df76190f3e94b9e5d899bd,measured tower drift far below the rates in standards,2027-01-02,search summary only
+quest2021,https://open.alberta.ca/dataset/113f470b-7230-408b-a4f6-8e1917f4e608/resource/7083de43-b850-4767-9253-f3fb3ff21ee3/download/quest-annual-status-report-2021-cost-per-tonne.pdf,"captured, Mt a year: 0.371 (part year), 1.108, 1.138, 1.066, 1.128, 0.941, 1.055; year labels garbled",2027-01-02,search summary only
+quest2019,https://open.alberta.ca/dataset/f74375f3-3c73-4b9c-af2b-ef44e59b7890/resource/ff260985-e616-4d2e-92e0-9b91f5590136/download/energy-quest-annual-summary-alberta-department-of-energy-2019.pdf,operational availability 99.6 %; about 1.2 Mt a year,2027-01-02,search summary only
+quest2022,https://open.alberta.ca/dataset/356aeeda-134c-4779-971c-931573400ddf/resource/8a1b4350-9634-4e66-a983-8c16199fa2e7/download/quest-annual-summary-report-2022-alberta-department-of-energy.pdf,operational availability 98 % since start-up,2027-01-02,could_not_open (403); search summary only
+questram,https://open.alberta.ca/dataset/3ad9aa37-4b30-4289-8cf8-273cc8c65b20/resource/903b79d6-2bea-4338-b34b-ed85f1359eaa/download/capture_ram_report_sparing_rrm_and_turndown_2014.pdf,study before start-up: 95.4 % availability,2027-01-02,could_not_open (403); search summary only
+patent,https://patents.google.com/patent/WO2023055713A1/en,"capture in geothermal cooling towers: no capture share, drift or cost given",2027-01-02,opened
+lbl,https://ipo.lbl.gov/?p=6234,absorbent used as tower cooling liquid; about $100 a tonne claimed; not used,2027-01-02,search summary only
+liege,https://orbi.uliege.be/handle/2268/297251,carbonate solution alone judged too slow for capture from air,2027-01-02,search summary only
+carbfix2cost,https://eprints.soton.ac.uk/425577/1/Gunnarsson_et_al._IJGGC_manuscript_revised.pdf,"about US$25 a tonne of gas mixture, capture and storage (abstract)",2027-01-02,could_not_open (403); search summary only
+clogging,https://discovery-pp.ucl.ac.uk/10096303/,stable well intake over 3.5 years; a 2018 review lists clogging of the first injection well,2027-01-02,search summary only
+is_power,,data site: geothermal power 5.57 TWh in 2024 from 0.79 GW,2027-01-02,search summary only; which of the returned pages gave it was not identified
+isor,https://rafhladan.is/bitstream/handle/10802/7003/Geothermal_Power_Plants_LAD49301.pdf?sequence=1,Icelandic station data,2027-01-02,could_not_open (403)
+iceland_s20,../iceland_s20/sources.csv,"the first design's sources: permit, IEAGHG prices, uptake rate, station data",2027-01-02,sibling note
+kiani_chk,https://www.frontiersin.org/articles/10.3389/fenrg.2020.00092/full,"checker: 10.7 GJ/t is 30 % MEA, reboiler 123.1 C, 2 bar, 50 % capture, 25 C air; about 4.0 GJ at 150 C; no amino-acid heat data",2027-01-02,opened (page summary)
+igastandard_chk,https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=7242,"checker: Hellisheidi separates at 9 bar-a and flashes to 2 bar-a",2027-01-02,opened
+drift_chk,https://spxcooling.com/wp-content/uploads/TR-024.pdf,"modern eliminators often 0.001 %, down to 0.0005 %; a Florida BACT determination sets 0.0005 % design drift",2027-01-02,search summary only
+

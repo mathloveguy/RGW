@@ -1,5 +1,7 @@
 # Air capture on Korea's industrial coasts: can a design reach 3 % of today's cost?
 
+> **Later finding (2 January 2027):** Dangjin slag if it works is $257 a net tonne (26 %), not $168 (17 %), which priced idle slag outside Korea without a capital charge; $604 expected stands ([Korea 20 % note](../korea_s20/README.md)).
+
 AI model results from desk work, 1 January 2027; nothing measured; nobody contacted; no expert review; checked and corrected by a second AI session ([below](#independent-check-1-january-2027-second-ai-session)). Every design is a **paper case**.
 
 **No examined design reaches 3 % ($29 a net tonne, $26 from the low end of current cost), expected or if it works.** The cheapest machine if it works, a mature 5 Mt hydroxide complex, costs about $473 (49 % of today's), $572 expected (59 %); even with every line at its best price it costs $195 (20 %).

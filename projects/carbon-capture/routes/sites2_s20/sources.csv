@@ -1,0 +1,37 @@
+key,source,what_was_taken,status
+mineral_s20,../mineral_s20/README.md,method and functions; carried figures for Dumont and Mount Keith,repository note read
+tailings_world_t3,../tailings_world_t3/README.md,Kostanay; Venetia inputs; machine cost by country,repository note read
+common_c0,../baseline_t3/common_c0.csv,machine cost by place,repository file read
+paulo2023,https://static1.squarespace.com/static/5806b872ff7c50adea9acb25/t/65e4debcabb59e1f083b0e33/1709498065427/Paulo+et+al.%2C+2023+-+Appl+Geochem.pdf,Venetia 3.5 km2 and about 470 g/m2/yr,page text not readable; figures from search excerpts
+carbonvault2022,https://goldschmidtabstracts.info/2022/10637.pdf,1 m3 plots; 130 to 210 g/m2/yr,text not readable; figures from a search excerpt
+fclim2025,https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2025.1592626/full,Venetia 470 and Diavik 375-510 g/m2/yr,first 100000 characters read
+trellis2025,https://trellis.net/article/mining-waste-carbon-removal/,40 acres and 60 t per acre a year (spokesman estimate),page read
+arca_home,https://arcaclimate.com/,18-month demonstration; third parties verified,page read; no tonnage in the page summary
+arca_100t,https://arcaclimate.com/,100 net tonnes removed,search excerpt only
+arca_ami,https://finance.yahoo.com/energy/articles/arca-announces-landmark-carbon-removal-220300548.html,Bell Mine project; 170771 t for USD 84M; 24000 t a year,press release read
+arca_ami2,https://carboncredits.com/frontier-signs-84m-carbon-removal-deal-with-canadian-climate-tech-company-arca/,grinding kiln microwave then turning; Bell Mine former,page read
+cim2024,https://magazine.cim.org/en/news/2024/tailings-trial-en/,Mount Keith trial description,page read
+bhp,https://www.bhp.com/what-we-do/global-locations/australia/western-australia/nickel-west,suspension and review by February 2027,search excerpt only
+raglan2025,https://www.sciencedirect.com/science/article/abs/pii/S0375674225002651,Raglan tailings 34 % serpentine,search excerpt only
+raglan_co,https://www.glencore.ca/en/raglan/what-we-do/our-mining-activity,about 1.5 Mt ore a year,search excerpt only
+gahcho,https://batadora.trentu.ca/_flysystem/fedora/2024-10/McDonald_trentu_0513N_11067.pdf,leach column uptake,search excerpt only
+diavik,https://www.riotinto.com/en/news/releases/2026/rio-tintos-diavik-diamond-mine-delivers-its-final-production,production ended,search excerpt only
+venetia_status,https://www.miningweekly.com/article/venetia-underground-project-south-africa-update-2026-07-17,proposed two-year pause,search excerpt only
+bushveld,https://eprints.soton.ac.uk/id/eprint/513593/,PGM by-products need intensification,search excerpt only
+kevitsa,https://openpolar.no/Record/ftunivhelsihelda:oai:helda.helsinki.fi:10138%2F324287,talc-carbonate alteration,search excerpt only
+canabrava,https://insideclimatenews.org/news/11072025/brazil-asbestos-mines-rare-earth-minerals-transition/,asbestos mining halted 2017,search excerpt only
+arca_release,https://www.globenewswire.com/news-release/2026/12/17/3424090/0/en/arca-announces-landmark-carbon-removal-project-to-build-canada-s-next-clean-technology-industry.html,nothing,refused (403); not retried
+miningcom,https://www.mining.com/arca-lands-84-million-carbon-removal-deal-to-turn-quebec-mine-waste-into-climate-solution/,nothing,refused (403); not retried
+observer,https://www.nationalobserver.com/2025/04/01/news/toxic-mining-waste-remove-co2,nothing,refused (402); not retried
+trent_etd,https://digitalcollections.trentu.ca/objects/etd-953,nothing,unavailable (503); not retried
+monash,https://researchmgt.monash.edu/ws/portalfiles/portal/250853570/250853003_oa.pdf,nothing,text not readable
+carbonvault2022_b,https://goldschmidtabstracts.info/2022/10637.pdf,"130 to 210 g/m2/yr with more frequent wet-dry cycles, fine residue, 1.5 years, 4.6 t; 210 to 795 with organics (microbial CO2); little mineral trapping",second session: abstract read in full
+fclim2025_b,https://www.frontiersin.org/articles/10.3389/fclim.2025.1592626,"Gahcho Kue kimberlite plots 1.3-1.4 t/ha over 3 years; Venetia 470, Diavik 375-510 g/m2/yr",second session: first 100000 characters read
+pretoria_pgm,https://repository.up.ac.za/items/18b8ea09-a4bb-4fd5-b601-6ca11f0988bc,"Bushveld platinum tailings: 66 % pyroxene, 12 % plagioclase; limited carbonation",second session: abstract page read
+arca_ami_b,https://finance.yahoo.com/energy/articles/arca-announces-landmark-carbon-removal-220300548.html,"170,771 t, USD 84M, 2031-2039; plant not built","second session: reopened, confirmed"
+evidence_tailings,../evidence/tailings/README.md,demonstration slide: 100 t net on a 100 m scale or area; Gahcho Kue brucite; Venetia status,repository note read
+kevitsa_mill,https://live.euronext.com/en/products/equities/company-news/2026-02-03-mineral-resources-and-mineral-reserves-2025,10.2 Mt milled in 2025,second session: search excerpt only
+kevitsa_mrmr,https://www.boliden.com/4900d3/globalassets/operations/exploration/mineral-resources-and-mineral-reserves-pdf/2025/mineral-resources-and-mineral-reserves-kevitsa-2025-12-31.pdf,nothing on mineralogy in the text returned,"second session: opened, not usable"
+bushveld_b,https://eprints.soton.ac.uk/id/eprint/513593/,nothing,second session: refused (403); not retried
+jinchuan,https://mdpi.com/2075-163X/15/1/68,"40,000 t a year cited for Jinchuan tailings from another paper; basis not seen",second session: search excerpt only
+second_searches,search,"second session, one search each: Kevitsa; Great Dyke; Santa Rita; Orapa and Jwaneng; laterite and olivine quarries; Western Australian nickel; Kemi, Donskoy and Jinchuan; Bushveld; brucite at working mines",no brucite share found for any working mine

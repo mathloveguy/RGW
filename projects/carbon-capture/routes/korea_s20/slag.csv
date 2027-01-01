@@ -1,0 +1,12 @@
+case,usd_per_net_t,net_t_per_year
+"stable: consent given, uptake shown (pruned_e20 lines, no zero-uptake draw)",412,16300
+"consent given, 10 % chance of no uptake still open",481,13900
+"consent given, 30 % chance of no uptake (as for canals)",736,8990
+"stable, and no runaway carbonate risk",372,18100
+"if it works, the same lines at their most likely values",257,24500
+"stable, dissolved share measured at 65 %, no crusting",336,20200
+"stable, everything dissolves, no crusting",203,34500
+"stable, everything dissolves, no crusting, slag free",176,34500
+"if it works, idle slag outside Korea (reconcile_slag, carried)",168,29000
+"if it works, Korean case with slag at $5 (reconcile_slag, carried)",210,29000
+"with the road (pruned_e20, carried)",604,

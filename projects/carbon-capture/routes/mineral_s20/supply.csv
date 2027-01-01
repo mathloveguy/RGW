@@ -1,0 +1,10 @@
+case,reading,net_t_per_yr_at_or_below_20pct,sites
+(b) if it works,"quarter reacts, 15 t/ha",53214,Mount; Dumont
+(b) if it works,"half reacts, 3.7 t/ha",45949,Crawford; Dumont
+(b) if it works,"half reacts, 15 t/ha",94495,Mount; Baptiste; Crawford; Dumont
+(c) steady expected,"quarter reacts, 15 t/ha",0,none
+(c) steady expected,"half reacts, 3.7 t/ha",0,none
+(c) steady expected,"half reacts, 15 t/ha",19145,Dumont
+(d) counting the road,"quarter reacts, 15 t/ha",0,none
+(d) counting the road,"half reacts, 3.7 t/ha",0,none
+(d) counting the road,"half reacts, 15 t/ha",0,none

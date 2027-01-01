@@ -1,0 +1,125 @@
+place,design,note,note_expected_figure,reproduced_here,difference_pct,note_own_remaining_risks_only,added_risk_factor,steady_expected,chance_never_stable,with_road
+Aheim dunite to the Stad coast,fine rock spread thin on an open shelf,rock_sea_t3,113,113,0.3,113,1.000,113,0.50,115
+Aheim dunite to the Stad coast,dunite sand in the breaking zone,rock_sea_t3,143,143,-0.1,143,1.000,143,0.50,152
+"Dumont, Quebec (Ni; planned, dormant)","tilled tailings, thinner lifts",tailings_world_t3,209,209,0.2,188,1.057,199,0.64,221
+"Dumont, Quebec",weekly churning before burial,aerate_t3,171,171,-0.0,210,1.085,227,0.77,253
+north coast of Oman,peridotite ground to 10 micrometres into a warm sea,spec_t3,156,156,-0.3,160,1.000,160,0.65,228
+"Obiliq, Kosovo",Kosovo B and A lignite ash into thin turned lifts before burial,niche_t3,252,252,-0.0,181,1.083,196,0.70,273
+"Hajar peridotite, Muscat to Fujairah coast",fine rock spread thin on an open shelf,rock_sea_t3,178,178,0.2,178,1.000,178,0.50,182
+"Baptiste, British Columbia",weekly churning before burial,aerate_t3,227,227,0.0,257,1.100,283,0.80,325
+"Mount Keith, Western Australia (Ni; idle; BHP)","tilled tailings, thinner lifts",mineral_t3,132,132,-0.1,125,1.077,134,0.43,142
+"Ector County, Texas","C3 wind-fed hydroxide hub, factory-built plant",combo_t3,203,203,0.0,200,1.081,216,0.53,227
+"Qingzhen, Guizhou, China",idle waste lime spread once,"niche_t3, idle_lime_e20",240,240,0.0,240,1.000,240,0.99,352
+"Baptiste, British Columbia (Ni; planned; FPX Nickel)","tilled tailings, thinner lifts",tailings_world_t3,323,323,0.1,304,1.056,321,0.56,341
+"Hellisheidi, Iceland",L brine-heated amino-acid tower,geo_basalt_t3,333,333,0.1,333,1.073,358,0.39,436
+"Southland, New Zealand (C0 borrowed from Patagonia)","crushed dunite as road gravel, wait charged",redteam_t3,245,245,-0.0,241,1.129,272,0.49,277
+"Hellisheidi, Iceland","C1 wet nets on brine, factory-built release plant",combo_t3,354,354,-0.1,346,1.069,370,0.56,380
+"Hajar mountains, Oman","existing peridotite fines, spread",mineral_t3,231,231,-0.0,210,1.120,235,0.46,259
+"Hellisheidi, Iceland",wet-net amino-acid machine on rejected heat,spec_t3,351,351,0.1,354,1.073,380,0.39,468
+"Ector County, Texas","PH: 5 Mt hydroxide and gas-kiln complex, shared wells",gulf_t3,236,236,0.1,236,1.083,256,0.13,273
+"Thetford Mines, Quebec",breathing heap (air blown into existing chrysotile residue),spec_t3,315,315,-0.1,351,1.211,425,0.55,828
+Texas-Louisiana coast,"GH: 5 Mt hydroxide and gas-kiln complex, coastal hub",gulf_t3,243,243,-0.1,243,1.082,263,0.13,280
+"Hellisheidi, Iceland",G brine-heated wind racks,geo_basalt_t3,374,374,0.1,374,1.075,402,0.49,542
+"Turnagain, British Columbia (Ni; planned; Giga Metals)","tilled tailings, thinner lifts",tailings_world_t3,414,414,-0.0,371,1.059,392,0.64,438
+"Dangjin, Korea",ground steel slag in a power-station outfall,"korea_t3, pruned_e20",498,497,-0.1,446,1.000,446,0.93,604
+"Crawford, Ontario (Ni; planned; Canada Nickel)","tilled tailings, thinner lifts",tailings_world_t3,490,490,-0.1,461,1.053,486,0.56,516
+"Ordos, Inner Mongolia",C2 factory amine boxes on waste heat,combo_t3,296,296,-0.1,301,1.063,319,0.58,320
+"Ordos Basin, Inner Mongolia","CG: 5 Mt hydroxide and gas-kiln complex at Chinese prices, shared wells",china_t3,299,299,0.1,299,1.074,321,0.13,339
+"Ordos Basin, Inner Mongolia","CF: factory-made solid-sorbent modules, heat pump, wind and solar all year",china_t3,287,287,-0.1,304,1.061,323,0.49,395
+"Mount Keith, Western Australia",weekly churning before burial,aerate_t3,155,155,0.1,190,1.075,204,0.80,232
+no named site,Ladle furnace (white) slag fines on a turned pad,niche_t3,339,339,-0.0,269,1.127,303,0.53,382
+Interior Oman,"C3 wind-fed hydroxide hub, factory-built plant",combo_t3,280,280,-0.1,265,1.071,284,0.56,307
+"Ordos Basin, Inner Mongolia",CC: same with oxygen-fired coal kiln on mine-mouth coal,china_t3,310,310,0.1,310,1.076,334,0.29,383
+"Olkaria, Kenya","C1 wet nets on brine, factory-built release plant",combo_t3,431,431,-0.1,442,1.064,470,0.58,513
+"Gujarat (Cambay / Deccan), India","IG: 5 Mt hydroxide and gas-kiln complex at Indian prices, basalt or Cambay store",china_t3,297,297,0.0,297,1.068,317,0.29,354
+"Mount Keith, Western Australia",resin sheets over tailings (three inventions),invent_t3,401,401,0.0,305,1.054,321,0.98,423
+Wyoming (southwest),"WK Wind-driven hydroxide contactor, gas kiln",cold_wind_t3,438,438,-0.0,438,1.084,475,0.49,675
+"Quebec (Becancour, north shore)",WH Wind-fed amine frames on waste heat,cold_wind_t3,515,515,-0.0,515,1.073,552,0.54,766
+Alberta (Innisfail),"WK Wind-driven hydroxide contactor, gas kiln",cold_wind_t3,441,441,-0.0,441,1.084,478,0.49,679
+"Olkaria-Naivasha, Kenya",L brine-heated amino-acid tower,geo_basalt_t3,401,401,0.1,466,1.064,496,0.39,577
+"Niger Delta coast, Nigeria (depleted fields)",H hydroxide and gas kiln (reference),humid_tropics_t3,289,289,0.1,289,1.083,313,0.13,334
+"Sao Paulo state, Brazil",basalt fines with the liming pass,mineral_t3,218,218,0.1,207,1.123,232,0.28,245
+Alberta (Innisfail),WH Wind-fed amine frames on waste heat,cold_wind_t3,454,454,0.0,454,1.076,489,0.54,699
+"Mount Keith, Western Australia (Ni; idle; BHP)","tilled tailings, thinner lifts, reading: grade 1.2 %, gain 3.7 t/ha",tailings_world_t3,229,229,-0.2,216,1.076,233,0.43,246
+"Ordos Basin, Inner Mongolia",CE: same with electric kiln and heat store on wind and solar,china_t3,349,349,0.0,349,1.070,374,0.29,420
+"Narva, Estonia",oil-shale ash worked in place,"niche_t3, pruned_e20",563,560,-0.6,374,1.000,374,0.58,623
+"Ector County, Texas","PM: 5 Mt passive moisture swing, dry air, shared wells",gulf_t3,330,330,-0.1,330,1.075,354,0.64,578
+"Takoradi, Ghana (offshore fields)",H hydroxide and gas kiln (reference),humid_tropics_t3,323,323,-0.1,323,1.083,349,0.13,373
+Texas-Louisiana coast,"GA: 1 Mt solid amine on refinery waste heat, shared hub",gulf_t3,335,335,0.0,335,1.071,359,0.49,471
+"Johor, Malaysia (offshore depleted fields)",H hydroxide and gas kiln (reference),humid_tropics_t3,327,327,0.0,327,1.083,354,0.13,378
+"Java / Sumatra, Indonesia (depleted fields, saline rock)",H hydroxide and gas kiln (reference),humid_tropics_t3,324,324,0.1,324,1.083,351,0.13,375
+"Reconcavo, Bahia, Brazil (depleted onshore fields)",H hydroxide and gas kiln (reference),humid_tropics_t3,331,331,-0.0,331,1.083,358,0.13,382
+"Quebec (Becancour, north shore)","WK Wind-driven hydroxide contactor, gas kiln",cold_wind_t3,557,557,-0.0,557,1.078,600,0.49,822
+"Patagonia (Punta Arenas, Santa Cruz)","WK Wind-driven hydroxide contactor, gas kiln",cold_wind_t3,384,384,-0.0,384,1.079,414,0.49,571
+Singapore (storage shipped to Malaysian or Indonesian fields),H hydroxide and gas kiln (reference),humid_tropics_t3,384,384,-0.0,384,1.083,416,0.13,443
+"Olkaria-Naivasha, Kenya",G brine-heated wind racks,geo_basalt_t3,462,462,0.1,513,1.071,550,0.49,720
+Samcheok power station,CFBC boiler ash in turned lifts,korea_sites_t3,703,703,-0.0,551,1.103,607,0.70,775
+"Ulsan, Pohang and Gwangyang coast, Korea","K1: 5 Mt hydroxide and gas-kiln complex, shared offshore store",korea_t3,572,572,0.0,572,1.065,610,0.13,631
+"Mae Moh, Thailand",Mae Moh unsold lignite fly ash in thin turned lifts,niche_t3,452,452,-0.0,347,1.076,373,0.65,486
+"Norway west coast (Oygarden, Mongstad)","WK Wind-driven hydroxide contactor, gas kiln",cold_wind_t3,502,502,0.1,502,1.069,537,0.49,687
+"Norway west coast (Oygarden, Mongstad)",WH Wind-fed amine frames on waste heat,cold_wind_t3,527,527,0.0,527,1.071,565,0.54,770
+Wyoming (southwest),"WF Wind-fed amine frames, electric heat and vacuum",cold_wind_t3,578,578,-0.1,578,1.072,619,0.49,807
+"Ulsan, Pohang and Gwangyang coast, Korea",K2: 1 Mt solid amine on steel-works waste heat,korea_t3,651,651,0.1,651,1.059,690,0.49,811
+"Raglan mine, Nunavik, Quebec","Raglan filtered nickel tailings, surface turned",niche_t3,832,832,0.0,670,1.085,727,0.58,902
+"Pohang, Gwangyang or Dangjin yards","Unplaced steelmaking slag, turned beyond ordinary ageing",korea_sites_t3,786,786,-0.0,663,1.075,713,0.65,845
+"Quebec (Becancour, north shore)","WF Wind-fed amine frames, electric heat and vacuum",cold_wind_t3,708,708,-0.1,708,1.067,755,0.49,954
+"Kostanay (Zhitikara), Kazakhstan (asbestos; operating when last read (2018))","tilled tailings, thinner lifts",tailings_world_t3,513,513,0.1,450,1.101,496,0.64,565
+"Ector County, Texas","PL: 5 Mt open-ground lime layers, one kiln, shared wells",gulf_t3,434,434,0.0,434,1.078,468,0.49,647
+Alberta (Innisfail),"WF Wind-fed amine frames, electric heat and vacuum",cold_wind_t3,620,620,-0.1,620,1.070,663,0.49,851
+"Dumont, Quebec",C. tailings in waste rock,aerate_t3,760,760,-0.0,725,1.070,776,0.77,813
+Texas-Louisiana coast,"GL: 5 Mt lime in roofed racks, humid air, one kiln",gulf_t3,446,446,-0.1,446,1.079,481,0.49,666
+Texas-Louisiana coast,"GT: hydroxide in existing cooling towers, small kiln",gulf_t3,456,456,0.0,456,1.078,492,0.59,767
+"Dumont, Quebec","A. fans, cycloned sand",aerate_t3,749,749,-0.1,738,1.086,802,0.78,813
+"Ordos Basin, Inner Mongolia",CFc: the modules run only on curtailed power,china_t3,469,469,-0.0,527,1.082,571,0.49,813
+Interior Oman,"C4 dry sheets, factory-made, at a 5 Mt hub",combo_t3,349,349,-0.1,461,1.073,495,0.67,383
+"Baptiste, British Columbia","A. fans, cycloned sand",aerate_t3,713,713,0.0,697,1.085,756,0.81,774
+"Tracy, California (C0 of Ector County)",L fanless magnesia beds,mineral_t3,815,815,-0.0,495,1.080,535,0.57,821
+"Halifax, Canada, power-station outfall",M: bulk by-product magnesia at the outfall,ocean_t3,433,433,-0.1,430,1.000,430,0.05,433
+Wyoming (southwest),"EC Wind-fed contactor, membrane cells",cold_wind_t3,753,753,-0.0,753,1.074,809,0.54,1140
+"Norway west coast (Oygarden, Mongstad)","WF Wind-fed amine frames, electric heat and vacuum",cold_wind_t3,697,697,0.1,697,1.066,743,0.49,927
+"Atacama, Chile",D2 wet-release sheets into rock,desert_t3,1340,1340,0.2,582,1.071,623,0.64,962
+Inland Australia (Moomba; Mount Keith tailings),D2 wet-release sheets into rock,desert_t3,1310,1310,-0.2,546,1.073,586,0.64,924
+"Patagonia (Punta Arenas, Santa Cruz)","WF Wind-fed amine frames, electric heat and vacuum",cold_wind_t3,624,624,0.0,624,1.070,668,0.49,860
+"Baptiste, British Columbia",C. tailings in waste rock,aerate_t3,886,886,-0.0,787,1.076,847,0.80,953
+Alberta (Innisfail),"EC Wind-fed contactor, membrane cells",cold_wind_t3,797,797,-0.0,797,1.072,854,0.54,1180
+"Quebec (Becancour, north shore)","EC Wind-fed contactor, membrane cells",cold_wind_t3,929,929,0.0,929,1.072,996,0.54,1370
+"Atacama, Chile",D1 sun-fired stone loop,desert_t3,1110,1110,0.1,599,1.085,650,0.49,954
+"Oman, Hajar peridotite",D2 wet-release sheets into rock,desert_t3,1300,1300,-0.1,538,1.074,577,0.64,916
+"Norway west coast (Oygarden, Mongstad)","EC Wind-fed contactor, membrane cells",cold_wind_t3,764,764,-0.0,764,1.066,814,0.54,1060
+Inland Australia (Moomba; Mount Keith tailings),D1 sun-fired stone loop,desert_t3,1100,1100,0.4,582,1.087,632,0.49,940
+"Arabian Gulf coast (Saudi Arabia, Emirates)",D1 sun-fired stone loop,desert_t3,1010,1010,0.4,527,1.085,572,0.49,838
+"Patagonia (Punta Arenas, Santa Cruz)","EC Wind-fed contactor, membrane cells",cold_wind_t3,690,690,-0.0,690,1.069,737,0.54,991
+"Oman, Hajar peridotite",D1 sun-fired stone loop,desert_t3,1120,1120,0.1,589,1.087,640,0.49,952
+"Oman, Hajar peridotite",D3 one-way ground peridotite,desert_t3,839,839,0.0,586,1.097,643,0.50,919
+"Ulsan, Pohang and Gwangyang coast, Korea",K1E: the same with an electric calciner,korea_t3,1110,1110,-0.1,1110,1.060,1180,0.23,1240
+"Java / Sumatra, Indonesia (depleted fields, saline rock)",D1 humid-air lime racks,humid_tropics_t3,1230,1230,0.3,678,1.077,730,0.44,942
+"Johor, Malaysia (offshore depleted fields)",D1 humid-air lime racks,humid_tropics_t3,1250,1250,-0.0,694,1.076,746,0.44,957
+"Reconcavo, Bahia, Brazil (depleted onshore fields)",D1 humid-air lime racks,humid_tropics_t3,1240,1240,0.4,689,1.077,741,0.44,953
+"Takoradi, Ghana (offshore fields)",D1 humid-air lime racks,humid_tropics_t3,1250,1250,0.4,698,1.076,751,0.44,963
+"Niger Delta coast, Nigeria (depleted fields)",D1 humid-air lime racks,humid_tropics_t3,1210,1210,-0.3,650,1.080,702,0.44,919
+Singapore (storage shipped to Malaysian or Indonesian fields),D1 humid-air lime racks,humid_tropics_t3,1370,1370,-0.2,811,1.071,869,0.44,1080
+"Equatic-1, Tuas desalination works, Singapore","E: electrodialysis on pumped water, CO2 stored",ocean_t3,2130,2130,0.2,2040,1.023,2080,0.34,2330
+"Arabian Gulf coast (Saudi Arabia, Emirates)",D2 wet-release sheets into rock,desert_t3,1780,1780,0.2,674,1.080,728,0.64,1240
+"Reconcavo, Bahia, Brazil (depleted onshore fields)","D2 carbonate fill, low-grade steam",humid_tropics_t3,2150,2150,-0.1,771,1.076,829,0.69,1500
+"Java / Sumatra, Indonesia (depleted fields, saline rock)","D2 carbonate fill, low-grade steam",humid_tropics_t3,2150,2150,-0.2,771,1.076,829,0.69,1500
+"SeaCURE pilot, Weymouth, England","E: electrodialysis on pumped water, CO2 stored",ocean_t3,1580,1580,-0.2,1490,1.027,1530,0.34,1750
+Singapore (storage shipped to Malaysian or Indonesian fields),"D2 carbonate fill, low-grade steam",humid_tropics_t3,2280,2280,0.2,908,1.069,971,0.69,1610
+"Johor, Malaysia (offshore depleted fields)","D2 carbonate fill, low-grade steam",humid_tropics_t3,2180,2180,0.0,805,1.074,864,0.69,1520
+"Takoradi, Ghana (offshore fields)","D2 carbonate fill, low-grade steam",humid_tropics_t3,2200,2200,-0.1,823,1.073,883,0.69,1530
+"Niger Delta coast, Nigeria (depleted fields)","D2 carbonate fill, low-grade steam",humid_tropics_t3,2150,2150,0.1,776,1.076,835,0.69,1510
+"Cheyenne, Wyoming","DCH: data centre campus, hydroxide (checker)",airstream_t3,893,893,-0.0,825,1.084,894,0.31,1070
+"Woodsreef, New South Wales",old heap re-laid thin and turned,tailings_world_t3,1000,1000,0.0,872,1.130,985,0.56,1130
+"Thetford and Black Lake, Quebec",old heap re-laid thin and turned,tailings_world_t3,1800,1800,-0.0,1510,1.124,1690,0.64,2030
+Pohang (idle lot not located),"Electric-furnace reducing slag fines, turned",korea_sites_t3,1900,1900,-0.0,1490,1.115,1660,0.61,2120
+"Niederaussem, Germany",CT: closed coal station tower,airstream_t3,1200,1200,-0.2,1120,1.079,1210,0.26,1370
+"Sudokwon landfill, Incheon (tonnage assumed)",Incinerator bottom ash aged in turned lifts before burial,korea_sites_t3,2250,2250,0.0,1930,1.105,2140,0.61,2490
+"Baie Verte, Newfoundland",old heap re-laid thin and turned,tailings_world_t3,2700,2700,0.0,2260,1.124,2540,0.64,3040
+"Taweelah desalination plant, Abu Dhabi","E: electrodialysis on pumped water, CO2 stored",ocean_t3,1460,1460,-0.1,1370,1.032,1410,0.34,1640
+large recycling yard (none named),Waste-concrete fines in turned lifts,korea_sites_t3,2710,2710,-0.0,2320,1.117,2590,0.58,3030
+"Venetia, South Africa (kimberlite; paused; De Beers)","tilled tailings, thinner lifts",tailings_world_t3,2040,2040,0.0,1730,1.096,1890,0.61,2230
+"Halifax, Canada, power-station outfall","E: electrodialysis on pumped water, CO2 stored",ocean_t3,1620,1620,0.0,1520,1.034,1580,0.34,1850
+Yeongheung ash ponds,Pulverised-coal pond ash in turned lifts,korea_sites_t3,4740,4740,-0.0,3830,1.115,4270,0.73,5290
+"Cheyenne, Wyoming",DC: data centre campus,airstream_t3,2620,2620,-0.1,2460,1.069,2630,0.31,2960
+"Mount Keith, Western Australia",C. tailings in waste rock,aerate_t3,10200,10200,-0.1,4990,1.075,5370,0.80,11000
+Andong serpentinite mine (tonnage assumed),Serpentinite quarry fines in turned lifts,korea_sites_t3,151000,151000,0.0,27800,1.142,31700,0.96,173000
+"Mount Keith, Western Australia","A. fans, cycloned sand",aerate_t3,204000,204000,-0.2,120000,1.098,132000,0.81,223000

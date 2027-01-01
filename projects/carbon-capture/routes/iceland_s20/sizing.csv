@@ -1,0 +1,21 @@
+quantity,value,tag
+"wet surface at 5 C, m2 per t/y",102,D on S
+"wet surface in 25 C plume, Iceland",49.3,D on S
+"wet surface in 30 C plume, 0.80 atm, Kenya",51.3,"D on S, A"
+"condenser heat per MWe, Olkaria II design, MW",4.22,D on S
+kWh per t: fans,126,D
+kWh per t: compression,66.6,D
+kWh per t: injection_water,47.4,D
+kWh per t: solvent_circulation,31,D
+kWh per t: controls_and_rest,20,D
+"kWh per t, total used",290,D
+"capture unit at 0.1 Mt/y before owner costs, $ per t/y",246,D on S
+"today's price, $ per t/y: release",402,"D on S, A"
+"today's price, $ per t/y: compressor",44.9,"D on S, A"
+"today's price, $ per t/y: heat link",50,"A, U, N"
+"today's price, $ per t/y: packed cells",265,"A, U, N"
+"today's price, $ per t/y: sorbent fill",80,"A, U, N"
+"today's price, $ per t/y: air duct",50,"A, U, N"
+sum today,892,D
+"sum after 100 plants, central",568,D on N
+"heat at 120 C valued at power lost (13 %), $/MWh: Iceland / Kenya",5.2 / 14.8,D on A

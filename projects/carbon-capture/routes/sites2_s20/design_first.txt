@@ -1,0 +1,13 @@
+Design stated before computing (2 January 2027).
+Design: the mineral note's turned-tailings method, unchanged (mineral_s20 functions imported), applied only where a
+document gives a measured uptake on the material at a working operation. No new learning, no chemical maximum.
+1. Venetia (kimberlite): turning/wetting the fine residue deposit. Extra uptake, reading A: the measured field-trial
+   increment in solubility trapping, 130 to 210 g CO2/m2/yr = 0.8 t/ha/yr. Reading B (favorable, judged): turning
+   doubles the measured passive 470 g/m2/yr, 4.7 t/ha/yr. Area 350 ha (3.5 km2). No thinner lifts. Machine: Australia
+   row (no African row).
+2. Mount Keith: carried from mineral_s20. New: the turning gain per hectare needed for (c) = 20 %, against the two
+   published company figures for its demonstration there.
+3. No working ultramafic mine with a measured brucite share was found, so compute the SPECIFICATION a working site
+   would need: (c) over brucite grade and tailings rate, both disputed readings, and the machine cost needed to pass.
+   This is a screening grid, not a site and not a cost of any mine.
+Risks in (c): those of mineral_s20. (d): mineral_s20 road() with a judged mine-running chance.

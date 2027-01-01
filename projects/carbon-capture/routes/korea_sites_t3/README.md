@@ -1,5 +1,7 @@
 # Korean sites where alkaline material is already handled: is any of them cheap?
 
+> **Later finding (2 January 2027):** Dangjin slag if it works is $257 a net tonne (26 %), not $168 (17 %), which priced idle slag outside Korea without a capital charge; $604 expected stands ([Korea 20 % note](../korea_s20/README.md)).
+
 AI model results from desk work, 2 January 2027; nothing measured; nobody contacted; no expert review; checked by a second AI session. Every case is a **paper case**.
 
 **No case examined is at or below 3 % of a Korean machine's cost ($29 a net tonne of $969), expected or if it works.** Turning material that has no outlet adds very little: the best new case, Samcheok ash, is $886 if it works and $703 expected (91 / 73 %), and on the softest terms tested still $322 and $386 (33 / 40 %). Dangjin slag in cooling water, carried from earlier notes ($168 if it works, $604 expected; 17 / 62 %), is still the best Korean non-machine case if it works, and on expected cost as designed; ash on those softest terms would be lower on expected cost.

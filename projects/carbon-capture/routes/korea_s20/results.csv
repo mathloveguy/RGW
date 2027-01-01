@@ -1,0 +1,5 @@
+design,floor,if_it_works,steady_expected,p10,p90,share_of_draws_at_target,with_road,first_if_works,first_expected
+M-H,138,470,630,513,795,0,824,1000,1800
+M-S,175,565,733,603,913,0,896,994,1820
+K-H,181,402,506,419,624,0,757,1160,1490
+K-S,228,523,635,527,776,0,840,1150,1510

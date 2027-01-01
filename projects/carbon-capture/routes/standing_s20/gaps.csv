@@ -1,0 +1,43 @@
+design,C0,target20,steady_expected,gap,line,now_usd_per_net_t,best_checked_value,best_value_is_in,steady_expected_after_this_one_swap,closes_the_gap,saving
+"Dumont, Quebec: weekly churning before burial",1010,202,227,25.4,plant capital,16,7.05,"Dumont, Quebec: tilled tailings, thinner lifts",214,no,13.8
+"Dumont, Quebec: weekly churning before burial",1010,202,227,25.4,"upkeep, staff, overhead, permits",9.97,6.23,"Mount Keith, Western Australia: tilled tailings, thinner lifts",222,no,5.75
+"Dumont, Quebec: weekly churning before burial",1010,202,227,25.4,energy,0,,,,,
+"Dumont, Quebec: weekly churning before burial",1010,202,227,25.4,"sorbent or rock, water",66.5,32.6,no named site: Ladle furnace (white) slag fines on a turned pad,175,yes,52.1
+"Dumont, Quebec: weekly churning before burial",1010,202,227,25.4,CO2 transport and storage,0,,,,,
+"Dumont, Quebec: weekly churning before burial",1010,202,227,25.4,measuring,55.4,8,"Hajar mountains, Oman: existing peridotite fines, spread",155,yes,72.9
+"Dumont, Quebec: weekly churning before burial",1010,202,227,25.4,remaining-risk premium,79.6,39.4,"Halifax, Canada, power-station outfall: M: bulk by-product magnesia at the outfall",187,yes,40.1
+"Obiliq, Kosovo: Kosovo B and A lignite ash into thin turned lifts before burial",659,132,196,64.4,plant capital,48.7,7.05,"Dumont, Quebec: tilled tailings, thinner lifts",161,no,35.3
+"Obiliq, Kosovo: Kosovo B and A lignite ash into thin turned lifts before burial",659,132,196,64.4,"upkeep, staff, overhead, permits",0,,,,,
+"Obiliq, Kosovo: Kosovo B and A lignite ash into thin turned lifts before burial",659,132,196,64.4,energy,0,,,,,
+"Obiliq, Kosovo: Kosovo B and A lignite ash into thin turned lifts before burial",659,132,196,64.4,"sorbent or rock, water",108,32.6,no named site: Ladle furnace (white) slag fines on a turned pad,133,no,63.4
+"Obiliq, Kosovo: Kosovo B and A lignite ash into thin turned lifts before burial",659,132,196,64.4,CO2 transport and storage,0,,,,,
+"Obiliq, Kosovo: Kosovo B and A lignite ash into thin turned lifts before burial",659,132,196,64.4,measuring,75.7,8,"Hajar mountains, Oman: existing peridotite fines, spread",139,no,57.3
+"Obiliq, Kosovo: Kosovo B and A lignite ash into thin turned lifts before burial",659,132,196,64.4,remaining-risk premium,-35.7,61.9,"Halifax, Canada, power-station outfall: M: bulk by-product magnesia at the outfall",196,no,0
+"Baptiste, British Columbia: weekly churning before burial",873,175,283,108,plant capital,27.4,7.05,"Dumont, Quebec: tilled tailings, thinner lifts",252,no,30.6
+"Baptiste, British Columbia: weekly churning before burial",873,175,283,108,"upkeep, staff, overhead, permits",9.97,6.23,"Mount Keith, Western Australia: tilled tailings, thinner lifts",277,no,5.61
+"Baptiste, British Columbia: weekly churning before burial",873,175,283,108,energy,0,,,,,
+"Baptiste, British Columbia: weekly churning before burial",873,175,283,108,"sorbent or rock, water",66.5,32.6,no named site: Ladle furnace (white) slag fines on a turned pad,232,no,50.9
+"Baptiste, British Columbia: weekly churning before burial",873,175,283,108,CO2 transport and storage,0,,,,,
+"Baptiste, British Columbia: weekly churning before burial",873,175,283,108,measuring,84.4,8,"Hajar mountains, Oman: existing peridotite fines, spread",168,yes,115
+"Baptiste, British Columbia: weekly churning before burial",873,175,283,108,remaining-risk premium,94.4,50.2,"Halifax, Canada, power-station outfall: M: bulk by-product magnesia at the outfall",239,no,44.1
+"Mount Keith, Western Australia: tilled tailings, thinner lifts",415,83,134,51.4,plant capital,7.73,7.05,"Dumont, Quebec: tilled tailings, thinner lifts",133,no,1.09
+"Mount Keith, Western Australia: tilled tailings, thinner lifts",415,83,134,51.4,"upkeep, staff, overhead, permits",6.23,6.23,"Mount Keith, Western Australia: tilled tailings, thinner lifts",134,no,0
+"Mount Keith, Western Australia: tilled tailings, thinner lifts",415,83,134,51.4,energy,0,,,,,
+"Mount Keith, Western Australia: tilled tailings, thinner lifts",415,83,134,51.4,"sorbent or rock, water",41.6,32.6,no named site: Ladle furnace (white) slag fines on a turned pad,120,no,14.4
+"Mount Keith, Western Australia: tilled tailings, thinner lifts",415,83,134,51.4,CO2 transport and storage,0,,,,,
+"Mount Keith, Western Australia: tilled tailings, thinner lifts",415,83,134,51.4,measuring,27.7,8,"Hajar mountains, Oman: existing peridotite fines, spread",103,no,31.9
+"Mount Keith, Western Australia: tilled tailings, thinner lifts",415,83,134,51.4,remaining-risk premium,51.1,22.2,"Halifax, Canada, power-station outfall: M: bulk by-product magnesia at the outfall",105,no,28.9
+"Ector County, Texas: C3 wind-fed hydroxide hub, factory-built plant",617,123,216,92.4,plant capital,82.7,61.3,"Ordos, Inner Mongolia: C2 factory amine boxes on waste heat",186,no,29.9
+"Ector County, Texas: C3 wind-fed hydroxide hub, factory-built plant",617,123,216,92.4,"upkeep, staff, overhead, permits",36.2,22.2,"Hellisheidi, Iceland: wet-net amino-acid machine on rejected heat",196,no,19.5
+"Ector County, Texas: C3 wind-fed hydroxide hub, factory-built plant",617,123,216,92.4,energy,19.7,12.2,"Interior Oman: C4 dry sheets, factory-made, at a 5 Mt hub",205,no,10.4
+"Ector County, Texas: C3 wind-fed hydroxide hub, factory-built plant",617,123,216,92.4,"sorbent or rock, water",0,,,,,
+"Ector County, Texas: C3 wind-fed hydroxide hub, factory-built plant",617,123,216,92.4,CO2 transport and storage,13.7,10.6,"Ordos, Inner Mongolia: C2 factory amine boxes on waste heat",211,no,4.43
+"Ector County, Texas: C3 wind-fed hydroxide hub, factory-built plant",617,123,216,92.4,measuring,2,2,"Texas-Louisiana coast: GH: 5 Mt hydroxide and gas-kiln complex, coastal hub",216,no,0.00355
+"Ector County, Texas: C3 wind-fed hydroxide hub, factory-built plant",617,123,216,92.4,remaining-risk premium,61.5,32.1,Singapore: H hydroxide and gas kiln (reference),186,no,29.4
+"Hellisheidi, Iceland: L brine-heated amino-acid tower",919,184,358,174,plant capital,101,61.3,"Ordos, Inner Mongolia: C2 factory amine boxes on waste heat",297,no,60.2
+"Hellisheidi, Iceland: L brine-heated amino-acid tower",919,184,358,174,"upkeep, staff, overhead, permits",44.2,22.2,"Hellisheidi, Iceland: wet-net amino-acid machine on rejected heat",324,no,33.3
+"Hellisheidi, Iceland: L brine-heated amino-acid tower",919,184,358,174,energy,37.5,12.2,"Interior Oman: C4 dry sheets, factory-made, at a 5 Mt hub",319,no,38.4
+"Hellisheidi, Iceland: L brine-heated amino-acid tower",919,184,358,174,"sorbent or rock, water",34,1.12,"Ulsan, Pohang and Gwangyang coast, Korea: K1: 5 Mt hydroxide and gas-kiln complex, shared offshore store",308,no,49.9
+"Hellisheidi, Iceland: L brine-heated amino-acid tower",919,184,358,174,CO2 transport and storage,16.2,10.6,"Ordos, Inner Mongolia: C2 factory amine boxes on waste heat",349,no,8.52
+"Hellisheidi, Iceland: L brine-heated amino-acid tower",919,184,358,174,measuring,2.7,2,"Texas-Louisiana coast: GH: 5 Mt hydroxide and gas-kiln complex, coastal hub",357,no,1.07
+"Hellisheidi, Iceland: L brine-heated amino-acid tower",919,184,358,174,remaining-risk premium,122,49,Singapore: H hydroxide and gas kiln (reference),285,no,73

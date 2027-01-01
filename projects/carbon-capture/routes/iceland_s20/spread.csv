@@ -1,0 +1,3 @@
+place,steady_expected,p10,median,p90,share_of_draws_at_or_below_20pct,first_plant_if_it_works,first_plant_expected,fallback_mature_expected
+Iceland,280,219,279,365,0.0094,259,840,374
+Kenya,340,271,340,435,2.5e-05,306,962,482

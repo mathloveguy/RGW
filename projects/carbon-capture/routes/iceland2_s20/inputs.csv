@@ -1,0 +1,24 @@
+input,low,mode,high,first_design_low,first_design_mode,first_design_high,source_or_tag
+price,0.75,1,1.6,0.75,1,1.6,as first design
+lr,0.02,0.08,0.15,0.02,0.08,0.15,as first design
+u,0.55,0.85,0.94,0.55,0.85,0.94,as first design
+om,0.02,0.03,0.045,0.02,0.03,0.045,as first design
+kg,1,4,20,1,4,20,as first design
+usdkg,2.5,4,6,2.5,4,6,as first design
+life,6,12,20,6,12,20,as first design
+el,367,425,599,232,290,464,as first design
+heat,2.3,3.2,6.3,2,2.8,6,"D on S (10.7 GJ/t at 123 C, MEA); range D on N"
+mrv,1.9,2.7,8,1.9,2.7,8,as first design
+credit,0,0.03,0.15,0,0.03,0.15,as first design
+site,0.9,1,1.5,0.9,1,1.5,as first design
+hostfee,0,4,15,0,4,15,as first design
+clog,3,8,20,3,8,20,as first design
+pel,25,40,65,25,40,65,as first design
+sto,10,18,40,10,18,40,as first design
+carbon,0.01,0.02,0.04,0.01,0.02,0.04,as first design
+staff,8.62,14.4,28.8,8.62,14.4,28.8,as first design
+chance of closure,,0.08,,,0.08,,as first design
+chance of clogging,,0.3,,,0.3,,as first design
+chance never: cold amino-acid cells,,0.4,,,,,"N, A"
+chance never: release heated by turbine steam,,0.2,,,,,"N, A"
+"chance never: host: steam, wells, permit",,0.2,,,,,"N, A"

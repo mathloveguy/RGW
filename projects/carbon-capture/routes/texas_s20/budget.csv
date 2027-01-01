@@ -1,0 +1,8 @@
+line,today_as_designed,design_steady_expected,allowed_at_20pct_if_other_lines_stay
+"all plant lines (capital, failed capital, upkeep, piping)",538,192,57.2
+gas,12.7,15.9,
+electricity,13.4,8.59,
+sorbent and water,22.5,22.5,
+transport and storage,26.5,16.7,
+monitoring,4.17,2.55,
+total,617,258,123

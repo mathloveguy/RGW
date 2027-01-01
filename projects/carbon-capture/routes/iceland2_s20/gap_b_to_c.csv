@@ -1,0 +1,11 @@
+risk_group_released_in_this_order,first_design_running,first_design_step,Q_running,Q_step
+if it works,174,0,198,0
+output below nameplate,189,15.3,214,16.1
+"sorbent loss, price and packing life",208,19.3,234,19.4
+"equipment price, learning, upkeep",217,8.89,243,9.81
+credit shortfall,231,13.9,259,15.6
+heat and power: amount and price,249,18.2,275,16.2
+site spread,256,7.3,283,8.07
+"storage, clogging, closure",271,14.9,298,15.2
+"staff, monitoring, host fee",280,8.71,307,8.76
+TOTAL step,,106,,109

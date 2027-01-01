@@ -1,0 +1,5 @@
+place,number,scale_needed,reading,cost_at_that_value
+permian,"plant capital and its upkeep, all blocks, before factory goods",0.298,"installed $ per t/yr: design 1120, needed 334",123
+permian,plant capital and upkeep free,0,expected cost of all other lines,66.2
+coast,"plant capital and its upkeep, all blocks, before factory goods",0.275,"installed $ per t/yr: design 1120, needed 307",125
+coast,plant capital and upkeep free,0,expected cost of all other lines,71.2

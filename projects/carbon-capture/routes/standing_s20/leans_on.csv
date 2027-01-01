@@ -1,0 +1,33 @@
+case,steady_expected_usd,C0,pct_of_C0,at_or_under_20_pct,note
+"Dumont tilled tailings, as ranked",199,1010,19.7,yes,
+"  one tenth of the lump chances stays, nothing added",184,1010,18.2,yes,
+"  six tenths stays, added risks doubled",220,1010,21.8,no,
+  a quarter of the lump chances stays,197,1010,19.5,yes,central reading otherwise; risks as ranked
+  half of the lump chances stays,202,1010,20,no,central reading otherwise; risks as ranked
+"  grade 1.2 %, gain 15.0 t/ha",160,1010,15.9,yes,other readings of the brucite share and of the outdoor test cells
+"  grade 1.2 %, gain 8.4 t/ha",180,1010,17.8,yes,other readings of the brucite share and of the outdoor test cells
+"  grade 1.2 %, gain 3.7 t/ha",197,1010,19.5,yes,other readings of the brucite share and of the outdoor test cells
+"  grade 2.5 %, gain 8.4 t/ha",230,1010,22.8,no,other readings of the brucite share and of the outdoor test cells
+"  grade 2.5 %, gain 3.7 t/ha",259,1010,25.6,no,other readings of the brucite share and of the outdoor test cells
+  against the route's own present practice there,199,512,38.8,no,"the route's present practice, modeled as at Mount Keith"
+  against the low end of a machine's cost there,199,616,32.3,no,
+"Mount Keith tilled tailings, as ranked",134,415,32.4,no,
+  against a machine there,134,607,22.1,no,
+"  grade 2.5 %, gain 8.4 t/ha",165,415,39.8,no,
+"  grade 2.5 %, gain 8.4 t/ha, against a machine",165,607,27.2,no,
+"  grade 1.2 %, gain 15.0 t/ha",174,415,42,no,
+"  grade 1.2 %, gain 15.0 t/ha, against a machine",174,607,28.7,no,
+"  grade 2.5 %, gain 3.7 t/ha",197,415,47.6,no,
+"  grade 2.5 %, gain 3.7 t/ha, against a machine",197,607,32.5,no,
+"  grade 1.2 %, gain 8.4 t/ha",204,415,49.2,no,
+"  grade 1.2 %, gain 8.4 t/ha, against a machine",204,607,33.6,no,
+"  grade 1.2 %, gain 3.7 t/ha",233,415,56.1,no,
+"  grade 1.2 %, gain 3.7 t/ha, against a machine",233,607,38.3,no,
+"seven mines pooled, cost over tonnes",287,783,36.6,no,C0 weighted by tonnes
+five nickel mines pooled,260,789,33,no,C0 weighted by tonnes
+"Dumont, Quebec: weekly churning before burial, no spread of inputs (as its note)",164,1010,16.2,yes,
+  with the spread its sibling draws,227,1010,22.5,no,
+"Baptiste, British Columbia: weekly churning before burial, no spread of inputs (as its note)",212,873,24.3,no,
+  with the spread its sibling draws,283,873,32.4,no,
+"Mount Keith, Western Australia: weekly churning before burial, no spread of inputs (as its note)",143,415,34.5,no,
+  with the spread its sibling draws,204,415,49.1,no,
