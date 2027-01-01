@@ -1,0 +1,3 @@
+key,increment,expected_usd_per_added_net_t,floor,added_net_Mt_per_yr,what_is_sunk
+A+,ADM: added tonnes into the permitted well,28.8,9.19,0.102,"existing compression, well, monitoring; new $2-25M collection piping is counted"
+N+,"Greenville CO2 into Cardinal spare rate, if both owners agree (refusals and added monitoring not counted; spare_e20 has the expected cost)",50.9,26.0,0.129,Cardinal well and monitoring; neighbour compressor and 23 km pipe are counted

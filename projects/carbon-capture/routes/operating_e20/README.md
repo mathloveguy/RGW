@@ -1,5 +1,7 @@
 # Are the study's costs too high? A test against projects that really operate
 
+> **Later findings (1 January 2027):** the registry has now issued 9,005 credits to Halifax, and a rebuild finds that one model about twice too high; no general correction follows ([calibration note](../calib_e20/README.md)).
+
 AI model results from desk work, 1 January 2027. Nothing measured by us, nobody contacted, no expert review. **A price is not a cost.** US dollars per net tonne of CO2. Tags: [S] opened source, [N] sibling note, [D] computed, [A] judged, [U] recalled or seen only in a search summary. `python3 -B operating_e20.py` (about 11 s) rebuilds [projects.csv](projects.csv) and [bridge.csv](bridge.csv); links and refusals are in [sources.csv](sources.csv).
 
 ## Findings

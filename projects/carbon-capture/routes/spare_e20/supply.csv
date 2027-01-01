@@ -1,0 +1,19 @@
+view,expected_cost_at_or_below,net_Mt_if_all_owners_agree,net_Mt_weighted_by_chance,members
+sunk_excluded,20,0.000,0.000,none
+sunk_excluded,25,0.000,0.000,none
+sunk_excluded,30,0.102,0.041,ADM
+sunk_excluded,40,0.112,0.046,ADM RT
+sunk_excluded,50,0.112,0.046,ADM RT
+sunk_excluded,60,0.112,0.046,ADM RT
+sunk_excluded,75,0.336,0.067,ADM RT CARD-GRE MARQ-PEK
+sunk_excluded,100,0.336,0.067,ADM RT CARD-GRE MARQ-PEK
+sunk_excluded,150,0.354,0.073,ADM RT CTV-Kern CARD-GRE MARQ-PEK
+everything,20,0.000,0.000,none
+everything,25,0.000,0.000,none
+everything,30,0.000,0.000,none
+everything,40,0.000,0.000,none
+everything,50,0.000,0.000,none
+everything,60,0.000,0.000,none
+everything,75,0.102,0.041,ADM
+everything,100,0.336,0.067,ADM RT CARD-GRE MARQ-PEK
+everything,150,0.336,0.067,ADM RT CARD-GRE MARQ-PEK

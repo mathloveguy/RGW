@@ -1,0 +1,27 @@
+key,url,what_was_read,date_opened,status
+bach2023,https://archimer.ifremer.fr/doc/00861/97244/106189.pdf,"PDF text: shelf versus offshore efficiency, export ratio .28, air refill .5-1, delivery model, ship costs not counted",2027-01-01,opened
+ward2025,https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2025.1509367/full,"first 100,000 characters by fetch summary, plus journal XML by keyword: area, 5 km tracks, 3 doses, 7 million a tanker, 306 staff for 27 million, 50,000/day charter, price 350/t, N2O and robbing ranges, 18-53,000/t",2027-01-01,opened
+sarmiento2010,https://bg.copernicus.org/articles/7/3593/2010/bg-7-3593-2010.pdf,"Tables 2 and 5, sections 2.2 and 4.1",2027-01-01,opened
+yoon2018,https://bg.copernicus.org/articles/15/5847/2018/bg-15-5847-2018.pdf,export results of each experiment; silicate north and south of the Polar Front,2027-01-01,opened
+oschlies2010,https://bg.copernicus.org/articles/7/4017/2010/bg-7-4017-2010.pdf,leakage lines by keyword; the .38 and N2O shares come from the sibling notes,2027-01-01,opened
+siegel2021,https://par.nsf.gov/servlets/purl/10336002,retention at depth; weak retention along the Antarctic Polar Front,2027-01-01,opened
+ito2025,https://reinhard.gatech.edu/uploads/5/4/1/0/54106417/ito_gbc_2025.pdf,"section 5: 40 t CO2 per kg Fe over months in an eddy model, called a theoretical upper bound; not used as an input",2027-01-01,opened
+yu2026,https://groups.google.com/g/CarbonDioxideRemoval/c/_L_Q6SIl5lo,"abstract only, reposted: Southern Ocean best trade-off; more than half re-emitted within decades after stopping",2027-01-01,opened
+yu2026_paper,https://www.nature.com/articles/s41586-026-10795-y,redirects to sign-in,2027-01-01,could_not_open
+dtu2026,https://www.dtu.dk/english/newsarchive/2026/08/adding-iron-to-the-ocean-can-remove-co-but-at-what-cost-to-nature,news on yu2026: .14-.70 Gt CO2 a year by region,2027-01-01,opened
+whoi2026,https://www.whoi.edu/press-room/news-release/oiftrials/,"proposed 1,000 km2, 3-6 month trial in the Gulf of Alaska; Southern Ocean called riskier and dearer",2027-01-01,opened
+buesseler2026,https://epic.awi.de/60591/1/buesseler-et-al-2026-the-case-for-ocean-iron-fertilization-field-trials.pdf,access denied,2027-01-01,could_not_open
+emerson2024_news,https://www.eurekalert.org/news-releases/1039584,cost spread; checking multiplies cost 3-4 times; aircraft may be cheaper,2027-01-01,opened
+emerson2024,https://doi.org/10.1029/2023EF003732,"abstract in search excerpts only: aircraft 30-40 % more cost-effective; ship 24 / 94 / 4,691 per t carbon with verification",2027-01-01,search_snippet_only
+smith2011,https://aquila.usm.edu/fac_pubs/319,"abstract: Ross Sea traps at 200 m, .19-.93 mmol C/m2/d, tenfold between years",2027-01-01,opened
+meyer2025,https://os.copernicus.org/articles/21/1223/2025/,"Ross Sea gliders: high-production, low-export system",2027-01-01,opened
+ducklow2015,https://doaj.org/article/1bd32d8facaf4bc598b64db9a37b0f64,"403; search excerpt of abstract: export at 100 m 5-10 times the trap at 350 m, Amundsen Sea",2027-01-01,search_snippet_only
+rossmpa,https://www.mfat.govt.nz/en/environment/antarctica-and-the-southern-ocean/ross-sea-region-marine-protected-area,"1.55 million km2, 1.12 fully protected, 35 years",2027-01-01,opened
+cm9105,https://cm.ccamlr.org/en/measure-91-05-2016,403,2027-01-01,could_not_open
+opiniojuris2026,https://opiniojuris.org/2026/11/19/what-the-london-convention-and-protocols-new-assessment-frameworks-mean-for-marine-geoengineering-governance/,only legitimate research; frameworks assess research proposals; 2013 amendment not in force,2027-01-01,opened
+meidan2024,https://doi.org/10.1088/1748-9326/ad3d72,search excerpts only: below a threshold iron aerosol raises methane; iron aerosol absorbs heat,2027-01-01,search_snippet_only
+aerosol_cost,,one search for aerosol iron delivery costs was refused by the search tool and not repeated; no cost source read,2027-01-01,not_read
+notes,../iron/ ; ../replication/ocean/ ; ../expected/ ; ../anoxic_e20/,"READMEs and scripts of sibling notes; deBaar 2005, Smetacek 2012 abstract, Law 2008, GO-BGC float price through them",2027-01-01,opened
+check_ward2025,https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2025.1509367/full,"checker: first 100,000 characters: ship, crew, fuel, export, ventilation loss, robbing, N2O",2027-01-01,opened
+check_yoon2018,https://bg.copernicus.org/articles/15/5847/2018/bg-15-5847-2018.pdf,"checker: pages 12-16, Table 5 export fluxes",2027-01-01,opened
+check_sarmiento2010,https://bg.copernicus.org/articles/7/3593/2010/bg-7-3593-2010.pdf,"checker: over the fetch size limit",2027-01-01,could_not_open

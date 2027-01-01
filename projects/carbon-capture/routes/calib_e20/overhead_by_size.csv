@@ -1,0 +1,17 @@
+kind,who,t,documented_measurement_usd_per_t,documented_registry_and_verifier_usd_per_t,study_measurement_usd_per_t,study_registry_fee_usd_per_t_no_auditor,tag
+"application, 2022","Carbin Minerals, mineral",320,17,,885,47.3,"S; sellers' forecast, not accounts"
+"application, 2022","Noya, capture machine",700,200,0,405,21.6,"S; sellers' forecast, not accounts"
+"application, 2022","Kodama, buried wood",820,111,,345,18.5,"S; sellers' forecast, not accounts"
+"application, 2022","Arbor, biomass with storage",1000,50,25,283,15.1,"S; sellers' forecast, not accounts"
+"application, 2022","Carbon Lockdown, buried wood",2000,100,0,142,12.1,"S; sellers' forecast, not accounts"
+"application, 2022","Seafields, sunk seaweed",2032,30,5,139,9.82,"S; sellers' forecast, not accounts"
+"application, 2022","Cella, mineral storage",2198,15,,129,9.76,"S; sellers' forecast, not accounts"
+"application, 2022","Andes, soil microbes",5000,98.95,6.28,56.7,9.36,"S; sellers' forecast, not accounts"
+median of the eight,,,74.5,,,,D
+"operating, 2024","Charm, tests on bio-oil, per t of oil",,215 to 21.6,,,,S; Sept 2024 to Jan 2025
+operating,"ADM Decatur, injection monitoring build 49.4 M and running 3.85 M, per t injected",515878,18.8,,1.83,1.7,"N on S; research-grade, mixed with injection"
+by size,"1,000 t a year",1000,15-200 (sellers),30,283,15.1,"S, N, D"
+by size,"10,000 t a year",10000,none found,24,33.9,8.92,"S, N, D"
+by size,"100,000 t a year",100000,none found,6,6.17,4.54,"S, N, D"
+by size,"1,000,000 t a year",1000000,1-4 (storage only),3,1.12,1.02,"S, N, D"
+"this note's rebuild, judged","Halifax outfall at 2024 size, monitoring line",974,369,,291,,A

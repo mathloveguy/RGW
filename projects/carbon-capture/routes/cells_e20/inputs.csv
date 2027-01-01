@@ -1,0 +1,106 @@
+cell,input,low,mode,high,favorable_end,tag_and_reason
+U09,ops,0.2,0.42,1.5,0.2,"S: a charity states about A$0.20/ha a year over 7.5 Mha; U: Heckbert 2012 A$0.47/ha; D on S: ALFA grants A$43M over 9 y on 8.6 Mha are A$0.56/ha, and A$56.9M sales over 8 y on 8.6 Mha is A$0.83/ha of income"
+U09,pay,0,0.2,0.6,0,A: landholder and ranger payment beyond running cost
+U09,setup,0.3,1,3,0.3,"A: consent, mapping, baselines, first equipment, USD/ha once"
+U09,mrv,150000.0,300000.0,1000000.0,150000.0,"A: dead-wood and tree plots, remote sensing, audit, USD/y for 1 Mha"
+U09,abate,0.03,0.061,0.078,0.078,"high end capped (check): above it the modeled sink exceeds the whole dead-matter gap between early- and late-burned plots, 1.79 t C/ha; D on S: ALFA 527,147 credits in 2023 over 8.6 Mha; used only to scale the dead-matter sink"
+U09,ratio,0.7,1.4,3.5,3.5,"high: S Cook 2016 abstract, modeled; mode (check): D on S, Ng 2026 response ratios times control stocks give 0.56 t C/ha between all-early and all-late burning, 1.4 times the abatement over 24 y; low A, half of that"
+U09,drift,0.1,0.3,0.4,0.1,"D on S (check): in 2015-2024 late fires fell 71% in 41 projects, and about 22% on land outside them, so about 30% of the change came anyway; range A"
+U09,live,0,0.1,0.24,0.24,D on S/U: 12.9 t dry tree mass/ha a century (search summary) is 0.24 t CO2/ha/y; 5.5 t C in a second citation
+U09,kept,0.5,0.9,1,1,"A: share still standing at year 30 after bad fire years, cyclones or a lapsed programme"
+U09,oh,1.05,1.15,1.3,1.05,A: overhead and insurance
+U09,chance: passes before building,,0.8,,,A: traditional owners and regulator agree; a method credits the sink
+U09,chance: succeeds after spending,,0.6,,,A: the area would not be burned early anyway (avoidance credits may already pay for it)
+U09,chance: succeeds after spending,,0.75,,,A: the sink is real on the ground (modeled only; one cited estimate has savannas losing carbon)
+V11,intro,160000.0,480000.0,960000.0,160000.0,"S: US$383,000 per herd unit and km2 for 10 years (2018), times 1.25; low end is the paper's one third cost later"
+V11,run,1000,4000,12000,1000,"A: upkeep, winter fodder and fence per km2 a year after year 10"
+V11,mrv,100000.0,250000.0,750000.0,100000.0,"A: soil cores in frozen ground and audit; the paper puts research and management at 750,000 a year"
+V11,gain,0.2,0.5,1.5,1.5,A: soil carbon gain t CO2/ha/y; no stock change has been measured
+V11,ch4,0.08,0.11,0.14,0.08,D on S: 0.37 t CH4/km2/y times 29.8 is 0.11 t CO2e/ha/y
+V11,kept,0.6,0.9,1,1,A: share still held at year 30
+V11,oh,1.05,1.15,1.3,1.05,A
+V11,chance: passes before building,,0.5,,,"A: land, import and crediting approval in Russia, or an equal site elsewhere"
+V11,chance: succeeds after spending,,0.7,,,A: herds reach the target density
+V11,chance: succeeds after spending,,0.5,,,A: any soil gain at all
+U28,co2,200,350,700,700,"A: CO2 taken from one house of 1,000 to 2,000 finishing pigs, t/y"
+U28,rate,10,25,80,80,"A: uptake per m2 of raked bed at 1,500-3,000 ppm, kg/y"
+U28,bed,10,35,90,10,"A: lined, roofed, ducted bed, USD/m2"
+U28,conv,0.4,0.7,0.85,0.85,A: share of the lime that turns to carbonate
+U28,lime,5,20,60,5,"A: waste lime hydroxide delivered, USD/t"
+U28,handle,5,12,30,5,"A: loading, raking, emptying, USD/t CO2"
+U28,kwh,20,80,300,20,"A: extra fan power, kWh/t"
+U28,fixed,3000,10000,30000,3000,"A: sampling, weighbridge, audit share, USD/y per site"
+U28,netf,0.8,0.9,0.95,0.95,A: net of haul and power
+U28,oh,1.05,1.15,1.3,1.05,A
+U28,chance: passes before building,,0.15,,,A on N: idle reactive lime can be had near the house; three searches found none
+U28,chance: passes before building,,0.7,,,A: farm and waste permit agree
+U28,chance: succeeds after spending,,0.6,,,A: beds keep taking up CO2 without crusting over or harming the house air
+B04,clay,30,80,200,30,"A: clay mined, milled, shipped and spread, USD/t"
+B04,ratio,0.02,0.1,0.3,0.3,A/U: t CO2 sunk per t clay; laboratory only
+B04,mrv,8,25,80,8,N for the low end (ocean iron 7.9); A
+B04,share,0.1,0.3,0.55,0.55,"N: share still out of the air after 100 years, ocean iron note"
+B04,chance: passes before building,,0.3,,,A: marine permit for a commercial release
+B04,chance: succeeds after spending,,0.25,,,A: added sinking happens at sea
+Z01,mrv,7.9,15,40,7.9,N: ocean iron best 7.9; A: a drifting plume is harder to follow
+Z01,deliver,3.7,8,20,3.7,"A on N: stacks or ship-borne generators; no fact makes them cheaper than the iron ship line, 3.7"
+Z01,iron,3.3,5,10,3.3,"N: iron 1.1 at the best; A: at least three times that, as part of a drifting plume lands where iron is not short"
+Z01,dilute,1,5,12,1,D on N: ocean iron central 161 against best 16 (export per area below the best experiment)
+Z01,over,1.9,5,15,1.9,N low end; A
+Z01,chance: passes before building,,0.2,,,"A: ocean release allowed (the London Protocol bars commercial fertilisation, unverified)"
+Z01,chance: succeeds after spending,,0.3,,,N: 1 of 13 experiments showed induced deep export
+O03,pump,11,60,170,11,N: 20-170 on assumed pumping (second list erratum); 10.9 best
+O03,mrv,8,30,100,8,N low end; A
+O03,over,2,8,25,2,"A: platforms, moorings, losses"
+O03,chance: passes before building,,0.5,,,A: marine permit
+O03,chance: succeeds after spending,,0.2,,,"A: net uptake from air appears; never shown, and upwelled carbon can offset it"
+O05,capture,165,330,900,165,"N: machines note, mature paper 165-184 best, 249-371 central; first plant about 920"
+O05,ship,5,20,60,5,A: compression and pipe or ship to deep water
+O05,netf,0.8,0.9,0.95,0.95,A
+O05,chance: passes before building,,0.05,,,A: disposal in the water column is restricted; a geological site would be used instead
+O05,chance: succeeds after spending,,0.9,,,A: plant works
+M07,capital,6.9,150,500,6.9,"N low end (study central passive contactor); A: cryogenic contactor, exchangers, vacuum"
+M07,sorbent,2,30,150,2,A: zeolite or framework sorbent replacement with ice and water
+M07,power,6,15,40,6,A: vacuum and blower-free power at 0.03-0.08 per kWh
+M07,fans,2.6,3.4,10,2.6,N/D: fan power
+M07,store,17.3,40,99,17.3,"N: compress and inject 17.3 at best, 31 expected at 1 Mt and 99 at 0.1 Mt"
+M07,netf,0.75,0.88,0.95,0.95,A
+M07,chance: passes before building,,0.6,,,A: terminal owner and injection permit agree
+M07,chance: succeeds after spending,,0.4,,,A: sorbent works at terminal scale; no field unit
+M12,capital,6.9,300,1500,6.9,N low end; A: light collector and contactor area
+M12,sorbent,2,60,400,2,A: photo-switch replacement under sunlight
+M12,power,1,8,30,1,A: pumping and collection
+M12,fans,2.6,3.4,10,2.6,N/D
+M12,store,17.3,40,99,17.3,N
+M12,netf,0.75,0.88,0.95,0.95,A
+M12,chance: passes before building,,0.8,,,A
+M12,chance: succeeds after spending,,0.2,,,A: a laboratory effect becomes a durable field device
+L11,residue,5,15,35,5,"A: wet waste gathered and hauled, USD/dry t"
+L11,htc,40,110,200,40,"S in a search summary: about EUR 157 per t of pelleted hydrochar, modeled; converted per dry t in, A"
+L11,bury,2,8,20,2,A
+L11,cy,0.55,0.7,0.8,0.8,A: share of feed carbon kept in the char
+L11,netf,0.75,0.85,0.92,0.92,A: heat and power
+L11,stay,0.5,0.8,0.95,0.95,"A: still buried after 100 years, methane counted"
+L11,mrv,6,11,22,6,N: expected in-place checking
+L11,oh,1.08,1.12,1.2,1.08,A
+L11,chance: passes before building,,0.8,,,A: permit for plant and pit
+L11,chance: succeeds after spending,,0.85,,,A: the residue would otherwise have rotted or burned
+L11,chance: succeeds after spending,,0.9,,,A: plant works
+L07,biomass,20,60,120,20,"D on S: authors take USD 30 per t CO2 grown, about 44 per dry t; residue price A"
+L07,salt,3,8,25,3,S: salt under USD 3 per t biomass; A: mixing and drying
+L07,cell,5,15,40,5,"A: lined, capped dry cell"
+L07,haul,4,10,20,4,A
+L07,stay,0.5,0.9,1,1,"A: still stored after 100 years, methane counted"
+L07,displaced,0,0.05,0.3,0,A: other use of the biomass lost
+L07,mrv,6,11,22,6,N
+L07,oh,1.08,1.12,1.2,1.08,A
+L07,chance: passes before building,,0.75,,,A: landfill permit
+L07,chance: succeeds after spending,,0.7,,,A: the salted mass stays too dry for decay; untested
+L25,yc,1.5,5.4,10.1,10.1,S: 5.4-10.1 t C/ha on seawater in trials (OSTI abstract); low end A
+L25,farm,800,2000,4000,800,"A: irrigated desert farm with seawater, per ha-year, all in"
+L25,bury,8,20,45,8,A: harvest haul and dry burial per dry t
+L25,netf,0.5,0.75,0.9,0.9,A: pumping power and farm inputs
+L25,stay,0.5,0.8,0.95,0.95,A
+L25,mrv,6,11,22,6,N
+L25,oh,1.08,1.15,1.25,1.08,A
+L25,chance: passes before building,,0.7,,,"A: coast, water and burial permits"
+L25,chance: succeeds after spending,,0.5,,,A: trial yields hold on a large farm without salting the ground water

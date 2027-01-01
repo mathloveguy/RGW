@@ -1,0 +1,14 @@
+site,case,size,net_t_per_y,iron,ships,monitoring,permits_ecology,overhead,registry,trial_and_legal,total_usd_per_net_t,net_t_per_km2_or_per_t_Fe
+ross,"central: every input at its mode, allowed, sinks",100000 km2/y,316000,5.00,36.6,28.5,9.50,10.5,1.50,18.3,110,3.16
+ross,floor: every input at its best end,100000 km2/y,2600000,0.279,0.880,1.92,0.385,0.462,1.00,1.18,6.11,26.0
+acc,"central: every input at its mode, allowed, sinks",500000 km2/y,1100000,7.16,41.2,22.3,2.72,10.6,1.50,4.22,89.7,2.21
+acc,floor: every input at its best end,500000 km2/y,7400000,0.490,1.30,1.81,0.135,0.541,1.00,0.314,5.60,14.8
+papa,"central: every input at its mode, allowed, sinks",200000 km2/y,164000,19.2,102,77.4,18.2,29.8,1.50,21.4,270,0.822
+papa,floor: every input at its best end,200000 km2/y,1840000,0.788,1.83,3.84,0.543,0.969,1.00,0.855,9.83,9.21
+aerosol,"central: every input at its mode, allowed, sinks",3000 t Fe/y,1060000,11.3,28.6,22.9,2.83,9.42,1.50,7.23,83.8,353
+aerosol,floor: every input at its best end,3000 t Fe/y,12900000,0.467,1.40,0.808,0.0778,0.401,1.00,0.297,4.45,4290
+ross,"floor (defensible): median bloom sinking like the best experiment, model retention, best costs",100000 km2/y,1300000,0.695,2.11,3.85,0.771,0.999,1.00,2.37,11.8,13.0
+acc,"floor (defensible): median bloom sinking like the best experiment, model retention, best costs",500000 km2/y,3010000,1.50,3.40,4.45,0.332,1.40,1.00,0.771,12.8,6.03
+papa,"floor (defensible): median bloom sinking like the best experiment, model retention, best costs",200000 km2/y,531000,3.40,6.64,13.3,1.88,3.50,1.00,2.96,32.7,2.66
+aerosol,"floor (defensible): median bloom sinking like the best experiment, model retention, best costs",3000 t Fe/y,2800000,2.15,6.44,3.72,0.358,1.84,1.00,1.37,16.9,932
+ross,"published model's uptake taken as true, modal costs",100000 km2/y,1150000,1.37,10.0,7.79,2.60,2.88,1.50,5.00,31.1,11.5

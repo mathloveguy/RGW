@@ -1,0 +1,17 @@
+key,mature_expected,mature_capital_multiplier_fixed_at_1,first_expected_author_failure_chance,first_without_cost_overrun_or_delay,first_never_failing,first_with_core_step_failure_counted
+wind,273,245,855,419,758,1140
+ref,292,262,900,443,825,900
+vms,337,310,1290,742,1070,1840
+mssink,346,330,786,537,685,1250
+msw,360,326,1220,635,982,1810
+lime,503,449,1600,793,1420,2130
+cryst,503,465,1620,962,1390,2370
+amine,504,464,1650,989,1470,2020
+tower,514,462,1370,698,1180,2040
+sea,526,487,1620,968,1390,2020
+cell,534,494,1710,1020,1520,1900
+rock,655,577,2840,1290,1870,20300
+curt,747,666,2650,1270,2270,3430
+mine,802,730,2900,1590,2620,3380
+hvac,1050,952,2430,1360,2260,2680
+"wind, capture share 0.65 / 0.80 / 0.90 instead of 0.80 / 0.90 / 0.92",299,,,,,

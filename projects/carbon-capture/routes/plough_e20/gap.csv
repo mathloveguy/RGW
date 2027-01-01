@@ -1,0 +1,26 @@
+coverage_e20_case,step,adds_usd_per_net_t,cost_usd_per_net_t
+fit,floor: every input at its best end,,5.57
+fit,size of the carbon gain at its middle value,2.69,8.27
+fit,ploughing price at its middle value,4.30,12.6
+fit,lime and nutrients at its middle value,4.91,17.5
+fit,programme cost at its middle value,1.84,19.3
+fit,soil sampling at its middle value,2.27,21.6
+fit,overhead at its middle value,0.591,22.2
+fit,extra nitrous oxide at its middle value,1.84,24.0
+fit,would have happened anyway at its middle value,1.21,25.2
+fit,yearly loss at its middle value,6.59,31.8
+fit,"spread of inputs (all draws, works and allowed)",26.0,57.8
+fit,chance of no gain,24.2,82.0
+fit,chance of refusal: expected,0.213,82.2
+flip,floor: every input at its best end,,8.43
+flip,size of the carbon gain at its middle value,9.74,18.2
+flip,flipping price at its middle value,13.8,32.0
+flip,programme cost at its middle value,0.260,32.3
+flip,soil sampling at its middle value,0.481,32.8
+flip,overhead at its middle value,1.14,33.9
+flip,extra cattle gases at its middle value,13.0,46.9
+flip,would have happened anyway at its middle value,16.4,63.3
+flip,yearly loss at its middle value,20.5,83.8
+flip,"spread of inputs (all draws, works and allowed)",14.2,98.1
+flip,chance of no gain,19.6,118
+flip,chance of refusal: expected,4.79,122

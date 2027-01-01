@@ -1,5 +1,7 @@
 # How cheap could stored fermentation CO2 get?
 
+> **Later findings (1 January 2027):** the cheapest stored fermentation CO2 stays $47 with all costs, and ADM's next tonne might cost about $29 with sunk capital excluded ([cost-cutting note](../biogenic_cut_e20/README.md)); topping up permitted wells costs at least $67 with everything counted ([spare wells note](../spare_e20/README.md)).
+
 **This is plant-captured carbon from ethanol fermentation (a biogenic point source), not capture from ambient air.** These are AI model results, 31 December 2026, with no measurement by us and no expert review. Units are 2025 USD per net tonne, storage class A, no credits or revenue. `python3 -B hub_e20.py` rebuilds every CSV. Tags: [S] read in an opened source, [D] derived, [A] assumed, [U] search excerpt only, [N] sibling note.
 
 ## Findings

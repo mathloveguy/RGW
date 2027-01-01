@@ -1,0 +1,64 @@
+key,url,what_was_read,date_opened,status
+omr_tc24,https://storage.googleapis.com/isometric--production--eu--public-documents/spl_1H4RJ0NBR1S0JKNR/prj_1H502CZZH1S0VMYW/pjd_1JXD1TNRV1S0P404/operations_and_monitoring_report.pdf,"Halifax 2024: 1,103.2 t dosed, 494.36 kg EQOH/t, 140 kg CO2e/t, 1,020.5 net t projected at 10 years; equipment; sampling",2027-01-01,opened
+pdd,https://storage.googleapis.com/isometric--production--eu--public-documents/spl_1H4RJ0NBR1S0JKNR/prj_1H502CZZH1S0VMYW/pjd_1K5EZPEM31S0KEH1/pdd.pdf,"feed origin (Navarre, 57.5 % MgO), planned tonnes by year, monitoring plan; partly redacted",2027-01-01,opened
+registry_prj,https://registry.isometric.com/project/prj_1H502CZZH1S0VMYW,"9,005.12 credits issued; verifier",2027-01-01,opened
+registry_planetary,https://registry.isometric.com/supplier/spl_1H4RJ0NBR1S0JKNR,project list,2027-01-01,opened
+registry_carbonrun,https://registry.isometric.com/supplier/spl_1JFW0WS9H1S0GKKN,project list,2027-01-01,opened
+registry_kvina,https://registry.isometric.com/project/prj_1K39D0N8S1S0TMKX,credits and documents,2027-01-01,opened
+registry_moser,https://registry.isometric.com/project/prj_1K09XZV1B1S023XT,"Moser River, Nova Scotia: under validation, no quantities",2027-01-01,opened
+kvina_quant,https://isometric.com/writing-articles/how-the-worlds-first-river-alkalinity-enhancement-credits-were-quantified,"76.69 credits; 1,480 t extra limestone; sampling",2027-01-01,opened
+oae_protocol,https://registry.isometric.com/protocol/ocean-alkalinity-enhancement/1.1,"site visits, dose metering; read in part",2027-01-01,opened
+isometric_pricing,https://isometric.com/pricing,"fee includes verifier, paid by the buyer; USD 8 in the 50,000-74,999 t band; other tiers from sibling notes that read the calculator; spreadsheet not read: needs a download",2027-01-01,opened
+puro,https://puro.earth/fees,tiers as coded in consent_e20 (sibling note); not opened again,2027-01-01,sibling note
+planetary_ns,https://www.planetarytech.com/projects/nova-scotia/,"10,200 t dosed; 77 boat trips; 467 operating days; over 7,000 t expected in 2026",2027-01-01,opened
+planetary_faq,https://www.planetarytech.com/projects/tufts-cove/nova-scotia-faqs/,shipped from Europe; warehouse,2027-01-01,opened
+planetary_2025,https://www.planetarytech.com/planetarys-summer-2025-update/,"five site operators, operations manager; 625.6 credits",2027-01-01,opened
+planetary_9385,https://www.planetarytech.com/?p=9385,no quantity used,2027-01-01,opened
+planetary_221,https://www.planetarytech.com/?p=221,,2027-01-01,would not open (404)
+nas_slides,https://www.nationalacademies.org/cdn/materials/9ff084ef-3534-48a4-a67c-aa6fd8f10392,"35 t/d; 13,000 t/y in two shipping containers",2027-01-01,opened
+frontier_planetary,https://frontierclimate.com/portfolio/planetary,"USD 31.3 M, 115,211 t, 2026-30",2027-01-01,opened
+techcrunch,https://techcrunch.com/2025/08/26/frontier-buys-31m-worth-of-antacids-for-the-ocean,price; no cost figure,2027-01-01,opened
+globalnews,https://globalnews.ca/news/11664655/carbonrun-river-liming-nova-scotia,no limestone or cost figure,2027-01-01,opened
+ctv,https://www.ctvnews.ca/atlantic/nova-scotia/article/nova-scotias-carbonrun-reaches-carbon-capture-milestone-with-river-liming-project/,article body missing,2027-01-01,"opened, empty"
+cbc,https://www.cbc.ca/1.7239696,,2027-01-01,would not open (403)
+natobserver,https://nationalobserver.com/2024/08/13/news/Nova-Scotia-limestone-dosing-carbon-capture,,2027-01-01,would not open (402)
+pulitzer,https://pulitzercenter.org/stories/data-dive-over-90-marine-carbon-removal-credits-yet-be-delivered-their-buyers,,2027-01-01,would not open (403)
+igme,https://aguas.igme.es/PanoramaMinero/actual/MAGNESITA%202021.pdf,"Spanish export value of caustic calcined magnesia, EUR 205-222/t, 2016-20",2027-01-01,opened
+usgs_2018,https://pubs.usgs.gov/myb/vol1/2018/myb1-2018-mgcom.pdf,,2027-01-01,would not open (403)
+usgs_2026,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-magnesium-compounds.pdf,,2027-01-01,would not open (403)
+agder,https://www.statsforvalteren.no/nb/agder/nyheter/2026/08/vi-ma-sikre-friske-vassdrag-ogsa-i-fremtiden/,river liming 2025: tonnes and NOK 44 M normal-year cost,2027-01-01,opened
+dfo,https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/257927.pdf,1998 costs of lime dosers; Maryland dosers; planned Nova Scotia doser,2027-01-01,opened
+doser_page,https://versicolor.ca/wrweo2014/AqHabWQ/lit/limeDoser.html,"doser CAD 160,000 plus site CAD 100,000",2027-01-01,opened
+niva,https://lakseelver.no/sites/default/files/_migrated/optimaliseringstiltak_i_kalkede_laksevassdrag_i_sor-norge_niva7321-2018.pdf,no cost per tonne used,2027-01-01,opened
+m1791,https://www.miljodirektoratet.no/globalassets/publikasjoner/m1791/m1791.pdf,no cost per tonne used,2027-01-01,opened
+lse_mrv,https://researchonline.lse.ac.uk/id/eprint/129071/3/Towards-improved-cost-estimates-for-monitoring-reporting-and-verification-of-carbon-dioxide-removal-.pdf,survey of monitoring cost by method; 12 and 23 % of total cost on average; forests GBP 6-7/t,2027-01-01,opened
+charm,https://charmindustrial.com/blog/learnings-from-the-field,"testing cost per t of bio-oil, USD 215 to 21.60, 7.85 projected",2027-01-01,opened
+springer,https://link.springer.com/article/10.1007/s11027-013-9469-8,forest transaction cost; search summary only,2027-01-01,"redirected to login, not read"
+frontier_repo,https://github.com/frontierclimate/carbon-removal-source-materials,folder lists only; eight folder pages opened,2027-01-01,opened
+frontier_apps,https://github.com/frontierclimate/carbon-removal-source-materials/tree/main/Project%20Applications/2022%20Fall,"cost tables of eight sellers, each PDF listed below",2027-01-01,opened
+app_planetary23,https://raw.githubusercontent.com/frontierclimate/carbon-removal-source-materials/main/Project%20Applications/2023%20Summer/%5BPlanetary%5D%20Frontier%20Carbon%20Removal%20Purchase%20Application.pdf,"alkali USD 1,500-1,600 per net t at the time; aim under 150 by 2027; offer USD 1,600",2027-01-01,opened
+app_carbonrun23,https://raw.githubusercontent.com/frontierclimate/carbon-removal-source-materials/main/Project%20Applications/2023%20Summer/%5BCarbonRun%5D%20Frontier%20Carbon%20Removal%20Purchase%20Application.pdf,260 t a year at USD 387; hardware and stone are the largest costs,2027-01-01,opened
+app_graphyte23,https://raw.githubusercontent.com/frontierclimate/carbon-removal-source-materials/main/Project%20Applications/2023%20Summer/%5BGraphyte%5D%20Frontier%20Carbon%20Removal%20Purchase%20Application.pdf,"USD 100 levelized, no split",2027-01-01,opened
+app_planetary22,https://raw.githubusercontent.com/frontierclimate/carbon-removal-source-materials/main/Project%20Applications/2022%20Spring/%5BPlanetary%5D%20Stripe%20Carbon%20Removal%20Purchase%20Application.pdf,"USD 7,500 per t for a 1,200 t/y pilot",2027-01-01,opened
+app_vaulted22,https://raw.githubusercontent.com/frontierclimate/carbon-removal-source-materials/main/Project%20Applications/2022%20Spring/%5BVaulted%5D%20Stripe%20Carbon%20Removal%20Purchase%20Application.pdf,USD 291 and shares by line,2027-01-01,opened
+pa_carbonrun,https://raw.githubusercontent.com/frontierclimate/carbon-removal-source-materials/main/Purchase%20Agreements/2023%20Summer/CarbonRun%20Purchase%20Agreement.pdf,"1,291 t at USD 387",2027-01-01,opened
+pa_planetary,https://raw.githubusercontent.com/frontierclimate/carbon-removal-source-materials/main/Purchase%20Agreements/2023%20Summer/Planetary%20Purchase%20Agreement.pdf,"937 t at USD 1,600",2027-01-01,opened
+app_carbin,https://raw.githubusercontent.com/frontierclimate/carbon-removal-source-materials/main/Project%20Applications/2022%20Fall/%5BCarbin%20Minerals%5D%20Frontier%20Carbon%20Removal%20Purchase%20Application.pdf,cost table: used,2027-01-01,opened
+app_noya,https://raw.githubusercontent.com/frontierclimate/carbon-removal-source-materials/main/Project%20Applications/2022%20Fall/%5BNoya%5D%20Frontier%20Carbon%20Removal%20Purchase%20Application.pdf,cost table: used,2027-01-01,opened
+app_kodama,https://raw.githubusercontent.com/frontierclimate/carbon-removal-source-materials/main/Project%20Applications/2022%20Fall/%5BKodama%20Systems%5D%20Frontier%20Carbon%20Removal%20Purchase%20Application.pdf,cost table: used,2027-01-01,opened
+app_arbor,https://raw.githubusercontent.com/frontierclimate/carbon-removal-source-materials/main/Project%20Applications/2022%20Fall/%5BArbor%5D%20Frontier%20Carbon%20Removal%20Purchase%20Application.pdf,cost table: used,2027-01-01,opened
+app_lockdown,https://raw.githubusercontent.com/frontierclimate/carbon-removal-source-materials/main/Project%20Applications/2022%20Fall/%5BCarbon%20Lockdown%5D%20Frontier%20Carbon%20Removal%20Purchase%20Application.pdf,cost table: used,2027-01-01,opened
+app_seafields,https://raw.githubusercontent.com/frontierclimate/carbon-removal-source-materials/main/Project%20Applications/2022%20Fall/%5BSeafields%20Solutions%5D%20Frontier%20Carbon%20Removal%20Purchase%20Application.pdf,cost table: used,2027-01-01,opened
+app_cella,https://raw.githubusercontent.com/frontierclimate/carbon-removal-source-materials/main/Project%20Applications/2022%20Fall/%5BCella%20Mineral%20Storage%5D%20Frontier%20Carbon%20Removal%20Purchase%20Application.pdf,cost table: used,2027-01-01,opened
+app_andes,https://raw.githubusercontent.com/frontierclimate/carbon-removal-source-materials/main/Project%20Applications/2022%20Fall/%5BAndes%20Ag%5D%20Frontier%20Carbon%20Removal%20Purchase%20Application.pdf,cost table: used,2027-01-01,opened
+app_crew,https://raw.githubusercontent.com/frontierclimate/carbon-removal-source-materials/main/Project%20Applications/2022%20Fall/%5BCREW%5D%20Frontier%20Carbon%20Removal%20Purchase%20Application.pdf,"cost table: sensors USD 90,244 for 150 t; not in the median",2027-01-01,opened
+app_captura,https://raw.githubusercontent.com/frontierclimate/carbon-removal-source-materials/main/Project%20Applications/2022%20Fall/%5BCaptura%5D%20Frontier%20Carbon%20Removal%20Purchase%20Application.pdf,cost table: no separate monitoring figure,2027-01-01,opened
+app_obcs,https://raw.githubusercontent.com/frontierclimate/carbon-removal-source-materials/main/Project%20Applications/2022%20Fall/%5BOcean-based%20Climate%20Solutions%5D%20Frontier%20Carbon%20Removal%20Purchase%20Application.pdf,cost table: no cost table found,2027-01-01,opened
+app_inplanet,https://raw.githubusercontent.com/frontierclimate/carbon-removal-source-materials/main/Project%20Applications/2022%20Fall/%5BInplanet%5D%20Frontier%20Carbon%20Removal%20Purchase%20Application.pdf,cost table: no cost table found,2027-01-01,opened
+grants,"https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q2-1032025,current","CAD 455,300 and other awards; read by operating_e20, not opened again",2027-01-01,sibling note
+searches,,about 25 web searches; figures seen only in result summaries are tagged U,2027-01-01,searched
+ghg_entry_578,https://registry.isometric.com/ghg-entry/rmv_1M1F8QM5V1S042FD?tab=calculation-view,"feed mass, alkalinity and modeled near and far field uptake by batch (checker)",2027-01-01,opened
+ghg_entry_rp6,https://registry.isometric.com/ghg-entry/rmv_1M7ANH9BG1S0KV9P?tab=calculation-view,"latest batch, 325 t feed (checker)",2027-01-01,opened
+issuances,https://registry.isometric.com/issuance/iss_1JXW6N77B1S05B02,"first issuance 625.64, period Feb 2024 to Mar 2025; six issuances sum to 9,005.12 on the project page (checker)",2027-01-01,opened
+ghg_statement_dec26,https://storage.googleapis.com/isometric--production--eu--public-documents/spl_1H4RJ0NBR1S0JKNR/prj_1H502CZZH1S0VMYW/pjd_1MACYT0N51S068N6/ghg_statement_report.pdf,"feed is a semi-calcined MgO from Spain classified as a waste input; a tipping fee changed (figure redacted) (checker)",2027-01-01,opened
+crediting_sep26,https://storage.googleapis.com/isometric--production--eu--public-documents/spl_1H4RJ0NBR1S0JKNR/prj_1H502CZZH1S0VMYW/pjd_1M3P2WA3S1S0CCEH/crediting_report.pdf,over the page reader's size limit,2027-01-01,not read

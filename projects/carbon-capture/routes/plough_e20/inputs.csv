@@ -1,0 +1,42 @@
+case,input,low,mode,high,favorable_end,tag_and_reason
+nz,cost,117,211,350,low,"D on S: NZ 2015 plough 145, plough+drill 395, direct drill 135 a ha"
+nz,yloss,0,50.0,450,low,A on S: first cut about half on deep-ploughed lysimeters (Ireland); recovered within a year
+nz,inc,0,50.0,150,low,"A, payment for a 30-year promise not to invert again"
+nz,prog,20.0,50.0,120,low,"A, as coverage_e20"
+nz,oh,1.08,1.12,1.20,low,A
+nz,mrv,10.0,30.0,80.0,low,D on S and A: sampled survey (monitoring.csv) plus yearly record checks
+nz,fert,0,40.0,130,low,"A on S: nutrients per t C stored; NZ report worst case NZD 160, mode assumes most from clover, effluent and soil"
+nz,gain,4.00,9.00,14.0,high,S: model 7.3-12.7 t C/ha in 20 y; one trial 13.9 after 4 y
+nz,n2o,0,0.0800,0.300,low,"A, as coverage_e20"
+nz,base,0,0.100,0.300,low,"A, share that would have ploughed anyway"
+nz,loss,0.00200,0.0100,0.0300,low,"A, yearly"
+nz,reinv,0.0200,0.100,0.300,low,"A, share of land inverted again within 30 y; 0.8 of gain lost"
+de,cost,250,565,900,low,"U: Dutch press, about EUR 500 by contractor, 250 self-done (page refused); S: UK over 30 cm GBP 103.72"
+de,yloss,0,30.0,300,low,A on S: mean +6 % but about 40 % of trials lost yield
+de,inc,0,30.0,100,low,A
+de,prog,20.0,50.0,120,low,"A, as coverage_e20"
+de,oh,1.08,1.12,1.20,low,A
+de,mrv,15.0,45.0,150,low,"D on S and A: sampled survey over 20,000 ha plus record checks"
+de,fert,0,80.0,250,low,"A, lime and nutrients a ha, as coverage_e20"
+de,gain,4.00,13.0,39.0,high,"S: 105 against 92 t C/ha, 8 fields, 3 of them sandy (2017); high D on S: 42 % more over 10 fields, 5 sandy (2016), times 92; Thuenen 20-60 in 20 y on sand; low A"
+de,n2o,0,0.0800,0.300,low,A
+de,base,0,0.0500,0.200,low,"A, as coverage_e20"
+de,loss,0.00200,0.0100,0.0300,low,A
+de,reinv,0.0100,0.0500,0.200,low,A
+flip,cost,1900,3500,7800,low,"D on S and U, as coverage_e20"
+flip,prog,20.0,50.0,120,low,A
+flip,oh,1.08,1.12,1.20,low,A
+flip,mrv,15.0,40.0,120,low,D and A: sampled survey
+flip,gain,30.0,60.0,90.0,high,"D on S: new topsoil carbon after 20 y is 97 t/ha in all, 72 above the start; burial adds none"
+flip,stock,5.00,25.0,60.0,low,"A on S, more cattle, as coverage_e20"
+flip,base,0.0500,0.300,0.700,low,"A, farmers flip unaided"
+flip,loss,0.00200,0.00800,0.0200,low,A
+nz,fail,,0.45,,low,A
+nz,refuse,,0.05,,low,A
+nz,study,,200000.0,,low,A
+de,fail,,0.3,,low,A
+de,refuse,,0.1,,low,A
+de,study,,200000.0,,low,A
+flip,fail,,0.1,,low,A
+flip,refuse,,0.5,,low,A
+flip,study,,200000.0,,low,A

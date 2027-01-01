@@ -1,5 +1,7 @@
 # What a capture machine is expected to cost, failures counted
 
+> **Later findings (1 January 2027):** none of the passive or alternative paper machine designs examined is clearly cheaper than this hydroxide plant, and none has a defensible path below $50 ([passive design note](../passive_e20/README.md)).
+
 AI model results from desk work, 1 January 2027. **Nothing was measured by us. No expert review. A second AI session checked and corrected this note ([below](#independent-check-1-jan-2027-second-ai-session)). Operators' targets are not results.**
 
 Costs are 2025 US dollars per net tonne of CO2 taken from ordinary air and stored for 1,000 years or more (class A), capital charged at 7.5% a year, no credits or revenue. "Expected" is expected yearly cost over expected net tonnes, with failed plants counted. Tags: [S] read in an opened source, [N] sibling note, [D] computed by [`machines_e20.py`](machines_e20.py), [A] assumed or judged, [U] unverified.

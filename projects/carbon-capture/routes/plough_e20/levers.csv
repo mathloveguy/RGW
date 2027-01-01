@@ -1,0 +1,41 @@
+case,one_change,expected_usd_per_net_t
+nz,as designed,217
+nz,gain known to exist (no failed draws),120
+nz,no refusal,217
+nz,no failure and no refusal,120
+nz,"no yield loss, payment, or nutrient cost",90.2
+nz,gain fixed at 1.5 times its middle value,166
+nz,gain fixed at twice its middle value,141
+nz,chance of no gain +0.15,298
+nz,chance of no gain -0.15,171
+nz,per-field sampling instead of survey (coverage_e20 mrv mode),227
+de,as designed,90.7
+de,gain known to exist (no failed draws),64.0
+de,no refusal,89.9
+de,no failure and no refusal,63.3
+de,"no yield loss, payment, or nutrient cost",67.3
+de,gain fixed at 1.5 times its middle value,86.9
+de,gain fixed at twice its middle value,65.4
+de,chance of no gain +0.15,115
+de,chance of no gain -0.15,74.9
+de,per-field sampling instead of survey (coverage_e20 mrv mode),91.6
+flip,as designed,432
+flip,gain known to exist (no failed draws),300
+flip,no refusal,414
+flip,no failure and no refusal,288
+flip,chance of no gain +0.15,1260
+flip,chance of no gain -0.15,300
+flip,per-field sampling instead of survey (coverage_e20 mrv mode),437
+flip,flip gain as coverage_e20 (mode 80),187
+flip,flip gain as reported difference (179),49.9
+de,"ploughing price as coverage_e20 (60, 130, 400), not the Dutch figure",55.6
+de,that price and gain known to exist,39.3
+de,"that price, gain known, no yield loss, payment or nutrients",22.9
+de,"gain as first published (4, 10, 18)",158
+de,"gain as the institute's fact sheet for sand (20, 40, 60)",42.9
+de,that gain and the low price,26.5
+de,"that gain, low price, certain to work and allowed",18.6
+flip,"gain range as coverage_e20 (40, 80, 179), this design otherwise",121
+nz,"gain needed for $20 in the central case, t C/ha",not reached at 500
+de,"gain needed for $20 in the central case, t C/ha",40.2
+flip,"gain needed for $20 in the central case, t C/ha",238

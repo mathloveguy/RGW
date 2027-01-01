@@ -1,0 +1,22 @@
+key,url,what_was_read,date_opened,status
+alfa2023,https://kkt.org.au/reports/alfa_annual_report_2023.pdf,"PDF text: over 86,000 km2; 2023 credits 527,147; A$56.9M of credit sales June 2014-June 2022, 93% to partners; shares of grant spending",2027-01-01,opened
+cook2016,https://connectsci.au/wf/article/25/12/1252/109754/Dead-organic-matter-and-the-dynamics-of-carbon-and,"abstract only: dead-matter gain about 85 times annual abatement, about 3.5 times as a yearly rate",2027-01-01,opened
+ng2026,https://connectsci.au/wf/article-split/35/6/WF26061/272655/Effects-of-fire-management-on-biomass-and-debris,"first part: woody carbon 8, 49 and 54 t C/ha under late-season fire, early-season fire and no fire; cites a net-source estimate and 5.5 t C/ha a century",2027-01-01,opened
+heckbert2012,https://onlinelibrary.wiley.com/toc/14429993/37/6,search summary: running cost about A$0.47/ha (2012); paper not opened,2027-01-01,search_only
+mla_tree,https://www.mla.com.au/contentassets/cfb3cc5328104972aa200e7dc3b7c0eb/p.psh.0823_final_report_.pdf,search summary: up to 12.9 t dry matter/ha more tree biomass in a century,2027-01-01,search_only
+cer_methods,https://cer.gov.au/schemes/australian-carbon-credit-unit-scheme/accu-scheme-methods/savanna-fire-management-methods,search summary: 2018 sequestration method closed to new projects; 2026 methods,2027-01-01,search_only
+fire_review,https://connectsci.au/wf/article/doi/10.1071/WF25246/267757,first part: no per-hectare sequestration or costs,2027-01-01,opened
+csiro2016,https://www.csiro.au/en/news/All/Articles/2016/December/savanna-carbon-emissions,HTTP 403; one figure seen only in a search summary and not used,2027-01-01,could_not_open
+dcceew2026,https://www.dcceew.gov.au/climate-change/emissions-reduction/accu-scheme/methods/savanna-fire-management-2026,HTTP 403,2027-01-01,could_not_open
+lipsett2018,https://pmc.ncbi.nlm.nih.gov/articles/PMC5993717,browser check page,2027-01-01,could_not_open
+megafauna2020,https://pleistocenepark.de/wp-content/uploads/2020/11/Pleistocene-Arctic-megafaunal-ecological-engineering-as-a-natural-climate-solution.pdf,"PDF text (author manuscript): US$383,000 per herd unit over 10 years; 5 bison and 7.5 horses per km2; 0.37 t CH4/km2/y in the supplement; 300 g C/m2/y of permafrost emissions; US$114M feasibility phase",2027-01-01,opened
+megafauna_pmc,https://pmc.ncbi.nlm.nih.gov/articles/PMC7017769,browser check page,2027-01-01,could_not_open
+windirsch2022,https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2022.893478/full,"first part: carbon in percent only, one core per site, no stock; a 2026 correction notice was not read",2027-01-01,opened
+htc_cost,https://www.mdpi.com/1996-1073/10/2/211,"search summary: about EUR 157 per t pelleted hydrochar, modeled",2027-01-01,search_only
+second_list,../coverage_e20/second/sources.csv,"study note: halophyte yield (OSTI), salt cost and grown-biomass cost (Yablonovitch and Deckman), LNG-cold capture claim",2027-01-01,opened
+study_notes,../INDEX.md,"coverage_e20, second list, expected, anoxic_e20, serpentine_e20, machines_e20, idle_lime_e20, classc_e20, pruned_e20, replication/reconcile_lowest",2027-01-01,opened
+ng2026_table3,https://connectsci.au/wf/article-split/35/6/WF26061/272655/Effects-of-fire-management-on-biomass-and-debris,"Checker: coarse dead wood 1.85, 1.51, 0.30 and litter 1.39, 0.83, 0.25 t C/ha (no fire, early, late); response ratios; no late-fire plots at the Tiwi sites",2027-01-01,opened
+decade2026,https://connectsci.au/wf/article/doi/10.1071/WF26030/279453/A-decade-of-change-fire-regime-shifts-following,"Checker: 41 projects, late fires down 71 %, 63 % more than on land outside; area burnt down 17 %; severity not measured",2027-01-01,opened
+mla_tree_read,https://www.mla.com.au/contentassets/cfb3cc5328104972aa200e7dc3b7c0eb/p.psh.0823_final_report_.pdf,"Checker: PDF text: modeled 6.3 t C/ha in the first century, 0.23 t CO2/ha/y, in the vegetation class that gains most; projects already on over 30 Mha, 69 % of the high-rainfall zone; abatement about 0.06 t/ha/y",2027-01-01,opened
+awc_cost,https://cl.globalgiving.org/pfil/54319/projdoc.pdf,"Checker: PDF text: charity states about A$0.20 a hectare a year, A$1.5 million over 7.5 Mha",2027-01-01,opened
+alfa2023_grants,https://kkt.org.au/reports/alfa_annual_report_2023.pdf,"Checker: over A$43M of grants in nine years, 32 % of it day-to-day ranger costs",2027-01-01,opened

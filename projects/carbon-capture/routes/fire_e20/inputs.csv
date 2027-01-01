@@ -1,0 +1,49 @@
+region,input,low,mode,high,favorable_end,tag_and_reason
+AU-wet,ops,0.333,0.52,0.776,0.333,"D on S: ALFA accounts, subcontracting + wages + other + depreciation, over 8.6 Mha: A$0.48/ha (year to June 2022) and A$1.12 (2023)"
+AU-wet,extra,1,1.5,2,1,D/A: ALFA says 32% of its grants pay day-to-day ranger operations (x1.4-1.5 in 2022-23); also wages paid by other programmes
+AU-wet,pay,0,0.2,0.6,0,"A: payment to landholders beyond running cost, USD/ha/y"
+AU-wet,setup,0.3,1,3,0.3,"A: consent, mapping, baseline, equipment, USD/ha once"
+AU-wet,mrv,150000,300000,1000000,150000,"A: dead-wood and tree plots, satellite, audit, USD/y per project"
+AU-wet,dom,0.7,2,5.2,5.2,"D on S/A (check): t CO2/ha final gain in dead wood and litter. Middle: response ratios of Ng 2026 give 0.56 t C (2.05 t CO2) between all-early and all-late burning; low: a third of that; high: model of Cook 2016, 85 times 0.061"
+AU-wet,tau,8,15,24,8,A on S: years for the dead-matter gain to build (Cook 2016 ratios imply up to 24)
+AU-wet,live,-0.02,0.16,0.37,0.37,"S: Murphy 2023, live trees incl. roots, woodland 5.4 t C a century (95% -0.6 to 10.2) = 0.20 t CO2/ha/y; open woodland 1.2 t C"
+AU-wet,kept,0.5,0.9,1,1,"A: share still standing at year 30 after bad fire years, cyclones, lapses"
+AU-wet,drift,0.1,0.3,0.4,0.1,"D on S (check): 2015-2024 late-season burnt area fell to 0.285 of baseline on 41 projects, and 0.37 relative to other land, so other land fell to 0.77: about 32% of the change came anyway; range A"
+AU-wet,oh,1.05,1.15,1.3,1.05,A: overhead and insurance
+AU-wet,own,0.95,0.98,0.99,0.99,"A: net of helicopter, vehicle and base emissions"
+AU-wet,chance: consent,,0.8,,,"A: traditional owners, leaseholders, other interest holders agree"
+AU-wet,chance: additional,,0.5,,,A: most of the zone enrolled within about 13 years and the 2026 method pays more; would not have been enrolled anyway; avoidance credits alone earn about A$1.74/ha against A$0.5-1.1 cost
+AU-wet,chance: real,,0.75,,,A: fire regime really shifts and the gain is real (Bowman 2024 critique; tree gain interval includes zero)
+AU-wet,"unenrolled area, Mha",,15.7,,,"S (check): 157,146 km2 of the zone's 472,000 is in no project: Queensland 9.2, Northern Territory 5.5, Western Australia 1.0 Mha"
+AU-dry,ops,0.15,0.3,0.55,0.15,"A: six tenths of the wet-zone cost, less burning per hectare"
+AU-dry,extra,1,1.5,2,1,D/A: ALFA says 32% of its grants pay day-to-day ranger operations (x1.4-1.5 in 2022-23); also wages paid by other programmes
+AU-dry,pay,0,0.2,0.6,0,"A: payment to landholders beyond running cost, USD/ha/y"
+AU-dry,setup,0.2,0.7,2,0.2,A
+AU-dry,mrv,150000,300000,1000000,150000,A
+AU-dry,dom,0.2,0.7,1.7,1.7,A: about a third of the wet zone
+AU-dry,tau,8,15,24,8,A
+AU-dry,live,-0.02,0.044,0.15,0.15,S for the mode: Murphy 2023 open woodland 1.2 t C a century (95% -1.8 to 6.6); ends A
+AU-dry,kept,0.5,0.9,1,1,"A: share still standing at year 30 after bad fire years, cyclones, lapses"
+AU-dry,drift,0.1,0.3,0.4,0.1,"D on S (check): 2015-2024 late-season burnt area fell to 0.285 of baseline on 41 projects, and 0.37 relative to other land, so other land fell to 0.77: about 32% of the change came anyway; range A"
+AU-dry,oh,1.05,1.15,1.3,1.05,A: overhead and insurance
+AU-dry,own,0.95,0.98,0.99,0.99,"A: net of helicopter, vehicle and base emissions"
+AU-dry,chance: consent,,0.7,,,A: pastoral leases and state consent
+AU-dry,chance: additional,,0.75,,,"A: weaker avoidance revenue, so less would happen anyway"
+AU-dry,chance: real,,0.6,,,A: weaker evidence in drier country
+AU-dry,"unenrolled area, Mha",,70,,,"D on S, rough: about 120 Mha of savanna less the wet zone and projects there"
+AF-miombo,ops,0.3,1,2.5,0.3,A: no fire-project cost read; protected-area management about $12.7/ha is not a fire cost
+AF-miombo,extra,1,1,1,1,inside ops
+AF-miombo,pay,0,0.2,0.6,0,"A: payment to landholders beyond running cost, USD/ha/y"
+AF-miombo,setup,1,3,8,1,A
+AF-miombo,mrv,300000,600000,2000000,300000,A: no national fire and biomass model
+AF-miombo,dom,0.5,2,5.2,5.2,A: Australian values transferred
+AF-miombo,tau,8,15,24,8,A
+AF-miombo,live,0,0.2,0.6,0.6,A: wetter woodland can gain more trees; not measured
+AF-miombo,kept,0.3,0.7,1,1,A
+AF-miombo,drift,0,0.1,0.3,0,A: no comparison read
+AF-miombo,oh,1.05,1.15,1.3,1.05,A: overhead and insurance
+AF-miombo,own,0.95,0.98,0.99,0.99,"A: net of helicopter, vehicle and base emissions"
+AF-miombo,chance: consent,,0.6,,,A: government and community agreement
+AF-miombo,chance: additional,,0.85,,,A: little paid early burning exists there
+AF-miombo,chance: real,,0.45,,,A: transfer: people already burn early in places; methane may rise (Laris 2021); no paired stock trial read
+AF-miombo,"unenrolled area, Mha",,,,,not established: no eligible area read

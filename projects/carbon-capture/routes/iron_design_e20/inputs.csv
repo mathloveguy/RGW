@@ -1,0 +1,59 @@
+site,input,kind,low_or_median,mode_or_p5,high_or_p95,tag,reason
+all sites,bloom,log,9.7,6.0,15.6,S,"added carbon fixed, t C/km2 a season: seven experiments, median 9.7, 6.9-15.6 (deBaar05 via iron note)"
+all sites,export,tri,0.1,0.28,0.5,S,"share of added bloom carbon leaving 100 m: natural median .28 (Bach23); Ward25 .25, .10-.50; EIFEX (about half) is the top end. Restored by the checker"
+all sites,n2o,tri,0.02,0.05,0.13,S,"N2O offset per carbon exported (Ward25 .02-.075; 9-13 % in models, Law08/Jin03 via iron note)"
+all sites,rob,tri,0.02,0.07,0.25,S,"nutrient robbing downstream, share of carbon kept (Ward25 .07, .05-.25)"
+all sites,cfe,log,5000,2500,10000,S,"mol C fixed per mol Fe added: 4,347 Antarctic, 5,620 all, 16,595 best (deBaar05 via iron note)"
+all sites,lane,tri,1.5,3.0,5.0,A,km between ship tracks that still fills the patch; 5 is Ward25's design
+all sites,doses,tri,1.0,2.0,3.0,A,"passes a season; experiments used 1-4, Ward25 3"
+all sites,shipday,tri,25000.0,42000.0,75000.0,D on S,"USD a day at sea: own 1,500 t tanker (7 million), 22 crew paid all year at 88,000 (Ward25) over one 75-day season, 10 t fuel: about 38-41,000; Ward25 charters its research ship at 50,000. Restored by the checker"
+all sites,fe_usd,tri,1000,1750,3500,S,"USD per t Fe delivered to port; 350/t heptahydrate at 20 % Fe (Ward25), to 650"
+all sites,permit,tri,1000000.0,3000000.0,8000000.0,A,"yearly permits, ecology watch, liability cover"
+all sites,registry,tri,1.0,1.5,3.0,N,"registry and audit, USD/t (verification note)"
+all sites,legal,tri,1000000.0,2000000.0,5000000.0,A,step 1: ask whether anything beyond research could be allowed
+all sites,early,tri,0.2,0.4,0.6,N,chance step 1 leaves the door open (same as the basin note)
+all sites,err,log,1.0,0.45,2.2,A,trial's estimate of net removal / truth
+aerosol,useful,tri,0.2,0.4,0.7,A,share of plume iron landing where iron is short
+aerosol,sol_cfe,log,5000,1670,15000,N,mol C exported per mol Fe landed (expected note)
+aerosol,aero_fe,tri,2000,4000,9000,A,"USD per t Fe as chloride, spray plant running cost in it"
+ross,stay,tri,0.05,0.45,0.95,A on S,"stay: model keeps 88 % of year-10 uptake at year 100 (Sarmiento10 10x), Amundsen trap caught 1/10-1/5 of 100 m export at 350 m (Ducklow15, U); refill: Bach23 .5-1"
+ross,refill,tri,0.5,0.9,1.0,A on S,"stay: model keeps 88 % of year-10 uptake at year 100 (Sarmiento10 10x), Amundsen trap caught 1/10-1/5 of 100 m export at 350 m (Ducklow15, U); refill: Bach23 .5-1"
+ross,keep,tri,0.05,0.25,0.6,A,"share of the 100-year carbon still held at 1,000 years"
+ross,allow,tri,0.01,0.04,0.12,A,chance that commercial use is ever allowed there
+ross,mrv,tri,5000000.0,9000000.0,20000000.0,A,"yearly monitoring, USD (100,000 km2; grows with root of area)"
+ross,trial,tri,40000000.0,75000000.0,200000000.0,A,"1,000 km2 trial, USD; ExOIS plan 160 million"
+ross,sinks,fixed,0.45,,,A,chance added carbon leaves the surface and stays down
+ross,sens,fixed,0.85,,,A,trial says go when it works
+ross,false,fixed,0.15,,,A,trial says go when it does not
+ross,mob,fixed,18.0,,,A,days to and from the site per ship
+ross,season,fixed,45.0,,,A,working days
+acc,stay,tri,0.1,0.3,0.55,A on S,"stay: sibling range, .38 in Oschlies10; model keeps 37 % of year-10 uptake at year 100 (Sarmiento10 10x)"
+acc,keep,tri,0.02,0.15,0.4,A,"share of the 100-year carbon still held at 1,000 years"
+acc,allow,tri,0.03,0.1,0.25,A,chance that commercial use is ever allowed there
+acc,mrv,tri,6000000.0,11000000.0,25000000.0,A,"yearly monitoring, USD (100,000 km2; grows with root of area)"
+acc,trial,tri,30000000.0,60000000.0,160000000.0,A,"1,000 km2 trial, USD; ExOIS plan 160 million"
+acc,sinks,fixed,0.35,,,A,chance added carbon leaves the surface and stays down
+acc,sens,fixed,0.85,,,A,trial says go when it works
+acc,false,fixed,0.15,,,A,trial says go when it does not
+acc,mob,fixed,12.0,,,A,days to and from the site per ship
+acc,season,fixed,75.0,,,A,working days
+papa,stay,tri,0.02,0.15,0.35,A on S,stay: model keeps 18 % of year-10 uptake at year 100 (Sarmiento10 10x); SERIES export respired within the surface layer (Yoon18)
+papa,keep,tri,0.02,0.15,0.4,A,"share of the 100-year carbon still held at 1,000 years"
+papa,allow,tri,0.03,0.1,0.25,A,chance that commercial use is ever allowed there
+papa,mrv,tri,5000000.0,9000000.0,20000000.0,A,"yearly monitoring, USD (100,000 km2; grows with root of area)"
+papa,trial,tri,20000000.0,45000000.0,160000000.0,A,"1,000 km2 trial, USD; ExOIS plan 160 million"
+papa,sinks,fixed,0.2,,,A,chance added carbon leaves the surface and stays down
+papa,sens,fixed,0.85,,,A,trial says go when it works
+papa,false,fixed,0.15,,,A,trial says go when it does not
+papa,mob,fixed,6.0,,,A,days to and from the site per ship
+papa,season,fixed,90.0,,,A,working days
+aerosol,stay,tri,0.1,0.3,0.55,A on S,as acc; a plume too thin to see makes the trial weaker and dearer (A)
+aerosol,keep,tri,0.02,0.15,0.4,A,"share of the 100-year carbon still held at 1,000 years"
+aerosol,allow,tri,0.02,0.07,0.2,A,chance that commercial use is ever allowed there
+aerosol,mrv,tri,6000000.0,14000000.0,32000000.0,A,"yearly monitoring, USD (100,000 km2; grows with root of area)"
+aerosol,trial,tri,50000000.0,100000000.0,250000000.0,A,"1,000 km2 trial, USD; ExOIS plan 160 million"
+aerosol,sinks,fixed,0.3,,,A,chance added carbon leaves the surface and stays down
+aerosol,sens,fixed,0.6,,,A,trial says go when it works
+aerosol,false,fixed,0.35,,,A,trial says go when it does not
+aerosol,mob,fixed,12.0,,,A,days to and from the site per ship
+aerosol,season,fixed,120.0,,,A,working days

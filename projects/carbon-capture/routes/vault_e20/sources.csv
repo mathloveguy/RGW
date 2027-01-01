@@ -1,0 +1,21 @@
+key,url,what_was_read,date_opened,status
+isometric_burial,https://registry.isometric.com/module/subsurface-biomass-storage,dry to about 10 % water (CO2 production inhibited below 12 %); synthetic liner required; 50 years monitoring after closure; no durability figure claimed; page read through a fetch summary; checker: only a dedicated burial site is listed as eligible; cap needs a geomembrane plus 24 inches of compacted earth,2027-01-01,opened
+abakaliki_allafrica,https://allafrica.com/stories/202604220323.html,22 April 2026: long accumulated pile of rice husk at Abakaliki rice mill; burning not mentioned; page read through a fetch summary,2027-01-01,opened
+abakaliki_search,https://phd-dissertations.unizik.edu.ng/repos/81131788250_163886212265.pdf,search summary only: husk in Ebonyi incinerated or dumped; not opened,2027-01-01,search_snippet_only
+unido_ebonyi,https://downloads.unido.org/ot/47/39/4739041/THOMAS_ENE_RRE_NIR_2012_100260.pdf,fetched but text not readable; only a search summary: husk dumped without use,2027-01-01,could_not_open
+trustradio,https://trustradio.com.ng/en/ebonyi-from-rice-husk-to-electricity,page held no article; search summary only: heaps preserved since the 1960s,2027-01-01,search_snippet_only
+lambayeque_thesis_1,https://repositorio.usat.edu.pe/bitstreams/5e087e97-bcf1-4c67-b38b-a603c1d8e5db/download,"HTTP 503; search summary only: 78,391 t husk in 2022, much of it incinerated, some sold; checker: HTTP 503 again",2027-01-01,could_not_open
+lambayeque_thesis_2,https://repositorio.usat.edu.pe/bitstreams/c89c1119-077e-4828-97be-23989be9b238/download,HTTP 503; search summary only: husk sold at about S/0.16 per kg (which thesis in the search list says this was not confirmed); checker: HTTP 503 again,2027-01-01,could_not_open
+senamhi_2017,https://www.senamhi.gob.pe/load/file/02231SENA-10.pdf,search summary only: station maximum near 700 mm in Lambayeque January-March 2017,2027-01-01,search_snippet_only
+chiclayo_climate,https://climatestotravel.com/climate/peru/chiclayo,checker opened: about 25 mm rain a year; 240 mm in 1982-83 and 455 mm in 1997-98,2027-01-01,opened
+husk_properties,https://www.osti.gov/biblio/562296,"search summary only: husk moisture about 9-10 %, loose density 86-114 kg/m3, ash 15-25 %; carbon about 55 % ash-free (BioResources 2019)",2027-01-01,search_snippet_only
+husk_bmp,https://core.ac.uk/download/201868629.pdf,"search summary only: raw rice husk about 32 mL CH4 per g volatile solids, second-hand",2027-01-01,search_snippet_only
+husk_soil,https://pmc.ncbi.nlm.nih.gov/articles/PMC8748449,"search summary only: rice husk in wet aerobic soil decays within months to years; no dry-store rate found; checker: bot check, could not open",2027-01-01,could_not_open
+caral,https://pubmed.ncbi.nlm.nih.gov/11326098/,search summary only: reed bags dated about 2600 BC survive at Caral on the Peruvian coast,2027-01-01,search_snippet_only
+kumasi_ghanaweb,https://www.ghanaweb.com/GhanaHomePage/regional/KMA-to-recycle-saw-dust-into-fertilizer-180656,"bot check on fetch; search summary only: 2010, Sokoban wood village 100-150 t sawdust a day, incinerator built",2027-01-01,could_not_open
+geomembrane_prices,https://www.bpmgeosynthetics.com/what-is-hdpe-membrane-price,"search summary only: vendor claims, about $5-16 per m2 installed",2027-01-01,search_snippet_only
+redteam,../redteam/redteam.py,slash model imported,2027-01-01,opened
+replication_biomass,../replication/biomass/README.md,"wang2016 branch decay, oxidation 36 %, US composite cap $33.6/m2",2027-01-01,opened
+lambayeque_thesis_3,https://repositorio.usat.edu.pe/bitstreams/4ecdc174-33fa-45ee-bfbf-e62161c771ed/download,checker: HTTP 503,2027-01-01,could_not_open
+husk_price_search,web search summary of USAT theses,checker: search summary only: Nuevo Horizonte mill quotes S/150-500 a tonne by season; the extract does not say which thesis page,2027-01-01,search_snippet_only
+wfp_rice_chain,https://docs.wfp.org/api/documents/WFP-0000148860/download,"checker: rice value chain in Lambayeque, 2022; a text search found nothing on husk use or price",2027-01-01,opened

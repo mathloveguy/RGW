@@ -1,0 +1,28 @@
+site,variant,expected_usd_per_net_t
+lambayeque_desert_husk,headline,128.0
+abakaliki_husk,headline,203.0
+kumasi_sawdust,headline,120.0
+lambayeque_desert_husk,"cover only, no base liner",118.0
+abakaliki_husk,"cover only, no base liner",168.0
+kumasi_sawdust,"cover only, no base liner",115.0
+lambayeque_desert_husk,permit certain,127.0
+abakaliki_husk,permit certain,195.0
+kumasi_sawdust,permit certain,118.0
+lambayeque_desert_husk,cell never gets wet,117.0
+abakaliki_husk,cell never gets wet,145.0
+kumasi_sawdust,cell never gets wet,120.0
+lambayeque_desert_husk,husk free and all truly burned otherwise (needs evidence),53.6
+lambayeque_desert_husk,"husk free, truly burned, permit certain (needs evidence)",52.6
+lambayeque_desert_husk,husk free,59.9
+lambayeque_desert_husk,husk at the quoted market price,141.0
+lambayeque_desert_husk,"husk price as first written (0, 10, 43)",93.0
+lambayeque_desert_husk,all husk truly burned otherwise,114.0
+lambayeque_desert_husk,all husk only heaped otherwise,181.0
+lambayeque_desert_husk,no methane oxidised in the cover,154.0
+lambayeque_desert_husk,carbon loss at Puro's 8.8 % default,190.0
+abakaliki_husk,no methane oxidised in the cover,447.0
+abakaliki_husk,carbon loss at Puro's 8.8 % default,294.0
+kumasi_sawdust,no methane oxidised in the cover,1440.0
+kumasi_sawdust,carbon loss at Puro's 8.8 % default,70.7
+lambayeque_desert_husk,10000 t a year,148.0
+lambayeque_desert_husk,78000 t a year,122.0

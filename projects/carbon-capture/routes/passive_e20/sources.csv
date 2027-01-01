@@ -1,0 +1,22 @@
+key,url,what_was_read,date_opened,status
+kim2025,https://groups.google.com/g/CarbonDioxideRemoval/c/IVvrqx7-rC8,"repost of the abstract of Kim et al. 2025 (evaporative carbonate crystallization): flux, 25 days and seven cycles, 42 % and 32 % projected savings",2027-01-01,opened (abstract repost only)
+wedac,https://www.osti.gov/servlets/purl/2998334,"Georgia Tech final report on wind-fed amine fibres: 15 GJ/t measured, 7.2 GJ/t modeled, $231.8 and $191.0 per t, cost shares",2027-01-01,opened
+pond,https://arxiv.org/pdf/2508.02650,"Flory et al. preprint, passive moisture-swing pond: abstract, Tables S5, S8, S9",2027-01-01,opened
+vms,https://arxiv.org/pdf/2606.26438,"Sinyangwe et al. preprint, vacuum moisture swing: abstract (productivity, electricity, water)",2027-01-01,opened
+curtail,https://vbn.aau.dk/ws/files/828142804/1-s2.0-S0196890426002542-main.pdf,"Pujol and Pedersen 2026, curtailed wind: capacity factor 0.47 and 0.90, 2050 costs 400 and 220 EUR/t, Tables 2 and 5",2027-01-01,opened
+almajed,https://www.colorado.edu/rasei/2026/05/14/capture-carbon-environment-we-need-first-decarbonize-grid,"university news page on a Joule 2026 paper: about $470/t for hydroxide air capture with membrane cells",2027-01-01,opened (paper itself not read)
+sager,https://groups.google.com/g/carbondioxideremoval/c/-O90Dcj0ySs,"repost of the abstract of Sager et al. 2025, German cooling towers: 174.39 EUR/t, 2.3 Mt/y",2027-01-01,opened (abstract repost only)
+mcmaster,https://experts.mcmaster.ca/scholarly-works/3566770,"abstract, membrane-cell ocean alkalinity plant: $848-1,076/t, $394/t with improvements",2027-01-01,opened (abstract)
+kikuchi,https://www.frontiersin.org/articles/10.3389/fenvs.2023.1138007/full,"bicarbonate and basalt at 200-300 C: calcite formed, sodium minerals formed, pH 8.2 to 8.5",2027-01-01,opened
+ornl_tower,https://www.energy.gov/sites/default/files/2024-11/bto-peer-2024-3227618-commercial-space-cooling-direct-air-capture-system-kowalski.pdf,prototype cooling tower: about 50 ppm CO2 drop,2027-01-01,search excerpt only
+hvac_models,https://netl.doe.gov/sites/default/files/netl-file/21DAC_Nawaz.pdf,"building ventilation: $94-232/t preliminary; other excerpts EUR 280/t and $202/t",2027-01-01,search excerpt only
+minefan,https://stacks.cdc.gov/view/cdc/8793/cdc_8793_DS1.pdf,"one coal-mine main fan, 118 m3/s; the search result did not say clearly which listed NIOSH file holds the figure",2027-01-01,search excerpt only
+caustic,https://www.intratec.us/solutions/primary-commodity-prices/commodity/caustic-soda-prices,"caustic soda $259-400/t by region, May 2026; US assessments up to about $550/t",2027-01-01,search excerpt only
+electro_tea,https://pmc.ncbi.nlm.nih.gov/articles/PMC11331561/,"electrochemical steps in air capture, cost analysis",2027-01-01,could_not_open (browser check)
+ocean_rsc,https://pubs.rsc.org/en/content/articlehtml/2022/ee/d1ee01532j,"electrochemical ocean route, $93-250/t in the excerpt; not used",2027-01-01,could_not_open (403)
+solar_cell,https://pubs.rsc.org/en/content/articlepdf/2026/el/d6el00018e,"solar-driven membrane cells, about $330/t at $50/MWh and $100/m2 in the excerpt",2027-01-01,could_not_open (403)
+geotower,https://chemrxiv.org/engage/chemrxiv/article-details/6448069de4bbbe4bbf3d8191,"geothermal cooling towers, about $100/t of capture in the excerpt",2027-01-01,could_not_open (403)
+minefan_cdc,https://cdc.gov/NIOSH/mining/UserFiles/works/pdfs/mtvol.pdf,mine ventilation paper,2027-01-01,could_not_open (404)
+pond_check,https://arxiv.org/pdf/2508.02650,"checker: text of the PDF; best case $66/t, aspirational $160/t, practical $950/t at 15 MPa; Tables S1, S5, S7, S8, S9",2027-01-01,opened
+vms_check,https://arxiv.org/abs/2606.26438,"checker: abstract figures 0.2-0.6 kg/kg/day, 1-15 MJ/kg, 1.4-3.5 kg water/kg confirmed",2027-01-01,opened (abstract)
+siblings,../machines_e20/README.md; ../buydown_e20/README.md; ../replication/reconcile_machine/README.md; ../replication/reconcile_lowest/README.md; ../replication/looping/README.md; ../levers/contactor/README.md; ../levers/regeneration/README.md; ../cycle/README.md; ../hybrids/README.md,"line items and ranges reused, tagged N",2027-01-01,sibling notes

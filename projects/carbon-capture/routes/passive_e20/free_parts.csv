@@ -1,0 +1,6 @@
+"reference mature plant, expected cost with one part free",usd_per_net_t
+reference as modeled,292
+air contactor free and no power for air,222
+"rest of the capture plant free, gas still bought",146
+rest of the capture plant and its gas free,122
+"all of these free: compress, store and monitor only",53.6

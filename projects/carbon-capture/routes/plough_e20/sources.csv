@@ -1,0 +1,32 @@
+key,url,what_was_read,date_opened,status
+loges2024,https://edepot.wur.nl/653474,"Loges et al. 2024, Soil and Tillage Research 240:106076: abstract, conclusions, SOC table; ploughing to 30 cm did not raise SOC over permanent grass",2027-01-01,opened
+calvelo2018,https://fokabs.com/evidence-for-soil-carbon-enhancement-through-deeper-ploughing-at-pasture-renovation-on-a-typic-fragiaqualf/,"Second-hand page for Soil Research 56:182: 13.9 t C/ha after 4 y, 25 cm, one silt loam, may be temporary",2027-01-01,opened
+alcantara2017,https://doi.org/10.1038/s41598-017-05501-y,"Full text through PubMed Central: 105 v 92 t C/ha, forest no gain, topsoil 57 v 64",2027-01-01,opened
+alcantara2016,https://doi.org/10.1111/gcb.13289,"Abstract (PubMed): 42 % more SOC after 45 y; 56 % of buried SOC preserved in loams; sandy buried topsoil mineralises slower",2027-01-01,opened
+lawrencesmith2021,https://doi.org/10.1111/gcb.15561,"Abstract (PubMed): modelled 7.3-12.7 t C/ha in 20 y; 2.0-2.6 Mha",2027-01-01,opened
+madigan2022,https://doi.org/10.1016/j.scitotenv.2021.150342,"Abstract (PubMed): Irish review; tested only in New Zealand at that date",2027-01-01,opened
+schiedung2019,https://doi.org/10.1111/gcb.14588,"Full text through PubMed Central: 179 t C/ha difference, topsoil 97 v 119, 900 L diesel, cattle gases",2027-01-01,opened
+schiedung_corr,https://doi.org/10.1111/gcb.15536,"Correction of 2021; no text supplied",2027-01-01,could_not_open
+nzagrc2015,https://www.nzagrc.org.nz/assets/Publications/NZAGRC-Report-Soil-inversion-for-enhanced-C-storage.pdf,"2015 report (publicly posted, marked confidential to NZAGRC): costs NZD 145, 395, 135; nutrients NZD 160 per t C; renewal rates",2027-01-01,opened
+gra2020,https://globalresearchalliance.org/wp-content/uploads/2020/11/Full-Inversion-Tillage-Pasturre-Renewal-.pdf,"Project summary: extra cost offset by more dry matter against unrenewed pasture; lower N2O in winter-spring",2027-01-01,opened
+teagasc,https://teagasc.ie/wp-content/uploads/media/website/publications/2021/SOW14-GPLER-SP23-PFR-MB---Accelerated-soil-C-sequestration-through-targeted-use-of-full-inversion-tillage-when-renewing-permanent-pastures-and-grasslands.pdf,"Irish lysimeter report: first-cut biomass lower after ploughing",2027-01-01,opened
+naac2026,https://www.fwi.co.uk/machinery/naac-contractor-price-guide-2026-27,"UK contractor prices: deep ploughing over 30 cm GBP 103.72/ha",2027-01-01,opened
+boerderij,https://www.boerderij.nl/Akkerbouw/Achtergrond/2019/4/Betere-start-en-makkelijker-oogsten-419120E/,"About EUR 500/ha by contractor, 250 self-done: search summary only; page returned 403",2027-01-01,could_not_open
+forest_prep,https://www.buko-fwz.de/fileadmin/Projekte/2021/Buko/T2_ZukowskiA_und_E_FBG21_2.pdf,"Search summary: forest full inversion, deep plough and grubber EUR 1,200/ha together; not opened",2027-01-01,could_not_open
+schneider2017,https://www.openagrar.de/receive/openagrar_mods_00028573,"Deep tillage and yield: +6 % mean, about 40 % losses; search summary only",2027-01-01,could_not_open
+nds_grass,https://www.sla.niedersachsen.de/download/204167,"Lower Saxony grassland breaking rules: search summary only",2027-01-01,could_not_open
+amanor2025,https://www.tandfonline.com/doi/full/10.1080/00288233.2024.2371113,"403",2027-01-01,could_not_open
+alcantara_core,https://core.ac.uk/download/269292845.pdf,"403",2027-01-01,could_not_open
+pmc_page,https://pmc.ncbi.nlm.nih.gov/articles/PMC5511150/,"Browser check page; read instead through the PubMed connector",2027-01-01,could_not_open
+don2020,https://massey.ac.nz/%7Eflrc/workshops/20/Manuscripts/Paper_Don_2020.pdf,"No answer",2027-01-01,could_not_open
+lawrencesmith2020,https://massey.ac.nz/%7Eflrc/workshops/20/Manuscripts/Paper_Lawrence-Smith_2020.pdf,"No answer",2027-01-01,could_not_open
+kirschbaum2020,https://massey.ac.nz/%7Eflrc/workshops/20/Manuscripts/Paper_Kirschbaum_2020.pdf,"No answer",2027-01-01,could_not_open
+calvelo2019,https://massey.ac.nz/%7Eflrc/workshops/19/Manuscripts/Paper_Calvelo_2019.pdf,"No answer",2027-01-01,could_not_open
+mro_massey,https://mro.massey.ac.nz/items/9c2967f6-881f-4354-bd20-b9a1e6b615cc,"No answer",2027-01-01,could_not_open
+calvelo2022,https://www.ag-emissions.nz/publications/spring-pasture-renewal-involving-full-inversion-tillage-and-a-summer-crop/,"Citation only, no numbers",2027-01-01,opened
+mpi30173,https://www.mpi.govt.nz/dmsdocument/30173/direct,"Only a heading returned; 7-9 % gain after 2 y seen in search summary",2027-01-01,could_not_open
+nffza_coverage,https://c.pool.nzffa.org.nz/farm-forestry-model/tree-grower-articles/august-2016/arahura-valley---where-the-soil-may-bring-you-to-tears/,"Flipping price as used by coverage_e20; not reopened here",,not_reopened
+soil_sampling,https://www.farmingahead.com.au/research-reports/special-report/1404271/indicative-costs-projects-related-soil-carbon,"Australian Farm Institute workbook: 40 a field sample, 30 a test; search summary only",2027-01-01,could_not_open
+thuenen_factsheet,https://humus-klima-netz.de/wp-content/uploads/2023/06/HumusKlimaNetz_Massnahmen-Steckbriefe_komplett.pdf,"Checker: pages 35-36, deep ploughing of sandy soils, at least 60 cm: 1-3 t C/ha a year for 20 years (own conversion of Alcantara 2016); expensive, compensation by individual quotation; no extra nitrous oxide expected; not reversible",2027-01-01,opened
+egu2014,https://opac.geologie.ac.at/ais312/dokumente/EGU/EGU2014-10748.pdf,"Checker: first field, loess near Salzgitter: 82.5 against 65.9 t C/ha",2027-01-01,opened
+alcantara_thesis,https://www.thuenen.de/en/institutes/climate-smart-agriculture/service/completed-doctorates/viridiana-alcantara-cervantes,Checker: search summary only: 42 +/- 18 % more carbon to 100 cm,2027-01-01,could_not_open

@@ -1,5 +1,7 @@
 # Which route has an expected cost of $20 or less?
 
+> **Later findings (1 January 2027):** ocean iron designed with refusal and a trial counted is expected at about $168, not $140 with 6% of draws at or below $20 ([iron design note](../iron_design_e20/README.md)); dry-stored mill residue, $120-203 in paper cases with durability unproven, is no cheaper than buried slash ([vault note](../vault_e20/README.md)).
+>
 > **1 January 2027, later finding:** several figures here moved: Rosignano $605 not $497; ethanol about $75 at the best documented plant; forest $77 Acre and $29 modeled land; capture machines $916 (first plant) ([consent note](../consent_e20/README.md); [hub study](../hub_e20/README.md); [standing note](../standing_e20/README.md); [machine note](../machines_e20/README.md)). Details are in dated lines at the end of this note.
 >
 > **Later findings (1 January 2027):** Magadi soda brine, pruned here without a full estimate, is now estimated: expected about $560 a net tonne ($420-590), floor $38; the verdict does not change ([Magadi note](../magadi_e20/README.md)).

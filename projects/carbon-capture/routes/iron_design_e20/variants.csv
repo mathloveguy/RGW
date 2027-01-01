@@ -1,0 +1,115 @@
+site,case,expected_usd_per_net_t,expected_net_t_per_y,draws_le_20,draws_le_50
+ross,headline,651,6350,0.00%,0.05%
+ross,"eased inputs: export .15/.35/.60, ship day 18/28/50 thousand (author's second run)",505,7990,0.00%,0.17%
+ross,"trial cannot see retention, robbing or N2O",654,6350,0.00%,0.05%
+ross,share still out of the air at 100 years 15 % (Ward25),5120,785,0.00%,0.00%
+ross,"four times the area, monitoring in step with area",244,25400,0.00%,0.14%
+ross,permission chance 2%,1620,2240,0.00%,0.02%
+ross,permission chance 5%,723,5590,0.00%,0.04%
+ross,permission chance 10%,423,11200,0.00%,0.09%
+ross,permission chance 25%,244,28000,0.00%,0.21%
+ross,permission chance 50%,198,55900,0.00%,0.43%
+ross,trial paid by science budgets,124,6350,0.00%,0.12%
+ross,aircraft: ship line 35 % lower (Emerson24 abstract),633,6350,0.00%,0.08%
+ross,monitoring free,605,6350,0.00%,0.21%
+ross,"monitoring at research grade, x3",744,6350,0.00%,0.00%
+ross,double area,366,12700,0.00%,0.15%
+ross,four times the area,220,25400,0.00%,0.28%
+ross,"trial money charged at 14 % a year (five-year wait, 20-year life)",1110,6350,0.00%,0.02%
+ross,"four times the area, allowed for certain, trial paid by science budgets",88.6,448000,0.11%,6.22%
+ross,monitoring cost grows in step with area,651,6350,0.00%,0.05%
+ross,"iron, ships and fuel free (passing vessels; none pass there)",572,6560,0.01%,0.33%
+ross,perfect trial,565,7490,0.00%,0.06%
+ross,"perfect trial, allowed for certain",178,132000,0.00%,1.00%
+ross,chartered ships: ship line x1.6,683,6350,0.00%,0.02%
+ross,chance of sinking 20 %,1330,2810,0.00%,0.02%
+ross,chance of sinking 70 %,458,9900,0.00%,0.08%
+ross,trial tells nothing about sinking,1060,3710,0.00%,0.03%
+ross,no gate: run wherever allowed,742,7190,0.00%,0.06%
+ross,stay: worst fifth,1950,2100,0.00%,0.00%
+ross,stay: best fifth,384,10800,0.00%,0.19%
+ross,export: worst fifth,1080,3810,0.00%,0.00%
+ross,export: best fifth,462,8970,0.00%,0.15%
+ross,bloom: worst fifth,1020,4020,0.00%,0.00%
+ross,bloom: best fifth,449,9310,0.00%,0.16%
+ross,n2o: best fifth,589,7050,0.00%,0.06%
+ross,n2o: worst fifth,745,5530,0.00%,0.03%
+ross,mrv: best fifth,635,6350,0.00%,0.08%
+ross,mrv: worst fifth,671,6350,0.00%,0.02%
+ross,trial: best fifth,450,6350,0.00%,0.07%
+ross,trial: worst fifth,901,6350,0.00%,0.03%
+ross,shipday: best fifth,636,6350,0.00%,0.07%
+ross,shipday: worst fifth,669,6350,0.00%,0.03%
+ross,lane: worst fifth,678,6280,0.00%,0.03%
+ross,lane: best fifth,633,6410,0.00%,0.07%
+ross,doses: best fifth,633,6410,0.00%,0.07%
+ross,doses: worst fifth,671,6300,0.00%,0.03%
+ross,allow: worst fifth,1230,3040,0.00%,0.02%
+ross,allow: best fifth,449,10300,0.00%,0.08%
+ross,cfe: worst fifth,661,6340,0.00%,0.03%
+ross,cfe: best fifth,646,6360,0.00%,0.06%
+ross,rob: best fifth,599,6920,0.00%,0.07%
+ross,rob: worst fifth,731,5660,0.00%,0.03%
+ross,early: worst fifth,508,6350,0.00%,0.05%
+ross,early: best fifth,795,6350,0.00%,0.05%
+ross,permit: best fifth,645,6350,0.00%,0.06%
+ross,permit: worst fifth,659,6350,0.00%,0.04%
+ross,"allowed, sinks, stay and export in best fifths",64.2,597000,0.04%,21.07%
+ross,"allowed, sinks, stay in best fifth",89.7,424000,0.01%,7.34%
+acc,headline,168,40100,0.00%,0.24%
+acc,"eased inputs: export .15/.35/.60, ship day 18/28/50 thousand (author's second run)",121,48200,0.01%,0.76%
+acc,"trial cannot see retention, robbing or N2O",174,41100,0.00%,0.23%
+acc,share still out of the air at 100 years 15 % (Ward25),695,6520,0.00%,0.00%
+acc,"four times the area, monitoring in step with area",149,152000,0.00%,0.08%
+acc,permission chance 2%,526,6360,0.00%,0.04%
+acc,permission chance 5%,271,15900,0.00%,0.09%
+acc,permission chance 10%,186,31800,0.00%,0.19%
+acc,permission chance 25%,135,79500,0.00%,0.46%
+acc,permission chance 50%,122,159000,0.00%,0.93%
+acc,trial paid by science budgets,101,40100,0.00%,0.30%
+acc,aircraft: ship line 35 % lower (Emerson24 abstract),150,41000,0.00%,0.44%
+acc,monitoring free,137,41400,0.01%,0.77%
+acc,"monitoring at research grade, x3",226,36000,0.00%,0.02%
+acc,double area,124,81300,0.00%,0.40%
+acc,four times the area,100,164000,0.01%,0.56%
+acc,"trial money charged at 14 % a year (five-year wait, 20-year life)",227,40100,0.00%,0.19%
+acc,"four times the area, allowed for certain, trial paid by science budgets",83.9,1300000,0.05%,4.70%
+acc,monitoring cost grows in step with area,205,37800,0.00%,0.06%
+acc,"iron, ships and fuel free (passing vessels; none pass there)",101,43700,0.26%,2.04%
+acc,perfect trial,149,47400,0.00%,0.28%
+acc,"perfect trial, allowed for certain",109,375000,0.00%,2.19%
+acc,chartered ships: ship line x1.6,197,38200,0.00%,0.08%
+acc,chance of sinking 20 %,230,22900,0.00%,0.13%
+acc,chance of sinking 70 %,127,80400,0.00%,0.47%
+acc,trial tells nothing about sinking,260,23300,0.00%,0.14%
+acc,no gate: run wherever allowed,370,46700,0.00%,0.28%
+acc,stay: worst fifth,377,14500,0.00%,0.00%
+acc,stay: best fifth,111,66000,0.00%,0.75%
+acc,export: worst fifth,282,21600,0.00%,0.01%
+acc,export: best fifth,122,58900,0.00%,0.63%
+acc,bloom: worst fifth,258,23500,0.00%,0.02%
+acc,bloom: best fifth,122,60700,0.00%,0.62%
+acc,n2o: best fifth,150,46700,0.00%,0.33%
+acc,n2o: worst fifth,198,32300,0.00%,0.14%
+acc,mrv: best fifth,157,40700,0.00%,0.36%
+acc,mrv: worst fifth,181,39400,0.00%,0.13%
+acc,trial: best fifth,142,40100,0.00%,0.26%
+acc,trial: worst fifth,200,40100,0.00%,0.21%
+acc,shipday: best fifth,154,40900,0.00%,0.38%
+acc,shipday: worst fifth,185,39200,0.00%,0.12%
+acc,lane: worst fifth,188,38500,0.00%,0.11%
+acc,lane: best fifth,154,41300,0.00%,0.36%
+acc,doses: best fifth,154,41200,0.00%,0.37%
+acc,doses: worst fifth,183,38900,0.00%,0.14%
+acc,allow: worst fifth,228,21300,0.00%,0.12%
+acc,allow: best fifth,144,62200,0.00%,0.36%
+acc,cfe: worst fifth,179,39500,0.00%,0.13%
+acc,cfe: best fifth,161,40500,0.00%,0.32%
+acc,rob: best fifth,155,44400,0.00%,0.32%
+acc,rob: worst fifth,189,34900,0.00%,0.15%
+acc,early: worst fifth,150,40100,0.00%,0.24%
+acc,early: best fifth,186,40100,0.00%,0.24%
+acc,permit: best fifth,166,40200,0.00%,0.25%
+acc,permit: worst fifth,170,40000,0.00%,0.21%
+acc,"allowed, sinks, stay and export in best fifths",50.1,2130000,0.25%,40.83%
+acc,"allowed, sinks, stay in best fifth",69.1,1490000,0.06%,17.06%

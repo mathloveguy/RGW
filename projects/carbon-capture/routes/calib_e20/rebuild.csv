@@ -1,0 +1,13 @@
+project,size,reading,net_t_per_y,usd_per_net_t,p10,median,p90,alkali,crew,upkeep and site,overhead,monitoring,registry and verifier,capital,studies and permits
+Halifax,"2024 as run, 1,103 t feed",credited,975,1300,1150,1300,1460,347,180,56.7,110,369,30,36.1,175
+Halifax,"2024 as run, 1,103 t feed",expected,785,1490,1170,1350,3240,392,203,64.1,124,417,30.3,44.8,217
+Halifax,"2024 as run, 1,103 t feed","study's model, permit held, works",799,2900,,,,645,971,73,301,552,in monitoring,151
+Halifax,"2024 as run, 1,103 t feed","study's model, permit held, expected",628,3410,,,,,,,,,,
+Halifax,"10,000 t feed a year",credited,8830,588,491,589,686,347,59.8,23.5,26.4,72.2,25,14.9,19.3
+Halifax,"10,000 t feed a year",expected,7120,666,503,616,1420,392,67.5,26.5,29.8,81.6,25.8,18.5,23.9
+Halifax,"10,000 t feed a year","study's model, permit held, works",7240,1230,,,,645,322,30.2,77.4,73.6,in monitoring,62.4
+Halifax,"10,000 t feed a year","study's model, permit held, expected",5690,1440,,,,,,,,,,
+Halifax,contract size,credited,23000,484,390,486,578,347,37,16,14.5,35.5,16.7,10.2,7.38
+Halifax,contract size,expected,18600,548,401,509,1170,392,41.8,18.1,16.4,40.1,17.6,12.6,9.17
+Halifax,contract size,"study's model, permit held, works",18900,1000,,,,645,200,20.6,46.2,39.9,in monitoring,42.5
+Halifax,contract size,"study's model, permit held, expected",14800,1160,,,,,,,,,,

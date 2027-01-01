@@ -1,0 +1,45 @@
+size,line,study_usd_per_net_t,rebuilt_usd_per_net_t,rebuilt_minus_study,study_over_rebuilt
+"2024 as run, 1,103 t feed",alkali,645,347,-298,1.9
+"2024 as run, 1,103 t feed",crew,971,180,-791,5.4
+"2024 as run, 1,103 t feed","upkeep, site",73,56.7,-16.3,1.3
+"2024 as run, 1,103 t feed",overhead,301,110,-191,2.7
+"2024 as run, 1,103 t feed","monitoring, registry, verifier",552,399,-152,1.4
+"2024 as run, 1,103 t feed",capital,151,36.1,-115,4.2
+"2024 as run, 1,103 t feed",studies and permits,213,175,-38.5,1.2
+"2024 as run, 1,103 t feed",total,2900,1300,-1600,2.2
+"10,000 t feed a year",alkali,645,347,-298,1.9
+"10,000 t feed a year",crew,322,59.8,-263,5.4
+"10,000 t feed a year","upkeep, site",30.2,23.5,-6.75,1.3
+"10,000 t feed a year",overhead,77.4,26.4,-51,2.9
+"10,000 t feed a year","monitoring, registry, verifier",73.6,97.3,23.7,0.76
+"10,000 t feed a year",capital,62.4,14.9,-47.4,4.2
+"10,000 t feed a year",studies and permits,23.5,19.3,-4.24,1.2
+"10,000 t feed a year",total,1230,588,-646,2.1
+contract size,alkali,645,347,-298,1.9
+contract size,crew,200,37,-163,5.4
+contract size,"upkeep, site",20.6,16,-4.6,1.3
+contract size,overhead,46.2,14.5,-31.7,3.2
+contract size,"monitoring, registry, verifier",39.9,52.2,12.3,0.76
+contract size,capital,42.5,10.2,-32.3,4.2
+contract size,studies and permits,9.01,7.38,-1.63,1.2
+contract size,total,1000,484,-519,2.1
+contract size,"check: alkali, t per net t (rebuilt / study)",1.38,1.13,,
+contract size,"check: alkali price delivered, USD/t, mean (study / rebuilt)",467,307,,
+contract size,"check: delivered alkali price at which the rebuilt cost equals the contract price, USD/t",,119,,
+contract size,"check: rebuilt total less the contract price, USD/t",,213,,
+contract size,check: rebuilt total with the cheapest alkali and freight of the range,,262,,
+contract size,check: rebuilt total over contract price,,1.78,,
+"10,000 t feed a year",check: study expected / rebuilt expected,1440,666,,2.16
+registry batch,"check: batch 1, modeled uptake to 24 Sep 2026 per t of feed, before emissions and discount",,1.08,,
+registry batch,"check: batch 2, modeled uptake to 24 Sep 2026 per t of feed, before emissions and discount",,1.15,,
+registry batch,"check: batch 3, modeled uptake to 24 Sep 2026 per t of feed, before emissions and discount",,1.05,,
+registry batch,"check: batch 1 less 0.14 t/t emissions (operator report), before discount",,0.936,,
+contract size,"check: share of the study-to-price gap the rebuild removes, permit held, working",,0.709,,
+contract size,"floor: every input at its best end, rebuilt total as credited",,179,,
+contract size,"swing: works fixed at 50, rebuilt total as credited",,326,,
+contract size,"swing: works fixed at 320, rebuilt total as credited",,631,,
+contract size,"swing: freight fixed at 60, rebuilt total as credited",,421,,
+contract size,"swing: freight fixed at 180, rebuilt total as credited",,556,,
+contract size,"swing: netper fixed at 0.724, rebuilt total as credited",,590,,
+contract size,"swing: crew fixed at 30, rebuilt total as credited",,651,,
+contract size,"swing: wage fixed at 110000, rebuilt total as credited",,499,,

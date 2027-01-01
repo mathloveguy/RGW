@@ -1,0 +1,16 @@
+key,contact_surface_or_sorbent_per_yearly_tonne,what_it_is,materials,electricity_kwh_per_t_low,mode,high,gas_gj_per_t_mode,contactor_capital_mode,other_capital_mode
+ref,44.7,m2 of wetted packing,potash and lime kept in the loop,190,190,190,5.25,375,1037
+wind,46.1,"m2 of wetted packing (31 kg/m2/y in fresh air, 70 % kept [N])","as reference, more drift",118,118,118,5.25,190,1037
+cryst,14.9,m2 of wet fibre (three times the flux [S]),"potash crystals, polypropylene fibre, membranes",1400,2200,3000,0,250,953
+cell,44.7,"m2 of wetted packing, plus 0.19 m2 of cell",membranes,1500,2400,3200,0,375,1053
+curt,44.7,"m2 of wetted packing, plus 0.43 m2 of cell","membranes, tanks of liquor",1500,2400,3200,0,375,2410
+vms,6.09,kg of resin,resin,480,830,2200,0,500,453
+msw,,resin and frames; not given per tonne,"resin, 1-40 $/t and more, and water",350,420,490,1.5,800,453
+mssink,,sheets of resin [N],"resin, 9-40 t of water [N], reactive tailings",20,60,200,0,420,110
+lime,89,m2 of prepared ground [N],about 5 t of solid moved [N],150,330,500,7.1,800,1219
+tower,44.7,"m2 of fill, in a tower already standing",alkali lost in drift and blowdown,115,140,190,5.25,200,1600
+hvac,,sorbent boxes,sorbent,500,1100,2200,1.0,1300,1100
+mine,,sorbent boxes,sorbent,600,900,1800,1.0,1000,1300
+sea,0,no contactor; sea surface does the work,"salt water, about 28 m3 of 1 mol/L acid to put away",1000,1700,3000,0,0,1200
+amine,,coated fibres,amine,1100,2130,4300,0,800,453
+rock,189,m2 of wetted packing at pH 12,"hot basalt, soda make-up",150,350,700,0,1900,450

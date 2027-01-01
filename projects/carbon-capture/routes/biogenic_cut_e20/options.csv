@@ -1,0 +1,8 @@
+key,design,expected_all_costs,p10,median,p90,share_le20,share_le30,share_le50,share_no_removal,if_it_works,floor_all_costs,expected_capital_sunk,floor_capital_sunk,net_Mt_per_yr
+F,"FS Lucas do Rio Verde, whole project",63.6,54.2,60.1,no removal,0.000,0.000,0.007,0.127,59.7,31.4,32.9,13.2,0.283
+A,"ADM Decatur with spare rate filled, whole plant",66.6,54.4,68.4,84.3,0.000,0.000,0.015,0.000,66.6,,31.9,,0.562
+M,"Marquis, appeal pending",47.2,37.4,42.9,no removal,0.000,0.000,0.628,0.150,47.1,21.1,26.4,12.5,0.721
+C,"Cardinal, announced capital",56.2,50.5,55.6,63.5,0.000,0.000,0.078,0.000,56.2,29.5,36.6,16.5,0.286
+N,"Cardinal plus neighbour, combined",54.6,49.6,53.7,61.6,0.000,0.000,0.126,0.000,54.6,,34.8,,0.415
+RT,Red Trail as built,78.6,71.8,77.6,87.8,0.000,0.000,0.000,0.000,78.6,,55.1,,0.137
+BF,Blue Flint as built,76.8,69.8,76.1,85.6,0.000,0.000,0.000,0.000,76.8,,48.0,,0.163

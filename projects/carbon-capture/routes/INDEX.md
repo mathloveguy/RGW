@@ -1,6 +1,6 @@
 # Index of notes and full route table
 
-This page lists 109 notes: the 74 behind the [$5 summary](README.md) and thirty-five [added for the $20 target](#added-for-the-20-expected-cost-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
+This page lists 118 notes: the 74 behind the [$5 summary](README.md) and forty-four [added for the $20 target](#added-for-the-20-expected-cost-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
 
 ## Index
 
@@ -85,7 +85,7 @@ This page lists 109 notes: the 74 behind the [$5 summary](README.md) and thirty-
 
 ## Added for the $20 expected-cost target
 
-Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](target20/README.md), with a [reviewer's packet for this target](review/target20.md). "Expected" counts refusals and failures.
+Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](target20/README.md), with a [reviewer's packet for this target](review/target20.md). "Expected" counts refusals and failures. Nine notes on designing for lower cost were added on 1 January 2027; their routes are in the [$20 page's tables](target20/README.md#designing-for-lower-cost-1-2-january-2027), not in the route table below.
 
 | Note | Question | Headline | By |
 |---|---|---|---|
@@ -124,6 +124,15 @@ Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](targe
 | [rules_e20](rules_e20/README.md) | Would different rules change the answer? | Only Rosignano could pass, if avoided acid counts and is worth about $108 a tonne ([settled consent odds](consent_e20/README.md); $88 at earlier odds); relaxed rules also pass paper wastewater and paper forest, and a derived-area Acre zone, none a documented site; decades of storage accepted: forest $58, no pass | O/S |
 | [outlook_e20](outlook_e20/README.md) | How likely is $20 by 2035 or 2040? | Judgments: durable removal from air at $20 by 2040, about 0.5% and 1.6%; both re-judged after the later results and both fell (were about 1% and 2.5%) | O and S, separately, compared once, then each re-judged |
 | [evidence/verification_e20](evidence/verification_e20/README.md) | Do the sources say what the notes say? | Two batches: of 40 figures 36 matched, 1 other meaning, 3 not opened; of 42 more, 37 matched, 1 differed, 3 other meaning, 1 not opened; errors corrected | S |
+| [calib_e20](calib_e20/README.md) | Which cost lines are too high, on two operating projects? | Class A: Halifax model probably 2x high (rebuilt $484 if it works, $548 expected, against $1,000; contract price $272); overheads mixed | O/S |
+| [passive_e20](passive_e20/README.md) | How low can an air-capture machine go? | 14 paper air-capture architectures, class A; mature about $270+, first $900+ | O/S |
+| [biogenic_cut_e20](biogenic_cut_e20/README.md) | How far can stored fermentation CO2 be cut? | Not air capture: cheapest stored fermentation CO2, $47 all costs (unbuilt); ADM next tonne $29, sunk capital excluded | S/O |
+| [spare_e20](spare_e20/README.md) | How much cheap CO2 fits spare permitted wells? | Not air capture: spare permitted wells, $67 all-in; $29 sunk-excluded, ADM only | S/O |
+| [iron_design_e20](iron_design_e20/README.md) | Ocean iron designed for lowest expected cost? | Class B, trial-gated Southern Ocean iron: expected $168, floor $13, paper case | O/S |
+| [vault_e20](vault_e20/README.md) | Keep gathered residue dry? | Dry-stored mill residue, $120-203 expected, paper cases, durability unproven | S/O |
+| [plough_e20](plough_e20/README.md) | Cheapest one-off deep ploughing? | One-off soil inversion; best of those priced $91 (43-158), class C, paper case; none at $20 | S/O |
+| [cells_e20](cells_e20/README.md) | Unpriced method cells with low floors? | Fourteen cells; none reaches $20; lowest of them savanna fire, $37, class C, paper case | S/O |
+| [fire_e20](fire_e20/README.md) | Early savanna burning, removal only? | Class C, paper case; expected $38 (floor 2, central 12); checked, was 26.5 | S/O |
 
 ## All routes
 

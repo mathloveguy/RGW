@@ -1,0 +1,9 @@
+key,floor_sunk_excluded,floor_everything,if_it_works_sunk_excluded,expected_sunk_excluded
+ADM,9.19,not computed,23.4,28.8
+RT,17.5,not computed,36.6,36.6
+FR,18.2,not computed,37.8,37.8
+CTV-Kern,61.9,68.1,145,148
+CTV-Tulare,69.9,76.1,160,161
+CARD-GRE,26.1,32.3,59.6,62.2
+MARQ-PEK,22.5,28.7,61.8,63.4
+CARB-SORPA,80.4,95.6,196,212

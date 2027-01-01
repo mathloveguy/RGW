@@ -1,0 +1,13 @@
+input,low,mode,high,what,tag,basis
+netper,0.8,0.9,0.95,net t credited per t of feed,"S, D","operator's report: 1,103 t dosed, 1,020.5 net t projected at 10 years = 0.925; registry feed batch 1 (1,103 t): 1.08 t/t gross modeled by Sep 2026, 0.94 after the reported 0.14 t/t emissions, before discount. Modeled uptake, not measured; feed treated as waste, so no calcination emissions are charged"
+works,50,200,320,USD/t feed at the Spanish works,A on S,"mean Spanish export value of caustic calcined magnesia EUR 205-222/t (2016-20); the feed is a by-product with 57.5 % MgO, so mode is a pro-rata price; no contract price published"
+freight,60,110,180,"USD/t ship, port, 1.2 t bags, warehouse, truck",A,"ships from Spain, Dartmouth warehouse [S]; no price opened"
+crew,4,6,9,"people at 10,000 t feed a year","S, A",five site operators and a manager named in the 2025 update
+wage,60000.0,80000.0,110000.0,"USD per person-year, loaded",A,
+cap,600000.0,1200000.0,3000000.0,"USD plant at 10,000 t a year",A on S,"two shipping containers, tank, dosing pump, shelters, trailer [S]; no price"
+site,30000.0,100000.0,300000.0,"USD a year, power, water, host, permits",A,
+boat,1500.0,3000.0,6000.0,"USD per boat day, 60 days a year",A on S,77 trips in 467 days [S] = 60 a year; mostly crewed by Dalhousie University [S]
+bottle,30,60,120,"USD per water sample, 52 weeks x 15",A on S,"weekly samples [S], number per week assumed"
+gear,50000.0,100000.0,200000.0,"USD a year, sensors, mooring, seabed camera",A on S,
+model,1,2,4,people on data and ocean modeling,A,
+ovh,0.1,0.2,0.3,overhead on crew and monitoring,N,study rule

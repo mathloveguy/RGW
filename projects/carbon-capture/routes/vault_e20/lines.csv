@@ -1,0 +1,31 @@
+site,line,usd_per_t_residue,usd_per_net_t
+lambayeque_desert_husk,residue (lost use),21.0,22.1
+lambayeque_desert_husk,load and haul,6.0,6.31
+lambayeque_desert_husk,drying,0,0
+lambayeque_desert_husk,placing,2.0,2.1
+lambayeque_desert_husk,cover,6.82,7.17
+lambayeque_desert_husk,base liner,4.77,5.02
+lambayeque_desert_husk,overhead,6.09,6.4
+lambayeque_desert_husk,site monitoring and set-up,4.43,4.66
+lambayeque_desert_husk,registry and closure fund,5.42,5.7
+lambayeque_desert_husk,TOTAL (central),56.5,59.4
+abakaliki_husk,residue (lost use),2.0,3.77
+abakaliki_husk,load and haul,6.0,11.3
+abakaliki_husk,drying,3.0,5.66
+abakaliki_husk,placing,2.0,3.77
+abakaliki_husk,cover,11.7,22.0
+abakaliki_husk,base liner,7.79,14.7
+abakaliki_husk,overhead,4.87,9.18
+abakaliki_husk,site monitoring and set-up,6.64,12.5
+abakaliki_husk,registry and closure fund,3.02,5.7
+abakaliki_husk,TOTAL (central),47.0,88.6
+kumasi_sawdust,residue (lost use),3.0,5.79
+kumasi_sawdust,load and haul,6.0,11.6
+kumasi_sawdust,drying,0,0
+kumasi_sawdust,placing,2.0,3.86
+kumasi_sawdust,cover,2.4,4.63
+kumasi_sawdust,base liner,0.9,1.74
+kumasi_sawdust,overhead,2.15,4.14
+kumasi_sawdust,site monitoring and set-up,4.43,8.55
+kumasi_sawdust,registry and closure fund,2.95,5.7
+kumasi_sawdust,TOTAL (central),23.8,46.0

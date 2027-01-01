@@ -1,0 +1,43 @@
+storage,target_usd_per_net_t,kwh_per_t,power_usd_per_mwh,left_for_capital_and_upkeep_usd_per_gross_t,most_installed_capital_usd_per_yearly_tonne_compressor_included
+compressed and stored underground,100,530,20,63.2,474
+compressed and stored underground,100,530,35,55.2,414
+compressed and stored underground,100,1130,20,48.8,366
+compressed and stored underground,100,1130,35,31.9,239
+compressed and stored underground,100,2130,20,24.9,187
+compressed and stored underground,100,2130,35,none,none
+compressed and stored underground,50,530,20,16.7,126
+compressed and stored underground,50,530,35,8.78,65.9
+compressed and stored underground,50,1130,20,3.6,27
+compressed and stored underground,50,1130,35,none,none
+compressed and stored underground,50,2130,20,none,none
+compressed and stored underground,50,2130,35,none,none
+compressed and stored underground,20,530,20,none,none
+compressed and stored underground,20,530,35,none,none
+compressed and stored underground,20,1130,20,none,none
+compressed and stored underground,20,1130,35,none,none
+compressed and stored underground,20,2130,20,none,none
+compressed and stored underground,20,2130,35,none,none
+"stored in place, no gas handled",100,400,20,71.9,539
+"stored in place, no gas handled",100,400,35,65.9,494
+"stored in place, no gas handled",100,1000,20,57.5,432
+"stored in place, no gas handled",100,1000,35,42.5,319
+"stored in place, no gas handled",100,2000,20,33.7,253
+"stored in place, no gas handled",100,2000,35,3.65,27.4
+"stored in place, no gas handled",50,400,20,25.2,189
+"stored in place, no gas handled",50,400,35,19.2,144
+"stored in place, no gas handled",50,1000,20,12,90.4
+"stored in place, no gas handled",50,1000,35,none,none
+"stored in place, no gas handled",50,2000,20,none,none
+"stored in place, no gas handled",50,2000,35,none,none
+"stored in place, no gas handled",20,400,20,none,none
+"stored in place, no gas handled",20,400,35,none,none
+"stored in place, no gas handled",20,1000,20,none,none
+"stored in place, no gas handled",20,1000,35,none,none
+"stored in place, no gas handled",20,2000,20,none,none
+"stored in place, no gas handled",20,2000,35,none,none
+"PERFECT MACHINE, compressed and stored underground",100,205,20,85.1,702
+"PERFECT MACHINE, compressed and stored underground",50,205,20,36.6,302
+"PERFECT MACHINE, compressed and stored underground",20,205,20,7.46,61.6
+"PERFECT MACHINE, stored in place, no gas handled",100,126,20,90.6,748
+"PERFECT MACHINE, stored in place, no gas handled",50,126,20,42.1,348
+"PERFECT MACHINE, stored in place, no gas handled",20,126,20,13,108

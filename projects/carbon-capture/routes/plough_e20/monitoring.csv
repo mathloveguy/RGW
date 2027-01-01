@@ -1,0 +1,9 @@
+item,value,basis
+paired sites needed,63,D: (1.645 x 12 / 2.5)^2; between-site spread 12 t C/ha assumed
+"cores per paired site (5 each side, to 1 m, 3 depths)",10,A
+"cost of one sampling round, USD",113400,"S 40 a sample and 30 a test (2021 workbook), field raised to 60 A, travel 300 A"
+"four rounds (years 0, 5, 15, 30), present value USD",243668,D
+"per ha, New Zealand 150,000 ha",1.62,D
+"per ha, Germany 20,000 ha",12.2,D
+"per ha, flip 10,000 ha",24.4,D
+"one round on existing deep-ploughed fields (a test of the gain), USD",113400,D

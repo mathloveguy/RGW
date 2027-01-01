@@ -1,0 +1,30 @@
+key,url,what_was_read,date_opened,status
+gevo_site,https://gevo.com/location/gevo-north-dakota/,"well up to about 180,000 t a year; pore space for 1 Mt a year; no outside CO2 stored",2027-01-01,opened
+gevo_call,https://finance.yahoo.com/news/gevo-gevo-q4-2025-earnings-231432707.html,"173,000 t stored in 2025; rail delivery of outside CO2 under study, needs a terminal; no cost given",2027-01-01,opened
+ocp_vault,https://www.powersystemsdesign.com/articles/vault-44-01-to-construct-first-ccs-project-in-indiana-with-epa-class-vi-permit-approval/8/23560,"capital investment of more than $60 million; up to 450,000 t a year; no breakdown",2027-01-01,opened
+ocp_epa,https://www.epa.gov/newsreleases/epa-approves-carbon-storage-permit-randolph-county-indiana,"permit March 2026; 450,000 t a year; 30 years; no dollar figure",2027-01-01,opened
+fs_rima,https://api.mziq.com/mzfilemanager/v2/d/34aeec8a-d08e-440f-ad7f-324e1e1e7745/68b1a1bc-b453-4c2e-cabe-6f0e397dd667?origin=2,"environmental report: 400,000-423,000 t a year for 30 years; an early phase text places sandstones 70 km from the plant, the surface site is in the plant's expansion area",2027-01-01,opened
+fs_cost,https://clickpetroleoegas.com.br/gigante-do-etanol-de-milho-investe-r-552-milhoes-para-capturar-co%E2%82%82-e-enterra-lo-a-1-200-metros-no-brasil-asaf04/,"R$552M total (about R$560M in an October 2026 interview); 99% built; no operating licence or ANP authorisation yet; about 1,200 m",2027-01-01,opened
+fs_bndes,https://www.novacana.com/noticias/bndes-aprova-r-384-3-milhoes-para-projeto-estocagem-co2-fs-101225,"BNDES approved R$384.3M; 423,000 t a year",2027-01-01,opened
+fs_well,https://tnpetroleo.com.br/noticia/slb-conclui-a-construcao-do-primeiro-poco-de-injecao-de-carbono-da-fs/,first injection well built; injectivity test beginning December 2025,2027-01-01,opened
+gpre_q3,https://www.sec.gov/Archives/edgar/data/0001309402/000162828026071356/gpre-20260930.htm,"capture equipment financed with Tallgrass, paid over 12 years; no fee, tonnage or running cost in the parts read",2027-01-01,opened
+adm_final,https://www.osti.gov/servlets/purl/2315702,"checker: installed capacity 2,750 t a day plus one spare compressor, 1.0 Mt a year; planned 602,000-649,000 t and captured 431,000-522,000 t a year in 2020-2022; shortfall due to fouled well, treated January 2024; 6 Mt planned over the permitted period",2027-01-01,opened
+adm_eenews,https://www.eenews.net/articles/carbon-storage-well-that-leaked-set-to-restart-injections/,"checker: stopped 26 September 2024; ADM estimates 450,000 t could have been stored since; typical 2,000 t a day",2027-01-01,opened
+adm_statement,https://www.adm.com/globalassets/standalone-pages/carbon-capture-and-storage/adm-statement---8.29.25.pdf,checker: injection restarted 29 August 2025 after both deep monitoring wells were recompleted,2027-01-01,opened
+adm_slides,https://www.rite.or.jp/news/events/pdf/1-2_Greenberg.pdf,checker: 3.8 Mt into CCS#2 since 2017,2027-01-01,opened
+adm_aoc,https://www.adm.com/globalassets/standalone-pages/carbon-capture-and-storage/document---aoc-compliance-summary---1.15.26.pdf,checker: permit changes for CCS#1 and #2 filed 26 November 2025,2027-01-01,opened
+adm_notice,https://www.epa.gov/node/302016,"10 December 2026 draft permits: CCS#3 and #4 and changes to #1 and #2, CO2 from the ethanol plant and five other sources; comments to 24 January 2027; no rates on the page",2027-01-01,opened
+epa_tracker,https://www.epa.gov/system/files/documents/2026-09/class-vi-permit-tracker_9-25-26.pdf,"scanned image, no rows readable",2027-01-01,could_not_open
+nd_app_c01h,https://www.ndic.nd.gov/sites/www/files/documents/Clean-Sustainable-Energy-Authority/Projects/Applications/2021/C-01-H-Commercial-Deployment-of-Carbon-Dioxide-Cap.pdf,"timed out; Blue Flint $58.8M for about 200,000 t seen in a search summary only",2027-01-01,could_not_open
+nd_app_c1h,https://www.ndic.nd.gov/sites/www/files/documents/Clean-Sustainable-Energy-Authority/Grant-Rounds--Final-Reports/Proposals/Grant-Rounds-9-1/C-1-H-Commercial-Deployment-of-Carbon-Dioxide-Capt.pdf,timed out,2027-01-01,could_not_open
+nd_rte_report,https://ndic.nd.gov/sites/www/files/documents/Renewable-Energy-Program/Grant-Rounds--Final-Reports/Approved-Projects/Grant-Rounds-29-20/FR-R-28-39.pdf,timed out; economics appendix not read,2027-01-01,could_not_open
+nd_order,https://www.dmr.nd.gov/oilgas/or31453.pdf,timed out,2027-01-01,could_not_open
+fs_digest,https://biofuelsdigest.com/bndes-provides-63-5m-to-fs-for-ccs-at-its-corn-ethanol-plant-in-lucas-do-rio-verde/,403,2027-01-01,could_not_open
+fs_carbonpulse,https://carbon-pulse.com/466546/?site=nzp,403,2027-01-01,could_not_open
+fs_eixos,https://eixos.com.br/combustiveis-e-bioenergia/fs-estuda-novo-poco-de-armazenamento-de-carbono/,403,2027-01-01,could_not_open
+fs_eixos2,https://eixos.com.br/newsletters/dialogos-da-transicao/etanol-com-ccs-estreia-no-mercado-de-carbono-brasileiro/,403 (second page of a site that had refused),2027-01-01,could_not_open
+fs_bnamericas,https://bnamericas.com/en/news/brazil-ethanol-producer-developing-carbon-capture-and-storage-project,403,2027-01-01,could_not_open
+truck_rail,https://www.osti.gov/biblio/2327030,record only; no cost figures on the page,2027-01-01,opened
+redtrail_permit_rate,web search summary,"permitted injection 182,500 t a year",2027-01-01,search_excerpt
+hub_e20,../hub_e20/,inputs and functions imported; its own sources.csv applies,2027-01-01,sibling note
+biogenic,../biogenic/,Danish biogas CO2 $126-153 a net tonne,2027-01-01,sibling note

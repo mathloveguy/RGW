@@ -1,0 +1,12 @@
+item,usd_2025_per_t_lime_or_value,tag,usd_per_net_t_at_Kvina_yield,usd_per_net_t_at_study_mean_yield,yield_needed_to_meet_458
+"study's model at contract size, every line",109,D,2110,2050,0.24
+"Nova Scotia doser, 1,000 t/y, planned (1998 CAD 50)",57.7,S; hypothetical,1110,1080,0.13
+"lime dosers, literature (1998 CAD 188)",217,S,4190,4080,0.47
+"Maryland doser, 770 t/y (1993 USD 100)",187,S; real,3610,3520,0.41
+"Maryland doser, 362 t/y (1993 USD 155)",290,S; real,5600,5450,0.63
+"Agder, Norway, whole programme 2025: NOK 44 M for about 22,100 t",195,"S; real; lakes, gravel and administration included; exchange rate U",3770,3670,0.43
+mean of the three real programmes,224,D,4320,4210,0.49
+"yield measured at Kvina, t/t",0.0518,S,,,
+"mean yield in the study's model, t/t",0.0532,N,,,
+"most that limestone can add: 1 CO2 per CaCO3, t/t, before any loss",.44,D,,,
+"first Nova Scotia site, sellers' 2023 application: 260 t a year at USD 387",387,S; price offer,,,

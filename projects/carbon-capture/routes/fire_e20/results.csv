@@ -1,0 +1,4 @@
+region,name,floor,central,expected_if_allowed_and_works,expected_E20,p10,median,p90,share_no_removal,share_le_20,share_le_50,share_le_100,standing_gain_t_co2_per_ha_y30_central,yearly_equiv_net_t_per_project,site
+AU-wet,"North Australia, unenrolled high-rainfall savanna (over 1,000 mm)",2.02,11.8,14.1,37.7,12.2,no removal,no removal,0.701,0.234,0.297,0.299,4.03,146000,"land class documented, no named new project: PAPER CASE"
+AU-dry,"North Australia, unenrolled lower-rainfall savanna (600-1,000 mm)",2.65,27.6,31.8,71.1,26.2,no removal,no removal,0.685,0.0422,0.245,0.302,1.19,43800,"land class documented, no named new project: PAPER CASE"
+AF-miombo,"Southern African savanna and miombo (Mozambique, Zambia protected areas)",1.92,14.9,17.4,46.1,16.8,no removal,no removal,0.77,0.133,0.222,0.229,4.77,171000,"no site, no operating cost documented: PAPER CASE"

@@ -1,0 +1,4 @@
+site,label,t_residue_per_year,floor,central_likelier_baseline,central_burned_baseline,central_heap_baseline,central_cell_gets_wet,expected,median,p10,p90,share_no_removal,share_le20,share_le50,share_le100,expected_net_t_per_year,net_t_co2_per_t_residue
+lambayeque_desert_husk,"Rice husk, Lambayeque (Peru), dry wrapped mound in desert or old quarry",30000,9.3,59.4,59.4,77.4,180.0,128.0,158.0,74.0,no removal,0.362,0,0.00885,0.262,13000.0,0.951
+abakaliki_husk,"Rice husk, Abakaliki mill cluster (Nigeria), lined cell on high ground",20000,12.5,88.6,55.7,88.6,159.0,203.0,no removal,92.5,no removal,0.63,0,0.001,0.121,3030.0,0.531
+kumasi_sawdust,"Sawdust, Sokoban wood village, Kumasi (Ghana), own cell at a city landfill, stored moist",30000,9.52,46.0,46.0,72.3,75.1,120.0,324.0,56.5,no removal,0.445,0,0.0558,0.326,5490.0,0.518

@@ -390,3 +390,38 @@ Stress what-if divided by 5.9: Rosignano,USD/net t,operating_e20,103,consent_e20
 Stress what-if divided by 5.9: First capture machine,USD/net t,operating_e20,156,machines_e20,916,916,machines_e20,differ-explained,"Arithmetic stress test, not an estimate; no correction applied"
 "Porbandar typical and dissolved ceiling, sub-note against parent",USD/net t,soda_works_e20/porbandar,"2,480; 319",soda_works_e20,"2,480; 319","2,480; 319",soda_works_e20,agree,No published acid quantity found; paper cases
 "Porbandar alkali readings, sub-note against parent",t CO2-eq/y,soda_works_e20/porbandar,"5,120; 41,900",soda_works_e20,"5,100-5,120; 41,900","5,120; 41,900",soda_works_e20,agree,
+Halifax credits issued,t CO2,calib_e20,"9,005.12 (six issuances; first 625.6)",operating_e20,625.6 (first issuance),"9,005.12",calib_e20,differ-explained,operating_e20 used the first issuance only
+"Halifax study model at contract size, permit held, working",USD/net t,calib_e20,"1,000 (18,900 net t)",operating_e20,"968 (23,000 net t)","1,000 beside 484 rebuilt",calib_e20,differ-explained,"Sizes differ: calib_e20 fixes 26,000 t of feed, operating_e20 fixes net tonnes"
+Halifax study model with failures counted,USD/net t,calib_e20,"1,440 (10,000 t feed)",operating_e20,"1,470 (published best size)",548 rebuilt at contract size,calib_e20,differ-explained,Different sizes
+Halifax contract average price,USD/t,calib_e20,272,operating_e20,272,272,operating_e20,agree,"A price, not a cost"
+Halifax gap to the contract price,share,calib_e20,"about 70% of the 1,000-to-272 gap removed by the rebuild",operating_e20,42% closed by size and failures; 58% unexplained,about 70% of the like-for-like gap removed,calib_e20,differ-explained,"operating_e20 used published documents only; calib_e20 rebuilds with judged price, wage and plant inputs"
+General correction to study costs,factor,calib_e20,none,operating_e20,none,none,calib_e20,agree,"calib_e20 finds one model about 2.1 times high, probable"
+Rosignano expected with other overhead figures,USD/net t,calib_e20,605 reproduced; 484-745,consent_e20,"605 (500-1,130 across consent odds)",605,consent_e20,differ-explained,"calib_e20 range is a sensitivity, not a new estimate"
+Lake Magadi expected,USD/net t,calib_e20,559 published; 560 reproduced; 548-566 in swaps,magadi_e20,about 560,560,magadi_e20,agree,Swaps are sensitivities
+First large capture machine expected,USD/net t,calib_e20,916 (916-920),machines_e20,916,916,machines_e20,agree,
+Ethanol CO2 at ADM expected,USD/net t,calib_e20,75 (73.2-76),hub_e20,75,75,hub_e20,agree,Not air capture
+"Forest regrowth, Acre",USD/net t,calib_e20,58.4 (57.1-65.3),standing_e20,58,58,standing_e20,agree,Class C
+"Ocean iron row, overhead swaps",USD/net t,calib_e20,140 reproduced; 133-162,expected,140,168 (iron_design_e20),iron_design_e20,differ-explained,Swaps are sensitivities on the old row
+Buried slash expected,USD/net t,calib_e20,85.2 (77.1-90.7),expected,85,85,expected,agree,About 206 at 1-2 kt a year is a size sensitivity
+Mature hydroxide plant expected,USD/net t,passive_e20,292 (reference rebuild),machines_e20,289,289,machines_e20,differ-explained,passive_e20 states its rebuild of the sibling plant (checks.csv)
+First hydroxide plant expected,USD/net t,passive_e20,900 (reference rebuild),machines_e20,916,about 900-916,machines_e20,differ-explained,passive_e20 states its rebuild of the sibling plant (checks.csv)
+Mature machine paper cost,USD/net t,passive_e20,about 270-290,buydown_e20,289,about 270-290,passive_e20,agree,Paper cases
+Lowest machine floor,USD/net t,passive_e20,56 (tailings; every input best),buydown_e20,about 110 (85-141; after unlimited learning),not one quantity,passive_e20,differ-explained,"Each README defines its own floor: other designs and inputs all at best, against a learning floor for the studied machine"
+"Marquis stored fermentation CO2, all costs",USD/net t,biogenic_cut_e20,47,hub_e20,47 (36 with every compatible saving),47,hub_e20,agree,Unbuilt; not air capture
+ADM as built and whole plant filled,USD/net t,biogenic_cut_e20,75 as built; 67 filled,hub_e20,75,67 filled; 75 as built,biogenic_cut_e20,differ-explained,Filling the spare rate is a different operating case
+"ADM next tonne, sunk capital excluded",USD/net t,spare_e20,29 (0.10 Mt/y),biogenic_cut_e20,29 (0.10 Mt/y),29,biogenic_cut_e20,agree,Not an average cost; spare CO2 not shown
+ADM with everything counted,USD/net t,spare_e20,67,biogenic_cut_e20,67,67,biogenic_cut_e20,agree,Not air capture
+"Greenville CO2 into Cardinal spare rate, sunk excluded",USD/net t; Mt/y,spare_e20,62; 0.041,biogenic_cut_e20,51; 0.129,62 (77 all-in),spare_e20,differ-explained,51 holds only if both owners agree: it omits refusals and added monitoring and assumes a larger stream; carry 62
+Marquis: own CO2 against third-party Pekin CO2,USD/net t,spare_e20,63 sunk excluded; 79 all,biogenic_cut_e20,47 (own CO2),47 own; 79 third party,biogenic_cut_e20,differ-explained,"Different streams: spare_e20 adds a pipe, permit risk and a spare-rate cap"
+"Ocean iron expected, open ocean, 100 years",USD/net t,iron_design_e20,168 (121 eased inputs),expected,140,168,iron_design_e20,differ-explained,Old row omitted refusal and the trial
+Ocean iron share of draws at or below 20 USD,share,iron_design_e20,0.00%,expected,6.4%,0.00%,iron_design_e20,differ-explained,Old export draws exceeded measured blooms
+Iron-salt aerosol floor,USD/net t,iron_design_e20,17,coverage_e20,18 (bound),17-18,iron_design_e20,agree,Neither is an expected cost
+Iron-salt aerosol expected,USD/net t,iron_design_e20,275,cells_e20,792,about 275,iron_design_e20,differ-explained,"cells_e20 screen has no trial or stopping rule, so it pays for the whole programme when carbon does not sink; carry 275"
+"Buried slash expected, as quoted for comparison",USD/net t,vault_e20,85,expected,85,85,expected,agree,Slash floor 11 in both
+"Buried slash expected, as quoted by the sinking note",USD/net t,vault_e20,85,anoxic_e20,85,85,expected,agree,vault_e20 (120-128) and anoxic_e20 (256) price different residues and stores
+"Ploughing old pasture, New Zealand, expected",USD/net t,plough_e20,217,coverage_e20,82,"91 (German sand, best design)",plough_e20,differ-explained,"coverage_e20 mixed a New Zealand site, a German gain and a British price"
+Full inversion ploughing floor (U06),USD/net t,plough_e20,5.6,coverage_e20,5.6,5.6,coverage_e20,agree,Not what anyone would pay
+Deep soil flipping floor (U07),USD/net t,plough_e20,7.8,coverage_e20,7.8,7.8,coverage_e20,agree,plough_e20 expected for flipping is 140
+Savanna fire lowest cost (U09),USD/net t,cells_e20,2.0 floor,coverage_e20,12 (bound),2.0,fire_e20,differ-explained,coverage_e20 read no carbon gain in a source; cells_e20 uses field and model evidence on dead matter
+Savanna fire expected,USD/net t,cells_e20,37,fire_e20,38,38,fire_e20,differ-explained,fire_e20 explains that three input differences nearly cancel
+Savanna fire floor,USD/net t,cells_e20,2.0,fire_e20,2.0,2.0,fire_e20,agree,Class C; paper case

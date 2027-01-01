@@ -1,0 +1,17 @@
+cell,case,expected_or_cost,share_no_removal,share_le_20
+U09,as modeled,36.7,0.642,0.244
+U09,certainly additional,21.9,0.402,0.409
+U09,additional with chance 0.3,73.4,0.821,0.122
+U09,sink real with chance 0.5,55.2,0.762,0.162
+U09,dead-matter sink half as large,47,0.642,0.158
+U09,"burning paid for ever, sink counted to year 30",39.3,0.642,0.221
+U09,dead-matter sink as the published model has it,31,0.642,0.298
+U09,no change on land outside projects,27.5,0.642,0.316
+U09,no tree growth,76.4,0.642,0.0355
+U09,test 1: sink measured and found real,27.3,0.52,0.327
+U09,test 2: area shown unenrollable without this money,21.9,0.402,0.409
+U09,both tests pass,16.4,0.2,0.547
+U09,running cost and payment three times,77.7,0.642,0.031
+U09,all four adverse,303,0.882,0.00292
+U09,avoidance only: running cost per t of avoided methane and N2O (not removal),11.7,,
+V11,"avoidance only: cost per t of permafrost carbon claimed as kept frozen, 11 t CO2/ha/y (not removal)",30.9,,

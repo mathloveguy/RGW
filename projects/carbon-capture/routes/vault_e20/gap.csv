@@ -1,0 +1,13 @@
+step,part,usd_per_net_t
+best case,,11.4
+best to central (Shapley share),handling per dry tonne 15 -> 38 $,26.6
+best to central (Shapley share),carbon kept 95 % -> 50 %,22.6
+best to central (Shapley share),methane share 0.1 % -> 1 %,6.37
+best to central (Shapley share),fuel emissions,1.24
+best to central (Shapley share),registry fee 1 -> 6 $,4.98
+best to central (Shapley share),monitoring 0.25 -> 3 $,2.75
+best to central (Shapley share),engineering and permits,0.9
+central case,,76.9
+central to expected,uncertainty: averaging over spread inputs,-4.54
+central to expected,15 % chance the pile would not have burned,12.7
+expected,,85.0

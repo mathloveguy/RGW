@@ -1,0 +1,73 @@
+site,input,low,mode,high,tag,why
+lambayeque_desert_husk,residue_c,0.34,0.38,0.42,A,carbon share of dry husk; 49 % ash-free [U] less 18 % ash
+lambayeque_desert_husk,place,1,2,4,A,"spread and compact, $/t as received"
+lambayeque_desert_husk,overhead,0.1,0.15,0.25,N,replication/biomass overhead
+lambayeque_desert_husk,fuel,0.01,0.02,0.05,A,"t CO2e per t as received: haul, placing, liner"
+lambayeque_desert_husk,fee,1.02,3,6,N,"registry and verification, $/net t (redteam)"
+lambayeque_desert_husk,mon_fixed,30000.0,60000.0,150000.0,A,"site probes, core samples, audit, $/year"
+lambayeque_desert_husk,closure,1,2.7,5,D+A,"50-year post-closure monitoring fund, $/net t. Checker: $30,000 a year for 50 years at 3 % real is $0.77M, over ten years of about 28,000 net t. Was (0.5, 1, 3)"
+lambayeque_desert_husk,setup,200000.0,500000.0,1000000.0,A,"permit, engineering, validation, once; spread over 10 years at 7.5 %"
+lambayeque_desert_husk,buffer,0.02,0.05,0.1,A,registry reversal reserve
+lambayeque_desert_husk,price,0,21,88,A+U,"husk at mill gate, $/t. Checker: mode = half the S/160 a tonne thesis quote ($43), because much is reported burned; top = middle of a mill's S/150-500 range; at 3.7 S/$. Was (0, 10, 43)"
+lambayeque_desert_husk,haul,3,6,12,A,"load and haul to 30 km, $/t"
+lambayeque_desert_husk,dry,0,0,2,A,"drying, $/t"
+lambayeque_desert_husk,rho,150,220,350,A,placed density kg/m3; loose 86-114 [U]
+lambayeque_desert_husk,height,5,8,12,A,mean fill depth m
+lambayeque_desert_husk,cover,6,10,20,A,"geomembrane plus sand cover, $/m2 installed"
+lambayeque_desert_husk,base,4,7,15,A,"base geomembrane, $/m2"
+lambayeque_desert_husk,burn_left,0.03,0.1,0.25,A,carbon left as char or ash if burned
+lambayeque_desert_husk,heap_left,0.1,0.3,0.7,A,carbon still there after 100 y if only heaped
+lambayeque_desert_husk,decay,0.0,0.02,0.1,A,"carbon lost in 100 y, cell stays dry"
+lambayeque_desert_husk,gas_wet,0.07,0.15,0.3,D+U,carbon turned to gas if a dry cell gets wet
+lambayeque_desert_husk,chance permitted,,0.7,,A,refusal costs 60 % of set-up
+lambayeque_desert_husk,chance residue would only have been heaped,,0.3,,A,else burned
+lambayeque_desert_husk,chance dry cell gets wet,,0.1,,A,over 100 years
+lambayeque_desert_husk,"chance store is lost (fire, dug up)",,0.05,,A,
+abakaliki_husk,residue_c,0.34,0.38,0.42,A,carbon share of dry husk; 49 % ash-free [U] less 18 % ash
+abakaliki_husk,place,1,2,4,A,"spread and compact, $/t as received"
+abakaliki_husk,overhead,0.1,0.15,0.25,N,replication/biomass overhead
+abakaliki_husk,fuel,0.01,0.02,0.05,A,"t CO2e per t as received: haul, placing, liner"
+abakaliki_husk,fee,1.02,3,6,N,"registry and verification, $/net t (redteam)"
+abakaliki_husk,mon_fixed,30000.0,60000.0,150000.0,A,"site probes, core samples, audit, $/year"
+abakaliki_husk,closure,1,2.7,5,D+A,"50-year post-closure monitoring fund, $/net t. Checker: $30,000 a year for 50 years at 3 % real is $0.77M, over ten years of about 28,000 net t. Was (0.5, 1, 3)"
+abakaliki_husk,setup,200000.0,500000.0,1000000.0,A,"permit, engineering, validation, once; spread over 10 years at 7.5 %"
+abakaliki_husk,buffer,0.02,0.05,0.1,A,registry reversal reserve
+abakaliki_husk,price,0,2,10,A,"husk at mill gate, $/t; dumped"
+abakaliki_husk,haul,3,6,12,A,"load and haul, $/t"
+abakaliki_husk,dry,0,3,10,A,"keep under roof and air-dry in rain season, $/t"
+abakaliki_husk,rho,150,220,350,A,placed density kg/m3
+abakaliki_husk,height,4,7,10,A,mean fill depth m
+abakaliki_husk,cover,10,15,34,A+N,composite cap; top = US estimate $33.6/m2
+abakaliki_husk,base,6,10,20,A,"base liner, $/m2"
+abakaliki_husk,burn_left,0.03,0.1,0.25,A,carbon left if burned
+abakaliki_husk,heap_left,0.1,0.4,0.8,A,carbon left after 100 y in the old heaps
+abakaliki_husk,decay,0.0,0.03,0.15,A,"carbon lost in 100 y, cell stays dry"
+abakaliki_husk,gas_wet,0.07,0.15,0.3,D+U,carbon turned to gas if a dry cell gets wet
+abakaliki_husk,chance permitted,,0.5,,A,refusal costs 60 % of set-up
+abakaliki_husk,chance residue would only have been heaped,,0.6,,A,else burned
+abakaliki_husk,chance dry cell gets wet,,0.25,,A,over 100 years
+abakaliki_husk,"chance store is lost (fire, dug up)",,0.1,,A,
+kumasi_sawdust,residue_c,0.47,0.49,0.5,N,carbon share of dry wood
+kumasi_sawdust,place,1,2,5,A,"place and compact, $/t"
+kumasi_sawdust,overhead,0.1,0.15,0.25,N,replication/biomass overhead
+kumasi_sawdust,fuel,0.01,0.02,0.05,A,"t CO2e per t as received: haul, placing, liner"
+kumasi_sawdust,fee,1.02,3,6,N,"registry and verification, $/net t (redteam)"
+kumasi_sawdust,mon_fixed,30000.0,60000.0,150000.0,A,"site probes, core samples, audit, $/year"
+kumasi_sawdust,closure,1,2.7,5,D+A,"50-year post-closure monitoring fund, $/net t. Checker: $30,000 a year for 50 years at 3 % real is $0.77M, over ten years of about 28,000 net t. Was (0.5, 1, 3)"
+kumasi_sawdust,setup,200000.0,500000.0,1000000.0,A,"permit, engineering, validation, once; spread over 10 years at 7.5 %"
+kumasi_sawdust,buffer,0.02,0.05,0.1,A,registry reversal reserve
+kumasi_sawdust,price,0,3,15,A,"sawdust at source, $/t; some is briquette or fuel"
+kumasi_sawdust,haul,3,6,12,A,"load and haul, $/t"
+kumasi_sawdust,dry,0,0,0,A,no drying
+kumasi_sawdust,rho,350,500,700,A,"placed density, wet, kg/m3"
+kumasi_sawdust,height,5,8,12,A,mean fill depth m
+kumasi_sawdust,cover,5,8,20,A,"soil cover and cell share, $/m2"
+kumasi_sawdust,base,0,3,10,A,"share of landfill liner, $/m2"
+kumasi_sawdust,burn_left,0.02,0.05,0.15,A,carbon left if burned
+kumasi_sawdust,heap_left,0.05,0.25,0.6,A,carbon left after 100 y if only heaped
+kumasi_sawdust,decay,0.02,0.1,0.29,S,carbon turned to gas: lab landfill wood 0-29 % (wang2016); half methane
+kumasi_sawdust,gas_wet,0.07,0.15,0.3,D+U,carbon turned to gas if a dry cell gets wet
+kumasi_sawdust,chance permitted,,0.7,,A,refusal costs 60 % of set-up
+kumasi_sawdust,chance residue would only have been heaped,,0.2,,A,else burned
+kumasi_sawdust,chance dry cell gets wet,,0.0,,A,over 100 years
+kumasi_sawdust,"chance store is lost (fire, dug up)",,0.05,,A,

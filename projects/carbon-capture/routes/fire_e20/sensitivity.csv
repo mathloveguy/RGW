@@ -1,0 +1,33 @@
+region,case,value,share_no_removal,share_le_20
+AU-wet,as modeled,37.7,0.701,0.234
+AU-dry,as modeled,71.1,0.685,0.0422
+AF-miombo,as modeled,46.1,0.77,0.133
+AU-wet,gain shown real (chance 1),28.3,0.6,0.312
+AU-wet,land shown to need this money (additional 1),18.8,0.401,0.468
+AU-wet,both shown,14.2,0.202,0.623
+AU-wet,gain real 0.5,56.6,0.8,0.156
+AU-wet,gain real 0.9,31.4,0.64,0.281
+AU-wet,additional 0.3,62.7,0.82,0.141
+AU-wet,"additional 0.6, as in cells_e20",31.4,0.641,0.281
+AU-wet,no live tree gain,97,0.701,0.0184
+AU-wet,no dead matter gain,58.2,0.702,0.124
+AU-wet,running cost and payment doubled,59.5,0.701,0.111
+AU-wet,"every ALFA dollar of 2023, all grants included, counted as cost (A$2.76/ha)",54.4,0.699,0.136
+AU-wet,"inputs as first written, before the check",26.5,0.7,0.289
+AU-wet,only the dead-matter change undone,35.7,0.701,0.248
+AU-wet,nothing of the fire change would come anyway,28.5,0.7,0.275
+AU-wet,tree gain as in cells_e20,47,0.701,0.185
+AU-wet,Central Cape York budget (A$1.92/ha/y) as the running cost,41.4,0.699,0.216
+AU-wet,both gains halved,72.6,0.701,0.0582
+AU-wet,no consent payment and no hidden ranger cost (factor divided by 1.5),26.9,0.701,0.278
+AU-wet,"paired-plot test first, build only if the gain is real (perfect test)",30.4,0.701,0.227
+AU-wet,burning stops at year 30: share of the gain still held at year 40 (central),0.699,,
+AU-wet,burning stops at year 30: expected cost per t still standing at year 40,53.9,,
+AU-wet,burning stops at year 30: share of the gain still held at year 50 (central),0.529,,
+AU-wet,burning stops at year 30: expected cost per t still standing at year 50,71.4,,
+AU-wet,burning stops at year 30: share of the gain still held at year 100 (central),0.182,,
+AU-wet,burning stops at year 30: expected cost per t still standing at year 100,208,,
+AU-wet,"central, allowed and working, burning kept up 100 years, live rate held",12.1,,
+AU-wet,central standing gain t CO2/ha: year 30; year 100 (before losses),4.57; 12.6,,
+AU-wet,"supply at the expected cost if every unenrolled wet-zone hectare were tried: Mt a year (yearly equivalent), with failures",0.688,,
+AU-wet,supply if all of it worked: Mt a year,2.29,,

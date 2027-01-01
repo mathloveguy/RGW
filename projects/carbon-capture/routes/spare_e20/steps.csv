@@ -1,0 +1,17 @@
+key,well,source,view,expected_usd_per_added_net_t,p10,median,p90,net_Mt_per_yr_if_owner_agrees,net_Mt_per_yr_chance_weighted,owner_chance_judged,mode,straight_km
+ADM,"ADM, Decatur IL",own fermentation CO2 (collection to be built),sunk_excluded,28.8,20.7,no removal,no removal,0.1018,0.0407,0.4,own,0
+ADM,"ADM, Decatur IL",own fermentation CO2 (collection to be built),everything,66.6,54.4,68.4,84.3,0.1018,0.0407,0.4,own,0
+RT,"Gevo (ex Red Trail), Richardton ND",own fermentation CO2,sunk_excluded,36.6,30.4,36.2,46.2,0.0098,0.0049,0.5,own,0
+RT,"Gevo (ex Red Trail), Richardton ND",own fermentation CO2,everything,78.6,71.8,77.6,87.8,0.0098,0.0049,0.5,own,0
+FR,"Front Range, Windsor CO",own fermentation CO2,sunk_excluded,37.8,31.7,37.4,46.4,0.0000,0.0000,0.4,own,0
+FR,"Front Range, Windsor CO",own fermentation CO2,everything,92.9,84.3,91.9,104,0.0000,0.0000,0.4,own,0
+CTV-Kern,"CTV 26R, Elk Hills CA","dairy biogas upgrading, Kern clusters (2 hubs)",sunk_excluded,148,138,no removal,no removal,0.0182,0.0064,0.35,truck,30
+CTV-Kern,"CTV 26R, Elk Hills CA","dairy biogas upgrading, Kern clusters (2 hubs)",everything,163,155,no removal,no removal,0.0182,0.0064,0.35,truck,30
+CTV-Tulare,"CTV 26R, Elk Hills CA","dairy biogas upgrading, Tulare and Kings (4 hubs)",sunk_excluded,161,153,no removal,no removal,0.0390,0.0136,0.35,truck,95
+CTV-Tulare,"CTV 26R, Elk Hills CA","dairy biogas upgrading, Tulare and Kings (4 hubs)",everything,178,170,no removal,no removal,0.0390,0.0136,0.35,truck,95
+CARD-GRE,"Cardinal, Union City IN","ethanol fermentation, Greenville OH",sunk_excluded,62.2,no removal,no removal,no removal,0.0405,0.0081,0.2,pipe,19
+CARD-GRE,"Cardinal, Union City IN","ethanol fermentation, Greenville OH",everything,77.2,no removal,no removal,no removal,0.0405,0.0081,0.2,pipe,19
+MARQ-PEK,"Marquis, Hennepin IL (not built)","ethanol fermentation, Pekin IL",sunk_excluded,63.4,no removal,no removal,no removal,0.1838,0.0129,0.07,pipe,79
+MARQ-PEK,"Marquis, Hennepin IL (not built)","ethanol fermentation, Pekin IL",everything,79.2,no removal,no removal,no removal,0.1838,0.0129,0.07,pipe,79
+CARB-SORPA,"Carbfix, Hellisheidi (Iceland)","SORPA biogas upgrading, Alfsnes",sunk_excluded,212,182,338,no removal,0.0026,0.0013,0.5,truck,30
+CARB-SORPA,"Carbfix, Hellisheidi (Iceland)","SORPA biogas upgrading, Alfsnes",everything,235,211,369,no removal,0.0026,0.0013,0.5,truck,30

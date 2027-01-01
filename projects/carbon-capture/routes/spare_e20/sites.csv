@@ -1,0 +1,24 @@
+site,country_state,status_1Jan2027,permitted_or_design_Mt_per_yr,latest_actual_Mt_per_yr,spare_Mt_per_yr,pure_biogenic_CO2_venting_nearby,owner_takes_third_party_CO2_judged,tag,settling_document
+ADM Decatur CCS#2,US IL,injecting; restarted Aug 2025,permit rate not read; compression 1.0,about 0.52-0.53,0.10 expected (half the draws nothing),its own plant; uncaptured amount not documented,0.40 for its own top-up,S/D on A,ADM: 2026 capture and vented tonnes; CCS#2 permit rate
+Gevo (Red Trail) Richardton,US ND,injecting since 2022,0.18 (planned); 0.1825 in a database,0.173 (2025),0.007-0.01,its own plant only (about 0.18 made in all at 64M gallons),0.05,U,ND monthly CO2 volume report (did not load)
+Blue Flint Underwood,US ND,injecting since 2023,0.20-0.22 (press/nameplate),not read,not known,none found,0.05,U,ND monthly CO2 volume report (did not load)
+Great Plains (Dakota Gasification) Beulah,US ND,injecting since 2024; fossil host,2.25 expected capture,over 2 Mt in total since Feb 2024,"about 1 (derived, weak)",none unstored within 100 km found,0.10,D on U,permit 29450 maximum and volume report
+PureField Russell,US KS,injecting since Apr 2026,0.15,new,0; plant makes about the permit rate,none looked for beyond own plant,0.05,U,first annual report
+Front Range Windsor,US CO,"final permit July 2026; approved to start injecting, start not confirmed",0.14 in any 12 months; 1.54 Mt in all,no record yet; plan 0.128,"0 over the permit life (0.012 a year, ending sooner)",permit limits CO2 to Front Range Energy: third party barred,0 without a permit change,S,EPA final permit (read)
+CTV I 26R Elk Hills,US CA,"injecting since May 2026, 1 of 4 wells authorized; county approval set aside Nov 2026",1.46,source capped at 0.2,about 1.26,dairy biogas upgrading about 0.09 Mt within 100 km; Pixley ethanol CO2 already sold,0.35,S/U,court outcome and a published third-party tariff
+Cardinal / One Carbon Union City,US IN,permit 2026; injection not confirmed,0.45,0,about 0.12 beside own plant,"Greenville ethanol, 19 km (CO2 reported sold)",0.20,S/D,Andersons CO2 supply contract term
+Marquis Hennepin,US IL,"permit issued, appealed; not built",about 1.5 (9 Mt in 6 years),0,about 0.5 beside own plant,"Pekin ethanol about 0.6 Mt made, 79 km",0.07,S/U,appeal decision; Vault permit for Pekin
+Wabash West Terre Haute,US IN,permit 2024; wells not built,1.67,0,"all, until ammonia runs",none found nearby,0.05,U,well construction report
+Tallgrass Eastern Wyoming hub,US WY,injecting Nebraska ethanol since late 2025,not read,not read,large (open season),"ethanol plants along the Trailblazer pipeline, priced in hub_e20",0.80 for a pipeline shipper,U,open-season terms with a tariff
+Frontier Sweetwater,US WY,permits 2023; not injecting,not read,0,all,none found nearby,0.80,U,first injection authorization
+"Louisiana hubs (Hackberry, Onstream and others); ExxonMobil NG3",US LA,permits; ExxonMobil CO2 now goes to oil recovery,2.0 (Hackberry),0 in Class VI,all,none found,merchant,U,state permit status table
+Oxy Stratos and other Texas wells,US TX,permitted; injection not confirmed,not read,0 confirmed,not known,none found within 100 km,0.10,U,first injection notice
+"Other North Dakota permits (Project Tundra, DCC fields)",US ND,"permitted, not built",not read,0,all,none unstored found nearby,0.05,U,Industrial Commission orders
+Quest,Canada AB,injecting since 2015,about 1.2 (1.08 design capture),Alberta total 0.9 (2025),0.1-0.3,none found nearby,0.05,D on U,Quest 2025 annual report
+Aquistore,Canada SK,injecting,0.365,about 0.06 (0.62 Mt since 2015),about 0.3,none found within 100 km,0.20,D on U,PTRC 2025 volumes
+Northern Lights Oygarden,Norway,operating; sells storage,1.5 (over 5 by 2028),not read,not published,Norwegian biogas CO2 already trucked in,merchant; full price,U,a published tariff
+Carbfix Hellisheidi,Iceland,operating,0.106 in a draft permit (by source),about 0.019 geothermal plus air capture,on paper about 0.07,"SORPA biogas, about 0.0035 Mt, 30 km",0.50,U,final permit source list
+Moomba,Australia SA,injecting since 2024,1.7,about 1.0 (2024/25),about 0.7,none (remote),0.30,U,a third-party tariff
+Greensand Nini,Denmark,first phase starting,0.4,not confirmed,not known,"Danish biomethane, already contracted",merchant,U,first injection report
+Ravenna phase 1,Italy,injection reported ended Aug 2025,0.025,0,0.025 if reopened,"biomethane plants in the province, not surveyed",0.03,U,Eni statement on status
+FS Lucas do Rio Verde,Brazil MT,"built, not licensed (biogenic_cut_e20)",0.42,0,not applicable,own plant,0.05,U,operating licence

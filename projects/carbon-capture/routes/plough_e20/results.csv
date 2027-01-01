@@ -1,0 +1,4 @@
+case,deployment,class,site_status,worst,central,best,expected,expected_if_allowed_and_working,p10,median,p90,no_removal,le20,le50,le100,expected_net_t_per_y
+nz,"New Zealand: plough to 30 cm instead of direct drilling at pasture renewal, 15,000 ha a year",C,"suitable land mapped (2.0-2.6 Mha) and renewal is routine; one 4-year trial gains, one 18-year German experiment does not; no programme",1460,66.3,7.60,217,120,90.7,223,no removal,47.7%,0.0%,0.2%,14.5%,59000
+de,"Germany: one contractor pass to 55-90 cm on sandy arable land, 2,000 ha a year",C,"gain measured on old experiment fields in northern Germany; no programme, no land signed",1490,59.5,5.59,90.7,63.3,41.9,104,no removal,36.9%,0.1%,17.2%,48.8%,21800
+flip,"New Zealand West Coast: flip podzol pasture 1-3 m, 1,000 ha a year",C,"about 2,000 ha already flipped; no programme on the remaining land",no removal,140,15.8,432,289,152,no removal,no removal,63.1%,0.0%,0.1%,3.6%,6170
