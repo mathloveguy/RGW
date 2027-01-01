@@ -4,8 +4,8 @@
 
 - **From ordinary air, 1,000 years or more:** no examined documented site has an expected cost of [$20, $50 or even $100](../expected/README.md).
 - **Ethanol plants' CO2 is durable but is not air capture:** [about $75 (67-85)](../hub_e20/README.md) at the best-documented plant. No examined design is expected to reach $20.
-- **Short-lived storage comes nearer but does not pass.** Leaving aside forest regrowth on modeled land with no real place ($29), the lowest expected cost the study has found for decades-only storage is now [early savanna burning in northern Australia, about $38](../fire_e20/README.md), a paper case whose gain has never been measured on a managed landscape, ahead of [cutting lianas in logged forest at about $50](../switch_south_e20/README.md) (a paper case resting on one trial) and forest regrowth on documented land at about [$58](../standing_e20/README.md). Neither passes, and the $29 case does not either.
-- **Designing for lower cost did not change this.** On 1 January 2027 the owner asked for work to reduce the cost; in the thirteen notes checked since, [no design has an expected cost of $20](#designing-for-lower-cost-1-2-january-2027).
+- **Short-lived storage comes nearer but does not pass.** Leaving aside forest regrowth on modeled land with no real place ($29), the lowest expected cost the study has found for decades-only storage on documented land is [early savanna burning in northern Australia, about $46 (range $40-55)](../fire_evidence_e20/README.md), a paper case whose gain has never been measured on a managed landscape. It is not clearly the lowest: forest regrowth is about [$58](../standing_e20/README.md) ($45 in a far-western zone whose area is only derived) and [cutting lianas in protected logged forest about $59](../liana_e20/README.md) (a paper case resting on one trial). None passes, and the $29 case does not either.
+- **Designing for lower cost did not change this.** On 1 January 2027 the owner asked for work to reduce the cost; seventeen notes have been written since, all checked except one that is only a list of ideas, and [no design in them has an expected cost of $20](#designing-for-lower-cost-1-2-january-2027).
 - **Other rules change little.** No documented site passes under the study's rules. Under one variant, which credits the acid the Italian works would no longer buy, that works would reach $20 only if the acid is [worth about $108 per tonne of acid](../consent_e20/README.md) or more. Its price there is unknown; the price needed would be $89 with better odds of a permit and $204 with worse.
 - **Outlook:** two Claude models, judging separately and then comparing once, put the chance that by 2040 at least one operation of 100,000 net tonnes a year durably removes CO2 from ordinary air at $20 a tonne at [about 0.5% and 1.6%](../outlook_e20/README.md). Both re-judged after the later results, and both fell (from about 1% and 2.5%); these are judgments, not calculations.
 
@@ -51,8 +51,8 @@ Costs are 2025 US dollars per net tonne of CO2 (what stays out of the air after 
 | Bagasse sunk in an oxygen-free Gulf basin | unproven (read as B) | 34 | 115 | **256** if a century counts (344 as 1,000 years; 558 with heavy weight on failure) | 0% | 0; research permit for 20 t only (0.007 expected if scaled) | [basin](../anoxic_e20/README.md) |
 | Organic waste slurry down deep wells, two real sites | unproven | 97-306 | 291-664 | **840 and 1,120** (699 at a size never reached) | 0% | 0, storage unproven | [slurry](../slurry_e20/README.md) |
 | **From air, decades only (class C)** | | | | | | | |
-| Early savanna burning on new land, wetter northern Australia (paper case; drier zone 71, southern Africa 46) | C | 2.0 | 12 | **38** | 23% | 0, paper case | [savanna fire](../fire_e20/README.md) |
-| Cutting all lianas twice in logged forest, Sabah (paper case; once: 48) | C | 2.5 | 24 | **52** | 9.9% | 0, paper case | [lianas](../switch_south_e20/README.md) |
+| Early savanna burning on new land, wetter northern Australia (paper case; range 40-55) | C | 2.0 | 14 | **46** | 19% | 0, paper case | [savanna fire](../fire_evidence_e20/README.md) |
+| Cutting all lianas twice in protected logged forest, Sabah (paper case; logged again: 237) | C | 2.6 | 27 | **59** | 7% | 0, paper case | [lianas](../liana_e20/README.md) |
 | Forest regrowth, Acre, Brazil, best design | C | not given | [33](../rules_e20/README.md), typical conditions | **58** (42-82) | under 0.01% | 0 contracted; about 0.09 (discounted) if 100,000 ha enrolled | [standing](../standing_e20/README.md) |
 | Forest regrowth, Acre, ordinary design | C | 5.3 | 46 | **77** (51-114) | - | 0 contracted | [standing](../standing_e20/README.md) |
 | Forest regrowth, Pará, Brazil | C | 10.6 | 67 | **117** | - | 0 contracted | [standing](../standing_e20/README.md) |
@@ -91,7 +91,7 @@ All are AI model results unless marked otherwise.
 
 ## Designing for lower cost (1-2 January 2027)
 
-The owner asked for work to reduce the cost. Thirteen checked notes designed, rebuilt or mapped routes with that aim: none has an expected cost of $20. Floor means every input at its good end; central means middle inputs and a route that works and is allowed.
+The owner asked for work to reduce the cost. Seventeen notes designed, rebuilt, mapped or listed routes with that aim, all checked except the blind list of ideas: none has a design expected at $20. Floor means every input at its good end; central means middle inputs and a route that works and is allowed.
 
 | Design | Class | From ordinary air | Floor | Central | Expected | Paper or real | Note |
 |---|---|---|---:|---:|---:|---|---|
@@ -103,19 +103,20 @@ The owner asked for work to reduce the cost. Thirteen checked notes designed, re
 | Rice husk kept dry, Peru | unproven | yes | 9 | 59 | 128 | paper | [vault_e20](../vault_e20/README.md) |
 | One deep ploughing of German sandy land | C | yes | 5.6 | 60 | 91 | paper | [plough_e20](../plough_e20/README.md) |
 | Fourteen method cells never priced; lowest, earlier savanna burning | C | yes | 2.0 | 11 | 37 | paper (an existing programme, on new land) | [cells_e20](../cells_e20/README.md) |
-| Earlier savanna burning, the deeper note | C | yes | 2.0 | 12 | 38 | paper | [fire_e20](../fire_e20/README.md) |
-| Cutting all lianas twice in logged forest, Sabah | C | yes | 2.5 | 24 | 52 | paper | [switch_south_e20](../switch_south_e20/README.md) |
+| Earlier savanna burning, gain and need re-examined (range 40-55) | C | yes | 2.0 | 14 | 46 | paper | [fire_evidence_e20](../fire_evidence_e20/README.md) |
+| Cutting all lianas twice in protected logged forest, Sabah (replaces the liana figures of [switch_south_e20](../switch_south_e20/README.md)) | C | yes | 2.6 | 27 | 59 | paper | [liana_e20](../liana_e20/README.md) |
 | Buying Acre pasture and letting it regrow | C | yes | 14 | 116 | 135 | paper | [purchase_e20](../purchase_e20/README.md) |
 | Three northern switches; cheapest, a paid grazing ban on Chinese steppe (harvest set-aside 579, deer culling 2,180) | C | yes | 8.4 | 67 | 139 | paper | [switch_north_e20](../switch_north_e20/README.md) |
+| Sweep of 120 cells, five new switches priced; cheapest, keeping fire out of Brazilian savanna (161 if it prevents half as much; it loses savanna species) | C | yes | 6.7 | 56 | 81 | paper | [switch_sweep_e20](../switch_sweep_e20/README.md) |
 
-A [map of what carries each route's cost](../gap_e20/README.md) finds that no single input, supposed at its best end, brings a real, documented site to an expected $20; its switched figures are tests of weight, not costs. The two savanna-burning rows are the same design estimated twice; the second supersedes the first. Among the machines, [no passive or alternative design is clearly cheaper than the study's hydroxide plant, and none has a defensible path below $50](../passive_e20/README.md). For the fermentation CO2, [a next tonne at ADM's existing well might cost about $29](../biogenic_cut_e20/README.md), but that leaves out capital already spent, is not an average cost, and the spare CO2 is not shown.
+A [map of what carries each route's cost](../gap_e20/README.md) finds that no single input, supposed at its best end, brings a real, documented site to an expected $20; its switched figures are tests of weight, not costs. The two savanna-burning rows are the same design; the second, re-examined, supersedes the first. A [blind list of 51 switches](../switch_list_e20/README.md), with floors that are not costs, was compared with the sweep: 32 are in its matrix, 8 related and 11 absent, and only 30 of the matrix's 79 switches are on the list, so completeness cannot be claimed. Among the machines, [no passive or alternative design is clearly cheaper than the study's hydroxide plant, and none has a defensible path below $50](../passive_e20/README.md). For the fermentation CO2, [a next tonne at ADM's existing well might cost about $29](../biogenic_cut_e20/README.md), but that leaves out capital already spent, is not an average cost, and the spare CO2 is not shown.
 
 Expected cost by kind of storage, after this work (none meets $20):
 
 - **From ordinary air, 1,000 years or more:** about $550-600 at three real places (Halifax 548, operating; Lake Magadi 560, no project; Rosignano 605); a waste-lime heap that may no longer exist calculates to $352-707. Machines: 900 or more for a first plant, about 270 or more mature, on paper. A wastewater works larger than any found would be about $56, on paper.
 - **Plant-captured CO2, 1,000 years or more, not air capture:** 47 (unbuilt); 67 with everything counted at an existing plant.
 - **About a century (class B) or unproven:** buried slash 85 remains the lowest of these; sawdust 120 and husk 128 (storage unproven); ocean iron 168. All without a site.
-- **Decades only (class C):** savanna burning about 38 (paper); liana cutting about 50 (paper); forest regrowth 58 (29 on modeled land with no real place); deep ploughing 91; buying land for regrowth 135 (paper).
+- **Decades only (class C):** savanna burning about 46, range 40-55 (paper); forest regrowth 58 (45 in a zone of derived area, 29 on modeled land with no real place); liana cutting 59 (paper); fire kept out of Brazilian savanna 81 (paper); deep ploughing 91; buying land for regrowth 135 (paper).
 
 ## If the rules were different
 
@@ -167,7 +168,7 @@ Nothing has been spent and no one has been contacted. No free desk check the stu
 - **Paper cases:** every design figure in the [section on designing for lower cost](#designing-for-lower-cost-1-2-january-2027) is a paper case or an unbuilt project, except the Halifax rebuild and the existing ethanol plant at Decatur (which operates; the extra tonnes are a paper case).
 - **Red team:** a [further attack on the verdict](../redteam_e20/README.md) (attacks 2 to 8 checked by the other model) left it standing: the 1.06 Mt threshold was re-derived, liming already paid for adds nothing (extra stone costs at least $114 a tonne of CO2 at an assumed delivered price), and licensed discharges are already in the baseline. The red team's judgment, not a calculation, is about 1% that a $20 route exists today at a documented site and was missed or mispriced; one attack (exclusion by storage class) was not settled.
 - **Shared blind spots:** both models come from one developer, so their agreement is weak evidence.
-- **Size and reproduction:** 122 notes; at the last full run, before the newest, 103 of 104 note folders reproduced from their scripts and one stopped by design, and the ledger had 1,089 rows from 83 notes; 441 comparisons between notes (120 agree, 137 differ for a stated reason, 184 are stale) leave no open conflict. Reproducing shows the sums repeat, not that the inputs are right.
+- **Size and reproduction:** 126 notes; at the last full run, before the newest, 103 of 104 note folders reproduced from their scripts and one stopped by design, and the ledger had 1,089 rows from 83 notes; 456 comparisons between notes (125 agree, 144 differ for a stated reason, 187 are stale) leave no open conflict. Reproducing shows the sums repeat, not that the inputs are right.
 - **Would not open:** the Irish alumina works' acid records and North Dakota's injection records, among others. A person might open them.
 
 ## Reproduce

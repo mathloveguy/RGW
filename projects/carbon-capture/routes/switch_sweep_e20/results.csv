@@ -1,0 +1,6 @@
+route,name,floor,central,works_and_allowed_over_input_ranges,expected_E20,p10,median,p90,share_no_removal,share_le_20,share_le_50,share_le_100,net_t_co2_per_ha_y,cost_usd_per_ha_y_levelled
+island,browsers taken off a dry island,1,79.1,120,163,74.9,1510,no removal,0.48,0.0027,0.045,0.15,0.12,18.3
+legume,Desmanthus sown into tropical pasture,4.31,121,178,269,92.9,363,no removal,0.27,0.00011,0.015,0.12,0.067,27
+budworm,"early spraying against spruce budworm, kept growth only",4.62,182,224,273,116,372,no removal,0.23,1e-05,0.0055,0.069,0.035,16.8
+phosph,phosphorus at planting on phosphorus-poor pine land,6.53,152,124,142,65.5,175,no removal,0.12,0.0003,0.044,0.25,0.24,30.5
+nofire,fire kept out of Cerrado savanna,6.68,55.7,63.3,81,46.9,474,no removal,0.46,0.0025,0.12,0.31,0.091,7.01

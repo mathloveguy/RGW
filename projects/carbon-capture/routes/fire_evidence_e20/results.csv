@@ -1,0 +1,27 @@
+case,usd_per_net_t,p10,median,p90,share_no_removal,share_le_20,share_le_50,share_le_100
+floor,2.02,,,,,,,
+central,13.7,,,,,,,
+allowed and working,14.9,9.56,15.3,28.8,0,0.727,0.981,0.998
+"expected, before (fire_e20)",37.7,12.2,no removal,no removal,0.701,0.234,0.297,0.299
+"expected, after both changes",46.4,13.6,no removal,no removal,0.742,0.188,0.253,0.257
+only the dead-matter change,40,12.9,no removal,no removal,0.701,0.218,0.294,0.299
+"need range: 0.36 (first author value), new dead matter",55.4,14.7,no removal,no removal,0.784,0.157,0.212,0.216
+"check: dead matter from 2023-only trial ratios, middle 0.844",47,13.8,no removal,no removal,0.742,0.184,0.252,0.257
+"check: dead matter scaled by high-severity fire avoided, middle 1.23",45.9,13.5,no removal,no removal,0.742,0.19,0.254,0.257
+only the need change,43.8,12.9,no removal,no removal,0.742,0.202,0.256,0.258
+"range, good end: need 0.5, real 0.85",35.2,12.4,no removal,no removal,0.66,0.247,0.333,0.339
+"range, bad end: need 0.2, real 0.65",115,39,no removal,no removal,0.896,0.0757,0.102,0.104
+need 0.2,99.8,24,no removal,no removal,0.88,0.0875,0.118,0.12
+real 0.85,40.9,13,no removal,no removal,0.707,0.213,0.287,0.292
+real 0.65,53.6,14.5,no removal,no removal,0.777,0.163,0.219,0.223
+2026 method certainly draws the land (need 0.15),133,no removal,no removal,no removal,0.91,0.0653,0.088,0.0896
+2026 method certainly does not (need 0.75),26.6,11.4,no removal,no removal,0.55,0.327,0.441,0.449
+outcome: need shown; gain as modeled,15,10,17.5,no removal,0.202,0.58,0.782,0.796
+outcome: need still unknown; gain as modeled,34.8,12.3,no removal,no removal,0.655,0.25,0.338,0.344
+outcome: need shown; gain half,28.9,18.9,34,no removal,0.202,0.129,0.685,0.783
+outcome: need still unknown; gain half,67.1,23.6,no removal,no removal,0.655,0.0553,0.295,0.338
+"outcome: need shown; dead wood only, no tree gain",43.2,25.2,58,no removal,0.199,0.0358,0.429,0.703
+"outcome: need still unknown; dead wood only, no tree gain",100,33.9,no removal,no removal,0.656,0.0153,0.185,0.302
+"outcome: need shown; trees only, no dead-wood gain",21.8,13.3,26.7,no removal,0.203,0.331,0.698,0.764
+"outcome: need still unknown; trees only, no dead-wood gain",50.9,17.1,no removal,no removal,0.658,0.142,0.3,0.328
+outcome: need shown; gain not measured,20,10.6,24.1,no removal,0.401,0.435,0.587,0.597

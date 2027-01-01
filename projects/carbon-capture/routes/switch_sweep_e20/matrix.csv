@@ -1,0 +1,122 @@
+cell,system,lever,best_switch,status,removal_or_avoided,floor_usd_per_t_co2,floor_arithmetic,note,sources
+1,savanna,fire timing or exclusion,"burn early in the dry season, cooler",already priced,removal,,,"expected 38, floor 2.0",fire_e20
+2,savanna,grazing or browsing,planned grazing on communal rangeland,already priced,removal,,,"expected 54, gain never measured",classc_e20
+3,savanna,water level,hold run-off in small earth banks,"switch named, no published cost or gain read",removal,,,no cost and gain read together,
+4,savanna,nutrients,phosphorus on poor sown pasture,"switch named, no published cost or gain read",removal,,,no gain read apart from the legume it feeds,
+5,savanna,pests and diseases,control of leaf-cutting ants or termites,"switch named, no published cost or gain read",unclear,,,no source found,
+6,savanna,competing plants,remove invasive tall grasses that carry hot fires,"switch named, no published cost or gain read",mixed,,,mostly keeps trees from burning,
+7,savanna,harvest timing,rest woodland longer between fuelwood cuts,"switch named, no published cost or gain read",removal,,,wood demand moves elsewhere; no source read,
+8,savanna,species or genotype mix,sow a deep-rooted legume (Desmanthus) into tropical pasture,floor here,removal,4.1,"A$100/ha, seed through cattle [S; it established poorly] x 0.65 [A]; 0.47 t C/ha/y over 16 y [S]",measured at 12 paired sites,desmanthus2026;faecal
+9,savanna,predators and other animals,fewer or more elephants and large browsers,"switch named, no published cost or gain read",unclear,,,sign depends on the place,
+10,savanna,sediment or flow,none,none found,-,,,,
+11,tropical moist forest,fire timing or exclusion,fire breaks so idle grassland returns to forest,already priced,removal,,,expected 147,classc_e20
+12,tropical moist forest,grazing or browsing,keep cattle out of young regrowth,"switch named, no published cost or gain read",removal,,,"part of paid regrowth (58), not priced alone",standing_e20
+13,tropical moist forest,water level,block drainage of swamp forest,"switch named, no published cost or gain read",avoided,,,peat loss avoided; methane,
+14,tropical moist forest,nutrients,nitrogen on forest under 10 years old,"switch named, no published cost or gain read",removal,,,"growth 95% faster on new fallow; no dose, cost or t/ha read; authors advise against fertiliser",panama_n
+15,tropical moist forest,pests and diseases,none,none found,-,,,,
+16,tropical moist forest,competing plants,cut lianas in logged forest,already priced,removal,,,"expected 48-59, floor 1.8-2.5",switch_south_e20
+17,tropical moist forest,harvest timing,"longer cutting cycle, lower-impact logging","switch named, no published cost or gain read",avoided,,,mostly avoided loss; logging moves,coverage_e20
+18,tropical moist forest,species or genotype mix,sow nitrogen-fixing trees among regrowth,"switch named, no published cost or gain read",removal,,,no gain read for sown legumes; planting 520 or more a hectare,panama_n
+19,tropical moist forest,predators and other animals,bring back large seed-dispersing animals,"switch named, no published cost or gain read",removal,,,models only; no cost,defaunation
+20,tropical moist forest,sediment or flow,none,none found,-,,,,
+21,dry forest and shrubland,fire timing or exclusion,keep fire out of regrowing dry forest,"switch named, no published cost or gain read",mixed,,,no source read for cost and gain together,
+22,dry forest and shrubland,grazing or browsing,close degraded slopes to livestock (Tigray),already priced,removal,,,expected 59,forest_design
+23,dry forest and shrubland,water level,half-moons and bunds that hold rain,"switch named, no published cost or gain read",removal,,,no carbon rate read,
+24,dry forest and shrubland,nutrients,none,none found,-,,,,
+25,dry forest and shrubland,pests and diseases,none,none found,-,,,,
+26,dry forest and shrubland,competing plants,cut lianas in dry forest,already priced,removal,,,no effect found in dry forest,switch_south_e20
+27,dry forest and shrubland,harvest timing,rest coppice longer,"switch named, no published cost or gain read",removal,,,fuel demand moves elsewhere,
+28,dry forest and shrubland,species or genotype mix,let stumps regrow on farm land (Sahel),already priced,removal,,,expected 90,classc_e20
+29,dry forest and shrubland,predators and other animals,take introduced browsers off an island,floor here,removal,0.37,"USD 9/ha on northern Isabela, 2009 [S; 4.1 million over 458,812 ha] x 1.5 [A]; map shows 51.5 points more woody cover in 20 y [S] x 90 t C/ha between scrub and grass, as the paper uses [S]",Santa Cruz Island: woody cover up 23 to 51 points,beltran2014;carrion2011
+30,dry forest and shrubland,sediment or flow,none,none found,-,,,,
+31,temperate and boreal forest,fire timing or exclusion,stop or delay wildfire,"switch named, no published cost or gain read",avoided,,,avoided emission,
+32,temperate and boreal forest,grazing or browsing,cull deer so woodland seeds itself,already priced,removal,,,"expected 2,180",switch_north_e20
+33,temperate and boreal forest,water level,stop clearing drainage ditches,"switch named, no published cost or gain read",unclear,,,"growth falls, peat loss falls, methane rises",
+34,temperate and boreal forest,nutrients,"phosphorus once, at planting, on phosphorus-poor pine land",floor here,removal,5.5,"USD 118.60/acre [S]; 50 cubic feet/acre/y on severely short soils [U, search extract] x 1.29 t CO2/m3 [A]","a second switch, nitrogen on conifers, has a bound of 47",fox2007;scott2012;aces2024;coverage_e20
+35,temperate and boreal forest,pests and diseases,spray early against spruce budworm,floor here,mixed,5.1,"C$40 a spray [S] x 0.75, every second year for 8 y; keeps 60% [U] of 4.5 m3/ha/y [A] x 1.17 t CO2/m3 [A]",only kept growth is removal; most of the benefit is trees not dying,johns2019;liu2020
+36,temperate and boreal forest,competing plants,vine and brush control,"switch named, no published cost or gain read",mixed,,,loses the brush; no net figure read,
+37,temperate and boreal forest,harvest timing,pay owners not to cut,already priced,removal,,,expected 579,switch_north_e20
+38,temperate and boreal forest,species or genotype mix,more productive seed sources when replanting,"switch named, no published cost or gain read",removal,,,baseline practice; no cost read,
+39,temperate and boreal forest,predators and other animals,return of wolves,"switch named, no published cost or gain read",unclear,,,no rate read,
+40,temperate and boreal forest,sediment or flow,none,none found,-,,,,
+41,grassland and rangeland,fire timing or exclusion,none,none found,-,,,,
+42,grassland and rangeland,grazing or browsing,"paid grazing ban, Inner Mongolia",already priced,removal,,,expected 139 (arid Australia 232),switch_north_e20;switch_south_e20
+43,grassland and rangeland,water level,"water ponding on scalds, contour furrows","switch named, no published cost or gain read",removal,,,no cost and gain read together,
+44,grassland and rangeland,nutrients,one dressing of compost or phosphorus,"switch named, no published cost or gain read",removal,,,"compost carbon is moved, not gained; no price",
+45,grassland and rangeland,pests and diseases,locust control,"switch named, no published cost or gain read",unclear,,,no carbon source found,
+46,grassland and rangeland,competing plants,remove inedible invaders,"switch named, no published cost or gain read",unclear,,,sign depends on rainfall,
+47,grassland and rangeland,harvest timing,cut hay later or less often,"switch named, no published cost or gain read",removal,,,small; no rate read,
+48,grassland and rangeland,species or genotype mix,drill falcata alfalfa into prairie,"switch named, no published cost or gain read",removal,,,soil carbon up 4-17% at one ranch; cost and rate not read,mortenson
+49,grassland and rangeland,predators and other animals,control plateau pika,"switch named, no published cost or gain read",unclear,,,sources disagree on the sign,pika
+50,grassland and rangeland,sediment or flow,none,none found,-,,,,
+51,tundra,fire timing or exclusion,put out tundra fires,"switch named, no published cost or gain read",avoided,,,avoided emission,
+52,tundra,grazing or browsing,fewer reindeer so shrubs spread,"switch named, no published cost or gain read",unclear,,,soil may lose what shrubs gain,
+53,tundra,water level,none,none found,-,,,,
+54,tundra,nutrients,none,none found,-,,,,
+55,tundra,pests and diseases,none,none found,-,,,,
+56,tundra,competing plants,none,none found,-,,,,
+57,tundra,harvest timing,none,none found,-,,,,
+58,tundra,species or genotype mix,none,none found,-,,,,
+59,tundra,predators and other animals,fenced herds of horse and bison,already priced,unclear,,,"expected 2,590; mostly avoided thaw",cells_e20
+60,tundra,sediment or flow,none,none found,-,,,,
+61,peat and other wetlands,fire timing or exclusion,keep fire off drained peat,"switch named, no published cost or gain read",avoided,,,avoided emission,
+62,peat and other wetlands,grazing or browsing,take stock off blanket bog,"switch named, no published cost or gain read",unclear,,,no rate read,
+63,peat and other wetlands,water level,raise the water table,already priced,avoided,,,mostly avoided loss; methane offsets early uptake,coverage_e20
+64,peat and other wetlands,nutrients,sulfate to hold methane down,"switch named, no published cost or gain read",avoided,,,methane is not removal,
+65,peat and other wetlands,pests and diseases,none,none found,-,,,,
+66,peat and other wetlands,competing plants,clear trees from bog,"switch named, no published cost or gain read",unclear,,,loses the trees,
+67,peat and other wetlands,harvest timing,none,none found,-,,,,
+68,peat and other wetlands,species or genotype mix,farm bog moss and bury it,already priced,removal,,,bound 130,coverage_e20
+69,peat and other wetlands,predators and other animals,none,none found,-,,,,
+70,peat and other wetlands,sediment or flow,river water led back into drained marsh,"switch named, no published cost or gain read",mixed,,,carried-in carbon is not all removal,
+71,mangrove and marsh,fire timing or exclusion,none,none found,-,,,,
+72,mangrove and marsh,grazing or browsing,take stock off salt marsh,"switch named, no published cost or gain read",unclear,,,no cost and gain read together,
+73,mangrove and marsh,water level,reopen diked marsh to the tide,already priced,removal,,,best 690 (alkalinity route),coverage_e20
+74,mangrove and marsh,nutrients,cut sewage nitrogen so roots grow,"switch named, no published cost or gain read",unclear,,,no rate read,
+75,mangrove and marsh,pests and diseases,none,none found,-,,,,
+76,mangrove and marsh,competing plants,clear invasive grass that blocks mangrove,"switch named, no published cost or gain read",removal,,,done with channel repair in Benin; not separable,benin2025
+77,mangrove and marsh,harvest timing,rest mangrove from pole cutting,"switch named, no published cost or gain read",mixed,,,demand moves elsewhere,
+78,mangrove and marsh,species or genotype mix,none,none found,-,,,,
+79,mangrove and marsh,predators and other animals,more predators of marsh crabs,"switch named, no published cost or gain read",avoided,,,no removal rate read,
+80,mangrove and marsh,sediment or flow,dig out blocked channels in dying mangrove,floor here,removal,15,"USD 1,394/ha [U, search extract]; 30.6 t C/ha of wood at 15 y [U, switch_south_e20]; owner unpaid",ponds already priced at 298,benin2025;switch_south_e20
+81,lakes and rivers,fire timing or exclusion,none,none found,-,,,,
+82,lakes and rivers,grazing or browsing,none,none found,-,,,,
+83,lakes and rivers,water level,refill drained shallow lakes,"switch named, no published cost or gain read",unclear,,,about 10 t CO2/ha/y buried; methane and carried-in carbon not taken off; no cost,lakes2022
+84,lakes and rivers,nutrients,"fewer nutrients, or more","switch named, no published cost or gain read",unclear,,,paired lakes disagree on burial,
+85,lakes and rivers,pests and diseases,none,none found,-,,,,
+86,lakes and rivers,competing plants,lift floating plants and bury them,already priced,removal,,,bound 65,coverage_e20
+87,lakes and rivers,harvest timing,none,none found,-,,,,
+88,lakes and rivers,species or genotype mix,none,none found,-,,,,
+89,lakes and rivers,predators and other animals,bring back beavers,"switch named, no published cost or gain read",unclear,,,"98 t C a year at one Swiss wetland, mostly dissolved carbon held underground; not shown to come from air; no cost per site read",beaver2026;wdfw2022
+90,lakes and rivers,sediment or flow,let rivers flood their plains,"switch named, no published cost or gain read",unclear,,,moves carbon; no net figure,
+91,coastal and open ocean,fire timing or exclusion,none,none found,-,,,,
+92,coastal and open ocean,grazing or browsing,less grazing of kelp by urchins,"switch named, no published cost or gain read",unclear,,,no storage shown,
+93,coastal and open ocean,water level,none,none found,-,,,,
+94,coastal and open ocean,nutrients,iron where it is short,already priced,removal,,,"expected 168, class B",iron_design_e20
+95,coastal and open ocean,pests and diseases,none,none found,-,,,,
+96,coastal and open ocean,competing plants,none,none found,-,,,,
+97,coastal and open ocean,harvest timing,stop trawling the sea bed,"switch named, no published cost or gain read",avoided,,,avoided emission,
+98,coastal and open ocean,species or genotype mix,sow eelgrass seed (Virginia),floor here,removal,230,"restoration cost about ten times USD 87,000 on 700 ha [D on U, abstract]; 0.42 t CO2e/ha/y [U, abstract]",0.42 t CO2e/ha/y net,oreska2020
+99,coastal and open ocean,predators and other animals,"more whales, fish, otters",already priced,unclear,,,no removal cost; tiny or unmeasured,coverage_e20
+100,coastal and open ocean,sediment or flow,clay on plankton blooms,already priced,unclear,,,"expected 13,300",cells_e20
+101,cropland margins,fire timing or exclusion,stop burning field edges,"switch named, no published cost or gain read",avoided,,,small; mostly avoided,
+102,cropland margins,grazing or browsing,fence stock out of stream banks,"switch named, no published cost or gain read",removal,,,no cost and gain read together,
+103,cropland margins,water level,wet field corners,"switch named, no published cost or gain read",avoided,,,peat only,
+104,cropland margins,nutrients,none,none found,-,,,,
+105,cropland margins,pests and diseases,none,none found,-,,,,
+106,cropland margins,competing plants,none,none found,-,,,,
+107,cropland margins,harvest timing,cut hedges less often so they grow taller (England),floor here,removal,420,per km: GBP 13 per 100 m per side a year [U] x 1.3; 3.3 t C/km in 6 y [U]; savings on cutting not credited,one-time gain of 3 t C/km,axe;chrw2
+108,cropland margins,species or genotype mix,trees among crops or in pasture,already priced,removal,,,expected 79-97,classc_e20
+109,cropland margins,predators and other animals,none,none found,-,,,,
+110,cropland margins,sediment or flow,none,none found,-,,,,
+111,urban,fire timing or exclusion,none,none found,-,,,,
+112,urban,grazing or browsing,none,none found,-,,,,
+113,urban,water level,none,none found,-,,,,
+114,urban,nutrients,stop feeding lawns,"switch named, no published cost or gain read",avoided,,,avoided emission,
+115,urban,pests and diseases,protect street trees from pests,"switch named, no published cost or gain read",avoided,,,avoided loss,
+116,urban,competing plants,none,none found,-,,,,
+117,urban,harvest timing,mow verges less,"switch named, no published cost or gain read",unclear,,,no measured soil gain read,verges
+118,urban,species or genotype mix,larger-growing street trees at replacement,"switch named, no published cost or gain read",removal,,,no cost difference read,
+119,urban,predators and other animals,none,none found,-,,,,
+120,urban,sediment or flow,none,none found,-,,,,
+1b,savanna,fire timing or exclusion,keep fire out so the savanna thickens,floor here,removal,7,"USD 5.32/ha/y buys about 18% less burning [S]; 1.19 t C/ha/y where fire stays out [U, search extract; 1.2 in the opened release, S]",second switch in cell 1; harms savanna species,abreu2017;zhou2022;oliveira2021

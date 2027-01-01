@@ -1,0 +1,13 @@
+condition,quantity,value
+duration still unknown,expected cost if gain is 0.7,89.2
+duration still unknown,expected cost if gain is 1.0,50.7
+duration still unknown,expected cost if gain is 1.31,35.1
+duration still unknown,expected cost if gain is 1.8,23.7
+duration still unknown,gain needed for expected 20 (t C/ha/y),above the 1.8 cap
+duration still unknown,chance the test leaves expected 20 or less,0
+duration shown to be 20 years,expected cost if gain is 0.7,60.2
+duration shown to be 20 years,expected cost if gain is 1.0,36.5
+duration shown to be 20 years,expected cost if gain is 1.31,26
+duration shown to be 20 years,expected cost if gain is 1.8,17.9
+duration shown to be 20 years,gain needed for expected 20 (t C/ha/y),1.63
+duration shown to be 20 years,chance the test leaves expected 20 or less,0.11

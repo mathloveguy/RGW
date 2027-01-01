@@ -1,0 +1,52 @@
+rank,key,switch,biome,type,cost_usd_per_ha_yr,cost_tag,gain_tco2_per_ha_yr,gain_tag,floor_usd_per_t,basis,cost_within_5_usd,programme,main_doubt,source_ids
+1,wolves,Restore wolves to cut moose browsing,boreal forest,removal,0.5,A,1.91,U,0.26,part_assumed,yes,Yellowstone/North American wolf recovery (not run for carbon),Gain is a conference abstract model; sign reverses in grasslands,s03
+2,parks_avoid,Fund guards for existing forest reserves,tropical forest,avoidance,1.57,D,2.5,A,0.63,part_assumed,yes,Many protected-area budgets,Baseline clearing assumed; leakage; not removal,s19
+3,rinderpest,"Keep wild grazers numerous (disease control, anti-poaching) so fire falls",savanna,removal,1.57,D,1.76,A,0.89,part_assumed,yes,Serengeti (rinderpest eradication),One ecosystem; the recovery has already happened; per-ha gain recalled,s02;s19
+4,peat_trop,Block canals in drained tropical peat,tropical peatland,avoidance,21.2,D,23.6,U,0.9,published_both,no,Indonesia peat restoration,"Emission stop, not removal; canals blocked poorly; fire",s08;s05
+5,beaver,Let beavers rebuild wetlands,temperate stream valleys,removal,42.3,A,37,U,1.1,part_assumed,no,"Beaver releases (UK, US, Switzerland)","One Swiss site, mostly dissolved-carbon budget; valley floors only",s13
+6,legume,Oversow legumes into pasture,grassland,removal,4.23,A,3.67,U,1.2,part_assumed,yes,Australian soil carbon method lists it,Top of a cross-practice range; nitrous oxide; soil may not gain at depth,s07;s24
+7,encroach_list,Stop clearing woody regrowth on grazing land,semi-arid rangeland,removal,3,A,2.57,A,1.2,part_assumed,yes,Australian human-induced regeneration (closed 2023),Rain drives thickening; would often regrow unpaid; soil can lose,s11;s18
+8,liana,Cut lianas on crop trees in logged forest,tropical forest,removal,0.127,U,0.107,D,1.2,published_both,yes,"Trials (Sabah, Putz et al.)",Gain is a scenario average; one-off cost excludes finding and supervising,s23
+9,graze_balance,Lower stocking to a balance quota,temperate grassland,removal,5.3,D,3.67,U,1.4,published_both,no,"China grassland subsidy, balance zone","Payment far below herders' asking price, so compliance doubtful",s25;s24
+10,fire_excl,Keep fire out of mesic savanna,savanna,removal,2,A,1.28,U,1.6,part_assumed,yes,Kruger burn experiment (research),60-year average; fuel builds up; cost assumed,s30
+11,elephant,Protect forest elephants,tropical forest,avoidance,1.57,D,1,A,1.6,part_assumed,yes,Central African parks,Model; stock change takes centuries; guarding can cost far more,s14;s19
+12,early_burn_seq,"Early dry-season burning, extra tree and dead biomass",tropical savanna,removal,0.5,A,0.22,U,2.3,part_assumed,yes,Australian savanna fire method,Back-of-envelope gain; registered projects partly already funded,s01
+13,fmnr,Farmers keep and tend tree sprouts (FMNR),Sahel cropland,removal,4.83,U,1.83,D,2.6,published_both,yes,"Great Green Wall countries (140,000 ha)",Farm labour 10-20 days/ha/y left out; much spreads unpaid,s26
+14,watertable,Raise water table 10 cm on farmed peat,temperate peat cropland,avoidance,30,A,9,A,3.3,part_assumed,no,Dutch/German water management,Avoidance only; yield loss; methane,s08
+15,china_ban,Fence and rest degraded grassland,temperate grassland,removal,16,D,4.77,U,3.4,published_both,no,China Returning Grazing to Grassland,Rate pools cropland abandonment; inorganic carbon loss; grazing moves,s06;s25
+16,deep_grass,Sow deep-rooted tropical grasses,tropical savanna pasture,removal,12.7,A,3.7,A,3.4,part_assumed,no,"Brachiaria adoption (Brazil, Colombia)",Adopted unpaid for yield; old high rates unconfirmed,-
+17,savanna_kenya,Planned rotation on communal rangeland,tropical rangeland,removal,2,A,0.55,U,3.6,part_assumed,yes,Northern Kenya carbon project (suspended),Never measured; meta-analysis found no effect,s26;s18
+18,tidal,Reopen tidal flow to freshened marsh,salt marsh,avoidance,84.7,A,20,A,4.2,part_assumed,no,US tide-gate and culvert replacements,Methane avoidance; few sites; engineering cost varies,s17
+19,ethio,Community exclosures,dry tropical hills,removal,10,A,2.2,D,4.5,part_assumed,no,Tigray exclosures; EthioTrees,"Lost grazing shifts elsewhere; stock, not measured flux",s20
+20,mangrove,Dig channels to restore mangrove hydrology,mangrove,removal,118,U,24.1,D,4.9,published_both,no,West African community channel works,"Generic burial rate, not this method; tenure",s28;s09
+21,reduced_impact,Reduced-impact logging rules,tropical forest,avoidance,5,A,1,A,5,part_assumed,yes,FSC and concession rules,Avoidance; enforcement; timber shortfall moves,-
+22,steppe,Leave marginal cropland to return to steppe,temperate steppe,removal,20,A,3.81,U,5.2,part_assumed,no,Conservation Reserve type schemes,Already happened in Russia unpaid; recultivation reverses; top-soil only,s27
+23,rewild_pest,"Control deer, goats, possums in native forest",temperate forest,removal,6.7,D,1.2,D,5.6,published_both,no,New Zealand DOC wild animal control,Gain is an advocacy national figure; must be repeated forever,s15;s16
+24,vfence,Virtual collars to enforce rotation,rangeland,removal,10,A,1.7,U,5.9,part_assumed,no,"Vence, Nofence users",Collar cost per ha assumed; soil gain unmeasured,s29;s11
+25,ifm,Pay to lengthen harvest rotation,temperate forest,removal,24.7,U,3.7,A,6.7,part_assumed,no,Family Forest Carbon Program (US),Owners who would not cut enrol; harvest moves,s21
+26,imperata,Firebreaks and assisted regeneration on Imperata,tropical grassland,removal,49,U,7.3,U,6.7,published_both,no,Philippine assisted natural regeneration,One-site rate; protection after year 3 omitted,s26
+27,amp,Prescribed or adaptive grazing payment,rangeland,removal,12.3,U,1.7,U,7.2,published_both,no,US NRCS practice 528,Meta-analyses disagree; may be nil at depth,s11;s22;s26
+28,native_moor,Stop burning heather moorland,temperate upland,avoidance,5,A,0.5,A,10,part_assumed,yes,English deep-peat burning ban,Evidence contested; already regulated,-
+29,trawl,Close ground to bottom trawling,shelf seabed,avoidance,7.75,U,0.75,A,10,part_assumed,no,Marine protected areas,How much disturbed carbon reaches air is disputed; effort moves,s31
+30,early_burn_avoid,"Early dry-season burning, less methane and nitrous oxide",tropical savanna,avoidance,0.5,A,0.038,D,13,part_assumed,yes,West Arnhem Land Fire Abatement,"Avoidance; cost assumed, not found",s01;s33
+31,nfert,Nitrogen-fertilise N-poor boreal forest,boreal forest,removal,20,A,1.5,A,13,part_assumed,no,Swedish and Finnish forestry,"Nitrous oxide, runoff; foresters already do it for wood",-
+32,notill,Stop ploughing,cropland,removal,5,A,0.37,A,14,part_assumed,yes,No-till programmes,Carbon moves upward in the profile; often no net gain,s26
+33,restock_peat,Block ditches in drained peat,boreal/temperate peat,avoidance,124,D,9,A,14,part_assumed,no,Scotland Peatland Action,Mostly avoidance; methane early,s08;s32
+34,phos,Add phosphorus or lime to poor pasture,grassland,removal,30,A,1.8,A,17,part_assumed,no,Fertiliser programmes,Fertiliser emissions; not a switch at a few dollars,-
+35,saltbush,Plant saltbush on saline land,dryland,removal,33.9,A,1.8,A,19,part_assumed,no,Western Australia revegetation,Establishment cost; grazed back,-
+36,halfmoon,Dig half-moon water pits,Sahel degraded land,removal,6.77,U,0.32,U,21,published_both,no,Niger land rehabilitation,Labour heavy; adopted for crops; carbon figure unverified,s34
+37,cover,Sow cover crops,cropland,removal,50,A,2.05,U,24,part_assumed,no,Many farm schemes,Stops after about 20 years; seed cost,s26
+38,seagrass,Reseed eelgrass,coastal seagrass,removal,102,D,2.9,D,35,published_both,no,Virginia Coast Reserve,Burial dating bias; few suitable bays,s09
+39,otter,Protect or return sea otters (urchin control),kelp coast,removal,7.75,A,0.21,D,37,part_assumed,no,Alaska/BC otter recovery,"Mostly a standing kelp stock, little burial shown",s35;s31
+40,rxfire,Thin and prescribed-burn dense dry forest,temperate forest,avoidance,127,A,1,A,1.3e+02,part_assumed,no,US hazardous fuel programmes,Removes carbon now to save some later; often net nil,-
+41,cheatgrass,Spray cheatgrass so sagebrush steppe holds,semi-arid steppe,avoidance,12.7,A,0.093,D,1.4e+02,part_assumed,no,Great Basin herbicide programmes,Carbon difference tiny; topsoil can even fall,s36
+42,urchin,Kill urchins to regrow kelp,rocky reef,removal,508,U,1,A,5.1e+02,part_assumed,no,Tasmanian and NZ culling trials,Repeat culling; carbon burial unproven,s37
+,biocrust,Inoculate soil crusts on drylands,drylands,removal,,,,,,,,Chinese desert trials,No figure found; likely hundreds of dollars,-
+,birdrat,Remove rats from seabird islands,islands and reefs,removal,,,,,,,,Island eradications,Very small area; carbon not quantified here,-
+,boreal_fire,Suppress boreal and tundra fires on carbon-rich ground,boreal permafrost,avoidance,,,,,,,,Yukon Flats refuge (published $12.63 per t),Avoidance; model elasticity; fire returns; per-ha figures not found,s04
+,fishban,Leave mesopelagic and large fish unfished,open ocean,avoidance,,,,,,,,None,No per-area figure; sinking flux unmeasured,s12
+,iron,Add iron to high-nutrient low-chlorophyll sea,Southern Ocean,removal,,,,,,,,Research experiments only,No per-hectare figure found; export and verification; London Protocol,s12
+,passive,Leave former pasture to regrow as forest,tropical forest,removal,,,,,,,,"Brazilian regrowth (published floor $16 per t, study note)","Rent, not management, is the cost; often cut again",-
+,pigs,Control feral pigs that root up soil,"wetlands, forests",avoidance,,,,,,,,Pest programmes,No figure found,-
+,pleist,Dense large grazers to keep permafrost cold,tundra,avoidance,,,,,,,,Pleistocene Park,Small experiment; no cost or flux per ha used,-
+,whale,Let great whales recover,open ocean,removal,,,,,,,,Whaling moratorium,About 0.6 Mt CO2/y worldwide at full recovery; already in force,s12

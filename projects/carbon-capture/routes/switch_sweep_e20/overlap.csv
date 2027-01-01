@@ -1,0 +1,52 @@
+list_key,list_switch,type,list_floor_usd_per_t,match,matrix_cells,matrix_state,removal_floor_under_5
+wolves,Restore wolves to cut moose browsing,removal,0.26,same,39,"named, not priced",yes
+parks_avoid,Fund guards for existing forest reserves,avoidance,0.63,absent,,missed,no
+rinderpest,"Keep wild grazers numerous (disease control, anti-poaching) so fire falls",removal,0.89,absent,,missed,yes
+peat_trop,Block canals in drained tropical peat,avoidance,0.9,same,63 13,priced earlier,no
+beaver,Let beavers rebuild wetlands,removal,1.1,same,89,"named, not priced",yes
+legume,Oversow legumes into pasture,removal,1.2,same,8 48,priced in this sweep,yes
+encroach_list,Stop clearing woody regrowth on grazing land,removal,1.2,absent,,missed,yes
+liana,Cut lianas on crop trees in logged forest,removal,1.2,same,16,priced earlier,yes
+graze_balance,Lower stocking to a balance quota,removal,1.4,related,42,priced earlier,yes
+fire_excl,Keep fire out of mesic savanna,removal,1.6,same,1b,priced in this sweep,yes
+elephant,Protect forest elephants,avoidance,1.6,related,19,"named, not priced",no
+early_burn_seq,"Early dry-season burning, extra tree and dead biomass",removal,2.3,same,1,priced earlier,yes
+fmnr,Farmers keep and tend tree sprouts (FMNR),removal,2.6,same,28,priced earlier,yes
+watertable,Raise water table 10 cm on farmed peat,avoidance,3.3,same,63,priced earlier,no
+china_ban,Fence and rest degraded grassland,removal,3.4,same,42,priced earlier,yes
+deep_grass,Sow deep-rooted tropical grasses,removal,3.4,absent,,missed,yes
+savanna_kenya,Planned rotation on communal rangeland,removal,3.6,same,2,priced earlier,yes
+tidal,Reopen tidal flow to freshened marsh,avoidance,4.2,same,73,priced earlier,no
+ethio,Community exclosures,removal,4.5,same,22,priced earlier,yes
+mangrove,Dig channels to restore mangrove hydrology,removal,4.9,same,80,floor only,yes
+reduced_impact,Reduced-impact logging rules,avoidance,5,same,17,"named, not priced",no
+steppe,Leave marginal cropland to return to steppe,removal,5.2,absent,,missed,no
+rewild_pest,"Control deer, goats, possums in native forest",removal,5.6,same,32,priced earlier,no
+vfence,Virtual collars to enforce rotation,removal,5.9,related,2,priced earlier,no
+ifm,Pay to lengthen harvest rotation,removal,6.7,same,37,priced earlier,no
+imperata,Firebreaks and assisted regeneration on Imperata,removal,6.7,same,11,priced earlier,no
+amp,Prescribed or adaptive grazing payment,removal,7.2,related,2,priced earlier,no
+native_moor,Stop burning heather moorland,avoidance,10,related,61,"named, not priced",no
+trawl,Close ground to bottom trawling,avoidance,10,same,97,"named, not priced",no
+early_burn_avoid,"Early dry-season burning, less methane and nitrous oxide",avoidance,13,same,1,priced earlier,no
+nfert,Nitrogen-fertilise N-poor boreal forest,removal,13,same,34,older bound only (47),no
+notill,Stop ploughing,removal,14,absent,,missed,no
+restock_peat,Block ditches in drained peat,avoidance,14,same,63,priced earlier,no
+phos,Add phosphorus or lime to poor pasture,removal,17,same,4 44,"named, not priced",no
+saltbush,Plant saltbush on saline land,removal,19,absent,,missed,no
+halfmoon,Dig half-moon water pits,removal,21,same,23,"named, not priced",no
+cover,Sow cover crops,removal,24,absent,,missed,no
+seagrass,Reseed eelgrass,removal,35,same,98,floor only,no
+otter,Protect or return sea otters (urchin control),removal,37,same,99,priced earlier,no
+rxfire,Thin and prescribed-burn dense dry forest,avoidance,1.3e+02,related,31,"named, not priced",no
+cheatgrass,Spray cheatgrass so sagebrush steppe holds,avoidance,1.4e+02,related,6,"named, not priced",no
+urchin,Kill urchins to regrow kelp,removal,5.1e+02,same,92,"named, not priced",no
+biocrust,Inoculate soil crusts on drylands,removal,,absent,,missed,no
+birdrat,Remove rats from seabird islands,removal,,absent,,missed,no
+boreal_fire,Suppress boreal and tundra fires on carbon-rich ground,avoidance,,same,31 51,"named, not priced",no
+fishban,Leave mesopelagic and large fish unfished,avoidance,,same,99,priced earlier,no
+iron,Add iron to high-nutrient low-chlorophyll sea,removal,,same,94,priced earlier,no
+passive,Leave former pasture to regrow as forest,removal,,related,11,priced earlier,no
+pigs,Control feral pigs that root up soil,avoidance,,absent,,missed,no
+pleist,Dense large grazers to keep permafrost cold,avoidance,,same,59,priced earlier,no
+whale,Let great whales recover,removal,,same,99,priced earlier,no

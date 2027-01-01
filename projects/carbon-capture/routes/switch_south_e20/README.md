@@ -6,6 +6,8 @@
 
 Checked and corrected by a second AI session (end of page).
 
+**Which figure to carry (1 January 2027):** for liana cutting the summary carries the **$59** of the deeper note, [liana_e20](../liana_e20/README.md), not the $48-52 here: that note counts the Sabah department's own climber cutting as partly happening anyway and gives a single cutting a shorter life.
+
 All money is 2025 US dollars. "Expected" (E20) is all discounted spending over all discounted tonnes in 200,000 draws, refusals and failures included. Only carbon still standing at year 30 counts, as in [classc_e20](../classc_e20/README.md). Tags: [S] opened source, [D] derived, [A] assumed, [U] search extract or unverified. Rebuild: `python3 -B switch_south.py`.
 
 ## Designs and prices

@@ -1,0 +1,48 @@
+case,usd_per_net_t,p10,median,p90,share_no_removal,share_le_20,share_le_50,share_le_100,stopped_at_gate1,refused,stopped_at_gate2,run_to_end,expected_mt_per_yr_per_mha_offered,expected_spend_usd_m
+"floor, lean design plus controls and pay by results",2.2,,,,,,,,,,,,,
+"floor, lean design",2.15,,,,,,,,,,,,,
+"central, lean design plus controls and pay by results",16,,,,,,,,,,,,,
+"central, lean design",14.7,,,,,,,,,,,,,
+"ungated (fire_evidence_e20), need as a share",46.5,17.6,153,no removal,0.401,0.134,0.288,0.42,0,0.2,0,0.8,0.0373,20.5
+"ungated, no tree gain",141,53.4,537,no removal,0.401,0.00111,0.0887,0.211,0,0.2,0,0.8,0.0123,20.5
+"LEAN: wait, watch, gate 1, no controls",29.6,19.7,no removal,no removal,0.799,0.103,0.179,0.194,0.596,0.137,0,0.267,0.0172,6.01
+"LEAN, no tree gain",89.4,66.1,no removal,no removal,0.799,0.00133,0.0677,0.142,0.596,0.137,0,0.267,0.0057,6.01
+"FULL: lean plus controls, pay by results, gate 2",31.7,21.2,no removal,no removal,0.799,0.0899,0.18,0.196,0.575,0.137,0.0296,0.259,0.0177,6.62
+"FULL, no tree gain",95.8,70.4,no removal,no removal,0.799,0.000585,0.0592,0.138,0.575,0.137,0.0296,0.259,0.00585,6.62
+"step: wait only, no stop rule",39.8,17.2,286,no removal,0.49,0.135,0.317,0.438,0,0.321,0,0.679,0.0298,14
+"step: wait and count, bids not used",29.7,19.1,no removal,no removal,0.783,0.108,0.192,0.209,0.574,0.137,0,0.289,0.0185,6.5
+FULL with a pilot on a quarter of the land first,35,23.8,no removal,no removal,0.81,0.0702,0.17,0.185,0.575,0.137,0.0473,0.241,0.0131,5.43
+FULL without pay by results,30.8,18.9,no removal,no removal,0.767,0.111,0.206,0.225,0.479,0.178,0.0418,0.301,0.0198,7.23
+"CHECKED, carried: LEAN, others join half as fast, operator does not know",38,19,no removal,no removal,0.653,0.111,0.229,0.295,0.306,0.233,0,0.462,0.0218,9.77
+"CHECKED: FULL, others join half as fast, operator does not know",41.3,20.7,no removal,no removal,0.657,0.0926,0.222,0.287,0.276,0.233,0.0507,0.441,0.0218,10.6
+"CHECKED: LEAN, others join a quarter as fast, operator does not know",44.7,19.2,no removal,no removal,0.547,0.11,0.243,0.342,0.101,0.296,0,0.603,0.0236,12.5
+"CHECKED: LEAN, others join not at all within the wait, operator does not know",49.8,19.7,552,no removal,0.49,0.103,0.24,0.349,0.00193,0.321,0,0.677,0.0238,14
+"CHECKED: LEAN, gate stated in advance (go on only if forecast beats the ungated figure)",31,17.7,no removal,no removal,0.717,0.125,0.233,0.265,0.447,0.177,0,0.376,0.0223,8.18
+"CHECKED: LEAN, 1 independent holders, ceiling re-tuned",36.8,19.1,no removal,no removal,0.667,0.108,0.229,0.294,0.327,0.23,0,0.442,0.0214,9.31
+"CHECKED: LEAN, 3 independent holders, ceiling re-tuned",33.3,22.7,no removal,no removal,0.804,0.084,0.158,0.183,0.604,0.136,0,0.261,0.0149,5.87
+variant: base,29.6,19.7,no removal,no removal,0.799,0.102,0.179,0.194,0.595,0.137,0,0.268,0.0173,6.04
+variant: need 0.36,32.1,25,no removal,no removal,0.841,0.0764,0.138,0.153,0.675,0.112,0,0.213,0.0132,4.98
+"variant, ungated: need 0.36",55.6,20.1,173,no removal,0.399,0.0993,0.228,0.385,0,0.2,0,0.8,0.0313,20.5
+variant: need 0.50,28.1,17.2,no removal,no removal,0.748,0.133,0.23,0.246,0.501,0.163,0,0.336,0.0222,7.38
+"variant, ungated: need 0.50",40.1,16.3,130,no removal,0.399,0.167,0.351,0.46,0,0.2,0,0.8,0.0434,20.5
+variant: need spread in one hump (less to learn),33.4,26.1,no removal,no removal,0.837,0.0673,0.147,0.16,0.665,0.12,0,0.215,0.0127,4.98
+"variant, ungated: need spread in one hump (less to learn)",46.5,20.9,94.6,no removal,0.399,0.0892,0.368,0.508,0,0.2,0,0.8,0.0375,20.5
+"variant: need the same everywhere (nothing to learn, only the filter)",35.1,19.3,no removal,no removal,0.536,0.115,0.42,0.459,0.0621,0.321,0,0.617,0.0305,12.6
+"variant, ungated: need the same everywhere (nothing to learn, only the filter)",46.6,24.7,56.2,no removal,0.399,0.0312,0.464,0.583,0,0.2,0,0.8,0.0373,20.5
+"variant: joiners half as quick, operator knows",35.1,21.2,no removal,no removal,0.764,0.0908,0.178,0.212,0.518,0.168,0,0.314,0.0166,6.9
+"variant: joiners half as quick, operator does not know",38,19,no removal,no removal,0.652,0.111,0.229,0.295,0.304,0.234,0,0.462,0.0218,9.75
+variant: 6 independent holders watched,31.6,20.1,no removal,no removal,0.781,0.0997,0.181,0.207,0.549,0.159,0,0.291,0.0173,6.44
+variant: 30 independent holders watched,28.1,18.4,no removal,no removal,0.785,0.117,0.201,0.212,0.573,0.14,0,0.287,0.0193,6.43
+variant: desk screen raises the odds of need by 1.05 (as scoring did in the US reserve auction),29.4,19.3,no removal,no removal,0.795,0.105,0.184,0.199,0.586,0.14,0,0.274,0.0177,6.16
+variant: desk screen raises the odds of need by 1.5,27.7,20.5,no removal,no removal,0.833,0.0974,0.158,0.166,0.666,0.111,0,0.223,0.0158,5.17
+variant: gain real 0.65,34.4,24,no removal,no removal,0.848,0.0801,0.137,0.148,0.628,0.137,0,0.234,0.0132,5.36
+"variant, ungated: gain real 0.65",53.9,18.8,356,no removal,0.479,0.115,0.25,0.366,0,0.2,0,0.8,0.0323,20.5
+variant: gain real 0.85,26,18.1,no removal,no removal,0.769,0.118,0.206,0.223,0.592,0.137,0,0.271,0.0199,6.11
+"variant, ungated: gain real 0.85",41.2,16.8,110,no removal,0.319,0.151,0.327,0.478,0,0.2,0,0.8,0.0422,20.5
+variant: gain shown real,23.2,17.3,no removal,no removal,0.745,0.131,0.228,0.246,0.596,0.137,0,0.267,0.022,6.01
+"variant, ungated: gain shown real",36.7,16.2,88.2,no removal,0.239,0.169,0.368,0.535,0,0.2,0,0.8,0.0474,20.5
+variant: screening and watching shared by 10 projects,24.5,28.2,no removal,no removal,0.875,0.0733,0.117,0.123,0.745,0.0883,0,0.166,0.0112,3.24
+"variant: GOOD END: need 0.5, gain real 0.85",24.7,16.3,no removal,no removal,0.712,0.153,0.263,0.281,0.498,0.163,0,0.339,0.0255,7.43
+"variant, ungated: GOOD END: need 0.5, gain real 0.85",35.3,15.7,89.1,no removal,0.319,0.19,0.399,0.522,0,0.2,0,0.8,0.0492,20.5
+"variant: BAD END: need 0.36, one hump, joiners half as quick, gain real 0.65",53.8,37.6,no removal,no removal,0.824,0.0336,0.123,0.156,0.584,0.144,0,0.273,0.00961,6.1
+"variant, ungated: BAD END: need 0.36, one hump, joiners half as quick, gain real 0.65",64.4,25.7,417,no removal,0.479,0.052,0.261,0.394,0,0.2,0,0.8,0.027,20.5

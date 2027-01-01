@@ -1,6 +1,6 @@
 # Index of notes and full route table
 
-This page lists 122 notes: the 74 behind the [$5 summary](README.md) and forty-eight [added for the $20 target](#added-for-the-20-expected-cost-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
+This page lists 126 notes: the 74 behind the [$5 summary](README.md) and fifty-two [added for the $20 target](#added-for-the-20-expected-cost-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
 
 ## Index
 
@@ -85,7 +85,7 @@ This page lists 122 notes: the 74 behind the [$5 summary](README.md) and forty-e
 
 ## Added for the $20 expected-cost target
 
-Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](target20/README.md), with a [reviewer's packet for this target](review/target20.md). "Expected" counts refusals and failures. Thirteen notes on designing for lower cost were added on 1 January 2027; their routes are in the [$20 page's tables](target20/README.md#designing-for-lower-cost-1-2-january-2027), not in the route table below.
+Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](target20/README.md), with a [reviewer's packet for this target](review/target20.md). "Expected" counts refusals and failures. Seventeen notes on designing for lower cost were added on 1 January 2027; their routes are in the [$20 page's tables](target20/README.md#designing-for-lower-cost-1-2-january-2027), not in the route table below.
 
 | Note | Question | Headline | By |
 |---|---|---|---|
@@ -131,12 +131,16 @@ Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](targe
 | [iron_design_e20](iron_design_e20/README.md) | Ocean iron designed for lowest expected cost? | Class B, trial-gated Southern Ocean iron: expected $168, floor $13, paper case | O/S |
 | [vault_e20](vault_e20/README.md) | Keep gathered residue dry? | Dry-stored mill residue, $120-203 expected, paper cases, durability unproven | S/O |
 | [plough_e20](plough_e20/README.md) | Cheapest one-off deep ploughing? | One-off soil inversion; best of those priced $91 (43-158), class C, paper case; none at $20 | S/O |
-| [cells_e20](cells_e20/README.md) | Unpriced method cells with low floors? | Fourteen cells; none reaches $20; lowest of them savanna fire, $37, class C, paper case | S/O |
-| [fire_e20](fire_e20/README.md) | Early savanna burning, removal only? | Class C, paper case; expected $38 (floor 2, central 12); checked, was 26.5 | S/O |
+| [cells_e20](cells_e20/README.md) | Unpriced method cells with low floors? | Fourteen cells; none reaches $20; lowest of them savanna fire, $37, class C, paper case (now about $46, see `fire_evidence_e20`) | S/O |
+| [fire_e20](fire_e20/README.md) | Early savanna burning, removal only? | Class C, paper case; expected was $38, superseded by `fire_evidence_e20` (about $46) | S/O |
 | [purchase_e20](purchase_e20/README.md) | Buy pasture and let it regrow? | Buying pasture for regrowth, $135 expected against $58 for paying; class C, paper case | S/O |
-| [switch_south_e20](switch_south_e20/README.md) | Cheap management switches in the tropics and drylands? | Class C: lianas $48-52, others $82-298 | S/O |
+| [switch_south_e20](switch_south_e20/README.md) | Cheap management switches in the tropics and drylands? | Class C: lianas superseded by `liana_e20` ($59); others $82-298 | S/O |
 | [switch_north_e20](switch_north_e20/README.md) | Cheap switches in temperate and boreal land? | Class C, paper cases: cheapest $139 | S/O |
 | [gap_e20](gap_e20/README.md) | Which inputs carry each route's cost? | A map, not prices: no single input at its best end brings a real, documented site to $20 | S/O |
+| [fire_evidence_e20](fire_evidence_e20/README.md) | Is savanna burning's gain real, and does the land need the money? | Savanna burning, class C, paper case: floor 2.0, central 14, expected $46 (40-55) | O/S |
+| [liana_e20](liana_e20/README.md) | How cheap is liana cutting, done properly? | Liana cutting, Sabah; $59, class C, paper case | S/O |
+| [switch_sweep_e20](switch_sweep_e20/README.md) | Which cheap switches remain unpriced? | 120-cell sweep; cheapest new case $81, class C, paper | O/S |
+| [switch_list_e20](switch_list_e20/README.md) | What would a blind list of switches contain? | Blind list of 51 switches; floors only, not costs; completeness cannot be claimed | S, not checked |
 
 ## All routes
 

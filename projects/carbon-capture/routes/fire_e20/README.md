@@ -108,3 +108,5 @@ Wet zone: floor 1.92 -> 2.02; central 7.53 -> 11.8; allowed and working 9.87 -> 
 **What could double or halve it.** Half: showing both that the gain is real and that the land needs the money ($14.2). Double: gains half as large ($72.6), or a 30% chance that the land needs the money ($62.7).
 
 **For the summary page:** Early, cooler savanna burning on new land in northern Australia is a paper case with an expected cost of about $38 per net tonne, stores carbon only for decades and only while the burning continues, and its gain has never been measured on a managed landscape.
+
+*1 January 2027, later:* a [re-examination of the two judged inputs](../fire_evidence_e20/README.md), checked by the second AI model, moves the wet-zone expected cost from $37.7 to about **$40-55 per net tonne** (carried: $46); the figures above are not revised.

@@ -1,0 +1,20 @@
+key,url,what_was_read,date_opened,status
+scielo_resr2025,https://www.scielo.br/j/resr/a/zYCWvfYvfPtVzCyp4Jsk4LC/?lang=pt,"Fernandes et al. 2025, RESR 63 e295238, through a page-reading tool: pasture (MapBiomas), herd and stocking by regional 2023; state pasture degradation",2027-01-01,opened
+incra_ac25,https://www.gov.br/incra/pt-br/assuntos/governanca-fundiaria/relatorio-de-analise-de-mercados-de-terras/RAMT_SR14_AC_2025.pdf/@@download/file,"INCRA Acre land market report 2025: zone members, Jurua text on who holds land, sample table, price tables 2, 10 and 11; no lease figure found",2027-01-01,opened
+sudam_pids,https://www.gov.br/sudam/pt-br/central-de-conteudo/publicacoes-institucionais/plano-int-desen-sustentavel-vale-do-jurua.pdf,"SUDAM plan for the Jurua valley 2026: herd by municipality (IBGE 2024), settlements, protected areas, cleared area to 2024",2027-01-01,opened
+rem2022,https://imc.ac.gov.br/wp-content/uploads/2024/05/Relatorio-Anual-2022-REM-Acre-Fase-2_final-31-03-1.pdf,"REM Acre annual report 2022: share cleared by municipality, clearing by land tenure (state)",2027-01-01,opened
+sema_prodes,https://sema.ac.gov.br/wp-content/uploads/2025/02/Relatorio-Desmatamento-PRODES-2022_2023.pdf,"state PRODES report 2022-2023: cleared area of the Jurua regional",2027-01-01,opened
+amazonia2030,https://amazonia2030.org.br/wp-content/uploads/2025/09/The-Vocation-of-Forest-Restoration-in-the-Amazon-Based-on-Secondary-Vegetation.pdf,"secondary vegetation 6+ years by mesoregion 2023 (Table 1); Amazon-wide loss 27 % in 2019-2023",2027-01-01,opened
+ipam2026,https://ipam.org.br/vale-do-jurua-abre-dialogo-para-avancar-na-gestao-integrada-do-fogo/,"institute news, 25 Aug 2026, through a page-reading tool: 200 ha in recovery, 16 families on pasture",2027-01-01,opened
+antimary,https://revistas.ufpr.br/floresta/article/download/74444/48310,"Tanomaru Junior et al. 2023, Floresta 53: restoration costs on plots in a state forest in eastern-central Acre; cites Benini et al. 2017 Amazon natural regeneration R$2,385/ha, firebreak R$1.50/m, fence R$10.22/m",2027-01-01,opened
+fgv2023,https://agro.fgv.br/noticia/custos-de-recuperacao-de-areas-degradadas-na-amazonia-brasileira,"Acre 22 % degraded (2021); no Jurua figure",2027-01-01,opened
+emb28221,https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1187079/1/28221.pdf,"Embrapa 2026 pasture degradation study; farms near Rio Branco only; not used",2027-01-01,opened
+emb25540,https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1016949/1/25540.pdf,"Embrapa pasture recovery in Acre; downloaded, nothing new used",2027-01-01,opened
+alencar2021,https://www.ufac.br/ppgca/dissertacoes/2021/uilamir-costa-de-alencar-analise-da-dinamica-socioambiental-e-os-impactos-do-processo-de-ocupacao-das-margens-do-rio-jurua.pdf,"thesis on Jurua riverbank land use 2005-2020; no re-clearing rate; not used",2027-01-01,opened
+forest_design,../forest_design/README.md,"earlier area derivation and zone inputs (sibling note)",2027-01-01,opened
+standing_e20,../standing_e20/README.md,"model, draws and loss inputs (sibling note and script)",2027-01-01,opened
+ramt2022,https://www.gov.br/incra/pt-br/assuntos/governanca-fundiaria/relatorio-de-analise-de-mercados-de-terras/RAMT_SRAC_2022.pdf,"returned a web page, not the report",2027-01-01,could_not_open
+emb27915,https://ainfo.cnptia.embrapa.br/digital/bitstream/doc/1169939/1/27915.pdf,"download timed out and was unreadable; the search summary says it surveys eastern Acre only",2027-01-01,could_not_open
+ibge_census,,"municipal pasture tables of the 2017 farm census: no published page found; the query service is a data service and was not used",2027-01-01,could_not_open
+mapbiomas_platform,,"municipal pasture and vigour tables: data platform, not used",2027-01-01,could_not_open
+ipca,https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/42414-ipca-vai-a-0-52-em-dezembro-e-fecha-o-ano-em-4-83.html,"independent check: consumer price rises 2018-2024 by year, from search extracts of this and related pages; 44 % in all",2027-01-01,search_summary_only

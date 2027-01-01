@@ -1,0 +1,34 @@
+route,case,expected_usd_per_net_t,share_le_20
+island,"as modeled (40,000 draws)",161,0.0028
+legume,"as modeled (40,000 draws)",268,0.0001
+budworm,"as modeled (40,000 draws)",273,2.5e-05
+phosph,"as modeled (40,000 draws)",142,0.00032
+nofire,"as modeled (40,000 draws)",80.8,0.0026
+island,no one else would pay (share happening anyway 0),75.5,0.027
+island,carbon difference as the paper uses it (90 t C/ha),48.6,0.075
+island,cost as on northern Isabela (14),60.4,0.059
+island,Isabela cost and no one else would pay,28.4,0.2
+island,Santa Cruz result as published (0.515 x 90),27.5,0.23
+island,"Santa Cruz result as published, no one else would pay",13,0.45
+island,Santa Cruz cover change (0.515) with measured sage scrub carbon (24),102,0.0027
+island,"the same, Isabela cost, no one else would pay",18.1,0.4
+island,consent certain,158,0.0045
+island,carbon difference 9 t C/ha (surface soil only),484,0
+legume,"gain 0.47 as reported, never zero",141,0
+legume,gain 0.28 (equal soil mass),455,0
+legume,stand always establishes,160,0.0013
+legume,no herd creep or nitrous oxide,166,0.00015
+legume,cost 65 a hectare with full establishment (not shown anywhere),75.2,0.035
+budworm,"all sprayed stands would have been eaten, none sprayed anyway",65.6,0.027
+budworm,each sprayed hectare protects three,90.8,0.0067
+phosph,nobody else would fertilise,42.8,0.082
+phosph,carbon never felled and nobody else would fertilise,22.7,0.38
+nofire,gain 1.19 (Cerrado),37.9,0.038
+nofire,gain 0.35 (Kruger),128,0
+nofire,consent certain,79.8,0.0044
+nofire,"gain 1.19, consent certain, never zero",33.6,0.073
+phosph,"check: only 5 of 28 years' growth still standing at year 30 (felled at 25; keep 5/28, rough)",437,0
+nofire,check: fire prevention does half as much (effect multiplier 0.5),161,0
+island,"first run, before the sage scrub measurements were read (median 18, ratio 6), 200,000 draws",212,
+island,"first run, central",105,
+island,"first run, floor",1.17,

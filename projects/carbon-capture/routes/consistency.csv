@@ -423,14 +423,14 @@ Iron-salt aerosol expected,USD/net t,iron_design_e20,275,cells_e20,792,about 275
 Full inversion ploughing floor (U06),USD/net t,plough_e20,5.6,coverage_e20,5.6,5.6,coverage_e20,agree,Not what anyone would pay
 Deep soil flipping floor (U07),USD/net t,plough_e20,7.8,coverage_e20,7.8,7.8,coverage_e20,agree,plough_e20 expected for flipping is 140
 Savanna fire lowest cost (U09),USD/net t,cells_e20,2.0 floor,coverage_e20,12 (bound),2.0,fire_e20,differ-explained,coverage_e20 read no carbon gain in a source; cells_e20 uses field and model evidence on dead matter
-Savanna fire expected,USD/net t,cells_e20,37,fire_e20,38,38,fire_e20,differ-explained,fire_e20 explains that three input differences nearly cancel
+Savanna fire expected,USD/net t,cells_e20,37,fire_e20,38,46,fire_evidence_e20,differ-explained,fire_e20 explains its match with cells_e20; both are replaced by 46 in fire_evidence_e20 (dated lines)
 Savanna fire floor,USD/net t,cells_e20,2.0,fire_e20,2.0,2.0,fire_e20,agree,Class C; paper case
 "Paying the owner, Acre, reused as the comparison for buying",USD/net t,purchase_e20,"58.4 (payment design, same place)",standing_e20,58,58,standing_e20,agree,Class C; paper case for the purchase side
 "Paying the owner, Acre far west (Jurua), reused",USD/net t,purchase_e20,44.9,standing_e20,45,45,standing_e20,agree,Area derived; not a documented place
 "Buying against paying, Acre",USD/net t,purchase_e20,135 bought,standing_e20,58 paid,58 paid; 135 bought,purchase_e20,differ-explained,Different designs: capital on land and buyer-only costs
 "Acre forest cost, purchase note against forest design",USD/net t,purchase_e20,58.4 (payment design),forest_design,48,58,standing_e20,differ-explained,standing_e20 explains the rise from 48 with measured survival
-"Savanna early burning expected, as quoted",USD/net t,switch_south_e20,38,fire_e20,38,38,fire_e20,agree,Class C; paper case
-"Savanna early burning expected, as quoted",USD/net t,switch_north_e20,about 38,fire_e20,38,38,fire_e20,agree,Class C; paper case
+"Savanna early burning expected, as quoted",USD/net t,switch_south_e20,38,fire_e20,38,46,fire_evidence_e20,stale,Quotes fire_e20's earlier figure; replaced by fire_evidence_e20
+"Savanna early burning expected, as quoted",USD/net t,switch_north_e20,about 38,fire_e20,38,46,fire_evidence_e20,stale,Quotes fire_e20's earlier figure; replaced by fire_evidence_e20
 "Restored wetland or pond case, documented prices against paper case",USD/net t,switch_south_e20,298 (reopening shrimp ponds),classc_e20,"21 (mangroves, paper)",not settled; 298 is the priced case,switch_south_e20,differ-explained,"switch_south_e20: classc_e20 assumed cheaper works, no owner payment and higher success"
 "Imperata fire breaks expected, as quoted",USD/net t,switch_south_e20,147,classc_e20,147,147,classc_e20,agree,Not redone
 "Tigray exclosures expected, as quoted",USD/net t,switch_south_e20,59,forest_design,59.3,59,forest_design,agree,Not redone
@@ -440,3 +440,18 @@ Baseline: Rosignano wastewater,USD/net t,gap_e20,605,consent_e20,605,605,consent
 Baseline: forest slash buried,USD/net t,gap_e20,85.2,expected,85,85,expected,agree,Class B
 "Baseline: idle carbide-slag yard, Qingzhen",USD/net t,gap_e20,352,idle_lime_e20,352,352,idle_lime_e20,agree,Idle-lime note also gives 707 on the checker's chances
 "Baseline: Gulf basin bagasse (quoted, not re-run)",USD/net t,gap_e20,256,anoxic_e20,256,256,anoxic_e20,agree,Storage class unproven
+"Savanna early burning expected, re-examined",USD/net t,fire_evidence_e20,46 (40-55),fire_e20,37.7,46,fire_evidence_e20,differ-explained,fire_e20 carries a dated line: dead-wood gain and chance of need re-examined
+"Savanna early burning expected, cell U09",USD/net t,fire_evidence_e20,46 (40-55),cells_e20,36.7,46,fire_evidence_e20,differ-explained,cells_e20 carries a dated line pointing to the re-examination
+Savanna early burning floor,USD/net t,fire_evidence_e20,2.0,fire_e20,2.0,2.0,fire_evidence_e20,agree,Class C; paper case
+Savanna early burning central,USD/net t,fire_evidence_e20,14,fire_e20,11.8,14,fire_evidence_e20,differ-explained,"About half the dead-wood gain, recomputed from the trial paper"
+"Savanna early burning expected, as quoted in the sweep",USD/net t,switch_sweep_e20,38,fire_evidence_e20,46,46,fire_evidence_e20,stale,switch_sweep_e20 still quotes the earlier figure
+Liana cutting expected,USD/net t,liana_e20,59,switch_south_e20,48-52,59,liana_e20,differ-explained,Both notes state the reason: department cutting partly happens anyway; shorter life for one cutting
+Liana cutting floor,USD/net t,liana_e20,2.6,switch_south_e20,1.8-2.5,2.6,liana_e20,differ-explained,"liana_e20 check moved to two cuttings, floor 2.05 to 2.62"
+"Liana cutting expected, as quoted in the sweep",USD/net t,switch_sweep_e20,48-59,liana_e20,59,59,liana_e20,differ-explained,sweep check records the change from 48-52 to 48-59
+Priced cell quoted: Kenyan rangeland grazing,USD/net t,switch_sweep_e20,54,classc_e20,54,54,classc_e20,agree,Gain never measured
+"Priced cell quoted: stump regrowth on farm land, Sahel",USD/net t,switch_sweep_e20,90,classc_e20,about 90,90,classc_e20,agree,
+Priced cell quoted: bog moss farmed and buried,USD/net t,switch_sweep_e20,130 (bound),coverage_e20,130 (bound),130,coverage_e20,agree,"A bound, not an expected cost"
+Priced cell quoted: floating plants buried,USD/net t,switch_sweep_e20,65 (bound),coverage_e20,65 (bound),65,coverage_e20,agree,"A bound, not an expected cost"
+Priced cell quoted: fenced horse and bison herds,USD/net t,switch_sweep_e20,"2,590",cells_e20,"2,590","2,590",cells_e20,agree,Mostly avoided thaw
+Priced cell quoted: clay on plankton blooms,USD/net t,switch_sweep_e20,"13,300",cells_e20,"13,300","13,300",cells_e20,agree,
+Switch list floors are not costs (FMNR example),USD/net t,switch_list_e20,2.6 (floor from search extracts),classc_e20,90 (expected),90,classc_e20,differ-explained,switch_list_e20 states its floors are not costs; no floor in it may be carried as a cost

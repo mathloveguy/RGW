@@ -1,5 +1,7 @@
 # The unpriced cells with low floors, priced in expectation
 
+> **Later findings (1 January 2027):** U09, earlier savanna burning, was re-examined on gain and need and is now expected at about $46, not $37, paper case ([fire evidence note](../fire_evidence_e20/README.md)).
+
 **These are AI model results from desk work. Nothing was measured by us, nobody was contacted, and no expert has reviewed this.**
 
 **Result.** None of the fourteen cells reaches an expected $20 per net tonne. The lowest is earlier savanna burning, at an expected **$37** (floor $2.0, central $11), but it stores carbon only for decades, its gain has not been measured in any programme, and its chances are our judgment.

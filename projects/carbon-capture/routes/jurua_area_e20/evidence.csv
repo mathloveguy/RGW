@@ -1,0 +1,36 @@
+zone,item,value,unit,tag,source_key
+Jurua,pasture area 2023 (MapBiomas),221492,ha,S,scielo_resr2025
+Jurua,cattle 2023 (state animal agency),152534,head,S,scielo_resr2025
+Jurua,stocking 2023,0.69,head/ha,S,scielo_resr2025
+Tarauaca-Envira,pasture area 2023 (MapBiomas),342841,ha,S,scielo_resr2025
+Tarauaca-Envira,cattle 2023,520824,head,S,scielo_resr2025
+Tarauaca-Envira,stocking 2023,1.52,head/ha,S,scielo_resr2025
+Acre,pasture area 2023 (MapBiomas),2441718,ha,S,scielo_resr2025
+Acre,stocking 2023,2.04,head/ha,S,scielo_resr2025
+Acre,share of pasture degraded (severe 1.7 + intermediate 20.6 %),22.3,%,S,scielo_resr2025
+Jurua,"cattle 2024, Cruzeiro do Sul",65854,head,S,sudam_pids
+Jurua,"cattle 2024, Mancio Lima",31209,head,S,sudam_pids
+Jurua,"cattle 2024, Marechal Thaumaturgo",18763,head,S,sudam_pids
+Jurua,"cattle 2024, Porto Walter",23256,head,S,sudam_pids
+Jurua,"cattle 2024, Rodrigues Alves",32751,head,S,sudam_pids
+Jurua,"land cleared by 2021 (PRODES), Cruzeiro do Sul",112429,ha,D,rem2022
+Jurua,"land cleared by 2021 (PRODES), Mancio Lima",43613,ha,D,rem2022
+Jurua,"land cleared by 2021 (PRODES), Marechal Thaumaturgo",32764,ha,D,rem2022
+Jurua,"land cleared by 2021 (PRODES), Porto Walter",23852,ha,D,rem2022
+Jurua,"land cleared by 2021 (PRODES), Rodrigues Alves",53528,ha,D,rem2022
+Jurua,"land cleared by 2024 (PRODES), five municipalities",215772,ha,S,sudam_pids
+Jurua,"land cleared (PRODES), regional as tabulated by the state",281455,ha,S,sema_prodes
+Jurua,"secondary vegetation aged 6 years or more, 2023 (Jurua Valley mesoregion, wider than the five municipalities)",42383,ha,D,amazonia2030
+Jurua,agrarian reform settlements: 41,851800,"ha of settlement, not pasture",S,sudam_pids
+Jurua,land in pasture or agroforestry recovery by one institute's programme,200,ha,S,ipam2026
+Jurua,"low-capacity pasture price, total value (5 samples)",2996.05,R$/ha,S,incra_ac25
+Jurua,rent derived from price,23.8,$/ha/y,D,incra_ac25
+Tarauaca-Envira,"low-capacity pasture price, total value (4 samples)",4533.69,R$/ha,S,incra_ac25
+Tarauaca-Envira,rent derived from price,36,$/ha/y,D,incra_ac25
+Jurua,"formed pasture price, all capacities (15 samples)",7309.58,R$/ha,S,incra_ac25
+Jurua,pasture area as previously derived from cattle,71321,ha,D,forest_design
+Jurua,pasture-equivalent of 2023 herd at the state stocking rate,74772,ha,D,scielo_resr2025
+Jurua,pasture x state degraded share,49393,ha,D,scielo_resr2025
+Jurua,"low-capacity share of the sampled pasture area (2,974 of 5,084 ha)",58.5,%,D,incra_ac25
+Jurua,pasture as a share of land cleared to 2023 (state table),78.7,%,D,sema_prodes
+Acre,pasture as a share of land cleared to 2023 (state table),93.1,%,D,sema_prodes

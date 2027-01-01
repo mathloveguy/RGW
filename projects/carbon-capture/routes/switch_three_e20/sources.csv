@@ -1,0 +1,34 @@
+key,url,what_was_read,date_opened,status
+holdo2009,https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1000210,sink 40-70 t C per km2 a year; model; 25000 km2; elephants weak; first 100000 characters,2027-01-01,opened
+mduma1999,https://data.zhenzhi.com/details/1/898398721,wildebeest regulated by food; stable 1977-1993; poaching minor,2027-01-01,search extract only
+wilmers2016,https://bpb-us-e1.wpmucdn.com/sites.ucsc.edu/dist/0/1412/files/2016/10/Wilmers_et_al-2016-Ecosphere.pdf,"checker: PDF text read; +24.0-52.0 g C/m2/y for Isle Royale from exclosure plots and a predator-prey curve; -30.03 to -102.88 in Yellowstone grassland; partial budgets",2027-01-01,opened
+wilmers_numbers,https://pmc.ncbi.nlm.nih.gov/articles/PMC5877955,boreal gain 24-52 g C per m2 a year,2027-01-01,search extract only
+yale_climate_players,https://environment.yale.edu/news/article/climate-players-animals-can-swing-a-landscapes-capacity-to-store-carbon,general statements on moose and wildebeest; no wolf figure,2027-01-01,opened
+yale_wildebeest,https://environment.yale.edu/news/article/carbon-cycle-models-underestimate-indirect-role-of-animals,the list's source s02; no per-hectare figure,2027-01-01,opened
+s19,https://pmc.ncbi.nlm.nih.gov/articles/PMC3829910,the list's cost source for grazers,2027-01-01,could_not_open (browser check)
+pmc_holdo,https://pmc.ncbi.nlm.nih.gov/articles/PMC2740867,copy of Holdo 2009,2027-01-01,could_not_open (browser check); journal copy used
+s03,https://eco.confex.com/eco/2014/webprogram/Paper48391.html,the list's wolf abstract,2027-01-01,could_not_open (host not found)
+wiley,https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecs2.1501,wolf paper,2027-01-01,could_not_open (403)
+yale_ref,https://environment.yale.edu/bibcite/reference/2509,wolf abstract,2027-01-01,could_not_open (404)
+eos_moose,https://eos.org/research-spotlights/munching-moose-cool-forest-floors,Norway clear-cuts with and without moose; albedo offsets about two thirds,2027-01-01,opened
+moose_newfoundland,https://research.library.mun.ca/16377,thesis: exclosures found no moose effect on carbon storage,2027-01-01,search extract only
+colorado,https://www.coloradopolitics.com/2025/07/18/colorados-wolf-restoration-program-costs-exceed-8-million-over-5-years-b2d92992-974d-4737-9a2c-ab5bde8c96b0/,programme budget about US$3.6M,2027-01-01,search extract only
+minnesota,https://files.dnr.state.mn.us/aboutdnr/legislativeinfo/biennial-budget-factsheets/2009/faw-gray-wolf-management.pdf,US$220000 a year requested,2027-01-01,search extract only
+qld_carbon,https://www.qld.gov.au/environment/plants-animals/habitats/regrowth/regrowth-guides/brigalow/brigalow-carbon,regrowth 3.3-5.5 t CO2e per ha a year,2027-01-01,opened
+qld_retention,https://publish.csiro.au/RJ/RJ08055,50-year modelled retention 71.5 t CO2e per ha,2027-01-01,search extract only
+qld_slats_2223,https://www.qld.gov.au/environment/land/management/mapping/statewide-monitoring/slats/slats-reports/2022-23-slats-report/statewide-breakdown,clearing under 15 y 92311 ha,2027-01-01,opened
+qld_slats_2122,https://www.qld.gov.au/environment/land/management/mapping/statewide-monitoring/slats/slats-reports/2021-22-slats-report/statewide-breakdown,clearing under 15 y 97090 ha,2027-01-01,opened
+qld_slats_2018,https://www.qld.gov.au/environment/land/management/mapping/statewide-monitoring/slats/slats-reports/2018-baseline,3.9 million ha under 15 y (preliminary),2027-01-01,opened
+whish2016,https://connectsci.au/rj/article/38/3/319/73076/Implications-of-retaining-woody-regrowth-for,abstract: A$2-4 per t CO2e offsets losses; gross margin down up to 24 percent,2027-01-01,opened (abstract only)
+gm_extract,https://era.daf.qld.gov.au/3100/1/RJ10005.pdf,gross margin A$218 per adult equivalent,2027-01-01,search extract only
+rj15084,https://era.daf.qld.gov.au/5399/1/RJ15084.pdf,regrowth economics,2027-01-01,could_not_open (access denied)
+gowen2012,https://ageconsearch.umn.edu/record/124311/files/2012AC%20Gowen%20CP.pdf,regrowth economics,2027-01-01,could_not_open (403)
+ritchie2014,https://peerj.com/articles/233,Serengeti soil carbon under grazing,2027-01-01,could_not_open (403); search extract only
+dcceew187,https://consult.dcceew.gov.au/independent-review-of-accu/submission/view/187,the list's regrowth source s18; page holds no content,2027-01-01,opened (empty)
+standing_e20,../standing_e20/README.md,study note and its script,2027-01-01,study note read
+ausilio2021,https://www.frontiersin.org/articles/10.3389/fevo.2020.577963/full,"Sweden 2003-2016: moose more abundant inside wolf territories, browsing intensity unchanged, hunters cause most moose deaths",2027-01-01,opened (checker)
+isle_royale,https://www.mtu.edu/news/2026/04/isle-royale-wolf-population-nears-historic-high-as-moose-numbers-plummet.html,"19 wolves released 2018-2019; 524 moose in 2026 after about 2000 in 2019",2027-01-01,search extract only (checker)
+acnr_method,https://cer.gov.au/schemes/australian-carbon-credit-unit-scheme/accu-scheme-methods/avoided-clearing-native-regrowth-method-closed,"method closed 31 March 2025; two past clearings and an unrestricted right to clear",2027-01-01,opened (checker)
+macintosh2024,https://phys.org/news/2024-03-forest-regeneration-offset-carbon-emissions.pdf,"182 projects; almost 80 percent negative or negligible change in tree cover; mirrored adjacent land",2027-01-01,opened (checker; university release)
+qld_law,https://www.qld.gov.au/environment/land/management/vegetation/clearing-laws/requirements,"high-value regrowth means not cleared for 15 years",2027-01-01,search extract only (checker)
+carrying,https://publish.csiro.au/AN/AN20135,"cleared central Queensland pasture 3.58-5.92 ha per adult equivalent",2027-01-01,search extract only (checker)

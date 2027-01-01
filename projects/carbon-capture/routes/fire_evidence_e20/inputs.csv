@@ -1,0 +1,6 @@
+input,before,after,tag_and_reason
+"dead matter, t CO2/ha (low, middle, high)",0.7; 2; 5.2,0.354; 1.06; 5.2,"D on S: trial gap 2.05 t CO2/ha times the measured project shift; low a third of that, high the Cook 2016 model, unchanged"
+"live trees, t CO2/ha/y",-0.02; 0.16; 0.37,unchanged,no measurement on a managed landscape found that is better
+chance the gain is real,0.75,0.75 (0.65-0.85),"A: fire change confirmed, tree gain still unmeasured; evidence points both ways"
+chance the land needs the money,0.5,0.43 (range 0.36-0.5; ends 0.2-0.5),"A: midpoint of 0.5 (fire_e20, which already counted the 2026 method) and 0.36 (0.65 that the method draws the land, then 0.15, else 0.75); no source fixes either"
+share that would come anyway,0.1; 0.3; 0.4,unchanged,"D: recomputed by fire severity, see evidence.csv"

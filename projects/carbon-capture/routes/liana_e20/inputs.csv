@@ -1,0 +1,77 @@
+case,input,form,a,b,c,tag
+sabah_protected,cost,triangular low/mode/high,70,120,250,S 140-330 a hectare from contracts for the treatment (two cuttings); split and top A
+sabah_protected,rate,lognormal median / 95th:5th / cap,1.0,4,1.8,A on S 1.31 t C/ha/y above ground at the site
+sabah_protected,dur,triangular low/mode/high,7,12,20,"A on S: 9 years measured, 19 in the longest study"
+sabah_protected,dead,triangular low/mode/high,0.5,2,5,A: t C/ha lost as cut lianas rot
+sabah_protected,keep,triangular low/mode/high,0.5,0.85,1.0,A: self-thinning
+sabah_protected,mrv,triangular low/mode/high,1,3,8,A: USD/ha/y
+sabah_protected,ovh,triangular low/mode/high,0.1,0.2,0.45,A
+sabah_protected,leak,triangular low/mode/high,0,0.05,0.2,A
+sabah_protected,h,lognormal median / 95th:5th / cap,0.015,9,0.2,A
+sabah_protected,s,triangular low/mode/high,0.05,0.15,0.5,"A on U: blocks outside the department's plan; 16,019 ha planned for 2018-2027 of about 188,000 not yet treated"
+sabah_protected,chance of no gain,weight,0.15,,,A
+sabah_protected,chance refused before work,weight,0.1,,,A
+sabah_protected,chance of collapse (10 %/y extra loss from a random year),weight,0.1,,,A
+sabah_protected,"spent if refused, USD/ha",point,15,,,A
+sabah_again,cost,triangular low/mode/high,70,120,250,S 140-330 a hectare from contracts for the treatment (two cuttings); split and top A
+sabah_again,rate,lognormal median / 95th:5th / cap,1.0,4,1.8,A on S 1.31 t C/ha/y above ground at the site
+sabah_again,dur,triangular low/mode/high,7,12,20,"A on S: 9 years measured, 19 in the longest study"
+sabah_again,dead,triangular low/mode/high,0.5,2,5,A: t C/ha lost as cut lianas rot
+sabah_again,keep,triangular low/mode/high,0.5,0.85,1.0,A: self-thinning
+sabah_again,mrv,triangular low/mode/high,1,3,8,A: USD/ha/y
+sabah_again,ovh,triangular low/mode/high,0.1,0.2,0.45,A
+sabah_again,leak,triangular low/mode/high,0,0.05,0.2,A
+sabah_again,h,lognormal median / 95th:5th / cap,0.015,9,0.2,A
+sabah_again,s,triangular low/mode/high,0.05,0.15,0.4,A: climber cutting before felling is prescribed (U)
+sabah_again,year,triangular low/mode/high,15,25,40,"A: next harvest, years from cutting"
+sabah_again,back,triangular low/mode/high,0.5,0.8,1.0,A: share of the extra carbon given back
+sabah_again,chance of no gain,weight,0.15,,,A
+sabah_again,chance refused before work,weight,0.1,,,A
+sabah_again,chance of collapse (10 %/y extra loss from a random year),weight,0.1,,,A
+sabah_again,"spent if refused, USD/ha",point,15,,,A
+sabah_retired,cost,triangular low/mode/high,70,120,250,S 140-330 a hectare from contracts for the treatment (two cuttings); split and top A
+sabah_retired,rate,lognormal median / 95th:5th / cap,1.0,4,1.8,A on S 1.31 t C/ha/y above ground at the site
+sabah_retired,dur,triangular low/mode/high,7,12,20,"A on S: 9 years measured, 19 in the longest study"
+sabah_retired,dead,triangular low/mode/high,0.5,2,5,A: t C/ha lost as cut lianas rot
+sabah_retired,keep,triangular low/mode/high,0.5,0.85,1.0,A: self-thinning
+sabah_retired,mrv,triangular low/mode/high,1,3,8,A: USD/ha/y
+sabah_retired,ovh,triangular low/mode/high,0.1,0.2,0.45,A
+sabah_retired,leak,triangular low/mode/high,0,0.05,0.2,A
+sabah_retired,h,lognormal median / 95th:5th / cap,0.015,9,0.2,A
+sabah_retired,s,triangular low/mode/high,0,0.05,0.3,A
+sabah_retired,rent,triangular low/mode/high,10,30,80,A: USD/ha/y forgone timber rent; not sourced
+sabah_retired,chance of no gain,weight,0.15,,,A
+sabah_retired,chance refused before work,weight,0.35,,,A
+sabah_retired,chance of collapse (10 %/y extra loss from a random year),weight,0.1,,,A
+sabah_retired,"spent if refused, USD/ha",point,25,,,A
+bolivia_again,cost,triangular low/mode/high,30,80,165,"A on S: 23.6 person-hours/ha, 15 USD about 2000; U 16 USD Amazon; today's wages and supervision A"
+bolivia_again,rate,lognormal median / 95th:5th / cap,0.9,5,2.0,A: S Neotropics growth effects large; S 2.5 t C/ha/y for 3 years in Panama secondary forest; none in a logged concession
+bolivia_again,dur,triangular low/mode/high,7,12,20,"A on S: 9 years measured, 19 in the longest study"
+bolivia_again,dead,triangular low/mode/high,0.5,2,5,A: t C/ha lost as cut lianas rot
+bolivia_again,keep,triangular low/mode/high,0.5,0.85,1.0,A: self-thinning
+bolivia_again,mrv,triangular low/mode/high,1,3,8,A: USD/ha/y
+bolivia_again,ovh,triangular low/mode/high,0.1,0.2,0.45,A
+bolivia_again,leak,triangular low/mode/high,0,0.05,0.2,A
+bolivia_again,h,lognormal median / 95th:5th / cap,0.02,9,0.2,A: fire
+bolivia_again,s,triangular low/mode/high,0,0.05,0.3,A
+bolivia_again,year,triangular low/mode/high,15,25,40,"A: next harvest, years from cutting"
+bolivia_again,back,triangular low/mode/high,0.5,0.8,1.0,A: share of the extra carbon given back
+bolivia_again,chance of no gain,weight,0.2,,,A
+bolivia_again,chance refused before work,weight,0.15,,,A
+bolivia_again,chance of collapse (10 %/y extra loss from a random year),weight,0.2,,,A
+bolivia_again,"spent if refused, USD/ha",point,15,,,A
+bolivia_retired,cost,triangular low/mode/high,30,80,165,"A on S: 23.6 person-hours/ha, 15 USD about 2000; U 16 USD Amazon; today's wages and supervision A"
+bolivia_retired,rate,lognormal median / 95th:5th / cap,0.9,5,2.0,A: S Neotropics growth effects large; S 2.5 t C/ha/y for 3 years in Panama secondary forest; none in a logged concession
+bolivia_retired,dur,triangular low/mode/high,7,12,20,"A on S: 9 years measured, 19 in the longest study"
+bolivia_retired,dead,triangular low/mode/high,0.5,2,5,A: t C/ha lost as cut lianas rot
+bolivia_retired,keep,triangular low/mode/high,0.5,0.85,1.0,A: self-thinning
+bolivia_retired,mrv,triangular low/mode/high,1,3,8,A: USD/ha/y
+bolivia_retired,ovh,triangular low/mode/high,0.1,0.2,0.45,A
+bolivia_retired,leak,triangular low/mode/high,0,0.05,0.2,A
+bolivia_retired,h,lognormal median / 95th:5th / cap,0.02,9,0.2,A: fire
+bolivia_retired,s,triangular low/mode/high,0,0.05,0.3,A
+bolivia_retired,rent,triangular low/mode/high,3,7,20,"A on U: 16 USD/ha is 8 % of logging profit, so about 200 a cycle, about 7 a year"
+bolivia_retired,chance of no gain,weight,0.2,,,A
+bolivia_retired,chance refused before work,weight,0.35,,,A
+bolivia_retired,chance of collapse (10 %/y extra loss from a random year),weight,0.2,,,A
+bolivia_retired,"spent if refused, USD/ha",point,25,,,A

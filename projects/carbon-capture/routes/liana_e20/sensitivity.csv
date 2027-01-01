@@ -1,0 +1,34 @@
+case,change,expected_usd_per_net_t,share_le_20
+sabah_protected,"as modeled (40,000 draws)",59.2,0.067
+sabah_again,"as modeled (40,000 draws)",237,0.02
+sabah_retired,"as modeled (40,000 draws)",126,0.00093
+bolivia_again,"as modeled (40,000 draws)",302,0.033
+bolivia_retired,"as modeled (40,000 draws)",81.4,0.036
+sabah_protected,"gain 1.31 known, never zero",35.1,0.11
+sabah_protected,gain 0.7,121,0.00068
+sabah_protected,gain 0.35,no removal,0
+sabah_protected,chance of no gain 0.4,107,0.048
+sabah_protected,extra growth lasts 20 years,42,0.14
+sabah_protected,extra growth lasts 6 years,159,0.003
+sabah_protected,a quarter cut anyway (first version's middle value),60.4,0.062
+sabah_protected,gain stops after 3 years,no removal,0
+sabah_protected,none would be cut anyway,45.4,0.13
+sabah_protected,three quarters would be cut anyway,181,0
+sabah_protected,cost per cutting 70,32.1,0.23
+sabah_protected,cost per cutting 235,90.4,0.0053
+sabah_protected,monitoring 0.5 USD/ha/y (shared laser programme),53.3,0.095
+sabah_protected,no rot of cut lianas,39.1,0.13
+sabah_protected,rot 5 t C/ha,123,0.028
+sabah_protected,yearly loss 5 %,162,5e-05
+sabah_protected,"gain 1.31, 20 years, never zero",26,0.27
+sabah_again,harvest at year 25 gives everything back,no removal,0
+sabah_again,next harvest after year 30 (not counted by the 30-year rule),56.9,0.076
+sabah_again,harvest at year 15 gives everything back,no removal,0
+sabah_retired,forgone timber rent 10,71.4,0.021
+sabah_retired,forgone timber rent 80,198,0
+bolivia_again,"gain 1.31 known, never zero",73.1,0.079
+bolivia_again,harvest at year 25 gives everything back,no removal,0
+bolivia_again,"gain 0.43, median effect outside the Neotropics",no removal,0.0001
+bolivia_retired,rent 3,63,0.071
+sabah_protected,added after first run: net liana carbon still missing at year 30 is 1 t C/ha,45.2,0.1
+bolivia_retired,added after first run: net liana carbon still missing at year 30 is 1 t C/ha,59.1,0.053

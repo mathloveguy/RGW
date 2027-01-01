@@ -1,0 +1,20 @@
+quantity,value,tag_and_source
+late share of burnt area before projects (implied),0.791,D on S decade2026
+"late share of burnt area in projects, 2015-2024",0.273,D
+part of the all-late to all-early contrast really made,0.518,D
+"cut in moderate-severity burning, projects (Murphy scenario 0.44)",0.465,D
+"cut in high-severity burning, projects (Murphy scenario 0.53)",0.612,D
+"same, beyond what other land did: moderate",0.279,D
+"same, beyond what other land did: high",0.4,D
+share of the modeled scenario that other land made anyway: moderate,0.367,D; fire_e20 uses 0.3
+share of the modeled scenario that other land made anyway: high,0.245,D; fire_e20 uses 0.3
+"share of the high-rainfall zone in no project, 2025",0.333,D on S decade2026
+"share in no project, text drafted December 2019",0.31,"S mla0823, murphy2023"
+"credits from avoided gases, t CO2e/ha/y",0.06,S murphy2023
+"extra credits expected under the 2026 methods, t CO2e/ha/y",0.206,D on S: 180 Mt over 25 years on 34.9 Mha
+"extra income at A$29 a credit, A$/ha/y",5.98,D; price S murphy2023
+"running cost in fire_e20 including hidden ranger cost, A$/ha/y, middle",1.12,N fire_e20
+"Niassa, Mozambique, 50 plots 2005-2019: carbon growth, few fires less many fires, t CO2/ha/y",0.697,D on S niassa2025
+"Kruger, 60+ years without fire, whole ecosystem, t CO2/ha/y",1.28,D on S zhou2022
+"Darwin trial, 9 years, live wood: early less late every 2 years, t C/ha",11.6,D on S levick2019
+"tree gain carried, t CO2/ha/y, middle",0.16,"N fire_e20, S murphy2023"

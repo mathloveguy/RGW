@@ -1,0 +1,52 @@
+zone,variant,expected_usd_per_net_t,median,p10,p80,p90,share_no_removal,share_le_20,share_le_50,share_le_100,enrolled_ha,net_t_per_y,note
+Jurua,expected (E20),44.9,47.3,27.7,178,3830,0.099,0.012,0.54,0.75,24700,21200,200000 draws
+Jurua,"if it works and is allowed (no refusal, collapse or no-effect)",39.2,40.3,26.2,54.3,63.8,0,0.016,0.73,0.99,24700,27600,200000 draws
+Jurua,floor (every input at its favorable end),4.2,,,,,,,,,24700,107000,not an estimate
+Jurua,headline at this draw count,44.9,47.4,27.8,180,no removal,0.1,0.011,0.54,0.75,24700,21200,40000 draws
+Jurua,"ratio .13, no chance of no effect",31.3,32.2,21.1,53.2,no removal,0.1,0.072,0.79,0.84,24700,32900,40000 draws
+Jurua,"ratio .47, no chance of no effect",63.3,65.1,42.1,109,no removal,0.1,2.5e-05,0.23,0.78,24700,14300,40000 draws
+Jurua,payment never slows re-clearing,210,218,136,380,no removal,0.1,0,0,0.012,24700,3710,40000 draws
+Jurua,"unpaid re-clearing 6.3 % a year (older regrowth, Amazon, 2019-2023)",39.7,41.5,25.1,119,no removal,0.1,0.023,0.62,0.78,24700,24500,40000 draws
+Jurua,unpaid re-clearing 9 % a year,48.2,51.3,29.5,232,no removal,0.1,0.007,0.48,0.74,24700,19400,40000 draws
+Jurua,rent halved,38.3,40.3,23.3,156,no removal,0.1,0.042,0.63,0.76,24700,21200,40000 draws
+Jurua,rent doubled,58,61.4,36.3,228,no removal,0.1,0.0003,0.33,0.72,24700,21200,40000 draws
+Jurua,rent from the average formed-pasture price,63.8,67.7,39.9,249,no removal,0.1,0.00013,0.25,0.7,24700,21200,40000 draws
+Jurua,"establishment at a published Amazon estimate with fence, square parcel of 25 ha, 2017 reais",51.6,54.2,32.9,216,no removal,0.1,0.00093,0.43,0.74,24700,21200,601 $/ha; 40000 draws
+Jurua,"establishment at a published Amazon estimate with fence, square parcel of 4 ha, 2017 reais",62.2,65.1,39.6,268,no removal,0.1,2.5e-05,0.27,0.71,24700,21200,855 $/ha; 40000 draws
+Jurua,"establishment at the lowest cost of a small Acre plot study (R$1,791.8)",40,42.3,25.5,160,no removal,0.1,0.019,0.61,0.76,24700,21200,40000 draws
+Jurua,"establishment at the highest of that range (R$8,224.84)",88.5,92.5,56.1,396,no removal,0.1,0,0.049,0.56,24700,21200,40000 draws
+Jurua,yearly upkeep doubled,55.3,58.6,34.3,218,no removal,0.1,0.0013,0.37,0.73,24700,21200,40000 draws
+Jurua,share regrowing anyway as Acre case (mode .12),40.7,42.6,25.5,163,no removal,0.1,0.021,0.61,0.76,24700,23300,40000 draws
+Jurua,mean-mode rent at which expected reaches 58,47.6,,,,,,,,,,,2 times the derived rent; $/ha/y; 40000 draws
+Jurua,"expected (E20), area as previously derived",44.9,47.3,27.7,178,3830,0.099,0.012,0.54,0.75,5700,4890,tonnage only
+Jurua,"expected (E20), half of all pasture enrolled",44.9,47.3,27.7,178,3830,0.099,0.012,0.54,0.75,111000,95100,tonnage only; assumed
+Tarauaca-Envira,expected (E20),51.6,54.6,32.2,201,4250,0.099,0.0026,0.43,0.74,38200,32800,200000 draws
+Tarauaca-Envira,"if it works and is allowed (no refusal, collapse or no-effect)",45.2,46.5,30.3,62.5,73.4,0,0.0036,0.58,0.98,38200,42800,200000 draws
+Tarauaca-Envira,floor (every input at its favorable end),4.93,,,,,,,,,38200,165000,not an estimate
+Tarauaca-Envira,headline at this draw count,51.6,54.6,32.2,204,no removal,0.1,0.0025,0.43,0.74,38200,32800,40000 draws
+Tarauaca-Envira,"ratio .13, no chance of no effect",36.3,37.3,24.5,61.6,no removal,0.1,0.022,0.73,0.84,38200,50900,40000 draws
+Tarauaca-Envira,"ratio .47, no chance of no effect",72.5,74.6,48.6,125,no removal,0.1,0,0.12,0.72,38200,22100,40000 draws
+Tarauaca-Envira,payment never slows re-clearing,236,245,154,425,no removal,0.1,0,0,0.0032,38200,5750,40000 draws
+Tarauaca-Envira,"unpaid re-clearing 6.3 % a year (older regrowth, Amazon, 2019-2023)",45.8,48,29.1,136,no removal,0.1,0.0061,0.53,0.76,38200,38000,40000 draws
+Tarauaca-Envira,unpaid re-clearing 9 % a year,55.4,59.2,34.2,262,no removal,0.1,0.0012,0.37,0.72,38200,30000,40000 draws
+Tarauaca-Envira,rent halved,41.7,43.9,25.6,169,no removal,0.1,0.022,0.59,0.75,38200,32800,40000 draws
+Tarauaca-Envira,rent doubled,71.5,76,44.7,276,no removal,0.1,0,0.16,0.66,38200,32800,40000 draws
+Jurua,check: as published,44.9,47.4,27.8,180,no removal,0.1,0.011,0.54,0.75,,,40000 draws
+Jurua,"check: establishment, upkeep and monitoring x 1.25",52.5,55.3,32.3,212,no removal,0.1,0.0025,0.42,0.73,,,assumed
+Jurua,"check: establishment, upkeep and monitoring x 1.5",60.1,63.3,36.8,243,no removal,0.1,0.00057,0.31,0.71,,,assumed
+Jurua,"check: establishment, upkeep and monitoring x 2",75.3,79.4,45.8,306,no removal,0.1,5e-05,0.15,0.63,,,assumed
+Jurua,check: rent from the average formed-pasture price,63.8,67.7,39.9,249,no removal,0.1,0.00013,0.25,0.7,,,40000 draws
+Jurua,"check: establishment at the published Amazon estimate in Dec 2024 reais, no fence",52.5,55.2,33.5,221,no removal,0.1,0.00072,0.42,0.74,,,623 $/ha
+Jurua,"check: establishment at the published Amazon estimate in Dec 2024 reais, fenced 25 ha parcel",62.7,65.7,39.9,270,no removal,0.1,2.5e-05,0.26,0.71,,,868 $/ha
+Jurua,"check: establishment at the published Amazon estimate in Dec 2024 reais, fenced 4 ha parcel",78,81.6,49.5,345,no removal,0.1,0,0.11,0.63,,,1240 $/ha
+Acre (comparison),check: as published,58.4,61.2,38,227,no removal,0.1,2.5e-05,0.32,0.73,,,40000 draws
+Acre (comparison),"check: establishment, upkeep and monitoring x 1.25",65.1,68.2,42.2,256,no removal,0.1,0,0.22,0.7,,,assumed
+Acre (comparison),"check: establishment, upkeep and monitoring x 1.5",71.8,75.2,46.2,284,no removal,0.1,0,0.15,0.67,,,assumed
+Acre (comparison),"check: establishment, upkeep and monitoring x 2",85.3,89.1,54.4,341,no removal,0.1,0,0.061,0.58,,,assumed
+Acre (comparison),check: rent from the average formed-pasture price,78.9,82.7,51.9,301,no removal,0.1,0,0.08,0.63,,,40000 draws
+Acre (comparison),"check: establishment at the published Amazon estimate in Dec 2024 reais, no fence",65.1,67.8,42.9,263,no removal,0.1,0,0.21,0.71,,,623 $/ha
+Acre (comparison),"check: establishment at the published Amazon estimate in Dec 2024 reais, fenced 25 ha parcel",74.2,77,48.7,308,no removal,0.1,0,0.12,0.66,,,868 $/ha
+Acre (comparison),"check: establishment at the published Amazon estimate in Dec 2024 reais, fenced 4 ha parcel",87.7,90.8,57.3,374,no removal,0.1,0,0.039,0.57,,,1240 $/ha
+Jurua,check: rent from all six low-capacity samples,46,48.5,28.5,184,no removal,0.1,0.0089,0.52,0.75,,,R$3247
+Jurua,"check: rent from the six, weighted by area",43.8,46.3,27.1,176,no removal,0.1,0.014,0.55,0.75,,,R$2761
+Jurua,check: rent from the medium-capacity price,61.8,65.6,38.7,242,no removal,0.1,0.00017,0.28,0.7,,,R$6855

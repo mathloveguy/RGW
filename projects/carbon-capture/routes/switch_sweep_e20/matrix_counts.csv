@@ -1,0 +1,12 @@
+item,count
+cells,120
+filled,78
+none found,42
+already priced,19
+floor computed here,7
+named but no published cost or gain read,52
+filled cells: avoided,13
+filled cells: mixed,6
+filled cells: removal,38
+filled cells: unclear,21
+extra switch in an already priced cell (1b),1

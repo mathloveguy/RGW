@@ -1,0 +1,22 @@
+item,value,unit_or_tag
+"expected cost if tested first, one 1 Mha project pays: need test alone, perfect",20.7,USD per net t
+"expected cost if tested first, one 1 Mha project pays: need test alone, right 8 times in 10",27.4,USD per net t
+"expected cost if tested first, one 1 Mha project pays: gain test alone, perfect",37.2,USD per net t
+"expected cost if tested first, one 1 Mha project pays: gain test alone, right 8 times in 10",40.7,USD per net t
+"expected cost if tested first, one 1 Mha project pays: both tests, perfect",18.1,USD per net t
+"expected cost if tested first, one 1 Mha project pays: both tests, right 8 times in 10",26.3,USD per net t
+"expected cost if tested first, one 1 Mha project pays: need test alone, right 7 times in 10",32.1,USD per net t
+"expected cost if tested first, one 1 Mha project pays: need test alone, right 6 times in 10",38.3,USD per net t
+"need test alone, right 8 times in 10, need chance 0.36",29.8,USD per net t
+"need test alone, right 8 times in 10, need chance 0.5",25.6,USD per net t
+"price, USD: need test",297000,"A, sized on a CSIRO project of A$454,491 for about six drone-lidar sites"
+"price, USD: gain test, first stage",1060000,"A, sized on a CSIRO project of A$454,491 for about six drone-lidar sites"
+"price, USD: gain test, repeat after 10 years (A$1.5M)",990000,"A, sized on a CSIRO project of A$454,491 for about six drone-lidar sites"
+"gain test part, A$: 12 drone-lidar sites, two CSIRO-size projects",909000,"S for A$454,491 each; rest A"
+"gain test part, A$: 400 dead-wood transects at A$1,000",400000,"S for A$454,491 each; rest A"
+"gain test part, A$: remeasure 126 park plots at A$2,300",290000,"S for A$454,491 each; rest A"
+"plots per side, dead wood, if the gain is the model's 5.2 t CO2/ha (spread 2 t C/ha)",32,D on A
+"plots per side, dead wood, if the gain is the trials' middle (spread 2 t C/ha)",748,D on A
+"extra live-tree carbon after 10 years at the middle rate, less change anyway, t C/ha",0.305,D
+tagged plots per side to see it (spread of 10-year change 3 t C/ha),1513,D on A
+"smallest tree gain 126 plots per side can see in 10 years, t CO2/ha/y",0.388,D on A

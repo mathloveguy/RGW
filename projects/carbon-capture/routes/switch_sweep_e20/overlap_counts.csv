@@ -1,0 +1,15 @@
+item,count
+list switches,51
+same action in the matrix,32
+related action only,8
+absent from the matrix,11
+absent and removal,9
+matrix switches (filled cells and 1b),79
+matrix switches also in the list (same action),30
+list removal switches with floor under 5,15
+"of those, priced in this sweep",2
+"of those, priced earlier",6
+"of those, floor only",1
+"of those, named, not priced",2
+"of those, related only",1
+"of those, missed",3

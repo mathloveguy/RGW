@@ -1,0 +1,47 @@
+switch,input,low,mode,high,tag,basis
+"regrowth kept, Queensland","net growth of kept regrowth, t CO2/ha/y",1.0,2.5,5.5,S/U,brigalow guide 3.3-5.5 [S]; 50-year modelled retention about 1.4 [U]
+"regrowth kept, Queensland","grazing income given up, US$/ha/y",4,11,25,D on U,"checker: cleared brigalow carries an animal on 3.6-5.9 ha at A$151-218 [U], so A$26-61/ha; 24-40% lost [S]; x1.45 to 2025 x0.65. Was 3/8/18 at 8 ha, poorer land than the growth figure comes from"
+"regrowth kept, Queensland","premium to sign, share of rent",0,0.2,0.6,A,forest_design
+"regrowth kept, Queensland","firebreaks and upkeep, US$/ha/y",1,3,8,A,
+"regrowth kept, Queensland","monitoring, US$/ha/y",1,3,8,A,forest_design design value
+"regrowth kept, Queensland",overhead share,0.1,0.2,0.45,A,forest_design
+"regrowth kept, Queensland",clearing moved elsewhere,0.05,0.25,0.55,A,forest_design
+"regrowth kept, Queensland",share that would have kept growing unpaid,0.32,0.7,0.92,D/A,"checker: at 2.5% cleared a year, 47% is never cleared in 30 y, but cleared patches regrow: mean age since last clearing (1-exp(-30h))/h is 21 y, 70% of the paid growth [D]; low end = clearing every 10 years (h 10%); high end: owners sign land they would not clear [A]. Was .10/.50/.80"
+"regrowth kept, Queensland",albedo debit,0,0.1,0.3,A,
+"regrowth kept, Queensland",yearly loss on paid land,0.003,0.01,0.03,A,"fire, drought, clearing"
+"regrowth kept, Acre","fence and firebreak at start, US$/ha (no planting)",0,50,150,A,the stand already exists
+"regrowth kept, Acre",share that would have kept growing unpaid,0.2,0.38,0.55,D/A,checker: same sum as Queensland at the 8% a year of standing_e20 gives 0.38 (0.35-0.42 at 9-7%); ends judged. Was .10/.25/.50
+"regrowth kept, Acre",ag,1.0,2.1,3.0,N,standing_e20 / forest_design
+"regrowth kept, Acre",rent,55,73,91,N,standing_e20 / forest_design
+"regrowth kept, Acre",prem,0,0.1,0.3,N,standing_e20 / forest_design
+"regrowth kept, Acre",up,10,20,45,N,standing_e20 / forest_design
+"regrowth kept, Acre",mrv,1,3,8,N,standing_e20 / forest_design
+"regrowth kept, Acre",ovh,0.1,0.2,0.45,N,standing_e20 / forest_design
+"regrowth kept, Acre",leak,0.05,0.25,0.55,N,standing_e20 / forest_design
+"regrowth kept, Acre",alb,0,0.03,0.15,N,standing_e20 / forest_design
+"regrowth kept, Acre",soil,-0.1,0.2,0.415,N,standing_e20 / forest_design
+"regrowth kept, Acre",yearly loss on paid land,,,,N,"standing_e20: unpaid 7-9% x paid/unpaid ratio 0.10-0.50, 10% no effect"
+"wild grazers kept numerous, Serengeti","ecosystem sink if the mechanism holds, t CO2/ha/y",1.47,2.0,2.57,S,model: 40-70 t C/km2/y (Holdo 2009)
+"wild grazers kept numerous, Serengeti","extra guarding, US$/ha/y",0.8,2.5,8,A/U,list used 1.57 from a source that would not open
+"wild grazers kept numerous, Serengeti","measuring trees and soil, US$/ha/y",0.1,0.3,1.0,A,landscape sampling
+"wild grazers kept numerous, Serengeti",overhead share,0.1,0.2,0.45,A,
+"wild grazers kept numerous, Serengeti","set-up, US$/ha",0.2,0.5,2,A,
+"wild grazers kept numerous, Serengeti",share of the sink that depends on the extra money,0.02,0.1,0.5,A,"herd food-limited since 1977, poaching a minor loss [U]; already a funded park"
+"wild grazers kept numerous, Serengeti",years the sink continues,10,20,30,A,tree recovery saturates; the herd recovered by 1977
+"wild grazers kept numerous, Serengeti",albedo debit,0,0.15,0.35,A,savanna trees darken grass
+"wild grazers kept numerous, Serengeti",yearly loss of stored carbon,0.002,0.01,0.03,A,fire returns
+"wolves restored, boreal forest","forest uptake if the mechanism holds, t CO2/ha/y",0.88,1.4,1.91,S,"Wilmers and Schmitz: 24.0-52.0 g C/m2/y, Isle Royale only, a partial budget from exclosure studies (checker: PDF read)"
+"wolves restored, boreal forest","programme, livestock losses and lost moose hunt, US$/ha/y",0.05,0.6,3.0,A on U,"Colorado about US$3.6M a year; Minnesota US$220,000 requested; hunt value judged"
+"wolves restored, boreal forest","measuring forest carbon, US$/ha/y",0.1,0.3,1.0,A,
+"wolves restored, boreal forest",overhead share,0.1,0.2,0.45,A,
+"wolves restored, boreal forest","release and consultation, US$/ha",0.2,1.0,4,A,spent even if refused
+"wolves restored, boreal forest","share that would not happen anyway (hunters, wolves returning unaided)",0.2,0.5,0.9,A,moose already hunted; wolves recolonise
+"wolves restored, boreal forest",years of added uptake within 30,10,20,27,A,packs and forest take years to respond
+"wolves restored, boreal forest",albedo debit,0,0.4,0.66,S,Norway: albedo offsets about two thirds of browsing's warming
+"wolves restored, boreal forest",yearly loss of stored carbon,0.003,0.01,0.025,A,"fire, harvest, insects"
+"wild grazers kept numerous, Serengeti",chance the effect is real (else no removal),,0.6,,A,never measured in the field
+"wild grazers kept numerous, Serengeti",chance of permission,,0.9,,A,
+"wolves restored, boreal forest",chance the effect is real (else no removal),,0.4,,A,never measured in the field
+"wolves restored, boreal forest",chance of permission,,0.25,,A,
+"regrowth kept, Queensland",chance of refusal; chance of collapse,,.10; .10,,A,standing_e20
+"regrowth kept, Queensland","yearly clearing rate of young regrowth, unpaid (cross-check)",,0.0252,,D,never cleared in 30 y = 0.47; growth standing at y30 with regrowth after clearing = 0.70 of the paid case

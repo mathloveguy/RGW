@@ -1,6 +1,6 @@
 # Is any way of taking CO2 out of air still missing? A third check, by matrix
 
-> **Later findings (1 January 2027):** unpriced cells with low floors now have expected costs, none at $20 ([cells note](../cells_e20/README.md)); one-off ploughing is expected at about $91 at best, not $82 ([ploughing note](../plough_e20/README.md)); savanna early burning is expected at about $38, decades only, paper case ([fire note](../fire_e20/README.md)).
+> **Later findings (1 January 2027):** unpriced cells with low floors now have expected costs, none at $20 ([cells note](../cells_e20/README.md)); one-off ploughing is expected at about $91 at best, not $82 ([ploughing note](../plough_e20/README.md)); savanna early burning is expected at about $46, decades only, paper case ([fire evidence note](../fire_evidence_e20/README.md)).
 
 **These are AI model results from desk work. Nothing was measured by us, nobody was contacted, and no expert has reviewed this.**
 

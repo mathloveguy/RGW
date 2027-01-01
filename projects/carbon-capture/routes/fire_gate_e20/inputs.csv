@@ -1,0 +1,17 @@
+input,low,mode,high,tag_and_reason
+screen,150000,300000,600000,"A: USD once, desk screen; E's need test was 0.3 million"
+watch,40000,100000,250000,"A: USD/y while waiting: register, fire maps, holder interviews, about half to two staff"
+phi4,0.25,0.5,0.75,"D on S, range A: share of the holders who would join anyway that join within 4 years. 41 projects begun by 2015, within about 3 years of the first method (2012), cover 17.0 of the 31.5 Mha now enrolled = 54%"
+fee,0.02,0.1,0.3,A: USD/ha/y to control holders
+prem,0,0.1,0.3,"A on S: 30% of pay at risk; German farmers asked about double when payout had a threshold (search summary), 30% of that is the high end"
+staff,75000,150000,300000,"A: USD/y, gate staff during burning to the year-5 review"
+sd,0.3,0.55,0.8,"D on S: spread between blocks of the log change in late burning; late fire fell on 41 of 41 projects around a mean of ln 0.285, which needs a spread of about 0.55 or less; range A"
+cons,0.7,0.85,1,A: consent chance (0.8) is multiplied by this after waiting: land still out is harder to sign
+need share if the 2026 method draws the land,0,0.15,0.3,A: mean from fire_evidence_e20
+need share if not,0.6,0.75,0.9,A: mean from fire_evidence_e20
+chance that the method draws the land,,0.533,,D: gives the mean need 0.43
+independent holders watched,6,12,30,A
+blocks a side,,8,,A
+"control land, ha",,200000,,A
+chance that the fire pattern shifts,,0.95,,A on S: 41 of 41 projects; the rest of the 0.75 is the carbon gain
+all other inputs,,,,unchanged from fire_evidence_e20 and fire_e20

@@ -1,0 +1,64 @@
+route,input,form,a,b,c,tag
+island,ovh,triangular low/mode/high,0.1,0.2,0.45,A
+island,leak,triangular low/mode/high,0,0.02,0.1,A
+island,h,lognormal median / 95th:5th / cap,0.015,9,0.2,A
+island,cost,triangular low/mode/high,14,165,400,D on S: 9 and 110 USD/ha in 2009 x 1.5; top A (pigs on Santa Cruz about 5 million USD)
+island,pay,triangular low/mode/high,0,20,150,A: hunters and stock owners
+island,upkeep,triangular low/mode/high,0.2,1,4,A: keeping animals out
+island,mrv,triangular low/mode/high,0.2,0.8,3,A
+island,cover,triangular low/mode/high,0.05,0.3,0.52,"S: 23 points on transects, 51.5 on maps; low end A"
+island,diff,lognormal median / 95th:5th / cap,24,5,90,"S: sage scrub holds 24 t C/ha more than grassland, recovering scrub 22, soil surface included (Wheeler); 90 used by the island paper (S)"
+island,s,triangular low/mode/high,0.2,0.5,0.9,A: conservation bodies already fund these
+island,chance of no gain,weight,0.2,,,A
+island,chance refused,weight,0.35,,,A
+island,chance of collapse,weight,0.1,,,A
+legume,ovh,triangular low/mode/high,0.1,0.2,0.45,A
+legume,leak,triangular low/mode/high,0,0.05,0.2,A
+legume,h,lognormal median / 95th:5th / cap,0.015,9,0.2,A
+legume,cost,triangular low/mode/high,65,200,390,"D on S: A$100, A$210 in 2011 money, A$593 for stylo with fertiliser; x 0.65, 2011 figure x 1.45"
+legume,upkeep,triangular low/mode/high,0,2,8,A
+legume,mrv,triangular low/mode/high,1,3,8,A
+legume,rate,lognormal median / 95th:5th / cap,0.35,4,0.72,"S: 0.47, or 0.28 on equal soil mass; 0.14-0.72 in an earlier review"
+legume,dur,triangular low/mode/high,10,16,30,A on S: most gain in the first decade
+legume,success,triangular low/mode/high,0.3,0.6,0.9,A on S: over half of earlier sites kept no stand
+legume,gas,triangular low/mode/high,0,0.15,0.9,A on S 1.73 t CO2e per animal unit a year: herd creep and nitrous oxide
+legume,s,triangular low/mode/high,0.1,0.3,0.6,"A: it pays farmers, yet few sow it"
+legume,chance of no gain,weight,0.2,,,A
+legume,chance refused,weight,0.05,,,A
+legume,chance of collapse,weight,0.1,,,A
+budworm,ovh,triangular low/mode/high,0.1,0.2,0.45,A
+budworm,leak,triangular low/mode/high,0,0.05,0.2,A
+budworm,h,lognormal median / 95th:5th / cap,0.015,9,0.2,A
+budworm,cost,triangular low/mode/high,28,37,75,"D on S: C$40 a spray, x 0.75 x 1.25; top two sprays"
+budworm,sprays,triangular low/mode/high,2,4,8,A
+budworm,mrv,triangular low/mode/high,0.5,1.5,4,A
+budworm,vol,triangular low/mode/high,0.3,1.0,2.7,"A on U: growth loss 15-30% of a landscape, 60% in heavily eaten stands"
+budworm,need,triangular low/mode/high,0.3,0.6,0.9,A: share of sprayed stands that would have been eaten
+budworm,keep,triangular low/mode/high,0.4,0.7,1.0,A
+budworm,s,triangular low/mode/high,0.3,0.6,0.9,A on S: governments already pay
+budworm,chance of no gain,weight,0.15,,,A
+budworm,chance refused,weight,0.1,,,A
+budworm,chance of collapse,weight,0.05,,,A
+phosph,ovh,triangular low/mode/high,0.1,0.2,0.45,A
+phosph,leak,triangular low/mode/high,0,0.05,0.2,A
+phosph,h,lognormal median / 95th:5th / cap,0.015,9,0.2,A
+phosph,cost,triangular low/mode/high,150,293,400,"S: 118.60 USD/acre, all products"
+phosph,mrv,triangular low/mode/high,1,3,8,A
+phosph,vol,lognormal median / 95th:5th / cap,2.5,4,5,A on U: 3.5 m3/ha/y on severely short soils; U +39% biomass at 27 y in Louisiana
+phosph,keep,triangular low/mode/high,0.3,0.5,0.8,A: stands are felled at about 25 y; mean stock counts
+phosph,make,triangular low/mode/high,0.1,0.2,0.5,A
+phosph,s,triangular low/mode/high,0.4,0.75,0.95,"A on U: common practice; 80,000 ha a year"
+phosph,chance of no gain,weight,0.1,,,A
+phosph,chance refused,weight,0.02,,,A
+phosph,chance of collapse,weight,0.05,,,A
+nofire,ovh,triangular low/mode/high,0.1,0.2,0.45,A
+nofire,leak,triangular low/mode/high,0,0.05,0.2,A
+nofire,h,lognormal median / 95th:5th / cap,0.015,9,0.2,A
+nofire,run,triangular low/mode/high,2.5,7,21,"D on S: 5.32 public, 16.08 private x 1.3"
+nofire,eff,triangular low/mode/high,0.6,1,1.4,A
+nofire,mrv,triangular low/mode/high,0.3,0.8,2,A
+nofire,rate,lognormal median / 95th:5th / cap,0.5,5,1.2,S 0.35 measured over six decades in Kruger; U 1.19 Cerrado; S 0.14 synthesis
+nofire,s,triangular low/mode/high,0.1,0.3,0.6,A
+nofire,chance of no gain,weight,0.1,,,A
+nofire,chance refused,weight,0.4,,,A
+nofire,chance of collapse,weight,0.2,,,A
