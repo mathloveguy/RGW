@@ -1,0 +1,5 @@
+pct_of_969,limit_usd,turned_cases_net_t_if_works,outfall_slag_low,outfall_slag_high,turned_cases_net_t_expected,outfall_slag_passes_expected
+3,29.1,0,0,0,0,no
+10,96.9,0,0,0,0,no
+20,193.8,0,30000,80000,0,no
+30,290.7,0,30000,80000,0,no

@@ -1,0 +1,8 @@
+Design (korea_sites_t3, 2 January 2027). Decided before computing; this file was written just after the first run,
+because the command meant to save it beforehand failed. The text is unchanged.
+Take only Korean alkaline material with no outlet found; spread it in 0.2 m lifts for 3 months on a pad beside
+where it already lies (land at farmland price, capital 7.5 % a year), keep it moist, turn it, sample paired lifts
+(turned and untouched), then send it where it would have gone. Count only uptake above present practice.
+Costs: handling, land, dust and drainage works, measuring, administration, study, one trial year, $4 registry fee.
+Machine reference: Korea $969 a net tonne (korea_t3). Functions: niche_t3 (imported).
+Uptake central values are transferred from measurements or reports on comparable material; none is from a Korean site.

@@ -1,0 +1,29 @@
+name,url,used_for,status
+kwaste 2024 via korea note,https://kwaste.or.kr/data/01.php,"slag, combustion residue, waste concrete tonnages (carried from routes/korea)",carried; not reopened
+kwaste tables,https://kwaste.or.kr/data/02.php,category tonnages,"opened; download only, not read"
+Steel slag news,https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003260351,Dangjin slag stockpile (blast furnace),opened
+"Slag press, 0.66 Mt without outlet",https://m.news.nate.com/view/20260811n24352,"0.66 Mt without an outlet, stockpiled; 94 % recycled; 10.25 Mt uncertain","opened (check), text partly garbled"
+Slag statistics press,https://kbmaeil.com/article/20250814500058,"24.16 Mt in 2025, 97.6 % recycled (attribution among search results uncertain)",search summary only
+Slag ageing review,https://eula.eu/wp-content/uploads/2023/11/LITERATURE-REVIEW-ON-THE-ASSESSMENT-OF-THE-CARBONATION-POTENTIAL-OF-LIME-IN-DIFFERENT-MARKETS-AND-BEYOND.pdf,outdoor BOF ageing 37-82 g/kg,"opened, text unreadable; figures from search summary"
+Ravenscraig heap,https://eprints.gla.ac.uk/305731/1/305731.pdf,low field uptake in unmanaged heap,search summary only
+Mattech 2026,https://www.mattech-journal.org/articles/mattech/full_html/2026/04/mt20250072/mt20250072.html,ladle slag about 30 kg/t natural,search summary only
+CFBC ash amounts and KIRR study,https://j-kirr.or.kr/articles/xml/n2Vr/,5.5 Mt a year estimate; plants,opened
+CFBC amounts 2 Mt (2020),https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002892858,2 Mt in 2020 from 9 plants,search summary only; exact page not confirmed
+CFBC free CaO,https://www.koreascience.or.kr/article/JAKO201725651203671.page,fly ash 1.96-10.78 % free CaO,opened (abstract)
+Samcheok ash tonnage,https://pressian.com/pages/articles/253822,"20 August 2019: design 0.7 Mt, operator 0.3 Mt in 2018, residents 0.2 Mt",opened (check)
+FBC ash review,https://pmc.ncbi.nlm.nih.gov/articles/PMC7289873,ambient 0.008 kg/kg entry; weathered ash 2.75-6.5 % CO2,opened
+Korean ash lab uptake,https://scienceon.kisti.re.kr/srch/selectPORSrchReport.do?cn=TRKO201300010496,"8-20 kg/t, 7 % CaO ash",search summary only
+Coal ash recycling press,http://www.epnews.co.kr/news/articleView.html?idxno=12866,station-level ash amounts,search summary only
+Bottom ash ageing,https://www.sciencedirect.com/science/article/pii/S0304389405004164,remaining uptake after 7 months weathering,search summary only
+Recycled concrete stockpile,https://cshub.mit.edu/site-specific-carbon-uptake-estimation-of-crushed-concrete-at-end-of-life,outer layer reacts,search summary only
+Paper sludge ash,https://koreascience.or.kr/article/JAKO201911464521542.pdf,54 % CaO,search summary only
+Bypass dust,https://koreascience.kr/article/JAKO202405851660325.pdf,recycled; washing plant,search summary only
+Andong serpentinite,https://onlinelibrary.wiley.com/doi/10.1111/rge.12331,Andong deposit in operation,search summary only
+Serpentine asbestos 2011,https://www.khan.co.kr/article/201102081341251,asbestos in samples; steelworks supply,search summary only
+Gypsum mineralisation,https://news.nate.com/view/20261214n10882,Samcheonpo demonstration,search summary only
+Dangjin land,https://realty.daangn.com/articles/3065323,"asking prices near KRW 63,000 per m2",search summary only; listing attribution uncertain
+Dangjin appraisal,https://hanmaumauction.com/storage/auctions/10071/pdfs/appraisal_SDAmmLXFfI.pdf,"official price KRW 102,000 per m2",search summary only
+USGS 2019 Korea,https://pubs.usgs.gov/myb/vol3/2019/myb3-2019-south-korea.pdf,serpentinite tonnage,would not open (403)
+CFBC fly ash paper 2016 (check),https://koreascience.kr/article/JAKO201634347631471.pdf,such ash entirely landfilled and needing uses,"opened, read as text"
+Slag ageing rule and free lime (check),../korea/README.md,1-3 months of ageing required; reducing slag free CaO 0.53-1.80 %,study note
+Outfall slag need (check),../replication/reconcile_slag/README.md,29 kt net from 182 kt of slag; 83 kt past pH 8.6,study note

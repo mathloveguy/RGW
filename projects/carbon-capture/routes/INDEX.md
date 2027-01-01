@@ -2,7 +2,7 @@
 
 **Notice, 1 January 2027:** the owner has replaced the $5 and $20 targets with a design at or below 3% of the current cost in each situation; that work has its [own summary page](target3/README.md). No examined design meets 3% in any situation, either expected or if it works; the best paper designs that are not research-only cost about a fifth to a half of today's cost if they work, and more in some situations.
 
-This page lists 154 notes: the 74 behind the [$5 summary](README.md), fifty-seven [added for the $20 target](#added-for-the-20-expected-cost-target) and twenty-three [added for the 3% target](#added-for-the-3-of-current-cost-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
+This page lists 155 notes: the 74 behind the [$5 summary](README.md), fifty-seven [added for the $20 target](#added-for-the-20-expected-cost-target) and twenty-four [added for the 3% target](#added-for-the-3-of-current-cost-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
 
 ## Index
 
@@ -179,6 +179,7 @@ Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](targe
 | [tailings_world_t3](tailings_world_t3/README.md) | Turned mine tailings elsewhere: does any mine come near 3%? | Paper, ten sites: none at 3%; 53,000-94,000 t a year at 20% if it works; Mount Keith (idle) $83-127 if it works, $132-229 expected | S/O |
 | [aerate_t3](aerate_t3/README.md) | Does air blown into nickel tailings bring buried brucite to 3%? | Paper: no design or floor reaches 3%; fans 37-233% if they work; weekly turning of each thin flow 15-22% if it works, 17-26% expected | O/S |
 | [evidence/verification_t3](evidence/verification_t3/README.md) | Do the cited figures match their sources? | Two batches, 85 figures: 67 match, 4 differ, 3 other meaning, 3 not on the cited page, 8 not opened; no finding changes the answer | S and O, a batch each |
+| [korea_sites_t3](korea_sites_t3/README.md) | Korean sites where alkaline material is already handled: any cheap? | Paper, Korea: none at 3% of $969; seven turned residues, none within 30%; Dangjin outfall slag, carried, 17% if it works and 62% expected | S/O |
 
 ## All routes
 

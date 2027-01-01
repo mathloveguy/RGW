@@ -1,0 +1,9 @@
+case,variant,land,works_usd,expected_usd,works_pct,expected_pct,works_net_t_per_yr,net_t_times_share_operating
+F,"all CFBC ash counted in 2020 (9 plants), one programme",rented pad,800.4,481.8,82.6,49.7,27000,1205
+F,"all CFBC ash counted in 2020 (9 plants), one programme","pad inside the owner's site, no rent",421.6,334.0,43.5,34.5,27000,3763
+F,"all CFBC ash counted in 2020 (9 plants), one programme","no rent, IF 0.03 t/t were measured (not a finding)",212.8,,22.0,,54000,
+F,"all CFBC ash counted in 2020 (9 plants), one programme","no rent, IF 0.05 t/t were measured (not a finding)",129.3,,13.3,,90000,
+S,"all steelmaking slag reported without an outlet, one programme",rented pad,828.3,704.4,85.5,72.7,8910,1345
+S,"all steelmaking slag reported without an outlet, one programme","pad inside the owner's site, no rent",620.0,584.7,64.0,60.3,8910,658
+S,"all steelmaking slag reported without an outlet, one programme","no rent, IF 0.03 t/t were measured (not a finding)",312.0,,32.2,,17820,
+S,"all steelmaking slag reported without an outlet, one programme","no rent, IF 0.05 t/t were measured (not a finding)",188.8,,19.5,,29700,

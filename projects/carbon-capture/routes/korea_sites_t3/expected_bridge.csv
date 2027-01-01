@@ -1,0 +1,11 @@
+case,step,usd_per_net_t
+F,"if it works, central uptake 0.015",886
+F,"if it works, mean uptake 0.0233",571
+F,"all draws run, no refusal, failure or stopping",685
+F,"same, but a perfect trial stops draws whose running cost is above $400",508
+F,"expected as reported (refusal, failure, stop above $800)",703
+S,"if it works, central uptake 0.015",863
+S,"if it works, mean uptake 0.0193",671
+S,"all draws run, no refusal, failure or stopping",789
+S,"same, but a perfect trial stops draws whose running cost is above $400",689
+S,"expected as reported (refusal, failure, stop above $800)",786

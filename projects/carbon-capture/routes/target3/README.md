@@ -37,7 +37,7 @@ Each row is the best examined design there. Dollars are 2025 US dollars per net 
 | Alkali into the sea, Halifax, Canada | 484 | 14.5 | 70 % | not given | 89 % / not given |
 | Seawater and electricity, Singapore | 1,590 | 47.7 | not given | 63 %* | 134 % / not given |
 
-\* A later plant; how many must come before it was not estimated. For Iceland's wet nets (amino-acid solution on nets in the wind) that number was not estimated either. Mature expected figures for the nets and the heap assume their untested step works. For rock and alkali, "first plant" means a first project (at Halifax, a second).
+\* A later plant; how many must come before it was not estimated. Nor was it for Iceland's wet nets (amino-acid solution on nets in the wind). Mature expected figures for the nets and the heap assume their untested step works. For rock and alkali, "first plant" means a first project (at Halifax, a second).
 
 † Low end of a [range](../mineral_t3/README.md): 20-31 %; 32-55 %.
 
@@ -45,12 +45,12 @@ Each row is the best examined design there. Dollars are 2025 US dollars per net 
 
 [situations.csv](situations.csv) has every place, with floors and sources.
 
-- **Nickel-mine waste:** of [ten mine-waste sites worldwide](../tailings_world_t3/README.md), none reaches 3 %, if it works or expected. Those at or below 20 % of a machine's cost would remove 53,000-94,000 tonnes a year if they work and 0-7,700 expected; at or below 30 %, 93,000-116,000 and 17,000-28,000 (the two readings of the disputed brucite share).
-- **South Korea:** offshore storage with transport costs [about $157 a tonne](../korea_t3/README.md), and no usable store exists yet. Steel slag in an outfall is 17 % if it works, 62 % expected (coarse); almost all is already reused.
+- **Nickel-mine waste:** of [ten mine-waste sites worldwide](../tailings_world_t3/README.md), none reaches 3 %, if it works or expected. Those at or below 20 % of a machine's cost would remove 53,000-94,000 tonnes a year if they work and 0-7,700 expected; at or below 30 %, 93,000-116,000 and 17,000-28,000 (two readings of the brucite share).
+- **South Korea:** offshore storage with transport costs [about $157 a tonne](../korea_t3/README.md), and no usable store exists yet. [No examined Korean residue reaches 3 %](../korea_sites_t3/README.md): the best, steel slag in a power-station outfall at Dangjin, is 17 % if it works and 62 % expected (coarse; about 30,000 tonnes a year; almost all slag is reused); none turned in the open is within 30 %.
 
 ## What "today's cost" means
 
-Machines as designed cost [$549-1,470](../baseline_t3/README.md) across the situations; the top is a 100,000-tonne plant at East Mesa, California, with a 580 km haul. Other routes, $363-1,590, are not pooled with them. Only building cost and size are published for the two built plants used, STRATOS in Texas and Orca in Iceland; the rest is assumed, and most other places are modeled. Expected figures count failures; today's cost does not.
+Machines as designed cost [$549-1,470](../baseline_t3/README.md) across the situations; the top is a 100,000-tonne plant at East Mesa, California, with a 580 km haul. Only building cost and size are published for the two built plants used, STRATOS in Texas and Orca in Iceland; the rest is assumed, and most other places are modeled. Expected figures count failures; today's cost does not.
 
 ## If "current cost" is read differently
 
@@ -98,7 +98,7 @@ That the process works and costs keep falling as plants are added, not yet obser
 
 ## Other routes
 
-Borrowed air saves [at most 21-25 %](../airstream_t3/README.md). Rock on land takes up CO2 slowly, so [spreading, hauling and monitoring](../mineral_t3/README.md) uses up the target. At Halifax, freight alone for the [alkali](../ocean_t3/README.md) exceeds the target.
+Borrowed air saves [at most 21-25 %](../airstream_t3/README.md). For rock on land, [spreading, hauling and monitoring](../mineral_t3/README.md) use up the target. At Halifax, freight alone for the [alkali](../ocean_t3/README.md) exceeds the target.
 
 **Design floors below 3 %, none a pass:** [Iceland's tower](../geo_basalt_t3/README.md) and combined machine 2.6 %, Texas [with equipment free](../gulf_t3/README.md) 2.7 %, rock in the sea 1.2-2.3 %, the three-invention machine 2.3 %, an [English seawater case](../ocean_t3/README.md) without equipment 2.8 %, an unbuilt [Quebec nickel mine](../tailings_world_t3/README.md) 2.7 % and [Kosovo power-station ash](../niche_t3/README.md) 2.3 % of a German machine.
 
@@ -108,9 +108,9 @@ Designs for East Mesa, the US Midwest and Chhattisgarh (India); polar stations, 
 
 ## How this was made and checked
 
-Desk work by AI sessions, each note checked by a second one. Every design is a paper case: nothing measured, no expert review, nobody contacted.
+Desk work by AI sessions, each note checked by another. Every design is a paper case: nothing measured, no expert review, nobody contacted.
 
-A [source audit](../evidence/verification_t3/README.md) by AI compared 85 cited figures with their sources: 67 match, 4 differ, 3 were used with another meaning, 3 are not on the cited page and 8 would not open. None of its findings changes the answer.
+A [source audit](../evidence/verification_t3/README.md) by AI compared 85 cited figures with their sources: 67 match, 4 differ, 3 were used with another meaning, 3 are not on the cited page and 8 would not open; none of this changes the answer.
 
 [build_table.py](build_table.py) builds [situations.csv](situations.csv) on [one list of current costs](../baseline_t3/common_c0.csv); the humid places, Ordos and Gujarat use [their](../humid_tropics_t3/README.md) [own notes'](../china_t3/README.md) estimates. "Best" means lowest expected when mature or, where not given, lowest if it works. All notes are listed in the [index](../INDEX.md#added-for-the-3-of-current-cost-target); the record of the work against the earlier $20 target is [here](../target20/README.md).
 
@@ -124,4 +124,4 @@ Changed after this check (1 January 2027): places, routes, readings, measurement
 
 Second cold read (1 January 2027, another AI session): wording and labels only, plus the Kosovo floor added; quoted Icelandic prices are no longer called "prices paid today", and the alternative test programme's 31 % is shown with its range. No table figure changed.
 
-Added after both reads, text only: ten mine-waste sites (1 January 2027); air supply, nickel-mine range, Kenya and Ordos footnotes, source audit (2 January 2027).
+Added after both reads, text only: ten mine-waste sites (1 January 2027); air supply, nickel-mine range, Kenya and Ordos footnotes, source audit, Korean residues (2 January 2027).

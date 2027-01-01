@@ -631,3 +631,12 @@ Magallanes mature expected share,%,limits_t3,14.4 (floor 0.7),evidence/verificat
 Northern Lights storage price basis,EUR/t,cold_wind_t3,EUR 22-27,evidence/verification_t3,"same, after 80% state aid on capital; about double without",unsubsidised about double,evidence/verification_t3,differ-explained,Source audit b16: used with another meaning
 Norway mature works / expected,USD/net t,cold_wind_t3,385 / 527,evidence/verification_t3,398 / 532 unsubsidised,398 / 532,evidence/verification_t3,differ-explained,Source audit b16; current cost 799 becomes 816
 "Kenyan current cost, high case",USD/net t,baseline_t3,"1,350",evidence/verification_t3,"1,440","1,440 high; 898 carried",evidence/verification_t3,differ-explained,Source audit a12: another page gives 180-230 per MWh
+"Dangjin outfall slag, works / expected",USD/net t,korea_sites_t3,168 / 604,korea_t3,168 / 604,168 / 604,pruned_e20,agree,"Coarse; carried, not recomputed"
+"Dangjin outfall slag, works / expected (against small-site ranking)",USD/net t,korea_sites_t3,168 / 604,niche_t3,168 / 604,168 / 604,pruned_e20,agree,
+"Dangjin share of Korean machine, works / expected",%,korea_sites_t3,17 / 62,niche_t3,17 / 62,17 / 62,pruned_e20,agree,
+"Dangjin share of Korean machine, works / expected (against Korea note)",%,korea_sites_t3,17 / 62,korea_t3,17 / 62,17 / 62,korea_t3,agree,
+"Dangjin tonnes a year, works",net t/y,korea_sites_t3,"about 30,000",niche_t3,"30,000-80,000","about 30,000",korea_sites_t3,differ-explained,"korea_sites_t3: 80,000 only past the likely effluent pH limit"
+Dangjin tonnes a year (against Korea note),net t/y,korea_sites_t3,"about 30,000",korea_t3,0.03-0.08 Mt,"about 30,000",korea_sites_t3,differ-explained,Upper figure is past the likely pH limit
+Korean machine current cost,USD/net t,korea_sites_t3,969,baseline_t3/common_c0.csv,969,969,baseline_t3,agree,
+Korean machine current cost (against Korea note),USD/net t,korea_sites_t3,969,korea_t3,969,969,baseline_t3,agree,
+Extra uptake per tonne of turned ash,t CO2 per t,korea_sites_t3,0.015,niche_t3,0.015,0.015,niche_t3,agree,Estonian ash laboratory value transferred; unmeasured on either ash
