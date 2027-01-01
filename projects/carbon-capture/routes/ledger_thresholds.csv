@@ -321,19 +321,20 @@ as written,all,200,120,classc_e20,29,"fire protection and assisted regrowth of i
 as written,all,200,121,expected,18,expected/char,expected (E20): Field-kiln biochar,150,0.412,2449.51794,B,AI simulation on sibling notes' models,,
 as written,all,200,122,frontier,43,frontier N03,Trees that deposit soil carbonate,153,0.2,2449.71794,B,synthesis of notes; scale assumed,,
 as written,all,200,123,expected,8,expected/pool_wet,"expected (E20): Lime slurry pools, humid (hypothetical)",154,0.043,2449.76094,A,AI simulation on sibling notes' models,,
-as written,all,200,124,spec_t3,11,"spec (T3), peridotite ground to 10 micrometres into a warm sea, north coast of Oman",expected (E20): mature,156,0.05,2449.81094,A,AI calculation,paper case,
-as written,all,200,125,expected,17,expected/wood,expected (E20): Buried wood in clay vaults,157,0.379,2450.18994,B,AI simulation on sibling notes' models,,
-as written,all,200,126,frontier,27,frontier A27,Sorbent or solvent machines with geologic storage,158.1,1000,3450.18994,A,synthesis of notes; scale extrapolated,,replication/reconcile_machine
-as written,all,200,127,frontier,21,frontier A21,River alkalinity dosing with bought rock,159.9,0.011,3450.20094,A,synthesis of notes; scale documented (contract),,
-as written,all,200,128,expected,5,expected/lime_dry,"expected (E20): Thin waste lime, dry stock (Wuhai scale)",162,0.00956,3450.2105,A,AI simulation on sibling notes' models,,idle_lime_e20
-as written,all,200,129,rock_sea_t3,17,"rock_sea (T3), dunite sand in the breaking zone, Hajar peridotite, Muscat to Fujairah coast",expected (E20): mature,174,0.0675,3450.278,A,AI calculation,paper case,
-as written,all,200,130,rock_sea_t3,23,"rock_sea (T3), fine rock spread thin on an open shelf, Hajar peridotite, Muscat to Fujairah coast",expected (E20): mature,178,0.253,3450.531,A,AI calculation,paper case,
-as written,all,200,131,bio,10,ocean iron,deployment models,180,1,3451.531,B-C [A],model; no commercial programme,,
-as written,all,200,132,replication/looping,3,replication/looping,caoh2_oxyfuel_best,186.1,1,3452.531,A,AI desk calculation on lab rates and paper plant costs,,
-as written,all,200,133,frontier,25,frontier A25,Crushed silicate on cropland,186.5,500,3952.531,A,synthesis of notes; scale extrapolated,,replication/croprock
-as written,all,200,134,frontier,9,frontier A09,Humidity-swing resin feeding slag fines,192.5,0.15,3952.681,A,synthesis of notes; scale assumed,,replication/reconcile_lowest
-as written,all,200,135,combo_t3,22,"composite air capture (T3), Ector County, Texas","expected (E20), mature, all elements work: C3 wind-fed hydroxide hub, factory-built plant",193,5,3957.681,A,AI calculation,paper case,
-as written,all,200,136,cells_e20,11,cells_e20/L07,expected (E20) salt-dried biomass buried,199,0.0263,3957.7073,B (authors claim more),AI desk model,,
+as written,all,200,124,aerate_t3,24,B. churned flows,"expected (E20): Mount Keith, Western Australia",155,0.00258,2449.76352,A,AI model design,paper case,
+as written,all,200,125,spec_t3,11,"spec (T3), peridotite ground to 10 micrometres into a warm sea, north coast of Oman",expected (E20): mature,156,0.05,2449.81352,A,AI calculation,paper case,
+as written,all,200,126,expected,17,expected/wood,expected (E20): Buried wood in clay vaults,157,0.379,2450.19252,B,AI simulation on sibling notes' models,,
+as written,all,200,127,frontier,27,frontier A27,Sorbent or solvent machines with geologic storage,158.1,1000,3450.19252,A,synthesis of notes; scale extrapolated,,replication/reconcile_machine
+as written,all,200,128,frontier,21,frontier A21,River alkalinity dosing with bought rock,159.9,0.011,3450.20352,A,synthesis of notes; scale documented (contract),,
+as written,all,200,129,expected,5,expected/lime_dry,"expected (E20): Thin waste lime, dry stock (Wuhai scale)",162,0.00956,3450.21308,A,AI simulation on sibling notes' models,,idle_lime_e20
+as written,all,200,130,rock_sea_t3,17,"rock_sea (T3), dunite sand in the breaking zone, Hajar peridotite, Muscat to Fujairah coast",expected (E20): mature,174,0.0675,3450.28058,A,AI calculation,paper case,
+as written,all,200,131,rock_sea_t3,23,"rock_sea (T3), fine rock spread thin on an open shelf, Hajar peridotite, Muscat to Fujairah coast",expected (E20): mature,178,0.253,3450.53358,A,AI calculation,paper case,
+as written,all,200,132,bio,10,ocean iron,deployment models,180,1,3451.53358,B-C [A],model; no commercial programme,,
+as written,all,200,133,replication/looping,3,replication/looping,caoh2_oxyfuel_best,186.1,1,3452.53358,A,AI desk calculation on lab rates and paper plant costs,,
+as written,all,200,134,frontier,25,frontier A25,Crushed silicate on cropland,186.5,500,3952.53358,A,synthesis of notes; scale extrapolated,,replication/croprock
+as written,all,200,135,frontier,9,frontier A09,Humidity-swing resin feeding slag fines,192.5,0.15,3952.68358,A,synthesis of notes; scale assumed,,replication/reconcile_lowest
+as written,all,200,136,combo_t3,22,"composite air capture (T3), Ector County, Texas","expected (E20), mature, all elements work: C3 wind-fed hydroxide hub, factory-built plant",193,5,3957.68358,A,AI calculation,paper case,
+as written,all,200,137,cells_e20,11,cells_e20/L07,expected (E20) salt-dried biomass buried,199,0.0263,3957.70988,B (authors claim more),AI desk model,,
 as written,durability_A,5,1,consent_e20,48,alkaline wastewater left un-neutralized (class A),"expected (E20) paper 200,000 t/y works; second session, high end 5/20/75; avoided acid purchase counted (not the study's rule), 150 USD/t",-764,0.0138,0.0138,A,AI model on desk inputs; judged consent,paper case,
 as written,durability_A,5,2,replication/effluent,9,replication/effluent,blind best 500000 net t/yr (verra),0.99,0.5,0.5138,A,AI model (superseded by check rows),paper case,replication/effluent
 as written,durability_A,5,3,challenge,2,challenge,Acetylene-lime slurry into shallow pools,2.7,1,1.5138,A,AI calculation; PAPER CASE at the low end,paper case,pools
@@ -519,16 +520,17 @@ as written,durability_A,200,65,frontier,13,frontier A13,Oil-shale and high-lime 
 as written,durability_A,200,66,replication/reconcile_machine,7,replication/reconcile_machine,"hydroxide and calcium loop, reconciled, best on paper, capture only",142.2,1,1047.32526,A,AI reconciliation of two AI desk estimates,,
 as written,durability_A,200,67,rock_sea_t3,5,"rock_sea (T3), dunite sand in the breaking zone, Aheim dunite to the Stad coast",expected (E20): mature,143,0.146,1047.47126,A,AI calculation,paper case,
 as written,durability_A,200,68,expected,8,expected/pool_wet,"expected (E20): Lime slurry pools, humid (hypothetical)",154,0.043,1047.51426,A,AI simulation on sibling notes' models,,
-as written,durability_A,200,69,spec_t3,11,"spec (T3), peridotite ground to 10 micrometres into a warm sea, north coast of Oman",expected (E20): mature,156,0.05,1047.56426,A,AI calculation,paper case,
-as written,durability_A,200,70,frontier,27,frontier A27,Sorbent or solvent machines with geologic storage,158.1,1000,2047.56426,A,synthesis of notes; scale extrapolated,,replication/reconcile_machine
-as written,durability_A,200,71,frontier,21,frontier A21,River alkalinity dosing with bought rock,159.9,0.011,2047.57526,A,synthesis of notes; scale documented (contract),,
-as written,durability_A,200,72,expected,5,expected/lime_dry,"expected (E20): Thin waste lime, dry stock (Wuhai scale)",162,0.00956,2047.58482,A,AI simulation on sibling notes' models,,idle_lime_e20
-as written,durability_A,200,73,rock_sea_t3,17,"rock_sea (T3), dunite sand in the breaking zone, Hajar peridotite, Muscat to Fujairah coast",expected (E20): mature,174,0.0675,2047.65232,A,AI calculation,paper case,
-as written,durability_A,200,74,rock_sea_t3,23,"rock_sea (T3), fine rock spread thin on an open shelf, Hajar peridotite, Muscat to Fujairah coast",expected (E20): mature,178,0.253,2047.90532,A,AI calculation,paper case,
-as written,durability_A,200,75,replication/looping,3,replication/looping,caoh2_oxyfuel_best,186.1,1,2048.90532,A,AI desk calculation on lab rates and paper plant costs,,
-as written,durability_A,200,76,frontier,25,frontier A25,Crushed silicate on cropland,186.5,500,2548.90532,A,synthesis of notes; scale extrapolated,,replication/croprock
-as written,durability_A,200,77,frontier,9,frontier A09,Humidity-swing resin feeding slag fines,192.5,0.15,2549.05532,A,synthesis of notes; scale assumed,,replication/reconcile_lowest
-as written,durability_A,200,78,combo_t3,22,"composite air capture (T3), Ector County, Texas","expected (E20), mature, all elements work: C3 wind-fed hydroxide hub, factory-built plant",193,5,2554.05532,A,AI calculation,paper case,
+as written,durability_A,200,69,aerate_t3,24,B. churned flows,"expected (E20): Mount Keith, Western Australia",155,0.00258,1047.51684,A,AI model design,paper case,
+as written,durability_A,200,70,spec_t3,11,"spec (T3), peridotite ground to 10 micrometres into a warm sea, north coast of Oman",expected (E20): mature,156,0.05,1047.56684,A,AI calculation,paper case,
+as written,durability_A,200,71,frontier,27,frontier A27,Sorbent or solvent machines with geologic storage,158.1,1000,2047.56684,A,synthesis of notes; scale extrapolated,,replication/reconcile_machine
+as written,durability_A,200,72,frontier,21,frontier A21,River alkalinity dosing with bought rock,159.9,0.011,2047.57784,A,synthesis of notes; scale documented (contract),,
+as written,durability_A,200,73,expected,5,expected/lime_dry,"expected (E20): Thin waste lime, dry stock (Wuhai scale)",162,0.00956,2047.5874,A,AI simulation on sibling notes' models,,idle_lime_e20
+as written,durability_A,200,74,rock_sea_t3,17,"rock_sea (T3), dunite sand in the breaking zone, Hajar peridotite, Muscat to Fujairah coast",expected (E20): mature,174,0.0675,2047.6549,A,AI calculation,paper case,
+as written,durability_A,200,75,rock_sea_t3,23,"rock_sea (T3), fine rock spread thin on an open shelf, Hajar peridotite, Muscat to Fujairah coast",expected (E20): mature,178,0.253,2047.9079,A,AI calculation,paper case,
+as written,durability_A,200,76,replication/looping,3,replication/looping,caoh2_oxyfuel_best,186.1,1,2048.9079,A,AI desk calculation on lab rates and paper plant costs,,
+as written,durability_A,200,77,frontier,25,frontier A25,Crushed silicate on cropland,186.5,500,2548.9079,A,synthesis of notes; scale extrapolated,,replication/croprock
+as written,durability_A,200,78,frontier,9,frontier A09,Humidity-swing resin feeding slag fines,192.5,0.15,2549.0579,A,synthesis of notes; scale assumed,,replication/reconcile_lowest
+as written,durability_A,200,79,combo_t3,22,"composite air capture (T3), Ector County, Texas","expected (E20), mature, all elements work: C3 wind-fed hydroxide hub, factory-built plant",193,5,2554.0579,A,AI calculation,paper case,
 as written,measured_or_documented,5,1,minerals,2,minerals,annual tilling of large flat brucite-bearing tailings,5,0,0,A,AI calculation on measured passive rates,range end,replication/tailings
 as written,measured_or_documented,10,1,minerals,2,minerals,annual tilling of large flat brucite-bearing tailings,5,0,0,A,AI calculation on measured passive rates,range end,replication/tailings
 as written,measured_or_documented,20,1,minerals,2,minerals,annual tilling of large flat brucite-bearing tailings,5,0,0,A,AI calculation on measured passive rates,range end,replication/tailings
@@ -792,15 +794,16 @@ current,all,200,92,classc_e20,29,"fire protection and assisted regrowth of idle 
 current,all,200,93,expected,18,expected/char,expected (E20): Field-kiln biochar,150,0.412,1452.35344,B,AI simulation on sibling notes' models,,
 current,all,200,94,frontier,43,frontier N03,Trees that deposit soil carbonate,153,0.2,1452.55344,B,synthesis of notes; scale assumed,,
 current,all,200,95,expected,8,expected/pool_wet,"expected (E20): Lime slurry pools, humid (hypothetical)",154,0.043,1452.59644,A,AI simulation on sibling notes' models,,
-current,all,200,96,spec_t3,11,"spec (T3), peridotite ground to 10 micrometres into a warm sea, north coast of Oman",expected (E20): mature,156,0.05,1452.64644,A,AI calculation,paper case,
-current,all,200,97,expected,17,expected/wood,expected (E20): Buried wood in clay vaults,157,0.379,1453.02544,B,AI simulation on sibling notes' models,,
-current,all,200,98,frontier,21,frontier A21,River alkalinity dosing with bought rock,159.9,0.011,1453.03644,A,synthesis of notes; scale documented (contract),,
-current,all,200,99,rock_sea_t3,17,"rock_sea (T3), dunite sand in the breaking zone, Hajar peridotite, Muscat to Fujairah coast",expected (E20): mature,174,0.0675,1453.10394,A,AI calculation,paper case,
-current,all,200,100,rock_sea_t3,23,"rock_sea (T3), fine rock spread thin on an open shelf, Hajar peridotite, Muscat to Fujairah coast",expected (E20): mature,178,0.253,1453.35694,A,AI calculation,paper case,
-current,all,200,101,bio,10,ocean iron,deployment models,180,1,1454.35694,B-C [A],model; no commercial programme,,
-current,all,200,102,replication/looping,3,replication/looping,caoh2_oxyfuel_best,186.1,1,1455.35694,A,AI desk calculation on lab rates and paper plant costs,,
-current,all,200,103,combo_t3,22,"composite air capture (T3), Ector County, Texas","expected (E20), mature, all elements work: C3 wind-fed hydroxide hub, factory-built plant",193,5,1460.35694,A,AI calculation,paper case,
-current,all,200,104,cells_e20,11,cells_e20/L07,expected (E20) salt-dried biomass buried,199,0.0263,1460.38324,B (authors claim more),AI desk model,,
+current,all,200,96,aerate_t3,24,B. churned flows,"expected (E20): Mount Keith, Western Australia",155,0.00258,1452.59902,A,AI model design,paper case,
+current,all,200,97,spec_t3,11,"spec (T3), peridotite ground to 10 micrometres into a warm sea, north coast of Oman",expected (E20): mature,156,0.05,1452.64902,A,AI calculation,paper case,
+current,all,200,98,expected,17,expected/wood,expected (E20): Buried wood in clay vaults,157,0.379,1453.02802,B,AI simulation on sibling notes' models,,
+current,all,200,99,frontier,21,frontier A21,River alkalinity dosing with bought rock,159.9,0.011,1453.03902,A,synthesis of notes; scale documented (contract),,
+current,all,200,100,rock_sea_t3,17,"rock_sea (T3), dunite sand in the breaking zone, Hajar peridotite, Muscat to Fujairah coast",expected (E20): mature,174,0.0675,1453.10652,A,AI calculation,paper case,
+current,all,200,101,rock_sea_t3,23,"rock_sea (T3), fine rock spread thin on an open shelf, Hajar peridotite, Muscat to Fujairah coast",expected (E20): mature,178,0.253,1453.35952,A,AI calculation,paper case,
+current,all,200,102,bio,10,ocean iron,deployment models,180,1,1454.35952,B-C [A],model; no commercial programme,,
+current,all,200,103,replication/looping,3,replication/looping,caoh2_oxyfuel_best,186.1,1,1455.35952,A,AI desk calculation on lab rates and paper plant costs,,
+current,all,200,104,combo_t3,22,"composite air capture (T3), Ector County, Texas","expected (E20), mature, all elements work: C3 wind-fed hydroxide hub, factory-built plant",193,5,1460.35952,A,AI calculation,paper case,
+current,all,200,105,cells_e20,11,cells_e20/L07,expected (E20) salt-dried biomass buried,199,0.0263,1460.38582,B (authors claim more),AI desk model,,
 current,durability_A,5,1,consent_e20,48,alkaline wastewater left un-neutralized (class A),"expected (E20) paper 200,000 t/y works; second session, high end 5/20/75; avoided acid purchase counted (not the study's rule), 150 USD/t",-764,0.0138,0.0138,A,AI model on desk inputs; judged consent,paper case,
 current,durability_A,5,2,replication/effluent,18,replication/effluent,check best 500000 net t/yr (puro; consent granted),3.56,0.5,0.5138,A,AI model,paper case,
 current,durability_A,5,3,challenge,5,challenge,Lake Van overflow tunnel to the Tigris,3.9,15,15.5138,A,AI calculation; PAPER CASE at the low end,paper case,
@@ -931,12 +934,13 @@ current,durability_A,200,46,minerals,7,minerals,"red mud, ambient",137,0.8,1054.
 current,durability_A,200,47,replication/reconcile_machine,7,replication/reconcile_machine,"hydroxide and calcium loop, reconciled, best on paper, capture only",142.2,1,1055.62386,A,AI reconciliation of two AI desk estimates,,
 current,durability_A,200,48,rock_sea_t3,5,"rock_sea (T3), dunite sand in the breaking zone, Aheim dunite to the Stad coast",expected (E20): mature,143,0.146,1055.76986,A,AI calculation,paper case,
 current,durability_A,200,49,expected,8,expected/pool_wet,"expected (E20): Lime slurry pools, humid (hypothetical)",154,0.043,1055.81286,A,AI simulation on sibling notes' models,,
-current,durability_A,200,50,spec_t3,11,"spec (T3), peridotite ground to 10 micrometres into a warm sea, north coast of Oman",expected (E20): mature,156,0.05,1055.86286,A,AI calculation,paper case,
-current,durability_A,200,51,frontier,21,frontier A21,River alkalinity dosing with bought rock,159.9,0.011,1055.87386,A,synthesis of notes; scale documented (contract),,
-current,durability_A,200,52,rock_sea_t3,17,"rock_sea (T3), dunite sand in the breaking zone, Hajar peridotite, Muscat to Fujairah coast",expected (E20): mature,174,0.0675,1055.94136,A,AI calculation,paper case,
-current,durability_A,200,53,rock_sea_t3,23,"rock_sea (T3), fine rock spread thin on an open shelf, Hajar peridotite, Muscat to Fujairah coast",expected (E20): mature,178,0.253,1056.19436,A,AI calculation,paper case,
-current,durability_A,200,54,replication/looping,3,replication/looping,caoh2_oxyfuel_best,186.1,1,1057.19436,A,AI desk calculation on lab rates and paper plant costs,,
-current,durability_A,200,55,combo_t3,22,"composite air capture (T3), Ector County, Texas","expected (E20), mature, all elements work: C3 wind-fed hydroxide hub, factory-built plant",193,5,1062.19436,A,AI calculation,paper case,
+current,durability_A,200,50,aerate_t3,24,B. churned flows,"expected (E20): Mount Keith, Western Australia",155,0.00258,1055.81544,A,AI model design,paper case,
+current,durability_A,200,51,spec_t3,11,"spec (T3), peridotite ground to 10 micrometres into a warm sea, north coast of Oman",expected (E20): mature,156,0.05,1055.86544,A,AI calculation,paper case,
+current,durability_A,200,52,frontier,21,frontier A21,River alkalinity dosing with bought rock,159.9,0.011,1055.87644,A,synthesis of notes; scale documented (contract),,
+current,durability_A,200,53,rock_sea_t3,17,"rock_sea (T3), dunite sand in the breaking zone, Hajar peridotite, Muscat to Fujairah coast",expected (E20): mature,174,0.0675,1055.94394,A,AI calculation,paper case,
+current,durability_A,200,54,rock_sea_t3,23,"rock_sea (T3), fine rock spread thin on an open shelf, Hajar peridotite, Muscat to Fujairah coast",expected (E20): mature,178,0.253,1056.19694,A,AI calculation,paper case,
+current,durability_A,200,55,replication/looping,3,replication/looping,caoh2_oxyfuel_best,186.1,1,1057.19694,A,AI desk calculation on lab rates and paper plant costs,,
+current,durability_A,200,56,combo_t3,22,"composite air capture (T3), Ector County, Texas","expected (E20), mature, all elements work: C3 wind-fed hydroxide hub, factory-built plant",193,5,1062.19694,A,AI calculation,paper case,
 current,measured_or_documented,5,0,,,,,,,0,,,,
 current,measured_or_documented,10,0,,,,,,,0,,,,
 current,measured_or_documented,20,1,bio,2,reforestation,"assisted regeneration, Humbo Ethiopia",10.7,0.017,0.017,C,"actual spending to 2011, planned after; registry tonnes",not durable,

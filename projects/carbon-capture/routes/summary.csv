@@ -1,4 +1,5 @@
 note,ledger_rows,rows_with_parsed_net_cost,lowest_net_cost_usd_per_net_t,median_net_cost_usd_per_net_t,lowest_lowest_credible_usd_per_net_t,rows_net_cost_le_5,rows_lowest_credible_le_5,durability_classes,basis_years,rows_le_5_unflagged,reproduction,rows_current,lowest_net_cost_current,lowest_lowest_credible_current,rows_net_cost_le_5_current,rows_lowest_credible_le_5_current
+aerate_t3,27,9,155,749,35.1,0,0,A,2025,0,reproduced,27,155,35.1,0,0
 agenda_e20,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 airstream_t3,12,3,893,1200,56.6,0,0,A,2025,0,reproduced,12,893,56.6,0,0
 alkali_bound,0,0,,,,0,0,,,0,reproduced,0,,,0,0

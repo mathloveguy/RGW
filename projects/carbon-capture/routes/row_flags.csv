@@ -716,3 +716,27 @@ tailings_world_t3,re-lay and turn,"floor (T3): Baie Verte, Newfoundland",25,"flo
 tailings_world_t3,re-lay and turn,"if it works (T3): Baie Verte, Newfoundland",26,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
 tailings_world_t3,turn + thinner lifts,"floor (T3): Venetia, South Africa",28,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
 tailings_world_t3,turn + thinner lifts,"if it works (T3): Venetia, South Africa",29,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+aerate_t3,"A. fans, cycloned sand","floor (T3): Dumont, Quebec",1,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+aerate_t3,"A. fans, cycloned sand","if it works (T3): Dumont, Quebec",2,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+aerate_t3,"A. fans, cycloned sand","expected (E20): Dumont, Quebec",3,paper case,"PAPER CASE: no built operation; permeability not measured; dust, dam safety and mine schedule not priced.",yes
+aerate_t3,B. churned flows,"floor (T3): Dumont, Quebec",4,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+aerate_t3,B. churned flows,"if it works (T3): Dumont, Quebec",5,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+aerate_t3,B. churned flows,"expected (E20): Dumont, Quebec",6,paper case,"PAPER CASE: no built operation; permeability not measured; dust, dam safety and mine schedule not priced.",yes
+aerate_t3,C. tailings in waste rock,"floor (T3): Dumont, Quebec",7,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+aerate_t3,C. tailings in waste rock,"if it works (T3): Dumont, Quebec",8,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+aerate_t3,C. tailings in waste rock,"expected (E20): Dumont, Quebec",9,paper case,"PAPER CASE: no built operation; permeability not measured; dust, dam safety and mine schedule not priced.",yes
+aerate_t3,"A. fans, cycloned sand","floor (T3): Baptiste, British Columbia",10,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+aerate_t3,"A. fans, cycloned sand","if it works (T3): Baptiste, British Columbia",11,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+aerate_t3,"A. fans, cycloned sand","expected (E20): Baptiste, British Columbia",12,paper case,"PAPER CASE: no built operation; permeability not measured; dust, dam safety and mine schedule not priced.",yes
+aerate_t3,B. churned flows,"floor (T3): Baptiste, British Columbia",13,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+aerate_t3,B. churned flows,"if it works (T3): Baptiste, British Columbia",14,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+aerate_t3,B. churned flows,"expected (E20): Baptiste, British Columbia",15,paper case,"PAPER CASE: no built operation; permeability not measured; dust, dam safety and mine schedule not priced.",yes
+aerate_t3,C. tailings in waste rock,"floor (T3): Baptiste, British Columbia",16,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+aerate_t3,C. tailings in waste rock,"if it works (T3): Baptiste, British Columbia",17,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+aerate_t3,"A. fans, cycloned sand","floor (T3): Mount Keith, Western Australia",19,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+aerate_t3,"A. fans, cycloned sand","if it works (T3): Mount Keith, Western Australia",20,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+aerate_t3,B. churned flows,"floor (T3): Mount Keith, Western Australia",22,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+aerate_t3,B. churned flows,"if it works (T3): Mount Keith, Western Australia",23,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+aerate_t3,B. churned flows,"expected (E20): Mount Keith, Western Australia",24,paper case,"PAPER CASE: no built operation; permeability not measured; dust, dam safety and mine schedule not priced.",yes
+aerate_t3,C. tailings in waste rock,"floor (T3): Mount Keith, Western Australia",25,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+aerate_t3,C. tailings in waste rock,"if it works (T3): Mount Keith, Western Australia",26,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes

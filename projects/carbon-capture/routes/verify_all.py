@@ -98,7 +98,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SELF = Path(__file__).name
-RUN_LAST = ("target3", "wider_t3")  # wider_t3 reads target3/situations.csv
+# aerate_t3 imports mineral_t3 and tailings_world_t3; wider_t3 reads target3/situations.csv
+RUN_LAST = ("aerate_t3", "target3", "wider_t3")
 TIMEOUT = 900  # seconds per script (gap_e20/gap.py has needed about 285 on a loaded machine)
 KNOWN_STATUSES = ("stops by design", "needs a data file")
 STATUS_ORDER = ("failed", "differs", "line endings only", *KNOWN_STATUSES,
