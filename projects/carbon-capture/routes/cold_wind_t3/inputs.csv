@@ -1,0 +1,55 @@
+where,input,low/likely/high or value
+norway,power $/MWh,30/50/70
+quebec,power $/MWh,40/47/94
+alberta,power $/MWh,30/50/80
+patagonia,power $/MWh,30/45/75
+wyoming,power $/MWh,25/40/60
+norway,gas $/GJ,8/11/16
+quebec,gas $/GJ,3/5/8
+alberta,gas $/GJ,1.5/2.5/5
+patagonia,gas $/GJ,2/4/8
+wyoming,gas $/GJ,2/3.5/6
+norway,transport and storage $/t stored,35/80/170
+quebec,transport and storage $/t stored,25/60/150
+alberta,transport and storage $/t stored,12/24/45
+patagonia,transport and storage $/t stored,15/30/70
+wyoming,transport and storage $/t stored,12/20/35
+WF,Kc,350/800/1600
+WF,Kr,150/300/600
+WF,Kx,153/153/153
+WF,el,900/1900/4000
+WF,heat,0/0/0
+WF,cons,10/38/120
+WH,Kc,350/800/1600
+WH,Kr,200/380/750
+WH,Kx,153/153/153
+WH,el,250/450/800
+WH,heat,4/7/12
+WH,cons,10/38/120
+WK,Kc,120/190/500
+WK,Kr,838/838/838
+WK,Kx,199/199/199
+WK,el,118/118/118
+WK,heat,5.25/5.25/5.25
+WK,cons,0/8/32
+EC,Kc,120/250/500
+EC,Kr,500/900/1600
+EC,Kx,153/153/153
+EC,el,1500/2400/3200
+EC,heat,0/0/0
+EC,cons,10/45/160
+WH,waste heat $/GJ,0/1.5/4
+all,clean power t CO2/MWh,0.02/0.05/0.15
+nth,share of nameplate,0.6/0.78/0.9
+first,share of nameplate,0.3/0.6/0.85
+first,capital overrun multiplier,1.2/2.27/3.2
+nth,capital multiplier,0.75/1.0/1.66
+WF,chance core step works,0.5
+WH,chance core step works,0.45
+WK,chance core step works,0.5
+EC,chance core step works,0.45
+norway,"liquid contactor yearly output against design, cold climate",0.65/0.8/0.95
+quebec,"liquid contactor yearly output against design, cold climate",0.4/0.55/0.75
+alberta,"liquid contactor yearly output against design, cold climate",0.45/0.6/0.8
+patagonia,"liquid contactor yearly output against design, cold climate",0.65/0.8/0.95
+wyoming,"liquid contactor yearly output against design, cold climate",0.45/0.6/0.8

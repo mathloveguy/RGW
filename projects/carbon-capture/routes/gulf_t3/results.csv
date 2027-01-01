@@ -1,0 +1,8 @@
+design,situation,floor,if_it_works,expected_nth,nth_p10,nth_median,nth_p90,expected_first_plant,first_p10,first_p90,share_of_draws_at_target_nth
+PH,Permian,108,199,236,187,231,296,673,418,no removal,0
+PL,Permian,104,345,434,325,423,569,1630,793,no removal,0
+PM,Permian,43.1,252,330,234,323,444,1440,607,no removal,0
+GH,Gulf Coast,116,203,243,193,237,303,682,426,no removal,0
+GL,Gulf Coast,116,351,446,333,434,585,1690,820,no removal,0
+GA,Gulf Coast,91,260,335,264,330,420,1090,577,no removal,0
+GT,Gulf Coast,146,358,456,358,447,574,1900,868,no removal,0

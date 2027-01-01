@@ -1,0 +1,41 @@
+situation,line,usd_per_net_t,share,line_if_cut_97pct
+norway,capital,407,0.509,12.2
+norway,upkeep,195,0.244,5.85
+norway,electricity,10.4,0.013,0.313
+norway,heat_or_gas,63.4,0.0793,1.9
+norway,sorbent_chemicals,8.78,0.011,0.263
+norway,transport_storage,111,0.139,3.33
+norway,monitoring,3.5,0.00438,0.105
+norway,"total, as designed",799,1,24
+quebec,capital,592,0.586,17.8
+quebec,upkeep,284,0.281,8.52
+quebec,electricity,9.8,0.0097,0.294
+quebec,heat_or_gas,28.8,0.0285,0.864
+quebec,sorbent_chemicals,8.78,0.00869,0.263
+quebec,transport_storage,83.3,0.0824,2.5
+quebec,monitoring,3.5,0.00346,0.105
+quebec,"total, as designed",1010,1,30.3
+alberta,capital,543,0.621,16.3
+alberta,upkeep,260,0.298,7.81
+alberta,electricity,10.4,0.0119,0.313
+alberta,heat_or_gas,14.4,0.0165,0.432
+alberta,sorbent_chemicals,8.78,0.0101,0.263
+alberta,transport_storage,33.3,0.0381,0.999
+alberta,monitoring,3.5,0.00401,0.105
+alberta,"total, as designed",873,1,26.2
+patagonia,capital,407,0.591,12.2
+patagonia,upkeep,195,0.283,5.85
+patagonia,electricity,9.39,0.0136,0.282
+patagonia,heat_or_gas,23.1,0.0335,0.692
+patagonia,sorbent_chemicals,8.78,0.0128,0.263
+patagonia,transport_storage,41.6,0.0605,1.25
+patagonia,monitoring,3.5,0.00508,0.105
+patagonia,"total, as designed",689,1,20.7
+wyoming,capital,543,0.623,16.3
+wyoming,upkeep,260,0.299,7.81
+wyoming,electricity,8.34,0.00957,0.25
+wyoming,heat_or_gas,20.2,0.0231,0.605
+wyoming,sorbent_chemicals,8.78,0.0101,0.263
+wyoming,transport_storage,27.8,0.0318,0.833
+wyoming,monitoring,3.5,0.00402,0.105
+wyoming,"total, as designed",872,1,26.1

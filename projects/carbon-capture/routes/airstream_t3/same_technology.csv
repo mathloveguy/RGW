@@ -1,0 +1,4 @@
+situation,standalone_as_designed,in_host_as_designed,host_change_as_designed,standalone_likely_performance,in_host_likely_performance,host_change_likely_performance,standalone_expected,in_host_expected,host_change_expected
+CT,659,720,0.0918,881,962,0.0919,1080,1200,0.105
+DC,959,1020,0.059,1580,1590,0.00785,2610,2620,0.00459
+DCH,558,535,-0.0408,754,719,-0.0464,923,893,-0.033

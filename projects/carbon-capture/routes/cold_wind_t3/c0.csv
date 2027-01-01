@@ -1,0 +1,6 @@
+situation,place,current_cost_as_designed,target,current_cost_strict_no_cold_loss,target_on_strict,all_inputs_low,first_plant_expected_with_failures,basis
+norway,"Norway west coast (Oygarden, Mongstad)",799,24,679,20.4,320,1180,"study first-plant model as designed, at this place; no plant with a documented cost"
+quebec,"Quebec (Becancour, north shore)",1010,30.3,616,18.5,280,1450,"study first-plant model as designed, at this place; no plant with a documented cost"
+alberta,Alberta (Innisfail),873,26.2,552,16.6,252,1260,"study first-plant model as designed, at this place; no plant with a documented cost"
+patagonia,"Patagonia (Punta Arenas, Santa Cruz)",689,20.7,568,17,259,1040,"study first-plant model as designed, at this place; no plant with a documented cost"
+wyoming,Wyoming (southwest),872,26.1,550,16.5,254,1260,"study first-plant model as designed, at this place; no plant with a documented cost"

@@ -1,0 +1,26 @@
+situation,design,floor,first_plant_if_works,mature_if_works,expected_first_plant,floor_pct,first_pct,mature_pct,expected_pct,target
+singapore,H hydroxide and gas kiln (reference),140,686,344,1100,20.4,100,50.1,160,20.6
+singapore,D1 humid-air lime racks,215,748,611,1370,31.3,109,89,199,20.6
+singapore,"D2 carbonate fill, low-grade steam",143,689,570,2280,20.8,100,83,333,20.6
+johor,H hydroxide and gas kiln (reference),75.8,608,287,972,12.5,100,47.2,160,18.2
+johor,D1 humid-air lime racks,156,656,519,1250,25.7,108,85.3,206,18.2
+johor,"D2 carbonate fill, low-grade steam",110,609,489,2180,18.1,100,80.4,359,18.2
+johor,D3 basalt fines on farmland (mineral_t3),18.2,150,150,218,2.99,24.7,24.7,35.9,18.2
+nigeria,H hydroxide and gas kiln (reference),44,566,249,905,7.77,100,44.1,160,17
+nigeria,D1 humid-air lime racks,128,608,471,1210,22.7,107,83.2,213,17
+nigeria,"D2 carbonate fill, low-grade steam",99.8,578,458,2150,17.6,102,80.9,380,17
+nigeria,D3 basalt fines on farmland (mineral_t3),18.2,150,150,218,3.22,26.5,26.5,38.5,17
+ghana,H hydroxide and gas kiln (reference),78,607,283,971,12.8,100,46.6,160,18.2
+ghana,D1 humid-air lime racks,158,656,519,1250,26.1,108,85.4,207,18.2
+ghana,"D2 carbonate fill, low-grade steam",113,622,502,2200,18.6,102,82.7,362,18.2
+ghana,D3 basalt fines on farmland (mineral_t3),18.2,150,150,218,3,24.7,24.7,35.9,18.2
+bahia,H hydroxide and gas kiln (reference),74.9,604,291,965,12.4,100,48.2,160,18.1
+bahia,D1 humid-air lime racks,152,648,511,1240,25.2,107,84.6,206,18.1
+bahia,"D2 carbonate fill, low-grade steam",96.9,579,460,2150,16.1,95.9,76.1,356,18.1
+bahia,D3 basalt fines on farmland (mineral_t3),18.2,150,150,218,3.01,24.8,24.8,36.1,18.1
+bahia,D3 against its own route baseline,18.2,150,150,218,4.33,35.7,35.7,51.9,12.6
+java,H hydroxide and gas kiln (reference),65.9,596,285,953,11.1,100,47.7,160,17.9
+java,D1 humid-air lime racks,145,639,502,1230,24.4,107,84.2,207,17.9
+java,"D2 carbonate fill, low-grade steam",98.2,578,458,2150,16.5,96.9,76.9,360,17.9
+java,D3 basalt fines on farmland (mineral_t3),18.2,150,150,218,3.05,25.2,25.2,36.6,17.9
+java,D3 against its own route baseline,18.2,150,150,218,4.33,35.7,35.7,51.9,12.6

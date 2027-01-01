@@ -1,0 +1,5 @@
+host_family,heat_TWh_per_yr,co2_passing_Mt,share,capturable_Mt_per_yr,basis
+"wet cooling towers, working",10000,388,0.1,38.8,"A: 10,000 TWh heat a year to wet towers; 60 kJ/kg air"
+"wet cooling towers, if all were closed stations refitted",10000,388,0.5,194,upper bound; a closed station is no longer a host
+"data centres, 2024 (415 TWh)",415,80,0.35,28,"S: IEA; all heat assumed to leave in air, 12 K rise (A)"
+"data centres, 2030 (945 TWh)",945,182,0.35,63.8,S: IEA base case

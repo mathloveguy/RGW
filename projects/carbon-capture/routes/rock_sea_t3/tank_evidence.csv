@@ -1,0 +1,4 @@
+treatment,rock_kg_per_m2,olivine_loss_pct_per_y_from_alkalinity,rock_loss_pct_per_y_from_nickel_month6,from_nickel_month9,rate_law_first_year_pct,field_factor_measured_over_law,extra_CO2_t_per_t_rock_per_y,same_over_25_y_if_constant
+"fine, 6 %",14,0.452,0.238,0.381,4.33,0.104,0.00318,0.0795
+"fine, 10 %",23.3,0.237,0.188,0.381,4.33,0.0546,0.00166,0.0416
+"coarse, 10 %",23.3,0.142,0.0165,0.0268,0.953,0.149,0.0012,0.03

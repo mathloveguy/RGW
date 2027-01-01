@@ -1,0 +1,9 @@
+line,C0_common,C0_with_land,may_cost_at_3pct,K1_mature_floor,K1_mature_if_it_works,K2_mature_if_it_works
+capital,446,446,5.81,54.9,136,108
+"upkeep, labor, land",206,232,2.33,21.9,79.9,64.5
+gas or heat,75.6,75.6,4.94,53.1,70.3,44.6
+electricity,27.8,27.8,3.49,8.84,27.1,49.9
+"sorbent, water",20.9,20.9,1.45,1.06,1.12,66.9
+transport and storage,190,190,9.59,53.9,157,167
+monitoring and registry,4.17,4.17,1.45,1,2,2.7
+total (mean cost over mean net t),970,995,29.1,195,473,503

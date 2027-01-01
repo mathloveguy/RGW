@@ -1,0 +1,14 @@
+key,url,what_was_read,date_opened,status
+sager2026,https://www.tugraz.at/fileadmin/user_upload/Events/Eninnov/EnInnov2026/files/lf/165_LF_Sager.pdf,"all 14 pages: cooling towers refitted as DAC contactors in Germany; 2.3 Mt/y, EUR 174/t (2030 euros); 9-12 % saving against a new plant; price range; caustic renovation not costed",2027-01-01,opened
+noya_mit,https://news.mit.edu/2023/mit-startup-noya-plans-pull-carbon-air-1101,"Noya moved off cooling towers; no tower results reported",2027-01-01,opened (page summary)
+noya_end,https://yespress.io/noya,"search summary only: Noya reported shut down; one secondary account, unconfirmed",2027-01-01,search summary only
+semafor_orbital,https://www.semafor.com/article/04/09/2025/data-center-in-uk-becomes-proving-ground-for-new-carbon-capture-technology-from-startup-orbital,"UK data-centre pilot launching; CEO's about $200/t from early tests; no measured results",2027-01-01,opened (page summary)
+soletair,https://www.environmental-expert.com/products/building-carbon-capture-technology-1068185,"search summary: vendor figures 47-50 kg/day at 3.3 m3/s; units at Vaasa and Vantaa; no measured results found",2027-01-01,search summary only
+rosner2023,https://chemrxiv.org/engage/chemrxiv/article-details/6448069de4bbbe4bbf3d8191,"preprint on DAC in geothermal cooling towers, about $100/t claimed in the search summary",2027-01-01,refused (HTTP 403); search summary only
+crusoe,https://www.crusoe.ai/resources/newsroom/crusoe-and-tallgrass-announce-ai-data-center-in-wyoming,"search summary: 1.8 GW campus near Tallgrass CO2 hub, announced 24 July 2025; capture timing unclear",2027-01-01,search summary only
+iea_dc,https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai,"search summary: data centres about 415 TWh in 2024, 945 TWh in 2030",2027-01-01,search summary only
+matimba,https://www.eskom.co.za/heritage/matimba-power-station/,"3,990 MW, six units, 48 forced-draft fans a unit; no air flow given",2027-01-01,opened (page summary)
+kidd,https://papers.acg.uwa.edu.au/d/1710_12_Saeidi/12_Saeidi.pdf,"search summary: Kidd mine delivery 1,200 then 930 m3/s; closure end 2026 from a second listed document",2027-01-01,search summary only
+kidd_desc,https://workplacesafetynorth.ca/sites/default/files/2025-05/Kidd_Operations-Mine_Description_2025.pdf,"mine description",2027-01-01,not opened (HTTP 404)
+dc_air,https://datacenterfrontier.com/understanding-the-physics-of-airflow-in-high-density-environments/,"search summary: airflow against temperature rise for server halls",2027-01-01,search summary only
+machines_e20,../machines_e20/README.md,"study note: first-plant models and inputs, restated in the script",2027-01-01,sibling note

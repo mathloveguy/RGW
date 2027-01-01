@@ -1,0 +1,19 @@
+situation,design,name,floor_physics_and_materials,best_ends,if_it_works_nth,if_it_works_nth_at_0.9_of_nameplate,if_it_works_first_plant,expected_nth,expected_first_plant
+norway,WF,"Wind-fed amine frames, electric heat and vacuum",60.7,143,467,437,762,697,2080
+quebec,WF,"Wind-fed amine frames, electric heat and vacuum",52.5,142,437,408,733,708,2100
+alberta,WF,"Wind-fed amine frames, electric heat and vacuum",37,118,403,373,698,620,2000
+patagonia,WF,"Wind-fed amine frames, electric heat and vacuum",40.1,122,399,369,694,624,2000
+wyoming,WF,"Wind-fed amine frames, electric heat and vacuum",35.9,114,376,347,672,578,1940
+norway,WH,Wind-fed amine frames on waste heat,60.7,126,385,355,679,527,1720
+quebec,WH,Wind-fed amine frames on waste heat,52.5,118,362,332,656,515,1710
+alberta,WH,Wind-fed amine frames on waste heat,37,102,325,295,619,454,1650
+norway,WK,"Wind-driven hydroxide contactor, gas kiln",60.7,213,403,360,694,502,1450
+quebec,WK,"Wind-driven hydroxide contactor, gas kiln",52.5,205,441,299,864,557,1820
+alberta,WK,"Wind-driven hydroxide contactor, gas kiln",37,169,353,237,741,441,1600
+patagonia,WK,"Wind-driven hydroxide contactor, gas kiln",40.1,153,297,253,588,384,1310
+wyoming,WK,"Wind-driven hydroxide contactor, gas kiln",35.9,171,352,236,740,438,1600
+norway,EC,"Wind-fed contactor, membrane cells",60.7,177,544,493,884,764,2420
+quebec,EC,"Wind-fed contactor, membrane cells",52.5,204,627,461,1120,929,3150
+alberta,EC,"Wind-fed contactor, membrane cells",37,167,563,427,1020,797,2840
+patagonia,EC,"Wind-fed contactor, membrane cells",40.1,156,471,420,812,690,2330
+wyoming,EC,"Wind-fed contactor, membrane cells",35.9,159,530,395,984,753,2780

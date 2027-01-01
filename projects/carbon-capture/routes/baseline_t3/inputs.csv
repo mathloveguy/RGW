@@ -1,0 +1,167 @@
+case,input,low,mode,high,tag,basis
+H common,K,2900,3600,4300,"S,A","STRATOS estimated construction cost $1.8bn / 500,000 t/y (S energyintel) +/-20 %; wells in or out not stated"
+H common,loc,1,1,1,A,building-cost factor of the place
+H common,u,0.85,0.9,1,"S,A","designed yearly output / nameplate; 'up to' 500,000 t (S ogj)"
+H common,cf,1,1,1,"S,A","capture relative to the Permian: solvent plants lose output in the cold (S Brooks 2024: Wyoming-latitude site 0.28 Mt, US mean 0.76, Florida 1.07 from one 1 Mt design)"
+H common,om,0.02,0.03,0.04,"N,A","upkeep, tax, insurance, share of built cost a year; with staff this matches the study's 4 %"
+H common,staff,60,90,140,A,people on site; no headcount published
+H common,wage,100000,130000,160000,A,loaded $ per person-year
+H common,gas,3,3.8,5.5,"N,A",$/GJ
+H common,power,45,65,85,"N,A",$/MWh delivered
+H common,carbon,0.02,0.1,0.37,N,t CO2/MWh of bought power
+H common,chem,0,8,32,N,make-up chemicals $/t
+H common,store,12,24,35,N,"compression, pipe, wells $/t, on-site saline rock at 500,000 t/y"
+H common,mrv,2,3.5,7,N,monitoring and registry $/net t
+H common,water,1,4,10,A,$/t: dry air evaporates several t of water per t CO2
+S common,K,2800,3300,5500,"S,D,A","Orca $10-15m in 2021 dollars for 4,000 t/y = 2,900-4,400 in 2025 dollars (S bloomberglinea); Mammoth 10-20 % less per tonne (S canary, excerpt), 'low triple-digit millions' / 36,000 t"
+S common,loc,1,1,1,A,building-cost factor of the place
+S common,u,0.7,0.85,0.95,"S,A",designed yearly output / nameplate: availability alone 5-15 % below nameplate (S Climeworks waterfall); Mammoth's full-build net implies less
+S common,cf,1,1,1,"S,A","capture relative to three-site mean of one design: California 0.94, Louisiana 1.01, Wyoming 1.06 (D on S NETL/Climeworks 2023)"
+S common,nf,0.78,0.86,0.92,"S,A","net / gross before energy carbon: losses 1-10 %, grey emissions 10-15 % (S waterfall); Orca measured 0.66 in winter 2023-24 (S Puro audit)"
+S common,om,0.02,0.03,0.04,"N,A","upkeep, tax, insurance, share of built cost a year"
+S common,staff,15,25,45,A,"people on site; Heirloom promised 81 jobs for 17,000 t/y (S)"
+S common,wage,80000,100000,130000,A,loaded $ per person-year
+S common,el,0.4,0.65,0.9,"U,A","MWh electricity per gross t, design (0.65 excerpt; 0.40 company projection)"
+S common,heat,1.6,2,3,"U,A","MWh heat near 100 C per gross t, design; Mammoth's reported total is 5-6 MWh (S heimildin)"
+S common,power,45,65,85,"N,A",$/MWh delivered
+S common,ph,15,25,35,A,$/MWh heat; a heat pump makes heat at power price / 2.5
+S common,carbon,0.02,0.05,0.15,A,"t CO2/MWh of bought power, low-carbon supply chosen"
+S common,kg,3,5,10,"N,A","sorbent use kg/t: 3-7.5 developer data, up to 14 published (N reconcile_amine)"
+S common,price,15,27,50,N,"sorbent $/kg, 2019 dollars"
+S common,store,25,60,100,N,"compression to storage $/t at 36,000-100,000 t/y"
+S common,mrv,3,6,12,N,monitoring and registry $/net t
+STRATOS,gas,1,2,3.5,"S,A","Waha averaged $1.15/MMBtu in 2025, 2.88 over 2021-25, negative in early 2026 (U excerpt of Reuters); plus delivery"
+STRATOS,power,45,60,80,A,judged for the place
+STRATOS,water,2,6,12,A,dry air
+Gulf H,loc,0.95,1,1.1,A,judged for the place
+Gulf H,cf,0.95,1,1.1,A,"warm humid air helps, but the kiln caps the output"
+Gulf H,gas,3,3.8,5.5,A,Gulf coast gas
+Gulf H,power,50,65,85,A,judged for the place
+Gulf H,water,0,2,5,A,"humid air, rain"
+Gulf S,loc,0.95,0.98,1.05,"S,A",Louisiana capital 2 % below California (S)
+Gulf S,cf,0.97,1.01,1.05,D on S,"Louisiana 149,050 t against mean 147,800"
+Gulf S,power,50,65,85,A,judged for the place
+Gulf S,ph,20,27,35,D,heat pump
+Permian S,cf,0.9,0.94,1,D on S,as hot dry California
+Permian S,power,45,60,80,A,judged for the place
+Orca,K,2930,3660,4390,S,"Orca $10-15m with site and storage set-up, operator 2021; 4,000 t/y"
+Orca,staff,4,7,12,A,a small plant beside a manned station
+Orca,wage,90000,115000,140000,A,judged for the place
+Orca,power,30,45,60,"U,A",large-user contract price about 30-43 before transmission (U Landsvirkjun)
+Orca,ph,5,12,20,A,geothermal heat beside the station
+Orca,carbon,0.01,0.02,0.03,A,geothermal
+Orca,store,12,22,35,"S,A","Carbfix chain about EUR 20/t at Hellisheidi (U excerpt of CORDIS), plus its share of pumping"
+Orca,mrv,5,12,25,"N,A","3,000 t/y"
+Orca,net_share,0.62,0.72,0.75,"S,A","design net 'up to 3,000 t' of 4,000 (S waterfall)"
+Mammoth full build,K,2780,3330,8330,"S,A",'low triple-digit millions' (S canary); may cover only the 12 of 72 units built
+Mammoth full build,staff,12,20,35,A,judged for the place
+Mammoth full build,wage,90000,115000,140000,A,judged for the place
+Mammoth full build,power,30,45,60,"U,A",large-user contract price about 30-43 before transmission (U Landsvirkjun)
+Mammoth full build,ph,5,12,20,A,geothermal heat beside the station
+Mammoth full build,carbon,0.01,0.02,0.03,A,geothermal
+Mammoth full build,store,12,22,35,"S,A","Carbfix chain about EUR 20/t at Hellisheidi (U excerpt of CORDIS), plus its share of pumping"
+Mammoth full build,mrv,3,6,12,N,judged for the place
+Mammoth full build,net_share,0.556,0.583,0.611,S,"20,000-22,000 t net at full build"
+"Iceland S 36,000",wage,90000,115000,140000,A,judged for the place
+"Iceland S 36,000",power,30,45,60,"U,A",large-user contract price about 30-43 before transmission (U Landsvirkjun)
+"Iceland S 36,000",ph,5,12,20,A,geothermal heat beside the station
+"Iceland S 36,000",carbon,0.01,0.02,0.03,A,geothermal
+"Iceland S 36,000",store,12,22,35,"S,A","Carbfix chain about EUR 20/t at Hellisheidi (U excerpt of CORDIS), plus its share of pumping"
+Deep Sky Alpha,K,8200,10900,18700,"S,A","provincial page: project value 34.4 m (S; 39.2 m in another copy, U), taken as CAD; 1,500 t/y in phase 1 (S), 3,000 t/y whole site (S)"
+Deep Sky Alpha,u,0.75,0.85,0.95,A,judged for the place
+Deep Sky Alpha,staff,6,9,15,A,judged for the place
+Deep Sky Alpha,wage,75000,90000,110000,A,judged for the place
+Deep Sky Alpha,el,1,1.8,3,"S,A",partners' target 1 MWh/t 'at scale' (S); today more
+Deep Sky Alpha,power,50,75,110,"U,A",site solar and grid; 2025 pool price CAD 43.7 before wires (U)
+Deep Sky Alpha,store,60,100,180,"S,A","liquefied, trucked, injected 2 km deep (S); price judged"
+Deep Sky Alpha,mrv,10,25,50,"N,A","1,000-3,000 t/y"
+Alberta H,loc,1,1.1,1.25,A,winterizing
+Alberta H,cf,0.45,0.6,0.8,D on S,cold: solvent freezes near -2 C; see note on cf
+Alberta H,gas,1.5,2.2,3.5,A,judged for the place
+Alberta H,power,50,70,95,A,judged for the place
+Alberta H,carbon,0.02,0.1,0.4,A,judged for the place
+Alberta S,loc,1,1.1,1.25,A,judged for the place
+Alberta S,cf,1,1.05,1.1,D on S,as Wyoming
+Alberta S,power,50,70,95,A,judged for the place
+Alberta S,ph,20,28,38,D,heat pump
+Alberta S,store,40,70,110,A,"own well or short haul at 36,000 t/y"
+Wyoming H,loc,1,1.05,1.15,A,judged for the place
+Wyoming H,cf,0.45,0.6,0.8,D on S,cold: solvent freezes near -2 C; see note on cf
+Wyoming H,gas,2,2.8,4,A,judged for the place
+Wyoming H,power,50,65,85,A,judged for the place
+Wyoming H,carbon,0.02,0.1,0.4,A,judged for the place
+Wyoming S,loc,1,1.07,1.15,S,Wyoming capital 5 % above California
+Wyoming S,cf,1,1.06,1.1,D on S,"Wyoming 155,952 t against mean 147,800"
+Wyoming S,staff,30,45,75,A,judged for the place
+Wyoming S,power,50,65,85,A,judged for the place
+Wyoming S,ph,2,6,12,"S,A",gas-plant waste heat: developer puts energy and heat cost 72 % below California
+Wyoming S,store,18,35,60,"S,A","depleted field under the site, under 5 miles (S)"
+Kenya S,loc,1,1.1,1.3,A,imported equipment
+Kenya S,cf,0.85,0.95,1.05,A,"mild all year, but thin air at 2,000 m"
+Kenya S,staff,30,60,100,A,60 people today build and run it (S)
+Kenya S,wage,15000,25000,40000,A,judged for the place
+Kenya S,power,60,90,150,"U,A",industrial grid 100-200 (U); geothermal at source about 70 (U)
+Kenya S,ph,4,10,22,A,geothermal heat
+Kenya S,carbon,0.04,0.07,0.12,"S,A",grid 90-93 % renewable (S)
+Kenya S,store,20,50,100,A,"basalt, new wells; only test injection so far"
+Oman H,loc,1,1.05,1.2,A,judged for the place
+Oman H,cf,0.95,1,1.1,A,hot
+Oman H,gas,2.5,4,7,A,judged for the place
+Oman H,power,35,60,100,"U,A",solar with battery below 25 (U); firm supply more; business tariff 174 (U)
+Oman H,carbon,0.02,0.1,0.4,A,judged for the place
+Oman H,store,20,38,70,A,"peridotite: tests only, no commercial well"
+Oman H,water,6,15,30,A,desalinated water in dry air
+Oman S,loc,1,1.05,1.2,A,judged for the place
+Oman S,cf,0.88,0.94,1,D on S,as hot dry California
+Oman S,wage,30000,50000,80000,A,judged for the place
+Oman S,power,35,60,100,"U,A",as left
+Oman S,ph,10,22,40,A,solar heat or heat pump
+Oman S,store,30,65,120,A,"peridotite, small wells"
+East Mesa S,cf,0.9,0.94,1,D on S,"California 138,391 t against mean 147,800"
+East Mesa S,staff,30,45,75,A,judged for the place
+East Mesa S,wage,90000,120000,150000,A,highest labour cost of the three sites (S)
+East Mesa S,power,65,85,120,A,judged for the place
+East Mesa S,ph,5,15,30,"S,A",East Mesa geothermal station
+East Mesa S,store,140,175,290,"S,A","361 miles to Buttonwillow: truck 126-247, rail 154, small pipeline 275 $/net t (S) plus 15-25 for the well (N)"
+Korea H,loc,0.9,1,1.15,A,judged for the place
+Korea H,cf,0.7,0.85,1,D on S,cold winter
+Korea H,gas,10,12,16,A,liquefied gas
+Korea H,power,110,128,140,D on U,industrial average 181-186 won/kWh in 2025-26
+Korea H,carbon,0.05,0.15,0.42,A,judged for the place
+Korea H,store,100,150,250,"N,A","Donghae plan: capital alone about 130, range 87-216 (N korea), plus operation; not past its review"
+Korea S,loc,0.9,1,1.15,A,judged for the place
+Korea S,wage,60000,75000,95000,A,judged for the place
+Korea S,power,110,128,140,D on U,judged for the place
+Korea S,ph,40,51,60,D,heat pump
+Korea S,carbon,0.05,0.15,0.42,A,judged for the place
+Korea S,store,120,180,290,"N,A",share of Donghae plus liquefying and haulage
+Ordos S,loc,0.45,0.65,0.9,A,Chinese building cost; no plant cost published
+Ordos S,cf,1,1.04,1.1,A,"cold and dry, as Wyoming"
+Ordos S,wage,20000,30000,45000,A,judged for the place
+Ordos S,power,25,40,60,"S,A",power and heat from a green-hydrogen site (S digest); price judged
+Ordos S,ph,5,15,25,A,judged for the place
+Ordos S,price,8,20,40,A,Chinese sorbent
+Ordos S,store,15,35,70,A,saline rock nearby
+Tuas,K,4400,5480,6600,"S,A","US$20m for 3,650 t/y (S) +/-20 %"
+Tuas,u,0.8,0.9,1,A,judged for the place
+Tuas,om,0.02,0.03,0.045,A,judged for the place
+Tuas,staff,6,10,18,A,judged for the place
+Tuas,wage,55000,75000,95000,A,judged for the place
+Tuas,el,2,2.3,2.5,U,gross MWh/t without hydrogen credit (2.2 IEEE; 2.5 DOE target)
+Tuas,power,120,150,190,A,no tariff read
+Tuas,carbon,0.03,0.05,0.1,A,clean power contract assumed; the real plant uses grid power
+Tuas,cells,40,80,150,A,electrodes and membranes
+Tuas,rock,25,50,100,A,rock to neutralize the acid stream
+Tuas,mrv,10,25,50,"N,A",judged for the place
+Midwest basalt,rock_per_net,4.2,6.64,10,"S,A","15,676 t basalt for 2,362 net certificates = 6.6 (S CarbonPlan); low = all of the rock's 0.3 t/t less deductions; the claimed rate is disputed"
+Midwest basalt,mine,6,12,25,A,fine basalt at the quarry
+Midwest basalt,haul,12,25,40,"S,A",35 $/t for 250 miles (U excerpt of NETL)
+Midwest basalt,spread,6,9,14,"S,A","6 $/t spreading (U NETL) plus $50 an acre to farmers = 2.8 $/t (S trellis, D)"
+Midwest basalt,people,20,40,80,A,judged for the place
+Midwest basalt,mrv,35,85,160,N,"sellers' median 75 at about 1,000 t/y (N calib_e20) plus registry"
+Chhattisgarh basalt,rock_per_net,5,9,18,D on U,first year 4.0 t CO2/ha on about 60 t/ha = 15 t/t gross (U excerpt); later years assumed to add
+Chhattisgarh basalt,mine,2,4,8,A,quarry fines
+Chhattisgarh basalt,haul,4,8,15,A,short truck haul
+Chhattisgarh basalt,spread,1.5,3,6,A,judged for the place
+Chhattisgarh basalt,people,10,25,60,A,judged for the place
+Chhattisgarh basalt,mrv,35,85,160,N,as above

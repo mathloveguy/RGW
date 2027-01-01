@@ -1,0 +1,23 @@
+key,url,what_was_read,date_opened,status
+tariff_policy,https://m.korea.kr/news/policyNewsView.do?newsId=148960823,"April 2026 industrial time-of-use change: night +5.1 won, peak -16.9 won; night mainly the lowest band; no price levels",2027-01-01,opened (page tool)
+tariff_asiae,https://www.asiae.co.kr/en/article/2026041507351225754,new time bands from 16 April 2026,2027-01-01,opened (page tool)
+kepco_avg,https://en.sedaily.com/opinion/2026/06/23/industrial-power-rates-frozen-for-7th-quarter-raising,"page opened by second session: rates frozen, no average given; 181-186 won/kWh stays a search excerpt (baseline_t3)",2027-01-01,opened; figure not on page (U)
+nuclear_cost,https://biz.newdaily.co.kr/site/data/html/2026/03/25/2026032500098.amp.html,nuclear generation cost 66 won/kWh (2024); LNG 175,2027-01-01,search summary (U)
+smp,https://blog.haezoom.com/smprec_202611month/,wholesale price about 133 won/kWh in November 2026,2027-01-01,search summary (U)
+hankyung_donghae,https://www.hankyung.com/article/202610092479i,"Donghae project not past review; platform removal ordered; about 200,000 won per t CO2 for the chain; second session: restoration order from the industry ministry to the state oil company, rights expired in July 2026, reuse exemption passed in September",2027-01-01,opened (page tool)
+kuki_donghae,https://www.kukinews.com/article/view/kuk202606080150,June 2026 press citing a 2025 non-profit report: East Sea and West Sea storage work stopped or its review withdrawn,2027-01-01,"opened (page tool), second session"
+motie_donghae,https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/ac121f4fdd43c93838c17f15fd247f0f,"1.2 Mt/y, KRW 2.95 trillion (read by the korea note)",2027-01-01,sibling read (N)
+cop31_korea,https://carbonherald.com/cop31-south-korea-pushes-cross-border-ccus-and-global-onboard-capture/,"memorandums with Malaysia, Indonesia, Australia; no final arrangement",2027-01-01,search summary (U)
+bcg_shipping,https://www.bcg.com/publications/2024/maritime-transportation-can-help-carbon-capture-sail-ahead,capture-to-storage $167-287/t Northeast Asia to Australia; storage leg not separated,2027-01-01,opened (page tool)
+north_sea_ref,https://www.tweedekamer.nl/downloads/document?id=2026D35282,EUR 75/t provisional reference for a liquid transport and storage chain,2027-01-01,search summary (U)
+kier_dac,https://www.eurekalert.org/news-releases/1115795,"KIER unit 19 kg CO2 a day; 1,000 t/y aimed at 2035",2027-01-01,search summary (U)
+ulsan_steam,https://www.asiae.co.kr/en/article/2024012608305257224,"incinerator steam 406,407 t for KRW 14.3 billion, 2023; 203-400 C",2027-01-01,"opened (page tool), second session"
+lng_import,https://www.argusmedia.com/en/news-and-insights/energy-and-commodity-podcasts/korea-lng-market-insights,"LNG import price $9.60/MMBtu, January 2026; page refused the second session (403)",2027-01-01,search summary (U)
+climate,https://weatherandclimate.com/south-korea/ulsan,no verified normals read; winter derate is judged,2027-01-01,search summary (U)
+land,https://www.law.go.kr/LSW/flDownload.do?flSeq=164352917,no industrial land price found; land price is judged,2027-01-01,not read
+korea,../korea/README.md,"slag, ash, cooling water, law",2027-01-01,read (N)
+reconcile_slag,../replication/reconcile_slag/README.md,"slag in an outfall $168 central, $39 favorable",2027-01-01,read (N)
+ocean_t3,../ocean_t3/README.md,magnesia in an outfall 70 / 340 / 433 (Halifax),2027-01-01,read (N)
+baseline_t3,../baseline_t3/common_c0.csv,"Korea current cost 859 / 969 / 1,100 and its inputs",2027-01-01,read (N)
+gulf_t3,../gulf_t3/README.md,"machine line structure, first and mature distributions, capital",2027-01-01,read (N)
+buydown_e20,../buydown_e20/README.md,"$289 after about 11 doublings, about 2,900 plants of 0.5 Mt",2027-01-01,read (N)

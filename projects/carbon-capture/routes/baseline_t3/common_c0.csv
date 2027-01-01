@@ -1,0 +1,28 @@
+situation,place,route_class,C0_low,C0_middle,C0_high,target_3pct_of_middle,target_3pct_of_low,note_kept,basis,use_as_target
+permian,"Ector County, Texas",machine: built plant,552,617,686,18.5,16.6,baseline_t3,STRATOS capital and nameplate documented; energy and staff judged. limits_t3 615 and gulf_t3 628 agree within 2 %,yes
+gulf_us,"Shreveport and Calcasieu, Louisiana","machine: model, no plant cost at the place",555,623,699,18.7,16.6,baseline_t3,STRATOS copy at design. gulf_t3 753 is at 70 % output and limits_t3 916 is an expected value: neither is as designed,yes
+iceland,"Hellisheidi, Iceland",machine: built plant,627,919,1370,27.6,18.8,geo_basalt_t3,"Orca as designed; high is this note's Orca (1,370), which differs on judged staff and sorbent",yes
+alberta,"Innisfail, Alberta","machine: model, no plant cost at the place",552,873,1050,26.2,16.6,cold_wind_t3,"large first plant at the place; Deep Sky Alpha as built is 3910 on 2,250 t a year and is not like for like with a large design",yes
+wyoming,Southwest Wyoming,"machine: model, no plant cost at the place",550,872,1010,26.2,16.5,cold_wind_t3,"first plant at design; high is this note's 1,010",yes
+kenya,"Olkaria, Naivasha and Gilgil, Kenya","machine: model, no plant cost at the place",428,898,1350,26.9,12.8,geo_basalt_t3,hydroxide first plant (needs bought fuel); low takes a laboratory capital figure; high is this note's sorbent plant,yes
+oman,"Hajar mountains, Oman","machine: model, no plant cost at the place",304,573,698,17.2,9.12,desert_t3 (checked),"first plant at design; its checker calls 304 a bound, not a case",yes
+east_mesa,"East Mesa, California","machine: model, no plant cost at the place",1260,1470,1720,44.1,37.9,baseline_t3,only source,yes
+korea,"Ulsan and Donghae, Korea","machine: model, no plant cost at the place",859,969,1100,29.1,25.8,baseline_t3,only source,yes
+ordos,"Ordos Basin, Inner Mongolia","machine: model, no plant cost at the place",639,788,975,23.7,19.2,baseline_t3,only source; a plant is reported there with no cost published,yes
+arabian_gulf,Gulf coast of Saudi Arabia and Emirates (and Taweelah),"machine: model, no plant cost at the place",291,549,,16.5,8.73,"desert_t3 (checked), ocean_t3 (checked)",first plant at design; 291 is a bound,yes
+atacama,"Atacama, Chile","machine: model, no plant cost at the place",350,648,,19.4,10.5,desert_t3 (checked),first plant at design; low is a bound,yes
+australia,"Moomba and Mount Keith, Australia","machine: model, no plant cost at the place",329,607,,18.2,9.87,desert_t3 (checked),first plant at design; low is a bound,yes
+patagonia,"Punta Arenas and Santa Cruz, Patagonia","machine: model, no plant cost at the place",568,689,,20.7,17,cold_wind_t3,first plant at design; replaces limits_t3 916 (expected) for Cabo Negro,yes
+norway,West coast of Norway,"machine: model, no plant cost at the place",679,799,,24,20.4,cold_wind_t3,first plant at design,yes
+quebec,"Becancour, Quebec","machine: model, no plant cost at the place",616,1010,,30.3,18.5,cold_wind_t3,first plant at design,yes
+niederaussem,"Niederaussem, Germany","machine: model, no plant cost at the place",433,659,,19.8,13,airstream_t3,"first plant at design, local prices",yes
+cheyenne,"Cheyenne, Wyoming","machine: model, no plant cost at the place",332,558,,16.7,9.96,airstream_t3,"first plant at design, local prices",yes
+tuas,"Tuas, Singapore","electrochemical, seawater",1040,1590,1890,47.7,31.2,ocean_t3 (checked),"Equatic-1 documented capital and size, running lines assumed, clean power assumed; high is this note's 1,890",yes
+england,"England, 50,000 t a year","electrochemical, seawater",1040,1100,,33,31.2,ocean_t3 (checked),a developer's own estimate: not a valid current cost under part 3; context only,no: context
+halifax,"Tufts Cove, Nova Scotia",alkali into an outfall (not a machine),390,484,578,14.5,11.7,baseline_t3 and ocean_t3,operating project rebuilt at contract size,yes
+midwest,"Wisconsin and Michigan, USA",rock on land (not a machine),459,575,714,17.3,13.8,baseline_t3,"credited uptake, disputed; no measured capture cost",yes
+chhattisgarh,"Chhattisgarh, India",rock on land (not a machine),279,363,470,10.9,8.37,baseline_t3,quantities from search excerpts,yes
+brazil,"Sao Paulo state, Brazil",rock on land (not a machine),350,420,,12.6,10.5,mineral_t3,study's crop-rock model,yes
+mount_keith_tailings,"Mount Keith tailings, Western Australia",rock on land (not a machine),350,415,,12.4,10.5,mineral_t3,study's tailings model,yes
+oman_rock,"Hajar mountains, Oman, rock spread",rock on land (not a machine),433,433,,13,13,mineral_t3,"a paper design's if-it-works figure, not a current cost; context only",no: context
+tracy_looping,"Tracy, California, looping in open beds",rock on land (not a machine),395,395,,11.8,11.8,mineral_t3,"a paper design's central figure, not a current cost; context only",no: context

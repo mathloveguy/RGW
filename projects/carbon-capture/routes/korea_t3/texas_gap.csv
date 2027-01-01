@@ -1,0 +1,13 @@
+figure,"change, cumulative",step_usd,usd_per_net_t
+current cost (median),Korea,,969
+current cost (median),storage chain as in Texas (baseline_t3),-163,806
+current cost (median),winter output and building cost as in Texas (baseline_t3),-106,700
+current cost (median),gas as in Texas (baseline_t3),-63,638
+current cost (median),power price and its carbon as in Texas (baseline_t3),-23,615
+current cost (median),water as in Texas (baseline_t3),2,617
+"K1 mature, if it works",Korea,,473
+"K1 mature, if it works",storage chain as in Texas (gulf_t3),-143,331
+"K1 mature, if it works",gas as in Texas (gulf_t3),-54,276
+"K1 mature, if it works",winter output as in Texas (gulf_t3),-32,244
+"K1 mature, if it works",land as in Texas (gulf_t3),-17,227
+"K1 mature, if it works","power, its carbon and water as in Texas (gulf_t3)",-28,199

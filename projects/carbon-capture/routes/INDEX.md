@@ -1,8 +1,8 @@
 # Index of notes and full route table
 
-**Notice, 1 January 2027:** the owner has replaced the $5 and $20 targets with a design at or below 3% of the current cost in each situation; that work will have its own page.
+**Notice, 1 January 2027:** the owner has replaced the $5 and $20 targets with a design at or below 3% of the current cost in each situation; that work has its [own summary page](target3/README.md). No examined design meets 3% in any situation, either expected or if it works; the best paper designs that are not research-only cost about a fifth to a half of today's cost if they work, and more in some situations.
 
-This page lists 131 notes: the 74 behind the [$5 summary](README.md) and fifty-seven [added for the $20 target](#added-for-the-20-expected-cost-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
+This page lists 144 notes: the 74 behind the [$5 summary](README.md), fifty-seven [added for the $20 target](#added-for-the-20-expected-cost-target) and thirteen [added for the 3% target](#added-for-the-3-of-current-cost-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
 
 ## Index
 
@@ -148,6 +148,27 @@ Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](targe
 | [switch_three_e20](switch_three_e20/README.md) | Three switches the sweep missed? | Kept regrowth $66-74, class C; grazers and wolves cannot be bought | S/O |
 | [slash_design_e20](slash_design_e20/README.md) | Cheaper wood burial? | No: $139-269 expected; paper cases; class unproven (B assumed) | S/O |
 | [ferment_site_e20](ferment_site_e20/README.md) | Cheaper fermentation-CO2 site? | No: Marquis $47, RoughRider $52, One Earth $64; not air capture | S/O |
+
+## Added for the 3% of current cost target
+
+1 January 2027, evening. The summary is the [3% page](target3/README.md). Capture from ordinary air, stored 1,000 years or more; percentages are of today's cost in the same situation. All designs are paper cases. Their routes are not in the route table below.
+
+| Note | Question | Headline | By |
+|---|---|---|---|
+| [target3](target3/README.md) | Can CO2 be captured from air for 3% of what it costs today? | Summary: no examined design meets 3% in any situation, expected or if it works | O/S |
+| [baseline_t3](baseline_t3/README.md) | What is today's cost in each situation? | Machines $550-1,470 a tonne as designed, so 3% is $17-44; common list in `common_c0.csv` | O/S |
+| [limits_t3](limits_t3/README.md) | What do physics and commodity prices allow? | Physics allows 3%; a yardstick at industrial prices gives 8-14% for a mature plant; no pass | O/S |
+| [geo_basalt_t3](geo_basalt_t3/README.md) | Geothermal heat with basalt storage? | Paper: mature and working 26% (Iceland), 32% (Kenya) for the heated tower; only Iceland's floor passes | S/O |
+| [gulf_t3](gulf_t3/README.md) | West Texas and the Gulf coast? | Floor $108, mature $199 / 236, first plant $507 / 809 (if it works / expected); fails | S/O |
+| [korea_t3](korea_t3/README.md) | South Korea's south-east coast? | Floor $195, mature $473 / 572; offshore storage alone exceeds 3%; fails | S/O |
+| [cold_wind_t3](cold_wind_t3/README.md) | Cold, windy places? | Paper: not below about 36% of today's cost, even mature and working | S/O |
+| [desert_t3](desert_t3/README.md) | Hot, dry deserts? | Paper: best designs 56-60% if they work, more than today expected; lowest floor 4%, unproven | S/O |
+| [humid_tropics_t3](humid_tropics_t3/README.md) | Hot, humid places? | Paper: mature hydroxide 44-50% if it works; basalt on farmland, transferred from Brazil, 36%, 52% expected | S/O |
+| [ocean_t3](ocean_t3/README.md) | CO2 from air by way of seawater? | Halifax magnesia 70% if it works, 89% expected; bought alkali alone exceeds 3% | S/O |
+| [mineral_t3](mineral_t3/README.md) | Rock or lime on land? | Floors 4-7%; tilled nickel tailings 20% if it works, 32% expected, unmeasured; fails | S/O |
+| [airstream_t3](airstream_t3/README.md) | Air that somebody already moves? | Changes cost by -4% to +9%; best 96% if it works, 160% expected | S/O |
+| [spec_t3](spec_t3/README.md) | A design worked backwards from the 3% budget? | 15 screened, three costed, none passes; the 2.3% floor is fragile | O/S |
+| [rock_sea_t3](rock_sea_t3/README.md) | Magnesium silicate rock put in the sea? | Research only: Norway $101 / 113 mature (13% / 14%) on an unproven rate; surf sand fails a nickel guideline | O/S |
 
 ## All routes
 

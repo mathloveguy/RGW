@@ -1,0 +1,6 @@
+change,why,best design if_it_works/expected before: norway;quebec;alberta;patagonia;wyoming
+"kiln gas no longer counted as emitted in the net factor (oxy-fired kiln, as in sibling notes)",error in first run; generic rebuild gave 1610 against 916,C0 1870;1740;1590;1640;1590
+cold penalty on the hydroxide contactor,no winter effect had been priced for the winning design,364/454;309/400;257/331;271/352;257/329
+"independent check: current cost is the first plant as designed, not with failures; Alberta on the model, not the test site",CONVENTIONS_T3 part 3,C0 1010;943;1480;889;861
+"independent check: cold cuts the yearly output of every liquid plant, baseline included, in place of a contactor-capital factor",the liquor freezes near -2 C (Brooks 2024),design figures as in the previous rows
+"independent check: storage also charged on the kiln's own CO2 (1.26 t stored per t from air), in C0 and design",its compressor was already sized for it,369/467;322/432;268/359;278/367;267/350

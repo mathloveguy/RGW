@@ -1,0 +1,106 @@
+design,input,low,mode,high,basis
+PH,Kc,375,375,375,reference lines of passive_e20 (N); water from treated produced water inside upkeep (A)
+PH,Kr,838,838,838,reference lines of passive_e20 (N); water from treated produced water inside upkeep (A)
+PH,Kx,90,153,199,reference lines of passive_e20 (N); water from treated produced water inside upkeep (A)
+PH,el,190,190,190,reference lines of passive_e20 (N); water from treated produced water inside upkeep (A)
+PH,gas,5.25,5.25,5.25,reference lines of passive_e20 (N); water from treated produced water inside upkeep (A)
+PH,heat,0,0,0,reference lines of passive_e20 (N); water from treated produced water inside upkeep (A)
+PH,heat_p,0,0,0,reference lines of passive_e20 (N); water from treated produced water inside upkeep (A)
+PH,cons,0,0,0,reference lines of passive_e20 (N); water from treated produced water inside upkeep (A)
+PH,wat,0,0,0,reference lines of passive_e20 (N); water from treated produced water inside upkeep (A)
+PH,put,5,10,17,reference lines of passive_e20 (N); water from treated produced water inside upkeep (A)
+PH,mrv,1.0,2.0,4.4,reference lines of passive_e20 (N); water from treated produced water inside upkeep (A)
+PH,gas_p,1.0,2.7,4.0,reference lines of passive_e20 (N); water from treated produced water inside upkeep (A)
+PH,sc,0.62,0.75,0.9,reference lines of passive_e20 (N); water from treated produced water inside upkeep (A)
+PL,Kc,250,800,1700,passive_e20 lime (N); water doubled for dry air (A)
+PL,Kr,560,1020,1500,passive_e20 lime (N); water doubled for dry air (A)
+PL,Kx,90,153,199,passive_e20 lime (N); water doubled for dry air (A)
+PL,el,150,330,500,passive_e20 lime (N); water doubled for dry air (A)
+PL,gas,6.1,7.1,9.0,passive_e20 lime (N); water doubled for dry air (A)
+PL,heat,0,0,0,passive_e20 lime (N); water doubled for dry air (A)
+PL,heat_p,0,0,0,passive_e20 lime (N); water doubled for dry air (A)
+PL,cons,18,33,60,passive_e20 lime (N); water doubled for dry air (A)
+PL,wat,3,8,20,passive_e20 lime (N); water doubled for dry air (A)
+PL,put,5,10,17,passive_e20 lime (N); water doubled for dry air (A)
+PL,mrv,1.0,2.0,4.4,passive_e20 lime (N); water doubled for dry air (A)
+PL,gas_p,1.0,2.7,4.0,passive_e20 lime (N); water doubled for dry air (A)
+PL,sc,0.62,0.75,0.9,passive_e20 lime (N); water doubled for dry air (A)
+PM,Kc,80,800,1660,passive_e20 msw (N)
+PM,Kr,150,300,600,passive_e20 msw (N)
+PM,Kx,90,153,199,passive_e20 msw (N)
+PM,el,350,420,490,passive_e20 msw (N)
+PM,gas,0.5,1.5,4.0,passive_e20 msw (N)
+PM,heat,0,0,0,passive_e20 msw (N)
+PM,heat_p,0,0,0,passive_e20 msw (N)
+PM,cons,5.5,40,119,passive_e20 msw (N)
+PM,wat,1,8,26,passive_e20 msw (N)
+PM,put,5,10,17,passive_e20 msw (N)
+PM,mrv,1.0,2.0,4.4,passive_e20 msw (N)
+PM,gas_p,1.0,2.7,4.0,passive_e20 msw (N)
+PM,sc,0.62,0.75,0.9,passive_e20 msw (N)
+GH,Kc,375,375,375,as PH; humid air needs little water
+GH,Kr,838,838,838,as PH; humid air needs little water
+GH,Kx,90,153,199,as PH; humid air needs little water
+GH,el,190,190,190,as PH; humid air needs little water
+GH,gas,5.25,5.25,5.25,as PH; humid air needs little water
+GH,heat,0,0,0,as PH; humid air needs little water
+GH,heat_p,0,0,0,as PH; humid air needs little water
+GH,cons,0,0,0,as PH; humid air needs little water
+GH,wat,0,0,0,as PH; humid air needs little water
+GH,put,5,10,17,as PH; humid air needs little water
+GH,mrv,1.0,2.0,4.4,as PH; humid air needs little water
+GH,gas_p,2.5,3.5,5.0,as PH; humid air needs little water
+GH,sc,0.62,0.75,0.9,as PH; humid air needs little water
+GL,Kc,300,850,1800,"passive_e20 lime (N); roof added to capital, humidity saves water (A)"
+GL,Kr,560,1020,1500,"passive_e20 lime (N); roof added to capital, humidity saves water (A)"
+GL,Kx,90,153,199,"passive_e20 lime (N); roof added to capital, humidity saves water (A)"
+GL,el,150,330,500,"passive_e20 lime (N); roof added to capital, humidity saves water (A)"
+GL,gas,6.1,7.1,9.0,"passive_e20 lime (N); roof added to capital, humidity saves water (A)"
+GL,heat,0,0,0,"passive_e20 lime (N); roof added to capital, humidity saves water (A)"
+GL,heat_p,0,0,0,"passive_e20 lime (N); roof added to capital, humidity saves water (A)"
+GL,cons,18,33,60,"passive_e20 lime (N); roof added to capital, humidity saves water (A)"
+GL,wat,0,1,3,"passive_e20 lime (N); roof added to capital, humidity saves water (A)"
+GL,put,5,10,17,"passive_e20 lime (N); roof added to capital, humidity saves water (A)"
+GL,mrv,1.0,2.0,4.4,"passive_e20 lime (N); roof added to capital, humidity saves water (A)"
+GL,gas_p,2.5,3.5,5.0,"passive_e20 lime (N); roof added to capital, humidity saves water (A)"
+GL,sc,0.62,0.75,0.9,"passive_e20 lime (N); roof added to capital, humidity saves water (A)"
+GA,Kc,330,600,1100,"reconcile_amine capital about 490-890 and sorbent (N), recast; heat price includes recovery exchangers and piping (A)"
+GA,Kr,160,290,600,"reconcile_amine capital about 490-890 and sorbent (N), recast; heat price includes recovery exchangers and piping (A)"
+GA,Kx,90,153,199,"reconcile_amine capital about 490-890 and sorbent (N), recast; heat price includes recovery exchangers and piping (A)"
+GA,el,200,350,700,"reconcile_amine capital about 490-890 and sorbent (N), recast; heat price includes recovery exchangers and piping (A)"
+GA,gas,0,0,0,"reconcile_amine capital about 490-890 and sorbent (N), recast; heat price includes recovery exchangers and piping (A)"
+GA,heat,7,10,15,"reconcile_amine capital about 490-890 and sorbent (N), recast; heat price includes recovery exchangers and piping (A)"
+GA,heat_p,0.5,2.0,4.0,"reconcile_amine capital about 490-890 and sorbent (N), recast; heat price includes recovery exchangers and piping (A)"
+GA,cons,20,60,120,"reconcile_amine capital about 490-890 and sorbent (N), recast; heat price includes recovery exchangers and piping (A)"
+GA,wat,0,0,0,"reconcile_amine capital about 490-890 and sorbent (N), recast; heat price includes recovery exchangers and piping (A)"
+GA,put,5,10,17,"reconcile_amine capital about 490-890 and sorbent (N), recast; heat price includes recovery exchangers and piping (A)"
+GA,mrv,1.9,2.7,4.4,"reconcile_amine capital about 490-890 and sorbent (N), recast; heat price includes recovery exchangers and piping (A)"
+GA,gas_p,2.5,3.5,5.0,"reconcile_amine capital about 490-890 and sorbent (N), recast; heat price includes recovery exchangers and piping (A)"
+GA,sc,1,1,1,"reconcile_amine capital about 490-890 and sorbent (N), recast; heat price includes recovery exchangers and piping (A)"
+GT,Kc,80,200,450,passive_e20 tower (N)
+GT,Kr,838,1300,1900,passive_e20 tower (N)
+GT,Kx,199,300,450,passive_e20 tower (N)
+GT,el,115,140,190,passive_e20 tower (N)
+GT,gas,5.25,5.25,5.25,passive_e20 tower (N)
+GT,heat,0,0,0,passive_e20 tower (N)
+GT,heat_p,0,0,0,passive_e20 tower (N)
+GT,cons,5,25,80,passive_e20 tower (N)
+GT,wat,0,3,10,passive_e20 tower (N)
+GT,put,11.6,30,60,passive_e20 tower (N)
+GT,mrv,2,4,9,passive_e20 tower (N)
+GT,gas_p,2.5,3.5,5.0,passive_e20 tower (N)
+GT,sc,1,1,1,passive_e20 tower (N)
+nth,mc,0.748,1,1.66,as passive_e20 shared inputs (N); first-plant carbon 0.02/0.05/0.15: clean power contract
+nth,om,0.028,0.0365,0.05,as passive_e20 shared inputs (N); first-plant carbon 0.02/0.05/0.15: clean power contract
+nth,em,0.95,1,1.2,as passive_e20 shared inputs (N); first-plant carbon 0.02/0.05/0.15: clean power contract
+nth,p,20,35,60,as passive_e20 shared inputs (N); first-plant carbon 0.02/0.05/0.15: clean power contract
+nth,c,0.01,0.04,0.12,as passive_e20 shared inputs (N); first-plant carbon 0.02/0.05/0.15: clean power contract
+nth,delay,0,0,0,as passive_e20 shared inputs (N); first-plant carbon 0.02/0.05/0.15: clean power contract
+nth,u,0.8,0.9,0.92,as passive_e20 shared inputs (N); first-plant carbon 0.02/0.05/0.15: clean power contract
+first,mc,1.2,2.27,3.19,as passive_e20 shared inputs (N); first-plant carbon 0.02/0.05/0.15: clean power contract
+first,om,0.025,0.04,0.055,as passive_e20 shared inputs (N); first-plant carbon 0.02/0.05/0.15: clean power contract
+first,em,1,1.3,2,as passive_e20 shared inputs (N); first-plant carbon 0.02/0.05/0.15: clean power contract
+first,p,35,67,90,as passive_e20 shared inputs (N); first-plant carbon 0.02/0.05/0.15: clean power contract
+first,c,0.02,0.05,0.15,as passive_e20 shared inputs (N); first-plant carbon 0.02/0.05/0.15: clean power contract
+first,delay,0,1,2.5,as passive_e20 shared inputs (N); first-plant carbon 0.02/0.05/0.15: clean power contract
+first,u,0.35,0.7,0.9,as passive_e20 shared inputs (N); first-plant carbon 0.02/0.05/0.15: clean power contract

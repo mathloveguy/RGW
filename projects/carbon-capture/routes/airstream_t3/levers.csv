@@ -1,0 +1,26 @@
+situation,change,if_it_works_before,after
+CT,no small-site scale penalty,720,631
+CT,"no shell saving, no retrofit cost, no scale penalty (= stand-alone, 500 kt)",720,665
+CT,no host charge,720,714
+CT,"cumulative: storage at the gate, $12/t",720,640
+CT,cumulative: plant capital $400 per t-year,720,159
+CT,cumulative: free regeneration heat,720,107
+CT,cumulative: upkeep 2 % of capital,720,98
+CT,"cumulative: no extra chemicals, run 90 %, energy as designed",720,89.2
+CT,ratio after all changes,720,0.135
+DC,no warm-air penalty,1020,839
+DC,no host charge,1020,1000
+DC,free heat and fan power,1020,927
+DC,free sorbent,1020,641
+DC,cumulative: plant capital $400 per t-year,1020,528
+DC,cumulative: sorbent 0.5 kg/t,1020,164
+DC,"cumulative: runs 85 %, energy as designed, no delay",1020,157
+DC,cumulative: compression and storage $10/t,1020,134
+DC,"cumulative: capital $100 per t-year, power $20, no host charge",1020,48.4
+DC,ratio after all changes,1020,0.0868
+DCH,"no shell saving, no retrofit cost (= stand-alone)",535,558
+DCH,no host charge,535,524
+DCH,cumulative: plant capital $400 per t-year,535,143
+DCH,cumulative: free regeneration heat,535,122
+DCH,cumulative: storage $12/t,535,107
+DCH,ratio after all changes,535,0.192

@@ -1,0 +1,23 @@
+Written before any cost was computed (1 January 2027, about 21:58 Korean time).
+Evidence already read: the 22-month tank experiment (EGUsphere 2026-5968), the beach simulation (Biogeosciences 23, 9199),
+the review of the field (Biogeosciences 22, 355), the Duck pilot's slide (about $12M, $7M of it monitoring), IMO's October 2026 decision.
+S. SAND FOR THE SURF. Dunite crushed to beach sand (0.5 mm, the size tested), barged to an exposed coast and placed in the
+   breaking zone, as beach nourishment is. Waves do the fine grinding and the flushing. No fine mill.
+   Rate: the steady rate of the 21-day beach simulation, taken as lasting, for the share of time a grain is in moving sand
+   (works 0.5, floor 1). Deciding number: does that rate last for years in a real surf zone.
+   Scale: what 100 km of exposed coast, 200 m wide, can hold at 150 kg of dunite per m2.
+M. FINE ROCK SPREAD THIN ON AN OPEN SHELF. Ground to an optimized size, spread from self-unloading ships over sandy, flushed, shallow
+   sea bed. Rate: the published rate law x roughness 5.2 x a field factor (works 0.4, floor 1; the tank gives its own, lower, value).
+   Grain size is chosen by the script to minimize the cost at each place. Loading kept at or below 1.4 kg/m2 (published nickel guideline).
+Not chosen: a slurry outfall (piles up, pore water saturates, nickel concentrates); a river mouth (mud, calcium, people);
+   a dust fine enough to dissolve while sinking (under about 1 micrometre: grinding power).
+Waiting for the tonnes is charged at 7.5 % a year in 'works' and 'expected' (as mineral_t3), not in the floor (shown separately).
+Places: Aheim and the Stad coast (Norway), Oman, Greece (Yerakini), Turkey, Philippines (Zambales-Palawan), New Caledonia.
+Measuring: fixed yearly programme per site: grain loss of marked plots, nickel and alkalinity in chambers, control plots; uptake by model.
+Expected: refusal, lost rate, lost alkalinity and cost spreads drawn; pilot first; the operator builds only if the pilot's reading
+   makes the remaining cost per tonne lower than the average it would otherwise achieve.
+
+CHANGES AFTER THE FIRST RESULT
+No input was changed after the first result. Added afterwards, without touching the headline figures: the list of steps, the test without
+the waiting charge and against the Duck pilot, the nickel-loading arithmetic for the surf design, three sensitivity rows.
+The surf design was found to break the published nickel loading guideline by about 100 times; it is kept and labeled, not resized.

@@ -1,0 +1,28 @@
+design,case,if_it_works,floor,t_per_y_per_inlet_hole,pressure_Pa
+A,permeability 3.0e-11 m2,956,184,2.94,5840
+A,permeability 1.0e-10 m2,548,106,5.21,3310
+A,permeability 3.4e-10 m2,313,61.2,9.5,1880
+A,permeability 3.0e-10 m2,332,65,9.33,2100
+A,permeability 1.0e-09 m2,195,38.7,16.6,1190
+A,permeability 1.9e-09 m2,147,29.6,22,850
+A,permeability 3.0e-09 m2,122,24.7,27,678
+A,permeability 1.0e-08 m2,75.8,15.9,48.5,384
+A,hole $40 per m,202,,,
+A,hole $200 per m,425,,,
+B,uptake 0.05 t/t,391,131,,
+B,uptake 0.10 t/t,201,66.4,,
+B,uptake 0.17 t/t,122,39.7,,
+B,uptake 0.24 t/t,88.4,28.2,,
+B,uptake 0.35 t/t,64.7,20.1,,
+B,uptake 0.57 t/t,43.7,13,,
+B,uptake 0.87 t/t,32.2,9.06,,
+B,grinding 130 kWh/t,104,,,
+B,"floor, but an operating copper mine's mining, milling and office costs",,20.5,,
+B,tonnes discounted at 3 % over a mean 5-year wait [A],103,15.2,,
+B,tonnes discounted at 7.5 % over a mean 5-year wait [A],127,18.8,,
+B,secondary-mineral factor 0.36 (laboratory box model) instead of 0.7,162,,,
+B,secondary-mineral factor 0 (alkalinity fell in the laboratory): no removal,no removal,no removal,,
+B,"monitoring: floor at $8, if-it-works at $40 a tonne",130,20.1,,
+C,all equipment x 0.5,162,,,
+C,all equipment x 2,311,,,
+C,solution lost at 15 kg a tonne,261,,,

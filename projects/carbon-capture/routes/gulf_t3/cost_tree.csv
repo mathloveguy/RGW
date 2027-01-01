@@ -1,0 +1,8 @@
+line,C0_as_designed_low,C0_high,may_cost_at_3pct,PH_floor,PH_if_it_works,GH_if_it_works,why_not_lower
+capital charge,371,371,3.48,68.6,112,112,engineering (equipment price)
+"upkeep, labor, tax",111,244,1.42,23,48.8,48.8,engineering (scales with capital)
+natural gas,22.8,30.3,2.85,5.3,15.3,19.8,physics (4.05 GJ/t to calcine) times a commodity price
+electricity,7.54,40,1.42,3.84,7.16,7.16,"physics (compression, fans) times a price"
+transport and storage,13.3,38.9,5.54,6.73,13.8,13.8,commodity service; today's engineering
+monitoring and registry,2,4,1.11,1,2,2,rules and today's practice
+total,528,729,15.8,108,199,203,

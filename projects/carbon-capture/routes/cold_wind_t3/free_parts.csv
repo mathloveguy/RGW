@@ -1,0 +1,26 @@
+situation,design,case,usd_per_net_t
+norway,WK,central,403
+norway,WK,free power and heat,336
+norway,WK,free transport and storage,296
+norway,WK,free contactor and regenerator,221
+norway,WK,all three free,46.4
+quebec,WH,central,362
+quebec,WH,free power and heat,328
+quebec,WH,free transport and storage,297
+quebec,WH,free contactor and regenerator,167
+quebec,WH,all three free,68.7
+alberta,WK,central,353
+alberta,WK,free power and heat,333
+alberta,WK,free transport and storage,321
+alberta,WK,free contactor and regenerator,111
+alberta,WK,all three free,58.2
+patagonia,WK,central,297
+patagonia,WK,free power and heat,269
+patagonia,WK,free transport and storage,256
+patagonia,WK,free contactor and regenerator,115
+patagonia,WK,all three free,46.4
+wyoming,WK,central,352
+wyoming,WK,free power and heat,328
+wyoming,WK,free transport and storage,325
+wyoming,WK,free contactor and regenerator,110
+wyoming,WK,all three free,58.2

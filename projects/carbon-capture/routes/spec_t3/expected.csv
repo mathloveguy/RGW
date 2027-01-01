@@ -1,0 +1,11 @@
+case,expected_usd_per_net_t,p10,median,p90,share_built,mean_net_t_per_y
+A first,531,318,no removal,no removal,0.405,4700
+"A first, strict gate $150",675,no removal,no removal,no removal,0.0318,374
+A mature,315,152,378,no removal,0.746,14500
+B first,282,176,no removal,no removal,0.5,9840
+B mature,156,105,160,271,1,32700
+C first,729,404,625,no removal,1,19100
+C mature,351,286,347,425,1,39600
+"check: B mature, secondary factor from the laboratory test (0, 0.36, 1)",211,125,227,534,1,23500
+"check: B first, secondary factor from the laboratory test (0, 0.36, 1)",383,231,no removal,no removal,0.498,7000
+"check: B first, refusal 90 % instead of 50 %",507,no removal,no removal,no removal,0.1,2010

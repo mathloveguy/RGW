@@ -1,0 +1,22 @@
+key,url,what_was_read,date_opened,status
+seacure,https://assets.publishing.service.gov.uk/media/695cf4ccb5c46330350ed991/SeaCURE-final-report.pdf,"public final report: pilot cost table 2, operating hours, table 4 energy cost, table 5 capital, energy ranges",2027-01-01,opened
+captura,https://capturacorp.com/wp-content/uploads/2024/08/DOC-innovations-and-cost-reductions.pdf,"company paper: 1,800 kWh/t; stack about 60 % of energy; quotes 2018 model USD 436 (desalination co-located) and 1,839 (alone) per t",2027-01-01,opened
+delannoy,,"2018 model papers themselves (Int. J. Greenhouse Gas Control) not opened; figures taken from the captura paper",2027-01-01,could_not_open
+ucla,https://samueli.ucla.edu/ucla-institute-for-carbon-management-and-equatic-to-build-the-worlds-largest-ocean-based-carbon-removal-plant-in-singapore/,"Equatic-1: USD 20 million, 10 t CO2 a day, 300 kg H2 a day, Tuas",2027-01-01,opened
+ieee,https://spectrum.ieee.org/direct-ocean-carbon-capture,"Equatic about 2.2 MWh/t, about 35 kg H2 per t",2027-01-01,opened
+kona,https://www.offshore-technology.com/news/captura-starts-direct-ocean-capture-pilot-in-hawaii/,"Kona 1,000 t/y pilot; no capital cost (search summary)",2027-01-01,search_summary_only
+macoma,https://www.businesswire.com/news/home/20251002894702/en,"Port Angeles plant started October 2025; no cost or energy figure (search summary)",2027-01-01,search_summary_only
+quebec,https://sustainablebiz.ca/deep-sky-equatic-plan-commercial-scale-ocean-carbon-removal-plant-in-quebec,"planned 109,500 t/y plant; no capital cost (search summary)",2027-01-01,search_summary_only
+norway,https://capturacorp.com/?p=548,"1,000 t/y pilot planned at Karsto; build not confirmed (search summary)",2027-01-01,search_summary_only
+taweelah,https://acwapower.com/en/projects/taweelah-ro-desalination-iwp/,"909,200 m3/day reverse osmosis (search summary)",2027-01-01,search_summary_only
+recovery,,"seawater desalination recovery about 0.42 (search summary of general study)",2027-01-01,search_summary_only
+solar,https://www.pv-tech.org/news/abu-dhabi-claims-new-record-low-solar-tariff-of-us0-0135-kwh-for-2gw-al-dha,"Al Dhafra solar tariff 1.32-1.35 US cents/kWh, 2020 (search summary)",2027-01-01,search_summary_only
+nspower,https://www.nspower.ca/about-us/producing/rates-tariffs/large-industrial,"medium industrial energy charge about 11.4 Canadian cents/kWh (search summary)",2027-01-01,search_summary_only
+nswind,https://www.cbc.ca/1.7632240,"Nova Scotia onshore wind about CAD 52-64/MWh; offshore estimate CAD 170-240, none built (search summary)",2027-01-01,search_summary_only
+sgtariff,https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/30/electricity-tariff-for-singapore-households-to-increase-by-73-in-first-quarter-of-2027,"Singapore household tariff 30.68 Singapore cents/kWh before tax, Q1 2027 (search summary)",2027-01-01,search_summary_only
+pub,https://pub.gov.sg/Resources/News-Room/PressReleases/2024/02/PUB-partners-UCLA-ICM-and-Equatic,name did not resolve,2027-01-01,could_not_open
+pmc_mineral,https://pmc.ncbi.nlm.nih.gov/articles/PMC10353002,browser check page; not retried,2027-01-01,could_not_open
+pmc_digdaya,https://pmc.ncbi.nlm.nih.gov/articles/PMC7474062,browser check page (a second article on the same host; no further attempts),2027-01-01,could_not_open
+pulitzer,https://pulitzercenter.org/stories/carbon-removal-company-nowhere-put-its-carbon,403 refused; not retried,2027-01-01,could_not_open
+calib_e20,../calib_e20/README.md,Halifax rebuild and its independent check,2027-01-01,opened
+siblings,../effluent_sites/README.md,"with consent_e20 and idle_lime_e20: no documented stock of waste alkali",2027-01-01,opened

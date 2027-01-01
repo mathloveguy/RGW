@@ -1,0 +1,31 @@
+situation,target,line,allowed_at_3pct,lowest_input_assumed_today
+norway,24,transport and storage,10,35
+norway,24,energy (300 kWh at lowest price),9,9
+norway,24,monitoring and sorbent,4.9,
+norway,24,capital and upkeep,0.0803,
+norway,24,"most installed capital, $ per yearly tonne",0.677,
+norway,24,"cost with all required changes (100 $ per yearly tonne, 300 kWh, 10 $ storage, 3 $ sorbent)",37,
+quebec,30.3,transport and storage,10,25
+quebec,30.3,energy (300 kWh at lowest price),12,12
+quebec,30.3,monitoring and sorbent,4.9,
+quebec,30.3,capital and upkeep,3.4,
+quebec,30.3,"most installed capital, $ per yearly tonne",28.7,
+quebec,30.3,"cost with all required changes (100 $ per yearly tonne, 300 kWh, 10 $ storage, 3 $ sorbent)",40.2,
+alberta,26.2,transport and storage,10,12
+alberta,26.2,energy (300 kWh at lowest price),9,9
+alberta,26.2,monitoring and sorbent,4.9,
+alberta,26.2,capital and upkeep,2.3,
+alberta,26.2,"most installed capital, $ per yearly tonne",19.4,
+alberta,26.2,"cost with all required changes (100 $ per yearly tonne, 300 kWh, 10 $ storage, 3 $ sorbent)",37,
+patagonia,20.7,transport and storage,10,15
+patagonia,20.7,energy (300 kWh at lowest price),9,9
+patagonia,20.7,monitoring and sorbent,4.9,
+patagonia,20.7,capital and upkeep,-3.24,
+patagonia,20.7,"most installed capital, $ per yearly tonne",0,
+patagonia,20.7,"cost with all required changes (100 $ per yearly tonne, 300 kWh, 10 $ storage, 3 $ sorbent)",37,
+wyoming,26.1,transport and storage,10,12
+wyoming,26.1,energy (300 kWh at lowest price),7.5,7.5
+wyoming,26.1,monitoring and sorbent,4.9,
+wyoming,26.1,capital and upkeep,3.75,
+wyoming,26.1,"most installed capital, $ per yearly tonne",31.5,
+wyoming,26.1,"cost with all required changes (100 $ per yearly tonne, 300 kWh, 10 $ storage, 3 $ sorbent)",35.4,

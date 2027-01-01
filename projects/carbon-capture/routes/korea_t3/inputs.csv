@@ -1,0 +1,83 @@
+design_or_case,input,low,mode,high
+K1,Kc,375,375,375
+K1,Kr,838,838,838
+K1,Kx,90,153,199
+K1,el,190,190,190
+K1,gas,5.25,5.25,5.25
+K1,heat,0,0,0
+K1,heat_p,0,0,0
+K1,cons,0,0,0
+K1,wat,1,1,1
+K1,put,60,110,220
+K1,mrv,1,2,4.4
+K1,gas_p,10,12,16
+K1,sc,0.62,0.75,0.9
+K1,cf,0.7,0.85,1
+K1,land,4,14,35
+K1E,Kc,375,375,375
+K1E,Kr,838,838,838
+K1E,Kx,90,153,199
+K1E,el,1810,1810,1810
+K1E,gas,0,0,0
+K1E,heat,0,0,0
+K1E,heat_p,0,0,0
+K1E,cons,0,0,0
+K1E,wat,1,1,1
+K1E,put,60,110,220
+K1E,mrv,1,2,4.4
+K1E,gas_p,10,12,16
+K1E,sc,0.62,0.75,0.9
+K1E,cf,0.7,0.85,1
+K1E,land,4,14,35
+K2,Kc,330,600,1100
+K2,Kr,160,290,600
+K2,Kx,90,153,199
+K2,el,200,350,700
+K2,gas,0,0,0
+K2,heat,7,10,15
+K2,heat_p,1,4,11
+K2,cons,20,60,120
+K2,wat,0,0,0
+K2,put,90,150,260
+K2,mrv,1.9,2.7,4.4
+K2,gas_p,10,12,16
+K2,sc,1,1,1
+K2,cf,1,1,1
+K2,land,4,14,35
+mature,mc,0.748,1,1.66
+mature,om,0.028,0.0365,0.05
+mature,em,0.95,1,1.2
+mature,p,100,128,145
+mature,c,0.05,0.15,0.42
+mature,delay,0,0,0
+mature,u,0.8,0.9,0.92
+first,mc,1.2,2.27,3.19
+first,om,0.025,0.04,0.055
+first,em,1,1.3,2
+first,p,100,128,145
+first,c,0.05,0.15,0.42
+first,delay,0,1,2.5
+first,u,0.35,0.7,0.9
+current cost,K,2900,3600,4300
+current cost,loc,0.9,1,1.15
+current cost,u,0.85,0.9,1
+current cost,cf,0.7,0.85,1
+current cost,om,0.02,0.03,0.04
+current cost,staff,60,90,140
+current cost,wage,100000,130000,160000
+current cost,gas,10,12,16
+current cost,power,110,128,140
+current cost,carbon,0.05,0.15,0.42
+current cost,chem,0,8,32
+current cost,store,100,150,250
+current cost,mrv,2,3.5,7
+current cost,water,1,4,10
+floor override,put,40,,
+floor override,p,46,,
+floor override,gas_p,10,,
+floor override,heat_p,0.5,,
+floor override,land,3,,
+floor override,cf,1,,
+floor override,loc,0.8,,
+floor override,c,0.012,,
+floor override,mrv,1,,

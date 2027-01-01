@@ -1,0 +1,17 @@
+design,test,value
+PH,one 1 Mt plant instead of a 5 Mt site,238
+PH,gas_p = 0.0,183
+PH,p = 0.0,192
+PH,put = 0.0,185
+PH,mc = 0.748,158
+GH,one 1 Mt plant instead of a 5 Mt site,242
+GH,gas_p = 0.0,183
+GH,p = 0.0,196
+GH,put = 0.0,189
+GH,mc = 0.748,163
+GA,waste heat free,239
+GA,"waste heat needed, MW thermal, continuous",285
+PH,"installed capital $ per t/y, if it works",1120
+PH,"capital as STRATOS ($3,600 per t/y of nameplate)",555
+GH,"installed capital $ per t/y, if it works",1120
+GH,"capital as STRATOS ($3,600 per t/y of nameplate)",560

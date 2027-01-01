@@ -1,0 +1,5 @@
+situation,C0_used,floor,works,expected,machine_as_designed_there,machine_source,floor_vs_machine,works_vs_machine,expected_vs_machine
+T,415,0.060,0.201,0.318,607,"desert_t3, inland Australia",0.041,0.137,0.217
+P,433,0.063,0.367,0.533,573,"desert_t3 and baseline_t3, Oman",0.047,0.277,0.403
+L,628,0.066,0.483,1.297,628,"gulf_t3, STRATOS as designed",0.066,0.483,1.297
+B,420,0.043,0.357,0.519,628,"gulf_t3, STRATOS as designed; no Brazilian figure [A]",0.029,0.239,0.347

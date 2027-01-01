@@ -1,0 +1,10 @@
+situation,design,floor,if_it_works,mature_draws_no_failure,expected_first_plant,share_of_working_draws_at_target,chance_core_step_fails
+oman,D1 sun-fired stone loop,41.6,430,584,1120,0,0.5
+gulf,D1 sun-fired stone loop,41.9,330,524,1010,0,0.5
+atacama,D1 sun-fired stone loop,48.6,438,595,1110,0,0.5
+australia,D1 sun-fired stone loop,49.3,426,577,1100,0,0.5
+oman,D2 wet-release sheets into rock,53,337,535,1300,0,0.65
+gulf,D2 wet-release sheets into rock,54.7,444,670,1780,0,0.65
+atacama,D2 wet-release sheets into rock,62.9,365,579,1340,0,0.65
+australia,D2 wet-release sheets into rock,61.9,343,544,1310,0,0.65
+oman,D3 one-way ground peridotite,22.7,433,536,839,0,0.6

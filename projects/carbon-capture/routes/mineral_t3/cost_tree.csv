@@ -1,0 +1,95 @@
+situation,tier,line,usd_per_net_t
+T,current cost,rover or dozer passes,262.61
+T,current cost,overhead,52.52
+T,current cost,monitoring,76.41
+T,current cost,"permits, one-off",15.52
+T,current cost,registry fee,8.00
+T,3 % line (same shares),rover or dozer passes,7.88
+T,3 % line (same shares),overhead,1.58
+T,3 % line (same shares),monitoring,2.29
+T,3 % line (same shares),"permits, one-off",0.47
+T,3 % line (same shares),registry fee,0.24
+T,floor,rover or dozer passes,4.91
+T,floor,thinner or rotated lifts,9.92
+T,floor,monitoring,6.40
+T,floor,"permits, one-off",1.04
+T,floor,overhead,1.48
+T,floor,registry fee,1.00
+T,if it works,rover or dozer passes,16.35
+T,if it works,thinner or rotated lifts,25.21
+T,if it works,monitoring,23.75
+T,if it works,"permits, one-off",7.73
+T,if it works,overhead,6.23
+T,if it works,registry fee,4.00
+P,current cost,"quarry, crush, haul",213.00
+P,current cost,grinding,123.00
+P,current cost,spread and tend,80.00
+P,current cost,"monitoring, registry",17.00
+P,3 % line (same shares),"quarry, crush, haul",6.39
+P,3 % line (same shares),grinding,3.69
+P,3 % line (same shares),spread and tend,2.40
+P,3 % line (same shares),"monitoring, registry",0.51
+P,floor,load,7.00
+P,floor,haul 10 km,9.00
+P,floor,spread and turn,6.00
+P,floor,overhead,2.20
+P,floor,"monitoring, registry",3.00
+P,if it works,load,18.75
+P,if it works,haul 10 km,37.50
+P,if it works,spread and turn,46.88
+P,if it works,fines price and site,28.12
+P,if it works,overhead,19.69
+P,if it works,"monitoring, registry",8.00
+L,current cost,capital,371.00
+L,current cost,"upkeep, labour, tax",177.50
+L,current cost,gas,26.60
+L,current cost,power,23.80
+L,current cost,storage,26.10
+L,current cost,monitoring,3.00
+L,3 % line (same shares),capital,11.13
+L,3 % line (same shares),"upkeep, labour, tax",5.33
+L,3 % line (same shares),gas,0.80
+L,3 % line (same shares),power,0.71
+L,3 % line (same shares),storage,0.78
+L,3 % line (same shares),monitoring,0.09
+L,floor,beds or trays,1.29
+L,floor,calciner,6.02
+L,floor,"other plant, handling",3.23
+L,floor,"upkeep, labour",5.27
+L,floor,heat,5.81
+L,floor,power,2.47
+L,floor,"rock make-up, water",2.15
+L,floor,storage with compression,13.44
+L,floor,monitoring,1.61
+L,if it works,beds or trays,77.78
+L,if it works,calciner,44.44
+L,if it works,"other plant, handling",38.89
+L,if it works,"upkeep, labour",61.11
+L,if it works,heat,20.00
+L,if it works,power,13.33
+L,if it works,"rock make-up, water",16.67
+L,if it works,storage with compression,27.78
+L,if it works,monitoring,3.33
+B,current cost,rock at gate,113.75
+B,current cost,grinding,40.62
+B,current cost,transport 100 km,81.25
+B,current cost,spreading,97.50
+B,current cost,"farmer, overhead",56.88
+B,current cost,"monitoring, registry",30.00
+B,3 % line (same shares),rock at gate,3.41
+B,3 % line (same shares),grinding,1.22
+B,3 % line (same shares),transport 100 km,2.44
+B,3 % line (same shares),spreading,2.92
+B,3 % line (same shares),"farmer, overhead",1.71
+B,3 % line (same shares),"monitoring, registry",0.90
+B,floor,rock at gate,0.00
+B,floor,haul 20 km,7.73
+B,floor,spread with liming pass,4.55
+B,floor,overhead,0.61
+B,floor,"monitoring, registry",5.30
+B,if it works,rock at gate,25.00
+B,if it works,haul 40 km,29.17
+B,if it works,spread,50.00
+B,if it works,"farmer, sampling visits",16.67
+B,if it works,overhead,12.08
+B,if it works,"monitoring, registry",17.00

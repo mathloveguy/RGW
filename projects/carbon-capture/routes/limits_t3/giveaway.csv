@@ -1,0 +1,30 @@
+situation,place,lines_made_free,left_usd_per_net_t,percent_of_current_cost
+dry gas basin,"Ector County, Texas (STRATOS)",nothing,69.6,11.3
+dry gas basin,"Ector County, Texas (STRATOS)",regeneration capital and upkeep,51.9,8.41
+dry gas basin,"Ector County, Texas (STRATOS)",regeneration capital and upkeep; compressor capital and upkeep,40.0,6.49
+dry gas basin,"Ector County, Texas (STRATOS)",regeneration capital and upkeep; compressor capital and upkeep; air contactor capital and upkeep,29.5,4.78
+dry gas basin,"Ector County, Texas (STRATOS)",regeneration capital and upkeep; compressor capital and upkeep; air contactor capital and upkeep; gas,23.6,3.83
+dry gas basin,"Ector County, Texas (STRATOS)","regeneration capital and upkeep; compressor capital and upkeep; air contactor capital and upkeep; gas; water, chemicals, fill",18.5,3.00
+dry gas basin,"Ector County, Texas (STRATOS)","regeneration capital and upkeep; compressor capital and upkeep; air contactor capital and upkeep; gas; water, chemicals, fill; power: compression or injection",14.3,2.32
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)",nothing,77.9,8.48
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)",regeneration capital and upkeep,60.2,6.55
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)",regeneration capital and upkeep; storage,44.3,4.82
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)",regeneration capital and upkeep; storage; power: separation,28.7,3.12
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)",regeneration capital and upkeep; storage; power: separation; air contactor capital and upkeep,18.2,1.98
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)",nothing,83.2,13.4
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)",power: separation,57.1,9.17
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)",power: separation; regeneration capital and upkeep,39.4,6.32
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)",power: separation; regeneration capital and upkeep; air contactor capital and upkeep,28.9,4.64
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)",power: separation; regeneration capital and upkeep; air contactor capital and upkeep; compressor capital and upkeep,19.5,3.13
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)",power: separation; regeneration capital and upkeep; air contactor capital and upkeep; compressor capital and upkeep; power: compression or injection,14.7,2.36
+"hot desert, cheap sun","Ibri, Oman",nothing,81.3,14.2
+"hot desert, cheap sun","Ibri, Oman",power: separation,57.8,10.1
+"hot desert, cheap sun","Ibri, Oman",power: separation; regeneration capital and upkeep,40.1,7.00
+"hot desert, cheap sun","Ibri, Oman",power: separation; regeneration capital and upkeep; air contactor capital and upkeep,29.6,5.17
+"hot desert, cheap sun","Ibri, Oman",power: separation; regeneration capital and upkeep; air contactor capital and upkeep; compressor capital and upkeep,20.2,3.53
+"hot desert, cheap sun","Ibri, Oman","power: separation; regeneration capital and upkeep; air contactor capital and upkeep; compressor capital and upkeep; water, chemicals, fill",14.1,2.46
+"cold, very windy","Cabo Negro, Magallanes, Chile",nothing,85.0,12.3
+"cold, very windy","Cabo Negro, Magallanes, Chile",regeneration capital and upkeep,53.1,7.71
+"cold, very windy","Cabo Negro, Magallanes, Chile",regeneration capital and upkeep; compressor capital and upkeep,36.2,5.26
+"cold, very windy","Cabo Negro, Magallanes, Chile",regeneration capital and upkeep; compressor capital and upkeep; power: separation,23.4,3.39
+"cold, very windy","Cabo Negro, Magallanes, Chile",regeneration capital and upkeep; compressor capital and upkeep; power: separation; air contactor capital and upkeep,15.6,2.27

@@ -1,0 +1,7 @@
+design,maturity,floor_best_price,floor_with_free_equipment_and_land,if_it_works,expected,p10,p90,share_of_draws_at_target
+K1,mature,195,118,473,572,475,688,0
+K1,first,342,135,1160,1400,974,no removal,0
+K1E,mature,209,131,804,1110,793,1990,0
+K1E,first,489,262,2010,3470,1780,no removal,0
+K2,mature,125,76.8,503,651,537,791,0
+K2,first,183,89.8,894,1530,929,no removal,0

@@ -1,0 +1,14 @@
+input,floor,if_it_works,first_plant
+mine_usd_per_t_rock,1.74,2.5,2.5
+haul,0.5,2,2
+grinding_kwh,45,65,65
+power_usd_per_mwh,20,45,45
+media_labour,1,2,2
+mill_capital_usd_per_t_rock_y,12,25,35
+sea_placement,0.5,2,2
+land,0.2,0.5,0.5
+uptake_t_per_t,0.566,0.244,0.205
+charge,0.095,0.115,0.115
+monitoring,1.5,8,12
+overhead,0.05,0.12,0.15
+net_factor,0.97,0.87,0.85

@@ -1,0 +1,14 @@
+Design stated before any computation (humid_tropics_t3, 2027-01-01 21:39 KST).
+Places: Singapore; Johor (Malaysia); Niger Delta coast (Nigeria); Takoradi (Ghana); Reconcavo, Bahia (Brazil);
+Java/Sumatra (Indonesia).
+C0: the study's first hydroxide plant at design performance, local gas, power, water, storage chain.
+Humidity enters C0 as: water make-up 4 (2-8) t/t against 9 (6-14) in dry places (vapour pressure deficit);
+compression power +5 % (warm cooling water); regeneration heat unchanged (calciner takes CaCO3, humidity does not
+reach it); contactor capital and capture unchanged (warm humid air helps the film; not credited).
+Solid sorbents: moisture swing excluded (little capacity in humid air); amines co-adsorb water (more heat): not designed.
+Warm surface water (28 C) cannot drive a release step: not used.
+D1 humid-air lime racks: slaked lime in thin layers on roofed, open-sided racks; natural wind, no fans, no spraying
+   (air above 70 % humidity does the wetting); oxy-fired gas kiln, fuel CO2 stored too; local crew; store close by.
+D2 carbonate fill: sodium/potassium carbonate solution (indifferent to humidity, non-volatile) trickled over
+   cooling-tower fill in the wind, catalyst, bicarbonate stripped at about 120 C with crop-residue or gas steam.
+D3 one-way basalt fines on tropical farmland (water is the reagent): figures of routes/mineral_t3 (checked), not redone.

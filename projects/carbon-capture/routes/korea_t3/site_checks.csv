@@ -1,0 +1,8 @@
+quantity,value,unit
+"continuous heat for 1 Mt a year nameplate at 90 % use, 10 GJ/t",285,MW
+gross CO2 a year per 100 MW of continuous heat at 10 GJ/t,315576,t
+the same at 7 and 15 GJ/t,450823 / 210384,t
+"Ulsan incinerator steam 2023: 406,407 t for KRW 14.3 billion, about 2.7 GJ/t",9.2,$ per GJ
+that steam over a year,35,MW
+"CO2 K1 must store, kiln CO2 included, at 90 % use and winter loss",4.9,Mt a year
+"capture from all slag landfilled in Korea in 2024 (0.11 Mt) at 0.4 t/t, gross",0.044,Mt a year

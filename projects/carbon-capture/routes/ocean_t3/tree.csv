@@ -1,0 +1,37 @@
+situation,design,line,current_usd_per_net_t,allowed_at_3pct,design_if_it_works,design_line_pct_of_c0
+halifax,M,alkali,347.0,7.99,282.0,58.4
+halifax,M,labour,37.0,1.45,10.4,2.2
+halifax,M,upkeep and site,16.0,1.16,6.3,1.3
+halifax,M,capital,10.2,1.16,4.89,1.0
+halifax,M,"monitoring, registry, verifier",52.2,1.74,21.7,4.5
+halifax,M,studies and permits,7.38,0.436,7.4,1.5
+halifax,M,overhead,14.5,0.581,6.43,1.3
+halifax,E,electricity,,6.53,189.0,39.0
+halifax,E,capital,10.2,2.9,398.0,82.2
+halifax,E,upkeep and membranes,,1.45,212.0,43.8
+halifax,E,labour,37.0,0.726,83.8,17.3
+halifax,E,CO2 storage,,1.74,26.2,5.4
+halifax,E,monitoring,,0.871,15.7,3.2
+halifax,E,overhead,14.5,0.29,19.9,4.1
+taweelah,E,electricity,,7.41,147.0,26.8
+taweelah,E,capital,,3.29,278.0,50.7
+taweelah,E,upkeep and membranes,,1.65,160.0,29.1
+taweelah,E,labour,,0.824,47.5,8.7
+taweelah,E,CO2 storage,,1.98,29.7,5.4
+taweelah,E,monitoring,,0.988,17.8,3.2
+taweelah,E,overhead,,0.329,13.1,2.4
+singapore,E,electricity,449.0,21.4,424.0,26.8
+singapore,E,capital,466.0,9.52,286.0,18.0
+singapore,E,upkeep and membranes,186.0,4.76,160.0,10.1
+singapore,E,labour,249.0,2.38,69.9,4.4
+singapore,E,CO2 storage,,5.71,26.2,1.7
+singapore,E,monitoring,93.2,2.86,15.7,1.0
+singapore,E,overhead,68.3,0.952,17.1,1.1
+singapore,E,acid neutralizing rock,74.8,,,
+weymouth,E,electricity,765.0,86.5,236.0,3.7
+weymouth,E,capital,1620.0,38.4,246.0,3.8
+weymouth,E,upkeep and membranes,650.0,19.2,141.0,2.2
+weymouth,E,labour,2120.0,9.61,41.9,0.7
+weymouth,E,CO2 storage,26.5,23.1,26.2,0.4
+weymouth,E,monitoring,663.0,11.5,15.7,0.2
+weymouth,E,overhead,557.0,3.84,11.5,0.2

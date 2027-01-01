@@ -1,0 +1,8 @@
+source_note,contactor_and_fan_lines,all_in,share
+reconcile_machine: contactor capital 28.6 + air-side power 2.7,31.3,249.2,0.126
+reconcile_amine: contactor 33.5 + fans etc. 14.8 + power 13.3,61.6,370.6,0.166
+"baseline_t3 STRATOS: contactor capital 114, its upkeep 41, air-side power 2.7",158,617,0.255
+"C0 Niederaussem, Germany with contactor, its upkeep and fans all free: left 522 (79.2 % of C0)",137,659,0.208
+"C0 Cheyenne, Wyoming with contactor, its upkeep and fans all free: left 421 (75.4 % of C0)",137,558,0.246
+"DC against the cold-climate C0 for Wyoming, 872 (cold_wind_t3): if it works 116 %, expected 300 %",,872,
+"DCH against the cold-climate C0 for Wyoming, 872 (cold_wind_t3): if it works 61.3 %, expected 102 %",,872,

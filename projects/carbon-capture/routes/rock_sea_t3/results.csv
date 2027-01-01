@@ -1,0 +1,13 @@
+place,rock,design,grain_um,kWh_per_t_rock,floor,floor_with_waiting,works_mature,works_mature_no_waiting,works_first,expected_mature,expected_first,C0,floor_pct,works_mature_pct,works_first_pct,expected_mature_pct,expected_first_pct,floor_pct_of_low_C0,net_t_per_t_rock_discounted,net_t_per_t_rock_100y,Mt_CO2_per_y_per_site,share_built_mature,share_built_first
+Norway,Aheim dunite to the Stad coast,dunite sand in the breaking zone,500,5,7.87,13.4,109,43.3,201,143,579,799,0.98,14,25,18,72,1.2,0.232,0.585,0.146,0.228,0.135
+Norway,Aheim dunite to the Stad coast,fine rock spread thin on an open shelf,5,112,9.22,18.8,101,52.7,172,113,355,799,1.2,13,22,14,44,1.4,0.299,0.572,0.572,0.25,0.153
+Oman,"Hajar peridotite, Muscat to Fujairah coast",dunite sand in the breaking zone,500,5,10.9,12.3,130,102,233,174,614,573,1.9,23,41,30,110,3.6,0.213,0.27,0.0675,0.286,0.163
+Oman,"Hajar peridotite, Muscat to Fujairah coast",fine rock spread thin on an open shelf,12,42,11.8,22,152,98.4,274,178,586,573,2.1,27,48,31,100,3.9,0.164,0.253,0.253,0.269,0.167
+Greece,"Yerakini dunite, Chalkidiki",dunite sand in the breaking zone,500,5,8.21,10.5,82.3,52,149,110,410,659,1.2,12,23,17,62,1.9,0.325,0.514,0.129,0.262,0.145
+Greece,"Yerakini dunite, Chalkidiki",fine rock spread thin on an open shelf,10,51.2,9.33,19.8,101,55.5,177,115,374,659,1.4,15,27,17,57,2.2,0.272,0.495,0.495,0.257,0.157
+Turkey,dunite quarries near the south coast,dunite sand in the breaking zone,500,5,8.85,10.9,81.4,54.8,142,109,375,549,1.6,15,26,20,68,3,0.369,0.548,0.137,0.265,0.145
+Turkey,dunite quarries near the south coast,fine rock spread thin on an open shelf,10,51.2,9.88,19.6,98.8,57.4,168,113,348,549,1.8,18,31,21,63,3.4,0.306,0.528,0.528,0.259,0.157
+Philippines,Zambales or Palawan peridotite,dunite sand in the breaking zone,500,5,8.64,9.7,79.1,63.1,141,106,370,608,1.4,13,23,17,61,2.6,0.353,0.443,0.111,0.287,0.166
+Philippines,Zambales or Palawan peridotite,fine rock spread thin on an open shelf,15,33,9.4,17.2,98.6,61.1,176,114,371,608,1.5,16,29,19,61,2.8,0.263,0.424,0.424,0.265,0.165
+New Caledonia,nickel-mine peridotite,dunite sand in the breaking zone,500,5,8.64,10.1,78.9,58.8,141,106,372,607,1.4,13,23,17,61,2.6,0.356,0.478,0.12,0.278,0.155
+New Caledonia,nickel-mine peridotite,fine rock spread thin on an open shelf,15,33,9.53,19.4,104,58.8,183,119,388,607,1.6,17,30,20,64,2.9,0.26,0.46,0.46,0.259,0.159

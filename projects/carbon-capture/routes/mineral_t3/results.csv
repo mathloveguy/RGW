@@ -1,0 +1,47 @@
+situation,quantity,value,unit
+T,net t/y needed at works annual cost,238104,t/y
+T,net t/y in works design,25389,t/y
+T,net t/y in floor design,47336,t/y
+T,gross extra gain in floor design,50636,t/y
+T,all brucite laid down each year,166019,t CO2/y
+T,untouched uptake today,39800,t CO2/y
+T,"annual spend allowed per hectare at 10 extra t/ha, target less 4 fee",85,USD/ha/y
+P,net t per t rock needed for 3 % with works costs,2.42,t CO2/t
+P,rock cost allowed per t at works yield and monitoring,0.35,USD/t rock
+B,net t per t rock needed for 3 % with works costs,monitoring alone exceeds the target,t CO2/t
+B,rock cost allowed per t at works yield and monitoring,0.00,USD/t rock
+P,net t per t rock needed for 3 % with floor costs,0.27,t CO2/t
+P,rock cost allowed per t at floor yield and monitoring,1.00,USD/t rock
+B,net t per t rock needed for 3 % with floor costs,0.39,t CO2/t
+B,rock cost allowed per t at floor yield and monitoring,1.53,USD/t rock
+L,"reaction heat alone, MgCO3, gas-or-power at USD 2.0/GJ",5.4,USD/t CO2
+L,"reaction heat alone, CaCO3, gas-or-power at USD 2.0/GJ",8.1,USD/t CO2
+L,"reaction heat alone, MgCO3, gas-or-power at USD 4.5/GJ",12.1,USD/t CO2
+L,"reaction heat alone, CaCO3, gas-or-power at USD 4.5/GJ",18.2,USD/t CO2
+L,3 % of today's C0 (STRATOS as designed),18.8,USD/t
+L,"3 % of the planned-capital basis at Shreveport (3400, not built)",102,USD/t
+P,natural uptake of untouched Samail outcrop (4e4 t/y on about 350 x 40 km),0.0029,kg CO2/m2/y
+B,"Illinois trial: rock per t CO2 within four years (200 t/ha, 10.5 t/ha)",19.0,t rock/t CO2
+T,floor cost at 1.5 % brucite,24.7,USD/net t
+T,floor cost at 2.5 % brucite,24.7,USD/net t
+P,floor cost at 0.08 t net CO2 per t rock,36.3,USD/net t
+P,floor cost at 0.2 t net CO2 per t rock,16.3,USD/net t
+P,floor cost at 0.4 t net CO2 per t rock,9.7,USD/net t
+T,target at the low current cost (350),10.5,USD/net t
+T,"floor cost, first version: 53 t/ha at 10 passes plus 33,000 t/y",12.2,USD/net t
+T,"floor cost, 28 t/ha at 20 passes plus 18,100 t/y",24.7,USD/net t
+T,"floor cost if 55 % of the brucite already reacts (only 32,600 t/y left)",38.3,USD/net t
+P,"floor cost, first version: 0.40 t per t rock, no charge for waiting",9.0,USD/net t
+P,"uptake of fines under 4 mm after 15 years, surface 1 x smooth",0.027,t CO2/t rock
+P,"uptake of fines under 4 mm after 30 years, surface 1 x smooth",0.038,t CO2/t rock
+P,"uptake of fines under 4 mm after 15 years, surface 10 x smooth",0.082,t CO2/t rock
+P,"uptake of fines under 4 mm after 30 years, surface 10 x smooth",0.113,t CO2/t rock
+P,"uptake of fines under 1 mm after 15 years, surface 1 x smooth",0.053,t CO2/t rock
+P,"uptake of fines under 1 mm after 30 years, surface 1 x smooth",0.074,t CO2/t rock
+P,"uptake of fines under 1 mm after 15 years, surface 10 x smooth",0.156,t CO2/t rock
+P,"uptake of fines under 1 mm after 30 years, surface 10 x smooth",0.211,t CO2/t rock
+P,"uptake of fines under 0.1 mm after 15 years, surface 1 x smooth",0.156,t CO2/t rock
+P,"uptake of fines under 0.1 mm after 30 years, surface 1 x smooth",0.211,t CO2/t rock
+P,"uptake of fines under 0.1 mm after 15 years, surface 10 x smooth",0.390,t CO2/t rock
+P,"uptake of fines under 0.1 mm after 30 years, surface 10 x smooth",0.473,t CO2/t rock
+L,"floor on bought-in lines only (no equipment, upkeep or labour)",25.5,USD/net t

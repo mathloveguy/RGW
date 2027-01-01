@@ -1,0 +1,10 @@
+note_interim_file,its_place,situation_here,its_low,its_middle,here_low,here_middle,difference_of_middles,its_middle_against_our_range
+gulf_t3,Ector County,permian,528,628,552,617,-2 %,inside
+gulf_t3,Gulf coast,gulf,528,753,555,623,-17 %,OUTSIDE
+geo_basalt_t3,Orca,iceland,627,919,1200,1370,+49 %,OUTSIDE
+geo_basalt_t3,"Kenya 36,000 t/y",kenya,428,898,1130,1350,+51 %,OUTSIDE
+cold_wind_t3,Alberta,alberta,863,1480,3200,3910,+164 %,OUTSIDE
+cold_wind_t3,Wyoming,wyoming,,861,849,1010,+18 %,inside
+desert_t3,Oman,oman,304,573,621,698,+22 %,OUTSIDE
+ocean_t3,Tuas,tuas,1040,1590,1690,1890,+19 %,OUTSIDE
+ocean_t3,Halifax,halifax,390,484,390,484,+0 %,inside

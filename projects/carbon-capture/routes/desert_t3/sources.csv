@@ -1,0 +1,15 @@
+key,url,what_was_read,date_opened,status
+mcqueen2020,https://doi.org/10.1038/s41467-020-16510-3,"full text via PubMed (PMC7335196): MgO looping, 10 cm layer, one-year cycle assumed, 90 % conversion, loss 5-10 %, $46-159 capture before storage",2027-01-01,opened
+aramco_dac,https://www.aramco.com/en/news-media/news/2025/saudi-aramco-launches-the-first-direct-air-capture-and-carbon-dioxide,"search summary only: 12 t/y test unit in Saudi Arabia, March 2025; no cost",2027-01-01,search result only
+hajar,https://xprize.org/people/project-hajar,"search summary only: air capture with peridotite injection in Oman; no cost found",2027-01-01,search result only
+aspiradac,https://www.pv-magazine.com/2022/07/05/solar-powered-direct-air-carbon-capture-tech-from-australia,"search summary only: 500 t by 2027 at a price of $1,000/t; a price, not a cost; no delivery found",2027-01-01,search result only
+moomba,https://www.globalccsinstitute.com/wp-content/uploads/2026/08/Moomba-2026-Fact-Sheet.pdf,"search summary only: operator states lifecycle storage cost under US$30/t",2027-01-01,search result only
+solar_gulf,https://www.pv-tech.org/abu-dhabi-claims-new-record-low-solar-tariff-of-us0.0135-kwh-for-2gw-al-dha,"search summary only: tariffs of $10-16 per MWh",2027-01-01,search result only
+matter2025,https://eprints.soton.ac.uk/504566/2/s43247-025-02509-5.pdf,"not read: server returned 403; only the search summary (about 88 % mineralised in 45 days; 500-600 kg CO2 per t peridotite capacity)",2027-01-01,could not open
+atacama_search,,"one search for an air-capture pilot or cost study in Atacama found none",2027-01-01,search only
+machines_e20,../machines_e20/README.md,first hydroxide plant and its inputs,2027-01-01,study note
+passive_e20,../passive_e20/README.md,moisture swing and lime-looping rows and inputs,2027-01-01,study note
+serpentine_e20,../serpentine_e20/README.md,"lab magnesia beds 10 cm tilled daily: 2.2 / 3.9 / 12.5 kg CO2/m2/y (abstract cited there)",2027-01-01,study note
+tailings,../replication/tailings/README.md,Mount Keith best $33-44 and central $350-420,2027-01-01,study note
+pruned_e20,../pruned_e20/README.md,idle Mount Keith coarse expected $706-728,2027-01-01,study note
+trent_mgo,https://goldschmidtabstracts.info/2022/11408.pdf,"checker: 10 cm MgO bed, 76 kg/m2, tilled daily: 3.9 wet, 12.5 best, 2.2 dry kg CO2/m2/y; 3-18 % reacts in a year; dypingite formed",2027-01-01,opened

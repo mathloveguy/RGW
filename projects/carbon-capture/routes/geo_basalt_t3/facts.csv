@@ -1,0 +1,18 @@
+quantity,value,tag
+"Orca stated capital, $ million, low / mid / high",10 / 12.5 / 15,"S operator statement, sibling read"
+"Orca nameplate and stated net capacity, t/y",4000 / 3000,S operator
+"Mammoth stated capital, $ million, low / mid / high",100 / 200 / 300,S 'low triple-digit millions'; the split is A
+"Mammoth capture capacity and full-ramp effective, t/y",36000 / 22000,"S operator, Puro page"
+"Mammoth net removal first half 2026, t",675,S operator
+"Orca Dec 2023-Feb 2024 captured / stored / project emissions / removed, t",241.64 / 241.47 / 82.9 / 158.55,S Puro audit
+"Orca net removed per captured, that quarter",0.656,D
+"water to dissolve 100,000 t CO2 a year at 25 t/t, kg/s",79,D on U
+"isothermal ideal compression 1 to 25 bar, kWh/t",51,D
+"design G installed equipment, central mature, $ per t/yr gross",1240,"D on N, A"
+"design L installed equipment, central mature, $ per t/yr gross",890,D on A
+"Orca installed capital per t/yr gross, 2025 $, mid",3720,D
+"materials floor equipment, $ per t/yr",100,"A: 20 kg at $2.5, fabrication doubles"
+"check: sarcosinate CO2 flux 1.3e-5 (-5 C) to 8.0e-5 mol/m2/s (45 C); at 5 C, log-interpolated",1.87e-05,D on S (abstract; CO2 pressure not stated there)
+"check: wetted area at 5 C, fresh solution all year, m2 per t/yr",38.5,D
+"check: plastic packing for that area, 0.35 mm sheet wet on both sides, kg per t/yr",9.4,D on A
+"check: reversible work, separation at 420 ppm plus compression to 25 bar, kWh/t",172,D; part of it can come from the brine heat

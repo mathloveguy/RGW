@@ -1,0 +1,40 @@
+place,C0,target,machine,line,allowed,unit,usd_per_net_t
+"Thetford Mines, Quebec",1010,30.3,gas machine,air contact,37.7,$ per yearly tonne [A split],3.97
+"Thetford Mines, Quebec",1010,30.3,gas machine,first sorbent fill,7.53,$ per yearly tonne [A split],0.795
+"Thetford Mines, Quebec",1010,30.3,gas machine,regeneration plant,45.2,$ per yearly tonne [A split],4.77
+"Thetford Mines, Quebec",1010,30.3,gas machine,compression,30.1,$ per yearly tonne [A split],3.18
+"Thetford Mines, Quebec",1010,30.3,gas machine,storage works on site,7.53,$ per yearly tonne [A split],0.795
+"Thetford Mines, Quebec",1010,30.3,gas machine,everything else built,22.6,$ per yearly tonne [A split],2.38
+"Thetford Mines, Quebec",1010,30.3,gas machine,WHOLE PLANT,151,$ per yearly tonne,15.9
+"Thetford Mines, Quebec",1010,30.3,gas machine,"energy, 473 kWh at $12.9/MWh",,,6.1
+"Thetford Mines, Quebec",1010,30.3,gas machine,"storage, pipe, registry",,,4.3
+"Thetford Mines, Quebec",1010,30.3,gas machine,"labour, water, sorbent make-up",,,3
+"Thetford Mines, Quebec",1010,30.3,rock used once,all handling allowed at uptake 0.10 t/t,2.53,"$ per tonne of rock, after $5 for monitoring and overhead",25.3
+"Thetford Mines, Quebec",1010,30.3,rock used once,all handling allowed at uptake 0.25 t/t,6.32,"$ per tonne of rock, after $5 for monitoring and overhead",25.3
+"Thetford Mines, Quebec",1010,30.3,rock used once,all handling allowed at uptake 0.50 t/t,12.6,"$ per tonne of rock, after $5 for monitoring and overhead",25.3
+north coast of Oman,573,17.2,gas machine,air contact,7.63,$ per yearly tonne [A split],0.805
+north coast of Oman,573,17.2,gas machine,first sorbent fill,1.53,$ per yearly tonne [A split],0.161
+north coast of Oman,573,17.2,gas machine,regeneration plant,9.16,$ per yearly tonne [A split],0.966
+north coast of Oman,573,17.2,gas machine,compression,6.11,$ per yearly tonne [A split],0.644
+north coast of Oman,573,17.2,gas machine,storage works on site,1.53,$ per yearly tonne [A split],0.161
+north coast of Oman,573,17.2,gas machine,everything else built,4.58,$ per yearly tonne [A split],0.483
+north coast of Oman,573,17.2,gas machine,WHOLE PLANT,30.5,$ per yearly tonne,3.22
+north coast of Oman,573,17.2,gas machine,"energy, 473 kWh at $12.9/MWh",,,6.1
+north coast of Oman,573,17.2,gas machine,"storage, pipe, registry",,,4.3
+north coast of Oman,573,17.2,gas machine,"labour, water, sorbent make-up",,,3
+north coast of Oman,573,17.2,rock used once,all handling allowed at uptake 0.10 t/t,1.22,"$ per tonne of rock, after $5 for monitoring and overhead",12.2
+north coast of Oman,573,17.2,rock used once,all handling allowed at uptake 0.25 t/t,3.05,"$ per tonne of rock, after $5 for monitoring and overhead",12.2
+north coast of Oman,573,17.2,rock used once,all handling allowed at uptake 0.50 t/t,6.09,"$ per tonne of rock, after $5 for monitoring and overhead",12.2
+"Hellisheidi, Iceland",919,27.6,gas machine,air contact,31.4,$ per yearly tonne [A split],3.31
+"Hellisheidi, Iceland",919,27.6,gas machine,first sorbent fill,6.28,$ per yearly tonne [A split],0.663
+"Hellisheidi, Iceland",919,27.6,gas machine,regeneration plant,37.7,$ per yearly tonne [A split],3.98
+"Hellisheidi, Iceland",919,27.6,gas machine,compression,25.1,$ per yearly tonne [A split],2.65
+"Hellisheidi, Iceland",919,27.6,gas machine,storage works on site,6.28,$ per yearly tonne [A split],0.663
+"Hellisheidi, Iceland",919,27.6,gas machine,everything else built,18.9,$ per yearly tonne [A split],1.99
+"Hellisheidi, Iceland",919,27.6,gas machine,WHOLE PLANT,126,$ per yearly tonne,13.3
+"Hellisheidi, Iceland",919,27.6,gas machine,"energy, 473 kWh at $12.9/MWh",,,6.1
+"Hellisheidi, Iceland",919,27.6,gas machine,"storage, pipe, registry",,,4.3
+"Hellisheidi, Iceland",919,27.6,gas machine,"labour, water, sorbent make-up",,,3
+"Hellisheidi, Iceland",919,27.6,rock used once,all handling allowed at uptake 0.10 t/t,2.26,"$ per tonne of rock, after $5 for monitoring and overhead",22.6
+"Hellisheidi, Iceland",919,27.6,rock used once,all handling allowed at uptake 0.25 t/t,5.64,"$ per tonne of rock, after $5 for monitoring and overhead",22.6
+"Hellisheidi, Iceland",919,27.6,rock used once,all handling allowed at uptake 0.50 t/t,11.3,"$ per tonne of rock, after $5 for monitoring and overhead",22.6

@@ -1,0 +1,23 @@
+Written before any cost was computed (1 January 2027).
+Start: 3 % leaves $43-126 of plant per yearly tonne (limits_t3). The plant that regenerates the sorbent
+breaks that budget first, then compression. So two of the three designs have neither, and the third
+replaces towers, fans and kiln by nets, wind and rejected heat.
+A. BREATHING HEAP (Thetford Mines, Quebec). An existing dry-stacked chrysotile residue heap already takes
+   CO2 from air that drifts through it. Drill cheap screened holes, blow air in at low pressure through half,
+   let it out through the other half. Nothing is moved, heated, compressed or injected. Uptake is metered as
+   (CO2 in - CO2 out) x air flow. Operator optimizes blower pressure. Decisive number: air permeability.
+B. FINE ROCK TO A WARM SEA (north coast of Oman). Quarry peridotite, grind to about 10 micrometres, put it on
+   the shelf; it dissolves and the sea takes up CO2 as bicarbonate. Contactor = sea surface. Decisive number:
+   tonnes of CO2 per tonne of rock after secondary minerals.
+C. WET-NET MACHINE (Hellisheidi, Iceland). Amino-acid solution trickles over nets standing in the wind;
+   released by rejected brine heat; compressed to 25 bar only; dissolved in reinjection water, existing wells.
+   Differs from geo_basalt_t3's L (tower) by having no tower and no fans. Decisive number: installed
+   equipment cost per yearly tonne (wet area x price, and the release plant).
+Twelve more architectures are screened from quantities at two ends (floor, central).
+
+CHANGES AFTER THE FIRST RESULT
+1. B, net factor: 0.93 -> 0.87 if it works (0.85 first plant; draws 0.75-0.95), because 267 kWh a tonne on Oman's gas-fired
+   grid (about 0.45 t/MWh [A]) emits about 0.12 t. If it works $82.8 -> see results.csv; first plant was $111; expected was 145 / 262.
+2. Added tests: B at an operating copper mine's prices, B with delayed uptake discounted, B's allowed handling cost per tonne of rock.
+3. Budget table: yearly charge and net factor set to those of limits_t3 (whole plant, Iceland 149 -> 126; Oman 40 -> 31).
+No other input was changed.

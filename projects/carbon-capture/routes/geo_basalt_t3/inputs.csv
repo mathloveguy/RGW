@@ -1,0 +1,41 @@
+group,input,low,mid,high,tag
+design G,Kc installed $ per t/yr gross,350,800,1600,"N passive_e20 (G Kc, Kr); A others"
+design G,Kr installed $ per t/yr gross,150,300,600,"N passive_e20 (G Kc, Kr); A others"
+design G,Kh installed $ per t/yr gross,20,50,120,"N passive_e20 (G Kc, Kr); A others"
+design G,Kx installed $ per t/yr gross,50,90,160,"N passive_e20 (G Kc, Kr); A others"
+design G,electricity kWh/t,200,350,600,A
+design G,heat MWh/t,2,2.8,4.2,"N (7.2 modeled, 15 GJ measured) for G; A for L"
+design G,sorbent or solvent $/t,10,38,120,N passive_e20 for G; A for L
+design L,Kc installed $ per t/yr gross,200,400,900,"N passive_e20 (G Kc, Kr); A others"
+design L,Kr installed $ per t/yr gross,150,350,700,"N passive_e20 (G Kc, Kr); A others"
+design L,Kh installed $ per t/yr gross,20,50,120,"N passive_e20 (G Kc, Kr); A others"
+design L,Kx installed $ per t/yr gross,50,90,160,"N passive_e20 (G Kc, Kr); A others"
+design L,electricity kWh/t,300,450,700,A
+design L,heat MWh/t,2,2.8,4,"N (7.2 modeled, 15 GJ measured) for G; A for L"
+design L,sorbent or solvent $/t,10,30,100,N passive_e20 for G; A for L
+Iceland,power $/MWh,25,40,60,A; Kenya near a 7 US cent geothermal tariff (U)
+Iceland,storage $/t stored,8,15,30,A; about $25 a tonne of gas mixture quoted for CarbFix2 (U)
+Iceland,t CO2 per MWh of power,0.01,0.02,0.04,A
+Iceland,"water $/t CO2, liquid design",0.3,1.5,5,A: evaporation in dry or humid air
+Kenya,power $/MWh,60,75,120,A; Kenya near a 7 US cent geothermal tariff (U)
+Kenya,storage $/t stored,12,22,45,A; about $25 a tonne of gas mixture quoted for CarbFix2 (U)
+Kenya,t CO2 per MWh of power,0.03,0.08,0.15,A
+Kenya,"water $/t CO2, liquid design",5,15,50,A: evaporation in dry or humid air
+both,heat $/MWh,2,6,12,"A: rejected heat, exchanger pumping only"
+both,upkeep share of capital a year,0.028,0.0365,0.05,N
+both,monitoring $/net t,1.9,2.7,6,N
+mature,capital multiplier,0.748,1,1.66,N
+mature,use of nameplate,0.8,0.9,0.92,N
+first,capital multiplier,1.2,2.27,3.19,N: STRATOS-based
+first,use of nameplate,0.2,0.5,0.85,A: Mammoth-like
+first,"chance never runs G, L",0.5,0.4,0.5,A
+design L,"contactor capital factor Iceland, Kenya",1.3,1.3,1.3,check: cold slows uptake (ksar_flux); thin air
+current cost Iceland,om,0.03,0.04,0.05,A except capital and capacity (see README)
+current cost Iceland,kg,3,5,7.5,A except capital and capacity (see README)
+current cost Iceland,el,0.5,0.575,0.65,A except capital and capacity (see README)
+current cost Iceland,heat,2,2.25,2.5,A except capital and capacity (see README)
+current cost Iceland,pel,30,45,60,A except capital and capacity (see README)
+current cost Iceland,pheat,5,10,15,A except capital and capacity (see README)
+current cost Iceland,sto,5,10,25,A except capital and capacity (see README)
+current cost Iceland,mrv,3,6,12,A except capital and capacity (see README)
+current cost Kenya,installed capital $ per t/yr gross,1500,3500,8300,N machines_e20 first solid-sorbent plant

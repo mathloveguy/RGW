@@ -1,0 +1,7 @@
+plant_and_period,net_t_per_year,gross_t_per_year,usd_per_net_t,tag
+"Orca, Dec 2023 to Feb 2024 (verified)",638,972,3220,S Puro audit 00004-2024
+"Orca, Sep to Oct 2025 (search excerpt)",1230,1860,1840,U excerpt of a Puro output audit; gross from the 2024 net factor
+"Mammoth, first half 2026, capital 100 million",1350,,9780,S operator figure of 675 t; capital and upkeep only
+"Mammoth, first half 2026, capital 300 million",1350,,29400,S operator figure of 675 t; capital and upkeep only
+"Orca, Dec 2023 to Feb 2024 (verified), staff counted separately",638,972,4570,"D on S or U tonnes, staff A (baseline_t3)"
+"Orca, Sep to Oct 2025 (search excerpt), staff counted separately",1230,1860,2530,"D on S or U tonnes, staff A (baseline_t3)"

@@ -1,0 +1,72 @@
+id,item,qty_floor,qty_if_works,unit,price_floor,price_if_works,kind,tag
+S1,"first magnesia, t",0.218,1.15,t,100,180,capital,[D] quantity on [A] or [N] price
+S1,"heap ground and air pipe, m2 (2.4 t/m2)",0.0909,0.477,m2,30,60,capital,[D] quantity on [A] or [N] price
+S1,"kiln, CO2-tight",1,1,t/y,60,150,capital,[D] quantity on [A] or [N] price
+S1,compressor,1,1,t/y,86,200,capital,[D] quantity on [A] or [N] price
+S1,"heat, GJ",2.9,5,GJ,2,4,yearly,[D] quantity on [A] or [N] price
+S1,"stone moved, t",3,6,t,1,2.5,yearly,[D] quantity on [A] or [N] price
+S1,"stone lost, t",0.05,0.3,t,30,60,yearly,[D] quantity on [A] or [N] price
+S1,"storage, monitoring, staff",1,1,,9,35,yearly,[D] quantity on [A] or [N] price
+S1,electricity,250,600,kWh,20,45,"yearly, $/MWh","[D],[A]"
+S2,"tailings filtered and stacked, t",16.7,33.3,t,1.5,4,yearly,[D] quantity on [A] or [N] price
+S2,"air pipe and blower, t of heap",16.7,33.3,t,0.8,2,yearly,[D] quantity on [A] or [N] price
+S2,"monitoring, staff",1,1,,4,15,yearly,[D] quantity on [A] or [N] price
+S2,electricity,150,600,kWh,20,45,"yearly, $/MWh","[D],[A]"
+S3,"rock quarried, crushed, stacked, t",10,33.3,t,3.5,8,yearly,[D] quantity on [A] or [N] price
+S3,"pad and pipe, t of heap",10,33.3,t,2,5,yearly,[D] quantity on [A] or [N] price
+S3,"monitoring, staff",1,1,,4,15,yearly,[D] quantity on [A] or [N] price
+S3,electricity,150,600,kWh,20,45,"yearly, $/MWh","[D],[A]"
+S4,"pond, m2 (30 and 3 kg/m2/y: hydroxide, soda)",33.3,333,m2,5.4,10,capital,[D] quantity on [A] or [N] price
+S4,regeneration plant,1,1,t/y,100,400,capital,[D] quantity on [A] or [N] price
+S4,compressor,1,1,t/y,86,200,capital,[D] quantity on [A] or [N] price
+S4,"water, t (2 m/y)",66.7,667,t,0.05,0.3,yearly,[D] quantity on [A] or [N] price
+S4,"heat, GJ",4.5,6,GJ,2,4,yearly,[D] quantity on [A] or [N] price
+S4,"storage, monitoring, staff",1,1,,9,35,yearly,[D] quantity on [A] or [N] price
+S4,electricity,150,350,kWh,20,45,"yearly, $/MWh","[D],[A]"
+S5,"cells, kW (2,190 and 1,750 h/y)",0.594,1.26,kW,250,900,capital,[D] quantity on [A] or [N] price
+S5,"acid wells, brine intake",1,1,t/y,30,200,capital,[D] quantity on [A] or [N] price
+S5,"membranes, monitoring, staff",1,1,,10,60,yearly,[D] quantity on [A] or [N] price
+S5,electricity,1300,2200,kWh,13,25,"yearly, $/MWh","[D],[A]"
+S6,"sorbent, kg (0.09 and 0.035 kg/kg a day)",30.4,78.3,kg,5,15,capital,[D] quantity on [A] or [N] price
+S6,"sorbent replaced, kg/y",3.75,39,kg,5,15,yearly,[D] quantity on [A] or [N] price
+S6,"glazed vacuum-tight trays, m2",3,10,m2,20,80,capital,[D] quantity on [A] or [N] price
+S6,"compressor, day only",1,1,t/y,120,300,capital,[D] quantity on [A] or [N] price
+S6,"storage, monitoring, staff",1,1,,9,35,yearly,[D] quantity on [A] or [N] price
+S6,electricity,170,400,kWh,20,45,"yearly, $/MWh","[D],[A]"
+S7,"machine, kg per yearly t",30,150,kg,5,10,capital,[D] quantity on [A] or [N] price
+S7,"sorbent replaced, kg/y",1,5,kg,5,15,yearly,[D] quantity on [A] or [N] price
+S7,collecting the gas from many units,1,1,t,15,60,yearly,[D] quantity on [A] or [N] price
+S7,"storage, monitoring, service",1,1,,9,60,yearly,[D] quantity on [A] or [N] price
+S7,electricity,500,1500,kWh,20,45,"yearly, $/MWh","[D],[A]"
+S8,oxygen firing and CO2-tight retrofit,1,1,t/y,60,150,capital,[D] quantity on [A] or [N] price
+S8,"compressor, part-year",1,1,t/y,150,400,capital,[D] quantity on [A] or [N] price
+S8,"heat, GJ",4.5,6.5,GJ,2,4,yearly,[D] quantity on [A] or [N] price
+S8,"stone moved, t",3,6,t,1,2.5,yearly,[D] quantity on [A] or [N] price
+S8,"heap ground, lime stock",1,1,t/y,15,120,capital,[D] quantity on [A] or [N] price
+S8,"storage, monitoring, staff",1,1,,9,35,yearly,[D] quantity on [A] or [N] price
+S8,electricity,250,500,kWh,20,45,"yearly, $/MWh","[D],[A]"
+S9,monitoring,1,1,,3,10,yearly,[D] quantity on [A] or [N] price
+S9,electricity,16700,83300,kWh,20,45,"yearly, $/MWh","[D],[A]"
+S10,"wells, m3/d (66 g CO2 per m3)",41.5,41.5,m3/d,5,50,capital,[D] quantity on [A] or [N] price
+S10,"pools, monitoring",1,1,,6,25,yearly,[D] quantity on [A] or [N] price
+S10,electricity,455,1520,kWh,20,45,"yearly, $/MWh","[D],[A]"
+S11,"exchanger, m2",300,600,m2,5,20,capital,[D] quantity on [A] or [N] price
+S11,"cold machine, kW",0.5,1.6,kW,300,900,capital,[D] quantity on [A] or [N] price
+S11,"storage, monitoring, staff",1,1,,9,35,yearly,[D] quantity on [A] or [N] price
+S11,electricity,3740,11200,kWh,20,45,"yearly, $/MWh","[D],[A]"
+S12,"concrete handled extra, t (30 and 12 kg/t, 80 and 40 % additional)",41.7,208,t,0.5,1.5,yearly,[D] quantity on [A] or [N] price
+S12,"monitoring, staff",1,1,,4,20,yearly,[D] quantity on [A] or [N] price
+S12,electricity,100,300,kWh,20,45,"yearly, $/MWh","[D],[A]"
+C,"wet net, m2",49.5,95.3,m2,0.5,2,capital,"[D] on [A],[N]"
+C,"basins, pumps, pipe",1,1,t/y,20,80,capital,"[D] on [A],[N]"
+C,"heat exchangers, m2",0.09,0.13,m2,250,900,capital,"[D] on [A],[N]"
+C,"release vessels, vacuum, controls",1,1,t/y,30,200,capital,"[D] on [A],[N]"
+C,compressor to 25 bar,1,1,t/y,45,110,capital,"[D] on [A],[N]"
+C,"sorbent fill, kg",10,20,kg,2.5,4,capital,"[D] on [A],[N]"
+C,"nets replaced every 8 and 4 years, m2/y",6.25,23.8,m2,0.3,1,yearly,"[D] on [A],[N]"
+C,"solution lost, kg",1,4,kg,2.5,4,yearly,"[D] on [A],[N]"
+C,"rejected heat, MWh",1.1,1.5,MWh,2,8,yearly,"[D] on [A],[N]"
+C,storage in reinjection water,1,1,,2.2,13,yearly,"[D] on [A],[N]"
+C,monitoring,1,1,,1.9,4,yearly,"[D] on [A],[N]"
+C,staff,1,1,,3,20,yearly,"[D] on [A],[N]"
+C,electricity,110,250,kWh,35,50,"yearly, $/MWh",[A]

@@ -1,0 +1,21 @@
+key,url,what_was_read,status,date_opened
+deep_sky_alpha,https://www.deepskyclimate.com/alpha,"30,000 t over 10 years; up to 10 units; 1,000 kWh/t partner target; trucked CO2",opened (page tool),2027-01-01
+deep_sky_loan,https://www.bnnbloomberg.ca/business/company-news/2026/12/09/carbon-removal-firm-deep-sky-receives-national-bank-green-loan/,loan only; no cost,opened (page tool),2027-01-01
+deep_sky_phase1,https://www.eralberta.ca/?p=28413,"project value CAD 34,400,000; four units; about 1,500 t/yr expected",opened by the checker (page tool),2027-01-01
+deep_sky_cost,https://www.eralberta.ca/?p=28413,CAD 39.2m listing and CAD 50m press figure seen in search summaries only,search excerpt (U),2027-01-01
+deep_sky_certs,https://registry.isometric.com/issuance/iss_1KW8ZDHGB1S0HPKN,"2.96 certificates 18 April-11 May 2026, as read by machines_e20",sibling note (N),2027-01-01
+nl_annual,https://norlights.com/wp-content/uploads/2026/04/Northern-Lights-Annual-Report-2025.pdf,"ship, terminal, 110 km pipe, injection from August 2025; no tariff",opened,2027-01-01
+ns_price,https://table.media/en/climate/news-en/ccs-transportation-and-storage-likely-to-be-even-more-expensive-than-expected,EUR 100-150 transport and storage forecast,search excerpt (U),2027-01-01
+nl_parts,https://cleantechnica.com/2025/04/12/beneath-the-fjord-inside-northern-lights-carbon-storage-core/,storage EUR 22-27 and shipping about EUR 30 estimate,search excerpt (U),2027-01-01
+ssb,https://www.ssb.no/en/energi-og-industri/energi/statistikk/elektrisitetspriser,"energy-intensive industry 46.3 ore/kWh, Q3 2026, excluding taxes",opened (page tool),2027-01-01
+hq_rate,https://hydroquebec.com/business/customer-space/rates/rate-l-industrial-rate-large-power-customers.html,redirected to a restricted page; Quebec power price is assumed,could_not_open,2027-01-01
+hq_release,https://www.regjeringen.no/en/aktuelt/longship-goes-into-operation-a-global-breakthrough-for-carbon-capture-and-storage/id3109272,"Longship release: HTTP 403, not read",could_not_open,2027-01-01
+ab_pool,https://www.albertamsa.ca/assets/Documents/Wholesale-Market-Report-Q4-2025.pdf,2025 average pool price CAD 43.68/MWh,search excerpt (U),2027-01-01
+bison,https://www.eenews.net/articles/project-bison-fails-whats-next-for-the-carbon-removal-megaproject,Wyoming Project Bison dropped for lack of carbon-free power,search excerpt (U),2027-01-01
+haru_oni,https://industrydecarbonization.com/news/hype-and-e-fuels-the-haru-oni-pilot-plant.html,"Patagonia DAC unit announced, reported not built",search excerpt (U),2027-01-01
+norway_planned,https://www.gasworld.com/story/sirona-launches-10000-tonnes-per-annum-dac-plant-in-norway/2250841.article/,Norway projects are planned; no built cost found,search excerpt (U),2027-01-01
+encore,https://assets.publishing.service.gov.uk/media/695cf2d4f41883f4e50ed996/Equinor_ENCORE_GGR_Phase_2_Report_for_publication.pdf,"Equinor demonstrator in England, 180 t/y; below GBP 200 is a claim; not used",opened,2027-01-01
+brooks,https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2024.1394728/pdf,"1 Mt solvent plant: 1.07 Mt/yr best US site, 0.76 mean, 0.28 coldest (43.15 N, 109.55 W); liquor freezes near -2 C and contactors stop",opened by the checker (page tool),2027-01-01
+cold_amine,https://pubs.rsc.org/en/content/articlehtml/2024/ta/d3ta07909k,"amine sorbent uptake 1.88 mmol/g at 0 C, 1.40 at -20 C",search excerpt (U),2027-01-01
+machines_e20,../machines_e20/README.md,first-plant inputs and check value 916,sibling note (N),2027-01-01
+passive_e20,../passive_e20/README.md,"design capital, energy, sorbent ranges",sibling note (N),2027-01-01

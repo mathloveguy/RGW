@@ -1,0 +1,37 @@
+place,design,change_stacked_in_order,usd_per_net_t,ratio
+Iceland,L,as designed,236,0.26
+Iceland,L,equipment at $100 installed per t/yr (capital and upkeep),104,0.11
+Iceland,L,sorbent plus bed $4 a tonne,75.8,0.082
+Iceland,L,electricity 150 kWh a tonne,62.9,0.068
+Iceland,L,heat free,44.8,0.049
+Iceland,L,storage $2 and monitoring $1.9,29.8,0.032
+Iceland,L,equipment down to $60 installed per t/yr,24.3,0.026
+Iceland,L,test: sorbent consumption as dear as in the current-cost plant,426,0.46
+Iceland,L,test: heat bought at $30 per MWh,304,0.33
+Iceland,L,test: equipment twice the central figure,381,0.41
+Iceland,L,only this line remains: capital,101,0.11
+Iceland,L,only this line remains: upkeep and labor,44.2,0.048
+Iceland,L,only this line remains: sorbent or solvent,32.4,0.035
+Iceland,L,only this line remains: electricity,19.4,0.021
+Iceland,L,only this line remains: heat,18.1,0.02
+Iceland,L,only this line remains: storage,16.2,0.018
+Iceland,L,only this line remains: monitoring,2.7,0.0029
+Iceland,L,only this line remains: water,1.62,0.0018
+Kenya,L,as designed,283,0.32
+Kenya,L,equipment at $100 installed per t/yr (capital and upkeep),147,0.16
+Kenya,L,sorbent plus bed $4 a tonne,118,0.13
+Kenya,L,electricity 150 kWh a tonne,92.8,0.1
+Kenya,L,heat free,74.1,0.083
+Kenya,L,storage $2 and monitoring $1.9,50.9,0.057
+Kenya,L,equipment down to $60 installed per t/yr,45.3,0.051
+Kenya,L,test: sorbent consumption as dear as in the current-cost plant,450,0.5
+Kenya,L,test: heat bought at $30 per MWh,351,0.39
+Kenya,L,test: equipment twice the central figure,432,0.48
+Kenya,L,only this line remains: capital,104,0.12
+Kenya,L,only this line remains: upkeep and labor,45.5,0.051
+Kenya,L,only this line remains: sorbent or solvent,33.3,0.037
+Kenya,L,only this line remains: electricity,37.5,0.042
+Kenya,L,only this line remains: heat,18.7,0.021
+Kenya,L,only this line remains: storage,24.4,0.027
+Kenya,L,only this line remains: monitoring,2.7,0.003
+Kenya,L,only this line remains: water,16.7,0.019

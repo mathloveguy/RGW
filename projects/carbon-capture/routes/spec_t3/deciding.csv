@@ -1,0 +1,29 @@
+design,number,case,value
+A,"air permeability, m2",inferred from passive uptake of the whole heap,3.4e-10
+A,,inferred at a vent,1.9e-09
+A,,used if it works,3.0e-10
+A,,"needed for 3 %, all else at floor",1.8e-09
+A,,"needed for 3 %, all else if-it-works",2.1e-07
+A,,"needed for 3 %, holes and power if-it-works, staff and monitoring at floor",5.8e-08
+A,,"missing factor, that / used",192
+A,,"missing factor, that / vent value",30.1
+B,t CO2 per t rock,used at floor,0.566
+B,,used if it works,0.244
+B,,"pure olivine, model, 10 micrometres",0.87
+B,,"needed for 3 %, all else at floor",0.416
+B,,"needed for 3 %, all else if-it-works",2.76
+B,,"needed for 3 %, handling if-it-works, monitoring and overhead at floor",1.16
+B,,"missing factor, that / used",4.77
+B,"handling, $ per t rock",if it works,14.8
+B,,floor,5.98
+B,"handling, $ per t rock","allowed at 3 % and 0.24 t/t, monitoring and overhead at floor, net factor 0.87",3.11
+B,"handling, $ per t rock","allowed at 3 % and 0.57 t/t, monitoring and overhead at floor, net factor 0.87",7.21
+B,"nickel, kg per t CO2","if it works, at 2.2 kg per t rock [U, A]",9.03
+C,"installed plant, $ per yearly t",floor quantities and prices,167
+C,,if it works,778
+C,,Orca [N],3700
+C,,"needed for 3 %, yearly lines at floor",97
+C,,"missing factor, if-it-works / needed",8.01
+C,"yearly lines other than plant, $ per t",if it works,112
+C,,floor,18.1
+C,"uptake, kg per m2 wet net a year",at 5 C before losses,27.8

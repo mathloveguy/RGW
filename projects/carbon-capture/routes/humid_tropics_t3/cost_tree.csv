@@ -1,0 +1,163 @@
+situation,tree,line,col1_current_or_floor,col2_target3pct_or_mature
+singapore,C0 (today as designed),capital,326,9.78
+singapore,C0 (today as designed),"upkeep, labour, tax, chemicals",156,4.69
+singapore,C0 (today as designed),gas,80.8,2.42
+singapore,C0 (today as designed),power,40.3,1.21
+singapore,C0 (today as designed),water,8.79,0.264
+singapore,C0 (today as designed),"compression, transport, storage",70.4,2.11
+singapore,C0 (today as designed),"monitoring, registry",3.5,0.105
+singapore,C0 (today as designed),TOTAL,686,20.6
+singapore,D1 humid-air lime racks (floor / mature),kiln island,53.7,132
+singapore,D1 humid-air lime racks (floor / mature),"trays, racks, roofs",8.59,110
+singapore,D1 humid-air lime racks (floor / mature),gas,53.1,87.5
+singapore,D1 humid-air lime racks (floor / mature),lime make-up,0.478,3.1
+singapore,D1 humid-air lime racks (floor / mature),handling,4.21,13.6
+singapore,D1 humid-air lime racks (floor / mature),"labour, upkeep",18.1,110
+singapore,D1 humid-air lime racks (floor / mature),power,29.5,61.4
+singapore,D1 humid-air lime racks (floor / mature),water,0,0.682
+singapore,D1 humid-air lime racks (floor / mature),"compression, transport, storage",45.1,88.2
+singapore,D1 humid-air lime racks (floor / mature),"monitoring, registry",2.11,4.55
+singapore,"D2 carbonate fill, low-grade steam (floor / mature)",fill and basins,7.51,119
+singapore,"D2 carbonate fill, low-grade steam (floor / mature)","stripper, boiler, compressor",32.2,92.2
+singapore,"D2 carbonate fill, low-grade steam (floor / mature)",heat fuel,7.37,34.1
+singapore,"D2 carbonate fill, low-grade steam (floor / mature)",power,36.8,123
+singapore,"D2 carbonate fill, low-grade steam (floor / mature)","chemicals, catalyst",5.26,22.7
+singapore,"D2 carbonate fill, low-grade steam (floor / mature)",water,2.11,9.09
+singapore,"D2 carbonate fill, low-grade steam (floor / mature)","labour, upkeep",12.7,97.5
+singapore,"D2 carbonate fill, low-grade steam (floor / mature)","compression, transport, storage",36.8,68.2
+singapore,"D2 carbonate fill, low-grade steam (floor / mature)","monitoring, registry",2.11,4.55
+johor,C0 (today as designed),capital,326,9.78
+johor,C0 (today as designed),"upkeep, labour, tax, chemicals",156,4.69
+johor,C0 (today as designed),gas,51.9,1.56
+johor,C0 (today as designed),power,24.6,0.739
+johor,C0 (today as designed),water,4.4,0.132
+johor,C0 (today as designed),"compression, transport, storage",41,1.23
+johor,C0 (today as designed),"monitoring, registry",3.5,0.105
+johor,C0 (today as designed),TOTAL,608,18.2
+johor,D1 humid-air lime racks (floor / mature),kiln island,53.7,132
+johor,D1 humid-air lime racks (floor / mature),"trays, racks, roofs",8.59,110
+johor,D1 humid-air lime racks (floor / mature),gas,26.5,56.2
+johor,D1 humid-air lime racks (floor / mature),lime make-up,0.478,3.1
+johor,D1 humid-air lime racks (floor / mature),handling,4.21,13.6
+johor,D1 humid-air lime racks (floor / mature),"labour, upkeep",18.1,110
+johor,D1 humid-air lime racks (floor / mature),power,16.8,37.5
+johor,D1 humid-air lime racks (floor / mature),water,0,0.341
+johor,D1 humid-air lime racks (floor / mature),"compression, transport, storage",25.8,51.4
+johor,D1 humid-air lime racks (floor / mature),"monitoring, registry",2.11,4.55
+johor,"D2 carbonate fill, low-grade steam (floor / mature)",fill and basins,7.51,119
+johor,"D2 carbonate fill, low-grade steam (floor / mature)","stripper, boiler, compressor",32.2,92.2
+johor,"D2 carbonate fill, low-grade steam (floor / mature)",heat fuel,7.37,34.1
+johor,"D2 carbonate fill, low-grade steam (floor / mature)",power,21.1,75
+johor,"D2 carbonate fill, low-grade steam (floor / mature)","chemicals, catalyst",5.26,22.7
+johor,"D2 carbonate fill, low-grade steam (floor / mature)",water,1.05,4.55
+johor,"D2 carbonate fill, low-grade steam (floor / mature)","labour, upkeep",12.7,97.5
+johor,"D2 carbonate fill, low-grade steam (floor / mature)","compression, transport, storage",21.1,39.8
+johor,"D2 carbonate fill, low-grade steam (floor / mature)","monitoring, registry",2.11,4.55
+nigeria,C0 (today as designed),capital,326,9.78
+nigeria,C0 (today as designed),"upkeep, labour, tax, chemicals",156,4.69
+nigeria,C0 (today as designed),gas,14.4,0.433
+nigeria,C0 (today as designed),power,20.2,0.605
+nigeria,C0 (today as designed),water,4.4,0.132
+nigeria,C0 (today as designed),"compression, transport, storage",41,1.23
+nigeria,C0 (today as designed),"monitoring, registry",3.5,0.105
+nigeria,C0 (today as designed),TOTAL,566,17
+nigeria,D1 humid-air lime racks (floor / mature),kiln island,53.7,132
+nigeria,D1 humid-air lime racks (floor / mature),"trays, racks, roofs",8.59,110
+nigeria,D1 humid-air lime racks (floor / mature),gas,9.15,15.6
+nigeria,D1 humid-air lime racks (floor / mature),lime make-up,0.478,3.1
+nigeria,D1 humid-air lime racks (floor / mature),handling,4.21,13.6
+nigeria,D1 humid-air lime racks (floor / mature),"labour, upkeep",18.1,110
+nigeria,D1 humid-air lime racks (floor / mature),power,12.6,30.7
+nigeria,D1 humid-air lime racks (floor / mature),water,0,0.341
+nigeria,D1 humid-air lime racks (floor / mature),"compression, transport, storage",19.3,51.4
+nigeria,D1 humid-air lime racks (floor / mature),"monitoring, registry",2.11,4.55
+nigeria,"D2 carbonate fill, low-grade steam (floor / mature)",fill and basins,7.51,119
+nigeria,"D2 carbonate fill, low-grade steam (floor / mature)","stripper, boiler, compressor",32.2,92.2
+nigeria,"D2 carbonate fill, low-grade steam (floor / mature)",heat fuel,7.37,17
+nigeria,"D2 carbonate fill, low-grade steam (floor / mature)",power,15.8,61.4
+nigeria,"D2 carbonate fill, low-grade steam (floor / mature)","chemicals, catalyst",5.26,22.7
+nigeria,"D2 carbonate fill, low-grade steam (floor / mature)",water,1.05,4.55
+nigeria,"D2 carbonate fill, low-grade steam (floor / mature)","labour, upkeep",12.7,97.5
+nigeria,"D2 carbonate fill, low-grade steam (floor / mature)","compression, transport, storage",15.8,39.8
+nigeria,"D2 carbonate fill, low-grade steam (floor / mature)","monitoring, registry",2.11,4.55
+ghana,C0 (today as designed),capital,326,9.78
+ghana,C0 (today as designed),"upkeep, labour, tax, chemicals",156,4.69
+ghana,C0 (today as designed),gas,42.1,1.26
+ghana,C0 (today as designed),power,26.9,0.806
+ghana,C0 (today as designed),water,5.28,0.158
+ghana,C0 (today as designed),"compression, transport, storage",46.9,1.41
+ghana,C0 (today as designed),"monitoring, registry",3.5,0.105
+ghana,C0 (today as designed),TOTAL,607,18.2
+ghana,D1 humid-air lime racks (floor / mature),kiln island,53.7,132
+ghana,D1 humid-air lime racks (floor / mature),"trays, racks, roofs",8.59,110
+ghana,D1 humid-air lime racks (floor / mature),gas,26.5,45.6
+ghana,D1 humid-air lime racks (floor / mature),lime make-up,0.478,3.1
+ghana,D1 humid-air lime racks (floor / mature),handling,4.21,13.6
+ghana,D1 humid-air lime racks (floor / mature),"labour, upkeep",18.1,110
+ghana,D1 humid-air lime racks (floor / mature),power,18.9,40.9
+ghana,D1 humid-air lime racks (floor / mature),water,0,0.409
+ghana,D1 humid-air lime racks (floor / mature),"compression, transport, storage",25.8,58.8
+ghana,D1 humid-air lime racks (floor / mature),"monitoring, registry",2.11,4.55
+ghana,"D2 carbonate fill, low-grade steam (floor / mature)",fill and basins,7.51,119
+ghana,"D2 carbonate fill, low-grade steam (floor / mature)","stripper, boiler, compressor",32.2,92.2
+ghana,"D2 carbonate fill, low-grade steam (floor / mature)",heat fuel,7.37,34.1
+ghana,"D2 carbonate fill, low-grade steam (floor / mature)",power,23.7,81.8
+ghana,"D2 carbonate fill, low-grade steam (floor / mature)","chemicals, catalyst",5.26,22.7
+ghana,"D2 carbonate fill, low-grade steam (floor / mature)",water,1.05,5.45
+ghana,"D2 carbonate fill, low-grade steam (floor / mature)","labour, upkeep",12.7,97.5
+ghana,"D2 carbonate fill, low-grade steam (floor / mature)","compression, transport, storage",21.1,45.5
+ghana,"D2 carbonate fill, low-grade steam (floor / mature)","monitoring, registry",2.11,4.55
+bahia,C0 (today as designed),capital,326,9.78
+bahia,C0 (today as designed),"upkeep, labour, tax, chemicals",156,4.69
+bahia,C0 (today as designed),gas,63.5,1.9
+bahia,C0 (today as designed),power,17.9,0.537
+bahia,C0 (today as designed),water,3.52,0.106
+bahia,C0 (today as designed),"compression, transport, storage",32.8,0.985
+bahia,C0 (today as designed),"monitoring, registry",3.5,0.105
+bahia,C0 (today as designed),TOTAL,604,18.1
+bahia,D1 humid-air lime racks (floor / mature),kiln island,53.7,132
+bahia,D1 humid-air lime racks (floor / mature),"trays, racks, roofs",8.59,110
+bahia,D1 humid-air lime racks (floor / mature),gas,35.4,68.8
+bahia,D1 humid-air lime racks (floor / mature),lime make-up,0.478,3.1
+bahia,D1 humid-air lime racks (floor / mature),handling,4.21,13.6
+bahia,D1 humid-air lime racks (floor / mature),"labour, upkeep",18.1,110
+bahia,D1 humid-air lime racks (floor / mature),power,10.5,27.3
+bahia,D1 humid-air lime racks (floor / mature),water,0,0.273
+bahia,D1 humid-air lime racks (floor / mature),"compression, transport, storage",19.3,41.1
+bahia,D1 humid-air lime racks (floor / mature),"monitoring, registry",2.11,4.55
+bahia,"D2 carbonate fill, low-grade steam (floor / mature)",fill and basins,7.51,119
+bahia,"D2 carbonate fill, low-grade steam (floor / mature)","stripper, boiler, compressor",32.2,92.2
+bahia,"D2 carbonate fill, low-grade steam (floor / mature)",heat fuel,7.37,34.1
+bahia,"D2 carbonate fill, low-grade steam (floor / mature)",power,13.2,54.5
+bahia,"D2 carbonate fill, low-grade steam (floor / mature)","chemicals, catalyst",5.26,22.7
+bahia,"D2 carbonate fill, low-grade steam (floor / mature)",water,0.842,3.64
+bahia,"D2 carbonate fill, low-grade steam (floor / mature)","labour, upkeep",12.7,97.5
+bahia,"D2 carbonate fill, low-grade steam (floor / mature)","compression, transport, storage",15.8,31.8
+bahia,"D2 carbonate fill, low-grade steam (floor / mature)","monitoring, registry",2.11,4.55
+java,C0 (today as designed),capital,326,9.78
+java,C0 (today as designed),"upkeep, labour, tax, chemicals",156,4.69
+java,C0 (today as designed),gas,54.8,1.64
+java,C0 (today as designed),power,16.8,0.504
+java,C0 (today as designed),water,3.52,0.106
+java,C0 (today as designed),"compression, transport, storage",35.2,1.06
+java,C0 (today as designed),"monitoring, registry",3.5,0.105
+java,C0 (today as designed),TOTAL,596,17.9
+java,D1 humid-air lime racks (floor / mature),kiln island,53.7,132
+java,D1 humid-air lime racks (floor / mature),"trays, racks, roofs",8.59,110
+java,D1 humid-air lime racks (floor / mature),gas,27.4,59.4
+java,D1 humid-air lime racks (floor / mature),lime make-up,0.478,3.1
+java,D1 humid-air lime racks (floor / mature),handling,4.21,13.6
+java,D1 humid-air lime racks (floor / mature),"labour, upkeep",18.1,110
+java,D1 humid-air lime racks (floor / mature),power,11.6,25.6
+java,D1 humid-air lime racks (floor / mature),water,0,0.273
+java,D1 humid-air lime racks (floor / mature),"compression, transport, storage",19.3,44.1
+java,D1 humid-air lime racks (floor / mature),"monitoring, registry",2.11,4.55
+java,"D2 carbonate fill, low-grade steam (floor / mature)",fill and basins,7.51,119
+java,"D2 carbonate fill, low-grade steam (floor / mature)","stripper, boiler, compressor",32.2,92.2
+java,"D2 carbonate fill, low-grade steam (floor / mature)",heat fuel,7.37,34.1
+java,"D2 carbonate fill, low-grade steam (floor / mature)",power,14.5,51.1
+java,"D2 carbonate fill, low-grade steam (floor / mature)","chemicals, catalyst",5.26,22.7
+java,"D2 carbonate fill, low-grade steam (floor / mature)",water,0.842,3.64
+java,"D2 carbonate fill, low-grade steam (floor / mature)","labour, upkeep",12.7,97.5
+java,"D2 carbonate fill, low-grade steam (floor / mature)","compression, transport, storage",15.8,34.1
+java,"D2 carbonate fill, low-grade steam (floor / mature)","monitoring, registry",2.11,4.55

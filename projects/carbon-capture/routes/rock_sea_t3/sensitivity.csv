@@ -1,0 +1,19 @@
+place,design,case,usd_per_net_t,pct_of_C0
+Norway,dunite sand in the breaking zone,grain in moving sand 1.00 of the time (or that share of the beach rate),74.2,9.3
+Norway,dunite sand in the breaking zone,grain in moving sand 0.50 of the time (or that share of the beach rate),109,14
+Norway,dunite sand in the breaking zone,grain in moving sand 0.25 of the time (or that share of the beach rate),184,23
+Norway,dunite sand in the breaking zone,grain in moving sand 0.10 of the time (or that share of the beach rate),434,54
+Norway,dunite sand in the breaking zone,grain in moving sand 0.02 of the time (or that share of the beach rate),3410,430
+Oman,fine rock spread thin on an open shelf,"field factor 1.00, grain size kept",121,21
+Oman,fine rock spread thin on an open shelf,"field factor 0.40, grain size kept",152,27
+Oman,fine rock spread thin on an open shelf,"field factor 0.20, grain size kept",201,35
+Oman,fine rock spread thin on an open shelf,"field factor 0.10, grain size kept",304,53
+Oman,fine rock spread thin on an open shelf,"field factor 0.05, grain size kept",552,96
+Norway,fine rock spread thin on an open shelf,"field factor 0.20, grain size kept",143,18
+Norway,fine rock spread thin on an open shelf,"field factor 0.08, grain size kept",268,33
+Philippines,fine rock spread thin on an open shelf,"field factor 0.20, grain size kept",132,22
+Philippines,fine rock spread thin on an open shelf,"field factor 0.08, grain size kept",236,39
+Oman,fine rock spread thin on an open shelf,10 micrometres,154,27
+Oman,fine rock spread thin on an open shelf,waiting not charged,98.4,17
+Norway,dunite sand in the breaking zone,waiting not charged,43.3,5.4
+Norway,dunite sand in the breaking zone,measuring $0.5M a year instead of $3M,66.1,8.3

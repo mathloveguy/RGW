@@ -1,0 +1,13 @@
+Design stated before any computation (mineral_t3, 2027-01-01, 21:30 KST).
+Free things first: rock someone else already crushes; land already disturbed; wind and rain.
+T  tailings (Mount Keith type, assumed working): no haul, no crushing, no new land. The mine's own spigots lay
+   thinner, rotated lifts; a light autonomous low-ground-pressure rover makes few passes on drained beaches;
+   area CO2 flux towers and a few cores; one pooled monitoring programme.
+P  peridotite (Hajar, Oman): crushed fines that already exist as quarry waste (existence assumed, not found),
+   moved at most 10 km, laid thin on gravel plain, turned rarely. Untouched outcrop is not an option (rate).
+L  lime or magnesia looping (Tracy, California type): magnesia instead of lime (less heat), ground beds without
+   fans, wetted; calciner on curtailed solar or cheap gas; existing wells.
+B  basalt on farmland (Brazil, InPlanet type): quarry waste fines within 20-40 km, spread with the farmer's
+   liming pass, warm wet climate, model-plus-measurement quantification pooled over many farms.
+Rate limits named before computing: T, CO2 supply through the surface and brucite content (2.5 %: 19 kg CO2/t);
+P and B, dissolution of the silicate (share of rock that reacts); L, heat per tonne and bed uptake.

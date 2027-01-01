@@ -1,0 +1,37 @@
+situation,place,line,current_usd_per_net_t,target_3pct_line
+oman,"Oman, Hajar peridotite",capital,326,9.77
+oman,"Oman, Hajar peridotite","upkeep, labour, tax, chemicals",156,4.69
+oman,"Oman, Hajar peridotite",gas,20.2,0.605
+oman,"Oman, Hajar peridotite",power,12.8,0.383
+oman,"Oman, Hajar peridotite",water,19.8,0.593
+oman,"Oman, Hajar peridotite","compression, transport, storage",35.1,1.05
+oman,"Oman, Hajar peridotite","monitoring, registry",3.5,0.105
+oman,"Oman, Hajar peridotite",TOTAL (C0 as designed),573,17.2
+oman,"Oman, Hajar peridotite","TOTAL, every input at low end",304,9.11
+gulf,"Arabian Gulf coast (Saudi Arabia, Emirates)",capital,326,9.77
+gulf,"Arabian Gulf coast (Saudi Arabia, Emirates)","upkeep, labour, tax, chemicals",156,4.69
+gulf,"Arabian Gulf coast (Saudi Arabia, Emirates)",gas,14.4,0.432
+gulf,"Arabian Gulf coast (Saudi Arabia, Emirates)",power,10.7,0.32
+gulf,"Arabian Gulf coast (Saudi Arabia, Emirates)",water,10.5,0.316
+gulf,"Arabian Gulf coast (Saudi Arabia, Emirates)","compression, transport, storage",28.1,0.843
+gulf,"Arabian Gulf coast (Saudi Arabia, Emirates)","monitoring, registry",3.5,0.105
+gulf,"Arabian Gulf coast (Saudi Arabia, Emirates)",TOTAL (C0 as designed),549,16.5
+gulf,"Arabian Gulf coast (Saudi Arabia, Emirates)","TOTAL, every input at low end",291,8.72
+atacama,"Atacama, Chile",capital,326,9.77
+atacama,"Atacama, Chile","upkeep, labour, tax, chemicals",156,4.69
+atacama,"Atacama, Chile",gas,63.4,1.9
+atacama,"Atacama, Chile",power,13.8,0.415
+atacama,"Atacama, Chile",water,32.9,0.988
+atacama,"Atacama, Chile","compression, transport, storage",52.7,1.58
+atacama,"Atacama, Chile","monitoring, registry",3.5,0.105
+atacama,"Atacama, Chile",TOTAL (C0 as designed),648,19.5
+atacama,"Atacama, Chile","TOTAL, every input at low end",350,10.5
+australia,Inland Australia (Moomba; Mount Keith tailings),capital,326,9.77
+australia,Inland Australia (Moomba; Mount Keith tailings),"upkeep, labour, tax, chemicals",156,4.69
+australia,Inland Australia (Moomba; Mount Keith tailings),gas,46.1,1.38
+australia,Inland Australia (Moomba; Mount Keith tailings),power,16,0.479
+australia,Inland Australia (Moomba; Mount Keith tailings),water,24.7,0.741
+australia,Inland Australia (Moomba; Mount Keith tailings),"compression, transport, storage",35.1,1.05
+australia,Inland Australia (Moomba; Mount Keith tailings),"monitoring, registry",3.5,0.105
+australia,Inland Australia (Moomba; Mount Keith tailings),TOTAL (C0 as designed),607,18.2
+australia,Inland Australia (Moomba; Mount Keith tailings),"TOTAL, every input at low end",329,9.87

@@ -1,0 +1,32 @@
+case,what_changes,C0_now,C0_if_low_end_or_alternative,C0_if_high_end,target_then_low,target_then_high
+STRATOS,built cost,616,564,671,16.9,20.1
+STRATOS,upkeep share,616,592,641,17.8,19.2
+STRATOS,designed output,616,591,640,17.7,19.2
+STRATOS,gas and power price,616,610,623,18.3,18.7
+STRATOS,storage,616,609,623,18.3,18.7
+STRATOS,staff and wages,616,604,632,18.1,18.9
+Orca,built cost,1380,1310,1440,39.3,43.2
+Orca,sorbent use and price,1380,1240,1600,37.1,48.1
+Orca,staff and wages,1380,1230,1560,36.9,46.7
+Orca,energy price,1380,1360,1390,40.8,41.8
+Orca,energy use,1380,1360,1390,40.8,41.7
+Orca,net output,1380,1330,1440,39.8,43.1
+Gulf model,built cost,623,571,678,17.1,20.3
+Gulf model,gas and power price,623,617,630,18.5,18.9
+Gulf model,weather (capture factor),623,600,645,18,19.3
+"Sorbent plant, Louisiana",weather (capture factor),1290,1270,1310,38.2,39.3
+"Sorbent plant, Louisiana",storage,1290,1270,1320,38,39.6
+"Sorbent plant, Louisiana",built cost,1290,1180,1440,35.3,43.1
+"Sorbent plant, Louisiana",sorbent use and price,1290,1140,1520,34.2,45.7
+STRATOS,capital charge 5 % a year,617,497,,14.9,
+Orca,capital charge 5 % a year,1370,1230,,36.9,
+STRATOS,capital charge 12.5 % a year,617,855,,25.7,
+Orca,capital charge 12.5 % a year,1370,1670,,50,
+STRATOS,it reaches only half its nameplate,617,1060,,31.9,
+STRATOS,wells outside the $1.8bn,617,631,,18.9,
+Orca,measured energy use of Mammoth (5-6 MWh/t),1370,1450,,43.6,
+Orca,sorbent use 7.5-14 kg/t (early plants),1370,1580,,47.3,
+Orca,"no site staff at all (they are judged, not documented)",1370,977,,29.3,
+Halifax,study's first model at the same size,484,1000,,30,
+Midwest basalt,true uptake one third of the certified,575,1350,,40.6,
+Tuas,grid power instead of clean power,1890,25600,,767,

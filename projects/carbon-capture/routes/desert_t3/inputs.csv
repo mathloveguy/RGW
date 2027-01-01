@@ -1,0 +1,159 @@
+design,situation,input,best,mode,worst
+D1 sun-fired stone loop,oman,gj,2.8,5.0,7.0
+D1 sun-fired stone loop,oman,rec,0.7,0.5,0.35
+D1 sun-fired stone loop,oman,mir,80,150,250
+D1 sun-fired stone loop,oman,calc,60,200,500
+D1 sun-fired stone loop,oman,upt,160,10,2
+D1 sun-fired stone loop,oman,mass,25,76,163
+D1 sun-fired stone loop,oman,first,10,30,60
+D1 sun-fired stone loop,oman,bed,2,8,25
+D1 sun-fired stone loop,oman,hand,3,10,25
+D1 sun-fired stone loop,oman,loss,0.03,0.08,0.2
+D1 sun-fired stone loop,oman,stone,20,80,200
+D1 sun-fired stone loop,oman,wat,0.5,3.0,10.0
+D1 sun-fired stone loop,oman,wp,0.8,2.0,4.0
+D1 sun-fired stone loop,oman,crew,2,8,20
+D1 sun-fired stone loop,oman,up,0.02,0.035,0.05
+D1 sun-fired stone loop,oman,mwh,0.12,0.25,0.4
+D1 sun-fired stone loop,oman,pw,10,20,35
+D1 sun-fired stone loop,oman,store,12,30,60
+D1 sun-fired stone loop,oman,mrv,2,4,10
+D1 sun-fired stone loop,oman,nf,0.96,0.92,0.82
+D1 sun-fired stone loop,oman,own,1.1,1.25,1.4
+D1 sun-fired stone loop,oman,u,0.92,0.8,0.45
+D1 sun-fired stone loop,gulf,gj,2.8,5.0,7.0
+D1 sun-fired stone loop,gulf,rec,0.7,0.5,0.35
+D1 sun-fired stone loop,gulf,mir,80,150,250
+D1 sun-fired stone loop,gulf,calc,60,200,500
+D1 sun-fired stone loop,gulf,upt,160,15,2
+D1 sun-fired stone loop,gulf,mass,25,76,163
+D1 sun-fired stone loop,gulf,first,10,30,60
+D1 sun-fired stone loop,gulf,bed,2,8,25
+D1 sun-fired stone loop,gulf,hand,3,10,25
+D1 sun-fired stone loop,gulf,loss,0.03,0.08,0.2
+D1 sun-fired stone loop,gulf,stone,20,80,200
+D1 sun-fired stone loop,gulf,wat,0.5,3.0,10.0
+D1 sun-fired stone loop,gulf,wp,0.6,1.2,2.5
+D1 sun-fired stone loop,gulf,crew,2,8,20
+D1 sun-fired stone loop,gulf,up,0.02,0.035,0.05
+D1 sun-fired stone loop,gulf,mwh,0.12,0.25,0.4
+D1 sun-fired stone loop,gulf,pw,10,20,35
+D1 sun-fired stone loop,gulf,store,12,24,35
+D1 sun-fired stone loop,gulf,mrv,2,4,10
+D1 sun-fired stone loop,gulf,nf,0.96,0.92,0.82
+D1 sun-fired stone loop,gulf,own,1.1,1.25,1.4
+D1 sun-fired stone loop,gulf,u,0.92,0.8,0.45
+D1 sun-fired stone loop,atacama,gj,2.8,5.0,7.0
+D1 sun-fired stone loop,atacama,rec,0.7,0.5,0.35
+D1 sun-fired stone loop,atacama,mir,80,150,250
+D1 sun-fired stone loop,atacama,calc,60,200,500
+D1 sun-fired stone loop,atacama,upt,160,10,2
+D1 sun-fired stone loop,atacama,mass,25,76,163
+D1 sun-fired stone loop,atacama,first,10,30,60
+D1 sun-fired stone loop,atacama,bed,2,8,25
+D1 sun-fired stone loop,atacama,hand,3,10,25
+D1 sun-fired stone loop,atacama,loss,0.03,0.08,0.2
+D1 sun-fired stone loop,atacama,stone,20,80,200
+D1 sun-fired stone loop,atacama,wat,0.5,3.0,10.0
+D1 sun-fired stone loop,atacama,wp,1.5,3.0,6.0
+D1 sun-fired stone loop,atacama,crew,2,8,20
+D1 sun-fired stone loop,atacama,up,0.02,0.035,0.05
+D1 sun-fired stone loop,atacama,mwh,0.12,0.25,0.4
+D1 sun-fired stone loop,atacama,pw,10,20,35
+D1 sun-fired stone loop,atacama,store,20,45,90
+D1 sun-fired stone loop,atacama,mrv,2,4,10
+D1 sun-fired stone loop,atacama,nf,0.96,0.92,0.82
+D1 sun-fired stone loop,atacama,own,1.1,1.25,1.4
+D1 sun-fired stone loop,atacama,u,0.92,0.8,0.45
+D1 sun-fired stone loop,australia,gj,2.8,5.0,7.0
+D1 sun-fired stone loop,australia,rec,0.7,0.5,0.35
+D1 sun-fired stone loop,australia,mir,80,150,250
+D1 sun-fired stone loop,australia,calc,60,200,500
+D1 sun-fired stone loop,australia,upt,160,10,2
+D1 sun-fired stone loop,australia,mass,25,76,163
+D1 sun-fired stone loop,australia,first,10,30,60
+D1 sun-fired stone loop,australia,bed,2,8,25
+D1 sun-fired stone loop,australia,hand,3,10,25
+D1 sun-fired stone loop,australia,loss,0.03,0.08,0.2
+D1 sun-fired stone loop,australia,stone,20,80,200
+D1 sun-fired stone loop,australia,wat,0.5,3.0,10.0
+D1 sun-fired stone loop,australia,wp,1.0,2.5,5.0
+D1 sun-fired stone loop,australia,crew,2,8,20
+D1 sun-fired stone loop,australia,up,0.02,0.035,0.05
+D1 sun-fired stone loop,australia,mwh,0.12,0.25,0.4
+D1 sun-fired stone loop,australia,pw,10,20,35
+D1 sun-fired stone loop,australia,store,20,30,45
+D1 sun-fired stone loop,australia,mrv,2,4,10
+D1 sun-fired stone loop,australia,nf,0.96,0.92,0.82
+D1 sun-fired stone loop,australia,own,1.1,1.25,1.4
+D1 sun-fired stone loop,australia,u,0.92,0.8,0.45
+D2 wet-release sheets into rock,oman,sheet,80,800,1660
+D2 wet-release sheets into rock,oman,rel,100,300,600
+D2 wet-release sheets into rock,oman,humid,1.0,1.0,1.4
+D2 wet-release sheets into rock,oman,resin,5.5,40,119
+D2 wet-release sheets into rock,oman,wat,2,10,40
+D2 wet-release sheets into rock,oman,wp,0.8,2.0,4.0
+D2 wet-release sheets into rock,oman,mwh,0.35,0.55,0.9
+D2 wet-release sheets into rock,oman,pw,10,20,35
+D2 wet-release sheets into rock,oman,crew,3,10,25
+D2 wet-release sheets into rock,oman,up,0.02,0.04,0.055
+D2 wet-release sheets into rock,oman,store,12,30,60
+D2 wet-release sheets into rock,oman,mrv,2,4,10
+D2 wet-release sheets into rock,oman,nf,0.95,0.9,0.8
+D2 wet-release sheets into rock,oman,own,1.1,1.25,1.4
+D2 wet-release sheets into rock,oman,u,0.9,0.7,0.35
+D2 wet-release sheets into rock,gulf,sheet,80,800,1660
+D2 wet-release sheets into rock,gulf,rel,100,300,600
+D2 wet-release sheets into rock,gulf,humid,1.2,1.8,2.5
+D2 wet-release sheets into rock,gulf,resin,5.5,40,119
+D2 wet-release sheets into rock,gulf,wat,2,10,40
+D2 wet-release sheets into rock,gulf,wp,0.6,1.2,2.5
+D2 wet-release sheets into rock,gulf,mwh,0.35,0.55,0.9
+D2 wet-release sheets into rock,gulf,pw,10,20,35
+D2 wet-release sheets into rock,gulf,crew,3,10,25
+D2 wet-release sheets into rock,gulf,up,0.02,0.04,0.055
+D2 wet-release sheets into rock,gulf,store,12,24,35
+D2 wet-release sheets into rock,gulf,mrv,2,4,10
+D2 wet-release sheets into rock,gulf,nf,0.95,0.9,0.8
+D2 wet-release sheets into rock,gulf,own,1.1,1.25,1.4
+D2 wet-release sheets into rock,gulf,u,0.9,0.7,0.35
+D2 wet-release sheets into rock,atacama,sheet,80,800,1660
+D2 wet-release sheets into rock,atacama,rel,100,300,600
+D2 wet-release sheets into rock,atacama,humid,1.0,1.0,1.4
+D2 wet-release sheets into rock,atacama,resin,5.5,40,119
+D2 wet-release sheets into rock,atacama,wat,2,10,40
+D2 wet-release sheets into rock,atacama,wp,1.5,3.0,6.0
+D2 wet-release sheets into rock,atacama,mwh,0.35,0.55,0.9
+D2 wet-release sheets into rock,atacama,pw,10,20,35
+D2 wet-release sheets into rock,atacama,crew,3,10,25
+D2 wet-release sheets into rock,atacama,up,0.02,0.04,0.055
+D2 wet-release sheets into rock,atacama,store,20,45,90
+D2 wet-release sheets into rock,atacama,mrv,2,4,10
+D2 wet-release sheets into rock,atacama,nf,0.95,0.9,0.8
+D2 wet-release sheets into rock,atacama,own,1.1,1.25,1.4
+D2 wet-release sheets into rock,atacama,u,0.9,0.7,0.35
+D2 wet-release sheets into rock,australia,sheet,80,800,1660
+D2 wet-release sheets into rock,australia,rel,100,300,600
+D2 wet-release sheets into rock,australia,humid,1.0,1.0,1.4
+D2 wet-release sheets into rock,australia,resin,5.5,40,119
+D2 wet-release sheets into rock,australia,wat,2,10,40
+D2 wet-release sheets into rock,australia,wp,1.0,2.5,5.0
+D2 wet-release sheets into rock,australia,mwh,0.35,0.55,0.9
+D2 wet-release sheets into rock,australia,pw,10,20,35
+D2 wet-release sheets into rock,australia,crew,3,10,25
+D2 wet-release sheets into rock,australia,up,0.02,0.04,0.055
+D2 wet-release sheets into rock,australia,store,20,30,45
+D2 wet-release sheets into rock,australia,mrv,2,4,10
+D2 wet-release sheets into rock,australia,nf,0.95,0.9,0.8
+D2 wet-release sheets into rock,australia,own,1.1,1.25,1.4
+D2 wet-release sheets into rock,australia,u,0.9,0.7,0.35
+D3 one-way ground peridotite,oman,quarry,4,8,15
+D3 one-way ground peridotite,oman,kwh,15,30,60
+D3 one-way ground peridotite,oman,pw,10,20,35
+D3 one-way ground peridotite,oman,mill,1,4,10
+D3 one-way ground peridotite,oman,tend,1,3,8
+D3 one-way ground peridotite,oman,upt,0.4,0.08,0.01
+D3 one-way ground peridotite,oman,wait,1.1,1.5,2.1
+D3 one-way ground peridotite,oman,mrv,3,15,60
+D3 one-way ground peridotite,oman,nf,0.95,0.88,0.7
+D3 one-way ground peridotite,oman,own,1.1,1.25,1.4

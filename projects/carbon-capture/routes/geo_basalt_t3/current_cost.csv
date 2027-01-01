@@ -1,0 +1,10 @@
+plant,case,capital,upkeep and labor,sorbent or solvent,electricity,heat,storage,monitoring,water,total_usd_per_net_t,three_percent,basis
+"Orca, Hellisheidi",low,331,119,134,20,13.3,6.67,3,0,627,18.8,built plant: capital and capacity as stated by the operator
+"Orca, Hellisheidi",mid,414,198,223,34.5,30,13.3,6,0,919,27.6,built plant: capital and capacity as stated by the operator
+"Orca, Hellisheidi",high,496,298,335,52,50,33.3,12,0,1280,38.3,built plant: capital and capacity as stated by the operator
+"Mammoth, Hellisheidi",low,406,146,164,24.5,16.4,8.18,3,0,768,23,built in part: 12 of 72 units in 2025; full-build design
+"Mammoth, Hellisheidi",mid,812,389,274,42.3,36.8,16.4,6,0,1580,47.3,built in part: 12 of 72 units in 2025; full-build design
+"Mammoth, Hellisheidi",high,1220,730,411,63.8,61.4,40.9,12,0,2540,76.1,built in part: 12 of 72 units in 2025; full-build design
+"Kenya first plant, 36,000 t/y",low,167,60,121,36,12,30,3,0,428,12.9,study's first-plant model at design output; no plant built
+"Kenya first plant, 36,000 t/y",mid,389,187,201,51.8,27,36,6,0,898,26.9,study's first-plant model at design output; no plant built
+"Kenya first plant, 36,000 t/y",high,923,553,301,93.6,45,72,12,0,2000,60,study's first-plant model at design output; no plant built

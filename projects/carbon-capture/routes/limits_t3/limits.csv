@@ -1,0 +1,64 @@
+line,unit,physical_floor,best_mature_analogue,todays_plant,source_and_tag
+"air to handle, half captured",million m3/t,2.65,,STRATOS design about three quarters captured,"D; 420 ppm, 25 C"
+air to handle,t air per t CO2,3130,,,D
+"air flow, all year",m3/s per t/y,0.0839,,,D
+"fan work at 5 / 25 / 100 Pa, 65 % efficient",kWh/t,5.66 / 28.3 / 113,"farm tunnel fans, 20 cfm/W at 25 Pa: 77.9",about 72,D; wattagnet (U); passive_e20 (N)
+"fans only, installed",$ per t/y,none,25.2 (farm tunnel fans),,auburn (S) x 1.8 age x 1.5 installation (A)
+complete cooling tower moving the same air,$ per t/y,none,192 = $20.2/t,contactor about 950 (STRATOS capital at the model's split),epa_tower (U excerpt); L/G = 1 from doe_tip (S)
+greenhouse pad equipment for the same air,$ per t/y,none,14.7,,"aces (S); equipment price, life 5-8 years (U)"
+wind 5 m/s: pressure available; energy flux; opening needed at 0.4 x wind speed,Pa; W/m2; m2 per t/y,14.8; 74.0; 0.0419,,,D; 0.4 is A
+wind 8 m/s: pressure available; energy flux; opening needed at 0.4 x wind speed,Pa; W/m2; m2 per t/y,37.9; 303; 0.0262,,,D; 0.4 is A
+wind 10 m/s: pressure available; energy flux; opening needed at 0.4 x wind speed,Pa; W/m2; m2 per t/y,59.2; 592; 0.0210,,,D; 0.4 is A
+"natural draft, 100 m tower, air 10 C warmer",Pa; GJ heat/t,37.7; 31.5,"power-station tower: heat is free, tower is not",,D
+"downdraft by evaporation, 10 C cooling",t water/t,12.9,,,D
+"air already moved: large power-station tower, 26,000 m3/s, half captured",t CO2/y,310000,,saves fans and part of the shell only,"D on U, ambiguous excerpt"
+"air already moved: 100 MW data centre, 130 cfm/kW, half captured",t CO2/y,73100,,saves fans and part of the shell only,D on schneider (U excerpt)
+"air already moved: coal-mine fan, 118 m3/s, half captured",t CO2/y,1410,,saves fans and part of the shell only,"D on N, U"
+"air already moved: building, 10 m3/s, half captured",t CO2/y,119,,saves fans and part of the shell only,D on A
+most CO2 a surface can take: 10 mm/s air-side limit,kg/m2/y,238,,,"D; 10 mm/s is A, rough outdoor ground reaches a few"
+"strong hydroxide film, 1.3 mm/s",kg/m2/y,31.0,,,D on N
+"best passive tailings measured (Woodsreef, higher of two rates)",kg/m2/y,4.88,,,woodsreef (U excerpt)
+"cost of surface: tower fill, 210 m2/m3",$/m2,,0.476,,$44-100/m3 marketplace (U)
+"cost of surface: crushed rock heap, 5 cm, 72 m2/m3",$/m2,,0.411,,$18.5/t crushed stone (U excerpt of USGS)
+"cost of surface: lined, graded ground (heap-leach pad, US low)",$/m2,,29.1,,leach pad study Table 1 (S)
+cost of surface: unlined stirred pond (algae farm),$/m2,,5.44,,"nrel_algae $34,000/ha, 2009 (U excerpt)"
+"cost of surface: field pass, farm rate",$/m2,,0.00465,,minerals (N)
+structure: hydroxide film on tower fill,$ per t/y,,20.5 = $2.16/t,,D
+structure: hydroxide film on lined ground,$ per t/y,,938 = $99.0/t,,D
+structure: best measured tailings rate on lined ground,$ per t/y,,5960 = $629/t,,D
+soda once through (to bicarbonate),$/t CO2,361,,,"cycle (N, USGS)"
+"caustic soda once through, 0.8 mol/mol",$/t CO2,454,,,passive_e20 (N)
+quicklime once through (its own kiln CO2 ignored),$/t CO2,331,,,"cycle (N, USGS)"
+"olivine rock to carbonate, 85 % grade, full reaction, crushed-stone price",$/t CO2,34.8,,,D on U
+the same rock at large-mine haul cost,$/t CO2,3.08,,,minerals (N)
+"fine grinding of that rock to 10 micrometres, $35/MWh",$/t CO2,4.14,,,"Bond law, index 22.1 (U excerpt); power only"
+"amine or resin in use, 1 mol/kg a cycle, 8 cycles a day",kg per t/y,8.65,,,D on A
+"its replacement, 3 years, $27/kg",$/t,77.8,,7.5 kg/t x $27 = 203,"D on N, A"
+"its replacement, 3 years, $5/kg",$/t,14.4,,,"D on N, A"
+"its replacement, 10 years, $5/kg",$/t,4.32,,,"D on N, A"
+reversible separation; compression to 150 atm,kWh/t,126; 78.4,,"separation alone about 2,500 by the House rule (400 kJ/mol)",D; house (S abstract)
+second-law efficiency of mature separations,%,100,oxygen from air 19-23; seawater desalination 25-33; distillation 11; absorption and stripping 50,House rule: 5.01,"tse, aip (S); cussler (U excerpt); D"
+least heat at 80 C for separation,GJ/t,2.92,,,"D, Carnot"
+least heat at 100 C for separation,GJ/t,2.26,,,"D, Carnot"
+least heat at 150 C for separation,GJ/t,1.54,,,"D, Carnot"
+least heat at 300 C for separation,GJ/t,0.949,,,"D, Carnot"
+least heat at 900 C for separation,GJ/t,0.610,,,"D, Carnot"
+heat to split limestone,GJ/t,4.04,5.25 (design),,D; passive_e20 (N)
+kiln gas at $1.09/GJ (Waha 2025 average),$/t,4.41,5.72,,waha (S); N
+kiln gas at $3.5/GJ (design price),$/t,14.2,18.4,,waha (S); N
+power at $10.4/MWh (record Saudi solar): reversible; at 25 % separation and real compression,$/t,2.13,6.23,,saudi (U excerpt); irena (S); N
+power at $12.9/MWh (2025 Saudi contracts): reversible; at 25 % separation and real compression,$/t,2.64,7.72,,saudi (U excerpt); irena (S); N
+"power at $24.7/MWh (wind, half-time running, $1,041/kW): reversible; at 25 % separation and real compression",$/t,5.05,14.8,,saudi (U excerpt); irena (S); N
+"power at $35.0/MWh (firm, low): reversible; at 25 % separation and real compression",$/t,7.17,21.0,,saudi (U excerpt); irena (S); N
+"power at $67.0/MWh (firm, middle): reversible; at 25 % separation and real compression",$/t,13.7,40.1,,saudi (U excerpt); irena (S); N
+"dearest equipment worth running on sun hours only (sun $12.9, firm $45)",$ per t/y,82.2,,"STRATOS 3,600",D
+"compress, pipe and inject, 1 Mt/y",$/t stored,0.815,17.3 (low end),17-39,ancillary (N)
+"compressor alone at free power, 1 Mt/y",$/t,0,9.10,,ancillary (N)
+dissolve in water and inject into basalt,$/t,,"15.4 (EUR 13, promoter's figure); 25 a tonne of mixed gas at Hellisheidi",,"coda, gunnarsson (U excerpts)"
+"store in place, registry and monitoring, 1 Mt/y; 0.1 Mt/y",$/t,,2.1; 8.3 (low ends),6.0; 14.4,ancillary (N)
+"labour, 65 people at 0.8 Mt/y (Waggaman ammonia)",$/t,,8.86,,waggaman (S); loaded wage A
+"labour, 10 people at 17,000 t/y",$/t,,64.1,,D on A
+"water, 5 t at seawater desalination price",$/t,,1.82,,dewa (U excerpt); 5 t is A
+"plant capital: ammonia, 0.8 Mt/y",$ per t/y,,1430,"3,600","waggaman (S), indexed"
+plant capital: Indian cement,$ per t/y,,86-119,"3,600",cement (U excerpts)
+plant capital: seawater desalination,$ per t water/y,,3.06,,dewa (U excerpt)

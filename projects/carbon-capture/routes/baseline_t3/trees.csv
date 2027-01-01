@@ -1,0 +1,48 @@
+plant,line,usd_per_net_t,share_pct,line_at_3pct
+"STRATOS, Ector County, as designed",capital: air contactor,114,18.5,3.4
+"STRATOS, Ector County, as designed",capital: regeneration,195,31.5,5.8
+"STRATOS, Ector County, as designed",capital: rest of plant,58.8,9.5,1.8
+"STRATOS, Ector County, as designed","upkeep, tax, insurance",132,21.4,4
+"STRATOS, Ector County, as designed",labour,30.7,5.0,0.92
+"STRATOS, Ector County, as designed",overhead,7.69,1.2,0.23
+"STRATOS, Ector County, as designed",gas,12.7,2.1,0.38
+"STRATOS, Ector County, as designed",electricity,13.4,2.2,0.4
+"STRATOS, Ector County, as designed","sorbent, chemicals, rock",15,2.4,0.45
+"STRATOS, Ector County, as designed",water,7.48,1.2,0.22
+"STRATOS, Ector County, as designed",transport and storage,26.5,4.3,0.8
+"STRATOS, Ector County, as designed",monitoring and registry,4.17,0.7,0.13
+"STRATOS, Ector County, as designed",TOTAL (mean cost over mean net tonnes),617,100.0,18.5
+"Orca, Hellisheidi, as designed",capital: air contactor,324,23.5,9.7
+"Orca, Hellisheidi, as designed",capital: rest of plant,114,8.2,3.4
+"Orca, Hellisheidi, as designed","upkeep, tax, insurance",157,11.4,4.7
+"Orca, Hellisheidi, as designed",labour,317,22.9,9.5
+"Orca, Hellisheidi, as designed",overhead,79.1,5.7,2.4
+"Orca, Hellisheidi, as designed",electricity,34.9,2.5,1
+"Orca, Hellisheidi, as designed",heat,32.4,2.3,0.97
+"Orca, Hellisheidi, as designed","sorbent, chemicals, rock",281,20.4,8.4
+"Orca, Hellisheidi, as designed",transport and storage,27.4,2.0,0.82
+"Orca, Hellisheidi, as designed",monitoring and registry,14,1.0,0.42
+"Orca, Hellisheidi, as designed",TOTAL (mean cost over mean net tonnes),1380,100.0,41.4
+"Halifax outfall, contract size",capital: rest of plant,10.2,2.1,0.31
+"Halifax outfall, contract size","upkeep, tax, insurance",16,3.3,0.48
+"Halifax outfall, contract size",labour,37,7.6,1.1
+"Halifax outfall, contract size",overhead,21.9,4.5,0.66
+"Halifax outfall, contract size","sorbent, chemicals, rock",347,71.7,10
+"Halifax outfall, contract size",monitoring and registry,52.2,10.8,1.6
+"Halifax outfall, contract size",TOTAL (mean cost over mean net tonnes),484,100.0,14.5
+"Gulf coast model, STRATOS copy",capital: air contactor,114,18.2,3.4
+"Gulf coast model, STRATOS copy",capital: regeneration,195,31.2,5.8
+"Gulf coast model, STRATOS copy",capital: rest of plant,58.8,9.4,1.8
+"Gulf coast model, STRATOS copy","upkeep, tax, insurance",132,21.2,4
+"Gulf coast model, STRATOS copy",labour,30.2,4.8,0.91
+"Gulf coast model, STRATOS copy",overhead,7.56,1.2,0.23
+"Gulf coast model, STRATOS copy",gas,24.1,3.9,0.72
+"Gulf coast model, STRATOS copy",electricity,14.5,2.3,0.44
+"Gulf coast model, STRATOS copy","sorbent, chemicals, rock",15,2.4,0.45
+"Gulf coast model, STRATOS copy",water,2.62,0.4,0.079
+"Gulf coast model, STRATOS copy",transport and storage,26.5,4.3,0.8
+"Gulf coast model, STRATOS copy",monitoring and registry,4.17,0.7,0.13
+"Gulf coast model, STRATOS copy",TOTAL (mean cost over mean net tonnes),624,100.0,18.7
+"STRATOS, Ector County, as designed",net factor (net t per gross t from air),0.89,,
+"Orca, Hellisheidi, as designed",net factor (net t per gross t from air),0.84,,
+"Orca, Hellisheidi, measured Dec 2023-Feb 2024",net factor (net t per gross t stored),0.66,,

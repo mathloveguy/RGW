@@ -1,0 +1,13 @@
+place,design,after_the_measurement,permission,expected_first_operation,pct_of_C0,share_built
+Norway,dunite sand in the breaking zone,before,chance of refusal 0.6,579,72,0.135
+Norway,dunite sand in the breaking zone,before,allowed,533,67,0.32
+Norway,dunite sand in the breaking zone,rate and alkalinity hold,chance of refusal 0.6,421,53,0.244
+Norway,dunite sand in the breaking zone,rate and alkalinity hold,allowed,397,50,0.574
+Norway,dunite sand in the breaking zone,rate falls to the published law or tank,chance of refusal 0.6,2990,370,0.2
+Norway,dunite sand in the breaking zone,rate falls to the published law or tank,allowed,2800,350,0.473
+Oman,fine rock spread thin on an open shelf,before,chance of refusal 0.6,586,100,0.167
+Oman,fine rock spread thin on an open shelf,before,allowed,556,97,0.396
+Oman,fine rock spread thin on an open shelf,rate and alkalinity hold,chance of refusal 0.6,522,91,0.218
+Oman,fine rock spread thin on an open shelf,rate and alkalinity hold,allowed,501,87,0.522
+Oman,fine rock spread thin on an open shelf,rate falls to the published law or tank,chance of refusal 0.6,970,170,0.187
+Oman,fine rock spread thin on an open shelf,rate falls to the published law or tank,allowed,929,160,0.45

@@ -1,0 +1,7 @@
+host,named_place,air_t_per_s,co2_passing_kt_per_yr,share_low,share_high,capturable_kt_low,capturable_kt_high,limit,tag
+"cooling tower, working natural draft","one wet tower rejecting 2 GW (1 GWe class; e.g. Niederaussem, Germany)",33.3,679,0.05,0.1,34,67.9,about 100 Pa of draft in all; any bed or caustic loop cuts draft or fouls the cooling water,"D on A (60 kJ/kg air), S (Sager)"
+"cooling tower after closure, own fans","3 towers, Niederaussem (2,356 MWe listed)",81,1650,0.1,0.2,165,330,no host left to harm; Sager's model gives about 50 kt/y a tower at up to 27 t/s,"S (Sager model),D"
+data centre dry coolers,"Crusoe-Tallgrass campus, Cheyenne, 1.8 GW",116,2370,0.2,0.5,473,1180,warm exhaust (35-45 C) lowers uptake; bed pressure drop adds fan load on the host,"D on S (1.8 GW), A (1.4 GW heat, 12 K rise)"
+deep mine ventilation,"Kidd Mine, Timmins (Ontario), 930 m3/s",1.12,22.7,0.3,0.6,6.82,13.6,"dust, diesel soot and wet air; safety rules on any added resistance; mine listed to close end 2026","U (search summary), D"
+air-cooled condenser,"Matimba, Lephalale (South Africa), 3,990 MW, 288 fans",200,4080,0.05,0.2,204,815,fans already short of air on hot days; any added resistance costs power output,"S (size, fans), D, A (200 t/s)"
+large building ventilation,"one 3.3 m3/s unit, Vaasa (Finland); same unit in a hot city",0.00396,0.0807,0.1,0.5,0.00807,0.0404,"occupant safety, filters; amine emissions into supply air","S (vendor figures, search summary)"

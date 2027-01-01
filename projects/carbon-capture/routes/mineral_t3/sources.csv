@@ -1,0 +1,19 @@
+key,url,what_was_read,date_opened,status
+kelemen2008,https://website.whoi.edu/gfd/wp-content/uploads/sites/14/2018/10/2008_Kelemen__Matter_PNAS_48505.pdf,"text extracted from the PDF: natural Samail uptake about 10^4 to 10^5 t CO2 a year; about 4x10^7 kg a year; ophiolite dimensions recalled as about 350 x 40 km",2027-01-01,opened
+latitude_heirloom,https://latitudemedia.com/news/heirloom-commercial-scale-california,"Tracy plant: 2,500 kWh per t (company), 1,000 t a year, three-day trays, no capital disclosed",2027-01-01,opened
+isometric_first,https://isometric.com/writing-articles/worlds-first-independently-verified-enhanced-weathering-credits,"235.53 credits to InPlanet; no rock tonnage, area or cost",2027-01-01,opened
+isometric_record,https://registry.isometric.com/removal/rmv_1J854R4NN1S05AYQ,"235.53 t, 31 May 2023 to 18 Sep 2024; no rock tonnage or cost",2027-01-01,opened
+inplanet_search,https://registry.isometric.com/project/prj_1J7NQMR9V1S04P0D,"search summary only: about 1,000 ha of sugarcane, 4,711 credits listed; basalt dust from aggregate-industry residue in Sao Paulo and Parana",2027-01-01,search summary only
+beerling2024_soton,https://eprints.soton.ac.uk/490716/1/beerling-et-al-2024-enhanced-weathering-in-the-us-corn-belt-delivers-carbon-removal-with-agronomic-benefits.pdf,"403; search summary gave 50 t/ha a year for four years and 10.5 +/- 3.8 t CO2/ha",2027-01-01,could_not_open
+beerling2024_pmc,https://pmc.ncbi.nlm.nih.gov/articles/PMC10907306/,browser check page only; not retried,2027-01-01,could_not_open
+oman_quarry_search,https://eprints.soton.ac.uk/id/eprint/504566/,"search only: no tonnage of Omani quarry fines or chromite tailings found",2027-01-01,search summary only
+arca_search,https://www.miningmonthly.com/environment/news/1462588/arca-bhp-launch-air-rock-carbon-capture-pilot-mt-keith,"search summary only: 18-month rover pilot; no published cost",2027-01-01,search summary only
+evidence_tailings,../evidence/tailings/README.md,"sibling note: Mount Keith trial results, sites, hire rates",2027-01-01,study note
+replication_tailings,../replication/tailings/README.md,"sibling note and script: central tilling and thinner-lift cases, brucite budget",2027-01-01,study note
+replication_croprock,../replication/croprock/README.md,"sibling note: basalt costs per t rock, shares that weather, monitoring",2027-01-01,study note
+desert_t3,../desert_t3/README.md,"sibling note and script: ground peridotite in Oman, magnesia loop",2027-01-01,study note
+passive_e20,../passive_e20/README.md,"sibling note and lines.csv: lime looping cost lines",2027-01-01,study note
+inplace,../inplace/README.md,"sibling note: uptake where material lies; churning ceiling",2027-01-01,study note
+"heirloom_cost_search_check","search: Heirloom Tracy capital and cost; ERW supplier cost","second session, search summary: no built or operating cost published; prices and models only",2027-01-01,search summary only
+baseline_t3,../baseline_t3/README.md,"second session: machine and route baselines by place",2027-01-01,study note
+gulf_t3,../gulf_t3/README.md,"second session: STRATOS as designed, 528-729",2027-01-01,study note

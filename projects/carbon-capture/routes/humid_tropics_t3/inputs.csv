@@ -1,0 +1,223 @@
+situation,design,input,best,middle,worst
+singapore,D1 humid-air lime racks,gj,4.2,5.5,7.5
+singapore,D1 humid-air lime racks,kiln,500,1000,2000
+singapore,D1 humid-air lime racks,upt,100,30,10
+singapore,D1 humid-air lime racks,tray,8,25,70
+singapore,D1 humid-air lime racks,hand,4,12,30
+singapore,D1 humid-air lime racks,loss,0.02,0.06,0.15
+singapore,D1 humid-air lime racks,stone,10,20,40
+singapore,D1 humid-air lime racks,wat,0.0,0.3,1.0
+singapore,D1 humid-air lime racks,mwh,0.2,0.3,0.5
+singapore,D1 humid-air lime racks,crew,3,8,20
+singapore,D1 humid-air lime racks,up,0.02,0.035,0.05
+singapore,D1 humid-air lime racks,mrv,2,4,8
+singapore,D1 humid-air lime racks,nf,0.95,0.88,0.8
+singapore,D1 humid-air lime racks,u,0.9,0.8,0.5
+singapore,D1 humid-air lime racks,own,1.1,1.25,1.4
+singapore,D1 humid-air lime racks,gas,12,14,20
+singapore,D1 humid-air lime racks,power,140,180,240
+singapore,D1 humid-air lime racks,wp,1.0,2.0,3.0
+singapore,D1 humid-air lime racks,chain,35,60,110
+singapore,"D2 carbonate fill, low-grade steam",area,100,450,1200
+singapore,"D2 carbonate fill, low-grade steam",fill,0.7,2.0,5.0
+singapore,"D2 carbonate fill, low-grade steam",plant,300,700,1500
+singapore,"D2 carbonate fill, low-grade steam",gj,3.5,6.0,9.0
+singapore,"D2 carbonate fill, low-grade steam",res,2,5,9
+singapore,"D2 carbonate fill, low-grade steam",mwh,0.25,0.6,1.3
+singapore,"D2 carbonate fill, low-grade steam",chem,5,20,60
+singapore,"D2 carbonate fill, low-grade steam",wat,2,4,8
+singapore,"D2 carbonate fill, low-grade steam",crew,3,8,20
+singapore,"D2 carbonate fill, low-grade steam",up,0.02,0.035,0.05
+singapore,"D2 carbonate fill, low-grade steam",mrv,2,4,8
+singapore,"D2 carbonate fill, low-grade steam",nf,0.95,0.88,0.75
+singapore,"D2 carbonate fill, low-grade steam",u,0.9,0.8,0.5
+singapore,"D2 carbonate fill, low-grade steam",own,1.1,1.25,1.4
+singapore,"D2 carbonate fill, low-grade steam",gas,12,14,20
+singapore,"D2 carbonate fill, low-grade steam",power,140,180,240
+singapore,"D2 carbonate fill, low-grade steam",wp,1.0,2.0,3.0
+singapore,"D2 carbonate fill, low-grade steam",chain,35,60,110
+johor,D1 humid-air lime racks,gj,4.2,5.5,7.5
+johor,D1 humid-air lime racks,kiln,500,1000,2000
+johor,D1 humid-air lime racks,upt,100,30,10
+johor,D1 humid-air lime racks,tray,8,25,70
+johor,D1 humid-air lime racks,hand,4,12,30
+johor,D1 humid-air lime racks,loss,0.02,0.06,0.15
+johor,D1 humid-air lime racks,stone,10,20,40
+johor,D1 humid-air lime racks,wat,0.0,0.3,1.0
+johor,D1 humid-air lime racks,mwh,0.2,0.3,0.5
+johor,D1 humid-air lime racks,crew,3,8,20
+johor,D1 humid-air lime racks,up,0.02,0.035,0.05
+johor,D1 humid-air lime racks,mrv,2,4,8
+johor,D1 humid-air lime racks,nf,0.95,0.88,0.8
+johor,D1 humid-air lime racks,u,0.9,0.8,0.5
+johor,D1 humid-air lime racks,own,1.1,1.25,1.4
+johor,D1 humid-air lime racks,gas,6,9,11
+johor,D1 humid-air lime racks,power,80,110,140
+johor,D1 humid-air lime racks,wp,0.5,1.0,2.0
+johor,D1 humid-air lime racks,chain,20,35,60
+johor,"D2 carbonate fill, low-grade steam",area,100,450,1200
+johor,"D2 carbonate fill, low-grade steam",fill,0.7,2.0,5.0
+johor,"D2 carbonate fill, low-grade steam",plant,300,700,1500
+johor,"D2 carbonate fill, low-grade steam",gj,3.5,6.0,9.0
+johor,"D2 carbonate fill, low-grade steam",res,2,5,9
+johor,"D2 carbonate fill, low-grade steam",mwh,0.25,0.6,1.3
+johor,"D2 carbonate fill, low-grade steam",chem,5,20,60
+johor,"D2 carbonate fill, low-grade steam",wat,2,4,8
+johor,"D2 carbonate fill, low-grade steam",crew,3,8,20
+johor,"D2 carbonate fill, low-grade steam",up,0.02,0.035,0.05
+johor,"D2 carbonate fill, low-grade steam",mrv,2,4,8
+johor,"D2 carbonate fill, low-grade steam",nf,0.95,0.88,0.75
+johor,"D2 carbonate fill, low-grade steam",u,0.9,0.8,0.5
+johor,"D2 carbonate fill, low-grade steam",own,1.1,1.25,1.4
+johor,"D2 carbonate fill, low-grade steam",gas,6,9,11
+johor,"D2 carbonate fill, low-grade steam",power,80,110,140
+johor,"D2 carbonate fill, low-grade steam",wp,0.5,1.0,2.0
+johor,"D2 carbonate fill, low-grade steam",chain,20,35,60
+nigeria,D1 humid-air lime racks,gj,4.2,5.5,7.5
+nigeria,D1 humid-air lime racks,kiln,500,1000,2000
+nigeria,D1 humid-air lime racks,upt,100,30,10
+nigeria,D1 humid-air lime racks,tray,8,25,70
+nigeria,D1 humid-air lime racks,hand,4,12,30
+nigeria,D1 humid-air lime racks,loss,0.02,0.06,0.15
+nigeria,D1 humid-air lime racks,stone,10,20,40
+nigeria,D1 humid-air lime racks,wat,0.0,0.3,1.0
+nigeria,D1 humid-air lime racks,mwh,0.2,0.3,0.5
+nigeria,D1 humid-air lime racks,crew,3,8,20
+nigeria,D1 humid-air lime racks,up,0.02,0.035,0.05
+nigeria,D1 humid-air lime racks,mrv,2,4,8
+nigeria,D1 humid-air lime racks,nf,0.95,0.88,0.8
+nigeria,D1 humid-air lime racks,u,0.9,0.8,0.5
+nigeria,D1 humid-air lime racks,own,1.1,1.25,1.4
+nigeria,D1 humid-air lime racks,gas,2.07,2.5,5
+nigeria,D1 humid-air lime racks,power,60,90,140
+nigeria,D1 humid-air lime racks,wp,0.5,1.0,2.0
+nigeria,D1 humid-air lime racks,chain,15,35,60
+nigeria,"D2 carbonate fill, low-grade steam",area,100,450,1200
+nigeria,"D2 carbonate fill, low-grade steam",fill,0.7,2.0,5.0
+nigeria,"D2 carbonate fill, low-grade steam",plant,300,700,1500
+nigeria,"D2 carbonate fill, low-grade steam",gj,3.5,6.0,9.0
+nigeria,"D2 carbonate fill, low-grade steam",res,2,5,9
+nigeria,"D2 carbonate fill, low-grade steam",mwh,0.25,0.6,1.3
+nigeria,"D2 carbonate fill, low-grade steam",chem,5,20,60
+nigeria,"D2 carbonate fill, low-grade steam",wat,2,4,8
+nigeria,"D2 carbonate fill, low-grade steam",crew,3,8,20
+nigeria,"D2 carbonate fill, low-grade steam",up,0.02,0.035,0.05
+nigeria,"D2 carbonate fill, low-grade steam",mrv,2,4,8
+nigeria,"D2 carbonate fill, low-grade steam",nf,0.95,0.88,0.75
+nigeria,"D2 carbonate fill, low-grade steam",u,0.9,0.8,0.5
+nigeria,"D2 carbonate fill, low-grade steam",own,1.1,1.25,1.4
+nigeria,"D2 carbonate fill, low-grade steam",gas,2.07,2.5,5
+nigeria,"D2 carbonate fill, low-grade steam",power,60,90,140
+nigeria,"D2 carbonate fill, low-grade steam",wp,0.5,1.0,2.0
+nigeria,"D2 carbonate fill, low-grade steam",chain,15,35,60
+ghana,D1 humid-air lime racks,gj,4.2,5.5,7.5
+ghana,D1 humid-air lime racks,kiln,500,1000,2000
+ghana,D1 humid-air lime racks,upt,100,30,10
+ghana,D1 humid-air lime racks,tray,8,25,70
+ghana,D1 humid-air lime racks,hand,4,12,30
+ghana,D1 humid-air lime racks,loss,0.02,0.06,0.15
+ghana,D1 humid-air lime racks,stone,10,20,40
+ghana,D1 humid-air lime racks,wat,0.0,0.3,1.0
+ghana,D1 humid-air lime racks,mwh,0.2,0.3,0.5
+ghana,D1 humid-air lime racks,crew,3,8,20
+ghana,D1 humid-air lime racks,up,0.02,0.035,0.05
+ghana,D1 humid-air lime racks,mrv,2,4,8
+ghana,D1 humid-air lime racks,nf,0.95,0.88,0.8
+ghana,D1 humid-air lime racks,u,0.9,0.8,0.5
+ghana,D1 humid-air lime racks,own,1.1,1.25,1.4
+ghana,D1 humid-air lime racks,gas,6,7.3,9
+ghana,D1 humid-air lime racks,power,90,120,160
+ghana,D1 humid-air lime racks,wp,0.5,1.2,2.5
+ghana,D1 humid-air lime racks,chain,20,40,70
+ghana,"D2 carbonate fill, low-grade steam",area,100,450,1200
+ghana,"D2 carbonate fill, low-grade steam",fill,0.7,2.0,5.0
+ghana,"D2 carbonate fill, low-grade steam",plant,300,700,1500
+ghana,"D2 carbonate fill, low-grade steam",gj,3.5,6.0,9.0
+ghana,"D2 carbonate fill, low-grade steam",res,2,5,9
+ghana,"D2 carbonate fill, low-grade steam",mwh,0.25,0.6,1.3
+ghana,"D2 carbonate fill, low-grade steam",chem,5,20,60
+ghana,"D2 carbonate fill, low-grade steam",wat,2,4,8
+ghana,"D2 carbonate fill, low-grade steam",crew,3,8,20
+ghana,"D2 carbonate fill, low-grade steam",up,0.02,0.035,0.05
+ghana,"D2 carbonate fill, low-grade steam",mrv,2,4,8
+ghana,"D2 carbonate fill, low-grade steam",nf,0.95,0.88,0.75
+ghana,"D2 carbonate fill, low-grade steam",u,0.9,0.8,0.5
+ghana,"D2 carbonate fill, low-grade steam",own,1.1,1.25,1.4
+ghana,"D2 carbonate fill, low-grade steam",gas,6,7.3,9
+ghana,"D2 carbonate fill, low-grade steam",power,90,120,160
+ghana,"D2 carbonate fill, low-grade steam",wp,0.5,1.2,2.5
+ghana,"D2 carbonate fill, low-grade steam",chain,20,40,70
+bahia,D1 humid-air lime racks,gj,4.2,5.5,7.5
+bahia,D1 humid-air lime racks,kiln,500,1000,2000
+bahia,D1 humid-air lime racks,upt,100,30,10
+bahia,D1 humid-air lime racks,tray,8,25,70
+bahia,D1 humid-air lime racks,hand,4,12,30
+bahia,D1 humid-air lime racks,loss,0.02,0.06,0.15
+bahia,D1 humid-air lime racks,stone,10,20,40
+bahia,D1 humid-air lime racks,wat,0.0,0.3,1.0
+bahia,D1 humid-air lime racks,mwh,0.2,0.3,0.5
+bahia,D1 humid-air lime racks,crew,3,8,20
+bahia,D1 humid-air lime racks,up,0.02,0.035,0.05
+bahia,D1 humid-air lime racks,mrv,2,4,8
+bahia,D1 humid-air lime racks,nf,0.95,0.88,0.8
+bahia,D1 humid-air lime racks,u,0.9,0.8,0.5
+bahia,D1 humid-air lime racks,own,1.1,1.25,1.4
+bahia,D1 humid-air lime racks,gas,8,11,15
+bahia,D1 humid-air lime racks,power,50,80,110
+bahia,D1 humid-air lime racks,wp,0.4,0.8,2.0
+bahia,D1 humid-air lime racks,chain,15,28,50
+bahia,"D2 carbonate fill, low-grade steam",area,100,450,1200
+bahia,"D2 carbonate fill, low-grade steam",fill,0.7,2.0,5.0
+bahia,"D2 carbonate fill, low-grade steam",plant,300,700,1500
+bahia,"D2 carbonate fill, low-grade steam",gj,3.5,6.0,9.0
+bahia,"D2 carbonate fill, low-grade steam",res,2,5,9
+bahia,"D2 carbonate fill, low-grade steam",mwh,0.25,0.6,1.3
+bahia,"D2 carbonate fill, low-grade steam",chem,5,20,60
+bahia,"D2 carbonate fill, low-grade steam",wat,2,4,8
+bahia,"D2 carbonate fill, low-grade steam",crew,3,8,20
+bahia,"D2 carbonate fill, low-grade steam",up,0.02,0.035,0.05
+bahia,"D2 carbonate fill, low-grade steam",mrv,2,4,8
+bahia,"D2 carbonate fill, low-grade steam",nf,0.95,0.88,0.75
+bahia,"D2 carbonate fill, low-grade steam",u,0.9,0.8,0.5
+bahia,"D2 carbonate fill, low-grade steam",own,1.1,1.25,1.4
+bahia,"D2 carbonate fill, low-grade steam",gas,8,11,15
+bahia,"D2 carbonate fill, low-grade steam",power,50,80,110
+bahia,"D2 carbonate fill, low-grade steam",wp,0.4,0.8,2.0
+bahia,"D2 carbonate fill, low-grade steam",chain,15,28,50
+java,D1 humid-air lime racks,gj,4.2,5.5,7.5
+java,D1 humid-air lime racks,kiln,500,1000,2000
+java,D1 humid-air lime racks,upt,100,30,10
+java,D1 humid-air lime racks,tray,8,25,70
+java,D1 humid-air lime racks,hand,4,12,30
+java,D1 humid-air lime racks,loss,0.02,0.06,0.15
+java,D1 humid-air lime racks,stone,10,20,40
+java,D1 humid-air lime racks,wat,0.0,0.3,1.0
+java,D1 humid-air lime racks,mwh,0.2,0.3,0.5
+java,D1 humid-air lime racks,crew,3,8,20
+java,D1 humid-air lime racks,up,0.02,0.035,0.05
+java,D1 humid-air lime racks,mrv,2,4,8
+java,D1 humid-air lime racks,nf,0.95,0.88,0.8
+java,D1 humid-air lime racks,u,0.9,0.8,0.5
+java,D1 humid-air lime racks,own,1.1,1.25,1.4
+java,D1 humid-air lime racks,gas,6.2,9.5,12.3
+java,D1 humid-air lime racks,power,55,75,100
+java,D1 humid-air lime racks,wp,0.4,0.8,2.0
+java,D1 humid-air lime racks,chain,15,30,55
+java,"D2 carbonate fill, low-grade steam",area,100,450,1200
+java,"D2 carbonate fill, low-grade steam",fill,0.7,2.0,5.0
+java,"D2 carbonate fill, low-grade steam",plant,300,700,1500
+java,"D2 carbonate fill, low-grade steam",gj,3.5,6.0,9.0
+java,"D2 carbonate fill, low-grade steam",res,2,5,9
+java,"D2 carbonate fill, low-grade steam",mwh,0.25,0.6,1.3
+java,"D2 carbonate fill, low-grade steam",chem,5,20,60
+java,"D2 carbonate fill, low-grade steam",wat,2,4,8
+java,"D2 carbonate fill, low-grade steam",crew,3,8,20
+java,"D2 carbonate fill, low-grade steam",up,0.02,0.035,0.05
+java,"D2 carbonate fill, low-grade steam",mrv,2,4,8
+java,"D2 carbonate fill, low-grade steam",nf,0.95,0.88,0.75
+java,"D2 carbonate fill, low-grade steam",u,0.9,0.8,0.5
+java,"D2 carbonate fill, low-grade steam",own,1.1,1.25,1.4
+java,"D2 carbonate fill, low-grade steam",gas,6.2,9.5,12.3
+java,"D2 carbonate fill, low-grade steam",power,55,75,100
+java,"D2 carbonate fill, low-grade steam",wp,0.4,0.8,2.0
+java,"D2 carbonate fill, low-grade steam",chain,15,30,55

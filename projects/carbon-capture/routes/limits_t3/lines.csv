@@ -1,0 +1,111 @@
+situation,place,maturity,line,usd_per_net_t,percent_of_current_cost,percent_of_the_3pct_budget,alone_over_3pct_of_middle,alone_over_3pct_of_low_end
+dry gas basin,"Ector County, Texas (STRATOS)",first plant,air contactor capital and upkeep,16.1,2.61,86.9,no,no
+dry gas basin,"Ector County, Texas (STRATOS)",first plant,regeneration capital and upkeep,35.8,5.81,194,yes,yes
+dry gas basin,"Ector County, Texas (STRATOS)",first plant,compressor capital and upkeep,24.8,4.02,134,yes,yes
+dry gas basin,"Ector County, Texas (STRATOS)",first plant,power: air,1.04,0.169,5.63,no,no
+dry gas basin,"Ector County, Texas (STRATOS)",first plant,power: separation,4.22,0.684,22.8,no,no
+dry gas basin,"Ector County, Texas (STRATOS)",first plant,power: compression or injection,4.33,0.702,23.4,no,no
+dry gas basin,"Ector County, Texas (STRATOS)",first plant,gas,6.02,0.976,32.5,no,no
+dry gas basin,"Ector County, Texas (STRATOS)",first plant,storage,15.4,2.49,83.0,no,no
+dry gas basin,"Ector County, Texas (STRATOS)",first plant,monitoring and registry,2.84,0.461,15.4,no,no
+dry gas basin,"Ector County, Texas (STRATOS)",first plant,labour,14.0,2.28,75.9,no,no
+dry gas basin,"Ector County, Texas (STRATOS)",first plant,"water, chemicals, fill",5.19,0.841,28.0,no,no
+dry gas basin,"Ector County, Texas (STRATOS)","mature (1 Mt/y units, 5 Mt/y site)",air contactor capital and upkeep,10.5,1.70,56.7,no,no
+dry gas basin,"Ector County, Texas (STRATOS)","mature (1 Mt/y units, 5 Mt/y site)",regeneration capital and upkeep,17.7,2.87,95.8,no,yes
+dry gas basin,"Ector County, Texas (STRATOS)","mature (1 Mt/y units, 5 Mt/y site)",compressor capital and upkeep,11.9,1.92,64.1,no,no
+dry gas basin,"Ector County, Texas (STRATOS)","mature (1 Mt/y units, 5 Mt/y site)",power: air,1.02,0.165,5.51,no,no
+dry gas basin,"Ector County, Texas (STRATOS)","mature (1 Mt/y units, 5 Mt/y site)",power: separation,4.13,0.670,22.3,no,no
+dry gas basin,"Ector County, Texas (STRATOS)","mature (1 Mt/y units, 5 Mt/y site)",power: compression or injection,4.24,0.687,22.9,no,no
+dry gas basin,"Ector County, Texas (STRATOS)","mature (1 Mt/y units, 5 Mt/y site)",gas,5.90,0.956,31.9,no,no
+dry gas basin,"Ector County, Texas (STRATOS)","mature (1 Mt/y units, 5 Mt/y site)",storage,3.13,0.507,16.9,no,no
+dry gas basin,"Ector County, Texas (STRATOS)","mature (1 Mt/y units, 5 Mt/y site)",monitoring and registry,1.96,0.317,10.6,no,no
+dry gas basin,"Ector County, Texas (STRATOS)","mature (1 Mt/y units, 5 Mt/y site)",labour,4.06,0.658,21.9,no,no
+dry gas basin,"Ector County, Texas (STRATOS)","mature (1 Mt/y units, 5 Mt/y site)","water, chemicals, fill",5.08,0.824,27.5,no,no
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)",first plant,air contactor capital and upkeep,16.1,1.75,58.3,no,no
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)",first plant,regeneration capital and upkeep,103,11.2,372,yes,yes
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)",first plant,compressor capital and upkeep,25.7,2.79,93.0,no,yes
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)",first plant,power: air,0.893,0.0972,3.24,no,no
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)",first plant,power: separation,26.6,2.90,96.6,no,yes
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)",first plant,power: compression or injection,2.81,0.305,10.2,no,no
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)",first plant,gas,0,0,0,no,no
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)",first plant,storage,31.6,3.44,115,yes,yes
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)",first plant,monitoring and registry,8.42,0.916,30.5,no,no
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)",first plant,labour,52.3,5.69,190,yes,yes
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)",first plant,"water, chemicals, fill",4.87,0.530,17.7,no,no
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)","mature (1 Mt/y units, 5 Mt/y site)",air contactor capital and upkeep,10.5,1.14,38.1,no,no
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)","mature (1 Mt/y units, 5 Mt/y site)",regeneration capital and upkeep,17.7,1.93,64.3,no,no
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)","mature (1 Mt/y units, 5 Mt/y site)",compressor capital and upkeep,3.75,0.408,13.6,no,no
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)","mature (1 Mt/y units, 5 Mt/y site)",power: air,0.875,0.0952,3.17,no,no
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)","mature (1 Mt/y units, 5 Mt/y site)",power: separation,15.6,1.70,56.7,no,no
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)","mature (1 Mt/y units, 5 Mt/y site)",power: compression or injection,2.75,0.299,9.97,no,no
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)","mature (1 Mt/y units, 5 Mt/y site)",gas,0,0,0,no,no
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)","mature (1 Mt/y units, 5 Mt/y site)",storage,15.9,1.73,57.6,no,no
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)","mature (1 Mt/y units, 5 Mt/y site)",monitoring and registry,1.96,0.213,7.10,no,no
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)","mature (1 Mt/y units, 5 Mt/y site)",labour,4.06,0.442,14.7,no,no
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)","mature (1 Mt/y units, 5 Mt/y site)","water, chemicals, fill",4.77,0.519,17.3,no,no
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)",first plant,air contactor capital and upkeep,16.1,2.58,86.1,no,no
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)",first plant,regeneration capital and upkeep,35.8,5.75,192,yes,yes
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)",first plant,compressor capital and upkeep,24.8,3.98,133,yes,yes
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)",first plant,power: air,1.49,0.239,7.96,no,no
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)",first plant,power: separation,6.03,0.967,32.2,no,no
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)",first plant,power: compression or injection,6.19,0.993,33.1,no,no
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)",first plant,gas,18.2,2.93,97.6,no,yes
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)",first plant,storage,15.4,2.47,82.2,no,no
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)",first plant,monitoring and registry,2.84,0.456,15.2,no,no
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)",first plant,labour,14.0,2.25,75.1,no,no
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)",first plant,"water, chemicals, fill",3.82,0.613,20.4,no,no
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)","mature (1 Mt/y units, 5 Mt/y site)",air contactor capital and upkeep,10.5,1.69,56.2,no,no
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)","mature (1 Mt/y units, 5 Mt/y site)",regeneration capital and upkeep,17.7,2.85,94.8,no,yes
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)","mature (1 Mt/y units, 5 Mt/y site)",compressor capital and upkeep,9.38,1.51,50.2,no,no
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)","mature (1 Mt/y units, 5 Mt/y site)",power: air,1.46,0.234,7.80,no,no
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)","mature (1 Mt/y units, 5 Mt/y site)",power: separation,26.1,4.18,139,yes,yes
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)","mature (1 Mt/y units, 5 Mt/y site)",power: compression or injection,4.79,0.769,25.6,no,no
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)","mature (1 Mt/y units, 5 Mt/y site)",gas,0,0,0,no,no
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)","mature (1 Mt/y units, 5 Mt/y site)",storage,2.47,0.397,13.2,no,no
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)","mature (1 Mt/y units, 5 Mt/y site)",monitoring and registry,1.96,0.314,10.5,no,no
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)","mature (1 Mt/y units, 5 Mt/y site)",labour,4.06,0.652,21.7,no,no
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)","mature (1 Mt/y units, 5 Mt/y site)","water, chemicals, fill",4.77,0.766,25.5,no,no
+"hot desert, cheap sun","Ibri, Oman",first plant,air contactor capital and upkeep,16.1,2.81,93.6,no,yes
+"hot desert, cheap sun","Ibri, Oman",first plant,regeneration capital and upkeep,35.8,6.25,208,yes,yes
+"hot desert, cheap sun","Ibri, Oman",first plant,compressor capital and upkeep,9.92,1.73,57.7,no,yes
+"hot desert, cheap sun","Ibri, Oman",first plant,power: air,1.34,0.234,7.79,no,no
+"hot desert, cheap sun","Ibri, Oman",first plant,power: separation,5.42,0.947,31.6,no,no
+"hot desert, cheap sun","Ibri, Oman",first plant,power: compression or injection,5.32,0.928,30.9,no,no
+"hot desert, cheap sun","Ibri, Oman",first plant,gas,16.6,2.89,96.4,no,yes
+"hot desert, cheap sun","Ibri, Oman",first plant,storage,20.5,3.58,119,yes,yes
+"hot desert, cheap sun","Ibri, Oman",first plant,monitoring and registry,2.84,0.496,16.5,no,no
+"hot desert, cheap sun","Ibri, Oman",first plant,labour,14.0,2.45,81.7,no,yes
+"hot desert, cheap sun","Ibri, Oman",first plant,"water, chemicals, fill",5.19,0.906,30.2,no,no
+"hot desert, cheap sun","Ibri, Oman","mature (1 Mt/y units, 5 Mt/y site)",air contactor capital and upkeep,10.5,1.83,61.1,no,yes
+"hot desert, cheap sun","Ibri, Oman","mature (1 Mt/y units, 5 Mt/y site)",regeneration capital and upkeep,17.7,3.09,103,yes,yes
+"hot desert, cheap sun","Ibri, Oman","mature (1 Mt/y units, 5 Mt/y site)",compressor capital and upkeep,9.38,1.64,54.6,no,yes
+"hot desert, cheap sun","Ibri, Oman","mature (1 Mt/y units, 5 Mt/y site)",power: air,1.31,0.229,7.63,no,no
+"hot desert, cheap sun","Ibri, Oman","mature (1 Mt/y units, 5 Mt/y site)",power: separation,23.5,4.10,137,yes,yes
+"hot desert, cheap sun","Ibri, Oman","mature (1 Mt/y units, 5 Mt/y site)",power: compression or injection,4.31,0.753,25.1,no,no
+"hot desert, cheap sun","Ibri, Oman","mature (1 Mt/y units, 5 Mt/y site)",gas,0,0,0,no,no
+"hot desert, cheap sun","Ibri, Oman","mature (1 Mt/y units, 5 Mt/y site)",storage,2.47,0.432,14.4,no,no
+"hot desert, cheap sun","Ibri, Oman","mature (1 Mt/y units, 5 Mt/y site)",monitoring and registry,1.96,0.342,11.4,no,no
+"hot desert, cheap sun","Ibri, Oman","mature (1 Mt/y units, 5 Mt/y site)",labour,4.06,0.708,23.6,no,no
+"hot desert, cheap sun","Ibri, Oman","mature (1 Mt/y units, 5 Mt/y site)","water, chemicals, fill",6.11,1.07,35.6,no,no
+"cold, very windy","Cabo Negro, Magallanes, Chile",first plant,air contactor capital and upkeep,11.9,1.72,57.5,no,no
+"cold, very windy","Cabo Negro, Magallanes, Chile",first plant,regeneration capital and upkeep,35.8,5.20,173,yes,yes
+"cold, very windy","Cabo Negro, Magallanes, Chile",first plant,compressor capital and upkeep,24.8,3.60,120,yes,yes
+"cold, very windy","Cabo Negro, Magallanes, Chile",first plant,power: air,0,0,0,no,no
+"cold, very windy","Cabo Negro, Magallanes, Chile",first plant,power: separation,7.23,1.05,35.0,no,no
+"cold, very windy","Cabo Negro, Magallanes, Chile",first plant,power: compression or injection,7.42,1.08,35.9,no,no
+"cold, very windy","Cabo Negro, Magallanes, Chile",first plant,gas,22.1,3.21,107,yes,yes
+"cold, very windy","Cabo Negro, Magallanes, Chile",first plant,storage,15.4,2.23,74.3,no,no
+"cold, very windy","Cabo Negro, Magallanes, Chile",first plant,monitoring and registry,2.84,0.412,13.7,no,no
+"cold, very windy","Cabo Negro, Magallanes, Chile",first plant,labour,14.0,2.04,67.9,no,no
+"cold, very windy","Cabo Negro, Magallanes, Chile",first plant,"water, chemicals, fill",3.82,0.555,18.5,no,no
+"cold, very windy","Cabo Negro, Magallanes, Chile","mature (1 Mt/y units, 5 Mt/y site)",air contactor capital and upkeep,7.76,1.13,37.5,no,no
+"cold, very windy","Cabo Negro, Magallanes, Chile","mature (1 Mt/y units, 5 Mt/y site)",regeneration capital and upkeep,31.9,4.63,154,yes,yes
+"cold, very windy","Cabo Negro, Magallanes, Chile","mature (1 Mt/y units, 5 Mt/y site)",compressor capital and upkeep,16.9,2.45,81.7,no,no
+"cold, very windy","Cabo Negro, Magallanes, Chile","mature (1 Mt/y units, 5 Mt/y site)",power: air,0,0,0,no,no
+"cold, very windy","Cabo Negro, Magallanes, Chile","mature (1 Mt/y units, 5 Mt/y site)",power: separation,12.9,1.87,62.2,no,no
+"cold, very windy","Cabo Negro, Magallanes, Chile","mature (1 Mt/y units, 5 Mt/y site)",power: compression or injection,2.36,0.343,11.4,no,no
+"cold, very windy","Cabo Negro, Magallanes, Chile","mature (1 Mt/y units, 5 Mt/y site)",gas,0,0,0,no,no
+"cold, very windy","Cabo Negro, Magallanes, Chile","mature (1 Mt/y units, 5 Mt/y site)",storage,2.47,0.359,12.0,no,no
+"cold, very windy","Cabo Negro, Magallanes, Chile","mature (1 Mt/y units, 5 Mt/y site)",monitoring and registry,1.96,0.284,9.48,no,no
+"cold, very windy","Cabo Negro, Magallanes, Chile","mature (1 Mt/y units, 5 Mt/y site)",labour,4.06,0.589,19.6,no,no
+"cold, very windy","Cabo Negro, Magallanes, Chile","mature (1 Mt/y units, 5 Mt/y site)","water, chemicals, fill",4.77,0.693,23.1,no,no

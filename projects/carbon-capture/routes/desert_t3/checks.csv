@@ -1,0 +1,43 @@
+quantity,value
+"heat to split MgCO3, GJ per t CO2",2.67
+"heat to split CaCO3, GJ per t CO2",4.04
+"uptake t CO2 per t rock needed for one-way rock at 3 %, best costs, oman",0.558
+"study first plant at design, $ per net t, oman",573
+"uptake t CO2 per t rock needed for one-way rock at 3 %, best costs, gulf",0.588
+"study first plant at design, $ per net t, gulf",549
+"uptake t CO2 per t rock needed for one-way rock at 3 %, best costs, atacama",0.481
+"study first plant at design, $ per net t, atacama",648
+"uptake t CO2 per t rock needed for one-way rock at 3 %, best costs, australia",0.52
+"study first plant at design, $ per net t, australia",607
+"study first plant, expected with failures (machines_e20) [N]",916
+ratio of D1 Atacama floor to the study's expected first plant,0.0531
+"D1 floor, bought-in lines only (stone, water, power, storage), oman",19.8
+"same, share of C0, oman",0.0346
+"D1 if it works, layer of 23 kg/m2 (3 cm) with unchanged uptake, never measured, oman",335
+"D1 if it works, uptake at the best laboratory figure, 12.5, oman",374
+"D1 if it works, uptake at the wet laboratory figure, 3.9, oman",866
+"D1 if it works, calciner $600 per yearly t, oman",501
+"D1 if it works, first charge of magnesia left out, as in the first version, oman",294
+"D1 floor, bought-in lines only (stone, water, power, storage), gulf",19.7
+"same, share of C0, gulf",0.0359
+"D1 if it works, layer of 23 kg/m2 (3 cm) with unchanged uptake, never measured, gulf",267
+"D1 if it works, uptake at the best laboratory figure, 12.5, gulf",367
+"D1 if it works, uptake at the wet laboratory figure, 3.9, gulf",859
+"D1 if it works, calciner $600 per yearly t, gulf",402
+"D1 if it works, first charge of magnesia left out, as in the first version, gulf",240
+"D1 floor, bought-in lines only (stone, water, power, storage), atacama",28.5
+"same, share of C0, atacama",0.044
+"D1 if it works, layer of 23 kg/m2 (3 cm) with unchanged uptake, never measured, atacama",344
+"D1 if it works, uptake at the best laboratory figure, 12.5, atacama",383
+"D1 if it works, uptake at the wet laboratory figure, 3.9, atacama",874
+"D1 if it works, calciner $600 per yearly t, atacama",510
+"D1 if it works, first charge of magnesia left out, as in the first version, atacama",303
+"D1 floor, bought-in lines only (stone, water, power, storage), australia",28.3
+"same, share of C0, australia",0.0466
+"D1 if it works, layer of 23 kg/m2 (3 cm) with unchanged uptake, never measured, australia",332
+"D1 if it works, uptake at the best laboratory figure, 12.5, australia",371
+"D1 if it works, uptake at the wet laboratory figure, 3.9, australia",862
+"D1 if it works, calciner $600 per yearly t, australia",498
+"D1 if it works, first charge of magnesia left out, as in the first version, australia",291
+"D3 floor, oman, uptake arriving evenly over 15 years",33.4
+"D3 floor, oman, uptake 0.08 t per t rock",101

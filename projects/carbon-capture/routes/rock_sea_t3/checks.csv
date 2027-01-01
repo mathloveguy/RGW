@@ -1,0 +1,57 @@
+quantity,value
+"surf simulation: olivine lost, % a year at the last steady rate, with sand",16.4
+"same, olivine alone",9.12
+"rate law for the same 0.5 mm grain at 16.3 C, % a year",0.324
+measured over rate law,50.8
+"shrinkage at 28 C, factor 1, micrometres of radius a year",0.72
+same at 9 C,0.14
+"years to dissolve a 10 micrometre grain at 28 C, factor 1",6.94
+same at the tank's mean factor of the fine rock,87.6
+mid-case: 11 to 28 C speeds the law by,4.28
+"sinking speed of a 10 micrometre grain, m a day",10.6
+"drift while sinking 30 m in a 0.1 m/s current, km",24.5
+"nickel released, kg per net t CO2 (undiscounted), Norway S",3.59
+"sea water needed to keep added nickel under 8.6 micrograms a litre, m3/s, Norway S",1930
+"rock lying undissolved at steady state, Mt, Norway S",4.39
+"area for that rock at 1.4 kg/m2, km2, Norway S",3140
+"nickel released, kg per net t CO2 (undiscounted), Norway M",3.6
+"sea water needed to keep added nickel under 8.6 micrograms a litre, m3/s, Norway M",7600
+"rock lying undissolved at steady state, Mt, Norway M",13
+"area for that rock at 1.4 kg/m2, km2, Norway M",9300
+"nickel released, kg per net t CO2 (undiscounted), Oman M",8.29
+"sea water needed to keep added nickel under 8.6 micrograms a litre, m3/s, Oman M",7740
+"rock lying undissolved at steady state, Mt, Oman M",7.77
+"area for that rock at 1.4 kg/m2, km2, Oman M",5550
+"nickel released, kg per net t CO2 (undiscounted), Philippines M",4.95
+"sea water needed to keep added nickel under 8.6 micrograms a litre, m3/s, Philippines M",7730
+"rock lying undissolved at steady state, Mt, Philippines M",8.78
+"area for that rock at 1.4 kg/m2, km2, Philippines M",6270
+"area of 100 km of surf 200 m wide, km2",20
+"rock it holds at 150 kg/m2, Mt",3
+"rock it holds at 1.4 kg/m2, Mt",0.028
+"net CO2 a year from that, t (1.4 kg/m2, works rate, Norway)",707
+"measuring alone at that loading, $3M a year, $ per t",4250
+"tank uptake scaled to 28 C by the rate law, t CO2 per t rock over 25 y, fine 6 %",0.34
+"tank uptake scaled to 28 C by the rate law, t CO2 per t rock over 25 y, fine 10 %",0.178
+"Duck pilot: $ per net t as designed ($12M for a projected 5,000 t)",2400
+same without monitoring ($5M),1000
+3 % of it,72
+Duck pilot: $ per t of rock placed without monitoring,602
+Norway S: net t per t rock (discounted) needed for 3 % at works costs,1.06
+Norway S: used,0.232
+Norway S: all-in $ per t rock allowed at 3 %,5.57
+"Norway S: used, $ per t rock",25.4
+Oman M: net t per t rock (discounted) needed for 3 % at works costs,1.45
+Oman M: used,0.164
+Oman M: all-in $ per t rock allowed at 3 %,2.82
+"Oman M: used, $ per t rock",24.9
+"guideline 1.4 kg/m2: total rock ever allowed on 100 km of surf 200 m wide, t",28000
+"guideline 1.4 kg/m2: total net CO2 from that, once, t (Norway, undiscounted)",16400
+"guideline 1.4 kg/m2: sea bed needed for 25 years of M at 1 Mt rock a year, km2",17900
+"guideline 0.059 kg/m2: total rock ever allowed on 100 km of surf 200 m wide, t",1180
+"guideline 0.059 kg/m2: total net CO2 from that, once, t (Norway, undiscounted)",690
+"guideline 0.059 kg/m2: sea bed needed for 25 years of M at 1 Mt rock a year, km2",424000
+"surf design loading over the guideline, times, at 1.4 kg/m2",107
+same at 0.059 kg/m2,2540
+"surf rate factor for sea temperature, Norway 9 C",0.52
+"same, Oman 28 C",2.67

@@ -1,0 +1,6 @@
+situation,design,current_cost,target,floor_physics_and_materials,best_ends,works_nth,expected_nth,works_first,expected_first,pct_floor,pct_best_ends,pct_works_nth,pct_expected_nth,pct_works_first,pct_expected_first,pct_floor_on_low_C0,lowest_best_ends_any_design,design_of_that
+norway,WK,799,24,60.7,213,403,502,694,1450,7.59,26.7,50.5,62.8,86.9,181,8.94,126,WH
+quebec,WH,1010,30.3,52.5,118,362,515,656,1710,5.2,11.7,35.8,51,65,170,8.52,118,WH
+alberta,WK,873,26.2,37,169,353,441,741,1600,4.24,19.3,40.4,50.5,84.8,184,6.7,102,WH
+patagonia,WK,689,20.7,40.1,153,297,384,588,1310,5.82,22.3,43.1,55.8,85.3,191,7.06,122,WF
+wyoming,WK,872,26.1,35.9,171,352,438,740,1600,4.12,19.6,40.4,50.3,84.9,184,6.53,114,WF

@@ -1,0 +1,11 @@
+quantity,value,tag
+"capital CAD, low (provincial listing, U)",39200000,U
+"capital CAD, high (press, U)",50000000,U
+"nameplate t/yr (30,000 t over 10 years, S)",3000,S
+"energy kWh/t (partners' target, S)",1000,S
+"as designed, low",1480,D
+"as designed, high",1850,D
+"phase 1, CAD 34.4m project value for four units and about 1,500 t/yr (page opened by the checker, S)",2490,D on S
+certificates t per year rate in commissioning,47,D on S(N)
+"as delivered, capital and upkeep only",74200,D
+check: generic first plant rebuilt (machines_e20 gives 916),879,D

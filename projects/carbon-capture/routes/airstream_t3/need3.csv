@@ -1,0 +1,8 @@
+line,usd_per_net_t
+"capture plant installed, $40 per t-year, at 7.7 % a year",3.34
+"upkeep and labour, 2 % of that",0.8
+"power, 0.25 MWh/t at $15 (no heat bought)",3.75
+"sorbent, 0.2 kg/t at $10",2
+"compression, transport, storage at the gate",5
+monitoring and registry,1
+TOTAL at net factor 0.97,16.4

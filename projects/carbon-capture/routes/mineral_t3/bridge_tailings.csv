@@ -1,0 +1,8 @@
+"cumulative change, then expected with restart risk",usd_per_net_t,net_t_per_yr
+T if it works,83,25389
+no thinner lifts,128,10312
+"50 passes a year, gain 20 t/ha",152,13433
+$80 a pass instead of $25,348,13433
+"monitoring $0.8M, overhead 20 %, fee $8, 80 % credited",410,12643
+expected if the idle mine restarts with chance 0.5 (0.5 M spent if not),135,
+expected if the idle mine restarts with chance 0.25 (0.5 M spent if not),141,

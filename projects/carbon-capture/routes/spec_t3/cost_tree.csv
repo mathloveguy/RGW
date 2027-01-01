@@ -1,0 +1,55 @@
+design,case,line,usd_per_net_t
+A,floor,holes and blowers,24.8
+A,floor,electricity,9.34
+A,floor,"staff, monitoring, water, permits",4.55
+A,floor,"(pressure, Pa)",759
+A,floor,(t a year per inlet hole),25.7
+A,floor,"(spacing radius, m)",10.6
+A,if it works,holes and blowers,222
+A,if it works,electricity,94.2
+A,if it works,"staff, monitoring, water, permits",16.5
+A,if it works,"(pressure, Pa)",2100
+A,if it works,(t a year per inlet hole),9.33
+A,if it works,"(spacing radius, m)",8.83
+B,floor,quarry,3.17
+B,floor,haul,0.912
+B,floor,grinding power,1.64
+B,floor,"media, labour",1.82
+B,floor,mill capital,2.08
+B,floor,"sea placement, land",1.28
+B,floor,monitoring,1.55
+B,floor,overhead,0.622
+B,if it works,quarry,11.8
+B,if it works,haul,9.44
+B,if it works,grinding power,13.8
+B,if it works,"media, labour",9.44
+B,if it works,mill capital,13.6
+B,if it works,"sea placement, land",11.8
+B,if it works,monitoring,9.2
+B,if it works,overhead,9.48
+C,floor,"wet net, m2",2.43
+C,floor,"basins, pumps, pipe",1.96
+C,floor,"heat exchangers, m2",2.2
+C,floor,"release vessels, vacuum, controls",2.94
+C,floor,compressor to 25 bar,4.41
+C,floor,"sorbent fill, kg",2.45
+C,floor,"nets replaced every 8 and 4 years, m2/y",1.93
+C,floor,"solution lost, kg",2.58
+C,floor,"rejected heat, MWh",2.27
+C,floor,storage in reinjection water,2.27
+C,floor,monitoring,1.96
+C,floor,staff,3.09
+C,floor,electricity,3.97
+C,if it works,"wet net, m2",24.3
+C,if it works,"basins, pumps, pipe",10.2
+C,if it works,"heat exchangers, m2",14.9
+C,if it works,"release vessels, vacuum, controls",25.6
+C,if it works,compressor to 25 bar,14.1
+C,if it works,"sorbent fill, kg",10.2
+C,if it works,"nets replaced every 8 and 4 years, m2/y",26.4
+C,if it works,"solution lost, kg",17.8
+C,if it works,"rejected heat, MWh",13.3
+C,if it works,storage in reinjection water,14.4
+C,if it works,monitoring,4.44
+C,if it works,staff,22.2
+C,if it works,electricity,13.9

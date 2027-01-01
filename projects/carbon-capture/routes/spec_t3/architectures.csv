@@ -1,0 +1,16 @@
+id,architecture,place,capital_floor_usd_per_yearly_t,kwh_floor,floor_usd_per_net_t,floor_pct_of_C0,capital_if_works,kwh_if_works,if_works_usd_per_net_t,if_works_pct_of_C0,what_decides
+A,Breathing heap: air blown into an existing dry asbestos-residue heap,"Thetford Mines, Quebec",258,462,38.7,3.83,1870,2030,332,32.9,air permeability of the heap
+B,"Peridotite ground to 10 micrometres, put in a warm sea",north coast of Oman,21.2,79.6,13.1,2.28,103,267,88.5,15.4,CO2 per tonne of rock after secondary minerals
+C,"Wet nets in the wind, rejected heat, CO2 dissolved in reinjection water","Hellisheidi, Iceland",167,110,34.4,3.75,778,250,212,23.1,installed equipment price
+S1,"Forced-air heap of looping magnesia, kiln",north coast of Oman,171,250,41.8,7.29,585,600,202,35.3,kiln and compressor remain
+S2,"New dry heap of brucite tailings (10 % brucite) instead of a wet dam, air blown in","Thetford Mines, Quebec",0,150,46.7,4.63,0,600,269,26.6,tonnes of rock per tonne of CO2
+S3,"Fresh crushed peridotite heap, air blown in, used once",north coast of Oman,0,150,63.9,11.2,0,600,528,92.2,slow rock: little reacts at millimetre size
+S4,"Open alkaline pond, kiln behind it",north coast of Oman,366,150,60.9,10.6,3930,350,808,141,pond area and evaporation
+S5,"Acid-base cells on midday sun, base to sea, acid down a well into peridotite",north coast of Oman,178,1300,45.2,7.89,1330,2200,298,52,cell energy and idle cells
+S6,"Glazed sorbent trays cycled by sun and night cold, one cycle a day",north coast of Oman,332,170,64.6,11.3,2270,400,999,174,one cycle a day makes the sorbent stock large
+S7,"Very small units, factory-made like air conditioners",north coast of Oman,150,500,54.9,9.58,1500,1500,483,84.4,mass of machine and gathering the gas
+S8,"Borrowed cement or lime kiln in its idle season, slaked lime in outdoor air heaps",north coast of Oman,225,250,48.8,8.52,670,500,195,34,heat and a part-year compressor
+S9,Plain air bubbled into water already going to basalt,"Hellisheidi, Iceland",0,16700,347,37.7,0,83300,4180,455,water holds 0.6 g of air's CO2 per m3: 1.7 million m3 a tonne
+S10,Alkaline groundwater pumped out of peridotite to open pools,north coast of Oman,208,455,35.9,6.26,2080,1520,369,64.4,"66 g per m3, and rock refills slowly"
+S11,Freezing CO2 out of polar air,"Hellisheidi, Iceland",1650,3740,248,27,13400,11200,2320,252,"1 % heat leak on 3,130 t of air already takes 3,700 kWh"
+S12,Air blown through stockpiles of crushed concrete,north coast of Oman,0,100,27.7,4.83,0,300,384,67.1,most of this uptake is counted already

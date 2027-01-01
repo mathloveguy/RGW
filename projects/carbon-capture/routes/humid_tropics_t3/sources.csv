@@ -1,0 +1,18 @@
+key,url,what_was_read,date_opened,status
+an2022,https://ornl.gov/publication/climate-impact-co2-capture-efficiency-and-levelized-cost-liquid-solvent-based-dacdirect,"page: liquid-solvent DAC; 75 % capture only above 17 C even at 90 % humidity; contactor evaporation highest in dry air; gas-only $240-409 across climates",2027-01-01,opened (first part of page)
+sendi2022,https://spiral.imperial.ac.uk/handle/10044/1/100177,"search summary only: amine solid sorbent; lower output at hot humid sites (Jakarta among them)",2027-01-01,search result only
+humid_solids,https://www.nature.com/articles/s44286-024-00032-6.pdf,"search summary only: solids co-adsorb more water than CO2; energy penalty",2027-01-01,search result only
+moisture_swing,https://par.nsf.gov/biblio/10600043-experimental-investigation-modeling-co2-water-co-sorption-isotherms-moisture-swing-sorbent-co2-direct-air-capture,"search summary only: moisture swing limited by low capacity in humid air",2027-01-01,search result only
+lime_aalborg,https://vbn.aau.dk/ws/files/814641115/1-s2.0-S2212982025002392-main.pdf,"read by the checker: above 70 % humidity carbonation is significantly faster; outdoor samples at 81 % humidity reached 75 % in 6 days at 2 mm, 50 % in about 7 at 5 mm",2027-01-01,opened
+lime_powder,https://groups.google.com/g/carbondioxideremoval/c/2Fo2cMwObMg,"search summary only: CaO powder, best result at 80 % relative humidity; passivation",2027-01-01,search result only
+pucrs,https://revistapesquisa.fapesp.br/en/system-captures-co2-from-the-atmosphere/,"Porto Alegre unit (June 2024): 15 t/y reactor, 300 t/y planned, solid sorbent, 80-120 C; no delivered tonnes",2027-01-01,opened
+pucrs_budget,https://portal.pucrs.br/en/?p=137288,"search summary only: initial investment about R$ 60 million",2027-01-01,search result only
+malaysia_mini,https://www.malaymail.com/news/what-you-think/2025/11/10/teaming-up-to-clean-our-air-using-dac-erialdi-syahrial-and-isma-arizal-ismail/197883,"search summary only: a 1 kg/day prototype planned; not confirmed built",2027-01-01,search result only
+equatic,https://pub.gov.sg/Resources/News-Room/PressReleases/2024/02/PUB-partners-UCLA-ICM-and-Equatic,"search summary only: 0.1 t/day seawater pilot in Singapore (treated in routes/ocean_t3)",2027-01-01,search result only
+gas_nigeria,https://nairametrics.com/2026/04/01/nmdpra-raises-gas-price-to-2-18-mmbtu-effective-april-2026/,"search summary only: $2.18 per MMBtu domestic base price",2027-01-01,search result only
+gas_ghana,https://www.purc.com.gh/attachment/547916-20260402040402.pdf,"search summary only: weighted gas cost $7.7-8.1 per MMBtu in 2026-27",2027-01-01,search result only
+gas_indonesia,https://www.thejakartapost.com/business/2026/07/13/industry-bemoans-lng-supply-shortfall-despite-latest-price-cut,"search summary only: capped $6.5-7, other pipeline $9.6, LNG $13 per MMBtu",2027-01-01,search result only
+gas_malaysia,https://www.petronas.com/pegt/gas-pricing-tariff/index.html,"search summary only: reference price about $9-11 per MMBtu",2027-01-01,search result only
+power_singapore,https://www.ema.gov.sg/consumer-information/electricity/buying-electricity/buying-at-regulated-tariff,"search summary only: household tariff 28.6-31.9 Singapore cents per kWh; industrial price judged",2027-01-01,search result only
+sibling,../mineral_t3/ratios.csv,"basalt figures (checked note), read by the script",2027-01-01,study note
+brooks2024,https://www.frontiersin.org/articles/10.3389/fclim.2024.1394728/full,"checker: modeled 1 Mt solvent plant gives 1.07 Mt a year in south Florida, 0.28 in Wyoming; temperature matters about three times as much as humidity",2027-01-01,opened

@@ -1,0 +1,29 @@
+situation,change_added,cost_usd_per_net_t,ratio_to_C0,target
+oman,central design,430,0.75,17.2
+oman,beds take up 160 kg/m2/y on $2/m2 ground,172,0.299,17.2
+oman,"calciner $60 per yearly t, mirrors $80/m2, 70 % to stone, 2.8 GJ",120,0.21,17.2
+oman,"stone loss 3 % at $20 a tonne, water 0.5 t",89.2,0.156,17.2
+oman,"handling $3, crew $2, upkeep 2 %",72.5,0.126,17.2
+oman,"power $10, full output, 10 % owner's costs, net 0.96",63.1,0.11,17.2
+oman,storage $7 and monitoring $1 (no source for either at these places),36,0.0628,17.2
+gulf,central design,330,0.601,16.5
+gulf,beds take up 160 kg/m2/y on $2/m2 ground,165,0.3,16.5
+gulf,"calciner $60 per yearly t, mirrors $80/m2, 70 % to stone, 2.8 GJ",111,0.203,16.5
+gulf,"stone loss 3 % at $20 a tonne, water 0.5 t",82.7,0.151,16.5
+gulf,"handling $3, crew $2, upkeep 2 %",66,0.12,16.5
+gulf,"power $10, full output, 10 % owner's costs, net 0.96",56.8,0.103,16.5
+gulf,storage $7 and monitoring $1 (no source for either at these places),35.9,0.0654,16.5
+atacama,central design,438,0.676,19.5
+atacama,beds take up 160 kg/m2/y on $2/m2 ground,180,0.277,19.5
+atacama,"calciner $60 per yearly t, mirrors $80/m2, 70 % to stone, 2.8 GJ",137,0.212,19.5
+atacama,"stone loss 3 % at $20 a tonne, water 0.5 t",104,0.16,19.5
+atacama,"handling $3, crew $2, upkeep 2 %",87.3,0.135,19.5
+atacama,"power $10, full output, 10 % owner's costs, net 0.96",77.5,0.12,19.5
+atacama,storage $7 and monitoring $1 (no source for either at these places),34.8,0.0537,19.5
+australia,central design,426,0.702,18.2
+australia,beds take up 160 kg/m2/y on $2/m2 ground,168,0.276,18.2
+australia,"calciner $60 per yearly t, mirrors $80/m2, 70 % to stone, 2.8 GJ",121,0.199,18.2
+australia,"stone loss 3 % at $20 a tonne, water 0.5 t",88.3,0.145,18.2
+australia,"handling $3, crew $2, upkeep 2 %",71.8,0.118,18.2
+australia,"power $10, full output, 10 % owner's costs, net 0.96",62.5,0.103,18.2
+australia,storage $7 and monitoring $1 (no source for either at these places),35.4,0.0584,18.2

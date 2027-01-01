@@ -1,0 +1,14 @@
+situation,change (cumulative),usd_per_net_t,percent_of_c0
+T,if it works,83.3,20.1
+T,"+ extra uptake 28 t/ha on 70% of the area, lifts at 0.0245 per t of tailings",51.4,12.4
+T,+ monitoring 0.2 M/y fixed and fee 1/t,41.3,10.0
+T,+ passes at 10/ha,31.8,7.7
+T,"+ overhead 10%, credit 0.95, small permit cost",24.7,6.0
+P,if it works,158.9,36.7
+P,+ 0.11 t net CO2 per t rock,117.8,27.2
+P,+ floor handling costs and overhead,32.2,7.4
+P,+ monitoring 3.0 per t,27.2,6.3
+B,if it works,149.9,35.7
+B,+ 0.22 t net CO2 per t rock,89.5,21.3
+B,+ floor handling costs and overhead,29.9,7.1
+B,+ monitoring 5.3 per t,18.2,4.3

@@ -1,0 +1,13 @@
+case,capital_usd_per_t_y,learning_per_doubling,doublings,capacity_mt_per_yr,plants_of_500kt
+"PH capital, from STRATOS as built (3,600)",1118,0.05,22.8,4010000,8020000
+"PH capital, from STRATOS as built (3,600)",1118,0.08,14,9170,18300
+"PH capital, from STRATOS as built (3,600)",1118,0.1,11.1,1210,2410
+"PH capital, from STRATOS as built (3,600)",1118,0.15,7.2,80.6,160
+"PH capital, from the first-plant mode (3,200)",1118,0.05,20.5,817000,1630000
+"PH capital, from the first-plant mode (3,200)",1118,0.08,12.6,3440,6890
+"PH capital, from the first-plant mode (3,200)",1118,0.1,9.98,556,1110
+"PH capital, from the first-plant mode (3,200)",1118,0.15,6.47,48.8,96.5
+"PH capital without the 5 Mt site discount, from STRATOS",1366,0.05,18.9,268000,535000
+"PH capital without the 5 Mt site discount, from STRATOS",1366,0.08,11.6,1730,3470
+"PH capital without the 5 Mt site discount, from STRATOS",1366,0.1,9.2,323,645
+"PH capital without the 5 Mt site discount, from STRATOS",1366,0.15,5.96,34.3,67.5

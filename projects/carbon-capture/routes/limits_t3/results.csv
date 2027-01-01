@@ -1,0 +1,11 @@
+situation,place,maturity,scale_mt_per_yr,energy_choice,storage_choice,physics_floor,best_analogue_floor,expected_if_built_at_those_prices,median,p10,p90,target_mid,target_low,analogue_ratio,expected_ratio
+dry gas basin,"Ector County, Texas (STRATOS)",first plant,0.500,gas kiln,compressed,4.10,130,212,206,156,no removal,18.5,16.6,0.210,0.343
+dry gas basin,"Ector County, Texas (STRATOS)","mature (1 Mt/y units, 5 Mt/y site)",5.00,gas kiln,compressed,4.10,69.6,80.3,78.9,70.7,91.7,18.5,16.6,0.113,0.130
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)",first plant,0.0360,"electric, own source when it runs",dissolved,5.30,272,440,431,330,no removal,27.6,18.8,0.296,0.479
+"volcanic heat, cold and wet","Hellisheidi, Iceland (Mammoth)","mature (1 Mt/y units, 5 Mt/y site)",5.00,"electric, own source when it runs",dissolved,5.30,77.9,87.8,86.9,79.5,97.3,27.6,18.8,0.0848,0.0956
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)",first plant,0.500,gas kiln,compressed,6.15,145,234,228,177,no removal,18.7,16.6,0.232,0.375
+"humid industrial coast, small plant","Shreveport, Louisiana (Heirloom)","mature (1 Mt/y units, 5 Mt/y site)",5.00,"electric, 25 % efficient",compressed,6.15,83.2,94.1,92.9,84.8,105,18.7,16.6,0.134,0.151
+"hot desert, cheap sun","Ibri, Oman",first plant,0.500,gas kiln,dissolved,2.64,133,209,205,163,no removal,17.2,9.12,0.232,0.365
+"hot desert, cheap sun","Ibri, Oman","mature (1 Mt/y units, 5 Mt/y site)",5.00,"electric, 25 % efficient",compressed,2.64,81.3,92.1,90.9,82.9,103,17.2,9.12,0.142,0.161
+"cold, very windy","Cabo Negro, Magallanes, Chile",first plant,0.500,gas kiln,compressed,5.05,145,233,228,179,no removal,20.7,17.0,0.211,0.338
+"cold, very windy","Cabo Negro, Magallanes, Chile","mature (1 Mt/y units, 5 Mt/y site)",5.00,"electric, own source when it runs",compressed,5.05,85.0,99.3,97.3,85.9,115,20.7,17.0,0.123,0.144

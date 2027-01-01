@@ -1,0 +1,15 @@
+situation,place,H_low,H_mid,H_high,S_low,S_mid,S_high,cheaper_plant_orderable_today,target_3pct_of_its_middle
+permian,"Ector County, Texas",552,617,686,1140,1340,1590,"H hydroxide, 500,000 t/y",18.5
+gulf,"Shreveport and Calcasieu, Louisiana",555,623,699,1100,1290,1530,"H hydroxide, 500,000 t/y",18.7
+iceland,"Hellisheidi, Iceland",,,,981,1160,1390,"S solid sorbent, 36,000 t/y",34.9
+alberta,"Innisfail, Alberta",876,1050,1270,1150,1360,1610,"H hydroxide, 500,000 t/y",31.6
+wyoming,"Painter gas plant, Wyoming",849,1010,1220,978,1170,1400,"H hydroxide, 500,000 t/y",30.4
+kenya,"Gilgil and Naivasha, Kenya",,,,1130,1350,1620,"S solid sorbent, 36,000 t/y",40.5
+oman,"Mahdha and the Hajar, Oman",621,698,784,1120,1340,1600,"H hydroxide, 500,000 t/y",20.9
+east_mesa,"East Mesa, California",,,,1260,1470,1720,"S solid sorbent, 100,000 t/y",44.1
+korea,"Ulsan and the Donghae field, Korea",859,969,1100,1460,1740,2100,"H hydroxide, 500,000 t/y",29.1
+ordos,"Ordos Basin, Inner Mongolia",,,,639,788,975,"S solid sorbent, 50,000 t/y",23.7
+tuas,"Tuas, Singapore",,,,,,,none: not a machine situation,
+halifax,"Tufts Cove, Halifax, Nova Scotia",,,,,,,none: not a machine situation,
+midwest,"Wisconsin and Michigan, USA",,,,,,,none: not a machine situation,
+chhattisgarh,"Chhattisgarh, India",,,,,,,none: not a machine situation,

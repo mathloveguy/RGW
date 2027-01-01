@@ -1,0 +1,13 @@
+situation,comparison,humid,dry
+singapore,C0: same prices with dry-place water use,686,697
+singapore,D1 middle case: same prices with dry-air uptake and spraying,611,769
+johor,C0: same prices with dry-place water use,608,614
+johor,D1 middle case: same prices with dry-air uptake and spraying,519,676
+nigeria,C0: same prices with dry-place water use,566,572
+nigeria,D1 middle case: same prices with dry-air uptake and spraying,471,628
+ghana,C0: same prices with dry-place water use,607,614
+ghana,D1 middle case: same prices with dry-air uptake and spraying,519,676
+bahia,C0: same prices with dry-place water use,604,608
+bahia,D1 middle case: same prices with dry-air uptake and spraying,511,667
+java,C0: same prices with dry-place water use,596,601
+java,D1 middle case: same prices with dry-air uptake and spraying,502,659

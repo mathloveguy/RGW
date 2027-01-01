@@ -1,0 +1,253 @@
+situation,design,case,line,usd_per_net_t
+norway,WF,best ends,capital,48.3
+norway,WF,best ends,upkeep,16.2
+norway,WF,best ends,electricity,28.7
+norway,WF,best ends,heat_or_gas,0
+norway,WF,best ends,sorbent_chemicals,10.6
+norway,WF,best ends,transport_storage,37.2
+norway,WF,best ends,monitoring,1.9
+norway,WF,if it works,capital,153
+norway,WF,if it works,upkeep,67.1
+norway,WF,if it works,electricity,109
+norway,WF,if it works,heat_or_gas,0
+norway,WF,if it works,sorbent_chemicals,43.5
+norway,WF,if it works,transport_storage,91.5
+norway,WF,if it works,monitoring,2.7
+quebec,WF,best ends,capital,48.3
+quebec,WF,best ends,upkeep,16.2
+quebec,WF,best ends,electricity,38.3
+quebec,WF,best ends,heat_or_gas,0
+quebec,WF,best ends,sorbent_chemicals,10.6
+quebec,WF,best ends,transport_storage,26.6
+quebec,WF,best ends,monitoring,1.9
+quebec,WF,if it works,capital,153
+quebec,WF,if it works,upkeep,67.1
+quebec,WF,if it works,electricity,102
+quebec,WF,if it works,heat_or_gas,0
+quebec,WF,if it works,sorbent_chemicals,43.5
+quebec,WF,if it works,transport_storage,68.6
+quebec,WF,if it works,monitoring,2.7
+alberta,WF,best ends,capital,48.3
+alberta,WF,best ends,upkeep,16.2
+alberta,WF,best ends,electricity,28.7
+alberta,WF,best ends,heat_or_gas,0
+alberta,WF,best ends,sorbent_chemicals,10.6
+alberta,WF,best ends,transport_storage,12.8
+alberta,WF,best ends,monitoring,1.9
+alberta,WF,if it works,capital,153
+alberta,WF,if it works,upkeep,67.1
+alberta,WF,if it works,electricity,109
+alberta,WF,if it works,heat_or_gas,0
+alberta,WF,if it works,sorbent_chemicals,43.5
+alberta,WF,if it works,transport_storage,27.5
+alberta,WF,if it works,monitoring,2.7
+patagonia,WF,best ends,capital,48.3
+patagonia,WF,best ends,upkeep,16.2
+patagonia,WF,best ends,electricity,28.7
+patagonia,WF,best ends,heat_or_gas,0
+patagonia,WF,best ends,sorbent_chemicals,10.6
+patagonia,WF,best ends,transport_storage,15.9
+patagonia,WF,best ends,monitoring,1.9
+patagonia,WF,if it works,capital,153
+patagonia,WF,if it works,upkeep,67.1
+patagonia,WF,if it works,electricity,97.8
+patagonia,WF,if it works,heat_or_gas,0
+patagonia,WF,if it works,sorbent_chemicals,43.5
+patagonia,WF,if it works,transport_storage,34.3
+patagonia,WF,if it works,monitoring,2.7
+wyoming,WF,best ends,capital,48.3
+wyoming,WF,best ends,upkeep,16.2
+wyoming,WF,best ends,electricity,23.9
+wyoming,WF,best ends,heat_or_gas,0
+wyoming,WF,best ends,sorbent_chemicals,10.6
+wyoming,WF,best ends,transport_storage,12.8
+wyoming,WF,best ends,monitoring,1.9
+wyoming,WF,if it works,capital,153
+wyoming,WF,if it works,upkeep,67.1
+wyoming,WF,if it works,electricity,87
+wyoming,WF,if it works,heat_or_gas,0
+wyoming,WF,if it works,sorbent_chemicals,43.5
+wyoming,WF,if it works,transport_storage,22.9
+wyoming,WF,if it works,monitoring,2.7
+norway,WH,best ends,capital,51.6
+norway,WH,best ends,upkeep,17.3
+norway,WH,best ends,electricity,7.92
+norway,WH,best ends,heat_or_gas,0
+norway,WH,best ends,sorbent_chemicals,10.6
+norway,WH,best ends,transport_storage,36.9
+norway,WH,best ends,monitoring,1.9
+norway,WH,if it works,capital,153
+norway,WH,if it works,upkeep,66.9
+norway,WH,if it works,electricity,24.1
+norway,WH,if it works,heat_or_gas,11.3
+norway,WH,if it works,sorbent_chemicals,40.8
+norway,WH,if it works,transport_storage,85.8
+norway,WH,if it works,monitoring,2.7
+quebec,WH,best ends,capital,51.6
+quebec,WH,best ends,upkeep,17.3
+quebec,WH,best ends,electricity,10.6
+quebec,WH,best ends,heat_or_gas,0
+quebec,WH,best ends,sorbent_chemicals,10.6
+quebec,WH,best ends,transport_storage,26.4
+quebec,WH,best ends,monitoring,1.9
+quebec,WH,if it works,capital,153
+quebec,WH,if it works,upkeep,66.9
+quebec,WH,if it works,electricity,22.7
+quebec,WH,if it works,heat_or_gas,11.3
+quebec,WH,if it works,sorbent_chemicals,40.8
+quebec,WH,if it works,transport_storage,64.4
+quebec,WH,if it works,monitoring,2.7
+alberta,WH,best ends,capital,51.6
+alberta,WH,best ends,upkeep,17.3
+alberta,WH,best ends,electricity,7.92
+alberta,WH,best ends,heat_or_gas,0
+alberta,WH,best ends,sorbent_chemicals,10.6
+alberta,WH,best ends,transport_storage,12.7
+alberta,WH,best ends,monitoring,1.9
+alberta,WH,if it works,capital,153
+alberta,WH,if it works,upkeep,66.9
+alberta,WH,if it works,electricity,24.1
+alberta,WH,if it works,heat_or_gas,11.3
+alberta,WH,if it works,sorbent_chemicals,40.8
+alberta,WH,if it works,transport_storage,25.8
+alberta,WH,if it works,monitoring,2.7
+norway,WK,best ends,capital,87.4
+norway,WK,best ends,upkeep,29.3
+norway,WK,best ends,electricity,3.73
+norway,WK,best ends,heat_or_gas,44.3
+norway,WK,best ends,sorbent_chemicals,0
+norway,WK,best ends,transport_storage,46.7
+norway,WK,best ends,monitoring,1.9
+norway,WK,if it works,capital,151
+norway,WK,if it works,upkeep,66.1
+norway,WK,if it works,electricity,6.27
+norway,WK,if it works,heat_or_gas,61.4
+norway,WK,if it works,sorbent_chemicals,8.5
+norway,WK,if it works,transport_storage,107
+norway,WK,if it works,monitoring,2.7
+quebec,WK,best ends,capital,111
+quebec,WK,best ends,upkeep,37.2
+quebec,WK,best ends,electricity,4.98
+quebec,WK,best ends,heat_or_gas,16.6
+quebec,WK,best ends,sorbent_chemicals,0
+quebec,WK,best ends,transport_storage,33.3
+quebec,WK,best ends,monitoring,1.9
+quebec,WK,if it works,capital,220
+quebec,WK,if it works,upkeep,96.1
+quebec,WK,if it works,electricity,5.89
+quebec,WK,if it works,heat_or_gas,27.9
+quebec,WK,if it works,sorbent_chemicals,8.5
+quebec,WK,if it works,transport_storage,80.6
+quebec,WK,if it works,monitoring,2.7
+alberta,WK,best ends,capital,104
+alberta,WK,best ends,upkeep,34.8
+alberta,WK,best ends,electricity,3.73
+alberta,WK,best ends,heat_or_gas,8.31
+alberta,WK,best ends,sorbent_chemicals,0
+alberta,WK,best ends,transport_storage,16
+alberta,WK,best ends,monitoring,1.9
+alberta,WK,if it works,capital,201
+alberta,WK,if it works,upkeep,88.1
+alberta,WK,if it works,electricity,6.27
+alberta,WK,if it works,heat_or_gas,13.9
+alberta,WK,if it works,sorbent_chemicals,8.5
+alberta,WK,if it works,transport_storage,32.2
+alberta,WK,if it works,monitoring,2.7
+patagonia,WK,best ends,capital,87.4
+patagonia,WK,best ends,upkeep,29.3
+patagonia,WK,best ends,electricity,3.73
+patagonia,WK,best ends,heat_or_gas,11.1
+patagonia,WK,best ends,sorbent_chemicals,0
+patagonia,WK,best ends,transport_storage,20
+patagonia,WK,best ends,monitoring,1.9
+patagonia,WK,if it works,capital,151
+patagonia,WK,if it works,upkeep,66.1
+patagonia,WK,if it works,electricity,5.64
+patagonia,WK,if it works,heat_or_gas,22.3
+patagonia,WK,if it works,sorbent_chemicals,8.5
+patagonia,WK,if it works,transport_storage,40.3
+patagonia,WK,if it works,monitoring,2.7
+wyoming,WK,best ends,capital,104
+wyoming,WK,best ends,upkeep,34.8
+wyoming,WK,best ends,electricity,3.11
+wyoming,WK,best ends,heat_or_gas,11.1
+wyoming,WK,best ends,sorbent_chemicals,0
+wyoming,WK,best ends,transport_storage,16
+wyoming,WK,best ends,monitoring,1.9
+wyoming,WK,if it works,capital,201
+wyoming,WK,if it works,upkeep,88.1
+wyoming,WK,if it works,electricity,5.01
+wyoming,WK,if it works,heat_or_gas,19.5
+wyoming,WK,if it works,sorbent_chemicals,8.5
+wyoming,WK,if it works,transport_storage,26.9
+wyoming,WK,if it works,monitoring,2.7
+norway,EC,best ends,capital,59.2
+norway,EC,best ends,upkeep,19.9
+norway,EC,best ends,electricity,48.1
+norway,EC,best ends,heat_or_gas,0
+norway,EC,best ends,sorbent_chemicals,10.7
+norway,EC,best ends,transport_storage,37.4
+norway,EC,best ends,monitoring,1.9
+norway,EC,if it works,capital,177
+norway,EC,if it works,upkeep,77.3
+norway,EC,if it works,electricity,141
+norway,EC,if it works,heat_or_gas,0
+norway,EC,if it works,sorbent_chemicals,52.7
+norway,EC,if it works,transport_storage,93.7
+norway,EC,if it works,monitoring,2.7
+quebec,EC,best ends,capital,75
+quebec,EC,best ends,upkeep,25.2
+quebec,EC,best ends,electricity,64.2
+quebec,EC,best ends,heat_or_gas,0
+quebec,EC,best ends,sorbent_chemicals,10.7
+quebec,EC,best ends,transport_storage,26.7
+quebec,EC,best ends,monitoring,1.9
+quebec,EC,if it works,capital,257
+quebec,EC,if it works,upkeep,113
+quebec,EC,if it works,electricity,132
+quebec,EC,if it works,heat_or_gas,0
+quebec,EC,if it works,sorbent_chemicals,52.7
+quebec,EC,if it works,transport_storage,70.3
+quebec,EC,if it works,monitoring,2.7
+alberta,EC,best ends,capital,70.3
+alberta,EC,best ends,upkeep,23.6
+alberta,EC,best ends,electricity,48.1
+alberta,EC,best ends,heat_or_gas,0
+alberta,EC,best ends,sorbent_chemicals,10.7
+alberta,EC,best ends,transport_storage,12.8
+alberta,EC,best ends,monitoring,1.9
+alberta,EC,if it works,capital,236
+alberta,EC,if it works,upkeep,103
+alberta,EC,if it works,electricity,141
+alberta,EC,if it works,heat_or_gas,0
+alberta,EC,if it works,sorbent_chemicals,52.7
+alberta,EC,if it works,transport_storage,28.1
+alberta,EC,if it works,monitoring,2.7
+patagonia,EC,best ends,capital,59.2
+patagonia,EC,best ends,upkeep,19.9
+patagonia,EC,best ends,electricity,48.1
+patagonia,EC,best ends,heat_or_gas,0
+patagonia,EC,best ends,sorbent_chemicals,10.7
+patagonia,EC,best ends,transport_storage,16
+patagonia,EC,best ends,monitoring,1.9
+patagonia,EC,if it works,capital,177
+patagonia,EC,if it works,upkeep,77.3
+patagonia,EC,if it works,electricity,126
+patagonia,EC,if it works,heat_or_gas,0
+patagonia,EC,if it works,sorbent_chemicals,52.7
+patagonia,EC,if it works,transport_storage,35.1
+patagonia,EC,if it works,monitoring,2.7
+wyoming,EC,best ends,capital,70.3
+wyoming,EC,best ends,upkeep,23.6
+wyoming,EC,best ends,electricity,40.1
+wyoming,EC,best ends,heat_or_gas,0
+wyoming,EC,best ends,sorbent_chemicals,10.7
+wyoming,EC,best ends,transport_storage,12.8
+wyoming,EC,best ends,monitoring,1.9
+wyoming,EC,if it works,capital,236
+wyoming,EC,if it works,upkeep,103
+wyoming,EC,if it works,electricity,112
+wyoming,EC,if it works,heat_or_gas,0
+wyoming,EC,if it works,sorbent_chemicals,52.7
+wyoming,EC,if it works,transport_storage,23.4
+wyoming,EC,if it works,monitoring,2.7

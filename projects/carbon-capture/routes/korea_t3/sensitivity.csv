@@ -1,0 +1,23 @@
+design,"test (mature, if it works)",usd_per_net_t
+K1,as designed,473
+K1,storage 40 per t stored,374
+K1,storage 220 per t stored,630
+K1,power 46,456
+K1,gas free,403
+K1,Korean building factor 0.8,434
+K1E,as designed,804
+K1E,storage 40 per t stored,700
+K1E,storage 220 per t stored,969
+K1E,power 46,582
+K1E,Korean building factor 0.8,752
+K2,as designed,503
+K2,storage 40 per t stored,381
+K2,storage 220 per t stored,581
+K2,power 46,471
+K2,waste heat free,459
+K2,"waste heat at the Ulsan incinerator's steam price, 9.2 per GJ",561
+K2,Korean building factor 0.8,472
+K2,sorbent 20 per t,459
+K1,"night only, 10 h a day, power 75",765
+K1E,"night only, 10 h a day, power 75",1070
+K2,"night only, 10 h a day, power 75",724

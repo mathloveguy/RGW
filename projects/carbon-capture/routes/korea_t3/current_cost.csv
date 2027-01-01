@@ -1,0 +1,8 @@
+reading,p10,median,p90,target_3pct_of_median
+baseline_t3 inputs (common C0),859,969,1100,29.1
+with land,882,995,1130,29.9
+no winter derate (cf = 1),784,870,967,26.1
+storage at 60 (60-100),754,855,975,25.7
+storage at 220 (150-300),923,1030,1160,31
+"Korean-built, capital 20 % lower",754,848,956,25.5
+"storage also charged on the kiln's own CO2, as the designs are",906,1020,1160,30.7

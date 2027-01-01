@@ -1,0 +1,19 @@
+key,url,what_was_read,status
+puro_orca,https://my.puro.earth/website/listing/audit_pdf/100,"Orca Dec 2023-Feb 2024: 241.64 t captured, 241.47 stored, 82.90 project emissions, 158.55 removed; no MWh given",opened
+ksar_flux,https://www.osti.gov/pages/biblio/2474761-sub-ambient-performance-potassium-sarcosinate-direct-air-capture-applications-co2-flux-viscosity-measurements,1 M potassium sarcosinate: 1.3e-5 to 8.0e-5 mol/m2/s over -5 to 45 C,abstract opened by the checker
+waterfall,https://climeworks.com/uploads/documents/20231129_publication_climeworks-releases-carbon-removal-production-waterfall-1701074164.pdf,"Orca nameplate up to 4,000 t, net capacity up to 3,000 t",opened
+heimildin,https://heimildin.is/FGY3,"Iceland total about 2,400 t; best year about 1,000 t; Mammoth up to 5,000-6,000 kWh/t",opened
+kenya_mittr,https://www.technologyreview.com/2025/12/22/1130153/geothermal-energy-carbon-capture-kenya-climate-solution/,"Kenya pilots; no tonnes, energy or cost reported",opened
+hummingbird,https://carbonherald.com/octavia-carbon-unveils-project-hummingbird-global-souths-first-dac-plant/,"250 t rising to 1,000 t a year planned; no cost",opened
+kengen,https://pangea.stanford.edu/ERE/db/GeoConf/papers/SGW/2026/Nyawir.pdf,Olkaria plants and wells; all separated brine reinjected,opened
+beuttler,https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2019.00010/full,"projected 400 kWh electricity and 1,600 kWh heat at 80-120 C (company authors)",opened
+orca_cost,https://www.bloomberglinea.com/2021/09/12/worlds-largest-carbon-sucking-plant-starts-making-tiny-dent-in-emissions/,"$10-15m including site and storage, operator statement, as read by machines_e20",sibling read
+mammoth_cost,https://www.canarymedia.com/articles/carbon-capture/worlds-largest-direct-air-capture-plant-starts-sucking-co2-from-the-sky,"low triple-digit millions, as read by machines_e20",sibling read
+mammoth_h1,https://www.cleanthinking.de/climeworks-mammoth-durchsatz-kosten-2026/,"675 t net in first half 2026, as read by machines_e20",sibling read
+mammoth_puro,https://puro.earth/cdr-credit-suppliers/facilities/mammoth/,"36,000 t capture capacity, about 22,000 t effective at full ramp",opened
+puro_2025,search excerpt (puro.earth output audits),Orca 205 CORCs Sep-Oct 2025,excerpt only
+puro_links,"https://my.puro.earth/document/download/338/ (and 339, 342, 910, 911) and puro.earth/documents/content/",later output audits,could_not_open (404)
+carbfix2,https://discovery-pp.ucl.ac.uk/id/eprint/10061583/,about $25 a tonne of gas mixture seen in a search excerpt only,could_not_open (403)
+carbfix_water,https://en.wikipedia.org/wiki/Carbfix,about 25 t of water per t CO2,excerpt only
+kenya_tariff,https://www.thinkgeoenergy.com/kenya-seeks-tax-breaks-to-keep-geothermal-power-prices-low/,geothermal about 7 US cents per kWh,excerpt only
+olkaria_brine,https://orkustofnun.is/gogn/unu-gtp-report/UNU-GTP-2018-10.pdf,separated brine near 156 C,excerpt only

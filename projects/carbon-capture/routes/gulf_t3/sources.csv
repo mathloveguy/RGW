@@ -1,0 +1,14 @@
+key,url,what_was_read,date_opened,status
+ogj_stratos,https://www.ogj.com/energy-transition/news/55361290/oxys-1pointfive-expects-stratos-dac-plant-online-in-second-quarter-2026,"STRATOS design 500,000 t/y; start-up state; three Class VI wells, about 722,000 t/y, about 4,400 ft",2027-01-01,opened
+stratos_capex,https://www.energyintel.com/000001a1-c75d-dd9b-adff-ef7d920f0000,"estimated construction cost $1.8bn; scope not given",2027-01-01,opened
+gccsi_storage,https://www.globalccsinstitute.com/wp-content/uploads/2025/12/Cost-of-CO2-Storage-1225.pdf,"PDF returned unreadable; no figure used",2027-01-01,could_not_open
+waha_search,https://boereport.com/2026/05/28/us-natgas-prices-at-waha-remain-negative-but-rise-to-16-week-high-as-pipeline-constraints-ease/,"search summary of Reuters reports: 2025 average $1.15, 2021-25 $2.88, 2026 to late May negative $2.38 per MMBtu",2027-01-01,search summary only
+classvi_search,https://www.ogj.com/energy-transition/article/55280386/occidental-1pointfive-secure-class-vi-permits-to-sequester-co2-at-texas-dac-plant,"search summary: EPA Class VI permits for three wells, 2025",2027-01-01,search summary only
+heirloom_tracy_search,https://www.dezeen.com/2023/11/15/heirloom-opens-first-large-scale-commercial-carbon-capture-plant-in-us/amp/,"search summary: Tracy, about 1,000 t/y, electric kiln, trays, about three days",2027-01-01,search summary only
+cypress_search,https://www.energy.gov/sites/default/files/2024-03/Project%20Cypress%20Fact%20Sheet_final.pdf,"search summary: Louisiana hub status and funding reports conflict; not used in any figure",2027-01-01,search summary only
+looping_humidity_search,https://vbn.aau.dk/ws/files/814641115/1-s2.0-S2212982025002392-main.pdf,"search summary: lime carbonation faster above 70 % relative humidity; not used in any figure",2027-01-01,search summary only
+machines_e20,../machines_e20/README.md,"STRATOS rebuild, first-plant model",2027-01-01,opened
+passive_e20,../passive_e20/README.md,"design lines and inputs (inputs.csv, script)",2027-01-01,opened
+buydown_e20,../buydown_e20/README.md,"doublings and spending to reach a mature plant",2027-01-01,opened
+hub_e20,../hub_e20/README.md,"compression and injection floor (first part only)",2027-01-01,opened
+ancillary,../replication/ancillary/README.md,"storage chain figures (lines found by text search)",2027-01-01,opened
