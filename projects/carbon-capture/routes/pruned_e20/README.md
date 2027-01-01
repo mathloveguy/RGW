@@ -85,6 +85,8 @@ A row was flagged if its coarse cost was below $605 (class A) or $85 (class B). 
 
 No permission or failure chance has data behind it. The extra lakes use 40,000 draws, not 200,000.
 
+1 January 2027: [list.csv](list.csv) gives the manure-slurry row (about $299) class A; it should read "unproven", as this README treats it, and is to be corrected through the script at the next edit. One pass over the other rows' classes found no other disagreement with this README.
+
 ## Independent check (1 Jan 2027, second AI session)
 
 **Confirmed.** The delivered script reproduced all four CSVs byte for byte. Registry tonnages and contract averages match their pages.
@@ -92,3 +94,5 @@ No permission or failure chance has data behind it. The extra lakes use 40,000 d
 **Changed (before -> after).** Yeongam $705 -> $1,790. Calibration rows and stress ranges added. Rows 131 -> 136; omitted places 29 -> 27 (canals and Sargassum are regions). Dangjin and Narva no longer stand beside Magadi and Rosignano as equals. "Sell at $270 and $460" -> forward-contract averages.
 
 **Could not confirm.** Any yield, consent chance or crew cost; Dangjin capacity; why our models of Halifax and Kvina give five to six times the contract averages (their figures are not to be quoted). The notes behind Illinois, Mount Keith, Attarat, Oman and class B were not re-audited line by line.
+
+1 January 2027: [list.csv](list.csv) gives the manure-slurry row (about $299) class A; it should read "unproven", as this README treats it, and is to be corrected through the script at the next edit. One pass over the other rows' classes found no other disagreement with this README.
