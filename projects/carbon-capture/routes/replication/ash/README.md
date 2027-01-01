@@ -1,5 +1,7 @@
 # Calcium-rich ash carbonated in place: blind rebuild, checked
 
+> **Later findings (1 January 2027):** a coarse expected cost now exists for oil-shale ash at Narva, $623 a net tonne, possibly several times too low ([pruned_e20](../../pruned_e20/README.md)).
+
 31 December 2026. **Rebuild by one AI session, corrected by a second; desk work only.** No measurement, no quote, no expert review. The model was frozen ([`frozen.csv`](frozen.csv)) before the study under `routes/` was opened. 2025 US dollars per net tonne of CO2 from air, capital at 7.5 %, class A storage (carbonate). Tags: [S] read, [D] derived, [A] assumed, [U] search excerpt only.
 
 ## Answer

@@ -1,0 +1,67 @@
+project,kind,step_or_item,value,fall_usd_per_t,share_of_gap_percent,net_t_per_y,support,note
+halifax,bridge,"0. Model as published: sibling note's best size, all permission outcomes",1470,,,3130,,"pruned_e20/results.csv, central odds"
+halifax,line of the published model,alkali,747,,51 (share of cost),,,
+halifax,line of the published model,crew,373,,25 (share of cost),,,
+halifax,line of the published model,upkeep,35,,2.4 (share of cost),,,
+halifax,line of the published model,overhead,89.4,,6.1 (share of cost),,,
+halifax,line of the published model,monitoring,82.8,,5.6 (share of cost),,,
+halifax,line of the published model,capital,79.3,,5.4 (share of cost),,,
+halifax,line of the published model,studies and permits,29.9,,2 (share of cost),,,
+halifax,line of the published model,conditions on permits,24.1,,1.6 (share of cost),,,
+halifax,line of the published model,refused applications,8.3,,0.56 (share of cost),,,
+halifax,bridge,1. Built to the contract's yearly tonnes,1090,379,32,12700,size: document; cost scaling: judgment,about 40500 t of alkali a year; contract tonnes / 5 delivery years; scaling rules stretched beyond one site
+halifax,bridge,2. Permission already held; refused projects not counted,1080,10.2,0.86,23000,document (trial approvals / dosing took place) for the small project only,the study's rule counts refusals; a seller does not
+halifax,bridge,3. No failure or early stop,968,112,9.4,23000,partly document,"no uptake failure, no early stop; verified tonnes exist, but uptake is modeled"
+halifax,bridge,4. Capital and studies written off or paid by grants and investors,922,46.6,3.9,23000,"judgment: grants and equity are documented, their use on these tonnes is not",removes all capital and study cost
+halifax,bridge,5. Overhead carried elsewhere,880,41.6,3.5,23000,judgment,
+halifax,bridge,6. Monitoring and registry paid by others,845,35.3,2.9,23000,contradicted: buyer says price includes monitoring; research partners did some of it,shown to bound the effect
+halifax,bridge,"7. Left: alkali, crew and upkeep, against the contract price",272,573,48,23000,unexplained by any document,"input price or yield differs, or price is below cost"
+halifax,check,"alkali needed, t per net tonne (step 3)",1.38,,,,D,
+halifax,check,"alkali price in the model, USD/t delivered (mean)",467,,,,A,
+halifax,check,"alkali price at which step 3 equals the contract, USD/t",none: other lines alone exceed the price,,,,D,other lines at step 3: 323
+halifax,check,"price covers, USD per t of alkali, every line included",197,,,,D,
+halifax,check,net t per t of alkali at which step 3 equals the contract (model mean 0.724),2.58,,,,D,holding the yearly cost per t of alkali
+halifax,check,"model at the tonnes really verified, permit held",3320,,,626,D,"a small trial, not a business; monitoring floor of 5,000 t applies"
+kvina,bridge,"0. Model as published: sibling note's best size, all permission outcomes",2690,,,2260,,"pruned_e20/results.csv, central odds"
+kvina,line of the published model,alkali,1070,,40 (share of cost),,,
+kvina,line of the published model,crew,982,,36 (share of cost),,,
+kvina,line of the published model,upkeep,30.1,,1.1 (share of cost),,,
+kvina,line of the published model,overhead,373,,14 (share of cost),,,
+kvina,line of the published model,monitoring,117,,4.3 (share of cost),,,
+kvina,line of the published model,capital,56.4,,2.1 (share of cost),,,
+kvina,line of the published model,studies and permits,48,,1.8 (share of cost),,,
+kvina,line of the published model,conditions on permits,18.3,,0.68 (share of cost),,,
+kvina,line of the published model,refused applications,3.11,,0.12 (share of cost),,,
+kvina,bridge,1. Built to the contract's yearly tonnes,2060,636,28,9430,size: document; cost scaling: judgment,about 208000 t of alkali a year; contract tonnes / 5 delivery years; scaling rules stretched beyond one site
+kvina,bridge,2. Permission already held; refused projects not counted,2050,6.08,0.27,11100,document (trial approvals / dosing took place) for the small project only,the study's rule counts refusals; a seller does not
+kvina,bridge,3. No failure or early stop,2050,0,0,11100,not applicable,model has no separate failure line for rivers; yield is treated below
+kvina,bridge,4. Capital and studies written off or paid by grants and investors,1980,67.9,3,11100,"judgment: grants and equity are documented, their use on these tonnes is not",removes all capital and study cost
+kvina,bridge,5. Overhead carried elsewhere,1690,290,13,11100,judgment,
+kvina,bridge,6. Monitoring and registry paid by others,1650,39.7,1.8,11100,contradicted: buyer says price includes monitoring; research partners did some of it,shown to bound the effect
+kvina,bridge,"7. Left: alkali, crew and upkeep, against the contract price",458,1190,53,11100,unexplained by any document,"input price or yield differs, or price is below cost"
+kvina,check,"alkali needed, t per net tonne (step 3)",18.8,,,,D,
+kvina,check,"alkali price in the model, USD/t delivered (mean)",56.7,,,,A,
+kvina,check,"alkali price at which step 3 equals the contract, USD/t",none: other lines alone exceed the price,,,,D,other lines at step 3: 985
+kvina,check,"price covers, USD per t of alkali, every line included",24.4,,,,D,
+kvina,check,net t per t of alkali at which step 3 equals the contract (model mean 0.0532),0.238,,,,D,holding the yearly cost per t of alkali
+kvina,check,"model at the tonnes really verified, permit held",13400,,,76.7,D,"a small trial, not a business; monitoring floor of 5,000 t applies"
+kvina,check,Kvina net tonnes per t of extra limestone,0.0518,,,,D on S,
+kvina,check,"contract price times Kvina yield: USD available per t of limestone, every cost included",23.7,,,,D on S,
+kvina,check,"limestone alone at the model's USD 50/t and Kvina yield, USD per net t",965,,,,D on S and A,
+kvina,check,"Norwegian liming of salmon rivers 2005, GBP per t (GBP 4 M over about 40,000 t stated as needed)",100,,,,D on S; 2005 money,
+kvina,check,"that programme at GBP 1 = USD 1.82, 2005 USD per t, not inflated",182,,,,D; exchange rate recalled [U],
+kvina,check,"that programme at Kvina yield, USD per net t",3510,,,,D,
+kvina,check,"yield needed to meet the contract at that programme cost, t per t",0.397,,,,D,
+halifax,check,"supplier quote for magnesium hydroxide, GBP 830/t (2022 report), at GBP 1 = USD 1.33, USD per t CO2 before any other cost",1300,,,,D on S; exchange rate recalled [U],so the contract price needs a far cheaper by-product
+halifax,factor,published model / contract price,5.41,,,,D,
+halifax,factor,"model at contract size, permit held, working / contract price",3.56,,,,D,
+kvina,factor,published model / contract price,5.88,,,,D,
+kvina,factor,"model at contract size, permit held, working / contract price",4.48,,,,D,
+stress,what if every level were too high by the worst factor,Lake Magadi,95.3,,,,D; not an estimate,summary level 560 / 5.88; to reach 20 it would have to be 28 times too high
+stress,what if every level were too high by the worst factor,Rosignano,103,,,,D; not an estimate,summary level 605 / 5.88; to reach 20 it would have to be 30 times too high
+stress,what if every level were too high by the worst factor,first large capture machine,156,,,,D; not an estimate,summary level 916 / 5.88; to reach 20 it would have to be 46 times too high
+stress,what if every level were too high by the worst factor,Qingzhen heap (low),59.9,,,,D; not an estimate,summary level 352 / 5.88; to reach 20 it would have to be 18 times too high
+stress,what if every level were too high by the worst factor,"Ethanol plant, ADM",12.8,,,,D; not an estimate,summary level 75 / 5.88; to reach 20 it would have to be 3.8 times too high
+stress,what if every level were too high by the worst factor,Forest slash buried (class B),14.5,,,,D; not an estimate,summary level 85 / 5.88; to reach 20 it would have to be 4.2 times too high
+stress,what if every level were too high by the worst factor,"Wastewater paper case, 300 kt/y",9.53,,,,D; not an estimate,summary level 56 / 5.88; to reach 20 it would have to be 2.8 times too high
+stress,what if every level were too high by the worst factor,"Forest, Acre, best design (class C)",9.87,,,,D; not an estimate,summary level 58 / 5.88; to reach 20 it would have to be 2.9 times too high

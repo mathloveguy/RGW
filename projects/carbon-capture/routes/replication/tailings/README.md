@@ -1,5 +1,7 @@
 # Passive mine tailings, rebuilt blind
 
+> **Later findings (1 January 2027):** a coarse expected cost now exists for the idle Mount Keith tailings, $706-728 a net tonne, possibly several times too low ([pruned_e20](../../pruned_e20/README.md)).
+
 **Rebuild by one AI session, corrected by a second, 31 December 2026. Desk work only:** no measurement, no expert review. The first model was frozen ([frozen.csv](frozen.csv), 05:03 KST) before the study under `routes/` was opened. Costs are 2025 USD per net tonne of additional CO2 removed from air; storage is carbonate (class A). Tags: [S] opened source, [D] computed in [replication.py](replication.py), [A] assumed, [U] unverified.
 
 ## Findings

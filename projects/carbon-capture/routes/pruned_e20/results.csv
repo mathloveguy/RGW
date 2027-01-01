@@ -1,0 +1,61 @@
+key,route,place,design,odds,chance_granted,chance_with_conditions,expected_usd_per_net_t,expected_net_t_per_y,share_le_20,share_le_50,share_le_100,p10,median,p90,share_no_removal,cost_if_granted_usd_per_net_t,stress_low_if_screen_like,stress_high_if_screen_like
+slag,Ground slag in cooling water,"Dangjin coal station and steelworks, Korea","182,000 t slag/y (+250 umol/kg)",central,0.01,0.06,604,968,0,0,0,no removal,no removal,no removal,0.938,498,2400,3600
+slag,Ground slag in cooling water,"Dangjin coal station and steelworks, Korea","182,000 t slag/y (+250 umol/kg)",unfavourable,0.003,0.02,746,318,,,,,,,,498,,
+slag,Ground slag in cooling water,"Dangjin coal station and steelworks, Korea","182,000 t slag/y (+250 umol/kg)",favourable,0.03,0.15,561,2490,,,,,,,,498,,
+slag,Ground slag in cooling water,"Dangjin coal station and steelworks, Korea","91,000 t (half dose)",central,0.01,0.06,801,513,0,0,0,no removal,no removal,no removal,0.939,617,3200,4800
+slag,Ground slag in cooling water,"Dangjin coal station and steelworks, Korea","91,000 t (half dose)",unfavourable,0.003,0.02,1070,169,,,,,,,,617,,
+slag,Ground slag in cooling water,"Dangjin coal station and steelworks, Korea","91,000 t (half dose)",favourable,0.03,0.15,720,1320,,,,,,,,617,,
+slag,Ground slag in cooling water,"Dangjin coal station and steelworks, Korea","364,000 t (double dose: above the pH limit, not available)",central,0.01,0.06,601,1500,0,0,0,no removal,no removal,no removal,0.94,525,2400,3600
+slag,Ground slag in cooling water,"Dangjin coal station and steelworks, Korea","364,000 t (double dose: above the pH limit, not available)",unfavourable,0.003,0.02,692,494,,,,,,,,525,,
+slag,Ground slag in cooling water,"Dangjin coal station and steelworks, Korea","364,000 t (double dose: above the pH limit, not available)",favourable,0.03,0.15,573,3870,,,,,,,,525,,
+slag,Ground slag in cooling water,"Dangjin coal station and steelworks, Korea","182,000 t, 30 % chance of no uptake as for the canals (sensitivity: not available as a choice)",central,0.01,0.06,930,623,0,0,0,no removal,no removal,no removal,0.952,766,,
+slag,Ground slag in cooling water,"Dangjin coal station and steelworks, Korea","182,000 t, 30 % chance of no uptake as for the canals (sensitivity: not available as a choice)",unfavourable,0.003,0.02,1150,205,,,,,,,,766,,
+slag,Ground slag in cooling water,"Dangjin coal station and steelworks, Korea","182,000 t, 30 % chance of no uptake as for the canals (sensitivity: not available as a choice)",favourable,0.03,0.15,863,1600,,,,,,,,766,,
+ash,Oil-shale ash worked in place,"Auvere and Eesti ash fields, Narva, Estonia",9 passes a year,central,0.3,0.3,623,2980,0,0,0.0003,279,no removal,no removal,0.64,563,2500,3700
+ash,Oil-shale ash worked in place,"Auvere and Eesti ash fields, Narva, Estonia",9 passes a year,unfavourable,0.1,0.2,657,1490,,,,,,,,563,,
+ash,Oil-shale ash worked in place,"Auvere and Eesti ash fields, Narva, Estonia",9 passes a year,favourable,0.5,0.3,606,3980,,,,,,,,563,,
+ash,Oil-shale ash worked in place,"Auvere and Eesti ash fields, Narva, Estonia",6 passes,central,0.3,0.3,705,2350,0,0,0.00013,310,no removal,no removal,0.643,635,2800,4200
+ash,Oil-shale ash worked in place,"Auvere and Eesti ash fields, Narva, Estonia",6 passes,unfavourable,0.1,0.2,746,1170,,,,,,,,635,,
+ash,Oil-shale ash worked in place,"Auvere and Eesti ash fields, Narva, Estonia",6 passes,favourable,0.5,0.3,684,3130,,,,,,,,635,,
+ash,Oil-shale ash worked in place,"Auvere and Eesti ash fields, Narva, Estonia",3 passes,central,0.3,0.3,951,1510,0,0,0,394,no removal,no removal,0.643,852,3800,5700
+ash,Oil-shale ash worked in place,"Auvere and Eesti ash fields, Narva, Estonia",3 passes,unfavourable,0.1,0.2,1010,757,,,,,,,,852,,
+ash,Oil-shale ash worked in place,"Auvere and Eesti ash fields, Narva, Estonia",3 passes,favourable,0.5,0.3,921,2020,,,,,,,,852,,
+magnesia,Bought magnesia in a cooling-water outfall,"Tufts Cove power station, Halifax, Canada (operating pilot)","10,000 t feed/y",central,0.25,0.3,1470,3130,0,0,0,1010,4970,no removal,0.48,1440,5900,8800
+magnesia,Bought magnesia in a cooling-water outfall,"Tufts Cove power station, Halifax, Canada (operating pilot)","10,000 t feed/y",unfavourable,0.1,0.2,1490,1710,,,,,,,,1440,,
+magnesia,Bought magnesia in a cooling-water outfall,"Tufts Cove power station, Halifax, Canada (operating pilot)","10,000 t feed/y",favourable,0.55,0.25,1450,4550,,,,,,,,1440,,
+magnesia,Bought magnesia in a cooling-water outfall,"Tufts Cove power station, Halifax, Canada (operating pilot)","5,000 t",central,0.25,0.3,1830,1560,0,0,0,1250,6010,no removal,0.48,1760,7400,11000
+magnesia,Bought magnesia in a cooling-water outfall,"Tufts Cove power station, Halifax, Canada (operating pilot)","5,000 t",unfavourable,0.1,0.2,1870,854,,,,,,,,1760,,
+magnesia,Bought magnesia in a cooling-water outfall,"Tufts Cove power station, Halifax, Canada (operating pilot)","5,000 t",favourable,0.55,0.25,1800,2280,,,,,,,,1760,,
+magnesia,Bought magnesia in a cooling-water outfall,"Tufts Cove power station, Halifax, Canada (operating pilot)","2,000 t",central,0.25,0.3,2690,626,0,0,0,1830,9100,no removal,0.48,2540,11000,16000
+magnesia,Bought magnesia in a cooling-water outfall,"Tufts Cove power station, Halifax, Canada (operating pilot)","2,000 t",unfavourable,0.1,0.2,2790,341,,,,,,,,2540,,
+magnesia,Bought magnesia in a cooling-water outfall,"Tufts Cove power station, Halifax, Canada (operating pilot)","2,000 t",favourable,0.55,0.25,2610,910,,,,,,,,2540,,
+magnesia,Bought magnesia in a cooling-water outfall,"Tufts Cove power station, Halifax, Canada (operating pilot)","20,000 t, cheap low-carbon feed (sensitivity: not available, not an expected case)",central,0.25,0.3,712,7930,0,0,0,542,1550,no removal,0.476,697,,
+magnesia,Bought magnesia in a cooling-water outfall,"Tufts Cove power station, Halifax, Canada (operating pilot)","20,000 t, cheap low-carbon feed (sensitivity: not available, not an expected case)",unfavourable,0.1,0.2,721,4320,,,,,,,,697,,
+magnesia,Bought magnesia in a cooling-water outfall,"Tufts Cove power station, Halifax, Canada (operating pilot)","20,000 t, cheap low-carbon feed (sensitivity: not available, not an expected case)",favourable,0.55,0.25,705,11500,,,,,,,,697,,
+river,Ground limestone dosed into acidified rivers,Kvina (Norway) and Nova Scotia rivers (operating),"50,000 t stone/y",central,0.6,0.25,2690,2260,0,0,0,1620,3060,no removal,0.164,2670,11000,16000
+river,Ground limestone dosed into acidified rivers,Kvina (Norway) and Nova Scotia rivers (operating),"50,000 t stone/y",unfavourable,0.4,0.25,2700,1730,,,,,,,,2670,,
+river,Ground limestone dosed into acidified rivers,Kvina (Norway) and Nova Scotia rivers (operating),"50,000 t stone/y",favourable,0.8,0.15,2680,2530,,,,,,,,2670,,
+river,Ground limestone dosed into acidified rivers,Kvina (Norway) and Nova Scotia rivers (operating),"20,000 t",central,0.6,0.25,3550,907,0,0,0,2130,3990,no removal,0.161,3490,14000,21000
+river,Ground limestone dosed into acidified rivers,Kvina (Norway) and Nova Scotia rivers (operating),"20,000 t",unfavourable,0.4,0.25,3570,694,,,,,,,,3490,,
+river,Ground limestone dosed into acidified rivers,Kvina (Norway) and Nova Scotia rivers (operating),"20,000 t",favourable,0.8,0.15,3520,1010,,,,,,,,3490,,
+river,Ground limestone dosed into acidified rivers,Kvina (Norway) and Nova Scotia rivers (operating),"5,000 t",central,0.6,0.25,6560,227,0,0,0,3910,7380,no removal,0.161,6350,26000,39000
+river,Ground limestone dosed into acidified rivers,Kvina (Norway) and Nova Scotia rivers (operating),"5,000 t",unfavourable,0.4,0.25,6680,173,,,,,,,,6350,,
+river,Ground limestone dosed into acidified rivers,Kvina (Norway) and Nova Scotia rivers (operating),"5,000 t",favourable,0.8,0.15,6460,253,,,,,,,,6350,,
+river,Ground limestone dosed into acidified rivers,Kvina (Norway) and Nova Scotia rivers (operating),"50,000 t, three times the Kvina yield and cheap stone (sensitivity: not available, not an expected case)",central,0.6,0.25,684,7350,0,0,0,520,722,no removal,0.152,677,,
+river,Ground limestone dosed into acidified rivers,Kvina (Norway) and Nova Scotia rivers (operating),"50,000 t, three times the Kvina yield and cheap stone (sensitivity: not available, not an expected case)",unfavourable,0.4,0.25,688,5620,,,,,,,,677,,
+river,Ground limestone dosed into acidified rivers,Kvina (Norway) and Nova Scotia rivers (operating),"50,000 t, three times the Kvina yield and cheap stone (sensitivity: not available, not an expected case)",favourable,0.8,0.15,680,8220,,,,,,,,677,,
+canal,Basalt fines at an irrigation canal head,"Deccan canals, India (region, no canal named)",3 Mt rock/y,central,0.1,0.2,1240,7010,0,0,0,714,no removal,no removal,0.803,1160,,
+canal,Basalt fines at an irrigation canal head,"Deccan canals, India (region, no canal named)",3 Mt rock/y,unfavourable,0.03,0.1,1260,3040,,,,,,,,1160,,
+canal,Basalt fines at an irrigation canal head,"Deccan canals, India (region, no canal named)",3 Mt rock/y,favourable,0.3,0.3,1220,14000,,,,,,,,1160,,
+canal,Basalt fines at an irrigation canal head,"Deccan canals, India (region, no canal named)",1 Mt,central,0.1,0.2,1390,2360,0,0,0,783,no removal,no removal,0.801,1280,,
+canal,Basalt fines at an irrigation canal head,"Deccan canals, India (region, no canal named)",1 Mt,unfavourable,0.03,0.1,1440,1020,,,,,,,,1280,,
+canal,Basalt fines at an irrigation canal head,"Deccan canals, India (region, no canal named)",1 Mt,favourable,0.3,0.3,1360,4710,,,,,,,,1280,,
+canal,Basalt fines at an irrigation canal head,"Deccan canals, India (region, no canal named)",0.3 Mt,central,0.1,0.2,1850,707,0,0,0,1010,no removal,no removal,0.801,1630,,
+canal,Basalt fines at an irrigation canal head,"Deccan canals, India (region, no canal named)",0.3 Mt,unfavourable,0.03,0.1,1990,306,,,,,,,,1630,,
+canal,Basalt fines at an irrigation canal head,"Deccan canals, India (region, no canal named)",0.3 Mt,favourable,0.3,0.3,1760,1410,,,,,,,,1630,,
+heap,Steel slag tilled during ageing,"Korean slag yards (Gwangyang, Pohang, Dangjin)",100 ha of yards,central,0.35,0.3,1740,554,0,0,0,809,no removal,no removal,0.545,1610,,
+heap,Steel slag tilled during ageing,"Korean slag yards (Gwangyang, Pohang, Dangjin)",100 ha of yards,unfavourable,0.15,0.25,1820,341,,,,,,,,1610,,
+heap,Steel slag tilled during ageing,"Korean slag yards (Gwangyang, Pohang, Dangjin)",100 ha of yards,favourable,0.6,0.25,1690,725,,,,,,,,1610,,
+heap,Steel slag tilled during ageing,"Korean slag yards (Gwangyang, Pohang, Dangjin)",30 ha,central,0.35,0.3,4490,166,0,0,0,2080,no removal,no removal,0.545,4050,,
+heap,Steel slag tilled during ageing,"Korean slag yards (Gwangyang, Pohang, Dangjin)",30 ha,unfavourable,0.15,0.25,4750,102,,,,,,,,4050,,
+heap,Steel slag tilled during ageing,"Korean slag yards (Gwangyang, Pohang, Dangjin)",30 ha,favourable,0.6,0.25,4300,218,,,,,,,,4050,,

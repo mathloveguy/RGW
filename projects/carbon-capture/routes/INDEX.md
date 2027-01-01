@@ -1,6 +1,6 @@
 # Index of notes and full route table
 
-This page lists 106 notes: the 74 behind the [$5 summary](README.md) and thirty-two [added for the $20 target](#added-for-the-20-expected-cost-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
+This page lists 109 notes: the 74 behind the [$5 summary](README.md) and thirty-five [added for the $20 target](#added-for-the-20-expected-cost-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
 
 ## Index
 
@@ -99,6 +99,9 @@ Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](targe
 | [anoxic_e20](anoxic_e20/README.md) | Bagasse sunk in an oxygen-free sea basin? | Storage unproven: $256 expected if a century is accepted ($344 as 1,000 years, $558 with heavy weight on failure), $219 with a permit, floor $34; research permit only | S/O |
 | [redteam_e20](redteam_e20/README.md) | Is the $20 verdict wrong? | Verdict held; unlimited sharing under undocumented rules still needs 216,000 t of alkali per works (63,000 at low site costs); about 1% judged chance of a missed route at a documented site; storage-class attack not settled | O/S |
 | [magadi_e20](magadi_e20/README.md) | Lake Magadi soda brine to the sea? | Class A: about $560 expected ($420-590 by brine, about twofold), floor $38, no project; too close to Rosignano to rank | O/S |
+| [pruned_e20](pruned_e20/README.md) | Was Lake Magadi the only real place left out? | Two full estimates, unranked; 27 rougher, none shown cheaper | O/S |
+| [soda_works_e20](soda_works_e20/README.md) | Is there a large coastal soda works that buys acid? | Soda works worldwide (35 listed, incomplete): one new acid user, Porbandar, tonnage unknown; paper cases $205-2,480; supply at $20: none | S/O |
+| [operating_e20](operating_e20/README.md) | Are the study's costs too high against operating projects? | Models 5-6x two projects' contract prices; cause undetermined | O/S |
 | [agenda_e20](agenda_e20/README.md) | Where can cost still be taken out? | No best design reaches $20; top five are not durable air; for that a microbe trial and a register search lead, both long shots | O/S |
 | [alkali_bound](alkali_bound/README.md) | Could any one works destroy enough alkali for $20? | It needs about 1.06 million t CO2-eq a year ([settled consent odds](consent_e20/README.md); 905,000 at earlier ones); the largest documented is 48,400; no single works in any sector examined reaches it at central costs, even on its chemical ceiling | S/O |
 | [microbial/fieldcheck](microbial/fieldcheck/README.md) | Do the seller's field data show a microbe gain? | They do not decide: 1.5 t CO2/ha/y, 95% interval -12.4 to 15.3; about $1,000 expected | O/S |
@@ -129,6 +132,10 @@ Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](targe
 | Family | Documented-worst | Central | Best on paper | Possible scale, Mt/y | Class | Line that sets the cost | Note |
 |---|---:|---:|---:|---|---|---|---|
 | Machine: first large hydroxide plant today, failures counted (expected; mature paper plant 289) | 3,060 | 753; expected 916 (750-1,070) | 259 | 236,000 t/y per plant, modeled; none has stored | A | capital, share of nameplate captured | [checked](machines_e20/README.md) |
+| Porbandar soda works, India: effluent no longer dosed with acid (paper case) | not given | expected 2,480 (typical reading); 205 at the ceiling | not given | 0; acid tonnage unknown | A | amount of acid bought, never published | [checked](soda_works_e20/README.md) |
+| Slag in cooling water, Dangjin, Korea (rough; low confidence) | not given | expected 604 (561-746 across permission odds) | not given | 0; idle slag and outfall not documented | A | consent; yield in an outfall | [audit](pruned_e20/README.md) |
+| Basalt fines in canals, Deccan, India (rough screen) | not given | expected 1,240 (1,220-1,260) | not given | 0 | A | lines the earlier note lacked | [audit](pruned_e20/README.md) |
+| Slag turned while ageing, Korean yards (rough screen) | not given | expected 1,740 (1,690-1,820) | not given | 0 | A | at most 100 ha of yards; site costs | [audit](pruned_e20/README.md) |
 | Heated serpentine left in air, Bell Mine, spread and turned (announced project) | not given | 1,480 (inputs at mode, plant works); expected 1,650-2,030 (two judged input sets) | 96 | 24,000 t/y announced; 0.005-0.006 expected | A | uptake per tonne and area in ordinary air, never published | [checked](serpentine_e20/README.md) |
 | Machine: hydroxide, kiln, geologic storage | 390 | 249 | 184; 202 with fans | 1,000 modeled, not shown buildable | A | kiln and contactor | [reconciled](replication/reconcile_machine/README.md) |
 | Machine: solid amine, geologic storage | 1,020 | 371 | 165; 213 with gas heat | same | A | sorbent | [reconciled](replication/reconcile_amine/README.md) |

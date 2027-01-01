@@ -1,0 +1,8 @@
+works,figure_found,source_key,tag,what_it_is,implied_alkali_t_co2eq_per_yr,expected_usd_per_net_t
+Porbandar (Nirma),HCl and 40 % CO2 gas dosed to the effluent channel; no quantity,pfr;ngt45,S,acid tonnage not found,not computable,
+Porbandar (Nirma),"checked note: typical distiller alkali at 2020-21 output, if HCl destroyed all of it",parent,"D on S, A",PAPER CASE: hypothetical; not an acid figure,5120,2480
+Porbandar (Nirma),checked note: dissolved-only ceiling at consented output,parent,"D on S, A",PAPER CASE: hypothetical; not an acid figure,41900,319
+Mithapur (Tata),"33 % HCl made on site, capacity 64,800 t/y; soda ash raw-material table lists no acid; cement-kiln exhaust gas used to carbonate soda ash effluent",tata16,S,PAPER CASE: hypothetical; no acid use documented; assumes the whole acid capacity went to the effluent,25800,504
+Kalatalav (Nirma),"HCl (100 %) 280 t/day existing, 500 proposed; 0.37 t of 32 % per t NaOH",nirmaF1,S,"chlor-alkali product, not neutralization use",not computable,
+Sutrapada (GHCL),nothing found,searches,U,acid tonnage not found,not computable,
+"Bada (GHCL, unbuilt)",hearing reply: effluent will be mixed with HCl; no quantity,eac78,S,plan only,not computable,

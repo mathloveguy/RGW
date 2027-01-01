@@ -1,6 +1,8 @@
 # Leaving acid out of alkaline wastewater: real sites and expected cost
 
 > **1 January 2027, later finding:** consent odds have since been settled: Rosignano is about $605 (500-1,130) per expected net tonne, not $497, and an expected $20 needs about 1.06 million t CO2-eq of alkali a year at one works ([consent note](../consent_e20/README.md)). Details are in dated lines at the end of this note.
+>
+> **Later findings (1 January 2027):** 35 soda and similar works were searched: none is documented to destroy more than 48,400 t of alkali a year with bought acid; one new acid-dosing soda works, Porbandar in India, has no published acid tonnage (typical reading 5,100 t CO2-eq a year, about $2,480 a net tonne) ([soda works note](../soda_works_e20/README.md)).
 
 31 December 2026, corrected the same day after an [independent check](#independent-check-31-dec-2026-second-ai-session). AI desk work from public documents. No measurement, expert review or contact with any company or agency. Tags: **[S]** read in an opened source, **[N]** from a sibling note, **[D]** derived by [`effluent_sites.py`](effluent_sites.py), **[A]** assumed, **[U]** unverified. Sources, including pages that would not open: [`sources.csv`](sources.csv). Test: an average expected cost of $20 per net tonne.
 

@@ -59,8 +59,10 @@ minerals,12,10,3,50.5,5.2,2,0,A; A/B,2014; 2018; 2020; 2024; 2025; 2026,0,reprod
 minerals/deposition,6,6,9,23,9,0,0,A,2025,0,reproduced,0,,,0,0
 minerals/leachate,11,7,5.5,39.9,7.3,0,0,A,2005; 2025,0,reproduced,6,10.9,14.2,0,0
 mrv,16,0,,,,0,0,A,2024; 2025,0,reproduced,16,,,0,0
+operating_e20,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 outlook_e20,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 pools,10,10,2.7,31.45,13.4,2,0,A,"2025 (nominal: superseded figure on assumed prices, not restated); 2025 (undated $0.5/m2 earthworks and study assumptions read as 2025)",0,reproduced,9,5,13.4,1,0
+pruned_e20,47,47,279,1220,159,0,0,"A; A by the note; storage proof as for slurry; A; CO2 from sewage microbes, not ambient air; B; B (assumed); B; A not shown; unproven",2025,0,reproduced,47,279,159,0,0
 redteam,10,10,4,52.2,,1,0,"B (assumed); B (class unproven); B assumed, not shown; none of it A",mixed 2008-2025,0,reproduced,9,8.5,,0,0
 redteam2/gypsum,3,2,43.8,1509.7,43.8,0,0,A for calcite that stays,"2025, mixed inputs not restated",0,reproduced,3,43.8,43.8,0,0
 redteam2/industrial,9,9,20.3,376.5,20.3,0,0,A; A if the carbonate stays in place; not shown,"2025, mixed inputs not restated",0,reproduced,9,20.3,20.3,0,0
@@ -96,6 +98,8 @@ roadmap,15,15,20,118.4,36.8,0,0,A,mixed 2009-2026; mixed 2014-2025,0,reproduced,
 rules_e20,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 serpentine_e20,8,8,95.5,1595,95.5,0,0,A,2025,0,reproduced,8,95.5,95.5,0,0
 slurry_e20,20,20,39.1,455,162,0,0,unproven,2025,0,reproduced,20,39.1,162,0,0
+soda_works_e20,5,5,205,631,692,0,0,A,2025,0,reproduced,5,205,692,0,0
+soda_works_e20/porbandar,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 standing_e20,6,6,44.9,138,27.7,0,0,C,2025,0,reproduced,6,44.9,27.7,0,0
 sweep,15,15,1.4,16,,2,0,A,mixed,0,reproduced,15,1.4,,2,0
 sweep_e20,16,15,15.2,118,15.2,0,0,A; B,2025,0,reproduced,12,15.2,15.2,0,0

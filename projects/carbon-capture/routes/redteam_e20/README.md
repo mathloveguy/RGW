@@ -1,5 +1,7 @@
 # Is the $20 verdict wrong? A red team
 
+> **Later findings (1 January 2027):** the lead to look first at coastal ammonia-soda works that buy acid was followed: closed under the study's rules, open only on Porbandar's unpublished acid tonnage and on works not read ([soda works note](../soda_works_e20/README.md)).
+
 **AI model results from desk work, 1 January 2027. Nothing was measured, nobody was contacted, no expert has reviewed this.** One AI session attacked the [summary's verdict](../target20/README.md) eight ways; a second model [checked](#independent-check-1-jan-2027-second-ai-session) attacks 2 to 8.
 
 2025 US dollars per net tonne of CO2; alkali counted as the CO2 it could take up. [D] computed, [A] judged, [U] unverified.

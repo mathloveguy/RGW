@@ -1,5 +1,7 @@
 # Crushed rock on cropland: blind rebuild, then checked
 
+> **Later findings (1 January 2027):** a coarse expected cost now exists for basalt on the Illinois fields, $685 a net tonne, possibly several times too low ([pruned_e20](../../pruned_e20/README.md)).
+
 **Desk work by two AI sessions. Nothing here is a measurement or an expert review.** The rebuild was frozen ([frozen.csv](frozen.csv)) before the study's notes on this route were opened. A second session corrected it; the lead figures are the corrected ones. Run `python3 -B replication.py` to rebuild all tables. How sources were opened: [sources.csv](sources.csv). Tags: [S] read in a source, [D] derived, [A] assumed, [U] unverified.
 
 ## Answer

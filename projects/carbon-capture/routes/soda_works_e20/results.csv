@@ -1,0 +1,6 @@
+case,alkali_t_co2eq_per_yr,expected_usd_per_net_t,expected_net_t_per_yr,p10,median,share_no_removal,share_le_20,share_le_50,share_le_100,side_case_undocumented_sharing_and_low_site_costs_usd_per_net_t,status
+"Porbandar, output 163,000 t, typical distiller alkali, all destroyed by HCl",5120,2480,107,9110,no removal,0.886,0,0,0,244,PAPER CASE: no documented acid tonnage
+"Porbandar, output 163,000 t, high distiller alkali, all destroyed by HCl",20500,631,428,2280,no removal,0.886,0,0,0.00055,61.2,PAPER CASE: no documented acid tonnage
+"Porbandar, consented 540,000 t, typical alkali, all destroyed by HCl",17000,758,355,2750,no removal,0.886,0,0,7e-05,73.8,PAPER CASE: no documented acid tonnage
+"Porbandar, consented 540,000 t, highest dissolved alkali (no solid lime), all destroyed by HCl",41900,319,877,1120,no removal,0.886,0,0.00013,0.01,30,PAPER CASE: no documented acid tonnage
+"Porbandar, consented 540,000 t, high alkali incl. solid lime, all destroyed by HCl (ceiling)",67800,205,1420,692,no removal,0.886,0,0.00488,0.0194,18.6,"PAPER CASE: no documented acid tonnage; the last figure is a ceiling on a ceiling, not a pass"

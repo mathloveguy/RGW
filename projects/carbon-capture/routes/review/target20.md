@@ -14,9 +14,12 @@
 - **One conditional pass under a rule change:** Rosignano, [if the acid it stops buying counts and its 33% acid is worth about $108 a tonne](../consent_e20/README.md) ($89-204 across the range of consent odds; $88 at the earlier odds). What the works pays is unknown. It is about 410 tonnes a year.
 - **Not claimed:** that it cannot be done, or that $560 or $605 is accurate. The pass/fail result is firmer than any single figure.
 
-## 2. Thirteen assumptions or readings to attack
+## 2. Fifteen assumptions or readings to attack
 
 Most decisive first (the author's judgment). "Read" means seen in an opened source. † marks a figure computed for this page by changing one input in a copy of the note's script.
+
+**0. Attack this first: the calibration gap.** [For two projects that add alkali to water and have verified tonnes](../operating_e20/README.md) (626 t at Halifax, 77 t on the Kvina river), the study's models come out five to six times the forward-contract prices (not costs). Size, permits and failures explain only 29-42% of the gap.
+*Basis:* no audited cost is published for either; the river's contract is for other sites than the measured one. *If wrong:* if the models are too high by such a factor elsewhere, every level here is too; a what-if division by 5.9 still leaves durable removal from ordinary air at real places at about $60 or more, and a larger error is not ruled out. No correction is applied. *Judge:* anyone who has run such a project, or a cost analyst.
 
 **1. No works is large enough.** An expected $20 needs one works [destroying 1.06 million t a year of alkali](../consent_e20/README.md) (counted as the CO2 it could take up) with bought acid. The largest documented is 48,400; a [check of Chinese works](../china_acid_e20/README.md) found none at the size needed for $100. Even if all their alkali counted, large works reach: alumina 576,000, soda ash 377,000, textiles 317,000.
 *Basis:* derived; capacities read, rates partly assumed; the search is English-language web only. *If wrong:* across the consent odds the need is 0.90-1.8 million; an unlimited pool of works needs 595,000 each, 475,000 at the most favorable odds, which the alumina ceiling exceeds. Every realistic reading is at most 233,000. A real 1.06 million t works would overturn the verdict on paper. *Judge:* alkaline-waste chemist.
@@ -56,6 +59,9 @@ Most decisive first (the author's judgment). "Read" means seen in an opened sour
 
 **13. Sharing costs across many works does not rescue wastewater.** Even with unlimited works and [undocumented rules](../redteam_e20/README.md) (one rule change for the class, public monitoring, no registry or permit cost), each needs about 216,000 t of alkali a year for $20, 63,000 at the lowest site costs; the largest documented is 48,400.
 *Basis:* the consent note's cost model, rerun. *If wrong:* a set of large acid-buying works, or much lower site costs. *Judge:* cost analyst.
+
+**14. The rough method fails its own test.** For [27 listed routes with a real place](../pruned_e20/README.md) there are only rougher expected figures, from about $600 upward in class A. Fed the earlier screening figures for Magadi and Rosignano, the method gave $93 and $150, 0.17 and 0.25 of the full estimates; given the full models' own costs it gave 1.1 and 1.3 times them.
+*Basis:* two calibration points, inputs chosen knowing the answers. *If wrong:* one of the 27 could be cheaper than $560, or their figures could be several times higher; none is near $100 as computed. *Judge:* cost analyst.
 
 Left out: the [chances of $20 by 2040](../outlook_e20/README.md) (0.5% and 1.6%; both models re-judged after the later results and both fell, from 1.1% and 2.5%) are forecasts and carry no verdict.
 
@@ -100,6 +106,7 @@ With one specialty only, answer yours and stop. "I cannot tell" is a useful answ
 
 For each line: **agree / too high / too low / wrong, because ...**
 
+0. Calibration gap:
 1. No works is large enough:
 2. Meaning of "expected":
 3. Consent chances:
@@ -113,3 +120,4 @@ For each line: **agree / too high / too low / wrong, because ...**
 11. A missed method:
 12. Lake Magadi:
 13. Sharing threshold:
+14. Rough method:

@@ -1,0 +1,36 @@
+place,country,capacity_t_per_yr,distiller_alkali_low_t_co2eq,typical_t_co2eq,high_incl_solid_lime_t_co2eq,dissolved_only_high_t_co2eq,reaches_sea_unreacted,acid_evidence,destroyed_by_bought_acid
+Rosignano,Italy,684085,7520,21500,85900,53100,"baseline, earns nothing: all alkali not destroyed by bought acid; not measured",documented purchase,48400 all soda-unit acid [N effluent_sites]
+Lukavac,Bosnia and Herzegovina,420000,4610,13200,52700,32600,inland or not established,none,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+Lianyungang,China,1200000,13200,37700,151000,93200,"baseline, earns nothing: all alkali not destroyed by bought acid; not measured","dosing, no tonnage",unknown; see china_acid_e20
+Tangshan,China,2300000,25300,72200,289000,179000,"baseline, earns nothing: all alkali not destroyed by bought acid; not measured","dosing, no tonnage",unknown; see china_acid_e20
+Weifang,China,1200000,13200,37700,151000,93200,"baseline, earns nothing: all alkali not destroyed by bought acid; not measured",not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+Porbandar,India,540000,5930,17000,67800,41900,"baseline, earns nothing: all alkali not destroyed by bought acid; not measured","documented dosing, tonnage not found",unknown; only the HCl share counts; the CO2 gas share is carbonated and earns nothing
+Mithapur,India,1316000,14500,41300,165000,102000,"baseline, earns nothing: all alkali not destroyed by bought acid; not measured",none; kiln gas carbonates the effluent,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+Sutrapada,India,1200000,13200,37700,151000,93200,"baseline, earns nothing: all alkali not destroyed by bought acid; not measured",not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+"Bada, Kutch",India,1100000,12100,34500,138000,85400,"baseline, earns nothing: all alkali not destroyed by bought acid; not measured",planned only,none today (not built)
+"Kalatalav, Bhavnagar",India,650000,7140,20400,81600,50500,"baseline, earns nothing: all alkali not destroyed by bought acid; not measured",not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+"Kuranga, Dwarka",India,500000,5490,15700,62800,38800,"baseline, earns nothing: all alkali not destroyed by bought acid; not measured",not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+Dhrangadhra,India,,,,,,inland or not established,not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+Mersin,Turkey,1300000,14300,40800,163000,101000,"baseline, earns nothing: all alkali not destroyed by bought acid; not measured",not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+Torrelavega,Spain,600000,6590,18800,75300,46600,"baseline, earns nothing: all alkali not destroyed by bought acid; not measured",not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+Devnya,Bulgaria,1500000,16500,47100,188000,116000,inland or not established,not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+Rheinberg,Germany,645000,7090,20200,81000,50100,inland or not established,none,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+Bernburg,Germany,600000,6590,18800,75300,46600,inland or not established,not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+Stassfurt,Germany,400000,4390,12600,50200,31100,inland or not established,not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+Dombasle,France,,,,,,inland or not established,not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+Inowroclaw (Janikowo closed or converted [U]),Poland,,,,,,inland or not established,not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+Romania,Romania,,,,,,inland or not established,not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+Northwich,United Kingdom,,,,,,inland or not established,not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+Povoa de Santa Iria,Portugal,,,,,,inland or not established,not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+Krasnoperekopsk,"Ukraine (Crimea, occupied)",698000,7670,21900,87600,54200,inland or not established,not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+Sterlitamak,Russia,,,,,,inland or not established,not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+Berezniki,Russia,500000,5490,15700,62800,38800,inland or not established,not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+Shunan,Japan,,,,,,"baseline, earns nothing: all alkali not destroyed by bought acid; not measured",not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+"Osborne, Adelaide",Australia,,,,,,"baseline, earns nothing: all alkali not destroyed by bought acid; not measured",not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+Khewra,Pakistan,425000,4670,13300,53400,33000,inland or not established,not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+south and Semnan/Shiraz,Iran,320000,3520,10000,40200,24800,inland or not established,not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+Alexandria,Egypt,,,,,,"baseline, earns nothing: all alkali not destroyed by bought acid; not measured",not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+Incheon,South Korea,,,,,,"baseline, earns nothing: all alkali not destroyed by bought acid; not measured",not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+Cabo Frio,Brazil,,,,,,"baseline, earns nothing: all alkali not destroyed by bought acid; not measured",not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+Cartagena,Colombia,,,,,,"baseline, earns nothing: all alkali not destroyed by bought acid; not measured",not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"
+Monterrey,Mexico,,,,,,inland or not established,not found,"0 documented: no bought acid shown, so nothing to claim; absence of evidence, not proof of no acid"

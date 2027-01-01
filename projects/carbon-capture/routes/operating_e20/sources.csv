@@ -1,0 +1,35 @@
+key,url,what_was_read,date_opened,status
+frontier_planetary,https://frontierclimate.com/portfolio/planetary,"USD 31.3 M for 115,211 t, 2026-30; price includes monitoring; path below USD 100 depends on cheaper alkali and sites near it",2027-01-01,opened
+frontier_planetary_news,https://frontierclimate.com/writing/planetary,announcement; operation at Tufts Cove outfall,2027-01-01,opened
+planetary_update,https://www.planetarytech.com/planetarys-summer-2025-update/,"625.6 t verified, 2024 operations; five site operators hired; upgrade from pilot; trial permit extension requested",2027-01-01,opened
+isometric_oae,https://isometric.com/writing-articles/quantifying-the-worlds-first-oae-credits,"feed is magnesium oxide and carbonate; credits for uptake to 31 March 2025, over half of the expected total; Dalhousie tracer tests and model",2027-01-01,opened
+grant_planetary,"https://search.open.canada.ca/grants/record/nrc-cnrc,172-2025-2026-Q2-1032025,current","CAD 455,300, April 2025 - March 2026, Scaling Carbon Removal at Tufts Cove; target cost below USD 250/t with the most efficient feedstock",2027-01-01,opened
+betakit,https://betakit.com/?p=378767,Series A USD 11.4 M; over CAD 22 M raised in total (October 2024),2027-01-01,opened
+trellis_planetary,https://trellis.net/article/startups-antacid-enhances-ocean-carbon-removal/,2022: price not disclosed; Shopify paid a premium to support research,2027-01-01,opened
+techcrunch,https://techcrunch.com/2025/08/26/frontier-buys-31m-worth-of-antacids-for-the-ocean,contract figures; goal below USD 100,2027-01-01,opened
+uk_phase1,https://assets.publishing.service.gov.uk/media/6281f2ed8fa8f5561bd6b806/planetary-hydrogen-phase-1-report.pdf,"Planetary's UK pilot plan: Table 7.2 magnesium hydroxide offers GBP 830-1,200/t; Table 9.1 pilot budget GBP 1.82 M, of which monitoring 0.81 M",2027-01-01,opened
+pulitzer,https://pulitzercenter.org/stories/halifaxs-big-bet-future-carbon-removal,refused (403),2027-01-01,could_not_open
+frontier_carbonrun,https://frontierclimate.com/portfolio/carbonrun,"USD 25.4 M for 55,442 t, 2025-29; price includes monitoring; path below USD 100",2027-01-01,opened
+frontier_carbonrun_news,https://frontierclimate.com/writing/carbonrun,USD 1 M research grant from Stripe; liming programmes in decline because of cost,2027-01-01,opened
+isometric_rae,https://isometric.com/writing-articles/how-the-worlds-first-river-alkalinity-enhancement-credits-were-quantified,"76.69 credits; 1,749 t dosed, 1,480 t above the existing liming; added to existing dosing at Nyland",2027-01-01,opened
+isometric_registry_carbonrun,https://registry.isometric.com/supplier/spl_1JFW0WS9H1S0GKKN,"76.69 issued at Kvina; second project under validation, none issued",2027-01-01,opened
+scotiabank,https://www.scotiabank.com/ca/en/about/perspectives.articles.impact.2025-04-dalhousie-carbonrun-river-rocks-carbon-dioxide.html,"river method costs about USD 460/t currently; goals 139 by 2030, below 69 later; bank grant for monitoring method",2027-01-01,opened
+globalnews_2024,https://globalnews.ca/news/10769882/carbonrun-carbon-limestone-rivers-nova-scotia,payment only after verification; no cost,2027-01-01,opened
+globalnews_2026,https://globalnews.ca/news/11664655/carbonrun-river-liming-nova-scotia,Kvina liming had trouble finding funds; credits as a new source,2027-01-01,opened
+grant_carbonrun_1,https://search.open.canada.ca/grants/record/nrcan-rncan%2C115-2024-2025-Q4-16399%2Ccurrent,"CAD 500,000, 2025-27",2027-01-01,opened
+grant_carbonrun_2,https://search.open.canada.ca/grants/record/nrc-cnrc%2C172-2025-2026-Q2-1033946%2Ccurrent,"CAD 100,000, 2025-26, monitoring system",2027-01-01,opened
+grant_carbonrun_3,"https://search.open.canada.ca/grants/record/nrc-cnrc,172-2023-2024-Q4-1014818,current","CAD 74,880, 2024, dosing monitor",2027-01-01,opened
+nssa,https://www.newswire.ca/news-releases/nova-scotia-salmon-association-celebrates-major-carbon-removal-milestone-through-lime-dosing-program-on-the-west-river-sheet-harbour-849444717.html,"credits sold to RBC pay running costs, limestone and monitoring; no price or tonnes",2027-01-01,opened
+nasco,https://nasco.int/wp-content/uploads/2020/02/CNL0534.pdf,"22 Norwegian rivers limed in 2005 for NOK 45 M (about GBP 4 M); about 40,000 t of limestone a year would be required; limestone is the main cost",2027-01-01,opened
+ctv,https://www.ctvnews.ca/atlantic/nova-scotia/article/nova-scotias-carbonrun-reaches-carbon-capture-milestone-with-river-liming-project/,headline only,2027-01-01,opened_partly
+carboncurve,https://carboncurve.substack.com/p/special-episode-what-does-the-25m,no transcript shown,2027-01-01,opened_partly
+frontier_2023,https://frontierclimate.com/writing/fall-2023-purchases,CarbonRun early purchase; no price by supplier,2027-01-01,opened
+frontier_grants_2026,https://frontierclimate.com/writing/innovation-grants-2026,no grant to either operator,2027-01-01,opened
+egu26,https://meetingorganizer.copernicus.org/EGU26/EGU26-21935.html,redirected to a home page,2027-01-01,could_not_open
+ecologi,https://ecologi.com/impact/projects/river-alkalinity-enhancement-in-norway,moved; new address not found (404),2027-01-01,could_not_open
+frontier_vaulted,https://frontierclimate.com/portfolio/vaulted,"USD 58.3 M for 152,480 t; transport a big cost; path to USD 100 or less",2027-01-01,opened
+axios_vaulted,https://www.axios.com/2026/09/21/vaulted-carbon-removal-debt-financing-mediobanca,loan up to USD 35 M,2027-01-01,search_summary_only
+trellis_survey,https://trellis.net/article/carbon-removals-survey-buyers-sellers/,2025 survey: air-capture sellers need USD 822 for a profit; buyers call 558 expensive (the article's wording is unclear),2027-01-01,opened
+cleanthinking,https://www.cleanthinking.de/climeworks-mammoth-durchsatz-kosten-2026/,"675 t net in first half of 2026; running cost more than halved, no figure",2027-01-01,opened
+climeworks_price,https://liveinthefuture.org/stories/dac-scorecard-carbon-removal-cost,price of about USD 800 in a 2023 deal,2027-01-01,search_summary_only
+recheck,several (keys frontier_planetary frontier_carbonrun frontier_carbonrun_news planetary_update isometric_rae scotiabank grant_planetary nasco uk_phase1),"second AI session re-read these pages; the two PDFs as text from the page-reading tool's saved copy",2027-01-01,opened

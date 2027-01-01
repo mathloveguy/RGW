@@ -1,5 +1,7 @@
 # Steel slag on a tidal shore: reconciling two models
 
+> **Later findings (1 January 2027):** a coarse expected cost now exists for slag in the Dangjin outfall, $604 a net tonne, possibly several times too low ([pruned_e20](../../pruned_e20/README.md)).
+
 31 December 2026. **AI reconciliation of two AI models' desk estimates, then checked and revised by a second AI session. No field data, no expert review.** Tags: [S] source opened, [N] sibling note, [D] derived in [`reconcile.py`](reconcile.py), [A] assumed, [U] search excerpt or recalled. 2025 dollars per net tonne of CO2, storage class A; inherited fees and wages are not restated.
 
 ## Findings

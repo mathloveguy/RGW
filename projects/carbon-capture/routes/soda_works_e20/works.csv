@@ -1,0 +1,36 @@
+operator,place,country,setting,capacity_t_soda_ash_per_yr,capacity_year_and_source,status,distiller_waste_goes_to,alkalinity_published,neutralization,ph_or_solids_limit,coverage
+Solvay,Rosignano,Italy,coast,684085,2017 output [N effluent_sites],operating,"sea, open channel [N]",excess lime [N],buys HCl [N],pH 5.5-9.5 [N],already covered
+Sisecam,Lukavac,Bosnia and Herzegovina,inland,420000,"lender review, 2013 visit [S ifc]",operating,river [N],pH 11.5 [N],none; flue gas ordered [N],pH 6.5-9 [N],already covered
+Lianyungang soda,Lianyungang,China,coast,1200000,[N china_acid_e20],status unconfirmed,"settling yard, overflow [N]",pH 10-12 [N],"acid dosing, tonnage unknown [N]",not read,already covered
+Sanyou,Tangshan,China,coast,2300000,[N china_acid_e20],operating,sea after settling [N],pH 9-11 [N],"acid dosing, maybe own waste acid [N]",not read,already covered
+Haihua,Weifang,China,coast,1200000,ammonia-soda line [N china_acid_e20]; 3.0 Mt company [N alkali_bound],operating,not read,not read,nothing found [N],not read,already covered
+Nirma (Saurashtra Chemicals),Porbandar,India,coast,540000,"consent after expansion 45,020 t/month light ash, dense and bicarbonate made from it [S ngt45; reading A]; output 2020-21 about 163,000 t/y light [S ngt45]",operating,channel 1.3 km and 270 m sea diffuser [S ngt45],"distiller outlet pH 10.58, SS 928 mg/L (2021 sample) [S ngt45]","HCl and 40 % CO2 gas dosed to the diluted channel as required; acid dosing also named in the consent [S ngt45]; tonnage, split and acid origin not found","GPCB pH 6.5-9.0, SS 1300 mg/L [S ngt45]",new
+Tata Chemicals,Mithapur,India,coast,1316000,"consent amended Oct 2023, up from 1,091,000 [S ngt228b]",operating,"filtered, settled, diluted 8-10 times, 1.5 km open channel to sea [S ngt228]","final pH 7.86, SS 64 mg/L (one sample) [S ngt228]","cement-kiln exhaust gas carbonates the effluent, share not given [S tata16]; no acid described [S ngt228]; HCl made on site, consented 64,800 t/y at 33 % [S ngt228b]","pH 6.5-9.5, SS 500 mg/L [S ngt228]",named before; now read
+GHCL,Sutrapada,India,coast,1200000,company [U search],operating,sea [U],not read,not found,not read,new
+GHCL (project),"Bada, Kutch",India,coast,1100000,1.1 Mt light applied for; 0.5 Mt dense assumed made from it [S eac78; A],not built; clearance under appeal [U],sea after seawater dilution,said to be highly alkaline [S eac78],reply at public hearing: to be mixed with HCl [S eac78],not read,new
+Nirma,"Kalatalav, Bhavnagar",India,coast,650000,"company figure, sites unclear [U search]",operating,not read,not read,not found,not read,new
+RSPL,"Kuranga, Dwarka",India,coast,500000,"1,500 t/day cleared [S rspl_ec] x 333 days [A]; 547,500 at 365 days",operating [U],"treated, diluted, sea diffuser [U search]",not read,not found,not read,new
+DCW,Dhrangadhra,India,inland,,,operating [U],not read,not read,not searched,not read,new
+Sisecam,Mersin,Turkey,coast,1300000,"lender review, 2013 visit [S ifc]",operating,"settling lagoons, then sea [S ifc]",not read,none described; settling only [S ifc],not read,new
+Solvay,Torrelavega,Spain,coast (estuary; sea outfall),600000,"from Jan 2024 [S icn]; 420,000 from 2026 announced [U]",operating,submarine outfall [S miteco],"CaCl2, NaCl with minor Ca(OH)2; inorganic suspended solids [S miteco]",not found (company statements not opened: site refused earlier),not read,named before; now read
+Solvay Sodi,Devnya,Bulgaria,near coast (lake to Black Sea),1500000,"company announcement, capacity from 2008 [S chemeurope]; 1.6 Mt on a later company page [U search]",operating,Padina settling basin [U search],not read,not found,not read,new
+Solvay,Rheinberg,Germany,inland,645000,2001 [S uba],operating [U],"Rhine, no acid step [S uba]",pH 9.5-11.3 [S uba],none [S uba],not read,named before
+Solvay,Bernburg,Germany,inland,600000,2001 [S uba],operating [U],settling basins then river [S uba],not read,not found,not read,new
+Sodawerke,Stassfurt,Germany,inland,400000,2001 [S uba],operating [U],settling basins then river [S uba],not read,not found,not read,new
+Solvay,Dombasle,France,inland,,,operating [U],river [U],not read,not searched,not read,new
+Qemetica,Inowroclaw (Janikowo closed or converted [U]),Poland,inland,,,operating [U],river or ponds [U],not read,not searched,not read,new
+Govora and Ocna Mures works,Romania,Romania,inland,,,closed [U],ponds or river [U],not read,not searched,not read,new
+Tata Chemicals Europe,Northwich,United Kingdom,inland,,,soda ash closed [U],not read,not read,not searched,not read,new
+Povoa works,Povoa de Santa Iria,Portugal,estuary,,,closed [U],not read,not read,not searched,not read,new
+Crimean Soda Plant,Krasnoperekopsk,"Ukraine (Crimea, occupied)",near coast,698000,"design, all products [U search]",operating 2019 [U],sludge ponds [U],not read,not searched,not read,new
+Bashkir Soda,Sterlitamak,Russia,inland,,,operating,"white-sea ponds, river [U search]",not read,not searched,not read,new
+Berezniki Soda,Berezniki,Russia,inland,500000,about 2010 [U search],operating,"sludge ponds, Kama basin [U search]",not read,not searched,not read,new
+Tokuyama,Shunan,Japan,coast,,"no company tonnage found; a third-party 181,440 [U] not used",operating,not read,not read,not found,not read,new
+Penrice,"Osborne, Adelaide",Australia,coast (river estuary),,"325,000 recalled, not used",closed 2013-14 [U search],Port River [U],"calcium chloride, ammonia, insolubles [U]",not found,not read,new
+Lucky Core,Khewra,Pakistan,inland,425000,2018 [U search],operating,not read,not read,not searched,not read,new
+Iranian works,south and Semnan/Shiraz,Iran,not established,320000,one southern plant [U search],not established,not read,not read,not searched,not read,new
+Alexandria Sodium Carbonate,Alexandria,Egypt,coast,,,not established [U],not read,not read,not searched,not read,new
+OCI,Incheon,South Korea,coast,,,closed [U],not read,not read,not searched,not read,new
+Alcalis,Cabo Frio,Brazil,coast,,,closed [U],not read,not read,not searched,not read,new
+Alcalis de Colombia,Cartagena,Colombia,coast,,,closed [U],not read,not read,not searched,not read,new
+Industria del Alcali,Monterrey,Mexico,inland,,,operating [U],not read,not read,not searched,not read,new

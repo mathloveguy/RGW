@@ -1,0 +1,22 @@
+key,url,what_was_read,date_opened,status
+ngt45,https://www.greentribunal.gov.in/sites/default/files/news_updates/Oversight%20Committee%20Report%20in%20Appeal%20No.%2045-2020%20(page%20nos.%20324-419).pdf,"Porbandar: consent, effluent, HCl and CO2 dosing, samples",2027-01-01,opened
+ngt228,https://www.greentribunal.gov.in/sites/default/files/news_updates/Report%20by%20GPCB%20in%20OA%20No.228-2024%20(page%20nos.362-413).pdf,"Mithapur: treatment, limits, sample, capacities",2027-01-01,opened
+eac78,https://environmentclearance.nic.in/writereaddata/Form-1A/Minutes/1305202441773775ApprovedMinutesPariveshPortal1-30-4-2024.pdf,GHCL Bada project; public-hearing reply on HCl,2027-01-01,opened
+eac170,https://environmentclearance.nic.in/writereaddata/Form-1A/Minutes/14062017J3K9U2FOFinalMinutes_170thMeeting_CRZ.pdf,Mithapur outfall item; no HCl found,2027-01-01,"opened (first tool refused the certificate; read with curl, certificate checked)"
+rspl_ec,https://www.rsplgroup.com/pdf/ec_and_crz_clearance_2015.pdf,"1,500 t/day; scanned, text layer only",2027-01-01,opened
+uba,https://www.umweltbundesamt.de/system/files/medien/publikation/long/3233.pdf,"German capacities, Rheinberg pH, settling basins",2027-01-01,opened
+miteco,https://www.miteco.gob.es/content/dam/miteco/images/es/solicituddragadoemisariosolvay_tcm30-523713.pdf,Torrelavega effluent composition,2027-01-01,opened
+icn,https://www.indianchemicalnews.com/chemical/solvay-to-reduce-the-production-capacity-of-its-torrelavega-plant-by-300-kilotons-per-annum-19151,Torrelavega capacity 600 kt,2027-01-01,opened
+tgm,https://environmentclearance.nic.in/writereaddata/Form-1A/HomeLinks/TGM_Soda%20Ash_160910_NK.pdf,"Table 3-4: 7-20-80 kg CaO and 9-30 kg OH per t, 8.5-10.7 m3/t, before treatment",2027-01-01,opened (checker)
+ngt228b,https://www.greentribunal.gov.in/sites/default/files/news_updates/Affidavit%20in%20Reply%20by%20R-2%20in%20OA%20No.228-2024%20(page%20nos.101-346).pdf,"Mithapur consent amendment of Oct 2023: soda ash 1,316,000 t/y, 33 % HCl 64,800 t/y",2027-01-01,opened (checker)
+tata16,https://environmentclearance.nic.in/writereaddata/Online/TOR/04_May_2016_172107557VLKD0QLPAnnexure-PreFeasibilityReport(PFR).pdf,Mithapur: kiln exhaust gas used for carbonation of soda ash effluent,2027-01-01,opened (checker)
+ifc,https://disclosures.ifc.org/project-detail/ESRS/34669/soda-sanayii,"Mersin 1.3 Mt, lagoons then sea; Lukavac 420,000 t",2027-01-01,opened (checker)
+chemeurope,https://www.chemeurope.com/en/news/65662/solvay-sodi-expands-soda-ash-production-capacity-in-devnya-bulgaria-to-provide-for-the-growth-of-its-clients.html,Devnya 1.2 to 1.5 Mt,2027-01-01,opened (checker)
+jrc_bref,https://eippcb.jrc.ec.europa.eu/sites/default/files/2019-11/lvic-s_bref_0907.pdf,European soda works table,2027-01-01,could_not_open (temporary unavailability page)
+usgs,https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-soda-ash.pdf,country production,2027-01-01,could_not_open (403)
+tata_es,https://sustainability.tatachemicals.com/assets/environment_doc/environment-statement-2023-2420241108103748.pdf,HCl use,2027-01-01,could_not_open (timeout)
+tata_es22,https://sustainability.tatachemicals.com/assets/environment_doc/EnvStat202223_merged.pdf,HCl use,2027-01-01,could_not_open (timeout)
+csir,https://www.tatachemicals.com/tata/sites/default/files/2025-11/Ecology_Assessment_Study_Report_Aug%202026_CSIR_compressed.pdf,Mithapur effluent system,2027-01-01,could_not_open (406)
+nirma17,https://nirma.co.in/PDF/Monitoringreports/Year2017.pdf,monitoring report,2027-01-01,could_not_open (404)
+solvay,https://www.solvay.com/,Torrelavega environmental statements,2027-01-01,not attempted (site refused earlier in the study)
+searches,web search summaries,every cell tagged [U]: capacities and status of works with no opened page,2027-01-01,search summary only

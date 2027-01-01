@@ -1,0 +1,16 @@
+key,url,what_was_read,date_opened,status
+iso_oae,https://isometric.com/writing-articles/worlds-first-verified-ocean-alkalinity-enhancement-credits,"registry page (through a page reader): 625 credits for Planetary's Tufts Cove project, Halifax, issued 16 June 2025; no cost or feed tonnage",2027-01-01,opened
+iso_oae_q,https://isometric.com/writing-articles/quantifying-the-worlds-first-oae-credits,"feedstock is magnesium oxide and carbonate; first issuance covers over 50 % of expected uptake; pH below 9 at the pipe; uptake modeled",2027-01-01,opened
+planetary,https://www.planetarytech.com/planetarys-summer-2025-update/,"625.6 tonnes verified from Tufts Cove 2024 operations; a further two-year trial permit requested",2027-01-01,opened
+iso_river,https://isometric.com/writing-articles/how-the-worlds-first-river-alkalinity-enhancement-credits-were-quantified,"Kvina River, Norway: 1,749 t limestone in 97 days, 1,480 t above baseline liming; 76.69 net credits issued 20 January 2026; river limed since 1994",2027-01-01,opened
+carbonrun_f,https://frontierclimate.com/portfolio/carbonrun,"55,442 t contracted for USD 25.4 M, 2025-2029; no delivered tonnes shown",2027-01-01,opened
+bnn,https://www.bnnbloomberg.ca/business/company-news/2026/02/12/nova-scotias-carbonrun-reaches-carbon-capture-milestone-with-river-liming-project/,"76 credits for the three-month Kvina trial; no cost",2027-01-01,opened
+nssa,https://www.newswire.ca/news-releases/nova-scotia-salmon-association-celebrates-major-carbon-removal-milestone-through-lime-dosing-program-on-the-west-river-sheet-harbour-849444717.html,"lime doser on the West River (Sheet Harbour) since 2005, before any carbon credits; no tonnage or cost",2027-01-01,opened
+planetary_f,https://frontierclimate.com/portfolio/planetary,"115,211 t for USD 31.3 M, seen in a search summary this time; the same contract is in the waters note",2027-01-01,search_summary_only
+charm_s,https://charmindustrial.com/blog/learnings-from-the-field-3cs,"cost reductions in per cent only, seen in a search summary; no cost per tonne",2027-01-01,search_summary_only
+pulitzer,https://pulitzercenter.org/stories/halifaxs-big-bet-future-carbon-removal,nothing (HTTP 403),2027-01-01,could_not_open
+usgs_mg,https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-magnesium-compounds.pdf,"nothing (HTTP 403); the magnesia price stays assumed",2027-01-01,could_not_open
+planetary_2024,https://planetarytech.com/wp-content/uploads/2025/03/2024-Impact-Report.pdf,nothing (file too large for the reader),2027-01-01,could_not_open
+check_carbonrun,https://frontierclimate.com/portfolio/carbonrun,"second session: 55,442 t, USD 25.4 M, 2025-2029, Nova Scotia; no delivered tonnes (through a page reader)",2027-01-01,opened
+check_iso_river,https://isometric.com/writing-articles/how-the-worlds-first-river-alkalinity-enhancement-credits-were-quantified,"second session: 76.69 credits, 1,480 t above baseline, Kvina; no cost (through a page reader)",2027-01-01,opened
+check_planetary,https://www.planetarytech.com/planetarys-summer-2025-update/,"second session: 625.6 t from 2024 operations; no price (through a page reader)",2027-01-01,opened

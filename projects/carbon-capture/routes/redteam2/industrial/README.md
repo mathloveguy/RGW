@@ -1,5 +1,7 @@
 # Industrial free rides: can an existing operation bring air removal to $5?
 
+> **Later findings (1 January 2027):** a coarse expected cost now exists for the Attarat ash, $800 a net tonne, possibly several times too low ([pruned_e20](../../pruned_e20/README.md)).
+
 This note looked for places where industry already spreads, turns or stores alkaline material in open air, so that extra CO2 uptake might cost almost nothing. **None reaches $5 or $10 per net tonne, and none reaches $20 at a documented site.** The lowest defensible figure is a ceiling of $20 for farming bauxite residue ("red mud"), counting solid carbonate only. It assumes all reactive calcium carbonates, which nobody has measured in open air, and I found no unfarmed site to apply it to. This is AI desk work from 31 December 2026, corrected once by a second AI session (end of note): no measurement, no quotes and no expert review.
 
 Costs are 2025 US dollars per net tonne of CO2 from ambient air, before credits or revenue; input price years are mixed. Tags: [S] read in an opened source, [D] derived in [`attempt.py`](attempt.py), [N] sibling note, [A] assumed.

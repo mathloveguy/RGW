@@ -1,5 +1,7 @@
 # What the record shows about $20 durable removal
 
+> **Later findings (1 January 2027):** the two operating projects with verified tonnes are compared with the study's models in [operating_e20](../operating_e20/README.md), which adds CarbonRun's $458 forward-contract average (not listed here) beside Planetary's $272; the gap is undetermined and no correction is applied.
+
 31 December 2026. AI reading of public pages, [checked and corrected](#independent-check-1-jan-2027-second-ai-session) by a second AI session, extending the [claims review](../claims/README.md). `python3 claims_e20.py` rebuilds [table.csv](table.csv) and [sources.csv](sources.csv), where the links are. Tags: [S] read in an opened page, [N] sibling note, [D] computed, [A] assumed, [U] search summary only. US dollars per tonne of CO2, in each source's price year.
 
 **No ledger.csv:** every figure is a price, support payment, partial cost or model, none a cost per net tonne under this study's rules.

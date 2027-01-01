@@ -1,5 +1,7 @@
 # Bought acid at Chinese alkaline-wastewater works (desk check D7)
 
+> **Later findings (1 January 2027):** a wider search of soda works found no documented tonnage above Rosignano's 48,400 t; one new acid-dosing soda works, Porbandar in India, has no published acid tonnage (typical reading 5,100 t CO2-eq a year, about $2,480 a net tonne) ([soda works note](../soda_works_e20/README.md)).
+
 AI model results from desk work; nothing measured by us; nobody was contacted; no expert review.
 
 1 January 2027. Tags: **[S]** read in an opened source, **[N]** sibling note, **[D]** derived by [`china_acid_e20.py`](china_acid_e20.py), **[A]** assumed, **[U]** search summary or unopened. "CO2-eq" means one CO2 per equivalent of alkali destroyed. US$ (2025) per net tonne. Sources and failures: [`sources.csv`](sources.csv).
