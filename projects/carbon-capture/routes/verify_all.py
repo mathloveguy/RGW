@@ -110,10 +110,10 @@ ROOT = Path(__file__).resolve().parent
 SELF = Path(__file__).name
 # aerate_t3 and korea_sites_t3 import other notes; wider_t3 reads target3/situations.csv
 # The _s20 notes import earlier notes (iceland2_s20 imports iceland_s20, sites2_s20
-# imports mineral_s20); stable20
+# imports mineral_s20, as does newmine_s20; searock_s20 imports rock_sea_t3); stable20
 # reads the ratios.csv of the _s20 notes and standing_s20/standing.csv.
 RUN_LAST = ("aerate_t3", "korea_sites_t3", "iceland_s20", "iceland2_s20", "texas_s20",
-            "korea_s20", "mineral_s20", "sites2_s20", "standing_s20", "stable20", "target3", "wider_t3")
+            "korea_s20", "mineral_s20", "sites2_s20", "newmine_s20", "searock_s20", "standing_s20", "stable20", "target3", "wider_t3")
 S20_PREFIX = "steady expected (S20)"  # the 20 % target figure; a cost estimate
 S20_RATIO = 0.2
 TIMEOUT = 900  # seconds per script (gap_e20/gap.py has needed about 285 on a loaded machine)

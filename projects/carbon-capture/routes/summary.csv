@@ -83,12 +83,13 @@ magadi_e20,12,12,413,508.5,352,0,0,A,2025,0,reproduced,12,413,352,0,0
 microbial,20,20,1.9,27.05,,4,0,A if silicate-sourced; otherwise not removal,2025,0,reproduced,0,,,0,0
 microbial/fieldcheck,8,8,116,892,35.3,0,0,unproven; A by argument only if silicate-sourced,2025,0,needs a data file,8,116,35.3,0,0
 microbial/reanalysis,0,0,,,,0,0,,,0,needs a data file,0,,,0,0
-mineral_s20,72,29,106,306,17,0,0,A,2025,0,reproduced,72,106,17,0,0
+mineral_s20,72,29,106,306,17,0,0,A,2025,0,reproduced,69,142,17,0,0
 mineral_t3,16,4,131.8,224.6,18.2,0,0,A,2025,0,reproduced,16,131.8,18.2,0,0
 minerals,12,10,3,50.5,5.2,2,0,A; A/B,2014; 2018; 2020; 2024; 2025; 2026,0,reproduced,4,115,115,0,0
 minerals/deposition,6,6,9,23,9,0,0,A,2025,0,reproduced,0,,,0,0
 minerals/leachate,11,7,5.5,39.9,7.3,0,0,A,2005; 2025,0,reproduced,6,10.9,14.2,0,0
 mrv,16,0,,,,0,0,A,2024; 2025,0,reproduced,16,,,0,0
+newmine_s20,20,8,153,275,28,0,0,A,2025,0,reproduced,20,153,28,0,0
 niche_t3,12,4,252.5,395.4,14.7,0,0,A,2025,0,reproduced,12,252.5,14.7,0,0
 ocean_t3,19,5,433,1580,,0,0,A,2025,0,reproduced,19,433,,0,0
 operating_e20,0,0,,,,0,0,,,0,reproduced,0,,,0,0
@@ -134,6 +135,7 @@ roadmap,15,15,20,118.4,36.8,0,0,A,mixed 2009-2026; mixed 2014-2025,0,reproduced,
 roadmap_t3,33,33,104,346,,0,0,A; A (if the bicarbonate reaches the sea),2025,0,reproduced,33,104,,0,0
 rock_sea_t3,72,24,106,263,7.87,0,0,A,2025,0,reproduced,72,106,7.87,0,0
 rules_e20,0,0,,,,0,0,,,0,reproduced,0,,,0,0
+searock_s20,60,24,330,1635,9.22,0,0,A,2025,0,reproduced,60,330,9.22,0,0
 serpentine_e20,8,8,95.5,1595,95.5,0,0,A,2025,0,reproduced,8,95.5,95.5,0,0
 sites2_s20,10,4,2069,16542.5,640,0,0,A,2025,0,reproduced,10,2069,640,0,0
 slash_design_e20,3,3,139,146,77.6,0,0,"B (assumed, not shown)",2025,0,reproduced,3,139,77.6,0,0
@@ -144,7 +146,7 @@ spare_e20,16,16,28.8,78.9,20.7,0,0,"A (assumed); A (carbonate minerals); B (dete
 spec_t3,18,6,156,333,13.1,0,0,A,2025,0,reproduced,18,156,13.1,0,0
 stable20,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 standing_e20,6,6,44.9,138,27.7,0,0,C,2025,0,reproduced,5,58.4,38,0,0
-standing_s20,248,248,113,631.5,113,0,0,A,2025,0,reproduced,248,113,113,0,0
+standing_s20,248,248,113,631.5,113,0,0,A,2025,0,reproduced,244,134,123,0,0
 sweep,15,15,1.4,16,,2,0,A,mixed,0,reproduced,15,1.4,,2,0
 sweep_e20,16,15,15.2,118,15.2,0,0,A; B,2025,0,reproduced,12,15.2,15.2,0,0
 switch_list_e20,0,0,,,,0,0,,,0,reproduced,0,,,0,0

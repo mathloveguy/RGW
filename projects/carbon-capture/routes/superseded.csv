@@ -338,3 +338,10 @@ switch_south_e20,14,liana_e20,Liana cutting is now carried at $59 (protected log
 switch_south_e20,15,liana_e20,Liana cutting is now carried at $59 (protected logged forest); these rows allow too little for cutting that would happen anyway.,"one liana cutting on 10 crop trees a hectare, logged forest (class C, decades only)",best-defensible
 standing_e20,4,jurua_area_e20,"Jurua regrowth is now carried at about $45 (degraded pasture, standing at year 30).",forest regrowth under a payment contract (class C),"expected (E20), Acre far west: Jurua only, carbon standing at year 30"
 biogenic_cut_e20,3,ferment_site_e20,"Same Marquis row, repeated with a re-checked lower end; count it once.","fermentation CO2 stored underground (biogenic point source, not direct air capture)","expected (E20) M Marquis, appeal pending, all costs"
+standing_s20,1,searock_s20,"searock_s20, checked: $330 (41 %)",rock_standing,steady expected (S20): Aheim dunite to the Stad coast: fine rock spread thin on an open shelf
+standing_s20,2,searock_s20,"searock_s20, checked: $330 (41 %)",rock_standing,expected (E20): Aheim dunite to the Stad coast: fine rock spread thin on an open shelf
+standing_s20,3,searock_s20,"searock_s20, checked: $330 (41 %)",rock_standing,steady expected (S20): Aheim dunite to the Stad coast: dunite sand in the breaking zone
+standing_s20,4,searock_s20,"searock_s20, checked: $330 (41 %)",rock_standing,expected (E20): Aheim dunite to the Stad coast: dunite sand in the breaking zone
+mineral_s20,32,newmine_s20,V1 withdrawn by a dated line in mineral_s20: its $12 a pass has no source; see newmine_s20.,"V1 mine's own machines at marginal cost, measuring shared",if it works (T3): Mount Keith
+mineral_s20,33,newmine_s20,V1 withdrawn by a dated line in mineral_s20: its $12 a pass has no source; see newmine_s20.,"V1 mine's own machines at marginal cost, measuring shared",steady expected (S20): Mount Keith
+mineral_s20,34,newmine_s20,V1 withdrawn by a dated line in mineral_s20: its $12 a pass has no source; see newmine_s20.,"V1 mine's own machines at marginal cost, measuring shared",expected (E20): Mount Keith
