@@ -760,3 +760,109 @@ korea_sites_t3,Pulverised-coal pond ash in turned lifts,if it works (T3): Yeongh
 korea_sites_t3,Pulverised-coal pond ash in turned lifts,expected (E20): Yeongheung ash ponds,18,paper case,"PAPER CASE: no operation; no uptake measured at the site; no quotation, permit or owner consent.",yes
 korea_sites_t3,Serpentinite quarry fines in turned lifts,floor (T3): Andong serpentinite mine (tonnage assumed),19,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
 korea_sites_t3,Serpentinite quarry fines in turned lifts,if it works (T3): Andong serpentinite mine (tonnage assumed),20,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+iceland_s20,iceland_s20 Iceland,current cost (T3),1,baseline,"BASELINE: current cost, the figure a design is measured against.",yes
+iceland_s20,iceland_s20 Iceland,floor (T3),2,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+iceland_s20,iceland_s20 Iceland,if it works (T3): after 100 plants,3,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+iceland_s20,iceland_s20 Kenya,current cost (T3),7,baseline,"BASELINE: current cost, the figure a design is measured against.",yes
+iceland_s20,iceland_s20 Kenya,floor (T3),8,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+iceland_s20,iceland_s20 Kenya,if it works (T3): after 100 plants,9,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+iceland2_s20,iceland2_s20 Iceland,current cost (T3),1,baseline,"BASELINE: current cost, the figure a design is measured against.",yes
+iceland2_s20,iceland2_s20 Iceland,floor (T3),2,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+iceland2_s20,iceland2_s20 Iceland,if it works (T3): after 100 plants,3,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+texas_s20,dac_permian_s20,current cost (T3): STRATOS as designed,1,baseline,"BASELINE: current cost, the figure a design is measured against.",yes
+texas_s20,dac_permian_s20,"floor (T3): 5 Mt hydroxide and gas-kiln hub with fans, shared wells, half the plant goods factory-made",2,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+texas_s20,dac_permian_s20,"if it works (T3): 5 Mt hydroxide and gas-kiln hub with fans, shared wells, half the plant goods factory-made",3,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+texas_s20,dac_permian_s20,"steady expected (S20): 5 Mt hydroxide and gas-kiln hub with fans, shared wells, half the plant goods factory-made",4,paper case,"PAPER CASE: site, permits, engineering design, any mature operation.",yes
+texas_s20,dac_permian_s20,"expected (E20): 5 Mt hydroxide and gas-kiln hub with fans, shared wells, half the plant goods factory-made",5,paper case,"PAPER CASE: site, permits, engineering design, any mature operation.",yes
+texas_s20,dac_coast_s20,current cost (T3): STRATOS as designed,6,baseline,"BASELINE: current cost, the figure a design is measured against.",yes
+texas_s20,dac_coast_s20,"floor (T3): 5 Mt hydroxide and gas-kiln hub with fans, shared wells, half the plant goods factory-made",7,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+texas_s20,dac_coast_s20,"if it works (T3): 5 Mt hydroxide and gas-kiln hub with fans, shared wells, half the plant goods factory-made",8,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+texas_s20,dac_coast_s20,"steady expected (S20): 5 Mt hydroxide and gas-kiln hub with fans, shared wells, half the plant goods factory-made",9,paper case,"PAPER CASE: site, permits, engineering design, any mature operation.",yes
+texas_s20,dac_coast_s20,"expected (E20): 5 Mt hydroxide and gas-kiln hub with fans, shared wells, half the plant goods factory-made",10,paper case,"PAPER CASE: site, permits, engineering design, any mature operation.",yes
+korea_s20,dac_korea_s20,"floor (T3): amine modules, steam at a steel works, shared Korean offshore store",1,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+korea_s20,dac_korea_s20,"if it works (T3): amine modules, steam at a steel works, shared Korean offshore store",2,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+korea_s20,dac_korea_s20,"floor (T3): amine modules, steam, shipped abroad",5,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+korea_s20,dac_korea_s20,"if it works (T3): amine modules, steam, shipped abroad",6,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+korea_s20,dac_korea_s20,"floor (T3): 5 Mt hydroxide and gas-kiln complex, shared Korean offshore store",9,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+korea_s20,dac_korea_s20,"if it works (T3): 5 Mt hydroxide and gas-kiln complex, shared Korean offshore store",10,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+korea_s20,dac_korea_s20,"floor (T3): 5 Mt hydroxide complex, shipped abroad",13,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+korea_s20,dac_korea_s20,"if it works (T3): 5 Mt hydroxide complex, shipped abroad",14,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+korea_s20,dac_korea_s20,floor (T3): ground steel slag in the Dangjin outfall,17,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+korea_s20,dac_korea_s20,if it works (T3): ground steel slag in the Dangjin outfall,18,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+korea_s20,dac_korea_s20,steady expected (S20): ground steel slag in the Dangjin outfall,19,paper case,"PAPER CASE: site, consent, a usable store or spare slag, any operation.",yes
+korea_s20,dac_korea_s20,expected (E20): ground steel slag in the Dangjin outfall,20,paper case,"PAPER CASE: site, consent, a usable store or spare slag, any operation.",yes
+korea_s20,dac_korea_s20,"current cost (T3): hydroxide model plant, as designed",21,baseline,"BASELINE: current cost, the figure a design is measured against.",yes
+mineral_s20,"tilled tailings, thinner lifts","current cost (T3): Mount Keith, Western Australia",1,baseline,"BASELINE: current cost, the figure a design is measured against.",yes
+mineral_s20,"tilled tailings, thinner lifts","floor (T3): Mount Keith, Western Australia",2,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+mineral_s20,"tilled tailings, thinner lifts","if it works (T3): Mount Keith, Western Australia",3,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+mineral_s20,"tilled tailings, thinner lifts","steady expected (S20): Mount Keith, Western Australia",4,paper case,PAPER CASE: never run as an operation with measured extra uptake; no survey or quotation.,yes
+mineral_s20,"tilled tailings, thinner lifts","expected (E20): Mount Keith, Western Australia",5,paper case,PAPER CASE: never run as an operation with measured extra uptake; no survey or quotation.,yes
+mineral_s20,"tilled tailings, thinner lifts","current cost (T3): Baptiste, British Columbia",6,baseline,"BASELINE: current cost, the figure a design is measured against.",yes
+mineral_s20,"tilled tailings, thinner lifts","floor (T3): Baptiste, British Columbia",7,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+mineral_s20,"tilled tailings, thinner lifts","if it works (T3): Baptiste, British Columbia",8,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+mineral_s20,"tilled tailings, thinner lifts","steady expected (S20): Baptiste, British Columbia",9,paper case,PAPER CASE: never run as an operation with measured extra uptake; no survey or quotation.,yes
+mineral_s20,"tilled tailings, thinner lifts","expected (E20): Baptiste, British Columbia",10,paper case,PAPER CASE: never run as an operation with measured extra uptake; no survey or quotation.,yes
+mineral_s20,"tilled tailings, thinner lifts","current cost (T3): Crawford, Ontario",11,baseline,"BASELINE: current cost, the figure a design is measured against.",yes
+mineral_s20,"tilled tailings, thinner lifts","floor (T3): Crawford, Ontario",12,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+mineral_s20,"tilled tailings, thinner lifts","if it works (T3): Crawford, Ontario",13,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+mineral_s20,"tilled tailings, thinner lifts","steady expected (S20): Crawford, Ontario",14,paper case,PAPER CASE: never run as an operation with measured extra uptake; no survey or quotation.,yes
+mineral_s20,"tilled tailings, thinner lifts","expected (E20): Crawford, Ontario",15,paper case,PAPER CASE: never run as an operation with measured extra uptake; no survey or quotation.,yes
+mineral_s20,"tilled tailings, thinner lifts","current cost (T3): Dumont, Quebec",16,baseline,"BASELINE: current cost, the figure a design is measured against.",yes
+mineral_s20,"tilled tailings, thinner lifts","floor (T3): Dumont, Quebec",17,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+mineral_s20,"tilled tailings, thinner lifts","if it works (T3): Dumont, Quebec",18,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+mineral_s20,"tilled tailings, thinner lifts","steady expected (S20): Dumont, Quebec",19,paper case,PAPER CASE: never run as an operation with measured extra uptake; no survey or quotation.,yes
+mineral_s20,"tilled tailings, thinner lifts","expected (E20): Dumont, Quebec",20,paper case,PAPER CASE: never run as an operation with measured extra uptake; no survey or quotation.,yes
+mineral_s20,"tilled tailings, thinner lifts","current cost (T3): Turnagain, British Columbia",21,baseline,"BASELINE: current cost, the figure a design is measured against.",yes
+mineral_s20,"tilled tailings, thinner lifts","floor (T3): Turnagain, British Columbia",22,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+mineral_s20,"tilled tailings, thinner lifts","if it works (T3): Turnagain, British Columbia",23,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+mineral_s20,"tilled tailings, thinner lifts","steady expected (S20): Turnagain, British Columbia",24,paper case,PAPER CASE: never run as an operation with measured extra uptake; no survey or quotation.,yes
+mineral_s20,"tilled tailings, thinner lifts","expected (E20): Turnagain, British Columbia",25,paper case,PAPER CASE: never run as an operation with measured extra uptake; no survey or quotation.,yes
+mineral_s20,"tilled tailings, thinner lifts","current cost (T3): Kostanay (Zhitikara), Kazakhstan",26,baseline,"BASELINE: current cost, the figure a design is measured against.",yes
+mineral_s20,"tilled tailings, thinner lifts","floor (T3): Kostanay (Zhitikara), Kazakhstan",27,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+mineral_s20,"tilled tailings, thinner lifts","if it works (T3): Kostanay (Zhitikara), Kazakhstan",28,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+mineral_s20,"tilled tailings, thinner lifts","steady expected (S20): Kostanay (Zhitikara), Kazakhstan",29,paper case,PAPER CASE: never run as an operation with measured extra uptake; no survey or quotation.,yes
+mineral_s20,"tilled tailings, thinner lifts","expected (E20): Kostanay (Zhitikara), Kazakhstan",30,paper case,PAPER CASE: never run as an operation with measured extra uptake; no survey or quotation.,yes
+mineral_s20,"V1 mine's own machines at marginal cost, measuring shared",current cost (T3): Mount Keith,31,baseline,"BASELINE: current cost, the figure a design is measured against.",yes
+mineral_s20,"V1 mine's own machines at marginal cost, measuring shared",if it works (T3): Mount Keith,32,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+mineral_s20,"V2 thinner lifts only, no turning",current cost (T3): Mount Keith,35,baseline,"BASELINE: current cost, the figure a design is measured against.",yes
+mineral_s20,"V2 thinner lifts only, no turning",if it works (T3): Mount Keith,36,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+mineral_s20,weekly churning,"current cost (T3): Dumont, Quebec",39,baseline,"BASELINE: current cost, the figure a design is measured against.",yes
+mineral_s20,weekly churning,"floor (T3): Dumont, Quebec",40,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+mineral_s20,weekly churning,"if it works (T3): Dumont, Quebec",41,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+mineral_s20,weekly churning,"steady expected (S20): Dumont, Quebec",42,paper case,PAPER CASE: never run as an operation with measured extra uptake; no survey or quotation.,yes
+mineral_s20,weekly churning,"expected (E20): Dumont, Quebec",43,paper case,PAPER CASE: never run as an operation with measured extra uptake; no survey or quotation.,yes
+mineral_s20,weekly churning,"current cost (T3): Baptiste, British Columbia",44,baseline,"BASELINE: current cost, the figure a design is measured against.",yes
+mineral_s20,weekly churning,"floor (T3): Baptiste, British Columbia",45,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+mineral_s20,weekly churning,"if it works (T3): Baptiste, British Columbia",46,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+mineral_s20,weekly churning,"steady expected (S20): Baptiste, British Columbia",47,paper case,PAPER CASE: never run as an operation with measured extra uptake; no survey or quotation.,yes
+mineral_s20,weekly churning,"expected (E20): Baptiste, British Columbia",48,paper case,PAPER CASE: never run as an operation with measured extra uptake; no survey or quotation.,yes
+mineral_s20,weekly churning,"current cost (T3): Mount Keith, Western Australia",49,baseline,"BASELINE: current cost, the figure a design is measured against.",yes
+mineral_s20,weekly churning,"floor (T3): Mount Keith, Western Australia",50,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+mineral_s20,weekly churning,"if it works (T3): Mount Keith, Western Australia",51,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+mineral_s20,weekly churning,"steady expected (S20): Mount Keith, Western Australia",52,paper case,PAPER CASE: never run as an operation with measured extra uptake; no survey or quotation.,yes
+mineral_s20,weekly churning,"expected (E20): Mount Keith, Western Australia",53,paper case,PAPER CASE: never run as an operation with measured extra uptake; no survey or quotation.,yes
+mineral_s20,air blown through asbestos-residue heap,"current cost (T3): Thetford Mines, Quebec",54,baseline,"BASELINE: current cost, the figure a design is measured against.",yes
+mineral_s20,air blown through asbestos-residue heap,"floor (T3): Thetford Mines, Quebec",55,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+mineral_s20,air blown through asbestos-residue heap,"if it works (T3): Thetford Mines, Quebec",56,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+mineral_s20,air blown through asbestos-residue heap,"steady expected (S20): Thetford Mines, Quebec",57,paper case,PAPER CASE: never run as an operation with measured extra uptake; no survey or quotation.,yes
+mineral_s20,air blown through asbestos-residue heap,"expected (E20): Thetford Mines, Quebec",58,paper case,PAPER CASE: never run as an operation with measured extra uptake; no survey or quotation.,yes
+mineral_s20,crushed peridotite spread on land,"current cost (T3): Hajar, Oman",59,baseline,"BASELINE: current cost, the figure a design is measured against.",yes
+mineral_s20,crushed peridotite spread on land,"floor (T3): Hajar, Oman",60,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+mineral_s20,crushed peridotite spread on land,"if it works (T3): Hajar, Oman",61,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+mineral_s20,crushed peridotite spread on land,"steady expected (S20): Hajar, Oman",62,paper case,PAPER CASE: never run as an operation with measured extra uptake; no survey or quotation.,yes
+mineral_s20,crushed peridotite spread on land,"expected (E20): Hajar, Oman",63,paper case,PAPER CASE: never run as an operation with measured extra uptake; no survey or quotation.,yes
+mineral_s20,ground steel slag in cooling water,"current cost (T3): Dangjin, Korea (goes to sea)",64,baseline,"BASELINE: current cost, the figure a design is measured against.",yes
+mineral_s20,ground steel slag in cooling water,"floor (T3): Dangjin, Korea (goes to sea)",65,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+mineral_s20,ground steel slag in cooling water,"if it works (T3): Dangjin, Korea (goes to sea)",66,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+mineral_s20,ground steel slag in cooling water,"steady expected (S20): Dangjin, Korea (goes to sea)",67,paper case,PAPER CASE: never run as an operation with measured extra uptake; no survey or quotation.,yes
+mineral_s20,ground steel slag in cooling water,"expected (E20): Dangjin, Korea (goes to sea)",68,paper case,PAPER CASE: never run as an operation with measured extra uptake; no survey or quotation.,yes
+mineral_s20,turned boiler ash,"current cost (T3): Samcheok, Korea (carried, not recomputed)",69,baseline,"BASELINE: current cost, the figure a design is measured against.",yes
+mineral_s20,turned boiler ash,"floor (T3): Samcheok, Korea (carried, not recomputed)",70,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+mineral_s20,turned boiler ash,"if it works (T3): Samcheok, Korea (carried, not recomputed)",71,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+mineral_s20,turned boiler ash,"expected (E20): Samcheok, Korea (carried, not recomputed)",72,paper case,PAPER CASE: never run as an operation with measured extra uptake; no survey or quotation.,yes
+sites2_s20,"turned kimberlite residue, Venetia",current cost (T3): A measured trial increment 0.8 t/ha,1,baseline,"BASELINE: current cost, the figure a design is measured against.",yes
+sites2_s20,"turned kimberlite residue, Venetia",floor (T3): A measured trial increment 0.8 t/ha,2,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+sites2_s20,"turned kimberlite residue, Venetia",if it works (T3): A measured trial increment 0.8 t/ha,3,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes
+sites2_s20,"turned kimberlite residue, Venetia",current cost (T3): B passive doubled 4.7 t/ha (judged),6,baseline,"BASELINE: current cost, the figure a design is measured against.",yes
+sites2_s20,"turned kimberlite residue, Venetia",floor (T3): B passive doubled 4.7 t/ha (judged),7,"floor, not a cost","FLOOR: physics and bought-in inputs at their best, no failure, perfect build; not a cost.",yes
+sites2_s20,"turned kimberlite residue, Venetia",if it works (T3): B passive doubled 4.7 t/ha (judged),8,"design if it works, paper",PAPER DESIGN: figure if it is built and runs as designed; failure not counted.,yes

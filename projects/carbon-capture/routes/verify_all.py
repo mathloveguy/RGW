@@ -40,6 +40,15 @@ cost), floor, not a cost, and design if it works, paper. Such rows stay in
 ledger.csv but are left out of the threshold listing, the "at or below" counts and
 the cost columns of summary.csv. Every "(T3)" variant needs one of them.
 
+The 20 % target (S20) is a ratio to today's cost in the same situation, so it has
+its own listing in ledger_thresholds.csv (ratio_threshold filled, dollar threshold
+empty): every "steady expected (S20)" row takes its ratio from its note's
+ratios.csv (low end of a range, high end in ratio_high) and one row is kept per
+(note, place). meets_20pct is `yes` only if the whole range is at or below 20 %
+(counting every note's range for that design and site) and the design is not
+research only; `low end only` and `research only` are not passes and add nothing
+to the cumulative scale. The target figure is the expected cost in a stable state.
+
 Row flags (optional input row_flags.csv: note, route, variant, row_in_note,
 reading, reason) add `reading` and `reading_reason` to ledger.csv. A flag is
 matched on note + route + variant; row_in_note only separates duplicates. A
@@ -94,12 +103,19 @@ import statistics
 import subprocess
 import sys
 import tempfile
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SELF = Path(__file__).name
 # aerate_t3 and korea_sites_t3 import other notes; wider_t3 reads target3/situations.csv
-RUN_LAST = ("aerate_t3", "korea_sites_t3", "target3", "wider_t3")
+# The _s20 notes import earlier notes (iceland2_s20 imports iceland_s20, sites2_s20
+# imports mineral_s20); stable20
+# reads the ratios.csv of the _s20 notes and standing_s20/standing.csv.
+RUN_LAST = ("aerate_t3", "korea_sites_t3", "iceland_s20", "iceland2_s20", "texas_s20",
+            "korea_s20", "mineral_s20", "sites2_s20", "standing_s20", "stable20", "target3", "wider_t3")
+S20_PREFIX = "steady expected (S20)"  # the 20 % target figure; a cost estimate
+S20_RATIO = 0.2
 TIMEOUT = 900  # seconds per script (gap_e20/gap.py has needed about 285 on a loaded machine)
 KNOWN_STATUSES = ("stops by design", "needs a data file")
 STATUS_ORDER = ("failed", "differs", "line endings only", *KNOWN_STATUSES,
@@ -226,6 +242,62 @@ def apply_superseded(merged):
     return warnings
 
 
+def s20_ratios(merged):
+    """Give each "steady expected (S20)" row its ratio to today's cost in the same
+    situation, read from the same note's ratios.csv; return warnings."""
+    warnings, cache = [], {}
+
+    def low(text):
+        m = re.match(rf"\s*({NUM})", text or "")
+        return float(m[1].replace(",", "")) if m else None
+
+    def high(text):
+        m = re.match(rf"\s*{NUM}\s*(?:-|\u2013|to)\s*({NUM})", text or "")
+        return float(m[1].replace(",", "")) if m else low(text)
+
+    for r in merged:
+        variant = r.get("variant", "")
+        if r["note"].endswith("_s20") and not variant.startswith(T3_PREFIXES + (S20_PREFIX, "expected (E20)")):
+            warnings.append(f"unknown variant in an S20 note: {r['note']} row {r['row_in_note']}")
+        if not variant.startswith(S20_PREFIX):
+            continue
+        if r["reading"] in NOT_COST:
+            warnings.append(f"S20 target row flagged as not a cost: {r['note']} row {r['row_in_note']}")
+        if r["note"] not in cache:
+            path = ROOT / r["note"] / "ratios.csv"
+            with open(path, newline="", encoding="utf-8-sig") as f:
+                cache[r["note"]] = list(csv.DictReader(f))
+        cost = low(r.get("net_cost_usd_per_net_t"))
+        scale = low(r.get("scale_mt_per_yr_at_that_cost"))
+        hits = [q for q in cache[r["note"]] if cost is not None and low(q.get("steady_expected")) == cost]
+        text = r.get("route", "") + " " + variant
+        # a design marked "[against ...]" uses another current cost and drops out
+        for test in (lambda q: q["place"].split(" (")[0] in text, lambda q: q["design"] in text,
+                     lambda q: q["design"].split(" [")[0] in text,
+                     lambda q: scale and abs((low(q["net_t_per_year"]) or 0) / 1e6 - scale) <= 0.02 * scale):
+            narrowed = [q for q in hits if test(q)]
+            hits = narrowed or hits
+        found = {(low(q["ratio_steady_expected"]), low(q["current_cost_usd_per_net_t"]), q["place"],
+                  high(q["ratio_steady_expected"]), "[research only]" in q["design"]) for q in hits}
+        if len({f[:2] for f in found}) != 1:
+            warnings.append(f"S20 row has no single ratios.csv row: {r['note']} row {r['row_in_note']}")
+            continue
+        r["_ratio"], r["_c0"], r["_place"] = sorted(found, key=str)[0][:3]
+        r["_ratio_high"] = max(f[3] for f in found)
+        r["_research"] = any(f[4] for f in found)
+        r["_same"] = (r["_place"].split(" (")[0],
+                      {q["design"].split(" [")[0] for q in hits}.pop())
+    # The same design at the same site may carry a range in one note and a single
+    # figure in another: the range governs.
+    rated = [r for r in merged if "_same" in r]
+    worst = {}
+    for r in rated:
+        worst[r["_same"]] = max(worst.get(r["_same"], 0), r["_ratio_high"])
+    for r in rated:
+        r["_ratio_high"] = worst[r["_same"]]
+    return warnings
+
+
 def is_measured(row):
     ev = (row.get("evidence_class") or "").lower()
     tag = (row.get("tag") or "").strip()
@@ -285,7 +357,9 @@ def reproduce(note, script, stops):
         try:
             shutil.copytree(ROOT, work, ignore=shutil.ignore_patterns("__pycache__", ".*"))
             for p in work.rglob("*.csv"):
-                os.utime(p, (0, 0))
+                # old modification time marks "not yet rewritten"; the access time
+                # stays current so a temporary-file cleaner leaves the copy alone
+                os.utime(p, (time.time(), 0))
         except (OSError, shutil.Error) as e:
             return "failed", f"copy failed (folder changing?): {str(e)[:160]}", 0
         try:
@@ -397,6 +471,7 @@ def main():
             merged.append(row)
 
     warnings = stop_warnings + apply_flags(merged) + apply_superseded(merged)
+    warnings += s20_ratios(merged)
     header = ["note", "row_in_note"] + COMMON + extras + PARSED
     write("ledger.csv", header, [{k: r.get(k, "") for k in header} for r in merged])
 
@@ -466,10 +541,54 @@ def main():
                 frontier.append({"rows_basis": basis, "subset": name, "threshold_usd_per_net_t": t, "order": 0,
                                  "cumulative_scale_mt_per_yr": "0"})
             totals[basis, name, t] = (total, len(chosen))
+    # The 20 % target is a ratio, which no dollar threshold expresses. It is listed
+    # separately: threshold_usd_per_net_t is empty and ratio_threshold is filled.
+    for basis, name, keep in [(b, n, k) for b in ("as written", "current") for n, k in subsets]:
+        best = {}
+        for r in merged:
+            if basis == "current" and r["superseded_by"]:
+                continue
+            if r.get("_ratio") is None or r["_ratio"] > S20_RATIO or r["reading"] in EXCLUDED \
+                    or not (r["_scale"] and keep(r)):
+                continue
+            key = (r["note"], r["_place"])
+            rank = (r["_ratio_high"] > S20_RATIO, r["_ratio"], r["_cost"][0], r["row_in_note"])
+            if key not in best or rank < best[key][0]:
+                best[key] = (rank, r)
+        total = 0.0
+        chosen = sorted(best.values(), key=lambda x: (x[0], x[1]["note"]))
+        for n, (rank, r) in enumerate(chosen, 1):
+            full = r["_ratio_high"] <= S20_RATIO and not r["_research"]
+            total += r["_scale"][0] if full else 0  # only a full pass adds
+            if r["_ratio_high"] > S20_RATIO:
+                verdict, remark = "low end only", ("Meets 20 % at the low end of its range only; "
+                                                   "does not meet the target.")
+            elif r["_research"]:
+                verdict, remark = "research only", ("At or below 20 %, but research only: not "
+                                                    "permitted beyond research; not a pass.")
+            else:
+                verdict, remark = "yes", "Meets 20 % over its whole range."
+            remark = "Target figure: expected cost in a stable state. " + remark
+            frontier.append({
+                "meets_20pct": verdict, "ratio_high": fmt(r["_ratio_high"]),
+                "target_note": remark,
+                "rows_basis": basis, "superseded_by": r["superseded_by"], "subset": name, "order": n,
+                "note": r["note"], "row_in_note": r["row_in_note"], "route": r.get("route", ""),
+                "variant": r.get("variant", ""), "net_cost_low": fmt(r["_cost"][0]),
+                "scale_low_mt": fmt(r["_scale"][0]), "cumulative_scale_mt_per_yr": fmt(total),
+                "durability_class": r.get("durability_class", ""),
+                "evidence_class": r.get("evidence_class", ""), "reading": r["reading"],
+                "ratio_threshold": fmt(S20_RATIO), "current_cost_usd_per_net_t": fmt(r["_c0"]),
+                "ratio_to_current": fmt(r["_ratio"])})
+        if not chosen:
+            frontier.append({"rows_basis": basis, "subset": name, "order": 0,
+                             "cumulative_scale_mt_per_yr": "0", "ratio_threshold": fmt(S20_RATIO)})
     write("ledger_thresholds.csv", ["rows_basis", "subset", "threshold_usd_per_net_t", "order", "note", "row_in_note",
                            "route", "variant", "net_cost_low", "scale_low_mt",
                            "cumulative_scale_mt_per_yr", "durability_class", "evidence_class",
-                           "reading", "superseded_by"],
+                           "reading", "superseded_by", "ratio_threshold",
+                           "current_cost_usd_per_net_t", "ratio_to_current", "ratio_high",
+                           "meets_20pct", "target_note"],
           frontier)
 
     print(f"\n{len(merged)} merged ledger rows")
