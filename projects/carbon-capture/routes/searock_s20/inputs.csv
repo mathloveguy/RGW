@@ -1,0 +1,19 @@
+input,value_low_central_high,tag,note
+share of the rate law,0.4; 0.0796; 0.0686,N; D on S; D on S,carries the result; a thin-layer field trial settles it
+"sea uptake, mol CO2 per mol alkalinity",0.60-0.72-0.80,"S range, A point","0.66 offshore and 0.79 on the coast (North Sea model), 0.65-0.75 Norwegian-Barents"
+alkalinity kept in the sediment,"0.8 x (0.5-1.0-1.25), at most 1; 1 for the tank's net flux","N, A",tank: the gain over the control faded by month 9
+verifier's deduction,"exp(-z x error), z 0.25-0.52-1.04, error 0.2-0.35-0.7","S for z 0.25 and 0.52 (rule for land weathering), A",no registry rule covers rock on the sea bed
+"rate by site, log sd",0.4,A,
+rate fades with time,0.6-0.9-1.0,A,restored by the checker; the tank gain declined after about month 9
+buried or drifted out of reach,0-0.1-0.4,A,Southampton: olivine in the sampled layer 40.5 to 0 % within 11 months
+rock grade,0.9-1.0-1.05,A,
+share of planned rock placed (weather),0.75-0.92-1.0,A,
+rock work cost,0.8-1.05-1.8,"N, A",the sibling's spread
+monitoring cost,0.6-1.0-2.0 of $4M (one coast) or $5M (1 Mt),"N, A",Duck: about $7M for a three-year programme
+closure by order,"2 % a year; half the remaining capital lost, five years' watching, last three years' rock not credited",A,
+sites that give nothing,3 %,"N, A",the sibling's
+chance never stable,0.878,A,0.35 rate x 0.35 permit route
+programme before the stable state,$55M,A,"one trial and pilots, spread over five sites"
+working area on one coast,"2,000 km2",A,
+background nickel in the sand,15 mg/kg (5-30),A,national survey report not read: too large to open
+C0,799 (low 679),N,a later audit gives 816 with unsubsidised storage; 20 % would be 163

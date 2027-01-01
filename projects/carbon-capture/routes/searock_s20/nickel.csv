@@ -1,0 +1,13 @@
+limit,mg_per_kg,background_mg_per_kg,mixed_depth_cm,rock_ever_kg_per_m2,rock_ever_on_2000_km2_Mt,thousand_t_rock_per_y_on_2000_km2_over_25_y,km2_needed_for_1_Mt_rock_per_y_over_25_y
+"nickel, Norway class II (no chronic effect)",42,5,5.0,1.36,2.72,109,18400
+"nickel, Norway class II (no chronic effect)",42,5,10.0,2.72,5.43,217,9200
+"nickel, Norway class II (no chronic effect)",42,15,5.0,0.991,1.98,79.3,25200
+"nickel, Norway class II (no chronic effect)",42,15,10.0,1.98,3.97,159,12600
+"nickel, Norway class II (no chronic effect)",42,30,5.0,0.441,0.881,35.2,56700
+"nickel, Norway class II (no chronic effect)",42,30,10.0,0.881,1.76,70.5,28400
+"nickel, Norway class III (short-term effect)",271,15,5.0,9.4,18.8,752,2660
+"nickel, Norway class III (short-term effect)",271,15,10.0,18.8,37.6,1500,1330
+"chromium, Norway class II",660,40,5.0,30.8,61.7,2470,811
+"chromium, Norway class II",660,40,10.0,61.7,123,4930,405
+"nickel, published olivine guideline (Flipkens 2021)",,,,0.059,0.118,4.72,424000
+"nickel, published olivine guideline (Flipkens 2021)",,,,1.4,2.8,112,17900

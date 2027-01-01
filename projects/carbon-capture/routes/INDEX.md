@@ -2,7 +2,7 @@
 
 **Notice, 1 January 2027:** the owner has replaced the $5 and $20 targets with a design at or below 3% of the current cost in each situation; that work has its [own summary page](target3/README.md). No examined design meets 3% in any situation, either expected or if it works; the best paper designs that are not research-only cost about a fifth to a half of today's cost if they work, and more in some situations.
 
-This page lists 162 notes: the 74 behind the [$5 summary](README.md), fifty-seven [added for the $20 target](#added-for-the-20-expected-cost-target), twenty-four [added for the 3% target](#added-for-the-3-of-current-cost-target) and seven [added for the stable-state 20% target](#added-for-the-stable-state-20-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
+This page lists 164 notes: the 74 behind the [$5 summary](README.md), fifty-seven [added for the $20 target](#added-for-the-20-expected-cost-target), twenty-four [added for the 3% target](#added-for-the-3-of-current-cost-target) and nine [added for the stable-state 20% target](#added-for-the-stable-state-20-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
 
 ## Index
 
@@ -195,6 +195,8 @@ Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](targe
 | [korea_s20](korea_s20/README.md) | South Korea? | Paper: machine 41 / 52 / 78, outfall slag 26 / 42 / 62; no pass | S/O |
 | [mineral_s20](mineral_s20/README.md) | Exposing rock and mine waste? | Paper: Dumont 10-15 / 17-27 / 30-49, Mount Keith 14-21 / 23-42 / 35-62; no firm pass | S/O |
 | [sites2_s20](sites2_s20/README.md) | Do other working sites with ultramafic waste reach 20%? | None found passing among those examined, which does not show none exists; brucite unpublished for most working mines | S/O |
+| [newmine_s20](newmine_s20/README.md) | Does designing carbonation into an unbuilt nickel mine's tailings plan help? | Paper: Dumont 15-27% reconciled, passing only if half the brucite reacts anyway (or a quarter with turning gains of 15 t a hectare), on assumed brucite and an unbuilt mine; Baptiste, Crawford, Turnagain fail; no firm pass | S/O |
+| [searock_s20](searock_s20/README.md) | Fine dunite in the sea off Norway at measured rates? | Expected 41% at 1 Mt a year even at the assumed rate, 80% on one coast; no pass; research only | O/S |
 
 ## All routes
 

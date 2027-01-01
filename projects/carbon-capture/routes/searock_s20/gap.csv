@@ -1,0 +1,27 @@
+scale,risk_added_60000_draws,usd_per_net_t,added
+N,if it works,197,
+N,+ rate differs by site,201,3.7
+N,+ rate fades with time,242,42
+N,+ burial or drift out of reach,293,51
+N,+ rock grade,298,5.2
+N,+ alkalinity kept in the sediment,326,28
+N,+ uptake from air,333,6.6
+N,+ verifier's deduction,432,99
+N,+ weather days lost,464,32
+N,+ cost of rock work,520,56
+N,+ monitoring cost,560,40
+N,"+ closure by order, 2 % a year",635,75
+N,+ 3 % of sites give nothing,640,5.1
+M,if it works,106,
+M,+ rate differs by site,107,0.59
+M,+ rate fades with time,129,22
+M,+ burial or drift out of reach,156,27
+M,+ rock grade,159,2.7
+M,+ alkalinity kept in the sediment,174,15
+M,+ uptake from air,177,3.5
+M,+ verifier's deduction,230,53
+M,+ weather days lost,242,12
+M,+ cost of rock work,285,43
+M,+ monitoring cost,293,8.6
+M,"+ closure by order, 2 % a year",327,34
+M,+ 3 % of sites give nothing,330,2.9

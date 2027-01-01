@@ -1,5 +1,7 @@
 # Air capture by exposing rock and mine waste: does any design reach 20 % of today's cost in a stable state?
 
+> **Later finding (2 January 2027):** variant V1's $12 a pass has no source; at $15-60 a pass it is $127-225, not $106-189, and passes on no reading ([new-mine note](../newmine_s20/README.md)).
+
 AI model results from desk work, 2 January 2027; nothing measured; nobody contacted; no expert review; no web page opened (inputs come from earlier checked notes); checked and corrected by a second AI session (last section). Every design is a PAPER CASE: **none has been run as an operation with measured extra uptake.**
 
 **No design passes on the stable-state expected cost (figure (c)) under every reading of the disputed inputs, and none passes counting the road there (figure (d)).** The closest is turned tailings with thinner lifts at Dumont, Quebec, a nickel mine that is not built: $167-273 against $202 (17-27 % of a modeled machine). It comes that close because the machine there is dear ($1,010), not because the tailings are cheap: in dollars the idle Mount Keith mine, Australia, is cheaper, $142-252, and misses its $121 (23-42 %).

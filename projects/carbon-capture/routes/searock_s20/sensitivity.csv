@@ -1,0 +1,28 @@
+scale,case,c_usd_per_net_t,pct_of_C0,at_or_below_20pct
+N,"assumed rate, as ranked",640,80.1,no
+N,"no fading of the rate (the author's change, reversed by the checker)",528,66,no
+N,"every input at its central value, no closures and no dead sites",325,40.7,no
+N,verifier credits everything removed,493,61.7,no
+N,"only sites in the better half of rates are built, others stopped after a $4M pilot",578,72.4,no
+N,no closure by order,563,70.5,no
+N,rate law in full,470,58.9,no
+N,"full rate law, everything credited, no closure by order",320,40,no
+N,"assumed rate, everything credited, no closure by order",434,54.3,no
+N,"assumed rate, rock work costs as designed",577,72.2,no
+N,monitoring at half the price,502,62.8,no
+M,"assumed rate, as ranked",330,41.3,no
+M,"no fading of the rate (the author's change, reversed by the checker)",272,34.1,no
+M,"every input at its central value, no closures and no dead sites",173,21.7,no
+M,verifier credits everything removed,254,31.8,no
+M,"only sites in the better half of rates are built, others stopped after a $4M pilot",291,36.5,no
+M,no closure by order,295,36.9,no
+M,rate law in full,228,28.6,no
+M,"full rate law, everything credited, no closure by order",158,19.8,yes
+M,"assumed rate, everything credited, no closure by order",227,28.5,no
+M,"assumed rate, rock work costs as designed",282,35.3,no
+M,monitoring at half the price,300,37.6,no
+N,background nickel 5 mg/kg (217 thousand t of rock a year),562,70.4,no
+N,background nickel 30 mg/kg (70.5 thousand t of rock a year),977,122,no
+N,rock stays in the top 5 cm (79.3 thousand t of rock a year),912,114,no
+N,"5 times the area under one $4M programme (10000 km2), works at full size",331,41.4,no
+N,"10 times the area under one $4M programme (20000 km2), works at full size",297,37.1,no

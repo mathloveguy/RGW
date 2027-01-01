@@ -1,0 +1,23 @@
+quantity,value
+"long tank, share of the rate law, by alkalinity",0.0796
+"same, by nickel",0.0686
+assumed over tank,5.03
+"same, by nickel",5.83
+"rock allowed for ever at Norway's class II, kg/m2",1.98
+"t of rock a year on 2,000 km2 over 25 years",159000
+"thinnest core load, kg/m2 (inferred)",0.703
+"tank load over the allowed load, lowest and highest",7.04 to 11.7
+"alkalinity gain per area, tanks fine, mmol/m2/d",3.29 and 2.87
+"same, thin Baltic cores with oxygen (not resolved)",2.22
+"if the tanks' gain per area held on 2,000 km2: t CO2 a year",71200
+"nickel in the rock, mg/kg",2110
+"chromium in the rock, mg/kg",1560
+"water over the tank beds: nickel, micrograms per litre, coarse and fine (limit 8.6)",14.7 and 29.4
+mean verifier credit,0.781
+10th and 90th percentile of it,0.682 to 0.867
+chance the stable state is never reached [A],0.878
+20 % target,160
+same against the low C0 of 679,136
+floor (sibling),9.22
+"sibling if it works, for comparison",101
+if it works at 1 Mt and 5 micrometres with the sibling's sea uptake 0.84 x 0.9,101

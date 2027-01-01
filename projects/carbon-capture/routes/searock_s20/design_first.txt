@@ -1,0 +1,39 @@
+Written before any cost of this note was computed (2 January 2027, about 04:10 Korean time).
+Known beforehand: the sibling notes' results (rock_sea_t3: 101 if it works, 113 expected mature; standing_s20: 113 and 115), and the
+measurements and rules listed in sources.csv.
+
+DESIGN (one route, fine dunite from Aheim on the open shelf off Stad, Norway; C0 799, target 160)
+ N. Nickel-compliant coast: the rock a 2,000 km2 working area [A] may ever take under the Norwegian class II sediment limit (42 mg/kg),
+    spread over 25 years. Mixing depth 10 cm. This fixes the tonnes a year; the monitoring programme and the ships are not free at small size.
+ M. The sibling's 1 Mt of rock a year, moving on over new sea bed for 25 years. Reported with the area it needs.
+ S. Crushed sand in the breaking zone, as the sibling has it; over the nickel limit; for the record only.
+Rock handling, grinding, mill, crushing, haulage and placing lines: the sibling's functions and inputs, unchanged. Waiting charged at 7.5 %.
+Grain size chosen by the script for each rate (the sibling's rule); also shown at 34 micrometres, the fine grain the tanks tested.
+
+RATES (factor on the sibling's rate law): assumed 0.4; long tank by alkalinity 0.079 (mean of its two fine treatments, no further sediment
+loss charged because the flux is already net of a control); long tank by nickel (mean of four readings, sediment loss charged).
+Short core tests are listed as evidence, not used as the central value: they last 25 to 90 days and the material must dissolve for decades.
+
+INPUTS CHANGED FROM THE SIBLING BEFORE COMPUTING
+ - sea uptake 0.84 x 0.9 mol per mol -> 0.72: between the North Sea model's 0.66 offshore and 0.79 coastal, and the Norwegian-Barents
+   range of 0.65-0.75.
+ - no choosing of good sites after a pilot: conventions ask for an average site (the sibling built only the best quarter).
+ - refusal of a permit moves out of (c) into (d).
+ - crediting shortfall, burial, weather, regulator's closure and a yearly programme added to (c).
+STABLE STATE: a permit route for operations exists; rate and net alkalinity measured at sites over ten years; five sites running; registry rule.
+(c) draws: site spread of the rate (log sd 0.4), fading, burial or export, olivine grade, sediment loss, sea uptake, verifier's deduction,
+   weather, costs, monitoring, 2 % a year closure by order, 3 % of sites that give nothing.
+(d): chance never stable judged from two parts: rate lasting at the level needed and credited 0.35; permit route for operations 0.35.
+
+CHANGES AFTER THE FIRST RESULT (04:10)
+ 1. "Rate fades with time" (0.6-0.9-1.0) taken out of (c) and replaced by an even year-to-year spread (0.8-1.0-1.2). In a stable state the lasting
+    rate is by definition known, so fading was counted twice. It LOWERS the figures. Before: one coast 640, 1 Mt a year 330.
+ 2. Added without touching the headline: where (b) crosses 20 %, and the bridge from the sibling's 113.
+ 3. Trial sizing only: scatter between plots raised from 1.5 to 4 mmol per m2 and day (the tank's interval for one session). Readings needed rise sevenfold.
+ 4. Coarse-grain nickel readings of the tank relabeled "not resolved" (their interval includes zero). No cost uses them.
+ 5. Three softer readings added to sensitivity.csv.
+
+CHANGE BY THE CHECKER (second AI model, 2 January 2027)
+ 1a. Change 1 above reversed: "rate fades with time" (0.6-0.9-1.0) is back in (c) in place of the year-to-year spread. Nothing else in the script
+     stood for fading, so it was not counted twice (in the tank-rate cases the 22-month average may include part of it). One coast 528 -> 640,
+     1 Mt a year 272 -> 330. The figure without fading, and one with every input at its central value, are in sensitivity.csv.

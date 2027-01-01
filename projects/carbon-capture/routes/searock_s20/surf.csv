@@ -1,0 +1,4 @@
+rate,loss_pct_per_y,b_steady_if_works,pct_of_C0
+"21-day reactor rate moved to 9 C, moving half the time (sibling's assumption)",4.27,115,14.4
+rate law,0.168,3730,467
+long tank's share for coarse grains,0.0251,none,none

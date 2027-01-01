@@ -1,0 +1,9 @@
+scale,alkalinity,grain_rule,grain_um,share_of_rate_law_where_c_is_20pct,times_long_tank_rate,olivine_loss_pct_in_first_year_9C,g_CO2_per_t_rock_first_year,same_share_as_pct_per_y_in_the_tank_34um_11C,share_of_rate_law_where_b_is_20pct
+N,20 % of the alkalinity lost in the sediment,chosen,,none up to 20 times the law,,,,,0.722
+N,20 % of the alkalinity lost in the sediment,tank-tested size,34,none up to 20 times the law,,,,,2.39
+N,rate already net of the sediment's loss,chosen,,none up to 20 times the law,,,,,0.38
+N,rate already net of the sediment's loss,tank-tested size,34,none up to 20 times the law,,,,,1.52
+M,20 % of the alkalinity lost in the sediment,chosen,12,3.65,45.8,30.2,213000,14.7,0.177
+M,20 % of the alkalinity lost in the sediment,tank-tested size,34,5.63,70.8,18.4,129000,21.5,0.627
+M,rate already net of the sediment's loss,chosen,10,1.65,20.8,18.3,129000,7.04,0.12
+M,rate already net of the sediment's loss,tank-tested size,34,3.16,39.8,10.9,76800,12.9,0.463

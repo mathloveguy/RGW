@@ -1,0 +1,13 @@
+design,rate_case,share_of_rate_law,grain_rule,grain_um,kWh_per_t_rock,t_rock_per_y,usd_per_t_rock,of_which_monitoring,net_t_per_t_rock_discounted,b_steady_if_works,b_wait_not_charged,c_steady_expected,d_with_road,b_pct,c_pct,d_pct,passes_c,passes_d,net_t_per_y_if_works_undiscounted,credited_t_per_y_expected_discounted
+"fine rock, one coast inside the nickel limit","assumed rate, 0.4 of the law",0.4,chosen,4,144,159000,61.2,25.2,0.311,197,111,640,884,24.6,80.1,111,no,no,87100,14700
+"fine rock, one coast inside the nickel limit","assumed rate, 0.4 of the law",0.4,tank-tested size,34,14.5,159000,43.2,25.2,0.085,509,117,1690,2590,63.7,211,324,no,no,58600,3980
+"fine rock, one coast inside the nickel limit","long tank, by alkalinity",0.0796,chosen,3,200,159000,69,25.2,0.194,356,116,1200,1610,44.6,150,201,no,no,94200,8820
+"fine rock, one coast inside the nickel limit","long tank, by alkalinity",0.0796,tank-tested size,34,14.5,159000,43.2,25.2,0.021,2060,259,9000,13800,257,1130,1730,no,no,26400,746
+"fine rock, one coast inside the nickel limit","long tank, by nickel",0.0686,chosen,3,200,159000,69,25.2,0.138,500,151,1660,2220,62.6,208,278,no,no,72500,6370
+"fine rock, one coast inside the nickel limit","long tank, by nickel",0.0686,tank-tested size,34,14.5,159000,43.2,25.2,0.0127,3410,373,19000,29100,427,2370,3640,no,no,18400,354
+"fine rock, 1 Mt a year moving over new sea bed","assumed rate, 0.4 of the law",0.4,chosen,5,112,1000000,30.2,5,0.284,106,55.4,330,372,13.3,41.3,46.6,no,no,545000,84800
+"fine rock, 1 Mt a year moving over new sea bed","assumed rate, 0.4 of the law",0.4,tank-tested size,34,14.5,1000000,19.4,5,0.085,228,52.6,711,854,28.6,89,107,no,no,369000,25100
+"fine rock, 1 Mt a year moving over new sea bed","long tank, by alkalinity",0.0796,chosen,3,200,1000000,40.1,5,0.194,207,67.5,671,735,25.9,83.9,92,no,no,594000,55600
+"fine rock, 1 Mt a year moving over new sea bed","long tank, by alkalinity",0.0796,tank-tested size,34,14.5,1000000,19.4,5,0.021,923,116,3790,4560,115,475,570,no,no,167000,4710
+"fine rock, 1 Mt a year moving over new sea bed","long tank, by nickel",0.0686,chosen,3,200,1000000,40.1,5,0.138,290,87.7,928,1020,36.3,116,127,no,no,457000,40200
+"fine rock, 1 Mt a year moving over new sea bed","long tank, by nickel",0.0686,tank-tested size,34,14.5,1000000,19.4,5,0.0127,1530,167,8000,9610,192,1000,1200,no,no,116000,2230

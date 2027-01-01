@@ -1,0 +1,26 @@
+site,reading,check,value
+Dumont,"quarter, 15 t","lowest brucite share that passes, %",1.87
+Dumont,"quarter, 15 t","highest mean pass price that passes, $ a hectare before the 1.2 cold factor",47
+Dumont,"quarter, 15 t",highest factor on thin-lift cost that passes,1.13
+Dumont,"half, 15 t","lowest brucite share that passes, %",1.08
+Dumont,"half, 15 t","highest mean pass price that passes, $ a hectare before the 1.2 cold factor",91
+Dumont,"half, 15 t",highest factor on thin-lift cost that passes,1.60
+Dumont,"half, 3.7 t","lowest brucite share that passes, %",1.45
+Dumont,"half, 3.7 t","highest mean pass price that passes, $ a hectare before the 1.2 cold factor",46
+Dumont,"half, 3.7 t",highest factor on thin-lift cost that passes,1.11
+Dumont,"quarter, 15.0 t","(c) with a hired swamp dozer, $150-260 a pass",375
+Mount Keith,"quarter, 15.0 t","(c) own machines, measuring shared with another site, $5-40 a pass, as mineral_s20's variant",107
+Mount Keith,"quarter, 15.0 t","(c) own machines, measuring shared with another site, $15-60 a pass",127
+Mount Keith,"quarter, 15.0 t","(c) own machines, measuring shared with another site, $30-80 a pass (farm contract)",150
+Dumont,"quarter, 3.7 t","(c) with a hired swamp dozer, $150-260 a pass",498
+Mount Keith,"quarter, 3.7 t","(c) own machines, measuring shared with another site, $5-40 a pass, as mineral_s20's variant",159
+Mount Keith,"quarter, 3.7 t","(c) own machines, measuring shared with another site, $15-60 a pass",190
+Mount Keith,"quarter, 3.7 t","(c) own machines, measuring shared with another site, $30-80 a pass (farm contract)",225
+Dumont,"half, 15.0 t","(c) with a hired swamp dozer, $150-260 a pass",303
+Mount Keith,"half, 15.0 t","(c) own machines, measuring shared with another site, $5-40 a pass, as mineral_s20's variant",139
+Mount Keith,"half, 15.0 t","(c) own machines, measuring shared with another site, $15-60 a pass",166
+Mount Keith,"half, 15.0 t","(c) own machines, measuring shared with another site, $30-80 a pass (farm contract)",196
+Dumont,"half, 3.7 t","(c) with a hired swamp dozer, $150-260 a pass",377
+Mount Keith,"half, 3.7 t","(c) own machines, measuring shared with another site, $5-40 a pass, as mineral_s20's variant",189
+Mount Keith,"half, 3.7 t","(c) own machines, measuring shared with another site, $15-60 a pass",225
+Mount Keith,"half, 3.7 t","(c) own machines, measuring shared with another site, $30-80 a pass (farm contract)",266

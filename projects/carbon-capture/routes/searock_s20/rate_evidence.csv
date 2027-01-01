@@ -1,0 +1,21 @@
+trial,grain_um,temp_C,duration,load_kg_per_m2,olivine_loss_pct_per_y,rate_law_pct_per_y,share_of_rate_law,g_CO2_per_t_olivine_per_y,signal_resolved,note
+"sea-bed tanks, Belgium, fine, 6 %, by alkalinity over control",34,11,22 months,14,0.452,4.33,0.104,3740,yes,mean of the whole run; most of the gain came in the first 6 months
+"same, by nickel leaving, month 6",34,11,at month 6,14,0.238,4.33,0.055,1970,yes,a lower limit: nickel can stay in the sediment
+"same, by nickel leaving, month 9",34,11,at month 9,14,0.381,4.33,0.088,3150,yes,as above
+"sea-bed tanks, Belgium, fine, 10 %, by alkalinity over control",34,11,22 months,23,0.237,4.33,0.0547,1960,yes,mean of the whole run; most of the gain came in the first 6 months
+"same, by nickel leaving, month 6",34,11,at month 6,23,0.188,4.33,0.0434,1560,yes,a lower limit: nickel can stay in the sediment
+"same, by nickel leaving, month 9",34,11,at month 9,23,0.381,4.33,0.088,3150,yes,as above
+"sea-bed tanks, Belgium, coarse, 10 %, by alkalinity over control",158,11,22 months,23,0.142,0.953,0.149,1180,yes,mean of the whole run; most of the gain came in the first 6 months
+"same, by nickel leaving, month 6",158,11,at month 6,23,0.0165,0.953,0.0173,137,no,a lower limit: nickel can stay in the sediment
+"same, by nickel leaving, month 9",158,11,at month 9,23,0.0268,0.953,0.0281,222,no,as above
+"same, alkalinity over control in month 9 alone, fine, 6 %",34,11,at month 9,14,0.0591,4.33,0.0136,489,no,within the noise of the control
+"same, alkalinity over control in month 9 alone, fine, 10 %",34,11,at month 9,23,0.0256,4.33,0.0059,212,no,within the noise of the control
+"same, alkalinity over control in month 9 alone, coarse, 10 %",158,11,at month 9,23,0.0048,0.953,0.00503,39.7,no,within the noise of the control
+"Baltic cores, CO2-rich water without oxygen (pH 7.44), by silicon",25,12.5,25 days,0.703,12.7,6.32,2,105000,yes,fresh grains; load inferred; alkalinity gain 11 mmol/m2/d; the authors put their rate at about 1.6 times the rate law
+"Baltic cores, water with oxygen, by alkalinity over control",25,12.5,about 70 days,0.703,4.71,4.55,1.03,39000,no,scatter 40 and 73 %: the authors could not evaluate olivine dissolution
+"beach reactors with sand, turbulent",500,16.3,21 days,,16.4,0.324,50.8,136000,yes,scatter about half the value
+"beach reactors, olivine alone",500,16.3,21 days,,9.12,0.324,28.2,75600,yes,
+"FIELD: Southampton, New York, 650 t on a beach",490,,12 months,,,,,,no,"no dissolution rate; water alkalinity never differed from controls; olivine in the sampled layer fell from 40.5 to 0 % by day 327, which the authors put down to waves and tide moving it"
+"FIELD: Duck, North Carolina, 8,300 t at 7-8 m",sand,,since 2024,,,,,,no,no rate published in anything read
+"ASSUMED by rock_sea_t3 (0.4 of the law), 9 C",5,9,for decades,,9.48,21.6,0.439,78500,assumption,
+"ASSUMED by rock_sea_t3 (0.4 of the law), 9 C",34,9,for decades,,1.47,3.63,0.406,12200,assumption,

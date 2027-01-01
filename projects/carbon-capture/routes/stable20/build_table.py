@@ -9,11 +9,15 @@ import csv, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROUTES = os.path.dirname(HERE)
-NOTES = ["iceland_s20", "iceland2_s20", "texas_s20", "korea_s20", "mineral_s20", "sites2_s20"]
+NOTES = ["iceland_s20", "iceland2_s20", "texas_s20", "korea_s20", "mineral_s20", "sites2_s20",
+         "newmine_s20", "searock_s20"]
 MACHINE_NOTES = {"iceland_s20", "iceland2_s20", "texas_s20"}
 SHARE = 0.20        # the target
 ALSO_BELOW = 40.0   # earlier designs expected under this percent are all carried
-REPLACED = r"slag in a power-station outfall"   # earlier cases that a later checked note recomputed (korea_s20)
+# Earlier cases that a later checked note recomputed: outfall slag (korea_s20), and rock in the sea (searock_s20),
+# whose earlier figures built only the best sites and left out crediting margin, burial, weather and closures.
+REPLACED = r"slag in a power-station outfall|open shelf|breaking zone"
+RESEARCH_ONLY = {"searock_s20"}   # listed, never ranked
 
 COLUMNS = ["situation", "place", "kind", "design", "source_note", "status", "current_cost_usd_per_net_t",
            "target20_usd_per_net_t", "floor_usd",
@@ -43,6 +47,7 @@ SITUATIONS = [
 # What must be shown first, in words: first pattern found in "design | place".
 SHOW = [
     (r"research only|open shelf|breaking zone|warm sea", "dissolution rate in the sea; monitoring; a permit beyond research"),
+    (r"rotating lifts", "on pilot-plant tailings before the mine is built: brucite, untouched uptake, both gains, cost per pass"),
     (r"tilled|thinner lifts", "extra uptake on paired turned and untouched plots for a year; then a whole facility credited for years"),
     (r"kimberlite", "extra uptake from turning, on paired plots; the uptake measured so far is small"),
     (r"churning", "extra uptake on paired churned and untouched plots at a mine"),
@@ -125,12 +130,22 @@ def from_s20(note):
             place += " (Louisiana)"
         if note == "korea_s20" and "Korea" not in place:
             place += ", Korea"
+        b, c, d = (span(r[k]) for k in ("steady_if_works", "steady_expected", "expected_with_road"))
+        given = [percent(r[k]) for k in ("ratio_steady_works", "ratio_steady_expected", "ratio_with_road")]
+        if r["design"].startswith("V1 "):  # corrected pass price; the other two figures were not recomputed
+            b, c, d, given = None, own_machines(), None, [None] * 3
+            r = dict(r, main_limit="corrected by newmine_s20: $15-60 a pass; a sharing partner unconfirmed")
         twice = names.count((r["place"], r["design"])) > 1  # two readings of one design: say which
         out.append(record(place, kind, r["situation"] if twice else r["design"], note, "checked" if checked else "not yet checked",
-                          float(r["current_cost_usd_per_net_t"]), r["floor"], span(r["steady_if_works"]),
-                          span(r["steady_expected"]), span(r["expected_with_road"]), r, span(r["net_t_per_year"]),
-                          [percent(r[k]) for k in ("ratio_steady_works", "ratio_steady_expected", "ratio_with_road")]))
+                          float(r["current_cost_usd_per_net_t"]), r["floor"], b, c, d, r,
+                          span(r["net_t_per_year"]), given, note not in RESEARCH_ONLY))
     return out
+
+
+def own_machines():
+    """Mount Keith with the mine's own machines at $15-60 a pass (newmine_s20); mineral_s20's $12 had no source."""
+    v = [float(r["value"]) for r in rows("newmine_s20", "checks.csv") if r["site"] == "Mount Keith" and "$15-60" in r["check"]]
+    return min(v), max(v)
 
 
 def percent(ratio):

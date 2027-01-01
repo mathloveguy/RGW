@@ -1,0 +1,5 @@
+site,province,machine_c0,target20,floor,if_works,steady_expected,with_road,steady_ratio,pass_if_works,pass_steady,pass_road,net_t_per_yr,chance_never_stable
+Dumont,Quebec,1010,202,28,99-147,153-251,254-417,0.152-0.248,yes,in part,no,11585-19145,0.86
+Baptiste,British Columbia,873,175,39,159-257,240-403,376-633,0.275-0.462,in part,no,no,6564-11097,0.84
+Crawford,Ontario,1010,202,66,161-364,270-628,401-935,0.268-0.622,in part,no,no,5053-11847,0.84
+Turnagain,British Columbia,873,175,55,177-288,280-497,505-900,0.321-0.570,no,no,no,5158-9221,0.88

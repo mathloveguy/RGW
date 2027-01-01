@@ -1,0 +1,13 @@
+newmine_s20: designed-in carbonation at unbuilt nickel mines. Stated before the first computation (2 January 2027, about 04:15 KST).
+Sites: Dumont, Baptiste, Crawford, Turnagain, with mineral_s20's tonnes, areas, grades, climate and risk inputs unchanged.
+Plan: discharge sectors laid out from the first day so each part receives thin lifts in rotation; same footprint, no new dam.
+Extra uptake from thinner lifts and from turning: exactly mineral_s20's draws (designing in changes costs, not uptake: no evidence for more).
+Passes: as mineral_s20 (10-50, likely 20, times the cold factor), on half the area.
+Machines: the mine's own, at marginal cost, USD 15 / 30 / 60 a hectare a pass (mean 35), judged below farm contract disking of 46-55.
+Measuring: mineral_s20's yearly fixed sum times 0.75 (site staff and sample logistics shared with the permit's tailings monitoring;
+carbon assays, sampling design and verifier still paid); per-hectare charge unchanged.
+Study and permit one-off: USD 1 million instead of 2 (inside the mine's own assessment). Discharge rotation cost: unchanged.
+Crediting shortfall, closure, underperformance, weather, tonnage, dust rule: unchanged.
+Readings: a quarter or a half of the reference brucite reacting anyway, times 15, 8.4 or 3.7 t CO2 a hectare a year from turning. All six kept.
+Road (d): USD 3 million test on pilot tailings; chance the mine is built 0.40 Dumont, 0.35 others; owner, permit or registry refusal 0.30
+once built (mine-not-built is counted separately); measured gain absent as mineral_s20.

@@ -1,6 +1,8 @@
 # Every checked design on the stable-state 20 % footing (S20)
 
 > **Later finding (2 January 2027):** of the four cases listed as under 20 % if they work, ground slag at Dangjin used $168 (17 %); a later check replaced it with $257 (26 %) ([Korea 20 % note](../korea_s20/README.md)). The count of cases passing on the target figure is not affected.
+>
+> **Later finding (2 January 2027):** $113 (14%) built only the best quarter of sites, with no crediting margin, burial, weather or closures; fine rock is $330 (41%) at 1 Mt a year, $640 (80%) on one coast, no pass; surf sand's $143 was built the same way, not recomputed ([sea-rock note, checked](../searock_s20/README.md)).
 
 AI model results from desk work. Nothing was measured, nobody was contacted, and no expert has reviewed this.
 

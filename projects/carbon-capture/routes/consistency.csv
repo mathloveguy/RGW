@@ -699,3 +699,28 @@ stable20 carried rows against standing_s20 ratios,rows,stable20,39 rows,standing
 Machine cost used for Venetia,USD/net t,sites2_s20,607,baseline_t3 common_c0 (australia),607,607,desert_t3,agree,"no South African figure; Australia's borrowed, labelled as an assumption"
 "Only African machine row, Venetia check",USD/net t,sites2_s20,898,baseline_t3 common_c0 (kenya),898,898,geo_basalt_t3,agree,(c) is 230 % on the doubled reading against it; same verdict
 Turning gain: Mount Keith need against outdoor cells,t CO2/ha/y,sites2_s20,about 20 from some 27 passes or fewer,aerate_t3,"24-25, weekly churning",different quantities: need vs cells,sites2_s20,differ-explained,"sites2_s20: cells churned about weekly in 12 cm cells, frost-free; it quotes them as 24-26 (26 not found in aerate_t3)"
+"Dumont (c), designed in against retrofit",USD/net t,newmine_s20,153-251,mineral_s20,167-273,153-273 reconciled,newmine_s20,differ-explained,"newmine_s20: same retrofit, judged differently; designing in adds judged savings"
+"Dumont (c), reconciled statement against mineral_s20",USD/net t,newmine_s20,153-273,mineral_s20,167-273,153-273,newmine_s20,differ-explained,newmine_s20: lower end is the designed-in case
+"Dumont (c), newmine table against standing central",USD/net t,newmine_s20,190 (153-251),standing_s20,199 (160-259),153-273 reconciled,newmine_s20,differ-explained,"newmine_s20: same retrofit, judged differently; designing in adds judged savings"
+"Dumont (b), designed in",USD/net t,newmine_s20,99-147,mineral_s20,103-153,99-153,newmine_s20,differ-explained,"newmine_s20: same retrofit, judged differently; designing in adds judged savings"
+"Dumont pass price source, mine variant V1 (c)",USD/net t,newmine_s20,127-225,mineral_s20,106-189,127-225,newmine_s20,stale,mineral_s20's $12 a pass had no source; at $15-60 it passes on no reading
+"Baptiste tilled, (b), designed in against tailings note",USD/net t,newmine_s20,159-257,tailings_world_t3,214,159-257,newmine_s20,differ-explained,newmine_s20: mineral_s20's draws with judged design-in savings; one reading inside the range
+"Baptiste tilled, (c) expected, designed in against tailings note",USD/net t,newmine_s20,240-403,tailings_world_t3,323,240-403,newmine_s20,differ-explained,newmine_s20 prices the established stable state across readings; tailings_world_t3 a first programme
+"Baptiste tilled, (c), designed in against standing table",USD/net t,newmine_s20,240-403,standing_s20,321,240-403,newmine_s20,differ-explained,"newmine_s20: same retrofit, judged differently; designing in adds judged savings"
+Baptiste tilled floor,USD/net t,newmine_s20,39,tailings_world_t3,39,39,tailings_world_t3,agree,rounding
+"Crawford tilled, (b), designed in against tailings note",USD/net t,newmine_s20,161-364,tailings_world_t3,296,161-364,newmine_s20,differ-explained,newmine_s20: mineral_s20's draws with judged design-in savings; one reading inside the range
+"Crawford tilled, (c) expected, designed in against tailings note",USD/net t,newmine_s20,270-628,tailings_world_t3,490,270-628,newmine_s20,differ-explained,newmine_s20 prices the established stable state across readings; tailings_world_t3 a first programme
+"Crawford tilled, (c), designed in against standing table",USD/net t,newmine_s20,270-628,standing_s20,486,270-628,newmine_s20,differ-explained,"newmine_s20: same retrofit, judged differently; designing in adds judged savings"
+Crawford tilled floor,USD/net t,newmine_s20,66,tailings_world_t3,66,66,tailings_world_t3,agree,rounding
+"Turnagain tilled, (b), designed in against tailings note",USD/net t,newmine_s20,177-288,tailings_world_t3,238,177-288,newmine_s20,differ-explained,newmine_s20: mineral_s20's draws with judged design-in savings; one reading inside the range
+"Turnagain tilled, (c) expected, designed in against tailings note",USD/net t,newmine_s20,280-497,tailings_world_t3,414,280-497,newmine_s20,differ-explained,newmine_s20 prices the established stable state across readings; tailings_world_t3 a first programme
+"Turnagain tilled, (c), designed in against standing table",USD/net t,newmine_s20,280-497,standing_s20,392,280-497,newmine_s20,differ-explained,"newmine_s20: same retrofit, judged differently; designing in adds judged savings"
+Turnagain tilled floor,USD/net t,newmine_s20,55,tailings_world_t3,56,55,tailings_world_t3,agree,rounding
+"Machine cost used, Quebec (Dumont)",USD/net t,newmine_s20,1010,baseline_t3 common_c0 (quebec),1010,1010,cold_wind_t3,agree,target 20 %
+"Machine cost used, Ontario (Crawford), Quebec's borrowed",USD/net t,newmine_s20,1010,baseline_t3 common_c0 (quebec),1010,1010,cold_wind_t3,agree,target 20 %
+"Machine cost used, Alberta (British Columbia borrows it)",USD/net t,newmine_s20,873,baseline_t3 common_c0 (alberta),873,873,cold_wind_t3,agree,target 20 %
+"Machine cost used, Norway",USD/net t,searock_s20,799,baseline_t3 common_c0 (norway),799,799,cold_wind_t3,agree,limit 160
+"Fine rock off Norway, (b) if it works",USD/net t,searock_s20,106 (13%),rock_sea_t3,101 (13%),106; central 173,searock_s20,differ-explained,"searock_s20: (b) omits crediting margin, burial, weather, fading; central 173"
+"Fine rock off Norway, expected mature",USD/net t,searock_s20,330 (41%),rock_sea_t3,113 (14%),330 (41%),searock_s20,stale,"old figure built only the best quarter of sites and omitted margin, burial, weather, closures"
+"Fine rock off Norway, standing research row",USD/net t,searock_s20,330 (41%),standing_s20,113 (14%),330 (41%),searock_s20,stale,same reason; 640 (80%) on one coast inside the nickel limit; no pass
+"Fine rock off Norway, with road",USD/net t,searock_s20,372 (47%),standing_s20,115,372 (47%),searock_s20,stale,built on the 113 expected figure
