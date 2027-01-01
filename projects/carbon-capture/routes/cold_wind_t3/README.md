@@ -1,5 +1,7 @@
 # Air capture in cold, windy places: how far below today's cost?
 
+> **Later findings (2 January 2027):** the EUR 22-27 per tonne for Northern Lights storage is a price after the state pays 80 % of capital, about double without; unsubsidised, Norway's mature figures go from $385 / $527 to $398 / $532 and from 48 / 66 % to 49 / 65 % of a current cost of $816, not $799 ([source audit](../evidence/verification_t3/README.md)).
+
 AI model results from desk work, 1 January 2027. Nothing was measured, nobody was contacted, no expert has reviewed this. A second AI session checked and corrected it ([below](#independent-check-1-january-2027-second-ai-session)). Every design is a **paper case**.
 
 **No examined design reaches 3 % of current cost in Norway, Quebec, Alberta, Patagonia or Wyoming: not expected, not if it works, not even at a floor of physics and materials (4-8 %).** The best mature design is 36-50 % of current cost if it works and 50-63 % expected. A first plant is 65-87 % if it works and 170-190 % expected.

@@ -1,8 +1,12 @@
 # Turned mine tailings around the world: how much, and does any mine come near 3 %?
 
+> **Later findings (2 January 2027):** the $83 if it works and $132 expected for tilled tailings at Mount Keith stand with a caution, since the gain per turn is unmeasured at any mine: a stricter reading of outdoor cell tests gives $101-120 (24-29 % of $415; 17-20 % of a machine at $607) if it works and $162-194 (39-47 %; 27-32 %) expected ([aeration note](../aerate_t3/README.md)). The 4-6 % given in this note for the published aeration model is superseded: that model assumes perfect CO2 supply, and with weekly churning as measured it is 16-26 %.
+>
+> **How to carry it from now on (2 January 2027; replaces the dollar ranges in the line above):** Tilled tailings at Mount Keith are carried as **$83-127 a net tonne if it works (20-31 % of the modeled present practice, $415; 14-21 % of a machine there, $607) and $132-229 expected (32-55 %; 22-38 %), for 16,000-25,000 t a year if it works and 6,000-11,000 on average**, a range and not one pair because the gain per turn is unmeasured at any mine, sources disagree on whether a quarter or about half of the brucite already reacts untouched, and the mine is idle, so it delivers none of this until it lays tailings again. ([table](mount_keith_range.csv))
+
 AI model results from desk work, 1 January 2027; nothing measured; nobody contacted; no expert review; checked by a second AI session. Every design is a PAPER CASE: none is a measured operation, and no figure is a quotation.
 
-**No site reaches 3 % of a machine's cost, expected or if it works, and none was found that is cheaper in dollars than Mount Keith ($83 if it works, $132 expected; 14 / 22 %).** Mount Keith is idle. Dumont, a planned Canadian nickel mine, reads 12 / 21 % at $121 / $209, but only because a machine is judged dearer there, and its brucite grade is an assumption. Its floor is 2.7 %; a floor is not a cost. Crawford, first ranked best, falls to 29 / 48 % once its reserve grade and its own use of the brucite are counted.
+**No site reaches 3 % of a machine's cost, expected or if it works, and none was found that is cheaper in dollars than Mount Keith ($83-127 if it works, $132-229 expected; 14-21 and 22-38 %), except Dumont at the top of that range.** Mount Keith is idle. The tables below use the low end, $83 / $132. Dumont, a planned Canadian nickel mine, reads 12 / 21 % at $121 / $209, but only because a machine is judged dearer there, and its brucite grade is an assumption. Its floor is 2.7 %; a floor is not a cost. Crawford, first ranked best, falls to 29 / 48 % once its reserve grade and its own use of the brucite are counted.
 
 2025 US dollars per net tonne from air, stored as solid carbonate (class A), capital at 7.5 %, no credits. [S] read, [N] study note, [D] computed, [A] judged, [U] search summary only.
 
@@ -39,6 +43,16 @@ Net tonnes a year, as percent of a machine in that country. "Expected" tonnes ar
 | 10 % | 0 | 0 | 0 | 0 |
 | 20 % | 53,000 (Dumont, Mount Keith) | 25,000 (Mount Keith) | 0 | 0 |
 | 30 % | 93,000 (+ Baptiste, Turnagain, Crawford) | 25,000 | 17,000 (Dumont, Mount Keith) | 11,000 (Mount Keith) |
+
+**If half of Mount Keith's brucite already reacts** ([check, 2 January](#source-audit-followed-up-2-january-2027)), the other sites, which are scaled from it, look better and it looks worse ([readings_supply.csv](readings_supply.csv), [readings_sites.csv](readings_sites.csv)):
+
+| At or below | If it works: a quarter / half reacts | Expected: a quarter / half reacts | Sites added under "half" |
+|---|---|---|---|
+| 3 and 10 % | 0 / 0 | 0 / 0 | none |
+| 20 % | 53,000 / 94,000 | 0 / 7,700 | if it works Baptiste, Crawford; expected Dumont |
+| 30 % | 93,000 / 116,000 | 17,000 / 28,000 | if it works Kostanay; expected Baptiste, Crawford |
+
+Under "half", if it works / expected: Mount Keith $99 / $171 (16 / 28 %), Dumont $103 / $169 (10 / 17 %), Crawford $167 / $279 (17 / 28 %), Baptiste $168 / $250 (19 / 29 %), Turnagain $187 / $309 (21 / 35 %), Kostanay $217 / $327 (28 / 42 %).
 
 This is a floor on what was examined, not a world total. The world makes about [419 million tonnes of ultramafic residues a year](https://publications.ieaghg.org/technicalreports/2022-10%20Mineral%20Carbonation%20using%20Mine%20Tailings%20%E2%80%93%20A%20Strategic%20Overview%20of%20Potential%20and%20Opportunities.pdf) [S]; most have no brucite grade that this search found. [inventory.csv](inventory.csv) lists 25 entries; Russia's Asbest, possibly the largest operating source, has no usable figure.
 
@@ -98,7 +112,7 @@ By the author, nothing. The check then changed the inputs listed below.
 
 ## Files
 
-[`tailings_world_t3.py`](tailings_world_t3.py) (standard library, seed 20261231, 200,000 draws) imports `../mineral_t3` and writes `sites.csv`, `supply.csv`, `sensitivity.csv`, `where_tonnes_go.csv`, `ledger.csv`. It reproduces Mount Keith's $83 and $132. Also [design_first.txt](design_first.txt), `inventory.csv`, `sources.csv`.
+[`tailings_world_t3.py`](tailings_world_t3.py) (standard library, seed 20261231, 200,000 draws) imports `../mineral_t3` and writes `sites.csv`, `supply.csv`, `sensitivity.csv`, `where_tonnes_go.csv`, `ledger.csv`, `readings_sites.csv`, `readings_supply.csv`, `mount_keith_range.csv`. [aerate_t3](../aerate_t3/README.md) imports this script; its inputs there are unchanged. It reproduces Mount Keith's $83 and $132. Also [design_first.txt](design_first.txt), `inventory.csv`, `sources.csv`.
 
 ## Independent check (1 January 2027, second AI session)
 
@@ -117,3 +131,12 @@ The script reproduced the delivered files twice before the changes, and two runs
 - "Not at 3 % even at the floor" no longer holds: Dumont's floor is 2.7 %.
 
 **Not settled:** Dumont's brucite grade; the 2023 facility area at Baptiste; any extra uptake at mine scale; Turnagain's inputs were not rechecked.
+
+### Source audit followed up (2 January 2027)
+
+A [source audit](../evidence/verification_t3/README.md) found that the 24 % of Mount Keith's brucite taken as reacting untouched conflicts with a cited paper, and put the cost at $155 / $248.
+
+- **What the sources say.** Zeyen et al. 2022 give both an average of 2.5 % brucite and "only half of the brucite is carbonated before being buried" [S]. [Slides of 2025](https://www.mriwa.wa.gov.au/wp-content/uploads/2025/06/Oskierski-Tech-MRIWA.pdf) say about 40,000 t a year, about 55 % of the brucite [S]. Power et al. 2014 and 2020 give 2.5 %, 11 Mt and, in full, about 166,000 t a year [S], which makes the same uptake 24 % [D]. The IEAGHG review gives 1-2.5 % brucite [S]. The statements cannot all hold: half of 2.5 % would be 83,000 t a year, twice the published uptake. Half with the published uptake implies 1.2 % [D]. The original, Wilson et al. 2014, would not open (403), so **this is not settled.**
+- **The audit is right about the conflict, not about $155.** It cut the thinner-lift gain for the lower grade. That gain, 18,100 t a year, was itself derived from 55 % rising to 80 % ([rebuild](../replication/tailings/README.md)), so it already assumes the lower grade. Cutting only the turning gain gives **$99 / $171** (16 / 28 %), 21,200 t a year if it works.
+- **Done.** The 2.5 % base stays, since the papers state it directly; no earlier CSV changed. Both readings are now computed for every site, with the reference grade changed for all. With the cells' lower gains per turn added, Mount Keith spans $83-127 and $132-229. Turning alone at the idle mine is $128-214 if it works, for a year or two.
+- Two runs of the script agree.

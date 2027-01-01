@@ -1,0 +1,10 @@
+site,design,machine_c0,target_3pct,floor,works_mature,works_first,expected,expected_if_mine_runs,pct_floor,pct_works_mature,pct_works_first,pct_expected,net_t_y_works,net_t_y_average,share_built
+"Dumont, Quebec","A. fans, cycloned sand",1010,30.3,62.4,476,735,749,743,6.18,47.1,72.8,74.1,69900,4610,0.0721
+"Dumont, Quebec",B. churned flows,1010,30.3,40.1,148,,171,,3.97,14.6,,16.9,12300,2230,0.182
+"Dumont, Quebec",C. tailings in waste rock,1010,30.3,93,374,671,760,743,9.21,37,66.5,75.2,13300,1160,0.102
+"Baptiste, British Columbia","A. fans, cycloned sand",873,26.2,66.6,497,756,713,704,7.62,56.9,86.6,81.7,67500,2790,0.0432
+"Baptiste, British Columbia",B. churned flows,873,26.2,48,188,,227,,5.5,21.6,,26,7160,1140,0.159
+"Baptiste, British Columbia",C. tailings in waste rock,873,26.2,105,435,803,886,831,12,49.8,92,101,7630,407,0.0584
+"Mount Keith, Western Australia","A. fans, cycloned sand",607,18.2,118,1410,3210,204000,311000,19.5,233,529,33500,10600,0.476,2e-05
+"Mount Keith, Western Australia",B. churned flows,607,18.2,35.1,130,,155,,5.78,21.4,,25.6,16200,2580,0.159
+"Mount Keith, Western Australia",C. tailings in waste rock,607,18.2,127,622,1250,10200,7430,20.8,103,206,1680,9810,10.1,0.000825

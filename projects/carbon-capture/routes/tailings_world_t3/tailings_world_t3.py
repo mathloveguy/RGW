@@ -36,14 +36,18 @@ HEAPS = [
  ("Woodsreef, New South Wales", "asbestos heaps; closed", "aus", 24.0, 2.2, 1.0, .50, .35, "S 24 Mt, brucite"),
 ]
 
+# Mount Keith's grade, the reference for the other sites. Sources conflict: average brucite 2.5 % (then 39,800 t a year is 24 % of it),
+# but "half" (Zeyen 2022) or "about 55 %" (MRIWA 2025) reacts before burial, which implies 1.2 or 1.1 %. Base 2.5; other reading in readings.csv.
+REF = 2.5
+
 def setup(s):
     _, _, _, mt, ha, b, c, pf, _, _, left, _ = s
     b = b * left                                       # check: brucite used by the mine's own CO2 is gone for every line, not only the cap
     full = mt * 1e6 * b / 100 * CO2_PER_BRUCITE
     m.HA, m.MT = float(ha), mt * 1e6
-    m.PASSIVE = min(0.24 * full, 39800.0 / 1660.0 * ha * c * min(1.0, b / 2.5))
+    m.PASSIVE = min(0.24 * full, 39800.0 / 1660.0 * ha * c * min(1.0, b / REF))
     m.FULL = full
-    return c * min(1.0, b / 2.0), mt / 11.0 * b / 2.5 * c, max(c, 0.6), pf
+    return c * min(1.0, b / 2.0), mt / 11.0 * b / REF * c, max(c, 0.6), pf
 
 def lift(x):
     """Check: thinner lifts amount to more exposed area; doubling it can at most double the passive uptake."""
@@ -108,6 +112,44 @@ def draw_h(s):
         else:
             C += q * usd + t(.3e6, .5e6, .9e6) + 4 * q * y; X += q * y
     return C / X, X / m.N
+
+def readings():
+    """Both readings of the reference grade, and lower gains per turn at Mount Keith (aerate_t3). The thinner-lift gain of 18,100 t a year at
+    Mount Keith was itself derived from 55 -> 80 % reacted [replication/tailings], so it must not be cut again for the lower grade."""
+    global REF
+    site, sup, mk = [], [], []
+    for label, ref in (("average grade 2.5 % (24 % reacts untouched)", 2.5), ("half reacts untouched (grade 1.2 %)", 1.2)):
+        REF = ref
+        hits = []
+        for i, s in enumerate(W):
+            s = tuple(ref if (i == 0 and j == 5) else v for j, v in enumerate(s))
+            (w, wn), lifts = best(s, m.T_WORKS)
+            e, en = draw_w(s, lifts)
+            c = C0[s[2]][0]
+            hits.append((s[0], 100 * w / c, 100 * e / c, wn, en))
+            site.append([label, s[0], g(w, 0), g(e, 0), g(100 * w / c), g(100 * e / c), g(wn, 0), g(en, 0)])
+            if i == 0:
+                for gain, why in ((15.0, "as designed"), (8.4, "0.42 t per turn, cells' slower reading"), (3.7, "0.18 t per turn, cells' average")):
+                    scale = gain / 15.0
+                    v, n = best(s, dict(m.T_WORKS, gain_till=gain))[0]
+                    orig = m.tail
+                    m.tail = lambda gt, *a, **k: orig(gt * scale, *a, **k)
+                    x, xn = draw_w(s, True)
+                    m.tail = orig
+                    mk.append([label, gain, why, g(v, 0), g(x, 0), g(100 * v / 415), g(100 * x / 415), g(100 * v / 607), g(100 * x / 607), g(n, 0), g(xn, 0)])
+                v, n = scaled(s, m.T_WORKS, False)
+                x, xn = draw_w(s, False)
+                mk.append([label, 15.0, "turning only, no new tailings (idle mine; lasts a year or two)", g(v, 0), g(x, 0), g(100 * v / 415), g(100 * x / 415), g(100 * v / 607), g(100 * x / 607), g(n, 0), g(xn, 0)])
+        for lim in (20, 30):
+            for what, k, n in (("if it works", 1, 3), ("expected", 2, 4)):
+                hit = [h for h in hits if h[k] <= lim]
+                sup.append([label, lim, what, g(sum(h[n] for h in hit), 0), "; ".join(h[0].split(",")[0] for h in hit) or "none"])
+    REF = 2.5
+    write("readings_sites.csv", ["reading", "site", "works_usd", "expected_usd", "works_pct", "expected_pct", "net_t_works", "net_t_expected"], site)
+    write("readings_supply.csv", ["reading", "pct_of_machine", "case", "net_t_per_yr", "sites"], sup)
+    write("mount_keith_range.csv", ["reading", "gain_t_per_ha_before_grade", "what", "works_usd", "expected_usd", "works_pct_of_415", "expected_pct_of_415",
+          "works_pct_of_607", "expected_pct_of_607", "net_t_works", "net_t_expected"], mk)
+    for r in site + sup + mk: print(r)
 
 def main():
     res = []
@@ -193,3 +235,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    readings()

@@ -1,0 +1,26 @@
+site,design,state_of_knowledge,expected_usd,expected_pct,expected_usd_if_mine_runs,pct_if_mine_runs,share_built
+"Dumont, Quebec",A,today,750,74.3,744,73.7,0.0718
+"Dumont, Quebec",A,"test: gas passes, any permeability",740,73.3,736,72.9,0.119
+"Dumont, Quebec",A,"test: gas passes, above 5e-12 m2",616,61,614,60.8,0.171
+"Dumont, Quebec",C,today,757,75,742,73.5,0.103
+"Dumont, Quebec",C,test: gas passes,734,72.6,725,71.8,0.157
+"Dumont, Quebec",B,test: churning gives the cell tests' gain,172,17.1,166,16.5,0.28
+"Dumont, Quebec",B,"test: churning gives the published model's rate, turned daily",97.6,9.66,97,9.6,0.28
+"Dumont, Quebec",B,"test: half the published rate, turned daily",201,19.9,199,19.7,0.28
+"Baptiste, British Columbia",A,today,711,81.4,704,80.6,0.0436
+"Baptiste, British Columbia",A,"test: gas passes, any permeability",698,80,695,79.7,0.0711
+"Baptiste, British Columbia",A,"test: gas passes, above 5e-12 m2",614,70.3,609,69.8,0.133
+"Baptiste, British Columbia",C,today,881,101,829,95,0.0596
+"Baptiste, British Columbia",C,test: gas passes,814,93.3,785,89.9,0.0924
+"Baptiste, British Columbia",B,test: churning gives the cell tests' gain,233,26.6,220,25.2,0.245
+"Baptiste, British Columbia",B,"test: churning gives the published model's rate, turned daily",104,11.9,103,11.8,0.245
+"Baptiste, British Columbia",B,"test: half the published rate, turned daily",215,24.6,212,24.3,0.245
+"Mount Keith, Western Australia",A,today,106000,17500,606000,99800,3.33e-05
+"Mount Keith, Western Australia",A,"test: gas passes, any permeability",76000,12500,85400,14100,5e-05
+"Mount Keith, Western Australia",A,"test: gas passes, above 5e-12 m2",16100,2650,17700,2910,0.000267
+"Mount Keith, Western Australia",C,today,9770,1610,6590,1090,0.00085
+"Mount Keith, Western Australia",C,test: gas passes,6500,1070,5120,843,0.00132
+"Mount Keith, Western Australia",B,test: churning gives the cell tests' gain,154,25.4,147,24.3,0.245
+"Mount Keith, Western Australia",B,"test: churning gives the published model's rate, turned daily",137,22.6,136,22.5,0.245
+"Mount Keith, Western Australia",B,"test: half the published rate, turned daily",196,32.3,195,32.1,0.245
+any,A,"chance that permeability is above 5e-12 m2, if gas passes",0.114,,,,

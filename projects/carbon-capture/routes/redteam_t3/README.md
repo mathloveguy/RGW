@@ -1,5 +1,7 @@
 # Is the 3 % verdict wrong or misleading? A red team
 
+> **Later findings (2 January 2027):** the $83 if it works and $132 expected for tilled tailings at Mount Keith stand with a caution, since the gain per turn is unmeasured at any mine: a stricter reading of outdoor cell tests gives $101-120 (24-29 % of $415; 17-20 % of a machine at $607) if it works and $162-194 (39-47 %; 27-32 %) expected ([aeration note](../aerate_t3/README.md)).
+
 AI model results from desk work, 1 January 2027. Nothing was measured, nobody was contacted, no expert has reviewed this. A second AI session checked and corrected the note ([below](#independent-check-1-january-2027-second-ai-session)).
 
 **The verdict stands: no attack found a design that removes extra CO2 at 3 % of today's cost, expected or if it works. No figure on the [summary page](../target3/README.md) has to change; a few need a label.** For the turned nickel-mine waste, carry $83 if it works and $132 expected, 20 % and 32 % of $415.

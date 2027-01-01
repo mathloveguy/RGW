@@ -1,5 +1,9 @@
 # Rock or lime as both sorbent and store: can a design cost 3 % of today's?
 
+> **Later findings (2 January 2027):** the $83 if it works and $132 expected for tilled tailings at Mount Keith stand with a caution, since the gain per turn is unmeasured at any mine: a stricter reading of outdoor cell tests gives $101-120 (24-29 % of $415; 17-20 % of a machine at $607) if it works and $162-194 (39-47 %; 27-32 %) expected ([aeration note](../aerate_t3/README.md)).
+>
+> **How to carry it from now on (2 January 2027; replaces the dollar ranges in the line above):** Tilled tailings at Mount Keith are carried as **$83-127 a net tonne if it works (20-31 % of the modeled present practice, $415; 14-21 % of a machine there, $607) and $132-229 expected (32-55 %; 22-38 %), for 16,000-25,000 t a year if it works and 6,000-11,000 on average**, a range and not one pair because the gain per turn is unmeasured at any mine, sources disagree on whether a quarter or about half of the brucite already reacts untouched, and the mine is idle, so it delivers none of this until it lays tailings again. ([both readings](../tailings_world_t3/mount_keith_range.csv))
+
 AI model results from desk work, 1 January 2027; nothing measured; nobody contacted; no expert review; checked by a second AI session. All designs are paper cases.
 
 **Result (as corrected by a second AI session, [below](#independent-check-1-january-2027-second-ai-session)): no examined design reaches 3 % of current cost in any of the four situations, expected, if it works, or at a floor that can physically happen.** The lowest defensible floors are 4-7 %; the best design if it works is tilled nickel tailings at 20 %, expected 32 %.

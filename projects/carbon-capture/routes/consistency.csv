@@ -609,3 +609,25 @@ Crawford brucite grade,percent of ore,tailings_world_t3,1.61%,minerals/depositio
 Crawford tailings a year,Mt/y,tailings_world_t3,about 43 (mill rate),minerals/deposition,about 36 (surface phase),36-43,tailings_world_t3,differ-explained,"Different bases, each stated"
 Baptiste tailings a year,Mt/y,tailings_world_t3,39 (phase 1),minerals/deposition,39-59,39-59,minerals/deposition,agree,
 Dumont tailings a year,Mt/y,tailings_world_t3,"about 38 (mill 105,000 t/d)",minerals/deposition,15 (unverified),about 38,tailings_world_t3,differ-explained,tailings_world_t3 check says the daily rate is now documented; the older figure was marked unverified
+"Mount Keith tilled tailings, carried works / expected",USD/net t,aerate_t3,83 / 132 (with caution),mineral_t3,83 / 132,83 / 132,mineral_t3,agree,Gain per turn unmeasured at a mine
+"Mount Keith churned tailings, works: weekly churning against tilling with thinner lifts",USD/net t,aerate_t3,"130 (weekly, no thinner lifts)",mineral_t3,83,83 with caution,mineral_t3,differ-explained,"aerate_t3: design B has no thinner lifts, which carry most tonnes, and 52 weekly turns against about 20"
+"Mount Keith stricter per-turn reading, works / expected",USD/net t,aerate_t3,101-120 / 162-194,mineral_t3,83 / 132,83 / 132 carried; stricter as caution,mineral_t3,differ-explained,"Kept as a sensitivity, not adopted"
+"Published aeration model, percent of machine",%,aerate_t3,"16-26 (weekly, as measured)",tailings_world_t3,4.1-5.9 (model's perfect supply),16-26,aerate_t3,differ-explained,The model assumes perfect CO2 supply; tailings_world_t3 carries a dated line
+Churned tailings if it works: Dumont,USD/net t,aerate_t3,148 (weekly),tailings_world_t3,121,121 with thinner lifts,tailings_world_t3,differ-explained,Different schedule; no thinner lifts in aerate_t3
+Churned tailings if it works: Baptiste,USD/net t,aerate_t3,188 (weekly),tailings_world_t3,214,not one design,aerate_t3,differ-explained,Different schedule; no thinner lifts in aerate_t3
+Machine cost: Dumont,USD/net t,aerate_t3,"1,010",baseline_t3/common_c0.csv,"1,010","1,010",baseline_t3,agree,
+"Machine cost: Dumont, against world survey",USD/net t,aerate_t3,"1,010",tailings_world_t3,"1,010","1,010",baseline_t3,agree,
+Machine cost: Baptiste,USD/net t,aerate_t3,873,baseline_t3/common_c0.csv,873,873,baseline_t3,agree,
+"Machine cost: Baptiste, against world survey",USD/net t,aerate_t3,873,tailings_world_t3,873,873,baseline_t3,agree,
+Machine cost: Mount Keith,USD/net t,aerate_t3,607,baseline_t3/common_c0.csv,607,607,baseline_t3,agree,
+"Machine cost: Mount Keith, against world survey",USD/net t,aerate_t3,607,tailings_world_t3,607,607,baseline_t3,agree,
+Kenyan power price behind the design,USD/MWh,geo_basalt_t3,about 70 (cited as a price),evidence/verification_t3,70 is a policy ceiling; 180-230 elsewhere,180-230 as sensitivity,evidence/verification_t3,differ-explained,Source audit b03: used with another meaning
+Kenya mature works / expected,USD/net t,geo_basalt_t3,283 / 401 (32 / 45%),evidence/verification_t3,348 / 466 (39 / 52%) at 180-230 per MWh,283 / 401 with caution,evidence/verification_t3,differ-explained,Source audit b03: power input is a policy ceiling
+Kenyan composite power input,USD/net t,combo_t3,245 / 394 (inherits 75 per MWh),evidence/verification_t3,input is a policy ceiling; no composite figure computed,245 / 394 with caution,evidence/verification_t3,differ-explained,"Source audit b03, inherited from geo_basalt_t3"
+Olkaria separated brine temperature,C,geo_basalt_t3,156,evidence/verification_t3,150,150,evidence/verification_t3,differ-explained,Source audit b04; not used in the computation
+Ordos modules mature works / expected,USD/net t,china_t3,231 / 287 (35 / 43%),evidence/verification_t3,246 / 304 (37 / 46%),246 / 304,evidence/verification_t3,differ-explained,Source audit b35: 0.36 compared unlike electrolysers
+Magallanes wind plant factor,%,limits_t3,about 50,evidence/verification_t3,43 achieved; up to 56 possible,43,evidence/verification_t3,differ-explained,Source audit a25; carried 12 / 21% stands
+Magallanes mature expected share,%,limits_t3,14.4 (floor 0.7),evidence/verification_t3,13.9 (floor 0.9),12 / 21 carried unchanged,evidence/verification_t3,differ-explained,Source audit a25
+Northern Lights storage price basis,EUR/t,cold_wind_t3,EUR 22-27,evidence/verification_t3,"same, after 80% state aid on capital; about double without",unsubsidised about double,evidence/verification_t3,differ-explained,Source audit b16: used with another meaning
+Norway mature works / expected,USD/net t,cold_wind_t3,385 / 527,evidence/verification_t3,398 / 532 unsubsidised,398 / 532,evidence/verification_t3,differ-explained,Source audit b16; current cost 799 becomes 816
+"Kenyan current cost, high case",USD/net t,baseline_t3,"1,350",evidence/verification_t3,"1,440","1,440 high; 898 carried",evidence/verification_t3,differ-explained,Source audit a12: another page gives 180-230 per MWh

@@ -1,0 +1,9 @@
+reading,pct_of_machine,case,net_t_per_yr,sites
+average grade 2.5 % (24 % reacts untouched),20,if it works,53214,Mount Keith; Dumont
+average grade 2.5 % (24 % reacts untouched),20,expected,0,none
+average grade 2.5 % (24 % reacts untouched),30,if it works,92509,Mount Keith; Baptiste; Crawford; Dumont; Turnagain
+average grade 2.5 % (24 % reacts untouched),30,expected,16853,Mount Keith; Dumont
+half reacts untouched (grade 1.2 %),20,if it works,94495,Mount Keith; Baptiste; Crawford; Dumont
+half reacts untouched (grade 1.2 %),20,expected,7688,Dumont
+half reacts untouched (grade 1.2 %),30,if it works,116290,Mount Keith; Baptiste; Crawford; Dumont; Turnagain; Kostanay (Zhitikara)
+half reacts untouched (grade 1.2 %),30,expected,27865,Mount Keith; Baptiste; Crawford; Dumont

@@ -1,5 +1,7 @@
 # What do physics and commodity prices allow? The yardstick for the 3 % target
 
+> **Later findings (2 January 2027):** the source gives a Magallanes wind farm 43 % achieved with curtailment (up to 56 % possible), not about 50 %; at 43 % the floor goes from 0.7 to 0.9 % and mature figures from 12.3 / 14.4 % to 12.4 / 13.9 %; the carried 12 / 21 % stands ([source audit](../evidence/verification_t3/README.md)).
+
 AI model results from desk work, 1 January 2027. **Nothing was measured, nobody was contacted, no expert has reviewed this.** Every cost below except the current costs is a paper case: no design, no site.
 
 **Physics is no obstacle: the reversible work costs $3-6 a net tonne, under 1 % of today's cost everywhere. Borrowed industrial prices are: a mature fan, kiln and compressor plant with each line at a low price from a comparable industry still costs about $70-85 a tonne, or 8.5-14 % of today's as-designed cost in the five places. A first plant costs $130-145 (21-23 %), and $272 (30 %) in Iceland.** This prices one family of designs. It is a yardstick, not a bound on all designs.

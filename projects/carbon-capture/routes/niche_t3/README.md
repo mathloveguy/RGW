@@ -1,5 +1,9 @@
 # Alkaline material somebody already handles: is there a small case at 3 %?
 
+> **Later findings (2 January 2027):** the $83 if it works and $132 expected for tilled tailings at Mount Keith stand with a caution, since the gain per turn is unmeasured at any mine: a stricter reading of outdoor cell tests gives $101-120 (24-29 % of $415; 17-20 % of a machine at $607) if it works and $162-194 (39-47 %; 27-32 %) expected ([aeration note](../aerate_t3/README.md)).
+>
+> **How to carry it from now on (2 January 2027; replaces the dollar ranges in the line above):** Tilled tailings at Mount Keith are carried as **$83-127 a net tonne if it works (20-31 % of the modeled present practice, $415; 14-21 % of a machine there, $607) and $132-229 expected (32-55 %; 22-38 %), for 16,000-25,000 t a year if it works and 6,000-11,000 on average**, a range and not one pair because the gain per turn is unmeasured at any mine, sources disagree on whether a quarter or about half of the brucite already reacts untouched, and the mine is idle, so it delivers none of this until it lays tailings again. ([both readings](../tailings_world_t3/mount_keith_range.csv))
+
 AI model results from desk work; nothing measured; nobody contacted; no expert review; checked by a second AI session. Every case is a paper case.
 
 **Result.** No case examined is at or below 3 % of a machine's cost in the same kind of place, expected or if it works. The lowest found remains turned nickel tailings at Mount Keith, Australia, carried from an earlier note: $83 if it works (14 %), $132 expected (22 %). The one new case, lignite ash in Kosovo turned before burial, first came out at $50 and $109; the check moved it to **$232 if it works (35 %) and $252 expected (38 %)**, floor $15 (2.3 %). Its uptake has never been measured and nobody has asked the owner. Some floors are below 3 % (Kosovo, Qingzhen, basalt fines); floors are not costs.

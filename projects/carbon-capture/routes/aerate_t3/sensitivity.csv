@@ -1,0 +1,189 @@
+site,design,tier,change,usd_per_net_t
+"Dumont, Quebec",A,works,air permeability 1e-14 m2,3840
+"Dumont, Quebec",A,floor,air permeability 1e-14 m2,2240
+"Dumont, Quebec",A,works,air permeability 1e-13 m2,1000
+"Dumont, Quebec",A,floor,air permeability 1e-13 m2,296
+"Dumont, Quebec",A,works,air permeability 1e-12 m2,551
+"Dumont, Quebec",A,floor,air permeability 1e-12 m2,116
+"Dumont, Quebec",A,works,air permeability 2e-12 m2,476
+"Dumont, Quebec",A,floor,air permeability 2e-12 m2,96.4
+"Dumont, Quebec",A,works,air permeability 1e-11 m2,351
+"Dumont, Quebec",A,floor,air permeability 1e-11 m2,62.4
+"Dumont, Quebec",A,works,air permeability 1e-10 m2,255
+"Dumont, Quebec",A,floor,air permeability 1e-10 m2,44.1
+"Dumont, Quebec",A,works,air permeability 1e-09 m2,192
+"Dumont, Quebec",A,floor,air permeability 1e-09 m2,27.1
+"Dumont, Quebec",A,works,base,476
+"Dumont, Quebec",A,works,permeability needed for 3 %,not reached at any permeability
+"Dumont, Quebec",A,works,brucite needed for 3 %,not reached at 60 %
+"Dumont, Quebec",A,works,all equipment and handling prices needed for 3 %,not reached even free
+"Dumont, Quebec",A,floor,base,62.4
+"Dumont, Quebec",A,floor,permeability needed for 3 %,"5.5e-10 m2, 55 times"
+"Dumont, Quebec",A,floor,brucite needed for 3 %,not reached at 60 %
+"Dumont, Quebec",A,floor,all equipment and handling prices needed for 3 %,divided by 3.21
+"Dumont, Quebec",C,works,base,374
+"Dumont, Quebec",C,works,permeability needed for 3 %,not reached at any permeability
+"Dumont, Quebec",C,works,brucite needed for 3 %,not reached at 60 %
+"Dumont, Quebec",C,works,all equipment and handling prices needed for 3 %,not reached even free
+"Dumont, Quebec",C,floor,base,93
+"Dumont, Quebec",C,floor,permeability needed for 3 %,not reached at any permeability
+"Dumont, Quebec",C,floor,brucite needed for 3 %,"15.5 % of the rock, 7.77 times"
+"Dumont, Quebec",C,floor,all equipment and handling prices needed for 3 %,divided by 5.25
+"Dumont, Quebec",C,works,no cost for dewatering and placing (mine does it for itself),152
+"Dumont, Quebec",A,works,free power,347
+"Dumont, Quebec",A,works,brucite fully reached,372
+"Dumont, Quebec",C,works,brucite fully reached,277
+"Dumont, Quebec",C,works,filtered instead of paste,613
+"Dumont, Quebec",A,works,no cyclone cost,403
+"Dumont, Quebec",A,works,brucite not lost to slimes,383
+"Dumont, Quebec",C,floor,no cost for dewatering and placing (mine does it for itself),31.6
+"Baptiste, British Columbia",A,works,air permeability 1e-14 m2,6150
+"Baptiste, British Columbia",A,floor,air permeability 1e-14 m2,3560
+"Baptiste, British Columbia",A,works,air permeability 1e-13 m2,1070
+"Baptiste, British Columbia",A,floor,air permeability 1e-13 m2,324
+"Baptiste, British Columbia",A,works,air permeability 1e-12 m2,577
+"Baptiste, British Columbia",A,floor,air permeability 1e-12 m2,125
+"Baptiste, British Columbia",A,works,air permeability 2e-12 m2,497
+"Baptiste, British Columbia",A,floor,air permeability 2e-12 m2,103
+"Baptiste, British Columbia",A,works,air permeability 1e-11 m2,363
+"Baptiste, British Columbia",A,floor,air permeability 1e-11 m2,66.6
+"Baptiste, British Columbia",A,works,air permeability 1e-10 m2,264
+"Baptiste, British Columbia",A,floor,air permeability 1e-10 m2,46.3
+"Baptiste, British Columbia",A,works,air permeability 1e-09 m2,196
+"Baptiste, British Columbia",A,floor,air permeability 1e-09 m2,28.2
+"Baptiste, British Columbia",A,works,base,497
+"Baptiste, British Columbia",A,works,permeability needed for 3 %,not reached at any permeability
+"Baptiste, British Columbia",A,works,brucite needed for 3 %,not reached at 60 %
+"Baptiste, British Columbia",A,works,all equipment and handling prices needed for 3 %,not reached even free
+"Baptiste, British Columbia",A,floor,base,66.6
+"Baptiste, British Columbia",A,floor,permeability needed for 3 %,"1.4e-09 m2, 145 times"
+"Baptiste, British Columbia",A,floor,brucite needed for 3 %,not reached at 60 %
+"Baptiste, British Columbia",A,floor,all equipment and handling prices needed for 3 %,divided by 4.94
+"Baptiste, British Columbia",C,works,base,435
+"Baptiste, British Columbia",C,works,permeability needed for 3 %,not reached at any permeability
+"Baptiste, British Columbia",C,works,brucite needed for 3 %,not reached at 60 %
+"Baptiste, British Columbia",C,works,all equipment and handling prices needed for 3 %,not reached even free
+"Baptiste, British Columbia",C,floor,base,105
+"Baptiste, British Columbia",C,floor,permeability needed for 3 %,not reached at any permeability
+"Baptiste, British Columbia",C,floor,brucite needed for 3 %,"32 % of the rock, 17.8 times"
+"Baptiste, British Columbia",C,floor,all equipment and handling prices needed for 3 %,divided by 14
+"Baptiste, British Columbia",C,works,no cost for dewatering and placing (mine does it for itself),200
+"Baptiste, British Columbia",A,works,free power,358
+"Baptiste, British Columbia",A,works,brucite fully reached,396
+"Baptiste, British Columbia",C,works,brucite fully reached,322
+"Baptiste, British Columbia",C,works,filtered instead of paste,691
+"Baptiste, British Columbia",A,works,no cyclone cost,420
+"Baptiste, British Columbia",A,works,brucite not lost to slimes,406
+"Baptiste, British Columbia",C,floor,no cost for dewatering and placing (mine does it for itself),38.5
+"Mount Keith, Western Australia",A,works,air permeability 1e-14 m2,none
+"Mount Keith, Western Australia",A,floor,air permeability 1e-14 m2,none
+"Mount Keith, Western Australia",A,works,air permeability 1e-13 m2,8860
+"Mount Keith, Western Australia",A,floor,air permeability 1e-13 m2,1380
+"Mount Keith, Western Australia",A,works,air permeability 1e-12 m2,1570
+"Mount Keith, Western Australia",A,floor,air permeability 1e-12 m2,200
+"Mount Keith, Western Australia",A,works,air permeability 2e-12 m2,1410
+"Mount Keith, Western Australia",A,floor,air permeability 2e-12 m2,157
+"Mount Keith, Western Australia",A,works,air permeability 1e-11 m2,954
+"Mount Keith, Western Australia",A,floor,air permeability 1e-11 m2,118
+"Mount Keith, Western Australia",A,works,air permeability 1e-10 m2,725
+"Mount Keith, Western Australia",A,floor,air permeability 1e-10 m2,87.7
+"Mount Keith, Western Australia",A,works,air permeability 1e-09 m2,508
+"Mount Keith, Western Australia",A,floor,air permeability 1e-09 m2,55
+"Mount Keith, Western Australia",A,works,base,1410
+"Mount Keith, Western Australia",A,works,permeability needed for 3 %,not reached at any permeability
+"Mount Keith, Western Australia",A,works,brucite needed for 3 %,not reached at 60 %
+"Mount Keith, Western Australia",A,works,all equipment and handling prices needed for 3 %,not reached even free
+"Mount Keith, Western Australia",A,floor,base,118
+"Mount Keith, Western Australia",A,floor,permeability needed for 3 %,not reached at any permeability
+"Mount Keith, Western Australia",A,floor,brucite needed for 3 %,not reached at 60 %
+"Mount Keith, Western Australia",A,floor,all equipment and handling prices needed for 3 %,divided by 437
+"Mount Keith, Western Australia",C,works,base,622
+"Mount Keith, Western Australia",C,works,permeability needed for 3 %,not reached at any permeability
+"Mount Keith, Western Australia",C,works,brucite needed for 3 %,not reached at 60 %
+"Mount Keith, Western Australia",C,works,all equipment and handling prices needed for 3 %,not reached even free
+"Mount Keith, Western Australia",C,floor,base,127
+"Mount Keith, Western Australia",C,floor,permeability needed for 3 %,not reached at any permeability
+"Mount Keith, Western Australia",C,floor,brucite needed for 3 %,not reached at 60 %
+"Mount Keith, Western Australia",C,floor,all equipment and handling prices needed for 3 %,divided by 45
+"Mount Keith, Western Australia",C,works,no cost for dewatering and placing (mine does it for itself),320
+"Mount Keith, Western Australia",A,works,free power,1090
+"Mount Keith, Western Australia",A,works,brucite fully reached,745
+"Mount Keith, Western Australia",C,works,brucite fully reached,399
+"Mount Keith, Western Australia",C,works,filtered instead of paste,934
+"Mount Keith, Western Australia",A,works,no cyclone cost,1280
+"Mount Keith, Western Australia",A,works,brucite not lost to slimes,791
+"Mount Keith, Western Australia",C,floor,no cost for dewatering and placing (mine does it for itself),57.3
+"Dumont, Quebec",B,earlier note,"published model, 100 passes a year",40.6
+"Dumont, Quebec",B,earlier note,same 100 passes with the cell tests' gain (25 t/ha a year),247
+"Dumont, Quebec",B,earlier note,"its 20 passes credited with the cell tests' gain per pass (0.18 t/ha, so 3.7 t/ha)",153
+"Dumont, Quebec",B,works,"extra uptake needed for 3 %, passes unchanged","128 t/ha a year, 5.35 times"
+"Dumont, Quebec",B,works,price per pass needed for 3 %,not reached even free
+"Dumont, Quebec",B,works,net tonnes a year,12300
+"Dumont, Quebec",B,published ceiling,"extra uptake needed for 3 %, passes unchanged","167 t/ha a year, 1.08 times"
+"Dumont, Quebec",B,published ceiling,price per pass needed for 3 %,"$9.12 a hectare, 1.1 times cheaper"
+"Dumont, Quebec",B,published ceiling,net tonnes a year,123000
+"Dumont, Quebec",B,published ceiling,if it delivered only the cell tests' gain,261
+"Baptiste, British Columbia",B,earlier note,"published model, 100 passes a year",51.5
+"Baptiste, British Columbia",B,earlier note,same 100 passes with the cell tests' gain (25 t/ha a year),322
+"Baptiste, British Columbia",B,earlier note,"its 20 passes credited with the cell tests' gain per pass (0.18 t/ha, so 3.7 t/ha)",272
+"Baptiste, British Columbia",B,works,"extra uptake needed for 3 %, passes unchanged","193 t/ha a year, 8.06 times"
+"Baptiste, British Columbia",B,works,price per pass needed for 3 %,not reached even free
+"Baptiste, British Columbia",B,works,net tonnes a year,7160
+"Baptiste, British Columbia",B,published ceiling,"extra uptake needed for 3 %, passes unchanged","203 t/ha a year, 1.31 times"
+"Baptiste, British Columbia",B,published ceiling,price per pass needed for 3 %,"$7.08 a hectare, 1.41 times cheaper"
+"Baptiste, British Columbia",B,published ceiling,net tonnes a year,72000
+"Baptiste, British Columbia",B,published ceiling,if it delivered only the cell tests' gain,273
+"Mount Keith, Western Australia",B,earlier note,"published model, 100 passes a year",34.1
+"Mount Keith, Western Australia",B,earlier note,same 100 passes with the cell tests' gain (25 t/ha a year),200
+"Mount Keith, Western Australia",B,earlier note,"its 20 passes credited with the cell tests' gain per pass (0.18 t/ha, so 3.7 t/ha)",120
+"Mount Keith, Western Australia",B,works,"extra uptake needed for 3 %, passes unchanged",not reached: brucite runs out
+"Mount Keith, Western Australia",B,works,price per pass needed for 3 %,not reached even free
+"Mount Keith, Western Australia",B,works,net tonnes a year,16200
+"Mount Keith, Western Australia",B,published ceiling,"extra uptake needed for 3 %, passes unchanged",not reached: brucite runs out
+"Mount Keith, Western Australia",B,published ceiling,price per pass needed for 3 %,"$3.31 a hectare, 3.02 times cheaper"
+"Mount Keith, Western Australia",B,published ceiling,net tonnes a year,112000
+"Mount Keith, Western Australia",B,published ceiling,if it delivered only the cell tests' gain,254
+"Dumont, Quebec",A,expected,built only if the pilot projects under 25 % of a machine,none (built in 0 % of cases)
+"Dumont, Quebec",A,expected,built only if the pilot projects under 35 % of a machine,4580 (built in 0.0233 % of cases)
+"Dumont, Quebec",A,expected,built only if the pilot projects under 50 % of a machine,656 (built in 0.512 % of cases)
+"Dumont, Quebec",C,expected,built only if the pilot projects under 25 % of a machine,none (built in 0 % of cases)
+"Dumont, Quebec",C,expected,built only if the pilot projects under 35 % of a machine,18300 (built in 0.03 % of cases)
+"Dumont, Quebec",C,expected,built only if the pilot projects under 50 % of a machine,1090 (built in 0.957 % of cases)
+"Baptiste, British Columbia",A,expected,built only if the pilot projects under 25 % of a machine,none (built in 0 % of cases)
+"Baptiste, British Columbia",A,expected,built only if the pilot projects under 35 % of a machine,none (built in 0 % of cases)
+"Baptiste, British Columbia",A,expected,built only if the pilot projects under 50 % of a machine,1190 (built in 0.118 % of cases)
+"Baptiste, British Columbia",C,expected,built only if the pilot projects under 25 % of a machine,none (built in 0 % of cases)
+"Baptiste, British Columbia",C,expected,built only if the pilot projects under 35 % of a machine,none (built in 0 % of cases)
+"Baptiste, British Columbia",C,expected,built only if the pilot projects under 50 % of a machine,18600 (built in 0.0483 % of cases)
+"Mount Keith, Western Australia",A,expected,built only if the pilot projects under 25 % of a machine,none (built in 0 % of cases)
+"Mount Keith, Western Australia",A,expected,built only if the pilot projects under 35 % of a machine,none (built in 0 % of cases)
+"Mount Keith, Western Australia",A,expected,built only if the pilot projects under 50 % of a machine,none (built in 0 % of cases)
+"Mount Keith, Western Australia",C,expected,built only if the pilot projects under 25 % of a machine,none (built in 0 % of cases)
+"Mount Keith, Western Australia",C,expected,built only if the pilot projects under 35 % of a machine,none (built in 0 % of cases)
+"Mount Keith, Western Australia",C,expected,built only if the pilot projects under 50 % of a machine,none (built in 0 % of cases)
+"Dumont, Quebec",B,check,"published model ceiling, turned daily (author's floor, not physical as measured)",32.6
+"Dumont, Quebec",B,check,"author's schedule: 25 t/ha, 130 passes",268
+"Dumont, Quebec",B,check,"earlier note's arithmetic, cells' weekly gain at weekly turning (24 t/ha, 52 passes)",163
+"Baptiste, British Columbia",B,check,"published model ceiling, turned daily (author's floor, not physical as measured)",34.1
+"Baptiste, British Columbia",B,check,"author's schedule: 25 t/ha, 130 passes",310
+"Baptiste, British Columbia",B,check,"earlier note's arithmetic, cells' weekly gain at weekly turning (24 t/ha, 52 passes)",227
+"Mount Keith, Western Australia",B,check,"published model ceiling, turned daily (author's floor, not physical as measured)",45.7
+"Mount Keith, Western Australia",B,check,"author's schedule: 25 t/ha, 130 passes",250
+"Mount Keith, Western Australia",B,check,"earlier note's arithmetic, cells' weekly gain at weekly turning (24 t/ha, 52 passes)",130
+Mount Keith (mineral_t3 design),T,if it works,"mineral_t3 as it stands: 15 t/ha, 20 passes",83.3
+Mount Keith (mineral_t3 design),T,if it works,"pooled per-turn reading: 3.7 t/ha, 20 passes",120
+Mount Keith (mineral_t3 design),T,if it works,"weekly-phase per-turn reading: 8.4 t/ha, 20 passes",101
+Mount Keith (mineral_t3 design),T,if it works,"cells' weekly schedule: 24 t/ha, 52 passes",92.7
+Mount Keith (mineral_t3 design),T,if it works,"turning gains nothing: thinner lifts only, no passes",106
+Mount Keith (mineral_t3 design),T,expected,as it stands,132
+Mount Keith (mineral_t3 design),T,expected,turning gain scaled to 3.7 of 15,194
+Mount Keith (mineral_t3 design),T,expected,turning gain scaled to 8.4 of 15,162
+"Baptiste cells (outdoor, company)",B,measured,"phase 1, daily: extra per turn",0.07 t per ha
+"Baptiste cells (outdoor, company)",B,measured,"phase 2, about weekly (8 turns): extra per turn",0.483 t per ha
+"Baptiste cells (outdoor, company)",B,measured,"phase 1, daily: extra as a yearly rate",25.6 t per ha
+"Baptiste cells (outdoor, company)",B,measured,"phase 2, weekly: extra as a yearly rate",23.9 t per ha
+"Baptiste cells (outdoor, company)",B,measured,"cells, 24 days of daily churning: extra",1.68 t per ha
+"Baptiste cells (outdoor, company)",B,measured,"cells, 83 days, about 30 turns: extra",5.54 t per ha
+"Baptiste cells (outdoor, company)",B,measured,"same, per turn",0.185 t per ha
+"Baptiste cells (outdoor, company)",B,measured,"cells, 24 days of daily churning: total as a yearly rate",5.11 kg per m2 a year
+"Baptiste cells (outdoor, company)",B,measured,"same, untouched",2.56 kg per m2 a year

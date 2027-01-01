@@ -1,5 +1,7 @@
 # Air capture where equipment is cheapest to build: Ordos (China) and Gujarat (India)
 
+> **Later findings (2 January 2027):** the low end 0.36 for Chinese equipment compared unlike electrolysers; like for like the source gives about 0.6, and at 0.5 / 0.6 / 0.7 the mature Ordos modules go from $231 / $287 to $246 / $304 (35 / 43 % to 37 / 46 %) ([source audit](../evidence/verification_t3/README.md)).
+
 AI model results from desk work, 1 January 2027. **Nothing was measured, nobody was contacted, no expert has reviewed this.** A second AI session checked it ([below](#independent-check-1-january-2027-second-ai-session)). Every design is a paper case.
 
 **No examined design reaches 3 % in either place. The best, factory-made modules in Ordos, costs 35 % of today's designed cost if it works and 43 % expected, both only as a mature industry; a first plant costs 82 % if it works and about 210 % expected. The floor of physics and materials is about 5 %. Cheap construction lowers the dollars of today's plant and of a new design together, so by itself it does not bring a design closer to 3 %.**

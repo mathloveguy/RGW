@@ -1,5 +1,7 @@
 # The best machine made from every checked idea: does combining get closer to 3 %?
 
+> **Later findings (2 January 2027):** the Kenyan composite inherits geo_basalt_t3's power input, which the source gives as a policy ceiling, not a price paid; the audit computed no new composite figure ([source audit](../evidence/verification_t3/README.md)).
+
 AI model results from desk work, 1 January 2027. **Nothing was measured, nobody was contacted, no expert has reviewed this.** These are paper designs made from paper designs, each stacking five or six untested things.
 
 **No composite comes near 3 %. Mature and working, the best cost 23-24 % of today's: wet nets in Iceland ($215, no gain on the single note) and a wind-fed hydroxide hub in Texas ($146 against $199). The Texas gain is conditional, and with failures counted it is $203 (33 %); a first plant is expected at $1,070 (174 %).**

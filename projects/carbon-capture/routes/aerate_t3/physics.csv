@@ -1,0 +1,31 @@
+quantity,value,unit,basis
+CO2 in outdoor air,0.805,g per m3,"425 ppm, 10 C"
+"air per tonne of CO2, 100 % taken out",1.24,million m3,
+"air per tonne of CO2, 60 % taken out",2.07,million m3,
+"power per 100 Pa of fan pressure, 60 % taken out, fan 60 %",95.8,kWh per t,
+"fan flow for 50,000 t a year, 60 % of the year",5460,m3 per s,
+"heap-leach practice, 0.1 to 0.4 m3/m2/h: most CO2 it could carry, low",0.706,kg per m2 a year,"rates from a patent, search excerpt"
+"same, high",2.82,kg per m2 a year,
+Power 2020 chamber: CO2 blown past the ten tubes,14.4,kg per m2 of tube a year,"50 mL/min, 400 ppm; tube area from mass, 2.6 g/cm3, 46 % pores"
+same: first-week uptake measured,3.5,kg per m2 a year,Power 2020
+same: 'aeration model',19,kg per m2 a year,diffusion raised until CO2 is even through 10 cm
+"Dumont, Quebec: all brucite laid down, per m2",22.1,kg CO2 per m2 a year,
+"Dumont, Quebec: 3 % of a machine, per tonne of tailings if every gram of brucite reacts",0.366,$ per t of tailings,
+"Baptiste, British Columbia: all brucite laid down, per m2",35.1,kg CO2 per m2 a year,
+"Baptiste, British Columbia: 3 % of a machine, per tonne of tailings if every gram of brucite reacts",0.285,$ per t of tailings,
+"Mount Keith, Western Australia: all brucite laid down, per m2",10,kg CO2 per m2 a year,
+"Mount Keith, Western Australia: 3 % of a machine, per tonne of tailings if every gram of brucite reacts",0.275,$ per t of tailings,
+"depth reached in 3 years by wind, 10 Pa, permeability 1e-13 m2",0.0218,m,"front, path = depth; 2 % brucite"
+"depth reached in 3 years by winter warmth, 20 Pa, permeability 1e-13 m2",0.0308,m,"front, path = depth; 2 % brucite"
+"depth reached in 3 years by wind, 10 Pa, permeability 2e-12 m2",0.0973,m,"front, path = depth; 2 % brucite"
+"depth reached in 3 years by winter warmth, 20 Pa, permeability 2e-12 m2",0.138,m,"front, path = depth; 2 % brucite"
+"depth reached in 3 years by wind, 10 Pa, permeability 1e-11 m2",0.218,m,"front, path = depth; 2 % brucite"
+"depth reached in 3 years by winter warmth, 20 Pa, permeability 1e-11 m2",0.308,m,"front, path = depth; 2 % brucite"
+"depth reached in 3 years by wind, 10 Pa, permeability 1e-10 m2",0.688,m,"front, path = depth; 2 % brucite"
+"depth reached in 3 years by winter warmth, 20 Pa, permeability 1e-10 m2",0.973,m,"front, path = depth; 2 % brucite"
+"depth reached in 3 years by diffusion alone, 20 % wet",0.148,m,diffusivities of minerals/deposition
+"depth reached in 3 years by diffusion alone, 40 % wet",0.0918,m,diffusivities of minerals/deposition
+"depth reached in 3 years by diffusion alone, 60 % wet",0.0468,m,diffusivities of minerals/deposition
+"depth reached in 3 years by diffusion alone, 80 % wet",0.0148,m,diffusivities of minerals/deposition
+"weather pumping, 20 m of tailings, 20 % air-filled, 1 % pressure swing a day",11.8,g CO2 per m2 a year,
+pore space filled if 2 % brucite becomes hydromagnesite,1.99,% of pores,by volume only; crusts and hydrates can block more

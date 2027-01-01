@@ -4,6 +4,8 @@
 
 1 January 2027, Ordos: the summary uses $661 from [china_t3](../china_t3/README.md) (a 500,000 t/y hydroxide plant), not the $788 here (a 50,000 t/y solid-sorbent plant), because the lower of two as-designed figures is the baseline; the building-cost factor, 0.65, is the same in both.
 
+> **Later findings (2 January 2027):** a page other than the paywalled one cited gives Kenyan industrial power as $180-230 per MWh, not $100-200; the Kenyan high case goes from $1,350 to $1,440 and the carried $898 stands ([source audit](../evidence/verification_t3/README.md)).
+
 AI model results from desk work, 1 January 2027. **Nothing was measured by us, nobody was contacted, no expert has reviewed this.** Baseline only: no new design is proposed here.
 
 **Result.** Built and run as designed, today's plants and projects cost about $360 to $1,900 per net tonne in fourteen situations, so 3% of today's cost is about $11 to $57. Only two complete storage-linked air-capture plants, STRATOS and Orca, and one test site have a published cost and size, and for none of them are energy use and staff published. As actually delivered, Orca and Mammoth cost thousands of dollars a tonne.

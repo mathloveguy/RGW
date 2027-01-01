@@ -1,0 +1,34 @@
+key,url,what_was_used,status
+power2020,https://www.remineralize.org/wp-content/uploads/2022/01/Power-et-al-2020.pdf,"10 cm columns in humid air: 3.5 kg/m2/y first week, 1.0 over 30 days, 0.6 % brucite gone in about 120 days; 'aeration model' = gas diffusion raised until CO2 is even: 19 kg/m2/y, 14 days; frost; rise 3 m/y; air-sparging sketch",opened (pages read)
+harrison2013imwa,https://www.imwa.info/docs/imwa_2013/IMWA2013_Harrison_464.pdf,"rate rises linearly with CO2; 2,400-fold from air to pure CO2; uptake into water limits; Mount Keith 0.5 m/y","opened, read as text"
+agu23135,https://studio.m-anage.com/agu/fm14/webprogram/Paper23135.html,"Dumont cell: CO2 about 390 ppm at the top, 100 at the bottom; diffusion limits; advection slow",opened (abstract)
+agu16540,https://studio.m-anage.com/agu/fm14/webprogram/Paper16540.html,"Thetford pilot cells: pore CO2 about ten times below air; diffusion is the main supply",opened (abstract)
+agu27486,https://studio.m-anage.com/agu/fm14/webprogram/Paper27486.html,"brucite columns at 10 % CO2: aim for 20-60 % wet; reaction shuts down before completion",opened (abstract)
+gwproject,https://books.gw-project.org/hydrogeology-and-mineral-resource-development/?p=65,"water conductivity of tailings: beaches 1e-8 to 1e-6 m/s, up to 1e-5; slimes 1e-9 to 1e-8; waste-rock pile from air tests about 1e-2",opened
+ncstate,https://content.ces.ncsu.edu/agricultural-subsurface-drainage-cost-in-north-carolina,"4-inch perforated drain 47 cents a foot, laying 60 cents",opened
+cim2026,https://magazine.cim.org/en/news/2026/baptiste-nickel-project-enters-environmental-assessment-process-en/,"Baptiste: assessment entered 2026, detailed description mid-2027, feasibility about 2028, three-year construction, 108,000 then 162,000 t/d",opened
+fpx_cells,../evidence/tailings/README.md,"outdoor churned cells: 2 against 1 g/kg in 24 days; 5.8 against 2.5 in 83 days (company)",study note
+gras2020_search,https://core.ac.uk/download/442642401.pdf,"Dumont milling-residue cell: 1.4 +/- 0.3 kg CO2 per t a year; 21,000 t a year for 15 Mt; carbonate slows itself",search summary only
+bea2012_search,https://zendy.io/title/10.2136/vzj2011.0053,"Mount Keith model 0.6-1 kg/m2/y; atmospheric pumping named, size not read",search summary only
+bea2012_core,https://core.ac.uk/works/15110770,nothing,could not open (403)
+pronost_search,https://dissem.in/p/42268233/co2-depleted-warm-air-venting-from-chrysotile-milling-waste-thetford-mines-canada-evidence-for-in-situ-carbon-capture-from-the-atmosphere,"Black Lake heap vents: 2.1-19.9 L/m2/s in winter at under 10-18 ppm CO2; at least 600 t a year",search summary only
+nowamooz_search,https://curate.curtin.edu.au/articles/Atmospheric_Carbon_Mineralization_in_an_Industrial-Scale_Chrysotile_Mining_Waste_Pile/31692232,"110 Mt pile, up to 100 t a year, 40 % taken from air in warm periods",could not open (403); search summary only
+thetford_cells,https://proceedings.aiche.org/ifs/conferences/international-conference-on-accelerated-carbonation-environmental-and-material-engineering-aceme/2015/proceeding/paper/co2-sequestration-mineral-carbonation-milling-wastes-thetford-mines-quebec-canada-monitoring,nothing,could not open (403)
+wynands_search,https://open.library.ubc.ca/collections/24/items/1.0402341,"0.1-1 % CO2 by weight taken from concentrated gas at centimetre scale and in 6 m pipes",could not open (blocked); search summary only
+gazzetti,https://papers.acg.uwa.edu.au/d/2315_094_Gazzetti/094_Gazzetti.pdf,nothing here,could not open (no answer)
+sand_search,https://www.angloamerican.com/~/media/Files/A/Anglo-American-Group-v9/PLC/our-stories/innovation-and-technology/hds-effects-of-fines-content-in-the-drainage-performance-of-the-sands.pdf,"Chilean tailings sand 4.3e-8 to 9.3e-5 m/s",search summary only
+heapair_search,https://patents.google.com/patent/US7575622,"copper heap aeration usually 0.1-0.4 m3/m2/h",search summary only
+dumont_press,https://www.newswire.ca/news-releases/dumont-nickel-project-expected-to-deliver-1-1-billion-annually-to-canada-and-advance-national-critical-minerals-goals-877032633.html,"owner Dumont Nickel LP (Waterton-advised funds); permitted; construction claimed 2026-2029 and 2033-2035; financing open",search summary only
+dumont_filon,https://engineeringnews.co.za/article/qubec-govt-selects-troilus-copper-and-gold-project-for-filon-support-service-2026-07-27,"July 2026: still working toward a final investment decision",could not open (403); search summary only
+dumont_tsf_search,https://www.mining-technology.com/projects/dumont-nickel-mine-quebec/,"desliming cyclones in the mill; tailings go to the pit after about year 19; no brucite grade",search summary only
+dumont_rock_search,https://gazette.gc.ca/rp-pr/p2/2017/2017-12-27/html/sor-dors272-eng.html,"waste-rock capacity 1,073 Mt; tailings 630 Mt",search summary only
+bhp_search,https://www.bhp.com/news/media-centre/releases/2024/07/western-australia-nickel-to-temporarily-suspend-operations,"Mount Keith suspended since October 2024; review by February 2027",search summary only
+bchydro,https://app.bchydro.com/accounts-billing/rates-energy-use/electricity-rates/transmission_rate.html,"about 5.5 Canadian cents per kWh energy",could not open (404); search summary only
+built_search,https://www.mckinsey.com/industries/metals-and-mining/our-insights/the-capex-crystal-ball-beating-the-odds-in-mining-project-delivery,"no share of studied mines that get built was found",search summary only
+deposition,../minerals/deposition/README.md,"gas diffusivities by wetness; paste $0.40 and filtering $1.27-1.46 more per t",study note
+tailings_world_t3,../tailings_world_t3/README.md,"sites, tonnes, areas, untouched uptake, functions",study note
+mineral_t3,../mineral_t3/README.md,"turning function",study note
+common_c0,../baseline_t3/common_c0.csv,machine costs,study note
+check_fpx_feb2021,https://fpxnickel.com/blog/2021/02/16/fpx-nickel-reports-positive-field-tests-demonstrating-potential-for-significant-carbon-capture-at-baptiste-nickel-project/,"checker: 24 days in August 2020, churned daily, 2 against 1 g/kg, 12 cm, 1-2 % brucite",opened (page tool)
+check_fpx_jun2021,https://fpxnickel.com/blog/2021/06/09/fpx-nickel-reports-expanded-field-tests-demonstrating-the-baptiste-deposit-has-unique-potential-to-become-the-nickel-industrys-first-large-scale-carbon-neutral-operation/,"checker: 59 more days, churned about weekly, 5.8 against 2.5 g/kg in all, churned rate 3.7 kg/m2/y",opened (page tool)
+check_power2020,https://www.remineralize.org/wp-content/uploads/2022/01/Power-et-al-2020.pdf,"checker: pages 5-8 read as images; column and model inputs",opened

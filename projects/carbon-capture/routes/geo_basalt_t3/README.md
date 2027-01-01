@@ -1,5 +1,7 @@
 # Air capture on geothermal basalt: can it be done for 3 % of today's cost?
 
+> **Later findings (2 January 2027):** the cited 7 US cents per kWh for Kenyan geothermal power is a ceiling the government wants, not a price paid; at the $180-230 per MWh found elsewhere for Kenyan industry, Kenya's mature figures go from $283 / $401 to $348 / $466 (32 / 45 % to 39 / 52 %) and the floor from 3.3 to 5.4 %. The Olkaria brine is 150 C in the source, not 156 C, which changes no figure ([source audit](../evidence/verification_t3/README.md)).
+
 AI model results from desk work, 1 January 2027; nothing measured by us; nobody contacted; no expert review. A second AI session checked and corrected it ([below](#independent-check-1-january-2027-second-ai-session)). **All designs are paper cases.**
 
 **No examined design reaches 3 % of today's cost at Hellisheidi (Iceland) or Olkaria-Naivasha (Kenya).** The best one, a liquid amino-acid tower heated by rejected geothermal brine, is 26 % (Iceland) and 32 % (Kenya) as a mature plant that works, 36 % and 45 % expected. A first plant is 46 % and 53 % if it works, and 130 % and 140 % expected.

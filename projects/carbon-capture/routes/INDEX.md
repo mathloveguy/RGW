@@ -2,7 +2,7 @@
 
 **Notice, 1 January 2027:** the owner has replaced the $5 and $20 targets with a design at or below 3% of the current cost in each situation; that work has its [own summary page](target3/README.md). No examined design meets 3% in any situation, either expected or if it works; the best paper designs that are not research-only cost about a fifth to a half of today's cost if they work, and more in some situations.
 
-This page lists 152 notes: the 74 behind the [$5 summary](README.md), fifty-seven [added for the $20 target](#added-for-the-20-expected-cost-target) and twenty-one [added for the 3% target](#added-for-the-3-of-current-cost-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
+This page lists 154 notes: the 74 behind the [$5 summary](README.md), fifty-seven [added for the $20 target](#added-for-the-20-expected-cost-target) and twenty-three [added for the 3% target](#added-for-the-3-of-current-cost-target). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
 
 ## Index
 
@@ -165,7 +165,7 @@ Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](targe
 | [desert_t3](desert_t3/README.md) | Hot, dry deserts? | Paper: best designs 56-60% if they work, more than today expected; lowest floor 4%, unproven | S/O |
 | [humid_tropics_t3](humid_tropics_t3/README.md) | Hot, humid places? | Paper: mature hydroxide 44-50% if it works; basalt on farmland, transferred from Brazil, 36%, 52% expected | S/O |
 | [ocean_t3](ocean_t3/README.md) | CO2 from air by way of seawater? | Halifax magnesia 70% if it works, 89% expected; bought alkali alone exceeds 3% | S/O |
-| [mineral_t3](mineral_t3/README.md) | Rock or lime on land? | Floors 4-7%; tilled nickel tailings 20% if it works, 32% expected, unmeasured; fails | S/O |
+| [mineral_t3](mineral_t3/README.md) | Rock or lime on land? | Floors 4-7%; tilled nickel tailings at Mount Keith $83-127 if it works and $132-229 expected (14-21% and 22-38% of a machine there; gain per turn unmeasured, reacted share disputed, mine idle); fails | S/O |
 | [airstream_t3](airstream_t3/README.md) | Air that somebody already moves? | Changes cost by -4% to +9%; best 96% if it works, 160% expected | S/O |
 | [spec_t3](spec_t3/README.md) | A design worked backwards from the 3% budget? | 15 screened, three costed, none passes; the 2.3% floor is fragile | O/S |
 | [rock_sea_t3](rock_sea_t3/README.md) | Magnesium silicate rock put in the sea? | Research only: Norway $101 / 113 mature (13% / 14%) on an unproven rate; surf sand fails a nickel guideline | O/S |
@@ -174,9 +174,11 @@ Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](targe
 | [roadmap_t3](roadmap_t3/README.md) | What could be measured first, situation by situation? | Design sheets and a test programme; no first measurement reaches 3%; best expected stays about 21-36% of today's | O/S |
 | [combo_t3](combo_t3/README.md) | Does combining the best checked elements get closer? | Composites, mature and working 23-33%, no pass; Texas's gain from 32% to 24% is conditional on unproven wind capture and cheap imported plant | O/S |
 | [invent_t3](invent_t3/README.md) | What would three inventions have to do? | Paper, Mount Keith: floor 2.3%, mature 39% if it works and 50% expected, if the inventions exist; no pass; tailings permeability unmeasured | O/S |
-| [redteam_t3](redteam_t3/README.md) | Is the 3% verdict wrong? | Verdict holds; tilled tailings keep 20% if they work and 32% expected of $415, the route's modeled present practice, not a machine; a new road-gravel design is $189 / 245, not established | O/S |
-| [niche_t3](niche_t3/README.md) | Alkaline material somebody already handles: any small case at 3%? | None at 3%; lowest Mount Keith tailings, 14% if it works and 22% expected of a machine there; new case Kosovo ash 35% / 38% of a German machine, uptake unmeasured | S/O |
-| [tailings_world_t3](tailings_world_t3/README.md) | Turned mine tailings elsewhere: does any mine come near 3%? | Paper, ten sites: none at 3%; cheapest idle Mount Keith, 14% if it works and 22% expected of a machine there; no mine laying tailings today is at or below 30%; 53,000 t a year at 20% if it works | S/O |
+| [redteam_t3](redteam_t3/README.md) | Is the 3% verdict wrong? | Verdict holds; tilled tailings keep 20% if they work and 32% expected of $415, the route's modeled present practice, not a machine (later carried as a range, $83-127 if it works and $132-229 expected; see the `mineral_t3` row); a new road-gravel design is $189 / 245, not established | O/S |
+| [niche_t3](niche_t3/README.md) | Alkaline material somebody already handles: any small case at 3%? | None at 3%; lowest Mount Keith tailings, $83-127 if it works and $132-229 expected (14-21% and 22-38% of a machine there; gain per turn unmeasured, reacted share disputed, mine idle); new case Kosovo ash 35% / 38% of a German machine, uptake unmeasured | S/O |
+| [tailings_world_t3](tailings_world_t3/README.md) | Turned mine tailings elsewhere: does any mine come near 3%? | Paper, ten sites: none at 3%; 53,000-94,000 t a year at 20% if it works; Mount Keith (idle) $83-127 if it works, $132-229 expected | S/O |
+| [aerate_t3](aerate_t3/README.md) | Does air blown into nickel tailings bring buried brucite to 3%? | Paper: no design or floor reaches 3%; fans 37-233% if they work; weekly turning of each thin flow 15-22% if it works, 17-26% expected | O/S |
+| [evidence/verification_t3](evidence/verification_t3/README.md) | Do the cited figures match their sources? | Two batches, 85 figures: 67 match, 4 differ, 3 other meaning, 3 not on the cited page, 8 not opened; no finding changes the answer | S and O, a batch each |
 
 ## All routes
 

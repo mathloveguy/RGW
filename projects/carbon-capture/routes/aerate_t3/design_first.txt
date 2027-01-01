@@ -1,0 +1,17 @@
+Written before any cost was computed (author session, 1-2 January 2027). Only closed-form estimates of air volume and pressure were made first.
+Aim: bring air to brucite that the next layer would bury, at a mine laid out for it from the start. Three ways, all three are costed at the same sites.
+A. FAN CELLS (main design). Cyclones split the tailings; the drained sand fraction is laid in lifts over perforated pipe laterals. Small
+   low-pressure fans, one per group of laterals, push outdoor air through the sand to the surface or to a vent pipe. Pipes stay when the next
+   lift covers them, so burial no longer ends the supply. Pipe spacing = lift height = L, chosen by the operator to minimize cost. Off when frozen.
+   Decisive number: air permeability of the drained sand.
+B. CHURNED FLOWS (the published model's own picture). Each 10 cm flow is turned repeatedly until buried. No fans, no pipes.
+   Decisive number: extra uptake per hectare.
+C. TAILINGS IN ROCK. Thickened tailings are dropped as a thin coat into the voids of waste-rock lifts, which breathe; fans on a few large
+   pipes. Nothing is ground or hauled further than the mine already hauls. Decisive number: thickness of the coat, and dewatering cost.
+Checked as free supplies: wind pressure on ridges, daily and weather changes of air pressure, diffusion from the surface.
+Sites: Dumont (Quebec, planned), Baptiste (British Columbia, planned), Mount Keith (Western Australia, idle, comparison).
+Baseline: a capture machine in the same country (baseline_t3/common_c0.csv): 1,010 / 873 / 607 dollars; 3 % = 30.3 / 26.2 / 18.2.
+What already happens without us is subtracted. Mine never built: nothing is removed, and money spent before that is counted.
+
+CHANGE BEFORE THE FIRST RUN (after a hand estimate that pipes a metre or two apart would cost hundreds of dollars a tonne)
+Design A may also use blankets of the mine's own waste rock between sand lifts, each fed by pipes 10 m apart. The script takes the cheaper.

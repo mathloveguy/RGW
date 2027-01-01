@@ -1,0 +1,15 @@
+reading,site,works_usd,expected_usd,works_pct,expected_pct,net_t_works,net_t_expected
+average grade 2.5 % (24 % reacts untouched),"Mount Keith, Western Australia",83,132,13.7,21.7,25389,10688
+average grade 2.5 % (24 % reacts untouched),"Baptiste, British Columbia",214,323,24.5,37.0,14606,4457
+average grade 2.5 % (24 % reacts untouched),"Crawford, Ontario",296,490,29.3,48.5,12191,3510
+average grade 2.5 % (24 % reacts untouched),"Dumont, Quebec",121,209,12.0,20.7,27825,6165
+average grade 2.5 % (24 % reacts untouched),"Turnagain, British Columbia",238,414,27.3,47.4,12498,2759
+average grade 2.5 % (24 % reacts untouched),"Kostanay (Zhitikara), Kazakhstan",342,513,43.4,65.2,3636,848
+average grade 2.5 % (24 % reacts untouched),"Venetia, South Africa",1218,2035,200.7,335.3,1078,271
+half reacts untouched (grade 1.2 %),"Mount Keith, Western Australia",99,171,16.3,28.2,21156,8175
+half reacts untouched (grade 1.2 %),"Baptiste, British Columbia",168,250,19.2,28.6,18700,5793
+half reacts untouched (grade 1.2 %),"Crawford, Ontario",167,279,16.6,27.6,21805,6210
+half reacts untouched (grade 1.2 %),"Dumont, Quebec",103,169,10.2,16.7,32834,7688
+half reacts untouched (grade 1.2 %),"Turnagain, British Columbia",187,309,21.4,35.4,16021,3711
+half reacts untouched (grade 1.2 %),"Kostanay (Zhitikara), Kazakhstan",217,327,27.5,41.6,5774,1335
+half reacts untouched (grade 1.2 %),"Venetia, South Africa",747,1350,123.0,222.4,1763,409
