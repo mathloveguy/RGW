@@ -103,10 +103,10 @@ The act sets no coal end year (AC07). A press report says it also gives no power
 |---|---|
 | How many | At most nine units, about 9 GW (RM10, RM11). That is 23% of the fleet (RM12, derived) |
 | Which | Yeongheung 5 and 6 are first in line. The rest are to be named by 2035 (RS02, RM10) |
-| When they run | In supply emergencies and demand peaks, on orders from the Korea Power Exchange (RS01). No trigger or hour limit found |
+| When they run | In supply emergencies and demand peaks, on orders from the Korea Power Exchange (RS01). One local paper says the plan also foresees periodic running in July-September (RS06). No trigger or hour limit found |
 | Who pays | Not decided. A separate payment rule is to be made (RS01, RS04) |
 | Emissions limit | The act requires steps to cut emissions but gives no number (AC06) |
-| How long | Left to a decree (AC06) |
+| How long | Left to a decree (AC06). Release depends on regular reassessment, with no end date (RS06) |
 
 In September the presenter proposed two types: a standby type with coal and some staff kept on site, and a long-term preserved type. Carbon capture was assumed for units that run regularly (RS03). The ministry's December summary does not mention it (RS02).
 
@@ -182,7 +182,7 @@ The hearing law says opinions with good reason must be reflected (CO03). It does
 
 - A government draft, working draft of the full plan, or generation mix for the 12th plan.
 - An assessment notice, hearing notice or hearing date for the 12th plan.
-- The full 45-page roadmap. The KDI page that holds it could not be opened. We read the ministry's 12-page release and annex.
+- The full 45-page roadmap. The KDI page that holds it refused our requests, and a second search found no other public copy. We read the ministry's 12-page release and annex.
 - The roadmap's own wording on utilisation below 30%.
 - An official unit-by-unit closing list, or the names of the seven units for 2027.
 - Any yearly limit on coal generation or coal emissions.

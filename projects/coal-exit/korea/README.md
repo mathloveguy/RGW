@@ -68,7 +68,7 @@ CO2 avoided in 2027-2040, in Mt, if clean supply replaces the coal. If gas repla
 
 With central inputs the yearly path moves the most in every column. If plants already run as little as the ministry expects, closing the newer units sooner can matter as much. Closing the older units sooner moves least, because the newer plants have room to run more.
 
-**The reserve.** Nine units (8.9 GW) may stay after 2040. At 100 hours a year they would emit 0.7 Mt a year, at 1,000 hours 7.5 Mt, and at a 30% running rate 20 Mt. No hour or tonne limit has been published. The special act leaves the rules to a decree.
+**The reserve.** Nine units (8.9 GW) may stay after 2040. At 100 hours a year they would emit 0.7 Mt a year, at 1,000 hours 7.5 Mt, and at a 30% running rate 20 Mt. No hour or tonne limit has been published. The special act leaves the rules to a decree. One local paper reports that the plan also foresees periodic running in July-September ([status](STATUS.md)). Full output through all of those three months would emit about 17 Mt, so "reserve" alone does not mean low use.
 
 ## Would a limit survive the next gas shock?
 
