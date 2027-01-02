@@ -1,10 +1,10 @@
-# Do the 20 % campaign's cited figures match their sources? (batches A to E)
+# Do the 20 % campaign's cited figures match their sources? (batches A to F)
 
-> **Later finding (2 January 2027, second red team):** current figures: Iceland $277 (sixth design) and $281 (fourth) against $184; Dumont with weekly churning $311-335 against $202; Dumont designed in $523-835 (retrofit $570-909); Mount Keith turned tailings $248-362 against $121; nothing passes. Older figures below, including $248, $253, $242 and $267-355, are superseded (see the last section).
+> **Later finding (2 January 2027, second red team):** current figures: Iceland $277 (sixth design) and $281 (fourth) against $184; Dumont with weekly churning $311-335 against $202; Dumont designed in $523-835 (retrofit $570-909); Mount Keith turned tailings $248-362 against $121; nothing passes. Older figures below, including $248, $253, $242 and $267-355, are superseded (see the last section). A sixth audit (F) brought the total to 213 figures, 161 matching; it changes no verdict.
 
 2 January 2027. AI audits by fresh sessions, one per batch, each followed by AI adjudication. Desk work: nothing measured, nobody contacted, no expert review. It asks whether a cited figure is on the cited page with the same meaning, and does not test whether the source, model or assumption is right.
 
-**Result.** Of 177 figures, 129 match. Five differ, nine carry another meaning (one of them withdrawn on adjudication), 15 are not on the cited page and 19 would not open. No machine result turns a miss into a pass or the reverse. The audits and the checks that followed moved the two results then closest **away** from the target: Dumont with carbonation designed in is now $523-835 against $202, and the fourth Icelandic design $253 against $184.
+**Result.** Of 213 figures, 161 match. Six differ, 11 carry another meaning (one of them withdrawn on adjudication), 16 are not on the cited page and 19 would not open. No machine result turns a miss into a pass or the reverse. The audits and the checks that followed moved the two results then closest **away** from the target: Dumont with carbonation designed in is now $523-835 against $202, and the fourth Icelandic design $253 against $184 (since moved to $281 by the second red team).
 
 ## What changed after each audit
 
@@ -12,6 +12,7 @@
 - **Batch C (three later machine notes).** The release heat of the fourth Icelandic design moved to an assumed 4.0 MWh, taking it from $213 to $227; about 15,000 t, not 59,000, of permit room is open.
 - **Batch D (revised mine notes; plant carbon).** The 15 t turning gain is on no page. At the 3.2-7.9 t that the cells support, designed-in Dumont is $177-241 and the retrofit $192-262; only the assumed 15 t passes in both winters. Several plant-carbon rows were relabelled or repriced; that note stays outside the study's subject.
 - **Batch E (mine sections written after the red team; a new mine note).** No figure that was carried changed on the audit alone. Its adjudication found that supply of CO2 limits uptake, so the thin-layer gain is now held per hectare: designed-in Dumont went from $267-355 to $523-835, and brucite content stopped being a pass condition.
+- **Batch F (four pieces not audited before).** No verdict changes and no figure (c) moves by 10 % or more. Dated lines are in three of the notes.
 
 ## What was audited
 
@@ -21,18 +22,19 @@
 - **Batch C, later machines, 37 figures:** [iceland3_s20](../../iceland3_s20/README.md), [iceland4_s20](../../iceland4_s20/README.md), [towers_s20](../../towers_s20/README.md). Record: [audit_c.csv](audit_c.csv), [findings_c.md](findings_c.md).
 - **Batch D, revised mine notes and plant carbon, 35 figures:** [newmine_s20](../../newmine_s20/README.md), [mineral_s20](../../mineral_s20/README.md), [biogenic_s20](../../biogenic_s20/README.md). Record: [audit_d.csv](audit_d.csv), [findings_d.md](findings_d.md).
 - **Batch E, sections written after the red team, 35 figures:** [newmine_s20](../../newmine_s20/README.md), [mineral_s20](../../mineral_s20/README.md), [newmine2_s20](../../newmine2_s20/README.md). Record: [audit_e.csv](audit_e.csv), [findings_e.md](findings_e.md).
+- **Batch F, four unaudited pieces, 36 figures:** [lngcold_s20](../../lngcold_s20/README.md), [operating_s20](../../operating_s20/README.md), [wollastonite_s20](../../wollastonite_s20/README.md), the Oman section of [searock_s20](../../searock_s20/README.md). Record: [audit_f.csv](audit_f.csv), [findings_f.md](findings_f.md).
 
 This is not a random sample. [standing_s20](../../standing_s20/README.md) was not audited as a note. The findings files are kept as their authors wrote them; where they differ from the adjudications below, the adjudications hold.
 
-| Verdict | A | B | C | D | E | All |
-|---|---:|---:|---:|---:|---:|---:|
-| Matches | 28 | 24 | 28 | 20 | 29 | 129 |
-| Differs | 0 | 2 | 0 | 2 | 1 | 5 |
-| Used with another meaning | 0 | 1 | 3 | 4 | 0 | 8 |
-| Not found in the cited source | 3 | 2 | 0 | 8 | 2 | 15 |
-| Would not open, not verified | 3 | 6 | 6 | 1 | 3 | 19 |
-| Withdrawn on adjudication (filed as another meaning) | 1 | 0 | 0 | 0 | 0 | 1 |
-| **Total** | **35** | **35** | **37** | **35** | **35** | **177** |
+| Verdict | A | B | C | D | E | F | All |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Matches | 28 | 24 | 28 | 20 | 29 | 32 | 161 |
+| Differs | 0 | 2 | 0 | 2 | 1 | 1 | 6 |
+| Used with another meaning | 0 | 1 | 3 | 4 | 0 | 2 | 10 |
+| Not found in the cited source | 3 | 2 | 0 | 8 | 2 | 1 | 16 |
+| Would not open, not verified | 3 | 6 | 6 | 1 | 3 | 0 | 19 |
+| Withdrawn on adjudication (filed as another meaning) | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
+| **Total** | **35** | **35** | **37** | **35** | **35** | **36** | **213** |
 
 ## Batch A: findings and adjudication
 
@@ -84,6 +86,15 @@ The mine notes' checker judged them ([newmine_s20](../../newmine_s20/README.md) 
 2. **Dumont's 2,090 ha** is on no page and stays derived. **Half of Crawford's brucite used by injection** is the study's assumption.
 3. **Would not open:** Crawford's C$220 million and 1.61 % brucite, and Rönnbäcken's 30 Mt a year.
 4. **A 10-15 % brucite assumption in a cited paper** led the checker to ask what limits uptake. Supply of CO2 does. The thin-layer gain is now held per hectare, with no increase above 2.5 % brucite: designed-in Dumont is $523-835, the retrofit $570-909, Mount Keith unchanged at $248-362, and brucite content is no longer a pass condition.
+
+## Batch F: findings
+
+These have not been adjudicated by the notes' checkers. None changes a verdict or moves a figure (c) by 10 % or more ([findings_f.md](findings_f.md)).
+
+1. **Differs:** the tender cited for Norwegian river stone runs about 22 months, so the stone price is more plausibly $55 than $80 a tonne; a scratch rerun gives about $3,000 instead of $3,330.
+2. **Other meaning:** the drying-wheel figure is in 2003 dollars; the 30-60 % serpentinisation statement is about exposed ophiolite mantle in general.
+3. **Not on the page:** the three Halifax batch yields, so the central 1.05 is not verified.
+4. **Caveats under a match:** the carrier tariff excludes cargo classed as waste; the same passage behind the strong-acid shares reports older studies giving higher ones.
 
 ## Where the results stood after batch D
 

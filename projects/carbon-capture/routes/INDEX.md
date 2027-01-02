@@ -197,7 +197,7 @@ Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](targe
 | [sites2_s20](sites2_s20/README.md) | Do other working sites with ultramafic waste reach 20%? | None found passing among those examined, which does not show none exists; brucite unpublished for most working mines | S/O |
 | [newmine_s20](newmine_s20/README.md) | Does designing carbonation into an unbuilt nickel mine's tailings plan help? | Paper: Dumont designed in $523-835 against $202: misses on every carried reading, at any brucite content; the earlier pass in part and the $267-355 are withdrawn; Baptiste, Crawford, Turnagain miss as well | S/O |
 | [searock_s20](searock_s20/README.md) | Fine dunite in the sea off Norway at measured rates? | Expected 41% at 1 Mt a year even at the assumed rate, about $977 on one coast inside the nickel limit; one AI session re-did Oman's two warm-sea cases on its functions: $607 and $582 (106% and 102% of $573), superseding standing_s20's $160 and $178; no pass; research only | O/S |
-| [evidence/verification_s20](evidence/verification_s20/README.md) | Do the campaign's cited figures match their sources? | Five source audits: of 177 figures 129 match; two red teams also attacked the conclusion, and the closest results moved further from the target | S and O |
+| [evidence/verification_s20](evidence/verification_s20/README.md) | Do the campaign's cited figures match their sources? | Six source audits: of 213 figures 161 match; two red teams also attacked the conclusion, and the closest results moved further from the target | S and O |
 
 ## Added in the second round of the 20% target: new methods (2 January 2027)
 

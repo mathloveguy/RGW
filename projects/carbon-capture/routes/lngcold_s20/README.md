@@ -1,5 +1,7 @@
 # Cold from a Korean LNG terminal to load cheap zeolite: does the published $70 hold?
 
+> **Later finding (2 January 2027, source audit F):** the drying-wheel table is a hospital retrofit in 2003 dollars, not escalated; in 2025 dollars the $867 side test would be about $1,000 (assuming prices up 1.7 times). (c) is unaffected ([audit findings](../evidence/verification_s20/findings_f.md)).
+
 AI model results from desk work, 2 January 2027; nothing measured; nobody contacted; no expert review. A **paper case**.
 
 **It does not meet the target. The stable-state expected cost is $651 a net tonne, 67 % of today's $969, against a target of $194. This rests on assumed [A] prices for the zeolite contactor, pebble beds and drying wheel, and on an assumed air pressure drop.** With all plant and upkeep free it is still $284. Plant capital decides: it is $195 of the $457 miss.

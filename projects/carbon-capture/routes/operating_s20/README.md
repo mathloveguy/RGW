@@ -1,8 +1,10 @@
 # Two alkalinity projects that really operate: do they meet 20 % of a machine's cost?
 
+> **Later finding (2 January 2027, source audit F):** the cited [tender notice](https://ted.europa.eu/en/notice/198554-2016/pdf) for Norwegian river stone gives the contract as 29 August 2016 to 30 June 2018, so with stone at $55 (35-90) instead of $80 (45-130) a scratch rerun gives (c) $3,000 instead of $3,330, still a wide miss; the three Halifax batch yields (1.08, 1.15, 1.05) were not on the registry page, so the central 1.05 is not verified; the carrier tariff's basic rate excludes "waste and cargo classified as waste" ([audit findings](../evidence/verification_s20/findings_f.md)).
+
 AI desk work, 2 January 2027. Nothing was measured by us, nobody was contacted, no expert has checked it. A second AI session checked and corrected it the same day ([end](#independent-check-2-january-2027-second-ai-session)).
 
-**No. Resting partly on judged [A] and derived [D] inputs, an established operation is expected to cost $532 a net tonne at the Halifax outfall (53 % of a machine's $1,010; limit $202), $1,450 in Nova Scotia's rivers (143 %) and $3,330 in Norway's (416 % of $799; limit $160).** If everything works as central values say, Halifax costs $293 (29 %), close to its $272 contract price. It still misses. Supply shown at or below 20 %: **0 t a year**.
+**No. Resting partly on judged [A] and derived [D] inputs, an established operation is expected to cost $532 a net tonne at the Halifax outfall (53 % of a machine's $1,010; limit $202), $1,450 in Nova Scotia's rivers (143 %) and $3,330 in Norway's (416 % of $799; limit $160) (about $3,000 on a stone price of $55; see the line above).** If everything works as central values say, Halifax costs $293 (29 %), close to its $272 contract price. It still misses. Supply shown at or below 20 %: **0 t a year**.
 
 2025 dollars per net tonne of CO2 from air, storage class A; capital at 7.5 %; no credits. Tags: [M] measured and reported, [S] stated in a page opened, [N] sibling note, [D] computed by [`operating_s20.py`](operating_s20.py), [A] judged. Design and expected result were [written first](design_first.txt).
 

@@ -39,7 +39,7 @@ AI desk work; target: 20 % of today's machine cost. Costs per tonne of CO2.
 **Not removed:** small supply and unmeasured field uptake.
 
 - [Dumont](../newmine_s20/README.md), an unbuilt nickel mine in Quebec, designed for carbonation: $523-835 against $202; weekly turning of its tailings, the closest case without a machine, is $311-335. Buried tailings get too little air, so richer rock does not help: [Midlothian and Ronnbacken](../newmine2_s20/README.md) miss too. Idle Mount Keith in Australia is at $248-362 against $121.
-- [No existing mine passes](../mineral_s20/README.md). Korean slag in an outfall is $412-504; crushed rock on land in Oman is 44 % of a machine. Two old research-only rows for rock in Oman's warm sea (28 % and 31 %), [re-done](../searock_s20/README.md) by one session on checked sea-rock functions, are at 102-106 %.
+- [No existing mine examined passes](../mineral_s20/README.md). Korean slag in an outfall is $412-504; crushed rock on land in Oman is 44 % of a machine. Two old research-only rows for rock in Oman's warm sea (28 % and 31 %), [re-done](../searock_s20/README.md) by one session on checked sea-rock functions, are at 102-106 %.
 - The [largest acid waste stream found](../effluent_sites/README.md) that rock could neutralise is 48,400 t of CO2 a year.
 
 **Would reopen it:** a measured uptake per hectare far above what today's evidence supports.
@@ -51,7 +51,7 @@ AI desk work; target: 20 % of today's machine cost. Costs per tonne of CO2.
 
 ## Would an untested idea change this?
 
-Not among ten long shots at their best credible values; no experiment is recommended. A red team's five further variants miss on rough sums. Its rough sum for [wollastonite on farmland](../wollastonite_s20/README.md) was $258 (26 %); the full note came out two to five and a half times higher ($537-1,420), as with earlier rough sums, so read the other five figures as floors, not estimates.
+Not among ten long shots at their best credible values; no experiment is recommended. A red team's other five variants miss on rough sums. Its rough sum for [wollastonite on farmland](../wollastonite_s20/README.md) was $258 (26 %); the full note came out two to five and a half times higher ($537-1,420), as with earlier rough sums, so read the other five figures as floors, not estimates.
 
 ## How far to trust these figures
 

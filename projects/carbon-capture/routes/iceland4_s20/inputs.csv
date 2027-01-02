@@ -20,15 +20,15 @@ extra surface for glycinate,,0.2,,[A]
 "reclaimer, $ per t/y",,8.0,,[A]
 "heat-return exchangers, $ per t/y",,15.0,,[A]
 "meters, $/t",,0.5,,[A]
-"heat that cannot be returned, MWh/t",,2.0571428571428574,,[U] calorimetry on sarcosinate
+"heat that cannot be returned, MWh/t",,2.0571428571428574,,"[U] calorimetry on sarcosinate, 1.44, scaled with the release heat"
 "dissolving pressure, bar",,35.0,,[A]; permit maximum read 21-22
 "gate: solvent loss, kg (gated test only)",,10.0,,[A]
 "gate: heat, MWh (gated test only)",,4.5,,[A]
 "gate: site factor (author's; not used, a test)",,1.2,,[A]
 pilot misreads (gated test only),,0.15,,[A]
 "field test, $ per plant built (author's; not used)",,4290000,,[A]
-"unit Iceland, Mt/y",,0.34,,[A]; half on tower air
-"unit Kenya, Mt/y",,0.32,,[A]; 0.22 on tower air
+"unit Iceland, Mt/y",,0.34,,[A]; about four fifths on outdoor air
+"unit Kenya, Mt/y",,0.32,,[A]; about three quarters on outdoor air
 "station power Iceland, low $/MWh",,22,,"[D] on [U]: inherited less about $5 transmission; mode 35, high 58"
 "station power Kenya, low $/MWh",,60,,"[A] around 73 [U] and a $70 ceiling [S]; mode 73, high 100"
 "power connection, $ per t/y",,9.0,,[A]

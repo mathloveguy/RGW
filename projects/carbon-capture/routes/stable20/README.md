@@ -55,7 +55,7 @@ Three figures are kept apart; none is measured. **If it works:** the established
 
 ‡ Too low, and not rerun, so not really closer than the sixth design. The first three Icelandic designs, the fifth and the cooling towers share only some of the latest corrections to the fourth, so the amount was not computed: at least 3-4 % for an undersized packed surface, except in the fifth, which already counted it.
 
-**Every case within 35 % of today's cost**, none a pass: the Icelandic designs, sixth $277 (30.1 %), [first](../iceland_s20/README.md)‡ $280 (30.5 %), fourth $281 (30.6 %), third‡ $264 (28.7 %), [second](../iceland2_s20/README.md)‡ $307 (33.4 %) and fifth‡ $314 (34.1 %); Dumont churned weekly, $311-335 (31-33 %); the Texas composite, $216 (35.0 %); and Mount Keith at [an assumed gain of 15 tonnes](../mineral_s20/README.md) from turning, found on no page, $181-234 (30-39 %).
+**Every case within 35 % of today's cost**, none a pass: the Icelandic designs, sixth $277 (30.1 %), [first](../iceland_s20/README.md)‡ $280 (30.5 %), fourth $281 (30.6 %), third‡ $264 (28.7 %), [second](../iceland2_s20/README.md)‡ $307 (33.4 %) and fifth‡ $314 (34.1 %); Dumont churned weekly, $311-335 (31-33 %); the Texas composite, $216 (35.0 %); and Mount Keith at [an assumed gain of 15 tonnes](../mineral_s20/README.md) from turning, found on no page, $181-234 (30-39 %). The [LNG-cold note](../lngcold_s20/README.md)'s test on a published model's own cost lines ($310-373, 32-38 % of Korea's $969) is not that note's result, which is $651 (67 %).
 
 [situations.csv](situations.csv) lists every design carried, with sources. Three cautions:
 
@@ -131,8 +131,8 @@ No design reached the earlier 3 % target ([record](../target3/README.md)). The e
 
 ## How this was made and checked
 
-Desk work by AI sessions. A second AI session checked each linked note, except the Oman sea section. No expert has reviewed it and nobody was contacted.
+Desk work by AI sessions. A second AI session checked each linked note, except the Oman sea section and the list of new methods. No expert has reviewed it and nobody was contacted.
 
 [build_table.py](build_table.py) builds [situations.csv](situations.csv) from the notes' own tables. Research-only sea routes and plant carbon are kept apart. All notes are in the [index](../INDEX.md). AI sessions checked this page twice.
 
-In five source audits ([first four](../evidence/verification_s20/README.md), [fifth](../evidence/verification_s20/findings_e.md)), of 177 cited figures 129 match their sources, 5 differ, 9 carry another meaning (one finding withdrawn), 15 are not on the cited page and 19 would not open. Two fresh AI sessions also attacked the conclusion. Later edits have not all been checked.
+In six [source audits](../evidence/verification_s20/README.md), of 213 cited figures 161 match their sources, 6 differ, 11 carry another meaning (one finding withdrawn), 16 are not on the cited page and 19 would not open. Two fresh AI sessions also attacked the conclusion. Later edits have not all been checked.

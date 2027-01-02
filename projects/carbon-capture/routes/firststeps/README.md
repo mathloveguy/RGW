@@ -1,6 +1,6 @@
 # First steps: what to find out before anything else
 
-**Needs re-verification.** AI desk work, 2 January 2027. Nothing built or measured, no expert review, nobody contacted.
+AI desk work, 2 January 2027. Nothing built or measured, no expert review, nobody contacted.
 
 ## The target
 
@@ -13,9 +13,9 @@ The study asks what it costs to take a tonne of carbon dioxide (CO2) out of ordi
 
 ## First steps
 
-Ordered by judgment of what decides most for the effort. [All steps](steps.csv). Approaching anyone is up to the owner.
+Ordered by judgment of what decides most for the effort. (The [main page](../stable20/README.md) puts the mine questions first, as they decide more cases; they also take far more effort.) [All steps](steps.csv). Approaching anyone is up to the owner.
 
-**1. Bench-test the Iceland solvent on real air:** kilograms of solvent lost, and heat needed, per tonne of CO2. These are judged at 5 kg (range 1.5-25) and 4.0 MWh (2.86-8.57), and neither has been measured this way. Figures marked † are reruns of the notes' scripts with values fixed, made for this page and unchecked; they are not results of the notes.
+**1. Bench-test the Iceland solvent on real air:** kilograms of solvent lost, and heat needed, per tonne of CO2. These are judged at 5 kg (range 1.5-25) and 4.0 MWh (2.86-8.57), and neither has been measured this way. Figures marked † are reruns of the notes' scripts with values fixed, made for this page and reproduced by a second AI session; they are not results of the notes. Only these two values are fixed, so the central row differs from the $277 expected, which averages over their ranges.
 
 | Bench-test outcome | Design held | Design chosen again |
 |---|---:|---:|
@@ -53,9 +53,9 @@ What matters there is the **extra uptake on turned against untouched waste**, in
 | Mount Keith, Australia ($121), at its measured 2.5 % brucite: designed in, retrofit | 23, 28 |
 | Mount Keith retrofit, on readings with less brucite | 37-52 |
 
-One company's small test cells support 3.2 (whole test) to 7.9 (weekly phase) at that many turns. Their yearly rate, 21, took about weekly turning, and weekly turning at Dumont costs $311-335 (31-33 %) against $202 ([note](../mineral_s20/README.md)). Even the highest supported rate, 28, in every case leaves $208-224. Midlothian in Ontario, with 5.6 % brucite in drill core, is at $461-701 and needs 32-39 ([note](../newmine2_s20/README.md)).
+One company's small test cells support 3.2 (whole test) to 7.9 (weekly phase) at that many turns. Their yearly rate, 21, took about weekly turning, and weekly turning at Dumont costs $311-335 (31-33 %) against $202 ([note](../mineral_s20/README.md)). Even if the highest supported rate, 28, held in every case, it would cost $208-224: still a miss. Midlothian in Ontario, with 5.6 % brucite in drill core, is at $461-701 and needs 32-39 ([note](../newmine2_s20/README.md)).
 
-Weekly turning is the closest case without a machine, and measuring it takes a year-round field test. No cheap measurement is expected to bring a mine case to the target. One request costs little: the per-hectare data of a company that churned waste at Mount Keith, whose published claims do not fit together ([note](../sites2_s20/README.md)). Paired field plots through winters (a field test is assumed at $3 million) come last.
+Weekly turning is the closest case without a machine, but no single test could close it: the cells ran for 83 days, turning a soft surface is priced like farm disking, and the mine is not built. No cheap measurement is expected to bring a mine case to the target. One request costs little: the per-hectare data of a company that churned waste at Mount Keith, whose published claims do not fit together ([note](../sites2_s20/README.md)). Paired field plots through winters (a field test is assumed at $3 million) come last.
 
 ## What not to do first
 
@@ -66,8 +66,6 @@ Weekly turning is the closest case without a machine, and measuring it takes a y
 
 ## Independent check (2 January 2027, second AI session)
 
-**Verified:** every figure against the notes' current tables. All marked figures and the mine table were reproduced with scratch copies of the current scripts.
+Every threshold was recomputed with scratch copies of the current scripts, and every other figure compared with the notes' tables and the main page. All reproduced; none was corrected. Changed: wording on weekly turning, so that it does not read as a near miss one test could close, and a line on why the order differs from the main page's. Nothing here is a pass.
 
-**Changed:** two fourth-design figures were out of date (ordinary eliminator $429 to $440, small unit $404 to $412). "No realistic reason" became a plain statement of the gap, because the loss and heat ranges are judged, and the best end of both ($201-203) was added. Mine rows now say which design they belong to. Order kept: the bench test moves the cost most; the operators' answers cost little and can come alongside. Nothing here is a pass.
-
-**Since that check** the notes changed again; it does not cover the figures above.
+Verified on 2 January 2027 by a second AI model against the scripts as they stand after the second red team.
