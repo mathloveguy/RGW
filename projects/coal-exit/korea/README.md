@@ -84,7 +84,7 @@ A yearly limit caps energy, not the number of plants available on a given evenin
 | 2035 target, weaker end, 107 TWh of gas | 26 GW | 51 TWh | 13 hours |
 | 2035 target, stricter end, 107 TWh of gas | 26 GW | 29 TWh | 7 hours |
 
-So a limit that operators can spend when they choose leaves room for winter and summer evenings in 2030, and much less at the stricter end in 2035. Two things count against it. Other supply would have to cover the remaining months without coal. And running hardest in winter collides with the fine-dust scheme, which shuts at least 15 units from December to March. This table was added after the separate checks. It is division, not a reliability test: it ignores outages, start-up times, minimum output and grid limits ([peak_months.csv](results/peak_months.csv)).
+If every open unit were available and no coal ran in the other seven months, a yearly limit would leave room for winter and summer evenings in 2030, and much less at the stricter end in 2035. Two things count against it. Other supply would have to cover the remaining months without coal. And running hardest in winter collides with the fine-dust scheme, which this winter (December 2026 to March 2027) shuts at least 15 public units. This table was added after the separate checks. It is division, not a reliability test: it ignores outages, start-up times, minimum output and grid limits ([peak_months.csv](results/peak_months.csv)).
 
 ## What the evidence supports asking for
 
