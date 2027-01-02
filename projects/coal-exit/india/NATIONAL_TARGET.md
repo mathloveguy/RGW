@@ -2,7 +2,7 @@
 
 AI work from public pages, 2 January 2027. No expert review. Corrected after a [second AI check](CHECK.md). Tags: (s) stated, (d) derived, (a) assumed, (x) search excerpt. "p." is a PDF page of the [March 2026 national plan](https://cea.nic.in/api/dashboardReports/view-pdf/en/d15c29d1-2222-48d4-9702-f92448818086) by the Central Electricity Authority (CEA). N numbers: [national_sources.csv](national_sources.csv). Press pages were read through an automated summary.
 
-**The national plan does not settle the question, because it takes most of its coal as given.** Coal that exists, is being built or is awarded adds up to the plan's 2031-32 figure. Adding the plan's candidate total gives its 2034-35 figure. A lower-demand case leaves coal unchanged and cuts solar and storage instead. So the plan does not show whether the 22 GW awarded but not started is needed, and does not clearly show it for the 16 GW of candidates. We found no published study behind 150 GW.
+**The national plan does not settle the question, because it takes most of its coal as given.** Coal that exists, is being built or is awarded adds up to the plan's 2031-32 figure. Adding the plan's candidate total gives its 2034-35 figure. A lower-demand case leaves coal unchanged and cuts solar and storage instead. So the plan does not show whether the 22 GW awarded but not started is needed, and does not clearly show it for the 16 GW of candidates. Much of the awarded coal is reported as started since ([UNSTARTED.md](UNSTARTED.md)). We found no published study behind 150 GW.
 
 ## What the numbers count
 

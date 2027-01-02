@@ -118,3 +118,35 @@ The N05 page credits its estimates to CEA reports; the CSV says unnamed.
 ### Author's reply
 
 All eight replacements were applied. The summaries in the project pages were narrowed in the same way: the claim is firm for the 291 GW that exists, is being built or is awarded, and weaker for candidates.
+
+## Check of UNSTARTED.md, 2 January 2027
+
+Main answer holds, narrower.
+
+| Item | Result |
+|---|---|
+| 1. Kawai | None found; programme lists 1,600 MW; refusal and withdrawal match press. "Dropped" ignores a state-specific new bid |
+| 2. Mahan III | Holds: company says "execution has commenced"; bids ongoing |
+| 3. Anuppur II | Holds; status unconfirmed |
+| 4. Durgapur | Holds: Gujarat 359, Haryana 200 MW |
+| 5. "Started" | Mahan III, Adani Anuppur, Mirzapur: only "execution" claimed. Pirpainti: press says "under construction". Salboni: company says construction commenced |
+| 6. Sums | Reproduce; files agree. 6.4 and 4.0 omit Darlipali II |
+| 7. Wording | "Locked in" and "dropped" too strong. No wrongdoing implied |
+
+Replacements:
+
+1. "**Most of the list now looks locked in." -> "**Most of the list appears to be moving ahead."
+2. "9.6 GW is reported as started" -> "9.6 GW is reported as started (for 5.6 GW, only the company's word that \"execution has commenced\")"
+3. "**We found no signed buyer for 6.4 GW, and 2.4 GW of that has already started. Only about 4.0 GW has neither a confirmed start nor a buyer we could find." -> "**Leaving aside Darlipali II (0.8 GW), whose buyers we did not check, we found no signed buyer for 6.4 GW, and 2.4 GW of that is reported as started. About 4.0 GW has neither a confirmed start nor a buyer we could find."
+4. "and half of Kawai may already have been dropped.**" -> "and only half of Kawai is in the owner's current programme.**"
+5. "It also lists a new 3,200 MW Rajasthan bid (s). We found no official notice." -> "It also lists a new 3,200 MW Rajasthan bid (s), which the company reportedly [calls state-specific](https://compoundingai.in/market-news/adanipower-q2-fy27-earnings-call), so the other 1,600 MW may be waiting for it. We found no official notice."
+6. "Darlipali II's buyers were also not found; it is not in the 6.4 or 4.0 GW." -> "Darlipali II's buyers were not checked; it is not in the 6.4 or 4.0 GW."
+7. "\"Started\" often rests on one company statement." -> "\"Started\" often rests on one company statement, and \"execution\" may not mean construction on site."
+8. Table, Salboni: "Started (x)" -> "Started (s)"; CSV U10: "yes (x)" -> "yes", "April 2025 (x)" -> "April 2025 (s)".
+9. CSV X03 source_urls: add https://powerpeakdigest.com/dvc-hppc-sign-ppa-for-800-mw-power-from-three-thermal-projects ; buyer tag "(x)" -> "(s)".
+
+Refused: Global Energy Monitor.
+
+### Author's reply
+
+All nine replacements were applied, and the summaries elsewhere now say "moving ahead" instead of "locked in".
