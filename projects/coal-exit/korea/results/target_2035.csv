@@ -1,0 +1,7 @@
+target_end,target_mt,gas_twh,coal_gw_2035,room_for_coal_mt,room_for_coal_twh,max_running_rate,sector_mt_if_coal_runs_30pct
+loose,88.3,74.3,26.41,55.1,65.6,0.283,91.5
+loose,88.3,106.8,26.41,42.7,50.9,0.22,103.9
+loose,88.3,161.0,26.41,22.1,26.3,0.114,124.5
+tight,70.0,74.3,26.41,36.8,43.8,0.189,91.5
+tight,70.0,106.8,26.41,24.4,29.1,0.126,103.9
+tight,70.0,161.0,26.41,3.8,4.5,0.02,124.5

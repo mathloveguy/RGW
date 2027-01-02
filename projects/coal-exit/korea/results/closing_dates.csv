@@ -1,0 +1,61 @@
+unit,mw,group,modelled_close,date_is_published
+Taean 2,500.0,A,2028.25,yes
+Taean 3,500.0,A,2029.0,yes
+Taean 4,500.0,A,2030.0,yes
+Taean 5,500.0,A,2031.79,no
+Taean 6,500.0,A,2032.38,no
+Taean 7,500.0,B,2038.0,yes
+Taean 8,500.0,B,2038.0,yes
+Taean 9,1050.0,C,2039.0,no
+Taean 10,1050.0,C,2040.0,no
+Boryeong 3,550.0,B,2038.0,yes
+Boryeong 4,500.0,B,2038.0,yes
+Boryeong 5,500.0,A,2027.25,yes
+Boryeong 6,500.0,A,2028.0,no
+Boryeong 7,500.0,B,2038.0,yes
+Boryeong 8,500.0,B,2038.0,yes
+Dangjin 1,500.0,A,2029.46,no
+Dangjin 2,500.0,A,2029.96,no
+Dangjin 3,500.0,A,2030.71,no
+Dangjin 4,500.0,A,2031.21,no
+Dangjin 5,500.0,B,2035.79,no
+Dangjin 6,500.0,B,2036.29,no
+Dangjin 7,500.0,B,2035.25,yes
+Dangjin 8,500.0,B,2038.0,yes
+Dangjin 9,1020.0,C,2039.0,no
+Dangjin 10,1020.0,C,2039.0,no
+Hadong 1,500.0,A,2027.25,yes
+Hadong 2,500.0,A,2030.0,yes
+Hadong 3,500.0,A,2030.0,yes
+Hadong 4,500.0,A,2030.0,yes
+Hadong 5,500.0,A,2031.88,no
+Hadong 6,500.0,A,2031.88,no
+Hadong 7,500.0,B,2038.0,no
+Hadong 8,500.0,B,2038.0,no
+Samcheonpo 3,560.0,A,2028.0,no
+Samcheonpo 4,560.0,A,2028.0,no
+Samcheonpo 5,500.0,A,2031.0,yes
+Samcheonpo 6,500.0,A,2031.0,yes
+Yeongheung 1,800.0,B,2034.54,no
+Yeongheung 2,800.0,B,2034.88,no
+Yeongheung 3,870.0,B,2038.0,yes
+Yeongheung 4,870.0,B,2038.0,yes
+Yeongheung 5,870.0,C,2039.0,no
+Yeongheung 6,870.0,C,2039.0,no
+Donghae 1,200.0,A,2028.71,no
+Donghae 2,200.0,A,2029.71,no
+Yeosu 1,340.0,C,2039.0,no
+Yeosu 2,328.6,C,2039.0,no
+Shin-Boryeong 1,1019.0,C,2040.0,no
+Shin-Boryeong 2,1019.0,C,2041.0,no
+Shin-Seocheon 1,1018.0,C,2041.0,no
+Samcheok Green 1,1022.0,C,2040.0,no
+Samcheok Green 2,1022.0,C,2040.0,no
+Bukpyeong 1,595.0,C,2040.0,no
+Bukpyeong 2,595.0,C,2041.0,no
+Goseong Hai 1,1040.0,C,2041.0,no
+Goseong Hai 2,1040.0,C,2041.0,no
+Gangneung Anin 1,1040.0,C,2041.0,no
+Gangneung Anin 2,1040.0,C,2041.0,no
+Samcheok Blue 1,1050.0,C,2041.0,no
+Samcheok Blue 2,1050.0,C,2041.0,no
