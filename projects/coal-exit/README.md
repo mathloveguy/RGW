@@ -9,7 +9,7 @@ Everything here is AI work from public pages. The last column says which studies
 | [Korea](korea/README.md) | The December 2026 roadmap plans to close all 60 coal units by 2040, with up to nine kept in reserve, but we found no yearly limit on coal use. The same closing dates fit very different totals: 873 to 1,795 Mt of CO2 in four illustrations. On our assumptions the power sector's 2030 target leaves coal plants a running rate of about 29-39%, against 49% in 2025. | [Recomputed](korea/CHECK.md), [sources audited](korea/AUDIT.md) |
 | [Limits in a gas shock](LIMITS.md) | The Netherlands, Japan and Korea each lifted a limit on running coal plants when gas ran short. A release rule with a size set beforehand has weak to moderate support. The cases are few and unlike each other, and limits that survived were not searched for systematically. | [Sources audited](LIMITS_CHECK.md) |
 | [World decisions in 2027](world/README.md) | China and India hold the most tonnes. Korea's plan has the clearest 2027 window. Indian state procurement cases are among the most open to outside evidence. | [Checked](world/CHECK.md) |
-| [Indian state procurement](india/README.md) | INDIA_LINE | Not yet checked by a second model |
+| [Indian state procurement](india/README.md) | No case was found where a purchase is clearly above published need and that need is still open before a regulator. Gujarat's planned 4,000 MW tender has the largest gap: 3,153 MW above the additional need in the central study of June 2026, but we could not confirm that it is live. Madhya Pradesh's regulator approved 2,800 MW in principle on 31 December 2026. [Two cases in detail](india/TWO_CASES.md). | [Checked](india/CHECK.md), except the two-case note |
 
 ## Next step
 

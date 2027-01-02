@@ -2,7 +2,7 @@
 
 Written 2 January 2027 from public pages, then corrected after a [second AI check](CHECK.md). No expert review. Inputs are in [decisions.csv](decisions.csv), sources in [sources.csv](sources.csv) and the arithmetic in [tonnes.py](tonnes.py).
 
-**The most tonnes sit with decisions in China and India. Korea's 12th Basic Plan has the clearest 2027 window.** India's state electricity regulators are the most open route we found in a high-tonnage country. They hear coal contracts case by case, accept written evidence and have refused one, but we could not confirm an open case for 2027.
+**The most tonnes sit with decisions in China and India. Korea's 12th Basic Plan has the clearest 2027 window.** India's state electricity regulators are the most open route we found in a high-tonnage country. They hear coal contracts case by case, accept written evidence and have refused one. The only case we found listed for 2027, in Madhya Pradesh, follows an order that already approved the need.
 
 **Our US coal work concerns a small share of the problem, though not a trivial one.** The United States produced about 7% of the world's coal power in 2025 (derived: 739 of 10,476 TWh, [Ember](https://ember-energy.org/latest-insights/global-electricity-review-2026/2025-in-review/)) and has 8.5% of coal capacity (derived from [Global Energy Monitor](https://globalenergymonitor.org/sites/default/files/2026-05/GEM-Boom-and-Bust-Coal-2026.pdf)). China produced 55% (stated) and India about 14% (derived). Yet closing dates moved by US utilities and states rank fifth here by annual tonnes, above India's planned plants. They drop in the Gt column mainly because we assume each date moves by three years.
 
@@ -21,7 +21,7 @@ Tags: (s) stated by a source, (d) derived, (a) assumed. We measured nothing ours
 | **China**: new permits, and permitted units not yet started (provinces) | All year | 90 (a) | 281 | 3.1 | No route found |
 | **India**: raise the 97 GW coal target (central authority, ministry) | No date found | 53 (d) | 257 | 2.1 | On draft plans; English; none open |
 | **Korea**: yearly coal output, closing dates, reserve (ministry) | Draft promised for January | 39.5 (s) | 143 | 1.4 | **Yes**, hearing and impact assessment; Korean |
-| **India**: coal at the planning stage; state regulators rule on part of it | Case by case; no open case confirmed | 24 (s) | 116 | 1.0 | **Yes**, on state petitions |
+| **India**: coal at the planning stage; state regulators rule on part of it | Case by case; one hearing listed for 19 January, need already approved | 24 (s) | 116 | 1.0 | **Yes**, on state petitions |
 | **Indonesia**: coal plants built for industry (president) | No date found | 10.7 (s) | 66 | 0.7 | Consultation held November 2025 |
 | **Japan**: free carbon allowances; old units after 2030 (METI) | No date found | 16 (d) | 67 | 0.7 | Comment portal; Japanese |
 | **Poland**: speed of decline, no end date | None found | 27 (s) | 82 | 0.5 | No route found |
@@ -53,7 +53,7 @@ The CSV adds each row's likely alternative, deadline and missing evidence.
 
 **By annual tonnes (gross):** China's contract rules, China's permits, India's target, Korea, US utility and state dates, India's planned plants.
 
-**By openness:** US federal orders and India's state cases score 4 of 4. US state cases score 3. Korea, Vietnam, South Africa, Turkey, the Philippines, Australia and India's two national decisions score 2. All others score 0 or 1. One point each goes for a comment route, a decision likely in 2027, use of English, and a past challenge followed by a refusal or reversal. These are our judgments. India's 4 is soft, with one refusal and no confirmed open case. Data access is not scored.
+**By openness:** US federal orders and India's state cases score 4 of 4. US state cases score 3. Korea, Vietnam, South Africa, Turkey, the Philippines, Australia and India's two national decisions score 2. All others score 0 or 1. One point each goes for a comment route, a decision likely in 2027, use of English, and a past challenge followed by a refusal or reversal. These are our judgments. India's 4 is soft, with one refusal and no confirmed case where need is still undecided. Data access is not scored.
 
 **By size of one case:** 1.3 GW of Indian coal not contracted is about 56 Mt. A 1 GW US plant closed two years earlier is about 8 Mt.
 
@@ -94,4 +94,4 @@ The CSV adds each row's likely alternative, deadline and missing evidence.
 
 Could not open: IEA Coal 2026, Carbon Brief on China's coal plan, EIA's retirement page, and several Indian and South African news pages. The sources file marks rows that rest on a search excerpt.
 
-**Next step:** read Korea's draft when it appears, looking first for yearly coal output. For India, find which state petitions are open now, starting with Madhya Pradesh's tariff case and any new Rajasthan filing. Check whether Eskom has published its review.
+**Next step:** read Korea's draft when it appears, looking first for yearly coal output. For India, look for a petition where need is still undecided, starting with Gujarat's planned 4,000 MW tender ([Indian study](../india/README.md)). Check whether Eskom has published its review.

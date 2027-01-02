@@ -22,6 +22,7 @@ RGW runs across two open tracks: **Deployment** (analyzing real-world energy, in
 | [Aviation SAF & contrails](projects/aviation-saf/) | Research → Deployment | **Active** | Comparing waste-`HEFA` ceilings, `FT` e-SAF electricity/cost walls, ISSR contrail rerouting ERF economics, and Breguet aircraft range limits. |
 | [Industrial flex synthesis](projects/industrial-flex-synthesis/) | Research | **Active** | Co-locating aluminum, ammonia, cement, and iron on shared ERA5 renewables and unifying the 7-pillar non-CCS `2030–2060` planetary ledger. |
 | [Power plans](projects/power-plans/) | Deployment | **Active** | Auditing public utility resource plans to test portfolio labels and surface lower-emission alternatives. |
+| [Coal exit outside the US](projects/coal-exit/) | Deployment | **Active** | Finding which coal decisions in Korea, India and elsewhere fix the most CO₂, and what their closing dates leave open. |
 | [Grid envelopes](projects/grid-envelopes/) | Research | **Active** | Proving and checking when separate solar export/import limits miss mixed-sign voltage-imbalance violations. |
 | [Industrial heat](projects/industrial-heat/) | Deployment | **Active** | Testing when cost-optimal thermal storage increases emissions under gas backup and grid import limits. |
 | [Methane repairs](projects/methane-repairs/) | Deployment | **Active** | Tracing published satellite methane leaks to pinpoint the missing evidence blocking verified repairs. |
