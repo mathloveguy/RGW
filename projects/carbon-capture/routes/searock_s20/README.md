@@ -95,3 +95,21 @@ Run: `python3 -I -B searock_s20.py` (200,000 draws, seed 20261231).
 2. "Thin layers ran near or above the law" was too strong.
 3. Southampton's olivine loss is transport, by its authors' account.
 4. Added: central (b), risk table.
+
+## Oman's warm sea (2 January 2027, one AI session)
+
+Not checked by a second session; paper cases, research only. This re-does the two Oman rows of [standing_s20](../standing_s20/README.md) ($160 and $178 in (c), 28 % and 31 %) with the functions above ([searock_oman.py](searock_oman.py), [results](searock_oman_results.csv)). Changed: sea at 28 C; rock 40 % olivine, since Samail peridotite is typically [30-60 % serpentinised](https://www.ldeo.columbia.edu/sites/default/files/uploaded/image/2012%20Streit%20ea%20CMP%20serpentine%20quartz%20Oman.pdf) [S] and the altered part is given no uptake [A]; Oman haul, power price and grid CO2 as in [rock_sea_t3](../rock_sea_t3/README.md) [N, A]; machine $573, target $115. Both are 1 Mt of rock a year; sea uptake 0.72 is kept, unchecked for Oman.
+
+| Case, rate | (a) floor | (b) if it works (central inputs) | (c) expected | (d) counting the road |
+|---|---:|---:|---:|---:|
+| 10 micrometres, assumed rate | 13 | 163 (28 %); central 285 | **607 (106 %)** | 699 (122 %) |
+| same, long tank's rate | 13 | 273 (48 %); central 512 | **1,270 (221 %)** | 1,460 (254 %) |
+| Open shelf, grain chosen (12), assumed rate | 13 | 161 (28 %); central 279 | **582 (102 %)** | 674 (118 %) |
+| same, long tank's rate (8) | 14 | 266 (46 %); central 508 | **1,320 (231 %)** | 1,510 (264 %) |
+
+**Neither comes within 35 % ($201) in (c).** At the full rate law (c) is still $473, and no rate up to 20 times the law reaches 35 %. With 65 % olivine it is $316 (55 %). Both old rows skipped unpromising sites and left out crediting, burial and closures; the first also charged no waiting and took more uptake per tonne of rock.
+
+**What decides.** No measured dissolution rate in warm sea water, from tank or field, was found in a few searches, nor any rate for serpentinised peridotite. The factors 0.4 and 0.08 were set or measured on olivine (0.08 at 11 C) and are moved to 28 C by the rate law [A]. Without that speed-up the assumed-rate case is $1,600.
+
+**Nickel.** No Omani sediment limit was found. Sea of Oman sediment is reported at 96-113 mg/kg nickel [U: search summary of [this paper](https://link.springer.com/article/10.1007/s11356-023-27526-9), which did not open], above Norway's 42, so under that yardstick no rock could be added. This is not priced in the table.
+

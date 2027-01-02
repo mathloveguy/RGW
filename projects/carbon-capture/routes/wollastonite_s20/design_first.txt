@@ -1,0 +1,48 @@
+DESIGN, written 2 January 2027 before the script was written or run. Pages were read and sums done by head first.
+
+Question: as an established practice in Ontario, does wollastonite from the Seeley's Bay quarry, spread on farmland, cost
+20 % or less of a capture machine there (about $1,010; limit $202)?
+
+WHAT THE RECORD SHOWED BEFORE COMPUTING
+- The operator reports 34,000 t of rock on 5,670 ha and 102 farms, and 1,209 net t of CO2 (first reporting period). That is
+  0.036 net t per t of rock so far. No gross figure, no deductions, no share weathered are published. The registry page
+  refused access.
+- The rock is not pure. Four analyses: CaO 25-30 %, MgO 4.6-6.6 %. The one X-ray figure: 49 % wollastonite, 20 % diopside
+  (slow). Wollastonite alone can take up 0.26-0.37 t of CO2 per t of rock, all calcium and magnesium about 0.51-0.57. The
+  quarry claims 0.62.
+- List price at the quarry CAD 39 a tonne (2021), CAD 54 delivered to Markham.
+- One Ontario field (5 t/ha, 20 weeks) gained 0.08 t of CO2 as soil carbonate per t of rock. Carbonate holds half of what
+  bicarbonate would.
+- Strong acids dissolve 14, 25 or 38 % of farm lime, by three studies.
+
+DESIGN. 150,000 t of rock a year (the contract's rate), 6 t/ha, farms within 150 km, mean road haul 80 km, lime spreaders,
+30 monitored sites, credits after losses. Every tonne is one batch; the wait until its CO2 is taken up is charged at 7.5 %
+(as in operating_s20); figures without that charge are shown beside it.
+(b): rock $25, haul $9, spreading $12, overhead and enrolment $7; 85 % of the wollastonite and 10 % of the diopside
+weathers; factors 0.80 (strong acids), 0.85 (soil), 0.90 (river and sea); 0.010 t lost to the rock's sulphur; 0.016 t emitted.
+(c): spreads on all of these, fields that give nothing, credit withheld, years with less rock spread, longer soil delay.
+
+BUDGET for $202 at a yield of 0.30 net t per t of rock: rock 60, haul 25, spreading 32, overhead and enrolment 20,
+monitoring and registry 45, reserve 20.
+
+EXPECTED RESULT (by head): (b) about $500 with the wait charged, about $400 without; (c) $700-900. A clear miss, decided by
+net tonnes per tonne of rock. An earlier rough sum gave $258; its yield (0.33) needs nearly everything in the rock
+to react, diopside included.
+
+CHANGES OF MIND AFTER THE FIRST RUN are listed below.
+- BEFORE the first run, after the lines above: two trade pages were found saying the October 2025 contract (28,900 t of CO2 by
+  2036) will use 90,000 t of wollastonite: 0.32 net t per t of rock, the seller's own plan, about twice the chain above. The
+  chain was NOT changed. A second full case at the contract's yield was added, with the same risks. Quick sum: about $190 in
+  (b) without the wait, $240 with it. So the verdict may turn on the yield and on the wait; both are shown.
+- FIRST RUN (kept in first_run_results.csv): headline (b) $524, (c) $2,070; at the contract's yield $237 and $719.
+- CHANGED AFTER IT, all three LOWER the cost of (c), none touches (b):
+  1. wait: 2-4-12 years -> 1.5-3-6. A tonne credited inside a ten-year period cannot wait twelve years.
+  2. carbonic-acid share: low end 0.50 -> 0.55, high 0.92 -> 0.90. The dearest of the three studies gives 0.62.
+  3. fields giving nothing: 0-8-25 % -> 0-5-15 %. It overlapped with the soil loss and the share weathered.
+  Result: (c) $2,070 -> $1,460; at the contract's yield $719 -> $547. No verdict changed.
+- The record-so-far case no longer carries a three-year wait (it is already issued or reported): (b) $2,320 -> $1,660,
+  (c) $4,550 -> $2,060.
+- Mind changed: I expected (c) at $700-900. It is higher because small losses multiply and the emissions are subtracted
+  from a small number. The chain is probably too harsh in (c); the contract case is the kinder bound. The chain stays the
+  headline because it was the design stated first.
+- INDEPENDENT CHECK (second AI session): failed-field spread restored to 0-8-25 % (unsupported narrowing); share weathered in (c) 0.45-0.80-0.97 -> 0.55-0.85-0.97 (one Ontario field). (c) $1,460 -> $1,420; contract yield $547 -> $537. The 0.036 rows left ratios.csv and ledger.csv: one year's removal is not a yield.

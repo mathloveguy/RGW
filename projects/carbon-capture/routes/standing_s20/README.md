@@ -2,6 +2,8 @@
 
 > **Later finding (2 January 2027):** of the four cases listed as under 20 % if they work, ground slag at Dangjin used $168 (17 %); a later check replaced it with $257 (26 %) ([Korea 20 % note](../korea_s20/README.md)). The count of cases passing on the target figure is not affected.
 >
+> **Later finding (2 January 2027, one AI session):** the two Oman sea-rock rows ($160 and $178; 28 % and 31 %) are superseded: $607 (106 %) and $582 (102 %) at the assumed rate, more at the tank's ([Oman's warm sea](../searock_s20/README.md#omans-warm-sea-2-january-2027-one-ai-session)).
+>
 > **Later finding (2 January 2027):** $113 (14%) built only the best quarter of sites, with no crediting margin, burial, weather or closures; fine rock is $330 (41%) at 1 Mt a year, $640 (80%) on one coast, no pass; surf sand's $143 was built the same way, not recomputed ([sea-rock note, checked](../searock_s20/README.md)).
 >
 > **Later finding (2 January 2027):** the Dumont and Mount Keith tilled figures here ($199; 160-259 for Dumont) are superseded. As a retrofit on the same area, with the thin-layer gain held per hectare, at an assumed 2 % brucite, Dumont is $570-909 against $202 and Mount Keith $248-362 against $121 (machine there $607); neither passes, at any brucite content ([mine note](../mineral_s20/README.md)).

@@ -1,0 +1,21 @@
+single change,b,c,b_no_wait,c_no_wait,target
+as the headline,524,1410,411,1010,202
+rock free at the quarry,305,893,239,638,202
+no haulage cost,445,1200,349,854,202
+"rock $15, haulage $6, spreading $9",384,983,301,702,202
+monitoring free,465,1210,364,866,202
+all wollastonite weathers,437,1020,344,746,202
+"no acid, soil, river or sea loss",299,550,237,414,202
+"all wollastonite weathers, no losses",253,427,201,323,202
+"croprock's best losses (0.95, 0.95, 0.95)",355,667,281,498,202
+strong acids do 38 %,718,1880,557,1310,202
+contract plan's yield,237,537,189,404,202
+"contract plan's yield, rock $15, haulage $6, spreading $9",175,375,139,283,202
+contract plan's yield met in full everywhere; only costs vary,237,277,189,221,202
+first reporting year counted as the whole yield (not an estimate),2320,3180,1660,2060,202
+half of the weathering product stays as soil carbonate (soil factor 0.75),610,1540,476,1090,202
+all of it stays as soil carbonate (soil factor 0.50),1040,3480,793,2220,202
+"rock at the 2021 list price ($32) and CAD 54 delivered ($12 haul), 2025 dollars",612,1520,479,1090,202
+"spreads: author's fw (0.45-0.80-0.97) and fail (0-0.05-0.15), before the check",524,1450,411,1040,202
+"spreads: the author's first run (wait 2-4-12, acid 0.50-0.75-0.92, fail 0-0.08-0.25, fw 0.45-0.80-0.97)",524,2060,411,1130,202
+spreads: every mode at (b)'s value,524,1210,411,876,202

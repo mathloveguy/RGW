@@ -1,0 +1,38 @@
+check,value
+"cost per t of rock, spread and monitored, $",59
+"delivered and spread, before overhead and monitoring, $",46
+"PASS MARK (b): net t per t of rock needed, wait not charged",0.299
+"PASS MARK (b): same, wait charged",0.378
+"PASS MARK (b) at CAD 54 delivered (2021), $12 spreading, overhead, monitoring; wait not charged",0.323
+"PASS MARK (c): central net t per t the chain would need so that (c) is $202, wait charged",0.809
+net t per t of rock carried in (b),0.145
+same after the wait is charged,0.114
+"seller's contract plan, 28,900 / 90,000",0.321
+"first reporting year, 1,209 / 34,000",0.0356
+"first reporting year as a share of the plan's total, %",11.1
+"first reporting year per ha, t",0.213
+"dose in the record, t/ha",6
+"dose in the contract, t/ha (30,000 acres)",7.41
+"Barclays: 6,538 t on 10,000 acres at 6 t/ha, net t per t if spread once",0.269
+"all calcium and magnesium, CaO 24.6 MgO 5.76, t CO2 per t",0.512
+"wollastonite part, CaO 24.6 MgO 5.76",0.26
+"wollastonite part, Ca 18.9 Mg 4.0",0.27
+"wollastonite part, CaO 29.8 MgO 4.63 less calcite 3.8 %",0.333
+"wollastonite part, X-ray 49 %",0.371
+"diopside part, X-ray 20.4 %",0.166
+(plan + emissions) over the wollastonite part at 0.31,1.09
+"Woodstock field: carbonate CO2 gained per t of rock, 20 weeks, less carbonate in the rock",0.0708
+share of wollastonite that implies (carbonate holds half),0.457
+"Alliston field: same, per t of rock (more than wollastonite can hold as carbonate)",0.258
+"draws at or under $202, %",0
+"same at the contract's yield, %",0.004
+"land a year at 6 t/ha, ha",25000
+years of rock in 18 Mt,120
+"net t a year in (b), not discounted",21800
+net t in the whole deposit at (c)'s yield,1310000
+"C0 with Ontario grid power ($75 a MWh, 0.07 t/MWh [A])",1010
+"20 % of the low machine case, $616",123
+"contract price (trade-page estimate, over $5M / 28,900)",173
+Lithos contract price (basalt),370
+"yield at which cost equals $362, wait not charged",0.165
+revenue per t of rock at the plan's yield and $173,55.6

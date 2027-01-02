@@ -1,0 +1,25 @@
+case,line,allowed,if_it_works,expected
+CHAIN,rock at the quarry,60,219,521
+CHAIN,haulage,25,79,218
+CHAIN,spreading,32,105,270
+CHAIN,"enrolment, staff, overhead",20,61.4,205
+CHAIN,monitoring and verification,38,52.7,191
+CHAIN,registry,7,6.38,10.3
+CHAIN,reserve,20,0,0
+CHAIN,total,202,524,1420
+PLAN,rock at the quarry,60,97.9,195
+PLAN,haulage,25,35.2,81.9
+PLAN,spreading,32,47,101
+PLAN,"enrolment, staff, overhead",20,27.4,77
+PLAN,monitoring and verification,38,23.5,71.9
+PLAN,registry,7,6.29,9.73
+PLAN,reserve,20,0,0
+PLAN,total,202,237,537
+RECORD,rock at the quarry,60,703,760
+RECORD,haulage,25,253,318
+RECORD,spreading,32,337,394
+RECORD,"enrolment, staff, overhead",20,197,299
+RECORD,monitoring and verification,38,169,279
+RECORD,registry,7,5,7.32
+RECORD,reserve,20,0,0
+RECORD,total,202,1660,2060

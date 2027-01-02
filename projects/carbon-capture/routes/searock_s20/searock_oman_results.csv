@@ -1,0 +1,16 @@
+case,rate,share_of_rate_law,grain_um,temp_C,olivine_share,a_floor,b_if_works,b_every_input_central,c_expected,d_with_road,b_pct,c_pct,d_pct,passes_20pct,within_35pct,net_t_per_y_if_works,credited_t_per_y_c
+"ground to 10 micrometres, warm sea","assumed, 0.4 of the rate law",0.4,10,28,0.4,13.3,163,285,607,699,28.4,106,122,no,no,236000,39200
+"ground to 10 micrometres, warm sea","longest tank trial, by alkalinity",0.0796,10,28,0.4,13.3,273,512,1270,1460,47.7,221,254,no,no,277000,18800
+"fine rock on an open shelf, grain chosen","assumed, 0.4 of the rate law",0.4,12,28,0.4,13,161,279,582,674,28.1,102,118,no,no,240000,39100
+"fine rock on an open shelf, grain chosen","longest tank trial, by alkalinity",0.0796,8,28,0.4,13.6,266,508,1320,1510,46.4,231,264,no,no,279000,19200
+"check: 10 micrometres, no warm-water speed-up (law at 11 C)","assumed, 0.4 of the rate law",0.4,10,11,0.4,13.3,328,637,1600,1840,57.3,279,321,no,no,221000,14900
+"check: 10 micrometres, olivine share 0.25","assumed, 0.4 of the rate law",0.4,10,28,0.25,13.3,292,554,1360,1570,51,238,274,no,no,137000,17400
+"check: 10 micrometres, olivine share 0.65","assumed, 0.4 of the rate law",0.4,10,28,0.65,13.3,93.6,158,316,364,16.3,55.2,63.6,no,no,402000,75100
+"check: 10 micrometres, no warm-water speed-up (law at 11 C)","longest tank trial, by alkalinity",0.0796,10,11,0.4,13.3,1590,17400,none,none,278,none,none,no,no,173000,-4500
+"check: 10 micrometres, olivine share 0.25","longest tank trial, by alkalinity",0.0796,10,28,0.25,13.3,536,1200,5030,5780,93.5,877,1010,no,no,162000,4730
+"check: 10 micrometres, olivine share 0.65","longest tank trial, by alkalinity",0.0796,10,28,0.65,13.3,151,262,565,650,26.3,98.6,113,no,no,469000,42100
+"check: 10 micrometres, full rate law",rate law in full,1,10,28,0.4,13.3,132,228,473,544,23.1,82.5,95,no,no,236000,50300
+"rate share at which (c) reaches 20 % of $573, 10 micrometres",a fifth lost in sediment,none up to 20,,,,,,,,,,,,,,,
+"rate share at which (c) reaches 20 % of $573, 10 micrometres",nothing lost in sediment,none up to 20,,,,,,,,,,,,,,,
+"rate share at which (c) reaches 35 % of $573, 10 micrometres",a fifth lost in sediment,none up to 20,,,,,,,,,,,,,,,
+"rate share at which (c) reaches 35 % of $573, 10 micrometres",nothing lost in sediment,none up to 20,,,,,,,,,,,,,,,

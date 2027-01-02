@@ -13,7 +13,7 @@ NOTES = ["iceland_s20", "iceland2_s20", "texas_s20", "korea_s20", "mineral_s20",
          "newmine_s20", "searock_s20",
          # second round, 2 January 2027
          "iceland3_s20", "iceland4_s20", "iceland5_s20", "towers_s20", "limesea_s20", "asu_s20", "vented_s20",
-         "brucite_sea_s20", "biogenic_s20", "newmine2_s20", "iceland6_s20", "lngcold_s20", "operating_s20"]
+         "brucite_sea_s20", "biogenic_s20", "newmine2_s20", "iceland6_s20", "lngcold_s20", "operating_s20", "wollastonite_s20"]
 MACHINE_NOTES = {"iceland_s20", "iceland2_s20", "texas_s20", "iceland3_s20", "iceland4_s20", "iceland5_s20", "towers_s20",
                  "iceland6_s20", "lngcold_s20"}
 # Not re-run after the later corrections to iceland4_s20 (packed surface, heat credit, tower air, number of plants).
@@ -24,7 +24,7 @@ ALSO_BELOW = 40.0   # earlier designs expected under this percent are all carrie
 # Earlier cases that a later checked note recomputed: outfall slag (korea_s20), and rock in the sea (searock_s20),
 # whose earlier figures built only the best sites and left out crediting margin, burial, weather and closures; turned
 # or churned tailings (mineral_s20, sites2_s20); by-product magnesia at Halifax (operating_s20).
-REPLACED = r"slag in a power-station outfall|open shelf|breaking zone|^tilled|^weekly churning|^M: bulk by-product magnesia"
+REPLACED = r"slag in a power-station outfall|open shelf|breaking zone|^tilled|^weekly churning|^M: bulk by-product magnesia|into a warm sea"
 # Listed, never ranked and never counted as a pass.
 APART = {"searock_s20": "research only", "limesea_s20": "research only", "brucite_sea_s20": "no operating permit",
          "biogenic_s20": "outside the subject"}
@@ -39,6 +39,7 @@ COLUMNS = ["situation", "place", "kind", "design", "source_note", "status", "cur
 
 # Situation: first pattern found in the place (or, for the S20 notes, in situation and place).
 SITUATIONS = [
+    (r"Seeley's Bay", "Ontario, farmland"),
     (r"Tufts Cove|^Halifax", "Halifax, Canada, power-station outfall"), (r"[Rr]ivers", "Acid rivers, Nova Scotia and Norway"),
     (r"Midlothian", "Midlothian prospect, Ontario (no mine)"), (r"Ronnbacken", "Ronnbacken project, Sweden (no mine)"),
     (r"\[plant carbon\]", "Plant carbon (outside the subject)"),
@@ -62,6 +63,7 @@ SITUATIONS = [
 ]
 # What must be shown first, in words: first pattern found in "design | place".
 SHOW = [
+    (r"wollastonite", "net tonnes of CO2 per tonne of rock: the registry's record of issuance, deductions and share weathered"),
     (r"magnesia (into|bought)", "a lasting waste classification; a source near the coast; an operating permit; the price paid"),
     (r"acid rivers", "net CO2 per tonne of stone, over several seasons"),
     (r"LNG-cold", "a supplier's price and a measured run on humid air; zeolite release under vacuum; a Korean store"),
@@ -222,13 +224,30 @@ def from_standing():
     return out
 
 
+def from_oman():
+    """Oman's sea routes, done again in searock_s20 by one session and not checked: research only."""
+    c0 = next(float(r["C0"]) for r in rows("standing_s20", "standing.csv") if r["place"] == "north coast of Oman")
+    out = []
+    for r in rows("searock_s20", "searock_oman_results.csv"):
+        if not re.match("ground to|fine rock", r["case"]):
+            continue
+        r = dict(r, chance_never_stable="", plants_before_stable="",
+                 main_limit="no dissolution rate measured in warm sea water; no operating permit route")
+        given = [span(r[k]) for k in ("b_pct", "c_pct", "d_pct")]
+        out.append(record("coast of Oman", "not a machine", r["case"] + "; " + r["rate"] + " [research only]", "searock_s20",
+                          "computed by one session, not checked", c0, r["a_floor"], span(r["b_if_works"]),
+                          span(r["c_expected"]), span(r["d_with_road"]), r, span(r["credited_t_per_y_c"]), given,
+                          "kept apart: research only"))
+    return out
+
+
 def main():
     out = []
     for note in NOTES:
         got = from_s20(note)
         print(note, "absent" if got is None else f"{len(got)} rows, {got[0]['status']}")
         out += got or []
-    out += from_standing()
+    out += from_standing() + from_oman()
     out.sort(key=lambda r: (r["passes_steady_expected"].startswith("kept apart"), r["_order"], r["place"], r["design"]))
     with open(os.path.join(HERE, "situations.csv"), "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, COLUMNS, extrasaction="ignore", lineterminator="\n")

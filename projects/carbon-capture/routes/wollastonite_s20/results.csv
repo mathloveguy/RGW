@@ -1,0 +1,4 @@
+case,design,C0,target,floor_a,works_b,b_pct,expected_c,c_pct,c_p10,c_p90,road_d,d_pct,first_programme,b_no_wait,b_no_wait_pct,c_no_wait,c_no_wait_pct,b_net_per_t_rock,b_net_per_t_rock_wait_charged,c_net_per_planned_t_rock,c_net_t_per_year,draws_under_target_pct
+CHAIN,"wollastonite on farmland, yield built from the rock and its losses (headline)",1010,202,123,524,51.9,1420,140,922,2720,1710,169,1620,411,40.7,1010,100,0.145,0.114,0.057,8540,0
+PLAN,"wollastonite on farmland, yield at the seller's contract plan (0.32 net t per t)",1010,202,123,237,23.5,537,53.2,384,830,648,64.1,616,189,18.7,404,40,0.321,0.255,0.144,21600,0.004
+RECORD,"wollastonite on farmland, first reporting year counted as if it were the whole removal (0.036 net t per t; not an estimate)",1010,202,1040,1660,165,2060,204,1780,2370,2490,246,2370,1660,165,2060,204,0.0356,0.0356,0.0279,4180,0
