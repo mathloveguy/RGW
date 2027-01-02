@@ -2,13 +2,13 @@
 
 This project asks which coal-power decisions elsewhere fix the most CO2, and what outside evidence could add. It started on 2 January 2027. The United States makes about 7% of the world's coal power, and [power plans](../power-plans/) already covers it.
 
-Everything here is AI work from public pages, with separate AI checks. No expert has reviewed it, nobody was contacted, and nothing was sent.
+Everything here is AI work from public pages. The last column says which studies a second AI model has checked. No expert has reviewed it, nobody was contacted, and nothing was sent.
 
 | Study | Main result | Check |
 |---|---|---|
-| [Korea](korea/README.md) | The December 2026 roadmap closes all 60 coal units by 2040 but sets no yearly limit on coal use. The same closing dates fit very different totals: 873 to 1,795 Mt of CO2 in four illustrations. The sector's 2030 target already needs coal plants near 29-39% of capacity, against 49% in 2025. | [Recomputed](korea/CHECK.md), [sources audited](korea/AUDIT.md) |
-| [Limits in a gas shock](LIMITS.md) | The Netherlands, Japan and Korea each lifted a limit on running coal plants when gas ran short. A release rule set beforehand, with a fixed size, has the best support. The cases are few and unlike each other. | [Sources audited](LIMITS_CHECK.md) |
-| [World decisions in 2027](world/README.md) | China and India hold the most tonnes. Indian state procurement cases and Korea's plan are among the most open to outside evidence. | [Checked](world/CHECK.md) |
+| [Korea](korea/README.md) | The December 2026 roadmap plans to close all 60 coal units by 2040, with up to nine kept in reserve, but we found no yearly limit on coal use. The same closing dates fit very different totals: 873 to 1,795 Mt of CO2 in four illustrations. On our assumptions the power sector's 2030 target leaves coal plants a running rate of about 29-39%, against 49% in 2025. | [Recomputed](korea/CHECK.md), [sources audited](korea/AUDIT.md) |
+| [Limits in a gas shock](LIMITS.md) | The Netherlands, Japan and Korea each lifted a limit on running coal plants when gas ran short. A release rule with a size set beforehand has weak to moderate support. The cases are few and unlike each other, and limits that survived were not searched for systematically. | [Sources audited](LIMITS_CHECK.md) |
+| [World decisions in 2027](world/README.md) | China and India hold the most tonnes. Korea's plan has the clearest 2027 window. Indian state procurement cases are among the most open to outside evidence. | [Checked](world/CHECK.md) |
 | [Indian state procurement](india/README.md) | INDIA_LINE | Not yet checked by a second model |
 
 ## Next step

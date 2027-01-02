@@ -141,6 +141,9 @@ def main():
     for r in rows:
         print(f'  {r["basis"]:<46}{r["coal_twh"]:6.1f} TWh, rate {r["running_rate"]:.1%}')
     est = 186.4 * ef + 163.111 * (1 - 0.078) * gas_ef + (220.43 - 170.828 * ef - 163.111 * gas_ef)
+    write("rough_2026.csv", [{"item": "power sector 2026, rough", "mt": round(est, 1),
+                              "sector_target_2026_mt": 211.8,
+                              "basis": "coal 186.4 TWh, gas 7.8% below 2025, other plants as in 2025"}])
     print(f"Rough 2026 power-sector total: {est:.0f} Mt (yearly target 211.8; sector definitions may differ)")
 
     def paths(v, dates=close):

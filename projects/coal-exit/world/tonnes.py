@@ -5,7 +5,9 @@ Reads decisions.csv beside this file and prints Markdown tables.
   TWh/yr = GW x capacity factor x 8.76   (or the twh column when it is filled)
   Mt/yr  = TWh/yr x tonnes CO2 per MWh
   Gt     = Mt/yr x years to 2040 / 1000
-These are gross stack emissions. They are not forecasts of avoided CO2.
+Rows marked gross are stack emissions of the plants or hours concerned. The one
+row marked net (IN-3) is a published estimate of CO2 avoided, so it is printed
+apart and not ranked. Gt is exposure: it does not show what a decision can change.
 Rows overlap (see the overlaps column), so they must not be added up.
 Standard library only. Run: python3 tonnes.py
 """
@@ -39,14 +41,19 @@ def main():
         s = twh(r, "slice_")
         r["slice_mt"] = None if s is None else s * t * num(r, "slice_years")
 
-    print("Tonnes that pass through each decision (gross; rows overlap)\n")
-    print("| ID | Arithmetic | Mt/yr | Years | Gt to 2040 |\n|---|---|---:|---:|---:|")
-    for r in sorted(rows, key=lambda r: -r["gt"]):
+    print("Exposure: tonnes that pass through each decision (rows overlap)\n")
+    print("| ID | Kind | Basis | Arithmetic | Mt/yr | Years | Gt to 2040 |")
+    print("|---|---|---|---|---:|---:|---:|")
+    for r in sorted(rows, key=lambda r: (r["basis"] == "net", -r["gt"])):
         how = (f'{r["twh"]} TWh x {r["t_per_mwh"]}' if r["twh"] else
                f'{r["gw"]} GW x {r["cf"]} x 8.76 x {r["t_per_mwh"]}')
-        print(f'| {r["id"]} | {how} | {r["mt"]:.0f} | {r["years_to_2040"]} | {r["gt"]:.2f} |')
+        print(f'| {r["id"]} | {r["kind"]} | {r["basis"]} | {how} | {r["mt"]:.0f} | {r["years_to_2040"]} | {r["gt"]:.2f} |')
 
-    print("\nOpenness, 0 to 4 (route, 2027 window, English, precedent; our judgement)\n")
+    print("\nGross rows by annual tonnes\n")
+    gross = sorted((r for r in rows if r["basis"] == "gross"), key=lambda r: -r["mt"])
+    print(", ".join(f'{r["id"]} {r["mt"]:.0f}' for r in gross))
+
+    print("\nOpenness, 0 to 4 (route, 2027 decision, English, precedent; our judgment)\n")
     for r in sorted(rows, key=lambda r: (-r["open"], -r["gt"])):
         print(f'{r["open"]}  {r["id"]}  ' + "".join(r[k] for k in OPEN))
 

@@ -47,3 +47,13 @@ An AI check from public pages, not expert review.
 - **Openness is generous and thin.** "Likely 2027 window" is awarded to India's tenders although no open notice was found, and to Vietnam although the window may have closed. One refusal is counted as precedent although the stated ground was mainly the central authority's figure. Data access, the thing an outsider most needs, is not scored.
 - **US fairness.** 7% of generation is fair as a statement of scale. It is not a verdict on the repository's US work, which targets public utility plans: score 3 of 4 here. The dismissed 4.1 GW is larger than the 3.2 GW Indian "one case". Compare like with like: one addressable case against one addressable case.
 - **Missing decisions:** none large was verified. Worth a look, unchecked: India's plant-by-plant environmental clearance hearings, and the EU carbon-market review (smaller coal share, English consultation).
+
+## Author's reply
+
+Corrections 1, 2, 3, 5 and 6 are accepted and now in the README, both CSV files and the script. Points where we differ or add something:
+
+- **Germany is not counted as whole-fleet output over time.** Its row covers only 2036-2038, the three years between the two end dates. The point does hold for Poland, whose row is the remaining output of the fleet under an assumed straight-line decline.
+- **US rank (correction 4).** Fourth by annual tonnes was right for the first version. The Korean row now covers the whole fleet, because the open question there is yearly output, so it rises from 106 to 143 Mt and the US row is fifth.
+- **Madhya Pradesh is awarded but not clearly closed.** The awards date from August and September 2025. A source of December 2025 still listed the case as awaiting the regulator, and no final tariff order was found.
+- **Openness scores are kept.** The 2027 point is for a decision likely that year, not for an open comment notice. The README now says so, and calls India's 4 soft.
+- **4.1 GW against 3.2 GW is not like with like.** The first is nine US units whose closing dates moved; the second is one 25-year contract. With the US inputs in decisions.csv, closing all nine two years earlier is about 32 Mt. The 1.3 GW Indian excess is about 56 Mt over nine years. The README now compares one case with one case.
