@@ -1,0 +1,21 @@
+from,step,change,usd_per_net_t,tag
+published,"modeled capture cost, Zeolite 13X",68.2,68.2,S
+published,"electricity at $128 a MWh instead of $30, on the paper's own fan energy",24.5,92.7,D on S
+published,CO2 compression to store pressure (not in the paper),10.2,103,D on A
+published,upkeep at korea_t3's rate (not listed in the paper),23.6,127,D on N
+published,per net tonne: losses and carbon of the power here,22.5,149,D
+published,transport and storage in Korea,70.7,220,N
+published,monitoring,2.7,222,N
+published,land,18.3,241,N
+published,"this design above the paper's lines: plant capital 79.1; power 51.9; upkeep, labor, tax 34.6; zeolite 4.71; heat (the paper's; this design buys none) -8.03",162,403,"A, D on S"
+published,risk: plant cost: spread of sites and of where learning ends,73.3,476,A
+published,"risk: output, capture share, pressure and energy use",40.6,517,A
+published,risk: power price and grid carbon,25.7,543,A
+published,risk: price of the cold and how much is needed,33.1,576,A
+published,"risk: zeolite life, land, monitoring and storage prices",13.2,589,A
+published,"risk: typhoon, store and LNG outages",36.4,625,A
+published,risk: monitoring credit withheld,14.9,640,A
+published,risk: 5 % of plants close early,10.6,651,A
+triage,"rough (c), exchanger free",286,286,"rough, unchecked"
+triage,"the same plant here, beds, wheel and loop free: dearer power, contactor and land",203,489,D
+triage,"pebble beds, drying wheel and LNG loop paid for",162,651,A

@@ -13,11 +13,11 @@ NOTES = ["iceland_s20", "iceland2_s20", "texas_s20", "korea_s20", "mineral_s20",
          "newmine_s20", "searock_s20",
          # second round, 2 January 2027
          "iceland3_s20", "iceland4_s20", "iceland5_s20", "towers_s20", "limesea_s20", "asu_s20", "vented_s20",
-         "brucite_sea_s20", "biogenic_s20", "newmine2_s20", "iceland6_s20"]
+         "brucite_sea_s20", "biogenic_s20", "newmine2_s20", "iceland6_s20", "lngcold_s20"]
 MACHINE_NOTES = {"iceland_s20", "iceland2_s20", "texas_s20", "iceland3_s20", "iceland4_s20", "iceland5_s20", "towers_s20",
-                 "iceland6_s20"}
-# Packed surface sized for air that keeps all its CO2 (found by iceland6_s20); not re-run.
-LOW = {"iceland_s20", "iceland2_s20", "iceland3_s20", "towers_s20"}
+                 "iceland6_s20", "lngcold_s20"}
+# Not re-run after the later corrections to iceland4_s20 (packed surface, heat credit, tower air, number of plants).
+LOW = {"iceland_s20", "iceland2_s20", "iceland3_s20", "iceland5_s20", "towers_s20"}
 VENT_NOTES = {"asu_s20", "vented_s20"}   # equipment added to a plant that already vents CO2 taken from air or sea
 SHARE = 0.20        # the target
 ALSO_BELOW = 40.0   # earlier designs expected under this percent are all carried
@@ -61,6 +61,7 @@ SITUATIONS = [
 ]
 # What must be shown first, in words: first pattern found in "design | place".
 SHOW = [
+    (r"LNG-cold", "a supplier's price and a measured run on humid air; zeolite release under vacuum; a Korean store"),
     (r"lime carried|lime released|tidewater quarry|idle cement kilns|store at \$110", "uptake at sea; a permit beyond research"),
     (r"research only|open shelf|breaking zone|warm sea", "dissolution rate in the sea; monitoring; a permit beyond research"),
     (r"brucite.*outfalls", "share of ground ore that dissolves, before and after settling; a written ore quote; a permit"),
@@ -158,7 +159,7 @@ def from_s20(note):
         if note == "searock_s20" and "one coast" in r["design"]:
             r = dict(r, main_limit=r["main_limit"] + "; dearer once the limit is read correctly (see the note's later finding)")
         if note in LOW:
-            r = dict(r, main_limit=r["main_limit"] + "; a few per cent too low: packed surface undersized, not re-run")
+            r = dict(r, main_limit=r["main_limit"] + "; too low: not re-run after the later corrections to iceland4_s20")
         if note == "biogenic_s20":
             place += " [plant carbon]"
         twice = names.count((r["place"], r["design"])) > 1  # two readings of one design: say which
@@ -180,6 +181,13 @@ def is_machine(r):
     return not re.search(r"slag|heap|peridotite ground to|one-way ground|bulk by-product", design)
 
 
+def kosovo_ash():
+    """Expected and with-road figures that standing_s20's dated line puts in place of its CSV row."""
+    with open(os.path.join(ROUTES, "standing_s20", "README.md"), encoding="utf-8") as f:
+        text = next(line for line in f if "Kosovo's ash is" in line)
+    return [(float(re.search(pat, text)[1]),) * 2 for pat in (r"ash is \*\*\$(\d+)", r"road there: \$(\d+)")]
+
+
 def from_standing():
     table, best = rows("standing_s20", "standing.csv"), {}
     ranked = [r for r in table if r["rank"].isdigit()]
@@ -196,11 +204,16 @@ def from_standing():
             continue
         c = span(r["steady_expected"])
         given = [span(r[k]) for k in ("works_pct", "steady_expected_pct", "with_road_pct")]
+        d = span(r["expected_with_road"])
+        if "Kosovo" in r["place"] and "ash" in r["design"]:
+            c, d = kosovo_ash()
+            given[1:] = None, None
+            r = dict(r, main_limit=r["main_limit"] + "; expected and with-road figures from the note's later finding, not its table")
         design = r["design"] + (f" [kept apart: {r['rank']}]" if apart else "")
         t = span(r["net_t_per_year"])
         out.append(record(r["place"], "machine" if is_machine(r) else "not a machine", design,
                           "standing_s20 (from " + r["note"] + ")", "checked", float(r["C0"]), r["floor"],
-                          span(r["steady_if_works"]), c, span(r["expected_with_road"]), r, t, given, "kept apart" if apart else ""))
+                          span(r["steady_if_works"]), c, d, r, t, given, "kept apart" if apart else ""))
     print(len(ranked), "earlier cases,", sum(map(is_machine, ranked)), "of them machines;", len(out), "carried")
     return out
 

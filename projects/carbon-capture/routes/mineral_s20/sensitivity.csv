@@ -28,6 +28,18 @@ Dumont,"half reacts, 15 t/ha",machine cost above which (c) is at or below 20 %,1
 Dumont,"half reacts, 3.2 t/ha",machine cost above which (c) is at or below 20 %,3979
 Mount Keith,low end,"(d) as used, one site pays a $3M field test",271
 Mount Keith,low end,(d) without the field test,195
+Dumont,"weekly churning, cold factor 0.59",8 / 21 / 28 t (used),311
+Dumont,"weekly churning, cold factor 0.59","21 t in every draw, the cells' yearly rate",280
+Dumont,"weekly churning, cold factor 0.59",14 / 21 / 28 t,280
+Dumont,"weekly churning, cold factor 0.59",8 / 21 / 40 t (withdrawn),255
+Dumont,"weekly churning, cold factor 0.50",8 / 21 / 28 t (used),335
+Dumont,"weekly churning, cold factor 0.50","21 t in every draw, the cells' yearly rate",301
+Dumont,"weekly churning, cold factor 0.50",14 / 21 / 28 t,301
+Dumont,"weekly churning, cold factor 0.50",8 / 21 / 40 t (withdrawn),274
+Mount Keith,"weekly churning, cold factor 1.00",8 / 21 / 28 t (used),274
+Mount Keith,"weekly churning, cold factor 1.00","21 t in every draw, the cells' yearly rate",247
+Mount Keith,"weekly churning, cold factor 1.00",14 / 21 / 28 t,247
+Mount Keith,"weekly churning, cold factor 1.00",8 / 21 / 40 t (withdrawn),225
 Oman,uptake per tonne of rock,x 0.5,497
 Oman,uptake per tonne of rock,x 1.5,173
 Oman,uptake per tonne of rock,x 2.0,132

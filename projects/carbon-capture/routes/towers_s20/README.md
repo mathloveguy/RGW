@@ -1,6 +1,6 @@
 # Air capture on the cooling towers of steam power stations: dearer than beside geothermal wells
 
-> **Later finding (2 January 2027):** this note's script sizes the packed surface as if the air kept all its CO2; about 1.33 times more surface is needed (in the [fourth design](../iceland4_s20/README.md) this added $11 to figure (c)). It was not re-run: its figures are a few per cent too low, and its verdict, a miss, is unaffected.
+> **Later finding (2 January 2027):** this note's script lacks two corrections since made to the fourth design: the packed surface (about 1.33 times more is needed; $11 on its figure (c)) and 30 plants before the stable state instead of 100 (about $13). It was not re-run: its figures are too low, and its verdict, a miss, is unaffected ([fourth design](../iceland4_s20/README.md)).
 
 AI model results from desk work, 2 January 2027. Nothing was measured, nobody was contacted, no expert has reviewed this. Every design here is a paper case.
 

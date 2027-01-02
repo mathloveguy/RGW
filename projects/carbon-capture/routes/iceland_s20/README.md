@@ -2,7 +2,7 @@
 
 > **Later finding (2 January 2027):** of the 59,000 t a year of air capture in the Hellisheidi draft permit, 44,000 are named for another company's two plants; about 15,000 are open. No cost figure here changes ([source audit](../evidence/verification_s20/README.md)).
 >
-> **Later finding (2 January 2027):** this note's script sizes the packed surface as if the air kept all its CO2; about 1.33 times more surface is needed (in the [fourth design](../iceland4_s20/README.md) this added $11 to figure (c)). It was not re-run: its figures are a few per cent too low, and its verdict, a miss, is unaffected.
+> **Later finding (2 January 2027):** this note's script lacks corrections since made to the fourth design: the packed surface (about 1.33 times more is needed; $11 on its figure (c)), 30 plants before the stable state instead of 100 (about $13) and the cooling-tower air of an average station instead of the largest (about $8). It was not re-run: its figures are too low, and its verdict, a miss, is unaffected ([fourth design](../iceland4_s20/README.md)).
 
 AI model results from desk work, 2 January 2027. Nothing was measured, nobody was contacted, no expert has reviewed this. **Every design here is a paper case.**
 

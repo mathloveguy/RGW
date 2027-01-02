@@ -1,6 +1,6 @@
 # Do the 20 % campaign's cited figures match their sources? (batches A to E)
 
-> **Later finding (2 January 2027):** current figures, after the red team, the fifth audit and a packing correction: Dumont designed in $523-835 against $202 (retrofit $570-909), at any brucite content; Mount Keith $248-362 against $121; Iceland $248 (sixth design) and $253 (fourth) against $184. Older figures below, including $267-355 and $242, are superseded.
+> **Later finding (2 January 2027, second red team):** current figures: Iceland $277 (sixth design) and $281 (fourth) against $184; Dumont with weekly churning $311-335 against $202; Dumont designed in $523-835 (retrofit $570-909); Mount Keith turned tailings $248-362 against $121; nothing passes. Older figures below, including $248, $253, $242 and $267-355, are superseded (see the last section).
 
 2 January 2027. AI audits by fresh sessions, one per batch, each followed by AI adjudication. Desk work: nothing measured, nobody contacted, no expert review. It asks whether a cited figure is on the cited page with the same meaning, and does not test whether the source, model or assumption is right.
 
@@ -120,3 +120,11 @@ A fresh AI session was asked to attack the study's conclusion from both sides: t
 **Did not carry.** The misread-pilot saving lapses with the gate. The plant count stays at 100 and today's cost is unchanged. Thin layers without turning look cheaper only on the withdrawn gain.
 
 **What moved** (stable-state expected cost, dollars a net tonne), through the red team and the later checks: Iceland $227 -> $253 for the fourth design (Kenya $294 -> $324), with the [sixth design](../../iceland6_s20/README.md) now closest at $248 and $312; Dumont designed in $177-241 -> $523-835 (target $202), so "passes in part" is withdrawn; retrofit $192-262 -> $570-909; Mount Keith $179-256 -> $248-362 (target $121). No design passes. The intermediate figures were replaced by a packing-sizing correction (Iceland) and by holding the thin-layer gain per hectare (mines). The figures in [redteam.csv](redteam.csv) are those of the red-team round, with later replacements marked.
+
+## Second red team (2 January 2027)
+
+Another fresh AI session attacked every case within about 35 % of today's cost. This is AI desk work, not expert review; the notes' checkers judged the claims. Rows: [redteam2.csv](redteam2.csv); verdicts are read from the notes, and where a note uses no label, the label is this record's summary.
+
+**Upheld, in full or in part.** In the Icelandic designs, returned heat was over-credited, an average field was given the largest station's tower air, and 100 plants cannot plausibly be hosted (30 are now carried). Weekly churning drew more extra uptake than the test cells took up in all. Kosovo's ash drew more than the only measurement and dropped dear cases. The attack found no fault in the turning gains of the designed-in mines.
+
+**What moved** (stable-state expected cost, dollars a net tonne): Iceland sixth design $248 -> $277 and fourth $253 -> $281; Dumont churning $253 -> $311-335; Mount Keith churning $225 -> $274; Kosovo ash $196 -> $366; LNG cold, on a published model's own cost lines, $256-373 -> $310-373 (with this study's inputs, $651). Nothing passes. These figures were not source-audited.

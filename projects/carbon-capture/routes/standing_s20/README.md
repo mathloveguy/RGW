@@ -5,6 +5,8 @@
 > **Later finding (2 January 2027):** $113 (14%) built only the best quarter of sites, with no crediting margin, burial, weather or closures; fine rock is $330 (41%) at 1 Mt a year, $640 (80%) on one coast, no pass; surf sand's $143 was built the same way, not recomputed ([sea-rock note, checked](../searock_s20/README.md)).
 >
 > **Later finding (2 January 2027):** the Dumont and Mount Keith tilled figures here ($199; 160-259 for Dumont) are superseded. As a retrofit on the same area, with the thin-layer gain held per hectare, at an assumed 2 % brucite, Dumont is $570-909 against $202 and Mount Keith $248-362 against $121 (machine there $607); neither passes, at any brucite content ([mine note](../mineral_s20/README.md)).
+>
+> **Later finding (2 January 2027, second AI session):** Kosovo's ash is **$366 (56 % of $659; target $132), not $196 (30 %)**. The draws of extra uptake averaged 0.023 t per t of ash, above the only measurement (0.015, weekly mixing of Estonian ash in a laboratory; none on Kosovo's), and reached all the lime that could react; they are now centred on 0.015 (0.005-0.025). The draws also let the operator quit after a trial at whichever cost limit gave the lowest average, which removes the dear cases from the steady state; without that, $340 becomes $366. Counting the road there: $454 (69 %), not $273. The other turned-ash and slag rows from the two sibling notes use the same quitting rule and are somewhat too low; none was near the target. Weekly churning at Dumont and Baptiste is also superseded: see the [mine note](../mineral_s20/README.md).
 
 AI model results from desk work. Nothing was measured, nobody was contacted, and no expert has reviewed this.
 

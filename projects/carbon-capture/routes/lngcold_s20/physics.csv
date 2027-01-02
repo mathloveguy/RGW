@@ -1,0 +1,27 @@
+item,value_or_low,high
+"air, t per t CO2",2050,
+"air, million m3",1.71,
+bed recovery of cold,0.96,
+"bed pressure drop each way, Pa",32.9,
+"fan power, MWh/t",0.404,
+"all power, MWh/t",0.674,
+"cold needed at -78 C, GJ/t",10.7,
+"frost load, GJ/t",3.51,
+"t LNG per t CO2, central",36.5,
+"t LNG per t CO2, mean of draws",38.7,
+"bed volume in use, m3 per yearly t",0.481,
+"LNG cold, GJ/t",0.841,
+"installed capital, $ per yearly gross t",1310,
+"net t per gross t, if it works",0.849,
+paper: t LNG per t CO2 with no cold recovery / with 0.9 recovery,328,30.1
+"paper: LNG cold, GJ/t (290.4 GJ over 327.9 t)",0.886,
+"paper: fan power, MWh/t (11 % of $68.2 at $30 a MWh)",0.25,
+"power bill here, $ per gross t, if it works",86.3,
+"world CO2 at this design's LNG use, all of 2025 trade (437 Mt) / 700 Mt",11,17.7
+"14 doublings from one 5,000 t/y plant, Mt/y",81.9,
+"heat to cool the air for one tonne, GJ",187,
+"LNG for it with no cold recovery, t",296,
+"with no drying wheel: t LNG per t CO2, August / year",167,86.6
+"plate area at 3 K and 40 W/m2K, m2 per yearly t",54.8,
+"KOGAS value of the cold, $ per t LNG (KRW 200 billion on its 2025 send-out, 1,400 won)",3.86,
+bed chosen: speed m/s / depth m,0.15,0.6

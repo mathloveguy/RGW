@@ -1,0 +1,24 @@
+case,if_it_works,steady_expected,share_of_C0,passes
+as designed,403,651,0.672,no
+pebble beds free,361,573,0.592,no
+"pebble beds, wheel and LNG loop free",316,489,0.505,no
+"the same, and storage free",246,406,0.419,no
+storage free,332,568,0.587,no
+power free and carbon free,270,434,0.448,no
+all capital and upkeep free,198,284,0.293,no
+"cold at KOGAS's full value, $3.9 per t LNG",571,815,0.841,no
+cold free in every draw,403,618,0.638,no
+grid carbon at 0.42 t per MWh,512,826,0.853,no
+"storage shipped abroad, 145",503,757,0.782,no
+"storage at korea_t3's own chain, 110",462,738,0.762,no
+capture of 85 % of the CO2,383,605,0.624,no
+contactor and vacuum at half,356,566,0.584,no
+"aluminium plates instead of pebble beds, at the paper's $100 per m2",1220,1900,1.96,no
+"drying wheel at a packaged desiccant system's installed price, $5 per m3/h (DOE 2004)",549,867,0.895,no
+only korea_s20's risks; this note's own inputs at their central values,403,529,0.546,no
+"power at nuclear generation cost, $46, nearly carbon-free",305,478,0.493,no
+"grouped best case: beds, wheel, loop free; contactor and vacuum at half; storage 30; 85 % taken",225,340,0.351,no
+"the paper's lines repriced, plus compression, upkeep and land",241,373,0.385,no
+"the same, only korea_s20's risks left in (paper's lines with compression and upkeep)",241,310,0.32,no
+"capture lines may cost, $ per gross t, for (c) = 194",53.3,,,
+"capture lines here, $ per gross t",280,,,

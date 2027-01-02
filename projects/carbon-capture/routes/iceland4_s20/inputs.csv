@@ -20,7 +20,7 @@ extra surface for glycinate,,0.2,,[A]
 "reclaimer, $ per t/y",,8.0,,[A]
 "heat-return exchangers, $ per t/y",,15.0,,[A]
 "meters, $/t",,0.5,,[A]
-"heat that cannot be returned, MWh/t",,1.44,,[U] calorimetry on sarcosinate
+"heat that cannot be returned, MWh/t",,2.0571428571428574,,[U] calorimetry on sarcosinate
 "dissolving pressure, bar",,35.0,,[A]; permit maximum read 21-22
 "gate: solvent loss, kg (gated test only)",,10.0,,[A]
 "gate: heat, MWh (gated test only)",,4.5,,[A]

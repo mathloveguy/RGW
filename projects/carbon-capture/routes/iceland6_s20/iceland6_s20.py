@@ -84,7 +84,7 @@ def cost(site, a, S, steps=STEPS, airk=None, hold=True, sink=True, clogcut=0., r
     sp_, hot = steam_p(a["ts"]), HOT * (arr(a["ts"], EA) - 1) / arr(120, EA); vr = a["vr"]; cap = min(1., s0 / size) if sink else 1.
     cells_, spared = 1 + a["sp"], 1 + I4["SPARED"] * a["spared"]; rk = "rel_spared" if a["spared"] else "rel_plain"; fan_o = I4["FAN"] * os_; pipe = (size / s0) ** .1; YR = B["YR"]
     recl, sf = (I4["RECL"], 42.) if G else (0., 80.); sf *= .5 + .5 * wet * cells_ / wet0                    # half the solvent sits on the packing [A]
-    exk = (I4["EXCH"] * cap * (1 - vr) if site == "Iceland" else 0.); k13 = 1.3 if site == "Kenya" else 1.; compk = B["KWH"]["compression"]
+    exk = (I4["EXCH"] * I4["DH_SHARE"] * cap * (1 - vr) if site == "Iceland" else 0.); k13 = 1.3 if site == "Kenya" else 1.; compk = B["KWH"]["compression"]
     tot = [0.] * 8; nets = 0.; cs = []; us = 0.; bs = []; bt = bn = 0.; works = len(S) == 1
     for i, (d, v, fac, pipes, ll, price, up, clog, half, dead, uf) in enumerate(S):
         kg = v["gly_kg"] + hot; st0 = max(0., d["heat"] - REACT - SENS); st = st0 * stm
@@ -99,7 +99,7 @@ def cost(site, a, S, steps=STEPS, airk=None, hold=True, sink=True, clogcut=0., r
         comp = TD["compressor"] * (dearer + (max(0., vk - .25 * compk) / compk) ** .65 * (vr > 0))
         cp = (cells_ * (shell + FILL * fillf * wet) * sitef + (TD["release"] * exch * (.5 + .5 * (full / 2.8) ** .65) + comp) * spared * x35 + TD["heat link"] * x35 * sitef + exk + recl) * fac * learn
         K = (cp + sf + TD["air duct"] * duct + pipes * pipe) * loc; hp = d["pheat"] * sp_
-        if site == "Iceland": cq = (bought - v["ret"] * cap * v["retval"] * st * (1 - vr)) * hp
+        if site == "Iceland": cq = (bought - I4["DH_SHARE"] * v["ret"] * cap * v["retval"] * st * (1 - vr)) * hp
         else: share = min(1., I4["BRINE_MWH"] * max(0., (145 - a["ts"]) / 35) / (u * (max(size, s0) if sink else size) * 1e6 * bought)); cq = bought * (share * v["brine_usd"] + (1 - share) * d["pheat"]) * sp_
         stoK = water * 1e6 / YR / v["well_kgs"] * 1e3 * reserve * v["well_musd"] * k13 * (ANN + .03) * sitef
         el = d["el"] + cplus + fan_o + (kwh - fan_o) * d["el"] / B["el_mid"] + (vk - .25 * compk * vr if vr else 0.); uh = u * half
@@ -124,7 +124,7 @@ def optimise(site, S, grid=GRID, start=None, pairs=True, **kw):
         moved = False
         for k in grid:
             for g in grid[k]:
-                if g == a[k]: continue
+                if g == a[k] or (k == "size" and g > I4["SIZES"][site]): continue      # checker: nothing shows that an average field can heat a larger unit
                 t = dict(a, **{k: g}); d = cells(site, t)[5]
                 if max(d) > DMAX: continue
                 e = cost(site, t, S, **kw)["e"]
@@ -139,7 +139,7 @@ def optimise(site, S, grid=GRID, start=None, pairs=True, **kw):
                         i1, i2 = grid[k].index(a[k]) + p, grid[k2].index(a[k2]) + q
                         if not (0 <= i1 < len(grid[k]) and 0 <= i2 < len(grid[k2])): continue
                         t = dict(a, **{k: grid[k][i1], k2: grid[k2][i2]})
-                        if max(cells(site, t)[5]) > DMAX: continue
+                        if t["size"] > I4["SIZES"][site] or max(cells(site, t)[5]) > DMAX: continue
                         e = cost(site, t, S, **kw)["e"]
                         if e < best - .005: a, best, moved = t, e, True
         if not moved: return a, best, log
@@ -192,14 +192,14 @@ def study(s):
             X = sample(s, ov=ov, draws=JUDGE); t(lab, c(a, X), c(b0, X)); q = optimise(s, X[:3000], start=a, pairs=False)[0]; t(lab + "; design chosen again", c(q, X))
         X = sample(s, steps="OHWPS", draws=JUDGE); t("sarcosinate at its carried inputs (its heat was never audited; not claimed)", c(a, X, steps="OHWPS"), c(b0, X, steps="OHWPS"))
         for lab, kw in (("surface as if the air kept all its CO2 (as before the check)", dict(airk=dict(absolute=False))), ("all pressure drop but 18 Pa is in the packing", dict(airk=dict(air="packing"))), ("iceland4_s20's cells taken to run at 1.0 m/s, not 1.4", dict(airk=dict(v0=1.))), ("no part of the shell price is fans", dict(airk=dict(fancap=0.))), ("half of the shell price is fans", dict(airk=dict(fancap=.5))),
-                        ("100 plants whatever the size", dict(hold=False)), ("a smaller unit gets more of the field's heat sink or brine per tonne", dict(sink=False)), ("no reserve wells, clogging cuts output 5 % (carried pair; not claimed)", dict(clogcut=.05, reserve=1.))):
+                        ("the same number of plants whatever the size", dict(hold=False)), ("a smaller unit gets more of the field's heat sink or brine per tonne", dict(sink=False)), ("no reserve wells, clogging cuts output 5 % (carried pair; not claimed)", dict(clogcut=.05, reserve=1.))):
             b1 = dict(b0); v = kw.get("airk", {}).get("v0")
             if v: b1.update(vt=v, vo=v)
             t(lab, c(a, **kw), c(b1, **kw)); q = optimise(s, S1[:3000], start=a, pairs=False, **kw)[0]; t(lab + "; design chosen again", c(q, **kw))
         for top in (.60, .745):
             ys = [.4, .45, .47, .55, top]; G_ = dict(GRID, yt=ys, yo=ys); q = optimise(s, S1[:3000], grid=G_, start=a, pairs=False)[0]; t("CASE, no page at this loading: share up to %s allowed; design chosen again" % top, c(q))
         t("CASE, above any page: 40 bar", c(dict(a, bar=40.))); t("dissolving pressure at the permit's 21 bar", c(dict(a, bar=21.)), c(dict(b0, bar=21.)))
-        for m in (30, 1000, 10000): t("after %d units of the old size built" % m, cost(s, a, [x for x in S5], scale=m / 100)["e"], cost(s, b0, S5, scale=m / 100)["e"])
+        for m in (10, 100, 1000, 10000): t("after %d units of the old size built" % m, cost(s, a, [x for x in S5], scale=m / I4["STABLE"])["e"], cost(s, b0, S5, scale=m / I4["STABLE"])["e"])
     return R, opt, tests, sweep, bud, air
 
 def main():

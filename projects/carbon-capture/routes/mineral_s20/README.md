@@ -2,9 +2,9 @@
 
 **No tailings design passes. An earlier version said that Dumont passed in part ($192-262 as a retrofit, $177-241 designed in, against $202). That is withdrawn: its uptake gain from thinner lifts needs about twice the tailings area, and the designs kept the same area and paid for no more.** Mount Keith and the other mines used the same gain and are corrected too. Gains are now held per hectare, so more brucite does not bring a pass.
 
-AI model results from desk work, 2 January 2027; nothing measured; nobody contacted; no expert review; no web page opened (inputs come from earlier checked notes); checked and corrected by a second AI session, revised after a source audit, checked twice more, and corrected again after a fresh session was asked to attack the conclusion (last six sections; the last one holds). Every design is a PAPER CASE: **none has been run as an operation with measured extra uptake.**
+AI model results from desk work, 2 January 2027; nothing measured; nobody contacted; no expert review; inputs come from earlier checked notes, and the page on the test cells was reopened in the last check; checked and corrected by a second AI session, revised after a source audit, checked twice more, and corrected again after a fresh session was asked to attack the conclusion and then a second one (last seven sections; where they differ, the later one holds). Every design is a PAPER CASE: **none has been run as an operation with measured extra uptake.**
 
-**No design passes on the stable-state expected cost (figure (c)), on any carried reading, and none passes counting the road there (figure (d)).** The closest is weekly churning of each flow at Dumont, Quebec, a nickel mine that is not built: $253 against $202, 25 % of a modeled machine, on the yearly rate of one company's small cells. Turned tailings with thinner lifts there cost $570-909 (56-90 % of a modeled machine) on every reacted share and both winter lengths. Dumont comes closest because the machine there is dear ($1,010). The idle Mount Keith mine, Australia, is $248-362 and misses its $121 (41-60 %). At $15-60 a pass, the mine's own machines with shared measuring (V1) give $221-323 there.
+**No design passes on the stable-state expected cost (figure (c)), on any carried reading, and none passes counting the road there (figure (d)).** The closest design here is weekly churning of each flow at Dumont, Quebec, a nickel mine that is not built: **$311-335 against $202 (31-33 % of a modeled machine)** over the two winters considered. If a whole mine matched the yearly rate of one company's small cells every year, it would be $280-301, still a miss. Turned tailings with thinner lifts there cost $570-909 (56-90 % of a modeled machine) on every reacted share and both winter lengths. Dumont comes closest because the machine there is dear ($1,010). The idle Mount Keith mine, Australia, is $248-362 and misses its $121 (41-60 %). At $15-60 a pass, the mine's own machines with shared measuring (V1) give $221-323 there.
 
 2025 US dollars per net tonne of CO2 from air. C0 is a modeled capture machine in the same place ([common table](../baseline_t3/common_c0.csv)); target 0.2 x C0.
 
@@ -34,7 +34,7 @@ No learning curve is assumed. The smallest operation is a whole facility: about 
 | Crawford, planned, all shares (1,010) | 202 | 815-1,404 | 1,477-2,410 (146-239 %) | 2,377-3,929 | 1,400-2,300 | no / no / no |
 | Turnagain (planned) and Kostanay (asbestos), shares 40-55 % | 175 / 158 | 607-919 | 952-1,543 | 2,001-3,120 | 800-2,500 | no / no / no |
 | Same two, derived share | 175 / 158 | 607-919 | 952-1,543 | 2,001-3,120 | 800-2,500 | no / no / no |
-| Weekly churning at 21 t: Dumont / Baptiste / Mount Keith | 202 / 175 / 121 | 169 / 216 / 149 | 253 / 319 / 225 | 433 / 659 / 340 | 6,900 / 4,000 / 9,200 | yes, no, no / no / no |
+| Weekly churning (21 t if it works; 8-28 t drawn): Dumont / Baptiste / Mount Keith | 202 / 175 / 121 | 171-185 / 216 / 149 | 311-335 / 390 / 274 (31-33 / 45 / 45 %) | 535-597 / 805 / 414 | 4,700-5,600 / 3,300 / 7,500 | yes, no, no / no / no |
 | Air through an asbestos heap, Quebec (1,010) | 202 | 332 (33 %) | 388 (38 %) | 592 (59 %) | 11,800 | no / no / no |
 | Crushed peridotite on land, Oman (573) | 115 | 159 (28 %) | 254 (44 %) | 285 (50 %) | 33,900 | no / no / no |
 | Korea: ground slag in the Dangjin outfall, goes to sea (969) | 194 | 257 (26 %) | 412-504 (42-52 %) | 604 (62 %) | 8,600-16,300 | no / no / no |
@@ -93,7 +93,7 @@ Mount Keith misses by 127 to 241: passes cost 72-106, thinner lifts 62-91, monit
 
 ## Limits
 
-- Refusal, failure, restart, underperformance, closure, weather, rule and price spreads are judged [A]; so is weekly churning's gain (8-40 t a hectare, one company's cells).
+- Refusal, failure, restart, underperformance, closure, weather, rule and price spreads are judged [A]; so is the low end of weekly churning's gain (8-28 t a hectare; 21 is the yearly rate of one company's cells).
 - Basalt on farmland, not recomputed: $150 if it works, above its target ($126).
 - Dust, asbestos, dam safety, land and consent are barely priced. The slag outfall has the legal doubts of other ocean alkalinity work.
 
@@ -157,7 +157,7 @@ By another AI session. The script was corrected and run in two places with ident
 
 ## After the second source audit (2 January 2027)
 
-A fresh session [audited the figures the revision added](../evidence/verification_s20/findings_d.md). This section replaced the results of the three earlier ones; the last section replaces it in turn. The script ran in two places with identical files. Derivations are in the [new-mine note](../newmine_s20/README.md).
+A fresh session [audited the figures the revision added](../evidence/verification_s20/findings_d.md). This section replaced the results of the three earlier ones; the section on the third source audit replaces it in turn. The script ran in two places with identical files. Derivations are in the [new-mine note](../newmine_s20/README.md).
 
 - **Turning gain: right.** 15 t is an inherited judgment, on no page. At 20 passes the outdoor cells support 3.2 t (whole test) to 7.9 t (weekly phase); their daily phase gives about 1. The ranges now use 3.2 and 7.9, and 15 t has its own rows.
 - **Shares 0.50 and 0.55: right, small.** Away from Mount Keith they now keep the 2.5 % grade their sources state. Mount Keith's second reading stays a low grade (1.2 %), inside its published 1-2.5 %.
@@ -175,10 +175,10 @@ A fresh session [audited the figures the revision added](../evidence/verificatio
 
 ## After the red team (2 January 2027)
 
-A fresh AI session was asked to attack the conclusion. Its figures were carried for an hour; the last section and the tables above replace those of the unbuilt mines. Derivations, the case of twice the area and the winter evidence are in the [new-mine note](../newmine_s20/README.md).
+A fresh AI session was asked to attack the conclusion. Its figures were carried for an hour; the section on the third source audit and the tables above replace those of the unbuilt mines. Derivations, the case of twice the area and the winter evidence are in the [new-mine note](../newmine_s20/README.md).
 
 - **Gain from thinner lifts: the attack is right.** The 18,100 t rests on a slide saying that over 80 % of Mount Keith's brucite can react if the deposition rate falls from 50 to 25 cm a year. At the same tonnage that needs about twice the area. These designs rotate lifts on the same area and pay $0.04 a tonne of tailings for it. They now use the deposition note's same-area model, 11,000 t at Mount Keith [D]. Two earlier checks by the second session had passed the old value.
-- **Winter.** The shorter winter is 0.59 (April to October above freezing), not 0.60, at Dumont and Crawford. Passes now follow the season; before, at least 60 % of them were paid for. This favors the longer winter and Turnagain. Weekly churning keeps 0.60.
+- **Winter.** The shorter winter is 0.59 (April to October above freezing), not 0.60, at Dumont and Crawford. Passes now follow the season; before, at least 60 % of them were paid for. This favors the longer winter and Turnagain. Weekly churning kept 0.60 here; the last section moves it.
 - **First plant.** The first-plant figures in ratios.csv use the same lower gain. Floors keep 18,100 t as a best case.
 - **Earlier notes.** [mineral_t3](../mineral_t3/README.md) and [tailings_world_t3](../tailings_world_t3/README.md) still use the old gain, so their tailings figures are too low.
 
@@ -211,4 +211,23 @@ A fresh session [audited the figures behind the red-team section](../evidence/ve
 | Turnagain and Kostanay | 382-883 | 551-1,330 | 952-1,543 | - |
 | V1 / V2 at Mount Keith | 160-229 / 163-181 | 221-323 / 265 | 221-323 / 265 | - |
 
-**Verdict.** No mine, built or planned, passes on any carried reading, at any brucite content. At Dumont thinner lifts no longer pay beside turning at 7.9 t. The closest design remains weekly churning at Dumont, $253 against $202, and it takes the yearly rate of one company's small cells. A pass needs a measured uptake per hectare well above what sources now support.
+**Verdict.** No mine, built or planned, passes on any carried reading, at any brucite content. At Dumont thinner lifts no longer pay beside turning at 7.9 t. The closest design remained weekly churning at Dumont, then at $253 (withdrawn in the last section). A pass needs a measured uptake per hectare well above what sources now support.
+
+## After the second red team (2 January 2027)
+
+A fresh AI session attacked every case within about 35 % of today's cost. Here it challenged weekly churning. **It is right, and $253 at Dumont is withdrawn.** This section replaces every churning figure before it; the turned, thin-layer figures do not change.
+
+**What was wrong.** The expected case drew an extra uptake of 8 / 21 / 40 t of CO2 per hectare a year (low, central, high). The [company's cells](https://fpxnickel.com/blog/2021/06/09/fpx-nickel-reports-expanded-field-tests-demonstrating-the-baptiste-deposit-has-unique-potential-to-become-the-nickel-industrys-first-large-scale-carbon-neutral-operation/), reopened today, give 3.7 kg per m2 a year for churned tailings. That is 37 t *in all*, including what untouched tailings take up [S]. By proportion (5.8 against 2.5 g/kg) the *extra* is 21 t [D]. So 40 t extra is more than the cells took up altogether. The best-supported high value is 28 t, from the [replication note](../replication/tailings/README.md) [D]; `aerate_t3` uses it even for its floor. The draw now runs 8 / 21 / 28. Dumont's churning also moves to the two winters (0.59 and 0.50) that its other rows use.
+
+| (c), dollars a net tonne | Before | Now | 21 t in every draw |
+|---|---:|---:|---:|
+| Dumont (target 202) | 253 | **311-335 (31-33 %)** | 280-301 |
+| Baptiste (175) | 319 | **390 (45 %)** | - |
+| Mount Keith (121) | 225 | **274 (45 %)** | 247 |
+
+- **"If a whole mine could match the cells' yearly rate" did not describe $253.** That rate, held in every draw, costs $280-301 at Dumont. The old draws averaged 23 t.
+- **The low end of 8 t is judged** and pulls the average to 19 t. With 14 / 21 / 28 the figures are those of the last column. Even 28 t in every draw misses: $208-224 at Dumont, $184 at Mount Keith.
+- **Still kind to churning:** 83 days from August to November are taken as a yearly rate; about 31 passes a year at Dumont are priced at $10-80 a hectare, as farm disking, on a rising, soft surface. Dearer passes were not rerun here.
+- If it works, Dumont is $171-185 against $202; counting the road there, $535-597.
+
+**Verdict.** Nothing in this note passes. Weekly churning at Dumont is still its closest design by share of a machine's cost, now at 31-33 %. The script ran twice with identical files ([sensitivity.csv](sensitivity.csv) holds the variants).

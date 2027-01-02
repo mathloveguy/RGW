@@ -18,9 +18,9 @@ design,machine_c0,target20,if_works,if_works_pct,steady_expected,steady_pct,with
 "tilled tailings, thinner lifts, derived pessimistic share 0.25: Kostanay (Zhitikara), Kazakhstan",788,158,607-824,77-105,952-1337,121-170,2001-2812,254-357,846-1189,no,no,no,"1 field test, then 1 operation for 3+ years",0.80,gain per turn and from thinner lifts unmeasured; last known operating 2018
 "V1 mine's own machines at marginal cost, measuring shared: Mount Keith",607,121,136-190,22-31,221-323,36-53,339-496,56-82,5737-8428,no,no,no,as above,0.77,pass price $15-60 and a sharing partner unmeasured
 "V2 thinner lifts only, no turning: Mount Keith",607,121,172,28,265,44,459,76,5114,no,no,no,as above,0.77,all tonnes rest on the unmeasured thinner-lift gain
-"weekly churning: Dumont, Quebec",1010,202,169,17,253,25,433,43,6935,yes,no,no,"cells, 1 field test, 1 operation",0.82,extra uptake measured only in one company's 12 cm cells; mine not built
-"weekly churning: Baptiste, British Columbia",873,175,216,25,319,37,659,75,4048,no,no,no,"cells, 1 field test, 1 operation",0.84,extra uptake measured only in one company's 12 cm cells; mine not built
-"weekly churning: Mount Keith, Western Australia",607,121,149,24,225,37,340,56,9180,no,no,no,"cells, 1 field test, 1 operation",0.77,extra uptake measured only in one company's 12 cm cells; mine idle
+"weekly churning: Dumont, Quebec",1010,202,171-185,17-18,311-335,31-33,535-597,53-59,4726-5577,yes,no,no,"cells, 1 field test, 1 operation",0.82,extra uptake measured only in one company's 12 cm cells; mine not built
+"weekly churning: Baptiste, British Columbia",873,175,216,25,390,45,805,92,3310,no,no,no,"cells, 1 field test, 1 operation",0.84,extra uptake measured only in one company's 12 cm cells; mine not built
+"weekly churning: Mount Keith, Western Australia",607,121,149,24,274,45,414,68,7507,no,no,no,"cells, 1 field test, 1 operation",0.77,extra uptake measured only in one company's 12 cm cells; mine idle
 "air blown through asbestos-residue heap: Thetford Mines, Quebec",1010,202,332,33,388,38,592,59,11846,no,no,no,"2-hole air test, pilot, 1 heap",0.71,air permeability never measured
 "crushed peridotite spread on land: Hajar, Oman",573,115,159,28,254,44,285,50,33929,no,no,no,"plots for 2-3 years, then 1 programme",0.58,share of rock that reacts; no stock of fines found
 "ground steel slag in cooling water: Dangjin, Korea (goes to sea)",969,194,257,26,412-504,42-52,604,62,8585-16309,no,no,no,"outfall test, then 1 outfall",0.96,dissolution in an outfall never measured; idle slag not shown

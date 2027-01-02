@@ -1,163 +1,163 @@
 place,variable,value,steady_expected_with_the_rest_at_optimum
-Iceland,"share of CO2 taken, cells on tower air",0.35,255.9
-Iceland,"share of CO2 taken, cells on tower air",0.4,252.6
-Iceland,"share of CO2 taken, cells on tower air",0.45,249.5
-Iceland,"share of CO2 taken, cells on tower air",0.47,248.3
-Iceland,"air speed, tower cells, m/s",0.6,256.2
-Iceland,"air speed, tower cells, m/s",0.7,253.3
-Iceland,"air speed, tower cells, m/s",0.8,251.3
-Iceland,"air speed, tower cells, m/s",0.9,249.9
-Iceland,"air speed, tower cells, m/s",1.0,249
-Iceland,"air speed, tower cells, m/s",1.1,248.4
-Iceland,"air speed, tower cells, m/s",1.2,248.1
-Iceland,"air speed, tower cells, m/s",1.3,248.1
-Iceland,"air speed, tower cells, m/s",1.4,248.3
-Iceland,"air speed, tower cells, m/s",1.5,248.8
-Iceland,"air speed, tower cells, m/s",1.6,249.5
-Iceland,"air speed, tower cells, m/s",1.8,251.6
-Iceland,"air speed, tower cells, m/s",2.0,254.6
-Iceland,"share of CO2 taken, outdoor cells",0.35,251.5
-Iceland,"share of CO2 taken, outdoor cells",0.4,249.6
-Iceland,"share of CO2 taken, outdoor cells",0.45,248.3
-Iceland,"share of CO2 taken, outdoor cells",0.47,248
-Iceland,"air speed, outdoor cells, m/s",0.6,255.2
-Iceland,"air speed, outdoor cells, m/s",0.7,252.5
-Iceland,"air speed, outdoor cells, m/s",0.8,250.7
-Iceland,"air speed, outdoor cells, m/s",0.9,249.5
-Iceland,"air speed, outdoor cells, m/s",1.0,248.7
-Iceland,"air speed, outdoor cells, m/s",1.1,248.3
-Iceland,"air speed, outdoor cells, m/s",1.2,248.3
-Iceland,"air speed, outdoor cells, m/s",1.3,248.6
-Iceland,"air speed, outdoor cells, m/s",1.4,249.2
-Iceland,"air speed, outdoor cells, m/s",1.5,250.1
-Iceland,"air speed, outdoor cells, m/s",1.6,251.2
-Iceland,"air speed, outdoor cells, m/s",1.8,254.3
-Iceland,"air speed, outdoor cells, m/s",2.0,258.6
-Iceland,"unit size, Mt/y",0.1,269.8
-Iceland,"unit size, Mt/y",0.15,260.7
-Iceland,"unit size, Mt/y",0.2,255.6
-Iceland,"unit size, Mt/y",0.25,252.2
-Iceland,"unit size, Mt/y",0.28,250.7
-Iceland,"unit size, Mt/y",0.3,249.8
-Iceland,"unit size, Mt/y",0.32,249
-Iceland,"unit size, Mt/y",0.34,248.3
-Iceland,"unit size, Mt/y",0.4,250.9
-Iceland,"unit size, Mt/y",0.45,252.4
-Iceland,"unit size, Mt/y",0.5,253.7
-Iceland,"unit size, Mt/y",0.6,255.5
-Iceland,"unit size, Mt/y",0.7,256.9
-Iceland,"unit size, Mt/y",0.8,257.9
-Iceland,"unit size, Mt/y",1.0,259.4
-Iceland,spare packed cells,-0.1,260.1
-Iceland,spare packed cells,-0.05,254.9
-Iceland,spare packed cells,0.0,250.7
-Iceland,spare packed cells,0.05,248.7
-Iceland,spare packed cells,0.1,248.3
-Iceland,spare packed cells,0.15,249.2
-Iceland,spare packed cells,0.2,250.7
-Iceland,spare packed cells,0.3,255.2
-Iceland,"dissolving pressure, bar",21.0,255.3
-Iceland,"dissolving pressure, bar",25.0,252.4
-Iceland,"dissolving pressure, bar",30.0,250
-Iceland,"dissolving pressure, bar",35.0,248.3
-Iceland,"rich-lean exchanger approach, K",5.0,248.9
-Iceland,"rich-lean exchanger approach, K",6.0,248.3
-Iceland,"rich-lean exchanger approach, K",7.0,248.1
-Iceland,"rich-lean exchanger approach, K",8.0,248.1
-Iceland,"rich-lean exchanger approach, K",10.0,248.3
-Iceland,"rich-lean exchanger approach, K",12.0,248.9
-Iceland,"rich-lean exchanger approach, K",15.0,250
-Iceland,"rich-lean exchanger approach, K",20.0,252.2
-Iceland,"stripper temperature, C",100.0,249.6
-Iceland,"stripper temperature, C",105.0,248.8
-Iceland,"stripper temperature, C",110.0,248.3
-Iceland,"stripper temperature, C",115.0,248.4
-Iceland,"stripper temperature, C",120.0,249
-Iceland,"stripper temperature, C",125.0,250.7
-Iceland,share of stripper steam recompressed on power,0.0,248.3
-Iceland,share of stripper steam recompressed on power,0.25,252.6
-Iceland,share of stripper steam recompressed on power,0.5,255.3
-Iceland,share of stripper steam recompressed on power,1.0,259.5
-Iceland,"spared pumps, exchangers, compressor (1 yes)",0,249.2
-Iceland,"spared pumps, exchangers, compressor (1 yes)",1,248.3
-Kenya,"share of CO2 taken, cells on tower air",0.35,323.8
-Kenya,"share of CO2 taken, cells on tower air",0.4,318.9
-Kenya,"share of CO2 taken, cells on tower air",0.45,314.3
-Kenya,"share of CO2 taken, cells on tower air",0.47,312.6
-Kenya,"air speed, tower cells, m/s",0.6,321
-Kenya,"air speed, tower cells, m/s",0.7,317.1
-Kenya,"air speed, tower cells, m/s",0.8,314.6
-Kenya,"air speed, tower cells, m/s",0.9,313.2
-Kenya,"air speed, tower cells, m/s",1.0,312.6
-Kenya,"air speed, tower cells, m/s",1.1,312.7
-Kenya,"air speed, tower cells, m/s",1.2,313.5
-Kenya,"air speed, tower cells, m/s",1.3,315
-Kenya,"air speed, tower cells, m/s",1.4,317
-Kenya,"air speed, tower cells, m/s",1.5,319.6
-Kenya,"air speed, tower cells, m/s",1.6,322.9
-Kenya,"air speed, tower cells, m/s",1.8,331.2
-Kenya,"air speed, tower cells, m/s",2.0,342.3
-Kenya,"share of CO2 taken, outdoor cells",0.35,318.7
-Kenya,"share of CO2 taken, outdoor cells",0.4,315.6
-Kenya,"share of CO2 taken, outdoor cells",0.45,313.3
-Kenya,"share of CO2 taken, outdoor cells",0.47,312.6
-Kenya,"air speed, outdoor cells, m/s",0.6,316.1
-Kenya,"air speed, outdoor cells, m/s",0.7,314.5
-Kenya,"air speed, outdoor cells, m/s",0.8,313.5
-Kenya,"air speed, outdoor cells, m/s",0.9,312.9
-Kenya,"air speed, outdoor cells, m/s",1.0,312.6
-Kenya,"air speed, outdoor cells, m/s",1.1,312.6
-Kenya,"air speed, outdoor cells, m/s",1.2,312.8
-Kenya,"air speed, outdoor cells, m/s",1.3,313.2
-Kenya,"air speed, outdoor cells, m/s",1.4,313.9
-Kenya,"air speed, outdoor cells, m/s",1.5,314.8
-Kenya,"air speed, outdoor cells, m/s",1.6,315.9
-Kenya,"air speed, outdoor cells, m/s",1.8,318.7
-Kenya,"air speed, outdoor cells, m/s",2.0,322.5
-Kenya,"unit size, Mt/y",0.1,327.4
-Kenya,"unit size, Mt/y",0.15,321.1
-Kenya,"unit size, Mt/y",0.2,317.4
-Kenya,"unit size, Mt/y",0.25,314.9
-Kenya,"unit size, Mt/y",0.28,313.8
-Kenya,"unit size, Mt/y",0.3,313.2
-Kenya,"unit size, Mt/y",0.32,312.6
-Kenya,"unit size, Mt/y",0.34,313.5
-Kenya,"unit size, Mt/y",0.4,315.6
-Kenya,"unit size, Mt/y",0.45,316.9
-Kenya,"unit size, Mt/y",0.5,317.9
-Kenya,"unit size, Mt/y",0.6,319.4
-Kenya,"unit size, Mt/y",0.7,320.5
-Kenya,"unit size, Mt/y",0.8,321.2
-Kenya,"unit size, Mt/y",1.0,322.3
-Kenya,spare packed cells,-0.1,325.4
-Kenya,spare packed cells,-0.05,319.9
-Kenya,spare packed cells,0.0,315.3
-Kenya,spare packed cells,0.05,313.1
-Kenya,spare packed cells,0.1,312.6
-Kenya,spare packed cells,0.15,313.2
-Kenya,spare packed cells,0.2,314.6
-Kenya,spare packed cells,0.3,318.9
-Kenya,"dissolving pressure, bar",21.0,325.2
-Kenya,"dissolving pressure, bar",25.0,319.9
-Kenya,"dissolving pressure, bar",30.0,315.5
-Kenya,"dissolving pressure, bar",35.0,312.6
-Kenya,"rich-lean exchanger approach, K",5.0,313.3
-Kenya,"rich-lean exchanger approach, K",6.0,312.8
-Kenya,"rich-lean exchanger approach, K",7.0,312.6
-Kenya,"rich-lean exchanger approach, K",8.0,312.6
-Kenya,"rich-lean exchanger approach, K",10.0,313.1
-Kenya,"rich-lean exchanger approach, K",12.0,313.9
-Kenya,"rich-lean exchanger approach, K",15.0,315.3
-Kenya,"rich-lean exchanger approach, K",20.0,318.2
-Kenya,"stripper temperature, C",100.0,313.4
-Kenya,"stripper temperature, C",105.0,312.7
-Kenya,"stripper temperature, C",110.0,312.6
-Kenya,"stripper temperature, C",115.0,313.1
-Kenya,"stripper temperature, C",120.0,314.4
-Kenya,"stripper temperature, C",125.0,317
-Kenya,share of stripper steam recompressed on power,0.0,312.6
-Kenya,share of stripper steam recompressed on power,0.25,326.6
-Kenya,share of stripper steam recompressed on power,0.5,339.2
-Kenya,share of stripper steam recompressed on power,1.0,367.3
-Kenya,"spared pumps, exchangers, compressor (1 yes)",0,312.7
-Kenya,"spared pumps, exchangers, compressor (1 yes)",1,312.6
+Iceland,"share of CO2 taken, cells on tower air",0.35,280.6
+Iceland,"share of CO2 taken, cells on tower air",0.4,279.1
+Iceland,"share of CO2 taken, cells on tower air",0.45,277.7
+Iceland,"share of CO2 taken, cells on tower air",0.47,277.2
+Iceland,"air speed, tower cells, m/s",0.6,281.2
+Iceland,"air speed, tower cells, m/s",0.7,279.8
+Iceland,"air speed, tower cells, m/s",0.8,278.8
+Iceland,"air speed, tower cells, m/s",0.9,278.1
+Iceland,"air speed, tower cells, m/s",1.0,277.6
+Iceland,"air speed, tower cells, m/s",1.1,277.3
+Iceland,"air speed, tower cells, m/s",1.2,277.2
+Iceland,"air speed, tower cells, m/s",1.3,277.1
+Iceland,"air speed, tower cells, m/s",1.4,277.2
+Iceland,"air speed, tower cells, m/s",1.5,277.4
+Iceland,"air speed, tower cells, m/s",1.6,277.7
+Iceland,"air speed, tower cells, m/s",1.8,278.6
+Iceland,"air speed, tower cells, m/s",2.0,279.9
+Iceland,"share of CO2 taken, outdoor cells",0.35,283.3
+Iceland,"share of CO2 taken, outdoor cells",0.4,279.9
+Iceland,"share of CO2 taken, outdoor cells",0.45,277.8
+Iceland,"share of CO2 taken, outdoor cells",0.47,277.2
+Iceland,"air speed, outdoor cells, m/s",0.6,290.1
+Iceland,"air speed, outdoor cells, m/s",0.7,285.2
+Iceland,"air speed, outdoor cells, m/s",0.8,281.8
+Iceland,"air speed, outdoor cells, m/s",0.9,279.5
+Iceland,"air speed, outdoor cells, m/s",1.0,278.1
+Iceland,"air speed, outdoor cells, m/s",1.1,277.3
+Iceland,"air speed, outdoor cells, m/s",1.2,277.2
+Iceland,"air speed, outdoor cells, m/s",1.3,277.6
+Iceland,"air speed, outdoor cells, m/s",1.4,278.6
+Iceland,"air speed, outdoor cells, m/s",1.5,280.1
+Iceland,"air speed, outdoor cells, m/s",1.6,282
+Iceland,"air speed, outdoor cells, m/s",1.8,287.4
+Iceland,"air speed, outdoor cells, m/s",2.0,294.9
+Iceland,"unit size, Mt/y",0.1,299.6
+Iceland,"unit size, Mt/y",0.15,290.1
+Iceland,"unit size, Mt/y",0.2,284.7
+Iceland,"unit size, Mt/y",0.25,281.2
+Iceland,"unit size, Mt/y",0.28,279.6
+Iceland,"unit size, Mt/y",0.3,278.7
+Iceland,"unit size, Mt/y",0.32,277.9
+Iceland,"unit size, Mt/y",0.34,277.2
+Iceland,"unit size, Mt/y",0.4,277.2
+Iceland,"unit size, Mt/y",0.45,277.2
+Iceland,"unit size, Mt/y",0.5,277.1
+Iceland,"unit size, Mt/y",0.6,277.1
+Iceland,"unit size, Mt/y",0.7,277
+Iceland,"unit size, Mt/y",0.8,277
+Iceland,"unit size, Mt/y",1.0,277
+Iceland,spare packed cells,-0.1,289.2
+Iceland,spare packed cells,-0.05,283.7
+Iceland,spare packed cells,0.0,279.3
+Iceland,spare packed cells,0.05,277.3
+Iceland,spare packed cells,0.1,277.2
+Iceland,spare packed cells,0.15,278.4
+Iceland,spare packed cells,0.2,280.4
+Iceland,spare packed cells,0.3,286
+Iceland,"dissolving pressure, bar",21.0,284.2
+Iceland,"dissolving pressure, bar",25.0,281.3
+Iceland,"dissolving pressure, bar",30.0,278.9
+Iceland,"dissolving pressure, bar",35.0,277.2
+Iceland,"rich-lean exchanger approach, K",5.0,278.2
+Iceland,"rich-lean exchanger approach, K",6.0,277.5
+Iceland,"rich-lean exchanger approach, K",7.0,277.1
+Iceland,"rich-lean exchanger approach, K",8.0,277
+Iceland,"rich-lean exchanger approach, K",10.0,277.2
+Iceland,"rich-lean exchanger approach, K",12.0,277.7
+Iceland,"rich-lean exchanger approach, K",15.0,278.8
+Iceland,"rich-lean exchanger approach, K",20.0,281
+Iceland,"stripper temperature, C",100.0,277.8
+Iceland,"stripper temperature, C",105.0,277.4
+Iceland,"stripper temperature, C",110.0,277.2
+Iceland,"stripper temperature, C",115.0,277.5
+Iceland,"stripper temperature, C",120.0,278.4
+Iceland,"stripper temperature, C",125.0,280.3
+Iceland,share of stripper steam recompressed on power,0.0,277.2
+Iceland,share of stripper steam recompressed on power,0.25,280
+Iceland,share of stripper steam recompressed on power,0.5,281.4
+Iceland,share of stripper steam recompressed on power,1.0,282.8
+Iceland,"spared pumps, exchangers, compressor (1 yes)",0,278
+Iceland,"spared pumps, exchangers, compressor (1 yes)",1,277.2
+Kenya,"share of CO2 taken, cells on tower air",0.35,337.5
+Kenya,"share of CO2 taken, cells on tower air",0.4,335.8
+Kenya,"share of CO2 taken, cells on tower air",0.45,334.1
+Kenya,"share of CO2 taken, cells on tower air",0.47,333.5
+Kenya,"air speed, tower cells, m/s",0.6,337.2
+Kenya,"air speed, tower cells, m/s",0.7,335.6
+Kenya,"air speed, tower cells, m/s",0.8,334.5
+Kenya,"air speed, tower cells, m/s",0.9,333.9
+Kenya,"air speed, tower cells, m/s",1.0,333.6
+Kenya,"air speed, tower cells, m/s",1.1,333.5
+Kenya,"air speed, tower cells, m/s",1.2,333.7
+Kenya,"air speed, tower cells, m/s",1.3,334.2
+Kenya,"air speed, tower cells, m/s",1.4,334.8
+Kenya,"air speed, tower cells, m/s",1.5,335.7
+Kenya,"air speed, tower cells, m/s",1.6,336.8
+Kenya,"air speed, tower cells, m/s",1.8,339.7
+Kenya,"air speed, tower cells, m/s",2.0,343.4
+Kenya,"share of CO2 taken, outdoor cells",0.35,351.8
+Kenya,"share of CO2 taken, outdoor cells",0.4,342.5
+Kenya,"share of CO2 taken, outdoor cells",0.45,335.7
+Kenya,"share of CO2 taken, outdoor cells",0.47,333.5
+Kenya,"air speed, outdoor cells, m/s",0.6,346.2
+Kenya,"air speed, outdoor cells, m/s",0.7,340.9
+Kenya,"air speed, outdoor cells, m/s",0.8,337.4
+Kenya,"air speed, outdoor cells, m/s",0.9,335.2
+Kenya,"air speed, outdoor cells, m/s",1.0,333.9
+Kenya,"air speed, outdoor cells, m/s",1.1,333.5
+Kenya,"air speed, outdoor cells, m/s",1.2,333.9
+Kenya,"air speed, outdoor cells, m/s",1.3,334.9
+Kenya,"air speed, outdoor cells, m/s",1.4,336.6
+Kenya,"air speed, outdoor cells, m/s",1.5,338.9
+Kenya,"air speed, outdoor cells, m/s",1.6,341.8
+Kenya,"air speed, outdoor cells, m/s",1.8,349.7
+Kenya,"air speed, outdoor cells, m/s",2.0,360.2
+Kenya,"unit size, Mt/y",0.1,348.5
+Kenya,"unit size, Mt/y",0.15,342
+Kenya,"unit size, Mt/y",0.2,338.3
+Kenya,"unit size, Mt/y",0.25,335.9
+Kenya,"unit size, Mt/y",0.28,334.7
+Kenya,"unit size, Mt/y",0.3,334.1
+Kenya,"unit size, Mt/y",0.32,333.5
+Kenya,"unit size, Mt/y",0.34,334.2
+Kenya,"unit size, Mt/y",0.4,335.6
+Kenya,"unit size, Mt/y",0.45,336.5
+Kenya,"unit size, Mt/y",0.5,337.2
+Kenya,"unit size, Mt/y",0.6,338.3
+Kenya,"unit size, Mt/y",0.7,339
+Kenya,"unit size, Mt/y",0.8,339.6
+Kenya,"unit size, Mt/y",1.0,340.4
+Kenya,spare packed cells,-0.1,345.9
+Kenya,spare packed cells,-0.05,340.4
+Kenya,spare packed cells,0.0,335.9
+Kenya,spare packed cells,0.05,333.8
+Kenya,spare packed cells,0.1,333.5
+Kenya,spare packed cells,0.15,334.5
+Kenya,spare packed cells,0.2,336.2
+Kenya,spare packed cells,0.3,341.1
+Kenya,"dissolving pressure, bar",21.0,347
+Kenya,"dissolving pressure, bar",25.0,341.3
+Kenya,"dissolving pressure, bar",30.0,336.6
+Kenya,"dissolving pressure, bar",35.0,333.5
+Kenya,"rich-lean exchanger approach, K",5.0,334.3
+Kenya,"rich-lean exchanger approach, K",6.0,333.6
+Kenya,"rich-lean exchanger approach, K",7.0,333.3
+Kenya,"rich-lean exchanger approach, K",8.0,333.2
+Kenya,"rich-lean exchanger approach, K",10.0,333.5
+Kenya,"rich-lean exchanger approach, K",12.0,334.2
+Kenya,"rich-lean exchanger approach, K",15.0,335.5
+Kenya,"rich-lean exchanger approach, K",20.0,338.1
+Kenya,"stripper temperature, C",100.0,333.5
+Kenya,"stripper temperature, C",105.0,333.8
+Kenya,"stripper temperature, C",110.0,334.6
+Kenya,"stripper temperature, C",115.0,336
+Kenya,"stripper temperature, C",120.0,338.3
+Kenya,"stripper temperature, C",125.0,341.8
+Kenya,share of stripper steam recompressed on power,0.0,333.5
+Kenya,share of stripper steam recompressed on power,0.25,348.9
+Kenya,share of stripper steam recompressed on power,0.5,362.7
+Kenya,share of stripper steam recompressed on power,1.0,392.4
+Kenya,"spared pumps, exchangers, compressor (1 yes)",0,333.5
+Kenya,"spared pumps, exchangers, compressor (1 yes)",1,334.1

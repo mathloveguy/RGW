@@ -1,0 +1,13 @@
+item,value
+floor,105
+if it works,403
+steady expected,651
+p10,511
+p90,864
+share of draws at target,0
+expected with the road,1200
+chance this state is never reached,0.775
+"first plant, if it works",1030
+"first plant, expected",2260
+"steady expected, shipped abroad",757
+"miss, $",457

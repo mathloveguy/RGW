@@ -1,5 +1,7 @@
 # Korea: can a stable-state expected cost come within 20 % of today's?
 
+> **Later finding (2 January 2027):** the "26-38 %" quoted below for the best mature machines elsewhere is superseded: the Icelandic and Kenyan designs are now at 30-38 % of their own current cost ([sixth design](../iceland6_s20/README.md)). The statement that none is within 20 % stands.
+
 AI model results from desk work, 2 January 2027; nothing measured; nobody contacted; no expert review; checked and corrected by a second AI session (last section). Every design is a **paper case**.
 
 **No examined design passes. The target is $194 a net tonne (20 % of today's $969). The best stable-state expected cost of an air-capture machine is $506 (52 %), a 5 Mt hydroxide and gas-kiln complex on a shared Korean offshore store that does not exist ($607, 63 %, at the storage price korea_t3 used); even with storage free it is $410. Steel slag in the Dangjin power-station outfall, re-read for a stable state, is $412 (42 %), and $257 (26 %) even if it works: no pass either.**

@@ -1,0 +1,28 @@
+DESIGN AND EXPECTATION, written before the script existed (2 January 2027)
+Before this file only these sums had been made by hand: air per tonne, heat to cool it, LNG cold per tonne, one pebble bed, and a
+head estimate of the total.
+
+PLANT. Near-cryogenic capture at the Incheon LNG terminal (second site: Pyeongtaek), CO2 to the shared Korean offshore store of
+korea_s20 (does not exist). One train: outside air -> passive drying wheel driven by the dry air coming back -> pebble-bed
+regenerators that hand the cold of the leaving air to the entering air -> zeolite 13X at -78 C, cold topped up by LNG through an
+intermediate loop -> back through regenerator and wheel. Release by vacuum and mild heat from sea water. No amine, no bought heat.
+CHOICES MADE TO BE CHEAP: pebble beds, not aluminium plates (plates at 3 K come to about 55 m2 per yearly tonne); the drying wheel, because
+condensing summer moisture on LNG would use several times more LNG; the plant sized to the worst month of send-out, so that it runs full
+all year; LNG cold free in (b); no heat bill.
+RULES: storage, power price, grid carbon, monitoring, land, output, upkeep and plant-cost spread exactly as korea_s20 (through korea_t3).
+CENTRAL CAPITAL [A], $ per yearly gross tonne: zeolite contactor with fans 400, vacuum 200, CO2 compression and rest 153 (korea_t3),
+pebble beds 450 per m3 with a quarter spare for defrosting, drying wheel 0.7 per m3/h, LNG loop 100.
+EXPECTED RESULT: a miss. (b) about 400-460, (c) about 550-620, near the amine modules of korea_s20 (470 / 630) and above the rough
+triage (286 with a free exchanger). Most of the gap: plant capital with upkeep, then power. LNG use about 27 t per t of CO2, against the 5-7
+that the published world potential implies, so well under 1 Mt a year for all Korea.
+WOULD CHANGE MY MIND: a (c) with exchanger, drying and LNG loop all free that is below 194.
+
+CHANGES AFTER THE FIRST RESULT
+1. First run: floor 114, (b) 446, (c) 714, (d) 1,310, with beds 1.2 m deep at 0.25 m/s. Two design changes followed.
+   - LNG loop cost made proportional to the LNG used (it was fixed), because a shallower bed needs more LNG. RAISES cost for shallow beds.
+   - Bed speed and depth are now chosen by the script (cheapest case, cold at its mean price $0.65 a tonne of LNG, beds no shallower than
+     0.6 m because shallower ones must switch every few minutes). LOWERS cost. No input value was changed.
+2. Two tests added: only korea_s20's own risks left in (this note's judged inputs pinned at their central values), and nuclear-cost power.
+3. The expectation was wrong in one respect: (c) came out above the 550-620 expected. The wide, right-skewed ranges of untried equipment
+   are the cause. They were kept, and the narrower reading is given beside them.
+4. Two readings of the published $68.2 added (only korea_s20's risks; land inside). They came out just under the target and are reported.

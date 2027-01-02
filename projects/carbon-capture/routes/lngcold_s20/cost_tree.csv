@@ -1,0 +1,23 @@
+line,may_cost_at_20pct,floor,if_it_works,steady_expected
+plant capital (incl. closed plants),60,39.1,143,255
+"upkeep, labor, land",25,16.6,80.7,141
+heat or cold,20,0,0,32.8
+electricity,45,16,102,127
+zeolite,15,1.05,4.71,8.7
+storage and transport,25,31.6,70.7,82.6
+monitoring,4,1,2.7,3.07
+total,194,105,403,651
+detail: zeolite contactor and vacuum,,20.6,65.5,114
+detail: pebble beds,,6.08,29.6,51.7
+detail: drying wheel,,4.37,16.6,30.2
+detail: LNG loop,,2.92,14.2,26
+detail: compression and rest of plant,,5.15,16.7,23.1
+detail: failed or closed plants,,0,0,10.5
+"detail: upkeep, labor, tax",,13.1,62.4,112
+detail: land,,3.44,18.3,29.3
+detail: fan power,,9.05,60.9,75.1
+"detail: vacuum, compression and other power",,6.91,40.7,52.2
+detail: zeolite,,1.05,4.71,8.7
+detail: payment for cold,,0,0,32.8
+detail: storage and transport,,31.6,70.7,82.6
+detail: monitoring,,1,2.7,3.07

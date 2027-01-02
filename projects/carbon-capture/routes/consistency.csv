@@ -897,3 +897,35 @@ Sixth against fourth Icelandic design (d) Kenya,USD/net t,iceland6_s20,418,icela
 "Packed surface sizing, iceland2_s20",text,iceland4_s20,1.33 times surface charged,iceland2_s20,307 (not re-run; a few per cent low),307,iceland4_s20,differ-explained,iceland4_s20 packing correction; verdict a miss either way
 "Packed surface sizing, iceland3_s20",text,iceland4_s20,1.33 times surface charged,iceland3_s20,264 / 321 (not re-run; a few per cent low),264 / 321,iceland4_s20,differ-explained,iceland4_s20 packing correction; verdict a miss either way
 "Packed surface sizing, towers_s20",text,iceland4_s20,1.33 times surface charged,towers_s20,458 / 358 / 643 (not re-run; a few per cent low),458 / 358 / 643,iceland4_s20,differ-explained,iceland4_s20 packing correction; verdict a miss either way
+"Fourth Icelandic design (b) Iceland, after second red team",USD/net t,iceland4_s20,171,iceland4_s20 after red team,154,171,iceland4_s20,stale,"returned heat, tower air, 30 plants"
+"Fourth Icelandic design (c) Iceland, after second red team",USD/net t,iceland4_s20,281,iceland4_s20 after red team,253,281,iceland4_s20,stale,"returned heat, tower air, 30 plants"
+"Fourth Icelandic design (d) Iceland, after second red team",USD/net t,iceland4_s20,339,iceland4_s20 after red team,328,339,iceland4_s20,stale,same
+"Fourth Icelandic design (b) Kenya, after second red team",USD/net t,iceland4_s20,214,iceland4_s20 after red team,201,214,iceland4_s20,stale,same
+"Fourth Icelandic design (c) Kenya, after second red team",USD/net t,iceland4_s20,345,iceland4_s20 after red team,324,345,iceland4_s20,stale,same
+"Fourth Icelandic design (d) Kenya, after second red team",USD/net t,iceland4_s20,430,iceland4_s20 after red team,422,430,iceland4_s20,stale,same
+"Sixth Icelandic design (b) Iceland, after second red team",USD/net t,iceland6_s20,174,iceland6_s20 after red team,157,174,iceland6_s20,stale,same; larger units barred
+"Sixth Icelandic design (c) Iceland, after second red team",USD/net t,iceland6_s20,277,iceland6_s20 after red team,248,277,iceland6_s20,stale,same
+"Sixth Icelandic design (d) Iceland, after second red team",USD/net t,iceland6_s20,338,iceland6_s20 after red team,326,338,iceland6_s20,stale,same
+"Sixth Icelandic design (b) Kenya, after second red team",USD/net t,iceland6_s20,207,iceland6_s20 after red team,198,207,iceland6_s20,stale,same
+"Sixth Icelandic design (c) Kenya, after second red team",USD/net t,iceland6_s20,333,iceland6_s20 after red team,312,333,iceland6_s20,stale,same
+"Sixth Icelandic design (d) Kenya, after second red team",USD/net t,iceland6_s20,426,iceland6_s20 after red team,418,426,iceland6_s20,stale,same
+"Dumont weekly churning (c), after second red team",USD/net t,mineral_s20,311-335,mineral_s20 after red team,253,311-335,mineral_s20,stale,extra uptake capped at 28 t; two winters
+"Mount Keith weekly churning (c), after second red team",USD/net t,mineral_s20,274,mineral_s20 after red team,225,274,mineral_s20,stale,extra uptake capped at 28 t
+"Baptiste weekly churning (c), after second red team",USD/net t,mineral_s20,390,mineral_s20 after red team,319,390,mineral_s20,stale,extra uptake capped at 28 t
+"Sixth against fourth Icelandic design (c), after second red team",USD/net t,iceland6_s20,277,iceland4_s20,281,277 (closest),iceland6_s20,differ-explained,iceland6_s20: same plant with design variables re-chosen
+"Dumont churning (c), standing note",USD/net t,mineral_s20,311-335,standing_s20,227,311-335,mineral_s20,stale,second red team
+"Mount Keith churning (c), standing note",USD/net t,mineral_s20,274,standing_s20,204,274,mineral_s20,stale,standing_s20 uses a 415 machine basis; churning superseded
+"Dumont churning (c), newmine note",USD/net t,mineral_s20,311-335,newmine_s20,311-335,311-335,mineral_s20,agree,carried in newmine_s20
+Kosovo ash (c),USD/net t,standing_s20,366,standing_s20 table,196,366,standing_s20,stale,draws centred on the measured value; quitting rule removed
+Kosovo ash (d),USD/net t,standing_s20,454,standing_s20 table,273,454,standing_s20,stale,same
+"LNG cold (c), this note's inputs against the published-model lines",USD/net t,lngcold_s20,651,lngcold_s20 published-model rows,310-373,651 (target figure),lngcold_s20,differ-explained,lngcold_s20: different cost lines; compressor capital uncharged on the model's
+LNG cold (c) on the published model's lines,USD/net t,lngcold_s20,310-373,lngcold_s20 withdrawn row,256-304,310-373,lngcold_s20,stale,rows omitting compression energy and upkeep removed
+LNG cold (b) on the published model's lines,USD/net t,lngcold_s20,241,lngcold_s20 withdrawn row,201,241,lngcold_s20,stale,same
+LNG cold machine cost used,USD/net t,lngcold_s20,969,baseline_t3 common_c0,969,969,lngcold_s20,agree,target 194
+LNG cold (c) against korea_s20 best machine,USD/net t,lngcold_s20,651,korea_s20,506,506 (korea_s20),lngcold_s20,differ-explained,different design; both miss 194
+"Best mature machines elsewhere, share of own cost",%,iceland6_s20,30-38,korea_s20,26-38,30-38,iceland6_s20,stale,dated line in korea_s20
+"Uncorrected lines carried, iceland_s20",text,iceland4_s20,corrected,iceland_s20,"280 / 340 (not re-run, too low)",280 / 340,iceland4_s20,differ-explained,second red team; dated line in the note; miss either way
+"Uncorrected lines carried, iceland2_s20",text,iceland4_s20,corrected,iceland2_s20,"307 (not re-run, too low)",307,iceland4_s20,differ-explained,second red team; dated line in the note; miss either way
+"Uncorrected lines carried, iceland3_s20",text,iceland4_s20,corrected,iceland3_s20,"264 / 321 (not re-run, too low)",264 / 321,iceland4_s20,differ-explained,second red team; dated line in the note; miss either way
+"Uncorrected lines carried, iceland5_s20",text,iceland4_s20,corrected,iceland5_s20,"314 / 1,020 (not re-run, too low)","314 / 1,020",iceland4_s20,differ-explained,second red team; dated line in the note; miss either way
+"Uncorrected lines carried, towers_s20",text,iceland4_s20,corrected,towers_s20,"458 / 358 / 643 (not re-run, too low)",458 / 358 / 643,iceland4_s20,differ-explained,second red team; dated line in the note; miss either way

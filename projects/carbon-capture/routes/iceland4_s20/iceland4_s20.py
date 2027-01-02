@@ -9,7 +9,7 @@ os.environ["ROUTES"] = ROUTES
 ns = {"__name__": "sibling", "__file__": os.path.join(ROUTES, "iceland3_s20", "iceland3_s20.py")}
 exec(compile(open(ns["__file__"], encoding="utf-8").read(), "iceland3_s20", "exec"), ns)          # main() is not run; no file is written
 B = ns["B"]; sig, ANN, Q, KEYS, C0, FALL, N, T = (B[k] for k in ("sig", "ANN", "Q", "KEYS", "C0", "FALL", "N", "tri_arr"))
-SITES = ("Iceland", "Kenya"); IX = {k: i for i, k in enumerate(KEYS)}; STABLE = 100
+SITES = ("Iceland", "Kenya"); IX = {k: i for i, k in enumerate(KEYS)}; STABLE = 30      # second red team: a count nearer to what geothermal stations could host (100 before)
 def write(name, header, rows):
     with open(os.path.join(HERE, name), "w", newline="") as f:
         w = csv.writer(f, lineterminator="\n"); w.writerow(header); w.writerows(rows)
@@ -20,7 +20,9 @@ TAGS = dict(gly_kg="[A]; no loss per tonne found", gly_usd="[D] on [S] glycine 1
             rel_spared="[A]; a spared amine unit (Quest) reports about 98 % [U]", uptake="[A]", ret="[A]; share of the boiled-off steam the heating plant takes over the year", retval="[A]; worth of that heat against steam", ice="[A]; output of the outdoor half, Iceland only", brine_usd="[A]", well_musd="[A]", well_kgs="[S] Hellisheidi draft permit: 46 a well at one site, 132 at another; low end [A]", field="[A]", credit="[A]; Orca audit stored 241.47 of 241.64 t captured [S, sibling]")
 SPARE, SPARED, AREA, RECL, EXCH, METER = .25, .15, .20, 8., 15., .5        # [A]
 GLY_HEAT = tuple(x * 4. / 2.8 for x in (2., 2.8, 6.))         # after the source audit: glycinate release heat without catalyst, MWh/t, centred on 4.0 [A], one laboratory source
-SOLID = 1.44                                                              # MWh/t: reaction 3.68 + solution 1.5 GJ, measured in a calorimeter for 3 M sarcosinate [U]; never returned
+SOLID = 1.44 * 4. / 2.8      # scaled with the release heat, which was raised from 2.8 to 4.0 (1.44 before the second red team)
+DH_SHARE = .5                # share of fields with a district-heating customer for the returned heat [A]
+#                                                             # MWh/t: reaction 3.68 + solution 1.5 GJ, measured in a calorimeter for 3 M sarcosinate [U]; never returned
 BAR, KG_GATE, Q_GATE, SITE_GATE, MISREAD, FIELD_TEST = 35., 10., 4.5, 1.2, .15, 3e6 / .70     # [A]
 SIZE3 = ns["SIZE"]; SIZE4 = {"Iceland": .17, "Kenya": .16}; SIZES = {"Iceland": .34, "Kenya": .32}; COLD = {"Iceland": 2.07, "Kenya": 1.}; FAN = 135.; SPARE_MAX = .40; PILOT = 100e6
 DEARER = 1 + .25 * math.log(BAR / 21) / math.log(110 / 21)                 # compressor price: 21 bar was 75 % of a 110 bar machine [D on A]
@@ -30,7 +32,7 @@ CPLUS = 8.314 * 300 * math.log(BAR / 21) / .044 / 3600 / .72              # extr
 rng = random.Random(B["SEED"] + 4); Z = [tuple(rng.random() for _ in range(15)) for _ in range(N)]
 inv = {k: T(v) for k, v in NEW.items()}; STEPS = "GOHWMPSE"; DESIGN = {"Iceland": "GOHWPS", "Kenya": "GOHWPS"}      # checker: meters (M) and station power (E) taken out; they are tests
 AUTHOR = dict(steps=STEPS, spare=None, sg=1.2, gate=True, clogcut=True, depl=1.)          # the author's published design
-BUS = {"Iceland": (22., 35., 58.), "Kenya": (60., 73., 100.)}; WIRE = 9.; TOWER = {"Iceland": .17, "Kenya": .22}
+BUS = {"Iceland": (22., 35., 58.), "Kenya": (60., 73., 100.)}; WIRE = 9.; TOWER = {"Iceland": .17 * 125 / 303, "Kenya": .22 / 3}   # tower air of an average station, not the largest: Iceland's six main ones average 125 MW; Olkaria has three
 
 # the wet surface comes from an uptake per square metre at the CO2 content of the incoming air; on the way through the air is depleted, so the
 # average driving force is lower by y/ln(1/(1-y)). Added by the checker: more surface, packing, solvent on it, depth, fan energy and fan capital.
@@ -53,7 +55,7 @@ def sim(site, steps="", draws=N, first=False, works=False, ov=None, size=None, n
     f = {k: T(ov.get(k, v)) for k, v in B["spec"](site).items()}; g = {k: (T(ov[k]) if k in ov else inv[k]) for k in NEW}
     out = "S" in steps; size = size or (SIZES if out else SIZE4 if "H" in steps else SIZE3)[site]; TD = B["TODAY"]; x35, x70 = (size / .1) ** -.35, (size / .1) ** -.7
     overp = T((1., 1.4, 2.5)); loc = B["S"][site]["loc"]
-    os_ = max(0., 1 - TOWER[site] / size) if out else 0.                  # share on outdoor air
+    os_ = max(0., 1 - TOWER[site] / size)                  # share on outdoor air
     tot = [0.] * 8; nets = 0.; cs = []; passed = 0; seen = 0; us = 0.
     for q, z, x in zip(Q[:draws], Z, ns["X"]):
         mid = works
@@ -84,7 +86,7 @@ def sim(site, steps="", draws=N, first=False, works=False, ov=None, size=None, n
             u = v["host"] * v["rel_spared" if spared_on else "rel_plain"] * min(1., up * (1 + sp)); cells, spared = 1 + sp, 1 + SPARED * spared_on
             if mid: u = .90
         else: u = .90 if mid else d["u"] - ns["inv"]["out"](x[2])
-        if out and site == "Iceland" and not mid: u *= 1 - os_ * v["ice"]
+        if site == "Iceland" and not mid: u *= 1 - os_ * v["ice"]
         if first: u = T((.2, .5, .85))(q[IX["u"]])
         clog = not mid and q[-2] < B["P_CLOG"]; closed = not mid and q[-1] < (B["P_CLOSE"] if close is None else close)
         u *= (.95 if clog and (clogcut or "W" not in steps) else 1.); half = .5 if closed else 1.; us += u
@@ -94,12 +96,12 @@ def sim(site, steps="", draws=N, first=False, works=False, ov=None, size=None, n
         learn = overp(P("price")) if first else (1 - d["lr"]) ** math.log2(n) * (1. if mid else d["price"])
         dutyf = .5 + .5 * (heat / 2.8) ** .65 if steps else 1.
         cp = (cells * (TD["packed cells"] + depletion(os_, cold or COLD[site], depl)[1] + B["fill"] * (fillf * wet * depl - 1)) * (sitef) + (TD["release"] * rel * dutyf + TD["compressor"] * (DEARER if "W" in steps else 1.)) * spared * x35 + TD["heat link"] * x35 * sitef
-              + (EXCH if "H" in steps and site == "Iceland" else 0.) + recl + (WIRE if "E" in steps else 0.)) * fac * learn
+              + (EXCH * DH_SHARE if "H" in steps and site == "Iceland" else 0.) + recl + (WIRE if "E" in steps else 0.)) * fac * learn
         K = (cp + sfill * (.5 + .5 * depl) + TD["air duct"] * (1 - os_) + (ns["PIPES"][1] if mid else ns["inv"]["pipes"](x[1])) + (FIELD_TEST / size / 1e6 if "P" in steps and sg < 9 else 0.)) * loc
         # --- heat
         cost_q = heat * d["pheat"]
         if "H" in steps:
-            if site == "Iceland": cost_q = (heat - v["ret"] * v["retval"] * max(0., heat - SOLID)) * d["pheat"]
+            if site == "Iceland": cost_q = (heat - DH_SHARE * v["ret"] * v["retval"] * max(0., heat - SOLID)) * d["pheat"]
             else:
                 share = min(1., BRINE_MWH / (u * size * 1e6 * heat)); cost_q = heat * (share * v["brine_usd"] + (1 - share) * d["pheat"])
         # --- storage
@@ -138,7 +140,7 @@ def main():
     rows = [[B["NL"][j]] + [x for s in SITES for x in (sig(share[j] * .2 * C0[s]), sig(R[s]["w"]["lines"][j]), sig(R[s]["c"]["lines"][j]), sig(R[s]["c"]["lines"][j] - share[j] * .2 * C0[s]))] for j in range(8)]
     rows.append(["TOTAL"] + [x for s in SITES for x in (sig(.2 * C0[s]), sig(R[s]["w"]["e"]), sig(R[s]["c"]["e"]), sig(R[s]["c"]["e"] - .2 * C0[s]))])
     write("budget.csv", ["line"] + [h + "_" + s for s in SITES for h in ("allowed", "works", "expected", "gap")], rows)
-    M = 50_000; tests = [["Kenya", "0.16 Mt, all on tower air, instead of 0.32 Mt", sig(kk[.16]), sig(kk[.16] / C0["Kenya"], 3)]]
+    M = 50_000; tests = [["Kenya", "0.16 Mt instead of 0.32 Mt", sig(kk[.16]), sig(kk[.16] / C0["Kenya"], 3)]]
     for s in SITES:
         ALL = DESIGN[s]
         def t(lab, r): tests.append([s, lab, sig(r["e"]), sig(r["e"] / C0[s], 3)])
@@ -160,7 +162,7 @@ def main():
         t("wells at twice the price", k(ov=dict(well_musd=(3., 5., 10.)))); t("46 kg/s is the best a well does", k(ov=dict(well_kgs=(20., 35., 46.))))
         t("capital falls 5 % a doubling", k(ov=dict(lr=(.02, .05, .08)))); t("no factory saving and 5 % a doubling after 30 plants", k(ov=dict(lr=(.02, .05, .08)), n=30))
         t("gate at 7 kg and 3.5 MWh", k(ov=dict(kg_gate=7., q_gate=3.5), gate=True))
-        for n in (1, 10, 30, 300, 1000, 10000): t("after %d plants" % n, k(n=n))
+        for n in (1, 10, 100, 300, 1000, 10000): t("after %d plants" % n, k(n=n))
         t("spare cells 25 % everywhere", k(spare=.25)); t("spare cells sized by the pilot, as published", k(spare=None, gate=True)); t("no spared machines", k(spared_on=False)); t("neither", k(spare=0., spared_on=False))
         for z in ((.17, .5, .8) if s == "Iceland" else (.16, .5)): t("unit of %.2f Mt" % z, k(size=z))
         fee = B["IN"]["hostfee"]; zero = (0., 1e-6, 2e-6); t("station owner builds and charges itself no fee", k(ov=dict(hostfee=zero)))
@@ -168,6 +170,12 @@ def main():
         if s == "Iceland":
             t("stack 1: 0.5 Mt and no fee", k(size=.5, ov=dict(hostfee=zero))); t("release plant at half price", k(rel=.5)); t("stack 2: that and half-price release plant", k(size=.5, rel=.5, ov=dict(hostfee=zero)))
             t("stack 3: solvent loss 1 kg and heat 2 MWh", k(ov=dict(gly_kg=(1., 1.000001, 1.00001), heat=(2., 2.000001, 2.00001))))
+        def old(lab, **g):
+            keep = {a: globals()[a] for a in g}; globals().update(g); t(lab, k(n=g.get("STABLE", STABLE))); globals().update(keep)
+        before = dict(STABLE=100, SOLID=1.44, TOWER={"Iceland": .17, "Kenya": .22}, DH_SHARE=1.)
+        old("as before the second red team", **before)
+        for a, lab in (("STABLE", "100 plants"), ("SOLID", "heat that cannot be returned 1.44 MWh"), ("TOWER", "tower air of the largest station"), ("DH_SHARE", "a district-heating customer at every field")): old("only this put back: " + lab, **{a: before[a]})
+        old("heat split as the thesis: 2.73 MWh cannot be returned", SOLID=2.73)
         scaled = lambda m: tuple(x * m / 2.8 for x in (2., 2.8, 6.))
         for m_ in (2.8, 3.1, 5.1): t("heat centred on %.1f MWh" % m_, k(ov=dict(heat=scaled(m_))))
         t("heat centred on 5.1 MWh, with the pilot gate", k(ov=dict(heat=scaled(5.1)), gate=True))
@@ -188,7 +196,7 @@ def main():
     rat, led, spr = [], [], []; low = {r["situation"]: float(r["C0_low"]) for r in csv.DictReader(open(os.path.join(ROUTES, "baseline_t3", "common_c0.csv"), newline=""))}
     for s in SITES:
         r = R[s]; c0 = C0[s]; yn = lambda v: "yes" if v <= .2 * c0 else "no"; c = r["c"]
-        rat.append([s + ": geothermal heat beside basalt", B["PLACE"][s], "A", sig(c0), sig(.2 * c0), "glycinate unit of %.2f Mt/y per field, %s, 35 bar" % (SIZES[s], "half on outdoor air, heat returned" if s == "Iceland" else "part on outdoor air, reinjected brine first"), STABLE, sig(r["floor"]), sig(r["w"]["e"]), sig(c["e"]), sig(r["d"]), sig(r["never"], 2), sig(r["first"]["e"]),
+        rat.append([s + ": geothermal heat beside basalt", B["PLACE"][s], "A", sig(c0), sig(.2 * c0), "glycinate unit of %.2f Mt/y per field, %s, 35 bar" % (SIZES[s], "about four fifths on outdoor air, heat returned where a network exists" if s == "Iceland" else "about three quarters on outdoor air, reinjected brine first"), STABLE, sig(r["floor"]), sig(r["w"]["e"]), sig(c["e"]), sig(r["d"]), sig(r["never"], 2), sig(r["first"]["e"]),
                     sig(r["floor"] / c0, 2), sig(r["w"]["e"] / c0, 3), sig(c["e"] / c0, 3), sig(r["d"] / c0, 3), yn(c["e"]), yn(r["d"]), r["t"], "equipment capital with upkeep; rests on assumed solvent loss, output and heat return"])
         for v, x, lo in (("current cost (T3)", c0, low[s.lower()]), ("floor (T3)", r["floor"], r["floor"]), ("if it works (T3): after 100 plants", r["w"]["e"], r["floor"]), ("steady expected (S20)", c["e"], c["p10"]), ("steady expected (S20) with pilot gate", r["gated"]["e"], r["gated"]["p10"]), ("expected (E20)", r["d"], c["p10"]), ("expected (E20): first plant", r["first"]["e"], r["first"]["p10"])):
             led.append(["iceland4_s20 " + s, v, "sibling baseline (routes/baseline_t3)" if v[:3] == "cur" else "AI calculation", 2025, "", "", sig(x), sig(lo), "A", sig(r["t"] / 1e6, 2), "capital, upkeep, staff, solvent, packing, power, heat, storage, wells, monitoring, host fee, field tests, net factor", ("PAPER CASE: " if x <= 100 else "") + ("audited cost" if v[:3] == "cur" else "no such plant; permits, land, grid link"), "equipment capital", "iceland3_s20;iceland_s20;permit;glycine;ochedi2024", "D"])

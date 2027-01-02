@@ -2,7 +2,7 @@
 
 **No project here passes. An earlier version said that Dumont passed in part ($177-241 against $202). That is withdrawn: most of its tonnes came from an uptake gain that needs about twice the tailings area, and the design kept the same area and paid for no more.** The corrected figure is $523-835, and no brucite content is a pass condition.
 
-AI model results from desk work, 2 January 2027; nothing measured by this study; nobody contacted; no expert review; checked and corrected by a second AI session, revised after a source audit, checked twice more, and corrected again after a fresh session was asked to attack the conclusion (last six sections; the last one holds). Every case is a PAPER CASE.
+AI model results from desk work, 2 January 2027; nothing measured by this study; nobody contacted; no expert review; checked and corrected by a second AI session, revised after a source audit, checked twice more, and corrected again after a fresh session was asked to attack the conclusion and then a second one (last seven sections; where they differ, the later one holds). Every case is a PAPER CASE.
 
 **Dumont designed in misses on every carried reading: $523-835 a net tonne in the stable state (figure (c)) against $202.** It is $523-731 if tailings react from April to October and $598-835 if only from May, on the reacted shares that sources state (40-55 %), turning gains of 3.2-7.9 t and an assumed 2 % brucite. On a derived share of a quarter it is $523-835. Even an assumed turning gain of 15 t, on no page, gives $367-419. **More brucite does not rescue it:** what limits uptake is the supply of CO2 to the surface, so above 2.5 % the figure stays at $460-700. Turning without thin layers is $461-1,380. Baptiste ($900-1,260 against $175), Crawford ($1,364-2,227 against $202) and Turnagain ($998-1,407 against $175) miss as well, and nothing passes counting the road there (d).
 
@@ -16,7 +16,7 @@ AI model results from desk work, 2 January 2027; nothing measured by this study;
 | | 0.50, with its source's 2.5 % grade (83,000 t a year [D]) | [S] a sentence without support, [Zeyen 2022](https://static1.squarespace.com/static/5806b872ff7c50adea9acb25/t/65e4e0cb4687304c21f951ff/1709498583960/Zeyen+et+al,+2022+-+Frontiers+in+Climate.pdf) |
 | | 0.55, with 2.5 % (91,000 t [D]) | [S] credited to Wilson 2014 by [Paulo 2023](https://static1.squarespace.com/static/5806b872ff7c50adea9acb25/t/65e4debcabb59e1f083b0e33/1709498065427/Paulo+et+al.%2C+2023+-+Appl+Geochem.pdf); [slides](https://www.mriwa.wa.gov.au/wp-content/uploads/2025/06/Oskierski-Tech-MRIWA.pdf) print it beside about 40,000 t instead |
 | | 0.25 | [D] pessimistic case: 39,800 t sampled uptake / 166,000 t possible at Mount Keith |
-| Dumont brucite | 1, 1.5, **2**, 3, 5 % | [A]; sources give "up to 10 %" and, assumed, 10-15 % in ore; no average measured (last section) |
+| Dumont brucite | 1, 1.5, **2**, 3, 5 % | [A]; sources give "up to 10 %" and, assumed, 10-15 % in ore; no average measured (section on the third source audit) |
 | Extra CO2 from turning, t a hectare a year at 20 passes | **3.2 and 7.9, carried** | [D] from the cells [M]: whole test, and its weekly phase |
 | | 15, kept apart | [A] inherited judgment, on no page |
 | | 21, kept apart | [D] the cells' yearly rate; took about weekly turning, not 20 passes |
@@ -113,7 +113,7 @@ Lowest brucite content, percent, at which designed-in Dumont meets the target ([
 
 "None" means not up to 10 %. At 2 % brucite the lowest turning gain that passes is 34.5 t a hectare a year in the shorter winter and more than 40 t in the longer, against the 3.2-7.9 t that the cells support.
 
-**No brucite content is a pass condition.** An earlier version of this table showed passes from about 3-4 % brucite. They came from letting the thin-layer gain grow with brucite and with tonnes on an unchanged area. They are withdrawn (last section).
+**No brucite content is a pass condition.** An earlier version of this table showed passes from about 3-4 % brucite. They came from letting the thin-layer gain grow with brucite and with tonnes on an unchanged area. They are withdrawn (section on the third source audit).
 
 **What was found on brucite.** No measured average for Dumont tailings, ore or dunite; a [2013 paper](https://static1.squarespace.com/static/5806b872ff7c50adea9acb25/t/5869c19137c581270a27d9c6/1483325863614/Harrison+et+al,+2013+-+Environ+Sci+Technol.pdf) assumes 10-15 % in processed ore, from a 2011 paper that refused the reader. Mineral scans of 1,420 samples of this deposit exist, and the abundance of brucite was modelled from them (search summary of an [SRK page](https://www.srk.com/en/publications/estimating-metallurgical-variability-a-case-study) that refused the reader), so the number is known to the owners and could be asked for. A [2015 paper](https://www.imwa.info/docs/imwa_2015/IMWA2015_Hadji_Babacar_Kandji_069.pdf) finds brucite in one sample of pilot-plant tailings and says its excess magnesium "can be attributed to brucite". The oxides (MgO 42.49 %, SiO2 35.10 %, loss on ignition 16.15 %, carbon 0.15 % [S]) allow a balance:
 
@@ -230,7 +230,7 @@ By another AI session. The corrected script was run more than once, in two place
 
 ## After the second source audit (2 January 2027)
 
-A fresh session [audited the figures the revision added](../evidence/verification_s20/findings_d.md). This section replaced the results of the three earlier ones; the last section replaces it in turn. The script ran in two places with identical files.
+A fresh session [audited the figures the revision added](../evidence/verification_s20/findings_d.md). This section replaced the results of the three earlier ones; the section on the third source audit replaces it in turn. The script ran in two places with identical files.
 
 **Turning gain: the audit is right.** The [cells](https://fpxnickel.com/blog/2021/06/09/fpx-nickel-reports-expanded-field-tests-demonstrating-the-baptiste-deposit-has-unique-potential-to-become-the-nickel-industrys-first-large-scale-carbon-neutral-operation/) were 12 cm deep, turned daily for 24 days and about weekly for 59. Their published rate makes each gram of CO2 per kg worth 1.45 t a hectare [D]. At 20 turns a year, if each turn is worth what it was in the cells:
 
@@ -242,7 +242,7 @@ A fresh session [audited the figures the revision added](../evidence/verificatio
 | Inherited value | | | 15 | [A], about half of an older 28 t |
 | The cells' yearly rate | 3.3 g/kg in 83 days | as turned | 21 | [D]; at 20 passes only if spacing does not matter |
 
-Uptake followed time more than turns, so turns 18 days apart may each yield more than weekly ones. Nobody has tested it. 15 t should not have been called central. It now has its own rows. Turning weekly to earn 21 t is priced in [mineral_s20](../mineral_s20/README.md) and misses ($253).
+Uptake followed time more than turns, so turns 18 days apart may each yield more than weekly ones. Nobody has tested it. 15 t should not have been called central. It now has its own rows. Turning weekly to earn 21 t is priced in [mineral_s20](../mineral_s20/README.md) and misses ($311-335 at Dumont, corrected in the last section).
 
 **Shares 0.50 and 0.55: right, but small.** Their sources state them beside 2.5 % brucite; they now keep it. At 15 t the low end moves from $153 to $155. The implied untouched uptake, 83,000-91,000 t, is twice the sampled 39,800 t, so the sources still contradict each other.
 
@@ -254,7 +254,7 @@ Uptake followed time more than turns, so turns 18 days apart may each yield more
 
 ## After the red team (2 January 2027)
 
-A fresh AI session was asked to attack the conclusion. Its figures ($267-355) were carried for an hour and are replaced by the last section and the tables above. The author recomputed the main cases separately and agrees: $263-379, before the two winter changes below.
+A fresh AI session was asked to attack the conclusion. Its figures ($267-355) were carried for an hour and are replaced by the section on the third source audit and the tables above. The author recomputed the main cases separately and agrees: $263-379, before the two winter changes below.
 
 **Most of the tonnes rested on a gain the design had not paid for: the attack is right.**
 
@@ -337,3 +337,7 @@ Thin layers now cost more than they bring at a turning gain of 7.9 t and less th
 - A pass would need a turning gain of 34.5 and more than 40 t a hectare a year in the shorter and longer winter at 2 % brucite, against 3.2-7.9 t supported, or a thin-layer gain per hectare several times what the model gives. Neither has been measured.
 
 **Result in one sentence.** Dumont designed in misses, at any brucite content, because air does not reach the tailings fast enough in this model; only a measured uptake per hectare far above today's evidence would change that.
+
+## After the second red team (2 January 2027)
+
+A second fresh session attacked the closest cases. **No figure for a mine designed in changes:** its gains from turning (3.2 and 7.9 t) are what the cells show for about 20 turns a year, and the attack found no fault in them. Weekly churning, kept apart here and priced in [mineral_s20](../mineral_s20/README.md#after-the-second-red-team-2-january-2027), does change. It drew up to 40 t of *extra* CO2 per hectare a year, while the churned cells took up 37 t *in all*. Capped at the best-supported 28 t, it costs **$311-335 at Dumont (31-33 %), not $253**; at exactly the cells' yearly rate of 21 t it costs $280-301. All miss $202. This note's script was not rerun, as it does not use the churning model.

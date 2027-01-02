@@ -25,3 +25,5 @@ permit_audit,same as permit,"checker, after the source audit: section 1.2 names 
 thesis_audit,https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/c6eb2a9d-0a6f-4458-9729-95acbeb88270/content,"checker: 11.2 GJ a tonne is Equation 3.8, sensible heat only of a membrane vacuum module (90 % heat recovery assumed, divided by its CO2 flux) with 6 wt% catalyst; not a stripper's release heat",2027-01-02,opened
 thesis_ch6,https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/c6eb2a9d-0a6f-4458-9729-95acbeb88270/content,"checker: chapter 6, 3 M glycinate without catalyst, 7.8 GJ a tonne sensible heat only; reaction and water-vapour terms to be added (the thesis uses 2.0 and 1.9 GJ for another solvent, assuming 90 % recovery)",2027-01-02,opened
 
+geo_iceland,https://en.wikipedia.org/wiki/Geothermal_power_in_Iceland,"checker: six main stations 303, 120, 100, 90, 76, 60 MWe (2020); mean 125",2027-01-02,opened (page summary)
+geo_world,https://en.wikipedia.org/wiki/Geothermal_power,"checker: worldwide geothermal power capacity 15.4 GW (2019)",2027-01-02,opened (page summary)

@@ -1,12 +1,10 @@
 # Working mines and dear places the ten tailings sites missed: does any reach 20 %?
 
-> **Later finding (2 January 2027):** the outdoor cells' extra uptake is 21 t of CO2 per hectare a year by the company's rate, not 24-26 ([source audit](../evidence/verification_s20/README.md)).
->
-> **Later finding (2 January 2027):** the carried Dumont and Mount Keith rows are superseded, and brucite content is no longer a pass condition, so the "3-4 % brucite" thresholds below do not hold: uptake is limited by the supply of CO2. Dumont retrofit: $322-546 if it works, $570-909 expected (target $202), $1,030-1,669 with the road. Mount Keith: $143-200, $248-362 (target $121), $373-545. Neither passes ([mine note](../mineral_s20/README.md)).
+> **Re-run on 2 January 2027 on the corrected mine functions:** thin-layer gain per hectare and winter shares 0.59 / 0.50. Mine and grid figures rose (Mount Keith $142-252 to $248-362); no site changed its verdict.
 
 AI model results from desk work, 2 January 2027; nothing measured; nobody contacted; no expert review; checked and corrected by a second AI session (last section). Evidence: two short web searches, much of it read only as search excerpts.
 
-**None found among the places examined reaches 20 % on the stable-state expected cost (figure (c)). That is not a finding that none exists:** only one working or lately working site outside the nickel sites, Venetia, had a field measurement that could be costed, and for most working mines nobody was found to have published the brucite share of the tailings. Documented supply at or below 20 % is therefore zero, not shown to be zero.
+**None found among the places examined reaches 20 % on the stable-state expected cost (figure (c)). The closest existing mine, Mount Keith (idle), is now $248-362 against $121; the closest one operating when last read, Kostanay (2018), is $952-1,337 against $158. That is not a finding that none exists:** only one working or lately working site outside the nickel sites, Venetia, had a field measurement that could be costed, and for most working mines nobody was found to have published the brucite share of the tailings. Documented supply at or below 20 % is therefore zero, not shown to be zero.
 
 2025 US dollars per net tonne of CO2 from air. Method: [mineral_s20](../mineral_s20/README.md)'s turned tailings, functions imported. The machine cost C0 is from the [common table](../baseline_t3/common_c0.csv).
 
@@ -14,9 +12,9 @@ AI model results from desk work, 2 January 2027; nothing measured; nobody contac
 
 | Site | State | (a) floor | (b) if it works | (c) stable, expected | (d) with the road | Target; passes (c) | Net t/y in (c) |
 |---|---|---:|---:|---:|---:|---|---:|
-| Dumont, Quebec (carried) | not built | 28 | 103-153 | 167-273 (17-27 %) | 299-491 | 202; on one reading of four | 11,600-19,100 |
-| Mount Keith, Australia (carried) | idle; review due February 2027 | 21 | 83-127 | 142-252 (23-42 %) | 212-379 | 121; no | 8,300-14,900 |
-| Kostanay asbestos, Kazakhstan (carried) | operating when last read, 2018 | 68 | 217-530 | 342-859 (43-109 %) | 716-1,807 | 158; no | 1,300-3,300 |
+| Dumont, Quebec (carried) | not built | 28 | 322-546 | 570-909 (56-90 %) | 1,030-1,669 | 202; no | 3,300-5,500 |
+| Mount Keith, Australia (carried) | idle; review due February 2027 | 21 | 143-200 | 248-362 (41-60 %) | 373-545 | 121; no | 5,700-8,400 |
+| Kostanay asbestos, Kazakhstan (carried) | operating when last read, 2018 | 68 | 607-824 | 952-1,337 (121-170 %) | 2,001-2,812 | 158; no | 850-1,200 |
 | Venetia kimberlite, passive uptake doubled (judged) | pause proposed or begun | 640 | 1,279 (211 %) | 2,069 (341 %) | 5,883 (969 %) | 121; no | 393 |
 | Venetia, increment measured in a 1 m3 trial | same | 6,603 | 13,231 | 27,202 | 77,430 | 121; no | 30 |
 
@@ -33,7 +31,7 @@ Every row is a paper case.
 | Searched, nothing on uptake or brucite found | Santa Rita, Great Dyke, Kemi, Donskoy, Mangnai, Stillwater, Orapa and Jwaneng, olivine quarries, nickel laterites |
 | Not looked at | nickel and platinum smelter slags |
 
-**The one to ask about first is Kevitsa, Finland:** working, 10.2 Mt milled in 2025 (excerpt). It is large enough only if its tailings held about 3-4 % brucite; no figure was found, and its talc-carbonate alteration gives no reason to expect it [A]. No machine cost was judged for Finland, Nunavik or the Northwest Territories.
+**The one to ask about first is Kevitsa, Finland:** working, 10.2 Mt milled in 2025 (excerpt). On the corrected grid below it is too small at any brucite grade (about 26 Mt a year needed against $1,010 on the only passing reading); no brucite figure was found. No machine cost was judged for Finland, Nunavik or the Northwest Territories.
 
 ## What a working mine would need
 
@@ -41,15 +39,15 @@ A screening grid, **not a site and not a cost**: Mount Keith's area per tonne la
 
 | Brucite | Warm and dry, machine $607 | Warm and dry, machine $898 | Canadian cold, machine $1,010 |
 |---|---:|---:|---:|
-| 4 % | 8 / 8 / 19 | 4 / 4 / 7 | 7 / 7 / 13 |
-| 3 % | 13 / 10 / 80 | 5 / 5 / 11 | 10 / 8 / 27 |
-| 2 % | 29 / 22 / none | 8 / 7 / 47 | 17 / 12 / none |
+| 4 % | 73 / none / none | 11 / none / none | 26 / none / none |
+| 3 % | 73 / none / none | 11 / none / none | 26 / none / none |
+| 2 % | none / none / none | 14 / none / none | 41 / none / none |
 
-Readings: a quarter of Mount Keith's brucite reacts anyway and turning gains 15 t a hectare; half and 3.7 t; a quarter and 3.7 t (the dearest here).
+Readings: a quarter of Mount Keith's brucite reacts anyway and turning gains 15 t a hectare; half and 3.7 t; a quarter and 3.7 t. "None" means none up to 150 Mt.
 
-In words: **about 10 Mt a year or more with 3-4 % brucite, or 20-30 Mt with 2 %, and on the dearest reading about twice that or nothing.** None is documented at a working mine. At 1 % nothing up to 40 Mt passes.
+In words: **only the reading with a 15 t turning gain passes, which no opened page supports** (the mine notes now carry 7.9 and 3.2 t and keep 15 t as an assumption): about 11-14 Mt a year against $898, 26-41 Mt against $1,010, and 73 Mt with 3-4 % brucite against $607. Brucite above 2.5 % adds nothing. At 3.7 t nothing passes.
 
-**These passes lean on thinner lifts, a modeled gain never tested in the field.** With turning alone only 40 Mt a year on the quarter-and-15 reading passes, and only against $1,010 ([specification_checks.csv](specification_checks.csv)). Screening takes brucite assays, not a field trial.
+**These cells are a screening grid, not sites.** At 40 Mt thinner lifts now add almost nothing: with turning alone the quarter-and-15 reading gives $153 warm and $201 cold ([specification_checks.csv](specification_checks.csv)).
 
 ## Permission at a working tailings dam
 
@@ -61,11 +59,11 @@ A working mine removes "not built" but not permission: dam safety, soft beaches,
 
 | Passes a year | Gain needed, t of CO2 a hectare a year | (c) if the gain were 25 t |
 |---|---:|---:|
-| 20 enough | 16 | $98 |
-| 10-50, mean 27 (as in (c)) | 20 (21-23 while still unmeasured) | $107 |
-| Weekly, 52 | 33 | $143 |
+| 20 enough | 24 | $118 |
+| 10-50, mean 27 (as in (c)) | 27 (28 while still unmeasured) | $129 |
+| Weekly, 52 | 41 | $173 |
 
-The study's readings are 3.7-15 t (2.2-9 on the ground if half reacts). Outdoor cells gave 24-25 t, but churned about weekly, in 12 cm cells in frost-free months ([aerate_t3](../aerate_t3/README.md)). **At that frequency 25 t is not enough: the test must show about 20 t from some 27 passes or fewer.**
+The study's readings are 3.7-15 t (2.2-9 on the ground if half reacts). Outdoor cells gave about 21 t by the company's rate ([source audit](../evidence/verification_s20/README.md)), but churned about weekly, in 12 cm cells in frost-free months ([aerate_t3](../aerate_t3/README.md)). **At that frequency even 25 t is not enough: the test must show about 24 t from some 20 passes or fewer.**
 
 It must measure, in the solids, for a year or more: turned against untouched plots at two pass rates; thick against thin lifts; the share reacting anyway; the area a rover can really work.
 
@@ -77,7 +75,7 @@ In December 2026 a buyers' group agreed USD 84 million for 170,771 t in 2031-39 
 
 ## Limits and changes
 
-- All (c) risks are mineral_s20's judged ones. The turning gain does not rise above 2 % brucite (the model caps it). Carried rows were not recomputed.
+- All (c) risks are mineral_s20's judged ones. The turning gain does not rise above 2 % brucite (the model caps it). Carried rows are taken from mineral_s20 as corrected, not recomputed here.
 - Changed after a first result, by the author: no input; the cold and turning-only columns were added. Design: [design_first.txt](design_first.txt).
 
 `python3 -I sites2_s20.py` (200,000 draws per reported case; fewer in searches; under two minutes) writes every CSV but [sources.csv](sources.csv), which lists what was opened and what would not open.
@@ -96,3 +94,14 @@ The delivered files were reproduced byte for byte; the corrected ones twice.
 - Venetia also against the only African machine row; break-even gain added.
 
 **Not settled.** Brucite at any working mine; the thinner-lift gain; whether Venetia is running; a South African or Finnish machine cost.
+
+## Re-run on the corrected mine functions (2 January 2027)
+
+The script imports the mine functions, which changed after this note and its check: the thin-layer gain is held per hectare (no longer scaled by tonnes and brucite), winter shares are 0.59 and 0.50, and passes follow the season. Four CSVs changed: mount_keith, specification, specification_checks and threshold; candidates has one corrected text line about Kevitsa. Two reruns are identical.
+
+- Carried rows (from [mineral_s20](../mineral_s20/README.md)): Mount Keith (c) $142-252 -> $248-362; Dumont $167-273 -> $570-909; Kostanay $342-859 -> $952-1,337.
+- Mount Keith gain needed, 20 passes: 16 -> 24 t a hectare a year.
+- Smallest passing flow: 4-29 Mt on two readings -> 11-73 Mt on one reading only.
+- Venetia and every site verdict: unchanged. Dumont's "one reading of four" is now none.
+
+The figures in the check section above describe the earlier run.

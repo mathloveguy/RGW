@@ -5,6 +5,6 @@ site,reading,steady_expected,target20,factor_on_extra_uptake_needed,net_t_now,ne
 "Dumont, Quebec","dearest reading: quarter (derived) reacts, 3.2 t/ha",794,202,3.86,3936,15715,"extra CO2 credited, t a year, mean over sites"
 "Crawford, Ontario","cheapest reading: 55 % reacts, 7.9 t/ha",1473,202,6.91,2321,17222,"extra CO2 credited, t a year, mean over sites"
 "Crawford, Ontario","dearest reading: quarter (derived) reacts, 3.2 t/ha",2106,202,8.00,1622,14398,"extra CO2 credited, t a year, mean over sites"
-"Mount Keith, Western Australia",weekly churning,224,121,1.83,9214,17268,factor on 21 t/ha a year of extra uptake
-"Dumont, Quebec",weekly churning,252,202,1.24,6962,8716,factor on 21 t/ha a year of extra uptake
-"Baptiste, British Columbia",weekly churning,318,175,1.80,4064,7475,factor on 21 t/ha a year of extra uptake
+"Mount Keith, Western Australia",weekly churning,273,121,2.22,7528,17268,factor on 21 t/ha a year of extra uptake
+"Dumont, Quebec",weekly churning,310,202,1.51,5593,8633,factor on 21 t/ha a year of extra uptake
+"Baptiste, British Columbia",weekly churning,388,175,2.18,3320,7475,factor on 21 t/ha a year of extra uptake

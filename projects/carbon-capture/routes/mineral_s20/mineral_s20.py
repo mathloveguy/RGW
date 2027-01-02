@@ -13,7 +13,9 @@ Second source audit (2 January 2027): carried turning gains are the two readings
 After the red team (2 January 2027): the thin-lift gain of 18,100 t is the source's gain for halving the yearly rise, which at the same tonnage
 needs about twice the area; on the planned area the gain is the deposition note's 11,000 t. Winter shares 0.59 / 0.50; passes follow the season.
 Third source audit (2 January 2027): CO2 supply to the surface limits uptake (Mount Keith; Dumont cells), so the thin-lift gain is carried per
-hectare, as untouched uptake is; it no longer grows with tonnes laid or with brucite above Mount Keith's grade."""
+hectare, as untouched uptake is; it no longer grows with tonnes laid or with brucite above Mount Keith's grade.
+Second red team (2 January 2027): weekly churning draws 8 / 21 / 28 t of extra CO2 a hectare a year, not 8 / 21 / 40 (the churned cells took up
+37 t in all, untouched uptake included), and Dumont's churning runs over the same two winters as its other rows."""
 import csv, math, os, random, sys
 sys.dont_write_bytecode = True
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -142,12 +144,13 @@ def road(i, Ct, Xt, annual_fail, test=3e6):
     return C / X, 1 - go * (1 - s[9]), X / 15.0
 
 # ------------------------------------------------ churned flows (aerate_t3 design B)
-def churn_steady(s, n=N, gscale=1.0):
+CHURN = (8, 21, 28)                               # low [A]; the cells' yearly rate of extra uptake [D]; best estimate of it, ../replication/tailings [D]
+def churn_steady(s, n=N, gscale=1.0, draw=CHURN):
     i = s["w"]; tw.setup(tw.W[i]); ha, mt, full, passive = m.HA, m.MT, m.FULL, m.PASSIVE
     r = random.Random(SEED + 12); t = lambda a, b, c: r.triangular(a, c, b)
     C = X = 0.0; cold = s["sea"] < 1
     for _ in range(n):
-        gain, pa, usd = t(8, 21, 40), 52.0, t(10, 25, 80)
+        gain, pa, usd = t(*draw), 52.0, t(10, 25, 80)
         mrv, ovh, cr = t(.3e6, .5e6, .9e6), t(.1, .15, .3), t(.7, .85, .9)
         w = weather(r, cold) * gscale * (0.5 if r.random() < STEADY["under"] else 1.0)
         dust = t(5e4, 1.5e5, 5e5) if r.random() < STEADY["rule"] else 0.0
@@ -285,16 +288,19 @@ def main():
         rows.append((f"{label}: Mount Keith", 607, 329, float("nan"), rng(0), rng(1), rng(2), (float("nan"),) * 2, rng(4), "as above", got[0][5],
                      "pass price $15-60 and a sharing partner unmeasured" if kind == "marginal" else "all tonnes rest on the unmeasured thinner-lift gain"))
     # churned flows
-    for s in ae.SITES:
-        c0, lo = s["c0"], s["lo"]
-        fl, nb = ae.churn(s, **ae.B_FLOOR); wl, nw = ae.churn(s, **WB)
-        f, b = sum(fl.values()) / nb, sum(wl.values()) / nw
-        c, cn, Ct, Xt = churn_steady(s)
-        k = s["n"].split()[0].strip(",")
-        built = P_BUILT[k]; go = built * .7; ann = sum(wl.values())
-        d = (3e6 + built * .3 * .5e6 + go * (.35 * 2 * ann + .65 * Ct)) / (go * .65 * Xt)
-        eB = (go * (.65 * s["yrs"] * ann + .35 * 2 * ann) + (1 - s["built"]) * .5e6 + s["built"] * .3 * 1e6) / (go * .65 * s["yrs"] * nw)
-        rows.append((f"weekly churning: {s['n']}", c0, lo, f, (b, b), (c, c), (d, d), (eB, eB), (cn, cn), "cells, 1 field test, 1 operation", 1 - go * .65,
+    for s0 in ae.SITES:
+        c0, lo = s0["c0"], s0["lo"]; k = s0["n"].split()[0].strip(","); got = []
+        for sea in WINTER.get(s0["w"], (s0["sea"],)):
+            s = dict(s0, sea=sea)
+            fl, nb = ae.churn(s, **ae.B_FLOOR); wl, nw = ae.churn(s, **WB)
+            f, b = sum(fl.values()) / nb, sum(wl.values()) / nw
+            c, cn, Ct, Xt = churn_steady(s)
+            built = P_BUILT[k]; go = built * .7; ann = sum(wl.values())
+            d = (3e6 + built * .3 * .5e6 + go * (.35 * 2 * ann + .65 * Ct)) / (go * .65 * Xt)
+            eB = (go * (.65 * s["yrs"] * ann + .35 * 2 * ann) + (1 - s["built"]) * .5e6 + s["built"] * .3 * 1e6) / (go * .65 * s["yrs"] * nw)
+            got.append((f, b, c, d, eB, cn))
+        rng = lambda j: (min(x[j] for x in got), max(x[j] for x in got))
+        rows.append((f"weekly churning: {s0['n']}", c0, lo, got[0][0], rng(1), rng(2), rng(3), rng(4), rng(5), "cells, 1 field test, 1 operation", 1 - go * .65,
                      "extra uptake measured only in one company's 12 cm cells; " + ("mine idle" if k == "Mount" else "mine not built")))
     # heap
     c, cn, _ = heap_case("steady"); d, dn, never = heap_case("road")
@@ -354,7 +360,7 @@ def main():
             c, cn, ln, Ct, Xt = steady_tail(i, ref, gain, gscale=hi_, n=40000)
             base = steady_tail(i, ref, gain, n=40000)
             gap.append([s[0], f"{lab}: {share[ref]} reacts, {gain} t/ha", g(base[0]), g(.2 * c0), g(hi_, 2), g(base[1]), g(cn), "extra CO2 credited, t a year, mean over sites"])
-    for s in (ae.SITES[2], ae.SITES[0], ae.SITES[1]):
+    for s in (ae.SITES[2], dict(ae.SITES[0], sea=WINTER[3][0]), ae.SITES[1]):
         lo_, hi_ = 0.2, 8.0
         for _ in range(22):
             mid = math.sqrt(lo_ * hi_)
@@ -397,6 +403,9 @@ def main():
     for lab, test in (("(d) as used, one site pays a $3M field test", 3e6), ("(d) without the field test", 0.0)):
         tw.REF = 2.5; tw.setup(site(0, 2.5)); ann = sum(m.tail(**dict(m.T_WORKS, gain_till=0.0))[0].values())
         sens.append(["Mount Keith", "low end", lab, g(road(0, Ct, Xt, ann, test)[0])])
+    for s in (dict(ae.SITES[0], sea=.59), dict(ae.SITES[0], sea=.50), ae.SITES[2]):
+        for lab, dr in (("8 / 21 / 28 t (used)", CHURN), ("21 t in every draw, the cells' yearly rate", (20.999, 21, 21.001)), ("14 / 21 / 28 t", (14, 21, 28)), ("8 / 21 / 40 t (withdrawn)", (8, 21, 40))):
+            sens.append([s["n"].split(",")[0], f"weekly churning, cold factor {s['sea']:.2f}", lab, g(churn_steady(s, draw=dr)[0])])
     for ys in (.5, 1.5, 2.0):
         sens.append(["Oman", "uptake per tonne of rock", f"x {ys}", g(oman("steady", ys)[0])])
     write("results.csv", "design,machine_c0,target20,if_works,if_works_pct,steady_expected,steady_pct,with_road,road_pct,net_t_per_yr_average,pass_if_works,pass_steady,pass_road,before_stable,chance_never_stable,main_limit".split(","), table)

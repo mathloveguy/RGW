@@ -1,5 +1,7 @@
 # Fifth Icelandic design: cheap carbonate and an enzyme instead of an amino acid
 
+> **Later finding (2 January 2027):** corrections since made to the fourth design are not in this note: 30 plants before the stable state instead of 100 (about $13 on its figure (c)) and the cooling-tower air of an average station instead of the largest (about $8); the packed surface is already counted here. It was not re-run: its figures are too low, and its verdict, a miss, is unaffected ([fourth design](../iceland4_s20/README.md)).
+
 AI model results from desk work, 2 January 2027. Nothing was measured, nobody was contacted, no expert has reviewed this. **A paper case.**
 
 **It misses. Resting on derived [D] and assumed [A] inputs, the best version costs $314 a net tonne expected in the stable state in Iceland (34.1 % of today's $919; target $184) and $1,020 in the Kenyan Rift (114 % of $898; target $180).** The amino-acid design it was meant to beat ([iceland4_s20](../iceland4_s20/README.md)) stands at $253 and $324; the closest machine is its optimised form, [iceland6_s20](../iceland6_s20/README.md), at $248 (27.0 %). Steam rules out the design as first assigned; in the better variant, steam-handling plant and extra wet surface both keep it above target.
@@ -103,3 +105,7 @@ The route is closed as designed. It would reopen on a measured release of CO2 fr
 ## After the red team (2 January 2027)
 
 The corrections made to iceland4_s20 are applied here, so both notes are computed alike. The pilot gate, whose pass marks we assumed, is removed from (c), and its failure chance from (d). The 5 % output cut for clogging is dropped, as reserve wells and re-drilling are already paid. D's (c) moved from $306 to $314 in Iceland and $981 to $1,020 in Kenya; (b) did not move. The labelled cases barely moved. The miss holds.
+
+## After the second red team (2 January 2027)
+
+Not re-run. The [fourth](../iceland4_s20/README.md) and [sixth](../iceland6_s20/README.md) designs now count 30 plants instead of 100 before the stable state, the tower air of an average station instead of the largest, and a heat customer at half the fields. This note still uses 100 plants and the larger tower air, so its figures are favourable by comparison. It misses the target without those changes, so the verdict does not move. Its comparison with the fourth design uses that note's earlier figures.
