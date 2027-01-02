@@ -1,5 +1,7 @@
 # A third geothermal design: one unit per steam field, part of the equipment bought as Chinese goods
 
+> **Later finding (2 January 2027):** of the 59,000 t a year of air capture in the Hellisheidi draft permit, 44,000 are named for Climeworks' two plants; about 15,000 are open to others. No cost figure here changes ([source audit](../evidence/verification_s20/findings_c.md)).
+
 AI model results from desk work, 2 January 2027. Nothing was measured, nobody was contacted, no expert has reviewed this. Every design here is a paper case.
 
 **It still misses.** Resting mostly on judged [A] inputs, the steady-state expected cost is $264 a net tonne in Iceland (28.7 % of today's $919; target $184) and $321 in the Kenyan Rift (35.8 % of $898; target $180), against $280 and $340 for the [first design](../iceland_s20/README.md).

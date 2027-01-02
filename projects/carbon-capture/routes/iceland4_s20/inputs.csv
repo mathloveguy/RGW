@@ -1,0 +1,80 @@
+input,low,mode,high,tag
+gly_kg,1.5,5,25,[A]; no loss per tonne found
+gly_usd,1.6,2.1,3.2,"[D] on [S] glycine 12,500-15,100 CNY/t and potash $935/t, plus 15 % freight [A]"
+host,0.87,0.96,0.98,[A]
+rel_plain,0.72,0.95,0.98,"[A], set so that the three reproduce iceland3_s20's mean output"
+rel_spared,0.82,0.96,0.98,[A]; a spared amine unit (Quest) reports about 98 % [U]
+uptake,0.7,1,1.05,[A]
+ret,0.3,0.65,0.8,[A]; share of the boiled-off steam the heating plant takes over the year
+brine_usd,1,3,10,[A]
+well_musd,1.5,2.5,5,[A]
+well_kgs,30,46,132,"[S] Hellisheidi draft permit: 46 a well at one site, 132 at another; low end [A]"
+field,1,3,8,[A]
+credit,0,0.01,0.05,"[A]; Orca audit stored 241.47 of 241.64 t captured [S, sibling]"
+retval,0.4,0.7,1,[A]; worth of that heat against steam
+ice,0,0.02,0.08,"[A]; output of the outdoor half, Iceland only"
+gly_heat,2.86,4,8.57,"[A]; one thesis, laboratory membrane rig, 3 M, no catalyst: 7.8 GJ sensible + 2.0 reaction + 1.9 vapour = 3.25 MWh with 90 % vapour-heat recovery, which the design does not buy"
+spare packed cells (a test),,0.25,,[A]
+"added for spared machines, share of release and compressor",,0.15,,[A]
+extra surface for glycinate,,0.2,,[A]
+"reclaimer, $ per t/y",,8.0,,[A]
+"heat-return exchangers, $ per t/y",,15.0,,[A]
+"meters, $/t",,0.5,,[A]
+"heat that cannot be returned, MWh/t",,1.44,,[U] calorimetry on sarcosinate
+"dissolving pressure, bar",,35.0,,[A]; permit maximum read 21-22
+"gate: solvent loss, kg",,10.0,,[A]
+"gate: heat, MWh",,4.5,,[A]
+"gate: site factor (author's; not used, a test)",,1.2,,[A]
+pilot misreads,,0.15,,[A]
+"field test, $ per plant built (author's; not used)",,4290000,,[A]
+"unit Iceland, Mt/y",,0.34,,[A]; half on tower air
+"unit Kenya, Mt/y",,0.32,,[A]; 0.22 on tower air
+"station power Iceland, low $/MWh",,22,,"[D] on [U]: inherited less about $5 transmission; mode 35, high 58"
+"station power Kenya, low $/MWh",,60,,"[A] around 73 [U] and a $70 ceiling [S]; mode 73, high 100"
+"power connection, $ per t/y",,9.0,,[A]
+wet surface in Icelandic air against 25-30 C,,2.07,,[D] on [S] flux 1.3e-5 to 8e-5 from -5 to 45 C
+"extra fan power outdoors, kWh/t",,135.0,,[N] iceland2_s20
+"technology pilot, $, in (d)",,100000000,,[A]
+most spare cells after the pilot (author's; not used),,0.4,,[A]
+"water per t CO2, Iceland",,36.6,,[D] on [S]
+"rejected: two half trains against one, cost ratio",,1.27,,[D] on [S] exponent
+"rejected: 12 h solvent buffer, $ per t/y",,40.3,,[D] on [A] $150/m3
+"inherited: installed-cost factor, factory goods",0.648,0.825,1.02,N texas_s20 [A]
+inherited: chance the saving does not appear,,0.3,,N texas_s20 [A]
+"inherited: extra field pipes, $ per t/y",0.0,25.0,75.0,A
+"inherited: single-train outage, share of output",0.0,0.02,0.08,A
+"inherited: unit size Iceland, Mt/y",,0.17,,D on N: tower air
+"inherited: unit size Kenya, Mt/y",,0.22,,D on N: tower air
+inherited: price,0.75,1,1.6,[A]
+inherited: lr,0.02,0.08,0.15,[A]
+inherited: u,0.55,0.85,0.94,"[A], set near two flue-gas plants"
+inherited: om,0.02,0.03,0.045,[A]
+inherited: kg,1,4,20,[A]
+inherited: usdkg,2.5,4,6,[A]
+inherited: life,6,12,20,[A]
+inherited: el,232,290,464,[D] on [A]
+inherited: heat,2,2.8,6,[A]
+inherited: mrv,1.9,2.7,8,[A]
+inherited: credit,0,0.03,0.15,[A]
+inherited: site,0.9,1,1.5,[A]
+inherited: hostfee,0,4,15,[A]
+inherited: clog,3,8,20,[A]
+inherited: pel Iceland,25,40,65,[A] on search summaries
+inherited: pheat Iceland,2,6,16,[A]
+inherited: sto Iceland,10,18,40,[A]
+inherited: carbon Iceland,0.01,0.02,0.04,[A]
+inherited: staff Iceland,8.62,14.4,28.8,[A]
+inherited: pel Kenya,78,114,205,[A] on search summaries
+inherited: pheat Kenya,3,8,20,[A]
+inherited: sto Kenya,12,24,60,[A]
+inherited: carbon Kenya,0.03,0.08,0.15,[A]
+inherited: staff Kenya,3.75,6.25,12.5,[A]
+"inherited: equipment today, $ per t/y: release",,402,,"[D] on [S] IEAGHG, half judged [A]"
+"inherited: equipment today, $ per t/y: compressor",,44.9,,"[D] on [S] IEAGHG, half judged [A]"
+"inherited: equipment today, $ per t/y: heat link",,50,,[A]
+"inherited: equipment today, $ per t/y: packed cells",,265,,[A]
+"inherited: equipment today, $ per t/y: sorbent fill",,80,,[A]
+"inherited: equipment today, $ per t/y: air duct",,50,,[A]
+inherited: chance of early closure,,0.08,,[A]
+inherited: chance of clogging,,0.3,,[A]
+inherited: chance the stable state never comes,,0.62,,[D] on [A]

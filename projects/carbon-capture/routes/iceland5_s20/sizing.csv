@@ -1,0 +1,113 @@
+place,design,quantity,value
+Iceland,C,"air temperature, C",25
+Iceland,C,"boiling temperature, C",50
+Iceland,C,approach to equilibrium,0.9
+Iceland,C,"carbonate converted, rich, %",7.18
+Iceland,C,"CO2 carried, kg per m3",2.66
+Iceland,C,"solution, m3 per t",377
+Iceland,C,"steam, mol per mol",181
+Iceland,C,"heat, MWh per t",51.8
+Iceland,C,"steam volume, million m3 per t",1
+Iceland,C,"vacuum pumps, kWh per t",80.9
+Iceland,C,"solution pumps, kWh per t",37.4
+Iceland,C,"all power, kWh per t",721
+Iceland,C,"wet surface, m2 per t/y",215
+Iceland,C,"iceland4_s20 wet surface in warm air, m2 per t/y",59.1
+Iceland,C,"unit size, Mt/y",0.17
+Iceland,C,"heat use, MW",1000
+Iceland,C,"station condenser heat, MW",1280
+Iceland,C,"most the station's whole condenser heat could drive, Mt/y",0.217
+Iceland,C,"steam recompression instead (8 K lift, 70 %), kWh per t",1750
+Iceland,C,"equipment at maturity, $ per t/y: condensers",162
+Iceland,C,"equipment at maturity, $ per t/y: cooling tower",283
+Iceland,C,"equipment at maturity, $ per t/y: vacuum column",163
+Iceland,C,"equipment at maturity, $ per t/y: lean-rich exchanger",8.08
+Iceland,C,"equipment at maturity, $ per t/y: vacuum pumps",5.69
+Iceland,C,"equipment at maturity, $ per t/y: solution pumps",8.93
+Iceland,C,"equipment at maturity, $ per t/y: packed cells",203
+Iceland,C,"equipment at maturity, $ per t/y: compressor",21.9
+Iceland,C,"equipment at maturity, $ per t/y: heat link",19.7
+Iceland,D,"air temperature, C",5
+Iceland,D,"boiling temperature, C",26
+Iceland,D,approach to equilibrium,0.8
+Iceland,D,"carbonate converted, rich, %",9.26
+Iceland,D,"CO2 carried, kg per m3",3.42
+Iceland,D,"solution, m3 per t",292
+Iceland,D,"steam, mol per mol",64.6
+Iceland,D,"heat, MWh per t",19.6
+Iceland,D,"steam volume, million m3 per t",1.22
+Iceland,D,"vacuum pumps, kWh per t",284
+Iceland,D,"solution pumps, kWh per t",29
+Iceland,D,"all power, kWh per t",888
+Iceland,D,"wet surface, m2 per t/y",139
+Iceland,D,"iceland4_s20 wet surface in warm air, m2 per t/y",59.1
+Iceland,D,"unit size, Mt/y",0.286
+Iceland,D,"heat use, MW",640
+Iceland,D,"station condenser heat, MW",1280
+Iceland,D,"most the station's whole condenser heat could drive, Mt/y",0.573
+Iceland,D,"steam recompression instead (8 K lift, 70 %), kWh per t",675
+Iceland,D,"equipment at maturity, $ per t/y: condensers",61.4
+Iceland,D,"equipment at maturity, $ per t/y: cooling tower",0
+Iceland,D,"equipment at maturity, $ per t/y: vacuum column",108
+Iceland,D,"equipment at maturity, $ per t/y: lean-rich exchanger",5.01
+Iceland,D,"equipment at maturity, $ per t/y: vacuum pumps",47.1
+Iceland,D,"equipment at maturity, $ per t/y: solution pumps",6.92
+Iceland,D,"equipment at maturity, $ per t/y: packed cells",167
+Iceland,D,"equipment at maturity, $ per t/y: compressor",18.2
+Iceland,D,"equipment at maturity, $ per t/y: heat link",16.4
+Kenya,C,"air temperature, C",30
+Kenya,C,"boiling temperature, C",50
+Kenya,C,approach to equilibrium,0.9
+Kenya,C,"carbonate converted, rich, %",5.92
+Kenya,C,"CO2 carried, kg per m3",2.19
+Kenya,C,"solution, m3 per t",457
+Kenya,C,"steam, mol per mol",270
+Kenya,C,"heat, MWh per t",76.6
+Kenya,C,"steam volume, million m3 per t",1.49
+Kenya,C,"vacuum pumps, kWh per t",95.8
+Kenya,C,"solution pumps, kWh per t",45.3
+Kenya,C,"all power, kWh per t",872
+Kenya,C,"wet surface, m2 per t/y",275
+Kenya,C,"iceland4_s20 wet surface in warm air, m2 per t/y",59.1
+Kenya,C,"unit size, Mt/y",0.22
+Kenya,C,"heat use, MW",1920
+Kenya,C,"station condenser heat, MW",1630
+Kenya,C,"most the station's whole condenser heat could drive, Mt/y",0.186
+Kenya,C,"steam recompression instead (8 K lift, 70 %), kWh per t",2610
+Kenya,C,"equipment at maturity, $ per t/y: condensers",264
+Kenya,C,"equipment at maturity, $ per t/y: cooling tower",460
+Kenya,C,"equipment at maturity, $ per t/y: vacuum column",268
+Kenya,C,"equipment at maturity, $ per t/y: lean-rich exchanger",8.09
+Kenya,C,"equipment at maturity, $ per t/y: vacuum pumps",7.4
+Kenya,C,"equipment at maturity, $ per t/y: solution pumps",11.9
+Kenya,C,"equipment at maturity, $ per t/y: packed cells",255
+Kenya,C,"equipment at maturity, $ per t/y: compressor",22
+Kenya,C,"equipment at maturity, $ per t/y: heat link",19.8
+Kenya,D,"air temperature, C",18
+Kenya,D,"boiling temperature, C",33
+Kenya,D,approach to equilibrium,0.85
+Kenya,D,"carbonate converted, rich, %",6.91
+Kenya,D,"CO2 carried, kg per m3",2.56
+Kenya,D,"solution, m3 per t",391
+Kenya,D,"steam, mol per mol",139
+Kenya,D,"heat, MWh per t",40.5
+Kenya,D,"steam volume, million m3 per t",1.79
+Kenya,D,"vacuum pumps, kWh per t",355
+Kenya,D,"solution pumps, kWh per t",38.8
+Kenya,D,"all power, kWh per t",1130
+Kenya,D,"wet surface, m2 per t/y",214
+Kenya,D,"iceland4_s20 wet surface in warm air, m2 per t/y",59.1
+Kenya,D,"unit size, Mt/y",0.176
+Kenya,D,"heat use, MW",813
+Kenya,D,"station condenser heat, MW",1630
+Kenya,D,"most the station's whole condenser heat could drive, Mt/y",0.352
+Kenya,D,"steam recompression instead (8 K lift, 70 %), kWh per t",1420
+Kenya,D,"equipment at maturity, $ per t/y: condensers",140
+Kenya,D,"equipment at maturity, $ per t/y: cooling tower",0
+Kenya,D,"equipment at maturity, $ per t/y: vacuum column",211
+Kenya,D,"equipment at maturity, $ per t/y: lean-rich exchanger",4.62
+Kenya,D,"equipment at maturity, $ per t/y: vacuum pumps",48.7
+Kenya,D,"equipment at maturity, $ per t/y: solution pumps",10.2
+Kenya,D,"equipment at maturity, $ per t/y: packed cells",223
+Kenya,D,"equipment at maturity, $ per t/y: compressor",23.8
+Kenya,D,"equipment at maturity, $ per t/y: heat link",21.4

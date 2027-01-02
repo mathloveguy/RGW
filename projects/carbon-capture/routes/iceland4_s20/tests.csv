@@ -1,0 +1,119 @@
+place,case,steady_expected,ratio
+Kenya,"0.16 Mt, all on tower air, instead of 0.32 Mt",292,0.326
+Iceland,"design (first 50,000 draws)",227,0.247
+Iceland,no gate: design without pilot selection,244,0.265
+Iceland,the author's published design,216,0.235
+Iceland,add back meters,219,0.238
+Iceland,add back station power,226,0.246
+Iceland,"add back choosing fields (site factor 1.2, test cost paid)",228,0.248
+Iceland,spare cells sized by the pilot and fields chosen,226,0.246
+Iceland,"best well takes 60 kg/s, not 132",234,0.255
+Iceland,"one unit of 0.015 Mt, the permitted room not named for Climeworks",383,0.417
+Iceland,"one unit of 0.059 Mt, if the Climeworks allocation could also be used",278,0.303
+Iceland,"sarcosinate, no spared machines, no heat return (no untested element but the wells and pilot)",235,0.255
+Iceland,design without step G,227,0.248
+Iceland,design without step O,228,0.248
+Iceland,design without step H,237,0.258
+Iceland,design without step W,235,0.255
+Iceland,design without step P,244,0.265
+Iceland,design without step S,236,0.257
+Iceland,solvent loss as iceland3_s20's range (1 / 4 / 20 kg),224,0.243
+Iceland,solvent loss three times the range,271,0.295
+Iceland,solvent loss 5 kg always,221,0.241
+Iceland,credit shortfall as before (0 / 3 / 15 %),227,0.247
+Iceland,release train no better for its spares,233,0.253
+Iceland,uptake range 50 / 90 / 105 %,241,0.262
+Iceland,no heat returned,239,0.26
+Iceland,wells at twice the price,244,0.265
+Iceland,46 kg/s is the best a well does,242,0.264
+Iceland,capital falls 5 % a doubling,247,0.268
+Iceland,no factory saving and 5 % a doubling after 30 plants,255,0.278
+Iceland,gate at 7 kg and 3.5 MWh,239,0.26
+Iceland,after 1 plants,285,0.311
+Iceland,after 10 plants,252,0.274
+Iceland,after 30 plants,239,0.26
+Iceland,after 300 plants,218,0.237
+Iceland,after 1000 plants,209,0.227
+Iceland,after 10000 plants,196,0.213
+Iceland,spare cells 25 % everywhere,229,0.249
+Iceland,"spare cells sized by the pilot, as published",225,0.245
+Iceland,no spared machines,228,0.248
+Iceland,neither,228,0.248
+Iceland,unit of 0.17 Mt,236,0.257
+Iceland,unit of 0.50 Mt,222,0.242
+Iceland,unit of 0.80 Mt,217,0.236
+Iceland,station owner builds and charges itself no fee,220,0.239
+Iceland,no closures,224,0.243
+Iceland,solvent loss 1 kg,211,0.229
+Iceland,heat 2 MWh,199,0.216
+Iceland,stack 1: 0.5 Mt and no fee,215,0.234
+Iceland,release plant at half price,210,0.229
+Iceland,stack 2: that and half-price release plant,200,0.218
+Iceland,stack 3: solvent loss 1 kg and heat 2 MWh,188,0.205
+Iceland,heat centred on 2.8 MWh,213,0.232
+Iceland,heat centred on 3.1 MWh,216,0.235
+Iceland,heat centred on 5.1 MWh,250,0.272
+Iceland,"heat centred on 5.1 MWh, no pilot gate",257,0.28
+Iceland,"ordinary drift eliminator, 0.02 % (about 70 kg more, no gate)",422,0.459
+Iceland,release plant price +40 %,241,0.262
+Iceland,outdoor cells need 3 times the surface,234,0.255
+Iceland,returned heat worth as much as steam,222,0.242
+Iceland,"FLOOR of the family 1: everything works, central values",147,0.16
+Iceland,FLOOR of the family 2: every input at its best end,93.7,0.102
+Iceland,(d) if the earlier 62 % already counts a failed technology pilot,318,0.346
+Iceland,"expected, if equipment and its upkeep were free",132,0.144
+Kenya,"design (first 50,000 draws)",294,0.327
+Kenya,no gate: design without pilot selection,315,0.351
+Kenya,the author's published design,258,0.287
+Kenya,add back meters,282,0.314
+Kenya,add back station power,270,0.3
+Kenya,"add back choosing fields (site factor 1.2, test cost paid)",295,0.328
+Kenya,spare cells sized by the pilot and fields chosen,292,0.325
+Kenya,"best well takes 60 kg/s, not 132",307,0.342
+Kenya,design without step G,288,0.32
+Kenya,design without step O,294,0.327
+Kenya,design without step H,307,0.342
+Kenya,design without step W,296,0.33
+Kenya,design without step P,315,0.351
+Kenya,design without step S,292,0.326
+Kenya,solvent loss as iceland3_s20's range (1 / 4 / 20 kg),289,0.322
+Kenya,solvent loss three times the range,338,0.377
+Kenya,solvent loss 5 kg always,286,0.319
+Kenya,credit shortfall as before (0 / 3 / 15 %),294,0.327
+Kenya,release train no better for its spares,299,0.333
+Kenya,uptake range 50 / 90 / 105 %,308,0.342
+Kenya,brine costs as steam,307,0.342
+Kenya,wells at twice the price,327,0.364
+Kenya,46 kg/s is the best a well does,323,0.36
+Kenya,capital falls 5 % a doubling,314,0.35
+Kenya,no factory saving and 5 % a doubling after 30 plants,323,0.36
+Kenya,gate at 7 kg and 3.5 MWh,309,0.345
+Kenya,after 1 plants,355,0.395
+Kenya,after 10 plants,319,0.356
+Kenya,after 30 plants,306,0.341
+Kenya,after 300 plants,284,0.316
+Kenya,after 1000 plants,275,0.306
+Kenya,after 10000 plants,260,0.29
+Kenya,spare cells 25 % everywhere,294,0.328
+Kenya,"spare cells sized by the pilot, as published",291,0.324
+Kenya,no spared machines,293,0.327
+Kenya,neither,293,0.327
+Kenya,unit of 0.16 Mt,292,0.326
+Kenya,unit of 0.50 Mt,294,0.327
+Kenya,station owner builds and charges itself no fee,286,0.319
+Kenya,no closures,289,0.322
+Kenya,solvent loss 1 kg,275,0.307
+Kenya,heat 2 MWh,247,0.275
+Kenya,heat centred on 2.8 MWh,271,0.302
+Kenya,heat centred on 3.1 MWh,276,0.307
+Kenya,heat centred on 5.1 MWh,330,0.367
+Kenya,"heat centred on 5.1 MWh, no pilot gate",340,0.378
+Kenya,"ordinary drift eliminator, 0.02 % (about 70 kg more, no gate)",492,0.548
+Kenya,release plant price +40 %,309,0.344
+Kenya,outdoor cells need 3 times the surface,303,0.338
+Kenya,returned heat worth as much as steam,294,0.327
+Kenya,"FLOOR of the family 1: everything works, central values",194,0.216
+Kenya,FLOOR of the family 2: every input at its best end,109,0.121
+Kenya,(d) if the earlier 62 % already counts a failed technology pilot,410,0.457
+Kenya,"expected, if equipment and its upkeep were free",191,0.213
+Iceland,"Hellisheidi only: 14 % of the gas into the second plant's spare permitted wells, at field cost only",225,0.245

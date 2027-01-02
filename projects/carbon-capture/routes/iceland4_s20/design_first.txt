@@ -1,0 +1,46 @@
+Written 2 January 2027 before iceland4_s20.py was first run.
+
+Target: Iceland C0 919, 20 % = 184; Kenya 898, 180. Start: iceland3_s20, 264 and 321. Its check: (c) minus (b) is 108, from solvent 22, output 20,
+heat 15, power/storage/site 15, credit 11, the rest 25. Each change below must name what it costs and where it falls short.
+
+G  Glycinate instead of sarcosinate. $1.6 / 2.1 / 3.2 a kg (glycine and potash quotes). Charged against it: loss 1.5 / 5 / 25 kg instead of 1 / 4 / 20
+   (a laboratory lost 53 % in three weeks in pure oxygen at 90 C), 20 % more wet surface, a reclaimer at $8 per t/y.
+O  Output. Inherited 55 / 85 / 94 % minus a single-train loss is split into host and wells, release train, and uptake, set so that the product has the
+   same mean. Then: 25 % spare packed cells against weak uptake; spared pumps, exchangers and compressor (+15 % on release and compressor).
+   Two half trains are rejected: at exponent 0.65 they cost 27 % more, not the 15 % my own check assumed. A solvent buffer is rejected: 12 hours
+   is about $41 per t/y in tank and solvent.
+H  Heat. Iceland: the steam boiled off in the stripper is condensed into the station's district-heating water, so only reaction and solution heat
+   is used up. Only at stations that have a heating plant. Exchangers $15 per t/y; return 30 / 65 / 80 % of the steam part. Kenya: unit cut to
+   0.16 Mt so that reinjected brine carries the normal heat need; heat beyond it is turbine steam.
+W  Wells. Dissolve at 35 instead of 21 bar: less water, fewer wells. Wells priced one by one from the permit's flows, with half as many again in
+   reserve. This also removes a double count of mine: the inherited $18 chain price contains compression and pumping already charged elsewhere.
+M  Meter. Duplicate mass meters on the injected gas, $0.5 a tonne; credit shortfall 0 / 1 / 5 % instead of 0 / 3 / 15.
+P  Pilot gate. One technology pilot: go on only if loss <= 10 kg and heat <= 4.5 MWh. One test at every field ($3 million, 70 % pass): build only if the
+   site factor is <= 1.2. One pilot in seven misreads (then no limit applies). Field tests are charged in (c); the chance that the technology
+   pilot fails is added to the chance that the stable state never comes, in (d).
+Also charged: the release plant grows with the heat need (not in earlier designs).
+Guess before computing: 185-205 with the gate. Order of steps fixed: G, O, H, W, M, P.
+
+ADDED AFTER THE FIRST RESULT (first result: Iceland 211, Kenya 264; the guess of 185-205 was wrong, equipment with upkeep is $24 over). Written before the second run.
+S  Scale past the tower air. 0.34 Mt at a field: half on tower air, half on outdoor cells of its own. Charged: 2.07 times the wet surface in Iceland's cold air
+   (none extra in Kenya), 135 kWh more fan power per tonne on that half, 0 / 2 / 8 % of output for ice and wind (Iceland), fewer ducts. Kenya keeps whichever size is cheaper.
+Pa The pilot also measures uptake: spare cells are then added only as needed, up to 40 %, instead of 25 % everywhere.
+Corrections that raise cost: the higher pressure needs a dearer compressor; returned heat displaces hot water, worth less than steam (40 / 70 / 100 %); the
+   technology pilot itself ($100 million) enters (d).
+Rejected: recompressing the stripper's steam (power costs as much as the steam saved); putting loaded brine straight down with no release plant (too little alkali).
+
+ADDED AFTER THE SECOND RESULT (Iceland 203, Kenya 260; S does not pay in Kenya, so Kenya keeps 0.16 Mt). Written before the third run.
+E  Power taken at the station's own busbar, at what the station would otherwise be paid, with $9 per t/y for the connection: Kenya 60 / 73 / 100 $/MWh instead of
+   78 / 114 / 205; Iceland 22 / 35 / 58 instead of 25 / 40 / 65 (transmission about $5). Needs the station owner's agreement.
+No further step will be added: whatever the third run gives is the result.
+
+AFTER THE THIRD RESULT (Iceland 201, Kenya 240). With station power, the larger size does pay in Kenya (235 against 240). By the rule written under S, Kenya
+takes 0.32 Mt, of which 0.22 Mt on tower air. Iceland is unchanged. This is the published design.
+
+CHECKER (second AI session, 2 January 2027), after seeing every result. Taken out of the design and kept as tests: duplicate meters (no source
+that a meter removes the crediting shortfall); power at the station's busbar (a cheaper price with no source that it may be bought, and today's
+plant is not given it); choosing fields (figure (c) is for an average site); spare cells sized exactly by a pilot. Kept: glycinate, spared
+machines, heat return, 35 bar wells, technology pilot, larger unit. Result: Iceland 201 -> 213, Kenya 235 -> 271.
+The design specifies a drift eliminator of the grade measured in the KOH air-contactor pilot (outflow under 0.6 mg KOH per m3).
+After the source audit: release heat for glycinate centred on 4.0 MWh (range 2.86 to 8.57), no catalyst bought, in place of the 2.8 inherited
+from sarcosinate. Iceland 213 -> 227, Kenya 271 -> 294.

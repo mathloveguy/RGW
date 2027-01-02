@@ -1,0 +1,27 @@
+key,url,what_was_read,date_opened,status
+permit,https://ust.is/library/sida/atvinnulif/starfsleyfi-og-eftirlitsskyrslur/Final-Draft%20permit%20Carbfix%20hf-%20storage%20of%20carbon%20dioxide%20at%20Hellishei%c3%b0i-%20revised%20version%20may%202024.pdf,"page 16: 106,000 t a year in all; 47,000 is station gas; second air plant 40,000 t, 92 kg/s in 2 wells, 21 bar; Husmuli 132 kg/s, one main well",2027-01-02,opened in an earlier session of the same day
+glycine,https://www.guidechem.com/price/en/56-40-6.html,"glycine 12,500 yuan a tonne, three-month average 15,108",2027-01-02,opened in an earlier session of the same day
+potash,https://www.intratec.us/chemical-markets/potassium-hydroxide-price,"935 dollars a tonne FOB China, May 2026; page calls its figures illustrative",2027-01-02,opened
+ochedi2024,https://ideas.repec.org/a/wly/greenh/v14y2024i6p1025-1036.html,abstract: glycinate lost 53 % in about three weeks in pure oxygen at 90 C and 3 bar; no loss per tonne of CO2,2027-01-02,opened
+custelcean2019,https://www.osti.gov/biblio/1606973,abstract: glycinate and sarcosinate take CO2 from air; capacities only; no heat or loss for the solutions,2027-01-02,opened
+glyk2024,https://www.aminer.org/pub/660cf5f613fb2c6cf623d640/evaluation-of-potassium-glycinate-as-a-green-solvent-for-direct-air-capture,"page did not load; search summary: capacity and mass transfer comparable with MEA, 20-90 C cycle in a membrane contactor",2027-01-02,search summary only
+kiani2024,https://doi.org/10.1002/ghg.2302,"search summary: amino-acid salts degrade faster than MEA at 120-150 C, resist oxygen better; proline and sarcosine preferred",2027-01-02,search summary only
+ksar_flux,https://www.osti.gov/pages/biblio/2474761-sub-ambient-performance-potassium-sarcosinate-direct-air-capture-applications-co2-flux-viscosity-measurements,abstract: 1 M sarcosinate 1.3e-5 to 8.0e-5 mol/m2/s from -5 to 45 C,2027-01-02,opened
+ksar_heat,,"search summary: calorimetry on 3 M sarcosinate, 1.5 GJ sensible and 3.68 GJ desorption per tonne, evaporation extra",2027-01-02,search summary only
+hell_heat,https://pangea.stanford.edu/ERE/db/IGAstandard/record_detail.php?id=7242,abstract: separated water at 120 C heats district water to 88 C,2027-01-02,opened
+hell_plant,https://www.power-technology.com/projects/hellisheidi-geothermal-power-plant/,"303 MWe and 200 MWth; 133 MWth more planned for 2030; groundwater warmed to 50 C by turbine steam, then to 83-93 C",2027-01-02,opened
+quest,https://open.alberta.ca/dataset/00bafb16-6e20-407b-9752-77acec295ff7/resource/db8dfadf-e485-4b4f-bcbb-cbf8020e19b5/download/operating-reliability-data-2017.pdf,"refused access; search summary: about 98 % availability, spared pumps caused no downtime",2027-01-02,search summary only
+kenya_price,https://www.thinkgeoenergy.com/kenya-seeks-tax-breaks-to-keep-geothermal-power-prices-low/,ministry wants geothermal tariffs below about 0.07 dollars a kWh,2027-01-02,opened
+kenya_price2,https://nation.africa/kenya/business/tariff-cut-saves-consumers-costly-thermal-power-pain-8906730,search summary: geothermal averaged 9.48 shillings a kWh (0.073 dollars),2027-01-02,search summary only
+ice_trans,https://askjaenergy.com/2017/03,"search summary: about 5 dollars a MWh between industrial power prices with and without transmission, 2017",2027-01-02,search summary only
+iceland3_s20,../iceland3_s20/README.md,"starting design, prices, scale, risks",2027-01-02,sibling note
+iceland_s20,../iceland_s20/README.md,"inherited inputs, C0, chance of never reaching the stable state, fallback",2027-01-02,sibling note
+iceland2_s20,../iceland2_s20/README.md,fan power of outdoor cells; why one field's hot water cannot be shared,2027-01-02,sibling note
+glycine_chk,https://www.guidechem.com/price/en/56-40-6.html,"checker: 12,500 yuan a tonne, three-month average 15,108, industrial grade, dated 31 December 2026",2027-01-02,opened
+keith2018,https://www.jefftk.com/keith2018.pdf,"checker: pilot air contactor outflow under 0.6 mg KOH per m3, with a cellular drift eliminator",2027-01-02,opened
+natcomm2024,https://www.nature.com/articles/s41467-024-51908-3,"checker: 3 M potassium glycinate, air purge at 55 C, 7 days: 16.7 mmol of amine lost per mol (MEA 29.2), degradation and evaporation together",2027-01-02,opened (page summary)
+thesis,https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/c6eb2a9d-0a6f-4458-9729-95acbeb88270/content,"glycinate from air, laboratory: 11.2 GJ a tonne, apparently before heat of reaction; lean loading advised above 0.23",2027-01-02,sibling note; not reopened by the checker
+permit_audit,same as permit,"checker, after the source audit: section 1.2 names 44,000 t a year for Climeworks' Orca and Mammoth and 15,000 t for a DAC innovation park; page-16 rates are permitted maxima",2027-01-02,opened
+thesis_audit,https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/c6eb2a9d-0a6f-4458-9729-95acbeb88270/content,"checker: 11.2 GJ a tonne is Equation 3.8, sensible heat only of a membrane vacuum module (90 % heat recovery assumed, divided by its CO2 flux) with 6 wt% catalyst; not a stripper's release heat",2027-01-02,opened
+thesis_ch6,https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/c6eb2a9d-0a6f-4458-9729-95acbeb88270/content,"checker: chapter 6, 3 M glycinate without catalyst, 7.8 GJ a tonne sensible heat only; reaction and water-vapour terms to be added (the thesis uses 2.0 and 1.9 GJ for another solvent, assuming 90 % recovery)",2027-01-02,opened
+

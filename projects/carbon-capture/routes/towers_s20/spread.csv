@@ -1,0 +1,4 @@
+place,steady_expected,p10,p90,share_of_draws_at_or_below_20pct,net_t_per_t_of_size_expected,net_if_works
+Wyoming,458,360,608,0,0.409,0.578
+River Bend,358,289,456,0,0.566,0.762
+Korea,643,497,881,0,0.341,0.511

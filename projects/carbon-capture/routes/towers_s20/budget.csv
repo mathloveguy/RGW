@@ -1,0 +1,28 @@
+place,line,if_it_works,steady_expected
+Wyoming,equipment capital,105,171
+Wyoming,upkeep,23.7,41.5
+Wyoming,staff,13.1,21.3
+Wyoming,sorbent and packing,25.3,52.1
+Wyoming,electricity,40.2,48.4
+Wyoming,lost power from steam,50.4,74.7
+Wyoming,storage,22.4,35.2
+Wyoming,monitoring and host fee,7.51,13.1
+Wyoming,TOTAL,288,458
+River Bend,equipment capital,63.8,103
+River Bend,upkeep,18,30.1
+River Bend,staff,9.94,15.4
+River Bend,sorbent and packing,23,47.4
+River Bend,electricity,39,46.3
+River Bend,lost power from steam,48.9,71.3
+River Bend,storage,19.6,32.7
+River Bend,monitoring and host fee,7.28,12.5
+River Bend,TOTAL,229,358
+Korea,equipment capital,114,203
+Korea,upkeep,26.8,49.9
+Korea,staff,14.8,25.6
+Korea,sorbent and packing,28.1,62.1
+Korea,electricity,52.8,65
+Korea,lost power from steam,66.2,100
+Korea,storage,73.9,122
+Korea,monitoring and host fee,8.25,15.6
+Korea,TOTAL,385,643

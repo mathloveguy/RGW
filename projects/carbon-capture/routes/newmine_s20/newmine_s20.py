@@ -7,7 +7,9 @@ Revision after the source audit (2 January 2027): reacted shares 0.40 / 0.50 / 0
 turning gains 21 / 15 / 3.7 t per hectare; carried rows are the range over the stated shares, the derived case apart; Dumont's brucite (assumed)
 as a range; passmap.csv and the lowest passing brucite content (checks.csv) are built here.
 Check of the revision (2 January 2027): low turning gain 3.2 t, not 3.7; the 0.40 share with its source's own grade and uptake; the cold factor
-(0.60, 0.50) carried in the Dumont and Crawford ranges; pass map over both; pass map and break-evens in parallel processes, same results."""
+(0.60, 0.50) carried in the Dumont and Crawford ranges; pass map over both; pass map and break-evens in parallel processes, same results.
+Second source audit (2 January 2027): carried turning gains 7.9 and 3.2 t (the cells at 20 turns); 15 t kept apart as an assumption; the 0.50 and 0.55
+shares with the 2.5 % grade their sources state; sensitivities at 7.9 t; smaller tailings areas added."""
 import csv, math, os, random, sys
 from multiprocessing import Pool
 sys.dont_write_bytecode = True
@@ -32,10 +34,11 @@ RETRO = dict(pu=(10, 25, 80), mrv=1.0, oneoff=2e6)          # mineral_s20's case
 # reacted share and the Mount Keith reference grade the model scales from (share = 39,800 t / capacity at that grade)
 REFS = ((2.5, "0.25 derived"), (1.5, "0.40"), (1.2, "0.50"), (1.09, "0.55"))
 STATED = (1.5, 1.2, 1.09)
-SHARE_TAG = {2.5: "D: 39,800 t / 166,000 t", 1.5: "S: modelled, Paulo 2023", 1.2: "S: sentence without support", 1.09: "S: second-hand"}
-GAINS = (21.0, 15.0, 3.2)
+SHARE_TAG = {2.5: "D: 39,800 t / 166,000 t", 1.5: "S: modelled, Paulo 2023", 1.2: "S: sentence without support", 1.09: "S: Wilson 2014 as quoted by Paulo 2023"}
+CARRIED, ASSUMED = s20.CARRIED, s20.ASSUMED
+GAINS = (21.0, 15.0, 7.9, 3.2)
 WINTERS = (.60, .50)
-GAIN_TAG = {21.0: "D from M: outdoor cells", 15.0: "A: central draw", 3.2: "D: low reading of the cells"}
+GAIN_TAG = {21.0: "D from M: yearly rate of the cells, needs the interval not to matter", 15.0: "A: on no page", 7.9: "D from M: cells, weekly phase, 20 turns", 3.2: "D from M: cells, whole test, 20 turns"}
 BRUCITE = (1.0, 1.5, 2.0, 3.0, 5.0)                          # Dumont, percent, all [A]; only "up to 10 %" is published
 SITES = {3: ("Dumont", "Quebec", 1010, 616), 1: ("Baptiste", "British Columbia", 873, 552),
          2: ("Crawford", "Ontario", 1010, 616), 4: ("Turnagain", "British Columbia", 873, 552)}
@@ -163,12 +166,12 @@ def main():
                     got[i, ref, gain, w] = (floor, bc, c, d, bn, cn, never, retro)
                     readings.append([name, rl, gain, g(floor), g(bc), g(c), g(d), g(100 * c / c0, 1), g(.2 * c0), "yes" if c <= .2 * c0 else "no",
                                      "yes" if c <= .2 * CHEAP_C0 else "no", "yes" if c <= .2 * lo else "no", g(retro), g(cn), g(5 * c), w])
-                    if gain in (15.0, 3.2) and w == cold0:
+                    if gain in CARRIED and w == cold0:
                         for k, v in ln.items(): lines.append([name, rl, gain, k, g(v, 1), g(.2 * c0)])
         with_w(i, 6, cold0)
-        for derived, refs in ((False, STATED), (True, (2.5,))):
-            v = [got[i, ref, gain, w] for w in winters for ref in refs for gain in (15.0, 3.2)]
-            tag = " (derived share 0.25)" if derived else ""
+        for derived, refs, gains in ((False, STATED, CARRIED), (True, (2.5,), CARRIED), (False, STATED, ASSUMED)):
+            v = [got[i, ref, gain, w] for w in winters for ref in refs for gain in gains]
+            tag = " (derived share 0.25)" if derived else " (assumed gain 15 t)" if gains == ASSUMED else ""
             limit = "mine not built; extra uptake unmeasured" + ("; rests on an assumed 2 % brucite and on the winter" if name == "Dumont" else "")
             rng = lambda j: (min(x[j] for x in v), max(x[j] for x in v))
             rs = lambda j: f"{g(rng(j)[0])}-{g(rng(j)[1])}"
@@ -179,7 +182,7 @@ def main():
                            "1 (pilot-tailings plots, then 1 operation for 3+ years)", g(v[0][0]), rs(1), rs(2), rs(3), g(v[0][6], 2), "not computed",
                            f"{v[0][0] / c0:.3f}", fr(1), fr(2), fr(3), meets(2), meets(3), rs(5), limit])
             for variant, val in (("current cost (T3)", (c0, c0)), ("floor (T3)", (v[0][0],) * 2), ("if it works (T3)", rng(1)), ("steady expected (S20)", rng(2)), ("expected (E20)", rng(3))):
-                ledger.append(["designed-in turned tailings" + (", derived pessimistic case" if derived else ""), f"{variant}: {name}", "AI model " + ("floor" if variant[0] == "f" else "design"), 2025, "", "",
+                ledger.append(["designed-in turned tailings" + (", derived pessimistic case" if derived else ", assumed gain 15 t" if gains == ASSUMED else ""), f"{variant}: {name}", "AI model " + ("floor" if variant[0] == "f" else "design"), 2025, "", "",
                                g(val[0]), g(v[0][0]), "A", "" if variant[0] in "cf" else g(rng(5)[0] / 1e6, 4),
                            "turning, thin lifts, measuring, overhead, fee, one-off, steady risks",
                            ("PAPER CASE: " if val[0] <= 100 else "") + "mine not built; no uptake measured at scale", "gain per turn; share reacting anyway; brucite grade", "sources.csv", "D on A, S, U"])
@@ -192,7 +195,7 @@ def main():
                 supply.append([rl, gain, g(sum(x for _, x in hit)), "; ".join(x for x, _ in hit) or "none", g(sum(x for _, x in cheap)), "; ".join(x for x, _ in cheap) or "none", w])
     # what measured gain would be needed (factor on both uptake draws), every site and the two end readings
     for i, (name, prov, c0, lo) in SITES.items():
-        for ref, gain, rl in ((1.2, 15.0, "share 0.50, 15 t"), (1.5, 3.2, "share 0.40, 3.2 t"), (2.5, 3.2, "share 0.25 derived, 3.2 t")):
+        for ref, gain, rl in ((1.2, 7.9, "share 0.50, 7.9 t"), (1.5, 7.9, "share 0.40, 7.9 t"), (1.5, 3.2, "share 0.40, 3.2 t"), (2.5, 3.2, "share 0.25 derived, 3.2 t")):
             low, high = 0.2, 8.0
             for _ in range(18):
                 mid = math.sqrt(low * high)
@@ -208,17 +211,17 @@ def main():
                            ("not adopted: pass price 5/12/40 (mineral_s20 V1)", dict(DESIGN, pu=(5, 12, 40))),
                            ("pass price at contract farm rates 30/50/80", dict(DESIGN, pu=(30, 50, 80))),
                            ("measuring not shared", dict(DESIGN, mrv=1.0))):
-                sens.append([name, rl, lab, g(steady(i, ref, 15.0, d)[0])])
+                sens.append([name, rl, lab, g(steady(i, ref, 7.9, d)[0])])
     for i, idx, val, lab in ((3, 5, 1.0, "brucite 1.0 % instead of the assumed 2.0 %"), (3, 5, 1.5, "brucite 1.5 % instead of 2.0 %"),
-                             (3, 6, .58, "cold factor 0.58 (five months of twelve)"), (3, 6, .50, "cold factor 0.50 (April lost too)"), (3, 6, .45, "cold factor 0.45 instead of 0.60"), (2, 10, .25, "a quarter of the brucite left for air after slurry injection"),
+                             (3, 6, .58, "cold factor 0.58 (five months of twelve)"), (3, 6, .50, "cold factor 0.50 (April lost too)"), (3, 6, .45, "cold factor 0.45 instead of 0.60"), (3, 4, 1500, "tailings area 1,500 ha instead of 2,090"), (3, 4, 1045, "tailings area halved"), (2, 10, .25, "a quarter of the brucite left for air after slurry injection"),
                              (2, 10, .10, "a tenth left for air"), (2, 10, 1.0, "no injection: all left for air"), (1, 5, 1.0, "brucite 1.0 % instead of 1.8 %")):
         keep = tw.W[i]; with_w(i, idx, val)
         for ref, rl in REFS:
-            sens.append([SITES[i][0], rl, lab, g(steady(i, ref, 15.0)[0])])
+            sens.append([SITES[i][0], rl, lab, g(steady(i, ref, 7.9)[0])])
         tw.W[i] = keep
     for i in (3, 2):
         for ref, rl in REFS:
-            c, cn, ln, Ct, Xt = steady(i, ref, 15.0)
+            c, cn, ln, Ct, Xt = steady(i, ref, 7.9)
             for lab, kw in (("(d) refusal 0.50 once built", dict(refuse=.5)), ("(d) mine certain to be built", dict(built=1.0))):
                 sens.append([SITES[i][0], rl, lab, g(road(i, ref, Ct, Xt, **kw)[0])])
     chk = []
@@ -240,11 +243,11 @@ def main():
             jobs.append((ref, 0.0, 202.0, w, "gain")); labs.append([f"share {rl}, 2 % brucite, cold factor {w:.2f}", "lowest turning gain that passes against $202, t a hectare a year"])
     with Pool() as pool:
         for lab, v in zip(labs, pool.starmap(lowest, jobs)): chk.append(["Dumont", *lab, v])
-    for ref, gain, rl in ((2.5, 15.0, "share 0.25 derived, 15 t"), (1.5, 3.2, "share 0.40, 3.2 t"), (1.2, 15.0, "share 0.50, 15 t")):
+    for ref, gain, rl in ((1.5, 7.9, "share 0.40, 7.9 t"), (1.5, 3.2, "share 0.40, 3.2 t"), (1.2, 7.9, "share 0.50, 7.9 t")):
         chk.append(["Dumont", rl, "highest mean pass price that passes, $ a hectare before the 1.2 cold factor", g(edge(lambda x: steady(3, ref, gain, dict(DESIGN, pu=(.99 * x, x, 1.01 * x)), n=20000)[0], 5, 400, True))])
         chk.append(["Dumont", rl, "highest factor on thin-lift cost that passes", g(edge(lambda x: steady(3, ref, gain, dict(DESIGN, dt=x), n=20000)[0], .5, 4.0, True), 2)])
     for ref, rl in REFS:
-        for gain in (15.0, 3.2):
+        for gain in CARRIED:
             chk.append(["Dumont", f"{rl}, {gain} t", "(c) with a hired swamp dozer, $150-260 a pass", g(steady(3, ref, gain, dict(DESIGN, pu=(150, 200, 260)))[0])])
             keep = tw.W[0]; with_w(0, 5, ref)
             for lab, pu in (("$5-40 a pass, as mineral_s20's variant", (5, 12, 40)), ("$15-60 a pass", (15, 30, 60)), ("$30-80 a pass (farm contract)", (30, 50, 80))):

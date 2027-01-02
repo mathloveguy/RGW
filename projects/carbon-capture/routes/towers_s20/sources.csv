@@ -1,0 +1,16 @@
+key,url,what_was_read,date_opened,status
+iceland3_s20,../iceland3_s20,"machine, equipment prices, factory factor, risks (and its check)",2027-01-02,sibling note
+iceland2_s20,../iceland2_s20,"power lost per unit of steam heat at 120 C (from a geothermal turbine)",2027-01-02,sibling note
+egrid,https://www.epa.gov/system/files/documents/2025-06/summary_tables_rev2.pdf,"table 1: CO2 total output lb/MWh RMPA 1036.6, NWPP 631.7, SRMV 739.7; non-baseload RMPA 1620.7, SRMV 1145.5",2027-01-02,opened
+eia,https://www.eia.gov/electricity/monthly/epm_table_grapher.php?+t=epmt_5_6_a,"industrial average price October 2026, preliminary: Wyoming 8.58, Louisiana 6.30 cents per kWh",2027-01-02,opened
+sager,https://www.tugraz.at/fileadmin/user_upload/Events/Eninnov/EnInnov2026/files/lf/165_LF_Sager.pdf,"pages 4-8 and 12-13: German coal cooling towers refitted as hydroxide contactors; 2.3 Mt a year at 20 stations; air 3-27 t/s and 25-60 kt a year for one tower in the model; list of stations",2027-01-02,opened
+bridger_dates,https://www.gem.wiki/Jim_Bridger_Steam_Plant,"units 1-2 converted to gas in 2024; units 3-4: retirement 2039 in older plans, 2042 in another account, none in a third",2027-01-02,could_not_open (403); search summary only
+bridger_cooling,https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Update.pdf,"its coal stations use closed-cycle cooling towers",2027-01-02,search summary only
+river_bend_licence,https://www.nrc.gov/info-finder/reactors/rbs1.html,"licence expires 29 August 2045; 3,091 MW thermal",2027-01-02,opened (by the checker)
+river_bend_towers,https://www.nrc.gov/docs/ML1714/ML17142A355.pdf,"closed cycle with mechanical draft cooling towers; no air flow found",2027-01-02,search summary only
+korea_cooling,https://www.electimes.com/news/articleView.html?idxno=58272,"2008: Korean reactors are coastal, use seawater and need no cooling tower",2027-01-02,opened (by the checker)
+ggns_esp,https://www.nrc.gov/docs/ML0608/ML060830296.pdf,"tower air flow sought",2027-01-02,could_not_open (403)
+clean_price,https://www.ctvc.co/the-783m-ppa-that-keeps-on-drilling-260/,"Corsac Station geothermal contract $107 per MWh for 15 years; Heber 1 from $86 per MWh",2027-01-02,opened (by the checker)
+bundang,https://www.kihoilbo.co.kr/news/articleView.html?idxno=630859,"Bundang combined-cycle station, 925 MW: ten cooling towers, 403 t of water a day each (2015)",2027-01-02,opened (by the checker)
+sejong,https://www.ajunews.com/view/20140123091545677,"Sejong heat-and-power plant, 530 MW: visible steam from its cooling tower",2027-01-02,opened (by the checker)
+bridger_plans,https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Vol_1.pdf,"units 3-4: 2043 in the plan, early 2042 elsewhere; the 2026 update keeps them past its horizon",2027-01-02,search summary only

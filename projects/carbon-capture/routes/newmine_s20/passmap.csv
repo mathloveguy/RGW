@@ -1,283 +1,377 @@
 site,design,reacted_share,share_tag,brucite_pct,brucite_tag,gain_t_per_ha,gain_tag,if_works_b,steady_expected_c,with_road_d,own_machine_usd,passes_own_machine,passes_at_873,carried,cold_factor
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.0,A,21,D from M: outdoor cells,206,335,558,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.0,A,15,A: central draw,229,380,632,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.0,A,3.2,D: low reading of the cells,296,514,856,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.5,A,21,D from M: outdoor cells,138,223,371,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.5,A,15,A: central draw,154,252,419,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.5,A,3.2,D: low reading of the cells,197,340,566,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",2.0,A,21,D from M: outdoor cells,104,168,278,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",2.0,A,15,A: central draw,116,190,314,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",2.0,A,3.2,D: low reading of the cells,149,255,423,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",3.0,A,21,D from M: outdoor cells,90,143,236,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",3.0,A,15,A: central draw,99,158,261,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",3.0,A,3.2,D: low reading of the cells,121,200,332,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",5.0,A,21,D from M: outdoor cells,90,138,228,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",5.0,A,15,A: central draw,99,152,251,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",5.0,A,3.2,D: low reading of the cells,121,191,316,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.0,A,21,D from M: outdoor cells,177,285,473,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.0,A,15,A: central draw,194,316,525,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.0,A,3.2,D: low reading of the cells,239,403,670,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.5,A,21,D from M: outdoor cells,119,190,315,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.5,A,15,A: central draw,130,210,349,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.5,A,3.2,D: low reading of the cells,160,267,444,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",2.0,A,21,D from M: outdoor cells,90,143,236,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",2.0,A,15,A: central draw,98,158,262,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",2.0,A,3.2,D: low reading of the cells,121,201,333,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",3.0,A,21,D from M: outdoor cells,68,113,187,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",3.0,A,15,A: central draw,72,123,202,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",3.0,A,3.2,D: low reading of the cells,83,146,242,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",5.0,A,21,D from M: outdoor cells,63,101,165,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",5.0,A,15,A: central draw,67,108,177,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",5.0,A,3.2,D: low reading of the cells,76,125,207,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.50,S: sentence without support,1.0,A,21,D from M: outdoor cells,123,204,338,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.50,S: sentence without support,1.0,A,15,A: central draw,130,219,363,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.50,S: sentence without support,1.0,A,3.2,D: low reading of the cells,149,257,427,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.50,S: sentence without support,1.5,A,21,D from M: outdoor cells,98,155,257,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.50,S: sentence without support,1.5,A,15,A: central draw,105,168,279,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.50,S: sentence without support,1.5,A,3.2,D: low reading of the cells,123,203,336,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.50,S: sentence without support,2.0,A,21,D from M: outdoor cells,90,139,230,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.50,S: sentence without support,2.0,A,15,A: central draw,99,153,254,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.50,S: sentence without support,2.0,A,3.2,D: low reading of the cells,121,193,320,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.50,S: sentence without support,3.0,A,21,D from M: outdoor cells,90,137,226,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.50,S: sentence without support,3.0,A,15,A: central draw,99,151,249,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.50,S: sentence without support,3.0,A,3.2,D: low reading of the cells,121,189,313,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.50,S: sentence without support,5.0,A,21,D from M: outdoor cells,90,136,224,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.50,S: sentence without support,5.0,A,15,A: central draw,99,149,247,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.50,S: sentence without support,5.0,A,3.2,D: low reading of the cells,121,187,309,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.55,S: second-hand,1.0,A,21,D from M: outdoor cells,114,189,314,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.55,S: second-hand,1.0,A,15,A: central draw,120,202,336,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.55,S: second-hand,1.0,A,3.2,D: low reading of the cells,136,234,389,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.55,S: second-hand,1.5,A,21,D from M: outdoor cells,98,154,254,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.55,S: second-hand,1.5,A,15,A: central draw,105,167,276,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.55,S: second-hand,1.5,A,3.2,D: low reading of the cells,123,200,332,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.55,S: second-hand,2.0,A,21,D from M: outdoor cells,90,138,229,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.55,S: second-hand,2.0,A,15,A: central draw,99,153,252,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.55,S: second-hand,2.0,A,3.2,D: low reading of the cells,121,192,318,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.55,S: second-hand,3.0,A,21,D from M: outdoor cells,90,137,226,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.55,S: second-hand,3.0,A,15,A: central draw,99,150,249,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.55,S: second-hand,3.0,A,3.2,D: low reading of the cells,121,188,312,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.55,S: second-hand,5.0,A,21,D from M: outdoor cells,90,136,224,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.55,S: second-hand,5.0,A,15,A: central draw,99,149,247,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.55,S: second-hand,5.0,A,3.2,D: low reading of the cells,121,186,309,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.0,A,21,D from M: outdoor cells,247,403,672,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.0,A,15,A: central draw,275,457,761,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.0,A,3.2,D: low reading of the cells,356,620,1033,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.5,A,21,D from M: outdoor cells,165,268,445,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.5,A,15,A: central draw,184,303,504,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.5,A,3.2,D: low reading of the cells,237,409,681,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",2.0,A,21,D from M: outdoor cells,125,201,333,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",2.0,A,15,A: central draw,138,227,377,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",2.0,A,3.2,D: low reading of the cells,178,306,508,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",3.0,A,21,D from M: outdoor cells,108,171,283,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",3.0,A,15,A: central draw,118,189,314,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",3.0,A,3.2,D: low reading of the cells,145,240,399,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",5.0,A,21,D from M: outdoor cells,108,165,273,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",5.0,A,15,A: central draw,118,182,301,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",5.0,A,3.2,D: low reading of the cells,145,228,379,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.0,A,21,D from M: outdoor cells,212,342,569,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.0,A,15,A: central draw,233,380,632,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.0,A,3.2,D: low reading of the cells,287,485,808,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.5,A,21,D from M: outdoor cells,142,228,378,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.5,A,15,A: central draw,156,252,419,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.5,A,3.2,D: low reading of the cells,191,321,534,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",2.0,A,21,D from M: outdoor cells,107,171,283,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",2.0,A,15,A: central draw,117,189,314,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",2.0,A,3.2,D: low reading of the cells,144,241,400,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",3.0,A,21,D from M: outdoor cells,81,135,224,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",3.0,A,15,A: central draw,86,147,242,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",3.0,A,3.2,D: low reading of the cells,99,175,290,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",5.0,A,21,D from M: outdoor cells,75,120,198,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",5.0,A,15,A: central draw,80,129,212,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.40,"S: modelled, Paulo 2023",5.0,A,3.2,D: low reading of the cells,91,150,248,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.50,S: sentence without support,1.0,A,21,D from M: outdoor cells,146,244,405,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.50,S: sentence without support,1.0,A,15,A: central draw,156,263,436,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.50,S: sentence without support,1.0,A,3.2,D: low reading of the cells,178,309,513,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.50,S: sentence without support,1.5,A,21,D from M: outdoor cells,117,186,308,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.50,S: sentence without support,1.5,A,15,A: central draw,125,202,335,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.50,S: sentence without support,1.5,A,3.2,D: low reading of the cells,147,243,404,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.50,S: sentence without support,2.0,A,21,D from M: outdoor cells,108,166,275,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.50,S: sentence without support,2.0,A,15,A: central draw,118,184,304,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.50,S: sentence without support,2.0,A,3.2,D: low reading of the cells,145,231,384,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.50,S: sentence without support,3.0,A,21,D from M: outdoor cells,108,164,271,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.50,S: sentence without support,3.0,A,15,A: central draw,118,180,299,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.50,S: sentence without support,3.0,A,3.2,D: low reading of the cells,145,226,375,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.50,S: sentence without support,5.0,A,21,D from M: outdoor cells,108,162,269,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.50,S: sentence without support,5.0,A,15,A: central draw,118,179,296,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.50,S: sentence without support,5.0,A,3.2,D: low reading of the cells,145,224,371,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.55,S: second-hand,1.0,A,21,D from M: outdoor cells,136,227,377,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.55,S: second-hand,1.0,A,15,A: central draw,144,243,403,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.55,S: second-hand,1.0,A,3.2,D: low reading of the cells,162,281,468,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.55,S: second-hand,1.5,A,21,D from M: outdoor cells,117,184,305,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.55,S: second-hand,1.5,A,15,A: central draw,125,200,331,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.55,S: second-hand,1.5,A,3.2,D: low reading of the cells,147,240,398,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.55,S: second-hand,2.0,A,21,D from M: outdoor cells,108,166,274,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.55,S: second-hand,2.0,A,15,A: central draw,118,183,303,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.55,S: second-hand,2.0,A,3.2,D: low reading of the cells,145,230,381,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.55,S: second-hand,3.0,A,21,D from M: outdoor cells,108,163,270,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.55,S: second-hand,3.0,A,15,A: central draw,118,180,298,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.55,S: second-hand,3.0,A,3.2,D: low reading of the cells,145,225,374,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.55,S: second-hand,5.0,A,21,D from M: outdoor cells,108,162,269,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.55,S: second-hand,5.0,A,15,A: central draw,118,179,296,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,designed in,0.55,S: second-hand,5.0,A,3.2,D: low reading of the cells,145,223,371,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.0,A,21,D from M: outdoor cells,215,365,658,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.0,A,15,A: central draw,239,413,746,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.0,A,3.2,D: low reading of the cells,309,559,1010,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.5,A,21,D from M: outdoor cells,144,243,437,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.5,A,15,A: central draw,160,275,494,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.5,A,3.2,D: low reading of the cells,206,370,667,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",2.0,A,21,D from M: outdoor cells,109,183,328,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",2.0,A,15,A: central draw,121,206,370,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",2.0,A,3.2,D: low reading of the cells,155,277,499,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",3.0,A,21,D from M: outdoor cells,94,155,278,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",3.0,A,15,A: central draw,103,172,308,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",3.0,A,3.2,D: low reading of the cells,126,218,392,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",5.0,A,21,D from M: outdoor cells,94,150,268,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",5.0,A,15,A: central draw,103,165,296,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",5.0,A,3.2,D: low reading of the cells,126,207,372,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.0,A,21,D from M: outdoor cells,185,310,558,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.0,A,15,A: central draw,202,344,619,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.0,A,3.2,D: low reading of the cells,249,438,791,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.5,A,21,D from M: outdoor cells,124,207,371,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.5,A,15,A: central draw,136,229,411,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.5,A,3.2,D: low reading of the cells,167,291,524,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",2.0,A,21,D from M: outdoor cells,94,155,278,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",2.0,A,15,A: central draw,103,172,309,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",2.0,A,3.2,D: low reading of the cells,126,218,392,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",3.0,A,21,D from M: outdoor cells,71,123,220,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",3.0,A,15,A: central draw,75,133,238,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",3.0,A,3.2,D: low reading of the cells,87,159,285,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",5.0,A,21,D from M: outdoor cells,66,109,195,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",5.0,A,15,A: central draw,70,117,209,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",5.0,A,3.2,D: low reading of the cells,80,136,243,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.50,S: sentence without support,1.0,A,21,D from M: outdoor cells,128,222,398,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.50,S: sentence without support,1.0,A,15,A: central draw,136,238,428,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.50,S: sentence without support,1.0,A,3.2,D: low reading of the cells,155,280,503,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.50,S: sentence without support,1.5,A,21,D from M: outdoor cells,102,169,302,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.50,S: sentence without support,1.5,A,15,A: central draw,109,183,329,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.50,S: sentence without support,1.5,A,3.2,D: low reading of the cells,128,221,396,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.50,S: sentence without support,2.0,A,21,D from M: outdoor cells,94,151,271,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.50,S: sentence without support,2.0,A,15,A: central draw,103,167,299,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.50,S: sentence without support,2.0,A,3.2,D: low reading of the cells,126,210,377,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.50,S: sentence without support,3.0,A,21,D from M: outdoor cells,94,149,266,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.50,S: sentence without support,3.0,A,15,A: central draw,103,164,294,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.50,S: sentence without support,3.0,A,3.2,D: low reading of the cells,126,205,369,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.50,S: sentence without support,5.0,A,21,D from M: outdoor cells,94,148,264,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.50,S: sentence without support,5.0,A,15,A: central draw,103,162,291,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.50,S: sentence without support,5.0,A,3.2,D: low reading of the cells,126,203,364,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.55,S: second-hand,1.0,A,21,D from M: outdoor cells,119,206,370,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.55,S: second-hand,1.0,A,15,A: central draw,125,220,396,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.55,S: second-hand,1.0,A,3.2,D: low reading of the cells,142,255,459,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.55,S: second-hand,1.5,A,21,D from M: outdoor cells,102,167,299,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.55,S: second-hand,1.5,A,15,A: central draw,109,181,325,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.55,S: second-hand,1.5,A,3.2,D: low reading of the cells,128,218,391,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.55,S: second-hand,2.0,A,21,D from M: outdoor cells,94,150,269,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.55,S: second-hand,2.0,A,15,A: central draw,103,166,297,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.55,S: second-hand,2.0,A,3.2,D: low reading of the cells,126,208,374,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.55,S: second-hand,3.0,A,21,D from M: outdoor cells,94,148,266,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.55,S: second-hand,3.0,A,15,A: central draw,103,164,293,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.55,S: second-hand,3.0,A,3.2,D: low reading of the cells,126,205,367,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.55,S: second-hand,5.0,A,21,D from M: outdoor cells,94,147,264,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.55,S: second-hand,5.0,A,15,A: central draw,103,162,291,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.55,S: second-hand,5.0,A,3.2,D: low reading of the cells,126,203,364,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.0,A,21,D from M: outdoor cells,258,439,792,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.0,A,15,A: central draw,287,498,898,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.0,A,3.2,D: low reading of the cells,371,675,1219,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.5,A,21,D from M: outdoor cells,172,292,525,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.5,A,15,A: central draw,192,330,594,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.5,A,3.2,D: low reading of the cells,247,445,803,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",2.0,A,21,D from M: outdoor cells,130,219,393,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",2.0,A,15,A: central draw,144,247,445,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",2.0,A,3.2,D: low reading of the cells,185,333,600,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",3.0,A,21,D from M: outdoor cells,112,186,333,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",3.0,A,15,A: central draw,123,206,370,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",3.0,A,3.2,D: low reading of the cells,151,261,470,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",5.0,A,21,D from M: outdoor cells,112,179,322,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",5.0,A,15,A: central draw,123,198,355,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",5.0,A,3.2,D: low reading of the cells,151,249,447,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.0,A,21,D from M: outdoor cells,221,372,671,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.0,A,15,A: central draw,243,413,745,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.0,A,3.2,D: low reading of the cells,299,528,953,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.5,A,21,D from M: outdoor cells,148,248,445,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.5,A,15,A: central draw,162,275,494,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.5,A,3.2,D: low reading of the cells,200,350,630,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",2.0,A,21,D from M: outdoor cells,112,186,334,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",2.0,A,15,A: central draw,122,206,370,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",2.0,A,3.2,D: low reading of the cells,150,262,471,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",3.0,A,21,D from M: outdoor cells,84,147,264,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",3.0,A,15,A: central draw,90,159,285,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",3.0,A,3.2,D: low reading of the cells,103,190,342,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",5.0,A,21,D from M: outdoor cells,78,130,233,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",5.0,A,15,A: central draw,83,140,250,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.40,"S: modelled, Paulo 2023",5.0,A,3.2,D: low reading of the cells,95,163,292,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.50,S: sentence without support,1.0,A,21,D from M: outdoor cells,153,266,478,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.50,S: sentence without support,1.0,A,15,A: central draw,162,286,514,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.50,S: sentence without support,1.0,A,3.2,D: low reading of the cells,186,336,605,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.50,S: sentence without support,1.5,A,21,D from M: outdoor cells,122,202,363,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.50,S: sentence without support,1.5,A,15,A: central draw,131,219,394,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.50,S: sentence without support,1.5,A,3.2,D: low reading of the cells,154,265,476,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.50,S: sentence without support,2.0,A,21,D from M: outdoor cells,112,181,325,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.50,S: sentence without support,2.0,A,15,A: central draw,123,200,359,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.50,S: sentence without support,2.0,A,3.2,D: low reading of the cells,151,252,453,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.50,S: sentence without support,3.0,A,21,D from M: outdoor cells,112,178,319,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.50,S: sentence without support,3.0,A,15,A: central draw,123,196,352,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.50,S: sentence without support,3.0,A,3.2,D: low reading of the cells,151,246,443,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.50,S: sentence without support,5.0,A,21,D from M: outdoor cells,112,177,317,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.50,S: sentence without support,5.0,A,15,A: central draw,123,195,349,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.50,S: sentence without support,5.0,A,3.2,D: low reading of the cells,151,243,438,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.55,S: second-hand,1.0,A,21,D from M: outdoor cells,142,247,444,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.55,S: second-hand,1.0,A,15,A: central draw,150,264,475,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.55,S: second-hand,1.0,A,3.2,D: low reading of the cells,169,306,551,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.55,S: second-hand,1.5,A,21,D from M: outdoor cells,122,200,359,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.55,S: second-hand,1.5,A,15,A: central draw,131,217,390,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.55,S: second-hand,1.5,A,3.2,D: low reading of the cells,154,261,470,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.55,S: second-hand,2.0,A,21,D from M: outdoor cells,112,180,323,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.55,S: second-hand,2.0,A,15,A: central draw,123,199,357,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.55,S: second-hand,2.0,A,3.2,D: low reading of the cells,151,250,449,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.55,S: second-hand,3.0,A,21,D from M: outdoor cells,112,178,319,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.55,S: second-hand,3.0,A,15,A: central draw,123,196,351,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.55,S: second-hand,3.0,A,3.2,D: low reading of the cells,151,245,441,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.55,S: second-hand,5.0,A,21,D from M: outdoor cells,112,176,317,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.55,S: second-hand,5.0,A,15,A: central draw,123,194,349,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
-Dumont,retrofit,0.55,S: second-hand,5.0,A,3.2,D: low reading of the cells,151,243,437,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
-Mount Keith,designed in,0.25,"D: 39,800 t / 166,000 t",2.5,M: measured average,21,D from M: outdoor cells,68,106,165,607,yes,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,designed in,0.25,"D: 39,800 t / 166,000 t",2.5,M: measured average,15,A: central draw,78,124,195,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,designed in,0.25,"D: 39,800 t / 166,000 t",2.5,M: measured average,3.2,D: low reading of the cells,114,190,300,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,retrofit,0.25,"D: 39,800 t / 166,000 t",2.5,M: measured average,21,D from M: outdoor cells,72,121,180,607,yes,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,retrofit,0.25,"D: 39,800 t / 166,000 t",2.5,M: measured average,15,A: central draw,83,142,212,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,retrofit,0.25,"D: 39,800 t / 166,000 t",2.5,M: measured average,3.2,D: low reading of the cells,122,218,327,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,designed in,0.40,"S: modelled, Paulo 2023",2.5,M: measured average,21,D from M: outdoor cells,68,106,165,607,yes,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,designed in,0.40,"S: modelled, Paulo 2023",2.5,M: measured average,15,A: central draw,78,124,195,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,designed in,0.40,"S: modelled, Paulo 2023",2.5,M: measured average,3.2,D: low reading of the cells,114,190,300,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,retrofit,0.40,"S: modelled, Paulo 2023",2.5,M: measured average,21,D from M: outdoor cells,72,121,180,607,yes,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,retrofit,0.40,"S: modelled, Paulo 2023",2.5,M: measured average,15,A: central draw,83,142,212,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,retrofit,0.40,"S: modelled, Paulo 2023",2.5,M: measured average,3.2,D: low reading of the cells,122,218,327,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,designed in,0.50,S: sentence without support,2.5,M: measured average,21,D from M: outdoor cells,68,106,165,607,yes,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,designed in,0.50,S: sentence without support,2.5,M: measured average,15,A: central draw,78,124,195,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,designed in,0.50,S: sentence without support,2.5,M: measured average,3.2,D: low reading of the cells,114,190,300,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,retrofit,0.50,S: sentence without support,2.5,M: measured average,21,D from M: outdoor cells,72,121,180,607,yes,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,retrofit,0.50,S: sentence without support,2.5,M: measured average,15,A: central draw,83,142,212,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,retrofit,0.50,S: sentence without support,2.5,M: measured average,3.2,D: low reading of the cells,122,218,327,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,designed in,0.55,S: second-hand,2.5,M: measured average,21,D from M: outdoor cells,68,106,165,607,yes,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,designed in,0.55,S: second-hand,2.5,M: measured average,15,A: central draw,78,124,195,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,designed in,0.55,S: second-hand,2.5,M: measured average,3.2,D: low reading of the cells,114,190,300,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,retrofit,0.55,S: second-hand,2.5,M: measured average,21,D from M: outdoor cells,72,121,180,607,yes,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,retrofit,0.55,S: second-hand,2.5,M: measured average,15,A: central draw,83,142,212,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,retrofit,0.55,S: second-hand,2.5,M: measured average,3.2,D: low reading of the cells,122,218,327,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,designed in,0.40,"S: modelled, Paulo 2023",1.5,"S: lower grade, paired with the share",21,D from M: outdoor cells,77,123,193,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,designed in,0.40,"S: modelled, Paulo 2023",1.5,"S: lower grade, paired with the share",15,A: central draw,87,142,223,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,designed in,0.40,"S: modelled, Paulo 2023",1.5,"S: lower grade, paired with the share",3.2,D: low reading of the cells,118,203,320,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,retrofit,0.40,"S: modelled, Paulo 2023",1.5,"S: lower grade, paired with the share",21,D from M: outdoor cells,82,141,211,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,retrofit,0.40,"S: modelled, Paulo 2023",1.5,"S: lower grade, paired with the share",15,A: central draw,92,162,243,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,retrofit,0.40,"S: modelled, Paulo 2023",1.5,"S: lower grade, paired with the share",3.2,D: low reading of the cells,126,232,349,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,designed in,0.50,S: sentence without support,1.2,"S: lower grade, paired with the share",21,D from M: outdoor cells,84,142,224,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,designed in,0.50,S: sentence without support,1.2,"S: lower grade, paired with the share",15,A: central draw,93,162,255,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,designed in,0.50,S: sentence without support,1.2,"S: lower grade, paired with the share",3.2,D: low reading of the cells,121,224,353,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,retrofit,0.50,S: sentence without support,1.2,"S: lower grade, paired with the share",21,D from M: outdoor cells,89,163,244,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,retrofit,0.50,S: sentence without support,1.2,"S: lower grade, paired with the share",15,A: central draw,99,185,278,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,retrofit,0.50,S: sentence without support,1.2,"S: lower grade, paired with the share",3.2,D: low reading of the cells,129,256,385,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,designed in,0.55,S: second-hand,1.09,"S: lower grade, paired with the share",21,D from M: outdoor cells,89,153,240,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,designed in,0.55,S: second-hand,1.09,"S: lower grade, paired with the share",15,A: central draw,98,173,273,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,designed in,0.55,S: second-hand,1.09,"S: lower grade, paired with the share",3.2,D: low reading of the cells,126,237,374,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,retrofit,0.55,S: second-hand,1.09,"S: lower grade, paired with the share",21,D from M: outdoor cells,94,175,262,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,retrofit,0.55,S: second-hand,1.09,"S: lower grade, paired with the share",15,A: central draw,105,198,298,607,no,,no: nothing at an existing mine is carried as a pass,1.0
-Mount Keith,retrofit,0.55,S: second-hand,1.09,"S: lower grade, paired with the share",3.2,D: low reading of the cells,134,271,408,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",206,335,558,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.0,A,15,A: on no page,229,380,632,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.0,A,7.9,"D from M: cells, weekly phase, 20 turns",265,450,750,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.0,A,3.2,"D from M: cells, whole test, 20 turns",296,514,856,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.5,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",138,223,371,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.5,A,15,A: on no page,154,252,419,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.5,A,7.9,"D from M: cells, weekly phase, 20 turns",177,299,496,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.5,A,3.2,"D from M: cells, whole test, 20 turns",197,340,566,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",2.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",104,168,278,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",2.0,A,15,A: on no page,116,190,314,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",2.0,A,7.9,"D from M: cells, weekly phase, 20 turns",134,224,372,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",2.0,A,3.2,"D from M: cells, whole test, 20 turns",149,255,423,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",3.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",90,143,236,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",3.0,A,15,A: on no page,99,158,261,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",3.0,A,7.9,"D from M: cells, weekly phase, 20 turns",111,181,300,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",3.0,A,3.2,"D from M: cells, whole test, 20 turns",121,200,332,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",5.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",90,138,228,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",5.0,A,15,A: on no page,99,152,251,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",5.0,A,7.9,"D from M: cells, weekly phase, 20 turns",111,173,286,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",5.0,A,3.2,"D from M: cells, whole test, 20 turns",121,191,316,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",177,285,473,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.0,A,15,A: on no page,194,316,525,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.0,A,7.9,"D from M: cells, weekly phase, 20 turns",219,363,604,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.0,A,3.2,"D from M: cells, whole test, 20 turns",239,403,670,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.5,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",119,190,315,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.5,A,15,A: on no page,130,210,349,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.5,A,7.9,"D from M: cells, weekly phase, 20 turns",146,241,401,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.5,A,3.2,"D from M: cells, whole test, 20 turns",160,267,444,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",2.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",90,143,236,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",2.0,A,15,A: on no page,98,158,262,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",2.0,A,7.9,"D from M: cells, weekly phase, 20 turns",111,181,300,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",2.0,A,3.2,"D from M: cells, whole test, 20 turns",121,201,333,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",3.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",68,113,187,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",3.0,A,15,A: on no page,72,123,202,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",3.0,A,7.9,"D from M: cells, weekly phase, 20 turns",78,136,224,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",3.0,A,3.2,"D from M: cells, whole test, 20 turns",83,146,242,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",5.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",63,101,165,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",5.0,A,15,A: on no page,67,108,177,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",5.0,A,7.9,"D from M: cells, weekly phase, 20 turns",72,118,194,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",5.0,A,3.2,"D from M: cells, whole test, 20 turns",76,125,207,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.50,S: sentence without support,1.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",177,279,464,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.50,S: sentence without support,1.0,A,15,A: on no page,194,309,514,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.50,S: sentence without support,1.0,A,7.9,"D from M: cells, weekly phase, 20 turns",219,354,589,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.50,S: sentence without support,1.0,A,3.2,"D from M: cells, whole test, 20 turns",239,392,652,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.50,S: sentence without support,1.5,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",119,186,309,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.50,S: sentence without support,1.5,A,15,A: on no page,130,206,341,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.50,S: sentence without support,1.5,A,7.9,"D from M: cells, weekly phase, 20 turns",146,235,391,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.50,S: sentence without support,1.5,A,3.2,"D from M: cells, whole test, 20 turns",160,260,432,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.50,S: sentence without support,2.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",90,140,232,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.50,S: sentence without support,2.0,A,15,A: on no page,98,155,256,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.50,S: sentence without support,2.0,A,7.9,"D from M: cells, weekly phase, 20 turns",111,177,293,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.50,S: sentence without support,2.0,A,3.2,"D from M: cells, whole test, 20 turns",121,195,324,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.50,S: sentence without support,3.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",68,108,177,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.50,S: sentence without support,3.0,A,15,A: on no page,72,116,191,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.50,S: sentence without support,3.0,A,7.9,"D from M: cells, weekly phase, 20 turns",78,127,210,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.50,S: sentence without support,3.0,A,3.2,"D from M: cells, whole test, 20 turns",83,137,226,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.50,S: sentence without support,5.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",53,88,144,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.50,S: sentence without support,5.0,A,15,A: on no page,56,93,153,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.50,S: sentence without support,5.0,A,7.9,"D from M: cells, weekly phase, 20 turns",59,101,166,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.50,S: sentence without support,5.0,A,3.2,"D from M: cells, whole test, 20 turns",62,106,175,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",177,279,463,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.0,A,15,A: on no page,194,309,513,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.0,A,7.9,"D from M: cells, weekly phase, 20 turns",219,353,588,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.0,A,3.2,"D from M: cells, whole test, 20 turns",239,391,651,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.5,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",119,186,308,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.5,A,15,A: on no page,130,206,341,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.5,A,7.9,"D from M: cells, weekly phase, 20 turns",146,235,390,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.5,A,3.2,"D from M: cells, whole test, 20 turns",160,260,432,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,2.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",90,140,232,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,2.0,A,15,A: on no page,98,155,256,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,2.0,A,7.9,"D from M: cells, weekly phase, 20 turns",111,177,293,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,2.0,A,3.2,"D from M: cells, whole test, 20 turns",121,195,324,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,3.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",68,107,175,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,3.0,A,15,A: on no page,72,115,189,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,3.0,A,7.9,"D from M: cells, weekly phase, 20 turns",78,126,208,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,3.0,A,3.2,"D from M: cells, whole test, 20 turns",83,135,223,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,5.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",50,84,138,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,5.0,A,15,A: on no page,52,89,146,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,5.0,A,7.9,"D from M: cells, weekly phase, 20 turns",55,95,157,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,5.0,A,3.2,"D from M: cells, whole test, 20 turns",57,100,165,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",247,403,672,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.0,A,15,A: on no page,275,457,761,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.0,A,7.9,"D from M: cells, weekly phase, 20 turns",319,543,904,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.0,A,3.2,"D from M: cells, whole test, 20 turns",356,620,1033,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.5,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",165,268,445,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.5,A,15,A: on no page,184,303,504,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.5,A,7.9,"D from M: cells, weekly phase, 20 turns",212,359,597,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",1.5,A,3.2,"D from M: cells, whole test, 20 turns",237,409,681,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",2.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",125,201,333,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",2.0,A,15,A: on no page,138,227,377,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",2.0,A,7.9,"D from M: cells, weekly phase, 20 turns",160,269,446,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",2.0,A,3.2,"D from M: cells, whole test, 20 turns",178,306,508,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",3.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",108,171,283,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",3.0,A,15,A: on no page,118,189,314,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",3.0,A,7.9,"D from M: cells, weekly phase, 20 turns",133,217,360,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",3.0,A,3.2,"D from M: cells, whole test, 20 turns",145,240,399,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",5.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",108,165,273,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",5.0,A,15,A: on no page,118,182,301,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",5.0,A,7.9,"D from M: cells, weekly phase, 20 turns",133,207,344,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.25,"D: 39,800 t / 166,000 t",5.0,A,3.2,"D from M: cells, whole test, 20 turns",145,228,379,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",212,342,569,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.0,A,15,A: on no page,233,380,632,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.0,A,7.9,"D from M: cells, weekly phase, 20 turns",262,437,727,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.0,A,3.2,"D from M: cells, whole test, 20 turns",287,485,808,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.5,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",142,228,378,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.5,A,15,A: on no page,156,252,419,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.5,A,7.9,"D from M: cells, weekly phase, 20 turns",175,290,481,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",1.5,A,3.2,"D from M: cells, whole test, 20 turns",191,321,534,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",2.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",107,171,283,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",2.0,A,15,A: on no page,117,189,314,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",2.0,A,7.9,"D from M: cells, weekly phase, 20 turns",132,217,360,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",2.0,A,3.2,"D from M: cells, whole test, 20 turns",144,241,400,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",3.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",81,135,224,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",3.0,A,15,A: on no page,86,147,242,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",3.0,A,7.9,"D from M: cells, weekly phase, 20 turns",93,162,269,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",3.0,A,3.2,"D from M: cells, whole test, 20 turns",99,175,290,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",5.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",75,120,198,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",5.0,A,15,A: on no page,80,129,212,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",5.0,A,7.9,"D from M: cells, weekly phase, 20 turns",86,141,232,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.40,"S: modelled, Paulo 2023",5.0,A,3.2,"D from M: cells, whole test, 20 turns",91,150,248,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.50,S: sentence without support,1.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",212,335,558,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.50,S: sentence without support,1.0,A,15,A: on no page,233,371,618,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.50,S: sentence without support,1.0,A,7.9,"D from M: cells, weekly phase, 20 turns",262,426,709,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.50,S: sentence without support,1.0,A,3.2,"D from M: cells, whole test, 20 turns",287,471,785,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.50,S: sentence without support,1.5,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",142,223,370,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.50,S: sentence without support,1.5,A,15,A: on no page,156,247,410,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.50,S: sentence without support,1.5,A,7.9,"D from M: cells, weekly phase, 20 turns",175,283,470,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.50,S: sentence without support,1.5,A,3.2,"D from M: cells, whole test, 20 turns",191,312,520,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.50,S: sentence without support,2.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",107,168,278,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.50,S: sentence without support,2.0,A,15,A: on no page,117,185,307,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.50,S: sentence without support,2.0,A,7.9,"D from M: cells, weekly phase, 20 turns",132,212,352,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.50,S: sentence without support,2.0,A,3.2,"D from M: cells, whole test, 20 turns",144,234,389,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.50,S: sentence without support,3.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",81,128,212,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.50,S: sentence without support,3.0,A,15,A: on no page,86,138,229,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.50,S: sentence without support,3.0,A,7.9,"D from M: cells, weekly phase, 20 turns",93,152,252,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.50,S: sentence without support,3.0,A,3.2,"D from M: cells, whole test, 20 turns",99,163,270,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.50,S: sentence without support,5.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",63,105,173,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.50,S: sentence without support,5.0,A,15,A: on no page,66,111,183,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.50,S: sentence without support,5.0,A,7.9,"D from M: cells, weekly phase, 20 turns",70,120,198,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.50,S: sentence without support,5.0,A,3.2,"D from M: cells, whole test, 20 turns",74,127,209,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",212,335,557,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.0,A,15,A: on no page,233,371,617,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.0,A,7.9,"D from M: cells, weekly phase, 20 turns",262,425,708,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.0,A,3.2,"D from M: cells, whole test, 20 turns",287,471,784,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.5,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",142,223,370,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.5,A,15,A: on no page,156,247,410,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.5,A,7.9,"D from M: cells, weekly phase, 20 turns",175,282,469,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.5,A,3.2,"D from M: cells, whole test, 20 turns",191,312,519,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,2.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",107,168,278,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,2.0,A,15,A: on no page,117,185,307,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,2.0,A,7.9,"D from M: cells, weekly phase, 20 turns",132,212,351,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,2.0,A,3.2,"D from M: cells, whole test, 20 turns",144,234,388,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,3.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",81,127,210,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,3.0,A,15,A: on no page,86,137,226,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,3.0,A,7.9,"D from M: cells, weekly phase, 20 turns",93,151,249,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,3.0,A,3.2,"D from M: cells, whole test, 20 turns",99,161,267,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,5.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",59,100,164,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,5.0,A,15,A: on no page,61,106,174,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,5.0,A,7.9,"D from M: cells, weekly phase, 20 turns",65,114,187,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,5.0,A,3.2,"D from M: cells, whole test, 20 turns",68,120,197,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",215,365,658,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.0,A,15,A: on no page,239,413,746,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.0,A,7.9,"D from M: cells, weekly phase, 20 turns",277,490,885,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.0,A,3.2,"D from M: cells, whole test, 20 turns",309,559,1010,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.5,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",144,243,437,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.5,A,15,A: on no page,160,275,494,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.5,A,7.9,"D from M: cells, weekly phase, 20 turns",185,325,586,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.5,A,3.2,"D from M: cells, whole test, 20 turns",206,370,667,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",2.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",109,183,328,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",2.0,A,15,A: on no page,121,206,370,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",2.0,A,7.9,"D from M: cells, weekly phase, 20 turns",139,244,438,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",2.0,A,3.2,"D from M: cells, whole test, 20 turns",155,277,499,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",3.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",94,155,278,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",3.0,A,15,A: on no page,103,172,308,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",3.0,A,7.9,"D from M: cells, weekly phase, 20 turns",116,197,353,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",3.0,A,3.2,"D from M: cells, whole test, 20 turns",126,218,392,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",5.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",94,150,268,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",5.0,A,15,A: on no page,103,165,296,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",5.0,A,7.9,"D from M: cells, weekly phase, 20 turns",116,188,338,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",5.0,A,3.2,"D from M: cells, whole test, 20 turns",126,207,372,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",185,310,558,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.0,A,15,A: on no page,202,344,619,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.0,A,7.9,"D from M: cells, weekly phase, 20 turns",228,395,712,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.0,A,3.2,"D from M: cells, whole test, 20 turns",249,438,791,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.5,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",124,207,371,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.5,A,15,A: on no page,136,229,411,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.5,A,7.9,"D from M: cells, weekly phase, 20 turns",153,263,472,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.5,A,3.2,"D from M: cells, whole test, 20 turns",167,291,524,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",2.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",94,155,278,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",2.0,A,15,A: on no page,103,172,309,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",2.0,A,7.9,"D from M: cells, weekly phase, 20 turns",115,197,354,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",2.0,A,3.2,"D from M: cells, whole test, 20 turns",126,218,392,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",3.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",71,123,220,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",3.0,A,15,A: on no page,75,133,238,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",3.0,A,7.9,"D from M: cells, weekly phase, 20 turns",82,148,264,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",3.0,A,3.2,"D from M: cells, whole test, 20 turns",87,159,285,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",5.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",66,109,195,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",5.0,A,15,A: on no page,70,117,209,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",5.0,A,7.9,"D from M: cells, weekly phase, 20 turns",75,128,228,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",5.0,A,3.2,"D from M: cells, whole test, 20 turns",80,136,243,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.50,S: sentence without support,1.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",185,304,547,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.50,S: sentence without support,1.0,A,15,A: on no page,202,336,606,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.50,S: sentence without support,1.0,A,7.9,"D from M: cells, weekly phase, 20 turns",228,385,694,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.50,S: sentence without support,1.0,A,3.2,"D from M: cells, whole test, 20 turns",249,426,769,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.50,S: sentence without support,1.5,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",124,203,364,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.50,S: sentence without support,1.5,A,15,A: on no page,136,224,403,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.50,S: sentence without support,1.5,A,7.9,"D from M: cells, weekly phase, 20 turns",153,256,461,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.50,S: sentence without support,1.5,A,3.2,"D from M: cells, whole test, 20 turns",167,283,510,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.50,S: sentence without support,2.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",94,152,273,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.50,S: sentence without support,2.0,A,15,A: on no page,103,168,302,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.50,S: sentence without support,2.0,A,7.9,"D from M: cells, weekly phase, 20 turns",115,192,345,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.50,S: sentence without support,2.0,A,3.2,"D from M: cells, whole test, 20 turns",126,212,382,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.50,S: sentence without support,3.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",71,117,209,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.50,S: sentence without support,3.0,A,15,A: on no page,75,126,225,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.50,S: sentence without support,3.0,A,7.9,"D from M: cells, weekly phase, 20 turns",82,139,248,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.50,S: sentence without support,3.0,A,3.2,"D from M: cells, whole test, 20 turns",87,148,266,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.50,S: sentence without support,5.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",55,96,170,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.50,S: sentence without support,5.0,A,15,A: on no page,58,101,180,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.50,S: sentence without support,5.0,A,7.9,"D from M: cells, weekly phase, 20 turns",62,109,195,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.50,S: sentence without support,5.0,A,3.2,"D from M: cells, whole test, 20 turns",64,115,206,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",185,303,547,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.0,A,15,A: on no page,202,336,605,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.0,A,7.9,"D from M: cells, weekly phase, 20 turns",228,385,694,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.0,A,3.2,"D from M: cells, whole test, 20 turns",249,426,768,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.5,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",124,202,364,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.5,A,15,A: on no page,136,224,402,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.5,A,7.9,"D from M: cells, weekly phase, 20 turns",153,256,460,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.5,A,3.2,"D from M: cells, whole test, 20 turns",167,283,509,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,2.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",94,152,273,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,2.0,A,15,A: on no page,103,168,302,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,2.0,A,7.9,"D from M: cells, weekly phase, 20 turns",115,192,345,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,2.0,A,3.2,"D from M: cells, whole test, 20 turns",126,212,381,1010,no,no,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,3.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",71,116,206,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,3.0,A,15,A: on no page,75,125,222,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,3.0,A,7.9,"D from M: cells, weekly phase, 20 turns",82,137,245,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,3.0,A,3.2,"D from M: cells, whole test, 20 turns",87,147,262,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,5.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",52,91,162,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,5.0,A,15,A: on no page,54,96,171,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,5.0,A,7.9,"D from M: cells, weekly phase, 20 turns",57,103,184,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,5.0,A,3.2,"D from M: cells, whole test, 20 turns",59,109,194,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.6
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",258,439,792,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.0,A,15,A: on no page,287,498,898,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.0,A,7.9,"D from M: cells, weekly phase, 20 turns",332,591,1067,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.0,A,3.2,"D from M: cells, whole test, 20 turns",371,675,1219,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.5,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",172,292,525,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.5,A,15,A: on no page,192,330,594,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.5,A,7.9,"D from M: cells, weekly phase, 20 turns",221,391,705,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",1.5,A,3.2,"D from M: cells, whole test, 20 turns",247,445,803,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",2.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",130,219,393,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",2.0,A,15,A: on no page,144,247,445,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",2.0,A,7.9,"D from M: cells, weekly phase, 20 turns",167,292,526,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",2.0,A,3.2,"D from M: cells, whole test, 20 turns",185,333,600,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",3.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",112,186,333,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",3.0,A,15,A: on no page,123,206,370,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",3.0,A,7.9,"D from M: cells, weekly phase, 20 turns",138,236,424,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",3.0,A,3.2,"D from M: cells, whole test, 20 turns",151,261,470,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",5.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",112,179,322,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",5.0,A,15,A: on no page,123,198,355,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",5.0,A,7.9,"D from M: cells, weekly phase, 20 turns",138,225,405,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.25,"D: 39,800 t / 166,000 t",5.0,A,3.2,"D from M: cells, whole test, 20 turns",151,249,447,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",221,372,671,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.0,A,15,A: on no page,243,413,745,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.0,A,7.9,"D from M: cells, weekly phase, 20 turns",274,475,858,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.0,A,3.2,"D from M: cells, whole test, 20 turns",299,528,953,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.5,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",148,248,445,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.5,A,15,A: on no page,162,275,494,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.5,A,7.9,"D from M: cells, weekly phase, 20 turns",183,315,568,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",1.5,A,3.2,"D from M: cells, whole test, 20 turns",200,350,630,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",2.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",112,186,334,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",2.0,A,15,A: on no page,122,206,370,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",2.0,A,7.9,"D from M: cells, weekly phase, 20 turns",138,236,425,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",2.0,A,3.2,"D from M: cells, whole test, 20 turns",150,262,471,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",3.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",84,147,264,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",3.0,A,15,A: on no page,90,159,285,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",3.0,A,7.9,"D from M: cells, weekly phase, 20 turns",97,177,317,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",3.0,A,3.2,"D from M: cells, whole test, 20 turns",103,190,342,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",5.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",78,130,233,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",5.0,A,15,A: on no page,83,140,250,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",5.0,A,7.9,"D from M: cells, weekly phase, 20 turns",90,153,273,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.40,"S: modelled, Paulo 2023",5.0,A,3.2,"D from M: cells, whole test, 20 turns",95,163,292,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.50,S: sentence without support,1.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",221,365,658,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.50,S: sentence without support,1.0,A,15,A: on no page,243,404,729,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.50,S: sentence without support,1.0,A,7.9,"D from M: cells, weekly phase, 20 turns",274,463,836,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.50,S: sentence without support,1.0,A,3.2,"D from M: cells, whole test, 20 turns",299,513,927,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.50,S: sentence without support,1.5,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",148,243,437,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.50,S: sentence without support,1.5,A,15,A: on no page,162,269,484,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.50,S: sentence without support,1.5,A,7.9,"D from M: cells, weekly phase, 20 turns",183,307,554,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.50,S: sentence without support,1.5,A,3.2,"D from M: cells, whole test, 20 turns",200,340,613,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.50,S: sentence without support,2.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",112,183,327,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.50,S: sentence without support,2.0,A,15,A: on no page,122,202,362,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.50,S: sentence without support,2.0,A,7.9,"D from M: cells, weekly phase, 20 turns",138,231,415,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.50,S: sentence without support,2.0,A,3.2,"D from M: cells, whole test, 20 turns",150,255,458,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.50,S: sentence without support,3.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",84,140,250,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.50,S: sentence without support,3.0,A,15,A: on no page,90,150,269,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.50,S: sentence without support,3.0,A,7.9,"D from M: cells, weekly phase, 20 turns",97,166,297,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.50,S: sentence without support,3.0,A,3.2,"D from M: cells, whole test, 20 turns",103,178,319,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.50,S: sentence without support,5.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",66,114,203,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.50,S: sentence without support,5.0,A,15,A: on no page,69,121,216,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.50,S: sentence without support,5.0,A,7.9,"D from M: cells, weekly phase, 20 turns",73,131,233,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.50,S: sentence without support,5.0,A,3.2,"D from M: cells, whole test, 20 turns",77,138,246,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",221,365,657,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.0,A,15,A: on no page,243,404,729,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.0,A,7.9,"D from M: cells, weekly phase, 20 turns",274,463,836,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.0,A,3.2,"D from M: cells, whole test, 20 turns",299,513,926,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.5,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",148,243,437,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.5,A,15,A: on no page,162,268,483,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.5,A,7.9,"D from M: cells, weekly phase, 20 turns",183,307,553,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.5,A,3.2,"D from M: cells, whole test, 20 turns",200,340,612,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,2.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",112,182,327,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,2.0,A,15,A: on no page,122,202,362,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,2.0,A,7.9,"D from M: cells, weekly phase, 20 turns",138,230,414,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,2.0,A,3.2,"D from M: cells, whole test, 20 turns",150,255,458,1010,no,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,3.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",84,138,247,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,3.0,A,15,A: on no page,90,149,266,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,3.0,A,7.9,"D from M: cells, weekly phase, 20 turns",97,164,293,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,3.0,A,3.2,"D from M: cells, whole test, 20 turns",103,175,315,1010,yes,no,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,5.0,A,21,"D from M: yearly rate of the cells, needs the interval not to matter",61,109,194,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,5.0,A,15,A: on no page,64,115,205,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,5.0,A,7.9,"D from M: cells, weekly phase, 20 turns",68,123,220,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Dumont,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,5.0,A,3.2,"D from M: cells, whole test, 20 turns",70,130,232,1010,yes,yes,"range case: rests on assumed brucite, mine not built",0.5
+Mount Keith,designed in,0.25,"D: 39,800 t / 166,000 t",2.5,M: measured average,21,"D from M: yearly rate of the cells, needs the interval not to matter",68,106,165,607,yes,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.25,"D: 39,800 t / 166,000 t",2.5,M: measured average,15,A: on no page,78,124,195,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.25,"D: 39,800 t / 166,000 t",2.5,M: measured average,7.9,"D from M: cells, weekly phase, 20 turns",96,157,246,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.25,"D: 39,800 t / 166,000 t",2.5,M: measured average,3.2,"D from M: cells, whole test, 20 turns",114,190,300,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.25,"D: 39,800 t / 166,000 t",2.5,M: measured average,21,"D from M: yearly rate of the cells, needs the interval not to matter",72,121,180,607,yes,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.25,"D: 39,800 t / 166,000 t",2.5,M: measured average,15,A: on no page,83,142,212,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.25,"D: 39,800 t / 166,000 t",2.5,M: measured average,7.9,"D from M: cells, weekly phase, 20 turns",103,179,269,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.25,"D: 39,800 t / 166,000 t",2.5,M: measured average,3.2,"D from M: cells, whole test, 20 turns",122,218,327,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.40,"S: modelled, Paulo 2023",2.5,M: measured average,21,"D from M: yearly rate of the cells, needs the interval not to matter",68,106,165,607,yes,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.40,"S: modelled, Paulo 2023",2.5,M: measured average,15,A: on no page,78,124,195,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.40,"S: modelled, Paulo 2023",2.5,M: measured average,7.9,"D from M: cells, weekly phase, 20 turns",96,157,246,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.40,"S: modelled, Paulo 2023",2.5,M: measured average,3.2,"D from M: cells, whole test, 20 turns",114,190,300,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.40,"S: modelled, Paulo 2023",2.5,M: measured average,21,"D from M: yearly rate of the cells, needs the interval not to matter",72,121,180,607,yes,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.40,"S: modelled, Paulo 2023",2.5,M: measured average,15,A: on no page,83,142,212,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.40,"S: modelled, Paulo 2023",2.5,M: measured average,7.9,"D from M: cells, weekly phase, 20 turns",103,179,269,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.40,"S: modelled, Paulo 2023",2.5,M: measured average,3.2,"D from M: cells, whole test, 20 turns",122,218,327,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.50,S: sentence without support,2.5,M: measured average,21,"D from M: yearly rate of the cells, needs the interval not to matter",68,106,165,607,yes,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.50,S: sentence without support,2.5,M: measured average,15,A: on no page,78,124,195,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.50,S: sentence without support,2.5,M: measured average,7.9,"D from M: cells, weekly phase, 20 turns",96,157,246,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.50,S: sentence without support,2.5,M: measured average,3.2,"D from M: cells, whole test, 20 turns",114,190,300,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.50,S: sentence without support,2.5,M: measured average,21,"D from M: yearly rate of the cells, needs the interval not to matter",72,121,180,607,yes,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.50,S: sentence without support,2.5,M: measured average,15,A: on no page,83,142,212,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.50,S: sentence without support,2.5,M: measured average,7.9,"D from M: cells, weekly phase, 20 turns",103,179,269,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.50,S: sentence without support,2.5,M: measured average,3.2,"D from M: cells, whole test, 20 turns",122,218,327,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,2.5,M: measured average,21,"D from M: yearly rate of the cells, needs the interval not to matter",68,106,165,607,yes,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,2.5,M: measured average,15,A: on no page,78,124,195,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,2.5,M: measured average,7.9,"D from M: cells, weekly phase, 20 turns",96,157,246,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,2.5,M: measured average,3.2,"D from M: cells, whole test, 20 turns",114,190,300,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,2.5,M: measured average,21,"D from M: yearly rate of the cells, needs the interval not to matter",72,121,180,607,yes,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,2.5,M: measured average,15,A: on no page,83,142,212,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,2.5,M: measured average,7.9,"D from M: cells, weekly phase, 20 turns",103,179,269,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,2.5,M: measured average,3.2,"D from M: cells, whole test, 20 turns",122,218,327,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.40,"S: modelled, Paulo 2023",1.5,"S: lower grade, paired with the share",21,"D from M: yearly rate of the cells, needs the interval not to matter",77,123,193,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.40,"S: modelled, Paulo 2023",1.5,"S: lower grade, paired with the share",15,A: on no page,87,142,223,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.40,"S: modelled, Paulo 2023",1.5,"S: lower grade, paired with the share",7.9,"D from M: cells, weekly phase, 20 turns",103,173,273,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.40,"S: modelled, Paulo 2023",1.5,"S: lower grade, paired with the share",3.2,"D from M: cells, whole test, 20 turns",118,203,320,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.40,"S: modelled, Paulo 2023",1.5,"S: lower grade, paired with the share",21,"D from M: yearly rate of the cells, needs the interval not to matter",82,141,211,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.40,"S: modelled, Paulo 2023",1.5,"S: lower grade, paired with the share",15,A: on no page,92,162,243,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.40,"S: modelled, Paulo 2023",1.5,"S: lower grade, paired with the share",7.9,"D from M: cells, weekly phase, 20 turns",110,198,297,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.40,"S: modelled, Paulo 2023",1.5,"S: lower grade, paired with the share",3.2,"D from M: cells, whole test, 20 turns",126,232,349,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.50,S: sentence without support,1.2,"S: lower grade, paired with the share",21,"D from M: yearly rate of the cells, needs the interval not to matter",84,142,224,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.50,S: sentence without support,1.2,"S: lower grade, paired with the share",15,A: on no page,93,162,255,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.50,S: sentence without support,1.2,"S: lower grade, paired with the share",7.9,"D from M: cells, weekly phase, 20 turns",108,194,306,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.50,S: sentence without support,1.2,"S: lower grade, paired with the share",3.2,"D from M: cells, whole test, 20 turns",121,224,353,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.50,S: sentence without support,1.2,"S: lower grade, paired with the share",21,"D from M: yearly rate of the cells, needs the interval not to matter",89,163,244,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.50,S: sentence without support,1.2,"S: lower grade, paired with the share",15,A: on no page,99,185,278,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.50,S: sentence without support,1.2,"S: lower grade, paired with the share",7.9,"D from M: cells, weekly phase, 20 turns",115,222,334,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.50,S: sentence without support,1.2,"S: lower grade, paired with the share",3.2,"D from M: cells, whole test, 20 turns",129,256,385,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.09,"S: lower grade, paired with the share",21,"D from M: yearly rate of the cells, needs the interval not to matter",89,153,240,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.09,"S: lower grade, paired with the share",15,A: on no page,98,173,273,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.09,"S: lower grade, paired with the share",7.9,"D from M: cells, weekly phase, 20 turns",113,207,326,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,designed in,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.09,"S: lower grade, paired with the share",3.2,"D from M: cells, whole test, 20 turns",126,237,374,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.09,"S: lower grade, paired with the share",21,"D from M: yearly rate of the cells, needs the interval not to matter",94,175,262,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.09,"S: lower grade, paired with the share",15,A: on no page,105,198,298,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.09,"S: lower grade, paired with the share",7.9,"D from M: cells, weekly phase, 20 turns",121,237,355,607,no,,no: nothing at an existing mine is carried as a pass,1.0
+Mount Keith,retrofit,0.55,S: Wilson 2014 as quoted by Paulo 2023,1.09,"S: lower grade, paired with the share",3.2,"D from M: cells, whole test, 20 turns",134,271,408,607,no,,no: nothing at an existing mine is carried as a pass,1.0

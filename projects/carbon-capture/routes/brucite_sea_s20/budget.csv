@@ -1,25 +1,25 @@
 place,line,allowed,if_it_works,expected,over
-KR,ore,70,61,398,328
-KR,freight and handling,25,26.9,82.9,57.9
-KR,grinding,18,15.1,57,39
-KR,dosing plant with upkeep,17,17.8,74.9,57.9
-KR,staff and overhead,22,24.9,85.3,63.3
-KR,"measuring, registry, host, permits",27,35.6,141,114
+KR,ore,70,179,398,328
+KR,freight and handling,25,48.6,82.9,57.9
+KR,grinding,18,31.7,57,39
+KR,dosing plant with upkeep,17,35.4,74.9,57.9
+KR,staff and overhead,22,46.3,85.3,63.3
+KR,"measuring, registry, host, permits",27,71.2,141,114
 KR,reserve for shortfall,14.8,0,0,-14.8
-KR,total,194,181,839,645
-NS,ore,60,60.6,388,328
-NS,freight and handling,50,72.7,199,149
-NS,grinding,12,11.5,42.9,30.9
-NS,dosing plant with upkeep,17,17.6,72.9,55.9
-NS,staff and overhead,22,29.6,98.6,76.6
-NS,"measuring, registry, host, permits",26,35.3,137,111
+KR,total,194,412,839,645
+NS,ore,60,176,388,328
+NS,freight and handling,50,124,199,149
+NS,grinding,12,24,42.9,30.9
+NS,dosing plant with upkeep,17,34.9,72.9,55.9
+NS,staff and overhead,22,54.3,98.6,76.6
+NS,"measuring, registry, host, permits",26,70.2,137,111
 NS,reserve for shortfall,15,0,0,-15
-NS,total,202,227,938,736
-NO,ore,60,83.5,461,401
-NO,freight and handling,15,9.54,32.3,17.3
-NO,grinding,12,10.7,38.4,26.4
-NO,dosing plant with upkeep,17,17.4,68.9,51.9
-NO,staff and overhead,22,33.9,108,85.8
-NO,"measuring, registry, host, permits",24,34.8,130,106
+NS,total,202,484,938,736
+NO,ore,60,234,461,401
+NO,freight and handling,15,18.5,32.3,17.3
+NO,grinding,12,22,38.4,26.4
+NO,dosing plant with upkeep,17,33.7,68.9,51.9
+NO,staff and overhead,22,61,108,85.8
+NO,"measuring, registry, host, permits",24,68,130,106
 NO,reserve for shortfall,9.8,0,0,-9.8
-NO,total,160,190,837,678
+NO,total,160,438,837,678

@@ -1,0 +1,114 @@
+input,low,mode,high,tag
+k,0.32,1.15,1.51,"[S] patent, mm/s: 1.15 at pH 11 with 1 g/L enzyme, 1.51 with 2 g/L, 0.32 the lowest in its pH series; that fixed enzyme equals dissolved enzyme, and cold does not slow it, [A]"
+appr,0.85,1,1.05,"[A] approach to equilibrium reached, against plan"
+ineff,1.1,1.3,1.8,[A] steam used over the least possible
+dh,23000,27000,28000,[S] 27 kJ/mol; low end is the slope of figure 2-4 [D]
+load,0.05,0.3,1,[A] g of enzyme per m2 of packing
+elife,0.5,1.5,3,"[A] on [S]: free enzyme lost 15 % in six months at 40 C, fixed enzyme up to three times more stable"
+eusd,120,350,960,"[A] in [S] range 120-1,920 $/kg, base 480"
+loss,2,6,25,[A] kg of potassium carbonate per t
+salt,0.7,0.87,1.2,"[D] on [S] KOH $935/t, plus 15 % freight [A]; $/kg"
+cond,20,29,45,"[D] on [S]: NETL condenser $13.3 M for 656 MWth in 2011; 1.44 to 2025 [A]; $/kWth, bought twice (boiling side, condensing side)"
+col,4000,10000,24000,"[A] $/m3 of vacuum column; DOE report's stripper is $17,300/m3 [D on S]"
+rise,5,10,15,[A] K by which the turbine's condensing temperature rises at 30 C boiling
+"CO2 pressure over 20 % carbonate, 50 C, 10 % converted, psia",,0.023,,"[S] read off figure 2-4, perhaps 20 % either way [A]"
+"water pressure over it at 50 C, psia",,1.6,,[S] figure 2-5
+"carbonate, mol per litre",,1.68,,[D] on [S]
+"CO2 in air, ppm",,420,,[N]
+share of CO2 taken from the air,,0.45,,"[A, N]"
+packing wetted and in use,,0.63,,"[A, N]"
+lean over rich conversion,,0.5,,[D] least steam
+"lean-rich approach, K",,5,,[A]
+vacuum pump efficiency,,0.6,,[A]
+"outdoor air Iceland / Kenya, C",,5 / 18,,[A]
+"cooled steam Iceland / Kenya, C",,15 / 24,,[A]
+"cooling tower for design C, $/kWth",,101.0,,"[D] on [S]: NETL cooling-water system $46.1 M for 656 MWth, 2011"
+"vacuum column packing height, m",,8.0,,[A]; DOE report 16-19 m for a wider swing [S]
+"vapour load factor, Pa^0.5",,2.0,,[A]
+"lean-rich exchanger, $/m2",,250.0,,[A]
+"vacuum pumps at 4,400 m3 of gas per t, $ per t/y",,8.0,,"[D] on [S]: DOE report $20 M at 3 psia, 1.4 to 2025 and about 3.5 Mt/y [A]; scaled with gas volume"
+"solution pumps, $ per t/y at 300 m3/t",,15.0,,[A]
+share of the station's condenser heat used at most,,0.5,,[A]
+"station condenser heat Iceland, MW",,1280,,"[D] on [S], N"
+"station condenser heat Kenya, MW",,1630,,"[D] on [S], N"
+"gate: heat at most, times plan",,1.3,,[A]
+"gate: surface at most, times plan",,1.6,,[A]
+iceland4_s20: gly_kg,1.5,5,25,[A]; no loss per tonne found
+iceland4_s20: gly_usd,1.6,2.1,3.2,"[D] on [S] glycine 12,500-15,100 CNY/t and potash $935/t, plus 15 % freight [A]"
+iceland4_s20: host,0.87,0.96,0.98,[A]
+iceland4_s20: rel_plain,0.72,0.95,0.98,"[A], set so that the three reproduce iceland3_s20's mean output"
+iceland4_s20: rel_spared,0.82,0.96,0.98,[A]; a spared amine unit (Quest) reports about 98 % [U]
+iceland4_s20: uptake,0.7,1,1.05,[A]
+iceland4_s20: ret,0.3,0.65,0.8,[A]; share of the boiled-off steam the heating plant takes over the year
+iceland4_s20: brine_usd,1,3,10,[A]
+iceland4_s20: well_musd,1.5,2.5,5,[A]
+iceland4_s20: well_kgs,30,46,132,"[S] Hellisheidi draft permit: 46 a well at one site, 132 at another; low end [A]"
+iceland4_s20: field,1,3,8,[A]
+iceland4_s20: credit,0,0.01,0.05,"[A]; Orca audit stored 241.47 of 241.64 t captured [S, sibling]"
+iceland4_s20: retval,0.4,0.7,1,[A]; worth of that heat against steam
+iceland4_s20: ice,0,0.02,0.08,"[A]; output of the outdoor half, Iceland only"
+iceland4_s20: gly_heat,2.86,4,8.57,"[A]; one thesis, laboratory membrane rig, 3 M, no catalyst: 7.8 GJ sensible + 2.0 reaction + 1.9 vapour = 3.25 MWh with 90 % vapour-heat recovery, which the design does not buy"
+iceland4_s20: spare packed cells (a test),,0.25,,[A]
+"iceland4_s20: added for spared machines, share of release and compressor",,0.15,,[A]
+iceland4_s20: extra surface for glycinate,,0.2,,[A]
+"iceland4_s20: reclaimer, $ per t/y",,8.0,,[A]
+"iceland4_s20: heat-return exchangers, $ per t/y",,15.0,,[A]
+"iceland4_s20: meters, $/t",,0.5,,[A]
+"iceland4_s20: heat that cannot be returned, MWh/t",,1.44,,[U] calorimetry on sarcosinate
+"iceland4_s20: dissolving pressure, bar",,35.0,,[A]; permit maximum read 21-22
+"iceland4_s20: gate: solvent loss, kg",,10.0,,[A]
+"iceland4_s20: gate: heat, MWh",,4.5,,[A]
+"iceland4_s20: gate: site factor (author's; not used, a test)",,1.2,,[A]
+iceland4_s20: pilot misreads,,0.15,,[A]
+"iceland4_s20: field test, $ per plant built (author's; not used)",,4290000,,[A]
+"iceland4_s20: unit Iceland, Mt/y",,0.34,,[A]; half on tower air
+"iceland4_s20: unit Kenya, Mt/y",,0.32,,[A]; 0.22 on tower air
+"iceland4_s20: station power Iceland, low $/MWh",,22,,"[D] on [U]: inherited less about $5 transmission; mode 35, high 58"
+"iceland4_s20: station power Kenya, low $/MWh",,60,,"[A] around 73 [U] and a $70 ceiling [S]; mode 73, high 100"
+"iceland4_s20: power connection, $ per t/y",,9.0,,[A]
+iceland4_s20: wet surface in Icelandic air against 25-30 C,,2.07,,[D] on [S] flux 1.3e-5 to 8e-5 from -5 to 45 C
+"iceland4_s20: extra fan power outdoors, kWh/t",,135.0,,[N] iceland2_s20
+"iceland4_s20: technology pilot, $, in (d)",,100000000,,[A]
+iceland4_s20: most spare cells after the pilot (author's; not used),,0.4,,[A]
+"iceland4_s20: water per t CO2, Iceland",,36.6,,[D] on [S]
+"iceland4_s20: rejected: two half trains against one, cost ratio",,1.27,,[D] on [S] exponent
+"iceland4_s20: rejected: 12 h solvent buffer, $ per t/y",,40.3,,[D] on [A] $150/m3
+"inherited: installed-cost factor, factory goods",0.648,0.825,1.02,N texas_s20 [A]
+inherited: chance the saving does not appear,,0.3,,N texas_s20 [A]
+"inherited: extra field pipes, $ per t/y",0.0,25.0,75.0,A
+"inherited: single-train outage, share of output",0.0,0.02,0.08,A
+"inherited: unit size Iceland, Mt/y",,0.17,,D on N: tower air
+"inherited: unit size Kenya, Mt/y",,0.22,,D on N: tower air
+inherited: price,0.75,1,1.6,[A]
+inherited: lr,0.02,0.08,0.15,[A]
+inherited: u,0.55,0.85,0.94,"[A], set near two flue-gas plants"
+inherited: om,0.02,0.03,0.045,[A]
+inherited: kg,1,4,20,[A]
+inherited: usdkg,2.5,4,6,[A]
+inherited: life,6,12,20,[A]
+inherited: el,232,290,464,[D] on [A]
+inherited: heat,2,2.8,6,[A]
+inherited: mrv,1.9,2.7,8,[A]
+inherited: credit,0,0.03,0.15,[A]
+inherited: site,0.9,1,1.5,[A]
+inherited: hostfee,0,4,15,[A]
+inherited: clog,3,8,20,[A]
+inherited: pel Iceland,25,40,65,[A] on search summaries
+inherited: pheat Iceland,2,6,16,[A]
+inherited: sto Iceland,10,18,40,[A]
+inherited: carbon Iceland,0.01,0.02,0.04,[A]
+inherited: staff Iceland,8.62,14.4,28.8,[A]
+inherited: pel Kenya,78,114,205,[A] on search summaries
+inherited: pheat Kenya,3,8,20,[A]
+inherited: sto Kenya,12,24,60,[A]
+inherited: carbon Kenya,0.03,0.08,0.15,[A]
+inherited: staff Kenya,3.75,6.25,12.5,[A]
+"inherited: equipment today, $ per t/y: release",,402,,"[D] on [S] IEAGHG, half judged [A]"
+"inherited: equipment today, $ per t/y: compressor",,44.9,,"[D] on [S] IEAGHG, half judged [A]"
+"inherited: equipment today, $ per t/y: heat link",,50,,[A]
+"inherited: equipment today, $ per t/y: packed cells",,265,,[A]
+"inherited: equipment today, $ per t/y: sorbent fill",,80,,[A]
+"inherited: equipment today, $ per t/y: air duct",,50,,[A]
+inherited: chance of early closure,,0.08,,[A]
+inherited: chance of clogging,,0.3,,[A]
+inherited: chance the stable state never comes,,0.62,,[D] on [A]

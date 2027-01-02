@@ -1,5 +1,7 @@
 # Air capture beside geothermal plants on basalt: can an established plant cost 20 % of today's?
 
+> **Later finding (2 January 2027):** of the 59,000 t a year of air capture in the Hellisheidi draft permit, 44,000 are named for another company's two plants; about 15,000 are open. No cost figure here changes ([source audit](../evidence/verification_s20/README.md)).
+
 AI model results from desk work, 2 January 2027. Nothing was measured, nobody was contacted, no expert has reviewed this. **Every design here is a paper case.**
 
 **No: the design has a steady-state expected cost of $280 a net tonne in Iceland (30.5 % of today's $919) and $340 in the Kenyan Rift (37.8 % of $898).** The target is $184 and $180. If everything works it costs $174 (18.9 %) and $211 (23.5 %); Iceland's is under 20 %, but that figure does not decide.

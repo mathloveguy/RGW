@@ -1,0 +1,29 @@
+Written 2 January 2027 AFTER a hand check of rate and equilibrium, BEFORE iceland5_s20.py was first run.
+
+Target: Iceland C0 919, 20 % = 184; Kenya 898, 180. Start: iceland4_s20 as corrected by its checker today: (c) 213 and 271.
+
+HAND CHECK (done first)
+ Rate: a patent (US 8,871,008) gives 0.06 mm/s into plain 0.5 M carbonate, 1.15 with 1 g/L carbonic anhydrase, 1.51 with 2 g/L; 1.63 for glycine without enzyme.
+   So the enzyme closes the rate gap to within a third. The rate is not what decides.
+ Equilibrium: 20 % potassium carbonate at 50 C and 10 % conversion holds about 0.023 psia of CO2 (DOE report, figure 2-4). With 27 kJ/mol this means
+   air can convert only about 8 % of the carbonate at 25 C and 11 % at 5 C. Flue gas converts up to 67 %.
+ Steam: when the solution boils, each mole of CO2 leaves with at least (water pressure / CO2 pressure of the loaded solution) moles of steam: about 110 at 50 C
+   after loading at 25 C. Heating does not help, because CO2 needs 27 kJ/mol to leave and water 44. That is about 30 MWh a tonne, before any driving force.
+
+DESIGN C (as assigned). 20 % potassium carbonate; carbonic anhydrase fixed on the packing, so it never sees the stripper; warm tower air (25 C; 30 C Kenya);
+   vacuum stripper at 50 C or more on brine or turbine steam; condenser and own cooling tower; CO2 to 35 bar, water, basalt as iceland4_s20.
+DESIGN D (my answer to the hand check). Same solution, but loaded in cold outdoor air (5 C; 18 C Kenya) and boiled at 25-45 C with the heat the station throws
+   away in its condensers, at the price of a higher turbine back pressure. Steam is condensed on the station's cooling water. No brine, no steam bought.
+   At most half the station's condenser heat is used, which caps the unit's size.
+ In both, stripping temperature and approach to equilibrium are set where the central cost ("if it works") is lowest. Lean conversion is half of rich: this gives
+   the least steam for a quadratic equilibrium.
+Kept from iceland4_s20: output, prices, learning, factory goods, upkeep, staff, spared machines, 35 bar wells, fees, closures, crediting, technology pilot.
+Dropped: glycinate, reclaimer, heat return. New: enzyme, condensers, vacuum column, vacuum pumps, lean-rich exchanger, larger solution flow, more surface.
+
+BUDGET at 184 (Iceland): equipment 55, upkeep 18, staff 17, solvent, enzyme and packing 26, power 15, heat 22, storage and wells 24, monitoring and fee 7.
+   Hoped for against iceland4_s20: solvent 31 -> 15, heat 24 -> under 22. Feared: equipment and power up.
+Guess before running: C above 500; D 200-300.
+
+AFTER THE FIRST RESULT (C 1,410 and 3,720; D 295 and 968). One correction, which raises cost: vacuum pumps had come out at about $1 per yearly tonne through a
+   wrong scaling; they now scale with gas volume from the DOE report's price ($47-49). D became 306 and 981. Four tests were added. No other input was changed.
+   Between the two runs the checker of iceland4_s20 raised its heat input, so the comparison figure moved from 213 and 271 to 227 and 294. This design does not use that input.

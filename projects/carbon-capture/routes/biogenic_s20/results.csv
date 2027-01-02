@@ -1,13 +1,14 @@
 route,place,target_usd,floor,b,c,c_on_todays_evidence,d,b_pct,c_pct,c_today_pct,d_pct,c_arithmetic_at_or_below_target,c_today_at_or_below_target,share_draws_no_net_removal
-1 fermentation CO2 stored,Texas,123,36,70,71,,71,11,11,,11,yes,,
-"1 fermentation CO2, model at the plant's size","Texas, three large plants at own size",123,26,,55,,55,,9,,9,yes,,
-"1 fermentation CO2, model at the plant's size","Texas, smallest plant at own size",123,46,,95,,95,,15,,15,yes,,
+1 fermentation CO2 stored,"US plants running today (none in Texas), against a Texas machine",123,36,70,71,,71,11,11,,11,yes,,
+"1 fermentation CO2, model at the plant's size","Texas, the one store applied for",123,,,77,,77,,12,,12,yes,,
+"1 fermentation CO2, model at the plant's size","Texas, three large plants at own size",123,26,,59,,59,,10,,10,yes,,
+"1 fermentation CO2, model at the plant's size","Texas, smallest plant at own size",123,46,,106,,106,,17,,17,yes,,
 "1 fermentation CO2, model at the plant's size","Alberta, the one ethanol plant, own well",175,125,,249,,249,,28,,28,no,,
 "1 fermentation CO2, model at the plant's size","Alberta, the one ethanol plant, shared store",175,,,103,,103,,12,,12,yes,,
 1 pulp-mill CO2 stored,Louisiana,125,67,120,143,,147,19,23,,24,no,,
 1 pulp-mill CO2 stored,Canada (Alberta),175,75,131,158,,161,15,18,,18,yes,,
-1 pulp-mill CO2 stored,"Korea, hub",194,96,197,213,,265,20,22,,27,no,,
-1 pulp-mill CO2 stored,"Korea, shipped",194,132,291,305,,319,30,31,,33,no,,
+1 pulp-mill CO2 stored,"Korea, hub",194,96,177,206,,257,18,21,,27,no,,
+1 pulp-mill CO2 stored,"Korea, shipped",194,132,271,298,,311,28,31,,32,no,,
 1 pulp-mill CO2 stored,Norway,160,106,164,195,,200,21,24,,25,no,,
 2 wood in a salt or dry mine,Texas,123,29,92,150,289,163,15,24,47,26,no,no,0.091
 2 wood in a salt or dry mine,Korea,194,46,119,204,395,221,12,21,41,23,no,no,0.091

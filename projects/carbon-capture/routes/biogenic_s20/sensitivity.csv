@@ -10,4 +10,10 @@ case,c_usd_per_net_t
 "pulp Alberta, capture as first priced",144
 "pulp Korea hub, capture as first priced",169
 "pulp Korea hub, as a mill without a paper plant",182
-"pulp Alberta, mill short of steam (integrated-mill capture cost)",189
+"pulp Alberta, mill short of steam (integrated-mill capture cost)",181
+"pulp Alberta, mill short of steam, narrower range",167
+"pulp Korea hub, narrower capture range",191
+"pulp Alberta, transport and storage $15 dearer",175
+"Texas store applied for, 175000 t a year",118
+"Texas store applied for, 350000 t a year",77
+"Texas store applied for, 669000 t a year",55

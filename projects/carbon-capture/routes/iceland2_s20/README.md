@@ -1,5 +1,7 @@
 # Second Icelandic design: cold-air cells and turbine steam. Is it at 20 %?
 
+> **Later finding (2 January 2027):** of the 59,000 t a year of air capture in the Hellisheidi draft permit, 44,000 are named for another company's two plants; about 15,000 are open. No cost figure here changes ([source audit](../evidence/verification_s20/README.md)).
+
 AI model results from desk work, 2 January 2027. Nothing was measured, nobody was contacted, no expert has reviewed this. **A paper case.**
 
 **No. The steady-state expected cost is $307 a net tonne, 33.4 % of today's $919; the target is $184.** It is $27 above the [first design](../iceland_s20/README.md) ($280), which remains the closer one. Even if everything works it costs $198 (21.6 %).

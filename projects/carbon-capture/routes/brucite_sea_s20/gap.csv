@@ -1,0 +1,28 @@
+place,"risk added, 40000 draws",usd_per_net_t,added
+KR,(b),412,
+KR,"+ share dissolved (rate, settling, depth, bed)",466,54.3
+KR,+ ore price and price effect of buying (skewed upward),561,94.4
+KR,"+ uptake per mole, wait, carbonate",619,58.2
+KR,+ not credited,725,106
+KR,+ ore grade,738,12.9
+KR,"+ plant, staff, monitoring, host, mill, grinding",796,57.7
+KR,"+ ore dosed, emissions",839,43
+KR,"+ freight spread, station closure: (c)",839,0
+NS,(b),484,
+NS,"+ share dissolved (rate, settling, depth, bed)",549,64.7
+NS,+ ore price and price effect of buying (skewed upward),642,92.9
+NS,"+ uptake per mole, wait, carbonate",707,65.4
+NS,+ not credited,826,119
+NS,+ ore grade,840,14.3
+NS,"+ plant, staff, monitoring, host, mill, grinding",893,53.4
+NS,"+ ore dosed, emissions",938,44.9
+NS,"+ freight spread, station closure: (c)",938,0
+NO,(b),438,
+NO,"+ share dissolved (rate, settling, depth, bed)",489,51.4
+NO,+ ore price and price effect of buying (skewed upward),580,90.7
+NO,"+ uptake per mole, wait, carbonate",636,56.7
+NO,+ not credited,738,102
+NO,+ ore grade,750,12.2
+NO,"+ plant, staff, monitoring, host, mill, grinding",794,43.9
+NO,"+ ore dosed, emissions",837,42.6
+NO,"+ freight spread, station closure: (c)",837,0

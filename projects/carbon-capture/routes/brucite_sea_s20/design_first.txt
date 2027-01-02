@@ -24,3 +24,8 @@ Share dissolved is modelled, not assumed: loss k (per day) against settling w/h,
 reaches the bed. Risks carried in (c): k, settling, bed return, uptake per mole, carbonate
 precipitated, credit, ore grade, ore price, effect of large buying on the price, freight, grinding,
 power, plant, staff, monitoring, outages, station closure, emissions.
+
+CHANGE BY THE CHECKER (second AI model, 2 January 2027)
+"If it works" (b) now takes every input at its most likely value, everything credited and design output, as the conventions ask.
+The author's (b) is kept as the favorable case. (c) and (d) are unchanged.
+

@@ -13,6 +13,11 @@ KR,monitoring at $2M for all sites,738
 KR,95 % dissolved and ore at $50,374
 KR,"those two, all credited, uptake 0.80",294
 KR,"those four, and monitoring $2M",244
+KR,share dissolved measured at 71 % (central inputs),751
+KR,"that, and ore price known (central price and price effect)",635
+KR,share measured at the mean of the draws,839
+KR,twice the ore through the same outfalls,690
+KR,"twice the ore, 95 % dissolved, ore at $50",279
 NS,(c) as stated,938
 NS,"95 % dissolved, measured",602
 NS,12 % dissolved and no more,33560
@@ -27,6 +32,11 @@ NS,monitoring at $2M for all sites,840
 NS,95 % dissolved and ore at $50,445
 NS,"those two, all credited, uptake 0.80",352
 NS,"those four, and monitoring $2M",302
+NS,share dissolved measured at 71 % (central inputs),842
+NS,"that, and ore price known (central price and price effect)",729
+NS,share measured at the mean of the draws,938
+NS,twice the ore through the same outfalls,786
+NS,"twice the ore, 95 % dissolved, ore at $50",347
 NO,(c) as stated,837
 NO,"95 % dissolved, measured",548
 NO,12 % dissolved and no more,10180
@@ -41,3 +51,8 @@ NO,monitoring at $2M for all sites,745
 NO,95 % dissolved and ore at $50,335
 NO,"those two, all credited, uptake 0.80",267
 NO,"those four, and monitoring $2M",219
+NO,share dissolved measured at 71 % (central inputs),756
+NO,"that, and ore price known (central price and price effect)",647
+NO,share measured at the mean of the draws,837
+NO,twice the ore through the same outfalls,686
+NO,"twice the ore, 95 % dissolved, ore at $50",236

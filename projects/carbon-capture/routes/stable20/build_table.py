@@ -10,14 +10,21 @@ import csv, os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROUTES = os.path.dirname(HERE)
 NOTES = ["iceland_s20", "iceland2_s20", "texas_s20", "korea_s20", "mineral_s20", "sites2_s20",
-         "newmine_s20", "searock_s20"]
-MACHINE_NOTES = {"iceland_s20", "iceland2_s20", "texas_s20"}
+         "newmine_s20", "searock_s20",
+         # second round, 2 January 2027
+         "iceland3_s20", "iceland4_s20", "iceland5_s20", "towers_s20", "limesea_s20", "asu_s20", "vented_s20",
+         "brucite_sea_s20", "biogenic_s20"]
+MACHINE_NOTES = {"iceland_s20", "iceland2_s20", "texas_s20", "iceland3_s20", "iceland4_s20", "iceland5_s20", "towers_s20"}
+VENT_NOTES = {"asu_s20", "vented_s20"}   # equipment added to a plant that already vents CO2 taken from air or sea
 SHARE = 0.20        # the target
 ALSO_BELOW = 40.0   # earlier designs expected under this percent are all carried
 # Earlier cases that a later checked note recomputed: outfall slag (korea_s20), and rock in the sea (searock_s20),
-# whose earlier figures built only the best sites and left out crediting margin, burial, weather and closures.
-REPLACED = r"slag in a power-station outfall|open shelf|breaking zone"
-RESEARCH_ONLY = {"searock_s20"}   # listed, never ranked
+# whose earlier figures built only the best sites and left out crediting margin, burial, weather and closures; turned
+# or churned tailings (mineral_s20, sites2_s20).
+REPLACED = r"slag in a power-station outfall|open shelf|breaking zone|^tilled|^weekly churning"
+# Listed, never ranked and never counted as a pass.
+APART = {"searock_s20": "research only", "limesea_s20": "research only", "brucite_sea_s20": "no operating permit",
+         "biogenic_s20": "outside the subject"}
 
 COLUMNS = ["situation", "place", "kind", "design", "source_note", "status", "current_cost_usd_per_net_t",
            "target20_usd_per_net_t", "floor_usd",
@@ -29,13 +36,17 @@ COLUMNS = ["situation", "place", "kind", "design", "source_note", "status", "cur
 
 # Situation: first pattern found in the place (or, for the S20 notes, in situation and place).
 SITUATIONS = [
+    (r"\[plant carbon\]", "Plant carbon (outside the subject)"),
+    (r"Ras Laffan|Jebel Ali|Ras Al Khair", "Gulf states, beside existing plants"), (r"Ningxia", "North China (Ningxia)"),
+    (r"Rotterdam", "Rotterdam"), (r"Sturgeon", "Alberta"), (r"Jim Bridger", "Wyoming, power station"),
+    (r"Nova Scotia|Port-Daniel", "Eastern Canada, coast"), (r"Granasen", "Norway, coast"),
     (r"Hellisheidi|Iceland", "Iceland"), (r"Kenya|Olkaria", "Kenya"),
     (r"Dumont", "Dumont mine, Quebec (not built)"), (r"Mount Keith(?! tailing)", "Mount Keith mine, Australia (idle)"),
     (r"Baptiste", "Baptiste mine, British Columbia (not built)"),
     (r"Crawford", "Crawford mine, Ontario (not built)"),
     (r"Turnagain", "Turnagain mine, British Columbia (not built)"),
     (r"Thetford|Woodsreef|Baie Verte|Kostanay", "Asbestos residues"),
-    (r"Ector", "West Texas"), (r"Louisiana", "Gulf coast"),
+    (r"Ector", "West Texas"), (r"Louisiana|Port Neches", "Gulf coast"),
     (r"Korea|Dangjin|Samcheok|Pohang|Sudokwon|Yeongheung|Andong|recycling yard", "South Korea"),
     (r"Ordos", "North China (Ordos)"), (r"Gujarat", "India (Gujarat)"), (r"Kosovo", "Kosovo"),
     (r"Oman|Hajar", "Oman"), (r"Atacama|Moomba|Arabian Gulf|Taweelah", "Hot desert"),
@@ -46,8 +57,13 @@ SITUATIONS = [
 ]
 # What must be shown first, in words: first pattern found in "design | place".
 SHOW = [
+    (r"lime carried|lime released|tidewater quarry|idle cement kilns|store at \$110", "uptake at sea; a permit beyond research"),
     (r"research only|open shelf|breaking zone|warm sea", "dissolution rate in the sea; monitoring; a permit beyond research"),
-    (r"rotating lifts", "on pilot-plant tailings before the mine is built: brucite, untouched uptake, both gains, cost per pass"),
+    (r"brucite.*outfalls", "share of ground ore that dissolves, before and after settling; a written ore quote; a permit"),
+    (r"purifier|flash distillers", "composition of the vent gas and a quoted price for the retrofit"),
+    (r"potassium carbonate", "steam boiled off with the CO2 from solution loaded in air"),
+    (r"glycinate", "solvent loss over two winters; release heat on air-loaded solution"),
+    (r"rotating lifts|designed-in tailings", "on pilot-plant tailings before the mine is built: brucite, untouched uptake, both gains, cost per pass"),
     (r"tilled|thinner lifts", "extra uptake on paired turned and untouched plots for a year; then a whole facility credited for years"),
     (r"kimberlite", "extra uptake from turning, on paired plots; the uptake measured so far is small"),
     (r"churning", "extra uptake on paired churned and untouched plots at a mine"),
@@ -98,7 +114,7 @@ def verdict(s, target, checked):
     return "yes" if s[1] <= target else "no" if s[0] > target else "on some readings only"
 
 
-def record(place, kind, design, note, status, c0, floor, b, c, d, r, tonnes, given, counts=True):
+def record(place, kind, design, note, status, c0, floor, b, c, d, r, tonnes, given, apart=""):
     target = SHARE * c0
     out = dict(situation=find(SITUATIONS, place, place), place=place, kind=kind, design=design, source_note=note,
                status=status, current_cost_usd_per_net_t=num(c0), target20_usd_per_net_t=num(target), floor_usd=floor)
@@ -108,9 +124,11 @@ def record(place, kind, design, note, status, c0, floor, b, c, d, r, tonnes, giv
     checked = status != "not yet checked"
     out.update(chance_never_stable=r["chance_never_stable"], plants_before_stable=r["plants_before_stable"],
                net_t_per_year_low=num(tonnes[0]) if tonnes else "", net_t_per_year_high=num(tonnes[1]) if tonnes else "",
-               passes_steady_expected=verdict(c, target, checked) if counts else "kept apart",
-               passes_with_road=verdict(d, target, checked) if counts else "kept apart",
+               passes_steady_expected=apart or verdict(c, target, checked),
+               passes_with_road=apart or verdict(d, target, checked),
                show_first=find(SHOW, design + " | " + place, r["main_limit"]), main_limit=r["main_limit"])
+    if re.search(r"assumed (turning )?gain", design) and out["passes_steady_expected"] not in ("no", "check pending"):
+        out["passes_steady_expected"] = "only on an assumed gain"  # a reading, not counted as a pass
     out["_order"] = 100 * c[0] / c0 if c else 1e9
     return out
 
@@ -124,7 +142,7 @@ def from_s20(note):
     out, table = [], rows(note, "ratios.csv")
     names = [(r["place"], r["design"]) for r in table]
     for r in table:
-        kind = "machine" if note in MACHINE_NOTES or re.match(r"[MK]-[HS]", r["design"]) else "not a machine"
+        kind = "added to another plant" if note in VENT_NOTES else "machine" if note in MACHINE_NOTES or re.match(r"[MK]-[HS]", r["design"]) else "not a machine"
         place = r["place"]
         if "Louisiana" not in place and "coast" == r["situation"]:
             place += " (Louisiana)"
@@ -132,20 +150,15 @@ def from_s20(note):
             place += ", Korea"
         b, c, d = (span(r[k]) for k in ("steady_if_works", "steady_expected", "expected_with_road"))
         given = [percent(r[k]) for k in ("ratio_steady_works", "ratio_steady_expected", "ratio_with_road")]
-        if r["design"].startswith("V1 "):  # corrected pass price; the other two figures were not recomputed
-            b, c, d, given = None, own_machines(), None, [None] * 3
-            r = dict(r, main_limit="corrected by newmine_s20: $15-60 a pass; a sharing partner unconfirmed")
+        if note == "searock_s20" and "one coast" in r["design"]:
+            r = dict(r, main_limit=r["main_limit"] + "; dearer once the limit is read correctly (see the note's later finding)")
+        if note == "biogenic_s20":
+            place += " [plant carbon]"
         twice = names.count((r["place"], r["design"])) > 1  # two readings of one design: say which
         out.append(record(place, kind, r["situation"] if twice else r["design"], note, "checked" if checked else "not yet checked",
                           float(r["current_cost_usd_per_net_t"]), r["floor"], b, c, d, r,
-                          span(r["net_t_per_year"]), given, note not in RESEARCH_ONLY))
+                          span(r["net_t_per_year"]), given, "kept apart: " + APART[note] if note in APART else ""))
     return out
-
-
-def own_machines():
-    """Mount Keith with the mine's own machines at $15-60 a pass (newmine_s20); mineral_s20's $12 had no source."""
-    v = [float(r["value"]) for r in rows("newmine_s20", "checks.csv") if r["site"] == "Mount Keith" and "$15-60" in r["check"]]
-    return min(v), max(v)
 
 
 def percent(ratio):
@@ -160,20 +173,8 @@ def is_machine(r):
     return not re.search(r"slag|heap|peridotite ground to|one-way ground|bulk by-product", design)
 
 
-def readings():
-    """Lowest and highest expected figure over the readings the standing note lists for a case."""
-    out, block = {}, ""
-    for r in rows("standing_s20", "leans_on.csv"):
-        if not r["case"].startswith(" "):
-            block = r["case"].split(" tilled")[0]
-            out[block] = []
-        if "as ranked" in r["case"] or ("grade" in r["case"] and "machine" not in r["case"]):
-            out[block].append(float(r["steady_expected_usd"]))
-    return {k: (min(v), max(v)) for k, v in out.items() if v}
-
-
 def from_standing():
-    table, spread, best = rows("standing_s20", "standing.csv"), readings(), {}
+    table, best = rows("standing_s20", "standing.csv"), {}
     ranked = [r for r in table if r["rank"].isdigit()]
     for r in ranked:
         key = find(SITUATIONS, r["place"], r["place"]), is_machine(r)
@@ -188,14 +189,11 @@ def from_standing():
             continue
         c = span(r["steady_expected"])
         given = [span(r[k]) for k in ("works_pct", "steady_expected_pct", "with_road_pct")]
-        if "tilled" in r["design"] and not apart:
-            c = next((s for k, s in spread.items() if r["place"].startswith(k)), c)
-            given[1] = None  # a range over readings: percent from the dollars
         design = r["design"] + (f" [kept apart: {r['rank']}]" if apart else "")
         t = span(r["net_t_per_year"])
         out.append(record(r["place"], "machine" if is_machine(r) else "not a machine", design,
                           "standing_s20 (from " + r["note"] + ")", "checked", float(r["C0"]), r["floor"],
-                          span(r["steady_if_works"]), c, span(r["expected_with_road"]), r, t, given, not apart))
+                          span(r["steady_if_works"]), c, span(r["expected_with_road"]), r, t, given, "kept apart" if apart else ""))
     print(len(ranked), "earlier cases,", sum(map(is_machine, ranked)), "of them machines;", len(out), "carried")
     return out
 
@@ -207,13 +205,13 @@ def main():
         print(note, "absent" if got is None else f"{len(got)} rows, {got[0]['status']}")
         out += got or []
     out += from_standing()
-    out.sort(key=lambda r: (r["passes_steady_expected"] == "kept apart", r["_order"], r["place"], r["design"]))
+    out.sort(key=lambda r: (r["passes_steady_expected"].startswith("kept apart"), r["_order"], r["place"], r["design"]))
     with open(os.path.join(HERE, "situations.csv"), "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, COLUMNS, extrasaction="ignore", lineterminator="\n")
         w.writeheader()
         w.writerows(out)
     for what in ("passes_steady_expected", "passes_with_road"):
-        for v in ("yes", "on some readings only"):
+        for v in ("yes", "on some readings only", "only on an assumed gain", "check pending"):
             hit = [f"{r['design'][:45]} at {r['place'][:30]} ({r['source_note']})" for r in out if r[what] == v]
             print(f"{what} = {v}: {len(hit)}", *hit, sep="\n  ")
     print(len(out), "rows written to situations.csv")

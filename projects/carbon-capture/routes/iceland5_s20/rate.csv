@@ -1,0 +1,12 @@
+solution,CO2_transfer_mm_per_s,tag
+"plain 0.5 M potassium carbonate, pH 11",0.06,S
+same with 1 g/L carbonic anhydrase,1.15,S
+same with 2 g/L carbonic anhydrase,1.51,S
+lowest in the patent's pH series with 1 g/L enzyme,0.32,S
+"0.5 M glycine, pH 11.5, no enzyme",1.63,S
+"1 M hydroxide, air-capture pilot and laboratory, 20 C",1.3,S
+"1.5 M potassium hydroxide behind a membrane, field pilot, 1.5 g/m2/h",0.52,D on M
+"enzyme gain at 1 g/L, times",19.2,D
+"glycine over carbonate with 1 g/L enzyme, times",1.42,D
+"glycine over plain carbonate, times",27.2,D
+"1 M potassium sarcosinate at 25 C, from flux 3.9e-5 mol/m2/s",2.25,D on N

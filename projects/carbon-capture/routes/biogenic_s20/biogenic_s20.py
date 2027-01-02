@@ -147,10 +147,11 @@ def char(place, r, mode="draw", evidence="demonstrated"):
 # $ a tonne captured with compression, 2025 $ [D on S]. EUR of the source year x 1.10 x cost index:
 #   IEAGHG 2016/10 Table 17 scenario 1 (no credits), pulp mill, large streams: EUR 62-65 less EUR 10
 #   transport and storage = 52-55 (4Q 2015) x 1.10 x 1.38 = 79-83; integrated mill, Table 18:
-#   EUR 82-88 less 10 = 72-78 -> 110-119. Chalmers 2018: EUR 41 / 56 x 1.10 x 1.33 = 60 / 82.
+#   EUR 82-88 per tonne AVOIDED; Table 9 gives tonnes captured and avoided (1.848 / 1.662, 2.433 /
+#   1.997), so EUR 73-74 per tonne captured, less 10 = 63-64 -> 95-97. (At the pulp mill the two are equal, Table 8.) Chalmers 2018: EUR 41 / 56 x 1.10 x 1.33 = 60 / 82.
 #   Chalmers 2024 (AMP/PZ, mature cost factors): EUR 36 (2020) x 1.10 x 1.33 = 53.
 CAPTURE_MARKET = (50, 80, 125)      # ends [A]
-CAPTURE_INTEGRATED = (60, 114, 155)  # ends [A]; Korea's only kraft mill also makes paper on site
+CAPTURE_INTEGRATED = (60, 96, 155)  # ends [A]; Korea's only kraft mill also makes paper on site
 STORE = {  # transport and storage, $ a stored tonne
     "Louisiana": (12, 25, 50),         # [A on N] saline store near Gulf mills
     "Canada (Alberta)": (20, 35, 70),  # [A]
@@ -216,7 +217,10 @@ def hub_values():
 MGAL = 3.785  # million litres in a million US gallons
 
 
-def own_size(mgal_list, fee=None):
+DEEP = 8750 / 7200  # [D on S] Texas tracker: injection interval 8,100-9,400 ft; the model's well is 7,200 ft deep
+
+
+def own_size(mgal_list, fee=None, depth=0.7):
     """hub_e20's engineering-curve model at a plant's own size, mean inputs, 90 % of CO2 caught.
     fee None: own well. Returns (cost at mean inputs, cost at floor inputs, tonnes a year stored)."""
     routes = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "..")
@@ -227,13 +231,26 @@ def own_size(mgal_list, fee=None):
     tot = flo = net = q_all = 0.0
     for g in mgal_list:
         q = g * h.T_PER_MMGAL * 0.9
-        lines, n = h.generic(m, q, fee=None if fee is None else m["fee"])
+        lines, n = h.generic(m, q, depth=depth, fee=None if fee is None else m["fee"])
         fl, fn = h.generic(m, q, floor=True, price=45, R=1.0, inj=2.0, depth=.6)
         tot += sum(lines)
         flo += sum(fl) / fn * n
         net += n
         q_all += q
     return tot / net, flo / net, q_all
+
+
+def planned_texas(tonnes=350000, km=115):
+    """Two plants, one deep well at Hereford, a 6-inch pipe from Plainview. 350,000 t a year [S, a
+    directory]; distance [D, about 95 km straight x 1.2]; pipe upkeep 1.5 % a year [A]."""
+    routes = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "..")
+    spec = importlib.util.spec_from_file_location("hub_e20", os.path.join(routes, "hub_e20", "hub_e20.py"))
+    h = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(h)
+    m = h.mean_world(random.Random(SEED))
+    lines, n = h.generic(m, tonnes, depth=DEEP, plants=2)
+    pipe = km / 1.609 * 6 * m["pipe"] * h.cap25(2017) * (h.CHG + 0.015)
+    return (sum(lines) + pipe) / n
 
 
 def main():
@@ -246,11 +263,16 @@ def main():
                          limit=limit, c_today=c_today, fail=fail, paper=paper))
 
     mean, med = hub_values()
-    add("1 fermentation CO2 stored", "Texas", "Texas",
-        "ethanol-plant CO2 into a saline store; cost transferred from running US plants",
-        36, med, mean, mean, 0.0, "running (3 documented US groups), none in Texas",
-        "about 1.1 Mt a year if all four Texas plants stored 90 % of their CO2; none stores any yet",
-        "transferred cost; permit; no document says whether any of this CO2 is already sold", paper=False)
+    add("1 fermentation CO2 stored", "US plants running today (none in Texas), against a Texas machine", "Texas",
+        "tonne-weighted average of Red Trail and Blue Flint (North Dakota), Decatur (Illinois), Nebraska pipeline plants",
+        36, med, mean, mean, 0.0, "running (4 plants or groups)",
+        "about 2.3 Mt a year at these plants [N, A]; none of it in Texas",
+        "two thirds are Nebraska plants whose fee and tonnage are assumed", paper=False)
+    v = planned_texas()
+    add("1 fermentation CO2, model at the plant's size", "Texas, the one store applied for", "Texas",
+        "Hereford and Plainview plants, 350,000 t a year, one well at 8,750 ft, 115 km pipe; mean inputs",
+        None, None, v, v, 0.0, "running technology; not built",
+        "0.35 Mt a year planned (a directory's figure), permit under review; none stored today", "permit")
     for place, c0place, design, sizes, fee, up, note in (
             ("Texas, three large plants at own size", "Texas", "own well", (120, 130, 130), None, 0,
              "Hereford (two plants) and Plainview"),
@@ -260,10 +282,10 @@ def main():
             ("Alberta, the one ethanol plant, shared store", "Canada (Alberta)",
              "pipe and someone else's store at hub_e20's assumed fee ($27), no taker or price found",
              (45 / MGAL,), True, 10, "Red Deer, 45 million litres a year")):
-        v, fl, q = own_size(sizes, fee)
+        v, fl, q = own_size(sizes, fee, DEEP if c0place == "Texas" else 0.7)
         add("1 fermentation CO2, model at the plant's size", place, c0place, design + "; mean inputs",
             None if fee else fl + up, None, v + up, v + up, 0.0, "running technology",
-            "%.2f Mt a year (%s)" % (q / 1e6, note), "size of the plant; permit")
+            "%.2f Mt a year at 90 %% capture (%s); a ceiling, not a supply" % (q / 1e6, note), "size of the plant; permit")
     for place in ("Louisiana", "Canada (Alberta)", "Korea, hub", "Korea, shipped", "Norway"):
         fn = lambda r, p=place: pulp(p, r)
         c, _ = expected(fn)
@@ -376,7 +398,16 @@ def main():
     sens("pulp Korea hub, as a mill without a paper plant", lambda r: pulp("Korea, hub", r))
     CAPTURE_MARKET = ki
     sens("pulp Alberta, mill short of steam (integrated-mill capture cost)", lambda r: pulp("Canada (Alberta)", r))
+    CAPTURE_MARKET = CAPTURE_INTEGRATED = (50, 96, 130)
+    sens("pulp Alberta, mill short of steam, narrower range", lambda r: pulp("Canada (Alberta)", r))
+    sens("pulp Korea hub, narrower capture range", lambda r: pulp("Korea, hub", r))
     CAPTURE_MARKET, CAPTURE_INTEGRATED = km, ki
+    st = STORE["Canada (Alberta)"]
+    STORE["Canada (Alberta)"] = tuple(v + 15 for v in st)
+    sens("pulp Alberta, transport and storage $15 dearer", lambda r: pulp("Canada (Alberta)", r))
+    STORE["Canada (Alberta)"] = st
+    for t in (175000, 350000, 669000):
+        extra.append(("Texas store applied for, %d t a year" % t, planned_texas(t)))
     with out("sensitivity.csv") as f:
         w = csv.writer(f, lineterminator="\n")
         w.writerow(["case", "c_usd_per_net_t"])

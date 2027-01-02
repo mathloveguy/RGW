@@ -1,0 +1,53 @@
+place,input,low,mode,high,tag
+Wyoming (comparison case),pel,45,86,110,"[D] on [S] EIA industrial price, range [A]"
+Wyoming (comparison case),carbon,0.29,0.47,0.73,[A] between [S] eGRID2023 total and non-baseload rates
+River Bend (comparison case),pel,40,63,90,"[D] on [S] EIA industrial price, range [A]"
+River Bend (comparison case),carbon,0.34,0.45,0.52,[A] between [S] eGRID2023 total and non-baseload rates
+Korea (comparison case),pel,75,128,150,[N] korea_s20
+Korea (comparison case),carbon,0.35,0.42,0.6,[A]
+Wyoming,pel,86,107,120,[S] two geothermal contracts at 86 and 107; high end [A]
+Wyoming,carbon,0.01,0.04,0.12,"[A] (N gulf_t3, texas_s20)"
+Wyoming,sto,12,20,35,"[A] on [N] texas_s20, cold_wind_t3, korea_s20"
+Wyoming,host,0.5,0.72,0.85,[A] share of time the station's towers run
+Wyoming,life,8,13,25,[A] on [U] closure and licence dates
+Wyoming,fossil,0.005,0.03,0.1,[A] share of captured CO2 that left the station's chimney
+Wyoming,mwe,,1060,,[U]
+Wyoming,rej,,1.3,,[A] MW of heat to towers per MWe
+River Bend,pel,86,107,120,"[S] two geothermal contracts at 86 and 107, both in the West; high end and transfer to Louisiana [A]"
+River Bend,carbon,0.01,0.04,0.12,"[A] (N gulf_t3, texas_s20)"
+River Bend,sto,12,18,35,"[A] on [N] texas_s20, cold_wind_t3, korea_s20"
+River Bend,host,0.86,0.92,0.95,[A] share of time the station's towers run
+River Bend,life,12,20,35,[A] on [U] closure and licence dates
+River Bend,fossil,0.0,0.0,0.0,[A] share of captured CO2 that left the station's chimney
+River Bend,mwe,,967,,[U]
+River Bend,rej,,2.2,,"[D] on [S] 3,091 MW of heat licensed"
+Korea,pel,75,128,150,"[N] korea_s20 industrial $128, range [A]"
+Korea,carbon,0.05,0.15,0.42,[A] (N korea_t3)
+Korea,sto,40,60,110,"[A] on [N] texas_s20, cold_wind_t3, korea_s20"
+Korea,host,0.5,0.7,0.85,[A] share of time the station's towers run
+Korea,life,8,14,25,[A] on [U] closure and licence dates
+Korea,fossil,0.005,0.03,0.1,[A] share of captured CO2 that left the station's chimney
+Korea,mwe,,1000,,[U]
+Korea,rej,,1.3,,[A] MW of heat to towers per MWe
+all,lost power per unit heat,0.13,0.15,0.2,[D] on [N] iceland2_s20
+all,extra ducts and pipes $ per t/y,0.0,25.0,125.0,[A]
+all,extra compression kWh per t,,45.0,,[A]
+all,kJ per kg of tower air,,57.0,,[A] (N iceland_s20)
+all,capture share of tower air,,0.45,,[A] (N iceland_s20)
+all,train size Mt/y,,0.25,,[A]
+all,factory factor,0.648,0.825,1.02,[A] (N texas_s20)
+all,price,0.75,1.0,1.6,see ../iceland_s20 [A]
+all,lr,0.02,0.08,0.15,see ../iceland_s20 [A]
+all,u,0.55,0.85,0.94,see ../iceland_s20 [A]
+all,om,0.02,0.03,0.045,see ../iceland_s20 [A]
+all,kg,1,4,20,see ../iceland_s20 [A]
+all,usdkg,2.5,4,6,see ../iceland_s20 [A]
+all,life,6,12,20,see ../iceland_s20 [A]
+all,el,232.0,290.0,464.0,see ../iceland_s20 [A]
+all,heat,2.0,2.8,6.0,see ../iceland_s20 [A]
+all,mrv,1.9,2.7,8.0,see ../iceland_s20 [A]
+all,credit,0.0,0.03,0.15,see ../iceland_s20 [A]
+all,site,0.9,1.0,1.5,see ../iceland_s20 [A]
+all,hostfee,0.0,4.0,15.0,see ../iceland_s20 [A]
+all,clog,3.0,8.0,20.0,see ../iceland_s20 [A]
+all,staff $ per t at 0.1 Mt,8.625,14.375,28.75,[A]

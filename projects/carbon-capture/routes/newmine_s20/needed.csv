@@ -1,13 +1,17 @@
 site,reading,factor_on_both_uptake_draws,net_t_per_yr_at_pass
-Dumont,"share 0.50, 15 t",0.76,14420
+Dumont,"share 0.50, 7.9 t",0.87,14420
+Dumont,"share 0.40, 7.9 t",0.90,14420
 Dumont,"share 0.40, 3.2 t",0.99,14420
 Dumont,"share 0.25 derived, 3.2 t",1.26,14420
-Baptiste,"share 0.50, 15 t",1.38,15330
+Baptiste,"share 0.50, 7.9 t",1.25,15330
+Baptiste,"share 0.40, 7.9 t",1.44,15330
 Baptiste,"share 0.40, 3.2 t",1.56,15329
 Baptiste,"share 0.25 derived, 3.2 t",2.34,15330
-Crawford,"share 0.50, 15 t",1.34,15899
+Crawford,"share 0.50, 7.9 t",2.11,15899
+Crawford,"share 0.40, 7.9 t",2.18,15899
 Crawford,"share 0.40, 3.2 t",2.41,15899
 Crawford,"share 0.25 derived, 3.2 t",3.11,15899
-Turnagain,"share 0.50, 15 t",1.60,14890
+Turnagain,"share 0.50, 7.9 t",2.00,14890
+Turnagain,"share 0.40, 7.9 t",2.05,14890
 Turnagain,"share 0.40, 3.2 t",2.27,14890
 Turnagain,"share 0.25 derived, 3.2 t",2.87,14890

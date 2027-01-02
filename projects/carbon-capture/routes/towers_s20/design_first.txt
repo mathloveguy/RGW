@@ -1,0 +1,12 @@
+Written 2 January 2027 before towers_s20.py was first run. Rough sum known beforehand: another session's Wyoming
+(b) 168, (c) 272.
+
+Design: the iceland3_s20 machine (amino-acid cells in ducted cooling-tower exhaust, Chinese-goods factor as a checked
+element) at steam power stations, release on extraction steam at about 120 C priced as lost power, 0.25 Mt trains,
+CO2 compressed to pipeline pressure into a saline store. Capture can run only when the station runs. Lost power
+carries the grid's carbon. Chimney CO2 drawn into the cells is subtracted at coal stations. The host's remaining life
+sets the capital charge. Targets: 20 % of the borrowed or place machine cost.
+Places: southwest Wyoming (Jim Bridger, two coal units); River Bend nuclear station, Louisiana (Gulf coast machine
+cost, borrowed); Korea, a hypothetical 1,000 MW coal station with wet towers (none was found: Korea's large stations
+use seawater).
+Guess: Wyoming worse than 272 (closure and station hours added); nuclear near 30-35 % ; Korea above 40 %.

@@ -70,6 +70,10 @@ def run(p, v, price, freight, fired=False, closure=1.0, outfalls=OUTFALLS, ore=O
 def central(): return {k: float(INP[k][0]) for k in KEYS}
 def modes(): return {k: float(INP[k][2]) for k in KEYS}
 
+def works():
+    """(b) as the conventions ask: every input at its most likely value, everything credited, design output."""
+    v = modes(); v.update(credit=1.0, out=0.95); return v
+
 def draws(key, fired=False, fix=None, fixprice=None, share=None, ground=None, outfalls=OUTFALLS, ore=ORE, n=N):
     p = PLACES[key]; r = random.Random(SEED)
     tot = [0.0] * 7; net = 0.0; dsum = 0.0; ratios = []; bad = 0
@@ -105,7 +109,7 @@ def bisect(f, lo, hi):
     return lo
 
 def main():
-    w("inputs.csv", ["input", "if_it_works", "low", "mode", "high", "what", "tag", "basis"],
+    w("inputs.csv", ["input", "favorable_case", "low", "mode", "high", "what", "tag", "basis"],
       [[k] + [float(x) for x in INP[k][:4]] + list(INP[k][4:]) for k in KEYS] +
       [[k + " " + n, float(p[b]), *[float(x) for x in p[n]], "$ per t of ore", "S, U, A" if n == "price" else "A", "see README"] for k, p in PLACES.items() for n, b in (("price", "fob_b"), ("freight", "freight_b"))])
     res, rat, led, bud, gate, need = [], [], [], [], [], []
@@ -116,15 +120,16 @@ def main():
         floor = (30 + p["freight"][0] * 0.7 + 5) / fl_net
         for fired in (False, True):
             name = "lightly fired brucite (magnesia)" if fired else "ground brucite"
-            L, q, d = run(p, central(), p["fob_b"], p["freight_b"], fired)
+            L, q, d = run(p, works(), p["price"][1], p["freight"][1], fired)
             b = sum(L) / q
+            Lf, qf, df = run(p, central(), p["fob_b"], p["freight_b"], fired)
             Lm, qm, dm = run(p, modes(), p["price"][1], p["freight"][1], fired)
             e = draws(key, fired)
             tons = draws(key, fired, fix={"wait": 0.0})["net"]   # physical tonnes, wait not discounted
             spend = 20e6 / (p["p_road"] * e["net"] / CRF)
             dd = e["c"] + spend
             first = draws(key, fired, outfalls=1, ore=ORE / 8, n=50000)["c"]
-            res.append([key, name, p["C0"], T, floor, b, b / p["C0"] * 100, d, sum(Lm) / qm, e["c"], e["c"] / p["C0"] * 100, e["lo"], e["hi"], e["d"], dd, dd / p["C0"] * 100, q, tons, tons / (ORE * 0.85), e["bad"]])
+            res.append([key, name, p["C0"], T, floor, b, b / p["C0"] * 100, d, sum(Lf) / qf, sum(Lm) / qm, e["c"], e["c"] / p["C0"] * 100, e["lo"], e["hi"], e["d"], dd, dd / p["C0"] * 100, q, tons, tons / (ORE * 0.85), e["bad"]])
             rat.append([p["situation"], p["place"], "A (paper)", p["C0"], T, name + " into outfalls", "about 10 outfalls with 5 years of record", floor, b, e["c"], dd, 1 - p["p_road"], first,
                         "%.3f" % (floor / p["C0"]), "%.3f" % (b / p["C0"]), "%.3f" % (e["c"] / p["C0"]), "%.3f" % (dd / p["C0"]), "yes" if e["c"] <= T else "no", "yes" if dd <= T else "no", tons, "ore price; share dissolved; no operating permit; ore supply"])
             for var, cost in (("current cost (T3)", p["C0"]), ("floor (T3)", floor), ("if it works (T3)", b), ("steady expected (S20)", e["c"]), ("expected (E20)", dd)):
@@ -137,9 +142,10 @@ def main():
                 bud.append([key, "reserve for shortfall", T - sum(allow), 0.0, 0.0, -(T - sum(allow))])
                 bud.append([key, "total", T, b, e["c"], e["c"] - T])
         # the price test: delivered, ground ore
-        v = central()
-        def fb(x, share=None):
-            L, q, _ = run(p, v, 0, 0, ground=x, share=share); return sum(L) / q - T
+        v = works()
+        def fb(x, share=None, u=v):
+            L, q, _ = run(p, u, 0, 0, ground=x, share=share); return sum(L) / q - T
+        need.append([key, "delivered ground ore at which the favorable case meets the target, $ per t", bisect(lambda x: fb(x, u=central()), 0, 400)])
         need.append([key, "delivered ground ore at which (b) meets the target, $ per t", bisect(fb, 0, 400)])
         n2 = 20000
         need.append([key, "same for (c), all risks carried", bisect(lambda x: draws(key, ground=x, n=n2)["c"] - T, 0, 400)])
@@ -147,7 +153,8 @@ def main():
         need.append([key, "(c) with delivered ground ore at $78", draws(key, ground=78.0)["c"]])
         need.append([key, "(c) with $78 and 95 % dissolved", draws(key, ground=78.0, share=0.95)["c"]])
         need.append([key, "(c) with ore free at the grinder's outlet", draws(key, ground=0.0)["c"]])
-        L, q, _ = run(p, v, p["fob_b"], p["freight_b"]); t = ORE * v["out"]
+        need.append([key, "same for (c), 95 % dissolved and twice the ore through the same outfalls", bisect(lambda x: draws(key, ground=x, share=0.95, ore=2 * ORE, n=n2)["c"] - T, 0, 400)])
+        L, q, _ = run(p, v, p["price"][1], p["freight"][1]); t = ORE * v["out"]
         need.append([key, "delivered ground cost inside (b), $ per t", sum(L[:3]) / t])
         e = draws(key); need.append([key, "delivered ground cost inside (c), $ per t", sum(e["lines"][:3]) * e["net"] / (ORE * 0.85)])
         # one change at a time and together
@@ -158,7 +165,24 @@ def main():
                                 ("95 % dissolved and ore at $50", {"buy": 1.0}, 50.0, .95), ("those two, all credited, uptake 0.80", {"buy": 1.0, "credit": 1.0, "eta": .8}, 50.0, .95),
                                 ("those four, and monitoring $2M", {"buy": 1.0, "credit": 1.0, "eta": .8, "mon": 2e6}, 50.0, .95)):
             x = draws(key, fix=fx, fixprice=pr, share=sh)["c"]; gate.append([key, lab, x if x > 0 else "no removal"])
-    w("results.csv", ["place", "design", "C0", "target", "floor_a", "works_b", "b_pct", "b_dissolved", "every_input_at_mode", "expected_c", "c_pct", "c_p10", "c_p90", "c_dissolved", "road_d", "d_pct", "b_net_t", "c_net_t_physical", "c_net_t_physical_per_t_dosed", "share_of_draws_without_removal"], res)
+        # checker: what an established operation would have learned (labelled cases, none carried)
+        dm, known = dissolved(modes()), dict(fix={"buy": 1.15}, fixprice=p["price"][1])
+        for lab, kw in (("share dissolved measured at 71 % (central inputs)", dict(share=dm)), ("that, and ore price known (central price and price effect)", dict(share=dm, **known)),
+                        ("share measured at the mean of the draws", dict(share=draws(key)["d"])), ("twice the ore through the same outfalls", dict(ore=2 * ORE)),
+                        ("twice the ore, 95 % dissolved, ore at $50", dict(ore=2 * ORE, share=.95, fix={"buy": 1.0}, fixprice=50.0))):
+            gate.append([key, lab, draws(key, **kw)["c"]])
+    gap = []
+    for key, p in PLACES.items():
+        base = works(); L, q, _ = run(p, base, p["price"][1], p["freight"][1]); prev = sum(L) / q; gap.append([key, "(b)", prev, ""]); free = set()
+        for lab, ks in (("share dissolved (rate, settling, depth, bed)", ["k", "w", "h", "bed"]), ("ore price and price effect of buying (skewed upward)", ["buy"]),
+                        ("uptake per mole, wait, carbonate", ["eta", "wait", "precip"]), ("not credited", ["credit"]), ("ore grade", ["mgo", "active"]),
+                        ("plant, staff, monitoring, host, mill, grinding", ["plant", "crew", "mon", "host", "mill", "kwh"]), ("ore dosed, emissions", ["out", "co2"])):
+            free |= set(ks)
+            x = draws(key, fix={k: base[k] for k in KEYS if k not in free}, fixprice=None if "buy" in free else p["price"][1], n=40000)["c"]
+            gap.append([key, "+ " + lab, x, x - prev]); prev = x
+        x = draws(key, n=40000)["c"]; gap.append([key, "+ freight spread, station closure: (c)", x, x - prev])
+    w("gap.csv", ["place", "risk added, 40000 draws", "usd_per_net_t", "added"], gap)
+    w("results.csv", ["place", "design", "C0", "target", "floor_a", "works_b", "b_pct", "b_dissolved", "favorable_case", "every_input_at_mode", "expected_c", "c_pct", "c_p10", "c_p90", "c_dissolved", "road_d", "d_pct", "b_net_t", "c_net_t_physical", "c_net_t_physical_per_t_dosed", "share_of_draws_without_removal"], res)
     w("ratios.csv", "situation,place,class,current_cost_usd_per_net_t,target20_usd_per_net_t,design,plants_before_stable,floor,steady_if_works,steady_expected,expected_with_road,chance_never_stable,first_plant_expected,ratio_floor,ratio_steady_works,ratio_steady_expected,ratio_with_road,meets_steady_expected,meets_with_road,net_t_per_year,main_limit".split(","), rat)
     w("ledger.csv", "route,variant,evidence_class,basis_year,gross_cost_usd_per_t,net_factor,net_cost_usd_per_net_t,lowest_credible_usd_per_net_t,durability_class,scale_mt_per_yr_at_that_cost,items_included,items_missing,binding_constraint,source_keys,tag".split(","), led)
     w("budget.csv", ["place", "line", "allowed", "if_it_works", "expected", "over"], bud)

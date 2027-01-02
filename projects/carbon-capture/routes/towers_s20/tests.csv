@@ -1,0 +1,61 @@
+place,case,cost_usd_per_net_t,ratio
+Wyoming,"design (first 50,000 draws)",458,0.525
+Wyoming,storage free,426,0.489
+Wyoming,"storage free, if it works",266,0.305
+Wyoming,no closure limit: capital charge as the conventions,400,0.459
+Wyoming,station always running,382,0.438
+Wyoming,no closure limit and station always running,342,0.393
+Wyoming,lost power free,369,0.423
+Wyoming,"author's first basis: today's grid carbon, local industrial price",806,0.924
+Wyoming,"author's first basis, if it works",418,0.479
+Wyoming,"grid carbon at its high end, local price",1500,1.72
+Wyoming,contracted low-carbon power at the local industrial price,429,0.492
+Wyoming,"same, if it works",270,0.31
+Wyoming,carbon of bought power as in today's cost (0.02 / 0.10 / 0.37),516,0.592
+Wyoming,"no closure limit, always running, 1 kg of solvent",305,0.35
+Wyoming,power at the low price,436,0.5
+Wyoming,no chimney CO2,437,0.501
+Wyoming,no factory goods,477,0.547
+Wyoming,sorbent loss 1 kg,421,0.483
+Wyoming,"near an earlier rough sum: no carbon on power, local price, no closure, full hours, no chimney CO2",283,0.324
+Wyoming,"all favorable at once (not a result): no closure, full hours, gates, 1 kg",218,0.25
+River Bend,"design (first 50,000 draws)",358,0.575
+River Bend,storage free,329,0.528
+River Bend,"storage free, if it works",210,0.337
+River Bend,no closure limit: capital charge as the conventions,338,0.543
+River Bend,station always running,344,0.553
+River Bend,no closure limit and station always running,326,0.523
+River Bend,lost power free,277,0.444
+River Bend,"author's first basis: today's grid carbon, local industrial price",525,0.842
+River Bend,"author's first basis, if it works",291,0.468
+River Bend,"grid carbon at its high end, local price",615,0.988
+River Bend,contracted low-carbon power at the local industrial price,313,0.503
+River Bend,"same, if it works",193,0.31
+River Bend,carbon of bought power as in today's cost (0.02 / 0.10 / 0.37),404,0.649
+River Bend,"no closure limit, always running, 1 kg of solvent",291,0.467
+River Bend,power at the low price,338,0.542
+River Bend,no chimney CO2,358,0.575
+River Bend,no factory goods,370,0.595
+River Bend,sorbent loss 1 kg,323,0.519
+River Bend,"near an earlier rough sum: no carbon on power, local price, no closure, full hours, no chimney CO2",265,0.425
+River Bend,"all favorable at once (not a result): no closure, full hours, gates, 1 kg",207,0.332
+Korea,"design (first 50,000 draws)",643,0.664
+Korea,storage free,526,0.543
+Korea,"storage free, if it works",311,0.321
+Korea,no closure limit: capital charge as the conventions,577,0.596
+Korea,station always running,551,0.569
+Korea,no closure limit and station always running,506,0.522
+Korea,lost power free,468,0.483
+Korea,"author's first basis: today's grid carbon, local industrial price",939,0.969
+Korea,"author's first basis, if it works",509,0.525
+Korea,"grid carbon at its high end, local price",1280,1.32
+Korea,contracted low-carbon power at the local industrial price,643,0.664
+Korea,"same, if it works",385,0.397
+Korea,carbon of bought power as in today's cost (0.02 / 0.10 / 0.37),610,0.629
+Korea,"no closure limit, always running, 1 kg of solvent",462,0.477
+Korea,power at the low price,583,0.602
+Korea,no chimney CO2,614,0.634
+Korea,no factory goods,666,0.688
+Korea,sorbent loss 1 kg,599,0.619
+Korea,"near an earlier rough sum: no carbon on power, local price, no closure, full hours, no chimney CO2",383,0.395
+Korea,"all favorable at once (not a result): no closure, full hours, gates, 1 kg",321,0.332

@@ -1,25 +1,31 @@
 place,what,value
-KR,"delivered ground ore at which (b) meets the target, $ per t",94.7
+KR,"delivered ground ore at which the favorable case meets the target, $ per t",94.7
+KR,"delivered ground ore at which (b) meets the target, $ per t",21
 KR,"same for (c), all risks carried",none
 KR,"same for (c), 95 % dissolved",0.911
 KR,(c) with delivered ground ore at $78,529
 KR,(c) with $78 and 95 % dissolved,337
 KR,(c) with ore free at the grinder's outlet,301
-KR,"delivered ground cost inside (b), $ per t",84.4
+KR,"same for (c), 95 % dissolved and twice the ore through the same outfalls",51.9
+KR,"delivered ground cost inside (b), $ per t",133
 KR,"delivered ground cost inside (c), $ per t",184
-NS,"delivered ground ore at which (b) meets the target, $ per t",98.6
+NS,"delivered ground ore at which the favorable case meets the target, $ per t",98.6
+NS,"delivered ground ore at which (b) meets the target, $ per t",22.3
 NS,"same for (c), all risks carried",none
 NS,"same for (c), 95 % dissolved",1.7
 NS,(c) with delivered ground ore at $78,531
 NS,(c) with $78 and 95 % dissolved,341
 NS,(c) with ore free at the grinder's outlet,309
-NS,"delivered ground cost inside (b), $ per t",120
+NS,"same for (c), 95 % dissolved and twice the ore through the same outfalls",55.4
+NS,"delivered ground cost inside (b), $ per t",170
 NS,"delivered ground cost inside (c), $ per t",221
-NO,"delivered ground ore at which (b) meets the target, $ per t",61.8
+NO,"delivered ground ore at which the favorable case meets the target, $ per t",61.8
+NO,"delivered ground ore at which (b) meets the target, $ per t",none
 NO,"same for (c), all risks carried",none
 NO,"same for (c), 95 % dissolved",none
 NO,(c) with delivered ground ore at $78,516
 NO,(c) with $78 and 95 % dissolved,338
 NO,(c) with ore free at the grinder's outlet,306
-NO,"delivered ground cost inside (b), $ per t",87
+NO,"same for (c), 95 % dissolved and twice the ore through the same outfalls",32.8
+NO,"delivered ground cost inside (b), $ per t",148
 NO,"delivered ground cost inside (c), $ per t",197

@@ -7,7 +7,9 @@ bounds with gains and passes known, the road split and break-even tests added.
 Revision after the source audit (2 January 2027): reacted shares 0.40 / 0.50 / 0.55 (stated by sources) and 0.25 (derived pessimistic case)
 for the unbuilt mines; turning gains 21 / 15 / 3.7 t per hectare in readings.csv; variant V1 at USD 15-60 a pass; churned cells at 21 t, not 24.
 Check of the revision (2 January 2027): the low turning gain is 3.2 t, not 3.7 (both readings of the cells follow the same 21 t rate); the 0.40 share
-is used with its own source's grade and uptake (2.5 %, 66,000 t); Dumont and Crawford ranges also run over the cold factor, 0.60 and 0.50."""
+is used with its own source's grade and uptake (2.5 %, 66,000 t); Dumont and Crawford ranges also run over the cold factor, 0.60 and 0.50.
+Second source audit (2 January 2027): carried turning gains are the two readings of the cells at 20 turns, 7.9 t (weekly phase) and 3.2 t (whole test);
+15 t is on no page and is kept in rows of its own as an assumption; the 0.50 and 0.55 shares keep the 2.5 % grade their sources state."""
 import csv, math, os, random, sys
 sys.dont_write_bytecode = True
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -45,12 +47,17 @@ def years(r, h, cap=15):
 SOURCED = ((1.5, "40 % reacts anyway (modelled, 2023)"), (1.2, "half reacts anyway"), (1.09, "55 % reacts anyway (second-hand)"))
 DERIVED = (2.5, "a quarter reacts anyway (derived pessimistic case)")
 PAIRED = ((2.5, "a quarter reacts anyway (derived pessimistic case)"), (1.2, "half reacts anyway"))   # Mount Keith: the reading lowers its grade
-# Paulo 2023 states 40 % together with 2.5 % brucite and about 66,000 t a year, so the key 1.5 keeps that grade and raises the untouched uptake
+# the sources state each share beside 2.5 % brucite (Paulo 2023: 40 % is 66,000 t, 55 % credited to Wilson 2014; Zeyen 2022: half), so the keys
+# 1.5, 1.2 and 1.09 keep that grade and raise the untouched uptake (share x 166,000 t). Mount Keith's own low-grade reading is left as it is.
+CARRIED, ASSUMED = (7.9, 3.2), (15.0,)            # t CO2 per hectare a year at 20 passes: [D] from the cells; [A]
+UPTAKE = {1.5: (.40, 66000.0), 1.2: (.50, 83000.0), 1.09: (.55, 91000.0)}
 _setup = tw.setup
 def setup_pair(s):
-    if tw.REF != 1.5 or s[5] == 1.5 and s[0].startswith("Mount"): return _setup(s)
-    tw.REF = 2.5; out = _setup(s); tw.REF = 1.5
-    m.PASSIVE = min(0.40 * m.FULL, 66000.0 / 1660.0 * m.HA * s[6] * min(1.0, s[5] * s[10] / 2.5))
+    key_ = tw.REF
+    if key_ not in UPTAKE or s[5] == key_ and s[0].startswith("Mount"): return _setup(s)
+    share, up = UPTAKE[key_]
+    tw.REF = 2.5; out = _setup(s); tw.REF = key_
+    m.PASSIVE = min(share * m.FULL, up / 1660.0 * m.HA * s[6] * min(1.0, s[5] * s[10] / 2.5))
     return out
 tw.setup = setup_pair
 # share of the year in which cold tailings react: 0.60 as Baptiste (five months below freezing); 0.50 if April, thaw and snow are lost too [D]
@@ -211,7 +218,7 @@ def main():
         for w in WINTER.get(i, (cold0,)):
             set_cold(i, w)
             for ref, rl in readings:
-                for gain in (21.0, 15.0, 3.2):
+                for gain in (21.0, 15.0, 7.9, 3.2):
                     b, bn = works_tail(i, ref, gain)
                     c, cn, ln, Ct, Xt = steady_tail(i, ref, gain)
                     fail = m.tail(**m.T_WORKS) if False else None
@@ -225,7 +232,7 @@ def main():
         firsts = []
         orig = m.tail
         for ref in stated:
-            for gain in (15.0, 3.2):
+            for gain in CARRIED:
                 tw.REF = ref; m.tail = lambda gt, *a, **k: orig(gt * gain / 15.0, *a, **k)
                 firsts.append(tw.draw_w(site(i, ref), True)[0]); m.tail = orig
         tw.REF = 2.5; e1 = (min(firsts), max(firsts))
@@ -233,17 +240,18 @@ def main():
         tails[k] = (s, c0, c0lo, f, got, lo, e1, stated)
     one = lambda got, ref, gain: [x for x in got if x[7] == ref and x[8] == gain][0]
     for k, (s, c0, c0lo, f, got, lo, e1, stated) in tails.items():
-        def add(label, refs, first):
-            v = [x for x in got if x[7] in refs and x[8] in (15.0, 3.2)]
+        def add(label, refs, first, gains=CARRIED):
+            v = [x for x in got if x[7] in refs and x[8] in gains]
             rng = lambda j: (min(x[j] for x in v), max(x[j] for x in v))
             rows.append((f"{label}: {s[0]}", c0, c0lo, f, rng(0), rng(1), rng(2), first, rng(4), "1 field test, then 1 operation for 3+ years", lo[5],
                          "gain per turn and from thinner lifts unmeasured; " + ("mine idle" if k == "Mount" else "mine not built" if k != "Kostanay" else "last known operating 2018")
                          + ("; rests on an assumed 2 % brucite" if k == "Dumont" else "")))
         add("tilled tailings, thinner lifts", stated, e1)
+        add("tilled tailings, thinner lifts, assumed turning gain 15 t", stated, (float("nan"),) * 2, ASSUMED)
         if k != "Mount":
             add("tilled tailings, thinner lifts, derived pessimistic share 0.25", [2.5], (float("nan"),) * 2)
-        picks = ((2.5, 15.0, "quarter reacts, 15 t/ha"), (1.2, 3.2, "half reacts, 3.2 t/ha")) if k == "Mount" else (
-            (2.5, 15.0, "quarter (derived) reacts, 15 t/ha"), (1.2, 15.0, "half reacts, 15 t/ha"), (1.5, 3.2, "40 % reacts, 3.2 t/ha"))
+        picks = ((2.5, 7.9, "quarter reacts, 7.9 t/ha"), (1.2, 3.2, "half reacts, 3.2 t/ha")) if k == "Mount" else (
+            (2.5, 7.9, "quarter (derived) reacts, 7.9 t/ha"), (1.2, 7.9, "half reacts, 7.9 t/ha"), (1.5, 3.2, "40 % reacts, 3.2 t/ha"))
         for a, b, lab in picks:
             for ln_k, v in one(got, a, b)[6].items():
                 lines_out.append([s[0], lab, ln_k, g(v, 1), g(.2 * c0)])
@@ -252,7 +260,7 @@ def main():
     for kind, label in (("marginal", "V1 mine's own machines at marginal cost, measuring shared"), ("nopass", "V2 thinner lifts only, no turning")):
         got = []
         for ref in (2.5, 1.2):
-            for gain in (15.0, 3.2):
+            for gain in CARRIED:
                 b, bn = works_tail(0, ref, gain, kind)
                 c, cn, ln, Ct, Xt = steady_tail(0, ref, gain, kind)
                 d, never, dn = road(0, Ct, Xt, 1.3e6)
@@ -308,7 +316,7 @@ def main():
     # supply passing 20 %, mines only, turned-tailings design; and churning
     sup = []
     for case, j, nj in (("(b) if it works", 0, 3), ("(c) steady expected", 1, 4), ("(d) counting the road", 2, 4)):
-        for lab, ref, gain in (("quarter reacts (derived), 15 t/ha", 2.5, 15.0), ("40 % reacts, 3.2 t/ha (Mount Keith not read)", 1.5, 3.2), ("half reacts, 3.2 t/ha", 1.2, 3.2), ("half reacts, 15 t/ha", 1.2, 15.0)):
+        for lab, ref, gain in (("quarter reacts (derived), 7.9 t/ha", 2.5, 7.9), ("half reacts, 7.9 t/ha", 1.2, 7.9), ("40 % reacts, 7.9 t/ha (Mount Keith not read)", 1.5, 7.9), ("quarter reacts (derived), assumed 15 t/ha", 2.5, 15.0), ("40 % reacts, 3.2 t/ha (Mount Keith not read)", 1.5, 3.2), ("half reacts, 3.2 t/ha", 1.2, 3.2), ("half reacts, assumed 15 t/ha", 1.2, 15.0)):
             hit = []
             for k, (s, c0, lo, f, got, _l, e1, _st) in tails.items():
                 for x in [x for x in got if x[7] == ref and x[8] == gain][:1]:
@@ -320,7 +328,7 @@ def main():
     for i in (0, 3, 2):
         s = tw.W[i]; c0 = tw.C0[s[2]][0]
         share = {2.5: "quarter (derived)", 1.5: "40 %", 1.2: "half", 1.09: "55 %"}
-        cand = [(steady_tail(i, a, b_, n=40000)[0], a, b_) for a in ((2.5, 1.2) if i == 0 else (2.5, 1.5, 1.2, 1.09)) for b_ in (15.0, 3.2)]
+        cand = [(steady_tail(i, a, b_, n=40000)[0], a, b_) for a in ((2.5, 1.2) if i == 0 else (2.5, 1.5, 1.2, 1.09)) for b_ in CARRIED]
         for ref, gain, lab in ((*min(cand)[1:], "cheapest reading"), (*max(cand)[1:], "dearest reading")):
             lo_, hi_ = 0.2, 8.0
             for _ in range(22):

@@ -759,3 +759,66 @@ Dumont lowest turning gain,t CO2/ha/y,newmine_s20,3.2,mineral_s20 first version,
 "Mount Keith tilled, (b) revised, sites note",USD/net t,mineral_s20,83-129,sites2_s20,83-127,83-129,mineral_s20,stale,"revised notes: lowest gain 3.2 t, source's own share-brucite pair, winter a range"
 "Mine variant V1, (c) revised",USD/net t,mineral_s20,127-229,newmine_s20,127-225,127-229,mineral_s20,stale,"revised notes: lowest gain 3.2 t, source's own share-brucite pair, winter a range"
 "Dumont weekly churning, (c) revised, against standing",USD/net t,mineral_s20,253,standing_s20,227,253,mineral_s20,differ-explained,mineral_s20 revised: 3.2 t-based cells and wider winter; standing_s20 not revised
+"Dumont designed in (c), after second audit",USD/net t,newmine_s20,177-241,newmine_s20 first revision,153-241,177-241,newmine_s20,stale,gain from turning now 3.2-7.9 t; 15 t is on no page
+"Dumont designed in (c), audit record line",USD/net t,newmine_s20,177-241,evidence/verification_s20 (batch B line),153-201,177-241,newmine_s20,stale,gain from turning now 3.2-7.9 t; 15 t is on no page
+"Dumont designed in (b), after second audit",USD/net t,newmine_s20,111-144,newmine_s20 first revision,98-145,111-144,newmine_s20,stale,gain from turning now 3.2-7.9 t; 15 t is on no page
+"Dumont designed in (d), after second audit",USD/net t,newmine_s20,293-400,newmine_s20 first revision,252-400,293-400,newmine_s20,stale,gain from turning now 3.2-7.9 t; 15 t is on no page
+Dumont designed in (c) at the assumed 15 t,USD/net t,newmine_s20,155-189,newmine_s20 first revision,153-241,177-241 carried,newmine_s20,differ-explained,newmine_s20: 15 t kept as its own rows
+"Dumont retrofit (c), after second audit",USD/net t,mineral_s20,192-262,mineral_s20 first revision,166-262,192-262,mineral_s20,stale,gain from turning now 3.2-7.9 t; 15 t is on no page
+"Dumont retrofit (c), sites note",USD/net t,mineral_s20,192-262,sites2_s20,167-273,192-262,mineral_s20,stale,gain from turning now 3.2-7.9 t; 15 t is on no page
+"Dumont retrofit (c), standing note",USD/net t,mineral_s20,192-262,standing_s20,199,192-262,mineral_s20,stale,199 assumed 15 t and one winter
+"Dumont retrofit (b), sites note",USD/net t,mineral_s20,115-150,sites2_s20,103-153,115-150,mineral_s20,stale,gain from turning now 3.2-7.9 t; 15 t is on no page
+"Dumont retrofit (d), sites note",USD/net t,mineral_s20,345-471,sites2_s20,299-491,345-471,mineral_s20,stale,gain from turning now 3.2-7.9 t; 15 t is on no page
+Dumont derived share (c) retrofit,USD/net t,mineral_s20,244-333,mineral_s20 first revision,206-333,244-333,mineral_s20,stale,gain from turning now 3.2-7.9 t; 15 t is on no page
+Dumont derived share (c) designed in,USD/net t,newmine_s20,224-306,newmine_s20 first revision,190-306,224-306,newmine_s20,stale,gain from turning now 3.2-7.9 t; 15 t is on no page
+Mount Keith tilled (c),USD/net t,mineral_s20,179-256,mineral_s20 first revision,142-256,179-256,mineral_s20,stale,gain from turning now 3.2-7.9 t; 15 t is on no page
+"Mount Keith tilled (c), sites note",USD/net t,mineral_s20,179-256,sites2_s20,142-252,179-256,mineral_s20,stale,gain from turning now 3.2-7.9 t; 15 t is on no page
+"Mount Keith tilled (c), standing note",USD/net t,mineral_s20,179-256,standing_s20,134-233,179-256,mineral_s20,stale,standing assumed 15 t; machine basis 415 there
+"Mount Keith tilled (b), sites note",USD/net t,mineral_s20,103-129,sites2_s20,83-127,103-129,mineral_s20,stale,gain from turning now 3.2-7.9 t; 15 t is on no page
+"Mount Keith tilled (d), sites note",USD/net t,mineral_s20,269-385,sites2_s20,212-379,269-385,mineral_s20,stale,gain from turning now 3.2-7.9 t; 15 t is on no page
+"Mine variant V1 (c), after second audit",USD/net t,mineral_s20,160-229,mineral_s20 first revision,127-229,160-229,mineral_s20,stale,gain from turning now 3.2-7.9 t; 15 t is on no page
+"Baptiste retrofit (c), after second audit",USD/net t,mineral_s20,227-296,mineral_s20 first revision,244-321,227-296,mineral_s20,stale,shares keep their stated grade; gain 3.2-7.9 t
+"Crawford retrofit (c), after second audit",USD/net t,mineral_s20,462-639,mineral_s20 first revision,270-639,462-639,mineral_s20,stale,shares keep their stated grade
+"Baptiste designed in (c), after second audit",USD/net t,newmine_s20,209-272,newmine_s20 first revision,225-295,209-272,newmine_s20,stale,gain from turning now 3.2-7.9 t; 15 t is on no page
+"Crawford designed in (c), after second audit",USD/net t,newmine_s20,427-591,newmine_s20 first revision,250-591,427-591,newmine_s20,stale,shares keep their stated grade
+"Turnagain designed in (c), after second audit",USD/net t,newmine_s20,348-396,newmine_s20 first revision,278-396,348-396,newmine_s20,stale,gain from turning now 3.2-7.9 t; 15 t is on no page
+"Dumont turning gain, central",t CO2/ha/y,newmine_s20,3.2-7.9,newmine_s20 first revision,15,3.2-7.9,newmine_s20,stale,15 t on no page
+"Fourth Icelandic design (b) Iceland, after audit",USD/net t,iceland4_s20,147,iceland4_s20 before audit,139,147,iceland4_s20,stale,release heat 2.8 -> 4.0 MWh (assumed)
+"Fourth Icelandic design (c) Iceland, after audit",USD/net t,iceland4_s20,227,iceland4_s20 before audit,213,227,iceland4_s20,stale,release heat 2.8 -> 4.0 MWh (assumed)
+"Fourth Icelandic design (d) Iceland, after audit",USD/net t,iceland4_s20,357,iceland4_s20 before audit,343,357,iceland4_s20,stale,release heat 2.8 -> 4.0 MWh (assumed)
+"Fourth Icelandic design (b) Kenya, after audit",USD/net t,iceland4_s20,194,iceland4_s20 before audit,179,194,iceland4_s20,stale,release heat 2.8 -> 4.0 MWh (assumed)
+"Fourth Icelandic design (c) Kenya, after audit",USD/net t,iceland4_s20,294,iceland4_s20 before audit,271,294,iceland4_s20,stale,release heat 2.8 -> 4.0 MWh (assumed)
+"Fourth Icelandic design (d) Kenya, after audit",USD/net t,iceland4_s20,460,iceland4_s20 before audit,441,460,iceland4_s20,stale,release heat 2.8 -> 4.0 MWh (assumed)
+"Release heat of glycinate, carried",MWh/t,iceland4_s20,4.0 (2.86-8.57),iceland4_s20 before audit,2.8,4.0,iceland4_s20,stale,2.8 was borrowed from sarcosinate; thesis rig figures are sensible heat only
+"Permit room open for air capture, Iceland",t/y,iceland4_s20,"15,000",iceland_s20,"59,000","15,000",iceland4_s20,stale,"44,000 named for another company"
+"Permit room open, second design",t/y,iceland4_s20,"15,000",iceland2_s20,"59,000 gross","15,000",iceland4_s20,stale,"44,000 named for another company"
+"Permit room open, third design note line",t/y,iceland4_s20,"15,000",iceland3_s20,"15,000","15,000",iceland4_s20,agree,dated line already there
+"Unit fitting the open permit, Iceland",USD/net t,iceland4_s20,"383 (15,000 t)",iceland4_s20 before audit,"260 (about 38,000 net t)",383,iceland4_s20,stale,"open room is 15,000 t; 278 if the named allocation could be used"
+"Iceland (c), third against first design",USD/net t,iceland3_s20,264,iceland_s20,280,264 then,iceland3_s20,differ-explained,"iceland3_s20: larger unit, factory goods"
+"Kenya (c), third against first design",USD/net t,iceland3_s20,321,iceland_s20,340,321 then,iceland3_s20,differ-explained,"iceland3_s20: larger unit, factory goods"
+"Iceland (c), fourth against third design",USD/net t,iceland4_s20,227,iceland3_s20,264,227,iceland4_s20,differ-explained,iceland4_s20: a different design
+"Kenya (c), fourth against third design",USD/net t,iceland4_s20,294,iceland3_s20,321,294,iceland4_s20,differ-explained,iceland4_s20: a different design
+"Iceland (c), enzyme design against fourth",USD/net t,iceland5_s20,306,iceland4_s20,227,227,iceland5_s20,differ-explained,iceland5_s20: a different design; no check section
+"Kenya (c), enzyme design against fourth",USD/net t,iceland5_s20,981,iceland4_s20,294,294,iceland5_s20,differ-explained,iceland5_s20: a different design; no check section
+"Iceland tonnes, first design against one unit limit",net t/y,iceland3_s20,"104,000",iceland_s20,"130,000","104,000",iceland3_s20,differ-explained,iceland3_s20: old figure was the tower-air limit
+"Kenya tonnes, first design against one unit limit",net t/y,iceland3_s20,"132,000",iceland_s20,"180,000","132,000",iceland3_s20,differ-explained,iceland3_s20: old figure was the tower-air limit
+"Iceland tonnes, fourth design",net t/y,iceland4_s20,"218,000",iceland3_s20,"104,000","218,000 with new permits",iceland4_s20,differ-explained,iceland4_s20: a larger unit per field; needs new permits
+"Texas fermentation, large plants (c)",USD/net t,biogenic_s20,59,biogenic_s20 before audit,55,59,biogenic_s20,stale,"store 8,100-9,400 ft, not 5,000"
+"Texas fermentation, smallest plant (c)",USD/net t,biogenic_s20,106,biogenic_s20 before audit,95,106,biogenic_s20,stale,store deeper
+"Pulp mill capture per tonne, integrated mill",USD/net t,biogenic_s20,96,biogenic_s20 before audit,114,96,biogenic_s20,stale,"tonnes captured, not avoided"
+Korea pulp hub (c),USD/net t,biogenic_s20,206,biogenic_s20 before audit,213,206,biogenic_s20,stale,captured against avoided
+Korea pulp shipped (c),USD/net t,biogenic_s20,298,biogenic_s20 before audit,305,298,biogenic_s20,stale,captured against avoided
+Texas fermentation supply,Mt/y,biogenic_s20,0.35 planned; 1.1 ceiling,biogenic_s20 before audit,about 1.1,0.35,biogenic_s20,stale,1.1 is every plant at 90 % capture
+"Machine costs used, plant-carbon note",USD/net t,biogenic_s20,617 / 623 / 873 / 969 / 799 / 898,baseline_t3 common_c0,617 / 623 / 873 / 969 / 799 / 898,match,biogenic_s20,agree,checked
+Ningxia machine cost used,USD/net t,asu_s20,661,baseline_t3 common_c0 (ordos),788,661,asu_s20,differ-explained,china_t3 correction; common table not edited
+"Machine costs used, oxygen-plant note",USD/net t,asu_s20,969 / 659 / 623 / 873 / 549,baseline_t3 common_c0,969 / 659 / 623 / 873 / 549,match,asu_s20,agree,Rotterdam borrows Germany's 659
+"Machine costs used, vent-gas note",USD/net t,vented_s20,549 / 623,baseline_t3 common_c0,549 / 623,match,vented_s20,agree,
+"Machine costs used, tower note",USD/net t,towers_s20,872 / 623 / 969,baseline_t3 common_c0,872 / 623 / 969,match,towers_s20,agree,River Bend borrows the Gulf figure
+"Machine costs used, lime note",USD/net t,limesea_s20,919 / 1010 / 969,baseline_t3 common_c0,919 / 1010 / 969,match,limesea_s20,agree,
+"Machine costs used, brucite note",USD/net t,brucite_sea_s20,969 / 1010 / 799,baseline_t3 common_c0,969 / 1010 / 799,match,brucite_sea_s20,agree,Nova Scotia borrows Quebec's
+Pearl with Ras Laffan (c),USD/net t,asu_s20,459 (peak gas alone),vented_s20,470,459 and 470,asu_s20,differ-explained,vented_s20: shared plant adds the distiller vents
+Tower exhaust design against its geothermal parent,USD/net t,towers_s20,458 / 358 / 643,iceland3_s20,264,different places,towers_s20,differ-explained,"towers_s20: bought power, steam and site differ"
+Wyoming tower design against earlier rough sum,USD/net t,towers_s20,458 (53 %),towers_s20 rough sum,about 31 %,458,towers_s20,differ-explained,"towers_s20: rough sum omitted steam carbon, closure, idle hours, chimney CO2"
+"Lime in the sea, Norway gas kiln",USD/net t,limesea_s20,381 if works / 666 expected,unpublished rough figure quoted in limesea_s20,250 / 330,381 / 666,limesea_s20,differ-explained,limesea_s20 reconcile.csv
+"Sea rock against sea brucite and lime, (c) range",USD/net t,brucite_sea_s20,837-938,searock_s20,330-640,different materials,brucite_sea_s20,differ-explained,brucite_sea_s20 'Beside its neighbors'; 640 since superseded by the nickel-limit finding (about 977)
+"Sea lime (c), as quoted by brucite note",USD/net t,brucite_sea_s20,"635-1,070",limesea_s20,"635 / 651 / 1,070",match,brucite_sea_s20,agree,

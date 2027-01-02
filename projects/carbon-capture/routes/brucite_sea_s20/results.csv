@@ -1,7 +1,7 @@
-place,design,C0,target,floor_a,works_b,b_pct,b_dissolved,every_input_at_mode,expected_c,c_pct,c_p10,c_p90,c_dissolved,road_d,d_pct,b_net_t,c_net_t_physical,c_net_t_physical_per_t_dosed,share_of_draws_without_removal
-KR,ground brucite,969,194,38.2,181,18.7,0.95,478,839,86.6,560,1470,0.646,907,93.6,233450,103620,0.406,3.5e-05
-KR,lightly fired brucite (magnesia),969,194,38.2,264,27.2,0.95,540,845,87.2,631,1180,0.892,906,93.5,199820,120410,0.472,0
-NS,ground brucite,1010,202,55.8,227,22.5,0.95,558,938,92.9,638,1600,0.646,983,97.3,235160,105960,0.416,1e-05
-NS,lightly fired brucite (magnesia),1010,202,55.8,317,31.4,0.95,617,934,92.5,708,1280,0.892,974,96.4,201530,122760,0.481,0
-NO,ground brucite,799,160,32.9,190,23.8,0.95,504,837,105,564,1390,0.646,995,125,239010,111240,0.436,0
-NO,lightly fired brucite (magnesia),799,160,32.9,272,34,0.95,563,844,106,629,1160,0.892,985,123,205380,128040,0.502,0
+place,design,C0,target,floor_a,works_b,b_pct,b_dissolved,favorable_case,every_input_at_mode,expected_c,c_pct,c_p10,c_p90,c_dissolved,road_d,d_pct,b_net_t,c_net_t_physical,c_net_t_physical_per_t_dosed,share_of_draws_without_removal
+KR,ground brucite,969,194,38.2,412,42.5,0.709,181,478,839,86.6,560,1470,0.646,907,93.6,146590,103620,0.406,3.5e-05
+KR,lightly fired brucite (magnesia),969,194,38.2,457,47.1,0.89,264,540,845,87.2,631,1180,0.892,906,93.5,155410,120410,0.472,0
+NS,ground brucite,1010,202,55.8,484,47.9,0.709,227,558,938,92.9,638,1600,0.646,983,97.3,148810,105960,0.416,1e-05
+NS,lightly fired brucite (magnesia),1010,202,55.8,524,51.9,0.89,317,617,934,92.5,708,1280,0.892,974,96.4,157630,122760,0.481,0
+NO,ground brucite,799,160,32.9,438,54.8,0.709,190,504,837,105,564,1390,0.646,995,125,153820,111240,0.436,0
+NO,lightly fired brucite (magnesia),799,160,32.9,479,59.9,0.89,272,563,844,106,629,1160,0.892,985,123,162630,128040,0.502,0

@@ -1,0 +1,4 @@
+place,host_MWe,heat_to_towers_MW,tower_air_t_per_s,co2_in_air_t_per_y_full_load,capture_at_45pct_t_per_y_full_load,net_t_per_y_expected
+Wyoming,1060,1380,24.2,487000,219000,89700
+River Bend,967,2130,37.3,752000,338000,191000
+Korea,1000,1300,22.8,459000,207000,70500
