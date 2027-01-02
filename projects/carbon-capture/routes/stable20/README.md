@@ -53,9 +53,9 @@ Three figures are kept apart; none is measured. **If it works:** the established
 
 † Corrected from $196: the earlier figure assumed more CO2 uptake than the only measurement, made on Estonian ash, and let the operator quit in the dear cases.
 
-‡ Too low, and not rerun, so not really closer than the sixth design. The first three Icelandic designs, the fifth and the cooling towers share only some of the latest corrections to the fourth, so the amount was not computed: at least 3-4 % for an undersized packed surface, except in the fifth, which already counted it.
+‡ Too low, and not rerun, so not really closer than the sixth design. The first three Icelandic designs and the cooling towers share only some of the latest corrections to the fourth, so the amount was not computed: at least 3-4 % for an undersized packed surface.
 
-**Every case within 35 % of today's cost**, none a pass: the Icelandic designs, sixth $277 (30.1 %), [first](../iceland_s20/README.md)‡ $280 (30.5 %), fourth $281 (30.6 %), third‡ $264 (28.7 %), [second](../iceland2_s20/README.md)‡ $307 (33.4 %) and fifth‡ $314 (34.1 %); Dumont churned weekly, $311-335 (31-33 %); the Texas composite, $216 (35.0 %); and Mount Keith at [an assumed gain of 15 tonnes](../mineral_s20/README.md) from turning, found on no page, $181-234 (30-39 %). The [LNG-cold note](../lngcold_s20/README.md)'s test on a published model's own cost lines ($310-373, 32-38 % of Korea's $969) is not that note's result, which is $651 (67 %).
+**Every case within 35 % of today's cost**, none a pass: the Icelandic designs, sixth $277 (30.1 %), [first](../iceland_s20/README.md)‡ $280 (30.5 %), fourth $281 (30.6 %), third‡ $264 (28.7 %) and [second](../iceland2_s20/README.md)‡ $307 (33.4 %); Dumont churned weekly, $311-335 (31-33 %); the Texas composite, $216 (35.0 %); and Mount Keith at [an assumed gain of 15 tonnes](../mineral_s20/README.md) from turning, found on no page, $181-234 (30-39 %). The [LNG-cold note](../lngcold_s20/README.md)'s test on a published model's own cost lines ($310-373, 32-38 % of Korea's $969) is not that note's result, which is $651 (67 %).
 
 [situations.csv](situations.csv) lists every design carried, with sources. Three cautions:
 
@@ -74,7 +74,7 @@ The most promising new ideas were designed, costed and checked; every one misses
 | Idea | If it works | **Expected, stable state** | Why it misses |
 |---|---:|---:|---|
 | [Iceland, third design](../iceland3_s20/README.md): one unit per steam field, part bought as Chinese goods‡ | 156 (17 %) | **264 (28.7 %)**; Kenya 321 (35.8 %) | equipment, liquid lost |
-| [Iceland, fifth design](../iceland5_s20/README.md): cheap carbonate with an enzyme‡ | 177 (19 %) | **314 (34.1 %)**; Kenya 1,020 (114 %) | far more steam; more wet surface |
+| [Iceland, fifth design](../iceland5_s20/README.md): cheap carbonate with an enzyme | 195 (21 %) | **346 (37.6 %)**; Kenya 1,070 (120 %) | far more steam; more wet surface |
 | [Cooling towers of steam power stations](../towers_s20/README.md)‡ | 229-385 (33-40 %) | **358-643 (53-66 %)**: Wyoming, Louisiana, Korea | equipment on hosts that close; lost power |
 | [CO2 that oxygen plants strip from air](../asu_s20/README.md) | 230 (35 %) | **377 (57 %)** at best, in China | tiny, dilute streams |
 | [CO2 vented by seawater desalination](../vented_s20/README.md) | 304 (55 %) | **470 (86 %)** at best, in Qatar, sharing equipment with neighbouring oxygen plants | the same |

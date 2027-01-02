@@ -28,14 +28,14 @@ We stopped searching on 2 January 2027. None of the candidates listed, nor the f
 | [Mined brucite, a natural alkali, fed into power-station outfalls](../brucite_sea_s20/README.md) | Korea $839 (87 %); $412 even if central values hold | Miss; checked |
 | [CO2 vented by seawater desalination and oxygen plants](../vented_s20/README.md) | Qatar $802 (146 %), or $470 (86 %) sharing with a neighbour; Louisiana $898 (144 %) | Miss; checked |
 | [Capture on the cooling towers of steam power stations](../towers_s20/README.md) | Wyoming $458 (53 %); River Bend, Louisiana $358 (58 %); a Korean what-if $643 (66 %); too low* | Miss; checked |
-| [Cheap carbonate with an enzyme, geothermal host](../iceland5_s20/README.md) | Iceland $314 (34.1 %); Kenya $1,020 (114 %); too low* | Miss; checked |
+| [Cheap carbonate with an enzyme, geothermal host](../iceland5_s20/README.md) | Iceland $346 (37.6 %); Kenya $1,070 (120 %) | Miss; checked |
 | [Nickel mines richer in brucite, a reactive mineral](../newmine2_s20/README.md) | Ontario $461-701 against $202; Sweden $634-1,063 against $160 | Miss; checked |
 | [Cold from an LNG terminal to load zeolite](../lngcold_s20/README.md) | Korea $651 (67 %); $310-373 (32-38 %) on a published model's cost lines | Miss; checked |
 | [Two operating alkalinity projects](../operating_s20/README.md) | Halifax outfall $532 (53 %); Nova Scotia rivers $1,450 (143 %); Norway's rivers $3,330 | Miss; checked |
 | [Wollastonite, a fast-reacting mineral, on farmland](../wollastonite_s20/README.md) | Ontario $1,420 (140 %); $537 (53 %) on the seller's planned yield | Miss; checked |
 | [Fermentation CO2, buried wood, char](../biogenic_s20/README.md) | e.g. fermentation at two Texas plants, planned well, $77 (12 %); wood under clay $141 (23 %) | Outside the subject; checked |
 
-*Not re-run after the latest corrections to the geothermal design; too low by an amount that was not computed (at least the 3-4 % of the packing error, except in the fifth design, which already counted it). Still a miss.
+*Not re-run after the latest corrections to the geothermal design; too low by an amount that was not computed (at least the 3-4 % of the packing error). Still a miss.
 
 The last row is plant carbon and does not count. Wood and char lack 1,000-year evidence.
 

@@ -17,7 +17,7 @@ NOTES = ["iceland_s20", "iceland2_s20", "texas_s20", "korea_s20", "mineral_s20",
 MACHINE_NOTES = {"iceland_s20", "iceland2_s20", "texas_s20", "iceland3_s20", "iceland4_s20", "iceland5_s20", "towers_s20",
                  "iceland6_s20", "lngcold_s20"}
 # Not re-run after the later corrections to iceland4_s20 (packed surface, heat credit, tower air, number of plants).
-LOW = {"iceland_s20", "iceland2_s20", "iceland3_s20", "iceland5_s20", "towers_s20"}
+LOW = {"iceland_s20", "iceland2_s20", "iceland3_s20", "towers_s20"}
 VENT_NOTES = {"asu_s20", "vented_s20"}   # equipment added to a plant that already vents CO2 taken from air or sea
 SHARE = 0.20        # the target
 ALSO_BELOW = 40.0   # earlier designs expected under this percent are all carried

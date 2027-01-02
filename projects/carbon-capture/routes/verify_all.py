@@ -35,6 +35,8 @@ Outputs, written beside this file:
 Readings: partial cost, paper case, stacked best case, not durable, not air
 origin, range end, and not removal (the note rules that the row is not a removal
 at all, for example an avoided emission; it outranks the other readings).
+The reading outside subject marks every row of a route the study does not count
+(for example plant carbon); such rows are never listed and never read as a pass.
 Three more readings mark rows that are not cost estimates: baseline (a current
 cost), floor, not a cost, and design if it works, paper. Such rows stay in
 ledger.csv but are left out of the threshold listing, the "at or below" counts and
@@ -110,13 +112,17 @@ ROOT = Path(__file__).resolve().parent
 SELF = Path(__file__).name
 # aerate_t3 and korea_sites_t3 import other notes; wider_t3 reads target3/situations.csv
 # The _s20 notes import earlier notes (iceland2_s20 imports iceland_s20, sites2_s20
-# imports mineral_s20, as does newmine_s20; searock_s20 imports rock_sea_t3); stable20
+# imports mineral_s20, as does newmine_s20; searock_s20 imports rock_sea_t3; vented_s20 imports asu_s20, iceland3_s20 imports
+# iceland_s20; iceland4_s20 imports iceland3_s20, iceland5_s20 imports iceland4_s20,
+# towers_s20 imports iceland3_s20; iceland6_s20 imports iceland4_s20, newmine2_s20
+# imports newmine_s20 and mineral_s20); stable20
 # reads the ratios.csv of the _s20 notes and standing_s20/standing.csv.
 RUN_LAST = ("aerate_t3", "korea_sites_t3", "iceland_s20", "iceland2_s20", "texas_s20",
-            "korea_s20", "mineral_s20", "sites2_s20", "newmine_s20", "searock_s20", "standing_s20", "stable20", "target3", "wider_t3")
+            "korea_s20", "mineral_s20", "sites2_s20", "newmine_s20", "newmine2_s20", "searock_s20", "asu_s20", "vented_s20",
+            "iceland3_s20", "iceland4_s20", "iceland5_s20", "iceland6_s20", "towers_s20", "lngcold_s20", "operating_s20", "wollastonite_s20", "limesea_s20", "brucite_sea_s20", "biogenic_s20", "standing_s20", "stable20", "target3", "wider_t3")
 S20_PREFIX = "steady expected (S20)"  # the 20 % target figure; a cost estimate
 S20_RATIO = 0.2
-TIMEOUT = 900  # seconds per script (gap_e20/gap.py has needed about 285 on a loaded machine)
+TIMEOUT = 1800  # seconds per script (newmine_s20 has needed 890 on a loaded machine)
 KNOWN_STATUSES = ("stops by design", "needs a data file")
 STATUS_ORDER = ("failed", "differs", "line endings only", *KNOWN_STATUSES,
                 "reproduced", "ran, wrote no CSV")
@@ -132,11 +138,16 @@ PARSED = ["net_cost_low", "net_cost_high", "lowest_credible_low",
 THRESHOLDS = (5, 10, 20, 50, 100, 200)
 # Rows that are not cost estimates: a current cost is a baseline, a floor is not a
 # cost, and "if it works" is a design figure that leaves failure out.
-NOT_COST = ("baseline", "floor, not a cost", "design if it works, paper")
+NOT_COST = ("baseline", "floor, not a cost", "design if it works, paper", "withdrawn")
+# A route outside the study's subject (class "outside subject ..." in its note's
+# ratios.csv, for example plant carbon) is never a pass: its rows carry this
+# reading and are left out of every listing, like rows that are not costs.
+OUTSIDE = "outside subject"
+LEFT_OUT = NOT_COST + (OUTSIDE,)
 T3_PREFIXES = ("current cost (T3)", "floor (T3)", "if it works (T3)")
 READINGS = ("partial cost", "paper case", "stacked best case", "not durable",
-            "not air origin", "range end", "not removal") + NOT_COST
-EXCLUDED = ("partial cost", "not air origin", "not removal") + NOT_COST
+            "not air origin", "range end", "not removal") + LEFT_OUT
+EXCLUDED = ("partial cost", "not air origin", "not removal") + LEFT_OUT
 
 NUM = r"-?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?(?:e[+-]?\d+)?"
 RANGE = re.compile(rf"({NUM})(?:\s*(?:-|\u2013|to|-over)\s*({NUM}))?")
@@ -259,14 +270,25 @@ def s20_ratios(merged):
         variant = r.get("variant", "")
         if r["note"].endswith("_s20") and not variant.startswith(T3_PREFIXES + (S20_PREFIX, "expected (E20)")):
             warnings.append(f"unknown variant in an S20 note: {r['note']} row {r['row_in_note']}")
-        if not variant.startswith(S20_PREFIX):
+        # "with pilot gate" rows keep only draws that pass an assumed pilot; their
+        # notes took that reading out of figure (c), so they get no ratio
+        if not variant.startswith(S20_PREFIX) or "with pilot gate" in variant:
             continue
+        if r["reading"] == "withdrawn":
+            continue  # its note withdrew the reading: no ratio, never a pass
         if r["reading"] in NOT_COST:
             warnings.append(f"S20 target row flagged as not a cost: {r['note']} row {r['row_in_note']}")
         if r["note"] not in cache:
             path = ROOT / r["note"] / "ratios.csv"
             with open(path, newline="", encoding="utf-8-sig") as f:
                 cache[r["note"]] = list(csv.DictReader(f))
+        outside = any((q.get("class") or "").startswith(OUTSIDE) for q in cache[r["note"]])
+        if outside != (r["reading"] == OUTSIDE):
+            warnings.append(f"outside-subject flag and ratios.csv class disagree: {r['note']} row {r['row_in_note']}")
+        if outside:
+            continue  # no ratio: it cannot be listed against the target
+        if r.get("net_cost_usd_per_net_t") == "no net removal":
+            continue  # nothing is removed, so there is no cost to compare
         cost = low(r.get("net_cost_usd_per_net_t"))
         scale = low(r.get("scale_mt_per_yr_at_that_cost"))
         hits = [q for q in cache[r["note"]] if cost is not None and low(q.get("steady_expected")) == cost]
@@ -478,7 +500,7 @@ def main():
     summary = []
     for note in notes:
         rs = [r for r in merged if r["note"] == note]
-        est = [r for r in rs if r["reading"] not in NOT_COST]
+        est = [r for r in rs if r["reading"] not in LEFT_OUT]
         costs = [r["_cost"][0] for r in est if r["_cost"]]
         lows = [r["_low"][0] for r in est if r["_low"]]
         uniq = lambda c: "; ".join(sorted({r.get(c, "").strip() for r in rs} - {""}))
@@ -600,9 +622,9 @@ def main():
     for note, i, c, text in unparsed:
         print(f"  {note} row {i} {c}: {text!r}")
     for r in merged:
-        if r.get("variant", "").startswith(T3_PREFIXES) and r["reading"] not in NOT_COST:
+        if r.get("variant", "").startswith(T3_PREFIXES) and r["reading"] not in LEFT_OUT:
             warnings.append(f"T3 row without a not-a-cost flag: {r['note']} row {r['row_in_note']}")
-    estimates = [r for r in merged if r["reading"] not in NOT_COST]
+    estimates = [r for r in merged if r["reading"] not in LEFT_OUT]
     print(f"Rows flagged as not a cost estimate (left out of the listings): {len(merged) - len(estimates)}")
     print("Rows at or below $5 (net cost or lowest credible):")
     for r in estimates:

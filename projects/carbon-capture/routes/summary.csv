@@ -5,6 +5,7 @@ airstream_t3,12,3,893,1200,56.6,0,0,A,2025,0,reproduced,12,893,56.6,0,0
 alkali_bound,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 ancillary,7,7,0.75,6.87,0.75,2,2,A; B,2025,0,reproduced,1,11.5,11.5,0,0
 anoxic_e20,6,6,34,185.5,34,0,0,A; B; unproven,2025,0,reproduced,6,34,34,0,0
+asu_s20,30,12,377,917.5,286,0,0,A,2025,0,reproduced,30,377,286,0,0
 baseline_t3,14,0,,,,0,0,A,2025,0,reproduced,14,,,0,0
 basis,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 bio,12,7,10,14,25,0,0,A [A]; B [A]; B-C [A]; C,2006-2017; 2008; 2015; 2015 [A]; 2020; 2022; 2024-2025; 2024-2030; 2025,0,reproduced,10,10,25,0,0
@@ -12,7 +13,9 @@ biochar,5,4,6,101,23,0,0,A; B,2025,0,reproduced,2,1070.8,155,0,0
 biogenic,13,13,17.5,55,17.5,0,0,A,2025,0,reproduced,13,17.5,17.5,0,0
 biogenic_cut_e20,7,7,28.8,54.6,9.19,0,0,A,2025,0,reproduced,6,28.8,9.19,0,0
 biogenic_e20,5,5,45.9,64.4,35.8,0,0,A,2025,0,reproduced,3,45.9,35.8,0,0
+biogenic_s20,75,0,,,,0,0,"A; B (1,000 years claimed, not demonstrated)",2025,0,reproduced,75,,,0,0
 boiler_char_e20,12,8,19.9,95,86,0,0,B,2025,0,reproduced,12,19.9,86,0,0
+brucite_sea_s20,30,12,837,920.5,32.9,0,0,A,2025,0,reproduced,30,837,32.9,0,0
 buydown_e20,10,10,47.9,344,18,0,0,A,2025,0,reproduced,10,47.9,18,0,0
 calib_e20,18,18,57.1,516,401,0,0,A; B; C,2025,0,reproduced,18,57.1,401,0,0
 catalytic,12,9,8.8,103,8.8,0,0,A; B,2025,0,reproduced,9,12.1,12.1,0,0
@@ -56,6 +59,10 @@ hub_e20,15,15,17.9,61.9,17.9,0,0,A,2025,0,reproduced,15,17.9,17.9,0,0
 humid_tropics_t3,100,25,218,1100,18.2,0,0,A,2025,0,reproduced,100,218,18.2,0,0
 hybrids,7,7,8,25,34,0,0,A,2025,0,reproduced,7,8,34,0,0
 iceland2_s20,6,3,307,341,243,0,0,A,2025,0,reproduced,6,307,243,0,0
+iceland3_s20,12,6,264,376.5,207,0,0,A,2025,0,reproduced,12,264,207,0,0
+iceland4_s20,14,8,263,342,208,0,0,A,2025,0,reproduced,14,263,208,0,0
+iceland5_s20,28,16,338,1275,263,0,0,A,2025,0,reproduced,28,338,263,0,0
+iceland6_s20,12,6,277,382,220,0,0,A,2025,0,reproduced,12,277,220,0,0
 iceland_s20,12,6,280,384,219,0,0,A,2025,0,reproduced,12,280,219,0,0
 idle_lime_e20,33,33,17.2,352,17.2,0,0,A,2025,0,reproduced,33,17.2,17.2,0,0
 idle_lime_e20/second,0,0,,,,0,0,,,0,reproduced,0,,,0,0
@@ -77,22 +84,26 @@ levers/operations,15,0,,,0.36,0,8,,2025,0,reproduced,15,,0.36,0,8
 levers/regeneration,23,0,,,,0,0,A,mixed 2008-2025,0,reproduced,23,,,0,0
 levers/sorbent,5,0,,,,0,0,,mixed 2018-2026,0,reproduced,5,,,0,0
 liana_e20,15,15,1.24,55.9,23.1,5,0,C,2025,0,reproduced,15,1.24,23.1,5,0
+limesea_s20,25,10,635,1090,82.7,0,0,A,2025,0,reproduced,25,635,82.7,0,0
 limits_t3,35,10,80.3,154.15,70.7,0,0,A,2025,0,reproduced,35,80.3,70.7,0,0
+lngcold_s20,5,2,651,925.5,105,0,0,A,2025,0,reproduced,5,651,105,0,0
 machines_e20,14,13,289,690,247,0,0,A; C,2025,0,reproduced,14,289,247,0,0
 magadi_e20,12,12,413,508.5,352,0,0,A,2025,0,reproduced,12,413,352,0,0
 microbial,20,20,1.9,27.05,,4,0,A if silicate-sourced; otherwise not removal,2025,0,reproduced,0,,,0,0
 microbial/fieldcheck,8,8,116,892,35.3,0,0,unproven; A by argument only if silicate-sourced,2025,0,needs a data file,8,116,35.3,0,0
 microbial/reanalysis,0,0,,,,0,0,,,0,needs a data file,0,,,0,0
-mineral_s20,72,29,106,306,17,0,0,A,2025,0,reproduced,69,142,17,0,0
+mineral_s20,127,51,181,721,17,0,0,A,2025,0,reproduced,124,181,17,0,0
 mineral_t3,16,4,131.8,224.6,18.2,0,0,A,2025,0,reproduced,16,131.8,18.2,0,0
 minerals,12,10,3,50.5,5.2,2,0,A; A/B,2014; 2018; 2020; 2024; 2025; 2026,0,reproduced,4,115,115,0,0
 minerals/deposition,6,6,9,23,9,0,0,A,2025,0,reproduced,0,,,0,0
 minerals/leachate,11,7,5.5,39.9,7.3,0,0,A,2005; 2025,0,reproduced,6,10.9,14.2,0,0
 mrv,16,0,,,,0,0,A,2024; 2025,0,reproduced,16,,,0,0
-newmine_s20,20,8,153,275,28,0,0,A,2025,0,reproduced,20,153,28,0,0
+newmine2_s20,40,8,445,782,27,0,0,A,2025,0,reproduced,40,445,27,0,0
+newmine_s20,60,24,367,994,28,0,0,A,2025,0,reproduced,60,367,28,0,0
 niche_t3,12,4,252.5,395.4,14.7,0,0,A,2025,0,reproduced,12,252.5,14.7,0,0
 ocean_t3,19,5,433,1580,,0,0,A,2025,0,reproduced,19,433,,0,0
 operating_e20,0,0,,,,0,0,,,0,reproduced,0,,,0,0
+operating_s20,25,8,532,1235,154,0,0,A,2025,0,reproduced,25,532,154,0,0
 outlook_e20,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 passive_e20,42,42,55.9,509,55.9,0,0,A,2025,0,reproduced,42,55.9,55.9,0,0
 plough_e20,3,3,90.7,217,41.9,0,0,C,2025,0,reproduced,3,90.7,41.9,0,0
@@ -146,7 +157,7 @@ spare_e20,16,16,28.8,78.9,20.7,0,0,"A (assumed); A (carbonate minerals); B (dete
 spec_t3,18,6,156,333,13.1,0,0,A,2025,0,reproduced,18,156,13.1,0,0
 stable20,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 standing_e20,6,6,44.9,138,27.7,0,0,C,2025,0,reproduced,5,58.4,38,0,0
-standing_s20,248,248,113,631.5,113,0,0,A,2025,0,reproduced,244,134,123,0,0
+standing_s20,248,248,113,631.5,113,0,0,A,2025,0,reproduced,228,216,200,0,0
 sweep,15,15,1.4,16,,2,0,A,mixed,0,reproduced,15,1.4,,2,0
 sweep_e20,16,15,15.2,118,15.2,0,0,A; B,2025,0,reproduced,12,15.2,15.2,0,0
 switch_list_e20,0,0,,,,0,0,,,0,reproduced,0,,,0,0
@@ -159,7 +170,10 @@ target3,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 tests,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 tests_e20,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 texas_s20,10,4,258,292.5,78.3,0,0,A,2025,0,reproduced,10,258,78.3,0,0
+towers_s20,18,9,358,714,289,0,0,A,2025,0,reproduced,18,358,289,0,0
 vault_e20,3,3,120,128,56.5,0,0,unproven (B plausible; no measured decay),2025,0,reproduced,3,120,56.5,0,0
+vented_s20,25,10,470,759,357,0,0,A,2025,0,reproduced,25,470,357,0,0
 waters,16,13,5,99,3,1,2,A,"2006; 2024; 2024-2025; 2025; 2025 (2013 x 1.38 CPI, A)",0,reproduced,12,20,3,0,1
 waters/carbonate,0,0,,,,0,0,,,0,reproduced,0,,,0,0
 wider_t3,0,0,,,,0,0,,,0,reproduced,0,,,0,0
+wollastonite_s20,10,4,537,1034,123,0,0,A,2025,0,reproduced,10,537,123,0,0

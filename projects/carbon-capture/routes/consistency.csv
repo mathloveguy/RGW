@@ -798,8 +798,8 @@ Mount Keith tilled (c),USD/net t,mineral_s20,179-256,mineral_s20 first revision,
 "Kenya (c), third against first design",USD/net t,iceland3_s20,321,iceland_s20,340,321 then,iceland3_s20,differ-explained,"iceland3_s20: larger unit, factory goods"
 "Iceland (c), fourth against third design",USD/net t,iceland4_s20,227,iceland3_s20,264,227,iceland4_s20,differ-explained,iceland4_s20: a different design
 "Kenya (c), fourth against third design",USD/net t,iceland4_s20,294,iceland3_s20,321,294,iceland4_s20,differ-explained,iceland4_s20: a different design
-"Iceland (c), enzyme design against fourth",USD/net t,iceland5_s20,306,iceland4_s20,227,227,iceland5_s20,differ-explained,iceland5_s20: a different design; no check section
-"Kenya (c), enzyme design against fourth",USD/net t,iceland5_s20,981,iceland4_s20,294,294,iceland5_s20,differ-explained,iceland5_s20: a different design; no check section
+"Iceland (c), enzyme design against fourth",USD/net t,iceland5_s20,346,iceland4_s20,281,281,iceland5_s20,differ-explained,iceland5_s20: a different design; no check section; figures of the 2 January 2027 re-runs
+"Kenya (c), enzyme design against fourth",USD/net t,iceland5_s20,1070,iceland4_s20,345,345,iceland5_s20,differ-explained,iceland5_s20: a different design; no check section; figures of the 2 January 2027 re-runs
 "Iceland tonnes, first design against one unit limit",net t/y,iceland3_s20,"104,000",iceland_s20,"130,000","104,000",iceland3_s20,differ-explained,iceland3_s20: old figure was the tower-air limit
 "Kenya tonnes, first design against one unit limit",net t/y,iceland3_s20,"132,000",iceland_s20,"180,000","132,000",iceland3_s20,differ-explained,iceland3_s20: old figure was the tower-air limit
 "Iceland tonnes, fourth design",net t/y,iceland4_s20,"218,000",iceland3_s20,"104,000","218,000 with new permits",iceland4_s20,differ-explained,iceland4_s20: a larger unit per field; needs new permits
@@ -829,7 +829,7 @@ Wyoming tower design against earlier rough sum,USD/net t,towers_s20,458 (53 %),t
 "Iceland (c), fourth design in audit record",USD/net t,iceland4_s20,242,evidence/verification_s20,227,242,iceland4_s20,stale,red team
 "Unit in open permit room, after red team",USD/net t,iceland4_s20,"404 (15,000 t)",iceland4_s20 after source audit,383,404,iceland4_s20,stale,295 if the named allocation could be used
 "Iceland (c), fourth against third design, after red team",USD/net t,iceland4_s20,242,iceland3_s20,264,242,iceland4_s20,differ-explained,iceland4_s20: a different design
-"Iceland (c), enzyme design against fourth, after red team",USD/net t,iceland5_s20,314,iceland4_s20,242,242,iceland5_s20,differ-explained,"iceland5_s20: a different design, computed alike"
+"Iceland (c), enzyme design against fourth, after red team",USD/net t,iceland5_s20,346,iceland4_s20,281,281,iceland5_s20,differ-explained,"iceland5_s20: a different design, computed alike; figures of the 2 January 2027 re-runs"
 "Dumont designed in (c), after red team",USD/net t,newmine_s20,267-355,newmine_s20 after second audit,177-241,267-355,newmine_s20,stale,red team: thin-lift gain needs about twice the area; same-area gain now used
 "Dumont designed in (b), after red team",USD/net t,newmine_s20,167-220,newmine_s20 after second audit,111-144,167-220,newmine_s20,stale,red team: thin-lift gain needs about twice the area; same-area gain now used
 "Dumont designed in (d), after red team",USD/net t,newmine_s20,443-598,newmine_s20 after second audit,293-400,443-598,newmine_s20,stale,red team: thin-lift gain needs about twice the area; same-area gain now used
@@ -892,7 +892,7 @@ Sixth against fourth Icelandic design (d) Iceland,USD/net t,iceland6_s20,326,ice
 Sixth against fourth Icelandic design (b) Kenya,USD/net t,iceland6_s20,198,iceland4_s20,201,198,iceland6_s20,differ-explained,iceland6_s20: same plant with design variables re-chosen
 Sixth against fourth Icelandic design (c) Kenya,USD/net t,iceland6_s20,312,iceland4_s20,324,312 (closest),iceland6_s20,differ-explained,iceland6_s20: same plant with design variables re-chosen
 Sixth against fourth Icelandic design (d) Kenya,USD/net t,iceland6_s20,418,iceland4_s20,422,418,iceland6_s20,differ-explained,iceland6_s20: same plant with design variables re-chosen
-"Iceland (c), sixth design against enzyme design",USD/net t,iceland6_s20,248,iceland5_s20,314,248,iceland6_s20,differ-explained,a different design
+"Iceland (c), sixth design against enzyme design",USD/net t,iceland6_s20,277,iceland5_s20,346,277,iceland6_s20,differ-explained,a different design; figures of the 2 January 2027 re-runs
 "Packed surface sizing, iceland_s20",text,iceland4_s20,1.33 times surface charged,iceland_s20,280 / 340 (not re-run; a few per cent low),280 / 340,iceland4_s20,differ-explained,iceland4_s20 packing correction; verdict a miss either way
 "Packed surface sizing, iceland2_s20",text,iceland4_s20,1.33 times surface charged,iceland2_s20,307 (not re-run; a few per cent low),307,iceland4_s20,differ-explained,iceland4_s20 packing correction; verdict a miss either way
 "Packed surface sizing, iceland3_s20",text,iceland4_s20,1.33 times surface charged,iceland3_s20,264 / 321 (not re-run; a few per cent low),264 / 321,iceland4_s20,differ-explained,iceland4_s20 packing correction; verdict a miss either way
@@ -927,7 +927,7 @@ LNG cold (c) against korea_s20 best machine,USD/net t,lngcold_s20,651,korea_s20,
 "Uncorrected lines carried, iceland_s20",text,iceland4_s20,corrected,iceland_s20,"280 / 340 (not re-run, too low)",280 / 340,iceland4_s20,differ-explained,second red team; dated line in the note; miss either way
 "Uncorrected lines carried, iceland2_s20",text,iceland4_s20,corrected,iceland2_s20,"307 (not re-run, too low)",307,iceland4_s20,differ-explained,second red team; dated line in the note; miss either way
 "Uncorrected lines carried, iceland3_s20",text,iceland4_s20,corrected,iceland3_s20,"264 / 321 (not re-run, too low)",264 / 321,iceland4_s20,differ-explained,second red team; dated line in the note; miss either way
-"Uncorrected lines carried, iceland5_s20",text,iceland4_s20,corrected,iceland5_s20,"314 / 1,020 (not re-run, too low)","314 / 1,020",iceland4_s20,differ-explained,second red team; dated line in the note; miss either way
+"Uncorrected lines carried, iceland5_s20",text,iceland4_s20,corrected,iceland5_s20,"346 / 1,070 (re-run 2 January 2027)","346 / 1,070",iceland4_s20,agree,iceland5_s20 re-run with the corrections and checked; miss
 "Uncorrected lines carried, towers_s20",text,iceland4_s20,corrected,towers_s20,"458 / 358 / 643 (not re-run, too low)",458 / 358 / 643,iceland4_s20,differ-explained,second red team; dated line in the note; miss either way
 East Mesa machine cost as a 20 % baseline,USD/net t,baseline_t3,not usable until rebuilt,baseline_t3 common_c0,"1,470, use_as_target yes",not used,baseline_t3,differ-explained,"baseline_t3 dated line: only source, a model artefact; no 20 % note or summary uses it; CSV left unedited"
 Source-audit totals: figures audited,count,evidence/verification_s20,213,evidence/verification_s20 through batch E,177,213,evidence/verification_s20,stale,batch F added

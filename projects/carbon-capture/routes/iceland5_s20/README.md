@@ -1,10 +1,10 @@
 # Fifth Icelandic design: cheap carbonate and an enzyme instead of an amino acid
 
-> **Later finding (2 January 2027):** corrections since made to the fourth design are not in this note: 30 plants before the stable state instead of 100 (about $13 on its figure (c)) and the cooling-tower air of an average station instead of the largest (about $8); the packed surface is already counted here. It was not re-run: its figures are too low, and its verdict, a miss, is unaffected ([fourth design](../iceland4_s20/README.md)).
+> **Later finding (2 January 2027), re-run:** the corrections made to the [fourth design](../iceland4_s20/README.md) by its second red team are now in this note, and the text and tables were updated to the re-run. Design D in Iceland, figure (c), moved from $314 to $346 and in Kenya from $1,020 to $1,070; (b) in Iceland moved from $177, under the $184 target, to $195, above it. The verdict, a miss, stands. [Old and new figures](#after-the-second-red-team-2-january-2027).
 
 AI model results from desk work, 2 January 2027. Nothing was measured, nobody was contacted, no expert has reviewed this. **A paper case.**
 
-**It misses. Resting on derived [D] and assumed [A] inputs, the best version costs $314 a net tonne expected in the stable state in Iceland (34.1 % of today's $919; target $184) and $1,020 in the Kenyan Rift (114 % of $898; target $180).** The amino-acid design it was meant to beat ([iceland4_s20](../iceland4_s20/README.md)) stands at $253 and $324; the closest machine is its optimised form, [iceland6_s20](../iceland6_s20/README.md), at $248 (27.0 %). Steam rules out the design as first assigned; in the better variant, steam-handling plant and extra wet surface both keep it above target.
+**It misses. Resting on derived [D] and assumed [A] inputs, the best version costs $346 a net tonne expected in the stable state in Iceland (37.6 % of today's $919; target $184) and $1,070 in the Kenyan Rift (120 % of $898; target $180).** The amino-acid design it was meant to beat ([iceland4_s20](../iceland4_s20/README.md)) stands at $281 and $345; the closest machine is its optimised form, [iceland6_s20](../iceland6_s20/README.md), at $277 (30.1 %). Steam rules out the design as first assigned; in the better variant, steam-handling plant and extra wet surface both keep it above target.
 
 An enzyme may make potassium carbonate nearly as fast as an amino acid (a patent's figure). But carbonate loaded from air holds so little CO2 pressure that boiling it out at 50 °C takes at least 50 to 110 molecules of steam for each CO2.
 
@@ -13,15 +13,15 @@ An enzyme may make potassium carbonate nearly as fast as an amino acid (a patent
 | [D] | C, Iceland | D, Iceland | C, Kenya | D, Kenya |
 |---|---:|---:|---:|---:|
 | (a) Floor of the family [N] | 24 | 24 (2.6 %) | 32 | 32 (3.6 %) |
-| (b) Steady, if it works | 792 | 177 (19.2 %) | 1,970 | 584 (65 %) |
-| **(c) Steady-state expected** | **1,500 (163 %)** | **314 (34.1 %)** | **4,100 (457 %)** | **1,020 (114 %)** |
-| (c), 80 % range | 1,010-2,150 | 239-420 | 2,600-6,570 | 747-1,430 |
-| (d) Counting the road there | 805 | 351 (38.2 %) | 1,870 | 690 (77 %) |
-| First plant, expected | 3,560 | 1,000 | 8,860 | 2,490 |
+| (b) Steady, if it works | 835 (91 %) | 195 (21.2 %) | 2,040 (227 %) | 612 (68 %) |
+| **(c) Steady-state expected** | **1,580 (172 %)** | **346 (37.6 %)** | **4,250 (474 %)** | **1,070 (120 %)** |
+| (c), 80 % range | 1,080-2,250 | 265-460 | 2,720-6,790 | 784-1,500 |
+| (d) Counting the road there | 838 (91 %) | 365 (39.7 %) | 1,930 (215 %) | 712 (79 %) |
+| First plant, expected | 3,630 | 1,040 | 8,950 | 2,500 |
 | Passes on (c) / (d) | no / no | no / no | no / no | no / no |
-| Net tonnes a year, one unit | none | 181,000 | none | 88,000 |
+| Net tonnes a year, one unit | none | 74,500 | none | 33,000 |
 
-Stable state: after 100 plants. (d) takes a 62 % chance that it is never reached, so it can fall below (c) where the fallback is cheaper. (c) averages all draws; with the pilot gate (a reading, not carried) D is $306 and $981.
+Stable state: after 30 plants. (d) takes a 62 % chance that it is never reached, so it can fall below (c) where the fallback is cheaper. (c) averages all draws; with the pilot gate (a reading, not carried) D is $338 and $1,030.
 
 ## The designs ([design_first.txt](design_first.txt))
 
@@ -34,7 +34,7 @@ Both use 20 % potassium carbonate with carbonic anhydrase fixed on the packing, 
 
 A [patent](https://patents.google.com/patent/US8871008B2/en) gives CO2 uptake into plain carbonate at pH 11 as 0.06 mm/s, 1.15 with 1 g of enzyme a litre and 1.51 with 2 g; glycine without enzyme 1.63 [S]. So plain carbonate is 27 times slower than glycine, and the enzyme cuts that to 1.4. The patent states no apparatus, gas strength, temperature or loading for these figures, uses 0.5 M carbonate against 1.7 M here, and its pH series falls to 0.32. At a lower enzyme dose, DOE tests found carbonate 4-9 times slower than fresh MEA [S, [report](https://www.osti.gov/servlets/purl/1083750), PDF page 80].
 
-At 45 % capture, D needs 139 m2 of wet surface per yearly tonne against 79 for the amino acid [D]; both count the fall in driving force as the air is depleted (here through the log-mean difference). Without the enzyme (c) is $1,970.
+At 45 % capture, D needs 139 m2 of wet surface per yearly tonne against 79 for the amino acid [D]; both count the fall in driving force as the air is depleted (here through the log-mean difference). Without the enzyme (c) is $2,060.
 
 ## 2. Capacity: 3 kg of CO2 per cubic metre
 
@@ -53,7 +53,7 @@ Least steam is water pressure divided by CO2 pressure over the loaded solution:
 
 CO2 needs 27 kJ/mol to leave and water about 43, so heating raises water pressure faster. No promoter changes this limit. For flue gas the DOE design needs only about 3.
 
-With margins C needs 52 MWh a tonne in Iceland and 77 in Kenya, D 20 and 41 [D]; iceland4_s20 carries 4. C at full size would take 1,000 and 1,920 MW against 1,280 and 1,630 MW in all the stations' condensers, whose heat is too cool for it; turbine steam would stop most of the station, so C is given no tonnes [A].
+With margins C needs 52 MWh a tonne in Iceland and 77 in Kenya, D 20 and 36 [D]; iceland4_s20 carries 4. The station is an average one (528 and 542 MW in its condensers) [A]. C's small tower-air unit would take 414 and 641 MW of hotter heat than those condensers give, and turbine steam would stop most of the station, so C is given no tonnes [A]. D uses at most half the condenser heat, which sets its unit at 0.118 and 0.066 Mt a year.
 
 ## 4. Enzyme
 
@@ -63,18 +63,18 @@ Free enzyme lost 15 % in six months at 40 °C; fixing it gave up to three times 
 
 | Line | Allowed | iceland4, Iceland | D, Iceland | iceland4, Kenya | D, Kenya |
 |---|---:|---:|---:|---:|---:|
-| Equipment and upkeep | 73 | 105 | 124 | 113 | 250 |
-| Sorbent, enzyme, packing | 26 | 43 | 69 | 39 | 124 |
-| Electricity | 15 | 22 | 54 | 63 | 274 |
-| Heat | 22 | 34 | 17 | 50 | 298 |
-| Staff, storage, monitoring | 48 | 48 | 50 | 59 | 78 |
-| **Total** | **184** | **253** | **314** | **324** | **1,020** |
+| Equipment and upkeep | 73 | 120 | 146 | 122 | 283 |
+| Sorbent, enzyme, packing | 26 | 47 | 69 | 39 | 144 |
+| Electricity | 15 | 24 | 54 | 74 | 295 |
+| Heat | 22 | 42 | 17 | 50 | 264 |
+| Staff, storage, monitoring | 48 | 49 | 61 | 60 | 88 |
+| **Total** | **184** | **281** | **346** | **345** | **1,070** |
 
 In Iceland only heat falls. Enzyme and extra packing cost more than the amino acid saved.
 
 ## Could it be rescued? ([tests.csv](tests.csv))
 
-Iceland, D: as fast as glycine $271; ten times faster $221; enzyme free and everlasting $278; condensers, vacuum column and pumps free $252; those, heat and enzyme all free $199. **Each still misses.** Every new input at its best end, with no failures, gives $126; (b) at $177 is under the target too. Neither is an expectation.
+Iceland, D: as fast as glycine $301; ten times faster $250; enzyme free and everlasting $310; condensers, vacuum column and pumps free $274; those, heat and enzyme all free $222. **Each still misses.** Every new input at its best end, with no failures, gives $141; (b) at $195 is now above the target. Neither is an expectation.
 
 **What this says about solvents.** With steam stripping from air, the solution should hold CO2 with clearly more than water's 43 kJ/mol, as amino acids do. Carbonate would need release without steam, such as electricity; not priced here.
 
@@ -84,7 +84,7 @@ Enzyme on packing holding 1.15 mm/s for 1.5 years outdoors; a vacuum column pass
 
 ## Limits
 
-The equilibrium point was read off a log chart and carried to 5-25 °C with one heat value; a 20-25 % error moves (c) by $2. Column size, turbine loss, pump prices and temperatures are assumed. Fan power is scaled with surface from the uncorrected 59 m2, which if anything overstates it (with no scaling, Iceland D is $299). Condenser prices come from [NETL](https://www.netl.doe.gov/projects/files/CostandPerformanceBaselineforFossilEnergyPlantsVolume1aBitCoalPCandNaturalGastoElectRev3_070615.pdf) [D on S].
+The equilibrium point was read off a log chart and carried to 5-25 °C with one heat value; a 20-25 % error moves (c) by $2 at most. Column size, turbine loss, pump prices and temperatures are assumed. Fan power is scaled with surface from the uncorrected 59 m2, which if anything overstates it (with no scaling, D is $331 in Iceland and $896 in Kenya; referred to the corrected 79 m2, $340 and $1,020). Condenser prices come from [NETL](https://www.netl.doe.gov/projects/files/CostandPerformanceBaselineforFossilEnergyPlantsVolume1aBitCoalPCandNaturalGastoElectRev3_070615.pdf) [D on S].
 
 **Changed after the first result** (D $295 and $968; C $1,410 and $3,720): a scaling error had made the vacuum pumps almost free. Corrected, D rose to $306 and $981. Tests were added. Nothing was eased. The red-team corrections below came later.
 
@@ -102,10 +102,33 @@ A second AI session, 2 January 2027; no expert review. Two reruns reproduced eve
 
 The route is closed as designed. It would reopen on a measured release of CO2 from about 10 %-converted carbonate without steam, at little energy, together with much faster or much cheaper wet surface; either alone misses.
 
+*Correction, 2 January 2027 (after the second red team):* the dollar figures in this section are the earlier ones. The same labelled cases now give, for Iceland D: strength 1.0 or 3.0 M, $350 or $343; no steam cost, $240; ten times faster, $250; both, $146 (under the target: a labelled case, not an expectation); nearly free pumps, $335. Kenya D: no steam cost $551, both $238.
+
+*Second check, 2 January 2027:* another AI session, with no expert review, re-derived the three input changes below and reproduced every table; no cost figure changed, and the Kenyan effect of the fan-energy scaling, left out before, was added to the text.
+
 ## After the red team (2 January 2027)
 
 The corrections made to iceland4_s20 are applied here, so both notes are computed alike. The pilot gate, whose pass marks we assumed, is removed from (c), and its failure chance from (d). The 5 % output cut for clogging is dropped, as reserve wells and re-drilling are already paid. D's (c) moved from $306 to $314 in Iceland and $981 to $1,020 in Kenya; (b) did not move. The labelled cases barely moved. The miss holds.
 
 ## After the second red team (2 January 2027)
 
-Not re-run. The [fourth](../iceland4_s20/README.md) and [sixth](../iceland6_s20/README.md) designs now count 30 plants instead of 100 before the stable state, the tower air of an average station instead of the largest, and a heat customer at half the fields. This note still uses 100 plants and the larger tower air, so its figures are favourable by comparison. It misses the target without those changes, so the verdict does not move. Its comparison with the fourth design uses that note's earlier figures.
+This section first read "not re-run". The [fourth design](../iceland4_s20/README.md) was corrected again and this note has now been re-run. Importing its script changed only the comparison columns and the listed inputs: this note set its own plant count, tower-air unit and station heat. These were changed after the results above (post hoc; each raises cost):
+
+| Input | Old | New | Why |
+|---|---|---|---|
+| Plants before the stable state | 100 | 30 | 100 cannot plausibly be hosted |
+| Tower-air unit of design C, Iceland / Kenya, Mt/y | 0.17 / 0.22 | 0.070 / 0.073 | an average station, not the largest |
+| Condenser heat per station, Iceland / Kenya, MW | 1,280 / 1,630 | 528 / 542 | the same rule; this note's own counterpart of the tower air |
+
+The station rule for condenser heat is our extension [A]. The search for D's operating point was repeated; Kenya's approach to equilibrium moved from 0.85 to 0.9. Not applied: the heat customer and the unreturnable heat (2.06 MWh), because neither design returns heat. The packing correction was already counted. Fan energy is still scaled from the uncorrected 59 m2, which may overstate (c) by about $6 in Iceland and $57 in Kenya ([Limits](#limits)).
+
+| Design, place | (b) old to new | (c) old to new | (d) old to new |
+|---|---:|---:|---:|
+| D, Iceland ($919; target $184) | 177 (19.2 %) to 195 (21.2 %) | 314 (34.1 %) to 346 (37.6 %) | 351 (38.2 %) to 365 (39.7 %) |
+| D, Kenya ($898; target $180) | 584 (65 %) to 612 (68 %) | 1,020 (114 %) to 1,070 (120 %) | 690 (77 %) to 712 (79 %) |
+| C, Iceland | 792 (86 %) to 835 (91 %) | 1,500 (163 %) to 1,580 (172 %) | 805 (88 %) to 838 (91 %) |
+| C, Kenya | 1,970 (220 %) to 2,040 (227 %) | 4,100 (457 %) to 4,250 (474 %) | 1,870 (208 %) to 1,930 (215 %) |
+
+For D's (c), putting back only 100 plants gives $328 and $1,040, only the largest station $332 and $1,060, and both return the old $314 and $1,020 ([tests.csv](tests.csv)). A unit of D now gives 74,500 t a year in Iceland and 33,000 in Kenya (before: 181,000 and 87,800).
+
+**Verdict: still a clear miss, on (c) and (d), in both places and both designs.**
