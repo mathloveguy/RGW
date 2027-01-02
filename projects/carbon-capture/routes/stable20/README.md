@@ -2,7 +2,7 @@
 
 **The target**, set by the owner on 2 January 2027 (translated): "3 % looks hard. A journey of a thousand miles begins with one step: as a first step, work toward an expected value within 20 % in a stable state."
 
-**How the study reads it** (an assumption; the owner has not yet confirmed it):
+**How the study reads it** (the owner confirmed this reading on 2 January 2027):
 
 - CO2 is taken from ordinary air and stored for 1,000 years or more.
 - "Stable state" is not a first plant. The method has been built and run often enough to be established, and the plant runs at its normal output.
