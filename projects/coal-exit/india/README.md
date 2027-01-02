@@ -4,7 +4,7 @@ Written 2 January 2027 from public pages, then corrected after a [second AI chec
 
 **Gujarat has the largest gap we found.** Its utility plans to buy 4,000 MW of coal power. The newest central study, dated June 2026, finds 847 MW of additional need by 2035-36 and does not list the purchase as planned. The difference is 3,153 MW. In October 2026 the state said the tender was coming soon. We could not confirm that it is live, and we found no regulator case.
 
-**Madhya Pradesh has no gap, and its need question is already decided.** On 31 December 2026 the regulator approved 2,800 MW in principle: 900 MW that the February 2026 study lists as planned, plus the 1,900 MW it finds additional. This includes 800 MW from 2033, earlier than the study needs it. The hearing listed for **19 January 2027** can only concern bid documents and contract terms.
+**Madhya Pradesh has no gap. Its need is approved, but the supply dates are not fully settled.** On 31 December 2026 the regulator approved 2,800 MW in principle: 900 MW that the February 2026 study lists as planned, plus the 1,900 MW it finds additional. The bid documents ask for 800 MW from 2033, earlier than the study needs it, and the order says supply dates must match expected demand. Those documents and the contract terms are still pending, with a hearing listed for **19 January 2027**.
 
 **So we found no case where a purchase is clearly above published need and that need is still open before a regulator.** Uttar Pradesh is still buying, within its April 2026 study. Rajasthan's regulator refused a purchase above need.
 
@@ -28,7 +28,7 @@ Tags: (s) stated by a source, (d) derived, (a) assumed, (x) search excerpt only.
 | Rajasthan | 3,200 (s) | June 2025 | 1,905 | +1,295 | **Refused** Nov 2025; withdrawn June 2026 |
 | Telangana | 800 or more, state venture (s) | Jan 2026 | 0 | +800 | No open case found |
 | Assam | 3,200, Adani, 6.30 (x) | July 2025 | 2,829 | +371 | Cleared |
-| **Madhya Pradesh** | 4,000 signed, about 5.83 (x); 2,800 approved (s) | Feb 2026 | 1,900 | 0 | Need approved; bid terms heard 19 January |
+| **Madhya Pradesh** | 4,000 signed, about 5.83 (x); 2,800 approved (s) | Feb 2026 | 1,900 | 0 | Need approved; bid terms pending, hearing 19 January |
 | Maharashtra | 3,200, Adani, 5.30 to 5.39 (x) | April 2026 | 2,200 | none; both are planned | Signed |
 | Bihar | 2,400, Adani, 6.075 (x) | July 2026 | 0 | 0; planned | Signed |
 | Andhra Pradesh | 1,600 tender (s) | March 2026 | 3,328 | 0; planned | Approved Aug 2026 |
@@ -69,7 +69,7 @@ Prices are INR per kWh. The CSV adds price parts, delivery years and each state'
 
 The approval covers 900 MW from April 2028, then 800, 500 and 600 MW from 2033, 2035 and 2036. Two points are worth knowing:
 
-- **Timing.** CEA needs 64 MW in 2033-34, but the order allows 800 MW from April 2033. It noted the difference and accepted it, citing unit sizes and competition.
+- **Timing.** CEA needs 64 MW in 2033-34, but the order allows 800 MW from April 2033. It noted the difference and cited unit sizes and competition. It also directed that early capacity must not create an unavoidable financial burden (paragraph 27), so the date can still be questioned.
 - **Demand.** The study uses the utility's forecast of 35,093 MW for 2035-36. CEA's own [national plan](https://cea.nic.in/api/dashboardReports/view-pdf/en/d15c29d1-2222-48d4-9702-f92448818086) uses 28,345 MW. The utility is 24% higher.
 
 The best argument for it is the evening peak: 17,500 to 18,000 MW of expected demand in October 2026 against 13,375 to 15,251 MW available.
@@ -105,4 +105,4 @@ These services differ, so match hours and availability before comparing.
 
 ## Next step
 
-Find Gujarat's bid notice or a regulator's order on its bid documents, and see which CEA study it cites.
+Read the Madhya Pradesh regulator's next order on the bid documents, after the hearing listed for 19 January, for the supply dates. Find Gujarat's bid notice or a regulator's order on its bid documents, and see which CEA study it cites.

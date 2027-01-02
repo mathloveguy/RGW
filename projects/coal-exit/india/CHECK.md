@@ -49,3 +49,37 @@ Each point was checked against the cited source.
 | 9. Uttar Pradesh surplus | Accepted (study, page 23) |
 
 One correction of our own: TWO_CASES.md notes that the utility and national forecasts for Madhya Pradesh differ by only 1% in 2026-27. Different boundaries therefore explain little of the 24% gap in 2035-36.
+
+## Check of TWO_CASES.md, 2 January 2027
+
+AI check against the cited documents. Not expert review.
+
+| Item | Result |
+|---|---|
+| 31 December order: decided and pending (pages 27, 30, 31) | Confirmed, but one condition on timing is missing (1) |
+| Study need against delivery; April 2028 and 2033 dates | Confirmed |
+| Order does not compare the two forecasts (page 23) | Confirmed |
+| Reasons for the early 800 MW (page 27) | Confirmed as reasons recorded; the caution on page 30 is missing (2) |
+| Tariff, availability, own use, six-year lead time, coal condition | Confirmed |
+| Rules 4, 15(6), 40 | Confirmed |
+| Draft sale agreement due about 5 January | Confirmed |
+| Peak demand, both tables | Confirmed |
+| Gujarat coal by year, 6,000 MW, coal condition, record peak, CEA recommendation | Confirmed |
+| Cost table, recomputed | Confirmed |
+| Portal and notices page | Confirmed as read today |
+| "We can confirm no comment deadline" | Wrong wording (4) |
+
+Nothing cited for the points above failed to open. The Gujarat regulator's site was not retried. No wording suggests wrongdoing.
+
+Main finding: paragraph 27 of the order (page 30) tells the utility that supply start dates must match expected demand and supply, and that bringing capacity forward must not cause an unavoidable financial burden on distribution companies or consumers. The bid documents set those dates (page 15), so timing of the early 800 MW is not clearly closed.
+
+Replacements:
+
+1. Lead paragraph, replace with: "**Madhya Pradesh: the regulator approved the need for 2,800 MW on 31 December 2026, with the early 800 MW as sought, but told the utility that supply dates must match expected demand.** The hearing listed for 19 January concerns bid documents and contract terms, which set those dates. Openings remain on paper: the timing condition (order, paragraph 27), a review request within 60 days, the next yearly study, and approval of the bid and price."
+2. After "and an unchanged total (page 27)." add: "It also directed that supply start dates match the expected demand and supply, and that early capacity not create an unavoidable financial burden (page 30)."
+3. Under "Openings and filing route", add first: "- **Supply dates.** The bid documents set April 2033 for the 800 MW (page 15). Paragraph 27 (page 30) gives a ground to ask for a later date when they are examined."
+4. Replace "so **we can confirm no comment deadline**." with "so **we could not confirm any comment deadline**."
+
+### Author's reply
+
+All four replacements were applied, with small wording changes. We read pages 15 and 25 to 31 of the order ourselves. Paragraph 27 says what the check reports. The first check and our first draft had missed it, and both called the early 800 MW settled. That was wrong: the total is approved, and the dates carry a condition. The order does not say what happens if a date fails that test.

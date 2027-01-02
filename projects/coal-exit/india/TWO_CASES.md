@@ -2,7 +2,7 @@
 
 Written 2 January 2027 from public documents. AI work, no expert review. Companion to the [state comparison](README.md). S numbers are in [sources.csv](sources.csv). Tags: (s) stated, (d) derived, (a) assumed.
 
-**Madhya Pradesh: the regulator already decided need on 31 December 2026, including an early 800 MW.** The hearing listed for 19 January can only concern bid documents and contract terms. Three openings remain on paper: a review request within 60 days, the next yearly study, and approval of the bid and price.
+**Madhya Pradesh: on 31 December 2026 the regulator approved the need for 2,800 MW as sought, but directed that supply dates must match expected demand.** What remains, with a hearing listed for 19 January, is the bid documents, which set those dates, and the contract terms. Openings remain on paper: the timing condition (order, paragraph 27), a review request within 60 days, the next yearly study, and approval of the bid and price.
 
 **Gujarat: 4,000 MW far exceeds the newest study, but the tender is announced as coming soon, not shown to be live.** The central authority itself recommended its coal allocation.
 
@@ -23,9 +23,9 @@ MW, whole state. The order compares both coal columns directly.
 | 2036 | 1,227 | 1,300 | 73 | 35,093 | 28,345 |
 | 2037 | 1,900 | 1,900 | 0 | 36,418 | not covered |
 
-A further 900 MW from April 2028 matches the study's planned list. Sources: order page 21; [state study](https://cea.nic.in/api/dashboardReports/view-pdf/en/d1ebff49-e263-44a6-8bfd-6a83ae314ded) pages 7 and 21 (S06); [national plan](https://cea.nic.in/api/dashboardReports/view-pdf/en/d15c29d1-2222-48d4-9702-f92448818086) Annexure A (S19).
+A further 900 MW from April 2028 matches the study's planned list. The utility says it can come only from stations that exist or will be ready by then (page 15), so new plants compete for 1,900 MW. Sources: order page 21; [state study](https://cea.nic.in/api/dashboardReports/view-pdf/en/d1ebff49-e263-44a6-8bfd-6a83ae314ded) pages 7 and 21 (S06); [national plan](https://cea.nic.in/api/dashboardReports/view-pdf/en/d15c29d1-2222-48d4-9702-f92448818086) Annexure A (S19).
 
-The forecasts differ by 1% in 2026-27 and 24% in 2035-36 (d), so boundaries explain little. **The order does not compare them.** It "considered the projections contained in the latest CEA RA Report" (page 23), which uses the utility's forecast. It accepted the early block because of unit size, competition, lead time and an unchanged total (page 27).
+The forecasts differ by 1% in 2026-27 and 24% in 2035-36 (d), so boundaries explain little. **The order does not compare them.** It "considered the projections contained in the latest CEA RA Report" (page 23), which uses the utility's forecast. It accepted the early block because of unit size, competition, lead time and an unchanged total (page 27). **It also directed that bringing capacity forward must not create an unavoidable financial burden on distribution companies and consumers (paragraph 27, page 30).**
 
 ### Cost if 800 MW is early or unneeded
 
@@ -53,11 +53,12 @@ The last yearly study is from February 2026. We found no date for the next.
 
 ### Openings and filing route
 
+- **Supply dates.** The bid documents set April 2033 for the 800 MW (page 15). Paragraph 27 gives a ground to ask for a later date when they are examined. That reading is ours.
 - **Review.** "Person or parties concerned" may apply within 60 days, so by about 1 March 2027 (d), on new evidence, clear error or other sufficient reason ([2016 rules](https://mperc.in/uploads/regulation_document/54255d2e670328736ebc6d5ab8a33997.pdf), rule 40, S53). Whether an outsider qualifies is unconfirmed.
 - **Next study.** The utility must review planned additions against each yearly study (page 31).
 - **Bid and price.** Full delivered cost must be reported when price approval is sought (page 30).
 
-Filings are in Hindi or English (rule 4). Objections follow a published notice and its deadline (rule 15(6)). The [notices page](https://mperc.in/notices?notice_position=4) shows none for this petition (S54), so **we can confirm no comment deadline**.
+Filings are in Hindi or English (rule 4). Objections follow a published notice and its deadline (rule 15(6)). The [notices page](https://mperc.in/notices?notice_position=4) shows none for this petition (S54), so **we could not confirm any comment deadline**.
 
 ### Factual questions
 
