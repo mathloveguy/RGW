@@ -74,10 +74,22 @@ With central inputs the yearly path moves the most in every column. If plants al
 
 A bare number runs a real risk of being suspended. The Netherlands, Japan and Korea each lifted a limit on running coal plants when gas ran short. The Dutch one was a statute. Korea's own winter limits of 2022-23 were kept, at least on paper. Closures already carried out held. A release rule with a size set beforehand has weak to moderate support. The evidence is a handful of unlike cases ([LIMITS.md](../LIMITS.md)).
 
+## Would a yearly limit weaken supply at the peak?
+
+A yearly limit caps energy, not the number of plants available on a given evening. This table asks how long every open coal unit could run at full output if the year's allowance were spent only in December-February and July-August (152 days, our choice of peak months).
+
+| Yearly limit that fits the | Coal open | Coal allowed | Full output, all units, on each of the 152 days |
+|---|---:|---:|---:|
+| 2030 target | 32 GW | 83-95 TWh | 17-19 hours |
+| 2035 target, weaker end, 107 TWh of gas | 26 GW | 51 TWh | 13 hours |
+| 2035 target, stricter end, 107 TWh of gas | 26 GW | 29 TWh | 7 hours |
+
+So a limit that operators can spend when they choose leaves room for winter and summer evenings in 2030, and much less at the stricter end in 2035. Two things count against it. Other supply would have to cover the remaining months without coal. And running hardest in winter collides with the fine-dust scheme, which shuts at least 15 units from December to March. This table was added after the separate checks. It is division, not a reliability test: it ignores outages, start-up times, minimum output and grid limits ([peak_months.csv](results/peak_months.csv)).
+
 ## What the evidence supports asking for
 
 1. Publish yearly coal and gas output and CO2 for 2027-2040 beside the closing dates, and show that 2030 and 2035 fit the national target. This is cheap and makes every other choice checkable.
-2. If the path becomes a limit, decide beforehand what releases it, by how much, and whether the excess comes off later years.
+2. If the path becomes a limit, set it in yearly tonnes or TWh so that operators choose the hours, and decide beforehand what releases it, by how much, and whether the excess comes off later years.
 3. Give each of the first 23 units a last date, not only "when the replacement starts".
 4. Set a yearly hour or tonne limit and an end date for the reserve, and keep it out of normal sales.
 5. Treat gas conversions already built separately from those not yet contracted. No public unit-by-unit reliability test was found for any of them ([replacement evidence](REPLACEMENTS.md)).

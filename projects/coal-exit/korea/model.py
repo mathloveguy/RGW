@@ -242,6 +242,24 @@ def main():
                                 "growth_per_year_2020_2025": round(seen, 1), "ratio": round(need / 10 / seen, 2)}])
     print(f"\nNon-fossil supply must grow {need / 10:.1f} TWh a year in 2025-2035; it grew {seen:.1f} in 2020-2025")
 
+    # Table 6. What a yearly limit leaves for the months of highest demand.
+    # Assumed peak months: December to February and July to August, 152 days.
+    days, rows = 90 + 62, []
+    cases = [(2030, "2030 target, other plants 15 Mt", gw30, None),
+             (2030, "2030 target, other plants 5 Mt", gw30, None),
+             (2035, "2035 target 88.3 Mt, gas 107 TWh", gw35, room["loose", "central"]),
+             (2035, "2035 target 70.0 Mt, gas 107 TWh", gw35, room["tight", "central"])]
+    for (year, name, gw, twh), level in zip(cases, ("high", "low", None, None)):
+        if twh is None:
+            twh = (c["power_target_2030"] - c["gas_twh_2030"] * gas_ef - p["other_power_mt_2030"][level]) / ef
+        hours = twh * 1000 / gw
+        rows.append({"year": year, "limit": name, "coal_gw": round(gw, 2), "coal_twh": round(twh, 1),
+                     "full_output_hours": round(hours), "hours_per_peak_day": round(hours / days, 1)})
+    write("peak_months.csv", rows)
+    print("\nFull output of every open coal unit under a yearly limit, if used only in 152 peak-season days")
+    for r in rows:
+        print(f'  {r["limit"]:<36}{r["full_output_hours"]:5d} h a year = {r["hours_per_peak_day"]:4.1f} h a day')
+
 
 if __name__ == "__main__":
     main()
