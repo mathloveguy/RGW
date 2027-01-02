@@ -83,3 +83,38 @@ Replacements:
 ### Author's reply
 
 All four replacements were applied, with small wording changes. We read pages 15 and 25 to 31 of the order ourselves. Paragraph 27 says what the check reports. The first check and our first draft had missed it, and both called the early 800 MW settled. That was wrong: the total is approved, and the dates carry a condition. The order does not say what happens if a date fails that test.
+
+## Check of NATIONAL_TARGET.md, 2 January 2027
+
+AI check. Press pages read through automated summaries.
+
+| Item | Result |
+|---|---|
+| Plan figures and page references | Confirmed |
+| Derived figures | Confirmed |
+| Annexure B | 40,865 MW |
+| Its dates | Listed units exceed plan coal by 2-4 GW, 2026-27 to 2029-30 |
+| Main claim | Holds for 291 GW. Weaker for candidates (p.91-92) |
+| "Listed as candidates" | Only 5.32 of 16.42 GW is named |
+| "Not on any list, about 8" | Misleading: N02 lists 24.0 GW of candidates |
+| "No closures are visible" | Too strong (p.27, p.33 mention retirements) |
+| Match itself | Years were picked where sums fit. Support, not proof |
+| N06 running rate | Wrong: 65.2% and 68-70% are all thermal plants, not coal |
+| Press figures N02, N03, N04a, N05, N07 | Confirmed |
+
+Replacements:
+
+1. "Coal plants that exist, are being built, are awarded or are listed as candidates add up to the plan's coal figure almost exactly until 2034-35." -> "Coal that exists, is being built or is awarded adds up to the plan's 2031-32 figure; adding the plan's candidate total gives its 2034-35 figure."
+2. "So the plan cannot tell whether the 39 GW of coal not yet under construction is needed." -> "So the plan does not show whether the 22 GW awarded but not started is needed, and does not clearly show it for the 16 GW of candidates."
+3. "## Coal goes in, coal comes out" -> "## Most coal goes in as given"
+4. In the table, "Sum of listed plants (d)" -> "Sum of plan totals (d)"; "Not on any list, about 8" -> "Above the plan's totals, about 8".
+5. "That coal was therefore fixed in advance is our inference; candidates may have been chosen by the model. No closures are visible." -> "That most coal was fixed in advance is our inference. The model also has a candidate coal option (p.91-92), so it may have chosen some or all of the last 24 GW. A February government reply lists 24 GW of candidates (N02), enough to cover the extra 8. Listed units exceed the plan by 2 to 4 GW up to 2029-30, which could be delays or closures."
+6. "near today's 65% (N06). No yearly table." -> "No yearly table. ICRA expects all thermal plants to run at 68% to 70% in 2026-27, up from 65% (N06)."
+7. "A published run in which the model is free to choose the 39 GW not yet started," -> "A published run in which all 39 GW not yet started is optional,"
+8. In national_sources.csv N06, "coal running rate" -> "thermal (not coal only) running rate".
+
+The N05 page credits its estimates to CEA reports; the CSV says unnamed.
+
+### Author's reply
+
+All eight replacements were applied. The summaries in the project pages were narrowed in the same way: the claim is firm for the 291 GW that exists, is being built or is awarded, and weaker for candidates.

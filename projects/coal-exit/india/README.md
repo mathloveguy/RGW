@@ -1,6 +1,6 @@
 # Which Indian states are buying more coal power than their own plans need?
 
-Written 2 January 2027 from public pages, then corrected after a [second AI check](CHECK.md). No expert review. See also [states.csv](states.csv), [sources.csv](sources.csv) and [TWO_CASES.md](TWO_CASES.md).
+Written 2 January 2027 from public pages, then corrected after a [second AI check](CHECK.md). No expert review. See also [states.csv](states.csv), [sources.csv](sources.csv), [TWO_CASES.md](TWO_CASES.md) and, for the national plan, [NATIONAL_TARGET.md](NATIONAL_TARGET.md).
 
 **Gujarat has the largest gap we found.** Its utility plans to buy 4,000 MW of coal power. The newest central study, dated June 2026, finds 847 MW of additional need by 2035-36 and does not list the purchase as planned. The difference is 3,153 MW. In October 2026 the state said the tender was coming soon. We could not confirm that it is live, and we found no regulator case.
 

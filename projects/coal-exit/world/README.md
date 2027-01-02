@@ -19,7 +19,7 @@ Tags: (s) stated by a source, (d) derived, (a) assumed. We measured nothing ours
 |---|---|---:|---:|---:|---|
 | **China**: contract volumes and capacity payments (national planners) | Rules for 2028, late 2027 (a) | 360 TWh (a) | 306 | 4.0 | When drafts are published; Chinese |
 | **China**: new permits, and permitted units not yet started (provinces) | All year | 90 (a) | 281 | 3.1 | No route found |
-| **India**: raise the 97 GW coal target (central authority, ministry) | No date found | 53 (d) | 257 | 2.1 | On draft plans; English; none open |
+| **India**: raise the 97 GW coal target (central authority, ministry) | No date found | 47 (d) | 227 | 1.8 | On draft plans; English; none open |
 | **Korea**: yearly coal output, closing dates, reserve (ministry) | Draft promised for January | 39.5 (s) | 143 | 1.4 | **Yes**, hearing and impact assessment; Korean |
 | **India**: coal at the planning stage; state regulators rule on part of it | Case by case; one hearing listed for 19 January, need already approved | 24 (s) | 116 | 1.0 | **Yes**, on state petitions |
 | **Indonesia**: coal plants built for industry (president) | No date found | 10.7 (s) | 66 | 0.7 | Consultation held November 2025 |
@@ -46,7 +46,7 @@ The CSV adds each row's likely alternative, deadline and missing evidence.
 - **China's main plans are already out.** The [energy plan for 2026–2030](https://energyandcleanair.org/chinas-new-energy-plan-leaves-emissions-loose/) repeats that coal use should peak in the period but sets no numerical cap on coal power (s). Yearly rules and provincial permits remain.
 - **More Chinese plants do not mean equally more CO2.** If all 274 GW in the pipeline were built and output stayed flat, average use would fall to about 42% (s).
 - **India's rows overlap.** The 24 GW is [candidate capacity "at various stages of planning"](https://pib.gov.in/PressReleasePage.aspx?PRID=2225430), not a count of state tenders. It also falls within the target row.
-- **India's target is moving up.** The central authority's head said in October that 97 GW may become 105 or even 150 GW (s).
+- **India's target is moving up.** The central authority's head said in October that 97 GW may become 105 or even 150 GW (s). Its [national plan](../india/NATIONAL_TARGET.md) takes most coal as given and does not settle that need.
 - **Vietnam's draft changes less than its row suggests.** It raises the 2030 coal ceiling by about 1.3 GW (d).
 
 ## Rankings
@@ -88,7 +88,8 @@ The CSV adds each row's likely alternative, deadline and missing evidence.
 - **CO2 per MWh** is assumed for every country except Korea, Indonesia's industrial plants and India's running-level row.
 - **China's 360 TWh** is half of a doubled six-month estimate that includes unreported curtailment. Not all could have displaced coal (s).
 - **Running years** are assumed almost everywhere and drive the Gt column.
-- **India's 53 GW** uses the midpoint of a spoken range, and **Turkey's 10 GW** is a guess.
+- **India's 47 GW** uses the midpoint of a spoken range and assumes it is counted from March 2023. An earlier version said 53 GW and 257 Mt, which counted about 6 GW twice.
+- **Turkey's 10 GW** is a guess.
 - **South Africa's 8 GW** comes from a parliamentary question about all coal due to close by 2030, not the five stations.
 - **"No route found"** means a short search found none. India's environmental hearings and the EU carbon-market review were not examined.
 
