@@ -1,0 +1,34 @@
+key,url,what_was_read,how
+us5156657,https://patents.google.com/patent/US5156657,regeneration needs about 12-15 % of the product gas (background text; read here as share of air); product under 1 ppm CO2; heating 150-250 C,opened
+us10105637,https://patents.google.com/patent/US10105637B2/en,"purge laden with water and CO2 can be vented; case of 40.2 million scf a cycle at 450 ppm, 60,000 lb 13X, heated nitrogen 690-745 thousand scf an hour for 70 min, cooling 1,350 thousand",opened
+us11654393,https://patents.google.com/patent/US11654393B2/en,"vacuum, hot recirculated CO2, vacuum again on 13X; 250-325 C preferred; no energy figures",opened
+epa_adsorbers,https://www.epa.gov/sites/production/files/2018-10/documents/final_carbonadsorberschapter_7thedition.pdf,"pages 1-23 to 1-25, 1-37: vessel and equipment cost equations, installation factors, index 390.6 for 1999",pages read
+cepci,https://www.chemengonline.com/wp-content/uploads/2024/08/19_CHE_0924_EconInd_p45.pdf,"plant cost index: 2017 567.5, 2023 797.9, June 2024 798.8",page read
+ieaghg,https://publications.ieaghg.org/technicalreports/2024-03%20Techno-Economic%20Assessment%20of%20Small-Scale%20Carbon%20Capture%20for%20Industrial%20and%20Power%20Systems.pdf,"tables 5 and 6: amine unit 110.1 million dollars at 1 Mt a year, exponent 0.65, factors 1.3 and 1.1",pages read
+aalborg,https://projekter.aau.dk/projekter/files/719342899/Techno_Economic_Carbon_Management_at_Danish_Biogas_Plants.pdf,"page 53: liquefier and tank for 20,000 t a year EUR 4.45 million, 2,700 MWh a year",page read
+pilot2014,https://www.slideshare.net/slideshow/2014-krishnamurthy-aichejpilotplant/251354228,"13X vacuum pilot on 15 % CO2: 95.9 % purity, 86.4 % recovery, 472 kWh/t; range 339-583",opened
+umons2026,https://orbi.umons.ac.be/bitstream/20.500.12907/55846/1/2026%20UMONS%20Researchers%20Tuesday_Yipeng%20YAO_20260222.pdf,"13X: purity 79.7-94.5 %, recovery 85.0-64.5 %, 341-528.5 kWh/t; 5-year life",opened
+rotterdam_asu,https://processengineering.co.uk/article/1273006/size-matters,"Rozenburg: about 3,000 t/d oxygen, two sieve units switching every 8 hours, hot nitrogen regeneration",opened
+ningxia_asu,https://chemengonline.com/linde-starts-up-six-asus-at-coal-to-liquids-complex-in-china,"six units of 100,000 Nm3/h running, six more planned",opened
+linde_list,https://www.linde-engineering.com/products-and-services/process-plants/air-separation-plants/customized-air-separation-plants,"Jamnagar 5 x 5,250 t/d; Pearl 8 units, 30,000 t/d",opened
+pearl,https://www.digitalrefining.com/article/1001403/oxygen-for-mega-gtl-and-ctl-plants-cutting-edge-multi-train-solutions,"Pearl 860,000 Nm3/h",opened
+secunda,https://www.digitalrefining.com/news/1004907/air-liquide-starts-up-the-worlds-largest-oxygen-production-unit,"5,000 t/d, about EUR 200 million",opened
+posco_2011,https://aist.org/air-liquide-to-supply-new-air-separation-units-for-posco-e-c,"two units of 3,750 t/d for Gwangyang and Pohang",opened
+posco_2008,https://www.aist.org/air-liquide-to-provide-high-capacity-air-separation-units-for-posco,"two units of 3,700 t/d for the same two sites",opened
+posco_total,https://www.kedglobal.com/newsView/ked202312050010,"22 oxygen plants, 17 Mt of gases a year",opened
+port_neches,https://digitalrefining.com/news/1003283/air-liquide-to-increase-production-of-oxygen-nitrogen-and-argon-in-east-texas,"2,400 tons a day of oxygen",opened
+denbury,https://www.rrc.state.tx.us/media/0d5pi4z5/1-0-0.pdf,"CO2 pipeline tariff from 1 April 2024: 12.72 dollars a tonne; at least 97 % CO2, nitrogen and argon under 0.5 %, oxygen under 10 ppm, water under 210 ppm; at least 33,333 t a month",pages read
+sturgeon,https://www.hydrocarbonprocessing.com/news/2013/04/praxair-to-supply-planned-nwr-refinery-in-alberta-with-new-air-separation-unit/,"2,000 t/d oxygen plant planned at the refinery",opened
+actl,https://globalnews.ca/news/7019818/alberta-carbon-trunk-line-capture-emissions-sturgeon-refinery,refinery compresses its CO2 into the trunk line; part is used for oil recovery,opened
+ieefa,https://ieefa.org/sites/default/files/2025-01/Financial%20Risks%20of%20Carbon%20Capture%20and%20Storage%20in%20Canada_December%202024.pdf,"page 13: whole-chain cost CAD 106.4 a tonne on the trunk line, 165.94 at Quest (context)",page read
+porthos_tariff,https://zoek.officielebekendmakingen.nl/blg-947442.pdf,page 4: required transport and storage tariff EUR 53 a tonne,page read
+porthos,https://www.porthosco2.nl/en/project/,gas at 35 bar on land; 2.5 Mt a year; running at the end of 2027 or in 2028,opened
+aramis,https://zoek.officielebekendmakingen.nl/blg-1041416.pdf,EUR 71.8 a tonne for the next Dutch store,page read
+china_ccs,https://www.globalccsinstitute.com/wp-content/uploads/2026/05/GSR_2025_China.pdf,"page 2: 500,000 t a year at the Ningxia coal-to-liquids plant since September 2024",page read
+qatar_ccs,https://www.qatarenergylng.qa/Sustainability/Environment,2.2 Mt a year injected,opened
+world_oxygen,https://www.indexbox.io/blog/oxygen-world-market-overview-2024-4/,"146 billion m3 of oxygen in 2024; market report, weak",opened
+siblings,../baseline_t3 ../china_t3 ../airstream_t3 ../korea_s20 ../texas_s20 ../cold_wind_t3 ../desert_t3 ../buydown_e20 ../levers/sorbent ../coverage_e20,"today's costs, storage, power, learning, 13X price, earlier mention of this idea",read
+airproducts_retrofit,https://www.airproducts.ie/-/media/files/en/continuous-improvement-and-de-bottlenecking-existing-asu-assets-via-front-end-retrofits.pdf,front-end retrofit prices,would not open
+gasworld,https://www.gasworld.com/oxygen-global-market-report/1277.article,world oxygen,would not open
+airliquide_korea,https://engineering.airliquide.com/air-liquide-engineering-construction-signs-new-contract-long-standing-customer-south-korea,Korean unit,would not open
+airliquide_gulf,https://usa.airliquide.com/air-liquide-inaugurates-new-large-modular-air-separation-unit-geismar-louisiana,Louisiana unit,would not open

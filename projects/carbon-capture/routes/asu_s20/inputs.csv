@@ -1,0 +1,70 @@
+input,place,low,mode,high,source_or_tag
+q,all,0.0,0.5,1.0,"S both ends, A centre: EPA fixed-bed method to IEAGHG amine unit"
+lr,all,0.02,0.08,0.15,N buydown_e20
+load,all,0.65,0.88,0.95,A: host running hours times load
+peak,all,0.7,0.88,0.95,A on S: 1.5 times the heated nitrogen
+rec,all,0.6,0.8,0.9,"S: 13X pilots 0.645-0.864, on 15 % gas; lower end A"
+liqloss,all,0.02,0.04,0.1,A
+om,all,0.025,0.035,0.05,"N, A"
+kwh,all,330,560,760,D on S: see energy.csv
+gj,all,1.6,2.5,5.2,"D, A: 120 C swing with 30 % recovered; high end 225 C, none recovered"
+tie,all,200000,400000,1000000,A per oxygen plant
+lat,all,150000,250000,600000,A per km
+zlife,all,3.0,5.0,8.0,"S 5 years, A range"
+mfix,all,40000,80000,200000,A a site a year
+mvar,all,1.9,2.7,8.0,N
+fee,all,0.0,5.0,25.0,A: no host has published a charge
+credit,all,0.0,0.03,0.15,N iceland_s20
+cheat,all,0.02,0.06,0.1,"A, t CO2 per GJ"
+loc,Ningxia,0.5,0.65,0.85,"N, A"
+pel,Ningxia,45.0,56.0,75.0,"N, A"
+cel,Ningxia,0.03,0.15,0.6,"A, N"
+ph,Ningxia,3.0,5.0,9.0,A
+sto,Ningxia,12.0,24.0,35.0,N china_t3 Ordos
+haul,Ningxia,0.0,0.0,0.0,none: store's line is near
+heads,Ningxia,2.0,3.0,5.0,A
+loc,Korea,0.8,0.9,1.1,"N, A"
+pel,Korea,110,128,150,"N, A"
+cel,Korea,0.15,0.35,0.45,"A, N"
+ph,Korea,6.0,9.2,13.0,A
+sto,Korea,30.0,60.0,110,N korea_s20 hub
+haul,Korea,8.0,15.0,30.0,A
+heads,Korea,1.0,1.5,3.0,A
+loc,Rotterdam,0.95,1.05,1.3,"N, A"
+pel,Rotterdam,70.0,95.0,130,"N, A"
+cel,Rotterdam,0.03,0.12,0.25,"A, N"
+ph,Rotterdam,8.0,12.0,18.0,A
+sto,Rotterdam,60.0,75.0,110,"S Porthos tariff EUR 53 before 2022, raised to dollars of 2025 A"
+haul,Rotterdam,0.0,0.0,0.0,none: store's line is near
+heads,Rotterdam,0.5,1.0,2.0,A
+loc,Texas coast,0.9,1.0,1.25,"N, A"
+pel,Texas coast,50.0,65.0,85.0,"N, A"
+cel,Texas coast,0.05,0.2,0.37,"A, N"
+ph,Texas coast,3.0,4.0,7.0,A
+sto,Texas coast,20.0,30.0,50.0,S pipeline tariff 12.72 plus N storage
+haul,Texas coast,8.0,15.0,30.0,A
+heads,Texas coast,0.5,1.0,2.0,A
+loc,Alberta,1.0,1.15,1.5,"N, A"
+pel,Alberta,45.0,60.0,90.0,"N, A"
+cel,Alberta,0.1,0.3,0.45,"A, N"
+ph,Alberta,2.0,3.0,6.0,A
+sto,Alberta,12.0,24.0,45.0,N cold_wind_t3
+haul,Alberta,0.0,0.0,0.0,none: store's line is near
+heads,Alberta,0.5,1.0,2.0,A
+loc,Qatar,0.85,1.0,1.25,"N, A"
+pel,Qatar,30.0,40.0,60.0,"N, A"
+cel,Qatar,0.2,0.38,0.45,"A, N"
+ph,Qatar,2.0,3.0,6.0,A
+sto,Qatar,12.0,24.0,35.0,N desert_t3 Gulf coast
+haul,Qatar,0.0,0.0,0.0,none: store's line is near
+heads,Qatar,2.0,3.0,5.0,A
+"today's cost C0, $",Ningxia,547,661,,"N china_t3, Ordos"
+"today's cost C0, $",Korea,859,969,,N baseline_t3
+"today's cost C0, $",Rotterdam,433,659,,"N airstream_t3, Niederaussem at German prices"
+"today's cost C0, $",Texas coast,555,623,,N baseline_t3
+"today's cost C0, $",Alberta,552,873,,N baseline_t3
+"today's cost C0, $",Qatar,291,549,,N baseline_t3
+chance that water or nitrogen needs a further step,all,,0.25,,A
+chance of host closing at half life,all,,0.06,,A
+chance never: peak gas behaves and second stage reaches grade,all,,0.3,,A
+chance never: hosts accept it at a modest charge,all,,0.35,,A

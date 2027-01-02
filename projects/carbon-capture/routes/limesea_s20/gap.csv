@@ -1,0 +1,37 @@
+case,risk_added_40000_draws,usd_per_net_t,added
+IS,if it works,380.0,
+IS,+ uptake per mole,366.0,-14.0
+IS,+ carbonate precipitated or lime sunk,391.0,25.0
+IS,+ uptake not credited,489.0,98.0
+IS,+ slower uptake,516.0,28.0
+IS,+ ship and spreading rate,483.0,-34.0
+IS,+ output below design,499.0,16.0
+IS,+ plant cost and upkeep,564.0,65.0
+IS,"+ power, fuel and stone",588.0,24.0
+IS,+ CO2 store and capture,600.0,11.0
+IS,+ staff and measuring,611.0,12.0
+IS,"+ closure by order, 2 % a year",651.0,40.0
+QC,if it works,334.0,
+QC,+ uptake per mole,355.0,20.0
+QC,+ carbonate precipitated or lime sunk,377.0,22.0
+QC,+ uptake not credited,460.0,84.0
+QC,+ slower uptake,484.0,23.0
+QC,+ ship and spreading rate,457.0,-27.0
+QC,+ output below design,474.0,17.0
+QC,+ plant cost and upkeep,536.0,63.0
+QC,"+ power, fuel and stone",555.0,19.0
+QC,+ CO2 store and capture,583.0,28.0
+QC,+ staff and measuring,594.0,10.0
+QC,"+ closure by order, 2 % a year",635.0,41.0
+K60,if it works,558.0,
+K60,+ uptake per mole,615.0,57.0
+K60,+ carbonate precipitated or lime sunk,681.0,66.0
+K60,+ uptake not credited,991.0,310.0
+K60,+ slower uptake,1100,110.0
+K60,+ ship and spreading rate,989.0,-110.0
+K60,+ output below design,1010,21.0
+K60,+ plant cost and upkeep,1060,54.0
+K60,"+ power, fuel and stone",1010,-57.0
+K60,+ CO2 store and capture,1020,13.0
+K60,+ staff and measuring,1040,17.0
+K60,"+ closure by order, 2 % a year",1070,37.0

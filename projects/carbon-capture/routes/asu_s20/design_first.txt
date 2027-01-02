@@ -1,0 +1,25 @@
+DESIGN, WRITTEN BEFORE COMPUTING (2 January 2027)
+
+Host: a large cryogenic oxygen plant. It already compresses ordinary air to 5-9 bar and takes out all
+its water and CO2 on alumina and 13X zeolite, then drives both off with warm waste nitrogen and vents them.
+
+1. Host beds are NOT changed. Nitrogen runs against the air direction, so CO2 (held on the zeolite at the
+   clean end side) leaves before the water and the peak gas is nearly dry. A valve sends only that peak
+   (about 1.5 times the heated gas) to us; the rest is vented as now.
+2. Booster fan and water cooler.
+3. Second stage: one new 13X bed set per oxygen plant. It works on a gas more than thirty times richer than air.
+   Release: short vacuum to remove nitrogen, hot recirculated CO2, final vacuum (cycle of US11654393B2).
+4. Liquefier with nitrogen removal: pipeline rules ask at least 97 % CO2 and under 0.5 % nitrogen.
+5. Pump into a neighbour's CO2 line, or truck where the stream is too small for a line.
+
+Not chosen, and why: vacuum or hot CO2 in the host's own beds (they may not be rated for vacuum, and a
+fault stops the complex); closed-loop heating alone (hot zeolite still holds CO2 at 1 bar); steam (ruins
+13X); compressing the vent gas as it is (about 0.3 % CO2).
+
+Places, chosen for storage near by: Ningxia (6 units seen running; 12 planned as variant), Gwangyang or Pohang (2 large
+units a site), Rotterdam (1 unit), Port Neches, Texas (1), Sturgeon refinery, Alberta (1), Pearl, Qatar (8).
+
+Retrofit price: a range between two published cost methods, not one figure. Low: EPA's cost method for
+fixed adsorber beds, sized here. High: a whole amine capture unit of the same CO2 output (IEAGHG).
+Central: the geometric mean of the two. Stable state: after 32 retrofitted oxygen plants.
+Target: 20 % of C0 in each place. Design budget in Texas: $125.

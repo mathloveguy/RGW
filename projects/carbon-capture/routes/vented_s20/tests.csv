@@ -1,0 +1,57 @@
+place,case,steady_expected,ratio,within_20pct
+Ras Laffan,"base, first 40,000 draws",803,1.46,no
+Ras Laffan,all vent gas is spare,445,0.81,no
+Ras Laffan,every stored tonne counted as air removal,589,1.07,no
+Ras Laffan,vents hold 90 % CO2,627,1.14,no
+Ras Laffan,vents hold 50 % CO2,993,1.81,no
+Ras Laffan,no early closure,740,1.35,no
+Ras Laffan,gathering free,485,0.883,no
+Ras Laffan,all equipment free,233,0.424,no
+Ras Laffan,host fee $25,828,1.51,no
+Ras Laffan,transport and storage free,764,1.39,no
+Ras Laffan,stacked: all gas spare,445,0.81,no
+Ras Laffan,"stacked: + 90 % CO2, 95 % gathered",292,0.531,no
+Ras Laffan,"stacked: + no closure, fee, acid or credit loss",230,0.419,no
+Ras Laffan,stacked: + store next door at the Ras Laffan price,230,0.419,no
+Ras Laffan,stacked: + gathering at its low price,172,0.314,no
+Jebel Ali,"base, first 40,000 draws",716,1.3,no
+Jebel Ali,all vent gas is spare,434,0.79,no
+Jebel Ali,every stored tonne counted as air removal,525,0.957,no
+Jebel Ali,vents hold 90 % CO2,570,1.04,no
+Jebel Ali,vents hold 50 % CO2,874,1.59,no
+Jebel Ali,no early closure,659,1.2,no
+Jebel Ali,gathering free,316,0.575,no
+Jebel Ali,all equipment free,199,0.363,no
+Jebel Ali,host fee $25,741,1.35,no
+Jebel Ali,transport and storage free,622,1.13,no
+Jebel Ali,stacked: all gas spare,434,0.79,no
+Jebel Ali,"stacked: + 90 % CO2, 95 % gathered",304,0.553,no
+Jebel Ali,"stacked: + no closure, fee, acid or credit loss",242,0.441,no
+Jebel Ali,stacked: + store next door at the Ras Laffan price,196,0.357,no
+Jebel Ali,stacked: + gathering at its low price,124,0.226,no
+Ras Al Khair,"base, first 40,000 draws",580,1.06,no
+Ras Al Khair,all vent gas is spare,353,0.642,no
+Ras Al Khair,every stored tonne counted as air removal,418,0.762,no
+Ras Al Khair,vents hold 90 % CO2,441,0.803,no
+Ras Al Khair,vents hold 50 % CO2,739,1.35,no
+Ras Al Khair,no early closure,541,0.985,no
+Ras Al Khair,gathering free,367,0.668,no
+Ras Al Khair,all equipment free,224,0.408,no
+Ras Al Khair,host fee $25,607,1.1,no
+Ras Al Khair,transport and storage free,511,0.931,no
+Ras Al Khair,stacked: all gas spare,353,0.642,no
+Ras Al Khair,"stacked: + 90 % CO2, 95 % gathered",237,0.432,no
+Ras Al Khair,"stacked: + no closure, fee, acid or credit loss",187,0.341,no
+Ras Al Khair,stacked: + store next door at the Ras Laffan price,166,0.301,no
+Ras Al Khair,stacked: + gathering at its low price,128,0.233,no
+Ras Laffan with Pearl,all vent gas is spare,420,0.764,no
+Ras Laffan with Pearl,all equipment free,190,0.346,no
+Ras Laffan with Pearl,all vent gas spare and every stored tonne counted,383,0.698,no
+Louisiana,"base, first 40,000 draws",899,1.44,no
+Louisiana,"if the host nitrogen leaves near 1 bar: 265-900 kWh, mode 400 (A)",519,0.834,no
+Louisiana,nitrogen compressed from 1 bar anyway,459,0.737,no
+Louisiana,nitrogen would arrive at 6 bar,13200,21.2,no
+Louisiana,change costs $1M,652,1.05,no
+Louisiana,equipment free,560,0.899,no
+Louisiana,"equipment and staff free, low power",181,0.291,no
+Louisiana,"the same, no fixed monitoring or host fee",95.1,0.153,yes

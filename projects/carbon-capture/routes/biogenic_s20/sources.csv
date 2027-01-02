@@ -1,0 +1,22 @@
+key,url,what_was_read,date_opened,status
+kern2025,https://repository.tudelft.nl/file/File_b7e9c73e-a192-46b1-a108-a7af523df54a?preview=1,"Table 1 (assumptions, 5 % discount rate, no heat sales in the base case), Table 2 (cost per tonne of biochar by region, min/median), text on energy crops as feed",2027-01-02,opened (text extracted from the PDF)
+isometric_soil,https://registry.isometric.com/module/biochar-storage-soil-environments,"1,000-year option: random reflectance at or above 2 %, at least 500 readings, H/Corg at most 0.5, reactive carbon excluded",2027-01-02,opened in part (first 100000 of 131789 characters)
+isometric_mine,https://registry.isometric.com/module/biomass-storage-subsurface-mines/1.0,"at least 150 m deep, no groundwater, incubation tests of six months or more extrapolated, 20 years of monitoring",2027-01-02,opened in part
+yao_science,https://par.nsf.gov/servlets/purl/10545037,"perspective on Zeng et al.: a 3,775-year-old log in clay, carbon loss estimated at up to 5 %; wood about 50 % carbon",2027-01-02,opened
+hallstatt_slides,https://boku.ac.at/fileadmin/data/H03000/H89000/H89100/dokumente/Grabner_literaturliste/Grabner-2005-Eurodendro.pdf,"Bronze Age mine timbers dated 1526-1245 BC; no figure for mass lost",2027-01-02,opened (slides)
+hallstatt_ftir,https://doi.org/10.1007/s00226-016-0830-4,"chemistry of the same wood after salt storage",2027-01-02,not opened (login redirect)
+chalmers539347,https://research.chalmers.se/en/publication/539347,"pulp mill capture with compression: 41 EUR a tonne captured (partial), 56 (full)",2027-01-02,opened (abstract page)
+co280,https://decarbonfuse.com/posts/pulp-mills-just-unlocked-negative-emissions-at-scale,"announced Gulf Coast pulp-mill project, 3.7 Mt sold",2027-01-02,search excerpt only
+hub_e20,../hub_e20/options.csv,expected and median cost and tonnes of running fermentation plants,2027-01-02,sibling note
+korea_s20,../korea_s20/README.md,storage and transport in Korea,2027-01-02,sibling note
+cold_wind_t3,../cold_wind_t3/README.md,Northern Lights price without the capital grant (dated later finding),2027-01-02,sibling note
+replication_biomass,../replication/biomass/README.md,residue collection haul burial methane and baseline inputs; Woolf 1000-year share for char,2027-01-02,sibling note
+baseline_t3,../baseline_t3/common_c0.csv,current machine cost by place,2027-01-02,sibling note
+not_opened,https://pub.norden.org/temanord2026-531/5-wood-raw-material-prices.html,Nordic wood prices,2027-01-02,refused (403); no residue price document was opened for any country
+not_opened_rsc,https://pubs.rsc.org/br/content/getauthorversionpdf/D0EE01107J,US pulp-mill capture study,2027-01-02,refused (403)
+ieaghg2016,https://publications.ieaghg.org/technicalreports/2016-10%20Techno-Economic%20Evaluation%20of%20Retrofitting%20ccs%20in%20a%20market%20pulp%20mill%20and%20an%20integrated%20pulp%20and%20board%20mill.pdf,"PDF page 20 (8 % rate, euro of 4Q 2015, 10 EUR transport and storage), page 28 Tables 17-18 (62-65 EUR avoided for large streams at a pulp mill, 82-88 at an integrated mill, scenario 1 without credits), page 29 (steam)",2027-01-02,opened by the checking session
+chalmers544752,https://research.chalmers.se/publication/544752/file/544752_Fulltext.pdf,"report page 21: 35.8 EUR a tonne captured and conditioned at the Skutskar mill, 0.99 Mt a year, power 50 EUR/MWh, mature cost factors; page iv: optimistic for near-term plants",2027-01-02,opened by the checking session
+rfa_plants,https://ethanolrfa.org/resources/ethanol-biorefinery-locations,"four Texas plants: 120, 130, 130 and 45 million gallons a year; none in Louisiana",2027-01-02,opened by the checking session
+cfa_map,https://www.canadianfuels.ca/wp-content/uploads/2025/12/6934_FUEL_Biofuels-Maps-Canada-2025Nov_Eng_final.pdf,"one Alberta ethanol plant: Permolex, Red Deer, 45 million litres a year",2027-01-02,opened by the checking session
+hereford_ccs,https://carbonstorage.io/facilities/hereford-ccs,"Hereford capture in development, 350,000 t a year, permit application filed",2027-01-02,opened by the checking session (a directory)
+moorim_brochure,https://ippta.co/wp-content/uploads/2020/12/Moorim-PP-Introduction.pdf,"the one and only integrated pulp and paper mill in Korea; 450,000 t pulp, 520,000 t paper",2027-01-02,opened by the checking session

@@ -1,0 +1,7 @@
+case,design,C0,target20,floor,b_if_works,b_wait_not_charged,c_steady_expected,d_with_road,first_plant_expected,b_pct,c_pct,d_pct,kiln_CO2_stored_per_net_t_b,kiln_CO2_stored_per_credited_t_c,net_t_per_t_lime_undiscounted_b,net_t_per_t_lime_b,credited_t_per_t_lime_c,net_t_per_y_b,credited_t_per_y_c,pct_draws_without_net_removal
+IS,"Iceland: electric kiln, basalt store, lime carried to waters west of Ireland",919.0,184.0,84.8,380.0,325.0,651.0,697.0,926.0,41.4,70.9,75.8,1.28,1.68,0.665,0.569,0.434,316000,147000,0.0
+QC,"Quebec: electric kiln at a tidewater quarry, CO2 shipped to a store not yet found",1010.0,202.0,105.0,334.0,290.0,635.0,711.0,918.0,33.1,62.9,70.4,0.985,1.39,0.853,0.741,0.524,405000,178000,0.0
+K60,"Korea: idle cement kilns refitted for oxygen firing, store at $60 (none exists)",969.0,194.0,141.0,558.0,450.0,1070,1150,1340,57.5,111.0,118.0,2.33,3.93,0.58,0.468,0.277,551000,189000,0.308
+ISL,"Iceland: same, lime released at Iceland",919.0,184.0,82.7,822.0,671.0,1110,1190,1590,89.5,121.0,130.0,2.86,2.93,0.313,0.255,0.248,148000,84300,0.318
+K110,"Korea: same, store at $110",969.0,194.0,179.0,674.0,544.0,1300,1380,1570,69.6,135.0,142.0,2.33,3.93,0.58,0.468,0.277,551000,189000,0.308
+NO,"Norway, for reconciling only: gas-fired oxygen kiln, store at $80",799.0,160.0,136.0,381.0,330.0,666.0,702.0,923.0,47.7,83.3,87.8,1.27,1.79,0.842,0.73,0.516,400000,176000,0.0

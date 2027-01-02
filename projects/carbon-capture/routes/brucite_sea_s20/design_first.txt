@@ -1,0 +1,26 @@
+Written before the script, 2 January 2027. Known beforehand from the idea stage (rough sums): if it
+works $152, expected $270 a net tonne, and a break-even ore price of about $78 delivered in Korea.
+
+Design. Natural brucite (Mg(OH)2) ore is mined, sorted, shipped in bulk, ground to a median of about
+5 micrometres, slurried and fed into the cooling-water outfalls of coastal power stations. The sea is
+the contactor and the store. No fan, sorbent, heat, pure CO2, compressor or well.
+Size: 300,000 t of ore a year over eight average Korean station outfalls, one shared monitoring programme.
+ KR  Korea: ore from Liaoning, China, across the Yellow Sea.
+ NS  Nova Scotia / Quebec: ore imported; the local Wakefield marble is checked as a source.
+ NO  Norway: a concentrate from Granasen, near tidewater at Mosjoen; grade not found.
+Variant, all places: the ore is lightly fired to magnesia, which dissolves like the Halifax feed.
+
+Budget by line that 20 % of today's cost allows, $ per net tonne:
+ line                          KR (194)  NS (202)  NO (160)
+ ore at the mine port             70        60        60
+ sea freight, unloading, truck    25        50        15
+ grinding                         18        12        12
+ dosing plant with upkeep         17        17        17
+ staff and overhead               22        22        22
+ measuring, registry, permits     27        26        24
+ reserve for shortfall            15        15        10
+
+Share dissolved is modelled, not assumed: loss k (per day) against settling w/h, then a part of what
+reaches the bed. Risks carried in (c): k, settling, bed return, uptake per mole, carbonate
+precipitated, credit, ore grade, ore price, effect of large buying on the price, freight, grinding,
+power, plant, staff, monitoring, outages, station closure, emissions.

@@ -1,0 +1,6 @@
+situation,place,class,current_cost_usd_per_net_t,target20_usd_per_net_t,design,plants_before_stable,floor,steady_if_works,steady_expected,expected_with_road,chance_never_stable,first_plant_expected,ratio_floor,ratio_steady_works,ratio_steady_expected,ratio_with_road,meets_steady_expected,meets_with_road,net_t_per_year,main_limit
+Ras Laffan,"Ras Laffan A and B, Qatar",A,549,110,"spare vent gas of flash distillers, liquefied",16 sites,66.4,422,802,988,0.55,1450,0.121,0.768,1.46,1.8,no,no,1600,equipment capital
+Jebel Ali,"Jebel Ali, Dubai",A,549,110,"spare vent gas of flash distillers, liquefied",16 sites,71.7,362,716,916,0.55,1390,0.131,0.66,1.3,1.67,no,no,6600,equipment capital
+Ras Al Khair,"Ras Al Khair, Saudi Arabia",A,549,110,"spare vent gas of flash distillers, liquefied",16 sites,60.7,311,580,700,0.55,995,0.111,0.567,1.06,1.27,no,no,2300,equipment capital
+Ras Laffan with Pearl,"Ras Laffan A and B with Pearl, Qatar",A,549,110,"spare vent gas of flash distillers, liquefied, with the oxygen plants' peak gas",16 sites and 32 oxygen plants,73.4,304,470,566,0.55,822,0.134,0.553,0.855,1.03,no,no,10000,equipment capital
+Louisiana,"Blue Point, Ascension Parish, Louisiana",A,623,125,"purifier swept by nitrogen compressed anyway, peak to the ammonia plant's CO2 wash",16 sites,111,412,898,1050,0.55,1420,0.179,0.662,1.44,1.68,no,no,930,equipment capital

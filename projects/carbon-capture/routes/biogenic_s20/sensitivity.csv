@@ -1,0 +1,13 @@
+case,c_usd_per_net_t
+"mine Texas, base",150
+"mine Texas, share of sites that fail 0.00",122
+"mine Texas, share of sites that fail 0.30",289
+"mine Texas, share of sites that fail 0.50",8046
+"mine Texas, residue cost doubled",194
+"mine Korea, residue cost doubled",302
+"mine Texas, half of lost carbon as methane",194
+"char Korea, East Asia median with energy crops",319
+"pulp Alberta, capture as first priced",144
+"pulp Korea hub, capture as first priced",169
+"pulp Korea hub, as a mill without a paper plant",182
+"pulp Alberta, mill short of steam (integrated-mill capture cost)",189

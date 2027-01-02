@@ -1,0 +1,12 @@
+key,url,what_was_read,date_opened,status
+iceland_s20,../iceland_s20,"plant, prices, risks, sources of the base design",2027-01-02,sibling note
+texas_s20,../texas_s20,"factory-goods factor 0.648 / 0.825 / 1.02 and 0.30 chance of no saving (judged there)",2027-01-02,sibling note
+longdong,https://www.globalccsinstitute.com/wp-content/uploads/2026/09/CCS-Facility-Profile-Huaneng-Longdong-Energy-Base-CCS-GCCSI.pdf,"page 2: 1.5 Mt/y post-combustion capture, capital reported about 800-1100 million yuan (USD 120-160 million); scope not stated",2027-01-02,opened
+keith2018,https://www.jefftk.com/keith2018.pdf,"Table 3 p.1589: air contactor direct field cost 132.8 M$ (nth plant) of 510.1; project 779.5 M$; 0.98 Mt/y; 2016 dollars. p.1583: Brentwood cooling-tower packing, SPX construction",2027-01-02,opened
+farm_fan,https://hvacdirect.com/triangle-fans-54-6-blade-pfg-series-belt-drive-agricultural-exhaust-fan-1-hp-230v-1-phase-totally-enclosed-motor.html,"54 inch farm exhaust fan 23,214 cfm max, 1624.64 USD sale price; shutter from 771.49; static pressure not stated",2027-01-02,opened
+pad,https://www.zoro.com/zoro-select-evaporative-cooling-pad-kraft-paper-60-in-h-x-12-in-w-x-6-in-d-5-pk-4kca5/i/G1328844,"kraft evaporative pad 60x12x6 in, 39 USD each",2027-01-02,opened
+indiamart_tower,https://m.indiamart.com/mkcoolingsystems/cooling-tower.html,"FRP cooling towers listed at INR 135,000 (250 TR) and 350,000 (500 TR); no air flow given; not used in any figure",2027-01-02,opened
+iceland_fta,https://island.is/en/o/skatturinn/free-trade-agreements,"search summary: no Icelandic duty on Chinese industrial goods; page refused access (403); not used to lower any figure",2027-01-02,could_not_open (403); search summary only
+solvent_search,https://www.osti.gov/pages/servlets/purl/3013107,"amino-acid crossflow absorber paper; PDF text not read; no measured solvent loss for sarcosinate in air capture found by search",2027-01-02,could_not_read
+glycine,https://www.guidechem.com/price/en/56-40-6.html,"checker: industrial glycine 12,500 CNY/t (31 Dec 2026), three-month average 15,108; domestic China",2027-01-02,opened
+kiani2024,https://doi.org/10.1002/ghg.2302,"checker: amino-acid salts degrade faster than MEA at 120-150 C, resist oxidation better; proline and sarcosine preferred; no rates read",2027-01-02,search summary only

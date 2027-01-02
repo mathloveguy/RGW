@@ -1,0 +1,19 @@
+DESIGN, WRITTEN BEFORE COMPUTING (2 January 2027)
+
+Case A, Ras Laffan. Host: flash desalination distillers run with a scale inhibitor, not acid. Their vents carry the
+CO2 set free from seawater bicarbonate. Gather the gas after the plant's own vacuum system, where it is at about
+1 bar; cool, compress, dry and liquefy it with rejection of air; pump it into the neighbour's CO2 injection line.
+Only the gas the plant does not already use to harden its water is counted. Ras Laffan A and B only: eight distillers;
+the multiple-effect plant C is left out (its release is lower and a review says recovery does not suit it).
+A tonne counts only if the discharged brine takes it back from the air within ten years.
+A+: the same with the peak gas of the eight oxygen plants of Pearl (model of asu_s20), one liquefier, one line,
+one crew, one monitoring programme.
+Variants of place: Jebel Ali, Dubai (largest flash site found, no store found); Ras Al Khair, Saudi Arabia (by truck
+to the planned Jubail hub).
+
+Case B, Louisiana. Host: the oxygen plant of a low-carbon ammonia plant. Nitrogen that is compressed for ammonia
+anyway first passes the warm zeolite bed; only the CO2-rich peak (1.5 times the heated gas, as asu_s20) is sent ahead
+of the ammonia plant's CO2 wash, whose CO2 goes to a well. No second bed, no vacuum, no liquefier.
+
+Expectation noted before computing: the ideation stage guessed (c) $137 for A, $104 for A+ and $155 for B, without
+subtracting gas already used, air in the vents, or fixed costs of small streams. These are expected to rise.

@@ -1,5 +1,7 @@
 # Do the 20 % campaign's cited figures match their sources? (batches A and B)
 
+> **Later finding (2 January 2027, revision check):** the $153-201 and the pass conditions given further down are superseded by the revised [new-mine](../../newmine_s20/README.md) and [mine](../../mineral_s20/README.md) notes. Dumont designed in is $153-241 against $202 at an assumed 2 % brucite (winter now a range, cold factor 0.60-0.50; lowest gain 3.2 t of CO2 a hectare, not 3.7). It passes on every sourced share (40-55 %) at a gain of 15 t; at 3.2 t it passes by $1-10 in the shorter winter and misses by $28-39 in the longer. The derived quarter is a separate case. Brucite of 3-10 % is derivable from one pilot sample, not a deposit average. The retrofit is $166-262. No existing mine passes. The checker's wording: it passes in part, hanging on an unmeasured gain.
+
 2 January 2027. AI audit by two fresh sessions, one per batch, followed by AI adjudication. Desk work: nothing measured, nobody contacted, no expert review. It asks whether a cited figure is on the cited page with the same meaning, and does not test whether the source, model or assumption is right.
 
 **Result.** Of 70 figures, 52 match. Two differ, one carries another meaning, five are not on the cited page and nine would not open. One finding of another meaning was withdrawn on adjudication. No machine result changes. The one place where the reading changes is Dumont with carbonation designed into a mine that is not built, and it rests on a brucite grade that nobody has published.

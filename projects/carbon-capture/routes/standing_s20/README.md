@@ -3,6 +3,8 @@
 > **Later finding (2 January 2027):** of the four cases listed as under 20 % if they work, ground slag at Dangjin used $168 (17 %); a later check replaced it with $257 (26 %) ([Korea 20 % note](../korea_s20/README.md)). The count of cases passing on the target figure is not affected.
 >
 > **Later finding (2 January 2027):** $113 (14%) built only the best quarter of sites, with no crediting margin, burial, weather or closures; fine rock is $330 (41%) at 1 Mt a year, $640 (80%) on one coast, no pass; surf sand's $143 was built the same way, not recomputed ([sea-rock note, checked](../searock_s20/README.md)).
+>
+> **Later finding (2 January 2027):** the Dumont tilled figures here ($199; 160-259) are superseded. The same retrofit is $166-262 against $202 on the shares that sources state (40-55 %) and two winter lengths, and $206-333 on a derived share of a quarter. The quarter reading behind $199 now gives $206 at the same gain, over the target. It passes in part, hanging on an unmeasured gain and an assumed 2 % brucite ([mine note](../mineral_s20/README.md), [new-mine note](../newmine_s20/README.md)).
 
 AI model results from desk work. Nothing was measured, nobody was contacted, and no expert has reviewed this.
 

@@ -1,0 +1,26 @@
+input,if_it_works,low,mode,high,what,tag,basis
+mgo,0.6,0.535,0.6,0.651,MgO share of ore,S,"eight samples on a supplier page, 53.54-65.13 %; mode judged"
+active,0.97,0.88,0.95,1,share of MgO that is brucite,A,rest in silicate or dolomite
+k,0.236,0.032,0.12,0.4,"dissolution, per day",D on M,12 % and 61 % in 4 days (Frontiers 2025) give 0.032 and 0.236; top: 1e-8 mol/m2/s at 7.3 m2/g gives 0.37
+w,0.5,0.36,1.7,15,"settling, m per day","D, A",Stokes at 2.5 and 5.5 micrometres gives 0.36 and 1.7; top is clumped grains [A]
+h,15,8,15,30,"water depth, m",A,coastal plume
+bed,0.6,0.05,0.4,0.8,share of settled grains whose alkalinity still reaches the surface water,A,no measurement found
+eta,0.8,0.6,0.75,0.87,mol CO2 per mol alkalinity,"S, U","models: 0.79 shallow, 0.66 offshore North Sea; 0.6-0.8 near coasts; Halifax registry implies 0.82-0.90"
+wait,1.5,0.5,1.5,4,"mean wait for uptake, years, charged at 7.5 %","D, A",models level off after 3-4 years; range as in limesea_s20
+precip,1,0.85,0.98,1,alkalinity kept after carbonate forms,A,runaway precipitation seen in beakers at high dose
+credit,1,0.72,0.9,1,share credited,"N, A","searock_s20 mean 0.78 for sea bed; outfall measured at the pipe, so higher"
+buy,1,1,1.15,1.8,price effect of buying 0.3 Mt a year,A,market once put under 0.1 Mt a year; Kuldur alone mines about 0.5
+kwh,50,45,65,120,"grinding, kWh per t","S, A","wet-media tests on brucite: 50 kWh gives 3.1 micrometres, 100 gives 2.2 (patent table); plant losses and drying judged"
+mill,6,5,8,16,"mill capital, upkeep and staff, $ per t",A,
+plant,4000000,3000000,5000000,10000000,"dosing plant per outfall, $",A on N,"Halifax 1.2M at 10,000 t, scaled"
+crew,8,6,9,14,people per outfall,A on N,"Halifax: six for 10,000 t"
+mon,6000000,5000000,8000000,15000000,"monitoring, $ a year, eight sites",A on N,Halifax rebuild about 1.0M a site alone
+host,1600000,1000000,2000000,5000000,"host fee, permits, $ a year",A,
+out,0.95,0.7,0.88,0.97,share of planned ore dosed,A,"station outages, weather, limits on suspended matter"
+co2,0.027,0.025,0.04,0.07,"mining, truck, ship, t CO2 per t, without grinding","S, A",mining 0.009 from the operator; rest judged
+KR price,50,50,80,180,$ per t of ore,"S, U, A",see README
+KR freight,22,15,25,45,$ per t of ore,A,see README
+NS price,50,50,80,180,$ per t of ore,"S, U, A",see README
+NS freight,60,45,65,100,$ per t of ore,A,see README
+NO price,70,60,110,220,$ per t of ore,"S, U, A",see README
+NO freight,8,6,10,20,$ per t of ore,A,see README

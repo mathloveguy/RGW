@@ -1,0 +1,16 @@
+quantity,value,tag
+"air moved per t/y captured (45 % taken), m3/s",0.092,D
+"farm fan with shutter, $",2396,S
+"t/y captured per farm fan (half of free air, 90 % of hours, 50 % taken)",59.6,D on A
+"farm fan and shutter, $ per t/y",40.2,D
+"cooling-tower air contactor, Keith 2018 nth plant, $ per t/y in 2025 money",277,"D on S, A"
+"kraft paper pad, $ per m3",551,D on S
+"Texas contactor with barn fans and plastic fill, installed $ per t/y (central)",130.0,A
+"Texas saving against the design's contactor, $ per net t",13.2,D on A
+Texas if it works with that saving (texas_s20 186),173,D on A
+Texas expected with that saving (texas_s20 258),245,D on A
+"Longdong reported capital, 1.5 Mt/y, M$ (low end)",120,S
+"Longdong reported capital, M$ (high end)",160,S
+"IEAGHG capture and compressor at 1.5 Mt/y, M$ before owner costs",195,D on S
+"Longdong / IEAGHG, low (against IEAGHG with owner costs)",0.431,D on S
+"Longdong / IEAGHG, high (against IEAGHG equipment only)",0.821,D on S

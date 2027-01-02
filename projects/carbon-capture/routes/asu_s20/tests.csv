@@ -1,0 +1,163 @@
+place,case,steady_expected_or_factor,ratio,within_20pct
+Ningxia,"base, first 40,000 draws",377,0.57,no
+Ningxia,retrofit at the EPA price,353,0.535,no
+Ningxia,retrofit at the amine-unit price,408,0.618,no
+Ningxia,no learning,436,0.659,no
+Ningxia,no water or nitrogen trouble,365,0.552,no
+Ningxia,host fee zero,360,0.545,no
+Ningxia,host fee $25,402,0.608,no
+Ningxia,transport and storage free,337,0.51,no
+Ningxia,carbon-free power,302,0.457,no
+Ningxia,peak cut and recovery at their best,322,0.488,no
+Ningxia,staff and fixed monitoring free,346,0.523,no
+Ningxia,all equipment free,207,0.313,no
+Ningxia,site with 1 oxygen plants of this size,695,1.05,no
+Ningxia,site with 2 oxygen plants of this size,514,0.777,no
+Ningxia,site with 4 oxygen plants of this size,414,0.626,no
+Ningxia,site with 8 oxygen plants of this size,357,0.539,no
+Ningxia,site with 12 oxygen plants of this size,334,0.506,no
+Ningxia,site with 16 oxygen plants of this size,322,0.487,no
+Ningxia,no liquefier: host's own CO2 compressor takes the raw gas free of charge,309,0.467,no
+Ningxia,stacked: + best recovery,322,0.488,no
+Ningxia,"stacked: + no water or nitrogen trouble, no closures",310,0.469,no
+Ningxia,stacked: + EPA retrofit price,294,0.445,no
+Ningxia,"stacked: + no host fee, full credit",261,0.394,no
+Ningxia,stacked: + carbon-free power,211,0.319,no
+Ningxia,stacked: + half the heat,172,0.26,no
+Ningxia,stacked: + no liquefier,146,0.221,no
+Ningxia,stacked: + 12 oxygen plants on the site,133,0.202,no
+Korea,"base, first 40,000 draws",769,0.794,no
+Korea,retrofit at the EPA price,711,0.734,no
+Korea,retrofit at the amine-unit price,862,0.889,no
+Korea,no learning,880,0.908,no
+Korea,no water or nitrogen trouble,744,0.768,no
+Korea,host fee zero,752,0.776,no
+Korea,host fee $25,796,0.821,no
+Korea,transport and storage free,621,0.64,no
+Korea,carbon-free power,584,0.603,no
+Korea,peak cut and recovery at their best,671,0.693,no
+Korea,staff and fixed monitoring free,651,0.671,no
+Korea,all equipment free,508,0.525,no
+Korea,site with 1 oxygen plants of this size,928,0.958,no
+Korea,site with 2 oxygen plants of this size,769,0.794,no
+Korea,site with 4 oxygen plants of this size,677,0.699,no
+Korea,site with 8 oxygen plants of this size,621,0.641,no
+Korea,site with 12 oxygen plants of this size,597,0.616,no
+Korea,site with 16 oxygen plants of this size,584,0.602,no
+Korea,no liquefier: host's own CO2 compressor takes the raw gas free of charge,614,0.634,no
+Korea,stacked: + best recovery,671,0.693,no
+Korea,"stacked: + no water or nitrogen trouble, no closures",646,0.667,no
+Korea,stacked: + EPA retrofit price,606,0.625,no
+Korea,"stacked: + no host fee, full credit",553,0.571,no
+Korea,stacked: + carbon-free power,425,0.438,no
+Korea,stacked: + half the heat,350,0.361,no
+Korea,stacked: + no liquefier,296,0.306,no
+Korea,stacked: + 12 oxygen plants on the site,250,0.258,no
+Rotterdam,"base, first 40,000 draws",943,1.43,no
+Rotterdam,retrofit at the EPA price,861,1.31,no
+Rotterdam,retrofit at the amine-unit price,1090,1.65,no
+Rotterdam,no learning,1090,1.65,no
+Rotterdam,no water or nitrogen trouble,921,1.4,no
+Rotterdam,host fee zero,928,1.41,no
+Rotterdam,host fee $25,966,1.47,no
+Rotterdam,transport and storage free,822,1.25,no
+Rotterdam,carbon-free power,848,1.29,no
+Rotterdam,peak cut and recovery at their best,785,1.19,no
+Rotterdam,staff and fixed monitoring free,728,1.1,no
+Rotterdam,all equipment free,529,0.803,no
+Rotterdam,site with 1 oxygen plants of this size,943,1.43,no
+Rotterdam,site with 2 oxygen plants of this size,752,1.14,no
+Rotterdam,site with 4 oxygen plants of this size,642,0.974,no
+Rotterdam,site with 8 oxygen plants of this size,576,0.874,no
+Rotterdam,site with 12 oxygen plants of this size,549,0.833,no
+Rotterdam,site with 16 oxygen plants of this size,533,0.809,no
+Rotterdam,no liquefier: host's own CO2 compressor takes the raw gas free of charge,797,1.21,no
+Rotterdam,stacked: + best recovery,785,1.19,no
+Rotterdam,"stacked: + no water or nitrogen trouble, no closures",761,1.15,no
+Rotterdam,stacked: + EPA retrofit price,703,1.07,no
+Rotterdam,"stacked: + no host fee, full credit",647,0.982,no
+Rotterdam,stacked: + carbon-free power,584,0.886,no
+Rotterdam,stacked: + half the heat,482,0.731,no
+Rotterdam,stacked: + no liquefier,413,0.626,no
+Rotterdam,stacked: + 12 oxygen plants on the site,261,0.396,no
+Texas coast,"base, first 40,000 draws",990,1.59,no
+Texas coast,retrofit at the EPA price,895,1.44,no
+Texas coast,retrofit at the amine-unit price,1150,1.85,no
+Texas coast,no learning,1150,1.85,no
+Texas coast,no water or nitrogen trouble,963,1.55,no
+Texas coast,host fee zero,974,1.56,no
+Texas coast,host fee $25,1010,1.63,no
+Texas coast,transport and storage free,909,1.46,no
+Texas coast,carbon-free power,834,1.34,no
+Texas coast,peak cut and recovery at their best,795,1.28,no
+Texas coast,staff and fixed monitoring free,610,0.979,no
+Texas coast,all equipment free,593,0.952,no
+Texas coast,site with 1 oxygen plants of this size,990,1.59,no
+Texas coast,site with 2 oxygen plants of this size,751,1.21,no
+Texas coast,site with 4 oxygen plants of this size,616,0.988,no
+Texas coast,site with 8 oxygen plants of this size,535,0.859,no
+Texas coast,site with 12 oxygen plants of this size,503,0.807,no
+Texas coast,site with 16 oxygen plants of this size,484,0.777,no
+Texas coast,no liquefier: host's own CO2 compressor takes the raw gas free of charge,819,1.31,no
+Texas coast,stacked: + best recovery,795,1.28,no
+Texas coast,"stacked: + no water or nitrogen trouble, no closures",769,1.23,no
+Texas coast,stacked: + EPA retrofit price,703,1.13,no
+Texas coast,"stacked: + no host fee, full credit",646,1.04,no
+Texas coast,stacked: + carbon-free power,548,0.88,no
+Texas coast,stacked: + half the heat,468,0.751,no
+Texas coast,stacked: + no liquefier,400,0.642,no
+Texas coast,stacked: + 12 oxygen plants on the site,218,0.35,no
+Alberta,"base, first 40,000 draws",1160,1.33,no
+Alberta,retrofit at the EPA price,1040,1.19,no
+Alberta,retrofit at the amine-unit price,1370,1.57,no
+Alberta,no learning,1370,1.57,no
+Alberta,no water or nitrogen trouble,1130,1.29,no
+Alberta,host fee zero,1140,1.31,no
+Alberta,host fee $25,1190,1.36,no
+Alberta,transport and storage free,1120,1.28,no
+Alberta,carbon-free power,911,1.04,no
+Alberta,peak cut and recovery at their best,917,1.05,no
+Alberta,staff and fixed monitoring free,736,0.842,no
+Alberta,all equipment free,607,0.695,no
+Alberta,site with 1 oxygen plants of this size,1160,1.33,no
+Alberta,site with 2 oxygen plants of this size,866,0.992,no
+Alberta,site with 4 oxygen plants of this size,699,0.8,no
+Alberta,site with 8 oxygen plants of this size,598,0.685,no
+Alberta,site with 12 oxygen plants of this size,557,0.639,no
+Alberta,site with 16 oxygen plants of this size,534,0.612,no
+Alberta,no liquefier: host's own CO2 compressor takes the raw gas free of charge,932,1.07,no
+Alberta,stacked: + best recovery,917,1.05,no
+Alberta,"stacked: + no water or nitrogen trouble, no closures",880,1.01,no
+Alberta,stacked: + EPA retrofit price,797,0.913,no
+Alberta,"stacked: + no host fee, full credit",733,0.84,no
+Alberta,stacked: + carbon-free power,581,0.666,no
+Alberta,stacked: + half the heat,498,0.571,no
+Alberta,stacked: + no liquefier,420,0.481,no
+Alberta,stacked: + 12 oxygen plants on the site,213,0.244,no
+Qatar,"base, first 40,000 draws",459,0.836,no
+Qatar,retrofit at the EPA price,427,0.777,no
+Qatar,retrofit at the amine-unit price,501,0.912,no
+Qatar,no learning,549,1.0,no
+Qatar,no water or nitrogen trouble,442,0.805,no
+Qatar,host fee zero,441,0.803,no
+Qatar,host fee $25,486,0.885,no
+Qatar,transport and storage free,416,0.758,no
+Qatar,carbon-free power,339,0.618,no
+Qatar,peak cut and recovery at their best,381,0.693,no
+Qatar,staff and fixed monitoring free,417,0.759,no
+Qatar,all equipment free,205,0.373,no
+Qatar,site with 1 oxygen plants of this size,1040,1.89,no
+Qatar,site with 2 oxygen plants of this size,726,1.32,no
+Qatar,site with 4 oxygen plants of this size,556,1.01,no
+Qatar,site with 8 oxygen plants of this size,459,0.836,no
+Qatar,site with 12 oxygen plants of this size,421,0.768,no
+Qatar,site with 16 oxygen plants of this size,400,0.729,no
+Qatar,no liquefier: host's own CO2 compressor takes the raw gas free of charge,364,0.662,no
+Qatar,stacked: + best recovery,381,0.693,no
+Qatar,"stacked: + no water or nitrogen trouble, no closures",363,0.662,no
+Qatar,stacked: + EPA retrofit price,341,0.621,no
+Qatar,"stacked: + no host fee, full credit",304,0.553,no
+Qatar,stacked: + carbon-free power,227,0.414,no
+Qatar,stacked: + half the heat,190,0.346,no
+Qatar,stacked: + no liquefier,161,0.293,no
+Qatar,stacked: + 12 oxygen plants on the site,151,0.274,no

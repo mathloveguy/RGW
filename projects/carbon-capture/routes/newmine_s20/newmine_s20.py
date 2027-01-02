@@ -2,8 +2,14 @@
 """Carbonation designed into the tailings plan of unbuilt nickel mines. Standard library, deterministic.
 Imports mineral_s20 (and through it mineral_t3, tailings_world_t3) by relative path; writes only beside itself.
 Second session (2 January 2027): break-even inputs at Dumont, hired swamp-dozer rate, dearer lifts, Mount Keith variant at these pass prices
-(checks.csv). No input or result of the design changed."""
+(checks.csv). No input or result of the design changed.
+Revision after the source audit (2 January 2027): reacted shares 0.40 / 0.50 / 0.55 (stated by sources) and 0.25 (derived pessimistic case);
+turning gains 21 / 15 / 3.7 t per hectare; carried rows are the range over the stated shares, the derived case apart; Dumont's brucite (assumed)
+as a range; passmap.csv and the lowest passing brucite content (checks.csv) are built here.
+Check of the revision (2 January 2027): low turning gain 3.2 t, not 3.7; the 0.40 share with its source's own grade and uptake; the cold factor
+(0.60, 0.50) carried in the Dumont and Crawford ranges; pass map over both; pass map and break-evens in parallel processes, same results."""
 import csv, math, os, random, sys
+from multiprocessing import Pool
 sys.dont_write_bytecode = True
 HERE = os.path.dirname(os.path.abspath(__file__))
 for p in ("..", "../../../../projects/carbon-capture/routes"):
@@ -23,8 +29,14 @@ def write(name, head, rows):
 # pass price (low, mode, high USD/ha), factor on yearly fixed measuring, one-off study and permit
 DESIGN = dict(pu=(15, 30, 60), mrv=0.75, oneoff=1e6)
 RETRO = dict(pu=(10, 25, 80), mrv=1.0, oneoff=2e6)          # mineral_s20's case: must reproduce it
-REFS = ((2.5, "quarter"), (1.2, "half"))
-GAINS = (15.0, 8.4, 3.7)
+# reacted share and the Mount Keith reference grade the model scales from (share = 39,800 t / capacity at that grade)
+REFS = ((2.5, "0.25 derived"), (1.5, "0.40"), (1.2, "0.50"), (1.09, "0.55"))
+STATED = (1.5, 1.2, 1.09)
+SHARE_TAG = {2.5: "D: 39,800 t / 166,000 t", 1.5: "S: modelled, Paulo 2023", 1.2: "S: sentence without support", 1.09: "S: second-hand"}
+GAINS = (21.0, 15.0, 3.2)
+WINTERS = (.60, .50)
+GAIN_TAG = {21.0: "D from M: outdoor cells", 15.0: "A: central draw", 3.2: "D: low reading of the cells"}
+BRUCITE = (1.0, 1.5, 2.0, 3.0, 5.0)                          # Dumont, percent, all [A]; only "up to 10 %" is published
 SITES = {3: ("Dumont", "Quebec", 1010, 616), 1: ("Baptiste", "British Columbia", 873, 552),
          2: ("Crawford", "Ontario", 1010, 616), 4: ("Turnagain", "British Columbia", 873, 552)}
 CHEAP_C0 = 873          # cheapest Canadian row of the common table (Alberta middle)
@@ -73,6 +85,62 @@ def road(i, ref, Ct, Xt, built=None, refuse=0.30, test=3e6):
 def with_w(i, idx, val):
     row = list(tw.W[i]); row[idx] = val; tw.W[i] = tuple(row)
 
+def case(i, design, share, stag, br, btag, ref, gain, cold):
+    keep = tw.W[i]; with_w(i, 5, br); with_w(i, 6, cold)
+    if design == "designed in":
+        b = works(i, ref, gain)[0]; c, _n, _l, Ct, Xt = steady(i, ref, gain); d = road(i, ref, Ct, Xt)[0]
+    else:
+        b = s20.works_tail(i, ref, gain)[0]; c, _n, _l, Ct, Xt = s20.steady_tail(i, ref, gain)
+        tw.REF = ref; tw.setup(s20.site(i, ref))
+        ann = sum(m.tail(**dict(m.T_WORKS, gain_till=0.0))[0].values()); tw.REF = 2.5
+        d = s20.road(i, Ct, Xt, ann)[0]
+    tw.W[i] = keep
+    own, name = (1010, "Dumont") if i == 3 else (607, "Mount Keith")
+    return [name, design, share, stag, br, btag, f"{gain:g}", GAIN_TAG[gain], g(b), g(c), g(d), own, "yes" if c <= .2 * own else "no",
+            ("yes" if c <= .2 * CHEAP_C0 else "no") if i == 3 else "",
+            "range case: rests on assumed brucite, mine not built" if i == 3 else "no: nothing at an existing mine is carried as a pass", cold]
+
+def lowest(ref, gain, target, cold, what="brucite"):
+    """Lowest brucite content, percent, or lowest turning gain at 2 % brucite, at which designed-in Dumont (c) meets the target."""
+    lo, hi = .3, 10.0 if what == "brucite" else 40.0
+    top = hi
+    for _ in range(12):
+        mid = (lo + hi) / 2
+        keep = tw.W[3]; with_w(3, 6, cold)
+        if what == "brucite": with_w(3, 5, mid)
+        c = steady(3, ref, gain if what == "brucite" else mid, n=40000)[0]; tw.W[3] = keep
+        lo, hi = (lo, mid) if c <= target else (mid, hi)
+    return f"none up to {top:g}" if hi > top - .01 else g(hi, 2)
+
+def passmap():
+    """Pass map: every case on the stable-state expected cost (c), against the site's own machine and against $873."""
+    def add(i, design, share, stag, br, btag, ref, gain):
+        rows.append(case(i, design, share, stag, br, btag, ref, gain, 1.0))
+    jobs = [(3, design, rl.split()[0], SHARE_TAG[ref], br, "A", ref, gain, cold) for design in ("designed in", "retrofit") for cold in WINTERS
+            for ref, rl in REFS for br in BRUCITE for gain in GAINS]
+    with Pool() as pool:
+        rows = pool.starmap(case, jobs)
+    # Mount Keith at its measured 2.5 % brucite: a larger stated share means more untouched uptake
+    setup = tw.setup
+    for share, stag in ((None, SHARE_TAG[2.5]), (.40, SHARE_TAG[1.5]), (.50, SHARE_TAG[1.2]), (.55, SHARE_TAG[1.09])):
+        def raised(s, _share=share):
+            out = setup(s)
+            if _share: m.PASSIVE = _share * m.FULL
+            return out
+        tw.setup = raised
+        for design in ("designed in", "retrofit"):
+            for gain in GAINS:
+                add(0, design, f"{share:.2f}" if share else "0.25", stag, 2.5, "M: measured average", 2.5, gain)
+    tw.setup = setup
+    # the notes' other reading lowers Mount Keith's grade instead (published range 1-2.5 %)
+    for ref, rl in REFS[1:]:
+        keep = tw.W[0]; with_w(0, 5, ref)
+        for design in ("designed in", "retrofit"):
+            for gain in GAINS:
+                add(0, design, rl, SHARE_TAG[ref], ref, "S: lower grade, paired with the share", ref, gain)
+        tw.W[0] = keep
+    write("passmap.csv", "site,design,reacted_share,share_tag,brucite_pct,brucite_tag,gain_t_per_ha,gain_tag,if_works_b,steady_expected_c,with_road_d,own_machine_usd,passes_own_machine,passes_at_873,carried,cold_factor".split(","), rows)
+
 def main():
     readings, lines, summary, supply, sens, need = [], [], [], [], [], []
     ratios, ledger = [], []
@@ -83,39 +151,48 @@ def main():
     for i, (name, prov, c0, lo) in SITES.items():
         tw.REF = 2.5
         floor = tw.best(tw.W[i], m.T_FLOOR)[0][0]
-        for ref, rl in REFS:
-            for gain in GAINS:
-                bc, bn = works(i, ref, gain)
-                c, cn, ln, Ct, Xt = steady(i, ref, gain)
-                d, never = road(i, ref, Ct, Xt)
-                retro = s20.steady_tail(i, ref, gain)[0]
-                got[i, ref, gain] = (floor, bc, c, d, bn, cn, never, retro)
-                readings.append([name, rl, gain, g(floor), g(bc), g(c), g(d), g(100 * c / c0, 1), g(.2 * c0), "yes" if c <= .2 * c0 else "no",
-                                 "yes" if c <= .2 * CHEAP_C0 else "no", "yes" if c <= .2 * lo else "no", g(retro), g(cn), g(5 * c)])
-                if gain in (15.0, 3.7):
-                    for k, v in ln.items(): lines.append([name, rl, gain, k, g(v, 1), g(.2 * c0)])
-        v = [got[i, ref, gain] for ref, _ in REFS for gain in (15.0, 3.7)]
-        rng = lambda j: (min(x[j] for x in v), max(x[j] for x in v))
-        rs = lambda j: f"{g(rng(j)[0])}-{g(rng(j)[1])}"
-        fr = lambda j: f"{rng(j)[0] / c0:.3f}-{rng(j)[1] / c0:.3f}"
-        meets = lambda j: "yes" if rng(j)[1] <= .2 * c0 else "in part" if rng(j)[0] <= .2 * c0 else "no"
-        summary.append([name, prov, c0, g(.2 * c0), g(v[0][0]), rs(1), rs(2), rs(3), fr(2), meets(1), meets(2), meets(3), rs(5), g(v[0][6], 2)])
-        ratios.append([f"{name}, {prov}: designed-in tailings", name, "A", c0, g(.2 * c0), "thin rotating lifts from the first day, turned by the mine's machines",
-                       "1 (pilot-tailings plots, then 1 operation for 3+ years)", g(v[0][0]), rs(1), rs(2), rs(3), g(v[0][6], 2), "not computed",
-                       f"{v[0][0] / c0:.3f}", fr(1), fr(2), fr(3), meets(2), meets(3), rs(5), "mine not built; extra uptake unmeasured"])
-        for variant, val in (("current cost (T3)", (c0, c0)), ("floor (T3)", (v[0][0],) * 2), ("if it works (T3)", rng(1)), ("steady expected (S20)", rng(2)), ("expected (E20)", rng(3))):
-            ledger.append(["designed-in turned tailings", f"{variant}: {name}", "AI model " + ("floor" if variant[0] == "f" else "design"), 2025, "", "",
-                           g(val[0]) if g(val[0]) == g(val[1]) else g(val[0]), g(v[0][0]), "A", "" if variant[0] in "cf" else g(rng(5)[0] / 1e6, 4),
+        cold0 = tw.W[i][6]; winters = s20.WINTER.get(i, (cold0,))
+        for w in winters:
+            with_w(i, 6, w)
+            for ref, rl in REFS:
+                for gain in GAINS:
+                    bc, bn = works(i, ref, gain)
+                    c, cn, ln, Ct, Xt = steady(i, ref, gain)
+                    d, never = road(i, ref, Ct, Xt)
+                    retro = s20.steady_tail(i, ref, gain)[0]
+                    got[i, ref, gain, w] = (floor, bc, c, d, bn, cn, never, retro)
+                    readings.append([name, rl, gain, g(floor), g(bc), g(c), g(d), g(100 * c / c0, 1), g(.2 * c0), "yes" if c <= .2 * c0 else "no",
+                                     "yes" if c <= .2 * CHEAP_C0 else "no", "yes" if c <= .2 * lo else "no", g(retro), g(cn), g(5 * c), w])
+                    if gain in (15.0, 3.2) and w == cold0:
+                        for k, v in ln.items(): lines.append([name, rl, gain, k, g(v, 1), g(.2 * c0)])
+        with_w(i, 6, cold0)
+        for derived, refs in ((False, STATED), (True, (2.5,))):
+            v = [got[i, ref, gain, w] for w in winters for ref in refs for gain in (15.0, 3.2)]
+            tag = " (derived share 0.25)" if derived else ""
+            limit = "mine not built; extra uptake unmeasured" + ("; rests on an assumed 2 % brucite and on the winter" if name == "Dumont" else "")
+            rng = lambda j: (min(x[j] for x in v), max(x[j] for x in v))
+            rs = lambda j: f"{g(rng(j)[0])}-{g(rng(j)[1])}"
+            fr = lambda j: f"{rng(j)[0] / c0:.3f}-{rng(j)[1] / c0:.3f}"
+            meets = lambda j: "yes" if rng(j)[1] <= .2 * c0 else "in part" if rng(j)[0] <= .2 * c0 else "no"
+            summary.append([name + tag, prov, c0, g(.2 * c0), g(v[0][0]), rs(1), rs(2), rs(3), fr(2), meets(1), meets(2), meets(3), rs(5), g(v[0][6], 2)])
+            ratios.append([f"{name}, {prov}: designed-in tailings{tag}", name, "A", c0, g(.2 * c0), "thin rotating lifts from the first day, turned by the mine's machines",
+                           "1 (pilot-tailings plots, then 1 operation for 3+ years)", g(v[0][0]), rs(1), rs(2), rs(3), g(v[0][6], 2), "not computed",
+                           f"{v[0][0] / c0:.3f}", fr(1), fr(2), fr(3), meets(2), meets(3), rs(5), limit])
+            for variant, val in (("current cost (T3)", (c0, c0)), ("floor (T3)", (v[0][0],) * 2), ("if it works (T3)", rng(1)), ("steady expected (S20)", rng(2)), ("expected (E20)", rng(3))):
+                ledger.append(["designed-in turned tailings" + (", derived pessimistic case" if derived else ""), f"{variant}: {name}", "AI model " + ("floor" if variant[0] == "f" else "design"), 2025, "", "",
+                               g(val[0]), g(v[0][0]), "A", "" if variant[0] in "cf" else g(rng(5)[0] / 1e6, 4),
                            "turning, thin lifts, measuring, overhead, fee, one-off, steady risks",
                            ("PAPER CASE: " if val[0] <= 100 else "") + "mine not built; no uptake measured at scale", "gain per turn; share reacting anyway; brucite grade", "sources.csv", "D on A, S, U"])
-    for ref, rl in REFS:
-        for gain in GAINS:
-            hit = [(SITES[i][0], got[i, ref, gain][5]) for i in SITES if got[i, ref, gain][2] <= .2 * SITES[i][2]]
-            cheap = [(SITES[i][0], got[i, ref, gain][5]) for i in SITES if got[i, ref, gain][2] <= .2 * CHEAP_C0]
-            supply.append([rl, gain, g(sum(x for _, x in hit)), "; ".join(x for x, _ in hit) or "none", g(sum(x for _, x in cheap)), "; ".join(x for x, _ in cheap) or "none"])
+    for w in WINTERS:
+        for ref, rl in REFS:
+            for gain in GAINS:
+                at = {i: got.get((i, ref, gain, w)) or got[i, ref, gain, tw.W[i][6]] for i in SITES}
+                hit = [(SITES[i][0], at[i][5]) for i in SITES if at[i][2] <= .2 * SITES[i][2]]
+                cheap = [(SITES[i][0], at[i][5]) for i in SITES if at[i][2] <= .2 * CHEAP_C0]
+                supply.append([rl, gain, g(sum(x for _, x in hit)), "; ".join(x for x, _ in hit) or "none", g(sum(x for _, x in cheap)), "; ".join(x for x, _ in cheap) or "none", w])
     # what measured gain would be needed (factor on both uptake draws), every site and the two end readings
     for i, (name, prov, c0, lo) in SITES.items():
-        for ref, gain, rl in ((1.2, 15.0, "half reacts, 15 t"), (2.5, 3.7, "quarter reacts, 3.7 t")):
+        for ref, gain, rl in ((1.2, 15.0, "share 0.50, 15 t"), (1.5, 3.2, "share 0.40, 3.2 t"), (2.5, 3.2, "share 0.25 derived, 3.2 t")):
             low, high = 0.2, 8.0
             for _ in range(18):
                 mid = math.sqrt(low * high)
@@ -133,7 +210,7 @@ def main():
                            ("measuring not shared", dict(DESIGN, mrv=1.0))):
                 sens.append([name, rl, lab, g(steady(i, ref, 15.0, d)[0])])
     for i, idx, val, lab in ((3, 5, 1.0, "brucite 1.0 % instead of the assumed 2.0 %"), (3, 5, 1.5, "brucite 1.5 % instead of 2.0 %"),
-                             (3, 6, .45, "cold factor 0.45 instead of 0.60"), (2, 10, .25, "a quarter of the brucite left for air after slurry injection"),
+                             (3, 6, .58, "cold factor 0.58 (five months of twelve)"), (3, 6, .50, "cold factor 0.50 (April lost too)"), (3, 6, .45, "cold factor 0.45 instead of 0.60"), (2, 10, .25, "a quarter of the brucite left for air after slurry injection"),
                              (2, 10, .10, "a tenth left for air"), (2, 10, 1.0, "no injection: all left for air"), (1, 5, 1.0, "brucite 1.0 % instead of 1.8 %")):
         keep = tw.W[i]; with_w(i, idx, val)
         for ref, rl in REFS:
@@ -154,24 +231,33 @@ def main():
     def at_brucite(b, ref, gain):
         keep = tw.W[3]; with_w(3, 5, b); c = steady(3, ref, gain, n=20000)[0]; tw.W[3] = keep
         return c
-    for ref, gain, rl in ((2.5, 15.0, "quarter, 15 t"), (1.2, 15.0, "half, 15 t"), (1.2, 3.7, "half, 3.7 t")):
-        chk.append(["Dumont", rl, "lowest brucite share that passes, %", g(edge(lambda b: at_brucite(b, ref, gain), .4, 3.0, False), 2)])
+    jobs, labs = [], []
+    for w in WINTERS:
+        for ref, rl in REFS:
+            for tg, tl in ((202.0, "$202"), (.2 * CHEAP_C0, "$174.6 (cheapest Canadian machine)")):
+                for gain in GAINS:
+                    jobs.append((ref, gain, tg, w)); labs.append([f"share {rl}, {gain:g} t, cold factor {w:.2f}", f"lowest brucite content that passes against {tl}, %"])
+            jobs.append((ref, 0.0, 202.0, w, "gain")); labs.append([f"share {rl}, 2 % brucite, cold factor {w:.2f}", "lowest turning gain that passes against $202, t a hectare a year"])
+    with Pool() as pool:
+        for lab, v in zip(labs, pool.starmap(lowest, jobs)): chk.append(["Dumont", *lab, v])
+    for ref, gain, rl in ((2.5, 15.0, "share 0.25 derived, 15 t"), (1.5, 3.2, "share 0.40, 3.2 t"), (1.2, 15.0, "share 0.50, 15 t")):
         chk.append(["Dumont", rl, "highest mean pass price that passes, $ a hectare before the 1.2 cold factor", g(edge(lambda x: steady(3, ref, gain, dict(DESIGN, pu=(.99 * x, x, 1.01 * x)), n=20000)[0], 5, 400, True))])
         chk.append(["Dumont", rl, "highest factor on thin-lift cost that passes", g(edge(lambda x: steady(3, ref, gain, dict(DESIGN, dt=x), n=20000)[0], .5, 4.0, True), 2)])
     for ref, rl in REFS:
-        for gain in (15.0, 3.7):
+        for gain in (15.0, 3.2):
             chk.append(["Dumont", f"{rl}, {gain} t", "(c) with a hired swamp dozer, $150-260 a pass", g(steady(3, ref, gain, dict(DESIGN, pu=(150, 200, 260)))[0])])
             keep = tw.W[0]; with_w(0, 5, ref)
             for lab, pu in (("$5-40 a pass, as mineral_s20's variant", (5, 12, 40)), ("$15-60 a pass", (15, 30, 60)), ("$30-80 a pass (farm contract)", (30, 50, 80))):
                 chk.append(["Mount Keith", f"{rl}, {gain} t", "(c) own machines, measuring shared with another site, " + lab, g(steady(0, ref, gain, dict(pu=pu, mrv=.6, oneoff=2e6))[0])])
             tw.W[0] = keep
+    passmap()
     write("checks.csv", "site,reading,check,value".split(","), chk)
     for x in chk: print(x)
-    write("readings.csv", "site,reacted_share,gain_t_per_ha,floor,if_works,steady_expected,with_road,steady_pct,target20,passes,passes_at_cheapest_canadian_873,passes_at_low_c0,retrofit_steady,net_t_per_yr,machine_cost_needed".split(","), readings)
+    write("readings.csv", "site,reacted_share,gain_t_per_ha,floor,if_works,steady_expected,with_road,steady_pct,target20,passes,passes_at_cheapest_canadian_873,passes_at_low_c0,retrofit_steady,net_t_per_yr,machine_cost_needed,cold_factor".split(","), readings)
     write("summary.csv", "site,province,machine_c0,target20,floor,if_works,steady_expected,with_road,steady_ratio,pass_if_works,pass_steady,pass_road,net_t_per_yr,chance_never_stable".split(","), summary)
     write("ratios.csv", "situation,place,class,current_cost_usd_per_net_t,target20_usd_per_net_t,design,plants_before_stable,floor,steady_if_works,steady_expected,expected_with_road,chance_never_stable,first_plant_expected,ratio_floor,ratio_steady_works,ratio_steady_expected,ratio_with_road,meets_steady_expected,meets_with_road,net_t_per_year,main_limit".split(","), ratios)
     write("cost_lines.csv", "site,reacted_share,gain_t_per_ha,line,steady_usd_per_net_t,target20".split(","), lines)
-    write("supply.csv", "reacted_share,gain_t_per_ha,net_t_per_yr_passing,sites,net_t_per_yr_passing_at_873,sites_at_873".split(","), supply)
+    write("supply.csv", "reacted_share,gain_t_per_ha,net_t_per_yr_passing,sites,net_t_per_yr_passing_at_873,sites_at_873,cold_factor_dumont_crawford".split(","), supply)
     write("needed.csv", "site,reading,factor_on_both_uptake_draws,net_t_per_yr_at_pass".split(","), need)
     write("sensitivity.csv", "site,reacted_share,change,usd_per_net_t".split(","), sens)
     write("ledger.csv", "route,variant,evidence_class,basis_year,gross_cost_usd_per_t,net_factor,net_cost_usd_per_net_t,lowest_credible_usd_per_net_t,durability_class,scale_mt_per_yr_at_that_cost,items_included,items_missing,binding_constraint,source_keys,tag".split(","), ledger)

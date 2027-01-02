@@ -1,0 +1,22 @@
+case,line,budget_first,if_works,steady_expected
+IS,stone,25,73.9,99.4
+IS,power and fuel,45,91.4,135.0
+IS,plant with upkeep,40,100.0,251.0
+IS,staff,15,25.9,40.9
+IS,CO2 store,19,23.1,38.0
+IS,ship,15,46.6,54.2
+IS,measuring,15,19.0,32.6
+QC,stone,15,25.1,37.9
+QC,power and fuel,55,79.9,123.0
+QC,plant with upkeep,40,99.6,261.0
+QC,staff,17,19.9,33.9
+QC,CO2 store,35,59.1,109.0
+QC,ship,15,33.5,41.4
+QC,measuring,15,17.0,29.2
+K60,stone,13,31.8,58.1
+K60,power and fuel,45,188.0,324.0
+K60,plant with upkeep,25,78.0,233.0
+K60,staff,20,40.5,78.0
+K60,CO2 store,45,140.0,249.0
+K60,ship,15,52.3,76.6
+K60,measuring,15,27.0,55.1

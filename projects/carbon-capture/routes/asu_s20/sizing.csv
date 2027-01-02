@@ -1,0 +1,7 @@
+place,oxygen_plants,t_oxygen_per_day_each,air_kNm3_h_each,co2_passing_t_y_each,captured_t_y_each_at_90pct,zeolite_t_per_set,bed_area_m2,bed_depth_m,vessels,EPA_low_price_musd_site,amine_high_price_musd_site,liquefier_musd_site,stable_installed_musd_site,stable_installed_usd_per_t_y
+Ningxia,6,3430,502,3670,2330,52.4,43.1,1.87,1.0,6.0,12.5,4.26,7.91,566
+Korea,2,3720,546,3990,2530,56.9,46.8,1.87,1.0,2.11,6.45,2.2,4.22,834
+Rotterdam,1,3000,440,3210,2040,45.8,37.7,1.87,1.0,0.919,3.57,1.22,3.04,1490
+Texas coast,1,2180,319,2330,1480,33.3,27.3,1.87,1.0,0.756,2.9,0.99,2.03,1370
+Alberta,1,2000,293,2140,1360,30.6,25.1,1.87,1.0,0.72,2.75,0.937,2.38,1750
+Qatar,8,3690,540,3950,2500,56.3,46.3,1.87,1.0,8.39,15.8,5.39,15.6,779

@@ -1,0 +1,21 @@
+what,value
+"k from 12 % in 4 days, per day",0.032
+"k from 61 % in 4 days, per day",0.235
+"k from 1e-8 mol/m2/s and 7.3 m2/g, per day",0.368
+"k from 5e-9 mol/m2/s and 7.3 m2/g, per day",0.184
+"Stokes settling 2.5 micrometres, m per day",0.36
+"Stokes settling 3.1 micrometres, m per day",0.553
+"Stokes settling 5.5 micrometres, m per day",1.74
+"Stokes settling 11 micrometres, m per day",6.97
+"brucite at 60 % MgO, share",0.868
+"alkalinity at 60 % MgO, mol per kg",29.8
+"Halifax feed, mol per kg",29.1
+"Halifax uptake 1.05 t per t, mol per mol",0.821
+"Halifax uptake 1.15 t per t, mol per mol",0.899
+"cooling water of an average sampled Korean station, km3 a year",2.17
+"ore in that water, mg per litre",17.3
+"added alkalinity if all dissolves, micromol per litre",515
+"nickel in ore that would fill the 8.3 microgram limit in the pipe, mg per kg",480
+"ore if all 58.5 km3 took that dose, Mt a year",1.01
+"heat to fire brucite, GJ per t (81 kJ/mol, 66 % efficient)",2.1
+"its CO2 on gas, t per t",0.118

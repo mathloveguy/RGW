@@ -1,0 +1,30 @@
+Written before the script, 2 January 2027. Rough figures from the idea stage were already known:
+if it works / expected: Iceland 193 / 245-250, Quebec 218 / 275, Korea 250-310 / 310-390.
+
+Design. Limestone is fired to lime; the kiln's own CO2 is caught and stored; the lime is slaked and
+spread from a ship so that the sea is the contactor. No air contactor, sorbent or fan.
+ IS  Iceland: electric kiln at a harbour, imported stone, CO2 dissolved in water into basalt.
+ QC  Quebec: electric kiln at a tidewater limestone quarry, CO2 liquefied and shipped to a store.
+ KR  Korea: idle cement kilns at Samcheok refitted for oxygen firing, store not existing (two prices).
+Size: about 0.5 Mt of lime a year each.
+
+Budget by line that 20 % of today's cost allows, $ per net tonne:
+ line                          IS (184)  QC (202)  KR (194)
+ stone                            25        15        13
+ electricity or fuel, power       45        55        45
+ kiln or refit with upkeep        40        40        25
+ staff and overhead               15        17        20
+ CO2 handling and storage         19        35        45
+ slaking, ship, spreading         15        15        15
+ measuring, registry, permits     15        15        15
+ reserve for shortfall            10        10        16
+Risks to be carried in (c): uptake per mole, carbonate precipitated, uptake not credited, plant cost,
+power price, storage price, stone price, ship cost, outages, closure.
+
+Added after reading sources and still before any computing:
+- A model of European coasts (Teske and others 2026) gives only 0.24-0.45 mol CO2 per mol of alkalinity for lime
+  released around Iceland, against 0.55-0.64 off Ireland. So the Icelandic ship carries the lime some
+  1,200 km south to waters west of Ireland; release at Iceland is kept as the comparison case.
+- Spreading is limited by the wake, so the ship is charged by the hour at 60 t of hydrate an hour (30-100).
+- Korea's refit carries an air separation unit and CO2 purification priced from a lime study, not $150.
+- Norway is run with the same lines only to reconcile with an earlier rough figure.

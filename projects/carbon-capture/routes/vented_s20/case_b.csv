@@ -1,0 +1,9 @@
+quantity,value,tag
+"oxygen, t a year",1000000,"D on X, A"
+"air, million Nm3 a year",3530,D
+"CO2 passing the purifier, t a year",2940,D
+"peak gas, million Nm3 a year",114,D on N
+"nitrogen the ammonia needs, million Nm3 a year",921,D
+peak gas as share of that nitrogen,0.124,D
+kWh per t if the nitrogen is compressed from 1 bar anyway,265,D on A
+kWh per t if it would otherwise arrive at 6 bar,3750,D on A

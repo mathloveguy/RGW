@@ -1,0 +1,52 @@
+place,case,steady_expected,ratio
+Iceland,"design as stated (first 50,000 draws)",264,0.287
+Iceland,step 1: larger unit only,262,0.285
+Iceland,no factory goods (larger unit with pipes and single-train outage),274,0.298
+Iceland,factory saving certain at the central factor,259,0.282
+Iceland,"factor from Longdong-type price: half the goods, China at 0.65 of the price, 12 % freight",263,0.286
+Iceland,0.1 Mt unit with factory goods,269,0.293
+Iceland,no extra pipes,258,0.281
+Iceland,pipes at $150 per t/y,286,0.311
+Iceland,"packed cells bought as catalogue goods, $150 per t/y before factor",251,0.273
+Iceland,packed cells at $100 per t/y before factor,245,0.266
+Iceland,packed cells at $400 per t/y (slower uptake),280,0.305
+Iceland,"sorbent loss 4 kg, never more (not claimed)",244,0.266
+Iceland,sorbent loss 2 kg (no measured source: not claimed),235,0.255
+Iceland,sorbent loss 1 kg,230,0.25
+Iceland,heat 4.2 MWh at its mode,269,0.293
+Iceland,capital falls 5 % a doubling,283,0.308
+Iceland,all iceland_s20 demonstration gates met,204,0.221
+Iceland,gates + sorbent 1 kg,190,0.206
+Iceland,gates + sorbent 1 kg + heat 1.5 MWh,177,0.193
+Iceland,lowest: gates + 1 kg + 1.5 MWh + cells $100 + no pipes + factory certain,147,0.16
+Iceland,"check A: potassium glycinate at $2.1 per kg, same loss, uptake and heat",240,0.261
+Iceland,check B: two half-size release trains with solvent buffer (+15 % release equipment; output 70 / 88 / 94 %),256,0.279
+Iceland,"check C: build only where a pilot showed loss under 7 kg, heat under 3.5 MWh, site factor under 1.2",230,0.25
+Iceland,check A + B,232,0.252
+Iceland,check A + B + C,207,0.225
+Iceland,"today's plant also buys factory goods: C0, and (c) as a share of it",847,0.312
+Kenya,"design as stated (first 50,000 draws)",321,0.358
+Kenya,step 1: larger unit only,320,0.356
+Kenya,no factory goods (larger unit with pipes and single-train outage),332,0.37
+Kenya,factory saving certain at the central factor,316,0.352
+Kenya,"factor from Longdong-type price: half the goods, China at 0.65 of the price, 12 % freight",320,0.356
+Kenya,0.1 Mt unit with factory goods,328,0.365
+Kenya,no extra pipes,314,0.35
+Kenya,pipes at $150 per t/y,346,0.385
+Kenya,"packed cells bought as catalogue goods, $150 per t/y before factor",306,0.341
+Kenya,packed cells at $100 per t/y before factor,299,0.333
+Kenya,packed cells at $400 per t/y (slower uptake),339,0.378
+Kenya,"sorbent loss 4 kg, never more (not claimed)",301,0.335
+Kenya,sorbent loss 2 kg (no measured source: not claimed),291,0.324
+Kenya,sorbent loss 1 kg,286,0.319
+Kenya,heat 4.2 MWh at its mode,328,0.365
+Kenya,capital falls 5 % a doubling,342,0.38
+Kenya,all iceland_s20 demonstration gates met,254,0.283
+Kenya,gates + sorbent 1 kg,240,0.267
+Kenya,gates + sorbent 1 kg + heat 1.5 MWh,224,0.249
+Kenya,lowest: gates + 1 kg + 1.5 MWh + cells $100 + no pipes + factory certain,190,0.212
+Kenya,"check A: potassium glycinate at $2.1 per kg, same loss, uptake and heat",296,0.329
+Kenya,check B: two half-size release trains with solvent buffer (+15 % release equipment; output 70 / 88 / 94 %),314,0.349
+Kenya,"check C: build only where a pilot showed loss under 7 kg, heat under 3.5 MWh, site factor under 1.2",282,0.314
+Kenya,check A + B,288,0.321
+Kenya,check A + B + C,259,0.288

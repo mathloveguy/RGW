@@ -1,0 +1,17 @@
+Written 2 January 2027 before iceland3_s20.py was first run.
+
+Target: Iceland C0 919, 20 % = 184; Kenya C0 898, 20 % = 180.
+Budget by line (Iceland, as iceland_s20 allotted it): equipment 55, upkeep 18, staff 17, sorbent and packing 26,
+electricity 15, heat 22, storage and wells 24, monitoring and host fee 7 = 184.
+
+Design: the iceland_s20 plume-fed amino-acid tower (potassium sarcosinate, cooling-tower exhaust, stripper on geothermal
+heat, CO2 dissolved in injection water at 21 bar), changed in three ways.
+1. One capture and release unit per steam field: 0.17 Mt a year nameplate in Iceland, 0.22 Mt in Kenya (set by tower air).
+   Scale exponents as in iceland_s20. Added: field ducts and pipes, and a single-train outage penalty, both judged and unfavorable.
+2. Packed cells, release unit, compressor and heat link bought partly as mass-produced goods from China: the checked
+   factor of texas_s20 (installed cost x 0.648 / 0.825 / 1.02, with a 0.30 chance of no saving). Not applied to the duct.
+3. Heat mostly from turbine steam, since the separated water is in use (iceland_s20 check): priced as power lost.
+Solvent loss: no measured figure for air capture found, so iceland_s20's range (1 / 4 / 20 kg) is carried. No lower-loss
+solvent is assumed.
+Heat demand stays at 2.8 MWh (range 2-6).
+Guess before computing: about 245-260 (Iceland), a miss.

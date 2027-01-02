@@ -1,0 +1,10 @@
+quantity,value,tag
+"CO2 in air, ppm",425,A
+regeneration nitrogen per air,0.135,S US5156657: 12-15 %
+"average CO2 in the whole regeneration gas, %",0.314,D
+"patent case: heated nitrogen per air, %",2.16,D on S US10105637
+"patent case: heated plus cooling nitrogen per air, %",11.7,D on S
+"CO2 if all left in the heated nitrogen alone, %",1.97,D on S
+"CO2 in the peak gas taken, %",1.15,"D on S, A"
+times richer than air,27.1,D
+kg CO2 passing per t of oxygen,2.93,D; 95 % oxygen recovery A

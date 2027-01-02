@@ -1,0 +1,52 @@
+input,case,low,mode,high,source_or_tag
+g,A,60.0,82.0,100,"X mode (82 at 100 C, recycle type); ends A, inside D on S: 21.9-32.3 g a tonne of feed x 3.5"
+run,A,0.5,0.8,0.92,"A: water demand, outages, attack damage of 2026"
+spare,A,0.1,0.5,0.9,A; gas would harden all water to 187 mg/L (X) and plants there already use it; no split published
+gather,A,0.5,0.8,0.95,A: CO2 lost to ejector condensers and stages not tapped
+y,A,0.35,0.65,0.9,A: no measured composition found; D: feed gas alone would give about one half without a deaerator
+back,A,0.65,0.82,0.93,"D box model in return.csv, widened A: share back from the air in ten years"
+credit,A,0.0,0.03,0.15,N iceland_s20
+unit,A,200000,500000,1500000,"A, $ per distiller: pipes, valves, blower"
+lr,A,0.02,0.08,0.15,N buydown_e20
+om,A,0.025,0.035,0.05,N
+mfix,A,40000,80000,200000,N asu_s20
+mvar,A,1.9,2.7,8.0,N
+fee,A,0.0,5.0,25.0,A: no host has published a charge
+loc,Ras Laffan,0.85,1.0,1.25,"A, N asu_s20"
+pel,Ras Laffan,30.0,40.0,60.0,"A, N asu_s20"
+cel,Ras Laffan,0.2,0.38,0.45,"A, N"
+sto,Ras Laffan,12.0,24.0,35.0,N desert_t3
+haul,Ras Laffan,0.0,0.0,0.0,A
+heads,Ras Laffan,1.0,2.0,3.0,"A, N asu_s20"
+loc,Jebel Ali,0.85,1.0,1.25,"A, N asu_s20"
+pel,Jebel Ali,45.0,60.0,80.0,"A, N asu_s20"
+cel,Jebel Ali,0.2,0.38,0.45,"A, N"
+sto,Jebel Ali,30.0,50.0,90.0,A: no store found
+haul,Jebel Ali,0.0,0.0,0.0,A
+heads,Jebel Ali,2.0,3.0,5.0,"A, N asu_s20"
+loc,Ras Al Khair,0.85,1.0,1.25,"A, N asu_s20"
+pel,Ras Al Khair,40.0,50.0,70.0,"A, N asu_s20"
+cel,Ras Al Khair,0.35,0.5,0.6,"A, N"
+sto,Ras Al Khair,12.0,24.0,35.0,N desert_t3
+haul,Ras Al Khair,8.0,12.0,25.0,A
+heads,Ras Al Khair,1.0,2.0,3.0,"A, N asu_s20"
+peak,B,0.7,0.88,0.95,N asu_s20
+wash,B,0.9,0.97,0.99,"A, N asu_s20"
+run,B,0.75,0.9,0.95,"A, N asu_s20"
+cap,B,1000000,3000000,7000000,"A, whole change in $"
+om,B,0.025,0.035,0.05,"A, N asu_s20"
+kwh,B,265,700,3750,"D ends, A mode; no host pressure is published"
+gj,B,1.5,3.0,4.0,"A, N asu_s20"
+pel,B,50.0,65.0,85.0,"A, N asu_s20"
+cel,B,0.05,0.2,0.37,"A, N asu_s20"
+ph,B,3.0,4.0,7.0,"A, N asu_s20"
+sto,B,20.0,30.0,50.0,"A, N asu_s20"
+heads,B,0.25,0.5,1.0,"A, N asu_s20"
+mfix,B,40000,80000,200000,"A, N asu_s20"
+mvar,B,1.9,2.7,8.0,"A, N asu_s20"
+fee,B,0.0,5.0,25.0,"A, N asu_s20"
+credit,B,0.0,0.03,0.15,"A, N asu_s20"
+chance acid is dosed after all,A,,0.05,,A
+chance the host closes at half life,A,,0.3,,A: thermal plants are being replaced by membranes
+chance never: vent gas is rich enough and can be tapped,all,,0.3,,A
+chance never: hosts accept it at a modest charge,all,,0.35,,A

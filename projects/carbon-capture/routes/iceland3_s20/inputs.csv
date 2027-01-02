@@ -1,0 +1,40 @@
+input,low,mode,high,tag
+"installed-cost factor, factory goods",0.648,0.825,1.02,N texas_s20 [A]
+chance the saving does not appear,,0.3,,N texas_s20 [A]
+"extra field pipes, $ per t/y",0.0,25.0,75.0,A
+"single-train outage, share of output",0.0,0.02,0.08,A
+"unit size Iceland, Mt/y",,0.17,,D on N: tower air
+"unit size Kenya, Mt/y",,0.22,,D on N: tower air
+price,0.75,1,1.6,[A]
+lr,0.02,0.08,0.15,[A]
+u,0.55,0.85,0.94,"[A], set near two flue-gas plants"
+om,0.02,0.03,0.045,[A]
+kg,1,4,20,[A]
+usdkg,2.5,4,6,[A]
+life,6,12,20,[A]
+el,232,290,464,[D] on [A]
+heat,2,2.8,6,[A]
+mrv,1.9,2.7,8,[A]
+credit,0,0.03,0.15,[A]
+site,0.9,1,1.5,[A]
+hostfee,0,4,15,[A]
+clog,3,8,20,[A]
+pel Iceland,25,40,65,[A] on search summaries
+pheat Iceland,2,6,16,[A]
+sto Iceland,10,18,40,[A]
+carbon Iceland,0.01,0.02,0.04,[A]
+staff Iceland,8.62,14.4,28.8,[A]
+pel Kenya,78,114,205,[A] on search summaries
+pheat Kenya,3,8,20,[A]
+sto Kenya,12,24,60,[A]
+carbon Kenya,0.03,0.08,0.15,[A]
+staff Kenya,3.75,6.25,12.5,[A]
+"equipment today, $ per t/y: release",,402,,"[D] on [S] IEAGHG, half judged [A]"
+"equipment today, $ per t/y: compressor",,44.9,,"[D] on [S] IEAGHG, half judged [A]"
+"equipment today, $ per t/y: heat link",,50,,[A]
+"equipment today, $ per t/y: packed cells",,265,,[A]
+"equipment today, $ per t/y: sorbent fill",,80,,[A]
+"equipment today, $ per t/y: air duct",,50,,[A]
+chance of early closure,,0.08,,[A]
+chance of clogging,,0.3,,[A]
+chance the stable state never comes,,0.62,,[D] on [A]

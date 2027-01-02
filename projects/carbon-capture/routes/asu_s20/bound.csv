@@ -1,0 +1,16 @@
+place,oxygen_plants,case,steady_expected,ratio,within_20pct
+Ningxia,6,"as designed, one bed set per oxygen plant",377,0.57,no
+Ningxia,6,one shared bed set and concentrator,366,0.554,no
+Ningxia,6,"shared, EPA price, one tie, no fee, no water or nitrogen step, no closure",279,0.421,no
+Ningxia,6,and every capture and energy input at its favorable end,166,0.25,no
+Ningxia,6,and the host's compressor takes the raw gas free,128,0.194,yes
+Ningxia,12,"as designed, one bed set per oxygen plant",334,0.506,no
+Ningxia,12,one shared bed set and concentrator,322,0.487,no
+Ningxia,12,"shared, EPA price, one tie, no fee, no water or nitrogen step, no closure",239,0.362,no
+Ningxia,12,and every capture and energy input at its favorable end,142,0.214,no
+Ningxia,12,and the host's compressor takes the raw gas free,110,0.166,yes
+Qatar,8,"as designed, one bed set per oxygen plant",459,0.836,no
+Qatar,8,one shared bed set and concentrator,441,0.802,no
+Qatar,8,"shared, EPA price, one tie, no fee, no water or nitrogen step, no closure",314,0.572,no
+Qatar,8,and every capture and energy input at its favorable end,184,0.334,no
+Qatar,8,and the host's compressor takes the raw gas free,138,0.251,no

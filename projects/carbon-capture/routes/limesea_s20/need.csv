@@ -1,0 +1,7 @@
+case,figure,cost_with_free_storage,added_per_dollar_of_storage,storage_price_that_meets_20pct
+IS,(b) if it works,357.0,1.28,none: misses with free storage
+IS,(c) steady-state expected,613.0,1.68,none: misses with free storage
+QC,(b) if it works,275.0,0.985,none: misses with free storage
+QC,(c) steady-state expected,526.0,1.39,none: misses with free storage
+K60,(b) if it works,418.0,2.33,none: misses with free storage
+K60,(c) steady-state expected,825.0,3.93,none: misses with free storage

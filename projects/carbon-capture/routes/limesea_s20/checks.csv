@@ -1,0 +1,12 @@
+quantity,value
+t CO2 per t lime at 1 mol per mol,1.57
+t CO2 from stone per t lime,0.785
+t seawater to dilute one t of lime to +250 micromol per kg,143000
+"wake cross-section needed at 60 t an hour and 25 km an hour, m2",253.0
+ship $ per t lime at 60 t an hour,24.3
+ship t CO2 per t lime at 60 t an hour,0.0978
+"CO2 purification, $ per yearly t lime",159.0
+"air separation and purification, same",207.0
+"electric kiln low and high, same",182.0 to 614.0
+Rate L in US dollars per MWh at 0.72,39.2
+"power, TWh a year for 0.5 Mt lime, Iceland",0.65

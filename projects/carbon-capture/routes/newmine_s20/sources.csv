@@ -26,3 +26,22 @@ crawford_ipt_eng,https://www.engineeringnews.co.za/article/canada-nickel-tests-n
 dumont_columns,https://link.springer.com/10.1007/s11356-017-8735-9,nothing,second session: sends readers to a sign-in page; not followed
 evidence_tailings,../evidence/tailings/README.md,hired swamp dozer USD 185-230 a hectare a pass; soft beaches need scrolling first,repository note read
 standing_s20,../standing_s20/README.md,"Dumont 199, and 160-259 across readings",repository note read
+paulo2023,https://static1.squarespace.com/static/5806b872ff7c50adea9acb25/t/65e4debcabb59e1f083b0e33/1709498065427/Paulo+et+al.%2C+2023+-+Appl+Geochem.pdf,"[S] model: about 40 % of the brucite at Mount Keith carbonates",read by the audit session; text checked here
+zeyen2022,"https://static1.squarespace.com/static/5806b872ff7c50adea9acb25/t/65e4e0cb4687304c21f951ff/1709498583960/Zeyen+et+al,+2022+-+Frontiers+in+Climate.pdf","[S] half carbonated before burial, no measurement there",read by the audit session
+mriwa2025,https://www.mriwa.wa.gov.au/wp-content/uploads/2025/06/Oskierski-Tech-MRIWA.pdf,"[S] about 55 %, one slide line",read by the audit session
+dumont_imwa2015,https://www.imwa.info/docs/imwa_2015/IMWA2015_Hadji_Babacar_Kandji_069.pdf,"pilot tailings MgO 42.49 %, SiO2 35.10 %; brucite seen by XRD, no content",opened (pages 1-7)
+dumont_geomet2016,http://www.ceecthefuture.org/wp-content/uploads/2016/04/CMP2016_Geometallurgical-Modeling-of-the-Dumont-Deposit.pdf,"dunite over 90 % serpentine; brucite named, no content",opened (pages 1-10 of 13)
+dumont_ghgt13,https://depositum.uqat.ca/id/eprint/1020/1/beaudoinetal_pe_2017_vf.pdf,no Dumont brucite content,opened
+dumont_depositum_record,https://depositum.uqat.ca/id/eprint/1020/,abstract only,opened
+dumont_technical_report,https://filecache.investorroom.com/mr5ircnw_karora/314/download/Dumont43-101FINALJul25.pdf,nothing,could not open (too large for the page tool)
+dumont_kinetic_2017,https://www.sciencedirect.com/science/article/abs/pii/S0883292716301731,nothing,refused (403)
+dumont_toronto_thesis,https://utoronto.scholaris.ca/server/api/core/bitstreams/8cfb56b7-6e8e-4cdf-9818-bd853d66e780/content,nothing,refused (403)
+imwa2015_check,https://www.imwa.info/docs/imwa_2015/IMWA2015_Hadji_Babacar_Kandji_069.pdf,"oxides, loss on ignition and carbon of one pilot tailings sample; brucite named, no content",check of the revision: opened and read as text
+power2020_cold,https://www.remineralize.org/wp-content/uploads/2022/01/Power-et-al-2020.pdf,"uptake cut by about 40 % for five months below freezing at Baptiste (estimate)",check of the revision: opened and read as text
+amos_climate,https://weatherspark.com/y/20437/Average-Weather-in-Amos-Quebec-Canada-Year-Round,"monthly means: November to March below freezing, April 34 F; snow to mid-May",check of the revision: opened
+beaudoin2017,https://depositum.uqat.ca/id/eprint/1020/,"no brucite content; snow and frozen ground change air flow in a Quebec heap",check of the revision: opened and read as text
+beaudoin2020,https://goldschmidtabstracts.info/2020/153.pdf,no brucite content,check of the revision: opened and read as text
+srk_dumont,https://www.srk.com/en/publications/estimating-metallurgical-variability-a-case-study,"mineral scans of 1,420 samples; brucite abundance modelled; no figure",check of the revision: search summary only (403)
+dumont_report2013,https://www.miningdataonline.com/reports/Dumont_report_072513.pdf,nothing,check of the revision: not found (404)
+beaudoin_core,https://core.ac.uk/download/304675654.pdf,nothing,check of the revision: could not open (403)
+gras_review,https://core.ac.uk/download/442642401.pdf,"shallow cell water at 0 to -1 C in winter, said to be liquid",check of the revision: search summary only (refused before)

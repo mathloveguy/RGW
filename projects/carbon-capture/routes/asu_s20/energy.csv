@@ -1,0 +1,6 @@
+use,kWh_per_t_captured,tag
+"booster fan, 6 kPa, 65 %",151,D on A
+vacuum and hot-gas loop,250,A inside S: 13X vacuum pilots on 15 % gas 339-583 for everything
+cooling water and controls,25.0,A
+liquefier,135,"S Aalborg: 2,700 MWh for 20,000 t"
+sum (mode used: 560),561,D

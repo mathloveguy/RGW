@@ -1,10 +1,10 @@
 site,reading,steady_expected,target20,factor_on_extra_uptake_needed,net_t_now,net_t_needed,what
-"Mount Keith, Western Australia","cheapest reading: quarter reacts, 15.0 t/ha",141,121,1.17,14957,17504,"extra CO2 credited, t a year, mean over sites"
-"Mount Keith, Western Australia","dearest reading: half reacts, 3.7 t/ha",252,121,2.08,8298,17504,"extra CO2 credited, t a year, mean over sites"
-"Dumont, Quebec","cheapest reading: half reacts, 15.0 t/ha",166,202,0.82,19230,15770,"extra CO2 credited, t a year, mean over sites"
-"Dumont, Quebec","dearest reading: quarter reacts, 3.7 t/ha",273,202,1.35,11628,15770,"extra CO2 credited, t a year, mean over sites"
-"Crawford, Ontario","cheapest reading: half reacts, 15.0 t/ha",292,202,1.45,11894,17282,"extra CO2 credited, t a year, mean over sites"
-"Crawford, Ontario","dearest reading: quarter reacts, 3.7 t/ha",679,202,3.31,5073,17282,"extra CO2 credited, t a year, mean over sites"
-"Mount Keith, Western Australia",weekly churning,214,121,1.76,9633,17268,factor on 24 t/ha a year of extra uptake
-"Dumont, Quebec",weekly churning,241,202,1.19,7279,8716,factor on 24 t/ha a year of extra uptake
-"Baptiste, British Columbia",weekly churning,304,175,1.73,4249,7475,factor on 24 t/ha a year of extra uptake
+"Mount Keith, Western Australia","cheapest reading: quarter (derived) reacts, 15.0 t/ha",141,121,1.17,14957,17504,"extra CO2 credited, t a year, mean over sites"
+"Mount Keith, Western Australia","dearest reading: half reacts, 3.2 t/ha",256,121,2.11,8162,17504,"extra CO2 credited, t a year, mean over sites"
+"Dumont, Quebec","cheapest reading: 55 % reacts, 15.0 t/ha",165,202,0.82,19339,15770,"extra CO2 credited, t a year, mean over sites"
+"Dumont, Quebec","dearest reading: quarter (derived) reacts, 3.2 t/ha",277,202,1.37,11458,15770,"extra CO2 credited, t a year, mean over sites"
+"Crawford, Ontario","cheapest reading: 55 % reacts, 15.0 t/ha",270,202,1.34,12886,17282,"extra CO2 credited, t a year, mean over sites"
+"Crawford, Ontario","dearest reading: quarter (derived) reacts, 3.2 t/ha",689,202,3.36,4997,17282,"extra CO2 credited, t a year, mean over sites"
+"Mount Keith, Western Australia",weekly churning,224,121,1.83,9214,17268,factor on 21 t/ha a year of extra uptake
+"Dumont, Quebec",weekly churning,252,202,1.24,6962,8716,factor on 21 t/ha a year of extra uptake
+"Baptiste, British Columbia",weekly churning,318,175,1.80,4064,7475,factor on 21 t/ha a year of extra uptake

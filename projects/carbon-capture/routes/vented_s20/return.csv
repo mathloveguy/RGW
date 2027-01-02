@@ -1,0 +1,13 @@
+quantity,value,tag
+"mean depth of the Gulf, m",38.0,S xue
+"mean wind, m/s",5.5,A
+"gas transfer speed, m/day",2.26,D
+"sea CO2 pressure near Qatar, uatm",458,"X; the air was 412, so this sea gives off CO2"
+years to fill a CO2 deficit in a mixed Gulf,0.874,D on A
+"filled before the water leaves, if it stays 1.2 years",0.579,D on X
+"filled before the water leaves, if it stays 3.0 years",0.774,D on X
+"filled before the water leaves, if it stays 5.0 years",0.851,D on X
+"used: back from the air within ten years, low",0.65,A on D
+"used, mode",0.82,A on D
+"used, high",0.93,A on D
+used if acid is dosed,0,D: alkalinity is gone; outside the subject

@@ -1,5 +1,9 @@
 site,province,machine_c0,target20,floor,if_works,steady_expected,with_road,steady_ratio,pass_if_works,pass_steady,pass_road,net_t_per_yr,chance_never_stable
-Dumont,Quebec,1010,202,28,99-147,153-251,254-417,0.152-0.248,yes,in part,no,11585-19145,0.86
-Baptiste,British Columbia,873,175,39,159-257,240-403,376-633,0.275-0.462,in part,no,no,6564-11097,0.84
-Crawford,Ontario,1010,202,66,161-364,270-628,401-935,0.268-0.622,in part,no,no,5053-11847,0.84
-Turnagain,British Columbia,873,175,55,177-288,280-497,505-900,0.321-0.570,no,no,no,5158-9221,0.88
+Dumont,Quebec,1010,202,28,98-145,153-241,252-400,0.151-0.238,yes,in part,no,12088-19254,0.86
+Dumont (derived share 0.25),Quebec,1010,202,28,116-178,190-306,314-508,0.188-0.303,yes,in part,no,9482-15418,0.86
+Baptiste,British Columbia,873,175,39,138-192,225-295,352-463,0.258-0.338,in part,no,no,8995-11863,0.84
+Baptiste (derived share 0.25),British Columbia,873,175,39,202-260,309-409,485-642,0.354-0.468,no,no,no,6475-8578,0.84
+Crawford,Ontario,1010,202,66,149-345,250-591,371-879,0.247-0.585,in part,no,no,5375-12836,0.84
+Crawford (derived share 0.25),Ontario,1010,202,66,286-444,471-771,701-1148,0.467-0.763,no,no,no,4114-6751,0.84
+Turnagain,British Columbia,873,175,55,177-236,278-396,502-717,0.318-0.454,no,no,no,6487-9288,0.88
+Turnagain (derived share 0.25),British Columbia,873,175,55,226-291,373-505,675-914,0.428-0.578,no,no,no,5082-6891,0.88
