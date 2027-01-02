@@ -1,99 +1,103 @@
 place,design,case,steady_expected,ratio
-Iceland,D,"design (first 50,000 draws)",306,0.333
-Iceland,D,no technology pilot,317,0.345
-Iceland,D,no enzyme: 0.06 mm/s,1990,2.17
+Iceland,D,"design (first 50,000 draws)",314,0.342
+Iceland,D,with the pilot gate (carried before the red team),306,0.333
+Iceland,D,clogging also cuts output 5 % (as before the red team),317,0.345
+Iceland,D,no enzyme: 0.06 mm/s,1970,2.14
 Iceland,D,as fast as glycine: 1.63 mm/s,271,0.295
-Iceland,D,ten times faster than glycine,220,0.239
-Iceland,D,enzyme free and everlasting,272,0.297
-Iceland,D,enzyme life a third,374,0.407
-Iceland,D,steam at the least possible,287,0.312
-Iceland,D,heat free of charge,291,0.316
-Iceland,D,condensers at half price,298,0.325
-Iceland,D,condensers at twice the price,323,0.351
-Iceland,D,vacuum column at the DOE report's price,334,0.364
-Iceland,D,vacuum column free,273,0.297
-Iceland,D,"condensers, column and vacuum pumps all free",246,0.268
-Iceland,D,"the same, heat free, enzyme free",196,0.213
-Iceland,D,no closures,302,0.329
-Iceland,D,"after 1,000 plants",280,0.304
-Iceland,D,no extra turbine back pressure,288,0.314
-Iceland,D,absorption rate certain at 1.15 mm/s,295,0.321
-Iceland,D,every new input at its central value,261,0.283
-Iceland,D,fan power does not grow with the surface,293,0.319
-Iceland,D,CO2 pressure over the solution times 0.80,305,0.332
-Iceland,D,CO2 pressure over the solution times 1.25,308,0.335
+Iceland,D,ten times faster than glycine,221,0.241
+Iceland,D,enzyme free and everlasting,278,0.302
+Iceland,D,enzyme life a third,386,0.42
+Iceland,D,steam at the least possible,293,0.318
+Iceland,D,heat free of charge,297,0.324
+Iceland,D,condensers at half price,306,0.333
+Iceland,D,condensers at twice the price,331,0.36
+Iceland,D,vacuum column at the DOE report's price,343,0.373
+Iceland,D,vacuum column free,279,0.304
+Iceland,D,"condensers, column and vacuum pumps all free",252,0.274
+Iceland,D,"the same, heat free, enzyme free",199,0.217
+Iceland,D,no closures,310,0.337
+Iceland,D,"after 1,000 plants",287,0.312
+Iceland,D,no extra turbine back pressure,295,0.321
+Iceland,D,absorption rate certain at 1.15 mm/s,294,0.32
+Iceland,D,every new input at its central value,258,0.281
+Iceland,D,fan power does not grow with the surface,299,0.326
+Iceland,D,CO2 pressure over the solution times 0.80,313,0.34
+Iceland,D,CO2 pressure over the solution times 1.25,315,0.343
 Iceland,D,"if it works, every new input at its best end",126,0.137
-Iceland,C,"design (first 50,000 draws)",1410,1.53
-Iceland,C,no technology pilot,1510,1.64
-Iceland,C,no enzyme: 0.06 mm/s,6510,7.09
-Iceland,C,as fast as glycine: 1.63 mm/s,1320,1.44
-Iceland,C,ten times faster than glycine,1200,1.31
-Iceland,C,enzyme free and everlasting,1340,1.46
-Iceland,C,enzyme life a third,1550,1.69
-Iceland,C,steam at the least possible,1040,1.13
-Iceland,C,heat free of charge,619,0.673
-Iceland,C,condensers at half price,1380,1.5
-Iceland,C,condensers at twice the price,1470,1.6
-Iceland,C,vacuum column at the DOE report's price,1470,1.6
-Iceland,C,vacuum column free,1340,1.45
-Iceland,C,"condensers, column and vacuum pumps all free",1180,1.28
-Iceland,C,"the same, heat free, enzyme free",315,0.343
-Iceland,C,no closures,1400,1.52
-Iceland,C,"after 1,000 plants",1330,1.45
-Iceland,C,absorption rate certain at 1.15 mm/s,1380,1.5
-Iceland,C,every new input at its central value,1150,1.25
-Iceland,C,fan power does not grow with the surface,1360,1.48
-Iceland,C,CO2 pressure over the solution times 0.80,1400,1.52
-Iceland,C,CO2 pressure over the solution times 1.25,1420,1.54
+Iceland,C,"design (first 50,000 draws)",1500,1.63
+Iceland,C,with the pilot gate (carried before the red team),1410,1.53
+Iceland,C,clogging also cuts output 5 % (as before the red team),1510,1.64
+Iceland,C,no enzyme: 0.06 mm/s,6450,7.02
+Iceland,C,as fast as glycine: 1.63 mm/s,1400,1.52
+Iceland,C,ten times faster than glycine,1280,1.39
+Iceland,C,enzyme free and everlasting,1420,1.55
+Iceland,C,enzyme life a third,1650,1.8
+Iceland,C,steam at the least possible,1050,1.15
+Iceland,C,heat free of charge,650,0.707
+Iceland,C,condensers at half price,1470,1.6
+Iceland,C,condensers at twice the price,1560,1.7
+Iceland,C,vacuum column at the DOE report's price,1560,1.7
+Iceland,C,vacuum column free,1420,1.55
+Iceland,C,"condensers, column and vacuum pumps all free",1250,1.36
+Iceland,C,"the same, heat free, enzyme free",328,0.357
+Iceland,C,no closures,1490,1.62
+Iceland,C,"after 1,000 plants",1420,1.54
+Iceland,C,absorption rate certain at 1.15 mm/s,1450,1.58
+Iceland,C,every new input at its central value,1140,1.24
+Iceland,C,fan power does not grow with the surface,1440,1.57
+Iceland,C,CO2 pressure over the solution times 0.80,1490,1.62
+Iceland,C,CO2 pressure over the solution times 1.25,1510,1.64
 Iceland,C,"if it works, every new input at its best end",582,0.633
 Iceland,D,boiled at 21 C,not possible,
-Iceland,D,boiled at 31 C,317,0.345
-Kenya,D,"design (first 50,000 draws)",981,1.09
-Kenya,D,no technology pilot,1030,1.15
-Kenya,D,no enzyme: 0.06 mm/s,25600,28.5
-Kenya,D,as fast as glycine: 1.63 mm/s,861,0.959
-Kenya,D,ten times faster than glycine,700,0.78
-Kenya,D,enzyme free and everlasting,917,1.02
-Kenya,D,enzyme life a third,1110,1.24
-Kenya,D,steam at the least possible,839,0.934
-Kenya,D,heat free of charge,700,0.779
-Kenya,D,condensers at half price,958,1.07
-Kenya,D,condensers at twice the price,1030,1.14
-Kenya,D,vacuum column at the DOE report's price,1050,1.17
-Kenya,D,vacuum column free,899,1
-Kenya,D,"condensers, column and vacuum pumps all free",840,0.935
-Kenya,D,"the same, heat free, enzyme free",494,0.55
-Kenya,D,no closures,972,1.08
-Kenya,D,"after 1,000 plants",927,1.03
-Kenya,D,no extra turbine back pressure,675,0.752
-Kenya,D,absorption rate certain at 1.15 mm/s,940,1.05
-Kenya,D,every new input at its central value,837,0.932
-Kenya,D,fan power does not grow with the surface,855,0.952
-Kenya,D,CO2 pressure over the solution times 0.80,976,1.09
-Kenya,D,CO2 pressure over the solution times 1.25,987,1.1
+Iceland,D,boiled at 31 C,326,0.354
+Kenya,D,"design (first 50,000 draws)",1020,1.14
+Kenya,D,with the pilot gate (carried before the red team),981,1.09
+Kenya,D,clogging also cuts output 5 % (as before the red team),1030,1.15
+Kenya,D,no enzyme: 0.06 mm/s,25400,28.3
+Kenya,D,as fast as glycine: 1.63 mm/s,878,0.978
+Kenya,D,ten times faster than glycine,720,0.802
+Kenya,D,enzyme free and everlasting,956,1.06
+Kenya,D,enzyme life a third,1160,1.29
+Kenya,D,steam at the least possible,861,0.959
+Kenya,D,heat free of charge,727,0.81
+Kenya,D,condensers at half price,1000,1.11
+Kenya,D,condensers at twice the price,1070,1.19
+Kenya,D,vacuum column at the DOE report's price,1090,1.22
+Kenya,D,vacuum column free,939,1.05
+Kenya,D,"condensers, column and vacuum pumps all free",878,0.977
+Kenya,D,"the same, heat free, enzyme free",512,0.57
+Kenya,D,no closures,1020,1.13
+Kenya,D,"after 1,000 plants",969,1.08
+Kenya,D,no extra turbine back pressure,698,0.777
+Kenya,D,absorption rate certain at 1.15 mm/s,956,1.06
+Kenya,D,every new input at its central value,832,0.927
+Kenya,D,fan power does not grow with the surface,882,0.983
+Kenya,D,CO2 pressure over the solution times 0.80,1020,1.14
+Kenya,D,CO2 pressure over the solution times 1.25,1030,1.15
 Kenya,D,"if it works, every new input at its best end",375,0.418
-Kenya,C,"design (first 50,000 draws)",3720,4.15
-Kenya,C,no technology pilot,4120,4.59
-Kenya,C,no enzyme: 0.06 mm/s,98700,110
-Kenya,C,as fast as glycine: 1.63 mm/s,3320,3.69
-Kenya,C,ten times faster than glycine,2830,3.15
-Kenya,C,enzyme free and everlasting,3590,4
-Kenya,C,enzyme life a third,3990,4.45
-Kenya,C,steam at the least possible,2410,2.68
-Kenya,C,heat free of charge,1480,1.65
-Kenya,C,condensers at half price,3650,4.06
-Kenya,C,condensers at twice the price,3870,4.31
-Kenya,C,vacuum column at the DOE report's price,3870,4.31
-Kenya,C,vacuum column free,3550,3.95
-Kenya,C,"condensers, column and vacuum pumps all free",3160,3.52
-Kenya,C,"the same, heat free, enzyme free",781,0.869
-Kenya,C,no closures,3700,4.12
-Kenya,C,"after 1,000 plants",3550,3.96
-Kenya,C,absorption rate certain at 1.15 mm/s,3570,3.97
-Kenya,C,every new input at its central value,2870,3.19
-Kenya,C,fan power does not grow with the surface,3170,3.53
-Kenya,C,CO2 pressure over the solution times 0.80,3700,4.12
-Kenya,C,CO2 pressure over the solution times 1.25,3750,4.18
+Kenya,C,"design (first 50,000 draws)",4100,4.57
+Kenya,C,with the pilot gate (carried before the red team),3720,4.15
+Kenya,C,clogging also cuts output 5 % (as before the red team),4120,4.59
+Kenya,C,no enzyme: 0.06 mm/s,98000,109
+Kenya,C,as fast as glycine: 1.63 mm/s,3590,4
+Kenya,C,ten times faster than glycine,3080,3.43
+Kenya,C,enzyme free and everlasting,3950,4.4
+Kenya,C,enzyme life a third,4400,4.9
+Kenya,C,steam at the least possible,2470,2.75
+Kenya,C,heat free of charge,1610,1.8
+Kenya,C,condensers at half price,4020,4.48
+Kenya,C,condensers at twice the price,4260,4.75
+Kenya,C,vacuum column at the DOE report's price,4260,4.74
+Kenya,C,vacuum column free,3910,4.36
+Kenya,C,"condensers, column and vacuum pumps all free",3490,3.89
+Kenya,C,"the same, heat free, enzyme free",849,0.945
+Kenya,C,no closures,4070,4.54
+Kenya,C,"after 1,000 plants",3920,4.36
+Kenya,C,absorption rate certain at 1.15 mm/s,3860,4.3
+Kenya,C,every new input at its central value,2850,3.18
+Kenya,C,fan power does not grow with the surface,3440,3.83
+Kenya,C,CO2 pressure over the solution times 0.80,4080,4.54
+Kenya,C,CO2 pressure over the solution times 1.25,4140,4.61
 Kenya,C,"if it works, every new input at its best end",1360,1.51
 Kenya,D,boiled at 28 C,not possible,
-Kenya,D,boiled at 38 C,1180,1.31
+Kenya,D,boiled at 38 C,1240,1.38

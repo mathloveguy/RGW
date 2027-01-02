@@ -60,7 +60,7 @@ def equip(p, des, cond, col, site):
     rho = WET * pw(p["ts"]) * .018 / R_ / (p["ts"] + 273.15); area = p["vap"] / YR * math.sqrt(rho) / FFAC
     return dict(condensers=2 * cond * kw, **{"cooling tower": TOWER * kw if des == "C" else 0., "vacuum column": area * COLH * col, "lean-rich exchanger": p["duty"] * 1e6 / YR / 1000 / (UHX * 5) * HX,
                 "vacuum pumps": VACP * p["suct"] / SUCT0, "solution pumps": PUMPS * p["sol"] / 300})
-def run(site, des, ts, f, draws=N, works=False, first=False, gate=True, ov=None, n=STABLE, freeheat=False, close=None, size=None, free=(), fanscale=True):
+def run(site, des, ts, f, draws=N, works=False, first=False, gate=False, ov=None, n=STABLE, freeheat=False, close=None, size=None, free=(), fanscale=True, clogcut=False):
     ov = ov or {}; sp = B["spec"](site); fs = {k: T(ov.get(k, v)) for k, v in sp.items()}; g = {k: T(ov[k]) if k in ov else inv5[k] for k in IN5}
     h4 = {k: T(ov[k]) if k in ov else ns["inv"][k] for k in NEW}; names4 = list(NEW); loc = B["S"][site]["loc"]; names5 = list(IN5)
     mid = {k: ov.get(k, IN5[k])[1] for k in IN5}; p0 = phys(site, des, ts, f, mid["k"], mid["ineff"], mid["dh"])
@@ -81,7 +81,7 @@ def run(site, des, ts, f, draws=N, works=False, first=False, gate=True, ov=None,
         up = 1. if works else h4["uptake"](q[IX["u"]]); u = .90 if works else v["host"] * v["rel_spared"] * min(1., up)
         if des == "D" and site == "Iceland" and not works: u *= 1 - v["ice"]
         if first: u = T((.2, .5, .85))(q[IX["u"]])
-        clog = not works and q[-2] < B["P_CLOG"]; closed = not works and q[-1] < (B["P_CLOSE"] if close is None else close); u *= .95 if clog else 1.; half = .5 if closed else 1.
+        clog = not works and q[-2] < B["P_CLOG"]; closed = not works and q[-1] < (B["P_CLOSE"] if close is None else close); u *= .95 if clog and clogcut else 1.; half = .5 if closed else 1.
         fac = N3["FAC"][1] if works else (1. if x[0] < N3["P_NOFAC"] else N3["inv"]["fac"]((x[0] - N3["P_NOFAC"]) / (1 - N3["P_NOFAC"])))
         learn = overp(q[IX["price"]]) if first else (1 - d["lr"]) ** math.log2(n) * (1. if works else d["price"])
         E = equip(p, des, w["cond"], w["col"], site)
@@ -114,8 +114,8 @@ def best(site, des):
 def main():
     DES = {(s, d): best(s, d) for s in SITES for d in "CD"}; R = {}; PN = B["PN"]
     for (s, d), (ts, f) in DES.items():
-        w = run(s, d, ts, f, 1, works=True); c = run(s, d, ts, f); un = run(s, d, ts, f, 50_000, gate=False); fi = run(s, d, ts, f, 50_000, first=True)
-        never = 1 - (1 - PN) * c["ok"]; t = c["size"] * 1e6 * c["net"]
+        w = run(s, d, ts, f, 1, works=True); c = run(s, d, ts, f); un = run(s, d, ts, f, gate=True, clogcut=True); fi = run(s, d, ts, f, 50_000, first=True)
+        never = PN; t = c["size"] * 1e6 * c["net"]
         R[s, d] = dict(w=w, c=c, un=un, fi=fi, never=never, floor=sum(B["geo"]["commodity_floor"](s)), t=t, d=(1 - never) * (c["e"] + ns["PILOT"] / (STABLE * t) * ANN) + never * FALL[s])
     # ---- physics tables
     rate = [["plain 0.5 M potassium carbonate, pH 11", .06, "S"], ["same with 1 g/L carbonic anhydrase", 1.15, "S"], ["same with 2 g/L carbonic anhydrase", 1.51, "S"], ["lowest in the patent's pH series with 1 g/L enzyme", .32, "S"],
@@ -156,8 +156,8 @@ def main():
             def t(lab, **a):
                 r = run(s, d, a.pop("ts", ts), a.pop("f", f), M, **a); te.append([s, d, lab, sig(r["e"]) if r else "not possible", sig(r["e"] / C0[s], 3) if r else ""])
             one = lambda x: (x, x * 1.000001, x * 1.000002)
-            t("design (first 50,000 draws)"); t("no technology pilot", gate=False)
-            t("no enzyme: 0.06 mm/s", ov=dict(k=one(.06)), gate=False); t("as fast as glycine: 1.63 mm/s", ov=dict(k=one(1.63))); t("ten times faster than glycine", ov=dict(k=one(16.3)))
+            t("design (first 50,000 draws)"); t("with the pilot gate (carried before the red team)", gate=True, clogcut=True); t("clogging also cuts output 5 % (as before the red team)", clogcut=True)
+            t("no enzyme: 0.06 mm/s", ov=dict(k=one(.06))); t("as fast as glycine: 1.63 mm/s", ov=dict(k=one(1.63))); t("ten times faster than glycine", ov=dict(k=one(16.3)))
             t("enzyme free and everlasting", ov=dict(load=one(1e-6))); t("enzyme life a third", ov=dict(elife=(.17, .5, 1.))); t("steam at the least possible", ov=dict(ineff=one(1.))); t("heat free of charge", freeheat=True)
             t("condensers at half price", ov=dict(cond=(10., 14.5, 22.5))); t("condensers at twice the price", ov=dict(cond=(40., 58., 90.))); t("vacuum column at the DOE report's price", ov=dict(col=(1.5e4, 2.4e4, 3e4))); t("vacuum column free", free=("vacuum column",))
             t("condensers, column and vacuum pumps all free", free=("condensers", "vacuum column", "vacuum pumps", "cooling tower")); t("the same, heat free, enzyme free", free=("condensers", "vacuum column", "vacuum pumps", "cooling tower"), freeheat=True, ov=dict(load=one(1e-6)))
@@ -185,17 +185,17 @@ def main():
             r = R[s, d]; c0 = C0[s]; c = r["c"]; yn = lambda v: "yes" if v <= .2 * c0 else "no"; tt = r["t"] if d == "D" else 0
             rat.append([s + ": geothermal heat beside basalt", B["PLACE"][s], "A", sig(c0), sig(.2 * c0), NM[d], STABLE, sig(r["floor"]), sig(r["w"]["e"]), sig(c["e"]), sig(r["d"]), sig(r["never"], 2), sig(r["fi"]["e"]), sig(r["floor"] / c0, 2), sig(r["w"]["e"] / c0, 3), sig(c["e"] / c0, 3), sig(r["d"] / c0, 3),
                         yn(c["e"]), yn(r["d"]), int(float(sig(tt))), ("steam-handling plant and extra wet surface" if d == "D" else "steam boiled off with the CO2") + ": carbonate loaded from air holds too little CO2 pressure" + ("" if d == "D" else "; the heat need exceeds what the field can give, so no tonnes")])
-            for v, x, lo in (("current cost (T3)", c0, low[s.lower()]), ("floor (T3)", r["floor"], r["floor"]), ("if it works (T3): after 100 plants", r["w"]["e"], r["floor"]), ("steady expected (S20)", c["e"], c["p10"]), ("steady expected (S20) without pilot gate", r["un"]["e"], r["un"]["p10"]), ("expected (E20)", r["d"], c["p10"]), ("expected (E20): first plant", r["fi"]["e"], r["fi"]["p10"])):
+            for v, x, lo in (("current cost (T3)", c0, low[s.lower()]), ("floor (T3)", r["floor"], r["floor"]), ("if it works (T3): after 100 plants", r["w"]["e"], r["floor"]), ("steady expected (S20)", c["e"], c["p10"]), ("steady expected (S20) with pilot gate", r["un"]["e"], r["un"]["p10"]), ("expected (E20)", r["d"], c["p10"]), ("expected (E20): first plant", r["fi"]["e"], r["fi"]["p10"])):
                 led.append(["iceland5_s20 %s %s" % (d, s), v, "sibling baseline (routes/baseline_t3)" if v[:3] == "cur" else "AI calculation", 2025, "", "", sig(x), sig(lo), "A", sig(tt / 1e6, 2), "capital, upkeep, staff, carbonate, enzyme, packing, power, heat, storage, wells, monitoring, host fee, net factor",
                             ("PAPER CASE: " if x <= 100 else "") + ("audited cost" if v[:3] == "cur" else "no such plant; permits, land, grid link"), "steam per tonne", "ivcap;novozymes;patent_ca;netl_pc;iceland4_s20", "D"])
-            spr.append([s, d, sig(c["e"]), sig(c["p10"]), sig(c["p50"]), sig(c["p90"]), sig(c["share"], 2), sig(c["net"], 3), sig(r["un"]["e"]), sig(c["ok"], 2), sig(r["never"], 2)])
+            spr.append([s, d, sig(c["e"]), sig(c["p10"]), sig(c["p50"]), sig(c["p90"]), sig(c["share"], 2), sig(c["net"], 3), sig(r["un"]["e"]), sig(r["un"]["ok"], 2), sig(r["never"], 2)])
     write("ratios.csv", hdr, rat); write("ledger.csv", lh, led)
-    write("spread.csv", ["place", "design", "steady_expected", "p10", "median", "p90", "share_of_draws_at_or_below_20pct", "net_share_of_nameplate", "without_gate", "technology_pilot_passes", "never_stable"], spr)
+    write("spread.csv", ["place", "design", "steady_expected", "p10", "median", "p90", "share_of_draws_at_or_below_20pct", "net_share_of_nameplate", "with_pilot_gate", "technology_pilot_passes", "never_stable"], spr)
     inp = [[k, *[sig(x) for x in v], TAG5[k]] for k, v in IN5.items()] + [[a, "", b, "", c] for a, b, c in (("CO2 pressure over 20 % carbonate, 50 C, 10 % converted, psia", .023, "[S] read off figure 2-4, perhaps 20 % either way [A]"), ("water pressure over it at 50 C, psia", 1.6, "[S] figure 2-5"),
         ("carbonate, mol per litre", C_K, "[D] on [S]"), ("CO2 in air, ppm", 420, "[N]"), ("share of CO2 taken from the air", TAKE, "[A, N]"), ("packing wetted and in use", WETTED, "[A, N]"), ("lean over rich conversion", .5, "[D] least steam"), ("lean-rich approach, K", 5, "[A]"), ("vacuum pump efficiency", .6, "[A]"),
         ("outdoor air Iceland / Kenya, C", "5 / 18", "[A]"), ("cooled steam Iceland / Kenya, C", "15 / 24", "[A]"), ("cooling tower for design C, $/kWth", TOWER, "[D] on [S]: NETL cooling-water system $46.1 M for 656 MWth, 2011"), ("vacuum column packing height, m", COLH, "[A]; DOE report 16-19 m for a wider swing [S]"), ("vapour load factor, Pa^0.5", FFAC, "[A]"),
         ("lean-rich exchanger, $/m2", HX, "[A]"), ("vacuum pumps at 4,400 m3 of gas per t, $ per t/y", VACP, "[D] on [S]: DOE report $20 M at 3 psia, 1.4 to 2025 and about 3.5 Mt/y [A]; scaled with gas volume"), ("solution pumps, $ per t/y at 300 m3/t", PUMPS, "[A]"), ("share of the station's condenser heat used at most", SHARE, "[A]"), ("station condenser heat Iceland, MW", sig(HOSTMW["Iceland"]), "[D] on [S], N"), ("station condenser heat Kenya, MW", sig(HOSTMW["Kenya"]), "[D] on [S], N"),
-        ("gate: heat at most, times plan", 1.3, "[A]"), ("gate: surface at most, times plan", 1.6, "[A]"))]
+        ("gate: heat at most, times plan (gated reading only)", 1.3, "[A]"), ("gate: surface at most, times plan (gated reading only)", 1.6, "[A]"))]
     write("inputs.csv", ["input", "low", "mode", "high", "tag"], inp + [[("" if a[0][:9] == "inherited" else "iceland4_s20: ") + a[0], *a[1:]] for a in list(csv.reader(open(os.path.join(ROUTES, "iceland4_s20", "inputs.csv"), newline="")))[1:]])
     for f in ("rate.csv", "steam_limit.csv", "sizing.csv", "budget.csv", "spread.csv", "tests.csv", "ratios.csv"): print("==", f); print(open(os.path.join(HERE, f)).read())
 if __name__ == "__main__": main()

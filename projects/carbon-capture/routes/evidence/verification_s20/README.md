@@ -1,8 +1,10 @@
 # Do the 20 % campaign's cited figures match their sources? (batches A to D)
 
+> **Later finding (2 January 2027, red team):** the Dumont, Mount Keith and fourth-Icelandic figures from the audits below are superseded: Iceland is $242 against $184, Dumont designed in $267-355 against $202 (a miss; "passes in part" is withdrawn), Mount Keith $248-362 against $121 (see the last section).
+
 2 January 2027. AI audits by fresh sessions, one per batch, each followed by AI adjudication. Desk work: nothing measured, nobody contacted, no expert review. It asks whether a cited figure is on the cited page with the same meaning, and does not test whether the source, model or assumption is right.
 
-**Result.** Of 142 figures, 100 match. Four differ, nine carry another meaning (one of them withdrawn on adjudication), 13 are not on the cited page and 16 would not open. No machine result turns a miss into a pass or the reverse. The audits moved the two closest results **away** from the target: Dumont with carbonation designed in is now $177-241 against $202 and passes or misses with the length of the winter, and the fourth Icelandic design is $227 against $184.
+**Result.** Of 142 figures, 100 match. Four differ, nine carry another meaning (one of them withdrawn on adjudication), 13 are not on the cited page and 16 would not open. No machine result turns a miss into a pass or the reverse. The audits moved the two closest results **away** from the target: Dumont with carbonation designed in became $177-241 against $202 and passes or misses with the length of the winter, and the fourth Icelandic design became $227 against $184.
 
 ## What changed after each audit
 
@@ -72,7 +74,7 @@ Plant carbon ([biogenic_s20](../../biogenic_s20/README.md), last section):
 5. **Pulp mill, tonnes avoided against captured: wrong for Alberta, right for Korea** (capture $114 -> $96; Korea $213 -> $206 and $305 -> $298).
 6. **Alberta storage price: right,** assumed; $15 more brings $158 to $175, the target itself.
 
-## Where the results stand
+## Where the results stood after batch D
 
 [dumont_grid.csv](dumont_grid.csv) is the record of scratch reruns made on copies of two scripts after batch B; it is not part of the harness, and the revised notes supersede it.
 
@@ -95,3 +97,13 @@ Plant carbon ([biogenic_s20](../../biogenic_s20/README.md), last section):
 - Batch D: the page on mineral scans of 1,420 Dumont samples.
 
 Next: a measured brucite grade for Dumont's tailings and a measured gain from turning at the spacing a mine would use; for Iceland, a measured release heat.
+
+## Red team (2 January 2027)
+
+A fresh AI session was asked to attack the study's conclusion from both sides: too pessimistic and too optimistic. This is AI desk work, not expert review. The checkers of the notes adjudicated the claims; the verdicts here are read from the notes. Claims the notes do not record are not listed. Rows: [redteam.csv](redteam.csv). The labels right and partly are this record's summary of the notes' sections, which do not use them in every case: six claims are labelled right and four partly, none wrong.
+
+**Landed.** The thin-layer gain at Dumont needs about twice the tailings area, which the design did not pay for; Mount Keith used the same gain. The untouched uptake held at the sampled 39,800 t gives no pass. Passes were paid for a longer season than was credited. In Iceland, the pilot's assumed pass marks were removed from the expected cost, and clogging is counted once.
+
+**Did not carry.** The misread-pilot saving lapses with the gate. The plant count stays at 100 and today's cost is unchanged. Thin layers without turning look cheaper only on the withdrawn gain.
+
+**What moved** (stable-state expected cost, dollars a net tonne): Iceland $227 -> $242 and Kenya $294 -> $313; Dumont designed in $177-241 -> $267-355 (target $202), so "passes in part" is withdrawn; retrofit $192-262 -> $290-386; Mount Keith $179-256 -> $248-362 (target $121). No design passes. No source audit was made of the corrected figures.

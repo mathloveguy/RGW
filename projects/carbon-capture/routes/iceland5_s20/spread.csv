@@ -1,5 +1,5 @@
-place,design,steady_expected,p10,median,p90,share_of_draws_at_or_below_20pct,net_share_of_nameplate,without_gate,technology_pilot_passes,never_stable
-Iceland,D,306,236,302,405,0.003,0.621,317,0.71,0.73
-Iceland,C,1410,978,1390,1960,0,0.445,1510,0.7,0.73
-Kenya,D,981,730,973,1340,0,0.498,1030,0.72,0.72
-Kenya,C,3720,2480,3660,5500,0,0.298,4120,0.71,0.73
+place,design,steady_expected,p10,median,p90,share_of_draws_at_or_below_20pct,net_share_of_nameplate,with_pilot_gate,technology_pilot_passes,never_stable
+Iceland,D,314,239,308,420,0.0025,0.63,306,0.71,0.62
+Iceland,C,1500,1010,1470,2150,0,0.441,1410,0.7,0.62
+Kenya,D,1020,747,1010,1430,0,0.499,981,0.72,0.62
+Kenya,C,4100,2600,4010,6570,0,0.285,3720,0.71,0.62

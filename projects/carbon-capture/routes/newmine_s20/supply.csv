@@ -1,33 +1,33 @@
 reacted_share,gain_t_per_ha,net_t_per_yr_passing,sites,net_t_per_yr_passing_at_873,sites_at_873,cold_factor_dumont_crawford
-0.25 derived,21.0,17453,Dumont,17453,Dumont,0.6
-0.25 derived,15.0,15418,Dumont,0,none,0.6
-0.25 derived,7.9,0,none,0,none,0.6
-0.25 derived,3.2,0,none,0,none,0.6
-0.40,21.0,20580,Dumont,20580,Dumont,0.6
-0.40,15.0,18545,Dumont,18545,Dumont,0.6
-0.40,7.9,16137,Dumont,0,none,0.6
-0.40,3.2,14542,Dumont,0,none,0.6
-0.50,21.0,20988,Dumont,20988,Dumont,0.6
-0.50,15.0,18953,Dumont,18953,Dumont,0.6
-0.50,7.9,16545,Dumont,0,none,0.6
-0.50,3.2,14951,Dumont,0,none,0.6
-0.55,21.0,21003,Dumont,21003,Dumont,0.6
-0.55,15.0,18968,Dumont,18968,Dumont,0.6
-0.55,7.9,16560,Dumont,0,none,0.6
-0.55,3.2,14966,Dumont,0,none,0.6
-0.25 derived,21.0,14513,Dumont,0,none,0.5
+0.25 derived,21.0,14958,Dumont,0,none,0.59
+0.25 derived,15.0,0,none,0,none,0.59
+0.25 derived,7.9,0,none,0,none,0.59
+0.25 derived,3.2,0,none,0,none,0.59
+0.40,21.0,15227,Dumont,0,none,0.59
+0.40,15.0,0,none,0,none,0.59
+0.40,7.9,0,none,0,none,0.59
+0.40,3.2,0,none,0,none,0.59
+0.50,21.0,15227,Dumont,0,none,0.59
+0.50,15.0,0,none,0,none,0.59
+0.50,7.9,0,none,0,none,0.59
+0.50,3.2,0,none,0,none,0.59
+0.55,21.0,15227,Dumont,0,none,0.59
+0.55,15.0,0,none,0,none,0.59
+0.55,7.9,0,none,0,none,0.59
+0.55,3.2,0,none,0,none,0.59
+0.25 derived,21.0,0,none,0,none,0.5
 0.25 derived,15.0,0,none,0,none,0.5
 0.25 derived,7.9,0,none,0,none,0.5
 0.25 derived,3.2,0,none,0,none,0.5
-0.40,21.0,17119,Dumont,17119,Dumont,0.5
-0.40,15.0,15423,Dumont,0,none,0.5
+0.40,21.0,0,none,0,none,0.5
+0.40,15.0,0,none,0,none,0.5
 0.40,7.9,0,none,0,none,0.5
 0.40,3.2,0,none,0,none,0.5
-0.50,21.0,17459,Dumont,17459,Dumont,0.5
-0.50,15.0,15763,Dumont,0,none,0.5
+0.50,21.0,0,none,0,none,0.5
+0.50,15.0,0,none,0,none,0.5
 0.50,7.9,0,none,0,none,0.5
 0.50,3.2,0,none,0,none,0.5
-0.55,21.0,17471,Dumont,17471,Dumont,0.5
-0.55,15.0,15775,Dumont,0,none,0.5
+0.55,21.0,0,none,0,none,0.5
+0.55,15.0,0,none,0,none,0.5
 0.55,7.9,0,none,0,none,0.5
 0.55,3.2,0,none,0,none,0.5

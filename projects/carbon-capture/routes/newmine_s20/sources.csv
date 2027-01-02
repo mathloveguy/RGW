@@ -9,10 +9,10 @@ dumont_cells,https://core.ac.uk/download/442642401.pdf,"milling-residue cell 1.4
 dumont_kinetic,https://core.ac.uk/download/147048809.pdf,nothing,could not open (403)
 dumont_esia,https://www.ree.environnement.gouv.qc.ca/dossiers/3211-16-008/3211-16-008-18.pdf,nothing,could not open (host not found)
 dumont_2019,https://www.miningweekly.com/article/dumont-nickelcobalt-project-canada-2019-07-12,nothing,could not open (403)
-dumont_status,repository note ../aerate_t3/sources.csv,"no investment decision by July 2026; tailings to the pit after about year 19",earlier search summary
-crawford_schedule,https://magazine.cim.org/en/news/2026/crawford-nickel-project-clears-federal-review-en/,"federal approval July 2026; construction decision 2027; production 2029",search summary only
+dumont_status,repository note ../aerate_t3/sources.csv,no investment decision by July 2026; tailings to the pit after about year 19,earlier search summary
+crawford_schedule,https://magazine.cim.org/en/news/2026/crawford-nickel-project-clears-federal-review-en/,federal approval July 2026; construction decision 2027; production 2029,search summary only
 crawford_wsp,https://iaac-aeic.gc.ca/050/documents/p83857/145854E.pdf,nothing,could not open (too large for the page tool)
-crawford_ipt_press,https://thenarwhal.ca/crawford-nickel-carbon-storage/,"injection expected to use the brucite fully",search summary only
+crawford_ipt_press,https://thenarwhal.ca/crawford-nickel-carbon-storage/,injection expected to use the brucite fully,search summary only
 turnagain_schedule,https://www.miningnewsnorth.com/story/2026/12/18/northern-neighbors/giga-metals-discovers-new-turnagain-targets/9994.html,no construction or production date found,search summary only
 farm_disking,https://www.canr.msu.edu/farm_management/uploads/files/2025%20Custom%20Work%20Rates%20Summary%20FINAL%20v4.pdf,"contract disking about USD 19-22 an acre (46-55 a hectare), ownership included",search summary only (page read returned empty)
 mineral_s20,../mineral_s20/README.md,"draws, risks, road; check section",repository note read
@@ -26,9 +26,9 @@ crawford_ipt_eng,https://www.engineeringnews.co.za/article/canada-nickel-tests-n
 dumont_columns,https://link.springer.com/10.1007/s11356-017-8735-9,nothing,second session: sends readers to a sign-in page; not followed
 evidence_tailings,../evidence/tailings/README.md,hired swamp dozer USD 185-230 a hectare a pass; soft beaches need scrolling first,repository note read
 standing_s20,../standing_s20/README.md,"Dumont 199, and 160-259 across readings",repository note read
-paulo2023,https://static1.squarespace.com/static/5806b872ff7c50adea9acb25/t/65e4debcabb59e1f083b0e33/1709498065427/Paulo+et+al.%2C+2023+-+Appl+Geochem.pdf,"[S] model: about 40 % of the brucite at Mount Keith carbonates",read by the audit session; text checked here
+paulo2023,https://static1.squarespace.com/static/5806b872ff7c50adea9acb25/t/65e4debcabb59e1f083b0e33/1709498065427/Paulo+et+al.%2C+2023+-+Appl+Geochem.pdf,[S] model: about 40 % of the brucite at Mount Keith carbonates,read by the audit session; text checked here
 zeyen2022,"https://static1.squarespace.com/static/5806b872ff7c50adea9acb25/t/65e4e0cb4687304c21f951ff/1709498583960/Zeyen+et+al,+2022+-+Frontiers+in+Climate.pdf","[S] half carbonated before burial, no measurement there",read by the audit session
-mriwa2025,https://www.mriwa.wa.gov.au/wp-content/uploads/2025/06/Oskierski-Tech-MRIWA.pdf,"[S] about 55 %, one slide line",read by the audit session
+mriwa2025,https://www.mriwa.wa.gov.au/wp-content/uploads/2025/06/Oskierski-Tech-MRIWA.pdf,"[S] about 55 % at Mount Keith; over 80 % of brucite can react if the deposition rate falls from 50 to 25 cm a year (credited to Wilson 2014); no thickness, area or exposure time",read again after the red team
 dumont_imwa2015,https://www.imwa.info/docs/imwa_2015/IMWA2015_Hadji_Babacar_Kandji_069.pdf,"pilot tailings MgO 42.49 %, SiO2 35.10 %; brucite seen by XRD, no content",opened (pages 1-7)
 dumont_geomet2016,http://www.ceecthefuture.org/wp-content/uploads/2016/04/CMP2016_Geometallurgical-Modeling-of-the-Dumont-Deposit.pdf,"dunite over 90 % serpentine; brucite named, no content",opened (pages 1-10 of 13)
 dumont_ghgt13,https://depositum.uqat.ca/id/eprint/1020/1/beaudoinetal_pe_2017_vf.pdf,no Dumont brucite content,opened
@@ -37,12 +37,15 @@ dumont_technical_report,https://filecache.investorroom.com/mr5ircnw_karora/314/d
 dumont_kinetic_2017,https://www.sciencedirect.com/science/article/abs/pii/S0883292716301731,nothing,refused (403)
 dumont_toronto_thesis,https://utoronto.scholaris.ca/server/api/core/bitstreams/8cfb56b7-6e8e-4cdf-9818-bd853d66e780/content,nothing,refused (403)
 imwa2015_check,https://www.imwa.info/docs/imwa_2015/IMWA2015_Hadji_Babacar_Kandji_069.pdf,"oxides, loss on ignition and carbon of one pilot tailings sample; brucite named, no content",check of the revision: opened and read as text
-power2020_cold,https://www.remineralize.org/wp-content/uploads/2022/01/Power-et-al-2020.pdf,"uptake cut by about 40 % for five months below freezing at Baptiste (estimate)",check of the revision: opened and read as text
-amos_climate,https://weatherspark.com/y/20437/Average-Weather-in-Amos-Quebec-Canada-Year-Round,"monthly means: November to March below freezing, April 34 F; snow to mid-May",check of the revision: opened
-beaudoin2017,https://depositum.uqat.ca/id/eprint/1020/,"no brucite content; snow and frozen ground change air flow in a Quebec heap",check of the revision: opened and read as text
+power2020_cold,https://www.remineralize.org/wp-content/uploads/2022/01/Power-et-al-2020.pdf,uptake cut by about 40 % for five months below freezing at Baptiste (estimate),check of the revision: opened and read as text
+amos_climate,https://weatherspark.com/y/20437/Average-Weather-in-Amos-Quebec-Canada-Year-Round,"monthly means: November to March below freezing, April 34 F; snowfall period 8 October to 15 May (31-day snowfall of at least 1 inch), not snow on the ground",check of the revision: opened
+beaudoin2017,https://depositum.uqat.ca/id/eprint/1020/,no brucite content; snow and frozen ground change air flow in a Quebec heap,check of the revision: opened and read as text
 beaudoin2020,https://goldschmidtabstracts.info/2020/153.pdf,no brucite content,check of the revision: opened and read as text
 srk_dumont,https://www.srk.com/en/publications/estimating-metallurgical-variability-a-case-study,"mineral scans of 1,420 samples; brucite abundance modelled; no figure",check of the revision: search summary only (403)
 dumont_report2013,https://www.miningdataonline.com/reports/Dumont_report_072513.pdf,nothing,check of the revision: not found (404)
 beaudoin_core,https://core.ac.uk/download/304675654.pdf,nothing,check of the revision: could not open (403)
 gras_review,https://core.ac.uk/download/442642401.pdf,"shallow cell water at 0 to -1 C in winter, said to be liquid",check of the revision: search summary only (refused before)
 fpx_cells,https://fpxnickel.com/blog/2021/06/09/fpx-nickel-reports-expanded-field-tests-demonstrating-the-baptiste-deposit-has-unique-potential-to-become-the-nickel-industrys-first-large-scale-carbon-neutral-operation/,"cells 12 cm deep; turned daily for 24 days, about weekly for 59; 5.8 against 2.5 g/kg; 3.7 kg/m2 a year; 15 t a hectare not given",second source audit: opened again
+deposition_note,../minerals/deposition/README.md,"[D] thin layers on the same area at Mount Keith: 11,000 t a year central (1,000-55,000)","sibling note, model"
+amos_normals,"https://en.wikipedia.org/wiki/Amos,_Quebec","[S] monthly means 1971-2000 (credited to Environment Canada): November to March below 0 C, April 0.9, October 4.1",opened after the red team
+dumont_layouts,https://iaac-aeic.gc.ca/050/documents/p66976/101646E.pdf,"[S] layout alternatives: chosen 32 km2 total footprint, least costly; largest 39 km2, most costly; 630 Mt tailings facility",opened; read as text

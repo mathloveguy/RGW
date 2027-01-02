@@ -2,7 +2,7 @@
 
 > **Later finding (2 January 2027):** the outdoor cells' extra uptake is 21 t of CO2 per hectare a year by the company's rate, not 24-26 ([source audit](../evidence/verification_s20/README.md)).
 >
-> **Later finding (2 January 2027):** the carried Dumont and Mount Keith rows are superseded. Dumont retrofit: $115-150 if it works, $192-262 expected (target $202), $345-471 with the road. Mount Keith: $103-129, $179-256 (target $121), $269-385 ([mine note](../mineral_s20/README.md)).
+> **Later finding (2 January 2027):** the carried Dumont and Mount Keith rows are superseded; their thinner-lift gain needs about twice the tailings area. Dumont retrofit: $175-231 if it works, $290-386 expected (target $202), $523-707 with the road. Mount Keith: $143-200, $248-362 (target $121), $373-545. Neither passes ([mine note](../mineral_s20/README.md)).
 
 AI model results from desk work, 2 January 2027; nothing measured; nobody contacted; no expert review; checked and corrected by a second AI session (last section). Evidence: two short web searches, much of it read only as search excerpts.
 

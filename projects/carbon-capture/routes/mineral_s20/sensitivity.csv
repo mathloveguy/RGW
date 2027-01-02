@@ -1,33 +1,33 @@
 site,reading,change,steady_expected
-Mount Keith,low end,all steady risks,142
-Mount Keith,low end,no underperforming share,131
-Mount Keith,low end,no closure,138
-Mount Keith,low end,no new rule,139
-Mount Keith,low end,underperform 30 %,154
-Mount Keith,low end,closure 10 % a year,146
-Mount Keith,low end,measured gains half the draw,284
-Mount Keith,low end,measured gains 1.5 times,95
-Mount Keith,high end,all steady risks,256
-Mount Keith,high end,no underperforming share,237
-Mount Keith,high end,no closure,249
-Mount Keith,high end,no new rule,251
-Mount Keith,high end,underperform 30 %,279
-Mount Keith,high end,closure 10 % a year,265
-Mount Keith,high end,measured gains half the draw,524
-Mount Keith,high end,measured gains 1.5 times,170
-Dumont,"quarter reacts, 15 t/ha",brucite 1.0 % instead of 2.0 %,413
-Dumont,"half reacts, 15 t/ha",brucite 1.0 % instead of 2.0 %,336
-Dumont,"quarter reacts, 15 t/ha",cold factor 0.45 instead of 0.60,275
-Dumont,"half reacts, 15 t/ha",cold factor 0.45 instead of 0.60,224
-Dumont,half reacts,turning gain 4.5 t/ha,206
-Dumont,half reacts,turning gain 5.0 t/ha,204
-Dumont,half reacts,turning gain 5.5 t/ha,202
-Dumont,half reacts,turning gain 6.0 t/ha,200
-Dumont,"quarter reacts, 15 t/ha",machine cost above which (c) is at or below 20 %,1031
-Dumont,"half reacts, 15 t/ha",machine cost above which (c) is at or below 20 %,842
-Dumont,"half reacts, 3.2 t/ha",machine cost above which (c) is at or below 20 %,1062
-Mount Keith,low end,"(d) as used, one site pays a $3M field test",212
-Mount Keith,low end,(d) without the field test,153
+Mount Keith,low end,all steady risks,181
+Mount Keith,low end,no underperforming share,167
+Mount Keith,low end,no closure,176
+Mount Keith,low end,no new rule,177
+Mount Keith,low end,underperform 30 %,197
+Mount Keith,low end,closure 10 % a year,187
+Mount Keith,low end,measured gains half the draw,366
+Mount Keith,low end,measured gains 1.5 times,121
+Mount Keith,high end,all steady risks,362
+Mount Keith,high end,no underperforming share,334
+Mount Keith,high end,no closure,352
+Mount Keith,high end,no new rule,355
+Mount Keith,high end,underperform 30 %,395
+Mount Keith,high end,closure 10 % a year,374
+Mount Keith,high end,measured gains half the draw,753
+Mount Keith,high end,measured gains 1.5 times,239
+Dumont,"quarter reacts, 15 t/ha",brucite 1.0 % instead of 2.0 %,490
+Dumont,"half reacts, 15 t/ha",brucite 1.0 % instead of 2.0 %,480
+Dumont,"quarter reacts, 15 t/ha",cold factor 0.45 instead of 0.59,309
+Dumont,"half reacts, 15 t/ha",cold factor 0.45 instead of 0.59,303
+Dumont,half reacts,turning gain 4.5 t/ha,323
+Dumont,half reacts,turning gain 5.0 t/ha,318
+Dumont,half reacts,turning gain 5.5 t/ha,313
+Dumont,half reacts,turning gain 6.0 t/ha,308
+Dumont,"quarter reacts, 15 t/ha",machine cost above which (c) is at or below 20 %,1219
+Dumont,"half reacts, 15 t/ha",machine cost above which (c) is at or below 20 %,1194
+Dumont,"half reacts, 3.2 t/ha",machine cost above which (c) is at or below 20 %,1692
+Mount Keith,low end,"(d) as used, one site pays a $3M field test",271
+Mount Keith,low end,(d) without the field test,195
 Oman,uptake per tonne of rock,x 0.5,497
 Oman,uptake per tonne of rock,x 1.5,173
 Oman,uptake per tonne of rock,x 2.0,132

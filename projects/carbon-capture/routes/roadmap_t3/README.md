@@ -3,6 +3,8 @@
 > **Later findings (1 January 2027):** the $415 against which the Mount Keith tailings are set (20 % if they work, 32 % expected) is the route's modeled present practice, not a machine; against a machine at the same mine the figures are 13-14 % and 20-22 % ([red team](../redteam_t3/README.md), [small sites](../niche_t3/README.md)).
 >
 > **Later findings (2 January 2027):** the $83 if it works and $132 expected for tilled tailings at Mount Keith stand with a caution, since the gain per turn is unmeasured at any mine: a stricter reading of outdoor cell tests gives $101-120 (24-29 % of $415; 17-20 % of a machine at $607) if it works and $162-194 (39-47 %; 27-32 %) expected ([aeration note](../aerate_t3/README.md)).
+>
+> **Later finding (2 January 2027):** the tailings figures here from mineral_t3 and tailings_world_t3 (for example Mount Keith at $83-127 if it works and $132-229 expected) rest on a thinner-lift gain, since withdrawn, that needs about twice the tailings area. Corrected, Mount Keith is expected at $248-362 a tonne (41-60 % of a machine there) and no tailings design passes 20 %. The verdict on 3 % is unchanged, because the corrected figures only rise ([mine note](../mineral_s20/README.md)).
 
 AI model results from desk work, 1 January 2027; nothing measured; nobody contacted; no expert review. Checked by a second AI session ([end](#independent-check-1-january-2027-second-ai-session)). **Every design here is a paper design, and a measurement removes no carbon.**
 

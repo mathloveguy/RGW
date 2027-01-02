@@ -1,121 +1,121 @@
 site,reacted_share_reading,gain_t_per_ha,if_works,steady_expected,with_road,if_works_pct,steady_pct,road_pct,net_t_works,net_t_steady,steady_pct_of_low_c0,cold_factor
-"Mount Keith, Western Australia",a quarter reacts anyway (derived pessimistic case),21.0,72,121,180,11.9,19.9,29.7,29622,17595,36.7,1.0
-"Mount Keith, Western Australia",a quarter reacts anyway (derived pessimistic case),15.0,83,142,212,13.7,23.3,35.0,25389,14901,43.1,1.0
-"Mount Keith, Western Australia",a quarter reacts anyway (derived pessimistic case),7.9,103,179,269,16.9,29.5,44.3,20380,11714,54.5,1.0
-"Mount Keith, Western Australia",a quarter reacts anyway (derived pessimistic case),3.2,122,218,327,20.1,35.9,53.9,17064,9604,66.2,1.0
-"Mount Keith, Western Australia",half reacts anyway,21.0,89,163,244,14.6,26.8,40.2,23696,12932,49.4,1.0
-"Mount Keith, Western Australia",half reacts anyway,15.0,99,185,278,16.3,30.5,45.8,21156,11316,56.3,1.0
-"Mount Keith, Western Australia",half reacts anyway,7.9,115,222,334,18.9,36.6,55.0,18150,9404,67.5,1.0
-"Mount Keith, Western Australia",half reacts anyway,3.2,129,256,385,21.2,42.2,63.5,16161,8138,77.9,1.0
-"Baptiste, British Columbia",a quarter reacts anyway (derived pessimistic case),21.0,182,300,511,20.8,34.3,58.6,5760,9647,54.3,0.6
-"Baptiste, British Columbia",a quarter reacts anyway (derived pessimistic case),15.0,214,337,574,24.5,38.5,65.8,14606,8578,61.0,0.6
-"Baptiste, British Columbia",a quarter reacts anyway (derived pessimistic case),7.9,247,394,673,28.3,45.1,77.1,12618,7313,71.4,0.6
-"Baptiste, British Columbia",a quarter reacts anyway (derived pessimistic case),3.2,275,444,760,31.5,50.9,87.0,11303,6475,80.5,0.6
-"Baptiste, British Columbia","40 % reacts anyway (modelled, 2023)",21.0,136,225,382,15.6,25.7,43.8,23216,12933,40.7,0.6
-"Baptiste, British Columbia","40 % reacts anyway (modelled, 2023)",15.0,146,244,416,16.8,28.0,47.7,21536,11863,44.3,0.6
-"Baptiste, British Columbia","40 % reacts anyway (modelled, 2023)",7.9,161,273,466,18.4,31.3,53.3,19548,10598,49.5,0.6
-"Baptiste, British Columbia","40 % reacts anyway (modelled, 2023)",3.2,172,296,505,19.7,33.9,57.9,18232,9761,53.7,0.6
-"Baptiste, British Columbia",half reacts anyway,21.0,115,200,340,13.1,22.9,39.0,27712,14553,36.2,0.6
-"Baptiste, British Columbia",half reacts anyway,15.0,122,216,367,14.0,24.7,42.0,26032,13483,39.0,0.6
-"Baptiste, British Columbia",half reacts anyway,7.9,132,237,404,15.1,27.2,46.3,24044,12218,43.0,0.6
-"Baptiste, British Columbia",half reacts anyway,3.2,139,255,434,15.9,29.2,49.7,22728,11381,46.1,0.6
-"Baptiste, British Columbia",55 % reacts anyway (second-hand),21.0,109,192,327,12.5,22.0,37.5,29090,15137,34.9,0.6
-"Baptiste, British Columbia",55 % reacts anyway (second-hand),15.0,116,207,352,13.3,23.7,40.3,27410,14068,37.5,0.6
-"Baptiste, British Columbia",55 % reacts anyway (second-hand),7.9,125,227,386,14.3,26.0,44.2,25422,12803,41.1,0.6
-"Baptiste, British Columbia",55 % reacts anyway (second-hand),3.2,131,242,413,15.0,27.8,47.3,24106,11966,43.9,0.6
-"Crawford, Ontario",a quarter reacts anyway (derived pessimistic case),21.0,266,450,722,26.3,44.6,71.5,13607,7652,73.1,0.6
-"Crawford, Ontario",a quarter reacts anyway (derived pessimistic case),15.0,296,510,818,29.3,50.5,81.0,12191,6751,82.8,0.6
-"Crawford, Ontario",a quarter reacts anyway (derived pessimistic case),7.9,343,605,971,33.9,59.9,96.2,10514,5684,98.2,0.6
-"Crawford, Ontario",a quarter reacts anyway (derived pessimistic case),3.2,382,690,1108,37.9,68.3,109.7,9405,4978,112.0,0.6
-"Crawford, Ontario","40 % reacts anyway (modelled, 2023)",21.0,222,377,604,22.0,37.3,59.8,16331,9166,61.1,0.6
-"Crawford, Ontario","40 % reacts anyway (modelled, 2023)",15.0,243,417,669,24.0,41.3,66.3,14915,8264,67.7,0.6
-"Crawford, Ontario","40 % reacts anyway (modelled, 2023)",7.9,273,479,768,27.0,47.4,76.0,13238,7197,77.7,0.6
-"Crawford, Ontario","40 % reacts anyway (modelled, 2023)",3.2,297,530,851,29.5,52.5,84.3,12129,6491,86.1,0.6
-"Crawford, Ontario",half reacts anyway,21.0,222,367,589,22.0,36.3,58.3,16331,9406,59.6,0.6
-"Crawford, Ontario",half reacts anyway,15.0,243,406,650,24.0,40.2,64.4,14915,8505,65.8,0.6
-"Crawford, Ontario",half reacts anyway,7.9,273,463,743,27.0,45.9,73.6,13238,7438,75.2,0.6
-"Crawford, Ontario",half reacts anyway,3.2,297,511,821,29.5,50.6,81.3,12129,6732,83.0,0.6
-"Crawford, Ontario",55 % reacts anyway (second-hand),21.0,222,366,587,22.0,36.3,58.2,16331,9424,59.5,0.6
-"Crawford, Ontario",55 % reacts anyway (second-hand),15.0,243,405,649,24.0,40.1,64.3,14915,8522,65.7,0.6
-"Crawford, Ontario",55 % reacts anyway (second-hand),7.9,273,462,741,27.0,45.8,73.4,13238,7455,75.0,0.6
-"Crawford, Ontario",55 % reacts anyway (second-hand),3.2,297,510,819,29.5,50.5,81.1,12129,6749,82.8,0.6
-"Crawford, Ontario",a quarter reacts anyway (derived pessimistic case),21.0,319,543,871,31.6,53.7,86.2,11302,6343,88.1,0.5
-"Crawford, Ontario",a quarter reacts anyway (derived pessimistic case),15.0,356,615,987,35.2,60.9,97.8,10121,5592,99.8,0.5
-"Crawford, Ontario",a quarter reacts anyway (derived pessimistic case),7.9,412,730,1173,40.8,72.3,116.2,8724,4703,118.6,0.5
-"Crawford, Ontario",a quarter reacts anyway (derived pessimistic case),3.2,460,834,1340,45.6,82.6,132.7,7800,4114,135.4,0.5
-"Crawford, Ontario","40 % reacts anyway (modelled, 2023)",21.0,266,453,727,26.4,44.9,72.0,13572,7604,73.6,0.5
-"Crawford, Ontario","40 % reacts anyway (modelled, 2023)",15.0,291,502,806,28.8,49.7,79.8,12391,6852,81.6,0.5
-"Crawford, Ontario","40 % reacts anyway (modelled, 2023)",7.9,328,577,926,32.5,57.1,91.7,10995,5963,93.6,0.5
-"Crawford, Ontario","40 % reacts anyway (modelled, 2023)",3.2,357,639,1027,35.4,63.3,101.7,10070,5375,103.8,0.5
-"Crawford, Ontario",half reacts anyway,21.0,266,442,709,26.4,43.7,70.1,13572,7804,71.7,0.5
-"Crawford, Ontario",half reacts anyway,15.0,291,488,784,28.8,48.3,77.6,12391,7053,79.3,0.5
-"Crawford, Ontario",half reacts anyway,7.9,328,558,896,32.5,55.3,88.7,10995,6164,90.6,0.5
-"Crawford, Ontario",half reacts anyway,3.2,357,617,990,35.4,61.0,98.0,10070,5576,100.1,0.5
-"Crawford, Ontario",55 % reacts anyway (second-hand),21.0,266,441,707,26.4,43.6,70.0,13572,7819,71.6,0.5
-"Crawford, Ontario",55 % reacts anyway (second-hand),15.0,291,487,782,28.8,48.2,77.4,12391,7067,79.1,0.5
-"Crawford, Ontario",55 % reacts anyway (second-hand),7.9,328,557,894,32.5,55.1,88.5,10995,6178,90.4,0.5
-"Crawford, Ontario",55 % reacts anyway (second-hand),3.2,357,615,988,35.4,60.9,97.8,10070,5590,99.8,0.5
-"Dumont, Quebec",a quarter reacts anyway (derived pessimistic case),21.0,109,183,328,10.8,18.1,32.4,31023,17453,29.6,0.6
-"Dumont, Quebec",a quarter reacts anyway (derived pessimistic case),15.0,121,206,370,12.0,20.4,36.7,27825,15418,33.5,0.6
-"Dumont, Quebec",a quarter reacts anyway (derived pessimistic case),7.9,139,244,438,13.8,24.1,43.4,24041,13010,39.5,0.6
-"Dumont, Quebec",a quarter reacts anyway (derived pessimistic case),3.2,155,277,499,15.3,27.4,49.4,21537,11415,45.0,0.6
-"Dumont, Quebec","40 % reacts anyway (modelled, 2023)",21.0,94,155,278,9.3,15.4,27.6,36186,20580,25.2,0.6
-"Dumont, Quebec","40 % reacts anyway (modelled, 2023)",15.0,103,172,309,10.2,17.0,30.5,32988,18545,27.9,0.6
-"Dumont, Quebec","40 % reacts anyway (modelled, 2023)",7.9,115,197,354,11.4,19.5,35.0,29204,16137,32.0,0.6
-"Dumont, Quebec","40 % reacts anyway (modelled, 2023)",3.2,126,218,392,12.4,21.6,38.8,26699,14542,35.4,0.6
-"Dumont, Quebec",half reacts anyway,21.0,94,152,273,9.3,15.1,27.0,36186,20988,24.8,0.6
-"Dumont, Quebec",half reacts anyway,15.0,103,168,302,10.2,16.7,29.9,32988,18953,27.3,0.6
-"Dumont, Quebec",half reacts anyway,7.9,115,192,345,11.4,19.0,34.2,29204,16545,31.2,0.6
-"Dumont, Quebec",half reacts anyway,3.2,126,212,382,12.4,21.0,37.8,26699,14951,34.5,0.6
-"Dumont, Quebec",55 % reacts anyway (second-hand),21.0,94,152,273,9.3,15.1,27.0,36186,21003,24.7,0.6
-"Dumont, Quebec",55 % reacts anyway (second-hand),15.0,103,168,302,10.2,16.7,29.9,32988,18968,27.3,0.6
-"Dumont, Quebec",55 % reacts anyway (second-hand),7.9,115,192,345,11.4,19.0,34.2,29204,16560,31.2,0.6
-"Dumont, Quebec",55 % reacts anyway (second-hand),3.2,126,212,381,12.4,21.0,37.8,26699,14966,34.5,0.6
-"Dumont, Quebec",a quarter reacts anyway (derived pessimistic case),21.0,130,219,393,12.9,21.7,38.9,25819,14513,35.5,0.5
-"Dumont, Quebec",a quarter reacts anyway (derived pessimistic case),15.0,144,247,445,14.3,24.5,44.0,23154,12817,40.1,0.5
-"Dumont, Quebec",a quarter reacts anyway (derived pessimistic case),7.9,167,292,526,16.5,28.9,52.1,20000,10810,47.5,0.5
-"Dumont, Quebec",a quarter reacts anyway (derived pessimistic case),3.2,185,333,600,18.4,32.9,59.4,17913,9482,54.0,0.5
-"Dumont, Quebec","40 % reacts anyway (modelled, 2023)",21.0,112,186,334,11.1,18.4,33.1,30121,17119,30.2,0.5
-"Dumont, Quebec","40 % reacts anyway (modelled, 2023)",15.0,122,206,370,12.1,20.4,36.6,27456,15423,33.5,0.5
-"Dumont, Quebec","40 % reacts anyway (modelled, 2023)",7.9,138,236,425,13.6,23.4,42.1,24303,13416,38.4,0.5
-"Dumont, Quebec","40 % reacts anyway (modelled, 2023)",3.2,150,262,471,14.9,25.9,46.7,22215,12088,42.5,0.5
-"Dumont, Quebec",half reacts anyway,21.0,112,183,327,11.1,18.1,32.4,30121,17459,29.6,0.5
-"Dumont, Quebec",half reacts anyway,15.0,122,202,362,12.1,20.0,35.9,27456,15763,32.7,0.5
-"Dumont, Quebec",half reacts anyway,7.9,138,231,415,13.6,22.8,41.0,24303,13756,37.4,0.5
-"Dumont, Quebec",half reacts anyway,3.2,150,255,458,14.9,25.2,45.4,22215,12428,41.4,0.5
-"Dumont, Quebec",55 % reacts anyway (second-hand),21.0,112,182,327,11.1,18.1,32.4,30121,17471,29.6,0.5
-"Dumont, Quebec",55 % reacts anyway (second-hand),15.0,122,202,362,12.1,20.0,35.8,27456,15775,32.7,0.5
-"Dumont, Quebec",55 % reacts anyway (second-hand),7.9,138,230,414,13.6,22.8,41.0,24303,13769,37.4,0.5
-"Dumont, Quebec",55 % reacts anyway (second-hand),3.2,150,255,458,14.9,25.2,45.3,22215,12440,41.3,0.5
-"Turnagain, British Columbia",a quarter reacts anyway (derived pessimistic case),21.0,214,362,716,24.5,41.4,82.0,13943,7812,65.5,0.35
-"Turnagain, British Columbia",a quarter reacts anyway (derived pessimistic case),15.0,238,409,811,27.3,46.9,92.9,12498,6891,74.2,0.35
-"Turnagain, British Columbia",a quarter reacts anyway (derived pessimistic case),7.9,275,485,963,31.5,55.6,110.3,10787,5802,87.9,0.35
-"Turnagain, British Columbia",a quarter reacts anyway (derived pessimistic case),3.2,307,554,1099,35.1,63.4,125.9,9654,5082,100.3,0.35
-"Turnagain, British Columbia","40 % reacts anyway (modelled, 2023)",21.0,184,307,608,21.1,35.2,69.6,16248,9217,55.6,0.35
-"Turnagain, British Columbia","40 % reacts anyway (modelled, 2023)",15.0,202,341,675,23.1,39.0,77.3,14802,8296,61.7,0.35
-"Turnagain, British Columbia","40 % reacts anyway (modelled, 2023)",7.9,227,392,776,26.0,44.9,88.9,13091,7207,70.9,0.35
-"Turnagain, British Columbia","40 % reacts anyway (modelled, 2023)",3.2,248,435,862,28.5,49.8,98.7,11959,6487,78.7,0.35
-"Turnagain, British Columbia",half reacts anyway,21.0,184,301,596,21.1,34.5,68.3,16248,9397,54.6,0.35
-"Turnagain, British Columbia",half reacts anyway,15.0,202,334,660,23.1,38.2,75.6,14802,8477,60.4,0.35
-"Turnagain, British Columbia",half reacts anyway,7.9,227,382,757,26.0,43.8,86.7,13091,7388,69.2,0.35
-"Turnagain, British Columbia",half reacts anyway,3.2,248,423,838,28.5,48.5,96.0,11959,6667,76.6,0.35
-"Turnagain, British Columbia",55 % reacts anyway (second-hand),21.0,184,301,596,21.1,34.5,68.2,16248,9403,54.5,0.35
-"Turnagain, British Columbia",55 % reacts anyway (second-hand),15.0,202,333,660,23.1,38.2,75.6,14802,8483,60.4,0.35
-"Turnagain, British Columbia",55 % reacts anyway (second-hand),7.9,227,382,756,26.0,43.7,86.6,13091,7394,69.2,0.35
-"Turnagain, British Columbia",55 % reacts anyway (second-hand),3.2,248,423,838,28.5,48.4,95.9,11959,6674,76.6,0.35
-"Kostanay (Zhitikara), Kazakhstan",a quarter reacts anyway (derived pessimistic case),21.0,288,440,925,36.6,55.9,117.4,4325,2582,68.9,0.6
-"Kostanay (Zhitikara), Kazakhstan",a quarter reacts anyway (derived pessimistic case),15.0,342,530,1113,43.4,67.2,141.3,3636,2144,82.9,0.6
-"Kostanay (Zhitikara), Kazakhstan",a quarter reacts anyway (derived pessimistic case),7.9,440,697,1467,55.8,88.5,186.2,2822,1625,109.1,0.6
-"Kostanay (Zhitikara), Kazakhstan",a quarter reacts anyway (derived pessimistic case),3.2,543,883,1859,68.9,112.1,235.9,2282,1282,138.2,0.6
-"Kostanay (Zhitikara), Kazakhstan","40 % reacts anyway (modelled, 2023)",21.0,288,440,925,36.6,55.9,117.4,4325,2582,68.9,0.6
-"Kostanay (Zhitikara), Kazakhstan","40 % reacts anyway (modelled, 2023)",15.0,342,530,1113,43.4,67.2,141.3,3636,2144,82.9,0.6
-"Kostanay (Zhitikara), Kazakhstan","40 % reacts anyway (modelled, 2023)",7.9,440,697,1467,55.8,88.5,186.2,2822,1625,109.1,0.6
-"Kostanay (Zhitikara), Kazakhstan","40 % reacts anyway (modelled, 2023)",3.2,543,883,1859,68.9,112.1,235.9,2282,1282,138.2,0.6
-"Kostanay (Zhitikara), Kazakhstan",half reacts anyway,21.0,288,440,925,36.6,55.9,117.4,4325,2582,68.9,0.6
-"Kostanay (Zhitikara), Kazakhstan",half reacts anyway,15.0,342,530,1113,43.4,67.2,141.3,3636,2144,82.9,0.6
-"Kostanay (Zhitikara), Kazakhstan",half reacts anyway,7.9,440,697,1467,55.8,88.5,186.2,2822,1625,109.1,0.6
-"Kostanay (Zhitikara), Kazakhstan",half reacts anyway,3.2,543,883,1859,68.9,112.1,235.9,2282,1282,138.2,0.6
-"Kostanay (Zhitikara), Kazakhstan",55 % reacts anyway (second-hand),21.0,288,440,925,36.6,55.9,117.4,4325,2582,68.9,0.6
-"Kostanay (Zhitikara), Kazakhstan",55 % reacts anyway (second-hand),15.0,342,530,1113,43.4,67.2,141.3,3636,2144,82.9,0.6
-"Kostanay (Zhitikara), Kazakhstan",55 % reacts anyway (second-hand),7.9,440,697,1467,55.8,88.5,186.2,2822,1625,109.1,0.6
-"Kostanay (Zhitikara), Kazakhstan",55 % reacts anyway (second-hand),3.2,543,883,1859,68.9,112.1,235.9,2282,1282,138.2,0.6
+"Mount Keith, Western Australia",a quarter reacts anyway (derived pessimistic case),21.0,89,148,221,14.6,24.3,36.4,23708,14294,44.9,1.0
+"Mount Keith, Western Australia",a quarter reacts anyway (derived pessimistic case),15.0,107,181,271,17.7,29.8,44.7,19475,11600,55.0,1.0
+"Mount Keith, Western Australia",a quarter reacts anyway (derived pessimistic case),7.9,143,248,373,23.6,40.8,61.4,14466,8413,75.4,1.0
+"Mount Keith, Western Australia",a quarter reacts anyway (derived pessimistic case),3.2,184,330,496,30.4,54.3,81.7,11150,6303,100.2,1.0
+"Mount Keith, Western Australia",half reacts anyway,21.0,117,199,299,19.3,32.8,49.2,17781,10522,60.5,1.0
+"Mount Keith, Western Australia",half reacts anyway,15.0,136,234,352,22.4,38.6,58.0,15242,8906,71.3,1.0
+"Mount Keith, Western Australia",half reacts anyway,7.9,168,297,447,27.8,49.0,73.7,12236,6994,90.4,1.0
+"Mount Keith, Western Australia",half reacts anyway,3.2,200,362,545,33.0,59.7,89.8,10247,5728,110.1,1.0
+"Baptiste, British Columbia",a quarter reacts anyway (derived pessimistic case),21.0,182,312,533,20.8,35.8,61.0,5760,9251,56.6,0.6
+"Baptiste, British Columbia",a quarter reacts anyway (derived pessimistic case),15.0,214,353,602,24.5,40.4,68.9,14606,8182,63.9,0.6
+"Baptiste, British Columbia",a quarter reacts anyway (derived pessimistic case),7.9,247,416,711,28.3,47.7,81.5,12618,6916,75.4,0.6
+"Baptiste, British Columbia",a quarter reacts anyway (derived pessimistic case),3.2,275,473,809,31.5,54.2,92.6,11303,6079,85.7,0.6
+"Baptiste, British Columbia","40 % reacts anyway (modelled, 2023)",21.0,158,260,442,18.1,29.7,50.7,19939,11163,47.0,0.6
+"Baptiste, British Columbia","40 % reacts anyway (modelled, 2023)",15.0,172,287,489,19.7,32.8,56.0,18259,10093,51.9,0.6
+"Baptiste, British Columbia","40 % reacts anyway (modelled, 2023)",7.9,192,327,558,22.0,37.5,63.9,16271,8828,59.3,0.6
+"Baptiste, British Columbia","40 % reacts anyway (modelled, 2023)",3.2,209,361,616,23.9,41.3,70.6,14955,7991,65.4,0.6
+"Baptiste, British Columbia",half reacts anyway,21.0,158,252,429,18.1,28.8,49.1,19939,11510,45.6,0.6
+"Baptiste, British Columbia",half reacts anyway,15.0,172,277,473,19.7,31.8,54.1,18259,10441,50.2,0.6
+"Baptiste, British Columbia",half reacts anyway,7.9,192,315,537,22.0,36.1,61.5,16271,9175,57.0,0.6
+"Baptiste, British Columbia",half reacts anyway,3.2,209,346,591,23.9,39.6,67.7,14955,8338,62.7,0.6
+"Baptiste, British Columbia",55 % reacts anyway (second-hand),21.0,158,251,428,18.1,28.8,49.0,19939,11544,45.5,0.6
+"Baptiste, British Columbia",55 % reacts anyway (second-hand),15.0,172,276,471,19.7,31.6,53.9,18259,10475,50.1,0.6
+"Baptiste, British Columbia",55 % reacts anyway (second-hand),7.9,192,314,535,22.0,35.9,61.3,16271,9210,56.8,0.6
+"Baptiste, British Columbia",55 % reacts anyway (second-hand),3.2,209,345,588,23.9,39.5,67.4,14955,8373,62.4,0.6
+"Crawford, Ontario",a quarter reacts anyway (derived pessimistic case),21.0,285,519,834,28.2,51.4,82.6,4653,6606,84.3,0.59
+"Crawford, Ontario",a quarter reacts anyway (derived pessimistic case),15.0,352,599,963,34.9,59.3,95.3,10192,5720,97.2,0.59
+"Crawford, Ontario",a quarter reacts anyway (derived pessimistic case),7.9,420,733,1178,41.6,72.5,116.6,8544,4671,118.9,0.59
+"Crawford, Ontario",a quarter reacts anyway (derived pessimistic case),3.2,481,860,1383,47.6,85.1,136.9,7453,3977,139.6,0.59
+"Crawford, Ontario","40 % reacts anyway (modelled, 2023)",21.0,285,507,814,28.2,50.2,80.6,4653,6769,82.3,0.59
+"Crawford, Ontario","40 % reacts anyway (modelled, 2023)",15.0,352,583,936,34.9,57.7,92.7,10192,5883,94.6,0.59
+"Crawford, Ontario","40 % reacts anyway (modelled, 2023)",7.9,420,708,1139,41.6,70.1,112.7,8544,4834,115.0,0.59
+"Crawford, Ontario","40 % reacts anyway (modelled, 2023)",3.2,481,826,1329,47.6,81.8,131.6,7453,4140,134.1,0.59
+"Crawford, Ontario",half reacts anyway,21.0,285,507,814,28.2,50.2,80.6,4653,6769,82.3,0.59
+"Crawford, Ontario",half reacts anyway,15.0,352,583,936,34.9,57.7,92.7,10192,5883,94.6,0.59
+"Crawford, Ontario",half reacts anyway,7.9,420,708,1139,41.6,70.1,112.7,8544,4834,115.0,0.59
+"Crawford, Ontario",half reacts anyway,3.2,481,826,1329,47.6,81.8,131.6,7453,4140,134.1,0.59
+"Crawford, Ontario",55 % reacts anyway (second-hand),21.0,285,507,814,28.2,50.2,80.6,4653,6769,82.3,0.59
+"Crawford, Ontario",55 % reacts anyway (second-hand),15.0,352,583,936,34.9,57.7,92.7,10192,5883,94.6,0.59
+"Crawford, Ontario",55 % reacts anyway (second-hand),7.9,420,708,1139,41.6,70.1,112.7,8544,4834,115.0,0.59
+"Crawford, Ontario",55 % reacts anyway (second-hand),3.2,481,826,1329,47.6,81.8,131.6,7453,4140,134.1,0.59
+"Crawford, Ontario",a quarter reacts anyway (derived pessimistic case),21.0,317,593,964,31.4,58.7,95.5,3943,5599,96.2,0.5
+"Crawford, Ontario",a quarter reacts anyway (derived pessimistic case),15.0,407,684,1113,40.3,67.7,110.2,8637,4847,111.0,0.5
+"Crawford, Ontario",a quarter reacts anyway (derived pessimistic case),7.9,485,837,1362,48.0,82.8,134.9,7241,3959,135.8,0.5
+"Crawford, Ontario",a quarter reacts anyway (derived pessimistic case),3.2,555,982,1600,55.0,97.2,158.4,6316,3370,159.4,0.5
+"Crawford, Ontario","40 % reacts anyway (modelled, 2023)",21.0,317,579,941,31.4,57.3,93.2,3943,5737,93.9,0.5
+"Crawford, Ontario","40 % reacts anyway (modelled, 2023)",15.0,407,665,1083,40.3,65.9,107.2,8637,4986,108.0,0.5
+"Crawford, Ontario","40 % reacts anyway (modelled, 2023)",7.9,485,809,1317,48.0,80.1,130.4,7241,4097,131.3,0.5
+"Crawford, Ontario","40 % reacts anyway (modelled, 2023)",3.2,555,944,1537,55.0,93.4,152.2,6316,3508,153.2,0.5
+"Crawford, Ontario",half reacts anyway,21.0,317,579,941,31.4,57.3,93.2,3943,5737,93.9,0.5
+"Crawford, Ontario",half reacts anyway,15.0,407,665,1083,40.3,65.9,107.2,8637,4986,108.0,0.5
+"Crawford, Ontario",half reacts anyway,7.9,485,809,1317,48.0,80.1,130.4,7241,4097,131.3,0.5
+"Crawford, Ontario",half reacts anyway,3.2,555,944,1537,55.0,93.4,152.2,6316,3508,153.2,0.5
+"Crawford, Ontario",55 % reacts anyway (second-hand),21.0,317,579,941,31.4,57.3,93.2,3943,5737,93.9,0.5
+"Crawford, Ontario",55 % reacts anyway (second-hand),15.0,407,665,1083,40.3,65.9,107.2,8637,4986,108.0,0.5
+"Crawford, Ontario",55 % reacts anyway (second-hand),7.9,485,809,1317,48.0,80.1,130.4,7241,4097,131.3,0.5
+"Crawford, Ontario",55 % reacts anyway (second-hand),3.2,555,944,1537,55.0,93.4,152.2,6316,3508,153.2,0.5
+"Dumont, Quebec",a quarter reacts anyway (derived pessimistic case),21.0,120,212,381,11.9,21.0,37.7,10804,14958,34.4,0.59
+"Dumont, Quebec",a quarter reacts anyway (derived pessimistic case),15.0,147,244,439,14.5,24.1,43.4,22718,12957,39.6,0.59
+"Dumont, Quebec",a quarter reacts anyway (derived pessimistic case),7.9,175,297,536,17.3,29.4,53.1,18998,10589,48.3,0.59
+"Dumont, Quebec",a quarter reacts anyway (derived pessimistic case),3.2,200,348,628,19.8,34.5,62.2,16534,9021,56.5,0.59
+"Dumont, Quebec","40 % reacts anyway (modelled, 2023)",21.0,120,208,374,11.9,20.6,37.0,10804,15227,33.8,0.59
+"Dumont, Quebec","40 % reacts anyway (modelled, 2023)",15.0,147,239,430,14.5,23.6,42.6,22718,13226,38.8,0.59
+"Dumont, Quebec","40 % reacts anyway (modelled, 2023)",7.9,175,290,523,17.3,28.7,51.8,18998,10857,47.1,0.59
+"Dumont, Quebec","40 % reacts anyway (modelled, 2023)",3.2,200,338,610,19.8,33.5,60.4,16534,9290,54.9,0.59
+"Dumont, Quebec",half reacts anyway,21.0,120,208,374,11.9,20.6,37.0,10804,15227,33.8,0.59
+"Dumont, Quebec",half reacts anyway,15.0,147,239,430,14.5,23.6,42.6,22718,13226,38.8,0.59
+"Dumont, Quebec",half reacts anyway,7.9,175,290,523,17.3,28.7,51.8,18998,10857,47.1,0.59
+"Dumont, Quebec",half reacts anyway,3.2,200,338,610,19.8,33.5,60.4,16534,9290,54.9,0.59
+"Dumont, Quebec",55 % reacts anyway (second-hand),21.0,120,208,374,11.9,20.6,37.0,10804,15227,33.8,0.59
+"Dumont, Quebec",55 % reacts anyway (second-hand),15.0,147,239,430,14.5,23.6,42.6,22718,13226,38.8,0.59
+"Dumont, Quebec",55 % reacts anyway (second-hand),7.9,175,290,523,17.3,28.7,51.8,18998,10857,47.1,0.59
+"Dumont, Quebec",55 % reacts anyway (second-hand),3.2,200,338,610,19.8,33.5,60.4,16534,9290,54.9,0.59
+"Dumont, Quebec",a quarter reacts anyway (derived pessimistic case),21.0,134,241,441,13.2,23.9,43.6,9156,12676,39.2,0.5
+"Dumont, Quebec",a quarter reacts anyway (derived pessimistic case),15.0,169,278,508,16.7,27.5,50.3,19253,10981,45.1,0.5
+"Dumont, Quebec",a quarter reacts anyway (derived pessimistic case),7.9,201,339,621,19.9,33.6,61.5,16100,8974,55.1,0.5
+"Dumont, Quebec",a quarter reacts anyway (derived pessimistic case),3.2,231,397,728,22.9,39.4,72.1,14012,7645,64.5,0.5
+"Dumont, Quebec","40 % reacts anyway (modelled, 2023)",21.0,134,237,433,13.2,23.5,42.9,9156,12904,38.5,0.5
+"Dumont, Quebec","40 % reacts anyway (modelled, 2023)",15.0,169,272,498,16.7,27.0,49.3,19253,11208,44.2,0.5
+"Dumont, Quebec","40 % reacts anyway (modelled, 2023)",7.9,201,331,606,19.9,32.8,60.0,16100,9201,53.7,0.5
+"Dumont, Quebec","40 % reacts anyway (modelled, 2023)",3.2,231,386,707,22.9,38.2,70.0,14012,7873,62.7,0.5
+"Dumont, Quebec",half reacts anyway,21.0,134,237,433,13.2,23.5,42.9,9156,12904,38.5,0.5
+"Dumont, Quebec",half reacts anyway,15.0,169,272,498,16.7,27.0,49.3,19253,11208,44.2,0.5
+"Dumont, Quebec",half reacts anyway,7.9,201,331,606,19.9,32.8,60.0,16100,9201,53.7,0.5
+"Dumont, Quebec",half reacts anyway,3.2,231,386,707,22.9,38.2,70.0,14012,7873,62.7,0.5
+"Dumont, Quebec",55 % reacts anyway (second-hand),21.0,134,237,433,13.2,23.5,42.9,9156,12904,38.5,0.5
+"Dumont, Quebec",55 % reacts anyway (second-hand),15.0,169,272,498,16.7,27.0,49.3,19253,11208,44.2,0.5
+"Dumont, Quebec",55 % reacts anyway (second-hand),7.9,201,331,606,19.9,32.8,60.0,16100,9201,53.7,0.5
+"Dumont, Quebec",55 % reacts anyway (second-hand),3.2,231,386,707,22.9,38.2,70.0,14012,7873,62.7,0.5
+"Turnagain, British Columbia",a quarter reacts anyway (derived pessimistic case),21.0,232,400,805,26.5,45.8,92.3,4914,6821,72.4,0.35
+"Turnagain, British Columbia",a quarter reacts anyway (derived pessimistic case),15.0,280,462,930,32.1,52.9,106.6,10374,5901,83.6,0.35
+"Turnagain, British Columbia",a quarter reacts anyway (derived pessimistic case),7.9,334,565,1140,38.3,64.7,130.6,8663,4812,102.4,0.35
+"Turnagain, British Columbia",a quarter reacts anyway (derived pessimistic case),3.2,384,664,1340,44.0,76.1,153.5,7530,4091,120.3,0.35
+"Turnagain, British Columbia","40 % reacts anyway (modelled, 2023)",21.0,232,393,791,26.5,45.0,90.7,4914,6942,71.2,0.35
+"Turnagain, British Columbia","40 % reacts anyway (modelled, 2023)",15.0,280,452,912,32.1,51.8,104.4,10374,6022,82.0,0.35
+"Turnagain, British Columbia","40 % reacts anyway (modelled, 2023)",7.9,334,551,1112,38.3,63.2,127.4,8663,4933,99.9,0.35
+"Turnagain, British Columbia","40 % reacts anyway (modelled, 2023)",3.2,384,645,1302,44.0,73.9,149.1,7530,4212,116.9,0.35
+"Turnagain, British Columbia",half reacts anyway,21.0,232,393,791,26.5,45.0,90.7,4914,6942,71.2,0.35
+"Turnagain, British Columbia",half reacts anyway,15.0,280,452,912,32.1,51.8,104.4,10374,6022,82.0,0.35
+"Turnagain, British Columbia",half reacts anyway,7.9,334,551,1112,38.3,63.2,127.4,8663,4933,99.9,0.35
+"Turnagain, British Columbia",half reacts anyway,3.2,384,645,1302,44.0,73.9,149.1,7530,4212,116.9,0.35
+"Turnagain, British Columbia",55 % reacts anyway (second-hand),21.0,232,393,791,26.5,45.0,90.7,4914,6942,71.2,0.35
+"Turnagain, British Columbia",55 % reacts anyway (second-hand),15.0,280,452,912,32.1,51.8,104.4,10374,6022,82.0,0.35
+"Turnagain, British Columbia",55 % reacts anyway (second-hand),7.9,334,551,1112,38.3,63.2,127.4,8663,4933,99.9,0.35
+"Turnagain, British Columbia",55 % reacts anyway (second-hand),3.2,384,645,1302,44.0,73.9,149.1,7530,4212,116.9,0.35
+"Kostanay (Zhitikara), Kazakhstan",a quarter reacts anyway (derived pessimistic case),21.0,350,528,1109,44.5,67.0,140.7,3551,2150,82.7,0.6
+"Kostanay (Zhitikara), Kazakhstan",a quarter reacts anyway (derived pessimistic case),15.0,434,662,1391,55.1,84.1,176.6,2862,1711,103.7,0.6
+"Kostanay (Zhitikara), Kazakhstan",a quarter reacts anyway (derived pessimistic case),7.9,605,949,1995,76.8,120.4,253.1,2047,1193,148.5,0.6
+"Kostanay (Zhitikara), Kazakhstan",a quarter reacts anyway (derived pessimistic case),3.2,820,1330,2799,104.0,168.8,355.2,1508,850,208.2,0.6
+"Kostanay (Zhitikara), Kazakhstan","40 % reacts anyway (modelled, 2023)",21.0,350,528,1109,44.5,67.0,140.7,3551,2150,82.7,0.6
+"Kostanay (Zhitikara), Kazakhstan","40 % reacts anyway (modelled, 2023)",15.0,434,662,1391,55.1,84.1,176.6,2862,1711,103.7,0.6
+"Kostanay (Zhitikara), Kazakhstan","40 % reacts anyway (modelled, 2023)",7.9,605,949,1995,76.8,120.4,253.1,2047,1193,148.5,0.6
+"Kostanay (Zhitikara), Kazakhstan","40 % reacts anyway (modelled, 2023)",3.2,820,1330,2799,104.0,168.8,355.2,1508,850,208.2,0.6
+"Kostanay (Zhitikara), Kazakhstan",half reacts anyway,21.0,350,528,1109,44.5,67.0,140.7,3551,2150,82.7,0.6
+"Kostanay (Zhitikara), Kazakhstan",half reacts anyway,15.0,434,662,1391,55.1,84.1,176.6,2862,1711,103.7,0.6
+"Kostanay (Zhitikara), Kazakhstan",half reacts anyway,7.9,605,949,1995,76.8,120.4,253.1,2047,1193,148.5,0.6
+"Kostanay (Zhitikara), Kazakhstan",half reacts anyway,3.2,820,1330,2799,104.0,168.8,355.2,1508,850,208.2,0.6
+"Kostanay (Zhitikara), Kazakhstan",55 % reacts anyway (second-hand),21.0,350,528,1109,44.5,67.0,140.7,3551,2150,82.7,0.6
+"Kostanay (Zhitikara), Kazakhstan",55 % reacts anyway (second-hand),15.0,434,662,1391,55.1,84.1,176.6,2862,1711,103.7,0.6
+"Kostanay (Zhitikara), Kazakhstan",55 % reacts anyway (second-hand),7.9,605,949,1995,76.8,120.4,253.1,2047,1193,148.5,0.6
+"Kostanay (Zhitikara), Kazakhstan",55 % reacts anyway (second-hand),3.2,820,1330,2799,104.0,168.8,355.2,1508,850,208.2,0.6

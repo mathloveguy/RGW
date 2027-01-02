@@ -9,7 +9,9 @@ as a range; passmap.csv and the lowest passing brucite content (checks.csv) are 
 Check of the revision (2 January 2027): low turning gain 3.2 t, not 3.7; the 0.40 share with its source's own grade and uptake; the cold factor
 (0.60, 0.50) carried in the Dumont and Crawford ranges; pass map over both; pass map and break-evens in parallel processes, same results.
 Second source audit (2 January 2027): carried turning gains 7.9 and 3.2 t (the cells at 20 turns); 15 t kept apart as an assumption; the 0.50 and 0.55
-shares with the 2.5 % grade their sources state; sensitivities at 7.9 t; smaller tailings areas added."""
+shares with the 2.5 % grade their sources state; sensitivities at 7.9 t; smaller tailings areas added.
+After the red team (2 January 2027): thin-lift gain for the same area (11,000 t central at Mount Keith, not 18,100, which needs about twice the
+area); winter 0.59 / 0.50; lifts.csv: twice the area with its cost, gain scaled by area, thin lifts alone, turning alone."""
 import csv, math, os, random, sys
 from multiprocessing import Pool
 sys.dont_write_bytecode = True
@@ -37,37 +39,62 @@ STATED = (1.5, 1.2, 1.09)
 SHARE_TAG = {2.5: "D: 39,800 t / 166,000 t", 1.5: "S: modelled, Paulo 2023", 1.2: "S: sentence without support", 1.09: "S: Wilson 2014 as quoted by Paulo 2023"}
 CARRIED, ASSUMED = s20.CARRIED, s20.ASSUMED
 GAINS = (21.0, 15.0, 7.9, 3.2)
-WINTERS = (.60, .50)
+WINTERS = (.59, .50)
 GAIN_TAG = {21.0: "D from M: yearly rate of the cells, needs the interval not to matter", 15.0: "A: on no page", 7.9: "D from M: cells, weekly phase, 20 turns", 3.2: "D from M: cells, whole test, 20 turns"}
 BRUCITE = (1.0, 1.5, 2.0, 3.0, 5.0)                          # Dumont, percent, all [A]; only "up to 10 %" is published
 SITES = {3: ("Dumont", "Quebec", 1010, 616), 1: ("Baptiste", "British Columbia", 873, 552),
          2: ("Crawford", "Ontario", 1010, 616), 4: ("Turnagain", "British Columbia", 873, 552)}
 CHEAP_C0 = 873          # cheapest Canadian row of the common table (Alberta middle)
 
-def steady(i, ref, gain, d=DESIGN, gscale=1.0, n=N):
+def steady(i, ref, gain, d=DESIGN, gscale=1.0, n=N, lift=s20.LIFT, land=0.0, by_area=False, turn=True, lifts=True, lscale=1.0):
     """mineral_s20.steady_tail (lifts) with the pass price, fixed measuring and one-off as arguments. Same seed and draw order."""
     tw.REF = ref; s = tw.W[i]
     fg, fl, fp, pf = tw.setup(s); mt, passive = m.MT, m.PASSIVE
+    if by_area: fl *= (s[4] / 1660.0) / (s[3] / 11.0)
+    fl *= lscale
     r = random.Random(SEED + 11); t = lambda a, b, c: r.triangular(a, c, b)
     C = X = 0.0; lines_sum = {}
     cold = s20.key(s) in s20.COLD; st = s20.STEADY
     for _ in range(n):
-        gt, gl, pa, pu, dt = t(0, 15, 30), t(0, 18100, 33000), t(10, 20, 50), t(*d["pu"]), t(.0245, .04, .09) * d.get("dt", 1.0)
+        gt, gl, pa, pu, dt = t(0, 15, 30), t(*lift), t(10, 20, 50), t(*d["pu"]), t(.0245, .04, .09) * d.get("dt", 1.0)
         mrv, ovh, cr = t(.3e6, .5e6, .9e6) * d["mrv"], t(.1, .15, .3), t(.7, .85, .9)
         w = s20.weather(r, cold) * gscale * (0.5 if r.random() < st["under"] else 1.0)
         ton = t(0.7, 1.0, 1.1)
         dust = t(5e4, 1.5e5, 5e5) if r.random() < st["rule"] else 0.0
         m.MT = mt * ton
-        gl_s = min(gl * fl, passive) * w * ton
-        lines, net, _ = m.tail(gt * fg * gain / 15.0 * w, gl_s, pa * fp, pu * pf, dt, 0.2e6, 0.5, mrv, ovh, 4.0, cr, d["oneoff"])
+        gl_s = min(gl * fl, passive) * w * ton if lifts else 0.0
+        if not lifts: dt = 0.0
+        lines, net, _ = m.tail(gt * fg * gain / 15.0 * w if turn else 0.0, gl_s, pa * fp if turn else 0.0, pu * pf, dt, 0.2e6 if lifts else 0.0, 0.5 if turn else 0.0, mrv, ovh, 4.0, cr, d["oneoff"])
         oneoff = lines.pop("permits, one-off")
         lines["dust and metals rules"] = dust
+        if land: lines["more tailings area"] = land
         L = s20.years(r, st["hazard"])
         for k, v in lines.items(): lines_sum[k] = lines_sum.get(k, 0.0) + v * L
         lines_sum["permits, one-off"] = lines_sum.get("permits, one-off", 0.0) + oneoff * 15
         C += L * sum(lines.values()) + oneoff * 15; X += L * net
     m.MT = mt; tw.REF = 2.5
     return C / X, X / n / 15.0, {k: v / X for k, v in lines_sum.items()}, C / n, X / n
+
+AREA_USD_M2 = (197 + 23) * 0.76 * 1.057 / 23.0      # Crawford: C$220 million for 2,300 ha, as in ../minerals/deposition [D from S]
+LAND = 2090e4 * AREA_USD_M2 * 0.075               # a second 2,090 ha at Dumont, $ a year at the campaign's 7.5 % capital charge
+OLD = (0, 18100, 33000)
+LIFT_CASES = (("carried: thin lifts on the planned area, and turning", {}),
+              ("withdrawn: 18,100 t gain without the area it needs", dict(lift=OLD)),
+              ("18,100 t gain with a second 2,090 ha paid for", dict(lift=OLD, land=LAND)),
+              ("same-area gain scaled by area instead of tonnes", dict(by_area=True)),
+              ("thin lifts only, planned area", dict(turn=False)),
+              ("withdrawn: thin lifts only, 18,100 t gain without the area", dict(turn=False, lift=OLD)),
+              ("turning only, no thin lifts", dict(lifts=False)))
+def lift_row(lab, kw, ref, gain, w):
+    with_w(3, 6, w); c, t_, *_ = steady(3, ref, gain, **kw)
+    return ["Dumont", lab, dict(REFS)[ref], gain if kw.get("turn", True) else "no turning", w, g(c), g(t_), "withdrawn" if lab.startswith("withdrawn") else "yes" if c <= 202 else "no"]
+def lift_need(ref, gain, w):
+    """Central thin-lift gain, in t a year at Mount Keith, at which designed-in Dumont meets $202 on the planned area."""
+    with_w(3, 6, w); lo, hi = .5, 5.0
+    for _ in range(12):
+        mid = (lo + hi) / 2
+        lo, hi = (lo, mid) if steady(3, ref, gain, n=40000, lscale=mid)[0] <= 202 else (mid, hi)
+    return "none up to 55,000" if hi > 4.99 else g(hi * 11000, 0)
 
 def works(i, ref, gain, d=DESIGN):
     tw.REF = ref
@@ -213,7 +240,7 @@ def main():
                            ("measuring not shared", dict(DESIGN, mrv=1.0))):
                 sens.append([name, rl, lab, g(steady(i, ref, 7.9, d)[0])])
     for i, idx, val, lab in ((3, 5, 1.0, "brucite 1.0 % instead of the assumed 2.0 %"), (3, 5, 1.5, "brucite 1.5 % instead of 2.0 %"),
-                             (3, 6, .58, "cold factor 0.58 (five months of twelve)"), (3, 6, .50, "cold factor 0.50 (April lost too)"), (3, 6, .45, "cold factor 0.45 instead of 0.60"), (3, 4, 1500, "tailings area 1,500 ha instead of 2,090"), (3, 4, 1045, "tailings area halved"), (2, 10, .25, "a quarter of the brucite left for air after slurry injection"),
+                             (3, 6, .58, "cold factor 0.58 (five months of twelve)"), (3, 6, .50, "cold factor 0.50 (April lost too)"), (3, 6, .45, "cold factor 0.45 instead of 0.59"), (3, 4, 1500, "tailings area 1,500 ha instead of 2,090"), (3, 4, 1045, "tailings area halved"), (2, 10, .25, "a quarter of the brucite left for air after slurry injection"),
                              (2, 10, .10, "a tenth left for air"), (2, 10, 1.0, "no injection: all left for air"), (1, 5, 1.0, "brucite 1.0 % instead of 1.8 %")):
         keep = tw.W[i]; with_w(i, idx, val)
         for ref, rl in REFS:
@@ -244,8 +271,8 @@ def main():
     with Pool() as pool:
         for lab, v in zip(labs, pool.starmap(lowest, jobs)): chk.append(["Dumont", *lab, v])
     for ref, gain, rl in ((1.5, 7.9, "share 0.40, 7.9 t"), (1.5, 3.2, "share 0.40, 3.2 t"), (1.2, 7.9, "share 0.50, 7.9 t")):
-        chk.append(["Dumont", rl, "highest mean pass price that passes, $ a hectare before the 1.2 cold factor", g(edge(lambda x: steady(3, ref, gain, dict(DESIGN, pu=(.99 * x, x, 1.01 * x)), n=20000)[0], 5, 400, True))])
-        chk.append(["Dumont", rl, "highest factor on thin-lift cost that passes", g(edge(lambda x: steady(3, ref, gain, dict(DESIGN, dt=x), n=20000)[0], .5, 4.0, True), 2)])
+        chk.append(["Dumont", rl, "highest mean pass price that passes, $ a hectare before the 1.2 cold factor", g(edge(lambda x: steady(3, ref, gain, dict(DESIGN, pu=(.99 * x, x, 1.01 * x)), n=20000)[0], 0, 400, True))])
+        chk.append(["Dumont", rl, "highest factor on thin-lift cost that passes", g(edge(lambda x: steady(3, ref, gain, dict(DESIGN, dt=x), n=20000)[0], 0, 4.0, True), 2)])
     for ref, rl in REFS:
         for gain in CARRIED:
             chk.append(["Dumont", f"{rl}, {gain} t", "(c) with a hired swamp dozer, $150-260 a pass", g(steady(3, ref, gain, dict(DESIGN, pu=(150, 200, 260)))[0])])
@@ -253,6 +280,14 @@ def main():
             for lab, pu in (("$5-40 a pass, as mineral_s20's variant", (5, 12, 40)), ("$15-60 a pass", (15, 30, 60)), ("$30-80 a pass (farm contract)", (30, 50, 80))):
                 chk.append(["Mount Keith", f"{rl}, {gain} t", "(c) own machines, measuring shared with another site, " + lab, g(steady(0, ref, gain, dict(pu=pu, mrv=.6, oneoff=2e6))[0])])
             tw.W[0] = keep
+    with Pool() as pool:
+        lj = [(a, kw, ref, gain, w) for a, kw in LIFT_CASES for w in WINTERS for ref, _r in REFS for gain in (CARRIED if kw.get("turn", True) else (7.9,))]
+        lrows = pool.starmap(lift_row, lj)
+        nj = [(ref, gain, w) for w in WINTERS for ref, _r in REFS for gain in CARRIED]
+        for (ref, gain, w), v in zip(nj, pool.starmap(lift_need, nj)):
+            chk.append(["Dumont", f"share {dict(REFS)[ref]}, {gain:g} t, cold factor {w:.2f}", "central thin-lift gain that passes, t a year at Mount Keith (11,000 used)", v])
+    write("lifts.csv", "site,case,reacted_share,gain_t_per_ha,cold_factor,steady_expected,net_t_per_yr,passes_202".split(","), lrows)
+    for x in lrows: print(x)
     passmap()
     write("checks.csv", "site,reading,check,value".split(","), chk)
     for x in chk: print(x)

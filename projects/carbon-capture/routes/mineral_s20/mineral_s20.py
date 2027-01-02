@@ -9,7 +9,9 @@ for the unbuilt mines; turning gains 21 / 15 / 3.7 t per hectare in readings.csv
 Check of the revision (2 January 2027): the low turning gain is 3.2 t, not 3.7 (both readings of the cells follow the same 21 t rate); the 0.40 share
 is used with its own source's grade and uptake (2.5 %, 66,000 t); Dumont and Crawford ranges also run over the cold factor, 0.60 and 0.50.
 Second source audit (2 January 2027): carried turning gains are the two readings of the cells at 20 turns, 7.9 t (weekly phase) and 3.2 t (whole test);
-15 t is on no page and is kept in rows of its own as an assumption; the 0.50 and 0.55 shares keep the 2.5 % grade their sources state."""
+15 t is on no page and is kept in rows of its own as an assumption; the 0.50 and 0.55 shares keep the 2.5 % grade their sources state.
+After the red team (2 January 2027): the thin-lift gain of 18,100 t is the source's gain for halving the yearly rise, which at the same tonnage
+needs about twice the area; on the planned area the gain is the deposition note's 11,000 t. Winter shares 0.59 / 0.50; passes follow the season."""
 import csv, math, os, random, sys
 sys.dont_write_bytecode = True
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -51,7 +53,13 @@ PAIRED = ((2.5, "a quarter reacts anyway (derived pessimistic case)"), (1.2, "ha
 # 1.5, 1.2 and 1.09 keep that grade and raise the untouched uptake (share x 166,000 t). Mount Keith's own low-grade reading is left as it is.
 CARRIED, ASSUMED = (7.9, 3.2), (15.0,)            # t CO2 per hectare a year at 20 passes: [D] from the cells; [A]
 UPTAKE = {1.5: (.40, 66000.0), 1.2: (.50, 83000.0), 1.09: (.55, 91000.0)}
-_setup = tw.setup
+LIFT_SAME = 11000.0 / 18100.0                     # same area / halved yearly rise (about twice the area): ../minerals/deposition, scheme A, model [D]
+LIFT = (0.0, 18100.0 * LIFT_SAME, 33000.0 * LIFT_SAME)            # t CO2 a year at Mount Keith: 0 / 11,000 / 20,055
+m.T_WORKS = dict(m.T_WORKS, gain_lift=LIFT[1])    # the floor keeps 18,100: inside the deposition note's best case for the same area (55,000)
+_base = tw.setup
+def _setup(s):
+    fg, fl, fp, pf = _base(s)
+    return fg, fl, max(s[6], 0.5), pf             # passes follow the working season (upstream paid for at least 0.60 of them)
 def setup_pair(s):
     key_ = tw.REF
     if key_ not in UPTAKE or s[5] == key_ and s[0].startswith("Mount"): return _setup(s)
@@ -60,10 +68,11 @@ def setup_pair(s):
     m.PASSIVE = min(share * m.FULL, up / 1660.0 * m.HA * s[6] * min(1.0, s[5] * s[10] / 2.5))
     return out
 tw.setup = setup_pair
-# share of the year in which cold tailings react: 0.60 as Baptiste (five months below freezing); 0.50 if April, thaw and snow are lost too [D]
-WINTER = {3: (.60, .50), 2: (.60, .50)}
+# share of the year in which cold tailings react: 0.59 = April to October, 214 days; 0.50 = May to October, 184 days (Amos monthly means) [D]
+WINTER = {3: (.59, .50), 2: (.59, .50)}
 def set_cold(i, c):
     row = list(tw.W[i]); row[6] = c; tw.W[i] = tuple(row)
+for _i, _w in WINTER.items(): set_cold(_i, _w[0])
 WB = dict(ae.B_WORKS, gain=21.0)                                  # the outdoor cells gave 21 t per hectare, not 24
 P_BUILT = {"Mount": .50, "Dumont": .40, "Baptiste": .35, "Crawford": .35, "Turnagain": .35, "Kostanay": .80}   # mine laying tailings when wanted [A]; .50/.40/.35 as the notes
 COLD = {"Dumont", "Baptiste", "Crawford", "Turnagain", "Kostanay"}
@@ -81,9 +90,9 @@ def steady_tail(i, ref, gain, kind="lifts", steady=STEADY, gscale=1.0, n=N, know
     C = X = 0.0; lines_sum = {}
     cold = key(s) in COLD
     for _ in range(n):
-        gt, gl, pa, pu, dt = t(0, 15, 30), t(0, 18100, 33000), t(10, 20, 50), t(10, 25, 80), t(.0245, .04, .09)
+        gt, gl, pa, pu, dt = t(0, 15, 30), t(*LIFT), t(10, 20, 50), t(10, 25, 80), t(.0245, .04, .09)
         mrv, ovh, cr = t(.3e6, .5e6, .9e6), t(.1, .15, .3), t(.7, .85, .9)
-        if "gains" in known: gt, gl = 15.0, 18100.0      # second session: what a whole-facility measurement would settle
+        if "gains" in known: gt, gl = 15.0, LIFT[1]      # second session: what a whole-facility measurement would settle
         if "passes" in known: pa = 20.0
         if kind == "marginal": pu, mrv = t(15, 30, 60), 0.6 * mrv
         wf = weather(r, cold); w = (wf if steady["weather"] else 1.0) * gscale * (0.5 if r.random() < steady["under"] else 1.0)
@@ -230,12 +239,12 @@ def main():
         tw.REF = 2.5
         (f, _), _l = tw.best(s, m.T_FLOOR)
         firsts = []
-        orig = m.tail
+        orig = m.tail; lift_ = tw.lift; tw.lift = lambda x: lift_(x * LIFT_SAME)
         for ref in stated:
             for gain in CARRIED:
                 tw.REF = ref; m.tail = lambda gt, *a, **k: orig(gt * gain / 15.0, *a, **k)
                 firsts.append(tw.draw_w(site(i, ref), True)[0]); m.tail = orig
-        tw.REF = 2.5; e1 = (min(firsts), max(firsts))
+        tw.lift = lift_; tw.REF = 2.5; e1 = (min(firsts), max(firsts))
         lo = [x for x in got if x[7] == 2.5 and x[8] == 15.0][0]
         tails[k] = (s, c0, c0lo, f, got, lo, e1, stated)
     one = lambda got, ref, gain: [x for x in got if x[7] == ref and x[8] == gain][0]
@@ -368,7 +377,7 @@ def main():
     for i in (0, 3):
         for nm, kn in (("figure (c)", ()), ("bound: (c) with the gains measured at their central values", ("gains",)), ("bound: gains and number of passes both known", ("gains", "passes"))):
             bridge.append([tw.W[i][0], "quarter reacts, 3.2 t/ha", nm, g(steady_tail(i, 2.5, 3.2, known=kn)[0])])
-    for lab, idx, val in (("brucite 1.0 % instead of 2.0 %", 5, 1.0), ("cold factor 0.45 instead of 0.60", 6, .45)):
+    for lab, idx, val in (("brucite 1.0 % instead of 2.0 %", 5, 1.0), ("cold factor 0.45 instead of 0.59", 6, .45)):
         keep = tw.W[3]; t_ = list(keep); t_[idx] = val; tw.W[3] = tuple(t_)
         for ref, gain, rl in ((2.5, 15.0, "quarter reacts, 15 t/ha"), (1.2, 15.0, "half reacts, 15 t/ha")):
             sens.append(["Dumont", rl, lab, g(steady_tail(3, ref, gain)[0])])

@@ -1,5 +1,7 @@
 # Can CO2 be captured from air for 3 % of what it costs today?
 
+> **Later finding (2 January 2027):** the tailings figures here from mineral_t3 and tailings_world_t3 (for example Mount Keith at $83-127 if it works and $132-229 expected) rest on a thinner-lift gain, since withdrawn, that needs about twice the tailings area. Corrected, Mount Keith is expected at $248-362 a tonne (41-60 % of a machine there) and no tailings design passes 20 %. The verdict on 3 % is unchanged, because the corrected figures only rise ([mine note](../mineral_s20/README.md)).
+
 **The target**, set by the owner on 1 January 2027 (translated): "The $5 and the $20 were somewhat naive conditions. Keep cost reduction as the goal, but because efficiency differs with the environment and the circumstances, design for 3 % or less of the current cost. The amount can then differ from situation to situation."
 
 **How the study reads it** ([other readings](#if-current-cost-is-read-differently) are below):

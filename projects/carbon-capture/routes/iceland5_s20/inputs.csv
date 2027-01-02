@@ -31,8 +31,8 @@ vacuum pump efficiency,,0.6,,[A]
 share of the station's condenser heat used at most,,0.5,,[A]
 "station condenser heat Iceland, MW",,1280,,"[D] on [S], N"
 "station condenser heat Kenya, MW",,1630,,"[D] on [S], N"
-"gate: heat at most, times plan",,1.3,,[A]
-"gate: surface at most, times plan",,1.6,,[A]
+"gate: heat at most, times plan (gated reading only)",,1.3,,[A]
+"gate: surface at most, times plan (gated reading only)",,1.6,,[A]
 iceland4_s20: gly_kg,1.5,5,25,[A]; no loss per tonne found
 iceland4_s20: gly_usd,1.6,2.1,3.2,"[D] on [S] glycine 12,500-15,100 CNY/t and potash $935/t, plus 15 % freight [A]"
 iceland4_s20: host,0.87,0.96,0.98,[A]
@@ -56,10 +56,10 @@ iceland4_s20: extra surface for glycinate,,0.2,,[A]
 "iceland4_s20: meters, $/t",,0.5,,[A]
 "iceland4_s20: heat that cannot be returned, MWh/t",,1.44,,[U] calorimetry on sarcosinate
 "iceland4_s20: dissolving pressure, bar",,35.0,,[A]; permit maximum read 21-22
-"iceland4_s20: gate: solvent loss, kg",,10.0,,[A]
-"iceland4_s20: gate: heat, MWh",,4.5,,[A]
+"iceland4_s20: gate: solvent loss, kg (gated test only)",,10.0,,[A]
+"iceland4_s20: gate: heat, MWh (gated test only)",,4.5,,[A]
 "iceland4_s20: gate: site factor (author's; not used, a test)",,1.2,,[A]
-iceland4_s20: pilot misreads,,0.15,,[A]
+iceland4_s20: pilot misreads (gated test only),,0.15,,[A]
 "iceland4_s20: field test, $ per plant built (author's; not used)",,4290000,,[A]
 "iceland4_s20: unit Iceland, Mt/y",,0.34,,[A]; half on tower air
 "iceland4_s20: unit Kenya, Mt/y",,0.32,,[A]; 0.22 on tower air

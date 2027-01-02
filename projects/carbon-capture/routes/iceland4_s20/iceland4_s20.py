@@ -29,10 +29,10 @@ WATER = {"Iceland": 61 * 21 / BAR, "Kenya": 1.5 * 61 * 21 / BAR}          # t wa
 CPLUS = 8.314 * 300 * math.log(BAR / 21) / .044 / 3600 / .72              # extra compression, kWh/t
 rng = random.Random(B["SEED"] + 4); Z = [tuple(rng.random() for _ in range(15)) for _ in range(N)]
 inv = {k: T(v) for k, v in NEW.items()}; STEPS = "GOHWMPSE"; DESIGN = {"Iceland": "GOHWPS", "Kenya": "GOHWPS"}      # checker: meters (M) and station power (E) taken out; they are tests
-AUTHOR = dict(steps=STEPS, spare=None, sg=1.2)          # the author's published design
+AUTHOR = dict(steps=STEPS, spare=None, sg=1.2, gate=True, clogcut=True)          # the author's published design
 BUS = {"Iceland": (22., 35., 58.), "Kenya": (60., 73., 100.)}; WIRE = 9.; TOWER = {"Iceland": .17, "Kenya": .22}
 
-def sim(site, steps="", draws=N, first=False, works=False, ov=None, size=None, n=STABLE, gate=True, spare=0., spared_on=True, rel=1., cold=None, close=None, sg=9.):
+def sim(site, steps="", draws=N, first=False, works=False, ov=None, size=None, n=STABLE, gate=False, clogcut=False, spare=0., spared_on=True, rel=1., cold=None, close=None, sg=9., misread=MISREAD):
     # checker: no spare cells sized from a pilot, and no choosing of fields (figure (c) is for an average site); sg=1.2, spare=None restore them
     ov = dict(ov or {})
     if "G" in steps and "heat" not in ov: ov["heat"] = GLY_HEAT
@@ -55,11 +55,11 @@ def sim(site, steps="", draws=N, first=False, works=False, ov=None, size=None, n
             else: kg = v["gly_kg"]
             usd, fillf, recl, sfill = v["gly_usd"], 1 + AREA, RECL, 42.
         heat, sitef = d["heat"], d["site"]
-        # --- pilot gate: a draw that fails is not part of the stable state; a misread pilot lets it through
-        if "P" in steps and gate and not mid and not first:
-            seen += 1; mis = z[14] < MISREAD
+        # --- pilot gate: a test since the red team, not carried (the conventions average the spread; a failed technology is counted in (d))
+        if "P" in steps and (gate or sg < 9) and not mid and not first:
+            seen += 1; mis = z[14] < misread
             tech = kg <= ov.get("kg_gate", KG_GATE) and heat <= ov.get("q_gate", Q_GATE)
-            if not tech and not mis: continue
+            if gate and not tech and not mis: continue
             passed += 1
             if sitef > sg and not mis: sitef = f["site"](q[IX["site"]] * cdf(B["spec"](site)["site"], sg))      # rejected field: another one that passes is taken
         # --- output
@@ -74,7 +74,7 @@ def sim(site, steps="", draws=N, first=False, works=False, ov=None, size=None, n
         if out and site == "Iceland" and not mid: u *= 1 - os_ * v["ice"]
         if first: u = T((.2, .5, .85))(q[IX["u"]])
         clog = not mid and q[-2] < B["P_CLOG"]; closed = not mid and q[-1] < (B["P_CLOSE"] if close is None else close)
-        u *= (.95 if clog else 1.); half = .5 if closed else 1.; us += u
+        u *= (.95 if clog and (clogcut or "W" not in steps) else 1.); half = .5 if closed else 1.; us += u
         wet = 1 - os_ + os_ * (cold or COLD[site])
         # --- capital
         fac = ns["FAC"][1] if mid else (1. if x[0] < ns["P_NOFAC"] else ns["inv"]["fac"]((x[0] - ns["P_NOFAC"]) / (1 - ns["P_NOFAC"])))
@@ -110,16 +110,16 @@ def cdf(v, x):
 
 def main():
     kk = {.16: sim("Kenya", "GOHWP", 50_000)["e"], .32: sim("Kenya", DESIGN["Kenya"], 50_000, size=.32)["e"]}
-    R = {}; PN = B["PN"]; names = dict(G="G glycinate", O="O spared machines (no spare cells)", H="H heat returned (Iceland) / brine first (Kenya)", W="W 35 bar, wells priced one by one", M="M duplicate meters", P="P technology pilot", S="S 0.34 or 0.32 Mt, part on outdoor air", E="E power at the station's busbar")
+    R = {}; PN = B["PN"]; names = dict(G="G glycinate", O="O spared machines (no spare cells)", H="H heat returned (Iceland) / brine first (Kenya)", W="W 35 bar, wells priced one by one", M="M duplicate meters", P="P technology pilot (no selection in (c) since the red team)", S="S 0.34 or 0.32 Mt, part on outdoor air", E="E power at the station's busbar")
     st = []
     for s in SITES:
         ALL = DESIGN[s]; prev = None
         for i in range(len(ALL) + 1):
             steps = ALL[:i]; r = sim(s, steps, 200_000 if i in (0, len(ALL)) else 50_000); w = sim(s, steps, works=True)
             st.append([s, "iceland3_s20 reproduced" if i == 0 else "+ " + names[ALL[i - 1]], sig(w["e"]), sig(r["e"]), sig(r["e"] / C0[s], 3), "" if prev is None else sig(r["e"] - prev) if r["e"] != prev else "0"]); prev = r["e"]
-        gate_ok = cdf(NEW["gly_kg"], KG_GATE) * cdf(GLY_HEAT, Q_GATE); never = 1 - (1 - PN) * (gate_ok + (1 - gate_ok) * MISREAD)
-        ung = sim(s, ALL, gate=False); first = sim(s, ALL, 50_000, first=True)
-        R[s] = dict(c=r, w=w, ung=ung, never=never, d=(1 - never) * (r["e"] + PILOT / (STABLE * SIZES[s] * 1e6 * r["net"]) * ANN) + never * FALL[s], first=first, floor=sum(B["geo"]["commodity_floor"](s)), t=int(float(sig(SIZES[s] * 1e6 * r["net"]))), gate=gate_ok)
+        gate_ok = cdf(NEW["gly_kg"], KG_GATE) * cdf(GLY_HEAT, Q_GATE); never = PN; never_g = 1 - (1 - PN) * (gate_ok + (1 - gate_ok) * MISREAD)
+        gated = sim(s, ALL, gate=True); first = sim(s, ALL, 50_000, first=True)
+        R[s] = dict(c=r, w=w, gated=gated, never=never, never_g=never_g, d=(1 - never) * (r["e"] + PILOT / (STABLE * SIZES[s] * 1e6 * r["net"]) * ANN) + never * FALL[s], first=first, floor=sum(B["geo"]["commodity_floor"](s)), t=int(float(sig(SIZES[s] * 1e6 * r["net"]))), gate=gate_ok)
     write("steps.csv", ["place", "step_cumulative", "steady_works", "steady_expected", "ratio", "change"], st)
     share = (.30, .10, .09, .14, .08, .12, .13, .04)
     rows = [[B["NL"][j]] + [x for s in SITES for x in (sig(share[j] * .2 * C0[s]), sig(R[s]["w"]["lines"][j]), sig(R[s]["c"]["lines"][j]), sig(R[s]["c"]["lines"][j] - share[j] * .2 * C0[s]))] for j in range(8)]
@@ -130,10 +130,10 @@ def main():
         ALL = DESIGN[s]
         def t(lab, r): tests.append([s, lab, sig(r["e"]), sig(r["e"] / C0[s], 3)])
         k = lambda **a: sim(s, a.pop("steps", ALL), M, **a)
-        t("design (first 50,000 draws)", k()); t("no gate: design without pilot selection", k(gate=False))
+        t("design (first 50,000 draws)", k()); t("with the pilot gate (carried before the red team)", k(gate=True, clogcut=True)); t("with the pilot gate and no misread pilots", sim(s, ALL, M, gate=True, ov=dict(q_gate=Q_GATE), misread=0.)); t("clogging also cuts output 5 % (as before the red team)", k(clogcut=True))
         t("the author's published design", k(**AUTHOR))
         t("add back meters", k(steps=ALL + "M")); t("add back station power", k(steps=ALL + "E")); t("add back choosing fields (site factor 1.2, test cost paid)", k(sg=1.2))
-        t("spare cells sized by the pilot and fields chosen", k(spare=None, sg=1.2))
+        t("spare cells sized by the pilot and fields chosen", k(spare=None, sg=1.2, gate=True))
         t("best well takes 60 kg/s, not 132", k(ov=dict(well_kgs=(30., 46., 60.))))
         if s == "Iceland": t("one unit of 0.015 Mt, the permitted room not named for Climeworks", k(size=.015)); t("one unit of 0.059 Mt, if the Climeworks allocation could also be used", k(size=.059)); t("sarcosinate, no spared machines, no heat return (no untested element but the wells and pilot)", k(steps="WPS", spared_on=False))
         for c in ALL: t("design without step " + c, k(steps=ALL.replace(c, "")))
@@ -146,9 +146,9 @@ def main():
         t("no heat returned" if s == "Iceland" else "brine costs as steam", k(ov=dict(ret=(0., .00001, .0001)) if s == "Iceland" else dict(brine_usd=(3., 8., 20.))))
         t("wells at twice the price", k(ov=dict(well_musd=(3., 5., 10.)))); t("46 kg/s is the best a well does", k(ov=dict(well_kgs=(20., 35., 46.))))
         t("capital falls 5 % a doubling", k(ov=dict(lr=(.02, .05, .08)))); t("no factory saving and 5 % a doubling after 30 plants", k(ov=dict(lr=(.02, .05, .08)), n=30))
-        t("gate at 7 kg and 3.5 MWh", k(ov=dict(kg_gate=7., q_gate=3.5)))
+        t("gate at 7 kg and 3.5 MWh", k(ov=dict(kg_gate=7., q_gate=3.5), gate=True))
         for n in (1, 10, 30, 300, 1000, 10000): t("after %d plants" % n, k(n=n))
-        t("spare cells 25 % everywhere", k(spare=.25)); t("spare cells sized by the pilot, as published", k(spare=None)); t("no spared machines", k(spared_on=False)); t("neither", k(spare=0., spared_on=False))
+        t("spare cells 25 % everywhere", k(spare=.25)); t("spare cells sized by the pilot, as published", k(spare=None, gate=True)); t("no spared machines", k(spared_on=False)); t("neither", k(spare=0., spared_on=False))
         for z in ((.17, .5, .8) if s == "Iceland" else (.16, .5)): t("unit of %.2f Mt" % z, k(size=z))
         fee = B["IN"]["hostfee"]; zero = (0., 1e-6, 2e-6); t("station owner builds and charges itself no fee", k(ov=dict(hostfee=zero)))
         t("no closures", k(close=0.)); t("solvent loss 1 kg", k(ov=dict(gly_kg=(1., 1.000001, 1.00001)))); t("heat 2 MWh", k(ov=dict(heat=(2., 2.000001, 2.00001))))
@@ -157,15 +157,15 @@ def main():
             t("stack 3: solvent loss 1 kg and heat 2 MWh", k(ov=dict(gly_kg=(1., 1.000001, 1.00001), heat=(2., 2.000001, 2.00001))))
         scaled = lambda m: tuple(x * m / 2.8 for x in (2., 2.8, 6.))
         for m_ in (2.8, 3.1, 5.1): t("heat centred on %.1f MWh" % m_, k(ov=dict(heat=scaled(m_))))
-        t("heat centred on 5.1 MWh, no pilot gate", k(ov=dict(heat=scaled(5.1)), gate=False))
-        t("ordinary drift eliminator, 0.02 % (about 70 kg more, no gate)", k(ov=dict(gly_kg=(71.5, 75., 95.), kg_gate=1e9)))
+        t("heat centred on 5.1 MWh, with the pilot gate", k(ov=dict(heat=scaled(5.1)), gate=True))
+        t("ordinary drift eliminator, 0.02 % (about 70 kg more)", k(ov=dict(gly_kg=(71.5, 75., 95.), kg_gate=1e9)))
         t("release plant price +40 %", k(rel=1.4)); t("outdoor cells need 3 times the surface", k(cold=3.))
         t("returned heat worth as much as steam", k(ov=dict(retval=(.9999, 1., 1.0001))))
         # the floor of this family: every shortfall gone, central prices; then each engineering input at its best end
         best = {a: (b[0], b[0] + 1e-6, b[0] + 2e-6) for a, b in B["spec"](s).items() if a not in ("u", "lr", "price")}; best.update(price=(.75, .750001, .750002), heat=(GLY_HEAT[0], GLY_HEAT[0] + 1e-6, GLY_HEAT[0] + 2e-6))
         best.update({a: (b[0], b[0] + 1e-6, b[0] + 2e-6) for a, b in NEW.items() if a not in ("host", "rel_plain", "rel_spared", "uptake", "ret", "retval", "well_kgs")}); best.update({a: (NEW[a][2] - 2e-6, NEW[a][2] - 1e-6, NEW[a][2]) for a in ("ret", "retval", "well_kgs")})
         t("FLOOR of the family 1: everything works, central values", sim(s, ALL, 1, works=True)); t("FLOOR of the family 2: every input at its best end", sim(s, ALL, 1, works=True, ov=best))
-        L = R[s]["c"]["lines"]; tests.append([s, "(d) if the earlier 62 % already counts a failed technology pilot", sig((1 - PN) * R[s]["c"]["e"] + PN * FALL[s]), sig(((1 - PN) * R[s]["c"]["e"] + PN * FALL[s]) / C0[s], 3)]); tests.append([s, "expected, if equipment and its upkeep were free", sig(sum(L[2:])), sig(sum(L[2:]) / C0[s], 3)])
+        L = R[s]["c"]["lines"]; g_ = R[s]["gated"]; dg = (1 - R[s]["never_g"]) * (g_["e"] + PILOT / (STABLE * SIZES[s] * 1e6 * g_["net"]) * ANN) + R[s]["never_g"] * FALL[s]; tests.append([s, "(d) with the pilot gate's failures added to the 62 % (carried before the red team)", sig(dg), sig(dg / C0[s], 3)]); tests.append([s, "expected, if equipment and its upkeep were free", sig(sum(L[2:])), sig(sum(L[2:]) / C0[s], 3)])
     # fields that already inject: 40,000 t a year permitted to the second air-capture plant, little used
     a = sim("Iceland", DESIGN["Iceland"], M)["lines"][6]; gross = SIZES["Iceland"] * 1e6 * R["Iceland"]["c"]["u"]; sh = 38000 / gross
     tests.append(["Iceland", "Hellisheidi only: %.0f %% of the gas into the second plant's spare permitted wells, at field cost only" % (100 * sh), sig(R["Iceland"]["c"]["e"] - sh * (a - 7)), sig((R["Iceland"]["c"]["e"] - sh * (a - 7)) / C0["Iceland"], 3)])
@@ -175,17 +175,17 @@ def main():
     rat, led, spr = [], [], []; low = {r["situation"]: float(r["C0_low"]) for r in csv.DictReader(open(os.path.join(ROUTES, "baseline_t3", "common_c0.csv"), newline=""))}
     for s in SITES:
         r = R[s]; c0 = C0[s]; yn = lambda v: "yes" if v <= .2 * c0 else "no"; c = r["c"]
-        rat.append([s + ": geothermal heat beside basalt", B["PLACE"][s], "A", sig(c0), sig(.2 * c0), "glycinate unit of %.2f Mt/y per field, %s, 35 bar, technology pilot" % (SIZES[s], "half on outdoor air, heat returned" if s == "Iceland" else "part on outdoor air, reinjected brine first"), STABLE, sig(r["floor"]), sig(r["w"]["e"]), sig(c["e"]), sig(r["d"]), sig(r["never"], 2), sig(r["first"]["e"]),
+        rat.append([s + ": geothermal heat beside basalt", B["PLACE"][s], "A", sig(c0), sig(.2 * c0), "glycinate unit of %.2f Mt/y per field, %s, 35 bar" % (SIZES[s], "half on outdoor air, heat returned" if s == "Iceland" else "part on outdoor air, reinjected brine first"), STABLE, sig(r["floor"]), sig(r["w"]["e"]), sig(c["e"]), sig(r["d"]), sig(r["never"], 2), sig(r["first"]["e"]),
                     sig(r["floor"] / c0, 2), sig(r["w"]["e"] / c0, 3), sig(c["e"] / c0, 3), sig(r["d"] / c0, 3), yn(c["e"]), yn(r["d"]), r["t"], "equipment capital with upkeep; rests on assumed solvent loss, output and heat return"])
-        for v, x, lo in (("current cost (T3)", c0, low[s.lower()]), ("floor (T3)", r["floor"], r["floor"]), ("if it works (T3): after 100 plants", r["w"]["e"], r["floor"]), ("steady expected (S20)", c["e"], c["p10"]), ("steady expected (S20) without pilot gate", r["ung"]["e"], r["ung"]["p10"]), ("expected (E20)", r["d"], c["p10"]), ("expected (E20): first plant", r["first"]["e"], r["first"]["p10"])):
+        for v, x, lo in (("current cost (T3)", c0, low[s.lower()]), ("floor (T3)", r["floor"], r["floor"]), ("if it works (T3): after 100 plants", r["w"]["e"], r["floor"]), ("steady expected (S20)", c["e"], c["p10"]), ("steady expected (S20) with pilot gate", r["gated"]["e"], r["gated"]["p10"]), ("expected (E20)", r["d"], c["p10"]), ("expected (E20): first plant", r["first"]["e"], r["first"]["p10"])):
             led.append(["iceland4_s20 " + s, v, "sibling baseline (routes/baseline_t3)" if v[:3] == "cur" else "AI calculation", 2025, "", "", sig(x), sig(lo), "A", sig(r["t"] / 1e6, 2), "capital, upkeep, staff, solvent, packing, power, heat, storage, wells, monitoring, host fee, field tests, net factor", ("PAPER CASE: " if x <= 100 else "") + ("audited cost" if v[:3] == "cur" else "no such plant; permits, land, grid link"), "equipment capital", "iceland3_s20;iceland_s20;permit;glycine;ochedi2024", "D"])
-        spr.append([s, sig(c["e"]), sig(c["p10"]), sig(c["p50"]), sig(c["p90"]), sig(c["share"], 2), sig(c["u"], 3), sig(r["ung"]["e"]), sig(r["gate"], 2), sig(r["never"], 2)])
+        spr.append([s, sig(c["e"]), sig(c["p10"]), sig(c["p50"]), sig(c["p90"]), sig(c["share"], 2), sig(c["u"], 3), sig(r["gated"]["e"]), sig(r["gate"], 2), sig(r["never"], 2)])
     write("ratios.csv", hdr, rat); write("ledger.csv", lh, led)
-    write("spread.csv", ["place", "steady_expected", "p10", "median", "p90", "share_of_draws_at_or_below_20pct", "mean_output", "without_gate", "technology_pilot_passes", "never_stable"], spr)
+    write("spread.csv", ["place", "steady_expected", "p10", "median", "p90", "share_of_draws_at_or_below_20pct", "mean_output", "with_pilot_gate", "technology_pilot_passes", "never_stable"], spr)
     buf = .5 * 24 / 8766 * 76; inp = [[k, *[sig(x) for x in v], TAGS[k]] for k, v in NEW.items()]
     inp += [["gly_heat", *[sig(x) for x in GLY_HEAT], "[A]; one thesis, laboratory membrane rig, 3 M, no catalyst: 7.8 GJ sensible + 2.0 reaction + 1.9 vapour = 3.25 MWh with 90 % vapour-heat recovery, which the design does not buy"]]
     inp += [[a, "", b, "", c] for a, b, c in (("spare packed cells (a test)", SPARE, "[A]"), ("added for spared machines, share of release and compressor", SPARED, "[A]"), ("extra surface for glycinate", AREA, "[A]"), ("reclaimer, $ per t/y", RECL, "[A]"), ("heat-return exchangers, $ per t/y", EXCH, "[A]"), ("meters, $/t", METER, "[A]"),
-             ("heat that cannot be returned, MWh/t", SOLID, "[U] calorimetry on sarcosinate"), ("dissolving pressure, bar", BAR, "[A]; permit maximum read 21-22"), ("gate: solvent loss, kg", KG_GATE, "[A]"), ("gate: heat, MWh", Q_GATE, "[A]"), ("gate: site factor (author's; not used, a test)", SITE_GATE, "[A]"), ("pilot misreads", MISREAD, "[A]"), ("field test, $ per plant built (author's; not used)", sig(FIELD_TEST), "[A]"),
+             ("heat that cannot be returned, MWh/t", SOLID, "[U] calorimetry on sarcosinate"), ("dissolving pressure, bar", BAR, "[A]; permit maximum read 21-22"), ("gate: solvent loss, kg (gated test only)", KG_GATE, "[A]"), ("gate: heat, MWh (gated test only)", Q_GATE, "[A]"), ("gate: site factor (author's; not used, a test)", SITE_GATE, "[A]"), ("pilot misreads (gated test only)", MISREAD, "[A]"), ("field test, $ per plant built (author's; not used)", sig(FIELD_TEST), "[A]"),
              ("unit Iceland, Mt/y", SIZES["Iceland"], "[A]; half on tower air"), ("unit Kenya, Mt/y", SIZES["Kenya"], "[A]; 0.22 on tower air"), ("station power Iceland, low $/MWh", 22, "[D] on [U]: inherited less about $5 transmission; mode 35, high 58"), ("station power Kenya, low $/MWh", 60, "[A] around 73 [U] and a $70 ceiling [S]; mode 73, high 100"), ("power connection, $ per t/y", WIRE, "[A]"), ("wet surface in Icelandic air against 25-30 C", 2.07, "[D] on [S] flux 1.3e-5 to 8e-5 from -5 to 45 C"), ("extra fan power outdoors, kWh/t", FAN, "[N] iceland2_s20"), ("technology pilot, $, in (d)", sig(PILOT), "[A]"), ("most spare cells after the pilot (author's; not used)", SPARE_MAX, "[A]"), ("water per t CO2, Iceland", sig(WATER["Iceland"]), "[D] on [S]"), ("rejected: two half trains against one, cost ratio", sig(2 * .5 ** .65), "[D] on [S] exponent"), ("rejected: 12 h solvent buffer, $ per t/y", sig(buf * 150 + buf * 113 * 2.1), "[D] on [A] $150/m3"))]
     write("inputs.csv", ["input", "low", "mode", "high", "tag"], inp + [["inherited: " + a[0], *a[1:]] for a in list(csv.reader(open(os.path.join(ROUTES, "iceland3_s20", "inputs.csv"), newline="")))[1:]])
     for f in ("steps.csv", "budget.csv", "spread.csv", "tests.csv", "ratios.csv"): print("==", f); print(open(os.path.join(HERE, f)).read())

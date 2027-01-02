@@ -1,5 +1,7 @@
 # Blowing air into nickel tailings: does it bring buried brucite to 3 % of a machine's cost?
 
+> **Later finding (2 January 2027):** the tailings figures here from mineral_t3 and tailings_world_t3 (for example Mount Keith at $83-127 if it works and $132-229 expected) rest on a thinner-lift gain, since withdrawn, that needs about twice the tailings area. Corrected, Mount Keith is expected at $248-362 a tonne (41-60 % of a machine there) and no tailings design passes 20 %. The verdict on 3 % is unchanged, because the corrected figures only rise ([mine note](../mineral_s20/README.md)).
+
 AI model results from desk work, 1-2 January 2027; nothing measured, nobody contacted, no expert review; checked and corrected by a second AI session ([below](#independent-check-2-january-2027-second-ai-session)). All designs are PAPER CASES: no operation blowing outdoor air into tailings to store CO2 was found, and two of the three mines are unbuilt; **a planned mine removes nothing until it exists.**
 
 **No: no design reaches 3 % of a machine's cost, and no floor does.** The best way, turning each thin flow weekly before it is buried, costs 15-22 % at the three mines if it works and 17-26 % expected. Fans under buried sand or rock cost 37-233 % if they work. The "4-6 %" carried elsewhere for a published aeration model should be dropped.

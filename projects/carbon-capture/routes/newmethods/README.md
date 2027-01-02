@@ -12,7 +12,7 @@ Seven AI sessions each took one lens: almost free air contact, borrowing existin
 
 ## Result
 
-Among the ideas written up so far, none meets the target inside the study's subject. Some routes that store carbon taken up by plants come out below 20 % on paper, but they are outside the subject and are not passes. The closest capture machine is expected at $227 in Iceland, 24.7 % of today's cost against a target of 20 % ($184). Outside this search, a case at an unbuilt nickel mine passes only in part ($177-241 against $202).
+Nothing inside the subject meets the target on any reading carried. Some routes that store carbon taken up by plants come out below 20 % on paper, but they are outside the subject and are not passes. The closest capture machine is expected at $242 in Iceland, 26.3 % of today's cost against a target of 20 % ($184). An earlier partial pass at an unbuilt nickel mine is withdrawn: $267-355 against $202.
 
 ## Ideas written up
 
@@ -20,17 +20,19 @@ Among the ideas written up so far, none meets the target inside the study's subj
 
 | Idea | Expected cost | Status |
 |---|---|---|
-| [Geothermal design with a cheaper solvent (potassium glycinate) and risks met by design](../iceland4_s20/README.md) | Iceland $227 (24.7 %); Kenya $294 (32.7 %) | Miss; checked |
+| [Geothermal design with a cheaper solvent (potassium glycinate) and risks met by design](../iceland4_s20/README.md) | Iceland $242 (26.3 %); Kenya $313 (34.9 %) | Miss; checked |
 | [Capture units in geothermal cooling towers, part bought as Chinese goods](../iceland3_s20/README.md) | Iceland $264 (28.7 %); Kenya $321 (35.8 %) | Miss; checked |
 | [Lime made with its CO2 stored, spread at sea](../limesea_s20/README.md) | Quebec $635 (63 %); Iceland $651 (71 %); Korea $1,070 (111 %) | Miss; checked |
 | [CO2 that oxygen plants already strip from air](../asu_s20/README.md) | Best case $377 (57 %), in China | Miss; checked |
 | [Mined brucite, a natural alkali, fed into power-station outfalls](../brucite_sea_s20/README.md) | Korea $839 (87 %); $412 even if central values hold | Miss; checked |
 | [CO2 vented by seawater desalination and oxygen plants](../vented_s20/README.md) | Qatar $802 (146 %), or $470 (86 %) sharing with a neighbour; Louisiana $898 (144 %) | Miss; checked |
 | [Capture on the cooling towers of steam power stations](../towers_s20/README.md) | Wyoming $458 (53 %); River Bend, Louisiana $358 (58 %); a Korean what-if $643 (66 %) | Miss; checked |
-| [Cheap carbonate with an enzyme, geothermal host](../iceland5_s20/README.md) | Iceland $306 (33.3 %); Kenya $981 (109 %) | Miss; checked |
+| [Cheap carbonate with an enzyme, geothermal host](../iceland5_s20/README.md) | Iceland $314 (34.1 %); Kenya $1,020 (114 %) | Miss; checked |
 | [Fermentation CO2, buried wood, char](../biogenic_s20/README.md) | e.g. fermentation at two Texas plants, planned well, $77 (12 %); wood under clay $141 (23 %) | Outside the subject; checked |
 
 The last row is carbon that plants took from the air. Wood and char also lack 1,000-year evidence.
+
+Still being written: mines with more brucite (a reactive magnesium mineral), and an optimisation of the geothermal design.
 
 No measured solvent loss, and no complete release-heat figure, was found for amino-acid salts on ordinary air, nor any pilot, so paper cannot settle the closest machine. See [why the space looks closed today](CLOSED.md) and [what to find out first](../firststeps/README.md).
 
@@ -61,4 +63,4 @@ Several need outside contact; none has been made.
 
 ## The lesson
 
-Do not trust a rough sum at the idea stage. Where a note records both figures for a new method, the full write-up was usually two to six times dearer: lime to the sea in Norway $330 became $666; brucite $270 became $839; desalination vents $137 became $802, or $104 became $470 with shared equipment; a swept oxygen-plant sieve $155 became $898. The missing items were waiting for the sea to take up CO2, gas already in use, small streams carrying fixed costs, and shortfalls drawn one by one instead of a single markup. Recombinations of checked work came out closer. No other idea-stage figure is reported.
+Distrust idea-stage sums. Where a note records both figures for a new method, the full write-up was usually two to six times dearer: lime to the sea in Norway $330 became $666; brucite $270 became $839; desalination vents $137 became $802, or $104 became $470 with shared equipment; a swept oxygen-plant sieve $155 became $898. The missing items were waiting for the sea to take up CO2, gas already in use, small streams carrying fixed costs, and shortfalls drawn one by one instead of a single markup. Recombinations of checked work came out closer.

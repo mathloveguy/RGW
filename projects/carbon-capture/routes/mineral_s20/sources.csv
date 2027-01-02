@@ -9,7 +9,8 @@ korea_sites_t3,../korea_sites_t3/README.md,Samcheok ash and Korean summary figur
 niche_t3,../niche_t3/README.md,idle-mine and small-site context,repository note read in part
 baseline_t3,../baseline_t3/common_c0.csv,current cost by situation,repository file read
 web,none,no web page opened for this note,not applicable
-paulo2023,https://static1.squarespace.com/static/5806b872ff7c50adea9acb25/t/65e4debcabb59e1f083b0e33/1709498065427/Paulo+et+al.%2C+2023+-+Appl+Geochem.pdf,"[S] model: about 40 % of the brucite added at Mount Keith carbonates",read by the audit session
-zeyen2022,"https://static1.squarespace.com/static/5806b872ff7c50adea9acb25/t/65e4e0cb4687304c21f951ff/1709498583960/Zeyen+et+al,+2022+-+Frontiers+in+Climate.pdf","[S] half of the brucite carbonated before burial; no measurement given there",read by the audit session
-mriwa2025,https://www.mriwa.wa.gov.au/wp-content/uploads/2025/06/Oskierski-Tech-MRIWA.pdf,"[S] about 55 % at Mount Keith, one slide line",read by the audit session
-audit,../evidence/verification_s20/README.md,"share readings; 21 t from the cells; V1 price",repository note read
+paulo2023,https://static1.squarespace.com/static/5806b872ff7c50adea9acb25/t/65e4debcabb59e1f083b0e33/1709498065427/Paulo+et+al.%2C+2023+-+Appl+Geochem.pdf,[S] model: about 40 % of the brucite added at Mount Keith carbonates,read by the audit session
+zeyen2022,"https://static1.squarespace.com/static/5806b872ff7c50adea9acb25/t/65e4e0cb4687304c21f951ff/1709498583960/Zeyen+et+al,+2022+-+Frontiers+in+Climate.pdf",[S] half of the brucite carbonated before burial; no measurement given there,read by the audit session
+mriwa2025,https://www.mriwa.wa.gov.au/wp-content/uploads/2025/06/Oskierski-Tech-MRIWA.pdf,"[S] about 55 % at Mount Keith; over 80 % of brucite can react if the deposition rate falls from 50 to 25 cm a year (credited to Wilson 2014); no thickness, area or exposure time",read again after the red team
+audit,../evidence/verification_s20/README.md,share readings; 21 t from the cells; V1 price,repository note read
+deposition_note,../minerals/deposition/README.md,"[D] thin layers on the same area at Mount Keith: 11,000 t a year central (1,000-55,000)","sibling note, model"

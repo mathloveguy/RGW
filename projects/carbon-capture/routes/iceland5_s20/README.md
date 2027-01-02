@@ -2,7 +2,7 @@
 
 AI model results from desk work, 2 January 2027. Nothing was measured, nobody was contacted, no expert has reviewed this. **A paper case.**
 
-**It misses. Resting on derived [D] and assumed [A] inputs, the best version costs $306 a net tonne expected in the stable state in Iceland (33.3 % of today's $919; target $184) and $981 in the Kenyan Rift (109 % of $898; target $180).** The amino-acid design it was meant to beat ([iceland4_s20](../iceland4_s20/README.md)) stands at $227 and $294. Steam rules out the design as first assigned; in the better variant, steam-handling plant and extra wet surface both keep it above target.
+**It misses. Resting on derived [D] and assumed [A] inputs, the best version costs $314 a net tonne expected in the stable state in Iceland (34.1 % of today's $919; target $184) and $1,020 in the Kenyan Rift (114 % of $898; target $180).** The amino-acid design it was meant to beat ([iceland4_s20](../iceland4_s20/README.md)) stands at $242 and $313. Steam rules out the design as first assigned; in the better variant, steam-handling plant and extra wet surface both keep it above target.
 
 An enzyme may make potassium carbonate nearly as fast as an amino acid (a patent's figure). But carbonate loaded from air holds so little CO2 pressure that boiling it out at 50 °C takes at least 50 to 110 molecules of steam for each CO2.
 
@@ -12,14 +12,14 @@ An enzyme may make potassium carbonate nearly as fast as an amino acid (a patent
 |---|---:|---:|---:|---:|
 | (a) Floor of the family [N] | 24 | 24 (2.6 %) | 32 | 32 (3.6 %) |
 | (b) Steady, if it works | 792 | 177 (19.2 %) | 1,970 | 584 (65 %) |
-| **(c) Steady-state expected** | **1,410 (153 %)** | **306 (33.3 %)** | **3,720 (414 %)** | **981 (109 %)** |
-| (c), 80 % range | 978-1,960 | 236-405 | 2,480-5,500 | 730-1,340 |
-| (d) Counting the road there | 653 | 356 (38.7 %) | 1,370 | 621 (69 %) |
-| First plant, expected | 3,600 | 1,020 | 8,950 | 2,520 |
+| **(c) Steady-state expected** | **1,500 (163 %)** | **314 (34.1 %)** | **4,100 (457 %)** | **1,020 (114 %)** |
+| (c), 80 % range | 1,010-2,150 | 239-420 | 2,600-6,570 | 747-1,430 |
+| (d) Counting the road there | 805 | 351 (38.2 %) | 1,870 | 690 (77 %) |
+| First plant, expected | 3,560 | 1,000 | 8,860 | 2,490 |
 | Passes on (c) / (d) | no / no | no / no | no / no | no / no |
-| Net tonnes a year, one unit | none | 178,000 | none | 88,000 |
+| Net tonnes a year, one unit | none | 181,000 | none | 88,000 |
 
-Stable state: after 100 plants. (d) takes a 73 % chance (72 % for D in Kenya) that it is never reached, so it can fall below (c) where the fallback is cheaper. (c) includes the technology pilot of iceland4_s20; without it D is $317 and $1,030.
+Stable state: after 100 plants. (d) takes a 62 % chance that it is never reached, so it can fall below (c) where the fallback is cheaper. (c) averages all draws; with the pilot gate (a reading, not carried) D is $306 and $981.
 
 ## The designs ([design_first.txt](design_first.txt))
 
@@ -32,7 +32,7 @@ Both use 20 % potassium carbonate with carbonic anhydrase fixed on the packing, 
 
 A [patent](https://patents.google.com/patent/US8871008B2/en) gives CO2 uptake into plain carbonate at pH 11 as 0.06 mm/s, 1.15 with 1 g of enzyme a litre and 1.51 with 2 g; glycine without enzyme 1.63 [S]. So plain carbonate is 27 times slower than glycine, and the enzyme cuts that to 1.4. The patent states no apparatus, gas strength, temperature or loading for these figures, uses 0.5 M carbonate against 1.7 M here, and its pH series falls to 0.32. At a lower enzyme dose, DOE tests found carbonate 4-9 times slower than fresh MEA [S, [report](https://www.osti.gov/servlets/purl/1083750), PDF page 80].
 
-At 45 % capture, D needs 139 m2 of wet surface per yearly tonne against 59 for the amino acid [D]. Without the enzyme (c) is $1,990.
+At 45 % capture, D needs 139 m2 of wet surface per yearly tonne against 59 for the amino acid [D]. Without the enzyme (c) is $1,970.
 
 ## 2. Capacity: 3 kg of CO2 per cubic metre
 
@@ -55,24 +55,24 @@ With margins C needs 52 MWh a tonne in Iceland and 77 in Kenya, D 20 and 41 [D];
 
 ## 4. Enzyme
 
-Free enzyme lost 15 % in six months at 40 °C; fixing it gave up to three times the stability [S, DOE report]; price $120-1,920 a kg [S]. Used here: 0.3 g per m2, 1.5 years, $350 [A]. It costs $34 of D's (c); no figure for life outdoors was found.
+Free enzyme lost 15 % in six months at 40 °C; fixing it gave up to three times the stability [S, DOE report]; price $120-1,920 a kg [S]. Used here: 0.3 g per m2, 1.5 years, $350 [A]. It costs $36 of D's (c); no figure for life outdoors was found.
 
 ## 5. Which lines fall and rise ([budget.csv](budget.csv), (c))
 
 | Line | Allowed | iceland4, Iceland | D, Iceland | iceland4, Kenya | D, Kenya |
 |---|---:|---:|---:|---:|---:|
-| Equipment and upkeep | 73 | 95 | 122 | 103 | 243 |
-| Sorbent, enzyme, packing | 26 | 34 | 65 | 30 | 117 |
-| Electricity | 15 | 21 | 52 | 60 | 262 |
-| Heat | 22 | 30 | 16 | 42 | 282 |
+| Equipment and upkeep | 73 | 100 | 124 | 108 | 250 |
+| Sorbent, enzyme, packing | 26 | 39 | 69 | 36 | 124 |
+| Electricity | 15 | 21 | 54 | 60 | 274 |
+| Heat | 22 | 34 | 17 | 50 | 298 |
 | Staff, storage, monitoring | 48 | 48 | 50 | 59 | 78 |
-| **Total** | **184** | **227** | **306** | **294** | **981** |
+| **Total** | **184** | **242** | **314** | **313** | **1,020** |
 
 In Iceland only heat falls. Enzyme and extra packing cost more than the amino acid saved.
 
 ## Could it be rescued? ([tests.csv](tests.csv))
 
-Iceland, D: as fast as glycine $271; ten times faster $220; enzyme free and everlasting $272; condensers, vacuum column and pumps free $246; those, heat and enzyme all free $196. **Each still misses.** Every new input at its best end, with no failures, gives $126; (b) at $177 is under the target too. Neither is an expectation.
+Iceland, D: as fast as glycine $271; ten times faster $221; enzyme free and everlasting $278; condensers, vacuum column and pumps free $252; those, heat and enzyme all free $199. **Each still misses.** Every new input at its best end, with no failures, gives $126; (b) at $177 is under the target too. Neither is an expectation.
 
 **What this says about solvents.** With steam stripping from air, the solution should hold CO2 with clearly more than water's 43 kJ/mol, as amino acids do. Carbonate would need release without steam, such as electricity; not priced here.
 
@@ -84,7 +84,7 @@ Enzyme on packing holding 1.15 mm/s for 1.5 years outdoors; a vacuum column pass
 
 The equilibrium point was read off a log chart and carried to 5-25 °C with one heat value; a 20-25 % error moves (c) by $2. Column size, turbine loss, pump prices and temperatures are assumed. Condenser prices come from [NETL](https://www.netl.doe.gov/projects/files/CostandPerformanceBaselineforFossilEnergyPlantsVolume1aBitCoalPCandNaturalGastoElectRev3_070615.pdf) [D on S].
 
-**Changed after the first result** (D $295 and $968; C $1,410 and $3,720): a scaling error had made the vacuum pumps almost free. Corrected, D rose to $306 and $981. Tests were added. Nothing was eased.
+**Changed after the first result** (D $295 and $968; C $1,410 and $3,720): a scaling error had made the vacuum pumps almost free. Corrected, D rose to $306 and $981. Tests were added. Nothing was eased. The red-team corrections below came later.
 
 Run `python3 -I iceland5_s20.py` (seed 20261231, 200,000 draws, about two minutes). Other tables are beside it.
 
@@ -93,9 +93,13 @@ Run `python3 -I iceland5_s20.py` (seed 20261231, 200,000 draws, about two minute
 A second AI session, 2 January 2027; no expert review. Two reruns reproduced every generated table.
 
 - **Equilibrium holds.** Pure-water constants from a [NOAA page](https://www.ncei.noaa.gov/access/ocean-carbon-data-system/oceans/glodap/cther.html) (salinity 0 and 35; Henry constant [A]) give about 5-10 % conversion at 25 and 5 °C. Minimum steam: 95-210 for 25/50 °C (above: 112), 41-80 for 5/50 (51), 30-31 for 5/30 (34). The DOE chart does show 0.023 psia.
-- **No better steam point found.** D boils near its cold limit. At 1.0 or 3.0 M: $310 or $304 (labelled cases, water activity held). Another sweep gas would need separating, at far larger volume.
-- **Corrected: "steam, not speed".** Labelled cases, Iceland D: no steam cost at all (no condensers, column, vacuum pumps or their power; heat free) $212, still a miss; ten times faster uptake $220; both $127. Heat itself is only $16 of D's (c).
+- **No better steam point found.** D boils near its cold limit. At 1.0 or 3.0 M: $317 or $311 (labelled cases, water activity held). Another sweep gas would need separating, at far larger volume.
+- **Corrected: "steam, not speed".** Labelled cases, Iceland D: no steam cost at all (no condensers, column, vacuum pumps or their power; heat free) $217, still a miss; ten times faster uptake $221; both $126. Heat itself is only $17 of D's (c).
 - **Rate:** a patent's stated value with no test conditions; its use here is an assumption [A].
-- **Pump correction:** nearly free pumps give about $296; the fix raised cost, as recorded.
+- **Pump correction:** nearly free pumps give about $304; the fix raised cost, as recorded.
 
 The route is closed as designed. It would reopen on a measured release of CO2 from about 10 %-converted carbonate without steam, at little energy, together with much faster or much cheaper wet surface; either alone misses.
+
+## After the red team (2 January 2027)
+
+The corrections made to iceland4_s20 are applied here, so both notes are computed alike. The pilot gate, whose pass marks we assumed, is removed from (c), and its failure chance from (d). The 5 % output cut for clogging is dropped, as reserve wells and re-drilling are already paid. D's (c) moved from $306 to $314 in Iceland and $981 to $1,020 in Kenya; (b) did not move. The labelled cases barely moved. The miss holds.

@@ -1,10 +1,10 @@
 site,reading,steady_expected,target20,factor_on_extra_uptake_needed,net_t_now,net_t_needed,what
-"Mount Keith, Western Australia","cheapest reading: quarter (derived) reacts, 7.9 t/ha",179,121,1.48,11752,17504,"extra CO2 credited, t a year, mean over sites"
-"Mount Keith, Western Australia","dearest reading: half reacts, 3.2 t/ha",256,121,2.11,8162,17504,"extra CO2 credited, t a year, mean over sites"
-"Dumont, Quebec","cheapest reading: 55 % reacts, 7.9 t/ha",192,202,0.95,16609,15770,"extra CO2 credited, t a year, mean over sites"
-"Dumont, Quebec","dearest reading: quarter (derived) reacts, 3.2 t/ha",277,202,1.37,11458,15770,"extra CO2 credited, t a year, mean over sites"
-"Crawford, Ontario","cheapest reading: 55 % reacts, 7.9 t/ha",462,202,2.28,7478,17282,"extra CO2 credited, t a year, mean over sites"
-"Crawford, Ontario","dearest reading: quarter (derived) reacts, 3.2 t/ha",689,202,3.36,4997,17282,"extra CO2 credited, t a year, mean over sites"
+"Mount Keith, Western Australia","cheapest reading: quarter (derived) reacts, 7.9 t/ha",247,121,2.04,8444,17504,"extra CO2 credited, t a year, mean over sites"
+"Mount Keith, Western Australia","dearest reading: half reacts, 3.2 t/ha",362,121,2.97,5744,17504,"extra CO2 credited, t a year, mean over sites"
+"Dumont, Quebec","cheapest reading: 55 % reacts, 7.9 t/ha",290,202,1.44,10892,15715,"extra CO2 credited, t a year, mean over sites"
+"Dumont, Quebec","dearest reading: quarter (derived) reacts, 3.2 t/ha",348,202,1.72,9048,15715,"extra CO2 credited, t a year, mean over sites"
+"Crawford, Ontario","cheapest reading: 55 % reacts, 7.9 t/ha",707,202,3.45,4850,17222,"extra CO2 credited, t a year, mean over sites"
+"Crawford, Ontario","dearest reading: quarter (derived) reacts, 3.2 t/ha",859,202,4.16,3989,17222,"extra CO2 credited, t a year, mean over sites"
 "Mount Keith, Western Australia",weekly churning,224,121,1.83,9214,17268,factor on 21 t/ha a year of extra uptake
 "Dumont, Quebec",weekly churning,252,202,1.24,6962,8716,factor on 21 t/ha a year of extra uptake
 "Baptiste, British Columbia",weekly churning,318,175,1.80,4064,7475,factor on 21 t/ha a year of extra uptake

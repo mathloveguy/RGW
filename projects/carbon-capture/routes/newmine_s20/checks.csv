@@ -1,111 +1,127 @@
 site,reading,check,value
-Dumont,"share 0.25 derived, 21 t, cold factor 0.60","lowest brucite content that passes against $202, %",1.66
-Dumont,"share 0.25 derived, 15 t, cold factor 0.60","lowest brucite content that passes against $202, %",1.87
-Dumont,"share 0.25 derived, 7.9 t, cold factor 0.60","lowest brucite content that passes against $202, %",2.27
-Dumont,"share 0.25 derived, 3.2 t, cold factor 0.60","lowest brucite content that passes against $202, %",2.83
-Dumont,"share 0.25 derived, 21 t, cold factor 0.60","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",1.92
-Dumont,"share 0.25 derived, 15 t, cold factor 0.60","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",2.25
-Dumont,"share 0.25 derived, 7.9 t, cold factor 0.60","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",4.14
-Dumont,"share 0.25 derived, 3.2 t, cold factor 0.60","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",none up to 10
-Dumont,"share 0.25 derived, 2 % brucite, cold factor 0.60","lowest turning gain that passes against $202, t a hectare a year",12.05
-Dumont,"share 0.40, 21 t, cold factor 0.60","lowest brucite content that passes against $202, %",1.41
-Dumont,"share 0.40, 15 t, cold factor 0.60","lowest brucite content that passes against $202, %",1.56
-Dumont,"share 0.40, 7.9 t, cold factor 0.60","lowest brucite content that passes against $202, %",1.79
-Dumont,"share 0.40, 3.2 t, cold factor 0.60","lowest brucite content that passes against $202, %",1.99
-Dumont,"share 0.40, 21 t, cold factor 0.60","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",1.63
-Dumont,"share 0.40, 15 t, cold factor 0.60","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",1.81
-Dumont,"share 0.40, 7.9 t, cold factor 0.60","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",2.09
-Dumont,"share 0.40, 3.2 t, cold factor 0.60","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",2.32
-Dumont,"share 0.40, 2 % brucite, cold factor 0.60","lowest turning gain that passes against $202, t a hectare a year",2.89
-Dumont,"share 0.50, 21 t, cold factor 0.60","lowest brucite content that passes against $202, %",1.38
-Dumont,"share 0.50, 15 t, cold factor 0.60","lowest brucite content that passes against $202, %",1.53
-Dumont,"share 0.50, 7.9 t, cold factor 0.60","lowest brucite content that passes against $202, %",1.75
-Dumont,"share 0.50, 3.2 t, cold factor 0.60","lowest brucite content that passes against $202, %",1.93
-Dumont,"share 0.50, 21 t, cold factor 0.60","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",1.60
-Dumont,"share 0.50, 15 t, cold factor 0.60","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",1.77
-Dumont,"share 0.50, 7.9 t, cold factor 0.60","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",2.03
-Dumont,"share 0.50, 3.2 t, cold factor 0.60","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",2.26
-Dumont,"share 0.50, 2 % brucite, cold factor 0.60","lowest turning gain that passes against $202, t a hectare a year",1.69
-Dumont,"share 0.55, 21 t, cold factor 0.60","lowest brucite content that passes against $202, %",1.38
-Dumont,"share 0.55, 15 t, cold factor 0.60","lowest brucite content that passes against $202, %",1.53
-Dumont,"share 0.55, 7.9 t, cold factor 0.60","lowest brucite content that passes against $202, %",1.75
-Dumont,"share 0.55, 3.2 t, cold factor 0.60","lowest brucite content that passes against $202, %",1.93
-Dumont,"share 0.55, 21 t, cold factor 0.60","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",1.60
-Dumont,"share 0.55, 15 t, cold factor 0.60","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",1.77
-Dumont,"share 0.55, 7.9 t, cold factor 0.60","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",2.03
-Dumont,"share 0.55, 3.2 t, cold factor 0.60","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",2.26
-Dumont,"share 0.55, 2 % brucite, cold factor 0.60","lowest turning gain that passes against $202, t a hectare a year",1.65
-Dumont,"share 0.25 derived, 21 t, cold factor 0.50","lowest brucite content that passes against $202, %",1.99
-Dumont,"share 0.25 derived, 15 t, cold factor 0.50","lowest brucite content that passes against $202, %",2.37
-Dumont,"share 0.25 derived, 7.9 t, cold factor 0.50","lowest brucite content that passes against $202, %",none up to 10
+Dumont,"share 0.25 derived, 21 t, cold factor 0.59","lowest brucite content that passes against $202, %",1.92
+Dumont,"share 0.25 derived, 15 t, cold factor 0.59","lowest brucite content that passes against $202, %",2.35
+Dumont,"share 0.25 derived, 7.9 t, cold factor 0.59","lowest brucite content that passes against $202, %",3.26
+Dumont,"share 0.25 derived, 3.2 t, cold factor 0.59","lowest brucite content that passes against $202, %",5.02
+Dumont,"share 0.25 derived, 21 t, cold factor 0.59","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",2.42
+Dumont,"share 0.25 derived, 15 t, cold factor 0.59","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",3.22
+Dumont,"share 0.25 derived, 7.9 t, cold factor 0.59","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",8.50
+Dumont,"share 0.25 derived, 3.2 t, cold factor 0.59","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",none up to 10
+Dumont,"share 0.25 derived, 2 % brucite, cold factor 0.59","lowest turning gain that passes against $202, t a hectare a year",19.23
+Dumont,"share 0.40, 21 t, cold factor 0.59","lowest brucite content that passes against $202, %",1.89
+Dumont,"share 0.40, 15 t, cold factor 0.59","lowest brucite content that passes against $202, %",2.28
+Dumont,"share 0.40, 7.9 t, cold factor 0.59","lowest brucite content that passes against $202, %",2.84
+Dumont,"share 0.40, 3.2 t, cold factor 0.59","lowest brucite content that passes against $202, %",3.22
+Dumont,"share 0.40, 21 t, cold factor 0.59","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",2.35
+Dumont,"share 0.40, 15 t, cold factor 0.59","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",2.82
+Dumont,"share 0.40, 7.9 t, cold factor 0.59","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",3.40
+Dumont,"share 0.40, 3.2 t, cold factor 0.59","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",3.82
+Dumont,"share 0.40, 2 % brucite, cold factor 0.59","lowest turning gain that passes against $202, t a hectare a year",18.43
+Dumont,"share 0.50, 21 t, cold factor 0.59","lowest brucite content that passes against $202, %",1.89
+Dumont,"share 0.50, 15 t, cold factor 0.59","lowest brucite content that passes against $202, %",2.28
+Dumont,"share 0.50, 7.9 t, cold factor 0.59","lowest brucite content that passes against $202, %",2.84
+Dumont,"share 0.50, 3.2 t, cold factor 0.59","lowest brucite content that passes against $202, %",3.21
+Dumont,"share 0.50, 21 t, cold factor 0.59","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",2.35
+Dumont,"share 0.50, 15 t, cold factor 0.59","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",2.82
+Dumont,"share 0.50, 7.9 t, cold factor 0.59","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",3.39
+Dumont,"share 0.50, 3.2 t, cold factor 0.59","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",3.76
+Dumont,"share 0.50, 2 % brucite, cold factor 0.59","lowest turning gain that passes against $202, t a hectare a year",18.43
+Dumont,"share 0.55, 21 t, cold factor 0.59","lowest brucite content that passes against $202, %",1.89
+Dumont,"share 0.55, 15 t, cold factor 0.59","lowest brucite content that passes against $202, %",2.28
+Dumont,"share 0.55, 7.9 t, cold factor 0.59","lowest brucite content that passes against $202, %",2.84
+Dumont,"share 0.55, 3.2 t, cold factor 0.59","lowest brucite content that passes against $202, %",3.21
+Dumont,"share 0.55, 21 t, cold factor 0.59","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",2.35
+Dumont,"share 0.55, 15 t, cold factor 0.59","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",2.82
+Dumont,"share 0.55, 7.9 t, cold factor 0.59","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",3.39
+Dumont,"share 0.55, 3.2 t, cold factor 0.59","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",3.76
+Dumont,"share 0.55, 2 % brucite, cold factor 0.59","lowest turning gain that passes against $202, t a hectare a year",18.43
+Dumont,"share 0.25 derived, 21 t, cold factor 0.50","lowest brucite content that passes against $202, %",2.36
+Dumont,"share 0.25 derived, 15 t, cold factor 0.50","lowest brucite content that passes against $202, %",3.08
+Dumont,"share 0.25 derived, 7.9 t, cold factor 0.50","lowest brucite content that passes against $202, %",6.65
 Dumont,"share 0.25 derived, 3.2 t, cold factor 0.50","lowest brucite content that passes against $202, %",none up to 10
-Dumont,"share 0.25 derived, 21 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",2.52
-Dumont,"share 0.25 derived, 15 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",none up to 10
+Dumont,"share 0.25 derived, 21 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",3.47
+Dumont,"share 0.25 derived, 15 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",8.66
 Dumont,"share 0.25 derived, 7.9 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",none up to 10
 Dumont,"share 0.25 derived, 3.2 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",none up to 10
-Dumont,"share 0.25 derived, 2 % brucite, cold factor 0.50","lowest turning gain that passes against $202, t a hectare a year",20.64
-Dumont,"share 0.40, 21 t, cold factor 0.50","lowest brucite content that passes against $202, %",1.69
-Dumont,"share 0.40, 15 t, cold factor 0.50","lowest brucite content that passes against $202, %",1.87
-Dumont,"share 0.40, 7.9 t, cold factor 0.50","lowest brucite content that passes against $202, %",2.18
-Dumont,"share 0.40, 3.2 t, cold factor 0.50","lowest brucite content that passes against $202, %",2.41
-Dumont,"share 0.40, 21 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",1.96
-Dumont,"share 0.40, 15 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",2.23
-Dumont,"share 0.40, 7.9 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",2.62
-Dumont,"share 0.40, 3.2 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",3.01
-Dumont,"share 0.40, 2 % brucite, cold factor 0.50","lowest turning gain that passes against $202, t a hectare a year",11.49
-Dumont,"share 0.50, 21 t, cold factor 0.50","lowest brucite content that passes against $202, %",1.66
-Dumont,"share 0.50, 15 t, cold factor 0.50","lowest brucite content that passes against $202, %",1.83
-Dumont,"share 0.50, 7.9 t, cold factor 0.50","lowest brucite content that passes against $202, %",2.12
-Dumont,"share 0.50, 3.2 t, cold factor 0.50","lowest brucite content that passes against $202, %",2.34
-Dumont,"share 0.50, 21 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",1.92
-Dumont,"share 0.50, 15 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",2.17
-Dumont,"share 0.50, 7.9 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",2.51
-Dumont,"share 0.50, 3.2 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",2.76
-Dumont,"share 0.50, 2 % brucite, cold factor 0.50","lowest turning gain that passes against $202, t a hectare a year",10.28
-Dumont,"share 0.55, 21 t, cold factor 0.50","lowest brucite content that passes against $202, %",1.66
-Dumont,"share 0.55, 15 t, cold factor 0.50","lowest brucite content that passes against $202, %",1.83
-Dumont,"share 0.55, 7.9 t, cold factor 0.50","lowest brucite content that passes against $202, %",2.11
-Dumont,"share 0.55, 3.2 t, cold factor 0.50","lowest brucite content that passes against $202, %",2.34
-Dumont,"share 0.55, 21 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",1.92
-Dumont,"share 0.55, 15 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",2.17
-Dumont,"share 0.55, 7.9 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",2.51
-Dumont,"share 0.55, 3.2 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",2.74
-Dumont,"share 0.55, 2 % brucite, cold factor 0.50","lowest turning gain that passes against $202, t a hectare a year",10.24
-Dumont,"share 0.40, 7.9 t","highest mean pass price that passes, $ a hectare before the 1.2 cold factor",55
-Dumont,"share 0.40, 7.9 t",highest factor on thin-lift cost that passes,1.21
-Dumont,"share 0.40, 3.2 t","highest mean pass price that passes, $ a hectare before the 1.2 cold factor",36
-Dumont,"share 0.40, 3.2 t",highest factor on thin-lift cost that passes,1.01
-Dumont,"share 0.50, 7.9 t","highest mean pass price that passes, $ a hectare before the 1.2 cold factor",60
-Dumont,"share 0.50, 7.9 t",highest factor on thin-lift cost that passes,1.27
-Dumont,"0.25 derived, 7.9 t","(c) with a hired swamp dozer, $150-260 a pass",444
-Mount Keith,"0.25 derived, 7.9 t","(c) own machines, measuring shared with another site, $5-40 a pass, as mineral_s20's variant",134
-Mount Keith,"0.25 derived, 7.9 t","(c) own machines, measuring shared with another site, $15-60 a pass",160
-Mount Keith,"0.25 derived, 7.9 t","(c) own machines, measuring shared with another site, $30-80 a pass (farm contract)",189
-Dumont,"0.25 derived, 3.2 t","(c) with a hired swamp dozer, $150-260 a pass",505
-Mount Keith,"0.25 derived, 3.2 t","(c) own machines, measuring shared with another site, $5-40 a pass, as mineral_s20's variant",163
-Mount Keith,"0.25 derived, 3.2 t","(c) own machines, measuring shared with another site, $15-60 a pass",194
-Mount Keith,"0.25 derived, 3.2 t","(c) own machines, measuring shared with another site, $30-80 a pass (farm contract)",230
-Dumont,"0.40, 7.9 t","(c) with a hired swamp dozer, $150-260 a pass",358
-Mount Keith,"0.40, 7.9 t","(c) own machines, measuring shared with another site, $5-40 a pass, as mineral_s20's variant",148
-Mount Keith,"0.40, 7.9 t","(c) own machines, measuring shared with another site, $15-60 a pass",177
-Mount Keith,"0.40, 7.9 t","(c) own machines, measuring shared with another site, $30-80 a pass (farm contract)",209
-Dumont,"0.40, 3.2 t","(c) with a hired swamp dozer, $150-260 a pass",397
-Mount Keith,"0.40, 3.2 t","(c) own machines, measuring shared with another site, $5-40 a pass, as mineral_s20's variant",174
-Mount Keith,"0.40, 3.2 t","(c) own machines, measuring shared with another site, $15-60 a pass",207
-Mount Keith,"0.40, 3.2 t","(c) own machines, measuring shared with another site, $30-80 a pass (farm contract)",245
-Dumont,"0.50, 7.9 t","(c) with a hired swamp dozer, $150-260 a pass",350
-Mount Keith,"0.50, 7.9 t","(c) own machines, measuring shared with another site, $5-40 a pass, as mineral_s20's variant",166
-Mount Keith,"0.50, 7.9 t","(c) own machines, measuring shared with another site, $15-60 a pass",198
-Mount Keith,"0.50, 7.9 t","(c) own machines, measuring shared with another site, $30-80 a pass (farm contract)",235
-Dumont,"0.50, 3.2 t","(c) with a hired swamp dozer, $150-260 a pass",386
-Mount Keith,"0.50, 3.2 t","(c) own machines, measuring shared with another site, $5-40 a pass, as mineral_s20's variant",192
-Mount Keith,"0.50, 3.2 t","(c) own machines, measuring shared with another site, $15-60 a pass",229
-Mount Keith,"0.50, 3.2 t","(c) own machines, measuring shared with another site, $30-80 a pass (farm contract)",271
-Dumont,"0.55, 7.9 t","(c) with a hired swamp dozer, $150-260 a pass",349
-Mount Keith,"0.55, 7.9 t","(c) own machines, measuring shared with another site, $5-40 a pass, as mineral_s20's variant",177
-Mount Keith,"0.55, 7.9 t","(c) own machines, measuring shared with another site, $15-60 a pass",211
-Mount Keith,"0.55, 7.9 t","(c) own machines, measuring shared with another site, $30-80 a pass (farm contract)",250
-Dumont,"0.55, 3.2 t","(c) with a hired swamp dozer, $150-260 a pass",386
-Mount Keith,"0.55, 3.2 t","(c) own machines, measuring shared with another site, $5-40 a pass, as mineral_s20's variant",203
-Mount Keith,"0.55, 3.2 t","(c) own machines, measuring shared with another site, $15-60 a pass",242
-Mount Keith,"0.55, 3.2 t","(c) own machines, measuring shared with another site, $30-80 a pass (farm contract)",287
+Dumont,"share 0.25 derived, 2 % brucite, cold factor 0.50","lowest turning gain that passes against $202, t a hectare a year",25.39
+Dumont,"share 0.40, 21 t, cold factor 0.50","lowest brucite content that passes against $202, %",2.29
+Dumont,"share 0.40, 15 t, cold factor 0.50","lowest brucite content that passes against $202, %",2.77
+Dumont,"share 0.40, 7.9 t, cold factor 0.50","lowest brucite content that passes against $202, %",3.34
+Dumont,"share 0.40, 3.2 t, cold factor 0.50","lowest brucite content that passes against $202, %",3.75
+Dumont,"share 0.40, 21 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",2.91
+Dumont,"share 0.40, 15 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",3.40
+Dumont,"share 0.40, 7.9 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",4.07
+Dumont,"share 0.40, 3.2 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",4.63
+Dumont,"share 0.40, 2 % brucite, cold factor 0.50","lowest turning gain that passes against $202, t a hectare a year",24.59
+Dumont,"share 0.50, 21 t, cold factor 0.50","lowest brucite content that passes against $202, %",2.29
+Dumont,"share 0.50, 15 t, cold factor 0.50","lowest brucite content that passes against $202, %",2.77
+Dumont,"share 0.50, 7.9 t, cold factor 0.50","lowest brucite content that passes against $202, %",3.33
+Dumont,"share 0.50, 3.2 t, cold factor 0.50","lowest brucite content that passes against $202, %",3.70
+Dumont,"share 0.50, 21 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",2.91
+Dumont,"share 0.50, 15 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",3.39
+Dumont,"share 0.50, 7.9 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",3.96
+Dumont,"share 0.50, 3.2 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",4.35
+Dumont,"share 0.50, 2 % brucite, cold factor 0.50","lowest turning gain that passes against $202, t a hectare a year",24.59
+Dumont,"share 0.55, 21 t, cold factor 0.50","lowest brucite content that passes against $202, %",2.29
+Dumont,"share 0.55, 15 t, cold factor 0.50","lowest brucite content that passes against $202, %",2.77
+Dumont,"share 0.55, 7.9 t, cold factor 0.50","lowest brucite content that passes against $202, %",3.33
+Dumont,"share 0.55, 3.2 t, cold factor 0.50","lowest brucite content that passes against $202, %",3.70
+Dumont,"share 0.55, 21 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",2.91
+Dumont,"share 0.55, 15 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",3.39
+Dumont,"share 0.55, 7.9 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",3.96
+Dumont,"share 0.55, 3.2 t, cold factor 0.50","lowest brucite content that passes against $174.6 (cheapest Canadian machine), %",4.33
+Dumont,"share 0.55, 2 % brucite, cold factor 0.50","lowest turning gain that passes against $202, t a hectare a year",24.59
+Dumont,"share 0.40, 7.9 t","highest mean pass price that passes, $ a hectare before the 1.2 cold factor",0
+Dumont,"share 0.40, 7.9 t",highest factor on thin-lift cost that passes,0.55
+Dumont,"share 0.40, 3.2 t","highest mean pass price that passes, $ a hectare before the 1.2 cold factor",0
+Dumont,"share 0.40, 3.2 t",highest factor on thin-lift cost that passes,0.35
+Dumont,"share 0.50, 7.9 t","highest mean pass price that passes, $ a hectare before the 1.2 cold factor",0
+Dumont,"share 0.50, 7.9 t",highest factor on thin-lift cost that passes,0.55
+Dumont,"0.25 derived, 7.9 t","(c) with a hired swamp dozer, $150-260 a pass",539
+Mount Keith,"0.25 derived, 7.9 t","(c) own machines, measuring shared with another site, $5-40 a pass, as mineral_s20's variant",186
+Mount Keith,"0.25 derived, 7.9 t","(c) own machines, measuring shared with another site, $15-60 a pass",221
+Mount Keith,"0.25 derived, 7.9 t","(c) own machines, measuring shared with another site, $30-80 a pass (farm contract)",262
+Dumont,"0.25 derived, 3.2 t","(c) with a hired swamp dozer, $150-260 a pass",631
+Mount Keith,"0.25 derived, 3.2 t","(c) own machines, measuring shared with another site, $5-40 a pass, as mineral_s20's variant",246
+Mount Keith,"0.25 derived, 3.2 t","(c) own machines, measuring shared with another site, $15-60 a pass",294
+Mount Keith,"0.25 derived, 3.2 t","(c) own machines, measuring shared with another site, $30-80 a pass (farm contract)",348
+Dumont,"0.40, 7.9 t","(c) with a hired swamp dozer, $150-260 a pass",525
+Mount Keith,"0.40, 7.9 t","(c) own machines, measuring shared with another site, $5-40 a pass, as mineral_s20's variant",207
+Mount Keith,"0.40, 7.9 t","(c) own machines, measuring shared with another site, $15-60 a pass",247
+Mount Keith,"0.40, 7.9 t","(c) own machines, measuring shared with another site, $30-80 a pass (farm contract)",292
+Dumont,"0.40, 3.2 t","(c) with a hired swamp dozer, $150-260 a pass",613
+Mount Keith,"0.40, 3.2 t","(c) own machines, measuring shared with another site, $5-40 a pass, as mineral_s20's variant",261
+Mount Keith,"0.40, 3.2 t","(c) own machines, measuring shared with another site, $15-60 a pass",311
+Mount Keith,"0.40, 3.2 t","(c) own machines, measuring shared with another site, $30-80 a pass (farm contract)",369
+Dumont,"0.50, 7.9 t","(c) with a hired swamp dozer, $150-260 a pass",525
+Mount Keith,"0.50, 7.9 t","(c) own machines, measuring shared with another site, $5-40 a pass, as mineral_s20's variant",222
+Mount Keith,"0.50, 7.9 t","(c) own machines, measuring shared with another site, $15-60 a pass",265
+Mount Keith,"0.50, 7.9 t","(c) own machines, measuring shared with another site, $30-80 a pass (farm contract)",314
+Dumont,"0.50, 3.2 t","(c) with a hired swamp dozer, $150-260 a pass",613
+Mount Keith,"0.50, 3.2 t","(c) own machines, measuring shared with another site, $5-40 a pass, as mineral_s20's variant",271
+Mount Keith,"0.50, 3.2 t","(c) own machines, measuring shared with another site, $15-60 a pass",323
+Mount Keith,"0.50, 3.2 t","(c) own machines, measuring shared with another site, $30-80 a pass (farm contract)",383
+Dumont,"0.55, 7.9 t","(c) with a hired swamp dozer, $150-260 a pass",525
+Mount Keith,"0.55, 7.9 t","(c) own machines, measuring shared with another site, $5-40 a pass, as mineral_s20's variant",229
+Mount Keith,"0.55, 7.9 t","(c) own machines, measuring shared with another site, $15-60 a pass",273
+Mount Keith,"0.55, 7.9 t","(c) own machines, measuring shared with another site, $30-80 a pass (farm contract)",324
+Dumont,"0.55, 3.2 t","(c) with a hired swamp dozer, $150-260 a pass",613
+Mount Keith,"0.55, 3.2 t","(c) own machines, measuring shared with another site, $5-40 a pass, as mineral_s20's variant",275
+Mount Keith,"0.55, 3.2 t","(c) own machines, measuring shared with another site, $15-60 a pass",329
+Mount Keith,"0.55, 3.2 t","(c) own machines, measuring shared with another site, $30-80 a pass (farm contract)",389
+Dumont,"share 0.25 derived, 7.9 t, cold factor 0.59","central thin-lift gain that passes, t a year at Mount Keith (11,000 used)","none up to 55,000"
+Dumont,"share 0.25 derived, 3.2 t, cold factor 0.59","central thin-lift gain that passes, t a year at Mount Keith (11,000 used)","none up to 55,000"
+Dumont,"share 0.40, 7.9 t, cold factor 0.59","central thin-lift gain that passes, t a year at Mount Keith (11,000 used)",15712
+Dumont,"share 0.40, 3.2 t, cold factor 0.59","central thin-lift gain that passes, t a year at Mount Keith (11,000 used)",18262
+Dumont,"share 0.50, 7.9 t, cold factor 0.59","central thin-lift gain that passes, t a year at Mount Keith (11,000 used)",15615
+Dumont,"share 0.50, 3.2 t, cold factor 0.59","central thin-lift gain that passes, t a year at Mount Keith (11,000 used)",17682
+Dumont,"share 0.55, 7.9 t, cold factor 0.59","central thin-lift gain that passes, t a year at Mount Keith (11,000 used)",15615
+Dumont,"share 0.55, 3.2 t, cold factor 0.59","central thin-lift gain that passes, t a year at Mount Keith (11,000 used)",17670
+Dumont,"share 0.25 derived, 7.9 t, cold factor 0.50","central thin-lift gain that passes, t a year at Mount Keith (11,000 used)","none up to 55,000"
+Dumont,"share 0.25 derived, 3.2 t, cold factor 0.50","central thin-lift gain that passes, t a year at Mount Keith (11,000 used)","none up to 55,000"
+Dumont,"share 0.40, 7.9 t, cold factor 0.50","central thin-lift gain that passes, t a year at Mount Keith (11,000 used)",19180
+Dumont,"share 0.40, 3.2 t, cold factor 0.50","central thin-lift gain that passes, t a year at Mount Keith (11,000 used)",22951
+Dumont,"share 0.50, 7.9 t, cold factor 0.50","central thin-lift gain that passes, t a year at Mount Keith (11,000 used)",18334
+Dumont,"share 0.50, 3.2 t, cold factor 0.50","central thin-lift gain that passes, t a year at Mount Keith (11,000 used)",20606
+Dumont,"share 0.55, 7.9 t, cold factor 0.50","central thin-lift gain that passes, t a year at Mount Keith (11,000 used)",18310
+Dumont,"share 0.55, 3.2 t, cold factor 0.50","central thin-lift gain that passes, t a year at Mount Keith (11,000 used)",20413

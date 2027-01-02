@@ -1,0 +1,97 @@
+site,case,reacted_share,gain_t_per_ha,cold_factor,steady_expected,net_t_per_yr,passes_202
+Dumont,"carried: thin lifts on the planned area, and turning",0.25 derived,7.9,0.59,273,10589,no
+Dumont,"carried: thin lifts on the planned area, and turning",0.25 derived,3.2,0.59,320,9021,no
+Dumont,"carried: thin lifts on the planned area, and turning",0.40,7.9,0.59,267,10857,no
+Dumont,"carried: thin lifts on the planned area, and turning",0.40,3.2,0.59,311,9290,no
+Dumont,"carried: thin lifts on the planned area, and turning",0.50,7.9,0.59,267,10857,no
+Dumont,"carried: thin lifts on the planned area, and turning",0.50,3.2,0.59,311,9290,no
+Dumont,"carried: thin lifts on the planned area, and turning",0.55,7.9,0.59,267,10857,no
+Dumont,"carried: thin lifts on the planned area, and turning",0.55,3.2,0.59,311,9290,no
+Dumont,"carried: thin lifts on the planned area, and turning",0.25 derived,7.9,0.5,312,8974,no
+Dumont,"carried: thin lifts on the planned area, and turning",0.25 derived,3.2,0.5,365,7645,no
+Dumont,"carried: thin lifts on the planned area, and turning",0.40,7.9,0.5,304,9201,no
+Dumont,"carried: thin lifts on the planned area, and turning",0.40,3.2,0.5,355,7873,no
+Dumont,"carried: thin lifts on the planned area, and turning",0.50,7.9,0.5,304,9201,no
+Dumont,"carried: thin lifts on the planned area, and turning",0.50,3.2,0.5,355,7873,no
+Dumont,"carried: thin lifts on the planned area, and turning",0.55,7.9,0.5,304,9201,no
+Dumont,"carried: thin lifts on the planned area, and turning",0.55,3.2,0.5,355,7873,no
+Dumont,"withdrawn: 18,100 t gain without the area it needs",0.25 derived,7.9,0.59,227,12793,withdrawn
+Dumont,"withdrawn: 18,100 t gain without the area it needs",0.25 derived,3.2,0.59,258,11225,withdrawn
+Dumont,"withdrawn: 18,100 t gain without the area it needs",0.40,7.9,0.59,184,15868,withdrawn
+Dumont,"withdrawn: 18,100 t gain without the area it needs",0.40,3.2,0.59,203,14300,withdrawn
+Dumont,"withdrawn: 18,100 t gain without the area it needs",0.50,7.9,0.59,179,16269,withdrawn
+Dumont,"withdrawn: 18,100 t gain without the area it needs",0.50,3.2,0.59,198,14702,withdrawn
+Dumont,"withdrawn: 18,100 t gain without the area it needs",0.55,7.9,0.59,179,16284,withdrawn
+Dumont,"withdrawn: 18,100 t gain without the area it needs",0.55,3.2,0.59,198,14716,withdrawn
+Dumont,"withdrawn: 18,100 t gain without the area it needs",0.25 derived,7.9,0.5,259,10841,withdrawn
+Dumont,"withdrawn: 18,100 t gain without the area it needs",0.25 derived,3.2,0.5,294,9513,withdrawn
+Dumont,"withdrawn: 18,100 t gain without the area it needs",0.40,7.9,0.5,209,13447,withdrawn
+Dumont,"withdrawn: 18,100 t gain without the area it needs",0.40,3.2,0.5,232,12119,withdrawn
+Dumont,"withdrawn: 18,100 t gain without the area it needs",0.50,7.9,0.5,204,13788,withdrawn
+Dumont,"withdrawn: 18,100 t gain without the area it needs",0.50,3.2,0.5,226,12459,withdrawn
+Dumont,"withdrawn: 18,100 t gain without the area it needs",0.55,7.9,0.5,204,13800,withdrawn
+Dumont,"withdrawn: 18,100 t gain without the area it needs",0.55,3.2,0.5,225,12471,withdrawn
+Dumont,"18,100 t gain with a second 2,090 ha paid for",0.25 derived,7.9,0.59,901,12793,no
+Dumont,"18,100 t gain with a second 2,090 ha paid for",0.25 derived,3.2,0.59,1026,11225,no
+Dumont,"18,100 t gain with a second 2,090 ha paid for",0.40,7.9,0.59,727,15868,no
+Dumont,"18,100 t gain with a second 2,090 ha paid for",0.40,3.2,0.59,806,14300,no
+Dumont,"18,100 t gain with a second 2,090 ha paid for",0.50,7.9,0.59,709,16269,no
+Dumont,"18,100 t gain with a second 2,090 ha paid for",0.50,3.2,0.59,784,14702,no
+Dumont,"18,100 t gain with a second 2,090 ha paid for",0.55,7.9,0.59,708,16284,no
+Dumont,"18,100 t gain with a second 2,090 ha paid for",0.55,3.2,0.59,783,14716,no
+Dumont,"18,100 t gain with a second 2,090 ha paid for",0.25 derived,7.9,0.5,1054,10841,no
+Dumont,"18,100 t gain with a second 2,090 ha paid for",0.25 derived,3.2,0.5,1200,9513,no
+Dumont,"18,100 t gain with a second 2,090 ha paid for",0.40,7.9,0.5,850,13447,no
+Dumont,"18,100 t gain with a second 2,090 ha paid for",0.40,3.2,0.5,943,12119,no
+Dumont,"18,100 t gain with a second 2,090 ha paid for",0.50,7.9,0.5,829,13788,no
+Dumont,"18,100 t gain with a second 2,090 ha paid for",0.50,3.2,0.5,917,12459,no
+Dumont,"18,100 t gain with a second 2,090 ha paid for",0.55,7.9,0.5,829,13800,no
+Dumont,"18,100 t gain with a second 2,090 ha paid for",0.55,3.2,0.5,917,12471,no
+Dumont,same-area gain scaled by area instead of tonnes,0.25 derived,7.9,0.59,523,5491,no
+Dumont,same-area gain scaled by area instead of tonnes,0.25 derived,3.2,0.59,731,3923,no
+Dumont,same-area gain scaled by area instead of tonnes,0.40,7.9,0.59,523,5491,no
+Dumont,same-area gain scaled by area instead of tonnes,0.40,3.2,0.59,731,3923,no
+Dumont,same-area gain scaled by area instead of tonnes,0.50,7.9,0.59,523,5491,no
+Dumont,same-area gain scaled by area instead of tonnes,0.50,3.2,0.59,731,3923,no
+Dumont,same-area gain scaled by area instead of tonnes,0.55,7.9,0.59,523,5491,no
+Dumont,same-area gain scaled by area instead of tonnes,0.55,3.2,0.59,731,3923,no
+Dumont,same-area gain scaled by area instead of tonnes,0.25 derived,7.9,0.5,598,4653,no
+Dumont,same-area gain scaled by area instead of tonnes,0.25 derived,3.2,0.5,835,3325,no
+Dumont,same-area gain scaled by area instead of tonnes,0.40,7.9,0.5,598,4653,no
+Dumont,same-area gain scaled by area instead of tonnes,0.40,3.2,0.5,835,3325,no
+Dumont,same-area gain scaled by area instead of tonnes,0.50,7.9,0.5,598,4653,no
+Dumont,same-area gain scaled by area instead of tonnes,0.50,3.2,0.5,835,3325,no
+Dumont,same-area gain scaled by area instead of tonnes,0.55,7.9,0.5,598,4653,no
+Dumont,same-area gain scaled by area instead of tonnes,0.55,3.2,0.5,835,3325,no
+Dumont,"thin lifts only, planned area",0.25 derived,no turning,0.59,283,8138,no
+Dumont,"thin lifts only, planned area",0.40,no turning,0.59,274,8407,no
+Dumont,"thin lifts only, planned area",0.50,no turning,0.59,274,8407,no
+Dumont,"thin lifts only, planned area",0.55,no turning,0.59,274,8407,no
+Dumont,"thin lifts only, planned area",0.25 derived,no turning,0.5,333,6897,no
+Dumont,"thin lifts only, planned area",0.40,no turning,0.5,322,7124,no
+Dumont,"thin lifts only, planned area",0.50,no turning,0.5,322,7124,no
+Dumont,"thin lifts only, planned area",0.55,no turning,0.5,322,7124,no
+Dumont,"withdrawn: thin lifts only, 18,100 t gain without the area",0.25 derived,no turning,0.59,223,10342,withdrawn
+Dumont,"withdrawn: thin lifts only, 18,100 t gain without the area",0.40,no turning,0.59,173,13417,withdrawn
+Dumont,"withdrawn: thin lifts only, 18,100 t gain without the area",0.50,no turning,0.59,168,13819,withdrawn
+Dumont,"withdrawn: thin lifts only, 18,100 t gain without the area",0.55,no turning,0.59,168,13833,withdrawn
+Dumont,"withdrawn: thin lifts only, 18,100 t gain without the area",0.25 derived,no turning,0.5,263,8765,withdrawn
+Dumont,"withdrawn: thin lifts only, 18,100 t gain without the area",0.40,no turning,0.5,203,11370,withdrawn
+Dumont,"withdrawn: thin lifts only, 18,100 t gain without the area",0.50,no turning,0.5,198,11711,withdrawn
+Dumont,"withdrawn: thin lifts only, 18,100 t gain without the area",0.55,no turning,0.5,197,11723,withdrawn
+Dumont,"turning only, no thin lifts",0.25 derived,7.9,0.59,461,2451,no
+Dumont,"turning only, no thin lifts",0.25 derived,3.2,0.59,1271,885,no
+Dumont,"turning only, no thin lifts",0.40,7.9,0.59,461,2451,no
+Dumont,"turning only, no thin lifts",0.40,3.2,0.59,1271,885,no
+Dumont,"turning only, no thin lifts",0.50,7.9,0.59,461,2451,no
+Dumont,"turning only, no thin lifts",0.50,3.2,0.59,1271,885,no
+Dumont,"turning only, no thin lifts",0.55,7.9,0.59,461,2451,no
+Dumont,"turning only, no thin lifts",0.55,3.2,0.59,1271,885,no
+Dumont,"turning only, no thin lifts",0.25 derived,7.9,0.5,501,2077,no
+Dumont,"turning only, no thin lifts",0.25 derived,3.2,0.5,1380,750,no
+Dumont,"turning only, no thin lifts",0.40,7.9,0.5,501,2077,no
+Dumont,"turning only, no thin lifts",0.40,3.2,0.5,1380,750,no
+Dumont,"turning only, no thin lifts",0.50,7.9,0.5,501,2077,no
+Dumont,"turning only, no thin lifts",0.50,3.2,0.5,1380,750,no
+Dumont,"turning only, no thin lifts",0.55,7.9,0.5,501,2077,no
+Dumont,"turning only, no thin lifts",0.55,3.2,0.5,1380,750,no

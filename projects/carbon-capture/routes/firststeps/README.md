@@ -1,66 +1,70 @@
 # First steps: what to find out before anything else
 
-AI desk work, 2 January 2027; updated after two source audits. Nothing built or measured, no expert review, nobody contacted.
+**Needs re-verification:** rewritten after a red team changed the underlying notes. AI desk work, 2 January 2027. Nothing built or measured, no expert review, nobody contacted.
 
 ## The target
 
-The study asks what it costs to take a tonne of carbon dioxide (CO2) out of ordinary air and store it. The target: once a method is running normally, its expected cost should be **at most one fifth (20 %)** of what a capture machine costs today in the same place. No design passes outright.
+The study asks what it costs to take a tonne of carbon dioxide (CO2) out of ordinary air and store it. The target: once a method is running normally, its expected cost should be **at most one fifth (20 %)** of what a capture machine costs today in the same place. No design passes.
 
-## Why paper cannot settle it
+## Where the closest cases stand
 
-- **Mine waste that soaks up CO2 when turned over, at the unbuilt Dumont nickel mine in Quebec:** $177-241 a tonne against $202 ([note](../newmine_s20/README.md)). It **passes in part**: yes if cold stops uptake for 40 % of the year ($177-201), no if for half ($212-241). It assumes 2 % brucite, a reactive magnesium mineral.
-- **A capture machine in Iceland:** $227 against $184 ([note](../iceland4_s20/README.md)). No pilot of this kind of solvent (an amino-acid salt) on ordinary air and no loss per tonne was found. The heat to free the CO2 is judged at 4.0 MWh a tonne (range 2.86-8.57) from one laboratory source.
-- **CO2 from fermentation:** outside the subject as the study reads it, because plants took it from the air. It needs the owner's decision ([note](../biogenic_s20/README.md)).
+- **Mine waste at the unbuilt Dumont nickel mine, Quebec:** thin layers of waste, turned over, take up CO2. **It misses on every carried reading: $267-355 a tonne against $202** at an assumed 2 % brucite, a reactive magnesium mineral ([note](../newmine_s20/README.md)). An earlier version of this page gave thresholds for a partial pass; that has been withdrawn. The gain from thin layers had come from a source that needs about twice the tailings area, which the design did not pay for.
+- **A capture machine in Iceland:** $242 against $184 ([note](../iceland4_s20/README.md)). No pilot of this kind of solvent on ordinary air and no loss per tonne was found.
 
 ## The first five steps
 
-The mine comes first: measurements there could turn its partial pass into a modeled full one, while the Iceland bench test alone is unlikely to. [All steps](steps.csv). Each needs someone outside the study, except a bench test if the owner has a laboratory. Approaching anyone is up to the owner.
+Ordered by judgment: what decides most for the effort. [All steps](steps.csv). The study contacts nobody; approaching anyone is up to the owner.
 
-**1. Get Dumont's brucite content.** First because it is one request and moves the verdict more than any other single number ([thresholds](../newmine_s20/checks.csv)). No page opened gives a measured average; one sample suggests 3-10 % by this study's arithmetic. The owners hold mineral scans; otherwise assay pilot-plant tailings.
+**1. Find Dumont's brucite content.** This is the one cheap measurement that can rule the case out. It cannot rule it in. No page opened gives a deposit average; the owners hold mineral scans, or pilot-plant tailings can be assayed.
 
-- **2.41 % is the edge** (about $202, no margin; 2.5 % gives $196 by rerun). Above it every share of reacting brucite that a source states passes, in both winter lengths, at both turning gains that test cells support (3.2 and 7.9 tonnes of CO2 a hectare a year). This is not a full pass: it holds only at the note's modeled costs, with thinner layers working, and if at least half the year reacts. If only 45 % of the year reacts, 2.5 % brucite misses ($217, rerun). The note also warns that the model may credit rich tailings too much.
-- **Below 1.75 %:** none of those cases passes. **1 %** gives $353-485.
+- **Below about 2.8 %:** no case at the carried turning gains (3.2 and 7.9 tonnes of CO2 a hectare a year) reaches $202 ([thresholds](../newmine_s20/checks.csv)).
+- **Above about 3.2 % (reacting April to October) or 3.8 % (May to October):** the model falls below $202 on the shares of reacting brucite that sources state, 40-55 %. These edges are optimistic: the model lets the thin-layer gain grow with brucite, which nobody has tested.
+- On this study's pessimistic share of a quarter, the edge is about 5 % in the shorter season, and none up to 10 % in the longer.
+- One sample suggests 3-10 % by this study's own arithmetic. That is not a deposit average and settles nothing.
 
-**2. Measure how much of the winter stops uptake,** on test plots kept through two thaw seasons. At 2 % brucite and supported gains, this decides the verdict.
+**2. Test what thin layers gain on the same area,** in field cells with Dumont material at Dumont's deposition rate. This carries most of the tonnes, and no field test of it was found.
 
-- Reacting 60 % of the year passes ($177-201, by as little as $1); 50 % misses ($212-241). By rerun, the edge is about 60 % at the 3.2-tonne gain and 54 % at 7.9, on the least favorable stated share.
-- If only 45 % of the year reacts, every share misses.
+- The model uses 11,000 tonnes a year (scaled to Mount Keith's tonnage). At 2 % brucite, $202 needs about **15,600-18,300** in the shorter season and **18,300-23,000** in the longer, on the stated shares ([same-area model](../minerals/deposition/README.md)).
+- At the model's figure, thin layers without turning cost $274-322: a miss.
+- A gain measured on a doubled area does not count unless that area is paid for: with it, Dumont costs $708-943.
 
-**3. Measure the extra uptake from turning,** in the same plots. Ask first, along with step 1, for the data of a company that churned tailings at the idle Mount Keith mine, Australia ([note](../sites2_s20/README.md)). This matters mostly if winter is long.
+**3. Keep those cells through two winters** and measure how much uptake happens in frozen months. No page measures it.
 
-- Shorter winter: at least 1.6-2.9 tonnes is enough; the cells' daily phase, about 1.2, is not. Longer winter: 10.2-11.5 is needed, more than the cells support. An assumed 15 passes both, but is on no page.
-- Test thin layers against thick ones, how much soft ground a machine can work, and the price of a pass. The note assumes $15-60 a hectare; at $150-260 it fails ($349-505).
-- Overall, the facility must be creditable with about **14,400 tonnes a year**. Notes assume $3 million for a field test.
+- At 2 % brucite both seasons miss: $267-311 and $304-355.
+- The season matters between about 2.8 and 3.8 % brucite. If only 45 % of the year reacts, even 2 % figures rise to about $338 or more.
 
-**4. Bench-test the Iceland solvent on real air:** kilograms lost and heat needed per tonne. Glycinate is now no better than sarcosinate, so test either.
+Turning gain is measured in the same cells but decides less now: at 2 % brucite it would take 18-25 tonnes a hectare a year, far above what small test cells support (3.2-7.9). Notes assume $3 million for a field test; none prices these cells or an assay.
 
-- The design would not be built above **10 kg or 4.5 MWh** (a judged gate); at both limits, about $237.
-- **5 kg and 4.0 MWh give $219; even 1 kg and 2 MWh give $188.**
+**4. Bench-test the Iceland solvent on real air:** kilograms lost and heat needed per tonne. It can close the case, but not pass it alone.
 
-What else must come right? The $237, the $219 and this table are checked reruns of the current script with values fixed, **not results of the note** or expected costs. Half-price release equipment has no source.
+| Change to the Iceland design, from the [note](../iceland4_s20/README.md) | Cost (target $184) |
+|---|---:|
+| As carried (loss 5 kg and heat 4.0 MWh central) | $242 |
+| Solvent loss 1 kg | $217 |
+| Heat 2 MWh | $211 |
+| Both | $186 |
+| Half-price release plant, 0.5 Mt a year, no fee to the host | $213 |
+| After 10,000 plants instead of 100 | $208 |
 
-| Solvent loss, heat | Also assumed | Cost (target $184) |
-|---|---|---:|
-| 1 kg, 1.5 MWh | nothing; heat below range | $183 |
-| 1 kg, 2 MWh | half-price release equipment | $175 |
-| 5 kg, 2.86 MWh | half price, a 0.5 Mt a year plant, no fee to the host | $182 |
-| 5 kg, 4.0 MWh | the same three | $191 |
+Even the best row is short. Loss of 1 kg is judged optimistic, and 2 MWh lies below the carried range (2.86-8.57). The test would have to find both, and something else would still have to improve; the note shows no tested combination that reaches $184.
 
-**5. Only if step 4 is good, pilot the Iceland machine at a cooling tower** for two winters, measuring loss, droplets carried off, heat and output. With an ordinary droplet eliminator the cost would be $422. Assumed cost: $100 million.
+**5. Only if step 4 comes out far better than expected, pilot the Iceland machine** for two winters: loss, droplets carried off, heat and output. With an ordinary droplet eliminator the cost would be $429. Assumed cost: $100 million.
 
 ## What not to do first
 
-- **The Iceland pilot before the bench test**, which can stop it.
-- **District heat, wells, permits.** Needed, but none closes the gap. Only 15,000 tonnes a year of the Hellisheidi draft permit is open; a unit that size costs $383.
-- **A new Mount Keith field test.** The design there costs $179-256 at supported gains, against a target of $121 ([note](../mineral_s20/README.md)). Reaching $121 takes about 21 tonnes a hectare at some 27 passes a year (rerun; the older note said 20).
-- **Kenya:** $294 against $180.
-- **Fermentation CO2.** Texas, about $77 against $123 for a planned, unpermitted 0.35 Mt a year; outside the subject, not a pass.
+- **The Iceland pilot before the bench test.**
+- **District heat, wells, permits.** Needed, but none closes the gap. Only 15,000 tonnes a year of the Hellisheidi draft permit is open; a unit that size costs $404.
+- **Anything at Mount Keith, Australia.** The design there costs $248-362 against $121; even the highest turning gain tried gives $148 as a retrofit ([note](../newmine_s20/README.md)).
+- **Kenya:** $313 against $180.
+- **Fermentation CO2.** Texas, about $77 against $123 for a planned, unpermitted 0.35 Mt a year ([note](../biogenic_s20/README.md)). Plants took that CO2 from the air, so it is outside the subject and not a pass. Whether it counts is the owner's decision.
 
-## Even if every step goes well
+## If every step comes out well
 
-Dumont is not built; its passing supply at 2 % brucite is about 14,500-16,600 tonnes a year in the shorter winter and none in the longer. The Iceland unit would give about 218,000 tonnes a year, still above the cost target, and only with new permits.
+That would still be a model result. Dumont is not built, and counting the road there it misses ($443-598 as carried). Iceland's expected cost still has no tested route to the target.
 
 ## Independent check (2 January 2027, second AI session, after the source audits)
+
+**This covers an earlier version, not the text above, which needs re-verification.**
 
 **Verified:** every figure against the notes' current tables. The Dumont edges, the Mount Keith gain and all Iceland reruns were reproduced with scratch copies of the current scripts.
 
