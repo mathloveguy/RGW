@@ -1,19 +1,19 @@
 # Why 20 % looks out of reach today, and what would reopen it
 
-AI desk work, 2 January 2027: **an argument from the designs examined, not a proof.** The target: at most 20 % of today's capture-machine cost in the same place. Costs are per tonne of CO2.
+AI desk work, 2 January 2027: **an argument, not a proof.** Target: 20 % of today's capture-machine cost. Costs are per tonne of CO2.
 
-Nothing inside the study's subject meets the target as the notes carry their figures. For machines the obstacle is prices and unknowns, not physics.
+Nothing inside the study's subject meets the target as the notes carry their figures.
 
 ## 1. Machines that capture CO2 and then release it
 
 **Not removed:** the price of the equipment, and how a solvent behaves on ordinary air.
 
-- A [yardstick](../limits_t3/README.md) with each cost line borrowed cheaply from industry gives about $78 in Iceland and $70 in Texas at maturity. It assumes power no place offers.
-- **Texas:** gas, power, sorbent, storage and monitoring already cost $66 of the $123 allowed. The whole plant must then cost at most [$334 per tonne of yearly capacity](../texas_s20/README.md) ($465 under a kinder split of costs). The mature design assumes $1,120; the first large plant is about $3,600.
+- A [yardstick](../limits_t3/README.md) of cheap borrowed cost lines gives about $78 in Iceland, assuming power no place offers.
+- **Texas:** gas, power, sorbent, storage and monitoring already cost $66 of the $123 allowed. The whole plant must then cost at most [$334 per tonne of yearly capacity](../texas_s20/README.md) ($465 under a kinder split of costs). The mature design assumes $1,120.
 - **Iceland:** the [closest design](../iceland6_s20/README.md) is at $277 against $184. Equipment, upkeep and staff are $129 of that. In the [design before it](../iceland4_s20/README.md), 1 kg of solvent lost per tonne and 2 MWh of heat still give $218.
 - A [carbonate with an enzyme](../iceland5_s20/README.md): $314, probably too low.
 
-**Would reopen it:** a firm supplier's price near $334-465 per yearly tonne for a whole plant (Texas, with no site limit); or solvent loss and heat measured low on real air **together with** cheaper equipment. A bench test alone is not enough.
+**Would reopen it:** a firm supplier's price near $334-465 per yearly tonne for a whole plant (Texas, with no site limit); or solvent loss and heat measured low on real air **together with** cheaper equipment. A bench test alone will not.
 
 ## 2. Alkali put into the sea
 
@@ -23,12 +23,13 @@ Nothing inside the study's subject meets the target as the notes carry their fig
 - [Brucite](../brucite_sea_s20/README.md), a natural alkali: even with free ore, Korea is at $301 against $194.
 - [Fine rock](../searock_s20/README.md) needs 3.7 times the assumed full reaction rate at a million tonnes a year. On one coast, within the nickel limit, never.
 - No operating permit route was found.
+- [Projects operating today](../operating_s20/README.md), with verified tonnes, also miss. Halifax's $293 if all works is near its $272 contract price, probably because its feed is an almost free, limited by-product. Price is not cost.
 
-**Would reopen it:** for brucite, 95 % dissolving measured, twice the dose shown safe and ground ore under about $52 delivered (Korea). For rock, that reaction rate measured in the field with rock low in nickel.
+**Would reopen it:** for brucite, 95 % dissolving measured, twice the dose shown safe and ground ore under about $52 delivered (Korea). For rock, that rate measured in low-nickel rock.
 
 ## 3. CO2 that someone has already separated
 
-**Not removed:** dilution and small size. Air brings only 2.9 kg of CO2 with each tonne of oxygen made, and no design changes that.
+**Not removed:** dilution and small size: only 2.9 kg of CO2 per tonne of oxygen made.
 
 - [Oxygen plants](../asu_s20/README.md): the vent averages 0.31 % CO2; a large plant yields about 2,000 t a year. With all equipment free every site still misses. Best case $377 against $132; about 0.4 million tonnes a year worldwide.
 - [Desalination vents](../vented_s20/README.md): $470 at best against $110, even with free equipment.
@@ -54,7 +55,7 @@ Nothing inside the study's subject meets the target as the notes carry their fig
 
 ## Would an untested idea change this?
 
-No. A rough two-session triage gave each of ten long shots its best credible value: none reaches the target, and no experiment among them is recommended.
+No. Rough triage gave ten long shots their best credible values: none reaches the target, and no experiment is recommended.
 
 ## How far to trust these figures
 
@@ -66,4 +67,4 @@ On 2 January, checks (five source audits, two red teams, each note's own checks)
 2. Solvent loss and heat on real air: a bench test.
 3. Uptake per hectare at a mine: small.
 
-See [first steps](../firststeps/README.md).
+[First steps](../firststeps/README.md).

@@ -1,0 +1,30 @@
+design,input,if_works,low,mode,high,what,tag,basis
+HFX,pick,15,0,15,120,$ per t of feed paid at the works,A on S,"registry: waste, only a tipping fee (collection) paid, figure redacted; high end: the supplier asks a price once demand is steady"
+HFX,freight,120,70,120,190,"$ per t, works to outfall","D on S, A","carrier tariff Valencia-Halifax, January 2026: $1,750 a 20-ft box, $2,300 a 40-ft = $81-91 a tonne before surcharges; volume price 55 [A], surcharges and terminals 28, truck to port 18, bags 8, Halifax warehouse and truck 15, rounded down [A]"
+HFX,gross,1.08,0.85,1.05,1.15,"t CO2 taken up per t of feed, modeled","S, A","registry batches, by 24 September 2026: 1.08, 1.15, 1.05; low end: 15 % now modeled as particles that may sink"
+HFX,em,0.13,0.1,0.13,0.22,t CO2e emitted per t of feed,"S, A",0.14 in 2024 [S]; 17 % cut claimed in 2025 [S]; high: cooling pumps run for the project
+HFX,hold,1.0,0.8,0.93,0.98,share credited,A on S,"9,005 credits for 10,200 t dosed so far = 0.88 net per t (dates not matched)"
+HFX,wait,0.8,0.3,0.8,2.0,"mean wait for uptake, years, at 7.5 %",D on S,batch 1 near its ceiling after about two years
+HFX,out,0.95,0.55,0.82,0.95,share of planned feed dosed,"D on S, A","467 operating days since October 2024 (57 % if counted to now); pauses for vanadium readings, holidays, staff; station pumps not needed by the station in September-October 2026"
+HFX,crew,6,5,6,10,"people at 10,000 t of feed","S, A",five operators and a manager (calib_e20)
+HFX,wage,80000.0,60000.0,80000.0,110000.0,"$ per person-year, loaded",A,
+HFX,cap,1200000.0,800000.0,1200000.0,3000000.0,"$ plant at 10,000 t",A on S,"two containers, tanks, pumps; no price published (calib_e20)"
+HFX,site,100000.0,50000.0,100000.0,400000.0,"$ a year at 10,000 t: host fee, water, power, permits",A,payment to the host not published
+HFX,mon,550000.0,400000.0,550000.0,1200000.0,"$ a year at 10,000 t: boat, samples, sensors, modelers",A on S,calib_e20 rebuild; sediment transects added in December 2026 [S]
+HFX,ovh,0.3,0.2,0.3,0.6,overhead on crew and monitoring,A,head office and science staff; calib_e20 used 0.2 and left them out
+HFX,study,150000.0,100000.0,150000.0,300000.0,"$ a year: studies, permit renewals, community",N,"calib_e20, $7 a tonne"
+rivers,load,1500,600,1500,3000,t of stone per doser and year,"D on S, A","Agder: 20,000 t by 31 plants = 645"
+rivers,doser,300000.0,200000.0,300000.0,600000.0,"$ per doser, installed",D on S,"1998: CAD 160,000 and 100,000 for the site, in 2025 dollars (a page calib_e20 opened)"
+rivers,men,1.0,0.5,1.0,2.0,"people per 5,000 t of stone",A,
+rivers,mon,75000.0,50000.0,75000.0,200000.0,$ a year of sampling and modeling per river,A on N,"about the sellers' median of $75 a tonne at 1,000 t"
+rivers,perriver,5000,2000,5000,9000,t of stone per river and year,A on S,"Kvina, a large river: 1,480 t extra in one season"
+rivers,ovh,0.2,0.1,0.2,0.35,overhead on crew and monitoring,N,
+rivers,hold,1.0,0.8,0.92,0.98,share credited,A,one standard deviation is deducted [S]
+rivers,out,0.95,0.6,0.85,0.95,share of planned stone dosed,A,"freezing, floods, service"
+RIV-NS,stone,57,35,57,110,$ per t ground and delivered,"N, A","$57 in pruned_e20; farm lime at the works CAD 39 a ton in 2018 [S], about $36 now, before fine grinding and haulage"
+RIV-NS,y,0.13,0.02,0.12,0.28,"net t CO2 per t of stone, before credit",A,no Nova Scotia yield is published; Kvina 0.052; a model of large rivers 0.27-0.35; chemistry 0.44
+RIV-NO,stone,80,45,80,130,$ per t ground and delivered,D on S,"2016 tender, four lots: NOK 690-980 a tonne if the stated value is one year's, half that if two years'; to 2025 prices x 1.35 [A], NOK 10.2"
+RIV-NO,y,0.084,0.02,0.052,0.18,"net t CO2 per t of stone, before credit","D on S, A","most likely: 76.69 credits / 1,480 t extra stone, Kvina, 97 days of 2025 = 0.052; (b) takes 0.084, the mean of the spread that (c) averages (independent check)"
+RIV-NO,load,645,400,645,1500,t of stone per doser and year,D on S,Agder
+HFXB,pick,200,150,200,320,$ per t at the works,N,Spanish export values (calib_e20)
+HFXB,kiln,0.91,0.91,0.91,0.91,t CO2 per t of feed,"D on S, A","0.66 from the stone, 0.25 fuel [A]"

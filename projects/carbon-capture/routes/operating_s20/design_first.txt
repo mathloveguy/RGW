@@ -1,0 +1,35 @@
+DESIGN, written 2 January 2027 before the script was run. Reading and mental arithmetic came first.
+
+Question: as established technologies in the same place, do the two operating alkalinity projects cost 20 % or less of a
+capture machine there ($1,010 in Quebec, limit $202; Norway $799, limit $160)?
+
+WHAT THE RECORDS SHOWED BEFORE COMPUTING
+- Halifax: the registry counts the magnesia as waste. The operator's December 2026 statement says this was shown by purchase
+  records and an affidavit of no compensation in kind, and that only a "tipping fee" changed. The registry's rule for that
+  evidence is "no payment was made for the material, or only a tipping fee is paid", and it defines the fee as what the
+  project pays the producer for collection. So the magnesia is probably nearly free at the works. calib_e20 used $190.
+- The project document speaks of by-product with limited use "for up to 40,000 metric tonnes". The contract needs more.
+- Kvina: 76.69 net t from 1,480 t of extra stone. No yield from Nova Scotia is published.
+
+DESIGN 1, HALIFAX. 26,000 t of waste magnesia a year (the yearly rate of the 115,211 t contract) from Spain in 1.2 t bags by
+container, slurried into the outfalls of Tufts Cove. (b) central values, everything credited, wait charged at 7.5 %.
+(c) adds: waste price rising, freight, lower modeled uptake, credit withheld, outages and dose cuts, cost spreads, closure.
+Side cases: today's size (7,500 t); magnesia bought as a product, charged with its kiln's CO2; no sea freight.
+
+DESIGN 2, RIVERS. Ground limestone from automatic dosers. Nova Scotia at the contract's yearly size, yield 0.13 net t per t
+of stone in (b) [A] (chain: 0.44 x 0.75 dissolved x 0.7 not spent on acid x 0.8 kept at sea, less 0.05). Norway at the
+measured 0.052, 20,000 t of stone a year (all Agder uses). Side cases: yield 0.30; stone added to existing dosers.
+
+BUDGET for $202, Halifax: alkali delivered 110, crew and overhead 30, plant 12, monitoring and registry 30, host 8,
+studies 7, reserve 5.
+
+EXPECTED RESULT (rough, by head): Halifax (b) about $290 (29 %), (c) about $430 (43 %): a miss, decided by freight and by
+the price of waste once someone wants it. Nova Scotia rivers about $950 in (b), (c) about the same or higher: a clear miss.
+Norway above $2,000. Neither passes.
+
+CHANGES OF MIND AFTER THE FIRST RUN are listed below.
+- No input was changed after the first run. It gave Halifax $293 / $532 and rivers $1,040 / $1,450 (Nova Scotia), $3,970 /
+  $3,330 (Norway). (c) at Halifax came out $100 above the guess: many small skewed risks add up.
+- Added afterwards: two side rows in changes.csv (100,000 t a year with local free feed; net tonnes as the record so far) and
+  two check rows; negative yearly tonnes in the bought-magnesia case are shown as 0.
+- Mind changed: with nearly free magnesia, the $272 price is close to (b). It no longer looks like a sale far below cost.

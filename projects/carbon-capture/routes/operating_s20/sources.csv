@@ -1,0 +1,44 @@
+key,url,what_was_read,date_opened,status
+ghg_dec26,https://storage.googleapis.com/isometric--production--eu--public-documents/spl_1H4RJ0NBR1S0JKNR/prj_1H502CZZH1S0VMYW/pjd_1MACYT0N51S068N6/ghg_statement_report.pdf,waste status of MgO-1; tipping fee changed (redacted); pumps run at the project's request 14 Sep-14 Oct 2026; 85:15 dissolved to particles; 915.37 t; sediment transects,2027-01-02,opened
+pdd,https://storage.googleapis.com/isometric--production--eu--public-documents/spl_1H4RJ0NBR1S0JKNR/prj_1H502CZZH1S0VMYW/pjd_1K5EZPEM31S0KEH1/pdd.pdf,"by-product with limited use for up to 40,000 t; planned tonnes; approval to 6 Sep 2025; 40 mg/L",2027-01-02,opened
+ops_2025,https://storage.googleapis.com/isometric--production--eu--public-documents/spl_1H4RJ0NBR1S0JKNR/prj_1H502CZZH1S0VMYW/pjd_1KCPS2BK11S0T23J/monitoring_and_operations_report.pdf,"1 Jul-31 Oct 2025: 2,301.2 t dosed; 534.68 kg hydroxide/t; vanadium pauses, 24 kg/min; 47.6 t/day at most",2027-01-02,opened
+ops_2024,https://storage.googleapis.com/isometric--production--eu--public-documents/spl_1H4RJ0NBR1S0JKNR/prj_1H502CZZH1S0VMYW/pjd_1JXD1TNRV1S0P404/operations_and_monitoring_report.pdf,"about 1,100 t dosed; 494.36 kg/t; 140 kg CO2e/t; 1,020.5 net t projected",2027-01-02,opened
+ghg_module,https://registry.isometric.com/module/ghg-accounting/1.1,waste rules EC7-EC9; footnote defining tipping fee as paid by the project to the producer for collection,2027-01-02,opened
+ghg_module_10,https://registry.isometric.com/module/ghg-accounting/1.0,"same rules, numbered EC5-EC7",2027-01-02,opened
+oae_protocol,https://registry.isometric.com/protocol/ocean-alkalinity-enhancement/1.1,monitoring; waste rules deferred to the module; read in part,2027-01-02,opened
+registry_halifax,https://registry.isometric.com/project/prj_1H502CZZH1S0VMYW,"9,005.12 credits issued, 3,299 retired",2027-01-02,opened
+registry_entries,https://registry.isometric.com/ghg-entry/rmv_1M1F8QM5V1S042FD?tab=calculation-view,578.65 t; batch data did not show today; batch values from calib_e20's checker,2027-01-02,"opened, data missing"
+planetary_ns,https://www.planetarytech.com/projects/nova-scotia/,"10,200 t dosed; 467 operating days; over 7,000 t in 2026; 100,000 t a year at four outfalls",2027-01-02,opened
+planetary_faq,https://www.planetarytech.com/projects/tufts-cove/nova-scotia-faqs/,container ship from Europe; no agreement to deploy at scale,2027-01-02,opened
+planetary_fall25,https://www.planetarytech.com/update_fall_2025/,17 % lower emissions per kg of feed,2027-01-02,opened
+frontier_planetary,https://frontierclimate.com/portfolio/planetary,"USD 31.3 M, 115,211 t, 2026-30, monitoring included",2027-01-02,opened
+frontier_carbonrun,https://frontierclimate.com/portfolio/carbonrun,"USD 25.4 M, 55,442 t, 2025-29",2027-01-02,opened
+app_planetary,https://raw.githubusercontent.com/frontierclimate/carbon-removal-source-materials/main/Project%20Applications/2023%20Summer/%5BPlanetary%5D%20Frontier%20Carbon%20Removal%20Purchase%20Application.pdf,"2023: alkali USD 1,500-1,600 per t CO2, aim under 150 by 2027; context",2027-01-02,opened
+app_carbonrun,https://raw.githubusercontent.com/frontierclimate/carbon-removal-source-materials/main/Project%20Applications/2023%20Summer/%5BCarbonRun%5D%20Frontier%20Carbon%20Removal%20Purchase%20Application.pdf,2023: USD 387; no yield per tonne of stone,2027-01-02,opened
+one_tariff,https://cms-resources-eua.one-line.com/sites/eua/files/tariff/2026-01/TAWB%20Canada%20%26%20Mexico%20Tariff%20rates%20.pdf,"Valencia/Algeciras-Halifax from 1 Jan 2026: USD 1,750 (20 ft), 2,300 (40 ft), surcharges extra",2027-01-02,opened (address given by the carrier's redirect)
+magna_slides,https://catedraacerinox.uca.es/wp-content/uploads/2023/03/7.-I.-X.-Garcia-A.-Alfocea-rr.pdf,"a Spanish magnesia maker sells about 5,500 t of by-product powders on average; average sales include 5,500 t of by-product powders; the project document names this company's works as the processing site",2027-01-02,opened
+kvina_quant,https://isometric.com/writing-articles/how-the-worlds-first-river-alkalinity-enhancement-credits-were-quantified,"76.69 credits; 1,749 t dosed, 1,480 above baseline; one standard deviation deducted",2027-01-02,opened
+registry_kvina,https://registry.isometric.com/project/prj_1K39D0N8S1S0TMKX,76.69 issued; no documents shown,2027-01-02,opened
+registry_moser,https://registry.isometric.com/project/prj_1K09XZV1B1S023XT,under validation; first credits expected 2027,2027-01-02,opened
+rae_protocol,https://registry.isometric.com/protocol/river-alkalinity-enhancement/1.0,loss factors; 10-30 % marine loss; read in part,2027-01-02,opened
+vienne,https://janeway.cdrxiv.org/repository/object/539/download/642/,direct limestone: 2.87-3.66 t of rock and USD 149-208 per net t; stone USD 4; model of large rivers,2027-01-02,opened
+ted_notice,https://ted.europa.eu/en/notice/198554-2016/pdf,"lime delivered to river dosers, tonnes a year by lot, two years with renewals to four",2027-01-02,opened
+ted_award,https://ted.europa.eu/en/notice/303275-2016/pdf,"stated values by lot: NOK 1.5, 1.1, 0.6, 5.5 M; period of the value not stated",2027-01-02,opened
+ted_other,https://ted.europa.eu/en/notice/301659-2016/pdf,,2027-01-02,would not open (429)
+agder,https://www.statsforvalteren.no/nb/agder/nyheter/2026/08/vi-ma-sikre-friske-vassdrag-ogsa-i-fremtiden/,"about 20,000 t into rivers, 31 plants, NOK 44 M in a normal year",2027-01-02,opened
+signal,https://signalhfx.ca/?p=35103,"farm lime CAD 39 a ton, one buyer, 2018",2027-01-02,opened
+ns_wind,https://news.novascotia.ca/en/2025/01/27/green-choice-program-greening-grid-creating-jobs-improving-energy-independence,wind contracts average CAD 63.62 per MWh,2027-01-02,opened
+nssa,https://www.newswire.ca/news-releases/nova-scotia-salmon-association-celebrates-major-carbon-removal-milestone-through-lime-dosing-program-on-the-west-river-sheet-harbour-849444717.html,credits sold to a bank; no tonnes or price,2027-01-02,opened
+bnn,https://www.bnnbloomberg.ca/business/company-news/2026/02/12/nova-scotias-carbonrun-reaches-carbon-capture-milestone-with-river-liming-project/,no stone tonnage or cost,2027-01-02,opened
+globalnews,https://globalnews.ca/news/10769882/carbonrun-carbon-limestone-rivers-nova-scotia,paid only after verification; no cost,2027-01-02,opened
+gem,https://www.gem.wiki/Tufts_Cove_generating_station,,2027-01-02,would not open (403)
+cbc_wind,https://www.cbc.ca/lite/story/1.7442950,two addresses of the same story were tried; both refused; not used,2027-01-02,would not open (403)
+pulitzer,https://pulitzercenter.org/stories/halifaxs-big-bet-future-carbon-removal,"refused an earlier session; not tried again, and no copy elsewhere was read",2027-01-02,not opened
+crediting_sep26,https://storage.googleapis.com/isometric--production--eu--public-documents/spl_1H4RJ0NBR1S0JKNR/prj_1H502CZZH1S0VMYW/pjd_1M3P2WA3S1S0CCEH/crediting_report.pdf,over the page reader's size limit for calib_e20; not tried again,2027-01-02,not read
+searches,,about 16 web searches; no figure from a search summary alone is used,2027-01-02,searched
+magna_paper,http://www.elsevier.es/en-revista-boletin-sociedad-espanola-ceramica-vidrio-26-articulo-sustainable-magnesium-phosphate-micromortars-formulated-S0366317523000110,"Magnesitas Navarras collects 40-50 kt a year of LG-MgO by-product (checker)",2027-01-02,opened
+magna_asphalt,https://upcommons.upc.edu/server/api/core/bitstreams/2681e88e-63e0-4563-afd5-21a2cb48bd21/content,"a different, uncalcined by-product (low-grade carbonate), 80,000 t a year to a heap; not the feed (checker)",2027-01-02,opened
+magna_core,https://core.ac.uk/download/237125616.pdf,not read; no other address for it was tried (checker),2027-01-02,would not open (403)
+magna_ub,https://diposit.ub.edu/dspace/bitstream/2445/222161/1/865548.pdf,,2027-01-02,would not open (404)
+magna_ub2,https://diposit.ub.edu/dspace/bitstream/2445/223142/1/899132.pdf,,2027-01-02,would not open (404)
+second_source,,"checker: one web search for alkaline residues in NS, NB, Quebec; no volumes; one lead (Thetford Mines asbestos waste, needs processing)",2027-01-02,searched

@@ -1,0 +1,48 @@
+case,line,allowed,if_it_works,expected
+HFX,feed at the works,10,16.9,64.2
+HFX,freight,100,135,180
+HFX,crew,15,40.7,76.8
+HFX,overhead,15,21.8,52.1
+HFX,dosing plant with upkeep,12,14.9,36.4
+HFX,host and site,8,8.08,23
+HFX,monitoring,20,32.1,65.1
+HFX,registry and verifier,10,17.1,20.9
+HFX,studies and permits,7,6.83,13
+HFX,reserve,5,0,0
+HFX,total,202,293,532
+HFX7,feed at the works,,16.9,64.2
+HFX7,freight,,135,180
+HFX7,crew,,62.8,119
+HFX7,overhead,,43,104
+HFX7,dosing plant with upkeep,,24.4,59.8
+HFX7,host and site,,13.3,37.9
+HFX7,monitoring,,80.5,163
+HFX7,registry and verifier,,27.9,30
+HFX7,studies and permits,,23.7,45
+HFX7,total,202,428,803
+HFXB,feed at the works,,no net removal,no net removal
+HFXB,freight,,no net removal,no net removal
+HFXB,crew,,no net removal,no net removal
+HFXB,overhead,,no net removal,no net removal
+HFXB,dosing plant with upkeep,,no net removal,no net removal
+HFXB,host and site,,no net removal,no net removal
+HFXB,monitoring,,no net removal,no net removal
+HFXB,registry and verifier,,no net removal,no net removal
+HFXB,studies and permits,,no net removal,no net removal
+HFXB,total,202,no net removal,no net removal
+RIV-NS,"stone, ground and delivered",,438,534
+RIV-NS,dosers with upkeep,,264,383
+RIV-NS,crew,,121,173
+RIV-NS,overhead,,48.6,84.9
+RIV-NS,monitoring,,121,218
+RIV-NS,registry and verifier,,23.5,24.4
+RIV-NS,permits,,24.3,30.2
+RIV-NS,total,202,1040,1450
+RIV-NO,"stone, ground and delivered",,952,1120
+RIV-NO,dosers with upkeep,,952,1260
+RIV-NO,crew,,226,347
+RIV-NO,overhead,,82.7,154
+RIV-NO,monitoring,,188,364
+RIV-NO,registry and verifier,,30,30
+RIV-NO,permits,,37.6,50.4
+RIV-NO,total,160,2470,3330

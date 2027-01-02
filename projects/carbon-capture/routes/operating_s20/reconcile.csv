@@ -1,0 +1,10 @@
+line,this note (b),this note (c),calib_e20 rebuilt,brucite (b),brucite (c)
+"alkali, freight, grinding",152,244,347,324,630
+crew and overhead,62.5,129,51.5,54.3,98.6
+plant with upkeep (calib_e20: and site),14.9,36.4,26.2,34.9,72.9
+"monitoring, registry, host, permits, studies",64.1,122,59.6,70.2,137
+total,293,532,484,483,938
+net t (after wait) per t dosed,0.889,0.703,0.885,0.522,0.351
+"cost, $ per t dosed",261,374,428,253,329
+step 1: brucite (c) if each tonne netted as much as waste magnesia,,,,,469
+"step 2: and if its alkali cost what the waste costs, delivered",,,,,399

@@ -22,7 +22,7 @@
 - **Dumont, churned weekly:** $253 became $311-335, because the model had allowed more extra CO2 than the test cells took up in all.
 - **Iceland, fourth design:** $201, $213, $227, $242, $253, then [$281](../iceland4_s20/README.md). Re-choosing the design gives the $277.
 
-No design passes once the chance of never reaching the stable state is counted either. All are paper designs judged by AI; none has been built or measured.
+No design passes once the chance of never reaching the stable state is counted either. All are judged by AI on paper; only adding alkaline material to water [already operates](#documented-or-judged), at small size.
 
 Three figures are kept apart; none is measured.
 
@@ -132,6 +132,8 @@ The earlier notes' "expected, mature" figures for single-design machines [alread
 - **Documented:** the cost and size of STRATOS, the 120 °C water at Iceland's Hellisheidi station, one company's small outdoor test cells on mine waste, and some equipment and energy prices.
 - **Judged:** most of the rest, including the size of every remaining risk, learning, the chance of never getting there, turning prices, Dumont's mineral content and winter, the heat and loss of Iceland's absorbing liquid, and Korea's storage price ($60 a tonne, from an article's projection for after 2050; at $110 Korea is at 63 %).
 - **Open:** Kenya's power price rests on no tariff schedule.
+
+**What already operates.** Adding alkaline material to water is the only family examined with operating projects and independently verified tonnes, and it [misses too](../operating_s20/README.md). Waste magnesia put into a power station's cooling-water outlet at Halifax, Nova Scotia, costs $293 a tonne if it works (29 %), close to its $272 contract price, because the feed is a nearly free by-product dust. Its expected cost is $532 (53 %, against a limit of $202), or $420 on a kinder reading and $738 if the feed must be bought. Limestone in acid rivers is at $1,450 in Nova Scotia (143 %) and $3,330 in Norway (416 %). A price is not a cost.
 
 ## How this was made and checked
 

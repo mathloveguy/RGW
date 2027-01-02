@@ -1,0 +1,6 @@
+case,design,C0,target,floor_a,works_b,b_pct,expected_c,c_pct,c_p10,c_p90,road_d,d_pct,first_site,b_net_t_wait_charged,c_net_t_credited_wait_charged,c_net_t_physical
+HFX,"waste magnesia into power-station outfalls, contract size",1010,202,154,293,29,532,52.6,430,662,595,58.9,803,22000,14100,17400
+HFX7,"waste magnesia into a power-station outfall, present size (7,500 t of feed a year)",1010,202,235,428,42.3,803,79.5,652,1000,1020,101,,6340,4080,5030
+HFXB,"magnesia bought as a product, its kiln's CO2 charged, contract size",1010,202,3140,no net removal,no net removal,no net removal,no net removal,no net removal,no net removal,no net removal,no net removal,,-512,-4170,-874
+RIV-NS,"ground limestone into acid rivers, Nova Scotia rivers",1010,202,248,1040,103,1450,143,893,2920,1550,154,1450,10500,8610,9560
+RIV-NO,"ground limestone into acid rivers, Norwegian rivers",799,160,521,2470,309,3330,416,1980,6780,4070,509,3320,1600,1210,1350

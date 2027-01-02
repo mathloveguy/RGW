@@ -1,0 +1,27 @@
+check,value
+"C0 Quebec, as kept",1010
+20 % of it,202
+"C0 Nova Scotia, contracted wind power, firmed ($75 [A])",1020
+20 % of it,203
+"C0 Nova Scotia, grid power (0.5 t/MWh, $75 [A])",1160
+20 % of it,233
+"Nova Scotia rivers: all lines of (b), $ per t of stone dosed",135
+Nova Scotia rivers: stone price at which (c) meets 20 % if the yield is 0.30,none
+Nova Scotia rivers: yield at which (b) equals the contract price,0.3
+"Norwegian rivers: all lines of (b), $ per t of stone dosed",207
+Norwegian rivers: stone price at which (c) meets 20 % if the yield is 0.30,none
+Norwegian rivers: yield at which (b) equals the contract price,above 0.44
+Halifax: delivered feed price at which (c) meets $202,none
+Halifax: delivered feed price at which (b) meets $202,53.8
+Halifax: delivered feed price at which (b) equals the contract price,116
+"contract price, Halifax",272
+"contract price, rivers",458
+"project document's 40,000 t of feed (period not stated): net t at 0.95 dosed and 0.95 net per t",36100
+"supplier's stated by-product, 45,000 t a year (40-50 kt), over contract-size feed",1.73
+"feed the whole contract needs, t, at 0.95 net per t",121000
+"dose at 24 kg a minute, 82 % running, t a year",10300
+stone the river contract needs a year at a yield of 0.13,85300
+same at Kvina's 0.052,213000
+calib_e20's rebuilt total if its magnesia cost $15 at the works (its mean 190),286
+credits so far per t dosed (dates not matched),0.883
+CO2 from the stone per t of feed (514 kg hydroxide),0.665

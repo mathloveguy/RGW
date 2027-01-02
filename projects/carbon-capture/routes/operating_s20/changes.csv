@@ -1,0 +1,33 @@
+case,single change,b,c,target
+RIV-NS,yield fixed at 0.052 net t per t,2580,3870,202
+RIV-NS,yield fixed at 0.084 net t per t,1600,2410,202
+RIV-NS,yield fixed at 0.13 net t per t,1040,1560,202
+RIV-NS,yield fixed at 0.3 net t per t,458,684,202
+RIV-NS,yield fixed at 0.35 net t per t,393,588,202
+RIV-NS,yield fixed at 0.44 net t per t,314,469,202
+RIV-NS,"stone added to dosers that already run, yield 0.052",1650,2430,202
+RIV-NS,"stone added to dosers that already run, yield 0.3",298,435,202
+RIV-NS,"free stone, yield as in the case",604,913,202
+RIV-NO,yield fixed at 0.052 net t per t,3970,5360,160
+RIV-NO,yield fixed at 0.084 net t per t,2470,3330,160
+RIV-NO,yield fixed at 0.13 net t per t,1610,2160,160
+RIV-NO,yield fixed at 0.3 net t per t,712,954,160
+RIV-NO,yield fixed at 0.35 net t per t,613,822,160
+RIV-NO,yield fixed at 0.44 net t per t,491,658,160
+RIV-NO,"stone added to dosers that already run, yield 0.052",2190,2920,160
+RIV-NO,"stone added to dosers that already run, yield 0.3",403,531,160
+RIV-NO,"free stone, yield as in the case",1520,2200,160
+HFX,feed free at the works for ever,276,468,202
+HFX,freight $30 (a source in the region),192,394,202
+HFX,"feed free, freight $30",175,330,202
+HFX,feed free and delivered at no cost,141,287,202
+HFX,"everything credited, no outages",293,427,202
+HFX,"free, freight $30, everything credited, no outages",175,248,202
+HFX,"100,000 t of feed a year (operator's figure for four outfalls; no such supply shown)",222,390,202
+HFX,"100,000 t a year, feed free, freight $30",104,188,202
+HFX,"check: kinder reading (cost lines as (b), outages 0.75/0.90/0.95, tonnes as record, no early closure)",293,420,202
+HFX,"check: kinder reading, feed free at the works",276,358,202
+HFX,"check: kinder reading, feed free, freight $30",175,226,202
+HFX,"check: feed at calib_e20's mean price, $190 at the works",490,738,202
+HFX,"check: 45,000 t of feed a year (middle of the supplier's stated 40-50 kt of by-product a year)",258,462,202
+HFX,net tonnes per tonne dosed as the record so far (0.88),316,464,202

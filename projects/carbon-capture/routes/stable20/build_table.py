@@ -13,7 +13,7 @@ NOTES = ["iceland_s20", "iceland2_s20", "texas_s20", "korea_s20", "mineral_s20",
          "newmine_s20", "searock_s20",
          # second round, 2 January 2027
          "iceland3_s20", "iceland4_s20", "iceland5_s20", "towers_s20", "limesea_s20", "asu_s20", "vented_s20",
-         "brucite_sea_s20", "biogenic_s20", "newmine2_s20", "iceland6_s20", "lngcold_s20"]
+         "brucite_sea_s20", "biogenic_s20", "newmine2_s20", "iceland6_s20", "lngcold_s20", "operating_s20"]
 MACHINE_NOTES = {"iceland_s20", "iceland2_s20", "texas_s20", "iceland3_s20", "iceland4_s20", "iceland5_s20", "towers_s20",
                  "iceland6_s20", "lngcold_s20"}
 # Not re-run after the later corrections to iceland4_s20 (packed surface, heat credit, tower air, number of plants).
@@ -23,8 +23,8 @@ SHARE = 0.20        # the target
 ALSO_BELOW = 40.0   # earlier designs expected under this percent are all carried
 # Earlier cases that a later checked note recomputed: outfall slag (korea_s20), and rock in the sea (searock_s20),
 # whose earlier figures built only the best sites and left out crediting margin, burial, weather and closures; turned
-# or churned tailings (mineral_s20, sites2_s20).
-REPLACED = r"slag in a power-station outfall|open shelf|breaking zone|^tilled|^weekly churning"
+# or churned tailings (mineral_s20, sites2_s20); by-product magnesia at Halifax (operating_s20).
+REPLACED = r"slag in a power-station outfall|open shelf|breaking zone|^tilled|^weekly churning|^M: bulk by-product magnesia"
 # Listed, never ranked and never counted as a pass.
 APART = {"searock_s20": "research only", "limesea_s20": "research only", "brucite_sea_s20": "no operating permit",
          "biogenic_s20": "outside the subject"}
@@ -39,6 +39,7 @@ COLUMNS = ["situation", "place", "kind", "design", "source_note", "status", "cur
 
 # Situation: first pattern found in the place (or, for the S20 notes, in situation and place).
 SITUATIONS = [
+    (r"Tufts Cove|^Halifax", "Halifax, Canada, power-station outfall"), (r"[Rr]ivers", "Acid rivers, Nova Scotia and Norway"),
     (r"Midlothian", "Midlothian prospect, Ontario (no mine)"), (r"Ronnbacken", "Ronnbacken project, Sweden (no mine)"),
     (r"\[plant carbon\]", "Plant carbon (outside the subject)"),
     (r"Ras Laffan|Jebel Ali|Ras Al Khair", "Gulf states, beside existing plants"), (r"Ningxia", "North China (Ningxia)"),
@@ -61,6 +62,8 @@ SITUATIONS = [
 ]
 # What must be shown first, in words: first pattern found in "design | place".
 SHOW = [
+    (r"magnesia (into|bought)", "a lasting waste classification; a source near the coast; an operating permit; the price paid"),
+    (r"acid rivers", "net CO2 per tonne of stone, over several seasons"),
     (r"LNG-cold", "a supplier's price and a measured run on humid air; zeolite release under vacuum; a Korean store"),
     (r"lime carried|lime released|tidewater quarry|idle cement kilns|store at \$110", "uptake at sea; a permit beyond research"),
     (r"research only|open shelf|breaking zone|warm sea", "dissolution rate in the sea; monitoring; a permit beyond research"),
@@ -155,6 +158,7 @@ def from_s20(note):
         if note == "korea_s20" and "Korea" not in place:
             place += ", Korea"
         b, c, d = (span(r[k]) for k in ("steady_if_works", "steady_expected", "expected_with_road"))
+        none_left = r["steady_expected"] == "no net removal"
         given = [percent(r[k]) for k in ("ratio_steady_works", "ratio_steady_expected", "ratio_with_road")]
         if note == "searock_s20" and "one coast" in r["design"]:
             r = dict(r, main_limit=r["main_limit"] + "; dearer once the limit is read correctly (see the note's later finding)")
@@ -165,7 +169,7 @@ def from_s20(note):
         twice = names.count((r["place"], r["design"])) > 1  # two readings of one design: say which
         out.append(record(place, kind, r["situation"] if twice else r["design"], note, "checked" if checked else "not yet checked",
                           float(r["current_cost_usd_per_net_t"]), r["floor"], b, c, d, r,
-                          span(r["net_t_per_year"].split("; ")[-1].replace(" then", "")), given, "kept apart: " + APART[note] if note in APART else ""))
+                          span(r["net_t_per_year"].split("; ")[-1].replace(" then", "")), given, "kept apart: " + APART[note] if note in APART else "no" if none_left else ""))
     return out
 
 
