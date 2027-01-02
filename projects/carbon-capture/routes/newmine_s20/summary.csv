@@ -1,13 +1,13 @@
 site,province,machine_c0,target20,floor,if_works,steady_expected,with_road,steady_ratio,pass_if_works,pass_steady,pass_road,net_t_per_yr,chance_never_stable
-Dumont,Quebec,1010,202,28,167-220,267-355,443-598,0.264-0.351,in part,no,no,7873-10857,0.86
-Dumont (derived share 0.25),Quebec,1010,202,28,167-220,273-365,454-616,0.271-0.362,in part,no,no,7645-10589,0.86
-Dumont (assumed gain 15 t),Quebec,1010,202,28,141-161,220-250,365-422,0.217-0.248,yes,no,no,11208-13226,0.86
-Baptiste,British Columbia,873,175,39,182-198,288-332,452-521,0.330-0.380,no,no,no,7991-9210,0.84
-Baptiste (derived share 0.25),British Columbia,873,175,39,233-260,383-435,601-683,0.438-0.498,no,no,no,6079-6916,0.84
-Baptiste (assumed gain 15 t),British Columbia,873,175,39,163-163,254-264,398-413,0.291-0.302,yes,no,no,10093-10475,0.84
-Crawford,Ontario,1010,202,66,405-532,654-872,975-1314,0.648-0.863,no,no,no,3508-4834,0.84
-Crawford (derived share 0.25),Ontario,1010,202,66,405-532,677-908,1009-1367,0.670-0.899,no,no,no,3370-4671,0.84
-Crawford (assumed gain 15 t),Ontario,1010,202,66,340-390,538-615,802-926,0.533-0.609,no,no,no,4986-5883,0.84
-Turnagain,British Columbia,873,175,52,316-363,503-588,923-1081,0.576-0.674,no,no,no,4212-4933,0.88
-Turnagain (derived share 0.25),British Columbia,873,175,52,316-363,515-605,947-1113,0.590-0.693,no,no,no,4091-4812,0.88
-Turnagain (assumed gain 15 t),British Columbia,873,175,52,264-264,413-413,757-757,0.473-0.473,no,no,no,6022-6022,0.88
+Dumont,Quebec,1010,202,28,335-520,523-835,872-1412,0.518-0.826,no,no,no,3325-5491,0.86
+Dumont (derived share 0.25),Quebec,1010,202,28,335-520,523-835,872-1412,0.518-0.826,no,no,no,3325-5491,0.86
+Dumont (assumed gain 15 t),Quebec,1010,202,28,241-277,367-419,611-707,0.363-0.415,no,no,no,6660-7859,0.86
+Baptiste,British Columbia,873,175,39,583-789,900-1260,1416-1984,1.031-1.444,no,no,no,2085-2922,0.84
+Baptiste (derived share 0.25),British Columbia,873,175,39,583-789,900-1260,1416-1984,1.031-1.444,no,no,no,2085-2922,0.84
+Baptiste (assumed gain 15 t),British Columbia,873,175,39,418-418,630-630,990-990,0.721-0.721,no,no,no,4188-4188,0.84
+Crawford,Ontario,1010,202,66,854-1346,1364-2227,2035-3358,1.351-2.205,no,no,no,1370-2311,0.84
+Crawford (derived share 0.25),Ontario,1010,202,66,854-1346,1364-2227,2035-3358,1.351-2.205,no,no,no,1370-2311,0.84
+Crawford (assumed gain 15 t),Ontario,1010,202,66,607-698,939-1073,1401-1618,0.930-1.063,no,no,no,2847-3360,0.84
+Turnagain,British Columbia,873,175,52,638-867,998-1407,1837-2590,1.143-1.611,no,no,no,1754-2475,0.88
+Turnagain (derived share 0.25),British Columbia,873,175,52,638-867,998-1407,1837-2590,1.143-1.611,no,no,no,1754-2475,0.88
+Turnagain (assumed gain 15 t),British Columbia,873,175,52,456-456,694-694,1277-1277,0.795-0.795,no,no,no,3564-3564,0.88

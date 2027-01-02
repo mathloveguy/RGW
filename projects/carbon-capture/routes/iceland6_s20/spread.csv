@@ -1,0 +1,3 @@
+place,steady_expected,monte_carlo_error,p10,median,p90,share_of_draws_at_or_below_20pct,mean_output
+Iceland,248,0.092,196,246,320,0.046,0.788
+Kenya,312,0.11,249,310,399,0.00022,0.801

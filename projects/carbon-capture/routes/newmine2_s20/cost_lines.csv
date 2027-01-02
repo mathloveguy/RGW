@@ -1,0 +1,217 @@
+site,brucite_pct,case,line,usd_per_net_t,target20
+Midlothian,5.6,s,rover or dozer passes,79.0,202
+Midlothian,5.6,s,thinner or rotated lifts,240.1,202
+Midlothian,5.6,s,monitoring,59.1,202
+Midlothian,5.6,s,overhead,58.5,202
+Midlothian,5.6,s,registry fee,4.0,202
+Midlothian,5.6,s,dust and metals rules,6.0,202
+Midlothian,5.6,s,"permits, one-off",14.3,202
+Midlothian,5.6,i,rover or dozer passes,21.6,202
+Midlothian,5.6,i,thinner or rotated lifts,65.7,202
+Midlothian,5.6,i,monitoring,16.2,202
+Midlothian,5.6,i,overhead,16.0,202
+Midlothian,5.6,i,registry fee,4.0,202
+Midlothian,5.6,i,dust and metals rules,1.6,202
+Midlothian,5.6,i,"permits, one-off",3.9,202
+Midlothian,5.6,t,rover or dozer passes,201.4,202
+Midlothian,5.6,t,thinner or rotated lifts,0.0,202
+Midlothian,5.6,t,monitoring,150.6,202
+Midlothian,5.6,t,overhead,36.9,202
+Midlothian,5.6,t,registry fee,4.0,202
+Midlothian,5.6,t,dust and metals rules,15.4,202
+Midlothian,5.6,t,"permits, one-off",36.4,202
+Midlothian,5.6,w,rover or dozer passes,19.5,202
+Midlothian,5.6,w,thinner or rotated lifts,59.4,202
+Midlothian,5.6,w,monitoring,14.6,202
+Midlothian,5.6,w,overhead,14.5,202
+Midlothian,5.6,w,registry fee,4.0,202
+Midlothian,5.6,w,dust and metals rules,1.5,202
+Midlothian,5.6,w,"permits, one-off",3.5,202
+Midlothian,5.6,w2,rover or dozer passes,19.5,202
+Midlothian,5.6,w2,thinner or rotated lifts,59.4,202
+Midlothian,5.6,w2,monitoring,14.6,202
+Midlothian,5.6,w2,overhead,14.5,202
+Midlothian,5.6,w2,registry fee,4.0,202
+Midlothian,5.6,w2,dust and metals rules,1.5,202
+Midlothian,5.6,w2,more tailings area,341.1,202
+Midlothian,5.6,w2,"permits, one-off",3.5,202
+Midlothian,2.8,s,rover or dozer passes,79.0,202
+Midlothian,2.8,s,thinner or rotated lifts,240.1,202
+Midlothian,2.8,s,monitoring,59.1,202
+Midlothian,2.8,s,overhead,58.5,202
+Midlothian,2.8,s,registry fee,4.0,202
+Midlothian,2.8,s,dust and metals rules,6.0,202
+Midlothian,2.8,s,"permits, one-off",14.3,202
+Midlothian,2.8,i,rover or dozer passes,33.6,202
+Midlothian,2.8,i,thinner or rotated lifts,102.2,202
+Midlothian,2.8,i,monitoring,25.1,202
+Midlothian,2.8,i,overhead,24.9,202
+Midlothian,2.8,i,registry fee,4.0,202
+Midlothian,2.8,i,dust and metals rules,2.6,202
+Midlothian,2.8,i,"permits, one-off",6.1,202
+Midlothian,2.8,t,rover or dozer passes,201.4,202
+Midlothian,2.8,t,thinner or rotated lifts,0.0,202
+Midlothian,2.8,t,monitoring,150.6,202
+Midlothian,2.8,t,overhead,36.9,202
+Midlothian,2.8,t,registry fee,4.0,202
+Midlothian,2.8,t,dust and metals rules,15.4,202
+Midlothian,2.8,t,"permits, one-off",36.4,202
+Midlothian,2.8,w,rover or dozer passes,23.5,202
+Midlothian,2.8,w,thinner or rotated lifts,71.4,202
+Midlothian,2.8,w,monitoring,17.6,202
+Midlothian,2.8,w,overhead,17.4,202
+Midlothian,2.8,w,registry fee,4.0,202
+Midlothian,2.8,w,dust and metals rules,1.8,202
+Midlothian,2.8,w,"permits, one-off",4.2,202
+Midlothian,2.8,w2,rover or dozer passes,23.5,202
+Midlothian,2.8,w2,thinner or rotated lifts,71.4,202
+Midlothian,2.8,w2,monitoring,17.6,202
+Midlothian,2.8,w2,overhead,17.4,202
+Midlothian,2.8,w2,registry fee,4.0,202
+Midlothian,2.8,w2,dust and metals rules,1.8,202
+Midlothian,2.8,w2,more tailings area,410.0,202
+Midlothian,2.8,w2,"permits, one-off",4.2,202
+Midlothian,2,s,rover or dozer passes,89.9,202
+Midlothian,2,s,thinner or rotated lifts,273.3,202
+Midlothian,2,s,monitoring,67.2,202
+Midlothian,2,s,overhead,66.6,202
+Midlothian,2,s,registry fee,4.0,202
+Midlothian,2,s,dust and metals rules,6.9,202
+Midlothian,2,s,"permits, one-off",16.2,202
+Midlothian,2,i,rover or dozer passes,44.1,202
+Midlothian,2,i,thinner or rotated lifts,134.1,202
+Midlothian,2,i,monitoring,33.0,202
+Midlothian,2,i,overhead,32.7,202
+Midlothian,2,i,registry fee,4.0,202
+Midlothian,2,i,dust and metals rules,3.4,202
+Midlothian,2,i,"permits, one-off",8.0,202
+Midlothian,2,t,rover or dozer passes,201.4,202
+Midlothian,2,t,thinner or rotated lifts,0.0,202
+Midlothian,2,t,monitoring,150.6,202
+Midlothian,2,t,overhead,36.9,202
+Midlothian,2,t,registry fee,4.0,202
+Midlothian,2,t,dust and metals rules,15.4,202
+Midlothian,2,t,"permits, one-off",36.4,202
+Midlothian,2,w,rover or dozer passes,30.4,202
+Midlothian,2,w,thinner or rotated lifts,92.3,202
+Midlothian,2,w,monitoring,22.7,202
+Midlothian,2,w,overhead,22.5,202
+Midlothian,2,w,registry fee,4.0,202
+Midlothian,2,w,dust and metals rules,2.3,202
+Midlothian,2,w,"permits, one-off",5.5,202
+Midlothian,2,w2,rover or dozer passes,30.4,202
+Midlothian,2,w2,thinner or rotated lifts,92.3,202
+Midlothian,2,w2,monitoring,22.7,202
+Midlothian,2,w2,overhead,22.5,202
+Midlothian,2,w2,registry fee,4.0,202
+Midlothian,2,w2,dust and metals rules,2.3,202
+Midlothian,2,w2,more tailings area,530.4,202
+Midlothian,2,w2,"permits, one-off",5.5,202
+Ronnbacken,1,s,rover or dozer passes,186.0,160
+Ronnbacken,1,s,thinner or rotated lifts,667.9,160
+Ronnbacken,1,s,monitoring,214.0,160
+Ronnbacken,1,s,overhead,156.7,160
+Ronnbacken,1,s,registry fee,4.0,160
+Ronnbacken,1,s,dust and metals rules,23.5,160
+Ronnbacken,1,s,"permits, one-off",55.7,160
+Ronnbacken,1,i,rover or dozer passes,92.5,160
+Ronnbacken,1,i,thinner or rotated lifts,332.0,160
+Ronnbacken,1,i,monitoring,106.4,160
+Ronnbacken,1,i,overhead,77.9,160
+Ronnbacken,1,i,registry fee,4.0,160
+Ronnbacken,1,i,dust and metals rules,11.7,160
+Ronnbacken,1,i,"permits, one-off",27.7,160
+Ronnbacken,1,t,rover or dozer passes,435.1,160
+Ronnbacken,1,t,thinner or rotated lifts,0.0,160
+Ronnbacken,1,t,monitoring,500.6,160
+Ronnbacken,1,t,overhead,79.8,160
+Ronnbacken,1,t,registry fee,4.0,160
+Ronnbacken,1,t,dust and metals rules,55.0,160
+Ronnbacken,1,t,"permits, one-off",130.3,160
+Ronnbacken,1,w,rover or dozer passes,62.9,160
+Ronnbacken,1,w,thinner or rotated lifts,226.0,160
+Ronnbacken,1,w,monitoring,72.4,160
+Ronnbacken,1,w,overhead,53.0,160
+Ronnbacken,1,w,registry fee,4.0,160
+Ronnbacken,1,w,dust and metals rules,8.0,160
+Ronnbacken,1,w,"permits, one-off",18.8,160
+Ronnbacken,1,w2,rover or dozer passes,62.9,160
+Ronnbacken,1,w2,thinner or rotated lifts,226.0,160
+Ronnbacken,1,w2,monitoring,72.4,160
+Ronnbacken,1,w2,overhead,53.0,160
+Ronnbacken,1,w2,registry fee,4.0,160
+Ronnbacken,1,w2,dust and metals rules,8.0,160
+Ronnbacken,1,w2,more tailings area,1297.0,160
+Ronnbacken,1,w2,"permits, one-off",18.8,160
+Ronnbacken,2,s,rover or dozer passes,89.9,160
+Ronnbacken,2,s,thinner or rotated lifts,322.7,160
+Ronnbacken,2,s,monitoring,103.4,160
+Ronnbacken,2,s,overhead,75.7,160
+Ronnbacken,2,s,registry fee,4.0,160
+Ronnbacken,2,s,dust and metals rules,11.4,160
+Ronnbacken,2,s,"permits, one-off",26.9,160
+Ronnbacken,2,i,rover or dozer passes,45.5,160
+Ronnbacken,2,i,thinner or rotated lifts,163.2,160
+Ronnbacken,2,i,monitoring,52.3,160
+Ronnbacken,2,i,overhead,38.3,160
+Ronnbacken,2,i,registry fee,4.0,160
+Ronnbacken,2,i,dust and metals rules,5.7,160
+Ronnbacken,2,i,"permits, one-off",13.6,160
+Ronnbacken,2,t,rover or dozer passes,201.4,160
+Ronnbacken,2,t,thinner or rotated lifts,0.0,160
+Ronnbacken,2,t,monitoring,231.7,160
+Ronnbacken,2,t,overhead,36.9,160
+Ronnbacken,2,t,registry fee,4.0,160
+Ronnbacken,2,t,dust and metals rules,25.5,160
+Ronnbacken,2,t,"permits, one-off",60.3,160
+Ronnbacken,2,w,rover or dozer passes,31.1,160
+Ronnbacken,2,w,thinner or rotated lifts,111.7,160
+Ronnbacken,2,w,monitoring,35.8,160
+Ronnbacken,2,w,overhead,26.2,160
+Ronnbacken,2,w,registry fee,4.0,160
+Ronnbacken,2,w,dust and metals rules,3.9,160
+Ronnbacken,2,w,"permits, one-off",9.3,160
+Ronnbacken,2,w2,rover or dozer passes,31.1,160
+Ronnbacken,2,w2,thinner or rotated lifts,111.7,160
+Ronnbacken,2,w2,monitoring,35.8,160
+Ronnbacken,2,w2,overhead,26.2,160
+Ronnbacken,2,w2,registry fee,4.0,160
+Ronnbacken,2,w2,dust and metals rules,3.9,160
+Ronnbacken,2,w2,more tailings area,640.9,160
+Ronnbacken,2,w2,"permits, one-off",9.3,160
+Ronnbacken,4,s,rover or dozer passes,79.0,160
+Ronnbacken,4,s,thinner or rotated lifts,283.5,160
+Ronnbacken,4,s,monitoring,90.8,160
+Ronnbacken,4,s,overhead,66.5,160
+Ronnbacken,4,s,registry fee,4.0,160
+Ronnbacken,4,s,dust and metals rules,10.0,160
+Ronnbacken,4,s,"permits, one-off",23.6,160
+Ronnbacken,4,i,rover or dozer passes,26.2,160
+Ronnbacken,4,i,thinner or rotated lifts,93.9,160
+Ronnbacken,4,i,monitoring,30.1,160
+Ronnbacken,4,i,overhead,22.0,160
+Ronnbacken,4,i,registry fee,4.0,160
+Ronnbacken,4,i,dust and metals rules,3.3,160
+Ronnbacken,4,i,"permits, one-off",7.8,160
+Ronnbacken,4,t,rover or dozer passes,201.4,160
+Ronnbacken,4,t,thinner or rotated lifts,0.0,160
+Ronnbacken,4,t,monitoring,231.7,160
+Ronnbacken,4,t,overhead,36.9,160
+Ronnbacken,4,t,registry fee,4.0,160
+Ronnbacken,4,t,dust and metals rules,25.5,160
+Ronnbacken,4,t,"permits, one-off",60.3,160
+Ronnbacken,4,w,rover or dozer passes,20.8,160
+Ronnbacken,4,w,thinner or rotated lifts,74.8,160
+Ronnbacken,4,w,monitoring,24.0,160
+Ronnbacken,4,w,overhead,17.6,160
+Ronnbacken,4,w,registry fee,4.0,160
+Ronnbacken,4,w,dust and metals rules,2.6,160
+Ronnbacken,4,w,"permits, one-off",6.2,160
+Ronnbacken,4,w2,rover or dozer passes,20.8,160
+Ronnbacken,4,w2,thinner or rotated lifts,74.8,160
+Ronnbacken,4,w2,monitoring,24.0,160
+Ronnbacken,4,w2,overhead,17.6,160
+Ronnbacken,4,w2,registry fee,4.0,160
+Ronnbacken,4,w2,dust and metals rules,2.6,160
+Ronnbacken,4,w2,more tailings area,429.5,160
+Ronnbacken,4,w2,"permits, one-off",6.2,160

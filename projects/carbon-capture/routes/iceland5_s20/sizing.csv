@@ -12,7 +12,7 @@ Iceland,C,"vacuum pumps, kWh per t",80.9
 Iceland,C,"solution pumps, kWh per t",37.4
 Iceland,C,"all power, kWh per t",721
 Iceland,C,"wet surface, m2 per t/y",215
-Iceland,C,"iceland4_s20 wet surface in warm air, m2 per t/y",59.1
+Iceland,C,"iceland4_s20 wet surface in warm air, m2 per t/y",78.5
 Iceland,C,"unit size, Mt/y",0.17
 Iceland,C,"heat use, MW",1000
 Iceland,C,"station condenser heat, MW",1280
@@ -40,7 +40,7 @@ Iceland,D,"vacuum pumps, kWh per t",284
 Iceland,D,"solution pumps, kWh per t",29
 Iceland,D,"all power, kWh per t",888
 Iceland,D,"wet surface, m2 per t/y",139
-Iceland,D,"iceland4_s20 wet surface in warm air, m2 per t/y",59.1
+Iceland,D,"iceland4_s20 wet surface in warm air, m2 per t/y",78.5
 Iceland,D,"unit size, Mt/y",0.286
 Iceland,D,"heat use, MW",640
 Iceland,D,"station condenser heat, MW",1280
@@ -68,7 +68,7 @@ Kenya,C,"vacuum pumps, kWh per t",95.8
 Kenya,C,"solution pumps, kWh per t",45.3
 Kenya,C,"all power, kWh per t",872
 Kenya,C,"wet surface, m2 per t/y",275
-Kenya,C,"iceland4_s20 wet surface in warm air, m2 per t/y",59.1
+Kenya,C,"iceland4_s20 wet surface in warm air, m2 per t/y",78.5
 Kenya,C,"unit size, Mt/y",0.22
 Kenya,C,"heat use, MW",1920
 Kenya,C,"station condenser heat, MW",1630
@@ -96,7 +96,7 @@ Kenya,D,"vacuum pumps, kWh per t",355
 Kenya,D,"solution pumps, kWh per t",38.8
 Kenya,D,"all power, kWh per t",1130
 Kenya,D,"wet surface, m2 per t/y",214
-Kenya,D,"iceland4_s20 wet surface in warm air, m2 per t/y",59.1
+Kenya,D,"iceland4_s20 wet surface in warm air, m2 per t/y",78.5
 Kenya,D,"unit size, Mt/y",0.176
 Kenya,D,"heat use, MW",813
 Kenya,D,"station condenser heat, MW",1630

@@ -134,7 +134,7 @@ def main():
     for k_, r in R.items():
         p = r["w"]["p"]; s, d = k_; ts, f = DES[k_]
         for a, b in (("air temperature, C", TAIR[d][s]), ("boiling temperature, C", ts), ("approach to equilibrium", f), ("carbonate converted, rich, %", 100 * p["xr"]), ("CO2 carried, kg per m3", 1000 / p["sol"]), ("solution, m3 per t", p["sol"]), ("steam, mol per mol", p["ratio"]),
-                     ("heat, MWh per t", p["heat"]), ("steam volume, million m3 per t", p["vap"] / 1e6), ("vacuum pumps, kWh per t", p["vac"]), ("solution pumps, kWh per t", p["pump"]), ("all power, kWh per t", r["w"]["el"]), ("wet surface, m2 per t/y", p["surf"]), ("iceland4_s20 wet surface in warm air, m2 per t/y", REFSURF),
+                     ("heat, MWh per t", p["heat"]), ("steam volume, million m3 per t", p["vap"] / 1e6), ("vacuum pumps, kWh per t", p["vac"]), ("solution pumps, kWh per t", p["pump"]), ("all power, kWh per t", r["w"]["el"]), ("wet surface, m2 per t/y", p["surf"]), ("iceland4_s20 wet surface in warm air, m2 per t/y", REFSURF * ns["DEPL"]),
                      ("unit size, Mt/y", r["c"]["size"]), ("heat use, MW", p["heat"] * r["c"]["size"] * 1e6 / 8766), ("station condenser heat, MW", HOSTMW[s]), ("most the station's whole condenser heat could drive, Mt/y", HOSTMW[s] * 8766 / p["heat"] / 1e6),
                      ("steam recompression instead (8 K lift, 70 %), kWh per t", p["ratio"] * LV * 8 / (ts + 273.15) / .7 / .04401 / 3.6e3)) + tuple(("equipment at maturity, $ per t/y: " + a, b) for a, b in r["w"]["eq"].items()):
             sz.append([s, d, a, sig(b)])

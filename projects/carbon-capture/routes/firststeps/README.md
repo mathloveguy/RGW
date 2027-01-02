@@ -1,6 +1,6 @@
 # First steps: what to find out before anything else
 
-**Needs re-verification:** rewritten after a red team changed the underlying notes. AI desk work, 2 January 2027. Nothing built or measured, no expert review, nobody contacted.
+**Needs re-verification:** rewritten after further checks changed the underlying notes. AI desk work, 2 January 2027. Nothing built or measured, no expert review, nobody contacted.
 
 ## The target
 
@@ -8,64 +8,59 @@ The study asks what it costs to take a tonne of carbon dioxide (CO2) out of ordi
 
 ## Where the closest cases stand
 
-- **Mine waste at the unbuilt Dumont nickel mine, Quebec:** thin layers of waste, turned over, take up CO2. **It misses on every carried reading: $267-355 a tonne against $202** at an assumed 2 % brucite, a reactive magnesium mineral ([note](../newmine_s20/README.md)). An earlier version of this page gave thresholds for a partial pass; that has been withdrawn. The gain from thin layers had come from a source that needs about twice the tailings area, which the design did not pay for.
-- **A capture machine in Iceland:** $242 against $184 ([note](../iceland4_s20/README.md)). No pilot of this kind of solvent on ordinary air and no loss per tonne was found.
+- **A capture machine in Iceland, the closest case in the study:** $248 a tonne (27.0 %) against a target of $184 ([sixth design](../iceland6_s20/README.md)). A solvent (potassium glycinate) catches CO2 from air; geothermal heat releases it; it is stored in rock. Nobody was found to have piloted it on ordinary air.
+- **Turning mine waste so that it takes up CO2:** far off. The unbuilt Dumont mine in Quebec is at **$523-835 against $202** ([note](../newmine_s20/README.md)). Air reaches each hectare of waste too slowly, and richer rock does not change that. Earlier versions of this page gave thresholds (2.41 %, then 3.2-3.8 % of the mineral brucite) for a mine pass; they are withdrawn.
 
-## The first five steps
+## First steps
 
 Ordered by judgment: what decides most for the effort. [All steps](steps.csv). The study contacts nobody; approaching anyone is up to the owner.
 
-**1. Find Dumont's brucite content.** This is the one cheap measurement that can rule the case out. It cannot rule it in. No page opened gives a deposit average; the owners hold mineral scans, or pilot-plant tailings can be assayed.
+**1. Bench-test the Iceland solvent on real air:** kilograms of solvent lost, and heat needed, per tonne of CO2. These are judged at 5 kg and 4.0 MWh, and neither has been measured this way. The $223, $185, $182, $262 and $263 below are reruns of the note's script with values fixed, made for this page and unchecked.
 
-- **Below about 2.8 %:** no case at the carried turning gains (3.2 and 7.9 tonnes of CO2 a hectare a year) reaches $202 ([thresholds](../newmine_s20/checks.csv)).
-- **Above about 3.2 % (reacting April to October) or 3.8 % (May to October):** the model falls below $202 on the shares of reacting brucite that sources state, 40-55 %. These edges are optimistic: the model lets the thin-layer gain grow with brucite, which nobody has tested.
-- On this study's pessimistic share of a quarter, the edge is about 5 % in the shorter season, and none up to 10 % in the longer.
-- One sample suggests 3-10 % by this study's own arithmetic. That is not a deposit average and settles nothing.
+- If the test shows exactly those central values, the cost is still **$223**.
+- At 1 kg and 2 MWh it is $193, or $190 with the design chosen again. A miss.
+- With the design held, **no loss and heat reach $184**: even no loss and 1.44 MWh, the chemical minimum taken from a related solvent, give $185.
+- With the design chosen again, it would take about **1 kg and 1.5 MWh** ($182). That heat is barely above the minimum and far below the carried range (2.86-8.57), so there is no realistic reason to expect it.
+- A worse result than the central values only raises the cost.
 
-**2. Test what thin layers gain on the same area,** in field cells with Dumont material at Dumont's deposition rate. This carries most of the tonnes, and no field test of it was found.
+So the test cannot be expected to pass the design. It decides how far off it is, for less effort than anything larger. Also record how much of the air's CO2 the used solvent takes: the design assumes 47 %, from a fresh related solvent.
 
-- The model uses 11,000 tonnes a year (scaled to Mount Keith's tonnage). At 2 % brucite, $202 needs about **15,600-18,300** in the shorter season and **18,300-23,000** in the longer, on the stated shares ([same-area model](../minerals/deposition/README.md)).
-- At the model's figure, thin layers without turning cost $274-322: a miss.
-- A gain measured on a doubled area does not count unless that area is paid for: with it, Dumont costs $708-943.
+**2. Ask the station and well operators what they can supply.** The $248 already assumes all of this; failure only raises it.
 
-**3. Keep those cells through two winters** and measure how much uptake happens in frozen months. No page measures it.
+| Must hold | If not |
+|---|---|
+| District heating takes the returned heat all year | $262 with none returned |
+| Wells take CO2-laden water at 35 bar for ten years | $255 at the 22 bar or so a draft permit shows |
+| A well takes up to 132 kg/s, typically 46 | $263 if 46 is the best |
+| New injection permits | only 15,000 tonnes a year of today's draft is open; such a unit costs about $404 ([fourth design](../iceland4_s20/README.md)) |
+| A station gives its tower air and sells steam | no plant |
 
-- At 2 % brucite both seasons miss: $267-311 and $304-355.
-- The season matters between about 2.8 and 3.8 % brucite. If only 45 % of the year reacts, even 2 % figures rise to about $338 or more.
+**3. Test how much solvent blows off as droplets.** The design needs the drift eliminator grade measured on another pilot, with a different solvent. With an ordinary cooling-tower eliminator the cost would be about $429 (fourth design).
 
-Turning gain is measured in the same cells but decides less now: at 2 % brucite it would take 18-25 tonnes a hectare a year, far above what small test cells support (3.2-7.9). Notes assume $3 million for a field test; none prices these cells or an assay.
+**4. Only if step 1 comes out far better than expected, pilot the machine** through two winters: loss, heat, capture share, droplets, yearly output. Assumed cost: $100 million. Allowing a capture share up to 0.745, which no page shows for this solvent at working strength, would still leave $235.
 
-**4. Bench-test the Iceland solvent on real air:** kilograms lost and heat needed per tonne. It can close the case, but not pass it alone.
+## The mine steps belong at the bottom
 
-| Change to the Iceland design, from the [note](../iceland4_s20/README.md) | Cost (target $184) |
+What matters there is the **extra uptake on turned against untouched waste**, in tonnes of CO2 a hectare a year, at about 20 turns. The figures below are reruns of the notes' scripts for this page, unchecked, with the modeled thin-layer gain left in.
+
+| | Extra uptake needed |
 |---|---:|
-| As carried (loss 5 kg and heat 4.0 MWh central) | $242 |
-| Solvent loss 1 kg | $217 |
-| Heat 2 MWh | $211 |
-| Both | $186 |
-| Half-price release plant, 0.5 Mt a year, no fee to the host | $213 |
-| After 10,000 plants instead of 100 | $208 |
+| Dumont ($202), April-October season | 32-35 |
+| Dumont, May-October season | 38-41 |
+| Mount Keith, Australia ($121), at its measured 2.5 % brucite | 23-28 |
+| Mount Keith, on readings with less brucite | up to 52 |
 
-Even the best row is short. Loss of 1 kg is judged optimistic, and 2 MWh lies below the carried range (2.86-8.57). The test would have to find both, and something else would still have to improve; the note shows no tested combination that reaches $184.
+Measured so far in one company's small test cells: 3.2 (whole test) to 7.9 (weekly phase). Their yearly rate, 21, took about weekly turning, and weekly turning at Dumont still costs $253 ([note](../mineral_s20/README.md)). Midlothian in Ontario, with 5.6 % brucite in drill core, is at $461-701 and needs 32-39 ([note](../newmine2_s20/README.md)).
 
-**5. Only if step 4 comes out far better than expected, pilot the Iceland machine** for two winters: loss, droplets carried off, heat and output. With an ordinary droplet eliminator the cost would be $429. Assumed cost: $100 million.
+No cheap measurement is expected to bring a mine case to the target. One request costs little: the per-hectare data of a company that churned waste at Mount Keith, whose published claims do not fit together ([note](../sites2_s20/README.md)). Paired field plots through winters (a field test is assumed at $3 million) come last.
 
 ## What not to do first
 
-- **The Iceland pilot before the bench test.**
-- **District heat, wells, permits.** Needed, but none closes the gap. Only 15,000 tonnes a year of the Hellisheidi draft permit is open; a unit that size costs $404.
-- **Anything at Mount Keith, Australia.** The design there costs $248-362 against $121; even the highest turning gain tried gives $148 as a retrofit ([note](../newmine_s20/README.md)).
-- **Kenya:** $313 against $180.
+- **A large pilot before the bench test.**
+- **Brucite assays.** More brucite does not bring the mines to the target.
+- **Kenya:** the Iceland design there costs $312 against $180.
 - **Fermentation CO2.** Texas, about $77 against $123 for a planned, unpermitted 0.35 Mt a year ([note](../biogenic_s20/README.md)). Plants took that CO2 from the air, so it is outside the subject and not a pass. Whether it counts is the owner's decision.
 
-## If every step comes out well
+## Independent check
 
-That would still be a model result. Dumont is not built, and counting the road there it misses ($443-598 as carried). Iceland's expected cost still has no tested route to the target.
-
-## Independent check (2 January 2027, second AI session, after the source audits)
-
-**This covers an earlier version, not the text above, which needs re-verification.**
-
-**Verified:** every figure against the notes' current tables. The Dumont edges, the Mount Keith gain and all Iceland reruns were reproduced with scratch copies of the current scripts.
-
-**Changed:** 2.41 % is shown as an edge with no margin, and what it depends on is stated; winter edges added; the 1 % range now covers only stated shares; Mount Keith moved from 20 to about 21 tonnes and to the revised $179-256. Order kept: brucite is one request and moves the verdict most; winter and turning share the same plots; the Iceland test can end its case but hardly pass it.
+Earlier checks covered earlier versions of this page. This version has not been checked.

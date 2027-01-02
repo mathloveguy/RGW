@@ -2,7 +2,7 @@
 
 AI model results from desk work, 2 January 2027. Nothing was measured, nobody was contacted, no expert has reviewed this. **A paper case.**
 
-**It misses. Resting on derived [D] and assumed [A] inputs, the best version costs $314 a net tonne expected in the stable state in Iceland (34.1 % of today's $919; target $184) and $1,020 in the Kenyan Rift (114 % of $898; target $180).** The amino-acid design it was meant to beat ([iceland4_s20](../iceland4_s20/README.md)) stands at $242 and $313. Steam rules out the design as first assigned; in the better variant, steam-handling plant and extra wet surface both keep it above target.
+**It misses. Resting on derived [D] and assumed [A] inputs, the best version costs $314 a net tonne expected in the stable state in Iceland (34.1 % of today's $919; target $184) and $1,020 in the Kenyan Rift (114 % of $898; target $180).** The amino-acid design it was meant to beat ([iceland4_s20](../iceland4_s20/README.md)) stands at $253 and $324; the closest machine is its optimised form, [iceland6_s20](../iceland6_s20/README.md), at $248 (27.0 %). Steam rules out the design as first assigned; in the better variant, steam-handling plant and extra wet surface both keep it above target.
 
 An enzyme may make potassium carbonate nearly as fast as an amino acid (a patent's figure). But carbonate loaded from air holds so little CO2 pressure that boiling it out at 50 °C takes at least 50 to 110 molecules of steam for each CO2.
 
@@ -32,7 +32,7 @@ Both use 20 % potassium carbonate with carbonic anhydrase fixed on the packing, 
 
 A [patent](https://patents.google.com/patent/US8871008B2/en) gives CO2 uptake into plain carbonate at pH 11 as 0.06 mm/s, 1.15 with 1 g of enzyme a litre and 1.51 with 2 g; glycine without enzyme 1.63 [S]. So plain carbonate is 27 times slower than glycine, and the enzyme cuts that to 1.4. The patent states no apparatus, gas strength, temperature or loading for these figures, uses 0.5 M carbonate against 1.7 M here, and its pH series falls to 0.32. At a lower enzyme dose, DOE tests found carbonate 4-9 times slower than fresh MEA [S, [report](https://www.osti.gov/servlets/purl/1083750), PDF page 80].
 
-At 45 % capture, D needs 139 m2 of wet surface per yearly tonne against 59 for the amino acid [D]. Without the enzyme (c) is $1,970.
+At 45 % capture, D needs 139 m2 of wet surface per yearly tonne against 79 for the amino acid [D]; both count the fall in driving force as the air is depleted (here through the log-mean difference). Without the enzyme (c) is $1,970.
 
 ## 2. Capacity: 3 kg of CO2 per cubic metre
 
@@ -61,12 +61,12 @@ Free enzyme lost 15 % in six months at 40 °C; fixing it gave up to three times 
 
 | Line | Allowed | iceland4, Iceland | D, Iceland | iceland4, Kenya | D, Kenya |
 |---|---:|---:|---:|---:|---:|
-| Equipment and upkeep | 73 | 100 | 124 | 108 | 250 |
-| Sorbent, enzyme, packing | 26 | 39 | 69 | 36 | 124 |
-| Electricity | 15 | 21 | 54 | 60 | 274 |
+| Equipment and upkeep | 73 | 105 | 124 | 113 | 250 |
+| Sorbent, enzyme, packing | 26 | 43 | 69 | 39 | 124 |
+| Electricity | 15 | 22 | 54 | 63 | 274 |
 | Heat | 22 | 34 | 17 | 50 | 298 |
 | Staff, storage, monitoring | 48 | 48 | 50 | 59 | 78 |
-| **Total** | **184** | **242** | **314** | **313** | **1,020** |
+| **Total** | **184** | **253** | **314** | **324** | **1,020** |
 
 In Iceland only heat falls. Enzyme and extra packing cost more than the amino acid saved.
 
@@ -82,7 +82,7 @@ Enzyme on packing holding 1.15 mm/s for 1.5 years outdoors; a vacuum column pass
 
 ## Limits
 
-The equilibrium point was read off a log chart and carried to 5-25 °C with one heat value; a 20-25 % error moves (c) by $2. Column size, turbine loss, pump prices and temperatures are assumed. Condenser prices come from [NETL](https://www.netl.doe.gov/projects/files/CostandPerformanceBaselineforFossilEnergyPlantsVolume1aBitCoalPCandNaturalGastoElectRev3_070615.pdf) [D on S].
+The equilibrium point was read off a log chart and carried to 5-25 °C with one heat value; a 20-25 % error moves (c) by $2. Column size, turbine loss, pump prices and temperatures are assumed. Fan power is scaled with surface from the uncorrected 59 m2, which if anything overstates it (with no scaling, Iceland D is $299). Condenser prices come from [NETL](https://www.netl.doe.gov/projects/files/CostandPerformanceBaselineforFossilEnergyPlantsVolume1aBitCoalPCandNaturalGastoElectRev3_070615.pdf) [D on S].
 
 **Changed after the first result** (D $295 and $968; C $1,410 and $3,720): a scaling error had made the vacuum pumps almost free. Corrected, D rose to $306 and $981. Tests were added. Nothing was eased. The red-team corrections below came later.
 

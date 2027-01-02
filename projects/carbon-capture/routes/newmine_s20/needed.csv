@@ -1,17 +1,17 @@
 site,reading,factor_on_both_uptake_draws,net_t_per_yr_at_pass
-Dumont,"share 0.50, 7.9 t",1.32,14370
-Dumont,"share 0.40, 7.9 t",1.32,14370
-Dumont,"share 0.40, 3.2 t",1.54,14370
-Dumont,"share 0.25 derived, 3.2 t",1.58,14370
-Baptiste,"share 0.50, 7.9 t",1.67,15330
-Baptiste,"share 0.40, 7.9 t",1.73,15330
-Baptiste,"share 0.40, 3.2 t",1.91,15330
-Baptiste,"share 0.25 derived, 3.2 t",2.50,15330
-Crawford,"share 0.50, 7.9 t",3.19,15844
-Crawford,"share 0.40, 7.9 t",3.19,15844
-Crawford,"share 0.40, 3.2 t",3.70,15844
-Crawford,"share 0.25 derived, 3.2 t",3.85,15844
-Turnagain,"share 0.50, 7.9 t",2.87,14392
-Turnagain,"share 0.40, 7.9 t",2.87,14392
-Turnagain,"share 0.40, 3.2 t",3.35,14392
-Turnagain,"share 0.25 derived, 3.2 t",3.44,14392
+Dumont,"share 0.50, 7.9 t",2.57,14370
+Dumont,"share 0.40, 7.9 t",2.57,14370
+Dumont,"share 0.40, 3.2 t",3.55,14370
+Dumont,"share 0.25 derived, 3.2 t",3.55,14370
+Baptiste,"share 0.50, 7.9 t",5.10,15330
+Baptiste,"share 0.40, 7.9 t",5.10,15330
+Baptiste,"share 0.40, 3.2 t",7.05,15330
+Baptiste,"share 0.25 derived, 3.2 t",7.05,15330
+Crawford,"share 0.50, 7.9 t",6.40,15844
+Crawford,"share 0.40, 7.9 t",6.40,15844
+Crawford,"share 0.40, 3.2 t",8.00,14325
+Crawford,"share 0.25 derived, 3.2 t",8.00,14325
+Turnagain,"share 0.50, 7.9 t",5.58,14392
+Turnagain,"share 0.40, 7.9 t",5.58,14392
+Turnagain,"share 0.40, 3.2 t",7.71,14392
+Turnagain,"share 0.25 derived, 3.2 t",7.71,14392

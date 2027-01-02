@@ -1,15 +1,15 @@
 place,step_cumulative,steady_works,steady_expected,ratio,change
-Iceland,iceland3_s20 reproduced,156,264,0.287,
-Iceland,+ G glycinate,158,273,0.297,9.26
-Iceland,+ O spared machines (no spare cells),162,273,0.297,-0.149
-Iceland,+ H heat returned (Iceland) / brine first (Kenya),156,261,0.284,-12.5
-Iceland,"+ W 35 bar, wells priced one by one",153,251,0.273,-9.53
-Iceland,+ P technology pilot (no selection in (c) since the red team),153,251,0.273,0
-Iceland,"+ S 0.34 or 0.32 Mt, part on outdoor air",147,242,0.263,-9.47
-Kenya,iceland3_s20 reproduced,191,321,0.358,
-Kenya,+ G glycinate,197,335,0.373,13.7
-Kenya,+ O spared machines (no spare cells),201,335,0.373,0.202
-Kenya,+ H heat returned (Iceland) / brine first (Kenya),186,317,0.353,-18.1
-Kenya,"+ W 35 bar, wells priced one by one",191,313,0.348,-4.41
-Kenya,+ P technology pilot (no selection in (c) since the red team),191,313,0.348,0
-Kenya,"+ S 0.34 or 0.32 Mt, part on outdoor air",194,313,0.349,0.463
+Iceland,iceland3_s20 reproduced,161,272,0.296,
+Iceland,+ G glycinate,164,281,0.306,9.02
+Iceland,+ O spared machines (no spare cells),168,281,0.306,-0.522
+Iceland,+ H heat returned (Iceland) / brine first (Kenya),161,268,0.292,-12.5
+Iceland,"+ W 35 bar, wells priced one by one",159,259,0.282,-9.64
+Iceland,+ P technology pilot (no selection in (c) since the red team),159,259,0.282,0
+Iceland,"+ S 0.34 or 0.32 Mt, part on outdoor air",154,253,0.275,-6.23
+Kenya,iceland3_s20 reproduced,199,333,0.371,
+Kenya,+ G glycinate,204,346,0.386,13.4
+Kenya,+ O spared machines (no spare cells),208,346,0.385,-0.204
+Kenya,+ H heat returned (Iceland) / brine first (Kenya),194,328,0.365,-18.2
+Kenya,"+ W 35 bar, wells priced one by one",198,323,0.36,-4.51
+Kenya,+ P technology pilot (no selection in (c) since the red team),198,323,0.36,0
+Kenya,"+ S 0.34 or 0.32 Mt, part on outdoor air",201,324,0.36,0.359

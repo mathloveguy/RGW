@@ -29,10 +29,23 @@ WATER = {"Iceland": 61 * 21 / BAR, "Kenya": 1.5 * 61 * 21 / BAR}          # t wa
 CPLUS = 8.314 * 300 * math.log(BAR / 21) / .044 / 3600 / .72              # extra compression, kWh/t
 rng = random.Random(B["SEED"] + 4); Z = [tuple(rng.random() for _ in range(15)) for _ in range(N)]
 inv = {k: T(v) for k, v in NEW.items()}; STEPS = "GOHWMPSE"; DESIGN = {"Iceland": "GOHWPS", "Kenya": "GOHWPS"}      # checker: meters (M) and station power (E) taken out; they are tests
-AUTHOR = dict(steps=STEPS, spare=None, sg=1.2, gate=True, clogcut=True)          # the author's published design
+AUTHOR = dict(steps=STEPS, spare=None, sg=1.2, gate=True, clogcut=True, depl=1.)          # the author's published design
 BUS = {"Iceland": (22., 35., 58.), "Kenya": (60., 73., 100.)}; WIRE = 9.; TOWER = {"Iceland": .17, "Kenya": .22}
 
-def sim(site, steps="", draws=N, first=False, works=False, ov=None, size=None, n=STABLE, gate=False, clogcut=False, spare=0., spared_on=True, rel=1., cold=None, close=None, sg=9., misread=MISREAD):
+# the wet surface comes from an uptake per square metre at the CO2 content of the incoming air; on the way through the air is depleted, so the
+# average driving force is lower by y/ln(1/(1-y)). Added by the checker: more surface, packing, solvent on it, depth, fan energy and fan capital.
+DEPL = math.log(1 / (1 - B["TAKE"])) / B["TAKE"]
+RHO = 1.18 * B["CO2_KG"]; FIXPA = 61 * 3.6e6 * .70 * .745 * RHO / 1000 - 7 * 9.7; FANCAP = .25     # Pa outside the packing [D on S, Keith 2018]; fans' share of shell price [A]
+DP_OUT = B["pdrop"] * (1 + FAN / B["KWH"]["fans"])
+def depletion(os_, cold, depl):
+    """extra fan kWh per t and extra shell $ per t/y from packing that is deeper by the factor depl (same face area and speed)"""
+    kwh = capital = 0.
+    for w, dp0, c in ((1 - os_, B["pdrop"], 1.), (os_, DP_OUT, cold)):
+        d0 = B["fill"] * (1 + AREA) * c * B["TAKE"] * 1.4 * RHO * B["YR"] * .9 / 1000 / 210     # depth, m: 210 m2/m3 [S], 1.4 m/s [A]
+        extra = min(dp0 - FIXPA, 9.7 * d0) * (depl - 1)
+        kwh += w * extra / (RHO * B["TAKE"]) * 1000 / .65 / 3.6e6; capital += w * 192 * .5 / B["TAKE"] * FANCAP * extra / dp0
+    return kwh, capital
+def sim(site, steps="", draws=N, first=False, works=False, ov=None, size=None, n=STABLE, gate=False, clogcut=False, depl=DEPL, spare=0., spared_on=True, rel=1., cold=None, close=None, sg=9., misread=MISREAD):
     # checker: no spare cells sized from a pilot, and no choosing of fields (figure (c) is for an average site); sg=1.2, spare=None restore them
     ov = dict(ov or {})
     if "G" in steps and "heat" not in ov: ov["heat"] = GLY_HEAT
@@ -80,9 +93,9 @@ def sim(site, steps="", draws=N, first=False, works=False, ov=None, size=None, n
         fac = ns["FAC"][1] if mid else (1. if x[0] < ns["P_NOFAC"] else ns["inv"]["fac"]((x[0] - ns["P_NOFAC"]) / (1 - ns["P_NOFAC"])))
         learn = overp(P("price")) if first else (1 - d["lr"]) ** math.log2(n) * (1. if mid else d["price"])
         dutyf = .5 + .5 * (heat / 2.8) ** .65 if steps else 1.
-        cp = (cells * (TD["packed cells"] + B["fill"] * (fillf * wet - 1)) * (sitef) + (TD["release"] * rel * dutyf + TD["compressor"] * (DEARER if "W" in steps else 1.)) * spared * x35 + TD["heat link"] * x35 * sitef
+        cp = (cells * (TD["packed cells"] + depletion(os_, cold or COLD[site], depl)[1] + B["fill"] * (fillf * wet * depl - 1)) * (sitef) + (TD["release"] * rel * dutyf + TD["compressor"] * (DEARER if "W" in steps else 1.)) * spared * x35 + TD["heat link"] * x35 * sitef
               + (EXCH if "H" in steps and site == "Iceland" else 0.) + recl + (WIRE if "E" in steps else 0.)) * fac * learn
-        K = (cp + sfill + TD["air duct"] * (1 - os_) + (ns["PIPES"][1] if mid else ns["inv"]["pipes"](x[1])) + (FIELD_TEST / size / 1e6 if "P" in steps and sg < 9 else 0.)) * loc
+        K = (cp + sfill * (.5 + .5 * depl) + TD["air duct"] * (1 - os_) + (ns["PIPES"][1] if mid else ns["inv"]["pipes"](x[1])) + (FIELD_TEST / size / 1e6 if "P" in steps and sg < 9 else 0.)) * loc
         # --- heat
         cost_q = heat * d["pheat"]
         if "H" in steps:
@@ -94,8 +107,8 @@ def sim(site, steps="", draws=N, first=False, works=False, ov=None, size=None, n
             wells = WATER[site] * 1e6 / B["YR"] / v["well_kgs"] * 1e3 * 1.5                                     # wells per Mt/y of CO2, half in reserve
             stoK = wells * v["well_musd"] * (1.3 if site == "Kenya" else 1.) * (ANN + .03) * sitef; sto_u = v["field"]
         else: stoK, sto_u = 0., d["sto"] * sitef
-        el = d["el"] + (CPLUS if "W" in steps else 0.) + FAN * os_; cred = 0. if mid else (v["credit"] if "M" in steps else d["credit"])
-        L = [K * ANN + stoK * 0, d["om"] * K * half, d["staff"] * x70 * half, u * half * kg * usd + B["fill"] * fillf * wet * cells / d["life"] * half, u * half * el / 1000 * d["pel"], u * half * cost_q,
+        el = d["el"] + (CPLUS if "W" in steps else 0.) + FAN * os_ + depletion(os_, cold or COLD[site], depl)[0] * d["el"] / B["el_mid"]; cred = 0. if mid else (v["credit"] if "M" in steps else d["credit"])
+        L = [K * ANN + stoK * 0, d["om"] * K * half, d["staff"] * x70 * half, u * half * kg * usd + B["fill"] * fillf * wet * depl * cells / d["life"] * half, u * half * el / 1000 * d["pel"], u * half * cost_q,
              stoK + u * half * (sto_u + (d["clog"] if clog else 0.)), u * half * (d["mrv"] + d["hostfee"] + (METER if "M" in steps else 0.))]
         net = u * half * (1 - .05 - el / 1000 * d["carbon"] - heat * .005) * (1 - cred)
         if first and q[-3] < 1 - (1 - .40) * (1 - .15): L = [L[0]] + [0.] * 7; net = 0.
@@ -130,7 +143,7 @@ def main():
         ALL = DESIGN[s]
         def t(lab, r): tests.append([s, lab, sig(r["e"]), sig(r["e"] / C0[s], 3)])
         k = lambda **a: sim(s, a.pop("steps", ALL), M, **a)
-        t("design (first 50,000 draws)", k()); t("with the pilot gate (carried before the red team)", k(gate=True, clogcut=True)); t("with the pilot gate and no misread pilots", sim(s, ALL, M, gate=True, ov=dict(q_gate=Q_GATE), misread=0.)); t("clogging also cuts output 5 % (as before the red team)", k(clogcut=True))
+        t("design (first 50,000 draws)", k()); t("with the pilot gate (carried before the red team)", k(gate=True, clogcut=True, depl=1.)); t("surface as if the air kept all its CO2 (as before the packing correction)", k(depl=1.)); t("with the pilot gate and no misread pilots", sim(s, ALL, M, gate=True, ov=dict(q_gate=Q_GATE), misread=0.)); t("clogging also cuts output 5 % (as before the red team)", k(clogcut=True))
         t("the author's published design", k(**AUTHOR))
         t("add back meters", k(steps=ALL + "M")); t("add back station power", k(steps=ALL + "E")); t("add back choosing fields (site factor 1.2, test cost paid)", k(sg=1.2))
         t("spare cells sized by the pilot and fields chosen", k(spare=None, sg=1.2, gate=True))

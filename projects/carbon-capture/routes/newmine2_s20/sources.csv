@@ -1,0 +1,26 @@
+key,source,what_was_taken,status
+newmine_s20,../newmine_s20/README.md,designed-in plan and functions; reacted shares; gains; winters,repository note read
+mineral_s20,../mineral_s20/README.md,risks and loop (through newmine_s20),repository note read
+tailings_rebuild,../replication/tailings/README.md,thin-layer gain is a model for deposition falling from 50 to 25 cm a year; no field test,repository note read
+deposition,../minerals/deposition/README.md,"Crawford 1.61 % brucite in reserves; 2,300 ha; capital about 7.7 USD per m2",repository note read
+common_c0,../baseline_t3/common_c0.csv,"machine cost: Quebec 1,010 (used for Ontario); Norway 799 (used for Sweden)",repository file (through newmine_s20 and earlier notes)
+cnc_2026_02,https://www.newswire.ca/en/releases/archive/February2026/26/c1428.html,Midlothian brucite average 5.6 %; QEMSCAN on 177 samples from 14 of 22 holes; 590 Mt inferred,opened
+cnc_2023_07,https://www.newswire.ca/news-releases/canada-nickel-announces-latest-drill-results-at-midlothian-property-confirming-significant-discovery-812222783.html,"7.2 % is six 1.5 m core intervals of one hole, 0.58 to 11.8 %; linked to slurry carbonation",opened
+cnc_2025_12,https://www.newswire.ca/en/releases/archive/December2025/18/c5993.html,resource; dunite domains; 120 kt a day used only as a pit assumption; no study,opened
+crawford_tailings,https://www.resource-capital.ch/en/news/view/canada-nickel-demonstrates-carbon-sequestration-potential-of-tailings-from-the-crawford-nickel-sulphide-project/,Crawford brucite 1.9 % (999 QEMSCAN); column test of test-programme tailings,opened
+crawford_ipt,https://www.resource-capital.ch/en/news/view/canada-nickel-identifies-new-method-for-accelerated-co2-capture/,slurry carbonation with a concentrated CO2 source: both lab samples reached or passed full brucite carbonation; no share left for air is given,opened
+awaruite_flotation,https://www.mdpi.com/2075-163X/13/9/1147,Baptiste ore floated at pH 4.5; authors consider near-complete brucite dissolution very likely (their estimate),opened
+timmins_climate,https://www.climate-zone.com/climate/ca/timmins,"monthly means 1991-2020: November to March below 0 C, April 0",opened
+hemavan_climate,https://www.weather-atlas.com/en/sweden/hemavan-climate,"monthly highs and lows: November to April mean below 0 C, October about -1.6",opened
+ronnback_pea,https://www.bluelakemineral.com/media/209097/bluelake_ronnbaecken_pea_final_2022.pdf,30 Mt a year from a search excerpt,page too large for the page tool
+ronnback_lca,https://news.bequoted.com/newsroom/bluelake-mineral/pressreleases/bluelake-mineral-announces-results-from-life-cycle-assessmen-29542/,tailings called favourable for carbonation; no mineral named,opened
+midlothian_tr,https://wp-canadanickel-2025.s3.ca-central-1.amazonaws.com/media/2026/02/Caracle_CNC_Midlothian_Project_MRE-TR-Feb2_2026-Final.pdf,nothing,page too large for the page tool
+crawford_schedule,https://magazine.cim.org/en/news/2026/crawford-nickel-project-clears-federal-review-en/,federal approval 2026; decision 2027; production 2029,search excerpt only
+midlothian_cmj,https://www.canadianminingjournal.com/?p=1003763485,7.2 % against Crawford 1.9 %,opened
+refused,https://www.plantmaps.com/en/clim/f/ca/ontario/matachewan/climate-data,nothing,refused (403); not retried
+refused2,https://en.climate-data.org/europe/sweden/vaesterbottens-laen/hemavan-225925/,nothing,refused (403); not retried
+midlothian_awaruite,https://investingnews.com/canada-nickel-announces-significant-awaruite-at-midlothian-property/,awaruite reported at Midlothian,search excerpt only
+midlothian_sampling,https://www.cruxinvestor.com/posts/canada-nickels-midlothian-results-7-things-you-need-to-know,177 samples of the first 14 of 22 holes; the company release itself gives one sample in twenty,opened; the sampling rate from a search excerpt
+deposition_supply,https://static1.squarespace.com/static/5806b872ff7c50adea9acb25/t/5869c19137c581270a27d9c6/1483325863614/Harrison+et+al,+2013+-+Environ+Sci+Technol.pdf,Harrison 2013: at Mount Keith rates are limited by uptake of CO2 into solution; Dumont ore brucite 10-15 % assumed homogeneous,opened
+harrison_abstract,https://goldschmidtabstracts.info/2013/1262.pdf,passive mineralisation at Mount Keith is limited by the supply of CO2; maximised if burial slowed to half (model),opened
+dumont_cells_agu2014,https://studio.m-anage.com/agu/fm14/webprogram/Paper23135.html,[M] CO2 about 390 ppm at the surface to about 100 near the bottom of a Dumont waste cell; diffusion of CO2 is the limiting step,opened

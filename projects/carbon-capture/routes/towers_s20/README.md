@@ -1,5 +1,7 @@
 # Air capture on the cooling towers of steam power stations: dearer than beside geothermal wells
 
+> **Later finding (2 January 2027):** this note's script sizes the packed surface as if the air kept all its CO2; about 1.33 times more surface is needed (in the [fourth design](../iceland4_s20/README.md) this added $11 to figure (c)). It was not re-run: its figures are a few per cent too low, and its verdict, a miss, is unaffected.
+
 AI model results from desk work, 2 January 2027. Nothing was measured, nobody was contacted, no expert has reviewed this. Every design here is a paper case.
 
 **No station passes, and none is near.** Resting mostly on judged [A] inputs, the steady-state expected cost is $458 a net tonne in southwest Wyoming (53 % of today's $872), $358 at a Louisiana nuclear station (58 % of a borrowed $623) and $643 for a Korean coal station that was assumed (66 % of $969). The [geothermal design](../iceland3_s20/README.md) it copies is at 29 % in Iceland. The targets are 20 %. These figures assume bought low-carbon power; on today's grid carbon they are $806, $525 and $939 (corrected by the check at the end).

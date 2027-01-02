@@ -2,7 +2,7 @@
 
 **Notice, 1 January 2027:** the owner has replaced the $5 and $20 targets with a design at or below 3% of the current cost in each situation; that work has its [own summary page](target3/README.md). No examined design meets 3% in any situation, either expected or if it works; the best paper designs that are not research-only cost about a fifth to a half of today's cost if they work, and more in some situations.
 
-This page lists 174 notes: the 74 behind the [$5 summary](README.md), fifty-seven [added for the $20 target](#added-for-the-20-expected-cost-target), twenty-four [added for the 3% target](#added-for-the-3-of-current-cost-target), ten [added for the stable-state 20% target](#added-for-the-stable-state-20-target) and nine [added in its second round](#added-in-the-second-round-of-the-20-target-new-methods-2-january-2027). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
+This page lists 176 notes: the 74 behind the [$5 summary](README.md), fifty-seven [added for the $20 target](#added-for-the-20-expected-cost-target), twenty-four [added for the 3% target](#added-for-the-3-of-current-cost-target), ten [added for the stable-state 20% target](#added-for-the-stable-state-20-target) and eleven [added in its second round](#added-in-the-second-round-of-the-20-target-new-methods-2-january-2027). It also lists every route they cost; costs are US dollars per net tonne of CO2, defined there. Triples are documented / central / best. In the route table, rows not marked "reconciled", "rebuilt" or "pools" are first-pass figures and probably too low; the pools were costed and checked, not rebuilt blind. Key: O = Opus, S = Sonnet, two Claude models; writer/checker. A single letter means no second check.
 
 ## Index
 
@@ -189,15 +189,15 @@ Night of 31 December 2026 to 1 January 2027. The summary is the [$20 page](targe
 |---|---|---|---|
 | [stable20](stable20/README.md) | Can CO2 be captured from air for 20% of today's cost, once established? | Summary: no design meets the target on every reading of the evidence, and no capture machine meets it anywhere | O, not yet read by a second session |
 | [standing_s20](standing_s20/README.md) | Does any checked design already meet it? | 117 design-and-place cases, none on every reading, no machine; the one conditional pass it found, tilled tailings at the unbuilt Dumont mine, is since withdrawn (see the mine notes) | O/S |
-| [iceland_s20](iceland_s20/README.md) | Geothermal heat beside basalt? | Paper, amino-acid design in tower air: Iceland 19 / 30.5 / 37, Kenya 24 / 38 / 48; miss | O/S |
-| [iceland2_s20](iceland2_s20/README.md) | Can a second Icelandic design, stated in advance, do better? | Paper: 22 / 33 / 37; a worse miss | O/S |
+| [iceland_s20](iceland_s20/README.md) | Geothermal heat beside basalt? | Paper, amino-acid design in tower air: Iceland 19 / 30.5 / 37, Kenya 24 / 38 / 48; miss (a few per cent too low: packing surface understated; not re-run) | O/S |
+| [iceland2_s20](iceland2_s20/README.md) | Can a second Icelandic design, stated in advance, do better? | Paper: 22 / 33 / 37; a worse miss (a few per cent too low: packing surface understated; not re-run) | O/S |
 | [texas_s20](texas_s20/README.md) | West Texas and the Gulf coast? | Paper, Texas: 30 / 42 / 52; fails; plant capital with its upkeep is the gap | S/O |
 | [korea_s20](korea_s20/README.md) | South Korea? | Paper: machine 41 / 52 / 78, outfall slag 26 / 42 / 62; no pass | S/O |
-| [mineral_s20](mineral_s20/README.md) | Exposing rock and mine waste? | Paper, expected: Dumont retrofit $290-386 against $202, Mount Keith $248-362 against $121, at an assumed 2% brucite; no mine, built or planned, passes on any carried reading | S/O |
+| [mineral_s20](mineral_s20/README.md) | Exposing rock and mine waste? | Paper, expected: no tailings design passes; Dumont retrofit $570-909 against $202 (weekly churning there, closest of the mine designs, $253), Mount Keith $248-362 against $121; uptake is limited by CO2 supply per hectare, so no brucite content is a pass condition | S/O |
 | [sites2_s20](sites2_s20/README.md) | Do other working sites with ultramafic waste reach 20%? | None found passing among those examined, which does not show none exists; brucite unpublished for most working mines | S/O |
-| [newmine_s20](newmine_s20/README.md) | Does designing carbonation into an unbuilt nickel mine's tailings plan help? | Paper: Dumont designed in $267-355 against $202 at an assumed 2% brucite: misses on every carried reading; the earlier pass in part is withdrawn, because the thin-layer gain needed about twice the area, which the design did not pay for | S/O |
+| [newmine_s20](newmine_s20/README.md) | Does designing carbonation into an unbuilt nickel mine's tailings plan help? | Paper: Dumont designed in $523-835 against $202: misses on every carried reading, at any brucite content; the earlier pass in part and the $267-355 are withdrawn; Baptiste, Crawford, Turnagain miss as well | S/O |
 | [searock_s20](searock_s20/README.md) | Fine dunite in the sea off Norway at measured rates? | Expected 41% at 1 Mt a year even at the assumed rate, 80% on one coast; no pass; research only | O/S |
-| [evidence/verification_s20](evidence/verification_s20/README.md) | Do the campaign's cited figures match their sources? | 142 audited figures: 100 match, 4 differ, 9 other meaning, 13 not on the cited page, 16 not opened; a red team also attacked the conclusion, and it moved the closest results further from the target | S and O, a batch each |
+| [evidence/verification_s20](evidence/verification_s20/README.md) | Do the campaign's cited figures match their sources? | Five source audits: of 177 figures 129 match; a red team also attacked the conclusion, and the closest results moved further from the target | S and O |
 
 ## Added in the second round of the 20% target: new methods (2 January 2027)
 
@@ -207,15 +207,17 @@ The owner asked for completely new methods; seven AI sessions searched, one lens
 |---|---|---|---|
 | [newmethods](newmethods/README.md) | What was tried, so that nobody repeats it? | A catalogue of 66 candidates, not a cost note; [CLOSED.md](newmethods/CLOSED.md) says why the search came up empty and what would reopen it | S, not checked |
 | [biogenic_s20](biogenic_s20/README.md) | What would meet the target if plant carbon counted? | OUTSIDE the study's subject (plants took the carbon from air; no pass of the target): fermentation CO2 for a Texas store about $77 (12% of a machine) would be within if the owner widened it; Alberta pulp mill with its own well $158 and Korean pulp mill $206 outside | S/O |
-| [iceland3_s20](iceland3_s20/README.md) | A third geothermal design, part bought as Chinese goods? | Paper: expected Iceland $264 (28.7%), Kenya $321 (35.8%); miss | S/O |
+| [iceland3_s20](iceland3_s20/README.md) | A third geothermal design, part bought as Chinese goods? | Paper: expected Iceland $264 (28.7%), Kenya $321 (35.8%); miss (a few per cent too low: packing surface understated; not re-run) | S/O |
 | [limesea_s20](limesea_s20/README.md) | Lime fired with its CO2 stored, spread at sea? | Paper, research only: Quebec $635 (63%), Iceland $651 (71%), Korea $1,070 (111%); miss | O/S |
 | [asu_s20](asu_s20/README.md) | Catch the CO2 that oxygen plants already take from air? | Paper: best $377 (57%), Ningxia; miss | O/S |
 | [vented_s20](vented_s20/README.md) | Gather CO2 already separated from seawater or air and vented? | Paper: Ras Laffan $470-802 against $110; Louisiana $898 against $125; miss | O/S |
 | [brucite_sea_s20](brucite_sea_s20/README.md) | Mined brucite fed into power-station outfalls? | Paper, Korea: (b) $412 if it works, (c) $839 expected (87%); no pass anywhere tried | O/S |
-| [iceland4_s20](iceland4_s20/README.md) | A fourth geothermal design, drawn to the target budget? | Paper: expected $242 in Iceland (26.3%, target $184), Kenya $313 (34.9%); miss, still the closest machine; rests on an assumed release heat and solvent loss | O/S |
-| [towers_s20](towers_s20/README.md) | Capture on the cooling towers of steam power stations? | Paper, expected with low-carbon power: Wyoming 53%, River Bend nuclear 58%, Korea what-if 66%; no pass | S/O |
+| [iceland4_s20](iceland4_s20/README.md) | A fourth geothermal design, drawn to the target budget? | Paper: expected $253 in Iceland (27.5%, target $184), Kenya $324 (36.0%), after a packing-sizing error was found; miss; rests on an assumed release heat and solvent loss | O/S |
+| [towers_s20](towers_s20/README.md) | Capture on the cooling towers of steam power stations? | Paper, expected with low-carbon power: Wyoming 53%, River Bend nuclear 58%, Korea what-if 66%; no pass (a few per cent too low: packing surface understated; not re-run) | S/O |
 | [iceland5_s20](iceland5_s20/README.md) | Cheap carbonate with an enzyme in place of the amino acid? | Paper: expected $314 in Iceland (34.1%, target $184) and $1,020 in Kenya (114%); miss: steam rules out the first design, and in the better variant steam-handling plant and extra wet surface keep it above target | O/S |
-| [firststeps](firststeps/README.md) | What should be measured first? | A page, not a cost note: Dumont brucite content, Mount Keith plot data, an Iceland solvent bench test | S/O |
+| [iceland6_s20](iceland6_s20/README.md) | The fourth Icelandic design with its design variables re-chosen to minimise (c)? | Paper: expected $248 in Iceland (27.0%, target $184), Kenya $312 (34.8%); miss, the closest machine | O/S |
+| [newmine2_s20](newmine2_s20/README.md) | Do nickel deposits richer in brucite do better? | Paper: Midlothian, Ontario (5.6% in drill core, exploration only) $461-701 against $202; Ronnbacken, Sweden $634-1,063 against $160; neither passes | S/O |
+| [firststeps](firststeps/README.md) | What should be measured first? | A page, not a cost note: what to find out before anything else | S/O |
 
 ## All routes
 

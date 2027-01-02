@@ -1,0 +1,32 @@
+Written 2 January 2027 before iceland6_s20.py was first run.
+
+Question: iceland4_s20 stands at (c) $242 in Iceland and $313 in Kenya. No input is changed. Only design variables move, to minimise (c).
+Variables and the relation that makes each one cost something:
+ 1. Share of CO2 taken per pass, tower cells and outdoor cells apart. Gain: less air, so smaller shell, fans, duct, and more CO2 from the same tower air.
+    Cost: wet surface grows as -ln(1-y)/y, packing gets deeper, pressure drop rises. Limit 0.745, the design point of Keith 2018.
+ 2. Air speed, apart. Gain: smaller inlet area and shell. Cost: pressure drop as v^2.05. Fixed part 20 Pa at 1.4 m/s (Keith's fan energy less packing).
+    The rest of the inherited 100 Pa (tower) and 207 Pa (outdoor) is charged as packing: the reading least kind to deep packing.
+ 3. Unit size. Gain: release plant and staff. Cost: experience is held at the same total capacity built, so bigger means fewer plants before; heat returned to
+    district water stays at the amount of the old unit; pipes get longer.
+ 4. Dissolving pressure. Gain: fewer wells. Cost: compressor and work; CO2 is not an ideal gas; it turns liquid near 45 bar at 10 C.
+ 5. Cross-exchanger approach. 6. Stripper temperature: less steam against dearer steam and faster solvent breakdown. 7. Share of the stripper's steam
+    recompressed with power. 8. Spare cells. 9. Spared machines, yes or no.
+Left alone, no relation: solvent strength, circulation and loading swing, water per tonne, number of reserve wells.
+Solvent kind is not a design variable here: sarcosinate's carried heat never passed the audit that raised glycinate's. Shown as a test only.
+Guess: Iceland 225-235, Kenya 295-305. Still a miss.
+
+AFTER THE FIRST RUN (10,000 draws to search, 50,000 to judge: Iceland 242 -> 221, Kenya 313 -> 273; the guess was too high). Changed before the second run:
+ - Dissolving pressure is capped at 40 bar, not 45: CO2 is liquid at 45 bar and 10 C. Raises cost.
+ - Kenya's brine can only be cooled to 5 K above the stripper, so a hotter stripper gets less brine heat. Left out in the first run. Raises cost.
+ - Part of the inherited 100 Pa is duct, which does not fall when air goes slower through the cells. A second reading is added (Keith's pressure drop for
+   the packing, the remainder constant). Whichever reading gives the higher (c) is carried.
+ - Grid: 0.28 Mt (all on tower air at the highest share) and slower air, 0.6 and 0.7 m/s, added.
+ - A variable whose return to iceland4's value costs less than $0.50 is put back: not a gain worth claiming.
+
+AFTER THE SECOND RUN (Iceland 222, Kenya 281): nothing in the design or the relations was changed. This is the published result.
+Found on the way and left as a test, because inputs were not to be touched: iceland4_s20 sized its wet surface as if the air kept all its CO2 to the
+end of the packing. Counting what has already been taken adds about $11 to iceland4_s20 and $9-10 to this design.
+
+AFTER THE CHECK (second AI session, 2 January 2027): the surface now counts the CO2 already taken from the air (also in iceland4_s20); share taken capped at
+0.47 (measured 44-50 %, fresh sarcosinate) instead of 0.745; pressure capped at 35 bar instead of 40; a smaller unit gets no more tower air or brine per tonne.
+The text above is the author's record and is left as written.

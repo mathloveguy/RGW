@@ -11,7 +11,9 @@ Check of the revision (2 January 2027): low turning gain 3.2 t, not 3.7; the 0.4
 Second source audit (2 January 2027): carried turning gains 7.9 and 3.2 t (the cells at 20 turns); 15 t kept apart as an assumption; the 0.50 and 0.55
 shares with the 2.5 % grade their sources state; sensitivities at 7.9 t; smaller tailings areas added.
 After the red team (2 January 2027): thin-lift gain for the same area (11,000 t central at Mount Keith, not 18,100, which needs about twice the
-area); winter 0.59 / 0.50; lifts.csv: twice the area with its cost, gain scaled by area, thin lifts alone, turning alone."""
+area); winter 0.59 / 0.50; lifts.csv: twice the area with its cost, withdrawn scalings, thin lifts alone, turning alone.
+Third source audit (2 January 2027): thin-lift gain per hectare (CO2 supply limits it), no longer by tonnes or by brucite above 2.5 %; the
+tonnes-scaled figures and the brucite pass edges they gave are kept in lifts.csv as withdrawn."""
 import csv, math, os, random, sys
 from multiprocessing import Pool
 sys.dont_write_bytecode = True
@@ -46,11 +48,11 @@ SITES = {3: ("Dumont", "Quebec", 1010, 616), 1: ("Baptiste", "British Columbia",
          2: ("Crawford", "Ontario", 1010, 616), 4: ("Turnagain", "British Columbia", 873, 552)}
 CHEAP_C0 = 873          # cheapest Canadian row of the common table (Alberta middle)
 
-def steady(i, ref, gain, d=DESIGN, gscale=1.0, n=N, lift=s20.LIFT, land=0.0, by_area=False, turn=True, lifts=True, lscale=1.0):
+def steady(i, ref, gain, d=DESIGN, gscale=1.0, n=N, lift=s20.LIFT, land=0.0, by_tonnes=False, turn=True, lifts=True, lscale=1.0):
     """mineral_s20.steady_tail (lifts) with the pass price, fixed measuring and one-off as arguments. Same seed and draw order."""
     tw.REF = ref; s = tw.W[i]
     fg, fl, fp, pf = tw.setup(s); mt, passive = m.MT, m.PASSIVE
-    if by_area: fl *= (s[4] / 1660.0) / (s[3] / 11.0)
+    if by_tonnes: fl *= s20.by_tonnes(s)
     fl *= lscale
     r = random.Random(SEED + 11); t = lambda a, b, c: r.triangular(a, c, b)
     C = X = 0.0; lines_sum = {}
@@ -79,11 +81,11 @@ AREA_USD_M2 = (197 + 23) * 0.76 * 1.057 / 23.0      # Crawford: C$220 million fo
 LAND = 2090e4 * AREA_USD_M2 * 0.075               # a second 2,090 ha at Dumont, $ a year at the campaign's 7.5 % capital charge
 OLD = (0, 18100, 33000)
 LIFT_CASES = (("carried: thin lifts on the planned area, and turning", {}),
-              ("withdrawn: 18,100 t gain without the area it needs", dict(lift=OLD)),
+              ("withdrawn: 18,100 t gain without the area it needs, by tonnes", dict(lift=OLD, by_tonnes=True)),
               ("18,100 t gain with a second 2,090 ha paid for", dict(lift=OLD, land=LAND)),
-              ("same-area gain scaled by area instead of tonnes", dict(by_area=True)),
+              ("withdrawn: same-area gain scaled by tonnes and brucite", dict(by_tonnes=True)),
               ("thin lifts only, planned area", dict(turn=False)),
-              ("withdrawn: thin lifts only, 18,100 t gain without the area", dict(turn=False, lift=OLD)),
+              ("withdrawn: thin lifts only, 18,100 t gain without the area, by tonnes", dict(turn=False, lift=OLD, by_tonnes=True)),
               ("turning only, no thin lifts", dict(lifts=False)))
 def lift_row(lab, kw, ref, gain, w):
     with_w(3, 6, w); c, t_, *_ = steady(3, ref, gain, **kw)
@@ -239,7 +241,7 @@ def main():
                            ("pass price at contract farm rates 30/50/80", dict(DESIGN, pu=(30, 50, 80))),
                            ("measuring not shared", dict(DESIGN, mrv=1.0))):
                 sens.append([name, rl, lab, g(steady(i, ref, 7.9, d)[0])])
-    for i, idx, val, lab in ((3, 5, 1.0, "brucite 1.0 % instead of the assumed 2.0 %"), (3, 5, 1.5, "brucite 1.5 % instead of 2.0 %"),
+    for i, idx, val, lab in ((3, 5, 1.0, "brucite 1.0 % instead of the assumed 2.0 %"), (3, 5, 1.5, "brucite 1.5 % instead of 2.0 %"), (3, 5, 2.5, "brucite 2.5 %"), (3, 5, 12.5, "brucite 12.5 % (middle of the 10-15 % assumed in a 2013 paper)"),
                              (3, 6, .58, "cold factor 0.58 (five months of twelve)"), (3, 6, .50, "cold factor 0.50 (April lost too)"), (3, 6, .45, "cold factor 0.45 instead of 0.59"), (3, 4, 1500, "tailings area 1,500 ha instead of 2,090"), (3, 4, 1045, "tailings area halved"), (2, 10, .25, "a quarter of the brucite left for air after slurry injection"),
                              (2, 10, .10, "a tenth left for air"), (2, 10, 1.0, "no injection: all left for air"), (1, 5, 1.0, "brucite 1.0 % instead of 1.8 %")):
         keep = tw.W[i]; with_w(i, idx, val)

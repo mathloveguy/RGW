@@ -15,17 +15,17 @@ Mount Keith,high end,underperform 30 %,395
 Mount Keith,high end,closure 10 % a year,374
 Mount Keith,high end,measured gains half the draw,753
 Mount Keith,high end,measured gains 1.5 times,239
-Dumont,"quarter reacts, 15 t/ha",brucite 1.0 % instead of 2.0 %,490
-Dumont,"half reacts, 15 t/ha",brucite 1.0 % instead of 2.0 %,480
-Dumont,"quarter reacts, 15 t/ha",cold factor 0.45 instead of 0.59,309
-Dumont,"half reacts, 15 t/ha",cold factor 0.45 instead of 0.59,303
-Dumont,half reacts,turning gain 4.5 t/ha,323
-Dumont,half reacts,turning gain 5.0 t/ha,318
-Dumont,half reacts,turning gain 5.5 t/ha,313
-Dumont,half reacts,turning gain 6.0 t/ha,308
-Dumont,"quarter reacts, 15 t/ha",machine cost above which (c) is at or below 20 %,1219
-Dumont,"half reacts, 15 t/ha",machine cost above which (c) is at or below 20 %,1194
-Dumont,"half reacts, 3.2 t/ha",machine cost above which (c) is at or below 20 %,1692
+Dumont,"quarter reacts, 15 t/ha",brucite 1.0 % instead of 2.0 %,813
+Dumont,"half reacts, 15 t/ha",brucite 1.0 % instead of 2.0 %,813
+Dumont,"quarter reacts, 15 t/ha",cold factor 0.45 instead of 0.59,507
+Dumont,"half reacts, 15 t/ha",cold factor 0.45 instead of 0.59,507
+Dumont,half reacts,turning gain 4.5 t/ha,717
+Dumont,half reacts,turning gain 5.0 t/ha,691
+Dumont,half reacts,turning gain 5.5 t/ha,666
+Dumont,half reacts,turning gain 6.0 t/ha,643
+Dumont,"quarter reacts, 15 t/ha",machine cost above which (c) is at or below 20 %,1996
+Dumont,"half reacts, 15 t/ha",machine cost above which (c) is at or below 20 %,1996
+Dumont,"half reacts, 3.2 t/ha",machine cost above which (c) is at or below 20 %,3979
 Mount Keith,low end,"(d) as used, one site pays a $3M field test",271
 Mount Keith,low end,(d) without the field test,195
 Oman,uptake per tonne of rock,x 0.5,497

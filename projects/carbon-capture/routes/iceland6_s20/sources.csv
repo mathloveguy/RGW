@@ -1,0 +1,16 @@
+key,url,what_was_read,date_opened,status
+iceland4_s20,../iceland4_s20/README.md,"starting design, every input distribution, prices, risks, C0, functions",2027-01-02,sibling note
+iceland2_s20,../iceland2_s20/README.md,outdoor cells carry fan energy in proportion to wet surface,2027-01-02,sibling note
+keith2018,https://www.jefftk.com/keith2018.pdf,"table 1: air 1.4 m/s, packing 210 m2/m3, 9.7 Pa/m, 7 m deep, fans 61 kWh/t at 70 % efficiency, 74.5 % of CO2 taken, 22 t CO2 per m2 of inlet a year; figure 3A: pressure drop against speed, read by eye (about 98 Pa at 2 m/s, 225 Pa at 3 m/s)",2027-01-02,opened
+holmes_text,https://www.mail-archive.com/geoengineering@googlegroups.com/msg09290.html,"text of Holmes and Keith 2012 reposted on a mailing list: uptake = coefficient x CO2 density in air; shell cost roughly independent of packing depth, 3 to 15 m",2027-01-02,opened (a repost; the journal page refused access)
+holmes2012,https://royalsocietypublishing.org/doi/10.1098/rsta.2012.0137,nothing: access refused,2027-01-02,not read
+exchanger,https://www.mdpi.com/1996-1073/15/2/425,"rich-lean exchangers in amine capture: plate type 1.5 kW/m2K, 10421 m2 at 10 K, 5 % of a EUR 147.5 million plant; area about doubles from 10 to 5 K; best approach 4-7 K for plates, 12-14 K for shell and tube",2027-01-02,opened
+davis2008,https://sites.utexas.edu/rochelle/wp-content/uploads/sites/3310/2015/06/2008-Q3.pdf,"thermal breakdown of monoethanolamine: activation energy 29 kcal/mol, four times faster for 17 K more",2027-01-02,opened
+glycinate_heat_loss,https://doi.org/10.1021/je500305u,search summary of the abstract: about 3 % of potassium glycinate converted in 2.5 days at 393 K; page not opened,2027-01-02,search summary only
+glycinate_enthalpy,https://researchportal.northumbria.ac.uk/en/publications/enthalpies-of-absorption-of-carbon-dioxide-in-aqueous-sodium-glyc/,search summary: 59.5 to 72.5 kJ/mol for sodium glycinate at 50 and 40 C; page refused access,2027-01-02,search summary only
+gea_mvr,https://www.gea.com/en/products/mvr-heated-evaporation-plants.jsp,mechanical vapour recompression about 30-50 kWh per tonne evaporated; no cost given,2027-01-02,opened
+patent_contactor,https://patents.google.com/patent/US11014043,"packing 4 to 9 m deep said to be best for air capture; no pressure-drop formula",2027-01-02,opened
+library_page,https://katalog.lib.cas.cz/KNAV/EdsRecord/edsair%2Cedsair.doi...........43ec1fa7a54eb7180c1f63bbcfa93606,nothing: access refused,2027-01-02,not read
+ornl_crossflow,https://www.osti.gov/servlets/purl/2376379,"checker: 1 M potassium sarcosinate, lab crossflow contactor: 44-50 % captured at 1 L/s, 27-31 % at 2 L/s (5 h); text cites up to 75 % with deeper bed; no loading stated for the design case",2027-01-02,opened
+ornl_hidac,https://www.ornl.gov/publication/effective-air-liquid-contactor-co2-direct-air-capture-using-aqueous-solvents,"checker: abstract, potassium sarcosinate, uptake efficiencies of up to 75 %, 0.3 m contactor",2027-01-02,opened
+permit,https://ust.is/library/sida/atvinnulif/starfsleyfi-og-eftirlitsskyrslur/Final-Draft%20permit%20Carbfix%20hf-%20storage%20of%20carbon%20dioxide%20at%20Hellishei%c3%b0i-%20revised%20version%20may%202024.pdf,"draft permit pressures about 21-22 bar and permitted tonnes, as read for the sibling notes; not reopened here",2027-01-02,sibling note

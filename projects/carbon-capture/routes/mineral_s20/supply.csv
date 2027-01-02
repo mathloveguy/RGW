@@ -1,11 +1,11 @@
 case,reading,net_t_per_yr_at_or_below_20pct,sites
-(b) if it works,"quarter reacts (derived), 7.9 t/ha",18998,Dumont
-(b) if it works,"half reacts, 7.9 t/ha",18998,Dumont
-(b) if it works,"40 % reacts, 7.9 t/ha (Mount Keith not read)",18998,Dumont
-(b) if it works,"quarter reacts (derived), assumed 15 t/ha",42193,Mount; Dumont
-(b) if it works,"40 % reacts, 3.2 t/ha (Mount Keith not read)",16534,Dumont
-(b) if it works,"half reacts, 3.2 t/ha",16534,Dumont
-(b) if it works,"half reacts, assumed 15 t/ha",40977,Baptiste; Dumont
+(b) if it works,"quarter reacts (derived), 7.9 t/ha",0,none
+(b) if it works,"half reacts, 7.9 t/ha",0,none
+(b) if it works,"40 % reacts, 7.9 t/ha (Mount Keith not read)",0,none
+(b) if it works,"quarter reacts (derived), assumed 15 t/ha",27134,Mount; Dumont
+(b) if it works,"40 % reacts, 3.2 t/ha (Mount Keith not read)",0,none
+(b) if it works,"half reacts, 3.2 t/ha",0,none
+(b) if it works,"half reacts, assumed 15 t/ha",7660,Dumont
 (c) steady expected,"quarter reacts (derived), 7.9 t/ha",0,none
 (c) steady expected,"half reacts, 7.9 t/ha",0,none
 (c) steady expected,"40 % reacts, 7.9 t/ha (Mount Keith not read)",0,none

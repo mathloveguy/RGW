@@ -1,0 +1,91 @@
+site,brucite_pct,case,case_meaning,readings,machine_c0,target20,floor_a,if_works_b,steady_c,with_road_d,steady_pct,pass_c,pass_d,net_t_per_yr_if_built
+Midlothian,5.6,s,"stated: same area, thin-layer gain per hectare as at Mount Keith, and turning",carried,1010,202,54-62,293-436,461-701,930-1439,46-69,no,no,4367-6879
+Midlothian,5.6,s,"stated: same area, thin-layer gain per hectare as at Mount Keith, and turning",derived share 0.25,1010,202,54-62,293-436,461-701,930-1439,46-69,no,no,4367-6879
+Midlothian,5.6,s,"stated: same area, thin-layer gain per hectare as at Mount Keith, and turning",assumed gain 15 t,1010,202,54-62,219-251,335-383,675-784,33-38,no,no,8038-9485
+Midlothian,5.6,i,WITHDRAWN scaling: same-area gain scaled by tonnes and brucite (the mine notes' earlier method),carried,1010,202,23-32,69-89,114-157,226-320,11-16,not counted: withdrawn scaling,no,19839-28634
+Midlothian,5.6,i,WITHDRAWN scaling: same-area gain scaled by tonnes and brucite (the mine notes' earlier method),derived share 0.25,1010,202,38-44,113-141,180-227,361-463,18-22,not counted: withdrawn scaling,no,13668-17853
+Midlothian,5.6,i,WITHDRAWN scaling: same-area gain scaled by tonnes and brucite (the mine notes' earlier method),assumed gain 15 t,1010,202,23-32,64-78,105-134,208-271,10-13,not counted: withdrawn scaling,no,23509-31240
+Midlothian,5.6,t,"turning only, no thin layers",carried,1010,202,27-30,276-797,445-1326,1640-5233,44-131,no,no,825-2697
+Midlothian,5.6,t,"turning only, no thin layers",derived share 0.25,1010,202,27-30,276-797,445-1326,1640-5233,44-131,no,no,825-2697
+Midlothian,5.6,t,"turning only, no thin layers",assumed gain 15 t,1010,202,27-30,144-157,228-247,836-964,23-24,no,no,4494-5303
+Midlothian,5.6,w,"WITHDRAWN: 18,100 t gain on the same area, scaled by tonnes and brucite",carried,1010,202,23-32,56-89,93-142,184-288,9-14,not counted: withdrawn gain,not counted: withdrawn gain,22102-35375
+Midlothian,5.6,w,"WITHDRAWN: 18,100 t gain on the same area, scaled by tonnes and brucite",derived share 0.25,1010,202,38-44,113-141,174-219,349-447,17-22,not counted: withdrawn gain,no,14165-18439
+Midlothian,5.6,w,"WITHDRAWN: 18,100 t gain on the same area, scaled by tonnes and brucite",assumed gain 15 t,1010,202,23-32,53-78,87-122,172-247,9-12,not counted: withdrawn gain,not counted: withdrawn gain,25773-37981
+Midlothian,5.6,w2,withdrawn gain and scaling with a second tailings area paid for,carried,1010,202,41-60,256-424,361-571,452-717,36-57,no,no,22102-35375
+Midlothian,5.6,w2,withdrawn gain and scaling with a second tailings area paid for,derived share 0.25,1010,202,69-81,534-686,689-889,864-1116,68-88,no,no,14165-18439
+Midlothian,5.6,w2,withdrawn gain and scaling with a second tailings area paid for,assumed gain 15 t,1010,202,41-60,241-371,336-490,421-615,33-49,no,no,25773-37981
+Midlothian,2.8,s,"stated: same area, thin-layer gain per hectare as at Mount Keith, and turning",carried,1010,202,54-62,293-436,461-701,930-1439,46-69,no,no,4367-6879
+Midlothian,2.8,s,"stated: same area, thin-layer gain per hectare as at Mount Keith, and turning",derived share 0.25,1010,202,54-62,293-436,461-701,930-1439,46-69,no,no,4367-6879
+Midlothian,2.8,s,"stated: same area, thin-layer gain per hectare as at Mount Keith, and turning",assumed gain 15 t,1010,202,54-62,219-251,335-383,675-784,33-38,no,no,8038-9485
+Midlothian,2.8,i,WITHDRAWN scaling: same-area gain scaled by tonnes and brucite (the mine notes' earlier method),carried,1010,202,30-35,124-157,199-253,398-517,20-25,not counted: withdrawn scaling,no,12230-16157
+Midlothian,2.8,i,WITHDRAWN scaling: same-area gain scaled by tonnes and brucite (the mine notes' earlier method),derived share 0.25,1010,202,38-44,124-157,212-273,426-558,21-27,no,no,11314-15076
+Midlothian,2.8,i,WITHDRAWN scaling: same-area gain scaled by tonnes and brucite (the mine notes' earlier method),assumed gain 15 t,1010,202,30-35,109-125,172-196,343-398,17-19,not counted: withdrawn scaling,no,15901-18763
+Midlothian,2.8,t,"turning only, no thin layers",carried,1010,202,27-30,276-797,445-1326,1640-5233,44-131,no,no,825-2697
+Midlothian,2.8,t,"turning only, no thin layers",derived share 0.25,1010,202,27-30,276-797,445-1326,1640-5233,44-131,no,no,825-2697
+Midlothian,2.8,t,"turning only, no thin layers",assumed gain 15 t,1010,202,27-30,144-157,228-247,836-964,23-24,no,no,4494-5303
+Midlothian,2.8,w,"WITHDRAWN: 18,100 t gain on the same area, scaled by tonnes and brucite",carried,1010,202,30-35,82-99,131-172,261-350,13-17,not counted: withdrawn gain,no,18141-24752
+Midlothian,2.8,w,"WITHDRAWN: 18,100 t gain on the same area, scaled by tonnes and brucite",derived share 0.25,1010,202,38-44,113-141,185-233,370-476,18-23,not counted: withdrawn gain,no,13292-17410
+Midlothian,2.8,w,"WITHDRAWN: 18,100 t gain on the same area, scaled by tonnes and brucite",assumed gain 15 t,1010,202,30-35,75-86,119-144,237-291,12-14,not counted: withdrawn gain,no,21812-27359
+Midlothian,2.8,w2,withdrawn gain and scaling with a second tailings area paid for,carried,1010,202,55-65,383-478,514-695,644-872,51-69,no,no,18141-24752
+Midlothian,2.8,w2,withdrawn gain and scaling with a second tailings area paid for,derived share 0.25,1010,202,69-81,534-686,729-947,915-1189,72-94,no,no,13292-17410
+Midlothian,2.8,w2,withdrawn gain and scaling with a second tailings area paid for,assumed gain 15 t,1010,202,55-65,351-411,466-578,583-726,46-57,no,no,21812-27359
+Midlothian,2,s,"stated: same area, thin-layer gain per hectare as at Mount Keith, and turning",carried,1010,202,58-67,335-521,524-836,1058-1717,52-83,no,no,3659-6042
+Midlothian,2,s,"stated: same area, thin-layer gain per hectare as at Mount Keith, and turning",derived share 0.25,1010,202,58-67,335-521,524-836,1058-1717,52-83,no,no,3659-6042
+Midlothian,2,s,"stated: same area, thin-layer gain per hectare as at Mount Keith, and turning",assumed gain 15 t,1010,202,58-67,241-277,367-419,740-859,36-42,no,no,7329-8648
+Midlothian,2,i,WITHDRAWN scaling: same-area gain scaled by tonnes and brucite (the mine notes' earlier method),carried,1010,202,37-43,163-213,259-343,521-703,26-34,no,no,8971-12311
+Midlothian,2,i,WITHDRAWN scaling: same-area gain scaled by tonnes and brucite (the mine notes' earlier method),derived share 0.25,1010,202,43-49,163-213,268-357,539-731,27-35,no,no,8628-11906
+Midlothian,2,i,WITHDRAWN scaling: same-area gain scaled by tonnes and brucite (the mine notes' earlier method),assumed gain 15 t,1010,202,37-43,137-157,215-245,431-500,21-24,no,no,12642-14917
+Midlothian,2,t,"turning only, no thin layers",carried,1010,202,27-30,276-797,445-1326,1640-5233,44-131,no,no,825-2697
+Midlothian,2,t,"turning only, no thin layers",derived share 0.25,1010,202,27-30,276-797,445-1326,1640-5233,44-131,no,no,825-2697
+Midlothian,2,t,"turning only, no thin layers",assumed gain 15 t,1010,202,27-30,144-157,228-247,836-964,23-24,no,no,4494-5303
+Midlothian,2,w,"WITHDRAWN: 18,100 t gain on the same area, scaled by tonnes and brucite",carried,1010,202,37-43,109-135,174-226,348-462,17-22,not counted: withdrawn gain,no,13695-18515
+Midlothian,2,w,"WITHDRAWN: 18,100 t gain on the same area, scaled by tonnes and brucite",derived share 0.25,1010,202,43-49,136-173,226-292,453-598,22-29,no,no,10562-14188
+Midlothian,2,w,"WITHDRAWN: 18,100 t gain on the same area, scaled by tonnes and brucite",assumed gain 15 t,1010,202,37-43,97-111,153-179,305-365,15-18,not counted: withdrawn gain,no,17365-21121
+Midlothian,2,w2,withdrawn gain and scaling with a second tailings area paid for,carried,1010,202,68-79,514-657,686-919,860-1154,68-91,no,no,13695-18515
+Midlothian,2,w2,withdrawn gain and scaling with a second tailings area paid for,derived share 0.25,1010,202,78-90,645-844,894-1190,1121-1496,89-118,no,no,10562-14188
+Midlothian,2,w2,withdrawn gain and scaling with a second tailings area paid for,assumed gain 15 t,1010,202,68-79,458-536,602-726,755-911,60-72,no,no,17365-21121
+Ronnbacken,1,s,"stated: same area, thin-layer gain per hectare as at Mount Keith, and turning",carried,799,160,144-171,832-1367,1308-2249,2437-4194,164-281,no,no,1023-1761
+Ronnbacken,1,s,"stated: same area, thin-layer gain per hectare as at Mount Keith, and turning",derived share 0.25,799,160,144-171,832-1367,1308-2249,2437-4194,164-281,no,no,1023-1761
+Ronnbacken,1,s,"stated: same area, thin-layer gain per hectare as at Mount Keith, and turning",assumed gain 15 t,799,160,144-171,593-710,905-1087,1687-2026,113-136,no,no,2120-2547
+Ronnbacken,1,i,WITHDRAWN scaling: same-area gain scaled by tonnes and brucite (the mine notes' earlier method),carried,799,160,93-111,408-561,652-916,1214-1705,82-115,no,no,2519-3542
+Ronnbacken,1,i,WITHDRAWN scaling: same-area gain scaled by tonnes and brucite (the mine notes' earlier method),derived share 0.25,799,160,105-125,408-561,669-943,1245-1757,84-118,no,no,2444-3453
+Ronnbacken,1,i,WITHDRAWN scaling: same-area gain scaled by tonnes and brucite (the mine notes' earlier method),assumed gain 15 t,799,160,93-111,342-407,534-639,994-1189,67-80,no,no,3616-4328
+Ronnbacken,1,t,"turning only, no thin layers",carried,799,160,69-82,740-2739,1205-4996,3847-15980,151-625,no,no,181-753
+Ronnbacken,1,t,"turning only, no thin layers",derived share 0.25,799,160,69-82,740-2739,1205-4996,3847-15980,151-625,no,no,181-753
+Ronnbacken,1,t,"turning only, no thin layers",assumed gain 15 t,799,160,69-82,373-448,592-714,1885-2278,74-89,no,no,1273-1538
+Ronnbacken,1,w,"WITHDRAWN: 18,100 t gain on the same area, scaled by tonnes and brucite",carried,799,160,93-111,271-352,434-590,806-1098,54-74,no,no,3916-5343
+Ronnbacken,1,w,"WITHDRAWN: 18,100 t gain on the same area, scaled by tonnes and brucite",derived share 0.25,799,160,105-125,328-437,553-755,1028-1405,69-94,no,no,3059-4185
+Ronnbacken,1,w,"WITHDRAWN: 18,100 t gain on the same area, scaled by tonnes and brucite",assumed gain 15 t,799,160,93-111,240-285,379-462,703-859,47-58,no,no,5013-6129
+Ronnbacken,1,w2,withdrawn gain and scaling with a second tailings area paid for,carried,799,160,167-199,1267-1655,1697-2314,2069-2822,212-290,no,no,3916-5343
+Ronnbacken,1,w2,withdrawn gain and scaling with a second tailings area paid for,derived share 0.25,799,160,188-225,1541-2056,2166-2962,2641-3612,271-371,no,no,3059-4185
+Ronnbacken,1,w2,withdrawn gain and scaling with a second tailings area paid for,assumed gain 15 t,799,160,167-199,1122-1338,1480-1809,1805-2206,185-226,no,no,5013-6129
+Ronnbacken,2,s,"stated: same area, thin-layer gain per hectare as at Mount Keith, and turning",carried,799,160,72-85,409-662,634-1063,1180-1981,79-133,no,no,2168-3645
+Ronnbacken,2,s,"stated: same area, thin-layer gain per hectare as at Mount Keith, and turning",derived share 0.25,799,160,72-85,409-662,634-1063,1180-1981,79-133,no,no,2168-3645
+Ronnbacken,2,s,"stated: same area, thin-layer gain per hectare as at Mount Keith, and turning",assumed gain 15 t,799,160,72-85,294-350,444-530,826-986,56-66,no,no,4362-5216
+Ronnbacken,2,i,WITHDRAWN scaling: same-area gain scaled by tonnes and brucite (the mine notes' earlier method),carried,799,160,47-56,204-278,323-449,599-834,40-56,no,no,5160-7207
+Ronnbacken,2,i,WITHDRAWN scaling: same-area gain scaled by tonnes and brucite (the mine notes' earlier method),derived share 0.25,799,160,53-63,204-278,331-462,614-859,41-58,no,no,5011-7029
+Ronnbacken,2,i,WITHDRAWN scaling: same-area gain scaled by tonnes and brucite (the mine notes' earlier method),assumed gain 15 t,799,160,47-56,171-204,266-316,492-587,33-40,no,no,7355-8779
+Ronnbacken,2,t,"turning only, no thin layers",carried,799,160,34-41,353-1144,560-1910,1783-6105,70-239,no,no,474-1627
+Ronnbacken,2,t,"turning only, no thin layers",derived share 0.25,799,160,34-41,353-1144,560-1910,1783-6105,70-239,no,no,474-1627
+Ronnbacken,2,t,"turning only, no thin layers",assumed gain 15 t,799,160,34-41,184-219,287-343,909-1089,36-43,no,no,2667-3199
+Ronnbacken,2,w,"WITHDRAWN: 18,100 t gain on the same area, scaled by tonnes and brucite",carried,799,160,47-56,136-177,216-293,400-543,27-37,no,no,7954-10809
+Ronnbacken,2,w,"WITHDRAWN: 18,100 t gain on the same area, scaled by tonnes and brucite",derived share 0.25,799,160,53-63,165-218,274-372,509-691,34-47,no,no,6239-8492
+Ronnbacken,2,w,"WITHDRAWN: 18,100 t gain on the same area, scaled by tonnes and brucite",assumed gain 15 t,799,160,47-56,121-144,189-230,350-426,24-29,no,no,10148-12381
+Ronnbacken,2,w2,withdrawn gain and scaling with a second tailings area paid for,carried,799,160,84-99,631-822,841-1141,1025-1392,105-143,no,no,7954-10809
+Ronnbacken,2,w2,withdrawn gain and scaling with a second tailings area paid for,derived share 0.25,799,160,94-112,766-1018,1069-1454,1304-1773,134-182,no,no,6239-8492
+Ronnbacken,2,w2,withdrawn gain and scaling with a second tailings area paid for,assumed gain 15 t,799,160,84-99,559-666,735-895,895-1092,92-112,no,no,10148-12381
+Ronnbacken,4,s,"stated: same area, thin-layer gain per hectare as at Mount Keith, and turning",carried,799,160,67-79,358-553,557-890,1037-1658,70-111,no,no,2592-4149
+Ronnbacken,4,s,"stated: same area, thin-layer gain per hectare as at Mount Keith, and turning",derived share 0.25,799,160,67-79,358-553,557-890,1037-1658,70-111,no,no,2592-4149
+Ronnbacken,4,s,"stated: same area, thin-layer gain per hectare as at Mount Keith, and turning",assumed gain 15 t,799,160,67-79,267-318,405-484,753-899,51-61,no,no,4786-5721
+Ronnbacken,4,i,WITHDRAWN scaling: same-area gain scaled by tonnes and brucite (the mine notes' earlier method),carried,799,160,31-41,116-147,184-243,339-449,23-30,no,no,9624-12788
+Ronnbacken,4,i,WITHDRAWN scaling: same-area gain scaled by tonnes and brucite (the mine notes' earlier method),derived share 0.25,799,160,47-56,137-178,230-305,427-566,29-38,no,no,7627-10143
+Ronnbacken,4,i,WITHDRAWN scaling: same-area gain scaled by tonnes and brucite (the mine notes' earlier method),assumed gain 15 t,799,160,31-41,105-124,164-198,302-367,21-25,no,no,11819-14360
+Ronnbacken,4,t,"turning only, no thin layers",carried,799,160,34-41,353-1144,560-1910,1783-6105,70-239,no,no,474-1627
+Ronnbacken,4,t,"turning only, no thin layers",derived share 0.25,799,160,34-41,353-1144,560-1910,1783-6105,70-239,no,no,474-1627
+Ronnbacken,4,t,"turning only, no thin layers",assumed gain 15 t,799,160,34-41,184-219,287-343,909-1089,36-43,no,no,2667-3199
+Ronnbacken,4,w,"WITHDRAWN: 18,100 t gain on the same area, scaled by tonnes and brucite",carried,799,160,31-41,75-111,127-191,235-352,16-24,not counted: withdrawn gain,no,12310-18592
+Ronnbacken,4,w,"WITHDRAWN: 18,100 t gain on the same area, scaled by tonnes and brucite",derived share 0.25,799,160,47-56,137-178,215-282,398-523,27-35,no,no,8254-10890
+Ronnbacken,4,w,"WITHDRAWN: 18,100 t gain on the same area, scaled by tonnes and brucite",assumed gain 15 t,799,160,31-41,70-97,118-162,217-299,15-20,not counted: withdrawn gain,no,14505-20164
+Ronnbacken,4,w2,withdrawn gain and scaling with a second tailings area paid for,carried,799,160,54-73,341-511,491-739,598-901,61-92,no,no,12310-18592
+Ronnbacken,4,w2,withdrawn gain and scaling with a second tailings area paid for,derived share 0.25,799,160,84-100,635-827,835-1100,1017-1341,104-138,no,no,8254-10890
+Ronnbacken,4,w2,withdrawn gain and scaling with a second tailings area paid for,assumed gain 15 t,799,160,54-73,319-447,453-628,551-765,57-79,no,no,14505-20164

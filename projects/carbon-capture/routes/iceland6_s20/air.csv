@@ -1,0 +1,5 @@
+place,design,share_on_outdoor_air,shell_usd_per_t_y_today,wet_surface_m2_per_t_y,fan_kwh_per_t,packing_depth_tower_m,packing_depth_outdoor_m,million_m3_air_per_t,tower_cells_inlet_area_m2
+Iceland,iceland4_s20,0.5,220,126,218,5.25,10.9,2.95,12600
+Iceland,optimum,0.478,229,124,176,5.58,8.54,2.89,12600
+Kenya,iceland4_s20,0.312,219,81.9,184,5.25,5.25,2.95,16300
+Kenya,optimum,0.282,248,83.2,126,3.98,4.38,2.83,22900

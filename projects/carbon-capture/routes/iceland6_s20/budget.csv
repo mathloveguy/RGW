@@ -1,0 +1,19 @@
+place,line,allowed_at_20pct,iceland4_s20_expected,works,expected,gap
+Iceland,equipment capital,55.1,77.1,49.3,76.4,21.2
+Iceland,upkeep,18.4,28.1,17.7,27.8,9.46
+Iceland,staff,16.5,11,7.35,10.4,-6.17
+Iceland,sorbent and packing,25.7,43.3,25.1,43.9,18.2
+Iceland,electricity,14.7,21.9,15.2,19.5,4.83
+Iceland,heat,22.1,33.8,18.4,33.8,11.7
+Iceland,storage and wells,23.9,25.1,16.2,24.1,0.237
+Iceland,monitoring and host fee,7.35,12.3,7.26,12.2,4.89
+Iceland,TOTAL,184,253,157,248,64.3
+Kenya,equipment capital,53.9,82.5,55.3,84.2,30.3
+Kenya,upkeep,18,30.1,19.9,30.7,12.7
+Kenya,staff,16.2,5.04,3.39,4.73,-11.4
+Kenya,sorbent and packing,25.1,38.7,20.9,39.2,14.1
+Kenya,electricity,14.4,63.3,37.9,52.6,38.3
+Kenya,heat,21.6,49.9,24.5,48.8,27.2
+Kenya,storage and wells,23.3,41.7,28.9,39.5,16.2
+Kenya,monitoring and host fee,7.18,12.6,7.39,12.5,5.32
+Kenya,TOTAL,180,324,198,312,133

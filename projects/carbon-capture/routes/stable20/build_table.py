@@ -13,8 +13,11 @@ NOTES = ["iceland_s20", "iceland2_s20", "texas_s20", "korea_s20", "mineral_s20",
          "newmine_s20", "searock_s20",
          # second round, 2 January 2027
          "iceland3_s20", "iceland4_s20", "iceland5_s20", "towers_s20", "limesea_s20", "asu_s20", "vented_s20",
-         "brucite_sea_s20", "biogenic_s20"]
-MACHINE_NOTES = {"iceland_s20", "iceland2_s20", "texas_s20", "iceland3_s20", "iceland4_s20", "iceland5_s20", "towers_s20"}
+         "brucite_sea_s20", "biogenic_s20", "newmine2_s20", "iceland6_s20"]
+MACHINE_NOTES = {"iceland_s20", "iceland2_s20", "texas_s20", "iceland3_s20", "iceland4_s20", "iceland5_s20", "towers_s20",
+                 "iceland6_s20"}
+# Packed surface sized for air that keeps all its CO2 (found by iceland6_s20); not re-run.
+LOW = {"iceland_s20", "iceland2_s20", "iceland3_s20", "towers_s20"}
 VENT_NOTES = {"asu_s20", "vented_s20"}   # equipment added to a plant that already vents CO2 taken from air or sea
 SHARE = 0.20        # the target
 ALSO_BELOW = 40.0   # earlier designs expected under this percent are all carried
@@ -36,6 +39,7 @@ COLUMNS = ["situation", "place", "kind", "design", "source_note", "status", "cur
 
 # Situation: first pattern found in the place (or, for the S20 notes, in situation and place).
 SITUATIONS = [
+    (r"Midlothian", "Midlothian prospect, Ontario (no mine)"), (r"Ronnbacken", "Ronnbacken project, Sweden (no mine)"),
     (r"\[plant carbon\]", "Plant carbon (outside the subject)"),
     (r"Ras Laffan|Jebel Ali|Ras Al Khair", "Gulf states, beside existing plants"), (r"Ningxia", "North China (Ningxia)"),
     (r"Rotterdam", "Rotterdam"), (r"Sturgeon", "Alberta"), (r"Jim Bridger", "Wyoming, power station"),
@@ -62,8 +66,8 @@ SHOW = [
     (r"brucite.*outfalls", "share of ground ore that dissolves, before and after settling; a written ore quote; a permit"),
     (r"purifier|flash distillers", "composition of the vent gas and a quoted price for the retrofit"),
     (r"potassium carbonate", "steam boiled off with the CO2 from solution loaded in air"),
-    (r"glycinate", "solvent loss over two winters; release heat on air-loaded solution"),
-    (r"rotating lifts|designed-in tailings", "on pilot-plant tailings before the mine is built: brucite, untouched uptake, both gains, cost per pass"),
+    (r"glycinate|re-designed for least", "solvent loss over two winters; release heat on air-loaded solution"),
+    (r"rotating lifts|designed-in tailings|thin-layer gain|no thin layers", "uptake per hectare in field cells fed at the real deposition rate, with and without turning and thin layers; cost per pass"),
     (r"tilled|thinner lifts", "extra uptake on paired turned and untouched plots for a year; then a whole facility credited for years"),
     (r"kimberlite", "extra uptake from turning, on paired plots; the uptake measured so far is small"),
     (r"churning", "extra uptake on paired churned and untouched plots at a mine"),
@@ -139,7 +143,8 @@ def from_s20(note):
         return None
     with open(readme, encoding="utf-8") as f:
         checked = "## Independent check" in f.read()
-    out, table = [], rows(note, "ratios.csv")
+    # Rows a note itself marks as withdrawn are not carried.
+    out, table = [], [r for r in rows(note, "ratios.csv") if "withdrawn" not in r["design"].lower()]
     names = [(r["place"], r["design"]) for r in table]
     for r in table:
         kind = "added to another plant" if note in VENT_NOTES else "machine" if note in MACHINE_NOTES or re.match(r"[MK]-[HS]", r["design"]) else "not a machine"
@@ -152,12 +157,14 @@ def from_s20(note):
         given = [percent(r[k]) for k in ("ratio_steady_works", "ratio_steady_expected", "ratio_with_road")]
         if note == "searock_s20" and "one coast" in r["design"]:
             r = dict(r, main_limit=r["main_limit"] + "; dearer once the limit is read correctly (see the note's later finding)")
+        if note in LOW:
+            r = dict(r, main_limit=r["main_limit"] + "; a few per cent too low: packed surface undersized, not re-run")
         if note == "biogenic_s20":
             place += " [plant carbon]"
         twice = names.count((r["place"], r["design"])) > 1  # two readings of one design: say which
         out.append(record(place, kind, r["situation"] if twice else r["design"], note, "checked" if checked else "not yet checked",
                           float(r["current_cost_usd_per_net_t"]), r["floor"], b, c, d, r,
-                          span(r["net_t_per_year"]), given, "kept apart: " + APART[note] if note in APART else ""))
+                          span(r["net_t_per_year"].split("; ")[-1].replace(" then", "")), given, "kept apart: " + APART[note] if note in APART else ""))
     return out
 
 

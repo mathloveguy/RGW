@@ -1,6 +1,8 @@
 # Second Icelandic design: cold-air cells and turbine steam. Is it at 20 %?
 
 > **Later finding (2 January 2027):** of the 59,000 t a year of air capture in the Hellisheidi draft permit, 44,000 are named for another company's two plants; about 15,000 are open. No cost figure here changes ([source audit](../evidence/verification_s20/README.md)).
+>
+> **Later finding (2 January 2027):** this note's script sizes the packed surface as if the air kept all its CO2; about 1.33 times more surface is needed (in the [fourth design](../iceland4_s20/README.md) this added $11 to figure (c)). It was not re-run: its figures are a few per cent too low, and its verdict, a miss, is unaffected.
 
 AI model results from desk work, 2 January 2027. Nothing was measured, nobody was contacted, no expert has reviewed this. **A paper case.**
 

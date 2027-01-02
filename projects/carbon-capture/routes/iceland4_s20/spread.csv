@@ -1,3 +1,3 @@
 place,steady_expected,p10,median,p90,share_of_draws_at_or_below_20pct,mean_output,with_pilot_gate,technology_pilot_passes,never_stable
-Iceland,242,189,240,316,0.075,0.775,225,0.19,0.62
-Kenya,313,249,312,402,0.00032,0.788,292,0.19,0.62
+Iceland,253,198,251,329,0.042,0.775,236,0.19,0.62
+Kenya,324,257,322,415,0.00011,0.788,302,0.19,0.62

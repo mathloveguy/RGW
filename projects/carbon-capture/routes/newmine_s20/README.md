@@ -1,10 +1,10 @@
 # Designing carbonation into a nickel mine that is not built yet
 
-**No project here passes. An earlier version said that Dumont passed in part ($177-241 against $202). That is withdrawn: most of its tonnes came from an uptake gain that needs about twice the tailings area, and the design kept the same area and paid for no more.** The corrected figure is $267-355.
+**No project here passes. An earlier version said that Dumont passed in part ($177-241 against $202). That is withdrawn: most of its tonnes came from an uptake gain that needs about twice the tailings area, and the design kept the same area and paid for no more.** The corrected figure is $523-835, and no brucite content is a pass condition.
 
-AI model results from desk work, 2 January 2027; nothing measured by this study; nobody contacted; no expert review; checked and corrected by a second AI session, revised after a source audit, checked twice more, and corrected again after a fresh session was asked to attack the conclusion (last five sections; the last one holds). Every case is a PAPER CASE.
+AI model results from desk work, 2 January 2027; nothing measured by this study; nobody contacted; no expert review; checked and corrected by a second AI session, revised after a source audit, checked twice more, and corrected again after a fresh session was asked to attack the conclusion (last six sections; the last one holds). Every case is a PAPER CASE.
 
-**Dumont designed in misses on every carried reading: $267-355 a net tonne in the stable state (figure (c)) against $202.** It is $267-311 if tailings react from April to October and $304-355 if only from May, on the reacted shares that sources state (40-55 %), turning gains of 3.2-7.9 t and an assumed 2 % brucite. On a derived share of a quarter it is $273-365. Even an assumed turning gain of 15 t, on no page, gives $220-250. It would pass only if thin layers on the same area gave the gain that the source models for a halved deposition rate, and then only in the shorter winter; no source shows that. Or if its tailings held more brucite than assumed: the model passes from about 2.8-3.2 % in the shorter winter and 3.3-3.8 % in the longer, and no average has been published. Baptiste ($288-332 against $175), Crawford ($654-872 against $202) and Turnagain ($503-588 against $175) miss as well, and nothing passes counting the road there (d).
+**Dumont designed in misses on every carried reading: $523-835 a net tonne in the stable state (figure (c)) against $202.** It is $523-731 if tailings react from April to October and $598-835 if only from May, on the reacted shares that sources state (40-55 %), turning gains of 3.2-7.9 t and an assumed 2 % brucite. On a derived share of a quarter it is $523-835. Even an assumed turning gain of 15 t, on no page, gives $367-419. **More brucite does not rescue it:** what limits uptake is the supply of CO2 to the surface, so above 2.5 % the figure stays at $460-700. Turning without thin layers is $461-1,380. Baptiste ($900-1,260 against $175), Crawford ($1,364-2,227 against $202) and Turnagain ($998-1,407 against $175) miss as well, and nothing passes counting the road there (d).
 
 2025 US dollars per net tonne from air. Machine cost from the [common table](../baseline_t3/common_c0.csv): Quebec $1,010 (also used for Ontario), Alberta $873 (used for British Columbia); target 20 % of it.
 
@@ -16,13 +16,13 @@ AI model results from desk work, 2 January 2027; nothing measured by this study;
 | | 0.50, with its source's 2.5 % grade (83,000 t a year [D]) | [S] a sentence without support, [Zeyen 2022](https://static1.squarespace.com/static/5806b872ff7c50adea9acb25/t/65e4e0cb4687304c21f951ff/1709498583960/Zeyen+et+al,+2022+-+Frontiers+in+Climate.pdf) |
 | | 0.55, with 2.5 % (91,000 t [D]) | [S] credited to Wilson 2014 by [Paulo 2023](https://static1.squarespace.com/static/5806b872ff7c50adea9acb25/t/65e4debcabb59e1f083b0e33/1709498065427/Paulo+et+al.%2C+2023+-+Appl+Geochem.pdf); [slides](https://www.mriwa.wa.gov.au/wp-content/uploads/2025/06/Oskierski-Tech-MRIWA.pdf) print it beside about 40,000 t instead |
 | | 0.25 | [D] pessimistic case: 39,800 t sampled uptake / 166,000 t possible at Mount Keith |
-| Dumont brucite | 1, 1.5, **2**, 3, 5 % | [A]; only "up to 10 %" is published |
+| Dumont brucite | 1, 1.5, **2**, 3, 5 % | [A]; sources give "up to 10 %" and, assumed, 10-15 % in ore; no average measured (last section) |
 | Extra CO2 from turning, t a hectare a year at 20 passes | **3.2 and 7.9, carried** | [D] from the cells [M]: whole test, and its weekly phase |
 | | 15, kept apart | [A] inherited judgment, on no page |
 | | 21, kept apart | [D] the cells' yearly rate; took about weekly turning, not 20 passes |
 | Share of the year in which cold tailings react (Dumont, Crawford) | 0.59; 0.50 | [D] April to October (214 days) and May to October (184) above freezing at [Amos](https://en.wikipedia.org/wiki/Amos,_Quebec), 1971-2000 [S]; no page measures winter uptake |
-| **Extra uptake from thinner lifts on the planned area**, at Mount Keith's tonnage | 0 / 11,000 / 20,000 t a year | [D] model, [deposition note](../minerals/deposition/README.md), same area, central case; high end scaled by the same ratio |
-| The earlier value, withdrawn for the planned area | 0 / 18,100 / 33,000 t | [D] from [slides](https://www.mriwa.wa.gov.au/wp-content/uploads/2025/06/Oskierski-Tech-MRIWA.pdf) on Wilson 2014: over 80 % reacts if the deposition rate falls from 50 to 25 cm a year |
+| **Extra uptake from thinner lifts on the planned area** | 0 / 6.6 / 12 t a hectare a year before winter (11,000 t over Mount Keith's 1,660 ha) | [D] model, [deposition note](../minerals/deposition/README.md), same area, central case; held per hectare at every site, and not raised by brucite above 2.5 % |
+| The earlier value, withdrawn for the planned area | 0 / 18,100 / 33,000 t at Mount Keith, scaled by tonnes and brucite | [D] from [slides](https://www.mriwa.wa.gov.au/wp-content/uploads/2025/06/Oskierski-Tech-MRIWA.pdf) on Wilson 2014: over 80 % reacts if the deposition rate falls from 50 to 25 cm a year |
 
 Carried ranges use the stated shares, 2 % brucite, 3.2 and 7.9 t and both winters. All other cases are in [readings.csv](readings.csv) and the pass map.
 
@@ -61,28 +61,28 @@ Discharge sectors laid out from the first day, thin lifts in rotation, same foot
 | $ per net tonne (2 % brucite at Dumont) | Dumont | Baptiste | Crawford | Turnagain |
 |---|---:|---:|---:|---:|
 | (a) floor | 28 | 39 | 66 | 52 |
-| (b) if it works, stated shares | 167-220 | 182-198 | 405-532 | 316-363 |
-| **(c) stable, expected, stated shares** | **267-355** | **288-332** | **654-872** | **503-588** |
-| (c) as percent of machine | 26-35 % | 33-38 % | 65-86 % | 58-67 % |
-| (c) derived share 0.25 | 273-365 | 383-435 | 677-908 | 515-605 |
-| (c) stated shares, assumed turning gain of 15 t | 220-250 | 254-264 | 538-615 | 413 |
-| (d) with the road, stated shares | 443-598 | 452-521 | 975-1,314 | 923-1,081 |
-| (d) derived share 0.25 | 454-616 | 601-683 | 1,009-1,367 | 947-1,113 |
-| Net t a year in (c), stated shares | 7,873-10,857 | 7,991-9,210 | 3,508-4,834 | 4,212-4,933 |
+| (b) if it works, stated shares | 335-520 | 583-789 | 854-1,346 | 638-867 |
+| **(c) stable, expected, stated shares** | **523-835** | **900-1,260** | **1,364-2,227** | **998-1,407** |
+| (c) as percent of machine | 52-83 % | 103-144 % | 135-220 % | 114-161 % |
+| (c) derived share 0.25 | 523-835 | 900-1,260 | 1,364-2,227 | 998-1,407 |
+| (c) stated shares, assumed turning gain of 15 t | 367-419 | 630 | 939-1,073 | 694 |
+| (d) with the road, stated shares | 872-1,412 | 1,416-1,984 | 2,035-3,358 | 1,837-2,590 |
+| (d) derived share 0.25 | 872-1,412 | 1,416-1,984 | 2,035-3,358 | 1,837-2,590 |
+| Net t a year in (c), stated shares | 3,325-5,491 | 2,085-2,922 | 1,370-2,311 | 1,754-2,475 |
 | Chance of never reaching the stable state | 0.86 | 0.84 | 0.84 | 0.88 |
 
-The floor still uses 18,100 t: it is a best case, and the deposition note's best case on the same area is higher (55,000 t).
+The floor still uses 18,100 t at Mount Keith: it is a best case, and the deposition note's best case on the same area is higher (55,000 t).
 
 Dumont (c), 2 % brucite, by share, turning gain and winter (bold: misses $202; 15 t is assumed, 21 t needs about weekly turning):
 
 | Share reacting anyway | Cold factor 0.59: 7.9 / 3.2 / 15 / 21 t | Cold factor 0.50: 7.9 / 3.2 / 15 / 21 t |
 |---|---|---|
-| 0.40 | **267** / **311** / **220** / 191 | **304** / **355** / **250** / **218** |
-| 0.50 | **267** / **311** / **220** / 191 | **304** / **355** / **250** / **218** |
-| 0.55 | **267** / **311** / **220** / 191 | **304** / **355** / **250** / **218** |
-| 0.25, derived | **273** / **320** / **224** / 195 | **312** / **365** / **256** / **222** |
+| 0.40 | **523** / **731** / **367** / **293** | **598** / **835** / **419** / **335** |
+| 0.50 | **523** / **731** / **367** / **293** | **598** / **835** / **419** / **335** |
+| 0.55 | **523** / **731** / **367** / **293** | **598** / **835** / **419** / **335** |
+| 0.25, derived | **523** / **731** / **367** / **293** | **598** / **835** / **419** / **335** |
 
-**Tonnes passing on (c): none.** On the stated shares Dumont would need a machine to cost $1,335-1,775.
+**Tonnes passing on (c): none.** On the stated shares Dumont would need a machine to cost $2,615-4,175.
 
 ### Where the thin-layer gain comes from, and what the alternatives cost
 
@@ -90,15 +90,15 @@ Dumont (c), stated shares, turning 3.2-7.9 t ([lifts.csv](lifts.csv)); target $2
 
 | Case | Cold factor 0.59 | Cold factor 0.50 |
 |---|---:|---:|
-| **Carried: thin layers on the planned area, and turning** | 267-311 | 304-355 |
-| Withdrawn: halved-rate gain without the area it needs | 179-203 | 204-232 |
-| Halved-rate gain, with a second 2,090 ha paid for | 708-806 | 829-943 |
-| Same-area gain scaled by area, not by tonnes | 523-731 | 598-835 |
-| Thin layers only, no turning, planned area | 274 | 322 |
-| Withdrawn: thin layers only, halved-rate gain without the area | 168-173 | 197-203 |
+| **Carried: thin layers on the planned area, gain per hectare as at Mount Keith, and turning** | 523-731 | 598-835 |
 | Turning only, no thin layers | 461-1,271 | 501-1,380 |
+| Thin layers only, no turning | 750 | 884 |
+| Halved-rate gain, with a second 2,090 ha paid for | 1,543-1,953 | 1,806-2,286 |
+| Withdrawn: same-area gain scaled by tonnes and brucite | 267-311 | 304-355 |
+| Withdrawn: halved-rate gain without the area it needs | 179-203 | 204-232 |
+| Withdrawn: thin layers only, halved-rate gain without the area | 168-173 | 197-203 |
 
-The withdrawn rows are not passes. They credit the gain and leave out what produces it.
+The withdrawn rows are not passes. They credit a gain and leave out what produces it: area, or a supply of CO2 to the surface. On this evidence thin layers do not pay for themselves beside turning at 7.9 t.
 
 ## Pass map: how much brucite Dumont needs
 
@@ -106,14 +106,16 @@ Lowest brucite content, percent, at which designed-in Dumont meets the target ([
 
 | Share reacting anyway | Cold factor 0.59: 7.9 / 3.2 / 15 / 21 t | Cold factor 0.50: 7.9 / 3.2 / 15 / 21 t |
 |---|---|---|
-| 0.40 | 2.84 / 3.22 / 2.28 / 1.89 | 3.34 / 3.75 / 2.77 / 2.29 |
-| 0.50 | 2.84 / 3.21 / 2.28 / 1.89 | 3.33 / 3.70 / 2.77 / 2.29 |
-| 0.55 | 2.84 / 3.21 / 2.28 / 1.89 | 3.33 / 3.70 / 2.77 / 2.29 |
-| 0.25, derived | 3.26 / 5.02 / 2.35 / 1.92 | 6.65 / none / 3.08 / 2.36 |
+| 0.40 | none / none / none / none | none / none / none / none |
+| 0.50 | none / none / none / none | none / none / none / none |
+| 0.55 | none / none / none / none | none / none / none / none |
+| 0.25, derived | none / none / none / none | none / none / none / none |
 
-"None" means not up to 10 %. At 2 % brucite the lowest turning gain that passes is 18.4 t a hectare a year in the shorter winter and 24.6 t in the longer, far above the 3.2-7.9 t that the cells support. The brucite edges are optimistic: the model lets the thin-layer gain grow in step with brucite and with tonnes, and neither has been tested. Or the central gain from thin layers on the same area, given at Mount Keith's tonnage, would have to be 15,600-18,300 t in the shorter winter and 18,300-23,000 t in the longer (11,000 used).
+"None" means not up to 10 %. At 2 % brucite the lowest turning gain that passes is 34.5 t a hectare a year in the shorter winter and more than 40 t in the longer, against the 3.2-7.9 t that the cells support.
 
-**What was found on brucite.** No measured percentage for Dumont tailings, ore or dunite. Mineral scans of 1,420 samples of this deposit exist, and the abundance of brucite was modelled from them (search summary of an [SRK page](https://www.srk.com/en/publications/estimating-metallurgical-variability-a-case-study) that refused the reader), so the number is known to the owners and could be asked for. A [2015 paper](https://www.imwa.info/docs/imwa_2015/IMWA2015_Hadji_Babacar_Kandji_069.pdf) finds brucite in one sample of pilot-plant tailings and says its excess magnesium "can be attributed to brucite". The oxides (MgO 42.49 %, SiO2 35.10 %, loss on ignition 16.15 %, carbon 0.15 % [S]) allow a balance:
+**No brucite content is a pass condition.** An earlier version of this table showed passes from about 3-4 % brucite. They came from letting the thin-layer gain grow with brucite and with tonnes on an unchanged area. They are withdrawn (last section).
+
+**What was found on brucite.** No measured average for Dumont tailings, ore or dunite; a [2013 paper](https://static1.squarespace.com/static/5806b872ff7c50adea9acb25/t/5869c19137c581270a27d9c6/1483325863614/Harrison+et+al,+2013+-+Environ+Sci+Technol.pdf) assumes 10-15 % in processed ore, from a 2011 paper that refused the reader. Mineral scans of 1,420 samples of this deposit exist, and the abundance of brucite was modelled from them (search summary of an [SRK page](https://www.srk.com/en/publications/estimating-metallurgical-variability-a-case-study) that refused the reader), so the number is known to the owners and could be asked for. A [2015 paper](https://www.imwa.info/docs/imwa_2015/IMWA2015_Hadji_Babacar_Kandji_069.pdf) finds brucite in one sample of pilot-plant tailings and says its excess magnesium "can be attributed to brucite". The oxides (MgO 42.49 %, SiO2 35.10 %, loss on ignition 16.15 %, carbon 0.15 % [S]) allow a balance:
 
 - All silica in serpentine leaves magnesium equal to 10.4 % brucite. Olivine cannot explain it: the sample holds more water than pure serpentine would.
 - If all the carbon sits in coalingite, a magnesium-iron carbonate known here, which takes ten magnesium per carbon, 3.1 % brucite is left.
@@ -126,8 +128,8 @@ So **about 3-10 % in that one sample [D]**, in line with "up to 10 %" and with t
 
 | (c) | [standing_s20](../standing_s20/README.md) (not revised) | [mineral_s20](../mineral_s20/README.md), retrofit | Here, designed in |
 |---|---:|---:|---:|
-| Derived share 0.25, 15 t | 199 (old lift gain) | 244 | 224 |
-| Stated shares 40-55 %, 3.2-7.9 t, both winters | not split | 290-386 | 267-355 |
+| Derived share 0.25, 15 t | 199 (old lift gain) | 399 | 367 |
+| Stated shares 40-55 %, 3.2-7.9 t, both winters | not split | 570-909 | 523-835 |
 
 The retrofit misses on every carried reading too.
 
@@ -135,42 +137,42 @@ The retrofit misses on every carried reading too.
 
 | Step, (c) | Dumont | Crawford |
 |---|---:|---:|
-| Retrofit (mineral_s20) | 297 / 290 / 290 | 733 / 708 / 708 |
-| + mine's own machines | 292 / 285 / 285 | 720 / 695 / 695 |
-| + measuring shared | 282 / 276 / 276 | 698 / 674 / 674 |
-| + one-off inside the mine's assessment | 273 / 267 / 267 | 677 / 654 / 654 |
-| Machines at contract farm rates instead | 302 / 295 / 295 | 749 / 724 / 724 |
-| Not adopted: $5-40 a pass | 248 / 242 / 242 | 614 / 593 / 593 |
+| Retrofit (mineral_s20) | 570 / 570 / 570 | 1,477 / 1,477 / 1,477 |
+| + mine's own machines | 560 / 560 / 560 | 1,450 / 1,450 / 1,450 |
+| + measuring shared | 541 / 541 / 541 | 1,407 / 1,407 / 1,407 |
+| + one-off inside the mine's assessment | 523 / 523 / 523 | 1,364 / 1,364 / 1,364 |
+| Machines at contract farm rates instead | 579 / 579 / 579 | 1,510 / 1,510 / 1,510 |
+| Not adopted: $5-40 a pass | 475 / 475 / 475 | 1,237 / 1,237 / 1,237 |
 
-Over all shares, carried gains and winters it is worth $23-32 at Dumont and $54 or more at Crawford. All three steps are judged, and none is in a published plan. Not charged, in the other direction: extra pipes and discharge points, and idle sectors.
+Over all shares, carried gains and winters it is worth $47-74 at Dumont and $113 or more at Crawford. All three steps are judged, and none is in a published plan. Not charged, in the other direction: extra pipes and discharge points, and idle sectors.
 
-**Pass price.** A farm disk on firm ground is not a dozer on a soft beach: a hired swamp dozer is $185-230 a hectare a pass ([evidence note](../evidence/tailings/README.md)). At $150-260 Dumont is $525-631.
+**Pass price.** A farm disk on firm ground is not a dozer on a soft beach: a hired swamp dozer is $185-230 a hectare a pass ([evidence note](../evidence/tailings/README.md)). At $150-260 Dumont is $1,035-1,447.
 
-The largest line is thin lifts: $135-162 of Dumont's total, against $46-55 for passes and $37-44 for measuring (cold factor 0.59) ([cost_lines.csv](cost_lines.csv)). Its cost per tonne of tailings and its gain are both modeled, never field-tested.
+The largest line is thin lifts: $266-373 of Dumont's total, against $90-126 for passes and $72-101 for measuring (cold factor 0.59) ([cost_lines.csv](cost_lines.csv)). Its cost per tonne of tailings and its gain are both modeled, never field-tested.
 
 ## What moves the Dumont figure ([sensitivity.csv](sensitivity.csv))
 
-Turning 7.9 t, cold factor 0.59, share 0.25 / 0.40 / 0.50 / 0.55 (base 273 / 267 / 267 / 267): brucite 1.5 % gives $365 / 356 / 356 / 356; 1.0 % gives $552 / 538 / 538 / 538; cold factor 0.50 gives $312 / 304 / 304 / 304, 0.45 gives $347 / 338 / 338 / 338. Farm contract rates for the machines give $302 / 295 / 295 / 295. A tailings area of 1,500 ha instead of 2,090 gives $306 / 267 / 266 / 266, half the area $384 / 288 / 270 / 267.
+Turning 7.9 t, cold factor 0.59, share 0.25 / 0.40 / 0.50 / 0.55 (base 523 / 523 / 523 / 523): brucite 1.5 % gives $704 / 704 / 704 / 704; 1.0 % gives $1,079 / 1,079 / 1,079 / 1,079; 2.5 % gives $460 / 460 / 460 / 460 and 12.5 % gives $460 / 460 / 460 / 460; cold factor 0.50 gives $598 / 598 / 598 / 598, 0.45 gives $666 / 666 / 666 / 666. Farm contract rates for the machines give $579 / 579 / 579 / 579. A tailings area of 1,500 ha instead of 2,090 gives $679 / 679 / 679 / 679, half the area $919 / 919 / 919 / 919.
 
 | To pass at 2 % brucite, cold factor 0.59 | 0.40, 7.9 t | 0.40, 3.2 t | 0.50, 7.9 t |
 |---|---:|---:|---:|
 | the mean pass price would have to be at most | no price | no price | no price |
-| thin lifts would have to cost at most, times the design | 0.55 | 0.35 | 0.55 |
+| thin lifts would have to cost at most, times the design | no cost | no cost | no cost |
 
 A registry may treat a thin-lift plan written into the permit as the mine's ordinary practice and credit nothing for it; this is only inside the 30 % refusal.
 
-Crawford's figures assume the injection leaves half the brucite for air. That is favorable: the company reports full brucite reaction in both laboratory samples [U]. With a quarter left it is $1,411 / 1,361 / 1,361 (shares 0.25 / 0.40 / 0.50), with a tenth $4,073 / 3,908 / 3,908. With no injection, which is not the plan, $333 / 322 / 322 against $202.
+Crawford's figures assume the injection leaves half the brucite for air. That is favorable: the company reports full brucite reaction in both laboratory samples [U]. With a quarter left it is $2,986 / 2,986 / 2,986 (shares 0.25 / 0.40 / 0.50), with a tenth $10,354 / 10,354 / 10,354. With no injection, which is not the plan, $655 / 655 / 655 against $202.
 
 ## Measure before the mine is built
 
-Brucite by assay of pilot-plant tailings of that ore first: it costs least and can end the case. Then paired outdoor plots through two thaw seasons, carbon measured in the solids: uptake of untouched thick lifts; extra from about 12 passes a year, and from 10 cm rotated lifts against thick; how much of a soft thickened beach a machine can work, and its cost. The gain of thin layers **on the same area, in material with brucite, comes before turning**: it carries most of the tonnes, and no field test of it was found. Dumont would pass if the facility could be credited about **14,400 t a year** on average: 1.32 times the draws at share 0.50 and 7.9 t, 1.32 times at 0.40 and 7.9 t, 1.54 times at 0.40 and 3.2 t, 1.58 times at the derived share and 3.2 t, all at a cold factor of 0.59 ([needed.csv](needed.csv)). Below that, build the plan without carbon income.
+Uptake per hectare decides, so paired outdoor plots come first, with a brucite assay of the same tailings (a low grade can end the case, a high one cannot make it). Plots run through two thaw seasons, carbon measured in the solids: uptake of untouched thick lifts; extra from about 12 passes a year, and from 10 cm rotated lifts against thick; how much of a soft thickened beach a machine can work, and its cost. The gain of thin layers **on the same area, in material with brucite, comes before turning**: no field test of it was found, and uptake must be measured per hectare at two brucite contents. Dumont would pass if the facility could be credited about **14,400 t a year** on average: 2.57 times the draws at share 0.50 and 7.9 t, 2.57 times at 0.40 and 7.9 t, 3.55 times at 0.40 and 3.2 t, 3.55 times at the derived share and 3.2 t, all at a cold factor of 0.59 ([needed.csv](needed.csv)). Below that, build the plan without carbon income.
 
 ## Limits
 
 - Pass price, shared-measuring fraction, one-off, dates after each company's own, and all risks are judged.
 - The reacted share enters by scaling from Mount Keith; it is not a measurement at Dumont.
-- Road (d): at a 50 % refusal once built, Dumont is $499 on the stated shares and $512 on the derived one (7.9 t).
-- Thin-layer uptake is scaled from Mount Keith by tonnes. Scaled by area instead it is far lower (see the table above), so the carried figure leans to the favorable side.
+- Road (d): at a 50 % refusal once built, Dumont is $984 on the stated shares and $984 on the derived one (7.9 t).
+- Thin-layer and untouched uptake are carried per hectare from Mount Keith, a hot dry site, reduced for winter only. No test has measured either against brucite content, or on a beach rising 1.3 m a year.
 - No new dam or land is charged: rotation is assumed to fit the planned footprint, which central-cone and dam designs may not allow. Dust, asbestos and dam safety are barely priced.
 - Dumont's and Crawford's surface facilities stop receiving tailings after under two decades.
 
@@ -252,12 +254,12 @@ Uptake followed time more than turns, so turns 18 days apart may each yield more
 
 ## After the red team (2 January 2027)
 
-A fresh AI session was asked to attack the conclusion. This section and the tables above replace every result in the sections before it. The author recomputed the main cases separately and agrees: $263-379, before the two winter changes below.
+A fresh AI session was asked to attack the conclusion. Its figures ($267-355) were carried for an hour and are replaced by the last section and the tables above. The author recomputed the main cases separately and agrees: $263-379, before the two winter changes below.
 
 **Most of the tonnes rested on a gain the design had not paid for: the attack is right.**
 
 - The 18,100 t is arithmetic: 39,800 t of sampled uptake, raised from 55 to 80 % of the brucite reacted.
-- The source for the 80 % is one line in [research-institute slides](https://www.mriwa.wa.gov.au/wp-content/uploads/2025/06/Oskierski-Tech-MRIWA.pdf) on a 2014 model study: over 80 % can react at Mount Keith if the deposition rate falls from 50 to 25 cm a year. The slide gives no layer thickness, area or exposure time. The paper itself refused the reader.
+- The source for the 80 % is one line in [research-institute slides](https://www.mriwa.wa.gov.au/wp-content/uploads/2025/06/Oskierski-Tech-MRIWA.pdf) on a 2014 model study: over 80 % can react at Mount Keith if the deposition rate falls from 50 to 25 cm a year. The slide gives no layer thickness or area. Its graph does show time (corrected after the third source audit): by eye, reaction stops near 45 days at 50 cm a year and near 90 days at 25 cm, so the gain comes with twice the exposure. The paper itself refused the reader.
 - At the same tonnage a halved rate means about twice the area. Rotating thin layers inside the planned area leaves the yearly rise as it was. The script charged $0.04 a tonne of tailings for rotation and nothing for area, yet took the whole gain. About 85 % of Dumont's net tonnes came from it (13,700 of 16,200 at share 0.40 and 7.9 t).
 - Dumont would rise about 1.3 m a year [D, at 1.4 t per cubic metre], not 0.5. To reach 25 cm it would need about five times its area, not two. The reacted shares of 40-55 % were also stated for Mount Keith's slower rise.
 - Two earlier checks by the second session passed this input without seeing the mismatch.
@@ -282,3 +284,56 @@ A fresh AI session was asked to attack the conclusion. This section and the tabl
 **Result in one sentence.** At the assumed 2 % brucite, Dumont designed in misses on every carried reading; it would pass only if thin layers on the same area gave the gain that the source models for a halved deposition rate, and then only in the shorter winter.
 
 That makes brucite content and the same-area gain of thin layers the two things to measure. From about 3-4 % brucite the model passes on the stated shares in both winters; one sample suggests 3-10 %, by this study's arithmetic.
+
+## After the third source audit (2 January 2027)
+
+A fresh session [audited the figures the section above rests on](../evidence/verification_s20/findings_e.md): 29 of 35 match. This section and the tables above it replace all earlier results.
+
+**What is known about Dumont's brucite.** No page opened gives a measured average.
+
+| Source | What it says | Kind |
+|---|---|---|
+| [University slides](https://www.uqat.ca/forum-planetere/doc/2_B_Kandji.pdf) | the materials may hold up to 10 % | [S] an upper value; no sample count |
+| [Harrison 2013](https://static1.squarespace.com/static/5806b872ff7c50adea9acb25/t/5869c19137c581270a27d9c6/1483325863614/Harrison+et+al,+2013+-+Environ+Sci+Technol.pdf) | 10-15 % in processed ore, "assuming homogeneous brucite distribution" | [A] in that paper, credited to Pronost 2011, which refused the reader |
+| [2015 paper](https://www.imwa.info/docs/imwa_2015/IMWA2015_Hadji_Babacar_Kandji_069.pdf) | oxides of one pilot tailings sample | [D] 3-10 % by this study's balance |
+| This study | 2 % | [A] set before any Dumont figure was found; similar to other nickel mines (1.6-2.5 %) |
+
+So 2 % may well be too low. That would matter only if more brucite meant more CO2 from air.
+
+**It does not, on this evidence. Supply of CO2 sets the rate.**
+
+- At Mount Keith passive carbonation is [limited by the supply of CO2](https://goldschmidtabstracts.info/2013/1262.pdf) [S, field data and model].
+- In the [Dumont field cells](https://studio.m-anage.com/agu/fm14/webprogram/Paper23135.html) CO2 falls from about 390 ppm at the surface to about 100 near the bottom, and "CO2 supply driven by diffusion is the limiting step" [M].
+- In a [Crawford column](https://www.resource-capital.ch/en/news/view/canada-nickel-demonstrates-carbon-sequestration-potential-of-tailings-from-the-crawford-nickel-sulphide-project/) the top centimetre took up 17.5 kg a tonne and the whole column 4.2 [M, company].
+
+| Uptake, t of CO2 a hectare a year | |
+|---|---:|
+| Measured, untouched: Dumont tailings column; Dumont coarse rock | 0.5-8; up to 14 |
+| Measured, untouched: Diavik (subarctic); Mount Keith | about 4; 24 |
+| Quoted second-hand: Clinton Creek asbestos tailings, Yukon, average since 1978 ([Wilson 2011](https://static1.squarespace.com/static/5806b872ff7c50adea9acb25/t/65e4e4f3adb356594ecdcc7b/1709499639179/Wilson+et+al,+2011+-+Environ+Sci+Technol.pdf)) | 62 |
+| Model, Dumont at 2 %, thin-layer gain alone: now; before | 3; 9 |
+| The same at 3.5 %, before; at 12.5 %, before | 15; 23-29 |
+| Model total (untouched, layers, turning) at 12.5 %, before | 49-61 |
+
+[Model rows D, shorter winter, central.] The old model let the gain grow with brucite and with tonnes on an unchanged area. At 12.5 % its total was two to two and a half times Mount Keith's sampled rate and at least six times the best Dumont tailings column. No source supports that gain on this area. Clinton Creek's 62 t, if right, shows that some tailings do better; it is another material in another kind of pile, and its own source was not opened.
+
+**Changed.** The thin-layer gain is now carried per hectare, as untouched uptake already was: 6.6 t at Mount Keith before winter, lower below 2.5 % brucite, no higher above it. The same rule is in [mineral_s20](../mineral_s20/README.md) and [newmine2_s20](../newmine2_s20/README.md). It is still a model [D]; no field test of thin layers was found.
+
+| Dumont designed in, (c), target $202 | Withdrawn twice | Now |
+|---|---:|---:|
+| Stated shares, shorter winter | 177-201, then 267-311 | **523-731** |
+| Stated shares, longer winter | 212-241, then 304-355 | **598-835** |
+| Any brucite content of 2.5 % or more, both winters | read as a pass from about 3-4 % | **460-700** |
+| Turning only | not run, then 461-1,380 | 461-1,380 |
+
+Thin layers now cost more than they bring at a turning gain of 7.9 t and less than they bring at 3.2 t. With a second 2,090 ha paid for, Dumont is $1,543-2,286.
+
+**Other audit items.** The slide's time axis is corrected above. Dumont's 2,090 ha is on no page; it is derived. Crawford's C$220 million (used only for the cost of a second area) and its 1.61 % brucite come from a study too large to re-open. That injection uses half of Crawford's brucite is this study's assumption; the company gives no share.
+
+**Where Dumont stands, in bounds.**
+
+- At the assumed 2 % brucite it misses on every carried reading: $523-835 against $202.
+- Brucite content is not a pass condition. At any content of 2.5 % or more it is $460-700.
+- A pass would need a turning gain of 34.5 and more than 40 t a hectare a year in the shorter and longer winter at 2 % brucite, against 3.2-7.9 t supported, or a thin-layer gain per hectare several times what the model gives. Neither has been measured.
+
+**Result in one sentence.** Dumont designed in misses, at any brucite content, because air does not reach the tailings fast enough in this model; only a measured uptake per hectare far above today's evidence would change that.

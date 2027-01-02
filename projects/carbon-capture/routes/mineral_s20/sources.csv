@@ -11,6 +11,9 @@ baseline_t3,../baseline_t3/common_c0.csv,current cost by situation,repository fi
 web,none,no web page opened for this note,not applicable
 paulo2023,https://static1.squarespace.com/static/5806b872ff7c50adea9acb25/t/65e4debcabb59e1f083b0e33/1709498065427/Paulo+et+al.%2C+2023+-+Appl+Geochem.pdf,[S] model: about 40 % of the brucite added at Mount Keith carbonates,read by the audit session
 zeyen2022,"https://static1.squarespace.com/static/5806b872ff7c50adea9acb25/t/65e4e0cb4687304c21f951ff/1709498583960/Zeyen+et+al,+2022+-+Frontiers+in+Climate.pdf",[S] half of the brucite carbonated before burial; no measurement given there,read by the audit session
-mriwa2025,https://www.mriwa.wa.gov.au/wp-content/uploads/2025/06/Oskierski-Tech-MRIWA.pdf,"[S] about 55 % at Mount Keith; over 80 % of brucite can react if the deposition rate falls from 50 to 25 cm a year (credited to Wilson 2014); no thickness, area or exposure time",read again after the red team
+mriwa2025,https://www.mriwa.wa.gov.au/wp-content/uploads/2025/06/Oskierski-Tech-MRIWA.pdf,[S] about 55 % at Mount Keith; over 80 % of brucite can react if the deposition rate falls from 50 to 25 cm a year (credited to Wilson 2014); no thickness or area; graph against days,read again after the red team
 audit,../evidence/verification_s20/README.md,share readings; 21 t from the cells; V1 price,repository note read
 deposition_note,../minerals/deposition/README.md,"[D] thin layers on the same area at Mount Keith: 11,000 t a year central (1,000-55,000)","sibling note, model"
+harrison_abstract2013,https://goldschmidtabstracts.info/2013/1262.pdf,[S] passive carbonation at Mount Keith limited by the supply of CO2,opened; read as text
+dumont_cells_agu2014,https://studio.m-anage.com/agu/fm14/webprogram/Paper23135.html,[M] CO2 about 390 ppm at the surface to about 100 near the bottom of a Dumont waste cell; diffusion of CO2 is the limiting step,opened
+audit_e,../evidence/verification_s20/findings_e.md,third source audit,repository note read

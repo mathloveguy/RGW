@@ -1,16 +1,17 @@
-# Do the 20 % campaign's cited figures match their sources? (batches A to D)
+# Do the 20 % campaign's cited figures match their sources? (batches A to E)
 
-> **Later finding (2 January 2027, red team):** the Dumont, Mount Keith and fourth-Icelandic figures from the audits below are superseded: Iceland is $242 against $184, Dumont designed in $267-355 against $202 (a miss; "passes in part" is withdrawn), Mount Keith $248-362 against $121 (see the last section).
+> **Later finding (2 January 2027):** current figures, after the red team, the fifth audit and a packing correction: Dumont designed in $523-835 against $202 (retrofit $570-909), at any brucite content; Mount Keith $248-362 against $121; Iceland $248 (sixth design) and $253 (fourth) against $184. Older figures below, including $267-355 and $242, are superseded.
 
 2 January 2027. AI audits by fresh sessions, one per batch, each followed by AI adjudication. Desk work: nothing measured, nobody contacted, no expert review. It asks whether a cited figure is on the cited page with the same meaning, and does not test whether the source, model or assumption is right.
 
-**Result.** Of 142 figures, 100 match. Four differ, nine carry another meaning (one of them withdrawn on adjudication), 13 are not on the cited page and 16 would not open. No machine result turns a miss into a pass or the reverse. The audits moved the two closest results **away** from the target: Dumont with carbonation designed in became $177-241 against $202 and passes or misses with the length of the winter, and the fourth Icelandic design became $227 against $184.
+**Result.** Of 177 figures, 129 match. Five differ, nine carry another meaning (one of them withdrawn on adjudication), 15 are not on the cited page and 19 would not open. No machine result turns a miss into a pass or the reverse. The audits and the checks that followed moved the two results then closest **away** from the target: Dumont with carbonation designed in is now $523-835 against $202, and the fourth Icelandic design $253 against $184.
 
 ## What changed after each audit
 
 - **Batches A and B (machines; mines and sea).** One machine finding was withdrawn; no machine result changed. The mine notes were revised: the quarter reading became a derived pessimistic case, Dumont's 2 % brucite was tagged assumed, and the cells' uptake became 21 t. Designed-in Dumont stood at $153-201, then $153-241 once winter was carried as a range. Both are superseded.
 - **Batch C (three later machine notes).** The release heat of the fourth Icelandic design moved to an assumed 4.0 MWh, taking it from $213 to $227; about 15,000 t, not 59,000, of permit room is open.
 - **Batch D (revised mine notes; plant carbon).** The 15 t turning gain is on no page. At the 3.2-7.9 t that the cells support, designed-in Dumont is $177-241 and the retrofit $192-262; only the assumed 15 t passes in both winters. Several plant-carbon rows were relabelled or repriced; that note stays outside the study's subject.
+- **Batch E (mine sections written after the red team; a new mine note).** No figure that was carried changed on the audit alone. Its adjudication found that supply of CO2 limits uptake, so the thin-layer gain is now held per hectare: designed-in Dumont went from $267-355 to $523-835, and brucite content stopped being a pass condition.
 
 ## What was audited
 
@@ -19,18 +20,19 @@
 
 - **Batch C, later machines, 37 figures:** [iceland3_s20](../../iceland3_s20/README.md), [iceland4_s20](../../iceland4_s20/README.md), [towers_s20](../../towers_s20/README.md). Record: [audit_c.csv](audit_c.csv), [findings_c.md](findings_c.md).
 - **Batch D, revised mine notes and plant carbon, 35 figures:** [newmine_s20](../../newmine_s20/README.md), [mineral_s20](../../mineral_s20/README.md), [biogenic_s20](../../biogenic_s20/README.md). Record: [audit_d.csv](audit_d.csv), [findings_d.md](findings_d.md).
+- **Batch E, sections written after the red team, 35 figures:** [newmine_s20](../../newmine_s20/README.md), [mineral_s20](../../mineral_s20/README.md), [newmine2_s20](../../newmine2_s20/README.md). Record: [audit_e.csv](audit_e.csv), [findings_e.md](findings_e.md).
 
 This is not a random sample. [standing_s20](../../standing_s20/README.md) was not audited as a note. The findings files are kept as their authors wrote them; where they differ from the adjudications below, the adjudications hold.
 
-| Verdict | A | B | C | D | All |
-|---|---:|---:|---:|---:|---:|
-| Matches | 28 | 24 | 28 | 20 | 100 |
-| Differs | 0 | 2 | 0 | 2 | 4 |
-| Used with another meaning | 0 | 1 | 3 | 4 | 8 |
-| Not found in the cited source | 3 | 2 | 0 | 8 | 13 |
-| Would not open, not verified | 3 | 6 | 6 | 1 | 16 |
-| Withdrawn on adjudication (filed as another meaning) | 1 | 0 | 0 | 0 | 1 |
-| **Total** | **35** | **35** | **37** | **35** | **142** |
+| Verdict | A | B | C | D | E | All |
+|---|---:|---:|---:|---:|---:|---:|
+| Matches | 28 | 24 | 28 | 20 | 29 | 129 |
+| Differs | 0 | 2 | 0 | 2 | 1 | 5 |
+| Used with another meaning | 0 | 1 | 3 | 4 | 0 | 8 |
+| Not found in the cited source | 3 | 2 | 0 | 8 | 2 | 15 |
+| Would not open, not verified | 3 | 6 | 6 | 1 | 3 | 19 |
+| Withdrawn on adjudication (filed as another meaning) | 1 | 0 | 0 | 0 | 0 | 1 |
+| **Total** | **35** | **35** | **37** | **35** | **35** | **177** |
 
 ## Batch A: findings and adjudication
 
@@ -74,6 +76,15 @@ Plant carbon ([biogenic_s20](../../biogenic_s20/README.md), last section):
 5. **Pulp mill, tonnes avoided against captured: wrong for Alberta, right for Korea** (capture $114 -> $96; Korea $213 -> $206 and $305 -> $298).
 6. **Alberta storage price: right,** assumed; $15 more brings $158 to $175, the target itself.
 
+## Batch E: findings and adjudication
+
+The mine notes' checker judged them ([newmine_s20](../../newmine_s20/README.md) and [mineral_s20](../../mineral_s20/README.md), "After the third source audit").
+
+1. **The slide's time axis: the audit is right.** The note had said the slide gave no exposure time.
+2. **Dumont's 2,090 ha** is on no page and stays derived. **Half of Crawford's brucite used by injection** is the study's assumption.
+3. **Would not open:** Crawford's C$220 million and 1.61 % brucite, and Rönnbäcken's 30 Mt a year.
+4. **A 10-15 % brucite assumption in a cited paper** led the checker to ask what limits uptake. Supply of CO2 does. The thin-layer gain is now held per hectare, with no increase above 2.5 % brucite: designed-in Dumont is $523-835, the retrofit $570-909, Mount Keith unchanged at $248-362, and brucite content is no longer a pass condition.
+
 ## Where the results stood after batch D
 
 [dumont_grid.csv](dumont_grid.csv) is the record of scratch reruns made on copies of two scripts after batch B; it is not part of the harness, and the revised notes supersede it.
@@ -96,7 +107,9 @@ Plant carbon ([biogenic_s20](../../biogenic_s20/README.md), last section):
 - Batch C: glycinate against MEA in a membrane contactor; a 2024 amino-acid degradation study; the Quest availability report; the Kenyan geothermal average price; the River Bend environmental report; the Jim Bridger plan.
 - Batch D: the page on mineral scans of 1,420 Dumont samples.
 
-Next: a measured brucite grade for Dumont's tailings and a measured gain from turning at the spacing a mine would use; for Iceland, a measured release heat.
+Batch E: Crawford's tailings facility cost and brucite grade; Rönnbäcken's tonnage.
+
+Next: a measured uptake of CO2 per hectare on thin layers of nickel tailings; for Iceland, a measured release heat and solvent loss.
 
 ## Red team (2 January 2027)
 
@@ -106,4 +119,4 @@ A fresh AI session was asked to attack the study's conclusion from both sides: t
 
 **Did not carry.** The misread-pilot saving lapses with the gate. The plant count stays at 100 and today's cost is unchanged. Thin layers without turning look cheaper only on the withdrawn gain.
 
-**What moved** (stable-state expected cost, dollars a net tonne): Iceland $227 -> $242 and Kenya $294 -> $313; Dumont designed in $177-241 -> $267-355 (target $202), so "passes in part" is withdrawn; retrofit $192-262 -> $290-386; Mount Keith $179-256 -> $248-362 (target $121). No design passes. No source audit was made of the corrected figures.
+**What moved** (stable-state expected cost, dollars a net tonne), through the red team and the later checks: Iceland $227 -> $253 for the fourth design (Kenya $294 -> $324), with the [sixth design](../../iceland6_s20/README.md) now closest at $248 and $312; Dumont designed in $177-241 -> $523-835 (target $202), so "passes in part" is withdrawn; retrofit $192-262 -> $570-909; Mount Keith $179-256 -> $248-362 (target $121). No design passes. The intermediate figures were replaced by a packing-sizing correction (Iceland) and by holding the thin-layer gain per hectare (mines). The figures in [redteam.csv](redteam.csv) are those of the red-team round, with later replacements marked.

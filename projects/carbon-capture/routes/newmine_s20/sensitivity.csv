@@ -1,117 +1,125 @@
 site,reacted_share,change,usd_per_net_t
-Dumont,0.25 derived,retrofit (mineral_s20 inputs),297
-Dumont,0.25 derived,+ mine's own machines,292
-Dumont,0.25 derived,+ shared measuring,282
-Dumont,0.25 derived,+ smaller one-off: designed in,273
-Dumont,0.25 derived,not adopted: pass price 5/12/40 (mineral_s20 V1),248
-Dumont,0.25 derived,pass price at contract farm rates 30/50/80,302
-Dumont,0.25 derived,measuring not shared,283
-Dumont,0.40,retrofit (mineral_s20 inputs),290
-Dumont,0.40,+ mine's own machines,285
-Dumont,0.40,+ shared measuring,276
-Dumont,0.40,+ smaller one-off: designed in,267
-Dumont,0.40,not adopted: pass price 5/12/40 (mineral_s20 V1),242
-Dumont,0.40,pass price at contract farm rates 30/50/80,295
-Dumont,0.40,measuring not shared,276
-Dumont,0.50,retrofit (mineral_s20 inputs),290
-Dumont,0.50,+ mine's own machines,285
-Dumont,0.50,+ shared measuring,276
-Dumont,0.50,+ smaller one-off: designed in,267
-Dumont,0.50,not adopted: pass price 5/12/40 (mineral_s20 V1),242
-Dumont,0.50,pass price at contract farm rates 30/50/80,295
-Dumont,0.50,measuring not shared,276
-Dumont,0.55,retrofit (mineral_s20 inputs),290
-Dumont,0.55,+ mine's own machines,285
-Dumont,0.55,+ shared measuring,276
-Dumont,0.55,+ smaller one-off: designed in,267
-Dumont,0.55,not adopted: pass price 5/12/40 (mineral_s20 V1),242
-Dumont,0.55,pass price at contract farm rates 30/50/80,295
-Dumont,0.55,measuring not shared,276
-Crawford,0.25 derived,retrofit (mineral_s20 inputs),733
-Crawford,0.25 derived,+ mine's own machines,720
-Crawford,0.25 derived,+ shared measuring,698
-Crawford,0.25 derived,+ smaller one-off: designed in,677
-Crawford,0.25 derived,not adopted: pass price 5/12/40 (mineral_s20 V1),614
-Crawford,0.25 derived,pass price at contract farm rates 30/50/80,749
-Crawford,0.25 derived,measuring not shared,699
-Crawford,0.40,retrofit (mineral_s20 inputs),708
-Crawford,0.40,+ mine's own machines,695
-Crawford,0.40,+ shared measuring,674
-Crawford,0.40,+ smaller one-off: designed in,654
-Crawford,0.40,not adopted: pass price 5/12/40 (mineral_s20 V1),593
-Crawford,0.40,pass price at contract farm rates 30/50/80,724
-Crawford,0.40,measuring not shared,675
-Crawford,0.50,retrofit (mineral_s20 inputs),708
-Crawford,0.50,+ mine's own machines,695
-Crawford,0.50,+ shared measuring,674
-Crawford,0.50,+ smaller one-off: designed in,654
-Crawford,0.50,not adopted: pass price 5/12/40 (mineral_s20 V1),593
-Crawford,0.50,pass price at contract farm rates 30/50/80,724
-Crawford,0.50,measuring not shared,675
-Crawford,0.55,retrofit (mineral_s20 inputs),708
-Crawford,0.55,+ mine's own machines,695
-Crawford,0.55,+ shared measuring,674
-Crawford,0.55,+ smaller one-off: designed in,654
-Crawford,0.55,not adopted: pass price 5/12/40 (mineral_s20 V1),593
-Crawford,0.55,pass price at contract farm rates 30/50/80,724
-Crawford,0.55,measuring not shared,675
-Dumont,0.25 derived,brucite 1.0 % instead of the assumed 2.0 %,552
-Dumont,0.40,brucite 1.0 % instead of the assumed 2.0 %,538
-Dumont,0.50,brucite 1.0 % instead of the assumed 2.0 %,538
-Dumont,0.55,brucite 1.0 % instead of the assumed 2.0 %,538
-Dumont,0.25 derived,brucite 1.5 % instead of 2.0 %,365
-Dumont,0.40,brucite 1.5 % instead of 2.0 %,356
-Dumont,0.50,brucite 1.5 % instead of 2.0 %,356
-Dumont,0.55,brucite 1.5 % instead of 2.0 %,356
-Dumont,0.25 derived,cold factor 0.58 (five months of twelve),277
-Dumont,0.40,cold factor 0.58 (five months of twelve),270
-Dumont,0.50,cold factor 0.58 (five months of twelve),270
-Dumont,0.55,cold factor 0.58 (five months of twelve),270
-Dumont,0.25 derived,cold factor 0.50 (April lost too),312
-Dumont,0.40,cold factor 0.50 (April lost too),304
-Dumont,0.50,cold factor 0.50 (April lost too),304
-Dumont,0.55,cold factor 0.50 (April lost too),304
-Dumont,0.25 derived,cold factor 0.45 instead of 0.59,347
-Dumont,0.40,cold factor 0.45 instead of 0.59,338
-Dumont,0.50,cold factor 0.45 instead of 0.59,338
-Dumont,0.55,cold factor 0.45 instead of 0.59,338
-Dumont,0.25 derived,"tailings area 1,500 ha instead of 2,090",306
-Dumont,0.40,"tailings area 1,500 ha instead of 2,090",267
-Dumont,0.50,"tailings area 1,500 ha instead of 2,090",266
-Dumont,0.55,"tailings area 1,500 ha instead of 2,090",266
-Dumont,0.25 derived,tailings area halved,384
-Dumont,0.40,tailings area halved,288
-Dumont,0.50,tailings area halved,270
-Dumont,0.55,tailings area halved,267
-Crawford,0.25 derived,a quarter of the brucite left for air after slurry injection,1411
-Crawford,0.40,a quarter of the brucite left for air after slurry injection,1361
-Crawford,0.50,a quarter of the brucite left for air after slurry injection,1361
-Crawford,0.55,a quarter of the brucite left for air after slurry injection,1361
-Crawford,0.25 derived,a tenth left for air,4073
-Crawford,0.40,a tenth left for air,3908
-Crawford,0.50,a tenth left for air,3908
-Crawford,0.55,a tenth left for air,3908
-Crawford,0.25 derived,no injection: all left for air,333
-Crawford,0.40,no injection: all left for air,322
-Crawford,0.50,no injection: all left for air,322
-Crawford,0.55,no injection: all left for air,322
-Baptiste,0.25 derived,brucite 1.0 % instead of 1.8 %,695
-Baptiste,0.40,brucite 1.0 % instead of 1.8 %,543
-Baptiste,0.50,brucite 1.0 % instead of 1.8 %,523
-Baptiste,0.55,brucite 1.0 % instead of 1.8 %,521
-Dumont,0.25 derived,(d) refusal 0.50 once built,512
-Dumont,0.25 derived,(d) mine certain to be built,373
-Dumont,0.40,(d) refusal 0.50 once built,499
-Dumont,0.40,(d) mine certain to be built,364
-Dumont,0.50,(d) refusal 0.50 once built,499
-Dumont,0.50,(d) mine certain to be built,364
-Dumont,0.55,(d) refusal 0.50 once built,499
-Dumont,0.55,(d) mine certain to be built,364
-Crawford,0.25 derived,(d) refusal 0.50 once built,1122
-Crawford,0.25 derived,(d) mine certain to be built,834
-Crawford,0.40,(d) refusal 0.50 once built,1085
-Crawford,0.40,(d) mine certain to be built,806
-Crawford,0.50,(d) refusal 0.50 once built,1085
-Crawford,0.50,(d) mine certain to be built,806
-Crawford,0.55,(d) refusal 0.50 once built,1085
-Crawford,0.55,(d) mine certain to be built,806
+Dumont,0.25 derived,retrofit (mineral_s20 inputs),570
+Dumont,0.25 derived,+ mine's own machines,560
+Dumont,0.25 derived,+ shared measuring,541
+Dumont,0.25 derived,+ smaller one-off: designed in,523
+Dumont,0.25 derived,not adopted: pass price 5/12/40 (mineral_s20 V1),475
+Dumont,0.25 derived,pass price at contract farm rates 30/50/80,579
+Dumont,0.25 derived,measuring not shared,542
+Dumont,0.40,retrofit (mineral_s20 inputs),570
+Dumont,0.40,+ mine's own machines,560
+Dumont,0.40,+ shared measuring,541
+Dumont,0.40,+ smaller one-off: designed in,523
+Dumont,0.40,not adopted: pass price 5/12/40 (mineral_s20 V1),475
+Dumont,0.40,pass price at contract farm rates 30/50/80,579
+Dumont,0.40,measuring not shared,542
+Dumont,0.50,retrofit (mineral_s20 inputs),570
+Dumont,0.50,+ mine's own machines,560
+Dumont,0.50,+ shared measuring,541
+Dumont,0.50,+ smaller one-off: designed in,523
+Dumont,0.50,not adopted: pass price 5/12/40 (mineral_s20 V1),475
+Dumont,0.50,pass price at contract farm rates 30/50/80,579
+Dumont,0.50,measuring not shared,542
+Dumont,0.55,retrofit (mineral_s20 inputs),570
+Dumont,0.55,+ mine's own machines,560
+Dumont,0.55,+ shared measuring,541
+Dumont,0.55,+ smaller one-off: designed in,523
+Dumont,0.55,not adopted: pass price 5/12/40 (mineral_s20 V1),475
+Dumont,0.55,pass price at contract farm rates 30/50/80,579
+Dumont,0.55,measuring not shared,542
+Crawford,0.25 derived,retrofit (mineral_s20 inputs),1477
+Crawford,0.25 derived,+ mine's own machines,1450
+Crawford,0.25 derived,+ shared measuring,1407
+Crawford,0.25 derived,+ smaller one-off: designed in,1364
+Crawford,0.25 derived,not adopted: pass price 5/12/40 (mineral_s20 V1),1237
+Crawford,0.25 derived,pass price at contract farm rates 30/50/80,1510
+Crawford,0.25 derived,measuring not shared,1408
+Crawford,0.40,retrofit (mineral_s20 inputs),1477
+Crawford,0.40,+ mine's own machines,1450
+Crawford,0.40,+ shared measuring,1407
+Crawford,0.40,+ smaller one-off: designed in,1364
+Crawford,0.40,not adopted: pass price 5/12/40 (mineral_s20 V1),1237
+Crawford,0.40,pass price at contract farm rates 30/50/80,1510
+Crawford,0.40,measuring not shared,1408
+Crawford,0.50,retrofit (mineral_s20 inputs),1477
+Crawford,0.50,+ mine's own machines,1450
+Crawford,0.50,+ shared measuring,1407
+Crawford,0.50,+ smaller one-off: designed in,1364
+Crawford,0.50,not adopted: pass price 5/12/40 (mineral_s20 V1),1237
+Crawford,0.50,pass price at contract farm rates 30/50/80,1510
+Crawford,0.50,measuring not shared,1408
+Crawford,0.55,retrofit (mineral_s20 inputs),1477
+Crawford,0.55,+ mine's own machines,1450
+Crawford,0.55,+ shared measuring,1407
+Crawford,0.55,+ smaller one-off: designed in,1364
+Crawford,0.55,not adopted: pass price 5/12/40 (mineral_s20 V1),1237
+Crawford,0.55,pass price at contract farm rates 30/50/80,1510
+Crawford,0.55,measuring not shared,1408
+Dumont,0.25 derived,brucite 1.0 % instead of the assumed 2.0 %,1079
+Dumont,0.40,brucite 1.0 % instead of the assumed 2.0 %,1079
+Dumont,0.50,brucite 1.0 % instead of the assumed 2.0 %,1079
+Dumont,0.55,brucite 1.0 % instead of the assumed 2.0 %,1079
+Dumont,0.25 derived,brucite 1.5 % instead of 2.0 %,704
+Dumont,0.40,brucite 1.5 % instead of 2.0 %,704
+Dumont,0.50,brucite 1.5 % instead of 2.0 %,704
+Dumont,0.55,brucite 1.5 % instead of 2.0 %,704
+Dumont,0.25 derived,brucite 2.5 %,460
+Dumont,0.40,brucite 2.5 %,460
+Dumont,0.50,brucite 2.5 %,460
+Dumont,0.55,brucite 2.5 %,460
+Dumont,0.25 derived,brucite 12.5 % (middle of the 10-15 % assumed in a 2013 paper),460
+Dumont,0.40,brucite 12.5 % (middle of the 10-15 % assumed in a 2013 paper),460
+Dumont,0.50,brucite 12.5 % (middle of the 10-15 % assumed in a 2013 paper),460
+Dumont,0.55,brucite 12.5 % (middle of the 10-15 % assumed in a 2013 paper),460
+Dumont,0.25 derived,cold factor 0.58 (five months of twelve),530
+Dumont,0.40,cold factor 0.58 (five months of twelve),530
+Dumont,0.50,cold factor 0.58 (five months of twelve),530
+Dumont,0.55,cold factor 0.58 (five months of twelve),530
+Dumont,0.25 derived,cold factor 0.50 (April lost too),598
+Dumont,0.40,cold factor 0.50 (April lost too),598
+Dumont,0.50,cold factor 0.50 (April lost too),598
+Dumont,0.55,cold factor 0.50 (April lost too),598
+Dumont,0.25 derived,cold factor 0.45 instead of 0.59,666
+Dumont,0.40,cold factor 0.45 instead of 0.59,666
+Dumont,0.50,cold factor 0.45 instead of 0.59,666
+Dumont,0.55,cold factor 0.45 instead of 0.59,666
+Dumont,0.25 derived,"tailings area 1,500 ha instead of 2,090",679
+Dumont,0.40,"tailings area 1,500 ha instead of 2,090",679
+Dumont,0.50,"tailings area 1,500 ha instead of 2,090",679
+Dumont,0.55,"tailings area 1,500 ha instead of 2,090",679
+Dumont,0.25 derived,tailings area halved,919
+Dumont,0.40,tailings area halved,919
+Dumont,0.50,tailings area halved,919
+Dumont,0.55,tailings area halved,919
+Crawford,0.25 derived,a quarter of the brucite left for air after slurry injection,2986
+Crawford,0.40,a quarter of the brucite left for air after slurry injection,2986
+Crawford,0.50,a quarter of the brucite left for air after slurry injection,2986
+Crawford,0.55,a quarter of the brucite left for air after slurry injection,2986
+Crawford,0.25 derived,a tenth left for air,10354
+Crawford,0.40,a tenth left for air,10354
+Crawford,0.50,a tenth left for air,10354
+Crawford,0.55,a tenth left for air,10354
+Crawford,0.25 derived,no injection: all left for air,655
+Crawford,0.40,no injection: all left for air,655
+Crawford,0.50,no injection: all left for air,655
+Crawford,0.55,no injection: all left for air,655
+Baptiste,0.25 derived,brucite 1.0 % instead of 1.8 %,1667
+Baptiste,0.40,brucite 1.0 % instead of 1.8 %,1667
+Baptiste,0.50,brucite 1.0 % instead of 1.8 %,1667
+Baptiste,0.55,brucite 1.0 % instead of 1.8 %,1667
+Dumont,0.25 derived,(d) refusal 0.50 once built,984
+Dumont,0.25 derived,(d) mine certain to be built,716
+Dumont,0.40,(d) refusal 0.50 once built,984
+Dumont,0.40,(d) mine certain to be built,716
+Dumont,0.50,(d) refusal 0.50 once built,984
+Dumont,0.50,(d) mine certain to be built,716
+Dumont,0.55,(d) refusal 0.50 once built,984
+Dumont,0.55,(d) mine certain to be built,716
+Crawford,0.25 derived,(d) refusal 0.50 once built,2265
+Crawford,0.25 derived,(d) mine certain to be built,1681
+Crawford,0.40,(d) refusal 0.50 once built,2265
+Crawford,0.40,(d) mine certain to be built,1681
+Crawford,0.50,(d) refusal 0.50 once built,2265
+Crawford,0.50,(d) mine certain to be built,1681
+Crawford,0.55,(d) refusal 0.50 once built,2265
+Crawford,0.55,(d) mine certain to be built,1681

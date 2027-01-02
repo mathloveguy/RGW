@@ -11,7 +11,9 @@ is used with its own source's grade and uptake (2.5 %, 66,000 t); Dumont and Cra
 Second source audit (2 January 2027): carried turning gains are the two readings of the cells at 20 turns, 7.9 t (weekly phase) and 3.2 t (whole test);
 15 t is on no page and is kept in rows of its own as an assumption; the 0.50 and 0.55 shares keep the 2.5 % grade their sources state.
 After the red team (2 January 2027): the thin-lift gain of 18,100 t is the source's gain for halving the yearly rise, which at the same tonnage
-needs about twice the area; on the planned area the gain is the deposition note's 11,000 t. Winter shares 0.59 / 0.50; passes follow the season."""
+needs about twice the area; on the planned area the gain is the deposition note's 11,000 t. Winter shares 0.59 / 0.50; passes follow the season.
+Third source audit (2 January 2027): CO2 supply to the surface limits uptake (Mount Keith; Dumont cells), so the thin-lift gain is carried per
+hectare, as untouched uptake is; it no longer grows with tonnes laid or with brucite above Mount Keith's grade."""
 import csv, math, os, random, sys
 sys.dont_write_bytecode = True
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -57,8 +59,13 @@ LIFT_SAME = 11000.0 / 18100.0                     # same area / halved yearly ri
 LIFT = (0.0, 18100.0 * LIFT_SAME, 33000.0 * LIFT_SAME)            # t CO2 a year at Mount Keith: 0 / 11,000 / 20,055
 m.T_WORKS = dict(m.T_WORKS, gain_lift=LIFT[1])    # the floor keeps 18,100: inside the deposition note's best case for the same area (55,000)
 _base = tw.setup
+def by_tonnes(s):
+    """Withdrawn scaling (by tonnes and brucite) over the carried one (per hectare), at the 2.5 % reference grade."""
+    b = s[5] * s[10]
+    return (s[3] / 11.0) / (s[4] / 1660.0) * max(1.0, b / 2.5)
 def _setup(s):
     fg, fl, fp, pf = _base(s)
+    fl = s[4] / 1660.0 * s[6] * min(1.0, s[5] * s[10] / tw.REF)        # per hectare; upstream: tonnes / 11 x brucite / REF x winter
     return fg, fl, max(s[6], 0.5), pf             # passes follow the working season (upstream paid for at least 0.60 of them)
 def setup_pair(s):
     key_ = tw.REF

@@ -1,0 +1,18 @@
+constant,value,tag
+"pressure drop outside the packing at 1.4 m/s, Pa",18.3,"[D] on [S] Keith 2018: 61 kWh/t, 74.5 %, 7 m, 9.7 Pa/m"
+"whole pressure drop in Keith 2018, Pa",86.2,[D] on [S]
+"tower cells, Pa, carried",100,[N] [A]
+"outdoor cells, Pa, carried",207,[D] on [N]
+speed exponent,2.05,read by eye from Keith 2018 figure 3A
+"shell with fans, $ per t/y at 45 % taken",213,[N]
+"fans and motors, share of that",0.25,[A]
+highest share taken,0.47,"[S] middle of 44-50 % measured, fresh 1 M potassium sarcosinate, lab contactor; nothing at the design loading"
+"CO2 second virial coefficient near 15 C, cm3/mol",-135,[A] textbook
+"highest dissolving pressure, bar",35.0,[A] the fourth design's value; the draft permit shows about 22
+"rich-lean exchanger, share of release plant",0.0962,[D] on [S]
+"solution heat at 10 K, MWh/t",0.417,[U] [A]
+"heat to free CO2 less heat to boil water, kJ/mol",19,[U] [A]
+"solvent lost to heat at 120 C, kg/t",1.61,"[D] on [U] 3 % in 2.5 days; 15 min hot, 0.2 mol/mol [A]"
+"same at 110 C, already inside the carried loss",0.609,[D]
+"breakdown activation energy, kJ/mol",121,[S] for MEA
+"steam recompression, kWh per t steam",82,[D]; maker's 30-50 at small lifts [S]

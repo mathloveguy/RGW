@@ -1,0 +1,15 @@
+newmine2_s20. Stated before the note's computation (2 January 2027). A rough run of case a had already been made (sweep).
+Sites: Midlothian (Ontario, exploration), Ronnbacken (Sweden, planned). Method: newmine_s20 designed-in plan, its risks and prices.
+Midlothian: Crawford as analogue for tailings (43.8 Mt a year) and area (2,300 ha). Brucite 5.6 % (company average of core).
+Ronnbacken: 30 Mt a year (company study, search excerpt), area scaled from Dumont, brucite 1 / 2 / 4 % assumed.
+Carried readings: reacted shares 0.40 / 0.50 / 0.55, turning 7.9 and 3.2 t per hectare, both winters; 0.25 and 15 t kept apart.
+Three thin-layer cases, side by side:
+ a  thin-layer gain on the same area, as the mine notes carried it until today;
+ b  same area, no thin-layer gain and no lift cost (turning only);
+ c1 twice the area, thin-layer gain, turning and per-hectare monitoring on twice the hectares;
+ c2 c1 plus capital for the added tailings area (USD 1 / 7.7 / 15 per m2, capital charge 7.5 % over 20 years).
+(Superseded below.) Brucite surviving to air: all, a half, a quarter, a tenth. Road (d): chance of a mine 0.15 Midlothian, 0.25 Ronnbacken [A].
+
+Added 2 January 2027, before the second run, after the red team and the mine notes' correction: same-area case stated, with thin-layer gain per
+hectare held at Mount Keith's (brucite above 2.5 % adds nothing); mine notes' scaling, turning only, withdrawn gain and withdrawn gain with a
+second area paid shown beside it; Midlothian at 5.6, 2.8 and 2 %; winter 0.59 / 0.50. The surviving-brucite table of the first version is dropped.

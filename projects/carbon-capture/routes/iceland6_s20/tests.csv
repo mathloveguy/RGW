@@ -1,0 +1,63 @@
+place,case,iceland4_s20_design,optimum,ratio
+Iceland,"design (first 50,000 draws)",253,248,0.27
+Iceland,"CASE, not expected: bench test shows solvent loss 1 kg",228,223,0.243
+Iceland,"CASE, not expected: bench test shows solvent loss 1 kg; design chosen again",,222,0.242
+Iceland,"CASE, not expected: bench test shows release heat 2 MWh",222,218,0.237
+Iceland,"CASE, not expected: bench test shows release heat 2 MWh; design chosen again",,215,0.234
+Iceland,"CASE, not expected: both",197,193,0.21
+Iceland,"CASE, not expected: both; design chosen again",,190,0.207
+Iceland,sarcosinate at its carried inputs (its heat was never audited; not claimed),252,248,0.269
+Iceland,surface as if the air kept all its CO2 (as before the check),242,238,0.259
+Iceland,surface as if the air kept all its CO2 (as before the check); design chosen again,,237,0.258
+Iceland,all pressure drop but 18 Pa is in the packing,256,248,0.269
+Iceland,all pressure drop but 18 Pa is in the packing; design chosen again,,244,0.266
+Iceland,"iceland4_s20's cells taken to run at 1.0 m/s, not 1.4",251,249,0.271
+Iceland,"iceland4_s20's cells taken to run at 1.0 m/s, not 1.4; design chosen again",,247,0.269
+Iceland,no part of the shell price is fans,252,249,0.271
+Iceland,no part of the shell price is fans; design chosen again,,247,0.269
+Iceland,half of the shell price is fans,254,248,0.269
+Iceland,half of the shell price is fans; design chosen again,,245,0.266
+Iceland,100 plants whatever the size,253,248,0.27
+Iceland,100 plants whatever the size; design chosen again,,245,0.267
+Iceland,a smaller unit gets more of the field's heat sink or brine per tonne,253,248,0.27
+Iceland,a smaller unit gets more of the field's heat sink or brine per tonne; design chosen again,,247,0.269
+Iceland,"no reserve wells, clogging cuts output 5 % (carried pair; not claimed)",249,245,0.267
+Iceland,"no reserve wells, clogging cuts output 5 % (carried pair; not claimed); design chosen again",,244,0.266
+Iceland,"CASE, no page at this loading: share up to 0.6 allowed; design chosen again",,240,0.261
+Iceland,"CASE, no page at this loading: share up to 0.745 allowed; design chosen again",,235,0.256
+Iceland,"CASE, above any page: 40 bar",,247,0.269
+Iceland,dissolving pressure at the permit's 21 bar,260,255,0.278
+Iceland,after 30 units of the old size built,266,262,0.285
+Iceland,after 1000 units of the old size built,233,228,0.248
+Iceland,after 10000 units of the old size built,218,213,0.232
+Kenya,"design (first 50,000 draws)",324,313,0.348
+Kenya,"CASE, not expected: bench test shows solvent loss 1 kg",298,287,0.32
+Kenya,"CASE, not expected: bench test shows solvent loss 1 kg; design chosen again",,287,0.32
+Kenya,"CASE, not expected: bench test shows release heat 2 MWh",270,259,0.288
+Kenya,"CASE, not expected: bench test shows release heat 2 MWh; design chosen again",,257,0.287
+Kenya,"CASE, not expected: both",244,234,0.26
+Kenya,"CASE, not expected: both; design chosen again",,232,0.258
+Kenya,sarcosinate at its carried inputs (its heat was never audited; not claimed),314,303,0.337
+Kenya,surface as if the air kept all its CO2 (as before the check),313,304,0.339
+Kenya,surface as if the air kept all its CO2 (as before the check); design chosen again,,304,0.338
+Kenya,all pressure drop but 18 Pa is in the packing,332,304,0.338
+Kenya,all pressure drop but 18 Pa is in the packing; design chosen again,,299,0.333
+Kenya,"iceland4_s20's cells taken to run at 1.0 m/s, not 1.4",321,315,0.351
+Kenya,"iceland4_s20's cells taken to run at 1.0 m/s, not 1.4; design chosen again",,315,0.35
+Kenya,no part of the shell price is fans,323,317,0.352
+Kenya,no part of the shell price is fans; design chosen again,,315,0.351
+Kenya,half of the shell price is fans,325,309,0.344
+Kenya,half of the shell price is fans; design chosen again,,308,0.343
+Kenya,100 plants whatever the size,324,313,0.348
+Kenya,100 plants whatever the size; design chosen again,,311,0.346
+Kenya,a smaller unit gets more of the field's heat sink or brine per tonne,324,313,0.348
+Kenya,a smaller unit gets more of the field's heat sink or brine per tonne; design chosen again,,306,0.341
+Kenya,"no reserve wells, clogging cuts output 5 % (carried pair; not claimed)",315,304,0.339
+Kenya,"no reserve wells, clogging cuts output 5 % (carried pair; not claimed); design chosen again",,304,0.338
+Kenya,"CASE, no page at this loading: share up to 0.6 allowed; design chosen again",,302,0.336
+Kenya,"CASE, no page at this loading: share up to 0.745 allowed; design chosen again",,300,0.334
+Kenya,"CASE, above any page: 40 bar",,311,0.346
+Kenya,dissolving pressure at the permit's 21 bar,338,325,0.362
+Kenya,after 30 units of the old size built,338,327,0.364
+Kenya,after 1000 units of the old size built,303,291,0.324
+Kenya,after 10000 units of the old size built,287,275,0.306
